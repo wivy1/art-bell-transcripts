@@ -1556,7 +1556,7 @@ A decade away.
 2012\.
 
 [02:13:00] Art Bell:  
-Now remember, folks, what 2012? God, it is 2012. So this would be something so catastrophic for the human race that it would begin to affect our genetic makeup and our obvious future. I mean, if anything would.
+Now remember, folks, what 2012? God, it is 2012. So this would be something so catastrophic for the human race that it would begin to affect our genetic makeup and our obvious future. I mean, if anything would do that.
 
 [02:13:17] Bill Hamilton:  
 Well, from what I have learned, it drastically reduces the population, and part of this population goes underground. Now, from what I have learned in biology class, that when you have a smaller population that's isolated, you increase the chances for evolutionary change.
@@ -1784,7 +1784,13 @@ Linda, I saw it earlier tonight and almost blew a gasket. I mean, it was the fir
 And that code is ASCII. It's human ASCII code. Well, go to `earthfiles.com` and you can see that explanation for how it was made.
 
 [02:45:22] Art Bell:  
-All right. All right, Linda. Thank you. Oh, thank you. Thank you, as always. And Whitley, thank you, my friend.
+All right. All right, Linda. Thank you.
+
+[02:45:25] Linda Moulton Howe:  
+Oh, thank you.
+
+[02:45:25] Art Bell:  
+Thank you, thank you, thank you, as always. And Whitley, thank you, my friend.
 
 [02:45:30] Whitley Strieber:  
 Oh, my brother.
@@ -1793,12 +1799,21 @@ Oh, my brother.
 Thanks, Whitley.
 
 [02:45:31] Art Bell:  
-Good night. Good night.
+Good-
 
-[02:45:33] Whitley Strieber:  
-Thanks, Art.
+[02:45:31] Whitley Strieber:  
+Good night.
+
+[02:45:32] Art Bell:  
+Good night.
+
+[02:45:32] Whitley Strieber:  
+Good night, Linda.
 
 [02:45:33] Linda Moulton Howe:  
+Thanks, Art.
+
+[02:45:33] Whitley Strieber:  
 Good night, Art.
 
 [02:45:34] Art Bell:  

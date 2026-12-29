@@ -1965,16 +1965,13 @@ All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 Hi, I'm Larry from Montreal.
 
 [02:37:40] Art Bell:  
-Montreal,
+Montreal, yes, sir.
 
 [02:37:41] Caller 3 (Larry):  
-Yes, sir. Yeah, I would like to ask two questions if if you if.
+Yeah, I would like to ask two questions if if you if.
 
-[02:37:44] Art Bell:  
-Yeah,
-
-[02:37:48] Richard C. Hoagland:  
-Go ahead.
+[02:37:48] Art Bell:  
+Yeah, go ahead.
 
 [02:37:49] Caller 3 (Larry):  
 Okay, the first question is about the mission Pathfinder, because we don't seem to have the result of the experiment they made there.
@@ -2377,10 +2374,13 @@ Well, thanks a lot, Richard. Nice to talk with you again.
 All right. Thank you very much for the call and take care. West of the Rockies, without a lot of time, you're on the air with Richard C. Hoagland.
 
 [02:58:52] Caller 7:  
-Good evening, Mr. Bell, Mr. Hoagland. I'm calling from Juneau, KINY, Juneau, Alaska.
+Good evening, Mr. Bell, Mr. Hoagland. I'm calling from Juneau on KINY.
 
-[02:58:57] Art Bell:  
-Yes. Yeah.
+[02:58:56] Art Bell:  
+Juneau, Alaska. Yes.
+
+[02:58:57] Caller 7:  
+Yeah.
 
 [02:58:58] Richard C. Hoagland:  
 Polar region.

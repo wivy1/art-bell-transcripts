@@ -1993,7 +1993,7 @@ Hey, Art Bell. This is Dave calling from KSFO Country. How you doing?
 San Francisco. Yes, sir.
 
 [01:35:07] Caller 29 (Dave):  
-You gotcha. Hey, listen, I knew, I knew you were a cut up when you were growing up.
+You betcha. Hey, listen, I knew, I knew you were a cut up when you were growing up.
 
 [01:35:11] Caller 29 (Dave):  
 No question in my mind.
@@ -2634,10 +2634,10 @@ Good morning.
 This is Gina in Pasadena, California.
 
 [01:52:56] Art Bell:  
-Hello, Gina.
+Hello, Gina. Yes.
 
-[01:52:57] Caller 39 (Gina):  
-Yes. And I was- I'm sorry I didn't get a chance to speak to your mom because I have something funny to tell her.
+[01:52:58] Caller 39 (Gina):  
+And I was- I'm sorry I didn't get a chance to speak to your mom because I had something funny to tell her.
 
 [01:53:04] Art Bell:  
 Well, she's listening.
@@ -2985,13 +2985,13 @@ Hi. Your mom is charming and very articulate.
 That yes, she is. And if I have anything, that's where it came from.
 
 [02:03:11] Caller 46 (Katie):  
-You obviously. Well, there's a subject I've been interested in for a very long time, and just before I started listening to your show, I heard a story about a man that had cloned. I think it was a herd of sheep or something in Scotland. Oh
+You obviously. Well, there's a subject I've been interested in for a very long time, and just before I started listening to your show, I heard a story about a man that had cloned. I think it was a herd of sheep or something in Scotland.
 
 [02:03:32] Art Bell:  
-Yes, yes, yes.
+Oh yes, yes, yes. Uh-huh.
 
-[02:03:33] Caller 46 (Katie):  
-Uh-huh. Yeah, and I've been listening to your show, and I thought for sure you'd have something on it for about a year now.
+[02:03:34] Caller 46 (Katie):  
+Yeah, and I've been listening to your show, and I thought for sure you'd have something on it for about a year now.
 
 [02:03:39] Art Bell:  
 Oh, we talked about that.

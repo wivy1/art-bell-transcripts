@@ -1921,7 +1921,7 @@ And this is from the basis of pure rationality. I mean, I'm not a kook.
 No, you don't sound like it.
 
 [01:26:46] Caller 22 (Stephen):  
-You know that wonderful line from Goodfellas. Why take a chance?
+It's just that, you know that wonderful line from Goodfellas. Why take a chance?
 
 [01:26:51] Art Bell:  
 Well, sure.

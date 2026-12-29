@@ -2376,7 +2376,7 @@ Right, and it went about 10 miles because it's
 10 miles.
 
 [02:00:57] Caller 24:  
-A straight run, and then there's a little town at the bottom, and it did.
+A straight run, and then there's a little town at the bottom, and it did derail.
 
 [02:01:02] Art Bell:  
 I bet they were thrilled. I bet they were thrilled. Here comes a runaway train.

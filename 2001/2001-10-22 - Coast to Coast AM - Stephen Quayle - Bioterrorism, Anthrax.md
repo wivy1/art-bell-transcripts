@@ -386,7 +386,13 @@ Can I put this into one factor? We have anthrax out there in many, many types ri
 Could be, sir. I'm not doubting what you're saying for a second. It may be that we could do that. I don't know. I just know that at this juncture, I have made the decision to pause for a while and really contemplate the implications-the profound implications of all of this. And as you can see, again, I offer up to you folks. Everybody's got an idea, and everybody's got a target, and everybody's-and that's fine. And I understand that you're thinking that way, and that you are is fine. But I don't think I'm prepared to proceed for a while. I want to contemplate this. First-time caller line, you are on the air. Hello.
 
 [00:39:34] Caller 8 (Cindy):  
-Hello. Hello. Hi, Art?
+Hello.
+
+[00:39:35] Art Bell:  
+Hello.
+
+[00:39:36] Caller 8 (Cindy):  
+Hi, Art?
 
 [00:39:37] Art Bell:  
 Yes, that's me.
@@ -1658,7 +1664,13 @@ Yeah, the book also has a section on everything from mass suits, filters, the wh
 Well, great. That's what I wanted to know. I just I'm gonna just left the email. I mean, message for you to call me on so I can get order the book. And, Art, I'm a new caller for you, and I enjoy the show. And thank you. Believe me, you got a lifetime fan.
 
 [02:43:30] Art Bell:  
-All right, my friend. Thank you. Take care. East of the Rockies, you're on the air with Steve Quayle. Hello. Hi there. You were talking. Turn your radio off, please.
+All right, my friend. Thank you. Take care. East of the Rockies, you're on the air with Steve Quayle. Hello.
+
+[02:43:34] Caller 21:  
+Hi there. You were talking-
+
+[02:43:36] Art Bell:  
+Turn your radio off, please.
 
 [02:43:37] Caller 21:  
 Okay, I have to get across the room here.

@@ -334,7 +334,13 @@ I tried to get hold of them, but believe it or not, it's a bank holiday in Brita
 Okay. Anyway, there it is, right in front of this observatory, and it could not be more clearly in front of it and pointing right at it. Why do you think? And I know you do think this that this is not a valid reply to the signal sent out.
 
 [00:17:43] Seth Shostak:  
-Well, there are lots of reasons. Some of them just have to do with the whole crop circle phenomenon. To begin with, it's rather an inefficient way of getting any information to us. I mean, if the aliens had intercepted that Arecibo message, they would clearly have radio technology. They would need that to pick up the message, right? And if they were able to come to Hampshire and you know burn graffiti in the grain there, well, that means they're capable of interstellar travel. So these are fairly sophisticated critters. Now the idea that
+Well, there are lots of reasons. Some of them just have to do with the whole crop circle phenomenon. To begin with, it's rather an inefficient way of getting any information to us. I mean, if the aliens had intercepted that Arecibo message, they would clearly have radio technology. They would need that to pick up the message, right?
+
+[00:18:01] Art Bell:  
+Mm-hmm.
+
+[00:18:02] Seth Shostak:  
+And if they were able to come to Hampshire and you know burn graffiti in the grain there, well, that means they're capable of interstellar travel. So these are fairly sophisticated critters. Now the idea that
 
 [00:18:15] Art Bell:  
 So then you're saying then why in a wheat field?

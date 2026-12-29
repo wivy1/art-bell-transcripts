@@ -869,13 +869,25 @@ In fact, an acquaintance of mine who recently passed away was Ted Taylor. He use
 Yes,
 
 [01:56:20] Michio Kaku:  
-He wanted to use hydrogen bombs to go to the stars. You know, coast on the shock wave of hydrogen bombs, and was called Project Daedalus, Project Orion, many names. So I asked him why he quit. He was America's premier bomb designer, and he quit realizing that we are so good at making these bombs that we can create designer bombs that are miniature and can be put in a suitcase, and you know, a terrorist could get access to this, and this was so frightening to him that he quit. He quit the United States military and decided never again would he design these things because that's what he saw. Things were headed for was nuclear terrorism. So he realized that Project Daedalus and Project Orion, which coast on the shock wave of a hydrogen bomb, would be miniature hydrogen bombs, small little things that that like firecrackers that have enormous power. And you coast on the shock wave of these things. He realized that any terrorist that had access to these things could blow up whole cities. These are not dirty bombs. These are real hydrogen bombs
+He wanted to use hydrogen bombs to go to the stars. You know, coast on the shock wave of hydrogen bombs, and was called Project Daedalus, Project Orion, many names. So I asked him why he quit. He was America's premier bomb designer, and he quit realizing that we are so good at making these bombs that we can create designer bombs that are miniature and can be put in a suitcase, and you know, a terrorist could get access to this, and this was so frightening to him that he quit. He quit the United States military and decided never again would he design these things because that's what he saw. Things were headed for was nuclear terrorism. So he realized that Project Daedalus and Project Orion, which coast on the shock wave of a hydrogen bomb, would be miniature hydrogen bombs, small little things that that like firecrackers that have enormous power. And you coast on the shock wave of these things. He realized that any terrorist that had access to these things could blow up whole cities. These are not dirty bombs. These are real hydrogen bombs now.
 
 [01:57:29] Art Bell:  
-Now. Right, right. Do we have miniature suitcase?
+Right, right.
+
+[01:57:30] Michio Kaku:  
+So-
+
+[01:57:30] Art Bell:  
+Do we have miniature suitcase nukes?
 
 [01:57:38] Michio Kaku:  
-Well, we have suitcase atomic bombs. The Davy Crockett, for example, which was built in the 1950s, can be fired from an artillery shell. So the Davy Crockett is the size of an artillery shell, and you literally fire.
+Well, we have suitcase atomic bombs.
+
+[01:57:40] Art Bell:  
+Right.
+
+[01:57:40] Michio Kaku:  
+The Davy Crockett, for example, which was built in the 1950s, can be fired from an artillery shell. So the Davy Crockett is the size of an artillery shell, and you literally fire.
 
 [01:57:51] Art Bell:  
 Why do they call it the Davy Crockett?

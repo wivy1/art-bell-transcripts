@@ -608,7 +608,13 @@ So it's an experiment.
 It's not an experiment for me, but it's an experiment for society.
 
 [00:55:07] Art Bell:  
-That's what I mean. Yes. Yeah, a grand scale experiment.
+That's what I mean.
+
+[00:55:08] Ed Dames:  
+Yes.
+
+[00:55:08] Art Bell:  
+Yeah, a grand scale experiment.
 
 [00:55:11] Ed Dames:  
 It's a social experiment. It's a step in evolution. It's something we're going to reach a critical mass here, and then there truly will not. There will be a corpus of people who will be able to do this, and once they turn their attention on mass or as individuals to any specific topics or problems, they're going to have the answer in post haste.

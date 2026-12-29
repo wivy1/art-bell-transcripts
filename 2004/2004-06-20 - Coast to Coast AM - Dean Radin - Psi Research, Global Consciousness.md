@@ -2167,7 +2167,13 @@ Do people pay attention to this work? Yes.
 Well, I guess I meant more like, do you think you might have been surveilled when paying attention? Surveilling? I. I mean, you know, when somebody's watching you very closely.
 
 [02:22:55] Dean Radin:  
-Well, I'm not sure I'm paranoid enough to have worried about it. Let's put it this way: I live a clean life, and so if someone were doing that, that's fine. I don't care, you know. And if someone can learn something, that's great. I have given talks to people who would be in a position to be interested in this, and there is interest.
+Well, I'm not sure I'm paranoid enough to have worried about it. Let's put it this way: I live a clean life,
+
+[02:23:04] Art Bell:  
+Right.
+
+[02:23:04] Dean Radin:  
+And so if someone were doing that, that's fine. I don't care, you know. And if someone can learn something, that's great. I have given talks to people who would be in a position to be interested in this, and there is interest.
 
 [02:23:17] Art Bell:  
 Yes.

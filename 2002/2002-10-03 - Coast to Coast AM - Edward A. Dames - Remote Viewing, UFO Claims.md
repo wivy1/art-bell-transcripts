@@ -311,7 +311,13 @@ Or flowing around it rather, and it appeared to be a sun and planets, you know, 
 Yes,
 
 [00:35:57] Caller 1 (Rob):  
-Resize the capsule, all they got was a recording about a civilization 10 million years old, and basically, what the message said was, you know, the original, the founders of the civilization. I guess his son and daughter-in-law were Alan and Ava. It kind of made me think of Adam and Eve.
+Resize the capsule, all they got was a recording about a civilization 10 million years old, and basically, what the message said was-
+
+[00:36:09] Art Bell:  
+Yes.
+
+[00:36:09] Caller 1 (Rob):  
+You know, the original, the founders of the civilization. I guess his son and daughter-in-law were Alan and Ava. It kind of made me think of Adam and Eve.
 
 [00:36:21] Art Bell:  
 Ah, yeah, indeed. All right, well, I appreciate the call, sir. That's really interesting. Contemplating the nature of it all. That's what, of course, Michio Kaku and company do. They contemplate the nature of everything that is. Well, I see the phone company's left us with a nice little residual hum. As you know, we had desperate phone problems last week, and I have never seen so many phone company trucks in my entire life. We've had phone company trucks here, more phone company trucks in my area than Domino's has pizza trucks on a busy night. You know, I mean they're everywhere, and still the phone lines have hum. Hopefully they'll stay intact, but they obviously have hum. Hum. West of the Rockies, you're on the air. Hello.
@@ -646,7 +652,13 @@ Well, it'll become clear to you when you die, but you can't tell us. And if you 
 Now, now, Art, you have to realize that my profession, my current profession, this I deal with a powerful mind tool, very powerful mind tool. Yes. Once the brain decays, that tool doesn't work anymore. Okay. We're dealing with something that deals with the brain, that organic computer up there in our noggin, it has nothing to do with spirituality. Nothing, okay. It's a different thing. That's a different topic, Art. That's a different part of us. I explained this to Malachi Martin when he was alive on your show.
 
 [01:00:13] Art Bell:  
-I remember, yes, of course. It's a good segue to UFOs. I mean, you in a you know you just sort of you mentioned the possibility of alien presence in a way a moment ago, and oh God, we see hundreds of thousands, millions of sightings of these UFOs.
+I remember, yes, of course.
+
+[01:00:16] Edward A. Dames:  
+Yeah.
+
+[01:00:19] Art Bell:  
+It's a good segue to UFOs. I mean, you in a you know you just sort of you mentioned the possibility of alien presence in a way a moment ago, and oh God, we see hundreds of thousands, millions of sightings of these UFOs.
 
 [01:00:38] Edward A. Dames:  
 In all different forms and varieties and species.
@@ -1729,7 +1741,13 @@ Bye-bye, Africa. Africans will be obsolete soon. So we can see how powerful viru
 Africa is dying. Yes.
 
 [02:12:48] Edward A. Dames:  
-Okay. Rickettsia, rickettsial disorders. Most people don't know what rickettsia are. I don't. Yeah, they're another microorganism that can cause some problems in man. But right now, they're kind of in the reserves in terms of the microbes doing battle. So they're out there, not much of a problem right now. Bacterial infections. I think we've used the last of our antibiotic counters. We just lost a congresswoman here, Patsy Mink, in Hawaii. She had smallpox, and when she went into the hospital, she contracted pneumonia. She pneumonia was living in the hospital, so that's what killed her.
+Okay. Rickettsia, rickettsial disorders. Most people don't know what rickettsia are.
+
+[02:12:54] Art Bell:  
+I don't.
+
+[02:12:55] Edward A. Dames:  
+Yeah, they're another microorganism that can cause some problems in man. But right now, they're kind of in the reserves in terms of the microbes doing battle. So they're out there, not much of a problem right now. Bacterial infections. I think we've used the last of our antibiotic counters. We just lost a congresswoman here, Patsy Mink, in Hawaii. She had smallpox, and when she went into the hospital, she contracted pneumonia. She pneumonia was living in the hospital, so that's what killed her.
 
 [02:13:29] Art Bell:  
 She had smallpox?

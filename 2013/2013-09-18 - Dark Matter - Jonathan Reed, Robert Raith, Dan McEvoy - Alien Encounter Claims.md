@@ -346,7 +346,13 @@ Well, I just couldn't get up. I just
 Yeah, I'm with you. I-you would think you're dying. Sure, that's a common.
 
 [00:35:43] Jonathan Reed:  
-I was crawling the ground. The air felt different. It felt spongy and thick and hot. Nothing felt normal. Everything felt out of place. None of the things that I recognized as a normal life were now in place, and all I could think was, "I've got to survive this. I've got to get away." And I started to crawl away from the body, just to get away, to maybe mentally focus on something else.
+I was crawling the ground. The air felt different. It felt spongy and thick and hot. Nothing felt normal. Everything felt out of place.
+
+[00:35:58] Art Bell:  
+Yes.
+
+[00:35:58] Jonathan Reed:  
+None of the things that I recognized as a normal life were now in place, and all I could think was, "I've got to survive this. I've got to get away." And I started to crawl away from the body, just to get away, to maybe mentally focus on something else.
 
 [00:36:21] Art Bell:  
 Quick question: Do you think that the effect that stayed with you for like a couple of hours that you just described to us was from being in continued proximity to that body? I mean, I would do the same thing, try and crawl away from it. But I'm just wondering: Do you think that continuing effect was because the body was there, or just from what happened when you cracked that thing in the skull?
@@ -880,7 +886,13 @@ No, there wasn't. There wasn't much in that freezer. There was a separate rack t
 Well, actually, a freezer is a logical place to put a body that you want to preserve, anyway.
 
 [01:20:34] Jonathan Reed:  
-Well, I don't know that I wanted to preserve it as much as I just wanted to get it out of my hands, and out of sight and mind for the moment. That was the logic. Again, I was not thinking very clearly. I was thinking step by step, just to get to the next point where I could calm down and not be throwing up and filling my pants, so I closed the garage door. I walked in the house and I did exactly what I said. I stood in the shower, with all my clothes on for I don't know how long, just letting the water run all over me and tried to clean up.
+Well, I don't know that I wanted to preserve it as much as I just wanted to get it out of my hands,
+
+[01:20:41] Art Bell:  
+Right.
+
+[01:20:41] Jonathan Reed:  
+and out of sight and mind for the moment. That was the logic. Again, I was not thinking very clearly. I was thinking step by step, just to get to the next point where I could calm down and not be throwing up and filling my pants, so I closed the garage door. I walked in the house and I did exactly what I said. I stood in the shower, with all my clothes on for I don't know how long, just letting the water run all over me and tried to clean up.
 
 [01:21:16] Art Bell:  
 Didn't even take your clothes off.
@@ -970,7 +982,13 @@ And I said, well, it's true. It is true. It's, and he said, well, Jonathan, you 
 You probably got a bad bump on the head, buddy.
 
 [01:26:57] Jonathan Reed:  
-Right. Exactly. And what can I do for you? And I got angry, and I said, "Come with me." And I'm going to take you and show you. And he's reluctant, and he's saying, "Jonathan, you know, you just need to rest. You just need to calm down." And I took him to the garage, and I opened the freezer, and I laid it on the floor, and I showed him, and I said, "Tell me that you don't see this. Tell me this isn't what you see."
+Right. Exactly. And what can I do for you? And I got angry, and I said, "Come with me." And I'm going to take you and show you. And he's reluctant, and he's saying, "Jonathan, you know, you just need to rest. You just need to calm down."
+
+[01:27:14] Art Bell:  
+Mm.
+
+[01:27:15] Jonathan Reed:  
+And I took him to the garage, and I opened the freezer, and I laid it on the floor, and I showed him, and I said, "Tell me that you don't see this. Tell me this isn't what you see."
 
 [01:27:29] Art Bell:  
 And Gary's reaction?
@@ -2155,7 +2173,13 @@ With a map of the sky and the stars and the constellations.
 Okay.
 
 [02:44:41] Jonathan Reed:  
-Everything he speaks through is imagery. Is either geometry or actual imagery, and not in words, but in visualization. And we've created a database of this information, not only from me, but from hundreds of other people and their encounters too. That's currently what I'm doing: is working with a Russian space communication group to build a database to communicate directly with them.
+Everything
+
+[02:44:42] Art Bell:  
+Wow.
+
+[02:44:42] Jonathan Reed:  
+he speaks through is imagery. Is either geometry or actual imagery, and not in words, but in visualization. And we've created a database of this information, not only from me, but from hundreds of other people and their encounters too. That's currently what I'm doing: is working with a Russian space communication group to build a database to communicate directly with them.
 
 [02:45:16] Art Bell:  
 Dark Matter, you're on the air with Dr. Reed. Hello.
@@ -2479,7 +2503,13 @@ Yes, I do.
 And that's where it came from.
 
 [03:04:41] Jonathan Reed:  
-Well, I think it came from a lot of involvement with extraterrestrial life, intelligent off-Earth life. We're surrounded by this. This is not one species only. There's supposedly 50 plus. You know, there's billions of stars, billions of galaxies, and these people travel with dimensional shifting. They don't use our conventional ways of travel. They use light to travel.
+Well, I think it came from a lot of involvement with extraterrestrial life, intelligent off-Earth life. We're surrounded by this. This is not one species only. There's supposedly 50 plus. You know, there's billions of stars, billions of galaxies,
+
+[03:05:01] Art Bell:  
+Yes.
+
+[03:05:01] Jonathan Reed:  
+and these people travel with dimensional shifting. They don't use our conventional ways of travel. They use light to travel.
 
 [03:05:11] Art Bell:  
 Well, everything you've described, Doctor, about the vibrational shifting, both of the alien creature in the woods of you with the bracelet on, all of that smacks of vibration. Of course, smacks of frequency, and frequency seems to be at issue here. In terms,
@@ -2491,7 +2521,13 @@ Let me say something about that, Art, and it's good that you bring that up. All 
 Go ahead. It's gonna make sense to a lot of people.
 
 [03:06:26] Jonathan Reed:  
-Last night, you talked with Dr. Greer about the fact that our world is out of balance. Well, that's what they're telling me. Every time I've gone away, every time I've been able to speak with these elders, these incredibly warm, loving, gifted angels. They talk about finding the balance in our life. That it's so simple. We've made it difficult. We're the ones who have put on blinders and refused to bring it back home. You want to find love in your life, Art? Look in your daughter's eyes.
+Last night, you talked with Dr. Greer about the fact that our world is out of balance.
+
+[03:06:34] Art Bell:  
+That's right.
+
+[03:06:34] Jonathan Reed:  
+Well, that's what they're telling me. Every time I've gone away, every time I've been able to speak with these elders, these incredibly warm, loving, gifted angels. They talk about finding the balance in our life. That it's so simple. We've made it difficult. We're the ones who have put on blinders and refused to bring it back home. You want to find love in your life, Art? Look in your daughter's eyes.
 
 [03:07:07] Art Bell:  
 Oh, I know.

@@ -212,10 +212,10 @@ The Highwayman, the lead song. That's about reincarnation.
 Yeah.
 
 [00:16:36] Art Bell:  
-What do you think about that? I mean, how do you feel about that?
+What do you think about that? I mean, how do you feel about that? Do you-
 
 [00:16:39] Willie Nelson:  
-Do you? Well, I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all are going to school out here. This is a university, and we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going through, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
+Well, I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all are going to school out here. This is a university, and we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going through, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
 
 [00:17:13] Art Bell:  
 I thought you might. I do too. I'm real concerned about the level of the grade level, as you pointed out, that we're at right now. You know, there's a lot of- seems like there's not much reverence for life out there anymore, and it's getting to be less, not more. A lot of blank-eyed kids out there committing crimes, and you know, one of my favorite examples is when somebody used to go in to rob a Seven Eleven or something. They'd go in with a gun, say, "Give me your money," and the guy'd give him the money and put in a bag. He'd go run, get a car, and take off. Now they go in with a gun to rob Seven Eleven, say, "Give me your money," and they get the money and shoot the guy in the head as an afterthought and get in car and drive away.
@@ -831,8 +831,17 @@ Well, I got a few days off, and I'm planning on, you know, heading to my hideout
 [00:51:53] Art Bell:  
 Yeah, that's good. Everybody's got to have a hideout. East of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[00:51:59] Caller 3 (Gary Unger):  
-Hello. Hello. Yeah, Willie.
+[00:51:58] Caller 3 (Gary Unger):  
+Hello?
+
+[00:51:59] Art Bell:  
+Hello.
+
+[00:51:59] Willie Nelson:  
+Hello.
+
+[00:52:00] Caller 3 (Gary Unger):  
+Yeah, Willie?
 
 [00:52:02] Willie Nelson:  
 Yes, sir.
@@ -1767,7 +1776,7 @@ No.
 It's a great song.
 
 [01:24:21] Art Bell:  
-All right. Was the Rockies? You're on the air with Willie Nelson. Good morning.
+All right. West of the Rockies, you're on the air with Willie Nelson. Good morning.
 
 [01:24:25] Caller 13:  
 Good morning. Good morning, Willie.
@@ -2619,10 +2628,14 @@ It's the road. What's great about it is the road that I used to run up and down 
 [01:58:10] Caller 26 (Don):  
 It's Willie Nelson Highway. Okay, and the other question was I don't know if it was a rumor or not, but I heard something about you at the White House or something taking a little break to go up and have a smoke on the roof or something.
 
-[01:58:22] Art Bell:  
-Ah, that's that is. I heard about that.
+[01:58:20] Art Bell:  
+Ah, that's- that is-
 
-Yeah, that's a rumor.
+[01:58:21] Willie Nelson:  
+I heard about that.
+
+[01:58:23] Art Bell:  
+Yeah, that's the rumor.
 
 [01:58:25] Caller 26 (Don):  
 Is it a rumor or was it true?

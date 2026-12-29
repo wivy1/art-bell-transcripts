@@ -327,7 +327,13 @@ Well, imagine what we'd go through then. Every little buzz and click would be a 
 Well, but anyway, I think it would be pretty interesting.
 
 [00:27:08] Art Bell:  
-It sure would. Thank you. Now there's a guy with a good idea. Now why has NASA not provided for a an audio feed of some sort from Mars? There would be, I believe, enough atmosphere, right? And it would be tantalizing. Well, maybe they just don't believe there's any sound on Mars. Save the wind. That's it. They have big storms, wind storms on Mars. Some almost perpetual, actually. East of the Rockies, you're on the air. Hello. Hello. Yes.
+It sure would. Thank you. Now there's a guy with a good idea. Now why has NASA not provided for a an audio feed of some sort from Mars? There would be, I believe, enough atmosphere, right? And it would be tantalizing. Well, maybe they just don't believe there's any sound on Mars. Save the wind. That's it. They have big storms, wind storms on Mars. Some almost perpetual, actually. East of the Rockies, you're on the air. Hello. Hello.
+
+[00:27:40] Caller 5 (Dustin):  
+Hey.
+
+[00:27:41] Art Bell:  
+Yes.
 
 [00:27:41] Caller 5 (Dustin):  
 Hey, Art.

@@ -276,7 +276,7 @@ He didn't. He told me about it. I wasn't with him. He told me about it. He wasn'
 Sure. Sure.
 
 [00:17:51] Karla Turner:  
-No injury had been inflicted on him that he was aware of, but he did get angry about the cut, and we did not connect the two events. Those are just looking back, you begin to see connections. Really, we forgot about it at that point.
+No injury had been inflicted on him that he was aware of, but he did get angry about the cut, and we did not connect the two events. Those are just looking back, you begin to see connections. Really, we forgot about it at that point, Art.
 
 [00:18:04] Art Bell:  
 Well, did he have any desire to, when he began to figure this out, or connect the two and connect the whole experience, did he then want to follow up, maybe get hypnosis or try and dig into it and figure out what happened?

@@ -2475,7 +2475,13 @@ Yes.
 And you experience your heart stopped.
 
 [03:36:13] Caller 25 (Barbara):  
-Heart stopped. I had had heart trouble all my life. I still do. Anyhow, I was in this dimension, of which there were beautiful beings. In like you know like they were like lights, and you do not speak the way we are right now. You speak telepathically.
+Heart stopped. I had had heart trouble all my life.
+
+[03:36:17] Art Bell:  
+Uh-huh.
+
+[03:36:17] Caller 25 (Barbara):  
+I still do. Anyhow, I was in this dimension, of which there were beautiful beings. In like you know like they were like lights, and you do not speak the way we are right now. You speak telepathically.
 
 [03:36:36] Art Bell:  
 Oh, I've heard this.

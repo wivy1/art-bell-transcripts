@@ -1044,10 +1044,10 @@ The Roswell crash.
 Right. Now you know how that you know happened and all that. I don't have to go through any of that. I know everybody's listening knows about.
 
 [00:56:41] Art Bell:  
-We've already done it. Yes. Right.
+We've already done it. Yes.
 
-[00:56:43] Caller 5:  
-Been there, done that. I could go into great detail, but
+[00:56:42] Caller 5:  
+Right. Been there, done that. I could go into great detail, but
 
 [00:56:47] Art Bell:  
 Please don't. Yes.
@@ -2012,10 +2012,10 @@ I don't. It could have been very localized, so I don't. I'm not sure.
 I appreciate the information. Thank you.
 
 [01:41:11] Caller 15 (Mark):  
-Sure, I love your show. Thank you.
+Well, sure, I love your show. Thanks a lot.
 
-[01:41:13] Art Bell:  
-180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First-time caller line, you are on the air. Hi.
+[01:41:12] Art Bell:  
+Thank you. 180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First-time caller line, you are on the air. Hi.
 
 [01:41:53] Caller 16:  
 Hi. Hi. I have laryngitis.
@@ -3617,10 +3617,16 @@ Are you talking about Lieutenant Colonel Philip J. Corso?
 No, no, no. I'm talking about the chemist who was associated with UC San Diego, who was at the conference in Roswell.
 
 [02:46:48] Art Bell:  
-Oh. Okay.
+Oh.
 
 [02:46:49] Caller 25 (Chris):  
-Yes. Okay. And the question I have is, on a different program, a few days later, I heard someone who is obviously not believing any of this saying that they called UC San Diego and this guy had absolutely no affiliation.
+Okay.
+
+[02:46:49] Art Bell:  
+Yes.
+
+[02:46:50] Caller 25 (Chris):  
+Okay. And the question I have is, on a different program, a few days later, I heard someone who is obviously not believing any of this saying that they called UC San Diego and this guy had absolutely no affiliation.
 
 [02:47:02] Art Bell:  
 Well, yes, there was an Associated Press wire story that broke that said there was this man was not affiliated with University of San Diego, but we did some very careful checking and found out that in fact he is employed there, and that in fact he is a PhD. So there is a lot of disinformation. This is not my parts that were tested. If you thought those were Art's Parts, they were not. These were different materials that were submitted by others, and so in fact, this man really is employed, and that part of it was determined to be real. And so, yeah, there's a hell of a lot of disinformation out there. Right.

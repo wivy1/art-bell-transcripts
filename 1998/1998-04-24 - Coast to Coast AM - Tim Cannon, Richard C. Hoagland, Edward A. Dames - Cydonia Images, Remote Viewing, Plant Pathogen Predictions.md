@@ -758,13 +758,19 @@ Yes, I am. And as an adjunct to that, I mentioned that the tornadoes would be mo
 And they are.
 
 [01:24:08] Edward A. Dames:  
-And they're not over for this season yet,
+And they're not over for this season yet, Art.
 
 [01:24:10] Art Bell:  
-Are they? Oh, I know. Watch out.
+Oh, I know.
+
+[01:24:11] Edward A. Dames:  
+Watch out.
+
+[01:24:11] Art Bell:  
+I know.
 
 [01:24:12] Edward A. Dames:  
-I know. And they're going to be big.
+And they're going to be big.
 
 [01:24:14] Art Bell:  
 We've been getting F4s, even F5s, the strongest you can get. Horrible, horrible. One went through Nashville, and I talked to the people in Nashville about it.

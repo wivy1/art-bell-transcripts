@@ -299,7 +299,13 @@ But we check that out two ways. First, when we get a signal like that, we send t
 Right.
 
 [00:19:16] Seth Shostak:  
-Now, if it's really ET, if it's really a signal coming from that star system, the signal will go away. And when you move the telescope back to the star, the signal will come back. I mean, just makes sense, right? But if you move it away, and the signal doesn't go away, then it's just some satellite somewhere in the sky, the signal from which, being so strong, just bounces around all that metal structure of the telescope and ultimately gets in the receiver. And that's a really good test. That's you know that's the just about the best test we have.
+Now, if it's really ET, if it's really a signal coming from that star system, the signal will go away. And when you move the telescope back to the star, the signal will come back. I mean, just makes sense, right? But if you move it away, and the signal doesn't go away, then it's just some satellite somewhere in the sky, the signal from which, being so strong, just bounces around all that metal structure of the telescope and ultimately gets in the receiver.
+
+[00:19:43] Art Bell:  
+Mm-hmm.
+
+[00:19:44] Seth Shostak:  
+And that's a really good test. That's you know that's the just about the best test we have.
 
 [00:19:49] Art Bell:  
 So you never identify satellites. You just say satellite.
@@ -1088,7 +1094,19 @@ And we don't want to. Why?
 Various reasons. This comes up all the time. People often ask, maybe we should be broadcasting, and indeed, it's you know, it's not so obvious what the right answer to that question is. Except that the people who do SETI feel that well, maybe this isn't the right time, and the reasons are the following. To begin with, of course, if you broadcast into space, you know, the nearest civilization might be I don't know a couple hundred light years away if we're lucky. So you've got to be patient. You're not going to get a response tomorrow. No, it's going to be hundreds of years, maybe thousands of years before you get a response. So that's a bit of a disincentive, right there. You know, nobody's interested in winning the Nobel Prize 1,000 years from now. So that's point one. Second point: some people think that it's a little dangerous to broadcast powerful signals into space because you know you don't know what's out there.
 
 [01:07:49] Art Bell:  
-And well, suppose that there's. Let's just take the case of something close, Alpha Centauri. Okay. Yeah. It's entirely possible there could be intelligent civilization there, and they just don't have anything to do with radio. However, if we were to blast a big signal their way, oh, really, you can't miss it. Big signal, which we could do, they might notice all of a sudden, you know this far advanced civilization might say, "Well, look at those upstarts. Look at that, would you? Where they hadn't before, and send a fleet to dispatch us before we cause more trouble." Well, that is one of the worries, right?
+And well, suppose that there's. Let's just take the case of something close, Alpha Centauri. Okay. Yeah. It's entirely possible there could be intelligent civilization there, and they just don't have anything to do with radio. However, if we were to blast a big signal their way, oh, really, you can't miss it. Big signal, which we could do, they might notice all of a sudden, you know this far advanced civilization might say, "Well, look at those upstarts. Look at that, would you?"
+
+[01:08:23] Seth Shostak:  
+Yeah.
+
+[01:08:23] Art Bell:  
+Where they hadn't before, and send a fleet to dispatch us before we cause more trouble.
+
+[01:08:29] Seth Shostak:  
+Well-
+
+[01:08:30] Art Bell:  
+That is one of the worries, right?
 
 [01:08:31] Seth Shostak:  
 That's a worry. I'm not personally terribly worried about that, but you know, it might be a small probability that anything so awful would actually happen.
@@ -1375,10 +1393,22 @@ Oh, really? Oh, there's nothing stupid about that.
 Go ahead then.
 
 [01:29:03] Seth Shostak:  
-Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's, you know, a co-founder of Microsoft, and Gordon Moore, one of the co-founders of the Intel Corporation. Bill Hewlett and David Packard, when they were alive,
+Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's, you know, a co-founder of Microsoft.
+
+[01:29:11] Art Bell:  
+Uh-huh.
+
+[01:29:12] Seth Shostak:  
+And Gordon Moore, one of the co-founders of the Intel Corporation.
+
+[01:29:15] Art Bell:  
+Uh-huh.
+
+[01:29:16] Seth Shostak:  
+Bill Hewlett and David Packard, when they were alive, gave-
 
 [01:29:18] Art Bell:  
-David Packard, yes,
+Hewlett and Packard, yes.
 
 [01:29:19] Seth Shostak:  
 Quite a bit of money. And the fifth major donor has been a fellow who's also deceased, unfortunately, Barney Oliver. He was vice president of research and development for Hewlett-Packard for many years. Very, very clever guy. But so you know, these are people in the high-tech biz.

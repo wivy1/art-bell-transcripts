@@ -1608,6 +1608,9 @@ You're very welcome. West of the Rockies. You're on the air with Nick Cook. Good
 [02:43:18] Caller 18 (William):  
 Yeah. Good morning. Hi, Art. Hi, Nick. This is William from Portland.
 
+[02:43:21] Nick Cook:  
+Hi, good morning.
+
 [02:43:23] Art Bell:  
 Yes,
 

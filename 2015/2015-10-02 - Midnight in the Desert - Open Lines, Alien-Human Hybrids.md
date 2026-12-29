@@ -933,7 +933,7 @@ Basically, procreation.
 It's horrible. Absolutely horrible.
 
 [00:51:53] Caller 12:  
-They gave a demonstration with two of their aliens, two of their creatures. They wrapped their tentacles.
+They gave a demonstration with two of their aliens, two of their creatures. They wrapped their tentacles together.
 
 [00:52:00] Art Bell:  
 Like alien, don't tell me, sir. Alien porn, so to speak.
@@ -1812,7 +1812,13 @@ Wow.
 Were you guys in like the very back or something? We were. Yeah. Well, there you go.
 
 [01:25:05] Art Bell:  
-All right. Now I've got a question for you two. All right. You're in the same room.
+All right. Now I've got a question for you two.
+
+[01:25:08] Caller 21 (Stan and Krista):  
+Uh-huh.
+
+[01:25:08] Art Bell:  
+All right? You're in the same room?
 
 [01:25:11] Caller 21 (Stan and Krista):  
 Yes.

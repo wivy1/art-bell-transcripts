@@ -647,7 +647,13 @@ Actually, getting down to Ice Island, how long did that take from New Zealand?
 Yeah.
 
 [00:46:53] Art Bell:  
-12 days of 60-foot or better seas, huh? All right, hold tight. We're at a short break. Holy mackerel! What an interview! You ever heard anything like this before? Jill Heinerth is my guest, and she is a diver, a underwater cave diver, and she did underwater cave diving on a place called Ice Island. Now this was a giant state-sized piece that calved off the Ross Ice Shelf, and she was in water that was a tenth of a degree from freezing. That would be the freezing temperature of salt water. Unbelievable. So I've been in a cruise ship, Jill, when there were like I think 30-foot waves, and you know the crew was getting sick. Nobody- you could walk down the aisles. Everybody was in their room tossing their cookies. So how in the world? How did your team do? I let me ask that. Going down with 60-foot to up to 100-foot waves, I can't even imagine.
+12 days of 60-foot or better seas, huh?
+
+[00:46:57] Jill Heinerth:  
+Mm-hmm.
+
+[00:46:57] Art Bell:  
+All right, hold tight. We're at a short break. Holy mackerel! What an interview! You ever heard anything like this before? Jill Heinerth is my guest, and she is a diver, a underwater cave diver, and she did underwater cave diving on a place called Ice Island. Now this was a giant state-sized piece that calved off the Ross Ice Shelf, and she was in water that was a tenth of a degree from freezing. That would be the freezing temperature of salt water. Unbelievable. So I've been in a cruise ship, Jill, when there were like I think 30-foot waves, and you know the crew was getting sick. Nobody- you could walk down the aisles. Everybody was in their room tossing their cookies. So how in the world? How did your team do? I let me ask that. Going down with 60-foot to up to 100-foot waves, I can't even imagine.
 
 [00:48:10] Jill Heinerth:  
 No, it's terrifying, really. I mean, we had some crises where you know fuel tanks that were lashed to the deck broke free and were sliding around, and you know you're submarining off of every wave. It's terrifying. Yeah.

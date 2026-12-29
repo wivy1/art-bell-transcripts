@@ -340,7 +340,13 @@ Yeah.
 I think that's really, really good because in a situation like that, you can't possibly-
 
 [00:16:30] Art Bell:  
-Well, I remember Michael Cremo, right? Okay, I remember several times during the show with Michael when he said to a caller, "You'll have to read my book."
+Well, I remember Michael Cremo, right?
+
+[00:16:33] Caller 2:  
+Mm-hmm.
+
+[00:16:33] Art Bell:  
+Okay, I remember several times during the show with Michael when he said to a caller, "You'll have to read my book."
 
 [00:16:41] Caller 2:  
 But he did explain it. He explained it very, very well, I found.
@@ -603,7 +609,13 @@ And when I was a child, my mother asked our maid in Johannesburg. I was born in 
 Right.
 
 [00:41:59] Caller 6:  
-"Would you, if there was an uprising, hurt the children?" Meaning my sister, little brother, and I. And she said, "Oh no, Missy, I would cut their throats in their sleep. I wouldn't hurt them." And that was the reason that my parents decided to move. They were British, and my friends that are still there and people that have come recently tell me the most gosh awful stories about that. It is absolutely taking one's life and one's-
+"Would you, if there was an uprising, hurt the children?" Meaning my sister, little brother, and I.
+
+[00:42:05] Art Bell:  
+Mm-hmm.
+
+[00:42:06] Caller 6:  
+And she said, "Oh no, Missy, I would cut their throats in their sleep. I wouldn't hurt them." And that was the reason that my parents decided to move. They were British, and my friends that are still there and people that have come recently tell me the most gosh awful stories about that. It is absolutely taking one's life and one's-
 
 [00:42:28] Art Bell:  
 Oh yeah, it is. But it's not racial.

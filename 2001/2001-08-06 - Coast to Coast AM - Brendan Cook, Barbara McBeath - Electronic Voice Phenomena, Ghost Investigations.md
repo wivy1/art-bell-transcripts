@@ -986,13 +986,25 @@ At my neck, you know, on my on the edge of my shirt, behind my neck. So it's not
 All right. How are you all able to be sure that it's not one of you four who uttered that, Brendan?
 
 [01:07:15] Brendan Cook:  
-Well, you know, first of all, what we'll do is, well, I mean, obviously, we know. No one else would know this, but us that know each other would know that's no one else's voice. I mean, that does not sound like anybody, you know, that was there. And on top of that, me and Roger were the only two guys there, and you hear both our voices in that clip. And it's an obvious man's voice. The other thing is that once we get this voice and extract it and put it onto the computer, we'll you know render it to a WAV file and then search through the ELF range, which is you know extremely low frequency, and that's actually how we determine if it is a ghost voice or not.
+Well, you know, first of all, what we'll do is, well, I mean, obviously, we know. No one else would know this, but us that know each other would know that's no one else's voice. I mean, that does not sound like anybody, you know, that was there. And on top of that, me and Roger were the only two guys there, and you hear both our voices in that clip.
+
+[01:07:34] Art Bell:  
+Mm-hmm.
+
+[01:07:36] Brendan Cook:  
+And it's an obvious man's voice. The other thing is that once we get this voice and extract it and put it onto the computer, we'll you know render it to a WAV file and then search through the ELF range, which is you know extremely low frequency, and that's actually how we determine if it is a ghost voice or not.
 
 [01:07:55] Art Bell:  
 Does a ghost voice on tape have any different characteristics than the normal human voice?
 
 [01:08:03] Brendan Cook:  
-You know, as far as speech wise, it sounds like they do. It seems as almost they talk syllabically. They don't talk like a normal human does. In other words, they form words extremely different, actually.
+You know, as far as speech wise, it sounds like they do. It seems as almost they talk syllabically. They don't talk like a normal human does.
+
+[01:08:13] Art Bell:  
+Mm-hmm.
+
+[01:08:14] Brendan Cook:  
+In other words, they form words extremely different, actually.
 
 [01:08:19] Barbara McBeath:  
 It has a different sound to it too. Like it's either coming through water. There's a different quality to the sound.
@@ -1241,7 +1253,13 @@ Well, this one was recorded in a Head Start building for migrants. And it's weir
 What is an EMF meter?
 
 [01:24:35] Brendan Cook:  
-It's an electromagnetic field detector. It just detects variations in the electromagnetic field, which, as I said before, I think ghosts tend to either manipulate or create an electromagnetic field.
+It's an electromagnetic field detector. It just detects variations in the electromagnetic field,
+
+[01:24:40] Art Bell:  
+Uh-huh.
+
+[01:24:40] Brendan Cook:  
+which, as I said before, I think ghosts tend to either manipulate or create an electromagnetic field.
 
 [01:24:48] Art Bell:  
 Oh, so as something is imprinted on your tape, you might see that activity.
@@ -1847,7 +1865,13 @@ Yes.
 So you're going into these areas and armed with a fair amount of equipment.
 
 [01:52:46] Brendan Cook:  
-Oh yes. Well, see, and that gets back into what you said earlier. Anyone can do this, and you can spend as much or as little money as you want, and still get really decent results. I mean, it's basically all up to you.
+Oh yes. Well, see, and that gets back into what you said earlier. Anyone can do this, and you can spend as much or as little money as you want, and still get really decent results.
+
+[01:52:57] Art Bell:  
+Mm-hmm.
+
+[01:52:57] Brendan Cook:  
+I mean, it's basically all up to you.
 
 [01:53:02] Art Bell:  
 This other equipment, I mean, thermal scanners. I guess you could take a thermometer. How much temperature change have you seen?
@@ -2168,7 +2192,13 @@ This is Michael in Santa Monica.
 Hi, Michael.
 
 [02:11:09] Caller 8 (Michael):  
-Yeah. You know, I had a short story to relate to your guest, related to their work and a question on personal safety. I recently took a trip to England and visited Edinburgh, Scotland, and was fortunate to go on a ghost tour with a local witch, a gentleman, and he took us to a place dates probably back to the 15th century. It was a churchyard, and he was telling us their estimates were from various events and particularly the plague that there were over 250,000 people buried in an area that's probably 50 by 100 yards, and the way they achieved that was by laying the bodies out, and I guess letting them, you know, deflesh them and then crushing the bones into the soil.
+Yeah. You know, I had a short story to relate to your guest, related to their work and a question on personal safety.
+
+[02:11:19] Art Bell:  
+Mm-hmm.
+
+[02:11:20] Caller 8 (Michael):  
+I recently took a trip to England and visited Edinburgh, Scotland, and was fortunate to go on a ghost tour with a local witch, a gentleman, and he took us to a place dates probably back to the 15th century. It was a churchyard, and he was telling us their estimates were from various events and particularly the plague that there were over 250,000 people buried in an area that's probably 50 by 100 yards, and the way they achieved that was by laying the bodies out, and I guess letting them, you know, deflesh them and then crushing the bones into the soil.
 
 [02:12:05] Art Bell:  
 Oh my God!
@@ -2468,7 +2498,13 @@ All right.
 Thank you.
 
 [02:23:41] Caller 13 (Christopher):  
-So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And have you ever considered using that?
+So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that?
+
+[02:23:53] Barbara McBeath:  
+Oh yes.
+
+[02:23:53] Caller 13 (Christopher):  
+And have you ever considered using that?
 
 [02:23:56] Brendan Cook:  
 Yes, yes. There was a guy. Actually, there's been a couple of people that do it. The one that I'm familiar with, and I can't remember his name, he actually has a website. But the only problem is, it's all in French.

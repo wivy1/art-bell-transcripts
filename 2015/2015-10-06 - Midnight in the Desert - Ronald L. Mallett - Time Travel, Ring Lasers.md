@@ -489,7 +489,13 @@ Brought on the chuckle.
 But still, all you have to do is think about the CERN. CERN is the cooperation between the United. It's you know Switzerland, Germany, you know France, in the United States. You know, so it is possible if they feel like they want to do it.
 
 [01:12:31] Art Bell:  
-Okay, Professor, just for fun, let us imagine that you get the twisting you want, that you can pass information into the past, and that you decide to pass, just as an example, information on how to cure a disease that we now know how to cure, thereby saving the lives of millions of people in the past. Now, that one act could have paradox implications that are staggering to even think about.
+Okay, Professor, just for fun, let us imagine that you get the twisting you want, that you can pass information into the past, and that you decide to pass, just as an example, information on how to cure a disease that we now know how to cure, thereby saving the lives of millions of people in the past.
+
+[01:13:00] Ronald L. Mallett:  
+Right.
+
+[01:13:00] Art Bell:  
+Now, that one act could have paradox implications that are staggering to even think about.
 
 [01:13:09] Ronald L. Mallett:  
 Well, that's the reason why I said that time travel to the past is a much more complicated and subtle thing than time travel to the future. There are no paradoxes with time travel to the future, but when you're talking about time travel to the past, it brings up the specter of what we call the grandfather paradox, which has very, very many forms. But the most basic of it is if you go back to prevent your grandparents from meeting each other, then they don't have your parents, and if they don't have your parents, then your parents don't have you. So how do you go back and change the past? I mean that's. But all of these other things you're talking about have that aspect to it, and you have to realize that once again, quantum mechanics has led to a possible resolution of this notion of the paradox. You know, quantum. What we've been talking about mainly, except when we were talking about entanglement, has been relativity. Quantum mechanics. There's two pillars of modern physics. One is relativity. The other is quantum mechanics. And when you bring quantum mechanics into the mix, you actually have a whole different thing happening. And let me clarify that. Back in 1957, there was a physicist at Princeton named Hugh Everett III, and he was looking at what happens if you apply quantum mechanics to the universe as a whole rather than just to simple systems. And when he developed the mathematical theory behind that, he found that it led to a rather startling conclusion, and that is to say that whatever outcome can happen, that outcome and its opposite or adjacent would happen. For example, if I'm talking about, and I'll use a simple scale, a large scale analogy.

@@ -587,10 +587,10 @@ Great.
 All right, back to the phone lines on the first-time caller line. You're on the air with Linda Moulton Howe. Where are you calling from, please?
 
 [01:03:30] Caller 4:  
-KGO.
+KGO. KOGO.
 
 [01:03:33] Art Bell:  
-KOGO. KOGO, San Diego. Yes.
+KOGO, San Diego. Yes.
 
 [01:03:36] Caller 4:  
 Yes, I just want to talk about if you hear about the SETI program.
@@ -718,19 +718,25 @@ Thank you.
 All right. Thank you. Wow, Linda.
 
 [01:11:15] Linda Moulton Howe:  
-Yeah, it's a very strange series of things, especially the story about the black helicopter crash. If this is something that checks out, it is another indication of stories that stay bottled up in a local area. This was Illinois.
+Yeah, it's a very strange series of things, especially the story about the black helicopter crash. If this is something that checks out, it is another indication of stories that stay bottled up in a local area. This was Illinois. I certainly have not heard about this.
 
 [01:11:32] Art Bell:  
-I certainly have not heard about this. All right. Well, we'll sure find out about it. On the wildcard line, you're on the air with Linda Moulton Howe. Hello. Yes.
+All right. Well, we'll sure find out about it.
+
+[01:11:34] Linda Moulton Howe:  
+Right.
+
+[01:11:34] Art Bell:  
+On the wildcard line, you're on the air with Linda Howe. Hello.
 
 [01:11:37] Caller 6:  
-This is Phoenix.
+Yes. This is Phoenix.
 
 [01:11:38] Art Bell:  
-Phoenix.
+Phoenix. Yes, sir.
 
 [01:11:39] Caller 6:  
-Yes, sir. I have two questions. Have either of you seen the movie Overlords of the UFO?
+Yes. I have two questions. Have either of you seen the movie Overlords of the UFO?
 
 [01:11:45] Linda Moulton Howe:  
 No.

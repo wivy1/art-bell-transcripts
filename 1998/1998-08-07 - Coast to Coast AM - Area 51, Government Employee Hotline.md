@@ -145,7 +145,13 @@ Now you're not necessarily with me because I didn't say that's where I was. I sa
 Well,
 
 [00:13:13] Art Bell:  
-That is an important distinction. And I think it's indeed possible. Now, as you may have heard, I had my own sighting of a triangular craft that came 150 feet over my head, just on a night like this when the moon was just about full, blotted the moon, stars. This was a craft that defied gravity, without question. And so either we have many generations of aircraft development that we know nothing about. That's a big story. If we have anti-gravity,
+That is an important distinction.
+
+[00:13:14] Caller 1:  
+What I believe. Okay.
+
+[00:13:16] Art Bell:  
+And I think it's indeed possible. Now, as you may have heard, I had my own sighting of a triangular craft that came 150 feet over my head, just on a night like this when the moon was just about full, blotted the moon, stars. This was a craft that defied gravity, without question. And so either we have many generations of aircraft development that we know nothing about. That's a big story. If we have anti-gravity,
 
 [00:13:46] Caller 1:  
 Anti-gravity, yeah.
@@ -529,7 +535,19 @@ Yes, and then we hit a paved road, and it was real smooth. Then I remember them 
 Yes.
 
 [00:23:29] Caller 4:  
-And I was taken to a room, no windows, nothing. This is a single desk and two chairs. And there was two guards at the door, two at the back of the room, and two behind me. Right. And there was a man. I don't know if he was like in charge of everything there, but he was asking me questions: why I was there, who I worked for, and all this.
+And I was taken to a room, no windows, nothing. This is a single desk and two chairs. And there was two guards at the door, two at the back of the room,
+
+[00:23:42] Art Bell:  
+Yes.
+
+[00:23:43] Caller 4:  
+And two behind me.
+
+[00:23:44] Art Bell:  
+Right.
+
+[00:23:45] Caller 4:  
+And there was a man. I don't know if he was like in charge of everything there, but he was asking me questions: why I was there, who I worked for, and all this.
 
 [00:23:56] Art Bell:  
 Who you worked for?
@@ -787,7 +805,13 @@ They knew the F-18s and these two other aircraft and the 14s had left and they j
 What's it like riding in an aircraft like that?
 
 [00:31:43] Caller 5:  
-I've flown so many, Art. It's just like riding in another airplane, and it's just some weird stuff out there. Well, one of these days, maybe it'll all come to light.
+I've flown so many, Art. It's just like riding in another airplane, and it's just some weird stuff out there.
+
+[00:31:51] Art Bell:  
+Mm-hmm. Well,
+
+[00:31:53] Caller 5:  
+One of these days, maybe it'll all come to light.
 
 [00:31:56] Art Bell:  
 Perhaps so. One of these days, maybe it will. All right. Thanks a million.

@@ -1382,7 +1382,13 @@ All right.
 Please.
 
 [00:54:41] Art Bell:  
-All right. I want to additionally inform you that Dr. Steven Greer of CSETI and a man named Dr. Stanton Friedman, who's a nuclear physicist, into this sort of thing, both would like to contact you, and also Linda Moulton Howe, Linda Moulton Howe as well. You may have heard her on my show. They all would like to speak to you, and I have, of course, your cell phone. So, with your permission, I will.
+All right. I want to additionally inform you that Dr. Steven Greer of CSETI and a man named Dr. Stanton Friedman, who's a nuclear physicist, into this sort of thing, both would like to contact you, and also-
+
+[00:54:57] Deek Richards:  
+You have my permission to give my number.
+
+[00:54:58] Art Bell:  
+Also Linda Moulton Howe, Linda Moulton Howe as well. You may have heard her on my show. They all would like to speak to you, and I have, of course, your cell phone. So, with your permission, I will.
 
 [00:55:08] Deek Richards:  
 Well, currently, right now, I'm with the Department of the Interior in the state of Maine, and I'm down going down to North Carolina to get some largemouth bass to introduce them to some of the lakes up there, because we have a very poor largemouth bass.

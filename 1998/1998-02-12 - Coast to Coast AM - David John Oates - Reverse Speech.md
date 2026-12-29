@@ -263,16 +263,16 @@ Something. It almost sounded like hammering it. Something hammering it.
 Exactly correct. It says evil lips are hammering it. So she actually believes her statement about vast right-wing conspiracy.
 
 [00:21:41] Art Bell:  
-Evil lips are hammering it. Let's hear it again. Let's run it again.
+Evil lips are hammering it. Let's hear it again.
 
 [00:21:43] David John Oates:  
-Evil lips are hammering it.
+Let's run it again. Evil lips are hammering it.
 
 [00:21:44] Art Bell:  
 Oh yeah.
 
 [00:21:46] David John Oates:  
-Hammering it. Hammering it. So there you go. No prompting, and you heard it.
+Evil lips are hammering it. Evil lips are hammering it. So there you go. No prompting, and you heard it.
 
 [00:21:52] Art Bell:  
 Yeah, but let's think about what it says for a second. Evil lips are hammering it now. Hammering it. That might indicate that she's in effect validating that there's something there, and it's getting hammered and hammered and hammered. That's the way I would interpret that.

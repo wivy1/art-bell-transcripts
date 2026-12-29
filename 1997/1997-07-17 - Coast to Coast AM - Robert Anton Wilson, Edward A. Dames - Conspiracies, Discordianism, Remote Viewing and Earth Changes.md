@@ -1558,7 +1558,13 @@ And then last night, and one time during that time, you were saying that you sai
 Yes.
 
 [01:45:10] Caller 21 (Marianne):  
-And when you were asking Evelyn about this situation, I completely disagree with the advice she gave you. So I just like to express that to you.
+And when you were asking Evelyn-
+
+[01:45:12] Art Bell:  
+Paglini, yes.
+
+[01:45:13] Caller 21 (Marianne):  
+About this situation, I completely disagree with the advice she gave you. So I just like to express that to you.
 
 [01:45:21] Art Bell:  
 What do you disagree with?
@@ -1726,10 +1732,10 @@ Oh, have you?
 Oh, there's. Hey, there are so many aliens out there. And they have called in.
 
 [01:52:39] Caller 23 (Paula):  
-Oh. Okay. Well, the other thing I wanted to say about David Oates is, I think it would be great if everybody just flooded the Boulder Police Department with requests that they get him on the case because if they did, it would get into the major media about reverse speech and then maybe they'd have like on CNN we. The
+Oh. Okay. Well, the other thing I wanted to say about David Oates is, I think it would be great if everybody just flooded the Boulder Police Department with requests that they get him on the case because if they did, it would get into the major media about reverse speech and then maybe they'd have like on CNN, we can reverse-
 
 [01:52:57] Art Bell:  
-Ramsey. You're talking about the Ramsey case, right?
+The Ramsey- You're talking about the Ramsey case, right?
 
 [01:52:59] Caller 23 (Paula):  
 Right. I mean, because that would get everyone's attention to reverse speech, like springboarded into the major media's attention. If they brought David Oates in to review the tapes, and you know they report everybody that get on the case, like Dr. Henry Lee and all that.

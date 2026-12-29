@@ -974,7 +974,13 @@ Right.
 That you ran into a board of directors full of fundamentalists, and that's just a guess.
 
 [01:02:15] John McKinnon:  
-Well, I just you know I just can't you know all I can say is I really enjoyed your show and the general population the general community it. Incredibly, incredibly supportive of me.
+Well, I just you know I just can't you know all I can say is I really enjoyed your show and the general population the general community-
+
+[01:02:26] Art Bell:  
+Enjoyed it.
+
+[01:02:26] John McKinnon:  
+Been incredibly, incredibly supportive of me.
 
 [01:02:30] Art Bell:  
 All right, John. Maybe there's some people that know about this. If there are, I sure would like to hear from them. Hold on, John. Our East of the Rockies line is 1-800-825-5033. Particularly if you're aware of this situation. John McKinnon is my guest.
@@ -1136,7 +1142,13 @@ Imagine if you had done a story on that, John.
 Oh well, that would have. I would have been run out of town.
 
 [01:13:35] Art Bell:  
-And you have not yet been run out of town, I take it.
+And you-
+
+[01:13:36] John McKinnon:  
+I wouldn't be living here now.
+
+[01:13:37] Art Bell:  
+You have not yet been run out of town, I take it.
 
 [01:13:39] John McKinnon:  
 Well, I really don't go out anywhere anymore.
@@ -3537,7 +3549,13 @@ And last year in '96 on Easter Sunday, my friend and I we were getting ready to 
 Yep.
 
 [03:05:11] Caller 49:  
-And these things were shooting out of the bottom. It was like an upside down triangle. And so he ran upstairs and he got the neighbors. So we have somebody else to see it. I hear that. These things just shooting out of like what we thought was a star, but it was in the shape of a triangle and it was like toward the northeast.
+And these things were shooting out of the bottom. It was like an upside down triangle. And so he ran upstairs and he got the neighbors. So we have somebody else to see it.
+
+[03:05:22] Art Bell:  
+I hear that.
+
+[03:05:22] Caller 49:  
+And we watched these things just shooting out of like what we thought was a star, but it was in the shape of a triangle and it was like toward the northeast.
 
 [03:05:31] Art Bell:  
 No, I understand. I appreciate your report. That's what you want to do is try and get somebody else to verify it. I don't think I would have gone on the air tonight or the first time for that matter if my wife had not been there, you know, to back me up. I just wouldn't do it. And what I'm hoping now is that somebody got some video or a good photograph of what I saw yesterday. Believe me, I'll know it if I see it. And one last time, this is the big opportunity. Since our second printing is here, if you want a copy of my book, *The Quickening*, autograph copy that is, you should order soon, or as soon as you can get in. And if you cannot get in tonight because we're just starting all this out again, continue to try during the day, and you will eventually get through. I'm Art Bell.

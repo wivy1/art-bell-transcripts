@@ -248,7 +248,13 @@ But not very far out of it.
 Were you? I mean, were you in business? Have you gone into the product?
 
 [00:19:09] Dannion Brinkley:  
-Oh yeah. I was in business. I mean, I worked, and I was in a family business, and I had an antique car business, and all the things that they would create to create covers for you. And you just tended business, you know. You never knew one month to another month what it would be, but you just did your part, and they paid you your money, and you came on and went on about your business, observe something every day, but it was going on all the time because I ended up working central and South America, and that would be because I could leave quickly from this area, get there, and get back in a matter of time that would not be so obvious. And you know, the government intertwines with so much other stuff. And so I've been in Nicaragua because I knew that the Somoza the Anastasio Somoza regime was going to collapse. And so what we do is send a team in, and you would determine how to destroy the economic and social base, train railroad systems, sure power systems, sure. Because then you create a civil war, and from that civil war, you can put a junta in, or you can go in to stabilize the Americas under the Monroe Doctrine, like we did in Nicaragua, dealing with the Sandinistas were communists, and we would go in. And I've been down there.
+Oh yeah. I was in business. I mean, I worked, and I was in a family business, and I had an antique car business, and all the things that they would create to create covers for you. And you just tended business, you know. You never knew one month to another month what it would be, but you just did your part, and they paid you your money, and you came on and went on about your business.
+
+[00:19:30] Art Bell:  
+Sure.
+
+[00:19:30] Dannion Brinkley:  
+It wasn't something every day, but it was going on all the time because I ended up working central and South America, and that would be because I could leave quickly from this area, get there, and get back in a matter of time that would not be so obvious. And you know, the government intertwines with so much other stuff. And so I've been in Nicaragua because I knew that the Somoza the Anastasio Somoza regime was going to collapse. And so what we do is send a team in, and you would determine how to destroy the economic and social base, train railroad systems, sure power systems, sure. Because then you create a civil war, and from that civil war, you can put a junta in, or you can go in to stabilize the Americas under the Monroe Doctrine, like we did in Nicaragua, dealing with the Sandinistas were communists, and we would go in. And I've been down there.
 
 [00:20:19] Art Bell:  
 I'm curious. We rarely talk of such things, but I debated my way through those times on the air, Dannion. What was your view with regard to the Sandinistas?
@@ -641,7 +647,13 @@ Yeah,
 And you can feel the direct results of your interaction between you and that person, then as you look at any situation, you look at it differently.
 
 [01:14:17] Art Bell:  
-That's a terrifying thought. No, but all of us, Dannion. We have things that we have done to people. I wrote of that in my first book. You know, I know I have. When I was younger, I did some things that I'm not all proud of, to other people. And to imagine to have to live that from their perspective, I don't think I'd be looking forward to that.
+That's a terrifying thought. I mean, because-
+
+[01:14:18] Dannion Brinkley:  
+Oh, but-
+
+[01:14:19] Art Bell:  
+All of us, all of us, Dannion. We have things that we have done to people. I wrote of that in my first book. You know, I know I have. When I was younger, I did some things that I'm not all proud of, to other people. And to imagine to have to live that from their perspective, I don't think I'd be looking forward to that.
 
 [01:14:40] Dannion Brinkley:  
 Doesn't matter, Art. This is how it works.
@@ -2008,7 +2020,7 @@ Right. I'm terribly sorry. I wanted to tell you too that we love you and we have
 Well, thank you.
 
 [04:09:13] Caller 6:  
-And Dannion, I in 1971, July 31st, I had a really strange incident happen to me-a boating accident-and was thrown out of the raft of the Kern River, pinned against a tree man abutment, and my life jacket was also held down by a tree. And water was pouring in my mouth. I nearly died. And the next thing I know, I turned into a fish. This is the weirdest thing that has happened. And the hole underneath of the river lit up, and somehow I wiggled out of my jacket and they picked me up three miles down the river, green and dead, and I was revived. I've had some incredible experiences since then, being extremely sensitive, making me very aware of my surroundings, my people, my family. And I see now to want to help people and reach out and see if I can't relieve some of their stress and pain in situations like you were talking about.
+And Dannion, I in 1971, July 31st, I had a really strange incident happen to me-a boating accident-and was thrown out of the raft at the Kern River, pinned against a cement abutment, and my life jacket was also held down by a tree. And water was pouring in my mouth. I knew I was dead. And the next thing I know, I turned into a fish. This is the weirdest thing that has happened. And the hole underneath of the river lit up, and somehow I wiggled out of my jacket and they picked me up three miles down the river, green and dead, and I was revived. I've had some incredible experiences since then, being extremely sensitive, making me very aware of my surroundings, my people, my family. And I see now to want to help people and reach out and see if I can't relieve some of their stress and pain in situations like you were talking about.
 
 [04:10:19] Dannion Brinkley:  
 I think that's wonderful. I don't know about you turning into a fish.

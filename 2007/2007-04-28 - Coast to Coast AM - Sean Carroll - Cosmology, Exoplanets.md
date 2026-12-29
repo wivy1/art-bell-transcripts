@@ -175,7 +175,13 @@ No, I haven't. I'm not on the computer. I would like to see it, though.
 Yes, you would.
 
 [00:27:17] Caller 3:  
-Yes, sir. Art, several weeks ago, you'd posed the question: Does evil exist outside of us, or does it exist only within us? Does it exist outside of us as a separate entity?
+Yes, sir. Art, several weeks ago, you'd posed the question: Does evil exist outside of us, or does it exist only within us?
+
+[00:27:27] Art Bell:  
+That's right.
+
+[00:27:27] Caller 3:  
+Does it exist outside of us as a separate entity?
 
 [00:27:30] Art Bell:  
 That's right.
@@ -753,7 +759,13 @@ So I'm very optimistic.
 Is it possible, doctor, that if we understood what happened at the Big Bang, that we might be able to recreate it?
 
 [01:16:38] Sean Carroll:  
-Many things are possible, including that. I wouldn't bet on that in the next 50 years. But one of the so let me just emphasize one very, very important thing that even a lot of physicists don't quite appreciate, which is that one of the corollaries, one of the consequences of Einstein's theory of general relativity, is that you can make something from nothing. That you can make energy as the universe expands. If you think about it, I was telling you before that the energy of empty space is a constant amount per cubic centimeter, but the number of cubic centimeters is getting bigger as the universe expands. So the idea of creating within the palm of your hand an entire universe might seem outlandish and is outlandish, but it doesn't necessarily violate the laws of physics. And people, very respectable people at very respectable institutions, write papers like "How to Create a Universe in a Laboratory."
+Many things are possible, including that.
+
+[01:16:43] Art Bell:  
+Yes.
+
+[01:16:43] Sean Carroll:  
+I wouldn't bet on that in the next 50 years. But one of the so let me just emphasize one very, very important thing that even a lot of physicists don't quite appreciate, which is that one of the corollaries, one of the consequences of Einstein's theory of general relativity, is that you can make something from nothing. That you can make energy as the universe expands. If you think about it, I was telling you before that the energy of empty space is a constant amount per cubic centimeter, but the number of cubic centimeters is getting bigger as the universe expands. So the idea of creating within the palm of your hand an entire universe might seem outlandish and is outlandish, but it doesn't necessarily violate the laws of physics. And people, very respectable people at very respectable institutions, write papers like "How to Create a Universe in a Laboratory."
 
 [01:17:40] Art Bell:  
 Yes. Well, if it happened once and we come to an understanding of how it occurred, then it's reasonable to speculate.

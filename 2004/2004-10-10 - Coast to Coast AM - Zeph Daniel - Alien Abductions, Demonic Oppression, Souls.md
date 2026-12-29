@@ -178,7 +178,13 @@ Just wondering about that.
 All right, take care. I'm sorry that should have, of course, stuck out in my mind. But I do get a lot of things, you know, like that, and I would not necessarily have said, "My God, we better save this skyscraper." Tens of the hundreds of thousands of faxes. Finally, the computer came along and email. Thank God. And speaking of that, if you would like to get hold of me, there are two ways to do it. I am Art Bell. A R T B E L L at `mindspring.com`. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Ah, west of the Rockies, you're on the air. Hi.
 
 [00:32:11] Caller 6:  
-Hey, Mr. Bell. Yes. Yeah, it's coming about that feminization of the genes and hormones.
+Hey, Mr. Bell.
+
+[00:32:12] Art Bell:  
+Yes.
+
+[00:32:13] Caller 6:  
+Yeah, I was calling about that femaleization of the genes and hormones and stuff.
 
 [00:32:18] Art Bell:  
 Feminization, yes.
@@ -220,10 +226,10 @@ Yeah.
 And that I collect and read nearly every weekend. These are getting more serious and more serious and more serious every week I'm here. The feminization of mammals and birds and dolphins and you know the killer flu stuff we're experimenting with and my God, what's going on in the world right now?
 
 [00:33:40] Caller 6:  
-Yeah. Well, just kick it around and I don't know. It might not be such a bad place if we weren't around for a while. And all right.
+Yeah. Well, just kick it around and I don't know. It might not be such a bad place if we weren't around for a while. And- All right. Well, thank you, Art.
 
-[00:33:52] Art Bell:  
-Well, thank you. Right. Thank you, sir. Have a cheery morning. Might not be such a bad place if we weren't around, huh? Huh. I have to think about that a little bit. I'm not sure what all this is working toward, but the quickening is well underway. Well underway, isn't it? In every aspect in which I originally called this the quickening, it's well underway. East of the Rockies, you're on the air. Hello.
+[00:33:53] Art Bell:  
+All right. Right. Thank you, sir. Have a cheery morning. Might not be such a bad place if we weren't around, huh? Huh. I have to think about that a little bit. I'm not sure what all this is working toward, but the quickening is well underway. Well underway, isn't it? In every aspect in which I originally called this the quickening, it's well underway. East of the Rockies, you're on the air. Hello.
 
 [00:34:25] Caller 7:  
 Hi, Mr. Bell.

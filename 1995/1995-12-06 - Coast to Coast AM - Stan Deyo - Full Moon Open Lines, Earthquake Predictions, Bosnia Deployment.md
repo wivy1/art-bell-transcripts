@@ -89,7 +89,13 @@ All right, sir. Thank you. A lot of people were really fascinated with that, and
 Sunday, December 24th, in other words, Christmas Eve. Dreamland will re-air the Whitley Strieber program. So Whitley Strieber on Sunday, December 24th. On Coast to Coast AM Monday, Christmas night or Christmas day, if you will, I'll be off. We will air re-air the interview we did with Harry Browne, the Libertarian Party hopeful. Dreamland Sunday, December 31st, the following week, we will re-air the show we did on dreams with Dr. Gillian Holloway. Then Coast to Coast Monday, New Year's Day. Again, I am off, and we will re-air the show with Wayne Green that so many of you wanted to hear. So that is the schedule for me through the holidays. I work most holidays, with the exception of Christmas and New Year's, and I get a three-day holiday each one of those weeks. And I am looking forward to it, assuming Nevada remains planted in roughly the same area it is now. Wildcard line, you're on the air. Hi. Hello. Goodbye. First-time caller line, you're on the air. Good morning. Hello.
 
 [00:25:58] Caller 2:  
-Hi, Art. Hello. Hey, this is really great to talk to you. Just gotta say that I love you, and you're really hot, man. We just love the hell out of you.
+Hi, Art.
+
+[00:25:59] Art Bell:  
+Hello.
+
+[00:25:59] Caller 2:  
+Hey, this is really great to talk to you. Just gotta say that I love you, and you're really hot, man. We just love the hell out of you.
 
 [00:26:07] Art Bell:  
 Where are you?
@@ -287,7 +293,13 @@ Hi, Art. How are you doing today?
 All right. Where are you?
 
 [00:39:52] Caller 6 (Steve):  
-In Seattle. Yes, sir. This is Steve, the programmer up here, and I have a quickening report for you.
+In Seattle.
+
+[00:39:53] Art Bell:  
+Yes, sir.
+
+[00:39:54] Caller 6 (Steve):  
+This is Steve, the programmer up here, and I have a quickening report for you.
 
 [00:40:00] Art Bell:  
 Okay.
@@ -1081,10 +1093,10 @@ Oh, thank you. What Doc does is, and he's told me, he goes to a line of phone bo
 Yeah, Art.
 
 [01:34:38] Art Bell:  
-Yeah, sir. Turn your radio off, please. Okay.
+Yeah, sir. Turn your radio off, please.
 
-[01:34:43] Caller 20:  
-Yeah, talk about Bosnia.
+[01:34:42] Caller 20:  
+Okay. Yeah, talk about Bosnia.
 
 [01:34:45] Art Bell:  
 Yes.

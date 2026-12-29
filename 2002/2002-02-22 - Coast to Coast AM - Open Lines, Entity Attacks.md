@@ -361,7 +361,19 @@ Hello.
 Hello.
 
 [00:39:24] Caller 6:  
-Hello. Hello. Hello. I guess I'm off the line again.
+Hello.
+
+[00:39:24] Art Bell:  
+Hello.
+
+[00:39:26] Caller 6:  
+Hello.
+
+[00:39:27] Art Bell:  
+Hello.
+
+[00:39:29] Caller 6:  
+I guess I'm off the line again.
 
 [00:39:31] Art Bell:  
 No, you're on the line. You know what? I got a feeling this guy can't hear me. Can you hear me? He can't hear me. Oh. Now let me think. What could be causing this? Obviously, my callers cannot hear me. And interestingly, I see something that is not lighting up that should be lighting up. I see a unit down here that is not lighting up the way it's supposed to, indicating it's probably not working. This is not good. This would mean I couldn't take phone calls. This is really bad. Now, I'll tell you what I think I'm going to do. I'm going to make a modification as you listen. Pull an equipment rack out here, and I'm going to actually see if there's something askew with this unit, and for some reason it's not allowing calls to come in. That would be-that's very bad news, you know. When you do a talk show, you-you really have to be able to talk to your callers, or you don't have a talk show. That was an interesting sound. Now, we'll try putting this back together again. There we go. Put the rack back in place. This is the advantage of being your own engineer to some degree. Now, this is no guarantee whatsoever that it is fixed, of course. But at least I gave it a good jog. Looks like all the lines have discombobulated. Well, let me try and answer one. See what happens. Wildcard line, you're on the air. Maybe. Hello there. Hello there. Are you there? Oh, this is a bummer. Yeah. See, the person's on the other end of the line. They just can't hear a word I'm saying. Let's see here. What else could it be? Obviously, we're not getting any audio from my voice down the line. No audio whatsoever. Normally, I should be seeing a nice little light, which would be. Let's try a couple of things and check these buttons. See if they're all in order, and we can try answering again. Wildcard line, you're on the air. Hello.
@@ -1441,7 +1453,13 @@ Boy, I'll tell you, they did a circle eight one night or one day over there. Ove
 These are human footprints with a shoe.
 
 [01:28:02] Caller 17 (Dan):  
-Yeah, it's like an old lady's, well, a lady's overshoe. Oh, oh. You know, kind of. You could tell it wasn't a bear. It wasn't a man's.
+Yeah, it's like an old lady's, well, a lady's overshoe.
+
+[01:28:06] Art Bell:  
+Oh, oh, okay.
+
+[01:28:06] Caller 17 (Dan):  
+You know, kind of. You could tell it wasn't a bear. It wasn't a man's.
 
 [01:28:09] Art Bell:  
 Right. Okay.
@@ -1954,10 +1972,22 @@ Yeah.
 Yes, and you're making me an insomniac. I can never get to bed until you're off the air most of the time.
 
 [01:45:31] Art Bell:  
-No, that'd be let's see, about five o'clock back there. Right, right.
+No, that'd be let's see, about-
+
+[01:45:33] Caller 22:  
+Five a.m.
+
+[01:45:34] Art Bell:  
+Five, five, five o'clock back there. Hmm.
+
+[01:45:35] Caller 22:  
+Right, right.
+
+[01:45:36] Art Bell:  
+Yes.
 
 [01:45:37] Caller 22:  
-Yes. Yes, I wanted to tell you that I have experienced ghosts and that I have proof that they really do exist.
+Yes, I wanted to tell you that I have experienced ghosts and that I have proof that they really do exist.
 
 [01:45:45] Art Bell:  
 Oh, now that's quite a statement.

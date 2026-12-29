@@ -810,7 +810,13 @@ Well, it goes back to the civil what I call my civil engineering person, without
 Right.
 
 [01:01:11] Robert Collins:  
-He and I started working together about 1993. It was about it was over a 10-year effort on our parts, and then we took information from the sources. Like Ernie provided a lot of information, and Rick Doty provided a lot of information, and we took their information plus what we got out of the drawings, and we were able to fit that fit all that source information with what was in the drawings, and so we could match up with what they were saying with what we found.
+He and I started working together about 1993. It was about it was over a 10-year effort on our parts, and then we took information from the sources. Like Ernie provided a lot of information, and Rick Doty provided a lot of information, and we took their information plus what we got out of the drawings, and we were able to fit that fit all that source information with what was in the drawings.
+
+[01:01:40] Art Bell:  
+Right.
+
+[01:01:40] Robert Collins:  
+And so we could match up with what they were saying with what we found.
 
 [01:01:46] Art Bell:  
 And was he still active duty?
@@ -1254,10 +1260,10 @@ And the FBI went to him about you,
 Right. He tells me that they wanted the FBI that the FBI wanted him to spy on me, so he wasn't willing to do that. So he told me about it.
 
 [01:27:58] Art Bell:  
-And what exactly did they want?
+And what exactly did they want him to-
 
 [01:28:01] Robert Collins:  
-Because of these documents that are in the book, and Rick Doty's warned me a couple times about the FBI coming to visit me, and they have never come, even though I've doors open and they can come anytime.
+Because of these, because of these documents that are in the book, and Rick Doty's warned me a couple times about the FBI coming to visit me, and they have never come, even though I've doors open and they can come anytime.
 
 [01:28:14] Art Bell:  
 Did were you the only author of this book, or did you have a co-author, Robert?
@@ -1656,7 +1662,13 @@ Ah, yeah.
 Okay, RF energy would begin to act on that conductive water; it would heat it. What it would do to anything, what it would do beyond that, I have no idea. But it would seem an indirect and inefficient way of producing energy. What did he say occurred?
 
 [01:51:15] Caller 20 (Mark):  
-Well, you actually can see the video on the thing, and he adds a little bit of salt to this water, and it turns, and then a flame starts, and they actually power a little steam engine off of that flame. And apparently, this guy made this machine out of pots and pans, out of his wife's cupboard, plus other stuff.
+Well, you actually can see the video on the thing, and he adds a little bit of salt to this water.
+
+[01:51:22] Art Bell:  
+Right.
+
+[01:51:22] Caller 20 (Mark):  
+And it turns, and then a flame starts, and they actually power a little steam engine off of that flame. And apparently, this guy made this machine out of pots and pans, out of his wife's cupboard, plus other stuff.
 
 [01:51:37] Art Bell:  
 Okay, well, you know, it makes sense. Thank you for the call, and I'll look into it. You're not the first person to mention that radiofrequency energy would definitely transfer to water with salt in it. Now it's hard to imagine a flame, but whatever energy would be produced by that heated water, unless there was some reaction, you know, some sort of fusion type reaction that was initiated, which one can imagine. It would seem very inefficient because whatever heat came out of that water, even with flame, unless it was an ongoing fusion type reaction, would be very inefficient. You'd have to use large amounts of RF, which would take a large amount of energy to heat that water. But maybe there was a fusion type reaction going on beyond that. Wildcard line, you're on the air. Hello.
@@ -2010,7 +2022,13 @@ Yes, Art.
 Yes, sir.
 
 [02:09:18] Caller 30:  
-Pleasure to speak with you. You were asking about why we're in Iraq. I agree with you. We are there to stay, but I think we're there to stay to try to influence some have some kind of influence over the oil.
+Pleasure to speak with you. You were asking about why we're in Iraq.
+
+[02:09:23] Art Bell:  
+Mm-hmm.
+
+[02:09:24] Caller 30:  
+I agree with you. We are there to stay, but I think we're there to stay to try to influence some have some kind of influence over the oil.
 
 [02:09:34] Art Bell:  
 You bet.

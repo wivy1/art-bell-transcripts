@@ -887,7 +887,10 @@ There's not going to be time for this.
 Of his painting.
 
 [00:42:02] Art Bell:  
-Let's just suffice to say, people can go up and read it, and Wayne will go up and read it, and then I'm going to have Wayne on separately, and I'm going to have you on separately very soon, Richard, and we'll have lots more time to do all of this. I want to thank both of you for. You do agree on one point at least, gentlemen. Say good night. Good night, Wayne.
+Let's just suffice to say, people can go up and read it, and Wayne will go up and read it, and then I'm going to have Wayne on separately, and I'm going to have you on separately very soon, Richard, and we'll have lots more time to do all of this. I want to thank both of you for. You do agree on one point at least, gentlemen. Say good night.
+
+[00:42:19] Richard C. Hoagland:  
+Good night, Wayne.
 
 [00:42:20] Wayne Green:  
 Good night, Art. Glad you're back.

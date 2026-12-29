@@ -644,7 +644,13 @@ That sounds like an advertisement for the new Jack Kevorkian Jado assist suicide
 All right, thanks. By the way, that that story about the Chevy with the Jado attached to it is now up on the internet on my web page. And by the way, the Report on the materials from Roswell. I intend replay. We had it on Dreamland Sunday, and Linda Moulton Howe gave us a detailed preliminary report on the materials, and I'm going to replay that at the top of this next hour. That I've got a second letter from the man who sent the materials. That letter is also now on my web page. There's a lot of stuff up there on my web page. If you want to go take a look, it is `www.artbell.com`. The cat scream is up there now as a wave file, and so you can do as I do and have that cat scream when you come and go from Windows if you use a computer. And I'm telling you, drive the cats in your house absolutely crackers. First-time caller line, you're on the air. Hello.
 
 [00:56:28] Caller 16 (Chris):  
-Hello. Yes. Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
+Hello.
+
+[00:56:29] Art Bell:  
+Yes.
+
+[00:56:30] Caller 16 (Chris):  
+Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
 
 [00:57:07] Art Bell:  
 Well, slow down. Slow down. Yeah, yeah, yeah. Slow down. The system kind of sucks, and we need to create a whole new system. What do you have in mind?

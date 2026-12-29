@@ -629,7 +629,13 @@ All right, Doctor, you promised two hours. You gave it to us. That's it.
 Thank you so much for having me, Art.
 
 [01:24:12] Art Bell:  
-Doctor Greer. Good night. Good night. Take care, my friend. We'll be right back. Open lines directly ahead. You may have comment on everything you've just heard. I'm Art Bell.
+Doctor Greer. Good night.
+
+[01:24:14] Steven M. Greer:  
+Good night.
+
+[01:24:14] Art Bell:  
+Take care, my friend. We'll be right back. Open lines directly ahead. You may have comment on everything you've just heard. I'm Art Bell.
 
 [01:24:35] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -770,7 +776,13 @@ All right, that's all I wanted to say, and thank you very much.
 Thank you, sir, and thank you for saying it. There you go. He's right about that. The way to, and you know, if you get an email from a friend, you're not going to delete that, right? You're going to read it, and if it is sincere and it's really somebody you know, why you are likely to act. So it certainly is a good way to get the word around. No question about that. East of the Rockies, you're on the air. Good morning.
 
 [01:33:46] Caller 3:  
-Hello. Hello. Hey, Art.
+Hello.
+
+[01:33:46] Art Bell:  
+Hello.
+
+[01:33:47] Caller 3:  
+Hey, Art.
 
 [01:33:48] Art Bell:  
 Yes.
@@ -1022,7 +1034,7 @@ Anyway, ah, question. Have you ever got your Tool CD?
 Oh yes, I have the Tool CD. Sure.
 
 [01:44:06] Caller 7:  
-Ah, it's been off your mind for target practice.
+I was gonna offer you mine for target practice.
 
 [01:44:08] Art Bell:  
 No. Oh, you don't like it, huh?
@@ -2414,7 +2426,13 @@ I know I did.
 All right, thank you very much. I highly appreciate that. Ah, the rumors that abound. I have been killed off on the internet countless times, countless times. Just laid out on a slab, countless times. First-time caller line, you're on the air. Hello.
 
 [02:55:47] Caller 24 (David):  
-Hello. Hello. Hey, hi. My name's David from Gardnerville, Nevada.
+Hello.
+
+[02:55:47] Art Bell:  
+Hello.
+
+[02:55:48] Caller 24 (David):  
+Hey, hi. My name's David from Gardnerville, Nevada.
 
 [02:55:51] Art Bell:  
 Hi, David.
@@ -2945,7 +2963,13 @@ Yes.
 And well, these two little old tabbies showed up on my front porch. One of them had a short tail.
 
 [03:22:23] Art Bell:  
-Yeah. Well, the universe arranged that for you, sir. Yeah. It knew that you were in need of animal company.
+Yeah. Well, the universe arranged that for you, sir.
+
+[03:22:26] Caller 33:  
+Yeah. Well—
+
+[03:22:26] Art Bell:  
+It knew that you were in need of animal company.
 
 [03:22:34] Caller 33:  
 When I used to go hunting,
@@ -3029,10 +3053,16 @@ Yeah.
 Percentages of misery equals percentage of luxury.
 
 [03:24:38] Art Bell:  
-They used to keep the misery index. Remember that? Yeah.
+They used to keep the misery index. Remember that?
 
 [03:24:40] Caller 34 (John):  
-Carter years. Yeah.
+Yeah.
+
+[03:24:40] Art Bell:  
+Carter years.
+
+[03:24:41] Caller 34 (John):  
+Yeah.
 
 [03:24:42] Art Bell:  
 Maybe we ought to start that up again.

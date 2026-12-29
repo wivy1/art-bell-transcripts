@@ -674,10 +674,16 @@ And connected to Egypt.
 Now, Richard, here is another place where I've got to stop you, and I've got to ask you, and I'll do this the most in the most gentle way that I can think to do it. I'm going to Egypt October 1st. I have been looking forward to going to Egypt. I'm going to Giza. I'm going to see the pyramids. Maybe. Now you and I have talked about some things, and we know what's going on in Egypt. And I'm not sure the time is proper for us to tell everybody what's going on in Egypt, but it is so serious that I might have to stay on the ship.
 
 [00:52:17] Richard C. Hoagland:  
-Well, let me tell you what. Exactly, it might not be a bad idea.
+Well, let me tell you what.
+
+[00:52:17] Art Bell:  
+I might not be able to go ashore.
+
+[00:52:18] Richard C. Hoagland:  
+Yeah, yeah. Exactly, it might not be a bad idea, yes.
 
 [00:52:22] Art Bell:  
-Yes. Yeah.
+Yeah.
 
 [00:52:22] Richard C. Hoagland:  
 Now we're slightly overstating this. All right.
@@ -2297,13 +2303,25 @@ All right. Well, what I would suggest is that you fax Richard or contact Richard
 Absolutely. My fax number is 201-271-1703.
 
 [02:50:50] Art Bell:  
-All right. West of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hi. Where are you?
+All right. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+
+[02:50:54] Caller 10 (Stephen):  
+Hi.
+
+[02:50:55] Art Bell:  
+Where are you?
 
 [02:50:56] Caller 10 (Stephen):  
 I'm in Victoria.
 
 [02:50:57] Art Bell:  
-All right, Stephen. Yes.
+All right.
+
+[02:50:57] Caller 10 (Stephen):  
+Stephen.
+
+[02:50:58] Art Bell:  
+Yes.
 
 [02:51:00] Caller 10 (Stephen):  
 Quickly, I might as well run through all this. I think that Richard might be able to find something with. There's apparently there's one scripture in the Bible about when the lion lays down with the lamb, and if it's constellation, he might find some answers there. And with regards to NASA, apparently when Avro Arrow, the company in Canada, was shut down by Diefenbaker, most of those people were moved to NASA, and there might be a trail worth following back from their timeframes and everything else. And I was just wondering if that quite possibly could tie in with the assassination of John F. Kennedy and the time release of the files when they were going to have them finally released. I think it was supposed to be 2025 or something like that.
@@ -2536,7 +2554,13 @@ Yeah, that's what's going through my mind as well.
 You know, by the way, that Albert Pike, who was the founder of kind of the American version of Masonry, lived for a long time in Little Rock, Arkansas. You knew that, right?
 
 [03:09:18] Art Bell:  
-No, I'm not aware of that. No, I wasn't either.
+No, I didn't-
+
+[03:09:18] Caller 12:  
+No, I'm not aware of that.
+
+[03:09:20] Art Bell:  
+No, I wasn't either.
 
 [03:09:21] Richard C. Hoagland:  
 And there's a certain president who lived and worked in Little Rock.

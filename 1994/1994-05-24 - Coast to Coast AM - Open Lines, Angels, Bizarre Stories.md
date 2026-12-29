@@ -2827,13 +2827,13 @@ I think that arguing about this one scene is not really productive. I think that
 Right. Well, can I make a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.
 
 [02:33:51] Art Bell:  
-I want to see this.
+I want to see this other-
 
 [02:33:52] Caller 31:  
 Give them an idea of what's there.
 
 [02:33:53] Art Bell:  
-All right, sir. Thank you. I want to see the rest of the tape. That's what I want to see. I want to get a copy of the rest of the tape, and so if it exists, and if the wallboard is clearly hanging on the tank as it pulls back, I want a copy of that, and then I will comment. On the first-time caller line, you're on the air. Hello.
+Yeah, yeah. All right, sir. Thank you. I want to see the rest of the tape. That's what I want to see. I want to get a copy of the rest of the tape, and so if it exists, and if the wallboard is clearly hanging on the tank as it pulls back, I want a copy of that, and then I will comment. On the first-time caller line, you're on the air. Hello.
 
 [02:34:13] Caller 32:  
 Yes, sir. I'm calling from Washington.

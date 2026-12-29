@@ -167,7 +167,13 @@ Oh, I believe we told them that as well.
 Well, that's right. I understand that, but I know that for sure. I can document that Israel did.
 
 [00:16:39] Art Bell:  
-I'm sure Israel did. Look, I want. Let me ask you this again. A lot of the symptoms are non-specific. A lot of the diseases that you talked about are, you know, that's what's making this hard, is that there is no exact disease, and that makes me wonder. Some of the symptoms that are talked about, you talked about numbness, night sweats, typical, right? Loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?
+I'm sure Israel did. Look, I want. Let me ask you this again. A lot of the symptoms are non-specific. A lot of the diseases that you talked about are, you know, that's what's making this hard, is that there is no exact disease, and that makes me wonder. Some of the symptoms that are talked about, you talked about numbness, night sweats, typical, right?
+
+[00:17:03] Joyce Riley:  
+Correct.
+
+[00:17:03] Art Bell:  
+Loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?
 
 [00:17:29] Joyce Riley:  
 I don't think it's possible. I think it is probable. I think that when we are looking at the Gulf War illness, what we are talking about, according to Dr. Garth Nicholson of the MD Anderson Cancer Center, is we are seeing a disease that mimics AIDS. It cannot be detected on the Western blot or the ELISA test. One does not seroconvert positive to AIDS. However, according to Dr. Nicholson, and he is a Nobel Prize nominee, I am not obviously, and I am referring to his science. He states that 40% of the HIV envelope gene has been inserted into the nucleus of the mycoplasma, thus giving us something called mycoplasma incognitus.
