@@ -365,10 +365,16 @@ I enjoyed it. I you know if I were directing it, there are probably some things 
 That would be me too. I give I'd give it a C. I mean, it was enjoyable. Huh. But it was not Independence Day or anything at that level.
 
 [00:45:17] Monica Rix Paxson:  
-I think the best part was the part where they were floating out in space. There were just some stunning images. Oh yes.
+I think the best part was the part where they were floating out in space. There were just some stunning images in the movie.
+
+[00:45:26] Art Bell:  
+Oh yes. Oh yes.
+
+[00:45:27] John Brandenburg:  
+Yes.
 
 [00:45:27] Art Bell:  
-Oh yes. Now
+Now-
 
 [00:45:28] John Brandenburg:  
 I love Mars, where they showed the you know the haunted look and the dust devils and the roiling clouds of you know dust.
@@ -1408,8 +1414,11 @@ This is going to lead to enormous tragedy unless we are able to stop it, and I b
 [01:47:05] Art Bell:  
 Well, people, well, that's where we may differ. I just don't. In other words, if we had the will to stop it, I think we might be able to, but we don't have the will, and we certainly don't, and we almost don't have the right to tell these other countries that they cannot have what we have.
 
+[01:47:25] John Brandenburg:  
+Oh, I agree. We-
+
 [01:47:25] Monica Rix Paxson:  
-I agree. Well, I would certainly agree with you. In fact, I would say that any environmental strategy that called on people to give up their style of living, give up their cars, is not going to work. And so we are not traditional environmentalists in the sense that we feel that we need to come up with solutions that respects that respect our love of technology, our desire to explore space, and a future where we can have the things that we want to have.
+Well, I- I- I would- would certainly agree with you. In fact, I would say that any environmental strategy that called on people to give up their style of living, give up their cars, is not going to work. And so we are not traditional environmentalists in the sense that we feel that we need to come up with solutions that respects that respect our love of technology, our desire to explore space, and a future where we can have the things that we want to have.
 
 [01:47:56] Art Bell:  
 Does your policy respect Exxon?
@@ -2108,22 +2117,34 @@ Yeah, well, that's the whole point: is we certainly can destroy ourselves, or an
 Right.
 
 [02:30:49] Steve Corrick:  
-Well,
+Um,
 
 [02:30:50] Art Bell:  
-Actually, you know, actually, our model lead to civilization almost instantly. Our model actually says one will
+Well, actually-
+
+[02:30:51] Steve Corrick:  
+You know-
+
+[02:30:51] Art Bell:  
+Actually, our- our model-
+
+[02:30:52] Steve Corrick:  
+We lose civilization almost instantly.
+
+[02:30:54] Art Bell:  
+Our model actually says one will
 
 [02:30:57] Monica Rix Paxson:  
 Lead to the other.
 
 [02:30:58] Art Bell:  
-Lead to the other.
+Lead to the other. Yes, that's right.
 
 [02:30:59] Monica Rix Paxson:  
 Yeah. Yeah.
 
 [02:30:59] Steve Corrick:  
-Yeah. Absolutely.
+Yeah. Yeah, absolutely.
 
 [02:31:00] Monica Rix Paxson:  
 You know.

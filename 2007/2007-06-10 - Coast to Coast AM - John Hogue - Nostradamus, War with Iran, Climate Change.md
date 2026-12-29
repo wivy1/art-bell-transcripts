@@ -148,8 +148,11 @@ Oh. Well, it's a show I didn't do, so I'm not familiar with it. What was the poi
 [00:27:33] Caller 3 (Norman):  
 Well, the point was they had a address on there and a number to call.
 
+[00:27:38] Art Bell:  
+Uh-huh.
+
 [00:27:39] Caller 3 (Norman):  
-Huh. To, I don't know where it was to because I barely heard it, and it was about people who have, who are quadriplegic and paraplegic.
+To, I don't know where it was to because I barely heard it, and it was about people who have, who are quadriplegic and paraplegic.
 
 [00:27:48] Art Bell:  
 Okay, and that was on Coast to Coast AM, right?

@@ -1507,13 +1507,19 @@ This is all part of this unrest, and as I said, these scientists, Art, had studi
 Okay. Here's something that I want to ask you that I've been wondering about myself. I have had great success, Brad. You have had great success in your field. Are there quiet moments where you wonder and ponder why and why you're so successful? Whether something special has been given to you, or whether you owe something because of it, or I think every person who achieves some level of success has serious moments of pondering why
 
 [01:40:08] Brad Steiger:  
-All the time, all the time.
+Oh, all the time.
+
+[01:40:09] Art Bell:  
+Yeah.
+
+[01:40:09] Brad Steiger:  
+All the time.
 
 [01:40:10] Art Bell:  
 Yeah.
 
 [01:40:10] Brad Steiger:  
-Yeah. I felt I was when I died at age 11. I came back a knower. I mean, I felt that I had the responsibility to share this - to share this good news that we are more than physical things, that we are spiritual beings, that we have an opportunity to help others. I think the bottom line is sharing and being one with others. The oneness is the important thing to me.
+I felt I was when- when I died at age 11. I came back a knower. I mean, I felt that I had the responsibility to share this - to share this good news that we are more than physical things, that we are spiritual beings, that we have an opportunity to help others. I think the bottom line is sharing and being one with others. The oneness is the important thing to me.
 
 And again, I feel blessed. And I feel that people say, my goodness, why do you keep going? Why do you keep doing this? Why do you keep? And I can't tell enough. I can't share enough. I'm just unfortunately, my wife is the same way. She had near death experiences. Children. She is an ordained Protestant minister. And I guess we are both just on fire with the zeal of sharing. This is our mission. See, we look upon it as a mission or a ministry. But I think people will agree. And I get wonderful letters saying we're so happy. You're so objective. You don't push. You just present, and that's what I try to do. Because I mean, if anyone, if I sit down beside someone who says I have the only answer, I have the only way, I know I'm going to get off that bus. I mean, I'm not, I'm not going to go on a bus trip with someone who has all the answers, the only way, the only purpose.
 

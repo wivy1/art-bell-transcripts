@@ -3292,10 +3292,10 @@ Really.
 I want. I want to talk about Sasquatch, and I hear that you're going to Germany.
 
 [02:33:57] Art Bell:  
-I am going to Germany, and you are Sasquatch. Not everybody knows what that means. It is Bigfoot.
+I am going to Germany, and you are Sasquatch. Not everybody knows what that means. It is Bigfoot. Big Bigfoot.
 
-[02:34:05] Caller 32:  
-Big Bigfoot. Bigfoot. Yes. Well, there is a legend which parallels the Hansel and Gretel witch legend.
+[02:34:06] Caller 32:  
+Bigfoot. Yes. Well, there is a legend which parallels the Hansel and Gretel witch legend.
 
 [02:34:14] Art Bell:  
 Yes.
@@ -3304,10 +3304,10 @@ Yes.
 In the Black Forest of Germany.
 
 [02:34:16] Art Bell:  
-Yes. In
+Yes.
 
-[02:34:17] Caller 32:  
-British Columbia, the coastal Indians of British Columbia.
+[02:34:16] Caller 32:  
+In British Columbia, the coastal Indians of British Columbia.
 
 [02:34:21] Art Bell:  
 Trying to tell me that Hansel and Gretel Hansel and Gretel made up, met up with Bigfoot.
@@ -3577,10 +3577,10 @@ I'm a security guard.
 All right. Well, give it up and become a movie critic, and then legally you can go in and you can see the movie.
 
 [02:44:21] Caller 34:  
-Well, that'll
+Well, that'll work.
 
-[02:44:21] Art Bell:  
-Work. That's right. Besides, it's probably more fun being a security guard anyway.
+[02:44:22] Art Bell:  
+That's right. Besides, it's probably more fun being a security guard anyway.
 
 [02:44:26] Caller 34:  
 No, I get paid to stay awake, and I have insomnia. Go figure.
@@ -4304,10 +4304,16 @@ So did I. So did I. All right, my friend. I don't want to take up too much of yo
 All right, this thing on OJ is this something you saw at State Line?
 
 [03:07:30] Caller 43:  
-No, you mean like an odds line on it?
+No, you mean like an odds line on it? No, sir.
 
-[03:07:33] Art Bell:  
-No, sir. All right. See you later. Oh, I see. So he he really wasn't he he wasn't going to state line for the reason I thought he was making bets. Are you, huh? Well, a lot of things are here legal here in Nevada that are not not legal elsewhere. West of the Rockies, you're on the air. Good morning.
+[03:07:35] Art Bell:  
+All right. See you later.
+
+[03:07:36] Caller 43:  
+Thank you.
+
+[03:07:37] Art Bell:  
+Oh, I see. So he he really wasn't he he wasn't going to state line for the reason I thought he was making bets. Are you, huh? Well, a lot of things are here legal here in Nevada that are not not legal elsewhere. West of the Rockies, you're on the air. Good morning.
 
 [03:07:52] Caller 44:  
 Good morning. How are you today, Art?

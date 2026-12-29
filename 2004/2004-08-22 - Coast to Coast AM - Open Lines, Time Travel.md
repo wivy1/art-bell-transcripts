@@ -770,7 +770,13 @@ And then these guys, these gentlemen, brought the kids back, and we call them Me
 So you think they stumbled into this underground facility and Men in Black or their equivalent brought your children home.
 
 [01:18:05] Caller 10 (Anne):  
-Yes, they did. What it was, there's a lot of missile silos around there. True. I guess the kids had crawled off into one, and there was what the kids had said. There was a great big fan, but it wasn't going. And they crawled between the blades, and they said there was like great big huge corridors lit up.
+Yes, they did. What it was, there's a lot of missile silos around there.
+
+[01:18:09] Art Bell:  
+Sure.
+
+[01:18:10] Caller 10 (Anne):  
+And I guess the kids had crawled off into one, and there was what the kids had said. There was a great big fan, but it wasn't going. And they crawled between the blades, and they said there was like great big huge corridors lit up.
 
 [01:18:23] Art Bell:  
 Would have been a ventilation system, yeah.

@@ -278,16 +278,16 @@ That's right. Yes. So I was just calling first of all to mention a little bit ab
 No, it was Whitley Strieber. Sean was on for the balance of the show.
 
 [00:20:07] Caller 6:  
-Oh, sorry,
+Oh, sorry. Yes, sorry.
 
 [00:20:08] Art Bell:  
-The second hour.
+Beginning in the second hour. Yeah.
 
 [00:20:09] Caller 6:  
-Yeah. Yes, that's right. I had it back to front. Anyway, I recall him saying that he predicted that the Panthers would win the Super Bowl by three points,
+Yes, that's right. I had it back to front. Anyway, I recall him saying that he predicted that the Panthers would win the Super Bowl by three points,
 
 [00:20:20] Art Bell:  
-20 to 17.
+20 to 17, actually.
 
 [00:20:21] Caller 6:  
 20 to 17. Almost got the point spread right, but unfortunately it was a reverse outcome.

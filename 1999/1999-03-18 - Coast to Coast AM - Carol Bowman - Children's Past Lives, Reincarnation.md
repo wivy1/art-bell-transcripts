@@ -668,13 +668,25 @@ Yeah.
 Get to literally choose their parents.
 
 [01:09:36] Carol Bowman:  
-Right, and this is what the children say, quite matter-of-factly, "Oh, I'm so glad I chose you as my parent." And I think most people in the West would completely dismiss this as some cute little thing their child is saying, when in fact they mean this quite literally - that they do remember choosing. You had Michael Newton on your program as a guest, recently.
+Right, and this is what the children say, quite matter-of-factly, "Oh, I'm so glad I chose you as my parent." And I think most people in the West would completely dismiss this as some cute little thing their child is saying, when in fact they mean this quite literally - that they do remember choosing. You had Michael Newton on your program as a guest,
 
-[01:10:03] Art Bell:  
+[01:10:02] Art Bell:  
+Yes.
+
+[01:10:02] Carol Bowman:  
+recently.
+
+[01:10:02] Art Bell:  
 Yes.
 
 [01:10:03] Carol Bowman:  
-And he wrote the book Journey of Souls, and he talks a lot about this planning process from the perspective of adults in hypnotic regression. The children see this; they remember this on their own. They remember who they're going to reincarnate with. Sometimes they see other beings up there who they know will be with them again, like a sibling, or they will see a deceased grandparent with them, who's taking care of them or guiding them into their next incarnation.
+And he wrote the book Journey of Souls,
+
+[01:10:05] Art Bell:  
+Yes.
+
+[01:10:05] Carol Bowman:  
+and he talks a lot about this planning process from the perspective of adults in hypnotic regression. The children see this; they remember this on their own. They remember who they're going to reincarnate with. Sometimes they see other beings up there who they know will be with them again, like a sibling, or they will see a deceased grandparent with them, who's taking care of them or guiding them into their next incarnation.
 
 [01:10:43] Art Bell:  
 Is there not time, as we perceive time in a linear fashion, on the other side?
@@ -938,10 +950,16 @@ Yeah. In every case, and I've probably had 100 faxes or emails now - that's been
 Exactly, they go into this altered state, and it's very brief. It's a very narrow window, and I suggest that parents just remain open to what's happening and not discourage the child. I assure you that most parents go into a mild state of shock when this happens.
 
 [01:35:25] Art Bell:  
-They do. Should they encourage the child? In other words, should they try and draw them out to get a continuation of some statement made and keep them going?
+They do. Should they encourage the child? In other words, should they try and draw them out to get a continuation of some statement made and
+
+[01:35:34] Carol Bowman:  
+Yes.
+
+[01:35:34] Art Bell:  
+keep them going?
 
 [01:35:35] Carol Bowman:  
-Yes. Yes, and they can do that by asking open-ended questions like, "Oh, what happened? Tell me more about it." Because what Dr. Stevenson has found, and I can totally support, is that many of these memories involve the way the child died in a previous life, and sometimes these memories can be traumatic. So the soul really needs to be able to express this, process it, because it's something that they couldn't process at the time of death. So it's actually very helpful to the child to at least acknowledge what they're saying and encourage them to talk about it. And as they're talking about it, discern what they're saying. Are they talking about perhaps an unfinished death on a battlefield, as in my son's case? If so, assure them that yes, that was very sad that that happened, but you're now back in a new body. Isn't that wonderful? They need to get that completion on the past life. If they don't, it might be an issue that could follow them into adulthood. So I see these memories in a lot of cases as opportunities for the child's soul to heal, and I think that's why they come up in early childhood. It's a developmental thing. It's a spiritual development, that developmental phase that they're going through. And I think if we could look at it that way, we could do our children a tremendous service by acknowledging what they're trying to tell us.
+Yes, and they can do that by asking open-ended questions like, "Oh, what happened? Tell me more about it." Because what Dr. Stevenson has found, and I can totally support, is that many of these memories involve the way the child died in a previous life, and sometimes these memories can be traumatic. So the soul really needs to be able to express this, process it, because it's something that they couldn't process at the time of death. So it's actually very helpful to the child to at least acknowledge what they're saying and encourage them to talk about it. And as they're talking about it, discern what they're saying. Are they talking about perhaps an unfinished death on a battlefield, as in my son's case? If so, assure them that yes, that was very sad that that happened, but you're now back in a new body. Isn't that wonderful? They need to get that completion on the past life. If they don't, it might be an issue that could follow them into adulthood. So I see these memories in a lot of cases as opportunities for the child's soul to heal, and I think that's why they come up in early childhood. It's a developmental thing. It's a spiritual development, that developmental phase that they're going through. And I think if we could look at it that way, we could do our children a tremendous service by acknowledging what they're trying to tell us.
 
 [01:37:16] Art Bell:  
 Carol, could it be that the way things are supposed to be is that we are supposed to recall prior lives, and that we are, as a society, doing all the wrong thing and we're suppressing them? That we're supposed to remember them for the growth and for the sake of the life we're in right now, which contributes to growth, we work out what happened last time, whatever the trauma might have been. That the way it's supposed to be is that way, not the way it is?

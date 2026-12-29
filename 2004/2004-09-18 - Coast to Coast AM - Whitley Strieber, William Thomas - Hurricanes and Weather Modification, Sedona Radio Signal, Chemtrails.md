@@ -790,10 +790,16 @@ Well, you're an investigative reporter, Will. Is there any way that you think yo
 Boy, no, I can't breach top secret, but I can diligently research, and I have other people helping me on this. And I look to what is published, and there's plenty there. We're looking at this Vision 2020 U.S. military project to control the Earth's atmosphere, oceans, subsurface, subterrane, and isn't it interesting that after Dennis Kucinich, this is for our critic earlier, Art, Ohio Representative Kucinich introduced H.R. 2977 House Resolution 2977 October 2001 to ban space weapons including chemtrails. They went back to him, Columbus Alive, and said, "Why in the world are you introducing a bill to ban chemtrails when the Air Force calls this a hoax?" And he replied, "He said the truth is because he served on the committee overseeing the project. There's an entire program in the Department of Defense, Vision for twenty twenty, doing this, doing chemtrails and doing similar projects. And of course, he had to back down under intense fire, and that bill was rewritten as HR 3616 without chemtrails, so
 
 [01:37:33] Art Bell:  
-It got pulled out. Do you know the mechanism how that got pulled out? Where the pressure came?
+It got pulled out. Do you know the mechanism how that got pulled out? Where the pressure came from?
 
 [01:37:39] William Thomas:  
-Yes, I do. Yes. According to Columbus Alive, he couldn't get the Union of Concerned Scientists or Federation of American Scientists; those two bodies on board. And apparently, it was because it would break their rice bowl that some of them were involved in these projects and didn't want to see them canceled. And he came under a firestorm and had to back off from that. But he did reveal this government project. If you type in "Vision for 2020" or "Vision 2020,"
+Yes, I do.
+
+[01:37:40] Art Bell:  
+Yes.
+
+[01:37:41] William Thomas:  
+According to Columbus Alive, he couldn't get the Union of Concerned Scientists or Federation of American Scientists; those two bodies on board. And apparently, it was because it would break their rice bowl that some of them were involved in these projects and didn't want to see them canceled. And he came under a firestorm and had to back off from that. But he did reveal this government project. If you type in "Vision for 2020" or "Vision 2020,"
 
 [01:38:07] Art Bell:  
 Yes,

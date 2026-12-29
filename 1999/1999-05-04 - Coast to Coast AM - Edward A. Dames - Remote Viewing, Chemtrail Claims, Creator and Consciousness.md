@@ -1445,13 +1445,13 @@ Well, we're human. You look at yourself at the end of the day, or in the morning
 You're right. That's all you can do as a man. That's all we could- I guess we could even ask you to do. But even you must have had very reflective moments about the advocacy of turning this loose.
 
 [02:16:37] Edward A. Dames:  
-Absolutely. And-
+Absolutely. Mm-hmm.
 
 [02:16:39] Art Bell:  
-And you really-
+And- and you really-
 
 [02:16:40] Edward A. Dames:  
-In fact, it took- Remember now, PSI TECH is 10 years old. In the first half of our existence, we only worked for the military-industrial community and a very tight-knit group of customers. One of the largest engineering companies in the world, for instance, those kinds of things. For only scientific endeavors, it took a lot of coaxing by predominantly my vice president, Joni Dourif, to convince me to turn this over to the public at large as a personal developmental tool. And then, and really, when I look back, thinking of my own personal history and involvement with remote viewing, I would have given anything to learn this. And I thought, well, why should I deny it to anyone else? And it's a good business.
+In fact, in- in fact, it took several- Remember now, PSI TECH is 10 years old. In the first half of our existence, we only worked for the military-industrial community and a very tight-knit group of customers. One of the largest engineering companies in the world, for instance, those kinds of things. For only scientific endeavors, it took a lot of coaxing by predominantly my vice president, Joni Dourif, to convince me to turn this over to the public at large as a personal developmental tool. And then, and really, when I look back, thinking of my own personal history and involvement with remote viewing, I would have given anything to learn this. And I thought, well, why should I deny it to anyone else? And it's a good business.
 
 [02:17:32] Art Bell:  
 Well, I know for a fact that before these tapes came out, remote viewing courses were in the thousands of dollars. I, you can tell me, right?
@@ -2042,13 +2042,7 @@ You hear a song on the radio. You need a few data bits in order to remember what
 It's kind of like I was in rock and roll radio for about 25 years, and I can nail an oldie in about two beats.
 
 [02:45:25] Edward A. Dames:  
-25 years?
-
-[02:45:26] Art Bell:  
-Yeah.
-
-[02:45:26] Edward A. Dames:  
-I understand. Takes me about four.
+25 years? Yeah, I understand. Takes me about four.
 
 [02:45:29] Art Bell:  
 Very, very quickly now. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Hi.

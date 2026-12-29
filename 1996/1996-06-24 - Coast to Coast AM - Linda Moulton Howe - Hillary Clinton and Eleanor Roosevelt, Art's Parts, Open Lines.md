@@ -2099,13 +2099,25 @@ Right?
 And the, if I'm correct, I believe the tracheal mite attached itself to the bee, and for lack of better description, kind of drains the blood out of it. This is usually something that occurs during the winter.
 
 [01:50:41] Art Bell:  
-What will happen? Yes, I'm aware of all this. It sounds like a tracheal mite has attached itself to you. Are Are you okay?
+What will happen? Yes, I'm aware of all this. It sounds like a tracheal mite has attached itself to you.
+
+[01:50:49] Caller 34 (Rich):  
+To me?
+
+[01:50:49] Art Bell:  
+Are you- are- are you okay?
 
 [01:50:51] Caller 34 (Rich):  
-Yes. A little cold. I've got going on here.
+Yeah, it's a little cold I've got going on here.
 
 [01:50:52] Art Bell:  
-Yes. If the majority of the honey bees or the wild bees disappear, I'm more interested since it is occurring and what the impact of that will be.
+I see.
+
+[01:50:52] Caller 34 (Rich):  
+Yes, forgive me.
+
+[01:50:53] Art Bell:  
+If the majority of the honey bees or the wild bees disappear, I'm more interested since it is occurring and what the impact of that will be.
 
 [01:51:03] Caller 34 (Rich):  
 Well, from what I understand, first of all, you know, I don't believe that this is going to be as significant as people think it's going to be.

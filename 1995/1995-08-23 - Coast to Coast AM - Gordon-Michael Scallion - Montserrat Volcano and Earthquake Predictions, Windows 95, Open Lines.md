@@ -1000,7 +1000,13 @@ Yes.
 And you know if we have these other myths, Christianity doesn't have a monopoly on it.
 
 [01:37:48] Art Bell:  
-Well, I do agree with that, but I wasn't necessarily suggesting it would have a great effect just on Christians, ma'am. It will have an effect on the world. In other words, wherever you draw your belief in that occurrence from, if it is substantiated, then a lot of people are going to return to faiths, not necessarily Christianity, any faith, belief in whatever creator you happen to believe in, because after all, it would just about take a creator to flood the entire world, save animals two by two onto a great ship that ended up on Mount Ararat. No, I think it had put a lot of people in deep thought.
+Well, I do agree with that, but I wasn't necessarily suggesting it would have a great effect just on Christians, ma'am.
+
+[01:37:56] Caller 17 (Anne):  
+Mm-hmm.
+
+[01:37:57] Art Bell:  
+It'll have an effect on the world. In other words, wherever you draw your belief in that occurrence from, if it is substantiated, then a lot of people are going to return to faiths, not necessarily Christianity, any faith, belief in whatever creator you happen to believe in, because after all, it would just about take a creator to flood the entire world, save animals two by two onto a great ship that ended up on Mount Ararat. No, I think it had put a lot of people in deep thought.
 
 [01:38:31] Caller 17 (Anne):  
 All right. Well, we shall see.
@@ -1558,7 +1564,13 @@ Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's sup
 Wait a minute, wait a minute now, Doug. Why don't you confine yourself to what is up rather than what might be predicted to be up?
 
 [02:14:26] Caller 26 (Doctor Democrat):  
-SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race. He only loses by one point to Dole at that factor.
+SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race.
+
+[02:15:06] Art Bell:  
+That's right.
+
+[02:15:06] Caller 26 (Doctor Democrat):  
+He only loses by one point to Dole at that factor.
 
 [02:15:10] Art Bell:  
 All right, thanks. Well, you know about the last part. He really is correct. Like it or not, believe it or not, all of the latest polls show that Bill Clinton will beat Bob Dole substantially. I might add, in a head-on race, I'm sure you've seen it. Clinton will woop Dole straight out and by quite a bit. Now, of course, you know what does a poll mean right now, and you don't know until you get into a campaign what really is going on. However, you should hear these polls as you would hear the rattle of a snake, warning you that you're about to be bitten and come down with the severe illness that's going to last at least another four long, hard to bear years. I do not underestimate Bill Clinton. I do not underestimate the capacity of the American people to again be taken in by somebody who will tell people exactly what they want to hear. In other words, I don't think Bill Clinton's going to be a pushover at all in the election. I don't think Bob Dole can beat Bill Clinton. I don't think any of the other candidates, including Pat Buchanan, can beat Bill Clinton. I speak of presently announced candidates. I think that a Phil Gramm was not so much strong in the Iowa poll as Bob Dole was weak. I'm frankly disenchanted entirely with the presidential possibilities for a race at this point. And if you want to know the person I think that would give Clinton a run for his money, it's the Speaker of the House, Newt Gingrich. Think what you will of him. The man is extremely intelligent, very fast on his feet, would put on a campaign that wouldn't take any crapola from the Clinton campaign, and there's going to be a lot of that chucked. And could answer everything quickly and efficiently, and would run a good campaign. That's my view. I know you may hate his guts, or you may not agree with me, or you may think somebody else is a better candidate. That's my pragmatic look at it. I don't think anybody else that I can imagine right now, that is presently even considering running, would have the chance against Clinton that Newt Gingrich would have.
@@ -2358,7 +2370,19 @@ Good morning. Listen, I wanted to get to the arc, but on the Joshua Tree Toads p
 Yeah,
 
 [02:50:54] Caller 37:  
-Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat as the resting place of the ark. So, one would have to come to the conclusion that there would be humongous support in you know the Bible's version of the story, so to speak.
+Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat
+
+[02:51:11] Art Bell:  
+Yes.
+
+[02:51:11] Caller 37:  
+As the resting place of the ark.
+
+[02:51:13] Art Bell:  
+Yes.
+
+[02:51:13] Caller 37:  
+So, one would have to come to the conclusion that there would be humongous support in you know the Bible's version of the story, so to speak.
 
 [02:51:25] Art Bell:  
 I do conclude that.

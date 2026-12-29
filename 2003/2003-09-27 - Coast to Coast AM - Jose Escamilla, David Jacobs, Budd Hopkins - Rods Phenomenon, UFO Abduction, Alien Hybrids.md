@@ -22,11 +22,17 @@ Thank you. I know you worked for years and years on the whole rods concept, and 
 [00:09:49] Jose Escamilla:  
 Exactly. Well, they're insects emulating rods.
 
-[00:09:53] Art Bell:  
+[00:09:51] Art Bell:  
 Well.
 
-[00:09:54] Jose Escamilla:  
-And I don't know. Well, that's true. No, look. Let me tell you something. I said it's pretty damning, and you know, pretty damning evidence there. But you have to look at what they're doing here. They're setting up a camera at night.
+[00:09:52] Jose Escamilla:  
+And-
+
+[00:09:52] Art Bell:  
+God, I don't know, Jose. You- you-
+
+[00:09:53] Jose Escamilla:  
+Well, no, that's true. No, look. Let me tell you something. I said it's pretty damning, and you know, pretty damning evidence there. But you have to look at what they're doing here. They're setting up a camera at night.
 
 [00:10:05] Art Bell:  
 Yes.

@@ -867,7 +867,7 @@ That's right.
 Well, these machines are very sophisticated on a quantum level, and they actually, you know, over time, over you know a short period of time, they will come up with almost 50% zeros and 50% ones. I mean, exactly to them, you know, to them out.
 
 [00:52:41] Art Bell:  
-Random number generators.
+Random number generators, yes.
 
 [00:52:43] Garland Landrith:  
 Right. Exactly. And when you have the intention to change these machines, then you can change them with more ones or more zeros. Granted, the you know the effect is rather small, but it's very consistent and it's been replicated thousands of times. And this another thing that he was measuring was the group consciousness effect of large groups attending to you know huge events like the Olympic ceremonies, for instance, and the Olympic ceremonies. I think it was one in 1996.
@@ -1818,16 +1818,31 @@ Those were ones just with the actual act, not deaths, but just everything in gen
 But again, I don't understand exactly what you looked at.
 
 [01:53:11] Garland Landrith:  
-Oh, we looked at the same cities, the same group of cities that we looked at with crimes, we extended them to automobile accidents and suicides because the because it was easier to that way we don't because first of all-
+Oh, we looked at the same cities, the same group of cities that we looked at with crimes, we extended them to automobile accidents and suicides because the- because it was easier to-
+
+[01:53:22] Art Bell:  
+And-
+
+[01:53:22] Garland Landrith:  
+That way we don't- because first of all we did-
 
 [01:53:24] Art Bell:  
-We- so wait a minute, you're telling me you found fewer automobile accidents in those states?
+And so wait a minute, you're telling me you found fewer automobile accidents in those-
+
+[01:53:28] Garland Landrith:  
+Right.
+
+[01:53:28] Art Bell:  
+In those states?
 
 [01:53:29] Garland Landrith:  
 Right.
 
 [01:53:30] Art Bell:  
-You found fewer suicides, right?
+You found fewer suicides in-
+
+[01:53:32] Garland Landrith:  
+Right.
 
 [01:53:36] Garland Landrith:  
 This is a 12-year period. We're not talking about a one-year aberration.
@@ -2409,7 +2424,13 @@ I'm not sure it's a gigantic move away from the concept of war.
 No.
 
 [02:34:14] Art Bell:  
-No. It is at least concerned about the innocents a little bit. I guess I. Anyway, listen. We've got lots of people who want to talk to you. Wildcard line, you're on the air with Dr. Landrith. Hello. Hello.
+But-
+
+[02:34:15] Garland Landrith:  
+No.
+
+[02:34:15] Art Bell:  
+It is at least concerned about the innocents a little bit. I guess I. Anyway, listen. We've got lots of people who want to talk to you. Wildcard line, you're on the air with Dr. Landrith. Hello. Hello.
 
 [02:34:29] Caller 18:  
 Is that me?
@@ -2657,11 +2678,11 @@ Yes, Steve.
 [02:46:05] Caller 23 (Steve):  
 I'm actually an SGI member out here, and I thought it was kind of odd that you just brought that up because that was one of the things I've been trying to call in and ask about. That you know, one of the things we meditate is the oneness of self and the environment, and how that relates to what he was talking about-the consciousness-and you know, you have all these positive thinking people, you know, saying that you know, if you think negative, negative things are going to happen. If you think positive, positive things happen.
 
-[02:46:36] Art Bell:  
-Yes.
+[02:46:35] Art Bell:  
+Yes. Yes.
 
 [02:46:36] Caller 23 (Steve):  
-Yes. And why can't we apply this to the war that's going on? And I'm sure there's more people praying for the war to end than there are the fanaticism of the people that are trying to cause it. So why can't we change those negative things into a positive thing, Doctor? On a mass scale.
+And why can't we apply this to the war that's going on? And I'm sure there's more people praying for the war to end than there are the fanaticism of the people that are trying to cause it. So why can't we change those negative things into a positive thing, Doctor? On a mass scale.
 
 [02:46:59] Art Bell:  
 No.

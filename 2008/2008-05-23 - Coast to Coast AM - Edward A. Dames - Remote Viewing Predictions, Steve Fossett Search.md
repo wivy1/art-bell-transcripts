@@ -525,7 +525,7 @@ So you're going to get me the gold before the H5N1 gets me.
 Absolutely.
 
 [01:04:27] Art Bell:  
-Uh huh. Okay. Well, certainly your promise is it's going to be more expensive, so you should do it soon.
+Uh huh. Yeah. Well, certainly your promise is it's going to be more expensive, so you should do it soon.
 
 [01:04:33] Edward A. Dames:  
 Yeah, but it's free for us for remote viewers. When you go out in the field and find it's all over the place, you just have to find it. As remote viewers, particularly with our precision tools, we can walk up to exposed gold targets, gold veins, and quartz veins, or old jars of coins or stagecoach robberies and things like that. So it's free for us. We just have to do the remote viewing work. Or and anybody that learns how to do remote viewing, same thing with them.
@@ -1395,10 +1395,10 @@ When do you say "I do"? Or have you already?
 Probably August.
 
 [02:20:07] Art Bell:  
-August.
+August, okay.
 
 [02:20:08] Caller 12 (Robin):  
-Okay. Oh, okay.
+Oh, okay. Well-
 
 [02:20:09] Edward A. Dames:  
 I sent Art a photo of my fiancée.

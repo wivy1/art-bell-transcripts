@@ -875,7 +875,13 @@ He knows what he's doing, and I don't have. You know, it doesn't make any sense 
 In other words, why reinvent the wheel?
 
 [01:17:16] Brian Walker:  
-Exactly, but I enjoy doing the building. For instance, the fuel tank setup- that thing is- that's really I enjoy doing that. It's extremely laborious and time-consuming, and yet the kind of a Zen thing of getting out there and starting with these raw materials and turning out something. And that tank, is that tank? I'm getting ready to do tests on it, but I wouldn't be surprised if that thing would be able to take three to four thousand pounds of air pressure, and it only weighs 10 pounds.
+Exactly, but I enjoy doing the building. For instance, the fuel tank setup- that thing is- that's really I enjoy doing that. It's extremely laborious and time-consuming, and yet there's kind of a Zen thing of getting out there and starting with these-
+
+[01:17:31] Art Bell:  
+Sure.
+
+[01:17:32] Brian Walker:  
+Raw materials and turning out something. And that tank, is that tank? I'm getting ready to do tests on it, but I wouldn't be surprised if that thing would be able to take three to four thousand pounds of air pressure, and it only weighs 10 pounds.
 
 [01:17:46] Art Bell:  
 Well, are you married?
@@ -2318,7 +2324,13 @@ That's a real freefall.
 That was a real freefall, and it was only he was he had only had 30 jumps. He was part of what was called Project Manhigh, which was the beginning of you know this started in the late '50s, and it was to determine the kinds of things that people would go through in space flights. And of course, in those days, they had no idea of what how the human was going to how the person.
 
 [02:30:29] Art Bell:  
-So you go up to the edge of space and jump. Yep. Now that's got to be something to contemplate and then do. My God.
+So you go up to the edge of space and jump.
+
+[02:30:31] Brian Walker:  
+Yep.
+
+[02:30:32] Art Bell:  
+Now that's got to be something to contemplate and then do. My God.
 
 [02:30:35] Brian Walker:  
 Oh yeah, especially with 1950s, early 1960s technology.

@@ -1523,7 +1523,13 @@ All right. Well, I'm going to give you a chance to break some fresh ground becau
 Okay.
 
 [02:13:22] Art Bell:  
-How about that? Sounds great. Let's rock. First-time caller line. You're on the air with Wil McCarthy. Hello.
+How about that?
+
+[02:13:23] Wil McCarthy:  
+Sounds great.
+
+[02:13:24] Art Bell:  
+All right. Let's rock. First-time caller line. You're on the air with Wil McCarthy. Hello.
 
 [02:13:28] Caller 1:  
 Hello, Art.

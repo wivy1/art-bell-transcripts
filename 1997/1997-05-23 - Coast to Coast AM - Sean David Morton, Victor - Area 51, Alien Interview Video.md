@@ -1601,7 +1601,13 @@ Isn't that nice of you, sir? Nice to meet you too.
 Jesus clearly stated that you can't set the time. Only the Father in heaven knows the time of the rapture and the end of the world.
 
 [02:45:55] Sean David Morton:  
-Well, I believe in the rapture. I think it's a mythical thing that was perpetrated by the Scofield Bible in the 1800s. So, I mean, we have a difference of opinion right there. As far as specific times go, you're absolutely right.
+Well, I believe in the rapture. I think it's a mythical thing that was perpetrated by the Scofield Bible
+
+[02:45:59] Caller 2:  
+Okay.
+
+[02:46:00] Sean David Morton:  
+in the 1800s. So, I mean, we have a difference of opinion right there. As far as specific times go, you're absolutely right.
 
 [02:46:06] Caller 2:  
 There was a guy- There was a guy you knew, and he actually came back from the dead. Wouldn't you want to know what that guy said?

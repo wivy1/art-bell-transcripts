@@ -2859,8 +2859,23 @@ Yeah.
 
 Have you two heard of out loud EVPs before?
 
+[03:02:32] Brendan Cook:  
+Yeah.
+
 [03:02:32] Jimmy Chunga:  
-Yeah. Oh, yeah. Yeah. A lot of not that rare. We've got well, they're not common. I wouldn't call them extremely rare, but you know, we've gotten a lot of activity where you can visibly, or I guess audibly, I should say, hear screams or yells or footsteps or investigated a an old hospital out kind of in a small town called Tooele out here in Utah it had just shrieks, a woman just shrieking as though she was being attacked, and it was recorded on audio, but it was also audible to our ear as it was happening.
+Oh, yeah.
+
+[03:02:33] Brendan Cook:  
+Yeah.
+
+[03:02:34] Jimmy Chunga:  
+A lot of-
+
+[03:02:34] Art Bell:  
+Not that rare?
+
+[03:02:35] Jimmy Chunga:  
+We've got- well, they're not common. I wouldn't call them extremely rare, but you know, we've gotten a lot of activity where you can visibly, or I guess audibly, I should say, hear screams or yells or footsteps or investigated a an old hospital out kind of in a small town called Tooele out here in Utah it had just shrieks, a woman just shrieking as though she was being attacked, and it was recorded on audio, but it was also audible to our ear as it was happening.
 
 [03:03:15] Art Bell:  
 Okay, Dark Matter, you're on the air with GIS. Hi.
@@ -3211,7 +3226,13 @@ Yeah, actually, it's a really cool question. In other words, that's a visual ver
 No, it is, but here's the problem, and we've talked about this before: the subjective nature of EVP. When you do something like that, you're getting into what's called pareidolia. It's when you look at clouds and you make faces that you know you see a bunny in a cloud. It's the same kind of thing. So yes, there could definitely be something there. I'm not going to discount it and say there isn't. But at the same time, from our perspective, what makes our EVP work is when it's contextual. I mean, it responds to us, or it's contemporary, or it's it means something.
 
 [03:24:31] Art Bell:  
-I'm with no. I'm with you all the way. Yeah. To me, even though the content of the EVPs is subjective, you know, there's nothing subjective in my point from my point of view about what we're hearing. I know what it is. Truck Twenty Eighty Six says people are so desperate to believe in something, we'll just grasp onto anything and hold on to it as the absolute truth. In other words, you've got a real skeptic there.
+I'm with- no, I'm with you all the way.
+
+[03:24:34] Brendan Cook:  
+Yeah.
+
+[03:24:34] Art Bell:  
+To me, even though the content of the EVPs is subjective, you know, there's nothing subjective in my point from my point of view about what we're hearing. I know what it is. Truck Twenty Eighty Six says people are so desperate to believe in something, we'll just grasp onto anything and hold on to it as the absolute truth. In other words, you've got a real skeptic there.
 
 [03:24:58] Art Bell:  
 But I, you know, I'd say after listening to all this, if you're still skeptical, then you weren't listening. Yeah.

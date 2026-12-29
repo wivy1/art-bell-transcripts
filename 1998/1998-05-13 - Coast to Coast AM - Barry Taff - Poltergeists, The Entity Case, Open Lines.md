@@ -617,7 +617,13 @@ Right. Well, I'm going to take a look for it. Right. Now, what's intriguing is t
 Oh, great!
 
 [01:00:33] Barry Taff:  
-And it was so profuse that a couple of people that came with us, assistants to help us, got very sick and had to leave the house. And this has happened, but we've had this prior to this and since then in many other cases. But another thing, which is the most common physical characteristic that we've encountered in 30 years, is the sense of overpressure. And the way I describe this is what you feel if you go in a deep pool at about 10, 12 feet, where you feel tremendous pressure on your ears.
+And it was so profuse that a couple of people that came with us, assistants to help us, got very sick and had to leave the house.
+
+[01:00:40] Art Bell:  
+Mm-hmm.
+
+[01:00:41] Barry Taff:  
+And this has happened, but we've had this prior to this and since then in many other cases. But another thing, which is the most common physical characteristic that we've encountered in 30 years, is the sense of overpressure. And the way I describe this is what you feel if you go in a deep pool at about 10, 12 feet, where you feel tremendous pressure on your ears.
 
 [01:01:01] Art Bell:  
 Of course.
@@ -1526,13 +1532,25 @@ All right. Tomorrow night, I'm going to have a guest, a theoretical physicist na
 Those portals can be opened intentionally and unintentionally.
 
 [02:27:57] Barry Taff:  
-Well, I mean, anything's possible. I just know that a lot of these phenomena are transient in its nature, and it's hard to control.
+Well, I mean, anything's possible. I just know that a lot of these phenomena are transient in its nature.
+
+[02:28:03] Art Bell:  
+Yep.
+
+[02:28:03] Barry Taff:  
+And it's hard to control.
 
 [02:28:05] Caller 10:  
 I've seen them. I've seen them. I've seen them open, and I've seen them close, and I've seen what comes through.
 
 [02:28:10] Barry Taff:  
-And it just tried to document any of this with video or film, or
+Have you ever-
+
+[02:28:11] Caller 10:  
+And it just-
+
+[02:28:12] Barry Taff:  
+tried to document any of this with video or film, or
 
 [02:28:16] Caller 10:  
 Well, it's happened in times when we weren't really prepared for it. Like this is going to sound so crazy. I come from a long line of people with heightened sensibilities, I guess you might call it. And I have seen things, and heard things, and felt things that have just, you know, like that tape that you had with the voice and the fire and everything. It's like I'm shaking thinking about it. Yep. But I've seen things like that.

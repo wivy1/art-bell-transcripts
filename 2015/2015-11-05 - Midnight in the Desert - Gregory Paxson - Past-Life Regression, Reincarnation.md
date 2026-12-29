@@ -169,10 +169,10 @@ Absolutely. This is not speculative. People don't pay me just for the hell of it
 Of course. Of course.
 
 [00:18:24] Gregory Paxson:  
-I mean, some people are really curious about reincarnation, as I was when I first got regressed myself.
+I mean, some people are really curious about reincarnation, as I was when I first got regressed myself back in my twenties.
 
 [00:18:31] Art Bell:  
-Me too. Me too. Big time. Very interesting.
+Me- Me too. Me too. Big time. Very interesting.
 
 [00:18:34] Gregory Paxson:  
 You know, just like that whole aspect of how does life work? Where are we in relation to any larger line of purpose?
@@ -288,10 +288,10 @@ Dark Matter Network News. This is Amy Martin. Russia and Egypt have both dismiss
 In a big Mars announcement from NASA on Thursday, NASA's MAVEN mission has identified the process that appears to have played a key role in the transition from the Martian climate from an early warm and wet environment that might have supported surface life to the cold, arid planet Mars is today. The suspected cause: solar winds. A series of dramatic solar winds hit Mars's atmosphere in March 2015, and MAVEN found that the loss was accelerated. The combination of greater loss rates and increased solar storms in the past suggests that the loss of atmosphere to space was likely a major process in changing the Martian climate. According to John Grunsfeld, astronaut and associate administrator for the NASA Science Mission Directorate in Washington, "Understanding what happened to the Mars atmosphere will inform our knowledge of the dynamics and evolution of any planetary atmosphere. Learning what can cause changes to a planet's environment from one that could host microbes at the surface to one that doesn't is important to know, and is a key question that is being addressed in NASA's journey to Mars." Still, most of the atmospheric damages seem to have occurred over a longer period of time, according to the University of Colorado astrophysicist Nick Schneider. The theory is Mars has lost 99% of its atmosphere over many billions of years, and maybe an ocean along with it. Read more about this announcement over on `nasa.gov`. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:08] Art Bell:  
-A lot of times, people are sort of only half listening, and when Ross says that, I get emails. They say, "Sniff our what?" I get a lot of emails about that. Our packets. Packets are things that go out on the internet. I'm sorry, but it is funny, and so is that commercial. Okay, a quick little note from Allison in Rhode Island: "Art, you have christened the KIC star Abby." I did by mistake, Allison. Shouldn't it be Tabby, or Tabby? Yes, it is Tabby. Actually, that's why when the mouse came up last night, I called it Abby. And then somebody corrected me and said it should be Abby Normal. And certainly that mouse acted Abby Normal. So yeah, it's Abby Normal. And I'm wafting this peanut butter smell all over the room. So I'm sure Abby Normal's going nuts out there somewhere. If she's even in the same room now. When do mice ever do that? Not in this lifetime. Anyway, speaking of lifetimes, that's what we're talking about. This is going to be a really, really interesting show. Gregory Paxson is here. His life's work has been regressions and proof of prior lives. And so I've got a few questions I'd like to ask if I can, because nobody has ever done as many as you have done, Gregory. So, sorry, but-
+A lot of times, people are sort of only half listening, and when Ross says that, I get emails. They say, "Sniff our what?" I get a lot of emails about that. Our packets. Packets are things that go out on the internet. I'm sorry, but it is funny, and so is that commercial. Okay, a quick little note from Allison in Rhode Island: "Art, you have christened the KIC star Abby." I did by mistake, Allison. Shouldn't it be Tabby, or Tabby? Yes, it is Tabby. Actually, that's why when the mouse came up last night, I called it Abby. And then somebody corrected me and said it should be Abby Normal. And certainly that mouse acted Abby Normal. So yeah, it's Abby Normal. And I'm wafting this peanut butter smell all over the room. So I'm sure Abby Normal's going nuts out there somewhere. If she's even in the same room now. When do mice ever do that? Not in this lifetime. Anyway, speaking of lifetimes, that's what we're talking about. This is going to be a really, really interesting show. Gregory Paxson is here. His life's work has been regressions and proof of prior lives. And so I've got a few questions I'd like to ask if I can, because nobody has ever done as many as you have done, Gregory. So, sorry, but I'm-
 
 [00:28:41] Gregory Paxson:  
-Is that true? I have no idea.
+Is that- Is that true? I have no idea.
 
 [00:28:43] Art Bell:  
 No, nobody's even close.
@@ -1693,10 +1693,10 @@ NDEs are different in this sense. A near-death experience typically has a being,
 Right.
 
 [01:41:20] Gregory Paxson:  
-So there's a consciousness on the other end of this experience. It isn't just the person having the experience. It's that there are some other beings who know this is going on, and they're ready for them to say, "No, you got to go back." So a near-death experience is not the same thing as a death experience. If you follow on it.
+So there's a consciousness on the other end of this experience. It isn't just the person having the experience. It's that there are some other beings who know this is going on, and they're ready for them to say, "No, you got to go back." So a near-death experience is not the same thing as a death experience. If you follow what I mean.
 
-[01:41:38] Art Bell:  
-I totally follow. Yes.
+[01:41:37] Art Bell:  
+I'm with you. I- I totally follow. Yes.
 
 [01:41:40] Gregory Paxson:  
 Okay.

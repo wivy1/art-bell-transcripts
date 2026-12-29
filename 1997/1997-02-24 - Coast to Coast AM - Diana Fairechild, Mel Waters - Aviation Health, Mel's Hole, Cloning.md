@@ -49,7 +49,13 @@ Wow, that's pretty exotic stuff.
 Yeah. Every eight days.
 
 [00:11:12] Art Bell:  
-Every eight days. A few idle questions of curiosity before we get to the meat of the matter here. One of them is, how long did it take? I mean, I've flown to a lot of those capitals myself, but when I do it, it's very exotic for a passenger who, you know, rarely gets to Europe or Asia. It's very exotic, but you did it all the time. How long does it take for the thrill to wear off?
+Every eight days. A few idle questions of curiosity before we get to the meat of the matter here. One of them is, how long did it take? I mean, I've flown to a lot of those capitals myself,
+
+[00:11:25] Diana Fairechild:  
+Mm-hmm.
+
+[00:11:26] Art Bell:  
+but when I do it, it's very exotic for a passenger who, you know, rarely gets to Europe or Asia. It's very exotic, but you did it all the time. How long does it take for the thrill to wear off?
 
 [00:11:36] Diana Fairechild:  
 Oh, never. I think-
@@ -460,7 +466,7 @@ Oh, I never thought of that. That's probably true.
 Oh, it is, and you see them all over Japan. The Japanese are very, very aware of that, and we are not.
 
 [00:37:08] Diana Fairechild:  
-So, basically, my whole philosophy in Jet Smart, which has 200 tips of this kind, is that the airlines are thinking a different way, and we need to take care of ourselves. We need to take charge. So, what I like to do is present all the environmental stressors to the reader, and they can see all the different things that are going on. The pesticides, the ozone, the diesel fumes, the viruses, electromagnetic pulses, radiation, toxic chemicals, tobacco smoke is still. I went to Hong Kong recently, all the way to Tokyo and all the way to Hong Kong with smoking flights. And
+Mm-hmm. So, basically, my whole philosophy in Jet Smart, which has 200 tips of this kind, is that the airlines are thinking a different way, and we need to take care of ourselves. We need to take charge. So, what I like to do is present all the environmental stressors to the reader, and they can see all the different things that are going on. The pesticides, the ozone, the diesel fumes, the viruses, electromagnetic pulses, radiation, toxic chemicals, tobacco smoke is still. I went to Hong Kong recently, all the way to Tokyo and all the way to Hong Kong with smoking flights. And
 
 [00:37:53] Art Bell:  
 Really?

@@ -327,7 +327,7 @@ Are you talking about other governments?
 Yeah.
 
 [00:47:43] Dean Radin:  
-Yes. But no, I can't talk about it.
+Yes. But no, I can't talk about it. And it- it's not-
 
 [00:47:46] Art Bell:  
 Well, I had to ask. I'm sorry.

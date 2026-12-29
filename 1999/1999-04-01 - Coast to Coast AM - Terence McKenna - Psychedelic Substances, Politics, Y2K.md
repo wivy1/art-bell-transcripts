@@ -798,13 +798,19 @@ Well, I want to thank you for the response on the email first, Art, because I, y
 Oh, with regard to?
 
 [01:48:08] Caller 3:  
-Crystal Gayle's dress, I don't think you- I don't know if you remember this or not.
+Crystal Gayle's dress, I don't know if you- I don't know if you remember this or not.
 
 [01:48:12] Art Bell:  
 Of course, I remember. Yes.
 
 [01:48:14] Caller 3:  
-Okay. And as far as the question that I wanted, I think what I wanted to do was compliment this person. I've never heard him before, but he's awful good.
+Okay.
+
+[01:48:14] Art Bell:  
+Thank you.
+
+[01:48:15] Caller 3:  
+And as far as the question that I wanted, I think what I wanted to do was compliment this person. I've never heard him before, but he's awful good.
 
 [01:48:25] Art Bell:  
 Yes, he is. He's very, very good. Yes.
@@ -2169,7 +2175,7 @@ No, no, I know, but I mean in some greater future that we might sit here and ima
 Well, I think we're going to see psychedelic-assisted psychotherapy, and in fact, that already flourishes in an underground form. Sure.
 
 [03:11:51] Art Bell:  
-So that you could see it go that direction. In other words, there would be legitimate use, legitimate prescription. You would go to the doctor, and you would say, "I'm depressed. I'm in a unrecoverable state of depression, or something, or I'm whatever." And they would prescribe something that would literally alter your perception.
+So that, um, so that you could see it go that direction. In other words, there would be legitimate use, legitimate prescription. You would go to the doctor, and you would say, "I'm depressed. I'm in a unrecoverable state of depression, or something, or I'm whatever." And they would prescribe something that would literally alter your perception.
 
 [03:12:13] Terence McKenna:  
 Well, the cure rate of chronic alcoholism with one trip of LSD in the early '60s was 50%. 50% with-

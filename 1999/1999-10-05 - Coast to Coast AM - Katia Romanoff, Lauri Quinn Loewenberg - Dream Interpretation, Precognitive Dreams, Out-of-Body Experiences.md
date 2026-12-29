@@ -2357,7 +2357,13 @@ Do you feel better, sir?
 Well, that was the conclusion I pretty much came to about the dream. The other thing I was going to tell you about is I have had an out-of-body experience where actually I think it was closer to a near-death experience when I was younger. I'd went to a picnic with my parents and they had the helium balloons there, and I'd been sucking in the helium all day, I was probably about 11 or 12, and I remember that I felt funny. You know, it felt like I was walking above ground. Well, when we came to where we did the three-legged race, and I decided to suck down this huge balloon that I had really quick, and when I did that, I was standing. Well, the next thing I knew, I was above myself, looking down, and I was floating up. And I remember thinking, "This isn't right," and grabbing hold of a tree branch of the tree that was right above me, and looking down, seeing myself laying on the ground. And the next thing I remember is I opened up my eyes, and there I was laying on the ground.
 
 [02:41:52] Art Bell:  
-I've got a whole tank of helium here. That's worth a shot, ladies. That brings us back to the drug thing.
+I've got a whole tank of helium here. That's worth a shot.
+
+[02:41:55] Caller 12:  
+Yeah.
+
+[02:41:57] Art Bell:  
+Ladies, that brings us back to the drug thing.
 
 [02:42:00] Katia Romanoff:  
 Yep.

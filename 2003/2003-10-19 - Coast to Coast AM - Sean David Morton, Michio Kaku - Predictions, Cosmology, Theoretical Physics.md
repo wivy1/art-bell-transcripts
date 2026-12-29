@@ -743,7 +743,7 @@ That's right. They come from all directions.
 What could do it?
 
 [01:16:17] Michio Kaku:  
-They come from outside the galaxy.
+Which means they come from outside the galaxy.
 
 [01:16:19] Art Bell:  
 Yes, but what?

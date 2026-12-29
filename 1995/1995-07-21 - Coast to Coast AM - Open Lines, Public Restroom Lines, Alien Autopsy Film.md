@@ -652,7 +652,13 @@ Huh?
 Southern Pines, North Carolina.
 
 [01:08:16] Caller 10 (Joseph):  
-Yes, there it is. Right. And I'm glad I got into you. I really have been intrigued the past couple months. You were, oh boy, you were very complex, and actually perplexed over Operation Blackhole and the fact that you had it was very very oh, how do I describe it?
+Yes, there it is.
+
+[01:08:17] Art Bell:  
+Right.
+
+[01:08:17] Caller 10 (Joseph):  
+And I'm glad I got into you. I really have been intrigued the past couple months. You were, oh boy, you were very complex, and actually perplexed over Operation Blackhole and the fact that you had it was very very oh, how do I describe it?
 
 [01:08:36] Art Bell:  
 Freaked out
@@ -918,7 +924,13 @@ No, but I think there's an excellent chance he could get a vice presidential nom
 Oh, you bet.
 
 [01:22:22] Caller 15 (Rick):  
-You know, Bob Dole. Oh, you bet. Bob Dole were to get the nomination, he might decide. Well, I need California.
+You know, Bob Dole.
+
+[01:22:23] Art Bell:  
+Oh, you betcha.
+
+[01:22:23] Caller 15 (Rick):  
+Bob Dole were to get the nomination, he might decide. Well, I need California.
 
 [01:22:27] Art Bell:  
 Oh, you betcha! Look, whoever gets the Republican nomination needs California.
@@ -1220,10 +1232,16 @@ Hi, Bob.
 Just a comment about Mr. Clinton. I don't have the audio clips from the 6 o'clock news, but bear with me. I think this will ring a bell. Remember, shortly after Oklahoma, the president said at a nationwide broadcast that no American has the right to criticize any federal law enforcement official. Remember anything like that? The media didn't play it up as big as they should, but he was basically telling us we didn't have any right to free speech or to criticize our government.
 
 [01:57:07] Art Bell:  
-I recall something. I don't know if that was the exact context.
+I recall something. I don't know if that was the exact context, but-
 
 [01:57:11] Caller 19 (Bob):  
-It was very, very, very close to what I just described. Something like that. And of course, now he is on the television the last several days, haranguing against the good old boys in this FBI weekend, you know, scandal kind of thing. Criticizing the federal, well, whoever they were, criticizing the federal officials.
+It was very, very, very close to what I just described.
+
+[01:57:14] Art Bell:  
+Something like that.
+
+[01:57:15] Caller 19 (Bob):  
+And of course, now he is on the television the last several days, haranguing against the good old boys in this FBI weekend, you know, scandal kind of thing. Criticizing the federal, well, whoever they were, criticizing the federal officials.
 
 [01:57:29] Art Bell:  
 Well, actually, I thought the criticism was rather muted because he said that anybody behaving that way should go find another job. I mean, that was the most the biggest sort of downside to that sort of behavior that he seemed to-

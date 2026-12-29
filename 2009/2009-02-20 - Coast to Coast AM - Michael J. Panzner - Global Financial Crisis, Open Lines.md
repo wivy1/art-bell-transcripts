@@ -495,7 +495,13 @@ Michael, I saw a YouTube video of a congressman. I can't recall his name right n
 Well, I mean, first of all, you know, when a member of Congress speaks, I'm always a little skeptical, no matter what he's what view he's espousing. But I and there has been debate in the blogosphere and in the media, for example, whether he was exaggerating, whether he distorted some of the facts. But frankly, I if you understand the nature of say bank runs that happened in the past, and you understand the degree to which our system is very dependent on confidence, and we have a very integrated network, people can communicate instantly with the technology we have available, and people talk, so it's very conceivable. I can't say I have firsthand knowledge, but it's extremely conceivable this kind of scenario because you have people who are very prone to herding and acting in the same way. And as they saw to a certain extent, say you know with the Bear Stearns debacle, the when with that episode, is that sometimes the first guy out is the winner. So it isn't such a bad theory when someone shouts fire in a theater, for example, to head for the exits and try to get out first. The problem is that if everyone acts that way, then it becomes you know becomes a disaster scenario. But in reality, it makes the first guy out usually ends up in the best position.
 
 [00:56:55] Art Bell:  
-Well, I there must be something to it because I recall all the big guys, government and otherwise, were called into a room. The story went, and it was told to them what was going on, and all the oxygen left the room. You know, it was really scary stuff. And this was apparently during that electronic bank run, if that's what it was. So there's probably some truth, if not complete truth, to the whole thing. Yes.
+Well, I there must be something to it because I recall all the big guys, government and otherwise, were called into a room. The story went, and it was told to them what was going on, and all the oxygen left the room. You know, it was really scary stuff. And this was apparently during that electronic bank run, if that's what it was.
+
+[00:57:16] Michael J. Panzner:  
+Sure.
+
+[00:57:17] Art Bell:  
+So there's probably some truth, if not complete truth, to the whole thing. Yes.
 
 [00:57:24] Michael J. Panzner:  
 Yeah, and I think you raised the point earlier, is that, you know, how is this perhaps how is this depression and so to speak going to be different than the last one? And there will be differences. I mean, I don't think we're going to see people selling apples on corner street corners, but I think you know the sort of 21st century equivalent of a bank run is the sort of electronic money run that we've seen and the you know the run away from certain institutions in the wholesale money markets, certain brokerage institutions. So it's not the small community banks that people lined up outdoors outside the door waiting to get their money back but it's the sort of big institutions which effectively can pick up the phone or click into their computer, arrange for a transfer and boom the wheels are in motion. So and they can do this with extraordinary speed. So there is definitely a sort of a double-edged sword here when you talk about the digital age because of the speed and the size and the efficiency with which people can throw money around.
@@ -948,7 +954,7 @@ Well, there's a lot of you know. Actually, I had that same debate, and that's on
 Okay. All right. To Michael in Florida, you're on with Michael. Hello.
 
 [02:18:23] Caller 11 (Larry):  
-Hello.
+Hello, Art.
 
 [02:18:24] Art Bell:  
 I'm sorry, Larry. You're Larry, right?

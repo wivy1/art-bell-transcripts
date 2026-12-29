@@ -608,10 +608,10 @@ It is, but I'm curious why you predicate one on the other?
 Because the same degree of rigor,
 
 [01:04:05] Art Bell:  
-Right? No, I understand
+Right. No, I understand that.
 
 [01:04:05] Edward A. Dames:  
-Was used to do both. And if we're wrong about the nuclear weapon on the Korean Peninsula, then I then it's a very then we are probably wrong about the kill shot too. Now we think we believe at PSI TECH that we're not wrong.
+Was- was used to do both. And if we're wrong about the nuclear weapon on the Korean Peninsula, then I then it's a very then we are probably wrong about the kill shot too. Now we think we believe at PSI TECH that we're not wrong.
 
 [01:04:20] Art Bell:  
 Okay, but what does that mean in terms of what will that mean to you in terms of protocols and what you're doing if it doesn't happen?
@@ -1970,10 +1970,10 @@ Oh, no kidding!
 Yeah, it's a simple. It's a geological. It's a geological artifact. If you follow, there's at the bottom of Mel's hole, there is a river, a stream actually, and that flows out to the west towards the sea.
 
 [02:53:29] Art Bell:  
-Really? Huh.
+Really?
 
 [02:53:31] Edward A. Dames:  
-At the bottom of the hole, there's all kinds of trash. I mean, there's a ledge, and then there's it goes down below that. There's refrigerators and all kinds of junk and trash. But there's a river. It is. This is a naturally occurring lava tube. It's an ancient lava tube, and flows this river. And this is an aquifer in this lava tube. The aquifer follows the lava tube to the west.
+Uh-huh. At the bottom of the hole, there's all kinds of trash. I mean, there's a ledge, and then there's it goes down below that. There's refrigerators and all kinds of junk and trash. But there's a river. It is. This is a naturally occurring lava tube. It's an ancient lava tube, and flows this river. And this is an aquifer in this lava tube. The aquifer follows the lava tube to the west.
 
 [02:53:53] Art Bell:  
 Well, as a matter of fact, if you recall, I don't know whether you do or not, but they that was the first thing that Mel said for years and years, people had been throwing dead cows, old refrigerators, you name it. They've been throwing it in that hole. That's how it all began.
@@ -2183,7 +2183,13 @@ Okay, what about Okay, personally, I have incurred a lot of debts, mostly trying
 We have not looked at either the cause or treatments or cures. No.
 
 [03:06:02] Caller 11 (Chris):  
-Okay. Not for someone who is in debt right now. What would you say? Maybe incur even more because you're going to be. I mean, you're going to have no goods and no services available to you for a short period of time, or maybe a long period of time, or and because debt will be wiped out anyway, or be very careful, which is what I've been doing, and live on a day-to-day basis.
+Okay.
+
+[03:06:03] Edward A. Dames:  
+Not for that.
+
+[03:06:03] Caller 11 (Chris):  
+And for someone who is in debt right now, what would you say? Maybe incur even more because you're going to be. I mean, you're going to have no goods and no services available to you for a short period of time, or maybe a long period of time, or and because debt will be wiped out anyway, or be very careful, which is what I've been doing, and live on a day-to-day basis.
 
 [03:06:24] Edward A. Dames:  
 Those are personal decisions. I don't have any recommendations.

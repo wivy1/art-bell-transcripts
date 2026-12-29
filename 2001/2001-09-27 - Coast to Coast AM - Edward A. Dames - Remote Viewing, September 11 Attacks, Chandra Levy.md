@@ -344,7 +344,13 @@ Anyway, anyway, go ahead.
 Well, you know, this is a little bit. I haven't heard many people talk about this on any of the media, but it's a concern that I've had with organized crime in this country. And I'm totally on board with George Bush. I think he's doing an excellent job. And as I mean, it's pretty obvious that we are devoting our complete, full resources to fighting terrorism and hunting down these guys. I mean, the DEA is involved. You know, the FBI, of course, the CIA. I just wonder, you know, with their backs turned to the problems in this country, especially with the war on drugs. I was just wondering, you know, how you felt about that. If you thought about that at all,
 
 [00:24:01] Art Bell:  
-Well, you mentioned organized crime. What do you mean? Do you mean that organized crime is going to have something of a free hand in some way or another to operate while all of this is going on that captures our attention?
+Well, you mentioned organized crime. What do you mean? Do you mean that
+
+[00:24:06] Caller 5 (Ronnie):  
+Well-
+
+[00:24:06] Art Bell:  
+organized crime is going to have something of a free hand in some way or another to operate while all of this is going on that captures our attention?
 
 [00:24:13] Caller 5 (Ronnie):  
 That is really a side fear of mine. You know,
@@ -1550,10 +1556,22 @@ It does
 Actually, and I wonder if there's any kind of if that makes you think of why is that? Is that possibly because I mean, America's always been compared to Rome. The Colosseum in Rome was where Rome gladiators fought. The World Trade Center is where our financial gladiators fought.
 
 [01:55:25] Art Bell:  
-Actually, now, sir, that that has been removed and will be a part, I understand, of a memorial to those who died. So yes. But
+Actually, now, sir, that that has been removed and will be a part, I understand, of a memorial to the-
+
+[01:55:31] Caller 14:  
+Right.
+
+[01:55:31] Art Bell:  
+to those who died.
+
+[01:55:32] Caller 14:  
+Right.
+
+[01:55:33] Art Bell:  
+So yes.
 
 [01:55:33] Caller 14:  
-I just wondered if anybody thought that that was interesting that it looked like that.
+But I just wondered if, if anybody thought that that was interesting that it looked like that.
 
 [01:55:37] Art Bell:  
 Well, interesting, but I don't know how it relates to any question that Ed can answer. Right, Ed?

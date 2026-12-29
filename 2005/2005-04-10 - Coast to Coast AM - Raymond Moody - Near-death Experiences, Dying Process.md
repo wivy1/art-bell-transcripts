@@ -632,7 +632,13 @@ Yeah, I mean there are variations, wide variations, but they are they seem to be
 And how many of these are reported as positive versus negative?
 
 [01:20:49] Raymond Moody:  
-Well, most of them are reported as positive in this part of the experience where people say that they see their whole life portrayed around them in a panorama. They see everything they've ever done there at once in full color, three dimensions. And when they re-witness the events of their lives, they see them not from the perspective they had when they were doing these things, but rather they are watching themselves as a third person. And when they see themselves doing some something unkind or unloving to a fellow human being,
+Well, most of them are reported as positive in this part of the experience where people say that they see their whole life portrayed around them in a panorama.
+
+[01:21:02] Art Bell:  
+Yes.
+
+[01:21:02] Raymond Moody:  
+They see everything they've ever done there at once in full color, three dimensions. And when they re-witness the events of their lives, they see them not from the perspective they had when they were doing these things, but rather they are watching themselves as a third person. And when they see themselves doing some something unkind or unloving to a fellow human being,
 
 [01:21:28] Art Bell:  
 Yes.

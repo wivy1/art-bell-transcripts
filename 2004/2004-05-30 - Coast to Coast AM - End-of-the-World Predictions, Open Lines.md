@@ -508,10 +508,10 @@ And how was it?
 It wasn't too. I mean, the sirens went off and everything, but we didn't get hit directly.
 
 [00:31:14] Art Bell:  
-Did you see any thunderheads in the area that looked like?
+Mm-hmm. Did you see any thunderheads in the area that looked like-
 
 [00:31:19] Caller 6 (Jeff):  
-They had us at the center of the store, so we, so I was, so I couldn't see anything.
+Well, they had us at the center of the store, so we, so I was, so I couldn't see anything.
 
 [00:31:23] Art Bell:  
 I see.
@@ -2569,7 +2569,19 @@ Her wretched self. I'm the one who saved her salvation.
 Her wretched self.
 
 [01:58:06] Caller 31 (J.C. Webster III):  
-That's right. I saved her from the boiling pits of sewage, where all of your listeners are going. By the way, I wanted all your weak willed, degenerate, decadent European listeners.
+That's right. I saved her from the boiling pits of sewage, where all of your listeners are going, by the way.
+
+[01:58:11] Art Bell:  
+Yeah.
+
+[01:58:11] Caller 31 (J.C. Webster III):  
+I wanted all your weak-willed,
+
+[01:58:13] Art Bell:  
+All right.
+
+[01:58:13] Caller 31 (J.C. Webster III):  
+degenerate, decadent European listeners.
 
 [01:58:16] Art Bell:  
 Oh, that does it. That's it. Well, there's a voice from the past. He hasn't been around in a while. Edna, he's all yours, baby. First-time caller line, you're on the air.
@@ -2638,7 +2650,13 @@ That's right.
 Yeah.
 
 [01:59:54] Caller 32:  
-And it kind of leaves you with just a wow, a wow feeling. It was one of those movies that I think I would have to pay to go back and see a second time.
+And it kind of leaves you with just a wow, a wow feeling.
+
+[01:59:58] Art Bell:  
+Yeah.
+
+[01:59:58] Caller 32:  
+It was one of those movies that I think I would have to pay to go back and see a second time.
 
 [02:00:04] Art Bell:  
 Yeah. Well, thank you. It's exciting that it is doing so well, and above all, I hope it. You know, I really hope it starts people thinking about our environment.
@@ -3847,7 +3865,13 @@ Well, I don't think the odds are good because the weapons are there, and the peo
 Yeah, they don't adhere to the MAD, the mutual assured destruction theory.
 
 [02:51:01] Art Bell:  
-They don't even fit into that. There's nowhere they fit into that. They want mutual assured destruction.
+They don't even fit into that. There's nowhere they fit into that. They want-
+
+[02:51:05] Caller 50 (Joe):  
+That's right.
+
+[02:51:05] Art Bell:  
+They want mutual assured destruction.
 
 [02:51:08] Caller 50 (Joe):  
 And it worries me because you know, basically, an atomic bomb is not hard to build. Only the materials are hard to obtain. Not hard to build one.

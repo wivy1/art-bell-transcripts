@@ -167,7 +167,22 @@ Well, when I first saw it as a when it was a big ball of light, I thought that m
 Sure.
 
 [00:15:40] Cindy Rash:  
-But then when it blinked out. Then you realized what you had, right? Because it wasn't like there was any clouds between my eyes and it. And it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected, and it was definitely round and it had these perimeter lights that seemed to be moving and shifting fluidly around it. Right. And there must have been because I know that bridge. There must have been at least maybe 50, 100 cars. Had to be. Well, I you know that had to be. It's definitely a UFO, unidentified flying object. I've never seen any planes like that.
+But then when it blinked out. Then you realized what you had, right? Because it wasn't like there was any clouds between my eyes and it. And it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected.
+
+[00:16:06] Linda Moulton Howe:  
+And it was definitely round and it had these perimeter lights that seemed to be moving and shifting fluidly around it.
+
+[00:16:13] Cindy Rash:  
+Right.
+
+[00:16:14] Linda Moulton Howe:  
+And there must have been because I know that bridge. There must have been at least maybe 50, 100 cars.
+
+[00:16:20] Don Rash:  
+Had to be.
+
+[00:16:21] Cindy Rash:  
+Well, I, you know, that had to be. It's definitely a UFO, unidentified flying object. I've never seen any planes like that.
 
 [00:16:29] Art Bell:  
 Were cars slowing? Were people, other people, seemingly seeing the same thing?

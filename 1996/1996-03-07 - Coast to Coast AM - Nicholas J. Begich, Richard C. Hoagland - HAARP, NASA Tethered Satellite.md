@@ -712,10 +712,10 @@ Yes, we will.
 All right. Well,
 
 [01:35:57] Richard C. Hoagland:  
-We are. See, I have been avoiding the web until we were ready for putting our own research on, and even as I speak tonight, we're moving much faster than we were before. Before our event in Washington, I would like to have our website up and active. And best way for you to do it, right?
+We are. See, I have been avoiding the web until we were ready for putting our own research on, and even as I speak tonight, we're moving much faster than we were before. Before our event in Washington, I would like to have our website up and active. And-
 
-[01:36:14] Art Bell:  
-Look, Richard, my website's taken 10,000 hits a day. The best place you can be right now.
+[01:36:13] Art Bell:  
+Best way for you to do it right- Look, Richard, my website's taken 10,000 hits a day. The best place you can be right now.
 
 [01:36:22] Richard C. Hoagland:  
 I understand. I understand. We're in total agreement. But what we found though is that someone has not written codes to translate from a fax or even a document file into the language that the web uses.

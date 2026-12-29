@@ -2152,11 +2152,11 @@ All right, tell me about this. I mean, they took you to it.
 [01:38:38] Mel Waters:  
 They took me there. I was. I was not. I did not go all the way up to the hole, but there was conversations between the Native Americans and the Basque and blah blah blah, and they basically agreed that you know everything was as it should be. That I wasn't you know from CNN or the FBI or CIA or whatever.
 
-[01:38:57] Art Bell:  
-Right.
+[01:38:56] Art Bell:  
+Right, right, right.
 
 [01:38:57] Mel Waters:  
-Right. Right. And so I went there, and I got to see the hole.
+And so I went there, and I got to see the hole. Now-
 
 [01:39:03] Art Bell:  
 All right. What's there?

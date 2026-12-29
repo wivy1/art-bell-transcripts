@@ -492,7 +492,25 @@ In a tube.
 In a tube. And now, didn't madman used to say he went into a tube or something when he?
 
 [01:00:17] Art Bell:  
-No, no, not a tube. Oh, I know now what you're referring to. No, he had sort of a gate, a gate like device that was creating this field that he claimed. He first made a small model and threw a little bolt, you know, a little bolt, a metal bolt through it, and the metal bolt disappeared as it went through the device, and then reappeared on the other side. Now, Madman was going to expand and build a large model. That was just a scale model, and he was going to build a large model. And I could not discourage him. He was going to walk through this field that he created. So not so much a tube.
+No, no, not a tube. Oh, I know now what you're referring to. No, he had sort of a gate, a gate like device that was creating this field that he claimed. He first made a small model
+
+[01:00:36] Caller 1 (Marianne):  
+Yes.
+
+[01:00:36] Art Bell:  
+and threw a little bolt, you know, a little bolt, a metal bolt through it, and the metal bolt disappeared as it went through the device, and then reappeared on the other side.
+
+[01:00:45] Caller 1 (Marianne):  
+Oh, I see.
+
+[01:00:46] Art Bell:  
+Now, Madman was going to expand and build a large model. That was just a scale model,
+
+[01:00:52] Caller 1 (Marianne):  
+Okay.
+
+[01:00:52] Art Bell:  
+and he was going to build a large model. And I could not discourage him. He was going to walk through this field that he created. So not so much a tube.
 
 [01:01:00] Caller 1 (Marianne):  
 Well, the man said in the article stated that a man was found crushed to death in a tube, and the clothing was not from the '30s. They did you know they didn't understand what the clothing was from, but the gentleman said there was something that was found with the body, which the police of course did not recognize.
@@ -504,7 +522,13 @@ Yes.
 And they had a photo of it, and he said it was a cell phone.
 
 [01:01:26] Art Bell:  
-Wow. Well, you know maybe it was, and maybe it wasn't. Madman. Who's to know? But maybe it was certainly an example of some kind of time travel gone wrong. Wow, fascinating.
+Wow. Well, you know maybe it was, and maybe it wasn't. Madman. Who's to know? But maybe it was certainly an example of some kind of time travel gone wrong.
+
+[01:01:37] Caller 1 (Marianne):  
+Mm.
+
+[01:01:37] Art Bell:  
+Wow, fascinating.
 
 [01:01:38] Caller 1 (Marianne):  
 I know. And the other thing I want to tell you that you were talking about our eyes are seeing faster now.
@@ -1253,8 +1277,8 @@ The creature.
 [01:40:39] Caller 10 (Jeremy):  
 Yeah, I know exactly what that is.
 
-[01:40:41] Art Bell:  
-And what do you think that is?
+[01:40:40] Art Bell:  
+All right, now, and what do you think that is?
 
 [01:40:43] Caller 10 (Jeremy):  
 It's a wolf. They're like parasites that get on rabbits in the summertime. Well, well, they get on cottontail rabbits.
@@ -1991,10 +2015,28 @@ Yeah, routine. Just about every day. And this particular morning, when I got hom
 Yeah.
 
 [02:12:23] Caller 17 (Don):  
-She said, You were here thirty minutes ago. Oh. Okay. Oh, really? The thing with it is, she heard me come through the door and she heard the count the lunch container hit the counter. Right. And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there. Of course,
+She said, You were here thirty minutes ago.
+
+[02:12:27] Art Bell:  
+Oh, oh.
+
+[02:12:27] Caller 17 (Don):  
+Okay.
+
+[02:12:29] Art Bell:  
+Oh, really?
+
+[02:12:30] Caller 17 (Don):  
+The thing with it is, she heard me come through the door and she heard the count the lunch container hit the counter.
+
+[02:12:36] Art Bell:  
+Right.
+
+[02:12:37] Caller 17 (Don):  
+And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there.
 
 [02:12:46] Art Bell:  
-And then you're telling me 30 minutes later you came home. You came home for what you considered to be the first time, right? And she's totally freaked out behind the door.
+Of course. And then you're telling me 30 minutes later you came home. You came home for what you considered to be the first time, right? And she's totally freaked out behind the door.
 
 [02:12:56] Caller 17 (Don):  
 That's correct.

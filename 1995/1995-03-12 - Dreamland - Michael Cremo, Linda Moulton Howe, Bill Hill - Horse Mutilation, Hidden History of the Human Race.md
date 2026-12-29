@@ -332,7 +332,13 @@ Now, a lot of them are kept in a natural history museum in a little town called 
 Sure is.
 
 [00:26:50] Michael Cremo:  
-According to your standard accounts, you wouldn't have- You would just have some maybe one-celled creatures living in the ocean at that time. So we think, and this is something that the standard scientists recognize. For example, William Howells, who's again one of the big anthropologists of this century, one of the architects of the current paradigm. When he read The Hidden History of the Human Race, he said, "Well, Michael, what you've done here is you've called into question not only our whole picture of human origins, but our whole picture of how life could have arisen on this planet. What you're suggesting is that no evolutionary idea that you could possibly think of could work," and that's, and that's a fact. So where we're headed is towards some kind of extraterrestrial-
+According to your standard accounts, you wouldn't have- You would just have some maybe one-celled creatures living in the ocean at that time.
+
+[00:26:59] Art Bell:  
+Mm-hmm.
+
+[00:27:00] Michael Cremo:  
+So we think, and this is something that the standard scientists recognize. For example, William Howells, who's again one of the big anthropologists of this century, one of the architects of the current paradigm. When he read The Hidden History of the Human Race, he said, "Well, Michael, what you've done here is you've called into question not only our whole picture of human origins, but our whole picture of how life could have arisen on this planet. What you're suggesting is that no evolutionary idea that you could possibly think of could work," and that's, and that's a fact. So where we're headed is towards some kind of extraterrestrial-
 
 [00:27:46] Art Bell:  
 Oh, I was going to get to that. Well, are you believing then that some sort of extraterrestrial source is responsible for our creation, our placement here, and is still to this day watching over us? Is that-

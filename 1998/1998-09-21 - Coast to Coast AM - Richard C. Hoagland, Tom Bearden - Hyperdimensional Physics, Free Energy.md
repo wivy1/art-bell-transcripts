@@ -1843,7 +1843,13 @@ And at that point, they got him. They suppressed the whole effort. But he actual
 Well- here's the-
 
 [02:05:42] Tom Bearden:  
-Dedifferentiation is known. Becker in this country did that.
+Dedifferentiation is known. Becker in this country-
+
+[02:05:45] Art Bell:  
+Tom.
+
+[02:05:46] Tom Bearden:  
+Did that.
 
 [02:05:46] Art Bell:  
 Tom, let me stop you and ask you a question. It seems like the right place to ask it. Somebody in email sent me a summary, or said there is a website with a summary of your contributions and claims. And one of the claims, according to that site, is that the Russian scalar electromagnetic weapons appear to be involved in UFO abductions and reports of cattle mutilations?

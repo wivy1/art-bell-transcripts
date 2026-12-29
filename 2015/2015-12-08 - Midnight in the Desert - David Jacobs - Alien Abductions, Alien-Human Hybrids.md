@@ -1040,7 +1040,13 @@ What's that?
 I understand.
 
 [01:52:46] David Jacobs:  
-Well, no, this is personal, personal, personal, personal reasons that have to do with my family and so forth. Not my immediate family, but and but they have the question is when there's a guard who comes around to check to see whether they're there or not. Is there a small gray alien standing in the cell controlling that guard who looks in and says, "Oh, nothing here. Everything is fine. No problem." And goes on to the next cell. That would be the only way that they could do it, because there's checks all the time. I would assume to see whether the prisoners are asleep or not and all that. If they're missing during the daytime, that would be noticed.
+Well, no, this is personal, personal, personal, personal reasons that have to do with my family and so forth.
+
+[01:52:52] Art Bell:  
+Okay.
+
+[01:52:52] David Jacobs:  
+Not my immediate family, but and but they have the question is when there's a guard who comes around to check to see whether they're there or not. Is there a small gray alien standing in the cell controlling that guard who looks in and says, "Oh, nothing here. Everything is fine. No problem." And goes on to the next cell. That would be the only way that they could do it, because there's checks all the time. I would assume to see whether the prisoners are asleep or not and all that. If they're missing during the daytime, that would be noticed.
 
 [01:53:34] Art Bell:  
 Indeed, so all right. I want to move along here. Atlanta, Georgia. I think you're on the air with Dr. Jacobs.

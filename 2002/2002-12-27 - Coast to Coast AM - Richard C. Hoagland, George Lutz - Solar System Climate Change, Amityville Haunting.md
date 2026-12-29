@@ -509,7 +509,13 @@ And it was a place called Sumer.
 Yes,
 
 [00:31:54] Richard C. Hoagland:  
-Slash Akkadia slash Babylon, the Babylonian Empire.
+Slash Akkadia slash Babylon,
+
+[00:31:58] Art Bell:  
+Mm-hmm.
+
+[00:31:58] Richard C. Hoagland:  
+The Babylonian Empire.
 
 [00:31:59] Art Bell:  
 Yes,
@@ -1907,7 +1913,13 @@ It was different on each of us, Art, but it wasn't. I don't think of it in those
 Well, did he ever break down and actually tell you what he really thought about that house? Obviously, if he said, "You're still there?" like that-
 
 [01:58:50] George Lutz:  
-Yes, he did. And then it was after we moved out.
+Yes, he did.
+
+[01:58:51] Art Bell:  
+And then-
+
+[01:58:51] George Lutz:  
+But it was after we moved out.
 
 [01:58:52] Art Bell:  
 Yeah. And what did he say?

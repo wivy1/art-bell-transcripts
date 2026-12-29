@@ -2452,7 +2452,7 @@ Right. Exactly.
 Uh huh. I think that's been thoroughly discussed.
 
 [01:58:58] Caller 24 (Jason):  
-Within the last day.
+Within- within the last day?
 
 [01:59:00] Art Bell:  
 Yep.

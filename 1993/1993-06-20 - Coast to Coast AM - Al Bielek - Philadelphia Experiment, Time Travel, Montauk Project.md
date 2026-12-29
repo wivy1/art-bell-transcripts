@@ -86,7 +86,7 @@ Under the name of Edward Cameron.
 I see.
 
 [00:08:59] Al Bielek:  
-How does Al Bielek? I have to stress that because of what happened later. So we both joined the Navy. We were given, shall we say, a 90-day wonder school treatment by the Navy for officers who were for special assignment. We were given commissions upon enlistment, a lieutenant JG, which was quite standard at that time.
+Not as Al Bielek. I have to stress that because of what happened later. So we both joined the Navy. We were given, shall we say, a 90-day wonder school treatment by the Navy for officers who were for special assignment. We were given commissions upon enlistment, a lieutenant JG, which was quite standard at that time.
 
 And then in January 1940, we were assigned to the Institute, the Institute of Advanced Study, where we were brought up to speed on the project. We didn't know really what we were going to be assigned to, but we knew we were going to be on some special project. And that's how we became both Duncan, my brother, and myself became involved in the Philadelphia Experiment. It was not called the Philadelphia Experiment in the early stage. It was still known as Project Invisibility, its correct name under the code name given by the Navy when they classified it was Project Rainbow. So we were brought on board at the Institute here in 1940 in January, and then they had the test in September, and then it was when they classified it and it became Project Rainbow. It was still Project Invisibility when we joined.
 
@@ -1009,7 +1009,13 @@ From Alaska again. All right.
 Okay.
 
 [01:40:25] Art Bell:  
-Go ahead. Oh, turn your radio off, sir. That's number one. Got that? Turn your radio off.
+Go ahead. Oh, turn your radio off, sir. That's number one. Turn your-
+
+[01:40:28] Caller 6:  
+Got that.
+
+[01:40:28] Art Bell:  
+Turn your radio off.
 
 [01:40:29] Al Bielek:  
 Your caller is weak on the line.

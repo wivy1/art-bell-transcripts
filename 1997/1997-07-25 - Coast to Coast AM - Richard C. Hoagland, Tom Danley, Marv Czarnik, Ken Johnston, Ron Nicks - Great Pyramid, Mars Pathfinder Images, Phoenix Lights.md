@@ -341,10 +341,16 @@ Oh, to the end, probably 30 more feet.
 And then there's another room.
 
 [00:32:32] Tom Danley:  
-Yeah.
+Yeah. Right.
 
 [00:32:33] Richard C. Hoagland:  
-Right. Right. So there are two.
+Right?
+
+[00:32:34] Tom Danley:  
+Right.
+
+[00:32:34] Richard C. Hoagland:  
+So there are two.
 
 [00:32:35] Art Bell:  
 Now you're describing it as a room, but again, I want to suggest it probably was not an intended room. They probably reached a point where they thought something is very near us. Let's enlarge it.
@@ -1292,7 +1298,7 @@ I said they're just a slightly bit north of northwest.
 All right.
 
 [01:45:39] Richard C. Hoagland:  
-What would you estimate they're over? What physical position in the city?
+What would you estimate they're over? What- what physical position in the city?
 
 [01:45:42] Caller 1 (John):  
 From where I'm sitting here at the radio station, I would say they're probably over the Luke Air Force Base area.
@@ -1319,7 +1325,13 @@ John, why don't I do this? Why don't I check back with you at the top of the hou
 Okay, will do.
 
 [01:46:35] Art Bell:  
-All right, John. Thank you so much. Thank you. Take care. Wow.
+All right, John. Thank you so much.
+
+[01:46:37] Caller 1 (John):  
+Thank you.
+
+[01:46:38] Art Bell:  
+Take care. Wow.
 
 [01:46:39] Richard C. Hoagland:  
 Yes. Interesting.
@@ -1739,10 +1751,22 @@ Is that Ramona on that After Dark commercial?
 No.
 
 [02:08:20] Richard C. Hoagland:  
-It isn't. No.
+It isn't?
 
 [02:08:20] Art Bell:  
-Gosh, could be a sister. No. Well, yeah, very similar voice. Very similar. That's a young lady named Lisa at the network.
+No.
+
+[02:08:21] Richard C. Hoagland:  
+Gosh, could be a sister.
+
+[02:08:21] Art Bell:  
+No. No. Well, yeah, very similar voice. That is-
+
+[02:08:24] Richard C. Hoagland:  
+Very similar.
+
+[02:08:24] Art Bell:  
+That's a young lady named Lisa at the network.
 
 [02:08:29] Richard C. Hoagland:  
 Oh my gosh! Well, she has an unknown twin.

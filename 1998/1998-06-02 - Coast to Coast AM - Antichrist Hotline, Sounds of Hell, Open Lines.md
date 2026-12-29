@@ -31,7 +31,31 @@ Yeah, it's like you're looking at Mister Outdoors when you see him. I mean, he l
 Sounds very healthy.
 
 [00:10:12] Art Bell:  
-Mm-hmm. Yeah, he's. And oh, you know what? I'm you know I'm kind of glad you mentioned it because I now have two PETA people. You know PETA, right? PETA as in, no, PETA, PETA. Are People Eating Tasty Animals? PETA. Anyway, all right. Yeah, two PETA people who want to come on and debate him, and I lost his number. Oh gosh! So when I get it, I'm going to set up that debate.
+Mm-hmm.
+
+[00:10:13] Caller 1 (Frenchie):  
+Yeah, he said-
+
+[00:10:14] Art Bell:  
+And oh, you know what? I'm you know I'm kind of glad you mentioned it because I now have two PETA people. You know PETA, right?
+
+[00:10:21] Caller 1 (Frenchie):  
+Peter as in-
+
+[00:10:22] Art Bell:  
+No, PETA, PETA.
+
+[00:10:24] Caller 1 (Frenchie):  
+PETA?
+
+[00:10:25] Art Bell:  
+People Eating Tasty Animals. PETA. Anyway,
+
+[00:10:30] Caller 1 (Frenchie):  
+All right, yeah, PETA crowd.
+
+[00:10:31] Art Bell:  
+Two PETA people who want to come on and debate him, and I lost his number. Oh gosh! So when I get it, I'm going to set up that debate.
 
 [00:10:39] Caller 1 (Frenchie):  
 Listen. Yes. He had the ferrets eating faces.
@@ -706,13 +730,13 @@ And see if you can you know there's bound to be one voice in the middle of the n
 I hope so.
 
 [00:49:28] Art Bell:  
-You do? Well,
+You do?
 
 [00:49:28] Caller 10:  
-I mean,
+Well, I mean, I don't hope so, but-
 
 [00:49:29] Art Bell:  
-I know. Oh, now listen to you.
+You- Oh, oh, now listen to you.
 
 [00:49:32] Caller 10:  
 Well,
@@ -1090,10 +1114,10 @@ Nicholas in Kentucky already suspicious. Nicholas.
 Why is that?
 
 [01:05:57] Art Bell:  
-Well, I don't know, Nicholas. I could imagine that somebody of true evil would take a name associated with great joy, as in Saint Nicholas, as in.
+Well, I don't know, Nicholas. I could imagine that somebody of true evil would take a name associated with great joy, as in Saint Nicholas, as in San-
 
 [01:06:08] Caller 16 (Nicholas):  
-Why? It was given to me by my mother. So I'm not sure about that.
+Well, it was, it was given to me by my mother. So I'm not sure about that.
 
 [01:06:12] Art Bell:  
 Your mother, huh?
@@ -1699,10 +1723,16 @@ Sure, it was.
 Everyone knows that the Antichrist was on South Park several episodes back.
 
 [01:26:32] Art Bell:  
-I know, and they had him in a battle with Jesus. That's right.
+I know, and they had him in a battle with Jesus.
+
+[01:26:38] Caller 23 (Steve):  
+That's right.
+
+[01:26:39] Art Bell:  
+Right?
 
 [01:26:40] Caller 23 (Steve):  
-Right. That was quite the battle too.
+That was quite the battle too, huh?
 
 [01:26:41] Art Bell:  
 And if I ever, if I could come up now, I see that has, of course, occurred to me. If I could come up with a really good-sounding Antichrist, one who really might be the real thing, or sounds to be the real thing, then I might go for the other side, and then we could have such a battle right here between good and evil.
@@ -2203,13 +2233,7 @@ Yes, Dan in Virginia. How are you doing?
 Fantastic. Did you know yesterday that the capital, the U.S. capital, was exorcised?
 
 [01:42:52] Art Bell:  
-Ah, yes, I heard that. Yes.
-
-[01:42:55] Caller 28 (Dan):  
-Yeah.
-
-[01:42:55] Art Bell:  
-I know that an exorcist went there, and I believe pointed a sword up toward the steps
+Ah, yes, I heard that. Yes, I know that an exorcist went there, and I believe pointed a sword up toward the steps
 
 [01:43:01] Caller 28 (Dan):  
 Yeah.
@@ -3103,7 +3127,7 @@ Would he allow people to quote the Bible on the air? No, no,
 No, he wouldn't.
 
 [02:13:02] Art Bell:  
-No, he wouldn't. That's right.
+No, he wouldn't. That's right. West of the Rockies, you're on the air. Hello. Hello?
 
 [02:13:09] Caller 36:  
 Hello.

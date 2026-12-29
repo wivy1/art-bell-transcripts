@@ -263,13 +263,19 @@ Hi, I've discovered you a couple of weeks ago, and you've hijacked my sleep. But
 Thank you.
 
 [00:21:00] Caller 6 (Diane):  
-I'm a man of my own thinking. I've got a few points to raise, and I'll hang up because you've got lots of interesting callers to follow. Plus, Kathleen Keating. I've been following this anthrax thing as most other people have been, and I just wanted to run through a few things. I'm really getting up my nose. Fortunately, not spores as yet.
+A man of my own thinking. I've got a few points to raise, and I'll hang up because you've got lots of interesting callers to follow. Plus, Caroline Keating. I've been following this anthrax thing as most other people have been.
+
+[00:21:13] Art Bell:  
+Mm-hmm.
+
+[00:21:13] Caller 6 (Diane):  
+And I just wanted to run through a few things. I'm really getting up my nose. Fortunately, not spores as yet.
 
 [00:21:19] Art Bell:  
 Okay.
 
 [00:21:19] Caller 6 (Diane):  
-I'm going to start off with. Did you see the wonderful, wonderful healing before we started dropping bombs anywhere? The healing prayer session at Yankee Stadium that Giuliani organized, when he had people of all faiths give a little bit of a piece from their belief, and it was all about peace and love. He had members of Islam, he had Jewish people, he had Catholics, had the whole.
+I'm going to start off with. Did you see the wonderful, wonderful healing before we started dropping bombs anywhere? The healing prayer session at Yankee Stadium that Giuliani organized, when he had people of all faiths give a little bit of a piece from their belief, and it was all about peace and love. He had members of Islam, he had Jewish people, he had Catholics, had the whole deal.
 
 [00:21:42] Art Bell:  
 Maybe they're beginning to catch on.
@@ -680,16 +686,34 @@ Yeah, and I guess that's kind of where we're going to, in a way, that's kind of 
 I'm afraid so.
 
 [00:41:57] Art Bell:  
-These warnings now, the U.S. government, as you know, is saying that this week is going to be a dangerous week. That they expect that something may well occur. That Bin Laden and group may do something. That the order may have gone out. Who knows what they know really? They don't tell us. From your point of view, what can you tell us? What do you know? What do you think?
+These warnings now, the U.S. government, as you know, is saying that this week is going to be a dangerous week. That they expect that something may well occur.
+
+[00:42:07] Kathleen Keating:  
+Mm-hmm.
+
+[00:42:07] Art Bell:  
+That Bin Laden and group may do something.
+
+[00:42:09] Kathleen Keating:  
+Mm-hmm.
+
+[00:42:09] Art Bell:  
+That the order may have gone out. Who knows what they know really? They don't tell us. From your point of view, what can you tell us? What do you know? What do you think?
 
 [00:42:21] Kathleen Keating:  
 Well, what is interesting, Art, is that my government sources and the visionaries are converging again, and that's a serious point because they did that on September 7th when I got information that we were going to be attacked. I've known for some time. You know, when we talked about it, I think it was on your show back in March that I mentioned that America was possibly going to be attacked. It bothered me because the information was hanging out there on both sides, and to watch it come together was very frightening. And I'm sure it was for everybody when they woke up on September 11th and saw that. And I think right now, from what the visionaries are saying and what the government sources are saying, we could see something as soon as tomorrow, the 31st. You're looking at the occultic number situation with 10312001 adds up to seven. You've got also Halloween, which isn't good. And
 
 [00:43:18] Art Bell:  
-But let's go back before we proceed. Yeah. It's you're claiming now that you ran the Bible code on the Taliban September 7th and knew then that four days later we were going to be attacked.
+But let's go back before we proceed. Yeah. It's you're claiming now that you ran the Bible code on the Taliban September 7th
+
+[00:43:26] Kathleen Keating:  
+Mm-hmm.
+
+[00:43:27] Art Bell:  
+and knew then that four days later we were going to be attacked or something would happen?
 
 [00:43:31] Kathleen Keating:  
-I didn't know the timing, but I did know we were going to be attacked.
+I didn't know the timing, Art, but I did know we were going to be attacked.
 
 [00:43:35] Art Bell:  
 Who did you tell? I mean, you make such a-that's quite a claim. And did you?
@@ -911,7 +935,13 @@ I think so. There was a great surge of prayer from 9/11 on for a few weeks. It's
 It is interesting, and I bet you found it so that following 9/11, President Bush used the word "evil" so many times,
 
 [00:53:32] Kathleen Keating:  
-And the "evil" one, which a lot of people use for the Antichrist, isn't that interesting? Although Bin Laden is not the Antichrist,
+And the "evil" one, which a lot of people use for the Antichrist, isn't that interesting?
+
+[00:53:37] Art Bell:  
+Yes.
+
+[00:53:37] Kathleen Keating:  
+Although Bin Laden is not the Antichrist,
 
 [00:53:40] Art Bell:  
 No,
@@ -938,7 +968,13 @@ Well,
 It has
 
 [00:53:58] Art Bell:  
-Just the very nature of the act-the indiscriminate killing of civilians, just to do it-hardly any other word fits. I was just surprised to hear the president use it. That's all I thought it was.
+Just the very nature of the act-the indiscriminate killing of civilians, just to do it-
+
+[00:54:03] Kathleen Keating:  
+Mm-hmm.
+
+[00:54:05] Art Bell:  
+hardly any other word fits. I was just surprised to hear the president use it. That's all I thought it was.
 
 [00:54:10] Kathleen Keating:  
 It was surprising, you know. But then it's been a surprising few months,
@@ -962,7 +998,13 @@ There are many who would say that what we see happening right now could easily, 
 We took a giant leap in September.
 
 [00:54:39] Art Bell:  
-If there is an Armageddon clock, you know, like the Bulletin of Atomic Scientists have this clock, and as times get dangerous, they run it up toward midnight. If there's an Armageddon clock from the religious point of view, it would seem to be pretty close to midnight, wouldn't it?
+If there is an Armageddon clock, you know, like the Bulletin of Atomic Scientists have this clock, and as times get dangerous, they run it up toward midnight.
+
+[00:54:49] Kathleen Keating:  
+Mm-hmm.
+
+[00:54:49] Art Bell:  
+If there's an Armageddon clock from the religious point of view, it would seem to be pretty close to midnight, wouldn't it?
 
 [00:54:58] Kathleen Keating:  
 That depends on us. Yes, if we don't pray, and no, if we do pray, I think we have a few more years. I think we could have as many as perhaps five to seven good years before it gets really super ugly, and that's putting it off. But we can do it. It happened, I think, in the 1400s with Saint Vincent Ferrer. The same situation where the whole world was ready to go, everything was primed, but through prayer and conversion, it was held off until this time. Certainly, we could do it now. We have even more reason to do it now with all this horrible nuclear stuff coming through.
@@ -1520,7 +1562,13 @@ The Antichrist.
 Ah.
 
 [01:24:42] Art Bell:  
-Now you've had a lot to say on my program about the Antichrist. In fact, you really met him. You believe at one point in your life.
+Now you've had a lot to say on my program about the Antichrist.
+
+[01:24:46] Kathleen Keating:  
+Yes.
+
+[01:24:46] Art Bell:  
+In fact, you really met him, you believe, at one point in your life.
 
 [01:24:51] Kathleen Keating:  
 No doubt in my mind.
@@ -3089,7 +3137,13 @@ That's always good.
 I guess that's the best way to put it.
 
 [02:30:01] Art Bell:  
-Yeah, Torn Sky. You know, when you say that, it reminds me of many things that Father Martin said. Many things. All right, Kathleen. As always, it's been great having you here. Thank you so very much.
+Yeah, Torn Sky. You know, when you say that, it reminds me of many things that Father Martin said. Many things.
+
+[02:30:07] Kathleen Keating:  
+Mm-hmm.
+
+[02:30:08] Art Bell:  
+All right, Kathleen. As always, it's been great having you here. Thank you so very much.
 
 [02:30:13] Kathleen Keating:  
 Thank you, Art. It was a pleasure. I appreciate it.

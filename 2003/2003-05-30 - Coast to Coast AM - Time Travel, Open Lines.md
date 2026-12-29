@@ -70,7 +70,19 @@ Yes, sir. I don't know how much time you're gonna allow me, but I want to tell y
 What started?
 
 [00:25:06] Caller 1 (Steve):  
-Okay, when I would go to sleep at night, I would go into like a stupor, and I would see the stars. I would close my eyes, and my brother he would actually sit there with me while I was closing my eyes and I was starting to fall asleep, and I would describe the sky, the clouds, and everything, and then I would go ahead and tell him what it was, and he would run outside, and he would describe. Yes, that's what I see, and that started the whole program.
+Okay, when I would go to sleep at night,
+
+[00:25:09] Art Bell:  
+Mm.
+
+[00:25:10] Caller 1 (Steve):  
+I would go into like a stupor, and I would see the stars. I would close my eyes, and my brother he would actually sit there with me
+
+[00:25:22] Art Bell:  
+Mm.
+
+[00:25:23] Caller 1 (Steve):  
+While I was closing my eyes and I was starting to fall asleep, and I would describe the sky, the clouds, and everything, and then I would go ahead and tell him what it was, and he would run outside, and he would describe. Yes, that's what I see, and that started the whole program.
 
 [00:25:47] Art Bell:  
 But that's not time travel, is it?
@@ -1277,7 +1289,7 @@ Yes, pure empty space, like in a vacuum.
 See, I can't. I just can't wrap my head around that. Pure empty space. How can pure empty space be doing anything prior to a creation? Pure empty space is just that. It can't wind around anything. It's empty.
 
 [01:18:39] Caller 12:  
-That's right. But we can observe that in our own universe that space does curve, and when it does curve,
+That's right. But we can observe that in our own universe that space does curve, and when it does curve, it will-
 
 [01:18:46] Art Bell:  
 I know, sir, but that's a universe filled with things like planets and suns and you know all the objects that we have seen in space. So there are things there. Now we can see that that curvature that you're talking about. But how can you postulate it was there prior to the existence of anything material?
@@ -1880,7 +1892,19 @@ Well, you're no more suspicious than I was. Believe me, I thought I was getting 
 Well, yeah.
 
 [01:49:35] Caller 18 (Steve):  
-I'm not. I'm not a far out character, you know. At any rate, they told me that these people have been in communication with me since I was five years old. And I, they asked me if I had any recollection of anything like that, and I told them that I used to go out at night, in the middle of the night, and just stare at the stars when I was a little boy, and I would see myself traveling amongst the stars. And the girl looked at me and said, "Your dream is going to come true." And when she looked at me and said that, her eyes got five times as big as they were before, and they were this green colored, like a cat's eye. And at the moment I saw those eyes, she said to me, "If you could only see your eyes right now, you would understand."
+I'm not. I'm not a far out character, you know. At any rate, they told me that these people have been in communication with me since I was five years old. And I, they asked me if I had any recollection of anything like that, and I told them that I used to go out at night, in the middle of the night, and just stare at the stars when I was a little boy, and I would see myself traveling amongst the stars.
+
+[01:50:00] Art Bell:  
+Mm.
+
+[01:50:01] Caller 18 (Steve):  
+And the girl looked at me and said, "Your dream is going to come true."
+
+[01:50:05] Art Bell:  
+Mm-hmm.
+
+[01:50:06] Caller 18 (Steve):  
+And when she looked at me and said that, her eyes got five times as big as they were before, and they were this green colored, like a cat's eye. And at the moment I saw those eyes, she said to me, "If you could only see your eyes right now, you would understand."
 
 [01:50:22] Art Bell:  
 Bette Davis eyes.
@@ -1893,6 +1917,12 @@ Great big eyes.
 
 [01:50:29] Caller 18 (Steve):  
 They took me out and asked me if I was interested, and of course I was. And they took me out in the middle of the night into fields with the cameras, and they put a camera on my chest, and they said, "We don't care what you see, but if you feel like you feel anything, snap some pictures."
+
+[01:50:46] Art Bell:  
+Hmm.
+
+[01:50:46] Caller 18 (Steve):  
+And they-
 
 [01:50:47] Art Bell:  
 Generous offer.
@@ -2933,10 +2963,16 @@ But the deja vu itself, reflecting the feeling that you were all there in that e
 Yes, it was, and I mean, it wasn't like there was a significant thing happening. There wasn't. We were just having a conversation.
 
 [02:35:46] Art Bell:  
-Oh no, that's an extremely interesting observation.
+Oh no, that's an extremely interesting observation. Hmm.
 
 [02:35:51] Caller 26 (Kathleen):  
-But it was almost like it didn't get. There was two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was 12 of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, "What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
+But it was almost like it didn't get- There was
+
+[02:35:53] Art Bell:  
+Hmm.
+
+[02:35:53] Caller 26 (Kathleen):  
+Two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was 12 of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, "What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
 
 [02:36:23] Art Bell:  
 A seven-point Richter déjà vu. Yeah, no, I'm with you, and that would occur to many people at one time. Isn't that intriguing?

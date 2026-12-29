@@ -2801,10 +2801,28 @@ Hi, Warren. I'm one of those people that enjoys and also respects weather. There
 This is a really good question.
 
 [03:41:29] Caller 22:  
-West to east, directly west to east, right across the city.
+West to east, directly west to east.
+
+[03:41:32] Art Bell:  
+Yep.
+
+[03:41:32] Caller 22:  
+Right across the city.
 
 [03:41:33] Art Bell:  
-A wonderful question. It's occurred also in Colorado where it has taken trees right down to the ground. Oh yeah, these weird corridors of wind. What are those, Warren?
+A wonderful question. It's occurred also in Colorado where it has taken trees right down to the ground.
+
+[03:41:38] Caller 22:  
+Oh yeah.
+
+[03:41:39] Art Bell:  
+These weird corridors of wind.
+
+[03:41:41] Caller 22:  
+Yep.
+
+[03:41:41] Art Bell:  
+What are those, Warren?
 
 [03:41:43] Warren Faidley:  
 Well, it depends. You know, the it depends on what kind of winds you're talking about. This winds from like you had today, which aren't necessarily associated with a convective type storm system, that are more associated with a low pressure system, are winds that are associated with a storm. You know, there's all kinds of complexities involved. In again, we were talking earlier about the microbursts being very narrow. You know, maybe less than 3 miles in width. It just depends on the type of storm or what's generating those winds. And I don't know specifically what he was referring to.

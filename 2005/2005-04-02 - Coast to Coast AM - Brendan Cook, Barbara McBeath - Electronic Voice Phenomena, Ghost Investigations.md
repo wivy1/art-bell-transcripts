@@ -315,7 +315,7 @@ Hello, Art. How are you? It's Joe from WRKO Radio in the rainy city of Boston.
 Hey, Joe.
 
 [00:40:54] Caller 6 (Joe):  
-How you doing? I'm going to give my condolences because I am a Catholic, and it's a shame what happened to the Pope. But we're all going to go that way.
+How you doing? I'm going to give my condolences because I am a Catholic, and it's a shame what happened to the Pope. But we're all going to go that way, you know.
 
 [00:41:01] Art Bell:  
 Of course.

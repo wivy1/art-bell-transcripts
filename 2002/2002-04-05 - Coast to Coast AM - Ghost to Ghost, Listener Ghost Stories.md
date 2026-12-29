@@ -871,7 +871,7 @@ Yeah.
 Yeah. Okay.
 
 [01:18:41] Caller 6:  
-Yeah, we got to sleeper berth.
+Yeah, we got a sleeper berth.
 
 [01:18:43] Art Bell:  
 Right.
@@ -1237,10 +1237,22 @@ Long tendrils. This sounds classically like a shadow person story.
 Exactly.
 
 [01:45:56] Art Bell:  
-And you describe it as blacker than black. Blacker than black. Something that would be black within a totally dark room.
+And you describe it as blacker than black. That I can understand.
+
+[01:46:00] Caller 9 (Mark):  
+Blacker than black. And-
+
+[01:46:01] Art Bell:  
+Something that would be black within a totally dark room.
+
+[01:46:04] Caller 9 (Mark):  
+Yes.
+
+[01:46:05] Art Bell:  
+Yeah.
 
 [01:46:05] Caller 9 (Mark):  
-Yeah. Exactly. And there's something I want to describe here because I think this is just as important or prominent as the actual seeing it.
+Exactly. And there's something I want to describe here because I think this is just as important or prominent as the actual seeing it.
 
 [01:46:13] Art Bell:  
 Sure.
@@ -1384,10 +1396,10 @@ Oh no, there was a lot of violence. There, people were burned in caves on Okinaw
 Sure, and not much different here. It's kind of scary, but there's also something called the duendes, which is really more the young children, impish kind of spirit. And I have experienced both of them.
 
 [02:02:44] Art Bell:  
-What? Well, what? What is that like?
+What? Well, what? What is that like? I mean-
 
 [02:02:46] Caller 11:  
-I mean, before I knew what. Well, well, actually, I am crazy. So, but they were really starting to drive me nuts. Actually, my I'm here in Guam. As I say, we're from Chicago, but my daughter married a guy whose family is from here, and have they have land, as many of the families here do, and so I was living on one of the buildings or one of the homes on their land, and with her two younger sisters, my two younger sisters, and everything was going fine, and within just a very short time of moving in, I began experiencing not embarrassing to say, but was sort of a sexy type approach from some spirit, and at first I was just like, "Whoa, you know, maybe I need some medication or something."
+Before I knew what- Well, well, actually, I am crazy. So, but they were really starting to drive me nuts. Actually, my I'm here in Guam. As I say, we're from Chicago, but my daughter married a guy whose family is from here, and have they have land, as many of the families here do, and so I was living on one of the buildings or one of the homes on their land, and with her two younger sisters, my two younger sisters, and everything was going fine, and within just a very short time of moving in, I began experiencing not embarrassing to say, but was sort of a sexy type approach from some spirit, and at first I was just like, "Whoa, you know, maybe I need some medication or something."
 
 [02:03:52] Art Bell:  
 When you say "sexy," you mean as in a sexual? How to put this? Approach a physical, sexual, physical approach.
@@ -1489,7 +1501,7 @@ Oh well, this was 12 years ago. Was just a, you know, south of San Francisco.
 Right.
 
 [02:13:43] Caller 12:  
-Nothing especially expensive. And one night, I had this weird experience. It was often people who have experienced this is like between waking and sleeping. You know, it's a different kind of consciousness. You're not totally asleep because you're aware, but you're not really waking the sense. You're active in the world.
+Nothing especially expensive. And one night, I had this weird experience. It was often people who have experienced this is like between waking and sleeping. You know, it's a different kind of consciousness. You're not totally asleep because you're aware, but you're not really awake in the sense you're active in the world.
 
 [02:14:02] Art Bell:  
 I understand. Yes.
@@ -2578,16 +2590,16 @@ Yes, it is. And speaking in tongues and not knowing what's wrong with you. But y
 Do you happen to know what became of the lady?
 
 [03:41:35] Caller 24:  
-The white-I don't know. Even I remember in high school going to the white lady bird, being daring with a bunch of friends from high school on a you know during October or certain nights when we just want to play and getting the daylight scared out of us and running away and not being able to stick around for anything because we're all too chicken. Yes.
+The white-I don't know. Even I remember in high school going to the white lady bird, being daring with a bunch of friends from high school on a you know during October or certain nights when we just want to play and getting the daylight scared out of us and running away and not being able to stick around for anything because we're all too chicken, you know?
 
 [03:41:55] Art Bell:  
 All right. Listen. Thank you so much for the call.
 
 [03:41:57] Caller 24:  
-Thank you too. We enjoy your show a whole
+Thank you too. We enjoy your show a whole lot.
 
 [03:41:59] Art Bell:  
-All the way from Guam. That's our affiliate there, KGUM. And by the way, the people who came through from Guam in spades tonight did so at their own cost because we couldn't figure out the 800 line arrangement to get Guam in here or the international line. So they just called in and on their own nickel. Wildcard line, you're on the air. Hello. Well, no, wait. I should be going here, east of the Rockies. You're on the air. Hello.
+Take care. All the way from Guam. That's our affiliate there, KGUM. And by the way, the people who came through from Guam in spades tonight did so at their own cost because we couldn't figure out the 800 line arrangement to get Guam in here or the international line. So they just called in and on their own nickel. Wildcard line, you're on the air. Hello. Well, no, wait. I should be going here, east of the Rockies. You're on the air. Hello.
 
 [03:42:24] Caller 25 (Cynthia):  
 Hello.
