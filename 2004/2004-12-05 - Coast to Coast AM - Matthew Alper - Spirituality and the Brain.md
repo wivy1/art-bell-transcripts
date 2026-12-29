@@ -2069,7 +2069,7 @@ Okay.
 Well, for instance, who would decide if somebody had faulty or bad programming, so to speak?
 
 [02:37:58] Art Bell:  
-Yes, big problem, Matthew. I mean, it really is worth asking, isn't it? We sort of began to touch on, started to touch on that, and
+Yes, that's a big problem, Matthew. I mean, it really is worth asking, isn't it? We sort of began to touch on, started to touch on that, and
 
 [02:38:11] Matthew Alper:  
 I'm sorry, it got fuzzy for a second. Can you just quickly restate the question?
