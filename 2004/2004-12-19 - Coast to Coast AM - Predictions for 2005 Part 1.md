@@ -3155,7 +3155,13 @@ Okay, this is Nick from North Carolina. I just wanted to say I really enjoy your
 Thanks.
 
 [02:39:09] Caller 55 (Nick):  
-I wanted to make a prediction. I don't. I mean, this is pretty much coming, no doubt. Sometime in the first half of 2005, I predict that the Pope will pass away. Can't figure it. For some reason, sometime either in May or in June of this coming year is when he'll finally pass away. So that's my prediction.
+I wanted to make a prediction. I don't. I mean, this is pretty much coming, no doubt. Sometime in the first half of 2005, I predict that the Pope will pass away.
+
+[02:39:22] Art Bell:  
+Mm-hmm.
+
+[02:39:24] Caller 55 (Nick):  
+Um, can't figure it. For some reason, sometime either in May or in June of this coming year is when he'll finally pass away. So that's my prediction.
 
 [02:39:38] Art Bell:  
 All right. Between May and June, the Pope will -

@@ -3301,16 +3301,22 @@ Well, how about the way it starts?
 I mean. Oh, I love that. That's what I'm talking about-the way you play it. You know.
 
 [03:24:58] Art Bell:  
-I mean, come on, this thing rocks. Is that a dynamic intro or what? Oh,
+I mean, come on, this thing rocks. Is that a dynamic intro or what?
 
 [03:25:06] Caller 17:  
-That's great.
+Oh, that, that's, that's great.
 
 [03:25:07] Art Bell:  
-Yeah, that
+Yeah.
 
 [03:25:08] Caller 17:  
-Is great. And something else I want to mention, I too am a fellow ham, also here in New York.
+That is great.
+
+[03:25:08] Art Bell:  
+It is.
+
+[03:25:09] Caller 17:  
+And something else I want to mention, I too am a fellow ham, also here in New York.
 
 [03:25:19] Art Bell:  
 Oh, you are?

@@ -2096,7 +2096,13 @@ Yes, it do indeed.
 Have you ever done targets like, for example, the man Jesus, the Son of God, so said that walked upon earth?
 
 [02:31:49] Ingo Swann:  
-No, I don't do targets where there's no feedback potential. I never did one that didn't have a feedback potential. If you don't have feedback, then you don't know what you have. You know, anybody can say anything. So I have always had, right from the first. By the way, in 1970 when I started, I had to decide to do only experiments where there was almost immediate feedback as to whether you were right or wrong or what was going on. Okay, and I maintained that attitude up until I retired. So if there was no feedback potential, then I did not do it. And this isn't to say that it can't be done, because I think it can. Right. Remember, I worked with scientists. I never worked with anybody else but a scientist. I never gave any demonstrations to anybody.
+No, I don't do targets where there's no feedback potential. I never did one that didn't have a feedback potential. If you don't have feedback, then you don't know what you have. You know, anybody can say anything. So I have always had, right from the first. By the way, in 1970 when I started, I had to decide to do only experiments where there was almost immediate feedback as to whether you were right or wrong or what was going on. Okay, and I maintained that attitude up until I retired. So if there was no feedback potential, then I did not do it. And this isn't to say that it can't be done, because I think it can. But-
+
+[02:32:31] Art Bell:  
+Right.
+
+[02:32:33] Ingo Swann:  
+Remember, I worked with scientists. I never worked with anybody else but a scientist. I never gave any demonstrations to anybody.
 
 [02:32:39] Art Bell:  
 And scientists, of course, are only interested in what can be repeated and proven.

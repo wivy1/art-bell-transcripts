@@ -1877,10 +1877,10 @@ Tim, you go down in history as the first caller from KLIN.
 Well, thank you, sir.
 
 [01:53:56] Art Bell:  
-Thank you. Have a-
+Thank you.
 
 [01:53:57] Caller 25 (Tim):  
-Good evening.
+You have a good evening.
 
 [01:53:57] Art Bell:  
 Take care. Lincoln, Nebraska. KLIN, Lincoln, Nebraska. Well, that's good. Anybody else in Lincoln? You know what I had to do. I did never do that, did I? Now I should open my line for Lincoln, Nebraska. I'm going to do it at the expense, once again, as usual, of probably having a lot of you not listen. Let's try it. If you're in Lincoln, Nebraska, or listening to KLIN, give us a call at 1-800-618-8255. Would everybody else please hold off? Let the folks in Nebraska try and get through, 1-800-618-8255. On the first-time caller line, you're on the air. Hello.

@@ -721,7 +721,13 @@ All right,
 But it's a possibility that we're going to look at. The other aspect is that we do know we've seen from the written reports that people have described large black triangular objects in New Jersey. So you know, there's a discrepancy there between the hypothesis of the candles and the balloons.
 
 [00:52:16] Art Bell:  
-Well, you know, people are you referred to the amount of publicity this got. Oh, yeah, people are used to people in Nevada and California and New Mexico and Arizona seeing these things, but we're not so used to people in New Jersey seeing these things.
+Well, you know, people are- you referred to the amount of publicity this got. People-
+
+[00:52:21] Colm A. Kelleher:  
+Oh, yeah.
+
+[00:52:22] Art Bell:  
+People are used to people in Nevada and California and New Mexico and Arizona seeing these things, but we're not so used to people in New Jersey seeing these things.
 
 [00:52:34] Colm A. Kelleher:  
 That's right.
@@ -2214,7 +2220,7 @@ Oh, it is. How does that work?
 It's complicated, but it's the way it happens. There's a tape delay, you see. So-
 
 [02:46:07] Caller 11:  
-I see. So I had a couple of questions.
+I see. So I had a couple of questions for you.
 
 [02:46:09] Art Bell:  
 Not actually a tape. It's digital. Yes. Go ahead.
@@ -2896,9 +2902,15 @@ Yeah. No, I don't. I don't like the big change. You know, I like one little stat
 One little station.
 
 [03:08:40] Caller 16:  
-One little station. Yeah. Then I'd be happy.
+One little station. Yeah.
 
 [03:08:43] Art Bell:  
+All right.
+
+[03:08:44] Caller 16:  
+Then I'd be happy.
+
+[03:08:45] Art Bell:  
 Well, that's the way it begins, my friend.
 
 [03:08:45] Caller 16:  

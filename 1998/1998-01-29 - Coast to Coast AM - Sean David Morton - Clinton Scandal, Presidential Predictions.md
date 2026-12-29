@@ -266,7 +266,13 @@ I guess we were both wrong, huh, Art?
 Yeah,
 
 [00:24:06] Sean David Morton:  
-Because you thought it was the Green Bay Packers, and here I thought you know I thought the Niners were going to get in there, but actually I bet on the AFC, and the reason I bet on the AFC and bet on the Broncos winning is that it once again here's another very interesting cycle and pattern. Used to be when there was the parity between the AFC and the NFC, and of course you remember in the '70s and the in the early '80s, you know you had the Steelers who were dominant, the Dolphins who were dominant, the you know the Raiders won it a couple of times or so, but it was the AFC and it was very much back and forth. Now the last time the AFC won was 1984, and that was actually just about when a lot of Reagan's programs started kicking in, when the interest rates started coming down, when the stock market began to steadily rise,
+Because you thought it was the Green Bay Packers, and here I thought you know I thought the Niners were going to get in there, but actually I bet on the AFC, and the reason I bet on the AFC and bet on the Broncos winning is that it once again here's another very interesting cycle and pattern. Used to be when there was the parity between the AFC and the NFC, and of course you remember in the '70s and the in the early '80s, you know you had the Steelers who were dominant, the Dolphins who were dominant, the you know the Raiders won it a couple of times or so, but it was the AFC and it was very much back and forth. Now the last time the AFC won was 1984.
+
+[00:24:42] Art Bell:  
+Wow.
+
+[00:24:42] Sean David Morton:  
+And that was actually just about when a lot of Reagan's programs started kicking in, when the interest rates started coming down, when the stock market began to steadily rise,
 
 [00:24:52] Art Bell:  
 Right?

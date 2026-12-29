@@ -751,13 +751,25 @@ Yeah, like someone had you know when someone hits your pushes on your car, you k
 Oh yes.
 
 [01:15:27] Caller 5 (Joe):  
-And so we were like all sitting there. Well, what the heck was that? And it happened again, and the car starts moving. Starts moving. Yeah.
+And so we were like all sitting there. Well, what the heck was that? And it happened again, and the car starts moving.
 
-[01:15:35] Art Bell:  
-So this is without the engine going.
+[01:15:34] Art Bell:  
+Starts moving.
+
+[01:15:34] Caller 5 (Joe):  
+Okay. Yeah. So it was like -
+
+[01:15:36] Art Bell:  
+This is without the engine going.
 
 [01:15:37] Caller 5 (Joe):  
-Exactly. So pushing the car towards the edge of the cliff.
+Exactly. So -
+
+[01:15:38] Art Bell:  
+Okay.
+
+[01:15:38] Caller 5 (Joe):  
+So pushing the car towards the edge of the cliff.
 
 [01:15:42] Art Bell:  
 Towards the cliff.

@@ -530,7 +530,7 @@ Oh, a few hundred. Hey, listen, you can barely stay in Paris in a decent hotel f
 To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:02:31] Art Bell:  
-Once again, here I am. Can you imagine, folks? I mean, sit back and think about it for a moment. How about 30 days in space on a luxurious space station, where you'd have pleasures in the night and the day? Which, by the way, would occur every roughly 90 minutes. You'd hit the terminator, so you'd have nighttime every 90 minutes. Oh my! Carnal delights. Every 90 minutes. But how many people would die in space? Well, anyway, we'll get back to Mr. Gene Meyers and his incredible idea in a moment. All right. Back now to Gene Meyers. Gene, here we are again. Now, who have you approached about this?
+Once again, here I am. Can you imagine, folks? I mean, sit back and think about it for a moment. How about 30 days in space on a luxurious space station, where you'd have pleasures in the night and the day? Which, by the way, would occur every roughly 90 minutes. You'd hit the terminator, so you'd have nighttime every 90 minutes. Oh my! Carnal delights. Every 90 minutes. Wonder how many people would die in space? Well, anyway, we'll get back to Mr. Gene Meyers and his incredible idea in a moment. All right. Back now to Gene Meyers. Gene, here we are again. Now, who have you approached about this?
 
 [01:03:37] Gene Meyers:  
 Well, initially, when I first learned about this thing, I went to the aerospace companies. Martin Marietta, which was the company that built the tanks back then, Rockwell, who built the shuttles,
@@ -1343,7 +1343,13 @@ Yeah. One interesting thing that they have to do on the shuttles is when the ast
 All right, let's go back to the phones. A lot of people waiting, and I don't want to keep them waiting. Wildcard line, you're on the air with Gene Meyers. Hello.
 
 [02:11:48] Caller 2 (John):  
-Yes, greetings, gentlemen. Very interesting subject you're obsessed with there. I think if you want to save some production costs on a video, just look at Roger Moore's old James Bond movie. I think he's got you beat. Yeah. Interesting that you're talking about some of the hazards. And by the way, this is John in Scottsdale. One thing I was curious about, and since you mentioned possibly doing some cislunar and other types of flights, I would assume that of necessity, the walls of these tanks would be lightweight and relatively thin. How would you protect the passengers in the event of something like a solar flare or the radiation of Van Allen belts?
+Yes, greetings, gentlemen. Very interesting subject you're obsessed with there. I think if you want to save some production costs on a video, just look at Roger Moore's old James Bond movie. I think he's got you beat.
+
+[02:12:01] Gene Meyers:  
+Yeah.
+
+[02:12:02] Caller 2 (John):  
+Interesting that you're talking about some of the hazards. And by the way, this is John in Scottsdale. One thing I was curious about, and since you mentioned possibly doing some cislunar and other types of flights, I would assume that of necessity, the walls of these tanks would be lightweight and relatively thin. How would you protect the passengers in the event of something like a solar flare or the radiation of Van Allen belts?
 
 [02:12:28] Art Bell:  
 Very, very, very good question.
@@ -1532,7 +1538,13 @@ So your body grows an inch. I'll leave that up to your imagination.
 Well, gravity. Okay, thank you very much. He hung up. But gravity has always been enemy of females, of course. So obviously, yes. Not only with the change in the blood flow of your body, which would produce interesting changes, there would be not the normal effect of gravity on our bodies. Enough said. Now he asks about an important issue, which you said NASA mentioned. How do you get the excess fuel out of these tanks?
 
 [02:29:48] Gene Meyers:  
-Well, one solution was simply to vent it out. You know, to open the feed lines that that take the fuel out of the tank and run it into the engines. Yeah. Simply let that it bleed out into space. That would take quite a bit of time, a matter of several days or perhaps a couple of weeks. Another solution was to if you have two tanks, sort of join them, no nose, and very slowly spin them so that the you know the fuel would settle to the bottom of the tanks, and then you could simply pump it out. The fuel is liquid oxygen and liquid hydrogen, and those are two things that would be very useful for the station, either as fuel or to combine to form water. Oh, so you didn't really you don't really want to throw the stuff away if you can if you could use it. There's been other plans to put a powdery substance in there that would combine with the hydrogen or the oxygen and then pull it out in a powdered form and separate it in a separate container. But there's three or four very technically sound ways of getting.
+Well, one solution was simply to vent it out. You know, to open the feed lines that that take the fuel out of the tank and run it into the engines.
+
+[02:29:58] Art Bell:  
+Yeah.
+
+[02:29:59] Gene Meyers:  
+Simply let that, you know, let it bleed out into space. That would take quite a bit of time, a matter of several days or perhaps a couple of weeks. Another solution was to if you have two tanks, sort of join them, no nose, and very slowly spin them so that the you know the fuel would settle to the bottom of the tanks, and then you could simply pump it out. The fuel is liquid oxygen and liquid hydrogen, and those are two things that would be very useful for the station, either as fuel or to combine to form water. Oh, so you didn't really you don't really want to throw the stuff away if you can if you could use it. There's been other plans to put a powdery substance in there that would combine with the hydrogen or the oxygen and then pull it out in a powdered form and separate it in a separate container. But there's three or four very technically sound ways of getting.
 
 [02:30:58] Art Bell:  
 So it is not insurmountable.
@@ -2024,7 +2036,13 @@ And in between, I called the 1-800 number for information, 555-1212.
 My information about what?
 
 [03:12:19] Caller 15:  
-For that Carnival cruise. Oh. For my own information, because you seem hesitant to give their phone number over the air.
+For that Carnival cruise.
+
+[03:12:20] Art Bell:  
+Oh.
+
+[03:12:21] Caller 15:  
+Just for my own information, because you seem hesitant to give their phone number over the air.
 
 [03:12:25] Art Bell:  
 Yeah, I really don't want to do that because.

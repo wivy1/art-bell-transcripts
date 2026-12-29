@@ -222,7 +222,7 @@ I think they could find it in caves.
 Exactly. So then, do you, when you encounter a new life form of some sort or a new, who knows what, do you gather some samples of things and bring them back for analysis?
 
 [00:23:18] Jill Heinerth:  
-So usually I'm kind of the hands and eyes of scientists who make that their specialty. So they may tell me what they need or tell me what to photograph or document. But yeah, we do bring back you know these swimming animals as well as other things like sponges and algal samples.
+Mm-hmm. So usually I'm kind of the hands and eyes of scientists who make that their specialty. So they may tell me what they need or tell me what to photograph or document. But yeah, we do bring back you know these swimming animals as well as other things like sponges and algal samples.
 
 [00:23:39] Art Bell:  
 Right.
@@ -605,7 +605,19 @@ Wow.
 Yeah.
 
 [00:44:47] Art Bell:  
-All right. I have talked to people, of course, at our station, Antarctica. I've even had the privilege of talking to the North and South Pole at the same time. The only thing they were doing was trading T-shirts. Anyway, so here you are looking for this ice island, and not and how would you know when you got there?
+All right. I have talked to people, of course, at our station, Antarctica. I've even had the privilege of talking to the North and South Pole at the same time. The only thing they were doing was trading T-shirts. Anyway, so here you are looking for this
+
+[00:45:03] Jill Heinerth:  
+Yeah.
+
+[00:45:03] Art Bell:  
+ice island, and not-
+
+[00:45:04] Jill Heinerth:  
+Mm-hmm.
+
+[00:45:05] Art Bell:  
+And how would you know when you got there?
 
 [00:45:07] Jill Heinerth:  
 Yeah, well, I mean, we had a helicopter, so for the journey, we had to take the helicopter apart and then reassemble it when we got back down there and got to some you know reasonable sea conditions.

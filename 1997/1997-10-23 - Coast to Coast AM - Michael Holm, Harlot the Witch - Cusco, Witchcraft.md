@@ -1691,12 +1691,18 @@ No.
 But the bottom line is that, hon, is that my mission is to keep you happy. Keep Satan keeps you happy.
 
 [02:29:51] Caller 13 (Tara):  
-See, I know the power is not in the ritual. You can use as many crystals and stashes you want to. I don't use those. But no, a lot of those Wiccans do, and they think that's where their power comes from doing this and that. Just they do. Yes, they do. That's not where the power is at. And they're blinded by Satan,
+See, I know the power is not in the ritual. You can use as many crystals and stashes you want to. I don't use those. But no, a lot of those Wiccans do, and they think that's where their power comes from, from doing this and that just right.
 
-[02:30:08] Harlot the Witch:  
-And that Satan keeps blinding them.
+[02:30:04] Harlot the Witch:  
+They do. Yes, they do.
 
-[02:30:10] Caller 13 (Tara):  
+[02:30:05] Caller 13 (Tara):  
+That's not where the power's at.
+
+[02:30:06] Harlot the Witch:  
+And they're blinded by Satan, and if Satan keeps blinding them,
+
+[02:30:08] Caller 13 (Tara):  
 Okay. And I know right now.
 
 [02:30:10] Harlot the Witch:  

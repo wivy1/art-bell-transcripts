@@ -526,7 +526,13 @@ Absolutely.
 All right. Let's go to the phone lines west of the Rockies. By the way, Rosalie, I should say, and if this isn't proof, when we got the first scan of you up on the website, my webmaster just called and said the entire server, and we've got a big one, went into what he called DEFCON four, which means that there's a gazillion people going up there to see what you look like right now. Oh, good. And doesn't that, in a way, prove your point?
 
 [01:07:12] Rosalie Osias:  
-It absolutely proves my point. Yeah. All the men agree with me, even men in my own profession, in the banking industry. Incredibly enough, have started advertising in very unique sexual ways, and they don't even have to, but they realize that, yeah, you know something, she's got a point, and we can't obviously be sexual the way she can, but we can do it with tongue in cheek and humor and get more clientele.
+It absolutely proves my point.
+
+[01:07:14] Art Bell:  
+Yeah.
+
+[01:07:16] Rosalie Osias:  
+All the men agree with me, even men in my own profession, in the banking industry. Incredibly enough, have started advertising in very unique sexual ways, and they don't even have to, but they realize that, yeah, you know something, she's got a point, and we can't obviously be sexual the way she can, but we can do it with tongue in cheek and humor and get more clientele.
 
 [01:07:44] Art Bell:  
 Well, look, if it's okay to sell a car by draping a woman across it, then it should be okay to sell an introduction to business the same way.
@@ -873,17 +879,32 @@ Good morning.
 [01:22:37] Caller 7 (Holly):  
 This is Holly from Honolulu. Hello.
 
+[01:22:40] Rosalie Osias:  
+Yes.
+
 [01:22:40] Art Bell:  
-Yes, we're here.
+We're here.
+
+[01:22:41] Rosalie Osias:  
+I love Honolulu.
 
 [01:22:41] Caller 7 (Holly):  
-I love Honolulu. I wanted to say I agree with you a hundred percent. Oh my God. I've been a stripper for 18 years.
+Yeah. I wanted to say I agree with you a hundred percent.
+
+[01:22:45] Rosalie Osias:  
+Oh my God, that's wonderful.
+
+[01:22:45] Caller 7 (Holly):  
+I've been a stripper for 18 years.
 
 [01:22:47] Art Bell:  
-You- excuse me. A stripper?
+You- excuse me.
+
+[01:22:49] Rosalie Osias:  
+A stripper?
 
 [01:22:49] Caller 7 (Holly):  
-A stripper, and I've been a stripper for 18 years, and I've gotten to know a little bit about men in that time, and I just want to say that everything that you've said, Rosalie, is right on. I mean, completely. I've literally used my physical attributes, feminine, wild, whatever, to make a really good living. Never had to work for a man.
+I'm a stripper, and I've been a stripper for 18 years, and I've gotten to know a little bit about men in that time, and I just want to say that everything that you've said, Rosalie, is right on. I mean, completely. I've literally used my physical attributes, feminine, wild, whatever, to make a really good living. Never had to work for a man.
 
 [01:23:11] Art Bell:  
 Wow.
@@ -946,7 +967,13 @@ Well, my-
 It's a fair question.
 
 [01:29:18] Rosalie Osias:  
-No, it's a fair question, but you know, my husband is the kind of guy. He's very smart. He's an attorney. Yeah. He's ambitious himself.
+No, it's a fair question, but you know, my husband is the kind of guy. He's very smart. He's an attorney.
+
+[01:29:27] Art Bell:  
+Yeah.
+
+[01:29:27] Rosalie Osias:  
+He's ambitious himself.
 
 [01:29:29] Art Bell:  
 Yes.
@@ -2550,8 +2577,17 @@ But I'm just not a slave to my sex drive. That's what it comes down to.
 [02:48:13] Art Bell:  
 Well, congratulations.
 
+[02:48:15] Caller 21:  
+Thanks.
+
 [02:48:15] Rosalie Osias:  
-I think most men are though. I do. You know, there's a reason prostitution is around for thousands of years. There's a reason there are clubs with women dancing, and I don't have any problem with that. But there's a market for it.
+I think most men are though.
+
+[02:48:17] Caller 21:  
+I do.
+
+[02:48:17] Rosalie Osias:  
+And you know, there's a reason prostitution is around for thousands of years. There's a reason there are clubs with women dancing, and I don't have any problem with that. But there's a market for it.
 
 [02:48:29] Caller 21:  
 I agree with you. I agree.

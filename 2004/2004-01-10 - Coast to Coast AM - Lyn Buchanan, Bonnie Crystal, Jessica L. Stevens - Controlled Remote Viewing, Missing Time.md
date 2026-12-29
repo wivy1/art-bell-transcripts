@@ -494,7 +494,13 @@ Yeah, what happened to Mojave? But I was going over, taking a friend home, going
 Oh well, yes, that a lot of people have the memory that Nelson Mandela.
 
 [00:32:10] Caller 6 (Karen):  
-Well, that I don't remember, but during that time period in the '70s, when I graduated from high school, we had a teacher that I swear up and down had died, and I went to her funeral. Oh. 10 years later, we had a class reunion, and I was discussing this with one of the students. I said, "Well, we're really going to miss her," and next thing I knew, she walked in.
+Well, that I don't remember, but during that time period in the '70s, when I graduated from high school, we had a teacher that I swear up and down had died, and I went to her funeral.
+
+[00:32:22] Art Bell:  
+Oh.
+
+[00:32:22] Caller 6 (Karen):  
+10 years later, we had a class reunion, and I was discussing this with one of the students. I said, "Well, we're really going to miss her," and next thing I knew, she walked in.
 
 [00:32:33] Art Bell:  
 That's got to be a little unsettling.
@@ -1166,7 +1172,13 @@ Right.
 And here we are as a nation concerned with what's going to happen now? I'm sure you've taken a look or tried to take a look down the road in terms of terrorism. Is there anything you see ahead for us? A bit of a bump in the road somewhere up there.
 
 [01:16:43] Lyn Buchanan:  
-Well, actually, I do. Oh. There. They have not made their last attempt by any means. I think there would be an awful lot of situations where they will rattle sabers and you know let information out into the public and then do nothing simply to keep us stirred up.
+Well, actually, I do.
+
+[01:16:45] Art Bell:  
+Oh.
+
+[01:16:46] Lyn Buchanan:  
+There- They have not made their last attempt by any means. I think there would be an awful lot of situations where they will rattle sabers and you know let information out into the public and then do nothing simply to keep us stirred up.
 
 [01:17:09] Art Bell:  
 That's what terrorism's all about.
@@ -1712,7 +1724,13 @@ Yeah, it's money and politics. You know, some people ask me if the government is
 Has it occurred to you that perhaps one reason our government might not be using remote viewers, this might not be a commonly considered reason, would be that in tasking the remote viewers, you would have to give them enough basic information so you might be able to discern some of our government's biggest secrets because what they would task you with would involve their biggest secrets?
 
 [01:53:08] Lyn Buchanan:  
-There was, I believe, some fear along that line. Yeah. In fact, you know, we did get raided a few times for some of the things that, for instance, Joe McMoneagle found out, drew the inside of the absolutely most top secret product that they were building, Area 51 type work, and actually drew an accurate picture of the inside of it.
+There was, I believe, some fear along that line. Yeah.
+
+[01:53:13] Art Bell:  
+Mm.
+
+[01:53:14] Lyn Buchanan:  
+In fact, you know, we did get raided a few times for some of the things that, for instance, Joe McMoneagle found out, drew the inside of the absolutely most top secret product that they were building, Area 51 type work, and actually drew an accurate picture of the inside of it.
 
 [01:53:40] Art Bell:  
 See, they-
@@ -2366,7 +2384,13 @@ I'm like I've looked for. I'm just trying to reach out and see where am I. Is th
 Let me address three things that he said there. One, if you try to make it happen, it won't.
 
 [02:37:11] Caller 12 (Chris):  
-Yeah, I've never been able to. I've never tried to. The more I try, it just so I let go. Yeah, that's right. When I let go, it and every time, even when I even the little voice in my head says, "Oh, I'm at this place." Like last night, I was down at the corner at my street corner at the gas station. I said, "Oh, I'm at the Texaco gas station,"
+Yeah, I've never been able to. I've never tried to. The more I try, it just- So I let go.
+
+[02:37:17] Lyn Buchanan:  
+Yeah, that's right.
+
+[02:37:17] Caller 12 (Chris):  
+And when I let go, it- and every time, even when I- even the little voice in my head says, "Oh, I'm at this place." Like last night, I was down at the corner at my street corner at the gas station. I said, "Oh, I'm at the Texaco gas station,"
 
 [02:37:30] Lyn Buchanan:  
 Sure,

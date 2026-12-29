@@ -1592,7 +1592,19 @@ This will be the middle of the afternoon to me, so it's good to see you today.
 Let me give a little preface, if I may, Art. The two gentlemen we're about to hear on this program, I would say, for my money, and I've tracked the Phoenix Lights event very closely for the last nine years. If there are two people who have collected the bulk of evidence that allows us to know what we know about those events, it is Jim Dilettoso and Dr. Michael Tanner, who at that time were back 9 years ago were working together on this case. They sacrifice their health and their treasury and their time and their business interests. I suspect to collect all of the information that has been collected and distributed so nicely. But I'm delighted to have these two guys on, and they are national heroes in my opinion.
 
 [01:41:37] Art Bell:  
-All right, Jim, can you run through it for us? I know there was a tremendous amount of controversy with you. There was way back then. Boy, we went through it, man.
+All right, Jim, can you run through it for us? I know there was a tremendous amount of controversy with you.
+
+[01:41:43] Jim Dilettoso:  
+There was.
+
+[01:41:44] Art Bell:  
+Way back then.
+
+[01:41:45] Jim Dilettoso:  
+Sure.
+
+[01:41:45] Art Bell:  
+Boy, we went through it, man.
 
 [01:41:46] Jim Dilettoso:  
 Well, the basis of it had to do with a simple term, spectrum analysis, and it mushroomed into all kinds of other things. And I had been involved in spectrum analysis for about 10 years at that point, and a lot of people said you can only use that in astronomy. But having been involved in test equipment and measurement and NASA and movie colorizing, I mean, I knew we knew exactly what to do with the finest gear. What has happened since then is that the FBI now uses spectral analysis as one of their standards. In fact, publishes it on their website called the Spectral Comparator and IEEE and the Air Force Research Labs. And we've just continued. There wasn't any reason to defend myself because the process works. I'm not really trying to prove whether they exist or don't exist. I'm trying to understand the data.

@@ -1762,13 +1762,19 @@ Hi, I was wondering about what your opinion is on reincarnation, as opposed to y
 Thank you.
 
 [01:46:28] Caller 12:  
-I really enjoyed how you and Ramona got together and so forth, and you talk about being soul mates. And I was curious as to what is the tone of that experience of being soul soulmates.
+I really enjoyed how you and Ramona got together and so forth, and you talk about being soul mates, and
+
+[01:46:34] Art Bell:  
+Yes.
+
+[01:46:35] Caller 12:  
+I was curious as to what is the tone of that experience of being soul soulmates.
 
 [01:46:41] Art Bell:  
-Really,
+Really?
 
 [01:46:41] Caller 12:  
-Does it connect in with the reincarnational aspect?
+And does it, does it connect in with the reincarnational aspect?
 
 [01:46:45] Art Bell:  
 Okay, you really want to know?

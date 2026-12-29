@@ -659,6 +659,12 @@ Well, doctor, when you have
 What do we mean by real?
 
 [01:07:50] Art Bell:  
+Yes.
+
+[01:07:51] Dennis McKenna:  
+Right?
+
+[01:07:51] Art Bell:  
 When you have come back,
 
 [01:07:52] Dennis McKenna:  

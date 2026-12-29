@@ -422,7 +422,13 @@ But we didn't have the charter to do it, and because we were already on thin ice
 Well, yeah. Listen to this. This fax just came in, Ed. If UFOs or the Mexico City photos are viewable, could you determine their origin? In other words, space aliens, demonic hoax? Have you ever found a thing or event to be demonic in origin?
 
 [00:52:16] Ed Dames:  
-Not demonic. I've never found anything like that. We found some very odd, interesting things because you know the universe is teeming with life, but not demonic. No. All right. Found vehicles moving in time, devices moving in time from Earth's future back, slipping through windows of time and then moving back. We found lots of hoaxes. For instance, am I allowed to mention the hoaxes on the air?
+Not demonic. I've never found anything like that. We found some very odd, interesting things because you know the universe is teeming with life, but not demonic. No.
+
+[00:52:29] Art Bell:  
+All right, well-
+
+[00:52:29] Ed Dames:  
+We found vehicles moving in time, devices moving in time from Earth's future back, slipping through windows of time and then moving back. We found lots of hoaxes. For instance, am I allowed to mention the hoaxes on the air?
 
 [00:52:46] Art Bell:  
 Absolutely.
@@ -908,7 +914,13 @@ Mr. Dames, it's an honor to speak to you.
 Pleasure.
 
 [01:30:07] Caller 4 (Kathy):  
-And hello to your wife. I didn't know that you were married, or I should say, we didn't. Anyway, Tom and I here have been following your work ever since your first appearance on Art's show, and you sound much more relaxed and happy. For some reason, this is nice for us. Okay, you've covered a lot of good information tonight, and I've got just a really off the wall question. So I'll ask it, and I'll just probably hang up. Yep. The device that you found, or that was discovered in Polynesia, was it by chance located in a deep straight walled hole. That's embarrassing.
+And hello to your wife. I didn't know that you were married, or I should say, we didn't. Anyway, Tom and I here have been following your work ever since your first appearance on Art's show, and you sound much more relaxed and happy. For some reason, this is nice for us. Okay, you've covered a lot of good information tonight, and I've got just a really off the wall question. So I'll ask it, and I'll just probably hang up.
+
+[01:30:38] Art Bell:  
+Yep.
+
+[01:30:38] Caller 4 (Kathy):  
+The device that you found, or that was discovered in Polynesia, was it by chance located in a deep straight walled hole. That's embarrassing.
 
 [01:30:50] Art Bell:  
 All right.
@@ -1940,7 +1952,7 @@ For someone who's been congenitally blind, it is a much more difficult task.
 Well, I really hate last shows, so I'm going to hope this is not a last program. I mean, I know where you're going, and I know that you can get to a telephone occasionally.
 
 [02:55:24] Ed Dames:  
-Our forward tactical command post, yes, but you don't know where we're going terms of digging in
+Our forward tactical command post, yes, but you don't know where we're going in terms of digging in.
 
 [02:55:31] Art Bell:  
 Only vaguely. That's right. That's exactly right. Well, I will hope there will be yet another program ahead of us, even if it's from Polynesia. And I know that you're going to have continue to have internet access and all the rest.

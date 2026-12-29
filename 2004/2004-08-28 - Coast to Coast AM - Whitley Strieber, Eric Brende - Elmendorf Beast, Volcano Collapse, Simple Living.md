@@ -1256,7 +1256,13 @@ And she made a comment that was a little bit disparaging about the flavor. That 
 Yeah.
 
 [01:53:50] Eric Brende:  
-And this, I don't know how it came out. I'm sure she was didn't mean it to be not nice, but this spread like wildfire throughout the community. That our food was not good enough for her, and she never. I don't think she ever quite recovered from that. She had to be really careful because things were. It was like a megaphone. You said something, and it was broadcast.
+And this, I don't know how it came out. I'm sure she was didn't mean it to be not nice, but this spread like wildfire throughout the community. That our food was not good enough for her.
+
+[01:54:01] Art Bell:  
+God.
+
+[01:54:01] Eric Brende:  
+And she never rec- I don't think she ever quite recovered from that. She had to be really careful because things were. It was like a megaphone. You said something, and it was broadcast.
 
 [01:54:12] Art Bell:  
 Dude, was she driven from the community or something, or what?

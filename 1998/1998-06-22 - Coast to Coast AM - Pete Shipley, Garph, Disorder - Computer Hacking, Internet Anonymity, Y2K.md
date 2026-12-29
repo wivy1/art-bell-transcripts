@@ -953,7 +953,13 @@ As far as I know,
 Yeah. Let's define. What does a good guy mean? Does a good guy not go plowing into something sensitive to try to retrieve something sensitive that he ought not have?
 
 [01:15:55] Pete Shipley:  
-Okay, to drop credentials. I have a top secret clearance. I work for one of the top three auditing firms in the country. Oh. I'm the chief security architect.
+Okay, to drop credentials. I have a top secret clearance. I work for one of the top three auditing firms in the country.
+
+[01:16:03] Art Bell:  
+Oh.
+
+[01:16:03] Pete Shipley:  
+I'm the chief security architect.
 
 [01:16:05] Art Bell:  
 Oh my.
@@ -3662,7 +3668,13 @@ Oh yeah. Well, anyway, about the Randal Schwartz thing. Yeah. He was cracking pa
 Well, that cracking passwords like that is is very crucial to
 
 [03:17:56] Caller 20:  
-Yeah, I know. Hearing a system. Yeah, but they he didn't tell anybody about it first, and it's like Intel's policy to be super paranoid.
+Yeah, I know. He was-
+
+[03:17:57] Garph:  
+securing a system.
+
+[03:18:00] Caller 20:  
+Yeah, but they- he didn't tell anybody about it first, and it's like Intel's policy to be super paranoid.
 
 [03:18:09] Garph:  
 I think they should have known that someone who's going to be securing their system is going to be poking around, seeing.

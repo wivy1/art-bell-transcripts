@@ -2424,13 +2424,25 @@ And I have a.
 I'm. I'm. See, I'm getting conflicting information on that. Keith, Keith, who runs my web page, called me. He lives in Mesa, and he was trying to defend Mesa. And he said, "Oh no, you can smoke on the sidewalk."
 
 [02:17:21] Caller 38:  
-No, I don't think that's accurate at all. From what I've heard, the only two places that you can smoke are in your car and in your home. Any other place is prohibited. I have an 82-year-old mother who is blessed with good health. She smokes, and she absolutely will not go into Mesa anymore. She found herself in a store, in a retail store, realized it was Mesa, and walked out. She likewise won't even drive. She tries to drive around Mesa now. But just wanted to mention the fact. All right,
+No, I don't think that's accurate at all. From what I've heard, the only two places that you can smoke are in your car and in your home. Any other place is prohibited. I have an 82-year-old mother who is blessed with good health. She smokes, and she absolutely will not go into Mesa anymore. She found herself in a store, in a retail store, realized it was Mesa, and walked out. She likewise won't even drive. She tries to drive around Mesa now. But just wanted to mention the fact.
 
 [02:17:52] Art Bell:  
-I'll tell you what. I'm going to open the line for people in Mesa. We'll go right to the heart of the problem and find out how.
+All right, I'll tell you what. I'm going to open the line for people in Mesa. We'll go right to the heart of the problem and find out how.
 
 [02:17:59] Caller 38:  
-Well, I hope you hear from a lot more people in Mesa. All right, no. Even though it's predominantly, it may not be predominantly Mormon any anymore because it has such a huge growth. Nevertheless, the predominant politics and who runs the town are the Mormons. It has to do with their Puritan values, and I really appreciate the Mormons. I think they have a lot of fine values and everything. So do I. So I'm not criticizing them for that purpose, but I do believe that that has an influence.
+Well, I hope you hear from a lot more people in Mesa.
+
+[02:18:02] Art Bell:  
+All right, no-
+
+[02:18:03] Caller 38:  
+Even though it's predominantly, it may not be predominantly Mormon any anymore because it has such a huge growth. Nevertheless, the predominant politics and who runs the town are the Mormons. It has to do with their Puritan values, and I really appreciate the Mormons. I think they have a lot of fine values and everything.
+
+[02:18:26] Art Bell:  
+So do I.
+
+[02:18:28] Caller 38:  
+So I'm not criticizing them for that purpose, but I do believe that that has an influence.
 
 [02:18:33] Art Bell:  
 All right, thank you. Well, maybe it does. Who knows? We'll be right back.

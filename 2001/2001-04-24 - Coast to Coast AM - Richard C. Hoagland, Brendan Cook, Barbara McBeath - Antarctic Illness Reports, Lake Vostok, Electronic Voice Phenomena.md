@@ -101,7 +101,13 @@ With what?
 He won't say, and adds, quote, "They are expected to pull through." Sherve claims the salt was, quote, "because they'd run out of cooking salt at the base." Huh.
 
 [00:09:54] Art Bell:  
-Now, now this is early in the year. Everything was just closing down, or it closed down. No more flights in. No, the end of the year. Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would have enough of a supply of salt there to last, you know, until the next plane comes.
+Now, now this is early in the year. Everything was just closing down, or it closed down. No more flights in.
+
+[00:10:00] Richard C. Hoagland:  
+No, the end of February is the last flight.
+
+[00:10:01] Art Bell:  
+Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would have enough of a supply of salt there to last, you know, until the next plane comes.
 
 [00:10:12] Richard C. Hoagland:  
 No, because it's life-threatening if you don't have salt. In fact, do you know, Art, that they have IVs prepared for people who have dehydration from lack of salt?
@@ -356,7 +362,13 @@ since there's no radiation on the continent. Now, all the environmentalists list
 Now he doesn't want to come out?
 
 [00:20:39] Richard C. Hoagland:  
-No, New Zealand television was reporting all day today that he wants to stay. Now think about this. What? Who is the first guy who would encounter cases of radiation poisoning on the pole if they happened? The doctor.
+No, New Zealand television was reporting all day today that he wants to stay. Now think about this.
+
+[00:20:45] Art Bell:  
+What?
+
+[00:20:45] Richard C. Hoagland:  
+Who is the first guy who would encounter cases of radiation poisoning on the pole if they happened? The doctor.
 
 [00:20:53] Art Bell:  
 The doctor. Yes, of course.
@@ -977,8 +989,11 @@ Oh yeah, it's just, it's amazing when we can get these voices just out of nothin
 [01:15:14] Art Bell:  
 Do you have any theories about what kind of existence these, the people who are voicing these things, live? Got any hints? Or maybe I shouldn't be asking you all that question.
 
-[01:15:27] Brendan Cook:  
-No, you know, it'd be strictly guesswork. Yeah. Although when we're out, one of the questions we do ask is, "What is it like where you're at?" And I've heard responses from "It's cold" to "It's hot," or voices or responses that don't even go along with the question we asked.
+[01:15:27] Barbara McBeath:  
+No, you know, it'd be strictly guesswork.
+
+[01:15:30] Brendan Cook:  
+Yeah. Although when we're out, one of the questions we do ask is, "What is it like where you're at?" And I've heard responses from "It's cold" to "It's hot," or voices or responses that don't even go along with the question we asked.
 
 [01:15:48] Art Bell:  
 Uh huh. A little while ago, I was asking you about emotions, and clearly these beings seem to have emotions, right? And the next track, I guess, would prove that.
@@ -1989,7 +2004,13 @@ Sounds quite psychotic.
 Yeah, psychotic, absolutely psychotic spirits. Huh. All right, we have one last on this program and a series of programs, and this one is what?
 
 [02:48:20] Brendan Cook:  
-Well, this one I actually put at the end just for you. Oh, great! I think you should like this. I know you've heard this before. This was recorded in a cemetery that we go to quite a lot, and Barbara had recorded a voice earlier in the cemetery, and we were all kind of gathered around her trying to figure out what this voice was saying. She was playing it back for us, and as she was playing this back, somebody else recorded this voice saying, "It says Arthur."
+Well, this one I actually put at the end just for you.
+
+[02:48:23] Art Bell:  
+Oh, great!
+
+[02:48:24] Brendan Cook:  
+I think you should like this. I know you've heard this before. This was recorded in a cemetery that we go to quite a lot, and Barbara had recorded a voice earlier in the cemetery, and we were all kind of gathered around her trying to figure out what this voice was saying. She was playing it back for us, and as she was playing this back, somebody else recorded this voice saying, "It says Arthur."
 
 [02:48:50] Art Bell:  
 Great. I have a day of unrelenting nightmares in the afternoon, and you get this for me. Great. Here we are. That's just great. That's just great. All right, folks. So all they've got, they're not selling anything. They don't have any book to sell, and that should worry you all. Now, you might want to email them, and if you want to ask questions about the phenomena that have not been answered tonight, want to do it yourself, want to become involved, I don't know. Their email address is G-I-S, as in Ghost Investigators Society, at ghostpix, G-H-O-S-T-P-I-X dot com, and you don't mind getting email, huh?

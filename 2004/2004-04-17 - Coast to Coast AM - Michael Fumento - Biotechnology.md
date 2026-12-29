@@ -584,7 +584,13 @@ And have been happening. For example, a lot of people don't know all the insulin
 Yes.
 
 [00:55:12] Michael Fumento:  
-Until Enbrel came along, literally the only thing your doctor had to offer you was an aspirin or ibuprofen. When it got bad enough, then they would put in new joints. But it would just keep getting worse and worse and worse. There was no drug for rheumatoid arthritis. Then Enbrel came along, and that is that was made by splicing a protein that already exists in us, but only in tiny amounts, and splicing that into, as I recall, hamster cells and grown in hamster cells. It's injected into people, and it's literally it's a miracle drug. Absolutely, it is. It doesn't just slow the progression of rheumatoid arthritis; it can stop it right in its tracks. It relieves the pain. It can reduce the swelling to absolutely nothing. And now, Enbrel has numerous competitors out there, some of which are probably better than Enbrel. Without biotech, you would never get a drug to treat rheumatoid arthritis. And going beyond that, it turns out that so many of these drugs, including Enbrel, are being found to be effective against diseases that seem to have nothing in common with the original disease.
+Until Enbrel came along, literally the only thing your doctor had to offer you was an aspirin or ibuprofen. When it got bad enough, then they would put in new joints. But it would just keep getting worse and worse and worse. There was no drug for rheumatoid arthritis. Then Enbrel came along, and that is that was made by splicing a protein that already exists in us, but only in tiny amounts, and splicing that into, as I recall, hamster cells and grown in hamster cells. It's injected into people, and it's literally it's a miracle drug. Absolutely, it is. It doesn't just slow the progression of rheumatoid arthritis; it can stop it right in its tracks.
+
+[00:55:55] Art Bell:  
+Wow.
+
+[00:55:56] Michael Fumento:  
+It relieves the pain. It can reduce the swelling to absolutely nothing. And now, Enbrel has numerous competitors out there, some of which are probably better than Enbrel. Without biotech, you would never get a drug to treat rheumatoid arthritis. And going beyond that, it turns out that so many of these drugs, including Enbrel, are being found to be effective against diseases that seem to have nothing in common with the original disease.
 
 [00:56:26] Art Bell:  
 Yeah, I've noticed a lot of that. A lot of drugs that they get out on the market, they suddenly discover have application, or maybe even greater application in other areas. Interesting.
@@ -866,7 +872,13 @@ For I think thousands of years people have tried to invent artificial blood, and
 And that is
 
 [01:18:49] Michael Fumento:  
-Longevity. Yes. Are about now. There's two types of longevity, basically, longevity techniques. I break them down into what I call the macros and the micros. The micros are things like giving people a new organ. Well, now instead of dying of a heart attack at the age of 80, you die of something else at the age of 90. That makes you live longer, but that's a micro thing. If we cured all cancer, that would still be a micro thing.
+Longevity.
+
+[01:18:51] Art Bell:  
+Yes.
+
+[01:18:51] Michael Fumento:  
+There are about- now, there's two types of longevity, basically, longevity techniques. I break them down into what I call the macros and the micros. The micros are things like giving people a new organ. Well, now instead of dying of a heart attack at the age of 80, you die of something else at the age of 90. That makes you live longer, but that's a micro thing. If we cured all cancer, that would still be a micro thing.
 
 [01:19:18] Art Bell:  
 Would it? Well, I mean, no. It seems like that'd be more than micro. If we cured cancer, I'm not sure how many of that kills now, but it's quite a number, isn't it? It's.

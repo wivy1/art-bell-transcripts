@@ -1078,14 +1078,11 @@ What's the name of your new book?
 [01:40:47] Michael Heiser:  
 Well, it has a real veiled title to it. It's called The Bible Code Myth.
 
-[01:40:56] Art Bell:  
-All right.
+[01:40:57] Michael Heiser:  
+Figured you'd appreciate that, Art.
 
-[01:40:58] Michael Heiser:  
-Appreciate that, Art.
-
-[01:40:59] Art Bell:  
-The Bible Code is
+[01:40:57] Art Bell:  
+All right. The Bible Code is
 
 [01:41:02] Michael Heiser:  
 Hard to tell where I'm coming from.

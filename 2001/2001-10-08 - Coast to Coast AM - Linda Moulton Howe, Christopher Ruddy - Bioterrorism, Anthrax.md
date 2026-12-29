@@ -203,13 +203,19 @@ Yes, it does, and yes, I hope to be doing a report about it when it's possible t
 Boy, they sure did clamp mouths shut on this one, didn't they?
 
 [00:35:52] Linda Moulton Howe:  
-Yes, and probably for the very good reasons that if you are on a story that is going to perhaps be profound in its implications. You've got to get a lot of ducks in the row, and they also are coordinating with various media. And so, when the time is right-
+Yes, and probably for the very good reasons that if you are on a story that is going to perhaps be profound in its implications. You've got to get a lot of ducks in the row, and they also are coordinating with various media. And so, when the time is right, we're-
 
 [00:36:17] Art Bell:  
-You'll have it for us.
+You'll, you'll have it for us.
 
 [00:36:18] Linda Moulton Howe:  
-We're going to have more. And in the meantime, what is happening in this world now, with all of the subjects that we have been talking about tonight, and how everything is going to continue to unfold, I hope that what Coast listeners will take from this report tonight is that it is a complicated issue when you start getting into bioterrorism. But one of the things that in interviewing Dr. Henderson and others is that there are ways to contain disease. With smallpox, the approach is vaccination immediately in any areas where they would break out. And because of this unique aspect of the vaccination of smallpox, that you can have an effect on people even within three or four days after breaking out with rash, and that tends to contain in what they call rings of vaccination around outbreaks. So we are at the point where public health and various investigators are looking for signs of disease anywhere and everywhere, more so probably than they ever have, and they are ready with some vaccines, and they are getting more into production, so that right now they feel somewhat confident that they could control smallpox, and that anthrax, which is not contagious person to person, when there is an outbreak, they can also move in with antibiotics, and for the most part, if the disease is caught early, they can save people. So it isn't all terrible doom and gloom, and out of all of this, there, as Dr. Henderson also said, there has been a sharpening of the focus and the training. They have been running training courses in various labs, training more people to be able to detect anthrax, to have a lookout for smallpox and other diseases that might come in the country. And one of the other things that was satisfying to hear is when you hear about bubonic plague or Ebola or some of the others, they are extremely difficult. They are not at all transmissible as easily as, say, smallpox. And so there is a kind of self-containment in some of these diseases.
+We're going to have more.
+
+[00:36:19] Art Bell:  
+Uh-huh.
+
+[00:36:20] Linda Moulton Howe:  
+And in the meantime, what is happening in this world now, with all of the subjects that we have been talking about tonight, and how everything is going to continue to unfold, I hope that what Coast listeners will take from this report tonight is that it is a complicated issue when you start getting into bioterrorism. But one of the things that in interviewing Dr. Henderson and others is that there are ways to contain disease. With smallpox, the approach is vaccination immediately in any areas where they would break out. And because of this unique aspect of the vaccination of smallpox, that you can have an effect on people even within three or four days after breaking out with rash, and that tends to contain in what they call rings of vaccination around outbreaks. So we are at the point where public health and various investigators are looking for signs of disease anywhere and everywhere, more so probably than they ever have, and they are ready with some vaccines, and they are getting more into production, so that right now they feel somewhat confident that they could control smallpox, and that anthrax, which is not contagious person to person, when there is an outbreak, they can also move in with antibiotics, and for the most part, if the disease is caught early, they can save people. So it isn't all terrible doom and gloom, and out of all of this, there, as Dr. Henderson also said, there has been a sharpening of the focus and the training. They have been running training courses in various labs, training more people to be able to detect anthrax, to have a lookout for smallpox and other diseases that might come in the country. And one of the other things that was satisfying to hear is when you hear about bubonic plague or Ebola or some of the others, they are extremely difficult. They are not at all transmissible as easily as, say, smallpox. And so there is a kind of self-containment in some of these diseases.
 
 [00:38:50] Art Bell:  
 Well, then, if they have this nanobomb you were talking about that would kill this stuff, why isn't it not being developed like crazy in what we're concerned?
@@ -800,7 +806,13 @@ Well, yeah, I think I agree with that. I don't believe that Osama bin Laden pull
 Well, I've said to my audience a lot of times, and I'll say it again now: when you take the, and I'm not saying we shouldn't, but when you roll the war dice, you know anything can happen, anything can happen, and it could end up being World War Three. Nobody should doubt that possibility.
 
 [01:40:34] Christopher Ruddy:  
-Well, World War One began with the terrorism of the killing of Archduke Ferdinand, and the Austrian, Austro-Hungarians believe that the Serbs were behind the terrorism, and that's what really ignited the war.
+Well, World War One began with the terrorism of the killing of Archduke Ferdinand, and the-
+
+[01:40:40] Art Bell:  
+Precisely.
+
+[01:40:41] Christopher Ruddy:  
+The Austrian, Austro-Hungarians believe that the Serbs were behind the terrorism, and that's what really ignited the war.
 
 [01:40:50] Art Bell:  
 We're going to very great lengths now to try to assure the larger Islamic world that this is not a war against Islam. As it becomes protracted and perhaps even more violent, are we going to continue, in your opinion, to be successful in that?

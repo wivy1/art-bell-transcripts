@@ -1095,7 +1095,13 @@ And so that's as far as it goes.
 That's as far as it goes.
 
 [01:10:59] Art Bell:  
-No, it was here. Something we positively cannot explain. But sorry, we just don't know what it is.
+In other words, here's something we positively cannot explain, but-
+
+[01:11:02] Loren Coleman:  
+Right.
+
+[01:11:02] Art Bell:  
+Sorry, we just don't know what it is.
 
 [01:11:04] Loren Coleman:  
 The show was on in February of '92, and in May of '92, somebody stole the Pangboche hand from the monastery.

@@ -820,10 +820,10 @@ Well, I'm hoping that in you know X years' time, when someone does a little Free
 Ah, so, Nick, are you convinced that freedom of information requests always yield the truth?
 
 [01:04:45] Nick Cook:  
-Oh no!
+Oh no! No, definitely not.
 
 [01:04:46] Art Bell:  
-Oh no! I didn't think so. Hold on, we're at the bottom of the. I didn't think so. Coming to us from Great Britain, The Hunt for Zero Point, his book. Nick Cook. I'm Art Bell. Good morning from the high desert.
+Oh no! I didn't think so. Hold on, we're at the bottom of the hour. I didn't think so. Coming to us from Great Britain, The Hunt for Zero Point, his book. Nick Cook. I'm Art Bell. Good morning from the high desert.
 
 [01:06:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

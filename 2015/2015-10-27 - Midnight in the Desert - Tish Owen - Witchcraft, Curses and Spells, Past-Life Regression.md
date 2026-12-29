@@ -804,10 +804,16 @@ But you ought to have a pretty good idea. It's probably your baby daddy, other g
 Well, I when I said organizations earlier, I was thinking of the Curse of the Bambino, right?
 
 [00:45:43] Tish Owen:  
-Right.
+Right. Yes.
 
 [00:45:43] Art Bell:  
-Sure, you know that one. Yeah. So that seems like one that was. Tish Owen is my guest, and she is a real witch. This is Halloween week, folks, and we're going to cap it off on Friday with something that I have decided to call simply Dead Air. And I think you're going to enjoy it. It's going to be a little different this year, to say the least. Nevertheless, if you have a spectacular ghost story that you wish to tell, email it please to me, `ArtBell@knye.com`. That's Art Bell at K, kilowatt, N, Nora, Y, Yokohama, E, easy, dot com, and include your phone number for airtime. And if it's a cool story, I may call you. Once again, Trish Owen. I keep saying Trish. Tish Owen. And don't miss her picture. By the way, don't miss it. It's a really, really good, good picture up on our website.
+Sure you know of that one.
+
+[00:45:45] Tish Owen:  
+Yes.
+
+[00:45:45] Art Bell:  
+So that seems like one that was. Tish Owen is my guest, and she is a real witch. This is Halloween week, folks, and we're going to cap it off on Friday with something that I have decided to call simply Dead Air. And I think you're going to enjoy it. It's going to be a little different this year, to say the least. Nevertheless, if you have a spectacular ghost story that you wish to tell, email it please to me, `ArtBell@knye.com`. That's Art Bell at K, kilowatt, N, Nora, Y, Yokohama, E, easy, dot com, and include your phone number for airtime. And if it's a cool story, I may call you. Once again, Trish Owen. I keep saying Trish. Tish Owen. And don't miss her picture. By the way, don't miss it. It's a really, really good, good picture up on our website.
 
 [00:46:54] Tish Owen:  
 You're gonna make me self conscious now about my picture.
@@ -1014,10 +1020,16 @@ If you believe in reincarnation,
 Do you?
 
 [00:57:54] Tish Owen:  
-Yes, I think it's the only thing that logically makes sense. I think that to be created and walk this earth and all we get is a fourscore and ten, and that's it, is not logical. A logical being who set things in motion, as I believe there is, would not. It's just not logical. And you can't learn in 70 years or 80 years or my mother's 98. So you know however many years you have, you can't learn all the things that you need to learn. You can't understand how, under all circumstances, that we treat people well-that that racism is bad-that all those things-you can't have all the experiences; you can't learn everything you need to learn in 70 years, or 80 years, or even 98 years. Isn't that a waste to not come back?
+Yes, I think it's the only thing that logically makes sense. I think that to be created and walk this earth and all we get is a fourscore and ten, and that's it, is not logical. A logical being who set things in motion, as I believe there is, would not. It's just not logical. And you can't learn in 70 years or 80 years or my mother's 98. So you know however many years you have, you can't learn all the things that you need to learn. You can't understand how, under all circumstances, that we treat people well-that that racism is bad-that all those things-you can't have all the experiences; you can't learn everything you need to learn in 70 years, or 80 years, or even 98 years.
 
-[00:58:51] Art Bell:  
-Sure. You said that people have come to you to have a curse removed, and in most cases, you don't think there is a curse upon them. Have you found any cases where there was a curse upon them?
+[00:58:49] Art Bell:  
+All right.
+
+[00:58:49] Tish Owen:  
+Isn't that a waste to not come back?
+
+[00:58:50] Art Bell:  
+Yes. Sure. You said that people have come to you to have a curse removed, and in most cases, you don't think there is a curse upon them. Have you found any cases where there was a curse upon them?
 
 [00:59:05] Tish Owen:  
 I do, says Bell Witch. I do have somebody that I know who is absolutely convinced, and we go back to Ireland, and we go back to Cromwell, and historically, looking up the documents, her family actually, and they were Irish, and they actually helped Cromwell, and they were cursed by the wise woman in the village as it burned, and I've never seen in my life anybody that has as bad luck as she does.
@@ -1874,7 +1886,13 @@ It's not midnight because, and this what people always think is it's the witchin
 Well, that's really interesting. There is then more power associated with it. It's more likely to succeed. What?
 
 [01:38:27] Tish Owen:  
-One of the things that we say when we set circle that we are standing in a place that is not a place, and in a time that is not a time. We are separate from the world as we do our magic. That's one of the things that we Wiccans say when we put circle up. And so it's the same thing. And so I'll tell you a story. There's a there's so much Civil War energy here in and around Nashville.
+One of the things that we say when we set circle that we are standing in a place that is not a place, and in a time that is not a time. We are separate from the world as we do our magic.
+
+[01:38:37] Art Bell:  
+Gotcha.
+
+[01:38:37] Tish Owen:  
+That's one of the things that we Wiccans say when we put circle up. And so it's the same thing. And so I'll tell you a story. There's a there's so much Civil War energy here in and around Nashville.
 
 [01:38:51] Art Bell:  
 Sure.
@@ -2231,7 +2249,13 @@ They're going to say that. So let me ask this: the Bible says, I believe that Go
 No, I can't. Eventually, you know, it's like if you put a I don't know a bucket of water in a metal bucket, and it's fine for a long time, but eventually the seams are going to give, and it's going to come out. So sooner or later, the free will is going to resurface. I mean, I guess unless you did a spell every full moon to keep whatever you've got going on continuing to go on, which I think that's feasible.
 
 [01:56:48] Art Bell:  
-Oh, it is feasible. All right, you're going to get a lot of people very excited by that one. On Skype, hello there.
+Oh, it is feasible. All right, you're going to get a lot of people very excited by that one. On Skype,
+
+[01:56:53] Tish Owen:  
+Right. Golly.
+
+[01:56:55] Art Bell:  
+Hello there.
 
 [01:56:57] Tish Owen:  
 Okay.

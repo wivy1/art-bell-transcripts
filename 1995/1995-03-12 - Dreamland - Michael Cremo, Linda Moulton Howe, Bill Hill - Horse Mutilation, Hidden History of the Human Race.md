@@ -50,7 +50,13 @@ It was. It is, and I hope our listeners will continue to call on Barnes & Noble 
 Sure.
 
 [00:03:07] Linda Moulton Howe:  
-Now, this week I was also a guest on the NBC weekly television show The Other Side, which in this case was a show about investigators of the paranormal. Oh. That program, The Other Side, is broadcast after the morning news show on NBC and is focusing on some of the same subjects that we cover in Dreamland.
+Now, this week I was also a guest on the NBC weekly television show The Other Side, which in this case was a show about investigators of the paranormal.
+
+[00:03:18] Art Bell:  
+Oh.
+
+[00:03:19] Linda Moulton Howe:  
+That program, The Other Side, is broadcast after the morning news show on NBC and is focusing on some of the same subjects that we cover in Dreamland.
 
 So I encourage our radio listeners to look for The Other Side in their TV guide. When they asked me to come back, and when I know that next date, I'll let everybody know.
 
@@ -1536,7 +1542,13 @@ Sure.
 And the electrode being the spirit, the android, the movement, the device that moves around, is the chemical. Who knows where it goes and stores? Maybe in the ozone layer or whatever. But you could see how things could be, spirits could be implanted, or beings could come into us through something like that. It's a very tangible and logical way. And I wondered if Mr. Cremo had had any experience in dealing with it in that logic.
 
 [01:53:38] Art Bell:  
-All right, it may be the last answer we have time for. Go ahead, Michael.
+All right.
+
+[01:53:39] Michael Cremo:  
+Well-
+
+[01:53:39] Art Bell:  
+It may be the last answer we have time for. Go ahead, Michael.
 
 [01:53:42] Michael Cremo:  
 Yes, Joe. I think you mentioned something that's very important. It seems like if we want a good metaphor for the entire universe and our place in it, it may be like a virtual reality system on a computer.

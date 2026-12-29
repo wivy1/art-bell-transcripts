@@ -1642,10 +1642,16 @@ Your last name Collier?
 [01:19:53] Caller 23 (Sue Ann):  
 Yes. Did I say Collier?
 
+[01:19:55] Art Bell:  
+How-
+
 [01:19:55] Caller 23 (Sue Ann):  
 I must have.
 
 [01:19:56] Art Bell:  
+Sue-
+
+[01:19:56] Caller 23 (Sue Ann):  
 I beg your pardon.
 
 [01:19:57] Art Bell:  

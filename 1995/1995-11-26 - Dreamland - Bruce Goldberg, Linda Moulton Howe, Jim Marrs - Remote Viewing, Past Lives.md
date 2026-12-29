@@ -1416,7 +1416,19 @@ Well, that's what I'm trying to cause you trouble here. In other words, if the f
 Actually is. The problem with the past being changeable is what quantum physics says, and they prove this by very complicated mathematical equations. Is that the more observable the event, as in the media, like everybody covered the Lincoln assassination as well as the Kennedy, then you can't change that. Whereas the future, by our definition, is not observed. Therefore, we can change it. So there are parallel universes in the past too, but because events are observed the more observed they are, the less you can change them.
 
 [01:44:19] Art Bell:  
-Our first-time caller line, you're on the air with Doctor Goldberg. Hi. Hello. Hello. Hello. Just turn your radio off. That is number one. Get that radio off.
+Our first-time caller line, you're on the air with Doctor Goldberg. Hi.
+
+[01:44:24] Bruce Goldberg:  
+Hello.
+
+[01:44:25] Art Bell:  
+Hello.
+
+[01:44:25] Caller 10:  
+Hello.
+
+[01:44:26] Art Bell:  
+Yes, turn your radio off. That is number one. Get that radio off.
 
 [01:44:28] Art Bell:  
 And
@@ -1436,7 +1448,7 @@ I'm calling from Minneapolis, Minnesota.
 Okay, good.
 
 [01:44:39] Caller 10:  
-Doctor, first of all, I'll let you know that I'm in art. I'm enjoying this show tonight. It's incredible, and I want to ask the doctor if you could describe the process as quickly as you could of what goes on between you and the patient.
+Doctor, first of all, I'll let you know that I'm- and Art, I'm enjoying this show tonight. It's incredible, and I want to ask the doctor if you could describe the process as quickly as you could of what goes on between you and the patient.
 
 [01:44:52] Bruce Goldberg:  
 Sure.

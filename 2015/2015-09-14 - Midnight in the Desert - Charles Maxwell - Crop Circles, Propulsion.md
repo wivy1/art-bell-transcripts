@@ -554,10 +554,16 @@ Very interesting indeed. However, what would I have to do now to see the renderi
 What do you mean for your own? If you wanted to do it at home, you would just need simple Autodesk software.
 
 [00:57:57] Art Bell:  
-No, I'm sure you've got it up somewhere, right? You mentioned
+No, I'm sure you've got it up somewhere, right? You mentioned-
 
-[00:58:00] Charles Maxwell:  
-Yes. I'm so sorry. It's at our website. The trailer is anyway `afieldfullofsecrets.com`, and there's a trailer. There's some.
+[00:57:59] Charles Maxwell:  
+I do, yes. It's at our-
+
+[00:58:00] Art Bell:  
+Yes.
+
+[00:58:01] Charles Maxwell:  
+I'm so sorry. It's at our website. The trailer is anyway `afieldfullofsecrets.com`, and there's a trailer. There's some.
 
 [00:58:10] Art Bell:  
 All right, I'm going to play the trailer right now as we speak. I really do want to see this. I can't imagine what a decision to. How far do I have to wait, by the way, through this before I get to it?

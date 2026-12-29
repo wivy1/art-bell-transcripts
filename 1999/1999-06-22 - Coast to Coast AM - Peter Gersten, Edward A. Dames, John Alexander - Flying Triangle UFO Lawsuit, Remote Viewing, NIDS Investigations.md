@@ -1043,7 +1043,7 @@ Now the activities in these areas they peter out. They don't go on forever. So t
 Wow.
 
 [01:04:03] Edward A. Dames:  
-Okay. Now, I want to talk a moment about Jacques Vallée. Jacques Vallée. I don't know if you've ever had him on the program, on your program.
+Okay. Now, I want to talk a moment about Jacques Vallée. Jacques Vallée. I don't know if you've ever had him on the program, on your program. But Jacques-
 
 [01:04:13] Art Bell:  
 I have. Yes.
@@ -2372,7 +2372,13 @@ They don't want it out. I respect that.
 Yeah, I respect that too. I understand.
 
 [02:36:32] Art Bell:  
-You've got to understand that people crawling all over it, the press and all the rest of it would be detrimental.
+You've got to understand that people crawling all over it, the press and all the rest of it would-
+
+[02:36:37] Caller 4:  
+Mm-hmm.
+
+[02:36:38] Art Bell:  
+Be detrimental.
 
 [02:36:39] Caller 4:  
 However, I'd like to speak with John Alexander sometime because I'm not sure if they know there are. I know of two definite landing sites out, not on the ranch, but in the vicinity, and then two other definite ones, or two other possible ones that have been used before. I think that might be of- to their interest to look at that to look at those locations.

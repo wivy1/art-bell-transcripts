@@ -1619,7 +1619,7 @@ Sure, sure.
 Or or smoke above a candle.
 
 [02:08:17] Art Bell:  
-I know about smoke. Yeah.
+Smoke. I know about smoke. Yeah.
 
 [02:08:18] Joel Rothschild:  
 There was a little bit of veiled light in the room above me.

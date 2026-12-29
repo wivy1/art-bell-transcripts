@@ -1215,10 +1215,10 @@ Wow.
 Yeah, and they're really sensitive. They're quite amazing. You learn from talking to each animal. You learn amazing things about the universe. Whole different ways of looking at the universe and exquisite sensitivity.
 
 [01:31:54] Art Bell:  
-If all of this is true, Penelope, then what's wrong with the way we handle animals now on the planet?
+If all of this is true, Penelope, then what's wrong with the way we handle animals now on the planet? What's wrong?
 
 [01:32:01] Penelope Smith:  
-What's wrong? Well, well, this is what we've lost. We've lost our birthright, our deep connection, and this is what many, many people are turning back to, without being telepathically in touch, in other words, feeling what the animals feel and regarding them as fellow beings, we then destroy the earth and ourselves. And it's absolutely imperative, and that's one of the main reasons I do what I do. It's absolutely imperative that people reconnect and understand deeply and feel deeply this part of themselves that's been trampled out of them in our culture, so that we return to a respect for the animals, the plants, the earth, and ourselves, and regard each other with tender, loving care.
+Well, well, this is what we've lost. We've lost our birthright, our deep connection, and this is what many, many people are turning back to, without being telepathically in touch, in other words, feeling what the animals feel and regarding them as fellow beings, we then destroy the earth and ourselves. And it's absolutely imperative, and that's one of the main reasons I do what I do. It's absolutely imperative that people reconnect and understand deeply and feel deeply this part of themselves that's been trampled out of them in our culture, so that we return to a respect for the animals, the plants, the earth, and ourselves, and regard each other with tender, loving care.
 
 [01:32:52] Art Bell:  
 Are you a vegetarian?

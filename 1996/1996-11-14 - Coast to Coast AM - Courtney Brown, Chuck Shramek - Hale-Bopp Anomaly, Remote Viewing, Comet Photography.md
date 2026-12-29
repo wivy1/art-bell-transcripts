@@ -1817,7 +1817,13 @@ Reverence.
 Some type of respect. It's technology, but it's combined with thoughts. It's technology and thoughts together.
 
 [02:49:02] Art Bell:  
-Well, I have reverence for any ship four times the size of Earth. That's reverence. I have reverence for that.
+Well, I have reverence for any ship four times the size of Earth. That's reverence.
+
+[02:49:07] Courtney Brown:  
+Yeah.
+
+[02:49:08] Art Bell:  
+I have reverence for that.
 
 [02:49:09] Courtney Brown:  
 Okay. All right. Now he's moved to the significant people and describe. He's describing them as some significant people, and this looks like he's talking about the Earth.

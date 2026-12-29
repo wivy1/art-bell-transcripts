@@ -14,7 +14,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Hi there, Art. I enjoyed your Dreamland program yesterday with the Michigan UFO incident from 1994.
 
 [00:14:34] Art Bell:  
-That's something. Yes.
+Wasn't that something? Yes.
 
 [00:14:36] Caller 1:  
 You know, it brought to mind a story that's been in the news recently in the Chicago area. There's been a story of some Koreans from Texas that recently came to the beach over here in Gary, Indiana.
@@ -1238,7 +1238,7 @@ Mr. President, Mr. President. That's the name of her book. She apparently had ab
 Can you separate reality from fiction with regard, for example, to the Showtime production? What part of it was real? What part of it was dramatic?
 
 [01:23:00] Stanton Friedman:  
-Well, a lot of it was dramatic. For example, there was no reunion that Jesse went to. He wasn't trying to vindicate himself. He never indicated that he was angry and upset and dismayed because of how he'd been treated. He was a career military officer. Boss tells you to not say anything; you don't say anything. They put out a phony explanation. That's the way the world works. He went on about his job. There were a number of things in there. The mysterious person, I can't even remember his name in the show. You know, the insider who's trying to help out. None of that happened. And you know, they almost tabloidized the story in some ways, and it wasn't a tabloid story. That fits with the Air Force saying that the story came to light in 1978 when the national he went to them. While the interview was carried in 1980, he didn't go to them at I referred the reporter who did an excellent job. Bob Pratt, been writing good UFO stories for years. At that time, the panel that the Enquirer had. I mean, he helped on the committee. But it was 1980 after Bill Moore and I had talked to Brushwell, and he never sought attention himself at all. So there were a lot of details that were played for drama, if you will.
+Well, a lot of it was dramatic. For example, there was no reunion that Jesse went to. He wasn't trying to vindicate himself. He never indicated that he was angry and upset and dismayed because of how he'd been treated. He was a career military officer. Boss tells you to not say anything; you don't say anything. They put out a phony explanation. That's the way the world works. He went on about his job. There were a number of things in there. The mysterious person, I can't even remember his name in the show. You know, the insider who's trying to help out. None of that happened. And you know, they almost tabloidized the story in some ways, and it wasn't a tabloid story. That fits with the Air Force saying that the story came to light in 1978 when the national he went to them. While the interview was carried in 1980, he didn't go to them at all. I referred the reporter who did an excellent job. Bob Pratt, been writing good UFO stories for years. At that time, the panel that the Enquirer had. I mean, he helped on the committee. But it was 1980 after Bill Moore and I had talked to Brushwell, and he never sought attention himself at all. So there were a lot of details that were played for drama, if you will.
 
 [01:24:27] Art Bell:  
 What do you think you know that did happen?

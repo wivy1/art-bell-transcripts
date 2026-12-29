@@ -495,7 +495,13 @@ Where I live, Peter, they occasionally do that at very low altitude, but you kno
 Sure.
 
 [00:33:54] Art Bell:  
-So, but otherwise, certainly not in a densely populated area like Seattle. No way. All right. So, look, we're woefully out of time. We didn't get it all in. You and I, by the way, should do a whole show. We ought to do that one.
+So, but otherwise, certainly not in a densely populated area like Seattle. No way. All right. So,
+
+[00:34:00] Peter Davenport:  
+No.
+
+[00:34:01] Art Bell:  
+Look, we're woefully out of time. We didn't get it all in. You and I, by the way, should do a whole show. We ought to do that one.
 
 [00:34:07] Peter Davenport:  
 I would love to do that. I've got so many things I'd like to talk about. They just they go off the bottom of the page.
@@ -1064,7 +1070,13 @@ Whoa.
 Yeah. And I shut the door, locked it, and I don't think I my knees stopped shaking for two hours after that.
 
 [01:04:47] Art Bell:  
-You saw this person walk into thin air, disappear.
+You saw this person walk into thin air.
+
+[01:04:51] Kathleen A. Keating:  
+Uh-huh.
+
+[01:04:51] Art Bell:  
+Disappear.
 
 [01:04:52] Kathleen A. Keating:  
 Just walked into thin air. And I thought, you know, hey, it's me. I've been working on this subject matter too long. Too long. So I contacted Father Martin, and I described what had happened, and I told him what my research had been.
@@ -3338,7 +3350,7 @@ And I would like to make three points very quickly. The first is I keep hearing 
 Yeah.
 
 [03:03:15] Caller 18 (Mark):  
-And I believe the scripture accurately, if Catherine or Kathleen will back me up on this, is that of the day and the hour, no one will know the time, not even the angels in heaven. But of the time and the season, I would not have you unaware that he describes a number of prophecies and says that just like when you see the clouds and say it's going to rain, you'll know that the time is at hand when you see these things. Is that true?
+And I believe the scripture accurately, if Catherine or Kathleen will back me up on this, is that of the day and the hour, no one will know the time, not even the angels in heaven. But of the time and the season, I would not have you unaware that he describes a number of prophecies and says that just like when you see the clouds and say it's going to rain, you'll know that the time is at hand when you see these things. Is that not correct?
 
 [03:03:39] Kathleen A. Keating:  
 That's in the book of Matthew.

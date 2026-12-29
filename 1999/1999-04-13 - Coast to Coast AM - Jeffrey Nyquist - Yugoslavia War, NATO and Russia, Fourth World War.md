@@ -270,10 +270,16 @@ No. The bombs today are very clean burning. They are not the dirty bombs that we
 Yes.
 
 [00:21:02] Jeffrey Nyquist:  
-In a fusion bomb, most of the fuel is consumed. There's not as many isotopes created. If you air burst them, you don't even create a long-term fallout. And you know the Australian government did a study on the effects of this long-term radiation and the hazard. And they determined that in Australia, the long-term fallout problem would yes, there would be some increase of cancers. But overall, cancer would go down in Australia because the import of tobacco from the United States would be cut off by the war.
+In a fusion bomb, most of the fuel is consumed. There's not as many isotopes created. If you air burst them, you don't even create a long-term fallout. And you know the Australian government did a study on the effects of this long-term radiation and the hazard. And they determined that in Australia, the long-term fallout problem would yes, there would be some increase of cancers. But overall, cancer would go down in Australia because the import of tobacco from the United States would be cut off by the war. Yeah.
 
 [00:21:36] Art Bell:  
-Yeah. Oh God. I know. Well, do you remember On the Beach?
+Oh God.
+
+[00:21:37] Jeffrey Nyquist:  
+I know.
+
+[00:21:38] Art Bell:  
+Well, do you remember On the Beach?
 
 [00:21:40] Jeffrey Nyquist:  
 Yes.

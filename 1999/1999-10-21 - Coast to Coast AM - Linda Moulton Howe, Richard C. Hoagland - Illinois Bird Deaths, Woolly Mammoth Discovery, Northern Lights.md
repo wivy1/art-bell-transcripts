@@ -581,10 +581,10 @@ Hillary was.
 It made no sense in terms of Hillary.
 
 [00:32:00] Art Bell:  
-Really upset about that.
+Really upset about that. I-I-I know that.
 
 [00:32:01] Richard C. Hoagland:  
-I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America.
+Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America.
 
 [00:32:11] Art Bell:  
 Right.

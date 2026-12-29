@@ -329,7 +329,13 @@ Why do you think that is?
 I really don't know why. I think well, part of the well, see, I actually personally believe that reverse speech is a primary form of communication. And when we're young and innocent, we have not yet been corrupted. And as we get older, we learn to adopt the ways of the world, and forward speech begins, and the conscious mind begins to function, and that suppresses the unconscious mind, which is where reverse speech is coming from.
 
 [00:33:26] Art Bell:  
-All right, everybody should know this is done with a regular old tape recorder, just running forward, recording something, and then at the same speed, reversing it. I have a question for you, David. Yeah. Over the years, have you become? Has your ear become good enough that you can actually know when a reverse speech would be the right word right there one when it has occurred. In other words, as you listen to somebody forward.
+All right, everybody should know this is done with a regular old tape recorder, just running forward, recording something, and then at the same speed, reversing it. I have a question for you, David.
+
+[00:33:38] David John Oates:  
+Yes.
+
+[00:33:39] Art Bell:  
+Over the years, have you become? Has your ear become good enough that you can actually know when a reverse speech would be the right word right there one when it has occurred. In other words, as you listen to somebody forward.
 
 [00:33:58] David John Oates:  
 Yes, I've pretty much become accustomed to it. I can certainly recognise where they are occurring. I've learned to. I think my intuition has become far sharper over the years, and you can recognise the tonality, the different tonal shifts, and what one tone means as opposed to another. And I'm a certified hypnotherapist, and there are instances of people under deep hypnosis where you can actually program the mind for them to hear reversals on a conscious level, and to actually hear them as they are occurring in speech, and then you're getting very close to real mind reading.
@@ -814,8 +820,14 @@ Yeah, you're a very- you're a not crying baby. You're a happy baby. You're a bab
 [01:04:27] David John Oates:  
 That's pretty good forward. And backwards he says it broke, it broke, mommy. Hear that?
 
-[01:04:39] Art Bell:  
-Yes, oh yes, yes, yes.
+[01:04:41] Art Bell:  
+Yes, oh yes.
+
+[01:04:42] David John Oates:  
+Yeah.
+
+[01:04:42] Art Bell:  
+Yes, yes.
 
 [01:04:43] David John Oates:  
 So there you go.
@@ -902,7 +914,13 @@ Correct. And I want to point out there that the guy's asking a question and a lo
 That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus.
 
 [01:10:20] David John Oates:  
-Okay. And this reversal says they've known the shield was up. I'm not too sure what that means, but they've known the shield was up. The and you like it at normal speed. Yes, just again at normal speed. There we go. And there's that one. Now this next one is had all the classes' jaws dropping wide open. The they're talking about Venus, okay? And I wasn't going to play this one till the end, but I'm in the flow, so we'll just play it.
+Okay. And this reversal says they've known the shield was up. I'm not too sure what that means, but they've known the shield was up. And again. And you like it at normal speed.
+
+[01:10:37] Art Bell:  
+Yes.
+
+[01:10:37] David John Oates:  
+Just do it again at normal speed. There we go. And there's that one. Now this next one is had all the classes' jaws dropping wide open. The they're talking about Venus, okay? And I wasn't going to play this one till the end, but I'm in the flow, so we'll just play it.
 
 [01:10:57] Art Bell:  
 Oh, you do it the way you want.
@@ -1076,10 +1094,28 @@ And I'm hoping that this broadcast is going to get some people to admit. And her
 Yes, and the reason that they would have that proprietary period of, in some cases, six months to a year. I think a year is the longest I've ever heard.
 
 [01:19:23] David John Oates:  
-And it says fly by the weapon. Badly. Oh yes, isn't it? Badly. Oh yes, the weapon. Lie by the weapon, and here's an interesting one that I really and I don't pretend to have answers for all of these. But you asked him about anti an antimatter cloud. Yes.
+And it says fly by the weapon.
+
+[01:19:30] Art Bell:  
+Uh-huh.
+
+[01:19:30] David John Oates:  
+Okay, hear that one okay?
+
+[01:19:31] Art Bell:  
+Fly by the weapon.
+
+[01:19:32] David John Oates:  
+Fly by the weapon, and here's an interesting one that I really and I don't pretend to have answers for all of these. But you asked him about anti- an antimatter cloud?
 
 [01:19:44] Art Bell:  
-A rumor about an antimatter cloud. Are you referring to the what some are calling an antimatter cloud?
+Yes.
+
+[01:19:44] David John Oates:  
+A rumor about an antimatter cloud, sorry.
+
+[01:19:46] Art Bell:  
+Are you referring to the what some are calling an antimatter cloud?
 
 [01:19:51] Ray Villard (recording):  
 No, that's a different that's a different thing. Now this was a burst we think from very far away,
@@ -1733,7 +1769,13 @@ We're almost done on NASA. Let me just. Do we have time for a couple more?
 Yeah, sure.
 
 [01:57:52] David John Oates:  
-Yeah, okay. Here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
+Yeah, okay. Here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there.
+
+[01:58:01] Art Bell:  
+Obviously.
+
+[01:58:01] David John Oates:  
+They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
 
 [01:58:09] Don Savage (recording):  
 Is this a natural change, a climactic change, or is this something that that we're doing to the planet? We just don't know. And it does help to understand how planets change and our two nearest neighbors, Venus and Mars.
@@ -2207,7 +2249,19 @@ Yeah, you had to modify them, right?
 Yeah, we buy them from an Aiwa distributor, and then we modify them ourselves. They are all individually hand modified, which is not an easy job when you look at the tiny circuitry inside. You know, and yeah, so they come already modified, and we warranty them for 30 days. You know, they're just great machines, and the best service that you can do for me and for Reverse Speech is to get out there and start using this technology. The more people that are using this, the more information that gets out there, the safer I am, quite frankly, and the stronger reverse speeches, and you can call you can get them by calling our office at 1-800-669-5789. That's 1-800-669-5789. The other thing that is just going great is I've just released my training course as a correspondence series, and we're videotaping all our classes and putting the videotapes out, and you do homework in between, and I mark the homework and get them sent back, and it's a 12-month course, and you'll be certified at the end of the course. So yeah, so to get involved in reverse speech, this is just an incredible technology that needs to be researched. It needs a lot of people using it, and you can do this by phoning us at 1-800-669-5789. My book is fantastic. I think it's the first book out. There's another one coming out in a couple of months' time. So, and there you go. I don't know what else to say.
 
 [02:24:23] Art Bell:  
-All right, I've got a question before you proceed. Yeah. How does reverse speech react when used on someone who is a pathological liar and/or truly believes what they are saying is true?
+All right.
+
+[02:24:23] David John Oates:  
+Okay.
+
+[02:24:24] Art Bell:  
+I've got a question before you proceed.
+
+[02:24:26] David John Oates:  
+Yeah.
+
+[02:24:27] Art Bell:  
+How does reverse speech react when used on someone who is a pathological liar and/or truly believes what they are saying is true?
 
 [02:24:38] David John Oates:  
 Extremely good question. I get asked that all the time. It gets tricky, quite frankly. It the revert if they're a complete pathological liar, the reversals on first glance will appear to confirm their illusion of lies, but it will qualify that too. It will say, I believe this to be true, or but then you will always get other reversals that con that contradict it as well.

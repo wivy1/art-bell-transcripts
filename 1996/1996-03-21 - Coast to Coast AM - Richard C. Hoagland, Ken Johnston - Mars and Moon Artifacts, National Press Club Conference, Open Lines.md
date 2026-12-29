@@ -322,7 +322,13 @@ Ken, would you agree with that assessment?
 Oh, absolutely. That was one of the things that the crew did: is they would take sequence shots timed to give them a stereo stereographic view of objects and the lunar surface.
 
 [00:31:07] Art Bell:  
-All right. Since you're the great expert in this area, Ken, how can one photograph? Or I assumed wrong thing to do, of course, that one photograph would be assigned one number.
+All right. Since you're the great expert in this area, Ken.
+
+[00:31:10] Ken Johnston:  
+Uh-oh.
+
+[00:31:11] Art Bell:  
+How, how can one photograph- Or I, I assumed, wrong thing to do, of course, that one photograph would be assigned one number.
 
 [00:31:23] Ken Johnston:  
 Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise to me.

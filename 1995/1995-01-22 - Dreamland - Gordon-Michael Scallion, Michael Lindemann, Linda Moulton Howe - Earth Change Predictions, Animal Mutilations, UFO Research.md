@@ -894,7 +894,13 @@ As one who studies human behavior,
 Yes,
 
 [01:28:57] Art Bell:  
-Just for a second, playing with the idea that Mr. Scallion's predictions are accurate, should such a major earth change occur, what would you predict, Michael, with regard to a social behavior?
+Just for a second, playing with the idea that Mr. Scallion's predictions are accurate,
+
+[01:29:03] Michael Lindemann:  
+Mm-hmm.
+
+[01:29:03] Art Bell:  
+should such a major earth change occur, what would you predict, Michael, with regard to a social behavior?
 
 [01:29:14] Michael Lindemann:  
 Well, there will be several things that have to be taken into account. What we've seen in Kobe, Japan, is a good example. In fact, we saw here last year with the quake that happened literally one year ago, the Northridge quake, which was, which is said to be a 6.7. The Kobe quake, therefore, about five or six times more powerful.

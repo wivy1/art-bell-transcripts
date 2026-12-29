@@ -164,7 +164,7 @@ Yes.
 You do. Are you able to get to the `coasttocoastam.com` website?
 
 [00:28:14] Caller 3 (John):  
-Not at the moment. I'm out working.
+Not at the moment. I'm out working right now.
 
 [00:28:16] Art Bell:  
 Oh well, okay. Listen, I will keep this photograph up there today and tomorrow for you to think that man's hand is not involved. After you see this photograph, it would be very difficult indeed. So get up there and take a look, see at it. All right?
@@ -1103,10 +1103,16 @@ I see you have no book to sell.
 No.
 
 [01:29:00] Art Bell:  
-You have a website, and I think we've got a link to it. But that's all a website. Why are you speaking so publicly, Joseph? What is driving you to speak out publicly?
+You have a website, and I think-
+
+[01:29:01] Joseph Meyer:  
+Yes.
+
+[01:29:01] Art Bell:  
+We've got a link to it. But that's all, a website. Why are you speaking so publicly, Joseph? What is driving you to speak out publicly?
 
 [01:29:11] Joseph Meyer:  
-Well, all right. I got into Wall Street in 1966. I bought my first 100 shares of stock as a 19-year-old and wanted to get up on Wall Street after I had completed my service during Vietnam. And I've noticed over the last two years, and I do talk to a lot of newspaper business writers, and I do talk to a lot of magazine financial editors. And the minute they interview you and you tell them that you don't like the economy and you think the stock market's overvalued, they don't want to hear a thing you have to say.
+Well, Art, I got into Wall Street in 1966. I bought my first 100 shares of stock as a 19-year-old and wanted to get up on Wall Street after I had completed my service during Vietnam. And I've noticed over the last two years, and I do talk to a lot of newspaper business writers, and I do talk to a lot of magazine financial editors. And the minute they interview you and you tell them that you don't like the economy and you think the stock market's overvalued, they don't want to hear a thing you have to say.
 
 [01:29:47] Art Bell:  
 No, huh?

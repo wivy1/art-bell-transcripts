@@ -1217,10 +1217,22 @@ Yes.
 I'm sure that if you're replaying that tape and you're fantasizing, you're not going to end the whole thing with you running from the enemy. You're going to fantasize where you're the hero and you're killing the enemy, not running for your life.
 
 [01:16:31] Art Bell:  
-Well, if past lives are real and if reincarnation is real, then at least on some occasions you should be able to prove it's real, and I and by that I mean some of the information that comes from the near or close past lives should be verifiable.
+All right. Well, if past lives are real and if reincarnation is real, then at least on some occasions you should be able to prove it's real, and I and by that I mean some of the information that comes from the near or close past lives -
+
+[01:16:51] Bryan Jameison:  
+Mm-hmm.
+
+[01:16:51] Art Bell:  
+- should be verifiable.
 
 [01:16:53] Bryan Jameison:  
-Sure, and it is, and it is. Yeah, yeah. But that doesn't prove that the person you're regressing was the person they're talking about in the regression. It just proves that they know something about that former person that they would have no logical way of knowing. I've done that. I've gone to past life settings with people, and we've checked it out, and it's held water. Dr. Ian Stevenson of the University of Virginia.
+Sure, and it is.
+
+[01:16:55] Art Bell:  
+And it is?
+
+[01:16:56] Bryan Jameison:  
+Yeah, yeah. But that doesn't prove that the person you're regressing was the person they're talking about in the regression. It just proves that they know something about that former person that they would have no logical way of knowing. I've done that. I've gone to past life settings with people, and we've checked it out, and it's held water. Dr. Ian Stevenson of the University of Virginia.
 
 [01:17:17] Art Bell:  
 I've interviewed him a lot.

@@ -1666,7 +1666,13 @@ Yes.
 You know you just don't hear much of that.
 
 [01:59:49] Art Bell:  
-That's true. You're so right.
+That's true.
+
+[01:59:50] Bonnie Crystal:  
+And there's not-
+
+[01:59:51] Art Bell:  
+You're really- you're so right.
 
 [01:59:52] Bonnie Crystal:  
 There's not funding like there is for going and exploring the undersea or the unknown of outer space.
@@ -2410,7 +2416,19 @@ What?
 What? Are there any pictures of this lizard? I raise monitor lizards, and I'm thinking that the only lizards that really get upwards of 20, 25 pounds would be your varanid species. Is- are there any pictures of this animal available?
 
 [02:40:51] Bonnie Crystal:  
-Well, you know, originally there were small dinosaurs that were about the size of a chicken, and there's been you know a lot of connection made between birds and prehistoric lizards and that sort of thing. And there still are very large lizards. The particular one that I was talking about, we found the tracks of it, and it was identified as being that from people who study the tracks of animals, scientists who study the tracks of animals. We went looking as much as we could, but it didn't want to be found by us, or we likely would have found it in the cave.
+Well, you know, originally there were small dinosaurs that were about the size of a chicken, and there's been you know a lot of connection made between birds and prehistoric lizards and that sort of thing. And there still are very large lizards. The particular one that I was talking about, we found the tracks of it, and it was identified as being that from people who study the tracks of animals, scientists who study the tracks of animals. We went looking as much as we could, but it didn't want to be found by us.
+
+[02:41:32] Art Bell:  
+Mm-hmm.
+
+[02:41:33] Bonnie Crystal:  
+Or we likely would have found it.
+
+[02:41:35] Art Bell:  
+Mm-hmm.
+
+[02:41:36] Bonnie Crystal:  
+In the cave.
 
 [02:41:37] Art Bell:  
 A 25-pound rat. How could a rat get to 25 pounds? I mean, how could that happen?

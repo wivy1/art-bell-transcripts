@@ -548,19 +548,25 @@ Absolutely. So I don't know. We're we live in strange times. Very skeptical. I w
 Yep.
 
 [00:46:18] Art Bell:  
-And they always say it's a meteor. And I'm always wondering. Well, if you're going to say it's a meteor, show me the damn thing. Then I'll believe it's a meteor. Otherwise, it's an unidentified reentering object that sometimes hovers, which meteors have very difficult time doing.
+And they always say it's a meteor. And I'm always wondering. Well, if you're going to say it's a meteor, show me the damn thing. Then I'll believe it's a meteor. Otherwise, it's an unidentified reentering object that sometimes hovers, which meteors have a very difficult time doing.
 
-[00:46:37] Jim Berkland:  
-Yeah.
+[00:46:36] Jim Berkland:  
+Yeah. Yeah. Yep.
 
 [00:46:38] Art Bell:  
-Yeah. So, so yeah, I, you know, we should be very careful what we come to believe as a sort of a matter of. That's intermediate. Must be true.
+So, so yeah, I, you know, we should be very careful what we come to believe as just sort of a matter of, "That's in the media, it must be true."
 
 [00:46:48] Jim Berkland:  
 We've got media control that won't quit, and that's why thank God for your show, and is it going to continue?
 
 [00:46:54] Art Bell:  
-Ah well, sure. Yep. Ah yes, it will continue. You know, I the show is bigger than me. The show is what it is, and the format will absolutely continue. Jim and everybody.
+Ah well, sure.
+
+[00:46:55] Jim Berkland:  
+Yep.
+
+[00:46:56] Art Bell:  
+Ah yes, it will continue. You know, I the show is bigger than me. The show is what it is, and the format will absolutely continue. Jim and everybody.
 
 [00:47:09] Jim Berkland:  
 Great.
@@ -1493,7 +1499,13 @@ It's a very, very positive sign, and it fits with the minority view of hundreds 
 It's really something else because if you could just picture in your mind a NASA scientist, and here's a quote from what one of the elders who's telling NASA what's going on, according to his tradition, he says, "Well, when you see the maple tree, the leader of all trees, you know, begin to die from the top down, nobody will know what to do." That's right. He's talking now. This is, and perhaps an atheistic, very logical-minded scientist listening to this man tell him a prophecy by this Handsome Lake that was-
 
 [03:07:25] Art Bell:  
-Oh, yeah. You know why he's listening? Because the maple leaf is dying from the top and the scientist doesn't know why.
+Oh, yeah. You know why he's listening? Because the maple leaf is dying-
+
+[03:07:29] Caller 3 (Dave):  
+Yeah, absolutely.
+
+[03:07:29] Art Bell:  
+from the top down and the scientist doesn't know why.
 
 [03:07:32] Caller 3 (Dave):  
 That's what the elder stated in the next sentence. He says, and it's happening now.

@@ -1428,7 +1428,13 @@ Dr. Kaku, how appropriate that you should mention the solar thing because that's
 That's right. He was a Princeton astrophysicist. He died a few years ago.
 
 [02:30:44] Caller 5 (Rick):  
-Yeah, and remarkably ahead of its time, I thought. In the book, he pretty much laid out the raison d'être for the space program for say the next 200 years, and in it he detailed you know the industrialization of space. He pretty it was a pretty broad book, but it really had a profound effect on me. And in the book, he outlined a detailed plan for developing and industrializing near space, and around that was the building of a network of power satellites that would beam via microwaves an inexhaustible and clean supply of solar energy to the Earth. Oh yes, there was another, especially given all of the hubbub that's been going on with the Pathfinder mission and its success, and talking about financing a hundred-plus billion-dollar, you know, early next-century trip to Mars. It seems to me that it's just totally overlooking the what's to be gained from developing near space and developing, you know, a an orbiting platform and using the Moon as an industrial platform for materials and so forth, and developing that presence in our near space, which to me would seem so much more realistic and so much better a step to take before taking that step to Mars, I just wanted to solicit your comments.
+Yeah, and remarkably ahead of its time, I thought. In the book, he pretty much laid out the raison d'être for the space program for say the next 200 years, and in it he detailed you know the industrialization of space. He pretty it was a pretty broad book, but it really had a profound effect on me. And in the book, he outlined a detailed plan for developing and industrializing near space, and around that was the building of a network of power satellites that would beam via microwaves an inexhaustible and clean supply of solar energy to the Earth.
+
+[02:31:33] Art Bell:  
+Oh yes, there was another book-
+
+[02:31:34] Caller 5 (Rick):  
+And especially given all of the hubbub that's been going on with the Pathfinder mission and its success, and talking about financing a hundred-plus billion-dollar, you know, early next-century trip to Mars. It seems to me that it's just totally overlooking the what's to be gained from developing near space and developing, you know, a an orbiting platform and using the Moon as an industrial platform for materials and so forth, and developing that presence in our near space, which to me would seem so much more realistic and so much better a step to take before taking that step to Mars, I just wanted to solicit your comments.
 
 [02:32:17] Art Bell:  
 All right, doctor, a comment, but caller, I would like you to read a book called Sunstroke if you get the opportunity. Science fiction, but it's interesting regarding the beaming of energy from space, doctor.

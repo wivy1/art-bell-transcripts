@@ -1003,7 +1003,7 @@ I'm not sure your consciousness would be cloned. I think there would be a consci
 Interesting.
 
 [01:16:02] Art Bell:  
-Maybe.
+Maybe. What do I know?
 
 [01:16:04] Jennifer Ouellette:  
 Yeah. Well, we know so little about it. You know, I haven't read enough Daniel C. Dennett to really know.
@@ -1366,10 +1366,10 @@ Yes, it would.
 I'd like to know where he's going to get the energy. But I mean, I you know, if they can figure out how to do that, that would be great.
 
 [01:43:04] Art Bell:  
-I think it would be incredible. It would open up so much. Okay, well, is there anything in the interview that we have not yet covered that you would enjoy covering? Anything that I miss?
+I think it would be incredible. It would open up so much. Okay, well, is there anything in the interview that we have not yet covered that you would enjoy covering? Anything that I miss? There's a lot here.
 
 [01:43:20] Jennifer Ouellette:  
-There's a lot here. Yeah, there kind of is, although we covered some of the big ones. No, I think we've pretty much covered it. I'm actually quite interested in sound. In fact, my third book is probably going to be about that.
+Yeah, there kind of is, although we covered some of the big ones. No, I think we've pretty much covered it. I'm actually quite interested in sound. In fact, my third book is probably going to be about that.
 
 [01:43:36] Art Bell:  
 Really.

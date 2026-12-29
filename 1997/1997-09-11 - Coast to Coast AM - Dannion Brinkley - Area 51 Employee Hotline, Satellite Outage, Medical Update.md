@@ -77,7 +77,19 @@ I asked you. I asked you, Dannion. Remember, I asked you. You said you were brui
 No, I am a bruise. I have. You wouldn't. It's unbelievable. I am purple. I mean, I'm bruised because of the just the stuff that you go through, Art.
 
 [00:11:41] Art Bell:  
-You've got four IVs in you right now. Four IVs right now, and you're on the phone. Yeah, Dannion. Tell me, did it bring back memories, Dannion, lying there, looking at the ceiling again?
+You've got four IVs in you right now?
+
+[00:11:43] Dannion Brinkley:  
+Mm-hmm.
+
+[00:11:44] Art Bell:  
+Four IVs right now, and you're on the phone.
+
+[00:11:46] Dannion Brinkley:  
+Yeah.
+
+[00:11:48] Art Bell:  
+Oh, Dannion. Tell me, did it bring back memories, Dannion, lying there, looking at the ceiling again?
 
 [00:11:55] Dannion Brinkley:  
 Art, watch out! Try this one, Art. This is September. It was a thunderstorm this morning when I woke up. For the first time, I'm off the list. I'm looking at this ceiling again, like I did before. September 17th at 7:05 p.m. 1975. I got struck by lightning, and I woke to a thunderstorm this morning. And just a few days from now, will be 22 years. 22 years ago.
@@ -1994,7 +2006,13 @@ You think you could arrange that?
 I will. I will call him and ask him if-
 
 [01:36:59] Art Bell:  
-All right. If you can lay your hands on it, you either fax me, or write me, or email me, or get to me somehow privately, and we'll set something up. All right?
+All right. If you can lay your hands on it,
+
+[01:37:02] Caller 9:  
+Mm-hmm.
+
+[01:37:02] Art Bell:  
+you either fax me, or write me, or email me, or get to me somehow privately, and we'll set something up. All right?
 
 [01:37:10] Caller 9:  
 Okay.
@@ -3317,7 +3335,13 @@ Okay, well he's talking about the San Luis Valley, and it borders three Colorado
 Well, by the way, we've got, in case anybody is really wondering and curious, we've got a picture of Area 51 on the website now, the non-existent Area 51 that I'm apparently getting in so much trouble for talking about.
 
 [02:27:51] Caller 25 (Gary):  
-Right. Oh, and I had a suggestion for you. The gentleman that asked about what color was the door, how you paid for your lunch. One way you might want to verify that is get somebody that you think would be credible, maybe this Bob Lazar, yep, or somebody, and then privately ask them and give them the questions. Say, "What is your answer to it?" And then use that. And then,
+Right. Oh, and I had a suggestion for you. The gentleman that asked about what color was the door, how you paid for your lunch. One way you might want to verify that is get somebody that you think would be credible, maybe this Bob Lazar,
+
+[02:28:07] Art Bell:  
+Yep.
+
+[02:28:07] Caller 25 (Gary):  
+or somebody, and then privately ask them and give them the questions. Say, "What is your answer to it?" And then use that. And then go on from there.
 
 [02:28:15] Art Bell:  
 All right, that's pretty. Yeah, that's pretty good idea. All right, thank you.
@@ -3560,7 +3584,13 @@ Especially to Earth women.
 Well, I feel safe. You know, I feel safe because I'm resting in the heart of God. So that's what I want to say to the viewers: is like if you've got the remnants of your religion, pull them out. This is the time for it.
 
 [02:35:46] Art Bell:  
-All right, I'll consider myself preached to there. West of the Rockies, you're on the air. Good morning.
+All right.
+
+[02:35:46] Caller 29:  
+Bye-bye.
+
+[02:35:47] Art Bell:  
+I'll consider myself preached to there. West of the Rockies, you're on the air. Good morning.
 
 [02:35:51] Caller 30:  
 Hey, Art.
@@ -3854,15 +3884,15 @@ But yeah, you know those cleaning guys didn't mess around. They were pretty seri
 Yeah, I had a fellow a little while ago who called himself a cleaner. So you, I take it you bought that as serious?
 
 [02:48:57] Caller 31:  
-Well, you know it rang a muted bell, and that's why I decided I contribute. But you know, I was going to call you on the first-time caller thing, and then when he mentioned the cleaner thing, yep, it rang a bell. Anyhow,
+Well, you know it rang a muted bell, and that's why I decided I contribute. But you know, I was going to call you on the first-time caller thing, and then when he mentioned the cleaner thing, yep, it rang a bell. Anyhow, excellent show.
 
 [02:49:17] Art Bell:  
-Would you think? May I ask?
+Would you think- May I ask, please ask a question?
 
-[02:49:19] Caller 31:  
-Please ask a question.
+[02:49:20] Caller 31:  
+Shoot.
 
-[02:49:20] Art Bell:  
+[02:49:21] Art Bell:  
 I know that you may not be able to answer this, but wild as this may sound, it does now appear that the satellite that I'm using suddenly lost Earth track, or at least a portion of the satellite I'm using, which is even stranger, lost Earth track during a very critical call, as you heard.
 
 [02:49:41] Caller 31:  
@@ -4037,7 +4067,13 @@ No.
 Wouldn't necessarily. And also, I think that national security is unnecessary. I think that there really and truly is no such thing as national security. I think it's always been breached. I think that whoever supposedly the enemy that we all know each other's so-called secrets.
 
 [02:54:01] Art Bell:  
-You know, you know what I, you know what I worry about now. That I'm the enemy.
+You know, you know what I, you know what I worry about now?
+
+[02:54:04] Caller 33:  
+Mm-hmm.
+
+[02:54:04] Art Bell:  
+That I'm the enemy.
 
 [02:54:06] Caller 33:  
 Oh yeah, well exactly, and we are the enemy. You know, for talking about it out loud.

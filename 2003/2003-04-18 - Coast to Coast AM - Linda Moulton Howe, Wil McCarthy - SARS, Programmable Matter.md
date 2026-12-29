@@ -1422,7 +1422,13 @@ Sure, sure. That's time travel.
 It's good beginning. I know there's another argument about returning in time, but you are suggesting though that forward time travel, for example, could be a product of the creation of a black hole.
 
 [02:05:20] Wil McCarthy:  
-Very definitely, and what we find using relativity theory is that as you get close to a very, very strong gravitational field, time does in fact slow down for you. So the outside universe would appear to go a lot faster. So you would be traveling into the future that way. Another thing that you can potentially manipulate this way is the speed of light. This is right at the cutting edge of physics right now.
+Very definitely, and what we find
+
+[02:05:22] Art Bell:  
+Wow.
+
+[02:05:22] Wil McCarthy:  
+using relativity theory is that as you get close to a very, very strong gravitational field, time does in fact slow down for you. So the outside universe would appear to go a lot faster. So you would be traveling into the future that way. Another thing that you can potentially manipulate this way is the speed of light. This is right at the cutting edge of physics right now.
 
 [02:05:48] Art Bell:  
 The speed of.

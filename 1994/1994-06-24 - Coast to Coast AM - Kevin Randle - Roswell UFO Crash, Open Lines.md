@@ -396,7 +396,13 @@ Well, I've done talk show now, this round of talk shows anyway, for about nine y
 If the news got out that indeed the ETs are here, that perhaps it leads back toward the possibility that they are, in effect, our creators or manipulators. Kevin, I'm telling you, I talk to the religious folks all across this country. They would- they'd fill these little aliens if they still existed with so much lead that they'd be nothing but a big donut hole. I'm not kidding you. There would be panic. There would be a lot of anger, and a lot of times when you talk about these topics, Kevin, there's a lot of anger from these people. So I don't discount people saying, "Oh no, there, there would be panic and social disruption."
 
 [00:35:18] Kevin Randle:  
-Well, I agree, I agree, but I think that one of the things we have to remember is if they announced that we had aliens from 1947 on, we've got a cushion of some sort. It's not affected me adversely since 1947. Why does it suddenly affect me now? If they landed at the Pentagon tomorrow, we do not have that cushion. I think the level of panic would be that much higher.
+Well, I agree, I agree, but I think that one of the things we have to remember is if they announced that we had aliens from 1947 on, we've got a cushion of some sort. It's not affected me adversely since 1947.
+
+[00:35:33] Art Bell:  
+That's true.
+
+[00:35:33] Kevin Randle:  
+Why does it suddenly affect me now? If they landed at the Pentagon tomorrow, we do not have that cushion. I think the level of panic would be that much higher.
 
 [00:35:42] Art Bell:  
 All right. Well, what- Right. But what about what about all of the years of reports of abductions? You know, if those are true, Kevin, that would seem to suggest that we are aware of what's going on, or maybe we've made a deal with the aliens or whatever it is, and they'd be very unlikely to reveal something like that.

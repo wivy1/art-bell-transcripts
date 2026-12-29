@@ -674,7 +674,13 @@ Well-
 There's a lot here.
 
 [00:51:38] Jose Escamilla:  
-Well, you know, I must apologize, Art. I forgot to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-that's my partner, Jim Peters.
+Well, you know, I must apologize, Art. I forgot to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-
+
+[00:51:49] Art Bell:  
+Yep.
+
+[00:51:49] Jose Escamilla:  
+That's my partner, Jim Peters.
 
 [00:51:51] Art Bell:  
 Oh.

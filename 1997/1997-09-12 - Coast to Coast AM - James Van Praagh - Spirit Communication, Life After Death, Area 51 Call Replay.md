@@ -245,10 +245,10 @@ That's correct. Proof that there is no such thing as death. It's really just a d
 Okay, talk about the difference. You keep saying frequency that you go to a higher frequency. Is the difference between here and the other side frequency?
 
 [00:18:49] James Van Praagh:  
-Yes, it's all vibration. It's all energy, and it's different levels of energy. You know what it is really? What I like to put it this way, or to make it as simple as possible for everyone, because I'm not a physicist either. But molecules vibrate at a certain rate of speed. That's right.
+Yes, it's all vibration. It's all energy, and it's different levels of energy. You know what it is really? What I like to put it this way, or to make it as simple as possible for everyone, because I'm not a physicist either. But molecules vibrate at a certain rate of speed. And it's energy.
 
-[00:19:03] Art Bell:  
-Yep.
+[00:19:02] Art Bell:  
+That's right. Yep.
 
 [00:19:03] James Van Praagh:  
 Well, when the molecules vibrate at a faster, faster rate of speed, that's where I go to. That's the frequency I'm talking about. Spirit vibrate at a very fast rate of speed. That's why most people cannot see spirit with their physical eye or hear with the physical ear because they're not attuned to that higher frequency.

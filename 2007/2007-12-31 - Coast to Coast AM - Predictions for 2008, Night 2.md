@@ -1017,7 +1017,13 @@ Well, you know.
 No, just tell me. You said the truth and the conspiracy theories that are all rooted in one thing.
 
 [00:47:36] Caller 19 (Dave):  
-Right. Well, people are going to wake up to the reality that the reptilians are, you know, real. UFOs are real. All of this and 9/11. All of this and free energy suppression. And it's all going to come together. Yeah.
+Right. Well, people are going to wake up to the reality that the reptilians are, you know, real. UFOs are real. All of this and 9/11. All of this and free energy suppression.
+
+[00:47:50] Art Bell:  
+Really?
+
+[00:47:50] Caller 19 (Dave):  
+And it's all going to come together. Yeah. And-
 
 [00:47:52] Art Bell:  
 So you've never met a conspiracy theory you don't like?

@@ -1215,7 +1215,13 @@ You weren't down there when Nixon was there?
 No.
 
 [01:14:34] Caller 15 (Antonio):  
-Oh my gosh! I could have sworn that was you. No. Anyway, I wanted to make a comment on the McDougal thing.
+Oh my gosh! I could have sworn that was you.
+
+[01:14:36] Art Bell:  
+No.
+
+[01:14:37] Caller 15 (Antonio):  
+Anyway, I wanted to make a comment on the McDougal thing.
 
 [01:14:39] Art Bell:  
 Sure.
@@ -1893,7 +1899,13 @@ Right.
 Yes, sir.
 
 [01:48:39] Caller 23:  
-Okay, Art. I haven't been able to come in contact with Dreamland. Why not? I don't know.
+Okay, Art. I haven't been able to come in contact with Dreamland.
+
+[01:48:48] Art Bell:  
+Why not?
+
+[01:48:49] Caller 23:  
+I don't know.
 
 [01:48:49] Art Bell:  
 Why don't, why don't you try 840 KVEG from Las Vegas?
@@ -2529,7 +2541,13 @@ But yeah, that just made me pretty mad about what I heard about Jimmy Carter not
 Yeah.
 
 [02:17:30] Caller 30 (John):  
-Well, I'm gonna tell you what happened with Jimmy Carter back years ago. What? when Jimmy Carter was going up for reelection against Reagan.
+Well, I'm gonna tell you what happened with Jimmy Carter back years ago.
+
+[02:17:34] Art Bell:  
+What?
+
+[02:17:35] Caller 30 (John):  
+Uh, when Jimmy Carter was going up for reelection against Reagan.
 
 [02:17:40] Art Bell:  
 Yeah.

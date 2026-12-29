@@ -848,7 +848,13 @@ First of all, I want to wish you a belated happy birthday.
 Thank you.
 
 [00:31:36] Caller 8:  
-I couldn't get through last night to tell you. I finally got to check out your website. I checked out that American Antigravity that you had on the website. That's a pretty neat little deal there. Yeah. They actually got all the parts you can buy to build your own. I've been thinking about trying that soon as I get a chance.
+I couldn't get through last night to tell you. I finally got to check out your website. I checked out that American Antigravity that you had on the website. That's a pretty neat little deal there.
+
+[00:31:51] Art Bell:  
+Yeah.
+
+[00:31:52] Caller 8:  
+They actually got all the parts you can buy to build your own. I've been thinking about trying that soon as I get a chance.
 
 [00:31:59] Art Bell:  
 Well, I recommend it. I mean, by all means, you know, people trying these things by themselves is a really good idea. Usually,

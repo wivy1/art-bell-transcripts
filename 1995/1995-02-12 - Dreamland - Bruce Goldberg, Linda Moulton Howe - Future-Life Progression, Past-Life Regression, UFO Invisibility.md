@@ -473,13 +473,25 @@ So valid that not only am I, but my colleagues are, as a forensic consultant, hy
 It's remarkable. One of the things, again, just for a second, I can't resist on the O.J. trial. One of the things you recall with respect to this dream, the introduction of this testimony was made possible because O.J. had said to somebody, “I had a dream of this, and so I think it would affect my lie detector test results.” Would you think that to be a valid comment?
 
 [00:49:36] Bruce Goldberg:  
-Well, actually, I think that first of all, the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is going to be automatically a case for appeal. I-
+Well, actually, I think that first of all, the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is going to be automatically a case for appeal if he-
 
 [00:49:45] Art Bell:  
-I agree. Ridiculous. I do agree.
+I agree.
+
+[00:49:46] Bruce Goldberg:  
+It's ridiculous.
+
+[00:49:46] Art Bell:  
+I do agree.
 
 [00:49:47] Bruce Goldberg:  
-Secondly, the polygraph is not admissible either, so you have two not inadmissible things that should be inadmissible.
+Secondly, the polygraph is not admissible either, so you have two not inadmissible things-
+
+[00:49:52] Art Bell:  
+Right.
+
+[00:49:53] Bruce Goldberg:  
+That should be inadmissible.
 
 [00:49:54] Art Bell:  
 Having said that, though.

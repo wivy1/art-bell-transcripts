@@ -289,7 +289,13 @@ Hey. Well, my day was basically my worst day and my bad, my best day.
 All together?
 
 [00:46:30] Caller 6 (Mel):  
-Altogether, and I've got a problem. I've got two people just come on my site. I've got to get off.
+Altogether.
+
+[00:46:31] Art Bell:  
+Mm-hmm.
+
+[00:46:32] Caller 6 (Mel):  
+And I've got a problem. I got two people just come on my site. I've got to get off.
 
 [00:46:39] Art Bell:  
 Really,
@@ -331,7 +337,13 @@ No, no, no, no. I'm terminal. But anyway, my novena is being answered. I'm going
 Well, Hilda, we're all terminal.
 
 [00:48:29] Caller 7 (Hilda):  
-Yeah, yeah, yeah. But anyway, that was the worst day of my life, and the best day of my life was finally understanding that my novena was being answered, and so I can go in peace.
+Yeah, yeah, yeah. But anyway, that was the worst day of my life, and the best day of my life was finally understanding that, that my novena was being answered.
+
+[00:48:44] Art Bell:  
+Got it.
+
+[00:48:44] Caller 7 (Hilda):  
+And so I can go in peace.
 
 [00:48:48] Art Bell:  
 Okay, Hilda. Well, thank you very much. I wish you the very best. We are all terminal in this life. All right, something we probably don't want to think about very much, but we are all one way or the other terminal, unless, of course, science comes up with some way to extend our lives. And by the way, I understand they're getting very close to that now. I wonder how many of you actually would want to live virtually forever? If science suddenly, in our lifetime, a distinct possibility came up with a way to extend our lives virtually forever, would you partake of it? I am not sure that I would. Although, when that moment comes, well, who knows? I had a similar day. I was a member of the United States Air Force, and I had a big. The gal I was with at the time found a very large lump on my back, on my shoulder blade, and I was a medic in the Air Force, and I worked in a hospital, a surgical technician, and so I went in. You know, I knew all the doctors. We were all friends. Doctors in the Air Force are not like they're captains, and they're not like regular officers. You know, they're not. They're not all about. I'm a captain. You're an airman first class. Salute and respect me. They're not like that. Doctors, in fact, a lot of them, if you remember the movie M\*A\*S\*H, it's kind of like that. They don't wear standard uniforms. They don't really consider themselves all that much of the armed services. They're doctors, and so this doctor and I had been friends, and I went to his office, and he said, "Oh my God, that's pretty big. We're going to have to do something about that," and scheduled me for surgery. And the surgery itself was interesting. I was on the operating table, not as he had predicted for me. He said, "Well, you know, just lie down, give you a little local, and we'll pop that sucker out." Well, it didn't quite work out that way. I was on the operating table, I think, five hours, and there were five or six doctors. By the time it was all done, I was actually awake during the whole process. They got deep down in my chest where I could feel them going clip, clip, clip, clip. I could actually feel the cuts. They couldn't give me a general anesthetic after they had begun. They said, and at any rate, they took out this what turned out to be a benign tumor. Thank you very much. But they sent it to Lackland Air Force Base. I was at Amarillo at the time, and they sent it to Lackland. And the report came back. Doctor took me to his office, sat me down, and said, "You've got about six months." That was a bad day. Not the worst, mind you, but a very, very bad day. And then he watched my reaction, and then began laughing. Started laughing so hard he damn near fell on the floor, and said, "No, you're fine. It's benign." But my entire day was, as you can imagine, ruined. There's nothing like getting the message that you've got about six months. Yikes!
@@ -712,6 +724,10 @@ Right.
 [01:29:12] Caller 6 (Mel):  
 And then I heard this voice says, "Pulse," and I heard this woman's voice say zero, and then he said something else, and she says zero. I thought, oh, they're going to shock me. I better let them know I'm alive. And I, so I forced myself and I sit right straight up. And this doctor was standing there, and his eyes got big around as dinner plates, and he looked at me and he said, "Put your head down. We're trying to save your life."
 
+[01:29:38] Art Bell:  
+Wow.
+
+[01:29:38] Caller 6 (Mel):  
 So I laid back down, and I said, "I'm glad somebody's trying." And then he calls to this nurse again, stand in front of a machine, and he says pulse. He says 33. Then he says another number, something else, and she says 66. And he says, "We got him! We got him! We got him back!" And
 
 [01:29:56] Art Bell:  
@@ -769,7 +785,13 @@ Yes, first of all, I'd like to say what an honor it is to speak with you, and ho
 Okay.
 
 [01:35:45] Caller 16 (Christopher):  
-First of all, I'm trying to keep myself composed. On six six oh six, my oldest son passed away, and then shortly thereafter, I lost 11 more friends in the last six months.
+First of all, I'm trying to keep myself composed. On six six oh six, my oldest son passed away.
+
+[01:35:54] Art Bell:  
+I'm sorry.
+
+[01:35:55] Caller 16 (Christopher):  
+And then shortly thereafter, I lost 11 more friends in the last six months.
 
 [01:36:02] Art Bell:  
 God, that's a bad year.

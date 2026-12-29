@@ -1280,7 +1280,13 @@ All right, I'm more than a little fascinated with remote viewing. I view it as a
 Capacity?
 
 [00:47:42] Art Bell:  
-Human capacity or a human... I guess capacity. Most remote viewers will say that everybody can do it. Virtually everybody can do it. Do you agree or disagree with that?
+Uh-
+
+[00:47:43] Marilyn Schlitz:  
+A human capacity or a human-
+
+[00:47:44] Art Bell:  
+I guess capacity. Most remote viewers will say that everybody can do it. Virtually everybody can do it. Do you agree or disagree with that?
 
 [00:47:53] Marilyn Schlitz:  
 Oh, I think that it's just like any other talent. Probably we can all play the piano more or less. Some people happen to be better at it. Some people happen to be inherently better at it. I think that it is something like that. I think some people are virtuoso, and other people are capable of functioning at a pretty basic level.
@@ -1376,9 +1382,9 @@ Not a complete neophyte.
 No.
 
 [00:53:36] Art Bell:  
-All right. 6 out of 10 hits. Gee whiz, as you point out, 4 out of 1 million, the possibility of that, or if not greater, I would think, that's just astounding.
+All right. 6 out of 10 hits. Gee whiz, as you point out, 4 out of 1 million, the possibility of that, or if not greater, I would think, that's just astounding. Were the-
 
-[00:53:47] Marilyn Schlitz:  
+[00:53:50] Marilyn Schlitz:  
 We then replicated that study.
 
 [00:53:52] Art Bell:  

@@ -1652,7 +1652,13 @@ ADCs would say yes, right?
 Yeah, yeah. The only you know people are beginning to do you know medical diagnoses by detecting changes in the field. All the information apparently that's in the physical body is also in a redundant fashion in the field. My only speculation is why wouldn't consciousness also be redundant in the field?
 
 [02:02:56] Art Bell:  
-Well, doctor, this is how healers claim to be able to do what they do, they literally read an aura and they can suggest, "Aha, liver trouble," or whatever.
+Well, doctor, this is how healers claim to be able to do what they do, they literally read an aura and they can suggest, "Aha, liver trouble," or
+
+[02:03:08] Allan L. Botkin:  
+Right. And I-
+
+[02:03:08] Art Bell:  
+Whatever.
 
 [02:03:09] Allan L. Botkin:  
 And I have talked and met with some people who are into that kind of research, and it's very interesting. It's very different from what I'm doing, but may ultimately be going in the same direction.

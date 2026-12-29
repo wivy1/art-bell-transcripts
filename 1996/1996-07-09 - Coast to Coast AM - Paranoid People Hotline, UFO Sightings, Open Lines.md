@@ -138,13 +138,15 @@ Well, I know, but you've seen the trailers on TV where the White House blows up.
 Yeah.
 
 [00:27:31] Art Bell:  
-Well, so you'd have to be careful, obviously. Well,
+Well, so you'd have to be careful, obviously.
 
 [00:27:34] Caller 1 (Jim):  
-I wonder if that's the only reason they're keeping it secret. Well, otherwise, why should they?
+Well, I wonder if that's the only reason they're keeping it secret. Well, otherwise, why should they?
 
-[00:27:39] Art Bell:  
-I just wonder if there's a million reasons why they would keep it secret, sir. So, know, I wouldn't say that we'd be. It'd be a good idea to kidnap aliens, offhand.
+I just wonder if-
+
+[00:27:40] Art Bell:  
+There's a million reasons why they would keep it secret, sir. So, know, I wouldn't say that we'd be. It'd be a good idea to kidnap aliens, offhand.
 
 [00:27:51] Caller 1 (Jim):  
 Well, but if if they threaten and say, if we find out you did this, we will destroy you. And what other thing would the government have?
@@ -647,10 +649,16 @@ Houston,
 Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, "No,
 
 [00:45:59] Art Bell:  
-No, I from a personal point of view, I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
+No, I from a personal point of view, I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think.
+
+[00:46:19] Caller 9:  
+Yeah.
+
+[00:46:20] Art Bell:  
+Personally, I don't care.
 
 [00:46:21] Caller 9:  
-Right about the aliens, the aliens visiting our planet are basically the way I'm not going to say you, but how Christians are offended about aliens.
+Right. About the aliens, the aliens visiting our planet are basically the way I'm not going to say you, but how Christians are offended about aliens.
 
 [00:46:44] Art Bell:  
 Yeah, you're.
@@ -1024,10 +1032,22 @@ Wow, I'd be very interested. I'm a 66-year-old grandmother, and
 So you could use a couple of magnets strapped to your ankles, huh?
 
 [00:58:01] Caller 13 (Ann):  
-Right. Wouldn't know anything if I didn't listen to you all night long. By the way, that man that called a while ago, that gave you the stuff, I remember him calling you several weeks ago. I know you must have recognized his voice.
+Right. Wouldn't know anything if I didn't listen to you all night long. By the way, that man that called a while ago,
+
+[00:58:08] Art Bell:  
+Oh yes.
+
+[00:58:08] Caller 13 (Ann):  
+That gave you the stuff, I remember him calling you several weeks ago. I know you must have recognized his voice.
 
 [00:58:15] Art Bell:  
-I did. Okay. I mean, that's all a bunch of baloney. I mean, do I care if people come to Pahrump? It's a beautiful town. Let them come.
+I did.
+
+[00:58:16] Caller 13 (Ann):  
+Okay.
+
+[00:58:17] Art Bell:  
+I mean, that's all a bunch of baloney. I mean, do I care if people come to Pahrump? It's a beautiful town. Let them come.
 
 [00:58:26] Caller 13 (Ann):  
 No, I just was. I guess all of us are a little concerned about you.
@@ -2335,17 +2355,31 @@ The police.
 Well, do you think they're after you?
 
 [01:43:21] Caller 29:  
-It's not just me. I think they're after everybody.
+It's not just me. I think they're after-
 
+[01:43:23] Art Bell:  
+Everybody?
+
+[01:43:24] Caller 29:  
 Everybody.
 
 [01:43:25] Art Bell:  
-People doing things like making right-hand turns when they shouldn't, going through red lights.
+People doing things like making right-hand turns when they shouldn't,
 
-Let me put it this: They are. They're after every last one of them. Indeed.
+[01:43:30] Caller 29:  
+Well-
+
+[01:43:31] Art Bell:  
+Going through red lights.
+
+[01:43:32] Caller 29:  
+Let me put it this-
+
+[01:43:33] Art Bell:  
+They are. They're after every last one of them.
 
 [01:43:35] Caller 29:  
-I mean, trying to collect the driving taxes. I don't really call them moving violations. They're more like driving taxes. I put it more like this, though. Here's a group of men and women who I've uniformed, who I believe I'm forced to tacitly endow with this power, this ability to control me.
+Indeed. I mean, trying to collect the driving taxes. I don't really call them moving violations. They're more like driving taxes. I put it more like this, though. Here's a group of men and women who I've uniformed, who I believe I'm forced to tacitly endow with this power, this ability to control me.
 
 [01:43:53] Art Bell:  
 You absolutely are, or they will restrain you, handcuff you, and put you behind bars.

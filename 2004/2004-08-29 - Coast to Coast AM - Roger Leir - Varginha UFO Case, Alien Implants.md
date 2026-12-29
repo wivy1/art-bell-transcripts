@@ -257,7 +257,13 @@ I'm going to push the button on that and remove your call because people could t
 Yeah. Okay. I understand. No problem. And another friend of mine who's another ham.
 
 [00:33:21] Art Bell:  
-Anyway, you're a ham operator. Right. Then yes. So you've had this happen.
+Anyway, you're a ham operator.
+
+[00:33:23] Caller 6 (Joe):  
+Right.
+
+[00:33:23] Art Bell:  
+Then yes. So you've had this happen?
 
 [00:33:25] Caller 6 (Joe):  
 We had this happen. We were on 3805.

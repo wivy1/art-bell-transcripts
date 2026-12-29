@@ -266,10 +266,10 @@ You're not on the ARRL board of directors, right?
 No, that's correct. No, I'm considered the major enemy.
 
 [00:27:30] Art Bell:  
-Why?
+Why? Why?
 
 [00:27:31] Wayne Green:  
-Since I've been a member for almost 60 years.
+You know, since I've been a member for almost 60 years.
 
 [00:27:33] Art Bell:  
 All right, the Amateur Radio Relay League is one of the I guess is the largest ham organization. It's been sort of the traditional old line ham representative organization forever, and you are not exactly their favorite guy. How come?
@@ -644,7 +644,13 @@ Hmm. That is incredible.
 So yes, this is coming along. I'm publishing a magazine on the subject called Cold Fusion, and most of my contributors are from Japan, because that's where the major funding is in this. The United States government has done everything it can to stop any any development in the United States of this.
 
 [00:49:48] Art Bell:  
-Why? Why? We have air.
+Why?
+
+[00:49:50] Wayne Green:  
+Why?
+
+[00:49:50] Art Bell:  
+I mean, we have air pollu-
 
 [00:49:51] Wayne Green:  
 What runs our government?
@@ -668,10 +674,10 @@ How do we?
 There is no constituency for progress.
 
 [00:50:13] Art Bell:  
-How do we poke a hole in that? I mean, well,
+How do we poke a hole in that? I mean, the-
 
 [00:50:15] Wayne Green:  
-My suggestion is very simple, and it's NRA, and that doesn't stand for National Rifle Association. That stands for Never Reelect Anyone, and flush that stuff out of Congress down there, and just keep turning them over, so that they can't be bribed by the lobbyists to stop progress.
+Well, my suggestion is very simple, and it's NRA, and that doesn't stand for National Rifle Association. That stands for Never Reelect Anyone, and flush that stuff out of Congress down there, and just keep turning them over, so that they can't be bribed by the lobbyists to stop progress.
 
 [00:50:39] Art Bell:  
 What about getting a-
@@ -692,13 +698,13 @@ I like the part where people can prove this to themselves. So once again, you ge
 Mm-hmm.
 
 [00:51:39] Art Bell:  
-And you fill it with.
+And you fill it with-
 
 [00:51:41] Wayne Green:  
-You fill it with a sodium and.
+You fill it with a sodium and-
 
 [00:51:45] Art Bell:  
-What form, sodium?
+In what form? Sodium?
 
 [00:51:47] Wayne Green:  
 Sodium carbonate.
@@ -974,13 +980,19 @@ Water. Clean water.
 Yep.
 
 [00:58:22] Art Bell:  
-Water. No carbon dioxide. Nope.
+Water. No carbon dioxide?
 
 [00:58:26] Wayne Green:  
-No carbon dioxide. Well, you do have some hydrogen and oxygen coming off that have not recombined back to make water again.
+Nope. No carbon dioxide.
 
-[00:58:37] Art Bell:  
-I'm saddened by this, Wayne. I mean, if this is true, then it means that the big money interests-the oil companies, the car companies-they just-they won't embrace it. They won't change. They're going to have to die before they can be reborn.
+[00:58:29] Art Bell:  
+Huh.
+
+[00:58:29] Wayne Green:  
+Well, you do have some hydrogen and oxygen coming off that have not recombined back to make water again.
+
+[00:58:35] Art Bell:  
+Mm-hmm. I'm saddened by this, Wayne. I mean, if this is true, then it means that the big money interests-the oil companies, the car companies-they just-they won't embrace it. They won't change. They're going to have to die before they can be reborn.
 
 [00:58:55] Wayne Green:  
 Well, I think we've seen that with the car companies right along.

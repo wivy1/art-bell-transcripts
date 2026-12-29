@@ -1664,9 +1664,21 @@ My opinion, as in any other crime or what have you that has happened in the past
 I'm gonna. This is more ground that we've covered earlier, but your possible visitor at the door brought it to mind, and that is your safety and that of Jayna as well.
 
 [01:58:42] Mike:  
-It is my dog at the window. My goodness. Okay,
+It is my dog at the window.
 
-[01:58:47] Art Bell:  
+[01:58:44] Art Bell:  
+That's-
+
+[01:58:44] Mike:  
+My goodness.
+
+[01:58:45] Art Bell:  
+That's-
+
+[01:58:45] Mike:  
+Okay.
+
+[01:58:46] Art Bell:  
 Okay, that's good. Glad to hear it. But in fact, if there are deep international connections to this story, in the early stages of your investigation, Mike, there certainly would have been great personal danger for the two of you, and I'm sure that occurred to you.
 
 [01:59:07] Mike:  

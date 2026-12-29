@@ -635,8 +635,17 @@ You're up in you're in Utah, right?
 [00:59:26] Barbara McBeath:  
 Yeah.
 
+[00:59:26] Brendan Cook:  
+Yes.
+
 [00:59:26] Art Bell:  
-Mormon country. So -
+Mormon country.
+
+[00:59:27] Barbara McBeath:  
+Mm-hmm.
+
+[00:59:28] Art Bell:  
+So -
 
 [00:59:29] Barbara McBeath:  
 There's Catholic members and Mormon members.
@@ -942,12 +951,21 @@ This was, yeah, this was the main guy, Dr. Edward Woodruff. Wife.
 Very feisty. Very feisty. Very feisty.
 
 [01:18:19] Art Bell:  
-All right. Very feisty. There you have it. The way I might have described my wife Ramona. She's a - I love her dearly, but boy, I'll tell you what. She is one feisty woman. No question about it. So this man described his wife that way. That's fine. And you caught it. Now. There was personality in that. A lot of personality in the way he said that.
+All right. Very feisty. There you have it. The way I might have described my wife Ramona. She's a - I love her dearly, but boy, I'll tell you what. She is one feisty woman. No question about it. So this man described his wife that way. That's fine. And you caught it. Now. There was personality in that. A lot of personality
+
+[01:18:43] Brendan Cook:  
+Oh yeah.
+
+[01:18:44] Art Bell:  
+In the way he said that.
 
 [01:18:45] Barbara McBeath:  
+Mm-hmm.
+
+[01:18:46] Art Bell:  
 Right?
 
-[01:18:47] Brendan Cook:  
+[01:18:47] Barbara McBeath:  
 Quite full of emotion about her.
 
 [01:18:50] Art Bell:  
@@ -1887,7 +1905,13 @@ Just he's been cut open.
 I have no idea what they could be. What she could be referring to.
 
 [02:19:36] Art Bell:  
-Well, you could have had that one in a morgue. Yeah. A lab somewhere or something. Yikes. Again, also, we're you only get that much? I mean, you would imagine a conversation going on on the other side that would have more to say, but you seem to get small slices of what's being said. Any thoughts on why?
+Boy, you could have had that one in a morgue.
+
+[02:19:39] Barbara McBeath:  
+Yeah.
+
+[02:19:41] Art Bell:  
+A lab somewhere or something. Yikes. Again, also, we're you only get that much? I mean, you would imagine a conversation going on on the other side that would have more to say, but you seem to get small slices of what's being said. Any thoughts on why?
 
 [02:20:01] Brendan Cook:  
 We've thought about this and figured that it mainly has to do with the amount of energy that these spirits have to exert to even speak what we do record.
@@ -2715,7 +2739,13 @@ There you are, caller. So you go to the scene of the crime.
 That's what I'm going to do. And I'm going to actually, before I investigate, I'm going to try it and see if I can get a name before I actually know who it is.
 
 [02:49:48] Art Bell:  
-That's the way to do it. Thanks. Thank you very much, and take care. Hey, you two. Sort of a related, loosely related topic, and for the whole audience too. My wife and I have stumbled into this incredible new program called Medium. Have you seen it?
+That's the way to do it.
+
+[02:49:49] Caller 13 (Joe):  
+Thanks.
+
+[02:49:50] Art Bell:  
+Thank you very much, and take care. Hey, you two. Sort of a related, loosely related topic, and for the whole audience too. My wife and I have stumbled into this incredible new program called Medium. Have you seen it?
 
 [02:50:04] Brendan Cook:  
 We actually we haven't seen it.

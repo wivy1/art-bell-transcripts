@@ -1370,7 +1370,19 @@ And there are lots of other objects out there, further than Pluto in our solar s
 Well, let me ask you this: Is there such a thing as a rogue planet or a rogue star? In other words, something that is traveling independent of other immediate objects that it's been affected by?
 
 [02:01:02] Lawrence M. Krauss:  
-Well, in a sense, yes. We all are. I mean, in our galaxy, this is another thing that's kind of interesting for people to realize: is that we're moving relative to background stars because you know we're all moving you know around the galaxy, but we're moving independent of each other. So, in fact, stars that are nearby us now will, in 100 million years, be on the other side of the galaxy. So we are we're moving apart from other solar systems, and there are stars that are moving close to us, and there are stars that are moving far away.
+Well, in a sense, yes. We all are. I mean, in our galaxy, this is another thing that's kind of interesting for people to realize: is that we're moving relative to background stars
+
+[02:01:14] Art Bell:  
+Yeah.
+
+[02:01:14] Lawrence M. Krauss:  
+Because, you know, we're all moving
+
+[02:01:15] Art Bell:  
+That's right.
+
+[02:01:16] Lawrence M. Krauss:  
+You know, around the galaxy, but we're moving independent of each other. So, in fact, stars that are nearby us now will, in 100 million years, be on the other side of the galaxy. So we are we're moving apart from other solar systems, and there are stars that are moving close to us, and there are stars that are moving far away.
 
 [02:01:37] Art Bell:  
 Even a fairly close call has a fairly profound -
@@ -1757,7 +1769,19 @@ Yeah, but now they're offering a $50 discount to the first 100,000 people who go
 And what's in it for the people? I shouldn't. I'm an eternal skeptic. I want what's in it for the people.
 
 [02:37:03] Art Bell:  
-Well, I don't know ease of. I don't know payment. I mean, you don't have to carry credit cards or something, and then you pay a monthly $10 database maintenance charge. God knows what happens if you get behind. I used to stop paying monthly to erase you. Come back and get the chip. You know, society is moving in an interesting direction, isn't it?
+Well, I don't know ease of. I don't know payment. I mean, you don't have to carry credit cards or something, and then you pay a monthly $10 database maintenance charge. God knows what happens if you get behind.
+
+[02:37:15] Lawrence M. Krauss:  
+Exactly. You stop paying, what do they do, erase you?
+
+[02:37:17] Art Bell:  
+That's right. They come back and get the chip. You know, society is moving in an interesting direction,
+
+[02:37:24] Lawrence M. Krauss:  
+Yeah.
+
+[02:37:24] Art Bell:  
+Isn't it?
 
 [02:37:25] Lawrence M. Krauss:  
 Well, I mean, yeah, I think it. Well, I hope in on good days. I think it - yeah, I mean, I think the future, you know, is there's going to be the next century is going to be full of incredible things, and it's also scary too.

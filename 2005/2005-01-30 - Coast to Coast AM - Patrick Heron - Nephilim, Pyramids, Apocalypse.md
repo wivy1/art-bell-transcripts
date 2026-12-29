@@ -308,7 +308,13 @@ All right.
 We'll send you an email.
 
 [00:34:22] Art Bell:  
-All right, buddy. Take care. Oh. I don't know. I it brings a mental picture of a four little mini domes for our furred friends. First-time caller line, you're on the air. Good morning.
+All right, buddy.
+
+[00:34:23] Caller 6:  
+All right.
+
+[00:34:23] Art Bell:  
+Take care. I don't know. It brings a mental picture of four little mini domes for our furred friends. First-time caller line, you're on the air. Good morning.
 
 [00:34:41] Caller 7 (Matt):  
 Good morning, Art.

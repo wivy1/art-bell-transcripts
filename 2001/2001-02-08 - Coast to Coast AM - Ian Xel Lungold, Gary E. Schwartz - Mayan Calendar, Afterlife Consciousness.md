@@ -128,7 +128,13 @@ We can predict the future in general by looking at the patterns of the past, thi
 Now you did this by correlating two calendars, right? The Mayan and the Gregorian.
 
 [00:10:14] Ian Xel Lungold:  
-As a matter of fact, yeah. The Mayan calendar is actually a calendar system. It's based on two different calendars. One is the Tzolkin calendar. That is a 260-day periodicity, and every 260 days it repeats the same pattern,
+As a matter of fact, yeah. The Mayan calendar is actually a calendar system. It's based on two different calendars. One is the Tzolkin calendar.
+
+[00:10:23] Art Bell:  
+Mm-hmm.
+
+[00:10:23] Ian Xel Lungold:  
+That is a 260-day periodicity, and every 260 days it repeats the same pattern,
 
 [00:10:31] Art Bell:  
 Okay,
@@ -524,7 +530,19 @@ Now these were all in the fifth night. We have a fifth night that we're approach
 Oh, seven. Good, thank you.
 
 [00:34:22] Ian Xel Lungold:  
-2007, and this fifth night will last for 360 days. Now, what we can expect in that is anything. If you think of creation as a semi truck with a nine-speed gearbox, and the thing is loaded, maybe overloaded. It's absolutely dead still. You begin to take off in the first gear, and you go very slowly. You wind up your acceleration until you reach the maximum speed in that gear.
+2007.
+
+[00:34:23] Art Bell:  
+Mm-hmm.
+
+[00:34:24] Ian Xel Lungold:  
+And this fifth night will last for 360 days. Now, what we can expect in that
+
+[00:34:30] Art Bell:  
+Huh.
+
+[00:34:31] Ian Xel Lungold:  
+is anything. If you think of creation as a semi truck with a nine-speed gearbox, and the thing is loaded, maybe overloaded. It's absolutely dead still. You begin to take off in the first gear, and you go very slowly. You wind up your acceleration until you reach the maximum speed in that gear.
 
 [00:34:57] Art Bell:  
 Right.
@@ -2405,7 +2423,19 @@ We have a kind of a thread connection from years and years ago. You don't know m
 Oh, that's right. I lived in Media and was frequently in Chester.
 
 [02:56:09] Caller 8 (Joy):  
-Yeah, Dr. Schwartz, I'm very interested in what you're saying because it's very close to home. As a child, I consistently crossed over and still do. Ever since I was two years old, there was a traumatic situation, and my grandmother passed away. And everybody would say, "Okay, she's not here, but she was always there." And even at age 11, when she told me that she had to go, she kind of left the door open, and I was able to pass back and forth. Well, my parents had a lot of conflict with this. And actually, what I have is a comment for you, and then I have a technical question. My parents had a lot of conflict with it. My mother, being Catholic, she wanted me to be a nun, and my father, being Baptist, he thought I was full of the demons because I would have constant information. I guess you're aware of the Monroe Institute.
+Yeah, Dr. Schwartz, I'm very interested in what you're saying because it's very close to home. As a child, I consistently crossed over and still do. Ever since I was two years old.
+
+[02:56:23] Gary E. Schwartz:  
+Wow.
+
+[02:56:23] Caller 8 (Joy):  
+There was a traumatic situation, and my grandmother passed away. And everybody would say, "Okay, she's not here," but she was always there.
+
+[02:56:31] Gary E. Schwartz:  
+Right.
+
+[02:56:31] Caller 8 (Joy):  
+And even at age 11, when she told me that she had to go, she kind of left the door open, and I was able to pass back and forth. Well, my parents had a lot of conflict with this. And actually, what I have is a comment for you, and then I have a technical question. My parents had a lot of conflict with it. My mother, being Catholic, she wanted me to be a nun, and my father, being Baptist, he thought I was full of the demons because I would have constant information. I guess you're aware of the Monroe Institute.
 
 [02:57:03] Gary E. Schwartz:  
 Yes.
@@ -3053,7 +3083,13 @@ No, if the center of your theory is true, then it's absolutely logical. But it's
 Oh no, no, it was terribly wild.
 
 [03:30:52] Art Bell:  
-Well, it sure has been fun having you on the program, and it's you know it's a lot of food for thought. And I've thought a lot about this, believe me. And it shows right here at my waist, doctor. It's been great. We'll have you on again. You want to give out your website one more time? Although we've got it linked, folks. If you go to `www.artbell.com`, it's right there. But doctor, go ahead.
+Well, it sure has been fun having you on the program, and it's you know it's a lot of food for thought. And I've thought a lot about this, believe me. And it shows right here at my waist, doctor. It's been great. We'll have you on again. You want to give out your website one more time?
+
+[03:31:08] Gary E. Schwartz:  
+Sure.
+
+[03:31:08] Art Bell:  
+Although we've got it linked, folks. If you go to `www.artbell.com`, it's right there. But doctor, go ahead.
 
 [03:31:13] Gary E. Schwartz:  
 Sure, it's `www.livingenergyuniverse.com`, and we look forward to hearing from people because that's what it's all about: it's sharing and teaching each other.

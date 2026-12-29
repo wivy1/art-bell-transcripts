@@ -1727,16 +1727,22 @@ It really looks like Los Angeles. I'll give you that. So this was missing.
 This was no. We found it because it's been bandied about on the web for the last five years, but no one had the image.
 
 [01:49:26] Art Bell:  
-Okay. Well, is this part or a larger, less defined.
+Okay. Well, is this part or a larger,
 
-[01:49:32] Richard C. Hoagland:  
-Oh yeah, absolutely.
+[01:49:31] Richard C. Hoagland:  
+Oh yeah.
+
+[01:49:31] Art Bell:  
+Less defined
+
+[01:49:31] Richard C. Hoagland:  
+Yeah. Oh yeah, absolutely.
 
 [01:49:32] Art Bell:  
-Photograph of the same area. Yep.
+Photograph of the same area that-
 
-[01:49:34] Richard C. Hoagland:  
-Yep. All right. See the one in color on the right versus wide angle.
+[01:49:33] Richard C. Hoagland:  
+Yep, yep. Well, all right. See the one in color on the right versus wide angle.
 
 [01:49:37] Art Bell:  
 Really does look like a city.

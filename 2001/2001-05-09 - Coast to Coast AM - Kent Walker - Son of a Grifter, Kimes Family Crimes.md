@@ -662,16 +662,16 @@ Right.
 So that was probably the first glimpse I had,
 
 [00:59:53] Art Bell:  
-And so that-that's when you began to realize that that what you were doing was not normal, right?
+And so that-that's when you began to realize that that what you were doing was-was not normal.
 
 [00:59:59] Kent Walker:  
-That,
+Right. That, I-
 
 [01:00:00] Art Bell:  
-Or at least that there was something else, right?
+Or-or at least that there was something else.
 
 [01:00:02] Kent Walker:  
-Knowing that that this is maybe something better than what I'm involved in now, you know, but it was still my mom. I still love her. I still do. She's my mom. And when I was about 12 years old, right before my brother was born, I got in trouble. I stole a surfboard, and I got caught, and didn't even know how to surf.
+Right. Knowing that that this is maybe something better than what I'm involved in now, you know, but it was still my mom. I still love her. I still do. She's my mom. And when I was about 12 years old, right before my brother was born, I got in trouble. I stole a surfboard, and I got caught, and didn't even know how to surf.
 
 [01:00:23] Art Bell:  
 So, how did your mom react to your getting caught at something?

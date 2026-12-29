@@ -138,7 +138,13 @@ Yeah, something like that.
 And then like the second set he has, I called and it is $249.95.
 
 [00:16:42] Art Bell:  
-Yeah, that's where the meat of it is. Yeah. You know what though?
+Yeah, that's where the meat of it is.
+
+[00:16:44] Caller 2 (John):  
+Yeah.
+
+[00:16:44] Art Bell:  
+But you know what though?
 
 [00:16:45] Caller 2 (John):  
 What?
@@ -743,7 +749,13 @@ Yes.
 One small ray of hope, in at least, is the news article that I saw said that those of us who are old enough to have been vaccinated against smallpox probably won't have to worry about it.
 
 [00:39:16] Art Bell:  
-Not smallpox. Excuse me. You still got your radio on? I'm going to have to.
+Not smallpox.
+
+[00:39:17] Caller 11 (Jim):  
+Excuse me?
+
+[00:39:18] Art Bell:  
+You still got your radio on? I'm going to have to leave the line-
 
 [00:39:21] Caller 11 (Jim):  
 No, I don't.

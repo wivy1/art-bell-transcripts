@@ -371,13 +371,31 @@ Yeah. Typically, ball lightning exists in a very hostile environment for it for 
 Is it always born of a thunderstorm?
 
 [00:29:57] Charles Cagle:  
-Well, no, not always, but typically it's always produced by, you know the scenario that I talked about before, which was the generation of a ring current from a very dense current element,
+Well, no, not always, but typically,
+
+[00:30:01] Art Bell:  
+Generally.
+
+[00:30:01] Charles Cagle:  
+It's always produced by, you know the scenario that I talked about before, which was the generation of a ring current from a very dense current element,
 
 [00:30:12] Art Bell:  
-Which occurs most frequently during a thunderstorm or around a thunderstorm.
+Which occurs most frequently during a thunderstorm
+
+[00:30:15] Charles Cagle:  
+You bet.
+
+[00:30:15] Art Bell:  
+Or around a thunderstorm.
+
+[00:30:16] Charles Cagle:  
+Yeah.
+
+[00:30:17] Art Bell:  
+Okay.
 
 [00:30:17] Charles Cagle:  
-Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among 17, I think it was 17 or 18 thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, 100 yards away from a lightning strike. I mean, it happens certainly.
+Yeah, and they did actually a study at Oak Ridge National Laboratories among 17, I think it was 17 or 18 thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, 100 yards away from a lightning strike. I mean, it happens certainly.
 
 [00:30:49] Art Bell:  
 Sure.
@@ -1564,8 +1582,8 @@ On the ground, really?
 [01:49:34] Charles Cagle:  
 Yeah, there are some cases where people have claimed it's come right down to the ground.
 
-[01:49:42] Art Bell:  
-So anyway, so we watch for.
+[01:49:41] Art Bell:  
+Huh. So anyway, so we watch for-
 
 [01:49:45] Charles Cagle:  
 So you look for as soon as you see the field, you know, if you get an announcement, you hear announcement on the radio that the Earth's magnetic field appears to be changing rapidly. You know, personally, if I lived in Hawaii, I'd fly out.

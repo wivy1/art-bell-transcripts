@@ -223,10 +223,34 @@ Well, let me just
 That would change things.
 
 [00:14:33] Caller 3 (Dave):  
-You know, I every you know time changes, everything changes from day to day. 24 hours, you know, a week from now, a month from now, six months from now, and just give it some time. And I think well, a year from now we'll give it the year. You'll be full time, and I'll come back and I'll say, hey, what's prediction? What's prediction number? What number three?
+You know, I every you know time changes, everything changes from day to day. 24 hours, you know, a week from now, a month from now, six months from now, and just give it some time. And I think, uh-
 
-[00:14:53] Art Bell:  
-Number three is
+[00:14:44] Art Bell:  
+Well-
+
+[00:14:44] Caller 3 (Dave):  
+You know, a year from now-
+
+[00:14:45] Art Bell:  
+We'll give it the year.
+
+[00:14:46] Caller 3 (Dave):  
+You'll be back on. You will be full time-
+
+[00:14:48] Art Bell:  
+All right.
+
+[00:14:48] Caller 3 (Dave):  
+and I'll call back and I'll say, hey-
+
+[00:14:50] Art Bell:  
+Hey, told you so.
+
+[00:14:50] Caller 3 (Dave):  
+I was prediction- I was prediction number, what, number three?
+
+[00:14:52] Art Bell:  
+Three. Number three, sir.
 
 [00:14:53] Caller 3 (Dave):  
 Number three.
@@ -1636,10 +1660,22 @@ Hi, Jack. Where are you?
 Urbana, Illinois.
 
 [01:18:40] Art Bell:  
-Urbana, Illinois. Excellent. Okay. Well, you have made it onto the Great Prediction Show.
+Urbana, Illinois. Excellent.
+
+[01:18:41] Caller 23 (Jack):  
+Yeah.
+
+[01:18:42] Art Bell:  
+Okay. Well, you have made it onto the Great Prediction Show.
 
 [01:18:46] Caller 23 (Jack):  
-How about that? Well, Frunze is what they call it.
+How about that?
+
+[01:18:47] Art Bell:  
+Mm-hmm.
+
+[01:18:48] Caller 23 (Jack):  
+Well, Frunze is what they call it.
 
 [01:18:53] Art Bell:  
 What is it?
@@ -2434,7 +2470,7 @@ Yeah.
 Mm-hmm. That would do it, all right.
 
 [01:51:37] Caller 30 (Sergio):  
-Mm-hmm.
+Some, uh... Mm-hmm.
 
 [01:51:40] Art Bell:  
 All right, my friend.
@@ -3319,7 +3355,13 @@ You mean fake?
 Yes.
 
 [02:29:13] Art Bell:  
-Wow. That would be a big one, all right. In other words, do you know? Do you know? Can you imagine the implications of people finding out that the gold they thought they had is trash?
+Wow. That would be a big one, all right. And-
+
+[02:29:17] Caller 43 (Chris):  
+In other words-
+
+[02:29:18] Art Bell:  
+And do you know? Do you know? Can you imagine the implications of people finding out that the gold they thought they had is trash?
 
 [02:29:27] Caller 43 (Chris):  
 No, I used to think that well, gold anyway was so heavy that nothing else could take its place. But when you look through the elements, you see that tungsten is very cheap and yet it's heavier than gold.
@@ -3388,7 +3430,7 @@ Yeah. Unfortunately, it just flashed into my mind. I can't say from where it cam
 Well, there is, of course, always the possibility that something tragic can occur, and there is a lot of that sort of industry in that area. That's true.
 
 [02:36:46] Caller 44 (Rick):  
-A lot of old plants that aren't being maintained properly. I also predict. I know you only allow one, but I think food prices are going to go up, and I think that we're going to see a significant turnover to vegan diets.
+Yeah, a lot of old plants that aren't being maintained properly. I also predict. I know you only allow one, but I think food prices are going to go up, and I think that we're going to see a significant turnover to vegan diets.
 
 [02:36:59] Art Bell:  
 Oh, you really think so?

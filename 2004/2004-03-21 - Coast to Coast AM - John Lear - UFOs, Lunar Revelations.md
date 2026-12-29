@@ -2035,8 +2035,8 @@ The government Bible.
 [02:37:36] John Lear:  
 Yeah, that's where they keep the history of you know all the crash retrievals and what was retrieved and what they found out about it.
 
-[02:37:46] Art Bell:  
-Was Bob Lazar? Did he read that government Bible?
+[02:37:43] Art Bell:  
+Mm-hmm. Um, was Bob Lazar- did he read that government Bible?
 
 [02:37:52] John Lear:  
 Oh, he- I don't know whether he read that. He was giving, you know, about a hundred and- or so of briefings, and they were you know anywhere from 2 to 10 pages long, and just an overview of you know all kinds of different things.

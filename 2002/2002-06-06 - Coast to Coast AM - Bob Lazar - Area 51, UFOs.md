@@ -2750,10 +2750,16 @@ Oh, there is a name Hayes on the list. Really?
 Yeah, there is. Now I don't know if there's a billion Hayes's in the world, but
 
 [02:27:31] Art Bell:  
-There's a Hayes on the- Oh my God. There is a Hayes on the list. Really?
+There's a Hayes on the-
 
-[02:27:36] Bob Lazar:  
-Okay. Okay. I mean, there's also a Jones too.
+[02:27:32] Bob Lazar:  
+There is a Hayes on the list.
+
+[02:27:33] Art Bell:  
+Oh my God. Really? Okay. Okay.
+
+[02:27:37] Bob Lazar:  
+I mean, there's also a Jones too.
 
 [02:27:39] Art Bell:  
 Yeah, I know, but what it still.

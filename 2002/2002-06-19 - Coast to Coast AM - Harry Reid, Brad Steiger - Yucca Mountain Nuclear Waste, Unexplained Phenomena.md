@@ -1111,8 +1111,23 @@ Exactly, it's happening to everybody.
 [01:20:46] Art Bell:  
 That's right. Yes, that's right. And then this, when we talk about the nonlocality, we might be talking about a collective unconscious.
 
-[01:20:56] Art Bell:  
-You know about the Princeton experiments, I'm sure, that seem to prove there is such a thing. And with respect again to the giants, is it possible that the giants survive in our collective unconscious? That when you and I sit here and talk about them, and people sit out there listening to our talk about these, they know at some subconscious level that what we're saying is true.
+[01:20:56] Brad Steiger:  
+Mm-hmm.
+
+[01:20:58] Art Bell:  
+You know about the Princeton experiments,
+
+[01:21:00] Brad Steiger:  
+Right.
+
+[01:21:00] Art Bell:  
+I'm sure,
+
+[01:21:01] Brad Steiger:  
+Right.
+
+[01:21:02] Art Bell:  
+that seem to prove there is such a thing. And with respect again to the giants, is it possible that the giants survive in our collective unconscious? That when you and I sit here and talk about them, and people sit out there listening to our talk about these, they know at some subconscious level that what we're saying is true.
 
 [01:21:25] Brad Steiger:  
 I believe that very firmly. And I think one evidence, Art, that we have to mention are the huge city structures around this planet.
@@ -1726,10 +1741,10 @@ But where are these things from? Are they like maybe some people survived in anc
 Well, the extra nipple thing is quite apart from the other things we're discussing. I have heard one time or another from women who had one extra nipple, but the fact that you have two, two right beneath again, and you know, I will say as Art did no comparison. But we know, of course, that map. There are other mammals who do have rows of nipples, and that's. I'm amazed that a doctor has never commented on it.
 
 [01:42:17] Caller 3:  
-Maybe when I was little, I don't remember. But nothing lately. Right.
+Maybe when I was little, I don't remember. But nothing lately.
 
-[01:42:21] Brad Steiger:  
-But but again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I don't know of any of the greater apes or monkeys or any of our hominid cousins who have rows of nipples, other than you know dogs and cats and that type?
+[01:42:19] Brad Steiger:  
+Right. But but again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I don't know of any of the greater apes or monkeys or any of our hominid cousins who have rows of nipples, other than you know dogs and cats and that type?
 
 [01:42:50] Art Bell:  
 Please, by all means, send the photograph.
@@ -2211,10 +2226,22 @@ Oh, she's just the greatest wife anyone could ever have.
 All right. It's the first item under what's new on my website, and you've got to remember when you look at this photograph, this man built this, and it's clearly a rotational magnetic assembly. So, if you have a second, I'll even wait. If you can, if Sherry has it, you can.
 
 [02:01:07] Brad Steiger:  
-She's just bringing it to me now, love. Okay.
+She's just bringing it to me now, love.
 
 [02:01:09] Art Bell:  
-Oh wow. Now look at that! Look at that, Brad. That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like there was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time transport?
+Okay.
+
+[02:01:11] Brad Steiger:  
+Oh wow.
+
+[02:01:12] Art Bell:  
+Now look at that! Look at that, Brad.
+
+[02:01:15] Brad Steiger:  
+Hmm.
+
+[02:01:15] Art Bell:  
+That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like there was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time transport?
 
 [02:01:40] Brad Steiger:  
 Yeah, was it Contact?

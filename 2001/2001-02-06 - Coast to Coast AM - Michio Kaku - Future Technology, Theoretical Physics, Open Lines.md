@@ -2045,7 +2045,13 @@ In your mind, and this is a hard question, which you can reject if you wish. How
 Well, it's hard to say. You know, Einstein thought there were two kinds of gods. One was the God of intervention. You know, the God of prayer, the personal God that parted the water, the God that turned, you know, fed the people with fish and with bread. Ah, the God of Isaac, Moses, and Jacob. And then there was the God of harmony, the God of Leibniz, the God of Spinoza. And Einstein leaned toward the second God, the God of harmony, that he believed the universe was so gorgeous, beautiful, so simple. I mean, who could believe that all the equations of the universe could be summarized in just a handful of equations you can put on a sheet of paper? That there must be a God, but not the God of intervention, not a personal God that answers prayers and gives you a bicycle if you pray for a bicycle, but a God of harmony, the God of the Big Bang, the God of the cosmic expansion. That's the God he believed in, and I think most scientists feel more comfortable with the God of Leibniz, Spinoza, and Einstein than with a personal God that interjects him or herself into human affairs and smites the Philistines.
 
 [02:41:05] Art Bell:  
-And you know, I have some experience, not so much with God because I'm kind of a- I don't know what I am, but I have seen some studies and I have some personal experience to indicate that prayer seems to work. You want to venture there at all?
+Mm-hmm.
+
+[02:41:06] Michio Kaku:  
+And, you know-
+
+[02:41:07] Art Bell:  
+I have some experience, not so much with God because I'm kind of a- I don't know what I am, but I have seen some studies and I have some personal experience to indicate that prayer seems to work. You want to venture there at all?
 
 [02:41:28] Michio Kaku:  
 Yeah. Well, let's say that you know, God aside, people who believe in prayers can be studied, and every study of people who believe in prayers show that they are slightly healthier than the average person.
@@ -2342,10 +2348,10 @@ Yeah, and that coalesces to the universe, and that one section of the universe c
 Well, I'll have to think about that.
 
 [03:05:46] Art Bell:  
-All right.
+All right. All right, go on.
 
 [03:05:48] Michio Kaku:  
-Michael, I'm not sure.
+I'm not- I'm not sure.
 
 [03:05:49] Art Bell:  
 Okay. Here is a question from Blue in Virginia City or Virginia, Minnesota. Could a Type Three civilization, interesting question, create universes for entertainment?

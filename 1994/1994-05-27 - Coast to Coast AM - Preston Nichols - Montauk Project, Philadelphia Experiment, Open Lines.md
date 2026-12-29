@@ -1841,9 +1841,17 @@ This is called weather war.
 [01:18:35] Caller 16 (Sean):  
 Weather war. Yeah, I've read about it in the book called The Third Millennium.
 
+[01:18:39] Preston Nichols:  
+Mm-hmm.
+
+[01:18:40] Caller 16 (Sean):  
 Are you familiar with that book?
 
-I think it is correct. Okay, that's all I wanted to know.
+[01:18:41] Preston Nichols:  
+I think it is correct.
+
+[01:18:43] Caller 16 (Sean):  
+Okay, that's all I wanted to know.
 
 [01:18:45] Art Bell:  
 All right, thank you. So you think the weather is being manipulated, Preston?
@@ -3289,7 +3297,7 @@ Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite s
 I just think you've got the order wrong.
 
 [02:39:37] Caller 39 (Stan):  
-Back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's amazing. Well,
+Oh yeah, back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's amazing. Well,
 
 [02:39:46] Art Bell:  
 Even contemplating eight years of Hillary Clinton.

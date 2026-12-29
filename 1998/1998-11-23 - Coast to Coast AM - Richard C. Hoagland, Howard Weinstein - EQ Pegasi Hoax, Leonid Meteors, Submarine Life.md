@@ -2684,7 +2684,13 @@ Right. Or we could bump up our VLF loop. We had several antennas on the boat. Th
 With the technology as it was when you were in, had we gone to war, would you have expected your submarine to survive?
 
 [02:22:26] Howard Weinstein:  
-Yes. Absolutely. Because my skipper was a cunning, intelligent, brilliant fox of a skipper.
+Yes. Absolutely.
+
+[02:22:31] Art Bell:  
+Hmm.
+
+[02:22:32] Howard Weinstein:  
+Because my skipper was a cunning, intelligent, brilliant fox of a skipper.
 
 [02:22:40] Art Bell:  
 East of the Rockies, you're on the air with Howard Weinstein. Hi.

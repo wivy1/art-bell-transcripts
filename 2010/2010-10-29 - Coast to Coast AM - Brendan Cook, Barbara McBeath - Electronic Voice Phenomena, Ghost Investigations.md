@@ -77,8 +77,8 @@ Right.
 [00:12:30] Barbara McBeath:  
 And that voice that he recorded on his recorder that had fallen out of his hands when he fell, when she said to him, "Are you okay?" The concern you could hear in her voice. Now, if this would have been a spirit that was just messing around with us, and possibly could have made him fall down the stairs, I think we would have recorded a laugh and not a concerned voice.
 
-[00:12:58] Art Bell:  
-I want to bring something up with you all, and I, you know, it's a personal experience. When my dear wife Ramona passed away, I will give you this right off the top. I was in a state of shock. I went into some kind of horrible state of shock. However, the next day, no, the same day actually, and the next day, and the day following that, I was in the house, you know. I had relatives nearby, adjacent house, and all of a sudden, I'm a person who gets warm very easily. I like air conditioning. I like to be cool. There was a spirit with me, and I got so cold, you two, that I mean, I was shaking. My teeth were chattering. You can attribute this to shock if you want, and who knows, maybe. But it was beyond all reason. I was so cold. I should have been able to see my breath in the air. I ended up finally having to do this several times. I went into the shower, turned the water on hot, and just sat down and let the shower beat on me. That's how, and still I was cold. I couldn't shake it. I couldn't shake it, and this went on for about three days. I mean, it was horrible. It went on for three days. It was horrible, and it was comforting and a little scary. All of that, and I know she was there.
+[00:12:56] Art Bell:  
+Mm-hmm. I want to bring something up with you all, and I, you know, it's a personal experience. When my dear wife Ramona passed away, I will give you this right off the top. I was in a state of shock. I went into some kind of horrible state of shock. However, the next day, no, the same day actually, and the next day, and the day following that, I was in the house, you know. I had relatives nearby, adjacent house, and all of a sudden, I'm a person who gets warm very easily. I like air conditioning. I like to be cool. There was a spirit with me, and I got so cold, you two, that I mean, I was shaking. My teeth were chattering. You can attribute this to shock if you want, and who knows, maybe. But it was beyond all reason. I was so cold. I should have been able to see my breath in the air. I ended up finally having to do this several times. I went into the shower, turned the water on hot, and just sat down and let the shower beat on me. That's how, and still I was cold. I couldn't shake it. I couldn't shake it, and this went on for about three days. I mean, it was horrible. It went on for three days. It was horrible, and it was comforting and a little scary. All of that, and I know she was there.
 
 [00:14:42] Barbara McBeath:  
 Yeah.
@@ -198,13 +198,13 @@ And it's interesting. I'm sure you've had a million opportunities over the years
 Well, you have to be able to trust the people you're with when you're doing this. You have to believe, you know, and trust what they say. Any experiences that they have, you need to be able to trust what they're saying.
 
 [00:21:59] Brendan Cook:  
-And we all just get along so well.
+And we all just get along so well. I mean-
 
 [00:22:01] Barbara McBeath:  
-I mean, we are like family.
+We are like family.
 
-[00:22:04] Art Bell:  
-And over the years, as I mentioned earlier in the show, you've never-I don't know-you haven't written a book. You don't solicit donations. You don't do anything for money. I guess that's intentional, right?
+[00:22:03] Art Bell:  
+Mm-hmm. And over the years, as I mentioned earlier in the show, you've never-I don't know-you haven't written a book. You don't solicit donations. You don't do anything for money. I guess that's intentional, right?
 
 [00:22:19] Brendan Cook:  
 Absolutely.
@@ -393,7 +393,13 @@ These take hours upon hours upon hours to collect, and then hours and hours and 
 Right, and we should also mention, you know, the voices that we play on your show are the best of the best. I mean, not all EVP sounds anywhere near this loud. You know, this is like you mentioned, you know, a bunch of different investigations after hours and hours, and here is the best of the best. The majority of them are very whispery and in the background, and you know, we talk over them so you can't even hear what they're saying. So we don't want to give people the impression that all EVP sounds just like this.
 
 [00:34:25] Art Bell:  
-All right, and people should also understand you're not hearing the responses in live time, as something we've talked about in the past, it might be possible to do so, though not an easy job. You hear them later when you sit down and review the tapes, and as you just mentioned, sometimes you're talking over them, which I guess is sad because you probably missed some good ones.
+All right, and people should also understand you're not hearing the responses-
+
+[00:34:30] Brendan Cook:  
+Correct.
+
+[00:34:31] Art Bell:  
+-in live time, as something we've talked about in the past, it might be possible to do so, though not an easy job. You hear them later when you sit down and review the tapes, and as you just mentioned, sometimes you're talking over them, which I guess is sad because you probably missed some good ones.
 
 [00:34:51] Barbara McBeath:  
 That's correct.
@@ -1041,7 +1047,13 @@ Come back! Come back! Come back!
 All right. I'd love to have a discussion about that, and we will later. But for now, if the audience would just fast blast what was said, we'll see how you do. That's all I can say. To me, it was quite clear. But I, you know, to be honest with you, I'm sitting here reading a, you know, a script of what's going to be said, so I already knew, so I don't count. All right, number nine.
 
 [01:10:15] Brendan Cook:  
-All right. Now, this one, this actually refers to the previous voice that you said you couldn't really hear, where Barry's saying, "Hey, is Jimmy Hoffa down there?" You're going to also hear Barry say, "If you stick your camera down there, don't drop it," and then you're going to hear a sounds to me like a child saying, "Can I see it?"
+All right. Now, this one, this actually refers to the previous voice that you said you couldn't really hear, where Barry's saying, "Hey, is Jimmy Hoffa down there?"
+
+[01:10:24] Art Bell:  
+Mm-hmm.
+
+[01:10:25] Brendan Cook:  
+You're going to also hear Barry say, "If you stick your camera down there, don't drop it," and then you're going to hear a sounds to me like a child saying, "Can I see it?"
 
 [01:10:37] Art Bell:  
 All right, number nine.

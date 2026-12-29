@@ -2408,7 +2408,13 @@ David, Art, Mel in Montana.
 Hey, Mel.
 
 [02:28:05] Caller 2 (Mel):  
-How are you? Okay, I love you guys, and obviously we've both seen that big triangle black craft. Yeah. And before that, I had a camera in the crop circle, and I took a picture, and I didn't realize later, and I looked at the picture later, it was completely black, and I see a little alien face in it. It looked like a hologram, and the size of you know, it definitely an alien face. I showed it to everybody, and they go, "Whoa, that's an alien face."
+How are you? Okay, I love you guys, and obviously we've both seen that big triangle black craft.
+
+[02:28:13] Art Bell:  
+Yes.
+
+[02:28:13] Caller 2 (Mel):  
+And before that, I had a, I had a camera in the crop circle, and I took a picture, and I didn't realize later, and I looked at the picture later, it was completely black, and I see a little alien face in it. It looked like a hologram, and the size of you know, it definitely an alien face. I showed it to everybody, and they go, "Whoa, that's an alien face."
 
 [02:28:35] Art Bell:  
 And you got it? You took a photograph and crop circle.

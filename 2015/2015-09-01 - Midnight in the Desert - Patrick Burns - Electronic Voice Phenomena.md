@@ -2457,7 +2457,13 @@ Multiple things. Yeah.
 Yeah.
 
 [02:15:13] Caller 11 (Jesse):  
-So down at the bottom there's three little lights, and they'll light up. I think yellow, orange, and red.
+So down at the bottom there's three little lights, and they'll light up. I think yellow, orange,
+
+[02:15:19] Art Bell:  
+Okay.
+
+[02:15:19] Caller 11 (Jesse):  
+And red.
 
 [02:15:20] Art Bell:  
 Hun, I'll go home and play with it. Thank you. I'm so sorry the show is ending. I really have got to go. And I'm

@@ -1092,10 +1092,16 @@ Smoking? Yes. Where are you?
 In Orcutt, California.
 
 [00:54:31] Art Bell:  
-Orcutt, California. All right. All right. Good to hear from you. All right. Get right into your telephone for us.
+Orcutt, California. All right.
 
-[00:54:38] Caller 16:  
-Seems like I can't even walk down the street without.
+[00:54:33] Caller 16:  
+I think it's KSMA.
+
+[00:54:34] Art Bell:  
+All right. Get right into your telephone for us.
+
+[00:54:37] Caller 16:  
+Yeah. Seems like I can't even walk down the street without.
 
 [00:54:41] Art Bell:  
 Sir, I'm just not hearing you well enough. You're going to have to get into your phone a little bit there.
