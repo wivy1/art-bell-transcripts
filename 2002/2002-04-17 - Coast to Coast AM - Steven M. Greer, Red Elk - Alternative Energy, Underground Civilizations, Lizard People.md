@@ -2054,7 +2054,13 @@ Art.
 Yes.
 
 [03:20:00] Caller 3:  
-Red Elk. Mm-hmm. I want to thank you for sharing the Native American wisdom with us.
+Red Elk?
+
+[03:20:01] Red Elk:  
+Mm-hmm.
+
+[03:20:02] Caller 3:  
+I want to thank you for sharing the Native American wisdom with us.
 
 [03:20:06] Red Elk:  
 Well, I tell you, my brother, it's. I thank you for that. But the American natives, the other half, I'm a breed. Remember, the other half aren't happy with me at all.

@@ -969,7 +969,13 @@ All right, give
 People the 800 number again. Well,
 
 [01:14:42] Art Bell:  
-We will do that when we come back. All right, great. Stay right there. A done deal, huh, folks? I
+We will do that when we come back. All right?
+
+[01:14:44] Leonard G. Horowitz:  
+Yeah, that's great. Thanks.
+
+[01:14:45] Art Bell:  
+Stay right there. A done deal, huh, folks?
 
 [01:14:48] Art Bell:  
 We'll be right back.

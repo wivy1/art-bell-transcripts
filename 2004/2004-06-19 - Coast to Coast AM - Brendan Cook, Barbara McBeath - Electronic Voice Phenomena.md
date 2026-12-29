@@ -159,7 +159,7 @@ Well, maybe they're doing it a Rhode Island-sized piece at a time. I wonder. May
 And they're making a buck in return, so they're happy.
 
 [00:33:15] Art Bell:  
-All right.
+There you are. All right.
 
 [00:33:18] Caller 3:  
 I love you, dude.

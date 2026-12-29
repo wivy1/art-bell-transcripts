@@ -586,10 +586,10 @@ One of the ones that they said was supposed to be flying one of the planes or so
 Huh.
 
 [00:39:15] Caller 9:  
-But you know, let's let that go. Let's look at one of the things in the film. If you look at.
+But you know, let's let that go. Let's look at one of the things in the film. If you look at-
 
 [00:39:23] Art Bell:  
-A which film?
+Uh, which film?
 
 [00:39:23] Caller 9:  
 Building number seven.

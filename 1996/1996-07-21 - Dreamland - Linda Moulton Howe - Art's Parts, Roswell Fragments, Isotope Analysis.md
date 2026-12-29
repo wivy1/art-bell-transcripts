@@ -113,7 +113,7 @@ What it does.
 That's right.
 
 [00:07:28] Art Bell:  
-And so that's what we're left with.
+And so that's what we're left with. All right.
 
 [00:07:29] Linda Moulton Howe:  
 And the mystery continues, and we're going to continue to do some more testing, and it may be in the end that we will learn a little bit more about this whole issue of diamagnetic, magnetic resisting material and applications that no one in the civilian world is aware of.

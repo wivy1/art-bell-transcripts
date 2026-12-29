@@ -1505,13 +1505,19 @@ However, the Chicago Tribune and the Madison, Wisconsin, this Sunday's papers pu
 Well, who cares? I mean, cloning is cloning. Once the genie's out, whoever you know, they can fight over whoever discovered it. But it's out. It's done. We're cloning.
 
 [02:25:47] Caller 18 (Will):  
-Well, there's a nice sentence. If I could just finish with this, kindly, may I?
+Well, there's a nice sentence. If I could just finish with this, kindly. May I kindly?
 
 [02:25:52] Art Bell:  
-Kindly? I don't know. Are you kindly? Okay.
+I don't know. Are you kindly?
+
+[02:25:53] Caller 18 (Will):  
+Okay.
+
+[02:25:53] Art Bell:  
+Are you, are you kindly?
 
 [02:25:54] Caller 18 (Will):  
-[unclear] the Tribune now.
+I'm reading from the Chicago Tribune now.
 
 [02:25:55] Art Bell:  
 Yeah.

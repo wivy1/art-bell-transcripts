@@ -59,7 +59,7 @@ Well, the Soviets were well aware. In fact, we played cat and mouse, sort of wha
 I know it's being worked on.
 
 [00:10:57] Ed Dames:  
-Actually, PSI TECH is working on it now, but we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool, but we didn't have that, and we weren't making him sick. Were we gathering intelligence about his battle plans? Yes. We gathering intelligence about where his clandestine or hidden stockpiles of weapons were? Yes, we were doing that.
+Actually, PSI TECH is working on it now, but we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool, but we didn't have that, and we weren't making him sick. Were we gathering intelligence about his battle plans? Yes. Were we gathering intelligence about where his clandestine or hidden stockpiles of weapons were? Yes, we were doing that.
 
 [00:11:22] Art Bell:  
 Actually, I've heard that Saddam Hussein eats more frequently and abundantly during times of stress and possible war, so he looks particularly robust and healthy to freak out his enemies.

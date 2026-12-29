@@ -1178,10 +1178,10 @@ Well, it's interesting that the convergence of something that was said in the se
 All right, Keith in Dallas, Texas. You're on with John Hogue.
 
 [02:33:49] Caller 18 (Keith):  
-Yes, John. With respect to your point about President Bush telling Palestinian leaders that God told him to invade Iraq and Afghanistan, and also with the possibility of him saying the same thing to somebody else in the future about Iran, it seems to me that the reason Bush would tell any Middle Eastern leader that God told him to do something is because that way he is relating to them. Middle Eastern people are very religious people, John, and I think the reason why Bush would use that kind of wording is because he's trying to relate a policy decision to them, and they probably do use religion to. In
+Yes, John. With respect to your point about President Bush telling Palestinian leaders that God told him to invade Iraq and Afghanistan, and also with the possibility of him saying the same thing to somebody else in the future about Iran, it seems to me that the reason Bush would tell any Middle Eastern leader that God told him to do something is because that way he is relating to them. Middle Eastern people are very religious people, John, and I think the reason why Bush would use that kind of wording is because he's trying to relate a policy decision to them, and they probably do use religion to-
 
 [02:34:21] Art Bell:  
-A way, they would understand.
+In a way they would understand.
 
 [02:34:23] Caller 18 (Keith):  
 Well, I don't think that it just seems. I don't think that they're what you're saying about the U.S. going in this religious direction-you know-that our leaders are using religious justifications for war. I don't think that's really happening, and I don't think you could say the same. That's happening in places like Iran, where they do use this religious. Well,

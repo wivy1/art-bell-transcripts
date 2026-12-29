@@ -476,7 +476,7 @@ Oh, absolutely.
 But my God, the things that could come with it.
 
 [00:47:42] Sylvia Browne:  
-Yes, and I've even said that you know a way before this on television. I said you know you think that war is going to settle it, the retaliation that's going to come, all right? And I've never been a doomsday, you know what we call prophet, but the retaliation that's going to
+Yes, and I've even said that you know a way before this on television. I said you know you think that war is going to settle it, the retaliation that's going to come, all right? And I've never been a doomsday, you know what we call prophet, but the retaliation that's going to come, it's going to be horrific.
 
 [00:48:02] Art Bell:  
 Speaking of television, before we do move on to that, there was a challenge to you that was the Amazing Randi, I think, and Larry King. Well, a lot of people saw that, you know, and they don't know how it came out or what came of it or what happened.

@@ -788,7 +788,13 @@ Yes.
 My young age, yeah, I had plenty of lust.
 
 [00:45:48] Art Bell:  
-So we've got a little bit of pride and a little bit of lust, or no, a little bit of pride and a lot of lust. Mhm. How old were you when you had your first positive experience?
+So we've got a little bit of pride and a little bit of lust, or no, a little bit of pride and a lot of lust.
+
+[00:45:54] Caller 8:  
+Mhm.
+
+[00:45:55] Art Bell:  
+How old were you when you had your first positive experience?
 
 [00:45:58] Caller 8:  
 18.

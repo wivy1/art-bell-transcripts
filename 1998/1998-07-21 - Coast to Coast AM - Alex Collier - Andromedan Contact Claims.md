@@ -2092,10 +2092,10 @@ Interesting question, indeed. Interesting question, and I'm not sure how I would
 Well, it would change your perspective if it actually occurred.
 
 [02:39:31] Art Bell:  
-Yeah, I'm sure it would.
+Yeah, I'm sure it would. I'm sure it would.
 
 [02:39:34] Alex Collier:  
-I'm sure it would. Uh huh. Yes, sir.
+Uh huh. Yes, sir.
 
 [02:39:37] Art Bell:  
 How many people do you think are contacted?

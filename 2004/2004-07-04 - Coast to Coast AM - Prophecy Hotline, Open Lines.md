@@ -2872,7 +2872,13 @@ But you can't see it with the naked eye, and we recorded it, and we you know did
 Well, do you have any rendition? You know, like a still JPEG or something you can pull and send.
 
 [02:40:39] Caller 41 (Debbie):  
-Yeah, absolutely. Oh, yeah, we have- Absolutely. We recorded it. Yeah.
+Yeah, absolutely.
+
+[02:40:40] Art Bell:  
+Oh, whoa.
+
+[02:40:40] Caller 41 (Debbie):  
+Yeah, we have- Absolutely. We recorded it. Yeah.
 
 [02:40:42] Art Bell:  
 Oh, really? Well, you know,

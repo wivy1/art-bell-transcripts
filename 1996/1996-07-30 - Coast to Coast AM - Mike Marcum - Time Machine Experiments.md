@@ -2135,10 +2135,10 @@ And I was really interested. I'm not if this is anything, but I was interested i
 Well, there's a pretty good idea. Is there anybody, Madman, who wants to go through with you? I mean, you've got friends who are helping you build this.
 
 [01:14:46] Mike Marcum:  
-Well, actually, I know several people, but I'm assuming they don't got much faith in me because, in
+Well, actually, I know several people, but I'm assuming they don't got much faith in me because-
 
-[01:14:52] Art Bell:  
-Other words, they're willing to help you make coils, but they're not willing to.
+[01:14:53] Art Bell:  
+In other words, they're willing to help you make coils, but they're not willing to.
 
 [01:14:57] Mike Marcum:  
 Well, there. No, what I'm saying is there's a couple that's willing to like go ahead and be guinea pigs, but they don't got much faith in me because they're kind of, well, in my opinion, they're suicidal. But

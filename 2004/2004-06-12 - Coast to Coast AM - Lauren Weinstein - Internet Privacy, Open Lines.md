@@ -803,7 +803,7 @@ And what happened though is that a lot of those features were implemented withou
 Oh sure.
 
 [01:14:34] Lauren Weinstein:  
-But because 99% of people's PCs run Windows, that will continue to be the dominant target. The reason that Apple people, for example, have less of a problem partly relates to the technical functioning of the operating system. The newer Apple systems are actually based on Unix underneath. But also because they represent a much tinier percentage of the users. So the people that write these viruses and spams and such will target the big one, the big Kahuna.
+But because 99% of people's PCs run Windows, that will continue to be the dominant target. The reason that Apple people, for example, have less of a problem partly relates to the technical functioning of the operating system. The newer Apple systems are actually based on Unix underneath. But also because they represent a much tinier percentage of the users. So the people that write these viruses and spams and such will target the big one, the big Kahuna, and that's going to be Windows.
 
 [01:15:09] Art Bell:  
 Well, I'm not a Microsoft basher. I use it. I like Microsoft. I like their products, and I go ahead and I load the patches. But I do note they're beginning to be larger in the operating system. And I was kind of laughing the other day looking at that. So it describes how big the problem really is. And could all this really come crashing down, Lauren? Could it really?

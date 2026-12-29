@@ -1441,10 +1441,10 @@ And that they're, you know, subtle body. We also have a subtle body, but we also
 All right.
 
 [02:13:30] Caller 12:  
-And one night, I just lived in a crummy little, you know, apartment building. Nothing freaky. And it's a
+And one night, I just lived in a crummy little, you know, apartment building. Nothing freaky. And, uh-
 
-[02:13:37] Art Bell:  
-Very expensive area to live in.
+[02:13:36] Art Bell:  
+It's a very expensive area to live in.
 
 [02:13:38] Caller 12:  
 Oh well, this was 12 years ago. Was just a, you know, south of San Francisco.

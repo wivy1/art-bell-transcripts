@@ -1777,10 +1777,16 @@ Yeah. Hi, Art, and hi, Ed. This is Dan in Virginia.
 Hello, Dan.
 
 [01:56:12] Caller 11 (Dan):  
-I got like a three-part question. It has the concern with your Stargate program. Have you established communication with the star beings? And also, have they given you?
+I got like a three-part question. It has the concern with your Stargate program. Have you established communication with the star beings? And also, have they given you any-
 
 [01:56:24] Art Bell:  
-Hold on. Okay. One at a time. Answer to the first question, Ed.
+Hold on.
+
+[01:56:25] Caller 11 (Dan):  
+Okay.
+
+[01:56:25] Art Bell:  
+One- one at a time. Answer to the first question, Ed.
 
 [01:56:30] Ed Dames:  
 Yes.

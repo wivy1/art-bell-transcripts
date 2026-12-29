@@ -2005,7 +2005,19 @@ My side of the bed.
 Very bad. And especially if it's just your side. Very bad.
 
 [01:47:23] Caller 22:  
-And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times. Mm-hmm. So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts. Mm-hmm. So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm an insomniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck.
+And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times.
+
+[01:47:30] Art Bell:  
+Mm-hmm.
+
+[01:47:31] Caller 22:  
+So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts.
+
+[01:47:40] Art Bell:  
+Mm-hmm.
+
+[01:47:42] Caller 22:  
+So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm an insomniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck.
 
 [01:48:00] Art Bell:  
 Oh, yes.

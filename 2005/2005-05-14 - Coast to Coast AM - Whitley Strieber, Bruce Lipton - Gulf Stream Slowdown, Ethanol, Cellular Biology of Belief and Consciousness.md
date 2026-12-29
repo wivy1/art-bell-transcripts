@@ -928,7 +928,7 @@ Right.
 And the information is downloaded, and then the experience of driving. The guy at NASA catches on how to drive by actually getting driving the vehicle and getting the feedback coming back from the system when he does certain you know maneuvers.
 
 [01:57:56] Art Bell:  
-Okay, but I understand at what level and how that communication occurs, or at least the electromagnetic portion of it. I understand the physics of how that works. We don't begin to understand the physics of how the kind of cellular communication we were just talking about occurs. We don't even begin.
+Okay, but I understand at what level and how that communication occurs, or at least the electromagnetic portion of it. I understand the physics of how that works. We don't begin to understand the physics of how the kind of cellular communication we were just talking about occurs. We don't even begin to un-
 
 [01:58:15] Bruce Lipton:  
 We're beginning to do that now because we're beginning to realize the conventional medicine has been looking at molecules in a Newtonian fashion, like they're lock and key, like two chemicals come together like puzzle pieces.

@@ -2191,10 +2191,10 @@ It doesn't get any more important than that.
 Right? And so I think indeed that if you begin to look at these kinds of considerations and these kinds of concepts, then you may be able to revisit that in a real practical way. Certainly, as people develop within what you're talking about is just a natural consequence of moving from a normal individual to an adept.
 
 [02:14:29] Art Bell:  
-Just -
+Mm-hmm.
 
-[02:14:30] William A. Tiller:  
-All of these things are latent human capabilities.
+[02:14:29] William A. Tiller:  
+They just- all of these things are latent human capabilities.
 
 [02:14:34] Art Bell:  
 Got it. You've just got to know to grab them when they pass you by. On our international line, you're on the air with Professor Tiller. Good morning. Hello. Going once, going twice, gone. First-time caller line. You're on the air with Professor Tiller. Good morning.

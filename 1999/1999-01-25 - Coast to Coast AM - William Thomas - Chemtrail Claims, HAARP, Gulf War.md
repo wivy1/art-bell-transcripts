@@ -646,7 +646,7 @@ All right, thank you very much. And please contact William. William,
 I've heard of the white blood cell test, and I'm delighted to finally find a source for that information. Please get in touch with me right away, and I would like to get my hands on that tape very quickly. I have heard also of the explanation of the jellyfish being bombed off the coast. I don't think that's what's happening.
 
 [00:58:37] Art Bell:  
-Another, what would you blow? How could you blow up something big enough in the water to blow jellyfish in high into the atmosphere where they would be carried? I don't buy that one for two seconds.
+Another, what would you blow? How could you blow up something big enough in the water to blow jellyfish in high into the atmosphere where they would be carried? I don't buy that one for two seconds. I'm sorry.
 
 [00:58:51] William Thomas:  
 I think that's a bit farfetched. But the Air Force tried to float another explanation. Art, when this stuff appeared over Las Vegas last year, they said, "Oh, that's jet fuel." Sorry about that. Our planes were dumping it during a refueling. People have been suggesting to me that it's perhaps it's JP-8. This is a very toxic, even carcinogenic fuel, according to the Air Force itself, it's got something in it called ethylene dibromide, which irritates the eyes and skins, messes up the liver, lungs, and kidneys. It's very well documented. However, when jet fuel is sprayed at altitude, usually to lower landing weights for aircraft or in an emergency situation, it immediately atomizes to invisible mist at jet aircraft speeds and at high altitudes. So it is extremely unlikely that any jet fuel sprayed at altitude would reach the Earth in the manner being reported tonight.

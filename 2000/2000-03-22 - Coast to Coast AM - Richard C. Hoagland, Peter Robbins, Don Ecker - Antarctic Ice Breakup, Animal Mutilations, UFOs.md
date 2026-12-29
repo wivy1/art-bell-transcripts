@@ -401,7 +401,7 @@ All right, thank you so very much, and good night.
 Thank you, Art.
 
 [00:21:08] Art Bell:  
-Good night. All right, there you go from the NBC affiliate up in Bend, Oregon. Oh my. And oh, by the way, we just had a monstrous X-class flare, and it may be affecting some satellites. So there's more news breaking than we can handle all at once here. Are you on the internet? Well, all right, Richard. Thank you for being patient. I wanted to get that on here.
+Good night. All right, there you go from the NBC affiliate up in Bend, Oregon. Oh my. Hmm. And oh, by the way, we just had a monstrous X-class flare, and it may be affecting some satellites. So there's more news breaking than we can handle all at once here. Are you on the internet? Well, all right, Richard. Thank you for being patient. I wanted to get that on here.
 
 [00:21:42] Richard C. Hoagland:  
 That was fascinating. You know, really, a field report.

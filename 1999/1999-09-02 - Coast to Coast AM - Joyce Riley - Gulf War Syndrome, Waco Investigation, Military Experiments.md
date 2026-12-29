@@ -1944,7 +1944,13 @@ Well, I didn't see it myself, but I know I saw one something a little bit simila
 Well, one thing, sir, that the Mir station does not do is remain stationary. It's always going around.
 
 [03:00:04] Caller 22 (Steve):  
-Yeah. Mm-hmm. I just wanted to say last night was one of the best shows I've listened to in a long time. It sure kept me on the edge of my seat.
+Yeah.
+
+[03:00:04] Art Bell:  
+Mm-hmm.
+
+[03:00:05] Caller 22 (Steve):  
+I just wanted to say last night was one of the best shows I've listened to in a long time. It sure kept me on the edge of my seat.
 
 [03:00:10] Art Bell:  
 It kept me on the edge of my seat. I mean, I lived it with you. You lived it with me, as it happened. And I still am not sure what to make out of what occurred last night. There are varying stories around, as usual. You know, a meteor, space junk, a Russian space booster. But now the Australians say they have seen one as well during daylight hours. That'd be a hell of a booster. Now how do you see it during daylight hours, in Australia, and then it makes that much of a trip around the globe, and comes in from the north? Now let's see over the pole, I suppose, and then comes in over the north. But that's quite a trip. That's some re-entry. I don't know that I buy that. West of the Rockies, you're on the air. Hi.

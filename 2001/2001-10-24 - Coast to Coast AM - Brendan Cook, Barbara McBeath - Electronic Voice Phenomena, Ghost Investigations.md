@@ -2777,10 +2777,22 @@ Mm-hmm. I thank you for the call, and you call me again. We'll talk more about t
 Okay. Thank you.
 
 [02:38:09] Art Bell:  
-Right. Thank you very much. Eerie. Wild Card Line, you're on the air with GIS. Hello. Hello.
+Right. Thank you very much. Eerie. Wild Card Line, you're on the air with GIS.
+
+[02:38:17] Caller 17:  
+Hello.
+
+[02:38:17] Art Bell:  
+Hello.
 
 [02:38:18] Caller 17:  
-Yes, Art. Thank you for taking my call. Sure. Yeah, and you are still doing such a great job. I commend you.
+Yes, Art. Thank you for taking my call.
+
+[02:38:20] Art Bell:  
+Sure.
+
+[02:38:21] Caller 17:  
+Yeah, and you are still doing such a great job. I commend you.
 
 [02:38:24] Art Bell:  
 Thank you.

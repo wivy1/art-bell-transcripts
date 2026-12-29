@@ -89,10 +89,10 @@ Came up with some information. Right, and now you would like to see if there are
 Oh yes. Oh. regard to my flight, I know there were at least three guards upstairs and then other guards out in the field that saw UFOs. At the Echo Flight, there were also guards and maintenance personnel that saw UFOs over the Echo Flight launch facilities. And I have, to this date, been unable to locate any of those individuals. So, if there's anybody out there that was present on March 16, 1967, and saw UFOs over any of these facilities, at Malmstrom Air Force. At Malmstrom Air Force Base, I'd sure like to hear from them.
 
 [00:08:14] Linda Moulton Howe (recording):  
-And how should they contact you? They
+And how should they contact you?
 
 [00:08:17] Robert Salas (recording):  
-Can write to me, Robert Salas, S A L A S at P.O. Box five two seven two one, Bellevue, B E L L E V U E, Washington nine eight zero one five dash two seven two one.
+They can write to me, Robert Salas, S A L A S at P.O. Box five two seven two one, Bellevue, B E L L E V U E, Washington nine eight zero one five dash two seven two one.
 
 [00:08:35] Linda Moulton Howe:  
 Again, that's Robert Salas, post office box five two seven two one, Bellevue, Washington nine eight zero one five. Or you can contact me, Linda Moulton Howe, at post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine, or call my fax number at area code 215-491-9842. That's 215-491-9842.

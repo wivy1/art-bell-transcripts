@@ -353,7 +353,7 @@ I haven't tested that part yet. But I have given the chemists the formula on how
 Have you taken it?
 
 [00:31:34] Caller 5 (Dan):  
-No, I don't have any available yet. I just have.
+No, I don't have any available yet. I just have preliminary-
 
 [00:31:40] Art Bell:  
 Are you going to take it if you get it?

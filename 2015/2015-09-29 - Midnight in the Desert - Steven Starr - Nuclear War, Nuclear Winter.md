@@ -1274,10 +1274,10 @@ Yes. Thank you, Art, for doing this show tonight. This is Kevin in Colorado Spri
 Boy, that is you're right about that. It is the ultimate question, Professor.
 
 [02:12:21] Steven Starr:  
-Well, I maybe my solution is too simplistic. You know, on an individual level, I would recommend people to first consider joining. You know, look around and join an organization you feel comfortable with. I like the Nuclear Age Peace Foundation. You can join Physicians for Social Responsibility. You don't have to be a physician or a healthcare professional. There's international campaign to abolish nuclear weapons. I can a lot of really young people are really into that organization. That's a good start because you need to be a little bit educated on this. I
+Well, I maybe my solution is too simplistic. You know, on an individual level, I would recommend people to first consider joining. You know, look around and join an organization you feel comfortable with. I like the Nuclear Age Peace Foundation. You can join Physicians for Social Responsibility. You don't have to be a physician or a healthcare professional. There's International Campaign to Abolish Nuclear Weapons, ICAN. A lot of really young people are really into that organization. That's a good start because you need to be a little bit educated on this.
 
 [02:12:58] Art Bell:  
-Don't think your solution is too simplistic. I just think that I'm sorry to say, but I think it's dated.
+I don't think your solution is too simplistic. I just think that I'm sorry to say, but I think it's dated.
 
 [02:13:05] Steven Starr:  
 Right. Well, you have to do more than just write letters and join organizations. That's the first step. But I think it's time for you know we what gets attention these days. You have to do something. You know, you have to. So there used to be protests and even those. But when we had 1 million people in Washington D.C. in 1982, but that was back when we had more of an educated Public, I, you know, I'm not sure if we have time to educate the whole public about this, but it's my hope that at least pressure can be brought upon the leadership to, because, you know, it's, I consider it a form of criminal negligence on the part of leaders if they know about this danger and they refuse to act on it. They turn their heads. You know, it's more convenient to keep your nuclear weapons than it is to discuss the fact that they can destroy human existence.

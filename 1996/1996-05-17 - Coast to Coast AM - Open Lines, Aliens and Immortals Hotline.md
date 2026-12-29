@@ -559,7 +559,13 @@ Scary dude, actually.
 Well, some of the things he said was very frightening, yeah.
 
 [00:39:40] Art Bell:  
-Yes. Mm-hmm. A lot of people. It's interesting who listened Dreamland on a regular basis? Sort of take it in stride, or you know, it's food for thought, or whatever. But a lot of people faxed me after Ghost Wolf, and said that guy scared the hell out of me.
+Yes. Mm-hmm. A lot of people, it's interesting, who listen to Dreamland on a regular basis
+
+[00:39:47] Caller 8 (Christy):  
+Uh-huh.
+
+[00:39:49] Art Bell:  
+Sort of take it in stride, or you know, it's food for thought, or whatever. But a lot of people faxed me after Ghost Wolf, and said that guy scared the hell out of me.
 
 [00:39:57] Caller 8 (Christy):  
 Really?

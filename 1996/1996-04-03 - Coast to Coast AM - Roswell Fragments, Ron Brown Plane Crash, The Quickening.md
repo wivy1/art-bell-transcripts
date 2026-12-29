@@ -1348,10 +1348,16 @@ Are you going to build a large model of this?
 We do not have the funds right now. The the problem.
 
 [01:37:58] Art Bell:  
-I need to put you in touch with Madman Marcum.
+I need to put you in touch with Madman Marcum. He-
 
 [01:38:01] Caller 20 (Scott):  
-I you know I heard about him for the first time tonight on your show. Oh, you did nothing. I know nothing about him essentially.
+I, you know, I heard about him for the first time tonight on your show, and I-
+
+[01:38:05] Art Bell:  
+Oh, you did?
+
+[01:38:05] Caller 20 (Scott):  
+Nothing. I know nothing about him essentially.
 
 [01:38:08] Art Bell:  
 We are going to do another interview with Madman Marcum, and it sounds like you should be in on it. Now, are you at all concerned about the effects? Should you make a large craft, the biological effects of all this electromagnetic activity?
@@ -1359,8 +1365,11 @@ We are going to do another interview with Madman Marcum, and it sounds like you 
 [01:38:24] Caller 20 (Scott):  
 That's my problem right now.
 
+[01:38:26] Art Bell:  
+Uh-huh.
+
 [01:38:26] Caller 20 (Scott):  
-Huh. That that's what I'm currently working on, and another problem, for that matter, is that I don't have really a scientific background.
+That, that's what I'm currently working on, and another problem, for that matter, is that I don't have really a scientific background.
 
 [01:38:36] Art Bell:  
 Well, if you were to get the larger model working, would you take a flight in it, or would you you and your wife both take a flight in it?
@@ -1452,8 +1461,23 @@ On the bodies of all the gray gray skin, large eyed aliens.
 [01:40:05] Caller 20 (Scott):  
 Well, I don't believe in that actually.
 
+[01:40:08] Art Bell:  
+Uh-huh.
+
 [01:40:09] Caller 20 (Scott):  
-Huh. But well, what I have is very believable. And I thought with all your coverage of the Richard C. Hoagland stuff.
+But, uh-
+
+[01:40:11] Art Bell:  
+Well, that-
+
+[01:40:11] Caller 20 (Scott):  
+What I have is very believable.
+
+[01:40:14] Art Bell:  
+Hmm.
+
+[01:40:15] Caller 20 (Scott):  
+And I thought with all your coverage of the Richard Hoagland stuff.
 
 [01:40:19] Art Bell:  
 Oh no! Listen, I'm really fascinated. Is an intense magnetic field created?

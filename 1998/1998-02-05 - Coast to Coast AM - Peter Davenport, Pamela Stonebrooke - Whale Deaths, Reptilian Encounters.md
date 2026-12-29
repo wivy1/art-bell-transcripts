@@ -2108,13 +2108,19 @@ Let her rip.
 Listen up.
 
 [02:01:03] Art Bell:  
-What the hell? It's a blues. Ah, not an alien! Oh, Pamela, that's a
+What the hell? It's a blues. Ah, not an alien! Oh, Pamela, that's, uh-
 
-[02:01:59] Pamela Stonebrooke:  
-Rock.
+[02:01:58] Pamela Stonebrooke:  
+It rocks.
 
 [02:01:59] Art Bell:  
-I almost thought first it sounded like the blues, you know. Rock, but it's just like you were screaming that out.
+I almost thought first it sounded like the blues, you know.
+
+[02:02:01] Pamela Stonebrooke:  
+It rocks.
+
+[02:02:02] Art Bell:  
+But it's just like you were screaming that out.
 
 [02:02:04] Pamela Stonebrooke:  
 Oh yeah, baby!

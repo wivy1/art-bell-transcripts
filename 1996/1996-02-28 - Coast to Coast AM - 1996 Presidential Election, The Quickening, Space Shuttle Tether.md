@@ -2482,13 +2482,25 @@ they were going to tap into ionospheric power.
 In some manner, I'm not entirely sure how exactly, but yeah, I did hear that mentioned on the NASA channel in one of the
 
 [02:19:21] Art Bell:  
-Actually, sir, that's not quite right, and I believe that the real intent of the experiment was to have a satellite in a slightly different orbit, and create tension, which they thought they could control, and then take advantage of the albeit small amount, but sufficient amount they felt of friction, to charge the rope. Let me tell you how this works, okay. For example, I have a very large antenna here, because I've got property and I live out in the country. I'm a ham radio operator, and I have a very large antenna. I have a tower, and then I have a wire antenna that extends on either side of that tower about 190 feet out. That's a lot of wire, and it's bare copper. And let me tell you something: when we get a wind storm here, I can take my antenna out of what's called antenna tuner, if I have the guts, and I can draw an arc about an inch long, a nice blue arc about an inch long, between that and ground, and that is electricity that's being generated, as the wind whips past the copper, charging, the particles, and that results in a tremendous voltage, and the experiment they were doing in space, to level with you here, is very much along those lines. They were going to use a little bit of drag to create a great deal of voltage, and it was a good idea, and the experiment frankly needs to be repeated, until they figure it out and get it right. So the people that are calling up and saying NASA is a big waste of money, just don't know what they're talking about. It was a good experiment. It was a fine idea, and I hope they don't give up just because the American public doesn't understand the science behind it and thinks it's all a bunch of waste of money. It is not. If we do not move forward, if mankind—I'm getting very serious with you—does not move forward and discover new things and new ways, then we are going to slide into the sea of mediocrity and isolationism. And no, that is not a crack at Pat. First-time caller line, you're on the air. Is this Bob? Hello, Bob.
+Actually, sir, that's not quite right, and I believe that the real intent of the experiment was to have a satellite in a slightly different orbit, and create tension, which they thought they could control, and then take advantage of the albeit small amount, but sufficient amount they felt of friction, to charge the rope. Let me tell you how this works, okay. For example, I have a very large antenna here, because I've got property and I live out in the country. I'm a ham radio operator, and I have a very large antenna. I have a tower, and then I have a wire antenna that extends on either side of that tower about 190 feet out. That's a lot of wire, and it's bare copper. And let me tell you something: when we get a wind storm here, I can take my antenna out of what's called antenna tuner, if I have the guts, and I can draw an arc about an inch long, a nice blue arc about an inch long, between that and ground, and that is electricity that's being generated, as the wind whips past the copper, charging, the particles, and that results in a tremendous voltage, and the experiment they were doing in space, to level with you here, is very much along those lines. They were going to use a little bit of drag to create a great deal of voltage, and it was a good idea, and the experiment frankly needs to be repeated, until they figure it out and get it right. So the people that are calling up and saying NASA is a big waste of money, just don't know what they're talking about. It was a good experiment. It was a fine idea, and I hope they don't give up just because the American public doesn't understand the science behind it and thinks it's all a bunch of waste of money. It is not. If we do not move forward, if mankind—I'm getting very serious with you—does not move forward and discover new things and new ways, then we are going to slide into the sea of mediocrity and isolationism. And no, that is not a crack at Pat. First-time caller line, you're on the air.
+
+[02:21:55] Caller 32 (Pete):  
+Is Bob?
+
+[02:21:57] Art Bell:  
+Hello, Bob?
 
 [02:21:58] Caller 32 (Pete):  
 Yeah.
 
-[02:21:58] Art Bell:  
-Turn your radio off, Bob. Bob, Bob, turn your radio off.
+[02:21:59] Art Bell:  
+Turn your radio - Bob.
+
+[02:22:00] Caller 32 (Pete):  
+Is this Art?
+
+[02:22:01] Art Bell:  
+Bob, Bob, turn your radio off.
 
 [02:22:03] Caller 32 (Pete):  
 Oh, just a minute.
@@ -2973,10 +2985,10 @@ No, I can't.
 You can't? Okay.
 
 [02:45:33] Art Bell:  
-Well, I appreciate it. Something that secret, you know. You want to see me turned into dust? No,
+Well, I appreciate it. Something that secret, you know. You want to see me turned into dust?
 
 [02:45:42] Caller 41 (Wally):  
-We already had Ash Wednesday last week.
+No, we already had Ash Wednesday last week.
 
 [02:45:44] Art Bell:  
 That's right. You did.

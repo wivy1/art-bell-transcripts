@@ -754,14 +754,23 @@ Tell them what happened. Go ahead, tell them.
 [00:49:00] Mel Waters:  
 Well, what happened with the property?
 
-[00:49:03] Mel Waters:  
-Well, yeah, I mean, okay, we'll give you the nickel tour, as it were.
+[00:49:03] Art Bell:  
+Well, yeah, I mean, you, you had a-
+
+[00:49:04] Mel Waters:  
+Okay, we'll give you the nickel tour, as it were.
 
 [00:49:06] Art Bell:  
 Thank you, thank you, good.
 
 [00:49:07] Mel Waters:  
-Okay, basically this was back in '97, so this was 5 years ago, almost. Yes. That I sent a fax to the show here, and basically I described what I had done about this hole and how I lowered some fishing line into it because, quite frankly, for years and years and years and years and years, people were dumping stuff into the holes. I'm talking refrigerators. I'm talking dead animals. My favorite thing to toss in there was TV picture tubes. But no matter what we tossed in there, we never heard anything hit bottom.
+Okay, basically this was back in '97, so this was 5 years ago, almost.
+
+[00:49:13] Art Bell:  
+Yeah. Yes.
+
+[00:49:14] Mel Waters:  
+That I sent a fax to the show here, and basically I described what I had done about this hole and how I lowered some fishing line into it because, quite frankly, for years and years and years and years and years, people were dumping stuff into the holes. I'm talking refrigerators. I'm talking dead animals. My favorite thing to toss in there was TV picture tubes. But no matter what we tossed in there, we never heard anything hit bottom.
 
 [00:49:45] Art Bell:  
 Let me stop you for just one second, Mel. Do you have a Bible?
@@ -2636,7 +2645,13 @@ Now that apparently is not going to happen because of subsequent events.
 Oh, I've got another place to go now.
 
 [02:02:05] Art Bell:  
-Would you really want? Yes. Would you really want to be, I suppose-
+Would you really want-
+
+[02:02:06] Mel Waters:  
+That, uh-
+
+[02:02:07] Art Bell:  
+Yes. Would you really want to be, I suppose-
 
 [02:02:13] Mel Waters:  
 When I'm gone?

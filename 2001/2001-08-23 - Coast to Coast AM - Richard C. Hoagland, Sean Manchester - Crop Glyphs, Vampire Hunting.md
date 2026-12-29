@@ -404,7 +404,7 @@ I'm melodramatic.
 I'm just laying out the facts, Jack. I didn't make this stuff up. But if you're in England, 6,000 miles away,
 
 [00:19:57] Art Bell:  
-Why England, Richard?
+Why England, Richard? Why England?
 
 [00:19:58] Richard C. Hoagland:  
 Well, that gets into- All right. Let me do a little speculating here. All right, our thesis from the time I really got into the Mars business and looked at the face and all the linkages and everything is that there was a terrestrial connection. And I've said on your show and many others that we now think, after 20 years of doing this, we've been at this for two decades, that the Martians were us. That whatever Cydonia is trying to say, it's about the human species, about us. And the latest picture from Malin, the dual half, you know, hominid kitty, hominid face, that is again saying something provocative about us and our condition here on planet Earth. Now we have a crop glyph. Two of them appear in a field, right across from a very sophisticated radio facility, which is dedicated to radio communication. In fact, it is run by the Radio Communications Research Unit of Britain.

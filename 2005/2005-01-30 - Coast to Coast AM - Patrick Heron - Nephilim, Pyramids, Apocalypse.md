@@ -1793,7 +1793,13 @@ But many people, like the last caller said, many people know many truths, and yo
 Yeah, but I know. But I mean, look at what the Roman Catholic Church did to Christians for a couple of centuries in the Inquisitions. I mean, the original people that went to America on the Mayflower, the reason they went there was to escape persecution by their own governments because of their religious beliefs. You see, we're always looking at people, but what you've got to do is look behind the people and look at the spiritual realities, the invisible spiritual realities. There is a devil. There is a lot of evil spirits, and they hate.
 
 [02:50:24] Caller 18 (Leah):  
-But I don't believe there's a devil. A lot of people don't believe there's a devil.
+But I don't believe there's a devil.
+
+[02:50:24] Patrick Heron:  
+Their whole job is to kill.
+
+[02:50:25] Caller 18 (Leah):  
+A lot of people don't believe there's a devil.
 
 [02:50:27] Patrick Heron:  
 Well, look around you.

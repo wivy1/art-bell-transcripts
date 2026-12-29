@@ -2378,7 +2378,13 @@ I'm not saying vampires are evil. They live a different.
 Well, I'm sure from your point of view, you wouldn't believe that, of course.
 
 [02:22:16] Caller 20:  
-You know, of course, he did many wonderful things, but he lived a certain lifestyle. And that lifestyle, it has been perverted. That's what I'm trying to say. They know what's happening in this world. They know where the human race is headed, they don't care.
+You know, of course, he did many wonderful things, but he lived a certain lifestyle. And that lifestyle, it has been perverted. That's what I'm trying to say. They know what's happening in this world. They know where the human race is headed.
+
+[02:22:31] Art Bell:  
+So your in-
+
+[02:22:31] Caller 20:  
+They don't care.
 
 [02:22:32] Art Bell:  
 Your intent then was to

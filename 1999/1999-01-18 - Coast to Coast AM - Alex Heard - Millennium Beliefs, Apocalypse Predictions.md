@@ -1862,7 +1862,7 @@ Yeah.
 What about it?
 
 [01:32:44] Caller 3 (Lloyd Van Zant):  
-Do you remember that? Okay. Well, anyways, okay. In that same night, I was watching that meteor shower.
+Do you remember that? Okay. Well, anyways, okay. That same night, I was watching that meteor shower.
 
 [01:32:51] Art Bell:  
 Yes.

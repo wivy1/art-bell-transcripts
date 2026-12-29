@@ -194,7 +194,7 @@ Yeah, we need to really put a question mark around this hoax business because, a
 Yeah, it's all up there on the website. And strangely, people are blaming- some people are blaming you and even me for perpetrating this hoax, when clearly the evidence is very concrete.
 
 [00:10:12] Richard C. Hoagland:  
-Well, let's start with some specifics. Earlier this week, a couple days ago, there was a very enterprising - I use that term advisedly - individual from North Carolina who sent us, you, trail of numbers, the headers on these various messages and websites.
+Well, let's start with some specifics. Earlier this week, a couple days ago, there was a very enterprising - I use that term advisedly - individual from North Carolina who sent us, you and Keith, a fax claiming he had found a trail of numbers, the headers on these various messages and websites.
 
 [00:10:35] Art Bell:  
 Yes.

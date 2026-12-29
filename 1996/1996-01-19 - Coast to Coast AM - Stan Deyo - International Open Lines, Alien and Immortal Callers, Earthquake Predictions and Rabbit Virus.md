@@ -3774,7 +3774,16 @@ See, that's very sad.
 It is very sad. I agree, but I don't. I don't know. It's very hard to see those people die. So I just try and avoid that. But it's very interesting to try and learn. I mean, the way things are revolving, the quickening, as you put it, I listen to your show quite often. It's so apparent. I don't know what's going to happen. I feel that.
 
 [03:04:08] Art Bell:  
-Well, it would certainly be more apparent to you than it would to me. I've had a short span to look at it.
+Well, it would certainly be more apparent to you than it would to me.
+
+[03:04:11] Caller 32 (Gabriella):  
+Yes. Oh yes.
+
+[03:04:11] Art Bell:  
+I've had a very short span to look at it.
+
+[03:04:12] Caller 32 (Gabriella):  
+Yes.
 
 [03:04:13] Caller 32 (Gabriella):  
 Yes, it's very apparent to me, and I feel that I've been put here for some reason to-I don't know-to aid that or to stop it. I hope it's revealed to me whoever did this to me. I don't know if it's a god or or what, but-

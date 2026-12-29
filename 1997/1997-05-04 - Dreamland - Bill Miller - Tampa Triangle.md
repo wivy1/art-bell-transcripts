@@ -713,7 +713,13 @@ That's right, and I'm familiar with his story. That's absolutely right. German s
 Would make sense,
 
 [00:49:20] Bill Miller:  
-Right? It came to the surface, and this just happens to be it was Halloween night in 1942, and it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
+Right? It came to the surface, and this just happens to be it was Halloween night in 1942.
+
+[00:49:28] Art Bell:  
+Figures.
+
+[00:49:28] Bill Miller:  
+And it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
 
 [00:49:53] Art Bell:  
 Of course.
@@ -764,7 +770,10 @@ Oh,
 So they were tanned. So then he moved forward into the next compartment and finally into the control room. And yes, you're right; those remains were just skeletonized. But he said it was a very eerie thing. Anyway, he went on to search through the submarine, and there wasn't really anything worth taking or having.
 
 [00:52:13] Art Bell:  
-Yeah, I'd have been out of there when I saw the tanned sailors, submariners. Creepy, creepy stuff.
+Yeah, I'd have been out of there when I saw the tanned sailors, submariners.
+
+[00:52:19] Bill Miller:  
+Creepy, creepy stuff.
 
 [00:52:21] Art Bell:  
 Blew me! I would have been out of there.
@@ -841,10 +850,16 @@ Wow. All right, what's on there?
 Well, we've got some excerpts from the book, a little bit of discussion from me. So there's some interesting things in there. There's also some of the artwork from the cover. We got a killer cover, and you can also order the book through the website.
 
 [00:57:41] Art Bell:  
-All right, is that
+All right, is that-
 
 [00:57:42] Bill Miller:  
-You are the king of websites? I looked in my web browser for the top websites, and Art Bell is number one with a bullet.
+But you are the king of websites. I looked in my web browser for the top websites, and-
+
+[00:57:46] Art Bell:  
+Uh-huh.
+
+[00:57:46] Bill Miller:  
+Art Bell is number one with a bullet.
 
 [00:57:49] Art Bell:  
 Thank you. Is that a backslash or a forward slash?

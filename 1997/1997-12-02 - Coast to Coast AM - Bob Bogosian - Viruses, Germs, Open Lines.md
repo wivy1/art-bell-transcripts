@@ -156,13 +156,31 @@ Yep.
 But I, you know, I figure, you know, if the world was really going to come to an end, that you know, he would try to make it as cheap as possible.
 
 [00:17:12] Art Bell:  
-Well, there's a million ways that you could look at it. In other words, he needs the money to go and do what he's going to do. Yeah, and he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars' worth of courses anymore. So, who knows? Yeah, you know the answer for you personally. What if you don't think it's a good deal? Don't buy it.
+Well, there's a million ways that you could look at it. In other words, he needs the money to go and do what he's going to do. Yeah, and he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars' worth of courses anymore. So, who knows?
 
-[00:17:49] Caller 2 (John):  
+[00:17:43] Caller 2 (John):  
+Yeah.
+
+[00:17:44] Art Bell:  
+You know the answer for you personally?
+
+[00:17:46] Caller 2 (John):  
+What?
+
+[00:17:46] Art Bell:  
+If you don't think it's a good deal?
+
+[00:17:48] Caller 2 (John):  
+Don't buy it.
+
+[00:17:49] Art Bell:  
 You got it.
 
+[00:17:50] Caller 2 (John):  
+That's right.
+
 [00:17:51] Art Bell:  
-That's right. Caveat emptor, or something like that. Buyer beware.
+Caveat emptor, or something like that. Buyer beware.
 
 [00:17:55] Caller 2 (John):  
 Uh-huh.

@@ -287,7 +287,13 @@ Yeah, well, ah, she looked like a queen in a sailor's dream,
 And it's about you know there's some infidelity going on, and you don't want it to happen because it's making you feel bad, and you know that it's going on, and you're I guess issuing, you know, a warning to just to stay out of my territory to someone.
 
 [00:24:05] Art Bell:  
-Oh, that's very clear. Actually, picking up the you know without picking up a gun and going and shooting somebody,
+Oh, that's very clear.
+
+[00:24:06] Gordon Lightfoot:  
+Without actually picking up the- you know-
+
+[00:24:13] Art Bell:  
+Without picking up a gun and going and shooting somebody, you mean?
 
 [00:24:16] Gordon Lightfoot:  
 Picking up the gun and going after him. You know.

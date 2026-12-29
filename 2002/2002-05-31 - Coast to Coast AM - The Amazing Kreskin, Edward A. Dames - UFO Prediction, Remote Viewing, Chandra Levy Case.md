@@ -1174,10 +1174,10 @@ Right,
 And this particular student, Brent Miller, the guy's a genius. He sketched the entire situation, the block and tackle, the water, and all that. And where many other students have sketched similar things, he was able to analyze his own work and say, "This is how it was done." And then I went back and double checked it before I did your show because I don't want to make any more mistakes on the Art Bell show.
 
 [01:27:33] Art Bell:  
-Well, that's pretty wild, Ed. That is pretty wild, and you
+Well, that's pretty wild, Ed. That is pretty wild, and you know-
 
-[01:27:37] Edward A. Dames:  
-Know it is wild.
+[01:27:38] Edward A. Dames:  
+Oh, it is wild.
 
 [01:27:39] Art Bell:  
 And and you know it really does seem possible that's way it could have been done. I never thought about it.

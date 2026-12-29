@@ -375,10 +375,16 @@ Yes, sir.
 [00:42:50] Nicholas J. Begich:  
 There's been four, or actually three, magnetic shifts in the last say 80,000 years. You know, at one point the magnetic north was sitting somewhere in the Yukon about 80,000 years ago.
 
-It shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
+It shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location.
+
+[00:43:16] Art Bell:  
+How-
+
+[00:43:16] Nicholas J. Begich:  
+So what all caused that is, you know, subject to some speculation.
 
 [00:43:19] Art Bell:  
-Going to ask you: Does that mean, Doctor, in your opinion, best guess that magma is moving under the Earth, or does it mean an iron core? Latest theory is somehow shifting, or what do you think might be going on to shift the magnetic poles? How can it happen?
+Okay, I was going to ask you: Does that mean, Doctor, in your opinion, best guess that magma is moving under the Earth, or does it mean an iron core? Latest theory is somehow shifting, or what do you think might be going on to shift the magnetic poles? How can it happen?
 
 [00:43:33] Nicholas J. Begich:  
 It could be both of those factors, combination of those factors, as well as there's been some speculation that a lining up of planetary bodies creates a resonance effect in terms of gravity waves. I mean, there's lots of different speculation, but the fact is, it does happen. Now the question becomes: When you look around the planet today, you can. Everyone knows the planet is releasing a lot of energy right now in the form of earthquakes, weather patterns are disruptive. It's not just the United States; it's all over the planet.

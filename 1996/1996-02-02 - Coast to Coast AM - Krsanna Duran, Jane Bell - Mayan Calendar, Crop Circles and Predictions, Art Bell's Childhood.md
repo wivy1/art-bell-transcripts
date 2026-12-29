@@ -2431,10 +2431,10 @@ All right, stay right where you are in cold, frigid Lincoln. The whole country's
 Here again, I am along with Ma Bell, who's here from Long Island, New York. It's great to have my mom here, and it is your opportunity to ask her a question. I was really joking. You can ask her anything you want. We are continuing to say hello to people on video, and they're continuing to say hello to us, and it is working like a bandit, it would seem. So back to it we go. Let's see where shall we go? Wildcard line, you're on the air with Ma Bell. Hello.
 
 [02:22:18] Caller 26:  
-Hello, ma'am.
+Hello, ma'am. How are you?
 
 [02:22:20] Jane Bell:  
-How are you? Hi.
+Hi.
 
 [02:22:21] Caller 26:  
 I'm calling from Springfield, Illinois, home of a balmy negative 22 degrees.

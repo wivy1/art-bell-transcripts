@@ -1669,10 +1669,10 @@ My. This is a true story.
 That was brush. My brush was immortal. Primed in, yeah, very true story.
 
 [01:45:07] Art Bell:  
-Yeah, you'd have
+Yeah, you'd have been immortal.
 
-[01:45:07] Caller 32 (Cy):  
-Been. Story I've told a million times. In fact, now one guy was pretty close. It was the first FM station in Bakersfield. It was KIFM. It was pretty much the first. The first station. It was the first back in '67. You didn't have you. You didn't have much AOL in those days.
+[01:45:08] Caller 32 (Cy):  
+Story I've told a million times. In fact, now one guy was pretty close. It was the first FM station in Bakersfield. It was KIFM. It was pretty much the first. The first station. It was the first back in '67. You didn't have you. You didn't have much AOL in those days.
 
 [01:45:24] Art Bell:  
 Man, that must have been a really a big temptation. I mean, there were a lot of good-looking women around, Charlie, and there was a lot going on-sex, drugs, and rock and roll, as you said. But well, you know what? You better go back and thank your mama.

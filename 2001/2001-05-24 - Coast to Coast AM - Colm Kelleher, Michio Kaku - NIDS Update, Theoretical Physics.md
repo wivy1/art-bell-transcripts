@@ -107,7 +107,13 @@ Yeah, well, you know, we're just children, you know, children on a scale of civi
 Yes. Okay, Harry, push the button. Boom. Fascinating. First-time caller line. You're on the air with Professor Kaku. Hi.
 
 [00:08:55] Caller 2:  
-Hello. Hello. Hi. I have a question going back to some of the stuff you were talking about earlier, that might be up because of Sally.
+Hello.
+
+[00:08:56] Art Bell:  
+Hello.
+
+[00:08:57] Caller 2:  
+Hi. I have a question going back to some of the stuff you were talking about earlier that might be up you guys' alley.
 
 [00:09:02] Art Bell:  
 All right, where are you?

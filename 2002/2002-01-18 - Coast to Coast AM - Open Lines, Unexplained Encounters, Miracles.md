@@ -1600,10 +1600,16 @@ Well, if you look up this information, Therp Beam, it's related to something in 
 All right, so you want to know what that would be, right?
 
 [01:50:54] Caller 29 (Jerry):  
-Yeah, I'd like to explain another couple. Therp Beam.
+Yeah, I'd like to explain another couple-
 
-[01:50:57] Art Bell:  
-All right, all right, all right. Hold on. All right. We'll break here and come back to you. One reaction might be, Therp beam, huh? One reaction might be that it wasn't a dream, but it's really a repressed memory. Think about it.
+[01:50:56] Art Bell:  
+Therp Beam. All right, all right, all right. Hold on.
+
+[01:50:59] Caller 29 (Jerry):  
+Right.
+
+[01:50:59] Art Bell:  
+We'll break here and come back to you. One reaction might be, Therp beam, huh? One reaction might be that it wasn't a dream, but it's really a repressed memory. Think about it.
 
 [01:54:09] Art Bell:  
 Anything your little heart desires tonight. Totally open lines Friday night, Saturday morning, the beginning of the weekend. Want to remind everybody that I'm going to be gone on Monday, but on Monday we're going to do a replay of the entire Mel's Hole saga. And if you've never heard this, trust me when I tell you, this is one you're not going to want to miss. That's coming up Monday right here.

@@ -38,10 +38,10 @@ Let's see. The last one, just prior to my retirement, '91, I cannot talk about. 
 When
 
 [00:06:38] Edward A. Dames:  
-When you orchestrate the successful penetration of those targets, that is facilities, programs, people, those kinds
+When you orchestrate the successful penetration of those targets, that is facilities, programs, people, those kinds of-
 
 [00:06:45] Art Bell:  
-Of. When you say select targets, you mean you were the guy who decided where the important defense facilities were, how many megatons would be placed on it, that sort of thing.
+When you say select targets, you mean you were the guy who decided where the important defense facilities were, how many megatons would be placed on it, that sort of thing.
 
 [00:06:56] Edward A. Dames:  
 No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I organized teams and infrastructures to deal and adjudicate the problem.

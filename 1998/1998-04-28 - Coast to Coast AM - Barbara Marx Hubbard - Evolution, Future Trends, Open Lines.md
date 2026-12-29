@@ -340,8 +340,8 @@ Now, what's happening?
 [00:36:43] Art Bell:  
 You know, in China, they would have lopped your head
 
-[00:36:47] Barbara Marx Hubbard:  
-This is my theory here, that as we are going to live longer lives and have fewer children, that energy of procreation and reproduction is moving in women towards the energy of self-expression, life purpose, meaningful work, and I say we're moving from procreation to co-creation.
+[00:36:46] Barbara Marx Hubbard:  
+What's happening- this is my theory here, that as we are going to live longer lives and have fewer children, that energy of procreation and reproduction is moving in women towards the energy of self-expression, life purpose, meaningful work, and I say we're moving from procreation to co-creation.
 
 [00:37:10] Art Bell:  
 All right. Well, try. Why don't you try that speech out at the Vatican?
