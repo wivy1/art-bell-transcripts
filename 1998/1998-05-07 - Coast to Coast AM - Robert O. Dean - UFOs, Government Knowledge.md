@@ -302,10 +302,10 @@ There's a list called the UFO Public Nuisance Hall of Fame, and they pretty much
 Oh, who cares?
 
 [00:32:35] Caller 3 (Tim):  
-Well, but you know. Yeah,
+Well, but you know.
 
 [00:32:37] Art Bell:  
-I know all about it. Who? You know, my response is, who cares? I certainly don't.
+Yeah, I know all about it. Who? You know, my response is, who cares? I certainly don't.
 
 [00:32:43] Caller 3 (Tim):  
 Well, I know. I thought that too, but at the same time, though.
@@ -452,7 +452,19 @@ Creation in progress.
 That's right. Somebody last night suggested that it may be that this one it has been decided by the creator has not worked out right, and so he's in effect reformatting.
 
 [00:37:29] Caller 4 (Steve):  
-Well, let's hope we can do something about that. Thank you. One quick question. Yes, yes. Do you have night vision goggles?
+Well, let's hope we can do something about that.
+
+[00:37:32] Art Bell:  
+Thank you.
+
+[00:37:32] Caller 4 (Steve):  
+One quick question for you.
+
+[00:37:33] Art Bell:  
+Yes, yes.
+
+[00:37:34] Caller 4 (Steve):  
+Do you have night vision goggles?
 
 [00:37:35] Art Bell:  
 Oh, well, no, I have. Yes, that's correct.
@@ -527,7 +539,13 @@ Yes.
 And Pahrump came up.
 
 [00:39:29] Art Bell:  
-Yes, the Pahrump pond fish, I think they call it. Yeah. That's right, the Pahrump pond fish, and I was shocked to read the story because it is a specialty item of my wife's, and we've been eating Pahrump pond fish now oh, at least once a week for oh, but a year, and so I had a sudden crush of guilt last night.
+Yes, the Pahrump pond fish, I think they call it.
+
+[00:39:33] Caller 5:  
+Yeah.
+
+[00:39:35] Art Bell:  
+That's right, the Pahrump pond fish, and I was shocked to read the story because it is a specialty item of my wife's, and we've been eating Pahrump pond fish now oh, at least once a week for oh, but a year, and so I had a sudden crush of guilt last night.
 
 [00:39:52] Caller 5:  
 Man,
@@ -1964,7 +1982,19 @@ I commend him for that.
 And not many people know that, but there it is. That's the story. Now, if you imagine that I am an operative or I am a, I'm being used in some way, then you could easily, and I have from time to time wondered, if Mr. Bigelow is not the one who sat me down and told me the facts of life.
 
 [02:12:38] Robert O. Dean:  
-Well, he's a very bright man. I have great respect for him. Yeah. I don't hold his money against him.
+Well, he's a very bright man. I have-
+
+[02:12:41] Art Bell:  
+Oh yes.
+
+[02:12:42] Robert O. Dean:  
+Great respect for him.
+
+[02:12:43] Art Bell:  
+Yeah.
+
+[02:12:43] Robert O. Dean:  
+I don't hold his money against him.
 
 [02:12:45] Art Bell:  
 No.

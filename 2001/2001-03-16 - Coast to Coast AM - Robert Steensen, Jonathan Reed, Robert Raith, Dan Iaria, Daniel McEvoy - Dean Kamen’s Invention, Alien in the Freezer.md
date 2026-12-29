@@ -191,7 +191,7 @@ Right.
 He's a total height of maybe about 3 feet off the ground, next to President Clinton, and it's perfectly balanced. And as long as those servos are turning, he's going to stay balanced. I was sort of wondering what would happen if the batteries died, but it's pretty. I'd like to see that. But anyway, this is a medical device, and he's known. Mr. Dean Kamen is known, and he did receive a 2000 National Medal of Technology Award for inventions for medical technologies for worldwide. And that's what the President Clinton and that caption there underneath the President Clinton. It actually says that he received that National Medal of Technology.
 
 [00:41:08] Art Bell:  
-All right, I'm unable to get in my own website right now for some reason. It's probably getting slam dunked, and we've got about a We've got more bandwidth than anybody should ever have, and it's still getting slammed on right now. So, Robert, do you think that when you roll over the statements that have been made by some CEOs, very important people who have seen it, which is what I presume that we're looking at in this photo, that those statements hold up? That communities, I think it was said, would be built around it. Others have said it'll revolutionize society. Certainly for the handicapped, I guess this would be a complete revolution, wouldn't it?
+All right, I'm unable to get in my own website right now for some reason. It's probably getting slam dunked, and we've got about a- We've got more bandwidth than anybody should ever have, and it's still getting slam dunked right now. So, Robert, do you think that when you roll over the statements that have been made by some CEOs, very important people who have seen it, which is what I presume that we're looking at in this photo, that those statements hold up? That communities, I think it was said, would be built around it. Others have said it'll revolutionize society. Certainly for the handicapped, I guess this would be a complete revolution, wouldn't it?
 
 [00:41:52] Robert Steensen:  
 Absolutely, yeah. There's many principles applications that you could use this for. The military could use it, and you know about remote vehicles on Mars. This would be pretty good for that as well.
@@ -523,8 +523,11 @@ Okay, here we go.
 [00:58:58] Dean Kamen (recording):  
 Interface was made to be as close to human as possible, which is, you know, walking is a controlled fall. That's what makes humans so unique. We use the dynamic instability to our advantage, so that if I were to fall forward, I could say hello, and if I lean back, I'll back up. But this machine is very anthropomorphic in lots of ways, and it gives people the capacity to do things that you take very much for granted.
 
-[00:59:30] Art Bell:  
-There you go. All right. Now we also have a photograph of IT or Ginger, and the photograph was located on a web page, hiding in plain sight. It actually was on the web, folks. The photograph shows Dean Kamen sitting on this device, which is, you tell us, Robert, the same device as-
+[00:59:31] Robert Steensen:  
+There you go.
+
+[00:59:32] Art Bell:  
+All right. Now we also have a photograph of IT or Ginger, and the photograph was located on a web page, hiding in plain sight. It actually was on the web, folks. The photograph shows Dean Kamen sitting on this device, which is, you tell us, Robert, the same device as-
 
 [00:59:52] Robert Steensen:  
 It was. What he called Ginger, in his own words, he said, "This is Ginger," and its official name, though, was actually the name just to tease people, Ginger, but its real name is called the iBOT Transporter.
@@ -2462,7 +2465,13 @@ All right.
 I'm sorry.
 
 [03:17:29] Art Bell:  
-All right. Well, then, listen. This is all really, really good. I understand why you can't reveal anything that you've learned, and for what reasons other than what you're telling us right now. But what you could do is to sign a statement. You could go and get a notary. You know, actually type up your statement and take it to a notary and get it signed. Are you comfortable enough with what you've learned to do that?
+All right. Well, then, listen. This is
+
+[03:17:30] Daniel McEvoy:  
+Yeah.
+
+[03:17:31] Art Bell:  
+all really, really good. I understand why you can't reveal anything that you've learned, and for what reasons other than what you're telling us right now. But what you could do is to sign a statement. You could go and get a notary. You know, actually type up your statement and take it to a notary and get it signed. Are you comfortable enough with what you've learned to do that?
 
 [03:17:56] Daniel McEvoy:  
 Absolutely. I'd do it tomorrow.

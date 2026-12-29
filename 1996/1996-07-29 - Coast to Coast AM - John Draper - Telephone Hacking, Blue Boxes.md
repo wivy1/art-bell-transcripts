@@ -3937,11 +3937,17 @@ Uh-huh. That's right. The our government has encryption is classified as a weapo
 [02:23:12] Art Bell:  
 Do they have varying? Do they have varying degrees of safety. That's really the question.
 
-[02:23:17] Caller 21 (Mark):  
+[02:23:17] John Draper:  
 Yeah, the earlier versions of PGP I would trust more because I would tend to believe they would probably be using the idea cipher method, which was developed in Europe. I would have much more trust in that.
 
 [02:23:30] Art Bell:  
-What you're really saying, when you read between these lines, you're saying that the later versions of PGP, in your opinion, might have been designed to seem safe. Yeah. All right. You're going to love this call, Captain. West of the Rockies, you're on the air with Captain Crunch. Who is this, please?
+What you're really saying, when you read between these lines, you're saying that the later versions of PGP, in your opinion, might have been designed to seem safe.
+
+[02:23:41] John Draper:  
+Yeah.
+
+[02:23:43] Art Bell:  
+All right. You're going to love this call, Captain. West of the Rockies, you're on the air with Captain Crunch. Who is this, please?
 
 [02:23:51] Caller 22 (Seven):  
 This is Seven.
@@ -5787,40 +5793,46 @@ Yes. How do you feel about the legislation pending about computer or internet in
 [03:15:35] Art Bell:  
 Information flow. Oh yeah. In other words, the internet. Remember the they were threatening to, in effect, censor the internet.
 
-[03:15:46] Caller 45:  
-Oh yeah, yeah, the the the yeah. I mean, I'm kind of glad the bill got shot, you know, got shot down. I mean, that. I mean, the internet is. I mean, how can you police it? Come on, you can't.
+[03:15:46] John Draper:  
+Oh yeah, yeah, the the the yeah. I mean, I'm kind of glad the bill got shot, you know, got shot down. I mean, that. I mean, the internet is. I mean, how can you police it? Come on!
 
-[03:16:04] Art Bell:  
-You can't, and it would have been fun to watch them try. Yeah. Have the bill passed? I mean, it's just really a tangled.
+[03:16:03] Art Bell:  
+You can't. You can't, and it would have been fun to watch them try,
 
-[03:16:11] Caller 45:  
+[03:16:08] John Draper:  
+Yeah.
+
+[03:16:08] Art Bell:  
+had the bill passed. I mean, it's just really a tangled.
+
+[03:16:11] John Draper:  
 I think that with the software programs out there now that prevent children getting access to certain web pages is the way to go. To prevent that.
 
 [03:16:22] Art Bell:  
 Sure, it's really the only way. It's called personal responsibility.
 
-[03:16:26] Caller 45:  
+[03:16:26] John Draper:  
 Yeah, exactly, and it should start in the home and with the family, and nowhere else.
 
 [03:16:31] Art Bell:  
 Well, that's right. Listen, um, let-
 
-[03:16:33] Caller 45:  
+[03:16:33] John Draper:  
 I have a question for you, Art.
 
 [03:16:35] Art Bell:  
 All right.
 
-[03:16:35] Caller 45:  
+[03:16:35] John Draper:  
 What station in the Bay Area carries the program?
 
-[03:16:44] Art Bell:  
+[03:16:39] Art Bell:  
 KSFO in San Francisco.
 
-[03:16:44] Caller 45:  
+[03:16:41] John Draper:  
 Oh, yeah. Okay, 560.
 
-[03:16:45] Art Bell:  
+[03:16:43] Art Bell:  
 Yeah, 560 in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.artbell.com, and the captain's is give it to him, Captain.
 
 [03:17:03] John Draper:  

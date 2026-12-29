@@ -62,7 +62,13 @@ Oh, that's one of the things he just signed.
 No, no, you can't, modify the Constitution with presidential signature, my friend. You didn't know that? Well, takes a lot to modify the-
 
 [00:04:30] Caller 1 (Scott):  
-I know. I just got this email today, and I think I sent it your way. And another thing, Gary North is talking about have a lot of cash on hand. Yeah. Now, after all this goes down, I would imagine the computers will go down. Wouldn't that also kill our monetary system?
+I know. I just got this email today, and I think I sent it your way. And another thing, Gary North is talking about have a lot of cash on hand.
+
+[00:04:40] Art Bell:  
+Yeah.
+
+[00:04:40] Caller 1 (Scott):  
+Now, after all this goes down, I would imagine the computers will go down. Wouldn't that also kill our monetary system?
 
 [00:04:48] Art Bell:  
 That's his point, sir.
@@ -860,7 +866,13 @@ Correct. Unless something went wrong and we had to use our own judgment. Well, o
 Right.
 
 [00:50:32] Al Bielek:  
-So we decided, sort of intuitively, both of us, let's get out of here. We'll jump overboard and swim ashore. I might add at this point, the reading on board the ship was rather clear. I won't say crystal clear. There was some haze in the atmosphere, but you could see the ship, you could see the railing, but you could see nothing whatever beyond the railing. I do. Solid gray fog.
+So we decided, sort of intuitively, both of us, let's get out of here. We'll jump overboard and swim ashore. I might add at this point, the reading on board the ship was rather clear. I won't say crystal clear. There was some haze in the atmosphere, but you could see the ship, you could see the railing, but you could see nothing whatever beyond the railing.
+
+[00:50:55] Art Bell:  
+I do.
+
+[00:50:55] Al Bielek:  
+Solid gray fog.
 
 [00:50:56] Art Bell:  
 So there was no way in hell to shut it off.
@@ -890,13 +902,25 @@ Well, it takes several minutes for the effect to build up to the point where the
 Okay, so the two of you then saw this going on and said, "The hell with this! Let's go overboard."
 
 [00:51:39] Al Bielek:  
-Right. Exactly. So we jumped overboard, both of us, and to hit the water and swim ashore. Right. Well, we never hit the water.
+Right. Exactly. So we jumped overboard, both of us, and to hit the water and swim ashore.
+
+[00:51:47] Art Bell:  
+Right.
+
+[00:51:48] Al Bielek:  
+Well, we never hit the water.
 
 [00:51:50] Art Bell:  
 What happened?
 
 [00:51:50] Al Bielek:  
-Started falling. We felt the sensation was very much like we were falling down an elevator shaft that had no bottom. Oh. Yeah, rather sickening feeling.
+Started falling. We felt the sensation was very much like we were falling down an elevator shaft that had no bottom.
+
+[00:51:58] Art Bell:  
+Oh.
+
+[00:51:59] Al Bielek:  
+Yeah, rather sickening feeling.
 
 [00:52:01] Art Bell:  
 Oh, I wouldn't like that at all.
@@ -944,7 +968,13 @@ Correct. And he then introduces himself. Turns to General, I've been waiting for
 So then, yeah, obviously by then you're beginning to catch on, I guess.
 
 [00:55:59] Al Bielek:  
-We're beginning to catch on. There was something drastically wrong. No. Back to him. We talk with him some more, and then he puts it on. He says, "We've got a very serious problem here." I said, "Okay, what?" He says, "You came from the Eldridge here. We don't really know how you got here." But that the Eldridge is no longer in the harbor. That it's in hyperspace, and that it's creating this artificial bubble called hyperspace. And our technician will understand what I'm talking about. And it's growing, and we don't know how big it will grow. He says we got to shut that equipment off. He says we can't do it from here. He says we can shut our system down. He says it's apparent to us that the two systems locked up, hyperspace, and pulled the Eldridge out into hyperspace. And this bubble is growing, and we don't know how big it'll get or how long this system may run before it breaks down. He says you got to go back there and shut off the equipment. I says oh that's great. We don't know how we got here, and how are we going to get back there?
+We're beginning to catch on. There was something drastically wrong.
+
+[00:56:02] Art Bell:  
+Now-
+
+[00:56:02] Al Bielek:  
+We go back to him. We talk with him some more, and then he puts it on. He says, "We've got a very serious problem here." I said, "Okay, what?" He says, "You came from the Eldridge here. We don't really know how you got here." But that the Eldridge is no longer in the harbor. That it's in hyperspace, and that it's creating this artificial bubble called hyperspace. And our technician will understand what I'm talking about. And it's growing, and we don't know how big it will grow. He says we got to shut that equipment off. He says we can't do it from here. He says we can shut our system down. He says it's apparent to us that the two systems locked up, hyperspace, and pulled the Eldridge out into hyperspace. And this bubble is growing, and we don't know how big it'll get or how long this system may run before it breaks down. He says you got to go back there and shut off the equipment. I says oh that's great. We don't know how we got here, and how are we going to get back there?
 
 [00:56:54] Art Bell:  
 Of course.
@@ -1031,7 +1061,13 @@ Well, this is one of the problems we've tried to figure out since. What happened
 Wait a minute, hold it. You're telling me your brother was buried, except for his head and shoulders into the steel.
 
 [01:04:52] Al Bielek:  
-Yes. Except for his head and shoulders. Oh. He was in the steel. He was dying, but he was also crying at the same time. So I went over to him to try and comfort him. I knew it was hopeless. So did Duncan. Duncan looked at this whole scenario, seeing sailors who were obviously out of their minds milling around on deck. Some of them were wavering in and out of reality. And he headed for the railing and looked at me like, "Will, aren't you coming along?"
+Yes. Except for his head and shoulders.
+
+[01:04:55] Art Bell:  
+Oh.
+
+[01:04:56] Al Bielek:  
+He was in the steel. He was dying, but he was also crying at the same time. So I went over to him to try and comfort him. I knew it was hopeless. So did Duncan. Duncan looked at this whole scenario, seeing sailors who were obviously out of their minds milling around on deck. Some of them were wavering in and out of reality. And he headed for the railing and looked at me like, "Will, aren't you coming along?"
 
 [01:05:23] Art Bell:  
 You know, is it possible? I have a question. The field collapsed erratically, and no doubt not evenly at all. And so,
@@ -1580,7 +1616,13 @@ Carl Allen, also known as Carlos Allende, was a curious figure. This story is de
 A marked-up copy?
 
 [01:38:24] Caller 9 (Eric):  
-Yes. Well, I mean, not like you know something random, but I mean, multicolored and detailed margin marginalia. I've got you. And such. And amongst, and it was allegedly sent by this Carl Allen. Sometimes he called himself Carlos Allende. And among other things in that book was the story of the Philadelphia Experiment. He claimed to be a crew member on this on the ship on one of the experiments, anyway. Right. And you know he.
+Yes. Well, I mean, not like you know something random, but I mean, multicolored and detailed margin marginalia.
+
+[01:38:32] Art Bell:  
+I've got you.
+
+[01:38:33] Caller 9 (Eric):  
+And, and such. And amongst, and it was allegedly sent by this Carl Allen. Sometimes he called himself Carlos Allende. And among other things in that book was the story of the Philadelphia Experiment. He claimed to be a crew member on this on the ship on one of the experiments, anyway. Right. And you know he.
 
 [01:38:56] Art Bell:  
 And so you wanted to know if he had ever heard or knows anything about this?
@@ -2297,7 +2339,25 @@ I would not imagine you would,
 And we may never. And I have to be frank with our listeners. I'm going to play some audio cuts here in the course of this program tonight. I hope that will give our listeners a very good feeling for the quality of data we have on this case. It is very good. It comes from multiple sources, seemingly independent sources. And I just have to say that my gut instincts tell me that this is a very interesting case. There's a great deal more investigation that has to be done. Of course, we don't yet know for sure, but the facts.
 
 [02:09:35] Art Bell:  
-All right, now let's see if I've got it straight. The object went north to south across the state of Washington. Yes. With a stop on the way, actually two stops on the way, change direction twice, and did all this in the course of a minute.
+All right, now let's see if I've got it straight. The object went north to south across the state of Washington.
+
+[02:09:42] Peter Davenport:  
+Yes.
+
+[02:09:42] Art Bell:  
+With a stop on the way.
+
+[02:09:44] Peter Davenport:  
+Actually two.
+
+[02:09:45] Art Bell:  
+Actually two stops on the way.
+
+[02:09:48] Peter Davenport:  
+Changed direction twice.
+
+[02:09:51] Art Bell:  
+And did all this in the course of a minute or two?
 
 [02:09:54] Peter Davenport:  
 Where, yes, change directions was seen to come down vertically, possibly vertically through solid overcast, about 20 miles north of Seattle. Although that's not entirely clear quite yet.

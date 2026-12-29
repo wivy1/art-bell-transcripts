@@ -737,7 +737,13 @@ Well, I am aware.
 They say it was built. They say it was built, Ed, and they say they tell the public now to test propagation conditions and to possibly map underground tunnels and bunkers. Is that what it's for?
 
 [00:57:17] Edward A. Dames:  
-Yes. They're telling the truth. Yes, I would not lie. If I have to, if I will say I don't know to avoid talking about classified information. But I'm not going to lie.
+Yes.
+
+[00:57:18] Art Bell:  
+They're telling the truth.
+
+[00:57:19] Edward A. Dames:  
+Yes. I would not lie. If I have to, if I- I will say "I don't know" to avoid talking about classified information. But I'm not going to lie.
 
 [00:57:34] Art Bell:  
 Okay. So, should we need not be particularly concerned about HAARP?
@@ -1163,7 +1169,7 @@ In terms of radians.
 Yes, sir.
 
 [01:21:43] Edward A. Dames:  
-Downward as well as-
+Downward as well as upward?
 
 [01:21:46] Art Bell:  
 It's hard to for me to judge. I'm not the expert in this, Ed.

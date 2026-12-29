@@ -728,10 +728,16 @@ Mrs. Grissom.
 Well, what happened on Apollo 1 is a totally different discussion, and to bring it in as this show did, and make overtones that Grissom died because he was murdered because he was going to blow the whistle on the fake Apollo program, no, I think, and I said it on your show before Betty Grissom and her son said it, that we have evidence, independent evidence, that yes, the astronauts were murdered, they were killed, but not to keep them from telling anything, but to kill the entire Apollo program. There were forces in this country at that point that didn't want us to go to the moon and didn't want to have the possibility of the confirmation with astronauts of what was photographed there by the surveyors and by the lunar orbiters, and they were trying to kill the entire Apollo program, and they came within a whisker of doing it.
 
 [00:34:33] Art Bell:  
-All right, but Richard, in a way, you're putting forth your conspiracy theory, and complaining about their conspiracy theory,
+All right, but Richard, in a way, you're putting forth your conspiracy theory, and
+
+[00:34:39] Richard C. Hoagland:  
+Of course!
+
+[00:34:39] Art Bell:  
+and complaining about their conspiracy theory,
 
 [00:34:42] Richard C. Hoagland:  
-Yeah, but
+Yeah, but which is simpler?
 
 [00:34:42] Art Bell:  
 But agreeing with them in substance.

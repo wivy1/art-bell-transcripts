@@ -439,7 +439,13 @@ Going to the vet in the morning.
 Yeah. And my family has mice living around our house.
 
 [00:49:56] Art Bell:  
-Mice. Mice. Well, then you need a cat living under your house.
+Mice?
+
+[00:49:57] Caller 6 (Shannon):  
+Mice.
+
+[00:49:58] Art Bell:  
+Well, then you need a cat living under your house.
 
 [00:50:00] Caller 6 (Shannon):  
 Well, we have four cats, but they're living right next to where the dog we have lives, and so the cats won't go in there and get the mice.
@@ -641,7 +647,13 @@ No, no, I'm not that dumb. I ran a bulletin board. I ran one for years. I know w
 Oh, I see.
 
 [01:13:20] Art Bell:  
-There's a man across town, very nice guy here in town in Brum, who is running it. Okay. It's a multi-node system. It's really hot stuff.
+There's a man across town, very nice guy here in town in Pahrump, who is running it.
+
+[01:13:26] Caller 9 (Paul):  
+Uh-huh.
+
+[01:13:26] Art Bell:  
+It's a multi-node system. It's really hot stuff.
 
 [01:13:29] Caller 9 (Paul):  
 I see. Yeah, I just called up to make you aware too that there's like a chat group on the internet. Also, that you know the people are pretty much discussing you on there.
@@ -1895,10 +1907,10 @@ So tell me, Charlie, now the president is in a bit of a pickle here, and what do
 [02:48:42] Caller 25 (Charlie Liberal):  
 Well, the politically correct thing to do would be to keep it open, and, but the morally correct thing to do would be simply to, to - you know something? You could close all these military bases and use that money, because if you're going to use -
 
-I'll tell you what. If I were to call your show and say, "You know what? We need some make-work programs like like Franklin Roosevelt had just putting people to work and just paying them money," if I called and said that, you'd be the first person to disagree with me and yet a lot of these unnecessary bases that's exactly what that is, exactly what it is. And so if you're going to do that, why not just take the money and say-
+I'll tell you what. If I were to call your show and say, "You know what? We need some make-work programs like like Franklin Roosevelt had just putting people to work and just paying them money," if I called and said that, you'd be the first person to disagree with me and yet a lot of these unnecessary bases that's exactly what that is, exactly what it is. And so if you're going to do that, why not just take the money and say, give it to some-
 
 [02:49:17] Art Bell:  
-All right, so then - all right, all right, you've drawn it out. Well then, will the president do the political thing or the morally correct thing, Charles, in your opinion?
+All right, all right, so then - all right, all right, you've drawn it out. Well then, will the president do the political thing or the morally correct thing, Charles, in your opinion?
 
 [02:49:25] Caller 25 (Charlie Liberal):  
 I think, well, he didn't get where he was today being - there's a lot of - being morally correct. There's a lot of morally correct guys that are sitting on their butt unemployed right now.
@@ -2629,7 +2641,7 @@ Yeah, I did. That's right.
 A guy named Palmer.
 
 [03:40:33] Art Bell:  
-No, I did a one night interview,
+No, I did a one night interview, yes.
 
 [03:40:35] Caller 33 (Dave):  
 And he he somewhat verified.

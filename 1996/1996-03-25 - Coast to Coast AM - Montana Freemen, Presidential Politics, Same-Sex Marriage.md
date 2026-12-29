@@ -647,10 +647,10 @@ What do you think it is?
 I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is kind of wearing thin. You know, I mean, used out. So that it-
 
 [01:10:13] Art Bell:  
-Well, you know, we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God.
+Well, you know, we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God, or-
 
 [01:10:39] Caller 11:  
-Well, there's not really nothing you can attribute to the poisons in the environment. I don't really can't think can explain the drop in the sperm count.
+Well, there's n-really nothing you can attribute to, uh, you can't-uh, poisons in the environment. I don't really can't think can explain the drop in the sperm count.
 
 [01:10:46] Art Bell:  
 Not yet.

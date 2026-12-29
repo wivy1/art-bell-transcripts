@@ -1360,13 +1360,22 @@ Very quickly, here's my problem. It's that on the one hand, in the short term, i
 Yep.
 
 [01:14:08] Art Bell:  
-You know, people with cash are going to get what they want for some period of time. If this goes six months, then the only currency out there is food and guns.
+You know, people with cash are going to get what they want for some period of time. If this goes six months,
+
+[01:14:16] Lia Marie Danks:  
+Mm-hmm.
+
+[01:14:16] Art Bell:  
+then the only currency out there is food and guns.
 
 [01:14:18] Lia Marie Danks:  
-And open pollinated seeds.
+Mm-hmm. And open pollinated seeds.
 
 [01:14:22] Art Bell:  
-Open pollinated seeds.
+Open pollinated seeds?
+
+[01:14:24] Lia Marie Danks:  
+Mm-hmm.
 
 [01:14:26] Lia Marie Danks:  
 My personal opinion, and it's just an opinion, is that someday they will be worth their weight in gold, because hybrid seeds cannot be saved from season to season, and breed true. Open pollinated or heirloom seeds are the old seeds that haven't, you know, been bred into hybrids.
@@ -1591,7 +1600,13 @@ I that's true.
 And people who don't don't have any business fooling with them.
 
 [01:24:10] Art Bell:  
-Yeah, ought not be. I saw some coverage on CNN of apparently the Red Cross was all set to get involved in this preparedness thing, and then they found a web page that had links to groups that were talking about guns, and the Red Cross just pulled right out, wouldn't have anything to do with it. And you know, it's because that's not they say that's not what they're all about.
+Yeah, ought not be. I saw some coverage on CNN of apparently the Red Cross was all set to get involved in this preparedness thing,
+
+[01:24:20] Lia Marie Danks:  
+Yeah.
+
+[01:24:21] Art Bell:  
+and then they found a web page that had links to groups that were talking about guns, and the Red Cross just pulled right out, wouldn't have anything to do with it. And you know, it's because that's not they say that's not what they're all about.
 
 [01:24:37] Lia Marie Danks:  
 Right.
@@ -2664,7 +2679,13 @@ Yeah, no problem.
 I'm going to put it on my update page. It was a good analysis of the problems in the communications.
 
 [02:13:12] Caller 11 (Rob Allen):  
-Yeah, there's the problem with the communications industry isn't so much just like a total failure, like a power outage. I mean, there are backup systems, electrical, and so forth. The problem is that there's so many small components that will have small failures that compounds and compounds and compounds until you get a large failure. I don't know if you've ever been in a an area like in the Midwest where you'll have power outages or you'll have you know weather emergencies and you get a lot of times even all circuits are busy on those phone systems.
+Yeah, there's the problem with the communications industry isn't so much just like a total failure, like a power outage. I mean, there are backup systems, electrical, and so forth. The problem is that there's so many small components that will have small failures
+
+[02:13:33] Art Bell:  
+Yes.
+
+[02:13:34] Caller 11 (Rob Allen):  
+that that compounds and compounds and compounds until you get a large failure. I don't know if you've ever been in a an area like in the Midwest where you'll have power outages or you'll have you know weather emergencies and you get a lot of times even all circuits are busy on those phone systems.
 
 [02:13:51] Art Bell:  
 Boy, I'm getting that a lot lately, actually.

@@ -2097,7 +2097,19 @@ That's right. You know, when talking about time travel, I was reading a I want t
 Right,
 
 [01:46:05] Caller 10:  
-And the element of for whatever it was would would enable him to be able to go back into the past. And the whole hint of the story about the dead past is, you know, he said, "When is the dead past? You know, a thousand years ago, a hundred years ago, yesterday. How about one second ago?" And the reason why the government wanted to keep development from him because if he could view the dead past of one second ago, aren't you actually just looking at the present? And in this machine, he was able to be able to go to anybody, you know, go anywhere and see anything he wanted to. But therefore, you know, you let the Pandora out of his box by allowing him to be able to see anybody's recent past, if you will.
+And the element of for whatever it was would would enable him to be able to go back into the past.
+
+[01:46:09] Art Bell:  
+Uh-huh.
+
+[01:46:10] Caller 10:  
+And the whole hint of the story about the dead past is, you know, he said, "When is the dead past? You know, a thousand years ago, a hundred years ago,
+
+[01:46:18] Art Bell:  
+Mm-hmm.
+
+[01:46:18] Caller 10:  
+Yesterday. How about one second ago?" And the reason why the government wanted to keep development from him because if he could view the dead past of one second ago, aren't you actually just looking at the present? And in this machine, he was able to be able to go to anybody, you know, go anywhere and see anything he wanted to. But therefore, you know, you let the Pandora out of his box by allowing him to be able to see anybody's recent past, if you will.
 
 [01:46:49] Art Bell:  
 Well, let me tell you a couple of things. Doctor Bell said that did ring true. One was he said he got to the future, but only microseconds. And when he got far enough into the future with the crude machine he had, there was absolutely nothing because nothing had occurred yet. And I found that intriguing. And he also made reference to what you just said: the dead past. It is there, but it's dead. The only thing that's really occurring is now, as we create it. We leave a trail behind, like a comet, and that is a past. But it can't be lived in the way you can live in this one. And there is no future until we create it. Very, very interesting.
@@ -2235,9 +2247,15 @@ I think Steven Gibbs's claim is much more fascinating than so far. And so far, e
 Right?
 
 [01:58:24] Caller 12 (J.J.):  
-They kind of point fingers in the direction that Steven Gibbs's claim How he claims the machine works. I agree. All of that.
+They kind of point fingers in the direction that Steven Gibbs's claim- how he claims the machine works.
 
-[01:58:34] Art Bell:  
+[01:58:30] Art Bell:  
+I agree.
+
+[01:58:31] Caller 12 (J.J.):  
+All of that.
+
+[01:58:32] Art Bell:  
 I agree. I mean, they all seem to be moving in the same kind of direction. Definitely.
 
 [01:58:39] Caller 12 (J.J.):  
@@ -2631,7 +2649,19 @@ You know, I've got the survey for Rochester, and we've been number one for a lon
 Yeah, with the stuff you do, I don't know what I would want to change up there.
 
 [02:10:27] Art Bell:  
-Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay? And that means they get to run their commercials, and we run ours, and everybody's happy, and they don't have to pay us. The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person, is not of interest to these radio stations, except for one thing. They pay up to up to $1 million a year. So obviously, if a radio station gets offered $1 million a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
+Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay?
+
+[02:10:46] Caller 16:  
+Right.
+
+[02:10:47] Art Bell:  
+And that means they get to run their commercials, and we run ours, and everybody's happy, and they don't have to pay us.
+
+[02:10:55] Caller 16:  
+Mm-hmm.
+
+[02:10:56] Art Bell:  
+The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person, is not of interest to these radio stations, except for one thing. They pay up to up to $1 million a year. So obviously, if a radio station gets offered $1 million a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
 
 [02:11:47] Caller 16:  
 Well, the story on this one is that the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty thousand waters, and they've got, they have, or it's pending. You know, beginning of WHAM in Rochester,

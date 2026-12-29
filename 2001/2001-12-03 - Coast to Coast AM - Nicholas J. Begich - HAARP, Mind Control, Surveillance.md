@@ -619,7 +619,19 @@ Oh yeah.
 If you go back to '79, well, I didn't have that. I didn't research that enough. But if you go back to another 11 years, you go back to 1968.
 
 [00:40:59] Art Bell:  
-Uh huh. Vietnam. That's right. And oh no, you know, I'm sure you heard my comments. I've been watching it all my life, and I think there is an absolute relationship.
+Uh huh.
+
+[00:40:59] Caller 12 (Steve):  
+Vietnam.
+
+[00:41:00] Art Bell:  
+That's right.
+
+[00:41:01] Caller 12 (Steve):  
+And-
+
+[00:41:02] Art Bell:  
+Oh no, you know, I'm sure you heard my comments. I've been watching it all my life, and I think there is an absolute relationship.
 
 [00:41:09] Caller 12 (Steve):  
 And it has to be all this energy coming from the sun. It we are electrical. You know. Our nerves work with electrical impulses.
@@ -873,7 +885,13 @@ So we can expect HAARP will probably get more money and more support, and they'l
 Absolutely. In fact, that's just a given. And you know, the way that the country is postured on this, which is kind of interesting, is they basically said, "Look, we're going to build the whole system, and when we're all done, we won't be in violation of the treaty unless we throw the switch." And you know, yeah, I know, I react the same way. It's like if the Chinese were saying that to us, we would not be standing still, nor have the Chinese nor the Russians. But you know, things are in flux right now. There's a lot of political trade-offs being orchestrated that maybe wouldn't have happened even a few months ago. So who knows? I mean, I personally think the missile defense system is going to go through. I don't have any doubt in my mind that the whatever problems the Russians have used to negotiate whatever it is they're looking for in life these days is going to happen, and we're going to see this thing advance. And I think the idea of international terrorism as a catalyst for a whole lot of change that is here to stay. And I think what we saw on September 11th is the first volley in a very long and drawn-out conflict that's going to create a much different world.
 
 [01:08:55] Art Bell:  
-Oh yes, one great defense against terror, of course, would be if you could read minds. Yeah. If you could read minds. Oh my! If you could read minds. Well, you know something about that, don't you?
+Oh yes, one great defense against terror, of course, would be if you could read minds.
+
+[01:09:02] Nicholas J. Begich:  
+Yeah.
+
+[01:09:02] Art Bell:  
+If you could read minds. Oh my! If you could read minds. Well, you know something about that, don't you?
 
 [01:09:09] Nicholas J. Begich:  
 Absolutely. In fact, again, you know, this whole idea of sort of looking at the human being as the prime driver in military operations. I think we all can understand that. And what's been, what's changed, and what's started showing up in the literature, even you know, a couple of decades ago, but more so recently, is this idea that attacking the human being, in a much more different way by affecting the brain itself. And this is the has resulted in numerous patents and technologies. But the latest is a couple of things that showed up again in military journals. One of them is the idea of being able to literally tell what emotional state or even specific thoughts an individual might have.
@@ -1211,7 +1229,13 @@ Yeah, and this is again, you know, it goes right back to what we were writing tw
 Well, there are many who believe that there is an intentional manipulation of events to bring about exactly this clamor, so that this technology can be implemented. Do you go that far?
 
 [01:50:21] Nicholas J. Begich:  
-Well, you know, I whether you know it's kind of the chicken and the egg equation. Yeah. I think people that are basically insecure and paranoid and militaries tend to be that way because that's kind of their job, I guess, in one sense.
+Well, you know, I whether you know it's kind of the chicken and the egg equation.
+
+[01:50:25] Art Bell:  
+Yeah.
+
+[01:50:25] Nicholas J. Begich:  
+You know, I think people that are basically insecure and paranoid and militaries tend to be that way because that's kind of their job, I guess, in one sense.
 
 [01:50:33] Art Bell:  
 It is sort of yes.

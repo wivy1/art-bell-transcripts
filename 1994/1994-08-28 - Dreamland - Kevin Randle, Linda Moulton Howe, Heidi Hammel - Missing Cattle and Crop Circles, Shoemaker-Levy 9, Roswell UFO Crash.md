@@ -1425,7 +1425,13 @@ So again, if you remember in the movie, this was Townsend telling Marcel what wa
 All right. Did his mental deterioration? Was there a deterioration?
 
 [01:44:25] Kevin Randle:  
-He the story is he committed suicide. That would suggest there was a mental deterioration, but we don't know what. We as laymen don't know exactly what caused that that deterioration.
+He- the story is he committed suicide.
+
+[01:44:28] Art Bell:  
+Yes.
+
+[01:44:28] Kevin Randle:  
+That would suggest there was a mental deterioration, but we don't know what. We as laymen don't know exactly what caused that that deterioration.
 
 [01:44:39] Art Bell:  
 All right. On the toll-free line, you're on the air with Kevin Randle. Hi.

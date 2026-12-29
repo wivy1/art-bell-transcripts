@@ -153,7 +153,13 @@ It is, and we're talking with Greg Williams, who was a prisoner of Al Qaeda for 
 By the way, we have a customer standing by on our "Let's Make a Deal" line. But right now, back to Greg. Greg, so you're prisoner of Al Qaeda. You didn't really know they were Al Qaeda. In fact, you didn't know who they were. All you had was bag on your head, and they took you on some journey?
 
 [00:24:46] Greg Williams:  
-Yeah, I you know I all I knew about the Philippines was about Marcos and the communist guerrillas, so I assumed these were either just bandits or you know communist guerrillas. They took us several hours over the oceans between the islands. Oh. Took us to the island of Basilan, which is one of the islands, home islands of the Abu Sayyaf. And.
+Yeah, I you know I all I knew about the Philippines was about Marcos and the communist guerrillas, so I assumed these were either just bandits or you know communist guerrillas. They took us several hours over the oceans between the islands.
+
+[00:25:02] Art Bell:  
+Oh.
+
+[00:25:02] Greg Williams:  
+And took us to the island of Basilan, which is one of the islands, home islands of the Abu Sayyaf. And.
 
 [00:25:09] Art Bell:  
 But I'm sure you didn't know that at the time what it was that is to say.

@@ -116,7 +116,13 @@ Definitely want to.
 And if there isn't something more, then I guess we won't care.
 
 [00:07:21] Joe Rogan:  
-Yeah, I mean, wanting to believe is critical. I mean, it's of course who wouldn't want a UFO to fly right over the White House lawn and everyone to watch it on television. I think it would be a huge, unique bonding experience for mankind if we really, really were visited. It's like that famous Ronald Reagan speech during the Cold War. How quickly we would abandon our differences with the Soviet Union if we were faced with a threat from another world.
+Yeah, I mean, wanting to believe is critical. I mean, it's of course who wouldn't want a UFO to fly right over the White House lawn and everyone to watch it on television. I think it would be a huge, unique bonding experience for mankind if we really, really were visited. It's like that famous Ronald Reagan speech during the Cold War.
+
+[00:07:39] Art Bell:  
+Sure.
+
+[00:07:39] Joe Rogan:  
+How quickly we would abandon our differences with the Soviet Union if we were faced with a threat from another world.
 
 [00:07:46] Art Bell:  
 And we would too.
@@ -269,7 +275,13 @@ So what they do is they use the root of one plant and the leaves of another plan
 Well, these ingenious people thousands of years ago figured out how to combine these two plants. It's really complicated process where they brew it up, and what they did is they created a slow release DMT trip. And it's not from the people. And again, this is I haven't had this experience, so I'm just relaying from people that have. It's not as intense, not as like not as it's the DMT flash that you get when you smoke it. You rarely reach that state, but you have this profound long-term experience that instead of taking 15 minutes, takes several hours.
 
 [00:22:31] Art Bell:  
-Wow! All right, let's move on to the totality of how do you feel about we're legalizing marijuana now here in my state, Nevada. You know, we've got medical marijuana at last. Other states are completely legalizing it. Where is it going in America eventually with drugs? I mean, our jails are full of people for drug violations of one sort or another. What do you think?
+Wow!
+
+[00:22:32] Joe Rogan:  
+Yeah.
+
+[00:22:32] Art Bell:  
+All right, let's move on to the totality of how do you feel about we're legalizing marijuana now here in my state, Nevada. You know, we've got medical marijuana at last. Other states are completely legalizing it. Where is it going in America eventually with drugs? I mean, our jails are full of people for drug violations of one sort or another. What do you think?
 
 [00:22:56] Joe Rogan:  
 Well, locking people up for experimenting with their consciousness is criminal. I really think that, and it's very contradictory when you look at all the drugs that are legal, really intense, powerful drugs that are easy to get. Anybody knows if you ever had a back injury, you can get OxyContin or all sorts of different painkillers like that. It's not hard to get. All you have to do is have a legit reason to have them.
@@ -675,7 +687,13 @@ Glad to be here. Joe, I have a UFC question for you. If you could answer that,
 Sure.
 
 [00:43:21] Caller 4 (Don):  
-A guy asked earlier about Ronda Rousey, and he got me wondering. You really you said it was really special being there, seeing her do that. Out of all the other fighters and fighters, you know fights you've seen, which ones felt the most supernatural? Like you were seeing something special. Other than her, what are the top guys that just you felt like you were seeing something epic?
+A guy asked earlier about Ronda Rousey, and he got me wondering. You really you said it was really special being there, seeing her do that.
+
+[00:43:29] Joe Rogan:  
+Yeah.
+
+[00:43:29] Caller 4 (Don):  
+Out of all the other fighters and fighters, you know fights you've seen, which ones felt the most supernatural? Like you were seeing something special. Other than her, what are the top guys that just you felt like you were seeing something epic?
 
 [00:43:42] Joe Rogan:  
 Well, I never got to see Fedor fight in his prime. I would have loved to see that, but I did get to see Anderson fight in his prime, and Anderson, Anderson Silva, who I think is the greatest of all time. I think he moved like a guy in a video game. He would do things that didn't seem real, like things that were from a movie. In his prime, when he was at the top, he was just spectacular. Like you, he would have what Lorenzo Fertitta, one of the owners of the UFC, always refers to as the Holy S moment, like that every great UFC has at least one holy S moment,

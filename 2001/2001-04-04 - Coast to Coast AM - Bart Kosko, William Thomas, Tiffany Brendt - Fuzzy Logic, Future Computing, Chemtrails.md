@@ -1163,10 +1163,16 @@ Ha! So how is it going to be profitable for scientists to be using organic mater
 Well, one thing is to boost that neural communication. The other thing is to assist it when it fails. Last year, for the first time, we implanted-I didn't-but scientists collectively, scientists implanted a neural-type chip into a blind person, back into the visual cortex, and a bunch of neurons. Each one could be on or off, and there's two to the n, a very big number of possible states. So this unsighted person suddenly has kind of see a grid of ones and zeros lighting up in front of them.
 
 [00:56:36] Art Bell:  
-I saw that. I saw that they actually showed what the blind person saw. Right.
+I- I saw that.
 
-[00:56:41] Bart Kosko:  
-Correct.
+[00:56:36] Bart Kosko:  
+That's the first step.
+
+[00:56:37] Art Bell:  
+I saw- they actually showed what the blind person saw.
+
+[00:56:40] Bart Kosko:  
+Right. Correct.
 
 [00:56:41] Art Bell:  
 Absolutely amazing.

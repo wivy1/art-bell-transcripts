@@ -89,7 +89,13 @@ Yes, it is. And I'd like to again take the opportunity to separate and make clea
 Please.
 
 [00:10:58] Joyce Riley:  
-Because we're now being faced with the misinformation that is creating, unfortunately, the problem of the disease here in the United States. Now, the chemical illness, first of all, is the one that the U.S. government, the Department of Defense, is wanting us to focus on. The chemical illness can be something such as oil well fires, the effects of that. It could be the pyridostigmine bromide, the pills that they took, nerve agent pills. It could be a result of the parathion or the D, the pesticides, organophosphates. Now, the chemical fires are one issue, and yes, I believe they're a problem, and yes, I believe it's very important. But it is not a problem that you bring home to your family. So, if you are exposed exposed to oil well fires or mustard gas or some type of nerve agent, you don't bring that home to your family and give it to your spouse via sex, etc.
+Because we're now being faced with the misinformation that is creating, unfortunately, the problem of the disease here in the United States. Now, the chemical illness, first of all, is the one that the U.S. government, the Department of Defense, is wanting us to focus on.
+
+[00:11:16] Art Bell:  
+Right.
+
+[00:11:17] Joyce Riley:  
+The chemical illness can be something such as oil well fires, the effects of that. It could be the pyridostigmine bromide, the pills that they took, nerve agent pills. It could be a result of the parathion or the D, the pesticides, organophosphates. Now, the chemical fires are one issue, and yes, I believe they're a problem, and yes, I believe it's very important. But it is not a problem that you bring home to your family. So, if you are exposed exposed to oil well fires or mustard gas or some type of nerve agent, you don't bring that home to your family and give it to your spouse via sex, etc.
 
 [00:11:52] Art Bell:  
 Precisely.
@@ -1014,7 +1020,13 @@ Mm-hmm.
 Okay.
 
 [01:44:16] Art Bell:  
-All right. All right. Thank you very much. Thank you, Joyce. I want to touch on one more quick thing here, and that is on the phone when we talked the other day. Very briefly, you said something that really, really caught my attention. Something about experimentation or a new bill that is going to allow experimentation on the American population.
+All right. All right, caller.
+
+[01:44:17] Caller 10 (Jeff):  
+Well, thank you very much.
+
+[01:44:18] Art Bell:  
+Thank you. Joyce, I want to touch on one more quick thing here, and that is on the phone when we talked the other day. Very briefly, you said something that really, really caught my attention. Something about experimentation or a new bill that is going to allow experimentation on the American population.
 
 [01:44:37] Joyce Riley:  
 That's correct, and those of you on the internet can get it. Let me give you the site for that.
@@ -1542,10 +1554,16 @@ And because I mean, she mentioned something that kind of really got my antennas 
 Yes.
 
 [02:25:43] Caller 23 (Gary):  
-And I've this has been remarked in a couple members of my family that you know my anger has-I mean, it's like, as they put it, my Bravo Sierra tolerance has gone way down. And did she? I mean, I-I don't show any other symptoms as far as I know,
+And I've this has been remarked in a couple members of my family that you know my anger has-I mean, it's like, as they put it, my Bravo Sierra tolerance has gone way down.
+
+[02:25:54] Art Bell:  
+Mm-hmm.
+
+[02:25:55] Caller 23 (Gary):  
+And did she? I mean, I-I don't show any other symptoms as far as I know, but-
 
 [02:26:01] Art Bell:  
-But no, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's 281-587-5437. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. 281-587-5437. First-time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
+No, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's 281-587-5437. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. 281-587-5437. First-time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
 
 [02:26:35] Caller 24:  
 Hello.
@@ -1608,7 +1626,13 @@ He told me that there definitely was biological weapons used in the Gulf War.
 Our side, their side, both?
 
 [02:28:03] Caller 24:  
-He didn't say. But he did say that they were definitely used, and he said that if I said anything and it got back to him, he would deny it.
+He didn't say.
+
+[02:28:05] Art Bell:  
+Mm-hmm.
+
+[02:28:05] Caller 24:  
+But he did say that they were definitely used, and he said that if I said anything and it got back to him, he would deny it.
 
 [02:28:12] Art Bell:  
 Well, fortunately, you've kept your mouth shut.

@@ -131,7 +131,13 @@ That's interesting.
 I thought so. I thought so. So, what do you think? Let's just. I mean, everybody has an opinion, like every other appendage, and so what's yours? You've looked into Y2K. What do you see?
 
 [00:06:47] Alex Heard:  
-Well, let me preface the answer by mentioning I haven't been at Wired very long. I've only been here a month, and I'm not a technology expert. So right now I'm in the same position as most people. I look to experts to guide my opinions on these things, and as you know, expert opinions are all over the map.
+Well, let me preface the answer by mentioning I haven't been at Wired very long. I've only been here a month, and I'm not a technology expert. So right now I'm in the same position as most people. I look to experts to guide my opinions on these things, and as you know,
+
+[00:07:05] Art Bell:  
+Yep.
+
+[00:07:05] Alex Heard:  
+Expert opinions are all over the map.
 
 [00:07:07] Art Bell:  
 I know.
@@ -3359,13 +3365,19 @@ Right. Would people, you know, will people's expectations about it create the
 The panic?
 
 [02:34:40] Alex Heard:  
-Worst?
+The worst?
 
 [02:34:40] Art Bell:  
 Yeah.
 
+[02:34:40] Alex Heard:  
+Right. That's-
+
+[02:34:40] Art Bell:  
+Absolutely.
+
 [02:34:41] Alex Heard:  
-Absolutely. That's always possible. I tend to think we're going to muddle through without major dramas and upheavals. But I couldn't really back that up. That's just the way I feel about it right now.
+That's always possible. I tend to think we're going to muddle through without major dramas and upheavals. But I couldn't really back that up. That's just the way I feel about it right now.
 
 [02:34:53] Art Bell:  
 Too bad Orson Welles is not still alive. Wildcard line, you're on the air with Alex Heard and Art Bell. Hi.

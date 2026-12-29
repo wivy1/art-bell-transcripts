@@ -1376,7 +1376,7 @@ Well, I think that we know. I can't spout the number right now, but we know that
 So, for all we know, there could be aquifers running under the surface of Mars still.
 
 [01:51:44] Anthony Rizzi:  
-Yeah, that's right, and these aquifers are not active anymore. We know that, in other words, coming to the surface, but they may be doing something underneath.
+Yeah, that's right. That's right, and these aquifers are not active anymore. We know that, in other words, coming to the surface, but they may be doing something underneath.
 
 [01:51:55] Art Bell:  
 Right.
@@ -1550,7 +1550,13 @@ A pretty big skeptic on just about everything in your field, and I guess that's 
 Yes.
 
 [02:02:51] Anthony Rizzi:  
-10\. Yes. This is all string theory, and this has to do with the trying to bring in these four, these five forces. If you count electricity and magnetism as separate forces, they've been unified so long people sometimes count them as one. But those five forces, then you end up introducing all kinds of other mathematical dimensions. Now I'm very interested in string theory, and I think that it's really the best bet that I know of right now that we have to unify the forces. And you know, the only caveat that I have is I want to wait and see. I don't think I don't see any particular reason why it has to be wrong. And as a matter of fact, I see lots of reasons why it gives insight into a lot of different things. So, but because of the fact that the theory itself is still being formed, and mathematically, I mean, and because of the fact that we're still looking for any of the predictions, the unique predictions it makes, outside of the fact that it seems to capture some aspects of these five forces, makes me just you know want to wait and see.
+10\.
+
+[02:02:52] Art Bell:  
+Yes.
+
+[02:02:52] Anthony Rizzi:  
+Yeah, this is all string theory, and this has to do with the trying to bring in these four, these five forces. If you count electricity and magnetism as separate forces, they've been unified so long people sometimes count them as one. But those five forces, then you end up introducing all kinds of other mathematical dimensions. Now I'm very interested in string theory, and I think that it's really the best bet that I know of right now that we have to unify the forces. And you know, the only caveat that I have is I want to wait and see. I don't think I don't see any particular reason why it has to be wrong. And as a matter of fact, I see lots of reasons why it gives insight into a lot of different things. So, but because of the fact that the theory itself is still being formed, and mathematically, I mean, and because of the fact that we're still looking for any of the predictions, the unique predictions it makes, outside of the fact that it seems to capture some aspects of these five forces, makes me just you know want to wait and see.
 
 [02:04:07] Art Bell:  
 Well, about certain things we have no choice but to wait and see.

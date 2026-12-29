@@ -1589,13 +1589,14 @@ Wait, the key point, my key gripe is, it's our money.
 [03:13:15] Art Bell:  
 I know,
 
+[03:13:15] Stephen Bassett:  
+Yeah.
+
 [03:13:15] Jim Marrs:  
-Yeah, yeah,
+It's my money.
 
 [03:13:16] Stephen Bassett:  
-And they have deep pockets.
-
-It happens to be.
+Yeah. And they have deep pockets. It happens to be our-
 
 [03:13:18] Jim Marrs:  
 They got deep pockets. To I'm trying to find out what the truth is, and they're trying to block it with my money.
@@ -1646,7 +1647,10 @@ That's right. Steve, this is nothing new. I've dealt with this my entire journal
 Well, this is something very.
 
 [03:16:59] Jim Marrs:  
-People who hung in there, and those are the people who I'd say, why aren't we doing a story on this? Why don't you proceed into this area? And you know what I got more often than not, I'm just riding it out to get my.
+People who hung in there, and those are the people who I'd say, why aren't we doing a story on this? Why don't you proceed into this area? And you know what I got more often than not? I'm just riding it out to get my- get my-
+
+[03:17:12] Stephen Bassett:  
+Get my pension.
 
 [03:17:13] Art Bell:  
 That's right. Well, look, even 60 Minutes, which used to be very hard-hitting, is now kind of cream puffy.

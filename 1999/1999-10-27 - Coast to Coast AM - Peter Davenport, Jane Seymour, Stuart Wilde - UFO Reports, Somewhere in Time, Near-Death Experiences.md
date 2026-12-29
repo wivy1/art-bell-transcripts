@@ -920,7 +920,13 @@ Yes,
 I couldn't move any further, and it took me three years to cover the last 20 yards, but in the end, I found I could lay at the bottom of the near-death tube in my mind's eye, and actually pull those transdimensional worlds to me. The tube has a bend in it. I don't know what effect, gravitational or spiritual or whatever.
 
 [01:27:14] Art Bell:  
-Just one thing, Stuart. Yep. You know, an awful lot of people die in their sleep.
+Just one thing, Stuart.
+
+[01:27:15] Stuart Wilde:  
+Yep.
+
+[01:27:16] Art Bell:  
+You know, an awful lot of people die in their sleep.
 
 [01:27:20] Stuart Wilde:  
 Yep.
@@ -1478,7 +1484,13 @@ Yeah, we've got links up to just about all your books.
 Yeah, but the Infinite Self is the one that really transforms people because it isn't- it doesn't go against their religious belief, but it awakens them to the power that's in their subtle body, that is in their perceptions, and it begins to take them into this transdimensional world. Okay, it's the first step, but it's like the sort of the little ABC Bible of how to wake yourself up to the power that is really inside of you.
 
 [02:10:50] Art Bell:  
-That's great. All right, we're going to break here at the top of the hour. When we come back, I would like to begin to open the phone lines for you. Wow, would you like to talk to everybody else?
+That's great. All right, we're going to break here at the top of the hour. When we come back, I would like to begin to open the phone lines for you.
+
+[02:10:58] Stuart Wilde:  
+Wow. Great.
+
+[02:10:59] Art Bell:  
+Would you like to talk to everybody out there?
 
 [02:11:00] Stuart Wilde:  
 I'd love to. I'd absolutely love to. Thank you.
@@ -1529,7 +1541,13 @@ Oh, that's fabulous.
 But it's the story of the forces of light, the sun, dark, and the battles between what were known as the shining ones or the fairy gods and the dark forces called the Fomorians, and I can see that going on today. There's a battle between spirit and ego. You know, between softness, love, right, and then control and hatred. So that's what inspired me to do it.
 
 [02:19:02] Caller 1 (Ross):  
-Well, it's an absolutely beautiful CD, and the music is wonderful, and the lyrics are great. Thanks. And looking forward to seeing you in L.A.
+Well, it's an absolutely beautiful CD, and the music is wonderful, and the lyrics are great.
+
+[02:19:08] Stuart Wilde:  
+Thanks.
+
+[02:19:08] Caller 1 (Ross):  
+And looking forward to seeing you in L.A.
 
 [02:19:12] Stuart Wilde:  
 All right, God bless you.

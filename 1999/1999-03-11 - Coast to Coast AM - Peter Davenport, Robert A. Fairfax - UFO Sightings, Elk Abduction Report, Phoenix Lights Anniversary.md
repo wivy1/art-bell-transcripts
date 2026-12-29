@@ -1210,7 +1210,13 @@ Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-12
 Good morning, everybody. We'll be right back with LA. What happened in LA?
 
 [01:21:10] Art Bell:  
-Oh, you got to listen to the words of that. Good morning, everybody. I'm Art Bell. Peter Davenport is here, and in a moment, I'm going to sort of resurrect a private little conversation, sentence or two that we had during the break because I think it's really important. We'll see if we can get Peter to repeat it. Anyway. I'm playing catch up, so bear with me. All right. Once again, now back to Peter Davenport, and just before we launch into what happened in L.A., Peter, on the phone, you and I were talking, and you said something about our government. You want to repeat that?
+Oh, you got to listen to the words of that. Good morning, everybody. I'm Art Bell. Peter Davenport is here, and in a moment, I'm going to sort of resurrect a private little conversation, sentence or two that we had during the break because I think it's really important. We'll see if we can get Peter to repeat it. Anyway. I'm playing catch up, so bear with me. All right. Once again, now back to Peter Davenport, and just before we launch into what happened in L.A., Peter, on the phone, you and I were talking,
+
+[01:21:56] Peter Davenport:  
+Mm-hmm.
+
+[01:21:57] Art Bell:  
+and you said something about our government. You want to repeat that?
 
 [01:22:02] Peter Davenport:  
 Well, I'm not sure I do, Art, but I will.

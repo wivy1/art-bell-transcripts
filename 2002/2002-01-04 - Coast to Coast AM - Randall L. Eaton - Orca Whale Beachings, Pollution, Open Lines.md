@@ -811,7 +811,13 @@ Okay. It says new computer program. It's developed by Matthew McKinzie, who's a 
 And the point of all this is,
 
 [01:10:43] Caller 6 (Mark):  
-It doesn't take much. It sounds like, wipe out Canada with eleven, Iraq with four.
+It doesn't take much, it sounds like,
+
+[01:10:45] Art Bell:  
+No.
+
+[01:10:45] Caller 6 (Mark):  
+to wipe out Canada with eleven, Iraq with four.
 
 [01:10:50] Art Bell:  
 Yeah, that's something to think about, isn't it?
@@ -1186,7 +1192,13 @@ I wanted to let you know, first of all, that what I'd do if I was the devil woul
 How, Chaplain? How did you react to the news of the burning of Mr. Potter's books?
 
 [01:33:25] Caller 11 (Paul Reddy):  
-Well, let's go back then and let's burn Ron Howard's fantastic movie Willow. Well, let's trash out all of the Beauty Pie witches' movies that have been on forever. I mean, come on, this.
+Well, let's go back then and let's burn Ron Howard's fantastic movie Willow.
+
+[01:33:34] Art Bell:  
+Oh my, yeah...
+
+[01:33:34] Caller 11 (Paul Reddy):  
+Let's trash out all of the cutie pie witches' movies that have been on forever. I mean, come on, this.
 
 [01:33:45] Art Bell:  
 Do you have a favorite in that category?
@@ -1834,7 +1846,19 @@ I'm in Washington State. Okay. Your the answer to your question. Yeah. I wanted 
 Yes.
 
 [01:56:42] Caller 23:  
-Okay, I would go after kids and families. Those are the two most obvious things because that those are the backbone of our nation. Kids, you know, become our future. Families support the entire nation. Okay. And the counterpoint to that would be what God would do. Okay, I would have a living prophet with the armies of missionaries going out and spreading the gospel.
+Okay, I would go after kids and families. Those are the two most obvious things because that those are the backbone of our nation. Kids, you know, become our future.
+
+[01:56:49] Art Bell:  
+Mm-hmm.
+
+[01:56:50] Caller 23:  
+Families support the entire nation.
+
+[01:56:52] Art Bell:  
+Mm-hmm.
+
+[01:56:53] Caller 23:  
+Okay. And the counterpoint to that would be what God would do. Okay, I would have a living prophet with the armies of missionaries going out and spreading the gospel.
 
 [01:57:03] Art Bell:  
 Well, you'd have a hard time getting him represented properly because everybody'd think he'd be the devil, which or the antichrist, which would be coming first, you know. And so, I don't know. I don't know how you'd sell that one.
@@ -1975,12 +1999,18 @@ Exactly. I mean that that is isn't that a sort of a logical?
 Yes, and that actually kind of ties into my second thought, where I thought maybe I could create some kind of helpers to come back to Earth as kind of a part two of their life. They could come back to Earth and work in a field that reaches a lot of people, such as mass media, and I could brainwash people to do more evil with through my little helpers.
 
 [02:04:18] Art Bell:  
-You betcha. You betcha.
+You betcha.
+
+[02:04:19] Caller 26:  
+So...
+
+[02:04:20] Art Bell:  
+You betcha. Well...
 
 [02:04:21] Caller 26:  
-Better watch out if I'm the devil. We're all in trouble.
+Better watch out. If I'm the devil, we're all in trouble.
 
-[02:04:23] Art Bell:  
+[02:04:24] Art Bell:  
 Well, if you are, I'm probably high on your list.
 
 [02:04:27] Caller 26:  

@@ -266,10 +266,16 @@ Obviously not in use at the time.
 No, I mean that's I mean I've heard of people actually attempting to take them off poles, and I've never heard of a successful attempt from that.
 
 [00:20:56] Art Bell:  
-Not a good idea at all. And these were just what sitting on the ground.
+Not a good idea at all.
+
+[00:20:58] Michael Marcum:  
+No.
+
+[00:20:58] Art Bell:  
+And these were just what, sitting on the ground?
 
 [00:21:01] Michael Marcum:  
-I'm sitting on like a little makeshift bench outside the fence. They were, I mean, they're obviously. I guess they were used for spares. Some of them were just taken out of service due to their age.
+Um, sitting on like a little makeshift bench outside the fence. They were, I mean, they're obviously. I guess they were used for spares. Some of them were just taken out of service due to their age.
 
 [00:21:11] Art Bell:  
 Sure. Sure. And you saw them sitting there, and they were saying to you, "Come here, Mike, get me."
@@ -1130,7 +1136,19 @@ To initiate a dialogue sequence with Art Bell, please coordinate your phalanges 
 Hold your calls. Hold your calls, everybody. Mike Madman Marcum is my guest, and we have now covered the early years. I guess is is really the way to put it. So, Mike, welcome back. Somebody asks a question. It goes back. Otis wanting to know how do BB gunshots warrant a search warrant? Well, remember on that search warrant also were the transformers, which means either they knew ahead of time. Did you ever find out, Mike? Did they know ahead of time, or did they go over there and say, "Ooh, look at that. Let's go get a search warrant."
 
 [01:03:29] Michael Marcum:  
-Well, yeah, I'm. Here's this is just a guess, but I'm guess. Here's my guess is that the guy that got busted for the BB thing, he more or less spilled the beans on me to give him, so he could get a lighter sentence or something. I don't know. That's my that's what my guess is. I never have figured out exactly what happened though.
+Well, yeah, I'm. Here's this is just a guess, but I'm guess. Here's my guess is that the guy that got busted for the BB thing,
+
+[01:03:40] Art Bell:  
+Right.
+
+[01:03:40] Michael Marcum:  
+He more or less spilled the beans on me to give him, so he could get a lighter sentence or something. I don't know.
+
+[01:03:45] Art Bell:  
+Oh, yeah.
+
+[01:03:46] Michael Marcum:  
+That's my that's what my guess is. I never have figured out exactly what happened though.
 
 [01:03:50] Art Bell:  
 All right, do me a favor and back about an inch away from the phone. Your your it's really a good connection actually.
@@ -2865,19 +2883,22 @@ Theory,
 Yeah,
 
 [02:52:13] Caller 19:  
-Yeah. Well, that was just a theory on my part. No, so
+Yeah. Well, that was just a theory on my part, you know, so-
 
 [02:52:15] Art Bell:  
-Oh,
+Oh, nothing wrong with it.
 
-[02:52:16] Art Bell:  
-Nothing wrong with it. No,
+[02:52:16] Caller 19:  
+Throwing that out there.
+
+[02:52:17] Art Bell:  
+No.
 
 [02:52:17] Caller 19:  
-No,
+Yeah.
 
 [02:52:18] Art Bell:  
-It's good. You did. Thank you.
+No, it's good you did. Thank you.
 
 [02:52:20] Michael Marcum:  
 I mean, yeah.

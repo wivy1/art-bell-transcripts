@@ -650,10 +650,10 @@ Yeah, he might be the right person to get a hold of. I remember some years ago h
 So all is right. All is not right in China. All right, gentlemen, that's it. We're out of time. Thank you both very much, and Dr. Leir, stay healthy.
 
 [00:42:51] Roger Leir:  
-Will do, Art.
+Will do, Art. Thank you.
 
 [00:42:52] Art Bell:  
-Thank you. Whitley, talk to you, I'm sure, with Anne next week.
+Whitley, talk to you, I'm sure, with Anne next week.
 
 [00:42:56] Whitley Strieber:  
 Next week with Anne. That's right.
@@ -1255,10 +1255,22 @@ Right.
 A couple of times, I remember scientists issuing warnings that something might hit or could hit, and then revised that. Oh, I don't know. You know, a few months later, they suddenly, or even a week later, they suddenly revise it and say, "No, no, no. Thought it might, but it's not going to hit."
 
 [01:40:45] James McCanney:  
-Right.
+Right. Right.
 
 [01:40:45] Art Bell:  
-Right. So obviously, there's refinements going on. So at the 10-year mark, it might be a little far out to say exactly, mightn't it?
+So obviously, there's refinements going on.
+
+[01:40:48] James McCanney:  
+Yes.
+
+[01:40:48] Art Bell:  
+So at the 10-year mark, it might be a little far out to say exactly,
+
+[01:40:52] James McCanney:  
+Right.
+
+[01:40:52] Art Bell:  
+mightn't it?
 
 [01:40:53] James McCanney:  
 Right. In fact, the very interesting point is when Hale-Bopp was first discovered, it was on a near direct collision course with Earth, and I knew the guys. I was in a little more conversant mode at that time with the guys at Goddard, and I called up and I heard this activity in the background, and obviously, at that time, they knew that it was on a very close path to Earth. Well, in that three or four-year period, it slowed down to the point where we moved ahead three months in our expected position, and we were literally a quarter of the way around our orbit by the time Hale-Bopp passed through. But it passed through. If you look at our orbit as a circle on a flat piece of paper with the sun at the center,

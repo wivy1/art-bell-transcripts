@@ -2188,7 +2188,13 @@ Yeah, this is Gary from Richland, Washington.
 Yes, sir.
 
 [01:43:17] Caller 20 (Gary):  
-And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
+And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely.
+
+[01:43:24] Willie Nelson:  
+Thank you.
+
+[01:43:24] Caller 20 (Gary):  
+Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but the real young guys I really don't know who they are. I don't know who's writing these songs these days.

@@ -731,7 +731,13 @@ Yeah, you see, I was up and to the left and I was just going through this great 
 Yeah, this is not an entity you can actually physically see then.
 
 [01:20:08] Caller 5:  
-Well, listen to the rest of this, and it made him mad. I could feel, you know, he was very indignant at what I had done, and when I did that, he grabbed each of my ankles just violently and so fast that it jerked my body, and I heard this loud scream. I know I didn't do it; my body didn't do it, but I heard this loud scream inside of me saying "no," and then my legs just kicked out at him so harsh that I felt I touched him, I knocked him down, and he went back. Now I sensed him getting up, and I didn't feel that he was mad at me, but just that he was horribly rejected, and I could feel him slump away. And now I'm fully awake, and I want to get a look at him, and so I jump up, and I go to the end of the bed, and what I saw was the last of him because he was disappearing into some hole, into something, and I saw this long, heavy, fat, grayish tail, just swagging and swaying until he just went and he was gone. But you know, and like I said, he comes around, he pops in and out, and what he does to me now sometimes, and he's done it a lot. Is I know his nails, I've seen his nails. They're very, very long and very sharp.
+Well, listen to the rest of this, and it made him mad. I could feel, you know, he was very indignant at what I had done, and when I did that, he grabbed each of my ankles just violently and so fast that it jerked my body, and I heard this loud scream. I know I didn't do it; my body didn't do it, but I heard this loud scream inside of me saying "no," and then my legs just kicked out at him so harsh that I felt I touched him, I knocked him down, and he went back. Now I sensed him getting up, and I didn't feel that he was mad at me, but just that he was horribly rejected, and I could feel him slump away. And now I'm fully awake, and I want to get a look at him, and so I jump up, and I go to the end of the bed, and what I saw was the last of him because he was disappearing into some hole, into something, and I saw this long, heavy, fat, grayish tail, just swagging and swaying
+
+[01:21:17] Art Bell:  
+Wow. Wow.
+
+[01:21:18] Caller 5:  
+until he just went and he was gone. But you know, and like I said, he comes around, he pops in and out, and what he does to me now sometimes, and he's done it a lot. Is I know his nails, I've seen his nails. They're very, very long and very sharp.
 
 [01:21:35] Art Bell:  
 Yes.
@@ -995,7 +1001,13 @@ and then they went around my ankles, and I knew there's more than one person in 
 Did you say anything to your friend?
 
 [01:36:55] Caller 8:  
-I didn't say anything to my friend, but I actually said something to my boyfriend, and he actually confronted it in a dream. It came to him in a dream, and he told me he wasn't scared. So what it did was it reduced him back to his five-year-old self, and then proceeded to terrify him.
+I didn't say anything to my friend, but I actually said something to my boyfriend,
+
+[01:36:59] Art Bell:  
+Mm-hmm.
+
+[01:37:00] Caller 8:  
+and he actually confronted it in a dream. It came to him in a dream, and he told me he wasn't scared. So what it did was it reduced him back to his five-year-old self, and then proceeded to terrify him.
 
 [01:37:14] Art Bell:  
 Well, there you have it. Apparently, it's not good to mock these things, as she found out. I don't know. What do you think? You know, as you listen to these people, they're not joking with you. They're not just having a little fun, and they're not just trying to get on the air and make some noise. They're telling you stories about things that really happened to them, or maybe you just disbelieve no matter what. First-time caller line, you're on the air. Hello.
@@ -1247,7 +1259,13 @@ But one of the things with today's computers and everything, you can generate th
 You're so correct,
 
 [01:46:34] Caller 12 (Gismo):  
-And then you can counteract that frequency, and the voice should stand out.
+And then you can counteract that frequency,
+
+[01:46:37] Art Bell:  
+Yes.
+
+[01:46:37] Caller 12 (Gismo):  
+and the voice should stand out.
 
 [01:46:38] Art Bell:  
 Oh, you're absolutely correct.

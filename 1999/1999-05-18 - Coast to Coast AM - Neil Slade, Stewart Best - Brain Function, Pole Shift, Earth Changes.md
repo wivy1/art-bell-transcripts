@@ -1795,10 +1795,22 @@ Well, that would do it.
 Yes, and because you see, the elite rulers know that religion is the opium of the people. Mankind is spiritual, and so they play on that, and by that method they could set up a fake messiah.
 
 [01:57:29] Art Bell:  
-I admit I'm no different. I am not a strict Christian, not even a very good Christian. Maybe not even a Christian at all. But I believe in a Creator, and believe me, if a Messiah arrived, I would be- I'm being honest with you. I'd- I'm sure I'd be taken in. You know, if the Messiah appeared real, if it really did seem like the return of our Lord, I'd be taken in.
+I admit I'm no different. I am not a strict Christian, not even a very good Christian. Maybe not even a Christian at all. But I believe in a Creator, and believe me, if a Messiah arrived, I would be- I'm being honest with you. I'd- I'm sure I'd be taken in. You know, if the Messiah appeared real, if it really did seem like the return of our Lord,
 
-[01:58:01] Stewart Best:  
-Well, I see. This is- it gets very interesting because now you're moving into the UFO area.
+[01:58:00] Stewart Best:  
+Mm-hmm.
+
+[01:58:01] Art Bell:  
+I'd be taken in.
+
+[01:58:02] Stewart Best:  
+Well, you see,
+
+[01:58:02] Art Bell:  
+I, I-
+
+[01:58:03] Stewart Best:  
+This is- it gets very interesting because now you're moving into the UFO area.
 
 [01:58:07] Art Bell:  
 Well, maybe I am. Maybe I am. Hold, hold. Let's try one more before the top of the hour. East of the Rockies, you're on the air with Stewart Best. Hi.

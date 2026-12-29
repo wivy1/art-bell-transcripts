@@ -679,10 +679,16 @@ Frame, and we set them up like Venetian blinds or louvers, we could use a comput
 And now, of course, that is tampering with Mother Nature, and there's always the possibility of, I don't know, unintended consequences when you do that sort of thing.
 
 [01:18:52] Charles Shults III:  
-And that's true. But of course, we also have to argue that we've probably already done that with the climate, with our industries, as it stands.
+And that's true. But of course, we also have to argue that we've probably already done that with the climate,
 
-[01:19:01] Art Bell:  
-All right. Well, somebody just before you got on said, you know, there ought to be an X Prize for energy, the way we just had the X Prize, which has now been won for, you know, what is it, a craft that will carry as many as three into low Earth orbit?
+[01:18:56] Art Bell:  
+Mm-hmm.
+
+[01:18:56] Charles Shults III:  
+with our industries, as it stands.
+
+[01:18:58] Art Bell:  
+Mm-hmm. Mm-hmm. All right. Well, somebody just before you got on said, you know, there ought to be an X Prize for energy, the way we just had the X Prize, which has now been won for, you know, what is it, a craft that will carry as many as three into low Earth orbit?
 
 [01:19:20] Charles Shults III:  
 Into space within a two-week period, without any pieces being dropped off.
@@ -1144,7 +1150,7 @@ Why aren't we doing it?
 Well, once again, it comes back to getting the starter hardware together, the initial investment, the initial launches, etc. Now that we do have a small but growing private space industry, I expect that pretty soon we're going to see people test fly hardware, and once this happens, once we have privately built, launched, and maintained satellites with no government involvement, I think we're going to see this thing begin to turn around. As you mentioned, a sort of energy X Prize would certainly be an admirable way of getting this thing started.
 
 [01:58:50] Art Bell:  
-Perhaps a you know a smaller scale model, but nevertheless launched and proven technology.
+Perhaps a you know a smaller scale model, but nevertheless launched and proven technology. How about that?
 
 [01:58:57] Charles Shults III:  
 That's right. A proof of principle is all that is needed. Now here's another thing that we can also extend this technology to include, and that is when we look at the travel times for spacecraft in our solar system.
@@ -1510,7 +1516,19 @@ So that's one of the reasons it's not in use.
 Do you think that he was on to something, however?
 
 [02:21:12] Charles Shults III:  
-Oh, absolutely. The man was brilliant, and he had a great body of work behind him, and a number of huge ideas. And he made a lot of great advances. And I don't think people realize how much influence he has had on our everyday lives. Some of the things that he designed, for instance, are a bladeless turbine, and that has applications, special applications, in power generation or in moving fluids. His Tesla coil is standard for generating very high voltages, and is recently being investigated as a weapon for the Defense Department. What they do is they create a directed lightning bolt by using ultraviolet laser to create a conductive path through the air where the Tesla coil discharges. So there are many things that he worked on that have applications we haven't even thought of yet, and his work is still being studied today. But I don't think he had anything to do with death rays and aliens, as a lot of people imply.
+Oh, absolutely. The man was brilliant, and he had a great body of work behind him, and a number of huge ideas. And he made a lot of great advances. And I don't think people realize how much influence he has had on our everyday lives. Some of the things that he designed, for instance, are a bladeless turbine, and that has applications, special applications, in power generation or in moving fluids. His Tesla coil is standard for generating very high voltages, and is recently being investigated as a weapon for the Defense Department. What they do is they create a directed lightning bolt by using ultraviolet laser to create a conductive path through the air where the Tesla coil discharges. So there are many things that he worked on that have applications we haven't even thought of yet, and
+
+[02:22:03] Art Bell:  
+All right.
+
+[02:22:04] Charles Shults III:  
+his work is still being studied today.
+
+[02:22:05] Art Bell:  
+All right. Here's-
+
+[02:22:06] Charles Shults III:  
+But I don't think he had anything to do with death rays and aliens, as a lot of people imply.
 
 [02:22:09] Art Bell:  
 Well, all right, here's another one for you, and I don't know whether it really means anything in the long run or not, but I've put up one of the world's largest antennas of its sort, literally in my backyard, over about 5 acres here. It's on 13 towers. It's a very, very large antenna, and it does collect just an incredible amount of voltage, somewhere in the order of about 300 volts. And it does that on a cloudless, windless, calm, blue sky, real nice day. And to answer another question that you might anticipate, it also does it when there's a power outage in my area, meaning that the lines adjacent to my antenna are not electrified or being coupled. We've tested that part of it at least. Now, to also anticipate some of your questions, we put a scope, and there's AC and DC components both involved here, and frankly, it's an antenna. So my interest was in taking all of this radio killing stuff to ground and getting rid of it, which is what I've done. But it's still there. I mean, I've just you know put in inductors to ground and resistors to ground to make damn sure that it doesn't damage my radios. But that voltage is there, and somehow or another, it involves thousands and thousands of feet of wire that are in the ground or above ground rather, 75 feet or so, 68 and 75 feet respectively, and this voltage is there from what I don't know, some sort of capacitive effect between the atmosphere and the earth, perhaps, who knows? But based on what I've just told you, what do you think we might be dealing with, and might it have any real-world use?

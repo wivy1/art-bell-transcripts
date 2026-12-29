@@ -2899,10 +2899,10 @@ On 940.
 Yes, sir.
 
 [02:02:52] Caller 53 (Richard):  
-And what a bad rap the Canadians are getting tonight.
+And what a bad rap the Canadians are getting tonight. You know,
 
 [02:02:54] Art Bell:  
-You know, it is not going well. Yes.
+It is not going well. Yes.
 
 [02:02:56] Caller 53 (Richard):  
 We're the politest nation in the world.

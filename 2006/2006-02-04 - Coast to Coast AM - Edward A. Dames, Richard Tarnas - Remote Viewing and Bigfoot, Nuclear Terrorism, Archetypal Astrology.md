@@ -1463,10 +1463,16 @@ Like my question is, is that do you feel like the zeitgeist is a collective way 
 You're not doing the question part.
 
 [01:55:10] Richard Tarnas:  
-I think I'm getting.
+I think I'm getting -
 
 [01:55:11] Art Bell:  
-Yeah. Okay. All right. Then take off with it because he wasn't going to quite get it out.
+Yeah. Okay.
+
+[01:55:11] Richard Tarnas:  
+I think I'm getting what you're saying.
+
+[01:55:12] Art Bell:  
+All right. Then take off with it because he wasn't going to quite get it out.
 
 [01:55:15] Richard Tarnas:  
 I think what you're asking about is, is the zeitgeist something that we as individuals are so connected with that in some ways it overcomes the -
@@ -1745,7 +1751,7 @@ If I could compare it to, or let's see, that's like modern medicine's relationsh
 I was hoping by now they'd caught on to that when asked them anything like that. East of the Rockies, you're on the air with Richard Tarnas. Hi.
 
 [02:12:33] Caller 5:  
-Yeah.
+Hello.
 
 [02:12:34] Art Bell:  
 Yes. Hello.

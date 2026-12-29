@@ -772,16 +772,16 @@ I was thinking about how can people complain about the economy and deficits, yet
 Well, we're consumers. What can I say? You know, we consume, we buy, we like stuff.
 
 [01:05:36] Caller 14:  
-Wouldn't we be better off if we tried to export more than we import?
+Wouldn't we be better off if we tried to-
 
-[01:05:41] Art Bell:  
-Oh, absolutely.
+[01:05:39] Art Bell:  
+Export more than we import?
 
-[01:05:42] Caller 14:  
-Or well, we export
+[01:05:41] Caller 14:  
+Oh, absolutely. Or-
 
-[01:05:43] Art Bell:  
-We export a lot of stuff. We export entertainment. We're the number one movie producer in the world. We export technology. We export information. We export some stuff, sir. If you want to think about something that it just it doesn't seem logical when you really do think about it, you know when we do execute somebody in this country, we give them a lethal injection, correct?
+[01:05:42] Art Bell:  
+Well, we export-we export a lot of stuff. We export entertainment. We're the number one movie producer in the world. We export technology. We export information. We export some stuff, sir. If you want to think about something that it just it doesn't seem logical when you really do think about it, you know when we do execute somebody in this country, we give them a lethal injection, correct?
 
 [01:06:07] Caller 14:  
 Right.

@@ -836,7 +836,19 @@ All right.
 It seems like people think that they won't have their own brains or anything. I mean,
 
 [01:02:00] Art Bell:  
-Well, it depends. As I said, what the previous caller suggested, it could be. Let's look at it philosophically. If it were an actual clone, that means a true, identical, precisely identical human being to you, in every single way, right down to DNA. Yeah. Would that be a separate individual, or simply a sort of a shadow, a hollow shadow of you?
+Well, it depends. As I said, what the previous caller suggested, it could be. Let's look at it philosophically. If it were an actual clone, that means a true, identical, precisely identical human being to you,
+
+[01:02:18] Caller 13:  
+Uh-huh.
+
+[01:02:18] Art Bell:  
+In every single way, right down to DNA.
+
+[01:02:22] Caller 13:  
+Yeah.
+
+[01:02:23] Art Bell:  
+Would that be a separate individual, or simply a sort of a shadow, a hollow shadow of you?
 
 [01:02:32] Caller 13:  
 Well, I mean, think about it.
@@ -1990,7 +2002,13 @@ All right. In, let's see, about 1978, my grandfather died.
 Yes.
 
 [01:52:17] Caller 42 (Chris):  
-And we he only has he only had three grandchildren: me, my brother, and my sister. Right. And my brother was his favorite grandchild. And after he died, my mom would have to look for my brother's birth certificate once in a while, and it was always gone. And she'd look for it. She knew what it was supposed to be. She'd tear everything apart looking for it. It wasn't there. A couple weeks later, she'd look for it again. It wasn't there. Then she'd look in a place where she knew it wasn't. She wasn't looking for it. And all of a sudden, there was my brother's birth certificate. This happened a lot. This happened about three or four times.
+And we he only has he only had three grandchildren: me, my brother, and my sister.
+
+[01:52:25] Art Bell:  
+Right.
+
+[01:52:26] Caller 42 (Chris):  
+And my brother was his favorite grandchild. And after he died, my mom would have to look for my brother's birth certificate once in a while, and it was always gone. And she'd look for it. She knew what it was supposed to be. She'd tear everything apart looking for it. It wasn't there. A couple weeks later, she'd look for it again. It wasn't there. Then she'd look in a place where she knew it wasn't. She wasn't looking for it. And all of a sudden, there was my brother's birth certificate. This happened a lot. This happened about three or four times.
 
 [01:52:59] Art Bell:  
 Yes.
@@ -2137,7 +2155,13 @@ Uh, Dolores-
 They almost killed my daughter in foster care.
 
 [01:57:38] Art Bell:  
-All right, Dolores. We got Dolores. We got to stop it there. All right, let's see what they think. Hang on. Good heavens! Now, the way I make that one out, good heavens to Betsy. Oh, as a matter of fact, I don't even have enough time to finish this right now. Dolores, are you there?
+All right, Dolores. We got Dolores. We got to stop it there.
+
+[01:57:42] Caller 43 (Dolores):  
+Okay.
+
+[01:57:42] Art Bell:  
+All right, let's see what they think. Hang on. Good heavens! Now, the way I make that one out, good heavens to Betsy. Oh, as a matter of fact, I don't even have enough time to finish this right now. Dolores, are you there?
 
 [01:58:00] Caller 43 (Dolores):  
 Yes.
@@ -3232,7 +3256,19 @@ KSD, St. Louis.
 In St. Louis. All right, Doug. You've got a story for us, I take it.
 
 [02:33:09] Caller 75 (Doug):  
-Yes, I do. When I was 17, I made a decision to join the service. I went into the Navy. Right. And so I got out of boot camp and get stationed on a ship. And I was in for about two months, and they had some minor problems with some of my superiors, but nothing really too special, sure. And one day we got up, went to roll call, and they said there was going to be a meeting at ten hundred hours and ten o'clock in the morning for people to.
+Yes, I do. When I was 17, I made a decision to join the service. I went into the Navy.
+
+[02:33:20] Art Bell:  
+Right.
+
+[02:33:20] Caller 75 (Doug):  
+And so I got out of boot camp and get stationed on a ship. And I was in for about two months, and they had some minor problems with some of my superiors, but nothing really too special.
+
+[02:33:40] Art Bell:  
+Sure.
+
+[02:33:41] Caller 75 (Doug):  
+And one day we got up, went to roll call, and they said there was going to be a meeting at ten hundred hours and ten o'clock in the morning for people to.
 
 [02:33:51] Art Bell:  
 Good, good touch, sir. Good touch.

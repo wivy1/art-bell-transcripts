@@ -329,7 +329,13 @@ Yeah.
 By eviscerating civil liberties. So somewhere in the middle, there has to be a happy medium.
 
 [00:22:33] Art Bell:  
-And you've described the problem very well. If you were in front of a Senate committee and they were to ask you for a recommendation about how much oversight there ought to be, that's the magic word. What would you be saying?
+And you've described the problem very well. If you were in front of a Senate committee and they were to ask you for a recommendation about how much oversight there ought to be,
+
+[00:22:43] Lauren Weinstein:  
+That's the magic word.
+
+[00:22:44] Art Bell:  
+What would you be saying?
 
 [00:22:46] Lauren Weinstein:  
 Yeah, that word oversight is the key to the whole thing.

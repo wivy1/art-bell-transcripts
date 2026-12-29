@@ -878,7 +878,13 @@ So I think that we've had a major impact. But remember, this is the longest last
 So we have damaged the warriors for the moment, but Islam knows something we don't. It has a wisdom we don't have. It is willing to participate in multi-generational projects, projects that could take 700 years to come to completion. We are obsessed with quarterly profits and exit strategies. When I hear the words "exit strategy" for Iraq, I get furious because the people behind it don't understand the nature of this world, and they don't understand the nature of our opponents. They don't even understand the nature of our own civilization, which has pulled off brilliant, multi-generational projects that have made us, you and me, so rich in powers. Everything from Alexander Graham Bell's the telephone, which was based on 300 years of research into electric electronics, that has now evolved into the cell phones that have changed our lives. Again, that electrical revolution that started with research into electricity in approximately 1650. That's a long time ago. Now sits in a laptop computer on my lap. That's a multi-generational project. We do brilliant multi-generational projects. It's time for us to wake up and realize that we do them, and it's time for people who run companies like Enron to realize that they are running a company which, if it's not in the multi-generational game, they don't belong at the head of that company. If it's not a company they want to see as the company of the next 50 years, and the next 50 years of American history, and the next 50 years of Western history, and the next 50 years of the history of mankind, they don't belong in a CEO position.
 
 [01:04:16] Art Bell:  
-All right, I would imagine there's a gigantic effort to lay hands on a bomb. It's just got to be monstrous.
+All right, I would imagine there's a gigantic effort to lay hands on a bomb.
+
+[01:04:22] Howard Bloom:  
+Mm-hmm.
+
+[01:04:22] Art Bell:  
+It's just got to be monstrous. Now,
 
 [01:04:23] Howard Bloom:  
 Oh yes.

@@ -932,7 +932,13 @@ All right. One, one more.
 I didn't need any more proof anyway.
 
 [01:13:58] Art Bell:  
-I understand. Then it's off to the phones. Yeah. This is very interesting. It's just a statement, but you might want to comment on it.
+I understand. Then it's off to the phones.
+
+[01:14:00] Dolores Cannon:  
+Yeah.
+
+[01:14:01] Art Bell:  
+This is very interesting. It's just a statement, but you might want to comment on it.
 
 [01:14:05] Dolores Cannon:  
 Okay.

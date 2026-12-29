@@ -691,7 +691,7 @@ Okay. Hey, I'm interested in that program that your guest has. I started hearing
 Strange Universe. Yes.
 
 [00:58:55] Caller 2 (Scott):  
-Yes, yes, sir. What cable network would that be on that I could watch it on?
+Yes, yes, sir. What- what cable network would that be on that I could watch it on?
 
 [00:59:00] Art Bell:  
 All right, that's a good question. Where do people see Strange Universe?
@@ -2353,11 +2353,14 @@ It sounds. I was. I was horrified to hear that. No, because I hadn't heard it. W
 [02:25:43] Art Bell:  
 Yeah.
 
-[02:25:44] Art Bell:  
-And no, I don't. I don't think I have Legion. I don't think I have Legionnaires' disease. Yeah.
+[02:25:44] Caller 26:  
+And they have that in hotels and different things.
 
-[02:25:49] Caller 26:  
-Yeah.
+[02:25:44] Art Bell:  
+No, I don't- I don't- I don't think I have Legion- I don't think I have Legionnaires' disease.
+
+[02:25:48] Caller 26:  
+Yeah. Yeah.
 
 [02:25:49] Art Bell:  
 When I was down in Mexico, I took. We took our own water with us, you know.
@@ -2789,7 +2792,7 @@ I've been trying to purge the cold.
 Jack Daniels.
 
 [02:48:16] Art Bell:  
-Colds? Yeah, that's right. I tried some of that straight. I took some sherry straight yesterday.
+Colds? Yeah, that's right. I tried some of that straight. I- I took some sherry straight yesterday.
 
 [02:48:22] Caller 35:  
 Art, whatever happened on your Art's Parts?
@@ -3638,10 +3641,10 @@ Falling into the town.
 Yeah, very bad.
 
 [03:15:03] Caller 44 (Tom):  
-And I remember, you know, my grandfather, many, many years ago, he used to say, you know, when this- when these things came up when we were discussing this in the family, that he knew that it was possibly some guy up in the mountains who was ticked off at the town fathers. That-
+And I remember, you know, my grandfather, many, many years ago, he used to say, you know, when this- when these things came up when we were discussing this in the family, that he knew that it was possibly some guy up in the mountains who was ticked off at the town fathers of, of the town.
 
-[03:15:26] Art Bell:  
-That could be it.
+[03:15:25] Art Bell:  
+That- that could be it.
 
 [03:15:27] Caller 44 (Tom):  
 That was using a catapult to do it.

@@ -3673,7 +3673,7 @@ And in reality, and this is the part we have to come to grips with. People do di
 Yep.
 
 [03:26:32] Caller 44 (Carrie):  
-It's the one thing we don't escape is we will die. And if I had not been born a diabetic, if I had been healthy and my organs were available, I would rather have them provide life for someone else. I met twins this past-I know they weren't twins; they were brothers anyway. This past year, and one of them had received a kidney from the same donor that gave the liver to Mickey Mantle. That donor provided eyes, lungs, heart. There were so many people that were saved by that one donor's death, and it was a decision that that donor made before he died-that my organs can go to help people's lives.
+It's the one thing we don't escape is we will die. And if I had not been born a diabetic, if I had been healthy and my organs were available, I would rather have them provide life for someone else. I-I met twins this past-no, they weren't twins; they were brothers. Anyway, this past year, and one of them had received a kidney from the same donor that gave the liver to Mickey Mantle. That donor provided eyes, lungs, heart. There were so many people that were saved by that one donor's death, and it was a decision that that donor made before he died-that my organs can go to help people's lives.
 
 [03:27:17] Art Bell:  
 All right, the hard question then for you too-if it had really come down to it, and there had not been a human organ available, but had been an animal organ available,

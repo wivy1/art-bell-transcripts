@@ -350,7 +350,19 @@ That's right, and that's one of the distinctions between the Jewish tradition an
 May I ask you this? Did Michael Drosnin, to the best of your knowledge, take his decipher his coding from original Aramaic or not?
 
 [00:48:23] Stan Tenen:  
-The research papers on which Drosnin is reporting were based on the Masoretic Hebrew text, the standardized text accepted by Orthodox Jews throughout the world.
+The research papers on which Drosnin is reporting
+
+[00:48:27] Art Bell:  
+Yes.
+
+[00:48:28] Stan Tenen:  
+Were based on the Masoretic Hebrew text,
+
+[00:48:30] Art Bell:  
+Okay.
+
+[00:48:31] Stan Tenen:  
+The standardized text accepted by Orthodox Jews throughout the world.
 
 [00:48:37] Art Bell:  
 How is it possible, Stan, that he came to one conclusion, as you pointed out earlier, fish in essence, with very specific predictions or prophecy, actual words predicting, for example, a Kennedy would be killed, whatever. And you, on the other hand, conclude that no, this is a process. By which you can divine these things once you enter this state. In other words, how, if there is a code, how do the two of you disagree?
@@ -446,9 +458,15 @@ Well, I guess it depends on how practiced you are. There are several really good
 All right. What I want to do when we come back, Stan, is ask you about NDEs, the near-death experience, and what you think that is. I have interviewed many, many, many people. And frankly, what a lot like what you said you went through when you got near or into the Pardes experience. We'll be back.
 
 [01:02:37] Art Bell:  
-Are you grasping this? The original Aramaic text of the Bible, Coding within it, coding not complicated, but simple actually, designed to allow you to experience what is written in the Bible, or to experience, if you will, paradise or creation, to actually understand and become involved with the process as it was or is designed to be. Are you grasping this? We'll get back to my guest Stan Tenen in a moment. Back now to Stan Tenen. Stan, you're back on the air. All right.
+Are you grasping this? The original Aramaic text of the Bible, Coding within it, coding not complicated, but simple actually, designed to allow you to experience what is written in the Bible, or to experience, if you will, paradise or creation, to actually understand and become involved with the process as it was or is designed to be. Are you grasping this? We'll get back to my guest Stan Tenen in a moment. Back now to Stan Tenen. Stan, you're back on the air.
 
-[01:03:27] Stan Tenen:  
+[01:03:26] Stan Tenen:  
+Good.
+
+[01:03:27] Art Bell:  
+All right.
+
+[01:03:30] Stan Tenen:  
 Can I make a couple of comments on what we left off with?
 
 [01:03:34] Art Bell:  

@@ -779,7 +779,13 @@ Yeah, absolutely.
 Rather concerned about that. Or it could go the other way, and this chaotic system could suddenly turn the desert into a cooler place, putting the heat elsewhere. Who knows?
 
 [01:29:59] Whitley Strieber:  
-Well, you had a hurricane come up through there a couple of years ago. I think you were still in the states when that happened.
+Well, you had a hurricane come up through there a couple of years ago. I think you were still in the
+
+[01:30:02] Art Bell:  
+Right.
+
+[01:30:02] Whitley Strieber:  
+States when that happened.
 
 [01:30:04] Art Bell:  
 That's correct. Yes,
@@ -860,7 +866,13 @@ You know what you said hit the mammoths and the whole world almost sounds like a
 Exactly, exactly, exactly. Now we're on the other side of the galaxy at this point. From where that was, I mean, the star is still around. It's you know obviously traveling with us. It's still approximately 150 light years away, but it's not a source of danger anymore. don't think there is another star, however, out there, which looks-it's the type of star that could become a supernova. And the interesting thing about this is, it's 150, also about 150 light years away. If it became a supernova 150 years ago, we will find out about it without warning, absolutely without warning. And you have to ask yourself, did the people who developed these calendars know so much that they knew that was about to happen too? I don't know.
 
 [01:46:21] Art Bell:  
-And if they did, how did they have that primitive knowledge? I mean, it's sophisticated on the one hand, but primitive on the other. had to be.
+And if they did, how did they have that primitive knowledge? I mean, it's
+
+[01:46:26] Whitley Strieber:  
+Well, I have a -
+
+[01:46:26] Art Bell:  
+sophisticated on the one hand, but primitive on the other. had to be.
 
 [01:46:30] Whitley Strieber:  
 I have a theory about that. I think that at that time in the evolution, the development of the human species, we had what I described a minute ago as exquisite instincts. We had an instinctual intelligence that during this catastrophe, there's a fascinating book by Barbara Hand Clow called "Catastrophobia," where she talks about how what happened back then literally traumatized this species. We are a species living in post-traumatic stress disorder as a species, and that's why we don't have those exquisite instincts anymore. We're struggling, kind of half blind, with our modern science and our our, our, our, our, we need, we have a need to go down step by step by step. We can't just kind of let it happen in our minds the way they did. I think that's the change. I think that's the difference. And you know, you were talking. Listener at the top of the show was talking about all the laughter on on in the media about the UFO sighting over O'Hare Airport.

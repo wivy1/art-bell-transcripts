@@ -2054,7 +2054,13 @@ Well, I haven't. What is it?
 It's a spiritualist community, and they have a lot of mediums. But I went this year for healing and meditation teachings, and I picked up a book and I bought a couple of them and brought them home and was reading and interested, and then everything started happening for a reason. Like I was compelled to go in the store on my way home from work, and it had everything in it that I was reading about. And I was just wondering if you believe that everything does happen for a reason.
 
 [02:15:56] Evelyn Paglini:  
-There is no coincidence. And right now, what's happening to you is you are being led. Wonderful. It's like the thousand petal lotus you are about to blossom.
+There is no coincidence. And right now, what's happening to you is you are being led.
+
+[02:16:02] Caller 4 (Tammy):  
+Wonderful.
+
+[02:16:02] Evelyn Paglini:  
+It's like the thousand petal lotus you are about to blossom.
 
 [02:16:05] Caller 4 (Tammy):  
 Oh, I'm so glad.

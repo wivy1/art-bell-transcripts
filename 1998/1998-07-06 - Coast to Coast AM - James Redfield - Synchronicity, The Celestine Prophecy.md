@@ -371,7 +371,13 @@ Actually, Rancho Cordova. Hey, listen, you had a guy on your show. His name was 
 Oh, Sean David Morton.
 
 [00:31:48] Caller 6:  
-Sean David Morton. Yes. Listen, I have a question. I've listened to him a couple times on your show.
+Sean David Morton.
+
+[00:31:49] Art Bell:  
+Yes.
+
+[00:31:49] Caller 6:  
+Listen, I have a question. I've listened to him a couple times on your show.
 
 [00:31:52] Art Bell:  
 Yes.
@@ -443,7 +449,7 @@ I especially enjoyed that overlay you had on the tourist information going to Fr
 You did. I tell you, the French are a strange people. I'm going to read little parts of that to the audience later. I think.
 
 [00:33:15] Caller 7 (Cliff):  
-If people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little north of you up there in the Lodi Valley in Nevada.
+This- the- if people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little north of you up there in the Lodi Valley in Nevada.
 
 [00:33:29] Art Bell:  
 Oh yes.
@@ -1088,7 +1094,13 @@ Maybe it does. Maybe there was a threshold point.
 Yeah.
 
 [01:47:03] Art Bell:  
-In the development of this program, and that and once passed, maybe you're correct. Maybe there was a kind of a protection. I don't know. I've often puzzled about it myself. Oh. And anyway, we seem to be, in a lot of ways, headed in the right direction. I just hope we can get there fast enough. That's my hope.
+In the development of this program, and that and once passed, maybe you're correct. Maybe there was a kind of a protection. I don't know. I've often puzzled about it myself.
+
+[01:47:12] James Redfield:  
+Oh.
+
+[01:47:12] Art Bell:  
+And anyway, we seem to be, in a lot of ways, headed in the right direction. I just hope we can get there fast enough. That's my hope.
 
 [01:47:21] James Redfield:  
 Well, and I think that again, that as long, you know, a great part of what you're doing is, again, as you say, showing that there's a certain urgency and showing that the way that we have to react is in a spiritual manner. You know, the all the great traditions. I mean, all the great prophets all said, as we started the show talking about, that we can lessen the severity of the consequences if we will turn ourselves around and become more spiritually aligned. And again, I think that we have we can now detail the experiences that's possible that we can get into that is turning around. In other words, each of us can turn around better, I think, at this point because we have a structure for that. You know, we know that it's trying to find the spiritual consciousness in which synchronicity happens, in which we're connected to a higher self that has intuition and wisdom that we never thought we had, and to have faith in that and to follow it into a sense of mission. See, I think that what happens is that when we get into this state and we start to observe the synchronicity, the synchronicity always is leading us somewhere. It's always a window of opportunity that if we step into it, there's another synchronicity and another window of opportunity. We step into that, and it moves us right into a position where we can do something to make a difference. And we recognize it. And it's what you know. I really tried to describe and illustrate in the tenth insight. You know, we're all here, in my view, with a mission. And you know, if we feel like our lives are flat and we don't like our jobs and nothing's going well, and what can we do about it? What we can do about it is find a path of inspiration.
@@ -1418,7 +1430,13 @@ I saw Deep Impact, and day before yesterday, I saw Armageddon.
 Oh, did you like it?
 
 [02:17:56] Art Bell:  
-Oh, I loved it. Great. I loved it.
+Oh, I loved it.
+
+[02:17:58] Caller 12:  
+Great.
+
+[02:17:59] Art Bell:  
+I loved it.
 
 [02:18:00] Caller 12:  
 Hey, I'm out in Eugene, Oregon. I just want to let you know I listen to you all the time, and I'm preparing for what's going to happen here. And

@@ -1684,13 +1684,19 @@ It's what we call a quantum wave. It does not fully exist in our reality. It exi
 You're starting to lose me, Preston. I don't reduce that so I can understand it.
 
 [01:15:24] Preston Nichols:  
-Well, you know, when you do a complex calculation, the figure phase angle, you get sine, cosine function, real world, imaginary function.
+Well, you know, when you do a complex calculation, the figure phase angle, you get sine, cosine function,
+
+[01:15:30] Art Bell:  
+Yes.
+
+[01:15:30] Preston Nichols:  
+Real world, imaginary function.
 
 [01:15:32] Art Bell:  
 Yes.
 
 [01:15:33] Preston Nichols:  
-Yes. The human emanations are based upon the imaginary functions, not the real. But you're 100% right. The real world emanations from a human being are very weak, but the imaginary world emanations are very strong. This is why you need typically vacuum potentials to detect this stuff. This is why you're better off with an older vacuum tube receiver. And of course, I think you're well aware of the debate over which works better.
+The human emanations are based upon the imaginary functions, not the real. But you're 100% right. The real world emanations from a human being are very weak, but the imaginary world emanations are very strong. This is why you need typically vacuum potentials to detect this stuff. This is why you're better off with an older vacuum tube receiver. And of course, I think you're well aware of the debate over which works better.
 
 [01:15:51] Art Bell:  
 I certainly am, yes. On the wild card line, you're on the air with Preston Nichols. Hello.

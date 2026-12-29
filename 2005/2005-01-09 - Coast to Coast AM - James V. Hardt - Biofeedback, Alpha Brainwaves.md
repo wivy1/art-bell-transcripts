@@ -785,10 +785,16 @@ Still sounds like what I was talking about.
 Inner space being the inner space of the mind.
 
 [00:48:02] Art Bell:  
-Okay.
+Oh, okay.
 
 [00:48:02] James V. Hardt:  
-And "-naut" is a Greek suffix that indicates going on an adventure.
+And "-naut" is a Greek suffix
+
+[00:48:04] Art Bell:  
+Yes.
+
+[00:48:04] James V. Hardt:  
+that indicates going on an adventure.
 
 [00:48:07] Art Bell:  
 Yes.

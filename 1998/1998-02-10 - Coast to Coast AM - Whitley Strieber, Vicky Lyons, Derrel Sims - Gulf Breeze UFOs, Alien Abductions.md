@@ -611,13 +611,13 @@ During your two years in the CIA. Is it reasonable to ask you, or possible to as
 My tenure with the my short tenure with the United States area of the Central Intelligence Agency did not involve any alien phenomena whatsoever. I did find some things that I found quite fascinating, and this is the real thing that I want to pursue with my attorney and see if I can get that released. I mean, if Marchetti and Frank Agui and others can write some of the things they did that even got people compromised and even killed. Frank Agui did. Surely then I can print some of the things that I feel like that the United States people ought to know simply because you're paying taxes for it and you ought to be aware of it.
 
 [00:52:45] Art Bell:  
-And what about Philip Corso and many others?
+And what about Philip Corso and many others? I mean -
 
 [00:52:47] Derrel Sims:  
-Absolutely.
+Absolutely. Absolutely.
 
 [00:52:48] Art Bell:  
-Absolutely. How in the world have they been able to reveal these things without getting slammed behind bars?
+How in the world have they been able to reveal these things without getting slammed behind bars?
 
 [00:52:55] Derrel Sims:  
 Well, I think a couple of things. I think number one, if you divulge, and this is certainly no, I have no intention of slamming anybody here at all. But there are certain things I know that if I speak about, I will be picked up within just a few hours, and it's just that simple. How they do what they do, I don't know. But I know if certain things I relay and cost the government a couple hundred million dollars, I'm going to go to jail.

@@ -455,7 +455,13 @@ Let me have this. Let me succeed in this. Let me do this.
 Yes.
 
 [00:49:07] Art Bell:  
-And I'll sell my soul. Whatever. Yes. Now, how does one know whether one actually has made a pact with the devil, or one has just had a fleeting, horrid little thought that went away?
+And I'll sell my soul. Whatever.
+
+[00:49:10] Malachi Martin:  
+Yes.
+
+[00:49:11] Art Bell:  
+Now, how does one know whether one actually has made a pact with the devil, or one has just had a fleeting, horrid little thought that went away?
 
 [00:49:21] Malachi Martin:  
 No, it's a very good question. There's this art, and to whom this happened will know exactly what I'm talking about. There is this lock they find on their will, and there's the control of their mind, which they lose. It's not that they go all hairy or they lose it, as we say. But it is that they find that their mind is restricted in certain ways, and their will, they cannot do certain things. They cannot exercise compassion. They cannot. They can't desire certain things. They can't really desire their wife or their husband, if it's a woman that's in question, it's the peculiar lock on the will, and that's generally what sends them-the ones that are saved-sends them running for a priest or an exorcist. What happens in some cases is that they go further into it, and they're completely programmed and controlled. Well, and then you have perfect possession, out of which I have never seen any person emerge.
@@ -668,10 +674,28 @@ That's right.
 76 years old.
 
 [01:02:52] Malachi Martin:  
-Actually, are truthfully, I'll be 76 on July 23.
+Actually, Art, truthfully, I'll be 76 on July 23.
 
 [01:02:56] Art Bell:  
-On the 23rd. Oh my! When I talked to your secretary, the other day, she said you were at the time we talked at an exorcism.
+On the 23rd.
+
+[01:02:58] Malachi Martin:  
+Yes.
+
+[01:02:58] Art Bell:  
+Oh my! When I talked to your secretary,
+
+[01:03:03] Malachi Martin:  
+Yes.
+
+[01:03:03] Art Bell:  
+the other day,
+
+[01:03:05] Malachi Martin:  
+Yes.
+
+[01:03:05] Art Bell:  
+she said you were at the time we talked at an exorcism.
 
 [01:03:10] Malachi Martin:  
 That's right.
@@ -1322,10 +1346,10 @@ Well, yet I know that then there was another settlement or group in Louisville, 
 That's the one. It's the exact same school.
 
 [01:44:32] Malachi Martin:  
-Yeah, it is.
+Yeah, it is. Yeah, it is. Yeah. But I only had passing, passing acquaintance.
 
-[01:44:33] Caller 4:  
-Yeah, it is. Yeah. But I only had passing. But do you know you are aware that the Catholic Church is involved in vampirism?
+[01:44:40] Caller 4:  
+But do you know, you are aware that the Catholic Church is involved in vampirism?
 
 [01:44:44] Malachi Martin:  
 No, I'm not aware of that. That it that is officially involved in vampirism.
@@ -2420,7 +2444,13 @@ I don't, we don't understand the question fully. Please,
 Things that were around before there was a world.
 
 [02:31:00] Malachi Martin:  
-Before there was a world. Yeah. Well, the Lucifer and Satan and the other devils that we deal with today existed before there was a world.
+Before there was a world.
+
+[02:31:01] Caller 12 (Daniel):  
+Yeah.
+
+[02:31:03] Malachi Martin:  
+Well, the Lucifer and Satan and the other devils that we deal with today existed before there was a world.
 
 [02:31:16] Caller 12 (Daniel):  
 Mm-hmm. Anything besides them?
@@ -2789,7 +2819,13 @@ Hi, my name is Nick. I'm in Albuquerque.
 Hi, Nick.
 
 [03:01:46] Caller 16 (Nick):  
-I had a question for Father Malachi Martin. Yeah. You know, I've always been really intrigued with this passage in Genesis. It's Genesis 6:4, where they make reference to the Nephilim.
+I had a question for Father Malachi Martin.
+
+[03:01:51] Malachi Martin:  
+Yes.
+
+[03:01:53] Caller 16 (Nick):  
+You know, I've always been really intrigued with this passage in Genesis. It's Genesis 6:4, where they make reference to the Nephilim.
 
 [03:02:07] Malachi Martin:  
 Yes.

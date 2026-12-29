@@ -341,7 +341,13 @@ Mm-hmm.
 and then I- Do you have any idea how many people were so manipulated?
 
 [00:25:15] Dan Sherman:  
-Well, no. I was led to believe that it was a lot. I mean, not just a handful of people. And I'm assuming they played some sort of statistical roulette, so to speak, because in order for them to get people into the program, you know, from the people that were genetically managed, and then actually out of those people, all the ones that go into the military, and then out of those ones that go into the military, that happen to get into career fields that they can hold high-level security clearances and work on black projects around the gray project. I mean, you know, it's just a numbers game.
+Well, no. I was led to believe that it was a lot. I mean, not just a handful of people. And I'm assuming they played some sort of statistical roulette, so to speak,
+
+[00:25:27] Art Bell:  
+Mm-hmm.
+
+[00:25:27] Dan Sherman:  
+because in order for them to get people into the program, you know, from the people that were genetically managed, and then actually out of those people, all the ones that go into the military, and then out of those ones that go into the military, that happen to get into career fields that they can hold high-level security clearances and work on black projects around the gray project. I mean, you know, it's just a numbers game.
 
 [00:25:55] Art Bell:  
 All right, and again, the purpose of this manipulation, you were told, was so that communication would continue with this alien race, even if other electromagnetic means all failed.
@@ -452,7 +458,13 @@ All right, it was like a next generation biofeedback.
 Yeah, that's a good description, Art.
 
 [00:31:49] Art Bell:  
-Well, biofeedback is when they'll hook up to your heartbeat, respiration, and so forth and so on, and you can change it
+Well, biofeedback is when they'll hook up to your heartbeat, respiration, and so forth and so on,
+
+[00:31:55] Dan Sherman:  
+Mm-hmm.
+
+[00:31:56] Art Bell:  
+and you can change it.
 
 [00:31:58] Dan Sherman:  
 Exactly.
@@ -1544,7 +1556,13 @@ That's right. That timeline would be just about right.
 So the actual communication phase started probably around, well, whatever 25 years is after '64, so '89, I guess, somewhere around there. And but the experimentation phase started in '60, ended in '63. The actual genetic manipulation started in '63 and ended in what I was told January, or I think March. March of '68, and then, of course, those children grew up, and here we are.
 
 [01:57:51] Art Bell:  
-He asked a question about how many participants willingly participated versus those who were unwillingly led into it.
+He asked a question about how many participants willingly participated
+
+[01:57:56] Dan Sherman:  
+Yeah, I-
+
+[01:57:56] Art Bell:  
+versus those who were unwillingly led into it.
 
 [01:58:01] Dan Sherman:  
 No, I can't. Art, I can't imagine anybody unwillingly doing it. Just because of how they came, how my commander came across to me, and how he explained it, he was very, very personable. You know, it wasn't some sort of dictatorship.
@@ -2492,7 +2510,13 @@ Around time.
 Yeah, they didn't go through time, but they went around time with some sort of electromagnetic energy and using time.
 
 [03:01:29] Art Bell:  
-So in other words, very much like Howard Stern. All right, hang tight. We'll be right back and do another half hour. Dan Sherman is my guest. From the high and rainy desert, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. All right. I just got this from Dale in Atlanta. Atlanta, Georgia, he says nine manatees are have just been found dead in the Gulf Coast around Fort Myers, Florida, and red tide is suspected. Interesting. Lately, Dan, we've been receiving a lot of kind of ominous news about the environment, our environment. Were any messages you received oriented toward warnings or anything that would have to do with the environment at all?
+So in other words, very much like Howard Stern.
+
+[03:01:33] Dan Sherman:  
+Yeah.
+
+[03:01:35] Art Bell:  
+All right, hang tight. We'll be right back and do another half hour. Dan Sherman is my guest. From the high and rainy desert, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. All right. I just got this from Dale in Atlanta. Atlanta, Georgia, he says nine manatees are have just been found dead in the Gulf Coast around Fort Myers, Florida, and red tide is suspected. Interesting. Lately, Dan, we've been receiving a lot of kind of ominous news about the environment, our environment. Were any messages you received oriented toward warnings or anything that would have to do with the environment at all?
 
 [03:02:50] Dan Sherman:  
 No, nothing. Nothing. Nothing.
@@ -2888,7 +2912,7 @@ Oh hi, I'm calling from Los Angeles. I'm in Encino.
 Yes, sir.
 
 [03:14:23] Caller 27:  
-I've tried to call you many times. I'm glad to catch you. I hope you don't mind me check change the subject a little bit. I was wondering, what is the latest news on pictures coming back from the orbiter of around Mars regarding Cydonia?
+I've tried to call you many times. I'm glad to catch you. I hope you don't mind me change the subject a little bit. I was wondering, what is the latest news on pictures coming back from the orbiter of around Mars regarding Cydonia?
 
 [03:14:37] Art Bell:  
 Well, there are no pictures yet, sir. As a matter of fact, it'll be a number of months yet before we getting get any photographs at all.

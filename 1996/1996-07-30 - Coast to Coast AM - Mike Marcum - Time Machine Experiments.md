@@ -1483,10 +1483,10 @@ Oh yeah.
 All right. If you had to guess, what period of time are we talking about here?
 
 [00:52:24] Mike Marcum:  
-Well, that's that's that
+Well, that's that's that's just it.
 
 [00:52:26] Art Bell:  
-Just is. Just a guess. Just a guess. Assuming things continue to work out on your timeline, as you want them to, when? Just a guess.
+Just a guess. Just a guess. Assuming things continue to work out on your timeline, as you want them to, when? Just a guess.
 
 [00:52:38] Mike Marcum:  
 Well, assuming I don't run into any problems like technical problems, I'll probably hit maybe. Still need to finish electromagnets. I'm only about halfway done. That was probably a month.

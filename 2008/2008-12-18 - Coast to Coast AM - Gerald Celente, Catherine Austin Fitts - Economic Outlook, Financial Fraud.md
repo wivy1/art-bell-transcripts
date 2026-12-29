@@ -173,7 +173,7 @@ Cheap money. Trouble is that nobody can get a loan.
 No one could get a loan, and this cheap money, these fiat currencies, as I mentioned earlier, this is a global crisis. So what we're having, Art, is a typical depression scenario, and that is the yes, commodity prices, oil is falling across the board. Things are cheaper to buy, but the purchasing power is also going to go down along with it.
 
 [00:23:46] Art Bell:  
-By the way, as long as you're on oil, for just a second, I noticed that OPEC huffed and puffed and said they were going to blow away 2 million barrels a day in production, and oil went from I don't know $40-something or another down to about $36.50 or something like that. It just crazy. Oil is just falling, falling, falling. Where's it going? What's happening?
+By the way, as long as you're on oil, for just a second, I noticed that OPEC huffed and puffed and said they were going to blow away 2 million barrels a day in production, and oil went from I don't know $40-something or another down to about $36.50 or something like that. It just crazy. Oil is just falling, falling, falling. Where's it going? What's happening? How can that be?
 
 [00:24:13] Gerald Celente:  
 Well, this is it. We're in a global depression. That's what's coming next after the collapse. Look, it took them a year to admit that we were in a recession in 2008.

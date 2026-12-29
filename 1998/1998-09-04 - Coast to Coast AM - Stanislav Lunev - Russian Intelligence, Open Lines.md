@@ -656,13 +656,19 @@ Very old. 52.
 Thanks a lot. 52, and I'm 53. Stan, I'm 53. So, what do you mean, very old?
 
 [00:47:25] Stanislav Lunev:  
-52? After 50, usually it's very old. You know my favorite joke? If after 50 years old somebody wake up morning and doesn't have any pain, it means you are already dead.
+52? After 50, usually it's very old. You know, Art, my favorite joke? If after 50 years old somebody wake up morning and doesn't have any pain, it means you are already dead.
 
 [00:47:49] Art Bell:  
 Yeah, you're probably right. So you lived all your life in Russia. What part of Russia were you born in?
 
 [00:47:56] Stanislav Lunev:  
-In Leningrad. Leningrad. Just now it's Saint Petersburg, but it's one of paradoxes from Russian life, because one of the largest Russian military districts, located around Saint Petersburg, has absolutely the same name as before, Leningrad Military District.
+In Leningrad.
+
+[00:47:58] Art Bell:  
+Leningrad.
+
+[00:47:58] Stanislav Lunev:  
+Just now it's Saint Petersburg, but it's one of paradoxes from Russian life, because one of the largest Russian military districts, located around Saint Petersburg, has absolutely the same name as before, Leningrad Military District.
 
 [00:48:16] Art Bell:  
 Yeah. Well, I was in Saint Petersburg not long ago. Beautiful, beautiful city, and a little scary for me too. I thought.

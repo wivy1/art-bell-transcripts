@@ -164,7 +164,13 @@ Where's the mainstream media on this one-
 They seem to be ignoring it, don't they?
 
 [00:18:04] Art Bell:  
-Don't they? Well, Linda, as always, thank you very much. You'll be back within days, I know, because there's so much going on. Thank you, thank you for your work.
+Don't they? Well, Linda, as always, thank you very much. You'll be back within days, I know, because there's so much going on.
+
+[00:18:10] Linda Moulton Howe:  
+Right.
+
+[00:18:10] Art Bell:  
+Thank you, thank you for your work.
 
 [00:18:12] Linda Moulton Howe:  
 Thank you.

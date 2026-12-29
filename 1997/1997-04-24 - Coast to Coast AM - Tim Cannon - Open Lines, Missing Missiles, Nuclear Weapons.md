@@ -686,7 +686,13 @@ Eventually.
 Oh, good. Because I got the other one. I'm blind and thoroughly enjoyed the first book.
 
 [00:32:52] Art Bell:  
-Oh, everybody asks me about that. It is so much work writing a book that the truth is that when you get done, you don't want to think about it for a little while, and so you go into a period of dormancy. You understand, and then later you think about doing it on tape. So it will be there will be a version, but I don't want to think about it right now.
+Oh, everybody asks me about that. It is so much work writing a book that the truth is that when you get done, you don't want to think about it for a little while, and so you go into a period of dormancy.
+
+[00:33:04] Caller 9:  
+Uh-huh.
+
+[00:33:05] Art Bell:  
+You understand, and then later you think about doing it on tape. So it will be there will be a version, but I don't want to think about it right now.
 
 [00:33:12] Caller 9:  
 Okay, and then I had a couple other points. You know, Father Malachi Martin.

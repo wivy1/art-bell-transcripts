@@ -799,7 +799,7 @@ Yeah.
 Uh-huh. Well, I mean, everybody should at least bear in mind, shouldn't they, that if we begin a war, which seems a sure thing now, that it always has at least a potential, perhaps albeit hopefully a small one, of ending up that way.
 
 [01:19:18] Michio Kaku:  
-Well, I hope so. But like I said, if Egypt falls or Jordan is destabilized or God forbid, if Pakistan has a regime change, we're in big trouble. Okay. I said before, you know these terrorists-they see suicide as part of national policy.
+Well, I hope so. But like I said, if Egypt falls or Jordan is destabilized or God forbid, if Pakistan has a regime change, we're in big trouble. Okay. Like I said before, you know these terrorists-they see suicide as part of national policy.
 
 [01:19:35] Art Bell:  
 That's okay. Yes.
@@ -977,8 +977,8 @@ Negative mass.
 [01:35:24] Michio Kaku:  
 Now we don't know anything about it.
 
-[01:35:26] Art Bell:  
-That means it's less than a thing. It's not right.
+[01:35:25] Art Bell:  
+It's less- That means it's less than a thing. It's not- right?
 
 [01:35:30] Michio Kaku:  
 That's right. Okay. Now, negative energy, on the other hand, we have duplicated in the laboratory. This is the famous Casimir effect. We have actually duplicated negative energy in the laboratory. Some people have claimed that you can use that for a time machine, but it would be very, very feeble time machine. You wouldn't be able to teleport anything more than a tiny subatomic particle backwards in time. But the Casimir effect already exists. Measured in the laboratory several decades ago, in fact, is very tiny, but it gives you negative energy. If you had negative matter, you could manipulate it, and you could then begin to warp space and time so that this molasses that I talked about, right, would actually bend on itself, and you would get wormholes opening up. Okay, so negative matter almost immediately opens up a wormhole in space and time.
@@ -1722,7 +1722,7 @@ out of its orbit, and it would create huge catastrophes on the Earth. Flooding, 
 And these nearby plan or these planets, excuse me, these rogue planets do indeed theoretically exist. In other words, they're not under a major influence of any particular body at all. They simply are
 
 [02:40:34] Michio Kaku:  
-Basically been released from the gravitational pull of their mother star. And again, I don't expect to see this happen. But if it were to happen, we would have very little notice because planets do not give off light. And so anything wandering in the vicinity of the solar system could definitely
+Basically been released from the gravitational pull of their mother star. And again, I don't expect to see this happen. But if it were to happen, we would have very little notice because planets do not give off light. And so anything wandering in the vicinity of the solar system could definitely perturb the spin of the Earth.
 
 [02:40:51] Art Bell:  
 We wouldn't see it. We wouldn't see it coming.

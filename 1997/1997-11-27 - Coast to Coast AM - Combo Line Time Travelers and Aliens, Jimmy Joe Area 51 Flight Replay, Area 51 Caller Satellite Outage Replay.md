@@ -1708,7 +1708,13 @@ And I found it quite interesting after your show.
 Yes, so did I, because we were complaining about exactly that. If in fact the cause of the explosion was thought to be the center fuel tank, then why nothing? Why nothing? Nothing? Nothing? Why not grounding of 747s? Well, yeah, it's a lot of money, but at least why no modifications? And the very next day, they announce modifications.
 
 [01:28:46] Caller 16 (Jim):  
-I found that quite interesting. Yeah. Also, I got to see on the news the NYPD hacking Barney to death. One of the floats. They didn't. They didn't say that, but one of the Barneys went out of control, and the NYPD pulled out knives and started hacking the Barney to death.
+I found that quite interesting.
+
+[01:28:48] Art Bell:  
+Yeah.
+
+[01:28:48] Caller 16 (Jim):  
+Also, I got to see on the news the NYPD hacking Barney to death. One of the floats. They didn't. They didn't say that, but one of the Barneys went out of control, and the NYPD pulled out knives and started hacking the Barney to death.
 
 [01:29:01] Art Bell:  
 Did they really? Did they really do that?
@@ -3667,7 +3673,13 @@ I just had the Messiah on the phone here a little while ago.
 Oh yeah, I heard him too. Yeah, he sounds a little off the hook. You ask me.
 
 [02:34:44] Art Bell:  
-Well, you know what though? When you think about it. Yeah. Anybody, anybody who claimed to be the Messiah, would sound to most of the world's people a little off the hook. Okay. We wouldn't believe him, would we?
+Well, you know what though? When you think about it.
+
+[02:34:47] Caller 29:  
+Yeah.
+
+[02:34:48] Art Bell:  
+Anybody, anybody who claimed to be the Messiah, would sound to most of the world's people a little off the hook. Okay. We wouldn't believe him, would we?
 
 [02:34:58] Caller 29:  
 No.
@@ -4567,7 +4579,13 @@ Sure.
 Or, as you might put it,
 
 [03:02:51] Art Bell:  
-You know what? You know what? Oh, I don't doubt for one second that he believes what he's saying, and I'll bet if they did reverse speech, it would come up a hundred percent right on the mark. Now, does that mean that it's going to happen? I don't have the answer to that, but do I believe that Ed believes what he's saying? You bet.
+You know what? You know what? Oh, I don't doubt for one second that he believes what he's saying, and I'll bet if they did reverse speech, it would come up a hundred percent right on the mark.
+
+[03:03:04] Caller 38 (Matt):  
+That's interesting.
+
+[03:03:04] Art Bell:  
+Now, does that mean that it's going to happen? I don't have the answer to that, but do I believe that Ed believes what he's saying? You bet.
 
 [03:03:12] Caller 38 (Matt):  
 Okay, well that'd be kind of like a like taking a polygraph if you believe enough in what you're saying that you could pass.
@@ -4660,7 +4678,13 @@ Well, I recorded that original incident and I played it many times, searching fo
 So have I.
 
 [03:05:57] Caller 40:  
-And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November 7th. Yeah. My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some 20 odd, 30 odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
+And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November 7th.
+
+[03:06:14] Art Bell:  
+Yeah.
+
+[03:06:14] Caller 40:  
+My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some 20 odd, 30 odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
 
 [03:06:41] Art Bell:  
 The lovely Martha.

@@ -1691,7 +1691,13 @@ So they're protecting us, but right now we're at war with Afghanistan, and they'
 Well, if you look at, for example, the Northridge quake, all the energy from the Northridge quake was building on the San Andreas fault in Palmdale, directly underneath Edwards Air Force Base, and of course there's a gigantic top secret Northridge facility in that same area called the Ant Hill, and it was all building there. And the Northridge quake jumped in the opposite direction of the plate movement. It completely mystified everybody as to why the epicenter of the Northridge quake was a 9.3, and yet 2 miles away it's a five, and then it dives into the mountains and it's a four.
 
 [02:22:11] Art Bell:  
-Do you think all initiated with the use of Tesla technology?
+Do you think all initiated with the use of Tesla
+
+[02:22:15] Sean David Morton:  
+Yeah.
+
+[02:22:15] Art Bell:  
+technology?
 
 [02:22:15] Sean David Morton:  
 Yes, I do. Look at when the quake happened. It happened very early in the morning on Martin Luther King Day, specifically, which means that they wanted to be able to minimize any social unrest that might have occurred in the inner city. Schools were out. I mean, California is pretty much fixed. Within like six months, we got instant federal money, and in the we're in the process now of I think here's the problem. My theory is that with the series of quakes that we've seen out in the desert near Landers, Hector, out at China Lake, we just had a whole series of you know five and a half.

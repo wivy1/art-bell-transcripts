@@ -145,7 +145,13 @@ That answer changes according to the geography that is the target. If you're tal
 What are the - Bob, what are the basics of it? I mean, what does it say? What can we and can't we do? I don't need all the details, but I mean the big picture.
 
 [00:24:38] Robert Bigelow:  
-Well, it was passed in '67. A lot of countries were not part of that, and so at that point in time, it was anticipating that there was a mad lunar rush, and so the treaty wound up dictating that it was to be used for the general good of mankind, and essentially you could put a base on the moon, you could operate it like McMurdo in the Antarctic, but you couldn't really, you could never use it for military purposes, which is a good thing. That's good. And you also would be if you were to put any kind of business enterprise affiliated with the moon, it would fail because it would be required that that enterprise be sort of a charitable kind of operation. It would be something that would be for the good of mankind, essentially. But the language really is vague, and so there's ambiguity as to what the private sector might be able to do versus the sovereign countries. And there's a lot of countries that never agreed to anything because they never signed the treaty.
+Well, it was passed in '67. A lot of countries were not part of that, and so at that point in time, it was anticipating that there was a mad lunar rush, and so the treaty wound up dictating that it was to be used for the general good of mankind, and essentially you could put a base on the moon, you could operate it like McMurdo in the Antarctic, but you couldn't really, you could never use it for military purposes, which is a good thing.
+
+[00:25:10] Art Bell:  
+That's good.
+
+[00:25:10] Robert Bigelow:  
+And you also would be if you were to put any kind of business enterprise affiliated with the moon, it would fail because it would be required that that enterprise be sort of a charitable kind of operation. It would be something that would be for the good of mankind, essentially. But the language really is vague, and so there's ambiguity as to what the private sector might be able to do versus the sovereign countries. And there's a lot of countries that never agreed to anything because they never signed the treaty.
 
 [00:25:49] Art Bell:  
 Okay, let's say the Chinese got into space, and they are getting into space, Bob. And they flew to Mars somehow. They got to Mars and planted a Chinese flag on the red soil.
@@ -1262,6 +1268,9 @@ Thank you.
 
 [02:32:41] Caller 5 (Chris):  
 Mr. Bigelow, There's one kind of giant elephant in the room that I haven't really heard you address, and that's probably one of the holy grails of the physical problems that you mentioned earlier, and that is artificial gravity. Being in the space hotel, I can't imagine a lot of people being, you know, all of a sudden used to suddenly floating and going through 30, 60 days, however the lease is, just floating around. So how would you figure to solve the problem using like artificial gravity or training courses or what? I'll take my answer off the air.
+
+[02:33:19] Art Bell:  
+Okay.
 
 [02:33:19] Robert Bigelow:  
 Okay. Thank you. Yes. Well, our first target market, of course, is not the tourist sector per se. It is the professional astronaut community to expand those corps, expand those numbers, and those folks are more accustomed to expecting that and what that environment and what it has to offer. And secondly, if we go to serving prime clients, international science corporations, and even nations as clients, they may want payload specialists or they may not. So in that case, our own astronaut corps will function incidentally free of charge the experiments that they want to implement. But if they do want payload specialists, then we will train and fly those people as well. So they will probably be more orientated than the novice would be. In both of those instances, the tourist is in a novice category, and to date there have not been all that many for sure. And however, gee, if Anousheh Ansari is any example, she is a tremendous spokeswoman for tourism, and she was ecstatic about the experience that she had, and most of the other experiencers have felt the same way that they want to go back, and so I think that that having artificial gravity is probably not a prerequisite for getting these structures to be successful.

@@ -1046,10 +1046,10 @@ Just ground based. So they're putting it back up, I believe, but I don't know. Y
 Okay, Sergio on Skype, you're on the air.
 
 [01:53:40] Caller 2 (Sergio):  
-Yes. Good evening.
+Yes. Good evening, Art.
 
 [01:53:42] Art Bell:  
-Not I'm not hearing you very well. You're going to have to get very close to the microphone of whatever you're talking into.
+Not-I'm not hearing you very well. You're going to have to get very close to the microphone of whatever you're talking into.
 
 [01:53:47] Caller 2 (Sergio):  
 Yes. Good evening. Is that better?

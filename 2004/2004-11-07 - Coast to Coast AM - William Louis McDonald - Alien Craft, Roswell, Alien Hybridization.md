@@ -805,7 +805,7 @@ Are we?
 I just think it happened to the aliens first because some of them were mammaloids from other worlds, and some of them were mammals from this world.
 
 [01:14:50] Art Bell:  
-Got it. Yep, got it. And it's going to happen to us as well. In the meantime, we're sort of going to be a harvesting field for those who are already in need.
+Got it. Yep, got it. And it's going to happen to us as well. In the meantime, we're sort of going to be a harvesting field for those who are already in need, is a way of looking at it.
 
 [01:15:04] William Louis McDonald:  
 We are a harvestable, reproductive livestock commodity.
@@ -1387,7 +1387,16 @@ I was wondering if these spacecraft - are they biological and do they- can they 
 Not exactly. The spacecraft appear to be the most carefully grown woven metal lattices, where the molecules align from the north pole on a disc in a spiral that, at the microscopic level, takes it you know millions and millions of times around the vehicle till you get to the rim and then back down to the south pole in the belly, and the energy flows along these molecular lattices almost unimpeded in any way. They have absolute control.
 
 [02:01:30] Art Bell:  
-But you did allude to the fact that the biological- yeah, the occupants were in effect the ship, part of the ship, right? So-
+But you did allude to the fact that the biological-
+
+[02:01:33] William Louis McDonald:  
+The occupants.
+
+[02:01:35] Art Bell:  
+Yeah, the occupants were in effect the ship, part of the ship, right? So-
+
+[02:01:38] William Louis McDonald:  
+Yes.
 
 [02:01:39] William Louis McDonald:  
 The occupants, whether you've got 1 or 3 or 5 or 7 or 13 or whatever, they function as multiple brain nodes within the vehicle.

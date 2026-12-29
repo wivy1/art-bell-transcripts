@@ -136,7 +136,13 @@ Well, why would the military though whisper into the ear of Kreskin?
 Well, they're using him as the agent.
 
 [00:26:07] Art Bell:  
-Really? Have a hell of a test over Las Vegas. Yeah. Make a prediction. I don't think so.
+We're gonna, we're gonna really have a hell of a test over Las Vegas.
+
+[00:26:10] Caller 2:  
+Yeah. Well-
+
+[00:26:11] Art Bell:  
+Make a prediction. I don't think so.
 
 [00:26:11] Caller 2:  
 Could they be using this to introduce a fear factor into people? I personally
@@ -322,7 +328,7 @@ That is a reach.
 Yeah. You know the past stories about paladins and the winged horse, Pegasus, and gargoyles, the winged wolves, and the unicorn.
 
 [00:35:43] Art Bell:  
-Unicorn. Yeah. Sure.
+Unicorns. Yeah. Sure.
 
 [00:35:44] Caller 4:  
 It's never been mentioned that this they could possibly have been genetic experiments from prior civilizations.
@@ -499,7 +505,13 @@ Well, just theoretically, then, if that were to occur, what size tsunami or wave
 Ah, you've got right into a difficult point right from the beginning. It is contentious by a factor of ten how big that wave will be. Some modellers think it's only a meter, two meters, and other modellers think it's 10 meters as far as any coastline in the Pacific. So we really don't have the theory down in tsunami research about what submarine landslides will generate the size of wave they will generate. The one-meter wave, say at the lower end, it will still do things like Chile back in 1960. 10 meter one setting out, you know, you get a 500 miles from the coastline and the wave is still 10 meters high. You wouldn't see it necessarily. It's quite a long wave, so it might be 10 meters high over a distance of 100 kilometers, and that would do considerable damage. So when it got to a coastline,
 
 [00:50:46] Art Bell:  
-Another one that has hit our press was reported on NBC television. In fact, was this sudden discovery of some big? I can't exactly remember, like a crack or something or another in the middle of the Atlantic Ocean, they said could slide or change or something would happen there, and a gigantic tsunami, you know. And they showed cities getting wiped out, that kind of stuff. Yeah. What are they talking about?
+Another one that has hit our press was reported on NBC television. In fact, was this sudden discovery of some big? I can't exactly remember, like a crack or something or another in the middle of the Atlantic Ocean, they said could slide or change or something would happen there, and a gigantic tsunami, you know. And they showed cities getting wiped out, that kind of stuff.
+
+[00:51:13] Ted Bryant:  
+Yep.
+
+[00:51:13] Art Bell:  
+What, what, what are they talking about?
 
 [00:51:14] Ted Bryant:  
 They're talking about the Canary Islands, and they're the other set of volcanic islands that have been known to have chunks separate and slip into the ocean. And unfortunately, the way that the Canary Islands have broken up in the past, most of the direction of the landslide is towards North America.
@@ -1189,7 +1201,7 @@ Well, how far above the sea are you? I'm sorry.
 About 500 feet.
 
 [02:12:18] Art Bell:  
-Oh well, that's quite a ways. Seattle. How would Seattle fare, Ted?
+About fi- Oh well, that's a- that's quite a ways. Seattle. How would Seattle fare, Ted?
 
 [02:12:25] Ted Bryant:  
 I didn't want a question from Seattle.

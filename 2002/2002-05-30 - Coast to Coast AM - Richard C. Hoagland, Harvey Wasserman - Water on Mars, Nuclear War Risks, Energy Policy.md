@@ -1846,7 +1846,19 @@ All right. Well, the three major recreational drugs we have in this country, whi
 Yeah, I know.
 
 [01:47:17] Harvey Wasserman:  
-And so, hey, what are we doing here? But in terms of hemp as an industrial crop, you're right. Big money. Trillions of dollars. And energy, cloth, paper-that's just the start of it. And it's going to happen. I think Canada actually has gone taken steps towards it. Germany certainly has. And there are rumors. You know, I've tried to find out why pot was made illegal in the first place, and it's very hard to figure out. It happened in the mid 1930s.
+And so, hey, what are we doing here? But in terms of hemp as an industrial crop-
+
+[01:47:22] Art Bell:  
+Big money.
+
+[01:47:22] Harvey Wasserman:  
+You're right.
+
+[01:47:23] Art Bell:  
+Big money.
+
+[01:47:23] Harvey Wasserman:  
+Trillions of dollars. And energy, cloth, paper-that's just the start of it. And it's going to happen. I think Canada actually has gone taken steps towards it. Germany certainly has. And there are rumors. You know, I've tried to find out why pot was made illegal in the first place, and it's very hard to figure out. It happened in the mid 1930s.
 
 [01:47:45] Art Bell:  
 Yeah, it was really weird.

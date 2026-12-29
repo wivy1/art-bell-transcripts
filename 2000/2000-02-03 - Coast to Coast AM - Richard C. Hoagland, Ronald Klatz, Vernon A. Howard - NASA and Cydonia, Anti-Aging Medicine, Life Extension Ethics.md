@@ -469,10 +469,16 @@ Oh, really? What does that say?
 Well, on Tuesday, remember, I was on a week ago, last last Wednesday, discussing the faint signal.
 
 [00:37:40] Art Bell:  
-Oh, oh,
+Oh, oh, yes.
 
 [00:37:41] Richard C. Hoagland:  
-Yes. Stanford had thought they had detected after months of analysis.
+Stanford
+
+[00:37:41] Art Bell:  
+Of course.
+
+[00:37:41] Richard C. Hoagland:  
+Had thought they had detected after months of analysis.
 
 [00:37:44] Art Bell:  
 Yes.
@@ -887,7 +893,13 @@ Well, you better be sure before you start handing out the pills.
 Well, let's just hope that it is up to me who gets the pills, Art.
 
 [01:15:02] Art Bell:  
-Well, that's a whole separate. That's another argument altogether. Yeah.
+Well, that's a whole separate discussion.
+
+[01:15:03] Ronald Klatz:  
+That's another- that's another argument altogether.
+
+[01:15:05] Art Bell:  
+Yeah.
 
 [01:15:06] Ronald Klatz:  
 But what has happened in the first world countries that you know the population growth is not a problem in the first world countries. The U.S., Germany, Italy, Britain, Scandinavia, the first world nations have zero population growth. Actually, have negative population growth. I believe the reproductive rate in Italy right now is like 1.4 per couple. In the U.S. is something like 1.8 per couple.

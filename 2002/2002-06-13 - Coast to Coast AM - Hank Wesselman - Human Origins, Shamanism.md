@@ -1630,7 +1630,13 @@ Really,
 Very good way. And in fact, since that time, I've looked through my anthropology books, and I have found this same silhouette in rock art all over the world, in Barrier Canyon in Utah, in Ontario, in Arizona, in Africa, you see the same tall, sort of humanoid figure. Looks kind of like a guy in a black trench coat, but without any features whatsoever.
 
 [01:32:30] Art Bell:  
-Oh brother, oh brother. Yep. You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, I'll tell you exactly what he said because it's going to jive, I think, with what you're talking about. He said, "You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described, Professor. But now I can see them straight on."
+Oh brother, oh brother.
+
+[01:32:32] Hank Wesselman:  
+Yep.
+
+[01:32:33] Art Bell:  
+You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, I'll tell you exactly what he said because it's going to jive, I think, with what you're talking about. He said, "You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described, Professor. But now I can see them straight on."
 
 [01:33:14] Art Bell:  
 That's it.
@@ -1705,7 +1711,13 @@ I think so. I think so. This has to do with these evolutionary sleepers who seem
 Who's done these studies? Do you know?
 
 [01:37:18] Hank Wesselman:  
-Well, you know, Paul Ray has done a lot of it. He's done a lot of the demographics on the values, the trends, the beliefs of this very interesting population. He calls them the cultural creatives. For me as an evolutionary scientist, the fact that that many people have had these experiences, and the fact that in the workshops and seminars that I do, I can use the drum or the rattle, and I can double-click this program on people's hard drives so that they vision successfully, very much like traditional tribal shamans, on the very first go. You know, there were stories this last weekend. For example, I was working with Gregg Braden and Barbara Marx Hubbard. Oh, yeah. We did a day of co-creation together.
+Well, you know, Paul Ray has done a lot of it. He's done a lot of the demographics on the values, the trends, the beliefs of this very interesting population. He calls them the cultural creatives. For me as an evolutionary scientist, the fact that that many people have had these experiences, and the fact that in the workshops and seminars that I do, I can use the drum or the rattle, and I can double-click this program on people's hard drives so that they vision successfully, very much like traditional tribal shamans, on the very first go. You know, there were stories this last weekend. For example, I was working with Gregg Braden and Barbara Marx Hubbard.
+
+[01:37:58] Art Bell:  
+Oh, yes.
+
+[01:37:58] Hank Wesselman:  
+We did a day of co-creation together.
 
 [01:37:59] Art Bell:  
 Yes.

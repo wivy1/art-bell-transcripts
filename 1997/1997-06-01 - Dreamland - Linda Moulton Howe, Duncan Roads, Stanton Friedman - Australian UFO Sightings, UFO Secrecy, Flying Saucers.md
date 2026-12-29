@@ -818,7 +818,7 @@ Great.
 And one last. That and this is a big one. Make it a fast answer if you can. Why is there so damn much conflict among UFO researchers?
 
 [01:46:56] Stanton Friedman:  
-I think part of it is stimulated by the government. Disinformation always follows when good information has leaked out. There's also who's king of the hill. But as I said earlier, I spoke with Kevin Randle today. We agreed about a whole bunch of things. There wasn't any bad words between us at What's important here is the reality in Roswell's case of Roswell, not the trivial details that we differ on. So, some of us at least are trying to change that. The enemy is the Air Force. You know what I mean.
+I think part of it is stimulated by the government. Disinformation always follows when good information has leaked out. There's also who's king of the hill. But as I said earlier, I spoke with Kevin Randle today. We agreed about a whole bunch of things. There wasn't any bad words between us at all. What's important here is the reality in Roswell's case of Roswell, not the trivial details that we differ on. So, some of us at least are trying to change that. The enemy is the Air Force. You know what I mean.
 
 [01:47:30] Art Bell:  
 All right, back to the phones, east of the Rockies. You're on the air with Stanton Friedman. Hello, where are you, please?

@@ -1910,10 +1910,16 @@ Thank you so much.
 I'm glad you made it through too. Thank you very much. Ah my, the things you.
 
 [02:20:36] Evelyn Paglini:  
-Oh, I've done a lot. Especially on Friday the 13th, a long time ago, Bill Veeck hired me to take the bad luck off the White Sox and put it on the opposing team. Oh my God. We won that day.
+Oh, I've done a lot. Especially on Friday the 13th, a long time ago, Bill Veeck hired me to take the bad luck off the White Sox and put it on the opposing team.
+
+[02:20:46] Art Bell:  
+Oh my God.
+
+[02:20:46] Evelyn Paglini:  
+We won that day.
 
 [02:20:49] Art Bell:  
-Huh. Do you think that a lot of sports teams use the services of people like yourself?
+Uh-huh. Do you think that a lot of sports teams use the services of people like yourself?
 
 [02:20:57] Evelyn Paglini:  
 No, but they should.

@@ -1259,7 +1259,7 @@ So you know it was very depressing when I was first on the internet years and ye
 So, from the seeds of doomsday comes possibly the salvation of humanity.
 
 [02:09:51] Michio Kaku:  
-That's why I see the seeds trying to bust through the shoots, the bud trying to bust through this pessimism, because when I was on the internet, it was quite depressing at first realizing that this was a Pentagon device that I was basically allowed to use because scientists were hooked up first, and it was used basically as a doomsday machine. But now, I mean, think about it. Even Greenpeace uses the internet now to organize demonstrations to save the whales.
+That's right. That's why I see the seeds trying to bust through the shoots, the bud trying to bust through this pessimism, because when I was on the internet, it was quite depressing at first realizing that this was a Pentagon device that I was basically allowed to use because scientists were hooked up first, and it was used basically as a doomsday machine. But now, I mean, think about it. Even Greenpeace uses the internet now to organize demonstrations to save the whales.
 
 [02:10:21] Art Bell:  
 I know. I've frequently wondered how the government feels about that.
@@ -1427,7 +1427,13 @@ Well, the X-rays will hit our atmosphere and cause an electromagnetic pulse. You
 Yes.
 
 [02:24:07] Michio Kaku:  
-And that could wipe out electronics, communications, your CD, your toaster, and the internet. The internet could be paralyzed. Satellites could be blinded by this burst of radiation. And if a supernova is really close, it could kill life on Earth. We once thought that the dinosaurs were killed off by a supernova. Now we believe it was a asteroid or comet that hit Mexico 65 million years ago, the Yucatan of Mexico. But we used to think it was a supernova that wiped out the dinosaurs. So that's a very unstable star. And as I mentioned, Betelgeuse is unstable and probably will undergo supernova, not in our lifetime, of course. But when it does happen, it could be a little bit dangerous. It's not very close, but it's close enough to cause trouble with communications, cause weather changes, and you know, a burst of X-rays. It could kill a lot of life forms on the earth.
+And that could wipe out electronics, communications, your CD, your toaster, and anything electronic.
+
+[02:24:12] Art Bell:  
+The internet.
+
+[02:24:13] Michio Kaku:  
+The internet could be paralyzed. Satellites could be blinded by this burst of radiation. And if a supernova is really close, it could kill life on Earth. We once thought that the dinosaurs were killed off by a supernova. Now we believe it was a asteroid or comet that hit Mexico 65 million years ago, the Yucatan of Mexico. But we used to think it was a supernova that wiped out the dinosaurs. So that's a very unstable star. And as I mentioned, Betelgeuse is unstable and probably will undergo supernova, not in our lifetime, of course. But when it does happen, it could be a little bit dangerous. It's not very close, but it's close enough to cause trouble with communications, cause weather changes, and you know, a burst of X-rays. It could kill a lot of life forms on the earth.
 
 [02:25:04] Art Bell:  
 Well, the earth has received some immense blasts that they've documented, actually fairly recently.
@@ -1829,7 +1835,13 @@ Well, let's say you have a terrorist with two or three atomic bombs.
 Right.
 
 [02:55:18] Michio Kaku:  
-Are they going to fire them at the United States and have them shot down, or are they going to put them on a cruise missile to fly underneath ground radar to hit San Francisco, or you would just put them on a tugboat and send them into San Francisco Harbor, or you'd disguise it as heroin and ship it through Texas. I mean, we can't stop heroin coming into our borders. What chance are we going to have of stopping a homemade atomic bomb from coming in our borders and being dropped into our sewer system? And someone says, well, you know, give me $1 million, or else I'll blow up El Paso, Texas, and their sewer system.
+Are they going to fire them at the United States and have them shot down, or are they going to put them on a cruise missile to fly underneath ground radar to hit San Francisco, or you would just put them on a tugboat and send them into San Francisco Harbor, or you'd disguise it as heroin and ship it through, through Texas. I mean, we can't stop heroin coming into our borders.
+
+[02:55:38] Art Bell:  
+Yeah. Yeah, I know. Mm-hmm.
+
+[02:55:41] Michio Kaku:  
+What chance are we going to have of stopping a homemade atomic bomb from coming in our borders and being dropped into our sewer system? And someone says, well, you know, give me $1 million, or else I'll blow up El Paso, Texas, and their sewer system.
 
 [02:55:54] Art Bell:  
 Actually, it's surprising, and it hasn't happened yet.

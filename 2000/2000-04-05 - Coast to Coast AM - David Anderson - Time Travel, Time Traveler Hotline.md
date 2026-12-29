@@ -749,10 +749,10 @@ Yeah.
 Detroit cars.
 
 [00:29:50] Caller 4:  
-Right.
+Right. The main differences-
 
 [00:29:51] Art Bell:  
-The main differences. Ozone depletion, ocean warming, all the problems we've got.
+Ozone depletion, ocean warming, all the problems we've got?
 
 [00:29:55] Caller 4:  
 Basically, yeah.

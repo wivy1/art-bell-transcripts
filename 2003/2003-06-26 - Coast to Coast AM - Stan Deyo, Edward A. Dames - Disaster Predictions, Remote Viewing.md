@@ -1126,7 +1126,13 @@ Yeah, big special on Asahi TV Channel 10. I'm pretty well known in Japan now, an
 Do you find more cooperation from government officials, local police, you know, agencies of varying sorts in Japan than you do here?
 
 [01:42:03] Edward A. Dames:  
-I have everything I want there. Really, even the parents are so thankful for anything that my team and I can do anything. The police, the media, everybody in the states. I have to do it clandestinely.
+I have everything I want there.
+
+[01:42:07] Art Bell:  
+Really?
+
+[01:42:07] Edward A. Dames:  
+Even the parents are so thankful for anything that my team and I can do. Anything. The police, the media, everybody. In the States, I have to do it clandestinely.
 
 [01:42:16] Art Bell:  
 Yes. Why? Why do you think there is such a large difference? What is it about our nature that makes you look like the wicked witch of the west here in the west?
