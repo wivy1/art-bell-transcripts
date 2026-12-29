@@ -1588,7 +1588,7 @@ Oh well, of course not. Nor is you know. Nor are you, and that's a lot of people
 Yeah, but he's. It's getting to the point with Elvis where it's almost like a religion.
 
 [01:11:38] Caller 16 (Tony):  
-Oh yeah, well these people have to have something, aren't I? I mean, they're letting so many of these motor voter illegal aliens in nowadays that you know there's only a little piece of America left, or what we know of it. That is the white America.
+Oh yeah, well these people have to have something, Art. I mean, they're letting so many of these motor voter illegal aliens in nowadays that you know there's only a little piece of America left, or what we know of it. That is the white America.
 
 [01:11:50] Art Bell:  
 Well, there's a good approach, Tony. You're worried about illegal aliens coming in, so get down and worship a crying bust of Elvis Presley.
@@ -1942,7 +1942,13 @@ No, I do, but I really don't want to give that information out.
 Why not?
 
 [01:24:27] Caller 22:  
-You know. Why not? But I will. But I will send you some information on it. But I was just curious if you had ever.
+You know.
+
+[01:24:28] Art Bell:  
+Why not?
+
+[01:24:29] Caller 22:  
+But I will. But I will send you some information on it. But I was just curious if you had ever.
 
 [01:24:32] Art Bell:  
 Why would you refuse to share that with my audience? I mean, if people could actually move those kind of incredible stones, one person could do it. Why?
@@ -3115,13 +3121,19 @@ How does she hide her hickeys?
 Some display them proudly.
 
 [02:27:21] Art Bell:  
-Yeah, that's what I meant by victim across the top of the forehead. All right, well, thank you very much. Does it surprise you that in this day and age, so many claim to be vampires. Does it surprise you? It does me a little bit. Of all the things that people might claim to be, even just to come to get radio time or whatever, to claim to be a vampire-pretty strange. Both of the calls so far, pretty strange. East of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off.
+Yeah, that's what I meant by victim across the top of the forehead. All right, well, thank you very much. Does it surprise you that in this day and age, so many claim to be vampires. Does it surprise you? It does me a little bit. Of all the things that people might claim to be, even just to come to get radio time or whatever, to claim to be a vampire-pretty strange. Both of the calls so far, pretty strange. East of the Rockies, you're on the air. Hello.
+
+[02:27:58] Caller 27:  
+Hello.
+
+[02:27:59] Art Bell:  
+Hello. Turn your radio off.
 
 [02:28:02] Caller 27:  
 I'm sorry.
 
 [02:28:03] Art Bell:  
-That's all right. On the air.
+That's all right.
 
 [02:28:04] Caller 27:  
 Couldn't help it.
@@ -3874,7 +3886,10 @@ No.
 No. I spent six years in the U.S. Army. I know how to defend myself.
 
 [02:47:23] Art Bell:  
-Well, it sounds to me like you'd end up with your head at your feet. I don't think so.
+Well, it sounds to me like you'd end up with your head at your feet.
+
+[02:47:27] Caller 31:  
+I don't think so.
 
 [02:47:29] Caller 29:  
 Most certainly, young man. We should arrange.
@@ -3919,13 +3934,16 @@ Do you feed, and how often do you need to feed?
 Well, only once a week. But I only killed one person. I was a vampire, so I don't kill my people that I run into. I just take a little bit of blood, not enough to kill them.
 
 [02:48:17] Caller 29:  
-He's getting more realistic all the time, aren't?
+He's getting more realistic all the time, Art.
 
 [02:48:19] Art Bell:  
 Is he?
 
+[02:48:20] Caller 29:  
+Yes, he-
+
 [02:48:20] Caller 31:  
-Yes, he. And I usually have sex with them when I'm doing it.
+And I usually have sex with them when I'm doing it. That's how I trap them.
 
 [02:48:22] Caller 29:  
 That's the second part of what I would have asked him.
@@ -4027,22 +4045,28 @@ All right. All right. Well, I thank you both for the call. Have a good morning, 
 Yes, I was wondering if you got my email.
 
 [02:51:09] Art Bell:  
-Did I? Now, what kind of question is that? Now, so you've got your radio on too already. That's two strikes against you. That's two strikes against me.
+Did I? Now, what kind of question is that? Now, see, you've got your radio on too. Already that's two strikes against you.
 
-[02:51:18] Caller 32:  
-I turn it off.
+[02:51:16] Caller 32:  
+Oh, I can turn it off.
+
+[02:51:18] Art Bell:  
+That's two strikes against you.
+
+[02:51:19] Caller 32:  
+I turned it off.
 
 [02:51:19] Art Bell:  
 All right, you got it off. Did I get your email?
 
 [02:51:21] Caller 32:  
-Yeah, I went.
+Yeah, I want to know-
 
 [02:51:21] Art Bell:  
-How can you start a conversation like that? Do you know how much email I get? Three to four hundred pieces of email a day.
+How can you start a conversation like that? Do you know how much email I get? Three to four hundred pieces of email a day. So-
 
-[02:51:26] Caller 32:  
-So I've heard people ask you.
+[02:51:28] Caller 32:  
+I've heard people ask you.
 
 [02:51:28] Art Bell:  
 Okay, then yes, I got your email. Thank you very much. Have a good morning. Wildcard line, you're on the air. Hello. Goodbye. East of the Rockies, you're on. Wait a minute, east of the Rockies. Now you're on the air. Hello. Go. Oh, I see what I've done here. I had this on. I'm sorry. On my Dracula line, you're on the air.
@@ -4774,13 +4798,19 @@ I'm sorry. I'm not trying to do that. I just I heard a lot of stuff that you kno
 Well, even I know that, so I that's why I opened this particular line for that. I don't want to know where you are,
 
 [03:19:32] Caller 39:  
-But you know, you can almost look at you know this guy that supposedly tracks down people. You realize there are good and bad. I thought
+But you know, you can almost look at you know this guy that supposedly tracks down people. You realize there are good and bad. I am-
 
 [03:19:40] Art Bell:  
-Now I thought that guy was for real. Well, The hunter.
+I thought, now I thought that guy was for real.
 
-[03:19:45] Caller 39:  
-I okay. Just let me ask this: what is the motivation? I mean, if you're gonna track something, sure. If there's killing, and there's a part of the world that I know that are very bad. I mean, could tell you things that yeah, they ought to be tracked down and destroyed, but he talked about killing them, and that's not the term. It's destroying because they don't.
+[03:19:44] Caller 39:  
+Well-
+
+[03:19:44] Art Bell:  
+The hunter.
+
+[03:19:46] Caller 39:  
+I- okay. Just let me ask this: what is the motivation? I mean, if you're gonna track something, sure. If there's killing, and there's a part of the world that I know that are very bad. I mean, could tell you things that yeah, they ought to be tracked down and destroyed, but he talked about killing them, and that's not the term. It's destroying because they don't.
 
 [03:20:07] Art Bell:  
 Well, maybe he said killing so that we might. I mean, after all, that's what we understand as termination.

@@ -1312,10 +1312,10 @@ Absolutely.
 Well,
 
 [01:20:47] Al Bielek:  
-This went on for a period of time. Subjectively, we could only estimate the time as perhaps about two minutes, and that's strictly a subjective estimate. And the next thing we know, we're landing and standing on our feet in some kind of a place. It was night, and a
+This went on for a period of time. Subjectively, we could only estimate the time as perhaps about two minutes, and that's strictly a subjective estimate. And the next thing we know, we're landing and standing on our feet in some kind of a place. It was night, and, uh-
 
 [01:21:06] Art Bell:  
-Gentle landing, a crash.
+A gentle landing, a crash?
 
 [01:21:07] Al Bielek:  
 It was a gentle landing.

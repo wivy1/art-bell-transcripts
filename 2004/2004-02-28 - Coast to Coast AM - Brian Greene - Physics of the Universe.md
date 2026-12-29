@@ -917,7 +917,7 @@ Would such an equation possibly bring with it some great new control or power or
 I doubt it. I really, very much doubt it. But you know, when the folks were developing quantum mechanics in the '20s and '30s, I don't think they had in mind that it could lead to both powerful weapons and also powerful gadgetry that has changed the face of the world as we know it. I mean, it's one thing to emphasize the negative, which I think is important because we need to bear these lessons of history in mind. But one should equally well emphasize that without quantum theory, we wouldn't have personal computers, we wouldn't have cell phones, we wouldn't have lasers, we wouldn't have all manner of medical technology that saves lives around the world.
 
 [01:10:30] Art Bell:  
-The world,
+Mm-hmm.
 
 [01:10:30] Brian Greene:  
 So indeed science can go both ways. It provides powerful tools. The question is, what do people do with the tools? You know, a hammer can do good things. A hammer can do bad things. It really depends on whose hand you place the hammer. So, in terms of string theory itself, though, I should say that the scales at which we are describing the universe are so incredibly small. The strings in the conventional formulation are a hundredth of a billionth of a billionth the size of an atomic nucleus. That's how small they are. So, it's a little hard for me to imagine that in any reasonable length of time, people will use string theory to do anything really practical, bad or good, in the world around us. Really, it's more a matter of understanding the deep laws of the universe.
@@ -1777,10 +1777,16 @@ All right, fine. Here it is. It's just like a million other stories. It just hap
 Ah, you see, once all begins to bother me.
 
 [02:06:11] Art Bell:  
-No, no, no, no, no. Don't listen.
+No, no.
+
+[02:06:12] Brian Greene:  
+Because once could be coincidence.
+
+[02:06:12] Art Bell:  
+No, no, no. Don't- listen!
 
 [02:06:14] Brian Greene:  
-Okay,
+Okay, okay.
 
 [02:06:14] Art Bell:  
 Listen to the story before you decide. Here I am in Santa Barbara, California, where I lived at the time.
@@ -1885,10 +1891,10 @@ It depends on how it was presented to me. If it was presented as proof that prec
 I bet you'd hit delete faster than I could say precognition. Wildcard line.
 
 [02:18:00] Brian Greene:  
-How long did it take you to click?
+Okay, how long did it take you to say-
 
-[02:18:04] Art Bell:  
-Wildcard line. You're on the air with Dr. Brian Greene. Hello.
+[02:18:03] Art Bell:  
+Click! Wildcard line. You're on the air with Dr. Brian Greene. Hello.
 
 [02:18:07] Caller 11:  
 Hi, Dr. Greene, and a pleasure to talk to you both. Hey, Dr. Greene. Now, will you publish if you're ever sitting on a couch and you have this same experience, and it actually happens? I'm sure at some point in your life it would have to happen. It sure did to me a couple of times, though.
@@ -1908,11 +1914,38 @@ Well, what I experienced, though, Doctor, was more like a freight train. It wasn
 [02:19:10] Brian Greene:  
 Right. That's the difference. I don't think I've ever had that experience.
 
-[02:19:12] Caller 11:  
-I have two scientific things to ask you. What a pleasure it is to be able to do that. Thanks, Art, for your show to build a rookie physicist all my life as a hobby. Could it ever be that the time paradox, if I traveled in time across the universe, or at any other point, arrived there at that time. We'll say to before you kill your mother or whatever, I'm there. I exist in reality in the physics in the way you've been speaking tonight. My molecular structure is there now. If I kill my mother, there is no paradox because I simply was there at that time, and time from that point forward travels, we'll say, on that tangent or on that skew that it is then, but there is no leap then that physics would enforce. And then another quick question. I'll hang up and let you answer.
+[02:19:12] Art Bell:  
+All right.
+
+[02:19:13] Caller 11:  
+I have two scientific things to ask you. And what a pleasure it is to be able to do that. And thanks, Art, for your show
+
+[02:19:18] Art Bell:  
+Sure.
+
+[02:19:18] Caller 11:  
+To build
+
+[02:19:19] Art Bell:  
+Sure.
+
+[02:19:20] Caller 11:  
+A rookie physicist all my life as a hobby. Could it ever be that the time paradox, if I traveled in time across the universe, or at any other point, arrived there at that time. We'll say to before you kill your mother or whatever, I'm there. I exist in reality in the physics in the way you've been speaking tonight. My molecular structure is there now. If I kill my mother, there is no paradox because I simply was there at that time, and time from that point forward travels, we'll say, on that tangent or on that skew that it is then.
+
+[02:19:57] Brian Greene:  
+Sure.
+
+[02:19:57] Caller 11:  
+But there is no leap then that physics would enforce. And then another quick question. I'll hang up and let you answer.
 
 [02:20:03] Art Bell:  
-Well, now let him address that one. Okay.
+Well, now let him address that one.
+
+[02:20:05] Brian Greene:  
+Sure.
+
+[02:20:05] Caller 11:  
+Okay.
 
 [02:20:05] Brian Greene:  
 So that's a good question, and indeed, it turns out that one of the ways around the paradox that we discussed during the show really is a rephrasing of what you were just describing, because you basically want to say that the future unfolds from that moment when you kill your grandmother, and things just unfold as they're going to unfold in this new reality that emerges from this new act that you carried out in what we traditionally would call the past. That really is essentially the multiple universes picture, that you go to the past and you change things, you change them and thereby create a new future, and that new future unfolds in a new universe. That really is the multiple worlds explanation.
@@ -2124,7 +2157,16 @@ Okay,
 What I don't want you to have the feeling is that we pull these extra dimensions out of a hat to solve a problem.
 
 [02:30:50] Caller 12:  
-No, I understand that. Yeah. Because it's sort of like when I was in high school, you could conceptualize as a sentence a cone existing beyond its apex, but within our notion of mathematics and our dimensionality, it can't. But by going into additional dimensions, that cone can exist beyond its apex.
+No, I understand that.
+
+[02:30:51] Art Bell:  
+No.
+
+[02:30:52] Brian Greene:  
+Yeah.
+
+[02:30:52] Caller 12:  
+Because it's sort of like when I was in high school, you could conceptualize as a sentence a cone existing beyond its apex, but within our notion of mathematics and our dimensionality, it can't. But by going into additional dimensions, that cone can exist beyond its apex.
 
 [02:31:10] Art Bell:  
 All right, both of you, caller.
@@ -2235,10 +2277,10 @@ Right. Exactly.
 But that we all take into account. Let's assume that we know how to do that.
 
 [02:39:16] Art Bell:  
-That's a pretty cool question. I mean, if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get.
+That's a pretty cool question. I mean, if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get, because-
 
 [02:39:29] Brian Greene:  
-Because you're going a little bit further. So if you go to quantum entanglement, the caller's question, as I understood it, just had signals going back and forth. It could have been a ham radio. It was just two observers.
+You're going a little bit further. So if you go to quantum entanglement, the caller's question, as I understood it, just had signals going back and forth. It could have been a ham radio. It was just two observers.
 
 [02:39:39] Art Bell:  
 Well, quantum entanglement would offer the only hope of instantaneous, faster-than-light communication.

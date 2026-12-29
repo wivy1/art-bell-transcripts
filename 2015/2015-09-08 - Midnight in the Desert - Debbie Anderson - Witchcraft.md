@@ -644,7 +644,19 @@ Okay,
 But I'm sure she doesn't. That that has no effect on her at all. What weather? You know, she doesn't come to me for legitimacy, and I would be curious as to why she would call herself a witch. I just don't. I don't see it.
 
 [00:38:47] Art Bell:  
-Yeah, I don't see it either. And then on top of everything else, I think the first question I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, "Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? From the high priestess of the Church of Satan, and you don't worship Satan.
+Yeah, I don't see it either. And then on top of everything else, I think the first question I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, "Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? I mean-
+
+[00:39:11] Debbie Anderson:  
+From-
+
+[00:39:11] Art Bell:  
+You're the high priestess of the Church of Satan, and you don't worship Satan.
+
+[00:39:14] Debbie Anderson:  
+Worship Satan.
+
+[00:39:15] Art Bell:  
+Yeah.
 
 [00:39:16] Debbie Anderson:  
 I read the Satanic Bible many, many years ago, and what I got from it, and what I know of Anton LaVey, is that he was a consummate carny, a showman, and it's a lot of smoke and mirrors. I don't know what they really believe, but it's a lot of effect, and good ritual is a good effect of whether it be a satanic ritual, which I've never seen or participated in, or a Wiccan ritual, or a Freemasonic ritual, or a Catholic ritual. These are all very powerful, experiential, passion plays, if you will. And it takes an artist to pull it off.

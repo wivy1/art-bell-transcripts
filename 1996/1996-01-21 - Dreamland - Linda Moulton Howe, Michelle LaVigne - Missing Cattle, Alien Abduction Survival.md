@@ -1306,6 +1306,9 @@ My only question was, I think you covered it pretty much all, except I'm just cu
 [01:21:16] Michelle LaVigne:  
 The answer is yes. Completely stunning. Last week, like I said, last week I had this particularly odd conversation with this person. I came home. I wrote. I'm in the habit of writing in my journal, so I wrote down what we talked about in my journal, and then I picked up my email. And in my email, I got a letter from this person saying to me, "You know, I saw you last night, and this is what we talked about. Do you remember?" And it totally, I was totally elated by it. I was so excited by it because it was a two-way conversation, and we came home.
 
+[01:21:46] Art Bell:  
+That is incredible.
+
 [01:21:46] Michelle LaVigne:  
 Both of us went in our separate directions. Her to Michigan, me to New Hampshire, and we recalled it.
 

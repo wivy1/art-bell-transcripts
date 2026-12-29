@@ -161,13 +161,25 @@ So you had to get inward in all that noise and all of those feelings that you we
 All those sounds that people make when they're thinking without knowing we are spiritual. This is what I gain the most out of it, Art. In this world of where medicine is, it's better living through chemistry because chemistry has helped me. It's helped me right here. I've seen it again how terrified people are because they forget how spiritual we are and how interconnected that we are. Now truly loving and close, every single one of us are. And all I know is, I didn't know you went on the air and told people to think about me and to send me love and to send prayers or thoughts or whatever that they would want to do. But I felt it.
 
 [00:16:46] Art Bell:  
-I did, Dannion, because I they are because I believe in the power of prayer.
+I did, Dannion, because I-
+
+[00:16:48] Dannion Brinkley:  
+Hey, Art.
+
+[00:16:48] Art Bell:  
+Because I believe in the power of prayer. I'm-
 
 [00:16:50] Dannion Brinkley:  
-I'm listen to me. If you were lying right now, if you were trying to tell me that you did not do it, I would know you were a liar. Because through that phone and through this place, all of a sudden I began to be bathed in a love of energy that could only be somebody loving me, not somebody concerned with my health, but somebody loving me to take a time from a moment from their job, or from what they were doing, and I'm in here hurting, hurting, and think about whoever they knew about me or whatever they knew about me, to care about me. Room filled with a blue hue, and I'm not, you know, I'm not on drugs or anything. I live in this world and I see it and I'm bathed in it and I'm watching it, and I see myself starting to break and come out of it. Where I say, no surgery, we're not going to do it. Let me fight it. Let me fight it. Let me fight it. And I would do things to. I played. I listened to music eight hours a day. I put on Steven Halpern and the healing tapes, some guided imagery tapes, and I stayed deep inside myself, and I kept pulling that love.
+Art, listen to me. If you were lying right now, if you were trying to tell me that you did not do it, I would know you were a liar. Because through that phone and through this place, all of a sudden I began to be bathed in a love of energy that could only be somebody loving me, not somebody concerned with my health, but somebody loving me to take a time from a moment from their job, or from what they were doing, and I'm in here hurting, hurting, and think about whoever they knew about me or whatever they knew about me, to care about me. Room filled with a blue hue, and I'm not, you know, I'm not on drugs or anything. I live in this world and I see it and I'm bathed in it and I'm watching it, and I see myself starting to break and come out of it. Where I say, no surgery, we're not going to do it. Let me fight it. Let me fight it. Let me fight it. And I would do things to. I played. I listened to music eight hours a day. I put on Steven Halpern and the healing tapes, some guided imagery tapes, and I stayed deep inside myself, and I kept pulling that love.
 
 [00:18:00] Art Bell:  
-You know, I talked to your cousin who took you to the hospital. He said you began that process. He said, as a matter of fact, Dannie hardly said two words to me all the way to the hospital. He started two-hour drive. He start yeah. He started to go into himself all at that point before even got to the doctor. Is that right?
+You know, I talked to your cousin who took you to the hospital. He said you began that process. He said, as a matter of fact, Dannie hardly said two words to me all the way to the hospital. He started to go-
+
+[00:18:11] Dannion Brinkley:  
+On a two-hour drive.
+
+[00:18:12] Art Bell:  
+Yeah. He started to go into himself at that point before he even got to the doctor. Is that right?
 
 [00:18:18] Dannion Brinkley:  
 Yeah, but to see Art, I didn't know he told you that. But Art in the way that I've learned through 22 years of near-death experiences, and the way that I've learned and I've looked at the vision that I had, I never ever put it into the true context that they were everybody else was out there just like me, and that we're close together, and the people who listen to this radio show and the whole world together, we have a connection to each other that somewhere exists within the framework of our mental and physical dynamic, and it's the spiritual dynamic, and it's there because I go inside where I know where that spiritual place is. I built the center for why I have it down in you know why I built the center is why I write the books, why I work on it. That's why I did it.
@@ -236,7 +248,13 @@ How do you do that?
 Well, you do it through a different like the foods that you, the supplements that you're just talking about, really taking a good look at your spiritual self, finding practical spirituality, and practicing things like meditating. I've listened to music eight hours a day, inner sancting music with my earplugs. I never don't. I never not take my earplugs out, and I bear the pain and I focus in my body to heal. I change my blood pressure in here. If I need the blood pressure to a certain place, and nurses they act funny, and my cardiologist is, he's just been with me for so long, and he knows that I use alternatives and I use compatible medicines and I use energy medicines and qigong.
 
 [00:24:41] Art Bell:  
-Well, does he agree with you? I mean, does he understand? He's seen it enough, so he knows it works now, and he doesn't shake his finger at you.
+Well, does he-
+
+[00:24:41] Dannion Brinkley:  
+Why, Art?
+
+[00:24:42] Art Bell:  
+Does he agree with you? I mean, does he understand? He's seen it enough, so he knows it works now, and he doesn't shake his finger at you.
 
 [00:24:50] Dannion Brinkley:  
 All of them do that, but I'm still here. What are you supposed to say?
@@ -296,7 +314,13 @@ Yeah, I know.
 This is everybody I know, and within the context of this healing institution, this chemistry place I'm in, to be able to put love back in here, and I see the importance of my hospice, but I see the importance of putting a spiritual, practical spirituality, and understanding the near-death experience and the dynamics of our energy bodies and how those energy bodies and to be touched and to be cared about. There's nothing to do with faith. We are powerful and mighty, interconnected spiritual beings. We have greatness. We have destiny, and damn it, we have purpose. And we are connected. And I don't care what chemists say and scientists say because I'm coming out of it.
 
 [00:30:54] Art Bell:  
-I've got a question for you, Dannion. What? I've got a question for you. Remember when you were struck by lightning?
+I've got a question for you, Dannion.
+
+[00:30:56] Dannion Brinkley:  
+What?
+
+[00:30:56] Art Bell:  
+I've got a question for you. Remember when you were struck by lightning?
 
 [00:31:00] Dannion Brinkley:  
 Oh no, Art! I just forgot that. When I
@@ -3020,7 +3044,7 @@ Boy, of all the times that it would be hard to be sightless, that would be one o
 I agree. It would be. It would be. But another interesting. Oh, first of all, may I say one thing about the caller that called between eleven and eleven thirty?
 
 [02:12:41] Art Bell:  
-With one,
+Which one?
 
 [02:12:43] Caller 21 (Nick):  
 The from Area 51,
@@ -3155,7 +3179,19 @@ Okay. You know, it makes you wonder about some of these people on Area 51. The p
 Yeah.
 
 [02:19:12] Caller 22:  
-A lot of people asked him questions, and he was saying how they were on the cutting edge of technology. You know, being able not to be tracked by radar, and he said that they are restricted to what they know, but yet they do know quite a bit about the aircraft. And I, as people were filing in to ask him questions, you know, I'm kind of a skeptic, and I asked him, "Well, what's going to happen? You know, with all these secrets of America being, you know, bought from Russians and whatnot, what was it with you with what you know?" I said, "Are they going to set you up on a Caribbean island and, you know, give you the royal treatment?" And I mean, his tone changed, and he said, "First of all, I served my country, and I'd never do anything like that." It was almost like I struck a nerve. Like, you know, is this something that, you know, maybe makes him wonder too that, you know, when they release him from fighter duty, what are they going to do with him? So, you know, it makes you wonder, like that guy saying that he took care of gaps. Gaps. Yeah. Yeah. What's the deal? I mean, do they just in any policy?
+A lot of people asked him questions, and he was saying how they were on the cutting edge of technology. You know, being able not to be tracked by radar, and he said that they are restricted to what they know, but yet they do know quite a bit about the aircraft. And I, as people were filing in to ask him questions, you know, I'm kind of a skeptic, and I asked him, "Well, what's going to happen? You know, with all these secrets of America being, you know, bought from Russians and whatnot, what was it with you with what you know?" I said, "Are they going to set you up on a Caribbean island and, you know, give you the royal treatment?" And I mean, his tone changed, and he said, "First of all, I served my country, and I'd never do anything like that." It was almost like I struck a nerve. Like, you know, is this something that, you know, maybe makes him wonder too that, you know, when they release him from fighter duty, what are they going to do with him? So, you know, it makes you wonder, like that guy saying that he took care of gaps.
+
+[02:20:05] Art Bell:  
+Gaps.
+
+[02:20:06] Caller 22:  
+You know, what-
+
+[02:20:06] Art Bell:  
+Yeah.
+
+[02:20:07] Caller 22:  
+Yeah, what's the deal? I mean, do they just, in any poss- It makes you wonder.
 
 [02:20:10] Art Bell:  
 I think what he referred to as gaps end up being lumps in the desert.
@@ -4619,7 +4655,19 @@ Yeah, that was very interesting. I just wondered if they might have just left an
 Done a test on the way.
 
 [03:12:27] Caller 39 (John):  
-Yeah, kind of, you know, that kind of thing. Who knows? Too weird for me. Yeah, a little strange. I had my a clip of a you know video clip of them on the news here in Sacramento.
+Yeah, kind of, you know, that kind of thing. Who knows?
+
+[03:12:32] Art Bell:  
+Too weird for me.
+
+[03:12:33] Caller 39 (John):  
+Yeah, a little strange.
+
+[03:12:34] Art Bell:  
+I appreciate the call.
+
+[03:12:34] Caller 39 (John):  
+They had 'em on a clip of, you know, video clip of them on the news here in Sacramento.
 
 [03:12:37] Art Bell:  
 I'm very glad I had this gentleman from Penthouse with me tonight, just as a witness.
@@ -4673,13 +4721,25 @@ Yeah, but you know, because the guy sounded deranged to me, and also I got a cou
 Well, listen, this strange, strange night is over. I'm out of time. From the islands, you're going to get the honors this morning. So do it.
 
 [03:13:53] Caller 40 (Wally):  
-Fantastic. Do it.
+Fantastic.
 
 [03:13:55] Art Bell:  
-Do it. Do it.
+Do it. Do it. Do it.
 
 [03:13:56] Caller 40 (Wally):  
-From Honolulu, Godspeed, everyone.
+From Honolulu, Godspeed to everyone.
 
 [03:14:00] Art Bell:  
-That's it. Right. Good night. Good night. That's it, folks. From the high desert, I'll be thinking about this one for a while. James Van Praagh tomorrow night, assuming we're here. Good night.
+That's it.
+
+[03:14:01] Caller 40 (Wally):  
+Right.
+
+[03:14:02] Art Bell:  
+Good night.
+
+[03:14:02] Caller 40 (Wally):  
+Good night.
+
+[03:14:03] Art Bell:  
+That's it, folks. From the high desert, I'll be thinking about this one for a while. James Van Praagh tomorrow night, assuming we're here. Good night.

@@ -575,10 +575,22 @@ And you know, Norgon is a last name. I did a search on the net for it, and there
 There is no improper relationship, and I intend to cooperate with this inquiry. But that is not true.
 
 [00:34:05] David John Oates:  
-And once again, we can hear his emotional state in this. He says. He says backwards. I see that we're broken, and you can actually hear his voice crack on the word "broken." I see that we're broken. I see that we're broken.
+And once again, we can hear his emotional state in this. He says. He says backwards. I see that we're broken, and you can actually hear his voice crack on the word "broken."
+
+[00:34:15] Bill Clinton (recording):  
+I see that we're broken. I see that we're broken. I see that we're broken.
+
+[00:34:20] David John Oates:  
+Okay?
 
 [00:34:21] Art Bell:  
-I see that we're broken. Okay. See that we're broken. Yep. We, as in the administration, we, as in Hillary and myself, we, as in
+See that we're broken.
+
+[00:34:22] David John Oates:  
+Yep.
+
+[00:34:23] Art Bell:  
+We, as in the administration, we, as in Hillary and myself, we, as in
 
 [00:34:29] David John Oates:  
 All of the above. Yeah, this was right when it first broke, and if you actually watch the interview on the PBS, the Jim Lehrer Show, you can actually see. I don't know whether he was prepared for the question, but his face was. He really tightened up. He looked horrified when he was first asked the question, and he quickly recovered and then went into denying it.

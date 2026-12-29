@@ -2627,10 +2627,10 @@ Right. Or that that he was that that references to that he was there, not that I
 And Richard said, "No, we've really got to have something concrete before we can go public." I understand that.
 
 [02:46:22] Larry Hunter:  
-Right. That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you, Art, and your listeners the research that I've been doing over about an 18 year
+Right. That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you, Art, and your listeners the research that I've been doing over about an 18-year period.
 
 [02:46:39] Art Bell:  
-Period. Okay, we will get to that. Let me ask you this: the confrontation that will occur or is occurring this morning between the general, the police, and Zahi Hawass. If it turns out that that Zahi has been doing this without legitimate authority, what will happen?
+Okay, we will get to that. Let me ask you this: the confrontation that will occur or is occurring this morning between the general, the police, and Zahi Hawass. If it turns out that that Zahi has been doing this without legitimate authority, what will happen?
 
 [02:46:59] Larry Hunter:  
 Well, it depends on. Well, now because you, Art, have allowed us to move this into a really intense situation, if that policeman was didn't want to really investigate, he now would have the pressure of the Egyptian newspapers wanted to move slow because they don't really see Dr. Hawass is the only one that's masterminding all this.
@@ -2873,10 +2873,10 @@ It is his signature that puts that ladder up. Nobody else, not Dr. Ali Hassan, n
 What kind of reaction did you get when you went to the general?
 
 [02:56:33] Larry Hunter:  
-We will go. We will take this policeman that was standing right beside me, and we will go and get an archaeologist that's not from the offices of Hawass, but one of his own men, and that they would go up there and investigate it, and then they would confront Hawass with this. And then when I went back the following day, and in the evening as I was leaving, he demonstrated to me by just lifting one piece of paper that that photograph was on the top of his activity level, a priority on top, one piece of paper covering
+We will go. We will take this policeman that was standing right beside me, and we will go and get an archaeologist that's not from the offices of Hawass, but one of his own men, and that they would go up there and investigate it, and then they would confront Hawass with this. And then when I went back the following day, and in the evening as I was leaving, he demonstrated to me by just lifting one piece of paper that that photograph was on the top of his activity level, a priority on top, one piece of paper covering it.
 
 [02:57:12] Art Bell:  
-It. Were you concerned about getting out of Egypt with what you were carrying?
+Were you concerned about getting out of Egypt with what you were carrying?
 
 [02:57:17] Larry Hunter:  
 No, I'm never afraid. You know, on those levels. This is something that you got to remember. I move fearless. I'm not afraid. My only thing was is that I couldn't catch the flight on Saturday because it was overbooked already, and I had some activity for the weekend that that I had planned before I even went. But I had told Richard that I would be willing to stay because this general, whenever I was talking with him, I told him that I had the high eight system and that I would be happy to accompany him to go up there and I would video whatever evidence was there, and then make a copy for him, or give him the original, make a copy for me, and he agreed that that was all acceptable to him.

@@ -614,7 +614,13 @@ Pakistan and Sri Lanka will be the first nations to send off nuclear weapons.
 Well, that's not exactly sticking your neck too far out, sir. Well, I guess the Sri Lanka part is. Gosh, that was true. Arthur, better get out of there, huh? By the way, there's a lot of news on Arthur C. Clarke. A lot of news, and I'm kind of holding some of it back. You'll be hearing about it next week. Boy, is there a lot of news about Arthur C. Clarke? West of the Rockies, you're on the air.
 
 [00:35:59] Caller 9:  
-Hi, Art. Hello. You were saying that you thought they had someone? Were they sprayed on you at the Super Bowl?
+Hi, Art.
+
+[00:36:01] Art Bell:  
+Hello.
+
+[00:36:02] Caller 9:  
+You were saying that you thought they had someone? Were they sprayed on you at the Super Bowl?
 
 [00:36:08] Art Bell:  
 Yes. What I said was, I got a couple, actually quite a few emails indicating that people thought the Super Bowl was sprayed.
@@ -1451,10 +1457,16 @@ So, it would come on all at once. It would be disastrous, as opposed to a karmic
 That would usually be in one arena.
 
 [01:29:19] Art Bell:  
-Huh?
+Uh-huh.
 
 [01:29:20] Evelyn Paglini:  
-Yeah. No. So you'd be getting multiple times. When people want you, they want you in every aspect of your life. They want to break you.
+Yeah. No.
+
+[01:29:21] Art Bell:  
+So you'd be hit from all sides.
+
+[01:29:22] Evelyn Paglini:  
+No, when people want you, they want you in every aspect of your life. They want to break you.
 
 [01:29:28] Art Bell:  
 And so it would be coming at you from every direction.
@@ -2030,7 +2042,13 @@ Yes.
 Sherman Oaks, California 91413.
 
 [02:07:41] Evelyn Paglini:  
-Also, there is a catalog that has an awful lot of information and instructions in it. And if those people would like to request the catalog, the only thing I would ask them to do is place a dollar in for postage and handling, right? And I will send them out a free catalog.
+Also, there is a catalog that has an awful lot of information and instructions in it. And if those people would like to request the catalog, the only thing I would ask them to do is place a dollar in for postage and handling.
+
+[02:07:56] Art Bell:  
+Right.
+
+[02:07:57] Evelyn Paglini:  
+And I will send them out a free catalog.
 
 [02:07:59] Art Bell:  
 Okay, brown plain brown wrapper.
@@ -2231,10 +2249,10 @@ Oh, I'm sorry. I'm in Kentucky.
 Okay.
 
 [02:17:04] Caller 15:  
-Okay. Here's the jealous kind, like a two-leaf clover. First of all, there is something that I'm extremely concerned about. I decided to call when I heard you mention something like this before. But first, if I don't mention some of the other stuff about me, Art will probably say, "Well, why don't you tell us? That's neat stuff." So I will. I'll go real quickly and just throw a few things about me, and maybe Evelyn will kind of pick up on my personality. How maybe I can help this other person through this? Okay, on me, in my life, a couple of people have said you're a witch, and I'd say, "Oh yeah, well that's interesting. Whatever you say." That's kind of the attitude I have. I have like a little half-inch W in my left hand. Nine months from my birthday is Halloween, and oh okay. If you could pick out the things in your life, like if you pick when you were born and different things, these are all stuff I would have picked because I like the style and it's sort of stuff that you would like. For instance, I like hamburgers and meatballs and stuff. So I'm a lot less occult than I'm. I'm actually more like you with a witch's hat on maybe. But anyway, I was born a Leo, but in July, so I could have a red beret in the year of the cat. I figured you'd like that. And then there's a song which I think you would really like because you like the Moody Blues, and I hope you play it sometime. But I was born on a Tuesday afternoon, and there's I can't.
+Okay. Here's the jealous kind, like a two-leaf clover. First of all, there is something that I'm extremely concerned about. I decided to call when I heard you mention something like this before. But first, if I don't mention some of the other stuff about me, Art will probably say, "Well, why don't you tell us? That's neat stuff." So I will. I'll go real quickly and just throw a few things about me, and maybe Evelyn will kind of pick up on my personality. How maybe I can help this other person through this? Okay, on me, in my life, a couple of people have said you're a witch, and I'd say, "Oh yeah, well that's interesting. Whatever you say." That's kind of the attitude I have. I have like a little half-inch W in my left hand. Nine months from my birthday is Halloween, and oh okay. If you could pick out the things in your life, like if you pick when you were born and different things, these are all stuff I would have picked because I like the style and it's sort of stuff that you would like. For instance, I like hamburgers and meatballs and stuff. So I'm a lot less occult than I'm. I'm actually more like you with a witch's hat on maybe. But anyway, I was born a Leo, but in July, so I could have a red beret in the year of the cat. I figured you'd like that. And then there's a song which I think you would really like because you like the Moody Blues, and I hope you play it sometime. But I was born on a Tuesday afternoon, and there's- I can't-
 
 [02:18:32] Art Bell:  
-We don't have a lot of time.
+All right, we don't have a lot of time.
 
 [02:18:33] Caller 15:  
 I know. That's what I meant. I just said the stuff about me to give everyone some ideas how maybe I could help this serious problem. Okay, there's a person that I'm very concerned with right now. It's like the apex of worry, and this is a person who has the gray watery eyes, and I feel terrible for this person, and it's very important to help him because I don't know what's going to happen.
@@ -2708,10 +2726,10 @@ Well, I hope not, but I guess I and I suppose.
 Oh, it's the truth. And like I said, so many children that go missing, that are never found, have been used as breeders as well as used as sacrifice. They want the innocent, the young, the pure, because the nectar of the gods is blood, just like the metal of the gods is gold.
 
 [02:45:18] Art Bell:  
-What do you mean the gods? The nectar of the gods is blood. Yes,
+What do you mean the gods? The nectar of the gods is blood.
 
 [02:45:22] Evelyn Paglini:  
-Because if you are calling upon a specific deity or being or demon, what they want is the sacrifice of blood, and those people who are in these societies once they have the taste of blood and the taste of flesh, never ever go without it. It is something that becomes so ingrained in them that they must have it, and so therefore they will actually breed children in order for them to sacrifice them to their deities, their gods, their forces, in order to gain the knowledge and the power that they have.
+Yes, because if you are calling upon a specific deity or being or demon, what they want is the sacrifice of blood, and those people who are in these societies once they have the taste of blood and the taste of flesh, never ever go without it. It is something that becomes so ingrained in them that they must have it, and so therefore they will actually breed children in order for them to sacrifice them to their deities, their gods, their forces, in order to gain the knowledge and the power that they have.
 
 [02:46:06] Art Bell:  
 And they do gain power that way.
@@ -2741,7 +2759,13 @@ Actually, there will be people who will come out of the woodwork and say, "Yes, 
 All right, everybody who is presently on the line waiting, I'm going to get you on. Everybody else, hang up. Just hang up, cooperate, and hang up. And what we want is exactly what you just heard from Evelyn. Are there people out there that actually have been part of a breeding farm or have been about to be used in a ritual sacrifice and have escaped? Do you really have personal knowledge of this? If you do, then I want to hear from you and only you. Everybody else, hang up. Listen to me because you're not going to get on the air anyway. So hang up. Wildcard line, you're on the air with Dr. Evelyn Paglini.
 
 [02:47:32] Caller 21 (Zen Man):  
-Hi, Art. Hi, Evelyn. Hi. Wow, what you just said just scared the hell out of me.
+Hi, Art. Hi, Evelyn.
+
+[02:47:34] Evelyn Paglini:  
+Hi.
+
+[02:47:35] Caller 21 (Zen Man):  
+Wow, what you just said just scared the hell out of me.
 
 [02:47:38] Evelyn Paglini:  
 Well, I want to scare the hell out of you because you see, if we bring it to light, then they're not going to be able to stay in the shadows and do these dastardly deeds. I want awareness of the public out there.
@@ -2990,10 +3014,13 @@ And subsequently, ever since then, you know, like.
 May I ask a question? How do you get lured into?
 
 [02:57:21] Caller 25 (Elaine):  
-Oh, the idea. I was. Let's see. I was 21, 22 when I first started getting into it, and it was just the idea. I moved into a house with these people's back in the day, you know, when we smoked little green and stuff like that, you know, because I'm your age. I'm 52. I'm not a baby, and the people they would go out in the backyard. This woman and her boyfriend they go out in the backyard, and they'd sit there with the crystal ball, and from the inside, you know, I'd look out the curtains, and the crystal would be glowing. I thought, whoa, cool, you know, and I wanted to get involved in this, and that's basically the beginning of it, you know,
+Oh, the idea. I was. Let's see. I was 21, 22 when I first started getting into it, and it was just the idea. I moved into a house with these people's back in the day, you know, when we smoked little green and stuff like that, you know, because I'm your age. I'm 52. I'm not a baby, and the people they would go out in the backyard. This woman and her boyfriend they go out in the backyard, and they'd sit there with the crystal ball, and from the inside, you know, I'd look out the curtains, and the crystal would be glowing. I thought, whoa, cool, you know, and I wanted to get involved in this, and that's basically the beginning of it, you know? And-
 
-[02:58:07] Evelyn Paglini:  
-And how did you realize it was something else?
+[02:58:11] Art Bell:  
+How did you-
+
+[02:58:11] Evelyn Paglini:  
+How did you realize it was something else?
 
 [02:58:13] Art Bell:  
 Right.
@@ -3170,10 +3197,16 @@ I just want to throw in a couple words. I had some contention to the definition 
 Not God, sir. Nobody said anything about God.
 
 [03:05:14] Caller 26 (Wizard):  
-Oh, I thought that she had said earlier that there were these sacrifices were made to the gods. I'm sorry. Okay,
+Oh, I thought that she had said earlier that there were these sacrifices were made to the gods.
 
-[03:05:23] Art Bell:  
-The belief. Let's talk about big, you know, God with big G versus gods, plural.
+[03:05:21] Art Bell:  
+Well, the gods-
+
+[03:05:22] Caller 26 (Wizard):  
+Well, the belief. I'm sorry. Okay, the belief that-
+
+[03:05:24] Art Bell:  
+Let's talk about big, you know, God with big G versus gods, plural.
 
 [03:05:30] Caller 26 (Wizard):  
 Okay. Well, difference. Okay. Well, the idea that some would have hold the idea that to sacrifice someone innocent would somehow be an appeasement to their God.

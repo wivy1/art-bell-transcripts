@@ -3668,13 +3668,13 @@ And in the morning we spoke, and I had the distinct feeling that I had seen this
 That is truly frightening.
 
 [02:56:23] Caller 40 (Brad):  
-It scares me to death to stand it.
+It scares me to death just saying it.
 
 [02:56:25] Art Bell:  
 Oh well, thank you for bringing it to us. This was the right night. Thank you.
 
 [02:56:29] Caller 40 (Brad):  
-Thank you, Art.
+Thank you, Art. Bye.
 
 [02:56:30] Art Bell:  
 Take care. Familiar? Do you know what a familiar is? Maybe you don't want to.

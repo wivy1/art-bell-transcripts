@@ -1069,7 +1069,7 @@ Hi, Art. This is Scott calling on KOGO.
 Yes, Scott.
 
 [01:44:22] Caller 17 (Scott):  
-Just calling to let you know that about two days ago I uploaded some new Roswell pictures to you, and included in those pictures are two extreme close-ups of the face. And
+Just calling to let you know that about two days ago I uploaded some new Roswell pictures to you, and included in those pictures are two extreme close-ups of the face. And the doctor-
 
 [01:44:33] Art Bell:  
 I saw. Yeah, I saw. I've already seen them, but the problem with them is that they're distorted too much. The process of getting close distorts it, almost giving it a fisheye-like appearance.

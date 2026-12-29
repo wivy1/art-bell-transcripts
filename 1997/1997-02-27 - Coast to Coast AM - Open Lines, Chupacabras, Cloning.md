@@ -2737,9 +2737,15 @@ I, in fact, listening to your callers, I couldn't believe between the animals, y
 [02:26:03] Art Bell:  
 I'm not sure.
 
-I really, I think that's right. I don't think that as a race we are ready for cloning. Not at all.
+I really, I think that's right. I don't think that as a race we are ready for cloning.
 
 [02:26:12] Caller 61 (Sherry):  
+Not at all.
+
+[02:26:13] Art Bell:  
+But it's here.
+
+[02:26:13] Caller 61 (Sherry):  
 There's so much evil with people. You know.
 
 [02:26:14] Art Bell:  

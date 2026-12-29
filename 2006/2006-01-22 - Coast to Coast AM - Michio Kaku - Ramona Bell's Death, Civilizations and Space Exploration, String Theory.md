@@ -1188,7 +1188,7 @@ That's right.
 And that could easily be how we got here, and it would explain an awful lot of things, wouldn't it?
 
 [02:01:20] Michio Kaku:  
-Well, it would. You would have to be at least Type Three to even begin to create a machine that is several light years across, and you know, preferably Type Four to have all the energy necessary to play with these things. But again, there's nothing in the laws of physics.
+Well, it would. You would have to be at least Type Three to even begin to create a machine that is several light years across, and you know, preferably Type Four to have all the energy necessary to play with these things. But again, there's nothing in the laws of physics. Nothing in the laws of physics.
 
 [02:01:36] Art Bell:  
 But there are things in the laws of math that say, according I believe to your theory, that there must be type ones, twos, threes, and maybe even fours out there right now.

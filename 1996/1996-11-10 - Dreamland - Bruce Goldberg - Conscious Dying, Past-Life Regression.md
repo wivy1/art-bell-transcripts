@@ -849,7 +849,7 @@ Good. Good. And if I die, just try and collect.
 Look, as a matter of fact, you ask about questions. Let me tell you about a skeptical question. People say to me, "You know, doctor, how do I know that if I'm going to consciously die, this is going to work?" And I said, "Look, if you come back to the Earth plane when you consciously die, and if you don't perfect yourself, you come to me in your next life, and all your fees will be refunded."
 
 [00:50:33] Art Bell:  
-You'll have
+Well, that's a good offer.
 
 [00:50:33] Bruce Goldberg:  
 Money back guaranteed. No, it's a lifetime money back. It's a future life money back guarantee.

@@ -989,19 +989,28 @@ I see. All right. Well, let's see. You've got so many here that I want to know a
 Yeah, that's kind of a fun one. That's the story about the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
 
 [01:01:57] Art Bell:  
-All right, this is one that I get. I think I get it every day, actually. And this is kind of adult oriented, but it's the Good Luck Mr. Gorsky story about the first man upon the moon and Neil
+All right, this is one that I get. I think I get it every day, actually. And this is kind of adult oriented, but it's the Good Luck Mr. Gorsky story about the first man upon the moon, and-
 
 [01:02:12] Richard Roeper:  
-Armstrong.
+And, uh, Neil Armstrong.
 
 [01:02:13] Art Bell:  
 Neil Armstrong, yes.
 
 [01:02:14] Richard Roeper:  
-And that that. For some reason, that one's really been making the rounds again lately. And big time. Yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a
+And that that. For some reason, that one's really been making the rounds again lately, and-
+
+[01:02:19] Art Bell:  
+Big time.
+
+[01:02:20] Richard Roeper:  
+And yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a Russian cos-
 
 [01:02:53] Art Bell:  
 Before we go on.
+
+[01:02:54] Richard Roeper:  
+Hmm?
 
 [01:02:54] Art Bell:  
 Did he actually say that?
@@ -1010,7 +1019,7 @@ Did he actually say that?
 No, he didn't.
 
 [01:02:57] Art Bell:  
-He did not say
+He did not say that.
 
 [01:02:58] Richard Roeper:  
 He did not. And in fact, I've obtained the NASA transcripts, and you know, your enterprising listeners who know their way around the internet can get access even there to the actual transcripts of what happened. What he said after that was, you know, a lot of technical terms, just about you know how the surface of the moon felt and things like that, and kind of describing the feeling of being on the moon. But the supposed comment about Mr. Gorsky has just lived on in infamy, and some people thought, well, he must be signaling a Russian cosmonaut, and others said, well, it has to mean something deeper than that. And according to the urban legend, just a few years ago there was supposedly a press conference where a young reporter asked Neil Armstrong at maybe a NASA reunion party or something.
@@ -2894,14 +2903,20 @@ Oh yeah, they don't. Every time I leave the house, they can't believe what I'm g
 [02:31:05] Art Bell:  
 Yeah, I have some Japan stories myself.
 
-[02:31:05] Chad Martin:  
-Yeah,
+[02:31:07] Chad Martin:  
+Yeah, it's wild.
 
 [02:31:07] Art Bell:  
 And anyway, but but they don't think you're unbalanced.
 
 [02:31:14] Chad Martin:  
-You know, yeah, they joke about it. They say you know you must have a chemical imbalance in your brain or something. But you know, I have a good time, and I don't worry about what other people. If you go through life worrying about what other people think about you, you're an old man, and you've never done anything you really want to do because you're worried about what another human being is going to think of you. You're right. Oh no, you're right. Yeah, you can't live like that.
+You know, yeah, they joke about it. They say you know you must have a chemical imbalance in your brain or something. But you know, I have a good time, and I don't worry about what other people. If you go through life worrying about what other people think about you, you're an old man, and you've never done anything you really want to do because you're worried about what another human being is going to think of you.
+
+[02:31:32] Art Bell:  
+You're right. Oh no, you're right.
+
+[02:31:34] Chad Martin:  
+Yeah, you can't live like that.
 
 [02:31:34] Art Bell:  
 I think what you do is cool. Now, I can have Keith. I'm going to give your website out here again.
@@ -3164,10 +3179,16 @@ Oh yeah, I love this radio.
 I know. Well, look, it's flat, the best there is.
 
 [02:48:48] Caller 12 (Ray):  
-Damn right. Yep.
+Damn right.
 
 [02:48:49] Art Bell:  
-Howdy. Yep. Yep. It is.
+Yep.
+
+[02:48:49] Caller 12 (Ray):  
+Boy howdy.
+
+[02:48:50] Art Bell:  
+Yep. Yep. It is.
 
 [02:48:51] Caller 12 (Ray):  
 Okay. Quick question here. When are you going to have Merle Haggard or Willie Nelson back on there?
@@ -3788,33 +3809,37 @@ Yeah.
 Right before, I believe a tiger growls at him, and he says, "I can't be sure, but I think it's all teenagers take off your clothes. Have you ever heard of that?
 
 [03:06:16] Art Bell:  
-No. You?
+No.
 
 [03:06:17] Caller 18 (Adam):  
-It's there. I've seen it. I've shown it to a bunch of people. I mean, just in plain English.
+You ha- It's there. I've seen it. I've shown it to a bunch of people.
 
-Yeah, but it's very it's slurred in there. It's very quick. I'm taking off my
+[03:06:21] Art Bell:  
+I mean, just in plain English?
 
-[03:06:27] Art Bell:  
-Clothes.
+[03:06:23] Caller 18 (Adam):  
+Yeah, but it's very it's slurred in there. It's very quick. And I cannot-
+
+[03:06:26] Art Bell:  
+"All teenagers, take off your clothes."
 
 [03:06:28] Caller 18 (Adam):  
-I'm taking off my
+Um, no-
 
-[03:06:29] Art Bell:  
-Clothes.
+[03:06:28] Art Bell:  
+"All teenagers, take off your clothes."
 
 [03:06:29] Caller 18 (Adam):  
 It's audible. You can hear it if you actually.
 
 [03:06:32] Art Bell:  
-Well, that's audible.
+Well, that's audible. "All teenagers, take off your clothes."
 
-[03:06:33] Caller 18 (Adam):  
-I'm taking off my clothes.
+[03:06:34] Caller 18 (Adam):  
+Well-
 
 [03:06:34] Art Bell:  
-Well, is it like that?
+Is it like that?
 
 [03:06:36] Caller 18 (Adam):  
 Yeah. Yeah. If you got it, you ought to check it out because man, that that is freaky. And you know that's voice acting. That's all pre-edited. I mean, they have people in the studio recording this?
@@ -4117,22 +4142,34 @@ Well, see, I'll tell you what I got. I've got his cell phone number.
 Oh yeah, we do. Okay.
 
 [03:13:33] Art Bell:  
-Yeah. So in other words, the next time he's out there, I could probably call the cell phone number and have him terminate a call with some luscious lady in Paris, and get through.
+Yeah. So in other words, the next time he's out there, I could probably call the cell phone number and have him terminate a call with some luscious lady in Paris-
+
+[03:13:42] Caller 21 (Mark):  
+Uh-huh.
+
+[03:13:42] Art Bell:  
+And get through.
 
 [03:13:43] Caller 21 (Mark):  
-That's what I was thinking about too early when I was coming home from work.
+That's what I was thinking about too early when I was coming home from work, yeah.
 
-[03:13:45] Art Bell:  
-Yeah. Actually, I'd probably be crazy enough to go out there and take a few calls and see what's going on. It sounds like kind of like fun.
+[03:13:47] Art Bell:  
+Actually, I'd probably be crazy enough to go out there and take a few calls and see what's going on. It sounds like kind of like fun.
 
 [03:13:54] Caller 21 (Mark):  
-Yeah, that ain't very far for you to go, Ben.
+Yeah, that ain't very far for you to go, I bet.
 
 [03:13:56] Art Bell:  
-No. Listen, my program is over. I must go. We must go. They'll take us away if I don't. So tell everybody good night.
+No. Listen, my program is over.
+
+[03:13:59] Caller 21 (Mark):  
+Yeah.
+
+[03:13:59] Art Bell:  
+I must go. We must go. They'll take us away if I don't. So tell everybody good night.
 
 [03:14:03] Caller 21 (Mark):  
-Hey, good night, American. Good night, Chad.
+Hey, good night, America, and good night, Chad.
 
 [03:14:05] Art Bell:  
 That's right. That's it, folks. That's all there is for tonight. See you tomorrow night, same time, same station, and all of that. From the high desert. I'm Art Bell. Good night.

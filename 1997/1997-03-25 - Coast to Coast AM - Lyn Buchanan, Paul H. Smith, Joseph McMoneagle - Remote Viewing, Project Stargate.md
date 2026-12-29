@@ -548,10 +548,10 @@ Okay.
 Where I have a problem is where he makes claims and then attributes them to himself when they, in fact, don't have anything to do with him. They had something to do with someone who perhaps is not even with us anymore today.
 
 [00:52:15] Art Bell:  
-In private moments, you gentlemen have have you not referred to Ed Dames as Doctor Doom? This was a
+In private moments, you gentlemen have have you not referred to Ed Dames as Doctor Doom?
 
 [00:52:22] Lyn Buchanan:  
-Nickname that was given to him in the unit before he came to us. He was called Doctor Doom over there. He's been doom, death, and destruction for years and years and years now.
+This was a nickname that was given to him in the unit before he came to us. He was called Doctor Doom over there. He's been doom, death, and destruction for years and years and years now.
 
 [00:52:38] Art Bell:  
 Would you say that he has seen things that the rest of you have not seen?
@@ -2443,13 +2443,25 @@ Top of the morning, everybody. It's great to be here. Lyn Buchanan is my guest. 
 All right, well here's a question from Russ in California, and it's a neat one. Please ask Lyn if he has ever targeted the period of time in which the dinosaurs roamed Earth.
 
 [03:15:23] Lyn Buchanan:  
-Not personally. That is good training target, and in fact, I think maybe I have in my early training. You know, just as a as another session to see if you're on target, because we have feedback
+Not personally. That is good training target, and in fact, I think maybe I have in my early training. You know, just as a as another session to see if you're on target, because we have feedback on that.
 
-[03:15:47] Art Bell:  
-On that. Well, there was a there's a second part to the question. Okay. If so, was man walking side by side with the dinosaurs?
+[03:15:48] Art Bell:  
+Well, there was a- there's a second part to the question.
+
+[03:15:50] Lyn Buchanan:  
+Okay.
+
+[03:15:52] Art Bell:  
+If so, was man walking side by side with the dinosaurs?
 
 [03:15:57] Lyn Buchanan:  
-I don't remember specifically getting that. I have always felt that a form of man was yes, but that I didn't get that from remote viewing. I got that from other studies that I've done. Okay. Simple archaeological findings.
+I don't remember specifically getting that. I have always felt that a form of man was yes, but that I didn't get that from remote viewing. I got that from other studies that I've done.
+
+[03:16:11] Art Bell:  
+Okay.
+
+[03:16:12] Lyn Buchanan:  
+Simple archaeological findings.
 
 [03:16:13] Art Bell:  
 And then a good P.S. here. P.S. Why can't remote viewers win lotteries? And before you answer that, I would have answered Russ in California by saying, Russ, how do you know that a lot of the winners of lotteries aren't remote viewers?
@@ -2536,7 +2548,10 @@ That's a good question.
 Let me refresh my memory on this. It's been a long time since I read Dune. The threads mean... there is another science fiction-
 
 [03:19:42] Caller 14 (John):  
-There are many, many multifaceted, interconnected future tracks. I was getting that
+There are many, many multifaceted, interconnected future tracks.
+
+[03:19:47] Lyn Buchanan:  
+Oh, okay. I was getting that-
 
 [03:19:50] Art Bell:  
 Many possibilities.

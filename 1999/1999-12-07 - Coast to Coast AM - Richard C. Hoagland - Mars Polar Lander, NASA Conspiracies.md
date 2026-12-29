@@ -502,13 +502,13 @@ And what I found extraordinary was how limited and narrowly held the discussion 
 I do. Why don't you roll over some of it, though? In other words, they discovered. They said, microbial life.
 
 [00:41:16] Richard C. Hoagland:  
-That 16 million years ago, a meteor hit Mars that chipped this thing off. It had been blasted into space. It has sailed around the solar system until around 13,000 years ago. It had crashed on the ice fields of the Antarctic. And back in 1984, where they got the number and the name ALH84001, it was picked up by a NASA team that goes down there periodically and scavenges for meteorites and was brought back to Johnson to the Johnson
+That 16 million years ago, a meteor hit Mars that chipped this thing off. It had been blasted into space. It has sailed around the solar system until around 13,000 years ago. It had crashed on the ice fields of the Antarctic. And back in 1984, where they got the number and the name ALH84001, it was picked up by a NASA team that goes down there periodically and scavenges for meteorites and was brought back to Johnson, to the Johnson Space Center in Houston.
 
 [00:41:41] Art Bell:  
-Museum. Yeah, there is now a great controversy about it. By the way, where do you stand on that? Are you convinced that rock, in fact, was from Mars? Is from Mars?
+Yeah, there is now a great controversy about it. By the way, where do you stand on that? Are you convinced that rock, in fact, was from Mars? Is from Mars?
 
 [00:41:50] Richard C. Hoagland:  
-No, I think that Tom Van Flandern is correct. I think these things that they think are from Mars are actually from the exploded planet that blew up that Mars used to orbit. But that's a whole other discussion. Let's assume for the sake of argument, it's from Mars.
+No. No, I think that Tom Van Flandern is correct. I think these things that they think are from Mars are actually from the exploded planet that blew up that Mars used to orbit. But that's a whole other discussion. Let's assume for the sake of argument, it's from Mars.
 
 [00:42:01] Art Bell:  
 All right.

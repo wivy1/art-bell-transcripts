@@ -1466,13 +1466,19 @@ Well, but he doesn't let Muslims in.
 Well, see, there's a there's an interesting point here that we tend not to think of much. And again, if in fact the Bible is the Word of God, yeah, and I certainly believe it is, then and if it's true, and I certainly believe it is, if everybody started from Adam and Eve, yes, and then everybody got through the flood through Noah and his family, in every person on this earth, past, present, and future, everybody in their genealogy, in their line, they came from the truth, and somewhere along those lines they've departed from that. So it's not God's fault that somebody has departed from that line. It's our fault because we have been given free choice and we make bad choices. But nevertheless, it's not God's fault. But yet He did see fit to record the whole creation, the whole issue, and the salvation issue.
 
 [01:36:19] Art Bell:  
-Why would God not have sent perhaps many representatives, as in?
+Why would God not have sent perhaps many representatives, as in-
 
 [01:36:27] Steve Grohman:  
-Well, because the Bible says. Well, because the Bible says that only
+Well, because the Bible says-
+
+[01:36:27] Art Bell:  
+I don't know, Buddha, Allah-
+
+[01:36:29] Steve Grohman:  
+Well, because the Bible says that-
 
 [01:36:31] Art Bell:  
-Sent Jesus, right?
+Only sent Jesus, right?
 
 [01:36:32] Steve Grohman:  
 You're right. He's the only begotten Son. And in fact, Acts 4:12 says, "Neither is there salvation in any other." I mean, just there are just many many examples. He could have done whatever he wanted to do. I mean, he's God and do whatever he wants.

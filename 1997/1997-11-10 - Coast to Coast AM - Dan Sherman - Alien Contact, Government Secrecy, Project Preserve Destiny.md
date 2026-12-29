@@ -101,7 +101,19 @@ Well, you know, actually, they don't really even look at that. I think they just
 Are you referring to when you first got in the service?
 
 [00:09:35] Dan Sherman:  
-Exactly, when I first enlisted. Okay. A lot of people have asked me since the story has broke. Why didn't the military or whoever was in charge of this, why didn't they direct you into that career field in the first place? Yeah, yeah, and for that I have no answer actually.
+Exactly, when I first enlisted.
+
+[00:09:37] Art Bell:  
+Okay.
+
+[00:09:37] Dan Sherman:  
+A lot of people have asked me since the story has broke. Why didn't the military or whoever was in charge of this, why didn't they direct you into that career field in the-
+
+[00:09:48] Art Bell:  
+In the first place, yeah.
+
+[00:09:49] Dan Sherman:  
+Yeah, and for that I have no answer actually.
 
 [00:09:54] Art Bell:  
 Well, I remember the recruiters. Now the recruiters would, of course, give you a battery of tests and determine that you were qualified to go into the service, and then would give you a battery of tests to determine what you would best be suited for.
@@ -479,7 +491,19 @@ It was- there were 10 boxes within the computer screen that I was looking at, an
 So, like an AC sine wave across a baseline.
 
 [00:30:58] Dan Sherman:  
-Okay. A 360-degree sine wave. All right. My first task was to look at the first box. Box. Listen to the tone that was going in my earphones, and there was a constant tone in there. I was told to mentally hum the tone, not vocally, but mentally try to find that tone in your mind.
+Mm-hmm.
+
+[00:30:58] Art Bell:  
+Okay.
+
+[00:30:59] Dan Sherman:  
+A 360-degree sine wave.
+
+[00:31:02] Art Bell:  
+All right.
+
+[00:31:04] Dan Sherman:  
+My first task was to look at the first box, listen to the tone that was going in my earphones, and there was a constant tone in there. I was told to mentally hum the tone, not vocally, but mentally try to find that tone in your mind.
 
 [00:31:22] Art Bell:  
 Understand.
@@ -761,7 +785,19 @@ Well, it was. Now we're extrapolating here because they told me that I would be 
 In other words, they did not tell you with whom.
 
 [00:53:35] Dan Sherman:  
-No, no. They said I would be providing a communication link. Now I could be, if you will, the download site, so to speak. Okay. And they could be the satellite.
+No, no. They said I would be providing a communication link. Now I could be, if you will, the-
+
+[00:53:43] Art Bell:  
+Okay.
+
+[00:53:43] Dan Sherman:  
+The download site, so to speak.
+
+[00:53:46] Art Bell:  
+Okay. I under-
+
+[00:53:47] Dan Sherman:  
+And they could be the satellite. I don't know.
 
 [00:53:48] Art Bell:  
 I've got you. I've got you there. All right. You had two communications with alien beings.
@@ -1295,7 +1331,19 @@ Ah, so was that true with respect to these messages about abduction?
 Yeah, I would receive the preamble, which would include my number and the zip code, so to speak, and then I would, in the abduction scenarios, I would receive times, and I really didn't know what they correlated to the times and dates actually. Also, I would receive longitude, which a couple times I did look up, actually about three times I did look up to see where they were, and then of course I'd get these different categories, you know, potentiality for recall, and all those, and I would receive a number that would precede that number, and not actually precede, but go after that number, or actually after the category, and it would be anywhere between 1 and 100, and that was it. I didn't know what type of, you know, I didn't know if these subjects were being preselected for whatever, you know, I had no idea that that was all hidden or not told to me.
 
 [01:33:50] Art Bell:  
-Okay, so in a lot of ways, Dan, in this project, you were actually kind of a low-level operative. In other words, you had an ability through a genetic change that had been accomplished during your mother's abduction, and you happened to be in the military. So they tapped you on the shoulder, but you really weren't in on the full picture of things. You were just, yeah, no, you were just someone they were using. You were a conduit.
+Okay, so in a lot of ways, Dan, in this project, you were actually kind of a low-level operative. In other words, you had an ability through a genetic change that had been accomplished during your mother's abduction, and you happened to be in the military. So they tapped you on the shoulder, but you really weren't in on the full picture of things.
+
+[01:34:15] Dan Sherman:  
+Oh-
+
+[01:34:16] Art Bell:  
+You were just-
+
+[01:34:16] Dan Sherman:  
+Heavens, no.
+
+[01:34:17] Art Bell:  
+Yeah, no, you were just someone they were using. You were a conduit.
 
 [01:34:23] Dan Sherman:  
 Exactly, I was indispensable in as much as I have the ability, but I was exactly I was just a conduit.
@@ -1607,7 +1655,19 @@ Yes, hello, Art. This is Mike in Philadelphia.
 Hi, Mike.
 
 [01:56:19] Caller 5 (Mike):  
-I would like to say, hi to all the two-way communicators worldwide. Okay. I always like saying that. All right, Dan. I have two questions for you. I'll hang up after the answer. And number one is, when did such projects begin and end, if ever? And how would you know if you were participate participated in one of these projects, willingly or unwillingly? I'll hang up after the answer. Thank you.
+I would like to say, hi to all the two-way communicators worldwide.
+
+[01:56:25] Art Bell:  
+Okay.
+
+[01:56:25] Caller 5 (Mike):  
+I always like saying that. All right, Dan. I have two questions for you, and I'll hang up-
+
+[01:56:29] Art Bell:  
+All right.
+
+[01:56:29] Caller 5 (Mike):  
+After the answer. And number one is, when did such projects begin and end, if ever? And how would you know if you were participate participated in one of these projects, willingly or unwillingly? I'll hang up for the answer. Thank you.
 
 [01:56:43] Art Bell:  
 Bye. Okay. Well, I'm not sure I understand the questions. When did they begin? When did they end?
@@ -1763,7 +1823,13 @@ Okay. Do I know what Men in Black are?
 You don't have to tell me. Do you just know?
 
 [02:09:47] Dan Sherman:  
-No, I actually, as far as official, no, I don't know. I know as much as everybody else does. Yeah, over into the media.
+No, I actually, as far as official, no, I don't know. I know as much as everybody else does-
+
+[02:09:51] Caller 7:  
+Yeah, okay.
+
+[02:09:51] Dan Sherman:  
+According to the media.
 
 [02:09:52] Caller 7:  
 The thing I asked Art that told Art I'd like to review. I may, my radio may have faded, or I may have dozed, and I'm sure you've covered it. And that is, now I assume when you were on the machine learning the technique that you were wired for EEG and this kind of thing, or how did the computer know what that you were getting the tone?
@@ -2708,7 +2774,19 @@ Oh, it was all I would say interesting. I would say impossible almost.
 And coincidental.
 
 [03:05:40] Art Bell:  
-Yeah, coincidental. Yeah, at least coincidental. What can take a satellite off the air like that actually cause it to lose Earth lock? We still have not received a satisfactory answer from GE Americom. Yeah. And we're thinking now we never will.
+Yeah, coincidental. Yeah, at least coincidental. What can take a satellite off the air like that-
+
+[03:05:48] Dan Sherman:  
+Yeah.
+
+[03:05:48] Art Bell:  
+Actually cause it to lose Earth lock? We still have not received a satisfactory answer from GE Americom.
+
+[03:05:54] Dan Sherman:  
+Yeah.
+
+[03:05:55] Art Bell:  
+And we're thinking now we never will.
 
 [03:05:57] Dan Sherman:  
 Yeah, probably not.
@@ -3122,4 +3200,10 @@ Well, Dan, thank you, my friend.
 Thank you, Art.
 
 [03:17:54] Art Bell:  
-We're out of time. Good night. All right. All right. Well, that's it, everybody. Good night, Spock. Good night, Bones, and all of you out there. See you tomorrow. Hi, rookie.
+We're out of time. Good night.
+
+[03:17:56] Dan Sherman:  
+Bye-bye.
+
+[03:17:56] Art Bell:  
+All right. Well, that's it, everybody. Good night, Spock. Good night, Bones, and all of you out there. See you tomorrow. Hi, rookie.

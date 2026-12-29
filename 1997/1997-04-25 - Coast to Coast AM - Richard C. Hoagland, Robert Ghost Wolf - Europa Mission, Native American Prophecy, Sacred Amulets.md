@@ -113,10 +113,22 @@ Right.
 And given the hyperdimensional model of the physics we figured out, you and I haven't had time to discuss the implications of what's really waiting in those oceans.
 
 [00:20:01] Art Bell:  
-Okay, we'll talk about that. But Richard, let me ask you this: your irritation to NASA aside, for a moment. It's
+Okay, we'll talk about that. But Richard, let me ask you this: your irritation to NASA aside, for a moment. Is-
 
 [00:20:12] Richard C. Hoagland:  
-Not NASA. Please let's get this straight. There are 28,000 people, and they're going down rapidly because they're laying them off. Who are straight and true blue and believe in what I believe. Right at the top, a tiny handful of manipulators.
+It's not NASA. Please let's get this straight. There are 28,000 people, and they're going down rapidly
+
+[00:20:16] Art Bell:  
+Sure.
+
+[00:20:16] Richard C. Hoagland:  
+Because they're laying them off, who are straight and true blue and believe in what I believe.
+
+[00:20:21] Art Bell:  
+Right at the top.
+
+[00:20:21] Richard C. Hoagland:  
+A tiny handful of manipulators,
 
 [00:20:24] Art Bell:  
 All right,

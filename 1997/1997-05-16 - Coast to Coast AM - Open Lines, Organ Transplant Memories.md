@@ -1213,10 +1213,10 @@ Well, it seems from the experiences that she related that this has been a positi
 Well, sure.
 
 [01:16:55] Caller 16 (Rebecca):  
-And
+And he is-
 
 [01:16:57] Art Bell:  
-He is. Yeah, but has it been a positive thing for him?
+Yeah, but has it been a positive thing for him?
 
 [01:17:01] Caller 16 (Rebecca):  
 It seems to me, from what she related, that I would think that.
@@ -2107,10 +2107,10 @@ Okay, that's what I'm asking. Stop. Pause for a minute. How high would you estim
 Cloud level, you know, maybe
 
 [02:04:56] Art Bell:  
-Cloud level, several
+Cloud level. Okay.
 
 [02:04:57] Caller 26 (John):  
-Thousand feet.
+Several thousand feet.
 
 [02:04:58] Art Bell:  
 All right, that would mean that it would have been seen over a very wide area, wouldn't it?

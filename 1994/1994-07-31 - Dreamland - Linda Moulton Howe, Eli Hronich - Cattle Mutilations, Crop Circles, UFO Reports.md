@@ -871,7 +871,7 @@ Yeah, that's a good point, Linda. Had you considered that?
 [01:20:03] Linda Moulton Howe:  
 Well, I- yes, there's been a lot of discussions between ranchers and law enforcement and me on this issue, and most of the people who deal with animals, they seem to say that it really has more to do with scents and smells. At least that's their best educated guess. Animals are very dependent on their scent, and if something that has either an unnatural scent or the scent that they would expect to be there is not there- for example, there are many cases where mutilations don't even have maggots on them after five, six, seven, eight days. Something has happened to preserve animals. Not in all cases, but in some.
 
-That must alone- right there, there must be a difference in the smell of such an animal compared to what a coyote or that birds would be used on or eating, and so I would think it's in that area as much as anything. The smell is probably different, and it upsets the animal.
+That must alone- right there, there must be a difference in the smell of such an animal compared to what a coyote or that birds would be used to setting on or eating, and so I would think it's in that area as much as anything. The smell is probably different, and it upsets the animal.
 
 [01:21:09] Art Bell:  
 All right, on the toll-free line, you're on the air with Linda Moulton Howe. Good evening.

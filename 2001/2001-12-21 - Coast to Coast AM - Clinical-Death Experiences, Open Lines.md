@@ -2832,7 +2832,7 @@ Aye, aye, aye.
 And like I said, it wasn't frightening. And the next morning, when I did remember this, I really felt like you know my grandmother was saying, "Please, I'm showing you how close you are. Do something."
 
 [03:50:15] Art Bell:  
-Well, maybe that was the bottom that most alcoholics talk about
+Well, maybe that was the bottom that most alcoholics talk about, huh?
 
 [03:50:20] Caller 28 (Francis):  
 That was that morning I called AA, but

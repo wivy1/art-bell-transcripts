@@ -889,7 +889,13 @@ Indeed.
 So it's very difficult to say what the heck is going on there. I'm not very good when it comes to politics. I know it's a vicious circle or a loop in some strange bizarre way, and I know the government has been involved in a lot of drug research that has been done, and I even suspect they were probably that by the government. I don't mean the secret government. I mean that human beings like you and I doing honest research inadvertently come across or do things which they didn't realize caused so much damage.
 
 [01:28:06] Art Bell:  
-Cause damage. You're not kidding.
+Boy, you're not kidding.
+
+[01:28:07] Fred Alan Wolf:  
+Cause damage.
+
+[01:28:08] Art Bell:  
+You're not kidding.
 
 [01:28:09] Fred Alan Wolf:  
 It's not that people are mean or evil or cruel. It's just that we're basically not very bright, and you know that's just the way it is. I mean, you know what really bugs me is so many people think you know like they have this X file. I'm gonna tell you the government is the secret group of powerful, rich, fat, smoking, intelligent people. Well, take out the word intelligent, and maybe you've got it right.

@@ -2491,16 +2491,28 @@ Well, that-that was a joke.
 I hope so.
 
 [01:45:53] Art Bell:  
-Of course,
+Of course that was a joke.
 
 [01:45:53] Caller 17 (Jacqueline):  
-because it bothered me terribly.
+Because it bothered me terribly.
 
 [01:45:55] Art Bell:  
-All, all. By now you ought to know about my sense of humor.
+Oh, Lord.
+
+[01:45:56] Caller 17 (Jacqueline):  
+Talking about it in all honesty.
+
+[01:45:57] Art Bell:  
+By now you ought to know about my sense of humor.
 
 [01:45:59] Caller 17 (Jacqueline):  
-I do, but very weird. Anyway, I really enjoyed the show. I love things, of course, about time and what have you. That gentleman was great. I really liked that.
+I do, but it was personal.
+
+[01:46:00] Art Bell:  
+Very weird.
+
+[01:46:02] Caller 17 (Jacqueline):  
+Anyway, I really enjoyed the show. I love things, of course, about time and what have you. That gentleman was great. I really liked that.
 
 [01:46:08] Art Bell:  
 That was amazing.
@@ -2663,16 +2675,22 @@ Really?
 They don't want to admit to, so we generally don't call and report it.
 
 [01:52:39] Art Bell:  
-Ah, you know that. You know,
+Ah, you know, that-
 
 [01:52:40] Caller 18:  
-If, if you report this-
+You know, if you report this and they-
 
 [01:52:42] Art Bell:  
 That's exactly what I suspected, sir.
 
 [01:52:44] Caller 18:  
-Yeah, I really- I don't do it.
+Yeah.
+
+[01:52:45] Art Bell:  
+I really-
+
+[01:52:45] Caller 18:  
+So I don't do it.
 
 [01:52:47] Art Bell:  
 Ah, in other words, do you want to report one of them things?
@@ -2851,10 +2869,10 @@ You are.
 Yes.
 
 [01:56:25] Art Bell:  
-If you walked by a construction site, unless they were worried about. No,
+If you walked by a construction site, unless they were worried about-
 
 [01:56:29] Caller 20:  
-I yeah, I hear what you. I can hear you talking. But you know, I don't know what any of this stuff you guys are talking about means.
+No, I- yeah, I hear what you- I can hear you talking. But you know, I don't know what any of this stuff you guys are talking about means.
 
 [01:56:36] Art Bell:  
 You don't.
@@ -3462,10 +3480,10 @@ In that alternate universe, would your father also be alive?
 No, because I would have killed him.
 
 [02:23:39] Art Bell:  
-Well, no, no, no, no, no, no. But you said you would then be in an alternate universe, and in that alternate universe, for you to exist, your dad would also have to exist. You would just sort of blow yourself out. But
+Well, no, no, no, no, no, no. But you said you would then be in an alternate universe, and in that alternate universe, for you to exist, your dad would also have to exist. You would just sort of blow yourself out of-
 
 [02:23:50] Caller 28:  
-My- but my other self in the alternate universe would die, not me, because I'm from the other universe.
+But my- but my other self in the alternate universe would die, not me, because I'm from the other universe.
 
 [02:23:54] Art Bell:  
 All right, sir. Thank you. It seems to me that to be consistent, you would, in effect, when you killed your father, blow yourself out of this universe, find yourself in another universe where your continuity can be accounted for. In other words, where your father still lives, if he was supposed to be alive, and you could only exist there.
@@ -3602,13 +3620,19 @@ A tree hugger. No, I don't necessarily call myself a tree hugger.
 But do you do in fact actually, do you in fact actually hug trees?
 
 [02:35:47] Caller 30:  
-Oh, yes, I do, and I don't think there's anything wrong with that.
+Oh, yes, I do.
+
+[02:35:49] Art Bell:  
+I knew it.
+
+[02:35:49] Caller 30:  
+And I don't think there's anything wrong with that.
 
 [02:35:51] Art Bell:  
-No, no, look, look, hey, what you do in the privacy, you know, it's- Well,
+Well, no, hey, no, look, look, hey, what you do in the privacy, you know, it's- it's up to you. I-
 
-[02:35:55] Caller 30:  
-The point that I'm trying to get across, though, is I may be a tree hugger. I am not a Greenpeaceer, but you know, I may appreciate the beauty of our trees.
+[02:35:56] Caller 30:  
+Well, the point that I'm trying to get across, though, is I may be a tree hugger. I am not a Greenpeaceer, but you know, I may appreciate the beauty of our trees.
 
 But what I'm saying is that what needs to be addressed here is that is that we are living in an environment which is being destroyed at an incredible pace.
 
@@ -3920,13 +3944,13 @@ This actually involved theoretical time reversal of a laser beam.
 Oh, no kidding!
 
 [02:46:54] Caller 33 (Todd):  
-So I was curious. It sounded like he used a laser beam.
+So I was curious. It sounded like he used a laser beam to-
 
 [02:46:57] Art Bell:  
-He did. He used a laser souped up from a CD player
+He did. He used a laser souped up from a CD player.
 
 [02:47:01] Caller 33 (Todd):  
-To trigger the Jacob's ladder?
+To trigger the Jacob's ladder effect?
 
 [02:47:02] Art Bell:  
 That's correct.
@@ -3977,10 +4001,10 @@ Strenuous activist. You know, probably pretty rough if you ever got into an argu
 Yeah, I hear she throws things too.
 
 [02:48:34] Art Bell:  
-I've been
+I've- there've been rumors.
 
 [02:48:35] Caller 33 (Todd):  
-Rumors. Yeah, yeah. One other thing, I just can't imagine Bill Clinton having four years that he won't be accountable to the voters for. I think that would be the ruination, as if you know this is anything to crow about right now.
+One other- yeah, yeah. One other thing, I just can't imagine Bill Clinton having four years that he won't be accountable to the voters for. I think that would be the ruination, as if you know this is anything to crow about right now.
 
 [02:48:47] Art Bell:  
 Yeah, I appreciate your call. Thank you very much. West of the Rockies, you're on the air.
@@ -4231,10 +4255,10 @@ You know, sir. Now that you mention it, I was I walk in the desert every day. I 
 Well, there was another fellow on there that you know this thing about the whales getting lost and going the wrong way and things.
 
 [03:00:49] Art Bell:  
-Yes. Well,
+Yes, uh-huh.
 
-[03:00:51] Caller 36 (Cliff):  
-this guy, I don't, I can't remember his name or anything, but he was saying that the army had been monitoring the shift of the pole since 1945, I think it was, or forty-six, somewhere in there, and it was moving at the speed of 50 miles per year, or miles per hour per year, something like that. But he said that when the North Pole, the magnetic North Pole, gets to the normal, the real North Pole,
+[03:00:50] Caller 36 (Cliff):  
+Well, this guy, I don't, I can't remember his name or anything, but he was saying that the army had been monitoring the shift of the pole since 1945, I think it was, or forty-six, somewhere in there, and it was moving at the speed of 50 miles per year, or miles per hour per year, something like that. But he said that when the North Pole, the magnetic North Pole, gets to the normal, the real North Pole,
 
 [03:01:24] Art Bell:  
 Yes,

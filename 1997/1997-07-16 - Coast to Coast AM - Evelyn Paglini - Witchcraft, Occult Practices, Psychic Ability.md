@@ -980,7 +980,7 @@ All right, Evelyn, stay where you are. We'll be right back. It's the bottom of t
 Well, you can call me Evelyn.
 
 [01:44:53] Art Bell:  
-Evelyn. All right. If somebody wanted to contact you for more information discuss a matter with you, much as I have privately, how would they do that? Is there a way?
+Evelyn. All right. If somebody wanted to contact you for more information or to discuss a matter with you, much as I have privately, how would they do that? Is there a way?
 
 [01:45:06] Evelyn Paglini:  
 There are several ways.
@@ -2086,7 +2086,7 @@ All right, the first one was very interesting. What could she have experienced?
 Well, if it was non-threatening, and she was saying that it was more euphoric and something more that when you were around someone that you love. She may have had a person that has crossed over, that is a relative that loves her very much, and wanted to comfort her, and to guide her, and to protect her, and to make her aware that the quest or the door that she was about to open, that she or he would also be with them.
 
 [02:58:28] Art Bell:  
-What part of magic does sex play? Sex is a very powerful thing in its own right, and it does have a connection, doesn't it?
+What part of magic does sex play? Sex is a very powerful thing in its own right, and it does have a connection, does it not?
 
 [02:58:40] Evelyn Paglini:  
 Oh, very much so. In fact, if you abstain from sex, you can use the sexual drive, the magic-it is very, very powerful.

@@ -2186,7 +2186,13 @@ Not much at all,
 To make it. Well, I mean, the Earth would be here for a long, long time.
 
 [02:10:23] Caller 15 (Gary):  
-Well, they're talking about the sperm counts going down.
+Well,
+
+[02:10:23] Art Bell:  
+But-
+
+[02:10:23] Caller 15 (Gary):  
+They're talking about the sperm counts going down.
 
 [02:10:26] Art Bell:  
 Oh, listen, I've got the New Yorker article on that, and it's absolutely true, and they say sperm counts may go down to zero in a generation, in one lifetime. Now,

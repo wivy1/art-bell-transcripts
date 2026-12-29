@@ -235,7 +235,19 @@ Well, that's the question. I would say a couple of things. One, we're living in 
 All right. How about this? You know, the people who have been keeping these secrets? If we assume that somewhere around '45 it all began, the people who have been keeping these secrets are now getting old, and they're getting close to passing on. And you would think that a lot of people would want to unburden themselves before the end.
 
 [00:40:48] Richard Dolan:  
-Yeah, well, I think a lot of that original generation might have felt that way, but I also believe that this is a very profitable secret. So I don't think there's a lot of incentive for like as new people come in, I think they're making money off of this. And here's why I think that, because I think part of the UFO secret involves acquired technology. So let's say let's talk about something like Roswell, which I think was in fact the recovery of exotic technology that is not from our civilization. That's a long conversation we could have, but I believe that is the case. And in fact, I believe that there are other instances as well, in which it seems probable that we acquired some of their stuff. And what that would mean, I mean, that's holding the future in your hands. And so what I think happens is if you're the army, you've got this material. You're going to very carefully parcel it out to your key defense contractors and research and development people, and they're going to figure it out. And suddenly you've got a goose that's laying golden eggs. You've got a lot of money here and no incentive for giving it up.
+Yeah, well, I think a lot of that original generation might have felt that way, but I also believe that this is a very profitable secret. So I don't think there's a lot of incentive for like as new people come in, I think they're making money off of this. And here's why I think that, because I think part of the UFO secret involves acquired technology. So let's say let's talk about something like Roswell, which I think was in fact the recovery of exotic technology that is not from our civilization. That's a long conversation we could have, but I believe that is the case. And in fact, I believe that there are other instances as well, in which it seems probable that we acquired some of their stuff. And what that would mean, I mean, that's holding the future in your hands. And so what I think happens is if you're the army, you've got this material. You're going to very carefully parcel it out to your key defense contractors and research and development people.
+
+[00:41:47] Art Bell:  
+Mm-hmm.
+
+[00:41:47] Richard Dolan:  
+And they're going to figure it out. And suddenly you've got a goose that's laying golden eggs. You've got a lot of money here,
+
+[00:41:51] Art Bell:  
+Or an iPhone.
+
+[00:41:52] Richard Dolan:  
+And no incentive for giving it up.
 
 [00:41:54] Art Bell:  
 Or an iPhone. I mean, who knows what we have now may have come from elsewhere. Some of the technology to do it may have come from elsewhere.

@@ -928,13 +928,25 @@ And they can probably email you from there.
 Yeah, they can email me from there. But it's going to... they're hooking it up through the `celebrityboulevard.com`, and I think it's eventually going to become `brittanypetros.net`. So,
 
 [00:47:15] Art Bell:  
-All right.
+All right. Well,
 
 [00:47:16] Brittany Petros:  
-Well,
+Easier.
 
 [00:47:16] Art Bell:  
-We'll watch. We'll keep track of it. Brittany, you're a sweetheart. You're a real sweetheart. Thank you so much. Thank you for being here tonight.
+We'll watch. We'll keep track of it. Brittany, you're a sweetheart.
+
+[00:47:19] Brittany Petros:  
+Thank you.
+
+[00:47:20] Art Bell:  
+You're a real sweetheart.
+
+[00:47:20] Brittany Petros:  
+Thank you so much.
+
+[00:47:21] Art Bell:  
+Thank you for being here tonight.
 
 [00:47:22] Brittany Petros:  
 Thanks for having me.
@@ -2283,6 +2295,9 @@ Hi, Burt. Hi, Art.
 [02:09:52] Art Bell:  
 Hello there.
 
+[02:09:53] Burt Kearns:  
+Hi.
+
 [02:09:53] Caller 7:  
 First of all, I'd like to say I'm a little bit of a radical. I have no TV and don't plan to get one.
 
@@ -3393,7 +3408,7 @@ Good morning, Art.
 Hi.
 
 [03:03:54] Caller 22:  
-I wanted to ask you because I think you can do it. If someone could replicate the eye, the lens of a cat, and make it into on a camera, could you see ghosts? You suppose more and photograph them better. And I thought of that last night.
+I wanted to ask you because I think you can do it. If someone could replicate the eye, the lens of a cat, and make it into on a camera, could you see ghosts, do you suppose, more and photograph them better? And I thought of that last night.
 
 [03:04:12] Art Bell:  
 Well, if you could replicate the frequency of light that a cat would see,
@@ -3597,7 +3612,13 @@ All right, I just want to know that you love us. Okay, I'll let you go. Bye bye.
 You bet. Bye. Yeah, of course I missed it. Now this is interesting. I mean, there's a lady who's honestly telling us, and I believe her. Or maybe it's because she believes it, but she's twirling 21 times to the left, and she's getting rid of her gray hair. Well, that's enough to make you want to try it, huh? I couldn't twirl with these headphones on, or I'd give it a shot. You could hear me fall down. First-time caller line, you're on the air.
 
 [03:13:29] Caller 25:  
-Good evening, Art, or good morning. Excuse me. Good morning. Got a question for you. When did you leave Amarillo?
+Good evening, Art, or good morning. Excuse me.
+
+[03:13:31] Art Bell:  
+Good morning.
+
+[03:13:33] Caller 25:  
+Got a question for you. When did you leave Amarillo?
 
 [03:13:37] Art Bell:  
 Oh my God. Well, I did. Let's see. Basic training in down at Lackland. Then I spent 18 months after tech school. I spent 18 months at Amarillo before going overseas.
@@ -3681,7 +3702,7 @@ No,
 I have been back to Amarillo, and it's really odd. The red and white towers are still there, but the base is gone. Oh boy, it's really eerie. I appreciate the call, sir. Thank you. Wildcard line, you're on the air. Hi.
 
 [03:15:24] Caller 26:  
-Let me turn on my radio. Hi, I'd like to get your opinion on The Quickening. Do you think that this economic volatility that we're seeing is part of the whole thing? You know, I just got off the-
+Let me turn on my radio. Hi, Art, I'd like to get your opinion on The Quickening. Do you think that this economic volatility that we're seeing is part of the whole thing? You know, I just got off the-
 
 [03:15:36] Art Bell:  
 Yes, I do.
@@ -3888,7 +3909,13 @@ Nashville. All right.
 I turned down my radio. I'm so glad I got through.
 
 [03:23:04] Art Bell:  
-So are we. Okay. Okay. Have you done any left hand twirling yet?
+So are we.
+
+[03:23:05] Caller 30:  
+Okay. Okay.
+
+[03:23:07] Art Bell:  
+Have you done any left hand twirling yet?
 
 [03:23:09] Caller 30:  
 No, I haven't. I haven't done any left hand twirling yet. I'm a registered nurse.
@@ -3972,10 +3999,10 @@ Yeah.
 And so it's kind of a it's good to get a flu vaccine in October.
 
 [03:25:36] Art Bell:  
-That's what-
+That's what I'm-
 
 [03:25:36] Caller 30:  
-I'm-
+To give-
 
 [03:25:37] Art Bell:  
 I've been told, yeah.

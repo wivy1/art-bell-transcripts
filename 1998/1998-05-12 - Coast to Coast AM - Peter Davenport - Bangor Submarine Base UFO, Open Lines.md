@@ -1763,7 +1763,13 @@ Oh, I'm sorry. It's a time delay, obviously.
 Obviously,
 
 [01:53:06] Caller 17 (Wolf):  
-From the radio. Okay. Anyway, I'm Wolf, and I'm from down out of Spokane.
+From the radio.
+
+[01:53:07] Art Bell:  
+Yes.
+
+[01:53:07] Caller 17 (Wolf):  
+Okay. Anyway, I'm Wolf, and I'm from down out of Spokane.
 
 [01:53:11] Art Bell:  
 Your name is Wolf.

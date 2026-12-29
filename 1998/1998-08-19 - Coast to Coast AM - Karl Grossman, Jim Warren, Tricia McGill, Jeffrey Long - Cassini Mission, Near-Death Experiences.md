@@ -917,10 +917,22 @@ Then later on, the nurse came in and she told the nurse. Now, the nurse had been
 Wow!
 
 [01:10:26] Tricia McGill:  
-That nobody else could see, nobody else knew, and it was full of dust. So it's obvious that nobody's ever touched it since it was installed years before. Okay, now that's just one. All right.
+That nobody else could see, nobody else knew, and it was full of dust. So it's obvious that nobody's ever touched it since it was installed years before. Okay, now that's just one.
 
 [01:10:35] Art Bell:  
-Do you? I mean, that's an astounding story. Particularly the last part of it. Now, how do we know? Let's see. She would not have been in any state where she could have gotten up and looked at that fan and gotten above it. So, whose testimony do we have that all of this is so?
+All right. Do you? I mean, that's an astounding story.
+
+[01:10:39] Tricia McGill:  
+Mm-hmm.
+
+[01:10:39] Art Bell:  
+Particularly the last part of it.
+
+[01:10:42] Tricia McGill:  
+Mm-hmm.
+
+[01:10:43] Art Bell:  
+Now, how do we know? Let's see. She would not have been in any state where she could have gotten up and looked at that fan and gotten above it. So, whose testimony do we have that all of this is so?
 
 [01:11:01] Tricia McGill:  
 Well, basically, you see, this happened 34 years ago.
@@ -1034,7 +1046,13 @@ I think there are certainly some what I would refer to as open-minded skeptics t
 All right, one of your telephones is about to quit working. That's a low battery warning.
 
 [01:23:45] Jeffrey Long:  
-Uh huh. Could you call? Do the wild thing. It's 702-727-1295. Won't be
+Uh huh. Could you call-
+
+[01:23:47] Unknown Speaker 1 (recording):  
+Do the wild thing. It's 702-727-1295.
+
+[01:23:52] Jeffrey Long:  
+Won't be
 
 [01:23:52] Art Bell:  
 Okay. Okay, now hold on. I just eliminated that. I didn't want to put that phone number on the air.
@@ -1649,7 +1667,13 @@ That's exactly what it is. I'm Art Bell. Morning, everybody. We're treading some
 Hello, Art.
 
 [01:57:45] Art Bell:  
-Doctor Long. Hello, good. I want to tell you both something. You seem very tentative, almost treating my audience with kid gloves. You don't have to do that. This is serious radio, and you know, you just don't have to do that, all right? You can just lay it out the way it is, with the exception of giving the name of this drug. We don't have to be tentative about anything we're saying. These are grownups out there, and it's very early in the morning, so we can just lay it on them.
+Yes, Doctor Long?
+
+[01:57:46] Jeffrey Long:  
+Hello.
+
+[01:57:46] Art Bell:  
+Good. I want to tell you both something. You seem very tentative, almost treating my audience with kid gloves. You don't have to do that. This is serious radio, and you know, you just don't have to do that, all right? You can just lay it out the way it is, with the exception of giving the name of this drug. We don't have to be tentative about anything we're saying. These are grownups out there, and it's very early in the morning, so we can just lay it on them.
 
 [01:58:18] Jeffrey Long:  
 Okay, Art, we pull no punches.
@@ -1658,7 +1682,13 @@ Okay, Art, we pull no punches.
 Yeah, don't pull any punches. That's right. That's exactly what I want. Here's a fax. In fact, I'm going to read you two faxes. One is, "Art, why are these doctors holding back on us? Sounds like they're lying sometimes. Thanks for dragging the truth out of them. Something is very funny about those two." And this is from Dallas, Texas, Fort Worth, Texas. I'm sorry. And I of course disagree. I don't think either one of you have lied at all. I think that what you've done is to try to, in some cases, kind of soft pedal some stuff. And you don't have to do that. The second fax is as follows. "Tonight, Art, your subject really is hitting home with me. My mom is right now in the hospital, dying of cancer, third, fourth, and fifth lumbar and liver cancer. She's received radiation treatment tomorrow. We find out hopefully what's going on. Obviously, that's why I'm so interested in the show. See, my family is not religious, especially me. So I guess that makes dealing with her impending death hard. I found some solace in the idea of NDEs, and my question is: How linked to religion are these experiences? Do they vary with the religious status of the person?" And here is where the gloves can come off. And I think we really already, in a way, addressed this, but we did it with kid gloves. Now you told the story of the person in a hierarchy of the Catholic Church who got a pretty cold reception from the Being
 
 [02:00:00] Tricia McGill:  
-No, I wouldn't say cold. I would say that it was a very realistic kind of a appraisal of some of the things in his life that he thought, where he had made great strides, that the motivation was not totally selfless. I think that's what I meant to say, more or less. I'm not trying to water this down, but I'm trying to be as on.
+No, I wouldn't say cold. I would say that it was a very realistic kind of a appraisal of some of the things in his life that he thought, where he had made great strides, that the motivation was not totally selfless. I think that's what I meant to say, more or less.
+
+[02:00:20] Art Bell:  
+Okay, then-
+
+[02:00:20] Tricia McGill:  
+I'm not trying to water this down, but I'm trying to be as honest-
 
 [02:00:23] Art Bell:  
 I hear you. All right, then in discussion of whether a person suppose, what reports do we have of agnostics or atheists, even atheists who have had NDEs? What reports do we have of those? Any?
@@ -1940,7 +1970,19 @@ I know.
 I had dinner with him a while back, and we discussed this, and he feels that a lot of people do this almost nightly, but we're just not aware of it.
 
 [02:13:06] Art Bell:  
-Well, I can okay. I can only go by personal experience, and I can tell you that I sure as hell have never done it before. But when I was in Paris, France, on vacation with my wife, I was lying in bed. I've had a gazillion flying dreams in my life, and not a gazillion. Lots. I know when I have had a dream. I know when I wake up and I've had a dream. No problem. No problem separating a dream from here. I am awake and this is reality, and that was a dream. But in Paris, I was lying in bed, and Al Taylor and others, a million people, have told me I exaggerate with zeros always. That you have this buzzing sound, and you perhaps feel paralyzed, and then suddenly you move out of your body, or as you put it earlier, pop out of your body. Well, guess what? None of that happened to me. Oh, I was lying in bed, and instantly, no warning whatsoever, no buzzing, no feeling of being paralyzed. I didn't just pop out of my body. At an acceleration that I could not describe, I flew straight up out of my body. I mean, just there was no warning. Straight up, I was way above Paris somewhere, and I was in the only way I can describe. There really aren't good words for it, except ecstasy, a feeling of overwhelming, yeah, love and peacefulness and joyfulness, and just it was wonderful. And it shocked me so terribly, not in a bad way, but it shocked me nevertheless. I mean, a shock to the system. I've never had anything like this happen. I back and immediately knew what had happened, and I woke my wife up, who's, you know, going, huh? And I'm going, my God, you wouldn't believe what just happened. And it was a very quick experience, but there was no question about what I experienced.
+Well, I can- Okay. I can only go by personal experience,
+
+[02:13:10] Tricia McGill:  
+Right.
+
+[02:13:10] Art Bell:  
+And I can tell you that I sure as hell have never done it before. But when I was in Paris, France, on vacation with my wife, I was lying in bed. I've had a gazillion flying dreams in my life, and not a gazillion. Lots. I know when I have had a dream. I know when I wake up and I've had a dream. No problem. No problem separating a dream from here. I am awake and this is reality, and that was a dream. But in Paris, I was lying in bed, and Al Taylor and others, a million people, have told me I exaggerate with zeros always. That you have this buzzing sound, and you perhaps feel paralyzed, and then suddenly you move out of your body, or as you put it earlier, pop out of your body. Well, guess what? None of that happened to me. Oh, I was lying in bed, and instantly, no warning whatsoever, no buzzing, no feeling of being paralyzed. I didn't just pop out of my body. At an acceleration that I could not describe, I flew straight up out of my body. I mean, just there was no warning. Straight up, I was way above Paris somewhere, and I was in the only way I can describe. There really aren't good words for it, except ecstasy, a feeling of overwhelming, yeah, love and peacefulness and joyfulness, and just it was wonderful. And it shocked me so terribly,
+
+[02:14:52] Tricia McGill:  
+Hmm.
+
+[02:14:53] Art Bell:  
+Not in a bad way, but it shocked me nevertheless. I mean, a shock to the system. I've never had anything like this happen. I snapped back and immediately knew what had happened, and I woke my wife up, who's, you know, going, huh? And I'm going, my God, you wouldn't believe what just happened. And it was a very quick experience, but there was no question about what I experienced.
 
 [02:15:17] Tricia McGill:  
 So you weren't having a lucid dream then?
@@ -2486,13 +2528,25 @@ I mean, here was a guy who was an absolute hellraiser and not a very nice person
 Yeah, well, he still has aspects of his personality that
 
 [02:41:52] Tricia McGill:  
-I know Dannion. Okay, I can say this about him. Okay, he is a character beyond well description.
+I know Dannion. Okay, I can say this about him.
+
+[02:41:54] Art Bell:  
+Okay, so then you-
+
+[02:41:54] Tricia McGill:  
+He is a character beyond, well, description.
 
 [02:41:58] Art Bell:  
 That's just right.
 
 [02:41:59] Tricia McGill:  
-But right. But to know him is to love him. He is a genuinely entertaining, exceptionally charismatic, believable, fun. You know, I asked him once, "Dannion, what about you know all these earth changes that are predicted by people like Major Ed Dames and other remote viewers?" And he said, "Oh, go out and have a party, throw a ball."
+But-
+
+[02:42:00] Art Bell:  
+There are-
+
+[02:42:00] Tricia McGill:  
+To know him is to love him. He is a genuinely entertaining, exceptionally charismatic, believable, fun. You know, I asked him once, "Dannion, what about you know all these earth changes that are predicted by people like Major Ed Dames and other remote viewers?" And he said, "Oh, go out and have a party, throw a ball."
 
 [02:42:24] Art Bell:  
 I know, yeah, that's Dannion.
@@ -2939,7 +2993,13 @@ You fought it,
 Water.
 
 [02:58:47] Art Bell:  
-You fought it. Oh, that's very interesting.
+You fought it.
+
+[02:58:47] Caller 5 (Sharon):  
+I fought it.
+
+[02:58:48] Art Bell:  
+Oh, that's very interesting.
 
 [02:58:49] Caller 5 (Sharon):  
 I just fought it. It was a very-I had been going through a great deal of trauma at the time, and I had finally found some peace.
@@ -3217,11 +3277,8 @@ Well, see, I mean, I'm still stuck with that idea.
 [03:07:31] Art Bell:  
 Well, I just said if somebody came back after a week of being dead,
 
-[03:07:36] Caller 6:  
-After a week of being dead.
-
-[03:07:37] Caller 6:  
-Okay, well.
+[03:07:35] Caller 6:  
+After a week of being dead. Okay, well.
 
 [03:07:38] Art Bell:  
 Now, wouldn't that help you out a little?

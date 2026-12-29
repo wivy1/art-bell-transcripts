@@ -617,7 +617,13 @@ Wow, that's a good way of looking at it. It's a dissolution of the boundaries th
 Yeah, precisely.
 
 [00:59:29] John Major Jenkins:  
-And in my slideshows, I'm finding that people are offering stories. You know, sometimes they're like the one you told. Other times they're just stories of strange synchronicities. Those normal space time boundaries that we have been operating on as a culture, you know, the whole cause and effect paradigm that we've been indoctrinated with seems to be not that true. I mean, people are having these experiences, and I think that it's accelerating. These kind of things are accelerating as the models are evolved as we approach the alignment.
+And in my slideshows, I'm finding that people are offering stories. You know, sometimes they're like the one you told. Other times they're just stories of strange synchronicities. Those normal space time boundaries that we have been operating on as a culture, you know, the whole cause and effect paradigm that we've been indoctrinated with seems to be not that true. I mean, people are having these experiences, and I think that it's accelerating. These kind of things are accelerating-
+
+[01:00:05] Art Bell:  
+Oh, I agree.
+
+[01:00:05] John Major Jenkins:  
+As the models are dissolved as we approach the alignment.
 
 [01:00:07] Art Bell:  
 I completely agree. Let's squeeze one more in here, east of the Rockies. You're on the air with John Major Jenkins. Where are you, please?

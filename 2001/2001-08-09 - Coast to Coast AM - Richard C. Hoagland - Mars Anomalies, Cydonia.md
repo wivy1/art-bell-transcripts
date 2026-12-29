@@ -638,6 +638,12 @@ She's always advising me on things.
 All right. Well, thank you both very much. Don't ask me how I knew, but I knew years ago the weather was about to dramatically and profoundly change. I simply knew it. It's one of those knowing things. I knew it was going to change. We are now in the middle of that change. East of the Rockies, you're on the air. Hi.
 
 [00:27:00] Caller 8 (Mike):  
+Hi, Art.
+
+[00:27:01] Art Bell:  
+Hello.
+
+[00:27:02] Caller 8 (Mike):  
 Hi, this is Mike from Cleveland.
 
 [00:27:04] Art Bell:  

@@ -481,10 +481,16 @@ Well, I'll begin with the simple stuff and work to the big stuff. How's that?
 That's fine.
 
 [00:47:24] Caller 4 (Steve):  
-Okay. Well, as if this may not sound little, but to me it is. As some people are aware and others are not, there was a how should I put it, a secret landing at Edwards Air Force Base with Churchill, Eisenhower, and friends back on February the 20th, 1954. Well,
+Okay. Well, as if this may not sound little, but to me it is. As some people are aware and others are not, there was a how should I put it, a secret landing at Edwards Air Force Base with Churchill, Eisenhower, and friends back on February the 20th, 1954.
 
 [00:47:43] Art Bell:  
-I know about the secret landing, but I don't know about the president and all that.
+Well, I know about the
+
+[00:47:44] Caller 4 (Steve):  
+Mm-hmm.
+
+[00:47:44] Art Bell:  
+supposed landing, but I don't know about the president and all that.
 
 [00:47:47] Caller 4 (Steve):  
 Oh yeah, Churchill was there and everything. And the point is that is verified in the future, in such a way that in a few centuries to come, they will look back on that day, and they'll say 1954 will be the year one of contact.
@@ -493,19 +499,25 @@ Oh yeah, Churchill was there and everything. And the point is that is verified i
 What about Roswell?
 
 [00:48:04] Caller 4 (Steve):  
-Roswell is verified too, but it is not important as much so as 1954, which becomes the year one on the future calendar. Now the controversy or controversy begins when people in the future, upon reading a book that I will not write for two or three more years, come to be convinced that 1986 should be the year one of the new age. Why? Oh, because the supreme commandant achieved a recreation of time at that point and prevented that what would have been the big crunch from happening, and literally recreated the universe.
+Roswell is verified too, but it is not important as much so as 1954, which becomes the year one on the future calendar. Now the controversy or controversy begins when people in the future, upon reading a book that I will not write for two or three more years, come to be convinced that 1986 should be the year one of the new age.
+
+[00:48:24] Art Bell:  
+Why?
+
+[00:48:24] Caller 4 (Steve):  
+And— Oh, because the supreme commandant achieved a recreation of time at that point and prevented that what would have been the big crunch from happening, and literally recreated the universe.
 
 [00:48:38] Art Bell:  
 Saying he saved our butts.
 
 [00:48:40] Caller 4 (Steve):  
-Then the entire universe, through Pleiadian technology, of course, and this is such a big deal that causes me to say, well, 1986 should be the year one, literally, and then the people in the future who don't believe that, that believe that the year of contact one, 1954 should be the year one, they get in a war with each other eventually. Figures.
+Then the entire universe, through Pleiadian technology, of course, and this is such a big deal that causes me to say, well, 1986 should be the year one, literally, and then the people in the future who don't believe that, that believe that the year of contact one, 1954 should be the year one, they get in a war with each other eventually. And the people—
 
-[00:49:00] Art Bell:  
-That figures. Yeah,
+[00:48:59] Art Bell:  
+Figures. That figures.
 
 [00:49:01] Caller 4 (Steve):  
-But I'm trying to ameliorate that by traveling backwards and forward in time, and trying to check up on every little thing that moves the future now and changes it slightly.
+Yeah, but I'm trying to ameliorate that by traveling backwards and forward in time, and trying to check up on every little thing that moves the future now and changes it slightly.
 
 [00:49:13] Art Bell:  
 Why should we? Why should we believe you? I mean, you're saying you're a time traveler.
@@ -793,10 +805,16 @@ Yes,
 I cannot see any way where any type of interagency conspiracy could possibly manifest itself, and it's just nearly impossible for the cooperation.
 
 [01:03:10] Art Bell:  
-You're referring, I take it, to my earlier callers who are suggesting that some sort of new world order through an emergency like Y2K or whatever is going to be foisted off on us, and there'll be UN troops all over the place. Well,
+You're referring, I take it, to my earlier callers who are suggesting that some sort of new world order through an emergency like Y2K or whatever is going to be foisted off on us, and there'll be UN troops all over the place.
 
 [01:03:22] Caller 7:  
-Certainly, and you pointed out some.
+Well, certainly,
+
+[01:03:23] Art Bell:  
+Yeah.
+
+[01:03:23] Caller 7:  
+and you pointed out some.
 
 [01:03:26] Art Bell:  
 Well, that's because I read the internet, you know, so I know what they're talking about.
@@ -1378,13 +1396,19 @@ That's certainly a possible random achievement that we could attain to have one 
 So you were hoping for it?
 
 [01:34:05] George Carlin:  
-I was hoping that the bolide would be on time, and then I was hoping when it didn't show up on June 30th that at least Nostradamus would be correct with July 6th, and then that didn't happen, and I wondered what Father Charlie Moore was going to tell the people because he was quite, you know,
+I was hoping that the bolide would be on time, and then I was hoping when it didn't show up on June 30th that at least Nostradamus would be correct with July 6th, and then that didn't happen, and I wondered what Father Charlie Moore was going to tell the people because he was quite, you know, emphatic.
 
 [01:34:20] Art Bell:  
-Specific. Yes, he was. Yeah,
+Specific, yes. Mm-hmm.
+
+[01:34:21] George Carlin:  
+Yeah.
+
+[01:34:22] Art Bell:  
+Emphatic, he was, yeah.
 
 [01:34:22] George Carlin:  
-But but I would like to see, and I want it to happen a little east of me, so that the prevailing winds carry the destruction around a little bit late, and I can watch some of it on CNN. I want to see the cities go out one at a time: London, Moscow, Tokyo, and then catch up to me. You know, I'm having a little fun with this, but I honestly must tell you that I do enjoy disasters, big disasters. I really, and I always hope, you know, that they're going to be a little bit bigger.
+But I would like to see, and I want it to happen a little east of me, so that the prevailing winds carry the destruction around a little bit late, and I can watch some of it on CNN. I want to see the cities go out one at a time: London, Moscow, Tokyo, and then catch up to me. You know, I'm having a little fun with this, but I honestly must tell you that I do enjoy disasters, big disasters. I really, and I always hope, you know, that they're going to be a little bit bigger.
 
 [01:34:50] Art Bell:  
 That's incredible. Well, that must. The only reason for that could be that you have you've more or less given up on the human race.
@@ -2968,7 +2992,13 @@ Yes.
 And I moved away from it because it was getting like to the point where it was turning white hot. And this was gold, and it was still holding its shape. So came and picked it up. Nobody really opened fire. We were just in amazement. The dogs had calmed down, and that's when they just started attacking everyone in the group. They just saw that we were, you know, I don't know, by not responding, they just, you know, I guess they expected us to leave.
 
 [03:01:58] Art Bell:  
-Okay, I don't have a lot of time, so we've got to wrap this up. Okay. So what did you take? You did you take what was yours back?
+Okay, I don't have a lot of time, so we've got to wrap this up.
+
+[03:02:00] Caller 14:  
+Okay.
+
+[03:02:01] Art Bell:  
+So what did you take? Did you take what was yours back?
 
 [03:02:06] Caller 14:  
 No, I took a purple crystal from her, and
@@ -3127,10 +3157,16 @@ Well, it's not. It's not a magazine. It's a magazine, but it's a radio station, 
 Well, okay. I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, "Right on, got to be the truth." That doesn't necessarily mean it is the truth.
 
 [03:08:14] Caller 15:  
-Yeah, yeah, you're right. But I, I don't, I don't believe everything they say.
+Yeah, yeah, you're right. But I, I don't, I don't believe everything they say, but—
 
 [03:08:18] Art Bell:  
-Well, if let me ask you this: if there is a new world order, do you want to be on the inside or the outside? Tell the truth. I want to be on the outside. You want to be on the outside?
+Well, if—let me ask you this: if there is a new world order, do you want to be on the inside or the outside? Tell the truth.
+
+[03:08:27] Caller 15:  
+I want to be on the outside.
+
+[03:08:28] Art Bell:  
+You want to be on the outside?
 
 [03:08:29] Caller 15:  
 Oh yes.
@@ -3181,16 +3217,16 @@ Uh huh. What agency can you tell us? Were you part of?
 Oh yes, I was recruited by NSA while I was at Fort Bragg in 1967.
 
 [03:18:26] Art Bell:  
-Okay. And I'm curious. When NSA comes to you, what attributes do they look for in somebody when they come to recruit you? You were at Fort Bragg, so you were in the military, obviously. Well,
+Okay. And I'm curious. When NSA comes to you, what attributes do they look for in somebody when they come to recruit you? You were at Fort Bragg, so you were in the military, obviously. But—
 
 [03:18:39] Caller 16:  
-Actually, I didn't know exactly why they approached me. I later found out it was because of my uncle who had recommended me. He was a 30-year Marine who was also NSA.
+Well, actually, I didn't know exactly why they approached me. I later found out it was because of my uncle who had recommended me. He was a 30-year Marine who was also NSA.
 
 [03:18:49] Art Bell:  
-I see. And during your tenure, how long were you with the NSA? Actually,
+I see. And during your tenure, how long were you with the NSA?
 
-[03:18:55] Caller 16:  
-I was only with the NSA specifically for the time I was in country in Vietnam, Laos, Cambodia.
+[03:18:56] Caller 16:  
+Well, actually, I was only with the NSA specifically for the time I was in country in Vietnam, Laos, Cambodia.
 
 [03:19:06] Art Bell:  
 Oh.
@@ -3205,10 +3241,10 @@ In the U.S. Marshal Service?
 Yes.
 
 [03:19:16] Art Bell:  
-That also is very, very interesting duty, isn't it? Well,
+That also is very, very interesting duty, isn't it?
 
 [03:19:20] Caller 16:  
-It's one of those things, like they say, it's hours and hours of boredom punctuated by moments of sheer terror.
+Well, it's one of those things, like they say, it's hours and hours of boredom punctuated by moments of sheer terror.
 
 [03:19:29] Art Bell:  
 Was there anything? Is there anything during your career with the NSA in the Far East or with the U.S. Marshal Service that would be of particular interest to this audience?

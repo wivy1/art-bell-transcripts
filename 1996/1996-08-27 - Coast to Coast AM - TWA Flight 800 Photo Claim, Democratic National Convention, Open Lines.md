@@ -395,10 +395,10 @@ I've got that report as well. It figures, huh?
 The HAL 2000 has never made a mistake, has it?
 
 [00:53:54] Art Bell:  
-We, you know, somebody pointed out last night, Doctor Carlotto, or maybe I pointed out to him that back in the days of the earlier, less higher tech probes, they all worked. You know, but in recent years, if you look at what we've sent out, they've all failed. Well,
+We, you know, somebody pointed out last night, Doctor Carlotto, or maybe I pointed out to him that back in the days of the earlier, less higher tech probes, they all worked. You know, but in recent years, if you look at what we've sent out, they've all failed. Just about.
 
 [00:54:12] Caller 10:  
-It's all those Japanese ICs.
+Well, it's all those Japanese ICs.
 
 [00:54:16] Art Bell:  
 Well, I don't know. Whatever the cause is. You're, you're. Thank you very much. You're absolutely right. And the current Jupiter probe does have computer problems, and I've not seen anything to indicate that that has been fixed yet. So figures, right? They're getting close to shots of the moon, of Jupiter that we want to see, and there's going to be a computer problem. Wildcard line, you're on the air. Hi.
@@ -710,7 +710,7 @@ I'm fine.
 Where are you?
 
 [01:10:26] Caller 15:  
-I'm in Duluth, Washington.
+I'm in Puyallup, Washington.
 
 [01:10:27] Art Bell:  
 Okay.
@@ -1994,16 +1994,22 @@ And I have seen rats that big.
 Well, apparently-
 
 [02:18:03] Caller 33 (Joe):  
-eighteen, eighteen pounders.
+Seventeen, eighteen pounders.
 
 [02:18:04] Art Bell:  
 Apparently, it can happen.
 
 [02:18:06] Caller 33 (Joe):  
-It sure can, but I can't tell anybody what to kiss the ugly, dead thing.
+It sure can, but I can't see anybody wanting to kiss the ugly dang thing.
 
 [02:18:11] Art Bell:  
-Well, you know, I know it sounds strange, and I certainly wouldn't kiss a rat. But I, I could understand if a rat, you know, people are faxing me and they're saying, "Look, rats do make good pets, or they can make good pets, and they can be very loving." I suppose, I suppose, that you might kiss a rat, but not a mouth kiss. I mean, arrives. You've seen a rat, and it's got teeth, and they're very sharp, very needle-point teeth. And if it was offended at this gesture of affection foisted upon it, it could, it could, well, you know what it could do.
+Well, you know, I know it sounds strange, and I certainly wouldn't kiss a rat. But I, I could understand if a rat, you know, people are faxing me and they're saying, "Look, rats do make good pets, or they can make good pets, and they can be very loving." I suppose, I suppose, that you might kiss a rat, but not a mouth kiss.
+
+[02:18:34] Caller 33 (Joe):  
+No.
+
+[02:18:35] Art Bell:  
+I mean, a ra- I've- you've seen a rat, and it's got teeth, and they're very sharp, very needle-point teeth. And if it was offended at this gesture of affection foisted upon it, it could, it could, well, you know what it could do.
 
 [02:18:50] Caller 33 (Joe):  
 Yeah, I have had small rats when I was a youngster, and I've had boa constrictors, and I've had chimpanzees.
@@ -2012,15 +2018,27 @@ Yeah, I have had small rats when I was a youngster, and I've had boa constrictor
 Well, there's something else.
 
 [02:19:00] Caller 33 (Joe):  
-I've had skunks.
+And I've had skunks.
 
 [02:19:01] Art Bell:  
-I would not kiss a snake either. A boa constrictor? I've seen people do it. Have you seen people make their living doing it? Well, people are stupid.
+I would not kiss a snake either. A boa constrictor?
+
+[02:19:05] Caller 33 (Joe):  
+I've seen people do it.
+
+[02:19:06] Art Bell:  
+Have you?
+
+[02:19:07] Caller 33 (Joe):  
+Seen people make their living doing it.
+
+[02:19:09] Art Bell:  
+Well, people are stupid.
 
 [02:19:11] Caller 33 (Joe):  
-Yep, I'll have to agree with you there.
+Yep. Yep, I'll have to agree with you there.
 
-[02:19:13] Art Bell:  
+[02:19:16] Art Bell:  
 Really stupid. I would not. Anybody kissing a boa constrictor is sick. They've got. I mean, they'll definitely tongue you, right? You've seen snakes, right? Would you kiss a boa constrictor? You imagine the feeling while that little forked tongue. A rat's bad. A boa constrictor is even worse. I watched big old snake last year make its way across my lawn. I mean, this was one big snake. And snakes are constantly sticking out their tongues. It's what they do. Would not, definitely not, want to kiss a snake. This is one weird world we live in. That's all I've got to say. And so this is appropriate.
 
 [02:21:43] Art Bell:  
@@ -2961,10 +2979,10 @@ Yeah, he was. Yeah, he was.
 Yeah. Another thing on the TWA, there's a picture of the rocket. I haven't seen the picture or missile going up from the water. Has anybody looked at any pictures of the water to see what was down there?
 
 [02:57:55] Art Bell:  
-You mean, as in, like a submarine or a boat or yeah,
+You mean, as in, like a submarine or a boat or-
 
 [02:57:58] Caller 44 (Don):  
-Or anything?
+Yeah, or anything.
 
 [02:58:01] Art Bell:  
 I would think. Well, the photographs they have were taken from ground level, and you've got to bear in mind that if something was shot toward that airplane, it had to be quite a number of miles out at sea. So, the line of sight would not have allowed that, and there is no such photograph that I know of, or even evidence, eyewitness evidence of somebody, you know, on the ocean. So we don't know anything about that. But a missile would have been seen because of the altitude.
@@ -3483,7 +3501,7 @@ I want a decent wage for the middle class, where they don't have both the husban
 What would you say to a company that's considering opening a plant, for example, in Mexico? Would you say no? You can't do that.
 
 [03:19:24] Caller 48:  
-I'd say that you know where did this company got to its position in this country through having the breaks benefits of being in this country. I say that they have a responsibility to give it back to keep generating wealth for this country for everyone in this country. I say that if if if it's going to well,
+I'd say that, you know, where did this- This company got to its position in this country through having the breaks benefits of being in this country. I say that they have a responsibility to give it back to keep generating wealth for this country for everyone in this country. I say that if if if it's going to well,
 
 [03:19:46] Art Bell:  
 Listen. I wish we had more time for this, but my program is ending. So you're going to get the honors this morning.

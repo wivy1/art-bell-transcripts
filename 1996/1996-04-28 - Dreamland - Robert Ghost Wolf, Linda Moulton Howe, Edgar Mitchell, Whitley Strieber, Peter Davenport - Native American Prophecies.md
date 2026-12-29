@@ -806,7 +806,13 @@ I've never heard of that county.
 Nor have I. But I can look up the radio or the TV station call letters, and I will find out. So, God, fascinating. What's going on? Listen again. The what they're calling a massacre in Australia, the young children killing each other in this country. Chicago, a child dropping another child out a window because it wouldn't steal for the other child. There was a movie I saw called The Seventh Sign. I think it was with Demi Moore. In it, it was suggested that the guff, that place that holds the souls for those that enter the world, became empty. And I'm not saying that's happened, Robert, but it's as though we have some soulless beings with us
 
 [01:20:07] Robert Ghost Wolf:  
-On many different levels. Yes, we have soulless beings that are being cloned by our government, we also have soulless beings that are being cloned by the Grays. It's all connected to the cattle mutilations, and they have been able to take human genetics and mix it with their genetics. But what happens is they create a hybrid, and the hybrid does not have a soul; it is a clone, and the life force, which is spirit, only great spirit can create life. And these beings, basically, they cannot keep them alive past a certain period of time. So the continued abductions and the mutilations are to try to take the life force and feed it to these hybrids. This again is nothing new. Unfortunately, it's been going on for over 35,000 years.
+On many different levels.
+
+[01:20:10] Art Bell:  
+Yes.
+
+[01:20:10] Robert Ghost Wolf:  
+We have soulless beings that are being cloned by our government, we also have soulless beings that are being cloned by the Grays. It's all connected to the cattle mutilations, and they have been able to take human genetics and mix it with their genetics. But what happens is they create a hybrid, and the hybrid does not have a soul; it is a clone, and the life force, which is spirit, only great spirit can create life. And these beings, basically, they cannot keep them alive past a certain period of time. So the continued abductions and the mutilations are to try to take the life force and feed it to these hybrids. This again is nothing new. Unfortunately, it's been going on for over 35,000 years.
 
 [01:21:06] Art Bell:  
 All right, here is a fax from J T. in Morgan Hill. Please ask Mister Ghost Wolf this about his reference to our spiritual ability to create through dreams. The Australian Aborigines have an oral tradition of a time before the creation of the world, and they call it the Dream Time. Does he see us returning to this point? And if so, what was the whole point of our existence in this plane?

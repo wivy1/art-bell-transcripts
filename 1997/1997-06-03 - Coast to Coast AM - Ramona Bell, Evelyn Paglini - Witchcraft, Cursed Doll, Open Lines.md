@@ -115,7 +115,10 @@ Okay, I think I've got the picture. Well, that's a hell of a deal after 21 years
 [00:27:42] Caller 1 (Jim):  
 I have some. Yeah, I have some money and retirement system that I'll be able to draw on when I get a little older.
 
-[00:27:48] Caller 1 (Jim):  
+[00:27:48] Art Bell:  
+So-
+
+[00:27:49] Caller 1 (Jim):  
 So I'm in the trades. I have a good skill. I, you know, I can do work. I'll be working. That's I'm not worried about that.
 
 [00:27:56] Art Bell:  
@@ -317,7 +320,13 @@ There's not a question about it.
 Right, something's coming to a culmination. We just don't know what it is.
 
 [00:36:43] Art Bell:  
-Jim, I appreciate your coming forward. It is really an incredible story. Now, if you, I guess you know, if you want vocally postal on them, and you would like to do any of that here, you're welcome to do it. In other words, what was going on that frustrated you so badly? Waste. I mean, we all like to hear where our black budget tax dollars are being wasted.
+Jim, I appreciate your coming forward. It is really an incredible story. Now, if you, I guess you know, if you want vocally postal on them, and you would like to do any of that here, you're welcome to do it. In other words, what was going on that frustrated you so badly? Waste. I mean, we all like to hear where our
+
+[00:37:05] Caller 1 (Jim):  
+Yeah.
+
+[00:37:06] Art Bell:  
+black budget tax dollars are being wasted.
 
 [00:37:07] Caller 1 (Jim):  
 I've always been, you know, I'm a taxpayer too, and I don't want to see any waste. I want money well spent. Like I said, I'm very patriotic. During the Vietnam era, I didn't run off to Canada. I joined the military and served my country. I didn't particularly like the situation that was going on, but I loved my country enough that I wasn't going to run off. But anyway, and I would see certain things happening where money was being wasted and people getting promoted that that were incompetent and this type of thing and it just gets on your nerves after. Well, I'm a. I always said I was never really suited for federal employment because I'm too conscientious.
@@ -1925,7 +1934,13 @@ Well, it amounts to the same thing, though, right? What you hear me say is actua
 Well, in the sense that we're all connected like that, yeah.
 
 [02:01:53] Caller 17 (Walter):  
-Okay. Well, one other thing I'd like to ask about. All right. If I've posed this question to the talk shows up here. If we were say the spaceships did land here and gave us real super conveniences, free energy, and this and that. Well, we'd all be free. We'd all have free energy. We could grow our own food. But still, I've asked people, how would we divvy up the land on this planet? I mean, if they gave us all this and told us, you guys are foolish not to be self-sufficient. Each one of you now, everything's free. Here you go. This will end your crime and your famine and all this. I mean, if they, what would be? We could do that right now with our government, you know. But all over the world, just the, it's a terrible joke. But I wonder, you know, what would happen when they did land here and gave us that? We wouldn't divide the land up anyway, would we?
+Okay. Well, one other thing I'd like to ask about.
+
+[02:01:55] Art Bell:  
+All right.
+
+[02:01:56] Caller 17 (Walter):  
+If- I've posed this question to the talk shows up here. If we were say the spaceships did land here and gave us real super conveniences, free energy, and this and that. Well, we'd all be free. We'd all have free energy. We could grow our own food. But still, I've asked people, how would we divvy up the land on this planet? I mean, if they gave us all this and told us, you guys are foolish not to be self-sufficient. Each one of you now, everything's free. Here you go. This will end your crime and your famine and all this. I mean, if they, what would be? We could do that right now with our government, you know. But all over the world, just the, it's a terrible joke. But I wonder, you know, what would happen when they did land here and gave us that? We wouldn't divide the land up anyway, would we?
 
 [02:02:44] Art Bell:  
 It is indeed a very good, good question, and I don't have the answer. But I sure would invite anybody in the audience to answer it. How about that?
@@ -3048,10 +3063,16 @@ A full student. What exactly do you mean by how much of a student?
 Well, I mean, is that like? I mean, would you equate yourself to one of Howard Stern's interns?
 
 [02:38:29] Caller 24 (Jaden):  
-Howard Stern's interns? I'm.
+Howard Stern's interns? I'm not-
 
 [02:38:30] Art Bell:  
-Yeah, don't forget that. I'm sorry. In other words, somebody who is just learning, or somebody who is fully capable of exercising the powers.
+Yeah, no, forget that. I'm sorry.
+
+[02:38:32] Caller 24 (Jaden):  
+Okay.
+
+[02:38:32] Art Bell:  
+In other words, somebody who is just learning, or somebody who is fully capable of exercising the powers.
 
 [02:38:40] Caller 24 (Jaden):  
 Well, I do consider myself capable, but I've really just begun to learn the knowledge part of it. You know.
@@ -3195,13 +3216,25 @@ Oh, okay.
 Which is a week from last Wednesday, and you know they did the second. They offered that second day, so it's a little you know a little frustrating, but it's really I'm really excited to get the product. So.
 
 [02:46:23] Art Bell:  
-Well, you'll what I want you to do is call me when you get it. Right? I've got the product, so I can tell you right now, you are going to fall in love.
+Well, you'll what I want you to do is call me when you get it.
+
+[02:46:27] Caller 25:  
+Right.
+
+[02:46:28] Art Bell:  
+I've got the product, so I can tell you right now, you are going to fall in love.
 
 [02:46:32] Caller 25:  
 Oh, I know, and I've been hearing. That's what I'm saying. I've been hearing you talk about, so I'm, you know, I was, I'm really excited to get it. So, thanks for offering it to us out there.
 
 [02:46:39] Art Bell:  
-Sure. Okay, yep. Yep. Thank you very much. Sure.
+Sure.
+
+[02:46:40] Caller 25:  
+Okay, Art.
+
+[02:46:41] Art Bell:  
+Yep. Thank you very much. Sure.
 
 Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. WebTV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But WebTV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that WebTV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rockies, in good style too. East of the Rockies, you're on the air. Good morning.
 
@@ -3815,16 +3848,34 @@ Really, is it? That's an interesting question, Doctor. Is it outdated? Is that a
 Well, for those individuals who are dealing with metaphysical practitioners, depending on the sect they belong to, it is my outdated training that is able to perform what I am able to perform. And it is the innocent party who is the recipient who is usually looking for someone like me because I take on all comers.
 
 [03:12:29] Art Bell:  
-So, in other words, sir, outdated. I'm not sure that's the right term. If something works, it might start to become a lost art. But it's if it works, it works, huh? But like everything else, magic evolves. Oh, that's another good question.
+So, in other words, sir, outdated. I'm not sure that's the right term. If something works, it might start to become a lost art. But it's if it works, it works, huh?
+
+[03:12:41] Caller 30:  
+But like everything else, magic evolves.
+
+[03:12:44] Art Bell:  
+Oh, that's another good question.
 
 [03:12:46] Evelyn Paglini:  
-Oh yeah.
+Oh yes.
 
 [03:12:46] Art Bell:  
 Doctor, does it?
 
 [03:12:47] Evelyn Paglini:  
-He does. It does evolve. Oh, absolutely. One thing. Like I said, knowledge is a double-edged sword, and it is the hand of the wielder of power, whether it becomes black or white. You make the decision. The power is neutral. It's like a gun, in the hands of a person who is going to serve and protect you, it is going to be a positive. But if in the hands of a person who is going to come in and use that gun against you, it becomes a negative. The gun itself is neutral. It is only a power. Anyone who is a practicing metaphysician into magic understands that. That's why there is no white, there is no black, there is no gray. You either know it or you don't, and if you know it, you can handle both.
+It absolutely does.
+
+[03:12:48] Art Bell:  
+It does evolve?
+
+[03:12:49] Evelyn Paglini:  
+Oh, absolutely.
+
+[03:12:51] Art Bell:  
+One thing-
+
+[03:12:52] Evelyn Paglini:  
+Like I said, knowledge is a double-edged sword, and it is the hand of the wielder of power, whether it becomes black or white. You make the decision. The power is neutral. It's like a gun, in the hands of a person who is going to serve and protect you, it is going to be a positive. But if in the hands of a person who is going to come in and use that gun against you, it becomes a negative. The gun itself is neutral. It is only a power. Anyone who is a practicing metaphysician into magic understands that. That's why there is no white, there is no black, there is no gray. You either know it or you don't, and if you know it, you can handle both.
 
 [03:13:36] Art Bell:  
 God, that's a great analogy. The gun is a great analogy. A gun never, rarely, not that I've ever seen, jumps up and kills anybody. As you point out, it can be used in any way that the holder wants to use it. West of the Rockies, you're on the air with Art Bell and Dr. Evelyn Paglini. Hi.

@@ -281,10 +281,16 @@ I don't think anything is wrong with a mixed marriage for blacks in a perfect wo
 I think I disagree with you. I think that ultimately in our society, the only hope is that the color differences eventually disappear, and actually that is occurring. And you probably consider that to be
 
 [00:33:46] Emmanuel McLittle:  
-Pathological. Yes,
+Pathological.
+
+[00:33:48] Art Bell:  
+Yeah.
+
+[00:33:49] Emmanuel McLittle:  
+Yes.
 
 [00:33:50] Art Bell:  
-That's
+That's interesting.
 
 [00:33:50] Emmanuel McLittle:  
 And I also consider it quite arrogant for individual for human beings who did not create the color differences, which I believe to be rather beautiful from a panoramic point of view.

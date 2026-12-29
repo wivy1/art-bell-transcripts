@@ -2456,7 +2456,13 @@ Well, I got to tell you something, Art. I
 Is this stupid, isn't it, Kevin? Huh?
 
 [02:44:34] Kevin Mitnick:  
-Well, back in my phone phreaking days, back in the early '80s, the phone company was so perturbed that they actually and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like 16 years old. The phone company actually removed the service for our home for a year.
+Well, back in my phone phreaking days, back in the early '80s, the phone company was so perturbed
+
+[02:44:40] Art Bell:  
+Yes.
+
+[02:44:40] Kevin Mitnick:  
+That they actually- and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like 16 years old. The phone company actually removed the service for our home for a year.
 
 [02:44:52] Art Bell:  
 What?

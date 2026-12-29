@@ -50,7 +50,7 @@ No breaths.
 Okay.
 
 [00:20:40] Art Bell:  
-Yeah, of course you could take a breath. You know, just relax. That's the thing. Doing to get on there. Relax. Don't worry about it. It's just two people talking.
+Yeah, of course you could take a breath. You know, just relax. That's the thing to do when you get on there. Relax. Don't worry about it. It's just two people talking.
 
 [00:20:47] Caller 1:  
 Yes. I wanted to say how much I enjoyed the program about the Titanic the other night.
@@ -332,7 +332,13 @@ Yeah, to some extent.
 So do I. Do you think that the number of cases now hundreds, when you count all I'm hearing about across the country, would be? I mean, they're going to come forward with a microbiologist of some sort soon, if they do run the story, who will say we all carry this, and this number of cases is not unreasonable for this time of year, and it just condition. Do you are are you going to believe him when he says that?
 
 [00:31:01] Caller 4 (Steve):  
-No. Yeah, because, like I said, I have read that story, and I, I, you know, it's very realistic as far as what we're hearing today, and it was written at least three or four years ago.
+No.
+
+[00:31:02] Art Bell:  
+Yeah. Me nei-
+
+[00:31:03] Caller 4 (Steve):  
+Because, like I said, I have read that story, and I, I, you know, it's very realistic as far as what we're hearing today, and it was written at least three or four years ago.
 
 [00:31:12] Art Bell:  
 The question is, why would this thing? I do agree it's been with us. I mean, we carry it around all of us. Why is it suddenly turning against us? That's the question.
@@ -389,7 +395,13 @@ Yeah. Yeah. Winnipeg, Manitoba.
 That's almost hard to say. Winnipeg, Manitoba, Canada.
 
 [00:32:33] Caller 5:  
-Yeah. Let me hear. Manitoba is the province, and Canada's that.
+Yeah.
+
+[00:32:34] Art Bell:  
+Let me hear-
+
+[00:32:34] Caller 5:  
+Manitoba is the province, and Canada's that.
 
 [00:32:37] Art Bell:  
 That's right,
@@ -725,10 +737,10 @@ Yes, hello, welcome.
 Is that? Didn't I call you about a year ago?
 
 [00:51:53] Dale Graff:  
-Yeah, it was about a year, year and a half ago.
+Yeah, it was about a year, year and a half ago. I remember that.
 
-[00:51:55] Art Bell:  
-I remember that. And we talked, and for some reason, then you weren't quite ready to say anything. How come?
+[00:51:56] Art Bell:  
+And we talked, and for some reason, then you weren't quite ready to say anything. How come?
 
 [00:52:02] Dale Graff:  
 Well, I thought it was premature. I was working on a book, and I just simply wanted to concentrate on that, and it just didn't seem like it was the right time.
@@ -1760,7 +1772,13 @@ Something very old now being recovered. Then
 Yes, and I see this as kind of a survival situation.
 
 [02:11:54] Art Bell:  
-Do you know Ed Mitchell? Halfway to the moon tried an experiment. I interviewed Dr. Mitchell, and he told me all about that. Listen, we're at the top of the hour. When we come back, we're going to have to go to the phones. All right. All right. Stay right there. My guest is Dale Graff, the man who coined the term Stargate. It's all about remote viewing. I'm Art Bell. This is Coast to Coast AM.
+Do you know Ed Mitchell? Halfway to the moon tried an experiment. I interviewed Dr. Mitchell, and he told me all about that. Listen, we're at the top of the hour. When we come back, we're going to have to go to the phones.
+
+[02:12:05] Dale Graff:  
+All right.
+
+[02:12:06] Art Bell:  
+All right. Stay right there. My guest is Dale Graff, the man who coined the term Stargate. It's all about remote viewing. I'm Art Bell. This is Coast to Coast AM.
 
 [02:13:46] Art Bell:  
 My guest is Dale Graff. It represents a very unusual opportunity for you to ask somebody who knows, somebody who actually coined the term Stargate, was DOD, DIA, telling you that right up front. But tells us that remote viewing, remote sensing, whatever you want to call it, is absolutely real. If you have a question, come now. All right. I want everybody to take a look at my studio cam. When you get a chance, go to my website. I've got my cameras working. Mwah. I think, but I'd like to know that from you. I spent all night last night, all day today, working on them. But I got it. I got it. They're working great. www.artbell.com. By the way, you can get to my guest's website if you'll scroll down to Dale Graff's name and click. You'll go over to his website as well. I think that's right. God, we'll ask him in a moment. Tomorrow night, Bruce Rux is going to be here. Bruce wrote Architects of the Underworld: Unriddling Atlantis, Anomalies of Mars, The Mystery of the Sphinx, and his latest book, Hollywood Versus the Aliens, or how the motion picture industry is participating in UFO disinformation, should be a very interesting program. The following night, I'm already getting in a lot of trouble for this, so I know it's going to be a good show. There is a surgeon named Robert White, who removed, actually removed the head of one monkey and put it on another monkey's body. He did quite a bit of that at some point in his career. Is not doing it now. He is, believe it or not, a medical ethicist as well as being a surgeon. And I'm going to have him as a guest Friday night, Saturday morning. He's agreed to go on the air. Talk about it. That in concert with cloning technology does stretch some ethical, moral questions, and we'll be discussing all of that. And boy, you ought to see the angry faxes I'm getting. “Art, I love your show. I don't think I've ever sent you an angry fax. But this guy you're going to have is not a guy as a doctor, surgeon. On Friday night, totally disgusts me. How can anyone who decapitates monkeys in the so-called name of science call himself a any sort of ethicist? A more fitting name for him is barbarian.” And he goes on and on and on, being upset with me, because I'm so fascinated with the science involved. What I am fascinated with is what is real. And what is not. And sometimes, it takes a little something. separation. But what you're hearing tonight from Dale Graff, what you're going to hear Friday night. I mean, this is real, like it or not. Be comfortable with it or not. It's real, and I guess we could ignore it, but on this program, we don't do that. Dale, welcome back.
@@ -1952,13 +1970,19 @@ Okay, go ahead.
 Might be possible to get either a group of people with this ability or even a single person with this ability to slowly weaken a blood vessel in Saddam Hussein's head until he falls face forward on the table in front of his military flunkies. That's the question.
 
 [02:24:54] Dale Graff:  
-Okay. I know your question. Now, let me start off with a soft example. It's been proven through laboratory work there is a statistical correlation to when people intend to affect someone's physiology in a friendly way, like like think peace or think running down the road, something like that. There will be some correlations between the physiology parameters that are being measured, even though the individual doesn't is not aware that this is going on. So even healing, low level, these things happen. Even
+Okay. I know your question. Now, let me start off with a soft example. It's been proven through laboratory work there is a statistical correlation to when people intend to affect someone's physiology in a friendly way, like like think peace or think running down the road, something like that. There will be some correlations between the physiology parameters that are being measured, even though the individual doesn't is not aware that this is going on. So-
+
+[02:25:23] Art Bell:  
+Even healing.
+
+[02:25:23] Dale Graff:  
+So at a very low level, these things happen, okay?
 
 [02:25:25] Art Bell:  
-healing, healing.
+Even healing, healing.
 
 [02:25:26] Dale Graff:  
-Yeah, that's the next thing I'm going to.
+Yeah, that's the next thing I'm going to, and also-
 
 [02:25:27] Art Bell:  
 Laying on of hands.
@@ -2120,10 +2144,16 @@ That's true.
 Okay, now if those that want to use a phone number, I will give the publisher's number because I don't have the other one either, and that is 1-800-331-4624.
 
 [02:35:43] Art Bell:  
-Six two four. All right. Now the book is Tracks in the Psychic Wilderness by Element Books. By
+Six two four. All right. Now the book is Tracks in the Psychic Wilderness
+
+[02:35:49] Dale Graff:  
+Yes.
+
+[02:35:49] Art Bell:  
+by Element Books.
 
 [02:35:50] Dale Graff:  
-Element Books.
+By Element Books.
 
 [02:35:51] Art Bell:  
 And the publisher is 1-800-331-4624. Correct?
@@ -2396,13 +2426,13 @@ Okay, I think the school is out on that. I've seen evidence going either way. Id
 All right. Wildcard line, you're on the air with Dale Graff and Art Bell. Hi.
 
 [02:48:58] Caller 14:  
-Yes. Hi.
+Yes. Hi. I-
 
 [02:48:59] Art Bell:  
 Sir, please get off a speakerphone if that's what you're on.
 
 [02:49:02] Caller 14:  
-Actually, okay. This better?
+Actually, okay. Is this better?
 
 [02:49:04] Art Bell:  
 You just please. Do you have a regular phone to pick up there?
@@ -3035,7 +3065,19 @@ Yes, sir.
 I have a lot of things I would like to ask about synchronicity. A lot of other questions. I will narrow it down to one question for time's sake. Dale, my question is, to what extent would you say remote viewing owes its origin to the teachings of Dr. Jung?
 
 [03:27:29] Dale Graff:  
-You're talking about synchronicity. You said remote viewing, right? I don't think there's any connection with the remote viewing and Jung. The indirect connection, because Jung became very interested in psychic in the psi effects. He became very interested in the ESP research at Duke University in the early '30s. So he had a suspicion that there was a connection.
+You're talking about synchronicity?
+
+[03:27:32] Caller 23 (Brad):  
+Uh, yeah.
+
+[03:27:32] Dale Graff:  
+You said remote viewing.
+
+[03:27:35] Caller 23 (Brad):  
+Right. Uh, well-
+
+[03:27:35] Dale Graff:  
+I don't think there's any connection with the remote viewing and Jung. The indirect connection, because Jung became very interested in psychic in the psi effects. He became very interested in the ESP research at Duke University in the early '30s. So he had a suspicion that there was a connection.
 
 [03:27:54] Caller 23 (Brad):  
 I see, but with remote viewing itself, there's no direct connection with C.G. Jung.

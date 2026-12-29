@@ -988,7 +988,13 @@ All right, I've got a few faxes that I would like to read to you, questions, and
 Oh, certainly.
 
 [00:56:10] Art Bell:  
-All right. Here's one for you. Is a new president advised of the facts of life? Question mark. Why else does their hair turn gray within about the first few months of office? Remember Jimmy Carter before and after.
+All right. Here's one for you. Is a new president advised of the facts of life? Question mark. Why else does their hair turn gray within about the first few months of office? Remember Jimmy Carter
+
+[00:56:23] Bruce Rux:  
+Yeah.
+
+[00:56:23] Art Bell:  
+Before and after.
 
 [00:56:24] Bruce Rux:  
 Yes, I'm in complete agreement with that particular thought. I always, before I was even into all of this stuff, I always wondered why the presidents always came out looking so much more haggard when they came out. And I used to say, well, it must have something to do with all the nuclear stuff and all of that. Plus, I was sure it had something to do with the UFO question, but not exactly what. Yeah, I'm sure there's a connection with that. Yeah, they do give him the facts of life, but how do they give him the facts of life? They can easily distort the information that they've got. Bear in mind, it is the military that's briefing him primarily. They're the ones who've had control of this from the beginning, and they're going to put it in the least favorable light. If there's anything questionable, they're going to drag out the ugliest possible evidence and slant it in their favor in order to scare the president. Because if they scare the president, if they scare everybody else, their defense business keeps shooting up.

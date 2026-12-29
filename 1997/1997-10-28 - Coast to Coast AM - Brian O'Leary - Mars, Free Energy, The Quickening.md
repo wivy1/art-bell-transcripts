@@ -2516,7 +2516,7 @@ What?
 Put you up and light the fire.
 
 [03:06:39] Caller 35 (Julie):  
-What's that?
+What's that? Is that good or-
 
 [03:06:40] Art Bell:  
 Well, well, no, that's not good. I mean, you said God is male and female. J.C. wouldn't like that. He would put you up on a stake and burn you.

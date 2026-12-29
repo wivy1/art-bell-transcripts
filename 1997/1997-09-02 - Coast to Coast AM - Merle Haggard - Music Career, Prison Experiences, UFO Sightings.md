@@ -1541,7 +1541,7 @@ And, uh-
 And- and you're getting rid of poisons too.
 
 [02:07:56] Merle Haggard:  
-And you're getting rid of poisons and things maybe that may have been in there since you were two years old, you know. But it's an incredible feeling, and I recommend it to anyone that's you know I think they should probably see to see a doctor and let a doctor. They're all right to do that. I wouldn't want to recommend that and have somebody sue me and Art Bell.
+And you're getting rid of poisons and things maybe that may have been in there since you were two years old, you know. But it's an incredible feeling, and I recommend it to anyone that's you know I think they should probably see a doctor and let a doctor say that they're all right to do that. I wouldn't want to recommend that and have somebody sue me and Art Bell.
 
 [02:08:22] Art Bell:  
 That's right. So consult your doctor, tell him what you're going to do, and see if he says okay. I wonder how many doctors would say okay, or would say you're out of your mind.

@@ -2563,7 +2563,7 @@ Oh, LSD, the drug.
 Yeah.
 
 [02:16:17] Albert Taylor:  
-Oh, I you know, there are drugs that will initiate or assist in having an altered state of consciousness experience, or it could be an body. There are some that will inhibit. So yes, it is very possible to do that. I don't recommend it at all, but yes, it probably is valid. But I would say that if you go into the state with any kind of drug that's going to alter your perception, other than being naturally in the experience, then you may not have a true uncontaminated experience, and you may not be able to filter out all the stuff that I talked about earlier that you create yourself.
+Oh, I you know, there are drugs that will initiate or assist in having an altered state of consciousness experience, or it could be an out-of-body. There are some that will inhibit. So yes, it is very possible to do that. I don't recommend it at all, but yes, it probably is valid. But I would say that if you go into the state with any kind of drug that's going to alter your perception, other than being naturally in the experience, then you may not have a true uncontaminated experience, and you may not be able to filter out all the stuff that I talked about earlier that you create yourself.
 
 [02:16:59] Art Bell:  
 Sure. All right. First-time caller line. You're on the air with Al Taylor. Hi.

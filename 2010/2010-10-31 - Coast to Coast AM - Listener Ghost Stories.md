@@ -1258,7 +1258,13 @@ Yeah. A friend of my sister's comes over and he brings a couple girls with him, 
 And it was that girl
 
 [02:24:50] Caller 32 (Steve):  
-That I saw. Well, just out of the blue, there's-
+Girl that I'd saw.
+
+[02:24:51] Art Bell:  
+Mm-hmm.
+
+[02:24:51] Caller 32 (Steve):  
+Well, just out of the blue, there's-
 
 [02:24:56] Art Bell:  
 Oh, I guess we lost you. I'm sorry. Suddenly, you were just gone, kind of like a spirit. My goodness.

@@ -767,7 +767,19 @@ Out of curiosity, idle curiosity, what do you see? Have you had any experiences?
 Well, and again, this is all stuff that I discuss in Icarus of Brooklyn the prequel follow up to God Part in which I discuss my drug experiences. There's a chapter drugs and meditation, and the chapter after that is called LSD. So yeah, I was exploring all sorts of psychedelics with the hopes. Again, you know, not that I expect this to curb the flow of love letters as you call them, but you know, I want people to realize that I was just a guy looking like anyone else to find God. I was hopeful that he was out there. I mean, heck, if right now I had the option between immortality in another 30 or so odd years and then nothingness forevermore, I mean, heck, I'll take eternity. That could be interesting. Like I don't.
 
 [01:18:44] Art Bell:  
-You know what? Part of me hears a little bit of chink in your armor. Okay. You know, like you like with the chain. Kind of wish you would discover it.
+You know what? Part of me hears a little bit of kink in your armor.
+
+[01:18:51] Matthew Alper:  
+Okay.
+
+[01:18:52] Art Bell:  
+You know, like you-
+
+[01:18:53] Matthew Alper:  
+Like whips and chains?
+
+[01:18:54] Art Bell:  
+kind of wish you would discover it.
 
 [01:18:57] Matthew Alper:  
 Yeah.
@@ -1550,19 +1562,19 @@ No, but the original settlers, the original community by 1700, the Europeans ref
 They had a high literacy rate as well, though, didn't they?
 
 [02:16:43] Matthew Alper:  
-Yeah, but that's not the point. The point is what happened.
+Yeah, but that's not the point. The point is what happened was-
 
 [02:16:48] Caller 2:  
-No, you're saying your point is that we didn't read enough.
+Yeah. No, you're saying your point is that we didn't read enough.
 
 [02:16:51] Matthew Alper:  
-You're not letting me say.
+You're not letting me say my point.
 
 [02:16:53] Caller 2:  
 And we became atheism. We became atheist.
 
 [02:16:55] Matthew Alper:  
-Is because of-
+What I'm saying is because of the-
 
 [02:16:56] Caller 2:  
 Or Europeans did, and we didn't.
@@ -1613,10 +1625,10 @@ The natives too?
 No, but how much influence do the natives have on present day politics in America?
 
 [02:19:32] Caller 2:  
-Well, you're not talking politics though. You were talking about genetics and religiosity. I'm saying I've got some Native in me. Like, it's that's not Quaker blood that makes me religious. Like-
+Well, you're not talking politics though. You were talking about genetics and religiosity. I'm saying I've got some Native in me. Like, it's that's not Quaker blood that makes me religious. Like, I don't really, I don't-
 
-[02:19:44] Matthew Alper:  
-I don't really. I don't. Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83% of a population. Now you could have one person say, "That's absurd. I don't like vanilla, and yet this study says 83% of my- I don't like vanilla. Neither do my friends. So this study's dumb." You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block.
+[02:19:45] Matthew Alper:  
+Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83% of a population. Now you could have one person say, "That's absurd. I don't like vanilla, and yet this study says 83% of my- I don't like vanilla. Neither do my friends. So this study's dumb." You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block.
 
 [02:20:19] Art Bell:  
 These are religious experiences. You know that's what you said about that. Hold on, that's what you said about the prayer study.
@@ -1799,10 +1811,16 @@ You know it's it was a good try. And Matthew, really, you are so closed-minded t
 Okay, listen. You say I'm closed-minded, but anyone who's religious is an atheist for a million other religions. So, like, if you're a sworn Christian, and you might say, look at that guy. At least he's not closed-minded. He believes, but when it comes to all the other religions, he's as hard-lined as I am. But you wouldn't criticize him for that just because he believes in his one thing.
 
 [02:33:39] Art Bell:  
-I might. I might. I'm more open-minded than you think. You're on the air with Matthew Alper. Hello. Hello. Hello. Extinguish your radio, please.
+I might. I might. I'm more open-minded than you think. You're on the air with Matthew Alper. Hello.
+
+[02:33:46] Caller 5:  
+Hello?
+
+[02:33:47] Art Bell:  
+Hello. Extinguish your radio, please.
 
 [02:33:50] Caller 5:  
-Yes.
+It is.
 
 [02:33:50] Art Bell:  
 Okay. Good.
@@ -1841,7 +1859,13 @@ But surely, when you were there, you observed this phenomenon.
 Well, I observed. Yeah, I observed the same as I would in like a South American country that people are very Catholic and bound to you know the Catholic paradigm because sure when they were conquered by the Spanish, it was enforced upon them and it and they went from being believing in primitive.
 
 [02:36:39] Art Bell:  
-Yeah, but Matthew, I'm talking about truly happy people here. Yeah, but truly happy.
+Yeah, but Matthew, I'm talking about truly happy people here.
+
+[02:36:43] Matthew Alper:  
+Yeah, but then-
+
+[02:36:43] Art Bell:  
+Truly happy.
 
 [02:36:44] Matthew Alper:  
 Right, but then you'd have to make the argument that basically religiosity equals happiness, and the more religious you are-
@@ -1879,14 +1903,17 @@ Well, it's against every Bible. It's not just the Christian Bible.
 [02:38:15] Art Bell:  
 Right, right.
 
-[02:38:16] Caller 6:  
-Well, okay.
-
 [02:38:16] Matthew Alper:  
-Well, all right. Okay. Well, okay. It's against the Bible of every culture.
+It's against-
 
-[02:38:20] Caller 6:  
-No, there is only one Bible, the Holy Bible.
+[02:38:16] Caller 6:  
+Well, okay. Well, all right. Okay.
+
+[02:38:17] Matthew Alper:  
+the Bible of every culture.
+
+[02:38:19] Caller 6:  
+Well, okay. No, there is only one Bible, the Holy Bible.
 
 [02:38:25] Matthew Alper:  
 What as you see it? But you know, listen. Excuse me, miss. In all due respect, if you were born, let's say in, I don't know, Iraq-
@@ -2096,10 +2123,16 @@ Yeah.
 you were under, and there was let's say only about a 20% chance you were going to survive the operation. Would you be concentrating on the doctor saying, you know, this guy's circling the drain here, and I don't think he's going to make it, or would you be just sort of idly reading the LED screen?
 
 [02:48:18] Matthew Alper:  
-Well, if I were claiming that in actuality I transcended out of my physical body, floated to the top of the room, and can tell you in detail what I saw, well, yeah, but-
+Well, if I were claiming that in actuality I transcended out of my physical body, floated to the top of the room,
+
+[02:48:28] Art Bell:  
+Yeah, yeah.
+
+[02:48:28] Matthew Alper:  
+and can tell you in detail what I saw, and if my version of-
 
 [02:48:31] Art Bell:  
-What but people are saying, Matthew, is that they're relating the conversations that went on, what the doctors and nurses said at a time when they would have been out like lights.
+Well, what- yeah, but what- but people are saying, Matthew, is that they're relating the conversations that went on, what the doctors and nurses said at a time when they would have been out like lights.
 
 [02:48:44] Matthew Alper:  
 Well, again, these are reports. I'm not familiar with these reports. If anyone truly had that experience, then I would say that the conversation seeped into their subconscious. Right, not like plugs were put in their ears.

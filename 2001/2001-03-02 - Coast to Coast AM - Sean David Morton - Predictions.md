@@ -1394,7 +1394,7 @@ No. The only reason I say that is because I'm basing this once again on the prop
 Okay.
 
 [02:17:06] Sean David Morton:  
-But it seems to be some kind of war, almost an invasion of Italy. Something happens where the entire Catholic Church is basically shattered, and he's the last Pope because of the, I don't know if it's an invasion of Italy or because of, it's a great war, but the Catholic Church itself somehow is just fractured. I mean, you know, it just it kind of ceases to exist, and that's one of the reasons why he's the last one. And that's the best I can tell you. But hey, I'm in Hermosa Beach. Stop by, man. I'm on the corner of 22nd and Hermosa, so-
+But it seems to be some kind of war, almost an invasion of Italy. Something happens where the entire Catholic Church is basically shattered, and he's the last Pope because of the, I don't know if it's an invasion of Italy or because of, it's a great war, but the Catholic Church itself somehow is just fractured. I mean, you know, it just it kind of ceases to exist, and that's one of the reasons why he's the last one. And that's the best I can tell you. But hey, I'm in Hermosa Beach. Stop by, man. I'm on the corner of 22nd and Hermosa, so come on by.
 
 [02:17:40] Caller 1:  
 I know exactly where you are.
@@ -1402,8 +1402,11 @@ I know exactly where you are.
 [02:17:41] Sean David Morton:  
 I'll buy you breakfast. Come on by anytime.
 
-[02:17:42] Art Bell:  
-All right, Sean. All right, caller. Take care. Wildcard line, you're on the air with Sean David Morton. Good morning.
+[02:17:42] Caller 1:  
+All right, Sean. Thanks.
+
+[02:17:43] Art Bell:  
+All right, caller. Take care. Wildcard line, you're on the air with Sean David Morton. Good morning.
 
 [02:17:48] Caller 2 (Christopher):  
 Good morning, Art. Good morning, Sean. This is Christopher calling from Hawaii.

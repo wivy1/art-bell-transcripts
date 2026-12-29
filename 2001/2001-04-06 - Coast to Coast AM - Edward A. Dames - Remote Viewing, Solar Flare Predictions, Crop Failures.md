@@ -1328,7 +1328,13 @@ You're also familiar with what Hollywood does in the Star Trek, the holodeck, ri
 Yes.
 
 [01:34:22] Edward A. Dames:  
-You walk in the holodeck, and not only are these images are these illusions photographic in nature or holographic in nature, they also have mass. Somehow, the somehow the holodeck is able to gather up a bunch of mass, neutrinos, or whatever, put them together so that you can actually touch this image, and the illusion can touch you too. Correct?
+You walk in the holodeck, and-
+
+[01:34:24] Art Bell:  
+Boom.
+
+[01:34:24] Edward A. Dames:  
+Not only are these images are these illusions photographic in nature or holographic in nature, they also have mass. Somehow, the somehow the holodeck is able to gather up a bunch of mass, neutrinos, or whatever, put them together so that you can actually touch this image, and the illusion can touch you too. Correct?
 
 [01:34:44] Art Bell:  
 Right.

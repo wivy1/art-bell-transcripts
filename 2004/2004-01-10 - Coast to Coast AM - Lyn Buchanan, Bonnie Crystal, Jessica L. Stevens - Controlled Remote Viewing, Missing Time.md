@@ -1832,10 +1832,10 @@ That's what we found as a collective group in the unit. Now, this was not offici
 Really?
 
 [01:57:08] Lyn Buchanan:  
-That you know, pretty well, just died off because of the climatic changes. And we gave descriptions, and in fact, one of the descriptions that I gave of one of the life forms, I was extremely surprised when, oh, you know, when they found that Mars rock up in the Arctic, and they found the little microbial-looking things in it. That was the sketch I had drawn, and a
+That you know, pretty well, just died off because of the climatic changes. And we gave descriptions, and in fact, one of the descriptions that I gave of one of the life forms, I was extremely surprised when, oh, you know, when they found that Mars rock up in the Arctic, and they found the little microbial-looking things in it. That was the sketch I had drawn, and-
 
 [01:57:44] Art Bell:  
-Sketch of a microbe?
+A sketch of a microbe?
 
 [01:57:46] Lyn Buchanan:  
 Well, I didn't know it was a microbe at the time. I had done a session. See, we were never told beforehand what we were doing, what we were being tasked with.
