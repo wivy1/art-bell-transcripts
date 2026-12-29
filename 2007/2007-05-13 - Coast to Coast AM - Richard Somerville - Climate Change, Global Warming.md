@@ -309,8 +309,8 @@ Yeah, I think because you have to achieve the speed of light, the only thing you
 [00:32:42] Art Bell:  
 Try that on me. Wait a minute. Hold on. Run that-
 
-[00:32:45] Caller 9:  
-Dimension.
+[00:32:42] Caller 9:  
+Unless- In order to go forward, need to go into another dimension.
 
 [00:32:46] Art Bell:  
 Run that by me again, please.
@@ -472,7 +472,7 @@ I need a little help with a problem I got. It's with numbers. Here, about six mo
 A lot.
 
 [00:38:10] Caller 12 (Dwight Thomas):  
-A lot, right? And I drive a truck, and I'll look, just all of a sudden, someone tell me to look at my clock, and it'll be like 11:11.
+A lot, right? And I drive a truck, and I'll look, just all of a sudden, something tell me to look at my clock, and it'll be like 11:11.
 
 [00:38:21] Art Bell:  
 Or yeah, 11:11 is very common, or 2:22. I think the human mind just looks at those numbers. You know, they're all the same, and they go, "Wow, this must mean something." Well, not necessarily. There are coincidences, from my point of view. I'm Art Bell. Indeed, here I am. I've had a series of guests, very credible scientific guests, on the subject of global warming. Tonight comes another, certainly distinguished. Richard C. J. Somerville is a distinguished professor at Scripps Institution of Oceanography, University of California, San Diego. He received a Ph.D. in meteorology from New York University in 1966. Dr. Somerville is interested in and studies all aspects of climate science and climate policy. He comments frequently on climate and environmental issues for the media and has also testified before the United States Congress, briefed United Nations climate change negotiators. That's a strange- We'll talk about that. Negotiations, huh? And advised government agencies. Professor Somerville is also coordinating lead author for the 2007 assessment report of the Intergovernmental Panel on Climate Change. So, coming up in a moment, Professor Somerville. Professor Somerville, welcome to Coast to Coast AM.
@@ -871,13 +871,25 @@ Barbara.
 We let them put the unit-
 
 [02:10:02] Art Bell:  
-Barbara. Barbara, do you know what it was?
+Barbara.
+
+[02:10:03] Caller 19 (Barbara):  
+Yes.
+
+[02:10:03] Art Bell:  
+Barbara, do you know what it was?
 
 [02:10:05] Caller 19 (Barbara):  
 No, no, I do not.
 
 [02:10:07] Art Bell:  
-No, okay, all right. Hold it right there, Professor. Are you aware of any little black boxes or bigger black boxes that are currently available on the market anywhere that power a house? Or you know, a lot of people like Barbara have heard of these things, sort of generally, and they think the big oil companies have come in, grabbed them up, put them up on the shelf. Are you aware of anything like that?
+No, okay.
+
+[02:10:07] Caller 19 (Barbara):  
+But-
+
+[02:10:08] Art Bell:  
+All right. Hold it right there, Professor. Are you aware of any little black boxes or bigger black boxes that are currently available on the market anywhere that power a house? Or you know, a lot of people like Barbara have heard of these things, sort of generally, and they think the big oil companies have come in, grabbed them up, put them up on the shelf. Are you aware of anything like that?
 
 [02:10:36] Richard Somerville:  
 I'm drawing a blank, Art, and maybe one of your other listeners is more informed. My field is climate, and so I'd like to learn more about these things if they exist.

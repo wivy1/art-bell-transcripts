@@ -1363,13 +1363,19 @@ When you say a mask, what do you mean?
 Well, it was a full it was a full aerial shot of a face. And the-
 
 [01:48:43] Art Bell:  
-Excuse me. Excuse me, Kent. The face on Mars.
+Excuse me. Excuse me, Kent. The face on Mars?
 
 [01:48:48] Kent:  
-Ah yes.
+Ah yes. The face on-
 
 [01:48:51] Art Bell:  
-The face on Mars. Were there dates on these photographs?
+It was-
+
+[01:48:52] Kent:  
+The face on Mars.
+
+[01:48:52] Art Bell:  
+Were there dates on these photographs?
 
 [01:48:54] Kent:  
 Yes, there were dates on there were dates on the photographs.
@@ -1649,6 +1655,12 @@ No, no, no, don't do that. But I mean, if you were to try and contact him privat
 
 [02:03:53] Kent:  
 Can I tell you something?
+
+[02:03:55] Art Bell:  
+Sure.
+
+[02:03:56] Kent:  
+Art?
 
 [02:03:57] Art Bell:  
 Sure.

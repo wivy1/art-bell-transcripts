@@ -2278,28 +2278,34 @@ Hi. I'm in Kansas City, Missouri.
 Okay.
 
 [02:07:22] Caller 32 (Beverly):  
-KBEQ.
+KBEQ. No.
 
 [02:07:23] Art Bell:  
-No. No. KCMO. KCMO. Attitude. Attitude.
+No. KCMO.
+
+[02:07:25] Caller 32 (Beverly):  
+KCMO.
+
+[02:07:26] Art Bell:  
+Attitude. Attitude.
 
 [02:07:27] Caller 32 (Beverly):  
 With an attitude. Yeah.
 
 [02:07:28] Art Bell:  
-Yeah.
+Yeah, yeah.
 
 [02:07:29] Caller 32 (Beverly):  
-Well, that's kind of like what I've got with, I guess it would be just blacks, you know, not Jews or not Hispanics. No, you've got an
+Well, that's kind of like what I've got with, I guess it would be just blacks, you know, not Jews or not Hispanics. Maybe because-
 
-[02:07:41] Art Bell:  
-Attitude just about blacks.
+[02:07:40] Art Bell:  
+No, you've got an attitude just about blacks?
 
 [02:07:43] Caller 32 (Beverly):  
-Yeah, because like. What
+Yeah, because like-
 
 [02:07:45] Art Bell:  
-Is your attitude, dear?
+What is your attitude, dear?
 
 [02:07:47] Caller 32 (Beverly):  
 Well, I sort of like try to deny it for a while, but I've been like robbed several times and at gunpoint and beaten over the head with a gun, and my money taken, and I had to have metal staples put in my head to close the wounds. My parents have been robbed, and you know, like their house cleaned out several times, and they were black, you know, and I kind of have this problem that maybe you know, in most prisons, they're sort of pretty much full.
@@ -2951,13 +2957,19 @@ I get kind of. I'm not really too surprised about the attitude that everybody ha
 Oh, we're good in America. We blame everybody else for everything.
 
 [02:34:51] Caller 43 (Wesley):  
-Yeah, and you know, I just want to express my opinion as far as that's concerned. It's like, you know, I don't know. I don't know what to say about it other than the fact that I can tell right off the back when people expels all that hate that they're really ignorant or they're really fearful because eventually all of us are going to assimilate if we're going to survive. And to me, when you mix up all the races, they come out to be real beautiful people. Not to say that other races that you know, like whites or Chinese or whatever, are not pretty people on their own. But my experiences is like if you mix races together, they come out to be real beautiful children and stuff
+Yeah, and you know, I just want to express my opinion as far as that's concerned. It's like, you know, I don't know. I don't know what to say about it other than the fact that I can tell right off the back when people expels all that hate that they're really ignorant or they're really fearful because eventually all of us are going to assimilate if we're going to survive. And to me, when you mix up all the races, they come out to be real beautiful people. Not to say that other races that you know, like whites or Chinese or whatever, are not pretty people on their own. But my experiences is like if you mix races together, they come out to be real beautiful children and stuff like that.
 
 [02:35:31] Art Bell:  
-Like that. They generally do. That's true.
+They generally do. That's true.
 
 [02:35:33] Caller 43 (Wesley):  
-You know, and the last thing I like to say is, as far as the hate's concerned, I know it's taught, and the only thing I can say is that you just look at the playground where the kids are playing at,
+You know, and the last thing I like to say is, as far as the hate's concerned,
+
+[02:35:37] Art Bell:  
+Mm-hmm.
+
+[02:35:37] Caller 43 (Wesley):  
+I know it's taught, and the only thing I can say is that you just look at the playground where the kids are playing at,
 
 [02:35:44] Art Bell:  
 Yes,

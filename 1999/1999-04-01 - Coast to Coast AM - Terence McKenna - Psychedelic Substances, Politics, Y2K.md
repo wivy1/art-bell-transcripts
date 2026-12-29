@@ -678,7 +678,7 @@ Integration, disintegration.
 Exactly.
 
 [01:41:22] Terence McKenna:  
-Yes. Well, there is something. The strange thing about these plant psychedelics is the sense at high doses that they want to communicate something. Something very specific. It's not "Love one another." We have that message. It's some kind of very specific message about time and genetics or humanity or something.
+Yes. Well, there is something. The strange thing, Art, about these plant psychedelics is the sense at high doses that they want to communicate something. Something very specific. It's not "Love one another." We have that message. It's some kind of very specific message about time and genetics or humanity or something.
 
 [01:41:49] Art Bell:  
 What is Timewave Zero, actually?

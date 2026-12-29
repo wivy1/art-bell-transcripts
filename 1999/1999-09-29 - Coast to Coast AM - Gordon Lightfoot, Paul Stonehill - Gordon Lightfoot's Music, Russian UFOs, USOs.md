@@ -377,7 +377,19 @@ Yeah, I spent 5 hours interviewing Willie. He's really something else. That guy 
 I've never met him, but I know some of the we have some mutual friends. Like I know Kris quite well.
 
 [00:28:24] Art Bell:  
-You have some mutual experiences as well, incidentally. Yeah. Do he ever tell you the story about the time that he was in the bus and you know he travels in bus everywhere I think and a lady friend of his caught him doing something he shouldn't be doing tied him to the bed and beat him with a broom. No, no. He was fast asleep and she came in tied him to the bed and beat the hell out him with a broom.
+You have some mutual experiences as well, incidentally.
+
+[00:28:27] Gordon Lightfoot:  
+Yeah.
+
+[00:28:28] Art Bell:  
+Did he ever tell you the story about the time that he was in the bus and you know he travels in bus everywhere I think and a lady friend of his caught him doing something he shouldn't be doing tied him to the bed and beat him with a broom.
+
+[00:28:48] Gordon Lightfoot:  
+No, no.
+
+[00:28:48] Art Bell:  
+Yeah. He was fast asleep and she came in tied him to the bed and beat the hell out him with a broom.
 
 [00:28:54] Gordon Lightfoot:  
 Ah, no, that is a wonderful story.
@@ -1782,7 +1794,13 @@ A Ukrainian immigrant?
 Well, yeah, I understand. But I was wondering if you had any idea if those files contained any information about ufology or?
 
 [02:25:44] Paul Stonehill:  
-I doubt it. I, from what I had seen of what Mr. Mitrokhin did, they did not. But they contained enough information to get out Soviet agents and traitors. And I hope, by the way, I really hope that we get all of it. We get all of the information from the files because a few people in the United States may feel heat under their feet, and they should, because they were traitors to their own government. And I know that some people in California, from what I had read, should be named, no matter how high a position they hold in a certain political party. I mean, I've for years I've lived in the United States, and I had to fight when I went to college, when I went to you know to receive my education. I had to fight to so-called you know Soviet sympathizers, actually not so-called. And when I would tell them that the Soviet Union is bloody you know prison of nations and a communist concentration camp, they would tell me, No, you are not being honest about it. Huh. Why? And some of these bastards, I know. You know, then they grow up and you know become big shots in several industries, and I remembered them quite well at Cal State Northridge, I attended and a few other places, and they would laugh at me and they were quite uncomfortable with me and people like.
+I doubt it. I, from what I had seen of what Mr. Mitrokhin did, they did not. But they contained enough information to get out Soviet agents and traitors. And I hope, by the way, I really hope that we get all of it. We get all of the information from the files because a few people in the United States may feel heat under their feet, and they should, because they were traitors to their own government. And I know that some people in California, from what I had read, should be named, no matter how high a position they hold in a certain political party. I mean, I've for years I've lived in the United States, and I had to fight when I went to college, when I went to you know to receive my education. I had to fight to so-called you know Soviet sympathizers, actually not so-called. And when I would tell them that the Soviet Union is bloody you know prison of nations and a communist concentration camp, they would tell me, No, you are not being honest about it.
+
+[02:26:54] Art Bell:  
+Uh-huh.
+
+[02:26:55] Paul Stonehill:  
+Why? And some of these bastards, I know. You know, then they grow up and you know become big shots in several industries, and I remembered them quite well at Cal State Northridge, I attended and a few other places, and they would laugh at me and they were quite uncomfortable with me and people like.
 
 [02:27:17] Art Bell:  
 I'm sure they were because you were telling them you were telling them a truth that they didn't did not want to hear.

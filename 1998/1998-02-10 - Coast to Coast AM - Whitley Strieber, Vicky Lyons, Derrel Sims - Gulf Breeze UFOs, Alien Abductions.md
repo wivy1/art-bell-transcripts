@@ -488,7 +488,13 @@ Well, you know, there's quite a bit of evidence, Whitley, that the U.S. military
 Yes, I must say, just in, I'm very well aware of that. I go into that in some detail in the book I've got coming out in May, Confirmation.
 
 [00:33:37] Art Bell:  
-STS-48, STS-50, both seem to show shots of these things being fired upon.
+STS-48,
+
+[00:33:39] Whitley Strieber:  
+Yes.
+
+[00:33:39] Art Bell:  
+STS-50, both seem to show shots of these things being fired upon.
 
 [00:33:46] Whitley Strieber:  
 Well, all I can say is this: I hope two things. One, they have a good reason, and two, they know the limits of the visitors' tempers. Because there's no question about in that mission STS-48 video, the objects perform at such an extraordinary high level of capability. Shooting at those objects is a little bit like a mouse biting a tiger. I mean, you need to think carefully about that. And I wish it had been a matter of public policy and not something decided in secret if it really happened.

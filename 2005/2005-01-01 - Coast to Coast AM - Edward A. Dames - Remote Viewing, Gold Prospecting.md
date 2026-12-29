@@ -699,8 +699,8 @@ What is going on here? Are you hearing that on your end?
 [00:51:57] Edward A. Dames:  
 I am, Art. I heard it earlier, just before the show started as well.
 
-[00:52:07] Art Bell:  
-Do you have call waiting?
+[00:52:03] Art Bell:  
+Hmm. Hmm. Do you have call waiting?
 
 [00:52:09] Edward A. Dames:  
 It's not call waiting.

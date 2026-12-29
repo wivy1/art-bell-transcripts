@@ -1036,7 +1036,7 @@ So if it came down to a very, very fragile human being, because Winston Churchil
 Indeed, not much, not much at all. Certainly, we wouldn't be doing this right now, would we?
 
 [01:33:20] Howard Bloom:  
-No, and as a consequence, if you and I are the only ones who see what we see, then it's our responsibility to speak up.
+No, and as a consequence, if you and I are the only ones who see what we see, then it's our responsibility to speak up. And in every way we can.
 
 [01:33:30] Art Bell:  
 Speak up, but still, and all, a talk show host ought not have influence. A movie star ought not have influence. If the power of an idea said alone is enough to cause influence, fine, but- Anyway.

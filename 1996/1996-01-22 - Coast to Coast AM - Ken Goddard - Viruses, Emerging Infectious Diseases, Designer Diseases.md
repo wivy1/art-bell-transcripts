@@ -1041,16 +1041,16 @@ Where does the kind of work that we've been talking about this morning cross the
 You just touched upon one there. The somewhere along the line, it's one thing to understand the genetics and the DNA. The moment we have the capability to alter it at the inception of a human, then we're playing God.
 
 [00:35:28] Art Bell:  
-And yeah, but we're going to do it if we can do it. We will do it. Sure,
+And yeah, but we're going to do it if we can do it. We will do it.
 
 [00:35:31] Ken Goddard:  
-We will.
+Sure we will.
 
 [00:35:32] Art Bell:  
 If Ken doesn't do it, then somebody else is going to do it somewhere.
 
-[00:35:35] Ken Goddard:  
-Yeah, it's going to be done for any number of probably good reasons that may have to do with wanting a child free of disease. And I go back to my granddaughter. I want her to be happy, healthy, and live forever. Sure,
+[00:35:34] Ken Goddard:  
+Course. Yeah, it's going to be done for any number of probably good reasons that may have to do with wanting a child free of disease. And I go back to my granddaughter. I want her to be happy, healthy, and live forever. Sure,
 
 [00:35:55] Art Bell:  
 But imagine how many of us there would be after a while, either if we became immortal or even anywhere near it, free of disease,

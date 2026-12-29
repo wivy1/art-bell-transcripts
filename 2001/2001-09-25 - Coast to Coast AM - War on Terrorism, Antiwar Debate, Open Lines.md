@@ -41,7 +41,19 @@ It goes like this: Earth-shaking fire from the center of the world will make the
 Yeah, I've heard that.
 
 [00:11:17] Caller 1:  
-Yeah, you heard that one. Okay. Yep. Well, anyway, I don't want us to just go to war. I think that we need to.
+Yeah, you heard that one. Okay.
+
+[00:11:19] Art Bell:  
+Yep.
+
+[00:11:19] Caller 1:  
+Well, anyway, I don't want us to just go to war.
+
+[00:11:23] Art Bell:  
+No?
+
+[00:11:23] Caller 1:  
+I think that we need to-
 
 [00:11:25] Art Bell:  
 What would you do instead?
@@ -1714,7 +1726,13 @@ Well, not entirely. I agree that we should go and find out who did this and who'
 And then what?
 
 [01:14:02] Caller 13 (John):  
-And well, that's the thing. See, I don't know how much the government really knows. All I know is what I you know see on TV and here on the radio. Right. So I don't know how much they really know.
+And well, that's the thing. See, I don't know how much the government really knows. All I know is what I you know see on TV and hear on the radio.
+
+[01:14:10] Art Bell:  
+Right.
+
+[01:14:10] Caller 13 (John):  
+So I don't know how much they really know.
 
 [01:14:12] Art Bell:  
 All right. Let me put it to you this way, then, to make it easy for you to comment. If we are absolutely certain who or what group did this, then what?
@@ -2561,7 +2579,7 @@ Israel has been doing that. Look at their settlements.
 Yeah. Well, you know, I think that if we bought it without the, you know, they're angry at the Jews.
 
 [01:51:53] Art Bell:  
-Yeah, I know. I know. I would have felt hell for that, but I couldn't resist.
+Yeah, I know. I know. I'm gonna catch hell for that, but I couldn't resist.
 
 [01:51:57] Caller 22 (Abby):  
 Yeah, I know. But you know, I just like to let those terrorists know that all their private property is a target to their enemy, and their enemy is me.

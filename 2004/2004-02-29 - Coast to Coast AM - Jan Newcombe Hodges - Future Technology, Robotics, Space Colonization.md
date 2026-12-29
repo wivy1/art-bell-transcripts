@@ -1043,13 +1043,25 @@ You must have some sort of gigantic laboratory, or where is it you conduct this 
 High desert, northern Nevada.
 
 [01:02:48] Art Bell:  
-High desert in northern Nevada. Yeah. In other words, at home.
+High desert in northern Nevada.
 
-[01:02:52] Jan Newcombe Hodges:  
+[01:02:50] Jan Newcombe Hodges:  
 Yeah.
 
+[01:02:50] Art Bell:  
+In other words, at home.
+
+[01:02:52] Jan Newcombe Hodges:  
+Yeah, close to it.
+
 [01:02:54] Art Bell:  
-Close to it. Close to home. So you've got quite a lab put together.
+Close to home.
+
+[01:02:55] Jan Newcombe Hodges:  
+Yes.
+
+[01:02:55] Art Bell:  
+So you've got quite a lab put together?
 
 [01:02:57] Jan Newcombe Hodges:  
 Yeah.

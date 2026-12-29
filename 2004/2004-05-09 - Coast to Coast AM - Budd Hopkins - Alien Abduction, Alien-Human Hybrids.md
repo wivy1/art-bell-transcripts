@@ -811,7 +811,13 @@ Well, this is the, of course, that's an extremely important point. The thing abo
 You're saying that our government is now working on invisibility.
 
 [01:10:42] Budd Hopkins:  
-Absolutely. And it may now. My point, of course, Art, is that the way science is approaching this issue-to veil something, to make it unseeable, etc.-might be entirely different than anything the aliens are able to do. That their technology might be have approached the problem along completely different lines. But the fact is that what our book is trying to do is to take the para out of paranormal, really, and to show that the distance between what seemed to be magical technology on the aliens' parts and our own technology-that distance is shrinking. Now, in terms of whether an abduction is real, if it can't be seen, of course, is another story. Abductions have to be examined in terms of their reality, the physical things that occur, the marks that are left on people, et cetera.
+Absolutely. And-
+
+[01:10:44] Art Bell:  
+Oh.
+
+[01:10:45] Budd Hopkins:  
+It may- Now, my point, of course, Art, is that the way science is approaching this issue-to veil something, to make it unseeable, etc.-might be entirely different than anything the aliens are able to do. That their technology might be have approached the problem along completely different lines. But the fact is that what our book is trying to do is to take the para out of paranormal, really, and to show that the distance between what seemed to be magical technology on the aliens' parts and our own technology-that distance is shrinking. Now, in terms of whether an abduction is real, if it can't be seen, of course, is another story. Abductions have to be examined in terms of their reality, the physical things that occur, the marks that are left on people, et cetera.
 
 [01:11:41] Art Bell:  
 Well, down to cases, Budd, without naming names, can you give me an example of a case where, for example, it was unseen, but there remained some physical evidence that we could, you know?
@@ -958,16 +964,28 @@ One would be looking at this object and not see anything except what's behind it
 Correct.
 
 [01:36:44] Budd Hopkins:  
-So you,
+So you would-
 
 [01:36:44] Art Bell:  
-But the kind of invisibility that's one kind. But we're talking about something-
+But the kind of invisibility that- that's one kind. But we're talking about-
+
+[01:36:47] Budd Hopkins:  
+That's one kind.
+
+[01:36:48] Art Bell:  
+Something-
 
 [01:36:49] Budd Hopkins:  
 We don't really know. You see exactly what the type is that the UFO occupants are able to carry out.
 
-[01:37:00] Art Bell:  
-I've heard all kinds of theories. But first time I've heard the word plasma associated with it. So a plasma would reflect or bends the light or takes light around.
+[01:36:59] Art Bell:  
+First time I've heard-
+
+[01:36:59] Budd Hopkins:  
+And there are all kinds of theories, but-
+
+[01:37:01] Art Bell:  
+Yeah. First time I've heard the word plasma associated with it. So a plasma would reflect or bends the light or takes light around.
 
 [01:37:11] Budd Hopkins:  
 It deflects the light waves. Yes, it can under certain controlled conditions, and these are experiments. Now one of the things I want to point out about the way in which our technology is getting closer to the aliens, which is very interesting. When Betty Hill was abducted, lo these many years ago, 1961. This needle was inserted into her navel, very painful, a very big needle, and she was told by the aliens this was a pregnancy test. Well, of course, everyone said the skeptics said, "Oh, this is just a fantasy; it's a phallic symbol of some kind of weird masochistic sexual fantasy she had, etc." Because there's nothing about going in the navel that has to do with pregnancy. And of course, a few years later, laparoscopy was developed, and a basic procedure, as of course, used very frequently to test the viability of the fetus by inserting a long needle into the navel, so as not to make a mark, a hole, and amniotic fluid can be recovered, and the status of the fetus can be studied that way. Now it makes perfect sense that what the aliens were doing, and even though it wasn't exactly a pregnancy test, but one could call it a test of pregnancy or a removal of an ova retrieval procedure, something of that sort. But at any rate, the aliens were doing something that didn't that was being reported by abductees. It didn't seem to make any sense until our own science moved up to a position which did make sense of it. Another thing,
@@ -1354,16 +1372,22 @@ I think it's extraordinarily widespread, and that's a long, complex subject to g
 Not one that's not totally can't patch it in. I mean, every line is ringing here, so I wouldn't begin to know where to do that. What I can do is briefly call you back and try and get the evil cell phone number, and we can finish it up there.
 
 [02:14:20] Budd Hopkins:  
-If we could do that off-mic.
+If we could do that off-
 
 [02:14:21] Art Bell:  
 Yeah.
 
 [02:14:22] Budd Hopkins:  
-Okay, very good. Any rate, no, I just think that the numbers are extreme. But now here, this is the point about the part of the book we call "seen": the existence of these sorts of transgenic beings that seem to be one of the ultimate products of the whole phenomenon operating in the real world.
+Off-mic. Okay.
+
+[02:14:23] Art Bell:  
+Yeah.
+
+[02:14:23] Budd Hopkins:  
+Very good. Any rate, no, I just think that the numbers are extreme. But now here, this is the point about the part of the book we call "seen": the existence of these sorts of transgenic beings that seem to be one of the ultimate products of the whole phenomenon operating in the real world.
 
 [02:14:49] Art Bell:  
-Transgenic.
+Transgenic beings.
 
 [02:14:50] Budd Hopkins:  
 One of the things, one of the cases, which is extremely interesting, involves a woman who, as a young girl, was approached in a pizza parlor with some of her friends and asked by this man who seemed to be a normal-looking human, "Would she like a summer job?" And she said, "Yes, she would." And he said, "Fine. He would like to. He will pick her up at her home the next day at two o'clock and take her for a job interview." She's not sure that she ever told him her name or where he she lived. And when she told her mother this man was going to come and pick her up, her mother said, "Wonderful. Fine." There was no sense that the mother, who was ordinarily very protective, would have ever, under any normal circumstances, allowed this child to get in the car with somebody, who she didn't know anything about. But the man showed up. She got in the car, and the minute she got in the car with him, she felt extremely, extremely strange. She said, "I felt tiny," and she had trouble explaining this to me.

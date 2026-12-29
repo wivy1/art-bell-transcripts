@@ -2612,13 +2612,19 @@ Absolutely, and there's different mechanisms. Some storms produce tornadoes in c
 There was a shot CNN got some video footage that a pilot took that I saw recently of a tornado in the air, like two or three tornadoes right out this guy's window. I wonder if you happen to see that.
 
 [03:20:26] Warren Faidley:  
-Not the recent. I'm familiar with the helicopter footage. I believe.
+Not the recent. I'm familiar with the helicopter footage. I believe it was-
 
 [03:20:30] Art Bell:  
-Oh, that's what it was. I'm sorry, Minneapolis. That's right.
+Oh, that's what it was. I'm sorry, helicopter.
 
-[03:20:32] Warren Faidley:  
-Yep, yep. Yeah, amazing amount of work considering the danger he was in. Sometimes as close as he was to that vortex, there could have easily been another vortex formed near him. So he was very, very lucky.
+[03:20:31] Warren Faidley:  
+Minneapolis.
+
+[03:20:32] Art Bell:  
+That's right. Yep, yep.
+
+[03:20:33] Warren Faidley:  
+Yeah, amazing amount of work considering the danger he was in. Sometimes as close as he was to that vortex, there could have easily been another vortex formed near him. So he was very, very lucky.
 
 [03:20:44] Art Bell:  
 But those are some of the most amazing pictures, video footage I've ever seen.

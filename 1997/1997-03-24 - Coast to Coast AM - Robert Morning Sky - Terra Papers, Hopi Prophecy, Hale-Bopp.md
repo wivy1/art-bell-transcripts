@@ -2443,28 +2443,46 @@ Yes, sir.
 And Hale-Bopp was twice the size of Jupiter.
 
 [03:07:15] Art Bell:  
-What? Well,
+Twi- Well, yes.
 
 [03:07:16] Caller 31:  
-Yes. Wait a minute. That's just from the eyes. When I looked in the scope, there was this little, tiny, little line. Well, not little. It was five times the length of Hale-Bopp. Right down, about maybe not even a tenth of an inch down from Hale-Bopp. It was just a long line, real thin, but it was about five times as long as the Hale-Bopp comet.
+Wait a minute. That's just from the eyes. When I looked in the scope,
+
+[03:07:20] Art Bell:  
+Yeah.
+
+[03:07:20] Caller 31:  
+there was this little, tiny, little line. Well, not little. It was five times the length of Hale-Bopp. Right down, about maybe not even a tenth of an inch down from Hale-Bopp. It was just a long line, real thin, but it was about five times as long as the Hale-Bopp comet.
 
 [03:07:42] Art Bell:  
 The pod?
 
 [03:07:44] Caller 31:  
-Huh? I don't know what that thing was. No,
+Huh? I don't know what that thing was. No, I, I-
 
 [03:07:46] Art Bell:  
-I don't either. I will go take a look at Hale-Bopp after. Now
+I don't either. I will go take a look at Hale-Bopp
+
+[03:07:49] Caller 31:  
+No.
+
+[03:07:49] Art Bell:  
+after-
 
 [03:07:50] Caller 31:  
-Wait a minute.
+Now wait a minute.
 
 [03:07:50] Art Bell:  
-At four. This was at
+After the-
 
-[03:07:52] Caller 31:  
-Four o'clock, right?
+[03:07:51] Caller 31:  
+At four-
+
+[03:07:51] Art Bell:  
+After the show.
+
+[03:07:51] Caller 31:  
+This was at four o'clock, right?
 
 [03:07:52] Art Bell:  
 I understand.

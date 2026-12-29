@@ -1334,13 +1334,19 @@ I don't think you hoaxed it either.
 Okay, progress.
 
 [00:54:36] Paul Dore:  
-That's a start, isn't it?
+Well, that's a start, isn't it?
 
 [00:54:36] Richard C. Hoagland:  
 Now let me tell you what I think is going on here.
 
-[00:54:39] Art Bell:  
-I think that both of us are wasting our time with you guys arguing exactly like this, and somebody else is behind this. That's what I believe. I don't know who. I'd like to know why.
+[00:54:37] Art Bell:  
+Yes. I think that both of us are wasting our time with you guys arguing-
+
+[00:54:42] Richard C. Hoagland:  
+Exactly.
+
+[00:54:42] Art Bell:  
+Like this, and somebody else is behind this. That's what I believe. I don't know who. I'd like to know why.
 
 [00:54:51] Richard C. Hoagland:  
 Well, one of the clues I think was contained in the person who posted the last post on the GeoCities site before it went down, and the National Security Agency insignia appeared, and then my name appeared. My own.

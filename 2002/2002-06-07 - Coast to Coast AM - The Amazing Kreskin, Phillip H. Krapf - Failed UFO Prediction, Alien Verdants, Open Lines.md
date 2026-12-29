@@ -17,7 +17,19 @@ Yes.
 How are you?
 
 [00:07:14] Art Bell:  
-Um, I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening. I asked you about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on the program, you said that there would be three to four craft involved in the biggest. No, no, no. Let me finish. No, let me let me finish. Yeah. A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
+Um, I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening. I asked you about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on the program, you said that there would be three to four craft involved in the biggest. Wait, no, no, no. Let me finish.
+
+[00:07:38] The Amazing Kreskin:  
+Maximum.
+
+[00:07:38] Art Bell:  
+No, let me let me finish.
+
+[00:07:40] The Amazing Kreskin:  
+Yeah. Mm-hmm.
+
+[00:07:41] Art Bell:  
+A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
 
 [00:08:04] The Amazing Kreskin:  
 How long did you have the camera out?
@@ -386,7 +398,13 @@ I did not tell her.
 Anyway, anyway, anyway, listen to me.
 
 [00:17:11] The Amazing Kreskin:  
-Well, then she should have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as MSNBC and Fox News, in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the prediction came about. You had planned. Okay. Yeah. Listen. I'll. By the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
+Well, then she should have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as MSNBC and Fox News, in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the prediction came about.
+
+[00:17:42] Art Bell:  
+You had planned. Okay. Yeah. Listen. I'll.
+
+[00:17:45] The Amazing Kreskin:  
+By the way, by the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
 
 [00:18:00] Art Bell:  
 And what you did? The twin towers have no relationship whatsoever, except they're both acts. In my opinion of terrorism, take care, Kreskin. I'll tell you something else. I'll tell you something else. I have in all the years that I've done this kind of programming, I have never banned, but let's see, one, two, three, or four people from my show. So you can still count it on one hand, but add one, Kreskin. You're you're banned from my show. He hung up. He's banned forevermore from my show. While I do this program, he will never again appear. I know exactly how it came down, and I read his press release today. And in his own press release, he admits that he intended to deceive, as compared to what he said twice on my program, to the entire listening audience. It was, I thought, very clear. Was it not very clear to you? He claims 41 people here saw it. This again is in his own press release, dated today, June 7th, from his office, and it has quotes around his words. "Quote: My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much larger territorial area." End quote. In other words, from the he knew damn well when he came on my program and said there would be as many as three or four craft. It would be the sighting of the century, and there would be hundreds of people involved in seeing it. And he went out there and about at about ten fifteen or twenty in that area and dropped two handkerchiefs. Now he had done some work with an audience and maintained about three hundred of that audience inside during a show, and he'd been doing a little mental work with them. And I guess the dropping of the handkerchief was some sort of key for them to see something. So his original intent, whatever the hell happened later in the night after everybody left and was packing up is completely irrelevant, totally, completely irrelevant. And I draw a line between those guests that I have on the program who claim to be visionaries or mentalists or psychics or whatever word they use and claim to have had a vision or information come to them that's come to them that says something or another will happen. Well, if it doesn't happen, at least they came to me honestly, and I don't feel that was the case with the somewhat, in my opinion, very much less than amazing Kreskin. That was not the case. He did not come to me honestly, and yes, I'm pissed. You bet, I'm pissed. And he is banned, banned from this show forever. I'm Art Bell. This is Coast.
@@ -455,7 +473,13 @@ Oh sure. Now, when you listen to the tone of what was said here,
 Yes,
 
 [00:29:11] Art Bell:  
-It doesn't sound optimistic. I guess that'd be have to be one way to put it. It doesn't sound optimistic. Yeah. They refer to the current state of affairs as what very sad or bad or whatever.
+It doesn't sound optimistic. I guess that'd be have to be one way to put it. Doesn't sound optimistic.
+
+[00:29:19] Phillip H. Krapf:  
+Yeah.
+
+[00:29:20] Art Bell:  
+They refer to the current state of affairs as what very sad or bad or whatever.
 
 [00:29:25] Phillip H. Krapf:  
 Yeah, pretty dangerous. Yeah, these are kind of perilous times, no doubt about that. I think they, you know, it's kind of hard to say what they're doing. It could be just a kind of a warning, a wake-up call, or trying to shake us up because it has shaken a lot of people up. People are writing to me and telling me they're crying, they're panicking. Why have they deserted us? Why haven't they? Why don't they come down and help us out of our mess?
@@ -572,7 +596,13 @@ Yeah, it's the laws of nature. You know, quite frankly, you know, you you know, 
 99.9%.
 
 [00:38:45] Phillip H. Krapf:  
-99.99%. Nine. I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's an awful lot of animals. Well, you know you're talking about microbes and you know sea sea urchins and animals like that. You know
+99.99%.
+
+[00:38:47] Art Bell:  
+Oh, nine nine.
+
+[00:38:47] Phillip H. Krapf:  
+I-I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's an awful lot of animals. Well, you know you're talking about microbes and you know sea sea urchins and animals like that. You know
 
 [00:39:11] Art Bell:  
 Still it's a bunch.

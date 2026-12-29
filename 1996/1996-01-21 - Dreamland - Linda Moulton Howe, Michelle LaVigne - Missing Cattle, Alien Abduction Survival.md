@@ -1343,7 +1343,13 @@ Yeah, the AOL one is the one that gets picked up the most often.
 Yeah.
 
 [01:23:23] Michelle LaVigne:  
-But once in a while, it does tend to get filled up.
+But once in a while, it does tend to
+
+[01:23:25] Art Bell:  
+Get full.
+
+[01:23:25] Michelle LaVigne:  
+get filled up, so-
 
 [01:23:26] Art Bell:  
 I know about that. All right. Now, you have written a book. It is a summation of how to deal with being abducted. It's called the Alien Abduction Survival Guide by Michelle LaVigne.

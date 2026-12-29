@@ -799,7 +799,19 @@ It sounds unreal is right. So bring me back to the science part of it that suppo
 Well,
 
 [00:55:13] Art Bell:  
-Scientists. I mean, absolutely. Don't mention the Bible for a few minutes. Yeah. Or the trumpets or Revelation.
+Talk-
+
+[00:55:13] Larry Wilson:  
+Scientists-
+
+[00:55:14] Art Bell:  
+I mean, absolutely. Don't mention the Bible for a few minutes.
+
+[00:55:17] Larry Wilson:  
+Yeah.
+
+[00:55:17] Art Bell:  
+Or the trumpets or Revelation.
 
 [00:55:19] Larry Wilson:  
 Right.
@@ -934,7 +946,13 @@ That's the word. The word wormwood is taken from a reference in Jeremiah chapter
 Yes,
 
 [01:00:38] Larry Wilson:  
-And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah 9. I think verse 15. I remember. So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah 9.
+And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah 9. I think verse 15, if I remember.
+
+[01:00:47] Art Bell:  
+Mm-hmm.
+
+[01:00:48] Larry Wilson:  
+So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah 9.
 
 [01:01:00] Art Bell:  
 Larry, will we see it coming?

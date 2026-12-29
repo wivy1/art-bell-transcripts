@@ -1181,7 +1181,7 @@ Yeah, where are the new Bob Dylans anyway?
 I don't. I think you know, there's a lot going on in punk rock. There's a-
 
 [01:42:37] Art Bell:  
-I know.
+Yeah, I know.
 
 [01:42:38] Caller 19 (Jeremiah):  
 There's a really good band called Against Me! out of Florida. That's really good. Just blew me away. But you know, I don't know. It just seems like you know so much stuff is all centered around MTV and-
@@ -1792,7 +1792,13 @@ All right, Roxanne.
 Now, I have a prediction, but I have a. I wonder if JC's going to buy one of those CDs.
 
 [02:21:21] Art Bell:  
-I predict he will. Yes.
+I predict he will.
+
+[02:21:22] Caller 29 (Roxanne):  
+Yes.
+
+[02:21:23] Art Bell:  
+What?
 
 [02:21:23] Caller 29 (Roxanne):  
 But I have a real prediction.

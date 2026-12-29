@@ -707,7 +707,19 @@ And and did what with a petri dish with human blood?
 Well, what, what happened was, and yeah, the news gets worse in terms of they still do not know the full range of human health effects here because the toxins of this organism have not been characterized yet. And typically, marine toxins are released in suites. That's S U I T E S. The brevetoxin that causes red tide. There are six different toxins there. They think there are at least this many here, and that means six different ways. At least it can get you six different manifestations. I mean, some may target the liver, some the lungs, some the heart, some the central nervous system. So they just they still don't have all the answers in here. But what you're asking me about is something that they do know, and that is is when the assistant to this Dr. Joanne Burkholder at North Carolina State, who discovered this organism, when he finally recovered his mental abilities, this is after three or four months of being out of the lab because he had inhaled its toxins. He came back into the lab one night, and he wanted to see if it affected human blood. And I go into this in the book, the dramatic incident is he goes in there and he takes a sample from his hand. He puts it under the microscope, puts it on a slide. He puts the water with this organism in it, and he watches, and he watches this organism literally swarm around his blood cells like a vampire and suck all his blood cells of the internal contents. And they went from one blood cell to the next blood cell to the next until all were consumed.
 
 [00:58:31] Art Bell:  
-Until all were consumed. Oh my God! You know, again, this is so alarming to people that I want to be very sure that everybody understands that we're not just feeding them some sort of science fiction.
+Until all were consumed.
+
+[00:58:33] Rodney Barker:  
+Mm-hmm.
+
+[00:58:35] Art Bell:  
+Oh my God! You know, again, this is so alarming to people
+
+[00:58:39] Rodney Barker:  
+Mm-hmm.
+
+[00:58:40] Art Bell:  
+that I want to be very sure that everybody understands that we're not just feeding them some sort of science fiction.
 
 [00:58:46] Rodney Barker:  
 No.
@@ -1061,7 +1073,7 @@ Pressure.
 Yeah, if it's not too little, too late. But are you familiar with the red tide, the Salton Sea in Southern California?
 
 [01:24:29] Rodney Barker:  
-Yeah. Go ahead. Go ahead and tell us more about it. I'd like to hear what you.
+Yeah. Go ahead. Go ahead and tell us more about it, though. I'd like to hear what you-
 
 [01:24:32] Caller 5 (Robert):  
 They've had it several times. I drove by there not too many years ago. All the fish were floating.

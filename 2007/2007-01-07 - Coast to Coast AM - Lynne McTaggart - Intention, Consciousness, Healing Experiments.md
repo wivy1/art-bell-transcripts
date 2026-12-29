@@ -113,7 +113,7 @@ You're really a fond of the UFO story, right? You follow?
 You mean I? I UFOs are something I look into on the program. Yes, of course.
 
 [00:14:20] Caller 1 (Larry):  
-Well, I know of a 110-year-old newspaper which has on the front page a UFO story.
+Yes, sir. Well, I know of a 110-year-old newspaper which has on the front page a UFO story.
 
 [00:14:30] Art Bell:  
 A 110-year-old newspaper.
@@ -167,13 +167,22 @@ Oh, cool. Well, I've been studying the conspiracy theory subculture, and what I'
 Well, what a tragedy that would be.
 
 [00:16:23] Caller 2 (Matthew):  
-Well, it would be because I mean I had you had a call last night about the whole September 11th thing, and I don't even want to take one side or the other now? Is because it's getting so heated, if you understand. So, but it's almost like the reaction to it is itself a controlled phenomena to the a disaster. The reaction to disasters itself a controlled phenomena.
+Well, it would be because I mean I had you had a call last night about the whole September 11th thing, and I don't even want to take one side or the other now? Is because it's getting so heated, if you understand. So, but it's almost like the reaction to it is itself a controlled phenomena to the a disaster. The reaction to disasters itself a controlled phenomena. And-
 
 [00:16:46] Art Bell:  
-And well, could
+Well-
+
+[00:16:47] Caller 2 (Matthew):  
+Could-
 
 [00:16:47] Art Bell:  
-I can't think of a major disaster or or killing or mass killing as in nine eleven
+I can't think of a major disaster,
+
+[00:16:51] Caller 2 (Matthew):  
+Yeah.
+
+[00:16:51] Art Bell:  
+Or or killing or mass killing as in nine eleven
 
 [00:16:55] Caller 2 (Matthew):  
 Right
@@ -277,7 +286,13 @@ Yes.
 If that radio transmission was in fact cancelled by government intercept. Was that verified, or do you know anything about that?
 
 [00:23:23] Art Bell:  
-I know a whole lot about it. Now you're referring really to two different things. During the call from that Area 51 caller, we lost our satellite link, is what happened.
+I know a whole lot about it. Now you're referring really to two different things. During the call from that Area 51 caller,
+
+[00:23:32] Caller 3 (Chris):  
+Uh-huh.
+
+[00:23:32] Art Bell:  
+We lost our satellite link, is what happened.
 
 [00:23:37] Caller 3 (Chris):  
 Right.
@@ -286,13 +301,10 @@ Right.
 And what actually began happening? The satellite actually in space began to tumble. And of course, when it tumbles, you lose the you know the antennas or spot beams, and you lose that immediately. You lose sync, and you lose signal, and it's gone. So that's you know the if you want to call it a coincidence that occurred during that wild call. I'll never forget it, but that's what happened.
 
 [00:24:04] Caller 3 (Chris):  
-Yeah, did so. I had a request. Maybe you could go ahead and do that special request line. Maybe one of these weekends here again.
-
-[00:24:14] Art Bell:  
-That possibility?
+Yeah, did so. I had a request. Maybe you could go ahead and do that special request line. Maybe one of these weekends here again. That possibility?
 
 [00:24:15] Art Bell:  
-You mean an Area 51 line?
+You mean an- you mean an Area 51 line?
 
 [00:24:18] Caller 3 (Chris):  
 Uh huh. The Spill the Beans line, maybe sometime.
@@ -748,13 +760,13 @@ Oh, okay, but you sort of did a it's negative but it's positive kind of thing. L
 Well, there's you know, Art. There's lots of evidence to show, as I say, with a lot of studies that sending a negative thought is as powerful as sending a positive thought. And there's certainly been studies where they've measured with qigong masters. They've had them alternately send a positive thought and then send a negative thought, and it's just as powerful, so and there's that whole folklore about voodoo, showing that you know lots of times pointing the bone at somebody. There have been certainly documented cases where people die from that. So I think you know I think that there's something in this.
 
 [01:18:18] Art Bell:  
-Here, here,
+Hear, hear. I'm really glad-
 
 [01:18:19] Lynne McTaggart:  
-I'm really glad. Studies that have been done on voodoo have only been the studies I've seen have only tried positive voodoo. You know, right.
+The studies that have been done on voodoo have only been- the studies I've seen have only tried positive voodoo. You know-
 
 [01:18:25] Art Bell:  
-I'm really glad to hear you say that because a lot of the woo woo people say, oh, you can't do anything negative with this. It's a it's only you know the universe only allows positive things to happen, and I just never bought that then, and I don't buy it now. So I think you're right.
+Right. I'm really glad to hear you say that because a lot of the woo woo people say, oh, you can't do anything negative with this. It's a it's only you know the universe only allows positive things to happen, and I just never bought that then, and I don't buy it now. So I think you're right.
 
 [01:18:43] Lynne McTaggart:  
 No, it's absolutely true that negative thoughts have power. There've been plenty of studies. They're in my book about how negative thoughts can affect can and can affect things just as much as positive thoughts. And certainly, they found that in one study, it was hard for people to block it.
@@ -1051,7 +1063,13 @@ Oh, hi. Name's Lenny.
 Hi there.
 
 [02:03:03] Caller 9 (Lenny):  
-I got caught up. Hi, Lynne, and hi, Art. Hi. First-time caller, so let's see. Let's see if I can make sense with this. To be clear, it's a hard subject. I believe that that through the power of intention, we created this whole mess of humanity. At one time, we were all incredible super beings and decided to experiment and see what it would be like to be the opposite of who we are-the exact opposite. In fact, there's a book called "Busting Loose from the Money Game," and he used you, Lynne, in his book. I think hopefully you got some royalties on that. You mentioned your book, "The Field," and how we can actually, through the power of intention, change us, get ourselves back to where we originally were, by not playing this what he calls the human game, where we have used the power of intention to basically make us into weak, powerless beings. Almost, it's like you mentioned mentioned on the air yesterday with Doctor Lee. I forgot his last name. He said something about omnipresent, all the omnis, and that's who we are, made in the image and likeness of God, or whatever you want to call it. And we wanted to experiment. Well, what would it be like to be like on a roller coaster ride? Just what would it be like to be in fear and totally experiment with that? And it seems like we pulled it off. And now I think humanity is starting to wake up and reversing it because we're tired of playing this crazy game. And I know I'm. Let me give you a chance to answer something. Well, let's say the minute this is just an offshoot. The minute that movie came out, The Inconvenient Truth, it seemed that's when the global global warming really took off. That's when it really became apparent. Did you notice that?
+I got caught up. Hi, Lynne, and hi, Art.
+
+[02:03:05] Art Bell:  
+Hi.
+
+[02:03:05] Caller 9 (Lenny):  
+First-time caller, so let's see. Let's see if I can make sense with this. To be clear, it's a hard subject. I believe that that through the power of intention, we created this whole mess of humanity. At one time, we were all incredible super beings and decided to experiment and see what it would be like to be the opposite of who we are-the exact opposite. In fact, there's a book called "Busting Loose from the Money Game," and he used you, Lynne, in his book. I think hopefully you got some royalties on that. You mentioned your book, "The Field," and how we can actually, through the power of intention, change us, get ourselves back to where we originally were, by not playing this what he calls the human game, where we have used the power of intention to basically make us into weak, powerless beings. Almost, it's like you mentioned mentioned on the air yesterday with Doctor Lee. I forgot his last name. He said something about omnipresent, all the omnis, and that's who we are, made in the image and likeness of God, or whatever you want to call it. And we wanted to experiment. Well, what would it be like to be like on a roller coaster ride? Just what would it be like to be in fear and totally experiment with that? And it seems like we pulled it off. And now I think humanity is starting to wake up and reversing it because we're tired of playing this crazy game. And I know I'm. Let me give you a chance to answer something. Well, let's say the minute this is just an offshoot. The minute that movie came out, The Inconvenient Truth, it seemed that's when the global global warming really took off. That's when it really became apparent. Did you notice that?
 
 [02:05:04] Lynne McTaggart:  
 Mm-hmm. Mm-hmm.

@@ -698,10 +698,10 @@ Well, I don't think that they're part of the same group in any way. But when our
 Well, tell me your question again. I don't quite understand. I see. I understand where you're coming from. I don't understand what you're asking of me.
 
 [00:43:56] Caller 9:  
-Okay, the civil war that you talk about is is it is it not greater in scope than you're talking about? It's not just over Waco. It's a breakdown in our country in political debate. Yeah.
+Okay, the civil war that you talk about is is it is it not greater in scope than you're talking about? It's not just over Waco. It's a breakdown in our country in political debate.
 
 [00:44:11] Douglas Palaschak:  
-Well, the difference I see between Waco is when you shoot somebody in an abortion clinic-that's maybe one person-but in Waco, we're talking tens of people, and in Oklahoma City, we're talking hundreds. So that's more of a magnitude, and it certainly grabs people's attention. People's attention.
+Yeah, well, the difference I see between Waco is when you shoot somebody in an abortion clinic-that's maybe one person-but in Waco, we're talking tens of people, and in Oklahoma City, we're talking hundreds. So that's more of a magnitude, and it certainly grabs people's attention. People's attention.
 
 Yeah, I think there's a lot of problems with the federal government- the things that Art talks about every night: high taxes, invasion of your rights, and trying to shut down talk radio, trying to shut down speech. A president that just wants to completely ignore Waco and pretend it didn't happen. Yeah, there's some real problems. I think the biggest problem is this big channel of money that is going from each of us to the government in the forms of in the form of income taxes. Yeah, there's a lot of problems. Yeah, but when you talk in terms of war, though, that really didn't look like a war until you had a big explosion like that.
 
@@ -3165,10 +3165,16 @@ You were talking earlier about, what are we going to do, and, and saying that it
 I think so.
 
 [03:06:58] Caller 52 (Brian):  
-I'm not going to disagree with that, but I believe that the vast majority of the people in this country are not fringe. I think the vast majority of the people in this country-
+I'm not going to disagree with that, but I believe that the vast majority of the people in this country are not fringe. I think the vast majority of the-
+
+[03:07:10] Art Bell:  
+I agree.
+
+[03:07:11] Caller 52 (Brian):  
+People in this country-
 
 [03:07:12] Art Bell:  
-I agree. I agree.
+I agree.
 
 [03:07:12] Caller 52 (Brian):  
 Regardless of which side of the fence you're on.

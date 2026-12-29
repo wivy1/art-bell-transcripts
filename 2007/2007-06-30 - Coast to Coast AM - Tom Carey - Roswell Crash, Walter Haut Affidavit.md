@@ -1001,7 +1001,7 @@ Yes.
 Total?
 
 [01:43:14] Tom Carey:  
-We believe there- well, one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that-
+We believe there- well, one is, one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that-
 
 [01:43:24] Art Bell:  
 Right.
@@ -1187,13 +1187,22 @@ Did Blanchard ever make any statements?
 Very few. In a few years after this happened, he was attending a function in Roswell, and he spoke to, I believe, it was Art McQuiddy, who was the publisher of the- I get confused if he was the publisher of the Roswell Morning Dispatch or he was one of the owners of KSWS, the radio station. But McQuiddy, McQuiddy asked him, "What was that stuff back in '47?" And all Blanchard said was, "It was the strangest thing he'd ever seen. The strangest thing he'd ever seen."
 
 [01:54:07] Art Bell:  
-And well, that certainly wouldn't be consistent with a balloon at all.
+Hmm.
+
+[01:54:08] Tom Carey:  
+And-
+
+[01:54:09] Art Bell:  
+Well, that certainly wouldn't be consistent with-
+
+[01:54:11] Tom Carey:  
+A balloon.
+
+[01:54:13] Art Bell:  
+At all.
 
 [01:54:15] Tom Carey:  
-And
-
-[01:54:16] Tom Carey:  
-He made some statements at home. Whenever his family pressed him, Dad, what was that? What was that? His daughter Dale mentioned in an article that was published in 1996 that whenever he they asked him about Roswell, he would like stare off into space and say, the Russians have some amazing things. That's all he said. The Russians have some amazing things, and that was the end of the conversation.
+And he made some statements at home. Whenever his family pressed him, Dad, what was that? What was that? His daughter Dale mentioned in an article that was published in 1996 that whenever he they asked him about Roswell, he would like stare off into space and say, the Russians have some amazing things. That's all he said. The Russians have some amazing things, and that was the end of the conversation.
 
 [01:54:56] Art Bell:  
 Not that amazing. And, and who? Obviously Walter Haut. Who who would you rate next in importance in terms of the witnesses?
@@ -1205,7 +1214,13 @@ Wow. Certainly Edwin Easley, the
 Who said
 
 [01:55:16] Tom Carey:  
-Provost Marshal. Who, when Randle interviewed him, I think it was 1989. He just kept repeating, "I can't tell you anything. I'm still sworn to secrecy." Now, you know what kind of balloon. You know it just doesn't hold up that a rubber balloon is something that will cause you to be sworn to secrecy.
+Base provost marshal.
+
+[01:55:17] Art Bell:  
+Uh-huh.
+
+[01:55:18] Tom Carey:  
+Who, when Randle interviewed him, I think it was 1989. He just kept repeating, "I can't tell you anything. I'm still sworn to secrecy." Now, you know what kind of balloon. You know it just doesn't hold up that a rubber balloon is something that will cause you to be sworn to secrecy.
 
 [01:55:43] Art Bell:  
 Not at all, nor even. And what year was that that he said that?

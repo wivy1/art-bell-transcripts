@@ -130,14 +130,44 @@ But if the blood rushing from the bottom of the body toward the top of the body 
 [00:12:19] David Adair:  
 Well, it comes back to hydraulics. You got heart.
 
-[00:12:25] Art Bell:  
-Yes. Well,
+[00:12:24] Art Bell:  
+Hydraulics?
 
-[00:12:26] David Adair:  
-You got a heart, and the heart is a pump, and the pump will pump pressure up through the hydraulics, the blood vessels, and you'll be just fine. As a matter of fact, you'll be better than you would be here because it will have less resistance in a microgravity field. So, actually you might look a little larger than life, you might say.
+[00:12:25] David Adair:  
+Yes. Well, you got a heart, and the heart is a pump, and the pump will pump pressure up through the hydraulics, the blood vessels, and you'll be just fine. As a matter of fact, you'll be better than you would be here because it will have less resistance in a microgravity field. So, actually you might look a little larger than life, you might say.
 
 [00:12:49] Art Bell:  
-Oh. Oh, bigger. Okay. Well, in other words, the heart, freed from the gravity field, it's normally used to having to pump real hard to defy gravity. Now it no longer has to defy gravity, so it's thumping away.
+Oh.
+
+[00:12:51] David Adair:  
+'Cause things swell.
+
+[00:12:51] Art Bell:  
+Oh.
+
+[00:12:52] David Adair:  
+Bigger.
+
+[00:12:52] Art Bell:  
+Okay. Well, in other words, the heart, freed from the-
+
+[00:12:57] David Adair:  
+Gravity field.
+
+[00:12:58] Art Bell:  
+It's normally used to having to pump real hard to defy gravity.
+
+[00:13:02] David Adair:  
+Absolutely.
+
+[00:13:03] Art Bell:  
+Now it no longer has to defy gravity.
+
+[00:13:05] David Adair:  
+Right.
+
+[00:13:05] Art Bell:  
+So it's thumping away.
 
 [00:13:07] David Adair:  
 It's pumping real hard, and it causes the pressure to rise a little bit, which has never really been a problem for any of the astronauts, because normally they're in such good health when they go. But on the serious side, there will be some drawbacks. But for people who are visiting space for short term like that, it won't be a problem for you, like calcium leaking out of your joints, or your heart going into atrophy doesn't have gravity field to resist it for a short term, one or two weeks, you wouldn't even be bothered by any of that.

@@ -355,7 +355,7 @@ In my mind, he has let loose the gates of hell. There's a whole generation, two 
 Good.
 
 [00:38:34] Blanche Barton:  
-You know we figure we want the information to be out there. That's what the Church of Satan is here for: is to continue to codify and clarify what Anton LaVey said. Keep his ideas pure, blending the poetic and the rational parts of human beings. And if you're interested in it, you will seek us out, and you'll find out if it's the right thing. If it's not for you, that's fine. But if you know of a Satanist, don't you know? I don't want you to overreact and say, "Oh, yeah." I want you to understand and be able to have an intelligent conversation with them.
+You know we figure we want the information to be out there. That's what the Church of Satan is here for: is to continue to codify and clarify what Anton LaVey said. Keep his ideas pure, blending the poetic and the rational parts of human beings. And if you're interested in it, you will seek us out, and you'll find out if it's the right thing. If it's not for you, that's fine. But if you know of a Satanist, don't- you know, I don't want you to overreact and say, "Oh, yeah." I want you to understand and be able to have an intelligent conversation with them.
 
 [00:39:09] Art Bell:  
 Just to be clear, your relationship with Anton LaVey was?

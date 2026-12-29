@@ -880,10 +880,10 @@ Oh. Well. Ditch. You know, that's another good place to be in a tornado. Tornado
 Yeah.
 
 [00:47:50] Art Bell:  
-Lay flat. That's your best.
+Lay flat. That's your best shot.
 
 [00:47:52] Caller 10:  
-Oh, I gotta say. Oh, all right. That tape you played earlier.
+Oh, I gotta say. Oh, Art, that tape you played earlier.
 
 [00:47:55] Art Bell:  
 Ah, oh yes.

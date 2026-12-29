@@ -662,10 +662,10 @@ Oh, you know, when the year 2000 here again. You know, my idealism when I starte
 Well, that was like a political answer. If you were to issue a grade today, collectively to society.
 
 [01:08:01] Brad Steiger:  
-Oh, you really want me to give a grade?
+Oh, you really want me to give a grade collectively to society?
 
 [01:08:02] Art Bell:  
-I really want you to give. That's right.
+I really want you to give- That's right.
 
 [01:08:05] Brad Steiger:  
 I think it'd be difficult to give it for all of society. If you were just looking at society as we see it every day, you'd probably have to say D minus.

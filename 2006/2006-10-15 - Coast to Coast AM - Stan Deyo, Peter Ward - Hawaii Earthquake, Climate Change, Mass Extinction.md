@@ -782,10 +782,10 @@ So, when they say dead zones, they really mean dead. No fish.
 Well, they just mean dead animal zones. They're alive. I mean, they're really they're just teeming with life, but no animals.
 
 [01:25:08] Art Bell:  
-Well,
+Well, I- that's-
 
 [01:25:08] Peter Ward:  
-Yes, animals, no.
+Microbes, yes. Animals, no.
 
 [01:25:10] Art Bell:  
 So no fish.
@@ -887,7 +887,13 @@ Well, you may be right. I just don't think the politicians are astute enough to,
 Is there anything I might as well go ahead and ask in the near term, Professor, that just scares the hell out of you? And when I say near term, I don't mean the next millions of years ahead. I mean in the relative near term.
 
 [01:40:01] Peter Ward:  
-Yeah, I have a nine-year-old boy, and I'm quite convinced that during his lifetime or the lifetime of his children, there will be a climate-induced mass mortality of humans on this planet beyond anything that we can currently imagine.
+Yeah, I have a nine-year-old boy, and I'm quite convinced that during his lifetime or the lifetime of his children, there will be a climate-induced mass mortality of humans on this planet beyond
+
+[01:40:16] Art Bell:  
+Wow.
+
+[01:40:16] Peter Ward:  
+anything that we can currently imagine.
 
 [01:40:20] Art Bell:  
 Oh my God!
@@ -1151,7 +1157,7 @@ I don't think it's plausible. Again, the size of the Earth is so unbelievably la
 I had the honor once of having lunch with Edward Teller, the inventor of the hydrogen bomb. It was what was an amazing. I swear he is the twin brother of the guy who used to play Dracula. He was just like him, and he- his idea was to build big canals. He wanted to use hydrogen bombs for peaceful purposes, and thank goodness that nutcase wasn't let loose to do just that. I think in terms of your nuclear weapons, the only really good use for them would be comet deflection and asteroid deflection.
 
 [02:10:25] Art Bell:  
-I think that there was a plan at one point to build a canal across, I'm trying to recall now. What country was it? Nicaragua. I think they were going to build a canal across Nicaragua using nuclear devices.
+I think that there was a plan at one point to build a canal across, I'm trying to recall now. What country was it? Nicaragua. I think they were going to build a canal across Nicaragua using nuclear devices, as they-
 
 [02:10:42] Peter Ward:  
 I think you're right. A second Panama Canal, and they were going to nuke it.

@@ -2193,7 +2193,13 @@ Yes, Miles, what can we do for you?
 Yeah, I was wondering if she knew about the lizard people. You got that Irish Indian guy? He's always loving Jesus. He was talking about some hole.
 
 [02:37:06] Art Bell:  
-Lizard and lizard people. Yeah. All right. Why not? I mean, you. Okay, let's talk about the lizard people. You talked about, you know, big lizards, 20 pounds on two legs, and we've seen the tracks. So maybe it's outlandish. Maybe it's over the top. But there are. We just lost a phone lines again. I'm gonna have to take a look at what's going on here. This is ridiculous. I am so sorry. Let me go ahead and redial Bonnie's number again. We're losing the phone lines faster than I can dial. This is ridiculous. This has never happened with this frequency. I don't think it's my equipment here. In fact, I heard the crackle, horrible telephone noise there. Bonnie?
+Lizard and lizard people. Yeah. All right. Why not? I mean, you-
+
+[02:37:10] Bonnie Crystal:  
+Okay, let's talk about the lizard people.
+
+[02:37:10] Art Bell:  
+You talked about, you know, big lizards, 20 pounds on two legs, and we've seen the tracks. So maybe it's outlandish. Maybe it's over the top. But there are. We just lost a phone lines again. I'm gonna have to take a look at what's going on here. This is ridiculous. I am so sorry. Let me go ahead and redial Bonnie's number again. We're losing the phone lines faster than I can dial. This is ridiculous. This has never happened with this frequency. I don't think it's my equipment here. In fact, I heard the crackle, horrible telephone noise there. Bonnie?
 
 [02:38:05] Bonnie Crystal:  
 Yeah.

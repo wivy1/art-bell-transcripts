@@ -1265,10 +1265,10 @@ Yes.
 So he doesn't have the slightest idea, nor does anybody else.
 
 [01:59:01] Stuart Wilde:  
-Yes, I know. So he controls the whole of the plateau, so he's the one that says, Hey, we'll send a robot up the tunnel at the top of the Queen's Chamber. We won't, you know, we'll dig up underneath the pool of the pyramid, or we won't.
+Yes, I know. So he controls the whole of the plateau, so he's the one that says, Hey, we'll send a robot up the tunnel at the top of the Queen's Chamber. We won't, you know, we'll dig up underneath the pool of the pyramid, or we won't. So-
 
-[01:59:16] Art Bell:  
-So, do you trust him?
+[01:59:17] Art Bell:  
+Do you, do you trust him?
 
 [01:59:20] Stuart Wilde:  
 Well, I can't say that he's a dishonest man, Art, because I've never met him. You know, and then again, he and the Egyptian government may have an agenda of slow and gradual release of information, because obviously they are custodians of enormous heritage of art and knowledge.

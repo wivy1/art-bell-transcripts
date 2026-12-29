@@ -227,7 +227,10 @@ Holy moly! Right now, to achieve that sort of thing, they've got to drill down d
 Yeah, they do. They use explosive charges for creating a ground vibration, and that's all really localized. What they're able to do here, you have to imagine, with the amount of energy, is can be conceived of on a hemispheric basis, covering a huge, huge land mass in one sweep, so to speak.
 
 [00:28:56] Art Bell:  
-All right. Well, before it penetrates the ground to a depth of several miles, it's got to penetrate everything above ground, buildings and every living thing.
+All right. Well, before it penetrates the ground to a depth of several miles, it's got to penetrate everything above ground, buildings and-
+
+[00:29:04] Nicholas J. Begich:  
+Every living thing.
 
 [00:29:06] Art Bell:  
 Every living thing, including us.
@@ -605,7 +608,13 @@ Well, sure, but you're dealing here with people with missions, Colonel. Do you w
 And and that's the problem with this kind of technology resting without proper accountability in the hands of the military. I mean, when you were talking about secret projects, there's a good example in the Washington Post this summer.
 
 [01:42:57] Art Bell:  
-I'll tell you what, hold hold that thought, Doctor. Hold that thought. Thank you. And what we bleep there was a touchstone which we didn't want to get on the network. Can't have touchstones on. All right, we're going to break here at the bottom of the hour. Doctor Nick Begich, author of Angels Don't Play This HAARP, is my guest. If you have questions, we're going to be getting on the phone heavily in the next half hours.
+I'll tell you what, hold hold that thought, Doctor.
+
+[01:42:59] Nicholas J. Begich:  
+Okay.
+
+[01:42:59] Art Bell:  
+Hold that thought. Thank you. And what we bleeped there was a touch tone which we didn't want to get on the network. Can't have touch tones on. All right, we're going to break here at the bottom of the hour. Doctor Nick Begich, author of Angels Don't Play This HAARP, is my guest. If you have questions, we're going to be getting on the phone heavily in the next half hours.
 
 [01:44:21] Art Bell:  
 It is. Good morning, everybody. Here's the wire copy on what I told you about a little while ago, hours ago. An unidentified gunman stormed into, of course, a McDonald's restaurant in Vallejo tonight, shot three female employees in the head. One of the victims, a 17-year-old from Vallejo, is in critical condition now. Another victim, a 21-year-old, in fair condition at a Vallejo hospital. A third victim is now in stable condition. So three shot in the head. It was not a robbery. Nobody has any idea. what the motive might be? He just walked right in and shot three people. You tell me. My guest is Doctor Nick Begich, and we're talking about HAARP. That's H A A R P. And we'll get back to it in just one moment. All right, back to Doctor Begich in Alaska. Doctor, this is an interesting question. Could HAARP could HAARP be used to kill?
@@ -869,13 +878,13 @@ Well, you know what was released were the use of LSD, for instance, on serviceme
 All right. Well, I think it's fair then that the American public, look, everybody, ask yourself, if you have a government interested enough in mind control to give people without their permission LSD, or interested enough in the effects of radiation to inject pregnant women, children, and people with terminal diseases with plutonium to see what would happen, imagine the kind of technology we're talking about now, and are you going to really sit there and say, well, they wouldn't use that? Come on. Wildcard line, you're on the air with Dr. Nick Begich in Alaska.
 
 [02:13:27] Caller 6 (Tony):  
-Hi, Mr. Dr. Begich. How are you?
+Hi, Art. Hi, Mr.- Dr. Begich. How are you?
 
 [02:13:29] Nicholas J. Begich:  
 Very good, thank you.
 
 [02:13:30] Caller 6 (Tony):  
-I have a three-part question.
+I have a three-part question for-
 
 [02:13:32] Art Bell:  
 All right, sir, where are you?
@@ -884,7 +893,7 @@ All right, sir, where are you?
 I'm in. This is Tony, and I am in Las Vegas. I can't listen to you off the air though, because KXNT is transmitters now.
 
 [02:13:41] Art Bell:  
-I know. By the way, I had to tell everybody they had a fire in their transmitter. They're hoping to be up by noontime later today, but they had some damage and they're trying to get it repaired.
+I know. By the way, I ought to tell everybody they had a fire in their transmitter. They're hoping to be up by noontime later today, but they had some damage and they're trying to get it repaired.
 
 [02:13:51] Caller 6 (Tony):  
 Awesome. I got a three-part question that I could say all at once and get the short, or in three parts get the short answer, or say all at once and get the long answers. How would you like it, doctor?
@@ -1076,7 +1085,7 @@ All right, first-time caller line. You're on the air with Doctor Nick Begich. Wh
 I'm calling from Salem, Oregon.
 
 [02:33:38] Art Bell:  
-Okay, you're going to have to speak up, good and loud.
+Okay, you're going to have to speak up, good and loud for me.
 
 [02:33:40] Caller 10 (Charlotte):  
 I'm calling from Salem, Oregon.

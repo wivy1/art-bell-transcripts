@@ -517,7 +517,7 @@ Hello, Richard.
 There may be one of two possibilities of why, and the first may be the same reason that the government could not take Saddam Hussein down, is because Saddam is being protected by an evil entity, and the radio station you're speaking of might be controlled either one by the government or an evil entity that may want to-
 
 [01:08:01] Art Bell:  
-Well, if in fact it is, of course, evil. I mean, what you heard described as the standard and practice is, in itself, in a runaway way, kind of evil, and that's what we're going after, isn't it, Gerry? And that's what the courts and attorneys like yourself and-
+Well, if in fact it is, of course, evil. I mean, what you heard described as the standard and practice is, in itself, in a runaway way, a kind of evil, and that's what we're going after, isn't it, Gerry? And that's what the courts and attorneys like yourself and-
 
 [01:08:23] Gerard Fox:  
 Well, Art, actually, very interesting point I think we skipped over is the radio station that broadcasts around the world these defamatory remarks about you advertises itself as a Christian radio network.
@@ -709,7 +709,7 @@ I love your show. I've followed you for years, and-
 Thank you.
 
 [01:19:41] Caller 5 (Mike):  
-I want to tell you that, and bear with me, please, sir. This, what you're going through is outrageous. You- I'm ashamed that you have to deal with this, but I emailed Mr. Oates and challenged him in more ways than one. I looked at his website. I linked from your site to his, you know, on the was it? The-
+I want to tell you that, and bear with me, please, sir. This, what you're going through is outrageous. You- I'm ashamed that you have to deal with this, but I emailed Mr. Oates and challenged him in more ways than one. I looked at his website. I linked from your site to his, you know, on the- What was it? The-
 
 [01:20:22] Art Bell:  
 I don't know.
@@ -805,10 +805,16 @@ I'm just afraid that I'm going to hear something. This is going to set what they
 In other words, you're worried about the regulation, right?
 
 [01:26:53] Caller 7:  
-And it's going to lead to the very people that we don't- We- our own government being able to same effect.
+And it's going to lead to the very people that we don't- We- our own government being able to-
 
 [01:27:00] Art Bell:  
-I know. I know. Look. This person's concern, Gerry, I think has to be addressed. In other words, I agree with him. The last thing I want to invite on any of us is more government regulation. My God, we've got too much now. And so I don't know what the answer is. I have no idea what the answer is. I don't want. You know, you mentioned the internet police. I don't want the internet police. I want accountability. I want-
+I-
+
+[01:27:00] Caller 7:  
+Same effect.
+
+[01:27:01] Art Bell:  
+Yeah, I know. I know. Look. This person's concern, Gerry, I think has to be addressed. In other words, I agree with him. The last thing I want to invite on any of us is more government regulation. My God, we've got too much now. And so I don't know what the answer is. I have no idea what the answer is. I don't want. You know, you mentioned the internet police. I don't want the internet police. I want accountability. I want-
 
 [01:27:32] Gerard Fox:  
 Correct. There's a significant difference between restraint and accountability. Restraint focuses on, well as the word would say, restraining, and once you get into restraint, now you're getting into subjective decisions about what should be restrained. Accountability, basically at its core, says if you've done something wrong, stand up, take responsibility for it, be accountable. Be accountable for what you publish. Be accountable for what you broadcast. Be accountable for what you say. If you want to stand tall in the well and make an accusation that's as serious as these, have your facts to back it up.

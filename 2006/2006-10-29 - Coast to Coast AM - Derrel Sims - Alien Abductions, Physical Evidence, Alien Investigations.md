@@ -652,7 +652,13 @@ Not over the phone, No, I'd need to do that in person.
 Why?
 
 [01:35:22] Derrel Sims:  
-I mean, without my, it's not a violation because it doesn't have anything to do with my intelligence background. It doesn't have anything to do with that. It's just there are some cases that two in particular that we have found that are so remarkable that if in fact they are true as they seem to be, because that it takes the money then to exploit these, and I don't mind spending the money on it even my own. Is but at this point I'm tapped out, so I've got to sell us. So if you have anyone in that audience that has the interest in medical facility over half built and want it for less than half price. I am. I guarantee I'll give anybody in your audience $30,000 if they're if they know anyone that has the money wants to buy that building. There, it's theirs. $30,000 theirs free, and I guarantee I will change the face of ufology in terms of physical evidence.
+I mean, without my, it's not a violation because it doesn't have anything to do with my intelligence background. It doesn't have anything to do with that. It's just there are some cases that two in particular that we have found that are so remarkable that if in fact they are true as they seem to be, because that it takes the money then to exploit these, and I don't mind spending the money on it even my own. Is but at this point I'm tapped out, so I've got to sell us. So if you have anyone in that audience that has the interest in medical facility over half built and want it for less than half price. I am. I guarantee I'll give anybody in your audience $30,000 if they're if they know anyone that has the money wants to buy that building.
+
+[01:36:12] Art Bell:  
+Mm-hmm.
+
+[01:36:12] Derrel Sims:  
+There, it's theirs. $30,000 theirs free, and I guarantee I will change the face of ufology in terms of physical evidence.
 
 [01:36:18] Art Bell:  
 Well, you're implying you have some physical evidence. Okay, without telling me where it is, so that it's safe. Why can you? Why can't you give us an idea of the nature of the evidence?

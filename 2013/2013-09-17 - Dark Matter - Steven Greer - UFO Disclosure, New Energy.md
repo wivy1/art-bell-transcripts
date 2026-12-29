@@ -735,10 +735,10 @@ Yeah, it is, and I think that you know there are solutions, but ultimately they'
 So if they don't act pretty soon, they're going to be supervising billions of people starving to death. They're going to be supervising wars that are going to be so out of control that it'll be the end anyway. So
 
 [02:08:40] Steven Greer:  
-Well, see, this is what I was saying to you earlier: is that from my perspective, any way you slice it, the wise thing to do is to come together and figure out how to bring out these really advanced technologies and physics in a way that is as non-disruptive as possible. Knowing I don't know what that is.
+Well, see, this is what I was saying to you earlier: is that from my perspective, any way you slice it, the wise thing to do is to come together and figure out how to bring out these really advanced technologies and physics in a way that is as non-disruptive as possible. Knowing full well-
 
-[02:08:59] Art Bell:  
-How about a toy?
+[02:08:58] Art Bell:  
+I don't know what that is. How about a toy?
 
 [02:09:01] Steven Greer:  
 Yeah, toy. No, no. I mean, I'm something actually going to run something.
@@ -1186,7 +1186,7 @@ Okay, well, we've got to be careful here because a lot of the audience has no id
 Right. Well, yeah, it is internet based, but the fun of it is like HF, and I'm pretty sure you hang on 80 meters. My call is NC8OS Tim, but when you can send an RF from your handheld into your DVAP and go out over the internet and talk around the world sitting on your couch on your handheld, as long as you have internet, it's pretty cool. I thought, and it is expensive. That's why a lot of people aren't into it yet. And I agree, it's very high priced. But I think
 
 [02:55:36] Art Bell:  
-Okay, we'll see. You just said it. You've said it yourself. I mean, it is expensive. It is high priced, and on top of that, I don't like the way it sounds. I'm sorry, but you're right. I'm an old man now. Old man is an affectionate term that ham radio operators use with each other, and that's how he meant it. But I guess I am old because to me, traditional FM sounds wonderful, and these newer digital modes not as much. They you know they hiccup, and well, it's kind of like comparing a cell phone to a landline phone, and I know we've talked about this before, but I'm not wild about cell phones. And while I'm on the subject, you know, I that can get me going on a rant. I want the cell phone companies, the big ones. Let's start with AT&T, for example. They're really a big one, right? Let's increase the bandwidth, folks. Let's hear pin drops again on cell phones. Wouldn't that be wonderful? Wouldn't it be absolutely astronomically wonderful to hear a pin drop on a cell phone again? The first company that does it is going to get my money. I will switch providers like that. Somebody comes up with a good sounding cell phone. Sorry, get me going on that. And anyway, Dark Matter, you're on the air. Hi.
+Okay, well, see, you just said it. You've said it yourself. I mean, it is expensive. It is high priced, and on top of that, I don't like the way it sounds. I'm sorry, but you're right. I'm an old man now. Old man is an affectionate term that ham radio operators use with each other, and that's how he meant it. But I guess I am old because to me, traditional FM sounds wonderful, and these newer digital modes not as much. They you know they hiccup, and well, it's kind of like comparing a cell phone to a landline phone, and I know we've talked about this before, but I'm not wild about cell phones. And while I'm on the subject, you know, I that can get me going on a rant. I want the cell phone companies, the big ones. Let's start with AT&T, for example. They're really a big one, right? Let's increase the bandwidth, folks. Let's hear pin drops again on cell phones. Wouldn't that be wonderful? Wouldn't it be absolutely astronomically wonderful to hear a pin drop on a cell phone again? The first company that does it is going to get my money. I will switch providers like that. Somebody comes up with a good sounding cell phone. Sorry, get me going on that. And anyway, Dark Matter, you're on the air. Hi.
 
 [02:57:13] Caller 7 (Nathan):  
 Hey, Art. This is Nathan calling from Oregon.
@@ -1495,7 +1495,7 @@ Why not?
 Maybe there's no other answer. Dittos would work.
 
 [03:14:02] Caller 13 (Dean):  
-I was trying to say hi.
+I was trying to save time.
 
 [03:14:07] Art Bell:  
 I hate to ask, but what kind of phone are you on?
@@ -1555,10 +1555,10 @@ Yeah,
 Yes, of course I remember.
 
 [03:18:07] Caller 14 (Blair):  
-Yeah, and then you played a metallic sounding man's voice that said, "Don't mess into government matters." Too.
+Yeah, and then you played a metallic sounding man's voice that said, "Don't mess into government matters." Too. And-
 
 [03:18:16] Art Bell:  
-And no, I didn't. I would no, I didn't. Just so you know, I didn't play any voice.
+Ah, no, I didn't. I would no, I didn't. Just so you know, I didn't play any voice.
 
 [03:18:23] Caller 14 (Blair):  
 Well, no, you played a recording that Dr. Greer had sent you that was on his phone.
@@ -1657,7 +1657,13 @@ Well, it doesn't much matter one way or the other whether it was a human being i
 In 1973,
 
 [03:25:51] Art Bell:  
-Then we would have everything that Dr. Greer talked about tonight. We'd have energy for the world. That means that they've really got it. They're really holding it, and so everything Dr. Greer said was true.
+Then we would have everything that Dr. Greer talked about tonight. We'd have-
+
+[03:25:55] Caller 15 (Tom):  
+Exactly.
+
+[03:25:56] Art Bell:  
+We'd have energy for the world. That means that they've really got it. They're really holding it, and so everything Dr. Greer said was true.
 
 [03:26:08] Caller 15 (Tom):  
 Yeah, I've been researching Dr. Greer here lately, and you know, we're kind of the same age, and I've listened to some of his stuff, and I, you know, he talks about extraterrestrial craft and human craft.

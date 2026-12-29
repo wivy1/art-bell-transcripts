@@ -120,11 +120,11 @@ So like 501 Pentium pants.
 [00:14:23] Michio Kaku:  
 That's right.
 
-[00:14:24] Art Bell:  
-So
+[00:14:25] Art Bell:  
+Oh, jeez.
 
 [00:14:26] Michio Kaku:  
-You see what the AOL-Time Warner deal is all about. The architecture of the 21st century is not in place yet. It's obvious Microsoft does not dominate stage three. Okay. When Bill Gates wrote that book, The Road Ahead, which was a bestseller, yes, the book was wrong. He had to repudiate large portions of the book, and he came out with a second edition because the first edition neglected to talk about stage three, where Microsoft is basically largely invisible. That's why Microsoft has been fighting for its life, and that's why AOL made this big deal with Time Warner because AOL does not have access to cable boxes, and that's going to be the future of internet access: DSL and cable boxes.
+So you see what the AOL-Time Warner deal is all about. The architecture of the 21st century is not in place yet. It's obvious Microsoft does not dominate stage three. Okay. When Bill Gates wrote that book, The Road Ahead, which was a bestseller, yes, the book was wrong. He had to repudiate large portions of the book, and he came out with a second edition because the first edition neglected to talk about stage three, where Microsoft is basically largely invisible. That's why Microsoft has been fighting for its life, and that's why AOL made this big deal with Time Warner because AOL does not have access to cable boxes, and that's going to be the future of internet access: DSL and cable boxes.
 
 [00:15:07] Art Bell:  
 Well, here's a few things that I don't understand. When we all get DSL or better, and there's that kind of bandwidth spread around, right? What happens to television? What happens to radio? What happens to? I mean, we could just go on and on and on and on. But my industry will begin without television and radio. It doesn't need to go through the air anymore. Not not the way it did anyway. Any more? Is yet?
@@ -273,10 +273,10 @@ If you throw sand in the enemy's eyes for a few brief minutes, he's paralyzed, r
 So you could kill a lot of people with a computer.
 
 [00:22:05] Michio Kaku:  
-That's right, and that's why in the future, okay, the opening shots of a war will be fought with computers first to soften up the enemy, to blind them,
+That's right, and that's why in the future, okay, the opening shots of a war will be fought with computers first to soften up the enemy, to blind them, basically.
 
 [00:22:17] Art Bell:  
-Basically. And in fact, Desert Storm was the very brief introduction to that.
+And in fact, Desert Storm was the very brief introduction to that.
 
 [00:22:22] Michio Kaku:  
 That's right.
@@ -1390,10 +1390,22 @@ And this means that we'll have access to more democratic input. So 1984 is not g
 The internet is unstoppable, and that's why 1984, this nightmarish vision of Big Brother, is not going to happen. Like I said, the real problem is Little Brother.
 
 [01:36:34] Art Bell:  
-Yeah, well, I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us, in a kind of a sense.
+Yeah, well, I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us-
+
+[01:36:48] Michio Kaku:  
+No.
+
+[01:36:48] Art Bell:  
+In a kind of a sense.
 
 [01:36:50] Michio Kaku:  
-No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the 20th century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
+No, I don't think so. Think of the highway. You know, the interstate highway system.
+
+[01:36:53] Art Bell:  
+Yes.
+
+[01:36:53] Michio Kaku:  
+That really helped to make America leap into the 20th century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
 
 [01:37:16] Art Bell:  
 The present internet,

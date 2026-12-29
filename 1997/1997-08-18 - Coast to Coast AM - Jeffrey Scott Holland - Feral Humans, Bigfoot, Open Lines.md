@@ -144,7 +144,13 @@ That's kind of an end around move, I think.
 But anyway, we're alive and well, and still kicking it here in Berkeley.
 
 [00:29:07] Art Bell:  
-And when you see Mr. Dunifer, say tell him I said hi.
+Yeah.
+
+[00:29:07] Caller 2 (Paul):  
+And, uh-
+
+[00:29:08] Art Bell:  
+When you see Mr. Dunifer, say tell him I said hi.
 
 [00:29:11] Caller 2 (Paul):  
 Okay, yeah, I just saw him today. He's doing well.
@@ -153,7 +159,7 @@ Okay, yeah, I just saw him today. He's doing well.
 Okay.
 
 [00:29:14] Caller 2 (Paul):  
-As an aside, I really enjoyed the fidget guy.
+Just as an aside, I really enjoyed the fidget guy.
 
 [00:29:21] Art Bell:  
 Yeah, yeah, that was unusual radio. I mean, that's what I like doing. If I wanted to sit here and do what everybody else did, I could do that. I don't. Too boring.
@@ -270,10 +276,10 @@ May I ask you, how long have you been interested in UFOs per se? How long have y
 Well, I had a mild interest about four and a half, five years ago, when I saw one close up and for real. And then I be I began to get an intense interest in anybody who has a very, very close sighting like that. Who does not become very interested is brain dead.
 
 [00:35:58] Caller 3:  
-So you actually saw
+So you actually saw one?
 
 [00:36:00] Art Bell:  
-Yes.
+Oh yes.
 
 [00:36:01] Caller 3:  
 Oh well, we get your show Dreamland on our local affiliate here. We get it on our local station, but we don't get your overnight show. I got to listen long distance for that.

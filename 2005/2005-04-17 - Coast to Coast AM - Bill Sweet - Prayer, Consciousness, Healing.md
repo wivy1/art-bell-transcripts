@@ -486,7 +486,13 @@ Really?
 Oh yes, and science is inadequate to measure spiritual things and things like that, and just anything you can imagine-it's-it's really something. I've lost friends over it, and it's-it's.
 
 [01:01:38] Art Bell:  
-Bill, how was even the immediate area aware enough of what you were doing to take up this effort against it? Well, was it in the press or what?
+Bill, how was even the immediate area aware enough of what you were doing to take up this effort against it?
+
+[01:01:50] Bill Sweet:  
+Well, we-
+
+[01:01:50] Art Bell:  
+Was it-was it in the press or what?
 
 [01:01:52] Bill Sweet:  
 Oh, well, we have quite a few things in the press. In my book, for instance, *A Journey into Prayer*, I have a whole chapter there on our connections to politics. The president of Spindrift was a guy who ran for the Republican candidate as governor of Colorado, and the only thing John Andrews-the only thing they could find bad about him was his connections to a bunch of kooks, so called, that prayed for plants in a laboratory and thought they got results, and they that was the chief thing they picked on him through the whole election, and that got all over the national press. We were in the Washington Post.
@@ -1782,7 +1788,13 @@ Yes.
 Yeah.
 
 [02:39:01] Art Bell:  
-Nevertheless, it is a worthy question. Oh, sure. That particular issue aside, it seemed impossible, and yet they did it. And I wonder if that can be applied to equally amazing things that just seemed the odds were so far against it, and yet a small but relatively determined group had their way.
+Nevertheless, it is a worthy question. I mean-
+
+[02:39:04] Bill Sweet:  
+Oh, sure.
+
+[02:39:05] Art Bell:  
+That-that particular issue aside, it seemed impossible, and yet they did it. And I wonder if that can be applied to equally amazing things that just seemed the odds were so far against it, and yet a small but relatively determined group had their way.
 
 [02:39:27] Bill Sweet:  
 It seems like you can't replicate these things perfectly every time. Now you say you did this six times. This is really remarkable to me. That

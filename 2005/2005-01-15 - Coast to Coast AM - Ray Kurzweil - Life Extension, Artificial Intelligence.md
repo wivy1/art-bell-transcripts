@@ -858,7 +858,13 @@ Groups and ideologies out there who are bent on destruction. So that's a grave c
 Okay, that's but that's, Ray, why I asked you about well, let me ask about, for example, the Chinese. We've got this prohibition right now on stem cell research, and I asked you how damaging it really potentially is. Have you looked at the particular lines that are banned? How much are we losing by these laws against this research?
 
 [01:17:48] Ray Kurzweil:  
-Well, first of all, in my view, these kinds of prohibitions end up being like stones in a stream. The flow of progress just goes around them. Stem cell research itself has continued, despite - it's not actually a ban on stem cells. It's a ban on government funding. It's continued in this country and certainly overseas. And then, stem, embryonic stem cell research is not the only type of cell therapy. And cell therapies itself is only one type of biotechnology. I mean, in our book, Fantastic Voyage, we talk about a dozen different very exciting ideas about biotechnology. Stem cells is one part of one of those ideas, and so that's continuing. So it's not. I mean, I think I'm certainly opposed to the prohibitions and the restrictions, and I think it's important research, and we're learning about gene expression through stem cell research, and I think you will see some changes. In fact, there's some very creative ideas now that actually creates stem cells without, you know, the involvement of embryos, which will get around the ethical issues.
+Well, first of all, in my view, these kinds of prohibitions end up being like stones in a stream. The flow of progress just goes around them. Stem cell research itself has continued, despite - it's not actually a ban on stem cells. It's a ban on government funding. It's continued in this country and certainly overseas. And then, stem, embryonic stem cell research is not the only type of cell therapy. And cell therapies itself is only one type of biotechnology. I mean, in our book, Fantastic Voyage, we talk about a dozen different very exciting ideas about biotechnology. Stem cells is one part of one of those ideas, and -
+
+[01:18:29] Art Bell:  
+So how -
+
+[01:18:29] Ray Kurzweil:  
+That's continuing. So it's not - I mean, I think I'm certainly opposed to the prohibitions and the restrictions, and I think it's important research, and we're learning about gene expression through stem cell research, and I think you will see some changes. In fact, there's some very creative ideas now that actually creates stem cells without, you know, the involvement of embryos, which will get around the ethical issues.
 
 [01:18:56] Art Bell:  
 Oh.
@@ -1740,10 +1746,10 @@ Boy.
 There's actually a lot more we can do already right now with today's knowledge. This is what we call Bridge One in Fantastic Voyage, to really dramatically slow down these disease and aging processes. Very few people really need to get a heart attack. You can, we can avoid the vast majority of these degenerative diseases, you know, through nutrition, through a sensible supplement program, exercise, and so on. And we describe that in a lot of detail in the book.
 
 [02:37:27] Art Bell:  
-All right, a lot of people want to speak. So, east of the Rockies, you're on the air with Ray Kurzweil.
+All right, a lot of people want to speak. So, east of the Rockies, you're on the air with Ray Kurzweil. Hi.
 
-[02:37:31] Caller 14 (Keith):  
-Hi. Oh yes, hello, Art.
+[02:37:32] Caller 14 (Keith):  
+Oh yes, hello, Art.
 
 [02:37:34] Art Bell:  
 Hi. Turn your radio off, please.

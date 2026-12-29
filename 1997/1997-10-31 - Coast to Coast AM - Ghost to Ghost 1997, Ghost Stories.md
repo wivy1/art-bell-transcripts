@@ -280,7 +280,13 @@ I mean, Eric. They would be looking down at you, saying, "Eric, we gave you ever
 Oh yeah,
 
 [00:41:15] Art Bell:  
-And at any rate, the original sacrifice. Yeah, that's right. So none of that was true.
+And at any rate, the-
+
+[00:41:16] Caller 4 (Eric):  
+Ritual sacrifice.
+
+[00:41:18] Art Bell:  
+Yeah, that's right. So none of that was true.
 
 [00:41:19] Caller 4 (Eric):  
 No, none of that, none of that. But I came home and I found that they had gone into the basement. Now this was a big, you know, long apartment building, you know, two blocks long. It was a zigzag architecture, sort of like an L shape pattern.
@@ -427,7 +433,13 @@ No, he went in an airplane crash.
 Okay.
 
 [00:46:36] Caller 5 (Lady of Knik):  
-And they didn't find his body till I was like six months old. Right. And my auntie, who's was very psychic, it's on my mother's side of the bloodline. That's their problem. And there was this pair of wooden shoes that he had brought back from when he was in the military, and he gave them to my auntie, and she had them in this like a china closet where my uncle had gone all over the world and collected all these things, and I always wanted them wooden shoes. And she passed over, and the shoes came to me, and I had them. I lived in this apartment, and there was a television set that had not worked in years. And I went and had a bedspread put over it, and I had this big mirror to where you kind of see yourself laying on the bed. Like I said, I wasn't living right back in them days.
+And they didn't find his body till I was like six months old.
+
+[00:46:38] Art Bell:  
+Right.
+
+[00:46:39] Caller 5 (Lady of Knik):  
+And my auntie, who's was very psychic, it's on my mother's side of the bloodline. That's their problem. And there was this pair of wooden shoes that he had brought back from when he was in the military, and he gave them to my auntie, and she had them in this like a china closet where my uncle had gone all over the world and collected all these things, and I always wanted them wooden shoes. And she passed over, and the shoes came to me, and I had them. I lived in this apartment, and there was a television set that had not worked in years. And I went and had a bedspread put over it, and I had this big mirror to where you kind of see yourself laying on the bed. Like I said, I wasn't living right back in them days.
 
 [00:47:29] Art Bell:  
 There's nothing wrong with.
@@ -853,7 +865,19 @@ And you know, me being just back from Vietnam, I grabbed my .45 from underneath 
 We must hurry now. We're coming up.
 
 [01:22:25] Caller 9 (Fred):  
-Okay. Yeah, the whole room got really, really dark. The whole room got really, really dark, and all of a sudden, I started a pressure pushing on my body. Great. I mean, pushing me into the mattress like it was almost I couldn't, I could not breathe. Right. And I got, I'll tell you what, I got the hell out of that room. I have never been back in that room. I will not sleep in that room. My when my mother was still married, her son-in-law and wife come over and stayed at our house because they were living in the other house. And he confirmed something in the house. This guy was a CIA analyst. I mean, we're talking, you know, black suit guy. And after my mother, her sister died.
+Okay. Yeah, the whole room got really, really dark. The whole room got really, really dark, and all of a sudden, I started a pressure pushing on my body.
+
+[01:22:37] Art Bell:  
+Great.
+
+[01:22:37] Caller 9 (Fred):  
+I mean, pushing me into the mattress like it was almost I couldn't, I could not breathe.
+
+[01:22:41] Art Bell:  
+Right.
+
+[01:22:43] Caller 9 (Fred):  
+And I got, I'll tell you what, I got the hell out of that room. I have never been back in that room. I will not sleep in that room. My when my mother was still married, her son-in-law and wife come over and stayed at our house because they were living in the other house. And he confirmed something in the house. This guy was a CIA analyst. I mean, we're talking, you know, black suit guy. And after my mother, her sister died.
 
 [01:23:13] Art Bell:  
 About 10 seconds.
@@ -1969,10 +1993,10 @@ Yeah, I probably wouldn't be. I probably wouldn't be able to tell you about it.
 I'd be dead. I appreciate the story. Thank you.
 
 [03:10:16] Caller 21 (Carrie):  
-Thank you.
+You bet. Thank you.
 
 [03:10:16] Art Bell:  
-Say, Carrie. Oh, yes, that's pretty good. Give me a sign. How many of you have ever asked for a sign, you know, from up there or even down there, and received one? I've counted quite a few people already who appear to have. So this of course would come under the category of being careful what you wish for. First-time caller line, you're on the air.
+Take care. Oh, yes, that's pretty good. Give me a sign. How many of you have ever asked for a sign, you know, from up there or even down there, and received one? I've counted quite a few people already who appear to have. So this of course would come under the category of being careful what you wish for. First-time caller line, you're on the air.
 
 [03:10:41] Caller 22:  
 Hi, Art. This story starts when I'm about four years old. My father had taken me to visit my grandfather, who lived in the woods. My aunt, who was young then, was home from college visiting, and my grandfather lived in a two-story clapboard house, hand-built. There was an old wood stove in the kitchen. There was only two rooms in the first floor: kitchen and a living room. And in the living room was a coal stove. And I can remember that was the first basic recollection I have of my dad's dad and my aunt. And she was home from college. She had a pair of shoe skates, and they thought it'd be really kind of neat to put those on me, and being four years old, push me around and such. And I didn't know what they were doing. They were putting them on, and I started to cry, and it got kind of turned ugly at that point. And they just looked at me and said, "Well, look, put him down. Let him sit on the couch right here, and we'll go outside when he calms down. We'll come back in and push him around." So they walked outside, and I was sitting there sobbing. You know how a little kid just kind of tear yourself a little bit there. And now my grandfather's house. The ceiling was about seven feet high in this old home, and there was the old paper wallpaper stripes and flowers and things. And he had an old closet that really didn't have a door, but a curtain on it. And as I was sitting there trying to get these skates off, this curtain opened, and an old woman walked out. And she was dressed very nicely. She had her hair up in the buns on the side of each of her head, and she had a little brooch on her. I had no idea who this woman was. She came out, and she never said a word to me. She smiled at me, and she helped me off with the skates, and she put my shoes on and tied them. And she tickled me under the chin and made a cooing sound. And you know, I can't tell you how long this all lasted, but I can remember hearing my dad and saying, "Well, he sounds like he's quieted down. Let's go back inside." Well, at that point, the old woman walked back towards the closet, pulled the curtain up, walked in, and before she let it fall, she looked at me, smiled, and let it go. Boy, I was over there in a flash, opened it up, and there was nothing in there-just nothing. My grandpa had a couple of suits and things, and that was it. Well, they came in and said, "Hey, how did you get the skates off?" And I started crying again. And I said, this lady came out, and I described who it was. And my grandfather said, it's grandma. And I said, no, it's not, because the only grandma I knew was my mom's mom.
@@ -2923,7 +2947,13 @@ They're nice and creepy. I know.
 Yes.
 
 [04:38:07] Caller 35 (Ron):  
-I've got the candle lit. The lights are out, and I'm reminiscing about 20 years ago when I lived in an apartment. My name is Ron. I live in San Rafael, just north of the city. Right. And for a long time, I lived in this apartment for eight years, and eventually my girlfriend moved in. We got married, and that was the last three years. Now I had a waterbed. I was in sales. I'd come home in the afternoon before going back to the office. I'd lay down to take a nap, and there'd be a tugging on my body. Sometimes I would have that pressing sensation.
+I've got the candle lit. The lights are out, and I'm reminiscing about 20 years ago when I lived in an apartment. My name is Ron. I live in San Rafael, just north of the city.
+
+[04:38:17] Art Bell:  
+Right.
+
+[04:38:18] Caller 35 (Ron):  
+And for a long time, I lived in this apartment for eight years, and eventually my girlfriend moved in. We got married, and that was the last three years. Now I had a waterbed. I was in sales. I'd come home in the afternoon before going back to the office. I'd lay down to take a nap, and there'd be a tugging on my body. Sometimes I would have that pressing sensation.
 
 [04:38:40] Art Bell:  
 Yes.

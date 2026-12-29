@@ -824,7 +824,7 @@ Right.
 And the other is psychological,
 
 [01:15:48] Daniel Pinchbeck:  
-Right, and just habitual. I mean, it's the whole lives become based on getting the drug.
+Right, and just habitual. I mean, it's the pa- you know, people's whole lives become based on getting the drug, you know.
 
 [01:15:53] Art Bell:  
 Yes, oh yes, yes, yes.

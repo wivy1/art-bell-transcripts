@@ -425,7 +425,19 @@ Okay. Number two, a heartfelt piece of my soul has fallen out of me since this t
 Okay, don't read to me.
 
 [00:27:47] Caller 9 (Ricardo):  
-Yeah, this is from Nostradamus. Right, a real one. Right. So I wanted to see what we can get out of Ed Dames if we're not on the internet right now because it's all crashed as far as what we could be concerned with, what we could have heard if we were allowed to. So I would wish that you could possibly make an effort to warn people for 5, 10 minutes, and then give us a chance out here. We're not children, and we're not Michael Dukakis who's afraid of doing something. His legions.
+Yeah, this is from Nostradamus.
+
+[00:27:49] Art Bell:  
+Right.
+
+[00:27:49] Caller 9 (Ricardo):  
+A real one.
+
+[00:27:51] Art Bell:  
+Right.
+
+[00:27:51] Caller 9 (Ricardo):  
+So I wanted to see what we can get out of Ed Dames if we're not on the internet right now because it's all crashed as far as what we could be concerned with, what we could have heard if we were allowed to. So I would wish that you could possibly make an effort to warn people for 5, 10 minutes, and then give us a chance out here. We're not children, and we're not Michael Dukakis who's afraid of doing something. His legions.
 
 [00:28:16] Art Bell:  
 All right. Well, the information is up there for you now. It's not crashed. It's up there under what's new. So take a look if you wish. And yes, I realize you're not children. First-time caller line, you're on the air. Hello.
@@ -1367,7 +1379,13 @@ This looks like a design, and then it's got two towers that are both about 60 st
 Yeah, does yeah, it does actually. All right, Sean, back to the sun, which is turning backflips right now, and the market and the relationship, and everybody's going to want to get your prediction on where the market is going. Nowhere good at the moment. It was fourteen something or another the other day. It's probably still languishing somewhere down there.
 
 [02:01:45] Sean David Morton:  
-Closing today was the Dow Jones Industrial Average was 8,847.80. The Nasdaq was 1,498.80. There you go. Oh gosh, all I can tell you is that in going on eight years or so and publishing this newsletter and being single handedly coming on your show over and over and over again and being single handedly and let me pat myself on the head a little bit here, probably the most successful predictor of the various trends of the markets of specific stocks of where the markets was going to go.
+Closing today was the Dow Jones Industrial Average was 8,847.80. The Nasdaq was 1,498.80.
+
+[02:01:51] Art Bell:  
+Yeah. There you go.
+
+[02:01:54] Sean David Morton:  
+Oh gosh, all I can tell you is that in going on eight years or so and publishing this newsletter and being single handedly coming on your show over and over and over again and being single handedly and let me pat myself on the head a little bit here, probably the most successful predictor of the various trends of the markets of specific stocks of where the markets was going to go.
 
 [02:02:14] Art Bell:  
 Absolutely, no question about it.
@@ -1644,7 +1662,13 @@ Yes,
 I'm not a person that believes in psychic awareness that much. But during that, I was just reading, and one of those sleeping spells, I had like a vision that my whole place where I was at shook up. And when I woke up from that dream, I said something's going to happen to this country that's going to really trouble it, the whole nation. My question to you, Sean: If people are receiving like these visions, like the past person that talked to you, any way that, like by remote viewing, can we foretell like something that like you were telling, like in California? Because my own belief is that the that Islamic are trying to really tremble the nation of America by striking those symbols which signify very much for Americans to put them in terror. Any way, like now, which citizen can say, God, I just dreamt this too vivid. Who can I contact?
 
 [02:21:19] Sean David Morton:  
-Well, it's actually it's once again as I was explaining way earlier in the show, the emotion is what will hit you first, and sometimes it's much more difficult to see the actual vision of an event happening. Like my seeing, you know, I mean, I predicted every aspect of this with the exception of saying yes, two planes are going to smash into these particular buildings. Right. But by seeing the white cloud, by seeing the panic, by seeing the evacuation of the city, by seeing what looked like a fireball in sky, you get bits and pieces and elements of it, and I can't even tell you how many people on the email from New York were writing me saying I can't sleep, I can't eat, I'm nervous, I'm crying, I'm breaking out, I don't know why, because they're getting hit with, in backwards in time, if you will, the emotional shockwave. Like I said, like a rock.
+Well, it's actually it's once again as I was explaining way earlier in the show, the emotion is what will hit you first, and sometimes it's much more difficult to see the actual vision of an event happening. Like my seeing, you know, I mean, I predicted every aspect of this with the exception of saying yes, two planes are going to smash into these particular buildings.
+
+[02:21:39] Art Bell:  
+Right.
+
+[02:21:40] Sean David Morton:  
+But by seeing the white cloud, by seeing the panic, by seeing the evacuation of the city, by seeing what looked like a fireball in sky, you get bits and pieces and elements of it, and I can't even tell you how many people on the email from New York were writing me saying I can't sleep, I can't eat, I'm nervous, I'm crying, I'm breaking out, I don't know why, because they're getting hit with, in backwards in time, if you will, the emotional shockwave. Like I said, like a rock.
 
 [02:22:04] Art Bell:  
 And I had a lot of that too, tons of it.

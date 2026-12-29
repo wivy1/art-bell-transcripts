@@ -1166,7 +1166,7 @@ Nichiren Shoshu Soka Gakkai.
 That's correct.
 
 [01:22:52] Art Bell:  
-Namjoong and Geckyo. Yes. Yes. Well, I lived in Japan for a decade.
+Nam-myoho-renge-kyo. Yes. Yes. Well, I lived in Japan for a decade.
 
 [01:22:56] Unknown Speaker 11:  
 Oh,

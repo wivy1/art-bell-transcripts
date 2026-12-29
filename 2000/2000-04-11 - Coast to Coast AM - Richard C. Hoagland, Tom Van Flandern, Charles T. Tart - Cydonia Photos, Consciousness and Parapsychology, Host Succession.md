@@ -902,7 +902,19 @@ Yeah. Then if they said the next person was depressed, well, you just start gett
 Yeah, but I don't see that we can even reasonably get to those until we understand the normal state of consciousness, and I'm really struggling to do that. And I know you are too. And you said you can't really explain it, but there's got to be the dream one was good, but there's got to be another way of identifying consciousness.
 
 [01:23:16] Charles T. Tart:  
-Now you've put your finger on it, Art, because you know for years I studied various altered states of consciousness, like hypnosis or meditation, and I did it like most people did, sort of assuming I knew what normal consciousness was all about. So I was going to see how these things were different. Right. But the more I've gone along, the more I've realized we think we know a lot about ordinary consciousness, but we don't. We don't. There's all sorts of stuff we don't know, including the fact that one person's ordinary state of consciousness may be really different inside from another's, but because they talk the same and share some values, they think it's alike. You know, if you could telepathically suddenly really sense the pattern of somebody else's mind that was supposedly in their ordinary state of consciousness, you might think, Wow, that is so far out! How can a mind work like that? And they might think that about yours or mine or any of our listeners. But we normally cover up all these immense differences. That's hard on people sometimes too, because we get ideas of what a normal mind should be like, and ours isn't like that. Then we begin to worry that there's something wrong with us.
+Now you've put your finger on it, Art, because you know for years I studied various altered states of consciousness, like hypnosis or meditation, and I did it like most people did, sort of assuming I knew what normal consciousness was all about. So I was going to see how these things were different.
+
+[01:23:31] Art Bell:  
+Right.
+
+[01:23:31] Charles T. Tart:  
+But the more I've gone along, the more I've realized we think we know a lot about ordinary consciousness, but we don't.
+
+[01:23:38] Art Bell:  
+But we don't.
+
+[01:23:39] Charles T. Tart:  
+There's all sorts of stuff we don't know, including the fact that one person's ordinary state of consciousness may be really different inside from another's, but because they talk the same and share some values, they think it's alike. You know, if you could telepathically suddenly really sense the pattern of somebody else's mind that was supposedly in their ordinary state of consciousness, you might think, Wow, that is so far out! How can a mind work like that? And they might think that about yours or mine or any of our listeners. But we normally cover up all these immense differences. That's hard on people sometimes too, because we get ideas of what a normal mind should be like, and ours isn't like that. Then we begin to worry that there's something wrong with us.
 
 [01:24:23] Art Bell:  
 Well, we don't really even know. For example, Professor, I don't know that what you are feeling right now in your present state of consciousness has very much relationship at all to what I'm feeling.
@@ -1385,7 +1397,13 @@ Well, my assessment is there are two big factors leading to that. One is simply 
 Well, to me though, it's got to be more of a threat even for a law to be passed. For example, the government, in quotes, you know, this monolith thing we have, is somehow aware that somebody who is in an altered state of consciousness is going to see through their bullcrap easier, and that's a danger to them, and they're one's best law. So, how about that?
 
 [02:03:44] Charles T. Tart:  
-Well, you know, I got initially exposed to psychedelic drugs in the research back when it was legal in the early '60s. Right. Then it overnight it became illegal, and most of, I thought at that time was the reason was that too many sons and daughters of influential people were suddenly questioning their parents' values, and thus the establishment values.
+Well, you know, I got initially exposed to psychedelic drugs in the research back when it was legal in the early '60s.
+
+[02:03:49] Art Bell:  
+Right.
+
+[02:03:50] Charles T. Tart:  
+Then it overnight it became illegal, and most of, I thought at that time was the reason was that too many sons and daughters of influential people were suddenly questioning their parents' values, and thus the establishment values.
 
 [02:04:02] Art Bell:  
 The whole paradigm.
@@ -1499,7 +1517,13 @@ You'll rip it out of my cold dead hand.
 They will be dead someday.
 
 [02:17:48] Art Bell:  
-Yeah, that's right. And then you have. Well, right. I know. I exactly, of course, understand what you're saying.
+Yeah, that's right. And then you'd have-
+
+[02:17:49] Charles T. Tart:  
+That's right.
+
+[02:17:50] Art Bell:  
+Well, right. I know. I exactly, of course, understand what you're saying.
 
 [02:17:55] Charles T. Tart:  
 Yeah. I mean, think of it. If materialism is completely right, then why should we be nice to each other? I mean, you know, my if my mind.
@@ -2696,7 +2720,13 @@ Well, hypnosis is absolutely an altered state. There's no question about that. S
 Yeah, and you've actually asked a question that doesn't have a good answer. If the question's been asked for a long time. If you there are standardized ways of measuring how susceptible a person is to hypnosis, I think of it as sort of measuring their hypnotic talent level, and a person's talent level is usually fairly stable. But there's big differences. There's about 5% of the population, for instance, that is totally unresponsive to hypnosis. I'm one of them. And there's another 20% who are extremely good at this sort of thing, and everybody's sort of in between on a normal distribution. But as to why some people are more hypnotizable, all the usual measures of personality don't correlate at all with it. It's got nothing to do with intelligence or neuroticism or gullibility or anything. The one thing that's tended to correlate with it is if you have tremendous imaginative involvement in life. If you had imaginary playmates, for instance, if you have an extremely vivid imagination, life now, you probably respond pretty well to hypnosis.
 
 [04:15:39] Art Bell:  
-Doctor, I used to hypnotize. I was quite good at it, actually. Hypnotized quite a number of people, and I have never been hypnotized, and I cannot be hypnotized. And there have been some pretty good people that have tried, and I've really made an effort. I have a busy mind. Yeah. That is, I'm a total control freak, no question about it. And-
+Doctor, I used to hypnotize. I was quite good at it, actually. Hypnotized quite a number of people, and I have never been hypnotized, and I cannot be hypnotized. And there have been some pretty good people that have tried, and I've really made an effort. I have a busy mind.
+
+[04:15:58] Charles T. Tart:  
+Yeah.
+
+[04:15:58] Art Bell:  
+That is, I'm a total control freak, no question about it. And-
 
 [04:16:03] Charles T. Tart:  
 Resonate.

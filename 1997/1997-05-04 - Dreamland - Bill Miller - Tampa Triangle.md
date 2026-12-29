@@ -1380,13 +1380,16 @@ Yeah. I got a quicky little story, Captain Miller probably might have heard of. 
 Oh yeah. Yes. All right. Instant combustion, indeed.
 
 [01:19:21] Caller 12:  
-Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99% biodegradable ingredients. When it was ignited, it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them. So they got me to thinking. You know, think about it for a second.
+Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99% biodegradable ingredients. When it was ignited, it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them.
 
-[01:19:52] Art Bell:  
-That's all right.
+[01:19:48] Art Bell:  
+Huh.
+
+[01:19:48] Caller 12:  
+So they got me to thinking. You know, think about it for a second. That's-
 
 [01:19:54] Art Bell:  
-Well, it might be a spontaneous human combustion is actually the phrase, but it occurs apparently instantly. Captain, in the story you told us, was there any way to know how quickly that person immolated?
+All right. Well, it might be. Spontaneous human combustion is actually the phrase, but it occurs apparently instantly. Captain, in the story you told us, was there any way to know how quickly that person immolated?
 
 [01:20:13] Bill Miller:  
 Well, she went to bed about. She was last seen, I believe, around 9:30 or 10 o'clock that night, maybe a little bit later by her son, who gave her a sleeping pill, and then she was discovered the next morning around 6:30, I believe, 6:30 in the morning. So, interestingly enough, librarians are one of my favorite sources of information, and there's a librarian in St. Petersburg who told me about a second case of spontaneous human combustion. I looked it up in the files, and sure enough, there was another woman that spontaneously human-combusted in St. Petersburg in 1968, the same night that Janis Joplin was ripping up the stage in Tampa and getting arrested for swearing at the cops. This woman spontaneously human-combusted. So that was kind of interesting.

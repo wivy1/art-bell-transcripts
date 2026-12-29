@@ -432,8 +432,14 @@ That is amazing. Actually, I heard someone say, or I read, that anesthesiologist
 [00:56:15] Stuart Hameroff:  
 Well, that's true.
 
+[00:56:15] Art Bell:  
+Tru-
+
+[00:56:16] Stuart Hameroff:  
+That-
+
 [00:56:16] Art Bell:  
-That it is true?
+It is true?
 
 [00:56:17] Stuart Hameroff:  
 That is true. And I just actually, I just published a paper in the journal Anesthesiology, the leading scientific journal in the field, on the molecular mechanisms of anesthetic gases. My article was entitled "The Entwined Mysteries of Anesthesia and Consciousness: Is There a Common Underlying Mechanism?" And it's because these gases float into these pockets and act. They don't form chemical bonds. All other drugs form chemical bonds. They form only very weak quantum forces. They're called London forces, but they're between neutral, uncharged molecules, and they're very delicate, and yet they're perfectly spaced and like a lattice configuration throughout the brain, so they can act collectively. So the anesthetic gases affect only these. Seem to at least my argument is affect only these the quantum processes that are normally occurring in these sites throughout the brain that are responsible for consciousness. In other words, consciousness is produced by quantum processes.
@@ -501,8 +507,11 @@ Oh, that's fascinating! Absolutely fascinating. All right. Computers now. Comput
 [01:06:45] Stuart Hameroff:  
 Well, I think if a computer could possibly be conscious someday, it would have to be a specific type of quantum computer, not a classical computer. But let me just talk about classical computers for a moment, because many you know AI, artificial intelligence, computer scientists, technology people believe that computers will eventually, inevitably, attain the capacity and function of the human brain, and will therefore become conscious. And that you know Moore's law that the computer computing power doubles you know per area every year and a half or so has held true, and they project that out and then make a estimate of the brain computational power, based on neurons as the fundamental unit, and if you extrapolate those two lines, they meet. I don't know, 2030 or something like that. So, that is the proposed point at which computers will become equivalent to the brain, therefore consciousness. And Ray Kurzweil calls this the singularity, and this made kind of a big deal about it. I personally think it's a bunch of -
 
+[01:07:51] Art Bell:  
+Baloney.
+
 [01:07:52] Stuart Hameroff:  
-baloney.
+Baloney, yeah.
 
 [01:07:52] Art Bell:  
 All right. So wait a minute. You're saying that based on Moore's law, if it doesn't break down before 2030, and we continue to double between now and 2030, at 2030, there would be an equivalency between the human brain and even the computers we have today in 2030.
@@ -1066,13 +1075,19 @@ In other words, yes.
 Yeah.
 
 [02:22:57] Art Bell:  
-Okay. Wildcard line, you're on the air with Dr. Stuart Hameroff.
+Okay. Wildcard line, you're on the air with Dr. Stuart Hameroff. Hi.
 
 [02:23:02] Stuart Hameroff:  
-Let me just add one thing. Excuse me, but that's just the see the opposite of what anesthetic gases do. They stop the quantum process.
+Let me just add one thing. Excuse me, but -
+
+[02:23:03] Art Bell:  
+Yes.
+
+[02:23:03] Stuart Hameroff:  
+That's just the - see, the opposite of what anesthetic gases do. They stop the quantum processes.
 
 [02:23:08] Art Bell:  
-Yeah, no, I've got it. Okay, go ahead, caller.
+Yeah. Yeah, no, I've got it. Okay, go ahead, caller.
 
 [02:23:11] Caller 15 (Robert):  
 Yeah, yeah, it's Robert from Sun Valley, California. Hi, doctor. How are you doing?
@@ -1081,13 +1096,7 @@ Yeah, yeah, it's Robert from Sun Valley, California. Hi, doctor. How are you doi
 Good. How are you doing?
 
 [02:23:15] Caller 15 (Robert):  
-Very good. Very good.
-
-[02:23:16] Stuart Hameroff:  
-Thank you.
-
-[02:23:17] Caller 15 (Robert):  
-Yeah, I spoke to Art a while back and introduced him to the idea of quicker than the speed of light. I think you'll remember when I brought up the fact that there was an experiment done in Soviet Union with a EEG connected up to a mother of a child and separated the child and the mother for thousands of miles away, and then they introduced pain into the child and the mother read the pain through the EEG at a distance of thousands of miles away. And not only that, they said that they actually got a reading before it actually happened. Now this, they're saying that this is now a theory that they're proving that the psychic phenomenon is real and that the mother knew. And this happens with animals as well. They've done this with animals as well, where they separated the you know the mother and then the small child. I think they used a rabbit.
+Very good. Very good. Thank you. Yeah, I spoke to Art a while back and introduced him to the idea of quicker than the speed of light. I think you'll remember when I brought up the fact that there was an experiment done in Soviet Union with a EEG connected up to a mother of a child and separated the child and the mother for thousands of miles away, and then they introduced pain into the child and the mother read the pain through the EEG at a distance of thousands of miles away. And not only that, they said that they actually got a reading before it actually happened. Now this, they're saying that this is now a theory that they're proving that the psychic phenomenon is real and that the mother knew. And this happens with animals as well. They've done this with animals as well, where they separated the you know the mother and then the small child. I think they used a rabbit.
 
 [02:24:05] Art Bell:  
 Yeah, but I believe there has to be for this quantum thing to work. There has to be an original connection, an original closeness, and then the separation doesn't matter.

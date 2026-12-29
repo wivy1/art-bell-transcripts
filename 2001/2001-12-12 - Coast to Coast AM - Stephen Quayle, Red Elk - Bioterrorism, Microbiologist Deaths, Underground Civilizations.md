@@ -547,8 +547,8 @@ Yes. Spiritually, it's much, much more easier. They're so vast that.
 [00:46:13] Art Bell:  
 But you can go either way, spiritually or physically.
 
-[00:46:16] Red Elk:  
-Certainly, yeah. There are certain openings all over our planet, and the tunnels, the ones that concern we on the surface, are roughly three deep, and then between the.
+[00:46:15] Red Elk:  
+Oh, yes. Oh, certainly, yeah. There are certain openings all over our planet, and the tunnels, the ones that concern we on the surface, are roughly three deep, and then between the.
 
 [00:46:35] Art Bell:  
 What do you mean three deep?
@@ -623,10 +623,10 @@ Okay.
 The planet that could live in this, they couldn't exist. There are other planets that are like the ball in our earth, that people do live. They don't look like us, but they can live in that environment. But they're not here.
 
 [00:48:53] Art Bell:  
-They're not here.
+They're not here. All right.
 
 [00:48:54] Red Elk:  
-So it's we call the ball number one, all right. And then there's number two. This is something that some Indians will shy away from, but I know better. And number two is Lucifer's headquarters. This is his place of encampment, and then.
+So it- we're called the ball number one, all right? And then there's number two. This is something that some Indians will shy away from, but I know better. And number two is Lucifer's headquarters. This is his place of encampment, and then.
 
 [00:49:21] Art Bell:  
 Okay, now I really want to get this straight. The very center is fire, molten everything, just hot beyond any biological organism's ability to live in.
@@ -653,7 +653,13 @@ All right, and then surrounding that number two, the next level you're saying is
 This is correct, and he is originator of a few of these tunnels.
 
 [00:50:11] Art Bell:  
-Well, I guess yeah. I guess the Christians might not have such a hard time believing it. You know, it was cast down, way down, and we've always traditionally Christian. The Christian world thinks of a hell within a burning hell within the center of the world, and it's kind of what you're talking about.
+Well, I guess-
+
+[00:50:15] Red Elk:  
+I know. I know it's hard to believe.
+
+[00:50:17] Art Bell:  
+Yeah, I guess the Christians might not have such a hard time believing it. You know, it was cast down, way down, and we've always traditionally Christian. The Christian world thinks of a hell within a burning hell within the center of the world, and it's kind of what you're talking about.
 
 [00:50:40] Red Elk:  
 Kinda, yeah. Hell is also a little bit different, but this is another story. Then the ceiling of Lucifer's area.
@@ -1031,7 +1037,7 @@ Well, I will, but I mean, wouldn't that be virtually the largest of the worlds o
 Correct.
 
 [01:09:59] Art Bell:  
-Okay. Okay. So it would. It seems to me, from our point of view, be the most habitable of the levels below the surface. Why would it be barely inhabited?
+Okay. Okay. So it would, it seems to me, to me, from our point of view, be the most habitable of the levels below the surface. Why would it be barely inhabited?
 
 [01:10:14] Red Elk:  
 That's what I've been trying to explain.

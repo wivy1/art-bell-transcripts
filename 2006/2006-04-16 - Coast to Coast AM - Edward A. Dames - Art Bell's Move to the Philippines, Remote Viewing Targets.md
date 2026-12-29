@@ -1172,7 +1172,7 @@ Yeah, and that circle will appear in northern Alberta near the British Columbia 
 And you're saying this will be the next North American circle?
 
 [01:22:37] Edward A. Dames:  
-Yes, the next non-man made circle.
+Yes, the next-the next non-man made circle.
 
 [01:22:41] Art Bell:  
 Okay.
@@ -1301,7 +1301,13 @@ Motivations. I mean, are they are for example, are they individually intellectua
 There, the only other thing I understand, but I don't. I don't know. They could just as easily be bionic creatures created by others. We haven't researched it. We have not looked really into that. I think it would be what we wanted to do was actually have a tête-à-tête with them, meet them, and have them tell us what they are. Because I would rather do that than try to research remote viewing. is difficult. It's hard work. It's a lot easier to sit down, you know, and tap them on the shoulder and say, "Okay, we could see that you would land here or you'd be here." Tell us about yourself. So here's what one thing we do know, however, their brain structure is extremely different than ours, to the point where, and I think I've mentioned this before. Remember in Whitley Strieber's original book, Communion, where he says that he was in a sort of a catatonic state, and this bug-eyed creature was looking at him. He perceived it to be possibly female, and he was frozen in terror. Yes. And the question was, he asked some questions. Well, these things are not necessarily masochistic. The way their brain is structured, they don't have a bicameral brain. It's a solid unit, and their emotional system is very, very different. It takes them approximately six seconds to process our emotions to see that they're frightening us. So while you think you're getting this blank stare, actually I don't think they have eyelids. That you're getting this stare, and you think that their purpose, they don't care about you.
 
 [01:29:58] Art Bell:  
-Instead, they've not yet digested what it is that's coming from you. Okay, that's interesting.
+Instead, they're-they've not yet digested what it is
+
+[01:30:03] Edward A. Dames:  
+Correct. They haven't integrated-
+
+[01:30:03] Art Bell:  
+that's coming from you. Okay, that's interesting.
 
 [01:30:05] Edward A. Dames:  
 They haven't integrated the emotion. It takes them that long before they back out and they realize they've scared you. They're very, very physiologically different than we are. Whether or not they are created bionic beings or created in a test tube by another race, their progenitors or whatever, I don't know.
@@ -2006,10 +2012,22 @@ I seem to recall Ed.
 Yeah, we're talking about a mutation of Claviceps purpurea, which the royal fungus. That's how it translates into Latin, the royal fungus. There's a mutation that occurs there, and that is a remote viewers have looked over the horizon and seen that as an extremely damaging fungi, and that it floats over on trade winds to South America, and it moves up, it up up the up the into North America eventually, and ravages wheat crops.
 
 [02:03:13] Art Bell:  
-Just like the killer bees, just like the killer bees,
+Just like the killer bees.
+
+[02:03:13] Edward A. Dames:  
+As it is right now.
+
+[02:03:14] Art Bell:  
+Just like the killer bees.
 
 [02:03:17] Edward A. Dames:  
-Faster, much faster. Yeah, because the killer bees are not carried on the wind, and they need a lot more life support than a fungi spores, fungal spores.
+Faster, much faster. Yeah, because the killer bees are not carried on the wind, and they need-they need a lot more life support than a fungi-
+
+[02:03:27] Art Bell:  
+Mm-hmm.
+
+[02:03:28] Edward A. Dames:  
+Spores, fungal spores.
 
 [02:03:29] Art Bell:  
 All right. Well, he thinks you've got a hit there. Would you agree with that, Ed?

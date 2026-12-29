@@ -524,7 +524,13 @@ Could it be the shock that the public, that the church needs?
 It could be, and that is one reason why it's not published and why it's sunk into a limbo, out of which it's not going to come easily. It would be a shock. There's no doubt about that. It would affect people in different ways, though, Art. Some people would, on being told that this was authentically the third secret of Fatima, they would get extremely angry.
 
 [01:01:16] Art Bell:  
-Oh, I understand. Believe me, extremely angry. Oh, believe me, I understand, Father. Stand by, and we'll get back to you after the bottom of the hour break. If anybody has it out there, and I know you do, I would appreciate your emailing it to me. Post haste, right away, because what I would like to do is read it on the air and see if Father Martin would have comment on it. It might be a way of getting comment on it or verifying it. If I actually had it in my hand. So if you have it out there, please send it to me. In the meantime, when we come back, I will ask Father Martin as much as we're able to about the third secret. It certainly would be a shock. I'm Art Bell. This is Coast to Coast AM.
+Oh, I understand. Believe me, I-
+
+[01:01:18] Malachi Martin:  
+Very angry.
+
+[01:01:19] Art Bell:  
+Oh, believe me, I understand, Father. Stand by, and we'll get back to you after the bottom of the hour break. If anybody has it out there, and I know you do, I would appreciate your emailing it to me. Post haste, right away, because what I would like to do is read it on the air and see if Father Martin would have comment on it. It might be a way of getting comment on it or verifying it. If I actually had it in my hand. So if you have it out there, please send it to me. In the meantime, when we come back, I will ask Father Martin as much as we're able to about the third secret. It certainly would be a shock. I'm Art Bell. This is Coast to Coast AM.
 
 [01:02:16] Ross Mitchell:  
 To Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1281,7 +1287,13 @@ Yeah. Well, you, Timothy, you know as well as I do that all Greek Orthodox and a
 Well, that's not the Pope claimed. I think it was in 1962 where the Pope lifted the anathema against the Orthodox and proclaimed them. Well, actually, I think it's this Pope who claimed them as the other lung of the you know the two lung theory. Have you ever heard of that?
 
 [01:58:14] Malachi Martin:  
-I have, Timothy, but that's very nice language. Right. When you get down to theological fact, in fact, though, the Patriarch of Moscow and the Patriarch of Constantinople are both heretics and schismatics, and unless they return union with Rome, they will not go to heaven.
+I have, Timothy, but that's very nice language.
+
+[01:58:17] Caller 5 (Timothy):  
+Right.
+
+[01:58:17] Malachi Martin:  
+When you get down to theological fact, in fact, though, the Patriarch of Moscow and the Patriarch of Constantinople are both heretics and schismatics, and unless they return union with Rome, they will not go to heaven.
 
 [01:58:33] Caller 5 (Timothy):  
 Well, how can we say that really about you know the patriarchs when actually you look at the history, or the patriarch of the West, the Pope who is in heresy?
@@ -1521,7 +1533,13 @@ Yeah, Malachy. Yeah, he was a different. Yeah, he was a bishop.
 And he referred to a final pope, a pope like Peter of Rome. Is there anything to that?
 
 [02:09:14] Malachi Martin:  
-Yes, he did. He has a list of popes. The only thing about that list of popes is he doesn't say that he has all the popes in it. I see. But he does refer to the two last popes, and he gives their Latin sort of names. And Petrus Romanus is the last pope, and the one preceding him is Gloria Olivae, the glory of the olive. These are all names, and actually the names Malachy gives to a certain number of popes. Saint Malachy does. It's they're very interesting names, and they always fit. Present the present pope, he described as labor solis, and labor solis is the classical American Latin expression for an eclipse of the sun. And in fact, the day that John Paul II was born, there was an eclipse of the sun. Amazing! It's a very funny list of names, but it's not complete. That's the only thing, John.
+Yes, he did. He has a list of popes. The only thing about that list of popes is he doesn't say that he has all the popes in it. I see. But he does refer to the two last popes, and he gives their Latin sort of names. And Petrus Romanus is the last pope, and the one preceding him is Gloria Olivae, the glory of the olive. These are all names, and actually the names Malachy gives to a certain number of popes. Saint Malachy does. It's they're very interesting names, and they always fit. Present the present pope, he described as labor solis, and labor solis is the classical American Latin expression for an eclipse of the sun. And in fact, the day that John Paul II was born, there was an eclipse of the sun.
+
+[02:10:10] Caller 7 (John):  
+Amazing!
+
+[02:10:11] Malachi Martin:  
+It's a very funny list of names, but it's not complete. That's the only thing, John.
 
 [02:10:16] Caller 7 (John):  
 Now, this talk of making Mary a co-redemptrix.
@@ -2055,7 +2073,13 @@ Yeah.
 Millions have also. The unfortunate thing is that the Church has not approved of it yet, and I'm afraid to trust myself. You know.
 
 [02:32:51] Caller 13 (Lenore):  
-Oh, I understand. But that's my experiences is very deeply involved. So I absolutely believe.
+Oh, I understand.
+
+[02:32:52] Malachi Martin:  
+But that's-
+
+[02:32:53] Caller 13 (Lenore):  
+My experiences is very deeply involved. So I absolutely believe.
 
 [02:32:59] Art Bell:  
 All right. Thank you very much, and take care. First-time caller line. You're on the air with Father Malachi Martin. Hello.

@@ -690,8 +690,8 @@ That makes sense. No, that makes absolute sense,
 [00:45:01] Penelope Smith:  
 And that is the way it is for a lot of people who are very close to animals. They had very close bondings when they were young, and took care of animals, and animals took care of them.
 
-[00:45:18] Art Bell:  
-Since there was no point where it actually began, I can only ask you in a general sense: in what way you communicate with animals? What comes back to you? Is there an actual communication, or is there sort of a knowing? If you ask a question or make a query, or do animals just occasionally speak up to you on their own?
+[00:45:15] Art Bell:  
+Mm-hmm. Since there was no point where it actually began, I can only ask you in a general sense: in what way you communicate with animals? What comes back to you? Is there an actual communication, or is there sort of a knowing? If you ask a question or make a query, or do animals just occasionally speak up to you on their own?
 
 [00:45:44] Penelope Smith:  
 It's-
@@ -1620,7 +1620,13 @@ Well, again, that's very individual. There's some dogs that and cats that adore 
 But you know,
 
 [01:59:58] Penelope Smith:  
-Including with rats, with birds, with snakes, with rabbits, all different kinds of domesticated animals that wouldn't socialize in the wild, end up being very good friends and having great relationships in a domesticated situation.
+Including with rats, with birds, with snakes, with rabbits, all different kinds of domesticated animals that wouldn't socialize in the wild,
+
+[02:00:08] Art Bell:  
+Hmm.
+
+[02:00:09] Penelope Smith:  
+End up being very good friends and having great relationships in a domesticated situation.
 
 [02:00:16] Art Bell:  
 Now, can you recommend that the following experiment be tried out where I live, Penelope? We have a lot of wild animals, coyotes. We have big 20-pound birds that look like they pick you up and take you off. I mean, we have really wild animals out here in the desert, and is it possible when you're near one, and occasionally you can be near one, to communicate with it, that you want to be near it, that you're not going to harm it, and then sort of just sort of sit there and be with that. Will that animal agree to be with you for a while?

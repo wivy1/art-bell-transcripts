@@ -1411,17 +1411,14 @@ And they had to maybe think about coming home in a hurry.
 [02:02:36] David Livingston:  
 And they were down in the escape hatch.
 
-[02:02:38] Art Bell:  
-That's right.
-
 [02:02:38] Richard C. Hoagland:  
-They went and retreated to the Soyuz in case they had to cut loose and come home.
+That's right. They went and retreated to the Soyuz in case they had to cut loose and come home.
 
 [02:02:42] David Livingston:  
-Right.
+Right, right.
 
 [02:02:43] Richard C. Hoagland:  
-Right. So what we did, Goldin did, NASA did, was make a deal with the Russians. And every six months they bring up a new Soyuz, which is the crew escape system, to get the astronauts who were manning the station, or crewing the station, home in a hurry, you know everything goes to hell in a handbasket, and they have to abandon ship.
+So what we did, Goldin did, NASA did, was make a deal with the Russians. And every six months they bring up a new Soyuz, which is the crew escape system, to get the astronauts who were manning the station, or crewing the station, home in a hurry, you know everything goes to hell in a handbasket, and they have to abandon ship.
 
 [02:03:04] David Livingston:  
 Right.

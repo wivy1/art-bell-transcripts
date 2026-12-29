@@ -43,10 +43,10 @@ In a way, that's probably true. Now, I can't tell what their economic situation 
 Well, you talk about suppressed individualism. You talk about everybody virtually knowing their place. I assume everybody in their place being taken care of according to their needs.
 
 [00:05:14] David Jacobs:  
-Right. I would assume it would be something like that. Now, when they talk about the society of the future and how it's going to be so wonderful and it's going to be so grand and all that, the question is who are they talking about when they're talking about the society? Who exactly are these beings talking about? And they're talking about themselves, of course, and they're talking primarily about abductees. Non-abductees, people who have not been involved with the abduction phenomenon, are almost never discussed. They're virtually never mentioned. It's almost as if they're expendable, like they really don't matter. The non-abductees are sort of superfluous in this kind of society. Abductees, these beings, have a fairly substantial investment in a number of ways, and non-abductees, they don't. And so the question that bothers me quite a bit is, in this new world order, so to speak, what will happen to people who are not abductees? And this is an answer that I.
+Right. I would assume it would be something like that. Now, when they talk about the society of the future and how it's going to be so wonderful and it's going to be so grand and all that, the question is who are they talking about when they're talking about the society? Who exactly are these beings talking about? And they're talking about themselves, of course, and they're talking primarily about abductees. Non-abductees, people who have not been involved with the abduction phenomenon, are almost never discussed. They're virtually never mentioned. It's almost as if they're expendable, like they really don't matter. The non-abductees are sort of superfluous in this kind of society. Abductees, these beings, have a fairly substantial investment in a number of ways, and non-abductees, they don't. And so the question that bothers me quite a bit is, in this new world order, so to speak, what will happen to people who are not abductees? And this is an answer that I-
 
 [00:06:18] Art Bell:  
-Let me stop you and ask you. Then are you saying, the abductees would be the rough equivalent of inmate guards?
+Okay. Let me stop you and ask you. Then are you saying, the abductees would be the rough equivalent of inmate guards?
 
 [00:06:27] David Jacobs:  
 Well, I don't know. That and then I wouldn't go so far as to say. And I hope that I hope there is some sort of a role for non-abductees.
@@ -205,7 +205,19 @@ Yeah, it's just everywhere. It pervades the society, and people are going to be 
 Conditioned. Yes. Wildcard line, you're on the air with Professor Jacobs. Where are you, please?
 
 [00:24:33] Caller 2:  
-Good evening, Philadelphia. Yes, sir. Right there. Couple quick questions. You should be in better place. Ethnical differences have been reported, different species by different researchers and individuals from North America versus Brazil or Great Britain, for instance. I was wondering. You sort of seem to group them all together in this overarching hierarchy. I'm sort of wondering why you're so convinced that there's so much necessarily negative intent when a lot of the different abduction reports that have come through have a sort of positive spin on them, as far as giving us new information and so on, how to keep ourselves from blowing up the planet and so forth.
+Good evening, Philadelphia.
+
+[00:24:35] Art Bell:  
+Yes, sir. Right there.
+
+[00:24:38] Caller 2:  
+Couple quick questions.
+
+[00:24:39] Art Bell:  
+You should be in bed. It's late.
+
+[00:24:39] Caller 2:  
+Geographical differences have been reported, different species by different researchers and individuals from North America versus Brazil or Great Britain, for instance. I was wondering. You sort of seem to group them all together in this overarching hierarchy. I'm sort of wondering why you're so convinced that there's so much necessarily negative intent when a lot of the different abduction reports that have come through have a sort of positive spin on them, as far as giving us new information and so on, how to keep ourselves from blowing up the planet and so forth.
 
 [00:25:08] David Jacobs:  
 Well, actually, that has not taken place. We have seen no real serious information from this phenomenon that has helped us at any time, from what we can gather. We have not had any kind of knowledge gained from this phenomenon yet, in spite of what everybody thinks.
@@ -235,7 +247,7 @@ Hi, Rich.
 See, I read The Secret Life, and I really enjoyed that book. I hope you're not offended, but I had to get it off my shelf. It spooked the hell out of me. But my question is two of them, real quick. Have you seen this tape that Art's selling, with the alien interview? And
 
 [00:26:39] Art Bell:  
-Oh, actually, caller, let me ask about not just that, but something else that is even more relevant. But first, the alien interview, a representative to be an alien interviewed more like interrogated at Area 51. Are you familiar with that at all, Doctor?
+Oh, actually, caller, let me ask about not just that, but something else that is even more relevant. But first, the alien interview, represented to be an alien interviewed more like interrogated at Area 51. Are you familiar with that at all, Doctor?
 
 [00:26:55] David Jacobs:  
 I saw little bits and pieces of it. I haven't. I haven't seen the whole thing.
@@ -322,7 +334,13 @@ Right, I just want to ask you, how can I talk to my friends and family who don't
 No, that's a very, very good question. How can he talk to his friends and family about this topic reasonably?
 
 [00:35:29] David Jacobs:  
-Right. You know, everybody is different, and for example, I received an email just yesterday from a person who was saying that his wife is totally unsympathetic and thinks that he's nuts every time he broaches the subject. And he's and he sent me this email and he has he wants me to respond in a different way because she might see the email. And other people are very supportive. And you know, each person has to sort of decide for himself. That comes down to interpersonal relations. I used to tell him just give him a copy of my book, you know, and let him read it. This is Secret Life. I don't know if I should do that with The Threat, but there is no easy answer to that. And the question, the other question is, when will this happen? Soon. Well, right. These beings say soon, soon, soon. Well, what do you mean by soon? And what they say essentially is anywhere from let's just say the next few years until 40 years from now. That's what that's a basically abduct. Do you speculate about? And in my opinion, any time is too soon. I would rather be left alone. Thank you very much. I think that Americans can that humans can lurch to their own society for good, for bad, for evil. I think that we have the capacity. I think that we're basically good. I think we have the capacity to do things in our own interest that will help people, and I have a lot of faith in humans in spite of everything and I think we can do it ourselves.
+Right. You know, everybody is different, and for example, I received an email just yesterday from a person who was saying that his wife is totally unsympathetic and thinks that he's nuts every time he broaches the subject. And he's and he sent me this email and he has he wants me to respond in a different way because she might see the email. And other people are very supportive. And you know, each person has to sort of decide for himself. That comes down to interpersonal relations. I used to tell him just give him a copy of my book, you know, and let him read it. This is Secret Life. I don't know if I should do that with The Threat, but there is no easy answer to that. And the question, the other question is, when will this happen?
+
+[00:36:10] Art Bell:  
+Soon.
+
+[00:36:10] David Jacobs:  
+Well, right. These beings say soon, soon, soon. Well, what do you mean by soon? And what they say essentially is anywhere from let's just say the next few years until 40 years from now. That's what basically abductees speculate about. And in my opinion, any time is too soon. I would rather be left alone. Thank you very much. I think that Americans can that humans can lurch to their own society for good, for bad, for evil. I think that we have the capacity. I think that we're basically good. I think we have the capacity to do things in our own interest that will help people, and I have a lot of faith in humans in spite of everything and I think we can do it ourselves.
 
 [00:36:50] Art Bell:  
 Thank you, Doctor. How is the UFO community very quickly reacting to your book? Is it being embraced or rejected?

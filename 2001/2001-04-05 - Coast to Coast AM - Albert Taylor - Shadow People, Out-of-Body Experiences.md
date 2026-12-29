@@ -699,10 +699,34 @@ You might get spectacular descriptions of experiences, but you wouldn't get this
 And looking at it psychologically, you would think that if this was an individual experience, then the experience that they would be able to relate would be based on their individual lives, so it would be from their perception or their perspective only, not on a general sense.
 
 [00:46:39] Art Bell:  
-Yes. How different is the actual dying experience, do you think, from an OBE experience?
+Yes. How different is the actual dying experience, do you think,
+
+[00:46:45] Albert Taylor:  
+From-
+
+[00:46:46] Art Bell:  
+from an OBE experience?
 
 [00:46:48] Albert Taylor:  
-Well, if we're talking about a non-traumatic death, meaning you haven't been thrown through the windshield or something like that, I would say it's quite pleasant, quite peaceful, and that leads me to my third story I'd like to share with you. Okay. Do you remember Sam Kinison?
+Well, if we're talking about a non-traumatic death, meaning you haven't been thrown through the windshield or
+
+[00:46:55] Art Bell:  
+Right.
+
+[00:46:55] Albert Taylor:  
+something like that,
+
+[00:46:56] Art Bell:  
+Right.
+
+[00:46:57] Albert Taylor:  
+I would say it's quite pleasant, quite peaceful, and that leads me to my third story I'd like to share with you.
+
+[00:47:05] Art Bell:  
+Okay.
+
+[00:47:06] Albert Taylor:  
+Do you remember Sam Kinison?
 
 [00:47:09] Art Bell:  
 Oh yes.
@@ -1191,10 +1215,10 @@ All right, Ken, a very evolved person from Phoenix, Arizona, asks: Could someone
 There are no limitations.
 
 [01:09:19] Art Bell:  
-Alrighty, that.
+Alrighty. That- that-
 
 [01:09:20] Albert Taylor:  
-I'm not saying you'd be. I'm not saying you would be motivated to do that, but there aren't any limitations that I've found.
+Saying you'd be mo- I'm not saying you would be motivated to do that, but there aren't any limitations that I've found.
 
 [01:09:27] Art Bell:  
 Ken is motivated to do that.
@@ -1551,13 +1575,43 @@ Yes, I do. You don't think it's a tool that could be used in any way at all? May
 Well, the people that I have read their books and they have had incredible journeys are generally people who are spiritually grounded or spiritually aware. For instance, like Yogananda and a few other Indian gurus and even people like Robert and things like that. They weren't focused in that aggression, anger area. The most of the people have been very well educated, peaceful, kind, and that kind of thing. So I tend to believe that it goes hand in hand with that direction rather than the other.
 
 [01:31:26] Art Bell:  
-Well, and what about Saddam Hussein? Now, take Saddam Hussein for example. He may be deeply religious, and it's not a religious thing in his own way. Okay. All right.
+Well,
+
+[01:31:27] Albert Taylor:  
+And-
+
+[01:31:28] Art Bell:  
+what about Saddam Hussein? Now, take Saddam Hussein for
+
+[01:31:32] Albert Taylor:  
+Mm.
+
+[01:31:32] Art Bell:  
+example. He may be deeply religious,
+
+[01:31:35] Albert Taylor:  
+Mm. And it's not a religious thing.
+
+[01:31:37] Art Bell:  
+In his own way.
+
+[01:31:38] Albert Taylor:  
+Okay.
+
+[01:31:38] Art Bell:  
+All right?
 
 [01:31:39] Albert Taylor:  
 Mm-hmm.
 
 [01:31:40] Art Bell:  
-But we all know what a mean, mean bastard he is, and he chops people up and stuff.
+But we all know what a mean, mean bastard he is,
+
+[01:31:43] Albert Taylor:  
+Mm-hmm.
+
+[01:31:43] Art Bell:  
+and he chops people up and stuff.
 
 [01:31:45] Albert Taylor:  
 Mm-hmm.
@@ -1861,6 +1915,9 @@ It does say that. Well, maybe when the day comes when we can see all of them, ma
 
 [01:42:42] Albert Taylor:  
 That's a nice thought.
+
+[01:42:43] Art Bell:  
+The last-
 
 [01:42:43] Albert Taylor:  
 Well, you mean the last day on Earth?

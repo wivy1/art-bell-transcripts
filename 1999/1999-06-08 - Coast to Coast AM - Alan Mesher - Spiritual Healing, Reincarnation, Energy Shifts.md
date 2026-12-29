@@ -1909,10 +1909,22 @@ Now, one of the healing energies that I experienced a lot that I just really enj
 Well, cool. Very good for you. You have some perception. That's excellent. Good for you.
 
 [02:44:56] Caller 12 (Gary):  
-So you can- so I could work them out to work out the- get the lines of energy flowing straight again, or into their patterns.
+So you can- so I could work them out to-
+
+[02:44:59] Alan Mesher:  
+Yeah.
+
+[02:44:59] Caller 12 (Gary):  
+to work out the- and get the lines of energy flowing straight again.
+
+[02:45:03] Alan Mesher:  
+Good.
+
+[02:45:03] Caller 12 (Gary):  
+Or into their patterns.
 
 [02:45:04] Alan Mesher:  
-You have a gift. Keep it up.
+Good. You have a gift. Keep it up.
 
 [02:45:06] Art Bell:  
 All right, very good. West of the Rockies, you're on the air with Alan Mesher and Art Bell. Good morning to you.

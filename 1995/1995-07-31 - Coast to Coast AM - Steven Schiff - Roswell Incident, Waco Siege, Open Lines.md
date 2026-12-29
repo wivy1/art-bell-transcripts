@@ -696,7 +696,13 @@ I would find it most troubling if the president - and I say this as a statement,
 Cover-up, in other words.
 
 [00:51:37] Steven Schiff:  
-Exactly. The fact of the matter is, it seems to me that there would be nothing inappropriate about the president keeping close tabs on this situation. Of course not. If what Congressman Zeliff said is true, that the president wanted to be more than kept informed, he wanted to have a hand in what was done before it was done, given the risks involved, and be very frank about it with the art, given the publicity that was involved. That doesn't shock me.
+Exactly. The fact of the matter is, it seems to me that there would be nothing inappropriate about the president keeping close tabs on this situation.
+
+[00:51:47] Art Bell:  
+Of course not.
+
+[00:51:48] Steven Schiff:  
+If what Congressman Zeliff said is true, that the president wanted to be more than kept informed, he wanted to have a hand in what was done before it was done, given the risks involved, and be very frank about it with the art, given the publicity that was involved. That doesn't shock me.
 
 So I don't know why, you know, if that happened, I don't know why there'd be all this resistance from the White House. In fact, I find it a little difficult to believe, and I don't have any evidence behind this. I know we'll see tomorrow, but it's hard to believe the president would just say "Thank you for the information," then turn around and go do something else.
 
@@ -1046,7 +1052,13 @@ Not defensible.
 No, right. There were a number of officials in the White House, Congressman, who expressed worry prior to the hearings that these hearings would be used as an agenda to hurt gun control. And I thought those very interesting statements.
 
 [01:21:32] Steven Schiff:  
-Well, but the point is, this testimony is available for everyone to see. It is. Nobody has indicated, assuming that this misrepresentation occurred, and it sounds like it to me- no one has explained how that has anything to do with the actual hearing, in terms of witnesses testifying with their own testimony. No one has been able to relate. Although the speaking of accusations, the accusation has been made because of that incident. The hearings are tainted. Nobody has ever explained logically how, assuming that one that incident occurred, how that has at all affected the witnesses who've testified, and the purpose of that is to get the news media to focus on the National Rifle Association rather than on the Waco hearings, which might show additional failures of the government on the government side of this.
+Well, but the point is, this testimony is available for everyone to see.
+
+[01:21:36] Art Bell:  
+It is.
+
+[01:21:37] Steven Schiff:  
+Nobody has indicated, assuming that this misrepresentation occurred, and it sounds like it to me- no one has explained how that has anything to do with the actual hearing, in terms of witnesses testifying with their own testimony. No one has been able to relate. Although the speaking of accusations, the accusation has been made because of that incident. The hearings are tainted. Nobody has ever explained logically how, assuming that one that incident occurred, how that has at all affected the witnesses who've testified, and the purpose of that is to get the news media to focus on the National Rifle Association rather than on the Waco hearings, which might show additional failures of the government on the government side of this.
 
 I can give you a more, in my mind, heartrending example. But on the very first day, the certain members of Congress brought in a young lady, still a child, really,
 
@@ -2060,13 +2072,19 @@ Well, the color picture. Yeah, the color one's from the movie. Forget that one.
 Yeah.
 
 [02:33:11] Art Bell:  
-That's from the movie. Yeah,
+That's from the movie. You-
 
 [02:33:12] Caller 19 (Josh):  
-I didn't.
+Yeah, I didn't know-
 
 [02:33:13] Art Bell:  
-Actually, it was actually it was an outtake from the movie. Yeah. It really wasn't in the movie, but it was from an outtake. Ignore that one. I'm talking about the ones that are said to be real. What did you think of those?
+Actually, it was actually it was an outtake from the movie.
+
+[02:33:15] Caller 19 (Josh):  
+Yeah.
+
+[02:33:15] Art Bell:  
+It really wasn't in the movie, but it was from an outtake. Ignore that one. I'm talking about the ones that are said to be real. What did you think of those?
 
 [02:33:25] Caller 19 (Josh):  
 Well, I don't know. The head was quite contradictory to what I've seen before. The triangular head and all that. I didn't notice the eyes very much. I couldn't tell what they looked like.

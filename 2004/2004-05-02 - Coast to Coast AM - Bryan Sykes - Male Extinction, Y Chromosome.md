@@ -915,7 +915,7 @@ Professor, do you believe there will ever be any discovery in genetics that ties
 Well, that's what I was going to go on to. I've had a look back at the original papers that purported to find and reported the gay gene, and I've sort of come to the conclusion. I mean, it's a very tentative and provocative proposal that there is no such thing as a gay gene itself, but that there is that that male homosexuality, and don't ask me about female homosexuality because it doesn't apply, is actually the one consequence of a very fundamental genetic battle that's going on between the Y chromosome on one hand and these other genetic entities called mitochondria on the other.
 
 [01:38:54] Art Bell:  
-So, in a way, my emailer Arlene was sort of onto something.
+So, in a way, my emailer Arlene was sort of onto something. Maybe.
 
 [01:38:59] Bryan Sykes:  
 Yes. Yes. I believe there is the genetics is that there is a genetic component to male homosexuality, but it's not a gay gene as such.
@@ -961,7 +961,13 @@ Yes, it's insidious, isn't it?
 It's very insidious, and it's one way that, as a geneticist, that I look at this battle. But it's a very, very interesting, a very, very deadly battle that's going on between.
 
 [01:46:18] Art Bell:  
-Well, I think, Professor, what I was trying to ask is, is it a static standoff, or is the victory increasingly going to the women?
+Well, I think, Professor, what I was trying to ask is, is it a static standoff,
+
+[01:46:24] Bryan Sykes:  
+Mm, yeah.
+
+[01:46:24] Art Bell:  
+or is the victory increasingly going to the women?
 
 [01:46:32] Bryan Sykes:  
 Well, in the case of homosexuality, as I said, I don't know the statistics about whether or not the male homosexuality is increasing, and I don't know the figures about that. And what I'm just suggesting, which is really sticking my neck out, but it's just basically food for thought.
@@ -1780,10 +1786,22 @@ Yeah, that's right. I mean, well, not all species manage to adapt, though. So th
 With some rare exceptions, there are some animals that have been around very long.
 
 [02:47:32] Bryan Sykes:  
-Oh, of course, yes, but that's the average length of a species,
+Oh, of course, yes, but that's the average length of a species.
 
 [02:47:36] Art Bell:  
-Not very long at all. Professor, as a geneticist, how do you feel about how close we're beginning to get to the ability to manipulate our genetic our own genetic makeup to be our own creators, to be our own god? It almost amounts to that. Does people think of God?
+Hundred thousand years.
+
+[02:47:36] Bryan Sykes:  
+Not very long at all.
+
+[02:47:38] Art Bell:  
+Professor, as a geneticist,
+
+[02:47:41] Bryan Sykes:  
+Mm-hmm.
+
+[02:47:42] Art Bell:  
+how do you feel about how close we're beginning to get to the ability to manipulate our genetic our own genetic makeup to be our own creators, to be our own god? It almost amounts to that, as people think of God.
 
 [02:48:03] Bryan Sykes:  
 Well, actually, even though I am a geneticist, I'm not in favour of the wholesale interference with our genetic makeup. I, for example, even though I personally wouldn't have much objection to a child born, say, from two mothers, say, a lesbian couple, and sort of sticking my neck out, I think that will happen in my own lifetime. I'm not in favour of wholesale genetic manipulation to try and improve individuals' offspring. Certainly not in favour of cloning. I think there's a lot of there's mystery, there's wonder in our genetic variability and our genetic heritage that we've got from our ancestors, and I think it should be, except in the case of very severe diseases, left to its own devices.

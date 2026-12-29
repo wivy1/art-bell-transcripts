@@ -145,7 +145,16 @@ Wait a minute. Before you get going here,
 Yeah.
 
 [00:27:14] Art Bell:  
-Let us recall some evil deeds with attorneys employed by the ACLU that that are not looked on with favor many times. Look, there's there's lawyers on the left. There's lawyers on the right. I'm with Shakespeare. Kill them all. Goodbye, sir. All right.
+Let us recall some evil deeds with attorneys employed by the ACLU that that are not looked on with favor many times. Look, there's there's lawyers on the left. There's lawyers on the right. And there's-
+
+[00:27:28] Caller 1 (American Observer):  
+I'm with Shakespeare. Kill them all.
+
+[00:27:31] Art Bell:  
+Goodbye, sir.
+
+[00:27:32] Caller 1 (American Observer):  
+All right.
 
 [00:27:33] Art Bell:  
 Thank you. Yeah. And then there's lawyers with no ideological preference at all. Their only preference is for color, and that color is green. West of the Rockies, you're on the air. Hello.
@@ -226,7 +235,13 @@ Yeah, she does. It's true. I'm just throwing a monkey wrench in there. That's al
 What. What's the point there? No, I really, I, I'm being very serious, very dead on, and I think she would be a great subject, and I think she would be a valuable asset to your show, and a great insight, and plus I think she would be honest about reporting back, you know how.
 
 [00:29:42] Art Bell:  
-She would, and then when I got a really annoying call, like I got the other day, oh yeah, I would just say, Ramona,
+She would, and then when I got a really annoying call, like I got the other day,
+
+[00:29:47] Caller 2:  
+Oh yeah.
+
+[00:29:47] Art Bell:  
+I would just say, Ramona,
 
 [00:29:49] Caller 2:  
 What's her address?
@@ -768,7 +783,13 @@ I really wouldn't have any idea. I mean, if someone doesn't, you know, stops cal
 Oh no.
 
 [00:48:13] Art Bell:  
-He's he thought we had a story one night about somebody who hung a cat from a tree and let it and let a dog rip its guts out, you know, for entertainment. Ooh. And Leonard called up and said, Who cares? A cat is a cat. A cat is a cat has nothing to do with a human being, so there's nothing wrong with that. And a lot of people who had been followers of Leonard, you know, because of his religious proclivities, I think stopped at that point. And I think that Leonard got very discouraged, or maybe he realized he said the wrong thing, maybe he was sorry for what he said, maybe he was disgusted with the reaction. I'm not exactly sure, but that was the last call we got from Leonard, and there hasn't been one since. So that's just a guess.
+He's he thought we had a story one night about somebody who hung a cat from a tree and let it and let a dog rip its guts out, you know, for entertainment.
+
+[00:48:23] Caller 8 (Marty):  
+Ooh.
+
+[00:48:24] Art Bell:  
+And Leonard called up and said, Who cares? A cat is a cat. A cat is a cat has nothing to do with a human being, so there's nothing wrong with that. And a lot of people who had been followers of Leonard, you know, because of his religious proclivities, I think stopped at that point. And I think that Leonard got very discouraged, or maybe he realized he said the wrong thing, maybe he was sorry for what he said, maybe he was disgusted with the reaction. I'm not exactly sure, but that was the last call we got from Leonard, and there hasn't been one since. So that's just a guess.
 
 [00:49:06] Caller 8 (Marty):  
 Sure. Well, whoever would do something like that, that's one of the first signs of some other pretty bad things following.

@@ -988,10 +988,10 @@ Hello, Art, this is John. I called you on previous bigfoot show about the guy th
 Okay.
 
 [01:11:56] Caller 3 (John):  
-And I just want to say everything this lady says makes perfect sense. People ask us, "Why did you get a picture of the footprints?" Well, we were teenage boys. We never thought about getting pictures. Nobody believed us. Our parents laughed at us. But I stood, like I told you on a previous show, 15 feet from one of these things. It looked it right in the face, and there was no smell. I was terrified. We encountered it over a period of about two years. And as far as the speed of the thing running, a cousin of mine witnessed it chasing me on a dirt bike across a field. She thought it was a bear at first, and then she realized a bear can't run that fast
+And I just want to say everything this lady says makes perfect sense. People ask us, "Why did you get a picture of the footprints?" Well, we were teenage boys. We never thought about getting pictures. Nobody believed us. Our parents laughed at us. But I stood, like I told you on a previous show, 15 feet from one of these things. It looked it right in the face, and there was no smell. I was terrified. We encountered it over a period of about two years. And as far as the speed of the thing running, a cousin of mine witnessed it chasing me on a dirt bike across a field. She thought it was a bear at first, and then she realized a bear can't run that fast on two feet.
 
 [01:12:39] Art Bell:  
-On two feet. Right.
+Mm-hmm. Right.
 
 [01:12:41] Caller 3 (John):  
 And when I came across the field to the other end, she realized that it wasn't a bear and it wasn't a man, and she said, "Did you see that thing running behind you? It was chasing a dirt bike and keeping up with me." And as a 14-year-old boy, I was clipping at a pretty good little pace across the dirt, you know, having fun.
@@ -1510,7 +1510,13 @@ Yes.
 And they're so big that if they sit very long in one area, they'll kill the grass.
 
 [01:46:36] Art Bell:  
-Wow. Okay. Let's go to Clackamas, Oregon. Hi, Clackamas, Oregonite. I think it is. Yes, sir.
+Wow. Okay. Let's go to Clackamas, Oregon. Hi, Clackamas, Oregonite. I think it is.
+
+[01:46:45] Caller 11:  
+That me, Art?
+
+[01:46:45] Art Bell:  
+What? Yes, sir.
 
 [01:46:47] Caller 11:  
 Okay. Yeah. Didn't know that I'm borrowing this phone, but I wanted to say something from my own experience that may apply here. If these creatures are anything smarter than a dog, they're probably extremely telepathic. I've documented so many things, and it really does get under people's skin. And so they may very well know when there's a recorder around because I started documenting through audio recordings, I ended up calling them audio psychic signals. It seems like animals do know when they're going to be recorded. Dogs, cats-I just want to say that I've seen it firsthand.

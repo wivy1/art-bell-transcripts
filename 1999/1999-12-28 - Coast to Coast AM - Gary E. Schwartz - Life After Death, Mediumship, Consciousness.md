@@ -701,13 +701,25 @@ Well, one of the things we actually did was we recorded her brainwaves and her e
 Okay.
 
 [01:14:20] Gary E. Schwartz:  
-So we were looking for at her physiological processes to coincide.
+So we were looking for at her physiological processes.
 
-[01:14:26] Art Bell:  
-To coincide, right?
+[01:14:25] Art Bell:  
+To coincide. I understand.
+
+[01:14:26] Gary E. Schwartz:  
+To coincide.
+
+[01:14:27] Art Bell:  
+Right.
 
 [01:14:27] Gary E. Schwartz:  
-And now the question was, to what extent did these occurrences when she was attempting to communicate with her father, was there were there examples in the data that could not be just simply explained as a as either random occurrences or major changes in her own state, right? Her own brain just producing a state that was causing an anomaly.
+And now the question was, to what extent did these occurrences when she was attempting to communicate with her father, was there were there examples in the data that could not be just simply explained as a as either random occurrences or major changes in her own state, right? Her own brain just producing a state-
+
+[01:14:55] Art Bell:  
+Exac-
+
+[01:14:55] Gary E. Schwartz:  
+-that was causing an anomaly.
 
 [01:14:56] Art Bell:  
 Exactly.

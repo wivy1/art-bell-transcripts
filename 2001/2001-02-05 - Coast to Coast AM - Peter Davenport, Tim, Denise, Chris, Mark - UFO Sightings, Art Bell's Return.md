@@ -665,10 +665,13 @@ And when we first saw it, was it was all white and then turning colors.
 Well, standing in one place for 20 minutes is a long, long time, particularly if you have binoculars.
 
 [01:14:47] Tim:  
-Well, and I mean, at that point, we were only really about a block and a half away from it. I mean, because it was just right across I-75. Right.
+Well, and I mean, at that point, we were only really about a block and a half away from it. I mean, because it was just right across I-75.
+
+[01:14:56] Art Bell:  
+So-
 
 [01:14:56] Denise:  
-What happened? They saw it come in. I saw the middle, and then what happened was it glided out and it hung in the air and it hung in the air. This whole thing took about a minute, which to me was forever. And it hung in the air and it's still glowing at the back of it. And then it just pivoted like 10 minutes on a clock. It just pivoted toward the north. I think it would have been at the northwest. And then all of a sudden there was a great big flash of light, and it was gone. It was completely total. I didn't even see it go, but I could see the flash of light which direction it took. And I think what happened was Tim and his friend were up 75 ahead of me or behind me, and they saw it come in, and then they also saw it took take off. So I turned the other way and went and got another pizza, and grabbed one. And it just happened to be to North Baltimore. So instead of taking 75, I just took Cygnet Road because I was thinking that was the way it went. And I went over the overpass and I saw their vehicle sitting alongside of the road. And I just immediately pulled over. I knew exactly why they were there, and I got out and it was like, did you see it? And it's like, oh my goodness, I did see it. Then I got really scared because the whole thing, the thing itself looked very ominous to me. It was not an ET happy thing, happy craft to me, you know. It was black and ominous, and it moved like nothing I had ever seen before. And he said, "It's still here." And I said, "What do you mean it's still here? You know, because I had seen it go." And he said, "Look, it's right over there by those woods." And he gave me the binoculars, but I was shaking so badly I couldn't see it with the binoculars. But I could see it with my eyes, and it had green and orange lights on it. And here we are; it's Halloween night. For goodness' sake!
+Right. What happened, they saw it come in. I saw the middle, and then what happened was it glided out and it hung in the air and it hung in the air. This whole thing took about a minute, which to me was forever. And it hung in the air and it's still glowing at the back of it. And then it just pivoted like 10 minutes on a clock. It just pivoted toward the north. I think it would have been at the northwest. And then all of a sudden there was a great big flash of light, and it was gone. It was completely total. I didn't even see it go, but I could see the flash of light which direction it took. And I think what happened was Tim and his friend were up 75 ahead of me or behind me, and they saw it come in, and then they also saw it took take off. So I turned the other way and went and got another pizza, and grabbed one. And it just happened to be to North Baltimore. So instead of taking 75, I just took Cygnet Road because I was thinking that was the way it went. And I went over the overpass and I saw their vehicle sitting alongside of the road. And I just immediately pulled over. I knew exactly why they were there, and I got out and it was like, did you see it? And it's like, oh my goodness, I did see it. Then I got really scared because the whole thing, the thing itself looked very ominous to me. It was not an ET happy thing, happy craft to me, you know. It was black and ominous, and it moved like nothing I had ever seen before. And he said, "It's still here." And I said, "What do you mean it's still here? You know, because I had seen it go." And he said, "Look, it's right over there by those woods." And he gave me the binoculars, but I was shaking so badly I couldn't see it with the binoculars. But I could see it with my eyes, and it had green and orange lights on it. And here we are; it's Halloween night. For goodness' sake!
 
 [01:16:54] Art Bell:  
 Right.
@@ -1854,10 +1857,16 @@ Yeah.
 Now, was I a victim of that? Were there a lot of triangles previous to my sighting, or was I just suddenly conscious of them, or have there been a lot more triangles since my sighting?
 
 [02:57:26] Peter Davenport:  
-Yeah. I wish I knew the answer to that to the degree that I could answer your question to your satisfaction, but I don't know, Art. But I agree with you. I have the same sense of it. For example, back in the '50s and early '60s, all we heard about was discs,
+Yeah. I wish I knew the answer to that to the degree that I could answer your question to your satisfaction, but I don't know, Art. But I agree with you. I have the same sense of it. For example, back in the '50s and early '60s, all we heard about was discs.
 
 [02:57:43] Art Bell:  
-Flying saucers. That's right.
+Right.
+
+[02:57:43] Peter Davenport:  
+Flying saucers.
+
+[02:57:44] Art Bell:  
+That's right.
 
 [02:57:45] Peter Davenport:  
 Things round shaped. Then, about in the late 1980s, particularly over Belgium and Europe, we started hearing about these gigantic triangles, and they seem to dominate. Seem to dominate the data that is coming to us at this period in our history. I have no explanation for it. One's imagination could run wild with this information, but the difficulty is in trying to reach a conclusion. Is that we are still, we ufologists, and there are now many of us, hundreds of us, perhaps thousands, even in the United States, are not coordinating data. In fact, we're. I think we're not getting enough data that is collected in a consistent fashion to be able to answer the question with any kind of statistical certainty. But I agree with you; these things appear to run in waves, and I don't know whether it's a psychological mechanism at work or whether, in fact, the planet Earth is visited by, for example, different types of craft, different civilizations at different times. I was just communicating just a couple days ago with an astronomer to whom we feed data gratis on fireballs, a subject you and I have talked about many, many times. In fact, I'll talk about one of those cases that took place just two days after you started your sabbatical last April, but I apprised this. Actually, this astronomer wrote me about a case that he had just heard about. It was a case that took place over Toronto and New England, and in point of fact, it continued down over the Atlantic to as far south as the South Atlantic. It was on February 9th, 1913. Long before there was even any notion of having satellites orbit the country, it's called the Cyrillid meteor shower. Cyrillid because it occurred on what's known as Saint Cyril's Day, and there is no explanation. What happened is this: for three or four minutes, clusters of fireballs in precise formation, very precise, unwavering formation, passed in the vicinity of Ontario, over Ontario, Canada, moving to the southeast. And astronomers stood out in awe, watching these fireballs pass overhead or pass along the horizon, parallel to the horizon. Some of these fireballs were seen for up to a minute or a minute and a half. Wow! Which rules out any kind of meteoritic phenomenon, as far as we know. And astronomers are just awakening to this case, but they were globular clusters or circular clusters, and that seemed to dominate until the 1950s. At least that's my understanding.
@@ -2175,10 +2184,10 @@ That's right. It happens all across this country, not just in Los Angeles.
 Well, not as much in Idaho. I mean, if you're out there camping and there's something right above you, you go whoa. But in Los Angeles, if there's a cylinder, it's a cylinder. Look at that.
 
 [03:25:31] Peter Davenport:  
-They figure it's the movie industry with a new prop. That's right.
+They figure it's the movie industry with a new prop or something like that.
 
 [03:25:35] Art Bell:  
-That's absolutely correct.
+That's right. That's absolutely correct.
 
 [03:25:37] Peter Davenport:  
 Yeah, yeah, that's right. We've had a number of helicopters approached by anomalous objects. I call them UFOs. I presume they're from somewhere else, but approached by UFOs that go then go streaking off. I've actually played one in the past, a couple year and a half, couple years ago, I guess it was, and people are not reporting them nearly frequently enough. Not as frequently as I think they're occurring.

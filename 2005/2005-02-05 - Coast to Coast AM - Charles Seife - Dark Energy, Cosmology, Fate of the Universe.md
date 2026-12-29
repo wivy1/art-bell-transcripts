@@ -1949,6 +1949,9 @@ And you don't believe in past lives?
 [02:27:40] Charles Seife:  
 No, I do not.
 
+[02:27:41] Art Bell:  
+No.
+
 [02:27:41] Caller 11 (Sandra):  
 So explain why there's all these different nationalities. If we, if it was a Big Bang, wouldn't we just be all one type of person?
 

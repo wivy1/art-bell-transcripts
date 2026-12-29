@@ -982,7 +982,13 @@ You.
 Well, you know, you got something in common with Bill Clinton because I was listening last night and that that truck driver was talking about drafting.
 
 [01:19:00] Art Bell:  
-Drafting? Oh, oh yes, yes.
+Drafting?
+
+[01:19:01] Caller 17:  
+Yeah.
+
+[01:19:01] Art Bell:  
+Oh, oh yes, yes.
 
 [01:19:02] Caller 17:  
 And you didn't want to really tell him how you did it, you know? Because so you were kind of dodging the draft question. Thank you.

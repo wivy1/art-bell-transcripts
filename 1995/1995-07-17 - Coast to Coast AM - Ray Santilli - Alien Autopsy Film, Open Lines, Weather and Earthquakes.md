@@ -758,22 +758,22 @@ Really?
 Yeah.
 
 [00:59:48] Caller 11 (Joe):  
-Well, I got an idea how you look anyway. But you know, you're great, Art, and like I say, I listen to you all the time. Well,
+Well, I got an idea how you look anyway. But you know, you're great, Art, and like I say, I listen to you all the time.
 
 [00:59:59] Art Bell:  
-write me a letter anyway.
+Well, write me a letter anyway.
 
 [01:00:00] Caller 11 (Joe):  
-Yeah. Well, I'll have to. I'll have to put something else in it.
+Yeah. Well, I'll have to. I'll have to put something else in it then.
 
 [01:00:04] Art Bell:  
 Yeah. Okay. There you go.
 
-[01:00:04] Caller 11 (Joe):  
-Thank you very much.
+[01:00:05] Caller 11 (Joe):  
+Okay, thank-
 
-[01:00:06] Art Bell:  
-I'm sorry. I would love to be able to do that. Now, obviously, the program is about 200 times bigger than it was when I did that last time. So, were I to do it again, I would bring down on myself something I could not possibly handle. And so, I apologize, Joe, and to everybody else. But I just can't do that. I just can't do it. My photograph, and in fact, the chronicle of my life. In fact, I'm going to talk a little bit about my book that I'm in the middle of writing right now. It's really an incredible experience. More than I thought it was going to be by a mile. We'll be right back.
+[01:00:05] Art Bell:  
+Thank you very much. I'm sorry. I would love to be able to do that. Now, obviously, the program is about 200 times bigger than it was when I did that last time. So, were I to do it again, I would bring down on myself something I could not possibly handle. And so, I apologize, Joe, and to everybody else. But I just can't do that. I just can't do it. My photograph, and in fact, the chronicle of my life. In fact, I'm going to talk a little bit about my book that I'm in the middle of writing right now. It's really an incredible experience. More than I thought it was going to be by a mile. We'll be right back.
 
 [01:01:39] Art Bell:  
 Oh, from the high desert, everybody. "Art, I just tried to order some flowers for my wife's birthday. Maybe, maybe I was half asleep, but I dialed what I thought you said was the right number: 1-800-562-6438. It was a petroleum company." Wrong, Raymond. That is the correct number, so you must have misdialed. Try again: 1-800-562-6438. Here's an interesting story. The Federal Aviation Administration says the main radar system that tracks planes flying through six states in the Midwest failed for more than an hour on Monday night. An FAA spokesman said the failure forced air traffic controllers to use an older system. Says, though, safety was not compromised. He says the system failed at 6:45 p.m. Central, and the backup kicked in immediately. There's a lot of that going on lately. Down at the bottom it says, "Cause of the latest failure was not immediately known." Hmm. The heat, maybe? Wildcard line, you're on the air. Hi.
@@ -1133,7 +1133,13 @@ Going to visit her.
 Well, why would I feel guilty about that?
 
 [01:13:05] Art Bell:  
-Well, only you know that for sure, sir. Yeah.
+Well, only you know that for sure, sir.
+
+[01:13:07] Caller 15:  
+Yeah.
+
+[01:13:07] Art Bell:  
+Hmm.
 
 [01:13:07] Caller 15:  
 Well.
@@ -1878,7 +1884,13 @@ Right, I agree with that too.
 And so that's where I found myself in agreement with Specter, but oddly not much liking Specter. So there you are.
 
 [01:49:19] Caller 25:  
-What do you think about Schumer? Well, not even worth it. I'll talk to you later.
+What do you think about Schumer?
+
+[01:49:21] Art Bell:  
+Well, it's not even worth answering.
+
+[01:49:23] Caller 25:  
+I'll talk to you later.
 
 [01:49:24] Art Bell:  
 All right, see you later. Again, my comment is: Why are these people in fear of the Waco hearings? Why do they think that it will set back gun control? The only way that could be is if it turns out that Waco was a gigantic misstep, a big blunder, or even a criminal act on the part of the government. If it comes out that way, then yeah, you're damn right, it's going to hurt gun control. So, to me, their fear just says that they somehow know what's coming. You know what I mean?

@@ -2276,16 +2276,16 @@ He doesn't like Hawaiians either. Charlie doesn't like most people, actually.
 I think that he feels that us Alaskans and Hawaiians aren't really part of the United States. You know, we're way up here.
 
 [02:35:51] Art Bell:  
-That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his.
+That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his limited-
 
 [02:36:00] Caller 32 (Rachel):  
-Oh yes, he being liberal,
+Oh yes, he being a liberal,
 
 [02:36:02] Art Bell:  
 Yeah,
 
 [02:36:03] Caller 32 (Rachel):  
-You know the liberals.
+You know them liberals.
 
 [02:36:04] Art Bell:  
 I do.

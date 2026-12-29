@@ -80,7 +80,13 @@ Mm-hmm. I just opened the book randomly and I came upon a couple of pictures of 
 A very pristine. You couldn't say there's nothing gory about.
 
 [00:07:17] Art Bell:  
-Oh no, no, no, no, no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
+Oh no, no, no, no, no. But, but this, this is real stuff. I mean-
+
+[00:07:22] Linda Moulton Howe:  
+That's right.
+
+[00:07:23] Art Bell:  
+These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
 
 [00:07:40] Linda Moulton Howe:  
 Well, yes, and I want you to announce the surprise, but so that people will also understand that with the crop circles is the first presentation ever of the work of the biophysicist Dr. Levengood, who we've had on Area 2000, and the work that he has done, in which he concludes that there are fundamental changes in the biophysical and biochemical structure of the plants that cannot be hoaxed. You can't change the molecular structure of a plant simply by walking on it. Something is affecting the molecular structure.
@@ -162,7 +168,13 @@ It may be that some people have a ability to interface their electrical brain fi
 And these again are impulses. They are not visions, but they become, as he said, you go to the impulses before imagination, or you go to the impulses of thought that you get like a quick intuitive flash, and they draw.
 
 [00:14:30] Art Bell:  
-Would the remote viewer have to understand in his or her own mind what that coordinate means geographically? Would you have to be no?
+Would the remote viewer have to understand in his or her own mind what that coordinate means geographically? Would you have to be-
+
+[00:14:38] Linda Moulton Howe:  
+No.
+
+[00:14:38] Art Bell:  
+No?
 
 [00:14:39] Linda Moulton Howe:  
 No, that's not the way it works. And why I answered with this is you were asking how might we access, let's say, another radio station that wasn't in this dimensional reality if we didn't have the technology to get there?
@@ -458,7 +470,7 @@ Now, this kind of thing doesn't happen very often, but Thomas Kuhn, in this bril
 He wrote it back in the '50s, and basically what he said was, when this happens, most the job of the established authorities is to resist it with all their might. They resist it with all their might, and it is almost as if they are genetically wired to defend the consensus against the hordes of heathen who are going to overturn everything we call real.
 
 [00:37:12] Art Bell:  
-I'm curious, Michael. Has there ever been an experiment where they have taken people and convinced them that the aliens have landed or the aliens are here, other than George Orwell's radio presentation? Has there been a modern apparent parallel to that, in which we've had an opportunity to observe exactly how a small body of people might react?
+I'm curious, Michael. Has there ever been an experiment where they have taken people and convinced them that the aliens have landed or the aliens are here, other than George Orwell's radio presentation? Has there been a modern, a parallel to that, in which we've had an opportunity to observe exactly how a small body of people might react?
 
 [00:37:41] Michael Lindemann:  
 That's a really neat question, and I wish I knew the answer.
@@ -627,7 +639,13 @@ Well, if it's in the aliens' hands, then we really don't know.
 Now we hear all kinds of guesses, and if you know, you hear them from the psychics, you hear them from the channelers, you hear them from the abductees who are rather consistent in the things they're saying. You hear it from ancient prophecy. You hear it from you know from. It's amazing. It's coming from every quarter of the compass that we are in the time zone. We have entered the time zone.
 
 [00:53:11] Art Bell:  
-Our lifetimes, Michael? Our lifetimes?
+Our lifetimes, Michael?
+
+[00:53:12] Michael Lindemann:  
+Right.
+
+[00:53:12] Art Bell:  
+Our lifetimes?
 
 [00:53:13] Michael Lindemann:  
 A lifetime before the end of this before the end of the decade.
@@ -725,10 +743,16 @@ Quite frankly, one of the best pieces of disinformation they ever put out was th
 That government doesn't very very very
 
 [01:00:20] Art Bell:  
-Just have proof they can keep a secret. We just have proof they can keep a secret.
+Just have proof they can keep a secret. We just had proof they can keep a secret.
 
 [01:00:25] Michael Lindemann:  
-I absolutely can keep a secret, and as a matter of fact, I get to train it on how to prove that they can keep a secret, which I think will teach a lot of people a lot of things.
+They absolutely can keep a secret.
+
+[01:00:26] Art Bell:  
+Uh-huh.
+
+[01:00:27] Michael Lindemann:  
+And as a matter of fact, let me just trot out another proof that they can keep a secret, which I think will teach a lot of people a lot of things.
 
 Just last November, we commemorated the 30th anniversary of the death of President Kennedy, and millions of words once again were written about the tragedy and so forth, and what we've shown once again is that the prevailing wisdom concerning the death of President Kennedy is just plain absurd. We have lived 30 years from that day, one of the greatest tragedies in American history, and we do not know the truth.
 

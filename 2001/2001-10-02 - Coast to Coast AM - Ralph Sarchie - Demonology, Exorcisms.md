@@ -362,7 +362,13 @@ I have friends that are commercial pilots, and in their mind, they know when the
 That's right.
 
 [00:26:48] Caller 7:  
-So their consensus, along with carrying arms, I mean carrying arms is one thing, but their consensus is make the cockpit a tight, secure area with a vault type door. That's what I think. Because there's nobody that needs to get in there, besides you know, two-way radio use from the steward or ground crew or whatever.
+So their consensus, along with carrying arms, I mean carrying arms is one thing, but their consensus is make the cockpit a tight, secure area with a vault type door.
+
+[00:27:00] Art Bell:  
+That's what I think.
+
+[00:27:01] Caller 7:  
+Because there's nobody that needs to get in there, besides you know, two-way radio use from the steward or ground crew or whatever.
 
 [00:27:08] Art Bell:  
 They need a dumbwaiter or something for coffee.
@@ -620,7 +626,19 @@ Well, you know, with that photograph, with the figure, the face on it.
 Yes.
 
 [00:45:02] Ralph Sarchie:  
-You know, I'm of the belief that you can take photographs of smoke and eventually get something out of it. You can. I'm pretty sure of that. I mean, I have one of my cops showed me a photograph, and he actually has a demonic face in the smoke. Oh, absolutely. It's there for real. And I will be trying to get you those photographs because the cops have taken some tremendous photographs down there. When I asked to look at the photographs, I was just looking to see, you know, what it looked like on the photograph. You know what the World Trade Center looked like on the photograph. And I wound up getting a different array of spirit energy on these photographs, literally hundreds, which is consistent with the amount of people that perished in that in those buildings. So I am continually the cops are coming up to me with their photographs now to look at them. I guess they all want to get some kind of spirit energy and they're not being disappointed with the stuff that they get. And I will get them to you when I get copies so you can put them up on your website.
+You know, I'm of the belief that you can take photographs of smoke and eventually get something out of it.
+
+[00:45:09] Art Bell:  
+You can.
+
+[00:45:10] Ralph Sarchie:  
+I'm pretty sure of that. I mean, I have one of my cops showed me a photograph, and he actually has a demonic face in the smoke.
+
+[00:45:20] Art Bell:  
+Oh, absolutely. It's there for real.
+
+[00:45:22] Ralph Sarchie:  
+And I will be trying to get you those photographs because the cops have taken some tremendous photographs down there. When I asked to look at the photographs, I was just looking to see, you know, what it looked like on the photograph. You know what the World Trade Center looked like on the photograph. And I wound up getting a different array of spirit energy on these photographs, literally hundreds, which is consistent with the amount of people that perished in that in those buildings. So I am continually the cops are coming up to me with their photographs now to look at them. I guess they all want to get some kind of spirit energy and they're not being disappointed with the stuff that they get. And I will get them to you when I get copies so you can put them up on your website.
 
 [00:46:15] Art Bell:  
 Well, what kind of things are they showing you, Sergeant?

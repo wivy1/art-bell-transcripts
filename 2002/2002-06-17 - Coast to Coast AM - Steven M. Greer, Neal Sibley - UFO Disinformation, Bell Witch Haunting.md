@@ -1379,7 +1379,7 @@ But yet I was a little uncomfortable with it, as you can imagine. But I then, as
 Oh.
 
 [01:47:01] Neal Sibley:  
-And he used to go around the country giving lectures at universities. And he said the fellow was brilliant. He sort of disappeared off the radar screen, moved to Europe or something. I wonder why. But. so right off the that you know I'm giving validation for this. I mean I make one phone call.
+And he used to go around the country giving lectures at universities. And he said the fellow was brilliant. He sort of disappeared off the radar screen, moved to Europe or something. I wonder why. But so right off the bat, you know I'm giving validation for this. I mean I make one phone call.
 
 [01:47:21] Art Bell:  
 Yeah, and boom.

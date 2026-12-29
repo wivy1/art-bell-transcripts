@@ -308,7 +308,7 @@ Well, in 2001, actually, about two weeks before our book went to the printer, ha
 All right, you do a lot on mounds. I know.
 
 [00:21:00] Gregory Little:  
-Yes.
+Oh yes.
 
 [00:21:00] Art Bell:  
 What are mounds? They're here in America, right?
@@ -673,10 +673,10 @@ Why do you believe that, or why do you believe that they believed that then?
 Well, we know. Why do I believe it?
 
 [00:46:24] Art Bell:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [00:46:26] Gregory Little:  
-Yes, sir. Modern, basically, it's from studying what the modern Native Americans know, and what we know about some Native American beliefs, when the very first Europeans came here, some of that was written down. We know that when the first settlers and the first priests and so on came in, those that made friends with the Native Americans found out a lot of their spiritual beliefs that had been handed down from antiquity. They did believe in a heaven and a hell. They literally did believe in a happy hunting ground, which the Cheyenne believe literally is the star Sirius. But anyway, they do believe in the literal existence of heaven and hell. They think heaven is a specific star, hell is banishment from that star. That belief is still held by many Native American tribes, and it's consistent with other religious beliefs, for that matter.
+Modern, basically, it's from studying what the modern Native Americans know, and what we know about some Native American beliefs, when the very first Europeans came here, some of that was written down. We know that when the first settlers and the first priests and so on came in, those that made friends with the Native Americans found out a lot of their spiritual beliefs that had been handed down from antiquity. They did believe in a heaven and a hell. They literally did believe in a happy hunting ground, which the Cheyenne believe literally is the star Sirius. But anyway, they do believe in the literal existence of heaven and hell. They think heaven is a specific star, hell is banishment from that star. That belief is still held by many Native American tribes, and it's consistent with other religious beliefs, for that matter.
 
 [00:47:28] Art Bell:  
 And so, you do believe that there it was and is was prior to Christ's time on Earth a heaven and hell?
@@ -946,7 +946,13 @@ Well, what event do I? I can't answer your question because I don't think that c
 I was afraid you were going to say that.
 
 [01:04:01] Gregory Little:  
-I don't either. I do not believe that we have the solution to all problems. The problems are man-made, based somewhat upon the nature of this physical world we're in. But I don't think we can solve all problems. They are beyond us. It's like how would you solve what's going on in the Middle East, which has been going on back into history from what we know as the beginning of time, and it still goes on.
+I'm very-
+
+[01:04:02] Art Bell:  
+I don't either.
+
+[01:04:03] Gregory Little:  
+I do not believe that we have the solution to all problems. The problems are man-made, based somewhat upon the nature of this physical world we're in. But I don't think we can solve all problems. They are beyond us. It's like how would you solve what's going on in the Middle East, which has been going on back into history from what we know as the beginning of time, and it still goes on.
 
 [01:04:33] Art Bell:  
 And seems to be squarely on course with biblical prophecy.
@@ -1033,7 +1039,7 @@ Let me tell you, there are a lot of people out there who believe that people of 
 Well, I don't believe they're possessed by demons. No, I have seen some things that would lead me to indicate that there may be such a thing as demons, but I don't believe they're possessed by demons. No.
 
 [01:08:53] Art Bell:  
-Oh, really? Now you've just surprised me. You've done research indicating or leading you to believe there might be demons.
+Oh, really? Now you've just surprised me. You've done research indicating or leading you to believe there might be demons? I thought you were-
 
 [01:09:01] Gregory Little:  
 I do believe, yes, within that electromag. Carl Jung believed it. Keel talked about it. I have. Yes, yeah, I do believe there is.

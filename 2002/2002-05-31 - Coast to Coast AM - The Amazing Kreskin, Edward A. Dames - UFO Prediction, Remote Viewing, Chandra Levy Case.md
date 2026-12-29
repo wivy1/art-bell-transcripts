@@ -243,7 +243,13 @@ Well, no.
 No. Yes, he did.
 
 [00:21:42] Art Bell:  
-No, he said that he was going to have. There was a number to call to find out when the meeting was going to be.
+No, he-
+
+[00:21:42] Caller 1:  
+Four?
+
+[00:21:43] Art Bell:  
+He said that he was going to have- there was a number to call to find out when the meeting was going to be.
 
 [00:21:48] Caller 1:  
 You said the other time you had him on. You said that.
@@ -327,10 +333,16 @@ Oh yeah.
 You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
 
 [00:27:31] Art Bell:  
-Yeah, we're just observers. Very interesting point, sir. That's all we can be here, I guess, right now, particularly in this situation, is observers. Now, I've asked for, but I don't know that I've received. In fact, last night's guest, Greenpeace guy, right, said that it would be absolutely catastrophic. You know that the amount of radiation that would get into the jet stream and be deposited around the world. I would like some realistic estimates by somebody who really knows. If there were to be a full exchange between India and Pakistan, and assuming they were mostly ground bursts, knowing the rough megatonnage, a scientist could certainly, it seems to me, do some pretty good projections. Not only on how many would die; they've certainly done that in the immediate area, but on what would be lifted into the upper atmosphere, the jet stream, and deposited right on our doorstep. I would think that would be one critical thing we would want to know right now. And I haven't heard anybody yet with a really good estimate of what would happen. Maybe they just don't know. East of the Rockies, you're on the air. Hello. Hello.
+Yeah, we're just observers. Very interesting point, sir. That's all we can be here, I guess, right now, particularly in this situation, is observers. Now, I've asked for, but I don't know that I've received. In fact, last night's guest, Greenpeace guy, right, said that it would be absolutely catastrophic. You know that the amount of radiation that would get into the jet stream and be deposited around the world. I would like some realistic estimates by somebody who really knows. If there were to be a full exchange between India and Pakistan, and assuming they were mostly ground bursts, knowing the rough megatonnage, a scientist could certainly, it seems to me, do some pretty good projections. Not only on how many would die; they've certainly done that in the immediate area, but on what would be lifted into the upper atmosphere, the jet stream, and deposited right on our doorstep. I would think that would be one critical thing we would want to know right now. And I haven't heard anybody yet with a really good estimate of what would happen. Maybe they just don't know. East of the Rockies, you're on the air. Hello.
+
+[00:28:47] Caller 3 (Bob):  
+Hello?
+
+[00:28:47] Art Bell:  
+Hello.
 
 [00:28:48] Caller 3 (Bob):  
-Hello. It's Bob in Houston.
+It's Bob in Houston.
 
 [00:28:50] Art Bell:  
 Bob in Houston. Okay.
@@ -465,7 +477,7 @@ Yes.
 I've been wanting to call you ever since you started talking about those ear candles.
 
 [00:35:23] Art Bell:  
-Oh yes. huh.
+Oh yes. Uh-huh.
 
 [00:35:24] Caller 6:  
 When I was a teenager, my mom was into all that kind of stuff.

@@ -2584,19 +2584,19 @@ Yeah, and he's lived there for a while. I fully support him.
 Wow.
 
 [02:59:07] Caller 27 (Matt):  
-Do the laundry?
+Do his laundry.
 
 [02:59:08] Art Bell:  
-Can you
+Can you-
 
 [02:59:08] Caller 27 (Matt):  
-Feed him?
+Feed him.
 
 [02:59:09] Art Bell:  
 What? Well, at 202 feet, he ought to be able to hit a cell site real well or something. Actually, he could almost broadcast direct to me.
 
-[02:59:18] Caller 27 (Matt):  
-He does. He has a cell phone.
+[02:59:15] Caller 27 (Matt):  
+Yeah, he does. He has a cell phone.
 
 [02:59:19] Art Bell:  
 He could almost broadcast direct to me.

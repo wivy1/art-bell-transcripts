@@ -1158,10 +1158,10 @@ So the answer is yes. Is it purported to have actually been penned by Christ?
 The Talmud of Jmmanuel itself?
 
 [01:21:28] Art Bell:  
-Yes.
+Yes, uh-huh.
 
 [01:21:28] James W. Deardorff:  
-Huh. Oh no, that's another long story. One of his disciples penned it. Most of it in India, apparently, and only later, after Jmmanuel's death, did his eldest son carry back the long story. Then several scrolls were apparently a copy along with it back to Palestine. The copies, one copy was probably distributed around and helped get Gnosticism going, which flourished in the second century. And the other copy was the one that was encased in resin and hidden in the original tomb site.
+Oh no, that's another long story. One of his disciples penned it. Most of it in India, apparently, and only later, after Jmmanuel's death, did his eldest son carry back the long story. Then several scrolls were apparently a copy along with it back to Palestine. The copies, one copy was probably distributed around and helped get Gnosticism going, which flourished in the second century. And the other copy was the one that was encased in resin and hidden in the original tomb site.
 
 [01:22:06] Art Bell:  
 With regard to that one, professor, was the original Talmud ever carbon dated before it was destroyed?

@@ -47,10 +47,10 @@ Yes.
 From the NASA shots in Turkey of the eclipse.
 
 [00:09:26] Art Bell:  
-Yes, when objects were sighted. Yeah.
+Yes, when objects were sighted.
 
 [00:09:28] Richard C. Hoagland:  
-Now we have come to the conclusion, and this has not been easy because getting, you know, good copies and high signal to low noise copies of that video has been not easy. But we have done it finally, and we have analyzed what's on these images, and we have come to the conclusion that the objects recorded on that camera were, in fact, flash bulbs and light pole stanchions in a cutaway shot of the crowd taken just before totality itself.
+Yeah. Now we have come to the conclusion, and this has not been easy because getting, you know, good copies and high signal to low noise copies of that video has been not easy. But we have done it finally, and we have analyzed what's on these images, and we have come to the conclusion that the objects recorded on that camera were, in fact, flash bulbs and light pole stanchions in a cutaway shot of the crowd taken just before totality itself.
 
 [00:10:00] Art Bell:  
 Oh.
