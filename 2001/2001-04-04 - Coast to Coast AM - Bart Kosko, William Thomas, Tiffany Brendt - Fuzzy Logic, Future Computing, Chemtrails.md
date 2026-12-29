@@ -101,7 +101,7 @@ Well, I had just literally gotten off the air just a few hours before that, and 
 In 45 minutes from 12:10 p.m. to 12:55 p.m. 30 jets.
 
 [00:10:05] Art Bell:  
-What jets? You're not really-I wouldn't think-in New Hampshire, you'd be over any major air traffic lanes. If you were in New Jersey, New York, somewhere there, I could imagine it. But where you are, I wouldn't think that many jets ought to be flying.
+That's a lot of jets. All right, you're not really-I wouldn't think-in New Hampshire, you'd be over any major air traffic lanes. If you were in New Jersey, New York, somewhere there, I could imagine it. But where you are, I wouldn't think that many jets ought to be flying.
 
 [00:10:21] Tiffany Brendt:  
 No, and it's not something that we had ever witnessed before. Not even Lou, who is ex-military, and I used to live in Mamaroneck, New York, which is just north of New York City, and of course you know the jet traffic that you would normally see down there. This still wasn't like that. This was very different,

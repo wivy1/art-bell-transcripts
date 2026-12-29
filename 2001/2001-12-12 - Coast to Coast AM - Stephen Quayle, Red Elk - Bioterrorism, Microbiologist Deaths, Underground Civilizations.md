@@ -2045,10 +2045,10 @@ Well, not a nice thing. But the guy gets a little heady.
 Does he?
 
 [02:21:41] Red Elk:  
-But yes, I can go on with phone calls and well, yeah,
+But yes, I can go on with phone calls and do the best-
 
 [02:21:46] Art Bell:  
-I understand. But in the meantime, let's have the address.
+Well, yeah, I understand. But in the meantime, let's have the address.
 
 [02:21:49] Red Elk:  
 All right, it is Red Elk.

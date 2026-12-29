@@ -3661,10 +3661,10 @@ Art Bell tea. That's right.
 That would probably be squatchy, huh?
 
 [02:41:11] Art Bell:  
-Well, that's why you know I decided. Somebody wrote me a note and said exactly that, and said that don't drink any of the water I brought. So I didn't bring any of my water for taste testing. Well, anyway, we
+Well, that's why you know I decided. Somebody wrote me a note and said exactly that, and said that don't drink any of the water I brought. So I didn't bring any of my water for taste testing. Well, anyway, listen-
 
 [02:41:25] Caller 41 (Kendra):  
-Know why you want us to buy that that water filter system.
+Yeah, we know why you want us to buy that, that water filter system.
 
 [02:41:30] Art Bell:  
 Well i i i don't want to I don't want to demean Portland's water supply in any way.

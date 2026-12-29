@@ -2162,10 +2162,7 @@ Areas that are so deep that you can't see the bottom, and it's starting to get w
 That's always been one of my biggest fears, Kathy. The earth opening up and falling in. I don't like that.
 
 [02:19:56] Caller 30 (Kathy):  
-As a kid, I always thought it was you know fantasy when they talked about that. You know, in the dinosaur movies and
-
-[02:20:03] Art Bell:  
-Stuff.
+As a kid, I always thought it was you know fantasy when they talked about that. You know, in the dinosaur movies and stuff?
 
 [02:20:04] Art Bell:  
 Sure.

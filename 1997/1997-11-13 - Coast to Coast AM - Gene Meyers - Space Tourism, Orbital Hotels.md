@@ -578,7 +578,7 @@ Wow!
 Right now, you notice the tanks are orange. That that orange coloration is a kind of a foam insulation that's sprayed on the outside of the tank to help keep the you know the liquid fuels cold during the launch cycle. Before they put that insulation on, of course, the tanks, which are made of aluminum, are shiny. So one of the things that NASA that would that might have to be done in orbit probably would have to be done in orbit, would be to peel off that insulation, which means that you'd have a
 
 [01:09:50] Art Bell:  
-Very bright shiny aluminum.
+A very bright shiny aluminum.
 
 [01:09:52] Gene Meyers:  
 Exactly, a very bright shiny aluminum up there, and because there's no atmosphere, it wouldn't, you know, it wouldn't corrode.

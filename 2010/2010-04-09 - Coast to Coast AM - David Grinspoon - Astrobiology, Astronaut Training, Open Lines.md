@@ -1099,7 +1099,7 @@ I am in Indiana.
 Indiana, okay.
 
 [02:21:24] Caller 13:  
-Yes, sir. And I had to get a chuckle out of what you guys were talking about earlier. Excuse me, I'm at work with the professor earlier when you were speaking of, like, the other aliens, possible aliens, and you were saying something about how they might turn us into soup, and worried about that. And I couldn't help but think how that other scientists knew.
+Yes, sir. And I had to get a chuckle out of what you guys were talking about earlier. You have to excuse me, I'm at work. With the professor earlier when you were speaking of, like, the other aliens, possible aliens, and you were saying something about how they might turn us into soup, and worried about that. And I couldn't help but think how that other scientists knew.
 
 [02:22:02] Art Bell:  
 Well, they might turn us into soup, sir. I mean, if really realistically, if you were an alien and you studied our society or our various societies, what conclusions would you come to? We're constantly at war. We're constantly killing each other. If you observed our television, for example, you would probably imagine that that's what we do every day: is draw guns and kill people, and so.

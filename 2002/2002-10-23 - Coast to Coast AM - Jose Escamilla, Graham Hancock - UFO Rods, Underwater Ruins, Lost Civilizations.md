@@ -873,7 +873,7 @@ No, the ancient Egyptian texts are very clear on this matter. And when you follo
 Would you believe it to be true that not only is there an individual price to be paid, but there is a larger societal price to be paid? That when you reach a certain level of debauchery and corruption and essential uselessness, that things are wiped clean, or is that simply a sort of religious based myth?
 
 [01:49:16] Graham Hancock:  
-No, I don't think it's a myth. In fact, some of the hard lessons of recent history show it to be so. Well, the Buddhists would call it karma. That there is such a thing as a national karma, as a societal karma, and if a society goes down the road of destruction, of cruelty, of treating human beings as though they are consumable objects, of delighting in misery and pain, if a society goes down that road, sooner or later, it will be destroyed itself. It will either destroy itself or others will destroy it. It cannot stand.
+No, I don't think it's a myth. In fact, some of the hard lessons of recent history show it to be so. Well, the Buddhists would call it karma. That there is such a thing as a national karma, as a societal karma, and if a society goes down the road of destruction, of cruelty, of treating human beings as though they are consumable objects, of delighting in misery and pain, if a society goes down that road, sooner or later, it will be destroyed itself. It will either destroy itself or others will destroy it. It cannot stand. It cannot stand.
 
 [01:49:55] Art Bell:  
 Well, where virtually all traces or most traces are gone, then where is the learning? Where's the progression?

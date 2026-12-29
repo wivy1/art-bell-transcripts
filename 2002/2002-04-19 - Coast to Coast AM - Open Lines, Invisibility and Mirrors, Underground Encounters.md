@@ -3160,10 +3160,10 @@ Early summer of 1991.
 All right.
 
 [03:07:04] Caller 31 (Mark):  
-And I
+And, uh-
 
 [03:07:06] Art Bell:  
-Mean, at some point, I mean, my God, you see something that looks not of this earth with with no identify with marks that are as you probably well know the kind of thing that we believe we saw at Roswell. So somebody has to be thinking, Hey, maybe alien crashed vehicle of some kind or not of this earth. I mean, that would
+Well, I mean, at, at some point, I mean, my God, you see something that looks not of this earth with with no identify with marks that are as you probably well know the kind of thing that we believe we saw at Roswell. So somebody has to be thinking, Hey, maybe alien crashed vehicle of some kind or not of this earth. I mean, that would
 
 [03:07:30] Caller 31 (Mark):  
 That. That conversation was going on in the vehicle. Yes.

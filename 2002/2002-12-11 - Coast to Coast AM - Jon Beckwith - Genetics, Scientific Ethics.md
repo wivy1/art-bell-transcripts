@@ -203,7 +203,13 @@ All right. All right.
 I don't know. I don't have an answer. I was just curious.
 
 [00:31:30] Art Bell:  
-Well, all right. Number one, many have been seen on radar. Okay. In fact, about a week ago, they chased unknown contrails. They saw contrails moving from the Caribbean out across the U.S. mainland, and they scrambled jets and chased those. There are many other reports of U.S. planes chasing UFOs. Many reports. So the answer is a lot of times we do know about it. I think the real answer is the military just doesn't like to admit, for the most part, anything they can't do anything about.
+Well, all right. Number one, many have been seen on radar.
+
+[00:31:34] Caller 3:  
+Okay. Yeah.
+
+[00:31:34] Art Bell:  
+In fact, about a week ago, they chased unknown contrails. They saw contrails moving from the Caribbean out across the U.S. mainland, and they scrambled jets and chased those. There are many other reports of U.S. planes chasing UFOs. Many reports. So the answer is a lot of times we do know about it. I think the real answer is the military just doesn't like to admit, for the most part, anything they can't do anything about.
 
 [00:32:04] Caller 3:  
 That could very well be true. I was at D-Day, Normandy, Southern France, Iwo Jima, and Okinawa. On an unrelated note, and I saw the rise and fall of Adolf Hitler and the world leaders would be wise to recognize that in the antics of Saddam Hussein, this is how Adolf Hitler got his start, and he must be stopped at any cost.

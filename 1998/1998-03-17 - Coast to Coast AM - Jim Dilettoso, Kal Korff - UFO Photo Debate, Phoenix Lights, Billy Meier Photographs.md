@@ -692,7 +692,13 @@ Well, according to his testimony in the Discovery documentary, he was.
 Yeah, that has been subsequently denied by himself and others that he was not actually in Arizona when he said we did this and we did that. He was representing the affairs of the squadron as had been reported to him, and I invite anyone who is interested to call the Maryland Air National Guard and talk to Lieutenant Colonel Tanaka and ask him.
 
 [01:02:07] Art Bell:  
-All right, here's. Let's try and settle this. I believe that I've heard Kal make allegations that took some of the eight o'clock material, we'll call it that, and morphed it into ten o'clock material. Is that accurate, Kal?
+All right, here's-
+
+[01:02:08] Jim Dilettoso:  
+He was not there.
+
+[01:02:09] Art Bell:  
+Let's try and settle this. I believe that I've heard Kal make allegations that you, Jim, fraudulently took some of the eight o'clock material, we'll call it that, and morphed it into ten o'clock material. Is that accurate, Kal?
 
 [01:02:28] Kal Korff:  
 No, all I'm saying is that there were a lot of events going on that night, and that it's not possible scientifically to say everything seen up there was all due to a UFO. Hale-Bopp was out that night. There was a refueling operation. There are unexplained to this day reports of V-shaped objects. There was also a V formation that seemed to change shape, and there were flares that were dropped. There was a hodgepodge of things going on, Art, and I think you have to take each individual case on its own individual merit.

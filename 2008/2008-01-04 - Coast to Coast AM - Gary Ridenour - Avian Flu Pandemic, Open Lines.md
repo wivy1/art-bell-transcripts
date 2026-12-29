@@ -164,10 +164,10 @@ Hey, I got a question. Actually, two questions. If it's okay, sure. Okay, my fir
 No, I don't think I did that. But if people want to boycott. You know, they want to boycott. I don't care what people do. I mean, if they're angry, you know, whatever.
 
 [00:17:33] Caller 4 (Tim):  
-Okay, okay. I was just wondering because if Coast listeners boycott Fox, Fox will panic. Honestly, you know, I'm
+Okay, okay. I was just wondering because if Coast listeners boycott Fox, Fox will panic. Honestly.
 
 [00:17:43] Art Bell:  
-Not. I've never been big on boycotts. You know, I just write them an email and say, "You guys suck."
+You know, I'm not-I've never been big on boycotts. You know, I just write them an email and say, "You guys suck."
 
 [00:17:47] Caller 4 (Tim):  
 Okay. My second question is: You know, when Doctor Ridenour calls in, or when he comes on the next hour,

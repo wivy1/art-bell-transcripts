@@ -1020,7 +1020,13 @@ And Joe McMoneagle, who was one of the military remote viewers, again he was a n
 Something of you in effect remains there.
 
 [01:53:24] Courtney Brown:  
-It remains there for forever. Wow! In my book, I was given-I in my book, Cosmic Voyage-as a-as a what they call a calibration target, just to check on a-it's a verifiable target, just to check on your use of the procedures. I was given the target under totally blind conditions. Again, the Battle of Gettysburg, and you know, after doing the procedures, I did end up at the Battle of Gettysburg and describing it and even identifying it at the end of the session. This is the Battle of Gettysburg. It was a horrendous scene. It was very emotional because I just-I never saw so much, much, so much life ended so quickly. But-
+It remains there for forever.
+
+[01:53:26] Art Bell:  
+Wow!
+
+[01:53:26] Courtney Brown:  
+And in my book, I was given-I in my book, Cosmic Voyage-as a-as a what they call a calibration target, just to check on a-it's a verifiable target, just to check on your use of the procedures. I was given the target under totally blind conditions. Again, the Battle of Gettysburg, and you know, after doing the procedures, I did end up at the Battle of Gettysburg and describing it and even identifying it at the end of the session. This is the Battle of Gettysburg. It was a horrendous scene. It was very emotional because I just-I never saw so much, much, so much life ended so quickly. But-
 
 [01:54:02] Art Bell:  
 Don't you come out of them drained? I mean, how can you go through the Battle of Gettysburg, seeing it-

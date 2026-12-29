@@ -491,10 +491,10 @@ Sure, you bet. Real simple and straightforward. At the level of you can count th
 Gotcha.
 
 [00:54:51] John Cogan:  
-And so you just go on down, and when you hit the level of 10,500, here's what they found. They found there was an instantaneous 20 degrees Fahrenheit increase in the temperature of the atmosphere of the Earth.
+And so you just go on down, and when you hit the level of 10,500, here's what they found. They found there was an instantaneous 20 degrees Fahrenheit increase in the temperature of the atmosphere of the Earth. It went up-
 
 [00:55:05] Art Bell:  
-What was the increase again? By how much?
+What was- what was the increase again? By how much?
 
 [00:55:07] John Cogan:  
 20 degrees Fahrenheit.

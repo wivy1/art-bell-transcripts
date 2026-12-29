@@ -417,13 +417,13 @@ That the government's going to go in and slaughter them or something, yes.
 At least somebody sent out a broadcast back tonight that there was a general roundup of all militia leaders, et cetera.
 
 [00:38:00] Art Bell:  
-Oh, those are going out all the
+Oh, those are going out all the time.
 
 [00:38:01] Caller 5 (Ed):  
-Time, and it's pure nonsense because I talked to my brother. It was the militia leaders. Well,
+And it's pure nonsense because I talked to my brother. It was the militia leaders.
 
 [00:38:09] Art Bell:  
-That's what I mean about feeding the paranoia. That's what
+Well, that's what I mean about feeding the paranoia. That's what
 
 [00:38:13] Caller 5 (Ed):  
 We want to call it. Let's not feed the paranoia. Let's make sure people understand.

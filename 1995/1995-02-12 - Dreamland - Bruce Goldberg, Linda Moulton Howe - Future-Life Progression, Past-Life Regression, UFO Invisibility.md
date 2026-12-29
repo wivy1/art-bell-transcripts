@@ -836,10 +836,16 @@ Hi, this is Dr. Goldberg. Can I help you?
 Oh yes, I was wondering. Oh, you know how all science fact has proven that the Bible basically is wrong.
 
 [01:10:37] Bruce Goldberg:  
-Well, when you say the Bible is wrong, I don't know what you specifically mean. I
+Well, when you say the Bible is wrong, I don't know what you specifically mean. I mean, the-
 
-[01:10:41] Caller 5 (Saul):  
-Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're
+[01:10:41] Art Bell:  
+What do you mean, caller?
+
+[01:10:42] Bruce Goldberg:  
+Yeah.
+
+[01:10:43] Caller 5 (Saul):  
+Well, you- people would listen to this show and think that you- that you're evil. They don't- in church they say that aliens aren't real. They're
 
 [01:10:52] Bruce Goldberg:  
 Mm-hmm.

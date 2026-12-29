@@ -917,7 +917,7 @@ Yeah, and along came humans, and they-
 But we're not so well adapted. I mean, we don't have the hair and the protection for being outside. Mostly, we need to live inside, unless we're in a sort of a semi-tropical environment. Other than that, we need protection. We've got this skin, hardly any hair at all, and you know we can suffer and die very quickly in the elements if we don't know what we're doing. We're not adapted very well at all for the elements.
 
 [01:24:37] Robert W. Morgan:  
-We're terribly adapted actually, and without the assistance of animal skins to make leather and all this other sorts of we have a very tough time surviving. So we are the only unbalancing feature in all of nature.
+We're terribly adapted actually, and without the assistance of animal skins to make leather and all this other sorts of things, we have a very tough time surviving. So we are, uh, not- we are the only unbalancing feature in all of nature.
 
 [01:24:54] Art Bell:  
 I'm curious, how many reports like the one you just heard from a police officer, and here to come, his, oh I don't know whether it's his partner, but another police officer backing him up. How frequently do you get reports of this caliber?

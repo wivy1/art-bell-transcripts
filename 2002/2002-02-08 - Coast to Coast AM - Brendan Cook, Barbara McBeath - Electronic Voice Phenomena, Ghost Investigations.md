@@ -1504,7 +1504,13 @@ Over her.
 We are told that periodically to get out of a place we're investigating.
 
 [01:53:58] Art Bell:  
-Really. Mm-hmm. All right. We'll pick up on that in a second. Let's hear this.
+Really?
+
+[01:53:58] Barbara McBeath:  
+Mm-hmm.
+
+[01:53:59] Art Bell:  
+All right. We'll pick up on that in a second. Let's hear this.
 
 [01:54:02] Jenny Nielsen (recording):  
 The window's open.

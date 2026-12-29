@@ -755,10 +755,10 @@ For two reasons. First, firstly, because of the aura of sanctity and mystery tha
 How are you sure, Graham, that going through that metal door at the Sphinx wouldn't leave one roughly the same way?
 
 [01:43:09] Graham Hancock:  
-Because what is concealed there was meant to be found. Because these were repositories of records and traditions, not instruments of war and death. The Ark of the Covenant, in every description that has survived of it, sounds like an instrument that was designed to kill people, and that's what the Israelites used it for. That's what Moses and the Israelites used it for when they travelled to the Promised Land. When they knocked down the walls of Jericho with it, that's what it did to the Philistines when they briefly captured it. The Bible says the hand of God lay heavy upon the Philistines. This was an instrument designed to do damage and harm. Indeed,
+Because what is concealed there was meant to be found. Because these were repositories of records and traditions, not instruments of war and death. The Ark of the Covenant, in every description that has survived of it, sounds like an instrument that was designed to kill people, and that's what the Israelites used it for. That's what Moses and the Israelites used it for when they travelled to the Promised Land. When they knocked down the walls of Jericho with it, that's what it did to the Philistines when they briefly captured it. The Bible says the hand of God lay heavy upon the Philistines. This was an instrument designed to do damage and harm.
 
 [01:43:46] Art Bell:  
-Well, yes, but
+Indeed. Well, yes, but
 
 [01:43:47] Graham Hancock:  
 But the chambers under the Sphinx and the chamber inside the Great Pyramid were designed to contain records and tradition and information and secrets and wisdom, and these were intended to be found. You do not build a 200-foot-long shaft, 8 inches wide and 8 inches high, rising at an angle of 39 degrees through a 6,000,000-ton monument, leading to a door with two handles, unless it is your intention that at some time, at the right time, when the time is right, that that door should be opened.

@@ -3893,7 +3893,13 @@ Would like to hear from them. All right. What about your commander and some of t
 Well, I'm going to leave that up to them. I gave that information on how to contact them to Linda, and so I'll just leave it up to them if they want to come forward on this or not.
 
 [03:14:14] Art Bell:  
-So Linda's going to go ahead and contact them and see if they wish to. I assume she is. Uh huh. Can you imagine that this is still going on? In other words, do you think this was just an isolated incident, or in your imagination, do you imagine this has gone on for years?
+So Linda's going to go ahead and contact them and see if they wish to.
+
+[03:14:17] Robert Salas:  
+I assume she is.
+
+[03:14:18] Art Bell:  
+Uh huh. Can you imagine that this is still going on? In other words, do you think this was just an isolated incident, or in your imagination, do you imagine this has gone on for years?
 
 [03:14:35] Robert Salas:  
 Frankly, I think it has gone on for years. As a matter of fact, even around the Malmstrom or Great Falls area, there have been quite a few sightings. Even after ours, I think in 1975 there was another flap of sightings. So yes, I think this has happened since our incident.

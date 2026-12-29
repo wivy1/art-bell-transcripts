@@ -961,19 +961,31 @@ Might want to hit the database on that one.
 Well, it's called a book. Chapter 23.
 
 [01:52:02] Art Bell:  
-Huh. Well, that's right. I mean, as you get to it, you can get to it. Yeah.
+Huh. Well, that's right. I mean, as you get to it, you can get to it.
 
-[01:52:08] Bryan Sykes:  
-Was it's I will get to it. Uh huh.
+[01:52:07] Bryan Sykes:  
+Yeah, it was- It's- I will get to it.
+
+[01:52:16] Art Bell:  
+Mm-hmm.
+
+[01:52:16] Bryan Sykes:  
+It's-
 
 [01:52:17] Art Bell:  
 Does this ultimately really mean, Professor?
 
 [01:52:21] Bryan Sykes:  
-Yeah, I've got it.
+Here we are, I've got it.
 
 [01:52:22] Art Bell:  
-Okay. Yes.
+Okay.
+
+[01:52:22] Bryan Sykes:  
+Okay?
+
+[01:52:23] Art Bell:  
+Yes.
 
 [01:52:24] Bryan Sykes:  
 A survey of nearly 500 gay men.

@@ -316,10 +316,22 @@ Correct.
 Not lately.
 
 [00:28:58] Art Bell:  
-You're saying static electricity now has broken through increased broken through the humidity barrier.
+You're saying static electricity now has broken through the-
+
+[00:29:01] Caller 6 (John):  
+Increased.
+
+[00:29:02] Art Bell:  
+Broken through the humidity barrier?
 
 [00:29:04] Caller 6 (John):  
-Something like that. Uh-huh. I'm educated in electronics. I have a 2-year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet, you know, it shocked the cat nose or whatever.
+Something like that.
+
+[00:29:06] Art Bell:  
+Uh-huh.
+
+[00:29:08] Caller 6 (John):  
+I'm educated in electronics. I have a 2-year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet, you know, it shocked the cat nose or whatever.
 
 [00:29:34] Art Bell:  
 That's right. Yes.

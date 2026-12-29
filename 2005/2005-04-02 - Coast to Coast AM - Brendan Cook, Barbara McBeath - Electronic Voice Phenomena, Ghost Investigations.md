@@ -102,16 +102,16 @@ Well, all right.
 Having to DX between Louisville and Cleveland because WLS still isn't covering Saturday, unfortunately.
 
 [00:29:34] Art Bell:  
-Oh come on, WLS. I know. What could you possibly have to do that would be more important on a Saturday night?
+Oh come on, WLS.
+
+[00:29:36] Caller 3 (Alessandra):  
+I know.
+
+[00:29:37] Art Bell:  
+What could you possibly have to do that would be more important on a Saturday night than carry Coast?
 
 [00:29:40] Caller 3 (Alessandra):  
-Wouldn't believe it. And the first hour on Sunday as well.
-
-[00:29:44] Art Bell:  
-Anyway,
-
-[00:29:44] Caller 3 (Alessandra):  
-I have three quick questions for you. One about pizza, and two related to sleep.
+Wouldn't believe it. And the first hour on Sunday as well. Anyway, I have three quick questions for you. One about pizza, and two related to sleep.
 
 [00:29:50] Art Bell:  
 Pizza.

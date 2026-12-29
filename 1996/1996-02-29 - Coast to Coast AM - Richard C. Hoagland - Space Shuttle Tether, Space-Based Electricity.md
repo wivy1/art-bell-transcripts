@@ -20,25 +20,37 @@ No, that, that, that the orbits are totally wrong. There's no way that they coul
 Oh, you wouldn't think. I wouldn't have thought so either.
 
 [00:00:44] Richard C. Hoagland:  
-Well, it's simple celestial mechanics. That, that, I mean,
+Well, it's simple celestial mechanics. That, that, I mean, that-
 
 [00:00:47] Art Bell:  
-That can't be.
+Can't be.
 
 [00:00:48] Richard C. Hoagland:  
-It just doesn't make any sense. Right. See, all right. Let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and effect change that will preserve the environment.
+It, it just doesn't make any sense.
+
+[00:00:49] Art Bell:  
+Right.
+
+[00:00:49] Richard C. Hoagland:  
+I mean, see, all right. Let me, let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and effect change that will preserve the environment.
 
 [00:01:10] Art Bell:  
-Okay, that's
+Okay, that's, that's-
 
 [00:01:11] Richard C. Hoagland:  
-Earthquake.
+Be it earthquake
 
 [00:01:12] Art Bell:  
 Yeah, that's the end application.
 
 [00:01:13] Richard C. Hoagland:  
-The ionosphere, the ozone layer, whatever.
+or the ionosphere,
+
+[00:01:14] Art Bell:  
+Right.
+
+[00:01:14] Richard C. Hoagland:  
+the ozone layer, whatever.
 
 [00:01:15] Art Bell:  
 That's the end application.

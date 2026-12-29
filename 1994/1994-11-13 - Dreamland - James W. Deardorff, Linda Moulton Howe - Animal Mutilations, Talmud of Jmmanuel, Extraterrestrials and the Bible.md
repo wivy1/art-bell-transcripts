@@ -1228,7 +1228,19 @@ But you asked about the legitimacy of the Talmud of Jmmanuel, and all I can say 
 Well, the civilization that we have here does have its origin, its genetic origin from the Pleiades, and humanity hasn't been told that yet either. So that's going to be real interesting when here in 1995 this information starts to come out and the ancient records that has to do with papyri and scrolls are brought so that there's proof that what's being claimed now has documented validity to it.
 
 [01:28:04] James W. Deardorff:  
-Well, it'd be interesting to see if anything like that does happen in 1995. I've seen an awful lot of predictions of things like that earthquakes that didn't come true, but the idea of the earliest earthlings coming from the Pleiades is in the myths of quite a few different Indian tribes in the U.S., like the Cherokees and Forgotten Forts. The Mayans. Yeah, yeah, and as to the photon belt, oh, that was predicted as I recall. I think a year and a half ago that was supposed to show up, and it didn't show up. And now I think in another book it's predicted to occur within the next, you know, sometime between now and 1995. And if anything happens there, I don't know. Doesn't make too much sense to me.
+Well, it'd be interesting to see if anything like that does happen in 1995. I've seen an awful lot of predictions of things like that earthquakes that didn't come true, but the idea of the earliest earthlings coming from the Pleiades is in the myths of quite a few different Indian tribes in the U.S., like the Cherokees and, oh, I've forgotten four or five others.
+
+[01:28:29] Caller 9 (Fernando):  
+And the Mayans.
+
+[01:28:30] James W. Deardorff:  
+Yeah.
+
+[01:28:31] Caller 9 (Fernando):  
+Yeah.
+
+[01:28:32] James W. Deardorff:  
+And as to the photon belt, oh, that was predicted as I recall. I think a year and a half ago that was supposed to show up, and it didn't show up. And now I think in another book it's predicted to occur within the next, you know, sometime between now and 1995. And if anything happens there, I don't know. Doesn't make too much sense to me.
 
 [01:28:52] Caller 9 (Fernando):  
 I think the thing that's going to be most rejected by religions is going to be that Jesus, the man who was called Jesus Christ, whose actual name is Jmmanuel, when they attempted to crucify him, that he went into a coma rather than into death.

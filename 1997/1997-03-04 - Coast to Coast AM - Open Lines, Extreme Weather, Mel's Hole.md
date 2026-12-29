@@ -2286,7 +2286,13 @@ Yeah.
 And noticed a kind of a weird thing there in your scalp, and you parted your hair a little bit, and there it was, three sixes.
 
 [01:51:40] Caller 33 (Bob):  
-Well, what would you do? I'd find a way of erasing it.
+Well-
+
+[01:51:41] Art Bell:  
+What would you do?
+
+[01:51:43] Caller 33 (Bob):  
+I'd find a way of erasing it.
 
 [01:51:45] Art Bell:  
 Would you?

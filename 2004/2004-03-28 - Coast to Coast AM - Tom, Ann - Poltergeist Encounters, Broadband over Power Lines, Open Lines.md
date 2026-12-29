@@ -2871,10 +2871,10 @@ Absolutely.
 All right, thank you.
 
 [02:40:29] Art Bell:  
-I, you know, of course, I'm sure you wish you'd had the Brownie with you at the time, but I
+I, you know, of course, I'm sure you wish you'd had the Brownie with you at the time, but, um-
 
 [02:40:35] Caller 29 (Ken):  
-Could, if I could have had those pictures, I'd be in the Enquirers all over the newsstand.
+I could have- if I could have had those pictures, I'd be in the Enquirers all over the newsstand.
 
 [02:40:38] Art Bell:  
 Have a great morning, sir.

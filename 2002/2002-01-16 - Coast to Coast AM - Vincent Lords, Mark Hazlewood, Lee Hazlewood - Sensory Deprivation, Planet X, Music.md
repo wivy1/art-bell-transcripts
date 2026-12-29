@@ -227,7 +227,13 @@ So you see, Vincent and I are really talking, with the exception of about 10 sec
 Right. Absolutely.
 
 [00:16:11] Art Bell:  
-So you have a website. Mm-hmm. Okay. Why don't? Is it a long address?
+So you have a website.
+
+[00:16:13] Vincent Lords:  
+Mm-hmm.
+
+[00:16:13] Art Bell:  
+Okay. Why don't- Is it a long address?
 
 [00:16:16] Vincent Lords:  
 It's `vincentlords.com`.

@@ -630,10 +630,10 @@ And yet, at the individual single level, how does Betty or how does Bob affect w
 Well, there's going to be changes. That's for certain. But there are also people now. A lot of people feel you know the breakdown of the government and everything, but this would be a terrible thing because there are some good people in government. It's just that the general populace has got to get more involved, and I know a lot of people feel as if, well, what's the use of voting? You know, we can't do anything about it because a lot of them already have their men in place and everything for what they want to do with the one worlders and so forth. But we can't give up like that.
 
 [01:13:59] Art Bell:  
-We have
+Well, that-
 
 [01:14:00] Betty Andreasson Luca:  
-To fight for the truth.
+We have to fight for- for the truth.
 
 [01:14:02] Art Bell:  
 That's a wonderful, cheerful point in which to end it. Even though Bob and I basically agree, I want to thank you both for being with us.

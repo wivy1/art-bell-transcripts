@@ -831,19 +831,19 @@ Oh my God!
 Well, and I jumped and ran out of the house.
 
 [01:00:00] Art Bell:  
-Oh, at least, at least. All right, sir. One,
+Oh, at least, at least. All right, sir.
 
 [01:00:04] Caller 6 (Tony):  
-One other thing.
+One, one other thing.
 
 [01:00:05] Art Bell:  
-Oh,
+Oh.
 
 [01:00:06] Caller 6 (Tony):  
-There was a. Like that's not
+There was a-
 
 [01:00:07] Art Bell:  
-Enough.
+Like that's not enough.
 
 [01:00:08] Caller 6 (Tony):  
 There was a friend of ours who lived across the street, and he had like eight or nine kids. This is similar to that that lady who said that her father was dropping her off, and she knew she would never see him again.

@@ -6678,10 +6678,10 @@ But the clone is its own individual person, even though it's identical. It will 
 True.
 
 [06:02:40] Art Bell:  
-As far as we
+And- and you ri-
 
-[06:02:41] Caller 51 (Chris):  
-Know, that's true.
+[06:02:40] Caller 51 (Chris):  
+As far as we know, that's true.
 
 [06:02:42] Art Bell:  
 Well, yeah, ripping its organs out on need or request, you know, it's not going to go over real well with that person.
