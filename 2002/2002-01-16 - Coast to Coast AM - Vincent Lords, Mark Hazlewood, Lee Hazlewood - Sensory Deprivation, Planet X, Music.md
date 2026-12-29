@@ -1643,7 +1643,13 @@ Rolling hills where the rain would just sort of roll down.
 Yeah, and it protects you against the high winds.
 
 [01:49:28] Art Bell:  
-Mm Ah, boy. If it's not one thing, it's another. West of the Rockies, you're on the air with Mark Hazlewood. Hello. Oh, hello.
+Mm Ah, boy. If it's not one thing, it's another. West of the Rockies, you're on the air with Mark Hazlewood. Hello.
+
+[01:49:36] Caller 4:  
+Hello?
+
+[01:49:36] Art Bell:  
+Hello.
 
 [01:49:37] Caller 4:  
 Are you familiar with Alexander Gurshtein?
@@ -1793,7 +1799,7 @@ What could they have done?
 Could have given up the state of slavery themselves, and they didn't.
 
 [02:00:09] Art Bell:  
-And then what? Yeah, but what would have changed? I mean, planetary mechanics are planetary mechanics.
+And then what? Yeah, but what would have changed? I mean, planetary mechanics, sir, are planetary mechanics.
 
 [02:00:15] Caller 6 (Michael):  
 Okay, I'll tell you what would have changed. You see, that's why you're the master of what you do. You draw that out of people, and now you're going to make me sound flaky. What I'm saying is that there is a vibrational pattern that we establish in the behavior on Earth as people that influences the electromagnetic, geographical, gravitational, what have you, pathways, signs, and seasons are out there. In other words, all right,
@@ -2003,10 +2009,22 @@ Well, then they know exactly what I just said.
 That's what I'm saying.
 
 [02:21:04] Art Bell:  
-Yeah, a lot of people would think about a lot of things if they knew this was true. They'd start thinking about all kinds of things. It'd be interesting to see what the world would do. Maybe we'll find out. First-time caller line, you're on the air with Mark Hazlewood. Hello. Hello. Yes, sir. Where are you?
+Yeah, a lot of people would think about a lot of things if they knew this was true. They'd start thinking about all kinds of things. It'd be interesting to see what the world would do. Maybe we'll find out. First-time caller line, you're on the air with Mark Hazlewood. Hello.
+
+[02:21:21] Caller 9:  
+Hello?
+
+[02:21:22] Art Bell:  
+Yes, sir. Where are you?
 
 [02:21:24] Caller 9:  
-I am in San Diego. Okay. I've heard a lot of stuff on your program, Art, and you know I can accept past civilizations long gone and yes, I can pretty much accept UFOs and stuff like that. But I have a hard time going along with this because if we're talking about two thirds of the world population being destroyed, I think it's kind of irresponsible and negligent to say that someone would try to debunk this when we're looking at this and it's less than two years away, especially with all the technology that we have out there now.
+I am in San Diego.
+
+[02:21:25] Art Bell:  
+Okay.
+
+[02:21:26] Caller 9:  
+I've heard a lot of stuff on your program, Art, and you know I can accept past civilizations long gone and yes, I can pretty much accept UFOs and stuff like that. But I have a hard time going along with this because if we're talking about two thirds of the world population being destroyed, I think it's kind of irresponsible and negligent to say that someone would try to debunk this when we're looking at this and it's less than two years away, especially with all the technology that we have out there now.
 
 [02:22:07] Art Bell:  
 Yeah, but what could we do to affect something of that size? I've had, you know, if it were true, I've had scientists on here who talk about affecting small objects that they might detect coming toward Earth, but something this size, believe me, I can tell you, they would say no way.

@@ -1837,7 +1837,13 @@ Well, what on the one side, what a wonderful way for moms to keep in touch with 
 Yeah.
 
 [01:57:40] Art Bell:  
-Okay. So we take a step forward technologically and possibly at times a step in reverse socially. It's true.
+Okay. So we take a step forward technologically and possibly at times a step in reverse socially.
+
+[01:57:48] Caller 22 (D):  
+Yeah.
+
+[01:57:48] Art Bell:  
+It's true.
 
 [01:57:50] Caller 22 (D):  
 Well, the thing, like you know, my husband and I, we live out here in the desert because we like to live out here in the desert.
@@ -1959,7 +1965,13 @@ Because of the way they're all tied into the whole world and how people get on t
 Do you think the internet is evil?
 
 [02:03:03] Caller 24 (Italian Stallion):  
-Yes, I do believe. I believe it's evil in its own way. But other than that, you have a good one, Art, and it's good. Good talking to you.
+Yes, I do believe. I believe it's evil in its own way, yes.
+
+[02:03:07] Art Bell:  
+Hmm.
+
+[02:03:08] Caller 24 (Italian Stallion):  
+But other than that, you have a good one, Art, and it's good. Good talking to you.
 
 [02:03:14] Art Bell:  
 All right, take care. There. Who does that sound like? Computers are evil. The internet is evil. Who's to say? Maybe, huh? Have you thought about it very much? Have you read that manifesto of the Unabomber, or even parts of it? It is, without a doubt, thought-provoking. I don't think you can read it without sitting down to do some serious questioning, and that's not to make a hero out of somebody who killed, is just to consider academically the statements made, and a lot of people, even over the weekend, very thoughtful people, George Will and others, suggested Jerry Spence, others who looked at this and talked about it, suggested these are things that many Americans may agree with these this attack on technology. First-time caller line, you're on the air. Hello.
@@ -2972,7 +2984,13 @@ Oh, yes, they are.
 No, they're not.
 
 [02:42:31] Art Bell:  
-They certainly are. Some some of the well, look, maybe you are an expert, but there are people I won't mention their names who are on the radio, do radio shows, and instruct people and have little programs about how not to pay taxes. They've been in jail. The experts.
+They certainly are. Some some of the well, look, maybe you are an expert, but there are people I won't mention their names who are on the radio, do radio shows, and instruct people and have little programs about how not to pay taxes.
+
+[02:42:46] Caller 37 (Rita):  
+Uh-huh.
+
+[02:42:46] Art Bell:  
+They've been in jail. The experts.
 
 [02:42:52] Caller 37 (Rita):  
 Well, I know that I've seen enough evidence that of people that have done this.

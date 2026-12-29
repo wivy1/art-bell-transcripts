@@ -205,7 +205,13 @@ I happened to be raised by parents who were not religious. We lived in a house, 
 So you were unchurched.
 
 [00:20:01] Gregory Paxson:  
-I was unchurched, and my experiences in church are mostly funerals and weddings, and a few curiosities. You know, I attended high mass at Christmas with a relative who had to show up, and that was fascinating. I mean, as a hypnotist, watching this process-you know, with the swinging scepter and the incense, and the call and response with the congregation, in which people are repeating the words "I am a sinner," and you know, the most powerful form of suggestion is not hypnotic trance; it's repetition.
+I was unchurched, and my experiences in church are mostly funerals and weddings,
+
+[00:20:08] Art Bell:  
+Mm-hmm. Um-
+
+[00:20:11] Gregory Paxson:  
+and a few curiosities. You know, I attended high mass at Christmas with a relative who had to show up, and that was fascinating. I mean, as a hypnotist, watching this process-you know, with the swinging scepter and the incense, and the call and response with the congregation, in which people are repeating the words "I am a sinner," and you know, the most powerful form of suggestion is not hypnotic trance; it's repetition.
 
 [00:20:39] Art Bell:  
 Yeah. So you saw-
@@ -1032,7 +1038,13 @@ Right?
 How do you get them to the appropriate place? How do you do that?
 
 [01:05:43] Gregory Paxson:  
-Well, I kind of hunt around. Now, I think any therapist would tell you when people have a problem, they want to address and they want to, you know, get over. Basically, they want it out of their life or at least calm it down a lot. There's a certain inner resistance to actually meeting up with it, so it's a combination of a desire to confront it and an inner motivation to some degree, avoid it.
+Well, I kind of hunt around. Now, I think any therapist would tell you when people have a problem, they want to address and they want to, you know, get over. Basically, they want it out of their life or at least calm it down a lot.
+
+[01:05:58] Art Bell:  
+Right.
+
+[01:05:58] Gregory Paxson:  
+There's a certain inner resistance to actually meeting up with it, so it's a combination of a desire to confront it and an inner motivation to some degree, avoid it.
 
 [01:06:10] Art Bell:  
 I gotcha.
@@ -1801,7 +1813,13 @@ And how else could he describe this to people who really were working with a ver
 Wow.
 
 [01:50:35] Gregory Paxson:  
-The distinction is this: when we're in a physical body, what we learn and accomplish stays with us karmically; it becomes part of our permanent being. What we learn in other dimensions is only to prepare us for living it out in the physical. So that doesn't stay with us permanently. One reason that people feel a certain spiritual longing is to reconnect with the learning that they accomplished before they came back into their body.
+The distinction is this: when we're in a physical body, what we learn and accomplish stays with us karmically; it becomes part of our permanent being.
+
+[01:50:47] Art Bell:  
+Right.
+
+[01:50:47] Gregory Paxson:  
+What we learn in other dimensions is only to prepare us for living it out in the physical. So that doesn't stay with us permanently. One reason that people feel a certain spiritual longing is to reconnect with the learning that they accomplished before they came back into their body.
 
 [01:51:08] Art Bell:  
 Okay,
@@ -2047,7 +2065,13 @@ The answer is yes.
 Okay, that makes sense to me. That makes some sense.
 
 [02:02:10] Gregory Paxson:  
-I mean, many clients have come to me because of dreams of past incarnations and some of a situation in a past incarnation that they keep having this dream about over and sometimes for years. And when I ask them to go back to the source of the dream, they describe not only what's in the dream but everything that happened before and after, and then that clears it up and they stop having the dreams because they're usually not fun dreams.
+I mean, many clients have come to me because of dreams of past incarnations and some of a situation in a past incarnation that they keep having this dream about over and sometimes for years.
+
+[02:02:26] Caller 2:  
+Yeah.
+
+[02:02:26] Gregory Paxson:  
+And when I ask them to go back to the source of the dream, they describe not only what's in the dream but everything that happened before and after, and then that clears it up and they stop having the dreams because they're usually not fun dreams.
 
 [02:02:40] Caller 2:  
 Okay, because I've always had the same dream that I've had for a long time. I've had three different drowning dreams, one of which is in a time that I can't that I think is in the future, but I'm not sure. But I know two for a fact are in the past. And I was and listening to you tonight, I was wondering if that's an indication of something. I don't know, so I don't want to hold this line too much. Art. I know other people want to talk.
@@ -2128,7 +2152,13 @@ That's a conversation for another time. I think.
 Surely, every now and then you'd run into a new soul. I mean, you know, a first incarnation. Maybe not frequently, but I bet it would eventually happen.
 
 [02:08:36] Gregory Paxson:  
-The only one I remember is an extraterrestrial guy who flew his ship into the Earth. It made a corkscrew motion, and he next described being born into a physical body, and that was his last lifetime. And in his current life, at the age of 31, he was the tech vice president of a major corporation in Chicago that would be familiar to anyone.
+The only one I remember is an extraterrestrial guy who flew his ship into the Earth. It made a corkscrew motion, and he next described being born into a physical body, and that was his last lifetime.
+
+[02:08:52] Art Bell:  
+Huh.
+
+[02:08:52] Gregory Paxson:  
+And in his current life, at the age of 31, he was the tech vice president of a major corporation in Chicago that would be familiar to anyone.
 
 [02:09:03] Art Bell:  
 Cool.

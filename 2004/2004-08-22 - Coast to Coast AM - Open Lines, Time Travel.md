@@ -791,10 +791,16 @@ Well, what did your children say they had seen? I mean, any did they get to anyt
 No, no, they didn't. But they were just walking up the corridor. They got caught before they could really-
 
 [01:19:02] Art Bell:  
-Doing what kids do. Exactly. Got it. Thank you very much. Yes, I don't know about detained indefinitely, but I suppose if there really are things that, in our wildest imagination, we do imagine may be beneath the ground in New Mexico and areas like the one I live in here, then yes, to actually see them, I suppose could get you detained indefinitely. Still, that's what children do. First-time caller line, you are on the air. Hello. Hello. Hello. Yes.
+Doing what kids do. Exactly. Got it. Thank you very much. Yes, I don't know about detained indefinitely, but I suppose if there really are things that, in our wildest imagination, we do imagine may be beneath the ground in New Mexico and areas like the one I live in here, then yes, to actually see them, I suppose could get you detained indefinitely. Still, that's what children do. First-time caller line, you are on the air. Hello. Hello.
+
+[01:19:39] Caller 11:  
+Hello?
+
+[01:19:39] Art Bell:  
+That's a- Yes. Hello.
 
 [01:19:41] Caller 11:  
-Hello. Is Art Bell?
+Is- is Art Bell?
 
 [01:19:42] Art Bell:  
 That would be me.

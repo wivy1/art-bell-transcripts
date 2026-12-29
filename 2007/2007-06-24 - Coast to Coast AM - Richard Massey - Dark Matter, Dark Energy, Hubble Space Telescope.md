@@ -1463,7 +1463,13 @@ Indeed, so my guest is Professor Richard Massey. He's had time on the Hubble Tel
 Okay, Walt. Thank you very much for hanging on. You're on the air once again with Professor Massey.
 
 [02:18:25] Caller 12 (Walt):  
-Thank you. We were talking about multiple universes and dimensions, and that's obviously very difficult to prove scientifically through replicable measurements. How come when somebody challenges something, particularly in a deep science like astronomy, and I'd mention this guy Halton Arp, who questions redshift, which is the equivalent of Doppler for the universe, like how far away everything is. He seems to have come up with some proof that the velocity component of redshift isn't the only thing you should consider. That there's an inherent component. Do you know anything about that controversy? Because he was essentially, from what I understand, totally barred from time on any telescope. And the funny thing is, that's Hubble's law, I believe, the redshift thing. And he started out working for Hubble when he was alive. Do you know anything about that?
+Thank you. We were talking about multiple universes and dimensions, and that's obviously very difficult to prove scientifically
+
+[02:18:31] Art Bell:  
+Mm-hmm.
+
+[02:18:32] Caller 12 (Walt):  
+through replicable measurements. How come when somebody challenges something, particularly in a deep science like astronomy, and I'd mention this guy Halton Arp, who questions redshift, which is the equivalent of Doppler for the universe, like how far away everything is. He seems to have come up with some proof that the velocity component of redshift isn't the only thing you should consider. That there's an inherent component. Do you know anything about that controversy? Because he was essentially, from what I understand, totally barred from time on any telescope. And the funny thing is, that's Hubble's law, I believe, the redshift thing. And he started out working for Hubble when he was alive. Do you know anything about that?
 
 [02:19:28] Richard Massey:  
 Right. Yes, you're right. That's exactly what Hubble was designed to do, and what Hubble Hubble's.

@@ -398,7 +398,13 @@ And I wrote my name, and he says, "Will you hand it to me?" And I did. Now, now 
 Right.
 
 [00:35:25] Caller 6 (Barb):  
-But I was no more than 2 feet away from him, and he held it in his hand, and he put his hand down, and I was watching his hand the whole time to see what was how he was going to do this. And he says, "Do you know where the paper is now?" And I said, "No." And he says, "Will you check your shoe? Will you take off your shoe and look inside of it?"
+But I was no more than 2 feet away from him, and he held it in his hand, and he put his hand down, and I was watching his hand the whole time to see what was how he was going to do this. And he says, "Do you know where the paper is now?" And I said, "No." And he says, "Will you check your shoe?"
+
+[00:35:52] Art Bell:  
+What? Your shoe?
+
+[00:35:52] Caller 6 (Barb):  
+"Will you take off your shoe and look inside of it?"
 
 [00:35:55] Art Bell:  
 Yes.
@@ -1027,7 +1033,19 @@ Have you met Steven Greer?
 I haven't. I hope to get him on my show.
 
 [01:22:30] Art Bell:  
-He's an amazing man, just amazing and absolutely driven. Driven is the only word you can use to describe Steven Greer.
+He's an amazing man.
+
+[01:22:33] Dan Aykroyd:  
+Yeah.
+
+[01:22:34] Art Bell:  
+Just amazing and absolutely driven.
+
+[01:22:37] Dan Aykroyd:  
+Mm-hmm.
+
+[01:22:37] Art Bell:  
+Driven is the only word you can use to describe Steven Greer.
 
 [01:22:40] Dan Aykroyd:  
 You know, Ronald Reagan said he saw one in his Beechcraft aircraft plane coming from Sacramento to L.A.

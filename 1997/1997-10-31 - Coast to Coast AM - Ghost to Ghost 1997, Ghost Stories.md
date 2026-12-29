@@ -1117,7 +1117,7 @@ Strange noise.
 No, no, big bang on my door. Yes.
 
 [01:50:54] Caller 13:  
-Yes. Yeah. What time was that approximately? Think it was 12:30, 1:30 over there in Nevada.
+Yes. Yeah. What time was that approximately, you think? Was it 12:30, 1:30 over there in Nevada?
 
 [01:51:01] Art Bell:  
 It seems to me it was like between twelve thirty and one, but I don't remember precisely. It scared the hell out of me.
@@ -1435,7 +1435,7 @@ Well, he doesn't really bother us, and I kind of get a kick out of him. He's jus
 Ah, yes, indeed. All right. Well, good luck to you. And of course, if it gets too bad, you're going to need to consult an exorcist. Now, there's a big dividing line between a little caress on the leg or a push, and something that begins to leave marks. When it leaves marks, then you need to begin to think about professional assistance in the form of a priest, an exorcist, something, because perhaps like the a lion that gets a taste for human beings. You know, it doesn't get better; it gets worse, and you've got to eliminate that lion before it gets to you. East of the Rockies, you're on the air. Hello. Oh, I'm sorry, I didn't push the button there. East of the Rockies, now you're on the air. Hello.
 
 [02:21:15] Caller 16 (Joy):  
-This is Joy from Wisconsin, Wells, Wisconsin.
+Art, this is Joy from Wisconsin Dells, Wisconsin.
 
 [02:21:18] Art Bell:  
 Hello, Joy.
@@ -2326,7 +2326,7 @@ Hello.
 Hello there.
 
 [03:45:08] Caller 28 (Anita):  
-I'm actually on the air.
+I'm actually on the air, huh?
 
 [03:45:09] Art Bell:  
 You're actually on the air. Yes.

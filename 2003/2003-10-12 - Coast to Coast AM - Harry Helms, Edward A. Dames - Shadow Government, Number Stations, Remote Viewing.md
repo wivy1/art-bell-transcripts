@@ -1481,7 +1481,7 @@ If we knew economically, it would be the end of our country, perhaps Canada's ec
 It's I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. This would have to be some sort of bioengineered item that would perpetuate its own existence, like some sort of horrible virus that would sweep across all of our wheat.
 
 [01:43:32] Edward A. Dames:  
-Well, it's exactly that. It would either be a fungi or a virus, and there are a number that attack wheat. Now we they have to be careful too, because soy and rice, for instance, are also grasses. Maize, sorghum, wheat, corn-they're all grasses. So you've got to be really careful when you genetically engineer this new particular agent that has to be highly virile and fast acting.
+Well, it's exactly that. It would either be a fungi or a virus, and there are a number that attack wheat. Now we they have to be careful too, because soy and rice, for instance, are also grasses. Maize, sorghum, wheat, corn-they're all grasses. So you've got to be really careful when you genetically engineer this new particular agent that has to be highly virile and fast acting. Take out-
 
 [01:43:57] Art Bell:  
 They could be committing suicide.
@@ -1493,7 +1493,7 @@ Correct. Yeah.
 By letting loose something like that, but you do honestly believe you know they have such a weapon now.
 
 [01:44:07] Edward A. Dames:  
-I know it via remote viewing, and I also know what's possible because of my own involvement in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very, very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
+I know it via remote viewing, and I also know what's possible because of my own involvement in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very, very fragile now. The immune system of our crops in America is really, really on thin ice. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
 
 [01:44:56] Art Bell:  
 Yeah, well, I can see, for example, that the Chinese as a state would certainly not directly do something like that, but would they put it in the hands of some terrorist who would just love to see the U.S. economy go up in flames and starving people and whatever it would produce?
@@ -1879,10 +1879,16 @@ Anyway, I say these things ahead of putting you on the phone with some folks out
 Fire away.
 
 [02:15:07] Art Bell:  
-First-time caller line. You're on the air with Major Ed Dames. Good morning. Hello.
+First-time caller line. You're on the air with Major Ed Dames. Good morning.
 
-[02:15:13] Caller 1:  
-Hello. Yeah. Hi. I'm from Great Falls, Montana.
+[02:15:12] Caller 1:  
+Hello.
+
+[02:15:13] Art Bell:  
+Hello.
+
+[02:15:14] Caller 1:  
+Yeah. Hi. I'm from Great Falls, Montana.
 
 [02:15:17] Art Bell:  
 Yes, ma'am.

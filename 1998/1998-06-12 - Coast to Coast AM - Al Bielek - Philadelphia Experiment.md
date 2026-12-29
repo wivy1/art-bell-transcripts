@@ -293,7 +293,13 @@ If you're thinking about a rotating antenna, the antenna was not physically rota
 Oh no, I've got you. I've got you. Now that's new. I don't remember that from the other interview. So now I understand there was no physical rotation going on. There were four radiating elements.
 
 [00:19:00] Al Bielek:  
-That's correct. Okay. By electrically phasing the signals in terms of the increase and decrease, the natural modulation phasing, you could produce a rotating field.
+That's correct.
+
+[00:19:01] Art Bell:  
+Okay.
+
+[00:19:01] Al Bielek:  
+By electrically phasing the signals in terms of the increase and decrease, the natural modulation phasing, you could produce a rotating field.
 
 [00:19:12] Art Bell:  
 Now that's my next question. And I, if I get too technical for you, let me know. The audience will have to bear with me. You mentioned modulation. Now you have a carrier frequency, which was 160 megahertz. Carrier frequency is just you know, like if I stop talking right now, folks, and there was dead air,
@@ -1807,20 +1813,26 @@ Sure. Thanks. All right.
 [01:50:07] Art Bell:  
 You're welcome. Wildcard line, you're on the air. Hi.
 
-[01:50:12] Caller 17 (Jerry):  
-Hi. I'll turn that radio on.
+[01:50:11] Caller 17 (Jerry):  
+Hi.
 
-[01:50:13] Art Bell:  
-Yes. Yes.
+[01:50:12] Art Bell:  
+Oh, turn that radio off.
 
 [01:50:13] Caller 17 (Jerry):  
-Hello. Hello. Right. This Jerry from Shady Cove, Oregon.
+Yes, yes. Hello. Yeah, hello, Art. This is Jerry from Shady Cove, Oregon.
 
 [01:50:16] Art Bell:  
 Shady Cove, Oregon.
 
 [01:50:18] Caller 17 (Jerry):  
-Yes. Okay. Yeah, I don't have the vocabulary that Ed Dames has. I'd like to, but I don't. But I just want to. So I'll just you just have to try to understand what I want to say. The first thing I want to say to your audience is not to believe the doomsday predictions this guy is giving out. If you believe him, you will be the loser. Prophecy is a gift of God, and any prophet that is less than 100% accurate is a false prophet, right?
+Yes.
+
+[01:50:18] Art Bell:  
+Okay.
+
+[01:50:19] Caller 17 (Jerry):  
+Yeah, I don't have the vocabulary that Ed Dames has. I'd like to, but I don't. But I just want to. So I'll just you just have to try to understand what I want to say. The first thing I want to say to your audience is not to believe the doomsday predictions this guy is giving out. If you believe him, you will be the loser. Prophecy is a gift of God, and any prophet that is less than 100% accurate is a false prophet, right?
 
 [01:50:46] Art Bell:  
 Well, you could say that.

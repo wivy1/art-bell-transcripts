@@ -76,7 +76,13 @@ Oh yes.
 We had about six this evening that did not go. You know, because when you're doing these shows in front of the front, we have just an enormous amount of static electricity.
 
 [00:15:14] Art Bell:  
-When you say don't go, you mean like one of the big one of those big giant firecrackers, the ones that go into the sky. Oh yes. Yeah. Right.
+When you say don't go, you mean like one of the big one of those big giant firecrackers, the ones that go into the sky?
+
+[00:15:20] Caller 2 (Stephen):  
+Oh yes.
+
+[00:15:21] Art Bell:  
+Yeah. Right.
 
 [00:15:22] Caller 2 (Stephen):  
 We're shooting shells that weigh, Art. Sometimes they weigh 12, 14 pounds apiece.
@@ -2983,7 +2989,13 @@ Yes.
 And I had a question that came up, and I'd never thought of it before. And it's a very simple question: Why, if our government knows that there are aliens and they've investigated it, why is it such a big secret? What exactly? Why do they benefit from keeping it a secret?
 
 [02:19:25] Art Bell:  
-Well, I can try to give you an answer. Okay. And it's that it's the same thing that Brookings came up with when they studied this exact question, and it could be that if there has been contact with an alien race or alien races, some of the questions or answers to the questions that we ponder on this program may already be answered, and it may be that some of the answers are judged by those who judge these things high up in government as not being palatable to the American people. Things, for example, that might suggest that the creator that many of you believe is our creator isn't, that instead our creators look really weird and are from a planet like Zeta Reticuli, and that they, in fact, are our creators. News like that would tend to go down not well with the world's public, and so that would be one reason definitely to keep it secret. I can think of others. You're on the air on the international line. Hello. Yes.
+Well, I can try to give you an answer. Okay. And it's that it's the same thing that Brookings came up with when they studied this exact question, and it could be that if there has been contact with an alien race or alien races, some of the questions or answers to the questions that we ponder on this program may already be answered, and it may be that some of the answers are judged by those who judge these things high up in government as not being palatable to the American people. Things, for example, that might suggest that the creator that many of you believe is our creator isn't, that instead our creators look really weird and are from a planet like Zeta Reticuli, and that they, in fact, are our creators. News like that would tend to go down not well with the world's public, and so that would be one reason definitely to keep it secret. I can think of others. You're on the air on the international line. Hello.
+
+[02:20:38] Caller 40:  
+Art?
+
+[02:20:38] Art Bell:  
+Yes.
 
 [02:20:39] Caller 40:  
 Yeah, it's nice to speak to you. I'm calling from near Toronto, Canada.

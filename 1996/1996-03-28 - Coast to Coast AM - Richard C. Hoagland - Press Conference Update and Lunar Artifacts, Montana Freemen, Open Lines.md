@@ -815,16 +815,16 @@ Yeah.
 Large, mile high, multiple mile high structures on the moon.
 
 [01:08:50] Caller 4 (Scott):  
-Really. Really. Wow. If I am not able to get to the website, how do I how can I obtain a picture of this?
+Really?
+
+[01:08:51] Art Bell:  
+Really.
+
+[01:08:52] Caller 4 (Scott):  
+Wow. If I am not able to get to the website, how do I how can I obtain a picture of this?
 
 [01:08:59] Art Bell:  
-The next best thing, I guess.
-
-[01:09:00] Caller 4 (Scott):  
-Thank you.
-
-[01:09:01] Art Bell:  
-Would be to subscribe to our newsletter. We're going to be getting them in there. I realize there are many people who don't have computers. The only other thing I can think to do as a way of getting all this out there is to put them in the newsletter and publish them, and hope that they are then published by others. So, naturally, anybody wanting to publish what we put in the newsletter needs to come to us and secure our permission to do so. But we have been very liberal with that, and will continue to be because the object is to get them out there. So, if you want a copy of our newsletter, ongoing every month, we do more and more and more. It's in there. Subscribe. The number is 1-800-917-4278. 1-800-917-4278. West of the Rockies, you're on the air. Hi.
+The next best thing, I guess, thank you, would be to subscribe to our newsletter. We're going to be getting them in there. I realize there are many people who don't have computers. The only other thing I can think to do as a way of getting all this out there is to put them in the newsletter and publish them, and hope that they are then published by others. So, naturally, anybody wanting to publish what we put in the newsletter needs to come to us and secure our permission to do so. But we have been very liberal with that, and will continue to be because the object is to get them out there. So, if you want a copy of our newsletter, ongoing every month, we do more and more and more. It's in there. Subscribe. The number is 1-800-917-4278. 1-800-917-4278. West of the Rockies, you're on the air. Hi.
 
 [01:10:09] Caller 5:  
 Yes. Hello. Hello. I went to Idaho for a while, and while I was there, I had a girlfriend, who her manager lived in Billings.

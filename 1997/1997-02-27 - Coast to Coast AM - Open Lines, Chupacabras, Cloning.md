@@ -379,7 +379,13 @@ Money.
 Do you think it's only money?
 
 [00:37:01] Art Bell:  
-Not only money, but there is another thing that occurs. Once a cover-up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two-thirds of the records are missing. You know what they attributed to? A computer virus.
+Not only money, but there is another thing that occurs. Once a cover-up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two-thirds of the records are missing. You know what they attributed to?
+
+[00:37:31] Caller 6 (Derek):  
+What's that?
+
+[00:37:31] Art Bell:  
+A computer virus.
 
 [00:37:33] Caller 6 (Derek):  
 Oh God.
@@ -3436,7 +3442,13 @@ And you know what it showed?
 What?
 
 [02:54:35] Art Bell:  
-It was just a scene of a living room, and it showed a little fish bowl, with a single piranha in the fish bowl. And then sitting in the background, there was this cat, and both of his front legs were in splints.
+It was just a scene of a living room, and it showed a little fish bowl, with a single piranha in the fish bowl.
+
+[02:54:44] Caller 71:  
+Mm-hmm.
+
+[02:54:45] Art Bell:  
+And then sitting in the background, there was this cat, and both of his front legs were in splints.
 
 [02:54:52] Caller 71:  
 That is funny.

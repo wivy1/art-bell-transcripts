@@ -157,7 +157,13 @@ Now, earlier tonight, I watched my cat, Abydos. As you know, or you probably kno
 Hi.
 
 [00:23:38] Art Bell:  
-Turn your radio off, please. Yes. Thank you. And where, pray tell, are you?
+Turn your radio off, please.
+
+[00:23:41] Caller 5:  
+Yes.
+
+[00:23:42] Art Bell:  
+Thank you. And where, pray tell, are you?
 
 [00:23:47] Caller 5:  
 I'm from New York, South Bronx.
@@ -193,7 +199,13 @@ Huh. Is there any missing time or any other effect that you had from it?
 Yes. Yes, I be having crazy dreams about it too.
 
 [00:24:47] Art Bell:  
-Well, maybe something happened to you. Sometimes the only way to really find out about something like that is to go back and have somebody hypnotically regress you. It wouldn't seem like the Bronx would be a place that would be UFO-infested, but on the other hand, why not? Because in the Bronx, you'd hardly ever take a moment to look up, would you? Wouldn't spend a lot of time with the sky. And in most cities, to be honest, most people they don't. They just they keep their eyes straight ahead, looking out for danger. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First-time caller line. You are on the air. Hello. Hi.
+Well, maybe something happened to you. Sometimes the only way to really find out about something like that is to go back and have somebody hypnotically regress you. It wouldn't seem like the Bronx would be a place that would be UFO-infested, but on the other hand, why not? Because in the Bronx, you'd hardly ever take a moment to look up, would you? Wouldn't spend a lot of time with the sky. And in most cities, to be honest, most people they don't. They just they keep their eyes straight ahead, looking out for danger. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First-time caller line. You are on the air.
+
+[00:25:28] Caller 6 (Tom):  
+Hello?
+
+[00:25:29] Art Bell:  
+Hi.
 
 [00:25:30] Caller 6 (Tom):  
 Is this -

@@ -602,7 +602,13 @@ That nobody's heard of them.
 Everybody goes Interpol. What, huh? So they're that effective? They hide in plain sight.
 
 [01:09:36] David Race Bannon:  
-Exactly. Exactly. Interpol itself, its actual name is the International Criminal Police Organization. It's been around since 1923. Designed specifically to encourage cooperation between international law enforcement officers. However, they also have their own officers. As a matter of fact, in Spain, there are those recent terrorist bombings, and CNN's on the scene, and they're filming, and they see these agents wandering around. They ask them where they're from, and they say Interpol, and disappear. And naturally, it's very difficult for anyone to get an interview with an Interpol officer. And when someone like myself writes a book about all of my years working for Interpol, the agency responds very negatively.
+Exactly. Exactly. Interpol itself, its actual name is the International Criminal Police Organization. It's been around since 1923. Designed specifically to encourage cooperation between international law enforcement officers. However, they also have their own officers. As a matter of fact, in Spain, there are those recent terrorist bombings, and CNN's on the scene, and they're filming, and they see these agents wandering around. They ask them where they're from, and they say Interpol, and disappear.
+
+[01:10:06] Art Bell:  
+Huh.
+
+[01:10:07] David Race Bannon:  
+And naturally, it's very difficult for anyone to get an interview with an Interpol officer. And when someone like myself writes a book about all of my years working for Interpol, the agency responds very negatively.
 
 [01:10:22] Art Bell:  
 Did they respond very negatively to you?
@@ -614,7 +620,13 @@ Oh, they certainly did.
 Really? In what form?
 
 [01:10:27] David Race Bannon:  
-Well, at first, there were veiled threats, and then ultimately they sent a number of Interpol officers to my home to encourage me to sign an affidavit that essentially denied the validity of the book. They would then use that affidavit to get the publisher to pull the book from the shelf.
+Well, at first, there were veiled threats, and then ultimately they sent a number of Interpol officers to my home
+
+[01:10:36] Art Bell:  
+Really?
+
+[01:10:37] David Race Bannon:  
+To encourage me to sign an affidavit that essentially denied the validity of the book. They would then use that affidavit to get the publisher to pull the book from the shelf.
 
 [01:10:48] Art Bell:  
 Well, now that must have been that must be in some moment when they put that down in front of you. How did that go?
@@ -662,7 +674,13 @@ Archangel was the code name of the subdirectorate because we always try to come 
 That's a cool name.
 
 [01:13:08] David Race Bannon:  
-Yeah, and we were designed specifically to locate those who buy and sell children across international lines for the child sex slavery trade, and also the resulting pornography that's sold. The numbers are staggering and ghastly, and the problem has not gone away over the past 20 years, but gratefully has gotten more attention in the international media.
+Yeah, and we were designed specifically to locate those who buy and sell children across international lines for the child sex slavery trade,
+
+[01:13:22] Art Bell:  
+Oh, yeah.
+
+[01:13:22] David Race Bannon:  
+And also the resulting pornography that's sold. The numbers are staggering and ghastly, and the problem has not gone away over the past 20 years, but gratefully has gotten more attention in the international media.
 
 [01:13:34] Art Bell:  
 So you think that, but just for the sake of the question, the problem of trade in children and child pornography is no, not necessarily any worse by magnitudes than it ever was, just more publicized.
@@ -1228,7 +1246,13 @@ I get it through my website all the time. I should say this: Interpol subdirecto
 Well, there certainly are others that have done your work. They have not written books; they choose to remain silent. So, in some way, do you think they? I mean, you did, after all, work with others occasionally. Did they come to terms with it, Doctor, in a way that you were not able to? Do you think?
 
 [02:18:29] David Race Bannon:  
-Oh, I think ultimately everyone must come to terms with it on their own, and some people have come to terms with it through macho posturing, and others come to terms with it in their own quiet way, because each individual has their own moral beliefs, their own religious beliefs, and their own experiences, I think that ultimately we all have to learn to live with it. And this is just the way I chose.
+Oh, I think ultimately everyone must come to terms with it on their own, and some people have come to terms with it through macho posturing,
+
+[02:18:39] Art Bell:  
+Yes.
+
+[02:18:40] David Race Bannon:  
+And others come to terms with it in their own quiet way, because each individual has their own moral beliefs, their own religious beliefs, and their own experiences, I think that ultimately we all have to learn to live with it. And this is just the way I chose.
 
 [02:19:01] Art Bell:  
 If weapons of mass destruction, Doctor, really were the motivation, as we the main motivation as we stated when we attacked Iraq, did we attack the wrong country?

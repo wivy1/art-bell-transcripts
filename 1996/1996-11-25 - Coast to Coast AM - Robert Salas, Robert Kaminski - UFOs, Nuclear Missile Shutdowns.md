@@ -601,7 +601,7 @@ That this occurred.
 Yeah. Let me read you just one part of the document that I received.
 
 [00:33:02] Art Bell:  
-Sure. Right.
+Sure. Go ahead.
 
 [00:33:03] Robert Salas:  
 And this is the only mention of UFOs. It says rumors of unidentified flying objects around the area of Echo Flight during the time of fault were disproven. A mobile strike team which had checked all November Flight's LFs on the morning of 16 March were questioned and stated that no unusual activity or sightings were observed.

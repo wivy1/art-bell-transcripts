@@ -992,10 +992,16 @@ Hello.
 Hi.
 
 [02:33:09] Caller 7:  
-Hi, my question.
+Hi, my question-
+
+[02:33:09] Michael Heiser:  
+Hello.
+
+[02:33:12] Caller 7:  
+Hello, my ques-
 
 [02:33:12] Art Bell:  
-Hello. Yeah, go ahead.
+Yeah, go ahead, hon. Yeah, go ahead.
 
 [02:33:14] Caller 7:  
 Okay, I'm sorry. My question is this: and kudos, Roswells, and hello, Mike. This stuff that's going on in the Middle East. Does that make the Christianity-Muslim fighting a moot point that the Bible really doesn't matter much other than a directional? And my other, in addition to that, do you think that?

@@ -1408,8 +1408,11 @@ Okay. And the guest was talking about like how he swallows glass and gets it to 
 [01:54:53] Art Bell:  
 Well, I guess no more than going through. I mean, think of it; it goes through your whole intestinal tract, right?
 
-[01:54:59] Caller 5 (Philip Edies):  
-Mm-hmm. Right. You don't feel it going through your body or anything, or
+[01:54:59] Todd Robbins:  
+Mm-hmm.
+
+[01:55:00] Caller 5 (Philip Edies):  
+Right. You don't feel it going through your body or anything, or
 
 [01:55:03] Art Bell:  
 Yeah, sure. That is a good question. Do you? I mean, have you spent days in ever in bed just with clutching your stomach, going ow?

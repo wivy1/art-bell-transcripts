@@ -1173,7 +1173,13 @@ And he says to me, "You just sit there and be quiet. I want to have my tea in pe
 I see.
 
 [02:32:05] Caller 29 (Sandra):  
-So I like am going. Oh my God! What if this guy like finishes his tea and starts to get a like a lumberjack T-shirt on, and you know those dark green pants that like engineers wear. He had clothes on like that, and I thought, what if he finishes his tea and starts taking off his clothes, thinking he's going to get into bed and go to sleep? So I start pounding my boyfriend with the side of my fist, all up and down his back as hard as I can. Right, just pounding him, and he won't wake up. He can't. He just won't wake up. And-
+So I like am going. Oh my God! What if this guy like finishes his tea and starts to get a like a lumberjack T-shirt on, and you know those dark green pants that like engineers wear.
+
+[02:32:24] Art Bell:  
+Mm-hmm.
+
+[02:32:25] Caller 29 (Sandra):  
+He had clothes on like that, and I thought, what if he finishes his tea and starts taking off his clothes, thinking he's going to get into bed and go to sleep? So I start pounding my boyfriend with the side of my fist, all up and down his back as hard as I can. Right, just pounding him, and he won't wake up. He can't. He just won't wake up. And-
 
 [02:32:50] Art Bell:  
 Okay, Sandra, we got to get to the end of this story. We're out of time here.

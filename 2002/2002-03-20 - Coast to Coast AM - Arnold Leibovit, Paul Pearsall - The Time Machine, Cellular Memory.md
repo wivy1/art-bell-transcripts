@@ -2036,7 +2036,19 @@ Okay, and of course we've got a link to all the books on the website right now. 
 Sure,
 
 [02:30:33] Art Bell:  
-I've dominated your time. East of the Rockies, you're on the air with Doctor Paul Pearsall. Hi. Hello. Yes, sir. You're on the air. Where are you?
+I've dominated your time. East of the Rockies, you're on the air with Doctor Paul Pearsall. Hi. Hello.
+
+[02:30:38] Caller 1:  
+Yes.
+
+[02:30:39] Art Bell:  
+Yes, sir.
+
+[02:30:39] Caller 1:  
+Yes.
+
+[02:30:39] Art Bell:  
+You're on the air. Where are you?
 
 [02:30:41] Caller 1:  
 Yeah, well, I'm in Ohio right now. I've worked in operating rooms for about eight years, and when I was up in Eastern Maine Medical Center up in Maine, you know I've told this story a few times. No one really believes it. I've done about 20 procurements, and Doc, you'd understand some of this. When I was an anesthesia tech, basically what I did, you know, assist the doc, make the slush, put the heart and all that in. So one night we were using a room that we don't normally use, and you know once you get the heart out, you know anesthesia's done.

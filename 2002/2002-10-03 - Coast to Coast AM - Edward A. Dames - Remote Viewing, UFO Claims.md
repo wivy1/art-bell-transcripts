@@ -1942,10 +1942,22 @@ It's not that smart.
 It isn't that smart. No, no. And even if you take Ebola and you modify it, or you take smallpox and you modify it, yes. Okay. It will still have the traits of the original species, but it will not be as viable as the original species. It'll do its job.
 
 [02:24:29] Art Bell:  
-That's really interesting. So you're saying we do not modify as efficiently as nature is able to do what would be the right word? Evolve?
+That's really interesting. So you're saying we do not modify as efficiently as nature is able to do what would be the right word? Evolve? Evolve-
 
-[02:24:46] Edward A. Dames:  
-Evolve to meet circumstances. To take advantage of circumstances. Correct. That's correct. I'm suggesting one other thing to you as well, that this idea of Gaia, that the Earth as a conscious entity,
+[02:24:42] Edward A. Dames:  
+To meet circumstances.
+
+[02:24:43] Art Bell:  
+To meet cir-
+
+[02:24:43] Edward A. Dames:  
+To take advantage of circumstances.
+
+[02:24:44] Art Bell:  
+Yeah, yeah, yeah.
+
+[02:24:45] Edward A. Dames:  
+That's, that's correct. That's correct. I'm suggesting one other thing to you as well, that this idea of Gaia, that the Earth as a conscious entity,
 
 [02:24:56] Art Bell:  
 Yes,
@@ -2173,16 +2185,16 @@ Then what we call something like this is a topical search in our work. It's a to
 It's like going to the Yahoo search engine, putting God, return, date.
 
 [02:39:26] Edward A. Dames:  
-Exactly.
+Exactly. Exactly.
 
 [02:39:27] Art Bell:  
 God, return, date.
 
 [02:39:30] Edward A. Dames:  
-Things like that. Exactly. So, and you know, junk in, junk out.
+Things like that. Exactly so. And, and, and you know, junk in, junk out.
 
 [02:39:35] Art Bell:  
-I bet. Well, yeah, but I bet Yahoo. Come to think of it, we probably have something on that.
+I bet, I- well, yeah, but I bet Yahoo, come to think of it, would probably have something on that.
 
 [02:39:39] Edward A. Dames:  
 It'll just it'll have discussion, but it's not going to give you a date.

@@ -776,19 +776,79 @@ Hello. Hi. This is excuse me, Dan in Virginia.
 Yes, sir.
 
 [01:28:42] Caller 2 (Dan):  
-Yes, Doctor Mallove, I had a chance to see a demonstration last year in Philadelphia. There was a group called Better World Technology, and they had Demonstrated what is known as Brown's gas. Are you familiar with that?
+Yes, Doctor Mallove, I had a chance to see a demonstration last year in Philadelphia.
+
+[01:28:48] Eugene Mallove:  
+Mm-hmm.
+
+[01:28:49] Caller 2 (Dan):  
+There was a group called Better World Technology.
+
+[01:28:52] Eugene Mallove:  
+Mm-hmm.
+
+[01:28:52] Caller 2 (Dan):  
+And they had demonstrated what is known as Brown's gas.
+
+[01:28:56] Eugene Mallove:  
+Mm-hmm.
+
+[01:28:57] Caller 2 (Dan):  
+Are you familiar with that?
 
 [01:28:58] Eugene Mallove:  
-Yes, I've heard of Brown's gas. In fact, I've recently talked to people whom I consider to be very sane, credible engineers who work with Brown's gas up in Canada. I had not followed the Brown's gas issue very much, but they're not claiming, in that case, overunity-that is, more energy out than in. Brown's gas, which is apparently a very unusual combination of oxygen and hydrogen split from water in a special way, the flame of this gas has some very unusual properties. Apparently, now I have not personally tested. I'm looking forward to testing it in the near future when I see these systems. But apparently, what happens is that the flame, this amazing flame coming out of the sun,
+Yes, I've heard of Brown's gas. In fact, I've recently talked to people whom I consider to be very sane, credible engineers who work with Brown's gas up in Canada. I had not followed the Brown's gas issue very much, but they're not claiming, in that case, overunity-that is, more energy out than in.
+
+[01:29:18] Caller 2 (Dan):  
+Right.
+
+[01:29:18] Eugene Mallove:  
+Brown's gas, which is apparently a very unusual combination of oxygen and hydrogen split from water
+
+[01:29:25] Caller 2 (Dan):  
+Yes.
+
+[01:29:25] Eugene Mallove:  
+in a special way.
+
+[01:29:27] Caller 2 (Dan):  
+Right.
+
+[01:29:27] Eugene Mallove:  
+The flame of this gas has some very unusual properties. Apparently, now I have not personally tested. I'm looking forward to testing it in the near future when I see these systems. But apparently, what happens is that the flame, this amazing flame coming out of the sun,
 
 [01:29:46] Caller 2 (Dan):  
 Is brighter than the sun.
 
 [01:29:47] Eugene Mallove:  
-Yes, but the gentleman who I consider to be a very reliable person testified to me personally, coming to my laboratory here in New Hampshire. He said, "Look, you can take this flame and you can draw it across your hand; it will not scorch you. And yet, an inch or two later, it crosses a piece of thin stainless steel; it will cut right through it. Obviously, that's shocking. What?
+Yes, but the gentleman who I consider to be a very reliable person testified to me personally, coming to my laboratory here in New Hampshire. He said, "Look, you can take this flame and you can draw it across your hand; it will not scorch you.
 
-[01:30:11] Caller 2 (Dan):  
-What? What? What? How can that be? It just works on the. My understanding of it is that it works on the particular heat temperature of each particular object.
+[01:30:03] Caller 2 (Dan):  
+Absolutely.
+
+[01:30:03] Eugene Mallove:  
+And yet, an inch or two later, it crosses a piece of thin stainless steel; it'll cut right through it."
+
+[01:30:09] Art Bell:  
+Wha-
+
+[01:30:09] Caller 2 (Dan):  
+Right.
+
+[01:30:09] Eugene Mallove:  
+Obviously, that's shocking.
+
+[01:30:11] Art Bell:  
+What?
+
+[01:30:11] Eugene Mallove:  
+Then, then-
+
+[01:30:12] Art Bell:  
+What, what, what, what? How can that be?
+
+[01:30:14] Caller 2 (Dan):  
+It just works on the- My understanding of it is that it works on the particular heat temperature of each particular object.
 
 [01:30:26] Eugene Mallove:  
 Well, let's be very clear about something. We do not know how this works. Let's, for the sake of argument, let's say it does work. Okay, let's say that demonstration is a reality. I would like to see it myself to be absolutely sure of this reality.
@@ -2225,7 +2285,13 @@ Isn't that interesting about cold fusion? Is like this is the engine that could 
 You're exactly right.
 
 [03:02:11] Caller 25 (Anthony):  
-Isn't that interesting? Art, I'm glad we both lived this long.
+Isn't that interesting?
+
+[03:02:13] Art Bell:  
+Mm-hmm.
+
+[03:02:13] Caller 25 (Anthony):  
+Art, I'm glad we both lived this long.
 
 [03:02:16] Art Bell:  
 Ah, me too.

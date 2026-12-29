@@ -718,7 +718,19 @@ Yes.
 Because I mean, let's face it. Your theory has merit because of those people in this world who die every day, and there are many-forty thousand, fifty, sixty, whatever-who die every day. Most of them, the great majority of them, are not children. I mean, obviously, some children die, but more than not, people get to live out a fairly reasonably full life, right? So you wouldn't, you just wouldn't expect the percentage of children that you get otherwise.
 
 [00:51:01] Brendan Cook:  
-Well, and to back up Barbara's theory, there have been numerous documented reports of you know Grandpa Joe passing away, and then a few weeks later, you know his grandson sees him as you know when he was 15 or 20. So I mean that happens all the time. People report that all the time.
+Well, and to back up Barbara's theory, there have been numerous documented reports of you know Grandpa Joe passing away, and then a few weeks later, you know his grandson sees him as
+
+[00:51:16] Barbara McBeath:  
+A young man.
+
+[00:51:16] Brendan Cook:  
+you know when he was 15 or 20. So
+
+[00:51:19] Art Bell:  
+Yeah.
+
+[00:51:20] Brendan Cook:  
+I mean that happens all the time. People report that all the time.
 
 [00:51:24] Art Bell:  
 All right. You do work mainly with audio, but you also do some video, and I know on your website you've got some video shots. How frequently do these voices that we hear get accompanied by something that you pick up on video?
@@ -1048,7 +1060,13 @@ Yeah, but if you were to average it out, you're saying probably about every two 
 Exactly. Yeah.
 
 [01:04:46] Barbara McBeath:  
-You know, if you're at an investigation for two hours, when we come home, there's another two hours to listen to the audio, and then another two hours to review the videotape.
+You know, if you're at an investigation for two hours, when we come home, there's another two hours to listen to the audio,
+
+[01:04:56] Art Bell:  
+Sure. Sure.
+
+[01:04:57] Barbara McBeath:  
+and then another two hours to review the videotape.
 
 [01:05:01] Art Bell:  
 Oh my gosh, that's an awful lot of work.

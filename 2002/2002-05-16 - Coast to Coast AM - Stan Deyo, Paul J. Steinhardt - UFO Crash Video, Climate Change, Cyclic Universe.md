@@ -341,10 +341,10 @@ Right.
 And I have never seen anything like this red dot business happening except when we had a real bad solar storm and a charge hit our north pole and clicked all the, you know, pegged all the needles on the, the needles on the-
 
 [00:28:58] Art Bell:  
-I recall. Yes. Yeah.
+I recall. Yes.
 
-[00:29:00] Stan Deyo:  
-Okay. Well, when that happened, for a day and a half after that, a big red circle like this bounced from the Pacific over to the Atlantic on the OTIS thermal map.
+[00:28:59] Stan Deyo:  
+Yeah. Okay. Well, when that happened, for a day and a half after that, a big red circle like this bounced from the Pacific over to the Atlantic on the OTIS thermal map.
 
 [00:29:10] Art Bell:  
 You got to click on this, folks, to begin to get the animation. Oh man, this is weird. What kind of-

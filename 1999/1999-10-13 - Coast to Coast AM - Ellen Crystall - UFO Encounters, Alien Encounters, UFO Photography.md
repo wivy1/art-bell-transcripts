@@ -3900,7 +3900,13 @@ Okay. Thank you.
 Turn your radio off.
 
 [04:14:08] Caller 20:  
-Hi, Art. Yes. I'm calling from Burnaby, B.C.
+Hi, Art.
+
+[04:14:09] Art Bell:  
+Yes.
+
+[04:14:09] Caller 20:  
+I'm calling from Burnaby, B.C.
 
 [04:14:10] Art Bell:  
 Yes, sir.

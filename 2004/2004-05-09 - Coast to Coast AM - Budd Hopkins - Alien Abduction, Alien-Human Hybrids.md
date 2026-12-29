@@ -373,13 +373,25 @@ No, I didn't say simple.
 All right. Okay. And okay. All right. All right. So in the meantime, we're confronted with these images that, of course, harken back to the horrors of all repressive regimes. Okay. So it's not helpful.
 
 [00:29:52] Art Bell:  
-No, I agree with you. It's certainly not helpful. No question about that. Not helpful. That's understating it. It's horrible. It's incompetent. How could it have happened? Behind the scenes, that's what they better be finding out. How the hell these were taken, allowed to be taken, and how they were allowed to be released? Wildcard line, you're on the air. Hello. Hello.
+No, I agree with you. It's certainly not helpful. No question about that. Not helpful. That's understating it. It's horrible. It's incompetent. How could it have happened? Behind the scenes, that's what they better be finding out. How the hell these were taken, allowed to be taken, and how they were allowed to be released? Sheesh. Wildcard line, you're on the air. Hello. Hello, hello.
 
 [00:30:21] Caller 6 (Linda):  
-Hello. Hi. Hi, Art. I'm a Canadian.
+Hello.
+
+[00:30:22] Art Bell:  
+Hi.
+
+[00:30:23] Caller 6 (Linda):  
+Hi, Art. I'm a Canadian.
 
 [00:30:25] Art Bell:  
-Another Canadian. All right. And I'm one of our regular lines too. What's your first name?
+Another Canadian. All right.
+
+[00:30:26] Caller 6 (Linda):  
+You bet.
+
+[00:30:26] Art Bell:  
+And on one of our regular lines too. What's your first name?
 
 [00:30:29] Caller 6 (Linda):  
 Linda.
@@ -517,7 +529,13 @@ All right, if you do, email me. Be happy to see it. East of the Rockies, you're 
 Hello.
 
 [00:38:54] Art Bell:  
-Hello. Yes.
+Hello.
+
+[00:38:55] Caller 9:  
+Hello.
+
+[00:38:56] Art Bell:  
+Yes.
 
 [00:38:57] Caller 9:  
 Can you hear me?

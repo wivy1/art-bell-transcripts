@@ -425,7 +425,13 @@ Yeah, it was weird though, because I'd be in the living room on the couch, and i
 And you knew you weren't doing lines of crack or whatever.
 
 [00:26:46] Mark Schwab:  
-Yeah, you know, and I was yeah. I don't. Never touched a drug in my life, and I barely drink. So. All right, so it's gonna be four days of that, and then Sunday night, technically Monday morning, 3:04 a.m. An alarm clock goes off, and I thought it was mine at first because I had to get up at seven. Looked up, wasn't seven o'clock, and it wasn't my alarm. It was one in a bedroom down the hall, a room that I hadn't been in in three days, and a clock that I had never touched. So I run down the hall. I turned this thing off, and how did this get on? And I thought somebody maybe had broke into the place. So I looked over the place, and nobody was in. The doors were still locked. I said, "Okay." I went back to bed, and I'm laying in there. It's driving me nuts. How did that clock get on? So I started hearing noise. Sounds like footsteps.
+Yeah, you know, and I was yeah. I don't. Never touched a drug in my life, and I barely drink. So. All right, so it's gonna be four days of that, and then Sunday night, technically Monday morning, 3:04 a.m. An alarm clock goes off, and I thought it was mine at first because I had to get up at seven. Looked up, wasn't seven o'clock, and it wasn't my alarm. It was one in a bedroom down the hall, a room that I hadn't been in in three days, and a clock that I had never touched. So I run down the hall. I turned this thing off, and how did this get on? And I thought somebody maybe had broke into the place. So I looked over the place, and nobody was in. The doors were still locked. I said, "Okay." I went back to bed, and I'm laying in there. It's driving me nuts. How did that clock get on?
+
+[00:27:39] Art Bell:  
+Mm-hmm.
+
+[00:27:41] Mark Schwab:  
+So I started hearing noise. Sounds like footsteps.
 
 [00:27:46] Art Bell:  
 Footsteps?
@@ -545,7 +551,13 @@ He's a friend of the family.
 And what did he say?
 
 [00:32:02] Mark Schwab:  
-He said he- I relayed everything to him. He's like, "Yep, sounds like you might have something in there." And as a Christian, you believe that they can't hurt you. They can scare you, but they can't harm you. So he, you know, he told me that, and I already knew that anyway. He basically reassured me, so yeah, that gave me enough gumption to at least go back in around 7 o'clock.
+He said he- I relayed everything to him. He's like, "Yep, sounds like you might have something in there." And as a Christian, you believe that they can't hurt you. They can scare you, but they can't harm you.
+
+[00:32:17] Art Bell:  
+Uh-huh.
+
+[00:32:18] Mark Schwab:  
+So he, you know, he told me that, and I already knew that anyway. He basically reassured me, so yeah, that gave me enough gumption to at least go back in around 7 o'clock.
 
 [00:32:29] Art Bell:  
 And you went back.

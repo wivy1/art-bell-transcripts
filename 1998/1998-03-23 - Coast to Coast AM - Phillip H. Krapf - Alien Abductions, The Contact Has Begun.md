@@ -944,7 +944,13 @@ Well, I would have thought the same thing, and I don't blame people for thinking
 Yep. Now, have you done a very careful examination of all this in your own mind, with regard to that? In other words, you are absolutely, positively convinced that this was not a delusion. This was not some quirk of the mind that has been so stable for so many years, suddenly slipping.
 
 [01:04:53] Phillip H. Krapf:  
-I have considered that. I know my memories are there. I believe in them. At the same time, I want to keep an open mind. It's been suggested by other researchers who have talked to me. They talk about strange things that I knew nothing about, since I'm not in the field, they talk about memory screens, and they're talking about oh, some other esoteric things that I didn't know what they were talking about, and suggested they suggested various things. The memories are there in my mind.
+I have considered that. I know my memories are there. I believe in them. At the same time, I want to keep an open mind. It's been suggested by other researchers who have talked to me. They talk about strange things that I knew nothing about, since I'm not in the field, they talk about memory screens,
+
+[01:05:19] Art Bell:  
+Yep.
+
+[01:05:20] Phillip H. Krapf:  
+And they're talking about oh, some other esoteric things that I didn't know what they were talking about, and suggested they suggested various things. The memories are there in my mind.
 
 [01:05:33] Art Bell:  
 And there was no attempt.
@@ -962,7 +968,13 @@ That's my perception. Yes, absolutely.
 Uh-huh. All right. This indoctrination. What did it explain about them, their purpose, and what you should do?
 
 [01:06:20] Phillip H. Krapf:  
-Okay, they said that they there is a an Intergalactic Federation of Sovereign Planets. Is what they call it. And they said that they monitor various civilizations that they come across, and when a particular civilization is on the verge of being able to go into space. I mean, really deep space,
+Okay, they said that they there is a an Intergalactic Federation of Sovereign Planets. Is what they call it. And they said that they monitor various civilizations that they come across,
+
+[01:06:42] Art Bell:  
+Mm-hmm.
+
+[01:06:43] Phillip H. Krapf:  
+And when a particular civilization is on the verge of being able to go into space. I mean, really deep space,
 
 [01:06:53] Art Bell:  
 Yes.

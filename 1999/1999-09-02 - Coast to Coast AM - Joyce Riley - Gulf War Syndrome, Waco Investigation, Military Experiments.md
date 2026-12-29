@@ -89,7 +89,13 @@ But the damn thing didn't move. And you're right; it was precisely in the easter
 Yeah, about that. Yeah.
 
 [00:26:48] Art Bell:  
-Uh-huh. Oh my! My, my, my, my! I don't know what to tell you. I saw it as well.
+Uh-huh.
+
+[00:26:48] Caller 1:  
+Yeah.
+
+[00:26:48] Art Bell:  
+Oh my! My, my, my, my! I don't know what to tell you. I saw it as well.
 
 [00:26:55] Caller 1:  
 Yeah. Okay. Well, the second thing is, I have a website, and I was wondering, can I put a link to your website from it?

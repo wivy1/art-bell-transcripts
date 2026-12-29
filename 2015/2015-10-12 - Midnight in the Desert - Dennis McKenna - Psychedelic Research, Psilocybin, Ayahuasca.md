@@ -329,7 +329,13 @@ Oh yeah, this totally wipes out the result of any other kind of treatment. I mea
 Okay, and again, I've got to ask. You say it's a combination of pharmaceutical effect and counseling. Well, other methods use lots of counseling along with whatever pill or gum or patch or whatever it is they offer, and they don't get anywhere near those rates of -
 
 [00:38:52] Dennis McKenna:  
-Right. Well, a lot of the counseling has to do with you know the preparation for the experience, right, and thinking about your problem, and you wish to quit smoking, and when you have this experience, you're going to, you know, be in a state of deep introspection where you're going to have to confront this. And so, a lot of it is to prepare people to, in terms of how they think of these problems. And when you of addiction, particularly, and when you say, "Well, is this pharmaceutical or is this psychological?" It really is a combination. But I think that with, I think that psychedelics in themselves do not cure addiction. What they do is they let you step out of the box a little bit and look at your behavior and look at your relationship to the other drug, the one you're abusing-alcohol, heroin, whatever-make it look at that relationship in a different light, and essentially see it as something that you know that's not you, that's not part of you, and you actually can make a conscious decision to change your behavior. You know, while you're out of the box, right? The question becomes: What happens when you come down and you re-enter your normal life?
+Right. Well, a lot of the counseling has to do with you know the preparation for the experience, right, and thinking about your problem, and you wish to quit smoking, and when you have this experience, you're going to, you know, be in a state of deep introspection where you're going to have to confront this. And so, a lot of it is to prepare people to, in terms of how they think of these problems. And when you of addiction, particularly, and when you say, "Well, is this pharmaceutical or is this psychological?" It really is a combination. But I think that with, I think that psychedelics in themselves do not cure addiction. What they do is they let you step out of the box a little bit and look at your behavior and look at your relationship to the other drug, the one you're abusing-alcohol, heroin, whatever-make it look at that relationship in a different light, and essentially see it as something that you know that's not you, that's not part of you, and you actually can make a conscious decision to change your behavior. You know, while you're out of the box, right?
+
+[00:40:10] Art Bell:  
+Sure.
+
+[00:40:10] Dennis McKenna:  
+The question becomes: What happens when you come down and you re-enter your normal life?
 
 [00:40:15] Art Bell:  
 Yes.
@@ -1531,13 +1537,19 @@ Right.
 So okay.
 
 [02:21:20] Caller 11:  
-They say he committed suicide, but they found that he had a bump on the head. And you know the story I'm talking about?
+They say he committed suicide, but they found that he had a bump on the head.
+
+[02:21:26] Art Bell:  
+Mm-hmm.
+
+[02:21:27] Caller 11:  
+And you know the story I'm talking about?
 
 [02:21:30] Art Bell:  
-Yes, I think we do. Yeah,
+Yes, I think we do.
 
-[02:21:33] Dennis McKenna:  
-There are several stories. Yeah, I mean the CIA. Well, as we were talking about a moment ago, talk about the immoral use of psychedelic drugs.
+[02:21:32] Dennis McKenna:  
+Yeah, there are several stories. Yeah, I mean the CIA. Well, as we were talking about a moment ago, talk about the immoral use of psychedelic drugs.
 
 [02:21:45] Art Bell:  
 There would be one.

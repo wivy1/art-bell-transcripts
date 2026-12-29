@@ -1982,7 +1982,13 @@ All right.
 [02:45:07] Art Bell:  
 All right. Thank you very much for the call. You, you take care.
 
-West of the Rockies, you're on the air. Hello. Going once, going twice. Hello. Yes, hello. You just barely made it.
+West of the Rockies, you're on the air. Hello. Going once, going twice.
+
+[02:45:16] Caller 24 (Ray):  
+Hello?
+
+[02:45:17] Art Bell:  
+Yes, hello. You just barely made it.
 
 [02:45:20] Caller 24 (Ray):  
 Hello, this is Ray from Washington State.

@@ -11,7 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good evening, Art.
 
 [00:02:38] Art Bell:  
-Good evening. Welcome back. Thank you. This show has been, I guess, cooking, or you've been developing the material for this for how long?
+Good evening. This-
+
+[00:02:39] Richard C. Hoagland:  
+Welcome back.
+
+[00:02:40] Art Bell:  
+Thank you. This show has been, I guess, cooking, or you've been developing the material for this for how long?
 
 [00:02:46] Richard C. Hoagland:  
 This has been in the oven for at least a month. At least a month.
@@ -578,7 +584,13 @@ Do you see where the face is?
 But that's what a rock is: regularly irregular.
 
 [00:27:41] Richard C. Hoagland:  
-Well. Right. The image you're looking at is about 20 miles wide.
+Well.
+
+[00:27:42] Art Bell:  
+Right?
+
+[00:27:42] Richard C. Hoagland:  
+But the image you're looking at is about 20 miles wide.
 
 [00:27:46] Art Bell:  
 Okay.

@@ -53,7 +53,25 @@ Right. Well, that frequently happens. Various satellites, including the Advanced
 Yes. Okay.
 
 [00:07:57] David Wilcock:  
-When this last one, the really big one, hit us on March 8, 1989, that was an X9 flare, and it did hit us directly. Most of Canada lost all their power grid. But here's the other thing: the terrestrial magnetic field deviated by 8 degrees in the span of just a few hours. Now think about how huge that is when you only have 360 in a circle. So we're talking a flare that's more than double that size. Yes. Possibly, if that 22 is right, it could have been triple that size, and it only basically missed us by just a hair.
+When this last one, the really big one, hit us on March 8, 1989, that was an X9 flare, and it did hit us directly. Most of Canada lost all their power grid. But here's the other thing: the terrestrial magnetic field deviated by 8 degrees in the span of just a few hours.
+
+[00:08:21] Art Bell:  
+Mm-hmm.
+
+[00:08:22] David Wilcock:  
+Now think about how huge that is when you only have 360 in a circle. So we're talking a flare that's more than double that size.
+
+[00:08:32] Art Bell:  
+Yes.
+
+[00:08:32] David Wilcock:  
+Possibly, if that 22 is right, it could have been triple that size,
+
+[00:08:35] Art Bell:  
+Yes.
+
+[00:08:35] David Wilcock:  
+and it only basically missed us by just a hair.
 
 [00:08:39] Art Bell:  
 Couple days, actually.

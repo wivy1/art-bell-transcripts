@@ -110,10 +110,10 @@ Hello.
 Hello. Hello.
 
 [00:28:16] Caller 3:  
-Art?
+This Art? Yes.
 
-[00:28:16] Art Bell:  
-Yes. It is. Yes. This is Art.
+[00:28:17] Art Bell:  
+It is. Yes. This is Art.
 
 [00:28:18] Caller 3:  
 Yes. Yes. I have a book. It's called Chapter Degrees, by R O N A Y N E. It's about the Masons. It explains all of their ceremonies and everything. It's copyrighted in 1901 and rewritten in 1963.

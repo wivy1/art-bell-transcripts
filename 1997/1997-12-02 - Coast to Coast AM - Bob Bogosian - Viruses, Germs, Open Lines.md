@@ -465,13 +465,19 @@ I mean, like when you wake up in the morning, sometimes go to the mirror and ask
 I don't wear lipstick.
 
 [00:30:58] Art Bell:  
-All right, Jesse, I don't know what to say. We'll wait until whatever it was that he apparently is going to send to me shows up, and we'll see. East of the Rockies, you're on the air.
+All right, Jesse, I don't know what to say. We'll wait until whatever it was that he apparently is going to send to me shows up, and we'll see. East of the Rockies, you're on the air. Hello.
 
 [00:31:08] Caller 7 (GW):  
-Hello. Yes, this is GW in Illinois.
+Yes, this is GW in Illinois.
 
 [00:31:12] Art Bell:  
-GW, how are you doing?
+GW.
+
+[00:31:12] Caller 7 (GW):  
+Yeah.
+
+[00:31:12] Art Bell:  
+How are you doing?
 
 [00:31:13] Caller 7 (GW):  
 I was listening to some of Ed Dames' old stuff on the radio or on the internet

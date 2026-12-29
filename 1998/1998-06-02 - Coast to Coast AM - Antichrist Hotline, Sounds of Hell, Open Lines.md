@@ -271,7 +271,13 @@ When I was a little boy.
 You mean the third terrible secret?
 
 [00:18:13] Caller 4 (Ben):  
-Well, before the third, the first two were released, and going to a Catholic school in about 1942 or three. And the reason I'm saying this is a lady called in and she said, "What can we do about it?" Well, there was a prayer at the time, and it went like this: "Dear Lady of Fatima, we come on bended knee to ask your intercession for peace and unity."
+Well, before the third, the first two were released, and going to a Catholic school in about 1942 or three. And the reason I'm saying this is a lady called in and she said, "What can we do about it?"
+
+[00:18:28] Art Bell:  
+Mm-hmm.
+
+[00:18:29] Caller 4 (Ben):  
+Well, there was a prayer at the time, and it went like this: "Dear Lady of Fatima, we come on bended knee to ask your intercession for peace and unity."
 
 [00:18:41] Art Bell:  
 Sounds like a poem.
@@ -5065,7 +5071,13 @@ That would be somebody who would want you to believe they were the antichrist. T
 Well, what better way to do it than to come on here and sound silly and admit it? Everybody discounts it, right?
 
 [03:16:33] Caller 52:  
-That's right. So the true antichrist is out there making people believe that they're spreading love and turning Christians against each other.
+That's right.
+
+[03:16:35] Art Bell:  
+Uh-huh.
+
+[03:16:36] Caller 52:  
+So the true antichrist is out there making people believe that they're spreading love and turning Christians against each other.
 
 [03:16:44] Art Bell:  
 Well, did you hear the lady that was just on before you?

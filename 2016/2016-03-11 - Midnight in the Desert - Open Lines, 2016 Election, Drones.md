@@ -225,7 +225,13 @@ Well, it's this is something she did admit recently, but that won't stop her fro
 Well, she is pretty consummate actually, but she says you know she just doesn't have the gravitas you know that her husband does and others.
 
 [00:34:18] Caller 3 (Tom):  
-Well, that's true, and she also there's a funny thing about men they can't listen to women who are yelling. It's very difficult even for me to keep my hand off of the volume control during these debates, and I feel the same way about the tone of voice of Cruz. He has this whiny buzzard type of, you know, whiny buzzard.
+Well, that's true, and she also there's a funny thing about men they can't listen to women who are yelling. It's very difficult even for me to keep my hand off of the volume control during these debates.
+
+[00:34:32] Art Bell:  
+Uh-huh.
+
+[00:34:33] Caller 3 (Tom):  
+And I feel the same way about the tone of voice of Cruz. He has this whiny buzzard type of, you know, whiny buzzard.
 
 [00:34:42] Art Bell:  
 That's pretty good, whiny buzzard. I, you know, I haven't been able to put my finger, but I'm telling you, man, something about Cruz totally freaks me out. I don't know what it is. I look at him and I listen to him. I don't know. It just he creeps me out. I mean, you know,
@@ -1263,7 +1269,19 @@ Yes, I explained to Heather one night that I had listened to you for years and y
 Okay. Well, well.
 
 [01:29:24] Caller 17:  
-And she said I should have. So I'm finally calling in. Yes, just to say, nice to hear you on the radio again.
+And she said I should have.
+
+[01:29:26] Art Bell:  
+Mm-hmm.
+
+[01:29:27] Caller 17:  
+So I'm finally calling in.
+
+[01:29:29] Art Bell:  
+Yes.
+
+[01:29:29] Caller 17:  
+Just to say, nice to hear you on the radio again.
 
 [01:29:33] Art Bell:  
 You waited years for that?
@@ -1275,7 +1293,13 @@ Yes, I waited years for that.
 Well, appreciate the effort to actually make it through and say that, but say something of substance.
 
 [01:29:47] Caller 17:  
-Okay, something of substance. Like you, I am a very, very into time travel, and I enjoyed when you come back, the show you did with Madman Marcum.
+Okay, something of substance.
+
+[01:29:49] Art Bell:  
+Mm-hmm.
+
+[01:29:50] Caller 17:  
+Like you, I am a very, very into time travel, and I enjoyed when you come back, the show you did with Madman Marcum.
 
 [01:30:02] Art Bell:  
 Oh yes, yes. All my life I have been intrigued by the concept of time travel. Have you seen the movie Frequency?
@@ -1385,7 +1409,13 @@ And if there was humans in that, you know anything about G-force? If there was h
 They'd have been jelly.
 
 [01:34:43] Caller 19:  
-They would have been jelly. And the jets just kept following, kept going in the same direction. They never changed directions.
+They would have been jelly.
+
+[01:34:44] Art Bell:  
+Yeah.
+
+[01:34:45] Caller 19:  
+And the jets just kept following, just kept going in the same direction. They never changed directions.
 
 [01:34:51] Art Bell:  
 Was that a local sighting here in Pahrump?
@@ -1691,7 +1721,11 @@ Sure.
 [01:54:52] Caller 23:  
 First off, the NSA has cracked everything. Trust me on this. They could get it. They could go get a FISA warrant. I used to be LEO, federal LEO.
 
-So I'm telling you stuff that. Look, it's already been put out with PRISM and everything else that the old defector, the what's his name, leaked. I can't think of his name off the hand.
+[01:55:01] Art Bell:  
+Mm-hmm.
+
+[01:55:02] Caller 23:  
+So I'm telling you stuff that- Look, it's already been put out with PRISM and everything else that the old defector, the what's his name, leaked. I can't think of his name off the hand.
 
 But anywho.
 
@@ -2029,7 +2063,13 @@ You know, you don't start out that way. But you know, Amazon is going to need th
 Right.
 
 [02:12:35] Caller 28 (Camintosh):  
-And it really got me thinking. You know, you had a story once about some people on a highway at night that went through an intersection and collided with a truck and went right through the truck, and it got me thinking that you know, you know, atoms have a lot of space in between than the electrons, and if you could somehow modify the electrons with some kind of avoidance, collision avoidance technology, you could pass solid objects through solid objects.
+And it really got me thinking. You know, you had a story once about some people on a highway at night that went through an intersection and collided with a truck and went right through the truck.
+
+[02:12:45] Art Bell:  
+Mm-hmm.
+
+[02:12:47] Caller 28 (Camintosh):  
+And it got me thinking that you know, you know, atoms have a lot of space in between than the electrons, and if you could somehow modify the electrons with some kind of avoidance, collision avoidance technology, you could pass solid objects through solid objects.
 
 [02:13:04] Art Bell:  
 There could be some foundation to that, I suppose, but that's quite a separation, atoms.

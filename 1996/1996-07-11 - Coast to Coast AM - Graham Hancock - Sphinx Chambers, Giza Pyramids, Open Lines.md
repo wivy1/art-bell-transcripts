@@ -683,13 +683,13 @@ I think there are definitely people who have an interest in hiding the potential
 I would say saying they would have an interest in that would be insufficient. They would have to do it. They would be compelled to do it. There would be no choice.
 
 [01:22:08] Graham Hancock:  
-Yes. Yeah.
+Yes. Yeah. This is-
 
 [01:22:09] Art Bell:  
 It would bring everything around their heads down.
 
 [01:22:12] Graham Hancock:  
-Yes. Absolutely. There is a huge vested interest in the current system, and discoveries of this nature would change everything. And indeed there are many who would wish such discoveries never to be made. And that's why I'm concerned. I repeat about the secretiveness surrounding the project because it makes it possible for discoveries to be made and for the those important discoveries to be hidden away again and never made public, and for you know more sanitized and politically correct objects to be placed in the chambers instead.
+Yes. Yes. Absolutely. There is a huge vested interest in the current system, and discoveries of this nature would change everything. And indeed there are many who would wish such discoveries never to be made. And that's why I'm concerned. I repeat about the secretiveness surrounding the project because it makes it possible for discoveries to be made and for the those important discoveries to be hidden away again and never made public, and for you know more sanitized and politically correct objects to be placed in the chambers instead.
 
 [01:22:49] Art Bell:  
 Respond to this simple question before we get to the top of the hour: If the Egyptians, Graham, knew so much, why did their civilization fail? Why were they conquered by lesser nations?
@@ -2108,7 +2108,13 @@ I saw. I saw the replay of it. Yeah.
 Yeah. Well, did you notice anything funny about that fight, other than the riot?
 
 [02:58:12] Art Bell:  
-Well, all the low blows that nobody stopped and should have.
+Well, the- all the low blows that-
+
+[02:58:14] Caller 31 (Pat):  
+Yeah.
+
+[02:58:14] Art Bell:  
+That nobody stopped and should have.
 
 [02:58:16] Caller 31 (Pat):  
 Yeah. Well, Golota was really pounding Riddick Bowe, and there was no reason in the world for him to use those low blows. You know, I think the guy had to throw the fight. He knew he had to throw it. He was mad about it, and he threw it in a you know in an unusual way.
@@ -2849,7 +2855,7 @@ Okay, thank you.
 It is depressing to talk about, and that's the best thing you can hope that it can't get much worse. East of the Rockies, you're on the air. Hi.
 
 [03:19:59] Caller 40 (Bob):  
-Good morning, Art. This is Bob. I'm on the road in Central Indiana.
+Good morning, Art. This is Bob. I'm on the road in Central Indiana again.
 
 [03:20:02] Art Bell:  
 Hi, Bob. Yes.

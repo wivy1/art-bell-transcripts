@@ -2127,13 +2127,25 @@ The negative side of this is, if they're culturing, they could be culturing for 
 Thank you, sir.
 
 [02:45:18] Art Bell:  
-I appreciate the call. Thank you, and take care. West of the Rockies, you are on the air. Good morning. Hello. Yes, good morning. Turn your radio off, please.
+I appreciate the call. Thank you, and take care. West of the Rockies, you are on the air. Good morning. Hello.
+
+[02:45:24] Caller 11:  
+Morning.
+
+[02:45:25] Art Bell:  
+Yes, good morning. Turn your radio off, please.
 
 [02:45:27] Caller 11:  
 Okay.
 
 [02:45:27] Art Bell:  
-That's first thing anybody ought to do when they get on the air on this program. Hi there. Where are you?
+That's first thing anybody ought to do when they get on the air on this
+
+[02:45:30] Caller 11:  
+Hi.
+
+[02:45:30] Art Bell:  
+program. Hi there. Where are you?
 
 [02:45:33] Caller 11:  
 I'm in Hawaii.
@@ -2929,7 +2941,7 @@ So anyway, we're almost out of time here. So the car stopped?
 Yeah, and I was. That was the first UFO I ever saw. So, but it would like reappear, like a couple thousand feet, like on the left-hand side or the right-hand side. You know what I'm saying?
 
 [03:10:46] Art Bell:  
-Yes. And so, so that was it.
+Yes. And so, so that, that was it?
 
 [03:10:49] Caller 17 (Chris):  
 Yeah.

@@ -722,7 +722,13 @@ Yes, we always use brand new tapes. We never reuse any tapes.
 Which in itself must get to be expensive. You must buy a lot of tape.
 
 [00:50:13] Barbara McBeath:  
-We do. And we invite- we play the recorders also, which is important. We play it on regular speed. If you use a 60-minute tape, it should take 60 minutes to record.
+We do.
+
+[00:50:14] Art Bell:  
+Uh-huh.
+
+[00:50:15] Barbara McBeath:  
+And we invite- we play the recorders also, which is important. We play it on regular speed. If you use a 60-minute tape, it should take 60 minutes to record.
 
 [00:50:30] Art Bell:  
 Oh, no, we've never really talked about it. So you don't, in order to conserve tape, you don't go to one-quarter speed. You keep it at regular speed.
@@ -812,7 +818,13 @@ Yeah, in July, I believe, since we've had it.
 And so you began to take it along on your treks to cemeteries, prisons, and other areas of joy.
 
 [00:53:16] Brendan Cook:  
-That's correct. And we are the only problem we've had with it is it's got a two-hour hard disk, and our investigations quite often last longer than two hours, so we find ourselves having to run out and listen to it so we can clear it and start all over again.
+That's correct.
+
+[00:53:17] Art Bell:  
+Uh-huh.
+
+[00:53:18] Brendan Cook:  
+And we are- the only problem we've had with it is it's got a two-hour hard disk, and our investigations quite often last longer than two hours, so we find ourselves having to run out and listen to it so we can clear it and start all over again.
 
 [00:53:34] Art Bell:  
 Well, of course.

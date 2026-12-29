@@ -2035,10 +2035,16 @@ No, sir, I'm holding this line for Seattle.
 You're still holding it. I'm sorry.
 
 [02:17:47] Art Bell:  
-Yeah, I am, Bill. Thank you. I want at least a couple of more calls. I mean, I don't want to just depend on one or two calls. This is the kind of thing you need confirmation of. On my Seattle line, you're on the air. Hi,
+Yeah, I am, Bill. Thank you. I want at least a couple of more calls. I mean, I don't want to just depend on one or two calls. This is the kind of thing you need confirmation of. On my Seattle line, you're on the air.
 
 [02:17:59] Caller 29:  
-Art. Yes. I'm from Seattle.
+Hi, Art.
+
+[02:18:00] Art Bell:  
+Yes.
+
+[02:18:01] Caller 29:  
+I'm from Seattle.
 
 [02:18:02] Art Bell:  
 You're from Seattle. All right. Turn, turn your radio off.
@@ -2359,7 +2365,13 @@ Well, it certainly is. And here is my schedule. I just went and looked this morn
 Well, could be. Could be that if they discover it is indeed the Ark on Ararat, that people will begin to do some deep thinking. In other words, at one point previously, God saved those who were in the Ark, sort of drowned everybody like so many ants in a bucket with a bucket of water tossed on them. I mean, that's about exactly what it amounted to, right? So if they find the Ark up there, and that's true, this couldn't provoke a lot of very deep thought, isn't it? Because what was done once certainly could be done again. History and, and Sodom and Gomorrah. Well, anyway, East of the Rockies, you're on the air. Good morning.
 
 [02:33:51] Caller 33:  
-Yeah, hey, Art. Hello. Yeah.
+Yeah, hey, Art.
+
+[02:33:53] Art Bell:  
+Hello.
+
+[02:33:54] Caller 33:  
+Yeah.
 
 [02:33:55] Art Bell:  
 Where are you?
@@ -2482,10 +2494,10 @@ Hi, Steve.
 Yes, I'm kind of curious about this film of the Alien autopsy.
 
 [02:37:25] Art Bell:  
-Yes. Yeah.
+Yes.
 
-[02:37:29] Caller 34 (Steve):  
-Are are they going to make it available to the public in its complete? You know what they have left of the film.
+[02:37:26] Caller 34 (Steve):  
+Yeah. Are, are they going to make it available to the public in its complete? You know what they have left of the film.
 
 [02:37:35] Art Bell:  
 Well, I don't know whether we're going to get it all, but I know we're going to get a good, healthy dose on August 28th. Being promoted now on Fox.
@@ -2746,10 +2758,16 @@ I know. I thank you for the call, sir. I yeah, the quickening is real. It's real
 Hi, Art.
 
 [02:49:49] Art Bell:  
-Hello, KMPC, Lincoln. In Los Angeles. Yes.
+Hello.
+
+[02:49:49] Caller 38:  
+KMPC land.
+
+[02:49:50] Art Bell:  
+In Los Angeles. Yes.
 
 [02:49:52] Caller 38:  
-Hey, remember when they were talking about this? Goes little bit in time, but about how the, I guess, gang people were putting the damper on drive-by shootings, you know, in L.A.
+Yep. Hey, remember when they were talking about this? Goes back a little bit in time, but about how the, I guess, gang people were putting the damper on drive-by shootings, you know, in L.A.
 
 [02:50:06] Art Bell:  
 Well, it was the Mexican Mafia, sir.

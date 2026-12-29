@@ -1394,10 +1394,28 @@ Came to you.
 Yes.
 
 [01:32:01] Art Bell:  
-You did what you do. Right. Your hands got hot. She couldn't see.
+You did what you do.
+
+[01:32:02] Alan Mesher:  
+Right.
+
+[01:32:03] Art Bell:  
+Your hands got hot.
+
+[01:32:04] Alan Mesher:  
+Right.
+
+[01:32:04] Art Bell:  
+She couldn't see.
 
 [01:32:06] Alan Mesher:  
-Well, let me just- it's a great story. Let me finish it. Yeah. Because in this particular case, there was documented conclusion. You know, there was documented conclusion.
+Well, let me just- it's a great story. Let me finish it.
+
+[01:32:08] Art Bell:  
+Yeah.
+
+[01:32:08] Alan Mesher:  
+Because in this particular case, there was documented conclusion. You know, there was documented conclusion.
 
 [01:32:14] Art Bell:  
 That's what I want to hear.
@@ -2243,7 +2261,13 @@ This is Mark calling from Houston, listening to you on AM 740 KTRH.
 And talking on a cell phone, right? Hello? See, we lost him. Now you ask why I complain about cell phones. That's why. God, we should put them all in one big pile and burn them. All except mine and my friends'. East of the Rockies, you're on the air. Hello.
 
 [02:17:13] Caller 4 (Mike):  
-Hello. Hello. Good morning, Art.
+Hello.
+
+[02:17:14] Art Bell:  
+Hello.
+
+[02:17:14] Caller 4 (Mike):  
+Good morning, Art.
 
 [02:17:15] Art Bell:  
 Yes, good morning to you.

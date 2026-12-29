@@ -1468,7 +1468,19 @@ The fact of the matter is, is that they are not. And I'll say something else abo
 But most ants buzzing around their little ant hill working away, they're just happy as can be until the shoe falls.
 
 [01:34:18] Steven M. Greer:  
-Well, perhaps, but this is a sort of a paranoid view of the cosmology. My point is this: when you know one of the wonderful things on `DisclosureProject.org`, there's an interview in the book Disclosure with Monsignor Balducci. He's a senior theologian at the Vatican, and this is no sort of new age left liberal. I mean, he's a conservative Vatican insider, and I got this wonderful interview with him. And I'll say something here that I've never said publicly. I'm saying a few things here I've never said publicly.
+Well, perhaps, but this is a sort of a paranoid view of the cosmology. My point is this: when you know one of the wonderful things on `DisclosureProject.org`, there's an interview in the book Disclosure with Monsignor Balducci. He's a senior theologian at the Vatican, and this is no sort of new age left liberal. I mean, he's a conservative
+
+[01:34:38] Art Bell:  
+That's right.
+
+[01:34:39] Steven M. Greer:  
+Vatican insider,
+
+[01:34:40] Art Bell:  
+Right.
+
+[01:34:40] Steven M. Greer:  
+and I got this wonderful interview with him. And I'll say something here that I've never said publicly. I'm saying a few things here I've never said publicly.
 
 [01:34:49] Art Bell:  
 Good.

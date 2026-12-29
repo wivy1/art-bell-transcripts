@@ -2625,10 +2625,16 @@ Next Monday, because later in the week I have to make. I'm have to make. I'm goi
 So it'll be the 26th.
 
 [03:14:19] Art Bell:  
-Yep. Okay.
+Yep.
 
 [03:14:20] Caller 15 (Bruce):  
-All right.
+Okay.
+
+[03:14:21] Art Bell:  
+All right?
+
+[03:14:21] Caller 15 (Bruce):  
+Thank you.
 
 [03:14:22] Art Bell:  
 You bet. You're very welcome. Yes, I thought and thought and thought about this. I can't let the year go without doing it. Everybody's driving me crazy about it. So yes, yes, yes, yes. Ghost to Ghost next Monday night, and it's a very strict show in a lot of ways. In other words, it's only you. We have no guests, and you get to tell your ghost story. And boy, we have heard some real winners. Woo hoo! In fact, I did an extra Ghost to Ghost earlier this year, and it was chilling. They always are, and the reason is because so many people have stories to tell. Now, why would you imagine that would be if there weren't ghosts? There are. First-time caller line, you're on the air. Hi.
