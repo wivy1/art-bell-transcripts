@@ -632,7 +632,13 @@ Absolutely not. Absolutely not. I just want to. Any questions you have, I like t
 I we have quite a bit of information. We know who he is. We know where he works. Like I say, we don't know if this is John Doe No. 2. Where that's where we like to get to the bottom and have him questioned. Find out. If he isn't, fine. If he is, why hasn't he been arrested or questioned? And that's where we're at right now with the investigation.
 
 [00:50:32] Art Bell:  
-So in other words, you guys are sitting there saying, look, we've fed all this stuff to the FBI, correct? And they haven't, as far as you can tell, made any moves to collect this guy up and question him themselves.
+So in other words, you guys are sitting there saying, look, we've fed all this stuff to the FBI.
+
+[00:50:37] Mike:  
+Correct.
+
+[00:50:38] Art Bell:  
+And they haven't, as far as you can tell, made any moves to collect this guy up and question him themselves.
 
 [00:50:47] Mike:  
 I don't know if they have or not. I assume they're, you know, I assume that they're taking the information we give them and doing their own investigation and doing what they feel is right and what, you know, under the law they have to do.

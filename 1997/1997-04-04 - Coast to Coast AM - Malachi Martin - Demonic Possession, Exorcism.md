@@ -431,13 +431,13 @@ Yes, there was a meeting in Rome from 1962 to 1965 called the Second Vatican Cou
 Yes.
 
 [00:38:47] Malachi Martin:  
-And the result of that meeting was this sudden hurricane of change and abandonment of what had been done for 1,500 years. 1,500 years are the change was so violent.
+And the result of that meeting was this sudden hurricane of change and abandonment of what had been done for 1,500 years. 1,500 years, Art. The change was so violent.
 
 [00:39:02] Art Bell:  
 1,500 years,
 
 [00:39:03] Malachi Martin:  
-And I mean, in principle, you take small things that happened. Like there was an order of nuns teaching nuns in the west coast of America. It had, I think, 49 or 59 schools for girls. It had 600 nuns. The effect was to disband the entire order and close all the schools. And they took to rational psychology instead of religion. And they ceased to be nuns. They abandoned their vows. They walked away.
+And I mean, for instance, you take small things that happened. Like there was an order of nuns teaching nuns in the west coast of America. It had, I think, 49 or 59 schools for girls. It had 600 nuns. The effect was to disband the entire order and close all the schools. And they took to rational psychology instead of religion. And they ceased to be nuns. They abandoned their vows. They walked away.
 
 [00:39:32] Art Bell:  
 What, what, what in the world would lead them to that change? I mean, what internally went on? What sequence of events unfolded? That that
@@ -1289,7 +1289,19 @@ It's spiritual.
 Spiritual.
 
 [01:53:09] Malachi Martin:  
-Spiritual. Yes. The that that particular prophetic that prophetic fact, excuse my diction, is based on a private revelation, which churchmen have accepted, which the Roman churchmen have accepted, made at in various places in the year 1846 in La Salette, France, and in Fatima, Portugal, in 1917, and then at various other places since then. And it concerns the arrival of a final chastisement, a punishment from God, to purify men and women and prepare them for entry into heaven, not rapture like according to the normal one evangelical theory, but actually the end of the world. It's not exactly around the corner, Art. It's at the time when a figure called the Antichrist is abroad, and it's a very complicated issue. The whole thing, but the actual danger itself during those three days of total darkness over the earth, the dimming of the sun completely, and no light. It's a time when the last efforts of the demons to run our lives and to say to rescue take souls away from the salvation that Christ has worked out. Now this brings up the whole question of function of angels and demons. We must touch on that some other time together and go into it. Otherwise, a lot of this talk is unintelligible to a lot of people, not even intelligible. But that's the idea of those three days of darkness. It's spiritual darkness. It's a spiritual danger in that darkness, and will not be pleasant, Art, from all the accounts we have.
+Spiritual. Yes. The that that particular prophetic that prophetic fact, excuse my diction, is based on a private revelation, which churchmen have accepted, which the Roman churchmen have accepted, made at in various places in the year 1846 in La Salette, France, and in Fatima, Portugal, in 1917, and then at various other places since then. And it concerns the arrival of a final chastisement, a punishment from God, to purify men and women and prepare them for entry into heaven, not rapture like according to the normal one evangelical theory, but actually the end of the world. It's not exactly around the corner, Art. It's at the time when a figure called the Antichrist is abroad, and it's a very complicated issue. The whole thing, but the actual danger itself during those three days of total darkness over the earth, the dimming of the sun completely, and no light. It's a time when the last efforts of the demons to run our lives and to say to rescue take souls away from the salvation that Christ has worked out. Now this brings up the whole question of function of angels and demons.
+
+[01:55:05] Art Bell:  
+Yes.
+
+[01:55:05] Malachi Martin:  
+We must touch on that some other time together.
+
+[01:55:07] Art Bell:  
+All right.
+
+[01:55:08] Malachi Martin:  
+And go into it. Otherwise, a lot of this talk is unintelligible to a lot of people, not even intelligible. But that's the idea of those three days of darkness. It's spiritual darkness. It's a spiritual danger in that darkness, and will not be pleasant, Art, from all the accounts we have.
 
 [01:55:25] Art Bell:  
 Is the Antichrist alive now? Do you believe?
@@ -1628,7 +1640,7 @@ I get all sorts of complaints and statements, but when it comes down to brass ta
 It makes me feel so powerless to hear that.
 
 [02:24:49] Malachi Martin:  
-Well, no, it shouldn't, Matt. I sympathize. I know. I empathize with you. But the point is this: that you know what's happening. Really, the quickening, and the quickening is the process. Is this that finally we're being driven to turn to Christ and say, "Save us! You are our God. You are our Savior. Show us what we do. Solve our problems. Solve our immigration problems. Solve our refugee problems. Solve our population problems. Solve our missile, nuclear missile problems. Solve our inherent hatred of each other. Solve our problems, because we will commit. we will commit global suicide if you don't come and save us." And the quickening I've brought is that men are finally going to rush around looking for solutions and finally raise their hands and say, "Come, save us! Be our savior once again."
+Well, no, it shouldn't, Matt. I sympathize. I know. I empathize with you. But the point is this: that you know what's happening. Really, the quickening, and the quickening is the process. Is this that finally we're being driven to turn to Christ and say, "Save us! You are our God. You are our Savior. Show us what we do. Solve our problems. Solve our immigration problems. Solve our refugee problems. Solve our population problems. Solve our missile, nuclear missile problems. Solve our inherent hatred of each other. Solve our problems, because we will commit. we will commit global suicide if you don't come and save us." And the quickening, I suppose, is that men are finally going to rush around looking for solutions and finally raise their hands and say, "Come, save us! Be our savior once again."
 
 [02:25:46] Art Bell:  
 Well, I think, yeah, it's the quickening, and I think that it's not the end of the world, Father. But I think there's going to be a change. There's going to be a big event. I don't know when. I don't know what. And I, I don't know from where. I wish I could say I did. I just know it's coming.
@@ -1970,7 +1982,7 @@ Well-
 Never that they come from God.
 
 [02:38:34] Malachi Martin:  
-Yeah. No, it's not so much that properly instructed judgment would not say that to you, sir. What they would say is that the use of it must be governed by the godly principles. You can have a gift like Edmund Casey had a gift.
+Yeah. No, it's not so much that properly instructed churchmen would not say that to you, sir. What they would say is that the use of it must be governed by the godly principles. You can have a gift like Edmund Casey had a gift.
 
 [02:38:49] Art Bell:  
 Yes.

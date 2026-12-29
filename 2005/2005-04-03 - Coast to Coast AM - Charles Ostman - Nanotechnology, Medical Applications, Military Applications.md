@@ -788,7 +788,13 @@ For. Oh, I agree. In fact, to give you a kind of a snapshot, I've been to many, 
 So, what can you do about it?
 
 [01:03:38] Charles Ostman:  
-Here is what I think will probably happen in my own vision of things. It's not going to be anyone's solution fits all, and I think this is kind of where people tend to go wrong a little bit. They think that okay, we're going to scrap oil tomorrow and go into hydrogenism. It's not going to happen that way. But I think what will happen will be a variety, kind of like a mosaic of different.
+Here is what I think will probably happen in my own vision of things. It's not going to be any one solution fits all, and I think this is -
+
+[01:03:44] Art Bell:  
+That's right.
+
+[01:03:44] Charles Ostman:  
+Kind of where people tend to go wrong a little bit. They think that okay, we're going to scrap oil tomorrow and go into hydrogenism. It's not going to happen that way. But I think what will happen will be a variety, kind of like a mosaic of different.
 
 [01:03:56] Art Bell:  
 Name name some of them.
@@ -2426,7 +2432,7 @@ Well, actually, an atomic bomb is actually a fairly simple thing to make. It's j
 Right.
 
 [02:39:10] Charles Ostman:  
-So, let's try to do the best we can to understand what is, apply it in a good way, and let me offer one little caveat, since it's great that a student would call. Just think of this for a moment. Right now, we're in Iraq in a war based, we for oil. We sort of know that we're probably going to get into other wars in the future, basically competing over resources.
+So, let's try to do the best we can to understand what is, apply it in a good way, and let me offer one little caveat, since it's great that a student would call. Just think of this for a moment. Right now, we're in Iraq in a war basically for oil. We sort of know that we're probably going to get into other wars in the future, basically competing over resources.
 
 [02:39:28] Art Bell:  
 Oh wait a minute! It's not oil. It was weapons of mass destruction. Well, okay, we all know

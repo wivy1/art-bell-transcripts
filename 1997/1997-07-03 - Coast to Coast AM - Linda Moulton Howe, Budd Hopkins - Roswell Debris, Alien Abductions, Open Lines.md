@@ -555,7 +555,13 @@ Then this was just when I we looked into it in the hypnotic regression session. 
 But then, how did you stumble on?
 
 [01:15:41] Budd Hopkins:  
-Well, but the big thing was that I got a letter from. Months later, I got a letter from two men reporting themselves to be police officers, saying that they could no longer keep this incident to themselves, and they started to report that they were on duty and they were in a car. It turns out that they were in fact security agents with this important political figure. With one of them, and their car engines died, and they were sitting there not knowing what was going on and saw this thing unfold. Wow! All of a sudden, and this is interesting too. They didn't see the UFO. No one saw the UFO arrive. It was just suddenly there and turned on its lights as if it was almost waiting till the audience was in their seats, and then suddenly turned on all the lights and they looked up and they saw this unfold. They saw these stickers pop out the window. This happened very quickly and unrolled and they were quite close to the building, which again would suggest the whole thing was choreographed. And the they didn't know what to do. One man said, "What we're going to do? Get out of the car and shoot at it." That you know, they had no idea. They were just paralyzed with fear and confusion.
+Well, but the big thing was that I got a letter from. Months later, I got a letter from two men reporting themselves to be police officers, saying that they could no longer keep this incident to themselves, and they started to report that they were on duty and they were in a car. It turns out that they were in fact security agents with this important political figure. With one of them, and their car engines died, and they were sitting there not knowing what was going on and saw this thing unfold.
+
+[01:16:16] Art Bell:  
+Wow!
+
+[01:16:16] Budd Hopkins:  
+All of a sudden, and this is interesting too. They didn't see the UFO. No one saw the UFO arrive. It was just suddenly there and turned on its lights as if it was almost waiting till the audience was in their seats, and then suddenly turned on all the lights and they looked up and they saw this unfold. They saw these figures pop out the window. This happened very quickly and unrolled and they were quite close to the building, which again would suggest the whole thing was choreographed. And the they didn't know what to do. One man said, "What we're going to do? Get out of the car and shoot at it." That you know, they had no idea. They were just paralyzed with fear and confusion.
 
 [01:16:58] Art Bell:  
 Were these New York City police officers?

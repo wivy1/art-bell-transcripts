@@ -1480,10 +1480,10 @@ Yeah.
 Anyway, the question is to the professor, and thank you, of course, for taking my call. This person is still trying to use telepathy to communicate with me and remote viewing, and I don't want this, and I want to block it out. And you know, like this person was involved is involved in criminal activity, and I'd like to find a way to
 
 [02:44:26] Art Bell:  
-Break the connection.
+Break the connection. Oh, okay.
 
 [02:44:28] Caller 12 (Margaret):  
-Correct.
+Correct. Thank you.
 
 [02:44:29] Art Bell:  
 Yeah. Okay. That's very clear. All right. So, Professor Sheldrake, there are people who believe that curses can be put on people, that they can be spied upon psychically, they can be attacked psychically. There are people who specialize in stopping these attacks, and then of course, like this young lady, there are people who feel they are being attacked psychically. You care to comment on all of that pretty fringy stuff? But

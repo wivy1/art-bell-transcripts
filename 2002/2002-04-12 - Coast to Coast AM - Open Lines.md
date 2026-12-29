@@ -839,10 +839,16 @@ This is my first time calling. I'm a little bit nervous.
 Oh well, take a deep breath. I'm serious. Take a deep breath. That'll help. Okay.
 
 [00:50:05] Caller 8:  
-Well, the dreams that you've been getting from your emails-
+Well, the dreams that you've been getting from your emails- I've been having those-
 
 [00:50:09] Art Bell:  
-I mean, all the people having dreams about catastrophic events coming-is that Yes. Uh huh.
+Oh, you mean all the people having dreams about catastrophic events coming. Is that what-
+
+[00:50:14] Caller 8:  
+Yes.
+
+[00:50:15] Art Bell:  
+Yes, uh-huh.
 
 [00:50:16] Caller 8:  
 I've been having those for like the past two weeks.
@@ -2309,10 +2315,28 @@ Yeah, it's killer.
 Yeah, yeah. Anyway.
 
 [01:47:12] Caller 19 (Di):  
-Anyway, okay. I just want to run through a few things. I'm psychic. I travel. I'm psychokinetic. I have out of my body most times.
+Anyway, okay. I just want to run through a few things. I'm psychic. I travel. I'm psychokinetic. I have out of- I'm out of my body most times.
 
-[01:47:26] Art Bell:  
-Hold it, hold it. Psychokinetic means that you can move things with your mind, right?
+[01:47:25] Art Bell:  
+Now wait, wait. Hold it, hold it, hold it, hold it.
+
+[01:47:27] Caller 19 (Di):  
+Hmm?
+
+[01:47:27] Art Bell:  
+Psychokinetic-
+
+[01:47:28] Caller 19 (Di):  
+Yeah.
+
+[01:47:29] Art Bell:  
+Means that you can move things-
+
+[01:47:30] Caller 19 (Di):  
+Yeah.
+
+[01:47:30] Art Bell:  
+With your mind, right?
 
 [01:47:31] Caller 19 (Di):  
 Yeah. Usually without my intention.
@@ -3073,16 +3097,16 @@ Are you reasonably sane and sound after this?
 I am, and that is what I'm calling to talk to you about. I totally, I can't. I understand a lot of what's discussed, some of the things that are out of the ordinary, yet possible. However, there are a lot of people I notice that call in with these humongous fabrications, and well, you know, I don't want to pass judgment, but like the tunnel from 51 area to
 
 [02:33:47] Art Bell:  
-Area 51 to the- yeah.
+Area 51 to the middle of the oceans?
 
 [02:33:48] Caller 29 (Rebecca):  
-Area 51 to the middle of nowhere, into the-
+Yeah, Area 51 to the middle of nowhere, into the-
 
 [02:33:50] Art Bell:  
-Well, no, to the middle of the oceans, both. Yeah, well-
+Well, no, to the middle of the oceans, both the Atlantic and Pacific.
 
-[02:33:53] Caller 29 (Rebecca):  
-You know, in the inner universe.
+[02:33:52] Caller 29 (Rebecca):  
+Yeah. Well, you know, in the inner universe.
 
 [02:33:56] Art Bell:  
 Yes, you mean the world under the ground?
@@ -3109,7 +3133,13 @@ Yeah.
 All being there. I just- what is your- like, what do you think about this? What do you think about some of these stories that come- people call in and they-
 
 [02:34:19] Art Bell:  
-Well, I'm like you. I mean, I'm like you. Some of them, you have to separate the wheat and the chaff, and I'm not sure exactly how you do that. Some- exactly, some of crazy things going on. But there's some of what you consider to be chaff; others may consider wheat. You know what I mean?
+Well, I'm like you. I mean, I'm like you. Some of them, you have to separate the wheat and the chaff, and I'm not sure exactly how you do that. Some of-
+
+[02:34:28] Caller 29 (Rebecca):  
+Exactly, with such crazy things going on.
+
+[02:34:28] Art Bell:  
+You see, some of- some of- but dear, some of what you consider to be chaff; others may consider wheat. You know what I mean?
 
 [02:34:36] Caller 29 (Rebecca):  
 Mm-hmm. Like one man's trash is another man's treasure. Something like that. Like, yeah, something like that. I just I can't help but I. First off, your show is very, very entertaining. I will say that.

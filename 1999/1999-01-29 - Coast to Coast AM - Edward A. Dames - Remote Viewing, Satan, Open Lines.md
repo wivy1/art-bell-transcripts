@@ -287,7 +287,7 @@ Are we beginning?
 We're going down. Ecologically,
 
 [00:35:24] Art Bell:  
-Yeah, we are. It's just that this is, you know, every day it's being fed to us, a little piece at a time. It just doesn't seem to me you need to be a rocket scientist nor even a remote viewer if you simply stand back and read these stories and look at what's going on in the oceans with our wildlife. It's beginning to move up the chain.
+Yeah, we are. It's just that this is, you know, every day it's being fed to us, a little piece at a time. It just doesn't seem to me you need to be a rocket scientist nor even a remote viewer, Ed, if you simply stand back and read these stories and look at what's going on in the oceans with our wildlife. It's beginning to move up the chain.
 
 [00:35:49] Edward A. Dames:  
 Yeah, it's a confluence of events now. There's no need to really do any predictive work anymore. It's because it's an in-your-face thing now. And then I've already moved. My company is almost completely moved.

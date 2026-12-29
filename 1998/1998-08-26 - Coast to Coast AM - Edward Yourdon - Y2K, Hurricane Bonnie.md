@@ -341,7 +341,19 @@ Well, in that case, then people should remember these days now fondly, shouldn't
 Ed, I'm considering changing my career to the computer networking field. In light of your appearance and the whole Y2K thing, would you please comment on the type of job skills that might be useful after Y2K? And I was tempted to say something like perhaps stonemason.
 
 [00:44:47] Edward Yourdon:  
-Well, it's going to depend a lot on how serious this Y2K problem turns out to be. If it's only moderate, there's going to continue to be an enormous demand for software people to fix all the things that didn't get finished in time, or to fix all the bugs that we weren't aware of, and even without Y2K, there was already a shortage of about 300,000 programmers in this country because it's just it's a booming industry, and because of all the resources that have to be applied to year 2000, an awful lot of work that would otherwise be done, new computer systems and so on, have been put on the back burner. So that if we manage to get through all of this, which obviously all of us hope will be the case, it's going to be a terrific career. On the other hand, if everything does fall apart and the worst scenario develops, you might even see a Luddite reaction where all the programmers are hung from the nearest tree, you say, perhaps it would be better to become a farmer or a stonemason or something along those lines.
+Well, it's going to depend a lot on how serious this Y2K problem turns out to be. If it's only moderate, there's going to continue to be an enormous demand for software people to fix all the things that didn't get finished in time, or to fix all the bugs that we weren't aware of, and even without Y2K, there was already a shortage of about 300,000 programmers in this country because it's just it's a booming industry, and because of all the resources that have to be applied to year 2000, an awful lot of work that would otherwise be done, new computer systems and so on, have been put on the back burner. So that if we manage to get through all of this, which obviously all of us hope will be the case, it's going to be a terrific career. On the other hand, if everything does fall apart and the worst scenario develops, you might even see a Luddite reaction where all the programmers are hung from the nearest tree, and then as you say,
+
+[00:45:45] Art Bell:  
+Well-
+
+[00:45:46] Edward Yourdon:  
+Perhaps it would be better to become a farmer or a stonemason or-
+
+[00:45:48] Art Bell:  
+Stonemason, right.
+
+[00:45:49] Edward Yourdon:  
+Something along those lines.
 
 [00:45:51] Art Bell:  
 Well, by the way, that's really a good question. If things go really wrong, which you seem to be leaning toward, and Gary certainly does, would there be could there be really a witch hunt like that? Such a terrible reaction against computer programmers.

@@ -710,7 +710,13 @@ Well, it turns out the really good news is is that we found that there are in fa
 But I guess what I was asking earlier about the brain at the bottom of the hour when we were going into it, I said, would would with the technology you imagine, would the brain keep up with the rest of the body's parts?
 
 [01:05:03] Ronald Klatz:  
-With the technology that we are experimenting with right now, yes, absolutely. As a matter of fact, we're in the process right now in human beings of doing brain transplants, brain trans micro cell brain transplants. A little, you know, just a few hundred or a few thousand or a few million cells at a time, not a whole brain. Though there is a Dr. White from Case Western University, yes, who has talked about that. I think you've interviewed him.
+With the technology that we are experimenting with right now, yes, absolutely. As a matter of fact, we're in the process right now in human beings of doing brain transplants.
+
+[01:05:13] Art Bell:  
+Brain trans-
+
+[01:05:14] Ronald Klatz:  
+Micro cell brain transplants. A little, you know, just a few hundred or a few thousand or a few million cells at a time, not a whole brain. Though there is a Dr. White from Case Western University, yes, who has talked about that. I think you've interviewed him.
 
 [01:05:29] Art Bell:  
 No, I want to. Oh, Dr. White, I did in fact interview Dr. White. Of course, he did the monkey brain transplants.

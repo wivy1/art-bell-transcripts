@@ -302,7 +302,7 @@ Oh, I see. You mean the energy from two car batteries pulsed in one boom?
 Yep, at just one 150th of a nanosecond, just that little fraction of a second. But for that little fraction of a second, you exceed the power generating capacity of the world by almost six times. And that burst of energy, used in weapons application, would knock out everything from intercontinental ballistics missiles to toaster ovens. And this is the kind of technology that's being played with. So if you're demonstrating an energy capability during the day that shouldn't exist, it's sending also a very strong signal to your adversaries of what else you might have in store for them.
 
 [00:41:45] Art Bell:  
-So, so then the idea this might be some kind of demonstration also is not really outlandish at all.
+So, so then the idea this might be some kind of demonstration also is not really out of line at all.
 
 [00:41:52] Nicholas J. Begich:  
 No, in fact, you would expect somebody's demonstrating the capability. The Russians announced it all week long. Now, is it them or is it us showing that we can counter whatever they have? It's an interesting question, and maybe we'll get the answer.

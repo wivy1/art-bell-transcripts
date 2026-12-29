@@ -2218,10 +2218,13 @@ Wow.
 We'd actually heard of this. This was back oh, 1990, 1989, sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, if you get going in the media up there," what a lot of people don't realize, Art, and I think that most people don't realize is he lives about oh depending on where the hole is between 5 and 10 miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
 
 [01:21:14] Mel Waters:  
-It is humongous.
+It is humongous out there.
+
+[01:21:15] Art Bell:  
+Okay.
 
 [01:21:16] Caller 16 (Scott):  
-The Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things. Very interesting things go on up there. And so something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a light bulb.
+The Yakima- the Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things. Very interesting things go on up there. And so something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a light bulb.
 
 [01:21:43] Art Bell:  
 Hey, Mel, do we know how long that hole has actually been there? I mean,
@@ -3486,7 +3489,7 @@ Well-
 You know, I-
 
 [02:18:30] Art Bell:  
-Had anything ever come out of that hole?
+Had anything ever come out of that hole, Mel?
 
 [02:18:33] Mel Waters:  
 Now, about the related for the only thing that we kind of think came out of is some guy who had a hunting dog that passed away. Dog died. He put the dog in the hole. Put the dog in the hole, and it was the belief of several people that the dog came back from the dead.
@@ -3621,7 +3624,7 @@ I mean you get those kind of things are cool to like shoot into the sky.
 I rather found them useful for pointing at photographers hanging around.
 
 [02:23:32] Mel Waters:  
-Oh, those are I've had similar uses of.
+Oh, those are- I've had similar uses of such devices.
 
 [02:23:35] Art Bell:  
 Yeah, they take their video cameras and they split man.

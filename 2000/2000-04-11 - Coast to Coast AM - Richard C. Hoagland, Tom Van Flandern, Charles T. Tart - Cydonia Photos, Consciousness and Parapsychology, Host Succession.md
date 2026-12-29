@@ -2576,7 +2576,13 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Good morning, Professor Charles T. Tart is here. I'm Art Bell, and this is that freight train moving through the night known as Coast to Coast AM.
 
 [04:12:10] Art Bell:  
-All right, stretch run. Guest is Dr. Charles T. Tart. Doctor, welcome back. Boy, it's been a good night. It has. Yeah, really has been a good night. All right, lots of calls, lots of people. First-time caller line, you're on the air with Dr. Tart. Good morning.
+All right, stretch run. Guest is Dr. Charles T. Tart. Doctor, welcome back. Boy, it's been a good night.
+
+[04:12:23] Charles T. Tart:  
+It has.
+
+[04:12:24] Art Bell:  
+Yeah, really has been a good night. All right, lots of calls, lots of people. First-time caller line, you're on the air with Dr. Tart. Good morning.
 
 [04:12:31] Caller 6 (Michelle):  
 Oh, good morning. Hi. Hi, my name is Michelle, and I'm calling from Indiana.
@@ -2585,7 +2591,7 @@ Oh, good morning. Hi. Hi, my name is Michelle, and I'm calling from Indiana.
 Hello, Michelle.
 
 [04:12:36] Caller 6 (Michelle):  
-Are you doing, Art? I'm. I was. No, I was so bummed out when I found out that you were retiring.
+How you doing, Art? I'm- I was so- I was so bummed out when I found out that you were retiring.
 
 [04:12:41] Art Bell:  
 Well, thank you.

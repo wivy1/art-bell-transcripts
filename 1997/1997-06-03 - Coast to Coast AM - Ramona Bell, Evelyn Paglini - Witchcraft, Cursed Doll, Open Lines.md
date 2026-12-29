@@ -437,10 +437,22 @@ West Vancouver. West Vancouver. So you're not.
 I had the action last week.
 
 [01:01:56] Art Bell:  
-You're not an American witch. You're a Canadian witch.
+You're not an American witch.
+
+[01:01:57] Caller 3:  
+No.
+
+[01:01:57] Art Bell:  
+You're a Canadian witch.
 
 [01:01:59] Caller 3:  
-I am. Uh huh. I was. Yeah.
+I am.
+
+[01:02:01] Art Bell:  
+Uh-huh.
+
+[01:02:01] Caller 3:  
+I was- yeah.
 
 [01:02:03] Art Bell:  
 How? All right, let's explore this. How are you able to change reality for people?
@@ -845,7 +857,13 @@ Well, perhaps not that exact choice of words.
 I'd say all right. You may be substituting.
 
 [01:25:01] Caller 7 (Mike):  
-But needless to say, she said that it was not happy and was right there and she could deal with it. I couldn't.
+But needless to say, she said that it was not happy and was right there and-
+
+[01:25:06] Art Bell:  
+That I could understand.
+
+[01:25:06] Caller 7 (Mike):  
+She could deal with it. I couldn't.
 
 [01:25:08] Art Bell:  
 Uh huh. I wouldn't either.
@@ -2403,10 +2421,10 @@ But I've said this on numerous occasions lately. One does not need to be a candi
 Back to the lines East of the Rockies. You are on the air. Good morning.
 
 [02:26:20] Caller 22 (Janine):  
-Art Bell.
+Art Bell. Hello.
 
 [02:26:22] Art Bell:  
-Hello. Hello there. How are you?
+Hello there. How are you?
 
 [02:26:23] Caller 22 (Janine):  
 How are you? I'm doing fantastic now that I'm talking to you.

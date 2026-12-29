@@ -1542,10 +1542,16 @@ Well, Jim, then let me ask you this: Do you think that Ed White did the space wa
 I don't know because I can't go any farther. But they're probably doing it now, so they probably figured it out. But in the space race of '65, which I'll get to later, and how this all started, I think the Russians fake that, and then the Americans took that clue, realizing they could do that and pull the wool over people's eyes, and therefore, by 1969, when they didn't have the technology to go to the moon, because I haven't even discussed the LEM yet, they said, "Hell, we're going to lose $30 billion, and we're not going to do this." And the question is, Walter Cronkite and you had to have known that you knew it was faked in studios. You were a big science writer. The people at the Post and I-believe me-for people who have-I haven't even begun to give you the guns yet.
 
 [01:39:59] Richard C. Hoagland:  
-Jim, let me be clear. You are accusing me of knowing that NASA-they-you said that
+Jim, let me be clear. You are accusing me of knowing that NASA faked going to the moon.
 
-[01:40:06] James Collier:  
-You knew that in CBS, which I found out. Do you know Jim Scott? Yeah. Okay. Well, Jim told me. He says I walked in the studio and I saw the whole fake thing there, and there was one in Dallas, and it was an exact moonscape with an LM on it, and they were doing simulations,
+[01:40:05] James Collier:  
+You said that you knew that in CBS, which I found out. Do you know Jim Scott?
+
+[01:40:10] Richard C. Hoagland:  
+Yeah.
+
+[01:40:11] James Collier:  
+Okay. Well, Jim told me. He says I walked in the studio and I saw the whole fake thing there, and there was one in Dallas, and it was an exact moonscape with an LM on it, and they were doing simulations,
 
 [01:40:24] Richard C. Hoagland:  
 And we used to super. I mean, my director and I used to have words because he insisted on putting up simulation every time we went to those shots, and I said, "Jim, I said you're destroying the artistry of the moment. We can get away with a few shots where we don't have to have CBS simulation."

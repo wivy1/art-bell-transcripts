@@ -49,10 +49,22 @@ You know, kind of curious about that show since you had apparent involvement wit
 Mm-hmm.
 
 [00:11:55] Art Bell:  
-Okay, so 1,000 Ways to Die was pretty brutal stuff, and usually it showed or reenacted these horrible, horrible, horrible deaths. I remember one where they were. This guy was cutting in the ceiling. I can't remember. He was going to spy on somebody. I believe it was. He was cutting and cutting and cut around and around and around. It was in the bathroom, right? So he could spy on this girl, I guess. And what happened is he cut too far, and the bathtub fell on him, killed him.
+Okay, so 1,000 Ways to Die was pretty brutal stuff, and usually it showed or reenacted these horrible, horrible, horrible deaths. I remember one where they were. This guy was cutting in the ceiling. I can't remember. He was going to spy on somebody. I believe it was. He was cutting and cutting and cut around and around and around. It was in the bathroom, right? So he could spy on this girl, I guess.
+
+[00:12:20] Todd Robbins:  
+Mm-hmm.
+
+[00:12:21] Art Bell:  
+And what happened is he cut too far, and the bathtub fell on him, killed him.
+
+[00:12:25] Todd Robbins:  
+Yeah.
+
+[00:12:26] Art Bell:  
+Yeah.
 
 [00:12:27] Todd Robbins:  
-Yeah. Yeah, it's just amazing the depths of ridiculousness that we find in human behavior
+Yeah, it's just amazing the depths of ridiculousness that we find in human behavior
 
 [00:12:37] Art Bell:  
 And depravity.

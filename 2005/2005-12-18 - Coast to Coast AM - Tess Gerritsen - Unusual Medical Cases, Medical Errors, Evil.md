@@ -1099,7 +1099,7 @@ But the other thing that that happened was they were noticing that actually wome
 And what would the scientific reason for that be?
 
 [01:28:22] Tess Gerritsen:  
-Well this is something that also freaked me out when I read this. Medical students who were attending to these women where would they hang out during the day? They had no lounge for doctors. They had no place for medical students to sort of sit around and spend the time. So where they would spend the time was the dissecting room. They would hang out there around these infected corpses.
+Well this is something else that freaked me out when I read this. Medical students who were attending to these women where would they hang out during the day? They had no lounge for doctors. They had no place for medical students to sort of sit around and spend the time. So where they would spend the time was the dissecting room. They would hang out there around these infected corpses.
 
 [01:28:42] Art Bell:  
 Oh.

@@ -1427,10 +1427,16 @@ Are having fewer children because their quality of life is higher without so man
 Yeah, it's an educated Bangladeshi housewife in a small village understands now that she'll do better if she limits the number of children she has.
 
 [01:38:41] Art Bell:  
-That's recent news. I didn't know she
+That's recent news. I didn't know she had decided that.
 
 [01:38:42] Stephan A. Schwartz:  
-Had to solve that. And they don't. I mean, the birth rate has dropped enormously. So we know we can affect social change. We know people don't smoke anymore. When you were 20 years old, everybody who knew smoked, right?
+And they- and they don't. I mean, the birth rate has dropped enormously.
+
+[01:38:46] Art Bell:  
+Mm-hmm.
+
+[01:38:47] Stephan A. Schwartz:  
+So we know we can affect social change. We know people don't smoke anymore. When you were 20 years old, everybody who knew smoked, right?
 
 [01:38:56] Art Bell:  
 Be careful here. I still smoke.

@@ -1170,7 +1170,7 @@ Well, actually, to set up a controlled demolition, it can take, especially for b
 So they were saying, "Get out! She's not structurally stable, and we're going to go."
 
 [02:24:53] Ben Chertoff:  
-Exactly, exactly.
+Exactly, exactly, and that's what happened.
 
 [02:24:54] Art Bell:  
 So that's what they meant by pull.

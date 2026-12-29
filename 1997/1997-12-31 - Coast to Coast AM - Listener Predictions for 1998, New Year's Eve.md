@@ -529,7 +529,7 @@ He said that.
 Well, hey, you know, while we're at it, why don't we import some chickens from Hong Kong before they kill them all?
 
 [00:33:56] Caller 8:  
-Hey, good idea. Could someone, you know, in this area who heard that call and you know let you know they heard that too? Because I'm almost positive.
+Hey, good idea. Could someone, you know, in this area who heard that call and you know let you know if they heard that too? Because I'm almost positive.
 
 [00:34:06] Art Bell:  
 Yeah, well, we're going to classify it as a rumor until we get more confirmation. Okay.

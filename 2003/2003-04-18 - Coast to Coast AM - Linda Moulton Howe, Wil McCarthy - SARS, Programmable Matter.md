@@ -441,10 +441,22 @@ Why?
 Well, the vision of nanotechnology, what we're talking about there, basically, are very, very small machines, machines which operate at the molecular level and which are capable of moving and manipulating individual atoms.
 
 [00:56:09] Art Bell:  
-All right, that's important, and not to be confused with what we're going to talk about yet tonight. Hacking atoms or actually changing molecular structure-I guess is a way to put it-in other words, not that, not what you're going to talk about later. But this is these little teeny weeny machines, nanotechnology. We'll be
+All right, that's important, and not to be confused with what we're going to talk about yet tonight. Hacking atoms or actually changing molecular structure-I guess is a way to put it-in other words, not that, not what you're going to talk about later. But this is these little teeny weeny machines,
+
+[00:56:23] Wil McCarthy:  
+Right.
+
+[00:56:23] Art Bell:  
+Nanotechnology.
 
 [00:56:25] Wil McCarthy:  
-Talking about programmable matter, which involves no moving parts other than electrons.
+We'll be talking about programmable matter, which
+
+[00:56:27] Art Bell:  
+That's right.
+
+[00:56:28] Wil McCarthy:  
+Involves no moving parts other than electrons.
 
 [00:56:30] Art Bell:  
 Right, all unnatural, sort of. But with nanotechnology, little machines. Now, what are you concerned? I've heard about gray goo, for example.

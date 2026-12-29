@@ -1401,10 +1401,10 @@ It's the explanation that the so-called military or government explanation gets 
 Yeah, wouldn't you wonder why your government would be doing that, sir?
 
 [02:00:17] Caller 13 (Indo):  
-Right, right. I just, I can't fathom why they would do that, and it's just, I really want to, I really want to believe that it's, you know, from, you know, extraterrestrial, because it'd be an interesting, I don't know, way of communicating.
+Right, right. I just, I can't fathom why they would do that, and it's just, I really want to, I really want to believe that it's, you know, from, you know, extraterrestrial, because it'd be an interesting, I don't know, way of communicating, but-
 
-[02:00:32] Art Bell:  
-But one thing to bear in mind, and that is what we discussed heavily the other night. When you consider the extraterrestrial scenario, everybody says ridiculous. They'd have lots of better ways to communicate, but you know we don't know that they think as we do. Unless there's, and in fact, there's really a pretty good chance that they don't. That they may communicate and transmit their thoughts in an entirely different manner than ours. Just a thought. Wildcard line, you're on the air with Colm Kelleher. Hello. Going once. Are you there? Wildcard line, going once, going twice.
+[02:00:34] Art Bell:  
+Well, one thing to bear in mind, and that is what we discussed heavily the other night. When you consider the extraterrestrial scenario, everybody says ridiculous. They'd have lots of better ways to communicate, but you know we don't know that they think as we do. Unless there's, and in fact, there's really a pretty good chance that they don't. That they may communicate and transmit their thoughts in an entirely different manner than ours. Just a thought. Wildcard line, you're on the air with Colm Kelleher. Hello. Going once. Are you there? Wildcard line, going once, going twice.
 
 [02:01:14] Colm Kelleher:  
 Well, you know, Art, just on that communication issue, one of the things that has crossed our mind is the recent increase in the UFO phenomena. We wondered, was there an increase, a corresponding increase in people receiving communications from these alleged UFO or ETs?

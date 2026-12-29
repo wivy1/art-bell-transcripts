@@ -555,7 +555,13 @@ Well, Art, actually-
 Before you go on, okay. What he said was the antichrist is TV.
 
 [01:00:53] Caller 4:  
-That wouldn't surprise me. I worked in broadcast for nine years. No. So that's why I chose that. Uh huh. But is it okay if I was to just talk to you just briefly about the main reason that I decided to call you?
+That wouldn't surprise me. I worked in broadcast for nine years. So that's why I chose that.
+
+[01:01:01] Art Bell:  
+Uh-huh.
+
+[01:01:02] Caller 4:  
+But is it okay if I was to just talk to you just briefly about the main reason that I decided to call you?
 
 [01:01:08] Art Bell:  
 Yes, yes, yes.

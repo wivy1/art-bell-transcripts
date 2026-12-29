@@ -681,10 +681,10 @@ You'd have to have something to hold it up. Yes,
 I'd have to have a gantry.
 
 [00:54:33] Ky Michaelson:  
-Yeah. So, or a launch rod that. So, if
+Yeah. So, or a launch rod that, you know.
 
 [00:54:35] Art Bell:  
-You get the Big Kahuna, does that come with a gantry, or is it?
+So if you get the Big Kahuna, does that come with a gantry, or is it?
 
 [00:54:38] Ky Michaelson:  
 No, no, no. You'd have to build something.
@@ -1154,13 +1154,13 @@ Oh, well, what happened? They had bought all the scrap out of Edwards Air Force 
 In other words, they were going to probably melt it down for scrap.
 
 [01:15:41] Ky Michaelson:  
-Oh yeah, that's what the government does. And
+Oh yeah, that's what the government does.
 
 [01:15:43] Art Bell:  
-So you bought the thing, you hit it, and then and that's
+And so you bought the thing, you hit it, and then, and then-
 
 [01:15:47] Ky Michaelson:  
-The one that's been sitting on top of my roof that I've mentioned for a long time.
+That's the one that's been sitting on top of my roof that I've mentioned for a long time.
 
 [01:15:50] Art Bell:  
 So, so this came off an SR-71.
@@ -2065,10 +2065,10 @@ Do you consider it odd that number one, we've never gone back. Number two, we've
 You know, some I'll tell you what: when the Chinese finally do that and they will go to the moon, yes, our balance of power is going to change really fast. I mean, this is how I feel personally, because I think that you know, from a technical standpoint, all the other countries are going to look at China and say, "Look what they did! They went to the moon."
 
 [02:05:46] Art Bell:  
-Well, look what they're doing. I've been watching Chinese launches. I've got the C band satellite here, and you can watch the. They're actually kind of comical if you ever watch a Chinese launch. The way their technicians act versus ours, but nevertheless, the Chinese are making really big strides in launch in launching satellites, aren't they? In
+Well, look what they're doing. I've been watching Chinese launches. I've got the C band satellite here, and you can watch the. They're actually kind of comical if you ever watch a Chinese launch. The way their technicians act versus ours, but nevertheless, the Chinese are making really big strides in launch in launching satellites, aren't they?
 
 [02:06:06] Ky Michaelson:  
-The next five years, I believe they'll be on the moon. And I'm just going to tell you the balance of power. You know, I tell you what, we're going to have a problem if we don't do something real spectacular out there ourselves. And we should continue with that. I mean, you know, the shuttle. You know, this is interesting. I may it may not be right on on the numbers, but it takes something like 30,000 people to maintain the shuttle. Can you imagine having 30,000 people maintaining every 747 around? I mean, it's absolutely ridiculous. You know, the private sector can do it so much cheaper than the government can do it. You know that with everything, and they should let the private sector get involved in that.
+In the next five years, I believe they'll be on the moon. And I'm just going to tell you the balance of power. You know, I tell you what, we're going to have a problem if we don't do something real spectacular out there ourselves. And we should continue with that. I mean, you know, the shuttle. You know, this is interesting. I may it may not be right on on the numbers, but it takes something like 30,000 people to maintain the shuttle. Can you imagine having 30,000 people maintaining every 747 around? I mean, it's absolutely ridiculous. You know, the private sector can do it so much cheaper than the government can do it. You know that with everything, and they should let the private sector get involved in that.
 
 [02:06:43] Art Bell:  
 Would they let you put up a satellite? Now there's already a lot of stuff, junk in space. Would they actually let you put up something that would orbit?
@@ -2377,7 +2377,10 @@ Hi, Art.
 Yes, hello.
 
 [02:23:36] Caller 9:  
-Hi, how are you? I'm glad to get you on there.
+Hi, how are you? I'm glad to hear you back.
+
+[02:23:37] Ky Michaelson:  
+Hi, how you doing there?
 
 [02:23:38] Art Bell:  
 Where are you, sir?
@@ -2617,10 +2620,10 @@ That is. Who
 Did that one?
 
 [02:38:57] Art Bell:  
-Hold on one sec. Okay, let me lock this in. Okay, you're locked in. Wow, I wonder what just happened. Strange things. Anyway, we had a caller on at the time, and I forget what he was asking you. He
+Hold on one sec. Okay, let me lock this in. Okay, you're locked in. Wow, I wonder what just happened. Strange things. Anyway, we had a caller on at the time, and I forget what he was asking you.
 
-[02:39:09] Ky Michaelson:  
-Was, gee,
+[02:39:08] Ky Michaelson:  
+He was... Gee!
 
 [02:39:12] Art Bell:  
 You forgot it too.
@@ -2629,13 +2632,10 @@ You forgot it too.
 My God, what happened to us?
 
 [02:39:15] Art Bell:  
-It was a good call.
+It was a good call, too.
 
-[02:39:16] Art Bell:  
-We went away.
-
-[02:39:17] Ky Michaelson:  
-We lost our thoughts.
+[02:39:16] Ky Michaelson:  
+We went away. We lost our thoughts.
 
 [02:39:17] Art Bell:  
 I mean, that just blew everything right out of my mind. Wow. All right. Well, let's just continue. Okay. With the old line. I forgot what I was thinking. Believe me, that was weird. First-time caller line. You're on the air with Ky Michaelson. Hello.

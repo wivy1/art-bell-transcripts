@@ -1753,7 +1753,13 @@ Oh, good.
 You spoke of those Dyn-O-Gel things they seeded the hurricane with that washed up on West Palm Beach on the shore.
 
 [02:44:10] William Thomas:  
-Yes, I did speak of that, but that is a supposition, ma'am. We have Dyn-O-Gel documented, documented knocking out a thunderstorm. We have it documented being applied to tropical storms off West Palm Beach, and we have it documented coming ashore in one or two of those previous instances. I am making a surmise here that the gel reported by two separate television stations ahead of Frances, and I am personally convinced of this. But I must say emphatically, this is not proof. I'm personally convinced that this was a seeding experiment on Frances. Again, I don't have proof, but the observational data fits precisely with what we have.
+Yes, I did speak of that, but that is a supposition, ma'am. We have Dyn-O-Gel documented, documented knocking out a thunderstorm. We have it documented being applied to tropical storms off West Palm Beach, and we have it documented coming ashore in one or two of those previous instances. I am making a surmise here that the gel reported by two separate television stations ahead of Frances, and I am personally convinced of this. But I must say emphatically, this is not proof. I'm personally convinced that this was a seeding experiment on Frances.
+
+[02:44:48] Art Bell:  
+Mm-hmm.
+
+[02:44:49] William Thomas:  
+Again, I don't have proof, but the observational data fits precisely with what we have.
 
 [02:44:55] Art Bell:  
 All right, let's ask you this: Can you go now back to the company in question? And there's never any follow-up to this kind of thing. I mean, can you go back to the company and talk to them again and say, "Look, do you feel you had an effect on the hurricane? And if so, what was it?"

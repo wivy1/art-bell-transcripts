@@ -818,13 +818,13 @@ Well, that's a great question. I'd hope that you wouldn't ask me that one until 
 All right,
 
 [00:46:33] Stuart H. Rodman:  
-That is a great question, and it's sort of an auspicious-you've selected a very auspicious time to ask it anyway, because I've referred in the last couple of moments to the plan that was released on September 17, 1998, which was the result of the very first ever formal industry-wide assessment of Y2K preparedness. Now, as part of the arrangement that they made with the United States Department of Energy, NERC agreed to put out additional quarterly reports and post them on their website for public inspection right through July 1999. Among other things, they also took on other responsibilities in a by way of public disclosure responsibility, and it just so happens you're asking this question of me the day after, our second ever quarterly report was published. That would have been yesterday, Monday, January 11th.
+That is a great question, and it's sort of an auspicious-you've selected a very auspicious time to ask it anyway, because I've referred in the last couple of moments to the plan that was released on September 17, 1998, which was the result of the very first ever formal industry-wide assessment of Y2K preparedness. Now, as part of the arrangement that they made with the United States Department of Energy, NERC agreed to put out additional quarterly reports and post them on their website for public inspection right through July 1999. Among other things, they also took on other responsibilities in a by way of public disclosure responsibility, and it just so happens you're asking this question of me the day after their second ever quarterly report was published. That would have been yesterday, Monday, January 11th.
 
 [00:47:26] Art Bell:  
-Good timing. Good timing.
+Good timing.
 
 [00:47:28] Stuart H. Rodman:  
-Right. So the question of how much progress is being made, you can kind of chart what has been made, what the progress that has been made, and the progress that has not been made.
+Good timing. Right. So the question of how much progress is being made, you can kind of chart what has been made, what the progress that has been made, and the progress that has not been made.
 
 [00:47:37] Art Bell:  
 Right.

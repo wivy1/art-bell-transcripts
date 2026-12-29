@@ -1738,7 +1738,7 @@ Well, I'm in Seattle and I'm ready to pack my bags right now, but I missed the f
 [02:11:30] Art Bell:  
 In other words, will you see a build-up to this, or will it just happen?
 
-[02:11:36] Joel Skousen:  
+[02:11:36] Caller 15 (Joan):  
 Right.
 
 [02:11:37] Art Bell:  

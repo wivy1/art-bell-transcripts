@@ -176,7 +176,7 @@ That to the whole world, Art.
 Well, that's true. Yeah, that's true.
 
 [00:10:32] Dannion Brinkley:  
-You know, I can include the whole world because, as I watch this, the same way you watch it, and the same way so many other people out there who listen to this show are looking, I get the opportunity that I can go literally anywhere I want to go there because I'm I care about the preservation of a certain perspective of the culture of Egypt and the preservation of how it's done. And I look at they have the procedures that they use. Some are bureaucratic handicaps, but others are really surrounding protection. But I look at the work of Graham and I look at the work of Robert and John Anthony West, and I look at this work and I walk the ground. I go over there and I can feel that there is something happening. A lot of things that I don't really understand about myself, Art. Things that I sense and feel since I've been through these near-death experiences and the things that go on that that literally let them walking through different levels of time and the things that I sense. I know something's happening.
+You know, I can include the whole world because, as I watch this, the same way you watch it, and the same way so many other people out there who listen to this show are looking, I get the opportunity that I can go literally any place I want to go there because I'm I care about the preservation of a certain perspective of the culture of Egypt and the preservation of how it's done. And I look at they have the procedures that they use. Some are bureaucratic handicaps, but others are really surrounding protection. But I look at the work of Graham and I look at the work of Robert and John Anthony West, and I look at this work and I walk the ground. I go over there and I can feel that there is something happening. A lot of things that I don't really understand about myself, Art. Things that I sense and feel since I've been through these near-death experiences and the things that go on that that literally let them walking through different levels of time and the things that I sense. I know something's happening.
 
 [00:11:34] Art Bell:  
 I had occasion recently to interview Edgar Cayce's son, who is now in his eighties. Dannion, do you think that Mister Cayce's predictions with regard to the Hall of Records below the Sphinx will come down about as scheduled? And it's we're coming up on it, of course.
@@ -535,7 +535,7 @@ They're at the very least 10,000 years old,
 And even more incredible. Beneath that, they have they're uncovering apparently more.
 
 [00:45:29] Dannion Brinkley:  
-Well, what they're discovering is not only is there's a temple. Now, this is in Abydos, a completely different place, but not only discovering a temple with like 20 layers of flooding around it, and that is probably thousand years old, or maybe six. They've discovered that there's one under it that this one was built on top of. So the most magnificent about it, David, to everybody, is that we're we are discovering a whole new historical timeline, and we're using what we call the Mesopotamian region in Egypt, which is the Fertile Crescent, where we say modern day civilization came from, and we've used that as our historical reference to find out where the rest of the world has evolved from into the culture we call the Western, Middle Eastern, and Far Eastern cultures, and it's 10 or 12 thousand years older than we've ever been told. I think that's really, Art.
+Well, what they're discovering is not only is there's a temple. Now, this is in Abydos, a completely different place, but not only discovering a temple with like 20 layers of flooding around it, and that is probably 5,000 years old, or maybe six. They've discovered that there's one under it that this one was built on top of. So the most magnificent about it, David, to everybody, is that we're we are discovering a whole new historical timeline, and we're using what we call the Mesopotamian region in Egypt, which is the Fertile Crescent, where we say modern day civilization came from, and we've used that as our historical reference to find out where the rest of the world has evolved from into the culture we call the Western, Middle Eastern, and Far Eastern cultures, and it's 10 or 12 thousand years older than we've ever been told. I think that's really, Art.
 
 [00:46:26] Art Bell:  
 Well, it is, and not unexpected. West of the Rockies, you're on the air with Dannion Brinkley. Hi.
@@ -745,7 +745,13 @@ But no, ask us a specific question that you would ask a priest that that he hand
 Oh, okay, okay. Well, for example, if God was is a gentle God, and Bob, why is there so many contradictions as far as people that's left on this earth? When he comes back, they're going to have to suffer, and it's just things like that. And all this.
 
 [00:56:29] Art Bell:  
-All right, all right, sir. Hold, pause. Take a breath.
+All right, all right, sir. Hold, pause.
+
+[00:56:31] Caller 5:  
+Yeah.
+
+[00:56:32] Art Bell:  
+Take a breath.
 
 [00:56:32] Caller 5:  
 Yeah.

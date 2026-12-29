@@ -137,7 +137,13 @@ Just right up to his face, right. And then what? He disappeared then, or what?
 Yeah, she just then disappeared after she came right up to his face.
 
 [00:20:40] Art Bell:  
-Yeah, well, I don't know. All right, thank you very much. Uh huh. You take care. See, there's a case where you would say evil, wicked, evil, right? But I don't think I really don't think we'd be all that hard to fool. Do you? A couple of wings, we're sold.
+Yeah, well, I don't know. All right, thank you very much.
+
+[00:20:44] Caller 3:  
+Uh huh.
+
+[00:20:44] Art Bell:  
+Uh huh. You take care. See, there's a case where you would say evil, wicked, evil, right? But I don't think I really don't think we'd be all that hard to fool. Do you? A couple of wings, we're sold.
 
 [00:22:50] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

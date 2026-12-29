@@ -1435,7 +1435,13 @@ Well, but those are the kind of things, along I might add, with the lottery and 
 I understand. I agree with your logic, and I'm just saying that personally, I'll take the strongbox and let my students push remote viewing, winning the lottery. They can do that. It's just a matter of choice, that's all.
 
 [01:38:43] Art Bell:  
-Okay, you do turn some corners in your career. I mean, you realize we are talking about children, and then all of a sudden, boy, stop! Not going to talk about children anymore because of the way people react.
+Okay, you do turn some corners in your career. I mean, you realize-
+
+[01:38:49] Edward A. Dames:  
+Learning curve.
+
+[01:38:49] Art Bell:  
+You are talking about children, and then all of a sudden, boy, stop! Not going to talk about children anymore because of the way people react.
 
 [01:38:58] Edward A. Dames:  
 And predominantly, yes. Yeah, and there's a learning curve involved in everything. More work you do, the faster you learn. As long as you don't make the same mistakes over and over again. I'm blonde, so I learn slower.

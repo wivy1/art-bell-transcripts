@@ -760,7 +760,13 @@ Huh?
 They missed one big one.
 
 [00:47:14] Richard C. Hoagland:  
-Okay. Well, they missed all the ones they thought of.
+Okay. Well, they went through all-
+
+[00:47:16] Tom Bearden:  
+Big one they missed is-
+
+[00:47:17] Richard C. Hoagland:  
+They went through all the ones they thought of.
 
 [00:47:19] Tom Bearden:  
 Yeah, the ones that they know about, they listed.

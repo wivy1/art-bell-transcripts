@@ -44,7 +44,7 @@ Extraordinary, isn't it?
 Yes.
 
 [00:04:42] Linda Moulton Howe:  
-And I kept thinking as I was talking with these people and we were sticking just with the facts, but I could not help thinking about that interview that I did with one of our Dreamland listeners who wrote me this summer about finding the mutilated animal out in Sand Springs, Oregon, in a kind of depression in the ground with ear missing, eye missing, con genitals and rectum pulled out, and having that cowhand say to him, "Well, I've seen these big white lights come at night and send down beams of light over these cattle, and I've watched these cattle rise in these beams of light, and then I've heard the cattle drop down to the ground."
+And I kept thinking as I was talking with these people and we were sticking just with the facts, but I could not help thinking about that interview that I did with one of our Dreamland listeners who wrote me this summer about finding the mutilated animal out in Sand Springs, Oregon, in a kind of depression in the ground with ear missing, eye missing, tongue, genitals and rectum cored out, and having that cowhand say to him, "Well, I've seen these big white lights come at night and send down beams of light over these cattle, and I've watched these cattle rise in these beams of light, and then I've heard the cattle drop down to the ground."
 
 [00:05:24] Art Bell:  
 All right, Linda. I know that I got a newspaper article from New Mexico, which talks about the incredible number of cattle mutilations there. In fact, the newspaper locally is calling for an investigation. And I know you've been reporting a lot of what's going on down there.

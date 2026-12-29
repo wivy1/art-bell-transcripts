@@ -615,7 +615,7 @@ But it could be someday, couldn't it?
 It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, when you say using experimental substances, you know, in anti-aging medicine, something experimental has been around, in our opinion, for about 20 or 30 years. Nobody's using things that are just coming out of laboratory that have never been tried on animals or people before.
 
 [01:03:43] Art Bell:  
-Sure, sure, but I mean, what? right. Well, hold on. We'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
+Oh, sure, sure, but I mean, what- All right. Well, hold on. We'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
 
 [01:04:04] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
@@ -1423,10 +1423,10 @@ Well, there are millions and millions of stem cells within the placenta, and so 
 Stem cells in there, huh?
 
 [01:55:47] Ronald Klatz:  
-There are plenty of stem cells in there. There's stem cells circulating in your blood. We can grow them in the laboratory. This whole issue of a religious issue around stem cells was completely bogus from the beginning. So
+There are plenty of stem cells in there. There's stem cells circulating in your blood. We can grow them in the laboratory. This whole issue of a religious issue around stem cells was completely bogus from the beginning. I don't know what-
 
-[01:55:59] Art Bell:  
-Fat people might save the world.
+[01:55:58] Art Bell:  
+So fat people might save the world!
 
 [01:56:01] Ronald Klatz:  
 It could very well save the world.
@@ -1714,10 +1714,10 @@ I know, but bored to death is is a rough way too.
 Well, I don't think you have to be bored to death. And the other thing is, aren't realize? I mean, you know, when you were growing up, you know, the height of technology, at least when I was growing up, the height of technology was a crystal radio set. Okay, but now kids grow up and they have digital computers. They have radio telescopes. They have
 
 [02:14:05] Art Bell:  
-Yes. Okay, but doctor, you as a doctor, I don't have to tell you. Your job is to save life, prolong life, value life above all else. So, if we really got to that point, that mythical point that we were just talking about, wouldn't a doctor's view of life have to radically alter in order to allow for the for what you discussed? You know, the quick call to doctor doctor Kevorkian clinics.
+Yes. Okay, but doctor, you as a doctor, I don't have to tell you. Your job is to save life, prolong life, value life above all else. So, if we really got to that point, that mythical point that we were just talking about, wouldn't a doctor's view of life have to radically alter in order to allow for the for what you discussed? You know, the quick call to Dr.-
 
-[02:14:39] Ronald Klatz:  
-How about we just do this? How about somebody gets to a point where he's had enough,
+[02:14:36] Ronald Klatz:  
+Forget the Dr. Kevorkian clinics. How about we just do this? How about somebody gets to a point where he's had enough,
 
 [02:14:43] Art Bell:  
 Yeah,

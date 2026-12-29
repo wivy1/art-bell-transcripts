@@ -2038,7 +2038,7 @@ Beverly, I remember. I believe Dr. Edgar Mitchell spoke that when he took some o
 That's correct.
 
 [01:48:49] Caller 6 (William):  
-And he found that his sensitivities were greatly heightened. My question, Beverly, is: Do you think there's something natural or man-made that might be inhibiting our psychic abilities, honours that we have to work through?
+And he found that his sensitivities were greatly heightened. My question, Beverly, is: Do you think there's something natural or man-made that might be inhibiting our psychic abilities on Earth that we have to work through?
 
 [01:49:01] Beverly Jaegers:  
 Daily life is pretty much an inhibitor.
@@ -2169,7 +2169,7 @@ What we've seen is that it's not going to be near as bad as some people are afra
 Oh yes.
 
 [01:54:22] Beverly Jaegers:  
-That's only common sense. But another thing that bothered is that all of the TV channels seem to be running back to back specials on dust, doom, and disaster. And this creates a mindset where if you have this end in your head all the time, consistently, you're going to be looking behind yourself every minute to see something creeping up on you,
+That's only common sense. But another thing that bothered is that all of the TV channels seem to be running back to back specials on death, doom, and disaster. And this creates a mindset where if you have this end in your head all the time, consistently, you're going to be looking behind yourself every minute to see something creeping up on you,
 
 [01:54:46] Art Bell:  
 Yes,

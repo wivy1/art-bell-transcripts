@@ -530,7 +530,10 @@ Right.
 [00:51:05] Gordon-Michael Scallion:  
 And so I'm aware of so much that's going on that just isn't being published. And right now, unless there is a major loss of property or a major loss of life, these things just aren't getting published. But they're very significant events.
 
-[00:51:17] Art Bell:  
+[00:51:18] Art Bell:  
+What you-
+
+[00:51:18] Gordon-Michael Scallion:  
 The world is changing.
 
 [00:51:19] Art Bell:  

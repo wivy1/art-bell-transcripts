@@ -1124,7 +1124,7 @@ That's a lot of energy, right? Now, on the other hand, there have been proposals
 Right.
 
 [01:53:32] Michio Kaku:  
-Well, that's what I feel like. I can calculate the energy necessary to open up a hole in space and perhaps access the fifth dimension. But what do we have today? Horses called hydrogen bombs. Horses called Saturn rockets. That's all we have is horses. So we physicists can dream. But hey, you know we live on the Earth. Limited resources on the Earth. Our machine was canceled. So we're going to be unfortunately theorizing about these things rather than building any machines for many a year.
+Well, that's what I feel like. I can calculate the energy necessary to open up a hole in space and perhaps access the tenth dimension. But what do we have today? Horses called hydrogen bombs. Horses called Saturn rockets. That's all we have is horses. So we physicists can dream. But hey, you know we live on the Earth. Limited resources on the Earth. Our machine was canceled. So we're going to be unfortunately theorizing about these things rather than building any machines for many a year.
 
 [01:54:00] Art Bell:  
 All right. Some time ago, you said they didn't understand gravity. I'm not sure I understand gravity. The implication being we now understand gravity. What is, professor? What is gravity?

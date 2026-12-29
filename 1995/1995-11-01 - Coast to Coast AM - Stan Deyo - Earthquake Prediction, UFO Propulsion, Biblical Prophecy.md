@@ -2835,10 +2835,10 @@ It could be. I'd have to check the links on that. On my web page, I do have a li
 All right, are you aware that in Perth you're very close to the 19.5-degree angle that Mr. Hoagland talks about all the time?
 
 [02:39:25] Stan Deyo:  
-Yeah, look, I don't know about Richard stuff. I've followed up Cuddy's videos. I've studied his mathematics, and a lot of the things that are happening on the planet are outside the 19.5 north or south. Some of them are up around the 45 in Japan, and I'm not denying that there are a lot of things we don't understand about you know his tetrahedral mass and things like that. But certainly I see things happening outside the areas he has specified. If we go around saying, "Look, I live at 19.5 degrees. I better cut my wrists or move." That's ridiculous. No, I
+Yeah, look, I don't know about Richard stuff. I've followed up Cuddy's videos. I've studied his mathematics, and a lot of the things that are happening on the planet are outside the 19.5 north or south. Some of them are up around the 45 in Japan, and I'm not denying that there are a lot of things we don't understand about you know his tetrahedral mass and things like that. But certainly I see things happening outside the areas he has specified. If we go around saying, "Look, I live at 19.5 degrees. I better cut my wrists or move." That's ridiculous.
 
 [02:40:05] Art Bell:  
-Was just pointing it out.
+No, I was just pointing it out.
 
 [02:40:08] Stan Deyo:  
 I'm not being. I'm being flippant. I there's so much going on at the moment that I'm getting a bit tired because we're working seven days a week here and getting about four hours' sleep a night.

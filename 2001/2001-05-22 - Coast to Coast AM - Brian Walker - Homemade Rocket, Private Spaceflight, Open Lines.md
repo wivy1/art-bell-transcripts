@@ -3365,7 +3365,7 @@ But I wanted to say to your guest, Brian. Godspeed, sir.
 Oh, thank you.
 
 [03:12:14] Caller 19:  
-And I hope that all of Mr. Bell's listeners will be praying for you as I will, and really hope that not only your success, but I really hope that you can keep in contact with Mr. Bell because so many fine people listen to his show as you're finding out, and I'd like to see you keep in touch with.
+And I hope that all of Mr. Bell's listeners will be praying for you as I will, and really hope that not only your success, but I really hope that you can keep in contact with Mr. Bell because so many fine people listen to his show as you're finding out, and I'd like to see you keep in touch with my good friend.
 
 [03:12:39] Art Bell:  
 Well, a lot of people certainly that are interested in this effort, and listen, my friend, you keep listening, and whatever happens to you, stay in touch. All right.

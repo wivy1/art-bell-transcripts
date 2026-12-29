@@ -1106,10 +1106,10 @@ Yes, I do.
 Yes, but there's a little pathology here, buddy. If everybody's evil, that might mean. I mean, you should consider that you're the different one, J.C.
 
 [01:33:46] J.C.:  
-No, no, I'm the only one walking the righteous path. It's terrible to be in it's like being locked in a world gone mad with crazy sinners everywhere who are worshiping Satan, bowing down on the streets.
+No, no, I'm the only one walking the righteous path. It's terrible to be in it's like being locked in a world gone mad with crazy sinners everywhere who are worshiping Satan, bowing down on the streets to kiss his feet.
 
 [01:34:01] Art Bell:  
-You're the only one running an angry path. You're on a totally angry path.
+You're the only one running an angry path. You're on a totally angry path. You're angry all the time.
 
 [01:34:06] J.C.:  
 I have a right to be angry. I'm watching my country be destroyed by hippies.

@@ -663,7 +663,7 @@ Well, I have never, never thought highly of Koresh at any time. It still does no
 No, it...
 
 [01:15:44] Caller 3 (Jerry):  
-Does, and I do question total validity of her comments that that poor girl today. She may be being manipulated right now, and a lot of those graphic terms he was using, I think, were used to score political points more than anything else.
+Does, and I do question total validity of her comments that that poor girl today. She may be being manipulated right now, and a lot of those graphic terms she was using, I think, were used to score political points more than anything else.
 
 [01:16:01] Art Bell:  
 Well, of course, everything, Jerry, is political. Well,
@@ -2105,7 +2105,7 @@ That's right.
 So there's... Carbon is more abundant than any of the other elements, possibly like silicon, as was reported in a Scientific American article probably two decades ago.
 
 [02:31:36] Art Bell:  
-Okay, you know, I just, I have one question for you, and maybe you could try and answer it for us. I hear you go on other talk shows and take big time shots at me for talking about subjects like this. You don't make those criticisms to my face or my ear directly, you know. Face... Wait a minute, face to face. And yet you come on my program, and that is your chosen topic. I, sir, think that is highly hypocritical.
+Okay, you know, I just, I have one question for you, and maybe you could try and answer it for me. I hear you go on other talk shows and take big time shots at me for talking about subjects like this. You don't make those criticisms to my face or my ear directly, you know. Face... Wait a minute, face to face. And yet you come on my program, and that is your chosen topic. I, sir, think that is highly hypocritical.
 
 [02:32:06] Caller 21 (Doctor Bob):  
 Can I respond?

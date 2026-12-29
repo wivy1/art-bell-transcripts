@@ -1099,10 +1099,10 @@ All right, dear Art, and President Clinton just recently signed a bill to spend 
 No, it's not that. There are some secret studies that go to the president, but that's not one. One of them is, for instance, the Center for Disease Control has a study that's not publicly available, and that deals with mass epidemics of influenza, and it only goes to the White House direct because people responsible agencies like the CDC don't want to start a mass panic or hysteria or have it get out of hand. Yeah, conspiracy theories pop up and mass hysteria manifests itself, but that one has nothing to do with knowledge or foreknowledge or prescience on the part of the administration.
 
 [01:45:49] Art Bell:  
-All right. With regard to what's going to occur first in Africa and then worldwide, what do you tell the individual? I mean, a lot of the people listening to me right now are in an apartment building in Chicago, or L.A., or San Diego, or wherever. You know, what does a person like that do? They don't. They don't. I live out in the country, Ed. I've got a well. I've got some self-sufficiency. We have
+All right. With regard to what's going to occur first in Africa and then worldwide, what do you tell the individual? I mean, a lot of the people listening to me right now are in an apartment building in Chicago, or L.A., or San Diego, or wherever. You know, what does a person like that do? They don't. They don't. I live out in the country, Ed. I've got a well. I've got some self-sufficiency, fortunately.
 
 [01:46:16] Ed Dames:  
-The bottom line here, the proverbial bottom line, as far as we're concerned, is we must corporately, as a nation, or if we can't do that, as as small groups of people protect our food crops from the ravages of weather and disease, that's what it boils down to. And we're going to have to start thinking about the technologies, and they're not complex, but they still have to be started now to do that. Aquaculture, those kinds of things.
+We have to- The bottom line here, the proverbial bottom line, as far as we're concerned, is we must corporately, as a nation, or if we can't do that, as as small groups of people protect our food crops from the ravages of weather and disease, that's what it boils down to. And we're going to have to start thinking about the technologies, and they're not complex, but they still have to be started now to do that. Aquaculture, those kinds of things.
 
 [01:46:47] Art Bell:  
 These are steps that are going to be taken, though, to keep 15% of the world's population alive.
@@ -1816,19 +1816,19 @@ You don't.
 No.
 
 [02:25:52] Caller 10:  
-I will. I experimented. I
+Well, I experimented.
 
 [02:25:54] Art Bell:  
-Mean, not that I know of. Well,
+I mean, not that I know of.
 
 [02:25:55] Caller 10:  
-I've noticed, like when I tense my muscles up,
+Well, I've noticed, like when I tense my muscles up,
 
 [02:25:58] Art Bell:  
-That
+Yeah.
 
 [02:25:58] Caller 10:  
-I weigh more than when I relax.
+That I weigh more than when I relax.
 
 [02:26:01] Art Bell:  
 Well, I think what you're seeing is you're tensing and you're moving, and the scale moves a little bit. I understand that. Okay. That's what I. You're not really changing weight.

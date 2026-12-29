@@ -26,10 +26,10 @@ Well, actually, it was a pretty interesting transition, and there was a period o
 How much? I'm going to sort of ask an off the track question now, because you're qualified to answer it. I frequently wondered, you know, you hear all the time people say we don't know everything about the human mind. How much actually do we know about the human mind? What it's capable of, how many of its resources we really use-that sort of thing. You hear people say we only use a very small percentage of our brain. Is that true?
 
 [00:07:41] Barbie Taylor:  
-Well, that's certainly what we hear all the time. That, from a physiological standpoint, anyway, that we're using a very small percentage of the brain's ability. And there are certainly indications that when somebody has had a head injury, there are there is a technique called-I believe it's called Feldenkrais. I believe that's the right term. And people are actually taught how to develop new neural pathways when there has been some kind of damage, or just to expand their ability to have more neural pathways, and if that is possible, and they do this through different kinds of positions and breathing, and a variety of different physical approaches that seems to do this, that certainly tells us, and also that the brain can compensate when there has been injury. So we certainly know that the brain has the ability to somehow. I don't know if you would. I don't know if this would be the right term, sort of to rewire itself in some way. So, and just from all that we're beginning to see, in sort of in terms of psychic ability, that we know that there is the potential for so much more, and some people just seem to be more capable or have been trained in such a way, like the remote viewers, where they're using their mind in a different capacity than...
+Well, that's certainly what we hear all the time. That, from a physiological standpoint, anyway, that we're using a very small percentage of the brain's ability. And there are certainly indications that when somebody has had a head injury, there are there is a technique called-I believe it's called Feldenkrais. I believe that's the right term. And people are actually taught how to develop new neural pathways when there has been some kind of damage, or just to expand their ability to have more neural pathways, and if that is possible, and they do this through different kinds of positions and breathing, and a variety of different physical approaches that seems to do this, that certainly tells us, and also that the brain can compensate when there has been injury. So we certainly know that the brain has the ability to somehow. I don't know if you would. I don't know if this would be the right term, sort of to rewire itself in some way. So, and just from all that we're beginning to see, in sort of in terms of psychic ability, that we know that there is the potential for so much more, and some people just seem to be more capable or have been trained in such a way, like the remote viewers, where they're using their mind in a different capacity than normal people.
 
-[00:08:59] Art Bell:  
-Exactly, yeah, okay. This is exactly what I'm asking. In other words, we have a big project now to map the human genome, and we're just really beginning. There's a long, long way to go.
+[00:09:00] Art Bell:  
+Well, this is exactly, yeah, okay. This is exactly what I'm asking. In other words, we have a big project now to map the human genome, and we're just really beginning. There's a long, long way to go.
 
 [00:09:14] Barbie Taylor:  
 There certainly is, and it's kind of like a whole frontier that we're exploring. I think it's the most exciting frontier.
@@ -770,10 +770,10 @@ I couldn't quite make out his face a whole lot, but the lights were very promine
 Yes.
 
 [01:02:27] Caller 4 (Floyd Holmes):  
-Okay. And soon after that is when I finally, I guess I pulled out of the coma. Here I was in a coma for three weeks. Wow.
+Okay. And soon after that is when I finally, I guess I pulled out of the coma. Here I was in a coma for three weeks. Wow. And didn't even-
 
 [01:02:39] Art Bell:  
-Wow, that is really incredible. So in other words, during that time, that coma, you were in an alternative and near reality, but not reality, not this reality.
+Wow, that's- that is really incredible. So in other words, during that time, that coma, you were in an alternative and near reality, but not reality, not this reality.
 
 [01:02:55] Caller 4 (Floyd Holmes):  
 Not this reality.
@@ -911,7 +911,7 @@ I think there's a number of different things going on. I think that one of the t
 So much so that I understand that the people of Mexico City are almost now regarding the sighting of these objects with what's the right word?
 
 [01:19:03] Barbie Taylor:  
-That it's become normal.
+That it's become normal for them.
 
 [01:19:04] Art Bell:  
 Normal? Yes. Well, it's become normal for them.
@@ -1094,7 +1094,19 @@ He is a holy man in southern India. He's frequently called the man of miracles b
 That's correct. They do. West of the Rockies, you're on the air with Dr. Barbie Taylor. Hi.
 
 [01:42:17] Caller 8 (Tommy):  
-Hi. My question for the doctor is about remote viewing. All right. First of all, I do agree with her also about these crafts. That some of them are from our government technologies that we have, but I saw crafts in 1969 that I estimated going 360,000 miles an hour through our atmosphere with bright red tails. About 12 of them in a V formation. But anyway, my question is this: I have a friend who asked me what I knew about remote viewing, and all I could tell her was what I heard on your program, Art. She is going to order some tapes from one of these institutes. It wasn't the Farsight Institute, and she asked me, "Can it help me on the- when I go to the racetrack, Tommy? Can it- is it going to help me betting on the horses for the next day?" I said, "I don't know. I'm going to ask Art Bell. Maybe he can answer."
+Hi. My question for the doctor is about remote viewing.
+
+[01:42:22] Art Bell:  
+All right.
+
+[01:42:23] Caller 8 (Tommy):  
+First of all, I do agree with her also about these crafts. That some of them are from our government technologies that we have, but I saw crafts in 1969 that I estimated going 360,000 miles an hour through our atmosphere with bright red tails. About 12 of them in a V formation.
+
+[01:42:44] Art Bell:  
+Uh-huh.
+
+[01:42:45] Caller 8 (Tommy):  
+But anyway, my question is this: I have a friend who asked me what I knew about remote viewing, and all I could tell her was what I heard on your program, Art. She is going to order some tapes from one of these institutes. It wasn't the Farsight Institute, and she asked me, "Can it help me on the- when I go to the racetrack, Tommy? Can it- is it going to help me betting on the horses for the next day?" I said, "I don't know. I'm going to ask Art Bell. Maybe he can answer."
 
 [01:43:11] Art Bell:  
 All right, maybe the doctor can, Doctor. Can you give a relatively short, succinct explanation of what the remote viewing discipline is?
@@ -1181,10 +1193,10 @@ As I understand it, to me, entering a person's mind or his consciousness without
 Well, I'm afraid I would have to agree with you on that. I think we have to have some level of integrity when you're using a technique like that. But I must say that when I heard Art interviewing Courtney Brown, I felt like he was coming from a very high level of consciousness. I was very impressed with the interview in November where he was talking about the companion to Hale-Bopp. It sounded to me like he was coming from a very spiritual place.
 
 [01:47:47] Art Bell:  
-All right. Suppose, though, Doctor, that I wanted to use to address the caller's question before the bottom of the hour. I wanted to use remote viewing for a less than honorable thing. Like the
+All right. Suppose, though, Doctor, that I wanted to use to address the caller's question before the bottom of the hour. I wanted to use remote viewing for a less than honorable thing.
 
 [01:47:58] Barbie Taylor:  
-Military has done.
+Which I think the military has done.
 
 [01:48:00] Art Bell:  
 All right, but that aside, let's say I wanted to use it for personal gain, and I wanted to know the winner of a horse race.

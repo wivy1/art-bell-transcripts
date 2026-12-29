@@ -1506,7 +1506,7 @@ You don't know where they come from, though, right? You don't know whether they'
 Well, they've been here forever. Huh. We're out here on the rocks, yeah.
 
 [02:09:17] Richard C. Hoagland:  
-Well, Hawaii is a very special place at 19.1.
+Well, Hawaii is a very special place at 19.5.
 
 [02:09:20] Caller 7 (Pat):  
 Yeah, it is. And.

@@ -1366,13 +1366,43 @@ You know, so much of what you're saying this morning, my audience knows. You mig
 Yes, I've heard everything you said tonight.
 
 [02:36:25] Art Bell:  
-Well, tonight, yes. But, Doctor, in just the past week, I don't know why. I asked the audience if, if one day you arose and the sun did not come up, what would you conclude? Uh huh. I just asked them that general question, and
+Well, tonight, yes. But, Doctor, in just the past week, I don't know why. I asked the audience if, if one day you arose and the sun did not come up,
+
+[02:36:40] Malachi Martin:  
+Uh-huh.
+
+[02:36:40] Art Bell:  
+what would you conclude?
+
+[02:36:43] Malachi Martin:  
+Uh-huh.
+
+[02:36:44] Art Bell:  
+I just asked them that general question, and
 
 [02:36:47] Malachi Martin:  
 What was the answer?
 
 [02:36:49] Art Bell:  
-The answer was many answers were flippant, yeah. But many answers were they would conclude that the end has begun or that a change is definitely upon us. Oh, it was just it's eerie to me that I even asked that question. I know, I know. All right, East of the Rockies, you're on the air with Doctor Malachi Martin. Where are you calling from, please?
+The answer was many answers were flippant.
+
+[02:36:55] Malachi Martin:  
+Yes.
+
+[02:36:55] Art Bell:  
+But many answers were they would conclude that the end has begun or that a change is definitely upon us.
+
+[02:37:00] Malachi Martin:  
+Uh-huh. Uh-huh.
+
+[02:37:01] Art Bell:  
+It was just- it's eerie to me that I even asked that question.
+
+[02:37:06] Malachi Martin:  
+I know, I know, I know.
+
+[02:37:07] Art Bell:  
+All right, East of the Rockies, you're on the air with Doctor Malachi Martin. Where are you calling from, please?
 
 [02:37:10] Caller 3:  
 From Fort Myers, Florida. How you doing, Doctor?

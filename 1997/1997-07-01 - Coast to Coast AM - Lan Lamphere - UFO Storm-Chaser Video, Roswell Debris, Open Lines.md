@@ -683,7 +683,7 @@ Yeah, that's an optical conclusion that occurs.
 Okay.
 
 [00:33:47] Art Bell:  
-You were seeing a star, and it happens frequently with Venus. It is misreported as moving. If you sit and stare at Venus, a very bright star, particularly when it's on the low to the horizon and there is a lot of atmosphere between you and outer space, Venus, as you stare at it, will actually begin to move up, down, sideways. Really, it's a bizarre optical illusion. But I do believe firmly what you were seeing were stars. I have no way of knowing that for sure. I'm just telling you that phenomenon does exist. West of the Rockies, you're on the air. Hi. Hello?
+You were seeing a star, and it happens frequently with Venus. It is misreported as moving. If you sit and stare at Venus, a very bright star, particularly when it's on the low to the horizon and there is a lot of atmosphere between you and outer space, Venus, as you stare at it, will actually begin to move up, down, sideways. Really, it's a bizarre optical conclusion. But I do believe firmly what you were seeing were stars. I have no way of knowing that for sure. I'm just telling you that phenomenon does exist. West of the Rockies, you're on the air. Hi. Hello?
 
 [00:34:33] Caller 9 (Dorothy):  
 Hello?

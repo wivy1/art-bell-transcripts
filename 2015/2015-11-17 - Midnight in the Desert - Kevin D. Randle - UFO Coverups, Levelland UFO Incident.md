@@ -34,10 +34,10 @@ Oh boy, that is a long time. All right. So, Kevin, we're going to talk about UFO
 And I have declared that I'm going to- the planet should be called Randle's World.
 
 [00:08:00] Art Bell:  
-Well, I'm afraid-
+Well, I'm afraid you've been-
 
 [00:08:01] Kevin D. Randle:  
-Nobody else has given it a name. We've got that long string of numbers to go with it.
+Because nobody else has given it a name. We've got that long string of numbers to go with it.
 
 [00:08:05] Art Bell:  
 Yeah, actually, they have given it a name.
@@ -623,13 +623,10 @@ Kevin, if this if the UFO phenomenon, whatever it is or isn't, is true, how is i
 [01:08:15] Kevin D. Randle:  
 Well, interesting. You brought that up because in the UFO Dossier, I was looking at the Australian investigation of UFOs, and the guy that wrote the original report in Australia had quoted some stuff from Don Keyhoe about you know his opinions on UFO and UFOs and the government conspiracy to hide the information. The Australian Air Force got the report and they called and asked the U.S. Air Force what's going on with this Keyhoe guy, and the Air Force mocked Keyhoe and said, "Well, he's a liar. He's just out making trying to make money. You know, he's just drawing all these conclusions based on things that he's made up. The documents he's saying existed don't exist, and all that sort of thing." So the Air Force, the Australian Air Force, believing the United States Air Force on this wasn't very interested in UFOs. Turned out that we can now sit here in 2015 and look at what Keyhoe was saying and say, yeah, Keyhoe was basically right. Keyhoe had it on the money. He was talking about documents that existed. He had talked to people on the inside. He was telling them what was going on. But the U.S. Air Force, and I probably should make it clear that the guys, the U.S. Air Force guys, talking to the Australian Air Force guys, may not have been keyed into what was going on. They were just responding to what their superiors had told them. But the U.S. Air Force kind of drove the Australian investigation and set it into the same tumbling atmosphere that our UFO investigation was, so that the people don't know what they're seeing, they're making mistakes, and all of this sort of thing. And it turns out that there's some very good cases that came out of Australia, but that's kind of how they do it.
 
-And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, "Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, "No, no, it was American airmen stationed at an American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
+And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, "Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, "No, no, it was American airmen stationed at an American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved, but he was injured in the line of duty.
 
-[01:10:52] Kevin D. Randle:  
-No, that is true.
-
-[01:10:53] Art Bell:  
-I interviewed him oh just a month ago.
+[01:10:52] Art Bell:  
+No, that is true. I interviewed him oh just a month ago.
 
 [01:10:57] Kevin D. Randle:  
 I've known him for quite a long time. So, but I mean the point is they were busy arguing about whose responsibility it was to investigate this case. Neither one wanting to do it.

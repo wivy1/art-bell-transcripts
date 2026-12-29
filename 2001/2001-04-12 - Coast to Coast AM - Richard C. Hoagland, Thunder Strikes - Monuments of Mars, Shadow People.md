@@ -1289,7 +1289,7 @@ Correct, and that's why I had to get permission to speak about this. We're reach
 Maybe nowhere.
 
 [01:38:26] Thunder Strikes:  
-Precisely. And see, that's why I get so adamantly-
+Precisely. And see, that's why I get so adamantly upset at our legislators.
 
 [01:38:30] Art Bell:  
 All right, when you went to the elders to seek permission to talk about this tonight, what was the- in the Supreme Court it would be the dissenting opinion. What was the dissenting side? What- why did they feel perhaps the public shouldn't be told this?

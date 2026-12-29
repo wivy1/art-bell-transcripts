@@ -416,7 +416,7 @@ Which group are you in?
 I'm going to throw my arms up. I'm going to paddle out, and I'm going to dance. I am not predicting the end of the world. I am not a doom theorist. I believe that the world as we know it will change. Yes, there are going to be some very interesting things that are going to occur. Perhaps the most dramatic is that the light switch is going to get turned off, and no one's going to be able to turn it back on. The question is, can an individual survive Without electricity, and that's a very, very real question that we have to answer. The world will change.
 
 [00:51:07] Art Bell:  
-It's interesting because in a lot of parts of the world they do it every day on a regular basis with no problem. Here in America, when the electricity goes off, just about everything we use to function in life stops.
+In a way, it's interesting because in a lot of parts of the world they do it every day on a regular basis with no problem. Here in America, when the electricity goes off, just about everything we use to function in life stops.
 
 [00:51:18] Robert Morning Sky:  
 Exactly.

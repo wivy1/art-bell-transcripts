@@ -2543,10 +2543,16 @@ I did call you and got some information from you, and I did take your advice and
 All right. Okay.
 
 [02:49:30] Caller 3:  
-Yeah. And well, it's strangely enough, I did a little experiment, and I want to know if this ever happened to any people that you interview. On the effect, I just for the heck of it, I just put it forward. Demons, they haunt me, and in reverse, it came back. The body's not yours. I want to know, cause with a guest that a future guest that, or did have with, Father Malachi Martin. Right. Yeah. If you had any experience with anything to start,
+Yeah. And well, it's strangely enough, I did a little experiment, and I want to know if this ever happened to any people that you interview. On the effect, I just for the heck of it, I just put it forward. Demons, they haunt me, and in reverse, it came back. The body's not yours. I want to know, cause with a guest that a future guest that, or did have with, Father Malachi Martin?
 
-[02:50:18] David John Oates:  
-You can't base something on just one reversal. You need to see a lot more than that. I have deliberately steered away from the spiritual aspect of reverse speech, particularly the satanic, demonic side, because I've wanted to divorce myself from the old religious fundamentalist backmasking thing. There is but there is a strong a spiritual element to reverse speech. When if you choose to probe that side of it, you will get some answers. But I would yeah I would advise you not to get worried over just one reversal. It could mean anything, you know.
+[02:50:08] David John Oates:  
+Right.
+
+[02:50:09] Caller 3:  
+Yeah. If you had any experience with anything to that similar reversal.
+
+[02:50:17] David John Oates:  
+Well, for a start, you can't base something on just one reversal. You need to see a lot more than that. I have deliberately steered away from the spiritual aspect of reverse speech, particularly the satanic, demonic side, because I've wanted to divorce myself from the old religious fundamentalist backmasking thing. There is but there is a strong a spiritual element to reverse speech. When if you choose to probe that side of it, you will get some answers. But I would yeah I would advise you not to get worried over just one reversal. It could mean anything, you know.
 
 [02:50:58] Art Bell:  
 You really so you need to see a pattern.

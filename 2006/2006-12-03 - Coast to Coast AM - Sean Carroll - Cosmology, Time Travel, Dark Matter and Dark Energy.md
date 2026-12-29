@@ -573,7 +573,7 @@ Indeed, so
 Interesting and fascinating, and I do not want to downgrade the amazingness of that statement, but I do want to point out that you can nevertheless show using the equations that you can't use that amazingness to send information faster than the speed of light.
 
 [01:13:14] Art Bell:  
-All right. When we if we develop quantum mechanics, what uses can you imagine as we develop the as we understand more about this spooky thing?
+All right. When we devel- if we develop quantum mechanics, what uses can you imagine as we develop the as we understand more about this spooky thing?
 
 [01:13:28] Sean Carroll:  
 Well, one of the most exciting plausible technological developments is what we call quantum computing.

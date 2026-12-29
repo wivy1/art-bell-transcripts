@@ -2166,11 +2166,11 @@ Yes.
 [02:36:06] Caller 22:  
 And during the time when you had your first sighting, when you were in your van and trying to park and everything, if I remember correctly, you said that before you went out, that you had actually gone out to debunk that story, that there had been sightings, and that you'd gone out there to debunk the story. So I'm wondering if you had so much interest-
 
-[02:36:30] James McMullen:  
-To discount it?
+[02:36:28] James McMullen:  
+Well, no, not debunk it, discount it. Yeah.
 
 [02:36:32] Caller 22:  
-Yeah. If you had the interest, why would you want to discount it?
+If you had the interest, why would you want to-
 
 [02:36:37] James McMullen:  
 Oh, why would I try and discount it?

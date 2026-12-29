@@ -2212,10 +2212,10 @@ There you go.
 Um, just sort of a statement, you know. Mm-hmm. And so perhaps something like that would be in order. What what will be what will we see topside? Like a concrete bunker?
 
 [02:31:49] Peter Davenport:  
-Well, there's not much you can see topside. The most visible part of it is the blast door, which is a vertical door that slides aside. It's my understanding is it weighs about 70,000 pounds. My back door, my screen door is about seventy. So
+Well, there's not much you can see topside. The most visible part of it is the blast door, which is a vertical door that slides aside. It's my understanding is it weighs about 70,000 pounds. My back door, my screen door is about 70,000.
 
 [02:32:05] Art Bell:  
-When somebody, well, I guess they can't knock, right? So if they push the button and it goes whoo whoo downstairs, you what? Hit a button and the steel door slowly starts opening.
+So when somebody, well, I guess they can't knock, right? So if they push the button and it goes whoo whoo downstairs, you what? Hit a button and the steel door slowly starts opening.
 
 [02:32:14] Peter Davenport:  
 Something like that.

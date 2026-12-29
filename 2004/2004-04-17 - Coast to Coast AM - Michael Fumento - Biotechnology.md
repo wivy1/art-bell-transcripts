@@ -1901,7 +1901,7 @@ Thanks. I'm fascinated by it as well, and I have to admit I don't know a lot abo
 Okay, hold it, yeah, that's fine, Michael.
 
 [02:35:09] Michael Fumento:  
-Yeah, actually, I answered that earlier in the show. First of all, it wouldn't be a vaccine. This would be taken as a pill. And absolutely, when I say every type of bacteria, I mean every type. But tetracycline, rifamycin, they tend to do that as well. They kill a lot of good bacteria, and it's just a matter of either letting the good bacteria restore themselves, or else you can actually do things as simple as eating live cultured yogurt can help, and there's other things as well. So
+Yeah, actually, I answered that earlier in the show. First of all, it wouldn't be a vaccine. This would be taken as a pill. And absolutely, when I say every type of bacteria, I mean every type. But tetracycline, erythromycin, they tend to do that as well. They kill a lot of good bacteria, and it's just a matter of either letting the good bacteria restore themselves, or else you can actually do things as simple as eating live cultured yogurt can help, and there's other things as well. So
 
 [02:35:44] Art Bell:  
 He's basically saying no problem.

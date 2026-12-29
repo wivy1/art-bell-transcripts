@@ -584,7 +584,7 @@ Well, it's good to see that the refreshing fellow like you is back on the air.
 Thank you.
 
 [00:39:26] Caller 8 (Ross):  
-Well, had some interesting reports on Australia Day weekend. Australia Day itself, our national celebration day, where F-111s and fighter jets were doing dump-and-burns, and people on that particular day were ringing up the hotline left, right, and center. So people seem to be wanting to see strange things in the sky once again.
+Well, had some interesting reports on Australia Day weekend. Australia Day itself, our national celebration day, where F-111s and fighter jets were doing dumping fuels, and people on that particular day were ringing up the hotline left, right, and center. So people seem to be wanting to see strange things in the sky once again.
 
 [00:39:49] Art Bell:  
 Well, listen, another gentleman called from Australia just prior to yourself, and he was talking about the possibility of, as you know, Mir coming down. Hopefully not on you, but apparently near you. And the percentage of possible miss includes you. So, how do you feel about that?
@@ -971,7 +971,7 @@ I'm still working on the bubble. You said we are a bubble, and that we cannot le
 That's right. We are like ants on the skin of a balloon. The balloon is expanding, and in fact, it's accelerating. And the balloon will never recollapse, which is kind of depressing for some people. We're going to go to what is called the Big Chill or the Big Freeze as this bubble gets bigger and bigger.
 
 [01:12:30] Art Bell:  
-In other words, we become more and more rural here on Earth. Things are moving farther away from us.
+In other words, we become more and more rural here on Earth. Things are moving farther away from us and farther away from us.
 
 [01:12:39] Michio Kaku:  
 Things are getting colder. Things are getting colder, and things are getting farther apart as the universe expands. If you look at the galaxies, they are moving away from us, and we have what is called the redshift that as objects move away from us, there's no blueshift to speak of. When we look out of space, we don't see a blueshift in galaxies. We see a uniform redshift that gets redder the farther you go.

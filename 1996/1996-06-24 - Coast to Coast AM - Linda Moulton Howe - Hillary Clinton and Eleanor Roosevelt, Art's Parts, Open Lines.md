@@ -3022,10 +3022,10 @@ Yeah, I think Powell. I there's too much. It seems to me, you know, division her
 Mm-hmm. And I don't disagree with that.
 
 [02:22:58] Caller 51 (Jim):  
-Yeah. Well, I
+Yeah. Well, maybe-
 
 [02:22:59] Art Bell:  
-Said I don't disagree with that.
+I said I don't disagree with that.
 
 [02:23:02] Caller 51 (Jim):  
 Yeah, I think they could do a heck of a lot more. And I think though, when we start playing Democrats against Republicans and vice versa, nothing really gets done. We get some kind of impartial leadership.

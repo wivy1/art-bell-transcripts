@@ -1331,7 +1331,7 @@ Malachi.
 Yes.
 
 [01:27:57] Art Bell:  
-Okay. And when did this occur, and where did you go, or?
+Okay. And when did this occur, and to where did you go, or when?
 
 [01:28:02] Caller 14 (Cross):  
 Actually, it's happened on multiple occasions. The first time I went to the year 2045.

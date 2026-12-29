@@ -603,7 +603,7 @@ Well, me too, and I think I've had calls from him before. Interesting, Sean. We 
 Gosh, well, I certainly hope it comes from God. I all I'm trying to do with this is try to warn people, try to talk to people about what I see coming. You know, it has nothing to do. You know, I'm nothing.
 
 [00:56:49] Art Bell:  
-Yes, Sean, but the Christians would say you're being misled by the devil, who's whispering evil little things into your ear that you're spreading, doing the devil's work, Sean.
+Yes, Sean, but the Christians would say you're being misled by the devil, who's whispering evil little things into your ear that you're spreading, doing the devil's work, Sean, they would say.
 
 [00:56:58] Sean David Morton:  
 Well, then at the same time, one can say the same about Jonah, about Isaiah, about Ezekiel in the Old Testament. The whole point of prophecy originally had nothing to do with really predicting the future. The point of prophecy was the word prophet meant a teacher of righteousness. When a person-

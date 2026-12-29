@@ -2116,7 +2116,13 @@ Are we picking up anything at all from? Well, I guess they're not. You know, the
 To the best of my knowledge, there have been no above ground tests since I think the 1990s. I think the French were the last ones to set off an atmospheric test, and that was someplace in the Pacific. I can't remember exactly where.
 
 [02:49:34] Art Bell:  
-Okay, here's a question for you. And I've been curious about this. The North Koreans have been setting them off, as you know, below ground. But the U.S. has been making statements like they didn't get the yield that they were expecting. Even going so far as to almost suggest they're fizzling-perhaps a poor term. But what do you know about that?
+Okay, here's a question for you. And I've been curious about this. The North Koreans have been setting them off, as you know,
+
+[02:49:42] Andrew Karam:  
+Yeah.
+
+[02:49:42] Art Bell:  
+below ground. But the U.S. has been making statements like they didn't get the yield that they were expecting. Even going so far as to almost suggest they're fizzling-perhaps a poor term. But what do you know about that?
 
 [02:50:01] Andrew Karam:  
 Ah, the first nuclear weapon they set off was actually pretty pathetic. But pretty pathetic from a nuclear weapons point of view is still pretty awful from the scale of damage it can do point of view. Even a fizzle can completely devastate a city block, and you would still get a lot of radioactive fallout from it. They've been getting better as they go, and I guess I have to use that term, or in a qualified manner, better from their perspective, worse from everybody else's.

@@ -431,7 +431,7 @@ And we have water in our bodies.
 Exactly.
 
 [00:41:26] Art Bell:  
-I mean, this is microwave, just like when you go to your oven and you put a cup of coffee in and heat a minute to make it nice and hot.
+I mean, this is microwave, just like when you go to your oven and you put a cup of coffee in and hit a minute to make it nice and hot.
 
 [00:41:32] David Kagan:  
 Absolutely, absolutely.

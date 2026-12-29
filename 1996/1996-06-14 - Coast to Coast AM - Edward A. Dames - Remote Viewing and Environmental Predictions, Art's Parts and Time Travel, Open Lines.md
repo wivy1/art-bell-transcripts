@@ -1115,7 +1115,7 @@ Yeah, they do. And not only is intensive work-wise, it changes their lives forev
 Major, do you accept anybody, or is there some sort of litmus test or test that you apply to those who would wish to take training with you?
 
 [01:50:14] Edward A. Dames:  
-There is the training. The training is expensive. It's $4,500, so that limits a lot of people. But our general litmus test is that a student must be diligent, competent, and patient. That's all we need.
+There is the training. The training is expensive. It's $4,500, so that limits a lot of people. But our general litmus test is that a student must be diligent, confident, and patient. That's all we need.
 
 [01:50:34] Art Bell:  
 Are there a lot of people who don't make it through?

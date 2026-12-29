@@ -1726,19 +1726,25 @@ Steven. Yep. Isn't that interesting?
 It is. Margie in California, not much time, but you're on the air.
 
 [03:25:32] Caller 19 (Margie):  
-Hey, I'd like to say hi to you, Bill, and backwards that you come. Anyway, I'm calling from the town of C. Crane, and I have a very rare blood type. It's A negative. The only way a negative, and we're very rare. There's like 10% of us in the world, or something, that have.
+Hey, I'd like to say hi to you, Bill, and backwards that you come. Anyway, I'm calling from the town of C. Crane, and I have a very rare blood type. It's A negative. The only way a negative, and we're very rare. There's like 10% of us in the world, or something, that have AB.
 
 [03:25:51] James Fox:  
 You sound so positive.
 
 [03:25:53] Caller 19 (Margie):  
-You're who? What are you? No, I'm.
+You're who? What are you? No, I'm Rh-
 
 [03:25:56] James Fox:  
 I said you sound so positive.
 
 [03:25:57] Caller 19 (Margie):  
-I'm an A negative. But the point being that most of people get their blood supposedly because we mated with monkeys. Okay, there is no monkey gene in those who are Rh negative. They had to have been engineered.
+I'm an A negative.
+
+[03:26:00] James Fox:  
+I'm kidding.
+
+[03:26:00] Caller 19 (Margie):  
+But the point being that most of people get their blood supposedly because we mated with monkeys. Okay, there is no monkey gene in those who are Rh negative. They had to have been engineered.
 
 [03:26:14] Art Bell:  
 Wait a minute. Wait a minute! Wait a minute! You're calling the rest of us. I'm O positive. So you're telling me I'm a monkey?

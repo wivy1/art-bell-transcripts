@@ -677,7 +677,13 @@ Oh yes, oh yes, yes. This is this Mr. Russell Targ, Dr. Russell Targ, who was on
 Well, if I recall correctly, Russell -
 
 [01:36:36] Edward A. Dames:  
-He's run into my students. They're very good remote viewers. He says. Right. He says remote viewing is easy to teach. Well, they're very good remote viewers because they're availing themselves of the best training system in the world, and the -
+He's run into my students. They're very good remote viewers, he says.
+
+[01:36:39] Art Bell:  
+Right.
+
+[01:36:40] Edward A. Dames:  
+He says remote viewing is easy to teach. Well, they're very good remote viewers because they're availing themselves of the best training system in the world, and the -
 
 [01:36:46] Art Bell:  
 All right. Well, I - didn't he say something, Ed, like that you were in fact a very good remote viewing teacher, but not much of a remote viewer, or something like that?
@@ -1308,6 +1314,9 @@ Yes, sir.
 
 [02:26:31] Caller 19 (Lego):  
 Holy shemoly, I'm on. I was wondering, with remote viewing, couldn't you have really happened with like see what happened with JFK or look at crop circles before or the progress of them or know what happened to Marilyn Monroe on that fateful night? I mean, wouldn't you hold so many potent answers to so many questions that people have been wondering for forever?
+
+[02:26:55] Art Bell:  
+Yeah, good question.
 
 [02:26:55] Edward A. Dames:  
 Yes. Yes, and two out of the aforementioned have already been reviewed and discussed on the show and in many other places. Yep, yeah.

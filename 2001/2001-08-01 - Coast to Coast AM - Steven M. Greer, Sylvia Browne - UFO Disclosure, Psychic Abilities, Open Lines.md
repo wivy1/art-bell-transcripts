@@ -1378,7 +1378,13 @@ Yeah, and say I don't choose to carry all this on my back anymore because you do
 So, are you going to keep doing this? You said yourself, you're 65 now, right? Are you going to continue to do what you're doing?
 
 [02:04:09] Sylvia Browne:  
-Absolutely. My I come from a family that my dad used to say, my wonderful Jewish father used to say, that you know we don't die easily. Somebody has to come and hit us over the head. I come from both sides of the family longevity. My grandmother worked as a working psychic till she was 88. So I don't ever intend to retire. I think retirement sounds just disgusting.
+Absolutely. My I come from a family that my dad used to say, my wonderful Jewish father used to say, that you know we don't die easily. Somebody has to come and hit us over the head.
+
+[02:04:21] Art Bell:  
+Mm-hmm.
+
+[02:04:22] Sylvia Browne:  
+I come from both sides of the family longevity. My grandmother worked as a working psychic till she was 88. So I don't ever intend to retire. I think retirement sounds just disgusting.
 
 [02:04:32] Art Bell:  
 It is. It's also boring.

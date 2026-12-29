@@ -537,7 +537,13 @@ Most definitely, and I believe that Christ is within every person that is born. 
 What sort of challenge did you go through mentally, Betty, trying to fit all this together-your devout Christianity with this experience that would seem for many to conflict with it?
 
 [01:06:38] Betty Andreasson Luca:  
-I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, "Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the angelic host. Sure. And both are at work for their master.
+I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, "Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the angelic host.
+
+[01:07:23] Art Bell:  
+Sure.
+
+[01:07:23] Betty Andreasson Luca:  
+And both are at work for their master.
 
 [01:07:28] Art Bell:  
 Without some trick in direction. Do you have any idea how long it will be before some catastrophic event sort of does a reset, the way you do when you push a reset button on your computer?
@@ -588,7 +594,43 @@ So, has it begun?
 Well, I think that it has been all the troubles that have been happening all over the world. It already has begun. Yes, these last times and troublous times, but I don't feel as if the end is going to happen like many people have been predicting in the year 2000 because our calendars are just not that accurate.
 
 [01:09:12] Art Bell:  
-All right, one of you-I think it was you, Bob-said something earlier about there being a reason for humans to suffer. Right. Now there are many people with very debilitating, painful diseases that are terminal, and I've had discussions with people close to me that I love, not because I have a terminal disease, just as an academic discussion. Yep. And I've said, you know, if I had a terrible, terrible terminal disease, why I just might take the easy way out. And this person who will go unnamed said, "Oh no, no no, you're meant to go through that. You must. That's right. You must go through that. That's exactly correct. It is. Why?
+All right, one of you-I think it was you, Bob-said something earlier about there being a reason for humans to suffer.
+
+[01:09:22] Bob Luca:  
+Right.
+
+[01:09:22] Art Bell:  
+Now there are many people with very debilitating, painful diseases that are terminal, and I've had discussions with people close to me that I love, not because I have a terminal disease, just as an academic discussion.
+
+[01:09:39] Bob Luca:  
+Yep.
+
+[01:09:40] Art Bell:  
+And I've said, you know, if I had a terrible, terrible terminal disease, why I just might take the easy way out.
+
+[01:09:47] Bob Luca:  
+Mm-hmm.
+
+[01:09:48] Art Bell:  
+And this person who will go unnamed said, "Oh no, no no, you're meant to go through that. You must -
+
+[01:09:54] Bob Luca:  
+That's right.
+
+[01:09:55] Art Bell:  
+You must go through that."
+
+[01:09:57] Bob Luca:  
+That's exactly correct.
+
+[01:09:58] Art Bell:  
+It is.
+
+[01:09:58] Bob Luca:  
+Mm-hmm.
+
+[01:09:59] Art Bell:  
+Why?
 
 [01:10:00] Bob Luca:  
 Okay, it's like, how can I put it? In other words, as I said, everything is recorded. And as far as pain, sorrow, and distress, if you're looking at it from the earthly viewpoint, from our viewpoint, right? My God, this is terrible.
@@ -790,7 +832,7 @@ Recently, another man had an encounter in March 1977 that illustrates how the UF
 Absolutely.
 
 [01:31:41] Linda Moulton Howe:  
-And this appears to be part of this phenomena, which always stunned, confuses, and completely disorients humans at the time. And later they realize that in this case with this man, that these beings did something to frighten this man, perhaps to keep him away from them. But he was not hurt. Now the man prefers to remain anonymous, but gave me permission to replay excerpts of our conversation on Dreamland.
+And this appears to be part of this phenomena, which always stuns, confuses, and completely disorients humans at the time. And later they realize that in this case with this man, that these beings did something to frighten this man, perhaps to keep him away from them. But he was not hurt. Now the man prefers to remain anonymous, but gave me permission to replay excerpts of our conversation on Dreamland.
 
 [01:32:12] Art Bell:  
 Excellent.

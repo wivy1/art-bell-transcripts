@@ -595,7 +595,7 @@ But I can't really question the fact when I was there at the launching. Mothers 
 I took her appliance.
 
 [00:48:43] Jane Bell (recording):  
-My toaster oven plug. Your grandmother memorialized the occasion by saying, "I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio. It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father kindly allowed you to have. 
+My toaster oven plug. Your grandmother memorialized the occasion by saying, "I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio. It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father finally allowed you to have. 
 
 It's a strange but wonderful experience to awaken to the sound of your voice wafting across the airwaves from the high desert of Nevada to the eastern tip of Long Island. Needless to say, we're all bursting with pride at your phenomenal success, well deserved after 30 years of hard, hard work. Parents do tend to reminisce, and I'd like to share one anecdote with your listeners. Remember the mountain house in Blue Ridge Summit?
 
@@ -1322,7 +1322,7 @@ Yes, I do stand. Well, yeah, I think we can all stand by that.
 Right.
 
 [01:22:44] Caller 16 (The Conservative Nightmare):  
-I just hope that no one got the impression there that you were taking on the U.S. government for not letting the kids out because they tried to get those kids out, and correction wouldn't let them out.
+I just hope that no one got the impression there that you were taking on the U.S. government for not letting the kids out because they tried to get those kids out, and Koresh wouldn't let them out.
 
 [01:22:54] Art Bell:  
 Well, I realize that. No, I realize that.

@@ -2638,10 +2638,16 @@ You could not have light without darkness.
 Exactly. So you would be into the pain part and the darkness.
 
 [01:59:59] Caller 34 (Nick):  
-Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond. Yes. We find that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are just
+Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond-
+
+[02:00:11] Art Bell:  
+Yes.
+
+[02:00:11] Caller 34 (Nick):  
+We find that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are daily coming-
 
 [02:00:25] Art Bell:  
-About the number that elected our president. Actually, it really is.
+It's just about the number that elected our president, actually. It really is.
 
 [02:00:32] Caller 34 (Nick):  
 He's one of my favorites.
@@ -3364,13 +3370,13 @@ It's off.
 No, I still hear it.
 
 [02:20:42] Caller 39:  
-Hold
+Hold on.
 
 [02:20:42] Art Bell:  
-I'm going to have to leave the line here, Antichrist or not, if it doesn't. I have a
+Now I'm going to have to leave the line here, Antichrist or not, if it doesn't go off.
 
-[02:20:46] Caller 39:  
-TV on here.
+[02:20:45] Caller 39:  
+I might have a TV on here.
 
 [02:20:47] Art Bell:  
 Yeah, might have. We have to be able to concentrate on what we're doing, and when you're on—
@@ -4336,7 +4342,7 @@ You saw this in your Windows 95?
 Yes, it's there right now, and I think other people can see it, and that makes me sound crazy, and I question whether or not I should call and tell you because I've already talked to you tonight, so I thought that if I thought if I could get through again, maybe.
 
 [02:51:20] Art Bell:  
-Oh, you're not supposed to be on twice.
+Oh, you're not supposed to be on twice. You're vio-
 
 [02:51:22] Caller 46:  
 I'm sorry, but this is, you know.
@@ -5077,10 +5083,10 @@ Never. That's true. I'd like to clarify something. You mentioned the Immaculate 
 Well, tell me this: Would the Antichrist have a belly button?
 
 [03:17:53] Caller 53:  
-I think that that'd be conjecture on my part. I don't
+I think that that'd be conjecture on my part. I don't think I'd want to do that.
 
 [03:17:58] Art Bell:  
-Mean, go ahead, conjecture for me.
+Well, I mean, go ahead, conjecture for me.
 
 [03:18:00] Caller 53:  
 Well, I don't know, and I don't want to know.
@@ -5212,7 +5218,7 @@ There were only five, but now there will be a sixth Spice Girl. Right. And do yo
 Yes, and she'll be wearing a bikini, which is six letters.
 
 [03:20:42] Art Bell:  
-Bikini. My God. This is too much for even me.
+A bikini. Oh, my God. This is too much for even me.
 
 [03:20:46] Caller 54:  
 It is the Spice Girls.

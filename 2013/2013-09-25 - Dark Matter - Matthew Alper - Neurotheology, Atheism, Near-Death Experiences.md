@@ -143,10 +143,10 @@ Mostly in Zamboanga City, which is-
 Really. Hey, have you seen what's going on there in Zamboanga?
 
 [00:23:10] Matthew Alper:  
-Not recently. This was years ago. This was like even before you know before I wrote "God Part" or anything, but even then it was one of the bases for Abu Sayyaf, which was al-Qaeda in the Pacific.
+Not recently. This was years ago. This was like even before you know before I wrote "God Part" or anything, but even then it was one of the bases for Abu Sayyaf, which was al-Qaeda in the Pacific. And people were-
 
 [00:23:23] Art Bell:  
-Yeah, well, right now there's a full out battle going on there, buddy. Refugees are pouring out. The army's in there trying to. It's horrible. It's just a mess right now.
+Yeah, well, right now there's a- uh-huh, there's a full out battle going on there, buddy. Refugees are pouring out. The army's in there trying to. It's horrible. It's just a mess right now.
 
 [00:23:34] Matthew Alper:  
 Right. Well, even then the papers were like every day there was you know a ongoing beheading. Abu Sayyaf would kidnap the son of some rich family, hold them for ransom, and whether the ransom was paid or not, they would still behead them just to get.
@@ -858,7 +858,13 @@ So that wouldn't be enough.
 Well, just because I had that perception, I don't even know if she played poker with Aunt Leah, you know. But in my brain, that's what happened. Now, if I passed out and came out of a coma and said, "You won't believe this," I had this wild hallucination of Grandma, and they stopped me and said, "Yes, we saw it too. We were at your bedside, and suddenly the spirit of Grandma appeared, and she told us about how she played poker with Aunt Leah." Then I'd be like, "Okay, this just got-"
 
 [01:28:35] Art Bell:  
-I got a better one, Matthew. How about you die? Your grandma says she lost her house to Aunt Leah years and years and years, decades ago. She actually lost her house, and you had no knowledge of that. You came back, and you related your experience. They said, "Oh yes, she lost her house. Never told you about that one." How about then?
+I got a better one, Matthew. How about you die?
+
+[01:28:39] Matthew Alper:  
+Mm-hmm.
+
+[01:28:39] Art Bell:  
+Your grandma says she lost her house to Aunt Leah years and years and years, decades ago. She actually lost her house, and you had no knowledge of that. You came back, and you related your experience. They said, "Oh yes, she lost her house. Never told you about that one." How about then?
 
 [01:28:57] Matthew Alper:  
 I would then I would just say either I don't recall when she told me that, or somewhere sitting in my subconscious was the realization that she sold her house, and I kind of forgot about it until I had this hallucination.
@@ -1247,7 +1253,7 @@ You're talking dirty to me.
 Well, let's put it this way: so you either have a straight creation event where an outside force creates that universe either at that moment in time, or if the universe as we know it is the result of a white hole coming out of a black hole, still you have to take it back to that earliest point. So you either have a creation event, or you have to contemplate that it's all what I would call this infinity, an infinity, a holographic infinity where everything is one total oneness, which you know is a very you know on a spiritual level. That for me was where the science, just like in the Tao of Physics, you know, if you'll take a look at that book, you have this recognition that everything on the science.
 
 [02:09:18] Art Bell:  
-I'm sorry. Is there a question at the end of this?
+All right. I'm sorry. Is there a question at the end of this?
 
 [02:09:21] Caller 1:  
 Yes. Do you believe that the Big Bang was an initiated event, or do you believe infinity, which itself speaks of a higher level of spirituality that I'd like to address?
@@ -1877,7 +1883,7 @@ Next.
 Yeah, next. Hi, you're on the air with Matthew Alper.
 
 [02:44:20] Caller 8 (Carl):  
-Yes, how you doing? All right?
+Yes, how you doing, Art? Hello?
 
 [02:44:23] Art Bell:  
 I'm doing okay, sir.

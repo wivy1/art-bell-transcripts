@@ -173,7 +173,7 @@ So you're thinking hell's in a black hole, maybe?
 Well, yeah, because the Bible does say that there'll be eternal darkness, and that it'll be like some- I can't remember the number- but some number of times hotter than the sun, than our like the sun, our sun, and that-that's a very interesting idea, I think. And I, but I also had another interesting idea a while ago when I was listening to you on while I was calling you whenever you mentioned the thing about Tito in space and how the computers, like they had a computer problem before he went up to space and they had to delay it. They asked him to delay it, you know.
 
 [00:33:20] Art Bell:  
-Yes, and the Russians said no one launched.
+Yes, and the Russians said "no" and launched.
 
 [00:33:22] Caller 3 (Caleb):  
 Well, then you mentioned the 1986 explosion of the tea- where the teacher was on board.
@@ -1037,7 +1037,13 @@ Yes, I'm familiar with the philosophy. Believe me.
 Yeah.
 
 [01:27:53] Art Bell:  
-I, for example, I have the philosophy that I live and let live. I really feel that, and I don't ever go intentionally after other people. But if they come after me, I have no hesitation whatsoever in taking the war to them, if you follow me. Uh-huh. And I guess you do because that's the way you were too.
+I, for example, I have the philosophy that I live and let live. I really feel that, and I don't ever go intentionally after other people. But if they come after me, I have no hesitation whatsoever in taking the war to them, if you follow me.
+
+[01:28:11] Howard Storm:  
+Uh-huh.
+
+[01:28:11] Art Bell:  
+And I guess you do because that's the way you were too.
 
 [01:28:14] Howard Storm:  
 Yeah. But there's a whole other world out there where that type of person goes, but all the good things that we enjoy in this world aren't there because I didn't realize it. But they're all gifts.
@@ -1082,7 +1088,13 @@ And so we started off, and we were watching little scenes, and these were sort o
 Yes.
 
 [01:40:29] Howard Storm:  
-Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona of being the biggest, baddest bear in the woods. You know. Mm-hmm. That way, I will get my way. You know, being kind of like a little mini-tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then-
+Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona of being the biggest, baddest bear in the woods. You know.
+
+[01:40:51] Art Bell:  
+Mm-hmm.
+
+[01:40:52] Howard Storm:  
+That way, I will get my way. You know, being kind of like a little mini-tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then-
 
 [01:41:23] Art Bell:  
 So you felt their disappointment, not judgment, or were you feeling judgment, or were you judging yourself?

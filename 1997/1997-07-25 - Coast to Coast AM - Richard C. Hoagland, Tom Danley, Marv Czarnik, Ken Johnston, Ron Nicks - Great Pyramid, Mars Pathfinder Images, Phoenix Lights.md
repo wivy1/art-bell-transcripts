@@ -2069,10 +2069,10 @@ Because there's major stuff to talk about.
 All right.
 
 [02:29:13] Richard C. Hoagland:  
-Robert Zemeckis, who's the producer, as you know, has two clips of Clinton in the film. Mr. Clinton is extremely upset and distraught, and has threatened legal action against Zemeckis for using him in context.
+Robert Zemeckis, who's the producer, as you know, has two clips of Clinton in the film. Mr. Clinton is extremely upset and distraught, and has threatened legal action against Zemeckis for using him in Contact.
 
-[02:29:30] Art Bell:  
-I've heard that, yes.
+[02:29:29] Art Bell:  
+Yes. I've heard that, yes.
 
 [02:29:31] Richard C. Hoagland:  
 Which is bizarre. And what Zemeckis then said in response was, "You cannot believe the images you are seeing these days." Which, in a metonymic way, could be Mr. Clinton's comment on larger issues. My point is that if we're looking at a political shell game here, if the mission we think we're seeing is in fact a facade, Scooby-Doo and Flubadubba and all that notwithstanding, and the real mission is to look and investigate with this technology a potential second city site at Kilauea and Long on Mars that apparently is connected geometrically to Cydonia and has got incredible things within reach of this technology that can be tested. Then that's a pretty important thing for the American people to know. I should say.
@@ -2099,10 +2099,22 @@ Is that like the Caravan test?
 Something like that. Yes. I have my own testery.
 
 [02:31:06] Ron Nicks:  
-But they do look like okay. I don't know that they are, but they do look like two separate pyramids. They do. Pyramid on the right and a smooth faced, more smooth faced, faceted one on the left.
+But they do look like okay. I don't know that they are, but they do look like two separate pyramids.
+
+[02:31:13] Art Bell:  
+They do.
+
+[02:31:13] Ron Nicks:  
+A step pyramid on the right and a smooth faced, more smooth faced, faceted one on the left.
 
 [02:31:17] Art Bell:  
-They do. And that's it. They do. And I would like the audience to. I'm sure they listen to your description. Many of them will see it, and I would like reaction from the audience.
+They do. And I-
+
+[02:31:18] Ron Nicks:  
+I mean, that's it.
+
+[02:31:19] Art Bell:  
+They do. And I would like the audience to. I'm sure they listen to your description. Many of them will see it, and I would like reaction from the audience.
 
 [02:31:27] Richard C. Hoagland:  
 Now, see what's really important here. If we don't leave this evening with people understanding that this is not something that has to remain in the airy fairy, as Ron said so eloquently a few moments ago, we are here, boys and girls, ladies and gentlemen. We are within striking distance of getting finally, after 15 agonizing years, definitive answers. Starting with looking at the anomalies right around the lander, over on the left in that color Twin Peaks frame.

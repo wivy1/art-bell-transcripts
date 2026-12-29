@@ -1453,13 +1453,13 @@ In just a few hours, they've got all the barricades up. The TV people have arriv
 Clearly, the Unabomber is the left's version of McVeigh on the right.
 
 [01:40:52] Caller 17 (Chet):  
-Exactly, and it's interesting we have them both going on at the same time. Where this is publicity that we would just assume not get. We like the Rockies, we like the Broncos, but the McVeigh trial, we really didn't.
+Exactly, and it's interesting we have them both going on at the same time. Where this is publicity that we would just as soon not get. We like the Rockies, we like the Broncos, but the McVeigh trial, we really didn't.
 
 [01:41:04] Art Bell:  
-Well, look, if you think you've got a bad look at Montana,
+Well, look, if you think you've got it bad, look at Montana.
 
 [01:41:07] Caller 17 (Chet):  
-I love the things you read earlier. The road signs. That's great.
+I know. I love the things you read earlier. The road signs. That's great.
 
 [01:41:15] Art Bell:  
 Poor Montana.
@@ -1783,7 +1783,7 @@ I worked for Ryūkyū Hōsō.
 Uh huh.
 
 [01:54:05] Art Bell:  
-Ryūkyū Hōsō, and which I had a Japanese boss, and but it was a Japanese company broadcasting in English, KSBC, way back when.
+Ryūkyū Hōsō, and which I had a Japanese boss, and but it was a Japanese company broadcasting in English, KSBK, way back when.
 
 [01:54:17] Caller 21:  
 I see, and you were working for U.S. Air Force in Okinawa too, right?
@@ -2713,7 +2713,7 @@ Oh.
 Because we're measuring technological advance with respect to social retreat.
 
 [02:33:32] Caller 34:  
-Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
+Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were inter- needed each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
 
 [02:34:10] Art Bell:  
 Fair enough. I thank you for the call. But I'm not sure how we soften the effects of technology and retain our social structure. I mean, that's really, really an interesting question. How do we do that? How do we soften the negative effects of technology, or even cause it to enhance our social interaction rather than detract from it? That's a really good question. And would it be fun to ask the Unabomber that? What do you think he would say? Probably. Hey, Art, has the package arrived yet? First-time caller line. You're on the air.

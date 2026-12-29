@@ -644,7 +644,7 @@ Oh yeah.
 No, I don't. Don't send me the negatives.
 
 [00:30:54] Cynthia L. Turnage:  
-I'll send you my negatives, but I'll send you some prints.
+I won't send you my negatives, but I will send you some prints if you want.
 
 [00:30:56] Art Bell:  
 Send me some prints, and is it okay if I post a few on the website? It'll just promote your books.
@@ -2150,7 +2150,7 @@ Well, she's right here and she's listening to you.
 Thank you.
 
 [01:46:53] Caller 18:  
-Yeah, yeah, you're really, really good. At first, it sounded a little different what she had to say. Then it got really interesting, like everybody thought, and you know, that was really good.
+Yeah, yeah, you're really, really good. At first, it sounded a little different what you had to say. Then it got really interesting, like everybody thought, and you know, that was really good.
 
 [01:47:03] Cynthia L. Turnage:  
 Well, I hope everybody will take into consideration that it's the middle of the night. I haven't had any sleep. I'm not at my best tonight.

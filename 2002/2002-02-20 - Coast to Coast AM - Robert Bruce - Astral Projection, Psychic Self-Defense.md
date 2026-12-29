@@ -1016,7 +1016,13 @@ There was recently, Robert, here in the States. I don't know if the news made it
 It could be yes. It would depend upon the case. You have to analyse it carefully. You cannot say, carte blanche, that everybody that does something like that is possessed. I mean, some people just go mad, and they do these terrible things for their own crazy reasons. But you know, there is a case for that. This must happen in a significant number of cases.
 
 [01:36:44] Art Bell:  
-Let me ask you very quickly. You did consider suicide before you freed yourself of this. What are, in your opinion, what are the cosmic consequences or the karmic consequences of suicide?
+Let me ask you very quickly. You did consider suicide before you freed yourself of this.
+
+[01:36:52] Robert Bruce:  
+Yes, I did.
+
+[01:36:53] Art Bell:  
+What are, in your opinion, what are the cosmic consequences or the karmic consequences of suicide?
 
 [01:37:02] Robert Bruce:  
 Really, I'm just guessing at that. In my opinion, a lot of people disagree with me, but suicides do not face anything different in the afterlife than a person who dies from natural means. They have to face the consequence of their actions. They may have to come to terms with what they've done, which may take a long time. They may have to spend a lot of time in an astral hospital type area, structured areas where people sort of sleep. It's not really a hospital. It's just an area where people go and they sort of rest, and they often relive parts of their lives until they understand it. But basically, that person would you could say they've blown a test in this life, failed to learn something, and probably have to relive it again.

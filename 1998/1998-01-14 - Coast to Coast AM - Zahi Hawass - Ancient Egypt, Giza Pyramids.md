@@ -617,13 +617,13 @@ Okay. Thank you. First of all, I would like to say hello to Dr. Hawass and to th
 Hi, Mary.
 
 [00:52:37] Caller 1 (Mary):  
-Hi, Dr. Hawass. How are you?
+Hi, Dr. Hawass.
 
 [00:52:39] Zahi Hawass:  
-I'm very much fine, and I'm.
+How are you?
 
-[00:52:42] Caller 1 (Mary):  
-Are you in the United States? I'm so glad to find out that you're here and everything is fine.
+[00:52:39] Caller 1 (Mary):  
+For not- I'm very much fine, and I'm- Are you in the United States? I'm so glad to find out that you're here and everything is fine.
 
 [00:52:46] Zahi Hawass:  
 I was attending a conference at LaVilla University here in California, and I'm going to lecture at the Smithsonian next week.

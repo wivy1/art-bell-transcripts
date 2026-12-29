@@ -491,13 +491,13 @@ Well, it sounds like a DreamWorks project.
 Well, it very well very well might be, but you know, it certainly has everything. It has magic and effects, and he teaches the lessons using mythological creatures and all sorts of wonderful things. And it really that movie really needs and deserves an updating. And I'm hoping that I can get that one moving along as well. So we all, you know, we just keep moving along. We keep coming up with things, and I think for me, you know, people say, "you know, what are you doing? Are you going to make other films of this and that?" And my answer is always, and I kind of say what George Pal used to say, which is he always looked for something different. And Pal would say, and I say now too that if when people say it's impossible, I'm already interested.
 
 [00:36:45] Art Bell:  
-There you go. You've got to have that's just vision, you know, a lot of vision, and you've got to have that in your business. To imagine this project though has been going since the ’80s. Since the
+There you go. You've got to have that's just vision, you know, a lot of vision, and you've got to have that in your business. To imagine this project though has been going since the ’80s. Since the ’80s.
 
-[00:36:55] Arnold Leibovit:  
-’80s.
+[00:36:57] Arnold Leibovit:  
+Mm-hmm. Yep.
 
 [00:36:58] Art Bell:  
-Mm-hmm. Good lord! I mean, you could have had four or five children by now through that time, right?
+Good lord! I mean, you could have had four or five children by now through that time, right?
 
 [00:37:01] Arnold Leibovit:  
 I could be. Look, I tell people I wish I had a time machine. I could have gone back or forward, and I wouldn't have had to go through all that all that time and waiting. But that sometimes, you know, sometimes it's an odyssey. It's the way things go, and is there's a reason for everything. Things are well. I don't know if you're a fatalist or.

@@ -236,7 +236,13 @@ Yeah, but here's the funny thing.
 No flying elephants, just rods.
 
 [00:31:43] Caller 2 (Al):  
-No, just worms. The funny thing is that I thought I was you know hallucinating, and then my friend, who was also smoking pot, got up and he said the worms, the worms. No, he said the snakes. There's snakes.
+No, just- just-
+
+[00:31:45] Art Bell:  
+Just rods.
+
+[00:31:45] Caller 2 (Al):  
+Flying worms. The funny thing is that I thought I was you know hallucinating, and then my friend, who was also smoking pot, got up and he said the worms, the worms. No, he said the snakes. There's snakes.
 
 [00:32:05] Art Bell:  
 The snakes,
@@ -713,7 +719,19 @@ I'm happy to have his input. How did you discover rods, Jose?
 Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about 9 miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I looked for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
 
 [00:54:29] Art Bell:  
-All right. Now you saw this in the viewfinder. Mm-hmm. That's kind of interesting. You saw it in and you were using what kind of camera?
+All right. Now you saw this in the viewfinder.
+
+[00:54:32] Jose Escamilla:  
+Mm-hmm. It looked like- it looked like a blur.
+
+[00:54:33] Art Bell:  
+That's- that's kind of- that's kind of interesting.
+
+[00:54:36] Jose Escamilla:  
+Yeah.
+
+[00:54:36] Art Bell:  
+You saw it in- and, and, and you were using what, uh, uh, kind of camera?
 
 [00:54:40] Jose Escamilla:  
 At that time, it was an RCA CCD camera, VHS, and it shot.
@@ -776,7 +794,7 @@ Okay, that was a shot that was taken by the Learning Channel. It was... the Lear
 Are you telling me that the single photograph of a rod next to it is that? The Learning Channel got that?
 
 [00:59:28] Jose Escamilla:  
-Yeah, yeah.
+Yeah, yeah, that was-
 
 [00:59:29] Art Bell:  
 You're kidding.
@@ -1370,13 +1388,19 @@ Oh man, there's two different locations where this happened. One was in Philadel
 Okay, you're kidding.
 
 [01:30:41] Jose Escamilla:  
-Yeah, the second account was that that rod-
+Yeah, the second account was at the cave-
 
 [01:30:43] Art Bell:  
-Couldn't get out of his house. Is that the?
+That- that rod couldn't get out of his house? Is that the-
 
-[01:30:45] Jose Escamilla:  
-In other words, a rod can get trapped with insecticide, man. You know.
+[01:30:46] Jose Escamilla:  
+Um-
+
+[01:30:46] Art Bell:  
+In other words, a rod could- can get trapped?
+
+[01:30:47] Jose Escamilla:  
+He said he- he said he sprayed it with insecticide, man. You know.
 
 [01:30:50] Art Bell:  
 So in other words, it was a twitching rod. It was a dying rod.
@@ -2071,11 +2095,8 @@ Yeah, actually, there's eyewitness sightings of them. Well, there's two ways it 
 [02:14:58] Art Bell:  
 So they do that. Is that a typical or atypical behavior for a rod?
 
-[02:15:03] James A. Peters:  
-It's-
-
-[02:15:04] Jose Escamilla:  
-The first time we've heard.
+[02:15:03] Jose Escamilla:  
+It's the first time we've heard.
 
 [02:15:05] James A. Peters:  
 Yeah, it would have to be atypical. It seems to be unusual circumstance. Like you said, what's typical is that rods are always in motion, and you can see them change speed and velocity and direction. They can you can see them accelerate. You can see them slow down.

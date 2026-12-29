@@ -1654,7 +1654,7 @@ I'm not sure if there's a relationship between the current diseases, the bovine 
 That's right.
 
 [02:22:40] Ed Dames:  
-Watch the depletion of bird species all around the world, from Argentina all the way up to the UK. You'll see an acceleration in the disappearance of specie, that the speciation of birds very very rapid now. It'll be in a natural logarithmic curve. Species will begin disappearing so fast that you'll be able to count them month to month. That's when things are really becoming, when the decay is becoming rapid, when conditions are really speeding up. Bird species will begin disappearing at much faster rates than they are right now, and I am not talking about disappearance as a result of deforestation,
+Watch the depletion of bird species all around the world, from Argentina all the way up to the UK. You'll see an acceleration in the disappearance of specie, the despeciation of birds very very rapid now. It'll be in a natural logarithmic curve. Species will begin disappearing so fast that you'll be able to count them month to month. That's when things are really becoming, when the decay is becoming rapid, when conditions are really speeding up. Bird species will begin disappearing at much faster rates than they are right now, and I am not talking about disappearance as a result of deforestation,
 
 [02:23:18] Art Bell:  
 Right?
@@ -1819,7 +1819,13 @@ This is how my students related this to me.
 Yep, and buried them, Ed. Buried them. Bugs has sent me a map. I know Bugs' identity, and he sent me a map of where the bodies were buried. And he's concerned about the possibility that he might be charged with murder should somebody go and dig these up. It's something running through his mind, and of course it would run through his mind. At the time, he said they were half human, half something else, but they were human enough to scare him. And they, Bugs and his buddies, buried these creatures. And we're in a dilemma right now about the whole thing. Is there a way that you can look at what Bugs buried?
 
 [02:36:03] Ed Dames:  
-Yes, we can do pretty fast, Art. Uh huh. Is there a reference on your website, in any form? Does Keith have anything up in any form?
+Yes, we can do pretty fast, Art. Uh huh. Is there a reference on your website, in any form?
+
+[02:36:10] Art Bell:  
+Um.
+
+[02:36:12] Ed Dames:  
+Does Keith have anything up in any form?
 
 [02:36:14] Art Bell:  
 Not. No. Keith has some pictures, classic pictures of what people have said is Bigfoot, but nothing from Bugs specifically. I have that, Ed. I have his information. I have the map he drew me of where these bodies are buried. I know that would be enough, but I can't turn it over to you without his permission.

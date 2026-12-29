@@ -754,7 +754,7 @@ Wait a minute, wait wait a minute. You're in the middle of the ocean.
 Yeah, in my house, I don't get AM very well.
 
 [00:41:47] Art Bell:  
-Excuse me. What are you? No, stay with the ocean for a moment. Why are you on the middle of the ocean?
+Excuse me. What are you- No, let's stay with the ocean for a moment. Why are you on the middle of the ocean? In what?
 
 [00:41:51] Caller 12 (Steve):  
 I'm on an island in the middle of the ocean.
@@ -1492,7 +1492,7 @@ No, no, no, no, no, no. This is jury time here. Truth or trash on the bee story.
 Oh, that one is true.
 
 [01:10:34] Art Bell:  
-You think it's true? All right. You think they'd really lead people in and outside screaming?
+You think it's true? All right. You think they'd really leave people in- and outside screaming?
 
 [01:10:38] Caller 25:  
 Yeah, people are cruel.
@@ -3652,7 +3652,7 @@ Probably was killed. Well, yeah, but that would have been part of the story. You
 Not.
 
 [02:19:43] Art Bell:  
-I'm not gon—I'm not gonna put this to a jury. I'm. I'm going to say. I'm going to say. Trash.
+I'm not gon—I'm not gonna put this to a jury. I'm- I'm gonna say... I'm gonna say... Trash.
 
 [02:19:51] Caller 75 (Jeannie):  
 Nope, it's true.
@@ -4890,11 +4890,17 @@ A couple of years ago, there was a fire burning along the coast of Oregon, and i
 [03:03:48] Art Bell:  
 Yes, and they scooped up our friend, him up, and dropped him from God knows how high up off the forest floor.
 
-[03:03:56] Caller 91 (Robert):  
-Exactly.
+[03:03:57] Caller 91 (Robert):  
+Exactly. Exactly.
 
-[03:03:57] Art Bell:  
-My God, that's the story I call, "You think you're having a bad day?" We are going to submit this to a jury. I am very, very curious what our jury will have to say about this. East of the Rockies, you are on the air. You've heard the man in the wetsuit, with every bone in his body just about broken and dead, lying on the forest floor. What do you say, truth or trash?
+[03:03:59] Art Bell:  
+My God, what a sad story.
+
+[03:04:00] Caller 91 (Robert):  
+And that's the story I call, "You think you're having a bad day?"
+
+[03:04:02] Art Bell:  
+All right. We are going to submit this to a jury. I am very, very curious what our jury will have to say about this. East of the Rockies, you are on the air. You've heard the man in the wetsuit, with every bone in his body just about broken and dead, lying on the forest floor. What do you say, truth or trash?
 
 [03:04:23] Caller 92:  
 Well, I've seen those helicopters do their thing. Uh-huh. Well, I'd say it's true.

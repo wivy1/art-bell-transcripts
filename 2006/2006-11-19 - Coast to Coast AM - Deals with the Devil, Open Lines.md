@@ -315,7 +315,13 @@ Oh well, that's true.
 The lunar ice story is apparently drying up.
 
 [00:52:28] Art Bell:  
-Yeah, I know. I heard that too. Yeah, I wonder how they could make that mistake. I mean, they thought they saw a very great deal of lunar ice.
+Yeah, I know. I heard that too.
+
+[00:52:29] Caller 8 (Charles):  
+Yeah.
+
+[00:52:30] Art Bell:  
+I wonder how they could make that mistake. I mean, they thought they saw a very great deal of lunar ice.
 
 [00:52:35] Caller 8 (Charles):  
 What they saw was hydrogen. What they only suppose was the hydrogen was in the form of the H2O. But the hydrogen could also have been implanted solar wind, and now they're suspecting that that's the case. In any case, they did observe hydrogen.

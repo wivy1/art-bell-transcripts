@@ -1024,8 +1024,8 @@ Yes, repeatable.
 [01:14:03] Steve Grohman:  
 But you can't observe 1,250 million years ago. To you can assume you've observed it, but you can't technically observe it.
 
-[01:14:12] Art Bell:  
-Look, I agree with you, but we can observe the decay rate within 5 or 10 or 20 or 30 years, and then project from that. Now-
+[01:14:11] Art Bell:  
+Well, I have to- oh, look, I agree with you, but we can observe the decay rate within 5 or 10 or 20 or 30 years, and then project from that. Now-
 
 [01:14:21] Steve Grohman:  
 Assuming that it's been steady.
@@ -1235,13 +1235,13 @@ All right. Shamokin area.
 Okay. Well, you're a really good sport. You've been doing really well, and I would like to open lines and see what people have to say.
 
 [01:28:10] Steve Grohman:  
-That sounds good. Can I give our email and phone number?
+That sounds good. Can I give our email and phone number also?
 
 [01:28:13] Art Bell:  
-Of course you can. Yes, of course. There's
+Of course you can. Yes, of course.
 
 [01:28:15] Steve Grohman:  
-A you know, there's so much, and you know, we have like I mentioned, 11 videotapes, and each of them are about two hours in length. Most of them are right on to it. We use every inch of the tape, and
+There's a- you know, there's so much, and you know, we have like I mentioned, 11 videotapes, and each of them are about two hours in length. Most of them are right on to it. We use every inch of the tape, and
 
 [01:28:24] Art Bell:  
 Right.
@@ -1748,10 +1748,10 @@ Mostly in the hand of God.
 Apparently, anyone who doesn't believe in evolution obviously hasn't been listening to your show and watched it evolve over the last several years into the wonderful creation.
 
 [01:53:29] Art Bell:  
-You think it has evolved?
+You think it- it has evolved, that's true.
 
 [01:53:31] Caller 6:  
-That's true. I've heard it. I was I had a couple of really quick holes to poke in the standard creationist argument, but first I wanted to confront Mr. Grohman on his alleged dinosaur that he apparently takes with him in his motorhome.
+I've heard it. I was I had a couple of really quick holes to poke in the standard creationist argument, but first I wanted to confront Mr. Grohman on his alleged dinosaur that he apparently takes with him in his motorhome.
 
 [01:53:45] Art Bell:  
 Well, four of them actually, and on top of that, you can go look on the website and see the dinos.
@@ -2252,10 +2252,10 @@ That's true. My question is to you. I mean I've been like reading about out-of-b
 Of all the questions that I have asked of my various guests who are experts in this area, you just hit me with one that I have never asked. Would it be safe for you to travel out of body?
 
 [02:14:12] Caller 11 (Maya):  
-Yeah, it's just I know like with all I think they
+Yeah, it's just I know like with all-
 
 [02:14:14] Art Bell:  
-Would say yes. Let me tell you what they would say. They would say that your bodily functions, the blood pumping, the heart pumping, the breathing, all of that, the physical things, continue to go on with your body as normal, though your soul or your spirit, depending on how you want to think of it, leave your body. So I think they would answer yes, it is safe. But don't take my word for it.
+I think they would say yes. Let me tell you what they would say. They would say that your bodily functions, the blood pumping, the heart pumping, the breathing, all of that, the physical things, continue to go on with your body as normal, though your soul or your spirit, depending on how you want to think of it, leave your body. So I think they would answer yes, it is safe. But don't take my word for it.
 
 [02:14:41] Caller 11 (Maya):  
 Yeah, because I mean I don't know because there's two souls in me.
@@ -3248,10 +3248,10 @@ Yes, and I have to apologize to you, Art.
 Well, I did ask you to stop, right?
 
 [02:46:11] Caller 18 (Pamela):  
-Yeah, but I don't understand all that. I'm really it. It just you know you can tell me something, and I won't understand it. I just can't understand it. No matter how much you explain it to me, what upsets you, I can't. You know, I went to my group and I asked them, and a lot of them heard me, and a lot of them listen
+Yeah, but I don't understand all that. I'm really it. It just you know you can tell me something, and I won't understand it. I just can't understand it. No matter how much you explain it to me, what upsets you, I can't. You know, I went to my group and I asked them, and a lot of them heard me, and a lot of them listen to you.
 
 [02:46:31] Art Bell:  
-To you. If you come on and incessantly every night talk about nothing but twelve-step programs and alcoholism and addiction, then we're not going to get along, and I'm not going to be able to put you on the air. Now that shouldn't be too hard to understand. You've got to try.
+If you- if you come on and incessantly every night talk about nothing but twelve-step programs and alcoholism and addiction, then we're not going to get along, and I'm not going to be able to put you on the air. Now that shouldn't be too hard to understand. You've got to try.
 
 [02:46:45] Caller 18 (Pamela):  
 Well, every night you talk to people about it, and your show is just like a meeting. You know, people call in and give their opinion, and it's very democratic.
