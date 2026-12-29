@@ -4280,12 +4280,18 @@ Wolf Blitzer. I the in the mail here is Wolf Blitzer knows about it and he's try
 I have no problem talking about it. I talk about it all the time. Of course, they might kill me, but they haven't yet.
 
 [03:18:51] Caller 49 (Horace):  
-Well, you know, the thing of it is that they've got- There's three, what they call the three runaway cannons in this whole area here is Ted Koppel, and you know, let's see. I'm a little nervous here. I never called him before.
+Well, you know, the thing of it is that they've got- There's three, what they call the three runaway cannons in this whole area here is Ted Koppel, and you know, let's see. I'm a little nervous here, Art. I never called in before.
 
 You know, the, what's the gentleman that has the David Brinkley program now?
 
 [03:19:22] Art Bell:  
-Well, nobody really has it now. I mean, it's Cokie Roberts and company. As a matter of fact, they're talking about having somebody take over Brinkley. I'm trying to recall who it was.
+Well,
+
+[03:19:23] Caller 49 (Horace):  
+With-
+
+[03:19:23] Art Bell:  
+Nobody really has it now. I mean, it's Cokie Roberts and company. As a matter of fact, they're talking about having somebody take over Brinkley. I'm trying to recall who it was.
 
 [03:19:39] Caller 49 (Horace):  
 Oh yeah. It. Well, for some reason, I'm just.

@@ -955,7 +955,7 @@ My wife went up to a local casino where we had a very nice meal the other day, a
 Wow.
 
 [01:17:51] Art Bell:  
-Yeah. So, 65 million years ago, cool, fun.
+Yeah. So, 65 million years ago, cool. But-
 
 [01:17:57] John Hogue:  
 But you know, yeah, I mean, I agree with you. At any time, life is so tenuous. But the, but I would tell those young people that there's something just around the corner that's that is going to affect their lives, and that's like the fossil fuel super system collapse in 2010, the potable water collapse by the 2020s, the rain belts collapse.
@@ -1135,7 +1135,13 @@ Yes.
 It's you know we can't really do anything about the big abstracts that are overwhelming us. It's really the wrong way to transform it. I feel more and more after, like I've been around the world, like you have. I've at least three times lived in a lot of strange, unusual places, and seen how different cultures deal with things. And I just, it really comes down to that. There's no way. If you look at history, the collective attempts to fix things haven't worked. I mean, at the best, that we muddle along, but you know, wars haven't ended, hunger hasn't ended, things haven't ended. So, I feel more and more like the real transformation is individual, and can only be individual. I can't do anything about what my government is doing, derailing the world or whatever, but I can do something about me. That's at least the new theory that I'm testing in my own life as a subjective scientist. That is, someone who's using certain means to unlock my how I tick. I mean, at least I can take care of me and see what it is about me that contributes my little vial of war and hatred and fear and uncreativeness to the world, and also to see what little contribution I make to make the world better, even if it's a little thing.
 
 [01:35:28] Art Bell:  
-Well, then you should be particularly concerned, as should I, because you relay some rather dire prophecy, and you've got to imagine I have that you are contributing to the collective consciousness a concept of helplessness and inevitability that actually drives reality.
+Well, then you should be particularly concerned, as should I, because you relay some rather dire prophecy.
+
+[01:35:37] John Hogue:  
+Mm.
+
+[01:35:37] Art Bell:  
+And you've got to imagine I have that you are contributing to the collective consciousness a concept of helplessness and inevitability that actually drives reality.
 
 [01:35:52] John Hogue:  
 Well, unfortunately, in the medium that we're currently working in, and also in TV, the difficulty always is that, I mean, at least on your show, I sometimes get a chance to speak for hours on the subject, and at least not soundbite it to death to a point where it's pure sensation rather than any statement. We can at least talk about things. That's why I love doing your show, and I agree with you that in a lot of what we've been speaking of in the last hour and a half is pretty scary, and all I can say to that is to the people to just read the full book because everything I've got in there is counterbalanced. All the fearful stuff is counterbalanced by the many of the same prophetic traditions also seeing an alternative future, a millennium of peace, a fantastic future for us if we can just get over the next 30 years.
@@ -2293,13 +2299,13 @@ Think that's possible? Anyway, good morning from the High Desert. It's great to 
 Yes, good insight.
 
 [03:13:03] Art Bell:  
-Well, just rambling thought.
+Well, just rambling thought, actually.
 
 [03:13:07] John Hogue:  
 It's the magic hour.
 
-[03:13:11] Art Bell:  
-All right. Well, a lot of people certainly want to talk to you again. Your book, 1000 for 2000, is available now. Amazon.com, bookstores across America. Have you gone to see it in a bookstore yet?
+[03:13:09] Art Bell:  
+That's right, that's right. All right. Well, a lot of people certainly want to talk to you again. Your book, 1000 for 2000, is available now. Amazon.com, bookstores across America. Have you gone to see it in a bookstore yet?
 
 [03:13:22] John Hogue:  
 Yeah, it's all over the place in Seattle.

@@ -500,10 +500,10 @@ I don't. I know that Dateline had an exclusive, and the Colonel couldn't talk un
 Because in the interview on Dateline, he made some statements that were so interesting in their substance, and I don't want to prejudice the you know the audience and the interview and all that. So I'm going to hold my comments based on what I know you can do if you get him in the chair for an hour or two.
 
 [00:55:19] Art Bell:  
-Exactly.
+Exactly. Exactly.
 
 [00:55:20] Richard C. Hoagland:  
-Exactly. But I think that there's something remarkably interesting about Corso's whole story. Now, what you need to do is you need to stand back and put on the left hand this charade today, and on the right hand Corso's statement, complete with forward by Strom Thurmond.
+But I think that there's something remarkably interesting about Corso's whole story. Now, what you need to do is you need to stand back and put on the left hand this charade today, and on the right hand Corso's statement, complete with forward by Strom Thurmond.
 
 [00:55:36] Art Bell:  
 Yes.

@@ -101,10 +101,10 @@ Right.
 It's really hard to imagine unless you saw this in your own vicinity in front of your own eyes.
 
 [00:08:55] Art Bell:  
-Armchair contactees. Anyway. So then you sat there for a hundred, virtually in shock.
+Armchair contactees. Anyway. So then you sat there for a hundred, virtually in shock, and, um-
 
-[00:09:02] Jonathan Reed:  
-And I began to get sick and very violently sick. I threw up. I-
+[00:09:03] Jonathan Reed:  
+I began to get sick and very violently sick. I threw up. I-
 
 [00:09:09] Art Bell:  
 You were hyperventilating.

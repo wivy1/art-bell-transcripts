@@ -2161,8 +2161,11 @@ Was it really?
 [01:57:09] Caller 18 (Jim):  
 Yeah, it was called on the show. It was called Boulder, Colorado.
 
+[01:57:15] Bryce Zabel:  
+Uh-huh.
+
 [01:57:15] Caller 18 (Jim):  
-Huh. But it was actually filmed at Fresno City Hall. So
+But it was actually filmed at Fresno City Hall. So
 
 [01:57:18] Bryce Zabel:  
 There's something going on in Fresno.
@@ -2616,6 +2619,9 @@ The lights through the sky, and they said it was real close. They thought it was
 
 [02:19:39] Art Bell:  
 Uh-huh.
+
+[02:19:40] Caller 25 (David):  
+But all our power-
 
 [02:19:41] Art Bell:  
 Well, apparently it was big and bright, and that translates to people thinking that it was very close. I appreciate the information. Did anybody else out there experience a power loss or a power jog at the moment this thing passed over? Whatever it was, first-time caller line, you're on the air. Hello.
@@ -3630,6 +3636,9 @@ Well, you're not through now. Goodbye. I don't care what you saw. That is an ali
 
 [02:53:49] Caller 41 (Dan):  
 Oh, I better get on a real phone here.
+
+[02:53:51] Art Bell:  
+Thank you.
 
 [02:53:51] Caller 41 (Dan):  
 This is just calling in from the U District, Art.

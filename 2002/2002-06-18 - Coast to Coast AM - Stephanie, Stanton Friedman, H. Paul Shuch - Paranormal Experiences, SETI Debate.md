@@ -34,8 +34,11 @@ Well, some of the early stuff.
 [00:04:45] Stephanie:  
 Okay, all right. About age 15, I had bought a Ouija board, and at the time, I was not aware of the dangers of using one.
 
+[00:04:52] Art Bell:  
+Uh-huh.
+
 [00:04:53] Stephanie:  
-Huh. And I used to play with it just for fun, and I had that Ouija board in the house. Very strange things started happening to me. For example, I used to sleep on a canopy bed.
+And I used to play with it just for fun, and I had that Ouija board in the house. Very strange things started happening to me. For example, I used to sleep on a canopy bed.
 
 [00:05:02] Art Bell:  
 Yes.
@@ -397,7 +400,13 @@ Good night. All right. That's Stephanie from New York. Yeah, you know, after hea
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:31] Art Bell:  
-Well, you know there is kind of like this song says, the one thing I cannot abide is being lied to. And somebody zapped me today, and it's not going to happen again. I can tell you that. All this on top of my back, right? Well, the Chicago Tribune out with a story today saying Deep Throat is over, the mystery solved. Students say, guess who it was? Students there say the person who was deep throat was Pat Buchanan? And they've studied the issue and looked at it very carefully, and it was Pat Buchanan. You'd say, Oh, come on, Pat Buchanan, that doesn't make sense. But Pat Buchanan, say the students, was really miffed with President Nixon for his overtures to China. It's so miffed that he became deep throat. That's not me saying that. That's the Chicago Tribune story on what these students had to say. Isn't that interesting? You think it might have been? Could it have been Pat Buchanan? Could it have been? Okay, here we go into the night. There seems to be some dispute. By the way, I'm getting word that there is a big UFO flap possibly going on in, I think it was New Hampshire. And maybe my wife will come in. I know Peter called just prior to the show and said that he couldn't confirm anything yet, but that there was something going on in New Hampshire. He's getting some sort of word. So consider that one sort of as stand. No doubt, we'll say before the night is over in the gray box, and we'll see what happens. West of the Rockies, you're on the air. Good morning. Hi.
+Well, you know there is kind of like this song says, the one thing I cannot abide is being lied to. And somebody zapped me today, and it's not going to happen again. I can tell you that. All this on top of my back, right? Well, the Chicago Tribune out with a story today saying Deep Throat is over, the mystery solved. Students say, guess who it was? Students there say the person who was deep throat was Pat Buchanan? And they've studied the issue and looked at it very carefully, and it was Pat Buchanan. You'd say, Oh, come on, Pat Buchanan, that doesn't make sense. But Pat Buchanan, say the students, was really miffed with President Nixon for his overtures to China. It's so miffed that he became deep throat. That's not me saying that. That's the Chicago Tribune story on what these students had to say. Isn't that interesting? You think it might have been? Could it have been Pat Buchanan? Could it have been? Okay, here we go into the night. There seems to be some dispute. By the way, I'm getting word that there is a big UFO flap possibly going on in, I think it was New Hampshire. And maybe my wife will come in. I know Peter called just prior to the show and said that he couldn't confirm anything yet, but that there was something going on in New Hampshire. He's getting some sort of word. So consider that one sort of, as Stan no doubt will say before the night is over, in the gray box, and we'll see what happens. West of the Rockies, you're on the air. Good morning.
+
+[00:22:29] Caller 1:  
+Hi.
+
+[00:22:29] Art Bell:  
+Hi.
 
 [00:22:30] Caller 1:  
 I just wanted to call and inform you about the bottomless pit in Seattle, Washington. I think it is.
@@ -1650,7 +1659,10 @@ I think there may well be some form of what I would call super intelligence beca
 True. Well, I think it's safe to say, Stan, that the majority of our listeners believe in some form of supreme being, intelligent being from beyond Earth. Given that, I think we all believe in extraterrestrial intelligence, and now it's just a question of which manifestation of it we choose to study.
 
 [01:36:14] Art Bell:  
-Do you believe in, do you believe in... physical, the radio, or perhaps the spiritual?
+Do you believe in, do you believe in the-
+
+[01:36:15] H. Paul Shuch:  
+The physical, the radio, or perhaps the spiritual?
 
 [01:36:18] Art Bell:  
 Do you, Dr. Shuch, believe in God?
@@ -1698,7 +1710,10 @@ There have been two attempts.
 Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission, Just to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
 
 [01:39:51] H. Paul Shuch:  
-I first of all don't agree that we shouldn't be sending out signals. Now many in the SETI community think that we can't give our position away. I think it's too late to worry about that. Yeah, they know we're here.
+I first of all don't agree that we shouldn't be sending out signals. Now many in the SETI community think that we can't give our position away. I say it's too late to worry about that.
+
+[01:40:01] Stanton Friedman:  
+Yeah, they know we're here.
 
 [01:40:02] H. Paul Shuch:  
 I think we really need to send out a CQ, and I believe that the political winds of change will blow in that direction. Right now, this is prohibited, but I think that will change.
@@ -1767,7 +1782,7 @@ And there are charlatans in the SETI field as well. Certainly, in all fields, th
 And while we're on the subject, either one or both of you want to comment on Planet X?
 
 [01:47:51] Stanton Friedman:  
-Sure. Yeah, I've done done some recent looking. I'll step back from that and say some people are claiming there's a huge planet out there that's going to destroy because it's going to come close. What is it? The mid? It's June of next year, isn't it, Arnold?
+Sure. Yeah, I've done done some recent looking. I'll step back from that and say some people are claiming there's a huge planet out there that's going to destroy because it's going to come close. What is it? The mid? It's June of next year, isn't it, Art?
 
 [01:48:06] Art Bell:  
 In the spring, yes.
@@ -2526,13 +2541,10 @@ I think it depends on the nature of the discovery. If it's physical evidence her
 I don't think we qualify for the cosmic kindergarten yet. Frankly, not even a cosmic preschool. On some days, when things are going bad out there.
 
 [02:41:01] H. Paul Shuch:  
-On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood. Well, okay,
+On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood and treat it with more dig- with more dignity.
 
-[02:41:22] Art Bell:  
-All right.
-
-[02:41:23] Art Bell:  
-How about this one? I interview people like Dr. Michio Kaku, brilliant mind, and he says we're a Type Zero planet, and he postulates there are many, many, many, many Type Zero planets. And I don't have enough time to go through all the different types, but suffice it to say, to get from Type Zero to Type One, you have to survive the discovery and the use of element 92. And when I really pin him down, and I say, Professor, how many such civilizations do you think, percentage wise, survive that discovery and use, he would say, almost none.
+[02:41:21] Art Bell:  
+Well, okay. All right, all right. How about this one? I interview people like Dr. Michio Kaku, brilliant mind, and he says we're a Type Zero planet, and he postulates there are many, many, many, many Type Zero planets. And I don't have enough time to go through all the different types, but suffice it to say, to get from Type Zero to Type One, you have to survive the discovery and the use of element 92. And when I really pin him down, and I say, Professor, how many such civilizations do you think, percentage wise, survive that discovery and use, he would say, almost none.
 
 [02:42:03] H. Paul Shuch:  
 On the other hand, Michio knows that of the sample that we have at hand right now, 100% of them have survived that stage so far.

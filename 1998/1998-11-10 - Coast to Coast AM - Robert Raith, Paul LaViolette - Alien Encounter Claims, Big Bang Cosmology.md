@@ -2082,7 +2082,13 @@ Which is based on the idea of virtual particles popping in and out of existence 
 Okay.
 
 [03:12:12] Paul LaViolette:  
-This is a different concept from what would be happening in ether. There, you have - it's more the analogy of a choppy sea, where the concentrations, the amount of etherons of X, Y, and G etherons, let's say, are varying in time. Why do they vary? It's because the reactions that are producing them, the way that these etherons interact with each other and produce new combinations, transmute, has to do with them coming together, and that's a stochastic process. How those happen to collide, and so from one moment to another, the amount of those etherons will vary erratically, and that's what causes that choppiness. Does that kind of give an idea?
+This is a different concept from what would be happening in ether. There, you have - it's more the analogy of a choppy sea,
+
+[03:12:18] Caller 13 (Glenn):  
+Right.
+
+[03:12:18] Paul LaViolette:  
+Where the concentrations, the amount of etherons of X, Y, and G etherons, let's say, are varying in time. Why do they vary? It's because the reactions that are producing them, the way that these etherons interact with each other and produce new combinations, transmute, has to do with them coming together, and that's a stochastic process. How those happen to collide, and so from one moment to another, the amount of those etherons will vary erratically, and that's what causes that choppiness. Does that kind of give an idea?
 
 [03:12:53] Caller 13 (Glenn):  
 Yes, right. It explains it. It's totally different.

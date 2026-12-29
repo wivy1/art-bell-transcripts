@@ -616,10 +616,10 @@ It brings you back to your center, kind of.
 Yeah.
 
 [00:44:11] Art Bell:  
-Yeah. All right, Willie. Hold on. We're going to go to the phones in a moment. Back now to Willie Nelson. Willie, I got a couple of faxes as I want to read you questions. Then we're going to go to the phones. All
+Yeah. All right, Willie. Hold on. We're going to go to the phones in a moment. Back now to Willie Nelson. Willie, I got a couple of faxes I want to read you, questions. Then we're going to go to the phones.
 
 [00:44:21] Willie Nelson:  
-Right.
+All right.
 
 [00:44:22] Art Bell:  
 This fax says, I hate people who do this, but I'm reading it anyway. It says, Art Bell staff hasn't got one cojone if you don't ask Willie this question. Willie, I've been from Orange to El Paso, from McAllen to Denton, and I still ain't figured out how to beat the IRS. I ain't saying you beat a damn thing. I know that's a sore point, but it's the thing everybody wants to hear about. I don't know what they want to hear about, Willie, but that's the question.
@@ -1767,10 +1767,10 @@ Don was a great producer who did the Border Borderline album that I did on Colum
 Yeah.
 
 [01:23:38] Willie Nelson:  
-He said, "Why don't we do a reggae album?" And I said, "well, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae." And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
+He said, "Why don't we do a reggae album?" And I said, "well, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae." And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album coming out.
 
 [01:24:06] Art Bell:  
-How do you like it?
+Wow! How do you like it?
 
 [01:24:08] Willie Nelson:  
 I love it. I think it's great. We do a song, a Jimmy Cliff song, on the show every night called "Sitting in Limbo."
@@ -1851,7 +1851,13 @@ I have. Yes.
 It is a funny show.
 
 [01:26:13] Art Bell:  
-Well, a lot of people, yeah, a lot of people seem absolutely entranced. All right, hold on. We're at the bottom of the hour. Don't hang up. We'll okay. We'll be back. Willie Nelson is my guest.
+Well, a lot of people, yeah, a lot of people seem absolutely entranced. All right, hold on. We're at the bottom of the hour. Don't hang up. We'll-
+
+[01:26:20] Willie Nelson:  
+Okay.
+
+[01:26:21] Art Bell:  
+We'll be back. Willie Nelson is my guest.
 
 [01:26:29] Caller 14:  
 Falls and I must be the number one Willie fan.
@@ -2653,10 +2659,10 @@ They named a highway after you.
 Yeah.
 
 [01:57:54] Caller 26 (Don):  
-Yeah. If he's not a legend, what is you know? And
+Yeah. If he's not a legend, what is, you know?
 
 [01:57:57] Willie Nelson:  
-It's the road. What's great about it is the road that I used to run up and down is when I was a kid, and I still go back there now and hang out on the road and and just have a big time just knowing that hey, think that
+And it's the- it's the road. What's great about it is the road that I used to run up and down is when I was a kid, and I still go back there now and hang out on the road and and just have a big time just knowing that hey, think that
 
 [01:58:10] Caller 26 (Don):  
 It's Willie Nelson Highway. Okay, and the other question was I don't know if it was a rumor or not, but I heard something about you at the White House or something taking a little break to go up and have a smoke on the roof or something.

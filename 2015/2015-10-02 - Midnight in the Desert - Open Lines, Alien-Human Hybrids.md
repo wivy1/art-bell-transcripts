@@ -2091,10 +2091,19 @@ And you could not make out any of the words.
 I was very far across the room, and I to this day I regret so much that I did not walk over, but I was just so stunned. I just looked at her, and nobody else saw this. I could see that her lips were actually she was speaking. I could see her forming words with her lips. I could not understand. She was speaking very fast.
 
 [01:32:28] Art Bell:  
-Well, that's what happened.
+Well, um-
+
+[01:32:29] Caller 23 (Barbara):  
+That's what happened.
 
 [01:32:30] Art Bell:  
-Yeah, that's an amazing, amazing story, and maybe you can be comforted in the fact that she tried.
+Yeah, that's an amazing, amazing story.
+
+[01:32:34] Caller 23 (Barbara):  
+Yeah.
+
+[01:32:34] Art Bell:  
+And maybe you can be comforted in the fact that she tried.
 
 [01:32:39] Caller 23 (Barbara):  
 Well, that's the only thing I can think of, and I never, I will always regret that I did not understand what she was trying to say.
@@ -2658,10 +2667,10 @@ I'm 70, so you're three years older.
 Right, right. Yeah, let's not stretch it.
 
 [01:58:15] Art Bell:  
-Yes, I'll be there soon enough,
+Yes, I'll be there soon enough. Or not.
 
 [01:58:20] Caller 31 (Tom):  
-Or not. So back in '99, I'm standing in front of the library, waiting for it to open, and my mother pops in, sort of in your mind's eye, in your imagination,
+So, so back in '99, I'm standing in front of the library, waiting for it to open, and my mother pops in, sort of in your mind's eye, in your imagination,
 
 [01:58:33] Art Bell:  
 Sure.
@@ -2883,7 +2892,13 @@ I'm not really sure, but I went into that office at one point, and there was a m
 Wow.
 
 [02:07:56] Art Bell:  
-Well, well, I guess that's kind of sad. I guess you feel like you did something wrong, but I'm sure you did not. Maybe you just that's a real grouch.
+Well, well, I guess that's kind of sad. I guess you feel like you did something wrong, but I'm sure you did not. Maybe you just-
+
+[02:08:04] Caller 34 (Jesse):  
+But it was, it was just really-
+
+[02:08:05] Art Bell:  
+Met a real grouch.
 
 [02:08:07] Caller 34 (Jesse):  
 Surprising, I guess, because I had been there so many times, and it was just I don't know, it was unexpected.
@@ -3141,7 +3156,13 @@ Huh. How about some pictures?
 You know, I tried that, but the problem is, is that Mount Fuji is just far enough away that you can't see him really, hardly in the pictures. It just shows up as a little tiny dot.
 
 [02:16:54] Art Bell:  
-Okay, well, you can see it great with your eyes. Right. What you would need would be a camera with a really good zoom lens.
+Okay, well, what you would need-
+
+[02:16:54] Caller 38 (Michelle):  
+Um, you can see it great with your eyes.
+
+[02:16:56] Art Bell:  
+Right. What you would need with a- would be a camera with a really good zoom lens.
 
 [02:17:01] Caller 38 (Michelle):  
 Yeah, and unfortunately, I have an iPhone, and that's about it for camera for me.

@@ -421,10 +421,28 @@ That's all it is, though. It's just a vapor.
 I'd say it's a step down version, Art. You know, we aim for progress, not perfection.
 
 [00:50:09] Art Bell:  
-There you go. All right, I'll accept that. I knew smoking was bad on so many levels, but not this one. So actually, drugs, alcohol, smoking-all these things that affect you in a physical way-also affect you in a spiritually, spiritual way. Yes, that's I guess that's fair.
+There you go. All right, I'll accept that.
+
+[00:50:12] Nicole Sebastian:  
+Mm-hmm.
+
+[00:50:13] Art Bell:  
+I knew smoking was bad on so many levels, but not this one. So actually, drugs, alcohol, smoking-all these things that affect you in a physical way-also affect you in a-
+
+[00:50:30] Nicole Sebastian:  
+Spiritual way.
+
+[00:50:30] Art Bell:  
+Well, spiritual way, yes. Mm-hmm. That's-I guess that's fair.
+
+[00:50:33] Nicole Sebastian:  
+Yeah.
+
+[00:50:33] Art Bell:  
+Sure.
 
 [00:50:34] Michael Sebastian:  
-Sure, it really hits your-it hits your astral body, and your astral body is a little bit finer, more subtle body than the physical body, and it hits the astral body and causes it to be susceptible to, like Nicole said, then you're open to disease. You're open to people coming into your dreams, psychic attacks, that sort of thing that normally you would be protected against in your state of consciousness, because it's a violation of a spiritual law to enter someone else's state of consciousness without their approval. If someone invites you in, it's something else. But if you enter as a practitioner of some sort to influence people for your own benefit without their knowledge or approval, then you violated a spiritual law. Then you're a practitioner of black magic or witchcraft.
+It really hits your-it hits your astral body, and your astral body is a little bit finer, more subtle body than the physical body, and it hits the astral body and causes it to be susceptible to, like Nicole said, then you're open to disease. You're open to people coming into your dreams, psychic attacks, that sort of thing that normally you would be protected against in your state of consciousness, because it's a violation of a spiritual law to enter someone else's state of consciousness without their approval. If someone invites you in, it's something else. But if you enter as a practitioner of some sort to influence people for your own benefit without their knowledge or approval, then you violated a spiritual law. Then you're a practitioner of black magic or witchcraft.
 
 [00:51:33] Art Bell:  
 I really like what Nicole said. Disease, dis-ease, disease. In other words, if you're not at ease, you are at risk of disease.
@@ -913,7 +931,19 @@ Yes, Art, astral hell. Michael wants to tell you all about it.
 All right, Michael.
 
 [01:38:58] Michael Sebastian:  
-It's remedial. Everybody gets out and goes back home. It's a temporary kind of like living in certain cities in the U.S. You know what I mean?
+It's remedial. Everybody gets out and goes back home.
+
+[01:39:00] Art Bell:  
+Remedial.
+
+[01:39:02] Michael Sebastian:  
+It's a temporary-
+
+[01:39:02] Art Bell:  
+Yes.
+
+[01:39:06] Michael Sebastian:  
+Kind of like living in certain cities in the U.S. You know what I mean?
 
 [01:39:12] Art Bell:  
 Yeah, I'm not going there.
@@ -1918,10 +1948,10 @@ It could.
 Yeah, I think it's about him. I do.
 
 [02:59:22] Michael Sebastian:  
-Yeah,
+Yeah. Yeah, it's all-
 
 [02:59:23] Nicole Sebastian:  
-It's all limiting himself, cutting himself short,
+Limiting himself, cutting himself short,
 
 [02:59:25] Michael Sebastian:  
 Or a warning dream. Seriously, that somewhere down the way, it could be a kind of prophecy. I wanted to tell him to make sure his insurance is up to date, but I didn't want to say that.

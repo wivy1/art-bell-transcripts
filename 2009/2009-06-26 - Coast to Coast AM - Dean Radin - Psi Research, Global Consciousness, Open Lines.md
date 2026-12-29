@@ -760,10 +760,22 @@ Mm-hmm.
 Did you ever touch on that with him?
 
 [01:42:28] Dean Radin:  
-Not specifically, but I think there's a cognitive reason for why that may be so. You know, if you go to a new place, which is where you haven't been before, and which is spectacularly beautiful, for example, oftentimes you'll get a sense that this doesn't even feel real, you know this can't be happening. This, you know, you have this kind of a shock effect that goes on, and so you can imagine you spent years training like crazy and in extremely technical stuff with high danger at all times, and now you're there, you know, and you have all this work to do. You don't have he's not having a picnic on the moon. He has a lot of things to do, and actually at that point didn't even know if they were going to be able to get off the moon. So I'm sure his mind was so preoccupied with simply doing the job that it would be a little bit like asking a fighter pilot landing on an aircraft carrier in high seas, what did it feel like as you were landing with certain death about to occur? And the answer is, I have no idea. They do what's necessary, but it was one of those things that-
+Not specifically, but I think there's a cognitive reason for why that may be so. You know, if you go to a new place, which is where you haven't been before, and which is spectacularly beautiful, for example, oftentimes you'll get a sense that this doesn't even feel real, you know this can't be happening. This, you know, you have this kind of a shock effect that goes on, and so you can imagine you spent years training like crazy and in extremely technical stuff with high danger at all times, and now you're there, you know, and you have all this work to do. You don't have he's not having a picnic on the moon. He has a lot of things to do, and actually at that point didn't even know if they were going to be able to get off the moon. So I'm sure his mind was so preoccupied with simply doing the job that it would be a little bit like asking a fighter pilot landing on an aircraft carrier in high seas, what did it feel like as you were landing with certain death about to occur? And the answer is, I have no idea. They, they-
+
+[01:43:32] Art Bell:  
+Yeah.
+
+[01:43:32] Dean Radin:  
+They do what's necessary. But-
 
 [01:43:34] Art Bell:  
-Oh, yeah. Go ahead.
+Oh, it just-
+
+[01:43:34] Dean Radin:  
+But-
+
+[01:43:35] Art Bell:  
+It was one of those things that- Yeah, go ahead.
 
 [01:43:37] Dean Radin:  
 On the way back, he suddenly had the first opportunity of actually relaxing a little bit, and that's when he had this big noetic experience. That's what was a founding experience for our whole institute. When he had the moment to relax and reflect on what he had just done, he had a full blown mystical experience, and the scientist in him said, "What in the world is this?" And that was the origin of why we have this institute.

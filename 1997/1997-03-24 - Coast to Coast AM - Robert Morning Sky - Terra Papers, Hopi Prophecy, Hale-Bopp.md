@@ -62,10 +62,10 @@ Absolutely, because I have to tell you I was very fortunate. Just a couple of we
 Wow!
 
 [00:14:39] Robert Morning Sky:  
-And we discussed the prophecies, and I showed them that years ago I started talking about these events in Australia, of all places, with some Aborigines that I had been working with and dancing with there, and we came up with, and we I'm saying my family and I, I brothers and sisters who I've adopted and who have been helping me with my research. We came up with a very reasonable scenario based on the Hopi prophecies and a little bit of linguistic work, Egyptian, et cetera. And a year ago, when I first had the opportunity to be on your program, and again, thank you for that. I suggested that the prophecies were telling us that when this long-tailed blue star appeared, and I'll explain the blue star, Catina, in a moment.
+And we discussed the prophecies, and I showed them that years ago I started talking about these events in Australia, of all places, with some Aborigines that I had been working with and dancing with there, and we came up with, and we I'm saying my family and I, I brothers and sisters who I've adopted and who have been helping me with my research. We came up with a very reasonable scenario based on the Hopi prophecies and a little bit of linguistic work, Egyptian, et cetera. And a year ago, when I first had the opportunity to be on your program, and again, thank you for that. I suggested that the prophecies were telling us that when this long-tailed blue star appeared, and I'll explain the Blue Star Kachina in a moment.
 
 [00:15:31] Art Bell:  
-Right.
+All right.
 
 [00:15:31] Robert Morning Sky:  
 But when that one appeared, I was predicting that there would be a second white comet that would accompany it. Now, what I could not at that point tell you was when, whether it would be immediate, seven months, seven weeks, seven years-I simply didn't know. But we knew, at least according to the prophecies, that this white comet would have to appear. Well, lo and behold, we get back from Switzerland, and now we're getting obviously two tails-one blue and one white.
@@ -1138,8 +1138,8 @@ Exactly, it's worth. It really is worth doing, folks. Robert, we got a break her
 [01:59:26] Robert Morning Sky:  
 Oh yes, sir. Thank you. I'm just enjoying myself. Thank you very much for the opportunity.
 
-[01:59:30] Art Bell:  
-Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
+[01:59:29] Art Bell:  
+Good. Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
 
 [02:00:44] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -1397,10 +1397,10 @@ Yes, with all the respect that's due, I don't agree that most religions start or
 That's Robert. That's going to have to do. We're at the bottom of the hour once again. It just flies by, doesn't it?
 
 [02:18:27] Robert Morning Sky:  
-Yes,
+Yes, thank you.
 
 [02:18:28] Art Bell:  
-Thank you. Stay right where you are. We'll be right back. This is CBC.
+Stay right where you are. We'll be right back. This is CBC.
 
 [02:19:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1666,13 +1666,13 @@ Two things very quickly. I have released the prophecies book, which was released
 Yeah.
 
 [02:36:20] Robert Morning Sky:  
-The best thing I can say for you, hoot, well done, brother.
+The best thing I can say for you, hoot, well done, brother. Well done.
 
-[02:36:24] Art Bell:  
-Well done. That's very kind. Thank you very much, my friend.
+[02:36:26] Art Bell:  
+That's very kind. Thank you very much, my friend.
 
 [02:36:28] Robert Morning Sky:  
-Thank you.
+Thank you. Take care.
 
 [02:36:29] Art Bell:  
 Take care. And that, my friend, is Robert. Friends is Robert Morning Sky, and yes, that is going to be a lot of fun. And I thought it might be an appropriate time or night to make the announcement about what's going to happen at Window Rock. Right in the middle of the Navajo Nation, it is unprecedented. It is KTNN, and they are a 50,000 watt radio station on 660 on the dial, 660, and we will be on there beginning on the thirty first. Can you remember that, the thirty first? So I'm very much looking forward to that. And again, I would like to remind you, if I might, that if you would like a copy of tonight's program, and I realize that you certainly might, you can get it by calling the following number: 1-800-917-4278. That's 1-800-917-4278. Now that number is good 24 hours a day, and I do that in my own defense because we've had a great big series of hot shows, and I spend all my time giving out those numbers. So let me give it to you one more time, please. That's 1-800-917-4278. And I think that what Robert Morning Sky had to say was exactly right. In the end, if you don't want to be oven scrapers, What it probably all comes down to is love, pure love. Have you ever wondered about that? What really moves the universe out there? I think it's love, don't you? Anyway, from the high desert, we'll be back with open line shortly. Don't forget, I'm ensconced in a chat room right now, and if you'd like to join us, we're on America Online, enter keyword Art Bell, and then come on in to the Grassy Knoll chat room. We'll be right back.
@@ -2770,13 +2770,31 @@ Hi. This is Brother Bob, Art. Very good show tonight.
 Thank you.
 
 [03:14:16] Caller 35 (Brother Bob):  
-Yeah, I'm glad I got through finally. Sorry I don't get to hear you anymore on the weekends at our station here in San Bernardino. Aww. They cut you out.
+Yeah, I'm glad I got through finally. Sorry I don't get to hear you anymore on the weekends at our station here in San Bernardino.
+
+[03:14:24] Art Bell:  
+Aww.
+
+[03:14:25] Caller 35 (Brother Bob):  
+They cut you out.
 
 [03:14:27] Art Bell:  
 Well.
 
 [03:14:27] Caller 35 (Brother Bob):  
-No, no more even the other show. Dreamland. No, Dreamland, nothing. Aww. But I want to know if I would like to talk to Robert Morning Sky about correlation between Hale-Bopp and our lunar eclipse last night,
+No, no more even the other show.
+
+[03:14:34] Art Bell:  
+Dreamland?
+
+[03:14:35] Caller 35 (Brother Bob):  
+No Dreamland, nothing.
+
+[03:14:36] Art Bell:  
+Aww.
+
+[03:14:37] Caller 35 (Brother Bob):  
+But I want to know if I would like to talk to Robert Morning Sky about correlation between Hale-Bopp and our lunar eclipse last night,
 
 [03:14:50] Art Bell:  
 Which was very well. The correlation was obvious. When the eclipse occurred, the sky darkened and Hale-Bopp was all the more visible.

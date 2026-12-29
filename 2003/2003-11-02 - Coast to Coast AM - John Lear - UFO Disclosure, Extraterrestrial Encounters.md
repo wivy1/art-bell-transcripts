@@ -1016,7 +1016,13 @@ I may do a little. I you know contract out to carry L-1011s here and there, but 
 Do you really miss it now?
 
 [02:03:09] John Lear:  
-No, no, I don't miss flying. I don't miss the constant. You know, am I going to bust an altitude? Am I going to? I'm trying to think of the word they go when you make a mistake on an airport. I forget what they call it, but it's a constant battle to be sure you don't screw up. And yeah, I did my 40 years, and I'm glad it's over.
+No, no, I don't
+
+[02:03:10] Art Bell:  
+No.
+
+[02:03:10] John Lear:  
+Miss flying. I don't miss the constant. You know, am I going to bust an altitude? Am I going to? I'm trying to think of the word they go when you make a mistake on an airport. I forget what they call it, but it's a constant battle to be sure you don't screw up. And yeah, I did my 40 years, and I'm glad it's over.
 
 [02:03:35] Art Bell:  
 40 years. That's a lot of flying, John. How many miles? Any idea?

@@ -352,7 +352,13 @@ Well, he has freedom of speech, and I don't think he told one lie while he was b
 Well, hey, buddy, you've got freedom of speech too, and you abuse it all the time.
 
 [00:32:52] Caller 8 (J.C. Webster III):  
-I do not. How dare you do so? Was I not correct about global warming? Now the methane bubbles are bubbling up from the boiling pits of sewage. They're pipeline up, and now
+I do not. How dare you?
+
+[00:32:53] Art Bell:  
+You do so.
+
+[00:32:54] Caller 8 (J.C. Webster III):  
+Was I not correct about global warming? Now the methane bubbles are bubbling up from the boiling pits of sewage. They're bubbling up, and now
 
 [00:33:01] Art Bell:  
 You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, J.C. Come on, don't be twisting words, J.C. Come on.
@@ -475,7 +481,7 @@ I don't know. I suppose that people with prostate problems are helped.
 It's disgustating and in poor taste.
 
 [00:36:18] Art Bell:  
-It's disgusting? You just made a new word, J.C. Disgustating. Disgusting.
+It's disgustating? You just made a new word, J.C. Disgustating. Disgustating?
 
 [00:36:24] Caller 8 (J.C. Webster III):  
 I'm trying to make a point about how Hollywood is ruining the image of a man. I like to dress in the country and Western style, and I wear a cowboy hat.
@@ -890,10 +896,34 @@ They're cruise missiles. They are very intelligent cruise missiles. They're made
 And so you're suggesting they could take our aircraft carriers out at will.
 
 [01:13:32] Howard Bloom:  
-Oh yes, oh yes. In other words, if we were to do a show of force, which we usually do with our aircraft carriers, basically saying we're the big boys on the block, they have a way of demonstrating that we're not crippling us at the knees. Then they have our 165,000 troops that are hostage as well.
+Oh yes, oh yes. In other words, if we were to do a show of force, which we usually do with our aircraft carriers, basically saying we're the big boys on the block.
+
+[01:13:41] Art Bell:  
+Mm-hmm.
+
+[01:13:42] Howard Bloom:  
+They have a way of demonstrating that we're not, crippling us at the knees. Then they have our 165,000 troops that are hostage as well.
 
 [01:13:49] Art Bell:  
-Let me circle back a little bit. You said six times the power of the Hiroshima bomb. Right. I don't know how you get that unless it's nuclear.
+Let me circle back a little bit.
+
+[01:13:52] Howard Bloom:  
+Okay.
+
+[01:13:52] Art Bell:  
+You said six times the power of the Hiroshima
+
+[01:13:56] Howard Bloom:  
+Bomb.
+
+[01:13:56] Art Bell:  
+Bomb?
+
+[01:13:57] Howard Bloom:  
+Right.
+
+[01:13:57] Art Bell:  
+I don't know how you get that unless it's nuclear.
 
 [01:14:00] Howard Bloom:  
 It is nuclear. Now this is assuming. I mean, they've bought these missiles that and they've had them for quite a while that are designed specifically for nuclear warheads. No point.
@@ -1560,7 +1590,7 @@ Sir, you got to pause. Look, you've had a lot to say. Let him answer.
 Second, when it comes to the problems of the Middle East, there are approximately 6 million people in Israel. There are 300 million people in the Arab world of the Middle East. The amount of space that the Arabs have is similarly violently disproportional. The amount of space when 100 people are killed in Kashmir as part of an international jihad. When 50 people are killed in Bosnia, when 1,000 people are killed in Algeria, and this is all part of a contiguous war, it's seen this way by the Islamic world. These are the boundaries of Dar al Harb and Dar al Islam. The world, the community of Islam, versus the house of war, and the house of war is the name given to any country in which you live, rather than some people who believe in Islam.
 
 [02:17:43] Art Bell:  
-Right, caller.
+All right, caller?
 
 [02:17:44] Caller 11 (Captain Jack):  
 Okay, that's a small group of radical.
@@ -1568,26 +1598,26 @@ Okay, that's a small group of radical.
 [02:17:46] Howard Bloom:  
 No, no, no. This is a major concept in the Islamic world.
 
-[02:17:51] Caller 11 (Captain Jack):  
-Tiny little Israel. Israel is a country that has arguably the fourth or fifth most powerful military in the world, largely thanks to the United States supplying it with the most advanced weaponry and the kind of money that Hezbollah could only dream of. Hezbollah gets about $100 million a year from Iran. The United States gives $3.5 billion a year to Israel, and over the course of the last 40 years, we certainly have not been an honest broker in that part of the world. We've given about $150 billion a year in military aid to Israel, and that is one of the root causes of why there is so much resentment of the United States in that part of the world, as well as the United States getting involved in overthrowing regimes such as Mossadegh in Iran and such as the situation in Iraq, where it's clearly done largely for support of Israel.
+[02:17:48] Caller 11 (Captain Jack):  
+No, no, wait, wait a minute. Wait a minute. You’re talking about tiny little Israel. Israel is a country that has arguably the fourth or fifth most powerful military in the world, largely thanks to the United States supplying it with the most advanced weaponry and the kind of money that Hezbollah could only dream of. Hezbollah gets about $100 million a year from Iran. The United States gives $3.5 billion a year to Israel, and over the course of the last 40 years, we certainly have not been an honest broker in that part of the world. We've given about $150 billion a year in military aid to Israel, and that is one of the root causes of why there is so much resentment of the United States in that part of the world, as well as the United States getting involved in overthrowing regimes such as Mossadegh in Iran and such as the situation in Iraq, where it's clearly done largely for support of Israel.
 
 [02:18:56] Howard Bloom:  
 Well, there has been a world war going on for nearly 1,400 years between the West and Islam. There have been events like the Battle of Lepanto in approximately 1500, where all of the nations, all of the Christian nations of the world, organized their fleet to fight all of the combined fleet of all of Islam, and it was one of the most monumental battles in history. But you don't read about it in your schools.
 
 [02:19:21] Caller 11 (Captain Jack):  
-Okay,
+Okay, but
 
 [02:19:22] Howard Bloom:  
-But you probably don't know about.
+You probably don't know about it.
+
+[02:19:23] Caller 11 (Captain Jack):  
+Time, time out for a second.
+
+[02:19:24] Howard Bloom:  
+And this is long before Israel existed.
 
 [02:19:24] Caller 11 (Captain Jack):  
-And this is not going
-
-[02:19:25] Howard Bloom:  
-Before Israel.
-
-[02:19:26] Caller 11 (Captain Jack):  
-Let's not go way too far off course here.
+Let's not go, let's not go way too far off course here. If you want to say
 
 [02:19:28] Howard Bloom:  
 No, I'm not going off course at all.
@@ -1630,6 +1660,9 @@ Hi. This is George from Palo area.
 
 [02:26:01] Art Bell:  
 Hello, George.
+
+[02:26:01] Howard Bloom:  
+Hi, George.
 
 [02:26:02] Caller 12 (George):  
 And I, you were asking about a you know the force of ideas, and you were looking for the using the outer space powering source, and I thought maybe I could mention to you about interspace powering for your crafting and your device based on experience. And what I wanted to mention to you is that if you take a any spinning device, brass or otherwise, and get a 2,000 revolutions, you can measure a potential drop from the center out to a peripheral or a dimensional from the center, which winds up as an electromagnetic field.

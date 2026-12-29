@@ -1786,16 +1786,16 @@ Well, it's that's healthy.
 Yeah.
 
 [02:47:15] Art Bell:  
-You know, I can't say that. Thank you. That I know that it was a true story. I have no way of knowing. I asked every conceivable question I could think of to ask during the course of the interviews, not just one but two, and even to this moment, I have no way of knowing whether it was a true story or the whole story. Wildcard line, you're on the air.
+You know, I can't say that. Thank you. That I know that it was a true story. I have no way of knowing. I asked every conceivable question I could think of to ask during the course of the interviews, not just one but two, and even to this moment, I have no way of knowing whether it was a true story or the whole story. Wildcard line, you're on the air. Hi.
 
 [02:47:41] Caller 17 (Jim):  
-Hi, Art. Great pleasure.
+Art, a great pleasure.
 
-[02:47:42] Art Bell:  
-And as well here, where are you,
+[02:47:43] Art Bell:  
+And as well here. Where are you?
 
 [02:47:45] Caller 17 (Jim):  
-Jim from L.A.? I haven't called you, and God, I don't know how long.
+Jim from L.A. I haven't called you in, God, I don't know how long.
 
 [02:47:52] Art Bell:  
 Yes, sir.
