@@ -919,10 +919,10 @@ Is there a big difference? In other words, would one larger object be a total pl
 A large object hitting you, say, you know, six mile across object, would probably be a planet killer at least in terms of the significant life forms on the planet.
 
 [01:07:34] Art Bell:  
-Yeah, a
+People. Yeah. Mm-hmm.
 
 [01:07:35] Alan Hale:  
-Smaller object that we're talking about may wreak havoc over part of a continent, as it were. So you'd have say a half dozen hits, some of them which would be in water, which would create tidal waves and wipe out a few coastal areas and coastal cities.
+A smaller object that we're talking about may wreak havoc over part of a continent, as it were. So you'd have say a half dozen hits, some of them which would be in water, which would create tidal waves and wipe out a few coastal areas and coastal cities.
 
 [01:07:52] Art Bell:  
 So if we had an object a few weeks out right now, and you were the one in charge of what to do about it, what would you do?
@@ -1942,10 +1942,10 @@ Right. That's true.
 And that's probably what you're seeing. The eye is not a com an analog sampler. Your eye is a digital sampler. It samples things at a very phenomenal rate.
 
 [01:59:01] Art Bell:  
-So, in other words, that you're
+So, in other words, that-
 
 [01:59:02] Alan Hale:  
-Probably seeing something associated with that. Maybe just your eyes getting tired of staring at this object.
+You're probably seeing something associated with that. Maybe just your eyes getting tired of staring at this object.
 
 [01:59:06] Art Bell:  
 Sure.
@@ -2362,10 +2362,16 @@ It might.
 Hey, you know what?
 
 [02:29:36] Art Bell:  
-It might. I want to tell you
+It might. Sort of, yeah.
+
+[02:29:37] Caller 14:  
+I want to tell you something.
+
+[02:29:38] Art Bell:  
+Mm.
 
 [02:29:38] Caller 14:  
-Something about like two or three years ago. I kind of like had a nervous breakdown. It's really weird, and one of the things that happened to me.
+About like two or three years ago, I kind of like had a nervous breakdown. It's really weird, and one of the things that happened to me.
 
 [02:29:44] Art Bell:  
 I remember when that was happening to you.
@@ -3114,10 +3120,10 @@ Do it anyway. Right.
 Okay.
 
 [02:47:33] Caller 24:  
-Okay. All
+Okay.
 
 [02:47:33] Art Bell:  
-Right. I'll look for that. The top sixteen signs that your cat may be planning to kill you. Sixteen seems mighty chummy with the dog. All of a sudden. Unexplained calls to Effie Bailey's nine hundred number on your bill. He actually does have your tongue. You find a stash of feline of Fortune magazines behind the couch. Cyanide paw prints all over the house. You wake up to find to find a bird's head in your bed. As the wind blows over the grassy knoll in downtown Dallas, you get a faint whiff of catnip. Droppings in litter box spell out R E D R U M. Redrum. You catch him with a new mohawk, looking in the mirror, saying, "Mew, looking at me. Mew, looking at me. Takes attentive notes every time itchy and scratchy are on. You find blueprints for a Rube Goldberg device, that begins with a mouse chased into a hole and ends with flaming oil dumped on your bed. Has taken a sudden interest in the wood chipper. Instead of dead birds, leaves cartons of Marlboros on your doorstep. Ball of yarn playfully tied into a hangman's noose. Cats love yarn, of course. Hangman's noose. You find a paper labeled "My Will," which says leave all to cat, and number one now sharpens claws on your car's brake lines. First time caller line, you're on the air. Hi.
+All right. I'll look for that. The top sixteen signs that your cat may be planning to kill you. Sixteen seems mighty chummy with the dog. All of a sudden. Unexplained calls to Effie Bailey's nine hundred number on your bill. He actually does have your tongue. You find a stash of feline of Fortune magazines behind the couch. Cyanide paw prints all over the house. You wake up to find to find a bird's head in your bed. As the wind blows over the grassy knoll in downtown Dallas, you get a faint whiff of catnip. Droppings in litter box spell out R E D R U M. Redrum. You catch him with a new mohawk, looking in the mirror, saying, "Mew, looking at me. Mew, looking at me. Takes attentive notes every time itchy and scratchy are on. You find blueprints for a Rube Goldberg device, that begins with a mouse chased into a hole and ends with flaming oil dumped on your bed. Has taken a sudden interest in the wood chipper. Instead of dead birds, leaves cartons of Marlboros on your doorstep. Ball of yarn playfully tied into a hangman's noose. Cats love yarn, of course. Hangman's noose. You find a paper labeled "My Will," which says leave all to cat, and number one now sharpens claws on your car's brake lines. First time caller line, you're on the air. Hi.
 
 [02:49:42] Caller 25:  
 Hey, Art. Hey, I just want to say I love what you're doing on the show. And number two, hey, in the Midwest, in Illinois, is is can we see hail pop, in the east and north? It's same as you can see it.
@@ -3906,10 +3912,10 @@ And do you want to hear it or?
 I want to hear it indeed. If you've got HAARP stuff, lay it on us.
 
 [03:14:27] Caller 39 (Jim):  
-Okay, I stand by. I lay the phone down on the recorder. There's a little bit of QRM in there, but it's
+Okay, I stand by. I lay the phone down on the recorder. There's a little bit of QRM in there, but it is-
 
 [03:14:31] Art Bell:  
-Quite all right. It's quite all right. Go ahead.
+It's quite all right. It's quite all right. Go ahead.
 
 [03:14:32] Caller 39 (Jim):  
 Okay. Hang on there a second.

@@ -1549,7 +1549,7 @@ Denver. Turn your radio off.
 It's off.
 
 [01:21:29] Art Bell:  
-Good. Do you have a question? And if so, for
+Good. Do you have a question? And if so, for whom?
 
 [01:21:31] Caller 2:  
 Just a statement, if I may, I turned the show on and I heard some of the earlier discussion about your guest discussing the coup or the government within the government.

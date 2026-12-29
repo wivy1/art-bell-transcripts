@@ -1901,7 +1901,13 @@ And you are now the anointed one.
 I'm reanointed. Reanointed with a new purpose revealed under the blood moon, and yes, yes, and this the Lord commanded J.C. taketh a bride.
 
 [01:42:56] Art Bell:  
-A bride? And what happened? Wait, wait, what happened to Edna?
+A bride? And what happened?
+
+[01:42:58] J.C. Webster:  
+Yes.
+
+[01:42:58] Art Bell:  
+Wait, wait, what happened to Edna?
 
 [01:43:01] J.C. Webster:  
 Who? I'm sorry. Who? I'm not sure. Oh, the woman who stole $10,000 of the Lord's money from J.C. Webster ran off with the bikers and got into the shootout in Waco. Yes, she caused that. That's what she's up to-that no good corruptizer. But you're trying to get me off the topic of my bride, my newfound love. Listen, the Lord is anointed J.C. and commanded. Oh, listen, Art. That's a woman who's wilful in the ways of the Lord.

@@ -240,10 +240,34 @@ Well, but in a weird way, Art, we're saying exactly the same thing because I agr
 But it really wasn't a similar fashion, if my recollection is correct, they said that there was a fuel explosion that sent that thing tumbling.
 
 [00:26:24] Richard C. Hoagland:  
-Well, that was the analysis after the fact that they had turned off the telemetry, so there was no data here. You know, you went behind Mars.
+Well, that was the analysis after the fact that they had turned off the telemetry, so there was no data. Here,
+
+[00:26:30] Art Bell:  
+You know,
+
+[00:26:30] Richard C. Hoagland:  
+You went behind Mars,
 
 [00:26:31] Art Bell:  
-That's true. There's no data. That's true. So there was no data at the time of the- And when you have no data, there's nothing to analyze. And it, you know, it is-
+That's true.
+
+[00:26:32] Richard C. Hoagland:  
+So there was no data.
+
+[00:26:32] Art Bell:  
+That's true. So there was no data at the time of the-
+
+[00:26:35] Richard C. Hoagland:  
+And when you have no data,
+
+[00:26:36] Art Bell:  
+You know,
+
+[00:26:36] Richard C. Hoagland:  
+There's nothing to analyze.
+
+[00:26:38] Art Bell:  
+And it, you know, it is-
 
 [00:26:39] Richard C. Hoagland:  
 Yes, with no data is as good as your guess or my guess.

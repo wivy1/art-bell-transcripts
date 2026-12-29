@@ -1526,10 +1526,10 @@ You just get up and levitate and go wherever you think you know what direction.
 Do you mean you do this in altered state of consciousness, or
 
 [01:52:31] Red Elk:  
-No, no, no, no, no, just like you on the
+No, no, no, no, no, just like you on the, on the-
 
 [01:52:35] Art Bell:  
-You mean physically?
+You mean physically levitate?
 
 [01:52:36] Red Elk:  
 Yes, yes, yes. We're so capable, my brother. The things that we can do is phenomenal. We've got this black government who is spending all our tax money to get here, there, do this, do that, and you know if the people could learn and would learn, and I teach this, if they I actually teach it, learn what their capabilities are, we could live in a total paradise. We don't need a car, a ship, or a plane. We don't need a spacecraft. I mean, we just plain don't need it. It's all mind work, and by putting your mind in a proper fashion, it can be physical.

@@ -1157,7 +1157,13 @@ Okay.
 But the comment is, or the myth perhaps is that Dr. Hawass will allow teams to come over, the Schor team, the University of Florida folks and others, and do a lot of hard work with X-ray, with ultrasound, all the rest of it, and identify interesting areas to probe, and then, just when it gets to the point where they're ready to actually do a dig or confirm what they found through X-ray or ultrasound, then Hawass says "See you later, you're out of here," and proceeds himself. That's the rap. Now,
 
 [01:53:17] Boris Said:  
-Well, I tell you what, I know that's the rap. Okay, and I am not going to dodge the question. I'm looking for a correct way to answer it. I'd say this to you. Certainly, I don't know that a lot of this started when Gantenbrink sent his camera up into that little room and found that thing, and then Gantenbrink got thrown out. I don't know Gantenbrink. I understand, and I understood this from Bauval that he was not the easiest guy in the world to get along with, and there was a lot of ego there. Now there is, without question, a lot of ego in Egypt. I used to say that Egypt should have been named Ego-gypt or something like that because-
+Well, I tell you what, I know that's the rap. Okay, and I am not going to dodge the question. I'm looking for a correct way to answer it. I'd say this to you. Certainly, I don't know that a lot of this started when Gantenbrink sent his camera up into that little room and
+
+[01:53:39] Art Bell:  
+Yes.
+
+[01:53:39] Boris Said:  
+found that thing, and then Gantenbrink got thrown out. I don't know Gantenbrink. I understand, and I understood this from Bauval that he was not the easiest guy in the world to get along with, and there was a lot of ego there. Now there is, without question, a lot of ego in Egypt. I used to say that Egypt should have been named Ego-gypt or something like that because-
 
 [01:54:00] Art Bell:  
 Ego-gypt.

@@ -2582,16 +2582,16 @@ Oh yes, and this goes back to what you had mentioned earlier, and we talked abou
 Well, but that begins to say something about the nature of animals that would create an awfully large debate, wouldn't it?
 
 [03:05:18] Dale Graff:  
-Oh yes. Although again, it depends on how you define this phenomenon. If you're talking about it like an extended sense, what is really talking about more, I think, is the idea of interconnectedness. Interconnectedness, the fact that there really may be some kind of consciousness field, a mass, a
+Oh yes. Although again, it depends on how you define this phenomenon. If you're talking about it like an extended sense, what is really talking about more, I think, is the idea of interconnectedness. Interconnectedness, the fact that there really may be some kind of consciousness field.
 
-[03:05:37] Art Bell:  
-Mass consciousness-
+[03:05:36] Art Bell:  
+A mass, a mass consciousness?
 
 [03:05:38] Dale Graff:  
-Yeah, something better, better phrase,
+Yeah, something-
 
-[03:05:41] Art Bell:  
-Collective consciousness.
+[03:05:39] Art Bell:  
+Col- or, or, better, better phrase, collective consciousness.
 
 [03:05:42] Dale Graff:  
 Yeah, that's on the right track, or some kind of field consciousness, or quantum consciousness. Something I suggest that consciousness is not all in the brain, and there's some type of overlapping feature in the universe that laps over into all creatures, you know, great and small, so to speak.

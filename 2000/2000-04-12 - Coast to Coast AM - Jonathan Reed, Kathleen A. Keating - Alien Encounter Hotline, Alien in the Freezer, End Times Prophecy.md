@@ -1258,8 +1258,8 @@ So, she's as accountable for causing these,
 [01:08:40] Kathleen Keating:  
 If not more so, because she enticed you.
 
-[01:08:49] Art Bell:  
-Well, I'm a big fan of beautiful women, and I guess not in every case do I really wish I could go to bed with this woman, but I can appreciate the aesthetic beauty of a truly beautiful woman. I always have, and I think most men are that way.
+[01:08:47] Art Bell:  
+Hmm. Well, I'm a big fan of beautiful women, and I guess not in every case do I really wish I could go to bed with this woman, but I can appreciate the aesthetic beauty of a truly beautiful woman. I always have, and I think most men are that way.
 
 [01:09:06] Kathleen Keating:  
 Oh, I think so too. But I think that you know that it can lead to other things that you start thinking or doing when you're concentrating on that beautiful woman. And I think that's where it gets into a problem. I mean, it's normal to think, wow, you know, that's a good-looking guy or gal. You know,
@@ -1295,7 +1295,13 @@ I have good memories of it, though, Kathleen.
 Don't we all?
 
 [01:10:41] Art Bell:  
-Oh boy, when these earth changes intensify, and then the real thing begins, what will happen to us?
+Oh boy, when these earth changes intensify, and then the real thing begins,
+
+[01:10:52] Kathleen Keating:  
+Mm-hmm.
+
+[01:10:55] Art Bell:  
+What will happen to us?
 
 [01:10:58] Kathleen Keating:  
 Well, we've got the Pope that's going to leave Rome. That's another clue to the warning. We're going to have some wars cropping up just about everywhere, and there may be some bombs going off, perhaps even in our own country, before the warning happens. So there are a lot of different things that'll be happening simultaneously.

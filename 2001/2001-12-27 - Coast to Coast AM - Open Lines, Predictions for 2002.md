@@ -1419,11 +1419,17 @@ Really?
 [01:31:37] Art Bell:  
 Yeah. Mm-hmm. I'm not sure he made it for this coming year, but I mean, you could be right. There could be something that would happen in Mexico that would be so dire that the border would be so flooded that we would virtually have no choice. I suppose.
 
-[01:31:54] Caller 20 (Kathy):  
-That's what I'm dreaming. Yeah.
+[01:31:53] Caller 20 (Kathy):  
+Well, that's what I'm dreaming.
+
+[01:31:55] Art Bell:  
+Yeah.
+
+[01:31:56] Caller 20 (Kathy):  
+Yeah.
 
 [01:31:56] Art Bell:  
-Yeah. Bad dream. All right. Thank you.
+Bad dream. All right. Thank you.
 
 [01:31:58] Caller 20 (Kathy):  
 Okay.
@@ -2530,10 +2536,10 @@ I think it would have to be several.
 Several.
 
 [02:26:41] Caller 34 (Gary):  
-Yeah, but they interviewed recently the Texas guy, the congressman, 60 Minutes, that sold them all those, and he said he regrets it. He's been living in fear. His nightmare for years has been they shoot down an airliner with one of. Actually, admitted that on TV. Wow.
+Yeah, but they interviewed recently the Texas guy, the congressman, 60 Minutes, that sold them all those, and he said he regrets it. He's been living in fear. His nightmare for years has been they shoot down an airliner with one of them. Actually admitted that on TV.
 
-[02:26:55] Art Bell:  
-All right. I appreciate your call.
+[02:26:54] Art Bell:  
+Wow. All right. I appreciate your call.
 
 [02:26:56] Caller 34 (Gary):  
 All righty.

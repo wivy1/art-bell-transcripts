@@ -1224,7 +1224,7 @@ I'm in South Carolina.
 South Carolina.
 
 [01:47:23] Caller 9 (Brenda):  
-Carolina. My name is Brenda.
+And my name is Brenda.
 
 [01:47:24] Art Bell:  
 Brenda, all right.
@@ -1299,7 +1299,19 @@ How old is that child now?
 She's five.
 
 [01:49:02] Art Bell:  
-She's five. Mm-hmm. You know, in a few years, you ought to try it again and see what you get.
+She's five.
+
+[01:49:04] Caller 9 (Brenda):  
+Mm-hmm.
+
+[01:49:05] Art Bell:  
+You know, in a few years, you ought to try it again.
+
+[01:49:10] Peter Novak:  
+Mm-hmm.
+
+[01:49:10] Art Bell:  
+And see what you get.
 
 [01:49:12] Caller 9 (Brenda):  
 I tried it on her sister, and it didn't work on her.
@@ -1389,12 +1401,12 @@ Yeah.
 Both the conscious or both the soul and the spirit, you know, whether you're talking about the soul- the spirit waiting in between lives, or the soul in its dream world, neither one seems to experience time the same way that we do, according to the reports.
 
 [01:53:37] Caller 11:  
-Yeah, I think the unconscious, if that's eternal, that would be like the Akashic records that the Indians talk about. Yeah. Right.
+Yeah, I think the unconscious, if that's eternal, that would be like the Akashic records that the Indians talk about. Yeah?
 
 [01:53:49] Peter Novak:  
-Right.
+Right. Right.
 
-[01:53:49] Caller 11:  
+[01:53:51] Caller 11:  
 So that would be the eternal thing, and then our consciousness we get from birth because we enter this three dimension with time. Yeah.
 
 [01:53:58] Art Bell:  
@@ -1722,10 +1734,16 @@ Good. Now, now you'll know who you are. Who are you?
 Bill.
 
 [02:14:21] Art Bell:  
-Bill. Hi, Bill. Where are you from?
+Bill. Hi, Bill. Where are you?
 
 [02:14:22] Caller 16 (Bill):  
-Washington. All right. State that is.
+I'm from Washington.
+
+[02:14:24] Art Bell:  
+All right.
+
+[02:14:24] Caller 16 (Bill):  
+State, that is.
 
 [02:14:25] Art Bell:  
 Yes, sir.
@@ -2628,7 +2646,13 @@ Hello.
 Hi. You're on the air. This is it.
 
 [02:55:35] Caller 28 (Jenny):  
-Hi. Hi there. This is Jenny, and I'm calling from Rochester, Washington.
+Hi.
+
+[02:55:37] Art Bell:  
+Hi there.
+
+[02:55:37] Caller 28 (Jenny):  
+This is Jenny, and I'm calling from Rochester, Washington.
 
 [02:55:40] Art Bell:  
 Hi, Jenny.

@@ -419,7 +419,13 @@ Spiritual, not religious.
 Right, right, not religious. You see, the NDE actually transcends religion, goes beyond religion. Ah,
 
 [00:39:37] Art Bell:  
-Beyond religion. You mean beyond our mortal concepts of right, organized religion?
+Beyond religion. You mean beyond our mortal concepts of-
+
+[00:39:43] Timothy O'Reilly:  
+Right. Right.
+
+[00:39:44] Art Bell:  
+Organized religion?
 
 [00:39:45] Timothy O'Reilly:  
 Right. Because as they speak, as they talk on the videotape, when they're all together in the group, they say how everybody's one. We're all one, one in the same. So you know, you know, if you're Buddhist or you're Jewish or you're Protestant and Catholic, you're really all one. We're not with- you know what it is? I think we separate ourselves down here.

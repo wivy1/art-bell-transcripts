@@ -251,7 +251,19 @@ If we go back to some of our original work on the subject, one of the things tha
 Yeah, runaway, a runaway effect.
 
 [00:25:31] Nicholas J. Begich:  
-Exactly, that's exactly how they describe it. And you know, when you think about it, you know what the heck is that about? I mean, that's the same thing that Oppenheimer feared during the early atomic tests. You know, we're going to create some effect that ran away and ripped the atmosphere off. Yeah. So I mean, you know, these are concepts. You know, that who knows? I mean, we're playing in areas that we really don't understand. And the amount of energy that's this is tremendous amounts of energy. Although you know what normally reaches the Earth and the way it reaches the Earth, you know, creates the system that works. But when you start interacting with that, then all kinds of things unexpected can happen, and that's what we keep finding. And even discovering, you know, upper atmospheric, you know, sprites, you know, that were discovered just, what, a few years ago, is an effect that shoots off of storm fronts up into the ionosphere, rather than coming to the ground, and
+Exactly, that's exactly how they describe it. And you know, when you think about it, you know what the heck is that about? I mean, that's the same thing that Oppenheimer feared during the early atomic tests. You know, we're going to create some effect that ran away and ripped the atmosphere off.
+
+[00:25:45] Art Bell:  
+Atmosphere off, yeah.
+
+[00:25:46] Nicholas J. Begich:  
+Yeah.
+
+[00:25:47] Art Bell:  
+Mm-hmm.
+
+[00:25:47] Nicholas J. Begich:  
+So I mean, you know, these are concepts. You know, that who knows? I mean, we're playing in areas that we really don't understand. And the amount of energy that's this is tremendous amounts of energy. Although you know what normally reaches the Earth and the way it reaches the Earth, you know, creates the system that works. But when you start interacting with that, then all kinds of things unexpected can happen, and that's what we keep finding. And even discovering, you know, upper atmospheric, you know, sprites, you know, that were discovered just, what, a few years ago, is an effect that shoots off of storm fronts up into the ionosphere, rather than coming to the ground, and
 
 [00:26:25] Art Bell:  
 They really look neat. Sprites are really neat.
@@ -329,7 +341,13 @@ Hey, chemtrails.
 Yes.
 
 [00:31:11] Caller 1 (Chris):  
-We've been having tons of them up here. I mean, I talked to some of my friends. I know. Know nothing about them, and they're like, well, they're like skywriting going on up there, or what?
+We've been having tons of them up here. I mean, I talked to some
+
+[00:31:15] Art Bell:  
+I know.
+
+[00:31:16] Caller 1 (Chris):  
+of my friends. Know nothing about them, and they're like, well, they're like skywriting going on up there, or what?
 
 [00:31:21] Art Bell:  
 Uh-huh.
@@ -2609,7 +2627,7 @@ Okay, sir. Where are you?
 I am in San Diego.
 
 [02:26:34] Art Bell:  
-Okay, far away.
+Okay, fire away.
 
 [02:26:36] Caller 16:  
 Okay, we're talking evolution tonight, correct? Huh? No. Okay. And we're discussing Noah's Ark. I want to go back to what the gentleman said about the 8,000 species. Okay.

@@ -481,11 +481,15 @@ Increase cancer?
 Sure. Because cancers are the cells. They're the cells that live forever. The rest of our cells are programmed to die at some point. The cells that live forever are the cancer cells.
 
 [01:03:04] Art Bell:  
-That's fascinating. All right, then here's yet another factor. Who asks? It is said, if a person could be made of cancer cells, they could live a thousand years. Sure.
+That's fascinating. All right, then here's yet another factor. Who asks? It is said, if a person could be made of cancer cells, they could live a thousand years.
 
-[01:03:21] Kevin FitzGerald:  
-Sure is the answer.
+[01:03:20] Kevin FitzGerald:  
+Sure.
 
+[01:03:22] Art Bell:  
+Sure is the answer?
+
+[01:03:23] Kevin FitzGerald:  
 Sure. The problem with cancer cells is that, in order to continue to keep dividing, right, without ever stopping, they can't perform their specialized tasks. And so.
 
 [01:03:38] Art Bell:  
@@ -1194,7 +1198,13 @@ Right.
 You could not; it would not work because the female imprint would not be there. Now, the way cloning gets around that is is that you're not doing sexual reproduction; it's asexual reproduction. You're just taking a cell and growing it back up again, so that the initial imprinting from the parent is still there, the two parents, the male and the female parent. But you can't just take one sex, duplicate the genetic material, and get a new human being.
 
 [02:05:18] Art Bell:  
-All right. Here, here, here. Let me throw you a big curve then, since we're going down this road. Sure. Much much controversy going on now about homosexuality. Genetically, any do you believe that there is a genetic reason for homosexuality, or that that will eventually be proven, or that it is environmental, or a combination thereof?
+All right. Here, here, here. Let me throw you a big curve then, since we're going down this road.
+
+[02:05:22] Kevin FitzGerald:  
+Sure.
+
+[02:05:24] Art Bell:  
+Much much controversy going on now about homosexuality. Genetically, any do you believe that there is a genetic reason for homosexuality, or that that will eventually be proven, or that it is environmental, or a combination thereof?
 
 [02:05:44] Kevin FitzGerald:  
 Well, I think this is, you know, sexual orientation is similar to intelligence. It's similar to other things. It's a very complex trait, and when we were talking about complex characteristics of human beings, where I think we're always talking about a mix of environment and genetics, and so to ever say that someone is going to find a gene, I think that is. I would be extremely surprised at that. I would say the odds of that happening are incredibly against it. You have a better chance of hitting the lottery tomorrow.
@@ -1521,10 +1531,10 @@ He's here in Mesa.
 Oh, that's right.
 
 [02:41:44] Caller 14 (Poker Dave):  
-And my brother, who's on a web, got a website for my high school back in New York. Knows of him. I don't know if he knows him personally or anything like that, but emailed him or something like that. But kind of strange, huh?
+And my brother, who's on a web, got a website for my high school back in New York. Knows of him. I don't know if he knows him personally or anything like that, but emailed him or something like that. But kind of strange, huh? Small world.
 
-[02:42:00] Art Bell:  
-Small world. Well, it's a small world. That's right. Particularly the computer world. It's a big world, but it's a small world. Wildcard line, you're on the air. Hello,
+[02:42:01] Art Bell:  
+Well, it's a small world. That's right. Particularly the computer world. It's a big world, but it's a small world. Wildcard line, you're on the air. Hello,
 
 [02:42:12] Caller 15:  
 KQMS, Redding, California.

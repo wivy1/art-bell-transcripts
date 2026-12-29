@@ -335,7 +335,13 @@ Mm-hmm.
 So perhaps all of what they said was not as whacked out as it was made out to be.
 
 [00:24:43] James Van Praagh:  
-Oh, you bet! I believe there's something things I don't know, you know, what their whole thing is about. I really don't, so I can't speak from that. But I will say that there are many people who have lots of the truth, but they mix them up in fear and other ways. Sure. Unfortunately, you know, it comes out in mixed versions, with the truth being in there somewhere, including religions. I mean, religions have bits and pieces of truth thrown throughout it. Unfortunately, it gets slaughtered, and man's ego gets in the way there, and colors it very differently.
+Oh, you bet! I believe there's something things I don't know, you know, what their whole thing is about. I really don't, so I can't speak from that. But I will say that there are many people who have lots of the truth, but they mix them up in fear and other ways.
+
+[00:24:55] Art Bell:  
+Sure.
+
+[00:24:55] James Van Praagh:  
+Unfortunately, you know, it comes out in mixed versions, with the truth being in there somewhere, including religions. I mean, religions have bits and pieces of truth thrown throughout it. Unfortunately, it gets slaughtered, and man's ego gets in the way there, and colors it very differently.
 
 [00:25:11] Art Bell:  
 Do you believe the Bible to be the precise word of God?
@@ -377,7 +383,13 @@ Ha! You bet.
 And then I've got two other cats that are cats.
 
 [00:27:12] James Van Praagh:  
-You got it. That's very true. I have one also who is very much a lady and very human in many, many respects, and what wonderful sixth sense, don't they? They know exactly what's going on. Animals even before earthquakes happen, you look at your animals and you'll see they get very strange. They'll hide or they'll be away. Oh yes. And look at the cows before it rains. Sometimes there's a storm approaching. Storm. They will lie down in the ground. The animals know. They are very aware. Or when someone walks into a room who doesn't have whatever we want to call bad vibration, bad energy, the animal will walk away or go near their master to protect them. It often happens.
+You got it. That's very true. I have one also who is very much a lady and very human in many, many respects, and what wonderful sixth sense, don't they? They know exactly what's going on. Animals even before earthquakes happen, you look at your animals and you'll see they get very strange. They'll hide or they'll be away.
+
+[00:27:30] Art Bell:  
+Oh yes.
+
+[00:27:30] James Van Praagh:  
+And look at the cows before it rains. Sometimes there's a storm approaching. Storm. They will lie down in the ground. The animals know. They are very aware. Or when someone walks into a room who doesn't have whatever we want to call bad vibration, bad energy, the animal will walk away or go near their master to protect them. It often happens.
 
 [00:27:48] Art Bell:  
 Well, there's not a lot of difference between the animals, and I mean we are animals as well. The only difference is we have conditioned ourselves out of hearing all of this or feeling all of this. But I bet some like yourself, and some people can, in effect, begin to feel these things. The animals feel if you train yourself to, can't you?
@@ -3573,10 +3585,16 @@ Excellent. Well, I started listening about December last year when we had our bi
 Yes, it's called Ghost to Ghost AM. And what we do is I never have a guest. We only take legitimate when I say legitimate, legitimately told ghost stories from the audience. And trust me when I tell you, it's one of the scariest things you will ever hear.
 
 [02:37:15] Caller 17 (Cyan):  
-Oh man, I can't wait! I would love to be able to record it. I'll probably have to buy a recording of it because I listen to KOH out of Reno, and a lot of times it goes in and out and in and out really bad. So
+Oh man, I can't wait! I would love to be able to record it. I'll probably have to buy a recording of it because I listen to KOH out of Reno, and a lot of times it goes in and out and in and out really bad. So it's-
 
 [02:37:26] Art Bell:  
-It's. It is the one open line show that we sell. The only exception to that was last night's show. That's right. You got it.
+It is the one open line show that we sell. The only exception to that was last night's show.
+
+[02:37:31] Caller 17 (Cyan):  
+Oh, okay. Last night?
+
+[02:37:32] Art Bell:  
+That's right. You got it.
 
 [02:37:34] Caller 17 (Cyan):  
 Yeah, that was a spooky show too. And then I had one comment too on James tonight. I tried so hard to get through, but it would have been like winning the lottery. I think to get through on your line. But I have a friend who is a channeler, and I was very skeptical. And I had a party where she came over.

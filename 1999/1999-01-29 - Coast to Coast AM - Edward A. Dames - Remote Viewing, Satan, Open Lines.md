@@ -254,10 +254,28 @@ I'm rather shell shocked. It's good to hear you, boys. I'd be less than I'd be d
 Before we find out, I guess what you found out, I would you recall I was trying to prevent you from doing this. I was suggesting I thought it was very dangerous. If you were to endeavor to do it all over again today, knowing what you now know, whatever that is, would you do it?
 
 [00:33:56] Edward A. Dames:  
-Probably. Yes, I would do it again. Huh. By the way, yes. If the toxicologists can't ascertain the etiology of that ailment that brought the blackbirds down, that's a pretty easy thing. And now the
+Probably. Yes, I would do it again.
 
-[00:34:17] Art Bell:  
-Now the geese too.
+[00:34:00] Art Bell:  
+Hmm.
+
+[00:34:00] Edward A. Dames:  
+Mm-hmm.
+
+[00:34:03] Art Bell:  
+What-
+
+[00:34:03] Edward A. Dames:  
+By the way, Art-
+
+[00:34:04] Art Bell:  
+Yes?
+
+[00:34:04] Edward A. Dames:  
+If the toxicologists can't ascertain the etiology of that ailment that brought the blackbirds down, that's a pretty easy thing for us to-
+
+[00:34:16] Art Bell:  
+And now the- now the geese too.
 
 [00:34:18] Edward A. Dames:  
 That's quite an easy thing for us to do. So we'll give them a few days, and if Linda comes back with a negative, then we'll take that on. And also, I'd like to mention, since you did about the starving seabirds.

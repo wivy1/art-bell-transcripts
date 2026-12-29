@@ -1229,10 +1229,10 @@ Truth or trash?
 Isn't that what we're doing?
 
 [01:15:06] Caller 22:  
-How
+Well, I don't know. Hey, Art-
 
-[01:15:06] Art Bell:  
-I don't know. Most of my open lines are truth or trash.
+[01:15:08] Art Bell:  
+Most of my open lines are truth or trash.
 
 [01:15:10] Caller 22:  
 Right.

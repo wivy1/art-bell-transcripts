@@ -404,7 +404,13 @@ Yes.
 And the cluster model appears to satisfy or at least explain reasonably some of the anomalies of the comet Hale-Bopp.
 
 [00:51:13] Art Bell:  
-Well, it's one good theory, but sure as heck, Robert, there is something going on with that comet. Exactly the tail is in the in the proof is in the pudding. I mean, we've got photographs, so I don't think anybody can. Well, I guess they can if they want. At any rate, so we've got the comet, the long-tailed one, maybe, and Bahana. Bahana now, Bahana will look at us according to Hopi prophecy.
+Well, it's one good theory, but sure as heck, Robert, there is something going on with that comet.
+
+[00:51:19] Robert Morning Sky:  
+Exactly.
+
+[00:51:20] Art Bell:  
+The tail is in the in the proof is in the pudding. I mean, we've got photographs, so I don't think anybody can. Well, I guess they can if they want. At any rate, so we've got the comet, the long-tailed one, maybe, and Bahana. Bahana now, Bahana will look at us according to Hopi prophecy.
 
 [00:51:43] Robert Morning Sky:  
 Yes, what we what the prophecy suggests is that seven seasons later, and again my interpretation is seven years. Seven seasons later, we should see the arrival of the great white companion. I am satisfied at the moment. I'll repeat, I'm satisfied that Hale-Bopp fulfills the long tail comet with the evidence that we have, the data that we have. The story tells us that the great white companion will pause prior to its arrival, return its return to Earth. Now, if this is a heavenly body, if this is a comet, what the stories are telling us is that that comet, that body, is going to stop in its trajectory in its path towards the Earth. I find that astounding. I I cannot cannot begin to for a moment believe that that is describing a natural phenomenon. The purifier, which will come with the Great White Companion, will also pause and wait to see what the reception will be like on planet Earth.

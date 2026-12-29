@@ -1356,10 +1356,10 @@ Evil and has never lived?
 Yes, yes, but on Earth here we have saints and we've got sinners and we've got serial murderers, so why mightn't we not have a similar dispersal of interesting human, former human types on the other side?
 
 [01:49:00] Brendan Cook:  
-Well, you know, we have run into some very, I guess you would call them evil ghosts. They haven't actually come out and hurt us, but I mean, just things that we've got on the tape. And-
+Well, you know, we have run into some very, I guess you would call them evil ghosts. They haven't actually come out and hurt us, but I mean, just things that we've got on the tape. You know-
 
 [01:49:11] Barbara McBeath:  
-Physically experienced.
+And physically experienced.
 
 [01:49:13] Brendan Cook:  
 Yeah, I mean, I've been physically slapped and things like that.

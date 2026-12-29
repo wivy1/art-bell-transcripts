@@ -939,10 +939,10 @@ Well, they get made after a lot of very heated arguments and name calling goes o
 Even name calling?
 
 [01:03:40] John Dvorak:  
-It gets personal. Oh yes, really personal.
+It gets personal. Oh yes, it really gets personal.
 
-[01:03:43] Art Bell:  
-You mean scientists actually fight with each other?
+[01:03:42] Art Bell:  
+Really? You mean scientists actually fight with each other?
 
 [01:03:47] John Dvorak:  
 Well, I'll tell you, scientific research is a contact sport.

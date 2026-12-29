@@ -62,10 +62,16 @@ To Sue a Planet.
 What was the name of that movie about the country, the little that roared?
 
 [00:04:09] Art Bell:  
-Yeah, The Mouse That Roared.
+Yeah, yeah, that, the, the, the-
 
-[00:04:12] Peter Gersten:  
-The Mouse That Roared. That's right. To Sue a Planet, then I can get aid from a planet, possibly to fund CAUS. That's what I need. It's been a very, very frustrating day.
+[00:04:11] Peter Gersten:  
+The Mouse That Roared.
+
+[00:04:12] Art Bell:  
+Mouse That Roared, that's right.
+
+[00:04:13] Peter Gersten:  
+To sue a planet, then I can get aid from a planet, possibly to fund CAUS. That's what I need. It's been a very, very frustrating day.
 
 [00:04:24] Art Bell:  
 Has it?

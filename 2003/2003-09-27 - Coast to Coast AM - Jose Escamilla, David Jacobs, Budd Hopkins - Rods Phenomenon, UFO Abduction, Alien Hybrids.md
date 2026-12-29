@@ -626,7 +626,13 @@ There were there were many people who were in a procession of cars,
 Exactly.
 
 [01:12:23] Budd Hopkins:  
-Who were diplomatic people from different countries, even and UN personnel and so forth. Yep. And all of them, the cars were stopped, and almost as if this was a built-in audience. And the abduction only took place when the cars were all stopped, their engines killed, electrical systems, and then at that point the lights were turned on and the show took place. The woman floated out as if the aliens were for the first time saying, "Look what we can do." But the main thing about this invisibility issue, as Dave just said, it doesn't make any difference. And I have to take my hat off to Dave, who was the first one to present the invisibility issue as a given aspect of abductions. But I have had I've looked into abductions that took place in Tokyo, in Chicago, in Rome, in Paris, in London. I mean, you cannot imagine. And I have abductions. I hear about an abduction and look into it in New York that occurs in New York City probably once a month at this point.
+Who were diplomatic people from different countries, even and UN personnel and so forth.
+
+[01:12:29] Art Bell:  
+Yep.
+
+[01:12:30] Budd Hopkins:  
+And all of them, the cars were stopped, and almost as if this was a built-in audience. And the abduction only took place when the cars were all stopped, their engines killed, electrical systems, and then at that point the lights were turned on and the show took place. The woman floated out as if the aliens were for the first time saying, "Look what we can do." But the main thing about this invisibility issue, as Dave just said, it doesn't make any difference. And I have to take my hat off to Dave, who was the first one to present the invisibility issue as a given aspect of abductions. But I have had I've looked into abductions that took place in Tokyo, in Chicago, in Rome, in Paris, in London. I mean, you cannot imagine. And I have abductions. I hear about an abduction and look into it in New York that occurs in New York City probably once a month at this point.
 
 [01:13:26] Art Bell:  
 I get these little computer messages as I go, and Darren in Decatur, Illinois says, "Hey, I think the sickly and irradiated greys are us humans from a future gone wrong, trying to fix the situation without ruining themselves. Thus, the hybrids, time travel, art-that's how the aliens got here. Possibility? Question mark."
@@ -1150,7 +1156,13 @@ Because if our entire way of life and thinking and living is threatened, you kno
 But there's another more subtle side, Art, and the subtle side is it's completely crazy. And that's the side that they all go for, and in their minds, you know, that's the right side. And when you take a look at this from the outside, it certainly seems like the right side. What I've been saying for the past hour is, is, is to any you know logical person who doesn't know anything about the subject is is completely insane. And I'm exquisitely aware of that. But I do think that the government takes its cues primarily from the scientific community, and I can absolutely guarantee you that the scientific community is resolutely hostile to this subject. It doesn't take a neutral stance. It doesn't take a stance of, "Oh, that's interesting, let's learn more about it." It takes a stance of this is just completely nuts, and we will not look at it, study it ever.
 
 [02:02:11] Art Bell:  
-Well, certainly publicly, you're correct. That stance they take. I wonder though, you know, there's so many levels of government and secrecy that we don't know about. That's true. Maybe at some level they don't laugh so hard. Maybe at some level they're really, real, they really are studying this and concerned about it and trying to figure out how to fight it.
+Well, certainly publicly, you're correct. That stance they take. I wonder though, you know, there's so many levels of government and secrecy that we don't know about. And-
+
+[02:02:24] David Jacobs:  
+That's true.
+
+[02:02:25] Art Bell:  
+Maybe at some level they don't laugh so hard. Maybe at some level they're really, real, they really are studying this and concerned about it and trying to figure out how to fight it.
 
 [02:02:32] David Jacobs:  
 Well, all I can say is I just hope that that's the case. I really hope that that's the case because somebody's got to be doing it. I mean, it's not up to Budd Hopkins and me and a few other people around the country who do this. Somebody somebody else has got to be doing this too, and I hope you're right.
@@ -1327,7 +1339,13 @@ Well, I, to tell you the truth, I think it is, and it's the reason is I think it
 Oh, I'm so glad you said that because another person fast blasted: "Look, Art, as these hybrids get older, as they mature, some of them are going to get ill. Some of them, for various reasons, are going to go to a doctor. Aren't doctors going to begin to notice a physical change that they can't explain?"
 
 [02:21:25] David Jacobs:  
-Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and I've had these things, and I've had more complex events happen with hybrids as well, but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
+Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C.
+
+[02:22:13] Art Bell:  
+Yes.
+
+[02:22:13] David Jacobs:  
+And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and I've had these things, and I've had more complex events happen with hybrids as well, but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
 
 [02:22:55] Art Bell:  
 I wonder if there's any kind of difference or development in the medical community that's been observed, but not necessarily reported on, or anything like that.
@@ -1744,7 +1762,13 @@ I wanted to get them to stop abducting me. I wanted to get them to stop abductin
 So yeah, you said in the beginning, and certainly it was underscored by Dr. Jacobs and Budd Hopkins that this occurs in families. People need to understand this. You may not be one of them, but it's occurring in generation after generation after generation. So, how did she help you? Did she get them stopped? And if so, through what method?
 
 [02:44:27] Caller 2 (Mary):  
-We we she wasn't able to get them stopped. Yeah. And she became fearful. So she quit seeing patients in general and went on sabbaticals.
+We we she wasn't able to get them stopped.
+
+[02:44:32] Art Bell:  
+Yeah.
+
+[02:44:33] Caller 2 (Mary):  
+And she she became fearful. So she quit seeing patients in general and went on sabbaticals.
 
 [02:44:42] Art Bell:  
 Really.

@@ -302,7 +302,13 @@ Thank you, Art.
 Yeah, take care. May the force be with you all. Because it's probably real. West of the Rockies, you're on the air. Hello.
 
 [00:37:48] Caller 6 (Jay):  
-Yeah. Hi, Art. My name is Jay. I've done some study in this field before, as far as the differential goes. Yes. Actually, had a patent attorney do some research.
+Yeah. Hi, Art. My name is Jay. I've done some study in this field before, as far as the differential goes.
+
+[00:37:54] Art Bell:  
+Yes. Uh-huh.
+
+[00:37:55] Caller 6 (Jay):  
+Actually had a patent attorney do some research.
 
 [00:37:57] Art Bell:  
 Oh.
@@ -818,7 +824,19 @@ This is called quantum entanglement. Okay. Now some people have claimed that we 
 Well, I suppose if it were fully understood and mastered, that would be a logical supposition, wouldn't it?
 
 [01:18:54] Michio Kaku:  
-Right. And just a few months ago, it was announced that scientists have been able to teleport a little bit of laser light this way. Exactly. Okay. A few years ago, they announced that they were able to teleport one photon, one particle of light. Now they can do it with several particles of light. Okay. And some people are saying, "Well, gee, when do I get beamed up by Scotty?" Right. Well, remember, we're talking about individual particles. We're talking about individual electrons and individual photons. Right. A human being is quite big. We're about I don't know, 10²⁵ atoms. That's how much it takes to make a human being. That's one with 25 zeros after it. That's a lot of atoms.
+Right. And just a few months ago, it was announced that scientists have been able to teleport a little bit of laser light this way.
+
+[01:19:01] Art Bell:  
+Exactly.
+
+[01:19:02] Michio Kaku:  
+Okay.
+
+[01:19:02] Art Bell:  
+Yeah.
+
+[01:19:03] Michio Kaku:  
+A few years ago, they announced that they were able to teleport one photon, one particle of light. Now they can do it with several particles of light. Okay. And some people are saying, "Well, gee, when do I get beamed up by Scotty?" Right. Well, remember, we're talking about individual particles. We're talking about individual electrons and individual photons. Right. A human being is quite big. We're about I don't know, 10²⁵ atoms. That's how much it takes to make a human being. That's one with 25 zeros after it. That's a lot of atoms.
 
 [01:19:35] Art Bell:  
 A lot of atoms.
@@ -878,7 +896,13 @@ It has lots of bells and whistles now. People were saying, "Well, you should hav
 You know, you should have giant black holes you can click on to take you to different areas.
 
 [01:21:25] Michio Kaku:  
-In fact, you know that's where hypertext and hyperlinks comes from. Hyperlinks, right? Yes, they understood the concept of hyperspace, so they use that concept from physics into the web, and the same thing with virtual reality. That also comes from physics. Virtual means this never never land of quantum nothingness, and that's where the word virtual comes from. And so these terms on the web were created by physicists because, of course, we created the web. You know, the web is our baby, and so the whole concept of hypertext.
+In fact, you know that's where hypertext and hyperlinks comes from. The people who invented the term,
+
+[01:21:31] Art Bell:  
+Hyperlinks, right. Yes.
+
+[01:21:32] Michio Kaku:  
+They understood the concept of hyperspace, so they use that concept from physics into the web, and the same thing with virtual reality. That also comes from physics. Virtual means this never never land of quantum nothingness, and that's where the word virtual comes from. And so these terms on the web were created by physicists because, of course, we created the web. You know, the web is our baby, and so the whole concept of hypertext.
 
 [01:21:57] Art Bell:  
 Gosh, I thought it was Al Gore.
@@ -1208,7 +1232,19 @@ Well, I think we're playing poker. Okay.
 Do we have any? I mean, we're in the game. Do we have any choice?
 
 [01:41:58] Michio Kaku:  
-Well, we have a royal flush. The royal flush is, of course, go in and take them out. Okay. Yeah. However, as was told to me when I was a grunt in the United States Army, you get the royal flush and you pay a price for it because you don't know what the enemy is going to do. He may go for hand-to-hand combat in the cities, which is his ace in the hole, right? Sure. City warfare.
+Well, we have a royal flush. The royal flush is, of course, go in and take them out. Okay.
+
+[01:42:02] Art Bell:  
+Yeah.
+
+[01:42:02] Michio Kaku:  
+However, as was told to me when I was a grunt in the United States Army, you get the royal flush and you pay a price for it because you don't know what the enemy is going to do. He may go for hand-to-hand combat in the cities, which is his ace in the hole, right?
+
+[01:42:16] Art Bell:  
+Sure.
+
+[01:42:16] Michio Kaku:  
+City warfare.
 
 [01:42:17] Art Bell:  
 Sure.
@@ -1454,7 +1490,13 @@ Viruses dock onto cells to infect the cells. What happened was about 500 years a
 Wow!
 
 [02:00:13] Michio Kaku:  
-Now it turns out the docking site for the Black Plague is the same we think as a docking site for HIV. Oh! So accidentally, it's given 1% of European people total immunity to HIV because their ancestors hundreds of years ago suffered a calamity called the Black Plague.
+Now it turns out the docking site for the Black Plague is the same we think as a docking site for HIV.
+
+[02:00:20] Art Bell:  
+Oh!
+
+[02:00:20] Michio Kaku:  
+So accidentally, it's given 1% of European people total immunity to HIV because their ancestors hundreds of years ago suffered a calamity called the Black Plague.
 
 [02:00:33] Art Bell:  
 Well, all right. Then obviously there's research going on to try and find out how to confer this immunity and make it widespread to fight.

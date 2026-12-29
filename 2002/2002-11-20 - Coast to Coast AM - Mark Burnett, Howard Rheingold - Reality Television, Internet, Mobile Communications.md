@@ -95,7 +95,7 @@ Very, very reliable testing. Takes seven hours.
 And what does it test?
 
 [00:11:04] Mark Burnett:  
-It tests personality and truthfulness, sticking to it, logic, and integrity. And from following that, then when they had in person, psychologists interview them for hours on end. So by the time someone gets to having a chance to be on the show, really mentally in their mental health at least, cleared them as well as of course their background shape.
+It tests personality and truthfulness, sticking to it, logic, and integrity. And from following that, then when they had in person, psychologists interview them for hours on end. So by the time someone gets to having a chance to be on the show, really mentally in their mental health at least, cleared them as well as of course their background check.
 
 [00:11:30] Art Bell:  
 But Mark, in some cases, for example, don't you want? I don't know, insincere people, even liars, manipulators, people to really light sparks.
@@ -2082,7 +2082,13 @@ I'll do my best.
 Are you totally comfortable with submitting yourself to the information technology? And by that, I mean, would you be willing to put yourself in a position, or have you, Howard, where all your banking is done online? Every penny that you use, going, coming, whatever, you manage it all over your PC. You don't have a banker, you don't have a teller, you don't get a slip of paper. You just do it all on your PC. Do you have you put that much trust into the internet? A lot of people buy some things on the internet, but they don't put their life financially on the internet. Do you?
 
 [02:45:41] Howard Rheingold:  
-Yes, I do. And I'll tell you, there's one word: insurance. If your bank guarantees that they will cover any fraudulent transactions through your internet connection, then it's worth doing.
+Yes, I do.
+
+[02:45:43] Art Bell:  
+You do.
+
+[02:45:43] Howard Rheingold:  
+And I'll tell you, there's one word: insurance. If your bank guarantees that they will cover any fraudulent transactions through your internet connection, then it's worth doing.
 
 [02:45:59] Art Bell:  
 And your bank does that for you?

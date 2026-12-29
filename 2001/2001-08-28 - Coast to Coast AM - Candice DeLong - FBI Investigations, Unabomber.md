@@ -2156,10 +2156,22 @@ Black Widow.
 Yeah, generally when women are serial killers, it's for profit. You get you marry a rich guy, poison him. You know he looks like he died of a heart attack. Get his money. Marry another rich guy. Put you know. Or what we see these euthanasia serial killers, these nurses that kill people.
 
 [01:58:24] Art Bell:  
-But it can't just be for money because they do it again and again. So there's another there's some other element there, right?
+But it can't just be for money because they do it again and again. So there's another there's some other element there.
+
+[01:58:32] Candice DeLong:  
+Mm-hmm.
+
+[01:58:33] Art Bell:  
+Right?
 
 [01:58:33] Candice DeLong:  
-Yeah, yeah, but it's not a. There's no sexual component to it. There's no sadistic component to their personality. It's not like the Ted Bundy type of serial killings that we see. Well, stalking, the luring, the-
+Yeah, yeah, but it's not a. There's no sexual component to it. There's no sadistic component to their personality. It's not like the Ted Bundy type of serial killings that we see.
+
+[01:58:45] Art Bell:  
+Well-
+
+[01:58:45] Candice DeLong:  
+The stalking, the luring, the-
 
 [01:58:51] Art Bell:  
 How? What percentage of the time in serial killer cases is part of the crime or the gratification for the crime sexual?

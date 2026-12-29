@@ -238,10 +238,16 @@ I tend to believe, yes. I think so, and, and I, and even just a general business
 It does.
 
 [00:22:19] Jordan Maxwell:  
-But-
+But, but actually-
 
 [00:22:20] Art Bell:  
-Secret of the bell or something. And then I would even further speculate that somehow all of this world source-
+Secret of the bell or something.
+
+[00:22:21] Jordan Maxwell:  
+Well-
+
+[00:22:22] Art Bell:  
+And then, and then I would, I would even further speculate that somehow all of this world source-
 
 [00:22:30] Jordan Maxwell:  
 Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an overstate over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.

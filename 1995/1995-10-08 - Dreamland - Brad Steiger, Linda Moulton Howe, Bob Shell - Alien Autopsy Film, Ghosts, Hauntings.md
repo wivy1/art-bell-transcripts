@@ -312,13 +312,19 @@ I feel I had these things happen to me for specific reasons. The near-death expe
 Well, let's move to that. 11 years old, near death. How did that happen?
 
 [00:25:30] Brad Steiger:  
-That happened in a very severe farm accident, in which I mean the word was already out to prepare the funeral type of thing. That my father and my uncle decided they had nothing to lose. They were going to try to go all the way to Des Moines, where they heard there might be someone who could put - patch me together again.
+That happened in a very severe farm accident, in which I mean the word was already out to prepare the funeral type of thing. That my father and my uncle decided they had nothing to lose. They were going to try to go all the way to Des Moines, where they heard there might be someone who could put - patch me together again, because-
 
 [00:25:51] Art Bell:  
-What happened to you? Can you tell us?
+What, what, what happened to you? Can you tell us?
 
 [00:25:53] Brad Steiger:  
-It's extremely gory. I went through a piece of machinery that completely could have decapitated me, really scalped me, and crushed my skull.
+It's extremely gory. I went through a piece of machinery that completely could have decapitated me,
+
+[00:26:04] Art Bell:  
+Yeah.
+
+[00:26:04] Brad Steiger:  
+Really scalped me, and crushed my skull.
 
 [00:26:07] Art Bell:  
 Oh my God!
@@ -987,7 +993,7 @@ Yes.
 I.
 
 [01:14:38] Art Bell:  
-I'll leave it there. But but.
+I'll, I'll leave it there. But, but you-
 
 [01:14:39] Brad Steiger:  
 All I want to say is, every time I think there is nothing to this story, someone in whom I put a great deal of credence comes up with another piece, another piece of the jigsaw puzzle.
@@ -999,12 +1005,12 @@ So, in other words, something happened.
 Something happened, and whether people so identify with it, they become absorbed. Or
 
 [01:15:06] Art Bell:  
-All right, we've got to hold it there.
+All right, we've got to hold it there. Rest.
 
-[01:15:07] Brad Steiger:  
-Rest.
+[01:15:09] Brad Steiger:  
+I'll rest.
 
-[01:15:08] Art Bell:  
+[01:15:09] Art Bell:  
 We'll be back, and when we are, it's your turn.
 
 [01:15:33] Ross Mitchell (recording):  

@@ -125,7 +125,19 @@ What is yours?
 Other possibility is we're doing it. That because of what is on Mars, there has been a deliberate and consistent effort by the agencies to make it less than easy to take and send back good data from the planet Mars.
 
 [00:11:57] Art Bell:  
-But gee, Richard, that would mean that they- this agency is- okay. Agencies are sabotaging our other agencies.
+But gee, Richard, that would mean that they-
+
+[00:12:00] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:12:00] Art Bell:  
+This agency is sab-
+
+[00:12:03] Richard C. Hoagland:  
+The agencies, plural.
+
+[00:12:04] Art Bell:  
+Okay. Agencies are sabotaging our other agencies.
 
 [00:12:09] Richard C. Hoagland:  
 Why not?

@@ -152,7 +152,13 @@ But they asked this question. They asked this question. Can I tell a little more
 Okay.
 
 [00:16:29] Stan Tenen:  
-He's mentioned in the Talmud. He lived less than a century after the founder of Christianity, and that whole circle, so it's in the same period in the same cultural context. Actually, he is said to have gone, has done a special meditation. Now, first, let's ask ourselves: where would an Orthodox rabbi find a meditation that they would dare to do? Yes. Obviously, only looking into traditional texts, they weren't going to do something they made up themselves. There's a lot of teachings that you shouldn't do that.
+He's mentioned in the Talmud. He lived less than a century after the founder of Christianity, and that whole circle, so it's in the same period in the same cultural context. Actually, he is said to have gone, has done a special meditation. Now, first, let's ask ourselves: where would an Orthodox rabbi find a meditation that they would dare to do?
+
+[00:16:54] Art Bell:  
+Yes.
+
+[00:16:54] Stan Tenen:  
+Well, obviously, only looking into traditional texts, they weren't going to do something they made up themselves. There's a lot of teachings that you shouldn't do that.
 
 [00:17:00] Art Bell:  
 You bet.
@@ -605,7 +611,13 @@ But I don't know any saints. I'm not going to be a saint. But I do know I would 
 Yes.
 
 [01:21:18] Stan Tenen:  
-To the extent I'm aware of those possibilities, and I would also like the people I know to be able to grow and improve and enjoy their lives better. I mean, grow and improve doesn't mean that he who ends up with the most toys wins. Sure. It means that we all can share an enjoyable and fulfilling life together.
+To the extent I'm aware of those possibilities, and I would also like the people I know to be able to grow and improve and enjoy their lives better. I mean, grow and improve doesn't mean that he who ends up with the most toys wins.
+
+[01:21:30] Art Bell:  
+Sure.
+
+[01:21:30] Stan Tenen:  
+It means that we all can share an enjoyable and fulfilling life together.
 
 [01:21:34] Art Bell:  
 So again, encapsulated, those who have had NDEs or have experienced soul travel or some other form of meditation that gives them great insight or abilities, even abilities they come out of it able to prophesize or whatever, are in effect stumbling into it, bumbling into it. And what you have is you have discovered a woven ability to actually enter this state at will through codes in the Bible. That sums it up.
@@ -1247,7 +1259,13 @@ Yeah, you might want to remove it from the room or something.
 It's not in the room.
 
 [02:29:03] Caller 4 (Stephen):  
-Okay. I was just going to make a slight. I guess it's probably a major comparison. Most religions, when people are trying to find God, they're either in prayer, or if they can't find God, then they're asking for God, so their hands are outstretched. So it's fairly symbolic that it would come back to the hands themselves. Yes. And with regards to the pyramid, it's probably something that God had created and left there as a testament, and the Egyptians in their evolution and everything else probably moved into it at some point in time. And they'll probably find at some point in time that there will probably be a connection between Moses and the Pharaohs, and something to do with the golden calf that might actually be hidden somewhere in the Great Pyramid itself.
+Okay. I was just going to make a slight. I guess it's probably a major comparison. Most religions, when people are trying to find God, they're either in prayer, or if they can't find God, then they're asking for God, so their hands are outstretched. So it's fairly symbolic that it would come back to the hands themselves.
+
+[02:29:26] Stan Tenen:  
+Yes.
+
+[02:29:26] Caller 4 (Stephen):  
+And with regards to the pyramid, it's probably something that God had created and left there as a testament, and the Egyptians in their evolution and everything else probably moved into it at some point in time. And they'll probably find at some point in time that there will probably be a connection between Moses and the Pharaohs, and something to do with the golden calf that might actually be hidden somewhere in the Great Pyramid itself.
 
 [02:30:04] Stan Tenen:  
 Well, I know people hold beliefs like that, and everyone really has a right to their beliefs and to work through them. I'm trying not to pay a lot of attention to traditional teachings in at the word level. I've been trying to do, in spite of my personal beliefs, an analysis of the physics of what I see, and in the case of the Bible text, the sequences of letters. And so, I heard the story that you've just told us from others. I think that it's important that you work through what you believe to be true, but it's not something that I can focus on.

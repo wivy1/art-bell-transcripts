@@ -85,7 +85,13 @@ Really?
 Yes, sir.
 
 [00:16:24] Art Bell:  
-Well, now say no. What? No, do not tell us anything that gives away the plot.
+Well, now-
+
+[00:16:24] Caller 1 (Mark):  
+You want to say, um-
+
+[00:16:25] Art Bell:  
+No. What? No, do not tell us anything that gives away the plot.
 
 [00:16:29] Caller 1 (Mark):  
 Oh, of course not.
@@ -1764,10 +1770,10 @@ actually I think it's irrefutable. Ah, if you if you do it again and again and a
 It is absolutely irrefutable because, as I said, I thoroughly I put I put everything on everything that you say, everything that your guests say on your show. On tape. Everything to the test. But anyway, a couple of things give you some insight. A couple of you talking about what the president 50 years from now is going to apologize for.
 
 [01:46:25] Art Bell:  
-I mean, based on what we he apologized for yesterday. Sure. Yeah. Okay.
+I mean, based on what we he apologized for yesterday. Sure. Yeah.
 
 [01:46:30] Caller 21 (Ken):  
-Here, this is. I've talked to Captain Joyce Riley about four or five times. I've cross-examined her.
+Okay. Here, this is. I've talked to Captain Joyce Riley about four or five times. I've cross-examined her.
 
 [01:46:36] Art Bell:  
 Oh yes.
@@ -2409,7 +2415,13 @@ Okay.
 And some of the people in Washington D.C. there, and I guess Barbara Boxer worked around and said, "No, the fetus cannot be there." But how could she be a fetus at five and a half years old?
 
 [02:20:29] Art Bell:  
-Well, she's not a fetus at five. I know. So that's just stupid.
+Well, she's not a fetus at five and a half years old.
+
+[02:20:31] Caller 28:  
+I know.
+
+[02:20:31] Art Bell:  
+That's just stupid.
 
 [02:20:33] Caller 28:  
 I know.

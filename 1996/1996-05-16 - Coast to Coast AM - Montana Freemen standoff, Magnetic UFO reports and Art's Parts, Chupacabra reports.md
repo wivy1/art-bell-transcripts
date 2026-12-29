@@ -1467,7 +1467,19 @@ Oh right, right now the Federal Bureau of Investigation is not allowing such thi
 But don't you think that's kind of unfair? It's kind of keeping the listeners not telling us the whole picture.
 
 [01:40:14] Art Bell:  
-Well, maybe we don't have a right to have the whole picture. In other words, in other words, these guys have arrest warrants out, right? Oh yeah. If there was an arrest warrant, if there was an arrest warrant out for you, do you think that before that would be served, you had a right to stand there with the threat of gunfire and say, "Look, I want to talk to the press. Give me access to the press." Well, there's nothing that says they're going to do that or have to do that, right? Good point. Well, it is a point. I think it's a good one. Once you begin caving in to the demands of people who would use guns, you've had it. We'll be back.
+Well, maybe we don't have a right to have the whole picture. In other words, in other words, these guys have arrest warrants out, right?
+
+[01:40:24] Caller 23 (Russ):  
+Well, yeah, that's...
+
+[01:40:24] Art Bell:  
+If there was an arrest warrant, if there was an arrest warrant out for you, do you think that before that would be served, you had a right to stand there with the threat of gunfire and say, "Look, I want to talk to the press. Give me access to the press." Well, there's nothing that says they're going to do that or have to do that, right?
+
+[01:40:45] Caller 23 (Russ):  
+Good point.
+
+[01:40:46] Art Bell:  
+Well, it is a point. I think it's a good one. Once you begin caving in to the demands of people who would use guns, you've had it. We'll be back.
 
 [01:41:30] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2078,10 +2090,16 @@ Sounds like you're... Sounds like you're talking about Ross Perot.
 This is a... No, this is a harpy.
 
 [02:24:03] Art Bell:  
-Ah, harpy! It's the devil's imps. Yes. And
+Ah, harpy!
+
+[02:24:05] Caller 36:  
+It's the devil's imps.
+
+[02:24:06] Art Bell:  
+Yes, uh-huh.
 
 [02:24:07] Caller 36:  
-They were sent here to pester people and stuff. You know.
+And they were sent here to pester people and stuff. You know.
 
 [02:24:13] Art Bell:  
 Well, we feel very pestered. Thank you very much for the call. We certainly are at the least pestered. There's no question about that.

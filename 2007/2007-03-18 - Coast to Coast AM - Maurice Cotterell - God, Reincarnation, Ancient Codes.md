@@ -402,7 +402,13 @@ So, Maurice, your theory then embraces both creation and evolution without even 
 Absolutely. I mean, this is they're two sides of the same coin. We're talking about spirituality and science, and they can't be separated.
 
 [00:52:19] Art Bell:  
-I believe that. I'm with you there. And so you believe that - I once heard, Maurice, somebody describe God as a lonely entity who, in order to propagate himself, in essence blew himself up, which was the Big Bang.
+Mm-hmm. I believe that.
+
+[00:52:21] Maurice Cotterell:  
+And-
+
+[00:52:21] Art Bell:  
+I'm with you there. And so you believe that - I once heard, Maurice, somebody describe God as a lonely entity who, in order to propagate himself, in essence blew himself up, which was the Big Bang.
 
 [00:52:43] Maurice Cotterell:  
 He converted himself. He didn't necessarily. I don't think the scriptures don't suggest he was lonely. The scriptures suggest that God is good. God is love, and therefore the only thing better than God is more love. Sorry, the only thing better than love is more God, which is more love, and that God couldn't grow spontaneously and indigenously, and therefore he created a mechanism for more growth because more God is more good, which is more love, which makes sense. I don't think he's lonely because he's not. You know, his energy.

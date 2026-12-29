@@ -116,7 +116,13 @@ I really can't answer that. That's a sociological question.
 It is.
 
 [00:16:08] Phillip H. Krapf:  
-I just can't answer it. I really can't. If it happens, they'll cover it. If it doesn't, you know. But I really don't know. I can't answer it.
+I just can't answer it.
+
+[00:16:09] Art Bell:  
+Mm-hmm.
+
+[00:16:09] Phillip H. Krapf:  
+I really can't. If it happens, they'll cover it. If it doesn't, you know. But I really don't know. I can't answer it.
 
 [00:16:17] Art Bell:  
 Though you do live in Central California,
@@ -902,13 +908,19 @@ Yes.
 So then, you'd probably ask, "Why me?"
 
 [00:57:39] Phillip H. Krapf:  
-Eventually, I did. At the beginning, I asked. I think I asked. Well, what project? And they said basically they call this a POEI session, which I think is preparatory orientation education and indoctrination meeting.
+Eventually, I did. At the beginning, I asked. I think I asked. Well, what project? And they said-
+
+[00:57:48] Art Bell:  
+Right.
+
+[00:57:48] Phillip H. Krapf:  
+Basically they, basically they, basically they call this a POEI session, which I think is preparatory orientation education and indoctrination meeting.
 
 [00:58:02] Art Bell:  
-Say that slowly, please.
+Say that slowly, please. P O E, P O I E I?
 
-[00:58:05] Phillip H. Krapf:  
-P O E P O I E I. It's POEI. You know what? I forget the details of this. I actually have to. I remember the basic story of what really occurred, but some of the details I have to actually go back into the book to find the details myself because I forget a lot of it.
+[00:58:08] Phillip H. Krapf:  
+It's POEI. You know what? I forget the details of this. I actually have to. I remember the basic story of what really occurred, but some of the details I have to actually go back into the book to find the details myself because I forget a lot of it.
 
 [00:58:26] Art Bell:  
 Okay, give me the acronym.
@@ -1250,7 +1262,7 @@ You'd be surprised how much I lost contact with.
 In retirement.
 
 [01:23:02] Phillip H. Krapf:  
-Yes, I was basically just sitting here at my house in front of my computer, out in the garage with tools in the yard, I go actually weeks without having contact with any previous colleagues.
+Yes, I was basically just sitting here at my house in front of my computer, out in the garage with, with my tools, in the yard, I, I go, I go actually weeks without having contact with any previous colleagues.
 
 [01:23:27] Art Bell:  
 Fair enough. All right. This is truly an intriguing account I'm hearing. Just one question, and that is, you were told a great many things. Obviously, many of which you've already told us. I'm sure the complete account of which is in your book. How do you know that you were told the truth?

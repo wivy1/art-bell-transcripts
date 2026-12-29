@@ -2287,7 +2287,13 @@ How it's kind of a pinpoint, and then it opens up.
 Sure.
 
 [02:14:23] Caller 25 (Mike):  
-It's like that. Okay. Okay. Sure. And it starts at a small and opens up, and it's blurred around the edges.
+It's like that.
+
+[02:14:24] Art Bell:  
+Okay. Okay. Sure.
+
+[02:14:25] Caller 25 (Mike):  
+And it starts at a small and opens up, and it's blurred around the edges.
 
 [02:14:31] Art Bell:  
 Is it lighted, or is it of solid, you know, some sort of substance? Obvious substance.
@@ -2440,7 +2446,13 @@ Art, let's assume that Alexander Sitchin was correct.
 You mean Zecharia?
 
 [02:20:46] Caller 27 (Mark):  
-Oh, I'm so sorry, Zecharia. Yes. We were apparently perfectly happy monkeys or something,
+Oh, I'm so sorry, Zecharia.
+
+[02:20:48] Art Bell:  
+Yes.
+
+[02:20:50] Caller 27 (Mark):  
+We were apparently perfectly happy monkeys or something,
 
 [02:20:54] Art Bell:  
 And we were a bunch of gold diggers.

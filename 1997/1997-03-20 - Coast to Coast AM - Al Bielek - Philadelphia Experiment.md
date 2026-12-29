@@ -157,10 +157,16 @@ I know that there have been there's been talk lately, Al, of gravity emissions o
 Well, that particular one I hadn't heard, but I wouldn't doubt that that would be a consideration.
 
 [00:13:24] Art Bell:  
-That was an Associated Press story, believe me. Now, so in other words, at this point they had not begun to use rotating RF fields, which was used on the Eldridge, I believe.
+That was an Associated Press story, believe me. Now, so in other words, at this point they had not begun to use rotating RF fields, which was used on the Eldridge, I believe. Correct?
 
 [00:13:35] Al Bielek:  
-Correct. That's correct. No, they had not at this point yet come to that conclusion. But with the work which involved not only John von Neumann's understanding of some of the German mathematicians whom he understudied when he was in Germany before he came to the U.S., particularly the field effects and the idea of multiple realities and multiple universes, postulated by more than one mathematician, von Neumann took that work. He also later on took the work of Einstein and the unified field theory, which was first tentatively released in 1929, but then withdrawn when Lord Russell took a look at Einstein's work and said the world is not ready for this, I suggest you withdraw it. So Einstein did and said there were flaws in it. He had to correct. And according to the public word and the public knowledge, it was never reissued. Which is not true. It was reissued in about 1938, completed, and whatever corrections he might have made. But it is still classified as part of the, shall we say, the reservoir of knowledge which our government retains for its own use.
+That's correct.
+
+[00:13:36] Art Bell:  
+Okay.
+
+[00:13:36] Al Bielek:  
+No, they had not at this point yet come to that conclusion. But with the work which involved not only John von Neumann's understanding of some of the German mathematicians whom he understudied when he was in Germany before he came to the U.S., particularly the field effects and the idea of multiple realities and multiple universes, postulated by more than one mathematician, von Neumann took that work. He also later on took the work of Einstein and the unified field theory, which was first tentatively released in 1929, but then withdrawn when Lord Russell took a look at Einstein's work and said the world is not ready for this, I suggest you withdraw it. So Einstein did and said there were flaws in it. He had to correct. And according to the public word and the public knowledge, it was never reissued. Which is not true. It was reissued in about 1938, completed, and whatever corrections he might have made. But it is still classified as part of the, shall we say, the reservoir of knowledge which our government retains for its own use.
 
 [00:14:44] Art Bell:  
 How much success, Al, did they have in the lab during those early years using electric, magnetic, and gravity fields? Did they have any success?
@@ -1099,7 +1105,13 @@ That's right. And of course, they could not raise it on radio. They attempted to
 Four hours, four hours, and it with the same kind of flash, and then
 
 [01:15:30] Al Bielek:  
-No, there was no flash on its return. Just it faded back into view. My God! And there it was.
+No, there was no flash on its return. Just it faded back into view.
+
+[01:15:35] Art Bell:  
+My God!
+
+[01:15:35] Al Bielek:  
+And there it was.
 
 [01:15:37] Art Bell:  
 All right. Now let's go back to you in the control room. You start throwing the switches, and what happened to you, Al?
@@ -1426,7 +1438,13 @@ All right. So for some reason, though, it had to be you that went back. So, so
 Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because-
 
 [01:33:10] Art Bell:  
-Okay, can I can I stop you? Please let me stop you. Yeah. You went by that too fast. They sent you back to the Eldridge. Obviously, you had to be able to get a look at some of what they had in 1983, equipment-wise, to be able to accomplish that. What did you see?
+Okay, can I can I stop you? Please let me stop you.
+
+[01:33:13] Al Bielek:  
+Yeah.
+
+[01:33:13] Art Bell:  
+You went by that too fast. They sent you back to the Eldridge. Obviously, you had to be able to get a look at some of what they had in 1983, equipment-wise, to be able to accomplish that. What did you see?
 
 [01:33:27] Al Bielek:  
 What did we see?

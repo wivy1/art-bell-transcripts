@@ -518,10 +518,7 @@ So no heaven, no hell.
 No heaven, no hell.
 
 [00:54:23] Art Bell:  
-Okay.
-
-[00:54:24] Art Bell:  
-Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a more kindly way than it does those of other skin colors?
+Okay. Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a more kindly way than it does those of other skin colors?
 
 [00:54:43] William Pierce:  
 And now you're making God anthropomorphic-

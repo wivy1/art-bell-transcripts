@@ -1085,7 +1085,19 @@ But it has a little different twist. Well, Saturday morning, Sunday morning, and
 Yes.
 
 [01:26:29] Caller 17 (Nick):  
-My friend and I were talking on 10 meters. Okay. And we were ground wave, and we started to get some old bubbling or bubbling in our communications between us. Yes. We finally got to the point where neither one of us could understand one another at all, and we're less than 40 miles apart.
+My friend and I were talking on 10 meters.
+
+[01:26:32] Art Bell:  
+Okay.
+
+[01:26:33] Caller 17 (Nick):  
+And we were ground wave, and we started to get some, oh, bubbling or burbling in our communications between us.
+
+[01:26:43] Art Bell:  
+Yes.
+
+[01:26:44] Caller 17 (Nick):  
+We finally got to the point where neither one of us could understand one another at all, and we're less than 40 miles apart.
 
 [01:26:51] Art Bell:  
 Interesting.
@@ -1508,7 +1520,13 @@ And I just I thought you know okay, I live in Canada. Our markets are very simil
 What? By the way, as a matter of curiosity, Canada is one I didn't follow when we had the trouble the other day here in the U.S. and worldwide, actually. What occurred in Canada?
 
 [02:07:43] Caller 23 (Scott):  
-Well, the Toronto crash too, not as bad, and it came back. We came back pretty well today as well. You got to understand, Canada. We've actually have a pretty good economy right now. We've actually got a balanced budget in Canada. We actually have a surplus predicted for the next quarter. Really? First time in over 20 years.
+Well, the Toronto crash too, not as bad, and it came back. We came back pretty well today as well. You got to understand, Canada. We've actually have a pretty good economy right now. We've actually got a balanced budget in Canada. We actually have a surplus predicted for the next quarter.
+
+[02:08:01] Art Bell:  
+Really?
+
+[02:08:01] Caller 23 (Scott):  
+First time in over 20 years.
 
 [02:08:02] Art Bell:  
 I had heard that there were great difficulties with the Canadian budget because of your health care system.
@@ -1871,7 +1889,19 @@ Can you imagine?
 Yeah, and that's why it will never happen. For that reason. That's a panic, I guess, that would set out.
 
 [02:36:19] Art Bell:  
-Oh, I don't know. I think that it would cause a great change. I'm not sure it would create a panic. To realize that there is a creator. It might modify a little behavior out there. Sure. Healthy. Exactly. Or imagine the opposite. Again, referring to Patsy or Harlot. Suppose instead of technologically proving there is God, we first are able to technologically prove there really is a devil. Right. Now you're talking about some really serious behavior modification.
+Oh, I don't know. I think that it would cause a great change. I'm not sure it would create a panic. To realize that there is a creator. It might modify a little behavior out there.
+
+[02:36:35] Caller 29 (Chris):  
+Sure. Healthy.
+
+[02:36:39] Art Bell:  
+Exactly. Or imagine the opposite. Again, referring to Patsy or Harlot. Suppose instead of technologically proving there is God, we first are able to technologically prove there really is a devil.
+
+[02:36:55] Caller 29 (Chris):  
+Right.
+
+[02:36:55] Art Bell:  
+Now you're talking about some really serious behavior modification.
 
 [02:36:59] Caller 29 (Chris):  
 I'm somewhat like yourself. I'm in the middle ground. I'm not going to say yes this way or no that way.
@@ -2618,7 +2648,19 @@ Was it similar to this or?
 Yes. And after you've seen Prophecy, call me back.
 
 [03:16:29] Caller 37:  
-All right. Also, like in the Apocrypha, there's this thing that says the four beasts or four kings who rise out of the earth, and that one is diverse and different than the other three. Yes. And he'll rise and subdue the other three. Yes. Do you think there could be something to this as an explanation of like the Garden of Eden, that this rebirth of the world, or whatever, is really in the hearts and minds of man?
+All right. Also, like in the Apocrypha, there's this thing that says the four beasts or four kings who rise out of the earth, and that one is diverse and different than the other three.
+
+[03:16:38] Art Bell:  
+Yes.
+
+[03:16:38] Caller 37:  
+And he'll rise and subdue the other three.
+
+[03:16:41] Art Bell:  
+Yes.
+
+[03:16:41] Caller 37:  
+Do you think there could be something to this as an explanation of like the Garden of Eden, that this rebirth of the world, or whatever, is really in the hearts and minds of man?
 
 [03:16:51] Art Bell:  
 You are asking me a question I cannot possibly answer.

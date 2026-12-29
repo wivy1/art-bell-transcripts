@@ -224,7 +224,13 @@ No, I mean what you did. I mean what it does for morale. I mean you just can't b
 Yeah, I believe it, and it was important to me to help out. My whole generation was involved in one way or another, you know, either running off to Canada to hide, or being drafted, or joining up.
 
 [00:16:46] Art Bell:  
-One of the above. Yeah, that's right. There was no middle ground. Then was there? It was a very different time, wasn't it?
+One of the above. Yeah, that's right. There was no middle ground then, was there?
+
+[00:16:50] Nancy Sinatra:  
+Mm-hmm.
+
+[00:16:50] Art Bell:  
+It was a very different time, wasn't it?
 
 [00:16:52] Nancy Sinatra:  
 It was horrendous, just awful. And that scoreboard on TV every night.
@@ -827,7 +833,13 @@ Hmm.
 And it could be really lethal. And they still don't know what's causing it. It's really something.
 
 [01:17:45] Art Bell:  
-Mm-hmm. Well, as I sort of tick through your list here, weather, plagues, mysterious and untreatable diseases. We've even got new insects that are beginning to appear, predator type insects. I mean, gee, earthquakes. Gosh, earthquakes! We're having lots of those. Volcanic activity, a lot of rumbling going on right now. Famines, warfare, and rumors of war. And then there's what happened in New York, and the war in Afghanistan. And I don't know that we're missing anything on the list here, are we? Not much. What does the end of history mean, Hal?
+Mm-hmm. Well, as I sort of tick through your list here, weather, plagues, mysterious and untreatable diseases. We've even got new insects that are beginning to appear, predator type insects. I mean, gee, earthquakes. Gosh, earthquakes! We're having lots of those. Volcanic activity, a lot of rumbling going on right now. Famines, warfare, and rumors of war. And then there's what happened in New York, and the war in Afghanistan. And I don't know that we're missing anything on the list here, are we?
+
+[01:18:17] Hal Lindsey:  
+Not much.
+
+[01:18:17] Art Bell:  
+Mm-hmm. What does the end of history... What does the end of history mean, Hal?
 
 [01:18:20] Hal Lindsey:  
 Well, it's the end of history as we know it. There, you know, the real, what I call the most important signs that the Bible predicts will come together in concert with each other just before all of this comes to a climax. It all starts with Israel. It starts with that as the key. Nothing was no prophetic sign was really relevant until the dispersed people of Israel, who've been scattered for almost 2,000 years,
@@ -1007,7 +1019,13 @@ That is correct.
 That was in that area.
 
 [01:50:42] Art Bell:  
-And the scientists, by the way, looking at Larsen C, which would be the next one in line, are saying it doesn't look very stable at all, Hal. Wow. Another sign. We'll be back in a moment. Stay right there. My guest is Hal Lindsey. He's a brilliant man, and I think you ought to listen to them. The signs are all there, and they are quickening. Everything's moving a little faster and faster, isn't it? Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
+And the scientists, by the way, looking at Larsen C, which would be the next one in line, are saying it doesn't look very stable at all, Hal.
+
+[01:50:51] Hal Lindsey:  
+Wow.
+
+[01:50:51] Art Bell:  
+Another sign. We'll be back in a moment. Stay right there. My guest is Hal Lindsey. He's a brilliant man, and I think you ought to listen to them. The signs are all there, and they are quickening. Everything's moving a little faster and faster, isn't it? Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [01:53:59] Jason Walker:  
 Network News. I'm Jason Walker. Crews are getting the lights back on now in Jacksonville, Florida, following a massive power outage. Tom Francis from Jacksonville Fire and Rescue says it was the result of a series of rather unusual circumstances. It began Monday afternoon with tree branches becoming entangled in power lines.
@@ -1046,7 +1064,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 I am not a religious person. I like to think of myself as a spiritual person. That probably makes me sound, you know, New Agey or something. But I'm not a deeply religious person. Nevertheless, I'm pragmatic, and I can see the signs. They're everywhere. They're all around us. They're increasing in frequency, and they are as listed the signs. And so, whether you're religious or not, in my case, the answer is not. It sure looks like it to me. I mean, when you look at the list, and you look at the world, and look at the list, and look at the world. It's kind of obvious. Lot of my biblical knowledge of what is to come comes from movies rather than the Bible, and I remember a movie called The Seventh Sign. And in The Seventh Sign, it was the end. I mean, they, you know, these seals were beginning to be broken open, and I've got the Hollywood version of that. What can you tell me about the seals, Hal?
 
 [02:06:33] Hal Lindsey:  
-Yeah, well, the seals. It's a picture of a scroll, and in ancient times they would have, like, you'd have judgments written a column on a scroll, and then after each one you would have a wax seal that would be affixed. Okay. And so when you would open the scroll and begin to read those judgments, you'd have to unroll to the point where there was a wax seal. You'd read that part, then you would break the next seal and read the next part. And that's the imagery that is part of the first stage of judgments in the Book of Revelation. There are actually three series of judgments. Seven, there are seven judgments in each of the three, and the first is the judgment of the seals, where these are broken and unravelled, and they begin to read off the judgments they're coming upon man. You know, incidentally, I checked with my statistician while we were going through this last break, Mark Morales, and you know, we say that all of these signs Jesus predicted were going to go through like birth pangs, increase in frequency and intensity. Yes. At the beginning of the 20th century, the average number of killer quakes was between two and six in each decade, all the way up to the 1950s.
+Yeah, well, the seals. It's a picture of a scroll, and in ancient times they would have, like, you'd have judgments written a column on a scroll, and then after each one you would have a wax seal that would be affixed. Okay. And so when you would open the scroll and begin to read those judgments, you'd have to unroll to the point where there was a wax seal. You'd read that part, then you would break the next seal and read the next part. And that's the imagery that is part of the first stage of judgments in the Book of Revelation. There are actually three series of judgments. Seven, there are seven judgments in each of the three, and the first is the judgment of the seals, where these are broken and unravelled, and they begin to read off the judgments they're coming upon man. You know, incidentally, I checked with my statistician while we were going through this last break, Mark Morales, and you know, we say that all of these signs Jesus predicted were going to go through like birth pangs, increase in frequency and intensity.
+
+[02:07:59] Art Bell:  
+Yes.
+
+[02:08:00] Hal Lindsey:  
+At the beginning of the 20th century, the average number of killer quakes was between two and six in each decade, all the way up to the 1950s.
 
 [02:08:13] Art Bell:  
 Defined as eight quakes or better, or
@@ -1271,7 +1295,25 @@ You have to wonder how it could unwind. Could you ultimately be wrong about, for
 Well, I think what that will, I think it will do that, but I think what will happen is that it will produce such a horrific effect that the world will be terrified and say, at all costs, we've got to solve this Muslim-Israeli problem. And that's when the Antichrist will step in and seemingly produce a solution to it.
 
 [02:23:13] Art Bell:  
-And that's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point, because he'll be a real popular guy for a while, right? Well, isn't that the way it's written? Yeah. Oh, we'll be right back. We're at the bottom of the hour. Hal Lindsey is my guest. You better listen to him. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
+And that's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point.
+
+[02:23:26] Hal Lindsey:  
+Well...
+
+[02:23:26] Art Bell:  
+Because he'll be a real popular guy for a while, right?
+
+[02:23:29] Hal Lindsey:  
+Well...
+
+[02:23:29] Art Bell:  
+Isn't that the way it's written?
+
+[02:23:31] Hal Lindsey:  
+Yeah.
+
+[02:23:32] Art Bell:  
+Oh, we'll be right back. We're at the bottom of the hour. Hal Lindsey is my guest. You better listen to him. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:29:15] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -2129,7 +2171,13 @@ Listen, dear, I hate to do it, but I've got to cut you off. We're running woeful
 No, it's not 24. It's I'm sorry. It's 9 to 5 West Coast time.
 
 [03:50:24] Art Bell:  
-9 to 5. It's 1-800-TITUS-35. That's right. It's 1-800-T-I-T-U-S-35. Or put another way, 1-800-848-8735. That's 1-800-848-8735.
+9 to 5. It's 1-800-TITUS-35.
+
+[03:50:28] Hal Lindsey:  
+That's right.
+
+[03:50:28] Art Bell:  
+That's 1-800-T-I-T-U-S-35. Or put another way, 1-800-848-8735. That's 1-800-848-8735.
 
 [03:50:37] Hal Lindsey:  
 And they can order it through the website, by the way.

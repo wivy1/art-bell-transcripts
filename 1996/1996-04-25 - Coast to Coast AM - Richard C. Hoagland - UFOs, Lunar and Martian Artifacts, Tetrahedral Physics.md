@@ -1255,14 +1255,18 @@ No, when?
 Three days after our press conference, I rest my case.
 
 [01:25:47] Art Bell:  
-Well, look, if what is on the moon that you suggest is there, we could be wrong
+Well, look, if what is on the moon that you suggest is there-
 
-[01:25:55] Richard C. Hoagland:  
-And I could be right.
+[01:25:53] Richard C. Hoagland:  
+And Carl Sagan is now saying that he could be wrong and I could be right.
 
-[01:25:56] Art Bell:  
-I know, but this is all following a set of events.
+[01:25:55] Art Bell:  
+Yeah, I know. I know, but-
 
+[01:25:57] Richard C. Hoagland:  
+This is all following a set of events.
+
+[01:26:00] Art Bell:  
 Let's assume that what you're saying is correct.
 
 [01:26:03] Richard C. Hoagland:  

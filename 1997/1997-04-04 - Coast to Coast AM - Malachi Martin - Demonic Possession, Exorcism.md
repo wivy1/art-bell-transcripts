@@ -2018,7 +2018,13 @@ Yeah. Oh yes, oh yes. So we will, we will know.
 We will because you see, there's this abiding thing. If the grace of Jesus, our Lord, is with us, He will tell us. He won't use words. We will know in our souls. We will know.
 
 [02:40:47] Art Bell:  
-I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has dropped dramatically. However, dramatically. However, attendance at some of the more radical belief churches has gone up.
+I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has dropped dramatically. However-
+
+[02:40:59] Malachi Martin:  
+Dramatically.
+
+[02:41:00] Art Bell:  
+However, attendance at some of the more radical belief churches has gone up.
 
 [02:41:11] Malachi Martin:  
 Yes, it has. It has. There's an in-gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listening. My own churchyard, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.
@@ -3353,7 +3359,19 @@ I am certain too. Is this is this? is this something that man? I mean, is there 
 Well, I'll tell you the my immediate answer. I haven't really considered it deeply, but I've given a certain amount of consideration. It's this: if I can get cloning another human being without violating the rules of morality, then in principle, I cannot see what's against this. It's like once upon a time, for instance, in the 19th century, when people proposed lessening the pains of travail in birth, they were told brusquely by the fundamentalists, hey, is she supposed to bring forth her children in pain?
 
 [03:24:49] Art Bell:  
-But is not the purpose of sex reproduction? And if reproduction is ultimately achieved without the sex act,
+But is not the purpose of sex-
+
+[03:24:54] Malachi Martin:  
+Yes.
+
+[03:24:54] Art Bell:  
+Reproduction? And-
+
+[03:24:56] Malachi Martin:  
+Of course.
+
+[03:24:57] Art Bell:  
+If reproduction is ultimately achieved without the sex act,
 
 [03:25:01] Malachi Martin:  
 Yes, I know, I know, I see all the difficulties, and of course, you, we come to the state that it must be regulated by teaching, by moral teaching. It won't be, just as in vitro fertilization is not.

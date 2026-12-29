@@ -2195,10 +2195,10 @@ Well, it must have been an Art Bell impersonator.
 Yeah, it must have been because it sure as hell wasn't me. I read the Bible when I was young, and I've read it several times since.
 
 [01:58:15] Caller 28:  
-Well, what did I hear then? I know
+Well, what did I hear then? I know I heard-
 
 [01:58:16] Art Bell:  
-I. I don't know! Anything else?
+I don't know! Anything else?
 
 [01:58:21] Caller 28:  
 No, I guess that's it. Thank you.

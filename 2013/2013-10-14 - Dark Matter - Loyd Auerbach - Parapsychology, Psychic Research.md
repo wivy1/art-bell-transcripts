@@ -997,7 +997,13 @@ Are you a? You're not a strictly. You mentioned you're Jewish.
 I have a background.
 
 [01:27:27] Art Bell:  
-Yeah, but you're not participating in organized religion on a regular basis, right?
+Yeah, but you're not participating-
+
+[01:27:30] Loyd Auerbach:  
+No.
+
+[01:27:30] Art Bell:  
+In organized religion on a regular basis, right?
 
 [01:27:33] Loyd Auerbach:  
 No, and on. I mean, even though I'm very, it's very flip to say this, but I think the closest I could say is I'm a Jedi. Because I that's I kind of I don't believe in a guy up on high anything you know, super intelligent that's pulling more strings. But I do believe there's something that connects us all. That there's definitely something that connects us.

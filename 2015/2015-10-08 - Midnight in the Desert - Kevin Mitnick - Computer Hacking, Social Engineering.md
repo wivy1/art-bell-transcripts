@@ -1418,16 +1418,22 @@ Well, I'm actually happy about you know I view him as a hero that he was you kno
 Okay, well then about half the country agrees with you, and the other half violently not so. And so, overall, your advice is Ed, stay out of the country. Well, that'd be Canadian advice.
 
 [01:33:56] Kevin Mitnick:  
-I think so. I mean, I kind of seen how the government works firsthand. You know, dealing with them for a number of years. Yeah, and I wouldn't trust it. You know, and you know, I think you know because of the information that you know he exposed that they would probably do any. I mean, they brought down a presidential plane. The president of Bolivia was flying through European airspace. You know, what I don't know if it was a year ago or I don't remember the exact date, and they forced him to land in Austria. Oh, because they thought
+I think so. I mean, I kind of seen how the government works firsthand. You know, dealing with them for a number of years. Yeah, and I wouldn't trust it. You know, and you know, I think you know because of the information that you know he exposed that they would probably do any. I mean, they brought down a presidential plane. The president of Bolivia was flying through European airspace. You know, what I don't know if it was a year ago or I don't remember the exact date, and they forced him to land in Austria?
 
-[01:34:26] Art Bell:  
-Remember
+[01:34:25] Art Bell:  
+Oh, I remember that.
 
-[01:34:26] Kevin Mitnick:  
-That Snowden was on the plane.
+[01:34:25] Kevin Mitnick:  
+Because they thought Snowden was on the plane?
 
 [01:34:27] Art Bell:  
-Yeah, yeah, I remember.
+Yeah, yeah.
+
+[01:34:28] Kevin Mitnick:  
+Right?
+
+[01:34:28] Art Bell:  
+I remember.
 
 [01:34:29] Kevin Mitnick:  
 So, don't you think that's indicative that the U.S. government would go to great lengths to, you know, to get them?

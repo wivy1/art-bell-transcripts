@@ -2146,7 +2146,13 @@ Well, surely they would not make a law without some serious reason for making it
 Howdy. This is Jim calling from a truck stop in Atlanta.
 
 [02:33:40] Art Bell:  
-Hi, Jim. Thank you for taking all that trouble.
+Hi, Jim.
+
+[02:33:41] Caller 21 (Jim):  
+How are-
+
+[02:33:41] Art Bell:  
+Thank you for taking all that trouble.
 
 [02:33:43] Caller 21 (Jim):  
 And I just want to ask your guest if he would speculate for just a moment if he believes that the Bigfoot is related to the great apes, or if it represents a member of possibly Neanderthal.

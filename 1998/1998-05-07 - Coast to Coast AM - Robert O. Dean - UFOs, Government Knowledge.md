@@ -155,7 +155,13 @@ You know what? I had a copy of it not long ago. I don't have it in front of me r
 Mm-hmm.
 
 [00:29:10] Art Bell:  
-So I'm sorry, I don't have that for you right now. I understand. But I know I-I it-that's not to say it's not a fraud.
+So I'm sorry, I don't have that for you right now.
+
+[00:29:12] Caller 2 (Bob):  
+I understand.
+
+[00:29:13] Art Bell:  
+But I know I-I it-that's not to say it's not a fraud.
 
 [00:29:16] Caller 2 (Bob):  
 No,
@@ -209,7 +215,13 @@ Bonk. Have you ever had wrath?
 Oh yes.
 
 [00:30:23] Art Bell:  
-Oh, lots of wrath, huh? Yeah. You know, I'm not sure about sloth. I'm not exactly sure what sloth is, but have you had any sloth?
+Oh, lots of wrath, huh?
+
+[00:30:26] Caller 2 (Bob):  
+Yeah.
+
+[00:30:26] Art Bell:  
+You know, I'm not sure about sloth. I'm not exactly sure what sloth is, but have you had any sloth?
 
 [00:30:30] Caller 2 (Bob):  
 Yeah, sloth. I think is that sort of thing that sets in around two thirty on a Friday afternoon when you've either just been busting your hump all day and you just decide to go get a cup of sloth, or
@@ -1994,7 +2006,13 @@ Yes, sir.
 All right.
 
 [02:13:51] Caller 9:  
-Anyways, I was stationed at Alpha One Four One, in Schwäbisch Gmünd, Germany. Yes. When we received the first Pershing II missiles, it's a medium-range, portable ballistic missile.
+Anyways, I was stationed at Alpha One Four One, in Schwäbisch Gmünd, Germany.
+
+[02:13:57] Art Bell:  
+Yes.
+
+[02:13:57] Caller 9:  
+When we received the first Pershing II missiles, it's a medium-range, portable ballistic missile.
 
 [02:14:05] Art Bell:  
 Right.

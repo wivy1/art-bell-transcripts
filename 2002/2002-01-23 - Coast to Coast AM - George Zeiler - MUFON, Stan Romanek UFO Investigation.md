@@ -775,16 +775,22 @@ Oh.
 And it's ongoing. That's why I say we haven't finished the medical examinations that need to be done on those things. But it's unusual. The second physiological thing that was unusual was the bird attraction during the course of that 30 days.
 
 [01:10:39] Art Bell:  
-As I recall, him saying that how many birds during that time, 30
+As I recall, him saying that how many birds during that time?
 
 [01:10:43] George Zeiler:  
-Or 40 or 50 birds, you know, in various locations
+30 or 40 or 50 birds, you know, in various locations
 
 [01:10:47] Art Bell:  
 Would hit his car windows and just as though they were disoriented because of his presence.
 
 [01:10:57] George Zeiler:  
-That's what it comes down to. You know, there's lots of things that we could try and perceive. We don't know what's causing it. We're trying to find out, but it is part of that phenomena. That's really part of the mystery. It's you know, it's not common that we've ever, in all the cases I've read and seen,
+That's-
+
+[01:10:58] Art Bell:  
+What it comes down to.
+
+[01:11:00] George Zeiler:  
+You know, there's lots of things that we could try and perceive. We don't know what's causing it. We're trying to find out, but it is part of that phenomena. That's really part of the mystery. It's you know, it's not common that we've ever, in all the cases I've read and seen,
 
 [01:11:18] Art Bell:  
 Mm-hmm.
@@ -1247,13 +1253,13 @@ There was an obvious fire truck running with red lights and siren. You could hea
 Gee, and people wonder where the Men in Black stories come from.
 
 [01:52:07] George Zeiler:  
-Now, it's interesting because one of the things that I have set up is I'm going to have the opportunity to speak with the chief of police in the particular city where this took place, and I'm going to let him listen to the video and then explain what it is. But you know, Buckley Air Force Base is also in Denver, and that is the satellite input feed place for Cheyenne Mountain, and they have all the radars and everything. Now Stan's UFO was obviously very low at the beginning, but it went up into the cloud cover at 17,000 feet, where it
+Now, it's interesting because one of the things that I have set up is I'm going to have the opportunity to speak with the chief of police in the particular city where this took place, and I'm going to let him listen to the video and then explain what it is. But you know, Buckley Air Force Base is also in Denver, and that is the satellite input feed place for Cheyenne Mountain, and they have all the radars and everything. Now Stan's UFO was obviously very low at the beginning, but it went up into the cloud cover at 17,000 feet.
 
 [01:52:48] Art Bell:  
-Would be seen by radar
+Where it would be seen by radar if it was reflective.
 
-[01:52:49] George Zeiler:  
-If it was reflective. And they didn't have any reports of that, nor did the aviation, Federal Aviation Agency, or the Weather Service didn't pick it up on radar.
+[01:52:51] George Zeiler:  
+And they didn't have any reports of that, nor did the aviation, Federal Aviation Agency, or the Weather Service didn't pick it up on radar.
 
 [01:53:01] Art Bell:  
 Amazing.
