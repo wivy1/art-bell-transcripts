@@ -1496,7 +1496,7 @@ What would she mean by tending their herd? And what?
 I don't know.
 
 [01:40:20] Edward A. Dames:  
-I don't know.
+Tending- I don't know either.
 
 [01:40:21] Art Bell:  
 Oh, good, good. I didn't want to think of it that way myself. However, are they tending their creations?

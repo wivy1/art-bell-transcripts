@@ -827,7 +827,19 @@ How old were you when you had your first positive experience?
 Could be.
 
 [00:46:03] Art Bell:  
-So if somebody like you, who's done nothing more than a lot of lust and a little pride, has had a negative experience, then what about that caller who just scored seven out of seven? That guy's on an escalator ride down to the bottom. I'm afraid that'll have to do it for now. Ah, boy. Robert O. Dean is coming up if all goes well, and I think you're going to enjoy this from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
+So if somebody like you,
+
+[00:46:05] Caller 8:  
+Mm-hmm.
+
+[00:46:05] Art Bell:  
+who's done nothing more than a lot of lust and a little pride,
+
+[00:46:09] Caller 8:  
+Mm-hmm.
+
+[00:46:10] Art Bell:  
+has had a negative experience, then what about that caller who just scored seven out of seven? That guy's on an escalator ride down to the bottom. I'm afraid that'll have to do it for now. Ah, boy. Robert O. Dean is coming up if all goes well, and I think you're going to enjoy this from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:47:22] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. Please limit your faxes to one or two pages.
@@ -2210,7 +2222,13 @@ And the other plane made a similar pass and approached this enormous object, whi
 And there are general class officers who are willing to testify about.
 
 [02:27:36] Robert O. Dean:  
-Oh, you bet. You see, some of the Iranians who served under the Shah are now living here in this country, and several of them are general officers, and they're willing to come forward. Matter of fact, they already have. Couple of them, I think, have appeared on Sightings or something. So this is a classic case, and it's one of hundreds of cases. Art, I could talk to you about this all night long.
+Oh, you bet. You see, some of the Iranians who served under the Shah are now living here in this country,
+
+[02:27:41] Art Bell:  
+Uh-huh.
+
+[02:27:42] Robert O. Dean:  
+and several of them are general officers, and they're willing to come forward. Matter of fact, they already have. Couple of them, I think, have appeared on Sightings or something. So this is a classic case, and it's one of hundreds of cases. Art, I could talk to you about this all night long.
 
 [02:28:00] Art Bell:  
 Well, that's sort of what we're doing.
@@ -3780,6 +3798,12 @@ Well, it's hard for everybody to believe, and what they said was that it did not
 
 [03:48:57] Caller 31:  
 Right. So I mean, I don't know what years he was talking about, but at least for the two years that I was watching the Atlantic, if anything would have been moving, I would have been privy to that knowledge. There's about 1,500 people in the Navy that did the job that I do.
+
+[03:49:12] Art Bell:  
+Mm-hmm.
+
+[03:49:12] Caller 31:  
+Did.
 
 [03:49:14] Art Bell:  
 Well, I appreciate the comment. Do you think then that it was baloney?

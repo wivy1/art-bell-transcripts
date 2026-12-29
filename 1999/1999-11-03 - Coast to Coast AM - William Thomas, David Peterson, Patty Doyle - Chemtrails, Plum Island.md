@@ -705,10 +705,19 @@ Okay.
 And we also have this spring, which is very interesting to note. We have Plum Island cited as a significant violator of the Clean Air Act and a high priority violator of the RCRA Resource Conservation Recovery Act, and then we also have a installation job, a fiber optic cable that they installed under the sea between Orient Point and Plum Island. And during installation, I finally got the rep to admit that they did have the power out, and the cable that they installed was to run backup power also. So to install to finalize installation, they did have to shut the power to Plum Island.
 
 [01:11:52] Art Bell:  
-So they were totally freaked about the possibility of losing power at Plum Island. Obviously, yes. Well, if they're a level three facility, they wouldn't need that, would they? Yes,
+So they were totally freaked about the possibility of losing power at Plum Island. Obviously.
+
+[01:11:57] Patty Doyle:  
+Yes.
+
+[01:11:58] Art Bell:  
+Well, if they're a level three facility, they wouldn't need that, would they?
+
+[01:12:04] Patty Doyle:  
+Well-
 
 [01:12:04] William Thomas:  
-They need they need power to ensure that their blowers can continue to maintain negative air pressure, so that any pathogens would stay inside the lab. And without power, you can't maintain negative air pressure,
+Well, yes, they need they need power to ensure that their blowers can continue to maintain negative air pressure, so that any pathogens would stay inside the lab. And without power, you can't maintain negative air pressure,
 
 [01:12:18] Art Bell:  
 Right? All right. Now, Patty, you said there was a website, a government website, that admits openly there is this level five containment facility, which nobody has ever heard of. Now, can you get that URL to my webmaster?

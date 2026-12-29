@@ -65,7 +65,13 @@ Yes, and I had an experience. I went to see the tall ships. They're old ships, o
 Right.
 
 [00:21:05] Caller 1:  
-And there was about all quite a few in the harbor, and I thought I'll choose one because I couldn't tour them all. Sure. And I thought I'll go on the Inca.
+And there was about all quite a few in the harbor, and I thought I'll choose one because I couldn't tour them all.
+
+[00:21:13] Art Bell:  
+Sure.
+
+[00:21:14] Caller 1:  
+And I thought I'll go on the Inca.
 
 [00:21:16] Art Bell:  
 Okay.
@@ -233,7 +239,13 @@ Vince in Chicago with what must be a demon dialer. You sure managed to get on, V
 Oh yeah, me and Fritz in Phoenix. We know our way around.
 
 [00:28:35] Art Bell:  
-You have the secrets. Yes. What's on your mind?
+You have the secrets. Yes.
+
+[00:28:37] Caller 3 (Vince):  
+Secret code.
+
+[00:28:37] Art Bell:  
+What's on your mind?
 
 [00:28:38] Caller 3 (Vince):  
 I really enjoyed Cynthia Turnage last night. She was really very interesting.
@@ -581,13 +593,19 @@ Yeah. When we had our first meeting, we got preempted here locally when he was o
 Oh.
 
 [00:38:32] Caller 6 (Ron):  
-But I did get a couple people show up that heard it at five o'clock in the morning.
+But I did get a couple people show up that heard it at five o'clock in the morning on the first hour repeat.
 
-[00:38:35] Art Bell:  
-I'm the first ever repeat. Oh yeah, the late broadcast.
+[00:38:37] Art Bell:  
+The late- oh yeah, the late broadcast.
 
 [00:38:39] Caller 6 (Ron):  
-That's right. All right. Well, listen, long-time listener, sir, and listen while I work every night. So.
+Right.
+
+[00:38:39] Art Bell:  
+That's right. All right. Well, listen-
+
+[00:38:40] Caller 6 (Ron):  
+Long-time listener, sir, and listen while I work every night. So.
 
 [00:38:44] Art Bell:  
 All right. Well, generally, I found thank you talk radio makes whatever you're doing go faster. I don't know what I'd do without talk radio. Driving at night, I-that's when I listen. When I drive, and I love driving. And I think I'm a nocturnal human being. You know, all these years of doing this shift, I don't like driving during the day. I want to drive at night. Oh, give me night any day compared to the daytime. Maybe I'm-you think I might be mutating? Geez, there's a thought. After all these years, maybe I'm mutating into some sort of nocturnal, half-feral human being. First-time caller line, you're on the air. Good morning.
@@ -611,7 +629,13 @@ I'll call myself Diogenes because I'm looking for an honest man.
 All right. Where are you? You're leaving there because of what?
 
 [00:39:48] Caller 7 (Diogenes):  
-Well, I have maintained silence for 30 years. Oh. Under the agreements that I made with the United States government, I think now is the time-
+Well, I have maintained silence for 30 years.
+
+[00:39:56] Art Bell:  
+Uh-oh.
+
+[00:39:57] Caller 7 (Diogenes):  
+Under the agreements that I made with the United States government, I think now is the time-
 
 [00:40:02] Art Bell:  
 To tell all?
@@ -1055,7 +1079,13 @@ Okay.
 At some point, there has to be a transference from the person who decided what the target, the radar base in Siberia, was going to be, and the guy sitting there actually doing the remote viewing.
 
 [01:17:53] Dale Graff:  
-And this is actually the biggest puzzle of all. Yeah. In fact, any future research I would hope would help shed some insight in this problem. It's a real mystery. But for the purpose of practicality, it's been observed that all you need is some kind of identification, some kind of link. You know, you could put your thumbprint on the piece of paper, and it might work. You know, I'm really exaggerating here, but you need some something to identify a link between the objective and what apparently triggers your subconscious response. And I cannot explain it. It's really a mystery.
+And this is actually the biggest puzzle of all.
+
+[01:17:56] Art Bell:  
+Yeah.
+
+[01:17:57] Dale Graff:  
+In fact, any future research I would hope would help shed some insight in this problem. It's a real mystery. But for the purpose of practicality, it's been observed that all you need is some kind of identification, some kind of link. You know, you could put your thumbprint on the piece of paper, and it might work. You know, I'm really exaggerating here, but you need some something to identify a link between the objective and what apparently triggers your subconscious response. And I cannot explain it. It's really a mystery.
 
 [01:18:32] Art Bell:  
 There has to, yeah, there actually has to be some form, in my way of thinking, of telepathy occurring between the person who is deciding what the target is and the remote viewer. There has got to be some connection to that number, some connection, or how is all of this happening? I just I don't. That's one part I just don't get, and I guess you don't either.
@@ -2216,7 +2246,13 @@ All right.
 The fundamental approach was approved, you know, from the research side.
 
 [02:41:14] Art Bell:  
-Here is a very interesting article from the Electronic Telegraph that was just sent to me. It's entitled "Remote Views: CIA Signed Up Psychics as Spooks." When faced with accounts of fortune telling, spoon bending, most scientists dismiss them as conjuring tricks or deception. But every so often, science is confronted with an inexplicable phenomenon that seems to withstand scientific scrutiny. The so-called remote viewing of places by psychics is exactly such a phenomenon, and it gains extra legitimacy by having been the subject of a CIA-backed research program since the early 70s. Now, after years of secrecy, the scientists involved in the experiments have given details of the project and its findings, and they make astonishing reading. The origins of the project are suitably bizarre. In 1972, Doctor, here we go. Hal Puthoff. I A physicist at the Stanford Research Institute was contacted by a New York artist named Ingo Swann, who claimed to be able to demonstrate psychokinesis—the ability to actually affect objects by mind power. Dr. Puthoff decided to put Swann's claim to the test, inviting him to SRI. Dale. Yes. What happened?
+Here is a very interesting article from the Electronic Telegraph that was just sent to me. It's entitled "Remote Views: CIA Signed Up Psychics as Spooks." When faced with accounts of fortune telling, spoon bending, most scientists dismiss them as conjuring tricks or deception. But every so often, science is confronted with an inexplicable phenomenon that seems to withstand scientific scrutiny. The so-called remote viewing of places by psychics is exactly such a phenomenon, and it gains extra legitimacy by having been the subject of a CIA-backed research program since the early 70s. Now, after years of secrecy, the scientists involved in the experiments have given details of the project and its findings, and they make astonishing reading. The origins of the project are suitably bizarre. In 1972, Doctor, here we go. Hal Puthoff. I A physicist at the Stanford Research Institute was contacted by a New York artist named Ingo Swann, who claimed to be able to demonstrate psychokinesis—the ability to actually affect objects by mind power. Dr. Puthoff decided to put Swann's claim to the test, inviting him to SRI. Dale?
+
+[02:42:33] Dale Graff:  
+Yes.
+
+[02:42:34] Art Bell:  
+What happened?
 
 [02:42:35] Dale Graff:  
 Okay, at that time frame, that was in the early '70s, and I think it followed an earlier series of experiments involving Uri Geller. I believe he was the first experimental subject worked on at the Stanford Research Institute. Then there was a proposal written by Harold Puthoff. It got floated around the community. Ingo Swann saw that and contacted him, like you said, and there was an experiment done with a very sensitive superconducting magnetic detector.

@@ -159,7 +159,13 @@ With the money involved, Doctor, I mean, I've talked to you, and I really like w
 Well, it's the concept that it's about money that causes the game to be continued to be played the same way. Our campaign has thousands of citizen participation participants across this country, and those people are doing the jobs that otherwise money would be paying for. Certainly, it's easier perhaps if you have the millions and millions of dollars of George W. But it's the citizens of this country. 65 to 75% of the people of this country are not involved with politics at the most basic level. It is those numbers that that mute majority that have the power to overthrow the current system of in order to change the system, but it is through activation, not alienation, that will bring about the changes.
 
 [00:21:52] Art Bell:  
-But the American public fully believes that they would not, could not, possibly elect anybody other than Bush or Gore. I mean, that's a kind of a general perception. And so, instead of going out to quote waste their vote, they go and they vote traditionally for the lesser of what they consider to be the evils. Right. How do you change that?
+But the American public fully believes that they would not, could not, possibly elect anybody other than Bush or Gore. I mean, that's a kind of a general perception. And so, instead of going out to quote waste their vote, they go and they vote traditionally for the lesser of what they consider to be the evils.
+
+[00:22:13] Heather Anne Harder:  
+Correct.
+
+[00:22:14] Art Bell:  
+How do you change that?
 
 [00:22:16] Heather Anne Harder:  
 Again, through making them aware of what goes on behind the scenes. I spent one year going to campaign trainings in order to learn how to be quote unquote candidate. And in those trainings, they teach you how to do the mind control of the voters. Oh yeah, they teach you how to get people in fear, because when you get people in fear, you actually control their actions. And so yeah, all those things are going on. But they also teach you that half the people aren't going to register, so don't worry about them; they're not important. Of the half that does register to vote, half of those won't go to the polls, so don't worry about them; they're not important. Of the half, now we're at 25% of the half that do go to the polls and vote. A third are going to be Republicans, a third are going to be Democrats, and because they're predictable, they're not important. A third are going to be the swing voters. Those the people that candidates are taught how to identify, how to poll, how to politic with, how to sway, because those the people that determine the outcome of the election, and thus have the power.
@@ -1216,7 +1222,19 @@ Which is an X band, very high frequency, very short wavelengths transmission,
 Right,
 
 [01:57:53] Richard C. Hoagland:  
-With basically a dish antenna, like a little backyard satellite dish on the spacecraft, sure, that aims at Earth, and then the big antennas on Earth pick up the signal. It carried as a backup for a variety of reasons we don't need to go into. Another radio transmitter and a spiral antenna that's about the size of a coffee can, called a UHF antenna, ultra high frequency,
+With basically a dish antenna, like a little backyard satellite dish on the spacecraft,
+
+[01:57:57] Art Bell:  
+Sure.
+
+[01:57:58] Richard C. Hoagland:  
+That aims at Earth, and then the big antennas on Earth pick up the signal.
+
+[01:58:01] Art Bell:  
+Mm-hmm.
+
+[01:58:02] Richard C. Hoagland:  
+It carried as a backup, for a variety of reasons we don't need to go into, another radio transmitter and a spiral antenna that's about the size of a coffee can, called a UHF antenna, ultra high frequency,
 
 [01:58:13] Art Bell:  
 Right,
@@ -1481,7 +1499,19 @@ Right.
 [02:10:54] Richard C. Hoagland:  
 And at 4 o'clock Eastern Time this afternoon, that transmission was supposed to reach Stanford, and there were a bunch of guys in the control room recording everything and listening. Yes. They said it would not be available to everybody, you know, because of the processing time for days or even weeks.
 
-This evening, I got a call, and that's the call that I faxed you about from a source that I cannot reveal, but I know the source is bona fide because it came through someone that I do know is absolutely bona fide, who recommended that this person call me. Yes, the quote was, "He's the man to talk to about this Mars stuff." This individual, who's talking with NASA people involved in this whole thing, stretching from coast to coast, says to me they heard it this afternoon. That's the bombshell.
+This evening, I got a call, and that's the call that I faxed you about from a source that I cannot reveal, but I know the source is bona fide because it came through someone that I do know is absolutely bona fide,
+
+[02:11:25] Art Bell:  
+All right.
+
+[02:11:26] Richard C. Hoagland:  
+Who recommended that this person call me.
+
+[02:11:30] Art Bell:  
+Yes.
+
+[02:11:30] Richard C. Hoagland:  
+The quote was, "He's the man to talk to about this Mars stuff." This individual, who's talking with NASA people involved in this whole thing, stretching from coast to coast, says to me they heard it this afternoon. That's the bombshell.
 
 [02:11:47] Art Bell:  
 Wow!

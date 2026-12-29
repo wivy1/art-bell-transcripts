@@ -554,7 +554,10 @@ They want the major population centers wiped out, so that the few that are left 
 And then the reverse here says, "Feel the heat."
 
 [00:26:47] Caller 1 (Ken):  
-Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. It's not. It's not. Feel the heat and is what did it? Okay, it's not feel the heat. Not hear the eight. This is exactly. No, it's heal the feet. It's heal the feet. Matter of fact, if you play the feet.
+Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. It's not. It's not. Feel the heat and is what did it? Okay, it's not feel the heat. Not hear the eight. This is exactly. No, it's heal the feet. It's heal the feet. Matter of fact, if you play -
+
+[00:27:12] David John Oates:  
+Heal the feet?
 
 [00:27:12] Art Bell:  
 All right, hold on, caller. Ken, hold on. Play it again, and you're saying it's heal the feet.

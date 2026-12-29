@@ -863,7 +863,13 @@ Oh, okay.
 All right. In the in that same sense, Men in Black, but there's a serious genesis to it.
 
 [01:39:26] Caller 3 (Andy):  
-Absolutely. Yeah, there was. And I know, of course, and I'm making this serious comment in a funny way because it turned out to be funny between my friends and myself when we were watching the movie that I didn't laugh, and because they're always teasing me about believing in UFOs, etc. So,
+Absolutely.
+
+[01:39:27] Art Bell:  
+Yeah, there was.
+
+[01:39:27] Caller 3 (Andy):  
+And I know, of course, and I'm making this serious comment in a funny way because it turned out to be funny between my friends and myself when we were watching the movie that I didn't laugh, and because they're always teasing me about believing in UFOs, etc. So,
 
 [01:39:41] Art Bell:  
 Yes.
@@ -2203,10 +2209,10 @@ Just let me run right out and get some goat's milk. Yum.
 I just wonder, with all of these animal mutilations, all this secrecy, is it possible that these companies are actually, quietly, without the red tape, running checks through the blood of various animals in different parts of the world for reasons such as this?
 
 [02:48:55] Art Bell:  
-Anything is possible. Yeah.
+Anything is possible.
 
-[02:48:58] Caller 25 (Robert):  
-Okay. There's one other thing that I did want to mention to you. When Richard Hoagland mentioned about July the 20th,
+[02:48:56] Caller 25 (Robert):  
+Yeah. Okay. There's one other thing that I did want to mention to you. When Richard Hoagland mentioned about July the 20th,
 
 [02:49:03] Art Bell:  
 Yes,

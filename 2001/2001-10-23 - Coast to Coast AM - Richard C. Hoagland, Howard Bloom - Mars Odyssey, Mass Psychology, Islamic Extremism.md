@@ -395,7 +395,19 @@ And what do you think they're afraid of that would kill both of those men if the
 Either a nuclear weapon or a biological, I suppose.
 
 [00:35:45] Richard C. Hoagland:  
-I would go with the former, the suitcase nuke. Yeah. That's what I am projecting will be possibly another event sometime in the future. And what we're working with now, with some of the administration people that we're quietly talking to is a way of using this physics that I keep talking about and the alignments to try to predict, based on what we know they already did on September 11th, the windows in which they might try to carry out their next event.
+I would go with the former, the
+
+[00:35:47] Art Bell:  
+Nuclear?
+
+[00:35:47] Richard C. Hoagland:  
+Suitcase nuke.
+
+[00:35:48] Art Bell:  
+Yeah.
+
+[00:35:49] Richard C. Hoagland:  
+That's what I am projecting will be possibly another event sometime in the future. And what we're working with now, with some of the administration people that we're quietly talking to is a way of using this physics that I keep talking about and the alignments to try to predict, based on what we know they already did on September 11th, the windows in which they might try to carry out their next event.
 
 [00:36:12] Art Bell:  
 You know what really bothers me about these damn suitcase nukes? One of the things that I found out about them in recent discussions with guests: almost any nuclear weapon in the world can be tracked easily, fairly easily, and we have a group that tracks and looks for nuclear devices and rate things that radiate and so forth and so on.
@@ -506,10 +518,22 @@ Well, anyway, I believe the president of Pakistan saw it.
 Well, Musharraf also saw it, and he went along.
 
 [00:38:58] Art Bell:  
-Yeah, and he would be the least likely
+Yeah, and he would be the least likely to go along.
 
-[00:38:59] Richard C. Hoagland:  
-Get into that canyon, all right? Let's assume whoever did this, who did it brilliantly, even though it was dastardly, it was also brilliant because it worked and it worked horribly well.
+[00:39:00] Richard C. Hoagland:  
+Let's- let's just- let's not get into that, that canyon, all right? Let's assume whoever did this, who did it brilliantly, even though it was dastardly, it was also brilliant-
+
+[00:39:07] Art Bell:  
+Yes.
+
+[00:39:07] Richard C. Hoagland:  
+Because it worked-
+
+[00:39:08] Art Bell:  
+Yes.
+
+[00:39:08] Richard C. Hoagland:  
+And it worked horribly well.
 
 [00:39:10] Art Bell:  
 Yes.
@@ -584,10 +608,16 @@ Crusades
 Is the more dangerous of the two. Art, he is the guy who really wants a holy jihad for the end of Armageddon. He wants to bring on Armageddon. He has said that, and
 
 [00:43:56] Art Bell:  
-Well, that's no surprise. I mean, if you have people willing to die, looking forward to dying, to kill other people, then Armageddon probably sounds like the biggest firecracker of them all, right? Got it. So,
+Well, that's no surprise. I mean, if you have people willing to die, looking forward to dying, to kill other people, then Armageddon probably sounds like the biggest firecracker of them all, right?
+
+[00:44:09] Richard C. Hoagland:  
+Got it.
+
+[00:44:09] Art Bell:  
+So, not-
 
 [00:44:10] Richard C. Hoagland:  
-And what would the other thing we have to worry about is we have to be concerned that we're being maneuvered down a cattle chute. If Washington takes an enormous hit like we've just described,
+And what would- See, the other thing we have to worry about is we have to be concerned that we're being maneuvered down a cattle chute. If Washington takes an enormous hit like we've just described,
 
 [00:44:21] Art Bell:  
 Yes,
@@ -662,7 +692,13 @@ Art, thanks very much. It's great to be with you again.
 It's good to have you, Howard. You must have been some kid, huh?
 
 [00:54:48] Howard Bloom:  
-Well, you know, Art, I was the kind of kid who gets kicked around the block all the time. Yeah. They, let's see, they had a name for me when I was 11. I was called the sickly scientist.
+Well, you know, Art, I was the kind of kid who gets kicked around the block all the time.
+
+[00:54:53] Art Bell:  
+Yeah.
+
+[00:54:54] Howard Bloom:  
+They, let's see, they had a name for me when I was 11. I was called the sickly scientist.
 
 [00:54:58] Art Bell:  
 The sickly?
@@ -728,7 +764,13 @@ They were attempting to have babies and they'd never been able to have babies be
 The other was a control group.
 
 [00:58:49] Howard Bloom:  
-Yeah, there was a control group. This was conducted under such strict circumstances that it baffles people like me in science. And what happened? Basically, what happened is that the women who were being prayed for had twice the rate of reproductive success.
+Yeah, there was a control group. This was conducted under such strict circumstances that it baffles people like me in science. And-
+
+[00:58:57] Art Bell:  
+What happened?
+
+[00:58:57] Howard Bloom:  
+Well, basically, what happened is that the women who were being prayed for had twice the rate of reproductive success.
 
 [00:59:06] Art Bell:  
 Wow.
@@ -1157,7 +1199,13 @@ We have to. You implied it before when you talked about complacency. There's an 
 Here's the problem I see, though, Howard. They said it the other day, and I'm paraphrasing, but I'm close. They said We in Islam look forward to dying, as you Americans look forward to living.
 
 [01:42:51] Howard Bloom:  
-That's right. You know they have the vision of paradise. Yeah. If you manage, first of all, if you go down as a martyr, the basic definition of a martyr is somebody who goes down taking out five infidels. And should you be fortunate enough to kill five infidels and then be killed, you go directly to paradise. You do not pass go. You get 70 virgins, and that's.
+That's right. You know they have the vision of paradise.
+
+[01:42:55] Art Bell:  
+Yeah.
+
+[01:42:56] Howard Bloom:  
+If you manage, first of all, if you go down as a martyr, the basic definition of a martyr is somebody who goes down taking out five infidels. And should you be fortunate enough to kill five infidels and then be killed, you go directly to paradise. You do not pass go. You get 70 virgins, and that's.
 
 [01:43:15] Art Bell:  
 You get 70 virgins.
@@ -2280,10 +2328,10 @@ Well, you can. I don't know if I'm allowed to mention my website, yes, yes, my w
 Oh, you know, we ought to have a link up to that. Didn't you give us a link?
 
 [03:01:07] Howard Bloom:  
-Yeah, you have a link.
+Yeah, you have a link. You have a link to it.
 
 [03:01:08] Art Bell:  
-You have a link. Oh, yeah, there it is, `howardbloom.net`. All right, everybody, just up to program my website, program tonight's guest info, and all the links are there actually.
+Oh, yeah, there it is, `howardbloom.net`. All right, everybody, just up to program my website, program tonight's guest info, and all the links are there actually.
 
 [03:01:17] Howard Bloom:  
 And Sharon, there's another thing that you've brought up that's very relevant. The there are active revolutionary women's groups in Afghanistan. There are active groups that are attempting to educate women.

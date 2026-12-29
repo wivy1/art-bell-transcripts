@@ -2582,7 +2582,13 @@ It's great. Was were there any Was there any evidence that a human being did it?
 Well, actually, by the time I saw it, there was only one little sign that one person had walked in, and I assumed that was the farmer to see what was in the field.
 
 [02:32:59] Art Bell:  
-And did he indicate over what period it formed, or did he just sort of find it one day?
+Sure.
+
+[02:33:00] Caller 21 (Marianne Koch):  
+And-
+
+[02:33:01] Art Bell:  
+Did he indicate over what period it formed, or did he just sort of find it one day?
 
 [02:33:08] Caller 21 (Marianne Koch):  
 He said one day it wasn't there, and the next day it was.
@@ -2666,7 +2672,13 @@ Dash 4755. And if you'll get me the photos, I'll get them on the website.
 I will get them right off to you tomorrow, and I'll send them special quick mail.
 
 [02:35:59] Art Bell:  
-All right. Consider it done. Yeah, thank you, Marianne Koch. Thank you.
+All right. Consider it done.
+
+[02:36:00] Caller 21 (Marianne Koch):  
+Yeah, thank you.
+
+[02:36:01] Art Bell:  
+Marianne Koch, thank you.
 
 [02:36:02] Caller 21 (Marianne Koch):  
 Thank you.

@@ -528,7 +528,13 @@ Someone had made strange symbols, and it looked like they were drawn in crayon.
 Well, now you did have children in the house, of course.
 
 [00:37:31] Deborah Moffitt:  
-No, my children. My one son was only like a month old.
+No, my children-
+
+[00:37:32] Art Bell:  
+Oh.
+
+[00:37:32] Deborah Moffitt:  
+My one son was only like a month old.
 
 [00:37:35] Art Bell:  
 Oh, okay.
@@ -537,10 +543,16 @@ Oh, okay.
 That was it.
 
 [00:37:36] Art Bell:  
-I don't imagine he was slithering out of his.
+I don't imagine him slithering out of his-
 
 [00:37:39] Deborah Moffitt:  
-No, and this gentleman was all alone.
+No.
+
+[00:37:40] Art Bell:  
+No.
+
+[00:37:40] Deborah Moffitt:  
+And this gentleman was all alone.
 
 [00:37:42] Art Bell:  
 Gotcha.
@@ -1689,10 +1701,10 @@ Spear.
 That's something I still have today. One night, my father-in-law jumps out of bed, and he said, "Oh, like something had touched him," and it was like three in the morning. We go over to his bed, and in his bed, he picks up a spearhead. It's about oh seventeen inches long. It's made of iron, some type of metal. Looks like iron, and it's hand forged. It's really old. And Mister Entity writes on the mirror that he wants a blood sacrifice,
 
 [01:41:17] Art Bell:  
-And provides the spear,
+And provides- and provides the spear.
 
-[01:41:20] Deborah Moffitt:  
-And the spear must be used. He wanted my father-in-law to use the spear on my mother-in-law because he had to have blood for his ritual.
+[01:41:17] Deborah Moffitt:  
+He- he wants blood. And the spear must be used. He wanted my father-in-law to use the spear on my mother-in-law because he had to have blood for his ritual.
 
 [01:41:32] Art Bell:  
 Okay.

@@ -659,7 +659,13 @@ You may. You may.
 Fission. You are splitting heavy elements and getting energy out of that. In fusion, you're taking very light elements and fusing them together and getting energy out of that.
 
 [00:59:40] Art Bell:  
-All right. Fusion offers a relatively poison-free. Right. Supposedly, form of energy, but we have not achieved fusion in a commercial way at all yet. We just we're not there. Correct.
+All right. Fusion offers a relatively poison-free,
+
+[00:59:45] Charles Proser:  
+Right.
+
+[00:59:46] Art Bell:  
+Supposedly, form of energy, but we have not achieved fusion in a commercial way at all yet. We just we're not there. Correct.
 
 [00:59:56] Charles Proser:  
 Correct. Because when we did fission, we were in a war. We threw $20 billion at it in three years. We developed it. We haven't done that with fusion yet. The amount of money we've spent on looking into it is minuscule compared to the Manhattan Project. And what we need is a Manhattan Project because we are facing the same challenge and even a bigger challenge. It's not a world war with Nazis, but it's going to be a world war over energy. So, fusion when you fusion comes in three stages. In the first stage, the different stages are in the fuel you use. The first stage is a tritium and deuterium reaction. Tritium, there's very little of it, and it's an element that's basically into place because it's used in atomic weapons, and so there's very a few kilograms, a few hundred kilograms on Earth in total. And deuterium is heavy water. Come you in thousands or millions of molecules of water, you'll find a few heavy water deuterium, which is a radical.

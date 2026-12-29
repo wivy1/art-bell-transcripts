@@ -541,7 +541,13 @@ Right.
 Like they want it out. The subconscious mind wants to tell the truth.
 
 [00:53:56] David John Oates:  
-Oh, it absolutely does. One of the things I've become firmly convinced of in my many years of work with reverse speech is that we are basically at the core nature of our beings honest. We are essentially honest, and the dishonesty that has built into that has crept into our world over forever. How many centuries it's been going on is not our natural state of being. And one of the functions of reverse speech is to correct that, to make us honest in spite of ourselves. And yeah, some researchers claim that part of the reasons for dreams is to release deep unconscious to release emotional feelings and expressions that we don't normally express. And I maintain reverse speech does the same thing. It's to release the truth, and if we didn't do that, we would psychologically collapse.
+Oh, it absolutely does. One of the things I've become firmly convinced of in my many years of work with reverse speech is that we are basically at the core nature of our beings honest. We are essentially honest, and-
+
+[00:54:11] Art Bell:  
+Sure.
+
+[00:54:11] David John Oates:  
+The dishonesty that has built into- that has crept into our world over forever. How many centuries it's been going on is not our natural state of being. And one of the functions of reverse speech is to correct that, to make us honest in spite of ourselves. And yeah, some researchers claim that part of the reasons for dreams is to release deep unconscious to release emotional feelings and expressions that we don't normally express. And I maintain reverse speech does the same thing. It's to release the truth, and if we didn't do that, we would psychologically collapse.
 
 [00:54:49] Art Bell:  
 You bet.
@@ -1804,7 +1810,13 @@ Yes, Tony, this room.
 Okay.
 
 [01:59:39] Art Bell:  
-God, that is disturbing because I have thought, you know, right through watching Colonel Haynes in his performance, my word, that that's exactly what he was doing and what he thought he was doing, David. He was serving his country.
+God, that is disturbing because I have thought, you know, right through watching Colonel Haynes in his performance, my word-
+
+[01:59:50] David John Oates:  
+Yeah.
+
+[01:59:50] Art Bell:  
+That that's exactly what he was doing and what he thought he was doing, David. He was serving his country.
 
 [01:59:56] David John Oates:  
 Oh yeah, that's exactly what he was doing. You know, the very first reversal, he rode with the plans. This is what he was told to do, and this is what he did. I think he was probably chosen because he didn't know a great deal. He knew enough to be able to pull this off, but he didn't know a great deal. He's doing it for the public service. Sure, this is his job. I don't see any maliciousness in this man at all. In reverse, although when I say malicious, he has knowledge of events which, when we get to the last reversals, concern me a little bit.

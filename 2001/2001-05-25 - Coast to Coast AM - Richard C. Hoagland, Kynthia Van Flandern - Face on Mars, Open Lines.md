@@ -1292,7 +1292,13 @@ I do indeed.
 Go and hug them. Look at them carefully.
 
 [01:20:17] Art Bell:  
-Oh, I know. Sweep their little ears back, Richard, and they really get to looking like it. I know, I know. Kynthia, thank you.
+Oh, I know. Sweep their little -
+
+[01:20:18] Richard C. Hoagland:  
+Hold them up in front of the computer screen.
+
+[01:20:19] Art Bell:  
+Sweep their little ears back, Richard, and they really get to looking like it. I know, I know. Kynthia, thank you.
 
 [01:20:27] Kynthia:  
 Thank you.
@@ -1406,7 +1412,13 @@ And on the ladder going into the pool, sitting down on the ladder, and I mean it
 You saw a shadow person straight on.
 
 [01:34:00] Caller 2:  
-Yeah, a shadow person straight on, sitting right there, and my first reaction was I just froze. Yep. I was like, okay, what? What is going on here? And it was weird because it looked like it was kind of, you know, not really the fetal position, but when someone's holding themselves.
+Yeah, a shadow person straight on, sitting right there, and my first reaction was I just froze.
+
+[01:34:07] Art Bell:  
+Yep.
+
+[01:34:08] Caller 2:  
+I was like, okay, what? What is going on here? And it was weird because it looked like it was kind of, you know, not really the fetal position, but when someone's holding themselves.
 
 [01:34:20] Art Bell:  
 Sure. And was it in complete form, or was it sort of just roughly formed, or did you see some great detail?

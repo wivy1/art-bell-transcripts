@@ -676,7 +676,13 @@ Oh, every couple of days.
 Every couple of days, right?
 
 [00:57:24] Dannion Brinkley:  
-Every couple of days because it's gone up. It's gone up back and forth, back and forth. And I've looked at everything in their study, and I have good doctors looking at it. But here I am. I'm in California. Had a lecture to do and to talk about the CIA, which is Compassion in Action, the Foundation. Right. I set up, and with a lot of help from a lot of people, and to lay it out because I know that where we're about to go in the future, what the next six or eight years are about, based on that. So far, the stuff that I saw in the vision has been true. So I'm going to accept the fact that the rest of it is, and how to affect and change that.
+Every couple of days because it's gone up. It's gone up back and forth, back and forth. And I've looked at everything in their study, and I have good doctors looking at it. But here I am. I'm in California. Had a lecture to do and to talk about the CIA, which is Compassion in Action, the Foundation
+
+[00:57:44] Art Bell:  
+Right.
+
+[00:57:44] Dannion Brinkley:  
+I set up, and with a lot of help from a lot of people, and to lay it out because I know that where we're about to go in the future, what the next six or eight years are about, based on that. So far, the stuff that I saw in the vision has been true. So I'm going to accept the fact that the rest of it is, and how to affect and change that.
 
 [00:58:06] Art Bell:  
 All right. So you were in California,

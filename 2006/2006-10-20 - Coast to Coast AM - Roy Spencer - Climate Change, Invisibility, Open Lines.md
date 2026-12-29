@@ -122,7 +122,13 @@ There's a few things that are operating here. First of all, is that we live with
 Doctor, what do you see? Make me feel rosy for a moment. What do you see on the horizon that really has a possibility of making the kind of change that we both know we need?
 
 [00:30:53] Roy Spencer:  
-Well, so far there isn't that I can tell. There isn't any kind of magic, you know, silver bullet on the horizon. Nuclear, as I said, would help. There's so-called clean coal technology. There's actually a couple of test plants generating electricity from coal and actually storing or sequestering the carbon dioxide that's produced and pumping it deep into the ground. So that's one possibility. Is this clean coal technology, which would be great for the U.S. because we have a lot of coal reserves. So there are some possibilities. We, you know, you've heard of the hydrogen economy. You know, having fuel cell cars that run on hydrogen. Trouble.
+Well, so far there isn't that I can tell. There isn't any kind of magic, you know, silver bullet on the horizon. Nuclear, as I said, would help. There's so-called clean coal technology. There's actually a couple of test plants generating electricity from coal and actually storing or sequestering the carbon dioxide that's produced and pumping it deep into the ground. So that's one possibility. Is this clean coal technology, which would be great for the U.S. because we have a lot of coal reserves.
+
+[00:31:27] Art Bell:  
+Mm-hmm. That's right.
+
+[00:31:28] Roy Spencer:  
+So there are some possibilities. We, you know, you've heard of the hydrogen economy. You know, having fuel cell cars that run on hydrogen. Trouble.
 
 [00:31:38] Art Bell:  
 Yeah, you know, it never made sense to me, though. You, in other words, you can, yeah, store hydrogen and then use that as fuel. But you need energy to create the hydrogen, and then you need the economy to store and distribute the hydrogen. And by the time you're all said and done, I don't know how much you've really done in terms of real change.
@@ -564,7 +570,13 @@ You have a danger of hurting the tourist trade because then it would be a greate
 Ah, people listen. People tend to forget about these things pretty quickly after they happen. For example, last night's earthquake here again. We're on the 19th floor, so you know you really feel it. These buildings are designed to sway and be earthquake resistant. I almost said earthquake proof, but nothing is that. So earthquake resistant would be the appropriate way to put it, I suppose. Let's go here and say hi to Chris in Los Angeles. Hello,
 
 [01:10:45] Caller 8 (Chris):  
-Hello, Art. It's a privilege to be on with you. I am unaware if you have mentioned anything about the Crop Circle Conference that's taking place in November.
+Hello, Art. It's a privilege to be on with you.
+
+[01:10:49] Art Bell:  
+Thanks.
+
+[01:10:50] Caller 8 (Chris):  
+I am unaware if you have mentioned anything about the Crop Circle Conference that's taking place in November.
 
 [01:11:03] Art Bell:  
 I have not.

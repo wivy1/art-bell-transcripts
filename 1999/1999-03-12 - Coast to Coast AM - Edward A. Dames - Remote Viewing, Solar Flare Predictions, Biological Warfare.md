@@ -1397,7 +1397,13 @@ I've heard something. I've heard some things about it. I don't, frankly, I don't
 All right.
 
 [01:39:01] Edward A. Dames:  
-Okay. Sure. These contrails are patterned. They're crisscrossed and they're Xed and things like that.
+Okay?
+
+[01:39:01] Art Bell:  
+Sure.
+
+[01:39:02] Edward A. Dames:  
+These contrails are patterned. They're crisscrossed and they're Xed and things like that.
 
 [01:39:07] Art Bell:  
 Mm-hmm.

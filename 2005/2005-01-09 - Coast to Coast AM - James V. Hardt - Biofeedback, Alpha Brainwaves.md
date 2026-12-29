@@ -1283,7 +1283,13 @@ Yes.
 In brainwave feedback, the person in the chamber - it's just them looking at them. There's no one in between them and their feedback interpreting what's happening. They're directly interacting with their own brain.
 
 [01:09:19] Art Bell:  
-All right, and a number of people have already apparently been to your website, and are asking about the $15,000 price tag to go through it, to go through this procedure. That seems like a lot to them.
+All right, and a number of people have already apparently been to your website, and are asking about the $15,000 price tag to go through it,
+
+[01:09:29] James V. Hardt:  
+Mm-hmm.
+
+[01:09:29] Art Bell:  
+to go through this procedure. That seems like a lot to them.
 
 [01:09:33] James V. Hardt:  
 It's about $165 an hour.

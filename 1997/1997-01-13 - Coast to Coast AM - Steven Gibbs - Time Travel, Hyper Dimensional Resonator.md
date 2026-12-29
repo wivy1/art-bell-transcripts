@@ -256,16 +256,22 @@ Yeah, mine's a slightly bit different setup. It's based on radionics. It- what i
 Yikes!
 
 [00:14:40] Steven Gibbs:  
-And when it creates two point, and whenever you have two points of resonance, you always get a time warp.
+And when it creates two point, and whenever you have two points of resonance, you always get a time warp. Always.
 
-[00:14:48] Art Bell:  
-Always?
+[00:14:49] Art Bell:  
+All right.
 
 [00:14:49] Steven Gibbs:  
 At least this is what my equation has stated.
 
 [00:14:52] Art Bell:  
-All right, Steven. Wait, wait, wait. You lost me. So if you lost me, you lost some others. Let's start at the beginning. Our- you said our soul.
+All right, Steven.
+
+[00:14:53] Steven Gibbs:  
+Or proven.
+
+[00:14:53] Art Bell:  
+Wait, wait, wait. You lost me. So if you lost me, you lost some others. Let's start at the beginning. Our- you said our soul.
 
 [00:15:02] Steven Gibbs:  
 Yeah, yeah. The- it steps up the soul energies that you transmit into it. Well, once you get the stick on the rubbing plate, it has a stick on the rubbing-
@@ -1562,7 +1568,13 @@ Yes.
 Fade out. Fade out. Cool. That's kind of like, oh, what was that movie? Oh, what was that movie on TV about the people in an aircraft airliner who went back in time? The name of that. All right. Anyway, those things too began to fade out. So, a physical object cannot necessarily stay in the wrong timeline very long.
 
 [01:18:28] Steven Gibbs:  
-No, unless of course it was somewhat predestined to stay there. I don't know. I think certain laws apply to retaining an object from another time period, depending on whether or not it was stolen or obtained by natural means.
+No, unless of course it was somewhat predestined to stay there. I don't know. I think certain laws apply to retaining an object from another time period-
+
+[01:18:38] Art Bell:  
+All right.
+
+[01:18:38] Steven Gibbs:  
+Depending on whether or not it was stolen or obtained by natural means.
 
 [01:18:44] Art Bell:  
 Ah. Could you ask Steve what would happen if you went back in time and something happened and you got killed back there somehow? Would you be dead back there only, or would you be dead in both times, past and present?
@@ -2415,7 +2427,13 @@ Saint Petersburg, Florida.
 St. Peter- oh, that's a big one. WHNZ, 570 on the dial, 10,000 watts in St. Petersburg. Now we ought to be able to hear them in Cuba.
 
 [02:04:06] Caller 11 (Mister Wee):  
-Outstanding. All right. I'm trying to be, I guess, an amateur astronomer, and my friends have told me that the Saturn telescopes are supposed to be the quality, and I'm not real familiar with the different types there are. I'm looking at one that has a 114-millimeter diameter mirror, a 5 by 24 viewfinder.
+Outstanding. All right. I'm trying to be, I guess, an amateur astronomer, and my friends have told me that the Saturn telescopes are supposed to be the quality, and I'm not real familiar with the different types there are. I'm looking at one that has a 114-millimeter diameter mirror-
+
+[02:04:26] Art Bell:  
+Yeah.
+
+[02:04:26] Caller 11 (Mister Wee):  
+A 5 by 24 viewfinder.
 
 [02:04:28] Art Bell:  
 Man, I'm not the right guy to- look, I got a telescope for Christmas, and I'm all the wrong guy to ask because number one, my wife had to put it together for me. Number two, since I got it, there hasn't been one clear day, except clear enough to go out and look at the mountain that's behind me here. Other than that, I haven't even been able to look at anything. It's really discouraging.

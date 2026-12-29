@@ -1328,7 +1328,13 @@ By the way, Emily in Everett, Washington, echoes something you said earlier. She
 Right on.
 
 [01:32:13] Art Bell:  
-So I would tend to agree with you, although there are a number of scientists, Stanton, who have said that we should not send out signals as we once did at Arecibo. By the way, yeah, yeah, that it's a dumb thing to do because we have no way of knowing really whether we're going to be sending these signals to somebody who will like us or regard us as breakfast toasters or something.
+So I would tend to agree with you, although there are a number of scientists, Stanton, who have said that we should not send out signals as we once did at Arecibo, by the way.
+
+[01:32:24] Stanton T. Friedman:  
+Yeah. Yeah, I know.
+
+[01:32:25] Art Bell:  
+That it's a dumb thing to do because we have no way of knowing really whether we're going to be sending these signals to somebody who will like us or regard us as breakfast toasters or something.
 
 [01:32:38] Stanton T. Friedman:  
 Well, you know, there again, it's the short-sighted thinking, though. Art, think about this for a minute. If we can, within the next 20 years, to be able to observe planets all over the place, and certainly within the next 100 years, to go throughout the local neighborhood, somebody, some,

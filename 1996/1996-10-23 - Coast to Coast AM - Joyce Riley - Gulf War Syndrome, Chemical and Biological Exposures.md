@@ -455,13 +455,19 @@ put that in a letter. This is the tragedy: is these men have been brought back h
 Military, the military is tested for drugs.
 
 [00:49:12] Joyce Riley:  
-Yes, absolutely. And the hemorrhagic disorders are something that we are seeing among Gulf War veterans right now. We can go into that a little bit later, but the troops are now told, "Well, you must do cocaine, and that's why you're bleeding." Well, these men don't do cocaine, and yes, they were tested, but they put it in their official record. The VA now is placing our troops on the following drugs, and I wish that Gulf War veterans would call in and confirm this: Prozac, Halcyon, yes sir, Prozac, Halcyon, Busbar, Zoloft, Ativan, and Paxil.
+Yes, absolutely. And the hemorrhagic disorders are something that we are seeing among Gulf War veterans right now. We can go into that a little bit later, but the troops are now told, "Well, you must do cocaine, and that's why you're bleeding." Well, these men don't do cocaine, and yes, they were tested, but they put it in their official record. The VA now is placing our troops on the following drugs, and I wish that Gulf War veterans would call in and confirm this: Prozac.
+
+[00:49:37] Art Bell:  
+Prozac?
+
+[00:49:37] Joyce Riley:  
+Halcyon. Yes sir, Prozac, Halcyon, Busbar, Zoloft, Ativan, and Paxil.
 
 [00:49:44] Art Bell:  
 Okay, Prozac and Halcyon; these are psycho
 
 [00:49:51] Joyce Riley:  
-Psychotropic drugs.
+Psychotropic drugs, yes sir.
 
 [00:49:52] Art Bell:  
 Psychotropic drugs. What about the other ones you named? I'm not familiar with them. Are they also in the same class?

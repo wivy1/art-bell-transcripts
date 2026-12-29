@@ -691,7 +691,7 @@ You've actually done this.
 Oh yeah. Oh yeah. I've got pictures in my book.
 
 [00:49:33] Art Bell:  
-Oh, that's- and you have a-
+Oh, that's- and you have a communica-
 
 [00:49:36] Philip Hoag:  
 I practice what I preach.
@@ -1282,10 +1282,16 @@ You're serious?
 As a heart attack. I wouldn't. I wouldn't kid you.
 
 [01:15:40] Art Bell:  
-That really- that really sucks.
+That really-
+
+[01:15:40] Caller 2:  
+And-
+
+[01:15:41] Art Bell:  
+That- that really sucks.
 
 [01:15:43] Caller 2:  
-Yeah.
+Yeah. I- I-
 
 [01:15:43] Art Bell:  
 I mean, how did- you know, as you guys broke up that day after getting that news, what was the talk between you like?

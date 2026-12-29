@@ -2544,11 +2544,11 @@ On video?
 [03:04:28] Caller 14 (Kathy):  
 Yes. A couple months ago, I recorded Linda Blair's "The World's Most Scariest Places." They went to Chillingham Castle in Northern England. I recorded the whole show, and at the end, this girl's down in the dungeon, and there's this mirror on a table behind her, and all the electrical equipment starts going off one by one. All the cameras in the other rooms, because they have those night vision cameras set up because it's just black.
 
-[03:04:51] Art Bell:  
-Yes.
+[03:04:50] Art Bell:  
+Yes. Yes. Yes.
 
-[03:04:51] Caller 14 (Kathy):  
-Yes. Well, just before her camera goes off, the mirror goes flying off the table, and so I thought, well, that's interesting. So I ran it back, and I ran it in slow motion, and you can see the ghost go by the camera. It comes from the right, goes to the left, and swirls back around and hits the mirror from the top. So, because I thought they were pulling it off with a string, and so I was running it in slow motion. And it's interesting.
+[03:04:52] Caller 14 (Kathy):  
+Well, just before her camera goes off, the mirror goes flying off the table, and so I thought, well, that's interesting. So I ran it back, and I ran it in slow motion, and you can see the ghost go by the camera. It comes from the right, goes to the left, and swirls back around and hits the mirror from the top. So, because I thought they were pulling it off with a string, and so I was running it in slow motion. And it's interesting.
 
 [03:05:19] Art Bell:  
 Well, I would say send it to me, but it's a copyrighted piece of material, so you can't do that.

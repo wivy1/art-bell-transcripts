@@ -526,10 +526,22 @@ Hey, Art! Happy birthday!
 Thank you.
 
 [00:41:49] Caller 8:  
-I wanted to ask you: Had you heard of a musical group called Shadowfax? Shadowfax. They kind of are similar to Cusco, but they've been around since like early '80s, I believe.
+I wanted to ask you: Had you heard of a musical group called Shadowfax?
+
+[00:41:54] Art Bell:  
+Shadowfax.
+
+[00:41:55] Caller 8:  
+They kind of are similar to Cusco, but they've been around since like early '80s, I believe.
 
 [00:42:00] Art Bell:  
-No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear them. Yeah. Because I've never heard anything quite like Cusco.
+No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear them.
+
+[00:42:05] Caller 8:  
+Yeah.
+
+[00:42:05] Art Bell:  
+Because I've never heard anything quite like Cusco.
 
 [00:42:08] Caller 8:  
 Yeah, they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
@@ -1268,7 +1280,13 @@ Top ten questions I would ask after waking from a three-month coma.
 All right.
 
 [01:20:11] Caller 16 (The Conservative Nightmare):  
-Number ten. Yes. Did anyone get the number of that truck? Number nine. Would someone please dust my face? Number eight. Can I have a giant pizza delivered? Number seven. How many new bullet holes are there in the White House? Number six. So I'm back on Earth. Would someone please give me a blow to the head? Number five, hey nurse, can you get me a cigarette? Number four, where's my wallet? Number three, have the Serbs taken Paris yet? Number two, would you please shut up with this OJ thing? And the number one question I would ask after waking from a three-month coma is, howdy ma'am, say, are you single?
+Number ten.
+
+[01:20:12] Art Bell:  
+Yes.
+
+[01:20:12] Caller 16 (The Conservative Nightmare):  
+Did anyone get the number of that truck? Number nine. Would someone please dust my face? Number eight. Can I have a giant pizza delivered? Number seven. How many new bullet holes are there in the White House? Number six. So I'm back on Earth. Would someone please give me a blow to the head? Number five, hey nurse, can you get me a cigarette? Number four, where's my wallet? Number three, have the Serbs taken Paris yet? Number two, would you please shut up with this OJ thing? And the number one question I would ask after waking from a three-month coma is, howdy ma'am, say, are you single?
 
 [01:20:49] Art Bell:  
 Yeah, now that that's the most likely of all, so you hit that one on the head. Never will I forget such questions. I believe you did ask many of the cruise partners we had years ago.
@@ -1940,7 +1958,19 @@ And there still is my dad. I should acknowledge that too. Yes, sir.
 I got one just like that too. Imagine that. Well, happy anniversary of your birth. I just want to remind you that the 50 years is just the chronological order of your husks aging, and has nothing to do with you, which is an eternal being. So think of it that way.
 
 [01:57:39] Art Bell:  
-I try to think of it that way. Indeed. I understand. That was very kind, sir. Thank you. Bye. Take care. Still, you know, I mean, there is little bumps and stuff in the road as you get older. There are little bumps, but hopefully, you acquire the wisdom as you go to deal with them with some temperance. And I think that's what you begin to acquire as you get older-some temperance. I will admit, when I was younger, I didn't have very much temperance. As a matter of fact, actually, very little temperance.
+I try to think of it that way. Indeed.
+
+[01:57:42] Caller 24:  
+I understand.
+
+[01:57:43] Art Bell:  
+That was very kind, sir. Thank you.
+
+[01:57:44] Caller 24:  
+Bye.
+
+[01:57:45] Art Bell:  
+Take care. Still, you know, I mean, there is little bumps and stuff in the road as you get older. There are little bumps, but hopefully, you acquire the wisdom as you go to deal with them with some temperance. And I think that's what you begin to acquire as you get older-some temperance. I will admit, when I was younger, I didn't have very much temperance. As a matter of fact, actually, very little temperance.
 
 I was a very intemperate, very-I have a lack of patience. I have a very strong drive for a lot of things, and I have a very big lack of patience with those who don't share that drive with me. And so I'm-I'm not, you know, I tended to be a very non-tolerant person. Not exactly a Barbra Streisand, but you know, close. And I think that's one of the reasons, her politics aside, I always admired her. She is such a driven, focused, and I'm sure a lot of people would say very bad-tempered kind of woman. But she knows what she wants, and she goes, and she gets it. And I'm kind of that way too. And when you're younger, you're not very tolerant of people who get in your way. All right, now here is yet another birthday greeting. I have no idea what it's going to be. We'll see.
 
@@ -2637,7 +2667,7 @@ How are you doing?
 Well, I'm doing fine.
 
 [02:27:52] Caller 36 (Kevin):  
-Well, happy.
+Well, happy birthday.
 
 [02:27:52] Art Bell:  
 I'm almost. Thank you. I'm almost wishing I was in Oklahoma City so I could tune into all your local TV newscasts and watch it all.

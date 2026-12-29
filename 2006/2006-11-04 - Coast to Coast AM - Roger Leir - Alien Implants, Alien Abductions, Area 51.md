@@ -164,7 +164,25 @@ Well, I hope it's a decent amount. I really do because I firmly feel here's my l
 Socialism to fascism, really?
 
 [00:23:50] Caller 3 (Cliff):  
-Well, that's what this new world order is really all about. Is about corporations controlling the world, not the people. You know, George Bush. Oh, absolutely! Corporations, definitely, because these politi-you know-when you say lobbyist and you say, "Well, politicians are influenced by lobbyists," define influenced. That's the key word. Money, money, money, money, money,
+Well, that's what this new world order is really all about. Is about corporations controlling the world, not the people. You know, George Bush make-
+
+[00:23:58] Art Bell:  
+You think so?
+
+[00:23:59] Caller 3 (Cliff):  
+Oh, absolutely! Corporations, definitely, because these politi-you know-when you say lobbyist and you say, "Well, politicians are influenced by lobbyists," define influenced. That's the key word.
+
+[00:24:13] Art Bell:  
+Money.
+
+[00:24:13] Caller 3 (Cliff):  
+Define-
+
+[00:24:14] Art Bell:  
+Money, money, money, money, money,
+
+[00:24:14] Caller 3 (Cliff):  
+Exactly!
 
 [00:24:15] Art Bell:  
 Money.
@@ -977,7 +995,13 @@ How long ago was this surgery? Now,
 She'd been complaining of discomfort in the toe. Well, you would too if you had a piece of metal stuck in your joint.
 
 [01:41:30] Art Bell:  
-With no memory of stepping on anything or any other causative factor, other than the abduction experience.
+Uh-huh. With no memory of stepping on anything or any other causative factor,
+
+[01:41:35] Roger Leir:  
+No.
+
+[01:41:35] Art Bell:  
+Other than the abduction experience.
 
 [01:41:37] Roger Leir:  
 No, just happened suddenly, and in fact, she's a nurse. She works for Kaiser, and she went in for some other reason. She injured her ankle, sprained her ankle, or something, and like some of the other cases, they took X-rays and said, "Oh, you got metal in your toe." Oh no, I don't. I never stepped on- There it is.

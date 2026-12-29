@@ -1955,7 +1955,13 @@ Yes, and that may be the case too. I mean, you know, the legs are pretty useless
 But they don't remember that.
 
 [02:30:35] Robert Zimmerman:  
-I think it's less of a problem. I do. I think that it's becoming more obvious that those that ask that question are speaking from ignorance rather than knowledge, instead of the other way around, and I think that's the battle is becoming won. Is the way I look at it. I'm an optimist in this respect, but I actually think, based on my experience, that these questions are the question now comes out: How can we use the use space to benefit us rather than why should we bother going?
+I think it's less of a problem. I do.
+
+[02:30:37] Art Bell:  
+Okay.
+
+[02:30:38] Robert Zimmerman:  
+I think that it's becoming more obvious that those that ask that question are speaking from ignorance rather than knowledge, instead of the other way around, and I think that's the battle is becoming won. Is the way I look at it. I'm an optimist in this respect, but I actually think, based on my experience, that these questions are the question now comes out: How can we use the use space to benefit us rather than why should we bother going?
 
 [02:31:04] Art Bell:  
 Gotcha. West of the Rockies, you're on the air with Robert Zimmerman.

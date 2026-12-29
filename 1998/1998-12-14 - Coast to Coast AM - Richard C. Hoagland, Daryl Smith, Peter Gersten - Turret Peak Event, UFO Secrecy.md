@@ -483,10 +483,10 @@ At Horseshoe Ranch on Bloody Basin Road.
 All right.
 
 [00:31:30] Daryl Smith:  
-Exactly. And during that evening, as we were walking, I told Kevin because a few times Kevin has a problem with his knee and has a bad leg, and I told Kevin that we can't stop because there was a few times where Kevin wanted to stop, and I told him that the way the temperature is out there, there's no way that we're going to stop because there's no way that we'd be able to survive properly.
+Exactly. And during that evening, as we were walking, I told Kevin because a few times Kevin has a problem with his knee and has a bad leg, and I told Kevin that we can't stop because there was a few times where Kevin wanted to stop, and I told him that the way the temperature is out there, there's no way that we're going to stop because there's no way that we'd be able to survive properly out there.
 
 [00:31:55] Art Bell:  
-Yeah, you stop, you freeze.
+Yeah, you stop, you freeze. You die.
 
 [00:31:57] Daryl Smith:  
 Exactly.

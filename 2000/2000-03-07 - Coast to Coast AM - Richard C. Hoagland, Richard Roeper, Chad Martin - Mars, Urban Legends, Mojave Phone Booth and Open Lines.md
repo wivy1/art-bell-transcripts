@@ -1589,10 +1589,22 @@ Are you familiar with this one?
 I need to hear more about.
 
 [01:42:12] Art Bell:  
-Okay. Okay. Here comes. Here comes. Here comes. And so, a school bus was on the railroad tracks, and a train collided with it. It was horrible tragedy. Bunch children were killed, and the story is that if you park your car on the railroad tracks and just put it in neutral, that little hands, people put talcum powder on the back of their cars. Little hands will leave prints, and your car will move off the railroad tracks. Yeah.
+Okay. Okay. Here comes. Here comes. Here comes. And so, a school bus was on the railroad tracks, and a train collided with it. It was horrible tragedy. Bunch children were killed, and the story is that if you park your car on the railroad tracks and just put it in neutral, that little hands, people put talcum powder on the back of their cars. Little hands will leave prints, and your car will move off the railroad tracks.
+
+[01:42:45] Richard Roeper:  
+Wow.
+
+[01:42:46] Art Bell:  
+Yeah.
 
 [01:42:47] Richard Roeper:  
-Yeah. You know, I'll tell you, I wouldn't discount that one, and I don't know. I don't know if I'd want to give that test myself out there on the railroad tracks. But
+I-
+
+[01:42:47] Caller 2:  
+And-
+
+[01:42:47] Richard Roeper:  
+Yeah, I- you know, I'll tell you, I wouldn't discount that one, and I don't know. I don't know if I'd want to give that test myself out there on the railroad tracks. But
 
 [01:42:57] Caller 2:  
 And Art and Richard, with this baseball one that's been bugging me for years, Richard, is anyone buried under home plate in any stadium or under any of the bases?

@@ -1013,7 +1013,13 @@ Well, that's pretty serious stuff, though. I mean, writing out something as seri
 Control.
 
 [01:07:27] Art Bell:  
-Control. Sure. Religion is about- it certainly is about control, isn't it? And if you think you're coming back, then
+Control.
+
+[01:07:28] Bryan Jameison:  
+Sure.
+
+[01:07:29] Art Bell:  
+Religion is about- it certainly is about control, isn't it? And if you think you're coming back, then
 
 [01:07:35] Bryan Jameison:  
 You're going to be a nicer guy.

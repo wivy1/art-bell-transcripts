@@ -2126,10 +2126,10 @@ I don't know if we can take another week like we did last week. I'm a wreck. Ah.
 That must be a question for me, not Richard.
 
 [02:34:49] Caller 8 (Jerry):  
-Yeah, I'm sorry.
+Yeah, Art, I'm sorry. Yeah.
 
 [02:34:50] Art Bell:  
-Yeah. Yes. Do you have a question for Richard?
+Yes. Do you have a question for Richard?
 
 [02:34:53] Caller 8 (Jerry):  
 Yeah, I sure do. Richard, let me ask you this: If you drew a line through the Great Pyramid in Egypt using the side angle of what is it, fifty-one point some odd degrees, would that line going northwest would that bisector come anywhere close to Stonehenge?
@@ -2454,16 +2454,16 @@ Yeah. And I was getting shivers, and I wondered, Richard, if you thought that th
 Absolutely.
 
 [02:59:51] Caller 11:  
-Absolutely.
+Absolutely?
 
 [02:59:52] Richard C. Hoagland:  
-Yep.
+Yep. Absolutely.
 
 [02:59:52] Caller 11:  
-Absolutely.
+What relation?
 
 [02:59:54] Richard C. Hoagland:  
-What relation? Well, I have met with Frances Barwood. After Art had her on the show, I was down in the Southwest visiting some friends, and we decided after we had gone to visit Art that we would go and see Frances Barwood. And we spent about a day and a half with her and her very nice husband Mike, and had an extraordinarily interesting time and learned a lot about you know her politics and her representation and the astonishing opposition she's encountered for simply asking you know the question.
+Well, I have met with Frances Barwood. After Art had her on the show, I was down in the Southwest visiting some friends, and we decided after we had gone to visit Art that we would go and see Frances Barwood. And we spent about a day and a half with her and her very nice husband Mike, and had an extraordinarily interesting time and learned a lot about you know her politics and her representation and the astonishing opposition she's encountered for simply asking you know the question.
 
 [03:00:31] Art Bell:  
 Yes,

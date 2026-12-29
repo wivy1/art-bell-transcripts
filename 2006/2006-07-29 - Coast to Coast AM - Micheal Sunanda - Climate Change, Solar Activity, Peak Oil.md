@@ -250,10 +250,16 @@ I couldn't get through. But -
 Well, you're through now. So what is it you wanted to say?
 
 [00:34:57] Caller 5 (Inventor X):  
-Yeah, I just wanted to let you and your audience know there in the Pine Barrens in New Jersey. Yeah. There may be a ancient civilization called the Azkins. A-Z-K-I-N-S. They may be 1,000 years old, and if you dig up the artifacts, you may find communities, skyscrapers, and cars. Okay.
+Yeah, I just wanted to let you and your audience know there in the Pine Barrens in New Jersey.
+
+[00:35:06] Art Bell:  
+Yeah.
+
+[00:35:06] Caller 5 (Inventor X):  
+There may be a ancient civilization called the Azkins. A-Z-K-I-N-S. They may be 1,000 years old, and if you dig up the artifacts, you may find communities, skyscrapers, and cars.
 
 [00:35:32] Art Bell:  
-Well, I know that sounds pretty crazy. I don't know about the Azkins, but many people postulate that man has been here on Earth before. That we have built cities, we have built civilizations, we have built all kinds of things, including, as he just mentioned, skyscrapers and what we would regard as reasonably modern buildings. And all of this, many times, has come and gone in catastrophic events of various sorts that have been visited upon the Earth in some sort of cyclic fashion, and that could well be. There's also, by the way, a publication called. Since we've had a couple of New Jersey calls now, it's called Weird New Jersey. It's quite good, and New Jersey just doesn't seem like a place for the weird. But I can assure you, it is, in fact, pretty weird. Let's go, I guess, east of the Rockies and say hi. Good morning. You're on the air.
+Okay. Well, I know that sounds pretty crazy. I don't know about the Azkins, but many people postulate that man has been here on Earth before. That we have built cities, we have built civilizations, we have built all kinds of things, including, as he just mentioned, skyscrapers and what we would regard as reasonably modern buildings. And all of this, many times, has come and gone in catastrophic events of various sorts that have been visited upon the Earth in some sort of cyclic fashion, and that could well be. There's also, by the way, a publication called. Since we've had a couple of New Jersey calls now, it's called Weird New Jersey. It's quite good, and New Jersey just doesn't seem like a place for the weird. But I can assure you, it is, in fact, pretty weird. Let's go, I guess, east of the Rockies and say hi. Good morning. You're on the air.
 
 [00:36:26] Caller 6 (Greg):  
 Hi, Art. It's Greg from Cincinnati.

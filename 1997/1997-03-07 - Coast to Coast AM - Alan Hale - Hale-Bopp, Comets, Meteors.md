@@ -227,7 +227,13 @@ Okay.
 I take it that you've not noted any course corrections thus far with Hale-Bopp.
 
 [00:17:30] Alan Hale:  
-Okay, let me tell you what I believe is for the probable start of that whole business. Once the comet's discovered, the idea is what's its orbit. So, astronomers from around the world, needs to be both professional and amateur astronomers, will go out make precise measurements of its position. Then, once we have a baseline of usually two or three days, we can calculate an orbit and see what the comet's doing. Was it how far out is it? How close is it going to get to the sun or Earth, and so Hale-Bopp presented a very difficult case because it was so far out; it was very difficult to get any kind of a decent orbit for it. In fact, the first orbit, which was published, I guess, three or four days after its discovery, did indicate that it was far out and was coming in close, but that it was so uncertain. I mean, really, they had almost nothing to work with.
+Okay, let me tell you what I believe is for the probable start of that whole business. Once the comet's discovered, the idea is what's its orbit. So, astronomers from around the world, needs to be both professional and amateur astronomers, will go out make precise measurements of its position.
+
+[00:17:48] Art Bell:  
+Mm-hmm.
+
+[00:17:49] Alan Hale:  
+Then, once we have a baseline of usually two or three days, we can calculate an orbit and see what the comet's doing. Was it how far out is it? How close is it going to get to the sun or Earth, and so on. Hale-Bopp presented a very difficult case because it was so far out; it was very difficult to get any kind of a decent orbit for it. In fact, the first orbit, which was published, I guess, three or four days after its discovery, did indicate that it was far out and was coming in close, but that it was so uncertain. I mean, really, they had almost nothing to work with.
 
 [00:18:25] Art Bell:  
 Ah, so in other words, as they refined the orbit of Hale-Bopp, it appeared to some people that these were course corrections.
@@ -472,7 +478,19 @@ Yes.
 Although, depending on how the results are, the Martian fossils that were putatively announced last year that may give us a sample of two, if that turns out to be verified. But my own personal feeling is that we know life got started here on the Earth, and it's hard to believe that life would be so rare. The processes would actually be so so rare that would only take place once. If it, the same physics and the same chemistry that works here on Earth should work everywhere else throughout the universe. It did. Life got started here. Life should therefore get started as long as the environmental conditions are suitable anywhere. Really, not the universe. So my own feeling is is that there is probably a lot of life throughout the universe.
 
 [00:36:20] Art Bell:  
-Creation, evolution, common, not rare. Okay. Enter the comet. Now, is it possible that a comet? Remember when you were a kid and you had a daisy and you went and the seeds went everywhere? Is a comet possibly a sort of a Johnny, a universal Johnny Appleseed, delivering the seeds of life?
+Creation, evolution, common, not rare. Okay. Enter the comet.
+
+[00:36:25] Alan Hale:  
+Mm-hmm.
+
+[00:36:26] Art Bell:  
+Now, is it possible that a comet? Remember when you were a kid and you had a daisy and you went and the seeds went everywhere?
+
+[00:36:33] Alan Hale:  
+Mm-hmm.
+
+[00:36:35] Art Bell:  
+Is a comet possibly a sort of a Johnny, a universal Johnny Appleseed, delivering the seeds of life?
 
 [00:36:44] Alan Hale:  
 Oh, that idea has been batted around occasionally. I don't think there's a lot of support or a lot of evidence for that particular idea. One idea which does have some support among a lot of astronomers is we know that one of the primary constituents of a comet is water.
@@ -1351,7 +1369,13 @@ Uh-huh.
 Tom is an amateur astronomer who works and lives around Phoenix and was out with a few of his friends when he found the same little fuzzy object that I did at around the same time, and we've gotten to know each other. We've met met on a few occasions. We've done a few joint appearances, and he has done a few speaking engagements on his own. He's a quieter guy than I am. I he knows how to keep his mouth shut, whereas I don't. And but he's actually an incredibly nice guy, and is helping with this world pedestal that we're kind of being both kind of being put on for a while.
 
 [01:32:46] Art Bell:  
-It really is going to be a kind of an interesting couple of months for you now, because I think even though the media at a gigantic level has not yet grasped this, they're about to.
+It really is going to be a kind of an interesting couple of months for you now,
+
+[01:32:51] Alan Hale:  
+Mm-hmm.
+
+[01:32:52] Art Bell:  
+Because I think even though the media at a gigantic level has not yet grasped this, they're about to.
 
 [01:32:58] Alan Hale:  
 Yeah, they're in the process of doing that right now. I've had, I'm getting, like I say, quite a few interviews. I give three or four interviews a day right now.

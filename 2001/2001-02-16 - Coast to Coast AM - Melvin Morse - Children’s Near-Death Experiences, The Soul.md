@@ -2051,13 +2051,31 @@ Mark the Spark, West Palm Beach, Florida.
 Hi, Mark. Welcome.
 
 [02:13:36] Caller 4 (Mark):  
-Hi. Listen, great show. I love your show.
+Hi. Listen, great show. I love your show. Welcome back.
 
 [02:13:39] Art Bell:  
-Welcome back.
+Thank you.
 
-[02:13:39] Caller 4 (Mark):  
-Thank you. Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years, and I received a shock by high voltage. It was 220 volts, and since then, I had it wasn't a near-death experience, but at the time that it happened, I was on a ladder, and I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
+[02:13:40] Caller 4 (Mark):  
+Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years,
+
+[02:13:48] Melvin Morse:  
+Uh-huh.
+
+[02:13:49] Caller 4 (Mark):  
+And I received a shock by high voltage. It was 220 volts,
+
+[02:13:53] Melvin Morse:  
+Yeah.
+
+[02:13:53] Caller 4 (Mark):  
+And since then, I ha- it wasn't a near-death experience, but at the time that it happened, I was on a ladder,
+
+[02:14:00] Melvin Morse:  
+Mm-hmm.
+
+[02:14:00] Caller 4 (Mark):  
+And I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
 
 [02:14:11] Melvin Morse:  
 Right, right,

@@ -331,7 +331,19 @@ We knew it would be Indonesia, but getting the exact coordinates down, the latit
 Yes.
 
 [00:50:47] Edward A. Dames:  
-Okay, now that's not difficult for us to do, and it does not take long. Latitude lines don't move. I mean, as the Earth spins around, the latitude line stays the same. So for remote viewers, it's pretty easy to sense north or south of a given line when we use our terrain index reference system, but longitude is more difficult and takes at least twice as much work. It would take, for instance, about a day and a half, sometimes two days, to work out longitude.
+Okay, now that's not difficult for us to do, and it does not take long. Latitude lines don't move. I mean, as the Earth spins around,
+
+[00:50:55] Art Bell:  
+That's right.
+
+[00:50:56] Edward A. Dames:  
+The latitude line stays the same.
+
+[00:50:57] Art Bell:  
+That's right.
+
+[00:50:57] Edward A. Dames:  
+So for remote viewers, it's pretty easy to sense north or south of a given line when we use our terrain index reference system, but longitude is more difficult and takes at least twice as much work. It would take, for instance, about a day and a half, sometimes two days, to work out longitude.
 
 [00:51:15] Art Bell:  
 Well, I recall when you made that prediction, as well as a couple of others, you said that you're going to start really sticking your neck out in order to prove to the world that remote viewing is real.

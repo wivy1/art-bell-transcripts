@@ -533,7 +533,13 @@ You are, huh?
 This is the last time I ever get to call this number.
 
 [00:51:09] Art Bell:  
-Why? Oh, that's true. The first and last time. This is your big shot.
+Why is-
+
+[00:51:09] Caller 8 (Lyle):  
+I'm a first-time caller.
+
+[00:51:09] Art Bell:  
+Oh, that's true. The first and last time. This is your big shot.
 
 [00:51:13] Caller 8 (Lyle):  
 Yeah, I had a couple comments and questions. First of all, all these kind of hyped-up Christians that call you.

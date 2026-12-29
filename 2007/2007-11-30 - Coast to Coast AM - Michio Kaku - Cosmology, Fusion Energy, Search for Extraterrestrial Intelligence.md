@@ -392,7 +392,13 @@ All right. Look, we can't let the country become overrun by idiots. That's the b
 Glad to be back on the show, Art. It's been too long.
 
 [00:41:07] Art Bell:  
-It has been, Professor. Before we even get to what I'm surprised we're going to be talking about tonight, there was an article in New Scientist, which I'm sure you're aware of. A couple of fellows, Professor Lawrence Krauss of Case Western and James Dent of Vanderbilt. Now, I you know Schrödinger's cat. I never worried too much about whether the cat was alive or dead, but if the observation of dark energy, I mean, they're suggesting that the mere observation of dark energy, like the cat situation, may actually mean nudging our universe closer to its own demise. Just by observing it.
+It has been.
+
+[00:41:08] Michio Kaku:  
+Mm-hmm.
+
+[00:41:09] Art Bell:  
+Professor, before we even get to what I'm surprised we're going to be talking about tonight, there was an article in New Scientist, which I'm sure you're aware of. A couple of fellows, Professor Lawrence Krauss of Case Western and James Dent of Vanderbilt. Now, I you know Schrödinger's cat. I never worried too much about whether the cat was alive or dead, but if the observation of dark energy, I mean, they're suggesting that the mere observation of dark energy, like the cat situation, may actually mean nudging our universe closer to its own demise. Just by observing it.
 
 [00:42:00] Michio Kaku:  
 Well, that particular article I haven't seen. I write for New Scientist magazine. I have an article in the, I think, the October issue of New Scientist. I haven't seen that particular article, but for your listeners, let me sort of give you some background. Dark energy makes up about 73% of the total matter energy content of the universe. You and me, okay. The higher elements like lithium, helium, nitrogen, we make up 0.03% of the universe. So the universe is overwhelmingly dark, okay. The stars you see in the heavens, they only make up about 4%,
@@ -1154,7 +1160,19 @@ Mm-hmm.
 But my gosh, it could be virtually anywhere. So even these 350 telescopes are going to be looking at or near the hydrogen frequency.
 
 [01:49:07] Michio Kaku:  
-That's right, and they're not going to look for laser frequencies, for example. You know, instead of having these radiations spread out as the inverse square law, you can have laser beams concentrate energy much more efficiently than electromagnetic spectrum. What they're looking for is waste heat. That is the second law of thermodynamics: waste electromagnetic radiation that leaks out. They're looking for the "I Love Lucy" transmissions that accidentally seep out into outer space, and you have no control over them, right? If these aliens communicate by laser beams, they'll be directed, and it'll be much more difficult to eavesdrop on their conversations if they use directed energy like lasers. But of course, you know our equipment is not sensitive to those frequencies, so that's why I only give it a few percent. But it's the best shot we've had since the beginning of this whole process back in the post-war era.
+That's right, and they're not going to look for laser frequencies, for example. You know, instead of having these radiations spread out as the inverse square law, you can have laser beams concentrate energy
+
+[01:49:20] Art Bell:  
+Sure.
+
+[01:49:20] Michio Kaku:  
+much more efficiently than electromagnetic spectrum.
+
+[01:49:23] Art Bell:  
+Mm-hmm.
+
+[01:49:23] Michio Kaku:  
+What they're looking for is waste heat. That is the second law of thermodynamics: waste electromagnetic radiation that leaks out. They're looking for the "I Love Lucy" transmissions that accidentally seep out into outer space, and you have no control over them, right? If these aliens communicate by laser beams, they'll be directed, and it'll be much more difficult to eavesdrop on their conversations if they use directed energy like lasers. But of course, you know our equipment is not sensitive to those frequencies, so that's why I only give it a few percent. But it's the best shot we've had since the beginning of this whole process back in the post-war era.
 
 [01:50:05] Art Bell:  
 How likely is it, Professor, that another civilization would recognize hydrogen, the hydrogen marker, as a pretty spiffy place to send? An intentional signal,
@@ -1463,7 +1481,7 @@ Okay, let's see. You have a bunch of hoops. Each hoop, of course, would be an el
 Yes.
 
 [02:18:40] Michio Kaku:  
-What is the overall configuration of these hoops? That's the key. These hoops make what kind of envelope, as we say?
+What is the overall configuration of these hoops? That's the key. These hoops make what kind of envelope, as we say? What kind of-
 
 [02:18:48] Caller 8 (Charles):  
 Well, it makes a overall a wasp waist magnetic field. It's like a linear. It's like a solenoidal. It's more intensely pinched in the center. A wasp waist wise,

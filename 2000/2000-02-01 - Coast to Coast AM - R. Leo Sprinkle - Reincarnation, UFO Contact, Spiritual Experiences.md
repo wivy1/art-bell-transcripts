@@ -1920,7 +1920,13 @@ It's like your area of North Carolina is a magnet for terrible weather. Whether 
 Oh, it's kicking our butt, and here in Lumberton they've basically run all the factories off, and the pig farms, a lot of them are having to close out. So basically, we're turning to a retirement center.
 
 [02:23:29] Art Bell:  
-Well, a lot of North Carolina is really beautiful, and it makes a good place to retire too. Cost of living is very reasonable. It's a nice place.
+Well, a lot of North Carolina is really beautiful, and it makes a good place to retire too.
+
+[02:23:34] Caller 16 (James):  
+Oh, yes.
+
+[02:23:34] Art Bell:  
+Cost of living is very reasonable. It's a nice place.
 
 [02:23:38] Caller 16 (James):  
 Well, I just wanted to say, enjoy listening to your show. I wanted to tell you one quick thing before I hang up,

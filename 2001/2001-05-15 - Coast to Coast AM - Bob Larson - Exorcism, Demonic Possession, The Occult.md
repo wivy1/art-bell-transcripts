@@ -1850,7 +1850,13 @@ Like the Mayan calendar coming to close. Yeah, I don't know. I only know that I 
 Is it all? I've often wondered though, is it all part of a long-term evolutionary cycle of our development on this planet as we move through these various stages of our galaxy?
 
 [02:21:52] Art Bell:  
-Look what they're finding half a mile below the ocean near Cuba. All right, it's amazing. Now think about it for a moment. Maybe that means that there was another civilization on this Earth at one time, and we're just now discovering the remnants of it. People have frequently said, "Oh, that couldn't be." If there was another civilization, you know, where are the roads? Where are the buildings? Guess what? Maybe we just found some.
+Look what they're finding half a mile below the ocean near Cuba.
+
+[02:21:57] Caller 9 (Kevin):  
+I heard that. That's amazing.
+
+[02:21:58] Art Bell:  
+All right, it's amazing. Now think about it for a moment. Maybe that means that there was another civilization on this Earth at one time, and we're just now discovering the remnants of it. People have frequently said, "Oh, that couldn't be." If there was another civilization, you know, where are the roads? Where are the buildings? Guess what? Maybe we just found some.
 
 [02:22:24] Caller 9 (Kevin):  
 Yeah.
