@@ -153,7 +153,13 @@ Well, I doubt if you'd get anything. You know, you know, it's national security.
 We felt nothing.
 
 [00:10:04] Charles Watson:  
-Right. Oh no, they felt it strongly, but no damage. You know, and you, I imagine over a period of a month or so, some information will come out that you know those poor cinder walls were knocked flat or something. I don't know.
+Right. Oh no, they felt it strongly,
+
+[00:10:08] Art Bell:  
+Yeah.
+
+[00:10:08] Charles Watson:  
+But no damage. You know, and you, I imagine over a period of a month or so, some information will come out that you know those poor cinder walls were knocked flat or something. I don't know.
 
 [00:10:18] Art Bell:  
 Yeah. How do we then tie that to when California falls in the ocean?
@@ -1380,7 +1386,13 @@ Yes.
 I've been dialing ever since. That's been about three weeks, and now I'm through. You mentioned something about wanting some information on the Christian Identity group.
 
 [01:19:02] Art Bell:  
-Oh yes. Oh yes.
+Oh yes.
+
+[01:19:03] Caller 10:  
+Okay.
+
+[01:19:03] Art Bell:  
+Oh yes. Uh-huh.
 
 [01:19:04] Caller 10:  
 All right. Well, to give you a little background, I'm a, I have a bachelor's degree in religious history from Xavier University down in Cincinnati.

@@ -608,16 +608,16 @@ And I was pretty mad, and I was really, really upset because it means I'm not go
 And nevertheless, you pack this thing up.
 
 [00:32:15] Chris:  
-And I just got to the base, and I told my group was already ordered by the general staff to be at the. They were flown there to fly us to extra security with the plane. But then and before they loaded the disc, but they didn't load the two body bags.
+And I just got to the base, and I told my group was already ordered by the general staff to be at the. They were flown there to fly us to extra security with the plane. But then and before they loaded the disc, but they didn't load the two body bags at the time.
 
 [00:32:40] Art Bell:  
-At the time,
+Two-
 
 [00:32:41] Chris:  
-I don't know.
+I don't know-
 
-[00:32:42] Art Bell:  
-Two body bags came separately.
+[00:32:41] Art Bell:  
+Two body bags. Two body bags came separately?
 
 [00:32:44] Chris:  
 The two body bags came separately at the time, and I asked them to open it up because I was very suspicious, and I had a very bad temper about things closed because of all the bombs and stuff we had dismantled in the past.
@@ -659,7 +659,13 @@ General, I mean, certainly, if not prior to, then by the time you unzipped those
 When we were flying, and I had the time to sit down and thinking, it hit me closer we got to the but only when I was the pressure was off me, I realized what the hell I did. Because when I was at sea on the ship, I have time for myself, and then I sort of figured out what was going on.
 
 [00:35:52] Art Bell:  
-And by that you mean the order that you gave to have it shot down. You realize suddenly what you that's right had done.
+And by that you mean the order that you gave to have it shot down. You realize suddenly what you had-
+
+[00:35:58] Chris:  
+That's right.
+
+[00:35:58] Art Bell:  
+had done.
 
 [00:35:59] Chris:  
 Okay, and there is one that during the flight woke up.
@@ -668,7 +674,7 @@ Okay, and there is one that during the flight woke up.
 I beg your pardon. Did you say one woke up?
 
 [00:36:09] Chris:  
-One woke up during the flight, and we one of the one of my men who was always on patrol with me took a butt of a gun and hit but he broke his fingers doing that.
+One woke up during the flight, and we one of the one of my men who was always on patrol with me took a butt of a gun and hit it. But he broke- he broke his fingers doing that.
 
 [00:36:25] Art Bell:  
 Oh my God!

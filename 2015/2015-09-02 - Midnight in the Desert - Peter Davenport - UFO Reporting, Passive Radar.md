@@ -74,10 +74,22 @@ Boy, you know this new age of drones, Peter, is going to make it hard.
 No, I don't think so, Art. Because even drones have to have conventional lighting when they fly at night, as agreed to by ICAO, the International Oh Committee on Aerial
 
 [00:18:21] Art Bell:  
-Something or Another
+Something or another. But listen
 
 [00:18:22] Peter Davenport:  
-Organization. Yeah, the International Civil Aviation Organization. That's what it is. And even drones have to have conventional lights on them. If they didn't, and somebody bumped into one at high speed, then they've got real trouble.
+Organization. Yeah, the International Civil Aviation Organization.
+
+[00:18:26] Art Bell:  
+Yeah.
+
+[00:18:26] Peter Davenport:  
+That's what it is.
+
+[00:18:28] Art Bell:  
+All right.
+
+[00:18:28] Peter Davenport:  
+And even drones have to have conventional lights on them. If they didn't, and somebody bumped into one at high speed, then they've got real trouble.
 
 [00:18:37] Art Bell:  
 Well, I'm talking about the toys. I, you know, I've got a drone. I should admit it. I've got a drone, and I have played and played with it. I've had it up higher than I should have. I've done things I shouldn't have. And listen, Peter, trust me when I tell you this is the truth. They are selling kits that you can put together to make your drone. It'll light it up like a Christmas tree with LEDs. You can make your drone look just like a UFO.
@@ -806,10 +818,28 @@ Yes, I was certainly in that the fairly in fact at the beginning I think if I re
 I presume I don't know what the laws dictate on that but it is really dramatic sighting material and the interesting thing about the video is that as that object passes over Ontario, Canada, you can see a very subtle object that streaks from ground level up and appears to merge with the object.
 
 [01:29:26] Art Bell:  
-Merge. Merge. Merge. All right. In these 21 years that you've been doing all this, have you ever been contacted by the U.S. government in any form? And if so, what did they say?
+Merge.
+
+[01:29:26] Peter Davenport:  
+This is in the video.
+
+[01:29:27] Art Bell:  
+Merge.
+
+[01:29:29] Peter Davenport:  
+Merge.
+
+[01:29:29] Art Bell:  
+All right. In these 21 years that you've been doing all this, have you ever been contacted by the U.S. government in any form? And if so, what did they say?
 
 [01:29:44] Peter Davenport:  
-Yep. An emphatic yes to your question. Really, a good question. We are contacted most frequently by the Federal Aviation Administration, and they direct citizens and direct pilots to our center who believe that they've seen something or encountered something very unusual, and I am deeply, deeply indebted to the Federal Aviation Administration for their doing this, because some of the best reports we can get, in theory, are from commercial pilots who see these things. And a commercial pilot who sees one of these objects and is willing to report it, as you suggested earlier in the program, is a rare pilot indeed. But they're becoming much more frequent. So we're contacted by them. We're contacted by the National Weather Service. We're contacted by military facilities, and I've been contacted by both the FBI and the CIA, who had interest in some of my work, and in fact, oh, just about three years ago, there was a newspaper article published in Seattle, the Seattle Weekly.
+Yep. An emphatic yes to your question.
+
+[01:29:48] Art Bell:  
+Really?
+
+[01:29:48] Peter Davenport:  
+A good question. We are contacted most frequently by the Federal Aviation Administration, and they direct citizens and direct pilots to our center who believe that they've seen something or encountered something very unusual, and I am deeply, deeply indebted to the Federal Aviation Administration for their doing this, because some of the best reports we can get, in theory, are from commercial pilots who see these things. And a commercial pilot who sees one of these objects and is willing to report it, as you suggested earlier in the program, is a rare pilot indeed. But they're becoming much more frequent. So we're contacted by them. We're contacted by the National Weather Service. We're contacted by military facilities, and I've been contacted by both the FBI and the CIA, who had interest in some of my work, and in fact, oh, just about three years ago, there was a newspaper article published in Seattle, the Seattle Weekly.
 
 [01:31:00] Art Bell:  
 Yes.
@@ -890,7 +920,25 @@ Well, as you know, President Clinton has been diagnosed now with cancer of the b
 Carter. Carter,
 
 [01:42:50] Art Bell:  
-Carter, I'm sorry. Carter, of course, Clinton. So you, anyway, you think that he stumbled over something or was dragged somewhere and injured himself that way at the notification point or so of that incident?
+Carter, I'm sorry.
+
+[01:42:51] Peter Davenport:  
+Yeah.
+
+[01:42:51] Art Bell:  
+Carter, of course.
+
+[01:42:52] Peter Davenport:  
+Yeah.
+
+[01:42:52] Art Bell:  
+Clinton. Sheesh. So you, anyway, you think that he stumbled over something or was dragged somewhere
+
+[01:43:03] Peter Davenport:  
+Well
+
+[01:43:03] Art Bell:  
+and injured himself that way at the notification point or so of that incident?
 
 [01:43:11] Peter Davenport:  
 Yeah, let me give our audience a little tidbit that they can do on their own to try to confirm or repudiate what I've just said. The issue of Newsweek that was published after Vice President Cheney injured his hunting partner, I think, down in Texas.

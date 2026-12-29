@@ -1692,10 +1692,10 @@ Can you imagine a cube?
 Yes.
 
 [01:09:11] Caller 11:  
-Well, then split that into plane. Those are two-dimensional spaces.
+Well, then split that into plane. Those are two-dimensional spaces. There's an-
 
-[01:09:15] Art Bell:  
-There's an. Oh, I see. I see.
+[01:09:16] Art Bell:  
+Oh, I see. I see.
 
 [01:09:17] Caller 11:  
 So if you take that a step higher, there's an infinite number of three-dimensional in a fourth or fifth dimension.
@@ -2073,7 +2073,13 @@ Okay, I got the wrong impression.
 Yeah. No, no, the CIA business. That's another aspect of it that bothered me. You know, Stan said, "Well, the CIA had commissioned somebody apparently to to give him a drug, truth drug, and you know he says he has records of it, but can't show them to anybody, and that bothered me. And with regard to the hypnotic records and all the rest of it, I guess you know he's shown his wife or somebody close by, but does not show people who inquire about it."
 
 [01:28:09] Caller 18:  
-Mm-hmm. I agree. Yeah, that bothered me too.
+Mm-hmm.
+
+[01:28:11] Art Bell:  
+And-
+
+[01:28:11] Caller 18:  
+I agree. Yeah, that bothered me too.
 
 [01:28:13] Art Bell:  
 Yeah.

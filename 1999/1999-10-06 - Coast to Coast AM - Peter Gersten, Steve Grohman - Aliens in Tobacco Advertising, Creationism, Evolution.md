@@ -3293,10 +3293,10 @@ Okay, we'll do. And listen, you know those people that were slamming Terence McK
 Thanks for the call. You take care.
 
 [02:41:32] Caller 16:  
-You too,
+You too, Art.
 
 [02:41:33] Art Bell:  
-Right? Right. Terence McKenna is a good person, and because Terence McKenna has experimented with psychedelic drugs, doesn't mean he's going to hell. And frankly, that's some of what I've been getting, and it's repulsive to me. I'm sorry. I don't agree with my earlier guest. I don't think that people who have worshipped Buddha or Muhammad or any one of the other religions that surround our world and are so common, but do not have these specific word that Christians have are going to hell. The broad road to hell, I think he said. I just don't, I don't buy that. But I think it's valuable to have it on the air. He's definitely a fire-breathing fundamentalist Christian, and having that on the air is pretty good stuff every now and then. You need to do that so that you understand. Well, actually, it'll help you understand the Brookings report when you read that. First-time caller line, you're on the air. Hi.
+Right. Terence McKenna is a good person, and because Terence McKenna has experimented with psychedelic drugs, doesn't mean he's going to hell. And frankly, that's some of what I've been getting, and it's repulsive to me. I'm sorry. I don't agree with my earlier guest. I don't think that people who have worshipped Buddha or Muhammad or any one of the other religions that surround our world and are so common, but do not have these specific word that Christians have are going to hell. The broad road to hell, I think he said. I just don't, I don't buy that. But I think it's valuable to have it on the air. He's definitely a fire-breathing fundamentalist Christian, and having that on the air is pretty good stuff every now and then. You need to do that so that you understand. Well, actually, it'll help you understand the Brookings report when you read that. First-time caller line, you're on the air. Hi.
 
 [02:42:38] Caller 17:  
 Hi.

@@ -268,7 +268,13 @@ Okay, that would kind of be a new one. Have we really had a lot of? Usually, you
 Well, I mean, alien abducted.
 
 [00:24:20] Art Bell:  
-Oh, oh, that kind of abduction. Yeah. All right, let me just that'd be very interesting. Actually, would this major celebrity be back to tell his story, or just you know, gone, baby, gone?
+Oh, oh, that kind of abduction.
+
+[00:24:23] Caller 5 (Dusty Wallace):  
+Yeah.
+
+[00:24:24] Art Bell:  
+All right, let me just that'd be very interesting. Actually, would this major celebrity be back to tell his story, or just you know, gone, baby, gone?
 
 [00:24:35] Caller 5 (Dusty Wallace):  
 No, no. This year, he will come out and say that he was abducted. Maybe not was abducted this year. Maybe earlier in their life.

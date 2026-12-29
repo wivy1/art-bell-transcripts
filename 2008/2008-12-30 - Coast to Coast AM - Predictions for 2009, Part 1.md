@@ -600,13 +600,13 @@ How did this come to you?
 It's just been thinking about it. I always had a feeling the device will be going off down there, but didn't know where. And I really feel like it's going to be hit in Saudi Arabia to make the oil prices go back up.
 
 [00:48:00] Art Bell:  
-No, they'd go. Yeah,
+Oh, they'd go-
 
 [00:48:02] Caller 12 (Jason):  
-Yeah,
+Yeah, oh yeah. Flying.
 
 [00:48:03] Art Bell:  
-Flying. Definitely go back up. All right, that might be the end of all. I mean, the only thing that it seems, no matter what the government has done with their stimulation of this and that, and their bailout of this and that, the fact that oil prices have just gone right back down again is the biggest stimulation of all. So, if what you just predicted should occur, it really would be more or less the end. I think, and it might not even have to be a nuke. It could just be, you know, a series of very serious terrorism in the fields there, and that might be all it would take. I that would be awful, sir. Awful. I appreciate your call. Thank you.
+Definitely go back up. All right, that might be the end of all. I mean, the only thing that it seems, no matter what the government has done with their stimulation of this and that, and their bailout of this and that, the fact that oil prices have just gone right back down again is the biggest stimulation of all. So, if what you just predicted should occur, it really would be more or less the end. I think, and it might not even have to be a nuke. It could just be, you know, a series of very serious terrorism in the fields there, and that might be all it would take. I that would be awful, sir. Awful. I appreciate your call. Thank you.
 
 [00:48:49] Caller 12 (Jason):  
 Thank you.
@@ -1904,7 +1904,7 @@ I have a prediction that the major sports in the United States are going to coll
 Well, there've been a few layoffs in the NFL, but that aside, I mean, sports have been okay so far. Why do you think they'll go up in smoke?
 
 [01:45:25] Caller 33:  
-Well, I think that sports rely on three main things: on fan attendance, on merchandising, and on corporate sponsors.
+Well, I think that sports rely on three main things: on fan attendance, on merchandising, and on corporate sponsors for revenue.
 
 [01:45:40] Art Bell:  
 Oh, true. Yes.

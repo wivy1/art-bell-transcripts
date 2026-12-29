@@ -423,12 +423,24 @@ Jason. He's and one of the reasons he moved to Denmark was not just to get out o
 Good point. I also doubt that. Although he is going to address climate change, but you raise an awfully good point. I wonder if that might be a counterpoint that somebody might raise with the Pope.
 
 [01:25:22] Kevin Trenberth:  
-Well, it'll be interesting to see. Yes.
+Well, it'll be interesting to see.
+
+[01:25:26] Art Bell:  
+Yes.
+
+[01:25:26] Kevin Trenberth:  
+Yes.
 
 [01:25:28] Art Bell:  
 All right, Ben.
 
 [01:25:29] Kevin Trenberth:  
+There is, there is-
+
+[01:25:31] Art Bell:  
+Go ahead.
+
+[01:25:31] Kevin Trenberth:  
 There is one other aspect that we could touch on briefly. I won't go into it in detail now, but there's a lot of in the absence of action in the Senate. Of course, there is a lot of action in this country in the EPA.
 
 [01:25:44] Art Bell:  

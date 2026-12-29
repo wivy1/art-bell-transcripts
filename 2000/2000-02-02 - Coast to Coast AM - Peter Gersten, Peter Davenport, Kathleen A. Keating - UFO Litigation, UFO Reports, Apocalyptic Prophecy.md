@@ -2063,13 +2063,25 @@ And the number six six six. Does it not come out of the Catholic title of the pr
 It's not. That's the misconception. It's not of God. It is not of the good Catholic Church. You've got people in the Catholic Church now that are really destroying the Church. They are evil, and they are infiltrating with dissemination of misinformation. It's just terrible. And so I know what you're talking about.
 
 [02:02:50] Art Bell:  
-When the Antichrist comes, Kathleen, won't almost all follow him?
+When the Antichrist comes,
+
+[02:02:52] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:02:53] Art Bell:  
+Kathleen, won't almost all follow him?
 
 [02:02:57] Kathleen A. Keating:  
-It's going to be real hard not to.
+It's going to be real hard not to, because-
 
 [02:02:59] Art Bell:  
-Because won't he be offering food? Apparent salvation?
+Won't he be offering-
+
+[02:03:01] Kathleen A. Keating:  
+Food.
+
+[02:03:02] Art Bell:  
+Apparent salvation?
 
 [02:03:04] Kathleen A. Keating:  
 Yes. Well, he's going to come not as the Antichrist, of course he's not. He's going to come as the the Messiah.

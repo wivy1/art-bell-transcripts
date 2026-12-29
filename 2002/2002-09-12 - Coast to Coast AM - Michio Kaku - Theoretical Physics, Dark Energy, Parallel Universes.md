@@ -371,7 +371,13 @@ You're talking about Mr. Ritter?
 Yeah.
 
 [00:39:43] Art Bell:  
-Uh-huh. Well, that's one man's opinion. I, you know.
+Uh-huh.
+
+[00:39:45] Caller 7 (Andy):  
+And, you know, it's-
+
+[00:39:45] Art Bell:  
+Well, that's one man's opinion. I, you know.
 
 [00:39:48] Caller 7 (Andy):  
 Well, I mean, he's been there for a number of years.

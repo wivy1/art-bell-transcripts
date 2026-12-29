@@ -2391,8 +2391,11 @@ Okay.
 [02:33:25] Gary North:  
 And the people who have bought into mortgage pools are going to find that they probably are not going to get paid. And those people tend to be retirees, and it's going to be a big crisis for them.
 
-[02:33:34] Caller 12:  
-Yeah. Yeah. Well, now as far as stock certificates and that sort of thing, do you feel it's better to simply take physical delivery of the stock certificate rather than cash it out, or is it better to turn it into cash and be holding cash?
+[02:33:34] Art Bell:  
+Yeah. Yeah.
+
+[02:33:36] Caller 12:  
+Well, now as far as stock certificates and that sort of thing, do you feel it's better to simply take physical delivery of the stock certificate rather than cash it out, or is it better to turn it into cash and be holding cash?
 
 [02:33:49] Gary North:  
 My general rule is this: all electronic promises to pay are suspect.

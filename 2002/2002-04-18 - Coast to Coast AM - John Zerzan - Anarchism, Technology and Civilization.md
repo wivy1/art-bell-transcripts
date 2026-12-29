@@ -998,7 +998,13 @@ I'm not. I wouldn't belittle that. Definitely not.
 Good. Good. So that was a good thing.
 
 [01:43:32] John Zerzan:  
-Yeah, better not have slavery. Okay. One argue with that.
+Yeah, better not to have slavery.
+
+[01:43:35] Art Bell:  
+Okay.
+
+[01:43:35] John Zerzan:  
+Won't argue with that.
 
 [01:43:37] Art Bell:  
 All right. We have this thing called the internet now, which you're going to need a computer to get on. And the internet is an incredible, absolutely astounding source of information at your fingertips. I mean, I don't think anybody can argue that.
@@ -1499,7 +1505,13 @@ Well, yeah, there's certainly some urban differences and
 Big time.
 
 [02:19:51] John Zerzan:  
-It's yeah, and it varies by neighborhoods too. I mean, yes, but
+It's yeah, and it varies by neighborhoods too. I mean,
+
+[02:19:54] Art Bell:  
+Oh, yes.
+
+[02:19:55] John Zerzan:  
+But
 
 [02:19:55] Art Bell:  
 It does. But I mean, generally, they're much cleaner and prettier, and you know, they just

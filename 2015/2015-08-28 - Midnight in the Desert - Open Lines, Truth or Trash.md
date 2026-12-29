@@ -1962,13 +1962,13 @@ I turned around and seen it coming, so.
 You saw your own car coming at you.
 
 [01:09:06] Caller 29 (Ralph):  
-Right.
+Right. Right.
 
 [01:09:07] Art Bell:  
-Right. It did a left or a right turn, went across two lanes, and stopped in the middle.
+It, it did a left or a right turn, went across two lanes, and stopped in the middle.
 
 [01:09:12] Caller 29 (Ralph):  
-The left turn. And stopped in the middle in the like the ditch in the middle between the divided highway.
+Did a left turn. And stopped in the middle in the like the ditch in the middle between the divided highway.
 
 [01:09:16] Art Bell:  
 That's pretty weird. All right, jury, what do you think, Sharon?

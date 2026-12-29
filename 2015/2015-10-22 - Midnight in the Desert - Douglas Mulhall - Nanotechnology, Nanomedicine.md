@@ -359,10 +359,10 @@ Yes,
 When someone did exactly that, they actually bought up an existing drug that was actually selling for a relatively reasonable amount, and jacked up the price by 5,000% overnight.
 
 [00:45:55] Art Bell:  
-That's right.
+That's right. That's right.
 
 [00:45:56] Douglas Mulhall:  
-That's right. And with impunity, and claiming that they were doing a good thing for the world. So there's no question that this type of thing exists. In terms of are we in dreamland?
+And with impunity, and claiming that they were doing a good thing for the world. So there's no question that this type of thing exists. In terms of are we in dreamland?
 
 [00:46:09] Art Bell:  
 Well, are you in dreamland when you say these drugs will be available to the masses and they'll be cheap? Hold the answer to that. We're at a break. We'll be right back. Yeah, I do think it's dreamland, but you know I hope I'm wrong. This is Midnight in the Desert. I'm Art Bell.
@@ -1036,10 +1036,10 @@ Oh, 790, yeah.
 Ah, no, KXNT is 840.
 
 [01:41:53] Caller 2 (Mike):  
-Oh my goodness. Yeah.
+Oh my goodness.
 
-[01:41:56] Art Bell:  
-You've got it wrong. In a way, you've got it right. You don't know that, but you've got it wrong. Anyway, do you have a-
+[01:41:55] Art Bell:  
+Yeah. You've got it wrong. In a way, you've got it right. You don't know that, but you've got it wrong. Anyway, do you have a-
 
 [01:42:02] Caller 2 (Mike):  
 I mean-

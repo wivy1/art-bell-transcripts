@@ -1664,16 +1664,16 @@ All right, Gene, hold on. We're still not done with you. I know you must be gett
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here is Art.
 
 [02:46:10] Art Bell:  
-It just fits. Wanna take a ride from Contact? I'll never forget that. Can you imagine in your lifetime soon going to space, going to orbit, going to the moon? Wanna go? Oh man. Man, what a subject! Gene Meyers is here, and he has a plan to take us to space in the next few years. And I'm talking about a luxurious cruise ship kind of stay in space for a couple of weeks, maybe a month, or maybe around the moon and back in our lifetimes. It can be done. It really can be done. This is not high in the sky. This is absolutely possible. We'll tell you more about it in a moment. We're keeping him up way past his bedtime. I'm sure. Gene Meyers is my guest. He's telling us how we can get to space in our lifetimes. As a matter of fact, in a few years, I don't know. This is so exciting for me, and I'm sure it must be the same way for you. Now, again, what I want, I think, what I think needs to happen, and I've been sort of mulling this over in my mind. This idea is so dynamic, so interesting, that all we really need do is make Gene Meyers, available to the press, magazines, newspapers, television shows. This is a fantastic idea, and all we need to do is get the idea out there, and the rest will occur automatically. So, Gene, one more time, if you wouldn't mind, give out the number the press could call you at.
+It just fits. Wanna take a ride from Contact? I'll never forget that. Can you imagine in your lifetime soon going to space, going to orbit, going to the moon? Wanna go? Oh man. Man, what a subject! Gene Meyers is here, and he has a plan to take us to space in the next few years. And I'm talking about a luxurious cruise ship kind of stay in space for a couple of weeks, maybe a month, or maybe around the moon and back in our lifetimes. It can be done. It really can be done. This is not high in the sky. This is absolutely possible. We'll tell you more about it in a moment. We're keeping him up way past his bedtime. I'm sure. Gene Meyers is my guest. He's telling us how we can get to space in our lifetimes. As a matter of fact, in a few years, I don't know. This is so exciting for me, and I'm sure it must be the same way for you. Now, again, what I want, I think, what I think needs to happen, and I've been sort of mulling this over in my mind. This idea is so dynamic, so interesting, that all we really need do is make Gene Meyers, available to the press, magazines, newspapers, television shows. This is a fantastic idea, and all we need to do is get the idea out there, and the rest will occur automatically. So, Gene, one more time, if you wouldn't mind, give out the number the press could call you at. Area code?
 
-[02:47:56] Gene Meyers:  
-Area code. Area code 626.
+[02:47:57] Gene Meyers:  
+Area code 626.
 
 [02:47:59] Art Bell:  
 Right.
 
 [02:48:00] Gene Meyers:  
-Three eight.
+Three three eight.
 
 [02:48:00] Art Bell:  
 Right.

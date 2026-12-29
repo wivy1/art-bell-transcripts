@@ -575,7 +575,7 @@ I've got a solution, I think, to the UFO field based on one of your calls.
 You have a solution?
 
 [00:40:25] Caller 5 (Charlie):  
-Four years ago.
+About four years ago.
 
 [00:40:26] Art Bell:  
 Wait a minute. You have a solution to the question of UFOs?
@@ -984,7 +984,7 @@ So.
 Anyway, basically, there's a DC charge in the atmosphere of about 300 volts per meter, and there's a story in this magazine about the Alexanderson alternators at Haiku, Hawaii, in World War II, and these were very low frequency transmitters used for submarine communications, and they had some antennas that were very similar in some ways to your ham antenna. They had cables that were two miles long and 2,200 feet high over the valley at the ends.
 
 [01:00:38] Art Bell:  
-They also did it buried in the Midwest for sub communications.
+They also did it buried in the Midwest for sub communications too.
 
 [01:00:42] Caller 9 (Dave):  
 Yeah, that was at even lower frequencies than that.
@@ -1196,7 +1196,7 @@ Hello.
 Yes. Well, my father died several years ago, and he used to take these eight-millimeter movies. And as you know, the eight-millimeter movies you could look at just by hand. You could see each little frame.
 
 [01:11:35] Art Bell:  
-Oh, sure. You could pull it, pull it, and just-I did a lot of that-and just look at each single frame. That's right.
+Oh, sure. You could pull it, pull it, and just-I did a lot of that-and just look at each single frame. That's right. Yeah.
 
 [01:11:42] Caller 11:  
 Lovely. So what he did was he took these 25-foot reels, and then he spliced them together to make a 400-foot reel. Now the last 25-foot reel that he took, I did not open. For some reason, I didn't open that for about 20 years. I don't know why, but I just didn't. When I finally opened it up and I tried to squint to see the little pictures and see who was in it,
@@ -2714,10 +2714,10 @@ Yes.
 Well, I've been into Wicca for about 30 years, and there are just just for anyone's knowledge, there are practices you can do to ground that energy so that it won't affect, you know, objects. Some people it happens anyway, but if it is a result of ritual, there are things you can do in a meditative state.
 
 [02:23:11] Art Bell:  
-Yeah. Well, if anybody like that ever gets around me, I'm wrapping her up in ground. Yeah,
+Yeah. Well, if anybody like that ever gets around me, I'm wrapping her up in ground w-
 
 [02:23:15] Caller 23 (Vicky):  
-Really.
+Yeah, really.
 
 [02:23:16] Art Bell:  
 All right. Thank you very, very much. Take care. Yeah, I'm gonna just wrap her like a mummy with ground wire, then she can be near my equipment. East of the Rockies, you're on the air. Hi. Hello.

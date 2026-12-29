@@ -149,7 +149,13 @@ Absolutely. I have dozens of cases here in my files of exactly that.
 Okay. And here is a question for you, and this applies to mountain lions and bears and everything else we're going to talk about. Once they have eaten man or a woman, mankind. Then they are likely to be man killers. In other words, to regard us as a future and consistent food source.
 
 [00:13:01] Don Zaidle:  
-Well, yes. First of all, the reason that any of these animals might well there are many attack classes depending upon which type of predator we're talking about. In the case of a mountain lion regards as prey anything within its habitat that it that can be caught and killed with reasonable safety. And when I say safety, I'm talking about safety to the mountain lion that it will not be injured the process of you know killing its prey. When these animals become so accustomed to human presence and suffer no harmful effect, no no that there is no negative encounter, they learn very quickly that man is nothing more than another source of protein. It just happens to be by cattle. A cougar considers anything within its habitat that can be caught and killed with reasonable expectancy of success as just food, and whether it's upholstered in fur, feather, or polyester is not a consideration. Now that's first and foremost. Now I to further illustrate your point.
+Well, yes. First of all, the reason that any of these animals might well there are many attack classes depending upon which type of predator we're talking about. In the case of a mountain lion regards as prey anything within its habitat that it that can be caught and killed with reasonable safety. And when I say safety, I'm talking about safety to the mountain lion that it will not be injured the process of you know killing its prey. When these animals become so accustomed to human presence and suffer no harmful effect, no no that there is no negative encounter, they learn very quickly that man is nothing more than another source of protein. It just happens to be by cattle. A cougar considers anything within its habitat that can be caught and killed with reasonable expectancy of success as just food, and whether it's upholstered in fur, feather, or polyester is not a consideration. Now that's first and foremost.
+
+[00:14:10] Art Bell:  
+Now I-
+
+[00:14:10] Don Zaidle:  
+But to further illustrate your point.
 
 [00:14:13] Art Bell:  
 Yes.
@@ -1323,7 +1329,13 @@ and this cat went away for like several hours. And when he came back, he was all
 Well, with cats, it's not going to be a pack leadership type of move there. Cats ordinarily are solitary. You know, in the in a natural environment, they're going to be solitary. They do, however, have territories which they are highly defensive of, and so it may be that your cat's instinct to possess and protect a territory was elicited by the roughhouse playing.
 
 [01:19:28] Art Bell:  
-It went. There was a breaking point. At one point, it was play, and then it passed a certain point, and it got real serious. Yeah.
+It went. There was a breaking point. At one point, it was play, and then it-
+
+[01:19:33] Don Zaidle:  
+It turned serious.
+
+[01:19:33] Art Bell:  
+It passed a certain point, and it got real serious. Yeah.
 
 [01:19:36] Don Zaidle:  
 Well, yeah, exactly. Well, see, you know, the roughhouse play basically simulates a real fight, whether it be fight over a female, would be fight over a territory, whatever the case may be, and it simulates that. Well, it's not that great a leap to go from simulation or play, as we or want to call it, to the real thing. And so, you know, it's kind of like, you know, I mean, hell, when I was a kid, we would, you know, rustle, wrestle, and tussle and roughhouse. But by golly, sometimes you'd reach a point where that same instinct that humans possess, it would kick in, and by golly, we were trying to reduce the other guy to nothing but hair, eyes, and teeth.
@@ -2099,10 +2111,19 @@ I am not.
 Now you may not be a fruit eater, but we are naturally frugivores.
 
 [02:17:23] Art Bell:  
-I am a fruit eater. Fruit's fine, and it's great right after your hamburger. We are in fact omnivores.
+I am a fruit eater. Fruit's fine, and it's great right after your hamburger.
+
+[02:17:29] Don Zaidle:  
+We are in fact omnivores.
 
 [02:17:31] Caller 12:  
-What? Well, we're not omnivores.
+We're not.
+
+[02:17:32] Art Bell:  
+Well-
+
+[02:17:33] Caller 12:  
+We're not omnivores.
 
 [02:17:34] Art Bell:  
 Well, I am.

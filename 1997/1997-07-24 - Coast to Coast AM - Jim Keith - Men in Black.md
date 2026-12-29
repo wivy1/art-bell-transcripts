@@ -110,7 +110,13 @@ This man in black discussed the UFO abduction case that the doctor was digging i
 Wow!
 
 [00:12:57] Jim Keith:  
-Now, man in black asked Doctor Hopkins if he knew of another famous UFO abductee. Actually, Barney Hill. Oh yes. He had recently died from a heart attack, and Hopkins responded that he did. And the man in black told him that it was no heart attack that had taken Barney Hill, but the same thing had happened to Barney Hill's heart that had happened to that penny in the doctor's hand. And
+Now, man in black asked Doctor Hopkins if he knew of another famous UFO abductee. Actually, Barney Hill.
+
+[00:13:06] Art Bell:  
+Oh yes. Oh yes.
+
+[00:13:07] Jim Keith:  
+He had recently died from a heart attack, and Hopkins responded that he did. And the man in black told him that it was no heart attack that had taken Barney Hill, but the same thing had happened to Barney Hill's heart that had happened to that penny in the doctor's hand. And
 
 [00:13:23] Art Bell:  
 Wow!

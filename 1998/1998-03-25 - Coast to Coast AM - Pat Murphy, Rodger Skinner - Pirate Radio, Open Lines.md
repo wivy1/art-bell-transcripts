@@ -208,10 +208,16 @@ Yeah.
 Okay. I had no way of knowing that the FCC was going to award another channel for digital television to every single full power TV station in the nation, and these channels would be taken whether, regardless of whether there was a low power TV operating on there or not.
 
 [00:11:06] Art Bell:  
-Now you know what? I'm not even sure that's constitutional. I know they're doing it, and they're doing it, but I don't. I can't see how existing licensees are granted additional bandwidth without a public opportunity to have people compete. Now that'll get me in trouble,
+Now you know what? I'm not even sure that's constitutional. I know they're doing it, and they're doing it, but I don't. I can't see how existing licensees are granted additional bandwidth without a public opportunity to have people compete. Now that'll get me in trouble, but I mean-
 
-[00:11:24] Rodger Skinner:  
-But I mean-that's a long story. It's a little bit off topic, but yeah, the point that I'm trying to make.
+[00:11:25] Rodger Skinner:  
+Well, that's a long story. It's a little bit off topic, but-
+
+[00:11:27] Art Bell:  
+Yeah.
+
+[00:11:28] Rodger Skinner:  
+The point that I'm trying to make is-
 
 [00:11:29] Art Bell:  
 Well, it is and it isn't because more people who are now not in broadcasting could be in broadcasting, and instead they're giving this to existing licensees.

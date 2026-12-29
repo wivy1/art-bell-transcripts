@@ -1286,7 +1286,13 @@ Privately, trained with a .223 and a .308 on Leupold scope.
 Boy, you're in some kind of dangerous game. How many missions, lethal type missions, have you been on?
 
 [01:14:38] Gabriel:  
-Well, as far as a day-to-day lethal, or just the actual op, I don't know. I don't know how to qualify this. Okay, I'll answer them both. Then I would say one, two, three, four, five that year. Two, three, less than twenty-one.
+Well, as far as a day-to-day lethal, or just the actual op?
+
+[01:14:46] Art Bell:  
+I don't know. I don't know how to qualify this.
+
+[01:14:49] Gabriel:  
+Okay, I'll answer them both then. I would say one, two, three, four, five that year. Two, three, less than twenty-one.
 
 [01:15:01] Art Bell:  
 That's a lot of missions still, where your life is at risk. How many? You form teams. You said right.
@@ -1862,7 +1868,13 @@ I think so. I think so. I would be very out of line if I said that I could do th
 Is this mostly a young man's game?
 
 [01:39:02] Gabriel:  
-No, really, it's a poor man's game.
+No.
+
+[01:39:03] Art Bell:  
+Really?
+
+[01:39:04] Gabriel:  
+It's a poor man's game.
 
 [01:39:06] Art Bell:  
 What do you mean?
@@ -2732,7 +2744,13 @@ The Saudis are scum too. Sorry, I'm not. I may be a polite individual, but I'm n
 You're not even close. Well, you so you oh God. So you're saying Saudis are scum? You mean all Saudis?
 
 [02:18:44] Gabriel:  
-No, not all Saudis. Saudi people are a wonderful, warm people, and I know them personally. I have done high risk protection work for some families in Saudi Arabia, so I know the intimately the Saudi people, the leadership is a pain.
+No, not all Saudis.
+
+[02:18:45] Art Bell:  
+Okay.
+
+[02:18:45] Gabriel:  
+Saudi people are a wonderful, warm people, and I know them personally. I have done high risk protection work for some families in Saudi Arabia, so I know the intimately the Saudi people, the leadership is a pain.
 
 [02:19:00] Art Bell:  
 All right, all right. The leadership is a pain in the ass. You know what? You're right about that. They are, and actually, the American people don't know a lot about it because they're not told. But the Saudi leadership more or less hates our guts. Now, on the surface, they you know they're selling us oil and they're doing business with us, but they really hate our guts. That's the truth, and the truth might hurt. But and I know Washington smooths it over. But the fact of the matter is, the Saudis don't much want us over there at all, and-

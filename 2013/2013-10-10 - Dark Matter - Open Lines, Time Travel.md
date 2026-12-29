@@ -877,7 +877,13 @@ They just threw it in the dish and walked away with it. And I said, hey, can I s
 All right, thank you very much. No way, no way. I'd so want to see it. In fact, not only would I want to see it, I'd want to keep it. I'd want it in my own little jar. Thinking the worst, I think of a room there in Boston, full of little jars, full of little things like you just gave up. You're on the air, Dark Matter. Hi.
 
 [00:57:48] Caller 17:  
-All right, I have a question for you. Good. How did you get so into radio? Did you build kits? Did you take apart old radios? Did you read schematics? How did you get so hands-on with radio?
+Art, I have a question for you.
+
+[00:57:50] Art Bell:  
+Good.
+
+[00:57:51] Caller 17:  
+How did you get so into radio? Did you build kits? Did you take apart old radios? Did you read schematics? How did you get so hands-on with radio?
 
 [00:58:05] Art Bell:  
 All of the above. From the time I could go around the neighborhood and collect, I did this actually. I'm not proud of it, but I went around the neighborhood collecting old radios for a charity that really did not exist.
@@ -2551,7 +2557,13 @@ I'm glad to hear it. My name is Kristen, and I'm calling from. I don't even know
 All right, watch your speed.
 
 [02:50:00] Caller 50 (Kristen):  
-Yeah, Gordon Lightfoot, baby. It's all right. That was a good one. I'm with you on the music. Hey, I was calling to. I wanted to share an experience that my husband and I had, and get your take on it. Yeah, this happened about a year and a half ago, and there's excuse me, out in San Bernardino County, there's a place where we go, and it's in the mountains. There we gather medicine, or you know, gather some things that we need for ceremonial purposes. And on the road where we go to do this, the layout of the land is kind of significant. So let me explain it to you briefly. It's a wide open road, and it's a dead end at one. You can see in either direction from the hill. You take a dirt road like a T shaped to go up. We walk up this dirt path up the hill to where we go to gather this stuff, and I'm we're up there picking the medicine, and my husband and the dog are on one side. I'm on the other side, and my bag gets full, and so I go back down the dirt road down to where our van is parked on the main street. And just before I get there, and mind you, you can see in either direction.
+Yeah, Gordon Lightfoot, baby. It's all right. That was a good one.
+
+[02:50:04] Art Bell:  
+Yes, indeed.
+
+[02:50:05] Caller 50 (Kristen):  
+I'm with you on the music. Hey, I was calling to. I wanted to share an experience that my husband and I had, and get your take on it. Yeah, this happened about a year and a half ago, and there's excuse me, out in San Bernardino County, there's a place where we go, and it's in the mountains. There we gather medicine, or you know, gather some things that we need for ceremonial purposes. And on the road where we go to do this, the layout of the land is kind of significant. So let me explain it to you briefly. It's a wide open road, and it's a dead end at one. You can see in either direction from the hill. You take a dirt road like a T shaped to go up. We walk up this dirt path up the hill to where we go to gather this stuff, and I'm we're up there picking the medicine, and my husband and the dog are on one side. I'm on the other side, and my bag gets full, and so I go back down the dirt road down to where our van is parked on the main street. And just before I get there, and mind you, you can see in either direction.
 
 [02:51:26] Art Bell:  
 Right, where'd you go? Oh, oh, what a shame. We lost her. That's the nature of cell phones. I'm sorry to say.

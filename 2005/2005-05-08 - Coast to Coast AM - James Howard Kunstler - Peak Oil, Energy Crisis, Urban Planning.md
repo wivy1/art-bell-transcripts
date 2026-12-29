@@ -1653,7 +1653,13 @@ Ah, yeah, I can tell that you're on some kind of internet connection, not a very
 Skype is not bad.
 
 [02:46:57] Art Bell:  
-Ah, it's not great. Yeah. Look, go ahead and ask your question.
+Ah, it's not great.
+
+[02:46:58] Caller 15 (Michael):  
+Yeah.
+
+[02:46:59] Art Bell:  
+Look, look, go ahead and ask your question.
 
 [02:47:01] Caller 15 (Michael):  
 Okay. No, no question. No question. I have all the answers.

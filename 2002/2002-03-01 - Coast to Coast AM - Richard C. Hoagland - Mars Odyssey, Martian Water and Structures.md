@@ -32,7 +32,13 @@ Oh, you're kidding!
 No, no.
 
 [00:33:02] Art Bell:  
-Holy mackerel, Richard! No, that's really fast.
+Holy mackerel, Richard!
+
+[00:33:04] Richard C. Hoagland:  
+No.
+
+[00:33:05] Art Bell:  
+That's really fast.
 
 [00:33:06] Richard C. Hoagland:  
 Well, no, no, no. This has been a six-year process. Art, we have gone through, God knows how many iterations of this, and God and a few other people.
@@ -1538,7 +1544,7 @@ At two o'clock Eastern Time. And Phil Christensen, remember, he's the guy who sa
 Yeah, this doesn't look natural.
 
 [01:43:08] Richard C. Hoagland:  
-It sure as hell doesn't. And yet he sat there with a straight face and claimed it was mazes.
+It sure as hell doesn't. And yet he sat there with a straight face and claimed it was mesas.
 
 [01:43:16] Art Bell:  
 Yeah, but they always do that.

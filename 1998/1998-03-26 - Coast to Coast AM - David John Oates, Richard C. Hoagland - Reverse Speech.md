@@ -1109,13 +1109,19 @@ Now this one says, "Evil lips are hammering it." Evil lips are hammering it. Evi
 Very clear.
 
 [00:47:31] David John Oates:  
-Yeah. Now it really hit me because I've never heard the word "hammering it" in reverse ever, and here I have it twice now. You're right.
+Yeah. Now it really hit me because I've never heard the word "hammering it" in reverse ever, and here I have it twice now.
 
-[00:47:40] Art Bell:  
-One, wow. One from Kathleen Willey. One from the First Lady.
+[00:47:39] Art Bell:  
+You're right. One, wow. One from Kathleen Willey. One from the First Lady.
 
 [00:47:44] David John Oates:  
-And I don't think. Yeah, and you know, part of the things I've documented in reverse speech is what I call a peer group metaphor. Certain people who operate together tend to have the same metaphoric language in reverse speech, like if you hang around with a group of Aussies, you'll hear the word mate all the time. But if you hang around with Americans, you'll hear buddy or dude. And we all have our own
+And I don't think.
+
+[00:47:45] Art Bell:  
+That's remarkable.
+
+[00:47:46] David John Oates:  
+Yeah, and you know, part of the things I've documented in reverse speech is what I call a peer group metaphor. Certain people who operate together tend to have the same metaphoric language in reverse speech, like if you hang around with a group of Aussies, you'll hear the word mate all the time. But if you hang around with Americans, you'll hear buddy or dude. And we all have our own
 
 [00:48:10] Art Bell:  
 Dude.
@@ -1735,7 +1741,25 @@ Predictive model.
 Okay, let's see. Richard, stop. Let's see if we all get to the aha moment.
 
 [01:33:07] Richard C. Hoagland:  
-Well, let me lay it out. All right. All right. The predictive model that I've been working on is that NASA's hidden agenda is an ancient, sacred Egyptian religion. Right. And that we are looking at a bunch of priests masquerading as scientists, spending our money to do something that they think is sacred and crucial and important that we're not supposed to be included in.
+Well, let me lay it out.
+
+[01:33:07] Art Bell:  
+All right.
+
+[01:33:08] Richard C. Hoagland:  
+All right. The predictive model that I've been working on is that NASA's hidden agenda is an ancient, sacred Egyptian religion.
+
+[01:33:16] Art Bell:  
+Right.
+
+[01:33:16] Richard C. Hoagland:  
+And that we are looking at a bunch of priests masquerading as scientists,
+
+[01:33:20] Art Bell:  
+Right.
+
+[01:33:20] Richard C. Hoagland:  
+Spending our money to do something that they think is sacred and crucial and important that we're not supposed to be included in.
 
 [01:33:27] Art Bell:  
 Right.

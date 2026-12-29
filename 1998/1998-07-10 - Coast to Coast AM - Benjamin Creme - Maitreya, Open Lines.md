@@ -2171,13 +2171,31 @@ That's right.
 Do I picture a lot of sand and, you know, tumbleweed or?
 
 [02:26:25] Art Bell:  
-Yeah. Oh yeah, we have tumbleweeds. Yes.
+Yeah.
+
+[02:26:25] Caller 23 (Jeff):  
+How's your, how's your front-
+
+[02:26:26] Art Bell:  
+Oh yeah, we have, we have tumbleweeds. Yes.
 
 [02:26:28] Caller 23 (Jeff):  
 How's your front yard like? Is it just full of sand with tumbleweed in it or?
 
 [02:26:31] Art Bell:  
-Well, not sand exactly. It's more like clay and some sand and dirt and yeah, tumbleweeds and cactus and wow, you know, it's like the real desert.
+Well, not sand exactly. It's more like-
+
+[02:26:35] Caller 23 (Jeff):  
+Hmm.
+
+[02:26:36] Art Bell:  
+It's more like clay and some sand and dirt and yeah, tumbleweeds and cactus and-
+
+[02:26:45] Caller 23 (Jeff):  
+Wow.
+
+[02:26:46] Art Bell:  
+You know, it's like the real desert.
 
 [02:26:48] Caller 23 (Jeff):  
 The real desert, huh?

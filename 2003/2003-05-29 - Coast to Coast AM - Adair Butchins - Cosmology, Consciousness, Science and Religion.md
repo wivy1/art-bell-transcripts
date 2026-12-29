@@ -143,7 +143,13 @@ Set up an array like this.
 I understand.
 
 [00:31:37] Caller 1:  
-The other thing I wanted to mention to you, being an amateur inventor, I did design a basically a chair that I thought might be helpful to you. Really. And if there was some way for when you're having problems with your back, would it be feasible for me just to email you a description of that?
+The other thing I wanted to mention to you, being an amateur inventor, I did design a basically a chair that I thought might be helpful to you.
+
+[00:31:46] Art Bell:  
+Really?
+
+[00:31:46] Caller 1:  
+And if there was some way for when you're having problems with your back, would it be feasible for me just to email you a description of that?
 
 [00:31:56] Art Bell:  
 Email me a chair.
@@ -1259,7 +1265,19 @@ Might I rule out the possibility of an engineered little killer virus of some so
 That's possible, and I don't think there'll be an alien. Although dear to the hearts of UFO spotters, an alien invasion could only be launched from within our own galaxy. And as we've seen,
 
 [01:58:45] Art Bell:  
-Oh well. Now, while we're on the subject of UFOs, let's stop for a second. I saw one. I really saw one, Adair, close up. Yeah. A big, big triangle, moving, not flying, floating, not flying. Adair, I saw this. My wife saw it. It was close up. I could have thrown a rock at the damn thing if I hadn't been in shock. I saw one of these. Now, they are something. They are not nothing. I saw this with my own eye. There's no question. It wasn't foggy, wasn't blurry. It was perfectly clear, and without gravity, it floated right above my head and then on out across the valley in which I live. Now, these things are real. There's something out there. What do you make of all these UFO reports?
+Oh well. Now, while we're on the subject of UFOs,
+
+[01:58:49] Adair Butchins:  
+Yeah.
+
+[01:58:49] Art Bell:  
+Let's stop for a second. I saw one. I really saw one, Adair, close up.
+
+[01:58:54] Adair Butchins:  
+Yeah?
+
+[01:58:54] Art Bell:  
+A big, big triangle, moving, not flying, floating, not flying. Adair, I saw this. My wife saw it. It was close up. I could have thrown a rock at the damn thing if I hadn't been in shock. I saw one of these. Now, they are something. They are not nothing. I saw this with my own eye. There's no question. It wasn't foggy, wasn't blurry. It was perfectly clear, and without gravity, it floated right above my head and then on out across the valley in which I live. Now, these things are real. There's something out there. What do you make of all these UFO reports?
 
 [01:59:28] Adair Butchins:  
 Well, I don't know because I've never seen one. But a UFO is just an unidentified flying object,

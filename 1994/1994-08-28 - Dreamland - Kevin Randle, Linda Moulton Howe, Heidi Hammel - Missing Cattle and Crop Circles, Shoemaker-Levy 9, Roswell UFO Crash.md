@@ -56,8 +56,12 @@ Since last weekend's Dreamland, when I interviewed investigator Gail Staehlin ab
 What?
 
 [00:05:08] Linda Moulton Howe:  
-Mr. Cordova also found another cow last Saturday lying in a pasture, shaking from head to hoof, as he put it, and then it died, cause unknown. I contacted a veterinarian who did a necropsy on that animal and collected tissues from the mutilated cows for pathology examination, and I'll report those results when we have them. Good.
+Mr. Cordova also found another cow last Saturday lying in a pasture, shaking from head to hoof, as he put it, and then it died, cause unknown. I contacted a veterinarian who did a necropsy on that animal and collected tissues from the mutilated cows for pathology examination, and I'll report those results when we have them.
 
+[00:05:30] Art Bell:  
+Good.
+
+[00:05:31] Linda Moulton Howe:  
 Reports from England are that the last big formation in Wiltshire near Avebury was a huge spider web laid out in a wheat field, and other images this summer have included scorpions, a beetle, a large eye, galaxy-like formations, and something that people have described as an infinity symbol. English newspapers and television have covered the mysterious formations with less ridicule and less emphasis on the hoax theory this year, and yet in the United States there has been no coverage about the continuing formations at all. And in the next month or so, I hope to report from Dr. Levengood, who has been getting plants from England to see again if we are finding that same pattern of biochemical and biophysical changes, which cannot be hoped.
 
 [00:06:22] Art Bell:  

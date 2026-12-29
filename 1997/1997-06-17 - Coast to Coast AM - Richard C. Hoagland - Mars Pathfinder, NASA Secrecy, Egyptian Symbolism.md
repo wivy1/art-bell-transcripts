@@ -1249,7 +1249,13 @@ On Mars,
 I recall that. Yes.
 
 [01:41:10] Richard C. Hoagland:  
-They launched when Mars was at 19.5. Right. Or as close to it as they could get, given the problem they had the night before. If they'd launched when they wanted to, it would have been exactly at nineteen point five.
+They launched when Mars was at 19.5.
+
+[01:41:12] Art Bell:  
+Right.
+
+[01:41:13] Richard C. Hoagland:  
+Or as close to it as they could get, given the problem they had the night before. If they'd launched when they wanted to, it would have been exactly at nineteen point five.
 
 [01:41:21] Art Bell:  
 Right.
@@ -1772,10 +1778,10 @@ Oh yes.
 And like every American that knows subliminally, there's something else going on. They have read the literature. They know what the wisdom is out there. And so what I saw in their subconscious statements, in the backward reversals, was the same kind of fear and apprehension and projections that a lot of other people who knew just enough to be dangerous would make, but not enough to really know what's going on. And so you have to take the specifics with a grain of salt, like the idea about weapons. I mean, what's a weapon? Knowledge can be a weapon. In this case, we know that the truth about Cydonia, the truth about extraterrestrial artifacts, the truth about what's on the STS-80 video, the truth itself is a weapon in an internal war within the system, one side against the other side.
 
 [02:09:39] Art Bell:  
-Well, I have become familiar enough with reverse speech to know that despite what we play for the public, which are the obvious, easy to hear reversals. The most profound reversals are the metaphoric reversals, and we don't frequently do those on the air because they're very difficult for the American people who don't have a trained ear to understand and interpret. Right.
+Well, I have become familiar enough with reverse speech to know that despite what we play for the public, which are the obvious, easy to hear reversals. The most profound reversals are the metaphoric reversals, and we don't frequently do those on the air because they're very difficult for the American people who don't have a trained ear to understand and interpret.
 
-[02:10:02] Richard C. Hoagland:  
-But the consistency is that the human speech pattern itself is extraordinarily archetypal when it's unfettered by a conscious visible agenda.
+[02:10:01] Richard C. Hoagland:  
+Right. But the consistency is that the human speech pattern itself is extraordinarily archetypal when it's unfettered by a conscious visible agenda.
 
 [02:10:15] Art Bell:  
 Right.
@@ -2563,7 +2569,13 @@ Yeah.
 The automatic reaction, because Oklahoma is going to be, oh my God, it could happen again.
 
 [03:07:48] Art Bell:  
-Yeah, something. That's the cover. Yeah.
+Yeah, something awful.
+
+[03:07:49] Richard C. Hoagland:  
+That's the cover.
+
+[03:07:50] Art Bell:  
+Yeah.
 
 [03:07:50] Richard C. Hoagland:  
 That keeps people away from the really important thing, which is maybe it's just the opposite. And you should ask these guys questions, and say, what are you looking for, and see what they say.

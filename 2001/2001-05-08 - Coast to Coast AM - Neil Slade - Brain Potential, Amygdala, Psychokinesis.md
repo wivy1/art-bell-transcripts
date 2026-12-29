@@ -599,16 +599,16 @@ I mean, I'd want to have an MRI machine going or something, so they knew exactly
 This particular point that I had done in my head is not that uncommon in acupuncture. So again, you know, don't try this at home, folks. You know, all acupuncture should be done by somebody who is a qualified, licensed acupuncture specialist. So you know, it sounds pretty hairy, but I've had I generally had very good experience with acupuncture.
 
 [00:59:02] Art Bell:  
-I've had nightmares about stuff.
+I've had nightmares about stuff like that. Really.
 
 [00:59:04] Neil Slade:  
-Really, I've learned to do it on myself. In-
+I've learned to do it on myself. In many-
 
 [00:59:09] Art Bell:  
-You've screwed these things into your own brain,
+You've screwed these things into your own brain?
 
-[00:59:12] Neil Slade:  
-Not into my brain.
+[00:59:10] Neil Slade:  
+Yeah, and- Not into my brain.
 
 [00:59:14] Art Bell:  
 Good.
@@ -686,7 +686,13 @@ Yeah.
 Let us proceed. So that's what you see. You see that that site at the beginning of the video, the needle into the brain, and then what?
 
 [01:04:50] Neil Slade:  
-Then, Dynamo Jack, Doctor Dynamo Jack, applies electricity to the acupuncture needle. Now, the reason for this is that you can supplement or you know supercharge the effect of an acupuncture needle by applying current to it.
+Then, Dynamo Jack, Doctor Dynamo Jack, applies electricity to the acupuncture needles.
+
+[01:05:01] Art Bell:  
+Uh-huh.
+
+[01:05:01] Neil Slade:  
+Now, the reason for this is that you can supplement or you know supercharge the effect of an acupuncture needle by applying current to it.
 
 [01:05:13] Art Bell:  
 Sure. Sure. Okay. Do you know offhand how much current, voltage, and current?
@@ -1181,10 +1187,10 @@ Because she'd never had that.
 Then yes, then she actually dreamed his name, which is impossible. So anyway, that would seem to suggest that there is some sort of cellular memory in our body parts, and particularly those you know our heart, our lungs, which are in the center of our body. Here.
 
 [01:33:41] Neil Slade:  
-Well, there is a write-up of this particular subject in a German magazine called GEO, and a professor Wolfgang Prinz believes all this research is giving new meaning to the saying gut reaction. Gut reaction.
+Well, there is a write-up of this particular subject in a German magazine called GEO, and a professor Wolfgang Prinz believes all this research is giving new meaning to the saying gut reaction.
 
-[01:34:02] Art Bell:  
-Gut reaction.
+[01:34:00] Art Bell:  
+Gut reaction. Gut reaction.
 
 [01:34:03] Neil Slade:  
 This particular area, this bundle, this knot of nerves receives a lot of information from the brain, but the new study is showing that nine times more information is going from the gut up to the brain.

@@ -2327,10 +2327,16 @@ Yeah. Now that's something that we had kind of kept under our own belt for a lon
 It almost looked like something opening.
 
 [02:18:01] James A. Peters:  
-Yeah, and we've and the best confirmation we actually have of seeing this in another rod shot is actually from a still 35-millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that-
+Yeah, and we've and the best confirmation-
+
+[02:18:05] Art Bell:  
+Huh.
+
+[02:18:05] James A. Peters:  
+We actually have of seeing this in another rod shot is actually from a still 35-millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that-
 
 [02:18:16] Jose Escamilla:  
-Shot from a helicopter over Hawaii.
+Yeah, shot of- shot from a helicopter over Hawaii.
 
 [02:18:18] Art Bell:  
 Huh.
@@ -2558,7 +2564,13 @@ This damn cold, you know. Here I sit doing abnormal things for me. I'm drinking 
 Well, they can definitely contact me through skyfish at pacbell dot net.
 
 [02:31:32] Art Bell:  
-Skyfish at pacbell dot net.
+Skyfish-
+
+[02:31:34] Jose Escamilla:  
+At.
+
+[02:31:34] Art Bell:  
+At pacbell dot net?
 
 [02:31:37] Jose Escamilla:  
 Yes, P-A-C-B-E-L-L dot net.
@@ -3272,13 +3284,13 @@ Huh.
 So inadvertently, or I should say, with that in mind, we're already capturing a part of the infrared spectrum that you wouldn't catch with a with your naked eye.
 
 [02:53:04] Art Bell:  
-So the answer is yes.
+So the answer is yes, in other words.
 
-[02:53:05] James A. Peters:  
-In other words, yes, but without using any equipment specifically designed for that purpose by itself.
+[02:53:06] James A. Peters:  
+Yes, but without using any equipment specifically designed for that purpose by itself.
 
 [02:53:12] Art Bell:  
-What about night vision equipment, which infrared to illuminate, and you would think that would be would lend itself particularly to this.
+What about night vision equipment, which uses infrared to illuminate, and you would think that would be would lend itself particularly to this.
 
 [02:53:22] Jose Escamilla:  
 Well, I'll take that one. You know, that's cool too if you want to shoot at night. But we're shooting broad daylight stuff. You know, the rods are there in broad daylight.

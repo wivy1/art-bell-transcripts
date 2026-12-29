@@ -1725,7 +1725,10 @@ No, honey, because you would have to do a remote healing. In other words, you wo
 Thank you so much. It's been my pleasure to speak with you.
 
 [02:20:27] Evelyn Paglini:  
-It's been my pleasure also.
+My pleasure also.
+
+[02:20:28] Art Bell:  
+Thank you.
 
 [02:20:28] Caller 23 (Joanne):  
 Have a nice holiday.
@@ -1734,7 +1737,7 @@ Have a nice holiday.
 Thank you.
 
 [02:20:29] Art Bell:  
-Thank you as well. Stephanie, coming up from Indianapolis, you're on with Dr. Paglini.
+And you as well. Stephanie, coming up from Indianapolis, you're on with Dr. Paglini.
 
 [02:20:35] Caller 24 (Stephanie):  
 Hello. Thank you very much. You had asked people to call in who had had any kind of feelings about the fires.

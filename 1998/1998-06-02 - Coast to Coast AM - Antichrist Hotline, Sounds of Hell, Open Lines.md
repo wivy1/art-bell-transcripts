@@ -358,10 +358,10 @@ You mean they're getting into phone companies now?
 You betcha. And they're advertised on one of your competitors' shows there, and they ring a full 60 times.
 
 [00:20:17] Art Bell:  
-Well, why don't they just let it ring and ring until there is
+Well, why, why, why don't they just let it ring and ring until there is- you know, just ring and ring and ring?
 
 [00:20:21] Caller 4 (Ben):  
-You know just ring and ring and ring?
+I don't know.
 
 [00:20:23] Art Bell:  
 Why not? Well, anyway, I gotta go. It's the bottom of the hour. I remember the good old days when they'd let it ring, don't you? Today is silly.
@@ -589,7 +589,7 @@ Yes.
 So, wouldn't it make sense that the antichrist would be-
 
 [00:33:52] Caller 7:  
-A woman? Well, I don't know. Since you've been talking about it the last couple of nights, I decided to do a little bit of reading on it, and I was very surprised because I've heard a lot of people and different religions talk about the end of Christ and predict it in the end of the age and everything. But when I turn to a Strong's concordance, antichrist is only listed four times, and it's not even in the Book of Revelations. It's in the Book of First and Second John, and it's used as just as like a group of people that just don't profess Christ came in the flesh as the Son of God. So,
+A woman? Well, I don't know. Since you've been talking about it the last couple of nights, I decided to do a little bit of reading on it, and I was very surprised because I've heard a lot of people and different religions talk about the Antichrist and predict it in the- in the end of the age and everything. But when I turn to a Strong's concordance, antichrist is only listed four times, and it's not even in the Book of Revelations. It's in the Book of First and Second John, and it's used as just as like a group of people that just don't profess Christ came in the flesh as the Son of God. So,
 
 [00:34:26] Art Bell:  
 As antichrist? Well, in that case, it's going to be a hot, busy night. What do you? If the Antichrist is alive right now, what do you think she's doing?
@@ -2317,7 +2317,13 @@ All right. Thank you. Stan Deyo has a view on the earthquake and the bombs, huh?
 It well may be the Antichrist is located outside the country, right? Or he may be right here. So if the Antichrist is outside the country, then he needs to call me on the international line. You know, I never, I didn't, forgot about that. How could I have let that slip? The Antichrist could be in Canada. May well be in Canada. Antichrist could be in Australia, New Zealand, British Isles, Switzerland, anywhere, right? So I'll have to take Antichrist calls on the international line as well, which of course is available to you right now. You get the AT&T operator in whatever country you're in, Transylvania, and call 800-893-0903, and you'll get through. It's free call from anywhere in the world.
 
 [01:46:41] Art Bell:  
-Okay, here we go again. On the Antichrist line, you're on the air. Hello, my child. Child, your child?
+Okay, here we go again. On the Antichrist line, you're on the air. Yes?
+
+[01:46:50] Caller 29:  
+Hello, my child.
+
+[01:46:52] Art Bell:  
+Child? Your child?
 
 [01:46:54] Caller 29:  
 It is I.
@@ -3673,7 +3679,13 @@ You do? You feel love?
 I said, of course I don't.
 
 [02:24:59] Art Bell:  
-I heard. All right. What do you feel? Oh, you don't. You don't feel love. You don't feel any love at all. You don't even know what love is.
+I heard. All right. What do you feel? Oh, you don't. You don't feel love. You don't feel any love at all.
+
+[02:25:04] Caller 39:  
+Of course not.
+
+[02:25:04] Art Bell:  
+You don't even know what love is.
 
 [02:25:07] Caller 39:  
 Of course not. Of course not.
@@ -4516,19 +4528,31 @@ All the time.
 Why did they do what they do?
 
 [02:52:16] Art Bell:  
-All the time. Are you now? Look, now this is Antichrist line. Do you claim to be Antichrist? You are.
+All the time. Are you- Now look, now this is the Antichrist line. Do you claim to-
+
+[02:52:19] Caller 47:  
+Yes, I am the Antichrist.
+
+[02:52:21] Art Bell:  
+You are.
 
 [02:52:21] Caller 47:  
 Yes, I am the representative of the serpent faction on this planet.
 
 [02:52:24] Art Bell:  
-Okie
+Okie dokie.
 
 [02:52:26] Caller 47:  
 Now I want to explain a few things.
 
 [02:52:28] Art Bell:  
-Okay. Please.
+Please.
+
+[02:52:28] Caller 47:  
+Okay?
+
+[02:52:29] Art Bell:  
+Please.
 
 [02:52:30] Caller 47:  
 Okay. Now you're quite familiar with Zecharia Sitchin, right?

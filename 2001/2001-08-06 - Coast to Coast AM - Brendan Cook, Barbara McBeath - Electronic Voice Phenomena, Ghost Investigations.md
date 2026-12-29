@@ -854,7 +854,13 @@ Oh yes.
 You all are crazy.
 
 [00:58:40] Barbara McBeath:  
-You know, I've had things thrown at me. I mean, it through the air, things thrown through the-
+You know, we've had, I've had things thrown at me. I mean, it-
+
+[00:58:44] Art Bell:  
+Through the air? Things thrown through the-
+
+[00:58:45] Barbara McBeath:  
+Uh-huh.
 
 [00:58:47] Art Bell:  
 Oh really? And it just it intrigues you all the more.
@@ -2837,13 +2843,25 @@ That you know how like a lot of the samples it'll play it'll have like this litt
 All right, you two. You know, we've talked about things demonic, and I know you try and stay away from it, but inevitably, I'm sure that you have recorded a few that you probably considered on the demonic side. Yes.
 
 [02:35:31] Brendan Cook:  
-You know, I don't know how we could really determine the voice being demonic, but we have recorded some that are they're extremely menacing or evil. There was one that we played on your show twice now. That you little murdering tramp.
+You know, I don't know how we could really determine the voice being demonic, but-
+
+[02:35:36] Art Bell:  
+Well-
+
+[02:35:36] Brendan Cook:  
+We have recorded some that are they're extremely menacing or evil. There was one that we played on your show twice now. That you little murdering tramp.
 
 [02:35:46] Art Bell:  
 I remember. Yes.
 
 [02:35:48] Barbara McBeath:  
-I think he's kind of deranged. I don't look mentally ill. Mentally ill. I don't. I don't think along those lines myself.
+I think he's kind of deranged. I don't look-
+
+[02:35:51] Brendan Cook:  
+More mentally ill than demonic.
+
+[02:35:52] Barbara McBeath:  
+Mentally ill. I don't. I don't think along those lines myself.
 
 [02:35:57] Art Bell:  
 Okay. West of the Rockies, you're on the air with the GIS Group. Good morning. Hello. Oh, dog on the switch. West of the Rockies. Now you're on the air. Hi.

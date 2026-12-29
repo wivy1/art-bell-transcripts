@@ -17,7 +17,13 @@ Okay, a reporter, a journalist. He's been on to this chemtrail thing for how lon
 Two years and three months, and I could probably give you the hours and minutes.
 
 [00:06:57] Art Bell:  
-That's all right. Two years-that's a long time-and you've done a number of shows here. There's a young lady back east in New Hampshire named Tiffany Brendt. Is that correct? B-R-E-N-D-T.
+That's all right. Two years-that's a long time-and you've done a number of shows here. There's a young lady back east in New Hampshire named Tiffany Brendt. Is that correct?
+
+[00:07:11] Tiffany Brendt:  
+Brendt. B-R-E-N-D-T.
+
+[00:07:13] Art Bell:  
+B-R-E-N-D-T?
 
 [00:07:14] Tiffany Brendt:  
 Yes.
@@ -1430,10 +1436,10 @@ Oh, good. See all those rolling blackouts, then.
 Exactly, rolling black, and earthquakes are a big issue. That's why if you're all body, they put you upside down so the head would thaw last. They've moved to Scottsdale, Arizona.
 
 [01:19:24] Art Bell:  
-Aha. Oh, good move. So you will- your entire body is going to be preserved cryogenically. Right.
+Aha. Oh, good move. So you will- your entire body is going to be preserved cryogenically.
 
 [01:19:32] Bart Kosko:  
-First, you're pumped with antifreeze, of glycerin, and-
+Right. First, you're pumped with antifreeze, of glycerin, and-
 
 [01:19:35] Art Bell:  
 Antifreeze.

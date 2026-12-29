@@ -1843,7 +1843,7 @@ Certainly does. And you notice these angels, by the way. Notice that these angel
 Which- You know, I almost hate to say this, and I hate to even bring it up with you, but that sounds an awful lot like a Wiccan belief to me.
 
 [01:54:43] Charles L. Moore:  
-Well, it is. It is directly descended from primal shamanism, and like all things, has become corrupt and therefore a bad word. But nevertheless, its essential approach to reality is an ancient shamanic approach and has to be respected.
+Well, it is. Because Wiccan, Wiccan is directly descended from primal shamanism, and like all things, has become corrupt and therefore a bad word. But nevertheless, its essential approach to reality is an ancient shamanic approach and has to be respected.
 
 [01:55:02] Art Bell:  
 Incredible. All right, Father, can you do one more hour? I mean, there's a million people who want to talk to you here.
@@ -2531,7 +2531,13 @@ Yes.
 Father, how- or can you give me an opinion or your opinion? How would Prophet Muhammad, who lived 600 years after Jesus Christ, how would Prophet Muhammad and the scripture that was revealed to him, the Holy Quran, how would this come into play in the spiritual sense? And can we reach that spiritual achievement through the Islamic faith? And I'll just hang up, listen to your reply. Thanks, Art.
 
 [02:34:27] Art Bell:  
-All right. Thank you. Thank you, sir. Go ahead, Father.
+All right.
+
+[02:34:28] Charles L. Moore:  
+Thank you.
+
+[02:34:28] Art Bell:  
+Thank you, sir. Go ahead, Father.
 
 [02:34:30] Charles L. Moore:  
 Well, first of all, thank you very much for asking that question. I really like that question. That's one of my favorite things. I call it not Christianity, but Judeo-Islamo-Christianity. Okay. I have a little thing was given to me here, a sort of a staff, and on it was a little note that said, "To Father Charlie, the first patriarch of Judeo-Islamo-Christianity." Well, I'll include Buddhism and all the rest of them for that matter. But let's take it with that tradition, because that is a definite tradition altogether. The Koran is a beautiful book. The Koran is a highly spiritual book, and that I will say, and that Islam is at least as valid, in every respect, as a pathway to revelation as any other religion, including Christianity. In fact, I believe that Islam is closer to the original teachings of Jesus than the Catholic Church is.

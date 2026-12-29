@@ -29,7 +29,13 @@ Had to act.
 Had to act.
 
 [00:08:42] Art Bell:  
-All right. Now, what portion of it put you right out on a branch here already? What what portion of it, percentage wise, would you think political, and what portion military necessity?
+All right.
+
+[00:08:43] Andrew Killgore:  
+Now
+
+[00:08:44] Art Bell:  
+What portion of it, put you right out on a branch here already? What what portion of it, percentage wise, would you think political, and what portion military necessity?
 
 [00:08:57] Andrew Killgore:  
 Oh, I'd say at least probably. 60% political, I would guess. I I don't

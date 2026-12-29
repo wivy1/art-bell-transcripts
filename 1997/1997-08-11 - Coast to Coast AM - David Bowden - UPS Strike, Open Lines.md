@@ -767,7 +767,7 @@ You know I think it'd be very close. It's kind of mixed right now, but I'm seein
 So if the strike goes on like two or three more weeks, and then the president steps in, and then there is a vote, then it's very likely it's going to be a vote to go back to work, isn't it?
 
 [00:57:13] Caller 7:  
-Correct.
+Correct. So I-
 
 [00:57:15] Art Bell:  
 Interesting. I'm trying to discern what's really going on here. One thing I do know is small business is really beginning to get hurt.

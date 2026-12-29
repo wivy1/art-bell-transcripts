@@ -321,7 +321,13 @@ They're clear. Wow, that's really trippy. That's really trippy.
 It is, and it's like you know when the water comes through some of these passages, and just makes everything glisten. It's really fantastic. It's like it is another world.
 
 [00:31:08] Art Bell:  
-Is that like it on the surface, Bonnie? Is that what formed those caves? Is it water?
+Is that, is that-
+
+[00:31:09] Bonnie Crystal:  
+Nothing like it on the surface.
+
+[00:31:10] Art Bell:  
+Bonnie, is that what formed those caves? Is it water?
 
 [00:31:14] Bonnie Crystal:  
 Yes, eons ago, the cracks in the limestone in the on the earth's upper crust and that sort of thing got entered by water, and the water continued to widen the cracks in the earth by erosion, and then the ground was uplifted from geologic forces and tectonic movement and earthquakes and upward thrusts of earth movement. And this caused the caves to get higher up into the Andes here. So now you have these caves that used to be well, the limestone itself used to be on the sea floor, and then it got uplifted to 14,000 feet. So you can imagine the kind of tectonic and geologic forces that must have been at play.
@@ -748,7 +754,7 @@ Yes, sir.
 When does life begin?
 
 [01:06:44] Ronald Klatz:  
-Oh, that's easy question, aren't sure? Thank you. It depends on what your particular religious philosophical belief system is.
+Oh, that's an easy question, Art. Sure. Thank you. It depends on what your particular religious philosophical belief system is.
 
 [01:06:55] Art Bell:  
 Uh-huh.
@@ -1000,7 +1006,7 @@ Well, there's. I'm sure that there's a limit, but for all intents and purposes, 
 Immortal cells.
 
 [01:19:04] Ronald Klatz:  
-So you can grow these cells, you know, till the cows come home. I mean, you don't need a lot of different cell lines in order to keep these cells going.
+So you can grow these cells, you know, till the cows come home. I mean, you don't need a lot of different cell lines in order to keep these cells going in cell culture.
 
 [01:19:13] Art Bell:  
 Okay, I hear that talked about a lot. Cell lines. What does that mean? Cell lines. In other words, an original line of cells taken from one particular fertilized situation.
@@ -1024,7 +1030,25 @@ You know, when you think about it, you know your lungs are you know a set of tub
 Yes.
 
 [01:20:02] Ronald Klatz:  
-You know, we're built like tubes inside of tubes inside of tubes. Well, the endoderm cells become the pancreas, the liver, the thyroid, the lungs, the bladder. The mesoderm, which is the middle layer, becomes bone marrow, skeletal tissue, heart, and blood cells. Right. And the ectoderm becomes the skin, the neurons, the pituitary gland, the eyes, the ears. Right. Now, when you grow these stem cells, when you take the egg and the ovum and you grow it up to five days to a blastocyte, well, there are, you know, some of these embryonic cells will differentiate into these three. You know, if you let the cells grow beyond 5 days to say 14 days to 2 weeks, you'll end up with these three different germ layers, and you can start getting more specific on what you want those stem cells to become. See, there are stem cells that will become muscle. There are stem cells that will become bone. There are stem cells that will become brain tissue. Stem cells that will become heart tissue, or stem cells that become blood tissue. So there's different lines of stem cells.
+You know, we're built like tubes inside of tubes inside of tubes. Well, the endoderm cells become the pancreas, the liver, the thyroid, the lungs, the bladder.
+
+[01:20:13] Art Bell:  
+Mm-hmm.
+
+[01:20:14] Ronald Klatz:  
+The mesoderm, which is the middle layer, becomes bone marrow, skeletal tissue, heart, and blood cells.
+
+[01:20:19] Art Bell:  
+Right.
+
+[01:20:20] Ronald Klatz:  
+And the ectoderm becomes the skin, the neurons, the pituitary gland, the eyes, the ears.
+
+[01:20:26] Art Bell:  
+Right.
+
+[01:20:27] Ronald Klatz:  
+Now, when you grow these stem cells, when you take the egg and the ovum and you grow it up to five days to a blastocyte, well, there are, you know, some of these embryonic cells will differentiate into these three. You know, if you let the cells grow beyond 5 days to say 14 days to 2 weeks, you'll end up with these three different germ layers, and you can start getting more specific on what you want those stem cells to become. See, there are stem cells that will become muscle. There are stem cells that will become bone. There are stem cells that will become brain tissue. Stem cells that will become heart tissue, or stem cells that become blood tissue. So there's different lines of stem cells.
 
 [01:21:15] Art Bell:  
 So then, if you were going after something that would cure or alleviate Alzheimer's, you would be going after stem cells that are going to become brain cells.
@@ -1630,7 +1654,13 @@ Yes.
 The selfish big question that in your lifetime, something will turn the clock back for you, visually?
 
 [02:04:53] Ronald Klatz:  
-Oh, you bet. Oh, yeah, definitely.
+Oh, you bet.
+
+[02:04:54] Art Bell:  
+Oh, you bet.
+
+[02:04:54] Ronald Klatz:  
+Oh yes, definitely.
 
 [02:04:55] Art Bell:  
 Really?

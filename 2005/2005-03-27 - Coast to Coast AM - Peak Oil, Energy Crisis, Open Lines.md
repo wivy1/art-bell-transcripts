@@ -120,7 +120,13 @@ Yeah, I mean this is sort of a no-brainer. Our government's being run by the oil
 Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.
 
 [00:28:53] Caller 2 (Robert):  
-You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only $21 a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, "Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
+You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only $21 a barrel of oil.
+
+[00:29:03] Art Bell:  
+I remember.
+
+[00:29:03] Caller 2 (Robert):  
+And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, "Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
 
 [00:29:21] Art Bell:  
 Well, with China and India now, it's up to $55 a barrel. There's no such thing as local oil really anymore. I mean, it's all world spot oil, so it's the world price. You know, whatever. It's a demand market. We want the oil. We'll pay X number of dollars. We'll get it for now. But at some point, there won't be any sell at any price, almost or at least before we ever get to that conundrum, we get to the we can't afford it anyway price.
@@ -1692,7 +1698,13 @@ Yeah, no, I'm kidding.
 All right. Well, listen, you're saying basically that in America we don't get the big picture, and oh, so lay it on us. What is the big picture?
 
 [01:51:42] Caller 20:  
-Well, that's a lot of pressure to put on me, but I can do the best I can. Right. Essentially, it just you-you kind of gave an example of that when you kind of responded to that other caller, and I think what he was trying to get across was that you know in a lot of ways, like it or not, the rest of the world is frustrated with the United States.
+Well, that's a lot of pressure to put on me, but I can do the best I can.
+
+[01:51:46] Art Bell:  
+Right.
+
+[01:51:47] Caller 20:  
+Essentially, it just you-you kind of gave an example of that when you kind of responded to that other caller, and I think what he was trying to get across was that you know in a lot of ways, like it or not, the rest of the world is frustrated with the United States.
 
 [01:52:06] Art Bell:  
 Mm-hmm.

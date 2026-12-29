@@ -1323,10 +1323,16 @@ So ground that hadn't been dug up basically since the house was built. I was wal
 Right.
 
 [01:39:01] Caller 15 (Stella):  
-And it was a human tooth. So I did a little more digging, and I found probably at least 50, 60 human bones in the yard.
+And it was a human tooth. So I did a little more digging, and I found probably at least 50, 60-
 
-[01:39:15] Art Bell:  
-Bones? Oh my god! Now what?
+[01:39:12] Art Bell:  
+Human teeth?
+
+[01:39:12] Caller 15 (Stella):  
+Human bones in the yard.
+
+[01:39:13] Art Bell:  
+Oh my god! Bones? Oh my god! Now what?
 
 [01:39:18] Caller 15 (Stella):  
 Yes.
@@ -1335,7 +1341,7 @@ Yes.
 Oh my god!
 
 [01:39:19] Caller 15 (Stella):  
-Recognizably human parts.
+They're recognizably human parts.
 
 [01:39:21] Art Bell:  
 At this point, you call the police.

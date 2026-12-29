@@ -116,8 +116,8 @@ So then, with regard to the UFOs and all of what you've been describing so far t
 [00:10:31] Michael Lindemann:  
 Very strong trend. Yes.
 
-[00:10:36] Art Bell:  
-Do you draw any conclusions? In other words, is this preparatory work? And if so, do you draw any conclusions about when?
+[00:10:33] Art Bell:  
+Hmm. Do you draw any conclusions? In other words, is this preparatory work? And if so, do you draw any conclusions about when?
 
 [00:10:44] Michael Lindemann:  
 No, I don't draw any conclusions about when. I'll tell you why. Because as far as I can tell, there remains no political advantage at all to coming clean on this subject. I think that the whole process is being pushed primarily by the alien intelligence, which remains utterly inscrutable. We have no idea what these guys are up to. We don't know who they are, where they're from, or what they want. But I do think that if there is an acceleration underway, and I have a sense there is, but I can't prove that. The acceleration is being driven entirely by the aliens. The human side has been foot dragging as hard as ever. The problem is they're actually caught in a rock and hard place. There it is. Is the fact that the aliens are here, and that's a big huge political problem. But the hard place is that they've been lying about it for 45 years. Okay.

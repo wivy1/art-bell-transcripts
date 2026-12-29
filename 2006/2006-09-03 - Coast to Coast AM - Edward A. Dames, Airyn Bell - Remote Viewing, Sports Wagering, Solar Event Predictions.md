@@ -1016,7 +1016,37 @@ There is indeed a creature here that they call Aswang, and it is apparently a pe
 It sounds like the equivalent of the Navajo shapeshifter. Yes, of course I would. Those things are always enticing. There, that's part of the fun of being a remote viewer, rather than looking for bodies and you know above or below ground or underwater. What the way we pursue something like this and my students know this. This is called a topical search where we're not quite sure what the question is. So we grab a reference to the in this case perhaps an English transliteration of the word a good one, and we attack the problem with about six remote viewing probes, six separate remote viewing sessions, and we see if there's any common denominator between in and amongst the six sessions. If there is, we turn the focus on that, and see what we're dealing with or whether it's purely a concept or whether it spans the idea of a real thing and a concept, or whatever we're dealing with. So I'd be glad to tackle it. I can do that myself.
 
 [02:04:39] Art Bell:  
-Well, without the she was so utterly. I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world, we call it something else. Yeah. Okay. We can right. First-time caller line. I'm sorry. First-time caller line. You're on the air with Major Ed Dames.
+Well, without the she was so utterly. I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world,
+
+[02:05:12] Edward A. Dames:  
+No, no. We can handle it.
+
+[02:05:12] Art Bell:  
+we call it something else.
+
+[02:05:14] Edward A. Dames:  
+Yeah, we can handle it.
+
+[02:05:14] Art Bell:  
+Oh, okay.
+
+[02:05:15] Edward A. Dames:  
+We can handle it.
+
+[02:05:15] Art Bell:  
+All right. First-time caller line.
+
+[02:05:16] Edward A. Dames:  
+In fact, when I tell you-
+
+[02:05:19] Art Bell:  
+Oh, I'm sorry. First-time caller line.
+
+[02:05:20] Caller 8:  
+Hello, Art.
+
+[02:05:20] Art Bell:  
+You're on the air with Major Ed Dames.
 
 [02:05:22] Caller 8:  
 Hello, Art. Hello, Ed.

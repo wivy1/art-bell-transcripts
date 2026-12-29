@@ -835,13 +835,13 @@ Yeah, I think they're somewhere around 98.5% ninety- as I recall, I believe that
 That's quite good.
 
 [01:30:21] Robert Bigelow:  
-Yeah.
+Yeah. Yeah.
 
 [01:30:22] Art Bell:  
-Yeah. Do you insure your spacecraft?
+Do you insure your spacecraft?
 
 [01:30:25] Robert Bigelow:  
-We do not. It's we.
+We do not. It's- we, we-
 
 [01:30:27] Art Bell:  
 Wow.

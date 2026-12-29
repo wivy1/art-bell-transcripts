@@ -47,7 +47,7 @@ Right.
 And I heard one driver who was talking about he was on I-40 out in Oklahoma City. He was talking to a bunch of other drivers. We were all having a conversation. He was saying he had a car in front of him. Hit his brakes, accelerate. Hit his brakes, accelerate. Really pissing him off. Another driver came alongside him. Obviously, they knew each other. Doing the same thing, swerving at him, honking a horn, giving him the finger. Really weird stuff. But I remember when that trucker notified the authorities during that rest stop. I knew something strange was going to start happening to drivers. It was something just I don't know how to explain it, but something just told me something was going to start happening to truck drivers because of that incident.
 
 [00:24:49] Art Bell:  
-Great, this country is incredible. I mean, just the underbelly of what goes on in this country is really foul. So a lot of it's really foul. I mean, people who are just killing for no reason. No, in fact, we're going to be talking about that in the next hour. People who are just killing and doing these things that you would normally really attribute to some satanic something, right? I mean, this kind of killing is so bad; it's just like satanic.
+Great, this country is incredible. I mean, just the underbelly of what goes on in this country is really foul. So a lot of it's really foul. I mean, people who are just killing for no reason. No rea- in fact, we're going to be talking about that in the next hour. People who are just killing and doing these things that you would normally really attribute to some satanic something, right? I mean, this kind of killing is so bad; it's just like satanic.
 
 [00:25:17] Caller 1:  
 Correct, and it's sad that it was a former military man. That's really sad.
@@ -131,16 +131,16 @@ Yeah, I have email. Art Bell at `mindspring.com`.
 Right. I'm not going to write. I need to talk.
 
 [00:27:38] Art Bell:  
-Well, then no. So you're going to have to say it here.
+Oh. Well, then no. So you're going to have to say it here.
 
 [00:27:41] Caller 2:  
-Also, I'm very interested.
+Also, I'm very interested. Um, I-
 
 [00:27:42] Art Bell:  
-My you haven't said anything yet. What? Okay,
+You haven't said anything yet. What? Tell me what-
 
 [00:27:44] Caller 2:  
-I once heard George Noory say that you had an out-of-body experience.
+Okay, I once heard George Noory say that you had an out-of-body experience.
 
 [00:27:48] Art Bell:  
 That's correct.
@@ -389,7 +389,7 @@ You mean while you were out of body? Whoa, slow up, slow, slow. Okay. While you 
 I was tied up with cable ties, rope, and duct tape.
 
 [00:40:25] Art Bell:  
-In real,
+In real, in real life, in-
 
 [00:40:26] Caller 7:  
 In real life, I was kidnapped, raped, and tortured in 1994.
@@ -467,7 +467,7 @@ I've been hearing about bulges in mountains in the Northwest.
 There has been upthrust. In fact, you know, fortunately we have great technology through satellite measurements, and so we can see when ranges change or the elevations change. And good-sized quakes, of course, will cause the Earth to change its contours, and so there has been, and we do have the data that suggests that land masses have risen. But it's not uncommon after good sized quakes that we see this. The bulges, however, if they're accompanied by increased thermal activity in the ground, that's a real warning sign that we're looking at volcanic activity. The Cascades.
 
 [00:50:39] Art Bell:  
-Oh yeah, it's hard to say the magma is moving.
+Oh yeah, the scientists say the magma's moving.
 
 [00:50:41] Gordon-Michael Scallion:  
 Yeah, and the Cascades is a target area. You know, for over 20 years now, Mount Rainier has been one of my little pinpoints on my map to watch for activity. Like, you know, if we had to pick a benchmark and say what is a final stage before we see, you know, unprecedented changes. And that was Mount Rainier, the eruption of Mount Rainier. When Mount St. Helens went off, we felt that it was close, and that has not happened as yet. So that's another area that I'm really focusing on. But I see that whole section under great stress. As I see the Midwest, the New Madrid fault regions, I still see that under stress right now. So these are areas that I think within the next six months we're going to see some release of energy, probably quakes first, and then volcanic action thereafter.
@@ -1229,10 +1229,10 @@ Well, maybe you're talking about that change in consciousness. I don't know. You
 Yeah. Anything? First of all, the sun and the earth, in fact, all the planets in our sun system, they all talk to each other. They talk to each other through a series of rays that exchange. So we tend to think that we're drawing sunlight from the sun, but we're also drawing six other vibrations. So you know, magnetism, electricity, heat, you know, all these forces that we know about and some that we don't know about are coming to the earth. But not for the earth to draw these forces; it must also give back, which means that when we do nuclear testing, when we have a consciousness of a society that's negative, when we do things that violates nature, all of these things feed back to the sun, and we see the reactions. We see it building. Now, in addition to this, we also must look at the fact that the sun goes through a cycle too. Not only does it go through a magnetic pole cycle that has recently occurred, but it also goes through cycles of activity, not just sunspots. Now, you know the 11-year cycle, but it goes through bigger cycles, and we're in one of those right now too. So, it's like everything you could imagine is now being played out.
 
 [02:36:42] Art Bell:  
-I can imagine a lot. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello. Hello.
+I can imagine a lot. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello.
 
 [02:36:46] Caller 10 (Lawrence):  
-My name is Lawrence. I'm in Austin, Texas.
+Hello, uh, my name is Lawrence. I'm in Austin, Texas.
 
 [02:36:49] Art Bell:  
 Hey, Lawrence.

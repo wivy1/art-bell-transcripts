@@ -1757,13 +1757,13 @@ Let me give you just one example. It's the kind of thing I use in my work that's
 Right.
 
 [02:21:33] Ed Dames:  
-She was scared. She felt that it might be life threatening. So I decided to remote view that. It took me six 45-minute remote viewing sessions and two hours of analysis to do what all these physicians could not do, and that is to actually describe what it was that was hurting this woman. And what it was that that the syndrome was odd. There were these glass-like pebbly pebbles that were actually coming out of the woman's eye from behind the eye. When the eye was retracted, sometimes there would be this residue that was solid like glass that was coming out of the eye.
+She was scared. She felt that it might be life threatening. So I decided to remote view that. It took me six 45-minute remote viewing sessions and two hours of analysis to do what all these physicians could not do, and that is to actually describe what it was that was hurting this woman. And what it was that that the syndrome was odd. There were these glass-like pebbly pebbles that were actually coming out of the woman's eye from behind the eye. When the eye was retracted, sometimes there would be this residue that was solid like glass that was coming out of the eye. Okay?
 
 [02:22:18] Art Bell:  
-Holy smokes! Uh huh.
+Holy smokes!
 
-[02:22:20] Ed Dames:  
-PET scans and MRIs, all that, were unable to really discern what the problem was. And but remote viewing can direct knowledge, so it is able to look exactly at the cause of this problem. To take it can discern connectivity and cause and effect. So I was able to take this particular condition and to remote view the cause of it.
+[02:22:19] Ed Dames:  
+Uh-huh. PET scans and MRIs, all that, were unable to really discern what the problem was. And but remote viewing can direct knowledge, so it is able to look exactly at the cause of this problem. To take it can discern connectivity and cause and effect. So I was able to take this particular condition and to remote view the cause of it.
 
 [02:22:47] Art Bell:  
 Giant glass eye goobers.
@@ -2303,13 +2303,13 @@ It seems, in a strange way, everything's right with the world when I hear you tw
 Maybe not. See, well, if you're listening, Ed, carefully, you know, not all is right with the world.
 
 [03:03:37] Caller 2:  
-I know. So we'll just see how it goes. But Ed, just a couple of things. I'll be in and out about your predictions about the sun. I still think that you're dead right on. As a matter of fact, about the prediction about
+I know. So we'll just see how it goes. But Ed, just a couple of things. I'll be in and out about your predictions about the sun. I still think that you're dead right on. As a matter of fact, last week-
 
-[03:03:48] Art Bell:  
-What? I'm sorry.
+[03:03:46] Art Bell:  
+About what? The prediction about what?
 
 [03:03:49] Caller 2:  
-About the sun.
+I'm sorry, about the sun.
 
 [03:03:51] Art Bell:  
 Oh yes.
@@ -2621,16 +2621,25 @@ Of course not.
 Okay. All right. Well.
 
 [03:20:36] Art Bell:  
-No, but a method, a valid. Oh yeah.
+No, but a method, a valid method.
 
-[03:20:38] Caller 5 (Yusuf):  
-And I would say I would interject the word.
+[03:20:38] Ed Dames:  
+Oh yeah.
 
-[03:20:42] Art Bell:  
-Hold on. Hold on. Hold on.
+[03:20:39] Caller 5 (Yusuf):  
+And I would say I would interject the word of caution.
+
+[03:20:39] Ed Dames:  
+This is a-
+
+[03:20:41] Art Bell:  
+Caller, hold on. Hold on.
+
+[03:20:42] Caller 5 (Yusuf):  
+All right.
 
 [03:20:42] Ed Dames:  
-All right. This is a this is an extremely revolutionary tool. There's nothing like this that has been out on the streets, and it's a pan. Yes, it's a Pandora's box in one respect. But it all that it is doing is honing. It's using a very fun kit to hone a very important skill, an innate ability that that humans have not that have allowed to atrophy.
+This is a this is an extremely revolutionary tool. There's nothing like this that has been out on the streets, and it's a pan. Yes, it's a Pandora's box in one respect. But it all that it is doing is honing. It's using a very fun kit to hone a very important skill, an innate ability that that humans have not that have allowed to atrophy.
 
 [03:21:08] Caller 5 (Yusuf):  
 Yes, I understand, but don't you think that this method has been referred to throughout various teachings in the world as something that's desirable and something we ought to be striving for? And because you present it in one way, doesn't perhaps that another people in another part of the world have had attained the same state of mind through a different method?

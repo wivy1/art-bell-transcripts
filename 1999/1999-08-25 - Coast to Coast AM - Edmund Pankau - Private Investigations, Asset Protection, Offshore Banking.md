@@ -1678,7 +1678,13 @@ The only time they play that message is when they know someone's in the airport 
 Well, how the hell do they know someone's in there with that much money?
 
 [01:51:47] Edmund Pankau:  
-Mostly informants, ex-wives, people that you know turn them in for a buck and things like that.
+Mostly informants, ex-wives, people that, you know-
+
+[01:51:53] Art Bell:  
+Oh, man.
+
+[01:51:53] Edmund Pankau:  
+Turn them in for a buck and things like that.
 
 [01:51:55] Art Bell:  
 Oh boy!

@@ -560,10 +560,10 @@ Morgue envy?
 Morgue envy.
 
 [00:49:35] Art Bell:  
-Morgue envy. Morgue envy.
+Morgue envy.
 
 [00:49:35] Janis Amatuzio:  
-It gives me. It gives me a lot of ideas.
+Morgue envy. It gives me. It gives me a lot of ideas.
 
 [00:49:40] Art Bell:  
 Well, so then some of what you've seen has been actually helpful.
@@ -1030,7 +1030,13 @@ Yeah, I know.
 I know.
 
 [01:56:49] Art Bell:  
-I had similar experiences and some really strange ones as well. And you're absolutely right. I mean, there's nobody that can tell you anything otherwise once you've had the experience.
+I had similar experiences and some really strange ones as well. And-
+
+[01:56:57] Janis Amatuzio:  
+Mm-hmm.
+
+[01:56:58] Art Bell:  
+You're absolutely right. I mean, there's nobody that can tell you anything otherwise once you've had the experience.
 
 [01:57:06] Janis Amatuzio:  
 Yeah.

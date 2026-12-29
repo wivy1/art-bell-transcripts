@@ -2192,10 +2192,16 @@ They want it for John.
 Well, look, spirit and heart. Yeah, I know, and I know John wants it. I know John would like it before he retires.
 
 [02:51:53] Caller 29 (Brett):  
-They've also got one other man that. But it's just not to be. They've also got one other man that Green Bay can't stop, Mister Davis. Yeah.
+They've also got one other man that-
+
+[02:51:55] Art Bell:  
+But it's just not to be.
+
+[02:51:56] Caller 29 (Brett):  
+They've also got one other man that Green Bay can't stop, Mister Davis.
 
 [02:52:00] Art Bell:  
-Well, yeah, you know, Davis is great, but he's not as great as Levens.
+Yeah. Well, yeah, you know, Davis is great, but he's not as great as Levens.
 
 [02:52:06] Caller 29 (Brett):  
 Yeah. Yeah. Now I got to give Green Bay a lot of credit. They're going to be. It's going to be a close game. A lot better than what the lines are saying.
@@ -2279,10 +2285,10 @@ Well, I'm better enough to do the program. That's for sure.
 Good. Good. Hey, listen, Art. I tried to get through the other night when you had the Bob O. Dean on there.
 
 [02:53:58] Art Bell:  
-Robert O. Dean.
+Robert O. Dean, yeah.
 
 [02:53:59] Caller 30 (Tim):  
-Yeah. Yeah, he, you know, you ask him. Well, I don't want to be overly critical, and I know how you operate.
+Yeah. He, you know, you ask him. Well, I don't want to be overly critical, and I know how you operate.
 
 [02:54:06] Art Bell:  
 Be as critical as you want. I don't care.

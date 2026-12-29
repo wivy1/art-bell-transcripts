@@ -660,10 +660,10 @@ And as she spoke to me, I could just feel this incredible calmness, and you know
 So you were thinking normally. I mean,
 
 [00:58:47] Robert D. Miles:  
-Oh yeah, totally logically,
+Oh yeah, totally logically, rationally.
 
 [00:58:48] Art Bell:  
-Rationally. Logically, so how how can this be happening? And we're friends, she said.
+Logically, so how how can this be happening? And we're friends, she said.
 
 [00:58:55] Robert D. Miles:  
 That's right, and I think that everything we'll talk about tonight is not going to be about a frightening experience or about despair, but rather about hope and opportunity, because that's entirely what the safe space experience was and is.
@@ -1218,7 +1218,13 @@ Maybe a little longer, and I looked down at the digital displays, and they were 
 Oh. So.
 
 [01:22:43] Robert D. Miles:  
-They were like just moving.
+They were like
+
+[01:22:44] Art Bell:  
+Okay.
+
+[01:22:45] Robert D. Miles:  
+just moving.
 
 [01:22:46] Art Bell:  
 So then it may two to three minutes of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
@@ -1998,7 +2004,7 @@ Uh-huh.
 Are there- Replicants are with us now on Earth?
 
 [02:12:58] Robert D. Miles:  
-Absolutely, and replicants have been in control of this planet and placed in charge for you know many, many thousands and thousands of years, and they not only control the planet, they actually control the operation of the planet in terms of its overall monetary systems and its overall distribution systems and the whole way we live and
+Absolutely, and replicants have been in control of this planet and placed in charge for you know many, many thousands and thousands of years, and they not only control the planet, they actually control the operation of the planet in terms of its overall monetary systems and its overall distribution systems and the whole way we live and work.
 
 [02:13:31] Art Bell:  
 And so you would say that a lot of our government officials are replicants.

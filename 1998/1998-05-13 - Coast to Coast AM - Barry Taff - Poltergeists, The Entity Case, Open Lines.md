@@ -1151,7 +1151,13 @@ They'd have to do a lot of recalculating.
 All this would do is just expanding the various venues of different disciplines of science would expand to incorporate new technology and new awareness, just as it has over you know hundreds of years. But the main thing it would shatter our understanding of people and on a very personal level, the very personal thing-it's, you know, for most people it's like no big deal. But for, I mean, for the average person, I said, if it doesn't affect their daily life, they don't care. But if it suddenly makes you question who you are, where you come from, and why are you working and beating your brains out for what to what end?
 
 [01:55:48] Art Bell:  
-So then, suppose you had in your hands the Holy Grail of proof. Now, how hard would you think before you let the world know about it? Before you said, all right, here it is.
+So then, suppose you had in your hands the Holy Grail of proof.
+
+[01:55:54] Barry Taff:  
+Mm-hmm.
+
+[01:55:55] Art Bell:  
+Now, how hard would you think before you let the world know about it? Before you said, all right, here it is.
 
 [01:56:03] Barry Taff:  
 Well, put it this way: given the response that I've seen in teaching over the last 25 to 30 years, the response I've seen from articles I've written, talk shows I've done, I say that if the government has any real substantial facts regarding, let's say, UFOs, and it's the can of worms is immense. I mean, it's not just they're coming here and we know it, but let's say they have influenced our past.

@@ -767,7 +767,13 @@ It's probably the worst label you can give a human being, and it actually doesn'
 Well, you were suicidal, right?
 
 [00:57:48] Patch Adams:  
-Hey, I was psychopath for a couple of years after my mental hospitalization. Now I wish people would call me psychopath.
+Hey, I was Psycho Patch for a couple of years after my mental hospitalization.
+
+[00:57:51] Art Bell:  
+Psycho Patch.
+
+[00:57:52] Patch Adams:  
+Now I wish people would call me Psycho Patch.
 
 [00:57:53] Art Bell:  
 But you said you were suicidal.

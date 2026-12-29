@@ -1393,16 +1393,46 @@ No.
 So by the way, the Antichrist's actual name is the pseudo Christ.
 
 [01:32:47] Art Bell:  
-Why the Antichrist? Well, okay, fine, whatever. I mean, semantics. But again, I want to know. Given a choice, given the knowledge that there is a Creator, a God, and there is an equal and maybe not equal, but opposite force. Why you? Why you choose?
+Why-
+
+[01:32:48] Caller 9 (Mike):  
+Not the Antichrist.
+
+[01:32:48] Art Bell:  
+Well, okay, fine, whatever. I mean, semantics here.
+
+[01:32:50] Caller 9 (Mike):  
+It's a copy.
+
+[01:32:52] Art Bell:  
+But I, again, I want to know.
+
+[01:32:53] Caller 9 (Mike):  
+Yeah.
+
+[01:32:54] Art Bell:  
+Given a choice, given the knowledge that there is a Creator, a God,
+
+[01:32:58] Caller 9 (Mike):  
+Right.
+
+[01:32:58] Art Bell:  
+And there is an equal and maybe not equal, but opposite force. Why you-
+
+[01:33:04] Caller 9 (Mike):  
+Not-
+
+[01:33:04] Art Bell:  
+Why you choose-
 
 [01:33:05] Caller 9 (Mike):  
 Not opposite, complementary.
 
 [01:33:09] Art Bell:  
-There is,
+Complementary.
 
-[01:33:10] Caller 9 (Mike):  
-For instance,
+[01:33:09] Caller 9 (Mike):  
+There is, for instance, man and woman.
 
 [01:33:10] Art Bell:  
 What I want to know is why you choose to work for the complementary side.

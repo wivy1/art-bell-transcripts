@@ -120,13 +120,19 @@ Right, but now you do that on annual basis. Say trees take the fastest growing t
 Holy mackerel! Somebody sent me an article a few years ago, and it was from the Wall Street Journal, and it estimated that if hemp was in full production, marijuana sold and taxed, the income to the federal government would be in the range of about $0.5 trillion a year. That's that's $500 billion. That's a lot of money.
 
 [00:12:41] Chris Conrad:  
-Now that you're talking about the industrial hemp side of that, yes,
+Now that you're talking about the industrial hemp side of that,
+
+[00:12:44] Art Bell:  
+Yes. Mm-hmm.
+
+[00:12:45] Chris Conrad:  
+yes,
 
 [00:12:45] Art Bell:  
-Yes. That's.
+Yes.
 
-[00:12:47] Chris Conrad:  
-I think that that sounds a little high to me. I anticipate that you would get about that much of gross profits out of it for the United States alone. Now, if you're globalizing it, then you could be correct. But I would anticipate you'd get about 500 million. Yeah, 500 million a year off of just developing hemp as more or less what it. I don't think it's going to quit - quite hit a $1 trillion industry in this country for at least 20 years.
+[00:12:46] Chris Conrad:  
+That's- I think that that sounds a little high to me. I anticipate that you would get about that much of gross profits out of it for the United States alone. Now, if you're globalizing it, then you could be correct. But I would anticipate you'd get about 500 million. Yeah, 500 million a year off of just developing hemp as more or less what it. I don't think it's going to quit - quite hit a $1 trillion industry in this country for at least 20 years.
 
 [00:13:15] Art Bell:  
 Can you legalize hemp for uses like paper and the rest of it without addressing the marijuana question?
@@ -573,10 +579,16 @@ Is that we have new legislation that's been introduced to the state legislature 
 Right?
 
 [01:03:55] Chris Conrad:  
-For example, the phrase it says a physician's recommendation. Well, during the campaign, our opponents were saying, "Well, physician, that could be a chiropractor, that could be a veterinarian." You know, of course, that's absurd. You're not going to get a veterinarian to prescribe marijuana for your condition. So it was really a silly argument. However, we have a definition of what a physician is in the state commercial code, and so there's now the legislation that's going in before the state legislature was going to specify that is in compliance with the commercial code of the definition of a physician and surgeon in the state of California. So there's a little cleanup that's going on. A lot of it's going to be happening in the courts, though. The most exciting positive sign, I think, is the decision to allow the Cannabis Buyers Club in San Francisco to reopen,
+For example, the phrase it says a physician's recommendation. Well, during the campaign, our opponents were saying, "Well, physician, that could be a chiropractor, that could be a veterinarian." You know, of course, that's absurd. You're not going to get a veterinarian to prescribe marijuana for your condition. So it was really a silly argument. However, we have a definition of what a physician is in the state commercial code, and so there's now the legislation that's going in before the state legislature was going to specify that is in compliance with the commercial code of the definition of a physician and surgeon in the state of California. So there's a little cleanup that's going on. A lot of it's going to be happening in the courts, though. The most exciting positive sign, I think, is the decision to allow the Cannabis Buyers Club in San Francisco to reopen.
 
 [01:04:44] Art Bell:  
-Because. Any idea how the street cops are being instructed right now?
+Mm-hmm.
+
+[01:04:45] Chris Conrad:  
+Because-
+
+[01:04:46] Art Bell:  
+Any idea how the street cops are being instructed right now?
 
 [01:04:50] Chris Conrad:  
 I don't know statewide. Actually, I do know the state police. One of the things that the attorney general has said is that when they apprehend people with marijuana, that they have to make inquiries about medical conditions, and that they also, when they are monitoring buyers clubs, which is are locally sanctioned sources or outlets of marijuana operations, that one of the things they're supposed to keep track of is if there's people under the age of 18 who are going in and getting cannabis, that they should take may consider taking action against those clubs rather than ones where they're 18 and above clientele. And there's also getting to be more and more clubs that are getting local recognition in order to identify the patients. But that's not going to totally work because the law doesn't say you have to belong to a buyers club.

@@ -974,10 +974,10 @@ So that was an example of what can happen when something tragic happens on Earth
 Is that a big error in the psychological screening that went on for that crew?
 
 [01:16:27] Tess Gerritsen:  
-I'm not sure what their psychological screening was at that particular time. I can tell you what NASA does. NASA makes it it's mandatory that at least once a week you have a private medical conference with your physician, your psychologist. The astronauts, while they're in orbit, are given a private hour with their doctor to discuss all the problems they're having. They also have what they call private family conferences or PFCs, where they are given the chance to talk to their families and maybe relieve some of the stress that way. So, and those are both mandatory because NASA understands that you know people are going to have problems there. And they did have one strike in space. I don't know if you know that
+I'm not sure what their psychological screening was at that particular time. I can tell you what NASA does. NASA makes it it's mandatory that at least once a week you have a private medical conference with your physician, your psychologist. The astronauts, while they're in orbit, are given a private hour with their doctor to discuss all the problems they're having. They also have what they call private family conferences or PFCs, where they are given the chance to talk to their families and maybe relieve some of the stress that way. So, and those are both mandatory because NASA understands that you know people are going to have problems there. And they did have one strike in space. I don't know if you know that. Skylab.
 
-[01:17:08] Art Bell:  
-Skylab. They had a what?
+[01:17:10] Art Bell:  
+They had a what?
 
 [01:17:11] Tess Gerritsen:  
 They had a work strike.
@@ -1150,7 +1150,7 @@ Indeed, my guest is Dr. Tess Gerritsen, who wrote *Gravity*, which is all about 
 I'm not going to answer that question either. You know, because I asked that same question of NASA and they gave me the same response. They chuckled and said, "Maybe, but we're not talking."
 
 [01:29:49] Art Bell:  
-But hey, but on the serious side of this question, and it's hard to get over there, serious side. But a baby conceived in microgravity would be the incredible first instant of creation and the genetic makeup getting done and all that, right?
+But hey, but on the serious side of this question, and it's hard to get over there, serious side. But a baby conceived in microgravity, that would be the incredible first instant of creation and the genetic makeup getting done and all that, right?
 
 [01:30:10] Tess Gerritsen:  
 It would be amazing. I mean, I think that just from the point of view of us as human beings being explorers, you always want to find out what happens next, what's over that next hill, and creating a baby in space would be quite a first step.
@@ -1159,7 +1159,7 @@ It would be amazing. I mean, I think that just from the point of view of us as h
 I wonder if they've done it yet. Do you know and can't say, or do you not?
 
 [01:30:30] Tess Gerritsen:  
-I am not aware of it having been done yet, and I, it is not a lot of privacy up there. Let's face it; it would be a public performance, I'm afraid.
+I am not aware of it having been done yet, and I... There's not a lot of privacy up there. Let's face it; it would be a public performance, I'm afraid.
 
 [01:30:43] Art Bell:  
 Well, I mean, there are sleep cycles for the crew, right?

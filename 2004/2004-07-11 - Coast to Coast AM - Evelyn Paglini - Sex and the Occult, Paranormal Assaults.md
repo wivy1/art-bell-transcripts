@@ -1332,7 +1332,13 @@ Yes. These people out there, they don't know how to talk about it. How would you
 You couldn't.
 
 [01:37:36] Evelyn Paglini:  
-Where you are being held down? You couldn't. Where you're paralyzed?
+Where you are being held down?
+
+[01:37:38] Art Bell:  
+You couldn't.
+
+[01:37:38] Evelyn Paglini:  
+Where you're paralyzed?
 
 [01:37:40] Art Bell:  
 Yeah, you couldn't. There's no way. Except.
@@ -1713,7 +1719,13 @@ You did. Uh-huh. You did.
 I've never let you down. I tell it like it is.
 
 [01:56:52] Art Bell:  
-Well, in this whole thing, Evelyn, in compelling people, in influencing people, I just I don't see how and where you draw the line between the ethical and the not ethical. And I don't know if any of it's ethical. And I'm sure there are people who would say, as far as I'm concerned, none of-if it's real, none of it's ethical.
+Well, in this whole thing, Evelyn, in compelling people, in influencing people,
+
+[01:56:57] Evelyn Paglini:  
+Yeah.
+
+[01:56:57] Art Bell:  
+I just I don't see how and where you draw the line between the ethical and the not ethical. And I don't know if any of it's ethical. And I'm sure there are people who would say, as far as I'm concerned, none of-if it's real, none of it's ethical.
 
 [01:57:12] Evelyn Paglini:  
 But again, if you are enhancing a relationship, it is ethical. You are the person who has to check your own soul and remain in balance. You know when you're doing wrong. You know when you're going outside of the norm.

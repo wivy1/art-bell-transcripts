@@ -421,11 +421,8 @@ And
 [00:31:03] Art Bell:  
 Tell her that's what you listen to at night.
 
-[00:31:06] Caller 5 (Daphne):  
-And
-
 [00:31:07] Art Bell:  
-Tell her one more thing.
+And tell her one more thing.
 
 [00:31:08] Caller 5 (Daphne):  
 I will.
@@ -434,16 +431,16 @@ I will.
 We've got heart.
 
 [00:31:10] Caller 5 (Daphne):  
-Yeah,
+Yeah. Okay, you've got it too.
 
-[00:31:10] Art Bell:  
-You've got it too. Take care.
+[00:31:13] Art Bell:  
+Take care.
 
-[00:31:13] Caller 5 (Daphne):  
-Thank you.
+[00:31:14] Caller 5 (Daphne):  
+Oh, thank you.
 
-[00:31:14] Art Bell:  
-Huh. Yeah, that was a heartbeat, all right. That's pretty weird. Well, at least she knew the right place to bring it, huh? Definitely was a heart. East of the Rockies, you're on the air. Good morning.
+[00:31:15] Art Bell:  
+Uh-huh. Yeah, that was a heartbeat, all right. That's pretty weird. Well, at least she knew the right place to bring it, huh? Definitely was a heart. East of the Rockies, you're on the air. Good morning.
 
 [00:31:31] Caller 6 (Larry):  
 Ah, good morning, Art. I have a couple of points to bring up to you.
@@ -2096,13 +2093,31 @@ Hi, Matt.
 I've got a couple of quick questions. The first one is. TV. The static on the TV is completely random. Is that correct?
 
 [02:48:30] Art Bell:  
-Snow. Yeah, it's snow. I would say I you know I'm not qualified to answer that, but it certainly appears to be completely random. Should be. Yeah, you should be.
+Snow. Yeah, it's snow. I would say I you know I'm not qualified to answer that, but it certainly appears to be completely random.
+
+[02:48:41] John E. Haaland:  
+Should be.
+
+[02:48:41] Caller 15 (Matt):  
+So th-
+
+[02:48:42] John E. Haaland:  
+Yeah, you should be-
+
+[02:48:42] Caller 15 (Matt):  
+Go ahead.
 
 [02:48:42] John E. Haaland:  
 You should be getting pretty much white noise between channels.
 
 [02:48:44] Art Bell:  
-Yeah, white noise. White noise is random, isn't it, Doctor? Okay.
+Yeah, white noise. White noise is random, isn't it, Doctor?
+
+[02:48:47] John E. Haaland:  
+Right.
+
+[02:48:48] Art Bell:  
+Okay.
 
 [02:48:48] Caller 15 (Matt):  
 So then I should be able to have some sort of effect on this picture on my screen.
@@ -2582,10 +2597,19 @@ Yes, sir.
 And, parenthetically, first, Doug Boyd in his book on Rolling Thunder, the Native American medicine man, describes Rolling Thunder making his own storm. Just for the for those who might be interested in that, you brought up the subject of storms a bit ago.
 
 [03:14:54] John E. Haaland:  
+Mm-hmm.
+
+[03:14:54] Art Bell:  
 Indeed.
 
-[03:14:55] Caller 21:  
-Yes. Doctor Haaland, Joseph Chilton Pearce. Are you familiar with him?
+[03:14:55] John E. Haaland:  
+Yes.
+
+[03:14:55] Art Bell:  
+Yes.
+
+[03:14:57] Caller 21:  
+Doctor Haaland, Joseph Chilton Pearce. Are you familiar with him?
 
 [03:15:00] John E. Haaland:  
 Yes, I am. He's a I'm very childhoods this the books on children is a very very powerful.

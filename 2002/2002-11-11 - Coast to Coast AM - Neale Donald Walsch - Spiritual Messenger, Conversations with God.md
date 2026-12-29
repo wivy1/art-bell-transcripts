@@ -453,10 +453,16 @@ With the genie like puffed out of what a lamp or something?
 No, it just appeared. It was like a little some smoke, you know, there by the podium. Then all of a sudden, it appeared, and it was like 20 feet tall, and it was moving and talking. Its lips were moving, its eyes, and it was really weird.
 
 [00:46:01] George Noory:  
-What was? Well, you think it was like a hologram? Maybe they.
+What was? Well, you think it was like a hologram? Maybe they had some-
 
 [00:46:04] Caller 6 (Michael):  
-Yeah, right. That's what I was thinking, and you know, that's the only conclusion I could come to years later. Of course, I was young then; didn't know. None of us did. And you know, they was going on about don't trust anything you see, and only have what you know you hear there. Don't believe anything you hear, and have what.
+Yeah, right.
+
+[00:46:05] George Noory:  
+All right.
+
+[00:46:05] Caller 6 (Michael):  
+That's what I was thinking, and you know, that's the only conclusion I could come to years later. Of course, I was young then; didn't know. None of us did. And you know, they was going on about don't trust anything you see, and only have what you know you hear there. Don't believe anything you hear, and have what.
 
 [00:46:21] George Noory:  
 Were they trying to scare you, or initiate you into something?

@@ -828,7 +828,7 @@ Stop me from tattling on them?
 Yes.
 
 [01:08:12] Michael Lindemann:  
-Yeah, it probably would.
+Yeah, it probably would, because I don't-
 
 [01:08:13] Art Bell:  
 That's a good answer.

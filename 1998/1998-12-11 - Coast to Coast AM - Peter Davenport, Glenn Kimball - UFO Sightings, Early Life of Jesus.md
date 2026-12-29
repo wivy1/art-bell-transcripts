@@ -308,8 +308,8 @@ See it besides yourself? Do you know?
 [00:28:31] Unknown Speaker 3 (recording):  
 I was alone in the car, so I don't know.
 
-[00:28:34] Peter Davenport (recording):  
-Yeah.
+[00:28:33] Peter Davenport (recording):  
+Uh huh. Yeah.
 
 [00:28:34] Unknown Speaker 3 (recording):  
 But no sound at all anywhere.
@@ -1297,8 +1297,8 @@ Yes, it all -
 [02:39:19] Art Bell:  
 So it's G-K-I-M-B-A-L-L at... Finish.
 
-[02:39:27] Glenn Kimball:  
-The letter X and then mission.
+[02:39:26] Glenn Kimball:  
+X. The letter X and then mission dot -
 
 [02:39:29] Art Bell:  
 XMission dot com.
@@ -1622,7 +1622,13 @@ A lot of the issues.
 Just different.
 
 [02:58:29] Caller 5 (James):  
-Well, it's different. You're right, Mr. Kimball, Dr. Kimball. I have three areas I was going to ask you about. One of them that's most interesting. There's a book out recently by Richard Lomas and Christopher Knight. Are you familiar with those two men?
+Well, it's different. You're right. Mr. Kimball, Dr. Kimball.
+
+[02:58:33] Glenn Kimball:  
+Yeah.
+
+[02:58:33] Caller 5 (James):  
+I have three areas I was going to ask you about. One of them that's most interesting. There's a book out recently by Richard Lomas and Christopher Knight. Are you familiar with those two men?
 
 [02:58:42] Glenn Kimball:  
 No, I'm not.

@@ -418,11 +418,11 @@ Oh, absolutely.
 [00:43:05] Phil Cousineau:  
 Now, the synchronicity of it, then, is the sequence of events that led you to the people that asked you to change your life.
 
-[00:43:14] Art Bell:  
-Yes.
+[00:43:13] Art Bell:  
+Yes. Yes.
 
-[00:43:16] Phil Cousineau:  
-Yes. Because that's how we can begin to look at our lives as stories, not things that happen to us. You know the old blame it on you. You know the B.B. King line: "Nobody loves me but my mama." She could be jiving too. We can blame. We can get caught in that blame game. We blame. We blame. We blame. We blame. But if you pull back, if you get some enormous perspective, you can begin to see that there is a small thread that is connecting us from one person to the next, even from one walk or one building to the next. Now, if you look back on those that sequence, you know if you had slept late that day, you would never have met these people who asked you to go back to radio.
+[00:43:14] Phil Cousineau:  
+Because that's how we can begin to look at our lives as stories, not things that happen to us. You know the old blame it on you. You know the B.B. King line: "Nobody loves me but my mama." She could be jiving too. We can blame. We can get caught in that blame game. We blame. We blame. We blame. We blame. But if you pull back, if you get some enormous perspective, you can begin to see that there is a small thread that is connecting us from one person to the next, even from one walk or one building to the next. Now, if you look back on those that sequence, you know if you had slept late that day, you would never have met these people who asked you to go back to radio.
 
 [00:43:55] Art Bell:  
 That's right.

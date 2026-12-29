@@ -47,7 +47,25 @@ Okay, that's what this. The core of the disagreement here, I think, is all about
 Yes, and what they are purported to be, they are pristine and stellar photographs. I have a background or interest. I mean, you know, true. I was a '60s child, so I had interest in many dimensions. But back in looking at different UFO pictures, I had a background in looking at signal to noise ratios, and particular audio and digital audio and things of that nature. So I spent the first six months or so in the UFO community with the Lorenzens and Wendell Stevens, and a number of others, Rick Gerties, and lots of people that were connected with APRO, in defining for them what I had found in my investigation about testing procedures for image processing.
 
 [00:09:18] Art Bell:  
-All right, to cut to the chase, Jim. Yeah. I think everybody would acknowledge that you are a photographic, but you do, after all, do that work. That is what you do. Now, what I do. In your opinion, are the Meier photos legitimate?
+All right, to cut to the chase, Jim.
+
+[00:09:21] Jim Dilettoso:  
+Yeah.
+
+[00:09:21] Art Bell:  
+I think everybody would acknowledge that you are a photographic, but you do, after all, do that work.
+
+[00:09:26] Jim Dilettoso:  
+Yeah.
+
+[00:09:27] Art Bell:  
+That is what you do. Now,
+
+[00:09:28] Jim Dilettoso:  
+What I do.
+
+[00:09:28] Art Bell:  
+In your opinion, are the Meier photos legitimate?
 
 [00:09:32] Jim Dilettoso:  
 The pictures that we tested by taking them to many different in the late '70s and early '80s. None, not one of the experts that we went to found any evidence of a hoax. In fact, those people in facilities that we quote penetrated, each with a different mechanism, ranging from Jet Propulsion Laboratory to manufacturers of equipment, all felt that was legitimate.
@@ -2312,10 +2330,28 @@ Jim, you interrupted me.
 All right, Jim, let him respond.
 
 [02:30:35] Kal Korff:  
-Okay, hey, Jim, I'm not the one under media scrutiny for claiming that I can get spectral data off of video like you have with your RGB analysis of the Phoenix Lights. Well, there are others who will debate whether or not you think that's correct. Jim, Jim, let me finish, please. Okay. Yeah. I'm also not the one who endorses photographs that later on are admitted to be fakes by the people who took them. In other words, no, Jim, Jim, Jim, let me finish, please.
+Okay, hey, Jim, I'm not the one under media scrutiny for claiming that I can get spectral data off of video like you have with your RGB analysis of the Phoenix Lights.
+
+[02:30:47] Jim Dilettoso:  
+Well, there are others who will debate whether or not you think that's correct.
+
+[02:30:47] Kal Korff:  
+I'm not, Jim, let me, Jim, Jim, let me finish, please. Okay?
+
+[02:30:52] Jim Dilettoso:  
+Yes.
+
+[02:30:52] Kal Korff:  
+I'm also not the one who endorses photographs that later on are admitted to be fakes by the people who took them.
+
+[02:31:01] Jim Dilettoso:  
+Now you claim that the Puerto Rico, Amaury Rivera and the, uh,
+
+[02:31:01] Kal Korff:  
+In other words, no, Jim, Jim, Jim, let me finish, please. Jim.
 
 [02:31:06] Art Bell:  
-Jim. Okay. Okay. That's an interesting point, Kal. You said photographs that later are shown to be fraudulent. What specific photographs?
+Okay. Okay. That's an interesting point, Kal. You said photographs that later are shown to be fraudulent. What specific photographs?
 
 [02:31:15] Kal Korff:  
 The Puerto Rico photos were not

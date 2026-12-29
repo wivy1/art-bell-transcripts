@@ -487,7 +487,7 @@ The question then is very philosophical. If you drink some water, you know, did 
 Well, that's up to the audience. But I'm not asking about the audience. I'm asking I'm asking you.
 
 [00:50:53] Robert Morning Sky:  
-Do I believe Jesus did not die on the cross?
+Do I believe Jesus did not die on the cross? Yes.
 
 [00:50:56] Art Bell:  
 That's right. That's right.

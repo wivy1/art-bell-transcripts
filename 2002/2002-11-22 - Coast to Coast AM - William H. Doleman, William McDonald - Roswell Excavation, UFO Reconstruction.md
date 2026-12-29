@@ -1286,7 +1286,13 @@ The flight crew were not the little gray aliens that the abductees talk about. T
 These are all his words.
 
 [01:37:43] William McDonald:  
-Yeah, identical to the albino geckos that you see out in Hawaii. They were tiny beaded scales. The skin itself was not semi-permeable tissue like ours. It was like a synthetic screen mesh when you looked at it microscopically.
+Yeah, identical to the albino geckos that you see out in Hawaii. They were tiny beaded scales.
+
+[01:37:51] Art Bell:  
+Huh.
+
+[01:37:52] William McDonald:  
+The skin itself was not semi-permeable tissue like ours. It was like a synthetic screen mesh when you looked at it microscopically.
 
 [01:38:03] Art Bell:  
 Like a synthetic screen mesh.
@@ -1505,19 +1511,19 @@ Forget, there's no way to reconstruct from halftones.
 That's right. That's right. That's exactly right. You would have to have the unadulterated original, which I guess they got.
 
 [01:53:19] William McDonald:  
-Well, we interviewed J. Bond Johnson, my wife and I, in Mission Viejo, California, back around 2000, when he had the latest photo prints that he'd gotten from his original negatives that were in the custody of Texas A&M University. And I looked at those photos very carefully, and you know, with what I had on hand, I really wasn't able to resolve that. But Don Schmitt gave a presentation at the Magic Castle in Hollywood later that year, and he was already involved with trying to resolve those images. And then tonight, I saw that other guy who I assume worked with Don Schmitt on that.
+Well, we interviewed J. Bond Johnson, my wife and I, in Mission Viejo, California, back around 2000, when he had the latest photo prints that he'd gotten from his original negatives that were in the custody of Texas A&M University. And I looked at those photos very carefully, and you know, with what I had on hand, I really wasn't able to resolve that. But Don Schmitt gave a presentation at the Magic Castle in Hollywood later that year, and he was already involved with trying to resolve those images. And then tonight, I saw that other guy who I assume worked with Don Schmitt on that. I can't-
 
 [01:53:58] Art Bell:  
-That was Dr. Rudiak.
+Yes, Dr. Rudiak.
 
 [01:54:01] William McDonald:  
-Yeah. Yeah, absolutely.
+Yeah.
 
-[01:54:03] Art Bell:  
-And I mean, this is incredible stuff.
+[01:54:02] Art Bell:  
+Yeah, absolutely. And I mean, this is incredible stuff.
 
 [01:54:05] William McDonald:  
-He has the money, he has the software and the equipment to resolve it. Stuff that General Ramey couldn't even have conceived of.
+But see, he has the money, he has the software and the equipment to resolve it. Stuff that General Ramey couldn't even have conceived of.
 
 [01:54:12] Art Bell:  
 Well, if these words are real, or even if only a portion of them are real, then the whole damn thing's a lie.

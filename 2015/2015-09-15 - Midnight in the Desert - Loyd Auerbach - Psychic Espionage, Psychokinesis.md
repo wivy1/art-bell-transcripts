@@ -101,7 +101,13 @@ Hooey. Now watch, Loyd. The world will end, and nobody will be around to say I t
 Well, you know, it's like the idea of life after death. That those people who are, if there is no life after death, those people who do believe in life after death will never know that they're wrong. But the people, and if there is life after that, those people who do not believe in survival of death will be very surprised.
 
 [00:14:03] Art Bell:  
-Let me tell you something. I said this the other night, and I really meant it. You know about the movie Flatliners, and then there was a recent TV series called Proof.
+Let me tell you something. I said this the other night, and I really meant it. You know about the movie Flatliners-
+
+[00:14:10] Loyd Auerbach:  
+Of course.
+
+[00:14:10] Art Bell:  
+And then there was a recent TV series called Proof.
 
 [00:14:14] Loyd Auerbach:  
 Mm-hmm. Yeah, pretty good show.

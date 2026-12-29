@@ -590,7 +590,19 @@ Or it might mean, for example, that instead of dropping the bombs on Nagasaki an
 That's right. It's conceivable that there could be another bubble out there, which is very close to ours, in which a few quantum events separate us. In which case, perhaps there was a nuclear war in that bubble, and perhaps there's no human life left there anymore.
 
 [00:42:14] Art Bell:  
-All right, there's something else that has been in the news, which really, really was interesting. Maybe you can explain how this could be. But there was an announ- They can have water. They can have life. I mean, that's Sitchin stuff. And could that- How can that be?
+All right, there's something else that has been in the news, which really, really was interesting. Maybe you can explain how this could be.
+
+[00:42:22] Michio Kaku:  
+Mm-hmm.
+
+[00:42:25] Art Bell:  
+But there was an announ- They can have water. They can have life. I mean, that's Sitchin stuff. And-
+
+[00:42:37] Michio Kaku:  
+Mm-hmm.
+
+[00:42:38] Art Bell:  
+And could that- How can that be?
 
 [00:42:41] Michio Kaku:  
 Yes, these runaway planets are probably quite common, and we used to think that there's no life on them because they're going to be very cold

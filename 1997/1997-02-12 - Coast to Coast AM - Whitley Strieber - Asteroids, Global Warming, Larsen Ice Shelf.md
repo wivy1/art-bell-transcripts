@@ -359,7 +359,19 @@ On a fine June day, 12,000 years ago. Something incredible happened to this eart
 So it may be that one fine June day, with everything blooming and life seeming to have no end and being beautiful, that it would suddenly, without warning, simply end.
 
 [00:33:51] Whitley Strieber:  
-Yes. Now, yeah, exactly. Well, what happened then was it didn't end, but it certainly changed. It was a major catastrophe, and incidentally, that since then the planet has been in decline in terms of the number of different species on it. Ever since, the extinctions have never stopped.
+Yes. Now, yeah, exactly. Well, what happened then was it didn't end, but it-
+
+[00:33:59] Art Bell:  
+Changed.
+
+[00:34:00] Whitley Strieber:  
+Certainly changed.
+
+[00:34:01] Art Bell:  
+Mm-hmm.
+
+[00:34:01] Whitley Strieber:  
+It was a major catastrophe, and incidentally, since then the planet has been in decline in terms of the number of different species on it. Ever since, the extinctions have never stopped.
 
 [00:34:18] Art Bell:  
 Well, I think that it is my contention, as you know, and you may want to address this, that we are in decline. Period. Socially, economically, politically, in every single area of human endeavor, Whitley, we are in decline. Things are rapidly heating up. They're changing. Yeah, moving toward. Oh, I don't know something.

@@ -726,7 +726,13 @@ Yeah, but excerpts of it are on the video. Can I give a number?
 Yeah, absolutely. In other words, people can get this videotape or excerpts from it on a videotape. And how do they get it?
 
 [00:43:52] James Collier:  
-Right. All your affiliates listening, because I know people are going to be calling. I'm sure. Them take this down. The eight hundred number is 888-9999.
+Right. All your affiliates listening, because I know people are going to be calling up
+
+[00:43:57] Art Bell:  
+I'm sure.
+
+[00:43:57] James Collier:  
+them. Take this down. The eight hundred number is 888-9999.
 
 [00:44:05] Art Bell:  
 That's an interesting number.
@@ -2031,13 +2037,25 @@ Against the little guy.
 Yeah.
 
 [01:30:51] Art Bell:  
-All right. East of the Rockies, you're on the air with James Collier. Good evening, morning, actually. Turn your radio off. That's number one, and tell us where you're calling from.
+All right. East of the Rockies, you're on the air with James Collier. Good evening, morning, actually. Turn your radio off.
+
+[01:30:58] Caller 14:  
+I will.
+
+[01:30:58] Art Bell:  
+That's number one, and tell us where you're calling from.
 
 [01:31:01] Caller 14:  
 Broward County.
 
 [01:31:02] Art Bell:  
-Broward County, Florida. Yes. All right. Go ahead.
+Broward County, Florida?
+
+[01:31:03] Caller 14:  
+Florida.
+
+[01:31:04] Art Bell:  
+Yes. All right. Go ahead.
 
 [01:31:07] Caller 14:  
 Okay. I just want to say that I was also in North Carolina. I was a judge up there, and we did have paper counting, and at least, well, in all our elections, we did the counting, and then we called it in directly. I called it in.
@@ -2452,7 +2470,13 @@ I'd like to corroborate what Mr. Collier says. It's absolutely correct. Header c
 Horrible.
 
 [01:50:20] Caller 20:  
-But this is not what turned me off on the entire system. There's a much bigger fraud. What? And I'm talking about the Anglo-American establishment. The fact that the Council on Foreign Relations has every election sewed up, which makes our experience in the presidential elections all theater.
+But this is not what turned me off on the entire system. There's a much bigger fraud.
+
+[01:50:26] James Collier:  
+What?
+
+[01:50:26] Caller 20:  
+And I'm talking about the Anglo-American establishment. The fact that the Council on Foreign Relations has every election sewed up, which makes our experience in the presidential elections all theater.
 
 [01:50:40] James Collier:  
 Well, that's true. They're all CFR.

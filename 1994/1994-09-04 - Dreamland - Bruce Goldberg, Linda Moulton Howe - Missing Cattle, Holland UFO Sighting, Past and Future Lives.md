@@ -1657,8 +1657,12 @@ It really has been a pleasure. Go ahead and give out one more time the number.
 [02:04:19] Bruce Goldberg:  
 Okay, the number is 1-800-527-6248. 
 
-The books are Past Lives, Future Lives, which is a Ballantine book and is readily available and has been for six years. The new book, The Search for Grace, is published by In Print Publishing. If you can't get it yet at your local bookstores or malls, you can get it through my office. You can get autographed copies as well as a listing of the various tapes that are involved. Right.
+The books are Past Lives, Future Lives, which is a Ballantine book and is readily available and has been for six years. The new book, The Search for Grace, is published by In Print Publishing. If you can't get it yet at your local bookstores or malls, you can get it through my office. You can get autographed copies as well as a listing of the various tapes that are involved.
 
+[02:04:41] Art Bell:  
+All right.
+
+[02:04:41] Bruce Goldberg:  
 And for your Southern California people, I will be in Marina del Rey on Saturday, October 1st, and I'll be in November 13th at the Whole Expo at the L.A. Hilton.
 
 [02:04:50] Art Bell:  

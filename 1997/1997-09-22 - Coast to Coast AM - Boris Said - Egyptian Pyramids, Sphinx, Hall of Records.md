@@ -866,10 +866,10 @@ All right,
 And I wouldn't do it because, again, there wasn't that much money in it. It wasn't that big a bonanza anyway, and we were so close to the truth that I couldn't see any reason, any justification for not keeping control of what we said.
 
 [01:19:29] Art Bell:  
-So you said, “No way I'm signing.”
+So you said, “No way. I'm not signing this.”
 
 [01:19:31] Boris Said:  
-I said no way. I'm not signing this contract.
+I said no way. I'm not gonna sign this contract.
 
 [01:19:33] Art Bell:  
 All right.

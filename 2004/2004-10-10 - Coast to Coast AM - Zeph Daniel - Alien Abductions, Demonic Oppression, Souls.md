@@ -1975,10 +1975,10 @@ Sounds like it.
 And it was wholly other, completely other than anything dreamt before by me. And then that triggered, that experience triggered the memory of the satanic ritual with children.
 
 [02:30:32] Art Bell:  
-That's when it all came flooding in.
+That's when, that's when it all came flooding in?
 
 [02:30:34] Zeph Daniel:  
-I had it triggered me right then, and then I went to a healer for help. I and then I he scared me, and there I went to another person for help, and they wanted to lock me up, because you see, in other words, what did that person that wanted to lock me up, who appeared as this woman therapist, who wanted to, you know, a psychologist, who said, well, we'll lock you up for three days in a seclusion, and then you'll get through it, and we'll help you. And so I was like, what are you talking about?
+I had- it triggered me right then, and then I went to a healer for help. I and then I he scared me, and there I went to another person for help, and they wanted to lock me up, because you see, in other words, what did that person that wanted to lock me up, who appeared as this woman therapist, who wanted to, you know, a psychologist, who said, well, we'll lock you up for three days in a seclusion, and then you'll get through it, and we'll help you. And so I was like, what are you talking about?
 
 [02:31:05] Art Bell:  
 A 72-hour hold, they call it.

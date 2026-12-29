@@ -41,16 +41,16 @@ I'm not even from Missouri. So, what? When did this begin, and what's it all abo
 Well, it all started on August 22nd, 2002, which is coincidentally my wife's birthday. We were living in a ranch-style house out in the country in the Plant City area near Tampa, is where we're located, and we awoke one morning and immediately noticed some strange things, which you would call, I guess, poltergeist type of happenings. I have a chest of drawers, and I always stored to this day, still store my wallet and my wristwatch in that top drawer of that chest of drawers. Well, when I got up and went over there, there's my wallet out up on top of a three candle sconce hanging on the wall, and my watch is sitting on a stick of, I guess you could say, crack cream. You know, when you get the dry hand. So that was day one. That was the very first what I would consider to be a paranormal event.
 
 [00:04:26] Art Bell:  
-Now, you're certain no one moved these items, right?
+Now, you're certain no one moved these items?
 
 [00:04:29] Tom:  
-Absolutely, positively, you know, positively certain.
+Right. Absolutely, positively, you know, positively certain.
 
 [00:04:32] Art Bell:  
-Okay, all right, but still, the average person would probably go, you know, okay,
+Okay, all right, but still, the average person would probably go, you know, okay.
 
-[00:04:39] Tom:  
-Yeah, exactly.
+[00:04:38] Tom:  
+Right. Yeah, exactly.
 
 [00:04:40] Art Bell:  
 So, so then,
@@ -71,7 +71,19 @@ Oh.
 An artificial rose under my wife's pillow that came from a vase in another part of the house. My 25-year-old son being kicked in the middle of the night and nobody was there.
 
 [00:05:15] Art Bell:  
-Oh, all right. So it's yourself, your wife, your son?
+Oh.
+
+[00:05:17] Tom:  
+And-
+
+[00:05:17] Art Bell:  
+All right. So it's yourself, your wife,
+
+[00:05:19] Tom:  
+Yes, and we-
+
+[00:05:20] Art Bell:  
+Your son?
 
 [00:05:20] Tom:  
 Yes, everybody has experienced something except for my youngest daughter, who's 14.
@@ -224,7 +236,13 @@ You know it was it the expression on the on Sarah's face was one of like I guess
 Wait, wait, wait. The expression on Sarah's face.
 
 [00:11:47] Tom:  
-Yes, yes. She appeared. Oh, I saw her just like a human being.
+Yes, yes. She appeared-
+
+[00:11:50] Art Bell:  
+Oh.
+
+[00:11:51] Tom:  
+I saw her just like a human being.
 
 [00:11:53] Art Bell:  
 Oh,
@@ -458,10 +476,10 @@ Right. I mean, it's just really strange. And then, what's so funny is, is you kn
 Really? There is nothing though beyond sort of a poltergeist-like activity. In other words, nothing really ominous yet has happened, has it?
 
 [00:19:42] Ann:  
-No, other than me getting where I couldn't get out of the bathroom.
+No, other than me getting where I couldn't get out of the bathroom, you know.
 
-[00:19:47] Art Bell:  
-You couldn't get out?
+[00:19:48] Art Bell:  
+Couldn't get out?
 
 [00:19:48] Ann:  
 I couldn't get out. I was on one side of the door, and Tom was on the other, and it wasn't locked, and I tried to push the door open, and I couldn't get it open, and so I started beating on the door, yelling for Tom. Tom, I can't get out. Get me out! And all of a sudden, the light goes off.

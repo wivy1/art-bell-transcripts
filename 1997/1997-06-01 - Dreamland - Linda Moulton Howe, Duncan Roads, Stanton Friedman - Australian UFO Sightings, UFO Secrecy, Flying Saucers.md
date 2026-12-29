@@ -476,7 +476,13 @@ Unobtainium. But you know, it's as good a word as "unnoyable."
 No, no, it's a great word. I like it.
 
 [01:15:32] Stanton Friedman:  
-So what I'm saying is, I would expect that we are pursuing electrogravitics, if you will, the energy of the vacuum. Dr. Hal Puthoff, some very exciting work that's going on. Other stuff that maybe we make one of a kind. On the other hand, well, why not a flying saucer? Darn it, from someplace else that you saw.
+So what I'm saying is, I would expect that we are pursuing electrogravitics, if you will, the energy of the vacuum. Dr. Hal Puthoff, some very exciting work that's going on. Other stuff that maybe we make one of a kind. On the other hand-
+
+[01:15:54] Art Bell:  
+Well-
+
+[01:15:54] Stanton Friedman:  
+Why not a flying saucer? Darn it, from someplace else that you saw.
 
 [01:15:58] Art Bell:  
 All right, Stan. Here we go. So now let me bring you back to the biz mag stuff.

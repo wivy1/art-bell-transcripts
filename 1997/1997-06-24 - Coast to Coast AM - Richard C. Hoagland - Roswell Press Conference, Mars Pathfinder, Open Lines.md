@@ -32,10 +32,10 @@ Yes, sir.
 You know, I was just thinking, who's the guy that you had on who does the speech reversals?
 
 [00:28:51] Art Bell:  
-David Oates. Ah, oh yes. That's something
+David Oates. Ah, oh yes.
 
-[00:28:54] Caller 1 (David):  
-You got to hit him with.
+[00:28:53] Caller 1 (David):  
+That's something you got to hit him with.
 
 [00:28:55] Art Bell:  
 What a perfect project for David Oates.
@@ -2077,7 +2077,13 @@ Where are you?
 I'm in Sault Ste. Marie, Ontario.
 
 [02:21:17] Art Bell:  
-Sault Ste. Marie, up above Michigan, there. Yeah. Okay. All right. Well, thank you very much for the call, and I would have said keep your day job, but you don't have one. Wildcard line, you're on the air. Good morning.
+Sault Ste. Marie, up above Michigan, there.
+
+[02:21:21] Caller 27 (Matt):  
+Yeah.
+
+[02:21:21] Art Bell:  
+Okay. All right. Well, thank you very much for the call, and I would have said keep your day job, but you don't have one. Wildcard line, you're on the air. Good morning.
 
 [02:21:29] Caller 28:  
 KQMS, Redding, California.
@@ -3213,7 +3219,19 @@ Well, I did, and you know, and the day may come. The day may come when I may com
 Well, absolutely, and we need you. And I think this action that we've heard of lately, of the Roswell thing, it goes along with your book, doesn't it? Doesn't it fit right in?
 
 [03:03:56] Art Bell:  
-I don't know if I would call the that news conference part of the quickening. It seemed to slow things down, but maybe you know, in a strange way. Who believes it? Maybe in a strange way, it is part of the quickening. The fact that the American people. Well, thank you. The fact the we'll see what happens over the next you know period of time, and we'll see how well the American people buy into what was dished out. Out yesterday in this news conference. Only time will tell. But if the American people buy it, by and large, then I will declare it to be part of the quickening. In fact, we will then have quickened almost completely.
+I don't know if I would call the that news conference part of the quickening. It seemed to slow things down.
+
+[03:04:04] Caller 45:  
+Well, it was so ridiculous. Who believes it?
+
+[03:04:04] Art Bell:  
+But maybe in a strange way. Maybe in a strange way, it is part of the quickening. The fact that the American people-
+
+[03:04:11] Caller 45:  
+That's my belief.
+
+[03:04:12] Art Bell:  
+Well, thank you. The fact the- We'll see what happens over the next you know period of time, and we'll see how well the American people buy into what was dished out. Out yesterday in this news conference. Only time will tell. But if the American people buy it, by and large, then I will declare it to be part of the quickening. In fact, we will then have quickened almost completely.
 
 [03:04:43] Art Bell:  
 You're on the air. Hi.

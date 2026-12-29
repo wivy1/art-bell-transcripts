@@ -2328,16 +2328,13 @@ Yes.
 And it's - and as I said, I think it's okay to be cynical a little bit. It's not out of a bad intention. It truly is not.
 
 [02:09:56] Art Bell:  
-Okay. Okay. Lay it on.
+Okay. Okay. Lay it on us.
 
 [02:09:57] Edward A. Dames:  
-I agree.
+I agree. I just was.
 
-[02:09:58] Caller 9:  
-I just was. Yeah.
-
-[02:10:00] Edward A. Dames:  
-And I'm okay with it. You know, I'm with you on this.
+[02:09:59] Caller 9:  
+Yeah. And, and I'm okay with it. You know, I'm with you on this.
 
 [02:10:02] Art Bell:  
 All right. Be more cynical. Go ahead.

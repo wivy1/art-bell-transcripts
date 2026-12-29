@@ -1780,7 +1780,13 @@ Right.
 Well please don't don't write to me asking that.
 
 [02:31:03] Art Bell:  
-Well there is this though, Bob. If you had built a time machine using some of that technology, would you be likely to admit it? That may give you some clues to why people think that you may have it, even though you say you don't.
+Well there is this though, Bob. If you had built a time machine using some of that technology, would you be likely to admit it?
+
+[02:31:16] Bob Lazar:  
+Hmm.
+
+[02:31:20] Art Bell:  
+That may give you some clues to why people think that you may have it, even though you say you don't.
 
 [02:31:25] Bob Lazar:  
 Yeah. Well.

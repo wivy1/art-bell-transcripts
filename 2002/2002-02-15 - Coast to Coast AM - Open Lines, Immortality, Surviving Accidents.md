@@ -1168,10 +1168,10 @@ Because I'm God's messenger.
 You are?
 
 [01:14:58] Caller 13 (Dan):  
-And I've been told what's going to happen. God talks.
+And I've been told what's going to happen.
 
-[01:15:01] Art Bell:  
-God talks directly to you?
+[01:15:00] Art Bell:  
+God talks, God talks directly to you?
 
 [01:15:02] Caller 13 (Dan):  
 Yes.
@@ -2404,10 +2404,10 @@ Yes, Greg.
 Listen on WHAS.
 
 [02:21:31] Art Bell:  
-The monster WHAS, yes. Yeah.
+The monster WHAS, yes.
 
 [02:21:34] Caller 29 (Greg):  
-Monster. Back in October, I believe it was, hit a tree going 72 miles an hour in my Chevy S-10.
+Yeah, monster. Back in October, I believe it was, hit a tree going 72 miles an hour in my Chevy S-10.
 
 [02:21:42] Art Bell:  
 Gee, you ought to be dead.

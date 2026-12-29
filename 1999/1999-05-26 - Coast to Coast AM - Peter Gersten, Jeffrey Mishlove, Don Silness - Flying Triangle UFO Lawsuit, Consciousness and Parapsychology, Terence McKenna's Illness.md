@@ -300,7 +300,7 @@ I would have to show by extrinsic evidence that they are lying. In other words, 
 Is that a reasonable assumption?
 
 [00:15:00] Peter Gersten:  
-Oh, of course it is. In other words, all they have to do is a reasonable search. A definition of reasonable search might not reach into the file cabinets of a top secret document.
+Oh, of course it is. In other words, all they have to do is a reasonable search. A definition of reasonable search might not reach into the file cabinets of above top secret documents.
 
 [00:15:09] Art Bell:  
 Got you. Of course. Yes.
@@ -1521,7 +1521,7 @@ That's probably the- I would have to say the reason for the younger generation p
 We- I'm not-
 
 [01:58:58] Caller 3:  
-They've taken it to a violent extreme.
+They've taken it to a violent extreme. And-
 
 [01:59:01] Jeffrey Mishlove:  
 Well, I wouldn't paint the whole younger generation as doing that. There are just a few isolated cases.
