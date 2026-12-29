@@ -1234,7 +1234,7 @@ I'm not worried about a million or 50,000 or five years from now. We're looking 
 Middle of the year?
 
 [01:08:55] Edward A. Dames:  
-Yes, Art. Uh huh.
+Yes, Art. Uh huh. Mm-hmm.
 
 [01:08:57] Art Bell:  
 In fact, that's barely. It's not even really in the middle of the year. That's March.

@@ -2415,19 +2415,22 @@ Had you concluded, by the way, at this point that you were on a ship?
 Yeah, I pretty well, you know, figured that. You know, as soon as I came to full consciousness.
 
 [02:31:52] Art Bell:  
-Did you have? Well, okay, you were fully conscious. So did you remember what had happened on the ground? Did you remember? Yeah,
-
-[02:31:59] Art Bell:  
-Yeah.
+Did you have? Well, okay, you were fully conscious. So did you remember what had happened on the ground? Did you remember?
 
 [02:31:59] Travis Walton:  
-When I finally, you know, everything clicked once I saw these creatures. You know,
+Yeah. Yeah. When I finally, you know, everything clicked
+
+[02:32:01] Art Bell:  
+Okay.
+
+[02:32:02] Travis Walton:  
+once I saw these creatures, you know.
 
 [02:32:03] Art Bell:  
-I've got you
+I've got you.
 
 [02:32:03] Travis Walton:  
-Know it all. I put it all together right then.
+You know, it all- I put it all together right then.
 
 [02:32:06] Art Bell:  
 All right. So you pretty well knew by then you were on a ship and you were in some kind of a room that was displaying space and stars for some reason,

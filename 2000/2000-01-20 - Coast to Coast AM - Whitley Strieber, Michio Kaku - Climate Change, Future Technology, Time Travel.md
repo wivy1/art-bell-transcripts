@@ -1109,17 +1109,22 @@ Thank you.
 [01:18:15] Michio Kaku:  
 From ocean water, basically.
 
-[01:18:17] Art Bell:  
 The heat of ocean water.
 
-[01:18:18] Art Bell:  
+[01:18:17] Art Bell:  
 And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change.
 
 [01:18:27] Michio Kaku:  
 Mm-hmm.
 
 [01:18:28] Art Bell:  
-It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
+It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about.
+
+[01:18:43] Michio Kaku:  
+Mm-hmm.
+
+[01:18:43] Art Bell:  
+And they're talking about a generation of climate change.
 
 [01:18:48] Michio Kaku:  
 That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The ice caps could very well melt within 50 years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.

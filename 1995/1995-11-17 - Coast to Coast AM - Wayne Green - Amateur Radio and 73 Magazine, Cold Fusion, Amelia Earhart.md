@@ -1090,10 +1090,16 @@ On seventy five.
 On seventy five.
 
 [01:13:56] Art Bell:  
-And the people should know seventy five meters is sort of a regional band, thought to be a regional band at best. I mean, it certainly should not go around the world.
+And the people should know seventy five meters is sort of a regional band, thought to be a regional band at best.
+
+[01:14:02] Wayne Green:  
+Right.
+
+[01:14:02] Art Bell:  
+I mean, it certainly should not go around the world. And you're saying that-
 
 [01:14:06] Wayne Green:  
-And well, it does. And I heard my own signals.
+Well, it does. And I heard my own signals.
 
 [01:14:10] Art Bell:  
 Wow. All right.

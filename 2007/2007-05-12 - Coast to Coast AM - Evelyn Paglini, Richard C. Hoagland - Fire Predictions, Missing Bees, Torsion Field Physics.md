@@ -51,10 +51,10 @@ Yes.
 We've got flooding so severe this year, all the way into the fall, that highways and bridges will be underwater, that levees and dams will not hold, and I see landslides. And I haven't even talked about tornadoes yet.
 
 [00:11:49] Art Bell:  
-No, of course we just had a horrid. You know what happened? Yeah.
+No, of course we just had a horrid- you know what happened.
 
-[00:11:54] Evelyn Paglini:  
-Wait till you see the clusters of tornadoes that will hit in areas that have been rarely touched. You're going to have weather extremes. You're going to have storms that are so violent they'll make history.
+[00:11:52] Evelyn Paglini:  
+Yeah. Wait till you see the clusters of tornadoes that will hit in areas that have been rarely touched. You're going to have weather extremes. You're going to have storms that are so violent they'll make history.
 
 [00:12:06] Art Bell:  
 Well, that doesn't surprise me. That really, it doesn't surprise me. With the changing, the way the weather patterns are changing, and our climate is changing, with the additional heat, there have to be more storms, and they have to be more violent. Heat equals energy equals violent storms.

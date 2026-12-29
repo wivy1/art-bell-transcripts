@@ -542,10 +542,10 @@ Precisely. But a lot of times, the identity of the entity is known. In other wor
 Sometimes that is.
 
 [00:50:30] Art Bell:  
-Well, if you were the
+Well, if you were a-
 
 [00:50:31] Barbara McBeath:  
-Idea, the possibility that it's that person.
+Or the idea there, the possibility that it's that person.
 
 [00:50:34] Art Bell:  
 Exactly. Exactly. So you're capturing a voice on tape. For God's sakes, you could do a waveform on that. You could look at a waveform. The human voice has very distinct characteristics, right?

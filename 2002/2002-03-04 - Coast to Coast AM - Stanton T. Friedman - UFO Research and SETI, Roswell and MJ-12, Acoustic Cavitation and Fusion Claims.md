@@ -1235,7 +1235,13 @@ Yeah, I know.
 0232\. When you call that number, what do you get?
 
 [01:27:26] Stanton T. Friedman:  
-Me. You get or my answering service if I'm out or on the phone.
+Me.
+
+[01:27:27] Art Bell:  
+You get-
+
+[01:27:27] Stanton T. Friedman:  
+Or my answering service if I'm out or on the phone.
 
 [01:27:30] Art Bell:  
 You actually answer this yourself?
