@@ -3006,7 +3006,13 @@ Solar.
 You were talking about underground homes.
 
 [02:55:32] Art Bell:  
-Oh yes, for light. Yes.
+Oh yes.
+
+[02:55:34] Caller 34 (Max):  
+For light.
+
+[02:55:35] Art Bell:  
+Yes.
 
 [02:55:35] Caller 34 (Max):  
 Into them. And this is a device that can be installed on a roof or out into the open and brings light down into a darkened area.
