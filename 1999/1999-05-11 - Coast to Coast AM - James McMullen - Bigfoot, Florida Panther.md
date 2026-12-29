@@ -202,7 +202,7 @@ Uh huh.
 The question is, are they of the dark variety? And I don't mean - well, yes, I do actually mean literally, somewhat darker than regular contrails. Do they spread and turn into kind of a mist, and then do they make you sick?
 
 [00:09:53] Caller 3 (Dee):  
-Oh yes, there's some people that have been sick out here.
+Oh yes, there's some people that have been sick out here. Quite a bit.
 
 [00:10:00] Art Bell:  
 I'm not. I'm still not sure what to say about all of that. The evidence appears overwhelming. Thank you for the call. That something is going on beyond normal contrails. I know. You hear about that contrails making people sick, and unless you sit down and you listen to the itemized evidence, you could easily turn your nose up and say some sort of four-letter word and walk away. And I would understand that. But once you have heard the evidence, it's not quite so simple. First-time caller line, you would have been on the air. East of the Rockies, you're on the air. Good morning.

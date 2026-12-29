@@ -360,10 +360,22 @@ Well, the idea is that if you have a sacred text, you don't want to make any mis
 Yes, sir.
 
 [00:45:42] Stan Tenen:  
-So you do what accountants do. You create kind of numerical schemes for double checking the percent.
+So you do what accountants do. You create kind of numerical schemes for double checking
+
+[00:45:45] Art Bell:  
+I understand.
+
+[00:45:46] Stan Tenen:  
+The text.
 
 [00:45:47] Art Bell:  
-Yes. Yes. Okay. So checksums to ensure that if there is a change and somebody understands there are checksums, you will understand where that change has occurred.
+Yes. Yes. Okay. So checksums to ensure that if there is-
+
+[00:45:51] Stan Tenen:  
+Integrity of the text.
+
+[00:45:52] Art Bell:  
+If there is a change and somebody understands there are checksums, you will understand where that change has occurred.
 
 [00:45:58] Stan Tenen:  
 That's right. That this isn't checksum per se, but it has the same function. At least that's what the academics who are looking at this data are saying. What I'm saying is that both of these groups have jumped the gun, and that in fact, statistical science is based on having a model. They don't. Neither group has a model of how these codes are come into being, what they're doing, and so they're sort of shooting in the dark and finding things that have high statistical probabilities or low probabilities, and therefore they're thinking they're special, but they can't sort coincidences from really important discoveries.

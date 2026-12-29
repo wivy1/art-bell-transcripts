@@ -1400,10 +1400,10 @@ Have you dealt with ghosts? Are you telling us that?
 No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She was a satanist.
 
 [01:20:09] Katia Romanoff:  
-Oh my! There's a big difference. Yeah.
+Oh my! There's a big difference. Yeah. They will get angry.
 
 [01:20:11] Art Bell:  
-They will get angry. Yeah. Yeah. That's what. That's why I said that. Quickly corrected myself.
+Yeah. Yeah. Yeah. That's what. That's why I said that. Quickly corrected myself.
 
 [01:20:15] Katia Romanoff:  
 She was a true Satanist.
@@ -2360,7 +2360,19 @@ Sure. It's Art Bell, A R T B E L L at mindspring dot com.
 MindSpring.
 
 [02:17:37] Art Bell:  
-Yep. Okay. Thank you. All right. Thank you. Have a good night. Yeah. You too. West of the Rockies, you're on the air with Lauri and Dr. Katia. Hello. Hello. Hello. Oh, I didn't punch the button. Let me try it again. West of the Rockies. Still didn't go. What's the matter with that button? Listen. Now I'll do it. West of the Rockies, you're on the air now, finally, with Lauri and Dr. Katia. Hi.
+Yep.
+
+[02:17:38] Caller 2:  
+Okay. Thank you.
+
+[02:17:39] Art Bell:  
+All right. Thank you.
+
+[02:17:40] Caller 2:  
+Have a good night.
+
+[02:17:40] Art Bell:  
+Yeah. You too. West of the Rockies, you're on the air with Lauri and Dr. Katia. Hello. Hello. Hello. Oh, I didn't punch the button. Let me try it again. West of the Rockies. Still didn't go. What's the matter with that button? Listen. Now I'll do it. West of the Rockies, you're on the air now, finally, with Lauri and Dr. Katia. Hi.
 
 [02:18:00] Caller 3:  
 Oh, Art.

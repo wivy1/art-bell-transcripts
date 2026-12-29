@@ -2778,7 +2778,7 @@ Well, you can eliminate that. So then you go for the more interesting. Was it a 
 No, because I watched satellites go across.
 
 [03:11:15] Richard C. Hoagland:  
-Been something in geosynchronous orbit.
+Couldn't have been something in geosynchronous orbit?
 
 [03:11:17] Caller 14:  
 Possibly, I thought about that.

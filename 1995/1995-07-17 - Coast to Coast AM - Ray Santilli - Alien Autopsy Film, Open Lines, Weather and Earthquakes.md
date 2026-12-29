@@ -538,10 +538,16 @@ Well, that's no excuse. No, I don't think so. I don't think he's got a lot of po
 And one other question I'd like to ask, and I'll turn off my radio and go back on: Do both not Western Europe and the Muslim countries both have to worry about Russia almost equally?
 
 [00:55:05] Art Bell:  
-All right. Thank you. Well, we all do right now. All of us need to worry about Russia and Boris Yeltsin. We've put all our stock in this drunken, sick leader, who's not going to be around very much longer. And they've still got a very large nuclear stockpile. Now, you'll remember the story about everybody aiming their weapons at the Atlantic or something or another. They can be reaimed very easily. We could be back in the Cold War, just like that. Uh-oh! Gee, shouldn't have closed those bases.
+All right. Thank you. Well, we all do right now. All of us need to worry about Russia and Boris Yeltsin. We've put all our stock in this drunken, sick leader, who's not going to be around very much longer. And they've still got a very large nuclear stockpile. Now, you'll remember the story about everybody aiming their weapons at the Atlantic or something or another. They can be reaimed very easily. We could be back in the Cold War, just like that. Uh-oh! Gee, shouldn't have closed those bases. West of the Rockies, you're on the air.
 
 [00:55:47] Caller 10:  
-Hi, Art. Hello, Art.
+Hi, Art.
+
+[00:55:48] Art Bell:  
+Hello.
+
+[00:55:49] Caller 10:  
+Art?
 
 [00:55:50] Art Bell:  
 That's me.
@@ -1043,10 +1049,10 @@ Where are you, sir?
 I'm in Reedsport, Oregon.
 
 [01:10:09] Art Bell:  
-Reedsport, Oregon. All right. Yeah,
+Reedsport, Oregon. All right.
 
 [01:10:10] Caller 15:  
-I listen to you. Well, I listen to you while I'm on my way home from work, and after I get home, so I start listening to you at KPNW 1120.
+Yeah, I listen to you. Well, I listen to you while I'm on my way home from work, and after I get home, so I start listening to you at KPNW 1120.
 
 [01:10:21] Art Bell:  
 That's it.
@@ -2872,8 +2878,11 @@ Yeah. I mean, that's an incredible observation. And you know, if you have notice
 [02:39:38] Art Bell:  
 All right. Thank you very much. West of the Rockies, you're on the air with Ray Santilli in London. Hi.
 
+[02:39:44] Ray Santilli:  
+Hi.
+
 [02:39:44] Caller 36:  
-Hi. Yes.
+Hi, yes.
 
 [02:39:45] Art Bell:  
 Where are you, sir?

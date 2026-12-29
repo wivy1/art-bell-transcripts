@@ -862,7 +862,13 @@ All right, back now to Courtney Brown and Whitley Strieber. Professor Brown, so 
 Correct. And I gave my reasons for it. You know, and, Art, this is not the first time that a fraudulent picture has come up. And you have to emphasize here that this fraud, this fraudulent picture, is not associated with any targeting that we've done as remote viewing.
 
 [01:05:42] Art Bell:  
-Who cares? It was given as corroborating evidence for the Shramek photograph, which backed the remote viewing that you were doing. All right, Professor.
+Who cares?
+
+[01:05:42] Courtney Brown:  
+We tried to get this for corroboration.
+
+[01:05:43] Art Bell:  
+It was given as corroborating evidence for the Shramek photograph, which backed the remote viewing that you were doing. All right, Professor.
 
 [01:05:50] Courtney Brown:  
 That's exactly right.
@@ -1033,16 +1039,10 @@ Let it be. The point is that I have been truthful from the very beginning, but I
 Right up until the very day that I released that photograph, and we proved that with that phone call you made. You were telling me. You were telling me.
 
 [01:10:48] Courtney Brown:  
-I was very open to the very end.
+I was very open to the very end. I didn't want it released because we gave our word.
 
 [01:10:51] Art Bell:  
-You didn't want it released.
-
-[01:10:51] Courtney Brown:  
-Yeah, that's right.
-
-[01:10:52] Art Bell:  
-Well,
+Yeah, that's right. Well,
 
 [01:10:54] Courtney Brown:  
 And I'm still glad to the very end, and I'm proud of the fact that the very end I upheld my side. I upheld my side, whether it was fraudulent or not. Somebody was interested in slipping us some fraudulent information that would cause literally the stir that's going on right now, and I am very proud that to the very end, for whatever reasons, I upheld my word to the very end.
@@ -1188,6 +1188,9 @@ And now, look, I know there were listeners out there that are going to be saying
 
 [01:18:59] Art Bell:  
 I'm not saying that either.
+
+[01:19:01] Whitley Strieber:  
+Neither am I.
 
 [01:19:01] Courtney Brown:  
 Why is that this that this photograph has that impact? It has that impression on people, and people are going to have to sort it out for themselves.
@@ -1433,13 +1436,13 @@ Yes.
 Look, someone slipped us some bad information, and we were stupid enough to go onto the Art Bell show and talk about it. That's the bottom line. We made a mistake to do that. We won't do that again.
 
 [01:31:38] Art Bell:  
-But Courtney, by the way-
+But Courtney, by doing-
 
 [01:31:39] Courtney Brown:  
-talking about remote viewing data, but not about somebody's decision,
+We will talk about remote viewing data, but not about somebody else's picture. We learned.
 
-[01:31:42] Art Bell:  
-What you're doing, Courtney, by refusing to give any information, is you're leaving some little fraudulent person who will do it again and again in place.
+[01:31:41] Art Bell:  
+All right, fine. But what you're doing, Courtney, by refusing to give any information, is you're leaving some little fraudulent person who will do it again and again in place.
 
 [01:31:56] Courtney Brown:  
 No, no, no.
@@ -1944,7 +1947,13 @@ Well, yeah, I know. I was a student of journalism, so you're correct in that. Th
 And what happens if you were a student of journalism? You tell me, if a reporter writes a fabricated story, what happens to that reporter usually?
 
 [02:01:46] Caller 7 (Ken):  
-Well, we saw what happened when I forget her name, but the reporter that wrote the story about the supposed street person and got a Pulitzer Prize, then it turned out to be a hoax later. Yeah, her career was pretty much in the toilet after that.
+Well, we saw what happened when I forget her name, but the reporter that wrote the story about the supposed street person and got a Pulitzer Prize, then it turned out to be a hoax later.
+
+[02:01:57] Art Bell:  
+Yeah.
+
+[02:01:57] Caller 7 (Ken):  
+I think her career was pretty much in the toilet after that.
 
 [02:02:00] Art Bell:  
 I rest my case. Well, Whitley, we're just about out of time. It has not been an easy night.

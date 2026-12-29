@@ -666,13 +666,13 @@ Oh, it did.
 Yes, sir. They sure did. It showed- they were a little bit larger looking, and it was the- it showed the body with the eyes and all of that. And the main thrust of the whole broadcast was the fact that Roswell has become more or less of
 
 [00:35:43] Art Bell:  
-Yes. Yes.
+Yes.
 
 [00:35:44] Caller 4:  
 A money-making deal.
 
-[00:35:44] Art Bell:  
-Well, I certainly saw that, but I did not see that.
+[00:35:46] Art Bell:  
+Yes. Well, I certainly saw that, but I did not see that.
 
 [00:35:49] Caller 4:  
 There was, it was- there were about three very brief scenes of the film itself.
@@ -3351,7 +3351,7 @@ I won't.
 All right. Thank you very much. There is some very, very, very new and compelling evidence in a three-hour interview we did with Bob Shell. Don't miss that. And if you have missed it, invest and get a copy of it. Anyway, you ought to have a copy of it. And by the way, our network now will get it to you: A, quickly; B, they will eliminate the commercial interruptions and all the rest, and you will get just the interview, and it's packed full of information. If you want order the three-hour interview with Bob Shell, please do not call me, do not fax me, certainly do not send me any money. If you want the interview, call 1-800-917-4278. That's 1-800-917-4278. Don't send me any checks for the newsletter. I don't do that here. Please just call that number 1-800-917-4278. East of the Rockies, you're on the air. Hello. No, we we missed you. West of the Rockies, you're on the air.
 
 [03:10:25] Caller 28 (Dwayne):  
-Yeah. All right.
+Um, yeah. Art?
 
 [03:10:26] Art Bell:  
 Yes.

@@ -407,7 +407,13 @@ Yes, and so when the aura is in that level of the violet flame, it's highly attu
 All right, take a good rest. We're at the top of the hour, and we'll be back shortly. And we'll be joined at that time by Los Angeles and San Francisco. My guest is Elizabeth Clare Prophet. It's going to be an interesting morning, so stay right where you are.
 
 [00:42:33] Art Bell:  
-My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back. Hi. Hi there, Elizabeth. May I ask you a little bit about the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
+My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back.
+
+[00:42:56] Elizabeth Clare Prophet:  
+Hi.
+
+[00:42:57] Art Bell:  
+Hi there, Elizabeth. May I ask you a little bit about the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
 
 [00:43:30] Elizabeth Clare Prophet:  
 Oh, I would say it's capricious. You know, now and then you get a good article, but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
@@ -836,7 +842,13 @@ You don't. Your group does not kidnap people. Does not brainwash people. Does no
 Nothing of the kind. You're free to come here, enjoy our teachings, read our books, decide you don't want to stay, be on your way with our blessing and love. Come see us again. You know, we just want to help people who want to be helped.
 
 [01:18:50] Art Bell:  
-Fair enough. West of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi. Hi. Hello. Where are you?
+Fair enough. West of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi.
+
+[01:18:55] Caller 4:  
+Hi.
+
+[01:18:56] Art Bell:  
+Hello. Where are you?
 
 [01:18:57] Caller 4:  
 San Francisco area.

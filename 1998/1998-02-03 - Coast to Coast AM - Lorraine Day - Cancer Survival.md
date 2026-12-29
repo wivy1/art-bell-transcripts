@@ -531,11 +531,14 @@ Ah, no, Kathy died.
 [00:46:13] Caller 2 (Nancy):  
 She died. They had nothing to do with the cancer, right?
 
-[00:46:16] Art Bell:  
-I think she died from some operative procedure while she was in the hospital, not necessarily directly from the cancer.
+[00:46:16] Lorraine Day:  
+I think she died from some operative procedure while she was in the hospital, not necessarily directly from the cancer, no.
 
 [00:46:22] Caller 2 (Nancy):  
-No. Yeah, that's what I heard too.
+Yeah, that's what I heard too.
+
+[00:46:23] Lorraine Day:  
+Right.
 
 [00:46:24] Art Bell:  
 It was a blockage from scar tissue, I believe.

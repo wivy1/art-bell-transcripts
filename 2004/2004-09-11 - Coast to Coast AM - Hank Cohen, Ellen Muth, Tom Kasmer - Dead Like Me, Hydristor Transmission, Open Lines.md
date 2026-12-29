@@ -1825,7 +1825,13 @@ You do?
 Yeah.
 
 [01:44:46] Art Bell:  
-And how do you picture hell? I mean, is hell also misrepresented? Many of us, Christians, of course, think of fire and brimstone and heat and torture and eternal torture, and that's hell, you know. Yeah. Eternal awfulness.
+And how do you picture hell? I mean, is hell also misrepresented? Many of us, Christians, of course, think of fire and brimstone and heat and torture and eternal torture, and that's hell, you know.
+
+[01:45:01] Caller 9:  
+Yeah.
+
+[01:45:01] Art Bell:  
+Eternal awfulness.
 
 [01:45:04] Caller 9:  
 Well, Art.
@@ -2346,7 +2352,13 @@ Well, but see that was then, and this is now, and gee, now they're a nuclear pow
 I don't think they're quite there yet.
 
 [02:13:19] Art Bell:  
-Uh huh. So should we? Should we get them? Should we get them before they become a strong nuclear power?
+Uh huh. So should we?
+
+[02:13:20] Caller 16:  
+But they're close enough.
+
+[02:13:21] Art Bell:  
+Should we get them? Should we get them before they become a strong nuclear power?
 
 [02:13:26] Caller 16:  
 Yes.
@@ -2507,8 +2519,11 @@ Oh.
 [02:21:15] Caller 20:  
 And when I was a small child, I had this really strange dream, and I saw the shadow people. Said there were like hundreds of them, and they were calling my name.
 
+[02:21:22] Art Bell:  
+Hmm. Uh-
+
 [02:21:23] Caller 20:  
-Oh. And yeah, it was really freaky, and
+And then, yeah, it was really freaky, and
 
 [02:21:25] Art Bell:  
 Yeah,

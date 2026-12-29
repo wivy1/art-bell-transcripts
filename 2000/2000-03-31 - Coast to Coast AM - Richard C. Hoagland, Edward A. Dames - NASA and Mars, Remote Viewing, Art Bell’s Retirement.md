@@ -721,7 +721,13 @@ Of course.
 So that's where Ingo. That's why I said goodbye to Ingo. Thank you very much. I'll take that. And off we went because we were trying to use it not against practice targets. That's what Ingo did to validate not only the efficacy but the existence of this skill, this trainable skill. We wanted to use it against the unknown. What did the Chinese Soviets have inside that building? Who was in charge, and where was the biochemical warfare program? What kind of agents were they making? This kind of thing, all unknown. Otherwise, we wouldn't have spent so much money on it. Incidentally, I'm being called back. You know, I'm being called by a number of combat, war fighters to train their teams, not intelligence agencies, but war fighters, government war fighters.
 
 [01:26:41] Art Bell:  
-Really? Really? Really? When did that occur?
+Really?
+
+[01:26:41] Ed Dames:  
+I turned them down.
+
+[01:26:43] Art Bell:  
+Really? Really? When did that occur?
 
 [01:26:46] Ed Dames:  
 It's been occurring for the past six months.
@@ -1105,13 +1111,19 @@ Yep, hold on, we'll be right back to you.
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:16:20] Art Bell:  
-Good morning, everybody. Major Ed Dames, PSI TECH's Major Ed Dames is here, and we're into phone calls now. So if you have a question, well, that's what that little instrument you have, called telephone, is for. We will continue with all of that momentarily. Stay right where you are. Back to Major Ed Dames. Ed, here we go. Final, final assault toward the top of the hour here. Fire away. All right, east of the Rockies, you're on the air with Major Ed Dames. Hi.
+Good morning, everybody. Major Ed Dames, PSI TECH's Major Ed Dames is here, and we're into phone calls now. So if you have a question, well, that's what that little instrument you have, called telephone, is for. We will continue with all of that momentarily. Stay right where you are. Back to Major Ed Dames. Ed, here we go. Final, final assault toward the top of the hour here.
 
-[02:16:57] Caller 4:  
-Hi. Hello.
+[02:16:50] Ed Dames:  
+Fire away.
+
+[02:16:51] Art Bell:  
+All right, east of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[02:16:56] Caller 4:  
+Hi.
 
 [02:16:57] Art Bell:  
-Where are you?
+Hello. Where are you?
 
 [02:16:59] Caller 4:  
 Georgia.
@@ -1414,7 +1426,13 @@ No, no. You can't influence a remote viewer using mind control, and you can't. T
 Okay, all right. Thank you. First-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [02:29:21] Caller 12 (Andy):  
-Hello. Hello. Yeah, this is Andy from Bodega, California.
+Hello.
+
+[02:29:21] Art Bell:  
+Hello.
+
+[02:29:22] Caller 12 (Andy):  
+Yeah, this is Andy from Bodega, California.
 
 [02:29:24] Art Bell:  
 Yes, sir.
@@ -1447,10 +1465,10 @@ What?
 It's raining. All these cow mutilations are falling out of the skies. They're landing in trees.
 
 [02:31:08] Art Bell:  
-Oh, yes. Oh, thank you very much for that, Ed.
+Oh, yes. Oh, thank you very much for that. Ed, there is-
 
-[02:31:09] Ed Dames:  
-There is sampling. There's what Ingo called the others.
+[02:31:12] Ed Dames:  
+Sampling. There's what Ingo called the others.
 
 [02:31:17] Art Bell:  
 Yes.

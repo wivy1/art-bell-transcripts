@@ -1622,19 +1622,16 @@ Yeah, but they don't. They don't play. They don't play the god card.
 Okay.
 
 [02:02:33] Caller 5:  
-Thank you.
+Well, thank you for the call.
 
 [02:02:34] R. Scott Lemriel:  
-For setting themselves up.
+They don't set themselves up, okay?
 
 [02:02:36] Art Bell:  
-Okay. All right. Thank you, ma'am.
+All right. Thank you, ma'am. All right.
 
 [02:02:38] R. Scott Lemriel:  
-All right. They won't set themselves up that way.
-
-[02:02:39] R. Scott Lemriel:  
-No.
+They won't set themselves up that way. No.
 
 [02:02:40] Art Bell:  
 Okay.

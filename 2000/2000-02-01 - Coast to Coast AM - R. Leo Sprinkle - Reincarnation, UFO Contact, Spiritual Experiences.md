@@ -999,10 +999,10 @@ Right, in the same way with J. Allen Hynek, he was called in as a consultant, an
 There are a lot of people who think that should it occur, an ET contact should occur, Hynek would be the appropriate one to, I don't know, coordinate efforts on our side.
 
 [01:34:05] R. Leo Sprinkle:  
-Well, maybe that's what he's doing on the other side
+Well, maybe that's what he's doing on the other side now.
 
 [01:34:07] Art Bell:  
-Now. Yeah, but there were a lot of people who thought that about him, though, that he would be the appropriate person. Anyway, are you familiar? You, I know you are, with Bob Bigelow and with NIDS.
+Yeah, but there were a lot of people who thought that about him, though, that he would be the appropriate person. Anyway, are you familiar? You, I know you are, with Bob Bigelow and with NIDS.
 
 [01:34:18] R. Leo Sprinkle:  
 Yes, I've met him and talked with some of the people who are working with him in his.
@@ -1809,7 +1809,13 @@ What's that?
 You never know.
 
 [02:19:13] Caller 14:  
-Well. Life. I don't know. I just wanted to call. I've been listening to you since probably about '92, which is quite a long time for me. Yes. And I just want to tell you, you're greatly appreciated, and out of all your guest hosts and everything, none of them compares to you.
+Well. Life. I don't know. I just wanted to call. I've been listening to you since probably about '92, which is quite a long time for me.
+
+[02:19:20] Art Bell:  
+Yes. Yeah.
+
+[02:19:22] Caller 14:  
+And I just want to tell you, you're greatly appreciated, and out of all your guest hosts and everything, none of them compares to you.
 
 [02:19:30] Art Bell:  
 Ah well,

@@ -376,10 +376,16 @@ Yes, and that's exactly that forms the context of our present world era. You hav
 Well, I know, but the Christian world really is not saying to the Islamics, "Look, convert or die." I suppose, there could be that perception on their side, although it's not articulated from our side. As recently as in the news, right now, we have a converted American saying exactly that: "Convert or die."
 
 [00:48:36] William Henry:  
-Right. Yeah, and I agree that it's not overtly stated, and I'm not implying that that's our policy either. But when you do look at it, it suggests that the world is to become one single book, one universal religion. And at the moment, there are two primary religions that are vying for the mantle or the title of having the universal religion. Christianity.
+Right. Yeah, and I agree that it's not overtly stated, and I'm not implying that that's our policy either. But when you do look at it, it suggests that the world is to become one single book, one universal religion. And at the moment, there are two primary religions that are vying for the mantle or the title of having the universal religion.
 
-[00:49:01] Art Bell:  
-Yeah, absolutely. Do you think that a one world, I don't know, religion, if not government, and maybe they go together in the end, is inevitable?
+[00:49:00] Art Bell:  
+Mm-hmm.
+
+[00:49:01] William Henry:  
+Christianity and Islam.
+
+[00:49:02] Art Bell:  
+Do you - yeah, absolutely. Do you think that a one world, I don't know, religion, if not government, and maybe they go together in the end, is inevitable?
 
 [00:49:16] William Henry:  
 I do. I absolutely think it's inevitable. And what I think is going to spark it is when we look at images provided by, for example, the Hubble Space Telescope. We look at a field of galaxies, hundreds, if not thousands, of galaxies, and the issue that comes up is, as we look out into the stars, we don't necessarily see Jesus or Buddha or Mohammed or Allah. We don't see any of these traditional religious figures. All we see is this massive unity. And when we look back at Earth, it provides this tremendous overview effect, and it suggests that we are moving to a phase here where we are preparing to transcend Earth life as we know it, and that what that means is we're going to transcend religion as we know it as well, and what we're going to begin to embrace is more of a galactic type perspective. We're going to understand that we are children of our galaxy who are visiting this Earth temporarily, and that there is, in fact, a universal code of understanding out there.

@@ -1975,7 +1975,7 @@ And the white man's skull. We see it now hidden.
 David, what were they? Would you please give me the forward portion of that again?
 
 [02:16:26] David John Oates:  
-Sure. Okay. Yeah, we go.
+Sure. Okay. Here we go.
 
 [02:16:29] Matthew Golombek (recording):  
 That even greater land distance rover records on Mars by going a full 6 meters in autonomous fashion, as will be described later. Over to this region behind these two rocks named Calvin and Hobbes.

@@ -383,7 +383,13 @@ Huh. So then, I guess if I were the prosecuting attorney, I would say, if it's a
 You know, the real question there is, why would these people, who know they're in a controversial job, these people were at Waco. They know there's people who hate them. I'm talking about the people who work for the BATF and the other- the DEA, I believe, was also. Why did they bring their children to work with them? Good God! If you're going to be in a dangerous, if you're going to go to war, don't bring your kids with you.
 
 [00:26:56] Art Bell:  
-All right, east of the Rockies, you're on the air with Douglas. Hello. Hello. Yes, sir. You're on the air. Where are you calling from?
+All right, east of the Rockies, you're on the air with Douglas. Hello.
+
+[00:27:02] Caller 4:  
+Hello.
+
+[00:27:03] Art Bell:  
+Yes, sir. You're on the air. Where are you calling from?
 
 [00:27:06] Caller 4:  
 I'm calling from Columbia, South Carolina.
@@ -439,10 +445,10 @@ First-time caller line, you're on the air with Douglas.
 Yes, I'm calling from St. Louis.
 
 [00:29:13] Art Bell:  
-Okay, turn your radio off for us, please. Yes.
+Okay, turn your radio off for us, please.
 
 [00:29:15] Caller 5:  
-Uh huh.
+Yes. Uh huh.
 
 [00:29:16] Art Bell:  
 And go right ahead.
@@ -1015,7 +1021,16 @@ Yes, sir.
 I used to live in Houston.
 
 [00:58:22] Caller 14 (Head Banger):  
-Yes, you did. Yes, sir. That's a great place to live.
+Yes, you did?
+
+[00:58:23] Douglas Palaschak:  
+Yes, sir.
+
+[00:58:24] Caller 14 (Head Banger):  
+That's a great place to live.
+
+[00:58:25] Douglas Palaschak:  
+Yeah.
 
 [00:58:25] Art Bell:  
 Well, let's, let's see what else you two have in common.
@@ -1351,10 +1366,10 @@ Yeah, yeah, I'm sure. I'm sure. East of the Rockies, you're on the air with Doug
 How you doing?
 
 [01:16:04] Art Bell:  
-Okay, where are you? All right,
+Okay, where are you?
 
 [01:16:05] Caller 22 (Nick):  
-This is Nick from New Orleans.
+All right, this is Nick from New Orleans.
 
 [01:16:06] Art Bell:  
 New Orleans, yes, Nick.
@@ -2877,13 +2892,19 @@ What toll-free number?
 That the man gave out, Douglas.
 
 [02:55:38] Art Bell:  
-Oh, his toll-free number. Yes. Uh huh. Yes.
+Oh, his toll-free number. Yes.
+
+[02:55:40] Caller 49:  
+Yes.
+
+[02:55:40] Art Bell:  
+Uh huh. Yes.
 
 [02:55:42] Caller 49:  
-And you know I do the wild thing.
+And you know I-
 
 [02:55:43] Art Bell:  
-It's 702-727-1295. I'd really rather. I'm sure that he works for another law firm. I don't want to give that out on the air.
+Do the wild thing. It's 702-727-1295. I'd really rather. I'm sure that he works for another law firm. I don't want to give that out on the air.
 
 [02:55:53] Caller 49:  
 Oh, one more. Hey, Art.
@@ -3031,7 +3052,13 @@ Hi, John.
 I'm calling from Honolulu, 830 KHVH.
 
 [03:03:07] Art Bell:  
-Oh, that's a big one over there. Yes, sir.
+Oh, that's a big one over there.
+
+[03:03:09] Caller 51 (John):  
+Yeah.
+
+[03:03:09] Art Bell:  
+Yes, sir.
 
 [03:03:10] Caller 51 (John):  
 I wanted to call about. I just wanted to reaffirm what you were saying this morning, and that is, I was in the Navy for four years, and I was stationed on a ship, and as such, I was I had the opportunity to travel extensively.

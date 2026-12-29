@@ -62,7 +62,7 @@ Gosh, I love it when they write that stuff. Anyway, so we have sources, and they
 No problem.
 
 [00:09:02] Richard C. Hoagland:  
-And he is digging, and he deserves to be, you know, heard in and of himself. But until he gets something good, we're going to keep him under wraps so we don't blow his cover. But he just sent me an email in the last 10 minutes. "Hi, Richard. Following phone call made to Raytheon's John Sherve." That's the general manager of Raytheon's Polar Services that oversaw the extraction flights.
+And he is digging, and he deserves to be, you know, heard in and of himself. But until he gets something good, we're going to keep him under wraps so we don't want to blow his cover. But he just sent me an email in the last 10 minutes. "Hi, Richard. Following phone call made to Raytheon's John Sherve." That's the general manager of Raytheon's Polar Services that oversaw the extraction flights.
 
 [00:09:26] Art Bell:  
 Yes.

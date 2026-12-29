@@ -293,10 +293,10 @@ Well, they told me that only anything from 2% to 3% of their equipment will be a
 2% to 3%.
 
 [00:37:38] Caller 3 (Eric):  
-They date-sensitive as far as embedded chip and their systems, and that primarily concerns the power control distribution because apparently it's not year-sensitive; it's weekday-sensitive, and it's severely affected by leap years. And this year, 2000, is going to be a significant leap year. I'm not sure exactly how they're going to handle it, but it affects it because they anticipate power demand.
+They date-sensitive as far as embedded chip and their systems, and that primarily concerns the power control distribution because apparently it's not year-sensitive; it's weekday-sensitive, and it's severely affected by leap years. And this year, 2000, is going to be a significant leap year. At least, I'm not sure exactly how they're going to handle it, but it affects it because they anticipate power demand in advance.
 
 [00:38:02] Art Bell:  
-You know what we probably ought to do? We ought to make it a real leap year and just forget about the whole damn thing, and call it 2001.
+You know, you know what we probably ought to do? We ought to make it a real leap year and just forget about the whole damn thing, and call it 2001.
 
 [00:38:11] Caller 3 (Eric):  
 2001\.

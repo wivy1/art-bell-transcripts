@@ -107,7 +107,13 @@ Well, you can really get kicks up there, and it's not Route 66 either.
 I know, I know. It's pretty interesting. We don't have to go that far. We...
 
 [00:28:48] Art Bell:  
-Oh no, well no, but by all means, I mean take your night vision up there and let me know how you do. You know when you get out, give me a call. Sure. Let me know how the food was. I understand the county jail anyway.
+Oh no, well no, but by all means, I mean take your night vision up there and let me know how you do. You know when you get out, give me a call.
+
+[00:28:56] Caller 2:  
+Sure.
+
+[00:28:56] Art Bell:  
+Let me know how the food was. I understand the county jail anyway.
 
 [00:29:00] Caller 2:  
 But also, you know, if it was possible, if Mel, well, he's already sold out, right?

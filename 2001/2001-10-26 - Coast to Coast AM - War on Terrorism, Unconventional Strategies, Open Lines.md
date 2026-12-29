@@ -319,13 +319,13 @@ But you can't really do that. I mean, if you move the dirt, then there's still d
 No, but divide it somehow, fifty-fifty.
 
 [00:27:43] Art Bell:  
-Well, these Israelis have been doing that for a long time.
+Well, these- the Israelis have been doing that for a long time.
 
-[00:27:46] Caller 5 (Cindy):  
-Yeah,
+[00:27:44] Caller 5 (Cindy):  
+They have some of the actual earth that's so important to them, so-
 
 [00:27:47] Art Bell:  
-You know, a Palestinian state is being talked about now, and that's sort of the same idea. You just want to move a lot of dirt.
+Yeah, I- you know, a Palestinian state is being talked about now, and that's sort of the same idea. You just want to move a lot of dirt.
 
 [00:27:56] Caller 5 (Cindy):  
 Yeah.
@@ -2776,7 +2776,7 @@ Can you imagine having to open an account with them? Is that an idea or what?
 You know, by God, that is an idea, sir. I know that people would say it's a terrible idea because it would infringe on their freedoms. In other words, I can hear that scream as you say that. However, you really, honestly, have got a point. I mean, here we've got the postal workers' union threatening to actually close down the mail in a couple of major cities. That's real serious stuff.
 
 [02:06:36] Caller 38:  
-Yeah, anthrax pretty much. Your freedom.
+Yeah, anthrax pretty much ends our freedom.
 
 [02:06:38] Art Bell:  
 Damn right it is. And so, registering to use the U.S. mail system
@@ -2875,10 +2875,16 @@ I've heard that that would actually cause people to get in fights, cause people 
 Well, it's affecting the body too, so there would be some that you would explode. They could probably even end up fighting amongst themselves. But you could do it at a safe distance, remote control it, and as one of your listeners said, also use infrared. See them out, get up to a cave, put that sound into the cave, no problem.
 
 [02:10:39] Art Bell:  
-Gotcha, sir. Okay. Thank you so much. Have a good morning.
+Gotcha, sir.
 
-[02:10:44] Caller 39:  
-You too.
+[02:10:40] Caller 39:  
+Okay.
+
+[02:10:41] Art Bell:  
+Thank you so much. Have a good morning.
+
+[02:10:43] Caller 39:  
+You too, sir.
 
 [02:10:47] Art Bell:  
 Maybe we could get Bin Laden in Vegas. They'd get his money. Good morning. We want ideas.

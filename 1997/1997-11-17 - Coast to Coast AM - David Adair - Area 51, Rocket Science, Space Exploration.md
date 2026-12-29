@@ -677,7 +677,13 @@ Really, David Tyson Adair. Right. All right. We were talking about the space shu
 Right. You know, one thing I should validate is I told you that the vehicles have explosive devices on them. It happened right in front of you in Challenger.
 
 [00:50:31] Art Bell:  
-Oh yeah, yeah. Wait a minute. Let me tell New York about this. You're not going. You guys aren't going to believe this. Apparently, on every single shuttle mission, there is a device on board which would detonate the whole thing. In other words, if the shuttle begins coming down somewhere where it shouldn't, headed toward a city or a landmass or whatever, they can detonate the whole shuttle from the ground. Right. That's really true, David.
+Oh yeah, yeah. Wait a minute. Let me tell New York about this. You're not going. You guys aren't going to believe this. Apparently, on every single shuttle mission, there is a device on board which would detonate the whole thing. In other words, if the shuttle begins coming down somewhere where it shouldn't, headed toward a city or a landmass or whatever, they can detonate the whole shuttle from the ground.
+
+[00:50:54] David Adair:  
+Right.
+
+[00:50:54] Art Bell:  
+That's really true, David?
 
 [00:50:56] David Adair:  
 Absolutely. It happened right in front of you in Challenger. Do you remember the inverted Y? You had the big fireball where the explosion occurred.
@@ -2378,7 +2384,13 @@ Oh, you were.
 Program. Yes.
 
 [02:26:57] Art Bell:  
-Oh, you were. All right. There with you. All right. Well, the official NORAD Air Force explanation is an SL-12 rocket splashed into the Pacific. Other people saw it inland,
+Oh, you were. All right.
+
+[02:26:58] Caller 7 (Sal):  
+Right there with you.
+
+[02:26:59] Art Bell:  
+All right. Well, the official NORAD Air Force explanation is an SL-12 rocket splashed into the Pacific. Other people saw it inland,
 
 [02:27:09] Caller 7 (Sal):  
 Saw it hovering, saw it moving slowly.
@@ -2558,7 +2570,13 @@ All right. Let's go back to it and say good morning, East of the Rockies. You're
 Yes. Hi.
 
 [02:35:59] Art Bell:  
-Hi. Yes, I hear you quite well, thank you. Where are you?
+Hi. Where-
+
+[02:35:59] Caller 9 (Scott):  
+Can you hear me?
+
+[02:36:00] Art Bell:  
+Yes, I hear you quite well, thank you. Where are you?
 
 [02:36:02] Caller 9 (Scott):  
 Hi, my name is Scott, and I'm calling from the Bronx, New York.
@@ -2620,8 +2638,11 @@ Oh, don't work.
 [02:37:04] Art Bell:  
 Listen, do you have a question for Dave? Call the wildcard lines, area 702-727-1295.
 
-[02:37:12] Caller 9 (Scott):  
-Yes, sir. Yes. Can I ask you, what is the? I heard someone brought this up before. What do you think of the whole gays in the military thing?
+[02:37:12] David Adair:  
+Yes, sir.
+
+[02:37:13] Caller 9 (Scott):  
+Yes. Can I ask you, what is the? I heard someone brought this up before. What do you think of the whole gays in the military thing?
 
 [02:37:22] Art Bell:  
 Gays in the military. All right. Okay. All right. Well, go ahead and answer. You were in the military for how many years?
@@ -2849,10 +2870,16 @@ Wouldn't that though? Let's assume that you're pushing for the sake of our conve
 That would require an extreme concentrated source.
 
 [02:47:05] Art Bell:  
-So there would be gravity amplifiers. There would have to be a source, a generation of artificial gravity, and then an amplification and a direction of it. Right. Right.
+So there would be gravity amplifiers. There would have to be a source, a generation of artificial gravity, and then an amplification
 
-[02:47:15] David Adair:  
-Well, the big stumbling block, you already said, are anti-gravity. To get an anti-gravity field, right now, as far as I know, there isn't such thing as anti-gravity available to 3D science. If it was, we wouldn't be using rocket engines. A lot of people say it exists. Well, just give me a phone call. You know, well, we'll make money. So that's one of the big stumbling blocks is that we haven't been able to master the anti-gravity effect yet, at least on a mass scale, where we get a big prototype engine like that.
+[02:47:13] David Adair:  
+Right.
+
+[02:47:13] Art Bell:  
+And a- and a direction of it. Right?
+
+[02:47:14] David Adair:  
+Right. Well, the big stumbling block, you already said, are anti-gravity. To get an anti-gravity field, right now, as far as I know, there isn't such thing as anti-gravity available to 3D science. If it was, we wouldn't be using rocket engines. A lot of people say it exists. Well, just give me a phone call. You know, well, we'll make money. So that's one of the big stumbling blocks is that we haven't been able to master the anti-gravity effect yet, at least on a mass scale, where we get a big prototype engine like that.
 
 [02:47:49] Art Bell:  
 With reference to a guest I'm going to have on tomorrow night, could you think of the Earth and the gravity field as a toroid?
@@ -3143,7 +3170,13 @@ Where are you?
 Ramona, California.
 
 [02:58:30] Art Bell:  
-Ramona, California. Yeah, and you're right. My Ramona's in the bedroom.
+Ramona, California. All right.
+
+[02:58:31] Caller 17 (Richard):  
+Yeah.
+
+[02:58:32] Art Bell:  
+And you're right. My Ramona's in the bedroom.
 
 [02:58:34] Caller 17 (Richard):  
 Mine's in her room. I'm 47, and approximately 12 years ago, I. I better shut the radio. I call. I was in a state hospital in Massachusetts, and there I met Armstrong, Aldrin, and Collins. And it's not funny, but they were totally wiped out.

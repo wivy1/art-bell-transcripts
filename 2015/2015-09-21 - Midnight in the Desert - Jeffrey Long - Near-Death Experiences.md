@@ -803,10 +803,10 @@ Wow!
 And so you know, it changed our life because I realized, and he realized too, that there's something going on.
 
 [01:52:44] Art Bell:  
-Oh.
+Oh, that's-
 
 [01:52:45] Jeffrey Long:  
-That's yeah. Thanks for sharing that. Yeah, yeah. It sounds like he was observing, you know, some other vehicles around there, and you doing mouth to mouth things. He couldn't have known unless he was actually above you, seeing that and seeing accurately. So all the hallmarks of a near-death experience, and certainly changing your life, is very common. I mean, once you know that consciousness can be apart from your body, you know that we're much, much more than just our physical earthly manifestations. You really causes one to think and to learn and to grow and I'm not surprised it changed both of your lives. Thanks for sharing that.
+Yeah. Thanks for sharing that. Yeah, yeah. It sounds like he was observing, you know, some other vehicles around there, and you doing mouth to mouth things. He couldn't have known unless he was actually above you, seeing that and seeing accurately. So all the hallmarks of a near-death experience, and certainly changing your life, is very common. I mean, once you know that consciousness can be apart from your body, you know that we're much, much more than just our physical earthly manifestations. You really causes one to think and to learn and to grow and I'm not surprised it changed both of your lives. Thanks for sharing that.
 
 [01:53:20] Art Bell:  
 Okay, I don't have a lot of time, but Denver, Colorado. Hi.

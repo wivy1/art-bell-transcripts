@@ -1964,10 +1964,16 @@ So that's how it happened.
 That's how it happened. He read a lot of physics. He read about antimatter. He read about the fourth dimension. He read about the possibility of warp drive, and then he incorporated all that stuff into his television show.
 
 [02:40:12] Art Bell:  
-I guess that's what good science fiction writers do. All right, East of the Rockies, you're on the air with Dr. Kaku. Hi. Hello, East of the Rockies.
+I guess that's what good science fiction writers do. All right, East of the Rockies, you're on the air with Dr. Kaku. Hi. Hello, East of the Rockies, once...
 
 [02:40:21] Caller 2:  
-Yes, hello, Art. Yes. Good talking to you, and it's a pleasure, Dr. Kaku, to speak to you as well. I just wanted to say that you've made a lot of complex physics and science accessible to the non-scientist, such as myself, especially with your work in string theory and subatomic particle physics.
+Oh yes, hello, Art.
+
+[02:40:22] Art Bell:  
+Yes.
+
+[02:40:22] Caller 2:  
+Good talking to you, and it's a pleasure, Dr. Kaku, to speak to you as well. I just wanted to say that you've made a lot of complex physics and science accessible to the non-scientist, such as myself, especially with your work in string theory and subatomic particle physics.
 
 [02:40:39] Michio Kaku:  
 Well, thank you.

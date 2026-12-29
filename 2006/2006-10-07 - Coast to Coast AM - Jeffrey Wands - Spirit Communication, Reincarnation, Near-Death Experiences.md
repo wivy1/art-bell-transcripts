@@ -1140,7 +1140,13 @@ All right. Is what you do, Jeffrey, hereditary? Do you believe it's hereditary? 
 I had my on my mom's side. My grandmother went blind at a certain age, and I definitely remember, you know, my mom's mom being extremely intuned and having the ability to hear your voice and to describe what you looked like. So I would say yes, part of it is hereditary, but I think that we all have it. So I wouldn't say to you that it just has to be in families.
 
 [01:51:34] Art Bell:  
-You think we all have it? Oh, well, perhaps we do. But as I mentioned earlier, as many of us grow older that don't look into this sort of topic, we build a wall against it. So, are there people who are psychically thick as bricks?
+You think we all have it?
+
+[01:51:35] Jeffrey Wands:  
+Oh, without a doubt.
+
+[01:51:36] Art Bell:  
+Now, perhaps we do. But as I mentioned earlier, as many of us grow older that don't look into this sort of topic, we build a wall against it. So, are there people who are psychically thick as bricks?
 
 [01:51:50] Jeffrey Wands:  
 Oh, absolutely. I call them stubborn people.

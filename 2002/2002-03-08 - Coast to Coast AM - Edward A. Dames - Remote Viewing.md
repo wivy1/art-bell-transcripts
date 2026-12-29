@@ -1125,11 +1125,15 @@ Exactly.
 Boy, it sure did fool a couple of dentists real well.
 
 [01:31:14] Edward A. Dames:  
-I think that would be pretty easy to do. People, you know, there's lots of things like that out there. Our eyes play tricks on us. Our conditioning causes us to draw conclusions.
+I think that would be pretty easy to do. People are easy, you know, there's lots of things like that out there. Our eyes play tricks on us. Our conditioning causes us to draw conclusions.
 
 [01:31:26] Art Bell:  
-Yeah, I suppose that's that is true. Sure. But I thought it was neat because you never know.
+Yeah, I suppose that's that is true. Sure.
 
+[01:31:28] Edward A. Dames:  
+But I thought it was neat because you never know. You just don't know.
+
+[01:31:31] Art Bell:  
 Our brain is always, our brain always searches for an explanation. You know, it tries to take anything. It's like seeing images or faces in smoke. We try and make sense of it, and if we see something that vaguely makes sense to it, we assign it something. What's a face? Look at that face.
 
 [01:31:49] Edward A. Dames:  

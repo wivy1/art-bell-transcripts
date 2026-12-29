@@ -661,16 +661,16 @@ Yeah, what you have to do, Art, I think, is-you know-you have to find areas that
 I'm talking about a clear field of fire, John.
 
 [01:32:35] John Jay Harper:  
-That's what I thought you were talking about. Serious?
+That's what I thought you were talking about, Art.
 
-[01:32:39] Art Bell:  
-Yeah, I'm serious.
+[01:32:37] Art Bell:  
+I'm serious. Yeah, I'm serious.
 
 [01:32:39] John Jay Harper:  
-Yeah, I know you are. And-
+Yeah, I know you are. And I understand.
 
 [01:32:41] Art Bell:  
-In other words, you could only share half of what you've got with how many people before you didn't have-
+In other words, you could only- you could only share half of what you've got with how many people before you didn't have-
 
 [01:32:47] John Jay Harper:  
 You would have probably a day or two worth of rations, even if you had a lot, right, in a time of crisis, and that's what I am concerned about. That's why I say, you know, I know that being in a city would not be the ideal situation. You really need to isolate yourself in a small, small town where everybody knows your name.
@@ -703,7 +703,7 @@ Exactly. I think that what we would see is kind of a folding inward and protect 
 Now there was a big bird flu scare, and it didn't come to pass. Really, somehow it stayed contained. John, why do you think that happened?
 
 [01:37:26] John Jay Harper:  
-Well, I think first of all that our immune systems are, you know, in various states of readiness for most viral and bacterial events. You know, one of the concerns I have, by the way, for bird flu is the fact that you know it's an autoimmune response that's going to kill most of the folks. And you know, it's interesting. A pandemic like bird flu will come in probably three waves. The first wave will be like in the spring of a given year. There'll be about a six to nine month lull, and the second wave of three waves is the most lethal, according to the 1918 pandemic and other data that we've collected on these viral you know outbreaks. And the lethal rate is within the 20 to 30 year olds. Now, isn't that interesting? It's not the infants, it's not the elderly per se, though everyone would be impacted in that age group as well, because out of there'd be 100% infection rate according to some models, but only 50% will ever have symptoms. This has been pretty standard now with these types of pandemics. So the point is that what stops it is our immune system, but those that are healthiest among us will their immune system will overreact, and that will be what indeed kills them.
+Well, I think first of all that our immune systems are, you know, in various states of readiness for most viral and bacterial events. You know, one of the concerns I have, by the way, for bird flu is the fact that you know it's an autoimmune response that's going to kill most of the folks. And you know, it's interesting. A pandemic like bird flu will come in probably three waves. The first wave will be like in the spring of a given year. There'll be about a six to nine month lull, and the second wave of three waves is the most lethal, according to the 1918 pandemic and other data that we've collected on these viral you know outbreaks. And the lethal rate is within the 20 to 30 year olds. Now, isn't that interesting? It's not the infants, it's not the elderly per se, though everyone would be impacted in that age group as well, because out of ev- there'd be 100% infection rate according to some models, but only 50% will ever have symptoms. This has been pretty standard now with these types of pandemics. So the point is that what stops it is our immune system, but those that are healthiest among us will their immune system will overreact, and that will be what indeed kills them.
 
 [01:38:46] Art Bell:  
 All right, hold it right there. John Jay Harper is my guest. We're talking about coming cataclysms. If you believe even half of it, you should be getting ready. I'm Art Bell. John Jay Harper is my guest. From any number of points of view, he thinks the immediate future is a little dim, and indeed it may be. Are you prepared? What are you doing for your family? What do you have stored? What do you have ready? Do you have food and water for a period of time to keep your family safe? And if so, what period of time might you have to keep them safe? A good question for Mr. Harper in a moment. John, how much preparation? How much food for how long? Do you think you might have to prepare to be safe for you and your family?
@@ -1256,10 +1256,10 @@ Right, and the communication satellites you're talking about are in the Clarke b
 Right.
 
 [02:32:31] Caller 22 (Bob):  
-So aren't you going to take a considerable amount of more fuel to reach them to take
+So aren't you going to take a considerable amount of more fuel to reach them, to take them out?
 
 [02:32:36] Art Bell:  
-22,300 miles up?
+Twenty- 22,300 miles up?
 
 [02:32:39] Caller 22 (Bob):  
 Yeah, aren't you going to take more fuel to reach them?

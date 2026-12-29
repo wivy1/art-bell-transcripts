@@ -68,7 +68,13 @@ Well, that again is part of the mainstream model which everyone is operating on.
 Yep, and they thought, aha, secret testing.
 
 [00:06:38] Richard C. Hoagland:  
-They thought, ah, the Russians are way ahead of us. They've got not only are they testing in space, they have some incredible launch system that can get them there without us detecting them. Yes. It was a few months later that sober physicists prevailed, and they realized that they had made a fundamental new discovery.
+They thought, ah, the Russians are way ahead of us. They've got not only are they testing in space, they have some incredible launch system that can get them there without us detecting them.
+
+[00:06:46] Art Bell:  
+Yes.
+
+[00:06:47] Richard C. Hoagland:  
+It was a few months later that sober physicists prevailed, and they realized that they had made a fundamental new discovery.
 
 [00:06:54] Art Bell:  
 I bet the CIA was having heart attacks.
@@ -77,10 +83,10 @@ I bet the CIA was having heart attacks.
 Oh yes, yes. Well, you can well imagine.
 
 [00:06:58] Art Bell:  
-NSA, CIA. All of them having heart attacks. Yep.
+NSA, CIA. All of them having heart attacks.
 
-[00:07:02] Richard C. Hoagland:  
-This came out of the nuclear test ban treaty that Kennedy and Khrushchev signed in '63. Anyway, the bottom line was that we ultimately realized that these were somehow astronomical phenomena occurring far beyond the solar system, and that mystery as to what's causing these gamma ray bursts has continued now for all well over 30 years, all over an entire generation. Now, what has been going on is a feverish effort as we get better and better telescope technology, you know, CCDs, bigger mirrors, more sensitive instrumentation, ultimately Hubble, to try to pin down a burst with an optical object, something you can see, because one of the real mysteries was that when they began to zero in on the bursts, they would look with an optical telescope. There was nothing there. It was like a ghost in the universe, and yet the models that they were proposing basically had this stuff going on very far away from the solar system, far beyond the Milky Way galaxy, which meant they had to be incredibly energetic.
+[00:07:00] Richard C. Hoagland:  
+Yep. This came out of the nuclear test ban treaty that Kennedy and Khrushchev signed in '63. Anyway, the bottom line was that we ultimately realized that these were somehow astronomical phenomena occurring far beyond the solar system, and that mystery as to what's causing these gamma ray bursts has continued now for all well over 30 years, all over an entire generation. Now, what has been going on is a feverish effort as we get better and better telescope technology, you know, CCDs, bigger mirrors, more sensitive instrumentation, ultimately Hubble, to try to pin down a burst with an optical object, something you can see, because one of the real mysteries was that when they began to zero in on the bursts, they would look with an optical telescope. There was nothing there. It was like a ghost in the universe, and yet the models that they were proposing basically had this stuff going on very far away from the solar system, far beyond the Milky Way galaxy, which meant they had to be incredibly energetic.
 
 [00:08:09] Art Bell:  
 I have a question.
@@ -1658,7 +1664,13 @@ Okay. That means that somebody has built a technology to control gravity. The on
 Yes,
 
 [01:49:01] Richard C. Hoagland:  
-Around a vehicle, yes, to one that changes g artificially around a planet that basically ducts the energy away from the habitable zones to places where no one is living. In other words, going from type zero to type one. Now, if we had to start from scratch, if we had to figure it out, build the tools to make the tools to make the tools to make the machines, yep. There's no chance. But the fact is that because of the Cold War, we've had both sides pitted against each other, the best and the brightest, for 50 years. And I strongly believe that what we're seeing on these videos, STS-80, STS-48, etc., is a hyper-dimensional technology, ours in part, which if we scale it up, if we make it public, if we get the generals and the colonels and the you know the physicists working on these super black projects to come clean and fess up to what they're doing and what they what toys they have created in doing it, then we can have mainstream people apply that knowledge, which right sits in front of us. It's demonstrable. It works. They may not know how it works, but if you got something that works, it's a short step to figure out how. The hardest part is making it work, and by having models that we built, even if we don't know totally how they work, or maybe we back engineered alien technology. I mean, there is that story floating around, right? Apply this to the planet on which we live and the solar system in which it resides, and we get a handle on these forces, this physics, which allows us to modulate gravity and make things go weightless and zip around, you know, at phenomenal speeds on these videos, my thinking is the military, because their mandate, their mission, is not to move planets, is to move troops. Wouldn't begin to conceive that this technology might have applicability to some of the problems that you've discussed on your show.
+Around a vehicle, yes, to one that changes g artificially around a planet that basically ducts the energy away from the habitable zones to places where no one is living. In other words, going from type zero to type one. Now, if we had to start from scratch, if we had to figure it out, build the tools to make the tools to make the tools to make the machines, yep. There's no chance. But the fact is that because of the Cold War, we've had both sides pitted against each other, the best and the brightest, for 50 years. And I strongly believe that what we're seeing on these videos, STS-80, STS-48, etc., is a hyper-dimensional technology, ours in part, which if we scale it up, if we make it public, if we get the generals and the colonels and the you know the physicists working on these super black projects to come clean and fess up to what they're doing and what they what toys they have created in doing it, then we can have mainstream people apply that knowledge, which right sits in front of us. It's demonstrable. It works. They may not know how it works, but if you got something that works, it's a short step to figure out how. The hardest part is making it work, and by having models that we built, even if we don't know totally how they work, or maybe we back engineered alien technology. I mean, there is that story floating around, right?
+
+[01:50:28] Art Bell:  
+Sure.
+
+[01:50:29] Richard C. Hoagland:  
+So if we apply this to the planet on which we live and the solar system in which it resides, and we get a handle on these forces, this physics, which allows us to modulate gravity and make things go weightless and zip around, you know, at phenomenal speeds on these videos, my thinking is the military, because their mandate, their mission, is not to move planets, is to move troops. Wouldn't begin to conceive that this technology might have applicability to some of the problems that you've discussed on your show.
 
 [01:51:00] Art Bell:  
 So then, are you suggesting that we could, with that technology or what it would produce, for example, control the weather, control volcanism, control, in fact, on Earth. By in essence, this is going to simplify it. But by doing acupressure on Earth, is that?
@@ -2102,7 +2114,13 @@ Is holding their 25th anniversary celebration here in Albuquerque that same week
 Yeah, I've had calls into Story for a long time now.
 
 [02:18:30] Richard C. Hoagland:  
-Okay, well, on Saturday night, one night following Musgrave, we are going to hold a seven-hour conference featuring Tom Van Flandern, myself, and Ron Nicks, and Kynthia, our project artist, and some surprise guests. And we're going to go into the big picture model of a what's down at Cydonia and how the current photography is exquisite confirmation of the model. And then we're going to get into of Mars as a former satellite of the planet that blew up. Now, here is the connection with the previous discussions of this evening. Remember, if the physics is real, if the hyperdimensional model is real, and you take out a major member of the solar system, yes. A. What made it blow up? The model says the hyperdimensional physics made it blow up. All right, that's where you get the energy to blow up whole planets, boys and girls. Number two, what happens when you blow to smithereens a major planet living in the outer solar system between Mars and Jupiter? You change the whole hyperdimensional model of the solar system. You create the potential for succeeding catastrophes in the inner solar system and cyclic events, some of which we are coming up on now.
+Okay, well, on Saturday night, one night following Musgrave, we are going to hold a seven-hour conference featuring Tom Van Flandern, myself, and Ron Nicks, and Kynthia, our project artist, and some surprise guests. And we're going to go into the big picture model of a what's down at Cydonia and how the current photography is exquisite confirmation of the model. And then we're going to get into Tom's model of Mars as a former satellite of the planet that blew up. Now, here is the connection with the previous discussions of this evening. Remember, if the physics is real, if the hyperdimensional model is real, and you take out a major member of the solar system,
+
+[02:19:11] Art Bell:  
+Yes.
+
+[02:19:12] Richard C. Hoagland:  
+A. What made it blow up? The model says the hyperdimensional physics made it blow up. All right, that's where you get the energy to blow up whole planets, boys and girls. Number two, what happens when you blow to smithereens a major planet living in the outer solar system between Mars and Jupiter? You change the whole hyperdimensional model of the solar system. You create the potential for succeeding catastrophes in the inner solar system and cyclic events, some of which we are coming up on now.
 
 [02:19:45] Art Bell:  
 All right, hold it right there. Bottom of the hour. We'll be right back. I'm Art Bell. This is Coast to Coast AM.

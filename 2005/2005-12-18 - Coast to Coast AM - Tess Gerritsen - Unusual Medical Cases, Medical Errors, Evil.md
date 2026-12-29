@@ -1468,7 +1468,13 @@ I yes, you know, as quickly as the bird flu would spread, I think that man begin
 Well, desperation leads people to do some pretty horrible things. I mean, here you're taking care of your family. Well, that man over there is taking care of his family too. And if it involves getting rid of you, then he'll do it.
 
 [01:48:39] Art Bell:  
-Yes. Yeah. Regarding evil, from a scientific point of view, do you think that it is hereditary? Do you think it is passed from father to son, or skips generations like some other things? That evil is a inherited. It's just in the genes.
+Yes. Uh-huh.
+
+[01:48:40] Tess Gerritsen:  
+Yeah.
+
+[01:48:41] Art Bell:  
+Regarding evil, from a scientific point of view, do you think that it is hereditary? Do you think it is passed from father to son, or skips generations like some other things? That evil is a inherited. It's just in the genes.
 
 [01:48:59] Tess Gerritsen:  
 There are some really kind of disturbing cases of families who do stuff together. You know, and I think we talked about this once before. There was a case in Oregon of a young man who called up the police and said, "You know, my dad raped my girlfriend, and by the way, I think my dad is capable of some worse things." And they dug up the father's backyard and found some dead girls. Apparently, he had been a serial killer. He'd been killing girls in the neighborhood.
@@ -1690,13 +1696,13 @@ Well, I hate to say this, but I watch, for example, Law and Order on TV, and the
 Yes, you do, and I - and Stephen King also has to struggle with the same thing. He has even weirder people because you know he deals with sort of supernatural and horror stuff, and that that kind of stuff actually seems to attract people who are mentally ill. I think people who read crime thrillers are not necessarily crazy, but they have strange interests, and I do welcome people letting me know about their own personal crime stories that they have to tell me and I've collected a number when I go on book tour, people who say, "Let me tell you about the serial killer in my family," for instance.
 
 [02:03:15] Art Bell:  
-Let's take a few phone calls. A lot of people want to talk to you and I can see why you're a fascinating lady. First-time caller line, you're on the air with Tess Gerritsen.
+Let's take a few phone calls. A lot of people want to talk to you and I can see why you're a fascinating lady. First-time caller line, you're on the air with Tess Gerritsen. Hi.
 
 [02:03:25] Caller 7 (Chuck):  
-Hi. Oh, hello. Am I on, Art?
+Oh, hello. Am I on, Art?
 
 [02:03:27] Art Bell:  
-Yes, you are.
+Yes, on you are.
 
 [02:03:28] Caller 7 (Chuck):  
 Oh, I've been waiting here patiently. It's an honor to get to talk to you, Art, you and your doctor friend. My name is Chuck, and I'm calling from Breinigsville, Pennsylvania, near Allentown.

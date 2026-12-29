@@ -317,13 +317,13 @@ No, I don't mean so much in that exact thing, but missing time. Have you ever ha
 Occasionally, not often.
 
 [00:25:24] Art Bell:  
-Occasionally, but even so, like as I told Tim, that's a little scary. If people in 18-wheelers, you know the big ones, are missing time, then what the hell's a truck doing in between? Well, maybe that's the answer, a bypass. East of the Rockies, you're on the air.
+Occasionally, but even so, like as I told Tim, that's a little scary. If people in 18-wheelers, you know the big ones, are missing time, then what the hell's a truck doing in between? Well, maybe that's the answer, a bypass. East of the Rockies, you're on the air. Hello.
 
 [00:25:45] Caller 3:  
 Hello.
 
 [00:25:46] Art Bell:  
-Hello. Hi.
+Hi.
 
 [00:25:47] Caller 3:  
 Hi. I keep having these occurring disappearances. For instance, a couple of weeks ago, I had something on the top of my medicine cabinet. I have three shelves there.
@@ -689,10 +689,16 @@ But Lyn, aren't they mixed? I mean, you look at some of the most talented psychi
 Is that Angela?
 
 [00:50:11] Art Bell:  
-No. Oh. The greatest of them all, and I his name just flew out of my mind.
+No.
+
+[00:50:12] Lyn Buchanan:  
+Oh.
+
+[00:50:14] Art Bell:  
+The greatest of them all, and I- his name just flew out of my mind.
 
 [00:50:19] Lyn Buchanan:  
-Okay, yeah.
+Oh, okay, yeah.
 
 [00:50:20] Art Bell:  
 Help me here. You must know who I'm talking about.
@@ -899,7 +905,7 @@ Now I've you know heard rumors that even back in the military program when it wa
 That's extremely fair. We sort of put them under the label of practice sessions. However, we tried at all times to get those targets which would have feedback because we wanted to database the results and we wanted to find out on things like UFO sightings and all that. We wanted to find out if we could do it, and therefore we had to have feedback in order to learn whether we could or not.
 
 [01:00:57] Art Bell:  
-Yes. All right. We're here at the bottom of the hour. Hold on, Lyn Buchanan, who is a remote viewer, was involved in the CIA's remote viewing program, is my guest. And if you're new to remote viewing, you'll be interested. If you've been around it for a while, you'll still be interested. Don't touch that dial.
+Yes. All right. We're here at the bottom of the hour. Hold on, Lyn. Lyn Buchanan, who is a remote viewer, was involved in the CIA's remote viewing program, is my guest. And if you're new to remote viewing, you'll be interested. If you've been around it for a while, you'll still be interested. Don't touch that dial.
 
 [01:02:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1754,7 +1760,13 @@ Oh yeah, that was well, that was one of the life forms that we found on Mars. Ye
 Do you recall the highest in the food chain that you observed?
 
 [01:58:08] Lyn Buchanan:  
-Was civilized and had buildings and structures and things like that. Yeah.
+Was civilized and-
+
+[01:58:10] Art Bell:  
+Wow.
+
+[01:58:11] Lyn Buchanan:  
+And had buildings and structures and things like that. Yeah.
 
 [01:58:14] Art Bell:  
 Aha.
@@ -2177,10 +2189,10 @@ Huh.
 If they just want it shallow, then I keep up pretty well with the training that's going on out there.
 
 [02:32:51] Art Bell:  
-By the way, speaking of shallow, Lyn, one of the influencing things, main things that can be proven is influencing computers.
+By the way, speaking of shallow, Lyn, one of the influencing things, main things that can be proven is influencing computers. Yes?
 
 [02:33:00] Lyn Buchanan:  
-Yes. Yeah.
+Yeah.
 
 [02:33:01] Art Bell:  
 All right. Well, you know these machines in Las Vegas, over the hill from me, even the ones here in town, for that matter, they've got them here. They're nothing but computers.

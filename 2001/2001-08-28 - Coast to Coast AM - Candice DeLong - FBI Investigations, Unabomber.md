@@ -56,10 +56,10 @@ Yeah, I was looking.
 Yeah, that's right. A fat headed being at the bottom, right?
 
 [00:12:14] Caller 1 (Billy):  
-Right. Okay.
+Right.
 
 [00:12:15] Art Bell:  
-Yes.
+Okay. Yes.
 
 [00:12:16] Caller 1 (Billy):  
 And I was wondering, have they perhaps came close to maybe interpreting what any of those symbols are, and the fat inside the fat head.
@@ -623,10 +623,22 @@ Hello, Steve in Phoenix.
 Hi, Steve.
 
 [00:35:05] Caller 8 (Steve):  
-I was listening to last night's show, so I dug out my Redshift software and what have you. Yeah. And just a second, I'm fighting with a baby here to turn the volume down on the TV. I'll go in the other room.
+I was listening to last night's show, so I dug out my Redshift software and what have you.
+
+[00:35:10] Art Bell:  
+Yeah.
+
+[00:35:10] Caller 8 (Steve):  
+And just a second, I'm fighting with a baby here to turn the volume down on the TV. I'll go in the other room.
 
 [00:35:18] Art Bell:  
-I hear the baby. Yeah. Anyway.
+I hear the baby.
+
+[00:35:20] Caller 8 (Steve):  
+Yeah.
+
+[00:35:21] Art Bell:  
+Anyway.
 
 [00:35:22] Caller 8 (Steve):  
 Anyway, I dug out the Redshift software, and there are no stars or planets or anything in that area that could have possibly ever received the signal yet.

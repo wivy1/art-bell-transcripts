@@ -671,10 +671,22 @@ You know what? You could be right, and if you are, that's really bad news for th
 Well, you may want to know why, but then I'd be going into another.
 
 [00:44:54] Art Bell:  
-No, no, go ahead. Oh, well, I don't want another prediction, but if you want to tell me why it's.
+No, no, go ahead. Oh, well, I don't want another prediction,
+
+[00:44:57] Caller 14:  
+Well, no.
+
+[00:44:57] Art Bell:  
+But if you want to tell me why it's-
 
 [00:44:58] Caller 14:  
-Yes, I'll tell you why. Job 41, Leviathan is the sea monster, and you can look at it as a military monster. Read submarine, and that's going to start it. And there's we have 80. Russia has 52. China has 69. Israel has three, and Iran has three. Oh, and by the way, North Korea has 88, up from 26 last year.
+Yes, I'll tell you why. Job 41,
+
+[00:45:00] Art Bell:  
+Sure.
+
+[00:45:01] Caller 14:  
+Leviathan is the sea monster, and you can look at it as a military monster. Read submarine, and that's going to start it. And there's we have 80. Russia has 52. China has 69. Israel has three, and Iran has three. Oh, and by the way, North Korea has 88, up from 26 last year.
 
 [00:45:30] Art Bell:  
 What are we talking about here? I missed what we're talking about. 28. What
@@ -2325,13 +2337,13 @@ Yeah.
 Yeah, and just the fact of these dry Christmases, even like I'm formerly from Alberta, like northern Alberta, and I remember a thunderstorm on Christmas Day in northern Alberta, which is basically unheard of.
 
 [02:29:06] Art Bell:  
-It's beginning to change quickly, sir, and there aren't many doubters anymore. I appreciate the call. Thank you very much. Your prediction, by the way, was one o six? Let's go east to Bernard in Atlanta, Georgia. Bernard, you're on here.
+It's beginning to change quickly, sir, and there aren't many doubters anymore. I appreciate the call. Thank you very much. Your prediction, by the way, was one o six? Let's go east to Bernard in Atlanta, Georgia. Bernard, you're on the air.
 
 [02:29:22] Caller 55 (Bernard):  
 Yes. Hey, Art. How you doing?
 
-[02:29:24] Art Bell:  
-Just fine.
+[02:29:23] Art Bell:  
+Hi. Just fine.
 
 [02:29:25] Caller 55 (Bernard):  
 I believe Delta and U.S. Air will merge this year.
@@ -2496,7 +2508,7 @@ Yeah, in San Francisco Bay Area.
 Oh Boy.
 
 [02:33:57] Caller 57 (Rusty):  
-I hope I'm wrong on that. Yeah, but I the one.
+I hope I'm wrong on that. Yeah, but I- the- one of the situations-
 
 [02:34:02] Art Bell:  
 Would it be? Do you feel like it would be a terrorist action? In other words, it's not another country launching on us, is it?

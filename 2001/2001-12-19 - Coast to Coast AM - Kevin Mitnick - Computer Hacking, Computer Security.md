@@ -689,10 +689,16 @@ I've been considering your potential. I mean, if you began this at sixteen, you'
 Yeah, but what I'm doing, you know, these days, I'm taking my background, my knowledge and experience, and I'm using it to help people protect themselves against the people that want to intrude on their computer systems. So it's and it's really the same challenge. So what I'm doing in today's world is I'm taking a negative and making it into a positive.
 
 [01:08:46] Art Bell:  
-Well, look, I'll tell you something. A lot of criminals could be cops, and a lot of cops could be criminals. It's a really thin blue line, indeed. It just depends on which way you go, and you know, some cops have sort of violent tendencies. That's why they're in the work they're in because they like the adrenaline rush, they like the chase, they like all of it, and that's not all that different in some ways than the criminal mind. I mean, there is obviously a difference, but it's just which path you went down. You went down the other one. You spent five years in prison, and I actually
+Well, look, I'll tell you something. A lot of criminals could be cops, and a lot of cops could be criminals. It's a really thin blue line, indeed. It just depends on which way you go, and you know, some cops have sort of violent tendencies. That's why they're in the work they're in because they like the adrenaline rush, they like the chase, they like all of it, and that's not all that different in some ways than the criminal mind. I mean, there is obviously a difference, but it's just which path you went down. You went down the other one. You spent five years in prison, and I understand-
 
-[01:09:18] Kevin Mitnick:  
-I spent four and a half years as a pretrial detainee.
+[01:09:17] Kevin Mitnick:  
+Well, actually, I spent four and a half years
+
+[01:09:19] Art Bell:  
+Four and-
+
+[01:09:19] Kevin Mitnick:  
+As a pretrial detainee.
 
 [01:09:21] Art Bell:  
 Okay, well that's I want to ask about this ridiculous solitary confinement. They had you in solitary confinement now for your crime. That wouldn't, on the face of it, seem justified. But why were you in solitary?
@@ -1280,7 +1286,7 @@ Can't let the fingers do the walking, as they say.
 You couldn't really tell somebody else I mean you might be able to tell them to visit a website but you couldn't instruct them in any ways of doing anything that
 
 [01:57:21] Kevin Mitnick:  
-No, no, that I can't use. Obviously, there's a condition of supervised release that prevents me from using people as a proxy
+No, no, that I can't use. It would- Obviously, there's a condition of supervised release that prevents me from using people as a proxy
 
 [01:57:30] Art Bell:  
 Yeah.

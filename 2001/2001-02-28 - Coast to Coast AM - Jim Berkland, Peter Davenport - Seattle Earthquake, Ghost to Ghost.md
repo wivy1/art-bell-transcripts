@@ -110,7 +110,7 @@ Well, I was running from the windows when that hit. I hit the power button on my
 Is that a reasonable assumption, Jim?
 
 [00:06:39] Jim Berkland:  
-Very good. That's how the original seismograph by the Chinese a couple thousand years ago was devised. Lion's heads, dragon heads with a little ball, and then they would drop off in a little pot. And whichever pots would have the ball in them, they'd know the direction was the opposite.
+Very, very good. And that's how the original seismograph by the Chinese a couple thousand years ago was devised. Lion's heads, dragon heads with a little ball, and then they would drop off in a little pot. And whichever pots would have the ball in them, they'd know the direction was the opposite.
 
 [00:06:56] Art Bell:  
 There we go, Peter. Dead on.

@@ -1299,7 +1299,13 @@ Now in June the ship had sea trials which were very successful because the inten
 All right, that's a good place to hold it. Then we're now at the bottom of the hour, and when we come back, we'll pick up with the full-scale test. All right, stay right there, Al Bielek, and he is our guest from Atlanta, Georgia. You're listening to the CBC Radio Network from the High Desert and the Great American Southwest. I'm Art Bell. Stay right there.
 
 [01:36:09] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Good morning. Now once again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+
+[01:36:16] Art Bell:  
+Good morning, everybody.
+
+[01:36:16] Ross Mitchell:  
+Now once again, here's Art.
 
 [01:36:18] Art Bell:  
 Thank you. I'm so sorry to interrupt you, Ross. That's Ross Mitchell of KOH. My guest, my guest is Al Bielek from the Philadelphia Experiment, and just when we got to a critical moment on the on a discussion of the experiment, just as apparently he was saying, and then the battleship, we lost everything, picked it back up again, and now once again out to Atlanta, Georgia, and I wonder if they got us. I wonder if somebody was listening and said, "We don't want that story out." Click. It sure felt that way, and this is the way people begin to believe in conspiracies, don't you know? Al Bielek, are you there?

@@ -1041,7 +1041,7 @@ Gone away. Now.
 Precisely.
 
 [01:32:50] Art Bell:  
-Now, I would like to be optimistic, but there is always the possibility that we don't adapt and we become one of the countless gazillion species that has come.
+Now, I would like to be optimistic, but there is always the possibility that we don't adapt and we become one of the countless gazillion species that has come and gone.
 
 [01:33:00] Gregg Braden:  
 I agree 100%, Art. I certainly agree with that. What I believe is that some will choose to adapt and some will not, and though and we're seeing that happen now, as we have a precedent for it already. We have individuals who've chosen to enable the immune systems of their bodies to the point where AIDS is no longer. We will never-

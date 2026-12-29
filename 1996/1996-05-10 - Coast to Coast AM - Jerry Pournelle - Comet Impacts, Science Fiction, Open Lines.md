@@ -893,7 +893,13 @@ I'm afraid I'm not. I am what you would call a hard science writer, and I spend 
 Sure. Okay. Thanks. And, Art, congratulations on being number one, pal.
 
 [01:05:42] Art Bell:  
-Oh, thank you, my friend. All right. Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the paranormal aspect. Although I look into that as well.
+Oh, thank you, my friend.
+
+[01:05:44] Caller 3 (Andy):  
+All right.
+
+[01:05:44] Art Bell:  
+Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the paranormal aspect. Although I look into that as well.
 
 [01:05:59] Jerry Pournelle:  
 Yeah, and you know, for instance, my friend Tim Powers has this new book out, Expiration Date, in which the basically the ghost of Thomas Edison is imprisoned in a vial and is allowed to get loose. Now, I don't write that sort of thing, but Powers does it splendidly.
@@ -3701,7 +3707,13 @@ Okay, first of all, let's think about Roswell and what your reporter suggested, 
 That's true.
 
 [03:11:51] Caller 51:  
-Okay, then you take the images of the people that they say, you know, they... You have these abduction types. Yes. Okay. No. If you were from the future, and you were not human, but you were a machine intelligence or a superhuman machine intelligence, and you wanted to manipulate now time to accelerate your existence, because space is a very big place, and they've learned from us that I want mine now, and everybody gets theirs later. They've learned from us because we've taught them. We are ATM machines, are computers, are communication networks.
+Okay, then you take the images of the people that they say, you know, they... You have these abduction types.
+
+[03:12:03] Art Bell:  
+Yes.
+
+[03:12:04] Caller 51:  
+Okay. No. If you were from the future, and you were not human, but you were a machine intelligence or a superhuman machine intelligence, and you wanted to manipulate now time to accelerate your existence, because space is a very big place, and they've learned from us that I want mine now, and everybody gets theirs later. They've learned from us because we've taught them. We are ATM machines, are computers, are communication networks.
 
 [03:12:47] Art Bell:  
 Well, that's all true, sir. I suppose an alien might, unfortunately, come down in the middle of the night in a city, wander around a little bit, come to an ATM machine, and conclude that that ATM machine is, in fact, the life such as it is on this planet. It's a horrible thought, isn't it? I mean, some of the ATM machines talk to you. West of the Rockies, you're on the air. Hi.
@@ -3836,10 +3848,22 @@ All right.
 I'd probably just
 
 [03:16:33] Art Bell:  
-Famous last words. Remember that. "What, me worry?" Huh? I said famous last words. "What, me worry?"
+Famous last words. Remember that. "What, me worry?"
+
+[03:16:36] Caller 53 (Greg):  
+Huh?
+
+[03:16:37] Art Bell:  
+I said famous last words. "What, me worry?"
 
 [03:16:39] Caller 53 (Greg):  
-Yeah, that's right. Mm-hmm. Okay. Thanks.
+Yeah, that's right.
+
+[03:16:40] Art Bell:  
+Mm-hmm.
+
+[03:16:41] Caller 53 (Greg):  
+Okay. Thanks.
 
 [03:16:42] Art Bell:  
 All right. Take care. West of the Rockies, you're on the air.

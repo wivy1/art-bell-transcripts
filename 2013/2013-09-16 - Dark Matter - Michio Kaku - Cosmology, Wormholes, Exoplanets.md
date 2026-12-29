@@ -1124,7 +1124,13 @@ But apparently, NASA will bypass the moon. The Chinese will be on the moon aroun
 Well, I would say that ultimately it would be to our advantage on Earth to begin to place humans, wouldn't it, on other planets? Difficult as it may be, just in case.
 
 [02:13:00] Michio Kaku:  
-Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, 6 miles across, can wipe out all life as we know it. Yes. And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is one possibility. And
+Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, 6 miles across, can wipe out all life as we know it.
+
+[02:13:19] Art Bell:  
+Yes.
+
+[02:13:19] Michio Kaku:  
+And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is one possibility. And
 
 [02:13:37] Art Bell:  
 Well, they're always talking about you know. Yesterday we had this close call with an asteroid.
@@ -2012,7 +2018,13 @@ I called Sirius about five times today to make sure you were premiering tonight.
 They took care of you, okay?
 
 [03:19:47] Caller 18:  
-They did. They did. Yeah. Well, yesterday they told me you were going to be on at 6:15. They told me 9:15. Really? It was a little crazy, but I finally got somebody who understood who Art Bell was.
+They did. They did. Yeah. Well, yesterday they told me you were going to be on at 6:15. They told me 9:15.
+
+[03:19:54] Art Bell:  
+Really?
+
+[03:19:54] Caller 18:  
+It was a little crazy, but I finally got somebody who understood who Art Bell was.
 
 [03:20:01] Art Bell:  
 My goodness! And you know, in what time zone in the world do I come on at 6:15 or 9:15? It's always it's going to be on the hour.

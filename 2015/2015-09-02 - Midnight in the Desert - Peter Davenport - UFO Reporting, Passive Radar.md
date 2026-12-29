@@ -383,7 +383,13 @@ I called the UPI office in Seattle. I didn't realize it at the time, but that wa
 Right?
 
 [00:51:23] Peter Davenport:  
-So that was the breaking news on the 14th of March, 1997. But to give our listeners some idea of some of the things they may not be aware of, at about 8:35 p.m., and they can see the slide on your website. I shared it with Heather, and I think she's posted it. It shows an artist's rendition of what that chevron-shaped object looked like that passed over Camelback Mountain at about 8:35 p.m. To give people some idea of how dramatic the Phoenix Lights event was, that object is not less than 7.4 statute miles from tip to tip. Wow! And if people who are familiar with trigonometry would like to calculate it, it was not less than 8,000 feet above ground level, and it subtended an arc of 135 degrees, estimated.
+So that was the breaking news on the 14th of March, 1997. But to give our listeners some idea of some of the things they may not be aware of, at about 8:35 p.m., and they can see the slide on your website. I shared it with Heather, and I think she's posted it. It shows an artist's rendition of what that chevron-shaped object looked like that passed over Camelback Mountain at about 8:35 p.m. To give people some idea of how dramatic the Phoenix Lights event was, that object is not less than 7.4 statute miles from tip to tip.
+
+[00:52:09] Art Bell:  
+Wow!
+
+[00:52:09] Peter Davenport:  
+And if people who are familiar with trigonometry would like to calculate it, it was not less than 8,000 feet above ground level, and it subtended an arc of 135 degrees, estimated.
 
 [00:52:25] Art Bell:  
 All right. Well, here is what a critic might say: that these were separated objects that were viewed as a single object. I understand a lot of eyewitnesses would go nuts when they hear that, but that that would be the criticism they'd level at this.

@@ -156,10 +156,40 @@ Were you moving?
 Oh no, I wasn't moving. Now I mean, you got to realize that I was not breathing for 28 minutes.
 
 [00:18:36] Art Bell:  
-You stopped breathing for 28 minutes. Yeah. long before 28 minutes should have expired. You should have undergone brain death.
+You stopped breathing for 28 minutes.
+
+[00:18:39] Dannion Brinkley:  
+Yeah. Yeah.
+
+[00:18:42] Art Bell:  
+Long before 28 minutes should have expired. You should have undergone brain death.
 
 [00:18:48] Dannion Brinkley:  
-Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage. That's right. But you know, I'll accept that. You know, that might be part of my problem. But I've looked at that. But I think after 28 minutes, at best, you ought to be a mindless vegetable. But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like 80 years ago. Was there resuscitating people in hospitals now that have been I know dead for three hours? I know. So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospice, I die with people.
+Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage.
+
+[00:18:57] Art Bell:  
+That's right.
+
+[00:18:58] Dannion Brinkley:  
+But you know, I'll accept that. You know, that might be part of my problem. But I've looked at that.
+
+[00:19:04] Art Bell:  
+But I think after 28 minutes, at best, you ought to be a mindless vegetable.
+
+[00:19:10] Dannion Brinkley:  
+But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like 80 years ago. Was there resuscitating people in hospitals now that have been
+
+[00:19:28] Art Bell:  
+I know.
+
+[00:19:28] Dannion Brinkley:  
+dead for three hours?
+
+[00:19:30] Art Bell:  
+I know.
+
+[00:19:30] Dannion Brinkley:  
+So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospice, I die with people.
 
 [00:19:56] Art Bell:  
 Yeah. All right, I don't want to interrupt your story. A gray place, and you see your wife trying to coming to you.

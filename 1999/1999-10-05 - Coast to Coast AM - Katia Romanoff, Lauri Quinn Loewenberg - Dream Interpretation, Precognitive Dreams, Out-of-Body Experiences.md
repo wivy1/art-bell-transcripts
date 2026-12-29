@@ -2420,7 +2420,13 @@ Called lucid dreaming.
 Correct. Now the reason I said this was for you too, Art, was as at 13, I had an experience where I believe that I may have been an abductee. I have no idea. But after that had happened, this instance, I have never been able to do that since. But I've always felt that I could get back to that, and I don't know how.
 
 [02:45:29] Art Bell:  
-All right. Go ahead. All right. Let's ask the following question, ladies. I have interviewed over the years many people who claim to be abductees, to have been taken by aliens or the military or various sorts of nefarious beings.
+All right.
+
+[02:45:30] Caller 13:  
+Go ahead.
+
+[02:45:31] Art Bell:  
+All right. Let's ask the following question, ladies. I have interviewed over the years many people who claim to be abductees, to have been taken by aliens or the military or various sorts of nefarious beings.
 
 [02:45:47] Katia Romanoff:  
 Right.

@@ -161,10 +161,16 @@ Well, perhaps I'm not really one to subscribe to a conspiracy theory, and I do h
 Well, consider this though: if there was life on Mars, and it was extinguished by whatever means and in whatever way. Then, what can happen to Mars? Perhaps NASA is considering what impact that would have on-oh, I don't know-on all kinds of things, on religion, on-I don't know. Look at ourselves. The fact that it might even happen to planet Earth-I mean, just it would have a big impact.
 
 [00:17:43] Charles Shults III:  
-Well, that's true, and I'll take both of those points and case and go through them. Number one, one of the reasons that we know that it's very unlikely that sort of event would happen here on Earth is because Earth has a very stable biosphere and a large gravity well and plenty of atmosphere, whereas Mars lost its atmosphere to solar wind eroding it in its low gravitational field, and so we can learn a lot from it. It's not something that we can say, "Gee, we can stop our atmosphere from going away this way," because Mars is really a very different case in that particular point. But as far as religious implications, I know a lot of people are going to be very upset about the information once it strikes home to them, and that's because many people have a very narrow view of their religion.
+Well, that's true, and I'll take both of those points and case and go through them. Number one, one of the reasons that we know that it's very unlikely that sort of event would happen here on Earth is because Earth has a very stable biosphere and a large gravity well and plenty of atmosphere, whereas Mars lost its atmosphere to solar wind eroding it in its low gravitational field, and so we can learn a lot from it. It's not something that we can say, "Gee, we can stop our atmosphere from going away this way," because Mars is really a very different case in that particular point. But as far as religious implications, I know a lot of people are going to be very upset about the information once it strikes home to them, and that's because many people have a very narrow view of their religion. For instance-
 
 [00:18:24] Art Bell:  
-It comes from reading Genesis. I mean, Genesis is quite literal about how it all happened, and it didn't say a darn word about Mars.
+It comes from reading Genesis. I mean-
+
+[00:18:26] Charles Shults III:  
+Well-
+
+[00:18:26] Art Bell:  
+Genesis is quite literal about how it all happened, and it didn't say a darn word about Mars.
 
 [00:18:31] Charles Shults III:  
 Well, that's true, but you have to understand that a lot of people think of God as creating just the Earth and just life on it. But to me, that would be a very limited view of a God. For me, a God would be capable of creating billions of planets with life.
@@ -560,10 +566,16 @@ There are also theories. I'm sorry to interrupt, about lightning. Since you ment
 Right. Well, there's a very simple device that people can make called a charge mill, and it's basically a very lightweight static motor, and it runs on static electricity. And you run a wire up into a tree or up on a pole, and the voltage difference between the wire up in the air and the ground itself caused a little static mill or voltage mill to run, and it's an interesting demonstration device that sometimes physics classes build. But another thing that I've noticed is that if you work around a lot of tall towers, you often will have those towers on insulated pads, and they will run a ground wire, or they'll say when you step on this tower or when you climb it, don't touch the ground and the tower simultaneously. You need to leap over to it, and that's because of that voltage potential that builds up on those things. And so there are a number of very simple effects that can cause a voltage to build up.
 
 [00:57:38] Art Bell:  
-Well, I realize it's fairly low current, but it's enough to knock me on my butt.
+Well-
+
+[00:57:38] Charles Shults III:  
+So the most prevalent-
+
+[00:57:39] Art Bell:  
+I realize it's fairly low current, but it's enough to knock me on my butt. And so-
 
 [00:57:44] Charles Shults III:  
-And so there's a way around that.
+Well, there's a way around that.
 
 [00:57:46] Art Bell:  
 I know there is, and I've already found it. Thank you. I protect my equipment. No problem there. What I was, where I was going, was somewhere different. This is the kind of thing that Tesla was working on and was rumored to have been working on. And I wonder if there's any, whether you think there's any possibility that there is a source, some sort of ultimate source, if we figure out how to tap it properly, of power available to us. I mean, power is getting to be a pretty important thing in the world these days.

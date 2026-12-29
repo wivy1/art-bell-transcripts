@@ -350,7 +350,13 @@ Didn't you? Didn't you try to? Then we tried to bust Saddam Hussein. The-
 No, no, I understand. To break a vein in his head? Yeah. No, we did not, sir. We discussed the possibility, and everybody said it would be wrong. So we didn't do it. That's the way that worked out. There was a suggestion during that war that he's such a bad guy that why don't we all concentrate on, you know, just one little vein going, and that would be it, right? But it was decided against. East of the Rockies, you don't have a lot of time, but you're on the air. Hello.
 
 [00:40:34] Caller 6:  
-Well, a pleasant, good evening from Oklahoma. Yes, sir. I'll be real quick. A few years ago, you had Richard C. Hoagland on, and
+Well, a pleasant, good evening from Oklahoma.
+
+[00:40:36] Art Bell:  
+Yes, sir.
+
+[00:40:36] Caller 6:  
+I'll be real quick. A few years ago, you had Richard Hoagland on, and
 
 [00:40:43] Art Bell:  
 He'll be on next week, by the way.

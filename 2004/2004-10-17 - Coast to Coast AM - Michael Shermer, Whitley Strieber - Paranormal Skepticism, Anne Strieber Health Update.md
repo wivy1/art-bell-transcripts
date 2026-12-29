@@ -425,7 +425,7 @@ Yes, and I wanted to mention that. You know, I do think there's a reason not to 
 Listen, I'm sorry, I can tell you right. Hold it, I can tell you right now. In the Review-Journal, which is the Las Vegas newspaper. Yes. It quoted Kerry as saying definitively, "No wiggle room. If he's elected president, there will be no dump site at Yucca Mountain." Period. He made that absolute statement. Okay. This, we're in a swing state here in Nevada, right? And so that means a lot. We'll see how much it means shortly.
 
 [00:36:18] Caller 9:  
-And, Art, I wanted to ask you, isn't that site about 75 miles by the crow flies from where you are?
+And, Art, I wanted to ask you, isn't that site about 75 miles by the- as the crow flies from where you are?
 
 [00:36:24] Art Bell:  
 Oh, probably about that. Yeah.
@@ -1354,10 +1354,22 @@ I'm telling you, I am crashed. I just wanted to come on to just thank everyone w
 That's right.
 
 [01:34:01] Whitley Strieber:  
-I think it helped, and I want, I would humbly request that you do it again for her to get full recovery, because we could get that done,
+I think it helped, and I want, I would humbly request that you do it again for her to get full recovery, because we could get that-
 
 [01:34:14] Art Bell:  
-Done. Thank you, Whitley. Take care. Go get some sleep. We'll look forward to a report shortly. Thank you so much. Good night. Good night, my friend. Oh, there's Whitley Strieber. All right. So this is going to launch a pretty good discussion, actually, a really good one. Doctor Shermer, welcome back.
+Done. Done.
+
+[01:34:15] Whitley Strieber:  
+Thank you.
+
+[01:34:16] Art Bell:  
+Whitley, Take care. Go get some sleep. We'll look forward to a report shortly. Thank you so much. Good night.
+
+[01:34:21] Whitley Strieber:  
+Bye.
+
+[01:34:21] Art Bell:  
+Good night, my friend. Oh, there's Whitley Strieber. All right. All right. So this is going to launch a pretty good discussion, actually, a really good one. Doctor Shermer, welcome back.
 
 [01:34:35] Michael Shermer:  
 Hey,

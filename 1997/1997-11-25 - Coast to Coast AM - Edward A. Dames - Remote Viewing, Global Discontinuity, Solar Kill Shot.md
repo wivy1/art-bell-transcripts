@@ -626,7 +626,13 @@ No, I would not.
 No. No. Even if you knew your plant was going to grow to be twice as big?
 
 [00:40:42] Caller 8 (Mary):  
-No, no. That's against Mother Nature. That's the way I look at it. Yeah. But anyway, I don't know. It just seems like nobody's really talking about the, you know, the nuclear events that have been going on, and with all the diseases that are forming and.
+No, no. That's against Mother Nature. That's the way I look at it.
+
+[00:40:48] Art Bell:  
+Yeah.
+
+[00:40:49] Caller 8 (Mary):  
+But anyway, I don't know. It just seems like nobody's really talking about the, you know, the nuclear events that have been going on, and with all the diseases that are forming and.
 
 [00:41:02] Art Bell:  
 I talk. I talk about it all the time.
@@ -842,7 +848,13 @@ It was a shell game type of thing because these were targets that knew we were a
 Actually, in their mind. Yep. We've talked about this before. That is, remote viewing, remote sensing. Some people call it. Princeton has done a lot of research. They call it remote sensing, but they absolutely believe it is a valid discipline. And I have asked experts who did the work at Princeton, and I will ask you again: Is it possible to remotely not just sense or view, but influence? In other words, to actually cause somebody to imagine they're having an idea, or to affect their behavior or thinking in any way?
 
 [01:08:41] Edward A. Dames:  
-I was up at Princeton about three or four months ago, and they're about 15 years behind in the remote perceiving or remote viewing arena. But you know, they're the world's leaders in terms of psychokinesis work. Oh yes, in terms of mind over matter, man-machine interfaces, they have statistically validated the existence of that phenomenon. In terms of influencing another human being, no, we were not able to achieve that in the military. We put a lot of resources into it, not as much as remote viewing, but some resources, and it was not a doable thing. However, it can be done with equipment. Can be done electromagnetically.
+I was up at Princeton about three or four months ago, and they're about 15 years behind in the remote perceiving or remote viewing arena. But you know, they're the world's leaders in terms of psychokinesis work.
+
+[01:08:53] Art Bell:  
+Oh yes.
+
+[01:08:54] Edward A. Dames:  
+In terms of mind over matter, man-machine interfaces, they have statistically validated the existence of that phenomenon. In terms of influencing another human being, no, we were not able to achieve that in the military. We put a lot of resources into it, not as much as remote viewing, but some resources, and it was not a doable thing. However, it can be done with equipment. Can be done electromagnetically.
 
 [01:09:23] Art Bell:  
 All right. Right now we're having a big go round, as you well know, with Iraq again. Looks like I'm making a prediction that in 7 to 10 days we will we're actually going to be back at war. I think that the Iraqis are not going to allow these 60 plus sites to be looked at. We're going to intentionally provoke a confrontation by going straight to those sites, and the we're going to then get kicked out again, or we're going to leave, and then the bombs will fall once again on Iraq. Now, the late news tonight is that that by William Cohen, our defense secretary, Saddam Hussein has been able to get together enough chemical and biological stuff to kill every man, woman, and child on the entire face of the earth. Now, it seems to me the location of that stuff would be a good target for you.
@@ -890,7 +902,13 @@ Yeah, but once you expose it to the sun, it's gone. Now, if you if it's undernea
 Well, the other you could locate or you could locate for us Saddam Hussein. Now I know that we say that we don't kill heads of foreign states, but we want to kill him.
 
 [01:12:53] Edward A. Dames:  
-I know that we might want to do that. The problem with this man is that he's very shrewd. Oh yes, and he has children travel around with him. So we're not a totalitarian dictatorship. We don't drop bombs on children.
+I know that we might want to do that. The problem with this man is that he's very shrewd.
+
+[01:12:59] Art Bell:  
+Oh yes.
+
+[01:12:59] Edward A. Dames:  
+And he has children travel around with him. So we're not a totalitarian dictatorship. We don't drop bombs on children.
 
 [01:13:09] Art Bell:  
 Well, as a matter of fact, he's got women and children now at all these sensitive locations.
@@ -956,10 +974,16 @@ Or the Israelis gave them the antidote. Usually, when you develop a biological w
 Or it might bite you in the butt.
 
 [01:16:40] Edward A. Dames:  
-It might bite you very hard. You know, you need a counter for even chemical weapons too, as you know. In this case, it was a bacterial toxin. Now we traced back the source of the bacterial toxin. Once we identified the toxin as bacterial, we wanted to see the source, and what we did was sketch a location that was within Israel proper where these bacterial toxins were being in vats grown. That's grown and produced and weaponized, which means that Israel essentially has an offensive biological warfare program. But so what? No surprise there.
+It might bite you very hard. You know, you need a counter for even chemical weapons too, as you know. In this case, it was a bacterial toxin. Now we traced back the source of the bacterial toxin. Once we identified the toxin as bacterial, we wanted to see the source, and what we did was sketch a location that was within Israel proper where these bacterial toxins were being in vats grown. That's grown and produced and weaponized, which means that Israel essentially has an offensive biological warfare program. But so what?
 
-[01:17:26] Art Bell:  
-Not really. I think I heard earlier that sixty countries now are working on the poor man's or have rather the poor man's atomic bomb. Yeah. And so I kind of wonder what lies ahead. I mean, maybe I've suddenly just hit on the discontinuity. But I might as well go ahead and ask what lies ahead in this arena. It seems to me we have there's every chance we could do away with ourselves very easily with something like this.
+[01:17:24] Art Bell:  
+No surprise there.
+
+[01:17:26] Edward A. Dames:  
+Not really.
+
+[01:17:27] Art Bell:  
+I think I heard earlier that sixty countries now are working on the poor man's or have rather the poor man's atomic bomb. Yeah. And so I kind of wonder what lies ahead. I mean, maybe I've suddenly just hit on the discontinuity. But I might as well go ahead and ask what lies ahead in this arena. It seems to me we have there's every chance we could do away with ourselves very easily with something like this.
 
 [01:17:56] Edward A. Dames:  
 Well, I could say a number of things about that. Starting when you make a new organism, it isn't. Remember, it's alien. It's on alien turf. The moment you aerosolize it and disperse it, so it's in an alien environment. If it is very viable, then it's still. If it's a bi biological weapon, it's still susceptible to a lot of problems. Sunlight, for instance, will denature a biological weapon many times, or being exposed to sunlight for more than about 30 minutes or so, depending upon the nature of the weapon. However, if it's a spore, that may not be the case. So we can go on and on about this. The key is, and most civilians don't recognize this: the weaponization, the of a biological weapon is very, very difficult. It is a science. It is not an art. It's a science. It takes a lot of work and a lot of knowledge. That knowledge is out there, but not with sixty countries. About thirty.
@@ -1256,7 +1280,13 @@ We have to remake ourselves some other way.
 So that, but that's happening. I mean, the big story came out that they were the sperm counts were drastically being reduced. Then another study came out and said study one was baloney, and they're as they always were. And now a third study says it's even worse than we thought.
 
 [01:39:42] Edward A. Dames:  
-Yes, and as we mentioned last year, our bovine AIDS finally is rearing its ugly head, and babies will begin dying of diseases, and diseases will result in a global economic collapse in spring or early summer, at the latest. Really? '98. Yes, and we mentioned that too. That was that that was one of the big hallmarks of '98.
+Yes, and as we mentioned last year, our bovine AIDS finally is rearing its ugly head, and babies will begin dying of diseases, and diseases will result in a global economic collapse in spring or early summer, at the latest.
+
+[01:39:58] Art Bell:  
+Really?
+
+[01:39:58] Edward A. Dames:  
+'98. Yes, and we mentioned that too. That was that that was one of the big hallmarks of '98.
 
 [01:40:05] Art Bell:  
 Will Asia have anything to do with this? I mean, what's been going on recently in Asia is astounding. We all thought the Japanese economy was so sound, even too sound, Russ, and yet banks are collapsing, financial institutions are in trouble, stock markets in Asia are plummeting, and most of Asia-it's kind of like dominoes-is in big financial trouble. And we're talking about an IMF, International Monetary Fund bailout of Asia.
@@ -1970,7 +2000,13 @@ Ed, can you comment at all on the quality or apparent quality of life of the sur
 It's pretty grim for a while, and what we a while may be up to two years before something very special happens.
 
 [02:43:04] Art Bell:  
-So, see that goes back to my comment about whether there would. I mean, how do you answer that? Obviously, I guess you want to be a survivor, but you probably wouldn't want to be around under such a condition. Absolutely. And I haven't really decided whether I'd want to be one of those, or which I'd be. I'd probably head for a cave. I mean, am I kidding? I probably would. I don't know that for sure.
+So, see that goes back to my comment about whether there would. I mean, how do you answer that? Obviously, I guess you want to be a survivor, but you probably wouldn't want to be around under such a condition.
+
+[02:43:17] Edward A. Dames:  
+Absolutely.
+
+[02:43:20] Art Bell:  
+And I haven't really decided whether I'd want to be one of those, or which I'd be. I'd probably head for a cave. I mean, am I kidding? I probably would. I don't know that for sure.
 
 [02:43:29] Edward A. Dames:  
 Actually, mean the will to survive is pretty high. I think if it were not for Project Starman, I would probably just live this last year. If our data is correct in terms of temporarily term, I die the party down for this last year and check out. Run the old
@@ -2033,7 +2069,19 @@ Now, now, I'm a very spiritual man, and Christ is a very powerful figure in my m
 Okay, first-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:51:51] Caller 17 (Michelle):  
-Hi, my name is Michelle. I'm calling from Portland, Oregon. I'm Michelle. Hi. Basically, just wanted to thank you for disseminating one the news that doesn't make the news. Listen to you all over here in Portland. I tell all my friends, and even my mom listens to you religiously. It's great. I have a question for Ed. Sure. I was wondering if he could elaborate on the beginning of technical remote viewing, how it started, and what was the process for screening students, and how young were they, and what happened to some of those students if they were interested.
+Hi, my name is Michelle. I'm calling from Portland, Oregon.
+
+[02:51:54] Art Bell:  
+Hi, Michelle.
+
+[02:51:55] Caller 17 (Michelle):  
+Hi. Basically, just wanted to thank you for disseminating one the news that doesn't make the news. Listen to you all over here in Portland. I tell all my friends, and even my mom listens to you religiously. It's great. I have a question for Ed.
+
+[02:52:08] Edward A. Dames:  
+Shoot.
+
+[02:52:08] Caller 17 (Michelle):  
+I was wondering if he could elaborate on the beginning of technical remote viewing, how it started, and what was the process for screening students, and how young were they, and what happened to some of those students if they were interested.
 
 [02:52:21] Art Bell:  
 Talk about the beginnings of it in the military, of course. Do you want to elaborate on that? And the interesting question there for me was the students that didn't work out.
@@ -2537,16 +2585,28 @@ D-E-E.
 Oh, Dee. Okay. Like Sandra Dee.
 
 [03:21:37] Caller 28 (Dee):  
-Well, yeah. All right. I have a question for Ed Dames. Sure. I know it wouldn't be safe in California for all this kind of stuff. Would it? Would a person be safer being in South Dakota?
+Well, yeah.
 
-[03:21:55] Art Bell:  
+[03:21:39] Art Bell:  
+All right.
+
+[03:21:40] Caller 28 (Dee):  
+I have a question for Ed Dames.
+
+[03:21:43] Edward A. Dames:  
+Shoot.
+
+[03:21:43] Caller 28 (Dee):  
+I know it wouldn't be safe in California for all this kind of stuff. Would it? Would a person be safer being in South Dakota?
+
+[03:21:56] Edward A. Dames:  
 Yes.
 
 [03:21:57] Caller 28 (Dee):  
 Okay.
 
 [03:21:57] Art Bell:  
-Well, now wait a minute. Now, why? Because you were talking at about sea level.
+Well, now wait a minute. Now, why? Because you were talking, Ed, about sea level.
 
 [03:22:01] Edward A. Dames:  
 I'm talking about South Dakota. There's a lot of these places that are not that high in South Dakota, and also, for predominantly, for when you do have survivors, it's going to be a Mad Max scenario for the most part, and you don't want to be probably, especially in Southern California, during you know during that era. South Dakota, especially with a community of survivors, you know, you'd be in a whole lot better shape.

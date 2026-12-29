@@ -365,10 +365,10 @@ All right, Professor, hold tight right there. We'll come back to my Ohio example
 Well, you know, there's a lot of truth in that. Yeah, part of it is because you know I have a habit of trying not to make predictions if I'm not, you know, it's scientific approach. For you don't say what you can't prove. But I think your description of what the post-war scenario is like is accurate. And I mean, I think it would be a nightmare. It would be really cold, and it wouldn't just be for a year. It would be like 10 years without summer. Almost, you know, it'd be colder than it's been in the last 1,000 years.
 
 [00:48:22] Art Bell:  
-And now, this is only India and Pakistan,
+And now, this is only India and Pakistan, right?
 
 [00:48:26] Steven Starr:  
-Right? Right, and that 100 atomic bombs that were detonated in that war have about, well, maybe even less than 1% of the explosive power of the weapons that the United States and Russia have.
+Right, and that 100 atomic bombs that were detonated in that war have about, well, maybe even less than 1% of the explosive power of the weapons that the United States and Russia have.
 
 [00:48:37] Art Bell:  
 I know,
@@ -716,7 +716,13 @@ Like there'd be fifty or sixty plants that could melt down just from one bomb.
 Might be academic because at that point we would consider that to be an act of war, and we would be in a nuclear conflict almost instantly, wouldn't we?
 
 [01:26:56] Steven Starr:  
-I guess so. You know, there's. I assume that with a weapon like that, they could track it, you know. Oh yes. But there's, you just as an aside too, I'd like to point out to your listeners that a huge solar flare like the one they had in 1849, I think, was at Carrington.
+I guess so. You know, there's. I assume that with a weapon like that, they could track it, you know.
+
+[01:27:03] Art Bell:  
+Oh yes.
+
+[01:27:03] Steven Starr:  
+But there's, you just as an aside too, I'd like to point out to your listeners that a huge solar flare like the one they had in 1849, I think, was at Carrington.
 
 [01:27:15] Art Bell:  
 Carrington event,

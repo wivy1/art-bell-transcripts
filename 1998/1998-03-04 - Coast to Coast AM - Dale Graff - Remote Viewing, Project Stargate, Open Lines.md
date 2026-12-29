@@ -629,7 +629,7 @@ If one saw The Andromeda Strain, one has some idea of the testing facility that 
 Ah.
 
 [00:40:35] Caller 7 (Diogenes):  
-What you were not told with regard to the death of those sheep was is that they died of a strain of botulism, which had become capable of being spread by an aerosol. Since that time, we have had the introduction of perhaps five or six what were common bacterium now become a fatal bacterium,
+What you were not told with regard to the death of those sheep was is that they died of a strain of botulism, which had become capable of being spread by an aerosol. Since that time, we have had the introduction of perhaps five or six what were common bacterium which have now become a fatal bacterium,
 
 [00:41:10] Art Bell:  
 Including this new flesh-eating,
@@ -788,7 +788,7 @@ Many of them, Dale, and I'm probably jumping way ahead here, and I am jumping wa
 Yes. Well, I don't really know how to comment on that. The only thing I can say is that whenever you do any work in this mental framework, you will be bumping into perhaps symbolic aspects. Carl Jung, one of my favorite psychologists would have terms like archetypes. These could be representative of something within the psyche, and I really am not sure if they at all represent anything beyond that. I'm not saying they don't.
 
 [00:57:49] Art Bell:  
-So it could be the person's own psyche, is what.
+So it could be the person's own psyche, is what you're saying.
 
 [00:57:52] Dale Graff:  
 Yeah, right. You know, I kind of see them almost as aspects of oneself.
@@ -3002,13 +3002,25 @@ Well, he was. I think he said he dropped acid 200 times or something.
 Oh, okay. Well, that could certainly weaken the neural connections and loosen up the picture making apparatus.
 
 [03:33:28] Art Bell:  
-Or to be fair, it could make neural connections that otherwise weren't made.
+Or to be fair, it could make neural connections that otherwise weren't made. I mean-
 
 [03:33:34] Dale Graff:  
-I mean, another way of doing it: we remove the inhibitors.
+Another way of doing it: we remove the inhibitors.
 
 [03:33:36] Art Bell:  
-Yeah. Who knows? Yeah. It's a pretty dark area, Dale. Sure is. It really has been a pleasure. Listen, everybody, the book is "Tracks in the Psychic Wilderness." Go to your bookstore, ask for it. The author is Dale Graff, and what a pleasure!
+Yeah. Who knows?
+
+[03:33:37] Dale Graff:  
+Yeah.
+
+[03:33:38] Art Bell:  
+It's a pretty dark area, Dale.
+
+[03:33:40] Dale Graff:  
+Sure is.
+
+[03:33:40] Art Bell:  
+It really has been a pleasure. Listen, everybody, the book is "Tracks in the Psychic Wilderness." Go to your bookstore, ask for it. The author is Dale Graff, and what a pleasure!
 
 [03:33:51] Dale Graff:  
 And the book can also be ordered through the web page and through Diana's Bookhouse on the web page too.

@@ -284,13 +284,19 @@ Well, late this afternoon, Lan Fleming, who is one of our you know members of FA
 Right.
 
 [00:23:15] Richard C. Hoagland:  
-In fact, we met many years ago. I went to Johnson, gave a briefing, and Lan is a very good independent researcher. Very sharp guy. Knows his images. Knows his stuff.
+In fact, we met many years ago. I went to Johnson, gave a briefing, and Lan is a very good independent researcher. Very sharp guy. Knows his images. Knows, knows, knows his stuff, all right?
 
 [00:23:24] Art Bell:  
-All right. Right.
+Right.
 
 [00:23:25] Richard C. Hoagland:  
-He sent an email to the webmaster of MGS at JPL, Mars Global Surveyor.
+He sent an email to the webmaster of MGS at JPL,
+
+[00:23:29] Art Bell:  
+Right.
+
+[00:23:29] Richard C. Hoagland:  
+Mars Global Surveyor.
 
 [00:23:30] Art Bell:  
 Right.

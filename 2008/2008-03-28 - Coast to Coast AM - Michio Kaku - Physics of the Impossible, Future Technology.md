@@ -121,10 +121,16 @@ And to you as well.
 Ah, with Dr. Kaku coming on, would you ask him if our whole universe became one large black hole, and from a universe beyond a distant region, another black hole would come in, either a regular matter or antimatter, and they would come together. What distinguishing thing would there be between the original Big Bang that we talk about?
 
 [00:23:35] Art Bell:  
-Okay, I will ask. Certainly, there would be a Big Bang. You would never hear it, but there would be a Big Bang, all right. And most of what we know would simply instantly cease to exist. I suppose we could speculate about, you know, exactly how big the bang would be, but that's probably all it would be, would be speculation. It would depend on the size of the black holes, and I don't know that we've ever actually measured the energy from two black holes colliding. Had that opportunity. Wildcard line. You are on the air. Good morning. Hello.
+Okay, I will ask. Certainly, there would be a Big Bang. You would never hear it, but there would be a Big Bang, all right. And most of what we know would simply instantly cease to exist. I suppose we could speculate about, you know, exactly how big the bang would be, but that's probably all it would be, would be speculation. It would depend on the size of the black holes, and I don't know that we've ever actually measured the energy from two black holes colliding. Had that opportunity. Wildcard line. You are on the air. Good morning.
 
-[00:24:09] Caller 3 (Phil):  
-Hello. Yes.
+[00:24:08] Caller 3 (Phil):  
+Hello.
+
+[00:24:09] Art Bell:  
+Hello.
+
+[00:24:10] Caller 3 (Phil):  
+Yes. Hi.
 
 [00:24:11] Art Bell:  
 Hi.

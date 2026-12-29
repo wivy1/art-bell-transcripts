@@ -1068,7 +1068,7 @@ I said, it's hearsay. Why are you reading the letter? Why don't you put the indi
 Answer is because number one, he firmly said later in the letter that was it. He's done. He doesn't want to die. Whatever time he's got left, he wants to spend it quietly with his family. I respect that. I could have brought him on that way, or probably tried to talk him into it. But believe me, he would have been recognized. And so, if his fear is real,
 
 [02:14:08] Peter Gersten:  
-But he's been identified already.
+But he's been identified already. It's all over.
 
 [02:14:11] Art Bell:  
 Well, I don't want it to be all over, and I don't want him named here.

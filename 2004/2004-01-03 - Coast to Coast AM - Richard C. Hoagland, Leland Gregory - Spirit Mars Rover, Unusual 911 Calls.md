@@ -197,10 +197,10 @@ What we're going to be looking for. Mars is red. We believe that Mars is red bec
 Well, to us earthlings, iron seems red, and iron seems connected.
 
 [00:12:05] Richard C. Hoagland:  
-When iron rusts, it gets red.
+When iron rusts, it gets red. Yes.
 
 [00:12:07] Art Bell:  
-Yes. Yeah.
+Yeah. Yeah.
 
 [00:12:08] Richard C. Hoagland:  
 Well, but the minor constituent should be nickel. This spacecraft, for the first time that any spacecraft we've sent there-the Vikings or Pathfinder-can measure the nickel content of the iron dust, the iron soil, the iron sands, and if it's a certain percentage, it will confirm our model of the exploded core of the planet that Mars used to orbit.
@@ -512,7 +512,13 @@ Well, I've got to admit, I really have a hard time with this duality thing. This
 Well, I grant you that, and I also have been a you know agreed with that. It's this evening I heard some things that made me question my own sanity, but it's hard to think that we'd be lied to that much. Nevertheless, there's certainly a lot going on that nobody's talking about. There, there has to be.
 
 [00:26:01] Art Bell:  
-I'm with you. It's thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in '45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello. Yes. Hello.
+I'm with you. It's thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in '45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello.
+
+[00:26:51] Caller 3:  
+Hello? Hello?
+
+[00:26:52] Art Bell:  
+Yes. Hello.
 
 [00:26:54] Caller 3:  
 Hello.
@@ -2120,7 +2126,13 @@ Where are we here?
 Okay, the next one it's track six. This took place in Maine, and it's a police stop. And you had mentioned sometimes how they get very irate. Well, this guy gets very irate. It's heavily censored.
 
 [01:27:59] Art Bell:  
-Oh, is it? Oh yeah. All right, number six.
+Oh, is it? All right.
+
+[01:28:00] Leland Gregory:  
+Oh yeah.
+
+[01:28:00] Art Bell:  
+All right, number six.
 
 [01:28:02] Unknown Speaker 10 (recording):  
 Can I explain it to you, sir? So you'll know what you need to do.

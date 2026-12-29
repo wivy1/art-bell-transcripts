@@ -268,7 +268,13 @@ Doesn't count unless you said it.
 Yeah, and the thing is, my father said just not to say anything because NASA would be right at my door. But I just knew something traumatic was.
 
 [00:16:08] Art Bell:  
-Well, they might have been at your door had you said it ahead of time, and then it happened.
+Well, they might have been at your door had you said it ahead of time-
+
+[00:16:11] Caller 4 (Neil):  
+Yeah.
+
+[00:16:11] Art Bell:  
+-and then it happened.
 
 [00:16:12] Caller 4 (Neil):  
 Right, but I have a prediction: there's going to be a huge earthquake here in Northern California.

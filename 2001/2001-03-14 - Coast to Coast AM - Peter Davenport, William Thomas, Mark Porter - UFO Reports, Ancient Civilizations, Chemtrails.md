@@ -100,7 +100,13 @@ Right?
 And I just want to know whether or not she had made any kind of comment to what Father Martin, may he rest in peace, had said about the that we are expected to see the worst of things happening within the next seven years.
 
 [00:31:13] Art Bell:  
-Yes, as a matter of fact, she said that all of this will begin to come down in a handful of years. That means within five, at least terrestrial hands. Oh, really? Yes, within five years it begins to come down. She said.
+Yes, as a matter of fact, she said that all of this will begin to come down in a handful of years. That means within five, at least terrestrial hands.
+
+[00:31:24] Caller 1 (Ralph):  
+Oh, really?
+
+[00:31:25] Art Bell:  
+Yes, within five years it begins to come down. She said.
 
 [00:31:28] Caller 1 (Ralph):  
 Okay, let's answer the question.
@@ -145,7 +151,13 @@ Oh, this is very true.
 So things they are a-changin', and I think it has to do to some degree with what man is doing, not necessarily entirely, but to some degree with what man is doing. And so for him to be reneging on his first big promise about emissions, well, that's kind of insane, if you ask me.
 
 [00:33:04] Caller 2 (Dean):  
-Yes, sir, and I'll tell you one last thing. I used when I was in Alaska, I saw firsthand what the global warming has done. I watched a glacier disappear of five miles in one season. I know. And actually, after 2,000 years, that glacier only moved a quarter inch a year, and then suddenly it just disappeared. So it's a big thing, and it's something that's happening to us all. We see that with our polar ice caps too.
+Yes, sir, and I'll tell you one last thing. I used when I was in Alaska, I saw firsthand what the global warming has done. I watched a glacier disappear of five miles in one season.
+
+[00:33:15] Art Bell:  
+I know.
+
+[00:33:15] Caller 2 (Dean):  
+And actually, after 2,000 years, that glacier only moved a quarter inch a year, and then suddenly it just disappeared. So it's a big thing, and it's something that's happening to us all. We see that with our polar ice caps too.
 
 [00:33:25] Art Bell:  
 Yeah, I lived in Alaska, and I saw everything you saw, and I know they are retreating, and they will be gone very soon.
@@ -652,7 +664,13 @@ Now, the gentleman you're talking about is a man named, and we can give the name
 Go ahead.
 
 [01:13:00] Art Bell:  
-Terry Stewart, of the Victoria Airport Authority. Correct. And he made a very short, sweet, but telling return call.
+Terry Stewart, of the Victoria Airport Authority.
+
+[01:13:05] Mark Porter:  
+Correct.
+
+[01:13:06] Art Bell:  
+And he made a very short, sweet, but telling return call.
 
 [01:13:09] Mark Porter:  
 Correct.
@@ -906,7 +924,13 @@ Here she is, and I, as you know, ma'am, I did not give your name on the air, and
 Well, thank you so much, Mr. Bell. What a privilege to speak to both of you, gentlemen, this evening. Yes, my name is Jenny, and I'm quite willing to give my name, and I fervently believe that letter. I'm so pleased that you read it. Maybe there are other people will hear this, but something is in our skies. Just this morning, I was looking out of my window. I am right on the BC border line in Blaine, perhaps about three hours from Seattle, and I noticed a chemtrail starting from the ocean. I'm right in front of the ocean. I could spit and get into the ocean. It was going straight up into the air, Mr. Bell. I don't know any plane, and I know that we go to Seattle seaports, and I also know our airports. I beg your pardon. And I know that there are airports as well in Vancouver. I can see White Rock, for example. So I know that there are plane paths, but these are not contrails. These are chemtrails, and they bulge out. Sometimes they look sort of like whale spines. You know that kind of fingery, spidery look.
 
 [01:58:28] Art Bell:  
-Well, Jenny, if what you say is true, this has obviously ruined your life. I mean, brainstem tumors. Oh, really? Jenny, you were in trucking, right?
+Well, Jenny, if what you say is true, this has obviously ruined your life. I mean, brainstem tumors.
+
+[01:58:33] Caller 6 (Jenny):  
+Oh, please.
+
+[01:58:35] Art Bell:  
+Jenny, you were in trucking, right?
 
 [01:58:38] Caller 6 (Jenny):  
 Well, my husband was yes, and he taught me to drive the semi.
@@ -1644,7 +1668,13 @@ Hello, Ray.
 And I had a quick question. If the chemtrails are as extensive as it sounds to me, like they are, what would be the extent of their nighttime spraying, where you wouldn't be able to see it as easily? If they're really trying to cover this up, and they're not admitting to it. Why would they not spray at night?
 
 [02:58:37] Art Bell:  
-It's really interesting that you would bring that up because let me see if I can get rid of that echo. It's really interesting you would bring that up because earlier today I received an infrared shot of chemtrails. Wow! And it's the first one I've ever seen. Keith has it. We've got to decide whether or not we're going to post it. But I have an infrared shot. It's very easy to take infrared photographs of the night sky. So the answer is they're there at night,
+It's really interesting that you would bring that up because let me see if I can get rid of that echo. It's really interesting you would bring that up because earlier today I received an infrared shot of chemtrails.
+
+[02:58:50] William Thomas:  
+Wow!
+
+[02:58:51] Art Bell:  
+And it's the first one I've ever seen. Keith has it. We've got to decide whether or not we're going to post it. But I have an infrared shot. It's very easy to take infrared photographs of the night sky. So the answer is they're there at night,
 
 [02:59:06] William Thomas:  
 Increasingly there at night. Again, if this is a an act of desperation, they're going to be spraying day and night. Now here's something very interesting about the nighttime spraying. I've been looking into this climate change business and the Intergovernmental Panel on Climate Change. They say that the biggest heat differentials take place at night. So, if you really want to affect global warming, you would continue to spray after dark.
@@ -1749,7 +1779,25 @@ I've got a list of everything, and I'm going to run through it. And here it goes
 Right?
 
 [03:04:13] Caller 18 (Michael):  
-And then they these big blacks respray, and then the whites like have sensors or something, and then they kind of like you didn't do enough here, you didn't do enough there, and it all comes at once. But it's perfect weather, whether it's midday, no wind, perfect blue sky, or late evening. And one time we're coming from the Jersey Turnpike south, they all started heading from the north, and they go to Dover Military Base, and they end down there. And I've got pictures on disc, and I turned them into disc type with negatives. I've got them right here. They need to be re-enhanced, but everything you finally, Mr. Thomas. Yeah. God bless you. I have been the proverbial whack job in my family, and telling people this. Yeah. When I am in front, I'm out in a grocery store parking lot taking pictures in Cherry Hill of all of this, and I have it. But the perfect, it's bright white trails. They fall, and then the white spotters, and then the jets, the Air Force type F somethings come in and actually put zeros and X's in the air, and then the big blacks come back through. And as I was sitting at the Cherry Hill Mall, they all start diving down to land in Philadelphia, and then all the regular air traffic comes back up to the air. You see regular air traffic drop, then the big ones come up. They drop, and then air traffic comes back up.
+And then they these big blacks respray, and then the whites like have sensors or something, and then they kind of like you didn't do enough here, you didn't do enough there, and it all comes at once. But it's perfect weather, whether it's midday, no wind, perfect blue sky, or late evening. And one time we're coming from the Jersey Turnpike south, they all started heading from the north, and they go to Dover Military Base, and they end down there. And I've got pictures on disc, and I turned them into disc type with negatives. I've got them right here. They need to be re-enhanced, but everything you finally, Mr. Thomas?
+
+[03:04:52] William Thomas:  
+Yeah.
+
+[03:04:53] Caller 18 (Michael):  
+God bless you. I have been the proverbial whack job
+
+[03:04:57] William Thomas:  
+Yep.
+
+[03:04:57] Caller 18 (Michael):  
+In my family, and telling people this.
+
+[03:05:00] William Thomas:  
+Yeah.
+
+[03:05:01] Caller 18 (Michael):  
+When I am in front, I'm out in a grocery store parking lot taking pictures in Cherry Hill of all of this, and I have it. But the perfect, it's bright white trails. They fall, and then the white spotters, and then the jets, the Air Force type F somethings come in and actually put zeros and X's in the air, and then the big blacks come back through. And as I was sitting at the Cherry Hill Mall, they all start diving down to land in Philadelphia, and then all the regular air traffic comes back up to the air. You see regular air traffic drop, then the big ones come up. They drop, and then air traffic comes back up.
 
 [03:05:40] Art Bell:  
 So in other words, you're saying you see spotter planes, sort of, kind of like in Nam, where they lay down smoke and then you lay down the heavy fire. That they're marking the spot, and then the larger planes are laying it down.
@@ -1956,7 +2004,13 @@ Oh, I'm not sure I completely follow you. Certainly, in terms of cover-up of rea
 Okay, that's what I was thinking because I was wondering if the chemtrail was just one thread of this, of all these other seemingly unrelated events that are by coincidence happening right at this moment. Like I say, the economics and everything else.
 
 [03:20:05] William Thomas:  
-Right. Let me take another quick shot at it. Sure. I've been on this story for over two years, and it's been very frustrating. And I'm delighted tonight to have had a breakthrough and an admission of military component. I've stuck with this story because I believe firmly that when the chemtrail operation is finally exposed publicly, a lot of other devious government plots, if you will, are going to come unraveled at the same time. It's going to take down quite a bit of secrecy around other projects.
+Right. Let me take another quick shot at it.
+
+[03:20:07] Caller 21 (Dave):  
+Sure.
+
+[03:20:08] William Thomas:  
+I've been on this story for over two years, and it's been very frustrating. And I'm delighted tonight to have had a breakthrough and an admission of military component. I've stuck with this story because I believe firmly that when the chemtrail operation is finally exposed publicly, a lot of other devious government plots, if you will, are going to come unraveled at the same time. It's going to take down quite a bit of secrecy around other projects.
 
 [03:20:38] Caller 21 (Dave):  
 Okay, thank you, Will, and God bless you. Good luck to you.
@@ -2106,7 +2160,13 @@ Well, we are, and I myself have encountered severe rashes and itching. People ar
 None of the tests are coming back. All the tests are showing negative for meningitis, strep, everything, and the doctors are baffled, but they're not doing anything. And I'm just wondering, what are the long-term implications of this?
 
 [03:28:49] William Thomas:  
-Ooh, again, it seems to be you know everyone's individual. I've written on health for years, and everyone's immune system is different. Our genetic disposition, age, gender, things like that. Children are especially susceptible, of course, as are the elderly. And all I can do is urge listeners to take care of your family and yourselves, boost your immune systems with supplements, watch your diet, don't eat foods dusted with pesticides derived from chemical warfare, love the heck out of each other. That's one of the best immune boosters going. Sure. And just you know, take care to stay strong and, for God's sake, stay away from vaccines.
+Ooh, again, it seems to be you know everyone's individual. I've written on health for years, and everyone's immune system is different. Our genetic disposition, age, gender, things like that. Children are especially susceptible, of course, as are the elderly. And all I can do is urge listeners to take care of your family and yourselves, boost your immune systems with supplements, watch your diet, don't eat foods dusted with pesticides derived from chemical warfare, love the heck out of each other. That's one of the best immune boosters going.
+
+[03:29:31] Caller 25:  
+Sure. Sure.
+
+[03:29:31] William Thomas:  
+And just you know, take care to stay strong and, for God's sake, stay away from vaccines.
 
 [03:29:37] Caller 25:  
 Well, I've posted on Art's website, so there's some information there. If you'd like more, let me know.

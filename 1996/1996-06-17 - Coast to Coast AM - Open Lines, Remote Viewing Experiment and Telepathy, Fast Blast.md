@@ -901,8 +901,8 @@ Listen, the Freemans are sending me a $1 million check for my birthday, and I wa
 [00:50:56] Caller 11:  
 Oh no, I don't know. I don't think so.
 
-[00:51:00] Art Bell:  
-Sir.
+[00:50:59] Art Bell:  
+Uh-huh. All right, sir.
 
 [00:51:00] Caller 11:  
 Okay, thank you very much.

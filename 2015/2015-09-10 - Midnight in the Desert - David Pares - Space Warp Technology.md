@@ -78,7 +78,13 @@ Well, the only thing that you could detect there appeared, and this was later on
 Sure.
 
 [00:15:56] David Pares:  
-All right. Sure. That's a very unique sound.
+All right.
+
+[00:15:57] Art Bell:  
+Sure.
+
+[00:15:57] David Pares:  
+That's a very unique sound.
 
 [00:15:59] Art Bell:  
 Yes.

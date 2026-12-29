@@ -30,10 +30,10 @@ I haven't a clue.
 Do you suppose they're consulting with him? If so, I think that requires some immediate explanation.
 
 [00:09:16] Richard C. Hoagland:  
-An absolute investigation.
+An absolute investigation. Absolutely.
 
 [00:09:18] Art Bell:  
-Absolutely. All right. Look, the Pegasus story has everybody going, including Paul Dore, who emailed me something of a blast of an email, and I said I've emailed back, and I said you're welcome to, you know, airtime. It's already been well explained, Paul, that you are not the person who originated this. That somebody used your name, and so invited him on the air. He may or may not accept. I have no idea.
+Yeah. All right. Look, the Pegasus story has everybody going, including Paul Dore, who emailed me something of a blast of an email, and I said I've emailed back, and I said you're welcome to, you know, airtime. It's already been well explained, Paul, that you are not the person who originated this. That somebody used your name, and so invited him on the air. He may or may not accept. I have no idea.
 
 [00:09:43] Richard C. Hoagland:  
 Well, it gets even more curious. I was sent a fax copy this afternoon. It was an email, which had gone back and forth between Mr. Dore and an unknown correspondent who was known to me.

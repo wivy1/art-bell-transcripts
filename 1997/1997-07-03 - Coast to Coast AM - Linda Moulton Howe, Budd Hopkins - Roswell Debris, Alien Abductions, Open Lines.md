@@ -333,7 +333,7 @@ Right. And it may be that they've got the real goods on that one multiple elemen
 Sure.
 
 [00:42:20] Linda Moulton Howe:  
-And whatever that they're presenting tomorrow, if it's multiple elemental composition, may have come either from a different part, a different craft, anything. And the whole thing that I'm
+And whatever that they're presenting tomorrow, if it's multiple elemental composition, may have come either from a different part, a different craft, anything. And the whole thing that I'm hoping for-
 
 [00:42:32] Art Bell:  
 We may have back engineered stuff on our hands. I mean, we have no way of knowing at this point.
@@ -453,13 +453,13 @@ In a beam of light. This whole thing taking between a minute and a half, somethi
 And this was witnessed by how many people?
 
 [01:02:06] Budd Hopkins:  
-Well, I have, as I said, I have witnesses at five different locations who saw all a part of this. And in terms of the aftermath of this case, which is ongoing, because of the involvement of all these people who were really principals in it, the book that I've written deals with about 20 different individuals who are who were enmeshed in this case, one level or another. And of course, the wonderful thing from the point of view of presenting this as evidence is that this case wipes out any possible explanation that the skeptics have come up with, which are usually sleep paralysis and illusions.
+Well, I have, as I said, I have witnesses at five different locations who saw all a part of this. And in terms of the aftermath of this case, which is ongoing, because of the involvement of all these people who were really principals in it, the book that I've written deals with about 20 different individuals who are who were enmeshed in this case, one level or another. And of course, the wonderful thing from the point of view of presenting this as evidence is that this case wipes out any possible explanation that the skeptics have come up with, which are usually sleep paralysis and illusions and everything.
 
 [01:02:55] Art Bell:  
 I'm sure I've heard them all, but this is incredible.
 
 [01:02:57] Budd Hopkins:  
-Everything set the hoax.
+Everything except the hoax.
 
 [01:02:58] Art Bell:  
 How can you be writing this book now? And I have not heard of this case.
@@ -1217,7 +1217,13 @@ Oh, it really is. And so is Seven.
 Both movies. He's right about that. That sort of leave you stunned, thoughtful, stunned, affected, all of that. Indeed. Wildcard line, you're on the air. Good morning.
 
 [02:00:12] Caller 11:  
-Good morning. First, I have to tell you, I'm here at Ground Zero in Phoenix, and I haven't noticed anything going on. Where should I be looking?
+Good morning. First, I have to tell you, I'm here at Ground Zero in Phoenix.
+
+[02:00:17] Art Bell:  
+Phoenix, huh?
+
+[02:00:17] Caller 11:  
+And I haven't noticed anything going on. Where should I be looking?
 
 [02:00:22] Art Bell:  
 Nowhere special.

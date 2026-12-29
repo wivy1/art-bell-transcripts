@@ -29,7 +29,13 @@ Oh, we had the camera until, gee whiz, past midnight. But anyway, let's continue
 Right?
 
 [00:08:19] Art Bell:  
-So so that I could sort of get the flavor, you know, of what was going on. Yeah. And let's see. At 10:20, approximately, I understand you dropped a couple of hankies.
+So so that I could sort of get the flavor, you know, of what was going on.
+
+[00:08:23] The Amazing Kreskin:  
+Yeah.
+
+[00:08:24] Art Bell:  
+And let's see. At 10:20, approximately, I understand you dropped a couple of hankies.
 
 [00:08:30] The Amazing Kreskin:  
 Actually, 10:15, about. I dropped a couple hankies,
@@ -731,7 +737,13 @@ Yeah, I know, but you know, when but to verbalize it is quite simple, and most o
 Yeah, that's a nice answer, but you know, Al Qaeda and this group that blew up our buildings and so forth-they only seem to really want us dead.
 
 [00:51:00] Phillip H. Krapf:  
-Oh, absolutely. Yeah. Yeah. Absolutely. And you know, you know, when you get fanatics like that, who believe that their group is is has you know God's blessing to rule the world.
+Oh, absolutely.
+
+[00:51:01] Art Bell:  
+Yeah.
+
+[00:51:01] Phillip H. Krapf:  
+Yeah. Yeah, absolutely. And you know, you know, when you get fanatics like that, who believe that their group is is has you know God's blessing to rule the world.
 
 [00:51:19] Art Bell:  
 Oh, everybody goes to war with saying God's on my side.
@@ -758,7 +770,13 @@ Although maybe that's what the Verdants thought. Maybe the Verdants thought that
 Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they they they before they did take anonymous people before. Of course, I'm also anonymous. I'm not one of the ambassadors. I'm what they call a deputy envoy. The important people are the ambassadors, and they're recruiting them to help lay the groundwork. And you know, it's really not.
 
 [00:53:06] Art Bell:  
-What was this message, Phil? Yeah. A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
+What was this message, Phil?
+
+[00:53:09] Phillip H. Krapf:  
+Yeah.
+
+[00:53:09] Art Bell:  
+A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:53:26] Phillip H. Krapf:  
 I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and this information came to me along that line, you know. So.
@@ -857,7 +875,13 @@ Right.
 How long did you think about it before? I mean, somebody with your background writes a book like this. How long? How much thinking about it did you have to do before you finally said to yourself, "Now the hell with it. I'm retired. I'm going to just tell the truth."
 
 [00:58:51] Phillip H. Krapf:  
-Well, I really didn't give it to. I my hesitation actually was up there because I first refused to do it. I said, "No, I don't want to get involved in that. You know, I got too much to lose. I you know because the people people there's still a stigma attached to this. I know. There's 50% of the people or more in the country. I would guess. I mean, I'm just guessing. I don't know the exact figure who think you're you're loony. You know, talking about this sort of thing.
+Well, I really didn't give it to. I my hesitation actually was up there because I first refused to do it. I said, "No, I don't want to get involved in that. You know, I got too much to lose. I you know because the people people there's still a stigma attached to this.
+
+[00:59:09] Art Bell:  
+I know.
+
+[00:59:09] Phillip H. Krapf:  
+There's 50% of the people or more in the country. I would guess. I mean, I'm just guessing. I don't know the exact figure who think you're you're loony. You know, talking about this sort of thing.
 
 [00:59:17] Art Bell:  
 I know.
@@ -1426,7 +1450,13 @@ KFI, the monster of the west.
 Yeah, they sure are. Except when you get out in Canyon Country.
 
 [01:30:27] Art Bell:  
-Oh, listen, I'm telling you though, that 640 signal, that clear signal, is the damnedest thing. They are stronger here where I am than any other station on the dial, on the AM dial. They are the strongest station on the AM dial, and I'm out here not far from Death Valley. Wow. That's big signal.
+Oh, listen, I'm telling you though, that 640 signal, that clear signal, is the damnedest thing. They are stronger here where I am than any other station on the dial, on the AM dial. They are the strongest station on the AM dial, and I'm out here not far from Death Valley.
+
+[01:30:47] Caller 7 (John):  
+Wow.
+
+[01:30:48] Art Bell:  
+That's big signal.
 
 [01:30:50] Caller 7 (John):  
 Yeah, it sure is. And another thing, I'd just like to say to you too. I work out here in Hollywood, and you've certainly kept me company on a lot of all nighters I've been on. So I just want to say thanks.
@@ -2190,7 +2220,13 @@ Okay.
 What these guys have proposed and dropped in my lab is something that's. I think it's going to be very historic once it's completed. It's a it's a, for lack of a better word, a vacuum vortex which will create electricity. And the way they're going to build this, and by the way, it's a 650-megawatt facility.
 
 [02:07:04] Art Bell:  
-Do you understand it well enough to explain it better than that? A vacuum vortex. Sure. I understand what a vacuum is.
+Do you understand it well enough to explain it better than that? A vacuum vortex.
+
+[02:07:11] Caller 18 (Gary):  
+Sure.
+
+[02:07:11] Art Bell:  
+A vac- I understand what a vacuum is.
 
 [02:07:13] Caller 18 (Gary):  
 The way this is going to work, it's going to first off be 150 stories tall, 1,500 feet.

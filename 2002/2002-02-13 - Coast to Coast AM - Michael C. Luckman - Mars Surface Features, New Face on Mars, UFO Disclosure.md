@@ -907,13 +907,19 @@ All right. These pyramids. How perfectly shaped? How perfectly pyramidal are the
 They're pretty perfect. They're quite perfect. They're they look identical to one another. And as I recall, there are five or six of them in the image. And there are at least there's at least one and possibly two images that were put out.
 
 [00:56:03] Art Bell:  
-Okay, you are you have to be familiar, of course, with the work of Richard C. Hoagland.
+Okay, you are you have to be familiar, of course, with the work of Richard C. Hoagland, yes?
 
 [00:56:08] Michael C. Luckman:  
-Yes. Yes.
+Yes.
 
 [00:56:08] Art Bell:  
-With reference to the face at Cydonia, the other artifacts at Cydonia, and much more on Mars. In fact, including the worms.
+With reference to the face at Cydonia, the other artifacts at
+
+[00:56:13] Michael C. Luckman:  
+Yes.
+
+[00:56:13] Art Bell:  
+Cydonia, and much more on Mars. In fact, including the worms.
 
 [00:56:17] Michael C. Luckman:  
 Oh, absolutely.
@@ -1842,10 +1848,16 @@ Yeah, and NASA, by the way, similarly has dismissed this as a you know trick of 
 Well, you are aware of the new Mars mission that's now in orbit around the planet, about ready to get to work, right?
 
 [01:55:54] Michael C. Luckman:  
-Yeah, Mars Odyssey.
+Yeah.
+
+[01:55:54] Art Bell:  
+Okay.
+
+[01:55:55] Michael C. Luckman:  
+Mars Odyssey.
 
 [01:55:55] Art Bell:  
-Yes. Oh, are you aware that NASA has suddenly made Cydonia an extremely high priority?
+Yes, uh-huh. Oh, you're aware that NASA has suddenly made Cydonia an extremely high priority?
 
 [01:56:04] Michael C. Luckman:  
 Yes, I am.
@@ -2531,13 +2543,22 @@ Yeah, pure white, right?
 Yes.
 
 [02:35:43] Caller 18 (Rachel):  
-Oh, I saw one of those too. Yeah.
+Oh, I saw one of those too.
+
+[02:35:45] Michael C. Luckman:  
+Yeah.
 
 [02:35:46] Art Bell:  
 Everybody's seeing them.
 
+[02:35:46] Michael C. Luckman:  
+Yeah.
+
 [02:35:47] Caller 18 (Rachel):  
 Oh, really? Oh, well, great. Well, I'm glad to hear that.
+
+[02:35:50] Michael C. Luckman:  
+Yeah.
 
 [02:35:50] Art Bell:  
 Well, yeah, obviously something is going on. The question is, what is going on? We don't know. Is this an attempt to mitigate some sort of warming of the planet changed. That's my guess. Changed the weather. I guess ultimately it would do that as well. But you know, everybody's sort of who knows what it is. We just know something's going on. A wildcard line. You're on the air with Michael C. Luckman. Hi. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Michael C. Luckman. Hello.

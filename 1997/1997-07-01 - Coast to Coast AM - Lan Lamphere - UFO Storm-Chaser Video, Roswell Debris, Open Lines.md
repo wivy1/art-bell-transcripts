@@ -296,7 +296,13 @@ All right. Well, listen. Hold on a moment. We'll get right back to you. This is 
 That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:41] Art Bell:  
-Once again, here I am. Back to my caller on hold. From Ron in Birmingham, Alabama: "Dear Art, looking at a list of scheduled shuttle launches for 1997. According to it, the current mission ought to be STS-84, not 94." Hello? Yes.
+Once again, here I am. Back to my caller on hold. From Ron in Birmingham, Alabama: "Dear Art, looking at a list of scheduled shuttle launches for 1997. According to it, the current mission ought to be STS-84, not 94." Hello?
+
+[00:19:02] Caller 3 (John):  
+Yes.
+
+[00:19:03] Art Bell:  
+Yes.
 
 [00:19:03] Caller 3 (John):  
 Yes. Well, that's what I assumed. I expected to see 84 myself.
@@ -319,17 +325,17 @@ Just one answer for it, sir.
 [00:19:44] Caller 3 (John):  
 Yes.
 
-[00:19:44] Art Bell:  
-Time compression. Time compression.
+[00:19:45] Art Bell:  
+Time compression.
 
-[00:19:46] Caller 3 (John):  
-Yes.
+[00:19:47] Caller 3 (John):  
+Time compression, yes. Mind compression. Yes. I had some-
 
-[00:19:54] Art Bell:  
-Mind compression.
+[00:19:52] Art Bell:  
+All right.
 
-[00:19:54] Caller 3 (John):  
-Yes. All right. I had some things I'd like to mention in behalf of Richard Hoagland's research.
+[00:19:53] Caller 3 (John):  
+I had some things I'd like to mention in behalf of Richard Hoagland's research.
 
 [00:19:57] Art Bell:  
 Yes.

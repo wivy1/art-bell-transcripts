@@ -1235,7 +1235,13 @@ That would be around 5 to 10 rem.
 5 to 10 rem.
 
 [01:20:16] Marcus Allen:  
-Yep. Okay. That's when photographic film, if it's unprotected,
+Yep.
+
+[01:20:17] Art Bell:  
+Okay.
+
+[01:20:17] Marcus Allen:  
+That's when photographic film, if it's unprotected,
 
 [01:20:20] Art Bell:  
 And at 40 rem, what happens to the film?
@@ -2707,7 +2713,13 @@ No, but he's talking about a post-documentary in which you know the astronauts w
 I've never even seen anything of a single astronaut talking.
 
 [02:43:01] Art Bell:  
-Well, I of course had one on my program, sir. Oh, I know, but his answers were very troubling.
+Well, I of course had one on my program, sir, who-
+
+[02:43:04] Caller 11:  
+Oh, I know, but I mean-
+
+[02:43:05] Art Bell:  
+But his answers were very troubling.
 
 [02:43:08] Marcus Allen:  
 Yeah, that's one of the key points. I think that if we assume the worst, if we assume that what I'm proposing is that man has not landed on the lunar surface, if that is correct,

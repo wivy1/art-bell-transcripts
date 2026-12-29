@@ -1475,10 +1475,10 @@ So, so I mean, the pressures. I've heard you get pretty emotional about this stu
 Listen, this is a noble tool, and I think hunting serial killers and child killers is a noble use for a noble tool. I think the kill shot, you know, looking at that and preparing people psychologically, they can do what they want afterwards. But your show, on your show, gets there's a big audience there, and it gets the word out. So even psychologically, truth people have a truth button, and they can smell a snake oil salesman, and they can choose for themselves what's real and what's not, what's true and what's not, and yeah, the work, but the work, you know, the work is more interesting than it is backbreaking, Art. I have a fascinating job. I think you would agree with me.
 
 [02:05:29] Art Bell:  
-I do, and we're catching you on a very up day. But I do remember times, Ed, when you were really, I guess, almost depressed by what you were doing, and you were-
+I do, and we're catching you on a very up day. But I do remember times, Ed, when you were really, I guess, almost depressed by what you were doing, and you were swearing-
 
 [02:05:40] Edward A. Dames:  
-Morose, morose, and lugubrious.
+Maybe morose, morose, and lugubrious.
 
 [02:05:41] Art Bell:  
 Morose, morose. That's a good word. You were morose about it. I'm sick of this stuff. Sick of getting in these guys' minds. That kind of thing.

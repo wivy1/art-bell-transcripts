@@ -3038,7 +3038,7 @@ Well, it's good to be here.
 Yeah.
 
 [02:29:30] Art Bell:  
-Mexico was great, but Pahrump is home.
+Mexico was great, but, you know, Pahrump is home.
 
 [02:29:33] Caller 33 (Cindy):  
 That's right. No place like home.

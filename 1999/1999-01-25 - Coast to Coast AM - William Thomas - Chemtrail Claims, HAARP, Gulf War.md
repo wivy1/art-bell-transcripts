@@ -1392,10 +1392,10 @@ Yeah, but it just doesn't seem like I know doesn't seem like that I knew.
 Wow! Check out my book, Bringing the War Home, for an inside look at your government.
 
 [02:05:20] Caller 16 (Dan):  
-Yeah, I'll have to do that. Yeah.
+Yeah, I'll have to do that.
 
-[02:05:24] Art Bell:  
-Okay. Thank you very much. And if you want an inside look at your government lately, it's pretty hard because they're going behind closed doors to consider the fate of the president of the United States. Saddest thing I ever saw. It's not the America I remember. West of the Rockies. You're on the air with William Thomas and Art Bell. Hello.
+[02:05:23] Art Bell:  
+Yeah. Okay. Thank you very much. And if you want an inside look at your government lately, it's pretty hard because they're going behind closed doors to consider the fate of the president of the United States. Saddest thing I ever saw. It's not the America I remember. West of the Rockies. You're on the air with William Thomas and Art Bell. Hello.
 
 [02:05:41] Caller 17:  
 Hello.

@@ -50,10 +50,16 @@ I hope so.
 All right, ma'am. Thank you very much. The seeds. Seeds. What a good point. What's going to happen when the seeds are irradiated? And a lot of people buy seeds through the mail, right? And there's probably other things that probably would not irradiate well. Oh, the mail thing. The poor post office. You know, I'm thinking about it, and I'm. You know me, of course. Celebrities have it a little more difficult because they get tons of mail from people that they don't necessarily know, and so plus there is the added risk of probably being a target or possibly being one anyway? So, we can't open mail. This, you know, this war has really screwed things up when you get right down to it, and the poor U.S. Postal Service really is probably taking the brunt of it right now. This must be really hard on them. Maybe that's why the internet is so slow because so many people are sending email. I don't know. East of the Rockies, you're on the air.
 
 [00:11:46] Caller 2:  
-Hello, hello. Yes, I think you once mentioned that we're being drowned in propaganda, but it doesn't do I think just to generally make that comment without pointing out the specifics of how we're being propagandized.
+Hello?
+
+[00:11:46] Art Bell:  
+Hello.
+
+[00:11:47] Caller 2:  
+Yes, I think you once mentioned that we're being drowned in propaganda, but it doesn't do I think just to generally make that comment without pointing out the specifics of how we're being propagandized.
 
 [00:12:00] Art Bell:  
-Sir, the only way you can find that out is to-I would recommend get a shortwave radio and listen to the BBC, the CBC. Listen to what other countries are saying, and then you will understand what you are either a missing or b being misinformed about.
+Well, dear sir, the only way you can find that out is to-I would recommend get a shortwave radio and listen to the BBC, the CBC. Listen to what other countries are saying, and then you will understand what you are either a missing or b being misinformed about.
 
 [00:12:20] Caller 2:  
 Well, I think that's one good suggestion. For instance, the one station that's usually left out whenever they mention that is Radio Havana, and I've noticed that.

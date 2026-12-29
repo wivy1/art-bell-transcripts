@@ -2059,11 +2059,11 @@ When was this high-resolution photograph taken?
 [02:28:40] Richard C. Hoagland:  
 On the nineteenth, twentieth time frame. As part of the presidential panorama.
 
-[02:28:47] Art Bell:  
-Yes. Huh.
+[02:28:46] Art Bell:  
+Yes. Yes, uh-huh.
 
 [02:28:48] Richard C. Hoagland:  
-And remember, we have a president, Mister Clinton, who has not had one word to say publicly about this mission.
+And remember, we have a Mister- we have a president, Mister Clinton, who has not had one word to say publicly about this mission.
 
 [02:28:55] Art Bell:  
 Not so far.
@@ -2180,7 +2180,13 @@ All right. Well, we can do a program on that, but I will defer to the amount of 
 No, he's not crazy for questioning those at all. Like I said, you have to build the geologic story from the basis up, from the bottom up, if you will. And how do you explain those things the way they are? And I'm saying that it's not real easy to find terrestrial anomaly. No, no, it's a terrestrial analogies, analogs for what we're seeing there. Yeah, we've got a couple of buried peaks. Okay, but when you go look at the peaks, they have very different characteristics, and yet they're very close to one another in a geologic sense. They're what a few thousand feet something like that.
 
 [02:36:39] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:36:39] Richard C. Hoagland:  
+That's right.
+
+[02:36:39] Art Bell:  
+Yes.
 
 [02:36:40] Ron Nicks:  
 So I mean, they're very close together. They've been subjected to the same... if they're the same age or similar ages, they've been subjected to the same catastrophe. And yet, I went through that earlier. Right. If the one on the right is more subdued because it maybe is older, well, then how come it retains so much of the detail that you can see in it? That doesn't make a lot of sense. I mean, if it's older, that would be gone.
@@ -2965,8 +2971,14 @@ Richard, how could there be a flat rock if that was this incredible floodplain t
 [03:11:58] Richard C. Hoagland:  
 Well, as Ron was saying, if you have a vast volume of water rushing at high speed down this flat plane, and it's moving a lot of boulders with it, right. The grinding and the bumping and the jostling and the crashing is going to round off the edges, and you get rounded rocks.
 
+[03:12:16] Art Bell:  
+Right.
+
+[03:12:16] Richard C. Hoagland:  
+Right?
+
 [03:12:17] Art Bell:  
-Right. Right.
+Right.
 
 [03:12:17] Richard C. Hoagland:  
 If you have sharp, angular things.

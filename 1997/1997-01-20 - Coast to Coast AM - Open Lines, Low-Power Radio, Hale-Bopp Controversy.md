@@ -323,13 +323,13 @@ I just want to ask you: Have you ever found out the conversion from Fahrenheit t
 Ah yes.
 
 [00:33:47] Caller 5 (Terry):  
-You did find that out.
+You did find that out. Okay.
 
 [00:33:48] Art Bell:  
-Yes. All right.
+Yes. Uh-huh.
 
-[00:33:49] Caller 5 (Terry):  
-I found out the conversion myself, and I thought maybe you'd like to know.
+[00:33:48] Caller 5 (Terry):  
+All right. I found out the conversion myself, and I thought maybe you'd like to know.
 
 [00:33:52] Art Bell:  
 Oh well. Why don't you go ahead and tell everybody.
@@ -644,12 +644,18 @@ Into the Celsius
 World, into the Celsius world and the world of metric.
 
 [00:45:27] Art Bell:  
-I see.
+I see. Well, America-
 
-[00:45:28] Caller 9:  
-Well, America. Why don't you take your computer and just print up a little? Can't you get your computer to do that for you? Well, I don't have one, so I don't know if you can.
+[00:45:29] Caller 9:  
+Why don't you take your computer and just print up a little? Can't you get your computer to do that for you?
 
 [00:45:35] Art Bell:  
+Well-
+
+[00:45:35] Caller 9:  
+I don't have one, so I don't know if you can.
+
+[00:45:36] Art Bell:  
 I could do that. Yes, I could do that if I cared enough.
 
 [00:45:41] Caller 9:  
@@ -2280,11 +2286,9 @@ You would let your sister cut off your radio and wouldn't let you listen?
 Actually, it's hers.
 
 [02:00:56] Art Bell:  
-It's her, right?
+It's her right. Well.
 
 [02:00:57] Caller 30 (Gene):  
-Well.
-
 Yeah.
 
 [02:00:58] Art Bell:  
