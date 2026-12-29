@@ -62,13 +62,10 @@ Exactly.
 You know, the- it's a little bit akin to these mantras that you know have been so so fashionable for the last few decades. These mantras that you hear repeated were supposed to have come to fakirs and yogis who have been meditating in caves for years. These mantras are delivered straight to them from God, and who knows? But there's not some kind of huge truth in this.
 
 [00:25:41] Art Bell:  
-Oh, listen! I studied Buddhism. I studied Nichiren Shoshu Buddhism, and in that you chant Nam Myoho Renge Kyo, Nam Myoho Renge Kyo, Nam Myoho Renge Kyo. Right.
-
-[00:25:53] Art Bell:  
-I know,
+Oh, listen! I studied Buddhism. I studied Nichiren Shoshu Buddhism, and in that you chant Nam Myoho Renge Kyo, Nam Myoho Renge Kyo, Nam Myoho Renge Kyo.
 
 [00:25:53] John Chambers:  
-But yes,
+Ah, I know about that. Yes, yes.
 
 [00:25:54] Art Bell:  
 And it produces an altered state. So I mean, there's a lot to go on here. In what way was Father Ernetti technical, or how did he get wrapped up with these physicists? In other words, when did it move? Do you think toward this chronovisor, this look back in time?
@@ -333,10 +330,10 @@ No. And what you've just said is really kind of exactly the position that Franç
 Now, the Catholic Church, the Vatican, a big part of Catholicism, every religion really is Faith, it's faith. Now I wonder if having actual proof of the crucifixion, even if it was exactly as we have read in the Bible, having real hardcore proof of that might remove that faith part. In some way, the Catholic Church would not want it removed.
 
 [00:47:38] John Chambers:  
-That's a terrific point. I mean, that's I hadn't thought of that. That's a terrific point. What's the standard? The famous definition of faith. It has to do with things unseen and things unheard. And you know, if you get proof, proof, proof or disproof, have nothing to do with faith. And so if you know,
+That's a terrific point. I mean, that's I hadn't thought of that. That's a terrific point. What's the standard? The famous definition of faith. It has to do with things unseen and things unheard. And you know, if you get proof, proof, proof or disproof, have nothing to do with faith. And so if you have proof of it-
 
 [00:47:54] Art Bell:  
-It's belief in something you can't prove.
+No, it's belief in something you can't prove.
 
 [00:47:56] John Chambers:  
 Right. So no, you're absolutely right in what you said.
@@ -951,10 +948,16 @@ Right?
 And she had her daughter with her. And as they passed by me, the daughter reached her arms up over her head like she was stretching, and I didn't think anything of it. Just you know, regular everyday happenstance. She walked on by, filed it away in my mind. Looked up about two or three minutes later, and the exact same thing happened. The woman walked in, same woman, same little girl pushing an empty shopping cart. And when they got to the same position they had, I had perceived them to be before, the girl did the exact same motion. That's how strange.
 
 [01:22:09] Art Bell:  
-Well, here's a small point. In most WalMarts I've been to, you don't get a shopping cart till you get inside. You don't push an empty one in. You know, you get them inside and then push them around and then.
+Well, here's a small point. In most WalMarts I've been to, you don't get a shopping cart till you get inside. You don't push an empty one in. You know, you get them inside and then push them around and then-
 
 [01:22:20] Caller 5:  
-Well, in the WalMart Colonial Heights, and all the time I see empty shopping carts strewn all about the parking lot.
+Well, in the WalMart-
+
+[01:22:21] Art Bell:  
+You don't, you don't come in with one.
+
+[01:22:22] Caller 5:  
+The WalMart in Colonial Heights, and all the time I see empty shopping carts strewn all about the parking lot.
 
 [01:22:28] Art Bell:  
 All right. So in other words, you're telling me you saw the exact exact same sequence occur twice.

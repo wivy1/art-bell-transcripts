@@ -1828,13 +1828,7 @@ I don't know what they're called. The real nice suits have on them.
 Yes.
 
 [01:38:57] Caller 14:  
-I find that, and I say, "Oh, you know, we used to have these on our van uniforms in high school, and I did his arm, but you know what? It doesn't have. It's a suit, but it doesn't have an arm in it. I'm thinking, oh
-
-[01:39:11] Art Bell:  
-My!
-
-[01:39:12] Caller 14:  
-So I think, oh dear, I don't want to embarrass him again. So I'm just gonna go ahead and walk with him, and he's walking. You know, I can feel steps, steps, steps. I don't hear anything hitting the floor, but I can feel the motion of like somebody would be walking.
+I find that, and I say, "Oh, you know, we used to have these on our van uniforms in high school, and I did his arm, but you know what? It doesn't have. It's a suit, but it doesn't have an arm in it. I'm thinking, oh my! So I think, oh dear, I don't want to embarrass him again. So I'm just gonna go ahead and walk with him, and he's walking. You know, I can feel steps, steps, steps. I don't hear anything hitting the floor, but I can feel the motion of like somebody would be walking.
 
 [01:39:25] Art Bell:  
 Oh, man!
@@ -2068,10 +2062,10 @@ Yeah, I'm. The same reason I listen to your show every night about art is. just 
 Obviously, and so is there an end to the story, or is it still going on?
 
 [01:47:34] Caller 16:  
-Far worse. It got worse. Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my my
+Far worse. It got worse. Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my living room.
 
 [01:48:23] Art Bell:  
-Living room. You're not pulling our legs here.
+You're not, you're not pulling our legs here.
 
 [01:48:25] Caller 16:  
 Absolutely not. I I could probably I emailed you before about this.
@@ -2299,13 +2293,19 @@ I appreciate the story, sir.
 No problem.
 
 [01:57:12] Art Bell:  
-Thank you. Have a good
+Thank you, and-
 
-[01:57:12] Caller 18:  
-One, Art.
+[01:57:13] Caller 18:  
+Have a good one, Art.
 
-[01:57:13] Art Bell:  
-Yeah, you too. Bye. Bye. West of the Rockies. You're on the air. Hello.
+[01:57:14] Art Bell:  
+Yeah, you too. Bye.
+
+[01:57:15] Caller 18:  
+Bye.
+
+[01:57:15] Art Bell:  
+Bye. West of the Rockies. You're on the air. Hello.
 
 [01:57:18] Caller 19:  
 Hi, Art. How are you?

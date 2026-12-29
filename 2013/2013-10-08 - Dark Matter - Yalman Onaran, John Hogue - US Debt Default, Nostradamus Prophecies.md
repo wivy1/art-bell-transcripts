@@ -80,10 +80,10 @@ Wow.
 All of a sudden, those costs went up twice, and this was the highest interest rate on these types of short-term bills since 2008, since the crisis, I mean, to me that shows that the panic is already getting here.
 
 [00:27:51] Art Bell:  
-Begun has
+Begun. Has already begun.
 
 [00:27:51] Yalman Onaran:  
-Already begun. And Italian, Italian, and Spanish government bond yields went up the roof as well in the last two days. You think Italy and Spain? Why? Well, because those countries are already in trouble. And if things are going backwards again, if the financial system is shaking because of this default issue in the U.S., the weak countries are the first to go. So they're already feeling it before anything happens. So, and we're feeling it. So, you know, the more these things, I mean, hopefully there will be more market pressure as we get closer to October 17, which is the date that that Treasury Secretary Jack Lew said is when we run out of money, and with more market pressure, politicians will feel that they have to do this and get reach a deal and extend the debt ceiling, and we're not going to default.
+And Italian, Italian, and Spanish government bond yields went up the roof as well in the last two days. You think Italy and Spain? Why? Well, because those countries are already in trouble. And if things are going backwards again, if the financial system is shaking because of this default issue in the U.S., the weak countries are the first to go. So they're already feeling it before anything happens. So, and we're feeling it. So, you know, the more these things, I mean, hopefully there will be more market pressure as we get closer to October 17, which is the date that that Treasury Secretary Jack Lew said is when we run out of money, and with more market pressure, politicians will feel that they have to do this and get reach a deal and extend the debt ceiling, and we're not going to default.
 
 [00:28:48] Art Bell:  
 In other words, the market has to drop and scare the hell out of them before they're going to do anything.

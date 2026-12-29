@@ -284,13 +284,19 @@ And the political class in the European Union is not there, if it ever was.
 Well, it may be nudged a bit tonight.
 
 [00:37:25] John Batchelor:  
-Anglo American is the leader of Europe's banks and the leader of Europe's future, and Angela Merkel, her government has ruled that they will accept 1 million refugees fleeing Mesopotamia.
+Anglo American is the leader of Europe's banks and the leader of Europe's future, and Angela Merkel, her government has ruled that they will accept 1 million refugees
+
+[00:37:42] Art Bell:  
+Yeah, I know.
+
+[00:37:42] John Batchelor:  
+fleeing Mesopotamia.
 
 [00:37:44] Art Bell:  
-That
+Yep.
 
 [00:37:45] John Batchelor:  
-In itself has disrupted their ability to govern.
+That in itself has disrupted their ability to govern.
 
 [00:37:49] Art Bell:  
 What would you imagine? The emotions are going to be nasty. Yeah, of that million refugees that they're willing to accept, I wonder how many will be jihadists.
@@ -407,10 +413,10 @@ Proxy,
 And we think of 1936 Spain and how the powers interfered, intervened, manipulated the outcome in Spain. Training their own weapons to contest with each other. There, it's not a complete. It's not a good. It's not a complete fit. But it's not bad to describe what Russia and its ally China and its ally Iran are doing in the Syrian and Iraqi and Yemeni battlefields. And it's not bad to argue the way we're manipulating and intervening with our surrogates in the same battlefield. Do the does and NATO and its contest with Russia in Eastern Europe is part of this mix. So that's why it's not a perfect fit for Spain. But we do see now the symmetrical warfare units that we associate with the great powers, practicing and practicing their ability to project power in a battlefield that that contains these this warrior class that just raided Paris. There is no easy example because it's like we're fighting in time and space, and the enemy. Some of the enemy is fighting in the 21st century, and some of the enemy is fighting in the 10th century. And that means that I do not see a remedy for this. Well, I do actually. There is one larger remedy,
 
 [00:46:21] Art Bell:  
-And that
+And that is?
 
 [00:46:22] John Batchelor:  
-Is which is to recognize that we're outside of it, to accept the fact that Russia is the center of the world island of Eurasia, and that Russia and Europe can defend themselves, will defend themselves, and that our interference, our intervention, is not welcome, and that we remain outside, and they'll call upon us. We're a sea power, not a land power, in the world island, and remaining outside, that gives us some time to prepare.
+Which is- which is to recognize that we're outside of it, to accept the fact that Russia is the center of the world island of Eurasia, and that Russia and Europe can defend themselves, will defend themselves, and that our interference, our intervention, is not welcome, and that we remain outside, and they'll call upon us. We're a sea power, not a land power, in the world island, and remaining outside, that gives us some time to prepare.
 
 [00:46:56] Art Bell:  
 So, so you're somewhat, for the moment, isolationist.

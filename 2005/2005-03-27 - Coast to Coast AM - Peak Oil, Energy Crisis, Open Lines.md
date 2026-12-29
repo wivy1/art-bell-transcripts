@@ -1800,10 +1800,10 @@ If you had to, would you steal or kill to feed your family?
 I don't believe in stealing or killing.
 
 [01:59:10] Art Bell:  
-Yes, but I well.
+Yes, but I mean, well.
 
 [01:59:12] Caller 21 (Nick):  
-Go ahead.
+Go ahead. Go ahead.
 
 [01:59:13] Art Bell:  
 Yes, but if they if your family was starving to death?

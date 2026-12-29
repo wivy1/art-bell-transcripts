@@ -1784,7 +1784,7 @@ Yes, if you're traveling close to the speed of light, special relativity comes i
 Huh. Okay, but in order for me to time travel on the spot, I have to jump into the old freezer.
 
 [02:24:44] Anthony Rizzi:  
-Yeah. Travel on the spot, in other words, to go forward in time, you have to isolate yourself somehow from the motions by suspended animation or gravity field, a heavy gravity field like near black holes, or so forth.
+Yeah. To time travel on the spot, in other words, to go forward in time, you have to isolate yourself somehow from the motions by suspended animation or gravity field, a heavy gravity field like near black holes, or so forth.
 
 [02:25:01] Caller 13:  
 Okay, I just wanted to run that by you.

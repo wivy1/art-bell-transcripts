@@ -1227,7 +1227,13 @@ In any case, those drugs are being developed, and the marketing trends that you 
 Right, you are. First-time caller line, you're on the air with Dr. Begich. Hi.
 
 [02:23:22] Caller 10:  
-Hello. Hello. Hi, Doctor. I've got a question for you about you're talking before about using the transmitters to to I guess to do a deep base resonance kind of thing to alter behavior.
+Hello.
+
+[02:23:23] Art Bell:  
+Hello.
+
+[02:23:24] Caller 10:  
+Hi, Doctor. I've got a question for you about, uh, you were talking before about using the transmitters to to I guess to do a deep base resonance kind of thing to alter behavior.
 
 [02:23:33] Nicholas J. Begich:  
 Yes.

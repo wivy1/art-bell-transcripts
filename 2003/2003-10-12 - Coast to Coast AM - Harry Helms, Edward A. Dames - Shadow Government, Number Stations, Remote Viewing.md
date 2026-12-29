@@ -274,7 +274,13 @@ The agent copies down the blocks of numbers.
 Right.
 
 [00:19:10] Harry Helms:  
-They turn to the appropriate page in their book, their pad book. They will either add or subtract another corresponding group of numbers to the received message. Ah. Then the resulting groups are matched up against the master code list.
+They turn to the appropriate page in their book, their pad book. They will either add or subtract another corresponding group of numbers to the received message.
+
+[00:19:22] Art Bell:  
+Ah.
+
+[00:19:23] Harry Helms:  
+Then the resulting groups are matched up against the master code list.
 
 [00:19:28] Art Bell:  
 Huh.
@@ -1561,10 +1567,22 @@ No question, you've said it right along.
 Yeah, and that was about six years ago, and
 
 [01:51:55] Art Bell:  
-That was long before the Koreans, by the way, stepped up the pace by about 1,000% on their nuclear program. They claim to have X number of bombs now, so and probably do. So, yes, you. Oh
+That was long before the Koreans, by the way, stepped up the pace by about 1,000% on their nuclear program. They claim to have X number of bombs now, so and probably do. So, yes, you-
 
 [01:52:07] Edward A. Dames:  
-Yeah, people were telling me, oh yeah, it's probably going to be in the Indo-Pak standoff with the Kashmir issue, blah blah blah. I know because this this this skill set is true. The kids that learn this will have what we call second sight, like it or not, it's coming, and they'll be a whole lot better at. All right,
+Oh yeah, people were telling me, oh yeah, it's probably going to be India and Pakistan over the Kashmir issue, blah blah blah.
+
+[01:52:12] Art Bell:  
+Yeah, I know.
+
+[01:52:13] Edward A. Dames:  
+Because this-
+
+[01:52:13] Art Bell:  
+I know.
+
+[01:52:13] Edward A. Dames:  
+This this skill set is true. The kids that learn this will have what we call second sight, like it or not, it's coming, and they'll be a whole lot better at. All right,
 
 [01:52:25] Art Bell:  
 But with regard to this specific statement
@@ -1807,7 +1825,13 @@ And I said I'm afraid to look. It was kind of tongue in cheek, but actually, I a
 Ed Dames afraid to look.
 
 [02:11:13] Edward A. Dames:  
-Yeah, I mean, you think about the ramifications of that thing. I know. As a super quick,
+Yeah, I mean, you think about the ramifications of that thing.
+
+[02:11:16] Art Bell:  
+I know.
+
+[02:11:16] Edward A. Dames:  
+As a super quick,
 
 [02:11:17] Art Bell:  
 Yes.
@@ -2107,7 +2131,13 @@ There's two types of abductions that I'm familiar with, and I'll be discussing i
 I'll say I had the witnesses right here on the radio.
 
 [02:28:18] Edward A. Dames:  
-Yeah, you ought to see what you ought to be a remote viewer and look at the rest of the story. That's even more fascinating. Is my word for? Oh yes.
+Yeah, you ought to see what you ought to be a remote viewer and look at the rest of the story. That's even more fascinating.
+
+[02:28:22] Art Bell:  
+Is it?
+
+[02:28:22] Edward A. Dames:  
+My word for- Oh yes.
 
 [02:28:23] Art Bell:  
 Really?

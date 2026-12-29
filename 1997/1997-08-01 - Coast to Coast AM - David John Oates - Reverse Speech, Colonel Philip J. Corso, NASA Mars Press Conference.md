@@ -2110,7 +2110,7 @@ Oh, really?
 Yeah.
 
 [02:21:25] David John Oates:  
-You know, that's
+You know, that's another twist-
 
 [02:21:26] Art Bell:  
 What a wonderful application for the capitalists.

@@ -684,10 +684,10 @@ Neil Armstrong himself, I have gotten to see, because every Fourth of July, duri
 Brian, did you ever hear him say anything about any of this?
 
 [02:12:52] Caller 10 (Brian):  
-No, but what I saw him do a couple times, what 9,000 people in Wapakoneta saw him do a couple times, was make a triangle with his fingers and then raise both hands in the air. And that -
+No, but what I saw him do a couple times, what 9,000 people in Wapakoneta saw him do a couple times, was make a triangle with his fingers and then raise both hands in the air. And that question-
 
 [02:13:07] Art Bell:  
-Question?
+Yeah.
 
 [02:13:08] Caller 10 (Brian):  
 Pardon me?

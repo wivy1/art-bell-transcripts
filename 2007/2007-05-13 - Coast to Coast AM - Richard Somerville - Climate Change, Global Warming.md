@@ -154,7 +154,7 @@ It's done.
 Good.
 
 [00:26:41] Caller 6:  
-Wow, man, I'm excited. I'm not even having a kid. This is exciting. Wow, I can imagine how you feel. I was thinking. I hope you don't pass out watching that video.
+Wow, man, I'm excited. I'm not even having a kid. This is exciting. Wow, I can imagine how you feel. I was thinking. I hope you don't pass out while shooting that video.
 
 [00:26:51] Art Bell:  
 No, sir. I was a medic in the Air Force. I'll make it.
@@ -1066,7 +1066,13 @@ Are there benefits that we see overall if maybe it was promoted more: solar powe
 That's a wonderful question. I know we're short of time, so I'll be brief. I'm all for removing the artificial price barriers and price subsidies to different kinds of energy, and I think that one can help reduce the discrepancy in cost between fossil fuels and the renewables, including solar. If, for example, we were more honest about what fossil fuels really cost, you don't pay at the gas pump for the respiratory diseases that smog in big cities cause, and I think a closer examination of how we subsidize things that we really ought to discourage, and how we fail to encourage developments that we really ought to encourage, would be worthwhile. That may involve relooking at the tax structure and a lot of other things. But I think that the government can do a lot. Even those of us who favor small government, the government can do more to remove the artificial barriers to development of renewable resources, including solar. And I think we're seeing it. We're seeing an increase in efficiency and a decrease in the cost per kilowatt hour.
 
 [02:35:05] Art Bell:  
-Indeed, we'll see the rates go up. Professor, we're out of time. That's it. I thank you for being here through all these phone difficulties and all the rest of it. The message is much more important. So thank you for being here, and we'll have you back.
+Indeed so.
+
+[02:35:06] Richard Somerville:  
+I just want to see the rates go up.
+
+[02:35:08] Art Bell:  
+Professor, we're out of time. That's it. I thank you for being here through all these phone difficulties and all the rest of it. The message is much more important. So thank you for being here, and we'll have you back.
 
 [02:35:20] Richard Somerville:  
 It's been my pleasure, Art, and I've enjoyed the discussion with the listeners too.

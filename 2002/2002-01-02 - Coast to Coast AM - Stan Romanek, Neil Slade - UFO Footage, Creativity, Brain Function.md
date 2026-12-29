@@ -770,10 +770,10 @@ Well, if it is, I can't say for sure it's little green men in a spaceship.
 Right.
 
 [00:40:07] Stan Romanek:  
-Because I didn't see any little green men. Men.
+Because I didn't see any little green men.
 
 [00:40:09] Art Bell:  
-Right. Gotcha.
+Men. Right. Gotcha.
 
 [00:40:10] Stan Romanek:  
 But at the same token, if our government has technology like this, we're way more advanced than I would think we would be, and it's hard to imagine that our government, if we did have that kind of technology, would nonchalantly and almost brazenly, you know, show this thing off in front of I don't know how many witnesses.

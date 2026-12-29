@@ -1177,7 +1177,19 @@ That's about now, yeah.
 And when your gentleman's worried about his aquifer, the last thing I would worry about is my fresh water supply. If he's 500 feet, hopefully he's that height above sea level. He's not within 500 feet of the ocean on flat land because these things will sweep over flatish land, marshes, deltas, and it's a difficult environment. When they get into tsunami is a Japanese word means harbor waves, and when it gets into a harbor, it doesn't matter if it's a harbor. It's Puget Sound. Looks like a harbor. It just bounces around back and forth and can actually amplify in height and do a lot of damage.
 
 [02:14:14] Art Bell:  
-Well, you know, it's very interesting, caller. When I've flown to Seattle several times, and as you fly to Seattle, it's really beautiful. I mean, you see all these land masses and islands and all. God, it's beautiful, but there's so many people living on these land masses, these virtual islands that really are not very high up off the water, are they? No, no, no, and so the Seattle area, it seems to me, would be particularly. Oh, your price? Are you called?
+Well, you know, it's very interesting, caller. When I've flown to Seattle several times, and as you fly to Seattle, it's really beautiful. I mean, you see all these land masses and islands and all. God, it's beautiful, but there's so many people living on these land masses, these virtual islands that really aren't-
+
+[02:14:35] Caller 7:  
+They're not, not very high up off the water, are they?
+
+[02:14:38] Art Bell:  
+No.
+
+[02:14:39] Caller 7:  
+No.
+
+[02:14:39] Art Bell:  
+No, no, and, and so the Seattle area, it seems to me, would be particularly- Oh, you're probably sorry you called.
 
 [02:14:47] Caller 7:  
 Well, I am expecting an earthquake for this weekend, and well, you know, I just didn't want to have to move my Y2K bunker.

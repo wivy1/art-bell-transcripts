@@ -1355,13 +1355,13 @@ And I just found out recently that he often took advice from a great Indian sham
 Oh,
 
 [01:31:07] Eric Burdon:  
-His name is Elk Thunder, and Elk Thunder has told me that Hendrix often would meet and converse with Rolling Thunder for strength and well-being and health and direction and all that goes with it. So, if you look at the that AIM situation, that Indian American Indian movement that happened in the 1971 through '73, '74, where there was a lot of the hippies, white hippies, were being influenced by the Indian movement, and although you know the Indians weren't that too happy about that, they didn't say no. They felt that you know it was power to their cause to see these young white kids copying their dress styles and getting the sweat lodges and all of that kind of stuff. And you know there was these charismatic leaders that developed Russell Means, Dennis Banks, Leonard Peltier, who went to jail and I think is still
+His name is Elk Thunder, and Elk Thunder has told me that Hendrix often would meet and converse with Rolling Thunder for strength and well-being and health and direction and all that goes with it. So, if you look at the that AIM situation, that Indian American Indian movement that happened in the 1971 through '73, '74, where there was a lot of the hippies, white hippies, were being influenced by the Indian movement, and although you know the Indians weren't that too happy about that, they didn't say no. They felt that you know it was power to their cause to see these young white kids copying their dress styles and getting the sweat lodges and all of that kind of stuff. And you know there was these charismatic leaders that developed Russell Means, Dennis Banks, Leonard Peltier, who went to jail and I think is still in jail.
 
 [01:32:18] Art Bell:  
-In jail.
+That's right. Yep.
 
 [01:32:19] Eric Burdon:  
-Yep, and all they needed was a definite power and a definite force to rally people to their cause. And Hendrix would have definitely, would have been the guy for that.
+And all they needed was, was a definite power and a definite force to rally people to their cause. And Hendrix would have definitely, would have been the guy for that.
 
 [01:32:33] Art Bell:  
 Well, again, apparently in '79, some college students, University of Santa Barbara, filed for release of some of the FBI files on Hendrix. What they got back? Blank, blank, blank, blank, blank, blank, blank, at blank, blacked out, yeah, sure, stuff. So they were really, really interested in Mr. Hendrix. Really interested.
@@ -2180,7 +2180,7 @@ My guest is Eric Burdon. He was inducted into the Rock and Roll Hall of Fame. Ho
 It was a bit weird because I was on tour in Germany at the time, and my keyboard player came across me and said, "Guess what? You've been inducted into the Rock and Roll Hall of Fame." And I thought, "Oh, that's cool," but I couldn't be there because I was on tour. So the result of that was is that the people at the Rock and Roll Hall of Fame committee they thought that I deliberately snubbed them, which
 
 [02:30:44] Art Bell:  
-Would you do?
+Which you didn't.
 
 [02:30:44] Eric Burdon:  
 Wasn't true at all. It's just that I had a job to do and I couldn't duck out of it.
@@ -2264,10 +2264,10 @@ Yeah, it was. It was in L.A. Going down. I don't exactly remember where, the exa
 Do you remember what car I was driving?
 
 [02:32:57] Caller 16:  
-Was it wasn't even that's the thing. It was like a really I don't you know like it wasn't like a rock star car or anything like that. It was. It was probably
+Was it wasn't even that's the thing. It was like a really I don't you know like it wasn't like a rock star car or anything like that. It was very-
 
 [02:33:05] Eric Burdon:  
-An El Camino pickup truck.
+It was probably my El Camino pickup truck.
 
 [02:33:10] Art Bell:  
 So you ran around for a while in a pickup truck, huh?

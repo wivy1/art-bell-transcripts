@@ -431,10 +431,10 @@ That's frequently how ZetaTalk is described. Yes, it brings a lot of pieces of t
 Yes.
 
 [00:42:20] Nancy Lieder:  
-They've been listening to the buzz out on the news. You know what kind of explanations they're getting. They feel uneasy. It's not coming together. They get to ZetaTalk, and the pieces come together. Basically, our Earth has a history of periodic cataclysms, wandering poles, frozen mastodons found up in the Arctic Circle, and they've got green grass in their tummies. None of this seems to make sense. You know, the scientists don't have an explanation, and we've had such rapid changes since 1995 in the weather. Oh, and the poles are melting. Antarctica is falling off in chunks and floating away as ice cubes. And the government just seems to kind of
+They've been listening to the buzz out on the news. You know what kind of explanations they're getting. They feel uneasy. It's not coming together. They get to ZetaTalk, and the pieces come together. Basically, our Earth has a history of periodic cataclysms, wandering poles, frozen mastodons found up in the Arctic Circle, and they've got green grass in their tummies. None of this seems to make sense. You know, the scientists don't have an explanation, and we've had such rapid changes since 1995 in the weather. Oh, and the poles are melting. Antarctica is falling off in chunks and floating away as ice cubes. And the government just seems to kind of dismiss it.
 
-[00:43:06] Art Bell:  
-North Pole is melting too.
+[00:43:05] Art Bell:  
+North Pole, North Pole is melting too.
 
 [00:43:07] Nancy Lieder:  
 Yes, it is from underneath.

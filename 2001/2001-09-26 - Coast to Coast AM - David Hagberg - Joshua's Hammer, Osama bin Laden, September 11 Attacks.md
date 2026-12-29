@@ -85,13 +85,25 @@ Precisely, so do I.
 And a civilized person would expect to hear some sort of demand, some rationale, twisted even as it might be for what was done, and you know even some statement of we hate you or something or not. No, but nothing. Absolutely nothing. The only thing they want is us dead.
 
 [00:19:17] Caller 1 (Tom):  
-Yes, and I want if I could just say one other thing. I want people to understand our government, our people, people in the world in general have inherent iniquities. That's what God strives against day to day. You know, our government ended the practice of slavery in our country. Slavery existed, but we ended the practice of slavery. That's right. You know, I heard you read something about abortion earlier.
+Yes, and I want if I could just say one other thing. I want people to understand our government, our people, people in the world in general have inherent iniquities. That's what God strives against day to day. You know, our government ended the practice of slavery in our country. Slavery existed, but we ended the practice of slavery.
+
+[00:19:42] Art Bell:  
+That's right.
+
+[00:19:42] Caller 1 (Tom):  
+You know, I heard you read something about abortion earlier.
 
 [00:19:44] Art Bell:  
-Yeah, I was reading something. Well, there are forces for and against. Listen, I've got to go, sir. Okay,
+Yeah, wasn't that something?
+
+[00:19:45] Caller 1 (Tom):  
+Well, there are forces for and against.
+
+[00:19:46] Art Bell:  
+Listen, listen, I've got to go, sir.
 
 [00:19:47] Caller 1 (Tom):  
-Great. I appreciate the time. I appreciate the time, Art.
+Okay, great. I appreciate the time. I appreciate the time, Art.
 
 [00:19:50] Art Bell:  
 All right, take care.
@@ -289,13 +301,31 @@ At this point, probably not.
 Okay. Well, I think I've got it. Thank you very much, Sherry. There is another, not quite as frightening as some, but you get the idea, I'm sure. West of the Rockies, you're on the air. Hello. Hello.
 
 [00:30:51] Caller 3:  
-Oh, I'm sorry. Did you say east? No, it doesn't matter. Are you talking to me?
+Oh, I'm sorry. Did you say east?
+
+[00:30:53] Art Bell:  
+No.
+
+[00:30:53] Caller 3:  
+Well, it doesn't matter.
 
 [00:30:54] Art Bell:  
-Yes, I am. Talking to you.
+No.
 
-[00:30:55] Caller 3:  
-Yes. Yeah. Kind of agreed with some of the stuff she said, but it just gets down to I wanted to ask you about something that I've been thinking about, but it does get down to just if you're attacked, you have to battle. What is it? You know, what else is it, right? Probably a woman. She sounded maybe, you know, that she might have been behind a concentration camp if they hadn't have gone to war.
+[00:30:54] Caller 3:  
+Are you talking to me?
+
+[00:30:55] Art Bell:  
+Yes, I am.
+
+[00:30:56] Caller 3:  
+Talking to me? Yeah.
+
+[00:30:57] Art Bell:  
+Yes.
+
+[00:30:57] Caller 3:  
+Yeah. Kind of agreed with some of the stuff she said, but it just gets down to I wanted to ask you about something that I've been thinking about, but it does get down to just if you're attacked, you have to battle. What is it? You know, what else is it, right? Probably a woman. She sounded maybe, you know, that she might have been behind a concentration camp if they hadn't have gone to war.
 
 [00:31:23] Art Bell:  
 Well,
@@ -1670,7 +1700,13 @@ I have some information for you and David regarding symbolism. I believe Septemb
 It could very well be.
 
 [02:22:28] Caller 12 (Brooke):  
-Yes, I believe I heard that on CNN. Also, according to Monday's Boston Globe, and my cousin lives in Boston, so I'm very conscious and aware of what's been going on in Boston. The bin Laden family is very entrenched in Boston and has been for about 20 years. One of bin Laden's brothers went to Harvard and is a graduate of Harvard and is actually a scholarship in his name at Harvard. Absolutely. And he's a very profound contributor to Harvard, and he actually has 51 brothers that live in Boston and one sister, and they were all taken from Boston by private plane a few days ago, back to Saudi Arabia. They also have six to eight properties in Boston. And when this catastrophe occurred, since many people in Boston are aware of where they live, there was immense police protection at the cost of the taxpayers' expense in Boston to protect them and their properties.
+Yes, I believe I heard that on CNN. Also, according to Monday's Boston Globe, and my cousin lives in Boston, so I'm very conscious and aware of what's been going on in Boston. The bin Laden family is very entrenched in Boston and has been for about 20 years. One of bin Laden's brothers went to Harvard and is a graduate of Harvard and is actually a scholarship in his name at Harvard.
+
+[02:23:03] David Hagberg:  
+Absolutely.
+
+[02:23:04] Caller 12 (Brooke):  
+And he's a very profound contributor to Harvard, and he actually has 51 brothers that live in Boston and one sister, and they were all taken from Boston by private plane a few days ago, back to Saudi Arabia. They also have six to eight properties in Boston. And when this catastrophe occurred, since many people in Boston are aware of where they live, there was immense police protection at the cost of the taxpayers' expense in Boston to protect them and their properties.
 
 [02:23:48] Art Bell:  
 All right. I guess that's not a surprise. A lot of family there, David. Isn't it probable that there are a lot of sleepers here?

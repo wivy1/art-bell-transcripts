@@ -905,7 +905,13 @@ Okay. I was wondering about the death of the dog. Apparently, it was from some k
 Yes, it was.
 
 [01:37:06] Caller 1 (Doris):  
-Right. And that was through clothing.
+Right.
+
+[01:37:08] Jonathan Reed:  
+It-
+
+[01:37:08] Caller 1 (Doris):  
+And that was through clothing?
 
 [01:37:10] Jonathan Reed:  
 Well, the dog had grabbed his forearm and was literally tearing into the flesh of its forearm. And what I saw was almost as if he grabbed the nose of the dog, ripping it back, and then it started to almost implode.
@@ -2039,7 +2045,13 @@ It's all gone.
 It's gone. I had it, but somebody took it away.
 
 [02:42:35] Art Bell:  
-Understood. East of the Rockies, you're on the air with Doctor Reed and Robert Raith. Silent as he has been, most of the time. Yes. Hello.
+Understood. East of the Rockies, you're on the air with Doctor Reed and Robert Raith. Silent as he has been, most of the time.
+
+[02:42:41] Caller 17 (Wayne):  
+Yes, sir.
+
+[02:42:42] Art Bell:  
+Yes. Hello.
 
 [02:42:44] Caller 17 (Wayne):  
 Yes. My name is Wayne. I am in Louisiana.

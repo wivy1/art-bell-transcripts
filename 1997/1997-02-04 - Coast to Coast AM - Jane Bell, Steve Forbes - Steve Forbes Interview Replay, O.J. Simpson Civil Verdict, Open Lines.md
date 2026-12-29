@@ -3918,7 +3918,13 @@ Hello.
 Hello.
 
 [02:36:02] Caller 58 (Dan):  
-Hi. Hi. This is Dan in Denver.
+Hi.
+
+[02:36:03] Art Bell:  
+Hi.
+
+[02:36:04] Caller 58 (Dan):  
+This is Dan in Denver.
 
 [02:36:05] Art Bell:  
 This is Art in Pahrump.
@@ -4293,7 +4299,13 @@ Well, my child is five, and since he was born, he's fascinated by light. So he h
 Well, flashlights were cool, but tame. I tended toward things that were sort of dangerous.
 
 [02:47:44] Caller 65:  
-Yeah. But earth, earthwise, I mean, you know, I mean, light or the skies or the, you know, something like, because your wife is very nature-like, and yourself, you're out there in the desert, and you like the dark skies.
+Yeah. But earth, earthwise, I mean, you know, I mean, light or the skies or the, you know, something like, because your wife is very nature-like, and yourself, you're out there in the desert.
+
+[02:47:57] Art Bell:  
+True.
+
+[02:47:57] Caller 65:  
+And you like the dark skies.
 
 [02:47:59] Art Bell:  
 True. True.
@@ -5253,7 +5265,13 @@ Who?
 Apurimac One.
 
 [03:24:14] Art Bell:  
-Apurimac. Yes. Mm-hmm. By Cusco.
+Apurimac. Yes. Mm-hmm.
+
+[03:24:16] Caller 80 (Don):  
+Oh.
+
+[03:24:16] Art Bell:  
+By Cusco.
 
 [03:24:17] Caller 80 (Don):  
 Well, I'm a former Marine, and I know the bloodline you come from, and I think it's expressing itself quite well in your radio career.

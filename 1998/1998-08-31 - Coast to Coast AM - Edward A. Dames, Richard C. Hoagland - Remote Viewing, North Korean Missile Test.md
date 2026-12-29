@@ -275,10 +275,10 @@ So so what you're saying is you've got I'm sorry. My sources said reverse speech
 Which of course really brought up Ed, because if you were successful, you would have a nuclear event in the Far East triggered by the Japanese. Sorry, triggered by the North Koreans, and there would obviously be some kind of response and ally, which is us.
 
 [00:20:00] Art Bell:  
-Boy, that's a hell of a thing to say. And this
+Boy, that's a hell of a thing to say. And -
 
-[00:20:03] Richard C. Hoagland:  
-Gets back to Qaddafi. Is that Qaddafi is calling for a nuclear Hajj, and a majority of the population in North Korea are is Muslim.
+[00:20:02] Richard C. Hoagland:  
+Where this gets back to Qaddafi. Is that Qaddafi is calling for a nuclear Hajj, and a majority of the population in North Korea are is Muslim.
 
 [00:20:13] Art Bell:  
 Yes, I'm aware.

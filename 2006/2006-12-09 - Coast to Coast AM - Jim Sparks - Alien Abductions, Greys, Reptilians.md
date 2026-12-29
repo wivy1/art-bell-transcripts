@@ -85,10 +85,10 @@ All right. I'll tell you what. We've got a very difficult phone connection. Move
 Okay.
 
 [00:23:50] Art Bell:  
-Okay. Does that
+Okay. Go a-
 
 [00:23:51] Caller 2:  
-Matter?
+Is that any better?
 
 [00:23:52] Art Bell:  
 Yeah. You bet it is. Go ahead.

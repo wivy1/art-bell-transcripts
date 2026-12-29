@@ -250,10 +250,10 @@ You were saying that actually asking the question if there was a peaceful way to
 Yes.
 
 [00:32:52] Caller 5 (John):  
-I believe that if the freedom of speech were actually allowed to the extent that it should be in this country, that we should be able to hear what the Freemen have to say, regardless of whether at this point we agree with them or not, because, in a way, the media, I believe, is somewhat responsible for making sure that their message does not get out. If we had true freedom of speech in this country, we would be able to listen to what they had to say, regardless of the bad checks and all of that, and determine for ourselves what the value of the their objective or opinion was. You know, I have I have read, and I'll try to keep it short. I don't
+I believe that if the freedom of speech were actually allowed to the extent that it should be in this country, that we should be able to hear what the Freemen have to say, regardless of whether at this point we agree with them or not, because, in a way, the media, I believe, is somewhat responsible for making sure that their message does not get out. If we had true freedom of speech in this country, we would be able to listen to what they had to say, regardless of the bad checks and all of that, and determine for ourselves what the value of the their objective or opinion was. You know, I have I have read, and I'll try to keep it short.
 
 [00:33:45] Art Bell:  
-Look. I don't think there is any right to a public forum because you wrote bad checks, or because there's a standoff, or because you've got guns and you're holding the feds back. I don't think that gives you a right to a forum that you otherwise would not have. If they broke the law, then, or it is alleged they have broken the law, then they will have a forum. It's called a courtroom. If they come out.
+I don't - look. I don't think there is any right to a public forum because you wrote bad checks, or because there's a standoff, or because you've got guns and you're holding the feds back. I don't think that gives you a right to a forum that you otherwise would not have. If they broke the law, then, or it is alleged they have broken the law, then they will have a forum. It's called a courtroom. If they come out.
 
 [00:34:14] Caller 5 (John):  
 Yes, I agree totally.
@@ -2236,7 +2236,7 @@ that doesn't wash. I mean, you cannot justify one with the other.
 No, you two two wrongs don't make a right. This is true.
 
 [02:08:25] Art Bell:  
-All right, well, all right, sir. We're going to have to stop it there. You had your airtime. The money has to be there, and if the money isn't there, which it wasn't, then they are hot checks. That's not a hard concept to understand. It's just like if I write a check and I don't have the money to cover it in the bank, you and I and everybody else understands exactly what's going to happen. I have broken the law. You know, I've cutted a check. I've literally stolen. I mean, that's breaking the law. So, I'm not even going to try to argue common law with you. If these guys want to try to make common law apply toward a lien that they have made, well, then fine. But when they wrote checks on liens that had not been satisfied with payment yet on empty accounts, they broke the law. So they need to come out and fight their common law jurisdiction in whatever court they're led into. I guess that's my point. And the FBI and the BATF cannot let this stand. They simply cannot let it stand, and if they do, they're doing all of us a disservice because every other fringe nutcase out there is going to do the same thing and enforce it with guns and bullets, and that just doesn't get it. Wildcard line, you're on the air.
+Thank you. All right, well, all right, sir. We're going to have to stop it there. You had your airtime. The money has to be there, and if the money isn't there, which it wasn't, then they are hot checks. That's not a hard concept to understand. It's just like if I write a check and I don't have the money to cover it in the bank, you and I and everybody else understands exactly what's going to happen. I have broken the law. You know, I've cutted a check. I've literally stolen. I mean, that's breaking the law. So, I'm not even going to try to argue common law with you. If these guys want to try to make common law apply toward a lien that they have made, well, then fine. But when they wrote checks on liens that had not been satisfied with payment yet on empty accounts, they broke the law. So they need to come out and fight their common law jurisdiction in whatever court they're led into. I guess that's my point. And the FBI and the BATF cannot let this stand. They simply cannot let it stand, and if they do, they're doing all of us a disservice because every other fringe nutcase out there is going to do the same thing and enforce it with guns and bullets, and that just doesn't get it. Wildcard line, you're on the air.
 
 [02:09:59] Caller 36 (Charlie):  
 Eh, Charlie, liberal in California.
@@ -2467,7 +2467,7 @@ about Camp Bullis.
 Right.
 
 [02:19:00] Caller 37 (Carolyn):  
-I'll be damned. Well, it's just a thought, and you know, he's not sure, but I can guarantee you this thing is no longer open like it used to be for reserve and all that. It is closed up tight, barbed wire, guards, and all that.
+I'll be danged. Well, it's just a thought, and you know, he's not sure, but I can guarantee you this thing is no longer open like it used to be for reserve and all that. It is closed up tight, barbed wire, guards, and all that.
 
 [02:19:12] Art Bell:  
 We'll check into it.
@@ -3535,13 +3535,7 @@ Yeah, but they sure got the sound, don't they?
 Oh, the sound. Oh, I've got. No, I've got the sound.
 
 [03:08:15] Caller 52:  
-Yeah, you've got the sound.
-
-[03:08:16] Art Bell:  
-But they
-
-[03:08:17] Caller 52:  
-Haven't even found a femur bone yet.
+Yeah, you've got the sound. But they haven't even found a femur bone yet.
 
 [03:08:19] Art Bell:  
 Ah, well, that's right. They haven't. But in the case of chupacabra, they have all these dead animals. Now, what do you think is killing them? I mean, is it lies that that are killing them, or what? So, this guy imagines probably that David Rockefeller and the Rockefellers in general, and probably the various commissions and the Federal Reserve and all that, is responsible for the chupacabra and everything else. West of the Rockies, you're on the air. Hello.

@@ -327,7 +327,13 @@ When my producer sent me the information, the early information on you, Neal, it
 Absolutely nothing.
 
 [00:43:37] Art Bell:  
-And so, apparently, that that is the answer. Absolutely nothing. Really. However, you have the only thing you want to talk about. It says here is, in fact, this theory you have about our Earth. How come? I mean, how do you make the switch from comic books and comics to science?
+And so, apparently, that that is the answer. Absolutely nothing.
+
+[00:43:42] Neal Adams:  
+Really.
+
+[00:43:43] Art Bell:  
+However, you have the only thing you want to talk about. It says here is, in fact, this theory you have about our Earth. How come? I mean, how do you make the switch from comic books and comics to science?
 
 [00:43:59] Neal Adams:  
 Well, I don't know. How does Leonardo da Vinci study science and also be an artist? Many, many people who are in the art field are interested in science and other fields. Otherwise, an active brain falls asleep. So you sort of have to give us the excuse card that we are interested in everything. In other, in order to be a really good artist, you really have to know an awful lot. I have my personal interest in science started at a very young age. I used to read science books the way other people read comic books. I used to read about experiments, and then I'd get to the last page, you know, the experiment, and I'd put my hand over it, and try to figure out exactly what would happen. And then I'd turn the page, and I'd say, "Ah, it exploded!" There you go. So I've always been interested in science, and I use science in an awful lot of things I do. You know, some of the work that I do is design work. I work on amusement parks and stuff like that, and I have to know about ratios of force and all this other stuff. So I actually use science in my practical everyday day-to-day work.
@@ -734,8 +740,8 @@ All right. Well, I - hold on a second. We're at the bottom there. I asked the qu
 [01:43:18] Neal Adams:  
 That reminds me of an Archie Comics joke. Archie and Moose are walking along the street, and Moose has got a very sad look on his face, and Archie says, "Moose, why are you so unhappy?" And Moose says, "Because Miss Grundy said that the Earth will end in like 1 million years." And Archie says, "No, Moose. She said 1 billion years." And Moose looks at him and smiles and says, "Oh, that's better then." It's - you know, everything changes, everything evolves. I'm not in charge of that process. I don't think that we have to worry too much about the Earth because, yeah, we're growing, but we're growing at something like between 6 and 12 inches a year in circumference. So pretty much for a very, very long time, we're not going to have to worry about it.
 
-[01:44:13] Art Bell:  
-Phil in Crossville, Tennessee, sent me an email. It says, "Please ask Neal where in the world did all the water come from to fill the oceans as the Earth expanded?"
+[01:44:11] Art Bell:  
+You don't have to worry. Uh-huh. Phil in Crossville, Tennessee, sent me an email. It says, "Please ask Neal where in the world did all the water come from to fill the oceans as the Earth expanded?"
 
 [01:44:22] Neal Adams:  
 Excellent answer, question. Excellent answer, question. Okay, if you assume that matter gets created, and I'm assuming that matter gets created at the core of the Earth, and that it's not liquid iron, but in fact an empty space, because anything that grows would actually create an empty space. Matter is created, and it starts with hydrogen, and then it goes to helium, and then it just like in our regular solar system turns into the higher elements. Then all those elements get attached to the inside of the Earth in crystal form because all materials and silicates and metals are essentially crystal in nature, and when they cool, they attach in crystal form. Except for the gases, the gases will naturally rise up through the Earth and come out the surface of the Earth in the rifts. Remember, the rifts around the Earth under the oceans, which we don't see, are about 80,000 miles of rifts, and stuff is coming up from them all the time. What's coming up from them? Hydrogen, oxygen, all the gases, sodium, chlorine, all these other things here too.
@@ -776,7 +782,13 @@ Yeah. Those same lines are around the sun. Why? Because the sun is this solar sy
 Got it.
 
 [01:49:40] Neal Adams:  
-So if you combine electromagnetism with gravity, and the physicists have just leapt up again and are smashing their radios, this idiot, if you combine those two, and I think that I can, then all you're saying is that there are two particles in the universe, and there's one force, and it's electromagnetic in nature, and that is. So then you have the Earth, and then you have what you call the Van Allen belts. Gee, the Van Allen belts, aren't they on electromagnetic lines around the Earth? Why? Yes, they are. Aren't there electromagnetic lines around the Earth that protect the Earth from particles that come in from the Sun, which are basically ions and electrons? Ah, we're getting into this particle physics stuff. There's another electromagnetic line that the Moon rides on. So if the Earth grows and the Moon grows, the electromagnetic line of the Earth, that particular line will move outward, and the Moon will stay on it. That's another, but that's theoretical point that I'm making. You can go with the Moon is growing; centripetal centrifugal force will carry it out further, and that would be the best explanation I can give within regular science.
+So if you combine electromagnetism with gravity, and the physicists have just leapt up again and are smashing their radios, this idiot, if you combine those two, and I think that I can, then all you're saying is that there are two particles in the universe, and there's one force, and it's electromagnetic in nature, and that is. So then you have the Earth, and then you have what you call the Van Allen belts. Gee, the Van Allen belts, aren't they on electromagnetic lines around the Earth? Why, yes, they are.
+
+[01:50:12] Art Bell:  
+Mm-hmm.
+
+[01:50:13] Neal Adams:  
+Aren't there electromagnetic lines around the Earth that protect the Earth from particles that come in from the Sun, which are basically ions and electrons? Ah, we're getting into this particle physics stuff. There's another electromagnetic line that the Moon rides on. So if the Earth grows and the Moon grows, the electromagnetic line of the Earth, that particular line will move outward, and the Moon will stay on it. That's another, but that's theoretical point that I'm making. You can go with the Moon is growing; centripetal centrifugal force will carry it out further, and that would be the best explanation I can give within regular science.
 
 [01:50:49] Art Bell:  
 And that. And so we don't notice, Neal. How about this one? If you've listened carefully to Richard C. Hoagland,

@@ -125,7 +125,7 @@ I suspect the dream of flight is nearly as old as man himself. I'm sure as soon 
 Well, of course, you know it's very unique to talk about aircraft and high production because it's never happened. So that's good. We're doing a lot of projecting here, but one of the things that we started out with in this company was to produce an extremely low cost engine, because we knew if you're going to have a lot of power, that you're going to have to produce it cheap if you're going to produce the car inexpensively, and that was a goal of ours set back almost 30 years ago. Now we've been-
 
 [00:24:26] Art Bell:  
-You were looking at the Wankel engine.
+You were looking at the Wankel engine, weren't you?
 
 [00:24:28] Paul Moller:  
 That's right, because it was the only thing that was out there that had a you know a large amount of power in a small package, and was still inexpensive. So we developed the engine, and that meant that the price of the vehicle could be down at the cost of an automobile because the engine price is comparable to that of an automobile. Now again, that's a, for the moment, we'd say a quality automobile, but anything below $50,000 would be very hard for us to project because it would depend on huge numbers of vehicles.

@@ -266,7 +266,13 @@ You're talking a lot about the poles and the North Pole and South Pole.
 Yes.
 
 [00:17:30] Caller 4:  
-I was looking National Geographic, and there was a map in there. Was about some of the exploration of the North Pole back in about the 1830s. Yes. And there were two little crosses on this National Geographic map, showing where the North Pole was in 1835 and where it was when they did the map around 1999.
+I was looking National Geographic, and there was a map in there. Was about some of the exploration of the North Pole back in about the 1830s.
+
+[00:17:38] Art Bell:  
+Yes.
+
+[00:17:40] Caller 4:  
+And there were two little crosses on this National Geographic map, showing where the North Pole was in 1835 and where it was when they did the map around 1999.
 
 [00:17:50] Art Bell:  
 Mm-hmm.
@@ -536,13 +542,25 @@ I think if we capture Bin Laden, I think we should, you know, give him a complet
 Either that, or take him up to the stadium, the famous stadium where the Taliban used to do its executions, and have a women-only night, and just sort of leave him there.
 
 [00:29:53] Caller 9:  
-No, that's a good idea.
+No, that's a good idea also.
 
 [00:29:55] Art Bell:  
-Also. That way, it would be in their hands, not ours, and it would be the women who do the job. Yes, sir. Oh, and they would. Do they do a job on him? Oh my. Oh yeah.
+That way,
 
-[00:30:06] Caller 9:  
-I think that would be complete justice there.
+[00:29:56] Caller 9:  
+I think, uh-
+
+[00:29:56] Art Bell:  
+It would be in their hands, not ours, and it would be the women who do the job.
+
+[00:30:02] Caller 9:  
+Yes, sir.
+
+[00:30:03] Art Bell:  
+Oh, and they would. Do they do a job on him? Oh my.
+
+[00:30:05] Caller 9:  
+Oh yeah. I think that would be complete justice there.
 
 [00:30:08] Art Bell:  
 I appreciate your call, sir. Thank you. Wildcard line, you're on the air. Hello.
@@ -560,7 +578,13 @@ This is Dean calling from Tampa, Florida.
 Yes, Dean.
 
 [00:30:19] Caller 10 (Dean):  
-Yes, sir. I just a question for you. In fact, I've been listening to talk radio since actually I turned you on in 1995 in Anchorage, Alaska, and then I started calling shows in early 2000. And this year, I actually you know down here in Tampa, I just started doing a public access television show. Oh. And my question to you, sir, is I almost got into the point where there's so much out there that every day you know each story we get just a whole new plethora of things to talk about. But one of the things I found, and my question to you, sir, is do you sometimes find suddenly you look up at all the different things you want to talk about and you think to yourself, where's the love, where's the positivity that we try to promote? In fact, I even implore people to even call my show and say if you have anything positive you can find in the newspaper.
+Yes, sir. I just a question for you. In fact, I've been listening to talk radio since actually I turned you on in 1995 in Anchorage, Alaska, and then I started calling shows in early 2000. And this year, I actually you know down here in Tampa, I just started doing a public access television show.
+
+[00:30:33] Art Bell:  
+Ah.
+
+[00:30:34] Caller 10 (Dean):  
+And my question to you, sir, is I almost got into the point where there's so much out there that every day you know each story we get just a whole new plethora of things to talk about. But one of the things I found, and my question to you, sir, is do you sometimes find suddenly you look up at all the different things you want to talk about and you think to yourself, where's the love, where's the positivity that we try to promote? In fact, I even implore people to even call my show and say if you have anything positive you can find in the newspaper.
 
 [00:30:56] Art Bell:  
 No, I almost never say that.
@@ -947,7 +971,13 @@ Well, you know, James, I've never been with you one on one, for example, in my l
 Right, right.
 
 [00:53:57] Art Bell:  
-But I a good friend of mine is Dannion Brinkley. Oh yeah, and Dan I have spent time with, and Dan, he's a wonderful guy. But you don't want to spend a lot of time with him because he absolutely freaks you out. I mean, he will start describing things, cars in certain locations, what's going on right now. He will tell you what's going on hither and yon, and it's unnerving. I mean, it's just not. I don't want to say it's unpleasant, but in some ways it is. It's absolutely unnerving. Do people react that way around you?
+But I a good friend of mine is Dannion Brinkley.
+
+[00:54:00] James Van Praagh:  
+Oh yeah.
+
+[00:54:01] Art Bell:  
+And Dan I have spent time with, and Dan, he's a wonderful guy. But you don't want to spend a lot of time with him because he absolutely freaks you out. I mean, he will start describing things, cars in certain locations, what's going on right now. He will tell you what's going on hither and yon, and it's unnerving. I mean, it's just not. I don't want to say it's unpleasant, but in some ways it is. It's absolutely unnerving. Do people react that way around you?
 
 [00:54:32] James Van Praagh:  
 All the time, all the time. I react that way around me. When I bring through messages to people, I mean, it always blows me away too. Because for instance, I was in New York two weeks ago, and I did a lecture for 500 people, and one of the readings that came through, I said there's a young man here who's a brother who died, and they had the same birth, the birthday one day apart. The man in the last row of the auditorium raised his hand. That's me. I said your brother's here has given me the name Constant, Constance. That's his name. And he went on and on all these details. And this guy stood up and goes, I don't believe in this sort of thing. And the brother said, Well, I know you don't believe this, but I'm going to freak you out right now and make you believe. He proceeded to tell this guy how the left wheel on his trailer carrying the boat fell off on the freeway. He told him how he died, how his grandfather died, what was located in a trunk. I mean, details.
@@ -1280,7 +1310,13 @@ Right.
 You bet she's not, because she's opening up with all that alcohol. It's lowering the vibration of that person, and when you lower that vibration of that prana, life force, you open yourself up to those lower, leveled, unevolved entities.
 
 [01:25:19] Art Bell:  
-All right. Well, here's something then people can do. You say you can simply meditate briefly during the day or for a period of time and cleanse your own aura, force out the negative energy. Is that right? Is that really right?
+All right. Well, here's something then people can do. You say you can simply meditate briefly during the day or for a period of time and cleanse your own aura, force out the negative energy. Is that-
+
+[01:25:31] James Van Praagh:  
+That's right.
+
+[01:25:31] Art Bell:  
+Is that really right?
 
 [01:25:32] James Van Praagh:  
 That's exactly right. That's exactly right. That comes with the development of one's own intuitive responsibility for the self, the spiritual self, and it's an easy thing. What I do every morning when I wake up, when I take my shower in the morning, I cleanse my body, but I also close my eyes and I envision a beautiful, as you call it, the divine light, the God light, the Christ light, whatever you want, whatever anyone wants to call it. That source of all, that unconditional love, entering the body, the top of the head, cleansing every single negative thought, imbalance, impurity, other people's energy out of the body, out of every muscle, cell, organ, and all around the space, and illuminate it and send it right down the drain.
@@ -1313,7 +1349,13 @@ Right.
 Or maybe more than a little, and they're probably worried about their future and where they might be headed. But assuming they generally make it as a C student here on Earth, where are they going to go? What is it going to be like on the other side?
 
 [01:27:20] James Van Praagh:  
-Well, first thing, let's back up what you just said because I want to go that word by word. They worry about their future. They worry about where they're going to go. Okay. Sure. So now they're worried about where they're going to go. Let's stop that and start doing something about it right now. And how they can do something? Be conscious and be aware of their thoughts, of their feelings for other people, what they say to other people, and take responsibility for how you treat one another and how you think of one another. That's the first step. Let's say the average. I'm talking an average person. Remember, this is our schoolroom. This is the place where we learn experiences. We have lessons. We go through situations for soul growth.
+Well, first thing, let's back up what you just said because I want to go that word by word. They worry about their future. They worry about where they're going to go. Okay.
+
+[01:27:27] Art Bell:  
+Sure.
+
+[01:27:27] James Van Praagh:  
+So now they're worried about where they're going to go. Let's stop that and start doing something about it right now. And how they can do something? Be conscious and be aware of their thoughts, of their feelings for other people, what they say to other people, and take responsibility for how you treat one another and how you think of one another. That's the first step. Let's say the average. I'm talking an average person. Remember, this is our schoolroom. This is the place where we learn experiences. We have lessons. We go through situations for soul growth.
 
 [01:27:54] Art Bell:  
 That's why I said C student.
@@ -1532,7 +1574,13 @@ They do.
 They occupy people, and if something that strong is coming at you, there must be some greater force you can use.
 
 [01:38:29] James Van Praagh:  
-Love, love. That's really what it is. Love. There are many techniques I do, and one of the ones I also do is when I scan the aura, and I start from the top of the head down to the midsection, to the bottom, and then I go to either side, the back, and again, it's really having a relationship with your space and knowing yourself. And you can tell when there's something foreign there, when there's something does not feel right. Yes. And many times you'll get a visual of it. I've seen things where it's been. Now this might sound weird. I'm sure you might have heard lizard people or snake people. Have you ever heard that experience before?
+Love, love. That's really what it is. Love. There are many techniques I do, and one of the ones I also do is when I scan the aura, and I start from the top of the head down to the midsection, to the bottom, and then I go to either side, the back, and again, it's really having a relationship with your space and knowing yourself. And you can tell when there's something foreign there, when there's something does not feel right.
+
+[01:38:50] Art Bell:  
+Yes.
+
+[01:38:50] James Van Praagh:  
+And many times you'll get a visual of it. I've seen things where it's been. Now this might sound weird. I'm sure you might have heard lizard people or snake people. Have you ever heard that experience before?
 
 [01:39:01] Art Bell:  
 I have heard of them.
@@ -2213,7 +2261,13 @@ You know, it's easy for people to understand this in a simplistic way. We are al
 Have you ever held a murder weapon?
 
 [02:21:53] James Van Praagh:  
-Yes, I have held a murder weapon. And I used to do kidnappings. I used to work for the police, and I used to go after people who would do kidnappings of children. And it was pretty scary stuff I would see and hold. And I'd pick up things left and right. And part of the miniseries, there's a scene in there. The second half of the miniseries is based upon those, you know, that story about the suicide. Yes. And the murder. And you know, I see these things. Like when I'm doing reading, I'll see the murderer. I'll see the suicide very clearly. I mean, there's so many times I'll say, I'm tasting gunmetal in my mouth. This had to be a suicide.
+Yes, I have held a murder weapon. And I used to do kidnappings. I used to work for the police, and I used to go after people who would do kidnappings of children. And it was pretty scary stuff I would see and hold. And I'd pick up things left and right. And part of the miniseries, there's a scene in there. The second half of the miniseries is based upon those, you know, that story about the suicide.
+
+[02:22:13] Art Bell:  
+Yes.
+
+[02:22:14] James Van Praagh:  
+And the murder. And you know, I see these things. Like when I'm doing reading, I'll see the murderer. I'll see the suicide very clearly. I mean, there's so many times I'll say, I'm tasting gunmetal in my mouth. This had to be a suicide.
 
 [02:22:26] Art Bell:  
 Oh God.

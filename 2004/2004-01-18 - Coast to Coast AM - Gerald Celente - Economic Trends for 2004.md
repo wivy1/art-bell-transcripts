@@ -1553,7 +1553,13 @@ Really?
 Yeah.
 
 [02:00:19] Art Bell:  
-In what form? Coins, bullion, anything? Futures? What?
+In what form? Coins, bullion,
+
+[02:00:21] Gerald Celente:  
+Well, here's another thing.
+
+[02:00:22] Art Bell:  
+Anything? Futures? What?
 
 [02:00:24] Gerald Celente:  
 I don't. Well, you know, doing futures. Wait, I have to tell you, I made a lot of money. It was very miserable. It was. It's not fun to do.

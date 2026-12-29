@@ -1124,10 +1124,16 @@ Yeah.
 They'll get it.
 
 [01:11:18] Jim Bell:  
-It's going to be there, you know. And really, everything on my website is free, so it doesn't really matter to me. I mean, because this is, I mean,
+It's going to be there, you know. And really, everything on my website is free, so it doesn't really matter to me.
+
+[01:11:25] Art Bell:  
+Uh-huh.
+
+[01:11:25] Jim Bell:  
+I mean, because this is, I mean,
 
 [01:11:26] Art Bell:  
-This is coming from your heart.
+So this is coming from your heart.
 
 [01:11:28] Jim Bell:  
 Yeah, and like I, you know, I, you know, like if somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And -

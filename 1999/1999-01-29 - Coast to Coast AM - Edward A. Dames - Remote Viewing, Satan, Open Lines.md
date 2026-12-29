@@ -1325,7 +1325,13 @@ Old hat.
 And I just did not have the time, and that's not something I would do by myself. I would commission all of our company's viewers to do that. Should I do that?
 
 [02:38:28] Art Bell:  
-I think you should do that. Yes, I sure do.
+I think you should do that. Yes, uh-huh.
+
+[02:38:30] Edward A. Dames:  
+Yeah.
+
+[02:38:30] Art Bell:  
+I sure do.
 
 [02:38:31] Edward A. Dames:  
 Yep, I think so too.

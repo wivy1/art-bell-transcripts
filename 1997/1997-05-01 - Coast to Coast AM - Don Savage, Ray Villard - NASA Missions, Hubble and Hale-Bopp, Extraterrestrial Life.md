@@ -599,10 +599,16 @@ About the same thing, huh?
 Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
 
 [01:13:06] Art Bell:  
-All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS-48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS-48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments
+All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS-48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS-48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments on that?
 
-[01:13:52] Don Savage:  
-On that? I don't know if any delayed coverage. No delayed coverage. It comes down as far as far as that goes. It comes down live. Of course, it goes up to the TDRS if it has to, you know, to be transferred around the world. But it comes down. You know, the exceptions would be anything having to do with the help. You know, when they have their medical conferences or personal family conferences.
+[01:13:51] Don Savage:  
+I don't know of any delayed coverage.
+
+[01:13:54] Art Bell:  
+No delayed coverage.
+
+[01:13:55] Don Savage:  
+It comes down, as far as that goes, it comes down live. Of course, it goes up to the TDRS if it has to, you know, to be transferred around the world. But it comes down. You know, the exceptions would be anything having to do with the help. You know, when they have their medical conferences or personal family conferences.
 
 [01:14:18] Art Bell:  
 Sure.
@@ -668,10 +674,10 @@ Yes,
 Extraterrestrial origin.
 
 [01:22:12] Art Bell:  
-There
+There you go.
 
-[01:22:12] Ray Villard:  
-You go. I think number one, they would really want to work on that data very hard and revisit the phenomenon to make sure that they really believed it, because you know again, extraordinary claims require extraordinary evidence. So I think they would be very cautious, very careful. I don't. I certainly don't think they'd get on the phone and call me.
+[01:22:14] Ray Villard:  
+I think number one, they would really want to work on that data very hard and revisit the phenomenon to make sure that they really believed it, because you know again, extraordinary claims require extraordinary evidence. So I think they would be very cautious, very careful. I don't. I certainly don't think they'd get on the phone and call me.
 
 [01:22:36] Art Bell:  
 So, so you might not even know.

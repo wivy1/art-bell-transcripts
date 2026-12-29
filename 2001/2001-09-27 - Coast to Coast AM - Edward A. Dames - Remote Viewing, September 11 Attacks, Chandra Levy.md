@@ -359,10 +359,28 @@ Yes, I think if I could mention three different examples of why I think the Unit
 All right. Number one, it sounds like you're talking from the bottom of a barrel. Are you on some sort of speakerphone?
 
 [00:26:03] Caller 6:  
-No. No. I'm on a payphone.
+No.
+
+[00:26:04] Art Bell:  
+No.
+
+[00:26:04] Caller 6:  
+I'm on a- I'm on a payphone.
 
 [00:26:05] Art Bell:  
-Oh, payphone. All right. All right. Be sure the radio in the background is off. Okay. Proceed.
+Oh, payphone.
+
+[00:26:06] Caller 6:  
+Yeah.
+
+[00:26:06] Art Bell:  
+All right. All right. Be sure the radio in the background is off, please.
+
+[00:26:09] Caller 6:  
+Okay.
+
+[00:26:09] Art Bell:  
+Proceed.
 
 [00:26:10] Caller 6:  
 I wanted to mention three examples if I get time. One is the fact that during the run-up to the Bush, senior Bush's attack on Iraq back in '90, there was an absolutely outrageous propaganda hoax that was orchestrated by the Bush administration against Iraq. It wasn't admitted until in the margins, until a couple of years after the end of the war.
@@ -1070,13 +1088,19 @@ I am not interested in whether or not I've averted it, Art. I do. We're doing tw
 Well,
 
 [01:24:20] Edward A. Dames:  
-I am. I wait. Wait. I'll elaborate. We're doing two things. All of our resources are going into two things. We're checking daily to look at the next major terror attack site.
+I am. I wait. Wait. I'll elaborate. We're doing two things. All of our resources are going into two things. We're checking daily to look at the next major terror attack-
+
+[01:24:33] Art Bell:  
+Right.
+
+[01:24:33] Edward A. Dames:  
+Site.
 
 [01:24:34] Art Bell:  
-Right. Right.
+Right.
 
 [01:24:34] Edward A. Dames:  
-The planned site on the U.S. mainland.
+Site, the planned site on the U.S. mainland.
 
 [01:24:37] Art Bell:  
 Right.
@@ -1388,10 +1412,16 @@ Yes, you're on the air, dear. Where are you?
 I'm in Kingman, Arizona, and I need to talk to Ed off of the thing.
 
 [01:51:43] Art Bell:  
-No, that's it. I'm going to have to hang up on you. No, no.
+No, uh-
+
+[01:51:44] Caller 12:  
+Okay.
+
+[01:51:44] Art Bell:  
+That's it. I'm going to have to hang up on you.
 
 [01:51:45] Caller 12:  
-All right. I've been picking up the same thing that he's been picking up on the trucking.
+No, no. All right. I've been picking up the same thing that he's been picking up on the trucking.
 
 [01:51:50] Art Bell:  
 All right. Without giving the information out because I'm not going to do it on this program.
@@ -1634,7 +1664,13 @@ Take a look at it. Yeah.
 All right. Well.
 
 [02:02:57] Edward A. Dames:  
-And I also said it was unfortunate that sometimes there isn't any, you know, optimum path to recovery. That's the best thing that's out there right now.
+And I also said it was unfortunate that sometimes there isn't any, you know, optimum-
+
+[02:03:03] Art Bell:  
+Yeah.
+
+[02:03:03] Edward A. Dames:  
+Path to recovery. That's, that's the best thing that's out there right now.
 
 [02:03:07] Art Bell:  
 I see. Okay. Very good. With that, west of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -1814,7 +1850,13 @@ Hey, Art. This is Curtis in Western Maryland.
 Yes, Curtis.
 
 [02:11:13] Caller 19 (Curtis):  
-Yes, it's been quite a while since I called in. It's been a real pleasure hearing you back on the air. Great to have you back. Thank you, Ed. I've got a couple of questions for you as far as the remote viewing and psychic abilities.
+Yes, it's been quite a while since I called in. It's been a real pleasure hearing you back on the air. Great to have you back.
+
+[02:11:19] Art Bell:  
+Thank you.
+
+[02:11:20] Caller 19 (Curtis):  
+Um, Ed, I've got a couple of questions for you as far as the remote viewing and psychic abilities.
 
 [02:11:25] Edward A. Dames:  
 Fire away.

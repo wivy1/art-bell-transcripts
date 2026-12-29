@@ -130,8 +130,8 @@ If it's the right asteroid, if it's a carbonaceous chondrite, water is about 20%
 [00:22:34] Art Bell:  
 Richard, I thought there was water on the moon at the poles, right? Didn't they find water?
 
-[00:22:39] Richard C. Hoagland:  
-But there's a big gravity field on the moon. The gravity field of the moon is one sixth that of Earth. It costs money, a lot of money, with rockets that primitive, you know, technology to lift a pound of water from the moon. So what you'd ideally like to have is water in a zero-grav environment in space to ship from point to point in space to build a space industrial infrastructure that basically is operating in a zero-g environment, and that's why this asteroid project is so critical to not just the future of NASA, but to the future of all of us, we need to become a space civilization at warp nine. We are running out of stuff on Earth. We're destroying the planet. We're killing our future, and we're running out of resources. Well, there's infinite resources in space if we can find them and tap them and utilize them, and that's what this project is planning to do. But there was a three-day conference in Houston that began Monday. Was supposed to end tomorrow. It had to be canceled in mid-conference. Why? Because all the NASA people who have airplane tickets and using their NASA credit cards have to go home because they can't pay anybody anymore. The government has shut down NASA.
+[00:22:38] Richard C. Hoagland:  
+There is. But there's a big gravity field on the moon. The gravity field of the moon is one sixth that of Earth. It costs money, a lot of money, with rockets that primitive, you know, technology to lift a pound of water from the moon. So what you'd ideally like to have is water in a zero-grav environment in space to ship from point to point in space to build a space industrial infrastructure that basically is operating in a zero-g environment, and that's why this asteroid project is so critical to not just the future of NASA, but to the future of all of us, we need to become a space civilization at warp nine. We are running out of stuff on Earth. We're destroying the planet. We're killing our future, and we're running out of resources. Well, there's infinite resources in space if we can find them and tap them and utilize them, and that's what this project is planning to do. But there was a three-day conference in Houston that began Monday. Was supposed to end tomorrow. It had to be canceled in mid-conference. Why? Because all the NASA people who have airplane tickets and using their NASA credit cards have to go home because they can't pay anybody anymore. The government has shut down NASA.
 
 [00:23:56] Art Bell:  
 Okay. So I get it.
@@ -1722,16 +1722,31 @@ How much we missed you in the distance.
 Thank you.
 
 [02:49:00] Caller 5:  
-I was wondering if you've heard of Riley Martin. He does another talk show on Sirius, on 101 on Tuesdays, and he's wrote a book, The Coming of Tan. He said he was abducted as a child, and been years, and they finally gave him his memories back, and now he remembers everything, and man, he's got a long story to tell. Have you heard of him?
+I was wondering if you've heard of Riley Martin. He does another talk show on Sirius, on 101 on Tuesdays, and he's wrote a book, The Coming of Tan. He said he was abducted as a child, and been years, and they finally gave him his memories back, and now he remembers everything, and man, he's got a long story to tell. Have you heard of him, or-
 
 [02:49:30] Whitley Strieber:  
 No, I have not.
 
 [02:49:32] Caller 5:  
-Yeah, no.
+You hadn't, huh?
+
+[02:49:33] Whitley Strieber:  
+No.
 
 [02:49:33] Art Bell:  
-Actually, I have. I have. Yes, I've heard of him. I've not heard the show, but another experiencer apparently.
+Actually, I have.
+
+[02:49:33] Caller 5:  
+He's a good one to-
+
+[02:49:35] Art Bell:  
+I have.
+
+[02:49:35] Caller 5:  
+You have, Art?
+
+[02:49:36] Art Bell:  
+Yes, I've heard of him. I've not heard the show, but another experiencer apparently.
 
 [02:49:42] Whitley Strieber:  
 Well, that's great. I mean, that he has a show and everything. It's a good sign. Maybe people start to get used to this.
