@@ -887,7 +887,13 @@ No, no. So we smelled that. It was a high vibrational thing. So that also told u
 Is that how it began for you? I mean, it just started.
 
 [01:20:25] Ronnie Rennae Foster:  
-Yeah, I think the first time was when I was taking my EMT class, and I was riding with my professor, who was a paramedic for the fire department, and we got a call that said, "Oh, gunshot wound to the head," and we went there, and my job was to do what's called bagging. I had to bag him, you know, to breathe for him with this ambu bag, and he was dead. But he, we were trying to keep his organs alive.
+Yeah, I think the first time was when I was taking my EMT class, and I was riding with my professor, who was a paramedic for the fire department,
+
+[01:20:36] Art Bell:  
+Right.
+
+[01:20:36] Ronnie Rennae Foster:  
+and we got a call that said, "Oh, gunshot wound to the head," and we went there, and my job was to do what's called bagging. I had to bag him, you know, to breathe for him with this ambu bag, and he was dead. But he, we were trying to keep his organs alive.
 
 [01:20:57] Art Bell:  
 Right.
@@ -1607,7 +1613,13 @@ Okay.
 Yeah.
 
 [02:10:06] Ronnie Rennae Foster:  
-Well, you know what I was getting, and this is kind of weird, and I guess there's no way to confirm it, but I think your daughter was a twin In the womb, and the one twin didn't make it, but she did, and this girl is her twin and stays with her even though she doesn't have a physical body. She's there in spirit with her.
+Well, you know what I was getting, and this is kind of weird, and I guess there's no way to confirm it, but I think your daughter was a twin In the womb, and the one twin didn't make it, but she did, and this-
+
+[02:10:22] Caller 3 (Greg):  
+Yeah.
+
+[02:10:23] Ronnie Rennae Foster:  
+This girl is her twin and stays with her even though she doesn't have a physical body. She's there in spirit with her.
 
 [02:10:31] Art Bell:  
 That'd be weird.
@@ -1760,7 +1772,13 @@ Exactly.
 You know as a demon anyway, if it's in your world to do that, if you're a very religious person, you're going to look at it that way.
 
 [02:19:35] Laura Lee Mistycah:  
-Exactly, people are so predisposed to that and so judgmental that they perceive everything that they don't understand is bad and dark and evil, and sometimes it is, sometimes it's not.
+Exactly, people are so predisposed to that and so judgmental
+
+[02:19:40] Art Bell:  
+Absolutely.
+
+[02:19:40] Laura Lee Mistycah:  
+that they perceive everything that they don't understand is bad and dark and evil, and sometimes it is, sometimes it's not.
 
 [02:19:48] Art Bell:  
 All right, well here's another one.
@@ -2126,10 +2144,40 @@ I don't ever put anybody in there.
 She doesn't ever put anybody in there. She lets me do that. I do the dirty work.
 
 [02:45:23] Ronnie Rennae Foster:  
-She does. You know, I either send them to the to back to God or to give them to her. But poltergeist, maybe we should talk about that because what we have found in our experience that there is no such thing as a poltergeist. But what it is is an indigo. Here we're back to indigos again. Maybe having a little hissy fit, and because they are so telekinetic, yes, things go boom and bang and crash and crack, and it's not really another entity. It's okay, it's themselves.
+She does. You know, I either send them to the to back to God or to give them to her. But poltergeist, maybe we should talk about that because what we have found in our experience that there is no such thing as a poltergeist. But what it is is an indigo. Here we're back to indigos again. Maybe having a little hissy fit, and because they are so, um-
+
+[02:45:50] Laura Lee Mistycah:  
+Telekinetic.
+
+[02:45:51] Ronnie Rennae Foster:  
+Yes, things go boom and bang and crash-
+
+[02:45:54] Art Bell:  
+Right.
+
+[02:45:54] Ronnie Rennae Foster:  
+and crack,
+
+[02:45:56] Art Bell:  
+Right.
+
+[02:45:56] Ronnie Rennae Foster:  
+and it's not really another entity. It's-
+
+[02:45:58] Art Bell:  
+Okay.
+
+[02:45:59] Ronnie Rennae Foster:  
+It's-
+
+[02:45:59] Laura Lee Mistycah:  
+It's themselves.
+
+[02:46:00] Ronnie Rennae Foster:  
+Indigo. Yeah.
 
 [02:46:01] Art Bell:  
-Yeah, yeah. Okay, I'm sort of with you here. In fact, in most of these cases, there is a young child or a teenage girl. They seem to be
+Yeah. Okay, I'm sort of with you here. In fact, in most of these cases, there is a young child or a teenage girl. They seem to be
 
 [02:46:09] Laura Lee Mistycah:  
 Absolutely
@@ -2219,7 +2267,13 @@ Are you there? You're losing me. I don't know what you mean by Zodiac. He was do
 The ghost of the Zodiac Killer. He was. Oh. They were doing a live program where this guy worked.
 
 [02:51:18] Art Bell:  
-Okay. Well, let me imagine. I wait, wait. Can I guess? Can I guess? I said, can I guess?
+Okay. Well, let me imagine. I wait, wait. Can I guess? Can I guess?
+
+[02:51:24] Caller 13 (Joe):  
+Pardon me?
+
+[02:51:25] Art Bell:  
+I said, can I guess?
 
 [02:51:29] Caller 13 (Joe):  
 Well, anyway, he got fired.
@@ -2578,7 +2632,19 @@ I'm sorry.
 I'm really hurt. All right, Hawaii, Hawaii, really, Sarah. Hello, in Hawaii, how are you?
 
 [03:14:09] Caller 21 (Sarah):  
-Aloha, Art, and Mega Roswells to you. And I'm calling in to ask these gals a question. Out here, you know, in the middle of the Pacific, that we get a lot of interesting things going on, like most other places. However, at night, when I go to bed and I'm laying there reading, and this happens nearly every night, I see what looks like big manta rays. They just kind of come in and glide through the ceiling and around the room, and sometimes they're black, and sometimes they're gray, and sometimes they're a real light color. Kind of like
+Aloha, Art,
+
+[03:14:10] Art Bell:  
+Thank you.
+
+[03:14:10] Caller 21 (Sarah):  
+and Mega Roswells to you.
+
+[03:14:14] Art Bell:  
+Thank you.
+
+[03:14:15] Caller 21 (Sarah):  
+And I'm calling in to ask these gals a question. Out here, you know, in the middle of the Pacific, that we get a lot of interesting things going on, like most other places. However, at night, when I go to bed and I'm laying there reading, and this happens nearly every night, I see what looks like big manta rays. They just kind of come in and glide through the ceiling and around the room, and sometimes they're black, and sometimes they're gray, and sometimes they're a real light color. Kind of like
 
 [03:14:59] Art Bell:  
 They're kind of like they're swimming.

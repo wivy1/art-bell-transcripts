@@ -397,7 +397,13 @@ I know, boy. Is there ever? All right, hold tight, Dannion. We're at the top. An
 Bell.
 
 [00:38:45] Art Bell:  
-Yes, sir. All right. You're standing. Dannion. So you had a heart valve put in. Then you had to start taking this horrid little stuff called Coumadin, which is basically rat poison.
+Yes, sir. All right.
+
+[00:38:47] Dannion Brinkley:  
+You're standing.
+
+[00:38:49] Art Bell:  
+Dannion. So you had a heart valve put in. Then you had to start taking this horrid little stuff called Coumadin, which is basically rat poison.
 
 [00:39:01] Dannion Brinkley:  
 Well, it does two things, Art. It keeps me alive, and it'll probably be what kills me. So you know, in the you know that's part of things that you really look at in your life. Here is the thing that keeps me alive, and yet because of its corpse as a drug in your system that you must take for the rest of your life.
@@ -2070,7 +2076,7 @@ Thanks, Art, and I love everybody, and I thank them, and God bless Art Bell and 
 Good night, my friend.
 
 [02:33:55] Dannion Brinkley:  
-Good night, thanks, Art. Take care.
+Good night, thanks, Art.
 
-[02:33:57] Art Bell:  
-That's Dannion Brinkley. I'm Art Bell, and that's it from the windy high desert this night. Tomorrow night, Robert Ghost Wolf. Good night.
+[02:33:56] Art Bell:  
+Take care. That's Dannion Brinkley. I'm Art Bell, and that's it from the windy high desert this night. Tomorrow night, Robert Ghost Wolf. Good night.

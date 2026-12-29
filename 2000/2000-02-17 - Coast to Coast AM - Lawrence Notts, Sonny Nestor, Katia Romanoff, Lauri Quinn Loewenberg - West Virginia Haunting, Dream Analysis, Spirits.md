@@ -3098,16 +3098,22 @@ And so you're seeing the back of your head, aren't you?
 Right. Yeah, with my tooth gun and everything. Hey.
 
 [03:08:14] Art Bell:  
-Oh.
+Oh, brother.
 
 [03:08:14] Caller 9 (Wolfe):  
 He's looking over at me and he's driving. He's looking over me. So. Okay. I'm going. All right.
 
 [03:08:20] Art Bell:  
-Only Canadians take things like this. Okay. So there I was sitting. Yeah.
+Only Canadians take things like this. Okay. So
+
+[03:08:23] Caller 9 (Wolfe):  
+Yeah.
+
+[03:08:23] Art Bell:  
+There I was sitting.
 
 [03:08:25] Caller 9 (Wolfe):  
-So I, I figure, okay, I'll try that pushing forward thing that way.
+Yeah. So I, I figure, okay, I'll try that pushing forward thing that way.
 
 [03:08:28] Art Bell:  
 Good.
@@ -3410,7 +3416,7 @@ Hey, Art. I made it through.
 Just barely. I mean, we're almost out of time here.
 
 [03:20:20] Caller 13 (Mike):  
-And this is Mike in Puyallup, Washington.
+And this is Mike in Puyallup, Washington State.
 
 [03:20:22] Art Bell:  
 Yes, sir. Yes, sir.

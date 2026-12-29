@@ -741,7 +741,13 @@ Back in 1948, the book Brave New World by Aldous Huxley, Brave New World.
 Yes.
 
 [00:59:32] Jordan Maxwell:  
-In the introduction, written by Julian Huxley, it's an interesting quotation. We're talking about 1948. It says, Quote: "As political and economic freedom diminishes, sexual freedom tends compensatingly to increase, and the dictator, unless he needs cannon fodder and families with which to colonize empty and conquered territories, this dictator will do well to encourage that freedom, in conjunction with the freedom to daydream under the influence of dope, the movies and the radio. It will help his- It will help to reconcile his subjects to the servitude, which is now their fate." End quote.
+In the introduction, written by Julian Huxley, it's an interesting quotation. We're talking about 1948. It says, Quote: "As political and economic freedom diminishes, sexual freedom tends compensatingly to increase,
+
+[00:59:50] Art Bell:  
+Mm-hmm.
+
+[00:59:51] Jordan Maxwell:  
+and the dictator, unless he needs cannon fodder and families with which to colonize empty and conquered territories, this dictator will do well to encourage that freedom, in conjunction with the freedom to daydream under the influence of dope, the movies and the radio. It will help his- It will help to reconcile his subjects to the servitude, which is now their fate." End quote.
 
 [01:00:15] Art Bell:  
 All right. So let me give you a quote from somebody who just sent a fax in Charleston, South Carolina. "This man on Dreamland saying the Catholics are a group subversive in nature. Well, I just hate it when people attack a very wealthy church that is, quote, very moral and has not changed like other churches. I am a Catholic, and the Pope is not Jim Jones or David Koresh. This guy must be suffering from paranoid delusions." How do you respond to that?
@@ -836,7 +842,13 @@ I don't think there's anything to respond to. I mean, he had his opinion, and I'
 All right, we'll leave it there then. West of the Rockies, you're on the air with Jordan Maxwell. Hello. No, east of the Rockies, you're on the air with Jordan Maxwell. Hi.
 
 [01:06:00] Caller 8:  
-Hello, Jordan. I would like to ask you some questions about some things I've been hearing you say. I'm right now trying to form an opinion about what I think of secret societies. I've had friends of mine tell me about groups like the CFR, the Trilateral. I've had the mention a word like the Illuminati that you've mentioned. They call it the Order of the Illuminati. I'd like to know what you think about all those, the One World Government, the worldly conspiracies, and that sort of thing. I don't know really what to think of it yet, and I'll get off the phone and let you comment. Thanks a lot. I think you're very informative.
+Hello, Jordan. I would like to ask you some questions about some things I've been hearing you say.
+
+[01:06:06] Jordan Maxwell:  
+Uh-huh.
+
+[01:06:06] Caller 8:  
+I'm right now trying to form an opinion about what I think of secret societies. I've had friends of mine tell me about groups like the CFR, the Trilateral. I've had the mention a word like the Illuminati that you've mentioned. They call it the Order of the Illuminati. I'd like to know what you think about all those, the One World Government, the worldly conspiracies, and that sort of thing. I don't know really what to think of it yet, and I'll get off the phone and let you comment. Thanks a lot. I think you're very informative.
 
 [01:06:40] Jordan Maxwell:  
 All right, thank you. I tend to believe that some of the greatest people in our history have believed in such things. If you will let me, I would like to quote George Washington. In let's see, 1798, September 25. I have a photocopy of a letter by George Washington to one of his friends, where he said, "I have heard, I have heard much of the nefarious and the dangerous plans and the doctrines of the Illuminati." And then a second letter, he says, "It was not my intention to doubt that the doctrines of the Illuminati and the principles of Jacobinism had not spread in the United States. On the contrary, no one is more truly satisfied of this fact than I am." Then he goes on to say- George Washington goes on to say, that individual, he talks about Freemasons, and then he says, "I do not believe that all Freemasons are guilty of this kind of thing, of this kind of conspiratorial action." But then he says, "But that individual of them, individuals of them, may have done this, or that the founder or instruments employed to found the democratic societies in the United States may have had these objects in mind, and actually had the separation of the people from their government is too evident to be questioned."

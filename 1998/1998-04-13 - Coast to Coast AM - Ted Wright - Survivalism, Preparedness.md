@@ -1928,10 +1928,10 @@ Makes sense.
 But the caves are large caves, and that it's true that they are at a certain temperature. But when it gets very cold, they also go to a very low temperature.
 
 [02:04:25] Art Bell:  
-All right. West of the Rockies, you're on the air with Ted Wright and Art Bell.
+All right. West of the Rockies, you're on the air with Ted Wright and Art Bell. Hello.
 
 [02:04:31] Caller 18:  
-Hello. Hi.
+Hi.
 
 [02:04:31] Art Bell:  
 Hi. Where are you?
@@ -3131,10 +3131,10 @@ See what you can do.
 I will do that.
 
 [02:52:53] Art Bell:  
-Bless your heart. Thank you. Oh, I'd love to. Oh, I'd love to interview the Dalai Lama. Of course. Actually, I think she told Scott that if he went in reverse, he'd probably end up in some prior life. East of the Rockies, you're on the air.
+Bless your heart. Thank you. Oh, I'd love to. Oh, I'd love to interview the Dalai Lama. Of course. Actually, I think she told Scott that if he went in reverse, he'd probably end up in some prior life. East of the Rockies, you're on the air. Hi.
 
 [02:53:11] Caller 32 (Doran):  
-Hi. Hi, Arthur.
+Hi, Art.
 
 [02:53:13] Art Bell:  
 Oh, you're not too loud. You're going to have to get right up on your phone and yell at us.
@@ -3443,10 +3443,10 @@ Oh, I'd be dead then. If you've got to be pure of body, pure of heart, then I'd 
 Well, you don't have to be pure of heart and pure of body forever. Because I'm going to tell you something. There's some very wicked people out there with time travel.
 
 [03:01:33] Art Bell:  
-Well, that's what I've been hearing. I appreciate the call. Thank you. Time thieves. It figures, right? Now there would be something you could do. You could go to another time, and you could steal, and what a getaway! And you're gone. Wonder if that's where some things actually have gone. First-time caller line, you're on the air.
+Well, that's what I've been hearing. I appreciate the call. Thank you. Time thieves. It figures, right? Now there would be something you could do. You could go to another time, and you could steal, and what a getaway! And you're gone. Wonder if that's where some things actually have gone. First-time caller line, you're on the air. Hi.
 
 [03:01:57] Caller 35:  
-Hi. Hey, Art. I was just wondering. I had a couple of questions. Do you got any pictures of that time travel machine on there?
+Hey, Art. I was just wondering. I had a couple of questions. Do you got any pictures of that time travel machine on there?
 
 [03:02:02] Art Bell:  
 Yeah, I'll tell you what. I put it up on my studio cam once, but I have taken some rather good 35-millimeter photographs of it, and I'm going to get those developed and scanned and on the website. All right.

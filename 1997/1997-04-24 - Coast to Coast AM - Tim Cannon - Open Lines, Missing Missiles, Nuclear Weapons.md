@@ -554,10 +554,10 @@ Oh, really?
 I had to explain to them.
 
 [00:29:20] Art Bell:  
-Well, not everybody pays attention. Now, yes, I've seen that. It's on the internet. It's all over the place. East of the Rockies, you're on the air.
+Well, not everybody pays attention. Now, yes, I've seen that. It's on the internet. It's all over the place. East of the Rockies, you're on the air. Hi.
 
 [00:29:29] Caller 8:  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
 [00:29:30] Art Bell:  
 Hello.
@@ -1252,10 +1252,10 @@ It may have. Yeah, we think that it has, but we don't know. So there you go.
 Okay.
 
 [01:03:36] Art Bell:  
-Well, that was it. Well, anyway, glad you're now informed. West of the Rockies, you're on the air.
+Well, that was it. Well, anyway, glad you're now informed. West of the Rockies, you're on the air. Hi.
 
-[01:03:41] Caller 18 (Dan):  
-Hi. Hi, Art.
+[01:03:42] Caller 18 (Dan):  
+Hi, Art.
 
 [01:03:43] Art Bell:  
 Hello.
@@ -1861,7 +1861,7 @@ It would be morning, yes.
 It would be. I'm in Redding, California.
 
 [01:23:54] Art Bell:  
-Ah.
+Ah, Redding.
 
 [01:23:55] Caller 28:  
 I'm an over-the-road truck driver. I live in Oklahoma.

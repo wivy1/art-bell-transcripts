@@ -1381,10 +1381,16 @@ Good for the economy. Yes,
 But our best evidence indicates that it's probably the wastewater well injections, which are a pretty recent technology that could be contributing to the
 
 [02:15:21] Art Bell:  
-Earthquakes.
+Earthquakes?
 
 [02:15:22] Caller 15:  
-Earthquakes, right? But fracking itself has been around for a very long time.
+Increase in earthquakes, right.
+
+[02:15:24] Art Bell:  
+Mm-hmm.
+
+[02:15:25] Caller 15:  
+But fracking itself has been around for a very long time.
 
 [02:15:30] Art Bell:  
 Helps stabilize things and helps people walk straighter lines and makes birds sing prettier tunes. I appreciate

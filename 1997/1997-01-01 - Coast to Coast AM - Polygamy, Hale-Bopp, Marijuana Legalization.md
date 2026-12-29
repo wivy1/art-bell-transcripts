@@ -538,7 +538,7 @@ Good talking to you.
 Take care. Well, there's plenty of you know. See, I still don't get it. There's plenty of hard-hearted people out there now, more today perhaps than ever. I don't know that that precisely explains why. Why they were allowed then to have multiple wives, but we are not now. Just exactly whose law is that, anyway? I think it's one of those very gray areas myself. East of the Rockies, you're on the air.
 
 [00:38:48] Caller 10 (Donald):  
-Good morning, Art. This is Donald from KRV in Russell. How you doing?
+Good morning, Art. This is Donald from KRV in Russellville. How you doing?
 
 [00:38:51] Art Bell:  
 I'm just fine.

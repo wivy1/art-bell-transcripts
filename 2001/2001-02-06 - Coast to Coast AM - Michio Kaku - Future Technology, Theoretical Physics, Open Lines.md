@@ -215,7 +215,13 @@ Yeah.
 Catholic Church always does it. All right. I'll look into it. Thank you very much for the call. I guess maybe it's just been so ingrained into me that I kind of think that's how it happened. But you never know. West of the Rockies, you're on the air. Hello.
 
 [00:26:46] Caller 3:  
-Hi, Art. Hello. How are you?
+Hi, Art.
+
+[00:26:46] Art Bell:  
+Hello.
+
+[00:26:47] Caller 3:  
+How are you?
 
 [00:26:47] Art Bell:  
 I'm okay.
@@ -2387,7 +2393,13 @@ If you were to ask the question, "Is the cat dead or alive?" the answer is, well
 All right. Well, that explains it. All right. Back to the phones. Wildcard line. You're on the air with Dr. Michio Kaku. Hi.
 
 [03:16:05] Caller 18:  
-Oh, good morning. Good morning. Yes, I wanted to ask. And back to global warming, which is something that's really concerned me for a while, and I'm not sure how controversial it still is. But it's pretty much most scientists agree that it does exist. But I wanted to ask you how you or your colleagues reacted to that issue when it was during the election debates when George Bush said he didn't believe that it existed and it concerned me because I wonder how many people that voted for him also agree with that. And I wanted to ask you because if our leader has this opinion, how can we go forward and you know make some progress? And have you or your colleagues ever thought about trying to give endorsements to candidates that you know understand this process and or form a party yourself or anything like that, so we can make some progress? Because I think if you stay aloof, maybe we'll never go forward on this.
+Oh, good morning.
+
+[03:16:06] Art Bell:  
+Good morning.
+
+[03:16:07] Caller 18:  
+Yes, I wanted to ask. And back to global warming, which is something that's really concerned me for a while, and I'm not sure how controversial it still is. But it's pretty much most scientists agree that it does exist. But I wanted to ask you how you or your colleagues reacted to that issue when it was during the election debates when George Bush said he didn't believe that it existed and it concerned me because I wonder how many people that voted for him also agree with that. And I wanted to ask you because if our leader has this opinion, how can we go forward and you know make some progress? And have you or your colleagues ever thought about trying to give endorsements to candidates that you know understand this process and or form a party yourself or anything like that, so we can make some progress? Because I think if you stay aloof, maybe we'll never go forward on this.
 
 [03:17:01] Art Bell:  
 All right. Well, that's a pretty good question. Just like when the atomic bomb was about to be unveiled to the world, scientists did get together and try to take some action. What about it, Doctor?
@@ -2513,7 +2525,19 @@ Yes, indeed.
 So that's going to cause a lot of problems 20 years down the line.
 
 [03:27:23] Art Bell:  
-All right, west of the Rockies, you're on the air with Dr. Kaku. Good morning. Hi. Hello. Turn your radio off, please. All right, and tell us where you're calling from.
+All right, west of the Rockies, you're on the air with Dr. Kaku. Good morning.
+
+[03:27:28] Caller 21:  
+Hi.
+
+[03:27:28] Art Bell:  
+Hello. Turn your radio off, please.
+
+[03:27:30] Caller 21:  
+I'm doing that right now.
+
+[03:27:31] Art Bell:  
+All right, and tell us where you're calling from.
 
 [03:27:33] Caller 21:  
 I'm calling from Seattle, Washington.

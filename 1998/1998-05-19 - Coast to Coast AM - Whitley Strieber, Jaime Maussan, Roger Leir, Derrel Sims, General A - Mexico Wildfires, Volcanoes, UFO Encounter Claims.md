@@ -1428,7 +1428,13 @@ But yeah, maybe their ranks are different. I don't know.
 Yeah, could be. I appreciate the call. Thank you. As I said, a presentation of that sort is kind of like a giant Rorschach test, and everybody either picks something apart or notices something different or hears something a little differently, and so you get many, many different reactions. Wildcard line, you're on the air.
 
 [02:16:34] Caller 4:  
-Hello. Hello. I'm calling from Ventura County.
+Hello.
+
+[02:16:35] Art Bell:  
+Hello.
+
+[02:16:35] Caller 4:  
+I'm calling from Ventura County.
 
 [02:16:37] Art Bell:  
 Yes, ma'am.

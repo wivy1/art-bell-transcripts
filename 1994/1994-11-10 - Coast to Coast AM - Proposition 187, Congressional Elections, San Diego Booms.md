@@ -3543,7 +3543,7 @@ Hello. How are you, Art?
 I'm very well, sir.
 
 [03:03:57] Caller 57 (Dave):  
-This is Dave from St. Louis on KML. I'm not KSD.
+This is Dave from St. Louis on KMO- on, uh, KSD.
 
 [03:04:01] Art Bell:  
 Very good.

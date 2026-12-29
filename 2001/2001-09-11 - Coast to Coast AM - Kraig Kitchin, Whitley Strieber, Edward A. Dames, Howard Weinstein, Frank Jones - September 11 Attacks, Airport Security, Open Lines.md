@@ -705,7 +705,13 @@ All right, sir.
 I'm a Canadian living here, and I've been living here for over two years. I teach in a bilingual school, and in our school this morning we had the news-the first thing that happened-and the kids and teachers have been devastated. Mexico is in total shock. To put it bluntly,
 
 [00:55:35] Art Bell:  
-You're so correct. I'm everybody's in shock, I guess, and I'm beginning to find out that seems to be the case worldwide. Is Mexican television and media? Since you're bilingual, you can certainly tell us how the media is reacting there.
+You're so correct. I'm everybody's in shock, I guess, and I'm beginning to find out that seems to be the case worldwide.
+
+[00:55:44] Caller 10 (Eli):  
+Right.
+
+[00:55:44] Art Bell:  
+Is Mexican television and media? Since you're bilingual, you can certainly tell us how the media is reacting there.
 
 [00:55:51] Caller 10 (Eli):  
 Oh, they're reporting it exactly the way it's happening, and English and Spanish television is right to the second. And the expression is like I just said: total shock, dismay. They can't believe that such a horrendous thing would happen, you know, in this modern day and age.
@@ -1402,10 +1408,22 @@ But you know, as time went on, and I changed the channel, I noticed everybody el
 Well, he has a lot of money.
 
 [01:56:01] Caller 22:  
-Yes, and you know he basically what he was saying was you know you need to turn some other stones over and look other places. And the one guy that was interviewing him basically said Saddam Hussein, and he says, "Well, I'm not going to say yes or no, but they might want to look there too."
+Yes, and you know he basically what he was saying was you know you need to turn some other stones over and look other places. And the one guy that was interviewing him basically said Saddam Hussein, and he says, "Well, I'm not going to say yes or no, but—"
+
+[01:56:17] Art Bell:  
+Mm-hmm.
+
+[01:56:18] Caller 22:  
+"They might want to look there too."
 
 [01:56:20] Art Bell:  
-Well, as I- yeah, as I reported just before you got on the air, CNN's running a little thing now suggesting that our legislators are being told that there's now a reasonable high confidence that it was Bin Laden.
+Well, as I-
+
+[01:56:20] Caller 22:  
+Maybe they're-
+
+[01:56:21] Art Bell:  
+Yeah, as I reported just before you got on the air, CNN's running a little thing now suggesting that our legislators are being told that there's now a reasonable high confidence that it was Bin Laden.
 
 [01:56:34] Caller 22:  
 Okay, do you think he was acting alone?
@@ -1480,7 +1498,7 @@ About the plane in Pennsylvania.
 And what are they saying?
 
 [01:59:12] Caller 23 (Brandi):  
-Vaporized. Wife of one of the passengers said she got a cell phone from her husband. Apparently, he managed to barricade himself into the restroom long enough to call her, and he called her and said that there, they took all the stewardesses into the back and started killing them to get the crew to come out, and then they took over.
+Vaporized. They have a- the wife of one of the passengers said she got a cell phone from her husband. Apparently, he managed to barricade himself into the restroom long enough to call her, and he called her and said that there, they took all the stewardesses into the back and started killing them to get the crew to come out, and then they took over.
 
 [01:59:36] Art Bell:  
 Oh yes.
@@ -2148,7 +2166,7 @@ Yep. But even then, when something like that happens, you would expect one pilot
 Yeah,
 
 [02:49:53] Caller 36 (Dave):  
-Grab the you know grab something handy nearby and.
+Grab the- you know, grab something handy nearby and try-
 
 [02:49:56] Art Bell:  
 Well, I guess the answer is when people are prepared to give their life to accomplish their goal. It's in terrorism. It's very difficult, if not impossible, to stop them.

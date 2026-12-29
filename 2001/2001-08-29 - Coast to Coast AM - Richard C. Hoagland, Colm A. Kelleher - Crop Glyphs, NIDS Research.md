@@ -1203,7 +1203,7 @@ All right, sir. Thank you very much. That's exactly the kind of thing that you'r
 Yes, exactly.
 
 [01:47:42] Art Bell:  
-What was the report? Did you get just something massive in Maine? I have not heard anything.
+What was the report? Did you get just something massive in Maine? I had not heard anything.
 
 [01:47:47] Colm Kelleher:  
 Yeah, it was on the internet actually in the last couple of days, and I can't remember which site it was on, but I came across a very, very large UFO just as he described. But details are really scanty, and quite honestly, before the call, we hadn't followed it up because of the lack of detail.

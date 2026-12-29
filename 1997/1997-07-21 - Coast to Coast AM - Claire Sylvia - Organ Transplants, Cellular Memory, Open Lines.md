@@ -1126,7 +1126,25 @@ Yeah, but see, they took a different tact.
 Right.
 
 [01:05:47] Art Bell:  
-Close Encounters of the Third Kind. We had a warm, fuzzy little E.T. who was a friend to kids and lived in a closet for a while. The contact is a serious presentation of. Sure. So there's a big difference, and this, of course, they scoff at.
+Close Encounters of the Third Kind. We had a warm, fuzzy little E.T. who was a friend to kids and lived in-
+
+[01:05:53] Caller 20:  
+Mm-hmm.
+
+[01:05:53] Art Bell:  
+A closet for a while. Contact is a serious presentation of-
+
+[01:05:59] Caller 20:  
+Sure.
+
+[01:06:00] Art Bell:  
+So there's a big difference, and-
+
+[01:06:01] Caller 20:  
+Yeah.
+
+[01:06:02] Art Bell:  
+And this, of course, they scoff at.
 
 [01:06:03] Caller 20:  
 Yeah. Well, I didn't think it was propaganda.
@@ -2737,7 +2755,13 @@ Okay.
 No, I really haven't. While I was ill before the transplant, I worked with a psychospiritual healer, but it was not hands-on.
 
 [02:41:23] Caller 34:  
-Well, therapeutic touch doesn't actually work with hands-on; it works with the energy field around the body, and it deals in healing a lot of times rather than curing.
+Well, therapeutic touch doesn't actually work with hands-on; it works with the energy field around the body.
+
+[02:41:28] Claire Sylvia:  
+Uh-huh.
+
+[02:41:29] Caller 34:  
+And it deals in healing a lot of times rather than curing.
 
 [02:41:33] Art Bell:  
 You know, it would have been a very interesting experiment. Kirlian photography is fascinating, and I wonder if a Kirlian photograph of you prior to the transplant and after the transplant would have revealed something interesting. And I bet it would.
@@ -3391,7 +3415,13 @@ Yeah, they wouldn't go along with it, and she fought it in court, and she won. S
 So that's good advice.
 
 [03:19:31] Caller 43 (Matt):  
-It was local court, and also the area that I'm from. I've heard about your book, The Quickening, and it's interesting to hear someone with environmental concerns on a talk show specifically. The area in which I'm from is you know southwest Minnesota.
+It was local court, and also the area that I'm from. I've heard about your book, The Quickening.
+
+[03:19:37] Art Bell:  
+Yes.
+
+[03:19:37] Caller 43 (Matt):  
+And it's interesting to hear someone with environmental concerns on a talk show specifically. The area in which I'm from is you know southwest Minnesota.
 
 [03:19:52] Art Bell:  
 How can people you know people without environmental concerns? I don't. They're the ones I don't understand. I don't. If you look at our air, you look at our water, you look at the changing weather patterns, you look at the UV situation, which is very well documented. If you don't have environmental concerns. I don't know about you.

@@ -166,7 +166,13 @@ What's that?
 If I were you, I wouldn't sleep tonight. What are you laughing at?
 
 [00:36:37] Caller 3 (Steve):  
-That's what I'm doing. That's why I'm up right now. I usually don't stay up this late, but when I do, I listen to you, and so I have no idea what that means. And
+That's what I'm doing. That's why I'm up right now. I usually don't stay up this late,
+
+[00:36:45] Art Bell:  
+I see.
+
+[00:36:45] Caller 3 (Steve):  
+But when I do, I listen to you, and so I have no idea what that means. And -
 
 [00:36:50] Art Bell:  
 Well, I don't know. I mean, do you care about your soul?

@@ -1501,13 +1501,19 @@ God bless you.
 Thank you.
 
 [02:04:53] Caller 11:  
-You know, I got a question for you, Zeph. You know, I've been listening to what you've been saying. While I was driving down the interstate, I was cutting in and out. But I did catch a lot on what you were saying about your dreams, as far as your psychic will. That's. I know that's definitely the wrong term. But you know, I do have. I have definitely had dreams, earthquakes in China, planes going down in Nova Scotia, things of that nature, two and three days before these things are happening. Wow! Now you warned.
+You know, I got a question for you, Zeph. You know, I've been listening to what you've been saying. While I was driving down the interstate, I was cutting in and out. But I did catch a lot on what you were saying about your dreams, as far as your psychic will. That's. I know that's definitely the wrong term. But you know, I do have. I have definitely had dreams, earthquakes in China, planes going down in Nova Scotia, things of that nature, two and three days before these things are happening.
+
+[02:05:24] Zeph Daniel:  
+Wow.
+
+[02:05:25] Caller 11:  
+Now to get to the point here-
 
 [02:05:26] Zeph Daniel:  
-Have you warned people?
+Have you warned- have you warned people?
 
 [02:05:28] Art Bell:  
-Have you warned people?
+Have you- have you warned people?
 
 [02:05:31] Caller 11:  
 No, because for so long in my life, I'd had these types of dreams that I'd been told as a young child, discount them. That's the devil. It's nothing to worry about. It. You're just seeing things. Been told I was crazy quite a bit. No, I've been told you.
@@ -1528,7 +1534,13 @@ Yes.
 And your wife sounds sounded quite nice. She called earlier to confirm the telephone connection, and I thought she sounded quite nice. What does she think about all this, Zeph?
 
 [02:06:09] Zeph Daniel:  
-Well, she's been we've been together since 1992, and so she's been a witness to the whole process that I've gone through. And has she confirmed any of this for you? Yes, absolutely. And she just told me on one of the breaks. She said, "You know, it's not just you, but she's seen the ships. She's seen reptiles."
+Well, she's been we've been together since 1992, and so she's been a witness to the whole process that I've gone through, and-
+
+[02:06:21] Caller 11:  
+Has she confirmed any of this for you?
+
+[02:06:23] Zeph Daniel:  
+Yes, absolutely. And she just told me on one of the breaks. She said, "You know, it's not just you, but she's seen the ships. She's seen reptiles."
 
 [02:06:32] Art Bell:  
 Hey, you know what? You know what, Zeph? Caller, can you hang on a minute?

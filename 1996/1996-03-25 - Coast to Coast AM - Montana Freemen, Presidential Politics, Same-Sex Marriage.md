@@ -105,10 +105,10 @@ With regard-
 Does the Hawaiian Supreme Court get their law law from man, or do they get their laws from God? Where did they get most of their laws?
 
 [00:29:01] Art Bell:  
-Well, they interpret laws, ma'am, based on the Hawaiian Constitution or the U.S. Constitution. Okay. So they interpret laws anyway. They're not supposed to make laws. Now, sometimes courts do that, but your point was that it is a religious ceremony, marriage,
+Well, they interpret laws, ma'am, based on the Hawaiian Constitution or the U.S. Constitution. Okay. So they interpret laws anyway. They're not supposed to make laws. Now, sometimes courts do that, but your point was that it is a religious ceremony, marriage.
 
 [00:29:20] Caller 2:  
-Right? And it was created by God Himself.
+Right. And it, and it was created by God Himself.
 
 [00:29:25] Art Bell:  
 Uh huh.
@@ -389,7 +389,13 @@ I Saw that silver dish from my driveway.
 All right. Well, I appreciate the call and the report. It's pretty difficult to relate any specific weather patterns to anything. We all have our suspicions, but it's very difficult to link it unless we can prove there was activity and prove all kinds of things, and how to tie that to any specific weather change is pretty pretty difficult. First-time caller line, you're on the air. Hello.
 
 [00:51:10] Caller 7:  
-Hello. Hello. This is Art Bell?
+Hello.
+
+[00:51:11] Art Bell:  
+Hello.
+
+[00:51:12] Caller 7:  
+This is Art Bell?
 
 [00:51:12] Art Bell:  
 That's me.
@@ -560,7 +566,13 @@ Live talk radio in the nighttime because it's better. example, this just in, lat
 On same-sex marriage, I agree with the faxer on polygamy and polyandry. No reason to prohibit these if we allow gays to marry. Regarding rights for gay couples, especially adoption, does a six-month-old child have a choice whether to be adopted by a gay couple? The kids have a right to a standard in parents, Mike. I don't know. We may do a debate on this very subject. A big ceremony in San Francisco earlier today by Willie Brown. A court challenge in Hawaii that may bring same-sex marriage to all of America, unless the state of Hawaii can figure out why it should not be so. West of the Rockies, you're on the air. Hello.
 
 [01:02:02] Caller 9:  
-Hello. Hi. Is this Art?
+Hello.
+
+[01:02:03] Art Bell:  
+Hi.
+
+[01:02:04] Caller 9:  
+Is this Art?
 
 [01:02:05] Art Bell:  
 Yes. Good guess.

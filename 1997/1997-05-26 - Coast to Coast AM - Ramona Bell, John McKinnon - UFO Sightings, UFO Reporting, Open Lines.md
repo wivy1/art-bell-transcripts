@@ -3786,10 +3786,10 @@ Well, I wish Carl could write one more book, and then we'd know.
 Anyhow, good show.
 
 [03:25:20] Art Bell:  
-Thank you. Take care. Yeah, if Carl could write one more book, that would be the definitive work on- I mean, he's in the right place now. I presume to know. East of the Rockies, you're on the air.
+Thank you. Take care. Yeah, if Carl could write one more book, that would be the definitive work on- I mean, he's in the right place now. I presume to know. East of the Rockies, you're on the air. Hi.
 
 [03:25:32] Caller 56 (Billy):  
-Hi. Hey, Billy in Birmingham, WAPI 1070.
+Hey, Billy in Birmingham, WAPI 1070.
 
 [03:25:34] Art Bell:  
 Yes, sir.

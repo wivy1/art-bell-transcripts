@@ -160,7 +160,13 @@ Very good. And I have an observation or question that maybe you want to put to p
 Sure.
 
 [00:38:42] Caller 2 (George):  
-If this, if her routine of being packed in ice and drained of blood becomes more routine, right? And people and doctors can identify people as being good candidates for this procedure. Not assuming that you only have an aneurysm of any sort had, right? Would people be willing to undergo this type of procedure to try to cross over to the other side?
+If this, if her routine of being packed in ice and drained of blood becomes more routine, right? And people and doctors can identify people as being good candidates for this procedure. Not assuming that you only have an aneurysm of any sort that she had.
+
+[00:39:01] Art Bell:  
+Right.
+
+[00:39:02] Caller 2 (George):  
+Would people be willing to undergo this type of procedure to try to cross over to the other side?
 
 [00:39:11] Art Bell:  
 You're talking about a variation of flatline, as the answer is not only no, but hell no. Doctors wouldn't do it. People wouldn't risk it because, of course, you might not come back. But doctors wouldn't do it because, well, heck, they can get sued just for looking at somebody cross-eyed.
@@ -586,19 +592,37 @@ Anyway. Well, I got a sharp young story. Found in the news. Found in my friend t
 Well, more importantly, what did your friend say, huh?
 
 [01:14:16] Caller 7 (Tony):  
-Well, he didn't have much to say about it. He stopped, and then it slowly faded away.
+Well, he didn't have much to say about it. He said he stopped, and then it slowly faded away.
 
 [01:14:22] Art Bell:  
 And slowly faded away. Well, I don't know. Gee, if that happened to me, if I was on a bike and this thing jumped up on a fence in front of me, I'm sitting here trying to think. But generally, I'd probably drop the bike and run. I think that'd probably be my reaction: dropping the bike and running. I don't know what to say about something like that. There's more and more of it going on. People are seeing odd things. East of the Rockies, you're on the air. Hi.
 
+[01:14:53] Caller 8 (Jessica):  
+Hello?
+
+[01:14:54] Art Bell:  
+Hello.
+
 [01:14:55] Caller 8 (Jessica):  
-Hello. Hello. Hello. My name is Jessica, and I'm calling from Chicago, and I'm listening on WLS.
+Hello. My name is Jessica, and I'm calling from Chicago, and I'm listening on WLS.
 
 [01:15:02] Art Bell:  
 Another big one in Chicago. Hi, Jessica.
 
 [01:15:04] Caller 8 (Jessica):  
-How are you doing? It's a pleasure to talk to you. Thank you. I just have two very quick stories for you about death. A friend of my family, growing up, in his very late 60s, he was really sick. You know, kidney problems, things like that.
+How are you doing?
+
+[01:15:05] Art Bell:  
+Fine.
+
+[01:15:05] Caller 8 (Jessica):  
+It's a pleasure to talk to you.
+
+[01:15:07] Art Bell:  
+Thank you.
+
+[01:15:08] Caller 8 (Jessica):  
+I just have two very quick stories for you about death. A friend of my family, growing up, in his very late 60s, he was really sick. You know, kidney problems, things like that.
 
 [01:15:23] Art Bell:  
 Sure.

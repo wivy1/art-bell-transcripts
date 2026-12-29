@@ -230,7 +230,7 @@ Yeah, hey, we're in the age of computers. You can ignore it, but it's not going 
 Well, I hope you get that professor on.
 
 [00:29:38] Art Bell:  
-Yeah, I do too. All right, thank you. Yeah, I'm really curious about that. I mean, Madman's been gone a long time now, and now Dr. Anderson. There may be a very conventional explanation for Dr. Anderson, but it's like he's number two of the time travel people. He's number two until I hear otherwise. And I can't be so sure that, given the opportunity to pull the lever or whatever, if I could do it one way, that I wouldn't go somewhere, somewhen, and I don't know when that would be. But it might be just too tempting for somebody researching time travel, you know, after they send a mouse or two or whatever it is they send, you know, to climb in themselves, and of course, you never hear from them again. It could also mean they're a pile of dust. West of the Rockies, you're on the air. Hello.
+Yeah, I do too. All right, thank you. Yeah, I'm really curious about that. I mean, Madman's been gone a long time now, and now Dr. Anderson. There may be a very conventional explanation for Dr. Anderson, but it's like he's number two of the time travel people. He's number two until I hear otherwise. And I can't be so sure that, given the opportunity to pull the lever or whatever, if I could do it one way, that I wouldn't go somewhere or somewhen, and I don't know when that would be. But it might be just too tempting for somebody researching time travel, you know, after they send a mouse or two or whatever it is they send, you know, to climb in themselves, and of course, you never hear from them again. It could also mean they're a pile of dust. West of the Rockies, you're on the air. Hello.
 
 [00:30:31] Caller 4 (Aliza):  
 Hi.
@@ -1325,7 +1325,13 @@ It has worked.
 It has worked. All right. When you hear, it may be one thing to go home and sit down and intellectually play back a tape and catch something eerie and freaky as that is, but to hear it in the graveyard, on the spot, at the time, that's got to set you back a little.
 
 [01:24:32] Brendan Cook:  
-Well, I'll tell you, the first really, really strong, clear EVP that we recorded with the real time recorder was, and it's a voice that will be on the show tonight, and the voice says, "I feel so bad," and it was referring, we assume, was referring to a lady that was here talking about her friend's mother that had passed away with cancer. And when I had the headphones on, and when I heard that voice, it shocked me, and I immediately turned to Barry, who was sitting right next to me, and I asked him, "you know, did you just say anything?" And he, of course, was sitting kind of slunch or slump back in his seat, not moving like he had just said anything. I mean, his body language wasn't congruent with somebody who had just spoke.
+Well, I'll tell you, the first really, really strong, clear EVP that we recorded with the real time recorder was, and it's a voice that will be on the show tonight,
+
+[01:24:44] Art Bell:  
+Wow.
+
+[01:24:44] Brendan Cook:  
+and the voice says, "I feel so bad," and it was referring, we assume, was referring to a lady that was here talking about her friend's mother that had passed away with cancer. And when I had the headphones on, and when I heard that voice, it shocked me, and I immediately turned to Barry, who was sitting right next to me, and I asked him, "you know, did you just say anything?" And he, of course, was sitting kind of slunch or slump back in his seat, not moving like he had just said anything. I mean, his body language wasn't congruent with somebody who had just spoke.
 
 [01:25:22] Art Bell:  
 Understand? Yes.

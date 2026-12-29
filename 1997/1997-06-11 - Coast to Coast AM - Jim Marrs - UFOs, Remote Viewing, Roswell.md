@@ -2056,8 +2056,26 @@ Like a cough or what have you. But anyway, I just wanted to mention that. One qu
 [02:52:21] Art Bell:  
 Some of it came from Star Trek.
 
-[02:52:24] Caller 16 (Jeff):  
-And that's how they acquired the names. Enterprise. Enterprise, right? But Jim, I had a question for you, if I may. What's your take on hypnotic regression? Do you think it works? And I also want to ask you about implants.
+[02:52:25] Caller 16 (Jeff):  
+And that's how they acquired the names.
+
+[02:52:27] Art Bell:  
+Enterprise?
+
+[02:52:28] Caller 16 (Jeff):  
+Enterprise, right.
+
+[02:52:29] Art Bell:  
+Mm-hmm.
+
+[02:52:30] Caller 16 (Jeff):  
+But Jim, I had a question for you,
+
+[02:52:33] Jim Marrs:  
+Okay.
+
+[02:52:33] Caller 16 (Jeff):  
+if I may. What's your take on hypnotic regression? Do you think it works? And I also want to ask you about implants.
 
 [02:52:42] Jim Marrs:  
 No, wait a minute. I'm fading fast here.

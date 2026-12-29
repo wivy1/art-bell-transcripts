@@ -708,7 +708,13 @@ Yeah.
 Even visiting relatives that have passed on.
 
 [00:49:58] Caller 4:  
-Oh yes, that's a thing. I went to their university down in San Jose one summer, and I met this guy there, and he told me a story. He said that that one time this fellow appeared, this male appeared in his mirror, and then when he went to the university down there, he saw this guy, and it was an elderly priest that was associated with them. And when I was down there at their university for three weeks, I used to do meditations in their courtyard where the ashes of their founder were interred. And I tell you, the meditations that I had in that courtyard around this man's interred ashes were something else entirely. They're qualitatively different than any other kind of meditation.
+Oh yes.
+
+[00:49:59] Art Bell:  
+That's a thing.
+
+[00:49:59] Caller 4:  
+And I went to their university down in San Jose one summer, and I met this guy there, and he told me a story. He said that that one time this fellow appeared, this male appeared in his mirror, and then when he went to the university down there, he saw this guy, and it was an elderly priest that was associated with them. And when I was down there at their university for three weeks, I used to do meditations in their courtyard where the ashes of their founder were interred. And I tell you, the meditations that I had in that courtyard around this man's interred ashes were something else entirely. They're qualitatively different than any other kind of meditation.
 
 [00:50:41] Art Bell:  
 Why, pray tell, after six years, would you leave?
@@ -977,10 +983,10 @@ Well, exactly, exactly. What I'm saying is, so in other words, the Order of the 
 Well, you cannot be an Eastern Star in some states without a blood relative that is a Mason.
 
 [01:02:16] Art Bell:  
-Wow. Wow, I had no idea. I never heard this.
+Wow. Wow, I had no idea. I never heard of this before.
 
-[01:02:21] Caller 7:  
-In the state that I come from, which is New York State, that was the way it was when I joined.
+[01:02:20] Caller 7:  
+Well, in the state that I come from, which is New York State, that was the way it was when I joined.
 
 [01:02:24] Art Bell:  
 I see. Well, do the Order of the Eastern Star members get much of the same information as Masons?
@@ -1673,7 +1679,7 @@ Foolishness.
 Huh.
 
 [01:24:09] Caller 9:  
-Not you know, not.
+Not, you know, not being ugly.
 
 [01:24:12] Art Bell:  
 Have you told your family that that you think it's foolishness?
@@ -2702,13 +2708,13 @@ Yeah, I mean, after all, I thought this was, you know, a relatively safe place. 
 Yeah. You said you felt them in Okinawa, in Japan, but
 
 [01:56:33] Art Bell:  
-Oh, I went through plenty of quakes there, but none of them scared me to the degree this one did.
+Oh, I went through plenty of quakes there, but none of them scared me to the degree this one did. None.
 
 [01:56:37] Caller 20 (Terry):  
-None. Yeah. No physical damage though to the property or to.
+Yeah. No physical damage though to the property or to the town?
 
 [01:56:41] Art Bell:  
-No, that's really the strange thing. You know, pictures candid on the wall, stuff jiggling along shelves. None of it fell actually, fortunately, but I can't even begin to describe to you the strength of this quake and the length of this quake. It was horrible where I live, and if you look at a map, that's what people should do. They a lot of people don't know where I live, 65 miles west of Las Vegas, and if you look at where the quake was, you will understand why we got it the way we did.
+No, that's really the strange thing. You know, pictures canted on the wall, stuff jiggling along shelves. None of it fell actually, fortunately, but I can't even begin to describe to you the strength of this quake and the length of this quake. It was horrible where I live, and if you look at a map, that's what people should do. They a lot of people don't know where I live, 65 miles west of Las Vegas, and if you look at where the quake was, you will understand why we got it the way we did.
 
 [01:57:14] Caller 20 (Terry):  
 Which is why because what you were directly in its line or in the waves or
@@ -3377,10 +3383,10 @@ Oh, are you really?
 Yeah.
 
 [02:25:39] Caller 22:  
-A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays.
+A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays. And, um-
 
-[02:25:53] Art Bell:  
-Chris Carter deals with the edge of reality. In other words, I've been on a couple of his programs, and let me tell you that I think I said this once before on the air. In the show that I was on, I was privileged to be on. It was about somebody who had a disease from the Gulf War, and in the original script they called it what it really is called Mycoplasma incognitus, and that was in the original script they sent me. And when I got up to Canada to do the shoot, they had changed the name of the disease.
+[02:25:51] Art Bell:  
+Oh, look, he deals- Chris Carter deals with the edge of reality. In other words, I've been on a couple of his programs, and let me tell you that I think I said this once before on the air. In the show that I was on, I was privileged to be on. It was about somebody who had a disease from the Gulf War, and in the original script they called it what it really is called Mycoplasma incognitus, and that was in the original script they sent me. And when I got up to Canada to do the shoot, they had changed the name of the disease.
 
 [02:26:37] Caller 22:  
 I do remember you telling that.
@@ -3926,7 +3932,13 @@ What do you think about? Obviously, I mean, Bush or Gore will be the next presid
 Don't know as much about Gore. I know Bush. I know that George Bush has been involved with the Skull and Crossbones. I know, being in charge of the CIA. The CIA is awfully shady, and when you study that, it's quite a bit of stuff that it's involved with. And I've heard that they're quite big in the drug trade. That's what I've heard. The Bushes are very big in the drug trade.
 
 [02:47:41] Art Bell:  
-Well, that's what's being. I know that's the big bad rumor going around. But you know, if really so many people believe this of George Bush, senior and now to be, no doubt in waiting, then why is he elected? Why are the Bushes elected again and again?
+Well, that's what's being. I know that's the big bad rumor going around. But you know, if really so many people believe this of George Bush, senior and now to be-
+
+[02:47:57] Caller 27:  
+Right.
+
+[02:47:57] Art Bell:  
+No doubt in waiting, then why is he elected? Why are they, the Bushes, elected again and again?
 
 [02:48:05] Caller 27:  
 It has to do with the media. The media will promote who they want to promote. I see the media's owned by people. You know, if you've got the kind of money that the Rockefellers have, you can you know wouldn't they buy a kind of?

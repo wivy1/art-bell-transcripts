@@ -371,7 +371,7 @@ Yeah, I know.
 And I wish it hadn't.
 
 [00:46:07] Art Bell:  
-I wonder. I was sort of musing the other last week on the air about that. You know, to write something and then to have it begin to unfold in front of your eyes. That's pretty eerie stuff. I mean, how have you done with it? I was going to ask you here on the air.
+I wonder. I was sort of musing the other last week on the air about that. You know, to write something and then to have it begin to unfold in front of your eyes. That's pretty eerie stuff. I mean, how have you done with it? Might as well ask you here on the air.
 
 [00:46:24] Whitley Strieber:  
 Well, I don't know. I keep looking for good news. I must tell you, I was delighted to find that that the ozone hole over the Antarctic was getting smaller, finally,

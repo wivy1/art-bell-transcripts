@@ -1616,10 +1616,16 @@ They can't create imperfection? Then what are you and I doing here?
 Well, I mean, you know, we were influenced by other things, though. I mean, well, we can be influenced by other things.
 
 [03:16:49] Art Bell:  
-Maybe that was up until the bite out of the apple, huh? And then. Right.
+Maybe that was up until the bite out of the apple, huh? And then-
+
+[03:16:52] Caller 7 (Steve):  
+Right. But-
+
+[03:16:53] Art Bell:  
+Okay.
 
 [03:16:53] Caller 7 (Steve):  
-Okay. I mean, you know, it's just different beliefs. Everybody has their own beliefs, you know.
+I mean, you know, it's just different beliefs. Everybody has their own beliefs, you know.
 
 [03:16:57] Art Bell:  
 It's true.

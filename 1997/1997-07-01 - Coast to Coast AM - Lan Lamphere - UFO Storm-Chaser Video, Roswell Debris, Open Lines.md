@@ -557,7 +557,13 @@ Listen, what if extraterrestrials are that big?
 Well, it's as possible as anything else. I, you know, I understand what you're talking about-worlds within worlds.
 
 [00:28:00] Caller 6:  
-Well, I know, but think about it. What? See, because like I've like spoken to the Earth, and the first time she tried to talk to me, she was so big that I think I like fainted. I've never seen any, felt anything so big in my whole entire life. It really scared me, and I didn't want her to talk to me anymore.
+Well, I know, but think about it. What? See, because like I've like spoken to the Earth, and the first time she tried to talk to me, she was so big that I think I like fainted. I've never seen any, felt anything so big in my whole entire life. It really scared me,
+
+[00:28:21] Art Bell:  
+Mm-hmm.
+
+[00:28:22] Caller 6:  
+And I didn't want her to talk to me anymore.
 
 [00:28:25] Art Bell:  
 So to her, you are but an eyelash bug.

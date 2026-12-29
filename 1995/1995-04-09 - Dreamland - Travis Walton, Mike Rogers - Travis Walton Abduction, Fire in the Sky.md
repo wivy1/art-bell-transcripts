@@ -275,7 +275,7 @@ There's that. Well, six in the truck, yeah.
 Six in the truck and Travis-
 
 [00:10:54] Mike Rogers:  
-[unclear: Made] seven.
+Made seven.
 
 [00:10:54] Art Bell:  
 Out there under the craft.
@@ -531,6 +531,10 @@ Oh, yeah. I'm sure that, that we were. I mean, I know what shock has been explai
 
 But we eventually pulled the truck up into the clearing, where the headlights of the truck shone right into the clearing and right where Travis had fallen. And then there was another discussion that had to take place about getting out of the truck and looking around, and again it was a unanimous decision that everybody do it together, rather than me or Ken getting out. Everybody decided to go with us rather than stay in the truck alone.
 
+[00:24:59] Art Bell:  
+Mm-hmm.
+
+[00:25:00] Mike Rogers:  
 So we were all walking around out there, but we were all very close to each other, you know, shoulder to shoulder.
 
 [00:25:08] Art Bell:  

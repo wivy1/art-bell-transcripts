@@ -1187,10 +1187,10 @@ Well, I don't have a PO box, so it'd be my home address. Maybe I shouldn't do th
 Yeah, maybe you shouldn't do that. Is right. Okay. On the wildcard line, you're on the air with Professor Deardorff. Hi.
 
 [01:25:13] Caller 9 (Fernando):  
-Hello. This is Fernando from KPI Country.
+Hello. This is Fernando from KVI country.
 
 [01:25:16] Art Bell:  
-I've been Washington. Yes.
+Up in Washington. Yes.
 
 [01:25:18] Caller 9 (Fernando):  
 Yes, and I wanted to answer some questions that were asked about this Talmud of Jmmanuel.

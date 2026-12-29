@@ -2231,7 +2231,13 @@ When- oh, I'm just honored that Art will allow me to speak with a great scientis
 Will, do you have a question?
 
 [03:01:17] Caller 13 (Will):  
-Yeah, you were talking about, Art- I don't know why you use the term. It's fantastic. Iceball Earth. I have that in my book, *How to Know Our Origins and Hidden History to Save Our Future*. Will, or can we? But here's my question. To get through Iceball Earth, early human may have been semi-aquatic, an aquatic ape. Now my question is, are you, Professor Ward, aware of the loess deposits? The stratigraphists have searched them, looked at them in high Asia, and that they've been gathering from a wind-blown dust for over 2.4 million years, and that these layers predict that we will have continued slow creeping warming from the current 48 degrees Fahrenheit up to 72 degrees Fahrenheit in the next 8,000 years before the next downturn. Are you aware of that, sir?
+Yeah, you were talking about, Art- I don't know why you use the term. It's fantastic. Iceball Earth. I have that in my book, *How to Know Our Origins and Hidden History to Save Our Future*.
+
+[03:01:32] Art Bell:  
+Will.
+
+[03:01:32] Caller 13 (Will):  
+Or can we? But here's my question. To get through Iceball Earth, early human may have been semi-aquatic, an aquatic ape. Now my question is, are you, Professor Ward, aware of the loess deposits? The stratigraphists have searched them, looked at them in high Asia, and that they've been gathering from a wind-blown dust for over 2.4 million years, and that these layers predict that we will have continued slow creeping warming from the current 48 degrees Fahrenheit up to 72 degrees Fahrenheit in the next 8,000 years before the next downturn. Are you aware of that, sir?
 
 [03:02:21] Peter D. Ward:  
 Well, I certainly know about the layers you're talking about in some areas in China. It's hundreds of feet thick. However, everybody that I know about who thinks about climate change understands that much of the ice ages are based, as you know, on Milankovitch, Mr. Milankovitch, and his orbital parameters. And no one that I know predicts that it's going to get that warm. That sort of warmth was reserved not for what's going on naturally, but what's going on through man-made fossil fuels in the atmosphere.
@@ -2273,16 +2279,22 @@ Well, even they say that even with the magnetic field fully intact and all the p
 Well, it translates to an awful lot of cancer.
 
 [03:06:21] Art Bell:  
-At least, at the very least, yes, indeed. East of the Rockies, you're on the air with Professor Ward.
+At least, at the very least, yes, indeed. East of the Rockies, you're on the air with Professor Ward. Hi.
 
 [03:06:27] Caller 14:  
-Hi. Hi, this is me.
+Hi, this is me.
 
 [03:06:28] Art Bell:  
 Yeah, well, only you know that for certain, but it sounds like you.
 
 [03:06:30] Caller 14:  
-Excellent. Professor Ward, I read your book *End of Evolution* a few years ago. That was most excellent. Very much thank you, Hoyt. My question is about resources, and that if we came to a situation where our civilization collapses, and I tend to agree that we'd probably survive as a species, we would- when we start coming back out of the caves again, we're going to have a situation where most of the good oil has been taken out of the ground and the coal, and as I understand it, a lot of the species that were domesticated, the wild ancestor is now extinct.
+Excellent. Professor Ward, I read your book *End of Evolution* a few years ago. That was most excellent. Very much enjoyed it.
+
+[03:06:37] Peter D. Ward:  
+Thank you.
+
+[03:06:38] Caller 14:  
+My question is about resources, and that if we came to a situation where our civilization collapses, and I tend to agree that we'd probably survive as a species, we would- when we start coming back out of the caves again, we're going to have a situation where most of the good oil has been taken out of the ground and the coal, and as I understand it, a lot of the species that were domesticated, the wild ancestor is now extinct.
 
 [03:07:08] Peter D. Ward:  
 Yep.

@@ -620,7 +620,13 @@ Well, he wasn't there anymore. My dog had gone. Now I still had the body of my d
 Alzheimer's of some sort, or
 
 [00:41:24] Ronald Klatz:  
-It's hard to say. Yeah, I don't know what was.
+It's hard to say.
+
+[00:41:25] Art Bell:  
+Yeah, okay.
+
+[00:41:25] Ronald Klatz:  
+I don't know what was-
 
 [00:41:26] Art Bell:  
 Okay, I get it. Well, but on the other hand, doctor. Okay, I get it.
@@ -872,10 +878,16 @@ Sure,
 But you can do almost everything you want to do in stem cells with adult derived stem cells, or with amniotic stem cells, or with placental stem cells, or with stem cells from fat, or from the back of the eye, or the back of the nose. There's plenty of sources of stem cells. I mean, immense amounts of sources of stem cells. And if you really need to use fetal tissue, if there is some unique purpose, like for example, there may be some rare uses of fetal stem cells for repairing spinal cord. There are something like 700,000 or 800,000 fetuses that are sitting in freezers in laboratories, just in the United States, from in vitro fertilization projects, where you know they took you know where they took you know eggs and sperm and made them into you know little you know like blastocysts,
 
 [00:54:35] Art Bell:  
-Right? Sure.
+Right. Sure.
 
 [00:54:36] Ronald Klatz:  
-Four-day old things, and these things are just going to sit there forever until they throw them away. So you can say, why would you toss this stuff down the drain when you can use this to save someone's life or to take someone who's a quadriplegic and give them the opportunity to walk again?
+Four-day old-
+
+[00:54:37] Art Bell:  
+Sure.
+
+[00:54:37] Ronald Klatz:  
+Old things, and these things are just going to sit there forever until they throw them away. So you can say, why would you toss this stuff down the drain when you can use this to save someone's life or to take someone who's a quadriplegic and give them the opportunity to walk again?
 
 [00:54:54] Art Bell:  
 Well, because of people's morality, religion, and politics.

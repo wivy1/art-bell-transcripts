@@ -503,7 +503,7 @@ You know,
 Try this one. Certainly, these sightings are a matter of record. They're a matter of eyewitness testimony. They're a matter of record on radar and all the rest of it. So, the big question is, why hover in our skies sometimes very obviously? Why observe? Why not contact? Why not make the message clear? Why why this standoffish observational mode that they're in?
 
 [01:13:05] David B. Sereda:  
-Well, there has been progress. If you think about the Phoenix Lights case, how close a mothership literally is appearing. I mean, I mean, a mile wide craft to us would be a mothership, but maybe not their largest motherships. That is that is slow. They're slowly getting closer. I mean, the UFO I saw in Berkeley in '68 was so close. I mean, if I had that the camera that I have today, a high definition, you know, Canon H1, and I zoomed in on it. Would be the best footage in the world. I mean, but now that we have nuclear weapons, we have Stinger missiles. We have, you know, our nuclear missiles can travel 18,000 miles an hour. I mean, these are fast missiles. If a mothership was hovering close in broad daylight, you know, who knows? They may be actually afraid that you know we would fire upon them, and cause you know great devastation.
+Well, there has been progress. If you think about the Phoenix Lights case, how close a mothership literally is appearing. I mean, I mean, a mile wide craft to us would be a mothership, but maybe not their largest motherships. That is that is slow. They're slowly getting closer. I mean, the UFO I saw in Berkeley in '68 was so close. I mean, if I had that the camera that I have today, a high definition, you know, Canon H1, and I zoomed in on it. Would be the best footage in the world. I mean, but now that we have nuclear weapons, we have Stinger missiles. We have, you know, our nuclear missiles can travel 18,000 miles an hour. I mean, these are fast missiles. If a mothership was hovering close in broad daylight, you know, who knows? They may be actually afraid that you know we would fire upon them, and cause, you know, great devastation to them.
 
 [01:13:55] Art Bell:  
 There may be some evidence. We've already done that, David. There's footage from some of our very own space vehicles, space station.
@@ -841,10 +841,10 @@ Well, that's part of the work that I'm doing. In fact, if you read like, you rea
 Okay, but to the best of your knowledge, nobody has actually relayed to us what the messages are, right?
 
 [01:48:59] David B. Sereda:  
-I don't think that's true. I think myself and there are some other people who are decoding the messages in the field. I wish I had access to the real circles and we could just get rid of all the fake ones and really apply myself to them. But I haven't. At this point,
+I don't think that's true. I think myself and there are some other people who are decoding the messages in the field. I wish I had access to the real circles and we could just get rid of all the fake ones and really apply myself to them. But I haven't had the money to go over-
 
-[01:49:15] Art Bell:  
-What do you think you do know?
+[01:49:13] Art Bell:  
+Well, at this point, what do you think you do know specifically?
 
 [01:49:17] David B. Sereda:  
 Well, what I think I do know, like for example, when you look, this is one of the things that Paul Dirac found is that when an electron-antielectron pair, which normally travel in orbits around the proton in an atom, when they're stripped off of a proton, they spiral into smaller and smaller orbits. And when they do that, the higher the frequency the orbit they go into, the more of their mass energy they give up. And Dirac actually calculates the moment that they give up all of their mass energy equivalent and they attain zero mass, which means now they're free to-they don't weigh anything anymore. They don't.

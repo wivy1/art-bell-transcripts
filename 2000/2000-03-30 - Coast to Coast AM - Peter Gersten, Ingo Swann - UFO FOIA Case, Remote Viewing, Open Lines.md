@@ -524,7 +524,13 @@ All right, and all of that goes to support maybe an appeal, maybe the attempt to
 Yeah, definitely, and further FOIA requests, because basically now I'm going to be collecting identifiers and keywords from my subscribers and anybody else that wants to send me information, and then we're going to be using those keywords and identifiers to pursue further requests, and if necessary, lawsuits.
 
 [00:36:03] Art Bell:  
-May I ask you a question, Peter? Of course, Peter. What level of security, you know, in the secret to top secret to whatever's above top secret, would cut off completely any response to an FOIA request? Do we know that?
+May I ask you a question, Peter?
+
+[00:36:04] Peter Gersten:  
+Of course.
+
+[00:36:05] Art Bell:  
+Peter, what level of security, you know, in the secret to top secret to whatever's above top secret, would cut off completely any response to an FOIA request? Do we know that?
 
 [00:36:20] Peter Gersten:  
 Well, probably not that higher of a security classification, because I doubt very much that these FOIA people that do the searches have a high security clearance. So if they don't, then they don't have access to whatever code words and passwords they need. Basically, that's why they just look at whatever the request is and break it up into words and put those words. And they don't. They don't try to help the requester at all by going outside of the request and maybe like asking some people like, what's this about? Did you ever hear of this and so forth and so on? Where should I look? That's not. That's not happening. So.
@@ -1274,10 +1280,10 @@ I've heard the name.
 Yes, he was one of the early people that worked with Hal and sometimes with me. I think it was him who first enunciated the location of Ovah. Ovah. I put it a human extraterrestrial cooperation base, something like that. And.
 
 [01:35:05] Art Bell:  
-Oh my!
+Oh my! Really?
 
 [01:35:06] Ingo Swann:  
-Really? Oh my! Yes. And can you imagine the bells that started going off?
+Oh my! Yes. And can you imagine the bells that started going off?
 
 [01:35:11] Art Bell:  
 Oh, absolutely! A human extraterrestrial cooperation base. Yes. The location thereof.
@@ -1439,7 +1445,13 @@ Well, you're on the pulse of things, and I'm not.
 Even people like Neil Armstrong, you know, the first guy to set foot on, has made some very intriguing statements with regard to what could be ahead of us, the fantastic things it could be ahead of us. And I don't think he's talking about the International Space Station. He actually did that at the White House. So, and then of course we have the fact that all of these astronauts, or the great majority of them actually, have come to real problems-psychological, drinking, domestic problems, all kinds of problems-that one might imagine could be precipitated by trying to hold on to information that they don't really want to hold on to. Speculation, but not bad.
 
 [01:47:17] Ingo Swann:  
-Well, I think that they're in a place that is really difficult. You know, let's say if there's stuff on the moon that isn't ours, then there is a real problem. And I think that the best way to handle that problem is just to put out a public type of program that says nothing at all about anything.
+Well, I think that they're in a place that is really difficult.
+
+[01:47:25] Art Bell:  
+Mm.
+
+[01:47:34] Ingo Swann:  
+You know, let's say if there's stuff on the moon that isn't ours, then there is a real problem. And I think that the best way to handle that problem is just to put out a public type of program that says nothing at all about anything.
 
 [01:47:56] Art Bell:  
 Well, they've done that.
@@ -1613,7 +1625,13 @@ Did you follow that?
 Sure.
 
 [02:00:56] Ingo Swann:  
-So I had done a series of those and got tired of doing them, and so they got Hella Hammid and a couple other people to try this, and Hella was very good at this. You know, she was really terrific, but she was also a stubborn person. And one day they came in, and she was. I know she told me that she didn't want to do the experiment because she had an appointment having to do with getting a show of her photography at Stanford University. So I says, Well, I don't know what to do about it. It's up to you. So I left them alone, and pretty soon Puthoff and Targ came running into my office and said, "Hella says she already knows what the site's going to be. What are we supposed to do?" And I said, "Well, have her tell you what the site is, you know." So Hella did that, and then took off for her appointment. So then Puthoff and Targ had to go get in their car, and they drove 2 miles, and then they opened up the envelope and went to the site. And it was the matching of Hella's description and her drawing with the site was simply incontrovertible. So she had viewed some site that had not yet been selected as a site. Well, that's soundproof. Where we got the idea that remote viewing experiments could be front timed to go somewhere in the near future or back timed to go into the past.
+So I had done a series of those and got tired of doing them, and so they got Hella Hammid and a couple other people to try this, and Hella was very good at this. You know, she was really terrific, but she was also a stubborn person. And one day they came in, and she was. I know she told me that she didn't want to do the experiment because she had an appointment having to do with getting a show of her photography at Stanford University. So I says, Well, I don't know what to do about it. It's up to you. So I left them alone, and pretty soon Puthoff and Targ came running into my office and said, "Hella says she already knows what the site's going to be. What are we supposed to do?" And I said, "Well, have her tell you what the site is, you know." So Hella did that, and then took off for her appointment. So then Puthoff and Targ had to go get in their car, and they drove 2 miles, and then they opened up the envelope and went to the site. And it was the matching of Hella's description and her drawing with the site was simply incontrovertible. So she had viewed some site that had not yet been selected as a site.
+
+[02:02:19] Art Bell:  
+Well, that's time travel.
+
+[02:02:19] Ingo Swann:  
+And this is where we got the idea that remote viewing experiments could be front timed to go somewhere in the near future or back timed to go into the past.
 
 [02:02:30] Art Bell:  
 Well, now wait a minute. There's one other possibility, of course, and that is that it was telepathy.

@@ -328,7 +328,7 @@ Well, what can the government do when you think about it? And it's worth a littl
 Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. In this case, you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover-up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
 
 [00:30:55] Richard C. Hoagland:  
-And the advantage of a legal process is you can get people under oath, under pain of perjury, to try to tell you the truth. Whereas in the political arena, you are much more dependent on the honor of men and women.
+And the advantage of a legal process is you can get people under oath, under pain of perjury, to try to tell you the truth. Whereas in the political arena, you are much more dependent on the honor of men and women. And as we have seen, that's in short supply sometimes.
 
 [00:31:08] Art Bell:  
 But Richard, couldn't they be pushed only to the point of saying it's a matter of national security? End of story.
@@ -373,10 +373,10 @@ Then, not being familiar with the legal process, if the judge decides there is a
 Well, previous federal judges have come up against national security from the NSA, from the CIA. They've been briefed in camera on documents in Washington over past years. But that was then, and this is now. Art, I really feel that we're in a different political regime. I think there is such restiveness in the body politic, as exemplified by the extraordinary success that John McCain is having, that there would be all hell to pay if this judge summarily shut down a process before there was some kind of discovery process.
 
 [00:32:55] Art Bell:  
-But again, what are his options? That you mentioned that they've been taken into confidence in camera and so forth. I'm sure that that
+But again, what are his options? That you mentioned that they've been taken into confidence in camera and so forth. I'm sure that's-
 
 [00:33:04] Richard C. Hoagland:  
-Was during the height of the Cold War.
+But that was during the height of the Cold War.
 
 [00:33:06] Art Bell:  
 But I mean, would that result, for example, in a judge coming back out stern-faced and accepting a national security kind of answer?
@@ -1063,13 +1063,19 @@ Yeah, no, no, I don't think Doctor Klatz is doing that at all. Always is a you k
 Sure.
 
 [01:31:14] Vernon A. Howard:  
-As the as I recall, if I have the logic of this correct, Art, our disagreement dropped out of your question to me about triage, like the inevitability or necessity of triage-like decisions being made about access to anti-aging medicines on the presumption of inequities.
+As the as I recall, if I have the logic of this correct, Art, our disagreement dropped out of your question to me about triage, like the inevitability or necessity of triage-like decisions being made about access to anti-aging medicines-
+
+[01:31:37] Art Bell:  
+That'll be one of the-
+
+[01:31:37] Vernon A. Howard:  
+On the presumption of inequities.
 
 [01:31:40] Art Bell:  
-Sure. You
+Sure.
 
 [01:31:41] Vernon A. Howard:  
-Know, inequalities in access to these clinical procedures of one kind or other. Now, behind that lurks, and I think Ron did touch upon this, and just as he touched upon it, he backed away from it, and I think he backed away from it quite rightly. Namely, will the social institutions, the political structures, social attitudes keep up with the technology? Can it catch up with the technology? He's recommending that it should. I would love to see that it would, but I remain more sceptical in that domain.
+You know, inequalities in access to these clinical procedures of one kind or other. Now, behind that lurks, and I think Ron did touch upon this, and just as he touched upon it, he backed away from it, and I think he backed away from it quite rightly. Namely, will the social institutions, the political structures, social attitudes keep up with the technology? Can it catch up with the technology? He's recommending that it should. I would love to see that it would, but I remain more sceptical in that domain.
 
 [01:32:17] Art Bell:  
 As do I.
@@ -2547,11 +2553,11 @@ We do it all the time. I have patients who are on this program who are in their 
 [03:22:29] Art Bell:  
 All right, listen. This program is ending. We're flat out of time. So, a final word.
 
-[03:22:34] Ronald Klatz:  
-Give that last number again, or could you give that number again so people can call? Of course, for that free $25 package, huh?
+[03:22:33] Ronald Klatz:  
+Can I give that last number again, or could you give that number again so people can call tomorrow?
 
-[03:22:40] Art Bell:  
-1-877-477-9577. And, uh, Dr. Howard, any final words?
+[03:22:37] Art Bell:  
+Of course, for that free $25 package, huh? 1-877-477-9577. And, uh, Dr. Howard, any final words?
 
 [03:22:49] Vernon A. Howard:  
 I would like to thank you both very much for making this both a pleasurable as well as an adventurous time.

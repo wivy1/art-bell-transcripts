@@ -119,7 +119,13 @@ No,
 Not like a mirror or a glazed surface or something that has the ability to bounce back that light back to the camera or whatever's taking the picture. And obviously, your hair is not made of that substance that would be able to bounce back that light. So I would effectively rule out reflections at this point.
 
 [00:29:50] Art Bell:  
-The other thing is where my watch was at an angle. If you look at it, the lights are all above me. There's no angle to the camera from that watch, you can see a very light, brighter portion on the watch, but not a reflection. So, I am totally lost. I am totally dumbfounded, kind of scared, and really lost. And I'm glad you're on the air tonight, sort of. Okay. You've seen other photographs like this, though.
+The other thing is where my watch was at an angle. If you look at it, the lights are all above me. There's no angle to the camera from that watch, you can see a very light, brighter portion on the watch, but not a reflection. So, I am totally lost. I am totally dumbfounded, kind of scared, and really lost. And I'm glad you're on the air tonight, sort of.
+
+[00:30:15] Dale Kaczmarek:  
+Okay.
+
+[00:30:17] Art Bell:  
+You've seen other photographs like this, though.
 
 [00:30:21] Dale Kaczmarek:  
 Yeah, similar. Usually they're some sort of strange anomalous type mist that can be anywhere from white to gray to even blue. I have many examples on my website. Very often, this is the most often recorded type of phenomenon: some sort of strange mist or glow. Again, this may be a form of some sort of random energy. This may be something like a spirit that is trying to take form into more of a human appearance or an animal appearance, and it hasn't quite coalesced into that figure. Again, most of these photographs are usually taken when people don't see something, and something later shows up in the film when it gets developed, and it's not normally caused by you know developing flaws or something of this nature. I've had many of these photographs analyzed by Kodak in Rochester, New York. I work with photography people, specialists, and experts in the field to kind of get their feel because they develop film for a living all the time, and they know what would cause certain types of lights or mist or flaws to show up on these films.
@@ -185,7 +191,7 @@ Okay. That would indicate certainly in poltergeist activity where some physical 
 Usually, better than 70 or 80% of the time. If there's something particularly going on, as far as a haunting, whether it be movements of objects, strange noises, smells, visual apparitions, or some sort of paranormal occurrences going on, this device will normally kind of almost lead you right to where the site is, where the in this building may be. It's like using a watchdog or a bloodhound to pick up a trail of something. This device will basically lead you to wherever the deviation is strongest. Now that deviation may fluctuate from time to time. It may be a very high signal. It may be a low signal. It really depends on the conditions in the room and even the strength of the ghost, if you will, that's giving off this signal.
 
 [00:39:00] Art Bell:  
-What about now? Here's one thing I didn't feel last night. I didn't feel the much described cold spot. You know, there was no cold involved with this that I recall at all. None. And yet I hear so many people when they talk about apparitions and ghosts, feeling or sensing some sort of very cold spot that can actually, I'm told, be measured with a thermometer.
+All right. What about- Now, here's one thing I didn't feel last night. I didn't feel the much described cold spot. You know, there was no cold involved with this that I recall at all. None. And yet I hear so many people when they talk about apparitions and ghosts, feeling or sensing some sort of very cold spot that can actually, I'm told, be measured with a thermometer.
 
 [00:39:28] Dale Kaczmarek:  
 Yes. We go one step further than that. We actually have a what's called a Raytek non-contact infrared device that it's like it looks like a little like a plastic gun basically. And basically, what you do is you point this anywhere in the room, it'll give you an instant reading, bouncing off whatever object or coldness or hot spot might be in the room, and give you an instantaneous reading rather than waiting for a thermometer to adjust to that cold spot, which would take several minutes. Right. This device will give you an instant reading, and you can literally take this around the room with the trigger held, and you can see the fluctuation of temperature from one room to another, or one area on that particular room to another, and again pinpoint the cold spot if there, in fact, is one there.
@@ -401,10 +407,16 @@ Well, if that was to be done, it probably would have to be a concentric circle. 
 We could do that. I mean, I know enough about electronics to know that you could create a field, a very strong 360-degree magnetic field, and that's what we're talking about here. And that you could activate it at the flip of a switch. Now, I don't know if it would be a good idea to try it. I'm just saying that technically, it seems to me that if the mode of travel or manifestation is electromagnetic, that you might trap it in that manner. Would you do that kind of an experiment, or would you say that doesn't sound like such a good idea?
 
 [01:07:18] Dale Kaczmarek:  
-It would be a very interesting experiment to try. I would not rule that out, but again, there are several problems involved to begin with. Number one, you'd have to be able to locate the ghost, find out where the ghost is, and then get that field around that ghost. Number one, if it's invisible, you're not going to be able to see it. You might be able to track it with meters or other devices, but you might not be able to know exactly when this ghost is in this, you know. The you could literally build a
+It would be a very interesting experiment to try. I would not rule that out, but again, there are several problems involved to begin with. Number one, you'd have to be able to locate the ghost, find out where the ghost is, and then get that field around that ghost. Number one, if it's invisible, you're not going to be able to see it. You might be able to track it with meters or other devices, but you might not be able to know exactly when this ghost is in this, you know, the-
 
-[01:07:47] Art Bell:  
-Room, a full room that would, or even go to a room where there are frequent manifestations and set up such a trap. I just wonder if it would really be a good idea. It's an interesting thing to you know a concept to think about.
+[01:07:44] Art Bell:  
+You could literally build a room,
+
+[01:07:48] Dale Kaczmarek:  
+Mm-hmm.
+
+[01:07:48] Art Bell:  
+A full room that would, or even go to a room where there are frequent manifestations and set up such a trap. I just wonder if it would really be a good idea. It's an interesting thing to you know a concept to think about.
 
 [01:08:08] Dale Kaczmarek:  
 It surely would answer a lot of questions that we've had about spirits from all along. Number one, do they really exist? Which I do believe they do, and being able to get one again, you have to know the frequency of this operation. What frequency that they're working on? It's a lot of unanswered questions, but I think it's worth the scientific experimentation.

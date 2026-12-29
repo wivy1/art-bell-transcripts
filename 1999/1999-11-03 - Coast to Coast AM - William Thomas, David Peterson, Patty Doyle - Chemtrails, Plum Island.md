@@ -853,7 +853,13 @@ All right, Will. We're gonna try. We should try to take some calls from the audi
 I'm very concerned as a journalist, and every time I go on air, Art, I say a little prayer that I speak not to frighten people, but to inform and alarm them. Yes, to the point of taking action. And I want to stress this very strongly tonight, Art. We are just about out of time. Your show talks constantly about the earth changes that are not coming, but are here now. That's right. Y2K is upon us. We are just about out of time. As someone said to me on the phone the other night, we better start taking this seriously. Get together in our families, as communities, raise hell with our elected officials, particularly at the local level, organize citizens' protests. I remind people that November 20th there will be an international protest on chemtrails, centering in New York City Times Square at the New York Times twelve noon. Go to your local media, particularly your television station. Organize chemtrail protests wherever you are located, and get together now and insist on media coverage and government accountability. Time is running out. All right.
 
 [01:26:55] Art Bell:  
-Again, I would like to say, anybody in the media, particularly in the media, obviously we want to get the word out. Part of you know, we never know whether what we're saying is completely true or some of it is not completely true. But the only way to get to it is to continue to investigate and get the mainstream media involved. So, if you're in the media and would like information from Will, you can email him at Wilco, W I L C O, at islandnet dot com. That's Wilco at islandnet dot com. Let's try a few calls here. First-time caller line. You're on the air with William Thomas. Hello. Hello. Yes.
+Again, I would like to say, anybody in the media, particularly in the media, obviously we want to get the word out. Part of you know, we never know whether what we're saying is completely true or some of it is not completely true. But the only way to get to it is to continue to investigate and get the mainstream media involved. So, if you're in the media and would like information from Will, you can email him at Wilco, W I L C O, at islandnet dot com. That's Wilco at islandnet dot com. Let's try a few calls here. First-time caller line. You're on the air with William Thomas. Hello.
+
+[01:27:37] Caller 1:  
+Hello.
+
+[01:27:38] Art Bell:  
+Yes.
 
 [01:27:39] Caller 1:  
 Yes. Hello.
@@ -1180,13 +1186,13 @@ Absolutely, and that spooked me out too. And we had to have a friend go into the
 Wow.
 
 [01:50:24] Caller 5 (Joy):  
-We couldn't get out of bed. And ever since then, I've had pains throughout my legs, and I've had the same problem you had, are sneezing.
+We couldn't get out of bed. And ever since then, I've had pains throughout my legs, and I've had the same problem you had, Art. Sneezing.
 
 [01:50:33] Art Bell:  
 Yeah. Really?
 
 [01:50:33] Caller 5 (Joy):  
-I've never been allergic before, and I just get these sneezing fits. And this is clear air here.
+Like, and I've never been allergenic before, and I just get these sneezing fits. And this is clear air here.
 
 [01:50:38] Art Bell:  
 Yeah, I've never had an allergy in my life. Never-

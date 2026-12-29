@@ -1308,7 +1308,13 @@ Okay. My prediction is that truth regarding multiple public figures, including t
 This is a very broad prediction.
 
 [01:22:11] Caller 26 (Davida):  
-Well, hang on. Okay. Okay, and the public will react much in the same way initially, but with signs of unrest and demonstrations toward the end of the year, leading up to a long period of world peace and prosperity. Now, two of these figures, two of them, it's not limited to two people.
+Well, hang on.
+
+[01:22:12] Art Bell:  
+Okay.
+
+[01:22:13] Caller 26 (Davida):  
+Okay, and the public will react much in the same way initially, but with signs of unrest and demonstrations toward the end of the year, leading up to a long period of world peace and prosperity. Now, two of these figures, two of them, it's not limited to two people.
 
 [01:22:32] Art Bell:  
 I don't know what to write down here.

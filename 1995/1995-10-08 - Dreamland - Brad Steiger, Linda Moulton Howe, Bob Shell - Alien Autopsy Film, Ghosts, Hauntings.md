@@ -1285,7 +1285,13 @@ And then I have the handwriting of a ghost. The famous Borley Rectory in England
 All right. How do people get your latest?
 
 [01:29:35] Brad Steiger:  
-Well, hopefully, as with all the others, it would be in their favorite bookstore. But if not, if I may give out an 800 number.
+Well, hopefully, as with all the others, it would be in their favorite bookstore.
+
+[01:29:40] Art Bell:  
+Mm-hmm.
+
+[01:29:41] Brad Steiger:  
+But if not, if I may give out an 800 number.
 
 [01:29:44] Art Bell:  
 You may.
@@ -1321,7 +1327,13 @@ That would be one level, but if we look at it architecturally. The attic would r
 Yeah. All right. Back to a couple of calls East, east of the Rockies. You're on the air with Brad Steiger. Hi.
 
 [01:31:04] Caller 4:  
-Hi. Just a thought. You were talking about the geometric images earlier, and I was wondering if there might be any connection between them and crop circles.
+Hi. Just a thought. You were talking about the geometric images earlier,
+
+[01:31:08] Brad Steiger:  
+Mm-hmm.
+
+[01:31:09] Caller 4:  
+And I was wondering if there might be any connection between them and crop circles.
 
 [01:31:13] Art Bell:  
 Ah. All right. Where are you, sir?

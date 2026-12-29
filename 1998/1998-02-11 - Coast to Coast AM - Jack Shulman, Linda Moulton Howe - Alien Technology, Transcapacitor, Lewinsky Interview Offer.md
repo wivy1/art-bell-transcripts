@@ -998,13 +998,19 @@ All right, Linda, I can complete the answer for you. I actually been holding my 
 Speaking what measures this voltage?
 
 [01:43:45] Jack Shulman:  
-Well, we're using a conventional TTL accumulator with a quadrature architect, what's called a quadrature signal analysis circuit. It's similar to a phase loop lock. Suffice to say, without going too elaborately into the technical details, we're able to cause a emission from each device, not unlike a radio transmission. You've got to understand that devices that operate at this speed are really operating at the speeds of radio
+Well, we're using a conventional TTL accumulator with a quadrature architect, what's called a quadrature signal analysis circuit. It's similar to a phase loop lock. Suffice to say, without going too elaborately into the technical details, we're able to cause a emission from each device, not unlike a radio transmission. You've got to understand that devices that operate at this speed are really operating at the speeds of radio wavelengths.
 
 [01:44:15] Linda Moulton Howe:  
-Jack, in that Newsbytes interview, you were quoted as saying that the device uses a quote isotropic crystalline substrate, as capable of bistable resonance and quantum storage.
+Well, Jack, in that Newsbytes interview, you were quoted as saying that the device uses a quote isotropic crystalline substrate-
 
-[01:44:28] Jack Shulman:  
-That's correct. Now, the resonance that we're talking about are the resonant frequencies it's able to emit.
+[01:44:24] Jack Shulman:  
+As its basic matrix.
+
+[01:44:24] Linda Moulton Howe:  
+Capable of bistable resonance and quantum storage.
+
+[01:44:27] Jack Shulman:  
+That's correct. That's correct. Now, the resonance that we're talking about are the resonant frequencies it's able to emit.
 
 [01:44:37] Art Bell:  
 So you measure these at radio now. All computers, of course, radiate like bandits.

@@ -497,10 +497,7 @@ Right. Well, my apologies. The translation, the decipherment that we came up wit
 Oh, isn't that something?
 
 [00:58:41] Art Bell:  
-Let's go to the phones west of the Rockies. You're on the air with Robert Morning Sky.
-
-[00:58:47] Art Bell:  
-Hi.
+Let's go to the phones west of the Rockies. You're on the air with Robert Morning Sky. Hi.
 
 [00:58:47] Caller 1 (Kirk):  
 Hi. How you doing?
@@ -1106,17 +1103,20 @@ I am not familiar with any Native American peoples. I'm not familiar with any pe
 [01:42:40] Art Bell:  
 Well, that's an awfully good answer, and I'm glad the question came up, and maybe it will prevent it from coming up again, but I wouldn't depend on it. Robert, they're trying to catch you, and they're Christians, and it's all right. It's just, I guess, in a lot of ways, I tire of it. I knew that you did not worship the earth, and thinking of the earth as a living thing is not the same as worshiping it as you would an idol, which is what he was suggesting in sort of a slightly flippant way that you are idolizing a mere thing.
 
-[01:43:15] Art Bell:  
-Right.
-
 [01:43:15] Robert Morning Sky:  
-Well, I would simply attribute his position to a place of ignorance. That is not a criticism or denigrates the gentleman in any way. It just comes from not knowing. But worship is not anywhere, not remotely close to how he would believe in earth.
+Right. Well, I would simply attribute his position to a place of ignorance. That is not a criticism or denigrates the gentleman in any way.
 
-[01:43:29] Art Bell:  
-Not the right word. East of the Rockies, you're on the air with Robert Morning Sky.
+[01:43:22] Art Bell:  
+I understand.
 
-[01:43:33] Caller 15 (Dave):  
-Hello. Hello, Art. This is Dave from Cape Coral, Florida.
+[01:43:23] Robert Morning Sky:  
+It just comes from not knowing. But worship is not anywhere, not remotely close to how he would believe in earth.
+
+[01:43:28] Art Bell:  
+Not the right word. Not the right word. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+
+[01:43:34] Caller 15 (Dave):  
+Hello, Art. This is Dave from Cape Coral, Florida.
 
 [01:43:36] Art Bell:  
 Glad to have you. Get good and close to your phone, sir. You're a little hard to hear.

@@ -2743,10 +2743,16 @@ Yeah.
 [02:28:35] Art Bell:  
 Thank you very much. There's another Mesa call. Well, you know what my schedule is. God, no smoking on the sidewalk. You've got to be kidding. But I guess you're not. Unbelievable.
 
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hi.
 
-[02:28:51] Caller 47 (Clint):  
-Hi. Hey. Hey. Hey. This is Clint from Stevens Point, Wisconsin.
+[02:28:52] Caller 47 (Clint):  
+Hey.
+
+[02:28:53] Art Bell:  
+Hey.
+
+[02:28:53] Caller 47 (Clint):  
+Art Bell, this is Clint from Stevens Point, Wisconsin again.
 
 [02:28:55] Art Bell:  
 Yes, sir.

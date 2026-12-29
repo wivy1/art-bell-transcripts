@@ -2049,7 +2049,19 @@ All right,
 And that's my view. But I would just encourage Coast listeners to not believe Doctor Simeon Hein or Michael Glickman, but go out yourself and find a farmer and make your own circle and make your own mind up. I don't want to convince anybody of any position. Make your own mind up.
 
 [02:41:36] Art Bell:  
-There is that first-time caller line. I want to get some callers in. You're on the air with Doctor Simeon Hein. Hello. Hello. Yes. Go ahead, sir.
+There is that first-time caller line. I want to get some callers in. You're on the air with Doctor Simeon Hein. Hello. Hello.
+
+[02:41:43] Caller 2 (Rob):  
+Yes.
+
+[02:41:43] Art Bell:  
+Yes.
+
+[02:41:44] Caller 2 (Rob):  
+Hello.
+
+[02:41:44] Art Bell:  
+Go ahead, sir.
 
 [02:41:45] Caller 2 (Rob):  
 I apologize. The cell phone signal.

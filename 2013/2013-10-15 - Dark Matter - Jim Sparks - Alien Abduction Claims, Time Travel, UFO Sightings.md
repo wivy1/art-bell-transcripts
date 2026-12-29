@@ -1034,10 +1034,10 @@ Okay, Jim.
 Oh well, yeah. I can clarify that now. What I did say was, I wish that there were more people around other than those people. That I was hoping that there would be a lot more people, and I kind of laughed about it, because you know, here I am asking. I would like someone to witness this with me because it would make me feel better as a human being, and they did just that. So there wasn't any more.
 
 [03:07:08] Art Bell:  
-Okay. Very good. Okay, 855-REAL-UFO is our number. If you have a question for Jim, we're going to. Let's see. I'm not sure where we're going here. Hello there.
+Okay. Very good. Okay, 855-REAL-UFO is our number. If you have a question for Jim, we're going to. Let's see. I'm not sure where we're going here. Hello there. Hello?
 
 [03:07:25] Caller 8:  
-Hello. Hello.
+Hello.
 
 [03:07:26] Art Bell:  
 Yes, hi. You're on the air.

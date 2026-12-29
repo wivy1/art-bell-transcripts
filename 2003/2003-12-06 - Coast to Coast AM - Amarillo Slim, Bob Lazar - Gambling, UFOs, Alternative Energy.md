@@ -1301,10 +1301,16 @@ Well, berserk is a good word.
 But then again, you are Bob Lazar. It is a missile silo, and to be honest, you haven't actually answered my question yet about what you're going to do with it. And you say you can't answer that question, and you know that's going to feed rumors. Got me thinking. Okay, well, all right.
 
 [01:31:51] Bob Lazar:  
-Well, I just can't help that.
+Well, I-
+
+[01:31:52] Art Bell:  
+Hey, you know-
+
+[01:31:53] Bob Lazar:  
+I just can't help that.
 
 [01:31:54] Art Bell:  
-Bob, over the years, especially in that time period when you were with John and the whole thing was coming down, how much? And you've done a number of public interviews, several with me. How much is left that you can't talk about?
+Yeah, Bob, over the years, especially in that time period when you were with John and the whole thing was coming down, how much? And you've done a number of public interviews, several with me. How much is left that you can't talk about?
 
 [01:32:14] Bob Lazar:  
 Can't.

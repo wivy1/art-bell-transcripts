@@ -1031,10 +1031,16 @@ So, I don't know if I still understand, and maybe you can't even tell me, but th
 Basically, it it with a high heat and pressure process, it precipitates as a crystal.
 
 [01:36:39] Art Bell:  
-This should be bigger news, should not
+This should be bigger news, shouldn't it?
 
 [01:36:41] Douglas Mulhall:  
-Actually. It it has it was. the way that I heard about it was if I can just say this on your program, I heard it on NPR.
+Actually-
+
+[01:36:41] Art Bell:  
+I mean-
+
+[01:36:42] Douglas Mulhall:  
+It has. It was, oddly enough, the way that I heard about it was if I can just say this on your program, I heard it on NPR.
 
 [01:36:55] Art Bell:  
 Oh, for sure.
@@ -1499,10 +1505,16 @@ It's not.
 It's diamond.
 
 [02:18:59] Caller 7:  
-Okay.
+Okay. And-
 
 [02:19:00] Douglas Mulhall:  
-This is the real thing. Indistinguishable or anything else? It's indistinguishable, and De Beers is going up the wall, claiming it's not. But if you read more about it, and I suggest going to this Wired article that is online, you will see that they are very, very concerned.
+This is the real thing. This is not zirconium or anything else.
+
+[02:19:02] Art Bell:  
+Indistinguishable.
+
+[02:19:03] Douglas Mulhall:  
+It's indistinguishable, and De Beers is going up the wall, claiming it's not. But if you read more about it, and I suggest going to this Wired article that is online, you will see that they are very, very concerned.
 
 [02:19:19] Art Bell:  
 Okay. Can you give me any idea of, for example, what the diamond industry is saying? It can see that marks the difference. I mean, what claims are they making, or are they not?

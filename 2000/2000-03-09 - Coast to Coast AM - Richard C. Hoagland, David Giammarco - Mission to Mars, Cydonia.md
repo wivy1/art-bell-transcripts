@@ -281,10 +281,22 @@ Right, and we got the chat box.
 After the images came out. NASA very carefully said politically to the press it would have no official comment.
 
 [00:14:40] Art Bell:  
-In my opinion, they didn't come out. It's like going down to the one-hour photo and a lady saying, "Sorry, sir, you know, your roll is all …"
+In my opinion, they didn't come out. It's like going down to the one-hour photo and a lady saying, "Sorry, sir, you know, your roll is all-"
 
 [00:14:48] Richard C. Hoagland:  
-But here's the important political point: a NASA camera, actually, was the Malin camera on a NASA spacecraft, had taken the pictures. No man, but people like [unclear: Edwin Albee] and you know many others, Mike Carr, all kinds of NASA scientists freely went on talk shows and TV and Dateline and CNN and had all kinds of thoughts and opinions about what the photograph showed. Even if there was quote no official NASA opinion, they were not told you can't talk about those pictures. And on a movie that doesn't count, where the First Amendment, as far as I understand, still holds sway in the District of Columbia, and this does not fall under the Hatch Act, which prevents politicking on federal property. That's what Al Gore got into trouble for a couple years ago. The employees, according to David's first person testimony, are permitted to talk about the film or even express their own opinion. This is bizarre.
+Well, here's the impor-
+
+[00:14:48] Art Bell:  
+"Not legible."
+
+[00:14:49] Richard C. Hoagland:  
+Here's the important political point: a NASA camera, actually, was the Malin camera on a NASA spacecraft, had taken the pictures.
+
+[00:14:55] Art Bell:  
+Yeah.
+
+[00:14:55] Richard C. Hoagland:  
+No man, but people like [unclear: Edwin Albee] and you know many others, Mike Carr, all kinds of NASA scientists freely went on talk shows and TV and Dateline and CNN and had all kinds of thoughts and opinions about what the photograph showed. Even if there was quote no official NASA opinion, they were not told you can't talk about those pictures. And on a movie that doesn't count, where the First Amendment, as far as I understand, still holds sway in the District of Columbia, and this does not fall under the Hatch Act, which prevents politicking on federal property. That's what Al Gore got into trouble for a couple years ago. The employees, according to David's first person testimony, are permitted to talk about the film or even express their own opinion. This is bizarre.
 
 [00:15:48] Art Bell:  
 It is bizarre.

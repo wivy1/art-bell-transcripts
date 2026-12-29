@@ -56,7 +56,7 @@ Well, Tuesday, when I went up, and sometimes they allow me to remember things. N
 Yes.
 
 [00:05:17] Caller 1:  
-Shadow people are manifestations of our not so much insecurities, but our concerns or things we should be concerned about. So every time you or anybody else sees a shadow person,
+Shadow people are manifestations of our not so much insecurities, but our concerns or things we should be concerned about. So that when- every time you or anybody else sees a shadow person,
 
 [00:05:34] Art Bell:  
 Yes.

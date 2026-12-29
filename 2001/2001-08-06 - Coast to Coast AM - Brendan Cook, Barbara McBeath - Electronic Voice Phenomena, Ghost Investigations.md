@@ -233,7 +233,13 @@ So I took that. I took that out. Your first name is Laura. We'll let it go at th
 Thank you, Art.
 
 [00:28:50] Art Bell:  
-All right, take care. What in the world could these animal mutilations be? Or would it be out of this world? I have thought and rethought and thought about this again and again and again, and here we are in the middle of it once again. And I cannot imagine, in my wildest dreams, what earthly force could be doing this? Because and do you realize that in all the years of cattle mutilations and there have been so many, nobody has ever been convicted of the crime, and it is a crime. Nobody has been convicted. Now with all of those years going by and all of those mutilations, for that to be the case, there almost has to be some external force at work. The only question is what external force and why. East of the Rockies, you're on the air. Hello. Hello. Yes, hello.
+All right, take care. What in the world could these animal mutilations be? Or would it be out of this world? I have thought and rethought and thought about this again and again and again, and here we are in the middle of it once again. And I cannot imagine, in my wildest dreams, what earthly force could be doing this? Because and do you realize that in all the years of cattle mutilations and there have been so many, nobody has ever been convicted of the crime, and it is a crime. Nobody has been convicted. Now with all of those years going by and all of those mutilations, for that to be the case, there almost has to be some external force at work. The only question is what external force and why. East of the Rockies, you're on the air. Hello.
+
+[00:29:48] Caller 4:  
+Hello.
+
+[00:29:49] Art Bell:  
+Yes, hello.
 
 [00:29:50] Caller 4:  
 Good morning. I'm calling about the cow mutilations. Also, I've done a little bit of research involving those, and they seem to be in the area of the dispersion of some of the nuclear tests. Have I seen where the United?
@@ -428,7 +434,13 @@ They probably have a record of my phone call.
 They probably do. Yes, I've heard them all.
 
 [00:35:37] Caller 6 (Jenny):  
-When I talked to him, he pulled up my name and my telephone number. Yeah, he said, "Is this so and so at such and such a phone number?" Oh really? Yes, it is.
+When I talked to him, he pulled up my name and my telephone number. Yeah, he said, "Is this so and so at such and such a phone number?"
+
+[00:35:45] Art Bell:  
+Oh, really?
+
+[00:35:45] Caller 6 (Jenny):  
+I said, "Yes, it is."
 
 [00:35:47] Art Bell:  
 Yes, well they have they basically have a readout of all of that, you know.
@@ -2723,7 +2735,13 @@ Thank you.
 Take care. Wildcard line, you're on the air with Barbara McBeath and Brendan Cook. Good morning.
 
 [02:32:49] Caller 17:  
-Good morning. Hi. At the bottom of the hour, you had a gentleman call, and he was saying he'd like some information if they've ever seen these beings dressed in black with these either.
+Good morning.
+
+[02:32:50] Art Bell:  
+Hi.
+
+[02:32:50] Caller 17:  
+Hi. At the bottom of the hour, you had a gentleman call, and he was saying he'd like some information if they've ever seen these beings dressed in black with these either.
 
 [02:33:00] Art Bell:  
 Oh, that's right. I meant to go back to that. What we call shadow people.

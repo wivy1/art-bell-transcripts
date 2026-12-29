@@ -80,10 +80,10 @@ Have you ever had? I interviewed the author of The Messengers.
 Oh, did you?
 
 [00:17:18] Art Bell:  
-Mm-hmm. Thank you very much. I sure did. Nick, some time ago, Nick Bunick, west of the Rockies. You're on the air.
+Mm-hmm. Thank you very much. I sure did. Nick, some time ago, Nick Bunick, west of the Rockies. You're on the air. Hi.
 
-[00:17:28] Caller 2 (John):  
-Hi. Hi, Art. This is John from Colorado Springs, Colorado. How you doing?
+[00:17:30] Caller 2 (John):  
+Hi, Art. This is John from Colorado Springs, Colorado. How you doing?
 
 [00:17:32] Art Bell:  
 Colorado Springs, Colorado. I'm coming out. I'm coming out your way.
@@ -143,13 +143,19 @@ Health concern, I think. He relates results of some studies that show that at le
 Yeah, well, that's it's a no-brainer. That's a no-brainer. I mean, look, anything that would cause you to do something that you wouldn't do normally, you know, you may be taking your chances. I mean, you're taking your chance. Of course, you take your chances with everything, with a lot of things in life. When you cross the street, it's my attitude about flying. I flew to Europe very shortly after Flight 800 went down. I'm going to be flying to Africa next month, and I'm going to do that not too far down line after Swissair 111. But you got to get a kind of an attitude about it, which I have, and that is, if it's going to happen, it's going to happen, you know. And there's nothing you can do about that. And it could as easily occur to you walking across the street, tripping in the bathtub, cracking your skull open. There are lots of ways to die, and lots of ways to live. If you follow me, and as long as you're alive, you might as well go ahead and live life and not worry about losing it all the time. Anyway, that's the secret of how I get through all the things I get through that I hear about on this program. So you might want to know. We'll be right back.
 
 [00:22:55] Art Bell:  
-Glad to be here on a Friday night, Saturday morning, as a holiday weekend begins for everybody. What are you going to do? Probably have a barbecue or something. Isn't that what most people do on these three-day holidays? Barbecues. You know, I wonder how people, how so many of you in so many parts of the country, live with the humidity that you live with. I know that may sound. I think we adapt. We do adapt as human beings to our environment. And I live in the desert. I'm used to in the summer single digit humidity, sometimes 10 or 11%, if it's a bad day. But for the last couple of days, we've had the remnants of some sort of storm or another that was generated off Mexico, and it's been just cloudy and raining, and raining and raining and raining, and it makes you feel awful. Even I noticed my paper is all limp. Paper is limp. You know, it's heavy with humidity. It's hard for me to imagine living in an area where there is humidity again. But I'm sure that when many of you would come out and visit here in the desert, you would go, "Oh my God, how does anybody live out here? My sinuses are all dried up," and that is the way you feel when you first come to the desert. But for me, it's the exact opposite. So, some degree, we absolutely do adapt, don't we? East of the Rockies, you're on the air.
+Glad to be here on a Friday night, Saturday morning, as a holiday weekend begins for everybody. What are you going to do? Probably have a barbecue or something. Isn't that what most people do on these three-day holidays? Barbecues. You know, I wonder how people, how so many of you in so many parts of the country, live with the humidity that you live with. I know that may sound. I think we adapt. We do adapt as human beings to our environment. And I live in the desert. I'm used to in the summer single digit humidity, sometimes 10 or 11%, if it's a bad day. But for the last couple of days, we've had the remnants of some sort of storm or another that was generated off Mexico, and it's been just cloudy and raining, and raining and raining and raining, and it makes you feel awful. Even I noticed my paper is all limp. Paper is limp. You know, it's heavy with humidity. It's hard for me to imagine living in an area where there is humidity again. But I'm sure that when many of you would come out and visit here in the desert, you would go, "Oh my God, how does anybody live out here? My sinuses are all dried up," and that is the way you feel when you first come to the desert. But for me, it's the exact opposite. So, some degree, we absolutely do adapt, don't we? East of the Rockies, you're on the air. Hi.
 
-[00:26:36] Caller 4 (Red):  
-Hi. Hi. This is Red in Ohio.
+[00:26:37] Caller 4 (Red):  
+Hi. This is Red in Ohio.
 
-[00:26:39] Art Bell:  
-Red in Ohio. That's not a political statement. That's your name.
+[00:26:40] Art Bell:  
+Red in Ohio.
+
+[00:26:42] Caller 4 (Red):  
+Right.
+
+[00:26:42] Art Bell:  
+That's not a political statement. That's your name.
 
 [00:26:43] Caller 4 (Red):  
 No. I have a Bermuda Triangle incident that you might find interesting.

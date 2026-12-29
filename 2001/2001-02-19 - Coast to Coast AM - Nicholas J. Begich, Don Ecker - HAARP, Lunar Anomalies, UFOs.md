@@ -149,10 +149,10 @@ And those that is really interesting is why they occurred there instead of East 
 Yes, he did,
 
 [00:20:06] Nicholas J. Begich:  
-And everyone kind of laughed at him. But what they didn't know is, just a couple months before, Dr. Bernard Eastlund had modeled on the University of Oklahoma's computers in Oklahoma City this new concept he had using HAARP instruments on the ground to knock out the energy of tornadoes.
+And everyone kind of laughed at him. But what they didn't know is, just a couple months before, Dr. Bernard Eastlund had modeled on the University of Oklahoma's computers in Oklahoma City this new concept he had using HAARP instruments on the ground to knock out the energy of tornadoes by chang-
 
 [00:20:23] Art Bell:  
-Well, say in here in the article they say microwaves, right?
+Well, they say in here in the article, they say microwaves, right?
 
 [00:20:27] Nicholas J. Begich:  
 Right. And what they originally did with this: There's two papers involved. There was an early paper done for the European Space Agency using ground-based HAARP-type systems, and then there was a second study that was commissioned, and this was the one that CBS picked up on. And what they talked about was a satellite-based technology that would create the same effect. And that study was sponsored by an interesting combination of NASA and FEMA.

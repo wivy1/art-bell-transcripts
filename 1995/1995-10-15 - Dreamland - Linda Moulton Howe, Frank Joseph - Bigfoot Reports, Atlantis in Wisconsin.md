@@ -871,10 +871,10 @@ I want to ask a personal question. You said you're obsessed with it. I am an obs
 Well, there's a lot of answers for that. I just think personally that it explains an awful lot. I think Atlantis is not just something in the past, which it explains and clarifies a lot of. It's a great comment, I think, on what we are now, and it illuminates the future. And that's we're living in a very, very tough age. We're standing on the edge of a precipice.
 
 [01:28:05] Art Bell:  
-Oh, I know that.
+Oh, I know that. I've said-
 
 [01:28:06] Frank Joseph:  
-We can either leap off that precipice and fall to our utter destruction, or fly.
+And we can either leap off that precipice and fall to our utter destruction, or fly.
 
 [01:28:10] Art Bell:  
 I have used that exact same phrase. We stand on a precipice. I believe it to be true. This is a special moment, a good time to be alive, and it may well be that everybody said that in their lifetime for as long as we've been walking around. But if I know anything, I know that we're at some kind of special moments.

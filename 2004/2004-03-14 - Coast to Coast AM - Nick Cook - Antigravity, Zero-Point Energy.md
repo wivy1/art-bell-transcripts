@@ -1106,7 +1106,7 @@ Oh yeah, it was only published in soft cover in September last year, so it's sti
 Are you going to write another one?
 
 [02:14:03] Nick Cook:  
-Well, a lot of people have asked me this, and actually, originally I kind of said no. You know, I've had enough. Well, not had enough. It seemed to have kind of the journey had seemed to kind of reached its logical conclusion, but actually the feedback I've had from the book has been overwhelming, and it's led me into a lot of new and interesting areas. And I suspect that there will be a second volume before too long.
+Well, a lot of people have asked me this, and actually, originally I kind of said no. You know, I've had enough. Well, not had enough. It seemed to have kind of- The journey had seemed to kind of reach, to have reached its logical conclusion, but actually the feedback I've had from the book has been overwhelming, and it's led me into a lot of new and interesting areas. And I suspect that there will be a second volume before too long.
 
 [02:14:27] Art Bell:  
 Okay, well that's definitely progress. Here we go. First-time caller line, you're on the air with Nick Cook in Great Britain. Hi.
@@ -1343,7 +1343,13 @@ All right, well
 Here. That was the heart of the journey, really, that I was undertaking when I went to try and find anti-gravity technology and Hunt for Zero Point.
 
 [02:40:32] Art Bell:  
-All right, Nick. Here's another one for you. You know what's been happening around here lately in the West Coast? No. Maybe you'd like to comment on it. People hear a jet over them, a jet noise or some kind of noise. Sounds like a jet. They look up, and there's nothing there. Nick, there are a lot of people who believe that we have developed essential aircraft invisibility and that we are testing it.
+All right, Nick. Here's another one for you. You know what's been happening around here lately in the West Coast?
+
+[02:40:39] Nick Cook:  
+No.
+
+[02:40:39] Art Bell:  
+Maybe you'd like to comment on it. People hear a jet over them, a jet noise or some kind of noise. Sounds like a jet. They look up, and there's nothing there. Nick, there are a lot of people who believe that we have developed essential aircraft invisibility and that we are testing it.
 
 [02:41:03] Nick Cook:  
 Well, although I cannot, you know, searching in my kind of experience of things that people have told me about in the military and outside the military, but about what's happening inside the classified environment, I cannot find a ready explanation for what people are hearing and not seeing there. But it is known, and I have interviewed a number of people on the edges of the black world in the military, who readily admit that the latest thrust of their experimentation and development in stealth terms is to having mastered the electromagnetic spectrum to a large degree. In other words, getting aircraft to be invisible on radar screens and having mastered to a degree the heat spectrum, getting aircraft to be invisible on infrared screens, what you and thermal screens, what you want to be doing next is making an aircraft invisible in the visible spectrum. In other words, making them almost impossible to see to the human eye. And we do know that certain experiments have been going on in that direction, using electrochromatic panels, for example, on an aircraft that can mimic the background of the plane. So if you look up at the sky, you would see an air - well, you would not see the aircraft hopefully, but because it would be covered with these photochromatic panels,

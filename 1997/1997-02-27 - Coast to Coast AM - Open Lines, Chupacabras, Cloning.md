@@ -241,7 +241,19 @@ Really?
 Yeah, because I mean...
 
 [00:33:45] Art Bell:  
-Oh, would you... would... wait. Really, would you like to actually live right at Mammoth? I mean, think how much excitement you have here! Wake up at 2 o'clock in the morning, you know, and hear a giant hissing sound, and now "Wake up, honey! Wow, this is really fun. Check it out! We're about to be blown 25,000 feet into the air."
+Oh, would you... would... wait. Really, would you like to actually live right at Mammoth? I mean, think how much excitement you could have!
+
+[00:33:53] Caller 4 (Bill):  
+Well, I mean, I practically do up here.
+
+[00:33:55] Art Bell:  
+Yeah. Wake up at 2 o'clock in the morning, you know, and hear a giant hissing sound, and-
+
+[00:34:00] Caller 4 (Bill):  
+Then a giant explosion behind it.
+
+[00:34:01] Art Bell:  
+"Oh! Wake up, honey! Wow, this is really fun. Check it out! We're about to be blown 25,000 feet into the air."
 
 [00:34:07] Caller 4 (Bill):  
 That's why you study it and find a good vantage point, perhaps a nearby mountain peak, and watch it. It's totally interesting.

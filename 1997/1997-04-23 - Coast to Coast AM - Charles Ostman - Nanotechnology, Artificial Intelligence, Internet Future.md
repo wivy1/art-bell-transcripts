@@ -1333,10 +1333,22 @@ All right.
 The one thing I can start with is saying it's not going to be a one thing. I mean, this is a really hard thing to get across because unlike say nuclear power or some other horrible poisonous thing that we created because some manufacturing process, it's not a one thing issue. It's going to be a gradation of a whole bunch of things that synergistically interact with each other. Probably the biologicals are going to be first, followed by computing changing in a way that can only begin to sort of get the essence of now, which is why I tried to communicate with you earlier. Material science is suddenly going to have a whole plethora of changes, and they'll come across in very subtle ways. You know, smart materials, things that learn about you and mold themselves. Something really simple is a class of materials called polyacrylamide gels. It's something that came out of Japan.
 
 [01:44:00] Art Bell:  
-So in other words, we're going to be like slowly boiling frogs. The technology is going to come, and we're going to accept it as it comes.
+So in other words, we're going to be like slowly boiling frogs. The technology is-
+
+[01:44:03] Charles Ostman:  
+Yes.
+
+[01:44:04] Art Bell:  
+-going to come, and we're going to accept it as it comes.
 
 [01:44:06] Charles Ostman:  
-That's correct. All right, and there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around 10 to 12 years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
+That's correct.
+
+[01:44:07] Art Bell:  
+All right, that's-
+
+[01:44:07] Charles Ostman:  
+And there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around 10 to 12 years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
 
 [01:44:35] Art Bell:  
 Yeah, they're the ones that I'm worried about. First-time caller line, you're on the air with Charles Ostman. Hi.

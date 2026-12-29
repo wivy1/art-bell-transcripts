@@ -1219,7 +1219,13 @@ Well, that implies obviously a lot of people on the short end of the stick, as i
 But our souls are still okay because they can never be harmed. So could be that many of us are watching this from another dimension or from the other side.
 
 [02:01:11] Art Bell:  
-So our souls could end up elsewhere in the universe if, instead of a need, a constant need for more souls that we have right now, because we're increasing in population so much, there is a sudden negative on the balance sheet. Well, those souls then go presumably. Well, what? Would there be a period of time when simply reincarnation would not occur? A longer period of time, let's say, or -
+So our souls could end up elsewhere in the universe if, instead of a need, a constant need for more souls that we have right now, because we're increasing in population so much, there is a sudden negative on the balance sheet. Well, those souls then go presumably. Well, what? Would there be a period of time when simply reincarnation would not occur?
+
+[02:01:36] Brian L. Weiss:  
+Exactly.
+
+[02:01:36] Art Bell:  
+A longer period of time, let's say, or -
 
 [02:01:39] Brian L. Weiss:  
 Or we may be in other dimensions, higher dimensions. Some of us may have graduated by that time. No need to come back to this high school. Maybe we're in college then or graduate school. So I think a lot of us won't have to be here, but the Earth will be here, and it will be replenished. And that, to me, was very positive because so many people were describing the same thing. And it's again, it's a lesser level of confidence than I have with the past lives, because there you can really go and validate. And yet, just the numbers are suggesting to me that that may be our intention, and that may be you know the probable future. At that middle period, still worries me how we get there, but we're going to be okay.

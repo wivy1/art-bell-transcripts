@@ -581,10 +581,11 @@ Whether there are or not nipples. What some people are interpreting as a nipple 
 
 But I've looked at it. I've analyzed it on the computer. I've blown it up to giant size. I'm not sure what it is. It's an area where there's some difference in the skin, yes. But whether it's a nipple or whether it's a damaged area of skin or whether it's something else entirely, we just don't know yet.
 
-[00:31:31] Art Bell:  
+[00:31:31] Caller 2:  
 Okay, thank you, sir.
 
-All right, thank you very much for the call from Las Vegas, west of the Rockies. You're on the air with Bob Shell in Washington, D.C. Hello.
+[00:31:32] Art Bell:  
+All right, thank you very much for the call from Las Vegas. West of the Rockies, You're on the air with Bob Shell in Washington, D.C. Hello.
 
 [00:31:39] Caller 3:  
 Yeah, this is Ashland, Oregon calling. The thing that really strikes me the most is something that somebody said: is that if this were a hoax, it would be an extremely expensive hoax. And it, the thing that strikes me is that, what kind of person would shell out that kind of money to give this kind of hoax and not step forward and say, "Yes, it was me and I did it. It's a hoax. I'm a genius."
@@ -1924,10 +1925,10 @@ It is true. Thank you. The government seems to be- nothing seems to be beyond th
 Oh, yeah, I wouldn't be surprised [unclear: if anything.]
 
 [01:55:19] Art Bell:  
-West of the Rockies, you're on the air with Bob Shell.
+West of the Rockies, you're on the air with Bob Shell. Hi.
 
-[01:55:21] Caller 15:  
-Hi. Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would sure be nice if some of that technology could be brought, brought into, you know, the computer world.
+[01:55:22] Caller 15:  
+Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would sure be nice if some of that technology could be brought, brought into, you know, the computer world.
 
 [01:56:00] Art Bell:  
 Well, how do you know it hasn't?

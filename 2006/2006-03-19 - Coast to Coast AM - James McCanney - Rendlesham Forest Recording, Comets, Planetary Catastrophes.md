@@ -411,7 +411,25 @@ Yes, on this issue, it is extremely important to go back to stories that were ou
 But doesn't this stuff make you angry?
 
 [00:18:40] Caller 8 (Ricardo):  
-Well, according to I remember the quickening and what you've always talked about, and I've listened to you for so many years, and Linda Moulton Howe, who have spoken to unenumerable times about these issues, and it just keeps welling and welling and welling into a planetary catastrophe, and that's why people should really tune in and figure out what the ominous parallels are with government and censorship, and the amount of what's turning this country into something other than this free republic we call America.
+Well, according to I remember the quickening and what you've always talked about-
+
+[00:18:46] Art Bell:  
+Yes.
+
+[00:18:46] Caller 8 (Ricardo):  
+And I've listened to you for so many years-
+
+[00:18:48] Art Bell:  
+Yes.
+
+[00:18:48] Caller 8 (Ricardo):  
+And Linda Moulton Howe, who have spoken to unenumerable times about these issues.
+
+[00:18:52] Art Bell:  
+Yes.
+
+[00:18:53] Caller 8 (Ricardo):  
+And it just keeps welling and welling and welling into a planetary catastrophe, and that's why people should really tune in and figure out what the ominous parallels are with government and censorship, and the amount of what's turning this country into something other than this free republic we call America.
 
 [00:19:11] Art Bell:  
 I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, "Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. 26 years ago, you know, I take my own program seriously. Bentwaters occurred 26 years ago, 1980. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, "My God, there's a tape of this," and he said, "Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, "Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.

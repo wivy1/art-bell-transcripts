@@ -151,7 +151,13 @@ San Fran. All right. Well, I believe. Have you and I ever spoken? I don't think 
 I think once, a long, long, long time ago, very long time ago, maybe at the very beginning.
 
 [00:19:59] Art Bell:  
-The very beginning of your radio. Yes, well, that would be a very long time ago. You're on the board of directors, the advisory boards of all kinds of organizations in and around the field of parapsychology, and you're a professor on top of everything else, right?
+The very begin—
+
+[00:20:01] Loyd Auerbach:  
+Of your radio—
+
+[00:20:02] Art Bell:  
+Yes, well, that would be a very long time ago. You're on the board of directors, the advisory boards of all kinds of organizations in and around the field of parapsychology, and you're a professor on top of everything else, right?
 
 [00:20:18] Loyd Auerbach:  
 That's right.

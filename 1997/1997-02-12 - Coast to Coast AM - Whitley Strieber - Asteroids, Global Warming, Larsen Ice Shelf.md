@@ -1300,7 +1300,7 @@ West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Top o
 Yeah, this is Hobner from [unclear: Kuglak], Alaska.
 
 [02:09:46] Art Bell:  
-Oh, what?
+Oh, welcome.
 
 [02:09:49] Caller 8 (Hobner):  
 Wasn't Elijah abducted by a fiery chariot with 50 prophets watching him in 2 Kings 2:11? What do you say?

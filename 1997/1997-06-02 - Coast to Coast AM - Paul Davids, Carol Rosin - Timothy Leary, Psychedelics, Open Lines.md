@@ -1049,7 +1049,13 @@ Well, I think it's kind of sad that if you're actually building this up as a rea
 All right, Carol.
 
 [01:34:07] Carol Rosin:  
-That was his final wish. Carol, I want to get his body into space.
+That was his final wish.
+
+[01:34:08] Art Bell:  
+Carol, I have one-
+
+[01:34:09] Carol Rosin:  
+To get his body into space.
 
 [01:34:10] Art Bell:  
 Right, right. I've got one other question for you, if you don't mind.

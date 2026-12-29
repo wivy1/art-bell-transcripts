@@ -1046,10 +1046,10 @@ Listen, you know, I understand. It seems incredibly counterintuitive that somebo
 Yeah, it'd be interesting.
 
 [02:11:21] Art Bell:  
-First-time caller line. You're on the air with John Lear.
+First-time caller line. You're on the air with John Lear. Hello.
 
-[02:11:25] Caller 1 (Dan):  
-Hello. Hello.
+[02:11:26] Caller 1 (Dan):  
+Hello.
 
 [02:11:26] Art Bell:  
 Hi. What is your first name?

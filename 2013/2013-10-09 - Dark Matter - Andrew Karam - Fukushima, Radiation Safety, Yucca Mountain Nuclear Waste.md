@@ -1952,7 +1952,13 @@ I've read an awful lot about it. There's a book called Superfuel that I read tha
 Yeah, the in Japan actually asked the international community. I think it was last week or so or this week. They have asked for help, and if you know the culture in Japan, they do not ask for help unless it's extremely dire. So, I mean,
 
 [02:35:24] Art Bell:  
-He makes a very good point. A very good point, Andy.
+He makes a very good point.
+
+[02:35:26] Caller 20 (Dan):  
+You know what I mean?
+
+[02:35:26] Art Bell:  
+A very good point, Andy. You know.
 
 [02:35:27] Andrew Karam:  
 Yeah, no, you're right, and I guess I just think if I need to fix a leaky faucet at my house, I'm not going to call my neighbor. I save that for something that really deserves it. So you're right. Japan asking for help really is a big admission on their part.

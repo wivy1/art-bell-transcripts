@@ -1175,7 +1175,13 @@ Perhaps so.
 And that's those are some of the risks. But I think that the pros it's virtually certain that we're going to face those risks because the technology is so irresistibly attractive.
 
 [01:31:11] Art Bell:  
-Since you though could not possibly understand the result of an action of that sort, there is going to be that moment. Whether you know once you've achieved the technological capability to do it, we may not be that far from it. I mean, no, I don't think we are, or something like that. So, do we then choose to become gods?
+Since you though could not possibly understand the result of an action of that sort, there is going to be that moment. Whether you know once you've achieved the technological capability to do it, we may not be that far from it. I mean,
+
+[01:31:24] James Gardner:  
+We may not be. No, I don't think we are.
+
+[01:31:25] Art Bell:  
+A decade or two or something like that. So, do we then choose to become gods?
 
 [01:31:30] James Gardner:  
 Well, we choose the next step on the evolutionary ladder, and I think that next step is the first in a set of steps that will, at least under my theory, will endow our distant successors with what can only be described as godlike powers. But it's that's going to take a number of additional, you know, millions of years of additional evolution.
@@ -1256,10 +1262,16 @@ Well, it's that I'm again. It's not that I'm antagonistic to it. It's just that 
 You're doing that, no question. Yeah, no question. You're doing that, but what you haven't done yet is prove it to me.
 
 [01:37:57] James Gardner:  
-Yeah, and you know, in science, every theory is in every truth is inherently provisional. It's never ever fully satisfied because it can always be refuted. But what I think that I have been able to articulate is a kind of new way of looking at the relationship of life and the physical universe. You know, you think of the Gaia principle on Earth, that the whole Earth is essentially a biosystem, and that life has modified the atmosphere, the geography, the oceans, has physically changed it. And what I'm suggesting is that sufficiently evolved life could actually reengineer and change the physical cosmos, and in fact acquire the ability to reproduce
+Yeah, and you know, in science, every theory is in every truth is inherently provisional. It's never ever fully satisfied because it can always be refuted. But what I think that I have been able to articulate is a kind of new way of looking at the relationship of life and the physical universe. You know, you think of the Gaia principle on Earth, that the whole Earth is essentially a biosystem, and that life has modified the atmosphere, the geography, the oceans, has physically changed it. And what I'm suggesting is that sufficiently evolved life could actually reengineer and change the physical cosmos, and in fact acquire the ability to reproduce it.
 
 [01:39:00] Art Bell:  
-Yeah, I'm sorry, James. Wouldn't that mean then that, for example, some American natives and other religions around the world that basically worship the environment, the Earth itself, the north, south, east, and west winds, the sun, the environment, that they'd be closer to the mark than we are?
+Well then-
+
+[01:39:00] James Gardner:  
+The intel- Yeah.
+
+[01:39:01] Art Bell:  
+I'm sorry, James. Wouldn't that mean then that, for example, some American natives and other religions around the world that basically worship the environment, the Earth itself, the north, south, east, and west winds, the sun, the environment, that they'd be closer to the mark than we are?
 
 [01:39:20] James Gardner:  
 Well, I'm not sure that they would ever have contemplated the possibility that the ongoing process of evolution could give our distant successors, our distant progeny, the ability to actually reshape that environment. I think they would have kind of rested with a more mystical vision that this is the way it's always been.
@@ -1574,10 +1586,10 @@ Hey, I was just concerned, sort of, that the conversation has been very left-bra
 Okay, in what sense?
 
 [01:58:41] Caller 15:  
-Well, it's just been concerned with you know of how to improve humanity, but I think that humanity is at a point at which it can do whatever it wants as long as it looks inside itself and not necessarily outside itself. And that I think that like you know everything is basically perfect at every level of creation throughout the universe, like as below, so above, and you know microcosm, macrocosm, everything being equal at all levels, type of thing. And I was wondering what James had to say about reaching ascension or maybe our next level through what utilities we already have that are perhaps undiscovered within ourselves now, as opposed to utilizing left-brain technology to implement our next stage of development and perhaps you know putting us in maybe you know the line to go into a direction
+Well, it's just been concerned with you know of how to improve humanity, but I think that humanity is at a point at which it can do whatever it wants as long as it looks inside itself and not necessarily outside itself. And that I think that like you know everything is basically perfect at every level of creation throughout the universe, like as below, so above, and you know microcosm, macrocosm, everything being equal at all levels, type of thing. And I was wondering what James had to say about reaching ascension or maybe our next level through what utilities we already have that are perhaps undiscovered within ourselves now, as opposed to utilizing left-brain technology to implement our next stage of development and perhaps you know putting us in maybe you know the line to go into a direction we're not really wanting to go into.
 
 [01:59:35] Art Bell:  
-Yes, you said simply all of this next step is going to come from within, not without, right?
+Or, said simply- Yes, said simply, all of this next step is going to come from within, not without, right?
 
 [01:59:42] Caller 15:  
 Yeah, basically.

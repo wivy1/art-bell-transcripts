@@ -174,8 +174,8 @@ Tenth of an amp. All right. Well-
 [00:08:46] Michael Marcum:  
 Yeah. That's a [unclear: considerable amount] when there's 20,000 volts behind it.
 
-[00:08:48] Art Bell:  
-Oh yeah, that'd knock you right on your butt.
+[00:08:47] Art Bell:  
+Yeah. Oh yeah, that'd knock you right on your butt.
 
 [00:08:50] Michael Marcum:  
 Oh yeah.
@@ -289,10 +289,10 @@ You're back at this again? Are you?
 Yeah, I'm just like picking up where I left off, but this time I'm like not doing anything illegal.
 
 [00:12:32] Art Bell:  
-Now, when, when I- we'll get to that. When I called you earlier today, you said, "Gee, [unclear: it's while you caught me] or something." I, I just got out of jail.
+Now, when, when I- we'll get to that. When I called you earlier today, you said, "Gee, [unclear: it's while you caught me] or something." I, I just got out of jail? You just- you got-
 
 [00:12:42] Michael Marcum:  
-You just- you got- I got a jail, like I got out jail March 30.
+Well, I got out of jail, like- I got out of jail March 30.
 
 [00:12:46] Art Bell:  
 March? Oh, March 30. Was pretty much just out of jail.
@@ -1795,7 +1795,13 @@ Yeah, that's true, but heck, I don't know.
 So you would have, you would have done it yourself then?
 
 [01:11:34] Michael Marcum:  
-Yeah. I still felt [unclear: if I wasn't like legal, he wasn't like been found guilty of like found guilty of anything]. I still wouldn't want to want like anybody do that.
+Yeah.
+
+[01:11:36] Art Bell:  
+Oh, I don't know-
+
+[01:11:37] Michael Marcum:  
+I still felt [unclear: if I wasn't like legal, he wasn't like been found guilty of like found guilty of anything]. I still wouldn't want to want like anybody do that.
 
 [01:11:45] Art Bell:  
 Okay. Wild Card Line, you're on the air with Michael Marcum. Hi.

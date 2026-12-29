@@ -2120,7 +2120,19 @@ Hello. This is Michael. Hi, Robert.
 Hello. Good morning.
 
 [02:41:12] Caller 22 (Michael):  
-Yes, I was checking on AOL News yesterday that under the science category that Japan has announced plans to build a rocket launch base in on the moon, and also recently that China has been testing long distance space rockets to take their what they call taikonauts, which means space in Chinese, to also land on the moon as early as the year 2012.
+Yes, I was checking on AOL News yesterday that under the science category that Japan has announced plans to build a rocket launch base in on the moon, and also recently that China has been testing long distance space rockets to take their what they call taikonauts,
+
+[02:41:36] Robert Zimmerman:  
+Yes.
+
+[02:41:36] Caller 22 (Michael):  
+which means space in Chinese,
+
+[02:41:38] Robert Zimmerman:  
+Yeah.
+
+[02:41:39] Caller 22 (Michael):  
+to also land on the moon as early as the year 2012.
 
 [02:41:43] Art Bell:  
 Yeah, they're really rocking, no question.
@@ -2258,7 +2270,13 @@ Let me throw a scenario at you, and let's see how you handle it.
 All right.
 
 [02:47:03] Art Bell:  
-Robert. Tomorrow, some astronomical observatory gets confirmation, and they would never announce this without it from another or multiple observatories that in five years something, a mile wide to five miles wide, is going to have a high probability of hitting the Earth? Could we stop it? Could we stop calamity, the end of life on Earth, virtually?
+Robert. Tomorrow, some astronomical observatory gets confirmation, and they would never announce this without it from another or multiple observatories that in five years something, a mile wide to five miles wide, is going to have a high probability of hitting the Earth?
+
+[02:47:23] Robert Zimmerman:  
+Yes.
+
+[02:47:25] Art Bell:  
+Could we stop it? Could we stop calamity, the end of life on Earth, virtually?
 
 [02:47:32] Robert Zimmerman:  
 Five years. Five years. That would be really difficult.

@@ -1079,7 +1079,13 @@ Straight down, well.
 Well, I'm metaphors, okay?
 
 [01:22:08] Bruce Moen:  
-Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and I encountered and communicated with a man who claimed that he had been in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
+Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and, and...
+
+[01:22:17] Art Bell:  
+Really?
+
+[01:22:18] Bruce Moen:  
+And I encountered and communicated with a man who claimed that he had been in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
 
 [01:22:51] Art Bell:  
 Right.

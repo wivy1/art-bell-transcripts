@@ -2826,7 +2826,13 @@ Oh, okay. Let me go and pull that one up right now. You caught me on the hop on 
 All right. It's either I'm going to get shot or it's you're going to get a shock. Let's see what people think.
 
 [02:08:41] David John Oates:  
-Okay, and we have it right now. Computers are marvelous things, aren't they? All these subdirectories, and here we go. Here's that reversal again. You're a shock. You're a shock. You're a shock. Well, well,
+Okay, and we have it right now. Computers are marvelous things, aren't they? All these subdirectories,
+
+[02:08:48] Art Bell:  
+Yes.
+
+[02:08:48] David John Oates:  
+and here we go. Here's that reversal again. You're a shock. You're a shock. You're a shock. Well, well,
 
 [02:09:00] Art Bell:  
 I'll excuse the pun, but I'm sticking by my guns here. Going to get shot is what I heard.

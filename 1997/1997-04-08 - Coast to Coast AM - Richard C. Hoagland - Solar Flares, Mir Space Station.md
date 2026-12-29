@@ -497,7 +497,13 @@ No, that's light pressure. That is actual photon pressure from the light of the 
 All right. Yeah, right.
 
 [00:20:41] Richard C. Hoagland:  
-The solar wind is what's causing the blue ion tails to stream out behind Hale-Bopp. It's the interaction with the literal electrified atmosphere of the sun moving outward at in excess of escape velocity, which you can see near the sun during a solar eclipse as that pearly glow around the sun. Those are electrons in the solar wind, in the million degree plus atmosphere of the sun, leaving, escaping a very dilute, extremely thin atmosphere, evaporating off the sun.
+The solar wind is what's causing the blue ion tails to stream out behind Hale-Bopp. It's the interaction with the literal electrified atmosphere of the sun moving outward at in excess of escape velocity, which you can see near the sun during a solar eclipse as that pearly glow around the sun.
+
+[00:21:00] Art Bell:  
+Okay.
+
+[00:21:01] Richard C. Hoagland:  
+Those are electrons in the solar wind, in the million degree plus atmosphere of the sun, leaving, escaping a very dilute, extremely thin atmosphere, evaporating off the sun.
 
 [00:21:14] Art Bell:  
 So suddenly, so suddenly we're going to get a big charge.

@@ -5142,7 +5142,7 @@ Have you been watching the fireworks around the world?
 Ah, yes, but this is all individual.
 
 [04:58:56] Art Bell:  
-In other words, everybody has their own.
+In other words, everybody has their own fire- pyrotechnics.
 
 [04:58:59] Caller 40:  
 Everyone has their own. That's why we came to Waikiki. So we're in the middle of Waikiki right now because we couldn't handle the smoke and all the noise in Kalihi Valley.

@@ -2618,7 +2618,19 @@ And with a couple.
 Yep.
 
 [01:57:03] Caller 17:  
-And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around 7 foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he you know bought magazines and researched on his own a lot.
+And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around 7 foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he, you know, bought magazines and
+
+[01:57:44] Art Bell:  
+Sure.
+
+[01:57:45] Caller 17:  
+researched on his own
+
+[01:57:46] Art Bell:  
+Sure.
+
+[01:57:47] Caller 17:  
+a lot.
 
 [01:57:47] Art Bell:  
 Sure, it would drive you to that, I'm sure.
@@ -3836,7 +3848,7 @@ How did I feel at the time, or how do I feel now?
 Well, now. In other words, when you look back at the moment that it occurred, would you have seen that information released to the public? And if it had been, what do you think the reaction would have been?
 
 [03:08:42] Robert Salas:  
-Well, I certainly didn't quite understand when we were told not to even discuss this with our spouses. Why? I mean, this was just what we were told. We had followed orders. And we didn't. We hardly even talked about it among ourselves.
+Well, I certainly didn't quite understand when we were told not to even discuss this with our spouses. Why? I mean, this was just what we were told. We went ahead and followed orders. And we didn't. We hardly even talked about it among ourselves.
 
 [03:09:06] Art Bell:  
 Well, the public, the public's reaction aside, Robert, imagine that our people, our national security people, our military, our Pentagon, would not exactly like the Russians to know that our missiles were getting shut down.

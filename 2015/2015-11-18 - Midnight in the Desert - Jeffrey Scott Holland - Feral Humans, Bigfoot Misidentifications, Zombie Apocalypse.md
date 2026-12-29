@@ -416,7 +416,25 @@ Possibility, or some would say it's taking place right now. And I'm struck. I me
 I am. Yes, I recall that. Do you know the story behind the story for that story?
 
 [00:41:00] Jeffrey Scott Holland:  
-Only what I've read in the mainstream media. Bath salts were pointed to, but that was later turned out. It turned out to be not true. Not true at all. No one really knows what sent that guy over the edge?
+Only what I've read in the mainstream media. Bath salts were pointed to,
+
+[00:41:05] Art Bell:  
+Yeah.
+
+[00:41:05] Jeffrey Scott Holland:  
+But that was later turned out -
+
+[00:41:08] Art Bell:  
+To -
+
+[00:41:08] Jeffrey Scott Holland:  
+It turned out to be just -
+
+[00:41:09] Art Bell:  
+Not true?
+
+[00:41:10] Jeffrey Scott Holland:  
+Not true at all. No one really knows what sent that guy over the edge?
 
 [00:41:17] Art Bell:  
 Oh, but that guy, the one you just spoke of, tried to eat another guy's face. Right?

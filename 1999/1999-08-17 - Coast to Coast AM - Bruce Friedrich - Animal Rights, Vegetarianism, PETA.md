@@ -474,10 +474,16 @@ Right in Washington.
 Well, I mean, I'm well aware of Mount Rainier.
 
 [00:34:47] Caller 5:  
-Yeah. Well, I heard that the ice on the mountain was actually starting to melt, so they're expecting an eruption like at and if they said if it goes off, it's going to be like bigger than St. Helens.
+Yeah. Well, I heard that the ice on the mountain was actually starting to melt, so they're expecting an eruption like at any time. And they said if it goes off, it's going to be like bigger than St. Helens.
 
-[00:34:59] Art Bell:  
-Yeah, Mount Rainier would be a big one were it to go. But you're telling me the ice is melting.
+[00:35:00] Art Bell:  
+Yeah.
+
+[00:35:00] Caller 5:  
+Do you know anything about that?
+
+[00:35:02] Art Bell:  
+Mount Rainier would be a big one were it to go. But you're telling me the ice is melting.
 
 [00:35:06] Caller 5:  
 Yes, I'm telling you. They are saying on the news up there from the miners up there. He's been telling me about it for months.
@@ -1993,10 +1999,16 @@ I'm sorry, Art. I really couldn't even begin to speculate.
 Yes, you could. Yes, you could.
 
 [02:03:02] Bruce Friedrich:  
-I do think that both animal rights and animal welfare transcend these sort of boundaries, having to do with liberal and conservative, and having to do with
+I do think that both animal rights and animal welfare transcend these sort of boundaries, having to do with
 
-[02:03:10] Art Bell:  
-Forget liberal and conservative. Forget liberal and conservative for a moment.
+[02:03:09] Art Bell:  
+What?
+
+[02:03:10] Bruce Friedrich:  
+Liberal and conservative, and having to do with pro-life or pro-choice.
+
+[02:03:11] Art Bell:  
+Forget liberal and— Forget liberal and conservative for a moment.
 
 [02:03:14] Bruce Friedrich:  
 Okay.

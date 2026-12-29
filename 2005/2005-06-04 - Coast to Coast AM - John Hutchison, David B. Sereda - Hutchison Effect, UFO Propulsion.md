@@ -221,7 +221,13 @@ Yes.
 It blew the sun faster and took all the planets with it.
 
 [00:30:05] Art Bell:  
-But that's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First-time caller line, you're on the air.
+Hmm.
+
+[00:30:05] Caller 6:  
+But the satellites-
+
+[00:30:06] Art Bell:  
+That's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First-time caller line, you're on the air.
 
 [00:30:52] Caller 7 (Tim):  
 Hi. Hi, it's Tim in Seattle.

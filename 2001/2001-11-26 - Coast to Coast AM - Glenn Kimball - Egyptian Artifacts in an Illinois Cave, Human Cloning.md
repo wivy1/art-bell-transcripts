@@ -309,10 +309,10 @@ You may well be right. I honestly don't know. I really honestly don't know.
 I enjoy your program, listening all as I can, and I think you're just great.
 
 [00:27:45] Art Bell:  
-Thank you so much, June. Take care. Take care. All right. Well, that's one very strong view, and I think that my wife shares that. And it may well be that these beings will not have souls. Now, wouldn't that be some sort of something for a scientist ponder? If what they created seemed physically to be human, but lacked human qualities, in other words, was significantly different than the rest of the gene pool. On the other hand, what if the person appeared to be very much the same? Grew up to be a devout Catholic or Jew or whatever. Then what? Boy, talk about being off in uncharted territory. I'm going try and dredge up a guest on cloning. I think that we need a guest more on the ethics of cloning than we do on the specific how-to part of it. I don't really need a scientist. I need somebody to speak about the ethics and the morality of cloning. I'd love to have Michael Cordy. Michael Cordy is one of my favorite authors, and he wrote on the subject specifically about the cloning of Jesus Christ. What a book that was! Wildcard line, you're on the air.
+Thank you so much, June. Take care. Take care. All right. Well, that's one very strong view, and I think that my wife shares that. And it may well be that these beings will not have souls. Now, wouldn't that be some sort of something for a scientist ponder? If what they created seemed physically to be human, but lacked human qualities, in other words, was significantly different than the rest of the gene pool. On the other hand, what if the person appeared to be very much the same? Grew up to be a devout Catholic or Jew or whatever. Then what? Boy, talk about being off in uncharted territory. I'm going try and dredge up a guest on cloning. I think that we need a guest more on the ethics of cloning than we do on the specific how-to part of it. I don't really need a scientist. I need somebody to speak about the ethics and the morality of cloning. I'd love to have Michael Cordy. Michael Cordy is one of my favorite authors, and he wrote on the subject specifically about the cloning of Jesus Christ. What a book that was! Wildcard line, you're on the air. Good morning.
 
 [00:28:59] Caller 5:  
-Good morning. Good evening, Art. Good morning.
+Good evening, Art. Good morning.
 
 [00:29:01] Art Bell:  
 Yes.

@@ -16,7 +16,7 @@ All kinds of comment on last night's show. What a blockbuster show, huh? Atlanti
 Hey, I'd like to welcome a new affiliate, KWCK, in Searcy, Arizona. That's S-E-A-R-C-Y. I don't know where Searcy, Arizona, is. Anybody out there know? 1300 on the dial in Searcy, Arizona. KWCK, welcome to the network. In a moment, we'll continue, and open lines are coming up. So, if you've got the numbers, let's rock. Next hour, we're going to be talking with a Dr. Ralph Merkle about nanotechnology, and that's another subject I'd like to talk with all of you about: is technology in general, nanotechnology specifically. It's a really, really, really interesting topic to me. You can look at technology in many ways. A lot of people reject it. I don't need no damn computer. I'm not going to participate in that. And in the end, though, as the world races forward, and it truly is racing right now, the quickening is well underway. As the world races forward, it may be the only thing that will save us. As nations develop all kinds of horrible biological weapons, nanotechnology may save our butts, or it could be the end of our butts. We'll see. All right, it's into the night. We go now. Open lines. Anything you want to talk about is fair game. I put a fair amount on the table, so grab what you wish and run with it. East of the Rockies, you're on the air. Good morning.
 
 [00:12:47] Caller 1 (James):  
-Good morning. Hi. This is James calling from Rutland, Mass.
+Good morning, Art. This is James calling from Rutland, Mass.
 
 [00:12:52] Art Bell:  
 How you doing?
@@ -1981,7 +1981,16 @@ That's it, right now. If the state unsanctions the death penalty for this reason
 Well, maybe I don't know. The death penalty doesn't seem to have sent enough of an unambiguous message so that it stopped people from bringing it forth with their acts so far. So I don't know. That's a great separate argument. West of the Rockies, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:12:58] Caller 11:  
-Oh, good. Welcome back, and hello, Dr. Merkle. Hi. Hi. I'm. I'm wondering if I have a killer application here for nanotechnology, where I believe that if you make an array of billions of carbon nanotubes and butt them into n-type semiconductor, you'll make a diode array, where you'll be able to rectify the Johnson noise at each junction and turn heat directly into electricity.
+Oh, good. Welcome back, and hello, Dr. Merkle.
+
+[02:13:02] Ralph Merkle:  
+Hi.
+
+[02:13:02] Art Bell:  
+Hi.
+
+[02:13:03] Caller 11:  
+I'm. I'm wondering if I have a killer application here for nanotechnology, where I believe that if you make an array of billions of carbon nanotubes and butt them into n-type semiconductor, you'll make a diode array, where you'll be able to rectify the Johnson noise at each junction and turn heat directly into electricity.
 
 [02:13:28] Ralph Merkle:  
 Well, there's something called the second law of thermodynamics.

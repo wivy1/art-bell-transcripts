@@ -2900,7 +2900,13 @@ Yes.
 And there's a lot of things I don't believe, and I listen to these ghost stories and I throw them away. But there is something that happened to me, like when I was 20 years old. I had a roommate, and she was a single mother. We lived in a two-bedroom apartment. You know, it was totally platonic and everything like that. And one night in the middle of the night, she comes blasting into my room, crying and screaming that she saw her father, her dead father, standing over her sister's casket, and her sister was just you know like 18 years old.
 
 [02:45:38] Caller 28:  
-And her sister wasn't dead. And she said her father was telling her, "Your sister's going to be hurt. She's not going to die, but it's going to be close." And so I'm going well anyway. I calm her down, you know, get her back into bed. Anyway, the next day we get a phone call from her mother saying that her sister was seriously injured in a car wreck and go to the hospital and everything and see her, and she's like in ICU, you know, barely hanging on by a thread. And I never gave much thought to it, you know. Okay, her sister pulled through and stuff, but it's always bugged me that that like the day before the accident happened, my roommate came in and screaming and crying that she saw her her deceased father over her sister's casket, yeah, just right there in her bedroom.
+And her sister wasn't dead. And she said her father was telling her, "Your sister's going to be hurt. She's not going to die, but it's going to be close."
+
+[02:45:50] Art Bell:  
+Mm-hmm.
+
+[02:45:50] Caller 28:  
+And so I'm going well anyway. I calm her down, you know, get her back into bed. Anyway, the next day we get a phone call from her mother saying that her sister was seriously injured in a car wreck and go to the hospital and everything and see her, and she's like in ICU, you know, barely hanging on by a thread. And I never gave much thought to it, you know. Okay, her sister pulled through and stuff, but it's always bugged me that that like the day before the accident happened, my roommate came in and screaming and crying that she saw her her deceased father over her sister's casket, yeah, just right there in her bedroom.
 
 [02:46:44] Art Bell:  
 So it it bugs you,

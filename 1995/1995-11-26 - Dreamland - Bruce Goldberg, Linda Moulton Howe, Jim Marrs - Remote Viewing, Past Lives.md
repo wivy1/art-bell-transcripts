@@ -1215,7 +1215,7 @@ Yes, I'm here.
 All right, we're rockin' west of the Rockies. You're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
 
 [01:29:33] Caller 8:  
-I'm calling from Vancouver, Washington. All my friends are going to turn down the radio right now.
+I'm calling from Vancouver, Washington. My friend's going to turn down the radio right now.
 
 [01:29:36] Art Bell:  
 All right, that's good.

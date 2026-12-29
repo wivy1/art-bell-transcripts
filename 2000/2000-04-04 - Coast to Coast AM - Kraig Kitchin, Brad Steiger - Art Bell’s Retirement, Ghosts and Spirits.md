@@ -1559,10 +1559,10 @@ Oh, out of control. But now I'm at a wonderful. I'm at the same plateau you're a
 And isn't that a wonderful feeling?
 
 [01:53:21] Caller 7:  
-It is.
+It is. And it's-
 
 [01:53:22] Brad Steiger:  
-And it's not to be smug.
+Not to be smug.
 
 [01:53:24] Caller 7:  
 No, no, I-

@@ -146,7 +146,13 @@ Yeah. Now, I would say it's too late. Unless somehow they say, well, we went bac
 Yes, yes. How would you propose to assist DOD in searching through their files?
 
 [00:15:28] Peter Gersten:  
-I would like the judge to give me subpoena power. In other words, allow me to subpoena certain military and civilian officials within.
+I would like the judge to give me subpoena power. In other words, allow me to
+
+[00:15:34] Art Bell:  
+Oh.
+
+[00:15:34] Peter Gersten:  
+Subpoena certain military and civilian officials within the agency.
 
 [00:15:38] Art Bell:  
 Peter, Peter, you're on a portable phone, aren't you?
@@ -585,9 +591,15 @@ Nothing. Nothing. Why do you think?
 Well,
 
 [00:56:03] Art Bell:  
-And I'm sure you've thought about this a million times. That with health, when he had not yet begun to deteriorate, why did he do it? Yeah, sure.
+And I'm sure you've thought about this a million times. That with health, when he had not yet begun to deteriorate—
 
 [00:56:13] Joel Rothschild:  
+Why did he do it?
+
+[00:56:14] Art Bell:  
+Yeah, sure.
+
+[00:56:14] Joel Rothschild:  
 Well, there were a lot of issues, you know, and there were a lot going on with his life. All of our friends were dying. He really couldn't bear to see me get sick, and that was a big part of it. But here's the first signal. I this is the first time I had held a dead body. I was I was. On one hand, I was crying. I was devastated. On the other hand, I was angry that he had taken his own life. So angry, I was shaking his body.
 
 [00:56:39] Art Bell:  
@@ -1159,13 +1171,19 @@ Well, that must have been a rather interesting conversation. When you, although 
 What kind of conversation?
 
 [01:44:56] Art Bell:  
-Yeah. What kind of deal about the signaling? Yeah, that's
+Yeah. What kind of deal?
 
-[01:44:59] Joel Rothschild:  
-Right. Before he
+[01:44:58] Joel Rothschild:  
+About the signaling?
 
 [01:44:59] Art Bell:  
-Died, that's right.
+Yeah, that's right.
+
+[01:44:59] Joel Rothschild:  
+Before he died?
+
+[01:45:00] Art Bell:  
+That's right.
 
 [01:45:01] Joel Rothschild:  
 Ah, that was a good point. It was during a card game with a group of friends that had AIDS, he brought up the idea and he said, "You know, why don't he he posed it to the whole gang? You know, the whole everybody in the card game, and everyone in the game pretty much laughed at the idea and scoffed at it and thought it was a silly thing. And since I I respected him so much and I cared about him, I almost was patronizing as I went along with it. And I kind of jokingly said, "You know, Albert, if I go first and I'll probably be the one that goes first, I'll signal you. I'll flick a light in your room." And and then over the course of the following year, we talked about it twenty, thirty times. He kept saying to me, "Well, if you go first, you're going to signal me, aren't you?" And I said, "Yeah, I'll flick a light in your room. I'll try something." And he goes, "Well, I promise you, you know, with my heart and soul, that I'll signal you if I can." We talked about it, you know, twenty, thirty times, but it was more his, his, his. It was totally his idea, and and I kind of was patronizing, going along with it. You know, I mean, I didn't want to say, how can you say no to somebody's hope?
@@ -2375,7 +2393,13 @@ Hi, Art. This is Vancouver, Canada. I got disconnected there before.
 Well, how you doing?
 
 [03:03:22] Caller 22:  
-Good, thanks. How are you? All right. Right on. I wanted to ask you a question. Or you had a guest on a week back, Kathleen Martin.
+Good, thanks. How are you?
+
+[03:03:24] Art Bell:  
+All right.
+
+[03:03:25] Caller 22:  
+Right on. I wanted to ask you a question. Or you had a guest on a week back, Kathleen Martin.
 
 [03:03:31] Art Bell:  
 No, uh, Kathleen Keating.

@@ -1273,13 +1273,10 @@ Yes,
 Maybe get a triangulation.
 
 [02:01:14] Art Bell:  
-Sure.
-
-[02:01:14] Caller 9 (Philip):  
-If something-
+Sure. If something-
 
 [02:01:15] Kevin D. Randle:  
-Get your phone out and take a picture of it.
+Get your phone, get your phone out and take a picture of it.
 
 [02:01:17] Art Bell:  
 No, I like it.

@@ -477,7 +477,13 @@ For a while, yeah.
 But there's obviously more to it that we are probably to know sometime in the future. Now, right now, there's more to it, though.
 
 [00:39:54] Whitley Strieber:  
-Well, somebody takes a tremendous interest in our not knowing too much about the past. For example, a good friend of mine found out quite by accident that there is very heavy-duty classified information of some kind about the Nazca lines. Now, what possible? Why would something made allegedly made by Indians using kites thousands a thousand years ago be of any? Why would it have to be classified?
+Well, somebody takes a tremendous interest in our not knowing too much about the past. For example, a good friend of mine found out quite by accident that there is very heavy-duty classified information of some kind about the Nazca lines.
+
+[00:40:11] Art Bell:  
+Uh-huh.
+
+[00:40:12] Whitley Strieber:  
+Now, what possible? Why would something made allegedly made by Indians using kites thousands a thousand years ago be of any? Why would it have to be classified?
 
 [00:40:26] Art Bell:  
 I don't know. To hear more about this and other things, Whitley, we're at the end of the hour. You do Dreamland, which airs Saturday, I think, from 6 to 10 Pacific time, right?
@@ -1479,7 +1485,13 @@ This one was recorded by Jenny also, and it's at a old military fort that was es
 I be fine now. All right, here we are. Something, yeah, it does kind of sound like "I be fine now." That's pretty close. And actually, I appreciate you telling us what you believe it says. It does make it easier to listen to, though we don't always agree with you.
 
 [01:47:55] Barbara McBeath:  
-That's correct. I know, and that's fine. You know, this is going between five people trying to determine some of these voices. If other people hear something different, that's okay because we don't proclaim that that's exactly what it's saying. It's just what it sounds like to us.
+That's correct. I know, and that's fine. You know, this is going between five people trying to determine some of these voices.
+
+[01:48:07] Art Bell:  
+Right.
+
+[01:48:07] Barbara McBeath:  
+But if other people hear something different, that's okay because we don't proclaim that that's exactly what it's saying. It's just what it sounds like to us.
 
 [01:48:17] Art Bell:  
 Well, obviously they have a very difficult time getting it through legibly. Whatever the problem is from the other side, it's very hard to get it through legibly.
@@ -1593,7 +1605,13 @@ So, I agree with the people who say that if we don't tell people what it is, the
 You know, really, there isn't any other answer that I've come up with. As I mentioned before, it is possible to get radio transmission, which we have picked up before.
 
 [01:54:35] Art Bell:  
-Oh, these clearly are not that. Exactly. If you're getting a commercial transmission, it's going to be very, very, very easy to identify. Very easy to identify, and that's not the way these sound, not even close.
+Oh, these clearly are not that.
+
+[01:54:36] Brendan Cook:  
+Exactly.
+
+[01:54:36] Art Bell:  
+Look, if you're getting a commercial transmission, it's going to be very, very, very easy to identify. Very easy to identify, and that's not the way these sound, not even close.
 
 [01:54:50] Brendan Cook:  
 Yes, you know what proves this to me, in my mind, is the fact that they interact with us. And you know, since I've started and up until now, and probably until I quit doing it, which I don't know when that'll be, the most amazing aspect is that they do interact.
@@ -1854,7 +1872,13 @@ Exactly, and you know, like we said, I believe that us as living humans probably
 All right. Here comes another one, and this, I guess, is a child's voice, huh?
 
 [02:12:49] Brendan Cook:  
-Yeah, this one is really interesting because this was, I think, I believe, second or third investigation at this theater, and Barbara recorded this. And we had realized the first couple of investigations prior to this that there were children in this building. We had recorded children's voices. So Barbara is saying a little nursery rhyme in this clip, and you will hear a child interact with her. She'll say five six, and after that you'll hear a child say five six.
+Yeah, this one is really interesting because this was, I think, I believe, second or third investigation at this theater, and Barbara recorded this. And we had realized the first couple of investigations prior to this that there were children in this building. We had recorded children's voices. So Barbara is saying a little nursery rhyme in this clip.
+
+[02:13:14] Art Bell:  
+Uh-huh.
+
+[02:13:15] Brendan Cook:  
+And you will hear a child interact with her. She'll say five six, and after that you'll hear a child say five six.
 
 [02:13:23] Art Bell:  
 Oh boy!

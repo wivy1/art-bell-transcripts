@@ -911,10 +911,22 @@ Stop when we said stop.
 That makes them our enemy.
 
 [01:49:52] Art Bell:  
-It does. All right. East of the Rockies, you're on the air with Jim Marrs.
+It does. All right. East of the Rockies, you're on the air with Jim Marrs. Hi.
 
-[01:49:56] Caller 11:  
-Hi. Hi, Mr. Bell. Hello. Hi, Mr. Marrs. Yeah, two quick questions. One on Area 51, and Mr. Bell, I'd like to ask you a question about your website.
+[01:49:57] Caller 11:  
+Hi, Mr. Bell.
+
+[01:49:58] Art Bell:  
+Hello.
+
+[01:49:59] Caller 11:  
+Hi, Mr. Marrs.
+
+[01:50:00] Jim Marrs:  
+Yeah.
+
+[01:50:00] Caller 11:  
+Two quick questions. One on Area 51, and Mr. Bell, I'd like to ask you a question about your website.
 
 [01:50:06] Art Bell:  
 All right.
@@ -1238,13 +1250,19 @@ That's 1-800-905-8367. It's everything you wanted to know under one cover.
 800-905-8367.
 
 [02:19:30] Jim Marrs:  
-Correct.
+That's correct.
 
 [02:19:30] Art Bell:  
-Okay, 905-8367. Gotcha. First-time caller line. You're on the air with Jim Marrs.
+Okay.
+
+[02:19:31] Jim Marrs:  
+905-8367.
+
+[02:19:34] Art Bell:  
+Gotcha. First-time caller line. You're on the air with Jim Marrs. Hi.
 
 [02:19:37] Caller 17 (Trish):  
-Hi. Hi. My name is Trish. I'm from Saskatchewan, Canada.
+Hi. My name is Trish. I'm from Saskatchewan, Canada.
 
 [02:19:42] Art Bell:  
 Hi, Trish.
@@ -1358,7 +1376,13 @@ That's a good one.
 That is a good one, and that is kind of the basis of my book, Alien Agenda. What is the alien agenda? And I'll tell you briefly what I think it is. Number one, there's various races that are visiting Earth. Some, perhaps, even interdimensional, intertemporal. And although in the past the prime directive has been in effect, which is that, and this is something that's not necessarily a law the way we understand a law. It's more of an understanding. When you get advanced enough to travel through the stars, you realize that it's simply not right to interfere with the natural evolution of the species. So everybody agrees that they're not going to do anything that's going to really interfere with the natural progress of a race. But in our case, we've upset the apple cart. Starting in 1945, when we set off the first atomic bomb, we now have it within our technological means to absolutely destroy this planet. Well, now not only are we creating a problem by destroying as a whole species ourselves, but as celestial mechanics would tell you, that if the Earth is actually physically destroyed or seriously disrupted, this would cause problems all through not only our solar system but probably through the galaxy. So now they're concerned about us, but they're still caught on this Prime Directive. They don't want to directly interfere with us. So what do they do? They do what we did with the Tasaday Indians over in the Philippines back in the '70s when they were a Stone Age tribe that we discovered. You let yourself be seen slowly at first, and then you get a little closer, and then you let yourself be seen a little more frequently until the more primitive society begins to understand that they're not alone. But then they understand that you're not an enemy, and then finally you can kind of make contact. And they're what they're trying to do is in a very a non-threatening way and kind of a covert way is to kick us up along the evolutionary ladder so that maybe we won't blow ourselves up, and maybe we can get to the point to where we can take our rightful place as responsible member of the galactic community.
 
 [02:27:40] Art Bell:  
-All right, caller, that's it. Thank you. All right, thank you and take care. First-time caller line, you're on the air with Jim Marrs. Hi.
+All right, caller?
+
+[02:27:41] Caller 20:  
+That's it. Thank you.
+
+[02:27:42] Art Bell:  
+All right, thank you and take care. First-time caller line, you're on the air with Jim Marrs. Hi.
 
 [02:27:48] Caller 21 (Jen):  
 Thank you. This is Jen in Monterey.

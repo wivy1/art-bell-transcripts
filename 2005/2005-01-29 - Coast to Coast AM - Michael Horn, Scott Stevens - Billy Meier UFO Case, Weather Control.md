@@ -1265,7 +1265,13 @@ And looking at World War II footage for the clouds, especially the color stuff.
 Yes.
 
 [01:37:48] Scott Stevens:  
-And that's at least one avenue where you can begin to see something that's normal. Because as I have delved into this farther and farther, oh, that red pill just doesn't end. That the prop this has been going on as long as I've been alive. So I don't know that I've ever seen a time when clouds were entirely natural, and that it just kind of leaves you a little woozy inside, knowing that what has been promoted as natural, and I mean all of these bad weather events happening, and people praying to God, praying, you know, for an end to the drought, for an end to the rain.
+And that's at least one avenue where you can begin to see something that's normal. Because as I have delved into this farther and farther, oh, that red pill just doesn't end.
+
+[01:38:00] Art Bell:  
+Mm-hmm.
+
+[01:38:03] Scott Stevens:  
+That the prop this has been going on as long as I've been alive. So I don't know that I've ever seen a time when clouds were entirely natural, and that it just kind of leaves you a little woozy inside, knowing that what has been promoted as natural, and I mean all of these bad weather events happening, and people praying to God, praying, you know, for an end to the drought, for an end to the rain.
 
 [01:38:27] Art Bell:  
 Yes.

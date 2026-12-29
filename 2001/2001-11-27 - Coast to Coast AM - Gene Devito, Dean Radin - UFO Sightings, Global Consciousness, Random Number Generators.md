@@ -281,7 +281,13 @@ Hello, Art.
 Hi.
 
 [00:25:40] Caller 2:  
-Art. Yes. Oh, okay. I'm on. Well, first, Art, I have something about shadow people. You're not going to believe.
+Art?
+
+[00:25:40] Art Bell:  
+Yes.
+
+[00:25:41] Caller 2:  
+Oh, okay. I'm on. Well, first, Art, I have something about shadow people. You're not going to believe.
 
 [00:25:46] Art Bell:  
 All right.
@@ -1463,7 +1469,13 @@ Well, I can offer a metaphor.
 Can you? Okay, go right ahead.
 
 [01:39:15] Dean Radin:  
-We look at pictures of nebulae in space, and we see a soft glow, typically, but there's an enormous amount of energy in that glow. I mean, the thing is gigantic, and it looks like a soft, pleasant neon glow, but it's not coherent. It's not pulled together into something like a bright star. Right. Whereas, by contrast, we can look at something with an extremely small amount of power, like a laser beam, which would be milliwatts. But the laser beam itself is made out of the same stuff, but it is coherent. It is put together in a very specific, unnatural configuration, or at least doesn't ordinarily appear in nature. So I think one of the reasons why your experiments may have worked is because you have the ability in your position, with the quality of your voice, as I mentioned earlier, to kind of draw people into a coherent state. You're creating a laser beam out of this gigantic diffuse energy, let's say. Okay, that does have a certain power to it. I think the power is not the same as force, but as information, as I've mentioned before. So, the... this is another way. I mean, this is different than saying simply the power of media. Power of media is very strong, of course, but this is something different. This is saying at a deep level of mind and matter interacting, the right kind of pull can make people become coherent and things can change as a result. So, you have more power than you think, or maybe you know how much power there is, and that's why it's. I think from my perspective, it is the proper thing to do to watch it carefully and probably not use it.
+We look at pictures of nebulae in space.
+
+[01:39:19] Art Bell:  
+Mm-hmm.
+
+[01:39:19] Dean Radin:  
+And we see a soft glow, typically, but there's an enormous amount of energy in that glow. I mean, the thing is gigantic, and it looks like a soft, pleasant neon glow, but it's not coherent. It's not pulled together into something like a bright star. Right. Whereas, by contrast, we can look at something with an extremely small amount of power, like a laser beam, which would be milliwatts. But the laser beam itself is made out of the same stuff, but it is coherent. It is put together in a very specific, unnatural configuration, or at least doesn't ordinarily appear in nature. So I think one of the reasons why your experiments may have worked is because you have the ability in your position, with the quality of your voice, as I mentioned earlier, to kind of draw people into a coherent state. You're creating a laser beam out of this gigantic diffuse energy, let's say. Okay, that does have a certain power to it. I think the power is not the same as force, but as information, as I've mentioned before. So, the... this is another way. I mean, this is different than saying simply the power of media. Power of media is very strong, of course, but this is something different. This is saying at a deep level of mind and matter interacting, the right kind of pull can make people become coherent and things can change as a result. So, you have more power than you think, or maybe you know how much power there is, and that's why it's. I think from my perspective, it is the proper thing to do to watch it carefully and probably not use it.
 
 [01:41:05] Art Bell:  
 Is it your work and the work of the university that will perhaps begin to answer the question of what it is, and how it might be used reasonably or avoided?

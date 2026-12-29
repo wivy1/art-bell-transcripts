@@ -588,10 +588,10 @@ Yep. Except Tom deals with things normally, and these guys design the systems th
 By the way, the Enterprise Mission website is `www.enterprisemission.com`. There's a whole range of papers up there, including links to Tom Van Flandern's site, which is metaresearch dot is it org?
 
 [01:01:33] Tom Van Flandern:  
-Yes. Okay.
+Yes.
 
-[01:01:36] Richard C. Hoagland:  
-You know, expositions on the Van Flandern model, a summary of some of the data we found on Hale-Bopp, a response point by point to the by the gentleman last night. There's a whole bunch of stuff on our website. In the next week or two, when this paper is completed, we will put a version of it on the web with diagrams. What I do is to send a copy to Uart, which you can then put out through your mechanisms on your website.
+[01:01:34] Richard C. Hoagland:  
+Okay. You know, expositions on the Van Flandern model, a summary of some of the data we found on Hale-Bopp, a response point by point to the by the gentleman last night. There's a whole bunch of stuff on our website. In the next week or two, when this paper is completed, we will put a version of it on the web with diagrams. What I do is to send a copy to Uart, which you can then put out through your mechanisms on your website.
 
 [01:02:03] Art Bell:  
 Sure.
@@ -2000,10 +2000,10 @@ That's where I was trying to go. And so if we can, through a reasoned debate, ge
 [02:27:11] Richard C. Hoagland:  
 When they lifted my press credentials for Pathfinder, I sent a four or five page letter to Dan Goldin, which I think is on our website. And as part of my, you know, problem with Laurie Boater's unilateral action, I raised the point, which is important to Dan Goldin because he raised it at the Freedom Foundation, that he may not be aware, but the Cydonia hypothesis, the intelligence hypothesis, in fact, has gone through peer review. There are published papers, Carlotto's, Horace Crater's, McDaniel's voluminous academic independent review of all our efforts, which qualifies in the scientific protocols for peer review, and I said if you are not aware of this, I am sure that Dr. McDaniel and others would be happy to make their work available for you to examine. 
 
-I never got a response. Now I don't know whether it's because I'm me. I mean NASA politically does not exactly like me
+I never got a response. Now I don't know whether it's because I'm me. I mean NASA politically does not exactly like me a lot.
 
 [02:28:13] Art Bell:  
-A lot. Yeah, well that's part of it.
+Yeah, well that's part of it, probably.
 
 [02:28:14] Richard C. Hoagland:  
 Or is it because he's too busy, or because he is merely tipping his hat politically and doesn't really mean anything he said about following up on Cydonia, or none of the above? It would be very worthwhile under this administration, which has definitely done more for openness in politics than many other administrations, look at the nuclear issue under Helen O'Leary. Yes, if Dan Goldin were directed to come on your show with 15 million interested Americans who are taxpayers, who are part of that political constituency that wants to see these images taken, if he would be responsive just politically, then we could have a discussion about all the other reasons he may not be aware of, including fundamentally important scientific reasons for testing this

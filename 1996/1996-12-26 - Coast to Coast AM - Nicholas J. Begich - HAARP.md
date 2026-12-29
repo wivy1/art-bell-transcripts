@@ -143,10 +143,10 @@ And this year, in particular, you know, they say it's non-classified. This is tw
 Well, gee, the military is involved. Then there's no question about that.
 
 [00:16:35] Nicholas J. Begich:  
-Yeah, they're actually running the program. I
+Yeah, they're actually running the program. I mean, it was-
 
 [00:16:37] Art Bell:  
-Mean, running the program.
+Running the program.
 
 [00:16:38] Nicholas J. Begich:  
 It was funded through you know their budgets. Originally, it was sort of put out as a University of Alaska Geophysical Institute project that they would be heavily involved, and they were in some of the beginning stages. But in terms of the operation itself and the budget itself, it's military.
@@ -1169,7 +1169,13 @@ Right.
 going beyond that, there's a lot of- the thing about the HAARP story that's important to know at least at this stage is there's been a lot of speculation beyond what I think the literature really shows, but I think the literature is enough to cause concern if it goes beyond the power levels that we described. I certainly think it's possible, particularly when you take in nonlinear effects that it could go well beyond what we've been talking about. And I think the overall issue here is, you know, where- how far do we want this to go, and under what- under what constraint, if any? And really, that's the crux of the issue for us. It's- we're going into an area that's way beyond what we think is safe. We're going in a direction that we think is unnecessary militarily, but more than that is it. It gets back to the fundamental trade-off. Here we have a weapon system that either accidentally or purposefully can influence human behavior. We think that's wrong. I mean, fundamentally, we think that's just a big mistake in a wrong direction. And one that's not new. It's been thought for decades. And occasionally, it's surfaced in congressional hearings and been dealt with to some extent. But the program marches on, and non-lethal weapons technologies, HAARP and electromagnetic warfare technologies are all part of that. And I think that needs an open airing. It needs the kind of discussion that we're having tonight. I mean, if it wasn't for these kinds of programs where we could explore it for a long enough period of time to explain it, this issue would have never ever been even in the point at which it is today of being discussed, and I think that's-
 
 [02:42:47] Art Bell:  
-Yeah. They'd just be doing it, wouldn't they?
+Yeah, they'd just-
+
+[02:42:47] Nicholas J. Begich:  
+That's where it is.
+
+[02:42:48] Art Bell:  
+They'd just be doing it, wouldn't they?
 
 [02:42:49] Nicholas J. Begich:  
 Yeah, exactly right. I mean, at least at this point, they're responding. They're making the attempt to deal with the issue, at least in a public relations vein. But at the same time, enough scientists are looking at it that are saying, "Hey, wait a minute. You know, the points have been raised here; should be looked at, scrutinized more carefully." And that's happening, and it's happening independent of us, which was always our hope to begin with: that that people would take the issue up and explore it. And with that comes, you know, all extremes on all issues as it is in debate. But that part has happened. That is happening, and it can continue to happen as long as people express concern over the issue.

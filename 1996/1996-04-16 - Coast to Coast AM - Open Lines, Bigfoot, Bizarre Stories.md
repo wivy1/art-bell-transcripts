@@ -2151,7 +2151,7 @@ You, you, sir, are people's fears.
 Well, I have fear of some of the people I work with.
 
 [01:59:43] Art Bell:  
-Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the stairs and in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
+Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the stairs and in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. Mad postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
 
 [02:00:25] Caller 33 (Ron):  
 Hi, Art.

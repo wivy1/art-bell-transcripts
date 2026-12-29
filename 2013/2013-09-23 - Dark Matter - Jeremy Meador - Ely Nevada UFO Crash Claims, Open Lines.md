@@ -281,7 +281,13 @@ And the... Sorry, Art.
 That's all right. Have you now gone back and looked at the correct date and looked for anything in the paper at all?
 
 [00:38:49] Jeremy Meador:  
-Yes. Actually, the Nevada newspapers, especially Ely, didn't report any sort of incident. If you go to Oregon, Idaho, Washington, or Utah, there it did make the front page of many newspapers in those states, like the government or somebody censored the Ely newspapers and all the ones in those little towns that are around there. Because I don't know why a Nevada paper, especially the town of Ely, would not report that in their paper, but yet Ogden and Salt Lake City would have it in theirs. Because if it makes front page in Salt Lake City, and that's two or three hours away, I'm pretty sure that that would have been front page news in Ely. You would think.
+Yes. Actually, the Nevada newspapers, especially Ely, didn't report any sort of incident. If you go to Oregon, Idaho, Washington, or Utah, there it did make the front page of many newspapers in those states, like the government or somebody censored the Ely newspapers and all the ones in those little towns that are around there.
+
+[00:39:11] Art Bell:  
+Huh. Amazing.
+
+[00:39:12] Jeremy Meador:  
+Because I don't know why a Nevada paper, especially the town of Ely, would not report that in their paper, but yet Ogden and Salt Lake City would have it in theirs. Because if it makes front page in Salt Lake City, and that's two or three hours away, I'm pretty sure that that would have been front page news in Ely. You would think.
 
 [00:39:30] Art Bell:  
 All right, boy, I wish you had a real phone there. It just cell phones kind of clip things off a little bit, and sometimes it's hard to hear. All right, I'm going to ask you to hold tight for a moment. We're going to take a very quick break, and when we get back, we'll get further into the story. But it certainly is fascinating. I mean, imagine something of this magnitude, many bodies, and a crashed UFO in Ely, right here in Nevada, not far away from where I am now. Well, relatively, all of that, and we're just now talking about it after all these years. You're listening to Dark Matter.
@@ -1193,7 +1199,13 @@ Yeah. So, but it was there was not a sound at all, Mister Bell. Not an engine. N
 All right. All right. So there, the two of you were standing there looking at this craft, and you should have been scared out of your minds at that point.
 
 [01:55:58] Caller 1 (Teresa Freilicher):  
-Well, no, because we didn't feel threatened. I mean, I actually touched it, and yeah, I mean, I was so fascinated with it because I didn't know what it was made of, and later years, I came to realize, I think that it was like titanium. It was perfectly black, and the moonlight made it look shiny. But it was okay.
+Well, no, because we didn't feel threatened. I mean, I actually touched it.
+
+[01:56:07] Art Bell:  
+Really?
+
+[01:56:07] Caller 1 (Teresa Freilicher):  
+And yeah, I mean, I was so fascinated with it because I didn't know what it was made of, and later years, I came to realize, I think that it was like titanium. It was perfectly black, and the moonlight made it look shiny. But it was okay.
 
 [01:56:28] Art Bell:  
 Well, we don't have a lot of time here. So, what happened? Did it take off? Did you take off, or what?
@@ -1544,7 +1556,13 @@ Yeah. Hey, Art. How you doing?
 Okay, sir.
 
 [02:22:13] Caller 8:  
-I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas, and I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about 3 or 4 feet, and it shattered. And it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
+I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas.
+
+[02:22:23] Art Bell:  
+Right.
+
+[02:22:23] Caller 8:  
+And I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about 3 or 4 feet, and it shattered. And it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
 
 [02:23:18] Art Bell:  
 So what? Yeah, okay. So what do you think it was?
@@ -2519,7 +2537,13 @@ Fantastic strawberries there, but we had a spyglass, and so we started looking a
 Covered. No, they're not.
 
 [03:26:49] Caller 25:  
-And when we looked at it through the spyglass, we actually saw that the green light was actually a combination of ellipsoid lights that were green, amber, and green. And then the weirdest thing that two of us saw-my husband didn't see it, but the other person we were with saw it-was it looked like there was some kind of a mechanical arm that came across, that was going out of the of whatever it was a craft, I'm assuming, and taking something from the power plant. Then, for 30 minutes, it sat there doing this, and we finally had to leave because we had to get home, because we live in Santa Cruz, and I kept watching it out the back seat of the car, or out the back window, and it winked out and disappeared.
+And when we looked at it through the spyglass, we actually saw that the green light was actually a combination of elliptoid lights that were green, amber, and green.
+
+[03:27:01] Art Bell:  
+Mm-hmm.
+
+[03:27:02] Caller 25:  
+And then the weirdest thing that two of us saw-my husband didn't see it, but the other person we were with saw it-was it looked like there was some kind of a mechanical arm that came across, that was going out of the of whatever it was a craft, I'm assuming, and taking something from the power plant. Then, for 30 minutes, it sat there doing this, and we finally had to leave because we had to get home, because we live in Santa Cruz, and I kept watching it out the back seat of the car, or out the back window, and it winked out and disappeared.
 
 [03:27:42] Art Bell:  
 Ah, that's what I would have done. I'd have winked out. I'm sorry. We're so so out of time. It has been a pleasure. Very interesting Jeremy Meador story early on. Make of that what you will. And fascinating open lines. It's been my pleasure, and we'll see you tomorrow night. Have a great night, everybody.

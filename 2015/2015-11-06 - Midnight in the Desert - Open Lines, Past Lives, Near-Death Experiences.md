@@ -804,7 +804,13 @@ Anyway, we'd go into these little towns. I'd know exactly what was going to be t
 Deja vu constantly
 
 [00:48:26] Caller 11:  
-In several towns, and I thought about that a long time, and it was all-it wasn't, you know, terribly long ago. It was mostly '20s and '30s, pre-Depression. I said, "Now, what would get me all over the South and moving like that all the time, and being real familiar with all this?" And I, well, a traveling salesman.
+In several towns,
+
+[00:48:28] Art Bell:  
+Yes.
+
+[00:48:28] Caller 11:  
+And I thought about that a long time, and it was all-it wasn't, you know, terribly long ago. It was mostly '20s and '30s, pre-Depression. I said, "Now, what would get me all over the South and moving like that all the time, and being real familiar with all this?" And I, well, a traveling salesman.
 
 [00:49:02] Art Bell:  
 So you think you were a traveling salesman in the South?
@@ -834,7 +840,13 @@ But I just figured that the more I thought about it, the more I thought, "Well, 
 They do, yes.
 
 [00:49:43] Caller 11:  
-That maybe that's what I was doing. I was born in '51, and my dad. Now, I never took to sales. I was terrible at sales all my life. I, you know, tried it two or three times and it didn't go. So I
+That maybe that's what I was doing. I was born in '51,
+
+[00:49:47] Art Bell:  
+Uh-huh.
+
+[00:49:48] Caller 11:  
+And my dad. Now, I never took to sales. I was terrible at sales all my life. I, you know, tried it two or three times and it didn't go. So I
 
 [00:49:58] Art Bell:  
 Right.
@@ -2098,10 +2110,7 @@ Yeah. Ah, never mind.
 Never mind. Ah, Sean. So that was just sort of a stupid trick. Ah, never mind. Really? That might have been a response to my trick, so I probably deserve that, right?
 
 [01:48:52] Art Bell:  
-Let's go to. I think Brandon.
-
-[01:48:56] Art Bell:  
-Hi.
+Let's go to, I think, Brandon. Hi.
 
 [01:48:58] Caller 31 (Sharon):  
 Hi, Art. It's Sharon. It's nice to talk to you again.

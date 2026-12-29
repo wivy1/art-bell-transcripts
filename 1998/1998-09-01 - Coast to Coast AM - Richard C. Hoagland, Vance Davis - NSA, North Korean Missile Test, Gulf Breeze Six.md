@@ -302,10 +302,10 @@ Yes.
 Okay, you're in somewhere in Arizona, right, Vance?
 
 [00:15:52] Vance Davis:  
-I am in Phoenix, Arizona.
+I am in Phoenix, Arizona, yes.
 
 [00:15:53] Art Bell:  
-Yes. Okay.
+Phoenix. Okay.
 
 [00:15:55] Vance Davis:  
 Down here in 104 degrees.

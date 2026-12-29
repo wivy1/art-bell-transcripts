@@ -1983,8 +1983,8 @@ Synchronicity.
 [02:44:55] Art Bell:  
 You were supposed to be reading.
 
-[02:44:57] Caller 13:  
-If you wanted the ISBN of that book, so you could look through it.
+[02:44:55] Caller 13:  
+I was wondering if you wanted the ISBN of that book, so you could look through it.
 
 [02:45:00] Art Bell:  
 Well, I'm sure that I can go find it on Amazon, can I?

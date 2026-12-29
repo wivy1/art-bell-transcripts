@@ -1838,10 +1838,16 @@ Yes. All right, sir. Well, I appreciate the call.
 Okay.
 
 [01:44:55] Art Bell:  
-Thank you, West of the Rockies. You're on the air. Hi.
+Thank you, West of the Rockies. You're on the air.
 
-[01:44:59] Caller 17:  
-Hi. Can I speak to Art Bell, please?
+[01:44:58] Caller 17:  
+Hi.
+
+[01:44:59] Art Bell:  
+Hi.
+
+[01:45:00] Caller 17:  
+Can I speak to Art Bell, please?
 
 [01:45:02] Art Bell:  
 That would be me. And turn your radio off if you would please.
@@ -2363,7 +2369,13 @@ Through the rest of the world, and I think that his comment there about differen
 Yeah, I'm not onto the prison planet thing either, and it wasn't so much any one thing that he said that contributed to my decision to halt the interview at that point. It was sort of a combination of all of the things and the way they were, or more accurately, in my opinion, not put together. In other words, it didn't come out in a coherent. I can track this kind of basis, and that's exactly what caused me to terminate the interview. West of the Rockies, you're on the air. Hello.
 
 [02:18:21] Caller 27 (Gormworm):  
-Hello. Hi. This is Gormworm from the Fantastic Forum.
+Hello.
+
+[02:18:22] Art Bell:  
+Hi.
+
+[02:18:22] Caller 27 (Gormworm):  
+This is Gormworm from the Fantastic Forum.
 
 [02:18:25] Art Bell:  
 Welcome.
@@ -2849,7 +2861,13 @@ Sure.
 Anyone you ever interviewed, you know, as a guest, have they ever like vanished or died mysteriously?
 
 [02:43:02] Art Bell:  
-Oh yes, I yes indeed, sure. Father Malachi Martin would be an example, but I could go back, and Colonel Corso would be an example. I could go back and name many, many guests that I have interviewed that are no longer with us. Some who died quite naturally, and some who died with some suspicion hanging over the whole thing. West of the Rockies, you're on the air. Hello. Hello. Yeah. Yes, sir. You're on the air. You're on the air.
+Oh yes, I yes indeed, sure. Father Malachi Martin would be an example, but I could go back, and Colonel Corso would be an example. I could go back and name many, many guests that I have interviewed that are no longer with us. Some who died quite naturally, and some who died with some suspicion hanging over the whole thing. West of the Rockies, you're on the air. Hello. Hello.
+
+[02:43:29] Caller 36:  
+Yeah.
+
+[02:43:29] Art Bell:  
+Yes, sir. You're on the air. You're on the air.
 
 [02:43:32] Caller 36:  
 Good morning.
@@ -2936,10 +2954,16 @@ Yeah, let him go. That was good.
 Yeah, that was good. Yeah.
 
 [02:46:14] Art Bell:  
-All right. All right. Thank you very much, and take care. West of the Rockies, you're on the air. Hello. Hello.
+All right. All right. Thank you very much, and take care. West of the Rockies, you're on the air. Hello.
 
-[02:46:20] Caller 38:  
-Hello. Oh, Art.
+[02:46:19] Caller 38:  
+Hello?
+
+[02:46:20] Art Bell:  
+Hello.
+
+[02:46:21] Caller 38:  
+Oh, Art?
 
 [02:46:21] Art Bell:  
 Yes.

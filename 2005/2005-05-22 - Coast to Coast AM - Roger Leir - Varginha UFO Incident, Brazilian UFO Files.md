@@ -1564,7 +1564,19 @@ Part two.
 Yes.
 
 [02:14:47] Roger Leir:  
-The rest of the story. The surgeon went ahead and he looked at the wound. It was a compound fracture, which means the bone was sticking through the skin, and he reduced the fracture as best as possible. He approximated the bone ends. I mean, you put the bone back and you put the ends back together. And then in human medicine, what we do is we take some stabilizing device-a pin, a screw, a plate, or something-and we plate it and fixate it. It's called fixing, fixating a fracture, so that the thing stays. And then you close the surrounding tissue and you close the skin, and then you put a cast on it.
+The rest of the story. The surgeon went ahead and he looked at the wound. It was a compound fracture, which means the bone was sticking through the skin,
+
+[02:14:57] Art Bell:  
+Yeah.
+
+[02:14:58] Roger Leir:  
+And he reduced the fracture as best as possible. He approximated the bone ends. I mean, you put the bone back and you put the ends back together.
+
+[02:15:08] Art Bell:  
+Yeah.
+
+[02:15:08] Roger Leir:  
+And then in human medicine, what we do is we take some stabilizing device-a pin, a screw, a plate, or something-and we plate it and fixate it. It's called fixing, fixating a fracture, so that the thing stays. And then you close the surrounding tissue and you close the skin, and then you put a cast on it.
 
 [02:15:31] Art Bell:  
 Normally painful, but not fatal.
@@ -1618,7 +1630,13 @@ It had already started to heal.
 Wow.
 
 [02:17:52] Roger Leir:  
-And I asked him about the color. He said the color was pinkish, which was very the same color as human bone. He says the bone was pretty much like human bone, except that it had these large cavities, or what he called lacunae, in the bone. And he says what that did was gave the bone tensile strength, which was much much greater than human bone, and made it lighter.
+And I asked him about the color. He said the color was pinkish, which was very the same color as human bone. He says the bone was pretty much like human bone, except that it had these large cavities, or what he called lacunae, in the bone. And he says what that did was gave the bone tensile strength, which was much much greater than human bone,
+
+[02:18:13] Art Bell:  
+Uh-huh.
+
+[02:18:14] Roger Leir:  
+And made it lighter.
 
 [02:18:16] Art Bell:  
 Okay.

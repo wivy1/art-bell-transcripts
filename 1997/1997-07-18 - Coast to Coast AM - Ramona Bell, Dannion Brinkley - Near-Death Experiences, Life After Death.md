@@ -185,7 +185,13 @@ And I remember. Well, that's right. I remember. I remember very well the preside
 Well, that's how I thought it. I mean, I think a lot of the frustration from a lot of us-I mean, from everything that we went through in that era, and watching so much of what-that it was only petty little wars among almost governments, not so much as a spiritual cause or a deeply emotional and patriotic cause. I think it became very diluted toward the end, and after the fall of Saigon, it was even worse, and then become worse. But I mean,
 
 [00:13:25] Art Bell:  
-I just tend to look at things differently, you know, when you were involved in it. And you saw friends who got killed because they went to fight in less than a full fight. Oh, it builds anger. No question, a lot of it in me.
+I just tend to look at things differently, you know, when you were involved in it. And you saw friends who got killed because they went to fight in less than a full fight. Oh, it builds anger, and-
+
+[00:13:38] Dannion Brinkley:  
+No question.
+
+[00:13:38] Art Bell:  
+A lot of it in me.
 
 [00:13:41] Dannion Brinkley:  
 I can understand and appreciate it very much, my kind friend. I can understand it very much, and I see one of those coming again. Bosnia comes again. I mean, the whole deal from the whole issue of where Bosnia and Sarajevo and all that-here it comes again.

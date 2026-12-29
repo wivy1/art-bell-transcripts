@@ -2195,7 +2195,7 @@ Yeah,
 You did.
 
 [02:31:07] Eric Burdon:  
-That's selling on the World Wide Web for like $300 a copy now.
+That's selling on the World Wide Web for like $300 a copy now or something.
 
 [02:31:13] Art Bell:  
 Why that title?

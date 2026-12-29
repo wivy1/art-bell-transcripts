@@ -1585,7 +1585,7 @@ Right.
 We're being bombarded constantly, aren't we?
 
 [02:03:26] James McCanney:  
-Yeah. And if I'm not mistaken, I haven't looked at the meteor stream activity lately. But I thought we were supposed to be in one here in December, and I can't. Somebody might correct me.
+Yeah. And if I'm not mistaken, I haven't looked at the meteor stream activity lately. But I thought we were supposed to be in one here in December, and I can't. Somebody might correct me on that.
 
 [02:03:40] Art Bell:  
 I think that's right. No, I think that is correct.
@@ -1951,7 +1951,7 @@ Well, yes, Tesla technology, and so what they did is they that day they started 
 Wow,
 
 [02:28:48] James McCanney:  
-Nine nuclear reactors were backed up. Now that's like having a locomotive, the size of, you know, larger than.
+Nine nuclear reactors were backed up. Now that's like having a locomotive, the size of, you know, larger than any locomotive.
 
 [02:28:59] Art Bell:  
 And you're telling me this was some guys experimenting

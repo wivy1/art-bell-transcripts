@@ -1870,7 +1870,19 @@ You would get. Well, I would think you would get different results depending on 
 Sure, I'm familiar with this method, and I understand. I mean, I share your concerns, and that the same questions that first occurred to me. I recently met a kinesiologist who's very, very, very good. I mean, I think there's some skill, some training involved with learning how to push down and how to detect when there's a real weakening and when there's not. You know, of course, the theory is that, and this all goes back to the subconscious mind. That somehow the subconscious mind knows these things, even when the conscious mind does not, and therefore the weakening is occurring at the subconscious level, and somehow psychically the subconscious is able to connect in with these different materials and recognize which ones are good and which ones are not. I've had that a couple times with me, and I think that there's something to it. But again, I think you're right that there's a skill also to be able to detect when a real weakening is occurring. So, and you know, it's one of those areas that fits in with all the other topics we're talking about tonight. You know, it's the same type of thing. It certainly goes against the conventional science, but I think there's something to it.
 
 [02:03:24] Art Bell:  
-And I'm going to say it again. Before I had considered this whole realm of consciousness and seen some of the supporting evidence, I don't know Princeton what they've done, that kind of thing, my own experiments. I just there's not a chance in the world that I would have believed in any of what we're hearing about right now. I'd have said, come on, you know the world is full of stuff, and that's stuff.
+And I'm going to say it again. Before I had considered this whole realm of consciousness and seen some of the supporting evidence, I don't know Princeton what they've done, that kind of thing, my own experiments. I just there's not a chance in the world that I would have believed in any of what we're hearing about right now.
+
+[02:03:43] Claude Swanson:  
+Mm-hmm.
+
+[02:03:44] Art Bell:  
+I'd have said, come on.
+
+[02:03:45] Claude Swanson:  
+Yep.
+
+[02:03:46] Art Bell:  
+You know the world is full of stuff, and that's stuff.
 
 [02:03:49] Claude Swanson:  
 Right. Yep.

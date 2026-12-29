@@ -2485,10 +2485,10 @@ Yes, and yes, and no. The whole autopsy videos; those are all fake.
 That was fake.
 
 [01:51:24] Caller 20:  
-That was fake. You know what I'm talking about. The
+That was fake. You know what I'm talking about. The Roswell autopsy.
 
 [01:51:26] Art Bell:  
-Roswell. Oh, of course I do. Yes.
+Oh, of course I do. Yes.
 
 [01:51:28] Caller 20:  
 Yeah, that's all. That's all a bunch of hogwash. It's touch and go. It's not. The relationship was formed many years ago, and there have been aliens here. I guess aliens. People from other planets have visited this planet before, and the relationship was formed years ago. Well, this century, and it's not something where they're mingling with other citizens. It's not something where you have the Grays, so called, and they're mingling among other people or what have you. And it's a very ah, jeez, how can I say this?

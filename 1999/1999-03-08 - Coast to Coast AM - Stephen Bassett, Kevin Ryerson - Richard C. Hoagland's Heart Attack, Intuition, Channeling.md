@@ -480,7 +480,7 @@ It does. It does. So most loosely used.
 Yes.
 
 [01:24:13] Art Bell:  
-Are you aware that December 31st at midnight, Dr. Hawass is going to replace the gold capstone on the Great Pyramid?
+Are you aware that December 31st at midnight, Zahi Hawass, Dr. Hawass is going to replace the gold capstone on the Great Pyramid?
 
 [01:24:23] Kevin Ryerson:  
 You know, I have this comedic image that he's going to do that, and then suddenly, like the Hall of Records will open up right underneath his feet when he does that.

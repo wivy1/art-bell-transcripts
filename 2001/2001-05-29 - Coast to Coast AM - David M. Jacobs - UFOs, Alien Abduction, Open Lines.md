@@ -113,7 +113,19 @@ Well it lasts for a couple of weeks anyway but if you take and if you take a you
 What is our best guess, though? In other words, what are they doing with these living things?
 
 [00:18:26] David M. Jacobs:  
-Well, the other question you ask is, well, why are they doing these fetuses? Now, even as I say this, you have to remember that this reproductive aspect has been noticed from the very beginning. It was there in the Antonio Villas Boas case of 1957. It was there in the Barney and Betty Hill case of 1961.
+Well, the other question you ask is, well, why are they doing these fetuses? Now, even as I say this, you have to remember that this reproductive aspect has been noticed from the very beginning.
+
+[00:18:41] Art Bell:  
+Right.
+
+[00:18:41] David M. Jacobs:  
+It was there in the Antonio Villas Boas case
+
+[00:18:43] Art Bell:  
+Right.
+
+[00:18:44] David M. Jacobs:  
+of 1957. It was there in the Barney and Betty Hill case of 1961.
 
 [00:18:46] Art Bell:  
 It's there in cattle mutilations.
@@ -977,7 +989,13 @@ Right, yes, and you do that just by going back through the generations, and you 
 What about the people who would say, look, you're beginning to get all of this now because we have mass communications, we have television, we have The X-Files, we have movies, we have an injection psychologically of the whole alien phenomena thing and abduction and all the rest of it, and so that people know what to tell you.
 
 [01:41:57] David M. Jacobs:  
-Well, they know more, I think, what to think about their own experiences, what to think about what's happened to them, but you know, it's like the UFO phenomenon in general. After Kenneth Arnold had his sightings of UFOs, and there were other sightings in 1947, then what do you do with all the rest of the sightings from 1947 on? If people know what they look like, and then they describe them again, you see what I mean? You just have to sort of factor that in that there is this sort of general knowledge about the subject, and maybe they are picking it up. But I'll tell you, when people come to me, they're wringing their hands with worry over two things. Number one, they don't want to be led. They don't want the hypnotist to lead them. They all know about leading, and that they don't want to be led. That's the first thing they tell you. You know they don't. And the second thing that they're worried about is they don't want to pick up things in the society and parrot them back to me as if it happened to them. They're keenly. Most people are extremely sensitive to that. They know it, and they're very careful about their own memories, and they're careful about what they think might have happened or might not have happened to them. Whether and they'll discuss it. Well, I might have picked this up in the society. I might not have.
+Well, they know more, I think, what to think about their own experiences, what to think about what's happened to them, but you know, it's like the UFO phenomenon in general. After Kenneth Arnold had his sightings of UFOs, and there were other sightings in 1947, then what do you do with all the rest of the sightings from 1947 on? If people know what they look like, and then they describe them again, you see what I mean? You just have to sort of factor that in that there is this sort of general knowledge about the subject, and maybe they are picking it up.
+
+[01:42:30] Art Bell:  
+Mm-hmm.
+
+[01:42:30] David M. Jacobs:  
+But I'll tell you, when people come to me, they're wringing their hands with worry over two things. Number one, they don't want to be led. They don't want the hypnotist to lead them. They all know about leading, and that they don't want to be led. That's the first thing they tell you. You know they don't. And the second thing that they're worried about is they don't want to pick up things in the society and parrot them back to me as if it happened to them. They're keenly. Most people are extremely sensitive to that. They know it, and they're very careful about their own memories, and they're careful about what they think might have happened or might not have happened to them. Whether and they'll discuss it. Well, I might have picked this up in the society. I might not have.
 
 [01:43:11] Art Bell:  
 All right. What is the fact that a few moments ago you said that a number of patients have just abruptly got up, said I shouldn't be talking about this, and left, and you've never seen them again.
@@ -1130,7 +1148,13 @@ Well, you know, we do get these sort of anomalies. I have a tape of a flash of l
 That's what this lady is saying that it was five of, and then it was ten after.
 
 [01:53:30] David M. Jacobs:  
-Right. Now, normally when we see lapses in time like that, it's. I must say, it's usually longer. It's usually an hour and a half, two hours, sometimes three hours. So that makes me you know just a little bit wary.
+Right. Now, normally when we see lapses in time like that, it's. I must say, it's usually longer. It's usually an hour and a half, two hours,
+
+[01:53:40] Caller 3:  
+Mm-hmm.
+
+[01:53:40] David M. Jacobs:  
+sometimes three hours. So that makes me you know just a little bit wary.
 
 [01:53:46] Caller 3:  
 It's just a weird one.
@@ -1409,7 +1433,13 @@ How does your husband feel about it?
 He's pretty much just kind of, you know, it happened. Life goes on.
 
 [02:14:30] Art Bell:  
-That's kind of what the professor was saying, actually. However, if the professor was saying is correct, it's a horrible thing that's about to happen to us.
+That's kind of what the professor was saying, actually.
+
+[02:14:33] Caller 6 (Alicia):  
+Mm-hmm.
+
+[02:14:37] Art Bell:  
+However, if the professor was saying is correct, it's a horrible thing that's about to happen to us.
 
 [02:14:45] Caller 6 (Alicia):  
 Yeah, it is.
@@ -1421,7 +1451,13 @@ From these barely remembered little, not so little events, like the one you just
 20.
 
 [02:14:55] Art Bell:  
-20. Well, I guess you know. In the end, I don't know what other attitude you get about it other than the one your husband has. It happens. You can't stop it. So, anything else you want to say about it?
+20. Well, I guess you know. In the end, I don't know what other attitude you get about it other than the one your husband has.
+
+[02:15:06] Caller 6 (Alicia):  
+Mm-hmm.
+
+[02:15:06] Art Bell:  
+It happens. You can't stop it. So, anything else you want to say about it?
 
 [02:15:19] Caller 6 (Alicia):  
 Well, we do see lights circling around
@@ -1580,7 +1616,13 @@ My headset. I was prepared this time.
 Oh, good for you.
 
 [02:21:28] Caller 8:  
-That issue of normalcy hits a nerve because since my first experience that I realized was an actual experience, part of that made me realize that I never did feel normal around people for the most part, and since the experience, I've made more of an effort to be more normal around people. Because in the back of your head,
+That issue of normalcy hits a nerve because since my first experience that I realized was an actual experience, part of that made me realize that I never did feel normal around people for the most part, and since the experience, I've made more of an effort to be more normal around people.
+
+[02:21:52] Art Bell:  
+Right.
+
+[02:21:52] Caller 8:  
+Because in the back of your head,
 
 [02:21:53] Art Bell:  
 Since what experience?

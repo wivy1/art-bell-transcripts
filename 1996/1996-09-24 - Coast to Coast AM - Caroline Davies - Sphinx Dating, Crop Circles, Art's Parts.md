@@ -152,7 +152,7 @@ Thank you, sir. Take care, London, England. I guess I had to give out that numbe
 Hey, Art, you're beaming way down here. WSTA, lucky thirteen.
 
 [00:27:06] Art Bell:  
-Oh, way down in the Virgin Islands, are you?
+Oh, way down in the Virgin Islands, are you? Are y-
 
 [00:27:08] Caller 4 (Steve):  
 Yeah. [unclear: You] got a call from here yet?
@@ -1331,7 +1331,13 @@ So, put that together in your own mind, and I can imagine that a craft would hav
 Yes, I sure could. Okay. Have a good night.
 
 [01:14:34] Art Bell:  
-You too. Thank you. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes, sir.
+You too. Thank you. East of the Rockies, you're on the air. Hello. Hello.
+
+[01:14:40] Caller 21 (Patrick):  
+Hello?
+
+[01:14:40] Art Bell:  
+Yes, sir.
 
 [01:14:41] Caller 21 (Patrick):  
 Is this Art?
@@ -1958,10 +1964,10 @@ Yes.
 All right, good. First-time caller line. You're on the air with Caroline Davies. Hi.
 
 [01:51:10] Caller 24 (Tim):  
-Yeah, this is Tim from Clear Lake, Texas. Yes, sir.
+Yeah, this is Tim from Clear Lake, Texas.
 
-[01:51:13] Art Bell:  
-Texas, yes, sir.
+[01:51:12] Art Bell:  
+Yes, sir. Texas, yes, sir.
 
 [01:51:15] Caller 24 (Tim):  
 Okay, well, golly, after hearing that, it makes me feel a little more comfortable. I thought I was weird in the world, flying around all over the place. No, really, and just hearing you, wow, you've got to have her on a special, Art. Anyway, I've had these experiences and these visions in '95. I've seen '96 this year. I've seen things in '97. I've seen things all over the news. I've been seeing these, and I've got a question to you, Art, about: has anybody ever called you and plainly straight out said they've ever seen the guys the big guys with the big eyes?
@@ -2750,7 +2756,13 @@ Well, I'm going to the pyramids, sir, in October.
 Well, we're leaving in this October. We're leaving, no, in December. We're leaving December.
 
 [02:34:33] Art Bell:  
-December. All right. Well, I'm going next October. That's my plan. So, if you want to wait and come with us, you're welcome. East of the Rockies, you're on the air with Caroline Davies. Hi. Hello. Yes.
+December. All right. Well, I'm going next October. That's my plan. So, if you want to wait and come with us, you're welcome. East of the Rockies, you're on the air with Caroline Davies. Hi. Hello.
+
+[02:34:43] Caller 38:  
+Hello.
+
+[02:34:44] Art Bell:  
+Yes.
 
 [02:34:44] Caller 38:  
 Yes, Mr. Bell.
@@ -3776,10 +3788,22 @@ Okay, I will.
 Thank you. You'll find us. Take care. Yeah, that you know. I think they'll be back. The Lip. They went all Muzak, and that's happened with some other unnamed stations, and inevitably they come back. You know why? Because people really wanted music on AM radio. If they really want music, they're not going to mess around with AM. They're going to listen on FM, where you get a better frequency response for music. You get stereo. And in AM, music on AM is a waste case, absolutely a waste. But they will realize that given time. East of the Rockies, you're on the air.
 
 [03:12:56] Caller 55 (Mike):  
-Hi, Art. Hello, Mike in Blair.
+Hi, Art.
+
+[03:12:56] Art Bell:  
+Hello.
+
+[03:12:56] Caller 55 (Mike):  
+Mike in Blair.
 
 [03:12:57] Art Bell:  
-Blair, Nebraska. Yes, sir.
+Blair, Nebraska.
+
+[03:12:59] Caller 55 (Mike):  
+Nebraska.
+
+[03:12:59] Art Bell:  
+Yes, sir.
 
 [03:13:00] Caller 55 (Mike):  
 Yeah, you know, I'm 40 years old, and I thought I had gone my entire life without ever committing any kind of sexual crime or harassment.

@@ -1198,8 +1198,11 @@ You're on the air with Richard C. Big Step Hoagland.
 [02:14:46] Caller 2 (Dwayne):  
 Good morning, Richard.
 
+[02:14:47] Richard C. Hoagland:  
+Good morning.
+
 [02:14:47] Art Bell:  
-Good morning. Bigfoot, Bigfoot we'll call it.
+Big, Bigfoot, Bigfoot we'll call it.
 
 [02:14:49] Richard C. Hoagland:  
 Thank you, thank you, Art.
@@ -1538,7 +1541,13 @@ Absolutely.
 All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:33:07] Caller 7 (Suliman):  
-Hi, how are you doing? Good morning to both of you. And my name is Suliman. I'm calling from Richmond, California. Yes, listening to you through KSFO. And it's interesting, just as you started to have listeners on, they started to jam the station up here. I wanted to communicate a story to both of you, since you are both now torchbearers of the truth for mankind in regards to the Mars scenario. In 1976, I was involved in a plethora of astral projections and also UFO, the UFO phenomenon. Since five years old, I had been contacted from that period forward, and I sent this. I had a situation where, through astral projection, I had had this opportunity to see the planet Mars. And as I approached Mars and through this astral projection, I was allowed to float or fly above its surface. And I ended up in a canyon area that was large, like the Grand Canyon. And it was as I continued my traveling over the surface, it was a reddish color. I came up on the bottom side, and as I came up to the left of me was this giant pyramid. It was a kind of beige, red, reddish color. And to the right there were about four or five buildings, of which three or four had been dilapidated, and I could see in the areas that had been dilapidated there were books, there were artifacts, there were glasses, there were various other things that were basically there. Now I communicated this story with the MUFON organization in Los Angeles, and I had also faxed information to you, Richard C. Hoagland, oh about five or six months ago, and also recently to the Art Bell show. And two years ago, I had faxed this information to Ted Koppel and Diane Sawyer, and I didn't basically get a response, but they are in the process now of taking pictures of that area. And in 1976, I was shown two frames. One was frame 52 and the other was frame 352 that would show this particular scenario. So I wanted to pass this information on to you.
+Hi, how are you doing? Good morning to both of you. And my name is Suliman. I'm calling from Richmond, California.
+
+[02:33:13] Art Bell:  
+Yes.
+
+[02:33:14] Caller 7 (Suliman):  
+Listening to you through KSFO. And it's interesting, just as you started to have listeners on, they started to jam the station up here. I wanted to communicate a story to both of you, since you are both now torchbearers of the truth for mankind in regards to the Mars scenario. In 1976, I was involved in a plethora of astral projections and also UFO, the UFO phenomenon. Since five years old, I had been contacted from that period forward, and I sent this. I had a situation where, through astral projection, I had had this opportunity to see the planet Mars. And as I approached Mars and through this astral projection, I was allowed to float or fly above its surface. And I ended up in a canyon area that was large, like the Grand Canyon. And it was as I continued my traveling over the surface, it was a reddish color. I came up on the bottom side, and as I came up to the left of me was this giant pyramid. It was a kind of beige, red, reddish color. And to the right there were about four or five buildings, of which three or four had been dilapidated, and I could see in the areas that had been dilapidated there were books, there were artifacts, there were glasses, there were various other things that were basically there. Now I communicated this story with the MUFON organization in Los Angeles, and I had also faxed information to you, Richard C. Hoagland, oh about five or six months ago, and also recently to the Art Bell show. And two years ago, I had faxed this information to Ted Koppel and Diane Sawyer, and I didn't basically get a response, but they are in the process now of taking pictures of that area. And in 1976, I was shown two frames. One was frame 52 and the other was frame 352 that would show this particular scenario. So I wanted to pass this information on to you.
 
 [02:35:23] Art Bell:  
 All right, well thank you. I know, Richard, that you sort of shy away from this sort of thing and from ufology in general, and you have for years. However, what he described does sound an awful lot like what you suggest you're finding now on Mars.

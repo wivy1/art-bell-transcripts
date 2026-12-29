@@ -2118,7 +2118,13 @@ Yeah, and there's, you know, no expect- you know, I mean, they just shouldn't ha
 Yes.
 
 [02:24:44] Caller 32 (Greg):  
-And what- this house was located probably one of the oldest houses in Berkeley, and it was kind of a creepy old house to begin with. The landlord said he could never keep a tenant in there for more than a few months, and I didn't think much of it. I worked on it once before, and anyway, I spent all morning. We built a scaffold. We were very careful. I was taking all the precautions and just lowering bricks down to him in a bucket.
+And what- this house was located probably one of the oldest houses in Berkeley, and it was kind of a creepy old house to begin with. The landlord said he could never keep a tenant in there for more than a few months.
+
+[02:25:00] Art Bell:  
+Mm-hmm.
+
+[02:25:01] Caller 32 (Greg):  
+And I didn't think much of it. I worked on it once before, and anyway, I spent all morning. We built a scaffold. We were very careful. I was taking all the precautions and just lowering bricks down to him in a bucket.
 
 [02:25:17] Art Bell:  
 Sure.
@@ -2411,7 +2417,13 @@ And things, you know, like I said, things continue to disappear. Things we've ne
 Yes.
 
 [02:39:16] Caller 36:  
-And I said, "Yeah, I realize that." And they said, "Well, you do realize that when a group of settlers would stop and camp, there was a group that stopped here, where we are." And I said, "No, I didn't know this." And a renegade band of Indians had come in and massacred the people.
+And I said, "Yeah, I realize that." And they said, "Well, you do realize that when a group of settlers would stop and camp, there was a group that stopped here, where we are."
+
+[02:39:29] Art Bell:  
+Mm-hmm.
+
+[02:39:29] Caller 36:  
+And I said, "No, I didn't know this." And a renegade band of Indians had come in and massacred the people.
 
 [02:39:35] Art Bell:  
 Oh, there we go.

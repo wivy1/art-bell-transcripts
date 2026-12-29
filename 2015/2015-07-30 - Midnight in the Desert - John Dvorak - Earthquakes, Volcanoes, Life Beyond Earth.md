@@ -603,7 +603,13 @@ The ones here in Hawaii are not.
 Good point. Very good point. At any rate, I could not get her to budge. She wasn't going to go, and so we never did end up going. But the Mayon Volcano was going pretty well there for a while, and it was getting scary, and they were beginning to you know make people move away and safety areas and all that sort of thing. But I wanted to go, so I guess you're probably very much like me. You want to see it.
 
 [00:45:09] John Dvorak:  
-Oh yes, yes, I'm very intrigued. I'm attracted to the parts of nature which are dynamic. I'm attracted to storms, earthquakes,
+Oh yes, yes, I'm very intrigued. I'm attracted to the parts of nature which are dynamic. I'm attracted to storms,
+
+[00:45:18] Art Bell:  
+Me too.
+
+[00:45:18] John Dvorak:  
+Earthquakes,
 
 [00:45:19] Art Bell:  
 Oh me too,
@@ -1710,7 +1716,13 @@ That might happen, and that's why the research in trying to figure out what trig
 Well, it's just a little bit scary. My brother was visiting in town recently, and it you know we were talking about the earthquakes, and it got to the point where there was an earthquake every two hours, and it got to the point where I was able to say, you know what, I think there's going to be an earthquake at 10 p.m. tonight, and I bet I'll be right within 10 minutes. And at about 10:15, there was an earthquake.
 
 [01:57:44] John Dvorak:  
-Well, I'm curious. What are the officials in the state of Texas telling you?
+Well, I'm curious.
+
+[01:57:45] Caller 4 (Nick):  
+Very unusual.
+
+[01:57:46] John Dvorak:  
+What are the officials in the state of Texas telling you?
 
 [01:57:49] Caller 4 (Nick):  
 No big deal. We're talking about it. I guess in the city council meetings, it's not a. I don't know. I haven't. I guess I haven't heard the official word from them, but it seems to be downplayed a bit.

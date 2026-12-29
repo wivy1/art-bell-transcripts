@@ -553,7 +553,13 @@ Agreed. Agreed. I, as far as the dogs with this disease, I'm concerned, there ha
 So this is recent. Is it actual mad cow or is it a variation of mad cow?
 
 [00:38:50] Ann N. Martin:  
-It's the feline and canine form affecting the animals in the same way as it does the cows. I have asked doctors in the U.S. in fact, because the symptoms are so similar, if dogs in the U.S. and Canada could be dying of this disease and it has gone more or less undetected, undiagnosed, or diagnosed as a neurological disease in dogs.
+It's the feline and canine form affecting the animals
+
+[00:38:54] Art Bell:  
+Oh, God.
+
+[00:38:55] Ann N. Martin:  
+in the same way as it does the cows. I have asked doctors in the U.S. in fact, because the symptoms are so similar, if dogs in the U.S. and Canada could be dying of this disease and it has gone more or less undetected, undiagnosed, or diagnosed as a neurological disease in dogs.
 
 [00:39:21] Art Bell:  
 Yeah, well, generally when you take an animal into a vet, they don't go through the expense and trouble of doing detailed autopsies.
@@ -1365,10 +1371,16 @@ I have two cats, Art. I'm going to send you photographs of my cats. I think you'
 Do the wild thing. It's 702-727-1295.
 
 [01:16:55] Art Bell:  
-No, I no, I don't want you, ma'am, ma'am, ma'am. I do not want you to mention any.
+No, I- no, I don't want you-
 
-[01:17:00] Caller 10 (Sherry):  
-Well, it's the only brand I have.
+[01:16:57] Caller 10 (Sherry):  
+Well, it's all there is. It's all there-
+
+[01:16:58] Art Bell:  
+Ma'am, ma'am, ma'am. I do not want you to mention any-
+
+[01:16:59] Caller 10 (Sherry):  
+All right. Well, it's the only brand I have.
 
 [01:17:01] Art Bell:  
 I don't want you to mention the brand name.

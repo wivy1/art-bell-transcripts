@@ -906,11 +906,17 @@ No, that's all.
 [00:45:36] Art Bell:  
 You're another faker. Another. Yeah, I'm glad you're glad. Thank you. I do appreciate it. But you know, I want people that made deals. Hello there. Did you make a deal with the devil?
 
-[00:45:48] Caller 12:  
+[00:45:48] Unknown Speaker 1:  
 Hello, Art.
 
 [00:45:48] Art Bell:  
-Hello. Yes. Yes.
+Hello.
+
+[00:45:48] Caller 12:  
+Yes.
+
+[00:45:49] Art Bell:  
+Yes. Yes.
 
 [00:45:53] Caller 12:  
 Hi.

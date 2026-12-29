@@ -239,7 +239,13 @@ Right
 And tell me what Whiskey 105 was-a military exercise area of some sort.
 
 [00:17:21] Jim Sanders:  
-Right. The Cooperative Engagement Capability program, which was a $1 trillion program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this, and there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days' worth of CEC exercises going on, starting that night when TWA Flight 800 was shot down. And there's little doubt that CEC was involved in this.
+Right. The Cooperative Engagement Capability program, which was a $1 trillion program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this,
+
+[00:17:33] Art Bell:  
+Mm-hmm.
+
+[00:17:34] Jim Sanders:  
+And there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days' worth of CEC exercises going on, starting that night when TWA Flight 800 was shot down. And there's little doubt that CEC was involved in this.
 
 [00:17:57] Art Bell:  
 So, what kind of assets, if that's the right word, would we have had in this area?
@@ -749,10 +755,10 @@ Oh, the internet'll go nuts over it, all right.
 Yeah.
 
 [00:58:26] Art Bell:  
-I say take Keith Rowland, take him now. I had nothing to do with poor Keith. He's suffering lots of slings and arrows. He might as well go to the pokey. Yeah, this thing is awful. It's really awful. And I think now that people realize this is the first time that this is being seen, there's going to be a sort of a period of time now that's going to go by. People are going to rush up there by the Gazillions and watch it and come to their own conclusions. But I'm not a rocket scientist. I look at it and I know what I'm looking at. Right,
+I say take Keith Rowland, take him now. I had nothing to do with poor Keith. He's suffering lots of slings and arrows. He might as well go to the pokey. Yeah, this thing is awful. It's really awful. And I think now that people realize this is the first time that this is being seen, there's going to be a sort of a period of time now that's going to go by. People are going to rush up there by the Gazillions and watch it and come to their own conclusions. But I'm not a rocket scientist. I look at it and I know what I'm looking at.
 
 [00:59:06] William Birnes:  
-And the disc itself stamped on the disc is the word declassified. So this isn't even a top secret video anymore because the government itself declassified it,
+Right. And the disc itself stamped on the disc is the word declassified. So this isn't even a top secret video anymore because the government itself declassified it,
 
 [00:59:18] Jim Sanders:  
 Right? And all the code numbers that are required to you know for it being part of the Flight 800 investigation, that code number's on there. The code number for my mandatory request, that number is on there. So that is a legitimate video, and there's just no way for them to wiggle out of that.
@@ -1295,10 +1301,10 @@ Are you just making a fool of yourself, or do you actually have something to say
 Say other than I don't trust them now that they like Fox News. What Bill
 
 [01:29:00] Jim Sanders:  
-Birnes said was that the Bill Clinton was president at that time. I believe that's a correct statement, Bill. I'm pretty sure you're
+Birnes said was that the Bill Clinton was president at that time. I believe that's a correct statement, Bill. I'm pretty sure you're in the ballpark on that.
 
 [01:29:11] William Birnes:  
-In the ballpark. Not only was he the president at the time, but consider when this event actually took place during his term in office. This is 1996. He's up for re-election in a few months. Dick Morris had been caught in flagrante delicto with another woman, not his wife. And this came after the Branch Davidian business. This came after the attack on the World Trade Center. This is right about the same time that Eric Rudolph put the bomb at the Atlanta Olympics. This was very, very important. So let's say that you wanted to argue that Bill Clinton took no responsibility for this. He was not responsible for this, which is partly what I believe. This was a weapon so incredibly secret, so highly classified that not even the president of the United States could disclose its existence. It's a weapon in which a computer, a robot, killed 230 people with no human intervention. There's a reason you would not disclose this because it's so highly classified. That's on the benign side. On the malevolent side, it's totally political. What idiot is going to say I just shot down a plane for 230 people? And this was after the Branch Davidians, after the World Trade Center, after this and after that. So you can look at this from two perspectives. The only thing that I'm saying is that Bill Clinton was president at the time, and an event at this level had to go to the White House Situation Room. There is no way it avoids the White House.
+Not only was he the president at the time, but consider when this event actually took place during his term in office. This is 1996. He's up for re-election in a few months. Dick Morris had been caught in flagrante delicto with another woman, not his wife. And this came after the Branch Davidian business. This came after the attack on the World Trade Center. This is right about the same time that Eric Rudolph put the bomb at the Atlanta Olympics. This was very, very important. So let's say that you wanted to argue that Bill Clinton took no responsibility for this. He was not responsible for this, which is partly what I believe. This was a weapon so incredibly secret, so highly classified that not even the president of the United States could disclose its existence. It's a weapon in which a computer, a robot, killed 230 people with no human intervention. There's a reason you would not disclose this because it's so highly classified. That's on the benign side. On the malevolent side, it's totally political. What idiot is going to say I just shot down a plane for 230 people? And this was after the Branch Davidians, after the World Trade Center, after this and after that. So you can look at this from two perspectives. The only thing that I'm saying is that Bill Clinton was president at the time, and an event at this level had to go to the White House Situation Room. There is no way it avoids the White House.
 
 [01:30:52] Art Bell:  
 Well, you gave what that caller had to say way more credence than I would have. But fine. Let's go to the phone. It's from our in Colorado. I think you're on the air.

@@ -508,7 +508,11 @@ Hello.
 [00:51:55] Art Bell:  
 Hello.
 
-Hi. Hi.
+[00:51:56] Caller 8 (Heather):  
+Hi!
+
+[00:51:57] Art Bell:  
+Hi!
 
 [00:51:58] Caller 8 (Heather):  
 Oh, okay, great. I have a million questions to ask you. This is Heather in Providence.

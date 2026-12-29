@@ -653,10 +653,7 @@ All right.
 I heard of him, and I just wanted to have a look at him.
 
 [00:43:35] Art Bell:  
-All right. Well, there you are. You are on your way. Wildcard line. You're on the air. Hi.
-
-[00:43:40] Caller 8:  
-Hello.
+All right. Well, there you are. You are on your way. Wildcard line. You're on the air. Hi. Hello?
 
 [00:43:41] Caller 8:  
 Yeah, Art.
@@ -2972,7 +2969,13 @@ Because they're coming within our atmosphere.
 I hear you. No, I hear you. You're saying what you're saying. I think is very dramatically illustrating what we've been talking about all night, and that is, as he points out, who cares about Iraq? But the minute they begin acquiring weapons of mass destruction, and they've already, of course, demonstrated the will to use them. Look what they did to the Kurds-they gas them. Then we take notice. Israel takes notice. Even other Arab countries nervously take notice. And if necessary, action. We take action. Now, when you expand the scale, and you consider the world is armed with weapons capable of utterly destroying itself. If somebody was watching, and I'll draw a line under if, they would take a very active interest in our capability, the Russians' capability, probably the Chinese and the Indians and the Pakistanis and anybody else who has nuclear devices. So I think what he just said was a very, very good demonstration, illustration of why somebody, if they are there, if underlined, would be taking a very active interest in us. West of the Rockies, you're on the air.
 
 [03:20:54] Caller 15 (Marshall):  
-Hi. Hi. I had a pretty good feeling about why you were a little bit troubled looking up Wormwood in the Bible.
+Hi.
+
+[03:20:54] Art Bell:  
+Hi.
+
+[03:20:55] Caller 15 (Marshall):  
+I had a pretty good feeling about why you were a little bit troubled looking up Wormwood in the Bible.
 
 [03:21:02] Art Bell:  
 Yes.

@@ -191,7 +191,13 @@ Suddenly, out of nowhere, we suddenly get all these images, and the most extraor
 Yeah, it's a lot to look through.
 
 [00:15:02] Richard C. Hoagland:  
-Oh, 50,000, 60,000, sure is. So we went on the show, you know, with Mike holding court, and we asked for people to help. Well, they started sending in various, you know, images. Take a look at this. Take a look at that. I went through hundreds myself for a couple, three weeks until I had to basically move Enterprise. And one of the images I found was this damn thing that looks like a glass tunnel, the thing that Arthur calls the glass worm, and we published it on June 7th of last year on Enterprise. The next data point is that Arthur, in his op-ed piece, makes mention of this glass worm. Then comes December, and in December he was doing an event at the Pasadena City College for the Planetary Society, and Lou Friedman, who runs the place, at the end asked Sir Arthur, by satellite from Sri Lanka, to make a few comments. Well, here's how Arthur surprised Friedman. Quote: "I'm still waiting for an explanation of that extraordinary glass worm on Mars. How big is it? It's one of the most incredible images that have ever come from space, and there has been no official comments on it whatsoever." So this is getting more interesting because he's ratcheting up the ante. So finally, as of last Sunday, when he's sitting there with Aldrin, he basically comes right out and says, "There's life on Mars," and he says there are incredible photographs. Have a look at them. I don't see any other interpretation.
+Oh, 50,000, 60,000, sure is. So we went on the show, you know, with Mike holding court, and we asked for people to help. Well, they started sending in various, you know, images. Take a look at this. Take a look at that. I went through hundreds myself for a couple, three weeks until I had to basically move Enterprise. And one of the images I found was this damn thing that looks like a glass tunnel, the thing that Arthur calls the glass worm, and we published it on June 7th of last year on Enterprise. The next data point is that Arthur, in his op-ed piece, makes mention of this glass worm.
+
+[00:15:39] Art Bell:  
+Mm-hmm.
+
+[00:15:40] Richard C. Hoagland:  
+Then comes December, and in December he was doing an event at the Pasadena City College for the Planetary Society, and Lou Friedman, who runs the place, at the end asked Sir Arthur, by satellite from Sri Lanka, to make a few comments. Well, here's how Arthur surprised Friedman. Quote: "I'm still waiting for an explanation of that extraordinary glass worm on Mars. How big is it? It's one of the most incredible images that have ever come from space, and there has been no official comments on it whatsoever." So this is getting more interesting because he's ratcheting up the ante. So finally, as of last Sunday, when he's sitting there with Aldrin, he basically comes right out and says, "There's life on Mars," and he says there are incredible photographs. Have a look at them. I don't see any other interpretation.
 
 [00:16:37] Art Bell:  
 Yes,
@@ -1192,7 +1198,13 @@ If that's true, then there will be all kinds of interesting connections that we 
 Here's a really good place to talk about Brookings, isn't it?
 
 [01:05:06] Richard C. Hoagland:  
-Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life. And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting it on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial life forms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
+Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life.
+
+[01:05:38] Art Bell:  
+Yeah.
+
+[01:05:39] Richard C. Hoagland:  
+And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting it on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial life forms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
 
 [01:06:39] Art Bell:  
 Might be able to get there,
@@ -1234,7 +1246,19 @@ Over the last decade or plus, I've talked to an awful lot of people about this.
 She may be a minority, Richard, but listen to me. Governments have been overthrown with real tiny minorities.
 
 [01:07:49] Richard C. Hoagland:  
-Well, in the Brookings document, there is a major section dealing with the religious reaction to a discovery such as we're talking about tonight, and there was real concern.
+Well, in the Brookings document, there is a major section dealing with the religious reaction
+
+[01:07:55] Art Bell:  
+Mm-hmm.
+
+[01:07:56] Richard C. Hoagland:  
+to a discovery such as we're talking about tonight,
+
+[01:07:59] Art Bell:  
+Mm-hmm.
+
+[01:07:59] Richard C. Hoagland:  
+and there was real concern.
 
 [01:08:01] Art Bell:  
 Sure,

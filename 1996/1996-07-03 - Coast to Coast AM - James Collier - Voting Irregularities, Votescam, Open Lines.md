@@ -78,13 +78,13 @@ Let me. And the book is an adventure story of what we found.
 All right, James, I need to understand. You're suggesting that what was reported by the television networks had no relationship, or they were using some sort of weird little polling place to report what had happened, and that is not at all what happened. Now, how do you prove that is in reality not what happened?
 
 [00:10:41] James Collier:  
-Right. Well, the TV stations were saying we're not getting actual results from the courthouse. The computer has broken down,
+Right. Well, the TV stations were saying we're not getting actual results from the courthouse. The computer has broken down.
 
 [00:10:48] Art Bell:  
-And
+Mm-hmm.
 
 [00:10:49] James Collier:  
-That's a story that is now being used across American people have seen that in the past 25 years, hundreds of times.
+And that's a, a story that is now being used across America, and people have seen that in the past 25 years, hundreds of times.
 
 [00:10:55] Art Bell:  
 Indeed,

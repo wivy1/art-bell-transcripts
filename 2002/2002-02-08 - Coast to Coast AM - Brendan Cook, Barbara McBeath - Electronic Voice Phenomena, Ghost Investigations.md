@@ -538,7 +538,13 @@ Yes.
 Mm-hmm. One of the things that bothers me, and I think a lot of the audience, the audience will frequently dismiss guests when they hear they're selling a book, or they're selling tapes, or they're selling-I don't know, whatever. You know, they will use that if they don't like the subject or it scares them. They will use that to dismiss it mentally. You know, it's an easy thing to do. Ah, they're out there, hucksters selling this, selling that. You know, whatever. You guys aren't selling anything, and I think that bothers people.
 
 [00:50:38] Barbara McBeath:  
-Well, that's one thing that we have discussed amongst ourselves. We've had a lot of requests since we've had our pictures up on our website of our shirts that we wear. We've had so many requests to sell our shirts, and we've really debated about even doing that, even with people requesting because we do not want to give the impression like there are so many groups out there that it seems like they're out there just for the money. And I do not want, and I know the rest of the members of GIS do not want us to look like that's what we're doing this for.
+Well, that's one thing that we have discussed amongst ourselves. We've had a lot of requests since we've had our pictures up on our website of our shirts that we wear. We've had so many requests to sell our shirts, and we've really debated about even doing that, even with people requesting because we do not want to give the impression like there are so many groups out there that it seems like they're out there just for the money.
+
+[00:51:11] Art Bell:  
+Mm-hmm.
+
+[00:51:13] Barbara McBeath:  
+And I do not want, and I know the rest of the members of GIS do not want us to look like that's what we're doing this for.
 
 [00:51:24] Art Bell:  
 Well, I can tell you this: it makes it much harder to dismiss when you hear you have nothing to sell. Much, much, much harder to dismiss.
@@ -775,7 +781,13 @@ No, but I have heard that it's been done.
 Uh-huh. All right. So we've given the people the type of machine they would use. Obviously, they would go to places that are reported to be haunted. Yes, graveyards or prisons or hospitals, or and you always need to get permission to do it before you do it. I know you always do that, right?
 
 [01:08:55] Barbara McBeath:  
-Yes, and you don't have to do it at night if people are leery about going out at nighttime, they don't have to do that at nighttime. The reason we do is because it has there's less noise, there's not so many people out and about. But we have gone into places at four o'clock in the afternoon.
+Yes, and you don't have to do it at night if people are leery about going out at nighttime, they don't have to do that at nighttime. The reason we do is because it has there's less noise, there's not so many people out and about.
+
+[01:09:10] Art Bell:  
+Mm-hmm.
+
+[01:09:11] Barbara McBeath:  
+But we have gone into places at four o'clock in the afternoon.
 
 [01:09:17] Art Bell:  
 And then one more thing: once at a location, you try to provoke the-
@@ -1750,13 +1762,19 @@ Hi. How you doing?
 Okay. Where are you, sir?
 
 [02:11:45] Caller 7:  
-San Diego, California. All right. Going back to what you said on the break, there. Yes, the CIA does have missiles. Your Predator remote reconnaissance aircraft is capable of firing, is firing a missile at a you know a selected target by the ground control. That's probably what happened.
+San Diego, California. All right. Going back to what you said on the break, there. Yes, the CIA does have missiles. Your Predator remote reconnaissance aircraft
+
+[02:11:59] Art Bell:  
+Yes.
+
+[02:11:59] Caller 7:  
+is capable of firing, is firing a missile at a you know a selected target by the ground control. That's probably what happened.
 
 [02:12:08] Art Bell:  
 All right,
 
 [02:12:08] Caller 7:  
-Case
+In that case.
 
 [02:12:09] Art Bell:  
 Interesting.

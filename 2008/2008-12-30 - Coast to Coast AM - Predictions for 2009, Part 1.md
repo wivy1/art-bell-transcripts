@@ -2664,11 +2664,23 @@ All right, and it'll be number 42. A little indistinct. So he thinks the governm
 [02:28:04] Caller 49:  
 I predict Gary Coleman will grow another foot and be the first human tripod.
 
-[02:28:10] Art Bell:  
-Do you have any? Yeah, serious.
+[02:28:13] Art Bell:  
+Do you have any-
+
+[02:28:14] Caller 49:  
+On a-
+
+[02:28:15] Art Bell:  
+Yeah, serious.
 
 [02:28:15] Caller 49:  
-On a serious note, George Noory will be married this year.
+On a serious note,
+
+[02:28:16] Art Bell:  
+Yes.
+
+[02:28:16] Caller 49:  
+George Noory will be married this year.
 
 [02:28:19] Art Bell:  
 Oh, really?

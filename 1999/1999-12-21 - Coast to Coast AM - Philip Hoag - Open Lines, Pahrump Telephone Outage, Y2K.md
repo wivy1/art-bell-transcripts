@@ -647,7 +647,13 @@ But now, if it was microwave, I could imagine these incredible winds were having
 Yeah, on the fiber, you know, you have a possibility of it being cut, but we have self-healing rings most of the time anymore that we install, so that- self-healing rings. Yeah, if you get a cut on one end, instead of launching the laser the short direction, say like straight from here to Vegas, right? We turn around and send it up through Reno and bring it back down into Vegas.
 
 [00:31:19] Art Bell:  
-Oh, no kidding! So in other words, it could have been rerouted. Well, then that means let's see, what does that mean?
+Oh, no kidding! So in other words, it could have been rerouted.
+
+[00:31:23] Caller 7 (Roger):  
+Mm-hmm.
+
+[00:31:24] Art Bell:  
+Well, then that means let's see, what does that mean?
 
 [00:31:28] Caller 7 (Roger):  
 Well, I'm not sure what they have working in the area right now. I know what they have in store for the future. That's coming through the area, which be. I know they're putting in fiber, getting out of here, or we can also go up to what they call a 32 lambda wavelength signals, where we are launching lasers both directions simultaneously on the same fiber.
@@ -680,7 +686,13 @@ So the switch is a- it's a fair sized machine that's in here. That's a computer,
 Have you ever seen it? I too noticed that in the last couple of days, for very, very short periods, it would go out. But not more than about 30 minutes at the longest. It's been out since about 5:30 tonight now.
 
 [00:33:39] Caller 7 (Roger):  
-So yeah, I'm. You know, it sounds like there's been some kind of you know major interruption for in and outbound traffic. Now, I we haven't received any out of town calls this evening.
+So yeah, I'm. You know, it sounds like there's been some kind of you know major interruption for in and outbound traffic. Now, I we haven't received any out of town calls
+
+[00:33:51] Art Bell:  
+Right.
+
+[00:33:51] Caller 7 (Roger):  
+This evening.
 
 [00:33:52] Art Bell:  
 You're not going to.

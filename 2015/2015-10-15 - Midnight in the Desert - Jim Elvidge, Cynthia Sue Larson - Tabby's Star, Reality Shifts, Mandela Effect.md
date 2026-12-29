@@ -30,7 +30,13 @@ Here comes Jim Elvidge, introduced to you a moment ago, and so, Jim, you, I'm su
 Yeah, absolutely. I noticed that yesterday. Art, I sent the article to a number of my friends, and you know, kind of wanted to investigate a little bit more. But what a lot of the media outlets seem to be doing is kind of repeating, regurgitating a lot of the same information. So it's hard to kind of dig through and find some new ideas here. But you definitely can do that if you dig enough.
 
 [00:09:36] Art Bell:  
-Well, there's probably not a whole lot new right now. I guess the telescope's damaged, right? So we can't get another good look at the moment. Now, obviously, SETI can, and by the way, is swinging the Allen group of telescopes toward that exact direction right now. So they're listening. But this thing is what, 15 light-
+Well, there's probably not a whole lot new right now. I guess the telescope's damaged, right?
+
+[00:09:44] Jim Elvidge:  
+Mm-hmm.
+
+[00:09:45] Art Bell:  
+So we can't get another good look at the moment. Now, obviously, SETI can, and by the way, is swinging the Allen group of telescopes toward that exact direction right now. So they're listening. But this thing is what, 15 light-
 
 [00:10:06] Jim Elvidge:  
 It's the 1,500-
@@ -504,7 +510,13 @@ Yeah, yeah, it's just extraordinary.
 Yeah.
 
 [00:56:32] Cynthia Sue Larson:  
-At a loss for words. But then I did look at the paper and some of the research because you can actually look that up and see why the researcher at Yale and that would be Boyajian. She was basically coming to the conclusion in her paper that this looks like a breakup of an exocomet or a family of exocomets. So
+At a loss for words. But then I did look at the paper and some of the research because you can actually look that up and see why the researcher at Yale and that would be Boyajian.
+
+[00:56:44] Art Bell:  
+Right.
+
+[00:56:44] Cynthia Sue Larson:  
+She was basically coming to the conclusion in her paper that this looks like a breakup of an exocomet or a family of exocomets. So
 
 [00:56:53] Art Bell:  
 Could be.
@@ -913,7 +925,13 @@ Or if you're sitting with a chair next to you and you put your arm out, extendin
 Yes.
 
 [01:37:04] Cynthia Sue Larson:  
-Basically, any of those expansive movements have a physiological effect of improving your levels of testosterone while decreasing the stress hormone of cortisol, and it's giving you a measurable improvement in confidence that other people can instantly pick up on if they're just assessing you in a surveying, such as an interview situation. So basically, it's based on this idea that Saint Augustine presented years ago, you know, a long time ago, where he said the mind commands the body and it obeys. And there's so much research happening. I'm mentioning the work that Amy Cuddy is doing, but there are lots of research laboratories around the world, from Chicago to Singapore. Just lots of universities are studying ways that you can make a fist or stretch your fingers to increase willpower, and you can do things like skipping just to increase energy. Sort of, you can get up and wiggle from time to time to stay awake. So this is something that some of the university professors are using in their classes to keep the students-
+Basically, any of those expansive movements have a physiological effect of improving your levels of testosterone while decreasing the stress hormone of cortisol, and it's giving you a measurable improvement in confidence that other people can instantly pick up on if they're just assessing you in a surveying, such as an interview situation.
+
+[01:37:25] Art Bell:  
+Hmm!
+
+[01:37:26] Cynthia Sue Larson:  
+So basically, it's based on this idea that Saint Augustine presented years ago, you know, a long time ago, where he said the mind commands the body and it obeys. And there's so much research happening. I'm mentioning the work that Amy Cuddy is doing, but there are lots of research laboratories around the world, from Chicago to Singapore. Just lots of universities are studying ways that you can make a fist or stretch your fingers to increase willpower, and you can do things like skipping just to increase energy. Sort of, you can get up and wiggle from time to time to stay awake. So this is something that some of the university professors are using in their classes to keep the students-
 
 [01:38:14] Art Bell:  
 You know what I do before I do a program? Before I go on the air at night, I do jumping jacks.

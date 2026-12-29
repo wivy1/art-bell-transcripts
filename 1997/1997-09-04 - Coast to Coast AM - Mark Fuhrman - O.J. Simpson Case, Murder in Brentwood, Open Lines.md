@@ -1219,8 +1219,8 @@ Did I ever see it? No.
 [02:17:03] Caller 5:  
 Yeah. Or have you seen any since you've been up there?
 
-[02:17:06] Mark Fuhrman:  
-No, I. You know, I'm usually either on radio or asleep at night, so couldn't afford a lot of time looking up anyway. No, you know I'll tell you it's very interesting subject. Roswell has always been a very interesting subject for me. You know Roswell in 1947. In it, I'll tell you Roswell is probably the best example of a case where a couple good detectives should be on that because there's been a lot of things that nobody seems to want to explain and they can't explain them, and I find it odd that they don't want to.
+[02:17:05] Mark Fuhrman:  
+No. No, I- you know, I'm usually either on radio or asleep at night, so couldn't afford a lot of time looking up anyway. No, you know I'll tell you it's very interesting subject. Roswell has always been a very interesting subject for me. You know Roswell in 1947. In it, I'll tell you Roswell is probably the best example of a case where a couple good detectives should be on that because there's been a lot of things that nobody seems to want to explain and they can't explain them, and I find it odd that they don't want to.
 
 [02:17:45] Art Bell:  
 Mark, did you see the Air Force news conference trying to the latest explanation for Roswell? You know the dummies and all the stuff they draw.
@@ -1618,8 +1618,8 @@ Oh well, then I'd be.
 [02:57:59] Art Bell:  
 We'd be putting you in a lab. That's right, taking you apart piece by piece.
 
-[02:58:05] Caller 8:  
-But now this is like my second year in a row that something came so close to how it was predicted in my particular case. But
+[02:58:04] Caller 8:  
+I tell you. But now this is like my second year in a row that something came so close to how it was predicted in my particular case. But
 
 [02:58:13] Art Bell:  
 All right, well, how did you get that information?

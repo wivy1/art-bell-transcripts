@@ -770,7 +770,13 @@ Yeah.
 It went off, and he just never knew it. He's now in another universe.
 
 [01:22:20] Charles Seife:  
-Yeah, for the unlucky people who have the gun go off, they don't matter since they don't have consciousness; they can't think. So the one thinking being is convinced that there's a multiverse. The only problem is he can't convince anyone that the multiverse idea is correct because the people in the other universes still survive. In most cases, the guy is lying there crumpled on the floor.
+Yeah, for the unlucky people who have the gun go off, they don't matter since they don't have consciousness; they can't think.
+
+[01:22:29] Art Bell:  
+Huh.
+
+[01:22:30] Charles Seife:  
+So the one thinking being is convinced that there's a multiverse. The only problem is he can't convince anyone that the multiverse idea is correct because the people in the other universes still survive. In most cases, the guy is lying there crumpled on the floor.
 
 [01:22:49] Art Bell:  
 And so, if he tried to convince somebody, he'd seem crazy.
@@ -1199,7 +1205,13 @@ We're supposed to be in a walk-in.
 Same deal. I appreciate your call, but with all of these things, these things we discuss, and so many of us know are true, science is just not going to buy it until they can repeat it on a regularly scheduled basis.
 
 [02:10:10] Charles Seife:  
-It is a narrowing sort of thing. It's, in some sense, science narrows one's mind because you can't accept things that other people accept without a certain level of proof. But at the same time, it gives you more confidence in what you know is absolutely true.
+It is a narrowing sort of thing. It's, in some sense, science narrows one's mind
+
+[02:10:16] Art Bell:  
+Yes.
+
+[02:10:16] Charles Seife:  
+because you can't accept things that other people accept without a certain level of proof. But at the same time, it gives you more confidence in what you know is absolutely true.
 
 [02:10:28] Art Bell:  
 Can you understand the frustration, though, Charles, that these people, millions of them, have had these experiences that they know are true, and they may not be repeatable? They may not come on demand, but by God, they happened, and so they feel a frustration with scientists who say, "Well, they don't say anything; they laugh."
@@ -1343,7 +1355,13 @@ Yeah, but that information would have had to have moved to me at faster than the
 You and this is where I'm trying to kind of bring in relativity and quantum uncertainty because we could be chugging along at a perceived rate of time, but there could be other parts of us that are not going at that same rate of time. Have their reaction change their state, and then because information has changed in space, there even the warping of space alone will cause some type of effect back into the past.
 
 [02:23:42] Charles Seife:  
-Yeah, well, the second point first is that you're absolutely right that I mean consciousness is electrical on a fundamental level, and there are virtual photons flitting around in our heads all the time. The question is, could that lead to a quantum effect? I actually mentioned Max Tegmark before with the quantum suicide. The same researcher has done some calculations to figure out can the brain be quantum? And he looks at the temperature of the brain, and he looks at its environment. And it turns out that the hotter and wetter and messier something is, the shorter the quantum effects last. So it turns out that the brain, which is hot, I mean it's 37 degrees Celsius, is it's messy. It's interacting with all sorts of stuff. The quantum effect is very, very, very short lived, and it's shorter than microseconds, and that since our neural impulses are working on milliseconds and maybe a little bit shorter, there's no way that consciousness has a quantum component. And he published this paper in I think 2000 in one of the physics journals. So I think it's a pretty compelling argument. I mean, you're absolutely right that it raises the question: Is there a quantum component to the brain? It turns out, at least according to what we know physically, that no, there is no quantum component. But it's a really-
+Yeah, well, the second point first is that you're absolutely right that I mean consciousness is electrical on a fundamental level, and there are virtual photons flitting around in our heads all the time. The question is, could that lead to a quantum effect? I actually mentioned Max Tegmark before with the quantum suicide. The same researcher has done some calculations to figure out can the brain be quantum? And he looks at the temperature of the brain, and he looks at its environment. And it turns out that the hotter and wetter and messier something is, the shorter the quantum effects last.
+
+[02:24:24] Art Bell:  
+Really?
+
+[02:24:24] Charles Seife:  
+So, so it turns out that the brain, which is hot, I mean it's 37 degrees Celsius, is it's messy. It's interacting with all sorts of stuff. The quantum effect is very, very, very short lived, and it's shorter than microseconds, and that since our neural impulses are working on milliseconds and maybe a little bit shorter, there's no way that consciousness has a quantum component. And he published this paper in I think 2000 in one of the physics journals. So I think it's a pretty compelling argument. I mean, you're absolutely right that it raises the question: Is there a quantum component to the brain? It turns out, at least according to what we know physically, that no, there is no quantum component. But it's a really-
 
 [02:25:17] Art Bell:  
 If what happened to me is real, then there is. There has to be.

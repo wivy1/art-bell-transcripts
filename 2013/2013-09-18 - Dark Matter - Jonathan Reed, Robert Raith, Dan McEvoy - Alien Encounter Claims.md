@@ -640,7 +640,13 @@ If there wasn't physical evidence, including photographs, including video, and i
 Sure. All right. Well, let's pick up because there's so much more to it. Now you've taken the photographs.
 
 [01:00:32] Jonathan Reed:  
-Taken the photographs. I put everything.
+Taken the photographs.
+
+[01:00:32] Art Bell:  
+Then what?
+
+[01:00:33] Jonathan Reed:  
+I put everything.
 
 [01:00:35] Art Bell:  
 Video.
@@ -2212,7 +2218,13 @@ More evidence.
 There is so much, Art; it's mind boggling.
 
 [02:49:49] Art Bell:  
-All right, Dark Matter. You're on the air with Dr. Reed. Hello. Hello. Hello. Yes.
+All right, Dark Matter. You're on the air with Dr. Reed. Hello. Hello, hello, hello.
+
+[02:49:55] Caller 6:  
+Hello?
+
+[02:49:56] Art Bell:  
+Yes.
 
 [02:49:57] Caller 6:  
 Oh, I'm sorry. I didn't know I was on the line there.
@@ -2539,10 +2551,10 @@ And as far as leaving anything behind, never. Not a thing.
 Okay. You know, he's obviously referring to the biological process.
 
 [03:08:45] Jonathan Reed:  
-Right. Yep.
+Right.
 
 [03:08:46] Art Bell:  
-Right. Dark Matter, and you're on the air with Dr. Reed. Hello.
+Yep, right. Dark Matter, and you're on the air with Dr. Reed. Hello.
 
 [03:08:50] Caller 11 (Dave):  
 Hi, Art. Can you hear me?

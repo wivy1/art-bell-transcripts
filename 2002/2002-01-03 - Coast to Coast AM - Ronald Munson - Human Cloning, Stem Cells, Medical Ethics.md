@@ -335,10 +335,10 @@ Use it.
 Thank you very much, Art.
 
 [00:30:36] Art Bell:  
-Take care. First-time caller line, you're on the air.
+Take care. First-time caller line, you're on the air. Hello.
 
 [00:30:39] Caller 4:  
-Hello. Oh, hello. I'm calling because I heard you announce about the ghost in the parking garage.
+Oh, hello. I'm calling because I heard you announce about the ghost in the parking garage.
 
 [00:30:47] Art Bell:  
 Yes.

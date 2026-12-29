@@ -344,7 +344,13 @@ I didn't believe it,
 And of course I didn't. I mean I couldn't believe that they would be so stupid, because you see if they'd played this a little smart, if they'd taken the American people for a few hundred million dollars more, built the spacecraft, given fat contracts to their friends, sent the thing out there, and then lost it. The reaction would have been the same as it was with Mars Observer. Oh well, they try. But by doing it this way, somebody is actually doing us all a favor tonight, because it's now crystal clear that there is a vast gap between what they say they want to find and what they've really found, and how they're treating us as children as opposed to adults vis-à-vis the entire situation.
 
 [00:42:26] Art Bell:  
-All right. Well, you said going to NASA is of no use. So if we want to enlist the help of the American people to raise holy hell about this moronic decision,
+All right. Well, you said going to NASA is of no use.
+
+[00:42:30] Richard C. Hoagland:  
+Yep.
+
+[00:42:31] Art Bell:  
+So if we want to enlist the help of the American people to raise holy hell about this moronic decision,
 
 [00:42:38] Richard C. Hoagland:  
 That's why my birthday. I'm up at two o'clock in the morning doing your show.
@@ -1762,10 +1768,7 @@ That's a pretty good question. Let's move to that realm for a second, Robert. Th
 There are a lot of parallels. I look at them as affirmations, from what I'm understanding from here, and again, it's when we look at any of these. When we look at any, you know, prophecy. Prophecy is basically a precise psychic reading of a potentiality of a future event. And we have to watch our interpretation of what they might have been seeing. We're saying, and the result that we are now realizing. What do I mean by that? Well, what I mean is that how would a being 5,000 years ago who wrote about a ten-headed beast with tentacles and arms was he actually seeing a computer? I mean, and so this was his interpretation of it. I mean, the Hopi called their their flying, but we call flying saucers. They called flying shields. What we're calling holographic lights in the sky, they called in Rome wheels of fire. So we have to understand the evolution of language when we're interpreting what we're reading.
 
 [03:38:45] Art Bell:  
-All right.
-
-[03:38:46] Art Bell:  
-First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
+All right. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [03:38:50] Caller 9:  
 Good morning, Art. Good morning, Robert.
@@ -2557,7 +2560,13 @@ But they're also supposed to return again someday, and I don't know. Just you kn
 They've seen a lot of UFOs around Window Rock, and they've seen a lot in the White Mountains.
 
 [04:41:37] Caller 23 (Carol):  
-In the White Mountains too. Oh, fascinating! Art, I must be a Pleiadian along with you because of all my cats. I have seven of them. Oh, and I don't find them; they come and find me.
+In the White Mountains too.
+
+[04:41:39] Robert Ghost Wolf:  
+Mm-hmm.
+
+[04:41:39] Caller 23 (Carol):  
+Oh, fascinating! Art, I must be a Pleiadian along with you because of all my cats. I have seven of them. Oh, and I don't find them; they come and find me.
 
 [04:41:50] Art Bell:  
 I know they find me too.

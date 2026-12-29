@@ -1311,16 +1311,16 @@ All right. I'm sorry. Dark Matter. You're on the air with Seth.
 Hi. Hey, Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
 
 [02:21:34] Seth Shostak:  
-Yeah. Well, that's pretty much what the previous guy was saying. That there could be physics we don't know. That's really important in this whole question of you know getting in touch with cosmic neighbors, and if there's some way to either communicate faster than the speed of light or to travel faster than the speed of light, obviously that changes the game. But you know, people concoct physics experiments all the time to test Einstein's relativity, which says speed of you know the speed limit is the speed of light, and that's it. And he comes up a winner every time. So at this point,
+Yeah. Well, that's pretty much what the previous guy was saying. That there could be physics we don't know. That's really important in this whole question of you know getting in touch with cosmic neighbors, and if there's some way to either communicate faster than the speed of light or to travel faster than the speed of light, obviously that changes the game. But you know, people concoct physics experiments all the time to test Einstein's relativity, which says speed of you know the speed limit is the speed of light, and that's it. And he comes up a winner every time. So at this point, it's just an idea.
 
 [02:22:12] Art Bell:  
-Yeah, every time so far.
+Yeah, every time so far. Well, every time so far, right?
 
-[02:22:13] Seth Shostak:  
-Well, every time so far, right?
+[02:22:16] Seth Shostak:  
+Yes.
 
-[02:22:16] Art Bell:  
-Yes, it's certainly possible that, for example, I've heard of bending space, essentially bending space and jumping across from one point to another point.
+[02:22:17] Art Bell:  
+It's certainly possible that, for example, I've heard of bending space, essentially bending space and jumping across from one point to another point.
 
 [02:22:27] Seth Shostak:  
 Mm-hmm.
@@ -1821,13 +1821,13 @@ Where is my badge? Well, yeah, you know I do get emails and comments on the inte
 I think it does.
 
 [03:08:39] Seth Shostak:  
-I wish that our company had policies like that, but you know, the SETI Institute doesn't tell you don't believe in these UFOs. They don't tell you anything like that.
+I wish that our company had policies like that, but you know, the SETI Institute doesn't tell you don't believe in these UFOs. They don't tell you anything like that. I know you won't believe it.
 
-[03:08:47] Art Bell:  
-I know you. I'm sure they don't tell you anything like that. But if you were to suddenly embrace something like that, I think the drumming ceremony would be underway. That's well, yeah.
+[03:08:48] Art Bell:  
+I'm sure they don't tell you anything like that. But if you were to suddenly embrace something like that, I think the drumming ceremony would be underway. That's just me.
 
 [03:08:57] Seth Shostak:  
-I don't think we can afford any ceremonies, but maybe a pink slip.
+Well, if- yeah, I don't think we can afford any ceremonies, but maybe a pink slip.
 
 [03:08:59] Art Bell:  
 Maybe a pink slip. Hello there. You're on the air on Dark Matter.

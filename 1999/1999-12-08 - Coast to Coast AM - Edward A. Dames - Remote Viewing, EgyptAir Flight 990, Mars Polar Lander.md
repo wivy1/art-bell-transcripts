@@ -539,7 +539,7 @@ That leaves us crawling around as maggots.
 Well, we swim aimlessly and complacently in the darkness. There's some real light out there though, and it requires turning inward and really being quiet and focusing on that. And that it transcends the idea of human potential. It goes past that point to what we really are, and that's all I'll say about that.
 
 [00:38:13] Art Bell:  
-All right, we have to get something out of the way, and I guess we better do it while we have the early hours here. I know that you've got a TRV session you did that predicts a terrorist act, and I want to be very careful here.
+All right, we have to get something very serious out of the way, and I guess we better do it while we have the early hours here. I know that you've got a TRV session you did that predicts a terrorist act, and I want to be very careful here.
 
 [00:38:35] Edward A. Dames:  
 I don't want to mention the the the the the place though on on the air.
@@ -1160,7 +1160,13 @@ Yeah, Ed. First of all, I'd like to say that I'm listening to you guys on the in
 Yes, I will keep you on the line.
 
 [01:24:07] Caller 3:  
-Thank you, Art. All right, Ed. Earlier, you mentioned Mars and these machines of some nature that reside there. Yeah, one certain zone. Yes. Yeah. Okay. I mean, what zone is this? Are we familiar with it? Would be like Cydonia or anything? And the other question is, I mean, what is it they're protecting, or why are they there?
+Thank you, Art. All right, Ed. Earlier, you mentioned Mars and these machines of some nature that reside there?
+
+[01:24:14] Edward A. Dames:  
+Yeah, one certain sp- uh, zone, yes.
+
+[01:24:17] Caller 3:  
+Yeah. Okay. I mean, what zone is this? Are we familiar with it? Would be like Cydonia or anything? And the other question is, I mean, what is it they're protecting, or why are they there?
 
 [01:24:27] Edward A. Dames:  
 This was the subject of a report that my company did a long time ago. It appears that they're escort. Again, I'm going to have to speak almost metaphorically because we don't understand what these machines are. They're sort of like sentient vehicles, very, very, not robots per se, but they act as escort vehicles. They there is a region in Mars, and where something underground exists, something important, like life.

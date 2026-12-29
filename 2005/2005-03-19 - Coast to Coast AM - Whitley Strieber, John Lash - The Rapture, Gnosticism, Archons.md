@@ -541,7 +541,13 @@ This is exactly what happened. This is exactly what happened, and we are so luck
 John. Well, with what has survived and what we do know, how much detail did they really know about? Did they perceive what they were seeing as alien creatures?
 
 [00:56:11] John Lash:  
-Absolutely, and they describe them in quite quite vivid terms, which correspond to certain current day descriptions, particularly of two types, they describe two types: that which we call the reptilian type, and that which might be called the embryo type. That is the grays, you know. Yes. I call them the embryo type because their bodies, you could say that their bodies are rather resemble a fetus that was prematurely born.
+Absolutely, and they describe them in quite quite vivid terms, which correspond to certain current day descriptions, particularly of two types, they describe two types: that which we call the reptilian type, and that which might be called the embryo type. That is the grays, you know.
+
+[00:56:31] Art Bell:  
+Yes.
+
+[00:56:31] John Lash:  
+I call them the embryo type because their bodies, you could say that their bodies are rather resemble a fetus that was prematurely born.
 
 [00:56:42] Art Bell:  
 Out of curiosity, how did they come to the realization, if you know, John, that these were alien creatures as opposed to some sort of religious manifestation or supernatural manifestation?
@@ -952,13 +958,13 @@ And that's the moment when I realized that the archons of which the Gnostics spe
 Well, prior to that point, John, what was your involvement in ufology or looking at the whole alien scene or any of the rest of it?
 
 [01:35:39] John Lash:  
-I've had a long, long involvement in it, mainly through a close friend of mine, Kathy Sullivan, who lives in California. And we, for many, many years, going back more than 25 years now, were initially fascinated-you know-as many people are by the great megaliths around the world, the pyramids in Mexico in Egypt and so forth, and we wondered how they could have been built by human engineers. You know, so we began to speculate on whether or not there had been some kind of superior technology involved that might have come from an alien source. And of course, then there was the von Däniken and material
+I've had a long, long involvement in it, mainly through a close friend of mine, Kathy Sullivan, who lives in California. And we, for many, many years, going back more than 25 years now, were initially fascinated-you know-as many people are by the great megaliths around the world, the pyramids in Mexico in Egypt and so forth, and we wondered how they could have been built by human engineers. You know, so we began to speculate on whether or not there had been some kind of superior technology involved that might have come from an alien source. And of course, then there was the von Däniken and material and that sort of thing.
 
-[01:36:24] Art Bell:  
-And that sort of thing. Astronauts, all of that sort of thing. Yeah.
+[01:36:23] Art Bell:  
+Ancient astronauts, all of that sort of thing. Yeah.
 
 [01:36:25] John Lash:  
-So I've been on that track for about 25 years, but that track sort of ran parallel, you see, to my Gnostic studies.
+Yeah. So I've been on that track for about 25 years, but that track sort of ran parallel, you see, to my Gnostic studies.
 
 [01:36:33] Art Bell:  
 Got it.
@@ -1735,10 +1741,10 @@ Yes.
 Oh, okay. You got me.
 
 [02:30:20] Art Bell:  
-That would be you. Where are you? All right,
+That would be you. Where are you?
 
-[02:30:22] Caller 5:  
-Terrific. From Vermont.
+[02:30:21] Caller 5:  
+All right, terrific. From Vermont.
 
 [02:30:23] Art Bell:  
 Okay.

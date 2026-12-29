@@ -290,10 +290,10 @@ And the host of the show, who's an old friend of mine, his name is Tom Bauerle. 
 Right.
 
 [00:29:46] Bruce Goldberg:  
-Right. And I said, really? I said, let me let me speak to the person. Using my L.A. Law cross-examination best.
+Right. And I said, really? I said, let me let me speak to the person. Being the - using my L.A. Law cross-examination best. Okay?
 
-[00:29:52] Art Bell:  
-Okay. Right.
+[00:29:53] Art Bell:  
+Right.
 
 [00:29:54] Bruce Goldberg:  
 And I spoke. The gentleman was very nice gentleman. He's a supervisor, and he said that. Oh, excuse me, but doctor, I think before you even ask me any questions, that there's been an error here. You see, Mr. Bauerle spoke to one of my employees in reference to that, and my employee gave him the wrong information. You see, I am the supervisor, and any request for birth certificate goes to my office before they're released. Nobody, Jesus Christ, couldn't get a birth certificate without having a family member being a family member or having an absolute permission granted. There's nobody that can get in here without a request filled out, signed, and triplicate, and filed in Department of Public Health.

@@ -247,8 +247,14 @@ Yeah. Okay. Well, obviously, you have been visited, and are perhaps still being 
 [00:36:04] Caller 8:  
 Yes.
 
+[00:36:04] Art Bell:  
+Going once.
+
+[00:36:05] Caller 8:  
+Hello.
+
 [00:36:05] Art Bell:  
-Hello. Hi.
+Oh, hi.
 
 [00:36:07] Caller 8:  
 How you doing?

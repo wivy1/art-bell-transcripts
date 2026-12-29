@@ -397,10 +397,10 @@ I flat out agree with you. Thank you so very much.
 Anyway, looking forward, Ed Dames.
 
 [00:31:05] Art Bell:  
-Oh yes, Monday. Have a good night. Thank you so much. I so thoroughly agree with that. It was profound. I've never heard a story with as much. And by the way, her doctor, I understand, would like to be on the air. And oh my, would I like to have him here? Her brain surgeon like to be on the air, and I'd love to have him. He's done, you know. He pioneered these operations, and there have been about a hundred since. But I too, I too. It was so solid. It was so credible. It was so impossible to shoot holes in that I think it is strong evidence of the other side of physical existence after death. Excuse me, conscious physical existence, conscious existence. Although she said there was a physical aspect to it after death. I mean, no question about it. Was that good? West of the Rockies, you're on the air.
+Oh yes, Monday. Have a good night. Thank you so much. I so thoroughly agree with that. It was profound. I've never heard a story with as much. And by the way, her doctor, I understand, would like to be on the air. And oh my, would I like to have him here? Her brain surgeon like to be on the air, and I'd love to have him. He's done, you know. He pioneered these operations, and there have been about a hundred since. But I too, I too. It was so solid. It was so credible. It was so impossible to shoot holes in that I think it is strong evidence of the other side of physical existence after death. Excuse me, conscious physical existence, conscious existence. Although she said there was a physical aspect to it after death. I mean, no question about it. Was that good? West of the Rockies, you're on the air. Hi.
 
 [00:32:13] Caller 5:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:32:13] Art Bell:  
 Hello.
@@ -1327,7 +1327,13 @@ Hi.
 How's it going? Yeah, I have an entity attack story.
 
 [01:13:24] Art Bell:  
-You too, huh? I mean, I've got this special entity attack line, and you guys, there's so many of them. You're leaking into my other lines, okay?
+You too, huh? I mean,
+
+[01:13:25] Caller 13:  
+Yeah.
+
+[01:13:26] Art Bell:  
+I've got this special entity attack line, and you guys, there's so many of them. You're leaking into my other lines, okay?
 
 [01:13:31] Caller 13:  
 Well, you know, it's amazing to think, though, that how common I think it actually is.
@@ -3034,7 +3040,13 @@ With stories like this, you've got to take care, don't you? All right, we're not
 Good morning, everybody. This is Coast to Coast AM in the nighttime. We go again. First-time caller line, which is actually the tonight the entity attack line. You are on the air.
 
 [02:27:56] Caller 28 (Anne):  
-Hello. Hello. This is Anne. I'm calling from Juneau, Alaska.
+Hello.
+
+[02:27:56] Art Bell:  
+Hello.
+
+[02:27:57] Caller 28 (Anne):  
+This is Anne. I'm calling from Juneau, Alaska.
 
 [02:28:01] Art Bell:  
 Hello, Anne, the capital of Alaska.

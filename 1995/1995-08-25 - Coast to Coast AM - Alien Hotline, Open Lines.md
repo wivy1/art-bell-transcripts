@@ -522,8 +522,8 @@ Let's just call you Tim. Where are you calling from, Tim?
 [00:37:36] Caller 7 (Tim):  
 From Seattle, KPI Country.
 
-[00:37:38] Art Bell:  
-All right.
+[00:37:37] Art Bell:  
+Seattle. All right.
 
 [00:37:39] Caller 7 (Tim):  
 And yeah, the reason I'm calling is I called you once before. It was the night after that, you know, strange brownout on the West Coast. It jogged back some old memories.

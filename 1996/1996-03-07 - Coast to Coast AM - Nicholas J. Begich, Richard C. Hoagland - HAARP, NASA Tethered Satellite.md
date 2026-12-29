@@ -319,7 +319,7 @@ Yeah, the stuff about Richard Hoagland.
 Yes. Yes, sir.
 
 [00:51:58] Caller 6:  
-Yeah, I kind of see John Zook with a couple years still with the Mars Observer.
+Yeah, kind of déjà vu a couple years ago with the Mars Observer.
 
 [00:52:02] Art Bell:  
 It really is. It's reminiscent of that, isn't it?
@@ -571,7 +571,13 @@ There are several Native American tribes who have some remarkable legends. I've 
 Well, somebody dug great holes, then there might be interest in finding those great holes.
 
 [01:22:42] Richard C. Hoagland:  
-Oh, all right, you go to the head of the class. And who would have the resources and the ability to lie on a global scale and carry out such a program? Yeah. The military. Yeah. I think HAARP is looking for the holes. Now, why would they be interested in the holes? Well, two reasons. One is to hide in them. All right. And the other, which I think is more likely, suppose we're not the first. Suppose someone has put caches of, you know, electronics and libraries and storehouses of information and other material buried deep, deep, deep with a technology that we can't even hope to match. Sir, wouldn't our guys like to find that stuff? Wouldn't it be like Christmas? All that neat stuff they could turn into new weapons, and that's where the military comes back into its own. To a lot of people, this is going to sound really wild, but it's not as Wild as the Soviet Union collapsing and the former, the last president of the Soviet Union resigning in disgrace to suddenly be reborn as a new candidate in the run for the presidency of Russia, and his principal science advisor sitting on a committee at the University of Maryland writing a document for the U.S. Senate
+Oh, all right, you go to the head of the class. And who would have the resources and the ability to lie on a global scale and carry out such a program? Yeah. The military. Yeah. I think HAARP is looking for the holes. Now, why would they be interested in the holes? Well, two reasons. One is to hide in them. All right. And the other, which I think is more likely, suppose we're not the first. Suppose someone has put caches of, you know, electronics and libraries and storehouses of information and other material buried deep, deep, deep with a technology that we can't even hope to match. Sir, wouldn't our guys like to find that stuff? Wouldn't it be like Christmas? All that neat stuff they could turn into new weapons, and that's where the military comes back into its own.
+
+[01:23:36] Art Bell:  
+To a lot of people, this is going to sound really wild, but how does-
+
+[01:23:39] Richard C. Hoagland:  
+Well, it's not as wild as the Soviet Union collapsing and the former, the last president of the Soviet Union resigning in disgrace to suddenly be reborn as a new candidate in the run for the presidency of Russia, and his principal science advisor sitting on a committee at the University of Maryland writing a document for the U.S. Senate on HAARP.
 
 [01:24:01] Art Bell:  
 All right, look, Richard. Let me stop you. I want to ask a quick question. Maybe out left field. This comes in by from Texas. But if this tether allowed a charge to reach the shuttle, could this cause a major problem when they hit atmosphere or touch down? In other words, what happens to the charge when they begin to re-enter?

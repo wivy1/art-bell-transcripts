@@ -64,16 +64,34 @@ They're trying to render the pigs more accessible for the transplant situation, 
 Wow.
 
 [00:24:00] Caller 1 (George):  
+And, uh, basically-
+
+[00:24:01] Art Bell:  
 In doing so, they mix some human genetic properties. You know, I'm not a geneticist, but I know they are putting some human genetics or properties into the pig's DNA.
 
+[00:24:12] Caller 1 (George):  
+Yes.
+
 [00:24:13] Art Bell:  
-Yes. Yeah.
+Yeah.
 
 [00:24:14] Caller 1 (George):  
 And basically, they're trying to render these hearts more acceptable.
 
 [00:24:19] Art Bell:  
-Oh, I get the idea. Sure. Okay.
+Oh, I get the idea.
+
+[00:24:20] Caller 1 (George):  
+Yeah.
+
+[00:24:20] Art Bell:  
+Sure.
+
+[00:24:20] Caller 1 (George):  
+Okay.
+
+[00:24:21] Art Bell:  
+Sure.
 
 [00:24:21] Caller 1 (George):  
 Now, the there's a lot of enthusiasm and hope that they're trying to provide hearts for human kind of people who have problem hearts.
@@ -472,7 +490,7 @@ Sun or wind? Last time you got in touch with Kathleen Keating, or have you heard
 Well, let's see. The last show we did with Kathleen was
 
 [00:37:16] Caller 6:  
-In quite a while.
+Been quite a while.
 
 [00:37:17] Art Bell:  
 Probably several months ago. Yes.
@@ -481,10 +499,28 @@ Probably several months ago. Yes.
 I was just wondering if there's any way you can maybe get back in touch with her. I'd like to, you know.
 
 [00:37:23] Art Bell:  
-Well, you know, as with all my guests, sir. Yeah. If there's a reason to have her back on, if she has new information, Yeah, we'll have her back on. That's all.
+Well, you know, as with all my guests, sir-
+
+[00:37:25] Caller 6:  
+Yeah.
+
+[00:37:26] Art Bell:  
+If there's a reason to have her back on, if she has new information-
+
+[00:37:29] Caller 6:  
+Yeah.
+
+[00:37:30] Art Bell:  
+We'll have her back on. That's all.
 
 [00:37:31] Caller 6:  
-Well, she was very interesting the last time she was on. Yes, and I've just thought, thanks, Art.
+Well, she was very interesting the last time she was on.
+
+[00:37:34] Art Bell:  
+Yes.
+
+[00:37:35] Caller 6:  
+And I've just thought, thanks, Art.
 
 [00:37:37] Art Bell:  
 Ah, you're very welcome, sir. West of the Rockies, you're on the air. Good morning.
@@ -1725,10 +1761,16 @@ As in owning the weather.
 Owning the planet, Art. Owning the planet.
 
 [01:42:31] Art Bell:  
-Yes. Okay, and now big plans.
+Yes. Yeah, well-
+
+[01:42:33] William Thomas:  
+Okay, and now we-
+
+[01:42:34] Art Bell:  
+Big plans.
 
 [01:42:35] William Thomas:  
-Now we are at HAARP. One more major point here before we leave H.R. 2977.
+Now we are, we are at HAARP. One more major, major point here before we leave H.R. 2977.
 
 [01:42:44] Art Bell:  
 Please.
@@ -2196,7 +2238,13 @@ Were you actually involved in dispersment of that material?
 No, I've known pilots that use this stuff. What it does is it breaks up clouds and it turns it into a gel form and it falls down to the ground.
 
 [02:26:36] Art Bell:  
-All right. Hold on. Listen. Hold on through the bottom of the hour. I want to hold you over. All right. Yes. Okay. All right. Stay right where you are. And of course, William Thomas, stay where you are. We'll be right back.
+All right. Hold on. Listen. Hold on through the bottom of the hour. I want to hold you over. All right?
+
+[02:26:44] Caller 11 (Bob):  
+Yes. Okay.
+
+[02:26:45] Art Bell:  
+All right. Stay right where you are. And of course, William Thomas, stay where you are. We'll be right back.
 
 [02:29:32] Art Bell:  
 Good morning, William Thomas is my guest, and we're talking about chemtrails. Getting the latest on chemtrails, he says as many as 12 major city air traffic controllers are getting close to the point where they're ready to come forward. That would break this whole thing totally wide open.

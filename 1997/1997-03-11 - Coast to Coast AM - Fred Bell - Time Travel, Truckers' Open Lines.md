@@ -1071,10 +1071,10 @@ Yeah, but I don't think we're related.
 Are you sure?
 
 [01:00:29] Art Bell:  
-No.
+No. No, I'm not sure.
 
-[01:00:30] Fred Bell:  
-No. My family tree. Check this out. My family tree. It's a box they gave me. My grandfather Bell gave me this family tree. This 100-year-old box with James, English writing box with secret drawers and stuff in it. It's a big square box. It's about 2 feet long by about 8 inches high and about a foot thick.
+[01:00:32] Fred Bell:  
+My family tree. Check this out. My family tree. It's a box they gave me. My grandfather Bell gave me this family tree. This 100-year-old box with James, English writing box with secret drawers and stuff in it. It's a big square box. It's about 2 feet long by about 8 inches high and about a foot thick.
 
 [01:00:49] Art Bell:  
 Yes,
@@ -1676,8 +1676,8 @@ Oh, what do you mean, "that figures"?
 [01:34:17] Art Bell:  
 Well, I mean it figures. You like people who are pretty far out, and I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
 
-[01:34:27] Caller 8:  
-So much to say.
+[01:34:25] Caller 8:  
+He does have so much to say.
 
 [01:34:28] Art Bell:  
 A lot. Oh yes.

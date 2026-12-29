@@ -125,10 +125,16 @@ I'm Art Bell, and this is CBC.
 Now here again, Art Bell.
 
 [00:15:42] Art Bell:  
-Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at KARN Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. The information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard, you know, I don't buy any of this.
+Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at KARN Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. They now say the information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard, you know, I don't buy any of this.
 
 [00:16:57] Richard C. Hoagland:  
-Well, given what we are going to talk about as the evening progresses, particularly the STS-80 footage which we've now gotten our hands on, and the fact that something pretty interesting showed up on a couple of satellite images which you posted on your website yesterday, and I had Keith put on ours tonight. Okay, I would think that you know something is up. And normally, when something interesting is going on, they would like to keep us in the dark for as long as possible, particularly if it's serious. And I just have this feeling that something is up.
+Well, given what we are going to talk about as the evening progresses, particularly the STS-80 footage which we've now gotten our hands on, and the fact that something pretty interesting showed up on a couple of satellite images which you posted on your website yesterday, and I had Keith put on ours tonight.
+
+[00:17:16] Art Bell:  
+Okay.
+
+[00:17:17] Richard C. Hoagland:  
+I would think that you know something is up. And normally, when something interesting is going on, they would like to keep us in the dark for as long as possible, particularly if it's serious. And I just have this feeling that something is up.
 
 [00:17:33] Art Bell:  
 There are reports of increased military activity at just about every base that I have an opportunity to talk to somebody near. Planes, a lot more planes taking off, that sort of thing. But I mean, they're trying to have it both ways here in the story. They're saying the tighter security remains in place, but ah, you know, it was a third-hand kind of a warning, and it wasn't credible. And yet they're keeping the thing locked down. That doesn't make sense.
@@ -2219,7 +2225,25 @@ Yeah, well, those events are extremely controversial because it depends on. Well
 Yes.
 
 [02:55:58] Richard C. Hoagland:  
-We do see in the galaxy, in this spiral pinwheel, about 100,000 light years across, clouds of gas and dust. The dust is shining by reflected light, but by and large, the stuff we see in the rest of the universe, if it isn't self-luminous, we don't see it. Right. About 20 years ago, a young astronomer named Virginia Trimble-I'm sorry, Vera Rubin-not Virginia Trimble, Vera Rubin was measuring rotations of galaxies using a technique that we don't have to get into. Okay. And she discovered that galaxies are rotating very differently than had been predicted by all previous models. When you look at the solar system, which is shaped kind of like a very thin disc with the planets all orbiting in one plane, Mercury goes around the sun every 88 days. Pluto goes around in 248 years, and they're about 4 billion miles apart.
+We do see in the galaxy, in this spiral pinwheel, about 100,000 light years across, clouds of gas and dust. The dust is shining by reflected light, but by and large, the stuff we see in the rest of the universe, if it isn't self-luminous, we don't see it.
+
+[02:56:15] Art Bell:  
+Right.
+
+[02:56:16] Richard C. Hoagland:  
+About 20 years ago, a young astronomer named Virginia Trimble-I'm sorry, Vera Rubin-not Virginia Trimble, Vera Rubin was measuring rotations of galaxies using a technique that we don't have to get into.
+
+[02:56:32] Art Bell:  
+Okay.
+
+[02:56:33] Richard C. Hoagland:  
+And she discovered that galaxies are rotating very differently than had been predicted by all previous models. When you look at the solar system, which is shaped kind of like a very thin disc with the planets all orbiting in one plane, Mercury goes around the sun every 88 days. Pluto goes around in 248 years.
+
+[02:56:59] Art Bell:  
+Mm-hmm.
+
+[02:57:00] Richard C. Hoagland:  
+And they're about 4 billion miles apart.
 
 [02:57:03] Richard C. Hoagland:  
 In other words, the inner planets are racing around, and the outer planets move very slowly. This is because of something called Kepler's third law. Well, astronomers like Dr. Rubin expected that when we look deep into the universe and we're looking at rotations of whole galaxies, that galaxies like solar systems, like our solar system, would revolve with the central part spinning very fast around the center, and the outer edges trailing very far behind and moving very slowly. In fact, what Vera and her colleagues discovered was that galaxies, unlike the solar system, rotate essentially like LP records, like solid objects. Even though they're composed of billions and billions of separate stars and a lot of other stuff, right? Meaning that the outer parts go around in the same period of time that the inner parts go around, which from known laws of physics was impossible.

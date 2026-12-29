@@ -2556,10 +2556,10 @@ Ma'am, there's there's there's more of them than not. I mean, they have-
 Look, our country, we feel a lot of us is heading in that oppressive direction.
 
 [02:30:41] Art Bell:  
-Yeah.
+Y- Well, yes!
 
 [02:30:41] Caller 44:  
-Well, yes. We don't have an alternative but to fight it. We're American. We grew up in freedom. We didn't grow up like [unclear: Russians].
+And we don't have an alternative but to fight it. We're Americans. We grew up in freedom. We didn't grow up like Russians. We grew up in freedom.
 
 [02:30:49] Art Bell:  
 But ma'am, what I'm arguing to you is that the reason this oppression is coming is because the American people are becoming increasingly immoral, committing more illegal acts, committing crimes so bad that we're talking about having to use the National Guard to bring things under control. Riots in L.A., riots everywhere else. We're misbehaving. We're misbehaving, ma'am. So, ma'am, what do you want if you were the government? Let's make you the government, okay? If you were the government and there's a riot going on and people are shooting each other and burning down buildings, and you're the law, what are you going to do?

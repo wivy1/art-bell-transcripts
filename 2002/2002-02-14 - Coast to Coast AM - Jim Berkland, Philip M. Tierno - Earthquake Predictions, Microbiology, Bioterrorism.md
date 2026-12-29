@@ -101,7 +101,13 @@ So here's to be concise. This is why I'm concerned about February. The seismic w
 Okay. And so you would make a window out of that, wouldn't you? In other words, if the exact date is February 27th, you'd put a window around that, right?
 
 [00:10:00] Jim Berkland:  
-Yes. So February 24 to March 3rd is the eight-day window, and so I'm calling for a 3.5 to 6 magnitude quake with 140 miles of Mount Diablo, while it's just east of San Francisco. I'm now north of San Francisco instead of south, and so I've spread out my area of concern a little bit, so I can share in my own predictions.
+Yes. So February 24 to March 3rd is the eight-day window, and so I'm calling for a 3.5 to 6 magnitude quake with 140 miles of Mount Diablo, while it's just east of San Francisco. I'm now north of San Francisco instead of south.
+
+[00:10:16] Art Bell:  
+Yes.
+
+[00:10:16] Jim Berkland:  
+And so I've spread out my area of concern a little bit, so I can share in my own predictions.
 
 [00:10:22] Art Bell:  
 All right, and Jack Coles' prediction?
@@ -352,7 +358,13 @@ Well, they become very uneasy. Now, if we're used to seeing a nice golden sun ou
 Oh, absolutely.
 
 [00:25:17] Jim Berkland:  
-And some of us would burrow in under the covers, and others might just take off blindly. And as an old hunter, when I take we'd take a new dog out on a deer hunt, and you see a deer, and bang, it, bang, bang, and these young dogs, they would panic and just run off totally out of control, and you might get lucky to find them 15 miles away. But they had to get used to this anomaly. When I worked in the Santa Clara County building, they had this white sound, and the only time it would that was so we you weren't bothered by somebody's telephone conversation in the next desk, you know. And for about three weeks, the women especially said, "We can't work under these conditions. Do something." And then all of a sudden, it got into the background. They totally forgot about it.
+And some of us would burrow in under the covers, and others might just take off blindly. And as an old hunter, when I take we'd take a new dog out on a deer hunt, and you see a deer, and bang, it, bang, bang, and these young dogs, they would panic and just run off totally out of control, and you might get lucky to find them 15 miles away. But they had to get used to this anomaly. When I worked in the Santa Clara County building, they had this white sound, and the only time it would that was so we you weren't bothered by somebody's telephone conversation in the next desk, you know.
+
+[00:25:53] Art Bell:  
+Mm-hmm.
+
+[00:25:54] Jim Berkland:  
+And for about three weeks, the women especially said, "We can't work under these conditions. Do something." And then all of a sudden, it got into the background. They totally forgot about it.
 
 [00:26:02] Art Bell:  
 White noise, really.

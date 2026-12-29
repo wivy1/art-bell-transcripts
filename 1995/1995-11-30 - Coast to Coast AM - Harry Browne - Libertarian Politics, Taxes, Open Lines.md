@@ -653,7 +653,7 @@ I guess I'll stay. I appreciate the offer, and you've got me so wound up now. I 
 Well, that happens to me every night, Harry. All right, stay right where you are. We'll be back to you, Harry Browne, Libertarian contender for the nomination to be President of the United States. What would he do? Stick around and find out. It definitely is radical.
 
 [01:22:23] Ross Mitchell:  
-[unclear: ninety]
+You're listening to Art Bell, Somewhere in Time. Tonight, featuring a replay of Coast to Coast AM from November 30th, 1995.
 
 [01:24:07] Art Bell:  
 Actually, the largest live overnight talk program in America. My guest is one of the main contenders for the Libertarian nomination for presidency, Harry Browne. He's been with us for two hours now. If you're just joining us, you've missed a very good two hours. Harry, are you there?
@@ -797,7 +797,7 @@ Percent, real easily. And so would the foreign products, because that would be t
 Hmm. Fascinating. So the price of products would take a real nosedive, along with the price of foreign products.
 
 [01:35:13] Harry Browne:  
-Yes, for a lot of reasons. First of all, first of all, [unclear]-
+Yes, for a lot of- for a lot of reasons. First of all, first of all, [unclear]-
 
 [01:35:16] Art Bell:  
 But, but, but, but Harry, but Harry, you said the only way that you would raise money is with tariffs.

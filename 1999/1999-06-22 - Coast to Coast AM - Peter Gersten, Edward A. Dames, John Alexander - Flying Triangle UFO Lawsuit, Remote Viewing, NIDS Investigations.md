@@ -158,7 +158,13 @@ Two, that UFOs are what they appear to be, namely sophisticated craft under some
 Oh yes.
 
 [00:09:23] Peter Gersten:  
-He cooperated and told me about the meeting, but he also said that he had promised these two individuals that he would not reveal their identity. All right. Okay. Now we move over a little bit, and another individual was on your show on two occasions. Both of time, both of those times was during those disclosure programs, and I was on, and that's Dr. Steven Greer. On several occasions, he has indicated that he has over 100, possibly even 200, people
+He cooperated and told me about the meeting, but he also said that he had promised these two individuals that he would not reveal their identity.
+
+[00:09:30] Art Bell:  
+Mm-hmm.
+
+[00:09:31] Peter Gersten:  
+All right. Okay. Now we move over a little bit, and another individual was on your show on two occasions. Both of time, both of those times was during those disclosure programs, and I was on, and that's Dr. Steven Greer. On several occasions, he has indicated that he has over 100, possibly even 200, people
 
 [00:09:51] Art Bell:  
 Witnesses.
@@ -2033,7 +2039,13 @@ Thank you.
 All right, you did do it this- All right now.
 
 [02:21:20] Edward A. Dames:  
-One thing I wanted, vis-a-vis the solar flare and the weather, Art, was that there's yet one other danger that escapes people rather than just high winds and parched earth and those kinds of things, and that is there's a lot of radioactive waste storage sites around the world, and there are tornadoes appearing, for instance, in North America, in places where tornadoes have not appeared before. They're wandering over into areas where we haven't seen tornadoes before. And if one of those tornadoes, for instance, rolled across Rocky Flats in Colorado, Rocky Flats is contaminated. I mean, the first there's about a centimeter or more of soil around that area that has a whole lot of contaminants.
+One thing I wanted, vis-a-vis the solar flare and the weather, Art, was that there's yet one other danger that escapes people rather than just high winds and parched earth and those kinds of things, and that is there's a lot of radioactive waste storage sites around the world, and there are tornadoes appearing, for instance, in North America, in places where tornadoes have not appeared before. They're wandering over into areas where we haven't seen tornadoes before.
+
+[02:21:53] Art Bell:  
+Right.
+
+[02:21:53] Edward A. Dames:  
+And if one of those tornadoes, for instance, rolled across Rocky Flats in Colorado, Rocky Flats is contaminated. I mean, the first there's about a centimeter or more of soil around that area that has a whole lot of contaminants.
 
 [02:22:09] Art Bell:  
 God, I never thought about that.
@@ -2612,7 +2624,13 @@ And I happen to come from five generations of ranching family in New Mexico.
 Oh.
 
 [02:56:54] Caller 8 (Ginny):  
-And it was kind of grew up there. My brother and I, with a couple of us. One was a twin, with remote viewing, and also the ability to have telepathy. And some people believe it, and some people don't. You know, for us, it seems to work. I've listened to Ed tonight, and of course, I'm an avid fan of Art. And I would say the information that you were giving is something I would be, I would call knowing. That when you hear it, you know that it's correct. And I would be interested.
+And it was kind of grew up there. My brother and I, with a couple of us. One was a twin, with remote viewing, and also the ability to have telepathy. And some people believe it, and some people don't. You know, for us, it seems to work. I've listened to Ed tonight, and of course, I'm an avid fan of Art. And I would say the information that you were giving is something I would be, I would call knowing. That when you hear it, you know that it's correct.
+
+[02:57:37] Art Bell:  
+Mm-hmm.
+
+[02:57:38] Caller 8 (Ginny):  
+And I would be interested.
 
 [02:57:41] Art Bell:  
 Although, ma'am, you know something?

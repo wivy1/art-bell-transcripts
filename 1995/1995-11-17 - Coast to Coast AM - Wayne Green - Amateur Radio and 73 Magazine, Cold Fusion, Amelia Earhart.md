@@ -98,7 +98,13 @@ Well, there are several aspects to that. First of all, I try to explain that ama
 Do you believe in adherence to the use of the spectrum as prescribed by the FCC?
 
 [00:05:47] Wayne Green:  
-Well, now that's a. We want to talk about that for an hour.
+Well, now that's a qu-
+
+[00:05:50] Art Bell:  
+Yeah, yeah, I'm-
+
+[00:05:50] Wayne Green:  
+Do you want to talk about that for an hour?
 
 [00:05:52] Art Bell:  
 I'm going to lead you into a really interesting trap here, Wayne. Do you generally? I mean, in other words, would you do you endorse somebody who operates out of band?
@@ -1483,7 +1489,13 @@ The path is there, ready to go.
 Yeah, I bet I know why too, Wayne. I'll bet it's because of the phone company. Because literally, if hams had a geosynchronous satellite in place, it would supplant-literally would supplant the phone company.
 
 [01:30:30] Wayne Green:  
-I don't think so. I think that it's a matter of there being nobody with the guts to go ahead and do it. That's all. It takes one person to do these things.
+I don't think so.
+
+[01:30:32] Art Bell:  
+It could.
+
+[01:30:32] Wayne Green:  
+I think that it's a matter of there being nobody with the guts to go ahead and do it. That's all. It takes one person to do these things.
 
 [01:30:41] Art Bell:  
 I know, but that would mean I could sit here with a little handheld thing and talk to somebody in anywhere on the continent.

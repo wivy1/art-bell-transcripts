@@ -419,10 +419,10 @@ Yeah, you tried. Thank you.
 All right, have a nice night.
 
 [00:38:34] Art Bell:  
-Take care. Somebody else guessed a pencil sharpener too. Wildcard line, you're on the air.
+Take care. Somebody else guessed a pencil sharpener too. Wildcard line, you're on the air. Hi.
 
 [00:38:39] Caller 6 (Brad):  
-Hi. Hi, this is Brad, and I'd like to take a stab at your sound.
+Hi, this is Brad, and I'd like to take a stab at your sound.
 
 [00:38:42] Art Bell:  
 Oh, yeah.
@@ -443,13 +443,13 @@ Well, that's a good guess, but because you could probably make it go faster and 
 Okay, thank you.
 
 [00:39:02] Art Bell:  
-Take care. Torture, huh? East of the Rockies, you're on the air.
+Take care. Torture, huh? East of the Rockies, you're on the air. Hi.
 
-[00:39:07] Caller 7 (Pat):  
-Hi. Hi. I'm Pat. I'm in Lonoke.
+[00:39:08] Caller 7 (Pat):  
+Hi. I'm Pat. I'm in Lonoke, and, um-
 
-[00:39:12] Art Bell:  
-And wait, wait a minute, Pat. I didn't quite get where you are.
+[00:39:13] Art Bell:  
+Wait, wait a minute, Pat. I didn't quite get where you are.
 
 [00:39:15] Caller 7 (Pat):  
 Lonoke, Arkansas.
@@ -557,10 +557,16 @@ Okay. Do you know what his publishers?
 I know he was. He was been with a doctor Marcel. I know he's been. He's talked and been
 
 [00:42:45] Art Bell:  
-Well. Maybe I have Doctor Marcel's number, and so perhaps I can find it that way. Thank you very much. Somebody who can read alien writing. East of the Rockies, you're on the air.
+Well. Maybe I have Doctor Marcel's number, and so perhaps I can find it that way. Thank you very much. Somebody who can read alien writing. East of the Rockies, you're on the air. Hi.
 
-[00:43:00] Caller 9 (Bob):  
-Hi. Hi, Mister Bell. Yes, yes. This is Bob from Fort Lauderdale Super Talk 1400.
+[00:43:01] Caller 9 (Bob):  
+Hi, Mister Bell.
+
+[00:43:02] Art Bell:  
+Yes.
+
+[00:43:02] Caller 9 (Bob):  
+Yes. This is Bob from Fort Lauderdale Super Talk 1400.
 
 [00:43:06] Art Bell:  
 Hi, Bob. How's Fort Lauderdale? I hear it's been hotter than hell down there.

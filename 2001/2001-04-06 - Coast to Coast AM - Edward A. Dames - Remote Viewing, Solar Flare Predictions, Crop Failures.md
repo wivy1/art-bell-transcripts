@@ -251,7 +251,13 @@ Yes.
 It happened to me. It happened to my wife, and I didn't really remember the song, but it started going around in my head, and then you know you find you wake up in the middle of the night and you're kind of mouthing the words, singing it, and it's driving you out of your mind. That's why I play it. Wildcard line. You're on the air. Hi.
 
 [00:26:05] Caller 4 (Mike):  
-Hello, Art. Hello. This is Mike from Alberta, Canada.
+Hello, Art.
+
+[00:26:05] Art Bell:  
+Hello.
+
+[00:26:06] Caller 4 (Mike):  
+This is Mike from Alberta, Canada.
 
 [00:26:08] Art Bell:  
 How you doing, Mike?
@@ -596,7 +602,13 @@ Well, how are they launching these things? Because it seems like we would notice
 Majestic 12 is military, the top military of the U.S.
 
 [00:36:29] Art Bell:  
-Good point. All right. Well, listen, I appreciate it and keep up the good work. But we have- we just had an X5 flare. I'm gonna. I'm trying to get Keith to put the sun monitor thing back on our website, we're looking for room for it. You know the website is pretty tightly packed right now, but there's so much going on the sun that I think that all of you ought to have an opportunity, at least while it's this active, to check it whenever you want. We're just coming off the curve of an X5 flare. That's a pretty damn big flare. First-time caller line, you're on the air. Hello. Hello. Hi.
+Good point. All right. Well, listen, I appreciate it and keep up the good work. But we have- we just had an X5 flare. I'm gonna. I'm trying to get Keith to put the sun monitor thing back on our website, we're looking for room for it. You know the website is pretty tightly packed right now, but there's so much going on the sun that I think that all of you ought to have an opportunity, at least while it's this active, to check it whenever you want. We're just coming off the curve of an X5 flare. That's a pretty damn big flare. First-time caller line, you're on the air. Hello.
+
+[00:37:09] Caller 7 (Scott):  
+Hello.
+
+[00:37:09] Art Bell:  
+Hi.
 
 [00:37:10] Caller 7 (Scott):  
 Hi. Is this Art?
@@ -1517,13 +1529,13 @@ They're genetically engineered, and for look at the case of soybeans, some of th
 And if it got down to it, if it really got so bad, as you suggest it will get, would you really eat worms?
 
 [01:54:23] Edward A. Dames:  
-Oh, absolutely, absolutely. You hold your nose and do it.
+Oh, absolutely, absolutely.
 
-[01:54:27] Art Bell:  
-Uh-huh. Yeah.
+[01:54:25] Art Bell:  
+You would?
 
-[01:54:29] Edward A. Dames:  
-You know, having been a soldier, you know, you do things like that, whether once in a while.
+[01:54:25] Edward A. Dames:  
+Hold your nose and do it. Uh-huh. Yeah. You know, you know, having been a soldier, you know, you do things like that, whether once in a while.
 
 [01:54:35] Art Bell:  
 And I was in the Air Force, Ed. I never ate a worm.
@@ -2045,7 +2057,13 @@ The spores from metal-eating fungi. Oh.
 Oh, good. All right, west of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [02:31:37] Caller 11 (Jenny):  
-Yes, Art. Yes. Oh, good morning, and good morning, Major Dames.
+Yes, Art?
+
+[02:31:37] Art Bell:  
+Yes.
+
+[02:31:38] Caller 11 (Jenny):  
+Oh, good morning, and good morning, Major Dames.
 
 [02:31:41] Edward A. Dames:  
 Good morning.
@@ -2069,10 +2087,10 @@ But it's almost as if he's that destiny is protecting him. That he has a role to
 And that is the same with the Antichrist.
 
 [02:34:36] Edward A. Dames:  
-That's the way I feel personally.
+That's the way I feel personally, yes.
 
-[02:34:38] Art Bell:  
-Yes. Okay. Let's see. First-time caller line. You're on the air with Major Ed Dames. Hi.
+[02:34:39] Art Bell:  
+Okay. Let's see. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:34:46] Caller 12 (Stephanie):  
 Hello.

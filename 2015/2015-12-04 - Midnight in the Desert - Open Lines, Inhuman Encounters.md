@@ -118,7 +118,13 @@ Well, that's incredible. Its closest point in dive bombing you, how close was it
 Ah, 10 feet, 5 feet.
 
 [00:19:43] Art Bell:  
-That's really close. Could you? Yeah, could you make out details, more details, when it was that close?
+That's really close. Could you-
+
+[00:19:44] Caller 1 (Tim):  
+Close for comfort for me.
+
+[00:19:45] Art Bell:  
+Yeah, could you make out details, more details, when it was that close?
 
 [00:19:51] Caller 1 (Tim):  
 It was really dark and we were really panicked. I couldn't make out. I thought it was smooth. I didn't see any sort of hair on it, but I couldn't make out any sort of colors. It was a dark night.
@@ -1465,10 +1471,16 @@ Now,
 And you know this for sure?
 
 [01:27:17] Caller 15:  
-The Idaho Gem Project, for sure, is it's all it's completely on the record. They've cloned a few mules. They actually-
+The Idaho Gem Project, for sure, is it's all it's completely on the record.
+
+[01:27:26] Art Bell:  
+Okay.
+
+[01:27:26] Caller 15:  
+They've cloned a few mules. They actually raced them.
 
 [01:27:27] Art Bell:  
-Well, cloning animals is a fairly well known ability, but you're about to tell me that they cloned this person, right?
+All right. Well, cloning animals is a fairly well known ability, but you're about to tell me that they cloned this person, right?
 
 [01:27:37] Caller 15:  
 Well, that what we came to find out was it wasn't they per se that cloned him. It was a member of, and I like I said, I don't want to use names. It was a member of the team, the driving force behind it. The, I guess, doc, the doctor who was a the head of the program-

@@ -369,8 +369,14 @@ For except perhaps for the extractee, it's going to close some doors for the ext
 [00:20:06] Caller 3:  
 Yes. And that would be the weasels and the beavers.
 
-[00:20:13] Art Bell:  
-And do you realize how ecologically, politically incorrect that is? Do you realize how much trouble you could be in with? Well, I don't know the EPA or somebody.
+[00:20:12] Art Bell:  
+Hmm.
+
+[00:20:14] Caller 3:  
+And, uh-
+
+[00:20:15] Art Bell:  
+Do you realize how ecologically, politically incorrect that is? Do you realize how much trouble you could be in with? Well, I don't know the EPA or somebody.
 
 [00:20:24] Caller 3:  
 Look at the government. You think they're going to care about weasels or beavers?
@@ -1270,10 +1276,22 @@ Okay.
 All right. Thank you, my friend. You take care. Ooh, I'd like to lay my hands on that. Wouldn't that be neat? We're going to take a break here at the bottom of the hour. Once again, come back and do. I have no idea what. Now don't touch that dial.
 
 [00:50:02] Art Bell:  
-And by the way, I don't know about the earlier ones. They were pretty good, but this last guy, I'll bet you, he was a real thing. That's just my own call. First-time caller line. You're on the air. Hi. Hello.
+And by the way, I don't know about the earlier ones. They were pretty good, but this last guy, I'll bet you, he was a real thing. That's just my own call. First-time caller line. You're on the air. Hi.
+
+[00:50:13] Caller 9:  
+Hello?
+
+[00:50:14] Art Bell:  
+Hello.
 
 [00:50:15] Caller 9:  
-Yeah, Art Bell. That's me. Yeah, I'm the archaeologist who slipped into Area 51 last year.
+Yeah, Art Bell?
+
+[00:50:16] Art Bell:  
+That's me.
+
+[00:50:17] Caller 9:  
+Yeah, I'm the archaeologist who slipped into Area 51 last year.
 
 [00:50:22] Art Bell:  
 You're the archaeologist who?

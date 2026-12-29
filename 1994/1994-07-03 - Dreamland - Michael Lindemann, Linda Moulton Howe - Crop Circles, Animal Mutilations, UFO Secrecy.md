@@ -998,7 +998,7 @@ Yes, KFAR, Fairbanks.
 Fairbanks, Alaska. Yes, sir.
 
 [01:26:11] Caller 5:  
-Yes, I'm wondering if maybe this thinks that He wrote it during the Great Flood of Noah's day, and maybe or not the people are being prepared for what the Bible calls a strong delusion, where when the Christians are raptured, perhaps people will be told that UFOs took them.
+Yes, I'm wondering if maybe the Sphinx that eroded during the Great Flood of Noah's day, and if maybe or not the people are being prepared for what the Bible calls a strong delusion, where when the Christians are raptured, perhaps people will be told that UFOs took them.
 
 [01:26:29] Art Bell:  
 All right. Thank you. Want to tackle that one, Michael?

@@ -1109,7 +1109,13 @@ Yes, that's an interesting point, but that isn't the theory that Harrison has wr
 No, they're actually working on that right now, Adair.
 
 [01:53:05] Adair Butchins:  
-Yes, and anything that gets anywhere near it is sucked into it. So how they could do it in the laboratory, I haven't the faintest idea. But he says, by careful arrangement, this black hole has an interior that inflates, not in our universe, but in a reentrant bubble-like spacetime that is connected to our universe by an umbilical cord, originating from the black hole. When the black hole evaporates and severs the link with the new universe, this new universe will inherit the same constants of the parent universe, and another life-bearing universe comes into being. Harrison considers that beings of our limited intelligence can dream up wild and implausible schemes for making universes. Then beings of a much higher developed intelligence might actually possess the technique for achieving it. This also explains why man is able to comprehend the universe. He was deliberately programmed to do so, not by a supreme being, but by a supreme civilization whose intelligence is far in excess of his own.
+Yes, and anything that gets anywhere near it is sucked into it.
+
+[01:53:09] Art Bell:  
+Mm.
+
+[01:53:10] Adair Butchins:  
+So how they could do it in the laboratory, I haven't the faintest idea. But he says, by careful arrangement, this black hole has an interior that inflates, not in our universe, but in a reentrant bubble-like spacetime that is connected to our universe by an umbilical cord, originating from the black hole. When the black hole evaporates and severs the link with the new universe, this new universe will inherit the same constants of the parent universe, and another life-bearing universe comes into being. Harrison considers that beings of our limited intelligence can dream up wild and implausible schemes for making universes. Then beings of a much higher developed intelligence might actually possess the technique for achieving it. This also explains why man is able to comprehend the universe. He was deliberately programmed to do so, not by a supreme being, but by a supreme civilization whose intelligence is far in excess of his own.
 
 [01:54:16] Art Bell:  
 Do they care about us?
@@ -1178,7 +1184,13 @@ That's possible, and I don't think there'll be an alien. Although dear to the he
 Oh well. Now, while we're on the subject of UFOs, let's stop for a second. I saw one. I really saw one, Adair, close up. Yeah. A big, big triangle, moving, not flying, floating, not flying. Adair, I saw this. My wife saw it. It was close up. I could have thrown a rock at the damn thing if I hadn't been in shock. I saw one of these. Now, they are something. They are not nothing. I saw this with my own eye. There's no question. It wasn't foggy, wasn't blurry. It was perfectly clear, and without gravity, it floated right above my head and then on out across the valley in which I live. Now, these things are real. There's something out there. What do you make of all these UFO reports?
 
 [01:59:28] Adair Butchins:  
-Well, I don't know because I've never seen one. But a UFO is just an unidentified flying object, which is perfectly normal. What I don't believe is I don't believe they're really from an alien civilization.
+Well, I don't know because I've never seen one. But a UFO is just an unidentified flying object,
+
+[01:59:35] Art Bell:  
+Right.
+
+[01:59:36] Adair Butchins:  
+which is perfectly normal. What I don't believe is I don't believe they're really from an alien civilization.
 
 [01:59:44] Art Bell:  
 Why is that? Why is it not possible that somebody who was, some race that was originally just another mediocre bunch of protoplasm running about, got a little better than mediocre and made it here?
@@ -1567,10 +1579,28 @@ The projection of it. And you can mix it up with prayer if you want to.
 Okay, you know that's what I call it.
 
 [02:29:04] Art Bell:  
-Yeah, it's the same thing. Thank you, thank you, dear. It's the same thing, and there are, and I would suggest some reading to you, Adair, with regard to the experiments going on at Princeton. I mean, we all like science. With respect to this, it's kind of hush-hush stuff to some degree, but it is-it is in fact going on. There have been a number of studies, very scientific studies, about the power of prayer. Some of those, I would imagine, you'd be aware of or would have heard of, using control groups and that sort of thing. How, in what manner, would you dismiss those?
+Yeah, it's the same thing. Thank you, thank you, dear. It's the same thing, and there are, and I would suggest some reading to you, Adair, with regard to the experiments going on at Princeton. I mean, we all like science. With respect to this, it's kind of hush-hush stuff to some degree, but it is-it is in fact going on. There have been a number of studies, very scientific studies, about the power of prayer. Some of those, I would imagine, you'd be aware of or would have heard of, using control groups
+
+[02:29:35] Adair Butchins:  
+Yes.
+
+[02:29:36] Art Bell:  
+and that sort of thing. How, in what manner, would you dismiss those?
 
 [02:29:41] Adair Butchins:  
-Well, the one I've heard of is the one given by Stannard, in which you have a control group who are being prayed for and another group that wasn't being prayed for. Well, I would discount that entirely. This is not quite the same as trying to make things happen by your will, by your electricity.
+Well, the one I've heard of is the one given by Stannard, in which you have a control group who are being prayed for and another group that
+
+[02:29:50] Art Bell:  
+Yeah.
+
+[02:29:50] Adair Butchins:  
+wasn't being prayed for.
+
+[02:29:52] Art Bell:  
+Yes.
+
+[02:29:52] Adair Butchins:  
+Well, I would discount that entirely. This is not quite the same as trying to make things happen by your will, by your electricity.
 
 [02:30:04] Art Bell:  
 Why is it not the same?

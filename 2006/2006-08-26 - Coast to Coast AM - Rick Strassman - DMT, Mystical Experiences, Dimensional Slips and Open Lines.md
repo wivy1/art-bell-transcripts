@@ -469,7 +469,13 @@ As a, I take it as a religious part of their freedom, right?
 Yeah, well, it's their sacrament, and so that was the argument that they made. You know, kind of like you know, peyote is the sacrament of the Native American church that contains mescaline.
 
 [00:54:14] Art Bell:  
-Sure. Okay. Well, let's try this straight on question. If somebody takes DMT, what are the likely effects? What do we know about it? What will it do?
+Sure.
+
+[00:54:15] Rick Strassman:  
+Yeah.
+
+[00:54:15] Art Bell:  
+Okay. Well, let's try this straight on question. If somebody takes DMT, what are the likely effects? What do we know about it? What will it do?
 
 [00:54:28] Rick Strassman:  
 So it depends on you know the route of administration. If it's smoked and in the case of its use on the street, it's smoked as a free base. Generally, it starts quite quickly, and there's quite a strong rush, and it starts off. There's quite a display of geometric kaleidoscopic, you know, visual imagery.
@@ -1047,16 +1053,22 @@ I see.
 Correct.
 
 [01:44:20] Art Bell:  
-Okay. Well, that might have worked. Who knows? Who knows? You know, we don't know really a whole lot about mass consciousness. I'm not prepared to do any more experiments unless it gets down. I think I've said this before to the point where obviously the world is one way or the other about to end, and then of course, what would we have to lose? So we'd give it another shot. But I suppose if somebody just calls up and asks for help in some way, whether it be something as simple as a lost dog or whatever it might be, you know, if enough people suddenly concentrate even momentarily on something like that, who knows what mountain might be moved? First-time caller line, you're on the air. Hello.
+Okay. Well, that might have worked. Who knows? Who knows? You know, we don't know really a whole lot about mass consciousness. I'm not prepared to do any more experiments unless it gets down. I think I've said this before to the point where obviously the world is one way or the other about to end, and then of course, what would we have to lose? So we'd give it another shot. But I suppose if somebody just calls up and asks for help in some way, whether it be something as simple as a lost dog or whatever it might be, you know, if enough people suddenly concentrate even momentarily on something like that, who knows what mountain might be moved? First-time caller line, you're on the air.
+
+[01:45:02] Caller 20 (Laura):  
+Hello?
+
+[01:45:02] Art Bell:  
+Hello.
 
 [01:45:03] Caller 20 (Laura):  
-Hello. Yes.
+Hello, Art.
 
-[01:45:04] Art Bell:  
-Hello. Yes.
+[01:45:03] Art Bell:  
+Yes, hello. Yes.
 
 [01:45:05] Caller 20 (Laura):  
-I'm Laura, and I'm from Florida. How are you doing?
+Hi, I'm Laura, and I'm from Florida. How are you doing?
 
 [01:45:09] Art Bell:  
 Fine.

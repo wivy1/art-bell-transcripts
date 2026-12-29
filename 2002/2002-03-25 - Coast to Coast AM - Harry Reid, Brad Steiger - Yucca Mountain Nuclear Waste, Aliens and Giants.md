@@ -686,7 +686,13 @@ Yeah, and that's our special on Friday night, and that's been the subject of you
 Okay, what's the Giants, huh? What's the best evidence for this kind of claim?
 
 [01:18:08] Brad Steiger:  
-Skeletal remains all over the world of entities 7 to 12 to 18 feet tall, found in when they're digging mines, when they're digging wells, when they're digging walls. They've been found all over the world. All over the world.
+Skeletal remains all over the world of entities 7 to 12 to 18 feet tall.
+
+[01:18:17] Art Bell:  
+Wow.
+
+[01:18:17] Brad Steiger:  
+Found in when they're digging mines, when they're digging wells, when they're digging walls. They've been found all over the world. All over the world.
 
 [01:18:28] Art Bell:  
 Bipedal.

@@ -890,13 +890,13 @@ Well, I don't necessarily believe signing the Kyoto Accords would solve all the 
 Well, I wasn't saying you.
 
 [01:03:35] Art Bell:  
-No, I understand. I'm - by the way, so that you know, I'm a libertarian. You're obviously very conservative.
+No, I understand. I'm - by the way, so that you know, I'm a libertarian. You're obviously very conservative, and -
 
 [01:03:41] Robert Zimmerman:  
-And I'm very libertarian. From - yeah, well -
+I'm very libertarian.
 
-[01:03:44] Art Bell:  
-All right. You've come a long way. You've moved a long way since the last time you were on the program, so I consider that actually progress for you.
+[01:03:42] Art Bell:  
+From - yeah, well, all right. You've come a long way. You've moved a long way since the last time you were on the program, so I consider that actually progress for you.
 
 [01:03:53] Robert Zimmerman:  
 Well, thank you. My approach always is to look at the facts. If the facts start to show a result in the direction of global warming, I'm going to say sure. I'm still going to say, look. For example, there was a report a few weeks ago from Science about how the glaciers in Greenland have been shrinking dramatically.

@@ -350,7 +350,13 @@ About 10 weeks, and I had another CAT scan, and it showed that the major threat 
 Melted away.
 
 [00:15:40] Kathy Keeton:  
-It's gone, and a lot of the tumors in my abdomen went too. Tumours that remained were my pancreas and my liver, and unfortunately one tumour, particularly, was blocking the bile duct, and so Joe Gold suggested that I have a small dose of radiation, as I said, hydrazine potentiates radiation, so he wanted to me to have like maybe a third of the dose that they would normally give. Well, instead of doing that, they didn't believe it. Didn't believe anything. They gave me more than the dose, and that really had a very negative effect on me. The radiation was by far worse than the cancer.
+It's gone, and a lot of the tumors in my abdomen went too. Tumours that remained were my pancreas and my liver, and unfortunately one tumour, particularly, was blocking the bile duct, and so Joe Gold suggested that I have a small dose of radiation, as I said, hydrazine potentiates radiation, so he wanted to me to have like maybe a third of the dose that they would normally give.
+
+[00:16:10] Art Bell:  
+Uh-huh.
+
+[00:16:11] Kathy Keeton:  
+Well, instead of doing that, they didn't believe it. Didn't believe anything. They gave me more than the dose, and that really had a very negative effect on me. The radiation was by far worse than the cancer.
 
 [00:16:24] Art Bell:  
 What radiation? What did the radiation do with respect to that tumour?
@@ -485,7 +491,13 @@ Go to the public library and ask for books on hydrazine. They’ve been written.
 What is… what can you tell me about hydrazine, Kathy?
 
 [00:22:18] Kathy Keeton:  
-Hydrazine is a. It's been around for a long time. It's been in the pharmacopeia for about 55 years, and in addition to its medicinal purposes and values, it has other attributes. It's a rocket fuel, and it's in a very effective industrial cleaner. Therefore, it's made in huge quantities, and that's why it's so cheap.
+Hydrazine is a. It's been around for a long time. It's been in the pharmacopeia for about 55 years,
+
+[00:22:25] Art Bell:  
+Uh-huh.
+
+[00:22:26] Kathy Keeton:  
+and in addition to its medicinal purposes and values, it has other attributes. It's a rocket fuel, and it's in a very effective industrial cleaner. Therefore, it's made in huge quantities, and that's why it's so cheap.
 
 [00:22:42] Art Bell:  
 Do you have any idea how it works?

@@ -1135,6 +1135,10 @@ That's already happened.
 [01:30:33] Caller 27 (Rob):  
 Yeah, I mean Fox News is 41, but I mean I'm talking like sort of the way that we think about the JFK conspiracy, where everybody kind of knows there's more to it, even if they disagree on the hows and whats. You know what I mean?
 
+[01:30:45] Art Bell:  
+Mm-hmm.
+
+[01:30:46] Caller 27 (Rob):  
 But I think the way it's going to happen is either through the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high-level government whistleblower. And my feeling on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
 
 [01:31:16] Art Bell:  
@@ -1289,7 +1293,13 @@ Election fraud domestic treason.
 Is there such a bill underway?
 
 [01:41:09] Caller 30 (Don):  
-No, but I think nationwide, because of the problems with electronic voting machines. You know, it's kind of like an electronic jungle out there, and I think you know there's an opportunity now with the change in congressional power and just an opportunity. You know, but I think if it does go through, he'll veto it. I really believe that.
+No, but I think nationwide, because of the problems with electronic voting machines. You know, it's kind of like an electronic jungle out there.
+
+[01:41:17] Art Bell:  
+Uh-huh.
+
+[01:41:17] Caller 30 (Don):  
+And I think you know there's an opportunity now with the change in congressional power and just an opportunity. You know, but I think if it does go through, he'll veto it. I really believe that.
 
 [01:41:29] Art Bell:  
 You know, I'll say this. Thank you very much for the prediction. I'm kind of worried about. It's a general worry. I have no reason to be worried about all this electronic voting, but I'm concerned about it. Knowing what can be done with computers, knowing what hackers can do, I am a little bit worried about it, and I know a lot of people are a lot worried about it. And maybe there is some reason to be concerned about it. Anything that a computer can do, a good hacker can kind of undo, so yeah, I've got a little concern about that. Let's go to Bill in Two Harbors, Minnesota.
@@ -1379,7 +1389,13 @@ Well, you know, I hear it. Here's the thing: I'm. This isn't a psychic predictio
 No, wait a minute. Why? Wait, wait. I want to stop you. You said you're a Christian, so it's not a psychic prediction. Why can you not be a Christian and have a psychic prediction?
 
 [01:47:18] Caller 32 (Rosemary):  
-Well, you know what I would use. That's probably the wrong term. What I would use rather would be a revelation, something that the Lord showed me. Okay, I mean, so if it's a matter of semantics, okay. So it's a revelation I believe from the Lord, and it's a hard one, and with all my heart, I pray it doesn't come to happen. But I thought, you know, I've never called; I've only listened, and frankly, I want to tell you this too. I think that it's absolutely important that you and Airyn are here, geographically, for whatever reasons the Lord has for that as well. I think there's. there's just so much about you two being here and your precious baby on the way, and I don't know if it's a girl or a boy. My tendency is it's a girl, so I hope I'm not spoiling anything. But
+Well, you know what I would use. That's probably the wrong term. What I would use rather would be a revelation, something that the Lord showed me. Okay, I mean, so if it's a matter of semantics, okay. So it's a revelation I believe from the Lord, and it's a hard one, and with all my heart, I pray it doesn't come to happen.
+
+[01:47:38] Art Bell:  
+Okay.
+
+[01:47:38] Caller 32 (Rosemary):  
+But I thought, you know, I've never called; I've only listened, and frankly, I want to tell you this too. I think that it's absolutely important that you and Airyn are here, geographically, for whatever reasons the Lord has for that as well. I think there's. there's just so much about you two being here and your precious baby on the way, and I don't know if it's a girl or a boy. My tendency is it's a girl, so I hope I'm not spoiling anything. But
 
 [01:48:12] Art Bell:  
 Well, we have picked out a name for a girl. If it's a girl, her name is going to be Asia.
@@ -2097,7 +2113,13 @@ I wish you all the blessings for you, your wife, and your little one for the new
 Thank you.
 
 [02:28:55] Caller 49 (Pamela):  
-And my prediction is, I had a dream a while back about an earthquake, and in the dream I was getting off an airplane, and an earthquake struck the minute my feet touched the ground, and I could tell I was very, very sure that in the dream I was at the Los Angeles International Airport, and so after that dream, I prayed because I wanted to know the date, so if it was really real, I could help people and warn them. And I got the date March 7th, 2007.
+And my prediction is, I had a dream a while back about an earthquake, and in the dream I was getting off an airplane, and an earthquake struck the minute my feet touched the ground, and I could tell I was very, very sure that in the dream I was at the Los Angeles International Airport.
+
+[02:29:15] Art Bell:  
+Really?
+
+[02:29:15] Caller 49 (Pamela):  
+And so after that dream, I prayed because I wanted to know the date, so if it was really real, I could help people and warn them. And I got the date March 7th, 2007.
 
 [02:29:28] Art Bell:  
 Oh my!

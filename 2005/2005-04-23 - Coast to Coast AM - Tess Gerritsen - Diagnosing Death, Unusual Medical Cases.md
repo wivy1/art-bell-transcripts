@@ -444,7 +444,19 @@ I just I didn't expect to get to get you right off the bat.
 Well, that's what happens when you call.
 
 [00:39:41] Caller 9 (David):  
-Okay. Well, I'm about bomb shelters, fallout shelters that were built in the '50s, '60s, and as you know Kennedy called upon them being built to the nation in one of his addresses, and I believe it was '61.
+Okay. Well, I'm calling about bomb shelters, fallout shelters
+
+[00:39:47] Art Bell:  
+Ah.
+
+[00:39:47] Caller 9 (David):  
+that were built in the '50s, '60s,
+
+[00:39:50] Art Bell:  
+Yes.
+
+[00:39:50] Caller 9 (David):  
+and as you know Kennedy called upon them being built to the nation in one of his addresses, and I believe it was '61.
 
 [00:39:59] Art Bell:  
 Yes, all right. What about bomb shelters?
@@ -1379,7 +1391,13 @@ Perhaps not.
 No.
 
 [01:34:21] Art Bell:  
-Also, I've talked to some scientists who have this will get you. They've begun to hook themselves up to computers, and when I say hook themselves up, I mean go for a main nerve part of the arm, for example, and hook it up to a computer, in hopes of interfacing the brain to some degree with a computer. You heard about that?
+Also, I've talked to some scientists who have this will get you. They've begun to hook themselves up to computers, and when I say hook themselves up, I mean go for a main nerve part of the arm, for example,
+
+[01:34:36] Tess Gerritsen:  
+Yeah.
+
+[01:34:37] Art Bell:  
+and hook it up to a computer, in hopes of interfacing the brain to some degree with a computer. You heard about that?
 
 [01:34:47] Tess Gerritsen:  
 No, it sounds like something out of Spider-Man, doesn't it?
@@ -1679,7 +1697,19 @@ I do. You know, I have to admit that I don't. I have a lot of problems with inte
 I know, but you know, don't let it worry you. Really, don't let it worry you. It's much better that you just lay out what you really feel and say what you really want to say. And
 
 [01:55:46] Tess Gerritsen:  
-Okay, well, I you know, I'm not an evolutionary biologist, but I'm looking at it from just the point of view of somebody who's looking at it logically. And if you are to believe in intelligent design, in other words, you believe that there is some kind of a of an intelligence that created us. You still have that same problem of who created the designer? Who designed the designer? You still have to go back to that. You know, where did he come from or she come from?
+Okay, well, I you know, I'm not an evolutionary biologist, but I'm looking at it from just the point of view of somebody who's looking at it logically. And if you are to believe in intelligent design, in other words, you believe that there is some kind of a of an intelligence that created us. You still have that same problem of who created the designer?
+
+[01:56:06] Art Bell:  
+Yes.
+
+[01:56:06] Tess Gerritsen:  
+Who designed the designer?
+
+[01:56:07] Art Bell:  
+Mm-hmm.
+
+[01:56:07] Tess Gerritsen:  
+You still have to go back to that. You know, where did he come from or she come from?
 
 [01:56:11] Art Bell:  
 Sure.
@@ -2336,7 +2366,13 @@ Well, it depends what kind of tumor it is. If it's something simple as a meningi
 All right, first-time caller line, you're on the air with Dr. Tess Gerritsen. Good morning.
 
 [02:37:27] Caller 13 (Terry):  
-Yes, hello. Hi, my name's Terry, and I'm calling from Atlanta, and I was born with multiple heart conditions, and I've gone to that light and come back. In 1983, they did reconstructive heart surgery, where they used to freeze your body and put you on a heart lung machine.
+Yes, hello. Hi, my name's Terry, and I'm calling from Atlanta, and I was born with multiple heart conditions, and I've gone to that light and come back. In 1983, they did reconstructive heart surgery, where they used to freeze your body
+
+[02:37:42] Art Bell:  
+Right.
+
+[02:37:42] Caller 13 (Terry):  
+and put you on a heart lung machine.
 
 [02:37:44] Art Bell:  
 Wow.

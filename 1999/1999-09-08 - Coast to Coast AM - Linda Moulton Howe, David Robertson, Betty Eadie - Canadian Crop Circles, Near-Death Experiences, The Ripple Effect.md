@@ -486,7 +486,13 @@ Right.
 Did you have the same kind of awareness or consciousness?
 
 [00:55:58] Betty Eadie:  
-Absolutely. There was not even one moment of lost consciousness.
+Absolutely.
+
+[00:56:00] Art Bell:  
+You did.
+
+[00:56:00] Betty Eadie:  
+There was not even one moment of lost consciousness.
 
 [00:56:04] Art Bell:  
 Were you at that point when you were out of your body scared? Were you apprehensive? Were you elated? Were you curious? What emotions?

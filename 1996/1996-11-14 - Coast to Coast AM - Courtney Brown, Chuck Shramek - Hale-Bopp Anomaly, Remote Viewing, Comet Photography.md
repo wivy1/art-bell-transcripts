@@ -2170,10 +2170,10 @@ This other object, however, we don't know a damn thing about its trajectory, do 
 No, and apparently it moves.
 
 [03:10:21] Art Bell:  
-Wildcard line, you're on the air with Professor Courtney Brown.
+Wildcard line, you're on the air with Professor Courtney Brown. Hi.
 
 [03:10:25] Caller 9:  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [03:10:26] Art Bell:  
 Hello.

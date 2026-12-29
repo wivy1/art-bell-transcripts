@@ -948,7 +948,7 @@ I sort of had the same question as the gentleman just before mentioned about bur
 Well, if that were true, then we wouldn't have any air right now because surrounding us is, of course, a vacuum in space. And so it is held. Our atmosphere is held down. And I'm not a physicist, so I can't explain the mechanics of all of this. But now, does piercing the ionosphere have possible effects? I think the answer to that is it might. It clearly might, or it might not. I'm willing to come down on the other side of the question and say it might not. All I'm annoyed about is that the administrators, the people, the scientists in HAARP refuse to debate it, and that worries me.
 
 [01:54:18] Caller 5 (Richard):  
-Well, that was another kind of part of the question: is that the ionosphere is there to basically protect us from incoming things, as Einstein does,
+Well, that was another kind of part of the question: is that the ionosphere is there to basically protect us from incoming things, as I understand,
 
 [01:54:29] Art Bell:  
 X-rays, that kind of thing. Yes.

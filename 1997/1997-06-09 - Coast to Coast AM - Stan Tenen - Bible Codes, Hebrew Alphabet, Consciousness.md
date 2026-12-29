@@ -1046,10 +1046,10 @@ All right.
 There's a lot of people jumping on the bandwagon now, and so they're finding you know Jesus's name and Buddha's name and Shahar and Hitler and I mean you know it's everybody who is an expert grind has gone and searched around until they can find a justification for some code, but this peer-reviewed material that was published in Statistical Science is at a different caliber.
 
 [01:54:14] Art Bell:  
-All right, east of the Rockies, you're on the air with Stan Tenen.
+All right, east of the Rockies, you're on the air with Stan Tenen. Hi.
 
-[01:54:17] Caller 7:  
-Hi. Hi. I successfully use lucid dreams to remember past lives and to do yoga, and because well, lucid dreams are dreams in which I know I'm dreaming when I'm dreaming, and because feelings and sensations are exaggerated in dreams, I think your techniques can be amplified in lucid dreams. So I want to give two suggestions on how people can have lucid dreams. The first suggestion is, I fall asleep listening to the radio and hear the radio in my sleep. And I pick a commercial that I hear sometimes and practice thinking. Every time I hear that commercial, I will wonder if I'm dreaming. And to test that, I put my thumbs in my ears. If I still hear the commercial, I know I'm dreaming. And the second technique is, I pick a the word "and," which is a commonly used word. And I meditated repeatedly, thinking, "And I might be dreaming now." So that I connected the words "I might be dreaming now" to that word in my mind, so that when I'm dreaming and usually would "and," I start thinking I might be dreaming now.
+[01:54:19] Caller 7:  
+Hi. I successfully use lucid dreams to remember past lives and to do yoga, and because well, lucid dreams are dreams in which I know I'm dreaming when I'm dreaming, and because feelings and sensations are exaggerated in dreams, I think your techniques can be amplified in lucid dreams. So I want to give two suggestions on how people can have lucid dreams. The first suggestion is, I fall asleep listening to the radio and hear the radio in my sleep. And I pick a commercial that I hear sometimes and practice thinking. Every time I hear that commercial, I will wonder if I'm dreaming. And to test that, I put my thumbs in my ears. If I still hear the commercial, I know I'm dreaming. And the second technique is, I pick a the word "and," which is a commonly used word. And I meditated repeatedly, thinking, "And I might be dreaming now." So that I connected the words "I might be dreaming now" to that word in my mind, so that when I'm dreaming and usually would "and," I start thinking I might be dreaming now.
 
 [01:55:25] Art Bell:  
 All right. Well, these are subconscious.

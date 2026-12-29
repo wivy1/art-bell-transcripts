@@ -1529,10 +1529,10 @@ I mean, let's be practical here. Very practical.
 It's not some quality of that person. Remember, sex is the ultimate union, and dreams, of course, exaggerate to get a point. So it's telling you unite what that person is like, that quality, that strong quality of that person within yourself. You need to be more like that person, or animal, or whatever.
 
 [01:56:24] Art Bell:  
-Yes. You know, I have never dreamt of having sex with my boss. I've had dreams of axe murders that involve my boss, but never never sex. Well, all right, let's go back to the phones. East of the Rockies, you're on the air with Dr. Katia and Lauri Loewenberg.
+Yes. You know, I have never dreamt of having sex with my boss. I've had dreams of axe murders that involve my boss, but never never sex. Well, all right, let's go back to the phones. East of the Rockies, you're on the air with Dr. Katia and Lauri Loewenberg. Hi.
 
-[01:56:41] Caller 7 (Faith):  
-Hi. Hi.
+[01:56:42] Caller 7 (Faith):  
+Hi.
 
 [01:56:42] Art Bell:  
 Hello.

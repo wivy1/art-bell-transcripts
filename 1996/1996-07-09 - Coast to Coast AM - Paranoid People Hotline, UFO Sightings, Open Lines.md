@@ -1297,10 +1297,7 @@ They would.
 The answer is they would. I'm not a believer in that baloney. I don't. You know, there are powerful people out there, and that is as it should be. But great conspiracy, I think not. And if they're running things, they're doing a damn poor job of it.
 
 [01:10:09] Caller 17:  
-Indeed, they are.
-
-[01:10:11] Caller 17:  
-Thanks very much, Arthur.
+Indeed, they are. Thanks very much, Art.
 
 [01:10:13] Art Bell:  
 You're welcome. Yeah, I've never been into that Germany. If you want to call us internationally, two feet of snow, boy, it must be nice there, huh? Austria within sight, the Alps, cool, really cool. All right. Anyway, if you want to call us internationally, the way to do it is to get the AT&T operator on the line. Call her up. Say, "Give me that AT&T operator." When you get her, even though she's not the MCI girl, God, she's cute. Ask to call our 800 number. It's free. It will not cost you a penny from anywhere in the world. You call the AT&T USA direct access number, or get the operator, as I said, and then dial 800-893-0903. That's 800-893-0903. Wildcard line, you're on the air. Hello.
@@ -1360,16 +1357,16 @@ No.
 We got this huge interest, and what they're going to try to do is get everybody to basically work for the government. In other words, take all all our vitality and increase taxes here and freeze everything. Precious, precious, precious bodily fluids. Yeah, and especially they want to make us helpless.
 
 [01:12:41] Art Bell:  
-Helpless. Yeah.
+Helpless.
 
 [01:12:42] Caller 19 (Bill):  
-And then when they
+Yeah, and then when they—
 
 [01:12:42] Art Bell:  
-Can, you imagine Americans walking around with a big ball and chain, dragging it along, served with brown surf-like things, and our eyes cast down. You got it.
+Enslave us. Can you imagine Americans walking around with a big ball and chain, dragging it along, served with brown surf-like things, and our eyes cast down at the ground.
 
 [01:12:52] Caller 19 (Bill):  
-You got it, Art. I'll tell you, it's no different than it was back in about 1255 A.D.
+You got it. You got it, Art. I'll tell you, it's no different than it was back in about 1255 A.D.
 
 [01:12:56] Art Bell:  
 I know how to talk to you guys. I mean, it's coming, right?

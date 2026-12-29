@@ -403,8 +403,29 @@ Well, you would think so. It really, you know, you can't imagine other than you 
 [01:04:53] Art Bell:  
 Oh, no kidding! No kidding!
 
+[01:04:55] Peter von Puttkamer:  
+Yeah, yeah.
+
 [01:04:55] Art Bell:  
-Yeah, yeah. I'd love, and we've got Animal Planet here, so I'm sure that I will see it coming up on December 10th. And you went to okay? Give us a little preview. You went to Venezuela.
+I'd love- and we've got Animal Planet here, so
+
+[01:04:59] Peter von Puttkamer:  
+Yes.
+
+[01:04:59] Art Bell:  
+I'm sure that I will see it.
+
+[01:05:01] Peter von Puttkamer:  
+It's on the tenth.
+
+[01:05:01] Art Bell:  
+Coming up on December 10th.
+
+[01:05:03] Peter von Puttkamer:  
+Yes.
+
+[01:05:03] Art Bell:  
+And you went to- okay. Give us a little preview. You went to Venezuela.
 
 [01:05:06] Peter von Puttkamer:  
 Yes.

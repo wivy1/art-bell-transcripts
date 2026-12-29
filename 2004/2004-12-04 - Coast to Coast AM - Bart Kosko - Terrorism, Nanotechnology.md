@@ -342,7 +342,13 @@ So they went up there and he checked it out and looked around, you know, to make
 Sure, sure.
 
 [00:35:26] Caller 5 (Kevin):  
-And he told him he couldn't find anything. They called him back two or three times. Well, eventually he got to looking around and noticed that there was a microwave tower nearby. And what eventually happened was they had some people come down from Virginia Tech and they checked, and what it was, there was whenever the tower was emitting, the fence was becoming electrified.
+And he told him he couldn't find anything. They called him back two or three times. Well, eventually he got to looking around and noticed that there was a microwave tower nearby.
+
+[00:35:36] Art Bell:  
+Mm-hmm.
+
+[00:35:37] Caller 5 (Kevin):  
+And what eventually happened was they had some people come down from Virginia Tech and they checked, and what it was, there was whenever the tower was emitting, the fence was becoming electrified.
 
 [00:35:47] Art Bell:  
 Yes, that's quite common, actually, around broadcast facilities, AM and FM stations. Fences are regularly grounded very carefully to prevent exactly that occurrence because even a commercial AM or FM station could electrify a fence with its radiation. It's pretty common.

@@ -566,13 +566,13 @@ That's not that frequent because the majority of the time people want resolution
 You bet there are.
 
 [01:05:00] Barry Taff:  
-So, but I've had enough success at doing it. In fact, one instance was particularly interesting some years ago. One called me and went out to see if I could be of help to her. And I'm doing my thing, and I said there's nothing wrong with you. Why did you call me? I said there's nothing wrong, and she said, "Oh, no, no, there is," and I said excuse me ma'am but I said I don't feel anything wrong with you so finally I said look you know I don't want to waste your time what's the problem well I've got a pain in the first joint on the left index finger I said that's arthritis I wouldn't even pick that up because it's so minor that's not a that's a
+So, but I've had enough success at doing it. In fact, one instance was particularly interesting some years ago. One called me and went out to see if I could be of help to her. And I'm doing my thing, and I said there's nothing wrong with you. Why did you call me? I said there's nothing wrong, and she said, "Oh, no, no, there is," and I said excuse me ma'am but I said I don't feel anything wrong with you so finally I said look you know I don't want to waste your time what's the problem well I've got a pain in the first joint on the left index finger I said that's arthritis I wouldn't even pick that up because it's so minor that's not a con- that's not a-
 
 [01:05:34] Art Bell:  
-Normal human condition with aging
+A normal human condition with aging.
 
 [01:05:36] Barry Taff:  
-Not a pathology or dysfunction or disease process it's what happens unfortunately when we get older and I said that's why you called and I said it's unfortunate you're having the problem but I said I wouldn't pick that up that's like saying I pick up the fact that we age well of course we age
+Right. It's not a pathology or dysfunction or disease process it's what happens unfortunately when we get older and I said that's why you called and I said it's unfortunate you're having the problem but I said I wouldn't pick that up that's like saying I pick up the fact that we age well of course we age
 
 [01:05:52] Art Bell:  
 All right well then I can easily understand how you've moved into the area of investigation that you did now I really understand it. With regard to ghosts, one of my favorite subjects of all time. I mean, we actually we could discuss ghost telepathy, poltergeists, UFOs, precognition, remote viewing. I'm beginning to get to the point where I'm almost ready to put all of these into the same bag, and that may be too simplistic. But I'm beginning to wonder if there is not some sort of single source that's behind all of this.
@@ -1217,7 +1217,13 @@ Not.
 I think it's going to be. And I'll tell you that I would be surprised that if there are breakthroughs in this area, which is you know problematic at best, but if there were real breakthroughs, that information would probably be withheld or disseminated over a long period of time because it would be very shocking to a lot of people. One way or the other, it's the same thing. Regarding if, let's say, the whole catalog is regarding the UFO phenomena was dumped in you know people's laps. I think it would be extremely destabilizing.
 
 [02:12:11] Art Bell:  
-Destabilize culture. Mm-hmm. I do too.
+Destabilizing, yeah.
+
+[02:12:12] Barry Taff:  
+Our culture.
+
+[02:12:12] Art Bell:  
+Mm-hmm. I do too.
 
 [02:12:14] Barry Taff:  
 People are real content just to move along, live their lives, be happy. You know, have food, have shelter. You know, have friends, have family, experience love and rest and recreation. They don't need their lives disrupted and put into turmoil. And if you start contemplating other worlds that you have no control over.

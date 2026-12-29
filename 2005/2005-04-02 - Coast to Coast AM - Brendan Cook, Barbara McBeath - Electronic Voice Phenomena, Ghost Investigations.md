@@ -36,7 +36,7 @@ Father, yes, Malachi Martin. Actually, yes.
 Correct, correct. And like, I had a question first, and then I also had a well comment first, and a question. The comment was, are there's a lot of stuff going on with the Pope right now, and the guest you guys had last night said that he wasn't going to die. So my question about that comment was, is he in exile now? And then my other question was -
 
 [00:25:28] Art Bell:  
-Is Father Malachi Martin in exile?
+All right. Is Father Malachi Martin in exile?
 
 [00:25:31] Caller 1:  
 No, no, no. The Pope.

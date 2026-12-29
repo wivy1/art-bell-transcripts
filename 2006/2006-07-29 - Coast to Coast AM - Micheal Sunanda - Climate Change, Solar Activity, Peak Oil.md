@@ -1454,10 +1454,10 @@ This sounds an awful lot like sleep paralysis. Right, sleep paralysis. You know,
 But I wasn't sleeping the first time. I mean, I was you know walking to the freezer in the spare room, and the door closed behind me. I remember it was winter time, and I don't know if you know that you know when it's there's a lot of snow outside. There's somewhat light in the room, and I that's why I could see it. And the second time, like I say, I couldn't move, and I did hear about sleep paralysis on your show, and I thought, well, that's what it was. But like I say, the first time I wasn't sleeping, but I and I did see this thing, and I don't know what it was. It was a was an evil spirit. Was it somebody from another planet or something checking me out, programming me? Or you know, I didn't know what it was.
 
 [02:37:40] Art Bell:  
-Okay. Well, of course, I have no way of answering that, nor any secondhand experience that I hear about. One that you would describe, but these things do go on, and it's why a program like this is sustained again and again and again. And even if you're one of the ones who sits out there and scoffs at this kind of thing, what you hear these people describe is not just, for the most part, usually just their opportunity to get on the air and talk for a few minutes. It's because they really did have these experiences. And so again, it's why a program like this is sustained. Wildcard line, you're on the air.
+Okay. Well, of course, I have no way of answering that, nor any secondhand experience that I hear about. One that you would describe, but these things do go on, and it's why a program like this is sustained again and again and again. And even if you're one of the ones who sits out there and scoffs at this kind of thing, what you hear these people describe is not just, for the most part, usually just their opportunity to get on the air and talk for a few minutes. It's because they really did have these experiences. And so again, it's why a program like this is sustained. Wildcard line, you're on the air. Hi.
 
 [02:38:15] Caller 29:  
-Hi. Hey, how you doing, Mr. Bell?
+Hey, how you doing, Mr. Bell?
 
 [02:38:17] Art Bell:  
 Quite well, sir. Where are you?

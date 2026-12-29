@@ -848,7 +848,13 @@ Yucaipa. All right. Turn your radio off.
 All right.
 
 [01:20:13] Art Bell:  
-All right. It's off. All right, good. Go ahead.
+All right.
+
+[01:20:14] Caller 4:  
+It's off.
+
+[01:20:15] Art Bell:  
+All right, good. Go ahead.
 
 [01:20:17] Caller 4:  
 Yes, my question to the doctor is, under hypnosis, did he discover that any persons or agencies who may have influenced his decision to remain silent? Two, have you been ever contacted by the MIB? Thank you.

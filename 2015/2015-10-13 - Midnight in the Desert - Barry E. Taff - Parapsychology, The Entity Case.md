@@ -183,7 +183,7 @@ I can't stop it from happening.
 It may be easy for you. It's not easy for me. I have never looked inside anybody.
 
 [00:23:19] Barry E. Taff:  
-Remember the movie Man of Steel in 2013 came out?
+Remember the movie Man of Steel in 2013 came out in early summer?
 
 [00:23:23] Art Bell:  
 I do, I do, I do.
@@ -629,7 +629,13 @@ Ethnicity, and the last thing we need on Earth right now, amongst all the insani
 If I was in charge of -
 
 [01:22:14] Barry E. Taff:  
-The one that could flip the switch and say make the disclosure, let the whole world know about this, what would you do? Would you risk humanity to bring this to the public, or would you say no, it's too dangerous? Let's keep a lid on it.
+You were the one that could flip the switch and say make the disclosure, let the whole world know about this, what would you do?
+
+[01:22:21] Art Bell:  
+Hmm.
+
+[01:22:22] Barry E. Taff:  
+Would you risk humanity to bring this to the public, or would you say no, it's too dangerous? Let's keep a lid on it.
 
 [01:22:30] Art Bell:  
 Well, you're probably not going to like my answer. I think that I would say it is too dangerous. Let's keep a lid on it.

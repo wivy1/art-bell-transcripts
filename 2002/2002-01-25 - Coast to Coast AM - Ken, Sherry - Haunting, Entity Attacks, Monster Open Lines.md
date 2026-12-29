@@ -3158,10 +3158,10 @@ Actually, thank goodness, no. Except for one thing that is very interesting, I'l
 Having said that,
 
 [02:45:14] Caller 17 (Bill):  
-Having said that, sometime the 1970s, roughly between 1970 and 1980, I can't pin it down any easier than that. When I was living at my parents' house at that time, I was in my 20s, between age 20 and 30 at the time. In my parents' in my room upstairs, upstairs in my parents' house, still in the same city, West Hartford, Connecticut, there was one time. This has to do with a pool of water. I'm going to explain a pool of water about a diameter of a yard, three feet, three foot yard circle of water that inexplicably was on the floor in my bedroom. Now it had been raining outside. Yes, it had been raining, but the windows were closed. I remember there's no opening on the roof, and this is right in the center of the floor of my room, not near the window, so it wasn't like the rain somehow seeped through an open window. The I remember the windows were closed. So how, Bill,
+Having said that, sometime the 1970s, roughly between 1970 and 1980, I can't pin it down any easier than that. When I was living at my parents' house at that time, I was in my 20s, between age 20 and 30 at the time. In my parents' in my room upstairs, upstairs in my parents' house, still in the same city, West Hartford, Connecticut, there was one time. This has to do with a pool of water. I'm going to explain a pool of water about a diameter of a yard, three feet, three foot yard circle of water that inexplicably was on the floor in my bedroom. Now it had been raining outside. Yes, it had been raining, but the windows were closed. I remember there's no opening on the roof, and this is right in the center of the floor of my room, not near the window, so it wasn't like the rain somehow seeped through an open window. I remember the windows were closed.
 
-[02:46:02] Art Bell:  
-Did it get there?
+[02:46:01] Art Bell:  
+So how, Bill, did it get there?
 
 [02:46:03] Caller 17 (Bill):  
 Yes, how did like a you know a large circle of water about three foot, say like a big pool of water? My mother said to me, "Did you urinate on the floor?" Of course not, Mom. No, I did not. Believe me, I did not urinate do that on the floor. She she was inexplicable. She went and she got some mops and dried it up, and I was just wondering how the heck did a big pool of water get on the floor? Now that's the only thing in my whole life that is inexplicable to me that I can't explain. I don't know how it happened. Now does that mean a ghost? Would you say or a monster or ghost or something or how would you how would

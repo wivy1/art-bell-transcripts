@@ -731,7 +731,7 @@ Oh, I like the Bible.
 Do you?
 
 [01:24:35] Dannion Brinkley:  
-Yeah, it's [unclear: fun]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if you voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual nature.
+Yeah, it's fun. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if you voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual nature.
 
 [01:25:30] Art Bell:  
 All right, caller, thank you. You pose...
@@ -794,7 +794,7 @@ On the air, you are. Yes, turn your radio off.
 Call the Wild Card lines, area 702-727-1295.
 
 [01:28:19] Art Bell:  
-Well, we've got to do that. The one thing we can't do is give last names on the air, so...
+Well, we've got to do that. The one thing we can't do is give last names on the air, so your name-
 
 [01:28:23] Caller 2 (Paul):  
 [unclear: I didn't] give my last name.

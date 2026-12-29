@@ -1548,10 +1548,10 @@ There you have it, Karen.
 Thank you.
 
 [02:18:47] Art Bell:  
-You're very welcome. Take care. First-time caller line, you're on the air with Professor Brian Greene.
+You're very welcome. Take care. First-time caller line, you're on the air with Professor Brian Greene. Hi.
 
 [02:18:53] Caller 10 (Christopher):  
-Hi. Hi, this is Christopher in Miami. Is it me?
+Hi, this is Christopher in Miami. Is it me?
 
 [02:18:56] Art Bell:  
 Ah, it is you.

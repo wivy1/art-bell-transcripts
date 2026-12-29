@@ -1540,7 +1540,13 @@ Well, maybe, maybe not. So, given the political context that we've got,
 Yes.
 
 [01:40:47] Marcus Allen:  
-Given that Russia had continually achieved space firsts-they'd been first to the moon, they'd been first to Mars, been first to Venus, first with a man in space, first with a woman, first with a dog, first with actually everything.
+Given that Russia had continually achieved space firsts-they'd been first to the moon, they'd been first to Mars, been first to Venus, first with a man in space, first with a woman, first with a dog, first with-
+
+[01:41:00] Art Bell:  
+Yep.
+
+[01:41:00] Marcus Allen:  
+First with actually everything.
 
 [01:41:01] Art Bell:  
 Yeah.

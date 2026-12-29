@@ -95,20 +95,32 @@ Right, but this is a local Phoenix problem. It's a broken pipeline. But anyway, 
 [00:28:35] Art Bell:  
 Okay, well, I don't know that I can make that case, or that that anybody can. I appreciate your attempt, but I don't see the connection, frankly, at all. However, that is not to say that I don't see conspiracies in the energy field because I do. They will raise the price of gasoline just for any cause at all, sometimes no cause whatsoever. They'll just raise the price of gas. If a holiday is coming, it's automatic. They raise the price of gas. If they get up in the morning on the wrong side of the bed, they raise the price of gas, and we are at their mercy. Everybody always talks about let's boycott them. How are you going to do that? You got to get to work, right? You might cut out a little excess driving in order to put a little pressure on, but that's all it's going to be is a little bit of pressure. Bottom line, you still have to get work, right? First-time caller line, you're on the air. Cheerio.
 
+[00:29:26] Caller 2:  
+Hello.
+
+[00:29:27] Art Bell:  
+Hi.
+
 [00:29:29] Caller 2:  
-Hello. Hi. I was going to talk to you about the plane that went down in Pennsylvania after the nine and eleven attacks, or during the 9/11 attacks.
+I was going to talk to you about the plane that went down in Pennsylvania after the nine and eleven attacks, or during the 9/11 attacks.
 
-[00:29:38] Art Bell:  
-The plane that went down there, yes,
+[00:29:35] Art Bell:  
+About the plane that went down there, yes, uh-huh.
 
-[00:29:40] Caller 2:  
-Huh. Yeah.
+[00:29:38] Caller 2:  
+Yeah.
 
 [00:29:41] Art Bell:  
 The one where the passengers took it down, right?
 
-[00:29:43] Caller 2:  
-That's correct. Yeah. You had. I remember before you retired, you had talked about how the plane had two debris fields, and it wasn't talked about much in the media.
+[00:29:41] Caller 2:  
+That's correct.
+
+[00:29:41] Art Bell:  
+Yeah.
+
+[00:29:42] Caller 2:  
+You had- I remember before you retired, you had talked about how the plane had two debris fields, and it wasn't talked about much in the media.
 
 [00:29:54] Art Bell:  
 Yes.

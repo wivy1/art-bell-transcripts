@@ -989,7 +989,7 @@ You know, those were beliefs that were in vogue. People believed them wholeheart
 Right, but they didn't know that.
 
 [00:59:11] Alan Mesher:  
-Yeah, they didn't know that, and exactly that's the point. Now, people that don't believe that there are consequences for actions, and if you do harm, harm will eventually come back to you, they don't know that. But it doesn't negate the fact that it isn't true. And just because they don't believe it, doesn't mean that those consequences will not come back eventually to haunt.
+Yeah, they didn't know that, and exactly that's the point. Now, people that don't believe that there are consequences for actions, and if you do harm, harm will eventually come back to you, they don't know that. But it doesn't negate the fact that it isn't true. And just because they don't believe it, doesn't mean that those consequences will not come back eventually to haunt their life.
 
 [00:59:32] Art Bell:  
 Well, then convince me that there is either an afterlife or a heaven or a hell.

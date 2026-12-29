@@ -536,7 +536,13 @@ Actually, they gave me extra summers. Let me explain how that was done, and this
 All right, I would like to ask about your trip back to Arizona. You said back to the dinosaurs. I mean, really, what was Arizona like then?
 
 [01:15:27] Andrew D. Basiago:  
-Well, I first did a jump via the chronovisor array that was at the General Manufacturing Company facility in Convent Station. Two boys had come into the lab on their Stingray bicycles, two of my same-age peers, on their Stingrays, so that they moved the chronovisor into what was becoming the building that was undergoing historical renovation to become the Morristown Performing Arts Center, beautiful theater there in historical Morristown, which also happened to be my place of birth, beautiful colonial era city, and my second chronovisor probe was from that chronovisor, and it was to a hot red earth humid Arizona environment. In what we later learned from Jack Pruitt, who was running us through the chronovisor probes, was in a hundred million BC, and what I experienced is standing on the stage there in Morristown. We had a couple warnings, then the hologram was turned on, and I suddenly found myself standing on a red earth ridge, sort of a kind of the kind of soil that we find around Sedona, Arizona. Very beautiful rust red environment,
+Well, I first did a jump via the chronovisor array that was at the General Manufacturing Company facility in Convent Station. Two boys had come into the lab on their Stingray bicycles, two of my same-age peers, on their Stingrays, so that they moved the chronovisor into what was becoming the building that was undergoing historical renovation to become the Morristown Performing Arts Center, beautiful theater there in historical Morristown, which also happened to be my place of birth, beautiful colonial era city, and my second chronovisor probe was from that chronovisor, and it was to a hot red earth humid Arizona environment. In what we later learned from Jack Pruitt, who was running us through the chronovisor probes, was in a hundred million BC, and what I experienced is standing on the stage there in Morristown. We had a couple warnings, then the hologram was turned on,
+
+[01:16:30] Art Bell:  
+Yes.
+
+[01:16:30] Andrew D. Basiago:  
+and I suddenly found myself standing on a red earth ridge, sort of a kind of the kind of soil that we find around Sedona, Arizona. Very beautiful rust red environment,
 
 [01:16:43] Art Bell:  
 Right,
@@ -986,7 +992,13 @@ Andy, if timelines, if you can have multiple timelines in the past, it sort of s
 Well, time travel definitely upturns the notions and understandings we have from early infancy about causality. This is actually a very brilliant question. Essentially, when you time travel to the past and intervene in a past event, you are providing the what you basically propagate is the effect before the cause. I mean, I was in 1863, appearing in that photograph before I went there, so the effect precedes the cause during retrocausation by going back to the past. The same, just syllogistically, the same applies to the future. So, in fact, time travel disrupts and overturns our conventional abiding notions of causality. This is why I've spent I don't know, hundred thousand words, a million words on Facebook explaining the fact that when you go back to the past, you can't change the event that occurred because you were visiting the original event and you were part of it. But if you were traveling from the future, you that you were creating the cause before the effect, the effect rather before the cause was offered, which you only offer in the future when you go back in time travel and affect the past. It's not something that people can readily grasp because after object permanence and infancy, we then start to understand causality. We know if we cry, then our mother's going to show up at our crib, and that you know B follows A, and that's the way the universe works. But the problem is that time travel upsets our notions of causality. I think, in terms of the other question, I think that you are implicitly asking, which is something about the phenomenology of reality. It really goes back to the Einstein-Heisenberg dilemma. Einstein believed that the world exists because we perceive it, whereas Heisenberg insisted that the world exists and we perceive it. I don't think that that tautology has really been resolved, but I kind of lean towards Heisenberg because I think even if I don't think about some aspect of the world, it has an a priori existence, and that's why I can sometimes perceive what's in the world, like what the Eiffel Tower looks like, or any kind of data point like that.
 
 [02:07:53] Art Bell:  
-All right, Mark. Thank you. Right, thank you very much for the call, and take care of yourself there in Switzerland. Let's go to I don't know Bloomington, Illinois on the phone.
+All right, Mark.
+
+[02:07:55] Caller 7 (Mark):  
+Thank you.
+
+[02:07:56] Art Bell:  
+Right, thank you very much for the call, and take care of yourself there in Switzerland. Let's go to I don't know Bloomington, Illinois on the phone.
 
 [02:08:05] Caller 8 (George):  
 Yeah. Hi, Art. My name is George.
@@ -995,7 +1007,13 @@ Yeah. Hi, Art. My name is George.
 Hey, George.
 
 [02:08:10] Caller 8 (George):  
-And it's been a pleasure listening to you guys speak about this, this evening, and I would like to ask Andrew a question there about his time travels into the future. As far as when you traveled into the future, were you able to make any note of any kind of major medical advancements that might have taken place that have not yet taken place, such as maybe a cures for say blindness or you know?
+And it's been a pleasure listening to you guys speak about this, this evening, and I would like to ask Andrew a question there about his time travels into the future.
+
+[02:08:20] Art Bell:  
+Go ahead.
+
+[02:08:24] Caller 8 (George):  
+As far as when you traveled into the future, were you able to make any note of any kind of major medical advancements that might have taken place that have not yet taken place, such as maybe a cures for say blindness or you know?
 
 [02:08:44] Art Bell:  
 Really, a good question. Really, a good question. What about it, Andrew?

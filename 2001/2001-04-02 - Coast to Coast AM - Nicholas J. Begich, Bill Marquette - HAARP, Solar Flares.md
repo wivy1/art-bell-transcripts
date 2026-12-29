@@ -776,7 +776,13 @@ Holy mackerel!
 So yeah, that's happening as we're talking about weather. We're having a problem.
 
 [01:48:39] Art Bell:  
-You might have mentioned it. Oh my! All right, First-Time Caller line. You're on the air with Dr. Begich. Hello, hello, hi,
+You might have mentioned it. Oh my! All right, First-Time Caller line. You're on the air with Dr. Begich. Hello.
+
+[01:48:45] Caller 1 (Mark):  
+Hello.
+
+[01:48:46] Art Bell:  
+Hi.
 
 [01:48:46] Caller 1 (Mark):  
 Hi. This is Mark from Montreal, phoning.
@@ -1580,10 +1586,16 @@ Gotcha.
 They're not of Hong Kong origin. They're you know they are they're people who are born in the mainland.
 
 [02:33:52] Art Bell:  
-Well, I fully understand, but we have 24 airmen right now that are as you know. So, all right, listen. Thank you very, very much, and call again.
+Well, I fully understand, but we have 24 airmen right now that are-
+
+[02:33:56] Caller 11 (Ben):  
+Yes.
+
+[02:33:56] Art Bell:  
+Yeah, as you know. So, all right, listen. Thank you very, very much, and call again.
 
 [02:34:02] Caller 11 (Ben):  
-I will. All right.
+I will, Art. Bye.
 
 [02:34:02] Art Bell:  
 All right. Take care. All the way from Hong Kong, China. We'll be right back. Well, all right. Let's once again give out that international number. We just snagged Hong Kong, so give it a shot. You've got to learn how to do it. Our website will give you some information, or you can ask the AT&T operator. The 800 toll-free line from anywhere in the world is 800-893-0903, 800-893-0903. Wildcard line. You're on the air. Hi.

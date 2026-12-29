@@ -386,7 +386,13 @@ And immediately begins its return.
 In the case of Comet Hale-Bopp, 4,200 years, I believe.
 
 [00:56:27] Robert Morning Sky:  
-That's correct. The older brother, when he begins his return from his journey, it is said that there would be a bright star that would appear in the skies above Earth, and this would be a signal, a signal that the older brother is about to make his return. This first bright star that appears over the Earth, that appears in the skies, is in this prophecy. It is the first sign. It is the first signpost. And here is something that I don't think a lot of people know. I do not violate a tradition. I am not in any way breaking any promises that I made as I was growing up. One of the aspects of prophecy, and this generally holds true in Native America as a whole. It does not always, but generally, if a sign is the opening sign, if it is the first of a prophet, excuse me, prophetic sign, this sign always appears in pairs. It always appears as twins. So, in other words, if this bright star were going to appear, it would appear as a double. There would be two, and essentially, what that means, I've interpreted, and I did years ago. What we would see is that one comet would appear, and sometime later, in almost the same spot, almost the same size, almost the same data behind it, would appear sometime later.
+That's correct. The older brother, when he begins his return from his journey, it is said that there would be a bright star that would appear in the skies above Earth, and this would be a signal, a signal that the older brother is about to make his return.
+
+[00:56:50] Art Bell:  
+Mm-hmm.
+
+[00:56:51] Robert Morning Sky:  
+This first bright star that appears over the Earth, that appears in the skies, is in this prophecy. It is the first sign. It is the first signpost. And here is something that I don't think a lot of people know. I do not violate a tradition. I am not in any way breaking any promises that I made as I was growing up. One of the aspects of prophecy, and this generally holds true in Native America as a whole. It does not always, but generally, if a sign is the opening sign, if it is the first of a prophet, excuse me, prophetic sign, this sign always appears in pairs. It always appears as twins. So, in other words, if this bright star were going to appear, it would appear as a double. There would be two, and essentially, what that means, I've interpreted, and I did years ago. What we would see is that one comet would appear, and sometime later, in almost the same spot, almost the same size, almost the same data behind it, would appear sometime later.
 
 [00:58:06] Art Bell:  
 So you're not surprised, then? You weren't surprised, I guess, or maybe you were when you heard. God, I must tell you, out here in our desert, I looked up the other night. This was before the sun was even down, and here was Hale-Bopp blazing away in the west, northwest sky. Clearly, with a white and a blue tail.
@@ -1996,10 +2002,16 @@ Well, I can only assume you asked that question because you heard me come back a
 I think so. Yes.
 
 [02:49:57] Art Bell:  
-So sure. The Antichrist? Maybe. Sure. I yeah. I mean, what he look what Morning Sky described sounded to me kind of like the walking dude. So, I was being a little flippant, but not really. It fits. And
+So sure. The Antichrist? Maybe. Sure. I yeah. I mean, what he look what Morning Sky described sounded to me kind of like the walking dude. So, I was being a little flippant, but not really.
+
+[02:50:15] Caller 24 (Steve):  
+Mm-hmm.
+
+[02:50:16] Art Bell:  
+It fits.
 
 [02:50:19] Caller 24 (Steve):  
-I was also asking if the man from the west would come off like like a prop that maybe like in the The Omen movies, you know, like Damien.
+And I was also asking if the man from the west would come off like like a prop that maybe like in the The Omen movies, you know, like Damien.
 
 [02:50:28] Art Bell:  
 Yes.

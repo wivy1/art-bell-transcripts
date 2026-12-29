@@ -671,7 +671,7 @@ It must, Art. We've had just in the past couple of weeks one of the strangest hu
 Yeah, that's where it is now.
 
 [01:21:21] Whitley Strieber:  
-Where it is now, and we've subsequently we've been having sunspots, big sunspots, and even an X-class solar flare during the solar minimum, which is quite unusual. Just a few weeks ago, and we so we're not really having a solar minimum. And some people who study the interior of the Sun and the way the interior of the sun rotates, have concluded that we are going to see the biggest solar max, and ironically coming, guess when in 2011 and 2012, maybe in history, and you know that I mean that gets us into a whole other and utterly fascinating area of the relationship between 2012 and all of these changes, because how can it be that the Maya called it the way they have, and it's clear that they that whether it was luck or just or what it was exactly, we are going to be in an extraordinarily unusual and chaotic situation in 2012. There's no.
+Where it is now, and we've subsequently we've been having sunspots, big sunspots, and even an X-class solar flare during the solar minimum, which is quite unusual. Just a few weeks ago, and we so we're not really having a solar minimum. And some people who study the interior of the Sun and the way the interior of the sun rotates, have concluded that we are going to see the biggest solar max, and ironically coming, guess when in 2011 and 2012, maybe in history, and you know that I mean that gets us into a whole other and utterly fascinating area of the relationship between 2012 and all of these changes, because how can it be that the Maya called it the way they have, and it's clear that they that whether it was luck or just or what it was exactly, we are going to be in an extraordinarily unusual and chaotic situation in 2012. There's no question about it.
 
 [01:22:32] Art Bell:  
 I've always wondered, Whitley, whether the Maya actually knew that this was going to happen, or whether the guy who was making calendars just got sick of it.
@@ -755,7 +755,7 @@ Anyway, at those temperatures, the human body becomes unable to. A normal human 
 Right,
 
 [01:29:31] Whitley Strieber:  
-And that we've come close to that a couple of times in India, closer than we actually have in the United States. So, but it could happen anywhere. It could happen. It could happen. It could happen where you are. Actually, I mean,
+And that we've come close to that a couple of times in India, closer than we actually have in the United States. So, but it could happen anywhere. It could happen. It could happen. It could happen where you are, actually. I mean, it certainly could.
 
 [01:29:46] Art Bell:  
 That's what I meant.

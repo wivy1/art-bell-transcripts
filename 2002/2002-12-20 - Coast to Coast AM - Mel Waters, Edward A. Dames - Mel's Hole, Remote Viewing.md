@@ -2563,13 +2563,19 @@ Yeah, exactly.
 We're stabbing it with our steak knife.
 
 [02:36:58] Art Bell:  
-Wildcard line. You're on the air with Major Ed Dames. Good morning.
+Wildcard line. You're on the air with Major Ed Dames. Good morning. Hello.
 
-[02:37:03] Caller 9:  
-Hello. Hello.
+[02:37:04] Caller 9:  
+Hello.
+
+[02:37:04] Art Bell:  
+Yes, hello.
+
+[02:37:05] Caller 9:  
+Hi, Art.
 
 [02:37:05] Art Bell:  
-Yes, hello. Yes, sir. Go ahead.
+Yes, sir. Go ahead.
 
 [02:37:06] Caller 9:  
 I would like Ed to answer a question you asked early in the evening of when he talked about March 2003.

@@ -443,10 +443,10 @@ In other words, I'm asking whether your company can be proactive in preventing s
 We would prosecute a mission like that the same way that we did in the military. We would look for a an Achilles heel in a defense system, an opening similar to a radar hole or something like that. For instance, I've already talked about the idea that perhaps this so-called zone, this defensive zone, this air defense interrogation zone, has boundaries, and we could perhaps land a lander on the outskirts of those boundaries and go overland into the area and observe it from the ground. Perhaps these objects, I'm speculating now, only react to inbound vehicles coming in from space. There is already some evidence that leads us to believe that might be true, although we're not certain. That's the kind of thing we would investigate before putting a report out to an agency that was responsible for building something to those technical characteristics parameters.
 
 [00:40:19] Art Bell:  
-All right, let's go to the phones. We promised the audience we would. I know they've got a million questions. West of the Rockies, you're on the air with Major Ed Dames.
+All right, let's go to the phones. We promised the audience we would. I know they've got a million questions. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [00:40:27] Caller 1 (Scott):  
-Hi. Hi. This is Scott from Graham, Washington.
+Hi. This is Scott from Graham, Washington.
 
 [00:40:30] Art Bell:  
 Yes, Scott.
@@ -473,10 +473,7 @@ Oh yes. Oh, of course.
 The Hanta virus. There was another problem that that aggravated the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I was on the phone with the Center for Disease Control and other agencies, but not quickly enough.
 
 [00:42:55] Art Bell:  
-All right, Wildcard Line, you're on the air with Major Ed Dames.
-
-[00:42:59] Art Bell:  
-Hi.
+All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.
 
 [00:42:59] Caller 2 (Rick):  
 Hi.
@@ -632,10 +629,10 @@ All right, Major. The Russians really are enamored of the sort of thing that you
 It privatized and it died. The healing arts in Russia are evolving, but the ESP and paranormal and remote viewing types of techniques are falling behind.
 
 [00:51:33] Art Bell:  
-Interesting. West of the Rockies, you're on the air with Major Ed Dames.
+Interesting. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [00:51:37] Caller 4 (Susan):  
-Hi. Hi, Mr. Bell. This is Susan from Yakima.
+Hi, Mr. Bell. This is Susan from Yakima.
 
 [00:51:40] Art Bell:  
 Hi, Susan.
@@ -740,10 +737,7 @@ It's the end of privacy.
 It is the end of secrets.
 
 [01:02:23] Art Bell:  
-First-time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
-
-[01:02:36] Art Bell:  
-Hi.
+First-time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [01:02:37] Caller 6 (Mike):  
 Hello.
@@ -902,10 +896,7 @@ I was just thinking about this, Major. About 100 years ago, they would have burn
 I've been burned pretty badly.
 
 [01:15:25] Art Bell:  
-But they would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First-time caller line, you're on the air with Major Ed Dames.
-
-[01:15:48] Art Bell:  
-Hi.
+But they would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [01:15:48] Caller 8:  
 Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And what is the difference between scientific remote viewing and technical remote viewing?
@@ -1568,10 +1559,7 @@ Arrogant.
 Arrogant, they do. They would not. They're just not going to believe anything other than what they want to believe. And I think they're going to need to lose a few more spacecraft before they would hat in hand come to anyone for outside assistance outside of NASA.
 
 [02:05:32] Art Bell:  
-That is fascinating. East of the Rockies, you're on the air with Major Ed Dames.
-
-[02:05:36] Art Bell:  
-Hi.
+That is fascinating. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:05:36] Caller 16 (Wanda):  
 Hi, this is Wanda, and I'd like to know. I have two questions.
@@ -1694,10 +1682,10 @@ Okay.
 This is the CBC Radio Network.
 
 [02:12:53] Art Bell:  
-All right, back to the lines on the first-time caller line. You're on the air with Major Ed Dames.
+All right, back to the lines on the first-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:12:59] Caller 17:  
-Hi. Hello. Hi, Art. I love your show.
+Hello. Hi, Art. I love your show.
 
 [02:13:01] Art Bell:  
 Thank you. Where are you?

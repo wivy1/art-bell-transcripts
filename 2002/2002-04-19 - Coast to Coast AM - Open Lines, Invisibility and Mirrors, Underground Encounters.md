@@ -2245,7 +2245,13 @@ Well, a stranger on the street, you, you. Well, yeah, you're right.
 Yeah.
 
 [02:21:10] Art Bell:  
-About same thing, isn't it? Yeah. You get a stranger in the mirror, and you really don't know what you've got on your hands.
+About same thing, isn't it?
+
+[02:21:11] Caller 26:  
+Yeah.
+
+[02:21:12] Art Bell:  
+You get a stranger in the mirror, and you really don't know what you've got on your hands.
 
 [02:21:15] Caller 26:  
 Right, but you know, I've only did that once, and where I called and someone volunteered and told me their name, and I told them, you know, to take care of this problem for me, but not to hurt anyone.
@@ -2628,16 +2634,22 @@ May. Oh, you had a pretty good. I heard there was quite a bit of action going on
 Yeah, it was really beautiful, actually. Lit up the whole sky.
 
 [02:39:45] Art Bell:  
-Huh. But
+Uh-huh.
 
-[02:39:45] Caller 29 (Jenny):  
-I'm calling about the invisible guy at the presidential inauguration. Oh yes. I work at a film archive.
+[02:39:47] Caller 29 (Jenny):  
+But I'm calling about the invisible guy at the presidential inauguration.
+
+[02:39:51] Art Bell:  
+Oh yes.
+
+[02:39:52] Caller 29 (Jenny):  
+I work at a film archive.
 
 [02:39:54] Art Bell:  
-Oh,
+Oh, you do?
 
-[02:39:54] Caller 29 (Jenny):  
-You do. Yeah. And I was going to volunteer to watch it.
+[02:39:55] Caller 29 (Jenny):  
+Yeah. And I was going to volunteer to watch it.
 
 [02:39:58] Art Bell:  
 Can you get hold of that footage?

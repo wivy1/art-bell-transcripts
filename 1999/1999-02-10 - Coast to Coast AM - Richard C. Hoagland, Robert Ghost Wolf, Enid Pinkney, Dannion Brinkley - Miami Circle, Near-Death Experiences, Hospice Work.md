@@ -838,7 +838,13 @@ Yeah, but I. When next time you get to a computer, what she said is up on my web
 Well, I mean,
 
 [00:55:34] Art Bell:  
-Give me a couple of thoughts here. Why do you, the worst, go to the best place, and why does the best go to the worst place? I'd like that one answered.
+Give me a couple of thoughts here. Why do you, the worst, go to the best place, and why does the best go to the worst place?
+
+[00:55:43] Dannion Brinkley:  
+Well-
+
+[00:55:43] Art Bell:  
+I'd like that one answered.
 
 [00:55:45] Dannion Brinkley:  
 But see, there's a lot to do with the spiritual nature, Art. That person that's riding that bicycle could be a great master. I mean, I've learned to live and accept so many things that I never would have to think before, and that because of the incident and where she went and the sense of what was going on, I don't know what the sermon was about that Sunday. I don't know, you know, because I've been researching near-death experiences now for 23 years, and a lot, a lot of situations that you find yourself in, and as you're describing the event, you know, you do you look before, you look after, you see what's on that person's mind, because the mind is a powerful, powerful thing. I don't know what the sermon was about or what she was at the social. What was the conversation there? So there could be a trigger mechanism planted in her thought as she moved to that dimension that she got to see and understand that place as it existed. I mean, I don't really understand a lot of that stuff because I've had, I've talked to people who had some of the scariest stuff in the world happen to them. You know, I'm always interested in those, and that's roughly 3 or 4%.
@@ -2130,10 +2136,10 @@ Well, I know this. I know that a disproportionate number of astronauts have ende
 I can understand.
 
 [02:30:53] Art Bell:  
-He was an astronaut. He is an astronaut. You're never not an astronaut, I guess. Yeah.
+He was an astronaut. He is an astronaut. You're never not an astronaut, I guess.
 
 [02:30:57] Dannion Brinkley:  
-I can understand.
+Yeah, I can understand.
 
 [02:30:58] Art Bell:  
 But the guy had lost it completely, social basket case, and that's not all that unusual. A whole lot of our astronauts must know something we don't, and it must be eating them alive.

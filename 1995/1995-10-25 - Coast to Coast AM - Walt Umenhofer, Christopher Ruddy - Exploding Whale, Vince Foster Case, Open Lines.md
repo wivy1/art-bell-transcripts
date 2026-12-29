@@ -2073,7 +2073,7 @@ Is it Art Bell?
 Yes.
 
 [02:30:03] Caller 23 (Elwood):  
-Yes, this is Elwood from KTA, Country up in Spokane.
+Yes, this is Elwood from KGA Country up in Spokane.
 
 [02:30:08] Art Bell:  
 Spokane, okay. Get close to your phone and yell at us.

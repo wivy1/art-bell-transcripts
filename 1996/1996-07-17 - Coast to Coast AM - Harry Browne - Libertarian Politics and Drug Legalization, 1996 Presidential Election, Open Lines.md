@@ -655,7 +655,13 @@ Yes.
 Yeah, I was wondering if have you talked to Mr. Hamblin?
 
 [01:35:58] Harry Browne:  
-Ken Hamblin. Yes, sir. Yes, I was on his show once for just about 20 minutes.
+Ken Hamblin?
+
+[01:35:59] Caller 2 (Mr. White):  
+Yes, sir.
+
+[01:36:00] Harry Browne:  
+Yes, I was on his show once for just about 20 minutes.
 
 [01:36:03] Caller 2 (Mr. White):  
 I think you should get on his show again. I think that'll do you great justice.
@@ -882,14 +888,26 @@ Absolutely, the idea of making employers war of agents of the state, to check pe
 [01:59:28] Art Bell:  
 All right, east of the Rockies, you're on the air with Harry Browne. Where are you, please?
 
-[01:59:33] Caller 8:  
-KSD, St. Louis.
+[01:59:33] Caller 8 (Jim):  
+This is KSD, St. Louis.
 
 [01:59:35] Art Bell:  
-St. Louis. Yes, sir.
+St. Louis.
 
-[01:59:36] Caller 8:  
-Would you ask your guest, please? I keep saying government doesn't work. He's kind of laid off the judicial aspect of it. Right. What about tort reform? You didn't hit that hot button.
+[01:59:35] Caller 8 (Jim):  
+Jim.
+
+[01:59:36] Art Bell:  
+Yes, sir.
+
+[01:59:37] Caller 8 (Jim):  
+Would you ask your guest, please? He keeps saying government doesn't work. He's kind of laid off the judicial aspect of it.
+
+[01:59:45] Art Bell:  
+All right.
+
+[01:59:45] Caller 8 (Jim):  
+What about tort reform? You didn't hit that hot button.
 
 [01:59:47] Art Bell:  
 All right. All right. Let's hit it. Yes, the judicial branch, Harry. What would you do there?
@@ -1356,7 +1374,13 @@ Well, maybe maybe you should do that. First-time caller line, you're on the air 
 Hi there, Harry. I disagree with you on the issues. By the way, I mean you have a lot of good points, but I disagree with you on the issues as far as auctioning off land and whatnot that the federal government has. That's not the way to reduce debt. We need to do away with the Federal Reserve, and right there we would eliminate most of our federal national deficit. Right there, I believe. How would we do that?
 
 [02:48:56] Harry Browne:  
-Well, it may be that somebody has given you some bad information. The Federal Reserve owns a little of our federal debt, but it owns a very small part of it. Most of it is owned by individuals who buy government bonds through mutual funds and various other kinds of retirement accounts that own government bonds. Some foreigners own government bonds, but the great bulk of it is owned by the American public. Might as well face up to it. It's a real debt. Yes, it is a real debt. That's an ideal way of putting it, and it is going to have to be paid off by getting rid of government assets, either that or raising taxes. And of course, that has never worked in the past, and it's not going to work in the future. The only way we're going to do it is to get the government to divest itself of all these properties that it owns. You know, it's an amazing thing. You remember a few years ago the big deal about how they finally closed all these military bases. Oh yes, a great bipartisan accomplishment of the government. The government still owns those military bases. It still costs money in the federal budget to operate them, and it's still a drain on the taxpayers. It's just a different kind of a drain. Can you imagine how much money you could get for Presidio today if you sold that off at auction? Probably in the billions of dollars, because it is a fantastic piece of property in San Francisco that the federal government owns.
+Well, it may be that somebody has given you some bad information. The Federal Reserve owns a little of our federal debt, but it owns a very small part of it. Most of it is owned by individuals who buy government bonds through mutual funds and various other kinds of retirement accounts that own government bonds. Some foreigners own government bonds, but the great bulk of it is owned by the American public. Might as well face up to it. It's a real debt. Yes, it is a real debt. That's an ideal way of putting it, and it is going to have to be paid off by getting rid of government assets, either that or raising taxes. And of course, that has never worked in the past, and it's not going to work in the future. The only way we're going to do it is to get the government to divest itself of all these properties that it owns. You know, it's an amazing thing. You remember a few years ago the big deal about how they finally closed all these military bases. Oh yes, a great bipartisan accomplishment of the government. The government still owns those military bases. It still costs money in the federal budget to operate them, and it's still a drain on the taxpayers. It's just a different kind of a drain. Can you imagine how much money you could get for Presidio today if you sold that off at auction? Probably in the billions of dollars, because it is a fantastic piece of property in San Francisco.
+
+[02:50:14] Art Bell:  
+Certainly is.
+
+[02:50:15] Harry Browne:  
+That the federal government owns.
 
 [02:50:16] Art Bell:  
 Yes. All right, Harry. East of the Rockies, you're on the air with Harry Browne. Hello.

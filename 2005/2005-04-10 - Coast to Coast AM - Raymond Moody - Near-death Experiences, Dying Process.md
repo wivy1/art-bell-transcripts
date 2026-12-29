@@ -812,7 +812,13 @@ They couldn't get me through the kitchen. And I go, "What?" And says, "All I rem
 Right.
 
 [01:38:46] Tom:  
-This was a completely unrelated event. I said, Wayne, what happened to this lady at the at this arrest at the restaurant a year ago? And he goes, Oh, we couldn't get her through the kitchen, the hallways in the kitchen, through the winding corridors, through those tables, you couldn't get the stretcher through the kitchen, and they jammed their stretcher in the kitchen. They couldn't get her out through the kitchen.
+This was a completely unrelated event. I said, Wayne, what happened to this lady at the at this arrest at the restaurant a year ago? And he goes, Oh, we couldn't get her through the kitchen, the hallways in the kitchen, through the winding corridors, through those tables, you couldn't get the stretcher through the kitchen,
+
+[01:39:05] Art Bell:  
+No.
+
+[01:39:05] Tom:  
+and they jammed their stretcher in the kitchen. They couldn't get her out through the kitchen.
 
 [01:39:10] Art Bell:  
 No way she could have known that.

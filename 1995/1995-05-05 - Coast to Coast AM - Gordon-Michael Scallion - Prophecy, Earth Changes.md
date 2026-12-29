@@ -62,7 +62,13 @@ Correct. So I was quite surprised, and it was very clear. And in fact, in a coup
 Oh, now that'll be fun, and there'll be a lot of people looking forward to that. All right, Gordon, I'm not sure where we begin, but I guess at the beginning there are a lot of new radio stations out there. They don't know who you are and why you can do what you can do. So I guess in the way you want to lay it out, how in the world did all of this happen to you? I mean, how did it come to the point where you could begin to see things, visions? Begin at the beginning.
 
 [00:02:02] Gordon-Michael Scallion:  
-The beginning was 1979. I was living in Florida, and at the time I was living on a 30-foot sailing sloop, and my vocation vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as perfect as you can get it.
+The beginning was 1979. I was living in Florida, and at the time I was living on a 30-foot sailing sloop, and my vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and-
+
+[00:02:22] Art Bell:  
+Right.
+
+[00:02:23] Gordon-Michael Scallion:  
+acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as perfect as you can get it.
 
 [00:02:36] Art Bell:  
 It does sound nice.
@@ -1057,7 +1063,13 @@ Yes, it's right down here.
 Yeah, the- I do not see civil war based on a revolt or the Constitution. That hasn't been part of my vision. I have, however, seen the United States completely changing its political structure and becoming a series of colonies. This is a real old prophecy of mine, going back to the early '90s. But-
 
 [01:38:43] Art Bell:  
-Would this follow the major Earth changes we've just covered? So, in other words, we would form as colonies again, literally.
+Would this follow the major Earth changes we've just covered?
+
+[01:38:46] Gordon-Michael Scallion:  
+Yeah. Yeah.
+
+[01:38:47] Art Bell:  
+So, in other words, we would form as, as colonies again, literally.
 
 [01:38:50] Gordon-Michael Scallion:  
 It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and it's going to force states to pull their resources together, and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-

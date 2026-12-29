@@ -1377,10 +1377,10 @@ More than Gore, and less than McCain.
 Yeah, yeah, that's where I would put him. He's a good guy personally, but he still believes in government solutions, and I don't know whether you know this or not, but I am chairman of the old Grace Commission. You know, J. Peter Grace.
 
 [01:53:42] Art Bell:  
-Oh, I know about the Grace Commission. Yes. Oh yeah,
+Oh, I know about the Grace Commission. Yes.
 
 [01:53:44] Jack Anderson:  
-J. Peter Grace.
+Oh yeah, J. Peter Grace and I-
 
 [01:53:45] Art Bell:  
 And the Great Grace ignored report.

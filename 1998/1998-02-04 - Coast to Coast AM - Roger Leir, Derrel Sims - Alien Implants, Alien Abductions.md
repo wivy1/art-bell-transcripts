@@ -20,7 +20,7 @@ I think so. We've had a beautiful day today and a chance to dry up and have all 
 All right. If you would not mind, I did not retain your bio, so if you would fill the audience in a little bit on your background, it would be helpful.
 
 [00:01:02] Roger Leir:  
-Well, it's quite simple, Art. I've been in private practice as a podiatric surgeon for about 33 years. I've had since childhood a interest in ufology. I remember my father walking into the kitchen that interesting day in 1947 and throwing a newspaper down on the table and reading the headline to my mother about the U.S. Air Force capturing a flying disc, he expounded on that to such a great extent. I guess it left a permanent impression on my mind. And I have been a private pilot for a number of years. I have 1,700 hours collected in both multi-engine and single-engine aircraft. I was IFR rated, instrument flight rated.
+Well, it's quite simple, Art. I've been in private practice as a podiatric surgeon for about 33 years. I've had since childhood a interest in ufology. I remember my father walking into the kitchen that interesting day in 1947 and throwing a newspaper down on the table and reading the headline to my mother about the U.S. Air Force capturing a flying disc, he expounded on that to such a great extent. I guess it left a permanent impression on my mind. And I have been a private pilot for a number of years. I have 1,700 hours collected in both multi-engine and single-engine aircraft. I was IFR rated. It's instrument flight rated.
 
 [00:02:00] Art Bell:  
 A lot of doctors fly, don't they?
@@ -221,7 +221,7 @@ Yes.
 Okay, Doctor Leir. Again, you're saying that anything that would be alien to the human body, even for years and years in place, would continue to show a rejection reaction of some sort.
 
 [00:20:00] Roger Leir:  
-Absolutely. There's just you know dealing a realm of impossibility to think that the human body would not reject something as foreign to it. Now, even our own tissues, under certain circumstances, are ejected, and as you know, if you bleed into your tissues, even under the skin, you know what happens-you get a terrible inflammatory reaction and a lot of pain.
+Absolutely. There's just, you know, you deal in a realm of impossibility to think that the human body would not reject something as foreign to it. Now, even our own tissues, under certain circumstances, are ejected, and as you know, if you bleed into your tissues, even under the skin, you know what happens-you get a terrible inflammatory reaction and a lot of pain.
 
 [00:20:26] Art Bell:  
 That's right.
@@ -897,7 +897,7 @@ That's correct. You know, in science, you can call it theory, but if you want to
 Right.
 
 [01:10:22] Roger Leir:  
-So we can say these are the popular theories. If it's connected to a neural supply and it's doing something, and we have a good indication that it was because Pat, which was the second surgery with the object in the back of the hand, we used a Gauss meter, and when the Gauss meter was placed over the back of the hand, the scale just pegged. So we thought, well, there must be a lot of electromagnetic influence in the operating room here. So it was a Saturday. Let's we'll just prep this guy all over again. Let's take him out in the parking lot, and there wasn't a car. There wasn't any lights on. It was Saturday. Everybody was gone. And we put the Gauss meter over the back of his hand again, and it did the same thing. We went ahead and performed the procedure, and then used the Gauss meter again postoperatively and it did nothing. And we put it up.
+So we can say these are the popular theories. If it's connected to a neural supply and it's doing something, and we have a good indication that it was because Pat, which was the second surgery with the object in the back of the hand, we used a Gauss meter, and when the Gauss meter was placed over the back of the hand, the scale just pegged. So we thought, well, there must be a lot of electromagnetic influence in the operating room here. So it was a Saturday. Let's we'll just prep this guy all over again. Let's take him out in the parking lot, and there wasn't a car. There wasn't any lights on. It was Saturday. Everybody was gone. And we put the Gauss meter over the back of his hand again, and it did the same thing. We went ahead and performed the procedure, and then used the Gauss meter again postoperatively and it did nothing. And we put it up next to-
 
 [01:11:18] Art Bell:  
 God. So in other words, once its human contact was gone, the energy was gone.

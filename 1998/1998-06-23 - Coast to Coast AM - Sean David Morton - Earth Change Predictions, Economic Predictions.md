@@ -5,13 +5,16 @@
 **Topics:** Earth Change Predictions, Economic Predictions  
 
 [00:00:03] Art Bell:  
-First-time caller line, you're on the air.
-
-[00:00:05] Art Bell:  
-Hi.
+First-time caller line, you're on the air. Hi.
 
 [00:00:05] Caller 1 (Sue):  
-Hi, Art Bell. Yes. Hi, this is Sue, and I'm going to try to say this right, if for the listeners, I'm calling on 1240 AM news talk WJIM Lansing, Michigan.
+Hi, Art Bell?
+
+[00:00:06] Art Bell:  
+Yes.
+
+[00:00:07] Caller 1 (Sue):  
+Hi, this is Sue, and I'm going to try to say this right, if for the listeners, I'm calling on 1240 AM news talk WJIM Lansing, Michigan.
 
 [00:00:15] Art Bell:  
 That is the exact proper way to do it. Good for you.
@@ -1262,7 +1265,7 @@ I think they don't work, and it's like now they're trying to make them even stri
 All right, sir, I appreciate the call. Thank you very much. Go back way out east, west of the Rockies. You're on the air with Sean David Morton.
 
 [02:12:22] Caller 9 (Dan):  
-Good evening, Sean. Wonderful program.
+Good evening, Sean and Art. Wonderful program.
 
 [02:12:25] Art Bell:  
 Oh, you're going to have to kind of yell a little at us. You're not too strong.

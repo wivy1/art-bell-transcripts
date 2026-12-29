@@ -77,7 +77,13 @@ It seems they have an in-house advertising. That's what they told me, at least, 
 Four. In what way is that different than filing an FOIA request with the U.S. government?
 
 [00:14:32] Peter Gersten:  
-Well, it's funny because some people want me to go into court with a you know a defamation action, and we are familiar with defamation actions, aren't we? Yes, we are. And as a matter of fact, you are almost through with litigation, right?
+Well, it's funny because some people want me to go into court with a you know a defamation action, and we are familiar with defamation actions, aren't we?
+
+[00:14:39] Art Bell:  
+Yes, we are.
+
+[00:14:40] Peter Gersten:  
+And as a matter of fact, you are almost through with litigation, right?
 
 [00:14:45] Art Bell:  
 It's winding down. Yes,
@@ -1685,7 +1691,7 @@ This is Gordon in St. Louis.
 Hi, Gordon.
 
 [01:50:55] Caller 5 (Gordon):  
-How well? I guess I know how you're doing. You're on the air, so.
+How- Well, I guess I know how you're doing. You're on the air, so.
 
 [01:50:58] Art Bell:  
 Yeah, that's right.
@@ -2090,7 +2096,13 @@ Yeah, Art Bell.
 That's me.
 
 [02:10:08] Caller 10 (Ed):  
-Hey, I got through the first time. Hey, listen, my name's Ed, Art. Ed. Yeah, Ed.
+Hey, I got through the first time. Hey, listen, my name's Ed, Art.
+
+[02:10:12] Art Bell:  
+Ed.
+
+[02:10:13] Caller 10 (Ed):  
+Yeah, Ed.
 
 [02:10:14] Art Bell:  
 Where are you, Ed?
@@ -2174,10 +2186,10 @@ That's true. That's true. Okay.
 All right. Thanks, sir. In the meantime, get cracking on the code and good luck to you. The way, by the way, to get to 13 words per minute, which is required for the general class license, is not to begin at five words per minute. Actually, begin at 13 words a minute, and you will think it's impossible at first. But your brain actually has an easier time assimilating 13 words per minute eventually than it does getting five words a minute, and then slowly trying to work your way to thirteen. You will then reach mental blocks which some people cannot surpass. So actually, begin at thirteen and stay at thirteen, and you've got a better chance. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air.
 
 [02:12:39] Caller 11 (Maya):  
-Hello. Hello.
+Hello?
 
-[02:12:40] Art Bell:  
-Extinguish your radio, please.
+[02:12:39] Art Bell:  
+Hello. Extinguish your radio, please.
 
 [02:12:42] Caller 11 (Maya):  
 Okay.
@@ -3377,10 +3389,7 @@ Oh, no, like I'm arming to fire at them or something.
 Maybe you should.
 
 [02:50:21] Art Bell:  
-No, no, no, no! Don't say that. I'm just waiting for the some person hit the wrong button out there. Kaboom! First-time caller line, you're on the air.
-
-[02:50:31] Art Bell:  
-Hi.
+No, no, no, no! Don't say that. I'm just waiting for the- for some person to hit the wrong button out there. Kaboom! First-time caller line, you're on the air. Hi.
 
 [02:50:32] Caller 20 (Shane):  
 Hi, my name's Shane. I'm calling from Sandy, Utah.

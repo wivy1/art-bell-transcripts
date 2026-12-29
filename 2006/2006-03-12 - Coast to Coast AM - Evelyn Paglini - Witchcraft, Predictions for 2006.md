@@ -398,10 +398,10 @@ Yeah.
 Yeah, and then talking with people all around the world seems to be a real big attraction for youth, and then you know people of all ages.
 
 [00:23:15] Art Bell:  
-Well, the problem again is that you know people, young people, will say, "Well, I can do that on my computer," and somehow we've got to ingrain in today's young people how much fun the magic is of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air.
+Well, the problem again is that you know people, young people, will say, "Well, I can do that on my computer," and somehow we've got to ingrain in today's young people how much fun the magic is of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
 
-[00:24:59] Caller 7 (Ellen):  
-Hello. Hello?
+[00:25:01] Caller 7 (Ellen):  
+Hello?
 
 [00:25:01] Art Bell:  
 Hello.
@@ -2210,7 +2210,10 @@ Yeah. So, in other words, instead of actually performing these rituals for peopl
 I give them the power.
 
 [02:01:33] Art Bell:  
-Okay. Are there special circumstances, Evelyn, where you do get involved?
+Okay. Are there special circumstances, Evelyn, where you do-
+
+[02:01:39] Evelyn Paglini:  
+Get involved?
 
 [02:01:40] Art Bell:  
 Yeah.

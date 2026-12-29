@@ -449,7 +449,7 @@ Well, now I can only relate to this as far as a dream is concerned. Now I have h
 Some people may not, but go on.
 
 [00:50:35] Art Bell:  
-Well, lucky people, I guess. And so, when you talk about astral sex, which is different, obviously, than the dream state, I guess I'm not exactly sure how one delineates between what is a dream and what. Gee, maybe I did travel somewhere, you know, and had some sort of relationship with.
+Well, lucky people, I guess. And so, when you talk about astral sex, which is different, obviously, than the dream state, I guess I'm not exactly sure how one delineates between what is a dream and what. Gee, maybe I did travel somewhere, you know, and had some sort of relationship with Alicia Silverstone or something.
 
 [00:50:58] Albert Taylor:  
 I would say you probably have. A lot of us have, and we don't know what it is exactly. And a lot of us aren't 100% conscious during the experiences. There's varying levels of consciousness, but a lot of us have had these sexual dreams with a stranger, even you know, in the dream. Well, at least they appeared to be a stranger. Now, the thing about it is, when you're in that state, the astral form or the second body responds to your thoughts. Meaning, if you think you have hands, you have hands. If you think you have arms, you have arms. If you think you have a torso, legs, feet, whatever, you have that. So, and what we're really talking about here is thought. When a person has a sexual experience or a person has an orgasm. Let's say, what is really going on there? An orgasm is one of the few things that a person has a difficult time describing. Yeah, yes, everyone's done it.
@@ -1038,7 +1038,25 @@ Like Carlotta Moran.
 That's right. Is that something entirely different than astral sex?
 
 [01:44:24] Albert Taylor:  
-God, I hope so. Anybody? I would say yes, it is something different. I have, you know, I've read the book Entity. I was pretty much I can't. I was fascinated by it because I wanted to understand what that was going on. Sure. I don't believe that it was someone who was out of body. I don't know if it was because they took pictures because there was physical evidence. There was bite marks on Carlotta in places that she just could not bite herself between her shoulder blades, things like that.
+God, I hope so.
+
+[01:44:27] Art Bell:  
+Can you do anything-
+
+[01:44:27] Albert Taylor:  
+Yeah, I would say yes, it is something different. I have, you know, I've read the book Entity. I was pretty much I can't. I was fascinated by it because I wanted to understand what that was,
+
+[01:44:38] Art Bell:  
+Right.
+
+[01:44:38] Albert Taylor:  
+what was going on.
+
+[01:44:39] Art Bell:  
+Sure.
+
+[01:44:39] Albert Taylor:  
+I don't believe that it was someone who was out of body. I don't know if it was because they took pictures because there was physical evidence. There was bite marks on Carlotta in places that she just could not bite herself between her shoulder blades, things like that.
 
 [01:44:58] Art Bell:  
 Sure.

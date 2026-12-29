@@ -623,7 +623,7 @@ Boy, is that beyond the pale.
 You know, and I just thought, you know, I'm very glad that Americans responded in the way it has. We're not rioting, we're not doing the things that all the you know conspiracy theorists thought we would be doing, going out in the streets and revolting.
 
 [00:37:30] Art Bell:  
-That occurred to me on, I believe, the second night. I said, now isn't it amazing? Everybody always said everything would go to hell. There'd be martial law. I said, guess what? No martial law. Americans are behaving themselves. Surprise.
+And listen, that occurred to me on, I believe, the second night. I said, now isn't it amazing? Everybody always said everything would go to hell. There'd be martial law. I said, guess what? No martial law. Americans are behaving themselves. Surprise.
 
 [00:37:43] Caller 11:  
 I just want to send a message to those people that are doing that to those victims' family. You know, there's a special legend. How I hope you find it. You know, that that's not in any conceivable way something to do to someone who's already gone through so much.

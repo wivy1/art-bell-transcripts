@@ -537,10 +537,16 @@ Gotcha.
 Well, we basically got the jumper cables on, and they were literally on the car for a whole literally five seconds, and I went in, jumped in, turned the car, and it cranked with no problem whatsoever.
 
 [00:34:35] Art Bell:  
-Brother, you almost might have tried to crank again before you even -
+Brother, you almost might have tried to crank again before you even put them on.
 
 [00:34:38] Daryl Smith:  
-Before you even jumped the cables. I had thought about that afterwards because the car should not have been able to start that easily. The fact that it was able to start that easy meant that there was more power already in the batteries than we would have expected.
+Before you even jumped the cables.
+
+[00:34:40] Art Bell:  
+Yeah.
+
+[00:34:40] Daryl Smith:  
+I had thought about that afterwards because the car should not have been able to start that easily. The fact that it was able to start that easy meant that there was more power already in the batteries than we would have expected.
 
 [00:34:54] Art Bell:  
 Well, all right. So you damn near died for your adventure, and I, you know, from what you describe with the thumping, with the heartbeat, with the weather conditions, totally opposite of what they should have been.
@@ -788,7 +794,7 @@ No, this has nothing to do with the Area 51 lawsuit is a workman's comp.
 Yeah, well, it ended up about the same way, though, didn't it?
 
 [00:47:51] Peter Gersten:  
-Well, in that, yeah, I guess so. And in both cases, the court relied on the national security exemption. In my case, under Freedom of Information Act, and I guess under the other case, under the Workmen's Compensation Act, basically the government, the federal government, is has sovereign immunity. You can't sue them unless they allow you to.
+Well, in that, yeah, I guess so. And in both cases, the court relied on the national security exemption. In my case, under Freedom of Information Act, and I guess under the other case, under the Workmen's Compensation Act, basically the government, the federal government, has sovereign immunity. You can't sue them unless they allow you to sue them.
 
 [00:48:13] Art Bell:  
 Okay, in the case of the Area 51 employees, they claimed they were damaged by materials that they were exposed to, or poisons they were exposed to. It was never clear. They sued. It went all the way to the Supreme Court, and again, they decided the good of the many outweighs apparently the good or even the health of the few, and they wouldn't consider it.
@@ -2253,10 +2259,10 @@ Yeah, I think there was a fire at one point also, but it's going to be interesti
 Then they're lying.
 
 [02:33:19] Peter Gersten:  
-Yeah, they exactly right.
+Yeah, they- Exactly right.
 
 [02:33:21] Art Bell:  
-The reason I say that, and I don't make a lot of definitive statements.
+Well, I- The reason I say that, and I don't make a lot of definitive statements.
 
 [02:33:25] Peter Gersten:  
 Right.
@@ -2778,10 +2784,10 @@ I have copies of most of it, and I don't know if anyone's continuing his work or
 Hey, Peter, is there any way you can file FOIA requests with regard to whether we are doing experiments with our climate or whether we have done any, or make a general inquiry, or does it have to be very specific to get an answer?
 
 [02:59:39] Peter Gersten:  
-Well, the more specific the request, the easier would be to look for the documents. If you put in a general request, then you're limited to where they look because unless you have the expertise to help you, you know, tell you to tell them where to look because they're always, you know, ignorant about where they should look in their own agency. Plus, they don't even have the level of clearance necessary to get some of this information. But what's interesting in reference to the Department of Army case, someone suggested I get a remote viewer to remote view where the Corso papers are and then make
+Well, the more specific the request, the easier would be to look for the documents. If you put in a general request, then you're limited to where they look because unless you have the expertise to help you, you know, tell you to tell them where to look because they're always, you know, ignorant about where they should look in their own agency. Plus, they don't even have the level of clearance necessary to get some of this information. But what's interesting in reference to the Department of Army case, someone suggested I get a remote viewer to remote view where the Corso papers are and give me-
 
-[03:00:14] Art Bell:  
-A specific request.
+[03:00:13] Art Bell:  
+And then make a specific request.
 
 [03:00:16] Peter Gersten:  
 Yeah, and then well, I was already in court, but just for the motion to defeat the motion, and tell me the file numbers even. So I guess there are different ways to do things, but you can request weather engineering, weather modification. But who would you request it to, HAARP or Department? Which Department, Defense?

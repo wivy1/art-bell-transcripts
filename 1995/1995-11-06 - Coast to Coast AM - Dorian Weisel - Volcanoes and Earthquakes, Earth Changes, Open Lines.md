@@ -559,10 +559,10 @@ All right, all right. Thank you. I gave an analogy yesterday. We had a Doctor Sn
 And that is, and by the way, I was reminded. You remember the movie The High and the Mighty? It was about an airplane. I saw it and it impressed me as a youngster. I was very young. My dad took me to see it, and on the big screen, oh, it was very dramatic, very. And they would go from these tender little scenes to suddenly the noise of an airplane crashing through all the speakers in the theater, and it was a story about an airplane. I thought crossing the Atlantic. I was corrected, crossing the Pacific, and in the days of prop early prop plane transatlantic or Pacific flight, there was something called a point of no return. Now with a modern 747, assuming it doesn't go into pieces in the air, there is no such thing. At nearly any point, they can turn around and have enough fuel to go back to the point from which they took off. But at in in the old days, there was a little red light that would come on in the cockpit, and it meant point of no return. In other words, you have now used up over half your fuel, so you have no choice. And if anything goes wrong, there is no going home. You can only go forward toward whatever is next-Paris, London, whatever. And I said to Doctor Snow, and I will say to you now, that I think humanity's little red light blinked on some time ago, and that is not to say doomsday is now or even around the corner. It is to say that we have now gone past the point of no return, socially, economically, politically, in every way you can imagine, and we are going to go on to whatever is next. Now you can look at that in a dark way or not. I do not necessarily. I just look at it sort of pragmatically, the way I am.
 
 [00:36:26] Art Bell:  
-West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hi.
 
 [00:36:29] Caller 6:  
-Hi. Hi, how you doing?
+Hi, how you doing?
 
 [00:36:30] Art Bell:  
 Okay, where are you?
@@ -1894,7 +1894,13 @@ Yeah, that's right.
 Well, that's the only way to begin anything by inspiration.
 
 [02:16:04] Art Bell:  
-It's true, and it sounds that like that's the way you began as well. And it sounds like you're very much in tune with it. In other words, comfortable, I guess, is the word with what you believe is going to occur.
+It's true, and it sounds that like that's the way you began as well.
+
+[02:16:08] Dorian Weisel:  
+Mm-hmm.
+
+[02:16:09] Art Bell:  
+And it sounds like you're very much in tune with it. In other words, comfortable, I guess, is the word with what you believe is going to occur.
 
 [02:16:20] Dorian Weisel:  
 Absolutely, I don't think there's any way to enter life other than that. I mean, to enter life with fear or anything, and we know this is happening. I mean, how many signs do we have to have written on the highway?

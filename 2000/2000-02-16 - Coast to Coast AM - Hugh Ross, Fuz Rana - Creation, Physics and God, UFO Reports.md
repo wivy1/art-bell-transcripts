@@ -52,13 +52,13 @@ Here he is.
 Hello.
 
 [00:05:01] Art Bell:  
-Hi, Doctor Ross.
+Hi, Doctor Ross. How-
 
 [00:05:03] Hugh Ross:  
-Hello. Hi.
+Hello.
 
-[00:05:04] Art Bell:  
-I guess we're going to begin with you, and at the bottom of the hour, we'll attempt to make the connection once again. Seem to be having problems holding that connection.
+[00:05:03] Art Bell:  
+Hi. I guess we're going to begin with you, and at the bottom of the hour, we'll attempt to make the connection once again. Seem to be having problems holding that connection.
 
 [00:05:13] Hugh Ross:  
 Yes.

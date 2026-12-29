@@ -533,7 +533,13 @@ Or more or less his opinions, I guess, or what information he has. Yeah, I total
 I think your observation really should be listened to by somebody in our government because his credibility, in my opinion as well, is less, not more, because of the way he over does it. He just over does it. I mean, every everybody, just about everybody knows we are facing a real threat. I mean, something really may or probably may happen.
 
 [00:35:00] Caller 10 (Stephen):  
-And just from similar to John Engler, he went just kind of changing welfare around in mental health services and put a lot of mentally ill people, maybe not totally on the streets, but living out of transient hotels, paying by the week. Maybe because certain institutions were closed down, lack of funding. But I guess my point on Tommy Thompson is I don't understand his qualifications, and he's not being honest and sugarcoating. And because maybe his lack of qualifications, he doesn't understand the threat, such as me, you, listeners, troubled Americans.
+And just from similar to John Engler, he went just kind of changing welfare around in mental health services and put a lot of mentally ill people, maybe not totally on the streets, but living out of transient hotels, paying by the week.
+
+[00:35:18] Art Bell:  
+Yeah.
+
+[00:35:18] Caller 10 (Stephen):  
+Maybe because certain institutions were closed down, lack of funding. But I guess my point on Tommy Thompson is I don't understand his qualifications, and he's not being honest and sugarcoating. And because maybe his lack of qualifications, he doesn't understand the threat, such as me, you, listeners, troubled Americans.
 
 [00:35:40] Art Bell:  
 Either that or he is actually delivering the message he's being asked to deliver. Although it just seems overdone to me, overdone to the point where you go, oh come on, you know. And if you're going, oh come on, then you're not buying it. And if you're not buying it, then it's not good propaganda, is it? Whole idea of propaganda is to have those in receipt in belief. Wildcard line, you're on the air. Hello. Hi.
@@ -677,7 +683,13 @@ So we were ahead of the curve on that one.
 And so you just saw something coming, what on the eleventh or near the eleventh or what?
 
 [00:43:58] Kathleen Keating:  
-I had been told for months to expect an attack, but at the first part of September, I was getting word from all sides, from various sources who never talked to one another, that it was imminent, and that the Taliban would be behind it. So I ran the Taliban code and the Bible code, and what came?
+I had been told for months to expect an attack, but at the first part of September, I was getting word from all sides, from various sources who never talked to one another, that it was imminent,
+
+[00:44:11] Art Bell:  
+Okay.
+
+[00:44:11] Kathleen Keating:  
+and that the Taliban would be behind it. So I ran the Taliban code and the Bible code, and what came?
 
 [00:44:19] Art Bell:  
 What did you get?
@@ -2591,7 +2603,13 @@ I always heard that there was only so many souls out there, and then once all th
 Well, we know that there are a lot of souls that haven't been born yet. Due to for a lot of reasons. I mean, certainly war kills a lot of people that would have been fathers and mothers and so forth. So there are a lot of souls, but I do think that God created a certain number at the beginning of time.
 
 [02:11:28] Art Bell:  
-A finite number. There was a movie called The Seventh Sign. I bet you saw that.
+A finite number.
+
+[02:11:29] Kathleen Keating:  
+Mm-hmm.
+
+[02:11:30] Art Bell:  
+There was a movie called The Seventh Sign. I bet you saw that.
 
 [02:11:34] Kathleen Keating:  
 Parts of it, yeah.
@@ -2771,7 +2789,13 @@ Ask Art backwards as Traxo. Goldberg gave you that baby.
 Yeah, I'm not ready to deal with this, sir. Do you have a question?
 
 [02:17:47] Caller 32 (Simpson):  
-Yeah. Looking at the website, your site, Kathleen. Now, the information that you released on 9/7/01, or doing the Taliban search there. Sure. Okay. There's violence and persecution and nukes and you know things of that nature, right?
+Yeah. Looking at the website, your site, Kathleen.
+
+[02:17:51] Kathleen Keating:  
+Mm-hmm.
+
+[02:17:52] Caller 32 (Simpson):  
+Now, the information that you released on 9/7/01, or doing the Taliban search there. Sure. Okay. There's violence and persecution and nukes and you know things of that nature, right?
 
 [02:18:07] Kathleen Keating:  
 Mm-hmm.
@@ -2879,7 +2903,13 @@ Good morning, Art. Good morning, Kathleen. My name is Will. I'm calling from Nor
 Yes, Will.
 
 [02:24:50] Caller 35 (Will):  
-At the beginning of the program, Kathleen, you gave very specific details about September 11th that you got through the Bible Code. But when Art asked you, you know, what was coming next, you seemed to kind of dance around giving a specific answer.
+At the beginning of the program, Kathleen, you gave very specific details about September 11th that you got through the Bible Code.
+
+[02:24:57] Kathleen Keating:  
+Mm-hmm.
+
+[02:24:58] Caller 35 (Will):  
+But when Art asked you, you know, what was coming next, you seemed to kind of dance around giving a specific answer.
 
 [02:25:05] Kathleen Keating:  
 Well, I don't like to scare people unnecessarily. I don't have.

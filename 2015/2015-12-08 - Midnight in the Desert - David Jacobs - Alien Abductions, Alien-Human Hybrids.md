@@ -456,7 +456,7 @@ Well, there's a variety of different aliens on board. There's ones who look inse
 Right.
 
 [00:53:54] David Jacobs:  
-And they do the same procedures that everybody else does for people. I'll talk about them a little bit later if you want. But they are huge on the internet and not huge with abductees. But then there's gray aliens who come in two types: tall and small. The taller ones do more of the table procedures and that are more complex. The small ones chauffeur people around from room to room. They come down and they get abductees, bring them back on board. They help them get their clothes on. They get them. Get their clothes off. They're major figures in this because they will do some procedures themselves, but they have their place.
+And they do the same procedures that everybody else does for people. I'll talk about them a little bit later if you want. But they are huge on the internet and not huge with abductees. But then there's gray aliens who come in two types: tall and small. The taller ones do more of the table procedures and that are more complex. The small ones chauffeur people around from room to room. They come down and they get abductees, bring them back on board. They help them get their clothes on. They get to help them get their clothes off. They're major figures in this because they will do some procedures themselves, but they have their place.
 
 [00:54:43] Art Bell:  
 All right. Then-

@@ -425,16 +425,28 @@ It's strange how so many people can die in foreign lands by the tens or hundreds
 It was big news in Germany.
 
 [00:17:02] Art Bell:  
-I'm sure it was front page.
+I'm sure it was.
 
-[00:17:04] Vance Davis:  
-It was - well, it startled us. Let's put it that way.
+[00:17:03] Vance Davis:  
+Front page. It was - well, it startled us. Let's put it that way.
 
 [00:17:07] Art Bell:  
 All right, so there, one prediction came true. Had you verified that prediction, by the way, by recording it in some manner prior to its occurrence?
 
 [00:17:18] Vance Davis:  
-Yes, we did. We had notes and tapes, and a lot of those. Some people had them. We gave them to some people there at the base. Of course, some of them are still in the military, and most of the notes just let everybody know. Most of the notes, 1,500 pages' worth of notes, and a couple tapes and some CD records or computer records were taken by the FBI.
+Yes, we did.
+
+[00:17:19] Art Bell:  
+How?
+
+[00:17:19] Vance Davis:  
+In fact, we had notes and tapes, and-
+
+[00:17:22] Art Bell:  
+Oh.
+
+[00:17:22] Vance Davis:  
+A lot of those. Some people had them. We gave them to some people there at the base. Of course, some of them are still in the military, and most of the notes just let everybody know. Most of the notes, 1,500 pages' worth of notes, and a couple tapes and some CD records or computer records were taken by the FBI.
 
 [00:17:45] Art Bell:  
 The FBI.

@@ -1119,10 +1119,19 @@ No.
 Hi there. You. You. One more, Morgan. Very quickly. You're on the air with Morgan. Hello.
 
 [00:32:24] Caller 5 (Kenny):  
-Hey. Hey. Hello, Morgan.
+Hey.
+
+[00:32:25] Art Bell:  
+Hey.
+
+[00:32:26] Caller 5 (Kenny):  
+Hello, Morgan.
 
 [00:32:27] Art Bell:  
 Yes. Go ahead.
+
+[00:32:28] Morgan:  
+Mm-hmm.
 
 [00:32:28] Caller 5 (Kenny):  
 Yeah. My name's Kenny.

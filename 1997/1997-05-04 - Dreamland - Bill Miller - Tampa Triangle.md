@@ -668,10 +668,10 @@ Uh huh,
 It could superheat the blood, which could heat to that 10,000 degrees.
 
 [00:45:30] Art Bell:  
-That's interesting. That's I appreciate that call. I guess that's as good an explanation as any, but not good enough. In other words, I still, in my wildest dreams, cannot imagine what something made mainly of water can suddenly just burn burn to a cinder, leaving everything around it basically untouched. It's wild. Speaking of wild, wild card line, you're on the air with Captain Miller.
+That's interesting. That's I appreciate that call. I guess that's as good an explanation as any, but not good enough. In other words, I still, in my wildest dreams, cannot imagine what something made mainly of water can suddenly just burn burn to a cinder, leaving everything around it basically untouched. It's wild. Speaking of wild, wild card line, you're on the air with Captain Miller. Hello.
 
 [00:45:57] Caller 3 (Robert):  
-Hello. Good evening, Mister Bell.
+Good evening, Mister Bell.
 
 [00:45:58] Art Bell:  
 Good evening. Where are you?
@@ -952,10 +952,7 @@ Yeah, I don't know.
 Well, well, I'm looking forward to your book. Then.
 
 [00:59:50] Art Bell:  
-Oh, you know, he might be right. I mean, he really might be right. Somebody could take offense to this, and even though you're not an agent of the government, you certainly are licensed by the government. First-time caller line, you're on the air with Captain Bill Miller.
-
-[01:00:05] Art Bell:  
-Hi.
+Oh, you know, he might be right. I mean, he really might be right. Somebody could take offense to this, and even though you're not an agent of the government, you certainly are licensed by the government. First-time caller line, you're on the air with Captain Bill Miller. Hi.
 
 [01:00:05] Caller 5 (Bruce):  
 Hi, Captain Miller. I have a satellite question. I'm calling from Sonoma County in California. My name is Bruce.
@@ -967,7 +964,7 @@ Good evening, Bruce.
 So how you doing?
 
 [01:00:12] Bill Miller:  
-Perfect.
+Terrific.
 
 [01:00:13] Caller 5 (Bruce):  
 Now I got this. There's a guy, PhD, named David Allen Lewis. He wrote a book called UFO. Now he started independent research. He's an archaeologist. When Operation Blue Book started doing its research, the Air Force, but he relates one story in his book, and it talks about an unmanned orbiter that the Russians, the USSR, sent up. It orbited Mars, and he said on the Malta Peace Accords between Gorbachev and President Bush, number two on the agenda was UFO discussions, and the Soviet Union was bringing to the table information that they had made contact on Mars. Their unmanned orbiter somehow was contacted by alien life forms, and after the message was transmitted, the whole system was shut down on their satellite, and they lost communication with the satellite. But they did receive the communication they were supposed to deliver. Have you ever heard anything so extraordinary?
@@ -1185,7 +1182,7 @@ My father died two years ago in the VA hospital in Cincinnati, Ohio. And the day
 So, I appreciate the story, sir. Thank you.
 
 [01:12:53] Bill Miller:  
-Art,
+Art, Art.
 
 [01:12:53] Art Bell:  
 Yes.

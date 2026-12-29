@@ -1646,7 +1646,13 @@ I bought everything Colonel Corso told me.
 There, there you go. That is my position, Art. You and I are not in conflict here.
 
 [02:40:31] Art Bell:  
-All right, east of the Rockies, you're on the air with Bill McDonald. Hello. Hello. Yes, hello.
+All right, east of the Rockies, you're on the air with Bill McDonald. Hello.
+
+[02:40:36] Caller 7:  
+Hello?
+
+[02:40:36] Art Bell:  
+Yes, hello.
 
 [02:40:37] Caller 7:  
 Hi. I just want to say, as far as the debate that just went on, that's a perfect example. But just put that to a bigger, universal level of the different points of view. If you could get two people who are heads in their fields who have different points and perspectives of view, yes, imagine what it would be universally to a race that's billions of years and more intelligent than us. Now, number two, I just wanted to say, I noticed that he, Mr. McDonald, you underlined and listed. You said there were 17 species, but you only really sort of approached and sort of spoke about four different types and maybe different races of that type. As far as the human ones, or the Anunnaki, as some people would term it, or the Nordic, the ones that look like us and they're supposed to be sort of friendly, and or the reptilian. What role would you say, if you believe they are within your 17 species, would they play in this whole, you know, big scenario?
@@ -1697,10 +1703,10 @@ That's a fascinating answer. I really appreciate it. It's actually reassuring.
 Well, that is the conclusion of my Oasis Earth book, which you know you can find at `alienufoart.com`.
 
 [02:46:40] Art Bell:  
-Okay, international line. You're on the air with Bill McDonald.
+Okay, international line. You're on the air with Bill McDonald. Hello.
 
 [02:46:44] Caller 9:  
-Hello. Yes, hello.
+Yes, hello.
 
 [02:46:45] Art Bell:  
 Hi. Don't have a lot of time here, sir. So hit us with something.
@@ -1739,10 +1745,16 @@ In Revelations, yes.
 Well, to be quite honest, there's a lot of people that accept their existence as a false religion. Yes, I also don't subscribe to a lot of the organized religions, you know, on Earth, because I believe that some of us, if not all of us, are eventually going to outgrow them.
 
 [02:47:41] Art Bell:  
-Let's see if we can squeeze in one more first-time caller line. You're on the air with Bill McDonald. Hello.
+Let's see if we can squeeze in one more first-time caller line. You're on the air with Bill McDonald.
+
+[02:47:47] Caller 10 (Sandra):  
+Hello?
+
+[02:47:48] Art Bell:  
+Hello.
 
 [02:47:48] Caller 10 (Sandra):  
-Hello. Hi. How are you tonight?
+Hi. How are you tonight?
 
 [02:47:49] Art Bell:  
 All right. What is your first name?

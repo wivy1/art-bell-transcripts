@@ -1181,10 +1181,10 @@ That's just going to cost the taxpayer money, though, right? I mean, you're goin
 Well, maybe initially, and then it becomes economically feasible as they start to pump them out and the prices come down, the effectiveness of the technology becomes better with the investment. You know, it's what they did with the silicon wafer for the computers, the military, and the government.
 
 [01:20:43] Art Bell:  
-Okay, so then what it comes down to is you're saying that this they
+Okay, so then what it comes down to is you're saying that this-
 
 [01:20:46] Mark McLaughlin:  
-Need help.
+They need help.
 
 [01:20:46] Art Bell:  
 This generation, and maybe even the next generation, is going to have to pay for the future of a couple of generations, at least two or three down line, where it finally becomes economically feasible. What's been done until then, we're going to fork over the bill for the fact that it's not really economically feasible at all. If we start on that path, I'm sorry to be hitting you with such tough questions, but I mean that is a truth, isn't it?

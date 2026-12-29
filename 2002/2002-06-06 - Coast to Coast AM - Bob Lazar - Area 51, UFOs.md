@@ -2003,7 +2003,13 @@ That's right. Out at a certain point, which is the focal point on a good dish, i
 Right, and he was demonstrating the fact that the device was bending light away from the area. I mean, it was a completely black dot. Later to find out, well, again, I don't want to jump ahead of myself, but anyway, there were a couple small demonstrations like that that were extremely impressive, and you know this is what we were supposed to be working on, and you know our mission was really not just to find out how it worked, but the aim of the project was to see if these systems and subsystems can be duplicated with earthly materials.
 
 [01:43:47] Art Bell:  
-Bob, when these engines, for lack of a better word, were running, was there any audible noise? You were there in the room. I mean, was there other than the test of putting your hand up? Was there any anything that hit your sensory system that you could describe when these things were running?
+Bob, when this-
+
+[01:43:48] Bob Lazar:  
+That was our project.
+
+[01:43:49] Art Bell:  
+When the- when these engines, for lack of a better word, were running, was there any audible noise? You were there in the room. I mean, was there other than the test of putting your hand up? Was there any anything that hit your sensory system that you could describe when these things were running?
 
 [01:44:13] Bob Lazar:  
 On the test setup in the room, it was completely silent. I wasn't even sure if the thing was operating. However, during the test flight of the craft, with all three amplifiers operating, there was a definite hiss and corona discharge on the bottom of the craft.

@@ -378,10 +378,10 @@ Yes.
 On Saturday morning?
 
 [00:51:21] Art Bell:  
-Yes. Okay.
+Yes. Okay?
 
 [00:51:23] Caller 1:  
-Another comment that I wanted to make: My son lives in California, and he had been contacted by someone who said he was a part alien, and that he had a clay type.
+Okay. Another comment that I wanted to make: My son lives in California, and he had been contacted by someone who said he was a part alien, and that he had a clay type.
 
 [00:51:34] Art Bell:  
 All right. Well, listen, there would be another time for this. I have a guest right now, ma'am. So.
@@ -1711,10 +1711,16 @@ We're already a desert.
 Yeah, we're almost water, so it's just dust, dust.
 
 [02:21:17] Art Bell:  
-All right, sir. Thank you. However, if something turns, and ABC again ran a major story on this yesterday, ABC Evening News, that our farmland in the Southern Plains states may well be, according to scientists, right now turning into a new American desert. I know, I know, it seems impossible, doesn't it? It comes out of nowhere. I mean, you knew there was a drought. We all knew there was a drought. But a new American desert where our farmland used to be-I want to sit down and think a little bit about what that would mean. East of the Rockies, you're on the air. Hi. Yes.
+All right, sir. Thank you. However, if something turns, and ABC again ran a major story on this yesterday, ABC Evening News, that our farmland in the Southern Plains states may well be, according to scientists, right now turning into a new American desert. I know, I know, it seems impossible, doesn't it? It comes out of nowhere. I mean, you knew there was a drought. We all knew there was a drought. But a new American desert where our farmland used to be-I want to sit down and think a little bit about what that would mean. East of the Rockies, you're on the air. Hi.
+
+[02:22:02] Caller 27 (Rusty):  
+Art!
+
+[02:22:02] Art Bell:  
+Yes.
 
 [02:22:03] Caller 27 (Rusty):  
-This is Rusty, Houston.
+This is Rusty in Houston.
 
 [02:22:04] Art Bell:  
 Hi.
@@ -3102,7 +3108,13 @@ Yes, and then there was a big one off the coast of the Philippines as well.
 The Ring of Fire thing.
 
 [03:21:37] Art Bell:  
-Ring of Fire thing. Yes, sir. All right. Thank you very much for the call. Have a good morning, east of the Rockies. You're on the air.
+Ring of Fire thing. Yes, sir.
+
+[03:21:39] Caller 46 (Dan):  
+Yeah.
+
+[03:21:39] Art Bell:  
+All right. Thank you very much for the call. Have a good morning, east of the Rockies. You're on the air.
 
 [03:21:45] Caller 47:  
 Yes.

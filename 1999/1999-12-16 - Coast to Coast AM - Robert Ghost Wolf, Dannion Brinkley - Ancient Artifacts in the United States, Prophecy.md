@@ -473,7 +473,13 @@ Even, you mean even at the very end, you didn't tell him.
 Never told him. He thinks somebody has a collection of stuff that was stolen. Boy, who knows that? We dug it up before 1492.
 
 [00:24:16] Art Bell:  
-My God! We're gonna have a good time with Zahi, or what? Well, I wouldn't have too good a time, Dan. You're gonna end up at the bottom of a 50-foot pit somewhere below one of the pyramids.
+My God!
+
+[00:24:17] Dannion Brinkley:  
+Are we gonna have a good time with Zahi, or what?
+
+[00:24:19] Art Bell:  
+Well, I wouldn't have too good a time, Dan. You're gonna end up at the bottom of a 50-foot pit somewhere below one of the pyramids.
 
 [00:24:29] Robert Ghost Wolf:  
 He'd probably find his way out.
@@ -1616,13 +1622,19 @@ Absolutely. Yeah. And I would also add that sometimes they'll use any measure th
 I know. I just thought I'd bring that up so people understand why we're not telling them where it is. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [01:43:02] Caller 5:  
-Hello there. Hi. How you guys doing today?
+Hello there.
+
+[01:43:03] Art Bell:  
+Hi.
+
+[01:43:04] Caller 5:  
+How you guys doing today?
 
 [01:43:06] Art Bell:  
 All right.
 
 [01:43:06] Caller 5:  
-And congratulations on your book.
+And congratulations, Art, on your book.
 
 [01:43:08] Art Bell:  
 Thank you.
@@ -1895,10 +1907,10 @@ Nineteen. Got it right in front of me. Oh yeah, we were talking about that earli
 So much more. Reminds me of what our guest was speaking about in New Mexico.
 
 [01:53:05] Art Bell:  
-Yeah, it does, doesn't it? Yeah.
+Yeah, it does, doesn't it?
 
 [01:53:10] Robert Ghost Wolf:  
-It's going to be real hard for people to realize that it's all one thing, isn't it?
+Yeah. It's going to be real hard for people to realize that it's all one thing, isn't it?
 
 [01:53:14] Art Bell:  
 Yeah, you know what's going to happen. You're going to really get attacked. You know, I can see from all of this presentation, you're going to get attacked, Robert. I guarantee it.

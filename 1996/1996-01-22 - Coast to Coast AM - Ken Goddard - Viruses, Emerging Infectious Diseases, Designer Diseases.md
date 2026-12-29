@@ -1152,7 +1152,7 @@ No, my boss is in Portland, Portland, as a matter of fact.
 Okay, so would you go to your boss and say, "Look, what I've got, boss. What do we do?"
 
 [00:41:31] Ken Goddard:  
-No, the first thing we would do is we would first of all probably be looking at each other and probably do a little bit of retesting. I'm assuming we found something of high interest. I should explain it. You know, from my standpoint, was I was told there's 50 billion stars out there in our galaxy, and some 50 billion galaxies. You know, the chances of something else out there really good.
+No, the first thing we would do is we would first of all probably be looking at each other and probably do a little bit of retesting. I'm assuming we found something of what we might call high interest. I should explain it. You know, from my standpoint, was I was told there's 50 billion stars out there in our galaxy, and some 50 billion galaxies. You know, the chances of something else out there really good.
 
 [00:41:53] Art Bell:  
 Oh, you're darn right.

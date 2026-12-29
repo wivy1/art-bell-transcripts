@@ -248,7 +248,13 @@ Yeah. All right. Well, the next one decides it then. All right. Thank you very m
 I think it's trash, Art.
 
 [00:25:05] Art Bell:  
-Trash? All right. All right. Well, are you sure?
+Trash?
+
+[00:25:06] Caller 5:  
+Yeah, I do.
+
+[00:25:06] Art Bell:  
+All right. All right. Well, are you sure?
 
 [00:25:09] Caller 5:  
 Well, I'm not positive, but I've read a lot of books on aviation. I think that a C-123 was an old prop-driven job from quite a few years ago, and it probably doesn't have like very good de-icing boots on it. And why would it need it in Texas?
@@ -1807,13 +1813,19 @@ Left our camera.
 Now that that's weird already.
 
 [01:16:52] Caller 44 (John):  
-Well, we couldn't figure out why the devil. You know, they took travelers' checks. They took my watch. They took a lot of my wife's jewelry. I've
+Well, we couldn't figure out why the devil. You know, they took travelers' checks. They took my watch. They took a lot of my wife's jewelry.
 
 [01:17:04] Art Bell:  
-Got you everything but
+I've got you. Everything but the camera.
 
 [01:17:05] Caller 44 (John):  
-The camera. Everything of value, but left our camera. It was a fairly expensive camera. It was a Canon with a sure an expensive lens.
+They took everything of value, but left our camera. It was a fairly expensive camera. It was a Canon with a-
+
+[01:17:10] Art Bell:  
+Sure.
+
+[01:17:11] Caller 44 (John):  
+An expensive lens.
 
 [01:17:12] Art Bell:  
 All right.
@@ -4887,10 +4899,10 @@ Hey, Rocky, watch me pull a chupacabra out of my head.
 People are consumed with that, aren't they? Wildcard line, you're on the air.
 
 [03:11:41] Caller 210 (Anson):  
-Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go? I
+Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go?
 
 [03:11:53] Art Bell:  
-Don't know. First-time caller line, you're on the air. East of the Rockies, you're on the air.
+I don't know. First-time caller line, you're on the air. East of the Rockies, you're on the air.
 
 [03:12:01] Caller 211:  
 Yes, Art, Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.

@@ -582,10 +582,16 @@ Okay, I'm curious about something, Matthew, and you may not have the answer to t
 Okay.
 
 [01:04:16] Art Bell:  
-But you are, as your own description, a hardline atheist. How many people like yourself in this country do you think there are? I mean, we know, for example, how many Catholics and how many, and so forth, and so on. So, how many people like you?
+But you are, as your own description, a hardline atheist. How many people like yourself in this country do you think there are? I mean, we know, for example, how many Catholics and how many, and so forth, and so on. So, how many people like you-
 
 [01:04:36] Matthew Alper:  
-Well, there's me. There's Steve. There's this guy Jimmy down the block.
+Well, there's me.
+
+[01:04:37] Art Bell:  
+Are there?
+
+[01:04:37] Matthew Alper:  
+There's Steve. There's this guy Jimmy down the block.
 
 [01:04:41] Art Bell:  
 No, I was honestly searching.
@@ -1116,7 +1122,13 @@ Do you believe in the devil?
 Of course not.
 
 [01:55:23] Art Bell:  
-Okay, well that's something. What about the existence of evil on Earth? And I mean real evil. We've had lots of recent examples of serious evil.
+Okay, well that's something. What about the existence of evil on Earth?
+
+[01:55:30] Matthew Alper:  
+Okay.
+
+[01:55:30] Art Bell:  
+And I mean real evil. We've had lots of recent examples of serious evil.
 
 [01:55:36] Matthew Alper:  
 Okay, evil's a great word. There's some evil people out there, but when I refer to evil, I put it in quotes because just as I don't believe in God, I don't believe in evil. Because evil would signify the way you're suggesting it - that there are forces at work, as if there's like a spiritual good and a spiritual evil. And again, I refer back to the brain. I believe that good and evil are categories by which we are wired to perceive certain aspects of human behavior. So it's our nature to look at people who, let's say, commit destructive acts against the community and be repulsed by them to come up with words that indicate evil and that they should be punished. And these are universals in every culture. Of course, it's necessary that we judge those who want to hurt us in a negative way. And this is these are this is the language of basically keeping us alive as a social organism.

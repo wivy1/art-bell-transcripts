@@ -13,7 +13,7 @@ Good evening, Art.
 Good evening, sir. Where are you?
 
 [00:06:50] Caller 1:  
-I'm in Portland.
+I'm in Portland, Oregon.
 
 [00:06:51] Art Bell:  
 Portland, Oregon. Okay.

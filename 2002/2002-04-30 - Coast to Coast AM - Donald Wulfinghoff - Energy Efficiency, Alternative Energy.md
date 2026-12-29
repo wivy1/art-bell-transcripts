@@ -806,7 +806,13 @@ So that technique would work for about 12 hours, and then it would cease to be a
 Yes.
 
 [01:14:08] Donald Wulfinghoff:  
-In which you lay pipes in the ground horizontally, or alternatively, you can and that takes a lot of surface area. Doesn't? Isn't any good for heavily populated areas. The other way you do it is you drive the heat exchanger straight down in a well, typically three to five hundred feet deep, and you have a series of these wells, and then you run a heat pump off of that. Now the problem with that is obvious. It's expensive.
+In which you lay pipes in the ground horizontally, or alternatively, you can and that takes a lot of surface area. Doesn't? Isn't any good for heavily populated areas. The other way you do it is you drive the heat exchanger straight down in a well, typically three to five hundred feet deep, and you have a series of these wells.
+
+[01:14:29] Art Bell:  
+Wow.
+
+[01:14:29] Donald Wulfinghoff:  
+And then you run a heat pump off of that. Now the problem with that is obvious. It's expensive.
 
 [01:14:36] Art Bell:  
 Yeah.
@@ -1808,7 +1814,13 @@ And one of the things coming from private industry into the business I am now. I
 It is in the building codes, actually. I can. I happen to sit on the committee that writes the energy code for the United States, and here's how it works. In 1992, Congress passed a law that requires every jurisdiction in the United States to include energy efficiency in its building codes, and if it doesn't have a building code, to have one that if nothing else includes energy efficiency. So there is no city, town, or county, or state in the United States that does not have an energy code by law. An energy code exists everywhere within the United States. The problem is that, with the exception of very few jurisdictions, it's not enforced.
 
 [02:27:23] Caller 12 (James):  
-Right, exactly, and I guess that's more to my point. And one of the things that you were talking about earlier is that we need to build our houses and do the insulation and so on and so forth. And I don't know if this is a factor that you just didn't get into, or but it is indoor air quality, especially when we start adding insulation into the homes, where that's actually sealing them tighter, and we need to, in turn, get that air exchange a quarter per hour, depending on you know the size of the building.
+Right, exactly, and I guess that's more to my point. And one of the things that you were talking about earlier is that we need to build our houses and do the insulation and so on and so forth. And I don't know if this is a factor that you just didn't get into, or but it is indoor air quality, especially when we start adding insulation into the homes, where that's actually sealing them tighter.
+
+[02:27:47] Art Bell:  
+Yep.
+
+[02:27:47] Caller 12 (James):  
+And we need to, in turn, get that air exchange a quarter per hour, depending on you know the size of the building.
 
 [02:27:56] Art Bell:  
 Man has a very good point. As you insulate, you also insulate against airflow, and air quality inside tends to deteriorate. Don,

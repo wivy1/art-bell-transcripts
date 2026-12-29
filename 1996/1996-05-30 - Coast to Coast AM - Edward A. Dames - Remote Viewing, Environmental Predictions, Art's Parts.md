@@ -318,10 +318,22 @@ I you know we'll try
 Another thing. I find it hard to believe is that one thing that goes around that you're talking about about that what is it called the chucacabra or?
 
 [00:34:24] Art Bell:  
-It is my mission in life to get people to pronounce that correctly. So follow me, Chupa C H Chupa Cobra. Oh, there you go.
+It is my mission in life to get people to pronounce that correctly. So follow me, Chupa. C H-
+
+[00:34:31] Caller 4 (Corey):  
+Chupa.
+
+[00:34:32] Art Bell:  
+Chupacabra.
+
+[00:34:32] Caller 4 (Corey):  
+Chupacabra.
+
+[00:34:33] Art Bell:  
+Oh, there you go. Yes.
 
 [00:34:34] Caller 4 (Corey):  
-Yes. Yeah. I went to your website the other night and I saw the picture of it, and it is definitely scary.
+Yeah. I went to your website the other night and I saw the picture of it, and it is definitely scary.
 
 [00:34:41] Art Bell:  
 But ugly, I call it. It is but ugly, isn't it?
@@ -845,7 +857,13 @@ Right. Well, radio. Look, radio stations. Thank you very much for the call. I'll
 Be nice. You attract more with what is it, honey, than vinegar or something. First-time caller line, you're on the air.
 
 [01:38:30] Caller 10:  
-Art. Yes. Oh, I can't believe it.
+Art?
+
+[01:38:31] Art Bell:  
+Yes.
+
+[01:38:32] Caller 10:  
+Oh, I can't believe it.
 
 [01:38:34] Art Bell:  
 Believe it.

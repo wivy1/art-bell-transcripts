@@ -1171,7 +1171,13 @@ Those are very noisy aircraft.
 Oh, for a C-130 would rattle your teeth at 150 feet, and it also would be doing something called flying, which this wasn't. Little Rock, Arkansas brings Rick for Doctor Koontz. Good morning,
 
 [02:31:50] Caller 15 (Rick):  
-Hey Doctor Koontz. Mr. Bell, absolutely, this is the most fascinating listening to, and I understand the question I have here is Newton's law. You know, for every action, there is an opposite and equal reaction, and why can't that apply to energy? And I think that's what Doctor Koontz is trying to say, in a way,
+Hey Doctor Koontz. Mr. Bell, absolutely, this is the most fascinating listening to, and I understand the question I have here is Newton's law. You know, for every action, there is an opposite and equal reaction,
+
+[02:32:08] Art Bell:  
+Right.
+
+[02:32:08] Caller 15 (Rick):  
+and why can't that apply to energy? And I think that's what Doctor Koontz is trying to say, in a way,
 
 [02:32:17] Art Bell:  
 He is saying that.

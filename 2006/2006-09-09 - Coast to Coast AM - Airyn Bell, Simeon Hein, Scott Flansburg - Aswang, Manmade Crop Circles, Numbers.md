@@ -1110,10 +1110,10 @@ Well, it's done. The calendar you can download that for free at `thehumancalenda
 You don't think that the people who organized, hijacked those aircraft, and attacked us knew the kind of numerical answers to the questions with regard to how many people were on a given aircraft, the flight numbers. You mentioned the 254th day of the year, they could not possibly, Scott, have known all of this prior to their actions.
 
 [01:54:06] Scott Flansburg:  
-All of them, except for the number of passengers on the plane, the flight numbers were easily could be chosen because -
+All of them, except for the number of passengers on the plane, the flight numbers were easily could be chosen because they're consistent.
 
 [01:54:12] Art Bell:  
-That's true.
+That's true. Yes.
 
 [01:54:14] Scott Flansburg:  
 Everything you said is possible, except for the number of passengers. So if you want to call that a coincidence, that's cool. But I really do think that whoever came up with this plan thought this out because these are religious based ideas and religion and calendars. You know, religion is just man trying to avoid the end of time of their own. You know, death. You know, so religion and time all come together. And I mean, why wouldn't they take the time to consider all these numbers? They have the people, they have the time, and they understand us. I mean, you know, we're English is the most dominant language on the planet, so it's not like we're a third world country.

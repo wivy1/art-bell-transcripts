@@ -313,10 +313,16 @@ Yeah, if you're going to kill yourself, there's much more positive ways of doing
 Well,
 
 [00:35:02] Caller 5 (Robert):  
-Especially when you're trying to point a gun back. I
+Especially when you're trying to point a gun back. I mean-
 
 [00:35:05] Art Bell:  
-Would substitute effective rather than positive. Okay. Effective, yeah, as in blowing the top of your head off, of course, but I am fairly well satisfied, fairly well satisfied, that it was a suicide. You know what I'm interested in more than anything else. If you had been the one who got onto the story about the controversy regarding his wearing of the V medals, would you have pursued the story? Was it a legitimate story? Or do you think you would have regrets for having pursued that story in view of his suicide? West of the Rockies, you're on the Air.
+I would substitute effective rather than positive.
+
+[00:35:09] Caller 5 (Robert):  
+Okay.
+
+[00:35:11] Art Bell:  
+Effective, yeah, as in blowing the top of your head off, of course, but I am fairly well satisfied, fairly well satisfied, that it was a suicide. You know what I'm interested in more than anything else. If you had been the one who got onto the story about the controversy regarding his wearing of the V medals, would you have pursued the story? Was it a legitimate story? Or do you think you would have regrets for having pursued that story in view of his suicide? West of the Rockies, you're on the Air.
 
 [00:35:57] Caller 6 (Mark):  
 Hi, Art. How are you doing? This is Mark.
@@ -1564,13 +1570,13 @@ First of all, you're an adult. You know from right from wrong.
 What?
 
 [01:31:47] Caller 24 (Curtis):  
-You heard me. You know from right from wrong. You're not better than me or anybody else. Your blood is red. You breathe air. How the hell are you better than anybody else? Oh,
+You heard me. You know from right from wrong. You're not better than me or anybody else. Your blood is red. You breathe air. How the hell are you better than anybody else?
 
 [01:31:55] Caller 23 (Douglas):  
-I'm
+Oh, I'm smarter than you.
 
 [01:31:56] Caller 24 (Curtis):  
-Sorry. You need to explain that to me. I think you're misinterpreting history from your ancestors, from your plantation owners. I think that's what I think you just want to just make yourself feel as though you you are. Well, you're wrong about all this history. Your ancestors, slaves, the black race, and blah blah blah blah. You need to get over it, okay? You need to check yourself. You're not better. If the roles were reversed and the black race was here first and brought Caucasians here and slay them, then I would probably have the kind of ugly attitude that you have now. You see?
+You need to explain that to me. I think you're misinterpreting history from your ancestors, from your plantation owners. I think that's what I think you just want to just make yourself feel as though you you are. Well, you're wrong about all this history. Your ancestors, slaves, the black race, and blah blah blah blah. You need to get over it, okay? You need to check yourself. You're not better. If the roles were reversed and the black race was here first and brought Caucasians here and slay them, then I would probably have the kind of ugly attitude that you have now. You see?
 
 [01:32:23] Caller 23 (Douglas):  
 You know, your arguments on this show demonstrate your inferiority right there. What is the question?
@@ -2119,10 +2125,16 @@ It it to me to me it it it makes me sick. You know.
 Well.
 
 [01:58:20] Caller 28 (Dale):  
-I can't see the comprehension of it. You
+I can't see the comprehension of it.
 
 [01:58:23] Caller 29 (Shirley):  
-Have a virus. I feel sorry for you. You said that I do. I truly do. No, I think you're missing the big picture.
+You have a virus. I feel sorry for you. You said that- I do. I truly do.
+
+[01:58:30] Caller 28 (Dale):  
+No, it-
+
+[01:58:30] Caller 29 (Shirley):  
+Because I think you're missing the big picture.
 
 [01:58:33] Art Bell:  
 Listen, you two. I've got a news break coming up. Okay,

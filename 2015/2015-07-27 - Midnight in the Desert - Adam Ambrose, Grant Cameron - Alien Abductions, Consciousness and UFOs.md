@@ -36,10 +36,10 @@ Yes.
 Excellent.
 
 [00:09:13] Adam Ambrose:  
-Yes, I can.
+Yes, I can. Yes.
 
-[00:09:13] Art Bell:  
-Yes. Okay. All right, Adam. Let us begin with you. You have had many abductions, but there are two in particular that I want to talk to you about tonight. And one was a schoolyard landing of a craft with mass witnesses. And somewhere in the back of my brain, Adam, it seems to me I heard about this in a story on the internet or on the news or somewhere. Is that possible?
+[00:09:14] Art Bell:  
+Okay. All right, Adam. Let us begin with you. You have had many abductions, but there are two in particular that I want to talk to you about tonight. And one was a schoolyard landing of a craft with mass witnesses. And somewhere in the back of my brain, Adam, it seems to me I heard about this in a story on the internet or on the news or somewhere. Is that possible?
 
 [00:09:41] Adam Ambrose:  
 This story has not been out in on the national level. It's been talked about a little on the internet recently.
@@ -155,11 +155,23 @@ At this point, yeah, definitely. I was stunned. I was not particularly feeling l
 [00:15:38] Art Bell:  
 So you were conscious.
 
+[00:15:38] Adam Ambrose:  
+It's just that I wasn't-
+
 [00:15:40] Art Bell:  
 Your consciousness was working just fine. Okay.
 
+[00:15:40] Adam Ambrose:  
+I was conscious.
+
 [00:15:43] Adam Ambrose:  
-It's just that they had taken away the fear for me, and not necessarily as effectively for others. Okay. So now this craft is sitting about 30 feet away from me. I see a door. I don't know how else to explain it. A pretty small, like a hatch, open, and there was this opening in the craft. And the next thing I remember, I saw a bright flash of light. And I don't remember seeing a like a being get out of the craft through the hatch. But after the bright flash of light dissipated, there was a translucent ball. There was actually three of them, and there was I could see inside it. There was a being Inside each one, and they floated. They floated over the grass toward us. Now I was standing toward the back of the playground near the fence, so there was children surrounding it. You know, there were ones in the back, way back. So I had a good view, like front-on view. And the next memory is that this translucent ball just kept moving up closer and closer to me. Now, at some point in here, as it was moving closer and closer, it got quiet. It got really eerily just quiet. All you know, the kids that were yelling stopped, and I could see around me that they were frozen, like statues. They were switched off, and I couldn't move either. I had this frozen state that came over me. I was paralyzed.
+It's just that they had taken away the fear for me, and not necessarily as effectively for others.
+
+[00:15:49] Art Bell:  
+Okay.
+
+[00:15:49] Adam Ambrose:  
+So now this craft is sitting about 30 feet away from me. I see a door. I don't know how else to explain it. A pretty small, like a hatch, open, and there was this opening in the craft. And the next thing I remember, I saw a bright flash of light. And I don't remember seeing a like a being get out of the craft through the hatch. But after the bright flash of light dissipated, there was a translucent ball. There was actually three of them, and there was I could see inside it. There was a being Inside each one, and they floated. They floated over the grass toward us. Now I was standing toward the back of the playground near the fence, so there was children surrounding it. You know, there were ones in the back, way back. So I had a good view, like front-on view. And the next memory is that this translucent ball just kept moving up closer and closer to me. Now, at some point in here, as it was moving closer and closer, it got quiet. It got really eerily just quiet. All you know, the kids that were yelling stopped, and I could see around me that they were frozen, like statues. They were switched off, and I couldn't move either. I had this frozen state that came over me. I was paralyzed.
 
 [00:17:23] Art Bell:  
 I completely understand. And by the way, Grant, feel free to ask a question at any point during this. You want?
@@ -671,7 +683,13 @@ Wow. Well, of course, they're probably on a site that kind of leans that way any
 A site? Well, no, these are people that are being questioned. What's happened is they've gone to the experiencers to find out the para- the common elements in the experiencers.
 
 [01:08:05] Art Bell:  
-All right. But what I'm saying is these are experiencers, so you would expect it to be skewed in that direction. For example, if somebody were to ask me a question, I've had a close encounter, and I'm heck yeah, I'm going to answer yes. Yeah, okay, so that's fair. All right, so if you would give me this thing that I'm hearing about with you about Vice President Dick Cheney, incidentally, they just found out where he was hiding. There's something to do with Cheney and UFOs. What's up?
+All right. But what I'm saying is these are experiencers, so you would expect it to be skewed in that direction. For example, if somebody were to ask me a question, I've had a close encounter, and I'm heck yeah, I'm going to answer yes.
+
+[01:08:20] Grant Cameron:  
+Mm-hmm. Yeah, okay.
+
+[01:08:21] Art Bell:  
+I think so. That's fair. All right, so if you would give me this thing that I'm hearing about with you about Vice President Dick Cheney, incidentally, they just found out where he was hiding. There's something to do with Cheney and UFOs. What's up?
 
 [01:08:41] Grant Cameron:  
 Well, I had the opportunity to talk to Dick Cheney. I had been interested in who had the answer to what I had seen in 1975. I had a sighting.

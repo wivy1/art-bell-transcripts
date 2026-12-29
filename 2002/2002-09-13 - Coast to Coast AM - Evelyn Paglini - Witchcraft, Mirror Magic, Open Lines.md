@@ -119,10 +119,10 @@ Dead druids. Well, I can mention that first.
 Is that like a rock group? The Dead Druids?
 
 [00:28:13] Caller 3 (Andrea):  
-Hey, you know, I heard you just mentioned something. Locally, there's a place called Altadena. It's above Pasadena, and a friend of mine was written up in a local paper and an ancient archaeology magazine about finding a stone marker written by druids and Celts 1,500 years ago in memory of one of their number that died 1,500 years ago in this area of Southern California.
+Hey, you know, I heard you just mentioned something. Locally, there's a place called Altadena. It's above Pasadena, and a friend of mine was written up in a local paper and an ancient archaeology magazine about finding a stone marker written by druids and Celts 1,500 years ago in memory of one of their number that died 1,500 years ago in this area of Southern California. So-
 
 [00:28:45] Art Bell:  
-I'd definitely be a dead druid.
+Well, I'd definitely be a dead druid.
 
 [00:28:47] Caller 3 (Andrea):  
 That would be a dead druid, and of course, there's a lot of controversy.
@@ -584,7 +584,13 @@ Well, I agree with that wholeheartedly, and so there is the very negative side. 
 Yes, we have.
 
 [00:52:42] Art Bell:  
-So that coexists hand in hand with the brighter side, and so there is a godly way to manipulate material things in our real world. Is that's what you maintain, right?
+So that exists, coexists-
+
+[00:52:45] Evelyn Paglini:  
+Hand in hand.
+
+[00:52:46] Art Bell:  
+Hand in hand with the brighter side, and so there is a godly way to manipulate material things in our real world. Is that's what you maintain, right?
 
 [00:52:58] Evelyn Paglini:  
 Yes, for a positive outcome, where it is not harming but helping others. But then, of course, there is the choice because with that same knowledge.
@@ -1829,7 +1835,7 @@ I lived. I'll tell you, I lived about a block away.
 Oh,
 
 [02:20:08] Caller 10 (Sam):  
-And I didn't hear anything. She was a marvelous woman, and I really missed her when after she left. She didn't stick around too long, and but I was really impressed with you. And I know since you left Chicago, you've done a lot of wonderful things, and I wish you the best, Evelyn. And I'm so glad I got through.
+And I didn't hear anything. She was a marvelous woman, and I really missed her when after she left. She didn't stick around too long, and but I was really impressed with you. And I know since you left Chicago, you've done a lot of wonderful things, and I wish you the best, Evelyn. And I'm so glad I got through to talk to you.
 
 [02:20:30] Evelyn Paglini:  
 Thank you so much.

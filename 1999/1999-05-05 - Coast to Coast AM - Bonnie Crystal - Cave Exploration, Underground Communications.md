@@ -1666,10 +1666,10 @@ Just doesn't make sense.
 But yet it is a frontier, and it's right underneath us.
 
 [02:00:09] Art Bell:  
-All right, wildcard line. You're on the air with Bonnie Crystal and Art Bell.
+All right, wildcard line. You're on the air with Bonnie Crystal and Art Bell. Good morning.
 
 [02:00:13] Caller 3 (Andy):  
-Good morning. Hi, Art. This is Andy from Largo, Florida.
+Hi, Art. This is Andy from Largo, Florida.
 
 [02:00:15] Art Bell:  
 Hi, Andy.

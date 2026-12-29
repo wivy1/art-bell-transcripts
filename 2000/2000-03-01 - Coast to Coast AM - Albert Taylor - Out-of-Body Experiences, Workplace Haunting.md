@@ -1324,13 +1324,25 @@ Possible.
 There are a group of scientists now who believe that complex life, like us, is rare. So rare, there may not be any anywhere else. We may be the only ones.
 
 [01:17:17] Albert Taylor:  
-Yeah, but there's people walking both sides of that line, though. You know, there's people that like Carl Sagan, and I mean, if you do it mathematically, that there may be billions of life forms like us, because of all the billions and billions, as he used to say, galaxies and in the universe. So I don't know, you know, art and see. I was walking that line for a long time, but then now I got this spiritual thing going on, and I'm thinking, well, wait a minute, it's not what I thought it was. So everything that I thought I believed, being in the scientific world, has been really challenged, and I've had to, in some and a lot of areas, bend and even let it give way and totally release it because of the things that have been happening to me that I cannot deny, like leaving the body. That changed a lot of my ideas on what we were.
+Yeah, but there's people walking both sides of that line, though. You know, there's people that like Carl Sagan, and I mean, if you do it mathematically, that there may be billions of life forms like us, because of all the billions and billions, as he used to say, galaxies and in the universe. So I don't know, you know, art and see. I was walking that line for a long time, but then now I got this spiritual thing going on, and I'm thinking, well, wait a minute, it's not what I thought it was. So everything that I thought I believed, being in the scientific world, has been really challenged, and I've had to, in some and a lot of areas, bend and even let it give way and totally release it because of the things that have been happening to me that I cannot deny, like leaving the body. That changed a lot of my ideas
+
+[01:18:08] Art Bell:  
+Yeah.
+
+[01:18:08] Albert Taylor:  
+on what we were. And, and-
 
 [01:18:09] Art Bell:  
-It would. It certainly would. Yes. Yeah.
+It would. It certainly would. Yes.
+
+[01:18:11] Albert Taylor:  
+Yeah.
+
+[01:18:12] Art Bell:  
+Oh-
 
 [01:18:12] Albert Taylor:  
-Oh, and I don't think of it as an. I used to think of life on Earth as this accident, but I don't think of it that way anymore. It's definitely a plan.
+And I don't think of it as an. I used to think of life on Earth as this accident, but I don't think of it that way anymore. It's definitely a plan.
 
 [01:18:22] Art Bell:  
 Creation.
@@ -2544,22 +2556,28 @@ But
 But there are some like I have this one woman who has breast cancer, who wrote me and she's inquiring about what's you know going to happen to her and what can she expect. People like that, I respond right away. I've gotten some people who are suicidal, I respond immediately to them and I refer them to someone that can help them. So I do a triage kind of thing also.
 
 [02:34:51] Art Bell:  
-All right, phones, phones. East of the Rockies, you're on the air with Dr. Albert Taylor. Hi. Hello.
+All right, phones, phones. East of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:34:58] Caller 7:  
-Hello. Oh, hi.
+Hello.
 
 [02:34:58] Art Bell:  
+Hello.
+
+[02:34:59] Caller 7:  
+Oh, hi.
+
+[02:35:00] Art Bell:  
 Hi there. Where are you, preacher?
 
 [02:35:00] Caller 7:  
 I am in Chicago.
 
 [02:35:01] Art Bell:  
-Chicago.
+Chicago. All right.
 
 [02:35:02] Caller 7:  
-All right. Right.
+Right.
 
 [02:35:02] Art Bell:  
 Okay.
@@ -3275,17 +3293,20 @@ All right. I want the caller, and I'll both of you just hold on a moment. We're 
 [03:11:56] Art Bell:  
 Now here is an interesting fax. It says, "Art, I had an OBE in the middle of the day in a dentist chair. I was quietly trying to do self hypnosis on myself to keep calm while the dentist worked on me. Then I popped out of my body. I was elevated in a corner of the room. I was elated, but at the side of my arm, I bobbed back. Too bad. That's a Gail in Las Vegas. I suppose it's Crystal. I had a lot of it. I, I, I know I plumbed the depths of root canals, and if there was ever a time anybody would want to leave their body, that definitely would be it. And I've never managed. I've always, I've always felt that little, you know, they. I don't know if you've ever had a root canal, but even if you've been anesthetized, you know, had good anesthetic, they take this little thing and they don't call it a root canal for nothing. They actually, it's like roto-rooter for your gums, you know. After they yeah, they turn it, twist it, you can feel it going down inside, and then when they think they've got it in far enough, they yank it out, and the root comes out with it. So if ever there was a time to be out on your body, that certainly would be it. Albert Taylor is here, and he'll be right back.
 
-[03:14:12] Art Bell:  
-Here's Al Taylor once again, Doctor Al Taylor, and caller, you're back on the line again. You know, I wonder if all the really good .com domain names are gone, and if they are, are they all gone? I mean, all the names like catpoop.com, footfungus.com, whatever. Wonder if they're all really gone.
+[03:14:14] Art Bell:  
+You know, I wonder if all the, the really good .com domain names are gone, and if they are, are they all gone? I mean, all the names like catpoop.com, footfungus.com, whatever. Wonder if they're all really gone. Anyway. Here's Al Taylor once again, Doctor Al Taylor, and caller, you're back on the line again.
 
-[03:14:36] Caller 15:  
+[03:14:37] Caller 15:  
+Hello.
+
+[03:14:37] Albert Taylor:  
 Hello.
 
 [03:14:37] Art Bell:  
-Hello. Yes.
+Hello. Yes. Hi.
 
 [03:14:38] Caller 15:  
-Hi. Yeah. Yeah. He was name dropping Dannion Brinkley about the great work with the hospices and you know people feed the poor. But my question was specifically this: that I know, and you have stated this, Art, on your show that when this sort of event occurs, there's a tremendous amount of fear. And the point is, I have seen just as your your guest
+Yeah. Yeah. He was name dropping Dannion Brinkley about the great work with the hospices and you know people feed the poor. But my question was specifically this: that I know, and you have stated this, Art, on your show that when this sort of event occurs, there's a tremendous amount of fear. And the point is, I have seen just as your your guest
 
 [03:15:05] Art Bell:  
 The hooded hooded

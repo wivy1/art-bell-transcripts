@@ -1648,8 +1648,11 @@ Are you talking about the Air Force? Are you talking about the Air Force press c
 [02:31:52] Caller 3:  
 Oh my goodness, Colonel. I'm talking about Colonel Haynes.
 
-[02:31:56] Richard C. Hoagland:  
-All right, I'm talking about the government. Art, please be a little gentle here. Please take careful attention.
+[02:31:56] Caller 3:  
+All right, I'm talking about the government.
+
+[02:31:58] Richard C. Hoagland:  
+Art, Art, Art, please be a little gentle here. Please take careful attention.
 
 [02:32:02] Art Bell:  
 Well, look, they've got to pay. Look, the devil's in the details, and I'm not going to let somebody. I am not going to let somebody be called a liar who is not a liar. But
@@ -1822,14 +1825,17 @@ Yes.
 [02:40:49] Caller 4:  
 I wanted to know if he thinks that the United States and NASA isn't good enough to land on Mars.
 
-[02:40:57] Art Bell:  
+[02:40:57] Richard C. Hoagland:  
 What do you mean isn't good enough?
 
-[02:40:59] Caller 4:  
-Technically competent.
+[02:40:59] Art Bell:  
+Technically competent, you mean?
 
-[02:41:00] Art Bell:  
-You mean you don't think we're competent enough to do that? All right, that is a fair question. Are we competent enough to land on Mars?
+[02:41:00] Caller 4:  
+Yeah. You don't think we're competent enough to do that?
+
+[02:41:03] Art Bell:  
+All right, that is a fair question. Are we competent enough to land on Mars?
 
 [02:41:07] Richard C. Hoagland:  
 Well, we've done it. We did it in Viking. We did it twice.

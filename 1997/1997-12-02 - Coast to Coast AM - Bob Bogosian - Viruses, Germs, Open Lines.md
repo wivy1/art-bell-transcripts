@@ -156,7 +156,19 @@ Yep.
 But I, you know, I figure, you know, if the world was really going to come to an end, that you know, he would try to make it as cheap as possible.
 
 [00:17:12] Art Bell:  
-Well, there's a million ways that you could look at it. In other words, he needs the money to go and do what he's going to do. Yeah, and he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars' worth of courses anymore. So, who knows?
+Well, there's a million ways that you could look at it. You know?
+
+[00:17:16] Caller 2 (John):  
+Yeah.
+
+[00:17:17] Art Bell:  
+In other words, he needs the money to go and do what he's going to do.
+
+[00:17:21] Caller 2 (John):  
+Yeah.
+
+[00:17:22] Art Bell:  
+And he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars' worth of courses anymore. So, who knows?
 
 [00:17:43] Caller 2 (John):  
 Yeah.
@@ -758,7 +770,13 @@ Yes, sir. Mr. Harry, I'll spell it, S-A-K-A-S-E-G-A-W-A, 71 at that time.
 Yeah.
 
 [00:40:34] Caller 12 (Robert):  
-Shown here remembers the light bulb during the 1920s wedding. He opened Harry's garage in Salinas, California, 1936. General Electric stopped making the bulb in 1920.
+Shown here remembers the light bulb during the 1920s wedding. He opened Harry's garage in Salinas, California, 1936.
+
+[00:40:44] Art Bell:  
+Mm-hmm.
+
+[00:40:45] Caller 12 (Robert):  
+General Electric stopped making the bulb in 1920.
 
 [00:40:48] Art Bell:  
 All right, I'm going to try and hold you over till the next hour. Can you do that?

@@ -1307,7 +1307,13 @@ But that was enough.
 Yeah.
 
 [01:03:36] Art Bell:  
-Okay, well, so they got the physical evidence, and no doubt they had phone records. Could they connect? The next thing they had to do, right, was connect the use of that box, because you can possess things. Well, maybe you can.
+Okay, well, so they got the physical evidence, and no doubt they had phone records. Could they connect?
+
+[01:03:43] John Draper:  
+Yeah.
+
+[01:03:43] Art Bell:  
+The next thing they had to do, right, was connect the use of that box, because you can possess things. Well, maybe you can.
 
 [01:03:50] John Draper:  
 Well, they had tapes of my voice on the two one one conference.
@@ -1957,13 +1963,10 @@ Dunno.
 Well, such things happen. We'll let it slide. Anyway, here's that caller who's kind of on your case. He's back again. Now you've got the captain.
 
 [01:28:20] Caller 2 (Steve):  
-Okay, yeah, this is Stephen from San Diego.
+Okay, yeah, this is Steve again from San Diego.
 
-[01:28:22] Art Bell:  
-Yes, Steve.
-
-[01:28:23] John Draper:  
-Send me email. By the way, I'll be down there after the tenth of August.
+[01:28:22] John Draper:  
+Yes, Steve. Send me email. By the way, I'll be down there after the tenth of August.
 
 [01:28:27] Caller 2 (Steve):  
 Well, I'm a little reluctant to be in contact with you as I was back 25 years ago. That's cool. Yeah, that's right. That's why I'm poison. You don't want to touch me. Well, you seem to have sort of a Nixon-esque amnesia right now, and I'm wondering if you would also respond to a couple of other issues of why the government was so paranoid about what you were up to, and I'll just run.
@@ -4601,10 +4604,13 @@ Sure, it's www.well, W-E-L-L, dot com forward slash user forward slash crunch.
 That's correct.
 
 [02:45:19] Art Bell:  
-All right, East of the Rockies, you're on the air with Captain Crunch.
+All right, East of the Rockies, you're on the air with Captain Crunch. Hi.
 
 [02:45:21] Caller 29:  
-Hi. Hey. All right. Oh, fantastic. Hey, Captain. How you doing?
+Hey! Art Bell, fantastic. Hey, Captain.
+
+[02:45:25] John Draper:  
+How you doing?
 
 [02:45:25] Art Bell:  
 Where are you, sir?
@@ -4678,14 +4684,26 @@ Crunch at Well dot com. All right. West of the Rockies, you're on the air with C
 [02:47:10] Caller 30:  
 Hi, and in 209 Fresno.
 
-[02:47:14] Caller 30:  
-All right. have a couple of questions. One, a few years back, they had a crack on the master locks. The master locks. I mean, it's a common thing. Everybody has one. You know, the combination one.
+[02:47:14] Art Bell:  
+All right.
 
-[02:47:26] Caller 30:  
+[02:47:15] Caller 30:  
+I have a couple of questions.
+
+[02:47:16] John Draper:  
+Sure.
+
+[02:47:16] Caller 30:  
+One, a few years back, they had a crack on the master locks. The master locks. I mean, it's a common thing. Everybody has one. You know, the combination one.
+
+[02:47:26] John Draper:  
 Yeah.
 
-[02:47:27] John Draper:  
-Yeah. They rebuilt. They had to rebuild all their master locks because somebody figured out how to crack that. I learned how to manipulate those locks in jail.
+[02:47:27] Caller 30:  
+Yeah. They rebuilt. They had to rebuild all their master locks because somebody figured out how to crack that.
+
+[02:47:33] John Draper:  
+I learned how to manipulate those locks in jail.
 
 [02:47:38] Art Bell:  
 Right.
@@ -5027,7 +5045,13 @@ Yeah, I'm in Denver, Colorado.
 Denver, Arnold.
 
 [02:59:27] Caller 36:  
-And I used to whistle the 2600 cycle tone, and I used to listen to the other tone, and then go home and build oscillators that would duplicate them. Yep. And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened. Yeah, that kind of thing. Yep. But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
+And I used to whistle the 2600 cycle tone, and I used to listen to the other tone, and then go home and build oscillators that would duplicate them.
+
+[02:59:41] Art Bell:  
+Yep.
+
+[02:59:42] Caller 36:  
+And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened. Yeah, that kind of thing. Yep. But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
 
 [03:00:26] Art Bell:  
 All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.

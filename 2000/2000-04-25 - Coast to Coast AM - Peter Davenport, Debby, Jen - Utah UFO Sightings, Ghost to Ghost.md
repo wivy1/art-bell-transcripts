@@ -2690,16 +2690,16 @@ I'm doing very well this morning. How about you?
 All right.
 
 [02:38:33] Caller 21 (Roe):  
-I recently moved to Midland from Austin. I lived in Austin for 30 years. I was a college professor and graphic designer, and I was head of department at the local institute of higher education there. This is in the late '80s. I had been going through a really bad patch in my life. My dog had died. I had lost seven relatives, including my father,
+I recently moved to Midland from Austin. I lived in Austin for 30 years. I was a college professor and graphic designer, and I was head of department at the local institute of higher education there. This is in the late '80s. I had been going through a really bad patch in my life. My dog had died. I had lost seven relatives, including my father, my best friend-
 
 [02:39:01] Art Bell:  
-It seems like it all comes at once, doesn't it?
+It seem- it seems like it all comes at once, doesn't it?
 
 [02:39:04] Caller 21 (Roe):  
-It does. It comes, and when it hits the fan, it just spreads out and random.
+It does. It comes, and when it hits the fan, it just spreads out in tandem.
 
-[02:39:08] Art Bell:  
-Yep.
+[02:39:07] Art Bell:  
+Yep. Yep.
 
 [02:39:09] Caller 21 (Roe):  
 And my best friend had just stabbed me in the back, and we were going through political assassinations at the college, and I had just been demoted that day and put on double secret probation for something I hadn't done. And by the time I got home from work, I was feeling pretty bad.

@@ -956,7 +956,13 @@ No, let's not do that. We'll do this on the radio.
 Oh, okay, yes.
 
 [01:42:35] Art Bell:  
-All right, a couple of questions. One, if Satan knows he will lose, even if he believes he is totally right and justified in what he's doing, then why does he not repent and be forgiven? Surely he is intelligent enough to realize he is fighting a battle he cannot win, and also super intelligent enough to realize that the famous quote by Milton, "It is better to rule in hell than to serve in heaven," is utter baloney. Even if he believes he is totally right and God is totally wrong, God clearly holds all the cards. What is to be gained from continuing a fight against all odds? This useless war would be over in seconds if he just get a clue, and the resultant joy in the universe would know no bounds. No one, even he, is beyond redemption, beyond repentance, beyond forgiveness.
+All right, a couple of questions. One, if Satan knows he will lose, even if he believes he is totally right and justified in what he's doing, then why does he not repent and be forgiven? Surely he is intelligent enough to realize he is fighting a battle he cannot win, and also super intelligent enough to realize that the famous quote by Milton, quote,
+
+[01:42:51] Harlot the Witch:  
+Hmm?
+
+[01:42:51] Art Bell:  
+"It is better to rule in hell than to serve in heaven," end quote, is utter baloney. Even if he believes he is totally right and God is totally wrong, God clearly holds all the cards. What is to be gained from continuing a fight against all odds? This useless war would be over in seconds if he just get a clue, and the resultant joy in the universe would know no bounds. No one, even he, is beyond redemption, beyond repentance, beyond forgiveness.
 
 [01:43:25] Harlot the Witch:  
 That's not the grand scheme of things. God needs an opposer. God needs it, or He would have never existed to begin with. It is almost like we could take this back to Adam and Eve. Why was the serpent allowed? Why was he allowed? Period.

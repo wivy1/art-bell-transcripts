@@ -535,7 +535,13 @@ So you've been holding onto this information for how long?
 Myself for a year.
 
 [00:41:13] Art Bell:  
-For a year sitting on this. So this incident actually occurred over a year ago.
+For a year.
+
+[00:41:14] Robert Raith:  
+I've been sitting on this.
+
+[00:41:15] Art Bell:  
+So this incident actually occurred over a year ago.
 
 [00:41:19] Robert Raith:  
 Yes, about two years ago.
@@ -867,7 +873,7 @@ All right, but there has to be. I interview a man whose name is Richard Hoagland
 Yes.
 
 [01:24:28] Art Bell:  
-He talks of something called hyperdimensional physics, which would seem to explain some of what you're -
+He talks of something called hyperdimensional physics, which would seem to explain some of what you're talk-
 
 [01:24:37] Paul LaViolette:  
 You have to go to higher dimensions to understand this, and it's something that takes a little time, a little visualization. As I was working at this, it took me a while to begin to think in these terms. You know, we are here rooted in a three-dimensional reality, and to think of a fourth-dimensional flux, it takes a little stretching of the mind, a little exercise of imagination.
@@ -1087,7 +1093,7 @@ What message would that be?
 That's the zodiac and astrology lore that's connected with it, and it also includes other constellations that were put up there.
 
 [02:00:27] Art Bell:  
-You know, I was in Rome last year, and I went to the Vatican, and I went to the Sistine Chapel. And as you walk in the front door of the Sistine Chapel, the first thing you see is a gigantic globe with the signs of the zodiac on it. It is remarkable, and it stops you cold. You wouldn't think that Catholicism would embrace the zodiac signs, but there it is, Doctor. Right as you walk into the Sistine Chapel, it's a real shocker.
+You know, I was in Rome last year, and I went to the Vatican, and I went to the Sistine Chapel. And as you walk in the front door of the Sistine Chapel, the first thing you see is a gigantic globe with the signs of the zodiac on it. It is remarkable, and it stops you cold. You wouldn't think that Catholicism would embrace the zodiac signs, but there it is, Doctor. Right when you - as you walk into the Sistine Chapel, it's a real shocker.
 
 [02:01:10] Paul LaViolette:  
 Yeah, if you look at St. Paul's Cathedral there in Rome, at the Vatican, at the four corners of the central place where the architecture cross is there, you see the four Matthew, Mark, Luke, and John, and they have the symbols of the four fixed signs of the zodiac, which form the Sphinx, the astrological Sphinx. What I found is that the Sphinx is a key unlocking the Zodiac message, and the Zodiac itself is in the form of a cryptogram. Now we use this type of technique for communicating to extraterrestrial civilizations with our message that we sent out on Pioneer 10. In doing that, you put your message as a puzzle, and you provide a way to solve the puzzle.
@@ -2196,7 +2202,7 @@ Okay, you have a perspective that goes beyond the three-dimensional realm.
 Beyond any dimension.
 
 [03:29:01] Paul LaViolette:  
-Right. And that's very valid, I believe. I think that ultimately, as we advance, we tend towards that state of mind.
+Right. And that's very valid framework, I believe. I think that, you know, ultimately, as we advance, we tend towards that state of mind.
 
 [03:29:16] Caller 15 (Joshua):  
 But is that an evolution, or is that just where we were the whole time?

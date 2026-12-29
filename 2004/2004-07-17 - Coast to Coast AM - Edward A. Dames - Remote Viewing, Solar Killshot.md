@@ -944,7 +944,13 @@ That's what's going to happen.
 It actually, you know, when we get hit with the results of a flare, it actually depresses the magnetic field. It just pushes it down and depresses it a little bit each one that hits it. So it, boom, boom, boom, boom, boom, and it would be very depressed, and then you could have that one last big corner ball shot.
 
 [01:20:51] Edward A. Dames:  
-That's what I think is going to happen. In fact, NASA is also reporting that these kinds of bursts from the sun over a long period of time could have possibly stripped the water that once covered Mars, after first bringing down its magnetosphere. Once that comes down, and that plasma from the sun comes down to the deck, it's literally blowing off atmosphere and water, right? Yep. And so NASA is suggesting that that may be
+That's what I think is going to happen. In fact, NASA is also reporting that these kinds of bursts from the sun over a long period of time could have possibly stripped the water that once covered Mars, after first bringing down its magnetosphere. Once that comes down, and that plasma from the sun comes down to the deck, it's literally blowing off atmosphere and water, right?
+
+[01:21:15] Art Bell:  
+Yep.
+
+[01:21:15] Edward A. Dames:  
+And so NASA is suggesting that that may be
 
 [01:21:18] Art Bell:  
 What happened to Mars.
@@ -1793,10 +1799,16 @@ No, I wouldn't because I've never looked at and investigated using our specializ
 Right, like they have been through a lot and have had a tough time themselves. I-
 
 [02:24:39] Edward A. Dames:  
-I have no idea. We haven't. We haven't pursued. We've been too focused on this time right here, rather than go forward and do a study on them. Having said that, however, I am very interested in contact. Okay, that would be nice to be. That's one of the reasons why I'd like to hang around. I sure like to be able to be part of contact with those folks.
+I have no idea. We haven't. We haven't pursued. We've been too focused on this time right here, rather than go forward and do a study on them. Having said that, however, I am very interested in contact. Okay, that would be nice to be. That's one of the reasons why I'd like to hang around. I'd sure like to be able to-
+
+[02:25:00] Art Bell:  
+Be part of contact?
+
+[02:25:00] Edward A. Dames:  
+Have a cup of coffee with those folks, you know.
 
 [02:25:02] Art Bell:  
-You know, be part of contact. Yes, caller.
+Be part of contact. Yes, caller.
 
 [02:25:04] Caller 12 (Randy):  
 Yes.

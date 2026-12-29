@@ -1083,7 +1083,7 @@ Precisely. All right. Well, listen. I guess there's going to be an attempt now. 
 Yes. Oh, absolutely. And I would take a very high quality video camera. I am a videographer, and we would attempt to get video of the spray aircraft and settle that question once or for all.
 
 [01:44:10] Mike Castle:  
-One thing, William, that Don on the other line here, in my other ear, has suggested about the ground-based [unclear]. I think you know that he's correct in his assertion that there's a potential that you would get too much interference from small going up through the sky. Could it possibly be aircraft mounted?
+One thing, William, that Don on the other line here, in my other ear, has suggested about the ground-based [unclear]. I think you know that he's correct in his assertion that there's a potential that you would get too much interference from smog going up through the sky. Could it possibly be aircraft mounted?
 
 [01:44:30] William Thomas:  
 I'm not sure of the instrument's size, but that would be something to look at for our mission. And again, I'll note that if we did get a donated Learjet, the trick is mounting air sampling equipment on the aircraft, which involves FAA red tape, or inside the aircraft, which could involve exposure of the crew.

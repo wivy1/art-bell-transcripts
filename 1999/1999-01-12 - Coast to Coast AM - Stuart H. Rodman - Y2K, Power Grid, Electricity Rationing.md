@@ -1064,7 +1064,19 @@ And a good idea.
 Correct.
 
 [00:58:03] Art Bell:  
-However, the very accomplishment of that mission makes possible the exact opposite, apparently at times. In other words, one we've had lots of power failures out here in the West. I mean, some real whiz bangers where the western third of the U.S., Canada, and Mexico went off, and the final story we get is that a little power generating plant somewhere in Idaho went down, and so you know 40 million people lost power. So apparently the grid works two ways; it can protect, or it can be the domino chain.
+However, the very accomplishment of that mission makes possible the exact opposite, apparently at times. In other words, one we've had lots of power failures out here in the West. I mean, some real whiz bangers where the western third of the U.S., Canada, and Mexico went off, and the final story we get is that a little power generating plant somewhere in Idaho went down.
+
+[00:58:31] Stuart H. Rodman:  
+Right.
+
+[00:58:32] Art Bell:  
+And so you know 40 million people lost power.
+
+[00:58:35] Stuart H. Rodman:  
+Right.
+
+[00:58:36] Art Bell:  
+So apparently the grid works two ways; it can protect, or it can be the domino chain.
 
 [00:58:44] Stuart H. Rodman:  
 Right. You know, I'm so glad you're bringing that up, and I've heard you talk about this issue before, and I want to try to add some clarity to that.
@@ -1151,7 +1163,13 @@ That's correct. The way we live. Now, if enough people do this, or if it gets co
 Out here, it occurs during the summer peak demand with air conditioners and so forth.
 
 [01:01:20] Stuart H. Rodman:  
-Okay, I understand, and we have the same kind of situation here in Florida. But routinely and without our knowledge, Art, and it's perfectly fine and legitimate in most circumstances. Our local utility company has already made arrangements as a member of the grid. When this happens, when the demand increases beyond their immediate supply,
+Okay, I understand, and we have the same kind of situation here in Florida.
+
+[01:01:24] Art Bell:  
+Mm-hmm.
+
+[01:01:25] Stuart H. Rodman:  
+But routinely and without our knowledge, Art, and it's perfectly fine and legitimate in most circumstances. Our local utility company has already made arrangements as a member of the grid. When this happens, when the demand increases beyond their immediate supply,
 
 [01:01:40] Art Bell:  
 Yes,
@@ -1793,7 +1811,13 @@ Each time it would then again be turned on for about an hour, and it would then 
 Wow! This was for all of Tampa?
 
 [01:41:58] Stuart H. Rodman:  
-Yes, and actually, not only Tampa, the entirety of Hillsborough County, Pinellas County, and Pasco County. So we're talking about an area that affected several million people. And this went on and off, on and off, on and off.
+Yes, and actually, not only Tampa, the entirety of Hillsborough County, Pinellas County, and Pasco County. So we're talking about an area that affected several million people.
+
+[01:42:13] Art Bell:  
+Whew!
+
+[01:42:14] Stuart H. Rodman:  
+And this went on and off, on and off, on and off.
 
 [01:42:16] Art Bell:  
 For how long?

@@ -296,7 +296,13 @@ You heard Doctor Nick Begich on Art Show talking about HAARP, which is that syst
 Right, and I didn't hear that, but I am somewhat familiar with that. Yes,
 
 [00:31:43] George Noory:  
-Isn't that similar to what you call EMI? Yeah, that's what I thought.
+Isn't that similar to what you call EMI?
+
+[00:31:45] Caller 7 (Mike):  
+It is.
+
+[00:31:46] George Noory:  
+Yeah, that's what I thought.
 
 [00:31:47] Caller 7 (Mike):  
 Yes, and if this if anybody out there can look up this show, it was about two to three weeks ago on Discovery. It is amazing the conclusions that are drawn by testing and by releasing transmission data from the military compared to the accidents that are happening out of JFK. Well, and like
@@ -1081,10 +1087,10 @@ Well, Albert Einstein actually measured this temperature difference, very small 
 It's actually more complex than his original conception. How he was marginalized, or that is Wilhelm Reich, and he died in 1957 in federal penitentiary, abused by the federal government. In my opinion, he was doing research. He was not particularly violating anyone's laws. He was not selling cancer cures, but they made it out to that, and as a result, we've lost six decades, you might say, of research.
 
 [01:56:45] George Noory:  
-In the waning moments that we have right now, tell me about the video, people, if they're interested in. If they're
+In the waning moments that we have right now, tell me about the video, people, if they're interested in that.
 
 [01:56:49] Eugene Mallove:  
-Interested in cold, yes, thank you, George. If they're interested in cold fusion, I think they would profit very much by ordering our video, Cold Fusion: Fire from Water. It has Arthur C. Clarke on it, making positive statements about cold fusion. It has many cold fusion scientists. It tells the basic story. It gives the critics' opinions, shows how silly they are, so forth and so on.
+Well, if they're interested in cold-yes, thank you, George. If they're interested in cold fusion, I think they would profit very much by ordering our video, Cold Fusion: Fire from Water. It has Arthur C. Clarke on it, making positive statements about cold fusion. It has many cold fusion scientists. It tells the basic story. It gives the critics' opinions, shows how silly they are, so forth and so on.
 
 [01:57:16] George Noory:  
 Now, $34.95.
@@ -1909,10 +1915,22 @@ Correct.
 You found a way to use the tides to generate energy.
 
 [03:03:41] Caller 24 (Harvey):  
-Right. Unlimited, unlimited energy. You don't need fossil. Well, it's
+Right. Unlimited, unlimited energy. You don't need fossil fuels.
 
 [03:03:49] Eugene Mallove:  
-Not exactly. No, it is. It's very, very large. It's unlimited. What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
+Well, it's not exactly. No, it is. It's very, very large.
+
+[03:03:52] Caller 24 (Harvey):  
+It is unlimited.
+
+[03:03:53] Eugene Mallove:  
+Very large.
+
+[03:03:53] Caller 24 (Harvey):  
+It's unlimited.
+
+[03:03:54] Eugene Mallove:  
+What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
 
 But yes, there is a lot of tidal energy, but you need a lot of coast probably for what you're trying to do to make it work.
 

@@ -2664,10 +2664,22 @@ Okay,
 I know. You've been over to my house.
 
 [01:54:51] Caller 37 (HF Bob):  
-I have some more input if you got a minute. Sure. Okay, a fellow called in about the smog control. Yes. That was released by the Wall Street Journal, Art, and what the EPA is doing is they're trying to expand their empire naturally to bureaucrats, you know. So they've taken 91 smog control specifications, and they're going to try and bring everything up to those. so they figure that anything prior to ninety one will not smog. Well, they're
+I have some more input if you got a minute.
 
-[01:55:17] Art Bell:  
-Out of their minds. You know my little GLs. I've got a let's see, is it ninety? I think at ninety, and it'll pass.
+[01:54:53] Art Bell:  
+Sure.
+
+[01:54:54] Caller 37 (HF Bob):  
+Okay, a fellow called in about the smog control.
+
+[01:54:57] Art Bell:  
+Yes.
+
+[01:54:58] Caller 37 (HF Bob):  
+That was released by the Wall Street Journal, Art, and what the EPA is doing is they're trying to expand their empire naturally to bureaucrats, you know. So they've taken 91 smog control specifications, and they're going to try and bring everything up to those. So they figure that anything prior to ninety-one will not smog.
+
+[01:55:18] Art Bell:  
+Well, they're out of their minds. You know my little Geos. I've got a let's see, is it ninety? I think at ninety, and it'll pass.
 
 [01:55:24] Caller 37 (HF Bob):  
 I know, but the worst part of it is, I just Jesus, these cars are going to not pass smog before they're paid for. And think of all the people living in RVs and everything else.
@@ -2676,7 +2688,7 @@ I know, but the worst part of it is, I just Jesus, these cars are going to not p
 Yeah, but what are they going to do? They're going to really come onto your property and say, "I'm sorry, we're going to have to crunch up your car now and take it away and put it into car compactor."
 
 [01:55:45] Caller 37 (HF Bob):  
-Well, I feel like you do at my age. You know, I just can take two meals a day and carpets and maybe consoling visits. Maybe I don't even need Okay, I won't keep you. But it is a lot of truth in it, and I think people California they're going to be next. They are experimenting with it. New Jersey, from what I understand, right now.
+Well, I feel like you do at my age. You know, I just can take two meals a day and carpets and maybe conjugal visits, but—maybe I don't even need that at my age. Okay, Art, I won't keep you. But it is a lot of truth in it, and I think people California they're going to be next. They are experimenting with it. New Jersey, from what I understand, right now.
 
 [01:56:09] Art Bell:  
 Well, thanks, Bob. I can just imagine that, gee whiz, folks, out in the middle of nowhere. There you are, trucking along on the interstate, and you see a big flashing red light. It's the EPA crunch car van, and it's sort of the opposite of Ed McMahon. You know, they get out and take your car, and you get to take all your stuff out right there on the side of the road, and they take your car away and they put a big crusher, crunch it up. Yeah, right. You know, what do they want? A revolution on their hands? That's what they'll get. Anything older than 1990, he said, or 91 or whatever it was. Oh, come on. I really can't believe they're going to do that. They might try. They might think about it, but they can't do it. America's a country of people who motivate around by cars, and you take people's car. It's like the old days when you would steal somebody's horse. They used to hang him for that, and I'm sure the American people would do the equivalent of that to any government that would take their car.
@@ -5170,10 +5182,10 @@ It's really tough getting to you. I was wondering, do you happen to know anythin
 No. No, not not the slightest idea. That was many, many, many years ago.
 
 [03:11:50] Caller 198:  
-Yeah, I just want to see. Like
+Yeah, I just want to see. Like—
 
 [03:11:52] Art Bell:  
-the last I think I heard, he was in New England somewhere.
+Last I think I heard, he was in New England somewhere.
 
 [03:11:55] Caller 198:  
 Yeah, he was on, I believe, on a satellite. But prior to him getting kicked off the air, okay, now I was talking to him quite often, and I live in Gardena, by the way.

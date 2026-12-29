@@ -1135,10 +1135,10 @@ Is it your position that even if we understood who attacked us, that we would re
 No, absolutely not. I believe.
 
 [01:19:14] Art Bell:  
-Really?
+Really? Really?
 
 [01:19:14] Dale Brown:  
-Really. Yeah, I believe American presidents, American politicians, would not react to an attack. I think our mindset, even back then, even back in the late '70s and early '80s, really was to ride it out. We believed, as Americans, that we could ride it out. That no matter what they threw at us, the preservation of the government, the way military bases were set up, you know how fast the B-52s could get off the ground. Whatever they did to us, we could survive that first strike, and we still had enough weapons. We still had enough subs. We still had enough planes in the air that we could still strike at them. And the logic that we developed at that time was why would you attack us if you know we've got 16 nuclear submarines, each one with anywhere from 12 to 20 missiles on board, and each one of those missiles having anywhere from 3 to 10 warheads on it, why in the world would you risk it?
+Yeah, I believe American presidents, American politicians, would not react to an attack. I think our mindset, even back then, even back in the late '70s and early '80s, really was to ride it out. We believed, as Americans, that we could ride it out. That no matter what they threw at us, the preservation of the government, the way military bases were set up, you know how fast the B-52s could get off the ground. Whatever they did to us, we could survive that first strike, and we still had enough weapons. We still had enough subs. We still had enough planes in the air that we could still strike at them. And the logic that we developed at that time was why would you attack us if you know we've got 16 nuclear submarines, each one with anywhere from 12 to 20 missiles on board, and each one of those missiles having anywhere from 3 to 10 warheads on it, why in the world would you risk it?
 
 [01:20:22] Art Bell:  
 Okay, well that makes sense when you're facing another, you know, another national adversary, of course. But in today's world, it I suppose we'd know where the atomic weapon was made after it went off. We they all have some sort of signature or something that I-

@@ -113,10 +113,10 @@ Take care. All right. That's Nita, Doctor Incognita. And I, you know, I don't kn
 To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:52] Art Bell:  
-That's the key to the door. Those are the keys to the door. I guess I ought to say. And in a moment, we will open it. Coming up in the next half hour should be very, very interesting. A guest, if I can find his information. As a matter of fact, here it is. The Party's Over is the name of his book, Oil, War and the Fate of Industrial Societies. That would be us, of course, Richard Heinberg. And we all know that at some point the resource in the ground that we call oil, which by the way we're paying a damned pretty penny for right now, the pumps is apparently an endangered species. Let's find out how endangered. What Richard sees. That's coming up in the next half hour. Right now, first-time caller line. You are on the air.
+That's the key to the door. Those are the keys to the door. I guess I ought to say. And in a moment, we will open it. Coming up in the next half hour should be very, very interesting. A guest, if I can find his information. As a matter of fact, here it is. The Party's Over is the name of his book, Oil, War and the Fate of Industrial Societies. That would be us, of course, Richard Heinberg. And we all know that at some point the resource in the ground that we call oil, which by the way we're paying a damned pretty penny for right now, the pumps is apparently an endangered species. Let's find out how endangered. What Richard sees. That's coming up in the next half hour. Right now, first-time caller line. You are on the air. Hello.
 
 [00:24:58] Caller 1:  
-Hello. Hello, Mr. Bell.
+Hello, Mr. Bell.
 
 [00:24:59] Art Bell:  
 That's me.
@@ -332,10 +332,10 @@ Mm-hmm.
 On two meters. Nobody was doing it, so I just jumped in there and holding it.
 
 [00:31:13] Art Bell:  
-Well, good for you and congratulations on getting your ham license. A net, by the way, is a sort of a thing where amateur radio operators all sort of check in, and they're held for various purposes, emergency communications. They we drill, you know, for emergency communications. We hold drills, and by the way, emergency communications across America is exactly what's threatened by BPL-that horrid little noise you just heard. So, write to your Congressperson, your senator, and urge them to take a wait and see and study this kind of attitude before authorizing it across America. West of the Rockies, you're on the air.
+Well, good for you and congratulations on getting your ham license. A net, by the way, is a sort of a thing where amateur radio operators all sort of check in, and they're held for various purposes, emergency communications. They we drill, you know, for emergency communications. We hold drills, and by the way, emergency communications across America is exactly what's threatened by BPL-that horrid little noise you just heard. So, write to your Congressperson, your senator, and urge them to take a wait and see and study this kind of attitude before authorizing it across America. West of the Rockies, you're on the air. Hi.
 
 [00:31:52] Caller 4 (Jeff):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:31:52] Art Bell:  
 Hello.
@@ -395,7 +395,19 @@ Personal pleasure.
 Okay. Well, I think I've got I see you see there is the problem that we're going to have in trying to discuss this topic, and I don't know exactly what we're going to do about that. I mean there are what she said was very salacious and there's probably a place for it, but I don't think in this discussion I really want to keep this discussion on the up and up, and I don't know how you do that. I really don't because the you know the proclivity is to get specific and you know people are going to do that and I don't know what to do about it. It's a big, important topic, and it's really hard to talk about right now. There's a really poisonous atmosphere. I mean, in some ways, I understand. You know, I'm worried about the American airwaves, both on television and radio, and what's being said, and the things that are allowed to be said, and all the rest of it. But on the other hand, I'm also worried about keeping our airwaves relatively free. And it sure is a delicate balance that the regulators try and walk. West of the Rockies, you're on the air. Hello.
 
 [00:35:52] Caller 6 (Patrick):  
-Hi. Hi. My name's Patrick. Hey. I've been wanting to get a hold of you for quite a while, actually.
+Hi.
+
+[00:35:52] Art Bell:  
+Hi.
+
+[00:35:53] Caller 6 (Patrick):  
+My name's Patrick.
+
+[00:35:54] Art Bell:  
+Hey.
+
+[00:35:54] Caller 6 (Patrick):  
+I've been wanting to get a hold of you for quite a while, actually.
 
 [00:35:57] Art Bell:  
 Okay.
@@ -1904,19 +1916,37 @@ You mean take over the OPEC nations?
 Take over the whole thing.
 
 [02:38:19] Art Bell:  
-The whole thing. Everywhere where there's oil.
+The whole thing.
+
+[02:38:19] Caller 16:  
+We can do it.
+
+[02:38:20] Art Bell:  
+Everywhere where there's oil.
 
 [02:38:22] Caller 16:  
 Well, basically most of it, you know, major parts.
 
 [02:38:24] Art Bell:  
-Take it. Yeah.
+Take it. Just take it. Yeah? Okay.
 
 [02:38:25] Caller 16:  
-Yeah, go over. I mean, we're already over there. Yeah, and we're done with Iraq, basically. I mean, we're just
+Yep, go over. I mean, we're already over there.
+
+[02:38:27] Art Bell:  
+Yeah, we're there.
+
+[02:38:28] Caller 16:  
+And we're done with Iraq, basically. I mean, we're just
 
 [02:38:31] Art Bell:  
-Move on to Syria. Move on to Syria, Iran.
+Move on to Syria?
+
+[02:38:31] Caller 16:  
+We can do it. Huh?
+
+[02:38:32] Art Bell:  
+Move on to Syria, Iran.
 
 [02:38:34] Caller 16:  
 I would say do it because they're starting it. They're playing around with us, and they're playing around with the whole world economy. So I think we have a right to do it.
@@ -2063,7 +2093,7 @@ I'm not quite sure how to answer that. I think I followed it, but it
 It was sort of a, I guess, damned if we do and damned if we don't kind of thing. And if we come up with something to change the infrastructure, is itself going to be
 
 [02:48:11] Richard Heinberg:  
-Itself will require
+That in itself will require energy-
 
 [02:48:13] Art Bell:  
 So traumatic, so incredibly traumatic, and expensive, and energy consumptive. There, there's probably, well, you know, Richard, in the old days when we had piston aircraft, even now with jet aircraft, really, you have this point when you're crossing the ocean, for example, to Japan, when a little red light comes on in the cockpit and it says point of no return, or it means point of no return, and what that means is, come hell or high water, baby, you just used up over half your fuel. Now you're either you're going on to your destination or you're going into the water, but you're not going home.

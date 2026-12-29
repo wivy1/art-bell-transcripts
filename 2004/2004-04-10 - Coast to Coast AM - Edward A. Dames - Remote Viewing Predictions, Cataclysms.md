@@ -725,7 +725,7 @@ In dreams, really.
 As a professional, I don't have any monopoly on the truth. I just have a monopoly on accuracy. So the truth trickles down over. It's like an over the horizon radar. Mind looks out and says, "Oh, you need to know about this." The problem is, is that our egoic mind and our analytical mind and our conditioning muck up the real pristine information. Professionals don't have to worry about that.
 
 [01:12:33] Art Bell:  
-That was muck with an M. In case, you know, Howard Stern fans are listening. Oh. So let's have it then. Do we look?
+That was muck with an M. In case, you know, Howard Stern fans are listening. Oh. So let's have it then. What do we look-
 
 [01:12:46] Edward A. Dames:  
 The Coming Global Superstorms. When did you think that would happen, Art? When you wrote the book? Did you have any idea?
@@ -1691,7 +1691,13 @@ How many have you worked on this?
 About eight people in the last six months, and about, oh, 20 in the last eight years.
 
 [02:19:11] Art Bell:  
-Can I ask another question? Of those eight, or of those 20, Ed, what kind of effect did it have on their lives?
+Can I ask another question?
+
+[02:19:13] Edward A. Dames:  
+Sure.
+
+[02:19:13] Art Bell:  
+Of those eight, or of those 20, Ed, what kind of effect did it have on their lives?
 
 [02:19:23] Edward A. Dames:  
 Denial.

@@ -128,13 +128,25 @@ My niece and nephew-they're five years old. They're twins, and they're in presch
 What?
 
 [00:13:56] Caller 2 (Raymond):  
-Yeah, how about that? No, I don't think they're teaching high schoolers.
+Yeah, how about that?
+
+[00:13:58] Art Bell:  
+No.
+
+[00:13:58] Caller 2 (Raymond):  
+I don't think they're teaching high schoolers that.
 
 [00:14:00] Art Bell:  
 No, no.
 
 [00:14:01] Caller 2 (Raymond):  
-Yeah, little boy came home. Are you sure? Yeah, he said they're learning about Bigfoot, and he explained to my sister exactly what it was, and he said he loved it.
+Yeah, little boy came home.
+
+[00:14:01] Art Bell:  
+Are you sure? Are you sure?
+
+[00:14:03] Caller 2 (Raymond):  
+Yeah, he said they're learning about Bigfoot, and he explained to my sister exactly what it was, and he said he loved it.
 
 [00:14:10] Art Bell:  
 What is the school teaching about Bigfoot? I mean, what are they saying? Do you know?
@@ -254,7 +266,13 @@ Well, according to the reversals, speech reversals, the guys from NASA were comi
 Well, maybe, but would you get on a rocket bound for Venus as your new home because you've got a one-way ticket, right? Based on speech reversals, if the guy from NASA said, "Listen, Earth is you know in its last minutes here, and you're going to get to be one of the ones to make it to the new home, Venus," and we've got these speech reversals that seem to justify our sending you there. Hop on board. I don't think so. West of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [00:18:14] Caller 4:  
-Hello. Hi. Hi. This is the Art Bell program, Coast to Coast AM.
+Hello.
+
+[00:18:14] Art Bell:  
+Hi.
+
+[00:18:15] Caller 4:  
+Hi. This is the Art Bell program, Coast to Coast AM?
 
 [00:18:18] Art Bell:  
 It would appear so.
@@ -1382,10 +1400,10 @@ Yeah,
 And I think they. You know, I work with Chicago homicide cops too, and yeah, I think that probably does happen. I never witnessed it because you do know that the FBI has jurisdiction for investigating police brutality. It's a federal violation, a civil rights violation. So most cops would be, rather well, not too very smart to slap a suspect around in front of an FBI agent.
 
 [01:21:51] Art Bell:  
-Oh, absolutely, in front of an FBI agent.
+Oh, absolutely, in front of an FBI agent. Sure.
 
 [01:21:54] Candice DeLong:  
-Sure. Right.
+Right.
 
 [01:21:56] Art Bell:  
 When you and your partner, whether not the Kaczynski case, but in a case where you would be interrogating someone, do you play? Have you played good cop, bad cop? Is that a really common thing to do?
@@ -1850,7 +1868,13 @@ Right, understand the difference. But with respect to the first, before we get i
 Well, I know that, for example, the Drug Enforcement Agency and the U.S. Customs Agency has been very successful at the profiling they do, looking for drug smugglers and whatnot.
 
 [01:48:00] Art Bell:  
-If it looks like a duck and quacks like a duck, it's probably got heroin or something. Yeah, yeah.
+If it looks like a duck and quacks like a duck, it's probably got heroin or something.
+
+[01:48:02] Candice DeLong:  
+Quacks like a duck. Probably a quack. Yeah.
+
+[01:48:05] Art Bell:  
+Yeah, yeah.
 
 [01:48:06] Candice DeLong:  
 And they've been pretty successful. And you know, if you get singled out and the dogs sniff your bag and they don't find any anything, be on your way. You know, I mean, you know, people in the United States may consider that a violation of their Fourth Amendment rights. Well, hey, guess what? This is the freest nation in the world.

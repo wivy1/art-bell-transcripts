@@ -927,7 +927,7 @@ Going on seven.
 What can you do about it?
 
 [01:12:10] Matthew Alper:  
-You know what? I've been trying my hardest to see what I can do. I've been trying to make a story of it, see if I can get the attention of a writer at maybe the New York Times or one of the New York papers, and basically nobody wants to hear, nobody cares. You know, I mean, the world loves a winner, and they're just you know nobody really wants to. I even spoke.
+You know what? I've been trying my hardest to see what I can do. I've been trying to make a story of it, see if I can get the attention of a writer at maybe the New York Times or one of the New York papers, and basically nobody wants to hear, nobody cares. You know, I mean, the world loves a winner, and they're just you know nobody really wants to. I even spoke to the-
 
 [01:12:34] Art Bell:  
 Well, I know this won't make you feel any better at all, but people like yourself are very frequently realized as the true discoverers well after they're dead, Matthew.
@@ -2369,10 +2369,10 @@ They're equal in servicing that predisposition. They're not necessarily all equa
 No, but they're all equally satisfying to the God part of the brain?
 
 [02:48:09] Matthew Alper:  
-They're probably all equal to those who are worshiping the deity that their culture created.
+They're probably all equal to those who are worshiping the deity that their culture created. Yes.
 
-[02:48:16] Art Bell:  
-Yes. Okay. First-time caller line, you're on the air with Matthew Alper. Hi.
+[02:48:18] Art Bell:  
+Okay. First-time caller line, you're on the air with Matthew Alper. Hi.
 
 [02:48:22] Caller 15 (Mike):  
 Hi, my name is Mike, listening from Springfield, Missouri, on KWTO.

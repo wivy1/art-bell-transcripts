@@ -130,10 +130,22 @@ Yes.
 And I thought maybe he would just said, well, we're not ready to make a full you know disclosure on this yet because we're finding them you know by the minute, so
 
 [00:23:32] Art Bell:  
-And we're still packing away the gold. Yeah, no, just kidding. All right, sir, thank you. West of the Rockies, you're on the air. Hello.
+And we're still packing away the gold. Yeah, no, just kidding. All right, sir, thank you.
+
+[00:23:36] Caller 1 (Chris):  
+Okay.
+
+[00:23:37] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [00:23:39] Caller 2 (Dennis):  
-Yeah, hi, Art. Hi there. This is Dennis calling from Phoenix, listening to KKOB in Albuquerque.
+Yeah, hi, Art.
+
+[00:23:40] Art Bell:  
+Hi there.
+
+[00:23:40] Caller 2 (Dennis):  
+This is Dennis calling from Phoenix, listening to KKOB in Albuquerque.
 
 [00:23:46] Art Bell:  
 You're in Phoenix, listening to Albuquerque.
@@ -2596,7 +2608,10 @@ You guys have toll booths there, so it really worked there.
 Yeah. But number one is, I was wondering how Y2K-compliant is the offshore banking community?
 
 [02:56:33] Art Bell:  
-That's a whale of a question. Yeah.
+That's a whale of a question.
+
+[02:56:35] Caller 18 (Josh):  
+Yeah.
 
 [02:56:36] Edmund Pankau:  
 Well, it depends. A lot of the countries are very compliant, but others they're low tech. They keep all of their documents on 3 by 5 cards. They don't have them computerized. As long as you've got a good hard copy, there's not going to be a lot of problems. But you know, no one knows how the banking and brokerage industries, which are the ones that really hold our money, are gonna deal with this. I personally think that the stock market's going to take a big, big hit between October, November, and December. That a lot of people, win, lose or draw, are going to want to take their money out because they don't know what's going to happen. And you know, a lot of the banks, especially the very computerized ones, may have some very real problems. The banks that are low tech aren't going to have those kinds of problems.

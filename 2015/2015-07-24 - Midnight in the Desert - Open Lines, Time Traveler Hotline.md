@@ -598,7 +598,13 @@ You had that. You had this gentleman on, which was a great interview talking abo
 Oh yes.
 
 [00:45:06] Caller 5 (John):  
-And all I got is two words for you, Art. Two words, and this to me is it's the kicker, and it's still alive and rampant here in the future. The dark web.
+And all I got is two words for you, Art. Two words, and this to me is it's the kicker, and it's still alive and rampant here in the future.
+
+[00:45:13] Art Bell:  
+Uh-huh.
+
+[00:45:14] Caller 5 (John):  
+The dark web.
 
 [00:45:18] Art Bell:  
 Yeah.
@@ -1845,7 +1851,13 @@ All right. So several years ago, it was about my daughter's birthday, which is i
 Right.
 
 [01:39:33] Caller 17 (Ray):  
-And my wife and I were talking while I was in this haze, and I made a prediction. I said December. I think it was 18th. That's the first day it's going to snow. So at least three months out, and so we wrote it down on the calendar. Like, well, you know, if it happens, wow, that'd be weird. As the date approached, you know, much anxiety. Is it going to happen? No snow yet. No snow yet. That day, that morning, it started snowing.
+And my wife and I were talking while I was in this haze, and I made a prediction. I said December. I think it was 18th. That's the first day it's going to snow. So at least three months out, and so we wrote it down on the calendar.
+
+[01:39:49] Art Bell:  
+Mm-hmm.
+
+[01:39:50] Caller 17 (Ray):  
+Like, well, you know, if it happens, wow, that'd be weird. As the date approached, you know, much anxiety. Is it going to happen? No snow yet. No snow yet. That day, that morning, it started snowing.
 
 [01:40:07] Art Bell:  
 Well, you know that's once, so it could be a happy coincidence, or you could have mental powers.
@@ -1878,7 +1890,13 @@ Yes, hello.
 Hi, this is Rich. I'm in Southern New Mexico.
 
 [01:41:02] Art Bell:  
-Hi, Rich. That's very fortunate. Almost a local call for you. You're coming in on a. Yeah, I see you are in New Mexico. How about that? You're coming in on our Roswell time traveler line. So I presume you are a time traveler, right?
+Hi, Rich. That's very fortunate. Almost a local call for you. You're coming in on a. Yeah, I see you are in New Mexico. How about that?
+
+[01:41:10] Caller 18 (Rich):  
+Yeah.
+
+[01:41:10] Art Bell:  
+You're coming in on our Roswell time traveler line. So I presume you are a time traveler, right?
 
 [01:41:17] Caller 18 (Rich):  
 Well, I don't know for sure. I think I had a at least time warp experience that was pretty interesting.
@@ -2223,7 +2241,13 @@ Well, I want to tell you a story, and I'm not sure if it's a time travel story o
 Okay.
 
 [02:01:01] Caller 22 (Richard):  
-Back in the '80s, late '70s, I was earning probably more money than I should. I'm 57, than for a person of my age. So I was in the bar one night, being the center of attraction, and I was at the bar,
+Back in the '80s, late '70s, I was earning probably more money than I should. I'm now 57, than for a person of my age.
+
+[02:01:12] Art Bell:  
+Mm-hmm.
+
+[02:01:13] Caller 22 (Richard):  
+So I was in the bar one night, being the center of attraction, and I was at the bar,
 
 [02:01:21] Art Bell:  
 Probably buying everybody drinks, huh?

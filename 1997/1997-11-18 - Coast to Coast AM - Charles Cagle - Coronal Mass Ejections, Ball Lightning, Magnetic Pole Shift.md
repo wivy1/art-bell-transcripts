@@ -566,7 +566,7 @@ So it can go both ways.
 Sure. Yeah.
 
 [00:47:39] Art Bell:  
-All right. So it is.
+All right. So it is an argument.
 
 [00:47:41] Charles Cagle:  
 Anybody that says anything is always one way.
@@ -1034,7 +1034,13 @@ Then across vast cross sections in the core on countless micro domains, there's 
 In the form of
 
 [01:15:26] Charles Cagle:  
-Well, it means that you know it's like blowing up a balloon. There's tension on the surface, and what happens where there's tension on hot wherever there's hot rocks or hot basements, say of island chains, there's hot basements to the whole Hawaiian island and rocks yield under tension much more rapidly than they do under compression. So, so immediately this tension gets expressed in those; they'll begin to yield, and immediately you'll see these island chains start to subside.
+Well, it means that you know it's like blowing up a balloon. There's tension on the surface, and what happens where there's tension on hot wherever there's hot rocks or hot basements,
+
+[01:15:39] Art Bell:  
+Yes.
+
+[01:15:40] Charles Cagle:  
+Let's say of island chains, there's hot basements to the whole Hawaiian island chain, and rocks yield under tension much more rapidly than they do under compression. So, so immediately this tension gets expressed in those; they'll begin to yield, and immediately you'll see these island chains start to subside.
 
 [01:16:01] Art Bell:  
 That's an interesting word, "subside." If you're in Hawaii and there are you're on the air in Hawaii right now, they're listening. So, when you say "subside," what do you mean "subside"?

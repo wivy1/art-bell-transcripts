@@ -627,7 +627,19 @@ Do you agree with that?
 I agree with that. I have been out of body as a problem solver. In other words, I've had surgeries that were that ended up being extremely uncomfortable or very painful, and as a result, I've chosen to leave my body during the recovery rather than be in it. And during those periods of time, I've gone about as far out as you can possibly go in terms of stretching that whatever that cord is, and far enough to forget who you are and what you're doing. And in every case, I've suddenly come to a stop and tried to remember what it was that I was remembering, and in doing so, have been gradually pulled back faster and faster until I wound up back in my own body. So I think as long as you're breathing, that you are in fact alive. In reality, it's impossible to become separated from your body.
 
 [00:52:14] Art Bell:  
-I hope so, Joe. The people that I've talked to about OBEs before, I've always challenged them with this, and that is, as we all know, a lot of people die in their sleep, natural causes. And I always wondered how many people doing OBEs could have possibly, you know, kicked off during the OBE or because of.
+I hope so, Joe. The people that I've talked to about OBEs before, I've always challenged them with this, and that is, as we all know, a lot of people die in their sleep.
+
+[00:52:24] Joseph McMoneagle:  
+Mm-hmm. That's correct.
+
+[00:52:25] Art Bell:  
+Natural causes.
+
+[00:52:27] Joseph McMoneagle:  
+Mm-hmm.
+
+[00:52:27] Art Bell:  
+And I always wondered how many people doing OBEs could have possibly, you know, kicked off during the OBE or because of.
 
 [00:52:40] Joseph McMoneagle:  
 I would suspect that there's probably some small percentage that that's happened with, and it's I and I can understand where someone would be very confused if that were to happen, not being able to go back to a body. But that confusion, I think, goes away very rapidly because in the processes of actually dying, you're out of body anyway. I mean, your consciousness leaves the body, and it is introduced into whatever that next phase is going to be, vis-a-vis the near-death experience, or at least part of the near-death experience. So it's sort of an introduction to the light. I don't think the light is God anymore. I've had a second near-death experience, and was not allowed to go to the light, but I was allowed to see it. And the problem with that is, in seeing it, I could see it had edges, and unfortunately, my definition of the what God is, God cannot have edges. It's an infinite being. So I had to reorganize my thoughts concerning the light in some of the events of my first near-death experience.

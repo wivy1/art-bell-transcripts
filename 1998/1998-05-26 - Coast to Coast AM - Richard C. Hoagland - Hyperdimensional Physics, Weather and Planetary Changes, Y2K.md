@@ -602,10 +602,7 @@ Gravity is changing.
 Gravity is changing. All right. Hold tight. From the high desert, this is Coast to Coast AM.
 
 [00:39:12] Art Bell:  
-Okay except auto land very rough. Solution, auto land not installed on this aircraft. Oh, problem. The autopilot doesn't sign off. It does now. Problem, something loose in cockpit. Solution, something tightened in cockpit. Problem, evidence of hydraulic leak on right main landing gear. Solution, evidence removed. Problem: DME volume unbelievably loud. Solution: Volume set to more believable level. DME. I wonder what that is. DME volume level unbelievably loud. Solution: Volume set to more believable level. Problem: Dead bugs on windshield. Solution: Live bugs on order. Problem: Autopilot in attitude hold mode produces 200 fpm descent. That'd be feet per minute, I guess, huh? Autopilot. That problem again. Autopilot in attitude hold mode produces a 200 fpm reproduce problem on ground. That's a good point. Problem IFF inoperative. Solution IFF inoperative in off mode. Problem friction locks cause throttle levers to stick. Solution that's what they're there for. And finally, problem number three engine missing. Solution engine found on right wing after brief search. I enjoy some of those. Anyone who flies would. First-time caller line, you're on the air.
-
-[00:41:27] Art Bell:  
-Hello.
+Okay except auto land very rough. Solution, auto land not installed on this aircraft. Oh, problem. The autopilot doesn't sign off. It does now. Problem, something loose in cockpit. Solution, something tightened in cockpit. Problem, evidence of hydraulic leak on right main landing gear. Solution, evidence removed. Problem: DME volume unbelievably loud. Solution: Volume set to more believable level. DME. I wonder what that is. DME volume level unbelievably loud. Solution: Volume set to more believable level. Problem: Dead bugs on windshield. Solution: Live bugs on order. Problem: Autopilot in attitude hold mode produces 200 fpm descent. That'd be feet per minute, I guess, huh? Autopilot. That problem again. Autopilot in attitude hold mode produces a 200 fpm reproduce problem on ground. That's a good point. Problem IFF inoperative. Solution IFF inoperative in off mode. Problem friction locks cause throttle levers to stick. Solution that's what they're there for. And finally, problem number three engine missing. Solution engine found on right wing after brief search. I enjoy some of those. Anyone who flies would. First-time caller line, you're on the air. Hello.
 
 [00:41:28] Caller 1:  
 Oh hi, Art.
@@ -617,10 +614,22 @@ Hello.
 This is open lines, right?
 
 [00:41:30] Art Bell:  
-Yeah. Anything goes. Anything goes. Except no kicking, scratching, or gouging.
+Yeah.
 
-[00:41:36] Caller 1:  
-I understand that. Yeah. Okay. I've got a challenge for you. Now I know you're not one to run away from a fight.
+[00:41:31] Caller 1:  
+Anything goes?
+
+[00:41:32] Art Bell:  
+Anything goes.
+
+[00:41:33] Caller 1:  
+Except no kicking, scratching, or gouging. I understand that.
+
+[00:41:35] Art Bell:  
+Yeah.
+
+[00:41:37] Caller 1:  
+Okay. I've got a challenge for you. Now I know you're not one to run away from a fight.
 
 [00:41:43] Art Bell:  
 I'm not.

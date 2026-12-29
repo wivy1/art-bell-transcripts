@@ -249,10 +249,16 @@ So you believe then that the particularly evil cell of souls are burning at an e
 Heat, the throbbing heat of hell, is radiating out, and people can feel it, and that's why volcanoes are going off, and that's why the hot spots you're talking about are going off, and tsunamis, and earthquakes, and plagues, and floods, and fires. It's because those evil, corrupted souls that the devil wants so badly. It's the filthier the sinner, the hotter the burn.
 
 [00:16:50] Art Bell:  
-Why, J.C., do you think that I am personally involved with the devil? I've always wondered about.
+Why, J.C., do you think that I am personally involved with the devil? I've always wondered about—
 
 [00:16:55] J.C. Webster III:  
-Mr. Bell, you are simply the most dangerous man in America.
+Mr. Bell.
+
+[00:16:56] Art Bell:  
+Yes?
+
+[00:16:56] J.C. Webster III:  
+You are simply the most dangerous man in America.
 
 [00:16:59] Art Bell:  
 And in what way?
@@ -746,23 +752,23 @@ Hey, you trying to have the right?
 [00:28:04] Art Bell:  
 Now let J.C. hold it, hold it, hold it. Let J.C. respond.
 
-[00:28:08] J.C. Webster III:  
+[00:28:08] Caller 3:  
 Okay.
 
 [00:28:09] Art Bell:  
-No!
+Yeah.
 
 [00:28:09] J.C. Webster III:  
-Hussy.
+No, hussy.
 
-[00:28:10] Art Bell:  
-No, don't call names. So J.C.
+[00:28:11] Art Bell:  
+Now, don't, don't call names. So, J.C.—
 
-[00:28:15] Caller 3:  
-You calls them as you sees them.
+[00:28:15] J.C. Webster III:  
+I calls 'em as I sees 'em.
 
-[00:28:17] Art Bell:  
-Well, is that it? Is that as good as it going to get? I mean, I know you have certain feelings about where women ought to be.
+[00:28:16] Art Bell:  
+You calls 'em as you sees 'em. Well, is that it? Is that as good as it going to get? I mean, I know you have certain feelings about where women ought to be.
 
 [00:28:25] J.C. Webster III:  
 Well, let her speak.
@@ -957,10 +963,22 @@ Yeah, he just simply wants to know if poodles are demonic like cats, J.C.?
 Poodles? Yes, they are because they're French.
 
 [00:31:54] Caller 5:  
-Okay. Thanks, J.C. You have a good night.
+Okay.
+
+[00:31:55] Art Bell:  
+Hey, let you go, caller.
+
+[00:31:56] Caller 5:  
+Thanks, J.C.
+
+[00:31:57] Art Bell:  
+Yeah.
+
+[00:31:58] Caller 5:  
+You have a good night, and—
 
 [00:31:59] J.C. Webster III:  
-Gone.
+Begone!
 
 [00:31:59] Art Bell:  
 All right, take care.
@@ -2249,10 +2267,16 @@ Well, it could. It really depends on the type of organism. They've discovered a 
 I'm very, I'm so curious, Sir Charles. What do you think all these agencies really want? I mean, they're working. These agencies have, you know, the same NASA photographs available to them. Presumably they know all this stuff already. What's why?
 
 [01:33:51] Charles Shults III:  
-I think that it's in the presentation of the data. You know, the fact is, a lot of the stuff is very difficult for people to spot without looking through masses of data. And on my site, well, we spent a great deal of time finding the most obvious fossils and presenting them and the information about them in a very concise manner. And you can find everything right there. If you go to the NASA site, all of the information is there, but you can't find it. Think about an encyclopedia and the index required for it. It's the same way.
+I think that it's in the presentation of the data. You know, the fact is, a lot of the stuff is very difficult for people to spot without looking through masses of data. And on my site, well, we spent a great deal of time finding the most obvious fossils and presenting them and the information about them in a very concise manner. And you can find everything right there. If you go to the NASA site, all of the information is there, but you can't find it. Think about an encyclopedia and the index required for it.
+
+[01:34:17] Art Bell:  
+Mm-hmm.
+
+[01:34:18] Charles Shults III:  
+It's the same way.
 
 [01:34:20] Art Bell:  
-Do you? Of course, there's probably no way for you to know the level of the people that are coming in. But of course, we have a lot of government workers, and a lot of them do work for different agencies. You don't have any way of knowing how high up the food chain it's been going, do you?
+Do you—of course, there's probably no way for you to know the level of the people that are coming in. But of course, we have a lot of government workers, and a lot of them do work for different agencies. You don't have any way of knowing how high up the food chain it's been going, do you?
 
 [01:34:37] Charles Shults III:  
 No, I don't. But we had a number of interesting hits just a couple of days ago from the Justice Department, and they were looking at over the State Department as well.

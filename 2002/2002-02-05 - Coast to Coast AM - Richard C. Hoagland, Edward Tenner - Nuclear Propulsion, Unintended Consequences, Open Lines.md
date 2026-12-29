@@ -1102,7 +1102,7 @@ I've broken my head, Art, and I've rode a lot of motorcycles, and I know that it
 Ah, you're invincible. Well, if you think you're invincible, then you're crazy as a loon because there's more than your head at risk, of course. I didn't exactly understand where the argument was going. I mean, I do understand that if we feel better about something, and safer, then we're liable to take more of a chance. That part, I guess, I understand, but I don't think it in any way argues against that additional protection that's afforded, seatbelts, for example, people went crazy over seatbelts. Remember that? Well, they do save lives. Do you think people go faster in cars because they've got seatbelts on, or because they've got some big balloon that will go off in an accident, supposedly cushioning them from injury? I don't know. Something to consider. Wildcard line, you're on the air. Hello.
 
 [01:16:58] Caller 4 (Tony):  
-Hey, are you allowing me to extinguish my radio?
+Hey, Art, allow me to extinguish my radio?
 
 [01:17:00] Art Bell:  
 Yes, thank you.

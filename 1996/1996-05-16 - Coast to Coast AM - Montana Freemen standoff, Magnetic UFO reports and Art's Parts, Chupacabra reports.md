@@ -265,10 +265,10 @@ Well, yes, but I mean, poor people need guns too.
 Yes.
 
 [00:31:05] Art Bell:  
-All right. Thank you. Oh, how does this happen to us? A new creature, huh? How does this happen? Why are we blessed with a new creature, and particularly something so horrible, reptilian-like, ugly, and thirsty for of all things blood? Shh, west of the Rockies, you're on the air.
+All right. Thank you. Oh, how does this happen to us? A new creature, huh? How does this happen? Why are we blessed with a new creature, and particularly something so horrible, reptilian-like, ugly, and thirsty for of all things blood? Sheesh. West of the Rockies, you're on the air. Hi.
 
 [00:31:30] Caller 6:  
-Hi. Oh, hi, Art. Calling from Albuquerque.
+Oh, hi, Art. Calling from Albuquerque.
 
 [00:31:32] Art Bell:  
 Albuquerque and KOB, yes, ma'am.
@@ -319,7 +319,13 @@ Yeah. All right, thank you. I think I lean that direction too. I mean, there's g
 Well, I can't believe it, Art.
 
 [00:34:17] Art Bell:  
-Well, you're on the air. Yes, you are. Where are you?
+Well, you're on the air.
+
+[00:34:17] Caller 7:  
+Got through.
+
+[00:34:18] Art Bell:  
+Yes, you are. Where are you?
 
 [00:34:19] Caller 7:  
 I'm calling from Houston.
@@ -1705,8 +1711,17 @@ You get you got your. Well, you got your Sting. Actually, Sting may be onto some
 [02:03:23] Art Bell:  
 All right, sir. Thank you. I would be interested in talking with some of you that have seen the Carlin special on HBO. As I said, and I'll say one more time, I I didn't find it not the first half of it funny at all. It was very, very, very political in nature, and you know, distasteful, I thought. But then the second half, when he began sort of the old Carlin routine of commenting on the human condition, even intestinal disruption was a riot. I mean, very funny, but that's the old Carlin in the second half.
 
+[02:04:16] Art Bell:  
+First-time caller line, you're on the air. Hi.
+
 [02:04:19] Caller 30 (Joy):  
-Hi. Hi there, Art.
+Hi.
+
+[02:04:20] Art Bell:  
+Hi there.
+
+[02:04:20] Caller 30 (Joy):  
+Art?
 
 [02:04:21] Art Bell:  
 Yes.

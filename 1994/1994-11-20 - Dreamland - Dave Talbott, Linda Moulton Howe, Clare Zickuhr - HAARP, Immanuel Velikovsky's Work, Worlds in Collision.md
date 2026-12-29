@@ -494,7 +494,19 @@ Hello.
 Hello.
 
 [01:00:57] Art Bell:  
-Yes, turn your radio off, ma'am. Ma'am. Yes, turn your radio off, please. Okay. Okay. Where are you calling from?
+Yes, turn your radio off, ma'am.
+
+[01:00:59] Dave Talbott:  
+Oh, ma'am.
+
+[01:01:01] Art Bell:  
+Yes, turn your radio off, please.
+
+[01:01:02] Caller 3:  
+Okay.
+
+[01:01:03] Art Bell:  
+Okay. Where are you calling from?
 
 [01:01:04] Caller 3:  
 I'm calling from San Diego.

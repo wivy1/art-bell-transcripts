@@ -107,7 +107,13 @@ And here we are, Saunders, new team, new spacecraft, based by the way at a new p
 New priority.
 
 [00:27:40] Richard C. Hoagland:  
-The THEMIS instrument, which is the imaging and infrared instrument that's going to take these pictures, combination of heat images and spectral data composition, and visual information, is a whole new broom. It's a whole new team, and it's based. The THEMIS group is based at the University of Arizona, not Michael Malin and his little crowd down there in San Diego.
+The THEMIS instrument, which is the imaging and infrared instrument that's going to take these pictures, combination of heat images and spectral data composition,
+
+[00:27:49] Art Bell:  
+Yes.
+
+[00:27:50] Richard C. Hoagland:  
+and visual information, is a whole new broom. It's a whole new team, and it's based. The THEMIS group is based at the University of Arizona, not Michael Malin and his little crowd down there in San Diego.
 
 [00:28:03] Art Bell:  
 All right, Richard, what will this high-tech imagery render to us? In other words, what will we see?
@@ -263,7 +269,19 @@ That something like this was going to happen.
 Large life on Mars.
 
 [00:34:00] Richard C. Hoagland:  
-Large life on Mars and all that. Yeah. The day that Odyssey left Earth, which was April 7th of last year, Arthur sent a an email which I reproduced in my latest edition of Monuments to the project manager at Lockheed Martin that built the spacecraft. And he said, and I quote, you know, this is like burned in my brain by now. He says, "I won't believe in artifacts until I can see the license numbers. Go find them." Which is cute, cute, cute. Arthur Code.
+Large life on Mars and all that. Yeah. The day that Odyssey left Earth, which was April 7th of last year, Arthur sent a an email which I reproduced in my latest edition of Monuments to the project manager at Lockheed Martin that built the spacecraft. And he said, and I quote, you know, this is like burned in my brain by now. He says, "I won't believe in artifacts until I can see the license numbers. Go find them."
+
+[00:34:29] Art Bell:  
+Uh-huh.
+
+[00:34:30] Richard C. Hoagland:  
+Which is cute, cute, cute.
+
+[00:34:32] Art Bell:  
+Cute.
+
+[00:34:32] Richard C. Hoagland:  
+Arthur Code.
 
 [00:34:33] Art Bell:  
 Sure.

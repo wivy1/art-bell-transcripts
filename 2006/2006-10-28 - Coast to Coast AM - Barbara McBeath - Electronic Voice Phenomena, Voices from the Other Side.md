@@ -67,10 +67,16 @@ Yes. Do you have a shelter in the basement there?
 We have a parking garage.
 
 [00:22:51] Caller 1 (Steve):  
-Okay. Well, have you considered that versus?
+Have you- okay. Well, have you considered that versus being on the nineteenth floor?
 
 [00:22:56] Art Bell:  
-First of all, this thing is going north right now, and I hope it keeps going north, sir. Okay. Okay. But it's obviously going to hit Luzon, and you can actually see a little bit of the Philippine geography if you look at that map.
+First of all, this thing is going north right now, and I hope it keeps going north, sir.
+
+[00:23:00] Caller 1 (Steve):  
+Oh, good. Okay. Okay.
+
+[00:23:02] Art Bell:  
+But it's obviously going to hit Luzon, and you can actually see a little bit of the Philippine geography if you look at that map.
 
 [00:23:10] Caller 1 (Steve):  
 Absolutely.

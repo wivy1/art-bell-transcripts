@@ -2243,16 +2243,25 @@ Yeah. What's interesting, as I mentioned before, though, Scott, is that the freq
 Yeah. Well, theoretically, would time travel be able to let you get eight hours of sleep in four hours?
 
 [02:18:38] David Anderson:  
-No. You know, I think that's my personally. That's my number one goal. I want to figure out how not to sleep. Always, always think about the notion that by the time I'm 60 years old, I was left for 20 years, and I can't afford that much downtime.
+No. You know, I think that's my personally. That's my number one goal. I want to figure out how not to sleep. Always, always think about the notion that by the time I'm 60 years old, I will have slept for 20 years, and I can't afford that much downtime.
 
 [02:18:50] Art Bell:  
 Fewer slices of death.
 
 [02:18:52] David Anderson:  
-Yes. Yeah.
+Yes.
 
-[02:18:53] Art Bell:  
-Mark, keep us up to date. All right, thank you. All right, I've got one for you. If time travel were possible, I understand this is calls for speculation on your part, but I just thought about this. If time travel were possible, and we could go truly into the past, and you took a very you did a very safe experiment, and took somebody who had just died, and moved them into the past, would we have in the past a dead body or an animated body?
+[02:18:52] Art Bell:  
+Yeah.
+
+[02:18:53] David Anderson:  
+Exactly.
+
+[02:18:53] Caller 8 (Scott):  
+Mark, keep us up to date. Thanks.
+
+[02:18:54] Art Bell:  
+All right, thank you. All right, I've got one for you. If time travel were possible, I understand this is calls for speculation on your part, but I just thought about this. If time travel were possible, and we could go truly into the past, and you took a very you did a very safe experiment, and took somebody who had just died, and moved them into the past, would we have in the past a dead body or an animated body?
 
 [02:19:27] David Anderson:  
 You would have my personal belief is a dead body. I'd say the alternative would be to go back before that person died, then pick them up, and then take them into the past to give them more time. But not with. I think again. I think what all the relativistic effects that have ever been tested since the 1960s all show that that type of effect wouldn't happen. A dead body taken back would be dead. But if you went back before the death, picked up that person, and took them back, then you would have obviously give them perhaps more time, depending on why they died.

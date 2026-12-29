@@ -1345,7 +1345,7 @@ Hello there.
 Hi.
 
 [02:00:39] Caller 10:  
-I was wondering if these spacecraft - are they biological and can they turn protein into fuel?
+I was wondering if these spacecraft - are they biological and do they- can they turn protein into fuel?
 
 [02:00:52] William Louis McDonald:  
 Not exactly. The spacecraft appear to be the most carefully grown woven metal lattices, where the molecules align from the north pole on a disc in a spiral that, at the microscopic level, takes it you know millions and millions of times around the vehicle till you get to the rim and then back down to the south pole in the belly, and the energy flows along these molecular lattices almost unimpeded in any way. They have absolute control.
@@ -1822,7 +1822,7 @@ Great show. This is Justin in Harrisburg, Pennsylvania.
 Hey, Justin.
 
 [02:41:04] Caller 17 (Justin):  
-I have to say it's a joy to hear someone who has a handle on this. I say that as an abductee, and it's frustrating. Anyway, my question is: being computerless, is there a phone number or a post office box where we can contact?
+I have to say it's a joy to hear someone who has a handle on this. I say that as an abductee, and it's frustrating. Anyway, my question is: being computerless, is there a phone number or a post office box where we can contact Mr. McDonald?
 
 [02:41:26] William Louis McDonald:  
 Absolutely. My wife and I are completely prepared for this. Folks who want to contact us, either for artwork or if they are abductees or witnesses who want to tell their story, they can get a hold of us very easily. We have a business message line, which is at area code 480 in Arizona, 329-9116. Again, that is 480-329-9116.

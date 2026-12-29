@@ -950,7 +950,7 @@ To be destructive to do this, but I do believe that we desire to survive, and th
 Well, I guess you're not a microbiologist, but do you remember the whole thing about Reston, Virginia? Remember that story?
 
 [02:10:03] Jeanne Cavelos:  
-Not offhand.
+Not offhand. Sorry.
 
 [02:10:04] Art Bell:  
 No. Okay. Well, let me help you out.
@@ -1441,7 +1441,13 @@ Boy, all right. West of the Rockies, you're on the air with Jeanne Cavelos. Hi.
 Good morning, Art. How are you?
 
 [03:17:21] Art Bell:  
-Fine. Good. Where are you, sir?
+Fine.
+
+[03:17:22] Caller 9:  
+Good. Say-
+
+[03:17:22] Art Bell:  
+Where, where are you, sir?
 
 [03:17:23] Caller 9:  
 I am calling from Montana.

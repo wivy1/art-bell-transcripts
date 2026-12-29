@@ -283,11 +283,11 @@ So you loaded up. What did you do? Take a truck over there?
 [00:21:29] Michael Marcum:  
 I paid a co, basically a friend slash coworker of mine. He had a pickup truck, so I basically paid him, basically 100 bucks to drive down there and help me pick these things up because they, these things aren't light. I mean, when the utility hooks them up on the pole, they got a crane to do it.
 
-[00:21:47] Art Bell:  
-Oh
+[00:21:48] Art Bell:  
+Oh yeah.
 
-[00:21:47] Michael Marcum:  
-Yeah, they weigh like 300, 220, 250, and 350 pounds each, so they're not light.
+[00:21:49] Michael Marcum:  
+They weigh like 300, 220, 250, and 350 pounds each, so they're not light.
 
 [00:21:54] Art Bell:  
 How did you even get them up on the truck? I guess it took how many of you?
@@ -2352,7 +2352,19 @@ Yeah, I heard he was. I never listened to the show before yesterday, and I heard
 Legendary heckler is a way to put it, I suppose. Hi there. You're on the air with Madman Marcum.
 
 [02:27:16] Caller 13:  
-Hi, Art. Thank you for taking my call. I just have a quick question for your guest today, and I guess I'm curious to know about his familiarity with the intergalactic gravitational transportation associated with his time travel. I missed the first half of the call. I'm just curious to know if he used electricity to increase the magnetism and the gravity within his warehouse when he traveled.
+Hi, Art. Thank you for taking my call. I just have a quick question-
+
+[02:27:19] Art Bell:  
+Sure.
+
+[02:27:19] Caller 13:  
+for your guest today-
+
+[02:27:20] Art Bell:  
+Sure.
+
+[02:27:20] Caller 13:  
+And I guess I'm, I'm curious to know about his familiarity with the intergalactic gravitational transportation associated with his time travel. I missed the first half of the call. I'm just curious to know if he used electricity to increase the magnetism and the gravity within his warehouse when he traveled.
 
 [02:27:41] Art Bell:  
 Oh, you've got a. Are you a time traveler?

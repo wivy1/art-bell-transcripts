@@ -1925,7 +1925,13 @@ Hi. This is Lorraine calling from Kansas.
 Yes.
 
 [02:20:59] Caller 21 (Lorraine):  
-I called you about three weeks ago in regards to Hale-Bopp being discovered two years prior to Hale and Bopp finding it.
+I called you about three weeks ago in regards to Hale-Bopp being discovered two years prior to-
+
+[02:21:08] Art Bell:  
+Yes.
+
+[02:21:08] Caller 21 (Lorraine):  
+Hale and Bopp finding it.
 
 [02:21:10] Art Bell:  
 Yes.
@@ -2264,10 +2270,10 @@ I'll try.
 Okay, Art.
 
 [02:33:12] Art Bell:  
-All right. Thank you very much. I will try. It's good and clear out there tonight. Boy, I'm just dying to get out there. I'm just, I mean, I've been taking it out during the day and looking at the mountain behind me and that sort of thing and different targets on the ground, but that's no fun. West of the Rockies, you're on the air.
+All right. Thank you very much. I will try. It's good and clear out there tonight. Boy, I'm just dying to get out there. I'm just, I mean, I've been taking it out during the day and looking at the mountain behind me and that sort of thing and different targets on the ground, but that's no fun. West of the Rockies, you're on the air. Hi.
 
 [02:33:34] Caller 29 (Pete):  
-Hi. Hi, Art. This is Pete in Portland.
+Hi, Art. This is Pete in Portland.
 
 [02:33:36] Art Bell:  
 Hello, Pete in Portland.

@@ -1082,16 +1082,28 @@ I'm sorry, I'll wait until you reopen.
 All right, thank you. We'll do that next hour. We're holding the east and west of the Rockies line for Canada. West of the Rockies, you're on the air. Hi.
 
 [01:35:42] Caller 16 (Bob):  
-Hello. Hello. Hi, Art.
+Hello.
+
+[01:35:43] Art Bell:  
+Hello.
+
+[01:35:43] Caller 16 (Bob):  
+Hi, Art.
 
 [01:35:44] Art Bell:  
 Hi.
 
 [01:35:44] Caller 16 (Bob):  
-Really enjoy your show. Calling from Vancouver.
+I really enjoy your show.
+
+[01:35:46] Art Bell:  
+Oh, thank you.
+
+[01:35:46] Caller 16 (Bob):  
+Calling from Vancouver.
 
 [01:35:47] Art Bell:  
-Vancouver.
+Vancouver, B.C.
 
 [01:35:48] Caller 16 (Bob):  
 My name's Bob.
@@ -1790,10 +1802,10 @@ That's right. That's right.
 That's right. I think I don't think he's. I think maybe the place where he lives, there's too much light, and he doesn't ever get to see any stars.
 
 [01:59:31] Art Bell:  
-Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air.
+Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air. Hello.
 
-[01:59:43] Caller 23:  
-Hello. Yes, I'm calling from Halifax.
+[01:59:44] Caller 23:  
+Yes, I'm calling from Halifax.
 
 [01:59:46] Art Bell:  
 Halifax, Nova Scotia?
@@ -2636,7 +2648,7 @@ Okay.
 He said they're probably at an all-night Middle Eastern poker party.
 
 [02:22:52] Art Bell:  
-Oh. Yeah. Here's here's two. I'm at everybody adding up one one kiloton.
+Oh. Yeah. Here's here's two. I'm at everybody ante up one, one kiloton.
 
 [02:23:00] Caller 29 (Song):  
 Yep.

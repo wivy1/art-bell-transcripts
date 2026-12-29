@@ -2605,7 +2605,13 @@ Well, no, I don't think there's such a thing as reincarnation. I just don't beli
 Fair enough. East of the Rockies, you're on the air with Father Malachi Martin. Where are you, please?
 
 [02:11:33] Caller 12:  
-Hello. Hello there. Hi. I'm in Brandon, Manitoba, Canada.
+Hello.
+
+[02:11:33] Art Bell:  
+Hello there.
+
+[02:11:34] Caller 12:  
+Hi. I'm in Brandon, Manitoba, Canada.
 
 [02:11:36] Art Bell:  
 All right.

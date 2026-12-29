@@ -557,13 +557,25 @@ Yes, because the photos you're referring to, Art, I've got over 115 in there. Th
 Four. Well, we had more than that, but we used four as a control group to take to many, many different laboratories.
 
 [00:49:17] Kal Korff:  
-And the very photo, Art, that we were arguing over earlier, the very first series was not among the four. I looked at more than four pictures, and mainly went
+And the very photo, Art, that we were arguing over earlier, the very first series was not among the four. I looked at more than four pictures, and Malin-
 
 [00:49:26] Jim Dilettoso:  
-To a dead man's wife and got pictures taken on
+Well, you went to a dead man's wife and got pictures based on hearsay.
 
-[00:49:30] Kal Korff:  
-Excuse me, Jim, please don't interrupt me, okay? Thank you. Welcome. The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over 1,000 pictures. The number's changed here and there, but he's taken quite a lot.
+[00:49:27] Kal Korff:  
+Excuse me, Jim, please don't interrupt me, okay?
+
+[00:49:31] Jim Dilettoso:  
+Okay.
+
+[00:49:31] Kal Korff:  
+Thank you.
+
+[00:49:32] Jim Dilettoso:  
+Welcome.
+
+[00:49:33] Kal Korff:  
+The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over 1,000 pictures. The number's changed here and there, but he's taken quite a lot.
 
 [00:49:47] Jim Dilettoso:  
 I've heard.
@@ -2171,7 +2183,13 @@ Okay, okay, Kal, that's your answer. In other words, he, in response to your que
 Yeah, I invite people listening to the show, and Art, you have 12 million viewers.
 
 [02:25:16] Art Bell:  
-No, I. Well, they stare sometimes at the speaker grill, but they're mostly listeners. No, they're listeners.
+No, I. Well, they stare sometimes at the speaker grill, but they're mostly listeners.
+
+[02:25:18] Jim Dilettoso:  
+To- well, there are at least five million.
+
+[02:25:21] Art Bell:  
+No, they're listeners.
 
 [02:25:21] Jim Dilettoso:  
 To send to your website their remembrance of my contact with them as Dr. Dilettoso.
@@ -2390,13 +2408,25 @@ All right. All right. I don't know how we can work on that unless Jim, do you ha
 I do not.
 
 [02:35:03] Art Bell:  
-You do not, Kal. You have them, but can't send them, right?
+You do not. Kal, you have them, but can't send them, right?
 
 [02:35:05] Kal Korff:  
 Right. Not so.
 
 [02:35:06] Art Bell:  
-So there's nothing I can. We'll get them up tomorrow. Kal can fax them to me. I'll scan them. We'll get them up on the website. Agreed by both of you. Yeah, that's great. Yeah. All right, both of you hold on. All right, from the high desert, this is a contentious Coast to Coast AM. I'm Art Bell. All right. Back now to my guests, Kal Korff and Jim Dilettoso, gentlemen. I have an observation to make, which you can agree or disagree with, respectively, and then we'll move on. Kal, I think sometimes tend to say words as though they were your own when they are when you have heard it from somebody else. In the case of the run-in you and I had, that was true, and perhaps in some things that you said about Jim Dilettoso, that's true as well. And I think that is perhaps an error on your part. And when you take care to be sure that what you say you know to be true personally, then you don't make mistakes. So that's what I would say to you, Kal. To Jim, I would say you're losing the debate, Jim, and you're losing it because Kal has indeed, it seems to me, proven that you did lie, which you admitted about your educational background, and worse yet, appeared to have put together documents that were frauds. If and you admitted that the date 1991 was used when obviously you were not an employee of NASA at that time, so you beat each other up pretty well, I would say, gentlemen. Either one of you have comments?
+So there's nothing I can. We'll get them up tomorrow. Kal can fax them to me. I'll scan them. We'll get them up on the website. Agreed by both of you?
+
+[02:35:15] Kal Korff:  
+Yeah, that's great.
+
+[02:35:16] Jim Dilettoso:  
+Yeah.
+
+[02:35:16] Art Bell:  
+All right, both of you hold on.
+
+[02:35:23] Art Bell:  
+All right, from the high desert, this is a contentious Coast to Coast AM. I'm Art Bell. All right. Back now to my guests, Kal Korff and Jim Dilettoso, gentlemen. I have an observation to make, which you can agree or disagree with, respectively, and then we'll move on. Kal, I think sometimes tend to say words as though they were your own when they are when you have heard it from somebody else. In the case of the run-in you and I had, that was true, and perhaps in some things that you said about Jim Dilettoso, that's true as well. And I think that is perhaps an error on your part. And when you take care to be sure that what you say you know to be true personally, then you don't make mistakes. So that's what I would say to you, Kal. To Jim, I would say you're losing the debate, Jim, and you're losing it because Kal has indeed, it seems to me, proven that you did lie, which you admitted about your educational background, and worse yet, appeared to have put together documents that were frauds. If and you admitted that the date 1991 was used when obviously you were not an employee of NASA at that time, so you beat each other up pretty well, I would say, gentlemen. Either one of you have comments?
 
 [02:37:14] Kal Korff:  
 Yes, I do, Art.
@@ -2795,10 +2825,28 @@ That's certainly a possibility. Where the spaceship goes by would be. Yeah, that
 Hello, Art. This is Kurt from Medford.
 
 [03:04:25] Art Bell:  
-Kurt, you're going to have to speak up good and loud.
+Kurt, you're going to have to speak up good and loud. You're-
 
 [03:04:28] Caller 6 (Kurt):  
-This is Kurt from Medford. Right. Art. Hi. I listened intently tonight to the program, and this Billy Meier thing has been going on for years. Oh yes. I think tonight Kal Korff did make a point. A major point is that the Billy Meier case is a fraud, and I believe we finally got it. Most of the information on it out of the way. I'm glad. And although one thing that always seems to hold my interest is, once in a while, you'll catch a UFO photograph from various parts of the country that show almost the exact kinds of ships that Billy Meier photographed.
+This is Kurt from Medford.
+
+[03:04:28] Art Bell:  
+Right.
+
+[03:04:29] Caller 6 (Kurt):  
+Hi, Art.
+
+[03:04:29] Art Bell:  
+Hi.
+
+[03:04:30] Caller 6 (Kurt):  
+I listened intently tonight to the program, and this Billy Meier thing has been going on for years.
+
+[03:04:35] Art Bell:  
+Oh yes.
+
+[03:04:36] Caller 6 (Kurt):  
+I think tonight Kal Korff did make a point. A major point is that the Billy Meier case is a fraud, and I believe we finally got it. Most of the information on it out of the way. I'm glad. And although one thing that always seems to hold my interest is, once in a while, you'll catch a UFO photograph from various parts of the country that show almost the exact kinds of ships that Billy Meier photographed.
 
 [03:05:10] Art Bell:  
 I know. I have a real problem. I will tell you with some of the photographs that were taken, for example, of the alleged dinosaurs.

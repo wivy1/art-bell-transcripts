@@ -2396,10 +2396,10 @@ He hung up.
 Yeah.
 
 [02:22:49] Art Bell:  
-Or hung himself up. I don't know. First-time caller line. You're on air with Kathleen Keating.
+Or hung himself up. I don't know. First-time caller line. You're on air with Kathleen Keating. Hi.
 
 [02:22:54] Caller 13 (John):  
-Hi. Hi, Art. Kathleen, how you doing?
+Hi, Art. Kathleen, how you doing?
 
 [02:22:56] Kathleen Keating:  
 Hi. How are you?

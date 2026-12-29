@@ -1648,7 +1648,13 @@ We're doing a show on ghosts Friday night.
 Oh, really?
 
 [02:13:18] Art Bell:  
-Yes. Wow. Doctor Taff is going to be here.
+Yes.
+
+[02:13:19] Caller 23 (Rob):  
+Wow.
+
+[02:13:19] Art Bell:  
+Doctor Taff is going to be here.
 
 [02:13:23] Caller 23 (Rob):  
 Oh, wow.
