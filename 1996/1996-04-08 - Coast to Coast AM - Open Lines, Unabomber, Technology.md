@@ -948,10 +948,10 @@ If you noticed, of all the cute little items that are on there, all the 1940 ite
 I do.
 
 [01:21:46] Caller 13 (Mike):  
-Okay. In 1940, 1950s, at that particular time, everything, and I mean everything, that includes the toilet paper, was military. The clock was civilian. It was not a military. I mean, a
+Okay. In 1940, 1950s, at that particular time, everything, and I mean everything, that includes the toilet paper, was military. The clock was civilian. It was not a military clock.
 
 [01:22:00] Art Bell:  
-12-hour clock.
+You mean a 12-hour clock.
 
 [01:22:02] Caller 13 (Mike):  
 Right.
@@ -2007,12 +2007,16 @@ Don't don't that have doesn't that have a more fresh ring to it? Let's say.
 I know what they're referring to. Whichever word they use.
 
 [02:05:05] Caller 25 (Derek):  
-Well, you know, instead of you know these proper names, let's go to the more definitive or descriptive names. You know, this
+Well, you know, instead of you know these proper names, let's go to the more definitive or descriptive names. You know, this is-
 
 [02:05:11] Art Bell:  
-Is well.
+Well, the shuttle has decided to return to the third planet from the sun.
 
-The shuttle has decided to return to the third planet from the sun. How about that?
+[02:05:14] Caller 25 (Derek):  
+There you go.
+
+[02:05:14] Art Bell:  
+How about that?
 
 [02:05:15] Caller 25 (Derek):  
 Well, just the planet. I mean, what other planet can? Are we referring to?
@@ -2647,10 +2651,10 @@ And about that caller who said that Ron Brown was murdered murdered by the presi
 I see. So, so couldn't been the president. Couldn't have been the president.
 
 [02:26:20] Art Bell:  
-Obviously, obviously, though he meant had it ordered, had it done. Right. I, you know, I don't like this president, but I'm really tiring of this kind of thing. That
+Obviously, obviously, though he meant had it ordered, had it done. Right. I, you know, I don't like this president, but I'm really tiring of this kind of thing.
 
 [02:26:30] Caller 33 (Fred):  
-Was ridiculous.
+That was ridiculous.
 
 [02:26:31] Art Bell:  
 I know.

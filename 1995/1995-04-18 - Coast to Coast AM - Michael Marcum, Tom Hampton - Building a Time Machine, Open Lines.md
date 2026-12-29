@@ -196,10 +196,10 @@ Well, it was like a little bit touch- it was, like, kind of touchy because it's 
 Right.
 
 [00:09:15] Michael Marcum:  
-And where the spark starts, if they're too close together, the spark will stick. But if they're too far apart, it won't arc at all. So it's, it's like, I was like, it was, like, real touchy. If I move it a fraction of a millimeter, the thing stuck. And if I move it too far apart, it didn't do anything. So what I did was set out to do is, like, use a laser, like use the heat from a laser to, to-
+And where the spark starts, if they're too close together, the spark will stick. But if they're too far apart, it won't arc at all. So it's, it's like, I was like, it was, like, real touchy. If I move it a fraction of a millimeter, the thing stuck. And if I move it too far apart, it didn't do anything. So what I did was set out to do is, like, use a laser, like use the heat from a laser to-
 
 [00:09:38] Art Bell:  
-Get it started.
+To get it started or-
 
 [00:09:39] Michael Marcum:  
 Yeah, like get it going by itself.
@@ -884,10 +884,10 @@ Yeah.
 Yeah. You weren't going to walk into the middle of that spark gap, were you?
 
 [00:32:57] Michael Marcum:  
-No, I was like, if- well, like made the big version. If it did the same thing, I was like going like do like throw something else through it, like not something that's like something a-
+No, I was like, if- well, like made the big version. If it did the same thing, I was like going like do like throw something else through it, like not something that's like-
 
 [00:33:11] Art Bell:  
-Little bigger than a screw to disappear, maybe.
+Something a little bigger than a screw to disappear, maybe.
 
 [00:33:13] Michael Marcum:  
 Yeah, like maybe an orange or something like that, and if it came out like in one piece without getting fried or crisped,
@@ -2624,7 +2624,7 @@ Good morning, Art.
 Good morning.
 
 [01:53:01] Caller 19:  
-Hey, anything about the cattle guard incident with Bill Clinton?
+Hey, did you hear anything about the cattle guard incident with Bill Clinton?
 
 [01:53:09] Art Bell:  
 Channel guard?
@@ -2645,7 +2645,13 @@ Oh, a cattle guard. Yeah, I know what a cattle guard is. Sure.
 Okay. Well, it seems that a report came out of Colorado.
 
 [01:53:21] Art Bell:  
-You mean he was unable to cross one? Yeah. Go ahead. I'm sorry. Sorry. God, that was awful. Finish your story.
+You mean he was unable to cross one? Yeah. Go ahead. I'm sorry.
+
+[01:53:29] Caller 19:  
+It's all right.
+
+[01:53:30] Art Bell:  
+God, that was awful. Finish your story.
 
 [01:53:36] Caller 19:  
 He, he saw this report, or one of his cohorts saw this report, that there was over 100,000 cattle guards in Colorado.
@@ -3223,7 +3229,13 @@ You, of course, are aware that the FCC limits the amount of fun you can have in 
 Oh, wasn't that something?
 
 [02:18:50] Caller 26 (Bill):  
-That brought back a lot of memories of my childhood. I played a lot with electronics and electrical circuits, and I used a lot of spark coils and did a lot of Jacob's ladders-type stuff and I enjoyed all that. And that kind of thing really needs to be encouraged. It's not a really- a madman type of thing. It's just a curiosity type thing that is really the basis of a lot of experimentation and what we have. You know, the things that were developed, the technological things that we have today, really came from that kind of curiosity. It absolutely-
+That brought back a lot of memories of my childhood. I played a lot with electronics and electrical circuits, and I used a lot of spark coils and did a lot of Jacob's ladders-type stuff and I enjoyed all that.
+
+[02:19:04] Art Bell:  
+Yeah, I'm glad.
+
+[02:19:05] Caller 26 (Bill):  
+And that kind of thing really needs to be encouraged. It's not a really- a madman type of thing. It's just a curiosity type thing that is really the basis of a lot of experimentation and what we have. You know, the things that were developed, the technological things that we have today, really came from that kind of curiosity. It absolutely-
 
 [02:19:26] Art Bell:  
 That's absolutely correct, and that's one of the reasons I went for the interview. I mean, there's just something about somebody like that.

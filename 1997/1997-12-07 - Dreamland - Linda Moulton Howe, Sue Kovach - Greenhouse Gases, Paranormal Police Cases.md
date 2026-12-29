@@ -1232,7 +1232,7 @@ Wow,
 Which is very unique. And we've also other stories.
 
 [01:29:01] Art Bell:  
-Now let me get to the screen in my head. You're saying this has been seen with night vision, but not otherwise optically.
+Now let me get this straight in my head. You're saying this has been seen with night vision, but not otherwise optically.
 
 [01:29:07] Caller 6:  
 Absolutely right. And the radar has no reasoning why they're not Why we're not seeing anything with our night vision?

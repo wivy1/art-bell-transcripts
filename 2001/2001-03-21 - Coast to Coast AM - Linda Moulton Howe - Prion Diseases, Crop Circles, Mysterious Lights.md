@@ -1451,10 +1451,13 @@ I would like to have your input on then why maybe why don't we have snow circles
 Why do we have snow circles?
 
 [02:39:54] Caller 10 (Dave):  
-Why don't we have them?
+No, why don't-
+
+[02:39:54] Art Bell:  
+No, he said, why don't we have them?
 
 [02:39:56] Linda Moulton Howe:  
-Oh, there've been circles in ice and snow, not only here in North America but in Europe.
+Oh, there have been. There've been circles in ice and snow, not only here in North America but in Europe.
 
 [02:40:03] Art Bell:  
 As a matter of fact, we've got an example of an ice circle on my website right now. I know it's one that you know about, Linda.

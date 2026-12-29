@@ -1387,7 +1387,7 @@ Yeah, I had a question concerning, like, excuse me, a little nervous. What the q
 Good question. All right, eh?
 
 [02:29:45] Ed Dames:  
-It's a two-part answer. They're naturals. People have natural ability if they learn the very rigorous structure well. They do exceedingly well. They can produce in this way. They produce about material, descriptive information about a target in a given amount of time as someone like me, for instance, who is not naturally psychic, but just very good in terms of the skill. But if they don't rein in their ego, or if they start bending the rules, bending the rigor, then they can slide back into the 60% from the ninety to the sixty percentile in terms of accuracy of information. So the rigor has to be there, and if you're naturally talented, that's good too.
+It's a two-part answer. They're naturals. People have natural ability if they learn the very rigorous structure well. They do exceedingly well. They can produce in this way. They produce about twice as much material, descriptive information about a target in a given amount of time as someone like me, for instance, who is not naturally psychic, but just very good in terms of the skill. But if they don't rein in their ego, or if they start bending the rules, bending the rigor, then they can slide back into the 60% from the ninety to the sixty percentile in terms of accuracy of information. So the rigor has to be there, and if you're naturally talented, that's good too.
 
 [02:30:33] Art Bell:  
 All right, wildcard line, you're on the air with Major Ed Dames. Good morning.

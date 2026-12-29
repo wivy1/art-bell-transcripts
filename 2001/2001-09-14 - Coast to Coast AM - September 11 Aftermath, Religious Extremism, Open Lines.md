@@ -2525,7 +2525,7 @@ Yeah. Can I ask you very quickly as well? My baseball. I was going to ask you.
 Oh,
 
 [02:42:44] Caller 41 (Keith):  
-I just think that they have us beat. You know what I mean? I mean, I know the players are probably all negative in the thoughts of playing, but this is also holding us down big time by saying we beat you there too. And if we resume the games, if they all start, you know, once a bomb threat is in the building, everyone clears out and they win there too. I like the way the WF, the WWF, went about it on Thursday. They still held their show and they said, you know, to hell with Afghanistan. You know,
+I just think that they have us beat. You know what I mean? I mean, I know the players are probably all negative in the thoughts of playing, but this is also holding us down big time by saying we beat you there too. And for example, the games, if they all start, you know, once a bomb threat is in the building, everyone clears out and they win there too. I like the way the WF, the WWF, went about it on Thursday. They still held their show and they said, you know, to hell with Afghanistan. You know,
 
 [02:43:14] Art Bell:  
 Well, there is always that argument that the terrorists are having some sort of victory, but I think in this case the public safety outweighed the majority of it because these people, pretty obviously, were real serious. And if they do it once, they'd certainly do it again. You've got to take that into account, at least for safety, right?

@@ -796,16 +796,16 @@ Rabbits are pesky.
 I have to ask you a question.
 
 [00:50:59] Art Bell:  
-Determined, vengeful little twitching creatures, and they're born
+Determined, vengeful little twitching creatures, and-
 
 [00:51:03] Caller 10 (Tanya):  
-With your name on their lips.
+And they're born with your name on their lips.
 
 [00:51:05] Art Bell:  
-And to- that's right- and to compare them to the girl on the MCI commercial is sacrilege. Okay,
+And to com- that's right- and to compare them to the girl on the MCI commercial is sacrilege.
 
 [00:51:10] Caller 10 (Tanya):  
-I got it.
+Okay, I got it.
 
 [00:51:12] Art Bell:  
 All right.

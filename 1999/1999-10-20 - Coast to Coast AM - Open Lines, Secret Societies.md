@@ -4355,10 +4355,16 @@ Ah.
 Can I? Can you know? Can I back it up?
 
 [03:02:35] Art Bell:  
-Oh, yeah. I know The Antichrist and a Cup of Tea or whatever it is. Yeah, I'm familiar with that. Right.
+Oh, yeah. I know The Antichrist and a Cup of Tea or whatever it is. Yeah, I'm familiar with that.
 
-[03:02:43] Caller 29:  
-That is part of it. Yeah, you know. I think the author presents a very strong case.
+[03:02:42] Caller 29:  
+Right. That is part of it.
+
+[03:02:44] Art Bell:  
+Yeah, I know.
+
+[03:02:45] Caller 29:  
+I think the author presents a very strong case.
 
 [03:02:48] Art Bell:  
 Oh, Prince Charles is hardly a compelling personality of any sort.

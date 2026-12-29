@@ -1726,7 +1726,7 @@ As a general person. You know.
 Okay, how would you be prepared, sir?
 
 [01:48:04] Caller 13 (Gabriel):  
-I don't know. I just say that you know you just got to stay down and just keep your ear here. I guess.
+I don't know. I just say that you know you just got to stay down and just keep your area, I guess.
 
 [01:48:10] Art Bell:  
 See, you'd be one of the first to fall. I mean, you can't articulate why you'd be prepared, so you're down and out quick. One of the first victims.
@@ -2346,10 +2346,16 @@ Visioning them marching down the freeway.
 Ah, well, I imagine you could plow through a whole bunch of them in that rig.
 
 [02:18:39] Caller 23 (Crypto Lord):  
-Oh yeah, but I'm thinking tonight. Now, when you go to leave the studio, you're going to open the door up, look to the left, look to the right, and you're gonna mutter under your breath, zombies.
+Oh yeah, but I'm thinking tonight. Now, when you go to leave the studio, you're going to open the door up, look to the left, look to the right.
+
+[02:18:49] Art Bell:  
+Yeah, yeah.
+
+[02:18:50] Caller 23 (Crypto Lord):  
+And you're gonna mutter under your breath, zombies.
 
 [02:18:54] Art Bell:  
-Oh, good lord. Well, I might, or if I actually see movement, I'll be screaming it.
+Yeah. Oh, good lord. Well, I might, or if I actually see movement, I'll be screaming it.
 
 [02:19:05] Caller 23 (Crypto Lord):  
 That's it, and you have to pick up some of that zombie ammunition, I guess, and be prepared.

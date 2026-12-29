@@ -363,7 +363,7 @@ No, no. Which shot are you talking about?
 The shot of that you said there's a half a dozen shots of the Earth from.
 
 [00:37:59] Richard C. Hoagland:  
-Oh, at least I mean I'm that's not a complete list. I mean we just happened to run into about half a dozen in what I was looking for. Let me tell you why I was looking for a shot of the Earth. All right. And in fact, in the Apollo 14 material that I got from Ken Johnston, we got in his archive, which he had squirrelled away 30 years ago at the Oklahoma City College. We got three or four shots of the Earth above the Lunar Module and Antares, which landed, I think, 3 or 4 degrees above the equator, north of the equator, at the Fra Mauro region. And Shepard had to stand out in front of the Lunar Module and lean back, because the camera was mounted on their chest packs, so they had to aim with their whole body. It wasn't like they had a camera they could move around separately. It was mounted on a rigid mount on the chest of the spacesuit, so they had to lean back and take the picture up the ladder, up the limb, above the antenna, and up into space a quarter of a million miles away, and there's this beautiful frame cresting Earth. Well, the reason I wanted to get the Earth, which by the way, in that frame measured with those lenses is two degrees across. It is exactly the right size, is because if there are glass domes on the Moon, and there's more than one, Jim. All right, then one of the ways you would detect such glass domes would be by the interference or refractive bending effects of the glass on objects seen beyond it, or in a thing called forward scattering, which is the same phenomena when you're driving west at sunset and your windshield is dirty and the sunlight is lighting up all the bugs and all the stuff on the windshield and you can't see out. That's called forward scattered. So if the Earth is up above a dome or a portion of a glass dome, and the dome is pitted by micrometeorite bombardment, you would expect that you would be able to see a halo around the Earth shining through a fragment of the dome, and that's what I was specifically looking for. Which is why I went looking for all these shots, and I found tons of shots.
+Oh, at least I mean I'm that's not a complete list. I mean we just happened to run into about half a dozen in what I was looking for. Let me tell you why I was looking for a shot of the Earth. All right. And in fact, in the Apollo 14 material that I got from Ken Johnston, we got in his archive, which he had squirrelled away 30 years ago at the Oklahoma City College. We got three or four shots of the Earth above the Lunar Module and Antares, which landed, I think, 3 or 4 degrees above the equator, north of the equator, at the Fra Mauro region. And Shepard had to stand out in front of the Lunar Module and lean back, because the camera was mounted on their chest packs, so they had to aim with their whole body. It wasn't like they had a camera they could move around separately. It was mounted on a rigid mount on the chest of the spacesuit, so they had to lean back and take the picture up the ladder, up the limb, above the antenna, and up into space a quarter of a million miles away, and there's this beautiful frame, crescent Earth. Well, the reason I wanted to get the Earth, which by the way, in that frame measured with those lenses is two degrees across. It is exactly the right size, is because if there are glass domes on the Moon, and there's more than one, Jim. All right, then one of the ways you would detect such glass domes would be by the interference or refractive bending effects of the glass on objects seen beyond it, or in a thing called forward scattering, which is the same phenomena when you're driving west at sunset and your windshield is dirty and the sunlight is lighting up all the bugs and all the stuff on the windshield and you can't see out. That's called forward scattered. So if the Earth is up above a dome or a portion of a glass dome, and the dome is pitted by micrometeorite bombardment, you would expect that you would be able to see a halo around the Earth shining through a fragment of the dome, and that's what I was specifically looking for. Which is why I went looking for all these shots, and I found tons of shots.
 
 [00:40:07] Art Bell:  
 Can I ask you a question?
@@ -2186,10 +2186,22 @@ And risk over gain, and the answer is an extraterrestrial civilization waiting t
 All right, now the point is that the Earth is being protected from this solar radiation by the belts.
 
 [02:21:27] Richard C. Hoagland:  
-No, Mars is sealed. The belts are a byproduct of the seal. The belts are a secondary problem.
+No, it's by the field.
+
+[02:21:28] James Collier:  
+Mars is-
+
+[02:21:29] Richard C. Hoagland:  
+The belts are a byproduct of the field. The belts are a secondary problem.
 
 [02:21:33] James Collier:  
-I know, but the primary protection. If those belts were not there, all that radiation would kill us.
+I know, but the-
+
+[02:21:33] Richard C. Hoagland:  
+They're not a primary protection.
+
+[02:21:35] James Collier:  
+If those belts were not there, all that radiation would kill us.
 
 [02:21:38] Richard C. Hoagland:  
 No, if the belts were not there, the belts would not be there. In other words, it's the cart before the horse. Because of the presence of the Earth's magnetic field, the charged particles from the sun are deflected and go into little spiral orbits around the field lines, creating the belts.

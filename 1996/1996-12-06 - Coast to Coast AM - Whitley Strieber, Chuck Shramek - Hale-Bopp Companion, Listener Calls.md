@@ -16,6 +16,9 @@ Ah, fine. I. What a surprise! I would like to introduce to you the man who I gue
 [00:00:21] Chuck Shramek:  
 I'm here, Art. Hi, Whitley.
 
+[00:00:22] Art Bell:  
+Hi.
+
 [00:00:22] Whitley Strieber:  
 Hi. How are you, Chuck? I'm very pleased to meet you.
 

@@ -2035,7 +2035,7 @@ It's a little bit like that. The point being that there will be no absolutes. I 
 That's fine.
 
 [02:24:09] Charles Ostman:  
-But the thing that might get their ire a little more on edge, if superconductive motors could be made cheaply and effectively to the point where a very small couple of batteries, like we would have in a car now, see the electric cars we have now are hopeless. They're completely out of the picture. They take 3,000 pounds of batteries, and the motors are very inefficient, and you get you know 100 miles radius, and that's about it. It's completely stupid. But if you had a motor with superconducting windings in it, hey, then all of a sudden a solar panel and a couple of batteries, you're in business. Now that, that would really get the attention of a whole bunch of folks whose power base and status quo, yes, would be turned upside down.
+But the thing that might get their ire a little more on edge, if superconductive motors could be made cheaply and effectively to the point where a very small couple of batteries, like you would have in a car now, see the electric cars we have now are hopeless. They're completely out of the picture. They take 3,000 pounds of batteries, and the motors are very inefficient, and you get you know 100 miles radius, and that's about it. It's completely stupid. But if you had a motor with superconducting windings in it, hey, then all of a sudden a solar panel and a couple of batteries, you're in business. Now that, that would really get the attention of a whole bunch of folks whose power base and status quo, yes, would be turned upside down.
 
 [02:24:55] Art Bell:  
 Well, they probably wouldn't hesitate to turn you upside down in a more physical sense.

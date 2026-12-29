@@ -1474,7 +1474,7 @@ Now the state. What are you talking about? The state.
 The government, but
 
 [01:41:26] Caller 18 (Alice):  
-The government. The government is my business. I pay the government.
+The government. The government is my business. I pay the government to be what they are.
 
 [01:41:30] Caller 17 (Ansyn):  
 So in other words, you want to use the government to interfere with religious beliefs? You don't believe that there should be freedom of religion.
@@ -1633,7 +1633,13 @@ Then, then why worry about who's getting married? God'll handle them, won't he, 
 Oh yes, I know that.
 
 [01:44:31] Caller 17 (Ansyn):  
-Then then listen to that. Let them believe what they'll believe, and let you believe what you believe. Let them get married. It doesn't. Why are you on this phone? Why are you on the phone, Art Bell's phone? Willing to take on people to argue with them when you won't even let them have their own freedom? No, I want you to. I want you to have your beliefs, Alice. You are so confused. You can have your beliefs.
+Then then listen to that. Let them believe what they'll believe, and let you believe what you believe. Let them get married. It doesn't hurt you-
+
+[01:44:38] Caller 18 (Alice):  
+Why are you on this phone? Why are you on the phone, Art Bell's phone, willing to take on people to argue with them when you won't even let them have their own freedom to say what they feel?
+
+[01:44:48] Caller 17 (Ansyn):  
+No, I want you to. I want you to have your beliefs, Alice. You are so confused. You can have your beliefs.
 
 [01:44:54] Caller 18 (Alice):  
 I am not confused.
@@ -1957,7 +1963,13 @@ At you. All right.
 We're still doing a debate on this marriage thing for homosexuals.
 
 [01:58:48] Art Bell:  
-These are open lines, sir. What do you want? All right. Talk about whatever you want.
+These are open lines, sir. What do you want to talk-
+
+[01:58:50] Caller 21 (Mike):  
+All right.
+
+[01:58:51] Art Bell:  
+Talk about whatever you want.
 
 [01:58:52] Caller 21 (Mike):  
 Well, first off, I just want to say that I think I know why the sperm count is down.
@@ -2272,16 +2284,16 @@ What kind of implant do you have?
 It can make you could like at the test site they can all.
 
 [02:09:44] Art Bell:  
-They implanted you at the test site.
+They implanted you at the test site?
 
 [02:09:47] Caller 25:  
-Yes. Mm-hmm. And
+Yes.
 
-[02:09:49] Art Bell:  
-What does this implant make
+[02:09:48] Art Bell:  
+Mm-hmm. And what does this implant make you do?
 
 [02:09:50] Caller 25:  
-You do? Hospital. They implanted it.
+At the hospital they implanted it.
 
 [02:09:52] Art Bell:  
 Yeah. What does it make you do?

@@ -4324,7 +4324,10 @@ That well said, sir.
 And I do intend to vote for Harry Browne. I believe that if you don't vote your conscience, you are throwing your vote away.
 
 [03:04:58] Art Bell:  
-I, you know what, in the last election when Ross Perot was running, I went through that. I agonized. I mean, I actually lost sleep over it. I got sick, physically sick, trying to figure out what to do. In the end, I did exactly what I wanted to do, which was devote my conscience, and I voted for Ross Perot.
+I, you know what, in the last election when Ross Perot was running, I went through that. I agonized. I mean, I actually lost sleep over it. I got sick, physically sick, trying to figure out what to do. In the end, I did exactly what I wanted to do, which was to vote my conscience, and I voted for Ross Perot.
+
+[03:05:23] Caller 51 (Steve):  
+And-
 
 [03:05:23] Art Bell:  
 And I would do it again under the given the same conditions as there were then. I would do the same thing again proudly, and I'm so glad I did it.

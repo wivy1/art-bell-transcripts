@@ -1555,7 +1555,13 @@ And to be confronted with reversals might be the straw that breaks the suspect's
 Oh, sure. And I actually use it in therapy all the time. Are you probably aware? My the bulk of my business is my therapy work. I have a large practice in San Diego, and what this does to the therapeutic patient is just awe-inspiring. It's breathtaking. It we can cut through psychological blocks and barriers rapidly in just one session with reading people's reversals. I have seen those walls come down so fast it takes your breath away.
 
 [01:47:55] Art Bell:  
-Takes your breath away. Uh huh. David, hold tight. We'll be right back, and we'll do more reversals. I think you've got a few more on the Colonel, don't you?
+Takes your breath away.
+
+[01:47:56] David John Oates:  
+Uh-huh.
+
+[01:47:57] Art Bell:  
+David, hold tight. We'll be right back, and we'll do more reversals. I think you've got a few more on the Colonel, don't you?
 
 [01:48:03] David John Oates:  
 Yes, I do.
