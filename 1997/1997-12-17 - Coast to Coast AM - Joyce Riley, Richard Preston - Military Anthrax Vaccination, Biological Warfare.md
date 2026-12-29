@@ -1264,19 +1264,19 @@ You like that? Did you get his new book? Are you referring to The Cobra Event or
 Oh, I'm talking about yours, Art.
 
 [02:12:48] Art Bell:  
-Oh, my books. Hey, all right.
+Oh, my books.
 
-[02:12:51] Caller 5 (Dustin):  
-Yeah.
+[02:12:49] Caller 5 (Dustin):  
+Hey, all right. Yeah.
 
 [02:12:51] Art Bell:  
 All right. All right.
 
 [02:12:52] Caller 5 (Dustin):  
-Quite done yet? But so far it's been fairly good, and it's like some of that stuff. I mean, it's just scary. Yeah.
+I'm not quite done yet, but so far it's been fairly good, and it's like some of that stuff. I mean, it's just, it's just scary.
 
 [02:12:58] Art Bell:  
-What I did, Richard, I'm sure you may not be aware of it. I've got a book called The Quickening, and a lot of your material or material that you've written about is in that book. But it basically contends that in nearly every aspect of human endeavor right now, from the environment to our economy to our social behavior, to on and on and on, events seem to be moving faster and faster and faster towards some sort of. Now I am not a prophet, and I don't know what it is. I'm just an observer. I've been doing talk radio all my adult life, and I have seen these events beginning to quicken, just as we're getting all these new viruses now, and I was challenged by my audience who would say, "No, no, no, no, we're just hearing about it more because we have mass communications, and when there's bird flu in Hong Kong, we hear about it immediately." And I wanted to prove that that was not so; that in fact, events were quickening, and so I wrote that book, and that's what he was referring to.
+Yeah. What I did, Richard, I'm sure you may not be aware of it. I've got a book called The Quickening, and a lot of your material or material that you've written about is in that book. But it basically contends that in nearly every aspect of human endeavor right now, from the environment to our economy to our social behavior, to on and on and on, events seem to be moving faster and faster and faster towards some sort of. Now I am not a prophet, and I don't know what it is. I'm just an observer. I've been doing talk radio all my adult life, and I have seen these events beginning to quicken, just as we're getting all these new viruses now, and I was challenged by my audience who would say, "No, no, no, no, we're just hearing about it more because we have mass communications, and when there's bird flu in Hong Kong, we hear about it immediately." And I wanted to prove that that was not so; that in fact, events were quickening, and so I wrote that book, and that's what he was referring to.
 
 [02:14:03] Richard Preston:  
 That's neat, and I like the title too. Good title.

@@ -347,7 +347,13 @@ And so those are not going to be trivial. They're going to have an impact on wha
 Yeah, I know what it means when you say you're going to be outspent ten to one. Now, money is a mother's milk of politics. Advertising equals votes. You just can't get away from that. There have been some wonderful success stories of people beating the odds, but they're few and far between.
 
 [00:37:33] Stephen Bassett:  
-But there's a very important point here: the American public is not comfortable with people who are not running on principle, who are spending fortunes to try to get an office for whatever, like it's a trophy to put on the wall. Yep. I believe with the use of the internet, the use of extensive media, talk shows like your own, that it's possible for people to get their messages out better, spend a fraction of the money, and still get a reasonable hearing from the electorate. And I believe this is the future. And I think the internet, we are going to use the internet in a big way. And if that serves as a model, then there's another aspect to this candidacy which takes it beyond the borders of Arizona. If I may, and I and this is not appropriate, you just tell me because I don't know all your rules and regulations. But if it's okay, I can give for those people out there that are appreciative of the kind of courage it takes to step forward on a platform and tell the world I'm not going to let this issue rest, even though I'm running for an office. I could give out the address where people who are desirous to possibly support could send donations. Is that okay?
+But there's a very important point here: the American public is not comfortable with people who are not running on principle, who are spending fortunes to try to get an office for whatever, like it's a trophy to put on the wall.
+
+[00:37:45] Art Bell:  
+Yep.
+
+[00:37:46] Stephen Bassett:  
+I believe with the use of the internet, the use of extensive media, talk shows like your own, that it's possible for people to get their messages out better, spend a fraction of the money, and still get a reasonable hearing from the electorate. And I believe this is the future. And I think the internet, we are going to use the internet in a big way. And if that serves as a model, then there's another aspect to this candidacy which takes it beyond the borders of Arizona. If I may, and I and this is not appropriate, you just tell me because I don't know all your rules and regulations. But if it's okay, I can give for those people out there that are appreciative of the kind of courage it takes to step forward on a platform and tell the world I'm not going to let this issue rest, even though I'm running for an office. I could give out the address where people who are desirous to possibly support could send donations. Is that okay?
 
 [00:38:37] Art Bell:  
 That's okay.
@@ -671,13 +677,19 @@ Now I don't know that I agree with Chris, but it's obvious. It says, Hey Art, se
 Well, a big year for the cult people. A lot of them are pointing to 1998 as the year of the beginning of the end.
 
 [01:19:03] Art Bell:  
-End of the world.
+End of the wor- an end of the world.
 
 [01:19:04] Gerald Celente:  
 An end of the world. Yep. Some of them, for instance, one just moved from Taiwan to Dallas, Texas. They're saying that we're going to see the second coming in March, and by 1999, we're going to see the end of the world. And of course, the American psychic Edgar Cayce, before he died, had predicted that in 1998 they were going to dig beneath the paws of the Great Sphinx of Giza, uncover a secret chamber. The history of the lost city of Atlantis would be revealed, and that too would be a signal of the Second Coming.
 
 [01:19:43] Art Bell:  
-Oh, what a perfect setup you have given me. My guest tomorrow night is the director of antiquities at Giza in Egypt, Dr. Zahi Hawass. Ah. And I guarantee you mention Atlantis to Zahi Hawass, Dr. Hawass, and he will go through the roof. Absolutely through the roof. He will say, never in the history of all the research and archaeological diggings at Giza. Has anybody uncovered even one speck of evidence of anything like Atlantis or a Hall of Records or any of the rest of it? He's adamant on the subject. Do you have anything you can think of that I should ask him tomorrow night?
+Oh, what a perfect setup you have given me. My guest tomorrow night is the director of antiquities at Giza in Egypt, Dr. Zahi Hawass.
+
+[01:19:55] Gerald Celente:  
+Ah.
+
+[01:19:56] Art Bell:  
+And I guarantee you mention Atlantis to Zahi Hawass, Dr. Hawass, and he will go through the roof. Absolutely through the roof. He will say, never in the history of all the research and archaeological diggings at Giza. Has anybody uncovered even one speck of evidence of anything like Atlantis or a Hall of Records or any of the rest of it? He's adamant on the subject. Do you have anything you can think of that I should ask him tomorrow night?
 
 [01:20:31] Gerald Celente:  
 Well, as I understand it, there were some studies done, some scientific studies that reveal the possibility of a chamber beneath the paws of the Sphinx.

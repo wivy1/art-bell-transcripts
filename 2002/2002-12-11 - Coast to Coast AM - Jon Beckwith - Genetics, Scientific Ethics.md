@@ -740,13 +740,37 @@ The Fourth Amendment is which I'm sorry.
 Well, it's privacy, professor.
 
 [01:22:21] Jon Beckwith:  
-Oh, privacy, privacy. Oh, absolutely.
+Oh, privacy.
+
+[01:22:22] Art Bell:  
+Privacy.
+
+[01:22:22] Jon Beckwith:  
+Oh, absolutely.
 
 [01:22:23] Art Bell:  
-So hopefully, it'll continue our body. I guess genetic information, if I understand correctly, could come from underneath your fingernail, or it could come from a scraping of skin, or it's very easy saliva or very hair anything literally right.
+Yeah. So hopefully, it'll continue. Our body- I guess genetic information, if I understand correctly, could come from underneath your fingernail, or it could come from a scraping of skin, or-
 
-[01:22:46] Jon Beckwith:  
-Yep.
+[01:22:38] Jon Beckwith:  
+It's very easy to get.
+
+[01:22:39] Art Bell:  
+Saliva.
+
+[01:22:40] Jon Beckwith:  
+Or a piece of hair.
+
+[01:22:40] Art Bell:  
+Very, very- Hair.
+
+[01:22:41] Jon Beckwith:  
+Yeah.
+
+[01:22:42] Art Bell:  
+Anything, literally.
+
+[01:22:43] Jon Beckwith:  
+Right. Yep.
 
 [01:22:48] Art Bell:  
 We really do face a rapidly changing world, don't we?
@@ -848,7 +872,19 @@ Oh, yeah, sure, sure.
 If smallpox were successfully released in a nation that had not been vaccinated, what would the likely consequences be?
 
 [01:33:27] Jon Beckwith:  
-Ah, well, that depends upon how quickly we were able to move to quarantine people because it can spread pretty rapidly. Pretty rapidly, as you know. I simply don't know what the procedures in place are at the moment to do that, but it's serious.
+Ah, well, that depends upon how quickly we were able to move to quarantine people because it can spread pretty rapidly.
+
+[01:33:37] Art Bell:  
+Pretty rapidly.
+
+[01:33:38] Jon Beckwith:  
+As you know.
+
+[01:33:38] Art Bell:  
+Mm-hmm.
+
+[01:33:39] Jon Beckwith:  
+I simply don't know what the procedures in place are at the moment to do that, but it's serious.
 
 [01:33:47] Art Bell:  
 Mm-hmm. I remember a movie, and I can't recall the name of it. It really doesn't matter, but a some sort of horrible doomsday something got started in some little town, and
@@ -938,7 +974,19 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Harvard professor Dr. Jon Beckwith is my guest. We're talking about genetics because that's where his research is, and he's got some reservations about some areas of this research, and for very good reasons, I think. But he's one of the men who made the original one of the original discoveries about us. We'll be right back. Once again, Professor Beckwith, Professor, would it be possible to create perhaps a clone, a human being that had was brain challenged. In other words, through genetic manipulation, could you create a human that essentially was a vegetable, but otherwise progress along just fine, bringing with it these wonderful collection of organs that would be so suitable for transplant if you needed them?
 
 [01:49:17] Jon Beckwith:  
-Ah, I suppose you could. You could. But so we talked earlier about the question of whether it will be done and to what extent it will be done, and
+Ah, I suppose you could.
+
+[01:49:20] Art Bell:  
+You could. Hmm.
+
+[01:49:22] Jon Beckwith:  
+But-
+
+[01:49:22] Art Bell:  
+So, so-
+
+[01:49:22] Jon Beckwith:  
+We talked earlier about the question of whether it will be done and to what extent it will be done, and
 
 [01:49:30] Art Bell:  
 Mean, I know you wouldn't do it at Harvard, right? But see, I'm asking whether it's possible, and you're sort of saying yes.
@@ -992,7 +1040,13 @@ Do they- does the- do they still do this? And do they advertise great success ra
 I notice you mentioned since I read the article, you've mentioned Venter a few times here, and he is doing something. I mean, it is very, very interesting what he's doing. It looks to me like he's creating life, and that does get into the sort of in the God business a little bit. If we actually create if we put together a unique genetic sequence, then have we not created life, or do I have that wrong?
 
 [01:53:57] Jon Beckwith:  
-Well, one can argue that in a sense, been doing it since the beginning of time in breeding cows and breeding plants, breeding animals. Yeah. Mix genes from different animals. We're doing it. We're not de novo creating our own specific sequences for these individuals. But in fact, I don't think that's what, in fact, Venter is talking about. What they're talking about is trying to understand what are the minimal number of genes that an organism needs in order to survive on its own.
+Well, one can argue that in a sense, been doing it since the beginning of time in breeding cows and breeding plants, breeding animals, where we
+
+[01:54:09] Art Bell:  
+Yeah.
+
+[01:54:10] Jon Beckwith:  
+Mix genes from different animals. We're doing it. We're not de novo creating our own specific sequences for these individuals. But in fact, I don't think that's what, in fact, Venter is talking about. What they're talking about is trying to understand what are the minimal number of genes that an organism needs in order to survive on its own.
 
 [01:54:31] Art Bell:  
 Yes,
@@ -1064,7 +1118,25 @@ Mean the use of vaccine?
 Yes, sir.
 
 [01:59:17] Jon Beckwith:  
-I wouldn't say quite cautionary. Somewhat cautionary. Yeah. I mean, we've already talked about the smallpox vaccine. Yes, and the side effects there. But I don't have any overall concern.
+I wouldn't say quite cautionary.
+
+[01:59:21] Art Bell:  
+Somewhat cautionary.
+
+[01:59:22] Jon Beckwith:  
+Yeah. I mean, we've already talked about the smallpox vaccine.
+
+[01:59:24] Art Bell:  
+Yes, uh-huh.
+
+[01:59:25] Jon Beckwith:  
+And the side effects there.
+
+[01:59:26] Art Bell:  
+Uh-huh.
+
+[01:59:26] Jon Beckwith:  
+But I don't have any overall concern.
 
 [01:59:30] Art Bell:  
 Anything to say to us about prions? This very interesting thing called prions, a mad cow disease. Prions just sort of began to show up. I mean, I've never heard prions before. Mad cow disease, and they seem to have very interesting qualities. It's a very serious problem, of course, in Europe.
@@ -1217,10 +1289,16 @@ How? Oh, I see. However, there have been a number of tests, Professor, actually 
 Yeah. No. In terms of biological weapons research, there certainly are. I think now well known, well accepted, you know, evidence that these experiments were done in various places, including. Are you from California yourself?
 
 [02:19:28] Art Bell:  
-Well, I'm. I'm in Nevada. Nevada, 8 miles from California.
+Well, I'm. I'm in Nevada.
+
+[02:19:30] Jon Beckwith:  
+Nevada. Well, anyway, next-
+
+[02:19:31] Art Bell:  
+8 miles from California.
 
 [02:19:33] Jon Beckwith:  
-Oh, your biological weapons research there. Anyway, both in Utah and California, but there were experiments in San Francisco where, unbeknownst to the people there, there were bacteria released to see what how much they'd spread, et cetera, with the potential dangers that people weren't aware of. And these have come out, I believe, because records were finally released under the Freedom of Information Act to discover this. So there certainly have been times, and it's not ancient history by any means, where at some level in our government and at some level of scientific experimentation, people went ahead and did things that unbeknownst to the people, that had potential dangers. We also know about experimentation with LSD, with what the impact on people was, where people were given LSD and they didn't know they're being given LSD, and sometimes serious consequences.
+Oh, you're near biological weapons research there. Anyway, both in Utah and California, but there were experiments in San Francisco where, unbeknownst to the people there, there were bacteria released to see what how much they'd spread, et cetera, with the potential dangers that people weren't aware of. And these have come out, I believe, because records were finally released under the Freedom of Information Act to discover this. So there certainly have been times, and it's not ancient history by any means, where at some level in our government and at some level of scientific experimentation, people went ahead and did things that unbeknownst to the people, that had potential dangers. We also know about experimentation with LSD, with what the impact on people was, where people were given LSD and they didn't know they're being given LSD, and sometimes serious consequences.
 
 [02:20:31] Art Bell:  
 There was a fairly recent, almost oops. I remember there was a 60 Minutes piece just a few years ago about the Reston, Virginia situation. I'm sure you recall that, in which a bunch of monkeys started to die in Reston, seemingly in any way, and of AIDS, and they it was airborne. They determined it was airborne AIDS, which was scary as hell. And at the end of the piece on 60 Minutes, they had a scientist, perhaps like yourself, come on, and he said a very startling thing. He said, he said, "you know, it was this close." And he held his fingers as close as you could get them. He said, "One little tiny genetic switch. If it had been just the other way, we'd have had airborne AIDS for humans. That's how close it was." He said, "Was it contained?" Well, in the report, they showed, you know, a guy came out and threw up on the lawn. Now, that's not serious containment, from my point of view, or theirs. So, you know, you could get very close to something awful like that.

@@ -857,7 +857,13 @@ Maybe not. There's no explosions. There's no shootouts with aliens. You know, th
 Right.
 
 [00:48:08] Bob Lazar:  
-And the first day I met this guy, they flew him down. He said, "Now, what are these things called atoms again?" Oh no, really? This is a terrible start.
+And the first day I met this guy, they flew him down. He said, "Now, what are these things called atoms again?"
+
+[00:48:15] Art Bell:  
+Oh no, really?
+
+[00:48:16] Bob Lazar:  
+This is a terrible start.
 
 [00:48:18] Art Bell:  
 Yeah.

@@ -1952,7 +1952,25 @@ All right, so now in America, most stops are either taped, well taped one way or
 Right. Yeah. Simply because there's this, you know, the the they'll say, hey, the cop abused me, and then it's just their word against the police officers. But now, they'll have audio and video and say, hey, you know, why waste the court's time? Roll the footage. The guy's falling down. He's obviously drunk.
 
 [01:16:53] Art Bell:  
-But see, there there is an example of an entirely different kind of drunk. Right. That kind of drunk, you laugh at. I mean, they're actually funny, and they're harmless, and they're funny. I don't suppose there's anything funny about over utilizing the spirits, but yeah, there are some people who get drunk that way, and that is funny. Yeah. The one.
+But see, there there is an example of an entirely different kind of drunk.
+
+[01:16:57] Leland Gregory:  
+Right.
+
+[01:16:57] Art Bell:  
+That kind of drunk, you laugh at. I mean, they're actually funny, and they're harmless, and they're funny. I don't suppose there's anything funny about over utilizing the spirits, but-
+
+[01:17:07] Leland Gregory:  
+Right.
+
+[01:17:08] Art Bell:  
+But yeah, there are some people who get drunk that way, and that is funny.
+
+[01:17:12] Leland Gregory:  
+Yeah, the one-
+
+[01:17:13] Art Bell:  
+It is funny.
 
 [01:17:13] Leland Gregory:  
 I mean, you got to give the guy credit.
@@ -2780,7 +2798,13 @@ In the sense, you know, in the sense of, I won't apologize for it. You do enjoy 
 Big toe stub, yeah.
 
 [01:46:21] Art Bell:  
-As you realize what you just did, and oh, how life is going to change, and where you're going, and everything. I can actually understand the reaction. I really can't. Yeah. All right. Well, anyway, onward. What have we got here?
+As you realize what you just did, and oh, how life is going to change, and where you're going, and everything. I can actually understand the reaction. I really can.
+
+[01:46:31] Leland Gregory:  
+Yeah.
+
+[01:46:32] Art Bell:  
+All right. Well, anyway, onward. What have we got here?
 
 [01:46:34] Leland Gregory:  
 Okay. The next one is
@@ -3428,13 +3452,25 @@ Okay. You
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:04:02] Art Bell:  
-Sometimes it pays to just sort of lay back a little bit and look at the lighter side of life, and there is one, fortunately, and we're examining that tonight. More of it in a moment with Leland Gregory. Okay, we've got one more to go, I think, from the current CD, and then we'll plow on to some absolute classics. We've got a lot of people asking, of course, for the one with the guy who hits the deer. That's all over my computer screen. Play that, play that. There's two things, Leland. I think that in a person's life will actually cause them to live longer. That I, aside from a good diet and all the usual, I think having a pet, like a cat or a dog or something, probably not a snake, but having a pet will cause you to live longer. You, there's something about petting an animal and interacting with an animal that'll keep you alive. And laughing. Right. Laughing is the other thing that I think is very likely to keep you alive longer. A lot of laughing. There's something about the kind of endorphins that it produces, that I think is, leans toward longevity.
+Sometimes it pays to just sort of lay back a little bit and look at the lighter side of life, and there is one, fortunately, and we're examining that tonight. More of it in a moment with Leland Gregory. Okay, we've got one more to go, I think, from the current CD, and then we'll plow on to some absolute classics. We've got a lot of people asking, of course, for the one with the guy who hits the deer. That's all over my computer screen. Play that, play that. There's two things, Leland. I think that in a person's life will actually cause them to live longer. That I, aside from a good diet and all the usual, I think having a pet, like a cat or a dog or something, probably not a snake, but having a pet will cause you to live longer. You, there's something about petting an animal and interacting with an animal that'll keep you alive. And laughing.
+
+[02:05:04] Leland Gregory:  
+Right.
+
+[02:05:05] Art Bell:  
+Laughing is the other thing that I think is very likely to keep you alive longer. A lot of laughing. There's something about the kind of endorphins that it produces, that I think is, leans toward longevity.
 
 [02:05:19] Leland Gregory:  
 That's right. Actually, I'm 97 years old, but.
 
 [02:05:21] Art Bell:  
-Yeah. Sometimes I feel that. It's done well for you. All right. So where are we here?
+Yeah.
+
+[02:05:22] Leland Gregory:  
+Sometimes I feel that way.
+
+[02:05:23] Art Bell:  
+It's done well for you. All right. So where are we here?
 
 [02:05:29] Leland Gregory:  
 This. Let's see. Where was it?

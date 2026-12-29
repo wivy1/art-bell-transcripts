@@ -658,7 +658,19 @@ Because it wasn't processed, I suppose. I didn't have the power that I usually h
 Well, according to Willie, you know, he has no less power. He's getting the same kind of mileage, and you know, it comes right out of the ground, as in something grown, right. Instead of having to drill for oil. Well, we've got millions and millions of truckers on the road out there. My God, sir, imagine if they took our word for it, Willie's word for it, and stopped and filled up on biodiesel, and that began to happen more and more and more, and we get the ball rolling, and before you know it, we've changed the world.
 
 [00:42:44] Caller 10 (Alan):  
-A big change too. Yeah. Actually, as an electrical engineer, there are probably going to be small, inexpensive modifications. Well, apparently, to make it even better.
+A big change too.
+
+[00:42:46] Art Bell:  
+Yeah.
+
+[00:42:46] Caller 10 (Alan):  
+Actually, as an electrical engineer, there are probably going to be small, inexpensive modifications
+
+[00:42:57] Art Bell:  
+Well, apparently...
+
+[00:42:57] Caller 10 (Alan):  
+That you could make to make it even better.
 
 [00:43:00] Art Bell:  
 Yeah. Apparently, with all this, sir, there's not even a modification that you've got to do. No modification needed. Soybeans, right into the truck. Ah, my. Maybe we'll change the world. Listen, this is Coast to Coast AM. When we get back, Peter Novak. We're going to talk about what happens when you die. I'm Art Bell.
@@ -1372,7 +1384,13 @@ And so, if one-half of your mind is rejecting the other half of your mind while 
 Oh.
 
 [01:57:40] Peter Novak:  
-You listened to your moral voice of your unconscious, you embraced it. You recognized it. You tried to integrate its messages into the way you live your life. Then you would not divide yourself in two in life, and then you would not divide apart when you die.
+You listened to your moral voice of your unconscious, you embraced it. You recognized it. You tried to integrate its messages
+
+[01:57:50] Art Bell:  
+Ah.
+
+[01:57:51] Peter Novak:  
+Into the way you live your life. Then you would not divide yourself in two in life, and then you would not divide apart when you die.
 
 [01:57:58] Art Bell:  
 Got it. Got it. Got it. Got it. Got it. That's why you said some people reincarnate. You believe, and some do not. Is that correct?

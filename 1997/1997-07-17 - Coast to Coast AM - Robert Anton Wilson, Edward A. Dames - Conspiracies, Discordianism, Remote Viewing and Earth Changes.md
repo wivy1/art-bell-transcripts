@@ -1891,7 +1891,13 @@ And what is it about a talk show host?
 Yeah, it's called The Art of Talk.
 
 [01:55:43] Caller 24:  
-Oh yeah. Yeah. Have you ever heard of Tom Leykis?
+Oh yeah?
+
+[01:55:44] Art Bell:  
+Yeah.
+
+[01:55:44] Caller 24:  
+Have you ever heard of Tom Leykis?
 
 [01:55:47] Art Bell:  
 Leykis, Leykis, Leykis, Leykis.
@@ -3078,10 +3084,10 @@ It's going.
 All right, good. I just called to tell you. You mentioned earlier about witches calling in and someone wrote to you, I believe, saying that you were going to burn in hell.
 
 [03:16:03] Art Bell:  
-Oh yeah. Yeah.
+Oh yeah.
 
 [03:16:04] Caller 32 (Jaden):  
-I just called to reassure you that you're not going to happen. That's not going to happen to you.
+Yeah, I just called to reassure you that you're not going to ha- that's not going to happen to you.
 
 [03:16:09] Art Bell:  
 Well, it might.

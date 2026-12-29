@@ -44,13 +44,19 @@ Are you there?
 Yes.
 
 [00:18:38] Art Bell:  
+I was gonna-
+
+[00:18:38] Caller 1 (Mike):  
 Can you hear me?
 
-[00:18:39] Caller 1 (Mike):  
-Yes.
-
 [00:18:39] Art Bell:  
-Uh huh. Thank you. Montana telephone.
+Yes. Uh huh. Mon-
+
+[00:18:40] Caller 1 (Mike):  
+Thank you.
+
+[00:18:40] Art Bell:  
+Montana telephone.
 
 [00:18:42] Caller 1 (Mike):  
 Yes. No, my telephone turned upside down. There are no freeway exit signs within 130 miles from here.
@@ -820,10 +826,10 @@ Yes, but imagine reincarnating with one's screeching hellish ex-wife.
 That can happen. In fact, it's pretty likely to happen, you know, because what happens is you do have to work out karma with people that you had a bad time with.
 
 [01:01:51] Art Bell:  
-Really? And
+Really?
 
 [01:01:52] Walter Semkiw:  
-I'll give you. Later on, I can give you a specific example.
+And, and I'll give you, I- later on, I can give you a specific example.
 
 [01:01:55] Art Bell:  
 Are you looking forward to another life with your ex?

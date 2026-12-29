@@ -2906,7 +2906,7 @@ Yeah, but that is not the issue. The issue is whether or not.
 Well, I mean that's what's putting doubt in my mind. If these all are the hunters they claim to be, I don't believe they would have shot something without identifying it first. So that throws the.
 
 [02:03:15] Art Bell:  
-But wait a minute now. He's he did identify it to the degree that it was in a crouch. It had a totally hairy body, and didn't look fully human. Now, that's pretty animal like.
+But wait a minute now. He's he did identify it to the degree that it was in a crouch. It had a totally hairy body, and didn't look fully human. Now, that's pretty animal like to me.
 
 [02:03:29] Caller 21:  
 Okay. Well, I came into the story late, so if you could maybe.
@@ -3755,7 +3755,13 @@ Your commander, when this began to occur, what was his demeanor like?
 Well, we were all shook up. I mean, we're both shook up. We were shocked.
 
 [02:54:59] Art Bell:  
-All right. I want you to hold on for a second.              Robert Salas is my guest, and I would imagine by now we've got your attention. Do you remember reading about any of this in any newspapers back then? Ah, me either. Interesting. Stay right where you are. We'll let the rest of this story unwind. This is CBC. All right, back now to Washington and Robert Salas. Robert, are you there?
+All right. I want you to hold on for a second.
+
+[02:57:11] Art Bell:  
+Robert Salas is my guest, and I would imagine by now we've got your attention. Do you remember reading about any of this in any newspapers back then? Ah, me either. Interesting. Stay right where you are. We'll let the rest of this story unwind. This is CBC.
+
+[02:57:54] Art Bell:  
+All right, back now to Washington and Robert Salas. Robert, are you there?
 
 [02:57:58] Robert Salas:  
 Yes.

@@ -2074,7 +2074,13 @@ Okay, this was told to me by three of the other drivers at where I work at. They
 Yes, sir.
 
 [03:02:20] Caller 18:  
-And this has happened. Okay, I'll just go into my story. One guy told me, it's running west, going towards Kansas City, going towards Hannibal, Missouri. And it was night time, about 3 in the morning, on a Friday night. And as he drove along the road, he noticed a car on the side with no lights on at all whatsoever. Right. So he just kind of noticed it, and go about another mile and a half, two miles, he noticed a couple walking, like a girl, like in a long blue chiffon dress, and a guy walking in a tuxedo on the side of the road. So he thought, well, maybe I should stop and see if he needs help. The only thing is, their car back there.
+And this has happened. Okay, I'll just go into my story. One guy told me, it's running west, going towards Kansas City, going towards Hannibal, Missouri. And it was night time, about 3 in the morning, on a Friday night. And as he drove along the road, he noticed a car on the side with no lights on at all whatsoever.
+
+[03:02:38] Art Bell:  
+Right.
+
+[03:02:39] Caller 18:  
+So he just kind of noticed it, and go about another mile and a half, two miles, he noticed a couple walking, like a girl, like in a long blue chiffon dress, and a guy walking in a tuxedo on the side of the road. So he thought, well, maybe I should stop and see if he needs help. The only thing is, their car back there.
 
 [03:02:56] Art Bell:  
 Sure.
@@ -2146,7 +2152,13 @@ Miguel Guam. It's a central part of Guam.
 Yes, sir. Welcome to the program.
 
 [03:05:53] Caller 19:  
-Well, thank you. You know, I was just listening to your last story. It's funny because Guam. I think you said earlier it's the haunted island. Yes. It actually we have almost every supernatural phenomenon that happens here, except for UFOs.
+Well, thank you. You know, I was just listening to your last story. It's funny because Guam. I think you said earlier it's the haunted island.
+
+[03:06:00] Art Bell:  
+Yes.
+
+[03:06:00] Caller 19:  
+It actually we have almost every supernatural phenomenon that happens here, except for UFOs.
 
 [03:06:06] Art Bell:  
 Why? Why do you think that is? Why do you think Guam is so haunted?
@@ -2428,7 +2440,13 @@ Well, you know, for many years I worked at a satellite receiving station here on
 Yes, sir.
 
 [03:30:28] Caller 22:  
-And the station was built out in a very remote part of the island on a site that was once inhabited by the ancient people. There are a bunch of monuments that we call latte stones. They used to use to support their houses all around the station. Right. And as part of my job, we had an elevator that went straight up the center of this big satellite receiving dish. And as part of my job, I had to go up there every hour to a very small room at the top of the antenna and take some meter readings. So I would get in the elevator, and it was you know, elevator would only hold two people, say, and ride up to the top, take the meter readings, and ride down.
+And the station was built out in a very remote part of the island on a site that was once inhabited by the ancient people. There are a bunch of monuments that we call latte stones. They used to use to support their houses all around the station.
+
+[03:30:43] Art Bell:  
+Right.
+
+[03:30:43] Caller 22:  
+And as part of my job, we had an elevator that went straight up the center of this big satellite receiving dish. And as part of my job, I had to go up there every hour to a very small room at the top of the antenna and take some meter readings. So I would get in the elevator, and it was you know, elevator would only hold two people, say, and ride up to the top, take the meter readings, and ride down.
 
 [03:31:08] Art Bell:  
 Right.

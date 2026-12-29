@@ -376,7 +376,13 @@ I don't think I've ever heard of him.
 Right.
 
 [00:41:02] Caller 6 (Steve):  
-But I just thought I'd let everybody know that. I'm gonna. I was. I just found out about it today. Are you going to go? Oh yes, I am definitely.
+But I just thought I'd let everybody know that. I'm gonna. I was. I just found out about it today.
+
+[00:41:08] Art Bell:  
+Are you going to go?
+
+[00:41:09] Caller 6 (Steve):  
+Oh yes, I am definitely.
 
 [00:41:11] Art Bell:  
 The Great Plains UFO Conference.
@@ -3997,7 +4003,13 @@ Yeah, yeah, Art.
 Yeah, yeah, sir.
 
 [03:19:43] Caller 52:  
-California, one of the states being used as a guinea pig right now. No. In the plans of the now, the Clinton and Gore support this highly. Now the plans.
+California, one of the states being used as a guinea pig right now.
+
+[03:19:47] Art Bell:  
+No.
+
+[03:19:47] Caller 52:  
+In the plans of the- Now the Clinton and Gore support this highly. Now the plans.
 
 [03:19:52] Art Bell:  
 Wait, wait, wait. What guinea pig for what?

@@ -578,10 +578,16 @@ Well, I actually, I haven't either. I haven't either.
 I'm not sure it actually exists. I think it's a government conspiracy.
 
 [00:37:48] Art Bell:  
-Well, so there's never been a case of like a story in a local paper there. Oh my God, swamp gas situation bad last night. No. Local citizens observed strange swamp gas lights. Well,
+Well, so there's never been a case of like a story in a local paper there. Oh my God, swamp gas situation bad last night.
+
+[00:37:55] Rob Riggs:  
+No.
+
+[00:37:56] Art Bell:  
+Local citizens observed strange swamp gas lights.
 
 [00:38:00] Rob Riggs:  
-No, there. You know, you're talking about how these ghost lights cannot be explained.
+Well, you know, there are- You know, you're talking about how these ghost lights cannot be explained.
 
 [00:38:06] Art Bell:  
 Right.
@@ -674,7 +680,25 @@ Oh, this is pretty cool.
 This is what they call the ghost road. This is where the ghost light appears in the Big Thicket.
 
 [00:40:12] Art Bell:  
-This is pretty cool. Yeah. Especially the way it's presented here. The pictures peel away from each other in three dimensions. Oh, somebody did some really good work.
+This is pretty cool.
+
+[00:40:13] Rob Riggs:  
+Yeah.
+
+[00:40:13] Art Bell:  
+Especially the way it's presented here. The pictures
+
+[00:40:16] Rob Riggs:  
+Uh-huh.
+
+[00:40:16] Art Bell:  
+peel, peel away from each other in
+
+[00:40:18] Rob Riggs:  
+Right.
+
+[00:40:18] Art Bell:  
+three dimensions. Oh, somebody did some really good work.
 
 [00:40:21] Rob Riggs:  
 Yeah. Yeah. The man named Ira Kennedy from San Marcos, Texas, designed this for me. He's a real pro.
@@ -737,7 +761,13 @@ Yeah, it's blown up.
 Too many people hitting it.
 
 [00:45:11] Art Bell:  
-Yeah. Yeah. That's too bad. Yeah. I would still urge people to try this. It's pretty awesome. I mean, the photograph of the forming light in the formation stage is really neat. That is some photograph.
+Yeah. Yeah.
+
+[00:45:13] Rob Riggs:  
+That's too bad.
+
+[00:45:14] Art Bell:  
+Yeah. I would still urge people to try this. It's pretty awesome. I mean, the photograph of the forming light in the formation stage is really neat. That is some photograph.
 
 [00:45:27] Rob Riggs:  
 That's what we call the luminous mist or luminous fog stage, and the way people who see that describe it in the distance, it's like a small fog bank with a bright spot in it, and you can see at the top of the photograph where it's brighter.
@@ -1721,7 +1751,13 @@ Really?
 Yeah.
 
 [01:35:36] Art Bell:  
-Want in? A lot of dog lovers aren't going to want to hear that, but they don't. Yeah. Well, anything else, sir?
+Want in? A lot of dog lovers aren't going to want to hear that, but they don't.
+
+[01:35:42] Rob Riggs:  
+Yeah.
+
+[01:35:43] Art Bell:  
+Well, anything else, sir?
 
 [01:35:46] Caller 2:  
 Well, the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about 2 miles from where we lived,
@@ -2317,7 +2353,19 @@ Art, we wanted to invite you down.
 Well, we've been looking to take some road trips, so maybe, maybe. But you were actually there tonight, huh, sir?
 
 [01:59:05] Caller 9:  
-Yes. I really didn't. When we drove down it, coming off the farm road, we went about 6 miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when it was coming back out, and there was we did see way up ahead a flash of light go across the road, real quick. Right. Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
+Yes. I really didn't. When we drove down it, coming off the farm road, we went about 6 miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when it was coming back out, and there was we did see way up ahead a flash of light go across the road,
+
+[01:59:28] Rob Riggs:  
+Mm-hmm.
+
+[01:59:28] Caller 9:  
+real quick.
+
+[01:59:29] Rob Riggs:  
+Right.
+
+[01:59:29] Caller 9:  
+Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
 
 [01:59:44] Art Bell:  
 Well, that'll do. And you were listening to the show.

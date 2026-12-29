@@ -50,7 +50,13 @@ Right. Because the book is - the movie is not quite, it's not quite close enough
 I wonder if now there'll be a movie based on your novelization of the book.
 
 [00:05:58] Whitley Strieber:  
-Maybe a musical. A musical. Well, they did that with Auntie Mame. I mean, there was a book and a movie.
+Maybe a musical.
+
+[00:06:01] Art Bell:  
+A musical!
+
+[00:06:05] Whitley Strieber:  
+Well, they did that with Auntie Mame. I mean, there was a book and a movie.
 
 [00:06:10] Art Bell:  
 I like it. Global Superstorm, the musical.
@@ -173,19 +179,25 @@ I have been for a long time now, struggling, really struggling, Whitley, with al
 Their presence here is complicated. It's not all good. I would not say it's all evil. From my own experience, I got on this radio program a few weeks ago, a couple months ago, and I told why I now know for certain my abduction was real, and I know it for certain because of the way in which I was raped. Now that doesn't strike me as being something was being done to me by a real nice guy.
 
 [00:17:18] Art Bell:  
-You poured your heart out. Yeah, yeah,
+You poured your heart out.
 
 [00:17:20] Whitley Strieber:  
-I did.
+Yeah, yeah, I did.
 
 [00:17:21] Art Bell:  
-Whatever, I'll tell you. I had about five million emails after we did that program, and everybody was clear on one point, and that is whether or not they believed it. And most did. They, everybody, virtually everybody believed that you believed it because
+Whatever, I'll tell you. I had about five million emails after we did that program, and everybody was clear on one point, and that is whether or not they believed it. And most did. They, everybody, virtually everybody believed that you believed it.
 
 [00:17:42] Whitley Strieber:  
-I believe it.
+Because I believe it.
 
 [00:17:43] Art Bell:  
-Just because of the way you told the story, it was obvious. It was just obvious. And
+Just because of the way you told the story,
+
+[00:17:46] Whitley Strieber:  
+Yeah.
+
+[00:17:46] Art Bell:  
+it was obvious. It was just obvious. And
 
 [00:17:48] Whitley Strieber:  
 But what happened to me afterwards? That's the thing. I went for it. I realized about I guess in February. This happened at the end of December. By the time I had exhausted the obvious medical alternatives, I figured this might have really happened, and therefore it might have been awful. And at the time, you remember, I didn't really understand what had happened. I was not clear, not like I am now. I didn't have the advantage of hindsight and listening to the hypnosis tape after years, after I was no longer emotionally impacted by it. But I decided I would go out in the woods at night and try to see. I mean, if I was in contact with aliens from another world,
@@ -221,7 +233,7 @@ Oh yeah, there you go.
 I stop in my tracks because I am not going down to that voice. No way.
 
 [00:20:40] Art Bell:  
-Well, see, that's what I mean. That kind of a voice, Whitley.
+Well, see, that's what I mean. That kind of a voice. Whitley, hold on.
 
 [00:20:45] Whitley Strieber:  
 And when we come back, let me tell you what happened next. Are we?
@@ -1145,7 +1157,13 @@ And the energy that they conducted off of it was significantly more than anybody
 It sure did. It burned the hell out of that tether, just like that.
 
 [01:57:09] Nick Begich:  
-Yep. But take that concept now and consider the fact that if you could draw that energy off in a controlled way, now you're talking about some serious
+Yep. But take that concept now and consider the fact that if you could, if you could draw that energy off in a controlled way,
+
+[01:57:17] Art Bell:  
+Oh.
+
+[01:57:18] Nick Begich:  
+now you're talking about some serious
 
 [01:57:20] Art Bell:  
 Serious energy.

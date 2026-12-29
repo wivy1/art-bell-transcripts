@@ -1655,7 +1655,13 @@ Really.
 And then probably about 4 in the morning, it'll start getting light again.
 
 [01:41:31] Art Bell:  
-Really, so there's a lot to see.
+Really?
+
+[01:41:32] Paul Niskanen:  
+Yeah.
+
+[01:41:32] Art Bell:  
+So there's a lot to see.
 
 [01:41:33] Paul Niskanen:  
 That's nice. Yeah. And then we'll be a whole day in Stockholm. From Stockholm, and we've got. We'll provide for everyone taking part. We'll provide really good documentation and information about the trip that they can read about beforehand.

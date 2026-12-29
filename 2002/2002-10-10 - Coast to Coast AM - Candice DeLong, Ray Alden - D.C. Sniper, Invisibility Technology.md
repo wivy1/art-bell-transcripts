@@ -404,7 +404,19 @@ Yeah.
 But from last week, they have a report that they're looking for a white kind of delivery truck that had two people in it. Okay, here's the deal with that: if that is valid information, and if that was the killer, and there were two people in that truck, that very much changes a lot of things. For one thing, and I've been saying this for a week on TV when I do commentary: if there's two people involved in this, it's probably they're on the more youthful side, less than 25, and it probably is something like what you just described, target practice, some kind of competition, some a thrill killing between a couple of guys. However, I'm not willing to say that's what's going on. It that's unconfirmed that it was two people. And frankly, at this point, with what has happened in just the last Monday and last night, I'm really leaning toward this is one person.
 
 [00:28:59] Art Bell:  
-You enjoined him to stop doing this at the bottom of the hour, but how likely is it that he'll take this to the end game? Serial killers can either go on a spree and do this for a while, then stop, maybe never do it again, or a layoff for a period of time, and then start up again in another city or another place, or even the same place. Yes. Or he could accelerate this thing that's going on to the end game, and see how far he can take it. In other words, begin killing more and faster.
+You enjoined him to stop doing this at the bottom of the hour, but how likely is it that he'll take this to the end game? Serial killers can either go on a spree and do this for a while, then stop, maybe never do it again, or a layoff for a period of time, and then start up again in another city or another place, or even the same place.
+
+[00:29:23] Candice DeLong:  
+Yes.
+
+[00:29:23] Art Bell:  
+Or he could accelerate this thing that's going on
+
+[00:29:27] Candice DeLong:  
+Uh huh.
+
+[00:29:28] Art Bell:  
+To the end game, and see how far he can take it. In other words, begin killing more and faster.
 
 [00:29:34] Candice DeLong:  
 Uh huh.

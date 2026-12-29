@@ -1511,7 +1511,13 @@ It's really true, and it's very terrifying for me even talk about it.
 Okay.
 
 [02:04:30] Caller 18 (Tammy):  
-1967, shortly after my father died, I was nine years old, and my siblings were older, of course, and my mother was in the home, and my older sister that was married she would come back and spend the night with us now and then when her husband was at work. Well, when my dad was in the process of dying, he was constantly laying in the bathtub with hot water on his legs because it just, you know, the bone cancer was just killing him, and he was constantly laying in this hot water. And you know, my mom would help him back to his room. Well, he finally passed away. It was about this time of year, in fact, and two weeks after his funeral, my mother and her friend was eating lunch in our kitchen, and the hot water went on in our bathroom, and it just scared her to death because she had to turn the water all the way back. Got it. Steam had already come out. Well, this had happened to each one in my family, and we'd seen it all, you know, together at different times. We hired a plumber to come out to our house. He put all new plumbing in. This continued to happen.
+1967, shortly after my father died, I was nine years old, and my siblings were older, of course, and my mother was in the home, and my older sister that was married she would come back and spend the night with us now and then when her husband was at work. Well, when my dad was in the process of dying, he was constantly laying in the bathtub with hot water on his legs because it just, you know, the bone cancer was just killing him, and he was constantly laying in this hot water. And you know, my mom would help him back to his room. Well, he finally passed away. It was about this time of year, in fact, and two weeks after his funeral, my mother and her friend was eating lunch in our kitchen, and the hot water went on in our bathroom, and it just scared her to death because she had turned the water all the way back.
+
+[02:05:23] Art Bell:  
+Got it.
+
+[02:05:23] Caller 18 (Tammy):  
+And steam had already come out. Well, this had happened to each one in my family, and we'd seen it all, you know, together at different times. We hired a plumber to come out to our house. He put all new plumbing in. This continued to happen.
 
 [02:05:36] Art Bell:  
 Kept happening. Wow.
@@ -2225,7 +2231,13 @@ And wrote asked what his name was, and it wrote Leonard on the paper. Asked how 
 Oh, brother.
 
 [02:52:11] Caller 30:  
-Ten. Oh, brother. So we took the painting out of the house, and nothing ever happened after that.
+The age of ten.
+
+[02:52:12] Art Bell:  
+Oh, brother.
+
+[02:52:13] Caller 30:  
+So we took the painting out of the house, and nothing ever happened after that.
 
 [02:52:22] Art Bell:  
 All right. Well, that's quite enough. Believe me, the show is over. We have got to go. This has been Ghost to Ghost on Halloween, Now the day of the dead. From the high desert, Crystal Gayle always has just the right words to get us out of here with. It's been a great weekend, and I hope you'll think about what you heard.

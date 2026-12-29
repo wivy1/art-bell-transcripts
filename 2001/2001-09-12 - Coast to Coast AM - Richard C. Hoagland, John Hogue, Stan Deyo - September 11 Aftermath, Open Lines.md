@@ -1252,7 +1252,7 @@ Well, out of his own mouth. I mean, you know, I can't see how people can't see t
 Well, how do you suppose, Stan, that with all of these organizations and all of our government agencies, we manage not even to get a sufficient whiff of this to act?
 
 [01:46:31] Stan Deyo:  
-Don't know that that was exactly true. They've caught a lot of other guys, as you know, since.
+I don't know that that was exactly true. They've caught a lot of other guys, as you know, since.
 
 [01:46:37] Art Bell:  
 Well, what do you know to be true? Did we have warning of this specifically?

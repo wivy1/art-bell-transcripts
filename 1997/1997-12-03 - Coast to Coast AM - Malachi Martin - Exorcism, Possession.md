@@ -86,7 +86,7 @@ Yes, it is.
 Particularly for popes of many years ago.
 
 [00:04:47] Malachi Martin:  
-I know for hundreds of years, ah, hundreds of years, literally. Certainly, you could say that between, say, as a cliche, date twelve hundred, and say, middle of the sixteen hundreds, it was very common, very common.
+I know, for hundreds of years, Art, hundreds of years, literally. Certainly, you could say that between, say, as a cliche, date twelve hundred, and say, middle of the sixteen hundreds, it was very common, very common.
 
 [00:05:06] Art Bell:  
 Well, then I think the church is to be applauded for not erasing history that perhaps today it would not rather recall.
@@ -1741,10 +1741,10 @@ I understand.
 It's difficult to answer them, but certain ones I do.
 
 [01:37:11] Art Bell:  
-Okay, Father Malachi Martin, apartment 2A as in Apple,
+Okay, Father Malachi Martin, apartment 2A.
 
 [01:37:16] Malachi Martin:  
-Yeah.
+As in Apple, yeah.
 
 [01:37:17] Art Bell:  
 Uh huh. 217 East 66th Street, New York, New York, 10021. 10021, USA. Okay. Ah. East of the Rockies, you're on the air with Father Malachi Martin. Good morning.
@@ -2260,7 +2260,13 @@ And when he heard this, when he heard the devil make the pact with God, now I'm 
 You're doing fine.
 
 [01:53:59] Caller 7:  
-Okay. Well, when he made that pact with God, and God said, "I will give Satan a hundred years to destroy the church." Now, when that happened in 1887, and the prayer to Saint Michael was composed to fight the devil, the first thing they did at Vatican II is take away at the foot of the altar the mass of Saint. Not the mass. I'm sorry. The prayer of Saint Michael.
+Okay. Well, when he made that pact with God, and God said, "I will give Satan a hundred years to destroy the church."
+
+[01:54:07] Malachi Martin:  
+Yes.
+
+[01:54:08] Caller 7:  
+Now, when that happened in 1887, and the prayer to Saint Michael was composed to fight the devil, the first thing they did at Vatican II is take away at the foot of the altar the mass of Saint. Not the mass. I'm sorry. The prayer of Saint Michael.
 
 [01:54:26] Malachi Martin:  
 That's right.
@@ -3121,10 +3127,10 @@ You take care.
 He is your brother.
 
 [02:20:14] Art Bell:  
-West of the Rockies, you're on the air with Father Malachi Martin, and not a lot of time left.
+West of the Rockies, you're on the air with Father Malachi Martin, and not a lot of time left. Hello.
 
 [02:20:18] Caller 17 (Anna):  
-Hi, I'm Anna calling from Malibu.
+Yeah, hi, Art. Anna calling from Malibu.
 
 [02:20:21] Art Bell:  
 Malibu, all right.

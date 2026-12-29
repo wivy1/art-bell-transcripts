@@ -826,7 +826,13 @@ But the thing with him is he runs around screaming.
 Oh.
 
 [01:04:10] Caller 12 (Nomad):  
-But he doesn't. I mean, he doesn't know who we are, though. Yeah. You know, he'll look at us right in the face and he say, "Where's my mom?" You know, he'll be... my mom will be holding him and he'll be just looking right at the, you know, right at her face, and he'll be like, "Where's my mom? I want my mom," and it's really freaky.
+But he doesn't. I mean, he doesn't know who we are, though.
+
+[01:04:15] Art Bell:  
+He doesn-
+
+[01:04:15] Caller 12 (Nomad):  
+I mean, you know, he'll look at us right in the face and he say, "Where's my mom?" You know, he'll be... my mom will be holding him and he'll be just looking right at the, you know, right at her face, and he'll be like, "Where's my mom? I want my mom," and it's really freaky.
 
 [01:04:28] Art Bell:  
 You familiar with the word possession?

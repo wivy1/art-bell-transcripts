@@ -1121,7 +1121,13 @@ Processing it.
 Yeah.
 
 [01:51:57] Gary E. Schwartz:  
-So, in you know, when you look at the data, the data suggests what? It's not like a dead memory that's coming off a you know a CD that's not changing. Right. But it's something that's as alive as you and I are, which is most interesting.
+So, in you know, when you look at the data, the data suggests what? It's not like a dead memory that's coming off a you know a CD that's not changing.
+
+[01:52:04] Art Bell:  
+Right.
+
+[01:52:05] Gary E. Schwartz:  
+But it's something that's as alive as you and I are, which is most interesting.
 
 [01:52:10] Art Bell:  
 It is, it certainly is. Are you familiar with people like, for example, I've interviewed a man named James Van Praagh.
@@ -1640,7 +1646,19 @@ Yes, but we also know that it continues in a very replicable form. Again, all we
 How many?
 
 [02:27:56] Gary E. Schwartz:  
-Well, you might think millions or thousands. It turns out only one, one, just one photon is sufficient for a retinal cell to be able to register its presence. Now think about how many billions of photons of our information is being emitted, both visual and invisible, into our surrounding and ultimately into space, on a second-by-second basis, billions and billions. And all of that information is preserved. At least that's what physics tells us. So not only is energy not can't be destroyed, but the information is very, very persistent. Otherwise, we couldn't communicate with distant satellites that we send off to planets and so on. Right. We know that this is true. The other thing that physics is telling us is that matter is really organized energy. That matter is just the special case of energy.
+Well, you might think millions or thousands. It turns out only one, one, just one photon is sufficient for a retinal cell to be able to register its presence. Now think about how many billions of photons of our information is being emitted, both visual and invisible, into our surrounding and ultimately into space, on a second-by-second basis, billions and billions. And all of that information is preserved. At least that's what physics tells us. So not only is energy not can't be destroyed, but the information is very, very persistent. Otherwise, we couldn't communicate with distant satellites
+
+[02:28:40] Art Bell:  
+That's true.
+
+[02:28:40] Gary E. Schwartz:  
+that we send off to planets and so on.
+
+[02:28:42] Art Bell:  
+Right.
+
+[02:28:42] Gary E. Schwartz:  
+We know that this is true. The other thing that physics is telling us is that matter is really organized energy. That matter is just the special case of energy.
 
 [02:28:53] Art Bell:  
 Right.

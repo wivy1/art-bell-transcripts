@@ -2835,9 +2835,15 @@ I heard all, but it kind of faded in and out. I have you on WHAM, which is
 In Rochester.
 
 [02:24:45] Caller 37:  
-Yeah, and it kind of goes in and out at that time of the day. Yes, but I heard all but like the last five minutes of it.
+Yeah, and it kind of goes in and out at that time of the day, and-
 
 [02:24:48] Art Bell:  
+Yes.
+
+[02:24:49] Caller 37:  
+But I heard all but like the last five minutes of it.
+
+[02:24:52] Art Bell:  
 All right, what we're going to do tomorrow night, and I believe WHAM does carry it. We're going to repeat the interview beginning in the first hour, so that the three hours of interview will be carried in total by those radio stations that that carry the first three hours. Typically, WHAM, for example. Yeah, it was magical, is all I can say, and I think that Gordon Edgar, rather not Gordon Cooper, Edgar Mitchell. I guess if you want my assessment, over the three hours they found more to agree on than I would have thought they could have in a million years, and Edgar Mitchell, by the end of it, it's a remarkable thing to hear, agreed to look more closely at Mr. Hoagland's evidence.
 
 [02:25:45] Caller 37:  

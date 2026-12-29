@@ -353,7 +353,10 @@ You know, one thing that's always puzzled me about this is it's a known fact tha
 Did you get audited?
 
 [00:29:19] Walt Umenhofer:  
-No, no. No.
+No, no.
+
+[00:29:20] Art Bell:  
+No?
 
 [00:29:21] Art Bell:  
 Did they promptly pay up? I mean,

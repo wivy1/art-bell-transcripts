@@ -1636,7 +1636,13 @@ Begins dawning on you what you're hearing.
 Yeah, and Dr. Ostman, I I really don't find I'm not a scientist at all, but I don't find the physics and the science of this all that difficult to follow the way you've explained it tonight.
 
 [01:50:03] Charles Ostman:  
-Thank you. That's my intent to bring two prophets. I'm sorry. Thank you. I mean, I appreciate that because that's what I try to do.
+Well, thank you. That's my intent, is to bring across-
+
+[01:50:05] Caller 9 (JC):  
+Two- I'm sorry?
+
+[01:50:07] Charles Ostman:  
+Thank you. I mean, I appreciate that because that's what I try to do.
 
 [01:50:09] Caller 9 (JC):  
 Yeah. The thing is, the two things really struck me about this discussion tonight. The first one is that how quickly the excitement of discovery overwhelms the very great need for reflection about what all this means and what its implication is for us, for the race.

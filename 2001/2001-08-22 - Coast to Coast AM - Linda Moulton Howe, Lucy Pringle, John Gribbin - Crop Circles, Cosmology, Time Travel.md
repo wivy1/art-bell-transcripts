@@ -1335,7 +1335,13 @@ Not yet. All right. Well, this is not really a ghost ghost night, so I'm going t
 Okay. Well, in my opinion, this isn't too good, but it's one that happened to me. So anyway, there's a there used to be a theater in Bakersfield, well north of Bakersfield, called the Vaudeville Express Melodrama, and the building where the theater was used to be a toy store until the say until sales got really bad and the owner there committed suicide in the upstairs office.
 
 [02:16:08] Art Bell:  
-Ah, always a fertile territory for a ghost. Oh, yeah. Site of a suicide. Yes.
+Ah, always a fertile territory for a ghost.
+
+[02:16:11] Caller 8 (Eddie):  
+Oh, yeah.
+
+[02:16:11] Art Bell:  
+Site of a suicide. Yes.
 
 [02:16:14] Caller 8 (Eddie):  
 So now and then, I've had the opportunity to go do stuff at that theater. I've been up in the upper room, and whenever you go in, and occasionally when you go in there, you can feel the distinct chill of something being in there that's not really natural. You know what sort of feeling I'm talking about?
@@ -1713,7 +1719,19 @@ Okay, let's go back to the very first hour tonight when we had Linda Moulton How
 To probably warn us that you know that they're actually here, but you-we don't know much about them. But they're just giving us clues, maybe. You know, I talked to this one.
 
 [02:36:51] Art Bell:  
-So you really saw the face. It. Yeah. No mistaking it, right? It's a face.
+So you really saw the face. It-
+
+[02:36:53] Caller 13 (Tiffany):  
+Yes.
+
+[02:36:53] Art Bell:  
+No mistaking it, right?
+
+[02:36:54] Caller 13 (Tiffany):  
+No.
+
+[02:36:54] Art Bell:  
+It's a face.
 
 [02:36:55] Caller 13 (Tiffany):  
 No.
@@ -2664,7 +2682,13 @@ And you might want to know that about that. Most revolutions are accomplished by
 Well, that ain't good news.
 
 [03:12:01] Art Bell:  
-Possibly not. That's right. And then there's another thing. What you've got imagine the clones would probably be cloned for, in many cases, virtues, things we would consider virtuous, like really strong bodies, right?
+Possibly not. That's right. And then there's another thing.
+
+[03:12:06] Caller 25 (Tammy):  
+Right.
+
+[03:12:06] Art Bell:  
+You've got to imagine the clones would probably be cloned for, in many cases, virtues, things we would consider virtuous, like really strong bodies, right?
 
 [03:12:20] Caller 25 (Tammy):  
 Yeah.
@@ -3216,7 +3240,25 @@ Yes,
 But there was no.
 
 [03:33:00] Art Bell:  
-Yes, I'm aware of that. It is attributed in this is so unlikely. Yeah. To a unbelievably large explosion on the other side of the sun. Yeah. Now, how that could be affecting Earth and our radiation levels is unknown to science.
+Yes, I'm aware of that. It is attributed in this is so unlikely-
+
+[03:33:05] Caller 34:  
+Yeah.
+
+[03:33:06] Art Bell:  
+to a unbelievably large explosion on the other side
+
+[03:33:10] Caller 34:  
+Yeah.
+
+[03:33:10] Art Bell:  
+of the sun. Now, how that could be
+
+[03:33:13] Caller 34:  
+Yeah.
+
+[03:33:13] Art Bell:  
+affecting Earth and our radiation levels is unknown to science.
 
 [03:33:17] Caller 34:  
 And that's what they're admitting to. And another thing, did you see?

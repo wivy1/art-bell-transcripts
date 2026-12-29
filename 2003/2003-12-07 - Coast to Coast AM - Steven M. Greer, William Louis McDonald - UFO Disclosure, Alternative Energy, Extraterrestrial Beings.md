@@ -1088,7 +1088,13 @@ Yes. Yes. Yes. Yes.
 Yes. Absolutely. To make us step on ourselves and embarrass ourselves and humiliate ourselves publicly. Yes, that's exactly what it was intended for. Steve Neal and I figured out that we probably could reproduce the same effect in either one of our garages for about $163,000.
 
 [01:55:39] Art Bell:  
-Well, that's still a significant investment, but I mean we could build a body of things, not that big,
+Well, that's still a significant investment, but
+
+[01:55:43] William Louis McDonald:  
+I mean, we could build a body-
+
+[01:55:43] Art Bell:  
+I suppose in the larger scheme of things, not that big.
 
 [01:55:46] William Louis McDonald:  
 And we could build a multi-layer cast for the dissected body.

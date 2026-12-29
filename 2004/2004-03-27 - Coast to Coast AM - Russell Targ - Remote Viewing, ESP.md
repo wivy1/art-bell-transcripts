@@ -554,7 +554,7 @@ But still, a relative of that, no doubt.
 That's right.
 
 [00:59:54] Art Bell:  
-Okay,
+Uh-huh. Okay, and so-
 
 [00:59:55] Russell Targ:  
 But it's getting more. It's more reproducible than the initial cold fusion, which involved electrolysis of palladium.
@@ -914,10 +914,10 @@ In the course of our, but of course there are 100 million people that we didn't 
 Yes.
 
 [01:47:01] Russell Targ:  
-So there we've encountered 20-
+So there we've encountered-
 
-[01:47:06] Art Bell:  
-That you would put into that category.
+[01:47:05] Art Bell:  
+20 that you would put into that category.
 
 [01:47:08] Russell Targ:  
 Yeah, and I haven't met all of these. These people who that I just know by name. But in the course of my work, I mean, in teaching in Italy, every now and then I'll get somebody who'll do a couple of startlingly accurate drawings. So I think that there are more people around than you would think.

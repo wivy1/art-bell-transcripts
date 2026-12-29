@@ -298,10 +298,34 @@ Oh, it doesn't matter because they don't have Bibles on other worlds. They only 
 Oh, yes,
 
 [00:28:43] Caller 6 (Ricardo):  
-And so forth. It's just a matter of time. But in this regard, it is most preeminent that this come to pass because we need the help of all to speed forward.
+And so forth. It's just a matter of time. But in this regard, it is most preeminent that this come to pass because we need
+
+[00:28:52] Art Bell:  
+Got it.
+
+[00:28:52] Caller 6 (Ricardo):  
+the help
+
+[00:28:53] Art Bell:  
+All right.
+
+[00:28:53] Caller 6 (Ricardo):  
+of all
 
 [00:28:54] Art Bell:  
-All right, got it. Got it. Number 4. How do you know they don't have Bibles in other worlds? Can't say that one for sure. They might. Wouldn't that be a surprise? You know, if they did land, came down the plank carrying a Bible, that surprised a lot of people. Okay, first-time caller line, you are on the air, and hopefully, we'll make a good prediction for us.
+All right.
+
+[00:28:54] Caller 6 (Ricardo):  
+to speed forward.
+
+[00:28:54] Art Bell:  
+All right.
+
+[00:28:55] Caller 6 (Ricardo):  
+So-
+
+[00:28:55] Art Bell:  
+Got it. Got it. Number 4. How do you know they don't have Bibles in other worlds? Can't say that one for sure. They might. Wouldn't that be a surprise? You know, if they did land, came down the plank carrying a Bible, that surprised a lot of people. Okay, first-time caller line, you are on the air, and hopefully, we'll make a good prediction for us.
 
 [00:29:22] Caller 7 (Eric):  
 Hey, my name's Eric. I'm in L.A. How are you doing?
@@ -630,7 +654,19 @@ All right, so I'm going to put down Obama honeymoon over by October. How's that?
 Absolutely.
 
 [00:50:26] Art Bell:  
-All right, done deal. Yep. Thank you. Thank you very much for the call. That's number 10. And to the first-time caller line, you're on the air. Good morning.
+All right, done deal.
+
+[00:50:27] Caller 13:  
+Thank you.
+
+[00:50:27] Art Bell:  
+Yep.
+
+[00:50:28] Caller 13:  
+All right.
+
+[00:50:28] Art Bell:  
+Thank you. Thank you very much for the call. That's number 10. And to the first-time caller line, you're on the air. Good morning.
 
 [00:50:36] Caller 14 (Patrick):  
 Good morning. How are you?
@@ -869,7 +905,13 @@ Yes. Hello.
 Hello.
 
 [01:04:34] Caller 17 (Steve):  
-Ah, Art. So good to see you. Thank you. And I love your program. It's the greatest in the world.
+Ah, Art.
+
+[01:04:35] Art Bell:  
+Yes.
+
+[01:04:35] Caller 17 (Steve):  
+So good to see you. Thank you. And I love your program. It's the greatest in the world.
 
 [01:04:40] Art Bell:  
 Thank you. Where are you, and what is your first name?
@@ -884,7 +926,13 @@ Okay, Steve.
 And my prediction for this year is that, well, Google will not become the greatest search engine. That it's smoking dot com will be the greatest search engine, and that Google will be second place.
 
 [01:04:59] Art Bell:  
-Oh wait a minute now! A new search engine, which it sounds like you're plugging. Oh. It's smoking. Is that the name of it?
+Oh wait a minute now! A new search engine, which it sounds like you're plugging, called-
+
+[01:05:05] Caller 17 (Steve):  
+Oh.
+
+[01:05:06] Art Bell:  
+It's smoking. Is that the name of it?
 
 [01:05:09] Caller 17 (Steve):  
 Yes, it's smoking dot com. Well, you know, Art, you had that problem with smoking, and this is a greatest cessation and ability to, you know, have power over your habits, and you know, 500,000 people die every well two days from smoking related diseases.

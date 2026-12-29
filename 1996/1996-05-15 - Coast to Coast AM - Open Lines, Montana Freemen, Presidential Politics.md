@@ -3706,10 +3706,16 @@ Hello.
 You know something? You're going to think I'm crazy, but I'm still not convinced that the Freemans have done anything wrong.
 
 [03:13:38] Art Bell:  
-Well, you know the best way to test that is in a courtroom. Yeah.
+Well, you know the best way to test that is in a courtroom.
 
-[03:13:43] Caller 56:  
-Yeah. I've been watching the news and the talk shows and stuff, and I heard little bits of what they believe in.
+[03:13:44] Caller 56:  
+Yeah.
+
+[03:13:44] Art Bell:  
+Yeah.
+
+[03:13:45] Caller 56:  
+I've been watching the news and the talk shows and stuff, and I heard little bits of what they believe in.
 
 [03:13:50] Art Bell:  
 Yes.

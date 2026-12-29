@@ -1883,7 +1883,19 @@ Hi, Art. I'm so glad I got through.
 Me too. Where are you?
 
 [02:33:57] Caller 14 (Jennifer):  
-I'm Jennifer from Citrus Heights, California. Okay. And I wanted to ask you, did you hear anything more about what happened in San Francisco the other night?
+I'm Jennifer from Citrus Heights,
+
+[02:34:00] Art Bell:  
+Citrus-
+
+[02:34:00] Caller 14 (Jennifer):  
+California.
+
+[02:34:01] Art Bell:  
+Okay.
+
+[02:34:02] Caller 14 (Jennifer):  
+And I wanted to ask you, did you hear anything more about what happened in San Francisco the other night?
 
 [02:34:08] Art Bell:  
 Do you know what the answer is? No. Normally, and I didn't pick up the call, the phone, and call Seattle to the reporting center, but normally Peter Davenport would have been ringing my phone off the hook, and he didn't. So I'm not exactly sure. I just know that an awful lot of people saw these objects. They stayed in the air for about 30 minutes. They certainly were not flares, and they went into the ocean. That's what all the witnesses said. Now beyond that, I don't know a thing.

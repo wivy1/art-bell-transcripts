@@ -905,7 +905,13 @@ Yes, do you think we'll be discussing on that night astounding new evidence?
 Well, we have these new images from Mars Surveyor, the close-ups of the D&M, which are pretty staggering. They are really staggering. They show it to be the archeology that I always said it was back when I wrote *Monuments*, the first edition, back in 1987. We can see cellular structure. As I said, we can see the freeways leading into the entrances.
 
 [00:40:34] Art Bell:  
-Well, I agree they're astounding. I agree, even that I've seen cities beneath the ground. I mean, you and I have been through some fantastic photographs together. But other people don't see that, and so again, I'm asking, will we see something that cannot be reasonably debated? That will be so strong it will prove.
+Well, I agree they're astounding. I agree, even that I've seen cities beneath the ground. I mean, you and I have been through some fantastic
+
+[00:40:41] Richard C. Hoagland:  
+Yes.
+
+[00:40:41] Art Bell:  
+photographs together. But other people don't see that, and so again, I'm asking, will we see something that cannot be reasonably debated? That will be so strong it will prove.
 
 [00:40:54] Richard C. Hoagland:  
 Well, you know what this reminds me of? It's kind of like the Laci Peterson situation. I mean, you're well familiar, I'm sure, with the trial of-

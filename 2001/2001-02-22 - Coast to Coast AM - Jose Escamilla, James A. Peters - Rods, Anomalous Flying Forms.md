@@ -59,7 +59,13 @@ Oh yes.
 And one of the nicks, you know, mentioned something that the rods look like kids' straws. Now, you know how they're lumpy or something. I don't know kids' straws. I don't know what that means.
 
 [00:27:31] Art Bell:  
-No, I don't. I don't really buy in that. If you look at the rods, I suppose they might have a relationship to that shape. But clearly, they seem designed to do exactly what they're doing, and that is to move through our atmosphere like a fish would move in water. Exactly. It's not really flying that they're doing, but they're moving through this atmosphere.
+No, I don't. I don't really buy in that. If you look at the rods, I suppose they might have a relationship to that shape. But clearly, they seem designed to do exactly what they're doing, and that is to move through our atmosphere like a fish would move in water.
+
+[00:27:49] Caller 1:  
+Exactly.
+
+[00:27:50] Art Bell:  
+It's not really flying that they're doing, but they're moving through this atmosphere.
 
 [00:27:54] Caller 1:  
 But they have to have a purpose.
@@ -1412,10 +1418,10 @@ Yeah, and this rod, man, must be doing about 30, 40 miles an hour, man, because 
 Right, right.
 
 [01:27:41] Jose Escamilla:  
-When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an amazing shot of a rod. And then-
+When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an amazing shot of a rod.
 
-[01:28:02] Art Bell:  
-I agree. And then at the end, you zoom in and actually show the rod. You freeze frame the rod and zoom in on it after it's done the circle around the guy.
+[01:28:01] Art Bell:  
+And then- I agree. And then at the end, you zoom in and actually show the rod. You freeze frame the rod and zoom in on it after it's done the circle around the guy.
 
 [01:28:10] Jose Escamilla:  
 Yeah, and then you can take that frame, that same rod image, and you can look at another rod that's up on the website that says rod flies over cameraman's shoulder. It's on one of the RealVideo clips. It's the same type of rod. So it's really it's an amazing shot, man. I'm really happy about that shot.
@@ -1526,10 +1532,16 @@ You know, they definitely.
 So you think they might see them? It sounded like James said something.
 
 [01:32:40] Jose Escamilla:  
-Yeah. What did you say, Jim? Sensitive to movement.
+Yeah. What did you say, Jim?
+
+[01:32:41] James A. Peters:  
+Especially sensitive to movement.
+
+[01:32:42] Jose Escamilla:  
+Sensitive to movement, yeah.
 
 [01:32:43] Art Bell:  
-Sensitive to movement. Yeah. Sensitive to the movement that a cat is.
+Sensitive to move- that the cat is.
 
 [01:32:45] Jose Escamilla:  
 Yeah. Yeah. So I wouldn't doubt it, man. You see a cat playfully jumping at something, and it's just flapping its paws at something, and you go, "Oh, how cute!" You know, and it's probably chasing a rod, man. You know.
@@ -2414,10 +2426,10 @@ Well, there's been a lot of people, like I said, that have described rod-like ph
 Well, here's one for you, guys. Most things in our environment, living things, have a reason for being in our environment. They're part of a chain somewhere. Part of the ecosystem, yeah. Yeah, they're part of the ecosystem, part of the food chain, whatever. Any idea where rods would... might fit in there?
 
 [02:24:56] James A. Peters:  
-With me right now, maybe going back to the cave for one thing is that there's what is their food? You know, things need certain things to survive. They need food, they need shelter, they need sex. You know, are there three main big things?
+With me right now, maybe going back to the cave for one thing is that there's what is their food? You know, things need certain things to survive. They need food, they need shelter, they need sex. You know, are there three main big things? And so-
 
 [02:25:10] Art Bell:  
-And so I've never even considered rod sex. My God.
+I never even considered rod sex. My God.
 
 [02:25:13] James A. Peters:  
 Rod. Well, you know, we've got a rod shot that was taken over a church. Was that North Dakota?

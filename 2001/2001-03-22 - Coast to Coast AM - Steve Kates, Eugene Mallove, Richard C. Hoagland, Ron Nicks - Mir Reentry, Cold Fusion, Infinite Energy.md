@@ -398,7 +398,13 @@ Oh my God, we could.
 And here, we're talking about NASA stupidly, incompetently, causing any fuss whatsoever about an American entrepreneur who wants to pay the Russians $20 million to go up into orbit. They should say, "What a wonderful idea! Let's do more of this. Let's up the price." In fact,
 
 [00:54:48] Richard C. Hoagland:  
-I think what we're seeing is what I keep talking about in terms of the NASA now, not the NASA of old, but the NASA we have now, which is it exists politically to maintain absolute control. And what I find fascinating is the Russians' initial recalcitrance. I mean, they really dug in their heels and said, "No, we're not going to bring that gorgeous thing down." Meaning here, finally, they were grudgingly forced because of economics to basically admit to the realities, and they now have said very defiantly, "NASA, you don't own us. We're going to have Tito come to our laboratory on the International Station, and there's not a damn thing you can do about it." And that, of course, is the foot in the door because if Tito goes into orbit and pays his way, there's a lot of people, a lot of people who are not even very rich by today's standards of being rich, who can afford to fund space tourism. And we have been saying among ourselves, those of us that kind of looked at the sky and talked about the high frontier, people like Jerry Pournelle and Heinlein and others, we've talked about the idea that it's tourism, ordinary citizens going into space, which will democratize and ultimately industrialize near-Earth orbit and then beyond. And that's what I think NASA is desperately afraid of. Yeah, I do. Tito represents the first foot.
+I think what we're seeing is what I keep talking about in terms of the NASA now, not the NASA of old, but the NASA we have now, which is it exists politically to maintain absolute control. And what I find fascinating is the Russians' initial recalcitrance. I mean, they really dug in their heels and said, "No, we're not going to bring that gorgeous thing down." Meaning here, finally, they were grudgingly forced because of economics to basically admit to the realities, and they now have said very defiantly, "NASA, you don't own us. We're going to have Tito come to our laboratory on the International Station, and there's not a damn thing you can do about it." And that, of course, is the foot in the door because if Tito goes into orbit and pays his way, there's a lot of people, a lot of people who are not even very rich by today's standards of being rich, who can afford to fund space tourism. And we have been saying among ourselves, those of us that kind of looked at the sky and talked about the high frontier, people like Jerry Pournelle and Heinlein and others, we've talked about the idea that it's tourism, ordinary citizens going into space, which will democratize and ultimately industrialize near-Earth orbit and then beyond. And that's what I think NASA is desperately afraid of.
+
+[00:56:04] Art Bell:  
+Yeah, I do too.
+
+[00:56:05] Richard C. Hoagland:  
+Tito represents the first foot.
 
 [00:56:07] Art Bell:  
 I do too. They don't want tourists in space, do they?
@@ -536,10 +542,22 @@ Yes. Well, the three institutions that are most noted in the historical record a
 Right.
 
 [01:05:57] Eugene Mallove:  
-And all three reported no excess heat. Now, here's the truth about it, and this is no conspiracy story. All this, all these facts are completely documented in the peer-reviewed literature. I can hear Richard sighing in the background. Right. Basically, MIT fudged its data. There's absolutely no doubt about that. They did. They.
+And all three reported no excess heat. Now, here's the truth about it, and this is no conspiracy story. All this, all these facts are completely documented in the peer-reviewed literature.
+
+[01:06:10] Art Bell:  
+I can hear Richard sighing in the background.
+
+[01:06:12] Eugene Mallove:  
+Right. Basically, MIT fudged its data. There's absolutely no doubt about that.
+
+[01:06:17] Art Bell:  
+They did?
+
+[01:06:17] Eugene Mallove:  
+They...
 
 [01:06:18] Art Bell:  
-Well, no, you were the science writer there, right?
+Well, now, wait a minute. You were the science writer there, right?
 
 [01:06:20] Eugene Mallove:  
 I didn't know they had fudged until about a year and a half after they did the experiment. By the way, they did their PR hatchet job on Pons and Fleischmann.
@@ -995,10 +1013,22 @@ Remember Tom Lehrer at MIT. You know, something about Wernher von Braun. He send
 And the rockets go up because there they come down.
 
 [01:40:41] Art Bell:  
-Look, I don't mean to be too rough on any of you. It's just that I've had years and years and years of people preaching this free energy thing to me, and for years and years and years, I've only said one thing: fine. If you don't have a big model, show me a little free energy toy. I don't care anything. Bring it here. That'll happen. Never, it never has happened yet.
+Look, I don't mean to be too rough on any of you. It's just that I've had years and years and years of people preaching this free energy thing to me, and for years and years and years, I've only said one thing: fine. If you don't have a big model, show me a little free energy toy. I don't care anything. Bring it here.
+
+[01:40:58] Eugene Mallove:  
+That'll happen.
+
+[01:40:58] Art Bell:  
+Never, it never has happened yet.
 
 [01:40:59] Eugene Mallove:  
-It's going to happen. Well, good. You know the really good news. Let me tell you the really good news. Here's the logical framework which I think Richard and you will both agree with. Postulate that there is new physics. Okay, for the sake of argument. Sure, is new physics. Okay, in other words, lurking behind the textbooks, there are things in those textbooks that are not complete.
+But it's going to happen.
+
+[01:41:00] Art Bell:  
+Well, good.
+
+[01:41:01] Eugene Mallove:  
+You know the really good news. Let me tell you the really good news. Here's the logical framework which I think Richard and you will both agree with. Postulate that there is new physics. Okay, for the sake of argument. Sure, is new physics. Okay, in other words, lurking behind the textbooks, there are things in those textbooks that are not complete.
 
 [01:41:21] Art Bell:  
 I agree.

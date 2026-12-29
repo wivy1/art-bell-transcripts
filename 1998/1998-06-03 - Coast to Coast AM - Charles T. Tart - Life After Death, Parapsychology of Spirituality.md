@@ -422,10 +422,16 @@ And so what it amounts to is in a sensory deprivation chamber. First off, it's c
 Right.
 
 [00:26:20] Charles T. Tart:  
-You get about 70 decibels of attenuation just by having your ears immersed in it. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's 6 inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the gravity up, so you'll float.
+You get about 70 decibels of attenuation just by having your ears immersed in it. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's 6 inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the
 
-[00:26:36] Art Bell:  
-Right. So you- Wow.
+[00:26:34] Art Bell:  
+Oh, wow.
+
+[00:26:35] Charles T. Tart:  
+specific gravity up, so you'll float right.
+
+[00:26:37] Art Bell:  
+So you, without-
 
 [00:26:38] Charles T. Tart:  
 You got to float high, you know.

@@ -1035,7 +1035,7 @@ Not that I'm a chicken, but it's. I think I'd rather spend my time thinking abou
 All right, let's look left again. Somebody down in Texas wants to know if you've ever looked back toward the big spike that would have been the presence of Jesus on Earth that time.
 
 [01:44:34] Edward A. Dames:  
-Yes, it's a training target. The crucifixion is a training target, and the there was a real person. Yes, a real man.
+Yes, it's a training target. The crucifixion is a training target, and there was a real person. Yes, a real man.
 
 [01:44:44] Art Bell:  
 He was here.
@@ -1227,10 +1227,10 @@ My corporation has really got to double check and triple check it to work before
 Mother's milk, then.
 
 [01:56:45] Edward A. Dames:  
-Mother's milk, guys, the way to go. And
+Mother's milk, guys, the way to go, yeah.
 
 [01:56:48] Art Bell:  
-Otherwise, consider a move to a northern latitude.
+And otherwise, consider a move to a northern latitude.
 
 [01:56:54] Edward A. Dames:  
 I would northern latitude, or as communities start thinking about how communities could build structures to weather these storms and to grow food.

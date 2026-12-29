@@ -810,13 +810,13 @@ Yes.
 So the remote viewing data was very competitive, often superior than the information they got from their regular, ordinary spies. So with that same level of accuracy and above, we have used the same procedures to target the extraterrestrials. And one thing I want to tell you that you do not have to believe me. Science is not a matter of belief. It's a matter of replicability under controlled scientific laboratory conditions. And we do not have just me as a remote viewer doing this. Besides the military folks or the former military folks, we have 31, 32, remote viewers, 32 remote viewers at the Farsight Institute, who have become very proficient at getting information from physical targets that are just normal, Eiffel Tower or whatever, using the same procedures on ET related targets and getting very, very accurate results in the sense of comparability. Meaning, if someone goes to Mars and is supposed to be looking at something life oriented around Mars or on Mars, you get all the same people describing the same thing Using the exact same procedures. Now, if the procedures didn't work, we have no business committing men and women's lives on the field for this. The procedures do work.
 
 [01:35:25] Art Bell:  
-All right. Here's a hard question. Here's a hard hard question for you. I want to stop you. It is my understanding the military has now, or claims that they have ended their a remote viewing project. Correct.
+All right. Here's a hard question. Here's a hard hard question for you. I want to stop you. It is my understanding the military has now, or claims that they have ended their remote viewing project, correct?
 
 [01:35:37] Courtney Brown:  
-That is correct.
+That is correct. They have.
 
 [01:35:38] Art Bell:  
-All right. If it's so damn effective, then why have they done that? If it's better than human assets on the ground in many cases with regard to intelligence matters, why in the world would they end the project? Or is the answer they really have just ended the public knowledge? That
+Uh-huh. Right. If it's so damn effective, then why have they done that? If it's better than human assets on the ground in many cases with regard to intelligence matters, why in the world would they end the project? Or is the answer they really have just ended the public knowledge? That
 
 [01:35:56] Courtney Brown:  
 That last part is partially. There is there aren't there is still an operational capability within the military. There are people still in uniform who are remote viewers, and one, in fact, is a very high-ranking military officer. With that said, I must say that there are three different reasons for the the for the elimination of the actual unit.
@@ -1176,13 +1176,25 @@ Sure.
 And this is another interesting lesson to learn. If you have some of your listeners out there who have seen flying saucers, UFOs, ETs, and they saw them in the sky and felt fear, perhaps they should discard that fear because in very great reality, you never know what you're looking at. Who's flying that saucer? We now know that there are extraterrestrials, truly different species.
 
 [01:57:38] Art Bell:  
-And when are they? And when are
+And when are they?
 
-[01:57:40] Courtney Brown:  
-Future humans?
+[01:57:38] Courtney Brown:  
+But some of them, some of them are future humans.
 
-[01:57:41] Art Bell:  
-And when are they? I was going to say. Well, the point is, Doctor, I've got to ask you about something. If I don't, my fax machine will burn up. Everybody asks you. It's got to be the question.
+[01:57:39] Art Bell:  
+And when- and when are they? I was going to say, yeah.
+
+[01:57:42] Courtney Brown:  
+Well, the point is-
+
+[01:57:43] Art Bell:  
+All right, look, Doctor, I've got to ask you about something.
+
+[01:57:45] Courtney Brown:  
+Okay.
+
+[01:57:45] Art Bell:  
+If I don't, my fax machine will burn up. Everybody asks you. It's got to be the question.
 
 [01:57:52] Courtney Brown:  
 Right.

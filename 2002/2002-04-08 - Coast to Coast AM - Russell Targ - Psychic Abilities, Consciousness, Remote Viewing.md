@@ -902,10 +902,16 @@ Right.
 That is anything that you can do that has the same force across the room or thousands of miles away is a very remarkable capability because it's independent of distance.
 
 [01:26:52] Art Bell:  
-That's right. And time
+That's right. And time?
 
 [01:26:54] Russell Targ:  
-And time. Well, William Braud is a psychologist who believes that it's independent of time. From his experiments, where he had data showing that he had people breathing quietly, and at a later time you could hear the tapes of their breathing. And people were instructed to help people breathe faster or breathe slower on a random schedule.
+And-
+
+[01:26:56] Art Bell:  
+And time?
+
+[01:26:56] Russell Targ:  
+Well, William Braud is a psychologist who believes that it's independent of time. From his experiments, where he had data showing that he had people breathing quietly, and at a later time you could hear the tapes of their breathing. And people were instructed to help people breathe faster or breathe slower on a random schedule.
 
 [01:27:24] Art Bell:  
 Right.

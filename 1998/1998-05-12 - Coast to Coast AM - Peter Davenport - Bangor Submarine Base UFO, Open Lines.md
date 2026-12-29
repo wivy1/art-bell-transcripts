@@ -182,7 +182,13 @@ Hi, Rick. Good to have you on.
 Thanks. I you're going to have Mr. Davenport on later to talk about the Seattle thing, right?
 
 [00:30:20] Art Bell:  
-The Washington thing. The Washington thing. That's right.
+The Washington thing, yes.
+
+[00:30:21] Caller 4 (Rick):  
+The Washington thing.
+
+[00:30:21] Art Bell:  
+That's right.
 
 [00:30:22] Caller 4 (Rick):  
 And I was just curious. I know you've talked about it a little bit before, and I haven't been able to really hear it when it's been on your program. And do you know if it's all over the state or if it's just in certain regions?
@@ -938,7 +944,13 @@ All right. All right. Play it. Just play it first without telling us.
 Okay. Here it goes.
 
 [01:13:46] Art Bell:  
-Let's see what we've got here. So far, nothing. Diana. Oh my goodness! That came across okay. It came across. Yeah.
+Let's see what we've got here. So far, nothing. Diana. Oh my goodness!
+
+[01:14:06] Caller 6 (Sandy):  
+That came across okay?
+
+[01:14:07] Art Bell:  
+It came across. Yeah.
 
 [01:14:08] Caller 6 (Sandy):  
 It's got kind of a long trail at the beginning. It's been put onto another tape from the original.

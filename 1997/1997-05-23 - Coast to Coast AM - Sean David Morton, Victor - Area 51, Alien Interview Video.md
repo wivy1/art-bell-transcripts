@@ -1619,10 +1619,28 @@ Well, I believe in the rapture. I think it's a mythical thing that was perpetrat
 Okay.
 
 [02:46:00] Sean David Morton:  
-in the 1800s. So, I mean, we have a difference of opinion right there. As far as specific times go, you're absolutely right.
+in the 1800s. So, I mean, we have a difference of opinion right there.
+
+[02:46:03] Caller 2:  
+Okay. If there was a guy-
+
+[02:46:04] Sean David Morton:  
+As far as specific times go, you're absolutely right.
 
 [02:46:06] Caller 2:  
-There was a guy- There was a guy you knew, and he actually came back from the dead. Wouldn't you want to know what that guy said?
+Okay.
+
+[02:46:06] Sean David Morton:  
+You can go to-
+
+[02:46:07] Caller 2:  
+If there was a guy you knew,
+
+[02:46:08] Sean David Morton:  
+I'm sorry?
+
+[02:46:08] Caller 2:  
+and he actually came back from the dead. Wouldn't you want to know what that guy said?
 
 [02:46:12] Sean David Morton:  
 I'm sorry.

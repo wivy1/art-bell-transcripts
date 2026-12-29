@@ -1142,10 +1142,10 @@ Okay. Well, it seems to be related to this. The bottom line is that the World Se
 Oh, they did do that. In fact, all right, listen, hold tight. The punchline will have to come after the news. News after the bottom of the hour.
 
 [01:03:22] Art Bell:  
-From the high desert, this is Coast to Coast AM. Back into the night once again. Here is Sean David Morton. Sean, so we've got the B-52 over the stadium. Yes, I've seen that sort of thing at Super Bowl. I was there last year. They brought a B-2 over. It's really cool. So thing is gigantic. It's a
+From the high desert, this is Coast to Coast AM. Back into the night once again. Here is Sean David Morton. Sean, so we've got the B-52 over the stadium. Yes, I've seen that sort of thing at Super Bowl. I was there last year. They brought a B-2 over. It's really cool. So-
 
-[01:04:00] Sean David Morton:  
-They call it an aluminum cloud because it's so huge.
+[01:03:59] Sean David Morton:  
+Thing is gigantic. It's a- they call it an aluminum cloud because it's so huge.
 
 [01:04:03] Art Bell:  
 That's right.

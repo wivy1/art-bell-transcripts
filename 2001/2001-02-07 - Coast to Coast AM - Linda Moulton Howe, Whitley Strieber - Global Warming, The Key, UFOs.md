@@ -92,7 +92,13 @@ Pods, Whitley.
 Pods. It's horrifying and bizarre, but it also may account for why it is that there's this disconnect in the whole thing. I mean, if they are here, what happened? They land. You know, I've been. I've had. I had my first adult close encounter 15 years ago, and nothing ever quite computes. This is something that stays always just a little bit beyond the edge of focus. And maybe it's because they're not programmed to cope with us. They're here. They're trying to somehow make something that works, but we're in the way, and they are kind of tumbling along, trying to make sense of it. Abducting people again and again. For example, I've got in a file right here in this house 30, over 30,000 letters from people who have had close encounter experiences, abductions, and face-to-face contact. And this is only 10% of the letters we got about this. And this is the most articulate and complex 10%. Now, if we went to another planet, how long would it take us to get to the point where we had enough understanding of the genetic structure of the beings there, of their cultures, of their science, of all of their intellectual capacity? It wouldn't take 50 years and probably millions of abductions.
 
 [00:15:30] Art Bell:  
-No, it certainly wouldn't. No. So then, what are abductions the product of? Are they the product of some sort of seeding that has occurred? Is that maybe what we're looking at here?
+No, it certainly wouldn't.
+
+[00:15:30] Whitley Strieber:  
+No.
+
+[00:15:31] Art Bell:  
+So, so then, what are abductions the product of? Are they the product of some sort of seeding that has occurred? Is that maybe what we're looking at here?
 
 [00:15:44] Whitley Strieber:  
 That what I think is something is broken. I think whatever came here or is here, at least as far as this particular type of being is concerned, doesn't work. And that's why it's what they just go on and on trying to make this work, and so far no cigar.
@@ -104,7 +110,7 @@ Well, it is pretty weird. This claw thing, this vegetative claw thing, is pretty
 Well, I don't know. Become a vegan. That'll work.
 
 [00:16:20] Art Bell:  
-I love hamburgers. I'm worried enough about mad cow on the way. That could be the end of my hamburgers. Then what? I'm a bee. I love beef. I love beef.
+I love hamburgers. I'm worried enough about mad cow on the way. That could be the end of my hamburgers. Then what? My beef. I'm a b- I love beef. I love beef.
 
 [00:16:30] Whitley Strieber:  
 Well, I do too. And don't remind me not to tell you what we heard on the radio on Dreamland the other night when we had a guy on talking about mad cow disease. And since I've reminded myself not to tell it, I'll tell you now. Since the food chain, Jack in the Box disaster, remember that they have gone, really have gone the last mile to make certain they virtually all of them have that their meat is clean.
@@ -461,7 +467,13 @@ If the environment is a chain and there's a link already missing, can't you feel
 There goes that can down the steps again. All right, once again, here's Whitley Strieber. In all my years, Whitley, just before we get back to The Key, we've got so much more to do on that. In all my years of doing this program and looking at UFO photographs and UFO footage, I guess while I was gone since April, this occurred. That's all I can imagine. But somebody sent me a link the other day to this really good UFO footage, and I followed it and I watched the footage. It was in New York, and it was shot from what appeared to be, I guess, somebody's office building high up somewhere, out the window. They just happened to catch it. What it showed was a UFO, a gigantic UFO, coming out from behind a building, I believe in New York, and then this thing took off like a bat out of hell. I mean, how everybody in New York didn't see that? I don't know, but it's the most remarkable footage I've ever seen. We've got a link to it right now. If people have QuickTime, I think that's what you need. You go to Program Tonight's Guest Info. Whitley Strieber, New York City UFO video is listed. Go and see if you can watch it. Whitley, what can you tell me about this? What do you know about it?
 
 [00:44:47] Whitley Strieber:  
-Well, when this video first appeared, it was pretty startling. It's one of the best pieces of UFO video I think I've ever seen. Yeah. One of the interesting things about it is, first, it's taken from inside a helicopter. It was a one of these sightseeing helicopters.
+Well, when this video first appeared, it was pretty startling. It's one of the best pieces of UFO video I think I've ever seen.
+
+[00:44:56] Art Bell:  
+Yeah.
+
+[00:44:57] Whitley Strieber:  
+One of the interesting things about it is, first, it's taken from inside a helicopter. It was a one of these sightseeing helicopters.
 
 [00:45:06] Art Bell:  
 Okay, see mine looked like it was inside a building. Now I might have had a different link, and it might have been two camera shots of the same thing.

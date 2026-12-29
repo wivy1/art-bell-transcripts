@@ -2346,7 +2346,7 @@ But objectively, Richard, looking at what it has done, to some degree, it has su
 In the short term. Yeah, that's why I want them to call and write Tommy Thompson. So get on the nanobomb stuff and the other things.
 
 [03:08:41] Art Bell:  
-I understand, but his comment about Brookings is worth academic consideration.
+I understand, but, but I understand, but his comment about Brookings is worth academic consideration.
 
 [03:08:46] Richard C. Hoagland:  
 Well, when you say Brookings, how in fact are you meaning it? Do you mean-

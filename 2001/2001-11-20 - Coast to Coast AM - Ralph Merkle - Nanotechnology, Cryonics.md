@@ -625,7 +625,13 @@ I would have to say you're probably right because for us, embracing a lot of tho
 Well, though, did you know that the Brookings report, which dealt with you know how the public would react if there were a revelation that we had been visited or are being visited by extraterrestrials, indicated that the chief group to be upset by this, first in line to be upset by this, would be scientists? They would totally freak out. They're not ready for it.
 
 [00:35:46] Caller 7 (George):  
-Oh, you're absolutely right. You're absolutely right. And when I talk to my fellow colleagues here in Norway about UFOs and other phenomena that are, you know, a bit on the outside of what is let me say measurable to most people. Yeah. They treat it as if you know I'm some kind of dope smoking fiend. It's.
+Oh, you're absolutely right. You're absolutely right. And when I talk to my fellow colleagues here in Norway about UFOs and other phenomena that are, you know, a bit on the outside of what is let me say measurable to most people.
+
+[00:36:06] Art Bell:  
+Yeah.
+
+[00:36:06] Caller 7 (George):  
+They treat it as if you know I'm some kind of dope smoking fiend. It's.
 
 [00:36:13] Art Bell:  
 You're not, right?
@@ -706,7 +712,7 @@ Well, when it gets cold enough to freeze their tires to the road, maybe they'll 
 Yeah, absolutely, absolutely.
 
 [00:39:39] Art Bell:  
-But I'm glad you've taken the time to research it. A lot of people listen to this, and they sort of mentally just slop it off, and they you say, wow, that's amazing, or something, and they've forgotten it. Five minutes they're on to something else. But if the climate in our world is changing, this is something to pay serious attention to-very serious attention.
+But I'm glad you've taken the time to research it. A lot of people listen to this, and they sort of mentally just slough it off, and they-you say, wow, that's amazing, or something, and they've forgotten it. Five minutes they're on to something else. But if the climate in our world is changing, this is something to pay serious attention to-very serious attention.
 
 [00:39:57] Caller 7 (George):  
 Absolutely, and I appreciate your efforts in broadcasting the public that you know whether how much of a role man is playing. Listen, even if we're innocent, maybe we can do something about it. Maybe,
@@ -793,7 +799,13 @@ It's really small. Well, your arm is about a meter long, right? And if you take 
 Not good as an arm, though.
 
 [00:45:37] Ralph Merkle:  
-It's pretty small at that point. Yeah. If you go down 1,000 times again, you hit a micrometer. Now, a micrometer is so small you can't see it, but if you use the best optical microscope, you'd barely be able to see it.
+It's pretty small at that point.
+
+[00:45:39] Art Bell:  
+Yeah.
+
+[00:45:40] Ralph Merkle:  
+If you go down 1,000 times again, you hit a micrometer. Now, a micrometer is so small you can't see it, but if you use the best optical microscope, you'd barely be able to see it.
 
 [00:45:54] Art Bell:  
 Okay.
@@ -1237,13 +1249,13 @@ If we could build an artificial red blood cell, we could do a better job if that
 Sure.
 
 [01:25:19] Ralph Merkle:  
-You could have these injected, and then if you should have a heart attack, your first response would not be to collapse on the floor. Your first response would be, oh, my heart has stopped, and the reason you could have that response is that those artificial red blood cells, which have so much more oxygen than ordinary red blood cells, would now be releasing that oxygen into your tissues to keep the tissues functioning and buy time. Would that be something?
+You could have these injected, and then if you should have a heart attack, your first response would not be to collapse on the floor. Your first response would be, oh, my heart has stopped, and the reason you could have that response is that those artificial red blood cells, which have so much more oxygen than ordinary red blood cells, would now be releasing that oxygen into your tissues to keep the tissues functioning and buy time. So you'd say-
 
-[01:25:52] Art Bell:  
-Oh, wow, my heart has stopped.
+[01:25:51] Art Bell:  
+Wouldn't that be something? Oh, wow, my heart has stopped.
 
 [01:25:53] Ralph Merkle:  
-That would be great, and then you'd call up your doctor and say, "Hey, doc, my heart stopped. What should I do?"
+Yeah, that, that would be great, and then you'd call up your doctor and say, "Hey, doc, my heart stopped. What should I do?"
 
 [01:25:58] Art Bell:  
 And he'd say, "See you in emergency room. See you in three weeks."
@@ -1315,7 +1327,13 @@ And there is an enzyme which puts that little bit back when that enzyme function
 Isn't cancer in its own way immortal? I mean,
 
 [01:32:05] Ralph Merkle:  
-Cancers are immortal, and I think that's precisely the point. For a cancer cell to become a cancer cell, it has to evade the control of this telomerase. It has to evade the control. There you are. Excuse me of the shortening of the DNA.
+Cancers are immortal, and I think that's precisely the point. For a cancer cell to become a cancer cell, it has to evade the control of this telomerase. It has to evade the control-
+
+[01:32:15] Art Bell:  
+There you are.
+
+[01:32:16] Ralph Merkle:  
+Excuse me, of the shortening of the DNA.
 
 [01:32:18] Art Bell:  
 Yes, there you are.
@@ -1957,7 +1975,19 @@ Let me take a contrarian view for just a second. I have a different theory on li
 Well, I'm only 49.
 
 [02:09:03] Art Bell:  
-49\. All right. Well, you can still be experiencing that. Yeah. The social changes that go on-you know-you look around and you see the earrings and the-you know-whatever is all the rage these days, and I think that God has arranged it, or the Supreme Being, or simply biological reality has arranged it so that by the time we get to be 78 or 90, we look around the world, and we look at what's going on around us, and everything that has changed, and you know, it's almost the point where we say, God, take me, I'm ready to be out of here. Well, this place is nuts, and that's just 70 or 80 years, but take another 100-year jump, and you're going to land in the middle of a place you're not going to recognize at all.
+49\. All right. Well, you can still be experiencing that.
+
+[02:09:05] Ralph Merkle:  
+Yeah.
+
+[02:09:06] Art Bell:  
+The social changes that go on,
+
+[02:09:07] Ralph Merkle:  
+Mm-hmm.
+
+[02:09:08] Art Bell:  
+You know, you look around and you see the earrings and the-you know-whatever is all the rage these days, and I think that God has arranged it, or the Supreme Being, or simply biological reality has arranged it so that by the time we get to be 78 or 90, we look around the world, and we look at what's going on around us, and everything that has changed, and you know, it's almost the point where we say, God, take me, I'm ready to be out of here. Well, this place is nuts, and that's just 70 or 80 years, but take another 100-year jump, and you're going to land in the middle of a place you're not going to recognize at all.
 
 [02:09:45] Ralph Merkle:  
 Suppose we take that scenario, and now we say, okay, you're 70, 80, 90, but instead of being 70, 80, or 90, and your health is going down, and your hearing isn't so good, right? You're gumming your food, and your eyesight is a little bit blurry. Suppose we say, look, medical technology has reached a point where you're healthy, you're as healthy as you were when you were 20. You can go running around the racetrack, and you're fast. You can go out and have a good time.

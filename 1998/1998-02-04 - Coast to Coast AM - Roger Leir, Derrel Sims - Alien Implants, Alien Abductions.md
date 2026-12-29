@@ -1065,7 +1065,13 @@ Sounds like a complex situation, and I would love to see the material. Number on
 Doctor, how many of these things, like the one we see on my website right now, do you think have been removed by surgeons nationwide, worldwide, without a thought and just tossed into a garbage can?
 
 [01:30:23] Roger Leir:  
-Guilty as charged. I probably did it myself. You know, when you're removing a foreign object from the person, it's usually bothering them, and you want to be a good guy and you want to get it out for the patient. So you get it out, and by law you have to send it in for pathology, and the pathologist looks at it and tells you what you want to know. What do you want to know? You want to know whether it's benign or malignant. Right. Then what do you do with it? If it's benign, you throw it away.
+Guilty as charged. I probably did it myself. You know, when you're removing a foreign object from the person, it's usually bothering them, and you want to be a good guy and you want to get it out for the patient. So you get it out, and by law you have to send it in for pathology, and the pathologist looks at it and tells you what you want to know. What do you want to know? You want to know whether it's benign or malignant.
+
+[01:30:49] Art Bell:  
+That's right.
+
+[01:30:49] Roger Leir:  
+Then what do you do with it? If it's benign, you throw it away.
 
 [01:30:53] Art Bell:  
 All right, that's right. You go out and have a drink and celebrate life.

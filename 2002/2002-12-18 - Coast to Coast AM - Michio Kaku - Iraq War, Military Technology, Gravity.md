@@ -583,13 +583,13 @@ This time, knowing that he's going to die, knowing that he's going to go down, h
 What would you do?
 
 [01:02:37] Michio Kaku:  
-Well, like I said, I would.
+Well, like I said, I would-
 
 [01:02:39] Art Bell:  
-Well, yeah, I know about the alternative. How do you see the bigger picture?
+Well, yeah, I know about the alternative energy, but-
 
-[01:02:42] Michio Kaku:  
-Oil and also, you know, the United Nations. You know, it's kind of a joke. The United Nations.
+[01:02:40] Michio Kaku:  
+Try to see the bigger picture. Oil and also, you know, the United Nations. You know, it's kind of a joke. The United Nations.
 
 [01:02:46] Art Bell:  
 It's a dance.
@@ -598,7 +598,7 @@ It's a dance.
 So many resolutions.
 
 [01:02:48] Art Bell:  
-Oh, it's a big dance worth going through.
+Oh, it's a big dance we're going through.
 
 [01:02:50] Michio Kaku:  
 If the United Nations had been strengthened in the last 10 years, these resolutions would not be laughed at by Saddam Hussein. They'd be taken seriously. But unfortunately, I think we've sort of let the United Nations atrophy. It's issued all these proclamations saying that Saddam Hussein should disarm. He's laughed at us, okay? And now we find ourselves in big doo-doo. So I think we're paying the price for allowing the United Nations to atrophy because now we're trying to prop it up.
@@ -1293,7 +1293,7 @@ Yes.
 That would require an enormous amount of tuning, and I tend to think doubt that you could tune it that much. But all I'm saying is, it's probably predictable as to where you're going to wind up if you know the geometry of these configurations. Einstein's equations are quite explicit. You will wind up at a certain point in space and time that's calculable.
 
 [01:57:48] Art Bell:  
-That's incredible. All right. Scientists, as we know, recently have claimed teleportation. They've actually, they've said that they've teleported. I think a molecule of light or some such. I can't exactly
+That's incredible. All right. Scientists, as we know, recently have claimed teleportation. They've actually, they've said that they've teleported, I think, a molecule of light or some such. I can't exactly recall.
 
 [01:58:06] Michio Kaku:  
 A photon of light.
@@ -1566,7 +1566,13 @@ Well, we physicists are the only scientists who can say the word God and not blu
 In other words, that isn't even a concern. As you move forward with science, at no juncture will you ever consider. Would you ever imagine that you would have to consider God in any way? Only the perceivable scientific danger to man.
 
 [02:24:24] Michio Kaku:  
-The ultimate question is: Where did the laws of physics themselves come from? Okay, and at that point, well, of course, you can argue the Big Bang, you can argue inflation, and different kinds of cosmological scenarios, but that all occurs within the framework of physical law. And then, when you ask the question, "Where does physical law come from?" Then you have big problems, and that's where some scientists invoke God.
+The ultimate question-
+
+[02:24:26] Art Bell:  
+Yes.
+
+[02:24:26] Michio Kaku:  
+-is: Where did the laws of physics themselves come from? Okay, and at that point, well, of course, you can argue the Big Bang, you can argue inflation, and different kinds of cosmological scenarios, but that all occurs within the framework of physical law. And then, when you ask the question, "Where does physical law come from?" Then you have big problems, and that's where some scientists invoke God.
 
 [02:24:51] Art Bell:  
 Yes.

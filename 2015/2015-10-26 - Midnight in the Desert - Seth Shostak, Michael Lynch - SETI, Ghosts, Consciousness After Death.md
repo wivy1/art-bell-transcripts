@@ -907,16 +907,28 @@ That's correct. That is correct. And we over time, like any forensic, you know, 
 I was about to say I used to interview a fellow called Jose Escamilla. Do you know him?
 
 [01:13:56] Michael Lynch:  
-Yeah, yeah,
+Yeah. Yeah. Yeah!
 
 [01:13:57] Art Bell:  
-Yeah.
+You know-
 
 [01:13:57] Michael Lynch:  
-You know the rod guy.
+Yeah, the rod guy. Yeah.
 
 [01:13:58] Art Bell:  
-Right, that's right. Rods. Now he sort of makes the same claim in a way, Doctor. He says, "Look, what I'm photographing, what I'm taking video of. These are not insects. These are living somethings, but not insects." In other words, he believes that they're entities of some sort.
+Right, that's right. Rods. Now he sort of makes the same claim in a way, Doctor. He says, "Look-"
+
+[01:14:06] Michael Lynch:  
+Mm-hmm.
+
+[01:14:07] Art Bell:  
+"What I'm photographing, what I'm taking video of. These are not insects. These are living somethings, but not insects." In other words,
+
+[01:14:19] Michael Lynch:  
+Right.
+
+[01:14:19] Art Bell:  
+He believes that they're entities of some sort.
 
 [01:14:22] Michael Lynch:  
 Oh, yeah.

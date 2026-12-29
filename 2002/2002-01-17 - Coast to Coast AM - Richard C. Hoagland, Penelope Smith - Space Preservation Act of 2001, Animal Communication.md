@@ -1194,7 +1194,13 @@ Recognizing your energy, recognizing a soul connection, recognizing a bond, a he
 And that's right, and distance, but there are some that oh, you have to believe they love you as they love you as you love them. That it really is pretty much the same emotion.
 
 [01:29:49] Penelope Smith:  
-Yes, a deep love. Oh, yes, I see what you're saying in the same way with that deep emotion. Yes, right. Yes, but again, they make their choice how they want to love. It isn't just because you love them that they love you. Oftentimes, they love you when you don't even care about them or even care about yourself. Animals will take care of you and love you, which is why it's so healing for many people to be around animals because they give so much love, even to people who don't even love themselves.
+Yes, a deep love. Oh, yes, I see what you're saying in the same way with that deep emotion. Yes.
+
+[01:29:54] Art Bell:  
+Right.
+
+[01:29:55] Penelope Smith:  
+Yes, but again, they make their choice how they want to love. It isn't just because you love them that they love you. Oftentimes, they love you when you don't even care about them or even care about yourself. Animals will take care of you and love you, which is why it's so healing for many people to be around animals because they give so much love, even to people who don't even love themselves.
 
 [01:30:17] Art Bell:  
 That's scientific fact. Merle in Walnut Creek, California. When a cat suddenly starts staring at something intently or sees something that we cannot see, is this cat seeing something in another dimension or at another frequency that we cannot fathom? Because surely it does seem like that cat is either suddenly switched on the imagination switch and sees a mouse going across the floor that we can't see, or really does see something in some spectrum we can't see.
@@ -1353,7 +1359,13 @@ Just what you need.
 And so the only thing coming from me was fear. But if you were suddenly to encounter a wild, really dangerous animal in the wild, what could you do if you could get past the fear?
 
 [01:41:28] Penelope Smith:  
-Well, I would take a deep breath first of all in myself and acknowledge my fear because obviously that's quite natural if you're startled by a dangerous animal, and then communicate in peace. What the Native Americans always said is just communicate that you come in peace. The animals get your intention. Now, if you're in between a grizzly bear's mother and her cub, she's not going to listen to you very much. No, no. So it's a very dangerous situation. But I'll give you an example of something I have experienced. I was in a park in Los Angeles with my dogs, and they were running ahead of me, and they started barking, and I realized there was a rattlesnake there, and the rattlesnake was coiled and ready to strike. And I told one of my dogs to come, and he came, but my other was a puppy, and she's less than a year old, and she's leaping around the rattlesnake, and she wouldn't listen to me, and I knew if I put my hand out there to grab her collar, I could get struck by the rattlesnake.
+Well, I would take a deep breath first of all in myself and acknowledge my fear because obviously that's quite natural if you're startled by a dangerous animal, and then communicate in peace. What the Native Americans always said is just communicate that you come in peace. The animals get your intention. Now, if you're in between a grizzly bear's mother and her cub, she's not going to listen to you very much.
+
+[01:41:57] Art Bell:  
+No, no.
+
+[01:41:58] Penelope Smith:  
+So it's a very dangerous situation. But I'll give you an example of something I have experienced. I was in a park in Los Angeles with my dogs, and they were running ahead of me, and they started barking, and I realized there was a rattlesnake there, and the rattlesnake was coiled and ready to strike. And I told one of my dogs to come, and he came, but my other was a puppy, and she's less than a year old, and she's leaping around the rattlesnake, and she wouldn't listen to me, and I knew if I put my hand out there to grab her collar, I could get struck by the rattlesnake.
 
 [01:42:32] Art Bell:  
 Absolutely. Yes.
@@ -1743,7 +1755,13 @@ Yes, sir.
 I was watching them as they were going through their teenage, and I noticed that the boys were establishing dominance by going through the neck biting and standing over routine, and I thought, oh gee, cat rules. So I did the same thing to all of them. Now, Penelope, do you approve of following cat rules on raising cats?
 
 [02:13:02] Art Bell:  
-Well, what do you mean? You did the same thing to them that they were doing to each other. Got it. So you chased your cat down and jumped on top of it.
+Well, what do you mean? You did the same thing to them that they were doing to each other?
+
+[02:13:06] Caller 2 (Cat):  
+Got it.
+
+[02:13:09] Art Bell:  
+So you chased your cat down and jumped on top of it.
 
 [02:13:12] Caller 2 (Cat):  
 I grabbed them. Grabbed them by the neck with my teeth.

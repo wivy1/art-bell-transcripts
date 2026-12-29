@@ -104,7 +104,13 @@ And so I said, let me try it. And he wrote up. I think what was it? It was a pre
 How outrageous is that?
 
 [00:12:02] Art Bell:  
-Are you kidding me? You know what I did. You know what I did, or what? Let's say somebody could have done. They could have gone online, doctor, and ordered the same little blue pills made by the same people from India for about
+Are you kidding me? You know what I did. You know what I did, or what? Let's say somebody could have done. They could have gone online, doctor, and ordered the same little blue pills made by the same people
+
+[00:12:16] Ronald Klatz:  
+Mm-hmm.
+
+[00:12:17] Art Bell:  
+From India for about
 
 [00:12:19] Ronald Klatz:  
 About $2.35 a pill.
@@ -113,7 +119,7 @@ About $2.35 a pill.
 About 46¢ a pill.
 
 [00:12:24] Ronald Klatz:  
-Oh, forty. Well, you're a better shopper than I am, Lord.
+Oh, forty. Well, you're a better shopper than I am, Art.
 
 [00:12:26] Art Bell:  
 I didn't exactly say I did. I said that's the case. Now, so I'm angry. I'm really angry. I frankly, doctor, some people, friends of mine, have become ill here in Pahrump, which is a you know a very rural community. And they've got to be helicoptered into Las Vegas,
@@ -953,7 +959,7 @@ And what goes to fix the torn tissue? Stem cells. So we have stem cells in our b
 Okay. All right. Let's move on to telomeres. Telomeres are. Am I not saying that correctly?
 
 [00:57:26] Ronald Klatz:  
-No, telomeres
+No, telomeres is-
 
 [00:57:28] Art Bell:  
 Is that okay?

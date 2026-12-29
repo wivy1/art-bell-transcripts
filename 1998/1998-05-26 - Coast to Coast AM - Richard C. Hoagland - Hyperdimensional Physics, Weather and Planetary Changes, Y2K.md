@@ -2189,7 +2189,13 @@ Yes.
 And the night that we posted them, you know, you kind of did me a great favor and went ballistic and endorsed.
 
 [02:11:13] Art Bell:  
-Yes, and I can see all kinds of neat things. That's right, I saw it.
+Yes, and I can see it.
+
+[02:11:14] Richard C. Hoagland:  
+All kinds of neat things.
+
+[02:11:15] Art Bell:  
+That's right, I saw it.
 
 [02:11:16] Richard C. Hoagland:  
 Well, these are in better condition, so the caller is absolutely right. They're tetrahedral pyramids on Mars. They're big. You know, there's a Sumerian word.

@@ -726,7 +726,19 @@ Oh, sure, no, no, absolutely. The Viking images With the certain you know data d
 However, let me ask this: in the early days, Professor, when it really did look like a face, was there within NASA a group that thought you know maybe it is a face?
 
 [01:26:18] Jim Bell:  
-I don't know, Art. I mean, I was only eight years old at the time. I really can't tell you. I know that. What I can tell you is that. I mean, seriously, I think it was in high school at the time, and you know, it part of the reason that people are so fascinated by Mars is because of things like that, because of enigmas, both real and imagined, going all the way back to Percival Lowell and before. It's a place that we can picture ourselves being. It's a place that we can project, you know, a civilization like ours onto because it seems familiar, and that's part of the allure of Mars. And I would be, you know, I'd be dishonest if I said that things like the Face on Mars controversy, you know, didn't sort of get me a little inspired about studying Mars and learning more about the mysteries and enigmas of our solar system. Good. So I think on balance, it's a net positive thing, and I don't, I'm not, you know, one of these, you know, anti-face fighters, you know, that gets all hung up about it. I just, I want to see good science done, and that involves posing hypotheses and testing them, and I think that's what a lot of people are doing. I like to see that.
+I don't know, Art. I mean, I was only eight years old at the time. I really can't tell you. I know that. What I can tell you is that. I mean, seriously, I think it was in high school at the time, and you know, it part of the reason that people are so fascinated by Mars is because of things like that, because of enigmas, both real and imagined, going all the way back to Percival Lowell and before. It's a place that we can picture ourselves being. It's a place that we can project, you know, a civilization like ours onto because it seems familiar, and that's part of the allure of Mars. And I would be, you know, I'd be dishonest if I said that things like the Face on Mars controversy, you know, didn't sort of get me a little inspired about studying Mars and learning more about the mysteries and enigmas of our solar system.
+
+[01:27:12] Art Bell:  
+Good.
+
+[01:27:12] Jim Bell:  
+So, so I-
+
+[01:27:13] Art Bell:  
+Good.
+
+[01:27:13] Jim Bell:  
+I think on balance, it's a net positive thing, and I don't, I'm not, you know, one of these, you know, anti-face fighters, you know, that gets all hung up about it. I just, I want to see good science done, and that involves posing hypotheses and testing them, and I think that's what a lot of people are doing. I like to see that.
 
 [01:27:33] Art Bell:  
 Yes, it does. All right. Circulating around the internet recently, there has been a photograph apparently taken by one of your cute little machines of what absolutely looks like a skull. Now, I'm sure you've seen this photograph. Comments?

@@ -1793,16 +1793,28 @@ Yeah.
 Okay. Now this was from the Soviets. So the THEMIS guys, Christensen and NASA, they've known what was there. What are the odds on a planet which has 15 million square miles, that they will take a picture over the hill from the Soviet picture exactly 13 years ago, and hold a press conference 13 years ago to the hour from the ones the Soviets held, talking about the same kind of stuff?
 
 [01:50:33] Art Bell:  
-It does look like a city, Richard. I'm used to looking at NOAA photographs, and you can enlarge them, and that's just what it looks like when you see a big city like.
+It does look like a city, Richard. I'm used to looking at NOAA photographs, and you can enlarge them, and that's just what it looks like when you see a big city like L.A.
 
 [01:50:42] Richard C. Hoagland:  
-Now this is covered with dust.
+Now this is covered with dust in the visible.
 
 [01:50:44] Art Bell:  
-Richard, let me ask you just straight out. Yeah. Is that in fact what you think we're looking at here? Is it a city?
+Richard, let me ask you just straight out.
 
-[01:50:52] Richard C. Hoagland:  
-That comes back to the tidal model.
+[01:50:47] Richard C. Hoagland:  
+Yeah.
+
+[01:50:47] Art Bell:  
+Is that in fact what you think we're looking at here?
+
+[01:50:50] Richard C. Hoagland:  
+Yes.
+
+[01:50:50] Art Bell:  
+Is it a city?
+
+[01:50:51] Richard C. Hoagland:  
+Yes. That comes back to the tidal model.
 
 [01:50:53] Art Bell:  
 An entire city.
@@ -2030,7 +2042,13 @@ Yeah, maybe Rome might have looked like that from-
 I don't know. We've never had Rome from a an aerial photography.
 
 [02:11:09] Richard C. Hoagland:  
-All right, let's introduce the idea of scale here. Okay. Yeah. We're used to seeing cities of a certain scale because most people are 5 feet, 6 feet, something like that, right?
+All right, let's introduce the idea of scale here. Okay?
+
+[02:11:12] Caller 3:  
+Yeah.
+
+[02:11:13] Richard C. Hoagland:  
+We're used to seeing cities of a certain scale because most people are 5 feet, 6 feet, something like that, right?
 
 [02:11:18] Caller 3:  
 Right.

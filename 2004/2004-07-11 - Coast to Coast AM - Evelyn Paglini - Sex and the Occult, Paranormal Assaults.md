@@ -762,7 +762,19 @@ I said you can whisper it. I said, but you would get more emotion if you did it 
 And roll over it again. A lot of people can't write that quickly. You need me.
 
 [01:01:52] Evelyn Paglini:  
-You need me. You want me. You desire me. You cannot live without me. You see my face before you, no matter where you go.
+You need me.
+
+[01:01:54] Art Bell:  
+Yeah.
+
+[01:01:54] Evelyn Paglini:  
+You want me. You desire me.
+
+[01:01:59] Art Bell:  
+Mm.
+
+[01:01:59] Evelyn Paglini:  
+You cannot live without me. You see my face before you, no matter where you go.
 
 [01:02:12] Art Bell:  
 And this
@@ -1653,10 +1665,10 @@ Yeah, yeah, absolutely.
 And the person who says they didn't is a liar.
 
 [01:55:49] Art Bell:  
-Well, where were you when I was 17? Damn it. Anyway, kids, draw the line.
+Well, where were you when I was 17? Damn it. Anyway, this-
 
-[01:55:56] Evelyn Paglini:  
-You have to have balance.
+[01:55:55] Evelyn Paglini:  
+You draw the line. You have to have balance.
 
 [01:55:59] Art Bell:  
 Well,

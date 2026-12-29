@@ -236,10 +236,10 @@ Boy, it's good to be back. It's great to be back. My guest is Professor Michio K
 Well, you know, nuclear energy had so much promise decades ago. Many futurists predicted that by the year 2000, we would have 1,000 reactors and 1,000 breeder reactors in the United States. Now we're lucky to just have 100 ordinary reactors, and we have zero breeder reactors, so there's been a collapse of nuclear energy in the United States. However, in Japan, we have something even worse. Right now, we have this raging meltdown that's in a temporary stasis. Right now, every single nuclear power plant in Japan is shut down, every single one. Zero energy output from nuclear energy right now.
 
 [00:49:50] Art Bell:  
-Wow.
+Wow. Wow.
 
-[00:49:51] Michio Kaku:  
-Wow. So it's causing a national crisis. You know, that's the third largest economy on the planet, and all of a sudden, one of their main sources of energy is shut off. So it's caused a tremendous amount of disruption, and the cleanup will take about 40 years. 40 years. Chernobyl, by the way, back in 1986, it's still going on. You realize the core is still melting its way through the earth in outside Kiev, and that's been what 25 years in the making. So it'll take about 40 years to clean up the Fukushima disaster.
+[00:49:52] Michio Kaku:  
+So it's causing a national crisis. You know, that's the third largest economy on the planet, and all of a sudden, one of their main sources of energy is shut off. So it's caused a tremendous amount of disruption, and the cleanup will take about 40 years. 40 years. Chernobyl, by the way, back in 1986, it's still going on. You realize the core is still melting its way through the earth in outside Kiev, and that's been what 25 years in the making. So it'll take about 40 years to clean up the Fukushima disaster.
 
 [00:50:29] Art Bell:  
 All right, on behalf of my wife and others, I want to ask this: I when it happened, when Fukushima happened, I was in the Philippines. You know, we were worried to death. Oh, the radiation's going to come this way. Of course, it went toward the U.S. instead, because that's where the prevailing winds, I guess, take it. Now, here's my question: They're pouring all of this water on the reactors to keep them from further, I guess, meltdown, and this water is running off. They're trying to capture it as best they can, but they're not doing a really good job. A lot of it's leaking into the Pacific Ocean.

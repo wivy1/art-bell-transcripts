@@ -2308,10 +2308,7 @@ Well, he's already gone. Oh,
 Okay. Well, in case it's the law that, as I understand it, it's the law that prohibits certain lyrics and ideas. It's a horrible form of censorship. So naturally, I think anybody, any writer, anybody, any citizen, are to be against it.
 
 [01:47:56] Art Bell:  
-How in the world can they? On what basis can they limit?
-
-[01:48:03] Art Bell:  
-I don't understand that at all. I mean, there's a lot of
+How in the world can they? On what basis can they limit? I don't understand that at all. I mean, there's a lot of
 
 [01:48:05] Willie Nelson:  
 You know, there's a lot of things that are done in the name of morality, and it's for our own good.

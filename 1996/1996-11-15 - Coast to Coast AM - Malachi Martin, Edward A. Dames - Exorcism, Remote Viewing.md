@@ -1233,10 +1233,10 @@ Even add euthanasia.
 And euthanasia, exactly, to deal with what some of the demographers who are heartless, the useless eaters, little old babies.
 
 [01:26:50] Art Bell:  
-That's right, useless eaters. Yeah. Yes,
+That's right, useless eaters. Yeah.
 
 [01:26:52] Malachi Martin:  
-Useless eaters, little babies and old guys like me. But I say that is a joke. They, the last sentence, the last phrase. Now, of course, the present Pope is absolutely adamant. I mean, you mention abortion, contraception, sterilisation, measure, and he's airborne with the indignation. So they say, but we all right, you can you can cavil about abortion, but anyway, contraception. Can't we lighten up on that to some degree? Because even the officially blessed form of family limitation by Roman Catholic is called natural family planning, implies a certain contraceptive mentality.
+Yes, useless eaters, little babies and old guys like me. But I say that is a joke. They, the last sentence, the last phrase. Now, of course, the present Pope is absolutely adamant. I mean, you mention abortion, contraception, sterilisation, measure, and he's airborne with the indignation. So they say, but we all right, you can you can cavil about abortion, but anyway, contraception. Can't we lighten up on that to some degree? Because even the officially blessed form of family limitation by Roman Catholic is called natural family planning, implies a certain contraceptive mentality.
 
 [01:27:30] Art Bell:  
 Certainly.

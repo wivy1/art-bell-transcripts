@@ -1520,10 +1520,22 @@ Unless you speak German, it's pretty hard to understand.
 Oh, yeah. But it was pretty weird.
 
 [02:02:45] Mark Macy:  
-Yeah. This Keyserling, he's got a spirit group developing around Fritz Malkhoff's work, and they have not quite mastered to the point where the voices come through really clearly yet. Oh.
+Yeah. This Keyserling, he's got a spirit group developing around Fritz Malkhoff's work, and they have not quite mastered to the point where the voices come through really clearly yet.
 
-[02:02:58] Art Bell:  
-That one was interesting. Yeah. I can't quite conjure in my mind. I, for example, have a voice changer, and I can produce a voice that sounds pretty weird. But I can't produce what I just heard.
+[02:02:57] Art Bell:  
+Oh, that one was interesting.
+
+[02:03:00] Mark Macy:  
+Yeah.
+
+[02:03:00] Art Bell:  
+I can't quite conjure in my mind. I, for example, have a voice changer.
+
+[02:03:06] Mark Macy:  
+Mm-hmm.
+
+[02:03:06] Art Bell:  
+And I can produce a voice that sounds pretty weird. But I can't produce what I just heard.
 
 [02:03:12] Mark Macy:  
 No, I'm not sure, but I suspect it would be possible to fabricate just about any of these things that we've received.
@@ -2984,7 +2996,7 @@ And I love your show.
 Thank you.
 
 [04:04:53] Caller 24 (Samantha):  
-Thank you.
+Thank you. Bye-bye.
 
 [04:04:54] Art Bell:  
 Take care. Wow. Yeah, there's apparently a lot more to this than was evident at first blush. East of the Rockies, you're on the air. Hi.
@@ -3275,7 +3287,19 @@ Ah, listen. There's always wind here. We've had several years of crops now in ou
 I'm thinking if you could deflect the wind, and they were getting plenty of water. Ah, well, if you could deflect the wind, I was thinking it might not dry out so much.
 
 [04:21:15] Art Bell:  
-But what I'm trying to tell you is-I know, I know, I understand. We've had wind every year. This has never happened before, never.
+But what I'm trying to tell you is-
+
+[04:21:17] Caller 28 (Bob):  
+I know, I know, I understand.
+
+[04:21:19] Art Bell:  
+We've had wind every year.
+
+[04:21:20] Caller 28 (Bob):  
+Mm-hmm.
+
+[04:21:21] Art Bell:  
+Every year. This has never happened before, never.
 
 [04:21:24] Caller 28 (Bob):  
 I tell you the truth. I'm beginning to make a lot of peace with myself and getting back to a spiritual side of me that I had lost touch with some time back, and I'm really grateful for the information. To me, you are Radio Free Will. I'm very grateful for you.

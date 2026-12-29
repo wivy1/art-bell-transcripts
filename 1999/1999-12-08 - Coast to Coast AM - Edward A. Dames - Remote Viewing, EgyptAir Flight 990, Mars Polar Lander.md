@@ -716,13 +716,13 @@ Probably can't get it yet. It's really not supposed to be out until December fou
 Well, that happens to be, that happens to be something that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
 
 [00:57:07] Art Bell:  
-How far is it going to go in terms of human survival? In other words, how many of us are going to make it through to the other side? Is there any way to know that? There is,
+How far is it going to go in terms of human survival? In other words, how many of us are going to make it through to the other side? Is there any way to know that?
 
 [00:57:19] Edward A. Dames:  
-But I've stopped doing that. I don't see any utility in it. It's just a statistical interest. I think that the near-term events are more important because we're here now, and this is a good thing to prepare for. Freshwater, very important, and and
+There is, but I've stopped doing that. I don't see any utility in it. It's just a statistical interest. I think that the near-term events are more important because we're here now, and this is a good thing to prepare for. Fresh water, very important, and food. And for-
 
 [00:57:43] Art Bell:  
-Food. And how how long should a person? be independent for for how long a period of time should we prepare?
+How- how long should a person prepare to be independent? For- for how long a period of time should we prepare?
 
 [00:57:54] Edward A. Dames:  
 I don't think that's the right question. I think the right question is how should we prepare? Because it looks like this is something that's not going away. That that it will that crop loss will be in the picture for a very long period of time. So we have to start thinking in terms of changing our diets. As I said, milk for babies is going to become a paramount importance. You know, mothers will really need to think about where how they're going to sustain their infants sooner than you think. And in terms of diseases, opportunistic diseases are going to just spread like wildfire because the ecology is so stressed. Because-
@@ -1310,7 +1310,13 @@ Maybe before we're done, if you get an opportunity. If not, then next time. List
 No, no.
 
 [01:31:25] Art Bell:  
-Because I remember you have said the Antichrist is alive. i think you said that yes yes so if you were to find it and put an X marks the spot, and you were the one to give the Antichrist that information, well, wouldn't be good.
+Because I remember you have said the Antichrist is alive. Think you said that.
+
+[01:31:33] Edward A. Dames:  
+Yes.
+
+[01:31:34] Art Bell:  
+Yes. So if you were to find it and put an X marks the spot, and you were the one to give the Antichrist that information, well, wouldn't be good.
 
 [01:31:48] Edward A. Dames:  
 If it's meant to be found, it will be found.

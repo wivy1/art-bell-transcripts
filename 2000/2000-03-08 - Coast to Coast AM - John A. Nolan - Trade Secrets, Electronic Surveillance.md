@@ -2215,16 +2215,25 @@ Yes.
 I likened it the other day to a million little Ginsu knives.
 
 [01:55:02] John A. Nolan:  
-Indeed. But the other side of it is that you know while you've got an understanding of something that launches, I mean that's really the last time. That's the last line of defense. The very first line of defense is the intelligence community's ability to penetrate somebody else's delivery system, their development system, and delivery system, in order to be able to identify it early on. Remember back in the seventies 70s, when the Iraqi capital Baghdad was bombed by the Israelis, sure. And why did they? Why did the Israelis bomb Iraq? Are
+Indeed. But the other side of it is that you know while you've got an understanding of something that launches, I mean that's really the last time. That's the last line of defense. The very first line of defense is the intelligence community's ability to penetrate somebody else's delivery system, their development system, and delivery system, in order to be able to identify it early on. Remember back in the seventies, when the Iraqi capital Baghdad was bombed by the Israelis?
+
+[01:55:38] Art Bell:  
+Sure.
+
+[01:55:39] John A. Nolan:  
+And why did they? Why did the Israelis bomb Iraq?
 
 [01:55:44] Art Bell:  
-You referring now to the nuclear facility?
+Are you referring now to the nuclear facility they had?
 
 [01:55:48] John A. Nolan:  
-Exactly. Yes. Exactly.
+Exactly.
+
+[01:55:49] Art Bell:  
+Yes, mm-hmm.
 
 [01:55:50] John A. Nolan:  
-They knew that the Iraqis were pretty close to the development of a nuclear weapon that would place the state of Israel at risk.
+Exactly. They knew that the Iraqis were pretty close to the development of a nuclear weapon that would place the state of Israel at risk.
 
 [01:55:58] Art Bell:  
 Yes.

@@ -575,13 +575,13 @@ On AFRTS, really?
 Yeah.
 
 [00:40:29] Art Bell:  
-They were our competition. I was at KSBK, which was you remember KSBK?
+They were our competition. I was at KSBK, which was you remember KSBK? You must-
 
 [00:40:34] Caller 4:  
-I sure did. You must remembered.
+I sure did.
 
-[00:40:36] Art Bell:  
-Okay, they were our big competition. We played all the songs that annoyed the hell out of them.
+[00:40:35] Art Bell:  
+You must remember it. Okay, they were our big competition. We played all the songs that annoyed the hell out of them.
 
 [00:40:40] Caller 4:  
 Okay, but you yourself then never gave interviews concerning that.

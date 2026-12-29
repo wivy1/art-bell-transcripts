@@ -155,7 +155,13 @@ Yes.
 And so this produces methane in large quantities, which actually contributes to the heating, which exacerbates the whole thing. So you get this amplifying effect that sort of feeds on itself in the Arctic, and then, you know, you have these changes in glacial formation, like some places it's laying down an awful lot of snow these days, adding to glacial thickness. Not in Alaska, but the reason for that is these regions that used to be so cold you couldn't get precipitation, you couldn't get moisture formation from the oceans going up into the sky, forming snow, and then dropping down on glaciers. So now you have this change where some areas are building, other areas are shrinking, but the net effect is global warming. And coastal cities around Alaska-they're small villages or small communities. Up to 60 of them are at risk right now because of more extreme storms in the seas and rising sea levels.
 
 [00:18:17] Art Bell:  
-Doctor, as you go north in Alaska, way north toward the pole, it's become so bad. I saw a special on Discovery Channel that indicated that polar bears, polar bears, in increasingly large, disturbing numbers, are beginning to drown because they can't find ice.
+Doctor, as you go north in Alaska, way north-
+
+[00:18:20] Nicholas J. Begich:  
+Yeah.
+
+[00:18:20] Art Bell:  
+Toward the pole, it's become so bad. I saw a special on Discovery Channel that indicated that polar bears, polar bears, in increasingly large, disturbing numbers, are beginning to drown because they can't find ice.
 
 [00:18:41] Nicholas J. Begich:  
 Right, and this is it's the again the Arctic region. They're actually- If you look at the pole, if you look at where we sit in terms of the Arctic from Europe, in terms of sea routes, they're predicting that's going to be open in the next 10 to 12 years.
@@ -1221,7 +1227,13 @@ Well, if guys with 12-inch telescopes can do it, then what about the University 
 Actually, I was a guest in Maui up there to the Air Force Observatory many years ago, and I had to obtain a security and DoD clearance for that. And you would be amazed at the photographs they have.
 
 [01:57:42] Art Bell:  
-Oh, would I now? And but see, this is a private institution, more or less, right? So, what motive would they have for cooperating with our government in keeping this secret?
+Oh, would I now? And but see, this is a private institution, more or less, right?
+
+[01:57:51] Glenn Steckling:  
+Mm-hmm.
+
+[01:57:52] Art Bell:  
+So, what motive would they have for cooperating with our government in keeping this secret?
 
 [01:57:58] Glenn Steckling:  
 Who provides the funding, not only to maintain, to construct, and also the funding as far as who gets access to the use of the equipment and for how long? This is you know usually the controlling agencies that take care of these instruments.

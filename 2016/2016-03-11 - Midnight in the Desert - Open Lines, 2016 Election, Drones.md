@@ -710,7 +710,7 @@ Then you're very liberal. Really liberal.
 Yeah. Yeah, except the guy that I would vote for definitely is Trump. I am excited about the fact that these the status quo and the old guard, and the CNN and these guys-they're more paranoid.
 
 [00:57:06] Art Bell:  
-I bought that on the table. Are you serious? I mean, first of all, you like Bernie.
+I about fell on the table. Are you serious? I mean, first of all, you like Bernie.
 
 [00:57:10] Caller 9:  
 No, I'm totally serious.

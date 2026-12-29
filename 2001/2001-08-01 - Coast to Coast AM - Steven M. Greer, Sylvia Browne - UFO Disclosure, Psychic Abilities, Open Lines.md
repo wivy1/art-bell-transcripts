@@ -1096,7 +1096,7 @@ Absolutely.
 People realizing the power of prayer. That sort of thing.
 
 [01:33:10] Sylvia Browne:  
-And see, you know, you asked me a question earlier. Why, at this point of your life, I guess more than anything, I wanted to show people that all that we've talked about is possible. Also, that there is another side. Also, that God is all love, all goodness, all caring, all perfection. See, I never have understood logically. Let's not even go on faith. Logically, how do we all say God is omnipotent, perfect, all loving, all knowing, and yet God's mean, hateful, nasty? See, something logically begins to break down there. I mean, we've either got to have one or the other.
+Yes. And see, you know, you asked me a question earlier. Why, at this point of your life, I guess more than anything, I wanted to show people that all that we've talked about is possible. Also, that there is another side. Also, that God is all love, all goodness, all caring, all perfection. See, I never have understood logically. Let's not even go on faith. Logically, how do we all say God is omnipotent, perfect, all loving, all knowing, and yet God's mean, hateful, nasty? See, something logically begins to break down there. I mean, we've either got to have one or the other.
 
 [01:33:50] Art Bell:  
 Well, one of the ways that it breaks down is when a father sees his young daughter get hit and killed by a car, or something of that magnitude. It's almost impossible to understand how that man would feel if he were a godly person. He might be awfully tempted to say, "God, where were you?"

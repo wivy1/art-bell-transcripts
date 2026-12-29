@@ -869,7 +869,13 @@ Yes.
 Zeta 1 and Zeta 2 Reticuli, two stars 39 light years away, are 1 billion years older than the sun.
 
 [01:24:10] Art Bell:  
-Well, one might even suggest that that 100 years is magnificently short, actually, for the amount of progress technically that we've made. In fact, suspicious, even suspiciously short.
+Well, one might even suggest that that 100 years is magnificently short, actually, for the amount of progress technically that we've made. In fact, suspicious,
+
+[01:24:19] Stanton Friedman:  
+Oh, it is!
+
+[01:24:19] Art Bell:  
+Even suspiciously short.
 
 [01:24:22] Stanton Friedman:  
 Let's. I would agree. Let's agree on that. But the question is, where will we be 100 years from now? And you know, we blast out radio signals. We were for a long time. Now it goes up to a satellite and comes back to Earth, doesn't it?

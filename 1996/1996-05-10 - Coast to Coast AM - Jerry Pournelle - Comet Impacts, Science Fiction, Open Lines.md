@@ -353,7 +353,7 @@ No, I've not heard of that.
 Now in our country, yes, very, very strange.
 
 [00:35:07] Jerry Pournelle:  
-It's an animal?
+It's an animal, or-
 
 [00:35:08] Art Bell:  
 It is some type of animal. Yes.

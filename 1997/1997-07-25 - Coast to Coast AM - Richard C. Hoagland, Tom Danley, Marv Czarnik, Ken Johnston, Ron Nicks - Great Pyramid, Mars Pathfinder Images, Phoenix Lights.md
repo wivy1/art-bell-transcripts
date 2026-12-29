@@ -1646,13 +1646,19 @@ That's right. Now the at first glance you might say, well, okay, then how come t
 Yes.
 
 [02:02:34] Ron Nicks:  
-Now, if you take if you follow that and say, well, okay, maybe that's a possibility. Let's look at the right side of the left peak. Right. Right.
+Now, if you take if you follow that and say, well, okay, maybe that's a possibility. Let's look at the right side of the left peak.
+
+[02:02:41] Art Bell:  
+Right.
+
+[02:02:41] Ron Nicks:  
+Right?
 
 [02:02:42] Art Bell:  
 Correct.
 
 [02:02:42] Ron Nicks:  
-If you come down, there is indeed a break and slope there.
+If you come down, there is indeed a break in slope there, too.
 
 [02:02:45] Art Bell:  
 Yes, there is.

@@ -688,10 +688,16 @@ Yes. Yes. Yes, but couldn't they? I mean, at some point, the human made a leap. 
 Right, or they may have already. I think that really, Carleton Coon once said that who are we to say that the Yeti is not as bright as we are? Because if they're close to water, they don't work. They don't, you know, pay taxes, and they just get to live a life. Not to say that they're not brighter than us. He was being somewhat facetious.
 
 [00:47:34] Art Bell:  
-Well, they don't have TV or the internet or a heater in their little
+Well, they don't have TV or the internet or a heater in their little-
 
 [00:47:38] Loren Coleman:  
-Right, right, but maybe the right. So it's all depends on what your definition of pleasure and comfort is. But I mean, I understand what you're saying. If mankind kills themselves, though, they'll probably kill these things before they can evolve to any kind of intelligent being.
+Right, right, but maybe they-
+
+[00:47:39] Art Bell:  
+Nest.
+
+[00:47:40] Loren Coleman:  
+Right. So it all depends on what your definition of pleasure and comfort is. But I mean, I understand what you're saying. If mankind kills themselves, though, they'll probably kill these things before they can evolve to any kind of intelligent being.
 
 [00:48:00] Art Bell:  
 But it is possible that one day one animal, a dolphin, perhaps a monkey and ape, something or another, will take the leap. I'm going back to Planet of the Apes, and suddenly, a talk, or begin to communicate in a rational way with humans.
@@ -718,7 +724,13 @@ Well, no, it is. I mean, we're very egocentric.
 Yeah, but a scientist Dale Russell, who studied dinosaurs up in Canada, felt that you know just through a slip of nature that we could have had bipedal, very brainy reptiles, you know, walking around among us.
 
 [00:49:15] Art Bell:  
-Well, so I would say then there is some something good about the way nature has done its work because I wouldn't want that. Okay. So anyway, all of this combined. Oh, and then there's another. What about this famous monster in Lake-
+Well, so I would say then there is some something good about the way nature has done its work because I wouldn't want that.
+
+[00:49:24] Loren Coleman:  
+Okay.
+
+[00:49:25] Art Bell:  
+So anyway, all of this combined. Oh, and then there's another. What about this famous monster in Lake-
 
 [00:49:35] Loren Coleman:  
 Loch Ness monster or the Lake Champlain or
@@ -1231,8 +1243,8 @@ Well, I think there's been construction of new of you know concepts by taking wo
 [01:21:15] Art Bell:  
 Well, as he pointed out, they have never yet discussed the terms of their imprisonment.
 
-[01:21:21] Loren Coleman:  
-Right. But there have been great apes that seem to paint pictures of the places that they came from.
+[01:21:19] Loren Coleman:  
+Right. Right. But there have been great apes that seem to paint pictures of the places that they came from.
 
 [01:21:30] Art Bell:  
 That is true.

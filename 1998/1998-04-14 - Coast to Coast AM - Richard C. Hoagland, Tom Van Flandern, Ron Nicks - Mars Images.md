@@ -53,7 +53,13 @@ The first realization after looking at the raw images was that something had to 
 Right.
 
 [00:10:09] Tom Van Flandern:  
-Well, it didn't take too much work to begin to match up one for one, and then we came to realize that contrary to what we've realized that in this new image that we were looking from far, that once we got the perspective right, we saw that we could not see significantly over the nose bridge at all. We were only looking at the west side, more or less in profile of what was the face that was visible in the original images. Aha! More than that, in the original images, the sun was also, and only the east side, the side we couldn't see, was in bright sunlight. The side we could see was entirely. Been before, and certainly eliminated the trick of light and shadow effect. If everything significant that we can see is in shadow, so we had to, and we had to allow for the fact that there was considerable projection distortion this time that wasn't there before, just because of our low viewing angle.
+Well, it didn't take too much work to begin to match up one for one, and then we came to realize that contrary to what we've realized that in this new image that we were looking from far, that once we got the perspective right, we saw that we could not see significantly over the nose bridge at all. We were only looking at the west side, more or less in profile of what was the face that was visible in the original images.
+
+[00:10:42] Art Bell:  
+Aha!
+
+[00:10:43] Tom Van Flandern:  
+More than that, in the original images, the sun was also, and only the east side, the side we couldn't see, was in bright sunlight. The side we could see was entirely. Been before, and certainly eliminated the trick of light and shadow effect. If everything significant that we can see is in shadow, so we had to, and we had to allow for the fact that there was considerable projection distortion this time that wasn't there before, just because of our low viewing angle.
 
 [00:11:22] Art Bell:  
 Well, additionally, I believe that Dr. Malin, the cloudy conditions at the moment of the photograph, he admitted to that somewhere down line. Is that correct, Doctor?

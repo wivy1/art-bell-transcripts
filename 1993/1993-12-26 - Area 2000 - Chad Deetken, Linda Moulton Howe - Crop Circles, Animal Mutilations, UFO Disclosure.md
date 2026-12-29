@@ -314,7 +314,7 @@ I don't know if he's gotten to that point in his lab. This report just came out 
 Now I know people have asked me, how do you know it's not coming from a satellite? That this is a Star Wars technology, sort of a laser beam coming down and curving, playing this energy to a field to make them powder.
 
 [00:48:58] Art Bell:  
-Well, that'd be a big spot. You wouldn't see.
+Well, that'd be a big story too, wouldn't it, Chad?
 
 [00:49:01] Chad Deetken:  
 Well, but it's now since it started before 1978. We have a few cases that go back into the '60s. It's unlikely that we had that sort of technology then, and we certainly don't have it even today, not that we know of. Also, the amount of energy required would kill, literally kill animals in the field, such as mice, hedgehogs, birds, insects, and things of that nature.
@@ -659,13 +659,19 @@ Apparently, yes. It is now in a decline, and we're seeing a decline in the numbe
 Yeah, that wouldn't make sense.
 
 [01:14:32] Chad Deetken:  
-Oh, no, it just doesn't tie in. We have looked literally at hundreds and hundreds of different explanations. We have people with PhDs in all different disciplines, including mathematics, music, you name it.
+Oh, no, it just doesn't tie in. We have looked literally at hundreds and hundreds of different explanations. We have people with PhDs in all different disciplines, including mathematics, music, you name it. We-
 
 [01:14:48] Art Bell:  
-We. That's enough to cause a scientist to drink or something.
+Yeah, that's enough to cause a scientist, drive him to drink or something.
 
 [01:14:51] Chad Deetken:  
-They will. Oh, it just becomes more and more tantalizing. It's more of a challenge all the time.
+They will.
+
+[01:14:53] Art Bell:  
+It's awful.
+
+[01:14:53] Chad Deetken:  
+Well, it just becomes more and more tantalizing. It's more of a challenge all the time.
 
 And I might add, that not only am I looking at the physical anomaly, the anomalous effects in the field itself, like in the stalks and the soil, etc., but also the strange effects that are noted on equipment that we've been using. And this is another category that isn't talked about very much.
 
@@ -894,6 +900,9 @@ Not possibly have been.
 
 Also, in Canada, we don't have any tram lines like they do in England. Sort of tractor marks. There's no way to get into the field without leaving a trail. You'd have to be dropped by helicopter.
 
+[01:31:49] Art Bell:  
+What a- well-
+
 [01:31:49] Chad Deetken:  
 No other way to get in there.
 
@@ -1093,17 +1102,20 @@ All right.
 [01:42:02] Chad Deetken:  
 It's area code 604.
 
-[01:42:05] Art Bell:  
+[01:42:05] Caller 8:  
 Okay.
 
 [01:42:06] Chad Deetken:  
-732. 0092. 0090.
+732. 0092.
+
+[01:42:09] Caller 8:  
+0090?
 
 [01:42:10] Art Bell:  
-0092.
+0092. Correct?
 
 [01:42:12] Chad Deetken:  
-Correct.
+Two.
 
 [01:42:13] Art Bell:  
 I'll read it again. Where is that, Chad?
@@ -1135,7 +1147,13 @@ I've been to Stonehenge several times, and all around Stonehenge are very low mo
 Well, the other they're not really crop circles, but the other things they were like just right on the ground and indentions in the ground, maybe eight inches deep and perfect circles, and just everything seemed very symmetrical. And they were just all over the countryside.
 
 [01:43:38] Chad Deetken:  
-That they have been ancient excavations or excavations for the stones, the large stones that they built Stonehenge with. In a crop circle, you don't get an indentation in the ground. There's no physical imprint whatsoever. It's only the crop that is bent, flattened to the ground, but the ground itself is physically untouched.
+Could they have been ancient excavations or excavations for the stones, the large stones that they built Stonehenge with?
+
+[01:43:47] Caller 8:  
+Mm-hmm.
+
+[01:43:49] Chad Deetken:  
+In a crop circle, you don't get an indentation in the ground. There's no physical imprint whatsoever. It's only the crop that is bent, flattened to the ground, but the ground itself is physically untouched.
 
 [01:44:02] Art Bell:  
 All right, thank you, caller. Chad, again, you know, if that kind of radiation was used or some sort of radiation, one would think that it would also affect the microorganisms that are normally found teeming in fertile earth, and would that not be another area of investigation?

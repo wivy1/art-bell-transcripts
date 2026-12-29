@@ -872,7 +872,13 @@ I understand. Here's my analogy, and here's why I think that we're into the wors
 Oh yeah, we're probably about the same age. I'm older than you.
 
 [01:10:48] Art Bell:  
-Well, those were the days of the piston-engine aircraft, and we, of course, would fly from the West Coast to Tokyo. And at some point, about halfway or slightly over halfway, with the amount of aviation fuel or gas they could carry, a little red light would come on in the cockpit, and they would say "Point of No Return." Now that was real serious, and it meant that if anything now goes wrong, you're not going back to California. You are going to Tokyo, or you're going in the water.
+Well, those were the days of the piston-engine aircraft, and we, of course, would fly from the West Coast to Tokyo.
+
+[01:10:56] Dolores Cannon:  
+Yeah.
+
+[01:10:56] Art Bell:  
+And at some point, about halfway or slightly over halfway, with the amount of aviation fuel or gas they could carry, a little red light would come on in the cockpit, and they would say "Point of No Return." Now that was real serious, and it meant that if anything now goes wrong, you're not going back to California. You are going to Tokyo, or you're going in the water.
 
 [01:11:18] Dolores Cannon:  
 Yeah, there's no way to go back.
@@ -1595,7 +1601,13 @@ Oh, I thought this was first-time caller line.
 No, it isn't.
 
 [01:45:43] Caller 10 (Alpheus):  
-Art, this is Alpheus. I am calling from Ohio, and I'd like to thank Dolores for identifying the Antichrist and the gentleman earlier for identifying himself as the Messiah. It's taken a great deal of strain off of me. Dolores, with all this prophecy and Art, you know, I listen to your shows and I enjoy them quite a bit. I wonder, just what's the point of a Messiah and an Antichrist if we're not going to make it anyhow? No, I mean we have all these.
+Art, this is Alpheus. I am calling from Ohio, and I'd like to thank Dolores for identifying the Antichrist and the gentleman earlier for identifying himself as the Messiah. It's taken a great deal of strain off of me.
+
+[01:46:00] Dolores Cannon:  
+Okay.
+
+[01:46:00] Caller 10 (Alpheus):  
+All right. Dolores, with all this prophecy and Art, you know, I listen to your shows and I enjoy them quite a bit. I wonder, just what's the point of a Messiah and an Antichrist if we're not going to make it anyhow? So, I mean we have all these-
 
 [01:46:18] Art Bell:  
 No, no, no. Nobody said we're not going to make it.

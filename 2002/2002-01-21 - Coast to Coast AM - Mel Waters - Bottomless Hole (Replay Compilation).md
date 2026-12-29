@@ -4293,7 +4293,13 @@ Then look what happened after I promoted years later that you were going to be o
 Yep.
 
 [02:44:24] Art Bell:  
-And you're gone for 12 days. Ah. You have to imagine there's a possibility of a relationship there.
+And you're gone for 12 days.
+
+[02:44:26] Mel Waters:  
+Mm-hmm.
+
+[02:44:27] Art Bell:  
+Ah. You have to imagine there's a possibility of a relationship there.
 
 [02:44:32] Mel Waters:  
 We could take the connection and we could put it on the back burner. But, you know, I've you know I'm a curious fellow. I mean any guy that runs 80,000 feet of line into a hole.

@@ -524,7 +524,19 @@ How?
 Well, starting with pointing, Doctor Malin, who is the principal investigator now on this mission, Mars Surveyor, whose duplicate camera, the one that flew on Satellite Seven, as one of your callers said earlier, on Mars Observer five years ago, disappeared. Doctor Malin's sole prerogative in terms of his contract is to take these pictures. Now he has been telling us for years the extraordinary difficulties because the spacecraft doesn't have a scan platform. The camera cannot literally be pointed. What they're going to have to do to get pictures in this very intensive targeting mode that they now suddenly decided upon is to literally roll the entire spacecraft and point it either left or right, so that as it flies down across the Cydonia region, which is a region as large as the Bay Area up near San Francisco, 25 miles in the long section and maybe 10 miles in the cross section, he will attempt to scan a swath a strip of images across features of interest. And the face, of course, is only one of the features in this region.
 
 [00:53:54] Art Bell:  
-It comes down precisely as I get my NOAA weather forecast pictures, which I posted up on the website. It comes down in a slow scan fashion, and as the spacecraft passes over, it's slowly painting the photograph.
+It comes down precisely as I get my NOAA weather forecast pictures,
+
+[00:53:59] Richard C. Hoagland:  
+Exactly.
+
+[00:53:59] Art Bell:  
+which I posted up on the website. It comes down in a slow scan fashion,
+
+[00:54:03] Richard C. Hoagland:  
+Yep.
+
+[00:54:04] Art Bell:  
+and as the spacecraft passes over, it's slowly painting the photograph.
 
 [00:54:09] Richard C. Hoagland:  
 Now, because this is a targeted set of observations, and there's nothing else really on his agenda, because this is a special activity that apparently your audience really forced them to the edge of the cliff on.
@@ -1424,13 +1436,25 @@ Well, you have to some degree rendered my next question inoperative. But a lot o
 No, it would prove nothing. If this is being done, this is not being done on a shoestring. All right, and remember, I have documented in major part on your show over years the torturous trail of real evidence versus fake evidence, beginning with Mars, extending to the moon, now looking at you know the symbology of landings of this inner brotherhood that somehow thinks it's connected to Egypt. All of this has to be viewed tonight as a backdrop to this extraordinary opportunity. But the honest folks outweigh the others. I keep coming back to that, and the fact that we've got a NASA tonight, at least titularly going through the motions of doing this by the book, is light years ahead of where we were a week ago. What I'm saying is, the honest folks listening to me tonight should pay very close attention and take this very seriously. Otherwise, a lot of doors and a lot of closets are going to be opened because there is a legal process now operative in this state whereby we can finally get to the truth.
 
 [02:22:30] Art Bell:  
-So you're actually threatening to take a portion.
+So you're actually threatening to take them to court-
 
-[02:22:35] Richard C. Hoagland:  
-It's not a threat. Well, it's simply redress of grievances from government. It's kind of very Jeffersonian.
+[02:22:34] Richard C. Hoagland:  
+Not a threat. It's not a threat.
+
+[02:22:36] Art Bell:  
+Well.
+
+[02:22:36] Richard C. Hoagland:  
+It's simply redress of grievances from government. It's kind of very Jeffersonian.
 
 [02:22:41] Art Bell:  
-William Jefferson Clinton, are you listening? Well, it's kind of like a threat. It's kind of like saying, "Give us bogus information, and we're going to convene a grand jury and try and indict you." Now, if I miss something there, tell me.
+Yeah.
+
+[02:22:41] Richard C. Hoagland:  
+William Jefferson Clinton, are you listening?
+
+[02:22:45] Art Bell:  
+Well, it's kind of like a threat. It's kind of like saying, "Give us bogus information, and we're going to convene a grand jury and try and indict you." Now, if I miss something there, tell me.
 
 [02:23:00] Richard C. Hoagland:  
 Well, ultimately, what is the recourse of citizens under the Constitution?

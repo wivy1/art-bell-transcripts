@@ -1147,13 +1147,25 @@ Well, I don't know if I feel that. I think that the people that are going to inv
 Yeah, that's true too. Especially when you got 30 million abortions a year.
 
 [01:40:43] Art Bell:  
-Well, you know what? The abortion question ultimately is in the hands of the Supreme Court, not the president. That's true.
+Well, you know what? The abortion question ultimately is in the hands of the Supreme Court, not the president.
 
 [01:40:51] Caller 13 (Brian):  
-That is true.
+That's true. That is true.
 
 [01:40:52] Art Bell:  
-It really is true. And the behavior of the people of this country, the druggies out there, the little soulless creatures that are running around killing. I don't know that that behavior is going to change under Bob Dole or Bill Clinton. I think it will continue. So I think the people of this country are the ones that are going to invite the Lord's wrath.
+It really is true. And the behavior of the people of this country,
+
+[01:40:57] Caller 13 (Brian):  
+Mm-hmm.
+
+[01:40:58] Art Bell:  
+The druggies out there,
+
+[01:40:59] Caller 13 (Brian):  
+Oh, yes.
+
+[01:41:00] Art Bell:  
+The little soulless creatures that are running around killing. I don't know that that behavior is going to change under Bob Dole or Bill Clinton. I think it will continue. So I think the people of this country are the ones that are going to invite the Lord's wrath.
 
 [01:41:15] Caller 13 (Brian):  
 You may be right. You may be right. Well, thank you for having me on, Art.

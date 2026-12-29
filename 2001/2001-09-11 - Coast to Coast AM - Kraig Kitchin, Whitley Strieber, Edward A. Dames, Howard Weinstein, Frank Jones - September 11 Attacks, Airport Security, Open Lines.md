@@ -825,7 +825,13 @@ Of course, our airport here, like all over the country, they're all closed.
 Yeah, ours open at noon tomorrow.
 
 [00:59:24] Art Bell:  
-Well, so they're saying. Yeah. I think we may not have heard the last word on that. They may open at noon, or they may not. They may not. It would be. I appreciate the calls. If listen, if I were to make a guess, I would say they probably will not open. But that's only my guess. I would think they would extend that. I don't think anybody wants major airliners in the air, crisscrossing the skies of the U.S. and Canada right now at all. But a final word on that, I suppose, will be forthcoming. East of the Rockies. You're on the air. Hello.
+Well, so they're saying.
+
+[00:59:26] Caller 11 (Matthew):  
+Yeah.
+
+[00:59:27] Art Bell:  
+I think we may not have heard the last word on that. They may open at noon, or they may not. They may not. It would be. I appreciate the calls. If listen, if I were to make a guess, I would say they probably will not open. But that's only my guess. I would think they would extend that. I don't think anybody wants major airliners in the air, crisscrossing the skies of the U.S. and Canada right now at all. But a final word on that, I suppose, will be forthcoming. East of the Rockies. You're on the air. Hello.
 
 [01:00:02] Caller 12 (Theo):  
 Hello, Art. How are you?
@@ -936,7 +942,13 @@ But I can tell you that no one is getting near New London, Connecticut. The boat
 Howard, the majority of the American people, about 55%, think that it's not over; that there's more coming.
 
 [01:10:39] Howard Weinstein:  
-I unfortunately have to agree. That I unfortunately have to agree. I may have been exposed to a little bit more information than some people, but what we're getting on CNN is pretty good. I've got CNN on mute in front of me. I've got you. I've got you on the AM muted, and then I brought down the old Zenith Trans-Oceanic, and I've been listening to the BBC and Kol Israel on shortwave. It's a it's amazing how I think we have forgotten the friends that we do have in the world and the way that they are responding to this.
+I unfortunately have to agree. That I unfortunately have to agree. I may have been exposed to a little bit more information than some people, but what we're getting on CNN is pretty good. I've got CNN on mute in front of me. I've got you.
+
+[01:11:00] Art Bell:  
+So do I.
+
+[01:11:01] Howard Weinstein:  
+I've got you on the AM muted, and then I brought down the old Zenith Trans-Oceanic, and I've been listening to the BBC and Kol Israel on shortwave. It's a it's amazing how I think we have forgotten the friends that we do have in the world and the way that they are responding to this.
 
 [01:11:25] Art Bell:  
 You know you have to wonder. You can see what's going on, and we're all immersed in the shock of what's has occurred and is occurring. But behind the scenes, at the highest government levels, I wonder what's really happening.

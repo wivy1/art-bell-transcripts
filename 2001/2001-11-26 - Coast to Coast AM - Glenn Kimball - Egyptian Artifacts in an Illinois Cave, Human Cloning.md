@@ -174,7 +174,7 @@ Registration information is right there.
 Where?
 
 [00:17:47] Art Bell:  
-Let's see. I'm on my own website. Here, here, here. To this info. Wait a minute here. I haven't even looked myself. So what do I know? Let's see under. I would think program, and then live streaming. Oh yeah, okay, live streaming audio, right?
+Let's see. I'm on my own website. Here, here, here. To this info. Wait a minute here. I haven't even looked myself. So what do I know? Let's see under. I would think under program, and then live streaming. Oh yeah, okay, live streaming audio, right?
 
 [00:18:05] Caller 2:  
 Right.
@@ -597,7 +597,19 @@ What do you mean?
 Well, if you look at, we're used to looking at other human beings, and some people are saying, well, if they don't have a soul, then they're really not people. They're basically just a farm for people in real need of organs to keep living. It would be hard to look at them. I don't know if it would or not, but to me, I guess someone having the same fingerprints as me would now. Would they have fingerprints?
 
 [00:41:14] Art Bell:  
-Well, look. Here's the easiest way for me to ask. I suppose. You're sick, sir. You have two lungs that, for whatever reason, cancer, whatever, are no longer going to be workable for you within, say, three months. You have three months to live. Yes. There's a clone available. Okay. It could give you its lungs. It doesn't really have a brain as you do. It would not have any say in whether or not you take its lungs. If you take its lungs, you live. If you don't, you die. Would you take those lungs?
+Well, look. Here's the easiest way for me to ask. I suppose. You're sick, sir. You have two lungs that, for whatever reason, cancer, whatever, are no longer going to be workable for you within, say, three months. You have three months to live.
+
+[00:41:30] Caller 8:  
+Yes.
+
+[00:41:30] Art Bell:  
+There's a clone available.
+
+[00:41:32] Caller 8:  
+Okay.
+
+[00:41:33] Art Bell:  
+It could give you its lungs. It doesn't really have a brain as you do. It would not have any say in whether or not you take its lungs. If you take its lungs, you live. If you don't, you die. Would you take those lungs?
 
 [00:41:48] Caller 8:  
 Yes, I would, and I'd be very thankful for the technology that brought it to me, and because thereby my whole family would be enriched by me being around a little longer.
@@ -2477,7 +2489,13 @@ Yes. And I don't know what to tell you except the people who went in there and c
 There was nothing down there that specifically immediately killed them.
 
 [02:10:09] Glenn Kimball:  
-No, of course not. But there is something. Is it? I don't know. It just blows my mind because it's atypical of this equipment, and no one's ever seen this anomaly.
+No, of course not. But there is something.
+
+[02:10:16] Art Bell:  
+Is it-
+
+[02:10:16] Glenn Kimball:  
+Art, I don't know. It just blows my mind because it's atypical of this equipment, and no one's ever seen this anomaly.
 
 [02:10:23] Art Bell:  
 Glenn, is it your impression that those who removed allegedly what you believe they removed got through the entire complex, or do you think that you may have mapped areas that they never got to? That's possible, isn't it?

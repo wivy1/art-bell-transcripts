@@ -2780,7 +2780,7 @@ Right.
 Because it sounds like the...
 
 [02:56:27] Art Bell:  
-The voices are what they are. Caller, thank you. The voices are what they are. And as I said, if you're skeptical,
+The voices are what they are. Caller, thank you. The voices are what they are. And as I said, if you're skeptical, my advice-
 
 [02:56:34] Jimmy Chunga:  
 Go try it. Yeah.

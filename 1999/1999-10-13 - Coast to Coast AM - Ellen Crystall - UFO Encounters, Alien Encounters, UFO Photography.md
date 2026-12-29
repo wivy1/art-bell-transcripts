@@ -861,7 +861,13 @@ The ships have been doing something, or the aliens. And I, the thing is, people 
 This is absolutely excellent. I've seen two UFOs and no alien. So I guess let's begin there. When you were in Hollywood, I mean, it's one thing to see a light in the sky. It's another to see a ship. But boy, it's a big jump to seeing an alien.
 
 [01:05:57] Ellen Crystall:  
-Right. Really. I don't make these comments lightly. I mean, something always gets lost in the translation. Where the skeptics say, "Oh God, you know, he's another delusional, whatever." But what I did, which I'm so glad I did, and I keep encouraging people to this day, when you see something, or you're going to go out into, you know, and look at night, take a camera, take a video. In 1971, I took my camera and I went up to a hill with this friend of mine because we wanted to see these things closer. And when we got up on the hill, the saucer came in, and I took a bunch of pictures. And we were up there two different nights, and I took pictures, and I still have the pictures.
+Right.
+
+[01:05:58] Art Bell:  
+Really big jump.
+
+[01:05:58] Ellen Crystall:  
+I don't make these comments lightly. I mean, something always gets lost in the translation. Where the skeptics say, "Oh God, you know, he's another delusional, whatever." But what I did, which I'm so glad I did, and I keep encouraging people to this day, when you see something, or you're going to go out into, you know, and look at night, take a camera, take a video. In 1971, I took my camera and I went up to a hill with this friend of mine because we wanted to see these things closer. And when we got up on the hill, the saucer came in, and I took a bunch of pictures. And we were up there two different nights, and I took pictures, and I still have the pictures.
 
 [01:06:41] Art Bell:  
 Where are the pictures? You've got them now.

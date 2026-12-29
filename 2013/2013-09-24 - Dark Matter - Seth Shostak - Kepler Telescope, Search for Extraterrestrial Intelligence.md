@@ -1782,7 +1782,19 @@ Do we know?
 I don't know that we know. It's hard to judge, you know, the actual size because you can't actually see it, you can't sort of see a little rock in space unless you have a spacecraft that's gone up there and taken a look at it. So I don't think that you can tell except indirectly by looking at you know how much of a tail it has and you know how luminous it is and stuff like that. So
 
 [03:01:48] Art Bell:  
-And that's going to depend on how much stuff melts, right? In other words, how much material. Yeah. Okay. Right. Right. And so once it starts heating, it's going to come close to the sun, right?
+And that's going to depend on how much stuff melts, right? In other words, how much ma-
+
+[03:01:52] Seth Shostak:  
+Yeah.
+
+[03:01:53] Art Bell:  
+Okay.
+
+[03:01:54] Seth Shostak:  
+Right. Right.
+
+[03:01:55] Art Bell:  
+And so once it starts heating, it's going to come close to the sun, right?
 
 [03:01:59] Seth Shostak:  
 It is. It's going to come. I mean, a lot closer than it is now. It's not going to you know. It's not going to skim it, but it's going to come closer. And you know, it may be that we'll well, for sure, we'll know more as it gets closer. But to actually know how big these things are is not entirely trivial because they're so small. You don't you never get a picture where you say, "Look at that rock, Bob." You know, it's obviously 400 yards wide. I mean, you know, to see something that size from a distance is quite hard. You really need a spacecraft to go out and get close to it.
@@ -1899,7 +1911,7 @@ Well, I'm trying. Okay, okay. To say physical evidence, it's got to be something
 Would a craft defying gravity convince you?
 
 [03:11:07] Seth Shostak:  
-Well, if you had indeed good physical evidence, I mean, not the kind of photos I see every day, but if you had, you know,
+Yeah, yeah. Well, if you had indeed good physical evidence, I mean, not the kind of photos I see every day, but if you had, you know,
 
 [03:11:13] Art Bell:  
 No, Seth, I'm talking about your own eyes, buddy.

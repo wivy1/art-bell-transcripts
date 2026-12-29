@@ -761,7 +761,13 @@ And I well I continued driving, and once more again I looked up in the skies sho
 What the hell, Bosco? Sounds like an invasion of Dallas.
 
 [00:27:59] Caller 9 (Bosco):  
-Well, I hope not. I don't know what it is, though. But I have very strong scientific beliefs. I'm a Christian, though, but I have some very strong scientific beliefs. Right. And the basic tool for human for scientific investigation has to do with our senses: your eyes, your sense of smell, taste, you know. So I observed that object, and so I took out my cellphone and called 911.
+Well, I hope not. I don't know what it is, though. But I have very strong scientific beliefs. I'm a Christian, though, but I have some very strong scientific beliefs.
+
+[00:28:11] Art Bell:  
+Right.
+
+[00:28:12] Caller 9 (Bosco):  
+And the basic tool for human for scientific investigation has to do with our senses: your eyes, your sense of smell, taste, you know. So I observed that object, and so I took out my cellphone and called 911.
 
 [00:28:27] Art Bell:  
 And what did they say?

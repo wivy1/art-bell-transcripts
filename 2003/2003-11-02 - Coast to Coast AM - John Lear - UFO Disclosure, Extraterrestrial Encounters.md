@@ -446,10 +446,22 @@ All right. Well, like a year ago, John, he suddenly came up with these photograp
 Which ones are we talking about?
 
 [00:56:25] Art Bell:  
-They're fairly within the year. Recent pictures that were imaged kind of just below the ground. You know, with some of the yeah,
+They're fairly within the year. Recent pictures that were imaged kind of just below the ground. You know, with some of the ground-
 
 [00:56:33] John Lear:  
-Yeah, sure, yeah. There's ones that are above ground that that are equally fascinating. They are. You know, we run into the same thing with Richard as we run in with UFO people. As everyone believes their own research, but when they hear another story, oh, that guy's full of BS. And so you kind of have to do your own as you research this. Now, the last thing I came across is have you seen the city at Titania?
+Yeah, yeah, sure, yeah.
+
+[00:56:35] Art Bell:  
+My God, they look-
+
+[00:56:35] John Lear:  
+There's ones that are above ground that that are equally fascinating.
+
+[00:56:39] Art Bell:  
+They are.
+
+[00:56:39] John Lear:  
+You know, we run into the same thing with Richard as we run in with UFO people. As everyone believes their own research, but when they hear another story, oh, that guy's full of BS. And so you kind of have to do your own as you research this. Now, the last thing I came across is have you seen the city at Titania?
 
 [00:57:01] Art Bell:  
 Yes.
@@ -887,7 +899,7 @@ Well, you hit us with 9/11. That surprised me, but I mean, surely, in other word
 Well, refresh my memory.
 
 [01:50:07] Art Bell:  
-Huh. Well, let's see. You're going gonna test me. I do remember there were brick walls, and now you're calling me to test. What were they? Well, I don't know if I ever asked you about what people are calling chemtrails, but since you're a commercial pilot, that'd be a cool question.
+Huh. Well, let's see. Now you're gonna test me. I do remember there were brick walls, and now you're calling me to task. What were they? Well, I don't know if I ever asked you about what people are calling chemtrails, but since you're a commercial pilot, that'd be a cool question.
 
 [01:50:30] John Lear:  
 You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why it was there, and I didn't hear a thing after that. Now-
@@ -998,7 +1010,7 @@ No, it's not worth fighting. I don't know whether I'd go as far as to say legali
 Are you going to do any more flying, John?
 
 [02:02:09] John Lear:  
-I may do a little. I you know contract out to carry L-1011s here and there, but at sixty, you know, you're limited to what you can do. You can't fly for the airlines anymore. It's mandatory retirement, and the airline that I worked for, Kitty Hawk International, went bankrupt in May of 2000. So essentially, I've been out of work since then. It was 2 years until I turned 60. I had one more fling, and I say fling because it was fun. I flew an L-1011 for a Cambodian company that had a contract with Air India to take the hajjis from all over India to Saudi Arabia for the Hajj in 2001, and it was fun. I had a great crew. They were great runs. They were you know six to eight hours. We had good hotels. There was you know little or no paperwork, and it was fun. I enjoyed it. It was the last thing that I had.
+I may do a little. I you know contract out to carry L-1011s here and there, but at sixty, you know, you're limited to what you can do. You can't fly for the airlines anymore. It's mandatory retirement, and the airline that I worked for, Kitty Hawk International, went bankrupt in May of 2000. So essentially, I've been out of work since then. It was 2 years until I turned 60. I had one more fling, and I say fling because it was fun. I flew an L-1011 for a Cambodian company that had a contract with Air India to take the hajjis from all over India to Saudi Arabia for the Hajj in 2001, and it was fun. I had a great crew. They were great runs. They were you know six to eight hours. We had good hotels. There was you know little or no paperwork, and it was fun. I enjoyed it. It was the last fling that I had.
 
 [02:03:07] Art Bell:  
 Do you really miss it now?
@@ -1058,7 +1070,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 And a very unusual opportunity for you to ask John Lear a question. A very rare opportunity. Those are the phone numbers. In a moment, we'll begin.
 
 [02:10:12] Art Bell:  
-Listen, you know, I understand. It seems incredibly counterintuitive that somebody like myself would do a program like this about this subject, digging for this information, concentrating and boring in on this incredible topic, wanting to know the story, wanting to know the facts, wanting to know the truth, and yet when I'm read a litany of the truth, and then here are what do you want to do? Do you want to release this or not? I end up saying no. I understand. That seems very, very, very counterintuitive, but it's my honest response. And well, I'm telling you, if you doubt, I would go back, you folks, and listen to the briefing that John gave me, and put yourself in the seat, listen to all that information, and then really, really tell me, tell John, send me an email. I don't care. Would you really release that information, understanding what it would do? Put yourself in the position, and then answer the question. Maybe it's counterintuitive. I don't know. All right, John. People want to talk to you. Ask some questions. Would that be all right?
+Listen, you know, I understand. It seems incredibly counterintuitive that somebody like myself would do a program like this about this subject, digging for this information, concentrating and boring in on this incredible topic, wanting to know the story, wanting to know the facts, wanting to know the truth, and yet when I'm read a litany of the truth, and then here, Art, what do you want to do? Do you want to release this or not? I end up saying no. I understand. That seems very, very, very counterintuitive, but it's my honest response. And well, I'm telling you, if you doubt, I would go back, you folks, and listen to the briefing that John gave me, and put yourself in the seat, listen to all that information, and then really, really tell me, tell John, send me an email. I don't care. Would you really release that information, understanding what it would do? Put yourself in the position, and then answer the question. Maybe it's counterintuitive. I don't know. All right, John. People want to talk to you. Ask some questions. Would that be all right?
 
 [02:11:20] John Lear:  
 Yeah, it'd be interesting.
@@ -1358,10 +1370,10 @@ Absolutely.
 All right. That makes my life perfect. Thanks. I was I love that.
 
 [02:25:54] Art Bell:  
-Well, I hope the current vessel occupancy is well for you, sir.
+Well, I hope the current vessel occupancy is well for you, sir. Thank you.
 
 [02:25:57] Caller 7 (Mike):  
-Thank you, Art. Thank you very much.
+And Art, Thank you very much.
 
 [02:25:59] Art Bell:  
 Yeah. Take care. All right. West of the Rockies, you're on the air with John Lear. Hello.
@@ -1517,7 +1529,13 @@ And so you then think that all these acts, these ships, and these creatures, and
 That is correct.
 
 [02:35:44] Art Bell:  
-That is correct. Okay. Well, there you go, John. So he I don't know whether he knows it or not, but he's making our case. I say our case because you and I do agree on disclosure. And I think that does make our case. I mean, there he is. There's the caller. Yeah. This is all the act of the devil, and I've you know I've joked in the past, John, if a saucer landed and the ramp came down, and a little green guy started walking down the ramp, that caller and his brethren would fill that little green guy full of so much lead he'd never get to the bottom of the ramp.
+That is correct. Okay. Well, there you go, John. So he I don't know whether he knows it or not, but he's making our case. I say our case because you and I do agree on disclosure. And I think that does make our case. I mean, there he is. There's the caller.
+
+[02:36:05] John Lear:  
+Yeah.
+
+[02:36:07] Art Bell:  
+This is all the act of the devil, and I've you know I've joked in the past, John, if a saucer landed and the ramp came down, and a little green guy started walking down the ramp, that caller and his brethren would fill that little green guy full of so much lead he'd never get to the bottom of the ramp.
 
 [02:36:26] John Lear:  
 Yeah.

@@ -952,7 +952,13 @@ Yeah, we don't know. This one, we don't, we really don't know. And anyway, it's 
 Please.
 
 [01:57:32] Ed Dames:  
-I like you are very interested in UFOs and the idea of extraterrestrials. Sure. Swann and I go way back in terms of this arena. You know, long, long before there was a PSI TECH, you know, Swann, and Ed Dames were looking at the UFO problem. Well, lately, what I've decided to do was to look at the idea of extraterrestrial intelligence artifacts on planet Earth, because artifacts don't move around like things in the sky. You can go to them, and it would be a reasonable person would say that wasn't made here, and then maybe deduce some things about intelligence that left it behind, right?
+I like you are very interested in UFOs and the idea of extraterrestrials.
+
+[01:57:38] Art Bell:  
+Sure.
+
+[01:57:38] Ed Dames:  
+Ingo Swann and I go way back in terms of this arena. You know, long, long before there was a PSI TECH, you know, Swann, and Ed Dames were looking at the UFO problem. Well, lately, what I've decided to do was to look at the idea of extraterrestrial intelligence artifacts on planet Earth, because artifacts don't move around like things in the sky. You can go to them, and it would be a reasonable person would say that wasn't made here, and then maybe deduce some things about intelligence that left it behind, right?
 
 [01:58:22] Art Bell:  
 Reasonable, yes.
@@ -1276,7 +1282,13 @@ Ah. I don't know, but I think that that is a good question, and it would be. It 
 I'm told Ed that we have a substance called magnetite.
 
 [02:20:48] Ed Dames:  
-Yeah, yeah, that's true. In the back of our necks.
+Yeah, yeah, that's true.
+
+[02:20:50] Art Bell:  
+In our-
+
+[02:20:50] Ed Dames:  
+In the back of our necks.
 
 [02:20:52] Art Bell:  
 Yeah, uh huh, and that would be perhaps affected by a gigantic blast from the sun. One could imagine.

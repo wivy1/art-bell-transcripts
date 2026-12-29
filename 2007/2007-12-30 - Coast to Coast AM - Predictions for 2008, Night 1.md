@@ -70,7 +70,19 @@ Yeah, except that it's 30 or 40 miles an hour of wind too.
 I know, I know, it's terrible.
 
 [00:11:20] Art Bell:  
-All right, so tornadoes in the Midwest. Got it. Everybody, get to your basements. All right, that's a perfectly reasonable, a kind of prediction to be making, in my opinion, and very likely to come true with global warming. And that's exactly the kind of thing I'm talking about. Instead of predicting California falling into the ocean or a nine point earthquake somewhere, while these things might happen, they're pretty unlikely. So try and come up, you know, with something that your mind tells you really will happen. On the other hand, if you come with the nine pointers or California going into the ocean I'll not turn you away. East of the Rockies. You are on the air. Hello.
+Or fifty or sixty.
+
+[00:11:20] Caller 1:  
+All right, so tornadoes in the Midwest.
+
+[00:11:22] Art Bell:  
+Got it.
+
+[00:11:22] Caller 1:  
+Everybody, get, get to your basements.
+
+[00:11:24] Art Bell:  
+All right, that's a perfectly reasonable, perfectly reasonable, a kind of prediction to be making, in my opinion, and very likely to come true with global warming. And that's exactly the kind of thing I'm talking about. Instead of predicting California falling into the ocean or a nine point earthquake somewhere, while these things might happen, they're pretty unlikely. So try and come up, you know, with something that your mind tells you really will happen. On the other hand, if you come with the nine pointers or California going into the ocean I'll not turn you away. East of the Rockies. You are on the air. Hello.
 
 [00:12:06] Caller 2 (Bob):  
 Hello, Art Bell.
@@ -2632,7 +2644,7 @@ Yes, it's coming.
 That would be nice.
 
 [02:11:27] Caller 49 (John):  
-Well, the problem is, is that it's going to cause such, you know, people aren't aware of the generational effect that these wars have had with the people of the Middle East. I mean, we get tidbits of it through the news, but I don't think anybody really is paying attention in North America the way they should. Hence the dire straits. I guess so. My prediction is, is that yeah, the Middle East peace talks, for all intents purposes, will be successful by the end of 2008. The problem is that I think it's going to cause so much internal upheaval that we're going to see probably the largest international military force moving forward to the Middle East to try and calm the waters and keep anything else from happening that could even lead us to a nuclear exchange around the world.
+Well, the problem is, is that it's going to cause such, you know, people aren't aware of the generational effect that these wars have had with the people of the Middle East. I mean, we get tidbits of it through the news, but I don't think anybody really is paying attention in North America the way they should. Hence the dire straits. I guess so. My prediction is, is that yeah, the Middle East peace talks, for all intents and purposes, will be successful by the end of 2008. The problem is that I think it's going to cause so much internal upheaval that we're going to see probably the largest international military force moving forward to the Middle East to try and calm the waters and keep anything else from happening that could even lead us to a nuclear exchange around the world.
 
 [02:12:18] Art Bell:  
 So, in other words, it'll get bad, and then it'll get better.
@@ -2757,7 +2769,13 @@ Hi.
 Hi, actually, I wanted to make my prediction for 2008 would be that the actually that the Cubs will make it to the World Series this year.
 
 [02:19:02] Art Bell:  
-Cubs make World Series, okay. Yeah. And now I want to make sure that this is really a prediction and not a hope.
+Cubs make World Series, okay.
+
+[02:19:05] Caller 53:  
+Yeah.
+
+[02:19:06] Art Bell:  
+And now I want to make sure that this is really a prediction and not a hope.
 
 [02:19:12] Caller 53:  
 Well, it's kind of a hope, but it's actually a prediction because I it's around the you know the 100th anniversary of 100-year anniversary of them playing or winning the World Series.
@@ -3027,7 +3045,13 @@ Hi, Keith.
 Hello. I don't know if you remember me last year telling me, telling you my streak of 8 for 8 correct predictions in your show. And they're not all, you know, your average ones. Hurricanes predicted to have murdered actress, disease, race wars. I have to say, I hit a grand slam last year, number eighty-four.
 
 [02:31:16] Art Bell:  
-Let me look. I haven't, of course, yet come upon number 84, but let me see. 84 was another wrestling fatality. Oh my God! Yeah, you did. That's a big ding, ding, ding, ding. Of course.
+Let me look. I haven't, of course, yet come upon number 84, but let me see. 84 was another wrestling fatality. Oh my God!
+
+[02:31:26] Caller 59 (Keith):  
+Yeah.
+
+[02:31:27] Art Bell:  
+Yeah, you did. That's a big ding, ding, ding, ding. Of course.
 
 [02:31:30] Caller 59 (Keith):  
 And two so many levels. I mean, not only was you know a tragedy on his part and his family, but it also started the controversy of steroids.

@@ -1288,7 +1288,19 @@ I think it's this year, and you know, people say, "Oh no, it's over the Kashmir 
 I know you've been saying this for years now. And why do the Chinese have a lot to gain? You would think the disruption of their own region would be something they'd want to prevent.
 
 [01:10:08] Edward A. Dames:  
-It they it won't be disrupted. What will happen is you'll probably have the use of one weapon. We'll go. We'll have a ground war. A start of a ground war in Korea. I think the scenario that I see is that the North Koreans will pop a nuclear weapon near the DMZ, which is far enough away from mainland China so that it won't be too damaging to mainland China, but extremely damaging to the Korean Peninsula, militarily effective, because it is a peninsula. And so our response, of course, would be the desire to use nuclear weapons in response, but we won't, because if you look at the proximity of North Korea to China, there is no way the Chinese would allow us to use a nuclear weapon.
+It they it won't be disrupted. What will happen is you'll probably have the use of one weapon. We'll go. We'll have a ground war. A start of a ground war in Korea. I think the scenario that I see is that the North Koreans will pop a nuclear weapon near the DMZ, which is far enough away from mainland China so that it won't be too damaging to mainland China,
+
+[01:10:33] Art Bell:  
+Mm-hmm.
+
+[01:10:33] Edward A. Dames:  
+But extremely damaging to the Korean Peninsula. Militarily effective.
+
+[01:10:37] Art Bell:  
+Mm-hmm.
+
+[01:10:37] Edward A. Dames:  
+Because it is a peninsula. And so our response, of course, would be the desire to use nuclear weapons in response, but we won't, because if you look at the proximity of North Korea to China, there is no way the Chinese would allow us to use a nuclear weapon.
 
 [01:10:54] Art Bell:  
 That's a good point.

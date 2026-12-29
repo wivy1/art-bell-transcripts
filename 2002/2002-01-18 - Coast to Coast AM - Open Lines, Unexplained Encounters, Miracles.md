@@ -439,7 +439,13 @@ Well, not
 At gas stations.
 
 [00:45:56] Art Bell:  
-At gas stations. You can't smoke at gas stations. I know. I know, but that's perhaps not as stupid as requiring the sick people to go all the way to the back of a, you know, any store to get to the pharmacy part. While you can buy the cigarettes right there at the counter.
+At gas stations. Yeah, you know-
+
+[00:45:58] Caller 8:  
+You can't smoke at gas stations.
+
+[00:45:59] Art Bell:  
+I know. I know, but that's perhaps not as stupid as requiring the sick people to go all the way to the back of a, you know, any store to get to the pharmacy part. While you can buy the cigarettes right there at the counter.
 
 [00:46:15] Caller 8:  
 And another one.
@@ -661,7 +667,13 @@ Yes. Yeah. Well, he is free to do what he feels like.
 That's right. That's right. That's right.
 
 [00:59:21] Caller 12 (Paul):  
-And so then I had a couple of other people I was trying to help, and so I did not at the moment I made a kind of a mental note look for the guy in a few minutes, you know. Yeah. Sure. Well, then I had some other people that I was helping, and I got them over to the high school.
+And so then I had a couple of other people I was trying to help, and so I did not at the moment I made a kind of a mental note look for the guy in a few minutes, you know.
+
+[00:59:33] Art Bell:  
+Yeah, sure.
+
+[00:59:35] Caller 12 (Paul):  
+Well, then I had some other people that I was helping, and I got them over to the high school.
 
 [00:59:40] Art Bell:  
 Right.
@@ -739,10 +751,22 @@ On my first-time caller line, you are on the air. Hello.
 Hi, Art. You're asking about miracles.
 
 [01:03:34] Art Bell:  
-Ah, yes, yes, yes. If you had the ability to perform one miracle, one miracle, any miracle.
+Ah, yes, yes, yes. If you had the ability to perform one miracle-
+
+[01:03:40] Caller 13:  
+One miracle.
+
+[01:03:40] Art Bell:  
+Any miracle, what would-
 
 [01:03:41] Caller 13:  
-Okay. Here it goes. Yep. We buried my dad yesterday. He was 85 years old. Ex-fireman had a heart attack, died before he knew what happened. And if I had a miracle, I'd let him live five extra days so that our thick Irish family could all tell him how much that he really meant to us, even though he probably knew it. But the Irish just don't seem to have a way to express that.
+Okay. Here it goes.
+
+[01:03:43] Art Bell:  
+Yep.
+
+[01:03:44] Caller 13:  
+We buried my dad yesterday. He was 85 years old. Ex-fireman had a heart attack, died before he knew what happened. And if I had a miracle, I'd let him live five extra days so that our thick Irish family could all tell him how much that he really meant to us, even though he probably knew it. But the Irish just don't seem to have a way to express that.
 
 [01:04:02] Art Bell:  
 Well, you know, I was going to say that he probably knew it anyway. I'm sorry for your loss.
