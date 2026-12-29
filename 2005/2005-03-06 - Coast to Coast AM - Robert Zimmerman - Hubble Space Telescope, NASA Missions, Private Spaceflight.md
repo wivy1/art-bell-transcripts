@@ -1370,7 +1370,7 @@ And you might. That's exactly right. And the adventure itself might do. You know
 Yes.
 
 [01:41:56] Robert Zimmerman:  
-High, you know, millions of extreme sports, which there's a go climb Everest. We don't try to restrict people from doing that. It's just equal situation. Why do people climb Everest? You know, pay thousands to be one of the people who stood at the top of Everest. Well, they do it for the experience, and that's the bottom line. It's the experience, and you know, if I could afford it, I would do it in a minute.
+High, you know, millions of extreme sports, which there's a- Go climb Everest. We don't try to restrict people from doing that. It's just equal, equal situation. Why do people climb Everest? You know, pay thousands to be one of the people who stood at the top of Everest. Well, they do it for the experience, and that's the bottom line. It's the experience, and you know, if I could afford it, I would do it in a minute.
 
 [01:42:19] Art Bell:  
 So you think there would be at say the $200,000 mark a sufficient market?
@@ -1391,7 +1391,7 @@ Wave as they go by.
 I mean, this is why it is happening. That's why there are companies investing millions right now to build these ships to do at least a suborbital flights. Now, suborbital flights could be significantly cheaper, and as a starting point, and in fact, there's no doubt about they could be significantly cheaper. So, as a starting point, you start to get that, you know, those suborbital planes can very easily be turned into transportation vehicles of highly sophisticated nature.
 
 [01:43:13] Art Bell:  
-That's right. One continent, one half of the world to the other half of the world in startling times. All right, I want to go back for a second. I don't know that I ever got sort of a final answer. I really want to know the status of Hubble. Is it about to die?
+That's right. One continent, one half of the world to the other half of the world in startling times. All right, I want to go back for a second. I don't know that I ever got sort of a final answer. I really want to know the status of Hubble. Is it about to die, or-
 
 [01:43:29] Robert Zimmerman:  
 No, no, no, no, no. As I was, as I said, with the gyros and batteries, we have until the end of '07 at least. So we have to get a servicing mission up there by '07 to keep it functioning. If they can't do that, what they'll do is they'll put it into various safe modes to reduce its failure. And NASA has an obligation by international treaty to prepare its deorbit, and that deorbit doesn't have to happen until 2012 or so. Its orbit is such; it's high enough up that there's no chance it's going to fall back to Earth till then. So we got a lot of time before it's going to fall back to Earth.
@@ -1757,7 +1757,25 @@ To say that the politics will never be there at all is silly and naive. Human so
 Well, you just know the Moonites are going to eventually do that. They're going to say those damn Earthlings-they don't know what we need. They don't. They're a far. They're a long ways away. You know. They just. We need to be free, and there's going to be a Moon revolt.
 
 [02:15:40] Robert Zimmerman:  
-You know, it's an interesting thing, Art. But in doing my research on Leaving Earth, we already see that pattern going on with the space stations that have been built, because there's a consistent pattern with every space station that the people on the ground do not understand what it's like to be in orbit, and they try to tell the people in orbit how to do things, and the people in orbit eventually tell them to go jump in a lake because they know better.
+You know, it's an interesting thing, Art. But in doing my research on Leaving Earth, we already see that pattern going on with the space stations that have been built, because there's a consistent pattern with every space station-
+
+[02:15:48] Art Bell:  
+There is.
+
+[02:15:48] Robert Zimmerman:  
+That the people on the ground do not understand what it's like-
+
+[02:15:51] Art Bell:  
+That's right.
+
+[02:15:52] Robert Zimmerman:  
+In orbit, and-
+
+[02:15:52] Art Bell:  
+That's right.
+
+[02:15:53] Robert Zimmerman:  
+And they try to tell the people in orbit how to do things, and the people in orbit eventually tell them to go jump in a lake because they know better.
 
 [02:16:01] Art Bell:  
 There has been a lot of that, hasn't there?
@@ -1925,7 +1943,13 @@ It's a condition that causes the bones to become significantly more dense than t
 Huh.
 
 [02:28:18] Robert Zimmerman:  
-Oh no, I'm not familiar with disease, but I will tell you this: the issue of weightlessness from a medical point of view on Earth is significantly important. This is one of the areas that they there's a direct tie-in between trying to solve the bone density loss problem in space with providing medical research to reduce the loss of bone density on Earth. Things like osteoporosis and also bed rest. Weightlessness is an exact analogy, almost an exact analogy to the symptoms of long-term bed rest on Earth, which causes some of the same problems and can actually kill people as they get older.
+Oh no, I'm not familiar with disease, but I will tell you this: the issue of weightlessness from a medical point of view on Earth is significantly important. This is one of the areas that they there's a direct tie-in between trying to solve the bone density loss problem in space with providing medical research to reduce the loss of bone density on Earth. Things like osteoporosis and also bed rest. Weightlessness is an exact analogy, almost an exact analogy to the symptoms of long-term bed rest on Earth, which causes some of the same problems and-
+
+[02:28:55] Art Bell:  
+Your muscles atrophy.
+
+[02:28:55] Robert Zimmerman:  
+Can actually kill people as they get older.
 
 [02:28:57] Art Bell:  
 Yeah, they atrophy. You atrophy.
@@ -2270,7 +2294,7 @@ I would no, we wouldn't use the moon to do that, not directly, to deflect an ast
 Let me throw.
 
 [02:46:59] Robert Zimmerman:  
-It makes it hard to push them away.
+Makes it hard to push them away, too.
 
 [02:47:00] Art Bell:  
 Let me throw a scenario at you, and let's see how you handle it.
@@ -2309,7 +2333,13 @@ We're dead.
 Difficult.
 
 [02:48:15] Art Bell:  
-Five years would be impossible. Impossible.
+Five years would be impossi-
+
+[02:48:16] Robert Zimmerman:  
+Challenging.
+
+[02:48:17] Art Bell:  
+Impossible?
 
 [02:48:18] Robert Zimmerman:  
 I didn't say that. It would be extremely challenging. But if survival's the thing, then the resources suddenly go way up. And five years, you know, once again, we did amazing things in the '60s when we put our mind to it. If we knew death was five years away,

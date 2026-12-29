@@ -455,19 +455,25 @@ To mine and do things like that.
 I wonder. So then, in some way, since we are so involved in this treaty, I assume that we are special to these races. Listen, we got a break coming up, so let's keep that in mind. It's a short break, two minutes, and we'll be right back. Hopefully, we are viewed as special, and that's why we were sort of protected in this treaty. Listen closely when you hear somebody like this. You cannot rule out the possibility that Scott is absolutely right. In which case, we've both got a lot to learn. KABC has got some big plans for Los Angeles tomorrow. Some of them involve this program. They're going to play this program, various picks of this program, but full shows from 9 in the morning until 9 at night. So Los Angeles is in for a real treat. See how that goes down with the turkey. I think it's pretty cool, actually, all the way around, pretty cool. So enjoy it tomorrow, LA. I almost wish I was there to hear it. Really, I do. So thank you, KABC, the Thanksgiving spectacular involving Midnight in the Desert, just incredible stuff. All right, glad I get to say that. Scott, welcome back. And again, you know, it seems as though Earth has some kind of special place in with all these different races. I mean, to be part of this treaty, I wonder what it said with respect to us-that we should be left alone, that there should not be direct contact, or that eventually there would be, or you know, any idea.
 
 [00:47:03] R. Scott Lemriel:  
-Oh yeah,
+Oh yeah.
 
 [00:47:03] Art Bell:  
-Okay. What
+Okay.
+
+[00:47:04] R. Scott Lemriel:  
+Oh yeah.
+
+[00:47:04] Art Bell:  
+What? What?
 
 [00:47:04] R. Scott Lemriel:  
 It was stipulated that there would be no direct contact with the indigenous people who originated on other worlds and were compelled to reincarnate here, unconscious, life after life, procreating, with certain genomes on their DNA shut down, like the one for longevity. You know the science, and you know the frequencies. The genomes and the DNA are just like switches. And if you shut down the telepathic function, we call it intuition, or if you shut down a photographic memory, people are going to be disabled considerably. Not less intelligent, just their higher functions they have a hard time accessing. So that's part of it. And if you know anything about tyrants, you think of Hitler. Then they're going to sign a treaty, and they're going to find every way to break that treaty, just short of going to all-out war. And they've been doing that for half a million years. It's all coming to a head.
 
 [00:48:00] Art Bell:  
-So how much of I so many questions. If you go back to the fact that we were seated here all that long ago, then the history that we think we do know is all wrong.
+So how much of I so many questions. If you go back to the fact that we were seeded here all that long ago, then the history that we think we do know is all wrong.
 
 [00:48:14] R. Scott Lemriel:  
-That's correct. How far back does most history you know of art go? 10,000 years, 12,000, maybe 15,000.
+That's correct. How far back does most history you know of, Art, go? 10,000 years, 12,000, maybe 15,000.
 
 [00:48:21] Art Bell:  
 It gets a little foggy even there. Yeah, most people have a hard time getting back. You know, a couple thousand plus years to Jesus, the time of Jesus, and then of course we've all seen movies with the Romans, and I suppose we've imagined cave people and so forth and so on. So that's all. At what point is it all a mess?
@@ -1544,13 +1550,19 @@ And then what? What happens?
 The capability.
 
 [01:56:33] Art Bell:  
-Let's say we who and who. Then what?
+Let's say we who and who and who. Then what?
 
 [01:56:38] R. Scott Lemriel:  
-The best way to go about exploring deliberately hidden truth for yourself, which is for your listeners and you and anyone else, to have their own direct experiences about what I talk about is the reason I'm on the show. All right. I want people to have their own direct experiences about what's revealed in that book.
+The best way to go about exploring deliberately hidden truth for yourself, which is for your listeners and you and anyone else, to have their own direct experiences about what I talk about is the reason I'm on the show.
+
+[01:56:52] Art Bell:  
+All right.
+
+[01:56:52] R. Scott Lemriel:  
+I want people to have their own direct experiences about what's revealed in that book.
 
 [01:56:56] Art Bell:  
-And they do this by hewing.
+And they do this by HU-ing.
 
 [01:56:58] R. Scott Lemriel:  
 Yes, and you can. Here's the other thing. There's a protection that comes with this, that each individual needs to experience for themselves. Taking my word for it is not what I want anybody to do, including the gentleman that just called. That I don't want. But I would like them to try this in the privacy and sanctity of their own home. Get comfortable somewhere. Take some deep breaths. And the first prerequisite is, imagine someone or something you love. It can be a person, place, or thing. But the vibration of love towards all life is really essential in that process. Because when you hear, you're going to be connecting into the greater life that is beyond this planet, that is benevolent.
@@ -1568,7 +1580,7 @@ And if you who away and nothing happens? In other words, that caller was asking 
 Yeah, well, it's hue, not who,
 
 [01:58:14] Art Bell:  
-HU.
+HU. HU.
 
 [01:58:15] R. Scott Lemriel:  
 HU, and it's this is something that beings work within higher dimensions and other worlds to keep clear to keep from ever acquiring anything subconscious. Remember, I mentioned earlier that a normal human being does not have a subconscious mind.
@@ -1946,10 +1958,19 @@ This guy really doesn't get it.
 He's almost you know preaching a religion, right? It's almost a religion. It's galaxy. It's
 
 [02:15:27] R. Scott Lemriel:  
-I just want to ask you: Do you want to debate this, or do you want me to share with you how to do it?
+I just want to ask you:
 
-[02:15:31] Art Bell:  
-No, I want you to show me. Yeah.
+[02:15:28] Art Bell:  
+Yes.
+
+[02:15:28] R. Scott Lemriel:  
+Do you want to debate this, or do you want me to share with you how to do it?
+
+[02:15:32] Caller 6 (Scott):  
+No, I want you to show me.
+
+[02:15:34] Art Bell:  
+Yeah.
 
 [02:15:35] R. Scott Lemriel:  
 Oh, you, okay. Then you're not open to finding this out for yourself, for your own experience.

@@ -193,7 +193,13 @@ Ah.
 I had to look that word up too. Well, you know.
 
 [00:26:38] Art Bell:  
-You had to look up telemetry. You mean that came to you in the vision, and you didn't know what it meant? Oh my God!
+You had to look up telemetry. You mean that came to you in the vision, and you didn't know what it meant?
+
+[00:26:41] Caller 2:  
+Yeah. Yes, I had to look up-
+
+[00:26:42] Art Bell:  
+Oh my God!
 
 [00:26:43] Caller 2:  
 Yeah, I have to look at things that I receive.
@@ -292,10 +298,10 @@ After the election of John Forbes Kerry, I don't have a timeline for you in eith
 Wow, that's a pretty, pretty dark scenario. So Kerry's elected, and then the Gateway Arch, St. Louis Arch, they topple at the same time.
 
 [00:32:11] Caller 4:  
-The Gateway Arch and the Sears Tower
+The Gateway Arch and the Sears Tower in Chicago.
 
 [00:32:13] Art Bell:  
-In Chicago. Yeah, thank you.
+Sears Tower. Yeah, thank you.
 
 [00:32:15] Caller 4:  
 Gateway's in St. Louis.
@@ -397,10 +403,22 @@ Well, doesn't count.
 Well, I've got some other things.
 
 [00:36:33] Art Bell:  
-I mean, it counts for you personally, but I mean here it can't count. Okay, sure.
+I mean, it counts for you personally, but I mean here it can't count.
+
+[00:36:36] Caller 6 (Bob):  
+Okay.
+
+[00:36:37] Art Bell:  
+Sure.
 
 [00:36:37] Caller 6 (Bob):  
-All right. What I see, well, I didn't see a vision or anything, but I was I kept praying and getting the scripture from the Lord for over a year about Damascus being destroyed. Really, I think there'll be a weapons of mass destruction exchange between Syria and Israel. I think a lot of those Saddam's weapons went into Syria, and they're going to launch them against Israel. Israel will retaliate. Both will be pretty much destroyed.
+All right. What I see, well, I didn't see a vision or anything, but I was I kept praying and getting the scripture from the Lord for over a year about Damascus being destroyed.
+
+[00:36:49] Art Bell:  
+Really?
+
+[00:36:49] Caller 6 (Bob):  
+I think there'll be a weapons of mass destruction exchange between Syria and Israel. I think a lot of those Saddam's weapons went into Syria, and they're going to launch them against Israel. Israel will retaliate. Both will be pretty much destroyed.
 
 [00:37:03] Art Bell:  
 If Israel was attacked with a nuclear device, aside from the obvious retaliation from Israel, what do you think we'd do?
@@ -2464,10 +2482,10 @@ I'm not understanding. You predicted this would happen, or what?
 Yeah, and I got no's from everybody, and then I called the area, and
 
 [02:16:05] Art Bell:  
-May 11th has already come and gone. I know that.
+May 11th has already come and gone, if you refer to this year.
 
-[02:16:08] Caller 33:  
-I'm leading up to where I'm going with this, sir. If you would just bear with me,
+[02:16:07] Caller 33:  
+I know that, and I'm- I'm leading up to where I'm going with this, sir. If you would just bear with me,
 
 [02:16:12] Art Bell:  
 I'm trying. I'm trying. So go ahead and get to it.

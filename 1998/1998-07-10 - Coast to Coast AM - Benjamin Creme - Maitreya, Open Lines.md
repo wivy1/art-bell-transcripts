@@ -796,8 +796,14 @@ Well, according to the Masters, we are beginning to do so. According to the mast
 [01:10:17] Art Bell:  
 Okay, is Maitreya- Maitreya is a now physical, mortal form being who lives in London. Was Maitreya born as an infant?
 
-[01:10:27] Benjamin Creme:  
-No, no. He is in a self-created body. Many of the masters appear in the self-created body, which is called the Mayavirupa, which literally means the body of illusions.
+[01:10:28] Benjamin Creme:  
+No.
+
+[01:10:29] Art Bell:  
+No.
+
+[01:10:29] Benjamin Creme:  
+He is in a self-created body. Many of the masters appear in the self-created body, which is called the Mayavirupa, which literally means the body of illusions.
 
 [01:10:39] Art Bell:  
 So, so in other words, Maitreya then appeared in adult form. Is that in adult form?

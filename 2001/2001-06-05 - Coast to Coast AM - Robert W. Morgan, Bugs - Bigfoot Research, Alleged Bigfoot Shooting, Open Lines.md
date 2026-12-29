@@ -97,7 +97,13 @@ Yes.
 I kind of enjoyed it.
 
 [00:27:28] Art Bell:  
-Oh yeah, it's a lot of fun. It is a lot of fun. Now, what I've noticed is that, in Europe and in even in Asia,
+Oh yeah, it's a lot of fun. It is a lot of fun. Now, what I've noticed is
+
+[00:27:33] Caller 2 (Mike):  
+Yes.
+
+[00:27:33] Art Bell:  
+that, in Europe and in even in Asia,
 
 [00:27:36] Caller 2 (Mike):  
 Yes,
@@ -418,10 +424,16 @@ Just one, from a gentleman that wanted to make sure I became a millionaire.
 That's right. He was going to see to it that if you send him some money, ultimately,
 
 [00:39:28] Caller 8:  
-right?
+Right.
 
 [00:39:28] Art Bell:  
-That he would then send you hundreds of millions of dollars. It just happens to be caught in some bank account in Nigeria, right?
+that he would then send you hundreds of millions of dollars.
+
+[00:39:31] Caller 8:  
+Right.
+
+[00:39:31] Art Bell:  
+It just happens to be caught in some bank account in Nigeria, right?
 
 [00:39:34] Caller 8:  
 Yes, sir. All I had to do was advance him $50,000, and he'd make me a millionaire over the weekend.
@@ -654,11 +666,14 @@ Two eyes.
 [00:53:19] Art Bell:  
 Two eyes.
 
-[00:53:19] Robert W. Morgan:  
-Two eyes. What color were they, Bugs? If you don't mind,
+[00:53:19] Bugs:  
+Two eyes.
+
+[00:53:20] Robert W. Morgan:  
+What color were they, Bugs, if you don't mind?
 
 [00:53:22] Bugs:  
-They were pure, furious red, the reddest eyes I've ever seen in my life.
+They were furious red, the reddest eyes I've ever seen in my life.
 
 [00:53:28] Robert W. Morgan:  
 Really?
@@ -1783,7 +1798,13 @@ Okay.
 Yeah.
 
 [01:50:40] Bugs:  
-Neither of these two. So what? The fifth picture. It's hard to tell. I can't see facial features or anything. And the sixth picture doesn't even look like nothing like what I saw.
+Neither of these two.
+
+[01:50:42] Robert W. Morgan:  
+So what-
+
+[01:50:43] Bugs:  
+The fifth picture. It's hard to tell. I can't see facial features or anything. And the sixth picture doesn't even look like nothing like what I saw.
 
 [01:50:53] Art Bell:  
 Okay. So it's number three all the way.
@@ -2413,7 +2434,7 @@ Big Sky.
 At Big Sky.
 
 [02:31:44] Robert W. Morgan:  
-A Big Sky at AOL dot com. RWM numeric four
+A Big Sky at AOL dot com. RWM numeric four Big Sky
 
 [02:31:49] Art Bell:  
 Big Sky
@@ -2974,7 +2995,25 @@ See. All right, Bugs. All right, fine, good. I'm happy, Bugs. Thank you, brother
 Okay.
 
 [02:50:42] Art Bell:  
-Take care. See you later. Bye. See you later. Bye. See you later. You, yeah, Robert, you stay there. All right.
+Take care.
+
+[02:50:43] Bugs:  
+I'll see you later. Bye-bye.
+
+[02:50:44] Robert W. Morgan:  
+Sleep well.
+
+[02:50:44] Art Bell:  
+See you later. Now you-
+
+[02:50:45] Robert W. Morgan:  
+Sleep well.
+
+[02:50:45] Art Bell:  
+Yeah, Robert, you stay there. All right?
+
+[02:50:47] Robert W. Morgan:  
+All right.
 
 [02:52:04] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

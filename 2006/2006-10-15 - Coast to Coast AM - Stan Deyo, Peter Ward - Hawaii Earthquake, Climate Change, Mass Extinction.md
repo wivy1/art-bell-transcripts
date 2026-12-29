@@ -69,7 +69,7 @@ Howdy.
 I felt the earthquake 12 hours ago. It was like a roll, and then a jolt, and then back to a roll. And a couple of minutes later, the power went out. And while I was on the phone trying to call the electric company, there was an aftershock, which is more like a roll about 15 seconds.
 
 [00:13:23] Art Bell:  
-How many aftershocks have you felt thus far? Was that the aftershock?
+How many aftershocks have you felt thus far? Was that the only one?
 
 [00:13:26] Caller 1 (Dave):  
 I've only felt the one aftershock. There was a much - There was another large aftershock around 10:30 Hawaii time, 1:30 p.m. Pacific Coast time. But other than that, most of the aftershocks have been felt mostly on the Big Island.
@@ -1403,10 +1403,22 @@ It's both. The Asarco smelter in Ruston. Whatever you do, never eat any fish aro
 First-time caller line, Carlton in Texas. You're on the air with Professor Ward.
 
 [02:36:18] Caller 23 (Carlton):  
-Hey, how are you guys doing? Love your show, Art, and I'm really interested in what Peter has to say. I have a question and a request. The question first is, you were talking about 1,000 parts per million of carbon dioxide being a point of no return. But then you mentioned this other more hideous gas, hydrogen sulfide, and I was wondering, what is this current level, and what would be the point of the return parts per million of it?
+Hey, how are you guys doing?
+
+[02:36:20] Art Bell:  
+Okay, sir.
+
+[02:36:20] Caller 23 (Carlton):  
+Love your show, Art.
+
+[02:36:21] Art Bell:  
+Thank you.
+
+[02:36:21] Caller 23 (Carlton):  
+And I'm really interested in what Peter has to say. I have a question and a request. The question first is, you were talking about 1,000 parts per million of carbon dioxide being a point of no return. But then you mentioned this other more hideous gas, hydrogen sulfide, and I was wondering, what is this current level, and what would be the point of no return parts per million of it?
 
 [02:36:57] Peter Ward:  
-Yeah, great question. We're calculating now how much would it take to kill things off, and in two weeks, actually, the first bits of equipment are showing up at my lab. We're going to start trying to grow seedlings in various amounts of lower oxygen, higher CO2, and hydrogen sulfide, and find out exactly. We're going to test these ideas. That's what science does, and maybe it's all wet. The lethal limit of hydrogen sulfide is 200 parts per million to say hideous death for humans. It happens in West Texas quite a bit in areas where petroleum is being taken out of the earth, and especially natural gas, there can be hydrogen sulfide releases. And there's four stages of hydrogen sulfide death. We were at a scientific conference and had to see pictures of these. You don't want to go there; it's pretty nasty, awful stuff. So, you do what you can. Great question.
+Yeah, great question. We're calculating now how much would it take to kill things off, and in two weeks, actually, the first bits of equipment are showing up at my lab. We're going to start trying to grow seedlings in various amounts of lower oxygen, higher CO2, and hydrogen sulfide, and find out exactly. We're going to test these ideas. That's what science does, and maybe it's all wet. The lethal limit of hydrogen sulfide is 200 parts per million. It's a hideous death for humans. It happens in West Texas quite a bit in areas where petroleum is being taken out of the earth, and especially natural gas, there can be hydrogen sulfide releases. And there's four stages of hydrogen sulfide death. We were at a scientific conference and had to see pictures of these. You don't want to go there; it's pretty nasty, awful stuff. So, you do what you can. Great question.
 
 [02:37:51] Art Bell:  
 Okay, caller, we're almost out of time here. So, go ahead.

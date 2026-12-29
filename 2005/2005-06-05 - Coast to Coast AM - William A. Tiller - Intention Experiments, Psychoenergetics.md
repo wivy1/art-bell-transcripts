@@ -230,7 +230,13 @@ It is. Oh, this is an interesting Fast Blast from Matt in Beatty, Nevada. Of cou
 Every now and then, I pick an email I get, and tonight is one of those nights. This is a pretty unusual email, folks. I'm going to withhold the name, but I do have a name and phone number to go with this. It says, "Hey, Art. My eight-year-old son has-" The kids say the darndest things, don't they? "My eight-year-old son has been telling us he's not a boy, and believes he is part alien. He's not sure what race. Funny enough, since he was young, he'd draw pictures of what he believes he saw on an alien craft. Once he drew with chalk on the sidewalk a picture of our solar system, in its infancy stage, as he put it. The sun he drew was gigantic, and when I asked him about that, said that he said he was told that's how it looked when it was created, before we knew it as it was as it is the sun today, much smaller in size. Last week, my wife caught him looking to the heavens, doing sign language and speaking gibberish. When she asked him what he was doing, he told her he was downloading. What does all this mean? He mentioned when he was younger, he had three alien friends that took him on a ship and never hurt him, just played with him. He does, however, remember seeing people laying on gurneys and what looked like operations being done. I'm telling you, Art, this kid's TV his whole life has been monitored. He's never taken a sign language, and these stories started when he was three. Who can we talk to? My son has seen a psychologist, who's determined him to be near genius status and probably ADHD. He has outgrown her assistance emotionally. He's always had a hard time because of his intellect. Getting along with other kids has been tough for him. We need to talk to somebody. Recommend somebody if you can." Well, I'm not good in the field of recommending somebody who would talk to him, but he's a very, very interesting case, as they say, out of the mouths of babes, huh? What do you all make out of that? First-time caller line, you're on the air. Hello.
 
 [00:24:22] Caller 5 (JD):  
-Hi, Art. Hi, this is JD at WTAQ 1360 Green Bay, Wisconsin.
+Hi, Art.
+
+[00:24:22] Art Bell:  
+Hi.
+
+[00:24:22] Caller 5 (JD):  
+This is JD at WTAQ 1360 Green Bay, Wisconsin.
 
 [00:24:27] Art Bell:  
 Yes, sir.
@@ -998,13 +1004,19 @@ Yep. Yeah. Both empty.
 Oh. Okay. I'm getting it.
 
 [00:53:01] William A. Tiller:  
-There's nothing. There's in - there's nothing placed intentionally in the system.
+There's nothing. There's in - there's nothing placed intentionally
 
-[00:53:07] Art Bell:  
+[00:53:06] Art Bell:  
 Got it.
 
-[00:53:07] William A. Tiller:  
-Got it. And then what we- Well, then our concern was, well, how the heck are we going to do experiments with these? Well, we realized that electromagnetism was secondarily involved, so we ended up we placed the control device in a small electrically grounded Faraday cage, and we took the imprinted device and we wrapped it in aluminum foil, and we put it in an electrically grounded Faraday cage. And in this way, we were able to maintain the imprint in the device for the order of three to four months.
+[00:53:06] William A. Tiller:  
+In the system.
+
+[00:53:07] Art Bell:  
+Got it. Got it.
+
+[00:53:08] William A. Tiller:  
+And then what we- Well, then our concern was, well, how the heck are we going to do experiments with these? Well, we realized that electromagnetism was secondarily involved, so we ended up we placed the control device in a small electrically grounded Faraday cage, and we took the imprinted device and we wrapped it in aluminum foil, and we put it in an electrically grounded Faraday cage. And in this way, we were able to maintain the imprint in the device for the order of three to four months.
 
 [00:53:43] Art Bell:  
 Holy mackerel!
@@ -2160,14 +2172,14 @@ But our experiments show that we not only have that level, but we access magneti
 [02:10:00] Art Bell:  
 I'm going to have to take this caller away from you, professor.
 
-[02:10:03] William A. Tiller:  
-Sorry.
+[02:10:02] William A. Tiller:  
+Yep. Sorry. Okay.
 
 [02:10:04] Art Bell:  
-Okay, but -
+Um.
 
-[02:10:06] William A. Tiller:  
-But yeah.
+[02:10:04] William A. Tiller:  
+But, but it- yeah.
 
 [02:10:06] Art Bell:  
 Because it's just that's.
@@ -2428,7 +2440,13 @@ Yes, sorry.
 Hi, you're going to have to yell at us. You're not too loud.
 
 [02:23:19] Caller 17:  
-I'm sorry. Good morning, gentlemen. Professor, I couldn't help but notice that when you were speaking about your meditators -
+I'm sorry. Good morning, gentlemen. Professor, I-
+
+[02:23:23] William A. Tiller:  
+Yep.
+
+[02:23:23] Caller 17:  
+I couldn't help but notice that when you were speaking about your meditators -
 
 [02:23:27] William A. Tiller:  
 Yes.

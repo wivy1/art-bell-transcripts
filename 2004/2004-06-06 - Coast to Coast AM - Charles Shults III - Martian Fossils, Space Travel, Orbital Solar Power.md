@@ -2154,7 +2154,13 @@ Okay, the energy that we would transfer from these microwave stations would be a
 That's fascinating. Have we already begun to test what would be the optimal frequency, or to do that at, or?
 
 [02:49:14] Charles Shults III:  
-Well, actually, astronomers and cosmologists are very good places to start. They've researched the frequencies that we can see the universe at on the ground with telescopes. Right. They already know many of these frequencies. They've already characterized the pass bands and the blocking bands of our atmosphere.
+Well, actually, astronomers and cosmologists are very good places to start. They've researched the frequencies that we can see the universe at on the ground with telescopes.
+
+[02:49:25] Art Bell:  
+Right.
+
+[02:49:25] Charles Shults III:  
+They already know many of these frequencies. They've already characterized the pass bands and the blocking bands of our atmosphere.
 
 [02:49:34] Art Bell:  
 Well, again, the same question. You know, this technology seems to be ready. The knowledge seems to come right off the tip of your tongue, and yet we're not doing it. So, do you suppose there is that last bit of oil thing and using up all the and is there some logic to that? Do you understand using up what we've got before the next thing?

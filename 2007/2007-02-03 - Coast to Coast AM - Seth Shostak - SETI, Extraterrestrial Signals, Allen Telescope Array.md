@@ -257,7 +257,13 @@ Well, I don't believe it.
 Now they can see contrasts. In other words, they don't actually apparently see the color, but they can see contrasts. And they most especially can see movement. And if you've ever fed a cat a treat, and the treat, for example, you put it down on the rug, and the treat is too close, it's a dark color, and the rug is a dark color, the cat is going to have a hard time seeing that. If there's a good contrast there between the colors, which the cat can see, they're going to be on it just like that. Or if you toss it and it's moving, they're going to be on it just like that. Now, as far as yellow cats being, I don't know, brighter or with bigger personalities, I have one orange cat, as you know, Yeti. He thinks he is the king of the world. He thinks that he owns us. Of course, to some degree, that's true of all cats, but it is particularly true in his case. He's absolutely convinced that we are here for his convenience. That we are here for, well, for him entirely. Whatever it is that goes on in the house, it's happening for his benefit. To Marla in Modesto, California, you're on the air, Marla.
 
 [00:33:33] Caller 7 (Marla):  
-Hey, hey, nose buckets.
+Hey!
+
+[00:33:34] Art Bell:  
+Hey!
+
+[00:33:35] Caller 7 (Marla):  
+Nose buckets!
 
 [00:33:37] Art Bell:  
 Yes.
@@ -491,10 +497,10 @@ I do, I do. So how big is it going to be?
 Well, when it's done, the telescope will extend over about two thirds of a mile of real estate, but it's built up out of small antennas, each of which is about 20 feet in diameter. I say small. I mean, you know, if you had that in your backyard, you'd undoubtedly offend the neighbors, but there'll be 350 of them eventually.
 
 [00:51:47] Art Bell:  
-350\. 350.
+350\.
 
-[00:51:49] Seth Shostak:  
-Well, the whole way that you build the way that you build telescopes, radio telescopes, has actually changed in the last 10 or 15 years, simply because electronics has gotten much cheaper.
+[00:51:48] Seth Shostak:  
+350\. Well, the whole way that you build the way that you build telescopes, radio telescopes, has actually changed in the last 10 or 15 years, simply because electronics has gotten much cheaper.
 
 [00:52:03] Art Bell:  
 And boy, it sure has. I remember when I first got into the satellite business long ago, Seth. You could buy a 95-degree or 100-degree LNA at that time for about $1,200. My God, you can go out now and spend about 40 bucks and get a I don't know, 15-degree LNA, something like that.
@@ -977,7 +983,7 @@ And it may well have been.
 Yeah, and
 
 [01:28:11] Art Bell:  
-That that doesn't necessarily mean that's what crashed.
+But that that doesn't necessarily mean that's what crashed.
 
 [01:28:13] Seth Shostak:  
 Well, that's you know one of the hypotheses that Stan Friedman will tell you is that they switched the stuff, but there were interviews again done by various people who've looked into this and said, "No, that was what the original stuff is." So you're kind of stuck here with they said, he said, she said, kind of an argument, and I think that if you really had something crashing there to begin with, this would be an enormous story, and the idea that the government would cover it up for now - it's what, 60 years this year?
@@ -1535,7 +1541,7 @@ Grew up as a woman.
 Are you saying that? You say she's reincarnated from the crash.
 
 [02:13:07] Caller 14 (Mary Lee):  
-Incarnated as a woman now.
+Yeah, incarnated as a woman now.
 
 [02:13:10] Art Bell:  
 Huh. I don't know a thing about that, hon, and I'm going to bet that Seth doesn't either.

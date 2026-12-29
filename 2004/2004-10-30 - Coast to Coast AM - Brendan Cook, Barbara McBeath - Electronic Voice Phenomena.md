@@ -1768,7 +1768,13 @@ How long ago?
 I want to say Pius Pope Pius, but I think that's wrong, actually.
 
 [01:45:56] Art Bell:  
-So this has all been going on that long without a very, as we mentioned, very serious university level funded investigation. It's high time it was done. I think so. And I guess I wasn't kidding, hon. I think the movie Hollywood may force something like this. What do you think?
+So this has all been going on that long without a very, as we mentioned, very serious university level funded investigation. It's high time it was done.
+
+[01:46:08] Barbara McBeath:  
+I think so.
+
+[01:46:09] Art Bell:  
+And I guess I wasn't kidding, hon. I think the movie Hollywood may force something like this. What do you think?
 
 [01:46:16] Barbara McBeath:  
 Well, let's hope so, because of course you know the thing that I have noticed with the EVPs that we've recorded compared to a lot of other, you know, investigators or very quickly, is I think that the quality that we get is superior for some reason.
@@ -2050,7 +2056,13 @@ But you're going to hear Brendan talking to the prison director in this clip, an
 Okay.
 
 [02:04:41] Barbara McBeath:  
-And Brendan responds that he still got it because he makes backups of all of them. Right. And then this voice comes in and says, "I have to go now. I'm dead."
+And Brendan responds that he still got it because he makes backups of all of them.
+
+[02:04:48] Art Bell:  
+Right.
+
+[02:04:48] Barbara McBeath:  
+And then this voice comes in and says, "I have to go now. I'm dead."
 
 [02:04:55] Art Bell:  
 All right. Here we go.

@@ -806,7 +806,31 @@ I was.
 It isn't pleasant to think about.
 
 [01:04:55] Art Bell:  
-I was at the very place in Bethlehem, where Christ was born. They mark it, they mark it. And when you were there, when you were standing right in front of that spot, you know whether you're a religious person or not.
+I was at the very place in Bethlehem,
+
+[01:05:00] Malachi Martin:  
+Ah.
+
+[01:05:00] Art Bell:  
+where Christ was born.
+
+[01:05:01] Malachi Martin:  
+Ah.
+
+[01:05:01] Art Bell:  
+They mark it, they mark it. And when you-
+
+[01:05:05] Malachi Martin:  
+Ah.
+
+[01:05:05] Art Bell:  
+When you were there, when you were standing right in front of that spot,
+
+[01:05:10] Malachi Martin:  
+Mm-hmm.
+
+[01:05:11] Art Bell:  
+you know whether you're a religious person or not.
 
 [01:05:16] Malachi Martin:  
 True.

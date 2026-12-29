@@ -1917,10 +1917,34 @@ Doctor Hein.
 Well, I mean, how many demonstration man-made circles do you have to see to be convinced that people actually can make these circles? Now, I want to say that Michael is correct. He did bring me in. He was one of the people that brought me into the study of this subject, and I respect him. But even people that respect each other can disagree.
 
 [02:19:59] Michael Glickman:  
-So, are we saying that the demonstration man-made circle includes all circles that ever arrived? Are you saying that if I fold one banknote, do I destroy the American currency?
+So, are we saying that the demonstration man-made circle includes all circles that ever arrived?
+
+[02:20:06] Simeon Hein:  
+No, no, I- Michael, no, no. I have not. I have-
+
+[02:20:06] Michael Glickman:  
+Are you saying that if I fold one banknote, do I destroy the American currency?
 
 [02:20:13] Art Bell:  
-Michael, because hold on, hold on, hold on, because of the distortion, Michael, get away from your phone a little there in Great Britain. We did this strange Atlantic thing.
+Michael, because of the-
+
+[02:20:13] Simeon Hein:  
+Mike, I- be fair.
+
+[02:20:14] Art Bell:  
+Hold on, hold on, hold on, because of the distortion, Michael,
+
+[02:20:17] Simeon Hein:  
+Yeah.
+
+[02:20:17] Art Bell:  
+get away from your phone a little there in Great Britain.
+
+[02:20:20] Michael Glickman:  
+I'm sorry.
+
+[02:20:20] Art Bell:  
+We did this strange Atlantic thing. So-
 
 [02:20:23] Simeon Hein:  
 Can I restate my position?

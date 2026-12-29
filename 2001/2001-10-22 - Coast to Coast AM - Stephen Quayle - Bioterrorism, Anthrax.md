@@ -71,7 +71,13 @@ Unite for that. And I don't know if I haven't heard every show. I mean, I listen
 Yes. All right. Well, look. I'm getting a million emails like that. I understand how you feel about that, but I, this whole thing is so profound, and the consequences are so unknown that I am not about to begin to have any sort of mass concentration for anybody's death, even one of our enemies, because I look, we look, listen to me. We don't understand enough of this, and so I'm just going on pause with regard to what I'm going to do. I'm going on the great pause. Hit the pause button and wait, and think, and contemplate the consequence, possible consequences of further action. I hope you understand. I'm getting a million suggestions like this, and I have discussed, you know, with a number of people the idea of doing something like that. But I am a thousand miles away from endeavoring to do something as possibly irresponsible as that. A wild card line. You're on the air. Hello.
 
 [00:18:44] Caller 2:  
-Hi, Art. Good evening. Hello from KSFO 560 in San Francisco. That's a way to do it from home. Mickey and Jack.
+Hi, Art. Good evening. Hello from KSFO 560 in San Francisco.
+
+[00:18:49] Art Bell:  
+That's the way to do a promo.
+
+[00:18:49] Caller 2:  
+Mickey and Jack.
 
 [00:18:51] Art Bell:  
 You bet.
@@ -134,7 +140,13 @@ Yeah.
 In fact, that's kind of the gist of why I'm calling today. I'd heard this morning on Free Speech TV that the CIA and various military arms of the U.S. government had been out buying up all the satellite coverage of all the problems where we'd been bombing. And then Rumsfeld came on later today and said, "Well, there's no proof of us bombing this hospital and various other sites." I don't know all of where they've supposedly hit. But how can anything be shown to be right or wrong if they're sitting on all the prints?
 
 [00:21:42] Art Bell:  
-Oh, the answer is. Yeah. Your point is very well taken, sir. You can't. The answer is you can't. You can't know if we're being told the truth, and you can almost assume we're not. Anybody crazy enough to think that America does not propagandize during times of war its own people like every other country in the world is nuts. We do. We propagandize our own people. It's part of what you do in a war. And so you've got to be very, very, very careful about what you believe and what you don't. I saw a news conference with Rumsfeld earlier today, and there was a general who was speaking, and some idiot of a reporter got up and asked, you know, regarding the special forces insertion. This reporter wanted somebody with a camera to go parachuting in with the special forces people. Can you imagine that? Can you imagine that? It's a kind of an operation where you parachute some a whole bunch of not a whole bunch but a very few really paratroopers in. They do some special work and then they're extracted. And this reporter wanted somebody with a camera to go along and parachute down. Oh, please! But don't ever think we're not propagandized because we certainly are. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+The answer is-
+
+[00:21:43] Caller 3 (Mark):  
+Is my point.
+
+[00:21:43] Art Bell:  
+Yeah. Your point is very well taken, sir. You can't. The answer is you can't. You can't know if we're being told the truth, and you can almost assume we're not. Anybody crazy enough to think that America does not propagandize during times of war its own people like every other country in the world is nuts. We do. We propagandize our own people. It's part of what you do in a war. And so you've got to be very, very, very careful about what you believe and what you don't. I saw a news conference with Rumsfeld earlier today, and there was a general who was speaking, and some idiot of a reporter got up and asked, you know, regarding the special forces insertion. This reporter wanted somebody with a camera to go parachuting in with the special forces people. Can you imagine that? Can you imagine that? It's a kind of an operation where you parachute some a whole bunch of not a whole bunch but a very few really paratroopers in. They do some special work and then they're extracted. And this reporter wanted somebody with a camera to go along and parachute down. Oh, please! But don't ever think we're not propagandized because we certainly are. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:23:55] Art Bell:  
 Good morning from the High Desert. I want you to listen to the words of some of this and see if it doesn't ring true for the situation we're in today. Listen carefully.
@@ -155,10 +167,10 @@ Hi there.
 I'm coming from Washington. My name is Jesse.
 
 [00:26:32] Art Bell:  
-A state or DC?
+State or DC?
 
 [00:26:34] Caller 4 (Jesse):  
-A state.
+State.
 
 [00:26:35] Art Bell:  
 All right, Jesse, welcome.
@@ -956,10 +968,28 @@ Exactly.
 Dead, dead, dead. That was it. And I thought that was a crushingly important point in that movie. And it seems to me these terrorists are the same way. They don't want any change in U.S. policy. They haven't really asked for anything other than vague references to Israel. Other than that, they just want us dead. And if they have the intent and the capability, then we better watch out because it's probably coming.
 
 [01:33:47] Stephen Quayle:  
-Yes, and you know whether use the word bio apocalypse or biocide, you know it's coming. And the other interesting thing about the whole presentation now, what we're seeing in the world stage, is you know their. I think the press is treating this whole thing, and I would say this: Pollyanna does biological weapons. They are so naive as to not even begin to deal with. Okay, why do these people supposedly hate us? And if they don't hate us, what are they doing? Just like your illustration from Independence Day, there is such an I guess the word is there's such a childlike denial that it's almost like the Vietnam mentality. We went into Southeast Asia not understanding the mindset, and we still have talking heads that. And with all due respect to the female journalists, I mean, I would actually pass out, Art, if there was one original thought coming out of one of their mouths at any point. You know what I'm saying? A carrot, the same thing. I mean, I can't watch it. It makes me crazy.
+Yes, and you know whether use the word bio apocalypse or biocide, you know it's coming. And the other interesting thing about the whole presentation now, what we're seeing in the world stage, is you know their. I think the press is treating this whole thing, and I would say this: Pollyanna does biological weapons. They are so naive as to not even begin to deal with. Okay, why do these people supposedly hate us? And if they don't hate us, what are they doing? Just like your illustration from Independence Day, there is such an I guess the word is there's such a childlike denial that it's almost like the Vietnam mentality. We went into Southeast Asia not understanding the mindset, and we still have talking heads that. And with all due respect to the female journalists, I mean, I would actually pass out, Art, if there was one original thought coming out of one of their mouths at any point. You know what I'm saying?
+
+[01:34:47] Art Bell:  
+Yes.
+
+[01:34:47] Stephen Quayle:  
+They just parrot the same thing.
+
+[01:34:48] Art Bell:  
+Yes.
+
+[01:34:48] Stephen Quayle:  
+I mean, I can't watch it. It makes me crazy.
 
 [01:34:52] Art Bell:  
-I yeah, I understand. And nevertheless, I watch it because it's really one of the only. You know, as far as the big breaking news goes, they do have that, so it has usefulness of some sort. Right. And if there was an outbreak of whatever, it would certainly make its way to CNN fairly quickly, and at least I'd have some sort of warning, and so I continue to watch. But yeah, I share that with you. I watch a lot of the anchors ask uninformed- I'm going to be kind- uninformed questions.
+I yeah, I understand. And nevertheless, I watch it because it's really one of the only. You know, as far as the big breaking news goes, they do have that, so it has usefulness of some sort.
+
+[01:35:05] Stephen Quayle:  
+Right.
+
+[01:35:06] Art Bell:  
+And if there was an outbreak of whatever, it would certainly make its way to CNN fairly quickly, and at least I'd have some sort of warning, and so I continue to watch. But yeah, I share that with you. I watch a lot of the anchors ask uninformed- I'm going to be kind- uninformed questions.
 
 [01:35:26] Stephen Quayle:  
 You know, isn't it interesting that when Tom Brokaw got sent, you know, the anthrax letter, he was holding up on television for everyone to see his bottle of Cipro. At the same time, he's doing that because obviously he's exposed. The whole network was saying, "But don't do anything." I think that's what we've really got to get across to your listeners tonight: is that there's no one that's going to do anything for them if they don't do it for themselves. Because by the time the first outbreak or the first release, whether it's the plague or smallpox or a true attack with anthrax, the antibiotics will dry up. You know, the panic. I have a statement. I want people to be victors and not victims. And the only way to do that is take personal responsibility for their lives and their loved ones. You know, the bottom line is if you're in harm's way. Look, most people have life insurance, so if they die, they want to take care of their loved ones or family, their kids, whatever. They have disability insurance. They have all these insurances. But what we need right now is we basically need assurance, and the only way that assurance is going to come is by people taking the necessary steps. It is not. It is not dangerous to go ahead and have an emergency supply of antibiotics, not to self-medicate, right? Given by a doctor to be taken during the time. It is not foolish to have even go so far as do what the Israelis do to basically close off all their windows and doors with pretty heavy plastic, you know, tape it with duct tape. If you can't get out, you can't flee. You can certainly keep most of what's outside from coming inside, even to blocking off your dryer vent with a HEPA filter and the chimney, etc. I mean, anything that's open to the outside. But if you, you know, cordon off a bedroom, let's say, in a bathroom, and you've got you know some stuff to last your water, your food. Obviously, use your bathroom facilities. That means you know, obviously, you've got to have electricity if you're on a pump or something for your you know water well, etc. But if you've got your water stored, you can flush the toilet. You can maintain a relative decorum of sanity when around you there will be total insanity.
@@ -1349,16 +1379,64 @@ Hello.
 Yes, sir. You're on the air. Where?
 
 [02:18:41] Caller 12 (Joe):  
-This is Joe. My name is Joe. I'm calling you from East Los Angeles. Okay. How are you? Listen, you spoke with Richard C. Hoagland last night, and he named that there is a department by the name of Nano Biology in the University of Michigan.
+This is Joe. My name is Joe. I'm calling you from East Los Angeles.
+
+[02:18:45] Art Bell:  
+Okay.
+
+[02:18:45] Caller 12 (Joe):  
+How are you? Listen, you spoke with Richard C. Hoagland last night, and he named that there is a department by the name of Nano Biology in the University of Michigan.
 
 [02:18:59] Art Bell:  
 You're referring to the nano bomb, yes?
 
 [02:19:01] Caller 12 (Joe):  
-Nano bomb using nanobots to fight off anthrax. The person in charge is Doctor Baker. Right. And he also gave a fax number for Tommy Thompson, the Health and Human Services. Yes, sir. I wonder if I could put that out before you.
+Nano bomb
+
+[02:19:02] Art Bell:  
+Yes.
+
+[02:19:02] Caller 12 (Joe):  
+Using nanobots
+
+[02:19:03] Art Bell:  
+Right.
+
+[02:19:03] Caller 12 (Joe):  
+To fight off anthrax.
+
+[02:19:05] Art Bell:  
+Right.
+
+[02:19:05] Caller 12 (Joe):  
+The person in charge is Doctor Baker.
+
+[02:19:08] Art Bell:  
+Right.
+
+[02:19:09] Caller 12 (Joe):  
+And he also gave a fax number for Tommy Thompson
+
+[02:19:13] Art Bell:  
+Yes.
+
+[02:19:13] Caller 12 (Joe):  
+For Health and Human Services.
+
+[02:19:14] Art Bell:  
+Yes, sir.
+
+[02:19:15] Caller 12 (Joe):  
+I wonder if I could put that out before you, you know-
 
 [02:19:16] Art Bell:  
-No, no, I prefer you don't. Just in case we get it wrong.
+No, no, I'd prefer you don't.
+
+[02:19:18] Caller 12 (Joe):  
+Okay.
+
+[02:19:18] Art Bell:  
+Just in case we get it wrong.
 
 [02:19:19] Caller 12 (Joe):  
 That's perfectly fine. What I was wondering if your guest is aware of that.
