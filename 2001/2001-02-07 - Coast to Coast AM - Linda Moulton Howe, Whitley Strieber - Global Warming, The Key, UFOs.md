@@ -599,7 +599,19 @@ I think we might be able to.
 And he talks about the dead. He says, "You, the living, are changing. As this change proceeds, you will be better and better able to feel the presence of your dead." Yes. This was no ordinary person. That's for damn sure.
 
 [01:06:00] Whitley Strieber:  
-No, no, it was not an ordinary person. Absolutely not. He was... he had... I realized that after the first few minutes. That clearly was not an ordinary person. And I had the feeling that in all these years I had these close encounter experiences, and mostly they were weird and not too pleasant, as indeed many other people have had the same thing. And then suddenly this fellow showed up, and he was very human, first of all, in the way he appeared. And he kind of made up for all of the years of being given cryptic, semi-meaningless answers with a lot of meaning, that with he had, he offered a lot of meaning. And there's the implication that we can use technology to reach the world of the dead. And, you know, there are these people who say they can make a... know there's these people who say they can make audio tapes of ghost voices and even videos, and maybe that's the beginning, maybe that's the maybe they're the right one.
+No, no, it was not an ordinary person. Absolutely not. He was... he had... I realized that after the first few minutes. That clearly was not an ordinary person. And I had the feeling that in all these years I had these close encounter experiences, and mostly they were weird and not too pleasant, as indeed many other people have had the same thing. And then suddenly this fellow showed up, and he was very human, first of all, in the way he appeared. And he kind of made up for all of the years of being given cryptic, semi-meaningless answers with a lot of meaning, that with he had, he offered a lot of meaning. And there's the implication that we can use technology to reach the world of the dead. And, you know, there's these people who say they can make audio tapes of ghost voices and
+
+[01:07:02] Art Bell:  
+Yes.
+
+[01:07:02] Whitley Strieber:  
+even videos,
+
+[01:07:04] Art Bell:  
+Yes.
+
+[01:07:04] Whitley Strieber:  
+And maybe that's the beginning, maybe that's the maybe they're the right one.
 
 [01:07:09] Art Bell:  
 Well, you know, as I used to say in the old intro to Dreamland, Whitley, it's kind of like things seen from the corner of your eye, things that you don't quite perceive directly straight on, but in peripheral vision and sort of just barely as a moving shadow. You know, it's there. There's something there. You know there's something there, but you can't quite really put your finger on it and look straight at it yet. Yet, yet. Keyword "yet." And this man seemed to be saying that it is there and it's part of your natural world and you will increasingly see it.

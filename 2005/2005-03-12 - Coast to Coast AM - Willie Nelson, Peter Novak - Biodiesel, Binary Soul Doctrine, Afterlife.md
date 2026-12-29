@@ -1912,7 +1912,13 @@ Yes.
 A part of a whole. Okay, it sees connections and similarities between itself and other people, and because of that, the left brain mind sees power and authority and autonomy as its strongest strengths, whereas the right brain, the unconscious, sees relationships and feelings and a sense of connection as being its stronger strengths.
 
 [02:30:23] Art Bell:  
-Or, in other words, the- that's all right as you whack up a lung. So that would be the liberal side.
+Or, in other words, the-
+
+[02:30:25] Peter Novak:  
+Excuse me.
+
+[02:30:26] Art Bell:  
+That's all right as you whack up a lung. So that would be the liberal side.
 
 [02:30:30] Peter Novak:  
 Yes.

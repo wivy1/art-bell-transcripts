@@ -421,7 +421,13 @@ James Gilliland is my guest. Hi, everybody. I'm Art Bell from Manila in the Phil
 Yeah, I was actually returned to the body, and there was a lifeguard that pulled me out. And it was interesting. He asked me if I was okay, and I said yes, and I was far from okay. But they were so busy pulling everybody else out of the water, and you know, there was a lot of people on the jetty there that were washed off the jetty, right? And so they had their hands full, and I went up and I got up to the beach and just passed out and woke up in a pool of water. Somebody calling my name, and my best friend was actually thrown over the jetty and was hurt pretty badly. And from there, I had to go to the hospital and talk to him to keep him from going into shock.
 
 [01:04:31] Art Bell:  
-Boy, all right. Following this NDE, when did the first contacts actually begin? How quickly?
+Boy, all right. Following this NDE,
+
+[01:04:34] James Gilliland:  
+Mm-hmm.
+
+[01:04:34] Art Bell:  
+when did the first contacts actually begin? How quickly?
 
 [01:04:39] James Gilliland:  
 Well, what happened is what I didn't know is I had contacts ever since I was a child, but I didn't know what they were. And I got very involved in the material world and pretty much put all that behind me. And you know, was in doing commercial real estate. Actually, I had my own office and people working for me. And then I had the NDE, and I just walked away from everything and went up into the forest. But the contacts have been going on ever since I was a child. But I didn't truly understand the nature of the contacts until after the NDE. They all started becoming very clear.
@@ -1341,7 +1347,13 @@ Okay, well, that's going to be a tough one to answer from a distance, but let's 
 Basically, it sounds like something that happened, you know, at birth, and it's continuing to happen. And there's an escalation of an awakening process, you might say. And he's not alone in this. I'm seeing over and over that people are being activated now, and they're opening up in consciousness and coming into some pretty amazing abilities, you know, along with these special children. They're coming. They call them indigo children or golden children or the super psychics in China. You know, this is an ongoing thing. And the experience that happened to me, where the beam hit me in the chest, that was and a major. it was a major initiation and a wake-up call to kick things on and remind me of who I am and why I'm here.
 
 [02:32:22] Art Bell:  
-All right. Well, you're obviously a kind of a hot spot, much as Billy Meier was, or even still is. Is there any particular part of the world right now, James, that's getting more attention than other parts of the world? Do you think the U.S. is getting more attention? Do you think Europe is, or Asia, or what?
+All right. Well, you're obviously a kind of a hot spot, much as Billy Meier was, or
+
+[02:32:27] James Gilliland:  
+Mm-hmm.
+
+[02:32:27] Art Bell:  
+even still is. Is there any particular part of the world right now, James, that's getting more attention than other parts of the world? Do you think the U.S. is getting more attention? Do you think Europe is, or Asia, or what?
 
 [02:32:41] James Gilliland:  
 Well, I've seen Mexico is just incredible right now as far as a hot spot, and Peru has had ongoing contact with some very benevolent ones for. There's a group called the Rama Group that has been, you know, very active in this, and they've actually held press conferences and had cameras there rolling, and the ships did come in, so this seems to be happening very intently at what they call power spots, or spots that seem to have some incredible energies that are associated with them. You know, you'll see them around pyramids, or, you know, in these a lot of places where there's ancient ruins. You'll see, you know, Stonehenge and people, places like that.

@@ -864,7 +864,13 @@ Yeah. Now think of this: as you're going out from our planet, our galaxy, billio
 Mm-hmm.
 
 [01:22:37] Paul LaViolette:  
-I had actually made this prediction, well, 19 - was, let's see, '85 - about what they would see with the Hubble telescope, and this was in fact borne out with their observations. And it's a thing that's puzzled them because they can't explain how galaxies would have this evolution pattern. Now, if you keep going out, eventually you come to a point where you don't even have stars formed; it just be gas. If you imagine a situation where particles are emerging spontaneously in space. That's how this creation would evolve. So let's reverse it now from a beginning where there was just a vacuum, but really an ether there occupying the vac- not really a vacuum, but an ether that's a smooth surface. And to us, it looks like there's nothing there, but really it's the ether. Now, out of that, imagine waves begin to form. These are the particles of matter. They spring spontaneously into being. Now, how this happens, it can be explained in a logical way. Just something that modern cosmology doesn't do is explain how the particles come into being. The physics I've developed, it's called subquantum kinetics, does explain how particles, wave patterns, can emerge in ether spontaneously, provided the ether is reactive, that it's engaging in processes.
+I had actually made this prediction, well, 19 - was, let's see, '85 - about what they would see with the Hubble telescope, and this was in fact borne out with their observations. And it's a thing that's puzzled them because they can't explain how galaxies would have this evolution pattern. Now, if you keep going out, eventually you come to a point where you don't even have stars formed; it just be gas. If you imagine a situation where particles are emerging spontaneously in space. That's how this creation would evolve. So let's reverse it now from a beginning where there was just a vacuum, but really an ether there occupying the vac- not really a vacuum, but an ether that's a smooth surface. And to us, it looks like there's nothing there, but really it's the ether. Now, out of that, imagine waves begin to form. These are the particles of matter. They spring spontaneously into being. Now, how this happens, it can be explained in a logical way. Just something that modern cosmology doesn't do is explain how the particles come into being. The physics I've developed, it's called subquantum kinetics, does explain how particles, wave patterns, can emerge in ether spontaneously.
+
+[01:24:14] Art Bell:  
+How?
+
+[01:24:14] Paul LaViolette:  
+Provided the ether is reactive, that it's engaging in processes.
 
 [01:24:20] Art Bell:  
 All right, but there has to be. I interview a man whose name is Richard Hoagland. I don't know whether you've heard the name or not.
@@ -2064,7 +2070,13 @@ Quantum foam, that's - you're taking an idea from conventional physics. I call i
 Okay.
 
 [03:12:00] Paul LaViolette:  
-Which is based on the idea of virtual particles popping in and out of existence in pairs, sort of matter and antimatter pairs. This is a different concept from what would be happening in ether. There, you have - it's more the analogy of a choppy sea, where the concentrations, the amount of etherons of X, Y, and G etherons, let's say, are varying in time. Why do they vary? It's because the reactions that are producing them, the way that these etherons interact with each other and produce new combinations, transmute, has to do with them coming together, and that's a stochastic process. How those happen to collide, and so from one moment to another, the amount of those etherons will vary erratically, and that's what causes that choppiness. Does that kind of give an idea?
+Which is based on the idea of virtual particles popping in and out of existence in pairs, sort of matter and antimatter pairs.
+
+[03:12:11] Caller 13 (Glenn):  
+Okay.
+
+[03:12:12] Paul LaViolette:  
+This is a different concept from what would be happening in ether. There, you have - it's more the analogy of a choppy sea, where the concentrations, the amount of etherons of X, Y, and G etherons, let's say, are varying in time. Why do they vary? It's because the reactions that are producing them, the way that these etherons interact with each other and produce new combinations, transmute, has to do with them coming together, and that's a stochastic process. How those happen to collide, and so from one moment to another, the amount of those etherons will vary erratically, and that's what causes that choppiness. Does that kind of give an idea?
 
 [03:12:53] Caller 13 (Glenn):  
 Yes, right. It explains it. It's totally different.
