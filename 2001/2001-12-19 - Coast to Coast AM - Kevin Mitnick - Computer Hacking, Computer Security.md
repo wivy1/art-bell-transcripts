@@ -212,10 +212,10 @@ Okay, his name's Dr. Daniel G. Amen, and he wrote at Amen Clinic over in Sacrame
 Images what?
 
 [00:26:42] Caller 3:  
-Images into the Mind. Okay. And I know for at least a decade, probably 15 years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But yeah,
+Images into the Mind. Okay. And I know for at least a decade, probably 15 years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But-
 
 [00:27:21] Art Bell:  
-But what's the bottom line? I mean,
+What's- Yeah, but what's the bottom line? I mean,
 
 [00:27:24] Caller 3:  
 Well, a lot of the subjects you've been talking about. I think the bottom line is this guy. He might be willing to go on your show, but I think he would have a lot of knowledge that he could add to these subjects that we're pondering.
@@ -1331,10 +1331,16 @@ I'm sitting here right now with microwave access to a T3 line.
 I'm jealous.
 
 [01:56:41] Art Bell:  
-So you're
+So-
 
 [01:56:42] Kevin Mitnick:  
-Inviting me over? It's. I don't think I'm allowed to do that, am I? I can watch you type.
+So you're inviting me over?
+
+[01:56:43] Art Bell:  
+It's- I don't think I'm allowed to do that, am I?
+
+[01:56:46] Kevin Mitnick:  
+I can watch you type.
 
 [01:56:47] Art Bell:  
 You're probably. Are you allowed to watch somebody else on a computer?
@@ -1670,13 +1676,25 @@ I thought you'd get a kick out of it.
 Oh yeah, it kicked me all right. First-time caller line, you're on the air with Kevin Mitnick. Hi.
 
 [02:12:07] Caller 8:  
-Hi. I have a question for Kevin. Sure. I just want to say great show.
+Hi. I have a question for Kevin.
+
+[02:12:09] Art Bell:  
+Sure.
+
+[02:12:09] Caller 8:  
+Art, I just want to say great show.
 
 [02:12:11] Art Bell:  
 Thank you.
 
 [02:12:12] Caller 8:  
-Hi. I was wondering if you could elaborate at all on if you think that the government gave you a hard time in this case. Due more to the fact of what you found, maybe about what the government was doing, as opposed to some of the amount of money that they say that you.
+Um.
+
+[02:12:13] Kevin Mitnick:  
+Hi.
+
+[02:12:13] Caller 8:  
+I was wondering if you could elaborate at all on if you think that the government gave you a hard time in this case. Due more to the fact of what you found, maybe about what the government was doing, as opposed to some of the amount of money that they say that you.
 
 [02:12:34] Kevin Mitnick:  
 I think it was a mix. I think the government fully well knew that the damages didn't really get anywhere near you know the $300 million, or in my plea agreement, I had agreed that the damages were between 5 and 10 million. But that was really, I just agreed to the number to settle the case. That happens consistently. But I also do believe that the government came down pretty hard on me because of the potential I had, and also because of some information that I'm not, you know, I'm not really at liberty to discuss, especially on a radio show.
@@ -2069,10 +2087,10 @@ Moore's law, you know everything's doubling every 18 months.
 And it you think they're going to hit a big wall or there's going to be a big jump?
 
 [02:30:29] Kevin Mitnick:  
-But does speed necessarily mean intelligence?
+But does speed necessarily mean intelligence? You know, we're-
 
 [02:30:32] Art Bell:  
-You know where? Well, it might. It might speed and storage, speed and storage, those two things.
+Well, it might. It might. Speed and storage, speed and storage, those two things.
 
 [02:30:39] Kevin Mitnick:  
 Yeah, storage is important. Yeah, we're you know I believe they're getting up into terabytes now.
@@ -2282,7 +2300,7 @@ Hi. This is Damian in Pomona. Remember the six six six guy? Do you remember me a
 Vaguely, sir.
 
 [02:39:55] Caller 14 (Damian):  
-Oh, anyway, hi. How you doing? I had a question for you. How long has it been since you've been online, Kevin?
+Oh, anyway, hi. How you doing? I had a question for you. How long has it been since you've been online, Kev?
 
 [02:40:02] Kevin Mitnick:  
 Oh, I would say 1995.

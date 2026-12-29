@@ -128,13 +128,25 @@ I knew this might be something that I really didn't want to hear.
 Yes, you're right. I didn't want to hear it. I didn't either. And after the show, she said, "I've got frozen hamburgers in the freezer." I said, "Get rid of them." And but then we decided we would eat them anyway because if you cook it carefully in general, you're okay. And the fact of the matter is that mad cow, maybe it'll come to the United States, but there's been efforts made to prevent that, and maybe they, hopefully, they didn't succeed.
 
 [00:17:49] Art Bell:  
-Well, I had a very worrisome fax from Dr. Lorraine Day, which I read. I think it was last night. It may have been last night, and I'm hearing all kinds of rumblings that I don't like. So we've got danger to beef on the one hand and possible vegetative invaders on the other hand. Great. Anyway, this supposed this claw, it is pretty much a claw for sure.
+Well, I had a very worrisome fax from Dr. Lorraine Day, which I read. I think it was last night. It may have been last night, and I'm hearing all kinds of rumblings that I don't like. So we've got danger to beef on the one hand and possible vegetative invaders on the other hand. Great. Anyway, this supposed this claw, it is pretty much a claw for sure?
 
 [00:18:14] Whitley Strieber:  
-It's a claw, yeah, claw.
+It's a claw, yeah.
 
-[00:18:14] Art Bell:  
-Oh yeah, this claw is being tested right now, folks. Right. And I presume that we'll get more results as time goes on.
+[00:18:15] Art Bell:  
+Claw.
+
+[00:18:15] Whitley Strieber:  
+Oh yeah.
+
+[00:18:16] Art Bell:  
+All right. This claw is being tested right now, folks.
+
+[00:18:19] Whitley Strieber:  
+Right.
+
+[00:18:19] Art Bell:  
+And I presume that we'll get more results as time goes on.
 
 [00:18:24] Whitley Strieber:  
 Oh yeah, as soon as we get full results, we'll have them up on my website, which incidentally has a new address as of today. It's now `unknowncountry.com`.
@@ -512,13 +524,19 @@ Right.
 She. The object then kind of peeks out from behind the edge of one of the two buildings. She starts to take her picture. The video camera, which has been mostly focusing on her, now sees the object, focuses on the object. Whereupon, what you think has got to be the Goodyear blimp darts away at incredible speed. The camera jerks, and you see another shot of it shooting off into the sky, going up at a high, at a very sharp angle, leaving a smoke trail behind.
 
 [00:46:14] Art Bell:  
-It is remarkable. It is just remarkable. I mean, that's all I can say.
+It is remarkable. It is just remarkable. I mean, that's all I can say. So-
 
 [00:46:18] Whitley Strieber:  
-So there is sound associated with this video.
+There is sound associated with this video as well.
 
 [00:46:20] Art Bell:  
-That's right. That is that's correct. I'm not sure if that site that we're pointing people to has it or not, but you can hear. God, you can hear this thing taking off. Yeah, it's startling. It's just one of the best pieces I've ever seen, and I'll leave it at that. It's up there right now, folks, on my website under program on the left-hand side. Tonight's guest info. You'll see it right there. It says related topic: New York City UFO video. And that's got to be one of those that's going to go, you know, on the history, the next History Channel lineup or something. It's just remarkable.
+That's right. That is that's correct. I'm not sure if that site that we're pointing people to has it or not, but you can hear. God, you can hear this thing taking off.
+
+[00:46:29] Whitley Strieber:  
+Yeah.
+
+[00:46:30] Art Bell:  
+It's startling. It's just one of the best pieces I've ever seen, and I'll leave it at that. It's up there right now, folks, on my website under program on the left-hand side. Tonight's guest info. You'll see it right there. It says related topic: New York City UFO video. And that's got to be one of those that's going to go, you know, on the history, the next History Channel lineup or something. It's just remarkable.
 
 [00:46:54] Whitley Strieber:  
 You know what's interesting about it is that many years ago, a man who was with NASA, Dr. Paul Hill, he was the chief engineer at NASA. He was responsible for that Avro flying platform where you see every once in a while on the Discovery Channel, you'll see clips of these old videos of old films of someone standing on a little platform that's sort of floating above the ground using a fan engine. He was responsible for that because he had observed UFOs in flight, and in his book, I believe called "Unusual Flying Objects," he describes a UFO that's very much like what you see in that picture, in that video, with a cigar-shaped object with smoke coming out the back of it. And that book was written many, many years ago. The interesting story behind the book, by the way, is that he wrote it with the intention of publishing it after he retired. And instead, for some inexplicable reason, he just put it away. After he passed on, his daughter found the manuscript, and that was how it got published. And for all of those years, the skeptics were saying no professional has ever seen one of these things. Whereas Doctor Hill, who was one of NASA's leading aeronautical engineers, had not only seen them but actually used his observations in his engineering work. And incredibly, it's a similar UFO to the one that was that is in the video.
@@ -827,7 +845,7 @@ Well, no, it's not in the sense that it's about a lot of new ideas. I would say,
 Oh, yes, perhaps, but it's not. You know, I've read Conversations with God, and yeah, it's not the same thing at all. In fact, I think part of the mystery is the reader has got to decide who the conversation is with.
 
 [01:24:43] Whitley Strieber:  
-It is with. The book is- the book, you know, Linda Howe and I were talking about the book earlier, and I think it was yesterday. And she was, she it made her very uneasy. She was saying it, you know, it's full of contradictions, and it forces you to ask questions. Yes, this is basically the reason that I don't think it's demonically inspired at all, because it's not trying to force you to believe anything. It is instead making you ask hard questions about yourself and the world around you, and that's what makes it different.
+Is with. The book is- the book, you know, Linda Howe and I were talking about the book earlier, and I think it was yesterday. And she was, she it made her very uneasy. She was saying it, you know, it's full of contradictions, and it forces you to ask questions. Yes, this is basically the reason that I don't think it's demonically inspired at all, because it's not trying to force you to believe anything. It is instead making you ask hard questions about yourself and the world around you, and that's what makes it different.
 
 [01:25:19] Art Bell:  
 All right, let's take some calls, Whitley. First-time caller line, you're on the air with Whitley Strieber.
@@ -1172,7 +1190,7 @@ No, you can't.
 without it really being a big deal. And that's what keeps me hot on it, I guess. I don't know.
 
 [01:52:45] Whitley Strieber:  
-Well, I sure hope it's a big deal. I think I know some people who are going to find out for certain what it is sooner or later. And if they do, I'll publish it. So far, though, I haven't got anything definite. But as I say, there are people who, in the, I'll be enough in the futurist community who are inevitably going to find out the truth.
+Well, I sure hope it's a big deal. I think I know some people who are going to find out for certain what it is sooner or later. And if they do, I'll publish it. So far, though, I haven't got anything definite. But as I say, there are people who, in the, oddly enough, in the futurist community who are inevitably going to find out the truth.
 
 [01:53:07] Art Bell:  
 Watch it be some big movie production company with a remake of the movie It. Yeah. Yeah. East of the Rockies, you're on the air with Whitley Strieber. Good morning.
@@ -1207,14 +1225,14 @@ I've never actually read them though.
 [01:53:46] Caller 7 (Becky):  
 Oh gosh, he's got. I can't remember which of his books because I've read every single one. But one of his books has a character in him, such as the gentleman you're speaking of, and he never was really sure if the guy was an angel or what he was, but he had the same effect, and he taught him day after day, and they would meet, and I'm sure there's many listeners out there that would know what name of which book it was, but I'm just not good on remembering the name of all of his million books. But anyway, I like you, Whitley, have had many, many high strangeness experiences in my life, and just in the last three years, I started getting a raise between my index finger and my middle finger after having had an X-ray for carpal tunnel, where they make you bend your hand really straight with your fingers flat out on the table, and it was after that X-ray, this ray started coming up where it started bugging the dickens out of me and I messed with it and messed with it until a really strange object finally did come out. We never did get it all out. Part of it is still in there. And I never did go back to see if the X-rays showed anything on it or not. But I wondered, did you see this object that you're talking about, the claw?
 
-[01:55:07] Whitley Strieber:  
-Yeah, it's a little claw.
+[01:55:09] Whitley Strieber:  
+Yeah, it's a little claw. You know, the- Go ahead.
 
 [01:55:14] Art Bell:  
 No, no, go ahead, Whitley.
 
-[01:55:24] Whitley Strieber:  
-Okay, it's a little. It's small. It's a little curved claw. It's clearly a claw. And you know, Dr. Roger Leir has removed objects like she's described from a lot of people, and it would be interesting probably to him if she were to get in touch with him. I think his website is `www.alienscalpel.com`.
+[01:55:16] Whitley Strieber:  
+Okay, it's a little- It's small. It's a little curved claw. It's clearly a claw. And you know, Dr. Roger Leir has removed objects like she's described from a lot of people, and it would be interesting probably to him if she were to get in touch with him. I think his website is `www.alienscalpel.com`.
 
 [01:55:46] Art Bell:  
 There's a name.
@@ -1274,10 +1292,10 @@ Yeah, well, there is a definite implication that souls can be in jeopardy. But o
 That's true.
 
 [01:58:43] Whitley Strieber:  
-It's just that he sort of demythologizes it and brings it into a kind of a natural thing. Okay.
+It's just that he sort of demythologizes it and brings it into a kind of a natural thing.
 
-[01:58:50] Art Bell:  
-First-time caller line, you have reached the air with Whitley Strieber and Art Bell.
+[01:58:49] Art Bell:  
+Okay. First-time caller line, you have reached the air with Whitley Strieber and Art Bell.
 
 [01:58:54] Caller 9:  
 Well, this is an utter pleasure, Art. I sure am glad to get to talk to you.

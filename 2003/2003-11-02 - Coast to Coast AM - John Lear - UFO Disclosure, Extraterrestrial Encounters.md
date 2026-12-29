@@ -254,10 +254,28 @@ Well, a telescope of that power would actually give you pretty good resolution i
 Oh, it was perfect. I saw it. There was no doubt about it.
 
 [00:35:16] Art Bell:  
-How much could you see, John, beyond a glowing disc? That was it. That was it. No further detail of the craft itself, or could you even estimate by distance the size?
+How much could you see, John, beyond a glowing disc?
 
-[00:35:29] John Lear:  
-No. And so we stayed around for another couple of hours, and nothing happened. So we went home, and then the next Wednesday night, I was on a trip, airline trip, and I couldn't go. But I called Bob, and I said, you know, what's going on? He said, we're going fishing tonight, which I knew, you know, they're going up to Groom Lake, and so that was the night that I think Jim Tagliani went and George Knapp, and I think that's when George got the film that he got, then the third night, which was the following Wednesday, was March 6th, and that's when we went up and we had all the you know the Geiger counters and the cameras and everything, and that's when we got caught. And we were going down the road that that access to the back gate of Groom Lake, and I kept saying, "Come on, let's stop here."
+[00:35:19] John Lear:  
+That was it.
+
+[00:35:20] Art Bell:  
+That was it.
+
+[00:35:20] John Lear:  
+That was it.
+
+[00:35:21] Art Bell:  
+No further detail
+
+[00:35:22] John Lear:  
+No.
+
+[00:35:22] Art Bell:  
+of the craft itself, or could you even estimate by distance the size?
+
+[00:35:28] John Lear:  
+No. No. And so we stayed around for another couple of hours, and nothing happened. So we went home, and then the next Wednesday night, I was on a trip, airline trip, and I couldn't go. But I called Bob, and I said, you know, what's going on? He said, we're going fishing tonight, which I knew, you know, they're going up to Groom Lake, and so that was the night that I think Jim Tagliani went and George Knapp, and I think that's when George got the film that he got, then the third night, which was the following Wednesday, was March 6th, and that's when we went up and we had all the you know the Geiger counters and the cameras and everything, and that's when we got caught. And we were going down the road that that access to the back gate of Groom Lake, and I kept saying, "Come on, let's stop here."
 
 [00:36:23] Art Bell:  
 How close were you allowed to get?
@@ -467,10 +485,7 @@ You know, we run into the same thing with Richard as we run in with UFO people. 
 Yes.
 
 [00:57:02] John Lear:  
-Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you'd be able to go to Malin Space Systems, download the film yourself, and look at it yourself.
-
-[00:57:17] Art Bell:  
-You didn't have to go buy a CD.
+Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you'd be able to go to Malin Space Systems, download the film yourself, and look at it yourself. You didn't have to go buy a CD.
 
 [00:57:19] Art Bell:  
 Yeah, it's incredible stuff. I mean, from the air, to me, it looks very city-like, John. That would imply a gigantic civilization that at least at once at one time you know was on Mars without question.
@@ -763,8 +778,14 @@ Absolutely.
 [01:37:28] Art Bell:  
 Very disturbing concept. Or do you hold out that there would be? I mean, you said absolutely. Do you hold out there would be a God separate from?
 
-[01:37:41] John Lear:  
-No, that's opinion. No, there's not anybody else. There's just there's us them. Now I'm going to get a lot of flak over that, but in fact, you know that's the story.
+[01:37:40] John Lear:  
+No. No, that's opinion. No, there's not anybody else. There's just there's us them. Now I'm going to get a lot of flak over that, but
+
+[01:37:48] Art Bell:  
+Yep.
+
+[01:37:49] John Lear:  
+In fact, you know that's the story.
 
 [01:37:53] Art Bell:  
 Well, that's the story that never can be told, right?
@@ -805,11 +826,11 @@ Well, yeah, they might decide to clean out the petri dish and say, "Well, boy, y
 [01:40:15] Art Bell:  
 I wonder if they consider us in that manner as a mistake. Any clues as to how the experiment is going?
 
-[01:40:27] John Lear:  
-No, no.
+[01:40:25] John Lear:  
+No.
 
-[01:40:29] Art Bell:  
-I look the environment, and maybe the picture isn't big enough. But you know, I see the North Pole melting, the Antarctic melting, all these really weird things going on right now in our environment, and that would seem to be a real troubled spot for us. But again, I may not be looking at a big enough picture. I don't know. I mean, does that give us a failing grade? Is there some greater thing that we are to attain for them? I wonder what the nature of the experiment is, John.
+[01:40:28] Art Bell:  
+No, huh? I, I look at the environment, and maybe the picture isn't big enough. But you know, I see the North Pole melting, the Antarctic melting, all these really weird things going on right now in our environment, and that would seem to be a real troubled spot for us. But again, I may not be looking at a big enough picture. I don't know. I mean, does that give us a failing grade? Is there some greater thing that we are to attain for them? I wonder what the nature of the experiment is, John.
 
 [01:41:03] John Lear:  
 I wouldn't even know what the experiment was about, and the reason is because every time you learn something new, the first thing the guy who's going to tell it is, well, to know to understand this. First, you have to know about so-and-so. Do you know about so-and-so? No.
@@ -1028,10 +1049,10 @@ Miss flying. I don't miss the constant. You know, am I going to bust an altitude
 40 years. That's a lot of flying, John. How many miles? Any idea?
 
 [02:03:40] John Lear:  
-No, no miles.
+No, no miles. No idea.
 
-[02:03:41] Art Bell:  
-No idea. I would think every now and then you'd sit down and think about, well, maybe how many has it been, how many million or whatever. How do you think people tonight are going to react to a lot of what you've said? I mean, we're going to get to phone lines here shortly. What do you think the reaction will be like?
+[02:03:43] Art Bell:  
+I would think every now and then you'd sit down and think about, well, maybe how many has it been, how many million or whatever. How do you think people tonight are going to react to a lot of what you've said? I mean, we're going to get to phone lines here shortly. What do you think the reaction will be like?
 
 [02:04:00] John Lear:  
 I really don't know. It's, you know, I said a lot of things that, you know, I can back up most of it, and I'm just really surprised with the information I gave that people say, "Yeah, hey, let's go for it. I want to know the truth." And that surprises me
@@ -1778,7 +1799,7 @@ Okay, I'm trying to figure out, though. My question is, why, if we believe that 
 John? Okay, hold on here. John,
 
 [02:45:30] John Lear:  
-We're not saying they're God. They're in charge of the experiment. If you want to call them God, fine, but they're not God.
+No, we're not saying they're God. They're in charge of the experiment. If you want to call them God, fine, but they're not God.
 
 [02:45:43] Art Bell:  
 But in some ways, you come to that conclusion. I mean, our makers, our creators, the controllers of the experiment. I don't know. If we ever create...

@@ -104,7 +104,13 @@ Yes, they seem they're instantaneously connected, no matter how far they are fro
 Right, instantaneously is the word. In other words, perhaps even exceeding. If we're talking about communication, and we'll get to that. If we were, it would be at the speed of light or better, right?
 
 [00:19:31] Nassim Haramein:  
-Yeah, way faster. Way faster. Yeah, it's instantaneous. No matter how far it is.
+Yeah, oh yeah, way faster.
+
+[00:19:33] Art Bell:  
+Way faster.
+
+[00:19:33] Nassim Haramein:  
+Because it's in- yeah, it's instantaneous. No matter how far it is.
 
 [00:19:37] Art Bell:  
 What you saying?
@@ -525,10 +531,16 @@ It's more like a depression.
 A depression. Okay.
 
 [01:08:15] Nassim Haramein:  
-Gradient,
+Gradient. Yeah.
 
 [01:08:15] Art Bell:  
-Okay. All right, so scaled up, one could imagine a craft.
+Okay. All right, so-
+
+[01:08:17] Nassim Haramein:  
+Exactly.
+
+[01:08:18] Art Bell:  
+So scaled up, one could imagine a craft.
 
 [01:08:25] Nassim Haramein:  
 That's right. And this is why NASA has been testing this drive and got positive results from it.
@@ -887,7 +899,7 @@ Well, yeah, but Earth 2.0, sir, implies exactly that, that there would be things
 But wouldn't we have to plant
 
 [01:43:26] Nassim Haramein:  
-Well
+Well, you know-
 
 [01:43:26] Caller 1 (Michael):  
 Food?
@@ -1109,10 +1121,16 @@ Right? It would have a very devastating effect on many of our devices. Already, 
 Actually, that happened down in Florida. They had to actually reorient runways or something. It was a big mess down there because of
 
 [01:59:08] Nassim Haramein:  
-That's right because of the pole drifting. Yeah, so it really could produce some very big challenges on our planet if the pole shift happened in a very sudden way. Especially if it's more gradual, we may be able to adjust some of our technologies. But as we were discussing earlier, if it dropped dramatically in strength, it would be a big problem in terms of the radiation we receive both from the galactic cosmic rays and from our sun. So it
+That's right because of the pole drifting. Yeah, so it really could produce some very big challenges on our planet if the pole shift happened in a very sudden way. Especially if it's more gradual, we may be able to adjust some of our technologies. But as we were discussing earlier, if it dropped dramatically in strength, it would be a big problem in terms of the radiation we receive both from the galactic cosmic rays and from our sun. So it-
 
-[01:59:51] Art Bell:  
-Well, no, it-go ahead, go ahead caller.
+[01:59:51] Caller 6 (John):  
+Oh, well-
+
+[01:59:52] Nassim Haramein:  
+You know, it- go ahead.
+
+[01:59:54] Art Bell:  
+Go ahead, caller.
 
 [01:59:56] Caller 6 (John):  
 No, I'm sorry. I thought that our magnetic field is decreasing now, and that's an indication of pole shift. Is that correct?
@@ -1514,7 +1532,13 @@ Oh, I'm cool with that.
 And people can go there and download my papers. There's all sorts of information. Actually, you know what's really cool to read is the articles that we publish there. So if you go to the news and frequently asked questions, you can get on our articles list. And actually, we just published an article on the EM drive and all this stuff. And as well, we have an online academy with a very extensive course that gives all of the details of the theory, what it means, how it applies to our lives, and you know, and every month I go online, and I answer all the questions that people have that are taking the course, and so there's all sorts of ways people can participate. They can become a member of our foundation, nonprofit foundation, research foundation, and get updates on what we're doing and all this. So, resonance.is is our website.
 
 [02:25:55] Art Bell:  
-What a neat URL, resonance.is. On the phone, hello there. You're on Midnight.
+What a neat URL, resonance.is.
+
+[02:26:00] Nassim Haramein:  
+Yeah.
+
+[02:26:00] Art Bell:  
+On the phone, hello there. You're on Midnight.
 
 [02:26:04] Caller 13:  
 Hello.

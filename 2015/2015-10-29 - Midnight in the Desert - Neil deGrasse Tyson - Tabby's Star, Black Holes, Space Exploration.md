@@ -530,10 +530,10 @@ They're the only one. And I used to say that we hitch a ride with them, but in f
 Wonderful.
 
 [00:55:11] Neil deGrasse Tyson:  
-For sure, and-
+For sure, and so-
 
 [00:55:14] Art Bell:  
-So, no, that's good. I'd rather not have to go to war to achieve it, but you know what? Right now, if you look at what's going on in the world with Russia and Syria and the proxy wars and all the rest of this baloney, China with their islands, us with sailing by them, we're getting closer to the old Cold War by the minute.
+No, that's good. I'd rather not have to go to war to achieve it, but you know what? Right now, if you look at what's going on in the world with Russia and Syria and the proxy wars and all the rest of this baloney, China with their islands, us with sailing by them, we're getting closer to the old Cold War by the minute.
 
 [00:55:30] Neil deGrasse Tyson:  
 Yeah, that's a scary prospect because things are not becoming less tense; they're becoming, it appears, more tense. And with us putting our warships near the Chinese islands that they're building, in that same article that I read of this was when I learned that the Chinese had put one of their warships off the coast of Alaska when President Obama was visiting Alaska. So it's like tit for tat kind of war games going on. And so I don't know what the long-term future of that is, but maybe the only thing that'll keep us safe is that everybody, you know, everybody's in debt to everybody else.
@@ -670,7 +670,7 @@ Sure.
 You're creating a 72-degree habitat with a farm inside, and I would question why you might do that. It seems to me much more fun to just have a quick vacation there and then come back, not try to just live there. I mean, what's I don't see the point of making that your permanent residence since it is supremely hostile to human physiology to step outside.
 
 [01:10:15] Art Bell:  
-Yes, it is immediately. So it would be doable, but the question is why?
+Yes, it is. Immediately so, yes. So it would be doable, but the question is why?
 
 [01:10:24] Neil deGrasse Tyson:  
 Yeah, I would say what I mean. Definitely have an outpost like we have outposts on Antarctica. There are no permanent residents of Antarctica, for example. And by the way, Antarctica is balmier and wetter than Mars. And I don't see people lined up to you know live in condominiums in Antarctica. So the same challenge would apply to Mars. You really you'd have to terraform Mars to make it someplace you want to go hang out. And I don't have a problem with that. Which is nowhere near. You know, we can't predict next week's weather, much less terraform an entire planet and turn it into Earth. So we're a long way. I don't know how long. You know, 100 centuries away, perhaps. Don't know, but
@@ -768,7 +768,7 @@ Go ahead.
 You know what I wonder is if this is more hopeful thinking here. If that kind of attitude and that kind of state of mind is actually incompatible with wielding weapons of the power to actually effect that kind of outcome, because you have to know how the laws of physics work. You have if you want to blow up the world, you have to have and to study to learn how to do that. At some point, maybe you'll question the role of your personal beliefs in inflicting it upon other people. No matter what your personal beliefs are, or taking it or trying to. It's one thing to convince people because they, you know, you preach to them. It's another thing to bring them on by force. And by the way, many of the successful religions over the years accomplished their success by just such activities, right? We can see, we can speak of peaceful Christians today, but there's whole episodes where that was not the case. We all know, and so there was. So we're talking about modern society and post Dark Ages modern society. And for that to function as we would hope, as civilized people, then some something's got to give at some point-
 
 [01:22:03] Art Bell:  
-Something will give, or-
+Yeah, something will give, all right.
 
 [01:22:04] Neil deGrasse Tyson:  
 Otherwise, I don't know that we can move forward.

@@ -727,7 +727,7 @@ Good, be our guest. And -
 So I am. I've always been curious. I've seen this done on television in the movies, of course. But what is it really like when you actually put your foot down and step on these hot coals? What do you feel?
 
 [00:45:03] Claude Swanson:  
-Well, what Tony Robbins does is go through some of his procedures to put you into a special state before you start walking. They call anchors, NLP, is a whole procedure to kind of get you in a very high energy state where you're not thinking about the coals. And one piece of advice is don't try to think about the coals or try to feel them. And so I begin walking across, and you have little mantras that - "cool moss, cool moss" - as you walk across the coals.
+Well, what Tony Robbins does is go through some of his procedures to put you into a special state before you start walking. They call anchors, NLP, is a whole procedure to kind of get you in a very high energy state where you're not thinking about the coals. And one piece of advice is don't try to think about the coals or try to feel them. And so I begin walking across, and you have a little mantra. You say, "Cool moss, cool moss," as you walk across the coals.
 
 [00:45:33] Art Bell:  
 Really.
@@ -1591,7 +1591,7 @@ No, it was dramatic.
 It was dramatic, but I think the best cases - and there's been a lot of them done. I talk about some of them in the book - are the remote healing where there are either you know non-human subjects who don't know what to expect, or in the good randomized studies where they're humans but they don't know what's being done to them. So again, the placebo is kind of you know canceled out there.
 
 [01:42:18] Art Bell:  
-Well, I'll tell you. Until I understood the possible, or even now I think probable, power of consciousness, Doctor, I really thought this healing stuff was a bunch of bunk. Honestly, but you know it explains it. I mean, if there can be this effect that we're talking about, it's not placebo. It's real, and we're getting enough proof now that it's real from the hardcore scientific community -
+Boy, I'll tell you. Until I understood the possible, or even now I think probable, power of consciousness, Doctor, I really thought this healing stuff was a bunch of bunk. Honestly, but you know it explains it. I mean, if there can be this effect that we're talking about, it's not placebo. It's real, and we're getting enough proof now that it's real from the hardcore scientific community -
 
 [01:42:46] Claude Swanson:  
 Yeah.
@@ -1942,7 +1942,13 @@ Now I'm not a closed-minded person, but to me this sounds somewhat arbitrary. An
 I'm shaking my head.
 
 [02:02:08] Caller 18:  
-You would get. Well, I would think you would get different results depending on the relative strength of the person holding the supplement and the person pushing down on the arm.
+You would get-
+
+[02:02:08] Claude Swanson:  
+Well, I'm-
+
+[02:02:09] Caller 18:  
+I would think you would get different results depending on the relative strength of the person holding the supplement and the person pushing down on the arm.
 
 [02:02:16] Claude Swanson:  
 Sure, I'm familiar with this method, and I understand. I mean, I share your concerns, and that the same questions that first occurred to me. I recently met a kinesiologist who's very, very, very good. I mean, I think there's some skill, some training involved with learning how to push down and how to detect when there's a real weakening and when there's not. You know, of course, the theory is that, and this all goes back to the subconscious mind. That somehow the subconscious mind knows these things, even when the conscious mind does not, and therefore the weakening is occurring at the subconscious level, and somehow psychically the subconscious is able to connect in with these different materials and recognize which ones are good and which ones are not. I've had that a couple times with me, and I think that there's something to it. But again, I think you're right that there's a skill also to be able to detect when a real weakening is occurring. So, and you know, it's one of those areas that fits in with all the other topics we're talking about tonight. You know, it's the same type of thing. It certainly goes against the conventional science, but I think there's something to it.

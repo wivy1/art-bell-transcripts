@@ -350,7 +350,13 @@ So now, now we're going to have to depend on people like you.
 Well, I'm here for you.
 
 [00:31:38] Art Bell:  
-Really? I mean, you would go down. I would. And then let's say get in a phone booth or hold on to a cell telephone.
+Really? I mean, you would go down.
+
+[00:31:41] Caller 6 (Glenn):  
+I wouldn't have to.
+
+[00:31:41] Art Bell:  
+And get- and then let's say get in a phone booth or hold on to a cell telephone.
 
 [00:31:46] Caller 6 (Glenn):  
 I wouldn't have to go down. I just
@@ -1025,10 +1031,10 @@ From the same house.
 Yeah, this house was extremely active, and a lot of it, and you'll hear this in the recordings, seems to be the kid. I mean, you'll hear the kid. They've seen the kid. We've seen the kid being there. When we first pulled up into the driveway, the first night we went and conducted a preliminary investigation, the two owners of the house were sitting out on the driveway, and they wouldn't even go in their house. And as soon as we pulled in, we saw they had. It's like it's a three-story home, no, a two-story home. And up on the second story, there's two sets of windows. And we had just pulled in, and I looked up and saw something walk across the window. It was almost like a shadow. And I immediately asked the owner, "Is anybody inside the house?" And he said, "No, no one's inside the house. We're sitting out here waiting for you."
 
 [01:05:59] Art Bell:  
-And.
+Uh-huh.
 
 [01:06:00] Brendan Cook:  
-I asked, "Well, is there a ceiling fan maybe that you know was spinning around that might have caused that shadow?" And he said, "No, there's no ceiling fan in that room." So, and I think all of us saw it. All four members of the GIS that were there and the two owners of the house all saw this in the window.
+And I asked, "Well, is there a ceiling fan maybe that you know was spinning around that might have caused that shadow?" And he said, "No, there's no ceiling fan in that room." So, and I think all of us saw it. All four members of the GIS that were there and the two owners of the house all saw this in the window.
 
 [01:06:17] Art Bell:  
 Has this caused the man who I don't want to name, and I hope you won't, has this caused the man, the undertaker, to rethink what he's doing for a living?
@@ -1885,8 +1891,14 @@ That's just a piece of crap my kid let me use.
 [01:51:22] EVP recording:  
 I'll hurry back. I'll hurry back. I'll hurry back.
 
-[01:51:39] Art Bell:  
-Same guy. Yeah. Hurry back. Well, you know, maybe these entities really do like- you know, I mean, often that other on the other side, obviously they're not noticed or you know even imagined frequently to be present by the living.
+[01:51:35] Art Bell:  
+Same guy.
+
+[01:51:36] Barbara McBeath:  
+Yeah.
+
+[01:51:37] Art Bell:  
+Hurry back. Well, you know, maybe these entities really do like- you know, I mean, often that other on the other side, obviously they're not noticed or you know even imagined frequently to be present by the living.
 
 [01:51:56] Barbara McBeath:  
 That's correct.
@@ -2243,10 +2255,10 @@ Well, no, no, we do go to a lot of cemeteries, but that's not to say we record t
 We'll try them out and see, you know.
 
 [02:08:54] Brendan Cook:  
-But the thing is, we also like cemeteries. I mean, I think they're just beautiful places in the first place. I mean, not so much very easy, accessible.
+But the thing is, we also like cemeteries. I mean, I think they're just beautiful places in the first place. I mean, not so much just for-
 
-[02:09:02] Barbara McBeath:  
-You know,
+[02:09:01] Barbara McBeath:  
+They're easy accessible, you know.
 
 [02:09:02] Brendan Cook:  
 Yeah.

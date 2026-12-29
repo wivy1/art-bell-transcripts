@@ -1766,10 +1766,16 @@ Pardon me?
 Holy fungus, huh.
 
 [01:58:56] Caller 13 (Jan):  
-You mentioned certain things like you said grasses, and I you were I see you said wheat, you said I think you said corn, you said maize,
+You mentioned certain things like you said grasses, and I you were I see you said wheat, you said I think you said corn, you said-
 
 [01:59:04] Edward A. Dames:  
-Huh? Maize, sorghum, wheat. I don't know about corn.
+Maize.
+
+[01:59:05] Caller 13 (Jan):  
+Huh?
+
+[01:59:05] Edward A. Dames:  
+Maize, sorghum, wheat. I don't know about corn.
 
 [01:59:10] Caller 13 (Jan):  
 Okay, then my question is, if I'm going to let's say move to the western area by the in Montana Glacier National Park, and I want to grow some foods. Which ones can I safely grow that are not going to be affected by this? Things that are underground, like potatoes and onions, and
@@ -1970,9 +1976,12 @@ You are right. You are correct. What you just said is exactly right. As Ed said,
 And if you have the faith, you're not worried about it.
 
 [02:08:00] Edward A. Dames:  
-I'm preaching to the choir.
+I- you're preaching to the choir.
 
-[02:08:02] Caller 15:  
+[02:08:03] Art Bell:  
+You're exactly right.
+
+[02:08:03] Caller 15:  
 How do we make this a reality? Is what I'm.
 
 [02:08:07] Art Bell:  

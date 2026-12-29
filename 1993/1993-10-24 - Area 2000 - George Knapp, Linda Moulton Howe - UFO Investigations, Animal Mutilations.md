@@ -585,10 +585,10 @@ Now there may be some other political agenda that's going on. I certainly believ
 All right.
 
 [01:01:19] George Knapp:  
-At some people at your mind.
+As some people have surmised.
 
 [01:01:20] Art Bell:  
-All right. Good evening. You're on the air with George Knapp from Jackie Gaughan's Hotel. Where are you calling from?
+All right. Good evening. You're on the air with George Knapp from Jackie Gaughan's Plaza Hotel. Where are you calling from?
 
 [01:01:27] Caller 2:  
 San Diego.
@@ -734,7 +734,7 @@ Oh, I find that completely credible. I don't know. The human mind is trained to 
 I think if it is a program of conditioning, it has worked, and if it is not, it has the same effect.
 
 [01:13:23] Art Bell:  
-All right, let's keep going. From Jackie Gonzalez Hotel, you're on the air with George Knapp. Good evening. Where are you calling from, please?
+All right, let's keep going. From Jackie Gaughan's Plaza Hotel, you're on the air with George Knapp. Good evening. Where are you calling from, please?
 
 [01:13:29] Caller 5:  
 Barac, Barra, California.
@@ -743,7 +743,7 @@ Barac, Barra, California.
 All right, go right ahead.
 
 [01:13:31] Caller 5:  
-Art, on In Search of, was watching the crop circle section, and they said that they caught one being made. I think somebody should look into that. They said that they were researching the tape.
+Art, on In Search of, I was watching the crop circle section, and they said that they caught one being made. I think somebody should look into that. They said that they were researching the tape.
 
 [01:13:41] George Knapp:  
 Well, I know that there have been a couple of times when they have seen these odd aerial things flying over the circles. Whether or not they've seen one actually made, I haven't seen that tape. I know I've seen video of.
@@ -871,13 +871,13 @@ Well, yeah, he's got a good story, but he won't look you in the eye.
 Well, no, no, I don't know if that's fair. I listened to the man for several hours. I don't know whether you heard the show I did with him or not. But he was pretty convincing, pretty credible. I don't know what he's like in person.
 
 [01:21:17] Caller 8:  
-That's where I had the problem. In other words, it was credible. Everything. Yeah,
+That's where I had the problem. In other words, it was credible. Everything that-
 
 [01:21:20] Art Bell:  
-But there are people, you know, who
+Yeah, but there are people, you know, who-
 
 [01:21:22] Caller 8:  
-I'm not. You know, I'm not the last face on anything.
+I'm not- You know, I'm not the last say-so on anything.
 
 But the other thing I want to talk to you about is that I saw something 2 years ago down at the Salton Sea, and it was right where they have their bombing area down there. And we were out camping out there for about four or five days, and at night time we saw these two objects go through the sky so slowly, and there was no sound of an engine or anything, and we could see like the lights on them. It appeared like there were some kind of windows or something.
 
@@ -916,7 +916,7 @@ I am.
 Yes, sir.
 
 [01:23:38] Caller 9:  
-Just wondering how the Democrats are bringing back to the election how they got away with.
+Just wondering how the Democrats, referring back to the election, how they got away with-
 
 [01:23:43] Art Bell:  
 I'll tell you what. You're- I know what you're doing. You're listening to my syndicated program in St. Louis, aren't you?

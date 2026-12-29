@@ -116,13 +116,19 @@ Well, you know, people have an idea of what living on an island is like, and it'
 Yeah, but isn't that the price of paradise?
 
 [00:17:26] Caller 2:  
-Well, yes, because like take today for example, I spend three hours on the beach watching you know beautiful women.
+Well, yes, because like take today for example, I spend three hours on the beach watching you know beautiful women, so-
 
 [00:17:34] Art Bell:  
-So, oh,
+Oh, you poor, poor man.
 
 [00:17:35] Caller 2:  
-They're trade-offs, right, Art? They're always trade-offs. Yeah, everything in life.
+There are trade-offs, right, Art? There are always trade-offs
+
+[00:17:38] Art Bell:  
+Yeah.
+
+[00:17:38] Caller 2:  
+In everything in life.
 
 [00:17:39] Art Bell:  
 It sounds like you have really just traded most away. Well, you lucky dog, you.
@@ -359,10 +365,10 @@ Well, let me try it myself here. Okay. Got a computer right here. When we send a
 Yeah. I'm really, you know, interested in it.
 
 [00:31:09] Art Bell:  
-Okay. Are you on a cell phone?
+Okay. Are you on a cell phone or-
 
 [00:31:11] Caller 4:  
-No, I'm.
+No, I'm-
 
 [00:31:12] Art Bell:  
 Beeping.
@@ -674,10 +680,28 @@ Super. Which is your email? www dot.
 No, no, no. Emails are never www. My email. My email is `artbell@mindspring.com`. Or `artbell@aol.com`. Either one will work.
 
 [00:42:02] Caller 8:  
-`mindspring.com`, got it, got it.
+`mindspring.com`.
+
+[00:42:03] Art Bell:  
+Right.
+
+[00:42:03] Caller 8:  
+Got it.
+
+[00:42:04] Art Bell:  
+You got it?
+
+[00:42:05] Caller 8:  
+Uh-huh.
 
 [00:42:05] Art Bell:  
-Uh-huh. All right, I gotta go, brother. Okay, is ending. Thank you very much. And if you do send it, I will share it. As I have the ghost photograph, the Japanese ghost photo video. Excuse me, it's awesome. This one will send the hairs on the back of your neck straight up, guaranteed. It's on my website now, `artbell.com`, under What's New. Check it out, and you let me know.
+All right, I gotta go, brother.
+
+[00:42:07] Caller 8:  
+Okay.
+
+[00:42:07] Art Bell:  
+Hour is ending. Thank you very much. And if you do send it, I will share it. As I have the ghost photograph, the Japanese ghost photo video. Excuse me, it's awesome. This one will send the hairs on the back of your neck straight up, guaranteed. It's on my website now, `artbell.com`, under What's New. Check it out, and you let me know.
 
 [00:43:58] Art Bell:  
 Those were the Poni-Tails, kind of an obscure song, Born Too Late. And you know that that was a problem back then, when they sang the song, today it might not be born too late. No problem. All you need is a close clone. That's what we're going to talk about. We're going to talk about cloning and a lot of other things. The ethics of cloning and stem cells. We'll certainly touch on that. And we've got a real expert coming up for you. It was irresistible after stories like this began popping up. American scientists claimed yesterday. Now this was dated to 25 November. American scientists claimed yesterday to have cloned the first human embryo spreading deep alarm among pro-life groups. If the experiments carried out by Advanced Cell Technology, one of America's leading biotechnology companies, are confirmed, it marks a major development in genetic research. The breakthrough came during research aimed at finding new treatments for diseases like Parkinson's and diabetes. The company has no plans to use cloned embryos to create actually create babies. Instead, it wants to exploit the unspecialized stem cells found in newly conceived embryos for a host of new medical treatments. Now, that's of course one side of it. The other side is there have been announcements you may have heard them already of scientists in this country who are saying if the U.S. outlaws cloning they will immediately transfer their operations to Europe. Moreover, they will be willing to, for a price, clone people in the United States over there and then have the babies sent here. So we have been searching for somebody to speak on the subject of cloning and more, and we found a professor Ronald Munson. I'll tell you more about him in a moment. He's coming right
@@ -1166,7 +1190,13 @@ Well, how do you what do you feel about the outcome with regard to stem cell res
 I think it's up in the air. I think that it's a good sign that the strong traditional coalition opposed to abortion, has divided on this topic. I think that that's a positive sign. I think that in the future, it's a question as to whether the message can be adequately conveyed to the American people what the issues are and the advantages of developing stem cell technology is. And I think that discussions such as this are crucial for providing that kind of information. Now, I know that there will be people who will forever disagree with this because they will see what lies at the base of it is, in their view, an evil, and they will not endorse something that exploits what they consider to be evil, and I respect that point of view, but my respect for that point of view doesn't mean that I have to either accept it myself, nor I think does it mean that we have to make it into public policy. We can respect people's views without using those views as the foundation for our laws.
 
 [01:24:26] Art Bell:  
-But, Professor, you agree that there are, you know, technology is just technology. Evil is within men, and there are lots and lots of evil men around the world. There's no question about it. There are. There is now we have nuclear power. I think there's still an open question about whether the world is going to, you know, ultimately survive the discovery of element 92. I don't think the book is closed on that one yet. So, really, the parallel is a pretty good one. We plowed ahead, didn't we, with atomic energy and we did. It's very, very good and sometimes and it's very, very bad sometimes. Right.
+But, Professor, you agree that there are, you know, technology is just technology. Evil is within men, and there are lots and lots of evil men around the world. There's no question about it. There are.
+
+[01:24:43] Ronald Munson:  
+There is.
+
+[01:24:43] Art Bell:  
+Now we have nuclear power. I think there's still an open question about whether the world is going to, you know, ultimately survive the discovery of element 92. I don't think the book is closed on that one yet. So, really, the parallel is a pretty good one. We plowed ahead, didn't we, with atomic energy and we did. It's very, very good and sometimes and it's very, very bad sometimes. Right.
 
 [01:25:13] Ronald Munson:  
 We have powers which can destroy us. There are nuclear powers. There are biological powers. We have to maintain at all times public discussion and public vigilance, and decide what it is that we want to do. And I think that we have learned a lot by facing threats of the past. I think that the threat of nuclear destruction has made us more aware of the possibility that we, as a species, could cease to exist.
@@ -1415,7 +1445,19 @@ I think that there are people, though, when they would get beyond the immediate 
 Yeah, but they wouldn't be unhappy with that. They would be happy with that. I understand the moral objections to slavery as practiced in this country, you know, years ago. Obviously, because we're talking about equals. In this case, we're not talking about equals, are we? We're talking about something entirely different.
 
 [01:53:49] Ronald Munson:  
-We are talking about something entirely different. How did we get these creatures to begin with? Made them. We made them. We made them in a way that we would regard them as being happy, we would have them regard themselves as being happy. Right, but not from our standpoint, because we would in effect be treating them as less than human.
+We are talking about something entirely different. How did we get these creatures to begin with?
+
+[01:53:54] Art Bell:  
+Made them.
+
+[01:53:55] Ronald Munson:  
+We made them. We made them in a way that we would regard them as being happy, we would have them regard themselves as being happy.
+
+[01:54:05] Art Bell:  
+Right.
+
+[01:54:05] Ronald Munson:  
+But not from our standpoint, because we would in effect be treating them as less than human.
 
 [01:54:11] Art Bell:  
 But that's our prejudice. It's not a fact. It's not science. It's our prejudice. We would begin feeling guilty, or like we were doing something immoral.
@@ -2030,7 +2072,13 @@ Hold it, sir. Back up. If you have 100,000 people, you mean that needs something
 Yes.
 
 [02:41:01] Art Bell:  
-Uh-huh. If you've been listening carefully about stem cell research, we're discussing the possibility of regeneration of or growing of specific organs. Okay. Wouldn't need a clone at all for that.
+Uh-huh. If you've been listening carefully about stem cell research, we're discussing the possibility of regeneration of or growing of specific organs. You wouldn't-
+
+[02:41:14] Caller 11:  
+Okay.
+
+[02:41:14] Art Bell:  
+Wouldn't need a clone at all for that.
 
 [02:41:17] Caller 11:  
 You wouldn't need a clone at all for that.

@@ -1072,7 +1072,7 @@ I quite agree. I quite agree. The only sticking points for me are, for example, 
 And as promised, she barely made it in for the room cloned. I think Ramona is up on AOL. My wife is on AOL in the chat room known as the Grassy Knoll. Interesting name, huh? What you do is go on AOL, hit keyword up at the top, and just type in the name Art Bell, with or without a space. It will take you to the right area. Then you check on Grassy Knoll, and boom, you're in the chat room. So she's up there right now, hopefully answering not embarrassing questions. Now, callers trying to label you from Gary in San Diego. I believe we are much alike in our views. When I am asked where I stand on the political spectrum, I respond a conservative libertarian. This is not to be confused with the Republican Party platform or the tinge of chaos and lack of values that may follow a libertarian government. After all, there are moderate Republicans, conservative Democrats, Reagan Democrats, etc. Try this on for size and see if it fits. I don't know if any label fits me, as you can well tell by now. Art, if you ever decide to retire from radio, I can see you and Ramona in bib overalls and straw hats running Art Bell's Emporium of Weirdness on Highway 395, the Celestial Highway. Actually, it's the I think it's the what do they call that 395? It's the Extraterrestrial Highway, isn't it? Think of it, Art Spartz, the Demon Seeds, and now the chicken-killing chaff from New York, all on display for the edification and amazement of the masses of Art Bell fans. Yeah, the museum of weird, maybe with a two-headed snake thrown in. Dear Mister Bell, will you kindly reread the part of the letter regarding the radiation of light from the bismuth sample? It's very important. Well, actually, it was from the bismuth magnesium zinc sample, and it simply said that that after the crash glowed for three hours, and that wasn't from Dan. That was from our anonymous friend who sent the samples. Dear Art, the most simple explanation for the chicken-killing foil stuff you just described is chaff. Yes, we know. Military aircraft have dumped billions of tons of it in exercises and war since World War II. Even gets shot out of cannons. I'm surprised an old ham like you didn't recognize it. Well, it doesn't look like chaff, sir. Chaff is simply tin foil. Yes, I know, but it shouldn't kill chickens. Maybe if they pecked at it and choked. More likely, the farmer was just trying to get his pound of flesh out of the government after getting a bunch of chaff dumped on him. But who knows? Yes, you're right. It doesn't look like chaff. I've seen chaff, sir, and this does not look like chaff. And then this art regarding Art's Parts. If the parts are what we believe them to be, as advertised, that is, with the enormous risk the government took on to cover up an event of such significance, with all the people and possible security leaks involved. They surely would have a game plan for what is happening now. Interesting times, best will. Interesting times indeed, will. And the plan, for all I know, I'm part of the plan. I'm not surprised that Dan got a visit from the security people. I'm not surprised at all, because he is the link, or at least I could see how he could be a link to closing the gap between the information we have and what we think it is, so it makes sense. East of the Rockies, you're on the air. Hi.
 
 [01:24:49] Caller 9:  
-Yeah. Good morning, Roy.
+Yeah. Good morning, Art.
 
 [01:24:50] Art Bell:  
 Good morning.
@@ -1764,13 +1764,19 @@ I recall. Yes.
 And he developed a microwave weapon. Why? I think they just shut off all the power out west so they could get to him.
 
 [01:55:28] Art Bell:  
-You think so?
+You think so, huh?
 
 [01:55:29] Caller 21 (Clint):  
 Yeah.
 
 [01:55:30] Art Bell:  
-Well, I, you know what I think about that power outage? Seriously, for a second, something is really, really fishy, and it relates to both outages. I've heard now three, or is it four, different explanations about what happened.
+Well, I, you know what I think about that power outage? Seriously, for a second.
+
+[01:55:34] Caller 21 (Clint):  
+Hmm.
+
+[01:55:35] Art Bell:  
+Um, something is really, really fishy, and it relates to both outages. I've heard now three, or is it four, different explanations about what happened.
 
 [01:55:48] Caller 21 (Clint):  
 Mm-hmm.
@@ -1857,7 +1863,13 @@ Because I mean, I'm a strange guy. Okay. I'm into the Gothic style. I wear fishn
 Sure.
 
 [01:58:58] Caller 22 (Aaron):  
-Like they're programmed to like anything that's strange that walks by. Let's turn my eyes away. Well. I just really feel like this world is about diversity.
+Like they're, they're programmed to like anything that's strange that walks by. Let's turn my eyes away.
+
+[01:59:04] Art Bell:  
+Well-
+
+[01:59:04] Caller 22 (Aaron):  
+I just really feel like this world is about diversity.
 
 [01:59:06] Art Bell:  
 The key to what I do is an open mind. I try to keep an open mind about things, and maybe that's why these things come to me. I don't know.
@@ -2408,13 +2420,28 @@ That's oh, I've interviewed him many times.
 And according to the last book, the second crash site was not there. Was there was a lot of coercion by the military at the time, and that probably had a lot to do with the discrepancies in the stories.
 
 [02:25:54] Art Bell:  
-Well, there's still coercion going on. Witness the Defense Intelligence Agency approaching your friend.
+Well, there's still coercion going on. Witness the Defense Intelligence Agency approaching-
+
+[02:26:00] Caller 30 (Dave):  
+Your friend.
 
 [02:26:01] Art Bell:  
-Yes,
+Yes.
 
 [02:26:02] Caller 30 (Dave):  
-Yeah, I well, Art, I grew up at Corona, a ranch about just out of Corona.
+Yeah.
+
+[02:26:03] Art Bell:  
+I-
+
+[02:26:03] Caller 30 (Dave):  
+Well, Art, I grew up at, at Corona.
+
+[02:26:07] Art Bell:  
+Yes.
+
+[02:26:07] Caller 30 (Dave):  
+A ranch about just out of Corona.
 
 [02:26:09] Art Bell:  
 Yes, sir.

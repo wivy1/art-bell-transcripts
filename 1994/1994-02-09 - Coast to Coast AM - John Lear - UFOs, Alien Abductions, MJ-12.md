@@ -384,7 +384,13 @@ The guys that you see on TV, they don't know what's going on, and the reason is 
 All right, John. Hold that thought. We'll be right back with John Lear right after this.
 
 [00:38:30] Art Bell:  
-17,000 hours. Yeah. In 17,000 hours, one would think if they're up there, you would have been one of the guys who would have seen one of them.
+17,000 hours.
+
+[00:38:32] John Lear:  
+Yeah.
+
+[00:38:32] Art Bell:  
+In 17,000 hours, one would think if they're up there, you would have been one of the guys who would have seen one of them.
 
 [00:38:38] John Lear:  
 Well, let me tell you about flying. You don't. You're not sitting there looking out the window. You're looking at your instruments, particularly when you're flying jet aircraft.
@@ -1687,7 +1693,7 @@ No.
 Why is that such a quick no? I mean, if you had a chance, an opportunity, with Bob Lazar and others, and lots of funding, would you endeavor to do it?
 
 [01:51:31] John Lear:  
-No, I think with lots of funding. No, it's very complex machinery. I don't think it can be done.
+No, I think, well, with lots of funding. No, it's very complex machinery. I don't think it can be done.
 
 I'm 52. I'm going to retire here at 60, and I hope to have you know maybe a couple of years of tending my lawn, but certainly there's nothing I want to go back and see or go forward.
 
@@ -2000,10 +2006,10 @@ So they didn't have to go around another country like we did, Turkey. We had to 
 All right, just thought I'd get that out on the toll-free line. You're on the air with John Lear. Where are you calling from, please?
 
 [02:03:43] Caller 28:  
-Seattle. Seattle.
+Seattle.
 
-[02:03:45] Art Bell:  
-All right.
+[02:03:44] Art Bell:  
+Seattle. All right.
 
 [02:03:46] Caller 28:  
 Yeah, I'd like to ask him a little more about that security that the government has that doesn't allow the president to know very much. Yeah.
@@ -2303,11 +2309,11 @@ That would be great to get those documents, wouldn't it?
 [02:13:47] Caller 33 (Dana):  
 Oh, I wish I knew the guy. I mean, that was the only time I ever talked to the guy. I moved like a week after that.
 
-[02:13:53] Art Bell:  
-Huh?
+[02:13:53] John Lear:  
+Huh.
 
 [02:13:54] Art Bell:  
-All right, thank you, John. A brain on the left and a brain on the right?
+All right, thank you. John, a brain on the left and a brain on the right?
 
 [02:13:58] John Lear:  
 Yeah, it was called bifurcated brain system. They were completely independent and separated by a ridge bone. Now, why that was, I don't know, but I remember reading the autopsy report.

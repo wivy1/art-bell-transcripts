@@ -323,7 +323,19 @@ And he said, "I agree completely."
 Well, that makes three of us then.
 
 [00:27:26] Art Bell:  
-Yeah, it does. And then he said, what? You know, what do you think? I, because I said, I'll tell you. Here's what you could spend money on. Do another Brookings report. You know, the Brookings report originally, way back was 30 years ago now. Right. Said that we couldn't handle the truth if it were dropped on our heads. Whatever it is. And I can think that if you were to do another full study at Brookings, you would come up with the same result today. Probably. That if whatever it is, whether there was a prior civilization, whether we didn't get here on Earth as we are said to have come here, Adam and Eve and you know the rest of it, if something showed up that said all that wasn't true, we couldn't handle it.
+Yeah, it does. And then he said, what? You know, what do you think? I, because I said, I'll tell you. Here's what you could spend money on. Do another Brookings report. You know, the Brookings report originally, way back was 30 years ago now.
+
+[00:27:39] Brad Steiger:  
+Right.
+
+[00:27:39] Art Bell:  
+Said that we couldn't handle the truth if it were dropped on our heads. Whatever it is. And I can think that if you were to do another full study at Brookings, you would come up with the same result today.
+
+[00:27:55] Brad Steiger:  
+Probably.
+
+[00:27:57] Art Bell:  
+That if whatever it is, whether there was a prior civilization, whether we didn't get here on Earth as we are said to have come here, Adam and Eve and you know the rest of it, if something showed up that said all that wasn't true, we couldn't handle it.
 
 [00:28:12] Brad Steiger:  
 Well, people have said to me, and I've some people say it in a accusatory manner. Some people say it in an attitude of wonderment. How can you? Okay, here we're talking now of the new book, Guardian Angels and Spirit Guides, Sex and the Supernatural, Other Worlds, Other Universes, Gods of Aquarius, Native American medicine power. How can I mean? How can you write about so many different things? Well, as I said, to me, they are all facets of the marvelous exploration that we, as spiritual entities, are permitted to engage in here on planet Earth.
@@ -500,7 +512,13 @@ So, but again, some people say, "Well, what's the thing?" You know, maybe it was
 Oh boy!
 
 [00:45:31] Brad Steiger:  
-And the next thing I knew, it was morning. Now, when I told my parents that I had seen an elf, which is the way I what I had thought I'd seen. Sure. My advantage was, again, of Danish extraction, and my mother, whether 'tis true or not, has always believed passionately she is directly descended from Hans Christian Andersen. So she then thought that I simply had inherited great Uncle Hans's imagination.
+And the next thing I knew, it was morning. Now, when I told my parents that I had seen an elf, which is the way I what I had thought I'd seen.
+
+[00:45:43] Art Bell:  
+Sure.
+
+[00:45:44] Brad Steiger:  
+My advantage was, again, of Danish extraction, and my mother, whether 'tis true or not, has always believed passionately she is directly descended from Hans Christian Andersen. So she then thought that I simply had inherited great Uncle Hans's imagination.
 
 [00:46:04] Art Bell:  
 Huh.
@@ -836,10 +854,10 @@ It's almost.
 I'm always reluctant to.
 
 [01:19:15] Art Bell:  
-Yeah, I know. It's almost dangerous for us to be even talking about this one here. I'm sure. But it's all. We're discussing this academically, at least. Right.
+Yeah, I know. It's almost dangerous for us to be even talking about this one here. I'm sure. But it's all. We're discussing this academically, at least.
 
-[01:19:26] Brad Steiger:  
-His book is privately published.
+[01:19:25] Brad Steiger:  
+Right. His book is privately published.
 
 [01:19:29] Art Bell:  
 Oh, is it really?

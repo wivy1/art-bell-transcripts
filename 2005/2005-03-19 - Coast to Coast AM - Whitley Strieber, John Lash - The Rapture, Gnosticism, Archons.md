@@ -218,7 +218,10 @@ Oh, God bless Fast Blast, and I just got a few. In a moment, we'll present it to
 Ah, so predictable. Actually, two Fast Blasts to read to you, Whitley, from Robert in Sturgis, South Dakota. The following prayers requested for Anne Strieber and Whitley. Now talks like this, rather inconsistent. And from Bob. And we'll get to that. And from Bob in Nipomo, Art, your anti-Christian messages finally, in capital letters, loosened upon us? Sorry, the rapture is not extreme. It's been around and mainstream for years and years now. Your idea that it might be dangerous because God needs believers to help for implementation is, in capital letters, very silly. Take him on, Whit.
 
 [00:25:01] Whitley Strieber:  
-Well, because God needs believers to help for implementation is a very sinister phrase,
+Well, because God needs believers to help for implementation is a very sinister phrase.
+
+[00:25:07] Art Bell:  
+Yes.
 
 [00:25:07] Whitley Strieber:  
 And wonder - one wonders what might be behind it. Number one, number two, I am a Christian.
@@ -335,10 +338,10 @@ Oh yes.
 And here's the most extraordinary part of this: the most, the one that there is one happening now. It started just as we said in Superstorm, approximately 3 million years ago, when the when biodiversity began to decline. It began to decline because Central America rose up out of the ocean, interrupted the trans tropical current it was called, and destabilized the Earth's climate, causing this fluctuating back and forth between ice ages and interglacials. And this has caused the number of different animals and plants on the Earth to start declining. So we've been in one of these extinction events for 2.8 million years. Statistically, each one lasts about 3 million years, and then has a climax during which 80 to 90% of all species are destroyed. And we're in the beginning of the climax now, and we're part of it now. God did give us a gift.
 
 [00:33:03] Art Bell:  
-How do we make that assessment, Whitley? That we have begun this climax that takes most life off. Well,
+How do we make that assessment, Whitley? That we have begun this climax that takes most life off Earth?
 
-[00:33:11] Whitley Strieber:  
-The number of species dying off has been accelerating exponentially for 15,000 years, and it's going really very quickly now.
+[00:33:09] Whitley Strieber:  
+Well, because the number of species dying off has been accelerating exponentially for 15,000 years, and it's going really very quickly now.
 
 [00:33:20] Art Bell:  
 So the numbers say it.
@@ -355,7 +358,7 @@ No, we're not. And well, there's the Kyoto Protocol, which is an attempt to do s
 [00:34:52] Art Bell:  
 Well, I thought very hard when the United States declined to sign the protocol, and I'm not sure. You know, having thought it through, I might not have made a different decision, Whitley. Had I been president, I might not have signed it either. I mean, it would put such a grinding halt to so much of our economy that -
 
-[00:35:14] Art Bell:  
+[00:35:14] Whitley Strieber:  
 It's a real problem for our country.
 
 [00:35:16] Art Bell:  
@@ -553,10 +556,10 @@ Yes, this was something that happened. It's documented, very well, documented by
 Therefore, that knowledge must be destroyed, and history must be rewritten.
 
 [00:55:28] John Lash:  
-This is exactly what happened. This is exactly what happened, and we are so lucky that these Nag Hammadi documents, which are practically the only original or near original pagan writings referring explicitly to an alien species and how it affects us, we're so lucky that they survived. It's just a flake, really, of an enormous volume of literature that must have existed before, say, 400 A.D. Okay,
+This is exactly what happened. This is exactly what happened, and we are so lucky that these Nag Hammadi documents, which are practically the only original or near original pagan writings referring explicitly to an alien species and how it affects us, we're so lucky that they survived. It's just a flake, really, of an enormous volume of literature that must have existed before, say, 400 A.D.
 
 [00:55:57] Art Bell:  
-John. Well, with what has survived and what we do know, how much detail did they really know about? Did they perceive what they were seeing as alien creatures?
+Okay, John. Well, with what has survived and what we do know, how much detail did they really know about? Did they perceive what they were seeing as alien creatures?
 
 [00:56:11] John Lash:  
 Absolutely, and they describe them in quite quite vivid terms, which correspond to certain current day descriptions, particularly of two types, they describe two types: that which we call the reptilian type, and that which might be called the embryo type. That is the grays, you know.
@@ -967,7 +970,10 @@ Good question. There, I would say that the principal Gnostic text, which you fin
 Okay, read me one.
 
 [01:32:22] John Lash:  
-Let me give you an example of from the what's called the Gospel of Truth, in which the writer is describing the archons and the mentality of the archons. He's saying they are ignorant of the source, for the source is something that they cannot see, and so it is through terror and disturbance, through instability, doubt, and division, and many illusions they implant as empty fictions in our minds that they work. And they work at their best when we are sunk in sleep, and find ourselves in disturbing dreams. So this is not like something that you have. This is not symbolic language. This is psychological language,
+Let me give you an example of from the what's called the Gospel of Truth, in which the writer is describing the archons and the mentality of the archons. He's saying they are ignorant of the source, for the source is something that they cannot see, and so it is through terror and disturbance, through instability, doubt, and division, and many illusions they implant as empty fictions in our minds that they work. And they work at their best when we are sunk in sleep, and find ourselves in disturbing dreams. So this is not like something that you have. This is not symbolic language. This is psychological language.
+
+[01:33:13] Art Bell:  
+Right.
 
 [01:33:14] John Lash:  
 And quite precise. And I would say that I assure you that the great part of the Nag Hammadi material is like that.

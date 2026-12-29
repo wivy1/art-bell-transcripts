@@ -176,7 +176,7 @@ Yes.
 Now wait a minute. We're talking about International Antarctic, right?
 
 [00:11:55] Richard C. Hoagland:  
-That's right. And this is a Russian state at the other end of the plate.
+That's right. And this is a Russian base at the other end of this lake.
 
 [00:11:59] Art Bell:  
 Okay. What would the NSA be doing down there?
@@ -590,16 +590,22 @@ You can take enough salt in that airplane to carry them over. But putting the- i
 Ah, here you go.
 
 [00:28:41] Richard C. Hoagland:  
-All right.
+All right. Come on.
 
 [00:28:42] Art Bell:  
-Come on. Here you go.
+There you go.
 
 [00:28:43] Richard C. Hoagland:  
 Follow me on this.
 
 [00:28:44] Art Bell:  
-Yeah, Lot's wife, right? But this is really-
+Yeah.
+
+[00:28:45] Richard C. Hoagland:  
+Lot's wife, right?
+
+[00:28:45] Art Bell:  
+Well, now, I- but this is really reaching.
 
 [00:28:47] Richard C. Hoagland:  
 No, no, no, no, no, no. Think in code. Think of ritual code.
@@ -1052,7 +1058,7 @@ Yes.
 That's a much more sort of natural position to take. For the 50 years that artificial intelligence research has been done, for the first 40 of them, people really thought that you could just cram a lot of facts and figures and decisions into it, and it would be a model of human intelligence. And in fact, that failed utterly. We could make a computer be a good chess player, but only because chess isn't really a good gauge of human intelligence.
 
 [00:56:39] Art Bell:  
-Uh-huh. What is? How do we find consciousness?
+Uh-huh. What is- how do we define consciousness, Mark?
 
 [00:56:45] Mark Pesce:  
 It's really the ability to be aware of the self, the environment, and the ability to react to it flexibly.
@@ -1394,7 +1400,13 @@ Eternally. If one of these devices were released into the environment, the entir
 What?
 
 [01:23:56] Mark Pesce:  
-That's the prediction. What? That's known as the gray goo scenario, and that is, in a sense, that's the black hole of nanotechnology.
+That's the prediction.
+
+[01:23:59] Art Bell:  
+What?
+
+[01:23:59] Mark Pesce:  
+That's known as the gray goo scenario, and that is, in a sense, that's the black hole of nanotechnology. People-
 
 [01:24:05] Art Bell:  
 Why do they call it the gray goo scenario?

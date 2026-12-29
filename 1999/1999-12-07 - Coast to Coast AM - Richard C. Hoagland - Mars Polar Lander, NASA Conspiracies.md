@@ -302,10 +302,16 @@ We have new evidence, evidence that is going to be up on the website. Because of
 All right. Well, I'm the one who did that because Jack Anderson is still in the hospital. They declared it to be lost today. They were giving up. It seemed the appropriate time to have you on.
 
 [00:22:07] Richard C. Hoagland:  
-Well, it's also newsworthy. It's time. I remember my first experience with Walter during the first missions to the moon. I had prepared this whole careful presentation, you know, on Christmas Eve of 1968, and not knowing the vagaries of television, you know, I was prepared very carefully and methodically to over the space of the lunar experience back in '68 to regale the CBS audience with, you know, profiles of what they were going to do in lunar orbit and how the orbit worked and what the terrain was under the spacecraft. And instead, over the intercom, as soon as they, you know, got into orbit, I heard this voice bellowing, "Where's Hoagland? Where's that stuff? They wanted it in five minutes, not even completion of the first orbit. They wanted everything. So television and news is hit it while it's hot while people are paying attention because it's a very busy world and people have a lot of other things. And this will, if we let this die, it will quietly recede into the mist of history. Except for one very important difference now, for the first time, I am hearing very disturbing noises about shutting down NASA because of this. Yeah,
+Well, it's also newsworthy. It's time. I remember my first experience with Walter during the first missions to the moon. I had prepared this whole careful presentation, you know, on Christmas Eve of 1968, and not knowing the vagaries of television, you know, I was prepared very carefully and methodically to over the space of the lunar experience back in '68 to regale the CBS audience with, you know, profiles of what they were going to do in lunar orbit and how the orbit worked and what the terrain was under the spacecraft. And instead, over the intercom, as soon as they, you know, got into orbit, I heard this voice bellowing, "Where's Hoagland? Where's that stuff? They wanted it in five minutes, not even completion of the first orbit. They wanted everything. So television and news is hit it while it's hot while people are paying attention because it's a very busy world and people have a lot of other things. And this will, if we let this die, it will quietly recede into the mist of history. Except for one very important difference now, for the first time, I am hearing very disturbing noises about shutting down NASA
+
+[00:23:15] Art Bell:  
+Yeah.
+
+[00:23:15] Richard C. Hoagland:  
+Because of this.
 
 [00:23:16] Art Bell:  
-I know.
+Yeah, I know.
 
 [00:23:17] Richard C. Hoagland:  
 And unfortunately, I think this is the objective. I think this rogue group, who I will hone in specifically with great detail as we go through the evening, I think their plan has been when they got what they needed from the public taxpayer program in terms of data on Mars, data on the outer solar system, data on the moon. The objective here is to kill NASA.
@@ -478,7 +484,13 @@ That's right.
 Going office to office and getting their gold chip, you know, ticket punched. Right. That only worked as an argument up until 1996, the summer of 1996. And what happened in that year? That was the year that NASA announced the rock, the meteorite.
 
 [00:40:01] Art Bell:  
-All the meteorite, yes. Right. Life.
+Oh, the meteorite, yes.
+
+[00:40:02] Richard C. Hoagland:  
+All right?
+
+[00:40:03] Art Bell:  
+Life.
 
 [00:40:03] Richard C. Hoagland:  
 And look at what did not happen around the gold card. What I found remarkable was that that pre-dawn morning, when there even just rumors that that these guys at NASA Johnson had submitted a paper to Science magazine. I got calls from Fox. I got calls from CNN. I got calls from the BBC, and I wound up being a very busy boy that day, including NBC until like midnight, and I was on with the players, the creme de la creme. I was on Richard Berendzen. I was on with one of the co-discoverers of the rock. You know, I was on on Talkback Live. I mean, I was on for that 12-hour period, non-stop, in equal footing with the rest of the discussion.
@@ -616,10 +628,10 @@ Yes.
 And which now we have new, extraordinary evidence is in fact real, and I'll get into that in the next half hour. This is Marianne Weaver's startling confirmation of our contentiousness ninety six that there is this ancient religious agenda by some inside the space agency, there is a collusion between those folks and an equally daft and crazy group that are located at JPL. In fact, we're part of the founding of the Jet Propulsion Laboratory, who were disciples of a guy who'd self styled himself as the most evil man in the world, Aleister Crowley. JPL was founded by an engineer named Jack Parsons, who was the heir apparent to Crowley, and we'll get into some of that history, which most people, I'll bet 99% of the people listening to me now, are looking at the radio and saying, Ah, they're not.
 
 [00:50:11] Art Bell:  
-No, I'm sure. I'm sure they are. But I can tell you this: in the years that you and I have been walking down this trail, I, without any question whatsoever, and I'm I don't jump to conspiracies that easily. I know that there were attempts made to stop you cold. There were attempts made to get me off the air. There were attempts made to discredit you, to discredit me and others who have been working on this and talking about it. Very, very serious attempts. You know what I mean. Yes,
+No, I'm sure. I'm sure they are. But I can tell you this: in the years that you and I have been walking down this trail, I, without any question whatsoever, and I'm I don't jump to conspiracies that easily. I know that there were attempts made to stop you cold. There were attempts made to get me off the air. There were attempts made to discredit you, to discredit me and others who have been working on this and talking about it. Very, very serious attempts. You know what I mean.
 
 [00:50:44] Richard C. Hoagland:  
-I do.
+Yes, I do.
 
 [00:50:46] Art Bell:  
 And that doesn't come from nothing. Somewhere there is power orchestrating this, putting it together and aiming it at us every time we get onto this. And I just don't give a damn. I won't let go. And obviously you're not going to either.
@@ -1272,16 +1284,22 @@ Okay, their phone number is area code 202-333-0072. That's area code 202 in Wash
 This is not Keith, you know, Scotty, you know, making a dumb mistake tonight. This is deliberate. There is something rotten in Denmark and in the United States. It smells all the way from here to Mars. But unless we do something, folks, it ain't going to change. This is really in our hands. Now remember the win we had last year. Remember that it was your faxes and your phone calls and your emails that forced Goldin and Mailer and Company to take those three pictures of Cydonia.
 
 [01:39:49] Art Bell:  
-I will recall it
+I well recall, yes.
 
 [01:39:50] Richard C. Hoagland:  
-Unequivocally. Without your efforts, that would not have occurred. Well, this is a little bigger. This is for all they wrote. This is for the entire Magilla. This is the game. If they close down NASA, if they say, Oh well, we can't really do all this, and you heard tonight, of course, they're delaying the shuttle for the Hubble. So I've heard,
+Unequivocally. Without your efforts, that would not have occurred. Well, this is a little bigger. This is for all they wrote. This is for the entire Magilla. This is the game. If they close down NASA, if they say, Oh well, we can't really do all this, and you heard tonight, of course, they're delaying the shuttle for the Hubble
 
-[01:40:10] Art Bell:  
-Yes.
+[01:40:09] Art Bell:  
+That's what I've heard, yes.
 
 [01:40:10] Richard C. Hoagland:  
-Repair mission, yes. I have. I can't wait to run the numbers and the alignments on to see whether they're waiting for the appropriate ritual time. The thing that is most important for people to do now is to go to the web and read Mary Ann Weaver's paper, and then read Bob Harrison's paper. He's the economist from London who ran similar alignment calculations on nine ninety, and
+Repair mission.
+
+[01:40:11] Art Bell:  
+Yes.
+
+[01:40:12] Richard C. Hoagland:  
+I have- I can't wait to run the numbers and the alignments on to see whether they're waiting for the appropriate ritual time. The thing that is most important for people to do now is to go to the web and read Mary Ann Weaver's paper, and then read Bob Harrison's paper. He's the economist from London who ran similar alignment calculations on nine ninety, and
 
 [01:40:31] Art Bell:  
 Once again, Marianne Weaver is a mathematician, right?
@@ -1722,10 +1740,10 @@ Yeah.
 But the fact that they did a midcourse that morning, our friend, you know, I think you have something in that it would have been so easy when it turned around to steal it electronically, and that midcourse was in fact designed to send it somewhere else totally, and they've been looking in the wrong place, the honest guys, because the space program is not ours anymore. And this is getting much more egregious. I mean, we're supposed we're being told tonight that Hubble is upstairs with broken gyroscopes, not looking at anything. How much would you want to bet it's looking at something that we're not supposed to know about?
 
 [02:01:04] Art Bell:  
-I got you. All right, hold right there, Richard. It is. Maybe we'll find out because.
+I got you. All right, hold right there, Richard. Maybe we'll find out because-
 
-[02:01:10] Art Bell:  
-But if you put the song says, if we get that far, the night has a thousand eyes. Some of them are tightly shut. Once again, Richard C. Hoagland. Richard, we are back on.
+[02:01:12] Art Bell:  
+The song says, if we get that far, the night has a thousand eyes. Some of them are tightly shut. Once again, Richard C. Hoagland. Richard, we are back on.
 
 [02:01:28] Richard C. Hoagland:  
 I've got a fact I've got to read you. It's one line and it's just fascinating.

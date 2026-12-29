@@ -604,10 +604,22 @@ The gravitational attraction is strong because it's so close.
 You've got it. You've got it. It's going to be very interesting to watch for the next about two weeks, sir.
 
 [00:41:02] Caller 7 (Olin):  
-Well, anyway, I think the water, the deluge, came from the collapse of the greenhouse cloud canopy when the carbon dioxide ended up in the limestone beds and coal beds.
+Well, anyway, I think the water, the deluge, came from the collapse of the greenhouse cloud canopy when the carbon dioxide ended up in the limestone
 
 [00:41:17] Art Bell:  
-Got it. All right, I got to run. Mike headed toward the top of the hour. Thank you. There's a lot of interesting stuff going on out there right now, isn't there? And coming up next, William Thomas, the man who broke the chemtrail story in the first place. And when there's breaking news, he comes on the air. So he's coming on the air. That must mean there is breaking news on chemtrails coming right up.
+Got it.
+
+[00:41:17] Caller 7 (Olin):  
+beds and coal beds.
+
+[00:41:18] Art Bell:  
+Got it. All right, I got to run.
+
+[00:41:19] Caller 7 (Olin):  
+Thank you.
+
+[00:41:19] Art Bell:  
+We're headed toward the top of the hour. Thank you. There's a lot of interesting stuff going on out there right now, isn't there? And coming up next, William Thomas, the man who broke the chemtrail story in the first place. And when there's breaking news, he comes on the air. So he's coming on the air. That must mean there is breaking news on chemtrails coming right up.
 
 [00:43:42] Art Bell:  
 In a moment, William Thomas will lead you down the chem trail. Right now, though, told you I'd get it up on the website. Told you, brand dot CNN story link under What's New on my website. Right now, go to `artbell.com`. First item under What's New. Click on it. I'll read you a little part of it here. Shows a giant wave. I mean, a really big wave, a 100 foot wave at California, CNN, in an event known as a silent earthquake. Get this, folks: a 72 square mile chunk of the south slope of Hawaii's Kilauea volcano slipped 3.5 inches toward the sea several months ago, leading one scientist to warn of a possible disaster for Pacific Rim nations. That would be you all in California, Oregon, Washington. The slide, documented in the February 28th issue of the journal Nature, was measured by global positioning system satellites. In November 2000, a 12 by 6 mile area moved 3.5 inches over a 36-hour period in the first silent earthquake ever recorded of an active volcano. So this 12 by 6 mile chunk that moved extends 5 miles into the Earth's crust. 5 miles, folks, making its mass about equal to that of a quarter mile thick Rhode Island-sized object, said researchers. An accompanying article by Nature by geophysicist Steven N. Ward of the University of California, Santa Cruz, speculates that a landmass that size, should it slide into the Pacific Ocean in one cataclysmic event, could trigger an enormous tsunami that could imperil coastlines as far away as California, Chile, and Australia. Tsunami is a strong, fast-moving wave that can build to 100 feet high or taller, and that's exactly what they-you can read the whole article on the website. They're exactly saying that could occur-a 100-foot tsunami-and it would virtually reach every portion of land affected by the Pacific Ocean. Pretty freaky stuff, huh?
@@ -699,10 +711,22 @@ I'll look during a break.
 It would be interesting if you happen to have them. It would be worth repeating as background because it's been a long time since we did a show.
 
 [00:57:34] William Thomas:  
-Maybe I'll put S. T. Brendt on the spot during the break. I'll pass her phone number to your technician there. Art, you standing by tonight?
+Maybe I'll put S. T. Brendt on the spot. During the break, I'll pass her phone number to your technician there, Art.
+
+[00:57:41] Art Bell:  
+I'm-
+
+[00:57:41] William Thomas:  
+She's standing by tonight.
 
 [00:57:42] Art Bell:  
-I'm the only technician. Oh dear, I'll pick it up during the break. No problem.
+I'm the only technician, so-
+
+[00:57:43] William Thomas:  
+Oh dear.
+
+[00:57:43] Art Bell:  
+I'll pick it up during the break. No problem.
 
 [00:57:45] William Thomas:  
 Okay, we'll get on that. We have updates from Deep Sky. We have updates from two engineers who are working as we speak on the chemtrails project, and we have a lot more tonight.
@@ -1854,19 +1878,25 @@ It's falling on Highway I-71.
 Yeah, I know exactly what ducting is. A highway? I know exactly what ducting is-the phenomena of ducting. You were saying, falling on Highway 71.
 
 [01:50:21] William Thomas:  
-I-71 in Ohio, and even further than this, getting very wild. I think we're back to Tesla here. By using this mix, they can put something together that the U.S. Navy developed called Radio Frequency Mission Planner, a big name for a computer program, coupled with this type of chemtrail that allows pilots and people on the ground tuned into this to see the terrain in three dimensions, a 3D on a television screen, and pilots can actually see visually the atmospheric conditions for propagating radar waves, and they can hide their aircraft under inversion layers, just like a submarine under the water.
+I-71 in Ohio, and even further than this, getting very wild. I think we're back to Tesla here. By using this mix, they can put something together that the U.S. Navy developed called Radio Frequency Mission Planner, a big name for a computer program, coupled with this type of chemtrail that allows pilots and people on the ground tuned into this to see the terrain in three dimensions, a 3D on a television screen, and pilots can actually see visually the atmospheric conditions for propagating radar waves, and they can hide their aircraft under inversion layers, just like a submarine
+
+[01:51:09] Art Bell:  
+Yes.
+
+[01:51:09] William Thomas:  
+under the water.
 
 [01:51:10] Art Bell:  
 Yes.
 
 [01:51:12] William Thomas:  
-Okay. Okay.
-
-[01:51:12] Art Bell:  
 Okay.
 
+[01:51:13] Art Bell:  
+Okay, okay.
+
 [01:51:13] William Thomas:  
-At the end of the conversation, as you probably know, our you know you can interview someone and get amazing information, but it's when you're done and turn the tape recorder off that they come out with something they didn't even realize what they were saying. And Mr. Fitrakis ended our interview by saying, "Well, the scientists say that they are using the chemtrails in Afghanistan to fly these drones." Now the military says, "No, no, no. We're using satellites to fly the drones." But there's a delay time. There's a lag time using satellites. There's no lag using the chemtrails to fly the drones. They're also using the chemtrails in Afghanistan in conjunction with HAARP. And I know people have been saying this for years. Now we have the proof that they are using this to bounce HAARP over Afghanistan and look for those caves.
+At the end of the conversation, as you probably know, Art, you know you can interview someone and get amazing information, but it's when you're done and turn the tape recorder off that they come out with something they didn't even realize what they were saying. And Mr. Fitrakis ended our interview by saying, "Well, the scientists say that they are using the chemtrails in Afghanistan to fly these drones." Now the military says, "No, no, no. We're using satellites to fly the drones." But there's a delay time. There's a lag time using satellites. There's no lag using the chemtrails to fly the drones. They're also using the chemtrails in Afghanistan in conjunction with HAARP. And I know people have been saying this for years. Now we have the proof that they are using this to bounce HAARP over Afghanistan and look for those caves.
 
 [01:52:06] Art Bell:  
 All right. Now let me interject something here. You might find this interesting. I doubt you know about it. I have a friend up in Anchorage who called me two days ago, William, and he said I work for a rocket range up here.
@@ -2268,9 +2298,15 @@ Dyn-O-Gel.
 Dyn-O-Gel.
 
 [02:26:08] Art Bell:  
-How do you spell that? How do you spell that?
+How do you spell that?
 
-[02:26:10] Caller 11 (Bob):  
+[02:26:09] Caller 11 (Bob):  
+Go ahead.
+
+[02:26:10] Art Bell:  
+How do you spell that?
+
+[02:26:11] Caller 11 (Bob):  
 D-Y-N-O Gel. You can put it on the internet.
 
 [02:26:14] Art Bell:  
@@ -2379,13 +2415,13 @@ Good evening, Art, Mr. Thomas.
 You're going to have to speak up a little, sir. Where are you?
 
 [02:33:48] Caller 12 (Flip):  
-This is Flip in Jacksonville, 690
+This is Flip in Jacksonville, 690 WOKV.
 
-[02:33:52] Art Bell:  
-WOKV.
+[02:33:54] Art Bell:  
+Okay.
 
-[02:33:53] Caller 12 (Flip):  
-Okay. Real quick question. I was wondering, what did the if any, did the chemtrails have to do with the problems that the oh the gentleman the weather forecaster up in Salt Lake City?
+[02:33:55] Caller 12 (Flip):  
+Um, real quick question. I was wondering, what did the if any, did the chemtrails have to do with the problems that the oh the gentleman the weather forecaster up in Salt Lake City?
 
 [02:34:12] Art Bell:  
 Oh yes, thank you for mentioning that.

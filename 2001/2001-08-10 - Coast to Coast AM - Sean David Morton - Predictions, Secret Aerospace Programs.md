@@ -539,7 +539,13 @@ In 11 years.
 11 years from now, which is also it's interesting that this is the year of the actually the year of the golden snake, and you're actually going to have 12 years from now. You're actually kind of the year of I think of the blue silver snake. So it's another snake year, actually a dragon year, and then a snake year. So another 12 years from now, isn't it interesting that you are going to have the sun going through I presume what's going to be called Cycle 24 because this cycle the super cycle has been going through Cycle 23, which is interesting because that's the number of literally the number of ladders in human DNA is 23, and you split them in half and it's 40, it's 46, but Cycle 24 comes along and now you have the sun at a gigantic solar peak with coronal mass ejections that could possibly threaten life on Earth as we know it. But now the sun is moving it through a spot in the sky at 27 degrees Sagittarius, which is the ending of the Mayan calendar, where you have the sun giving off this massive cosmic radiation and is now somehow connected at that particular spot in the sky with the exact center of the galaxy at 27 degrees Sagittarius. So, what does the Mayans know? Oh, and also in that year we have a total solar eclipse that occurs directly across the western half of the United States and then lines up directly over the Great Pyramid of Chichen Itza in the Yucatan. So on May 20th we have a solar eclipse where you have the sun, the moon, and the Pleiades on the 20th of May in 2012 lining up directly over the top of the Pyramid of Chichen Itza. So here you have an ancient structure, and the actually the pyramids in Giza the same way, an ancient structure that is built in such a way that it's built approximately 650 750 BC or so, but the whole city is built askew. It's akimbo if you will. It's out of whack because the whole planet is now moving into this alignment and is now showing us the purpose of what these buildings were actually built to point to, which is the end of this great age of man, December 21st of 2012.
 
 [01:34:36] Art Bell:  
-What end? Okay, but I want to know two things. One, between now and 2012, what do we look forward to? At 2012, what do we look forward to?
+What ha-
+
+[01:34:36] Sean David Morton:  
+And-
+
+[01:34:37] Art Bell:  
+Okay, but I want to know two things. One, between now and 2012, what do we look forward to? At 2012, what do we look forward to?
 
 [01:34:46] Sean David Morton:  
 Okay, we're looking between now and 2012, and this is one other thing. And let me give you the chain of events of what I think is happening. Number one, you've got this massive solar cycle which heats up the Earth, and of course, what happens is is you have a global warming period, which then begins to melt the ice caps, which then increases the water mass on the planet, which then increases the pressure on the land mass itself, which then triggers a series of actually first volcanoes and then massive earthquakes, which then dumps a massive amount of silicates into the atmosphere, sort of a nuclear winter, if you will, which then actually plunges us not into a global heat age, but in fact a global ice age. And of course, that has been anybody who watches the Discovery Channel and sees the giant swings in the various ice ages.
@@ -809,7 +815,7 @@ Another big bounce in the Nasdaq, and from now with the Nasdaq at 1,966, I think
 Wow,
 
 [01:58:54] Sean David Morton:  
-Trading pretty comfortably between about 3,000 about 3,500 or so.
+But trading pretty comfortably between about 3,000 and about 3,500 or so.
 
 [01:58:58] Art Bell:  
 So a pretty good recovery, actually.

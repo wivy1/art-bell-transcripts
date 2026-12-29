@@ -52,13 +52,31 @@ Come on, give me one reason. If you discover something here, you'll hide it. If 
 No.
 
 [00:27:33] Zahi Hawass (recording):  
-I'm saying what they say doesn't make any sense. Why do you hide this? Why? It would be something to the whole world. Yes. There is no reason.
+I'm saying what they say doesn't make any sense.
+
+[00:27:37] Art Bell (recording):  
+Oh, I-
+
+[00:27:37] Zahi Hawass (recording):  
+Why do you hide this? Why? It would be something to the whole world.
+
+[00:27:42] Art Bell (recording):  
+Yes.
+
+[00:27:42] Zahi Hawass (recording):  
+There is no reason.
 
 [00:27:43] Art Bell (recording):  
 Your purpose is here is to expose it to the world.
 
 [00:27:46] Zahi Hawass (recording):  
-Exactly. Yes.
+Exactly.
+
+[00:27:47] Art Bell (recording):  
+Yes.
+
+[00:27:47] Zahi Hawass (recording):  
+Exactly.
 
 [00:27:48] Art Bell (recording):  
 What do you think might be down there?
@@ -535,10 +553,16 @@ It was already called the Venus II when I came on board. I didn't invent this, b
 How about I? I thought of while I was just sitting here thinking during the news. I thought of the orgasmatic.
 
 [00:46:52] Caller 5:  
-Well, orgasmatron is one of the names.
+Well, Orgasmatron is one of the names that we-
 
 [00:46:54] Art Bell:  
-Orgasmatron. Copyrighted. Oh, copyrighted yet, huh?
+Orgasmatron?
+
+[00:46:55] Caller 5:  
+That we have copyrighted.
+
+[00:46:56] Art Bell:  
+Oh, copyrighted yet, huh?
 
 [00:46:58] Caller 5:  
 Oh sure.
@@ -1465,10 +1489,16 @@ Well, I've got the hold on a second let me see I've got a list here someone I di
 Did you say Madonna?
 
 [01:20:18] Caller 13 (Teddy):  
-That's right. I was in Los Angeles visiting at a time and at a beach, and someone offered them to me. And I'm not sure if this was someone who you consider a turnout dealer, or he just was maybe playing a joke.
+That's right. I was in Los Angeles visiting at a time and at a beach, and someone offered them to me. And I'm not sure if this was someone who you consider a toenail dealer, or he just was maybe playing a joke, but I-
 
 [01:20:26] Art Bell:  
-But were these given to you freely, or did you have to pay money for those? You paid for them.
+Were these given to you freely, or did you have to pay-
+
+[01:20:28] Caller 13 (Teddy):  
+Oh, no, no, no. I had to pay money for those.
+
+[01:20:30] Art Bell:  
+You paid for them.
 
 [01:20:31] Caller 13 (Teddy):  
 $165.
@@ -1786,16 +1816,22 @@ Hello, am I on the air?
 You're on the air.
 
 [01:37:49] Caller 16:  
-Yeah. Well, I was. First of all, I was a weird child. When I was born with web toes.
+Yeah. Well, I was. First of all, I was a weird child. When I was born, I was born with web toes.
 
 [01:37:58] Art Bell:  
 Web toes?
 
 [01:37:59] Caller 16:  
-Yeah. What? I was always double jointed. I could do weird things when I was a kid, like.
+Yeah.
+
+[01:38:01] Art Bell:  
+Web toes?
+
+[01:38:01] Caller 16:  
+I was always double jointed. I could do weird things when I was a kid, like-
 
 [01:38:06] Art Bell:  
-I mean, you actually have skin between all your toes.
+You mean you actually have skin between all your toes?
 
 [01:38:09] Caller 16:  
 Not all of them. Between two of my toes.
@@ -2899,13 +2935,13 @@ Well, there's a kind that it's about like an inch and well, it's about three qua
 Yeah, I wouldn't eat that.
 
 [02:15:24] Caller 22:  
-You.
+You-
 
 [02:15:25] Art Bell:  
 That's too much.
 
 [02:15:26] Caller 22:  
-No, it's good though.
+It smells good though.
 
 [02:15:26] Art Bell:  
 Well, yeah, but it's well anyway. So you ate glue?
@@ -3406,13 +3442,19 @@ It to you if you give me a reason to. Now this was the reason.
 Well, it doesn't rain enough here to make a good demonstration, but
 
 [02:32:36] Caller 26:  
-No, I seriously did this, and I have a- why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him.
+No, I seriously did this, and I have a- why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him, okay?
 
 [02:32:57] Art Bell:  
-Okay, sure.
+Sure.
 
 [02:32:59] Caller 26:  
-And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that. The widow. And the thing yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to stop. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
+And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that.
+
+[02:33:04] Art Bell:  
+The widow.
+
+[02:33:04] Caller 26:  
+And the thing- yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to stop. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
 
 [02:33:49] Art Bell:  
 I understand now.
@@ -4591,7 +4633,7 @@ Dr. Gene Scott is a kick. You know, I'd like to interview that guy.
 Yeah, you know, he's interesting. He said that the Pyramid of Giza, in his opinion, it is the Bible's word in stone, God's word in stone, because it shows using the pyramid inch significance of dates like 33 AD, 1945, and you can tell by the way that the passages change.
 
 [03:12:40] Art Bell:  
-Did you know that I did? You know, I was born in 1945?
+Did you know that I- did you know I was born in 1945?
 
 [03:12:44] Caller 36:  
 Oh, is that right? Ooh, well, maybe you should, yeah, examine your pictures closely. You might see your picture in there. You never know.

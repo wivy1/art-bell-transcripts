@@ -571,10 +571,10 @@ The best information is that they work for a government contractor, EG&G. But th
 However, if you stick your big toe across that line, you're suddenly going to find a whole lot of them surrounding you, and they will not be gentle. Generally, this means face down in the dirt, and
 
 [00:51:06] Art Bell:  
-And
+Yes.
 
 [00:51:06] Glenn Campbell:  
-You're probably there for an hour or so until they call the local sheriff, who eventually hauls you off and charges you.
+And you're probably there for an hour or so until they call the local sheriff, who eventually hauls you off and charges you.
 
 [00:51:13] Art Bell:  
 All right, you, I'm a scanner nut. I love scanners, and I've got the BC 2500XLT unit in Bearcat. It has the advantage of, you know, covering lots of military frequencies, and I notice it in your book. You list the military frequencies up in that area. Even one called Dreamland Control. Are those accurate frequencies?
@@ -789,7 +789,7 @@ Again, another very interesting thing. He says he's been given permission to tal
 Really?
 
 [01:04:58] Glenn Campbell:  
-Now, what does that mean? Does that mean that you're not going to be able to do that?
+Now, what does that mean? Does that mean that- You could say, for example-
 
 [01:05:02] Art Bell:  
 Well, I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
@@ -1570,9 +1570,13 @@ Okay. You're not going to like what I've got to tell you.
 Okay.
 
 [01:40:53] Caller 15 (the Professor):  
-And it's not real good. There are no aliens. Okay. And the closer I look into it, the more proof I have found. There isn't-
+And it's not real good. There are no aliens.
 
-There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
+[01:40:57] Glenn Campbell:  
+Okay.
+
+[01:40:58] Caller 15 (the Professor):  
+And the closer I look into it, the more proof I have found. There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
 
 [01:41:19] Art Bell:  
 What are you talking about, sir?

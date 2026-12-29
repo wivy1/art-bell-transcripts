@@ -179,7 +179,7 @@ All right, we well actually, not everybody knows about the Wow signal. Let's go 
 Well, Wow signal. Yeah, we didn't pick it up actually. In fact, it was before the SETI Institute, which is where I work, before the SETI Institute was actually founded. That came later, but this was a SETI experiment being run at Ohio State University, which is in Columbus, Ohio, I think. And they had a big antenna there that they'd been using for astronomy, radio astronomy. But the you know it sort of outlived its usefulness, but it was still there, and it was a perfectly good antenna. So they said, okay, what we're going to do is just put the brakes on it. We're going to have it just park here, just aimed in one direction. You might think, well, that's not terribly interesting, but of course the Earth does rotate, and so you know it's looking at one spot on the sky, but you know the sky kind of sweeps across it as the Earth revolves, and so they just put a you know I think it was like a 64-channel receiver. I don't know how many channels their receiver had. It wasn't 30 million. It was a small number. This was in 1977, and you know it would just look for signals, and every morning, one of the astronomers, a guy by the name of Jerry Ehman, actually that was the guy's name, he would come into the observing room. In those days, they'd print out the results on paper, for people who remember those big line printers that computers used to have, and he would just flip through the paper and look for a signal. And one day, he came in and there was a big signal, and he wrote "Wow!" next to it. So that became known as the Wow signal. I mean, this is maybe the triumph of marketing over product, because you know all those other signals that were found, and there were many others that were found in those days. They didn't have such a nifty name, and they're not remembered. But the question is, was it ET?
 
 [00:20:07] Art Bell:  
-Okay? What have do you have a recording of the Wow signal?
+Okay, what have you- do you have a recording of the Wow signal?
 
 [00:20:12] Seth Shostak:  
 No, you. Well, there wasn't any recording. It was just a bunch of numbers printed out on this line printer, and you can go online. I mean, people who are interested should go online and just you know search for.
@@ -466,7 +466,13 @@ I'm listening, Art.
 And you know, they- we've had this argument before or this discussion before, but there are obvious answers. It would, depending on the nature of the contact, it might well very much upset religious faith across the world, not just here, but across the world. And it would just depend on the nature of the contact. If it's just some, you know, dot dot dot, we're here, dot dot dot, we're here, dot dot dot, we're here, but we're a hundred light years away, dot dot dot, no problem. Hundred light years seems like you know plenty of separation, but if it's we're here, dot dot dot, we're going to take over, dot dot dot. Get your armies ready. They'll last about five seconds, dot dot dot. That's a different kind of signal, right?
 
 [00:42:16] Seth Shostak:  
-Well, to begin with, that's a signal that we couldn't pick up, right? Because that one has modulation. Right. That's a signal with a message. Remember, we're only looking listening for the dial tone, if you will. We're listening for the carrier. Okay, so the carrier doesn't carry any information. It's just part of the signal.
+Well, to begin with, that's a signal that we couldn't pick up, right? Because that one has modulation.
+
+[00:42:20] Art Bell:  
+Well-
+
+[00:42:21] Seth Shostak:  
+Right? That's a signal with a message. Remember, we're only looking listening for the dial tone, if you will. We're listening for the carrier. Okay, so the carrier doesn't carry any information. It's just part of the signal.
 
 [00:42:30] Art Bell:  
 Yeah, yeah, yeah. But once you get the carrier, you're going to be looking for the modulation real quick.
@@ -739,16 +745,19 @@ Mario.
 Oh, Mario.
 
 [00:53:17] Seth Shostak:  
-Mario. Okay, are you super? Okay, Mario. I- Well, you're absolutely right about that. That means that if it was from 1 million light years away, that the signal was sent 1 million years ago, and that means that they would have had to have developed you know powerful radio transmitters 1 million years before we did. That's not impossible. You know, the universe is 13 billion years old. The Earth is 4.5 billion years old. In other words, the universe has been here three times as long as the Earth has. So most of the stars out there are billions of years older than our own. So you know what the heck? Why couldn't they be 1 million years more advanced? But
+Mario. Okay, are you super? Okay, Mario. I- Well, you're absolutely right about that. That means that if it was from 1 million light years away, that the signal was sent 1 million years ago, and that means that they would have had to have developed you know powerful radio transmitters 1 million years before we did. That's not impossible. You know, the universe is 13 billion years old. The Earth is 4.5 billion years old. In other words, the universe has been here three times as long as the Earth has. So most of the stars out there are billions of years older than our own. So you know what the heck? Why couldn't they be 1 million years more advanced?
+
+[00:53:52] Art Bell:  
+But, but, but, but, but-
 
 [00:53:53] Caller 1 (Mario):  
-But okay.
+But, but, okay, but-
 
-[00:53:54] Seth Shostak:  
-Yeah, go ahead.
+[00:53:54] Art Bell:  
+Yeah, go ahead. You-
 
 [00:53:55] Caller 1 (Mario):  
-You just like our television signals have left this planet and is traveling throughout space. Okay, someone could be watching "I Love Lucy," even though I don't think it's gotten that far to another star system yet. Okay, so that race really doesn't have to be that much more advanced than us. But the idea is trying to pick up a signal. That race would have to be a million times more advanced than us for that signal to have left that star system for you to receive.
+Just like, just like our television signals have left this planet and is traveling throughout space. Okay, someone could be watching "I Love Lucy," even though I don't think it's gotten that far to another star system yet. Okay, so that race really doesn't have to be that much more advanced than us. But the idea is trying to pick up a signal. That race would have to be a million times more advanced than us for that signal to have left that star system for you to receive.
 
 [00:54:32] Art Bell:  
 Got it. I really do have it. Thank you. Thank you, Mario. Well, all right. Let's take off from there. Why? First of all, why does everybody use "I Love Lucy"? That always has to be the thing received, anyway.
@@ -829,7 +838,13 @@ Maybe you just weren't moving quick enough.
 No, I know I'm lazy. I just... I just.
 
 [00:59:36] Art Bell:  
-There are subatomic things moving really slowly, and so slowly you can't see them, or so tiny. Yeah. Yeah.
+There are subatomic things moving really slowly, and so slowly you can't see them, or so tiny.
+
+[00:59:41] Caller 2:  
+Yeah.
+
+[00:59:42] Art Bell:  
+Yeah.
 
 [00:59:43] Caller 2:  
 Okay.
@@ -1088,10 +1103,10 @@ No, the news of Doctor Who has not made it to me. Okay, I mean, Michelle, I coul
 Well, like I said, you know, this was a news story that I had heard that was all over the internet for a little bit and then went away. So who knows? It could have been faked or something. But
 
 [01:15:35] Seth Shostak:  
-Could be
+Could be a misunderstanding.
 
 [01:15:36] Caller 5 (Michelle):  
-Misunderstood. Who better to ask?
+I figured, who better to ask?
 
 [01:15:37] Art Bell:  
 Oh, Michelle, if it's on the internet, it's got to be true. Everybody knows that.
@@ -1948,7 +1963,10 @@ I remain optimistic. We might find them, and maybe we won't. But we don't say th
 Okay, from Trenton, New Jersey, midnight for you. Here is Seth. Hi, hello.
 
 [02:09:49] Caller 16:  
-Hey, Seth. Yes,
+Hey, Seth.
+
+[02:09:50] Seth Shostak:  
+Yes.
 
 [02:09:51] Art Bell:  
 Go ahead.

@@ -40,10 +40,13 @@ Well, there seems to be triggering mechanisms, genetics, that that essentially a
 Exactly.
 
 [00:03:07] Ken Goddard:  
-And if you if you know, that's another one of these interesting aspects of DNA that I think as we the more we understand it, the more in awe we're going to be of what that is. There may be a mechanism for turning that off. It may be a philosophical question
+And if you if you know, that's another one of these interesting aspects of DNA that I think as we the more we understand it, the more in awe we're going to be of what that is. There may be a mechanism for turning that off. It may be a philosophical question of "Do we?"
 
-[00:03:28] Ken Goddard:  
-Of do we? Because what happens if we don't die?
+[00:03:27] Art Bell:  
+Well, or-
+
+[00:03:27] Ken Goddard:  
+Because what happens if we don't die?
 
 [00:03:29] Art Bell:  
 I guess what I'm asking you is, that's a good question. What I'm asking you is, is it possible that of the 5.75 billion people that are out there right now, there's one or two or ten walking around who've had that switch thrown by nature somehow?
@@ -1158,7 +1161,7 @@ Mm-hmm.
 I don't get flu.
 
 [00:40:18] Ken Goddard:  
-Wait to get on the airplane going to Portland.
+Wait till you get on the airplane going to Portland.
 
 [00:40:22] Art Bell:  
 I appreciate you letting me just dropping that in there.
@@ -1401,12 +1404,7 @@ You look at what we were doing 40 years ago-the kind of experiments. If you simp
 Well, keep in mind that we allow people to patent these genetic designs, which is more of an incentive to experiment.
 
 [00:47:33] Art Bell:  
-All right, good. Hold it right there. We'll be right back.
-
-[00:47:36] Art Bell:  
-A bit
-
-More of a commercial load right now. You're listening to CBC. You hear this music on my show almost every night. It's the awesome music of my favorite group, Cusco, on Higher Octave. Are there tests in biochemistry that will confirm and identify the individual that the AIDS virus was contracted from. In other words, it is genetically specific. Please ask Ken, as a forensic scientist, if someone were to use their AIDS virus as a murder weapon. In other words, transmit it with the intent to kill. Are there any statutes presently on the books that would allow for the individual to be actually charged with and convicted of murder?
+All right, good. Hold it right there. We'll be right back. A bit more of a commercial load right now. You're listening to CBC. You hear this music on my show almost every night. It's the awesome music of my favorite group, Cusco, on Higher Octave. Are there tests in biochemistry that will confirm and identify the individual that the AIDS virus was contracted from. In other words, it is genetically specific. Please ask Ken, as a forensic scientist, if someone were to use their AIDS virus as a murder weapon. In other words, transmit it with the intent to kill. Are there any statutes presently on the books that would allow for the individual to be actually charged with and convicted of murder?
 
 [00:48:23] Ken Goddard:  
 You're probably asking the wrong person. Although I believe the answer is yes, that you can be charged with, if not murder, at least a high level of assault. If you know you're you have the AIDS virus and you assault, transfer blood, seminal fluid, or whatever, I don't believe that's true in all states. You'd have to talk to the local law enforcement people.
@@ -1500,10 +1498,19 @@ If nothing else, regardless of how someone might feel about the AIDS virus and t
 Caller, anything else?
 
 [00:51:02] Caller 11:  
-Yes, I was wondering if Ken was aware of, or if he's heard of MHC, Major Histocompatibility Complex. No, I'm sorry, I I don't anything. It's an array of immune system genes that supposedly women can
+Yes, I was wondering if Ken was aware of, or if he's heard of MHC, Major Histocompatibility Complex?
 
-[00:51:21] Caller 11:  
-Smell a difference in men. According to these genes,
+[00:51:09] Ken Goddard:  
+No, I'm sorry, I don't know anything.
+
+[00:51:13] Caller 11:  
+It's an array of immune system genes
+
+[00:51:17] Art Bell:  
+Huh.
+
+[00:51:18] Caller 11:  
+that supposedly women can smell a difference in men according to these genes.
 
 [00:51:27] Ken Goddard:  
 You got me.

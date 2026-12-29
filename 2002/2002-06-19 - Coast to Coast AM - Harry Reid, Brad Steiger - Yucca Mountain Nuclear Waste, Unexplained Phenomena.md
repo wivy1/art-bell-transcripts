@@ -502,8 +502,11 @@ Yeah, but other than my program, Brad, some other programs perhaps like it, the 
 [00:45:38] Brad Steiger:  
 And maybe it's supposed to. But what I want to say to amend what you just said: remember, my this book came out in '72.
 
-[00:45:46] Brad Steiger:  
-Where were you? Where was your program in '72? Nothing like it was not. See?
+[00:45:46] Art Bell:  
+Mm-hmm.
+
+[00:45:47] Brad Steiger:  
+Where, where were you? Where was your program in '72? Nothing like it was on. See?
 
 [00:45:51] Art Bell:  
 No.
@@ -2431,10 +2434,16 @@ Aye, aye, aye.
 And and you know they're trying to ship this. One of the proposals is to ship from some of the reactors in the northern part of New York, shipping them down the river, Hudson River. These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
 
 [02:16:08] Art Bell:  
-Holy mackerel! 43 states. Yep.
+Holy mackerel! 43 states.
 
-[02:16:11] Harry Reid:  
-And there will be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
+[02:16:10] Harry Reid:  
+Yep.
+
+[02:16:11] Art Bell:  
+Um.
+
+[02:16:12] Harry Reid:  
+And, and there'll be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
 [02:16:26] Art Bell:  
 How much additional facility is there for storage left to cover the next 100 years? Is it sufficient
@@ -2493,7 +2502,10 @@ When you count now, how does it come out?
 [02:19:51] Harry Reid:  
 Well, President Clinton, when he vetoed the last time they tried to do this under a different statutory framework, we were able to get 33 Democrats and two Republicans. With Senator Ensign there now, who is a Republican, we're hopeful that we're going to get more. I'm working hard on the Democrats. He's working hard on the Republicans. And our goal is to get 51. That's what we need. We're not there yet. We're probably in the 37 or 38, something like that.
 
-[02:20:19] Harry Reid:  
+[02:20:19] Art Bell:  
+Mm-hmm.
+
+[02:20:20] Harry Reid:  
 But we have a lot of things to do. We hope to be able to change people's minds. Two senators from Utah certainly should try to help us because they know what it's like to have nuclear waste jammed down their throat. They tried to do it in Indian Reservation. There, we have great expectations for the two senators from Vermont who hadn't voted with us before, and that's an extremely environmentally conscious state. We hope that there are two Democrats there, or I should say a Democrat and an independent in New Hampshire. We have hopes there. That's turned into an extremely environmentally conscious state. So anyway, we're working on all kinds of things to get the numbers up to 51.
 
 [02:20:59] Art Bell:  

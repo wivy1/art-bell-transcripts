@@ -1105,10 +1105,10 @@ Or harm or maim in some way. In other words, you're telling me these stem cells 
 Well,
 
 [01:23:09] Art Bell:  
-Well, ah, a
+Well, ah, a well.
 
 [01:23:10] Ronald Klatz:  
-Well. Okay, here, let me give you a well.
+Okay, here, let me give you a well.
 
 [01:23:12] Art Bell:  
 All right.
@@ -1192,10 +1192,16 @@ Totally, the moratorium is against any public funds, government funds, being use
 All right. Well, again, make your best shot. What's the best or the argument? I hesitate to say best.
 
 [01:31:35] Ronald Klatz:  
-You want me to get best shot is going to get me shot. Well, I have to worry about my own longevity here.
+All right, you want me to get- best shot is going to get me shot.
+
+[01:31:38] Art Bell:  
+Well, uh, risk it.
+
+[01:31:39] Ronald Klatz:  
+I have to worry about my own longevity here, my friend.
 
 [01:31:42] Art Bell:  
-Risk it for us if you wouldn't mind, please. Really, I want to understand why the opposition. I think the audience.
+Risk it for us if you wouldn't mind, please. Really, I want to understand why the opposition. I think the audience does too.
 
 [01:31:48] Ronald Klatz:  
 I think that you had a knee-jerk reaction from the anti-abortion lobby that is intimately involved with the current you know the current power establishment in Washington. And I think that there was a lot of kowtowing to those people who just knee-jerked and said, "Well, this sounds too much like abortion for us, and we don't want any part of it." In addition to that, you have you know who else supports you know the power structure in Washington? Well, you've got a lot of oil money. You have a lot of pharmaceutical money. The pharmaceutical companies do not stand to win if a cure for disease is found. They make their money on selling pills that treat chronic degenerative disease and ameliorate the symptoms. They're not into the curing business. They're into the treating business, and so you can understand why the powers that be with the current pharmaceutical industry is not really behind coming up with something that would eliminate the need for perhaps 50% of all you know drugs that are taken every day by the American public.
@@ -1618,7 +1624,7 @@ Are doing in research.
 Pretty cool.
 
 [02:03:48] Ronald Klatz:  
-Only because they're your listeners are.
+Only because they're your listeners, Art.
 
 [02:03:50] Art Bell:  
 Ah, well, how about that?
@@ -1723,10 +1729,10 @@ Can you blame them? They write the checks.
 I can't blame them at all in that regard. But the good news is, is that in the first world, at least, the reproductive level, the birth rate has dropped precipitously as the quality of life increases, and because of that, actual reproduction, if you exclude immigration,
 
 [02:07:46] Art Bell:  
-So are you saying is negative?
+So are you saying-
 
-[02:07:48] Ronald Klatz:  
-We have a negative population growth in Italy, Germany, England, and the United States.
+[02:07:47] Ronald Klatz:  
+Is negative. We have a negative population growth in Italy, Germany, England, and the United States.
 
 [02:07:54] Art Bell:  
 In other words, don't worry, folks. Selfishness will save us. Hey, doctor, hold on. We've got another hour to go, and we're going to open the phone lines. Doctor Ronald Klatz is my guest.

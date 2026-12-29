@@ -329,7 +329,7 @@ There was a haze around it. There was like hazy rays of light going down to the 
 Do you think
 
 [00:38:56] Caller 5 (Daryl):  
-Bigger and bigger,
+Grew bigger and bigger,
 
 [00:38:58] Art Bell:  
 Ma'am? Do you think you were seeing a missile launch?
@@ -986,7 +986,7 @@ Thousands.
 In this book, you have Mirrors of Time. For several months, was the number one book in Brazil, which has a population of 165 million people.
 
 [01:26:13] Art Bell:  
-But doctor, if people stop being afraid of death, isn't there liable to be anarchy? I know exactly like the guys that struck all this stuff out. But
+But doctor, if people stop being afraid of death, isn't there liable to be anarchy? I know I sound exactly like the guys that struck all this stuff out. But
 
 [01:26:22] Brian L. Weiss:  
 That's what they did. Yes, in the Council of Nicaea.
@@ -1088,7 +1088,7 @@ Yeah,
 Many people go. You know, a thousand years into.
 
 [01:37:12] Art Bell:  
-Okay. Well, that's…
+Okay. Well, that's comforting.
 
 [01:37:13] Brian L. Weiss:  
 Several thousand years, yeah.
@@ -1514,7 +1514,10 @@ That happens.
 Something like that.
 
 [02:02:06] Brian L. Weiss:  
-A lot. A lot.
+A lot.
+
+[02:02:07] Art Bell:  
+A lot.
 
 [02:02:07] Brian L. Weiss:  
 That happens a lot. And it gets even stranger. For example, there was a man I know who came to a workshop I was doing. This was not even an individual patient in my office, but it was in a group. So it's like doing the CD. I do the same thing. The CD comes just from the same regression I would do in a group of small group of people. And he had this vivid experience. Now, in this, where he in a past life there was an injury to his arm. In this life, his arm, his right arm, he could not extend it all the way. There was damage at the elbow, and it showed up on MRI as damage to his elbow, to the joint. And after the regression, the next day he came to me, and he said, "My arm, I can extend it." I said, "That's great. That's wonderful." And he went and had another MRI done, and the physical changes had disappeared. They had reversed.
@@ -1598,10 +1601,10 @@ Well, I've told this story too many times, but this one impressed me so profound
 I have to tell you, as a case too, it's so similar. When I was chairman of psychiatry at Mount Sinai Medical Center, a cardiologist, very prominent cardiologist, came in to see me. He had his shocking experience with one of his patients, an elderly woman who had been diabetic for many years and blind for the past several years as a complication of the diabetes. And she was in the hospital for tests, and she had a cardiac arrest; her heart stopped. The emergency team is in there. The cardiologist, in the hospital at that time, is also working on her, part of the team. He had a very unusual pen, very unique. It was a gift to him, and at some point during the resuscitation, fell out of his pocket and rolled across the room. She, meanwhile, had come out of her body and was watching the whole thing from a vantage point near a window and slightly above the floor on the other side of the room, near where the pen had rolled to. She was eventually revived, and a few days later, he was making medical rounds. He came to her, and she thanked him for saving her life. She told him she had seen the whole resuscitation. He said, "You couldn't. You were comatose. You were unconscious. You had a cardiac arrest." and then she described accurately details that you would have to be there and see it to know. And she described his pen, which was unique, was as I said, a gift to him, and she had never held it, and that was shocking to this cardiologist because not only was she indeed comatose, but she's also blind, and she's describing the whole thing. So how is she seeing this? And it's the same thing as the story that was on 48 Hours. It's that part of our consciousness that is not limited to the physical body or brain. It's amazing. I have many of these cases too because they're really not rare. It's just that doctors are reluctant because
 
 [02:09:43] Art Bell:  
-Concerned
+Of course.
 
-[02:09:44] Brian L. Weiss:  
-Of their reputation,
+[02:09:43] Brian L. Weiss:  
+Concerned of their reputations,
 
 [02:09:45] Art Bell:  
 Of course, of course they are. Is there any indication in all the regressions that you have done, Doctor, that there is a, I don't know, a staging area, a waiting area, a period of time, and we use the word time where there may not be a reference for time once you're outside your physical body. But is there any sense that there's a waiting period between lives?
@@ -2086,7 +2089,16 @@ They're not the same thing.
 No,
 
 [02:48:01] Caller 12:  
-We are not connected to our souls. Like how we are. What is our being in relation to our spiritual entity then?
+We are not connected to our souls? Like how-
+
+[02:48:04] Brian L. Weiss:  
+We are. We are the soul.
+
+[02:48:05] Caller 12:  
+What is our being in relation to our spiritual entity then?
+
+[02:48:06] Brian L. Weiss:  
+Well-
 
 [02:48:08] Brian L. Weiss:  
 Well, think of it like a car and a driver.

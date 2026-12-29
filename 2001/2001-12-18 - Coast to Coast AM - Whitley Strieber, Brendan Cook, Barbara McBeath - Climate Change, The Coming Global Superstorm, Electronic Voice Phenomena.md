@@ -1515,7 +1515,13 @@ And there was a reason for that.
 Yeah, I'm sure. Okay, on to number twelve.
 
 [01:47:07] Barbara McBeath:  
-This one was recorded by Jenny also, and it's at a old military fort that was established back in the 1800s and is still semi in use. Right. And we were conducting an investigation, and we believe that it says, "I be fine now."
+This one was recorded by Jenny also, and it's at a old military fort that was established back in the 1800s and is still semi in use.
+
+[01:47:20] Art Bell:  
+Right.
+
+[01:47:21] Barbara McBeath:  
+And we were conducting an investigation, and we believe that it says, "I be fine now."
 
 [01:47:30] Art Bell:  
 I be fine now. All right, here we are. Something, yeah, it does kind of sound like "I be fine now." That's pretty close. And actually, I appreciate you telling us what you believe it says. It does make it easier to listen to, though we don't always agree with you.
@@ -1908,7 +1914,13 @@ And it was completely empty of any of the theater seats. There's three. There wa
 Do you all think that the hauntings are related to specific buildings, old buildings in particular, or the land on which they sit-the area, the physical area in which they are?
 
 [02:11:28] Brendan Cook:  
-I think the majority could be, and you know, you mentioned the land. There's a popular misconception that you know it's always over an old, ancient Indian burial ground. In fact, we hear that probably 80% of the time when people call us, they will say that their house was built on an ancient Indian burial ground. Right. And you know, it doesn't necessarily mean that that's correct. Who knows what could have happened on that land hundreds, thousands of years ago? I mean, that could cause it to be haunted if it's true that ghosts don't have a concept of time? I mean, they could still be haunting that land, even though they died over 1,000 years ago.
+I think the majority could be, and you know, you mentioned the land. There's a popular misconception that you know it's always over an old, ancient Indian burial ground. In fact, we hear that probably 80% of the time when people call us, they will say that their house was built on an ancient Indian burial ground.
+
+[02:11:48] Art Bell:  
+Right.
+
+[02:11:49] Brendan Cook:  
+And you know, it doesn't necessarily mean that that's correct. Who knows what could have happened on that land hundreds, thousands of years ago? I mean, that could cause it to be haunted if it's true that ghosts don't have a concept of time? I mean, they could still be haunting that land, even though they died over 1,000 years ago.
 
 [02:12:09] Art Bell:  
 That's something to think about, isn't it? I mean that. I suppose on the other side, it wouldn't be a bother because there is not that concept of time. Although that's hard for us to understand, 1,000 years sounds like a long time to be hanging around anywhere.
@@ -2103,10 +2115,10 @@ You know, I had a friend talking to me about this, and she said maybe one of the
 Yeah, mourning does seem to have a lot to do with it, and it does seem like relatives who will not let go, just absolutely will not let go. Don't they? They keep these spirits on this side, don't they?
 
 [02:21:58] Barbara McBeath:  
-Yes, and I think that there is a lot to be said for that. I believe that, but I can't understand what the child would be doing in this theater. But I don't know.
+Yes, and I think that there is a lot to be said for that. I believe that, but I can't understand what the child would be doing in this theater. But-
 
-[02:22:12] Art Bell:  
-It's just it makes me uncomfortable. But we're not here to be comfortable or uncomfortable. Just to present the material. Thank you. To we'll go to calls here in a moment. Okay.
+[02:22:11] Art Bell:  
+I don't know. It's just it makes me uncomfortable. But we're not here to be comfortable or uncomfortable. Just to present the material. Thank you to- we'll go to calls here in a moment, okay?
 
 [02:22:20] Barbara McBeath:  
 All right.

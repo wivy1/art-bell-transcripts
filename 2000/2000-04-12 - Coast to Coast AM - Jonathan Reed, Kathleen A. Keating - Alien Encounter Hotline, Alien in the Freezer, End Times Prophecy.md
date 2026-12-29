@@ -2159,7 +2159,7 @@ Hi, Mike.
 I just want to make a comment about how, like, the Roman Catholic Church almost is like they put themselves above the other religions, where like it almost like everything revolves around them.
 
 [01:59:06] Kathleen Keating:  
-Do you really think that's true? I think all religions seem to think that about themselves. I don't think that's particularly true of just the Catholics.
+Do you really think that's true? I think all religions seem to think that about themselves. I don't think that that's particularly true of just the Catholics.
 
 [01:59:14] Art Bell:  
 Yeah, you've got to admit, caller. That name the religion that doesn't think it's the one.
@@ -2171,7 +2171,13 @@ Everybody else is wrong, but the other guy.
 Well, yeah, but I mean, like with the with Armageddon and stuff coming, and it seems like you know, this pope and that pope, where like the Roman Catholic Church played a major role in the whole ordeal.
 
 [01:59:37] Art Bell:  
-Well, how many major churches that you know of, caller? Well, wait a minute. Let me finish the question.
+Well, how many major churches that you know of, caller?
+
+[01:59:41] Caller 6 (Mike):  
+Well-
+
+[01:59:41] Art Bell:  
+Wait a minute. Let me finish the question.
 
 [01:59:42] Caller 6 (Mike):  
 Okay.
@@ -2276,10 +2282,19 @@ That's you.
 Okay. Hi, Kathleen. Hi, Art.
 
 [02:08:20] Kathleen Keating:  
-Hi. Hi.
+Hi.
+
+[02:08:20] Art Bell:  
+Hi.
 
 [02:08:20] Caller 8:  
-A pleasure to speak with both of you. I want to kind of clear up a mistake about the word "create evil." Well, a little bit of scholarship goes a long way when you study the Bible. If you get yourself a Strong's Concordance and a King James Bible, you're getting probably as close to the original translation as you can. But the problem being that in the Hebrew, which is about 8,000 some-odd words, 8,900 words, by virtue of where they put accent marks, will change the entire characteristic of the verb. And in this case, the word "create evil." And by the way, Kathleen, in fact, does say that he does create evil in the King James. But a little scholarship again goes a long way. The word "create" here means to bring about. It does not mean to actually bring it in. And in fact, if you look at the, I believe it's the 28th chapter of Ezekiel, you'll see an entire starting at verse 13. You'll see an entire description of Lucifer, and basically what he was made of. He's a composite being. He's a cherub, and it is a mistake to believe that he's an archangel. He's the cherub who covers the ark, but he is not considered an archangel. Those two angels that have been seen in depictions of the Ark of the Covenant are in fact there, but those are not the archangels. Those are covering angels, and basically it's a big mistake to think that. There's only one archangel that's ever mentioned in the Bible, and that of course is Michael. Many think that others such as Gabriel and others are archangels, and they are simply not. Gabriel is the messenger. But I'd like to comment on what you've said up to this point. I think it's very accurate. And the Bible, in fact, if you go to it's Joel chapter 2, you read the entire Joel chapter 2. You'll see the locust army coming on the earth. That locust army, in fact, are in fact insectoids, and those insectoids, Art, as you and I both know, are the greys. So if you want to see a complete description of what's going to happen to the earth, you look at Joel chapter 2, and you will see that when they fall on the sword, they cannot be wounded. This is a very brilliant description of what's going to happen, and other than that,
+A pleasure to speak with both of you.
+
+[02:08:22] Art Bell:  
+Thanks.
+
+[02:08:22] Caller 8:  
+I want to kind of clear up a mistake about the word "create evil." Well, a little bit of scholarship goes a long way when you study the Bible. If you get yourself a Strong's Concordance and a King James Bible, you're getting probably as close to the original translation as you can. But the problem being that in the Hebrew, which is about 8,000 some-odd words, 8,900 words, by virtue of where they put accent marks, will change the entire characteristic of the verb. And in this case, the word "create evil." And by the way, Kathleen, in fact, does say that he does create evil in the King James. But a little scholarship again goes a long way. The word "create" here means to bring about. It does not mean to actually bring it in. And in fact, if you look at the, I believe it's the 28th chapter of Ezekiel, you'll see an entire starting at verse 13. You'll see an entire description of Lucifer, and basically what he was made of. He's a composite being. He's a cherub, and it is a mistake to believe that he's an archangel. He's the cherub who covers the ark, but he is not considered an archangel. Those two angels that have been seen in depictions of the Ark of the Covenant are in fact there, but those are not the archangels. Those are covering angels, and basically it's a big mistake to think that. There's only one archangel that's ever mentioned in the Bible, and that of course is Michael. Many think that others such as Gabriel and others are archangels, and they are simply not. Gabriel is the messenger. But I'd like to comment on what you've said up to this point. I think it's very accurate. And the Bible, in fact, if you go to it's Joel chapter 2, you read the entire Joel chapter 2. You'll see the locust army coming on the earth. That locust army, in fact, are in fact insectoids, and those insectoids, Art, as you and I both know, are the greys. So if you want to see a complete description of what's going to happen to the earth, you look at Joel chapter 2, and you will see that when they fall on the sword, they cannot be wounded. This is a very brilliant description of what's going to happen, and other than that,
 
 [02:10:32] Art Bell:  
 You know what, sir? I do have, and Kathleen, I do have a feeling that we're going to get to the bottom of the UFO question and begin to realize what Kathleen has been talking about at about the same time.
@@ -2393,10 +2408,16 @@ Okay, that's what I was wondering if it was you or someone else. And my other qu
 Yes, that's also true for the warning.
 
 [02:18:37] Caller 11 (Nancy):  
-Right, and I had counted up my windows, and I have like 18 of them, and this is going to take a long time to do this. But I'm wondering what about people like elderly people? How you know how? I mean, some people may actually.
+Right, and I had counted up my windows, and I have like 18 of them, and this is going to take a long time to do this. But I'm wondering what about people like elderly people? How you know how? I mean, some people may not have-
 
 [02:18:47] Art Bell:  
-That's a really good question. Not just elderly people, but people on medication,
+Actually, that's a really good question.
+
+[02:18:48] Kathleen Keating:  
+It is.
+
+[02:18:48] Art Bell:  
+Not just elderly people, but people on medication,
 
 [02:18:52] Kathleen Keating:  
 Right.
@@ -2915,7 +2936,13 @@ Yeah. First, I want to say I'm going to miss you, and I hope the best for your f
 Well, I miss you all too. Thank you.
 
 [02:41:58] Caller 19 (Ross):  
-Yes, Kathleen. Yes. Yes, I believe in God and evil, you know, Satan and all that. But I have a problem with, you know, the story with God creating the big flood. But he told Noah and his family to build the ark, and then all other life was destroyed.
+Yes, Kathleen?
+
+[02:41:59] Kathleen Keating:  
+Yes.
+
+[02:42:00] Caller 19 (Ross):  
+Yes, I believe in God and evil, you know, Satan and all that. But I have a problem with, you know, the story with God creating the big flood. But he told Noah and his family to build the ark, and then all other life was destroyed.
 
 [02:42:21] Kathleen Keating:  
 Right.

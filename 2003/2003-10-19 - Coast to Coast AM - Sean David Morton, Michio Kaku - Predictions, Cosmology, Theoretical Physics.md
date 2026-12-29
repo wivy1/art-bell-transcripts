@@ -794,7 +794,13 @@ Well, I was going to ask about that. If one should occur in our neighborhood, re
 Bad news.
 
 [01:18:12] Art Bell:  
-Bad news. Bad news. Would- what if we were on Earth, just sitting here talking as you and I are right now? One occurred and hit the Earth at relatively close range. What?
+Bad news?
+
+[01:18:12] Michio Kaku:  
+Bad news.
+
+[01:18:13] Art Bell:  
+Would- what if we were on Earth, just sitting here talking as you and I are right now? One occurred and hit the Earth at relatively close range. What?
 
 [01:18:25] Michio Kaku:  
 Well, we used to think that an ordinary supernova, a garden variety supernova that took place within about 100 light years of the Earth, would be enough to wipe out life on the planet. We used to think that the dinosaurs were wiped out by a supernova. Now, of course, we believe that a comet or meteor hit the Yucatan of Mexico, 65 million years ago, but before that, we used to believe that perhaps a supernova would take place, and that would obliterate life on Earth. And if you look at what's near the Earth, Betelgeuse is a red giant star. Fortunately, it's outside that range, but it will explode. It could explode any minute. It's a gigantic star in the constellation of Orion. In fact, it makes the shoulder of Orion, and it could explode tomorrow, 1,000 years from now.
@@ -941,13 +947,19 @@ Remember that scene when they whiz out from the Earth?
 Oh yes.
 
 [01:28:43] Michio Kaku:  
-Then you see the galaxy, and then you see the nebulas, and then you see the larger super galaxy, yes. And then you see a game being played by aliens,
+Then you see the galaxy, and then you see the nebulas, and then you see the larger super galaxy.
 
-[01:28:51] Art Bell:  
-Right?
+[01:28:48] Art Bell:  
+Yes.
+
+[01:28:48] Michio Kaku:  
+And then you see a game being played by aliens, right? So-
+
+[01:28:52] Art Bell:  
+Yeah.
 
 [01:28:53] Michio Kaku:  
-No. Who knows what's really out there?
+Who knows what's really out there?
 
 [01:28:55] Art Bell:  
 But I mean, the smallest things are like universes of their own.
@@ -974,7 +986,7 @@ Yes. Are we ready to be gods now? Suppose that you came upon this equation and u
 Yeah. Well, it would take millennia before we could harness the power.
 
 [01:32:26] Art Bell:  
-What?
+Would it?
 
 [01:32:26] Michio Kaku:  
 When Newton worked out the theory of gravity, he could calculate what it would take to jump to the moon. You would have to jump 25,000 miles per hour. He was the first human who would calculate that number.
@@ -2063,10 +2075,16 @@ Ate a galaxy.
 Yeah, it collided and devoured it. And again, our galaxy also has a finite lifespan, and our galaxy is on a collision course with Andromeda, so it does mean that all things must pass. But also, there's a black hole at the center of our own Milky Way galaxy, which is devouring stars. And with the Hubble Space Telescope, we can actually see black holes having lunch, that is, eating up whole star systems, and we see this now with the Very Large Array radio telescope in New Mexico, and also with the Hubble Space Telescope. So galaxies, as the caller mentioned, are not static objects. They are dynamic. They move. They grow. They die. They evolve. They're born, and so we're realizing that the universe is quite violent, and the universe changes right before our eyes.
 
 [02:43:10] Art Bell:  
-Apparently so, very violent. West of the Rockies, you're on the air with Professor Kaku.
+Apparently so, very violent. West of the Rockies, you're on the air with Professor Kaku. Hi.
 
-[02:43:14] Caller 3:  
-Hi. Yeah. Hi. We're talking about atmospheric manipulation with HAARP, and to change my question, actually, I'm wondering if you have any thoughts on atmospheric manipulation with chemtrails or aerosol trails. I'm constantly seeing these things all over the place, and I hope you can have a guest about that subject, Art, and I'll take the answer off the air. Thanks.
+[02:43:17] Caller 3:  
+Yeah. Hi. We're talking about atmospheric manipulation with HAARP, and-
+
+[02:43:21] Art Bell:  
+Oh yes.
+
+[02:43:21] Caller 3:  
+To change my question, actually, I'm wondering if you have any thoughts on atmospheric manipulation with chemtrails or aerosol trails. I'm constantly seeing these things all over the place, and I hope you can have a guest about that subject, Art, and I'll take the answer off the air. Thanks.
 
 [02:43:37] Art Bell:  
 Well, I don't know what the answer is. As you're aware, I'm sure, Professor, there are people who feel that our skies are being sprayed with things that don't chemically resemble normal contrails at all, but rather with some sinister something or another, possibly to attempt to affect the weather. And actually, you know what? That's a pretty good question in a lot of ways. If Washington, if enough scientists went to Washington and said, "Look, a cataclysmic change is underway with our weather right now," knowing Washington, if it was within their grasp and their ability to even order such a thing, they would try to order something done about it. That we would somehow try to affect the weather.

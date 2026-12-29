@@ -501,7 +501,7 @@ Well, I let him do that.
 Yeah. Oh, yeah. You certainly did a good job of that. I was curious. Now, what do you think of this thing about this conspiracy to take over the world with a one-world government?
 
 [00:39:34] Art Bell:  
-Wow. Well, how does that? You think that has to do with the free man?
+I don't know. Well, how does that- You think that has to do with the Freemen?
 
 [00:39:37] Caller 2:  
 Well, kind of. I think that a lot of people in the country are really scared that there's a force out there that is trying to destroy the American government and destroy us as a nation, in order to implement a one-world government.
@@ -1431,10 +1431,16 @@ Well, I think you know the one world government thing is something we're going t
 Yes, sir. I know it is a problem, and I recognize, but it's not a global BS excuse for every law you want to break.
 
 [01:52:04] Caller 11:  
-Well, this is the terrible part about this whole common law. See, inside the militia movement, we refer to the Freemen and those types as writ writers. It's a derisive term, writ writers, and oh, writ writers.
+Well, this is the terrible part about this whole common law. See, inside the militia movement, we refer to the Freemen and those types as writ writers. It's a derisive term.
 
 [01:52:15] Art Bell:  
-I got you.
+Writ writers?
+
+[01:52:15] Caller 11:  
+Writ writers, and the thing is-
+
+[01:52:17] Art Bell:  
+Oh, writ writers. I got you.
 
 [01:52:20] Caller 11:  
 Yeah, and the thing is, is that common the whole thing of the common law court was probably a good idea, but what it has degenerated into is we all meet down at the truck stop. Yeah, we write out warrants on the back of truck stop napkins for militia leaders and county sheriffs, and we get our buddies on who's the judge to appoint 12 of our other friends to be jurors to forgive us legal debts which we wilfully entered into, and it's a terrible shame because I think the common law experiment was probably a good one.
@@ -1943,7 +1949,7 @@ Goodbye. You know. So, not only then is the electoral process itself, the electi
 Wildcard line, you're on the air. Hello.
 
 [02:15:39] Caller 16:  
-KQMS, Southern California.
+KQMS, Redding, California.
 
 [02:15:40] Art Bell:  
 Good morning.

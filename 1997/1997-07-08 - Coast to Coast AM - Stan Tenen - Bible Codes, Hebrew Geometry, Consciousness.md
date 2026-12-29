@@ -1958,7 +1958,25 @@ Well, right at the edge of the envelope there. Isn't that interesting?
 Yeah, yeah, it is.
 
 [03:10:58] Caller 15 (Marcos):  
-Second thing is real quick. I mentioned this before, but if you consider in history the amount of damage that has been done by people suppressing information versus people making information too widely available, I think you'll find that most of the tyrannies of humankind have been involved in the suppression of information. A lot of true. The more you open that up, the safer in the long run. Counting the bumps of people losing their paradigms and precious pet theories and all the rest of it is going to be err on the side of what you're doing right now, which is spreading the information out.
+Second thing is real quick. I mentioned this before, but if you consider in history the amount of damage that has been done by people suppressing information versus people making information too widely available, I think you'll find that most of the tyrannies of humankind have been involved in the suppression of information.
+
+[03:11:13] Art Bell:  
+Well, I'm sure-
+
+[03:11:14] Caller 15 (Marcos):  
+The more you open that up, the safer in the long run. Counting the bumps of people losing their paradigms and precious pet theories and all the rest of it
+
+[03:11:21] Art Bell:  
+Sure.
+
+[03:11:22] Caller 15 (Marcos):  
+is going to be.
+
+[03:11:23] Art Bell:  
+Sure.
+
+[03:11:23] Caller 15 (Marcos):  
+So err on the side of what you're doing right now, which is spreading the information out.
 
 [03:11:26] Art Bell:  
 I appreciate the call, sir. Thank you. And I do. That is what this program is all about. But I'm also pretty pragmatic. And again, referring back to the situation with Mars, I'm sorry, but I just can't go along with what Richard says. He knows that, so I told him when he was on the program. I am in disagreement. We are on Mars, and we're not faking it. We're really there. We've really done it. It could have occurred as Richard had suggested, but it didn't. We landed on Mars on the fourth. I am convinced, and I'm afraid that puts me at odds with Richard, who is holding on. It seems to me desperately to the conclusion that it's all faked. East of the Rockies, you're—whoops—would have been on the air. First-time caller line, you're on the air. Good morning.

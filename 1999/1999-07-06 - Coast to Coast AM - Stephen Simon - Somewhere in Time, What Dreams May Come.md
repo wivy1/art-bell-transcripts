@@ -430,7 +430,7 @@ I do want to talk about that. I want to talk about the reference to God too. The
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:41:46] Art Bell:  
-And I might add Stephen Simon, who is responsible for so much of what I love. He has done so much good work. We're talking about What Dreams May Come and Somewhere in Time. Now, of course, that's not all he's done by a long shot, but he never did another thing. He got my attention, that's for sure. We'll get back to him in a moment.
+And I might add Stephen Simon, who is responsible for so much of what I love. He has done so much good work. We're talking about What Dreams May Come and Somewhere in Time. Now, of course, that's not all he's done by a long shot, but if he never did another thing, he got my attention, that's for sure. We'll get back to him in a moment.
 
 [00:42:20] Art Bell:  
 Once again, Stephen Simon. Stephen, I'm going to tell you a very brief story about a young lady that I had on the program whose name was Sarah. And she had Sarah had a near-death experience, which was the most remarkable I've ever heard about in my whole life. Sarah was a young lady. She was a church volunteer. She was on her way home from that volunteer work at church, riding her bicycle, and she was hit from behind by a vehicle doing about 55 or 60 miles an hour. She was thrown several hundred yards in the air, broke just about every bone in her body. You know, her life signs all stopped. She barely, she's still recovering actually, but she had this most incredible NDE that was detailed over a couple of hours, in which she went to a place that contained both what we would think of as heaven and definitely what we would think of as hell. Kind of an interesting. If you ever get the opportunity, we have the RealAudio accounting of that you can actually hear her tell the story up on my website, but it was boy oh boy was it something, and of course that is What Dreams May Come dealt both with heaven and hell. One thing I wanted to ask you was, there was only one reference in the movie that I recall to God, and it was very short, and it was there was a question about God, and I think the answer was he's up there or he's there or something like that. Do you recall?
@@ -2019,8 +2019,8 @@ And there is such a huge audience there of people who go to movies constantly wh
 [02:35:09] Art Bell:  
 Of course not.
 
-[02:35:11] Art Bell:  
-But if you can't, most people who can avoid the R avoid the R.
+[02:35:11] Stephen Simon:  
+But if you can't- most people who can avoid the R avoid the R.
 
 [02:35:18] Art Bell:  
 So that was once true and is not true now?

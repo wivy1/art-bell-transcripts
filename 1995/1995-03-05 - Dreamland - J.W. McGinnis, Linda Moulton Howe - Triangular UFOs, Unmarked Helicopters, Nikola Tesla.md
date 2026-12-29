@@ -760,13 +760,16 @@ Well, this was the whole body from top to bottom was just resonating like you co
 I'm sure.
 
 [00:58:15] J.W. McGinnis:  
-And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my lips were still numb. They were still.
+And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my, my lips were still numb. They were still tingling.
 
 [00:58:22] Art Bell:  
-Oh, that's weird. I'm sure you had a few choice words for this.
+Ooh, that's, that's weird. I'm sure you had a few choice words for this fellow.
 
 [00:58:26] J.W. McGinnis:  
 Well, what I did next is, you know, because I was curious, I said, "Well, how far can this operate from?" And he says, "Well, once it's attenuated to your circuit, there really isn't any distance." So I'm at this auditorium, and it must be a whole block way down at the end of this hallway is a big ice machine, a Pepsi machine, and a Coca-Cola machine.
+
+[00:58:50] Art Bell:  
+Mm-hmm.
 
 [00:58:51] J.W. McGinnis:  
 And so I told him what I was going to do is I was going to go all the way down there. And this Caduceus coil, this was meant to be used as a- so that you could give it direction, so it would only go exactly where this here would point it. And so he plugged that in, and I went way down to the other end of the hallway, and I got behind these three machines, and I felt this thing go right across my body, just, you know, starting from my one shoulder as it went over to the other, I could just feel the whole thing, and I got weak all over. It scared the life out of me because I started to think that if the government had something like this here, and I do believe they do have this type of equipment, there's virtually a- no, there's nothing a human can do to resist anything that somebody would want to put you through.
@@ -865,8 +868,11 @@ Well, that's remarkable. Let's keep moving here, west of the Rockies. You're on 
 [01:05:06] Caller 2:  
 Hi, Art. Hi, Jay.
 
-[01:05:08] Art Bell:  
-Hi. How are you doing? Where are you calling from, sir?
+[01:05:08] J.W. McGinnis:  
+Hi. How you doing?
+
+[01:05:09] Art Bell:  
+Where are you calling from, sir?
 
 [01:05:09] Caller 2:  
 I'm calling from San Jose, California.
@@ -890,7 +896,13 @@ Yes, I am.
 Great book, and I've read it a couple of times. In that book, it says that Tesla believed he had contacted people from not on this Earth, so to speak.
 
 [01:05:40] J.W. McGinnis:  
-No, he felt he had contacted or had contact with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the- except Mars. But if it came from Mars, you wouldn't get the money.
+No, he felt he had contacted or had contact with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the, in our galaxy,
+
+[01:06:52] Art Bell:  
+Except Mars?
+
+[01:06:53] J.W. McGinnis:  
+but if it came from Mars, you wouldn't get the money.
 
 [01:06:54] Art Bell:  
 Now, how could they? Now, how could they except Mars?
@@ -987,7 +999,13 @@ Well, I have been in that particular subject. covers a lot of area. goes right i
 Aurora borealis.
 
 [01:12:43] J.W. McGinnis:  
-Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be harvested. I don't think we have to take those dramatic steps to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
+Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be, could be harvested. I don't think
+
+[01:12:53] Art Bell:  
+So what part-
+
+[01:12:53] J.W. McGinnis:  
+we have to take those dramatic steps to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
 
 [01:13:19] Caller 3 (Ray):  
 Can you discuss HAARP?
@@ -1195,7 +1213,7 @@ But again, Art, it's a piece of technology that we the people should enjoy. It's
 Let me give you a theory, just based on everything you've told me about Tesla. So much of his invention seems to be technology that either we cannot reproduce today, or has been snatched away from the government, or is otherwise, otherwise cannot be demonstrated today. It's almost as though Mr. Tesla was communicating with somebody or something from somewhere else. And what about that?
 
 [01:25:25] J.W. McGinnis:  
-Well, listen, here in our day-to-day lives, can have monstrous upon us, and a demonstration of this here is in resonance and power. Any time that we develop a specific resonance, and we can allow that resonance to propagate, it gets stronger and stronger. It can become an immense force, both for energy and transportation and destruction.
+Well, listen, here in our day-to-day lives, can have monstrous effect upon us, and a demonstration of this here is in resonance and power. Any time that we develop a specific resonance, and we can allow that resonance to propagate, it gets stronger and stronger. It can become an immense force, both for energy and transportation and destruction.
 
 [01:25:48] Art Bell:  
 So you're saying we may be doing these things not knowing what we're exactly doing.
@@ -1204,7 +1222,13 @@ So you're saying we may be doing these things not knowing what we're exactly doi
 Right.
 
 [01:25:54] Art Bell:  
-Okay. All right, that makes sense. We've got to get back to the lines here. Eastern Rockies, you're on the air with J.W. McGinnis. Hello.
+Okay. All right, that makes sense. We've got to get back to the lines here.
+
+[01:25:57] J.W. McGinnis:  
+Okay.
+
+[01:25:57] Art Bell:  
+East of the Rockies, you're on the air with J.W. McGinnis. Hello.
 
 [01:26:00] Caller 4:  
 Hi, Art. Thanks for taking my call.
@@ -1477,7 +1501,13 @@ You're in business.
 Thanks, buddy.
 
 [01:41:53] Art Bell:  
-You bet. Take care. Sorry you didn't get it earlier. On the first-time caller line, you're on the air with J.W. McGinnis. Hi.
+You bet. Take care.
+
+[01:41:54] Caller 6 (Mark):  
+Good night.
+
+[01:41:54] Art Bell:  
+Sorry you didn't get it earlier. On the first-time caller line, you're on the air with J.W. McGinnis. Hi.
 
 [01:42:00] Caller 7 (Scott):  
 Hi there. I have a question. This sounds kind of mundane, but this is Scott calling from Seattle, KVI.

@@ -839,10 +839,10 @@ Well, I do, and I think that that I let's put it this way: I'm persuaded by the 
 In other words, it's held up what you thought and wrote about then holds up today.
 
 [01:31:52] David M. Jacobs:  
-Yeah, and I think that's going to happen with The Threat also, although it's a lot more speculative and therefore I'm a lot more vulnerable and I might be a lot wronger about certain aspects of it. But I feel that the people who I've worked with and my own controls that I've had over the questions that I've asked and the answers that I've accepted have worked towards a certain solidity that I feel comfortable with, even though I fully realize how crazy it is. Well,
+Yeah, and I think that's going to happen with The Threat also, although it's a lot more speculative and therefore I'm a lot more vulnerable and I might be a lot wronger about certain aspects of it. But I feel that the people who I've worked with and my own controls that I've had over the questions that I've asked and the answers that I've accepted have worked towards a certain solidity that I feel comfortable with, even though I fully realize how crazy it- it sounds and it is.
 
 [01:32:25] Art Bell:  
-Can you how crazy it sounds? Maybe my lines are full of people who have been abducted waiting to talk to you. Let me ask you this: How many people that claim abduction do you think in reality have been abducted? How many are just suffering from a psychological go along type thing?
+Well, can you- how crazy it sounds, maybe. My lines are full of people who have been abducted waiting to talk to you. Let me ask you this: How many people that claim abduction do you think in reality have been abducted? How many are just suffering from a psychological go along type thing?
 
 [01:32:48] David M. Jacobs:  
 You know, I haven't found a whole lot of people who have a sort of who feel that they're abductees and who aren't. I have found some. That does happen once in a while, but you know as John Mack says this is a club that nobody wants to belong to, and I think he's right about that. I think most people really are concerned about what has happened to them. Most people don't immediately think, oh my God, I've been abducted. They just know that they've been a whole series of odd things happening in their life, and they've been on a fishing expedition to try to figure out what it is, and it turns out to be this, even against their better judgment in a sense. And so there's not a whole lot of wannabes now. There probably are out there, and maybe I just haven't encountered them because I screen other people pretty carefully before I see them.
@@ -970,13 +970,22 @@ Uh-huh.
 [01:39:15] Caller 1 (Chris):  
 He said he was from a gray ship, and he said that he was me. My father tried to call the police many a time, and I've seen him off and on through the years. In 1965, we were in Salisbury Park, walking across the field. He was talking about a Dr. Jacobs and a book called The Threat. Now, this was 1965.
 
-[01:39:34] David M. Jacobs:  
-Mhm.
+[01:39:34] Art Bell:  
+Hmm.
+
+[01:39:35] David M. Jacobs:  
+Gosh.
 
 [01:39:35] Caller 1 (Chris):  
-He says this book was never isn't around till years later.
+And he says this book was never-
 
-[01:39:39] David M. Jacobs:  
+[01:39:37] Art Bell:  
+Huh.
+
+[01:39:37] Caller 1 (Chris):  
+Isn't around till years later.
+
+[01:39:39] Art Bell:  
 Uh-huh.
 
 [01:39:39] Caller 1 (Chris):  
@@ -1928,25 +1937,25 @@ Yes, I think.
 In fact, to look into those eyes and to mind meld with them is start talking about neurotransmitters, nectoclasts.
 
 [02:34:54] Art Bell:  
-You talk about the classic black eyes of the gray.
+Talking about- you're talking about the classic black eyes of the gray?
 
 [02:34:57] Caller 11 (Tom):  
-Epinephrine or epinephrine? How the human body works?
+Epinephrine, norepinephrine, how the human body works.
 
 [02:35:01] Art Bell:  
-You talking about
+You talking about the-
 
 [02:35:02] Caller 11 (Tom):  
-They've taken them all apart?
+They've taken them all apart.
 
 [02:35:03] Art Bell:  
 You're talking about the classic eyes of the gray, sir?
 
 [02:35:05] Caller 11 (Tom):  
-Yeah, dark
+Yeah.
 
 [02:35:05] Art Bell:  
-Black.
+Dark, black.
 
 [02:35:06] Caller 11 (Tom):  
 And then the watchers,
@@ -1955,10 +1964,10 @@ And then the watchers,
 Little tiny light suckers.
 
 [02:35:09] Caller 11 (Tom):  
-Yeah,
+Yeah. Yeah, light suckers.
 
-[02:35:10] Art Bell:  
-Yeah, light suckers. All right, gotcha. East of the Rockies, you're on the air. Hello.
+[02:35:11] Art Bell:  
+All right, gotcha. East of the Rockies, you're on the air. Hello.
 
 [02:35:14] Caller 12 (Mark):  
 Hello.
@@ -2261,7 +2270,7 @@ Well,
 Everybody lives. Everybody lives happily ever after.
 
 [02:49:37] Caller 14 (Todd):  
-Not everyone. Only not everyone's going to make it. Not everyone wants free will, and then they're going to have to go die by.
+Not everyone. Only not everyone's going to make it. Not everyone wants free will, and then they're going to have to go bye-bye.
 
 [02:49:44] Art Bell:  
 Oh, bye bye.

@@ -24,7 +24,7 @@ And speaking of fascinating, a ham friend of mine, Karen W6SO sends the followin
 And finally, here is what has probably got to be the Darwin Award winner for 2005 already. I mean, we're not even halfway through the year, and yet we have the following: the following mind-boggling attempt at a crime spree in Washington D.C., USA. Appeared to be the robbers' first and last. You see, his target was H and J Leather and Firearms, store right. They sell leather and firearms. A gun shop specializing in handguns. The shop was full of customers, armed customers. Now, to enter the shop, the robber get this had to step around a marked police patrol car, which was actually parked right at the front door. A uniformed officer was standing at the counter having coffee before work. Upon seeing the officer, the would-be robber announced, "It's a holdup," and he fired a few wild shots from a .22 target pistol. Very bad idea. The officer and a clerk promptly returned fire. The police officer fired with a 9 millimeter Glock 17. The clerk, that's my preference, by the way. The clerk with a .50 caliber Desert Eagle, assisted by several customers who also drew their guns, several of whom also fired. The robber was pronounced dead at the scene by paramedics. Crime scene investigators located 47 expended cartridges in the shop. The guy, you know, they did a Bonnie and Clyde on him, Clyde, I guess. The subsequent autopsy revealed 23 gunshot wounds. Ballistics identified seven rounds, or rounds rather, from seven different weapons. No one else was apparently hurt in the exchange, which in itself is amazing when you think about it. Here we are at the beginning of March, and we already may have the 2005 winner of the Darwin Award. This guy's going to be hard to beat. I mean, think about it. You're going into a gun store where it's full of customers, every one of them with something strapped to their hip. You have to step around a police car, cop car parked right there. The cop is standing up at the counter. You go in like an idiot, or a Darwin Award winner in this case, and announce that the store is being robbed. I mean, they're going to be picking lead out of this guy's corpse. So there, you've got a little taste of it. Let us grab quickly a call. First-time caller line. You are on the air. Hello.
 
 [00:19:29] Caller 1 (Jeffrey):  
-Hi. This is Jeffrey from Sacramento, California.
+Hi. This is Jeffrey from Sacramento, California. How you doing?
 
 [00:19:32] Art Bell:  
 Hey, Jeff, just fine.
@@ -787,14 +787,14 @@ Well, when the tombs are reopened, sometimes to put in new bodies, they will fin
 [00:58:53] Art Bell:  
 Oh, good lord! Scratching.
 
-[00:58:55] Art Bell:  
+[00:58:55] Tess Gerritsen:  
 Yes.
+
+[00:58:56] Art Bell:  
+Oh!
 
 [00:58:56] Tess Gerritsen:  
-Yes.
-
-[00:58:57] Tess Gerritsen:  
-There was a case of unfortunately in the 1800s of a young girl who died of diphtheria, and she was interred in the family's tomb. And later on, when they reopened the tomb to put somebody else in, they found her corpse lying by the door.
+Yep. Yes. There was a case of unfortunately in the 1800s of a young girl who died of diphtheria, and she was interred in the family's tomb. And later on, when they reopened the tomb to put somebody else in, they found her corpse lying by the door.
 
 [00:59:15] Art Bell:  
 Oh God!
@@ -1592,10 +1592,10 @@ So the patients would see this ghost.
 Yes.
 
 [01:43:23] Tess Gerritsen:  
-And you know I would hear these stories a lot. Maybe it's because people in Hawaii are much more open to ideas that ghosts exist, or another case where I had a well.
+And you know I would hear these stories a lot. Maybe it's because people in Hawaii are much more open to ideas that ghosts exist, or another case where I had a man-
 
 [01:43:34] Art Bell:  
-No, wait a minute. Before we get away from the ghost, why not? I mean, after all, ghosts are said to frequently inhabit the very area that they're last in, and there's lots of last ins in a hospital.
+Well, now wait a minute. Before we get away from the ghost, why not? I mean, after all, ghosts are said to frequently inhabit the very area that they're last in, and there's lots of last ins in a hospital.
 
 [01:43:49] Tess Gerritsen:  
 You would expect hospitals to have a lot of ghosts, wouldn't you?
@@ -2702,7 +2702,7 @@ Hi, I'm calling from Pennsylvania. I have a question for a doctor.
 Okay.
 
 [02:47:24] Tess Gerritsen:  
-Hi.
+Yeah, hi.
 
 [02:47:25] Caller 17:  
 As an agnostic, I'm sorry. As a believer of God, I have I've heard the different viewpoints of agnostics and their ideas, and tried to weigh it. And I had to ask myself, you know, what if I'm wrong? And you know, what would be the consequences of that?

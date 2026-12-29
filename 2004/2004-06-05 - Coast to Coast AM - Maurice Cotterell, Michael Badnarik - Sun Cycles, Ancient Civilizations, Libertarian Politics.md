@@ -190,7 +190,13 @@ Okay. All right. Drugs.
 Drugs. Libertarians have a bad rap. Everybody supposes that we want to just have drugs ramped into the street, and that we really don't care that our children are taking drugs. Well, nothing could be further from the truth. Libertarians love their children at least as much as the Republicans and Democrats, and we want to reduce the amount of drugs that our children take in this country. However, we realize that children take drugs because people sell them. People sell them because drugs are extremely profitable, and drugs are extremely profitable only because they are illegal, just like alcohol during the Prohibition. If we decriminalize drugs, the price will plummet precipitously. Basically, the price will come down, and when the price does come down, then there won't be a profit motive for people to bring drugs to this country. And if there's no people bringing the drugs to this country, then there will be fewer drugs for our children to take. Libertarians do not promise a utopian society where there are no drugs. Ultimately, there will always be, you know, some available and people will take them. But we think that by decriminalizing them, it will dramatically reduce the amount of drugs that are available for our children to take.
 
 [00:29:37] Art Bell:  
-Can you cite any example in the real world where that's happened, Michael? I mean, I too have come around to the point where it's not winnable, and so in a way, you might as well toss it out. But what would happen when you did? I don't know. I'm not so sure about that. You know, it's a market-driven thing. People want drugs.
+Can you cite any example in the real world where that's happened, Michael? I mean, I too have come around to the point where it's not winnable, and so in a way, you might as well toss it out. But what would happen when you did? I don't know. I'm not so sure about that. You know,
+
+[00:29:56] Michael Badnarik:  
+Well, I, I-
+
+[00:29:56] Art Bell:  
+it's a market-driven thing. People want drugs.
 
 [00:29:59] Michael Badnarik:  
 Well, in many cases, they start off wanting them, and if they get addicted to them, they have a problem. If they go to the hospitals to get treatment, then they are very likely to be incarcerated because they have this addiction.
@@ -557,7 +563,19 @@ Exactly. And the best way to leave yourself a message is in pictures or numbers,
 Well, then they obviously believe very strongly in reincarnation.
 
 [01:18:12] Maurice Cotterell:  
-Absolutely. Now, and this is the spiritual side. They also encoded it to encrypt it to make sure that people who shouldn't have access to this information, bad people who don't deserve to go to heaven, won't discover it. Right. You know, we can't have everybody going to heaven.
+Absolutely.
+
+[01:18:13] Art Bell:  
+Uh-huh.
+
+[01:18:13] Maurice Cotterell:  
+Now, and this is the spiritual side. They also encoded it to encrypt it to make sure that people who shouldn't have access to this information, bad people who don't deserve to go to heaven, won't discover it.
+
+[01:18:28] Art Bell:  
+Right.
+
+[01:18:28] Maurice Cotterell:  
+You know, we can't have everybody going to heaven.
 
 [01:18:30] Art Bell:  
 Right.
@@ -637,7 +655,19 @@ Oh God, this is fascinating stuff. Maurice Cotterell is my guest, and he's telli
 Hey, listen, folks! I interviewed somebody. Remember Sir Charles Shults III? I interviewed him. I don't know some time ago. And oh my God, what a brilliant man! He'll be here. He'll be back tomorrow night. I told you he'd be back. He's really something. You don't want to miss that. Right now we're in the middle of something you definitely don't want to miss. The whole concept of one entire civilization figuring it out and leaving a message for themselves because they knew they would be reincarnated-that's by itself totally fascinating. And you said that the information really is contained or contains information about spiritual preparation for an event that is inevitable. Now, now, I wonder, Maurice, if it is ultimately inevitable, or if perhaps some civilization at some technological developed point of view could use the information to, in some way, prevent what otherwise is going to happen.
 
 [01:30:09] Maurice Cotterell:  
-It would seem not, Art, and that's because of the nature of the destruction, which is always catastrophic. And of course, we're not dealing with one civilization who understood this knowledge. We're dealing with every sun-worshipping civilization throughout history. Right. So, if we, you know, at first when I started to discover all this with the sunspot cycle, and I laid it all out in The Mayan Prophecies in 1995, I then scratched my head for a couple of years, thinking, "But how on earth could they have figured out all of this information, which has taken me years and years to figure out using the world's largest computer?" I then realized that I'd made a slight and simple mistake. The pictures that I decoded, which are on the website, by the way, `www.mauricecotterell.com`, you can actually see these decoded pictures. A few of them. I mean, there are hundreds and hundreds. There's just a handful on the web. What I realized was that these pictures were actually living miracles, and I'd made a mistake in imagining that the Mayas, mere human beings, could have produced miracles. It was almost as though I'd imagined, to use an analogy, that everybody in Judea could walk on the water 2,000 years ago, or everybody in Judea 2,000 years ago could turn water into wine or heal the sick with the bare hands. And of course, it's not true. There are stories that one man could do all of those things.
+It would seem not, Art, and that's because of the nature of the destruction, which is always catastrophic.
+
+[01:30:14] Art Bell:  
+Mm.
+
+[01:30:15] Maurice Cotterell:  
+And of course, we're not dealing with one civilization who understood this knowledge. We're dealing with every sun-worshipping civilization throughout history.
+
+[01:30:23] Art Bell:  
+Right.
+
+[01:30:23] Maurice Cotterell:  
+So, if we, you know, at first when I started to discover all this with the sunspot cycle, and I laid it all out in The Mayan Prophecies in 1995, I then scratched my head for a couple of years, thinking, "But how on earth could they have figured out all of this information, which has taken me years and years to figure out using the world's largest computer?" I then realized that I'd made a slight and simple mistake. The pictures that I decoded, which are on the website, by the way, `www.mauricecotterell.com`, you can actually see these decoded pictures. A few of them. I mean, there are hundreds and hundreds. There's just a handful on the web. What I realized was that these pictures were actually living miracles, and I'd made a mistake in imagining that the Mayas, mere human beings, could have produced miracles. It was almost as though I'd imagined, to use an analogy, that everybody in Judea could walk on the water 2,000 years ago, or everybody in Judea 2,000 years ago could turn water into wine or heal the sick with the bare hands. And of course, it's not true. There are stories that one man could do all of those things.
 
 [01:31:28] Art Bell:  
 Yes.

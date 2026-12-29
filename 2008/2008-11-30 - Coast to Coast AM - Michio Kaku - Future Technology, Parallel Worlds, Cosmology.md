@@ -1286,7 +1286,13 @@ Well, that's the big one. Consciousness. It turns out that we scientists don't e
 Yeah, exactly.
 
 [02:29:35] Michio Kaku:  
-And you begin to realize that no two scientists have the same definition, or any universally accepted definition of consciousness. Right. So there's a book that has the title "Consciousness Explained," which I think is an overstatement of the problem. But I personally, by the way, I personally believe that consciousness exists even with machines. That even a thermostat monitors its surroundings and is aware of its surroundings. Even a lowly thermostat has some intelligence, I believe.
+And you begin to realize that no two scientists have the same definition, or any universally accepted definition of consciousness.
+
+[02:29:43] Caller 12 (Vinny):  
+Right.
+
+[02:29:43] Michio Kaku:  
+So there's a book that has the title "Consciousness Explained," which I think is an overstatement of the problem. But I personally, by the way, I personally believe that consciousness exists even with machines. That even a thermostat monitors its surroundings and is aware of its surroundings. Even a lowly thermostat has some intelligence, I believe.
 
 [02:30:05] Art Bell:  
 It's very low.

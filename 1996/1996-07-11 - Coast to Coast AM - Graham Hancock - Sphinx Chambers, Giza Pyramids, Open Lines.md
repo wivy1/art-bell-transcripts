@@ -1359,13 +1359,13 @@ Yes, is this Art?
 It is, yes.
 
 [02:18:00] Caller 19 (Chris):  
-Hi, this is Chris and Susan
+Hi, this is Chris from Tucson.
 
 [02:18:01] Art Bell:  
 Hi, Chris.
 
 [02:18:02] Caller 19 (Chris):  
-Hi I was just captured my imagination was just captured by a your last guest and I wanted to ask you. I wanted to ask him, but have you ever heard of José Argüelles?
+Hi. I was just, um, capture- my imagination was just captured by, um, by your last guest and I wanted to ask you. I wanted to ask him, but have you ever heard of José Argüelles?
 
 [02:18:17] Art Bell:  
 Yes.
@@ -1374,7 +1374,7 @@ Yes.
 Who wrote the Mind Factor?
 
 [02:18:19] Art Bell:  
-I have.
+I have, yes.
 
 [02:18:20] Caller 19 (Chris):  
 I wanted to ask Graham if he had ever found in any of the Egyptian writings and texts anything that related to the similar information in the Mayan calendar, and perhaps in the way that Jose had interpreted it. Do you recall what that's about?
@@ -2013,7 +2013,7 @@ Well, then you should criticize the conservatives. Should criticize the Secret S
 Well, I know, but it's telling of an atmosphere, Doc. And there's there's. If I were you, I wouldn't be quick to defend that. Criticism of the president of the United States at a rally or otherwise is pretty much covered by the First Amendment,
 
 [02:50:13] Caller 28 (Doctor Democrat):  
-right? But Clinton didn't say lock those people up. The head Secret Service.
+right? But Clinton didn't say lock those people up. The head Secret Service guy makes the-
 
 [02:50:17] Art Bell:  
 You're missing my point, Doc. Don't defend it. It's not defensible. You're doing what you're you right. What you're doing right now is as damaging as what Bob Dole is doing.

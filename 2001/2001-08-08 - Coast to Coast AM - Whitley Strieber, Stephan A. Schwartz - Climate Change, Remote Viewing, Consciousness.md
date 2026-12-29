@@ -462,11 +462,23 @@ Well, maybe the program, for example. I mean, if the program is operating. It's 
 [00:39:04] Art Bell:  
 Well, either that or there would have been more change by now had they not been doing whatever they're doing.
 
-[00:39:10] Whitley Strieber:  
-Who knows? You're saying it could be working, but it could be.
+[00:39:09] Whitley Strieber:  
+Or it could be working-
 
-[00:39:12] Art Bell:  
-I'm saying a lot of things. I'm saying that the detractors could even be right. It could be that we are attempting, for example, to modify the weather in this hemisphere only, or in the other hemisphere. Who knows?
+[00:39:10] Art Bell:  
+Who knows?
+
+[00:39:10] Whitley Strieber:  
+You're saying it could be working, but it could be-
+
+[00:39:14] Art Bell:  
+I'm saying a lot of things.
+
+[00:39:15] Whitley Strieber:  
+Yeah.
+
+[00:39:15] Art Bell:  
+I'm saying that the detractors could even be right. It could be that we are attempting, for example, to modify the weather in this hemisphere only, or in the other hemisphere. Who knows?
 
 [00:39:28] Whitley Strieber:  
 Well, except that one of the most spectacular contrails events that ever took place took place over Australia, and it was just absolutely mind-bending, and so they're definitely in on it. Whoever's doing it.
@@ -1069,7 +1081,13 @@ Yeah, that's because the politicians pushed the button, not the scientists.
 Well, right, right. But if the politicians are faced with the inevitable economic consequences, which will come very quickly of a climate change, they're liable to push any sort of button.
 
 [01:43:51] Stephan A. Schwartz:  
-Well, sure. If you don't plan for it properly, I actually could make a case for you that if we use the climate, the potential for climate change, just what we understand now, just what's in that UN report. Right. I mean that ought to scare the bejesus out of anybody.
+Well, sure. If you don't plan for it properly, I actually could make a case for you that if we use the climate, the potential for climate change, just what we understand now, just what's in that UN report.
+
+[01:44:02] Art Bell:  
+Right.
+
+[01:44:02] Stephan A. Schwartz:  
+I mean that ought to scare the bejesus out of anybody.
 
 [01:44:05] Art Bell:  
 Sure.
@@ -1483,7 +1501,19 @@ I mean, if you were 20 years old, then you that probably wouldn't be true, right
 No, we shouldn't. I agree wholeheartedly. And you know, I spend a couple hundred dollars a week on fuel, and it would be nice to have that in my pockets.
 
 [02:24:29] Stephan A. Schwartz:  
-Yeah, absolutely. Are you kidding? I mean, you've got drive down. I talked to truckers the other day. You know, diesel fuel. I mean, it's unbelievable. It's crazy.
+Yeah, absolutely. Are you kidding?
+
+[02:24:31] Caller 2 (John):  
+No doubt.
+
+[02:24:32] Stephan A. Schwartz:  
+I mean, you've got drive down. I talked to truckers the other day. You know, diesel fuel. I mean, it's unbelievable.
+
+[02:24:38] Caller 2 (John):  
+It is.
+
+[02:24:39] Stephan A. Schwartz:  
+It's crazy.
 
 [02:24:40] Caller 2 (John):  
 It is crazy, Stephan. I wanted to ask you about a remote viewer back early in the program, Pat Price, I've heard mentioned several times in the program, and I just recently read Jim Schnabel's book, Remote Viewers.

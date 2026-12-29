@@ -113,10 +113,16 @@ Well, I'm asking Ken here.
 Oh yeah. These were actually, like Richard said, were the copies of the photographs that had been taken on Mars, and I think they'd been computer enhanced by Carlotto and the team.
 
 [00:16:06] Art Bell:  
-Well, there was nothing hoax.
+Well, there was nothing hoaxed.
 
-[00:16:08] Richard C. Hoagland:  
-No, not nothing at all. No, of course not. In fact, I think Richard, the lady, is the same lady that passed out the JPL badges to us the day before.
+[00:16:08] Ken Johnston:  
+No, not nothing at all.
+
+[00:16:09] Richard C. Hoagland:  
+No, of course not.
+
+[00:16:10] Ken Johnston:  
+In fact, I think, Richard, the lady is the same lady that passed out the JPL badges to us the day before.
 
 [00:16:16] Richard C. Hoagland:  
 Yes, she did. And the contract of the McDonnell Douglas leaflets and the folders or flyers with all the McDonnell Douglas literature, espousing how you can buy the rockets for you know a cool $25 million a piece. She was a very determined lady. She was apparently she works for George Alexander, who is the head of public affairs for the Jet Propulsion Laboratory in Pasadena, California.

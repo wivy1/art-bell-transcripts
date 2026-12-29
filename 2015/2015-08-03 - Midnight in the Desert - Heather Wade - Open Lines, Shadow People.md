@@ -751,7 +751,13 @@ Oh, I'm sorry. Let's see if we can get him back. You still there? Ah, we lost hi
 Good evening, Art. How am I coming in?
 
 [01:01:27] Art Bell:  
-Ah, you're coming in. Okay, and that last caller is welcome to call back, and you know the rule is suspended for him. I'm sorry about that. Anyway, go ahead, Cameron.
+Ah, you're coming in. Okay, and that last caller is welcome to call back, and you know the rule
+
+[01:01:31] Caller 8 (Cameron):  
+Yeah.
+
+[01:01:31] Art Bell:  
+is suspended for him. I'm sorry about that. Anyway, go ahead, Cameron.
 
 [01:01:35] Caller 8 (Cameron):  
 Well, yeah, just sitting here having a beer, thinking about the shadow people thing that you're talking about, and it's kind of funny. I've seen things before too, but everything runs on frequencies. You know, if you have the right adjustment of electromagnetic energy, you can see the aurora. Infrasound that could have an effect on what you saw because some people, with the right lighting, if they have a certain type of infrasound, like the sound that you hear in a lion's roar, right, is also the same sound made by a tornado.

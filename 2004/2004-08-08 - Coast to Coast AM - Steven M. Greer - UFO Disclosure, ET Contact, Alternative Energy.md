@@ -482,10 +482,10 @@ About five or six, and all five or six saw this object.
 Yeah,
 
 [00:25:06] Art Bell:  
-That's pretty. Yeah,
+That's pretty-
 
 [00:25:06] Caller 5:  
-Like had like lights around it.
+Yeah, like, it had like lights around it.
 
 [00:25:08] Art Bell:  
 Wait a minute. What part of the country are you in?
@@ -920,7 +920,13 @@ Oh well, then they'd be appendages, sort of.
 Yeah, but there were actually fingers though on the hands, and I just I remember the fingers. So
 
 [00:38:03] Art Bell:  
-Fingers as in joints and fingernails and that kind of human really
+Fingers as in, as in joints and fingernails and that kind of human?
+
+[00:38:07] Caller 10 (Philip):  
+Yeah, exactly.
+
+[00:38:08] Art Bell:  
+Really?
 
 [00:38:08] Caller 10 (Philip):  
 Exactly. But you know, I want to say reptilian, but I'm not really sure if it's reptilian or not. I can't really remember that.

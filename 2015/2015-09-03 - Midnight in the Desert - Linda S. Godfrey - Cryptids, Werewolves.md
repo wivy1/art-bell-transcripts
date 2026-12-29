@@ -479,10 +479,7 @@ Well, not of that. I mean that was too momentary. But before there had been othe
 Then your camera was gone.
 
 [00:58:36] Linda S. Godfrey:  
-And
-
-[00:58:37] Linda S. Godfrey:  
-Yeah, I finally ran out of battery and film, and I placed it inside the van, the History Channel van, where nobody would have been able to get it. If either of the two witnesses had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
+And- and, yeah, I finally ran out of battery and film, and I placed it inside the van, the History Channel van, where nobody would have been able to get it. If either of the two witnesses had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
 
 [00:59:08] Art Bell:  
 Here's Greg from Aldonia. He says, "Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing.
@@ -1081,11 +1078,8 @@ Actually. Do you think this is something sort of spiritual or otherworldly, or d
 [01:40:40] Linda S. Godfrey:  
 Well, I tend to go more toward the otherworldly thing than straight out other planet alien, just because all of these creatures, even when you know they're composed of different parts that shouldn't belong together, they're still recognizably in most cases earthly type animals. You know, it's a mothman, which has bird wings or you know a long beak. The giant birds are obviously versions of smaller birds. The dog man resemble wolves, whereas I would think if they were coming from you know some far off quadrant of the galaxy, they would look more unrecognizable. Not that we don't have those too, you know. It's just that that's another subject. You know, we do have grays and reptilians and all these other things that people describe seeing, but you know, they're not quite the same thing in my book.
 
-[01:41:38] Caller 6 (Trey):  
-How often?
-
-[01:41:39] Art Bell:  
-I've got a caller. Thank you. Anything else?
+[01:41:38] Art Bell:  
+How often- I've got a- caller, thank you. Anything else?
 
 [01:41:41] Caller 6 (Trey):  
 Yes, I was going to ask if she found this to be some sort of harbinger for things, or if we moved away from that perception of it.
@@ -1712,13 +1706,13 @@ Yes.
 And they got out of the car and it turned around and looked at them. Came back. I'm saying or he's saying three feet away. This thing comes up to him and he it's it stinks like so bad. He can't even you know he's like the only thing I could describe is a dirty dog like he would get from a pound.
 
 [02:15:17] Art Bell:  
-I've got it. Listen, our show is ending here. I
+I've got it. Listen, our show, our show is ending here. I-
 
 [02:15:20] Caller 13 (Chris):  
-Yeah,
+Yeah, but that's-
 
 [02:15:20] Art Bell:  
-But that's
+Hate to rush you.
 
 [02:15:21] Caller 13 (Chris):  
 Yeah. My question is, what does this smell like?

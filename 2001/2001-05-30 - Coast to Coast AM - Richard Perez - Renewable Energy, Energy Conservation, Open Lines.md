@@ -362,16 +362,16 @@ Oh, you didn't see Mission to Mars?
 No, actually, I just I think I probably missed it.
 
 [00:28:28] Art Bell:  
-Okay. Well, welcome
+Okay. Well, you'll-
 
 [00:28:29] Caller 4 (Stephen):  
-Theaters.
+Gone from theaters.
 
 [00:28:29] Art Bell:  
 You'll catch it. Anyway, what do you imagine might be inside?
 
 [00:28:33] Caller 4 (Stephen):  
-Well, there could be. Well, what I'm getting at is something similar to the Hall of Thanks.
+Well, there could be. Well, what I'm getting at is something similar to the Hall of Sphinx.
 
 [00:28:41] Art Bell:  
 Well, could be. What do you imagine to be inside?
@@ -3695,10 +3695,22 @@ See, I don't know if it was a ghost.
 We're just dealing with words here.
 
 [03:27:22] Caller 37:  
-Words,
+Words, yeah.
 
 [03:27:22] Art Bell:  
-Yeah, yeah, you had sex with yeah. Remnants, remnants, with a disembodied entity.
+You- yeah, you had sex with-
+
+[03:27:23] Caller 37:  
+Yeah. Yeah.
+
+[03:27:24] Art Bell:  
+A-
+
+[03:27:24] Caller 37:  
+Remnants, remnant energy?
+
+[03:27:24] Art Bell:  
+With a, with a disembodied entity.
 
 [03:27:27] Caller 37:  
 Yeah, but I was I mean it felt like remnant energy, but that like it almost had a consciousness of its own, and I just that that was my thing. Is I don't know if anyone's ever like had any experiences with things like that.
@@ -3761,7 +3773,7 @@ Yeah, I have a couple of fun things I wanted to kind of reminisce about with you
 Okay.
 
 [03:29:57] Caller 38:  
-Number one. Yeah, my husband was an electrical engineer, and we were in prom for '90, '92, and '93, and he attended. I remember this out on this street. There was a bunch of people doing a ham thing, you know, getting together, ham show thing, and buying stuff.
+Number one. Yeah, my husband was an electrical engineer, and we were, we were in Pahrump, '90, '92, and '93, and he attended. I remember this out on this street. There was a bunch of people doing a ham thing, you know, getting together, ham show thing, and buying stuff.
 
 [03:30:26] Art Bell:  
 Yes.

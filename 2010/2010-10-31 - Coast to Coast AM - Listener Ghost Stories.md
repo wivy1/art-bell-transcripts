@@ -776,10 +776,22 @@ However, I do have it on tape, and it was one side of the conversation. It would
 Out of curiosity, obviously, if you taped this and you've now studied Morse a little bit, did you decode any of it and figure out what was being said?
 
 [01:29:17] Caller 17 (Annie):  
-I did, and it sounded like acronyms and abbreviations, and I couldn't figure it out, but I definitely made out letters and numbers. And there's some of the Morse that's ambiguous because you can run it together so fast you can't tell where they're stopping with one word and starting another one. And it was ambiguous because some of the numbers and letters had very similar sequences, and you didn't know where it was beginning and when it was ending. It was so fast, and I was also my tapes. Yeah, I'm going to send them to you. And in the same house, my mother and I grew up with my grandmother in this same house, and she died in the hospital. I went to a third house and got her mirror that she had in a fourth house in Virginia when she was growing up. She died in the hospital.
+I did, and it sounded like acronyms and abbreviations, and I couldn't figure it out, but I definitely made out letters and numbers. And there's some of the Morse that's ambiguous because you can run it together so fast you can't tell where they're stopping with one word and starting another one. And it was ambiguous because some of the numbers and letters had very similar sequences, and you didn't know where it was beginning and when it was ending. It was so fast, and I was also my tapes. Yeah, I'm going to send them to you. And in the same house, my mother and I grew up with my grandmother in this same house,
+
+[01:30:06] Art Bell:  
+Mm-hmm.
+
+[01:30:06] Caller 17 (Annie):  
+and she died in the hospital. I went to a third house and got her mirror that she had in a fourth house in Virginia when she was growing up. She died in the hospital.
 
 [01:30:17] Art Bell:  
-So, all right. Well, listen, I appreciate it. Morse code from a microwave. Interesting. Yes, I'd enjoy hearing the tapes, particularly if there's anything to be made out from it. Now, one might suggest that, as you know, when a microwave is done, it goes de de de de, whatever makes a little noise, right? Well, maybe that thing went crazy. Maybe it really wasn't Morse code, or maybe it was. I don't know. That's intriguing. I've never heard of a code-sending microwave. As I said, you could conclude that perhaps it you know it went nuts and just was issuing random dots and dashes and sounds, or perhaps there's some sort of intelligence behind it, which is really freaky. Wildcard line, Pittsburgh, Joe. You're on the air.
+Mm-hmm.
+
+[01:30:18] Caller 17 (Annie):  
+So-
+
+[01:30:19] Art Bell:  
+All right, all right. Well, listen, I appreciate it. Morse code from a microwave. Interesting. Yes, I'd enjoy hearing the tapes, particularly if there's anything to be made out from it. Now, one might suggest that, as you know, when a microwave is done, it goes de de de de, whatever makes a little noise, right? Well, maybe that thing went crazy. Maybe it really wasn't Morse code, or maybe it was. I don't know. That's intriguing. I've never heard of a code-sending microwave. As I said, you could conclude that perhaps it you know it went nuts and just was issuing random dots and dashes and sounds, or perhaps there's some sort of intelligence behind it, which is really freaky. Wildcard line, Pittsburgh, Joe. You're on the air.
 
 [01:31:08] Caller 18 (Joe):  
 Hey, Art. How are you?

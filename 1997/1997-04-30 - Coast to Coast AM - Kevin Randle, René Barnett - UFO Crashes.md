@@ -220,8 +220,20 @@ Army actually was the Army Air Forces then.
 [00:14:28] René Barnett:  
 Army Air Force.
 
+[00:14:29] Art Bell:  
+Right.
+
 [00:14:29] Kevin Randle:  
-Air Forces. Air Forces wasn't really it. Yeah, and as a bit of trivia, which probably no one cares about but me, the Army Air Corps became the Army Air Force in 1941, and by the end of the war, it was the Army Air Forces. So in 1947, before broke off to become its own branch of the service, it was the Army Air Forces.
+Air Forces.
+
+[00:14:31] Art Bell:  
+Air Forces, was it really?
+
+[00:14:32] René Barnett:  
+Air Forces.
+
+[00:14:33] Kevin Randle:  
+Yeah, and as a bit of trivia, which probably no one cares about but me, the Army Air Corps became the Army Air Force in 1941, and by the end of the war, it was the Army Air Forces. So in 1947, before broke off to become its own branch of the service, it was the Army Air Forces.
 
 [00:14:49] Art Bell:  
 I think. Now, why did they do that? Do you have any idea, Kevin? Why?
@@ -802,13 +814,13 @@ All right, ma'am, let me form that into a question for you, Kevin. She's right. 
 I'm not sure that it's fair to say the vast majority of them. There is a majority of them that's when you collect the data from people who claim to have been abducted is suggestive of some kind of genetic manipulation and experimentation.
 
 [01:05:46] Art Bell:  
-Yes. And then let's talk about the first little bit of what she said. In your opinion, you know what the Brookings report is, was,
+Yes. And then let's talk about the first little bit of what she said. In your opinion, you know what the Brookings report is, was, is?
 
 [01:05:56] Kevin Randle:  
-Is. Yes.
+Yes.
 
 [01:05:57] Art Bell:  
-Are we still operating on the basis of report, the Brookings report, for those who don't know, suggested that there would be a severe social disruption if we became aware that there were others. That boils it down too simply, of course, but that's the basic premise.
+Are we still operating on the basis of that report? the Brookings report, for those who don't know, suggested that there would be a severe social disruption if we became aware that there were others. That boils it down too simply, of course, but that's the basic premise.
 
 [01:06:14] Kevin Randle:  
 Well, I think they also suggested that when a technologically inferior civilization comes in contact with a technologically superior civilization, the technologically inferior civilization ceases to exist.
@@ -1126,7 +1138,7 @@ Well, look, since you're in British Columbia, maybe you can help us out.
 Sure,
 
 [01:32:11] Art Bell:  
-You're a CBC there and other media, do they report?
+Your CBC there and other media, do they report?
 
 [01:32:17] Caller 6 (Don):  
 It's. I would have to say that you do have another person that calls from Vancouver who I would like to say he's not too brilliant because he keeps going on about the same stupid electromagnetic magnets. But the people that do broadcast around here, I'd have to say, are pretty docile in the media, and they're not so restricted, so they're more likely to say something. And I have heard local radio stations have talked about it. Had people call in. It's almost like a natural thing. It's not like you're on the west coast of Vancouver where everybody's known to smoke pot and drugs. It's not that kind of scene. It's more of a naturalist, more of a like a station that we're tuning into. It's almost crazier.
@@ -1515,11 +1527,14 @@ But but
 [01:50:02] Art Bell:  
 Oh Lord!
 
-[01:50:03] Kevin Randle:  
-Well,
+[01:50:04] Kevin Randle:  
+Well, Major Keyhoe, Major Keyhoe worked with Lindbergh at one point. Flew chase planes for Lindbergh.
 
-[01:50:05] Kevin Randle:  
-Major Keyhoe, Major Keyhoe worked with Lindbergh at one point. Flew chase planes for Lindbergh. Okay, and he's been around forever, and I he did an awful lot to bring forward the hidden cases from the Pentagon and suggest that things in the UFO field, Project Blue Book, for example, were not what the public was being led to believe, and exposed quite a bit of the cover-up himself.
+[01:50:11] Caller 11:  
+Oh, I didn't know that. Okay.
+
+[01:50:13] Kevin Randle:  
+And he's been around forever, and I he did an awful lot to bring forward the hidden cases from the Pentagon and suggest that things in the UFO field, Project Blue Book, for example, were not what the public was being led to believe, and exposed quite a bit of the cover-up himself.
 
 [01:50:32] Caller 11:  
 Well, maybe you know some of his associates or something that Art could interview. We have to have a live one, though.

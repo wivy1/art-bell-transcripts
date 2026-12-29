@@ -219,7 +219,10 @@ Was there communication? Did they tell you what they wanted, or why why you, or 
 Well, yes. So they you hear you hear them in your head. You don't. Nobody talks to you, but you know what they're thinking or saying, it's usually reassurances, calming things, the way you would talk to a child who's upset. They say things like, we're not going to harm you. This isn't going to hurt. This is something we have to do. You're doing just fine. Almost like a doctor's bedside manner. Right. Right.
 
 [00:31:54] Budd Hopkins:  
-Well, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes. My dreams never tell me that.
+Well, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes.
+
+[00:32:24] Art Bell:  
+My dreams never tell me that.
 
 [00:32:28] John Velez:  
 So, you know, just in regard to this NOVA business, you know, I don't expect to be able to go in front of the public and in front of you and make these kind of claims without being willing to substantiate them in some way. Part of the reason why I consented to do the NOVA episode was because I very naively believed in their reputation.
@@ -508,11 +511,14 @@ And Raytheon and Merck.
 [00:59:02] Art Bell:  
 I hope for our listeners that when you watch this program, that you may want to write in something. Some kind of protest to- that's WGBS. Uh, um, that's WGBH in Boston. Uh, we can, uh, give you an address here. Uh, John, do you have the NOVA address handy?
 
-[00:59:22] John Velez:  
-Yes, right here in the letterhead.
+[00:59:23] John Velez:  
+Yes, right here on the letterhead.
 
-[00:59:24] John Velez:  
-Uh-huh, uh, it's WGBH Science Unit, 125 Western Avenue. That's in Boston, Massachusetts. And the zip code is 02134.
+[00:59:24] Art Bell:  
+Uh-huh.
+
+[00:59:25] John Velez:  
+Uh, it's WGBH Science Unit, 125 Western Avenue. That's in Boston, Massachusetts. And the zip code is 02134.
 
 [00:59:50] Art Bell:  
 All right, if you hold on, we'll do one more half hour.
@@ -1171,7 +1177,13 @@ The Krakatoa of California.
 It's called. It was called the- it's the Long Valley Caldera. It's an active volcano. The Long Valley tuff is a, it's a or tuff or ashfall is it's a marker horizon throughout geologic time. What happened 700,000 years ago to New Jersey? It's kind of like Mount St. Helens, but in a much more big way. It just it it blew its top, and if you ever go to Mammoth, you'll see that Long Valley is a circular thing. It's a basin about 11 miles across and it sits on top right on right next to the Sierra Nevada. So it's very spectacular. Devils Postpile there, Yosemite's Mount Spies. We've got a couple ski resorts there. I mean it's a beautiful place and but it's also very tectonically and volcanically active. And so because it's got the hot the magma that's not too far down, it's about seven kilometers, eight kilometers, and it's kind of just sitting there. It's not doing anything. It's you might say that it's moving upwards, but it's going so slow that it's not really doing much. But that's the heat engine, and so you've got all this hot water that's circulating around. And sometimes that hot water will burst through cracks and cause little microfractures. They happen, and sometimes you even get a little bit of diking or magma diking, and that also causes some earthquakes. So what they had was a flurry of oh, 270 something quakes, magnitudes greater than plus one, okay? And there were five three point oh's, and I think just this last week there's been a couple more three point oh's.
 
 [01:40:56] Art Bell:  
-So what would let me stop you and ask you? Right, if this event that occurred 700,000 years ago, mind blowing time, were to occur today, what would that do?
+So what would let me stop you and ask you.
+
+[01:41:00] Charles Watson:  
+Right.
+
+[01:41:01] Art Bell:  
+If this event that occurred 700,000 years ago, mind blowing time, were to occur today, what would that do?
 
 [01:41:08] Charles Watson:  
 It would. It would. It would disrupt disrupt life, as you know, at that area. It would. It would be a major volcanic eruption, like what you saw down at Pinatubo, down in the Philippines, back there in whatever year that was, the 1990s.
@@ -1806,19 +1818,28 @@ Exactly.
 Yeah. So magnitude 6 earthquakes, you know, you're not going to, it's going to shake the house a whole lot if you're 30 miles away, but you should be okay.
 
 [02:19:01] Art Bell:  
-All right. Back to the phone. East of the Rockies, you're on the air with Charles Watson in Reno. Hello. Hello. Hello.
+All right. Back to the phone. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.
 
-[02:19:09] Art Bell:  
-What's this? Where, where are you?
+[02:19:07] Caller 5:  
+Hello.
 
-[02:19:10] Caller 5:  
-I'm calling Houston, Texas.
+[02:19:07] Art Bell:  
+Hello.
 
-[02:19:11] Art Bell:  
-Right. Question.
+[02:19:08] Caller 5:  
+Yes, sir. I was curious, uh-
 
-[02:19:12] Caller 5:  
-I wanted to get the phone number. Also, I had a question about if there's a time frame of when these things might happen, and also the geography.
+[02:19:12] Art Bell:  
+Where, where are you?
+
+[02:19:13] Caller 5:  
+I'm calling from Houston.
+
+[02:19:14] Art Bell:  
+Houston, Texas. Right.
+
+[02:19:16] Caller 5:  
+Uh, question. I, I, I wanted to get the phone number. Also, I had a question about if there's a time frame of when these things might happen, and also the geography.
 
 [02:19:28] Art Bell:  
 All right. Let's, let's Let's let's hit them in order. The phone number.

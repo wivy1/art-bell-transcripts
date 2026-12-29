@@ -20,10 +20,16 @@ Wildcard line. You're on the air. Good morning. Hello.
 Hello.
 
 [00:23:43] Art Bell:  
-Yes, sir. You're on the air. This is it.
+Yes, sir. You're on.
+
+[00:23:44] Caller 1 (Jason):  
+Hi, Art.
+
+[00:23:45] Art Bell:  
+This is it.
 
 [00:23:46] Caller 1 (Jason):  
-All right. This is Jason in Door County.
+Hi, Art. This is Jason in Door County.
 
 [00:23:47] Art Bell:  
 Hi, Jason.
@@ -1613,7 +1619,13 @@ And they can send it to Paglini, P-A-G, L-I-N-I, P-A-G-L-I-N-I at P.O. Box 57932
 57932\.
 
 [02:00:49] Evelyn Paglini:  
-Sherman Oaks, two words, California. 91413. Or they can call, Art, 818.
+Sherman Oaks, two words, California. 91413.
+
+[02:00:57] Art Bell:  
+Wait a minute.
+
+[02:00:58] Evelyn Paglini:  
+Or they can call, Art, 818.
 
 [02:01:00] Art Bell:  
 Oh, 818.
@@ -1786,6 +1798,9 @@ Right. Right. And it does seem.
 [02:13:30] Evelyn Paglini:  
 And you do have an affinity, honey, a natural talent, a natural affinity toward magic. And if I were you, I would definitely pursue it. But again, knowledge is something gained, and power is something should be owned by yourself.
 
+[02:13:43] Art Bell:  
+All right.
+
 [02:13:43] Caller 8:  
 Right. And I notice, I have noticed there is a dark side, and there is, and I'm sure everybody has somewhat of a dark side. And I have noticed it ever since I was a kid. The only thing that I've ever done is I have a strong visualization.
 
@@ -1868,7 +1883,13 @@ My name is Sam.
 Hello, Sam.
 
 [02:18:37] Caller 10 (Sam):  
-And I live in Chicago. And many years ago, I was your landlord on Broadway at 3709 North Broadway. Do you remember me?
+And I live in Chicago. And many years ago, I was your landlord on Broadway at 3709 North Broadway.
+
+[02:18:45] Art Bell:  
+Ha!
+
+[02:18:45] Caller 10 (Sam):  
+Do you remember me?
 
 [02:18:47] Evelyn Paglini:  
 Yes, I do.
@@ -2318,7 +2339,7 @@ Right, and I have a question for you. I'm sorry, I'm a little nervous.
 It's all right. Just relax, take a deep breath, and proceed.
 
 [02:37:59] Caller 14:  
-Okay, thank you. Okay, I had called once before, and I had talked to George when he had a guest on, and I was telling him about the ex boyfriend of mine, and we have a child together, and the ex boyfriend of mine told me things that were just to me seemed unreal, but I know that they're not; that they could be real.
+Okay, thank you. Okay, I had called once before, and I had talked to George when he had a guest on, and I was telling him about an ex-boyfriend of mine, and we have a child together, and the ex boyfriend of mine told me things that were just to me seemed unreal, but I know that they're not; that they could be real.
 
 [02:38:21] Art Bell:  
 And what kind of things?
@@ -2383,11 +2404,17 @@ Well, West of the Rockies, you're on the air with Dr. Evelyn Paglini.
 [02:42:17] Caller 15 (Barbara):  
 Hi, Art. Hi, Evelyn. My name is Barbara.
 
-[02:42:21] Art Bell:  
+[02:42:21] Evelyn Paglini:  
 Hi, Barbara.
 
 [02:42:22] Caller 15 (Barbara):  
-I am Caucasian, but I work in a Native American medical clinic. I'm a receptionist, and my coworker was being stalked by another Native American man. I stepped in, insulted him, and refused to put his calls through to her. He now has decided that I am the barrier between him and eternal bliss with this other woman. He's a member of the Native American smokehouse tradition. I don't know if you're familiar with that.
+I am Caucasian, but I work in a Native American medical clinic. I'm a receptionist.
+
+[02:42:30] Art Bell:  
+Okay.
+
+[02:42:30] Caller 15 (Barbara):  
+And my coworker was being stalked by another Native American man. I stepped in, insulted him, and refused to put his calls through to her. He now has decided that I am the barrier between him and eternal bliss with this other woman. He's a member of the Native American smokehouse tradition. I don't know if you're familiar with that.
 
 [02:42:59] Evelyn Paglini:  
 Yes, I am.

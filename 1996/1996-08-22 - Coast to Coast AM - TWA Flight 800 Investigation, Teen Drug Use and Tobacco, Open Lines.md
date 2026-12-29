@@ -304,13 +304,25 @@ Oh, okay. All right. But
 It makes no difference whether it was an accident or it was intentional. Oh no problem at all. It was our airplane that was brought down.
 
 [00:33:06] Caller 3 (Doug):  
-Yeah, I believe it was specifically meant for that Israeli airline, and they thought that doesn't matter. I think they made a mistake, and
+Yeah, I believe it was specifically meant for that Israeli airline, and they, they thought that-
+
+[00:33:12] Art Bell:  
+Doesn't matter.
+
+[00:33:13] Caller 3 (Doug):  
+I think they made a mistake, and that's why they haven't-
 
 [00:33:14] Art Bell:  
-That's why it doesn't matter.
+Uh, yeah, it doesn't matter.
 
 [00:33:17] Caller 3 (Doug):  
-Yeah, I don't. I don't care. I don't care. But what I say was
+Yeah, of course-
+
+[00:33:17] Art Bell:  
+I don't, I don't care.
+
+[00:33:18] Caller 3 (Doug):  
+I don't care. But what I say was-
 
 [00:33:20] Art Bell:  
 All right. My question is, what do you? What would you do if you had the power?
@@ -850,7 +862,7 @@ Creswell, Oregon.
 All right, you're on.
 
 [01:15:36] Caller 13:  
-Okay. I like to make a comment. That one lady they called earlier today.
+Okay. I like to make a comment. That one lady that called earlier today?
 
 [01:15:42] Art Bell:  
 Yes.
@@ -1219,13 +1231,13 @@ All right.
 My name is Debbie.
 
 [01:36:57] Art Bell:  
-Hi, Debbie. And
+Hi, Debbie.
 
 [01:36:57] Caller 17 (Debbie):  
-I'm calling. God,
+And I'm calling, um-
 
 [01:36:59] Art Bell:  
-I I I love Southern accents, Debbie.
+God, I, I, I love Southern accents, Debbie.
 
 [01:37:02] Caller 17 (Debbie):  
 Have I got a Southern accent?
@@ -1483,10 +1495,10 @@ That's true. You've got to detect the use before you can act.
 That's right.
 
 [01:54:33] Art Bell:  
-And
+Well-
 
 [01:54:33] Caller 20:  
-I know people. You know, you talk about the 30-year ebb in the flow of you know drugs and it's teaking and.
+And I know people. You know, you talk about the 30-year ebb in the flow of, you know, drugs and it's peaking and-
 
 [01:54:39] Art Bell:  
 Right.
@@ -2236,7 +2248,7 @@ There's a lot of experts have written books on the mind expanding drugs, and the
 What do you think love means?
 
 [02:35:58] Caller 30 (Chief Full of Reality and Humor):  
-A love.
+Uh, love?
 
 [02:35:59] Art Bell:  
 Yes.

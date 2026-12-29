@@ -545,10 +545,7 @@ He can get away with it.
 Mm, boring.
 
 [00:49:30] Richard C. Hoagland:  
-Not a true scientist.
-
-[00:49:32] Richard C. Hoagland:  
-This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely coming from beyond NASA.
+Not a true scientist. This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely coming from beyond NASA.
 
 [00:49:42] Art Bell:  
 Is- Richard, is there any way that we can, for example, get the minutes of the committee meeting that looked at these proposals? And-
@@ -891,7 +888,10 @@ Test.
 What what what do you? And one of the things that could be interpreted also, as you look at it, again, these are up here for people to draw their own interpretations from. If I say what they are, then people will say, well, this is what they are.
 
 [01:22:01] Art Bell:  
-Well, I think it's like what you're saying is obviously what they could look like.
+Well, well, no-
+
+[01:22:02] Robert Ghost Wolf:  
+I think it's like what you're saying is obviously what they could look like.
 
 [01:22:05] Art Bell:  
 Okay. What
@@ -1099,10 +1099,7 @@ I mean, it's just it's overwhelming the epidemic proportions that it's really ac
 [01:51:27] Art Bell:  
 All right.
 
-When when we come back, we've got a break coming soon.
-
-[01:51:31] Art Bell:  
-I would really like a carefully explained view of how the Native American views Mother Earth.
+When when we come back, we've got a break coming soon. I would really like a carefully explained view of how the Native American views Mother Earth.
 
 [01:51:38] Robert Ghost Wolf:  
 Okay.
@@ -1508,10 +1505,7 @@ Again, again, we're seeing a lot of correlation between different prophecies. I 
 Yes.
 
 [03:11:27] Robert Ghost Wolf:  
-Which is a big there's a big difference. There is no end. The Earth is never going to end. It's a matter of you do we want to continue with it?
-
-[03:11:37] Robert Ghost Wolf:  
-We're the ones in jeopardy because we're simply not making the right choices, and now we're waking up to the fact that we have the ability to make those choices.
+Which is a big there's a big difference. There is no end. The Earth is never going to end. It's a matter of do we want to continue with it? We're the ones in jeopardy because we're simply not making the right choices, and now we're waking up to the fact that we have the ability to make those choices.
 
 [03:11:44] Art Bell:  
 All right, I think that's well said.
@@ -1898,7 +1892,16 @@ Good morning, gentlemen. Bill from Youngstown, Ohio.
 Hi, Bill.
 
 [03:40:27] Caller 10 (Bill):  
-Hi, Robert. In your reference to the gigantic Sphinx, I believe, is in Missouri, upon which the other Sphinx could set on the. As I was in Panther Mound in Florida. Okay, it relates actually.
+Hi, Robert. In your reference to the gigantic Sphinx, I believe you said in Missouri, upon which the other Sphinx could set on the paw.
+
+[03:40:37] Robert Ghost Wolf:  
+That was in Panther Mound in Florida.
+
+[03:40:39] Caller 10 (Bill):  
+Okay, could there-
+
+[03:40:39] Robert Ghost Wolf:  
+The Everglades, actually.
 
 [03:40:41] Caller 10 (Bill):  
 Could there be any mileage, and perhaps interesting private industry to keep politicians out of it, and checking under the paws to see if there are any chambers? Is that anything that's been talked about?
@@ -2288,11 +2291,29 @@ Good question.
 [04:16:43] Robert Ghost Wolf:  
 Look for the ones that are most frequently around your life.
 
+[04:16:47] Art Bell:  
+Uh-huh.
+
+[04:16:47] Caller 16:  
+Okay.
+
 [04:16:47] Robert Ghost Wolf:  
-Huh. They're always telling you. It's really very simple stuff. Okay. In other words, if you're always seeing a bluebird, then you must have some bluebird medicine.
+They're always telling you. It's really very simple stuff.
+
+[04:16:51] Caller 16:  
+Okay.
+
+[04:16:52] Art Bell:  
+In other words, is it something-
+
+[04:16:52] Robert Ghost Wolf:  
+If you're always seeing a bluebird, then you must have some bluebird medicine.
+
+[04:16:55] Caller 16:  
+Oh.
 
 [04:16:57] Art Bell:  
-Oh. Ah, then it's clearly cats for me.
+Ah, then it's clearly cats for me.
 
 [04:17:00] Robert Ghost Wolf:  
 Okay.
@@ -2486,10 +2507,7 @@ Good. Then we'll make it easily. East of the Rockies, you're on the air with Rob
 Middle Tennessee area.
 
 [04:32:49] Art Bell:  
-All right, good.
-
-[04:32:50] Art Bell:  
-Welcome.
+All right, good. Welcome.
 
 [04:32:52] Caller 21:  
 Okay, how's everybody doing this morning?

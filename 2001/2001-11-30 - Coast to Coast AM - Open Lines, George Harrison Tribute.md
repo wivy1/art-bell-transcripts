@@ -940,16 +940,28 @@ Definitely. He levitated.
 Is there any way in your mind? Now I know. I mean, the guy's a magician, right?
 
 [01:05:21] Caller 16 (Don):  
-Well, well, I was very skeptical about it, okay. And he started announcing right in front of the Imperial Palace that he was going to levitate. And me and my friend Paul said, "Well, let's go check it out." You know, I was very doubtful. I thought it was just some kind of stunt. Right. But he did it outside, right in front of a couple thousand people.
+Well, well, I was very skeptical about it, okay. And he started announcing right in front of the Imperial Palace that he was going to levitate. And me and my friend Paul said, "Well, let's go check it out." You know, I was
+
+[01:05:32] Art Bell:  
+Right.
+
+[01:05:32] Caller 16 (Don):  
+Very doubtful. I thought it was just some kind of stunt.
+
+[01:05:34] Art Bell:  
+Right.
+
+[01:05:34] Caller 16 (Don):  
+But he did it outside, right in front of a couple thousand people.
 
 [01:05:37] Art Bell:  
 All right. Were you close enough? This is a really critical question for me. Were you close enough to see if he was standing on one toe?
 
 [01:05:44] Caller 16 (Don):  
-Definitely not. Nothing. There was not no way. See that?
+Definitely not. Nothing. There was no way.
 
 [01:05:48] Art Bell:  
-That's just the way this photograph looks. I'll be damned if he's standing on a toe. I'm looking at it, and he's hovering a fair amount above the sidewalk. Now, now, I just don't see how that can be a magic trick.
+See, that's just the way this photograph looks. I'll be damned if he's standing on a toe. I'm looking at it, and he's hovering a fair amount above the sidewalk. Now, now, I just don't see how that can be a magic trick.
 
 [01:06:01] Caller 16 (Don):  
 Well, we have home video of it, and I was like about 10 feet from his feet,
@@ -1483,7 +1495,13 @@ Yeah.
 How do you judge such a thing?
 
 [01:29:13] Art Bell:  
-Well, I don't know. Right. Let me give you a little test, all right? Okay. If a clone was born and raised to young adulthood and or perhaps early twenties, and the person had no emotion, didn't express any emotion, happiness, sadness, jealousy, no human emotion, what would that make you think?
+Well, I don't know. All right, let me give you a little test, all right?
+
+[01:29:18] Caller 21 (Sarah Jane):  
+Okay.
+
+[01:29:18] Art Bell:  
+If a clone was born and raised to young adulthood and or perhaps early twenties, and the person had no emotion, didn't express any emotion, happiness, sadness, jealousy, no human emotion, what would that make you think?
 
 [01:29:42] Caller 21 (Sarah Jane):  
 I don't know. There are people that.
@@ -1498,13 +1516,16 @@ There was something wrong with the cloning process. Whether that would indicate 
 Or how would you feel if they created a clone and then genetically modified it so that it was so far advanced that, frankly, to it you would look like an ant, and it would have no more regard for you than you might have for an ant you would step on the sidewalk?
 
 [01:30:32] Caller 21 (Sarah Jane):  
-I'd probably run. But these are or some. The point I was making. I don't think we're ready as a society.
+I'd probably run. But-
 
-[01:30:42] Caller 21 (Sarah Jane):  
-Oh, I don't think so.
+[01:30:38] Art Bell:  
+These are, are some-
 
-[01:30:44] Art Bell:  
-Oh, I don't think so either.
+[01:30:39] Caller 21 (Sarah Jane):  
+That was just the point I was making. I don't think we're ready as a society for cloning.
+
+[01:30:42] Art Bell:  
+Oh, I don't think so. Oh, I don't think so either.
 
 [01:30:45] Caller 21 (Sarah Jane):  
 I mean, if we try to make these judgments at this point, and we're ready to condemn a any living thing as being soulless and godless.
@@ -2167,10 +2188,28 @@ All right. Now it doesn't mean it's going to be the end of terrorism, and they'r
 Yeah. Well, so do I. One last question here. Here it is. Now, I understand that a lot of the abortion clinics were getting messages and not just messages, but mail, threat mail about what was it? Oh, yeah, the big scare, the anthrax. Now, all right,
 
 [02:02:46] Art Bell:  
-I haven't heard that at all. Well, the abortion clinics get threats and bombs go off and get burned down all the time, but not anything to do with the 9/11 stuff.
+I haven't heard that at all.
+
+[02:02:48] Caller 29:  
+Well-
+
+[02:02:49] Art Bell:  
+The abortion clinics get threats and bombs go off and get burned down all the time, but not anything to do with the 9/11 stuff.
 
 [02:02:58] Caller 29:  
-Well, exactly. I'm talking like '96, '97. Yeah, okay. They've been, they got, you know, stuff sent in the mail about anthrax and stuff, and of course nobody really responded too much about that.
+Well, exactly. I'm talking like '96, '97.
+
+[02:03:01] Art Bell:  
+Yeah, okay.
+
+[02:03:02] Caller 29:  
+They've been, they got, you know,
+
+[02:03:05] Art Bell:  
+Okay.
+
+[02:03:05] Caller 29:  
+Stuff sent in the mail about anthrax and stuff, and of course nobody really responded too much about that.
 
 [02:03:12] Art Bell:  
 Well, for one thing, sir, nothing ever happened. I don't see the connection between the two. Nothing ever happened. As far as I know, there was never any anthrax sent to any abortion clinic. It was usually pretty crude stuff, you know, burn it down, blow it up. That's what they were doing. Wildcard line, you're on the air. Hello.

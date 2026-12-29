@@ -649,10 +649,22 @@ My friend and I are researching a book on. We're going to be writing a book basi
 Well, if I were you, I would roll a tape on this program.
 
 [00:58:00] Caller 10 (Mark):  
-Okay. Well, I realize. All right.
+Okay. Well, I realize-
+
+[00:58:01] Art Bell:  
+All right.
+
+[00:58:01] Caller 10 (Mark):  
+But I-
 
 [00:58:02] Art Bell:  
-Otherwise, I'll see what I can do. Okay. All right. Thank you. You might want to.
+Otherwise, I'll see what I can do.
+
+[00:58:04] Caller 10 (Mark):  
+Okay.
+
+[00:58:05] Art Bell:  
+All right. Thank you. You might want to.
 
 You really might want to get a copy of this program, because these are some of the most serious stories that I've ever heard, and I don't know where you could go to get a better rendition of stuff that'll just put the hackles right down your back. This is pretty good this morning.
 
@@ -742,7 +754,19 @@ Just show me that you're out there, meaning God.
 Well, a superior being, yeah.
 
 [01:04:32] Art Bell:  
-Oh God, who knows? Listen, would you hold through my break? It's a good place to break it anyway. Okay. All right. Show me you're out there. Prove it to me, huh?
+Oh, um-
+
+[01:04:32] Caller 13:  
+God, who knows?
+
+[01:04:34] Art Bell:  
+Listen, would you hold through my break? It's a good place to break it anyway.
+
+[01:04:38] Caller 13:  
+Okay.
+
+[01:04:39] Art Bell:  
+All right. Show me you're out there. Prove it to me, huh?
 
 [01:06:40] Art Bell:  
 If you've got the guts, turn off the lights, turn your radio on, join us. This is Coast to Coast AM. I'm Art Bell. Back now to line one. You're back on the air again, sir.
@@ -793,7 +817,7 @@ Genoa, Nevada.
 Oh, Genoa.
 
 [01:09:19] Art Bell:  
-Where is that?
+Geno- where is that?
 
 [01:09:20] Caller 14 (Chris):  
 It is just about 10 miles south of Carson City. It's the first Nevada settlement.
@@ -1976,10 +2000,16 @@ Okay.
 Can you? Will you do that?
 
 [02:23:01] Caller 32 (John):  
-Tonight. Tonight. Okay. I'll try because it's been probably an hour since I've heard it, but I'll try to get it.
+Tonight?
+
+[02:23:02] Art Bell:  
+Tonight.
+
+[02:23:03] Caller 32 (John):  
+Okay, I'll try because it's been probably an hour since I've heard it, but I'll try to get it for you.
 
 [02:23:07] Art Bell:  
-If you can do it, call me back on the same line.
+If you- if you can do it, call me back on the same line.
 
 [02:23:11] Caller 32 (John):  
 Okay.
@@ -1999,13 +2029,7 @@ I'll try to do that. But when I went to school, I went to school with this boy, 
 And he led a fairly unhappy life, and we parted ways, and I joined the Air Force, and I ended up in Alaska, and I was stationed at Eielson Air Force Base, and one night he came to me in a dream, and he was very sad in the dream, and he was crying, and he expressed to me in the dream that he was he'd been hurt badly, and he just had a car wreck, and I just thought it was a dream, and a few days later I received a letter from my mom and a newspaper clipping that he'd been killed in a car wreck.
 
 [02:24:19] Art Bell:  
-Oh boy!
-
-[02:24:20] Caller 32 (John):  
-All right.
-
-[02:24:20] Art Bell:  
-Well,
+Oh boy! All right. Well, lis-
 
 [02:24:20] Caller 32 (John):  
 This were more than a coincidence.

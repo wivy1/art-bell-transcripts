@@ -545,10 +545,16 @@ And there are some that I've interviewed recently, Richard C. Hoagland and compa
 I hadn't heard that exactly, but my understanding-I've got one article here-is that some scientists believe that Mars is now coming out of an ice age, and I doubt that there's too many SUVs on Mars.
 
 [00:59:12] Art Bell:  
-Well, there is what appears to be global warming going on on the planet Mars? No question about it. No question about it. So
+Well, there is what appears to be global warming going on on the planet Mars.
+
+[00:59:19] Robert Felix:  
+Yeah.
+
+[00:59:19] Art Bell:  
+No question about it. No question about it. So-
 
 [00:59:22] Robert Felix:  
-I will definitely accept that word, if but I don't go along with the human cause part of it.
+Right. I'll- I will definitely accept that word, if- if- but I don't go along with the human cause part of it.
 
 [00:59:30] Art Bell:  
 Okay, well that's fine.
@@ -1451,7 +1457,10 @@ And he has published a lot, but you know I have links to his papers too, but he 
 Yes, but you, there's nothing that really can be done about it, or you know, is there? I mean, let's say the worst case scenario happens. I believe recently regard to the Pentagon, it was commissioned that somebody write up the worst case scenario, which was pretty scary. What do you consider to be the worst case scenario? I mean, you know, mainly we've got listeners here in North America. How will the North Americans be affected, and what should they do? What can any individual do to prepare for what may be soon? Right, you're saying.
 
 [02:05:01] Robert Felix:  
-Well, one of the things I would say is again is going back to food, because I think that food will be the big thing, and just the knowledge. You know, if we know the truth, you put me on a plane to Alaska, and you tell me in advance where I'm going, and I'll figure out what to do. And I think people will figure out what to do. But if you tell me I'm going to Miami and then you dump me off in Alaska, I'm in trouble. And I think that's what we're what's happening today. We're being told we're going to Miami. We're being told these things. But I think you know that we're heading into this ice age. With that said, though, greenhouses. I think greenhouses will be like gold because then you're providing an environment for something to grow.
+Well, one of the things I would say is again is going back to food, because I think that food will be the big thing, and just the knowledge. You know, if we know the truth, you put me on a plane to Alaska, and you tell me in advance where I'm going, and I'll figure out what to do. And I think people will figure out what to do. But if you tell me I'm going to Miami and then you dump me off in Alaska, I'm in trouble. And I think that's what we're what's happening today. We're being told we're going to Miami. We're being told these things. But I think you know that we're heading into this ice age. With that said, though, greenhouses. I think greenhouses will be like gold because then you'll be-
+
+[02:05:43] Art Bell:  
+Providing an environment for something to grow.
 
 [02:05:45] Robert Felix:  
 Yeah, little private greenhouses, I think, will be a great idea for somebody.
@@ -1766,7 +1775,13 @@ Was covered with ice. And but not all of it. So it depends on which part of the 
 Very interesting. All right, got it. West of the Rockies, you're on the air with Robert Felix.
 
 [02:22:00] Caller 11 (Dennis):  
-Hi, Art. Hi, Dennis from Palm Springs.
+Hi, Art.
+
+[02:22:00] Art Bell:  
+Hi.
+
+[02:22:00] Caller 11 (Dennis):  
+I'm Dennis from Palm Springs.
 
 [02:22:02] Art Bell:  
 Hello.
@@ -1901,13 +1916,25 @@ Exactly, and coming in with meteors and comets and all the other things that are
 All right, all right. You know, that's a wonderful question, Robert. Right. If there were something cyclical, like a Planet X, couldn't this caller be right that the eruptions that you're talking about could be the effect of some oncoming magnetic field change produced by some other planetary body? In other words, everything you've talked about couldn't that be attributable to some other major event or attendant to that event.
 
 [02:27:50] Robert Felix:  
-If there is such a thing as Planet X, yes, I think it could because. And you mentioned the magnetics, because magnetic reversals do occur to the same-
+If there is such a thing as Planet X, yes, I think it could because. And you mentioned the magnetics, because magnetic reversals do occur to the same, to the same beat.
 
 [02:28:01] Art Bell:  
-Yeah, there are magnetic reversals. They're talking about the same sort of timelines. Is that correct?
+Yeah, there are magnetic reversals. They're talking about the same sort of timelines.
 
 [02:28:07] Robert Felix:  
-Yes, we had the now magnetic reversal or excursion where the magnetic north pole wanders south and then popped back up again.
+Right.
+
+[02:28:07] Art Bell:  
+Is that correct?
+
+[02:28:07] Robert Felix:  
+Yes, we had the- Now, a magnetic reversal or excursion where the magnetic north pole-
+
+[02:28:14] Art Bell:  
+Wanders.
+
+[02:28:14] Robert Felix:  
+South and then popped back up again.
 
 [02:28:15] Art Bell:  
 Yes,

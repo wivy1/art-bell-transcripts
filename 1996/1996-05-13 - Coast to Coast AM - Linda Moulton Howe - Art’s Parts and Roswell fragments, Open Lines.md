@@ -353,10 +353,10 @@ Yeah, yes. I got a movie review also for you for Twister.
 You saw it, huh?
 
 [00:35:34] Caller 8 (Sky):  
-Yes. After I tell you, I'd like to also get Wayne Green's correct address if you have it handy
+Yes. After I tell you, I'd like to also get Wayne Green's correct address if you have it handy there.
 
 [00:35:41] Art Bell:  
-There. No, I don't.
+No, I don't.
 
 [00:35:42] Caller 8 (Sky):  
 Oh, nuts. Oh, well. Aside from the usual Hollywood Barbra Streisand, I would go see it just for the effects alone.
@@ -1312,8 +1312,8 @@ So we have something interesting on our hands.
 [01:40:30] Linda Moulton Howe (recording):  
 Indeed, but we we have more questions than we have answers. But we at least have been able to say it is aluminum, and that's what this man said in his letters before we did any of these tests.
 
-[01:40:44] Art Bell (recording):  
-Yes, he did. So who knows? Well, I guess I just go on suffering the unknown. But at least we've got a preliminary report.
+[01:40:43] Art Bell (recording):  
+Yes, he did. Yes, he did. So who knows? Well, I guess I just go on suffering the unknown. But at least we've got a preliminary report.
 
 [01:41:35] Art Bell:  
 Well, I promised you that report. There it is. As many questions, more questions than answers, and still I have this stuff. So we'll see. We'll see what the follow-up report produces. All right, everybody. A couple of items. One is I was wrong. There are not two new photographs on the web page from Richard Hoagland. There are five new photographs, and these are the ones that are going to be sent, or actually have already been sent, to Dr. Mitchell as of late today. We hope they'll make it in time. So, if you would like to see the new Richard Hoagland photographs, you go to my web page and jump over to his. Now, my web page is very, very busy. It's taking on the order of I was just told about 100,000 hits a day. 100,000 hits a day, and I can almost hear it slowing as we speak. But I would recommend sometime between now and airtime tomorrow night, you get up there if you're able and download the new photographs. They are the ones that Richard C. Hoagland will have, and hopefully Dr. Mitchell will have as well. So there you are. There is the report on the materials, preliminary, and there is the information on the debate for tomorrow night and the new photographs. Linda's report, the one you just heard, is on my webpage as an audio file, a RealAudio file, along with the report on the chupacabras. So if you want to go up to my webpage, it's Art Bell, www.artbell.com, www.artbell.com. Otherwise, I am now in the chat room on AOL. It's the I'll tell you how to get there. There's a new, easier way to get there. You go on AOL, go to Keyword, and just put in Art Bell, and it'll take you right over there. It's so now I'm a Keyword on AOL. You just go in and check Keyword and type in Art Bell without a space, A R T B E L L, and it will take you right into the Periscope room, and you'll see the chat box right there. So it's easier than ever, folks. And I'm online right now. West of the Rockies, you're on the air. Hello.
@@ -1960,7 +1960,13 @@ Also, if I may, the Chupacabra that was described as a like a dinosaur body or a
 Well, a reptilian, a reptilian,
 
 [02:11:07] Caller 40 (Rick):  
-Reptilian. Not purple, is it?
+Reptilian.
+
+[02:11:08] Art Bell:  
+Mm-hmm.
+
+[02:11:08] Caller 40 (Rick):  
+Not purple, is it?
 
 [02:11:10] Art Bell:  
 No.

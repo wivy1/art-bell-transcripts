@@ -488,7 +488,13 @@ All right. I knew Malachi.
 Oh, you knew Malachi?
 
 [00:33:58] Caller 10:  
-I'm not lying to you. I knew him. Okay. And he said on your show. Do you remember what he said?
+I'm not lying to you. I knew him.
+
+[00:34:00] Art Bell:  
+Okay.
+
+[00:34:01] Caller 10:  
+And he said on your show. Do you remember what he said?
 
 [00:34:04] Art Bell:  
 I remember a lot of things he said, sir. What are you referring to?
@@ -815,7 +821,13 @@ Well, what kind of behavior, Sergeant, would lead you to believe that, for examp
 Okay, what we would look for is the signs that are listed in the Roman ritual: speaking in a different language, knowing future or past events that they would have no way of knowing, complete and utter hatred for anything holy, religious articles, churches, and also levitating, and pretty much other physical acts that are so outside the realm of
 
 [00:59:20] Art Bell:  
-Levitating. You said levitating. Yes, Sergeant. Have you seen levitation?
+Levitating. You said levitating.
+
+[00:59:22] Ralph Sarchie:  
+Yes, levitating.
+
+[00:59:22] Art Bell:  
+Sergeant, have you seen levitation?
 
 [00:59:24] Ralph Sarchie:  
 No, not yet.
@@ -866,7 +878,13 @@ No, the infestation is basically where you would have your haunted house, so to 
 Oh, that kind of infestation.
 
 [01:01:52] Ralph Sarchie:  
-Yeah, that would be your physical environment is being manipulated at that point. Okay. To a very small degree, it's usually very subtle. It starts slowly and then progresses. It's usually centered around one particular person. That's how the demonic isolate people in the homes and they effectively break down their wills at that point, because here we are back to the free will again. The demonic cannot possess somebody if the person can resist at that point. They have no control over a person or their soul, because that's God given. The soul belongs to God unless that particular person gives permission to the demonic to possess them. Then you have a perfect possession. Father Malachi Martin told me if you come across somebody who's perfectly possessed, run like hell. And coming from him, I know that he's very serious about that.
+Yeah, that would be your physical- the physical environment is being manipulated at that point.
+
+[01:01:59] Art Bell:  
+Okay.
+
+[01:01:59] Ralph Sarchie:  
+To a very small degree, it's usually very subtle. It starts slowly and then progresses. It's usually centered around one particular person. That's how the demonic isolate people in the homes and they effectively break down their wills at that point, because here we are back to the free will again. The demonic cannot possess somebody if the person can resist at that point. They have no control over a person or their soul, because that's God given. The soul belongs to God unless that particular person gives permission to the demonic to possess them. Then you have a perfect possession. Father Malachi Martin told me if you come across somebody who's perfectly possessed, run like hell. And coming from him, I know that he's very serious about that.
 
 [01:02:57] Art Bell:  
 He told me the same thing, Sergeant. In fact, he said I asked him. I said, "Have you come to be able to recognize the perfectly possessed?" And he said, "Oh yes, I can recognize them as I walk down the streets of New York. If I pass one, I know what I've passed."
@@ -944,7 +962,7 @@ Oh yes, sure. That's where they come from. He's the boss.
 Yeah, he's the boss. Right.
 
 [01:09:33] Ralph Sarchie:  
-Do what he says.
+And they do what he says.
 
 [01:09:34] Art Bell:  
 All right, Sergeant. Hold on. Relax. You've got about a 10-minute break. We'll do the news. Take care of a little bit of business and be right back. Sergeant Ralph Sarchie of the New York City Police Department, 16 years with the New York City Police Department is my guest. He was a confidant of Father Malachi Martin, and we'll be back with more in a few moments.
@@ -1389,8 +1407,8 @@ He was flipped over.
 [01:43:02] Art Bell:  
 He was flipped over. Well, you see, I remember very well because I spoke with him myself, and I spoke with others who were taking care of him, and there was an odd kind of situation with those who were taking care of him. They were exceptionally protective of him.
 
-[01:43:19] Ralph Sarchie:  
-Oh yeah.
+[01:43:18] Ralph Sarchie:  
+Yes. Oh yes.
 
 [01:43:19] Art Bell:  
 Very protective of him, and that time when he was flipped really began the slide downward healthwise for Father Martin, I would say, wouldn't you?
@@ -1738,7 +1756,13 @@ Actually, yes. I have. I have been fooled by this particular person. The gentlem
 I'm sure you did, Father. Father Malachi, proud. Have even made that call to make that trip over.
 
 [02:06:04] Art Bell:  
-Okay, caller, thank you very much. West of the Rockies. You're on the air with Sergeant Ralph Sarchie. Hi.
+Okay, caller, thank you very much.
+
+[02:06:06] Caller 16 (Mark):  
+Thank you.
+
+[02:06:06] Art Bell:  
+West of the Rockies. You're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:06:09] Caller 17:  
 Hi, Sergeant. Hi, Art.

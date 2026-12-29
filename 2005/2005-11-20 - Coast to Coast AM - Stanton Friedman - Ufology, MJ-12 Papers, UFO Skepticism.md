@@ -281,13 +281,13 @@ Gravity or -
 Controlling mass.
 
 [00:40:35] Art Bell:  
-Yeah. What about the old swamp gas thing or something?
+Yeah. What about the old swamp gas thing or something
 
-[00:40:37] Caller 4 (Dan):  
+[00:40:38] Caller 4 (Dan):  
 Oh, absolutely!
 
-[00:40:38] Art Bell:  
-No, huh?
+[00:40:39] Art Bell:  
+Akin to that? No, huh?
 
 [00:40:39] Caller 4 (Dan):  
 No way! Because it was lighting up. It was. It would illuminate like a maybe a quarter square mile at a time when you could see the saguaro cactuses.
@@ -410,13 +410,19 @@ The funny thing is, of course, that none of the news coverage-and there was plen
 I'm curious. You were working on nuclear airplanes. Is it reasonable to ask today why we don't have them?
 
 [00:55:07] Stanton Friedman:  
-Well, it's a reasonable question. Yeah, one of the frustrations of my life-that's why that intro includes the word " cancelled government-sponsored program"-was the total lack of leadership. We needed an Admiral Rickover. You remember him with nuclear submarines, and most of the while all the other programs I worked on didn't have one. They didn't know what they wanted to do with the darn thing. One year it was, well, let's go supersonic and go in high for a nuclear bomber. The big advantage of a nuclear airplane is range. You don't need to refuel for thousands of flights.
+Well, it's a reasonable question. Yeah, one of the frustrations of my life-that's why that intro includes the word " cancelled government-sponsored program"-was the total lack of leadership. We needed an Admiral Rickover. You remember him with nuclear submarines, and most of the while all the other programs I worked on didn't have one. They didn't know what they wanted to do with the darn thing. One year it was, well, let's go supersonic and go in high for a nuclear bomber. The big advantage of a nuclear airplane is range. You don't need to refuel for thousands of flying hours.
 
 [00:55:40] Art Bell:  
-Well, first of all, is it feasible? I mean, I don't even understand how the application how would be applied. How would it?
+Well, first of all, is it feasible? I mean, I don't
+
+[00:55:43] Stanton Friedman:  
+Oh yeah, sure.
+
+[00:55:43] Art Bell:  
+Even understand how the applica- how it would be applied. How would it?
 
 [00:55:46] Stanton Friedman:  
-There were two different approaches being funded. Ours was the big one, maybe $100 million a year in 1958. This was not for professors and eight grad students who understand.
+Okay. There were two different approaches being funded. Ours was the big one, maybe $100 million a year in 1958. This was not for professors and eight grad students who understand.
 
 [00:55:56] Art Bell:  
 Right.
@@ -473,13 +479,19 @@ Sure.
 Without having to worry about where am I going to get fuel to burn next week?
 
 [00:58:05] Art Bell:  
-No, absolutely. I know we have an entire nuclear navy, as do the Russians. Yeah, and you know what's left of it anyway. So that whole thing is applicable to flight. And yeah,
+No, absolutely. I know we have an entire nuclear navy, as do the Russians.
 
-[00:58:18] Stanton Friedman:  
-Now there's another whole approach too, is you can build a much smaller nuclear power plant to give you lots of electricity, just like the ones that were used in space.
+[00:58:13] Stanton Friedman:  
+Yeah, and you know -
+
+[00:58:13] Art Bell:  
+What's left of it, anyway. So that whole thing is applicable to flight. And it -
+
+[00:58:19] Stanton Friedman:  
+Yeah. Now there's another whole approach too, is you can build a much smaller nuclear power plant to give you lots of electricity, just like the ones that were used in space.
 
 [00:58:25] Art Bell:  
-But either way, if it's feasible, then why aren't we doing it?
+But either way, if it's feasible, Stan, why aren't we doing it?
 
 [00:58:29] Stanton Friedman:  
 No guts, no leadership. The worst meeting I ever sat in on my life. While I was working on nuclear rockets for Westinghouse, I was out in Sacramento, California, visiting Aerojet General, which was doing the engine part. We were doing the reactor part of a nuclear rocket system. We operated these on the ground; they work. And I was asked to attend a meeting where the Space Nuclear Propulsion Office of NASA was trying to figure out what should they do with this nuclear rocket engine. They had no goal. Well, we could use it to put a base on the moon. Maybe we could go to Mars. Maybe Earth orbit, lunar orbit, supply systems. When you don't know what you want to do, you don't get funding, and the program was canceled because there wasn't a mission. They didn't have a Rickover. They didn't have somebody with guts to say, "Here's where we're going, guys. You don't want to go there, get off the train."
@@ -1368,11 +1380,11 @@ Therein lies - We'll get to the witness thing in a moment. But there's a good qu
 [02:01:37] Stanton Friedman:  
 71.
 
-[02:01:37] Art Bell:  
-71. Yeah.
+[02:01:39] Art Bell:  
+71. I'm -
 
-[02:01:40] Stanton Friedman:  
-Both parents lived to be 89.
+[02:01:41] Stanton Friedman:  
+Yeah, both parents lived to be 89.
 
 [02:01:42] Art Bell:  
 Well, that's good. But I mean, I'm already 60, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
@@ -1506,8 +1518,8 @@ Well, what happened to the other guy?
 [02:10:02] Stanton Friedman:  
 Who knows? We don't know.
 
-[02:10:10] Stanton Friedman:  
-That in the year 2001, the military had a conference where they had relatives of 166 men who were lost in reconnaissance flights over the Soviet Union, China, and Korea, where nothing had been said in public for 40 years.
+[02:10:06] Stanton Friedman:  
+And now people may think, "Hey, this is science fiction." Well, let me point out that in the year 2001, the military had a conference where they had relatives of 166 men who were lost in reconnaissance flights over the Soviet Union, China, and Korea, where nothing had been said in public for 40 years.
 
 [02:10:26] Art Bell:  
 All right, you'll have to hold it right there. Stanton Friedman is my guest. We are going to take calls for him next hour. So much to talk about. Lifelong, virtually since leaving atomic physics and that sort of thing, lifelong into UFOs. That's what we're talking about tonight.
@@ -1896,11 +1908,23 @@ Mr. Friedman, my question is about the Chernobyl incident. I heard that there wa
 [02:37:45] Art Bell:  
 And here it comes, Chernobyl. And I heard a sort of a sigh of exasperation or something from you.
 
-[02:37:52] Stanton Friedman:  
-Yeah. Well, I think. Yeah, I know of no connection between Chernobyl and UFOs. Let me put it that way.
+[02:37:53] Stanton Friedman:  
+Yeah, well -
 
-[02:37:58] Art Bell:  
-No kidding. Actually, I thought it was just sort of the pro-nuclear Stanton going through what he thought was about to be an anti-nuke kind of call.
+[02:37:53] Art Bell:  
+I think.
+
+[02:37:54] Stanton Friedman:  
+Yeah, I know of no connection between Chernobyl and UFOs. Let me put it that way.
+
+[02:37:59] Art Bell:  
+Oh, no kidding.
+
+[02:38:00] Stanton Friedman:  
+Yeah, I mean -
+
+[02:38:00] Art Bell:  
+Actually, I thought it was just sort of the pro-nuclear Stanton going through what he thought was about to be an anti-nuke kind of call.
 
 [02:38:10] Stanton Friedman:  
 I didn't know what to expect, so I know of no connection. I don't know of any sightings. Look, you can find rumors about sightings over every event you can ever imagine. Maybe they are checking it out. I don't know. There were certainly sightings near nuclear installations in the United States. Yeah,
@@ -2197,7 +2221,13 @@ Right.
 I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.stantonfriedman.com`. My email address is F-S as in flying saucer, P-H-Y-S as in physicist, at rogers.com.
 
 [02:51:11] Art Bell:  
-And now you're going to have to repeat that because you gave out that phone number. Yeah, you're being interrupted. So the email again?
+And now you're going to have to repeat that because you gave out that phone number.
+
+[02:51:14] Stanton Friedman:  
+Yeah.
+
+[02:51:15] Art Bell:  
+You're being interrupted. So the email again?
 
 [02:51:19] Stanton Friedman:  
 F-S-P-H-Y-S, flying saucer physicist that stands for, at Rogers, R-O-G-E-R-S dot com.

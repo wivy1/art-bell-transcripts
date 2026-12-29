@@ -1041,7 +1041,19 @@ No, well said. Really, in other words,
 Yeah, I would like-
 
 [01:10:48] Art Bell:  
-They continue, in essence, to convince themselves that this has happened until finally they believe it unconditionally themselves.
+They continue, in essence, to convince themselves
+
+[01:10:51] Caller 2 (Emily):  
+Mm-hmm.
+
+[01:10:52] Art Bell:  
+That this has happened
+
+[01:10:53] Caller 2 (Emily):  
+They have this ide-
+
+[01:10:53] Art Bell:  
+Until finally they believe it unconditionally themselves, right?
 
 [01:10:56] Caller 2 (Emily):  
 Yeah, they accept it. They accept it by repeating it to themselves, or by grasping onto another's definition of an abduction and saying, "Well, this fits, that fits." You know.
@@ -1104,7 +1116,13 @@ Absolutely, and they believe this unconditionally, don't they?
 They did, they did, and now they're more sophisticated, and they do not present themselves as believing in fairies now, but they will show you fairy rings in the middle of a meadow that has been protected for hundreds of years. Nobody dares plow it up because they fear that that is the realm of the fairy, and they will get into trouble, and the fairies will make trouble for them.
 
 [01:14:14] Art Bell:  
-Maybe I'm from the same realm. In recent years, there was this creature, mythical perhaps, called the chupacabra, and it, otherwise known as the goat sucker. I think that's what it means in Spanish, chupacabra. It began in Puerto Rico, moved into South America, Central America, and then finally into America itself, and then suddenly stopped. But if you go to Mexico to this very day, Ann, I can assure you, while people up here might chuckle about this creature and make light of it, if you go into Mexico, nobody there makes light of it. It's a conversation stopper.
+Maybe I'm from the same realm. In recent years, there was this creature, mythical perhaps, called the chupacabra, and it, otherwise known as the goat sucker. I think that's what it means in Spanish, chupacabra. It began in Puerto Rico, moved into South America, Central America, and then finally into America itself, and then suddenly stopped. But if you go to Mexico to this very day, Ann, I can assure you, while people up here might chuckle about this creature and make light of it, if you go into Mexico, nobody there makes light of it.
+
+[01:14:52] Ann Druffel:  
+Well, no.
+
+[01:14:52] Art Bell:  
+It's a conversation stopper.
 
 [01:14:53] Ann Druffel:  
 Well, no, very respected researchers went down to-
@@ -2328,10 +2346,16 @@ Yeah, yeah, gin.
 Whiskey?
 
 [02:12:21] Art Bell:  
-Gin. You know, gin. He's got it confused. He wants-
+Gin. You know, gin. He's got it confused.
+
+[02:12:23] Ann Druffel:  
+Oh, no, I'm sorry.
+
+[02:12:24] Art Bell:  
+He wants- he wants-
 
 [02:12:25] Ann Druffel:  
-Oh, no, I'm sorry. J I N N.
+J I N N.
 
 [02:12:26] Art Bell:  
 Right. He wants a definition of J I N N.
@@ -2622,7 +2646,7 @@ All right, let's-
 I've listened to you for a while, Art, and I've wanted to do this for a while.
 
 [02:28:25] Art Bell:  
-Then do it quickly, sir. Go ahead.
+Then do it. Do it quickly, sir. Go ahead.
 
 [02:28:27] Caller 21 (Jay):  
 Anyway, some years ago, I was at a large festival, music festival, whatever, and I had an experience where someone had mentioned like, "What is that?" And I looked up, and it was like looking at like a cloaking device or something like this from something, you know. And I saw this violet light, and it came down over me, and it like absorbed me, and I felt like I was starting to lift up, but I like resisted it, and I stopped, and it moved off of me and started moving away, and went over above my tent, and I went to my tent, just like drawn to it, and my drum was in there, and I went to my drum, and I drummed, and I was like communicating with this whatever it was up above, like the state of us, right? And it was like a complete understanding, and I felt like something was about to come out of the woods at me, and I stopped and I said, "Please don't, don't even come to me right now because I cannot deal with that. My mental mentality can't deal with that. Let me go forth and gain some knowledge about all of us, and then later you come back to me." And I'm getting confused now. I'm sorry. But-

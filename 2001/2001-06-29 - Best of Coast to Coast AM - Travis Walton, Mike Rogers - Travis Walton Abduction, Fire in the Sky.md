@@ -575,7 +575,7 @@ That was done several times in the movie because the movie involved a lot more c
 Well, there was one point there where I guess just before the law arrived, you said, look, we're going to stick with our story, or somebody said we're going to stick with our story. Was there a general agreement to do that?
 
 [00:31:24] Mike Rogers:  
-Well, it's funny. I think the movie was trying to play kind of a murder mystery type thing to the audience.
+Well, it's funny. I think the movie was trying to play kind of a murder mystery type thing to the, to the audience.
 
 [00:31:32] Art Bell:  
 Oh,
@@ -703,11 +703,8 @@ This was another composite character. In reality, there were two brothers. One's
 [00:39:12] Art Bell:  
 Well, I'm sorry to say it, but I can I I have sympathy with that. I mean, if somebody, by the way, you too. I've seen a craft myself, so I have a lot of sympathy with the story you're telling. But if you came back with a story that sorry, your brother's gone, may may be dead. We saw him hit. He looked like he was dead, and it was aliens. You know that story's not going to go down real easily.
 
-[00:39:36] Art Bell:  
-Well,
-
 [00:39:36] Mike Rogers:  
-That's what I say. It's funny. The one brother took it that way. He believed that foul play was involved. While the other one, the one that knew me best, was completely supportive and believed everything that we said about it. So two two brothers, full brothers, took it exactly opposite from each other.
+Well, that's what I say. It's funny. The one brother took it that way. He believed that foul play was involved. While the other one, the one that knew me best, was completely supportive and believed everything that we said about it. So two two brothers, full brothers, took it exactly opposite from each other.
 
 [00:39:54] Art Bell:  
 Interesting.
@@ -1156,11 +1153,15 @@ No, I, you know, I was really trying, but I thought that maybe it was because of
 A helmet.
 
 [01:07:47] Travis Walton:  
-That he couldn't speak to me or hear what I was saying or something. But when he took me to these other people and they didn't have helmets, I started over with the same, you know, torrent of questions, and they didn't answer me either. They just started to.
+That he couldn't speak to me or hear what I was saying or something. But when he took me to these other people and they didn't have helmets, I started over with the same, you know, torrent of questions, and they didn't answer me either. They just started to-
 
-[01:08:02] Art Bell:  
-Well, where was the table?
+[01:08:03] Art Bell:  
+Well, where-
 
+[01:08:03] Travis Walton:  
+Put me on this table.
+
+[01:08:04] Art Bell:  
 Where were these? Okay, he took you out of the one craft into what was another craft or a building, and to some other beings.
 
 [01:08:12] Travis Walton:  
@@ -1802,10 +1803,10 @@ Excellent. We've got good connections with you both. I think the best way to do 
 Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts, and I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
 
 [01:46:46] Art Bell:  
-And
+Mm-hmm.
 
 [01:46:47] Mike Rogers:  
-I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there. And we hadn't gone too very far.
+And I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there. And we hadn't gone too very far.
 
 [01:47:12] Art Bell:  
 What kind of altitude were you at?
@@ -2395,7 +2396,13 @@ Yeah, I surmised that to that point, or you know, that was likely the case.
 Did you detect any difference in gravity? Any difference in atmosphere? Any difference? Did you get a sense of movement? Any reason to know you were on a moving vehicle?
 
 [02:23:48] Travis Walton:  
-No, I never got any sense of movement. But you know, I was continually weak the whole time. I had trouble moving. Right. I felt like I wasn't strong enough. That may have had something to do with gravity. I don't know about that. May have been some physiological condition.
+No, I never got any sense of movement. But you know, I was continually weak the whole time. I had trouble moving, you know.
+
+[02:23:56] Art Bell:  
+Right.
+
+[02:23:57] Travis Walton:  
+I felt like I wasn't strong enough. That may have had something to do with gravity. I don't know about that. May have been some physiological condition.
 
 [02:24:03] Art Bell:  
 Sure,

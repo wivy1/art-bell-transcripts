@@ -932,8 +932,8 @@ On this foundation.
 [01:09:56] Richard C. Hoagland:  
 It's like a template.
 
-[01:09:58] Art Bell:  
-I can understand how that would add to the bottom line, cut some time off the bee building, and all the rest of it. But
+[01:09:57] Art Bell:  
+Okay. I can understand how that would add to the bottom line, cut some time off the bee building, and all the rest of it. But
 
 [01:10:03] Richard C. Hoagland:  
 Well, it's even more interesting.
@@ -1743,7 +1743,13 @@ Yep.
 And it's frightening, Richard. It really
 
 [02:19:14] Richard C. Hoagland:  
-Well. That's why we got to get a handle on it. And see again, if it weren't for the fact that we've got empirical examples, theory aside, you know, toss my idea tonight in the ash can if you want. The fact is that natural organic bee farmers and natural bee communities, hives, colonies, are doing stunningly well with zero problems.
+Well. That's why we got to get a handle on it. And see again, if it weren't for the fact that we've got empirical examples, theory aside, you know, toss my idea tonight in the ash can if you want. The fact is that natural organic bee farmers and natural bee communities, hives, colonies,
+
+[02:19:32] Art Bell:  
+Mm-hmm.
+
+[02:19:33] Richard C. Hoagland:  
+Are doing stunningly well with zero problems.
 
 [02:19:36] Art Bell:  
 Right.
@@ -1767,7 +1773,19 @@ Morning.
 I want to. Richard struck a resonant chord with me when he said, "Connecting the dots." I caught part of George's show, I believe it was talking about Planet X, and what hit me was that's like tossing an extra rock in the pond, which could account for change in frequency.
 
 [02:20:21] Richard C. Hoagland:  
-Well, planets are involved, alignments are involved. I have measured these alignments. I absolutely have replicable science. It's amazingly, it's so incredible to sit here and watch in real time the effect on a little tiny, you know, Accutron watch on my desk when Mercury crosses the Sun. Which, by the way, Art, it did in November, and that's when my beekeeper heard that sound the last time. Right. I've got to go and see his time fact because he's meticulous in his recording, and I have to go back through the site and look and see the other times he recorded that strange sound. What did you think of that sound coming from the hive?
+Well, planets are involved, alignments are involved. I have measured these alignments. I absolutely have replicable science. It's amazingly, it's so incredible to sit here and watch in real time the effect on a little tiny, you know, Accutron watch on my desk when Mercury crosses the Sun. Which, by the way, Art, it did in November,
+
+[02:20:42] Art Bell:  
+Okay.
+
+[02:20:42] Richard C. Hoagland:  
+And that's when my beekeeper heard that sound the last time.
+
+[02:20:46] Art Bell:  
+Right.
+
+[02:20:46] Richard C. Hoagland:  
+I've got to go and see his time fact because he's meticulous in his recording, and I have to go back through the site and look and see the other times he recorded that strange sound. What did you think of that sound coming from the hive?
 
 [02:20:58] Art Bell:  
 It was interesting. I don't know that it translated very well on the radio, Richard.
@@ -1800,10 +1818,10 @@ Well, first of all, the universe is too big a canvas. The landscape we're talkin
 It's a fascinating field of research.
 
 [02:24:03] Richard C. Hoagland:  
-Stunningly,
+It's stunningly-
 
-[02:24:05] Art Bell:  
-Question about it?
+[02:24:04] Art Bell:  
+No question about it.
 
 [02:24:05] Richard C. Hoagland:  
 It's stunningly predictive and confirmatory. And the biggest part is that if you think forget all the other planets, all right, think of just the sun and the earth, okay. And let's pretend that there's a galaxy with stars light years away. You know, the center of the galaxy 26,000 light years away. It's got a 4 million solar mass black hole in it, right? That's the current theory,
@@ -1812,7 +1830,13 @@ It's stunningly predictive and confirmatory. And the biggest part is that if you
 Right?
 
 [02:24:29] Richard C. Hoagland:  
-Okay, I have been able to actually measure the torsion field effect of the center black hole in the Milky Way, and it's reproducible. It occurs every year around the winter solstice. That's when the Earth and the Sun and the galactic center line up right. That's when Kozyrev measured his maximum effect in torsion physics. That's when the bees, going back to my bee guy, measured the minimum size in the bees because they go up and down in size depending upon the seasons. And the relationship of those seasons is measured relative to an exterior reference point, which is the galactic center. That's why the Mayans were and are so fixated on the galactic center, and why 2012, I believe, is more than just a date on a calendar. We're seeing the run-up, as in any physical resonance system. We're seeing the frequency changes as you run up the scale to a nodal point, to a peak, Art, and this is all testable. That's what's so cool. Nothing I've said tonight we can't back engineer, figure out. I mean, I can actually measure beehives and see if we get effects naturally. Then we can bring in some of the torsion field generators that the Russians actually are selling on the commercial market-a little gadget that fits on your desk, the size of an old telephone-and you turn it on; it generates torsion waves. Right.
+Okay, I have been able to actually measure the torsion field effect of the center black hole in the Milky Way, and it's reproducible. It occurs every year around the winter solstice. That's when the Earth and the Sun and the galactic center line up, right?
+
+[02:24:47] Art Bell:  
+Mm-hmm.
+
+[02:24:47] Richard C. Hoagland:  
+That's when Kozyrev measured his maximum effect in torsion physics. That's when the bees, going back to my bee guy, measured the minimum size in the bees because they go up and down in size depending upon the seasons. And the relationship of those seasons is measured relative to an exterior reference point, which is the galactic center. That's why the Mayans were and are so fixated on the galactic center, and why 2012, I believe, is more than just a date on a calendar. We're seeing the run-up, as in any physical resonance system. We're seeing the frequency changes as you run up the scale to a nodal point, to a peak, Art, and this is all testable. That's what's so cool. Nothing I've said tonight we can't back engineer, figure out. I mean, I can actually measure beehives and see if we get effects naturally. Then we can bring in some of the torsion field generators that the Russians actually are selling on the commercial market-a little gadget that fits on your desk, the size of an old telephone-and you turn it on; it generates torsion waves. Right.
 
 [02:25:59] Art Bell:  
 Right.

@@ -1718,7 +1718,7 @@ Good question.
 Sure. One thing you might need to do is run as fast as you can.
 
 [01:59:16] Art Bell:  
-There any? I guess it would depend on the speed of the wind, direction of the wind, all kinds of things. So it's a hard question to answer.
+Uh, is there any- I, I guess it would depend on the speed of the wind, direction of the wind, all kinds of things. So it's a hard question to answer.
 
 [01:59:26] Scott Portzline:  
 It is because you could actually be traveling in the direction of the wind. The wind literally carries the radiation in plumes, so you could literally have radiation on one side of the street be at higher levels than radiation on the other side of the street.
@@ -2183,13 +2183,10 @@ Right.
 Sure, I follow.
 
 [02:25:02] Caller 31 (PJ):  
-Yeah,
-
-[02:25:03] Caller 31 (PJ):  
-I'd just like to see nuclear power be done away with, but I don't know.
+Yeah, I'd just like to see, uh, nuclear power be done away with, but I don't know. I just-
 
 [02:25:09] Art Bell:  
-Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see 100,000 dead? Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh-uh.
+Well, I don't- I'm- Look, I don't know if I take that position. I've always been kind of a friend to nuclear power, but I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see 100,000 dead? Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh-uh.
 
 [02:25:37] Caller 31 (PJ):  
 Yeah.

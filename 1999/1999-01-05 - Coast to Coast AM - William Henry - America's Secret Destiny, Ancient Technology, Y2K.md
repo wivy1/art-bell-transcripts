@@ -1674,7 +1674,7 @@ Yeah.
 Tones, Yeah.
 
 [01:57:39] Caller 8 (Gina):  
-The plates
+The plates create-
 
 [01:57:40] William Henry:  
 The tones that this would emit would lift those blocks.
@@ -1695,7 +1695,13 @@ I told you, I am the reincarnation of Khufu's daughter, and I believe the King o
 How do you know of all of this, please? I mean, you obviously Know exactly what you're talking about, and so that's why I said, "Who are you?" And
 
 [01:58:34] Caller 8 (Gina):  
-I'm Gina. I told you my sister has the aliens living with her.
+I'm Gina.
+
+[01:58:36] Art Bell:  
+Gi- Gi-
+
+[01:58:36] Caller 8 (Gina):  
+I told you my sister has the aliens living with her.
 
 [01:58:43] Art Bell:  
 All right. Well,

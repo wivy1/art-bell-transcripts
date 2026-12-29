@@ -628,11 +628,8 @@ And let's see, a five-week-old girl in stable condition after being bitten at le
 [00:40:04] Art Bell:  
 Wow, Don, hold on. We're at the top of the hour. You've got a good long break here.
 
-[00:40:08] Don Zaidle:  
-Well,
-
 [00:40:12] Art Bell:  
-I was going to get a ferret. I wanted to get a ferret. Ramona didn't want a ferret. I wanted one. I thought they were cute. So they'd actually eat your child's face off. American Man-Killers is the book Don Zaidle. The guest Zaidle. There you go. I'm Art Bell. We'll be right back.
+Well, I was going to get a ferret. I wanted to get a ferret. Ramona didn't want a ferret. I wanted one. I thought they were cute. So they'd actually eat your child's face off. American Man-Killers is the book Don Zaidle. The guest Zaidle. There you go. I'm Art Bell. We'll be right back.
 
 [00:40:38] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -1673,13 +1670,31 @@ I love your show. And the lady who couldn't reach you for two years wasn't tryin
 There you are.
 
 [01:44:51] Caller 6 (Ben):  
-Okay. I love your guest, Don. Don is his name. Yes, sir. Don is your name. I think you're great. If anybody has any controversy about you, I think they better read the book first because listening to what you have to say probably isn't enough to get all angry about. And I'll tell that to everybody listening. Okay, I got a little story, and you tell me how it ends. We got these little whitetails up here on the coast, and it was a little two pointer, so they couldn't shoot it. So a couple guys said they just try. They had it trapped in a little ravine area, and they wanted to see if they could wrestle it. You tell me how it ended.
+Okay. I love your guest, Don. Don is his name?
+
+[01:44:55] Don Zaidle:  
+Yes, sir.
+
+[01:44:55] Caller 6 (Ben):  
+Don is your name? I think you're great. If anybody has any controversy about you, I think they better read the book first because listening to what you have to say probably isn't enough to get all angry about. And I'll tell that to everybody listening. Okay, I got a little story, and you tell me how it ends. We got these little whitetails up here on the coast, and it was a little two pointer, so they couldn't shoot it. So a couple guys said they just try. They had it trapped in a little ravine area, and they wanted to see if they could wrestle it. You tell me how it ended.
 
 [01:45:23] Don Zaidle:  
 I have a feeling like you wind up with a couple of bloody hunters and a little whitetail exiting frolic and seals over the ridge.
 
 [01:45:33] Caller 6 (Ben):  
-Oh yeah, really? Yeah, really? Oh, you know, they just thought they could wrestle it down the ground and have some fun with it. And I got to tell you something. You know, I've hunted a little bit, and I've seen those hooves, and they are razor sharp. You know, running around the rocks and stuff like that that doesn't leave blunt edges on your feet, you know.
+Oh yeah.
+
+[01:45:34] Art Bell:  
+Really?
+
+[01:45:34] Don Zaidle:  
+Yeah.
+
+[01:45:35] Art Bell:  
+Really?
+
+[01:45:35] Caller 6 (Ben):  
+Oh, they, oh, you know, they just thought they could wrestle it down the ground and have some fun with it. And I got to tell you something. You know, I've hunted a little bit, and I've seen those hooves, and they are razor sharp. You know, running around the rocks and stuff like that that doesn't leave blunt edges on your feet, you know.
 
 [01:45:47] Don Zaidle:  
 Oh, absolutely.
@@ -2531,12 +2546,18 @@ All right. Would you turn your radio off for us? That's important. Turn your rad
 The radio is off.
 
 [02:34:48] Art Bell:  
-Oh, it is. What that is?
+Oh, it is.
 
-[02:34:49] Caller 16 (Dagney):  
-It's the television, and that's way too loud.
+[02:34:48] Caller 16 (Dagney):  
+You know what that is? It's the television in the next room.
 
 [02:34:50] Art Bell:  
+TV.
+
+[02:34:50] Caller 16 (Dagney):  
+Way too loud.
+
+[02:34:51] Art Bell:  
 I see.
 
 [02:34:52] Caller 16 (Dagney):  

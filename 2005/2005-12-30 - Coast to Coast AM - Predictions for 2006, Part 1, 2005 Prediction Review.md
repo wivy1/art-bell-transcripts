@@ -193,7 +193,7 @@ Okay, turn your radio off, please. So, you believe? Do you have any idea which p
 I believe it's going to be the southern portion.
 
 [00:19:04] Art Bell:  
-From say about where Santa Barbara?
+Mm-hmm. From, say, about where? Santa Barbara?
 
 [00:19:10] Caller 4:  
 More San Diego.
@@ -697,10 +697,16 @@ Okay, okay. So from the angels and the star beings,
 Actually from the star beings,
 
 [00:40:19] Art Bell:  
-From the star beings,
+From the star beings, yes.
 
 [00:40:20] Caller 13 (Ari):  
-Specifically from the Pleiadians. Okay. I had a contact experience with them this spring that was an out-of-body experience.
+Specifically from the Pleiadians.
+
+[00:40:23] Art Bell:  
+Okay.
+
+[00:40:24] Caller 13 (Ari):  
+I had a contact experience with them this spring that was an out-of-body experience.
 
 [00:40:30] Art Bell:  
 Okay, you've got to cut to the chase here. What do they predict?
@@ -808,10 +814,10 @@ Right.
 Number 15.
 
 [00:45:40] Caller 15 (Steve):  
-Fifteen. Okay.
+Fifteen. Okay. Thank you.
 
 [00:45:41] Art Bell:  
-Thank you. All right. Take care. Bye-bye. That's - these really are unusual. Kind of an interesting year already. So many unusual predictions. First-time caller line, you're on the air. Hi.
+Uh-huh. All right. Take care. Bye-bye. That's - these really are unusual. Kind of an interesting year already. So many unusual predictions. First-time caller line, you're on the air. Hi.
 
 [00:45:55] Caller 16 (Andy):  
 Yes, my name is Andy from Huntsville, Alabama, where we listen to you on WBHP.
@@ -913,7 +919,13 @@ Okay.
 Which puts it six, six, oh six.
 
 [00:48:32] Art Bell:  
-Okay. All right. That is very eerily similar to what she had to say.
+Okay.
+
+[00:48:33] Caller 17 (Bob):  
+So -
+
+[00:48:33] Art Bell:  
+All right. That is very eerily similar to what she had to say.
 
 [00:48:38] Caller 17 (Bob):  
 Yeah, and her hers is correct. I feel that's going to happen, but I feel because of this, it's going to cause their anti-gravity, whatever their crafts are, you know, propelled by, is going to interfere with this.
@@ -1357,13 +1369,19 @@ Hello.
 Yeah, this is James, and I'm calling just down the road from Amar - down in Amargosa.
 
 [01:05:33] Art Bell:  
-Amargosa. Yeah. Listening to?
+Amargosa.
+
+[01:05:34] Caller 25 (James):  
+Yeah.
+
+[01:05:34] Art Bell:  
+Listening to?
 
 [01:05:36] Caller 25 (James):  
 KNYE.
 
 [01:05:37] Art Bell:  
-KNYE Radio. You're in for a hard ride. Do you have a prediction?
+KNYE Radio here in Pahr - all right. Do you have a prediction?
 
 [01:05:41] Caller 25 (James):  
 Sure do. I had visions of a tsunami, but unlike your other caller that was on, I'm getting visions that this tsunami is going to be a large one and hit north of California, between Oregon and Washington, somewhere in that vicinity.
@@ -1668,8 +1686,8 @@ And then, eventually, it would get to Walmart.
 [01:15:03] Caller 30:  
 That's pretty funny.
 
-[01:15:09] Art Bell:  
-Yeah, get everything else there. All right, I appreciate the call. Thank you very much. All right, the immortality gene is uncovered, and at first, just the rich get it, but then eventually, it's distributed somewhat evenly. I don't think it would go that way at all. In fact, that'd be worth a whole night's discussion, wouldn't it? Once again, back to the phones and your predictions for the year 2006, hopefully well thought out. Reminding you of the brief, no big deal rules. Rules are one per customer only. No email, no fast blasts. Only on-air predictions. So we record, number them, and can review them. Please think very hard before dialing. We want these to come from your psychic center, not what you wish, not what you hope, but what you're predicting. And while we're at it, no predictions of assassinations of U.S. politicians will be allowed. I will bleep them out, and you will lose your opportunity to even make a prediction. All right. First, Colorado. Okay, I had to zap that out because you're not supposed to give your last name on the air, buddy.
+[01:15:07] Art Bell:  
+Yeah, well, you get everything else there. All right, I appreciate the call. Thank you very much. All right, the immortality gene is uncovered, and at first, just the rich get it, but then eventually, it's distributed somewhat evenly. I don't think it would go that way at all. In fact, that'd be worth a whole night's discussion, wouldn't it? Once again, back to the phones and your predictions for the year 2006, hopefully well thought out. Reminding you of the brief, no big deal rules. Rules are one per customer only. No email, no fast blasts. Only on-air predictions. So we record, number them, and can review them. Please think very hard before dialing. We want these to come from your psychic center, not what you wish, not what you hope, but what you're predicting. And while we're at it, no predictions of assassinations of U.S. politicians will be allowed. I will bleep them out, and you will lose your opportunity to even make a prediction. All right. First, Colorado. Okay, I had to zap that out because you're not supposed to give your last name on the air, buddy.
 
 [01:16:30] Caller 31 (Jack):  
 Oh, sorry about that.
@@ -1843,10 +1861,10 @@ Didn't write that one down. Okay, I'll ding you on the basis of that, though.
 Yeah, sure. Okay, thanks. And my -
 
 [01:21:19] Art Bell:  
-33\. You'll be number 33. Okay.
+33\. You'll be number 33.
 
 [01:21:22] Caller 33 (Keith):  
-For this year.
+Okay, for this year?
 
 [01:21:23] Art Bell:  
 Yes.
@@ -1903,7 +1921,7 @@ Good to have you.
 My prediction is that neither Sylvia Browne, John Edward, James Van Praagh, or any other self-proclaimed psychic will take Randi's $1 million challenge because they are all craven frauds.
 
 [01:22:30] Art Bell:  
-No psychic wins.
+No psychic wins Randi's -
 
 [01:22:36] Caller 34 (Roger):  
 No psychic wins Randi's challenge. Period.

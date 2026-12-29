@@ -1105,7 +1105,13 @@ You know what? I'm all for doing that, but I don't think that what we can do is 
 Pakistan, I don't know. Maybe they'll fly over and drop letters on the that area and say, look, innocent citizens, leave this area now. There's going to be a major event that will happen in this particular area. Just evacuate the city. We did that with Japan, I believe. We dropped letters that stated, you know, get out this particular area. Something's going to happen. We don't want innocent people hurt any more than anyone else does, but there has to be a message sent that America can't be touched like this.
 
 [01:33:06] Art Bell:  
-All right, I appreciate your call. I don't agree with your comments. I don't think we can do that. I think that we can have it. We can certainly, and we do have the power to initiate a devastating attack. I mean, you can take a country apart without intending to kill innocent civilians. There's always what's called collateral damage, and there are going to be innocents who die. But it's intent that matters, and we don't have to intend to kill civilians, because if we do, then how do we measure the difference between what we're doing and what they did? Huh? If we drop an atomic bomb or something on civilians, how do we measure the difference between them and us? No, I think we can hit very, very hard without doing that. I think we can deliver an unmistakable message to any country that would harbor people who would do something like this-absolutely unmistakable-but not that. East of the Rockies, you are on the air. Hello. Hello. Hello.
+All right, I appreciate your call. I don't agree with your comments. I don't think we can do that. I think that we can have it. We can certainly, and we do have the power to initiate a devastating attack. I mean, you can take a country apart without intending to kill innocent civilians. There's always what's called collateral damage, and there are going to be innocents who die. But it's intent that matters, and we don't have to intend to kill civilians, because if we do, then how do we measure the difference between what we're doing and what they did? Huh? If we drop an atomic bomb or something on civilians, how do we measure the difference between them and us? No, I think we can hit very, very hard without doing that. I think we can deliver an unmistakable message to any country that would harbor people who would do something like this-absolutely unmistakable-but not that. East of the Rockies, you are on the air. Hello.
+
+[01:34:14] Caller 14:  
+Hello?
+
+[01:34:14] Art Bell:  
+Hello.
 
 [01:34:15] Caller 14:  
 Yes, I wanted to say that I think the American people are being led around by the nose by like fools by the corporate media in this country, and
@@ -1168,13 +1174,13 @@ Oh yeah. Excuse me. Go ahead.
 Being that quiet causes you to tumble, right?
 
 [01:36:51] Caller 14:  
-No, I just I got my phone.
+No, I just dropped my phone.
 
 [01:36:53] Art Bell:  
-All right, we'll try it again. If you'd been the guy in charge during the years that communism was flourishing and spreading, because that was the only way it could survive, and you were in charge of liberty, freedom, in the American way, what would you have done? I know that we overthrew some governments. I know that we did.
+All right, we'll try it again. If you'd been the guy in charge during the years that communism was flourishing and spreading, because that was the only way it could survive, and you were in charge of liberty, freedom, in the American way, what would you have done? I know that we overthrew some governments. I know that we did things to-
 
 [01:37:10] Caller 14:  
-This has nothing to do. I don't believe it had anything to do with protecting our freedoms.
+This has nothing to do- Well, I don't believe it had anything to do with protecting our freedoms.
 
 [01:37:14] Art Bell:  
 Well, sure it did.
@@ -1474,13 +1480,13 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It sure is. Getting back to where we started from, pure-D open-line talk radio, while everybody else does something else. That's what we're doing. So there you are, and reaching out all the way across the nation, and then the Atlantic. I think from Great Britain, you're on the air. Good morning. Where are you calling from?
 
 [02:03:31] Caller 18:  
-Oh, Art. Well, I'm just outside London in England.
+Hello, Art. Well, I'm just outside London in England.
 
 [02:03:35] Art Bell:  
-Okay. Glad to have you. Welcome. Welcome.
+Okay. Glad to have you. Welcome.
 
 [02:03:37] Caller 18:  
-Thank you. Yeah. I was just basically a little bit concerned in some ways. I spent some time in Afghanistan. It's just doing a software installation. It was a fairly straightforward thing, but unfortunately, I was there at the worst possible time. They'd actually just started the rebel forces, or not rebel. They're actually presidential forces had started to recapture Kabul. Right. The day after I arrived, the airport itself was bombed. I saw one of two things there. I mean, they had martial law imposed, was street searches, that sort of thing. You can imagine sort of situation. I was only meant to be there a very short time, and ended up being there for a whole month. But once there, the place where I was staying, it was actually a house which was owned by a UK company that was actually responsible for part what was going on, where the software installation and so on. We were subcontracted. There was some rocket launchers which were very near where I was actually staying. There was something called incoming mortar, and basically the point I'm trying to make is that where I was staying was very near both the UN building and the Red Crescent, which is like Red Cross in Europe and so on. Right. It seemed to me that the outgoing rocket fire was deliberately positioned between the two buildings, trying to encourage some sort of retaliatory action, to hopefully, as far as I saw it, they were hoping that it might miss the intended target and hit one of those two buildings.
+Welcome. Thank you. Yeah. I was just basically a little bit concerned in some ways. I spent some time in Afghanistan. It's just doing a software installation. It was a fairly straightforward thing, but unfortunately, I was there at the worst possible time. They'd actually just started the rebel forces, or not rebel. They're actually presidential forces had started to recapture Kabul. Right. The day after I arrived, the airport itself was bombed. I saw one of two things there. I mean, they had martial law imposed, was street searches, that sort of thing. You can imagine sort of situation. I was only meant to be there a very short time, and ended up being there for a whole month. But once there, the place where I was staying, it was actually a house which was owned by a UK company that was actually responsible for part what was going on, where the software installation and so on. We were subcontracted. There was some rocket launchers which were very near where I was actually staying. There was something called incoming mortar, and basically the point I'm trying to make is that where I was staying was very near both the UN building and the Red Crescent, which is like Red Cross in Europe and so on. Right. It seemed to me that the outgoing rocket fire was deliberately positioned between the two buildings, trying to encourage some sort of retaliatory action, to hopefully, as far as I saw it, they were hoping that it might miss the intended target and hit one of those two buildings.
 
 [02:05:12] Art Bell:  
 Really? Well, that's pretty horrible. It is horrible, and we-I think we all understand that terrorists, cowards that they are, and the way they operate. If they're cornered, they're going to put themselves in front of civilians. There's no question about it. So any attack on our part is going to have to take that into account. And while I'm certainly not in favor of targeting civilians, I'm afraid that it's going to be-we're sorry-it's collateral damage, but it's an act of war, like the one perpetrated on us.

@@ -74,7 +74,7 @@ Little town. You live in a place without a telephone.
 Yes.
 
 [00:08:13] Art Bell:  
-So you're. are you doing up there? I mean, why are you all so by yourself up there?
+So you're- What are you doing up there? I mean, why are you all so by yourself up there?
 
 [00:08:21] Witness X:  
 Oh, this is actually, it's I haven't lived in a town before. This little town here, I've lived up in the mountains and stuff most of my life, and
@@ -350,10 +350,10 @@ Well, I asked our Mr. Witness yesterday whether he had a weapon that would allow
 Would you have shot that thing, sir?
 
 [00:18:25] Witness X:  
-Well, I sure wouldn't want to have shot it. The only way I would have done that is if I, you know, was sure that it was going to harm me. Yeah.
+Well, I sure wouldn't want to have shot it. The only way I would have done that is if I, you know, was sure that it was going to harm me.
 
-[00:18:35] Art Bell:  
-All right, that makes sense.
+[00:18:34] Art Bell:  
+Yeah. All right, that makes sense.
 
 [00:18:36] Witness X:  
 And when I went back in, I have a little handgun, and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
@@ -731,16 +731,22 @@ At 15, 16, 17. So
 At that age, that's exactly where you go. Is where
 
 [00:54:10] Lloyd Pye:  
-They tell. That's exactly where the age you are when you are told not to do something, you're going to do it. So she snuck away as soon as she could, and in a mine tunnel, she said, and we can assume she would know the difference between a mine tunnel and a cave. Well, a mine
+They tell. That's exactly where the age you are when you are told not to do something, you're going to do it. So she snuck away as soon as she could, and in a mine tunnel, she said, and we can assume she would know the difference between a mine tunnel and a cave.
 
-[00:54:25] Art Bell:  
-Tunnel is, you know, it's got supports. It's
+[00:54:24] Art Bell:  
+Well, a mine tunnel is, you know, it's got supports. It's probably got supports. It's-
 
 [00:54:28] Lloyd Pye:  
-Probably got supports. It's just cored out. You know, it's a tube rather than just all over the place like a cave is. Yeah,
+Well, it's just cored out.
 
-[00:54:35] Art Bell:  
-Right.
+[00:54:29] Art Bell:  
+Yeah.
+
+[00:54:29] Lloyd Pye:  
+It's, you know, it's a tube rather than just all over the place like a cave is.
+
+[00:54:34] Art Bell:  
+Yeah. Right.
 
 [00:54:35] Lloyd Pye:  
 She said mine tunnel. We have to assume she knows what she was. She knew what she was talking about. At the rear of that mine tunnel, she said she found a human skeleton lying on its back, you know, facing up, and it was just there. The bones were there, and beside it was she noticed a hand coming up out of the soil beside it, and the hand that was all was wrapped around one of the upper arm bones of the skeleton lying on the ground. Of course, this intrigued her, but it also frightened her.
@@ -947,10 +953,10 @@ Okay.
 Dot com to anybody who doesn't have it, but www.starchildproject, all one word, dot com. Right, and when you go there, anybody that does, click your cursor on any of the photographs, and what you'll get is an immediate full screen blow up. And if you go, if you scroll down to the three skulls that sit above the X-rays, when you see the X-rays, the three skulls that are sitting above the X-rays, click on those, any of those skulls, and you'll get a side by side comparison between the human and the Starchild. And there you can see, I think, the best view of the startling differences between the two.
 
 [01:02:54] Art Bell:  
-All right, you know the website we've got up is `www.lloyd`. Right.
+All right, you know the website we've got up is `www.lloydpye.com`.
 
 [01:03:02] Lloyd Pye:  
-Well, if you then go to my link page, if you click over to links, and the very first link is going to be the starchild link.
+Right. Well, if you- if you then go to my link page, if you click over to links, and the very first link is going to be the starchild link.
 
 [01:03:10] Art Bell:  
 All right.
@@ -1301,10 +1307,22 @@ We're way on a hypothetical ledge.
 We've also got a Dr. Ted Robinson coming on here shortly. Who's he?
 
 [01:25:34] Lloyd Pye:  
-Dr. Ted Robinson is a craniofacial plastic surgeon in Vancouver, British Columbia, who really is one of the few open-minded professionals that I ran into in my nearly a year out on the road with this. He looked at it, and being a craniofacial plastic surgeon, he knows skulls. If anybody does, he felt it was absolutely unlike anything he'd ever heard about or seen for sure. So he did what most of the others did not do. He went to the books in the same way I did, as he will tell you, and he found out that it was true. There was nothing like it, and so he then became a champion of this thing in the Vancouver area, he got us connected with the DNA lab that did the work for us ultimately, and he was agreed. All right,
+Dr. Ted Robinson is a craniofacial plastic surgeon in Vancouver, British Columbia, who really is one of the few open-minded professionals that I ran into in my nearly a year out on the road with this. He looked at it, and being a craniofacial plastic surgeon, he knows skulls. If anybody does, he felt it was absolutely unlike anything he'd ever heard about or seen for sure. So he did what most of the others did not do. He went to the books in the same way I did, as he will tell you, and he found out that it was true. There was nothing like it, and so he then became a champion of this thing in the Vancouver area, he got us connected with the DNA lab that did the work for us ultimately, and he has agreed to-
 
-[01:26:22] Art Bell:  
-Lloyd, hold on. We're coming to a break. All right. What I'm going to do during the break is get Dr. Robinson and Paula Gunn Allen. Right. Would I address her as Doctor as well?
+[01:26:21] Art Bell:  
+All right. All right, Lloyd, hold on. We're coming to a break.
+
+[01:26:24] Lloyd Pye:  
+All right.
+
+[01:26:24] Art Bell:  
+I'm gonna- I'm- what I'm going to do during the break is get Dr. Robinson and Paula Gunn Allen.
+
+[01:26:31] Lloyd Pye:  
+Right.
+
+[01:26:32] Art Bell:  
+Would I address her as Doctor as well?
 
 [01:26:34] Lloyd Pye:  
 I think you would. Yes, she's a professor emeritus from UCLA.
@@ -1595,13 +1613,13 @@ Yeah, I listen to him very closely, and in every way that he could seem to be tr
 Yeah. Well, he has to speak a lot more elliptically than I do. I mean, I can tell you, there's nothing like that in the books, and and we those of us that have studied and really looked for it know that this is something. You know, another hallmark we no one's mentioned yet, but another hallmark of deformity is asymmetry. You get lopsidedness. You don't get this thing is astonishingly symmetrical everywhere you look in it, particularly in the eye sockets. Those who would like to say, well, some kind of cranial pressure pressed those eye sockets down like that.
 
 [01:57:14] Art Bell:  
-Right, but but but it's symmetrical in both sides. Absolutely, perfect.
+Right, but but but it's symmetrical in bo- both sides.
 
-[01:57:17] Lloyd Pye:  
-Not just symmetrical, astonishingly, stunningly symmetrical. Okay,
+[01:57:16] Lloyd Pye:  
+Absolutely. Perfect. Not just symmetrical, astonishingly, stunningly symmetrical.
 
-[01:57:21] Art Bell:  
-Well, you're beginning to get my vote. Let's go now to a different aspect of this, and she's been kindly waiting on the line. Her name is Dr. Paula Gunn Allen, and we are just now getting a link to her website on our website. By the way, it should be up there now. Dr. Allen, welcome to the program.
+[01:57:20] Art Bell:  
+Okay. Well, you're beginning to get my vote. Let's go now to a different aspect of this, and she's been kindly waiting on the line. Her name is Dr. Paula Gunn Allen, and we are just now getting a link to her website on our website. By the way, it should be up there now. Dr. Allen, welcome to the program.
 
 [01:57:42] Paula Gunn Allen:  
 Yeah, hi. It's been fascinating.
@@ -2197,13 +2215,19 @@ Right.
 NIDS is particularly interested in physical evidence. Lloyd, have you approached them, or have they approached you?
 
 [02:39:32] Lloyd Pye:  
-No, I have not approached them. They have not approached me. Again, with the policy that we've tried to keep to of trying to stay away from organizations like that. Why? And well, again, there might be overtone that they are manipulating or would manipulate the data. If they're going to put that much money into it, they may be willing to put more money into it to manipulate the data. And just as a policy, oh, I
+No, I have not approached them. They have not approached me. Again, with the policy that we've tried to keep to of trying to stay away from organizations like that. Why? And well, again, there might be overtone that they are manipulating or would manipulate the data. If they're going to put that much money into it, they may be willing to put more money into it to manipulate the data. And just as a policy-
 
-[02:39:57] Art Bell:  
-I think that's a very unfair allegation. Well, you don't know that to be true at all.
+[02:39:55] Art Bell:  
+Oh, I, I, I think that's a very unfair allegation.
 
-[02:40:00] Lloyd Pye:  
-It may be. I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
+[02:39:58] Lloyd Pye:  
+Well-
+
+[02:39:58] Art Bell:  
+You don't know that to be true at all.
+
+[02:39:59] Lloyd Pye:  
+And it may be. I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
 
 [02:40:11] Art Bell:  
 Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't understand why you would turn up your nose at that.

@@ -692,10 +692,16 @@ You know what? I like that idea better than banning knives. I mean, they want to
 Well, that's what I'm saying. Being that they're in the cabin, and they're secure, something goes wrong, and they have a disturbance in the passenger area that cannot be controlled by usual means. You hit a button. Everybody goes to sleep. They take that aircraft down right now.
 
 [00:47:09] Art Bell:  
-That's an interesting idea, sir. Thank you very much. I wonder what the rest of you think of that idea. Would you consider that to be an unreasonable infringement, potentially, of your rights? If the captain could, you know, push a button and more or less instantly cause everybody to go to sleep, how would you feel about that? If you knew the captain of that airliner had that ability, not a bad thought. I'm going to have to give it some thought. First-time caller line, you're on the air.
+That's an interesting idea, sir. Thank you very much. I wonder what the rest of you think of that idea. Would you consider that to be an unreasonable infringement, potentially, of your rights? If the captain could, you know, push a button and more or less instantly cause everybody to go to sleep, how would you feel about that? If you knew the captain of that airliner had that ability, not a bad thought. I'm going to have to give it some thought. First-time caller line, you're on the air. Hi.
 
-[00:47:45] Caller 15:  
-Hi, Art. Yes, morning. I just want to tell you. First of all, I'm here. I'm at work actually right now, right on the West Side Highway at Houston Street, and you know you're hearing about people standing out there cheering for all the emergency folks going in and going out, and they're still out there. It's pouring rain, and their people are still out there with their signs and clapping and cheering. I know supporting these people, and it's just it's incredible. Through it, you know, through what's blinding, like you were talking about, yeah, and
+[00:47:46] Caller 15:  
+Art.
+
+[00:47:46] Art Bell:  
+Yes.
+
+[00:47:46] Caller 15:  
+Morning. I just want to tell you. First of all, I'm here. I'm at work actually right now, right on the West Side Highway at Houston Street, and you know you're hearing about people standing out there cheering for all the emergency folks going in and going out, and they're still out there. It's pouring rain, and their people are still out there with their signs and clapping and cheering. I know supporting these people, and it's just it's incredible. Through it, you know, through what's blinding, like you were talking about, yeah, and
 
 [00:48:19] Art Bell:  
 Through a devastating day. I mean, it has been for those out there, the workers and the relatives alike. It's been devastating with the reports of oh, we found some survivors, and imagine how the hopes go up, and then the story gets squashed.
@@ -1379,10 +1385,16 @@ And it's a worthwhile concern. Thank you.
 Okay, Art,
 
 [01:32:30] Art Bell:  
-I agree with this man, and the more you think about it, what were the actions of these eight people today? One of whom produced a pilot's ID. Well, as I said a moment ago, it took hitting the Pentagon and the World Trade Center to accomplish getting all the aircraft out of American skies. Then, what did it take to close JFK and LaGuardia, it took a fellow and a few others presenting ID, saying they were pilots when they weren't, and the airports are what? They're closed down now. Other airports are closing. Washington is going to stay closed till further notice, and we're all in a tizzy again. So I guess it doesn't take much, does it? Something about once burned, twice shy, right? East of the Rockies, you're on the air. Hello. Hello.
+I agree with this man, and the more you think about it, what were the actions of these eight people today? One of whom produced a pilot's ID. Well, as I said a moment ago, it took hitting the Pentagon and the World Trade Center to accomplish getting all the aircraft out of American skies. Then, what did it take to close JFK and LaGuardia, it took a fellow and a few others presenting ID, saying they were pilots when they weren't, and the airports are what? They're closed down now. Other airports are closing. Washington is going to stay closed till further notice, and we're all in a tizzy again. So I guess it doesn't take much, does it? Something about once burned, twice shy, right? East of the Rockies, you're on the air.
 
-[01:33:30] Caller 28:  
-Hi. I was trying to get a hold of you yesterday when you were talking about the Nostradamus thing.
+[01:33:28] Caller 28:  
+Hello?
+
+[01:33:29] Art Bell:  
+Hello.
+
+[01:33:29] Caller 28:  
+Oh, hi. I tried to get a hold of you yesterday when you were talking about the Nostradamus thing.
 
 [01:33:35] Art Bell:  
 Yes.
@@ -1601,7 +1613,7 @@ Sure.
 Why do you suppose it is that President Bush has spent so much time on vacation recently? Do you think that's coincidence?
 
 [01:49:58] Art Bell:  
-Yes. I mean, are you convince me otherwise? Why do you think?
+Yes. I mean, are you, are you- Convince me otherwise. Why, why do you think?
 
 [01:50:04] Caller 33:  
 I received a questionnaire sponsored by a major magazine. I guess I probably shouldn't say the name. There's a few awfully leading questions in here. I received this five days before last Tuesday. Let me read a couple up to you real quick.
@@ -1660,11 +1672,23 @@ Very well aware of that.
 [01:53:59] Caller 34 (Johnny):  
 Right. So and in all cases, like you can look through all the history, the worst thing you can do in a terrorist situation is play that same game because it only increases it. Like Bin Laden, I don't know whether.
 
-[01:54:12] Art Bell:  
-Oh, baloney. Well, here's an answer. Look, no, no, no, no, no, no, no. No, hold on. We'll get to your solution in a second.
+[01:54:11] Art Bell:  
+Oh, baloney.
 
-[01:54:18] Caller 34 (Johnny):  
-Okay, great.
+[01:54:12] Caller 34 (Johnny):  
+Well, well, here's an answer.
+
+[01:54:13] Art Bell:  
+Look, look, look, no, no, no, no, no, no, no.
+
+[01:54:13] Caller 34 (Johnny):  
+Here, here's the solution. Do you want- Here's the solution.
+
+[01:54:15] Art Bell:  
+No, hold on. We'll get to your solution in a second.
+
+[01:54:17] Caller 34 (Johnny):  
+Okay. Okay, great.
 
 [01:54:18] Art Bell:  
 The Soviets had a pretty good solution for terrorism.
@@ -1700,10 +1724,16 @@ Right. Right. Well, I guess each situation has its own action, and if you can pi
 Not going to go to war. We're not going to go to war against an innocent.
 
 [01:55:07] Caller 34 (Johnny):  
-No, no, I know. But like, all I'm trying to get at is that there's a segment of society in any country that you could term irrational. Like you could say, "We want to nuke." You know, we've had maybe a couple of them in America, as they do exist in every country in Palestine and Israel. They'll say, "Nuke them all," you know, and but they don't recognize that it's irrational, that it's actually condoning the crime that took place, because just as the terrorist says, he doesn't have his voice heard in America, and America doesn't talk about the foreign policy like it's a hush hush. You can't talk about why you would deprive you know 300,000 children of medicine and food, but give Saddam Hussein billions of dollars for oil like this year, like you'll starve the poorest of the poor. Well, no,
+No, no, I know. But like, all I'm trying to get at is that there's a segment of society in any country that you could term irrational. Like you could say, "We want to nuke." You know, we've had maybe a couple of them in America, as they do exist in every country in Palestine and Israel. They'll say, "Nuke them all," you know, and but they don't recognize that it's irrational, that it's actually condoning the crime that took place, because just as the terrorist says, he doesn't have his voice heard in America, and America doesn't talk about the foreign policy like it's a hush hush. You can't talk about why you would deprive you know 300,000 children of medicine and food, but give Saddam Hussein billions of dollars for oil like this year, like you'll starve the poorest of the poor.
 
-[01:55:48] Art Bell:  
-It's irrational. It doesn't make sense. No, wait a minute. Now, as I recall, the money for the oil was for aid to the children, the women, the children, the people of Iraq. That's ostensibly what the UN set up the sales for. Now, I'm not suggesting that's where it went, but I am suggesting that on our part of the world, the organized world, civilized world, that's what the intent was. We'll be right back. All right, back to the phones we go on the wild card line. You're on the air. Good morning.
+[01:55:47] Art Bell:  
+Well, now-
+
+[01:55:48] Caller 34 (Johnny):  
+It's irrational. It doesn't make sense.
+
+[01:55:49] Art Bell:  
+Now, now wait a minute. Now, as I recall, the money for the oil was for aid to the children, the women, the children, the people of Iraq. That's ostensibly what the UN set up the sales for. Now, I'm not suggesting that's where it went, but I am suggesting that on our part of the world, the organized world, civilized world, that's what the intent was. We'll be right back. All right, back to the phones we go on the wild card line. You're on the air. Good morning.
 
 [01:56:30] Caller 35:  
 Hi.

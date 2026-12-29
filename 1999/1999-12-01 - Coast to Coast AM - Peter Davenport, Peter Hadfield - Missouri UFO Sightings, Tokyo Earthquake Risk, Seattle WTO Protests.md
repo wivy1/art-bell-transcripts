@@ -856,8 +856,11 @@ They've got three different types. They've got hiragana and katakana, which is t
 [01:27:41] Art Bell:  
 That's right. That's right. I remember I learned out of necessity because I would have starved to death and had a burst bladder had I not begun to learn. All right, I want to put you on the line with a couple of people from this country.
 
+[01:27:54] Peter Hadfield:  
+Right.
+
 [01:27:54] Art Bell:  
-Right. So let's try it. Bear in mind, folks, there is a delay between here and Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
+So let's try it. Bearing in mind, folks, there is a delay between here and Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
 
 [01:28:07] Caller 1 (Tim):  
 Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earthquakes. I've been listening to Art Bell for four years, and got turned on to all the links on earthquake sites, and I've been monitoring them closely the last four years, and just amazed at the frequency of activity that's been going on in the last, well, maybe three, four months, and especially Japan, that region, that's just like it's filling the charts with all these small ones and the occasional larger one. You were talking earlier, Peter, about subduction and subversion zones.
@@ -896,10 +899,16 @@ I guess I mean you know there is a rule of thumb in the media about you know wha
 So we, despite pleadings of some organisations, we really don't think globally, do we?
 
 [01:33:16] Peter Hadfield:  
-That's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we live in a you know a market oriented society, and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point.
+That's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we live in a you know a market oriented society, and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point, actually, Art.
 
 [01:33:36] Art Bell:  
-Actually, hold hold the point where the bottom we are. We'll be right back. I'm Art Bell.
+All right, hold, hold, hold, hold the point. We're at the bottom of the hour.
+
+[01:33:38] Peter Hadfield:  
+Okay.
+
+[01:33:39] Art Bell:  
+We'll be right back. I'm Art Bell.
 
 [01:34:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -996,8 +1005,11 @@ Yeah, that's right. But they don't really directly trigger each other. And yet, 
 [01:45:43] Peter Hadfield:  
 Let me put put a few minds at rest on this. There is a certain linkage now. One of the interesting things, if you look at the Turkish earthquakes, for example, they have noted the way that the earthquakes have been travelling westwards along this particular fault, and you can see, you know, that they are closely linked. And the same thing happens here in Japan, where we have the east coast. One earthquake, which basically shifts a part of the earth crust, earth crust forward, will then put stress on the next fault zone, and then that will break, and then that will put stress on the next one. We're talking a period of years here, perhaps, as one earthquake triggers another. And of course, as I mentioned earlier, the possibility that a major earthquake in Suruga Bay could then trigger earthquakes beneath Tokyo. Now this is a well-established theory. This is not just people whistling in the wind. They've made correlations between this. Now the problem is where you get so far away as Japan and California are, that relationship gets so diluted that it really doesn't work. There is a ring of fire, basically because we have one very large crust called the Pacific Ocean crust, which is taking up most of the Pacific Ocean plate. Sorry, Pacific Ocean area. And yeah, you know, parts of northeast Japan are on this boundary just as California is. But I have to say that because they're so far apart, there isn't the same sort of stress effect as you get when you've got neighbouring fault zones.
 
+[01:47:19] Art Bell:  
+Well, I've got a...
+
 [01:47:20] Peter Hadfield:  
-It's a good question, but there is no linkage.
+It's a good question, but, but there is no linkage.
 
 [01:47:22] Art Bell:  
 I have a very good friend. Let's see if you subscribe to this. I have a good friend in Fortuna, California, and of course everybody has various ways of trying to predict when an earthquake is going to occur. But he begins to get really worried when he doesn't have small earthquakes. The Fortuna area is subject to a lot of small quakes that occur offshore, and if a long period of time goes by without small quakes, he gets worried about a big one. Is there some reason to believe that's a good way to think?
@@ -1779,10 +1791,7 @@ Yep, on a cell phone.
 Yes, sir. Hope it's okay.
 
 [02:51:32] Art Bell:  
-Well, it's a semi.
-
-[02:51:34] Art Bell:  
-Okay, go ahead.
+Uh, that, well, it's, it's semi-okay. Go ahead.
 
 [02:51:37] Caller 15 (Ken):  
 Okay, is this Art?

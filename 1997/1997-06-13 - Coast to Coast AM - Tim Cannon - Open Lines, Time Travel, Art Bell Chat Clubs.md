@@ -504,22 +504,22 @@ Yes.
 The gateway was over Phoenix. That's what's supposed to be the bad aliens were supposed to come in here. So, put it this way: the aliens think like we do. They're people, they have a collective consciousness. They made a statement. That's my scenario. My opinion.
 
 [00:32:45] Art Bell:  
-Why do you think? Why now? Now, why do you wait? Wait a minute. Wait a minute. Why do you think they chose your town, Phoenix?
+Why do you think? Why now? Now, why do you wait? Wait a minute. Wait a minute. Why do you think they chose your town?
 
-[00:32:53] Caller 3 (Fritz):  
-Because again, the four-hour miniseries were filmed here in Phoenix for many months, and it was a four-hour series between Sunday and Monday, and the invasion took place over Phoenix. So they decided, well, look, Earthlings, we come in peace. We mean you no harm. He will make a just a statement. Hello there, and they just showed up.
+[00:32:52] Caller 3 (Fritz):  
+Phoenix. Because again, the four-hour miniseries were filmed here in Phoenix for many months, and it was a four-hour series between Sunday and Monday, and the invasion took place over Phoenix. So they decided, well, look, Earthlings, we come in peace. We mean you no harm. He will make a just a statement. Hello there, and they just showed up.
 
 [00:33:12] Art Bell:  
 So you think it was an absolutely valid sighting?
 
 [00:33:15] Caller 3 (Fritz):  
-Absolutely.
+Absolutely. There's no question.
 
-[00:33:16] Art Bell:  
-All right. Have you been following? Your city council member there that I
+[00:33:17] Art Bell:  
+All right. Have you been following your city council member there that I
 
 [00:33:22] Caller 3 (Fritz):  
-Yes, yes,
+Yes, yes, of course.
 
 [00:33:22] Art Bell:  
 I interviewed. How's she? How's she doing, Fritz?
@@ -864,7 +864,13 @@ Right.
 And that's what those are. And if you look at there, it's perfectly evenly spaced.
 
 [01:03:12] Caller 8:  
-Right. It shows work before or after that circle was formed. Right. Okay. Last about the McVeigh verdict, I hear people arguing for capital punishment, and I see the only standard which will support it is is not about whether it's a deterrent or for revenge or maybe justice, but it's just that it totally eliminates a further threat on behalf of the individual who has done the killing. They have a zero. Ted Bundy has a 0% chance of killing again, whereas if we incarcerate them, maybe get a chance at parole later. There's it's not at 0%.
+Right. It shows work before or after that circle was formed.
+
+[01:03:14] Art Bell:  
+That's right. Right.
+
+[01:03:16] Caller 8:  
+Okay. Last about the McVeigh verdict, I hear people arguing for capital punishment, and I see the only standard which will support it is is not about whether it's a deterrent or for revenge or maybe justice, but it's just that it totally eliminates a further threat on behalf of the individual who has done the killing. They have a zero. Ted Bundy has a 0% chance of killing again, whereas if we incarcerate them, maybe get a chance at parole later. There's it's not at 0%.
 
 [01:03:45] Art Bell:  
 Ah, you're exactly right. I appreciate that sentiment, but I think that whether you want to call it revenge, or justice, or karma, or give the explanation you just gave, they all, in my mind, support the death penalty. And as I heard it, I too did not blink nor wince. I thought, Yeah, of course. What else? What else? 168 people died. This guy killed them. Now, what else? So I was not surprised by the verdict. I would have been very surprised had it been anything else. Frankly. East of the Rockies, you're on the air. Good morning.
@@ -2594,7 +2600,13 @@ Well, that too. But I mean,
 I mean, I've speculated for some time about the Canadian invasion.
 
 [02:21:14] Caller 26:  
-Right. I will see. That's why I wanted to tell you about this because I know you have some kind of a kinness to the Canadians. Something yes. So I don't know. You know, I mean, I just found it very odd. If I was a Canadian myself, I personally would probably be offended.
+Right. I- well, see, that's why I wanted to tell you about this because I know you have some kind of a kinness to the Canadians.
+
+[02:21:21] Art Bell:  
+Something, yes.
+
+[02:21:22] Caller 26:  
+So I don't know. You know, I mean, I just found it very odd. If I was a Canadian myself, I personally would probably be offended.
 
 [02:21:28] Art Bell:  
 I'm offended, and I'm not even a Canadian.
@@ -2852,7 +2864,7 @@ And in the month of June here in Denver, we have E. Alan Meece, the author, who'
 Oh my, Tim! Do they have meeting places and dates for Las Vegas and L.A.?
 
 [02:35:20] Tim Cannon:  
-Las Vegas, yes, it's up on our website. Again, you can call our 800 number. Let me explain what happens when you call the 800 hundred number, you'll get the—
+Las Vegas, yes, it's up on our website. Again, you can call our 800 number. Let me explain what happens when you call the 800 number, you'll get the—
 
 [02:35:28] Art Bell:  
 Well, I can tell you one thing that'll happen: you're going to get charged a lot of money.

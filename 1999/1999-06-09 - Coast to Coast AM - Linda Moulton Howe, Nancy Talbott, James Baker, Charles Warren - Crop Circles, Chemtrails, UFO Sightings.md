@@ -1465,7 +1465,7 @@ I have a couple of comments. The first is in regard to contrails. Linda mentione
 Oh, you're talking about HAARP.
 
 [01:49:07] Caller 10:  
-HAARP,
+HAARP, yeah.
 
 [01:49:07] Art Bell:  
 Yes, HAARP. In other words, could any of these contrails - There has been some pretty interesting speculation, Linda, that this polymer, whatever it is, could be released in the atmosphere in conjunction with a test of something that would modify the weather. In other words, a reflective, excuse me, reflective element or absorbing element in the atmosphere that would work in conjunction with high levels of low-frequency radiation.

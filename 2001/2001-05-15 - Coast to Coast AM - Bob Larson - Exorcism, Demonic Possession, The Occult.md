@@ -1061,10 +1061,16 @@ Well, it is a recognizable disorder, generally referred to as DID or dissociativ
 You know, Reverend, something I've always wondered about: our mental hospitals across America are full of people, and I've always wondered what percentage really shouldn't be there. What percentage of the people in the mental institutions across America are actually possessed?
 
 [01:28:54] Bob Larson:  
-It's hard to know, but I often run into demons of insanity, and they will-I mean, it's kind of almost amusing because the demons themselves are almost insane. Their function has so overtaken them, they're loony. But in their lucidity, they will say, "You know, I'm about to drive this person crazy. I'm going to send her to a mental institution. Then I'll get her in there, and nobody will ever be able to help her again. They'll just laugh. It is. I'm going to drive them crazy." That's the way it works. A lot of them never get out.
+It's hard to know, but I often run into demons of insanity, and they will-I mean, it's kind of almost amusing because the demons themselves are almost insane. Their function has so overtaken them, they're loony. But in their lucidity, they will say, "You know, I'm about to drive this person crazy. I'm going to send her to a mental institution. Then I'll get her in there, and nobody will ever be able to help her again."
 
-[01:29:24] Art Bell:  
-You mentioned Mary earlier. Now, we're up to Mary. Tell me about Mary, Flagstaff.
+[01:29:18] Art Bell:  
+That's the way-
+
+[01:29:18] Bob Larson:  
+They'll just laugh. It is. "Ha ha ha, I'm going to drive them crazy."
+
+[01:29:20] Art Bell:  
+That's the way- that's the way it works. A lot of them never get out. You mentioned Mary earlier. Now, we're up to Mary. Tell me about Mary, Flagstaff.
 
 [01:29:33] Bob Larson:  
 This took place in Flagstaff, Arizona, in a conference. Mary was just seated in the audience and suddenly began to hideously scream. We brought her to the front, worked with her at length, and this demon eventually spoke German and said that her ancestors-I'm trying to remember-are Irish or Italian. I can't remember which. Had actually gone to Germany during a time of famine to get food, and sold their souls to someone called Herman the German. And Herman the German was into black magic, and for exchange for their souls, gave them food. Nice sweet lady, and but boy, this thing was hideous.
@@ -2243,7 +2249,13 @@ The water was clear.
 So just
 
 [02:40:11] Art Bell:  
-Ah, you're right. That does it for me. I wouldn't like that at all. No. Maybe you would like to email me again.
+Ah, you're right. That does it for me. I wouldn't like that at all.
+
+[02:40:15] Caller 15:  
+No.
+
+[02:40:17] Art Bell:  
+Maybe you would like to email me again.
 
 [02:40:20] Caller 15:  
 Okay.

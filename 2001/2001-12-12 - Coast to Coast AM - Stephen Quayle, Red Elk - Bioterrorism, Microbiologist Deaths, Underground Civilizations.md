@@ -155,7 +155,7 @@ Oh my God.
 HIV, and influenza. Now remember the great Spanish flu epidemic of 1918. We had some of our people from Fort Detrick and the military go and dig up some cadavers and recultivate the Spanish flu. 20 million people died. So do you see when it's when I see everybody who's linked to Ebola being basically wasted?
 
 [00:14:38] Art Bell:  
-Now one could imagine a scenario where the terrorist had wheeled around a lot of money, and then let's just imagine for a second they finally got what they wanted from these guys. As just a scenario, of course, what would they do with these guys prior to using this almost doomsday concoction that we're imagining here? Well, they probably would murder these guys because otherwise the trail would go back to them, right?
+Now one could imagine a scenario where the terrorist had wielded around a lot of money, and then let's just imagine for a second they finally got what they wanted from these guys. As just a scenario, of course, what would they do with these guys prior to using this almost doomsday concoction that we're imagining here? Well, they probably would murder these guys because otherwise the trail would go back to them, right?
 
 [00:15:08] Stephen Quayle:  
 That's one. That's one scenario. Another scenario is these are probably some of the only guys in the world that could come up with any kind of vaccination or antidote. At this point, there is nothing for Ebola.
@@ -809,7 +809,13 @@ In June I will be 60.
 I am told, my friend, that I am an elder to the elders, a grandfather to the grandfathers. I don't know. It. Do I consider myself an elder? I consider myself, in truth, a dingbat.
 
 [00:57:31] Art Bell:  
-A dingbat. Yes. Why have you chosen to come on the air? And of course we haven't covered it all yet. But describe what the real inside Earth is. Why have you decided to come on the air and do this?
+A dingbat, huh?
+
+[00:57:33] Red Elk:  
+Yes.
+
+[00:57:34] Art Bell:  
+Why have you chosen to come on the air? And of course we haven't covered it all yet. But describe what the real inside Earth is. Why have you decided to come on the air and do this?
 
 [00:57:43] Red Elk:  
 Well, I was listening to this gentleman that has the cave find in Illinois.
@@ -2267,7 +2273,13 @@ Oh yeah yeah it's a, but you got to be careful on it from Rod Skenandore. Please
 You do have, however, this man's ear, don't you? You can speak to him.
 
 [02:24:58] Red Elk:  
-Well, matter of fact, I have seven people, including this gentleman, at this moment listening to this show, and praying that I don't put my foot deeply and have the black side come after me.
+Well, matter of fact, I have seven people, including this gentleman, at this moment listening to this show, and praying that I don't put my foot
+
+[02:25:09] Art Bell:  
+In, in your-
+
+[02:25:09] Red Elk:  
+deeply and have the black side come after me.
 
 [02:25:12] Art Bell:  
 Well, I can see that you might have already done that, but I.
@@ -2366,7 +2378,25 @@ One of the proud nations.
 Well, you know, yes, we very we are, and we're a tattered nation. I was listening to you talking about the caves and such, and of course the Cherokee are called the people of the cave. That's the loose translation. The Choctaw gave us our names because we fell from the Iroquois. We really don't know. The Cherokee really have no true origination. There's no known where they came from originally. But I was, are you a holy man or a medicine man of the Blackfoot?
 
 [02:28:54] Red Elk:  
-First off, I'm Blackfeet, French, Shoshone, and Irish. Okay. Right, I look white, and it's kind of cool. It took me, oh gosh, fifty-six and a half years to get used to the fact that I don't look Indian because I am Indian, you know. But and anyway, we yeah I lost my train of thought.
+First off, I'm Blackfeet,
+
+[02:28:56] Caller 5:  
+Blackfeet.
+
+[02:28:56] Red Elk:  
+and French,
+
+[02:28:58] Caller 5:  
+Uh-huh.
+
+[02:28:58] Red Elk:  
+Shoshone, and Irish.
+
+[02:29:00] Caller 5:  
+Okay.
+
+[02:29:01] Red Elk:  
+All right, I look, I look white, and it's kind of cool. It took me, oh gosh, fifty-six and a half years to get used to the fact that I don't look Indian because I am Indian, you know. But and anyway, we yeah I lost my train of thought.
 
 [02:29:19] Art Bell:  
 Well, you had a question, man.

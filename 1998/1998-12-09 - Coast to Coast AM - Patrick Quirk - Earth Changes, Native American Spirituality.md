@@ -1434,7 +1434,7 @@ Well, first of all, you don't move it out of the way. You embrace it, and you ca
 Yeah, I'm sure that's true.
 
 [01:39:18] Patrick Quirk:  
-So embrace it first. Accept the fact that it does exist, that it did happen, and once you do that, you'll be able to calm the waters down enough to see the shoreline. I don't believe this person is as far away from you finding them as you think. However, as long as we have rage or anger, we just can't see. We can't see the front of our nose, even the buckets under our nose. And you know, so many times we have things in life that bother us. And I know a lot of the industrial psychologists. The modality of trend for psychoanalysis has always been wrestle with it. Let's confront that direct confrontation. I really believe it's better to embrace something than to directly confront it. Embrace it, understand it, accept the fact that it is there, it did happen, and then all of a sudden, the anger, the rage dissipates, and you can see a proactive direction to take. But so many times in the history of the human beings in this world, nothing has ever been settled by killing, by hurting, by doing something at another's expense. You know, even the tyrants of the world.
+So embrace it first. Accept the fact that it does exist, that it did happen, and once you do that, you'll be able to calm the waters down enough to see the shoreline. I don't believe this person is as far away from you finding them as you think. However, as long as we have rage or anger, we just can't see. We can't see the front of our nose, even the buckets under our nose. And you know, so many times we have things in life that bother us. And I know a lot of the industrial psychologists. The modality of trend for psychoanalysis has always been wrestle with it. Let's confront that. Direct confrontation, I really believe it's better to embrace something than to directly confront it. Embrace it, understand it, accept the fact that it is there, it did happen, and then all of a sudden, the anger, the rage dissipates, and you can see a proactive direction to take. But so many times in the history of the human beings in this world, nothing has ever been settled by killing, by hurting, by doing something at another's expense. You know, even the tyrants of the world.
 
 [01:40:40] Art Bell:  
 Intellectually, I understand precisely what you're saying.
@@ -2373,7 +2373,7 @@ Okay. All right. Well, that's a Bible thump for you there, and
 I couldn't hardly make him out.
 
 [02:39:57] Art Bell:  
-Couldn't hear him. All right, well, Lord help us all. Wildcard line, you're on the air with Speaking Wind. Hello.
+You couldn't hear him. All right, well, Lord help us all. Wildcard line, you're on the air with Speaking Wind. Hello.
 
 [02:40:04] Caller 21 (Bart):  
 Hello, Art. This is Bart in Arvada, Colorado.

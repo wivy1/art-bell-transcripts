@@ -838,6 +838,9 @@ All right. I have a question for Kevin.
 [01:14:11] Art Bell:  
 Yes.
 
+[01:14:11] Kevin Ryerson:  
+Yes?
+
 [01:14:12] Caller 4:  
 Now, Kevin, have you ever heard of a guy named Tim LaHaye?
 
@@ -869,7 +872,13 @@ What a cosmic joke it would be if everything was nothing more than analogous to 
 You know, Jung talks about that we're competing for new archetypes. You know, I'm rooting for Star Wars, but if Gilligan's Island is in equal competition, you know, every myth needs a court jester.
 
 [01:16:29] Art Bell:  
-That's exactly right. All right, Kev, you're good on time? You sound like you're very awake. Are you? Are you?
+That's exactly right. All right, Kev, you're good on time? You sound like you're very awake. Are you?
+
+[01:16:36] Kevin Ryerson:  
+Yeah.
+
+[01:16:37] Art Bell:  
+Are you?
 
 [01:16:38] Kevin Ryerson:  
 Yeah, fine.
@@ -1751,19 +1760,19 @@ It's what in Buddhism they refer to as finding the diamond in the mud.
 All right, ma'am.
 
 [02:13:45] Caller 13:  
-Yes, and I think-
+Yes, and I thank you very much.
 
 [02:13:46] Art Bell:  
-We can't go for 37.
+We can't go for 37, but-
 
 [02:13:47] Caller 13:  
 I know that.
 
 [02:13:49] Art Bell:  
-Thank you.
+Thank you, and take care.
 
 [02:13:49] Caller 13:  
-And thank you for having Kevin.
+Thank you for having Kevin.
 
 [02:13:51] Art Bell:  
 You bet. For me, Kevin, it's radio. Instinctively, intuitively, I've always known that. One time I actually tried to run away from it, and I was miserable. Oh, I was miserable. And so I finally one day had my own little aha. Now I know why I'm miserable, and I came back, and everything's been all right since.
@@ -1846,8 +1855,20 @@ Another quick one: Peter Hurkos. Did you know him?
 [02:18:15] Kevin Ryerson:  
 Peter, I'm sorry?
 
+[02:18:17] Caller 14:  
+Hurkos.
+
+[02:18:18] Kevin Ryerson:  
+Yeah.
+
 [02:18:18] Caller 14:  
-Hurkos. Yeah, Peter Hurkos. Did you know him?
+Peter Hurkos.
+
+[02:18:19] Kevin Ryerson:  
+Mm-hmm.
+
+[02:18:19] Caller 14:  
+Did you know him?
 
 [02:18:21] Kevin Ryerson:  
 I know the name.
@@ -2015,10 +2036,16 @@ All right, and Cayce mentioned too that if America does not wake up and become m
 I think so. My private joke to you would be is that with China supposedly raiding all of our scientific secrets and everything, they appear to want what we have to move westward, being that China's the you know the first thing we sort of get when we get there. But on a slightly more serious note, I would have to say that I'm hoping that 45 million cultural creatives-that is, citizens here in the U.S. who are beginning to wake up-that if we, one of the most materialistic of societies, have the ability of creating the ability to destroy civilization, perhaps it's as Barbara Marx Hubbard said: we have an equal capacity to create an entire new civilization.
 
 [02:31:10] Caller 16 (Karen):  
-Oh, that's wonderful, Art. Thank you for your forum. Thank you.
+Oh, that's wonderful.
+
+[02:31:11] Art Bell:  
+Mm-hmm.
+
+[02:31:11] Caller 16 (Karen):  
+Art, thank you for your forum. Thank you. Thank you.
 
 [02:31:14] Art Bell:  
-You bet. Thank you, and good night. Have you been to China?
+You bet. Thank you, and good night. Have you been to China, Kevin?
 
 [02:31:18] Kevin Ryerson:  
 Myself?

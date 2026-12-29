@@ -1069,16 +1069,16 @@ Wow, so you're taking applications for personal training?
 Yes, for professionals in the hard sciences and medical sciences only.
 
 [01:22:49] Art Bell:  
-All right. Let's talk a little bit about medicine then. I have a very good friend, or we have a mutual friend, I guess would be a better way to put it, John Alexander, who works for NIGS for Bob Bigelow.
+All right. Let's talk a little bit about medicine then. I have a very good friend, or we have a mutual friend, I guess would be a better way to put it, John Alexander, who works for NIDS for Bob Bigelow.
 
 [01:23:02] Edward A. Dames:  
-Colonel Alexander.
+Mm-hmm. Colonel Alexander.
 
 [01:23:03] Art Bell:  
-Colonel Alexander.
+Colonel Alexander, that's right.
 
 [01:23:04] Edward A. Dames:  
-I go back to about 1980.
+And I go back to about 1980.
 
 [01:23:06] Art Bell:  
 He's a he's the real McCoy, no question about that. I know his background, and he's as real as it gets. His first wife experienced a miraculous recovery from cancer after you remote viewed her problem. What happened?
@@ -1467,7 +1467,7 @@ Well, this is a real bugbear in terms of a search term because you need a unique
 Yes.
 
 [01:49:33] Edward A. Dames:  
-But there's so much in history that surrounds the ark, and indeed, there are urzaq's arcs that have been built by people and placed in various places, and there are arcs that are mock-ups. So you have to really be careful.
+But there's so much in history that surrounds the ark, and indeed, there are ersatz arks that have been built by people and placed in various places, and there are arks that are mock-ups. So you have to really be careful.
 
 [01:49:47] Art Bell:  
 So all of that would be confusing for you.
@@ -1481,16 +1481,22 @@ I used that passage, knowing that the Ark has in it, the original Ark has the br
 Yes.
 
 [01:50:40] Edward A. Dames:  
-The broken tablet, the original ones, Aaron's rod and Samana at least were said to be in the original Ark. So what I did to make sure I had target lock on, or to be relatively sure, I used the tablets of the testimony, Moses' tablets, as a lock on. So if I find those broken tablets, I know I've got the ark. That's my premise. So I'm working that right now, and it does look like it's not discovered.
+The broken tablet, the original ones, Aaron's rod and some manna at least were said to be in the original Ark. So what I did to make sure I had target lock on, or to be relatively sure, I used the tablets of the testimony, Moses' tablets, as a lock on. So if I find those broken tablets, I know I've got the ark. That's my premise. So I'm working that right now, and it does look like it's not discovered.
 
 [01:51:11] Art Bell:  
 Let's say you find it, Ed.
 
 [01:51:14] Edward A. Dames:  
-Locate
+Locate it.
 
 [01:51:15] Art Bell:  
-It. Locate it. What would you do with that information?
+Locate it.
+
+[01:51:16] Edward A. Dames:  
+Mm-hmm.
+
+[01:51:17] Art Bell:  
+What would you do with that information?
 
 [01:51:19] Edward A. Dames:  
 The same thing I said in the last program. I put as our PSI TECH Millennial Project, actually as my swan song, since I'm leaving PSI TECH. I'm going to put a big red X right on the location of the ark.
