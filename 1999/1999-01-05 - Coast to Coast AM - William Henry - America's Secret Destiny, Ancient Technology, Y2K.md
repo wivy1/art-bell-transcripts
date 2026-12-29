@@ -399,7 +399,7 @@ Well, I've never heard that theory till she expressed it, and that she thinks it
 You mean it's bug talk?
 
 [00:33:09] Caller 5:  
-Bug talk. You got it. It's bug talking.
+Bug talk. You got it.
 
 [00:33:11] Art Bell:  
 Bug talk.

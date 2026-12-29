@@ -1955,7 +1955,7 @@ Well, as you can see, there's no particular pattern to what I do.
 There is the one that you may not even be aware that you're imposing just by virtue of the qualities that you have that I was talking about.
 
 [03:13:59] Art Bell:  
-Well, that might be true.
+No, that might be true.
 
 [03:14:00] Caller 20 (Bill):  
 That doesn't. I can't expect that to have any meaning from a stranger's voice on the phone. You know what I'm saying?
