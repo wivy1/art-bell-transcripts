@@ -300,7 +300,13 @@ Well, you know, John Mack has spoken out at Harvard, and you know what happened 
 Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend and close colleague, and I, you know, I was at Princeton before I started to come out of the closet in these matters. Fortunately, so I didn't have to suffer the heat that John Mack has had to suffer. But the positive thing, of course, about staying is is that he can have a great deal of influence on further directions of research, and his research is very valuable and important.
 
 [00:25:39] Art Bell:  
-All right, now I'm going to get into a very sensitive area with regard to remote viewing. I had Major Dames on the other night and interviewed him. I'm sure you're familiar with the name. Oh yes, SciTech. Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
+All right, now I'm going to get into a very sensitive area with regard to remote viewing. I had Major Dames on the other night and interviewed him. I'm sure you're familiar with the name.
+
+[00:25:50] Dr. Brian O'Leary:  
+Oh yes, SciTech.
+
+[00:25:52] Art Bell:  
+Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
 
 [00:26:11] Dr. Brian O'Leary:  
 I don't know about the SciTech work. To be honest with you, I haven't researched that. And no, not
@@ -612,7 +618,13 @@ In Wichita, yes, Bob.
 When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I'm fairly well versed in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. Do you know?
 
 [01:03:35] Dr. Brian O'Leary:  
-Well, you know, part of that is, I guess, the problem of science and translating the concepts of science to the general public. Yes. I do everything I can, and I know you do too, Art, to interpret scientific information so it's understandable to the layperson.
+Well, you know, part of that is, I guess, the problem of science and translating the concepts of science to the general public.
+
+[01:03:42] Art Bell:  
+Yes.
+
+[01:03:42] Dr. Brian O'Leary:  
+I do everything I can, and I know you do too, Art, to interpret scientific information so it's understandable to the layperson.
 
 [01:03:50] Art Bell:  
 Well, all right, but I utterly like you, Doctor. I asked you earlier to give us an explanation of how this works, and you did to some degree, but I didn't quite understand still how we get around the second law of thermodynamics.
@@ -972,7 +984,13 @@ Very good question.
 Will they be encumbered?
 
 [01:27:48] Dr. Brian O'Leary:  
-Protected by the patent system, but unfortunately, the patent system has been very biased against these kinds of developments in this country. So it's been extremely difficult to successfully consummate a patent in this field in this country and not run the risk of either having your device confiscated by the Department of Defense, such as what happened with Adam Trombley, or to have your the patent law make it such that a big boy could buy you out, make a minor modification, and then run with the money. Sure. That's part of what's happening here. Is that there's a lot of greed and competitiveness, and that's bottling up the system. It's like there's a big log jam here in bringing forward free energy, whereas Japan is moving right ahead with it.
+Protected by the patent system, but unfortunately, the patent system has been very biased against these kinds of developments in this country. So it's been extremely difficult to successfully consummate a patent in this field in this country and not run the risk of either having your device confiscated by the Department of Defense, such as what happened with Adam Trombley, or to have your the patent law make it such that a big boy could buy you out, make a minor modification, and then run with the money.
+
+[01:28:21] Art Bell:  
+Sure.
+
+[01:28:21] Dr. Brian O'Leary:  
+That's part of what's happening here. Is that there's a lot of greed and competitiveness, and that's bottling up the system. It's like there's a big log jam here in bringing forward free energy, whereas Japan is moving right ahead with it.
 
 [01:28:33] Art Bell:  
 You know, that's a good and bad answer. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
@@ -1029,10 +1047,28 @@ I'm calling from Minneapolis. Okay. I talked to you a couple weeks back when we 
 Yes.
 
 [01:31:16] Caller 11:  
-The reason I'm calling is because I heard something disturbing from a friend of mine today. He has a close connection to someone who's part of the group that just got laid off from the Area 51. Yes. Location down there. Yes. And what he told me is that this person was so disturbed at what was going on and being laid off and everything that they shared some bits of information with him. And what he told me was that they were not doing anything involving UFOs or with aliens. That they had no aliens down there. And what is going on there is for the last 20 years they've been genetically altering human beings. That's an interesting
+The reason I'm calling is because I heard something disturbing from a friend of mine today. He has a close connection to someone who's part of the group that just got laid off from the Area 51
+
+[01:31:30] Art Bell:  
+Yes.
+
+[01:31:31] Caller 11:  
+location down there.
+
+[01:31:32] Art Bell:  
+Yes.
+
+[01:31:32] Caller 11:  
+And what he told me is that this person was so disturbed at what was going on and being laid off and everything that they shared some bits of information with him. And what he told me was that they were not doing anything involving UFOs or with aliens. That they had no aliens down there. And what is going on there is for the last 20 years they've been genetically altering human beings.
 
 [01:32:01] Art Bell:  
-Pilot. Okay, hold on a moment, sir. That is an interesting point. This whole business about genetics. I assume, Dr. O'Leary, that you have seen the purported alien autopsy.
+That's an interesting-
+
+[01:32:02] Caller 11:  
+I.e., pilots.
+
+[01:32:03] Art Bell:  
+Okay, hold on a moment, sir. That is an interesting point. This whole business about genetics. I assume, Dr. O'Leary, that you have seen the purported alien autopsy.
 
 [01:32:14] Caller 11:  
 Yes. Yes, I And

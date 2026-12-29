@@ -872,10 +872,10 @@ You know, really, it doesn't matter. You can pick up ghost activity at any time.
 I see.
 
 [00:59:32] Brendan Cook:  
-There's very few people out in a cemetery or wherever we happen to be investigating. I don't want to give the impression that we just investigate cemeteries.
+There's very few people out in a cemetery or wherever we happen to be investigating. I don't want to give the impression that we just investigate cemeteries. But wherever we're in-
 
 [00:59:39] Art Bell:  
-No, they're a favorite.
+No, but they're a favorite.
 
 [00:59:42] Brendan Cook:  
 Well, they just because they're so easy and they're kind of a place for us to relax.
@@ -2294,10 +2294,10 @@ Yeah.
 The question mark. But we weren't sure of what it said.
 
 [02:16:51] Caller 9 (Karen):  
-Right. "My name is Jack."
+Right. "My name is Jack O."
 
 [02:16:53] Art Bell:  
-All right, everybody, listening. It does kind of sound like that, doesn't it?
+All right, everybody, everybody, shh, listen. It does kind of sound like that, doesn't it?
 
 [02:17:02] Brendan Cook:  
 I couldn't hear that.

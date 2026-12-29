@@ -2280,7 +2280,13 @@ Right. Well, I'll fax you, you know, my number and stuff, and maybe you'll be wi
 Tell me something. Have you talked to Linda and tried to talk her out of this?
 
 [01:51:54] Caller 21:  
-I have not. You know, she's a hard lady to get. They're serious about this, Art. They're very serious. I know. I, I, I can tell you something. I sympathize with their point of view, but it's almost like the government wants us to do this. It's almost like we're playing into their hands.
+I have not. You know, she's a hard lady to get. They're serious about this, Art. They're very serious.
+
+[01:52:00] Art Bell:  
+I know.
+
+[01:52:00] Caller 21:  
+I, I, I can tell you something. I sympathize with their point of view, but it's almost like the government wants us to do this. It's almost like we're playing into their hands.
 
 [01:52:11] Art Bell:  
 Well, I don't know. If I, I've tried to put my position, myself in the position of the government, and if they were to move against Linda right now, for example, they would only succeed in martyring her.
@@ -3307,7 +3313,13 @@ Let me say something about Jacqueline Kennedy, if I may.
 Yes, you may.
 
 [02:40:04] Caller 39 (Stan):  
-You know, this was a woman that she had. She carried herself with dignity. Yes. She had an elegance about her.
+You know, this was a woman that she had. She carried herself with dignity.
+
+[02:40:09] Art Bell:  
+Yes.
+
+[02:40:09] Caller 39 (Stan):  
+She had an elegance about her.
 
 [02:40:11] Art Bell:  
 Yes.

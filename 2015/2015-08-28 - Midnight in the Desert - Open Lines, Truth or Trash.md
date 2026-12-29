@@ -759,7 +759,7 @@ So I get ready to smoke my pipe. I keep all my pipe stuff in a little box. I ope
 No, I know I've done it myself.
 
 [00:33:13] Caller 16 (Jereen):  
-I take everything out of the room. There's literally furniture. There are lamps, everything. There's nothing in the room. I'm now I'm standing in the other room. My roommate never got out of his chair. He was watching a ball game.
+I take everything out of the room. There's literally furniture. There are lamps, everything. There's nothing in the room. I'm now I'm standing in the other room. My roommate never got out of his chair. He was watching a ball game. He's a sports nut.
 
 [00:33:24] Art Bell:  
 Probably thought you lost your mind.

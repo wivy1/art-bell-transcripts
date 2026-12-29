@@ -113,7 +113,19 @@ Mm-hmm. And I said, look, Zahi, look at this and tell me when and what period it
 I'm surprised Zahi didn't do his usual. You know, it's illegal to take things like this out of Egypt speech.
 
 [00:07:30] Dannion Brinkley:  
-That was how I hooked him. Somebody stole it 3,000 years ago. The Mayraps was in trouble. Yeah, what's your reason for that, dude? Oh yeah, they put it on the website. You know what, Art? I was just, you know how I am about Egypt. Yeah. I saw Zahi, because I have a pushy barrel, I saw Zahi fight in the Congress to put the capstone on. I saw him fight to put it on. There's some big news coming here. Are you going to get it? This is the biggest stuff. Ben is guaranteed they will not put the capstone.
+That was how I hooked him. Somebody stole it 3,000 years ago. The Mayraps was in trouble.
+
+[00:07:39] Robert Ghost Wolf:  
+They're gonna look for me for that now?
+
+[00:07:40] Dannion Brinkley:  
+Oh yeah, it'll be on the website. You know what, Art? I was just, you know how I am about Egypt.
+
+[00:07:47] Art Bell:  
+Yeah.
+
+[00:07:48] Dannion Brinkley:  
+I saw Zahi, because I have a pushy barrel, I saw Zahi fight in the Congress to put the capstone on. I saw him fight to put it on. There's some big news coming here. Are you going to get it? This is the biggest stuff. Ben is guaranteed they will not put the capstone.
 
 [00:08:06] Art Bell:  
 You're telling us now, right now, the plan to put the gold capstone on midnight December 31st, Egyptian time, is now not going to happen?
@@ -361,14 +373,23 @@ Yes. And he said, if I had a sample of it, I could date it and see where it came
 [00:17:49] Art Bell:  
 So we, you know, like we have one of two things here. We either have the biggest hoax ever perpetrated anywhere. I mean, it's like salting a mine with diamonds or something, or we've got something that is going to blow open archaeology and the history of the world as we thought we knew it. We have one of these two, right?
 
-[00:18:09] Robert Ghost Wolf:  
-And that's the third part.
+[00:18:11] Dannion Brinkley:  
+And a third part. There's a third part.
+
+[00:18:11] Robert Ghost Wolf:  
+Well, that's why Dannion's made all those trips to Egypt.
 
 [00:18:13] Art Bell:  
 Hold it one at a time, Robert.
 
 [00:18:14] Robert Ghost Wolf:  
-I said that's why Daniel's made all those trips to Egypt in order to verify. Well, to bring back all these things in small parcels.
+I said that's why Dannion's made all those trips to Egypt.
+
+[00:18:18] Art Bell:  
+In order to verify.
+
+[00:18:20] Robert Ghost Wolf:  
+Well, to bring back all these things in small parcels.
 
 [00:18:23] Art Bell:  
 Yeah, but what if, Robert? It's got to be asked. Obviously, what if somebody went to Egypt, stole some of these things, and brought them here and buried them like diamonds salted in a mine to be found?
@@ -896,7 +917,9 @@ Yeah, my only complaint is you seem to be doing the best you can to die again.
 Why do you always have to be right?
 
 [00:47:19] Art Bell:  
-All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM. Went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
+All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+
+All right, Dannion, who went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
 
 [00:48:32] Dannion Brinkley:  
 Yeah, it's just Twilight Brigade. It's Danny Dannion dot com. I'm gonna get Finley, get me a website, Art.

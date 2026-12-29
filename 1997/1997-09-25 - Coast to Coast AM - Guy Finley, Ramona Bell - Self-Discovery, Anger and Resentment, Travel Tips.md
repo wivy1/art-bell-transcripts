@@ -65,7 +65,13 @@ Okay, I thought I just heard it. Maybe I didn't. No. All right. So he did a talk
 Out of Los Angeles.
 
 [00:08:47] Art Bell:  
-Out of L.A. Yeah. But that might have been what KABC.
+Out of L.A.
+
+[00:08:48] Guy Finley:  
+Yeah.
+
+[00:08:48] Art Bell:  
+But that might have been what, KABC?
 
 [00:08:50] Guy Finley:  
 Yes, KABC.
@@ -484,7 +490,13 @@ I'm going to take another tack. You ready?
 Sure.
 
 [00:44:30] Guy Finley:  
-All right. And but you must be able to say with all honesty that you see what I'm saying at this moment. Our every moment of our life, in fact, right now, while you're speaking with me and I'm speaking with you, my experience of this moment as your experience of the moment is made up of what I am in relationship with in this given moment. Do you follow me? I am in these certain thoughts and feelings that are going through me. It's about 70 degrees outside here in Oregon right now. The lights are on in my office. All of these things I am in relationship with in this given moment, and my experience of my life is itself connected to what I'm in relationship with in any given moment. Do you see what I'm saying?
+All right. And but you must be able to say with all honesty that you see what I'm saying at this moment. Art, every moment of our life, in fact, right now, while you're speaking with me and I'm speaking with you,
+
+[00:44:44] Art Bell:  
+Mm-hmm.
+
+[00:44:45] Guy Finley:  
+My experience of this moment as your experience of the moment is made up of what I am in relationship with in this given moment. Do you follow me? I am in these certain thoughts and feelings that are going through me. It's about 70 degrees outside here in Oregon right now. The lights are on in my office. All of these things I am in relationship with in this given moment, and my experience of my life is itself connected to what I'm in relationship with in any given moment. Do you see what I'm saying?
 
 [00:45:26] Art Bell:  
 Yes, but I don't. I guess I don't know what it means. You're, in other words, you are experiencing your environment, is what I get.
@@ -1290,7 +1302,37 @@ No, no. Listen, look, Art, I'm saying here that when a man tries to win the war,
 Well, then you don't go to war. Then you don't try to win the race, Guy. We're at a break point here, so hold on. We'll be right back, and there'll be more with Guy Finley. I'm Art Bell. Guy, you're back on the air, and here comes the audience. All right, east of the Rockies. You're on the air with Guy Finley. Where are you calling from, please?
 
 [01:33:52] Caller 3 (Dorn):  
-Hi, this is Dorn calling from Hyattsville. Yes, sir. And oddly enough, I've had all three of your examples happen to me. And it's not funny. Yeah, I'm sorry. I have one question though, from Mr. Finley. Yes. All right. If the person is not consumed with the anger or revenge, but turns their anger or revenge towards constructive actions, and you know it doesn't eat them up inside, right? Is that bad? No. Apparently.
+Hi, this is Dorn calling from Hyattsville.
+
+[01:33:54] Art Bell:  
+Yes, sir.
+
+[01:33:55] Caller 3 (Dorn):  
+And oddly enough, I've had all three of your examples happen to me. And it's not funny.
+
+[01:34:03] Art Bell:  
+Yeah, I'm sorry.
+
+[01:34:04] Caller 3 (Dorn):  
+I have one question though, from Mr. Finley.
+
+[01:34:06] Guy Finley:  
+Yes.
+
+[01:34:07] Caller 3 (Dorn):  
+All right. If the person is not consumed with the anger or revenge, but turns their anger or revenge towards constructive actions, and you know it doesn't eat them up inside,
+
+[01:34:20] Art Bell:  
+Right.
+
+[01:34:20] Caller 3 (Dorn):  
+Is that bad?
+
+[01:34:21] Guy Finley:  
+No.
+
+[01:34:22] Caller 3 (Dorn):  
+Apparently-
 
 [01:34:23] Guy Finley:  
 Look. You want make an experiment with me, and we'll help not only yourself but all the listeners. Do you have a piece of paper right there where you are?
@@ -1577,7 +1619,13 @@ The store owner takes a look at Guy's book and says, "This is psychological junk
 Yes.
 
 [01:49:03] Art Bell:  
-Well, across from him, there's another bookstore. Yes. And this, you go in, and this guy likes your books, and puts them in, and they sell like crazy.
+Well, across from him, there's another bookstore.
+
+[01:49:06] Guy Finley:  
+Yes.
+
+[01:49:07] Art Bell:  
+And this, you go in, and this guy likes your books, and puts them in, and they sell like crazy.
 
 [01:49:13] Guy Finley:  
 Yes.
@@ -1826,7 +1874,13 @@ And in fact, I'm going to draw a parallel to something the doctor said about the
 Yes.
 
 [02:04:41] Caller 7 (Jake):  
-And because the ant has two, can only see in two dimensions. Correct. Flatlander.
+And because the ant has two, can only see in two dimensions.
+
+[02:04:45] Art Bell:  
+Correct.
+
+[02:04:45] Caller 7 (Jake):  
+He's a flatlander.
 
 [02:04:46] Art Bell:  
 That's correct.
@@ -1988,7 +2042,13 @@ I heard something in what he was saying, and I'll relate it to your book, The Qu
 Okay.
 
 [02:13:43] Caller 9 (Jim):  
-What he was saying was, is that in The Quickening, you are on the right path, like we all are. There's a tremendous interest. We all see it's a moot point. We all understand the world is going at an insane pace. Yes. There are all these things happening that, like, you know, we know that something is, you know, coming about. What he was saying was, is that there's a. If you, I'll try to give you an example. Okay. Yeah, I remember.
+What he was saying was, is that in The Quickening, you are on the right path, like we all are. There's a tremendous interest. We all see it's a moot point. We all understand the world is going at an insane pace.
+
+[02:13:58] Art Bell:  
+Yes.
+
+[02:13:59] Caller 9 (Jim):  
+There are all these things happening that, like, you know, we know that something is, you know, coming about. What he was saying was, is that there's a. If you, I'll try to give you an example. Okay. Yeah, I remember.
 
 [02:14:16] Art Bell:  
 Go ahead, sir.

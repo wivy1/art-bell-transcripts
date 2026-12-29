@@ -1401,7 +1401,13 @@ I'm in Oceanside, and I believe people called in from Escondido.
 Oh yes.
 
 [01:08:21] Caller 17:  
-And I remember that night clearly. I lay down about nine. The room was dark, and a bright light- the whole room lit up, and that same night, two blocks away, a transformer blew. Yeah. And I think it was related to the same deal.
+And I remember that night clearly. I lay down about nine. The room was dark, and a bright light- the whole room lit up, and that same night, two blocks away, a transformer blew.
+
+[01:08:35] Art Bell:  
+Yeah.
+
+[01:08:35] Caller 17:  
+And I think it was related to the same deal.
 
 [01:08:37] Art Bell:  
 So do I.

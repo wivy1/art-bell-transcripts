@@ -821,7 +821,13 @@ No. No. It's okay.
 Do you frequently tell people what you're telling me now?
 
 [00:31:22] Caller 4:  
-No. No.
+No.
+
+[00:31:22] Art Bell:  
+And- no?
+
+[00:31:23] Caller 4:  
+No.
 
 [00:31:23] Art Bell:  
 That's probably a good idea.
@@ -2702,10 +2708,10 @@ Well, I can do it briefly. This could be very, very technical. But the gaseous r
 So it's really moving. You start it, but it continues, and you're simply modulating it with the lasers, or sustaining it to some degree with the lasers, but not the majority of the power.
 
 [02:51:07] David Anderson:  
-That is correct. Yes, sir.
+That is correct. Yes.
 
 [02:51:09] Caller 12:  
-Can you tell me? Have you heard of Dr. Thomas Van Flandern's work? I've recently read an article in Infinite Energy Magazine where he talks about basically the speed of gravity seems to be infinite. And the article was very. I could almost really understand it without getting into the technical details of what he was talking about. But it really made a lot of sense, and how that might how gravity might be connected with this. And Townsend T. Brown and his work with capacitors. Is there anything to do with capacitance with your experiment?
+Sir, can you tell me? Have you heard of Dr. Thomas Van Flandern's work? I've recently read an article in Infinite Energy Magazine where he talks about basically the speed of gravity seems to be infinite. And the article was very. I could almost really understand it without getting into the technical details of what he was talking about. But it really made a lot of sense, and how that might how gravity might be connected with this. And Townsend T. Brown and his work with capacitors. Is there anything to do with capacitance with your experiment?
 
 [02:51:37] David Anderson:  
 I don't honestly believe there's anything to do with capacitance. And I'm familiar with a lot of the models that you might be referring to, with regards to what Dr. Flanders is doing and saying in gravity, Tide. I believe that what we're seeing in our boundary layer is a more of a general relativistic effect than anything else, in which means it's dealing with gravity. But to me, it's dealing with either quantum gravity or microgravity, but it's dealing with gravity.

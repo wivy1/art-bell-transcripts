@@ -204,16 +204,22 @@ Yeah, but if it had been, that would answer the question of so many conspiracy t
 But that's really how the rest of the world sees it. You know, sometimes you know, like you say, from time to time, you hear about somebody dying, and you say, "No, that person isn't dead." Or you, in your own mind, you think someone's dead, and then someone says, "No, he didn't die."
 
 [00:25:54] Art Bell:  
-All right. Well, you were okay. So you're saying that you were, in effect, in an alternate universe, one in which it was announced publicly that that building was brought down for safety reasons, which, by the way, would be fairly logical. But I'm not aware of any such statement that was made by any agency, and I'll have to leave it at that. If anybody's aware of anything to the contrary, by all means, let me know. West of the Rockies, you're on the air. Hi,
+All right. Well, you were okay. So you're saying that you were, in effect, in an alternate universe, one in which it was announced publicly that that building was brought down for safety reasons, which, by the way, would be fairly logical. But I'm not aware of any such statement that was made by any agency, and I'll have to leave it at that. If anybody's aware of anything to the contrary, by all means, let me know. West of the Rockies, you're on the air.
 
 [00:26:21] Caller 6 (Darren):  
-Hello. Let me turn my radio down real quick.
+Hi, Art.
+
+[00:26:22] Art Bell:  
+Hello. Yes.
+
+[00:26:22] Caller 6 (Darren):  
+Let me turn my radio down real quick. Real quick.
 
 [00:26:24] Art Bell:  
-Real quick. Yes. Oh yes.
+Yes. Oh yes. Do that right away.
 
-[00:26:24] Caller 6 (Darren):  
-Right away. My pleasure. My name is Darren.
+[00:26:25] Caller 6 (Darren):  
+My pleasure. My name is Darren.
 
 [00:26:27] Art Bell:  
 Yes, Darren.

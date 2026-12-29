@@ -45,7 +45,13 @@ All we have.
 I said that to my mom a lot when I was kid. Because. Because.
 
 [00:14:33] Caller 1 (Michael):  
-Well, in this case, because works, but because. I got that. We have. We have a moment. Now we have another moment. We can't get that last moment back. All we have is right now, and that's all there is-is now.
+Well, in this case, because works, but because-
+
+[00:14:38] Art Bell:  
+I got that.
+
+[00:14:39] Caller 1 (Michael):  
+We have. We have a moment. Now we have another moment. We can't get that last moment back. All we have is right now, and that's all there is-is now.
 
 [00:14:51] Art Bell:  
 Well, you know, that's the kind of all right. Well, fine, but that is pedestrian thinking, sir. Pedestrian thinking. All we have is now.
@@ -999,7 +1005,13 @@ No, but I heard the guy last night, and he was fantastic.
 Oh yes.
 
 [00:55:31] Caller 18:  
-But we've got them on Buckingham Road down here by Lehigh Acres. Really. And you know, it seems like they're migratory. Though through the winter you don't see them, but come like May.
+But we've got them on Buckingham Road down here by Lehigh Acres.
+
+[00:55:38] Art Bell:  
+Really.
+
+[00:55:38] Caller 18:  
+And you know, it seems like they're migratory. Though through the winter you don't see them, but come like May.
 
 [00:55:46] Art Bell:  
 Well, how many? How many of these things have you seen?
@@ -1257,7 +1269,13 @@ Boy, that's a good question.
 Yeah.
 
 [01:08:25] Caller 21:  
-That's a good question. Well, I was just going to say that since we have all these other planets out there, and I know that. Yes. Why wouldn't I have sent Satan to those places where there's no life, where nobody would have suffered, instead of here, where all this suffering would come from?
+That's a good question. Well, I was just going to say that since we have all these other planets out there, and I know that.
+
+[01:08:32] Art Bell:  
+Yes.
+
+[01:08:32] Caller 21:  
+Why, why wouldn't I have sent Satan to those places where there's no life, where nobody would have suffered, instead of here, where all this suffering would come from?
 
 [01:08:41] Art Bell:  
 Well, because we are at play. You see, in the field of dreams down here, we are the souls. Are what is in play. We are the prize. I mean, that is what I'm told.
@@ -1371,7 +1389,19 @@ I am in Roanoke, Virginia. Traveling on the road.
 Okay.
 
 [01:12:51] Caller 24 (Tommy):  
-I've been kind of discouraged by some of the answers I've been hearing tonight. Really. I've heard people start to touch on some things. I'm like, oh, they're going somewhere, and then like the lady earlier, I thought she was going to go with the seven deadly sins, and then she just kind of named like four of them, and then just went away from it.
+I've been kind of discouraged by some of the answers I've been hearing tonight.
+
+[01:12:57] Art Bell:  
+Really.
+
+[01:12:57] Caller 24 (Tommy):  
+I've heard people start to touch on some things. I'm like, oh, they're going somewhere, and then-
+
+[01:13:00] Art Bell:  
+Then-
+
+[01:13:00] Caller 24 (Tommy):  
+Like the lady earlier, I thought she was going to go with the seven deadly sins, and then she just kind of named like four of them, and then just went away from it.
 
 [01:13:05] Art Bell:  
 I see.
@@ -1773,7 +1803,13 @@ Edger meaning?
 Edge like on the edge.
 
 [01:31:16] Art Bell:  
-On the edge. Oh, you're an edger. Yes. Edger and edger. That's pretty good. It's perhaps not quite gigantus, but good.
+On the edge. Oh, you're an edger.
+
+[01:31:19] Caller 31 (Sarah):  
+Yes.
+
+[01:31:19] Art Bell:  
+Edger and edger. That's pretty good. It's perhaps not quite gigantus, but good.
 
 [01:31:26] Caller 31 (Sarah):  
 Anyway, on to your question. If I were God, what would I do different? I would give mankind the infallible ability to follow instructions.

@@ -1916,7 +1916,13 @@ Right. All of that, I, it's complex, and I don't know. I can just tell you that 
 It sure could, or have the ionosphere as a mode of delivery. You know, to get to the destination.
 
 [02:09:24] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:09:25] Scott Stevens:  
+You know-
+
+[02:09:25] Art Bell:  
+Yes.
 
 [02:09:26] Scott Stevens:  
 You know, it's an amazing field, and once you begin to understand it and see the potentials, you're just left shaking your head because the foundation for the science has been is a century old. It's been in our face for so long, and it's kind of surprising that it even took until the '50s, '40s, and '50s for the technology to be developed, and then shortly thereafter deployed. But that the basics, the fundamentals, the theory has been laid down the better part of a century ago.

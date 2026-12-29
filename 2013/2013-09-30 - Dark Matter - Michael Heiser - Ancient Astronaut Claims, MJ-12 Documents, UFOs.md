@@ -50,16 +50,16 @@ It's
 I don't know. I have hackles too. You know, at the at your introduction, you know, your
 
 [00:20:48] Art Bell:  
-What part really got you the eating of the hearts? Was it?
+What part really got you the eating of the hearts? Was it? Or-
 
 [00:20:52] Michael Heiser:  
-No, no, no,
+No, no, no, no, no.
 
 [00:20:53] Art Bell:  
-No, no.
+No?
 
 [00:20:54] Michael Heiser:  
-No. Oh, it's just rhythmic, you know. It you know just taking simple headlines and it's just it's Art Bell reading the news. You know, you could just sort of sit there and listen to it for hours.
+Oh, it's just, it's just rhythmic, you know. It you know just taking simple headlines and it's just it's Art Bell reading the news. You know, you could just sort of sit there and listen to it for hours.
 
 [00:21:07] Art Bell:  
 Well, okay.
@@ -779,7 +779,13 @@ Yeah, yeah, yeah. It's ridiculous.
 Yeah, so it was all. So I would miles an hour.
 
 [02:12:11] Michael Heiser:  
-Yeah, I believe you entirely. I mean, I believe you saw what you saw, and you're not making it up. My only question is, why would you conclude it's extraterrestrial? And again, because it's different. It's not what you'd normally see. But again, lots of people who know more about ufology than I do, you know, have gone through and cataloged all these sorts of objects and technology. I, you know, I really recommend for this one, triangle or otherwise, again, to go to my website `drmsh.com`, click on the quick links, and then look for my review of Marler's book on triangular UFOs. I pull out a lot of images again from patents and other technologies back into the really the turn of the century, the late 1890s, all the way up to today, for all the different shapes. And that doesn't mean that what you saw is not extraterrestrial. It just means that what you saw has a really good explanation that might compete with that. Yeah. So that's why I'm saying I need more. I need a biological entity, you know, to move me to that position.
+Yeah, I believe you entirely. I mean, I believe you saw what you saw, and you're not making it up. My only question is, why would you conclude it's extraterrestrial? And again, because it's different. It's not what you'd normally see. But again, lots of people who know more about ufology than I do, you know, have gone through and cataloged all these sorts of objects and technology. I, you know, I really recommend for this one, triangle or otherwise, again, to go to my website `drmsh.com`, click on the quick links, and then look for my review of Marler's book on triangular UFOs. I pull out a lot of images again from patents and other technologies back into the really the turn of the century, the late 1890s, all the way up to today, for all the different shapes. And that doesn't mean that what you saw is not extraterrestrial. It just means that what you saw has a really good explanation that might compete with that.
+
+[02:13:12] Caller 2:  
+Yeah-
+
+[02:13:12] Michael Heiser:  
+So that's why I'm saying I need more. I need a, I need a biological entity, you know, to move me to that position.
 
 [02:13:20] Caller 2:  
 Well, Art saw a triangle, you know, in his hometown.
@@ -1436,13 +1442,13 @@ You're very welcome.
 Well, my answer, since I'm a theist and a dualist, is that there was nothing before, you know, God. So again, that's a philosophical position. I don't believe that in the like string theory or universes burping other universes into existence answers this question at all. All it does is set up an infinite regress. You know, what about the universe before that one, and what about the one before that one? It doesn't really do anything. You know, so we're back to the: are we monists or are we dualists? You know, that kind of thing.
 
 [03:13:06] Art Bell:  
-I once heard somebody say something that I found fascinating, and it was that in the beginning there was God and only God, and that he in essence became lonely and so blew himself up, and that was the Big Bang, and we are all therefore a part of God. Right.
+I once heard somebody say something that I found fascinating, and it was that in the beginning there was God and only God, and that he in essence became lonely and so blew himself up, and that was the Big Bang, and we are all therefore a part of God.
 
 [03:13:29] Michael Heiser:  
-That
+Right. That, that is-
 
 [03:13:29] Art Bell:  
-Randomly tossing that out there.
+Just randomly tossing that out there.
 
 [03:13:32] Michael Heiser:  
 Right.
@@ -1475,15 +1481,25 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 By the way, I think you might enjoy the very end of the show tonight. Be sure and stick around. My guest is Mike Heiser, and he's all yours. Anything you want to ask, absolutely fair game.
 
 [03:16:52] Art Bell:  
-And so here we go. You're on the air with Mike Heiser. Good morning.
+And so here we go. You're on the air with Mike Heiser. Good morning. Evening.
 
 [03:16:56] Caller 16:  
-Evening, guys. Whatever.
+Morning, guys.
 
+[03:16:57] Art Bell:  
+Whatever.
+
+[03:16:58] Caller 16:  
 Well, it's morning here.
 
-[03:16:59] Art Bell:  
-Morning. Hey. Yes.
+[03:16:59] Michael Heiser:  
+Morning.
+
+[03:17:00] Caller 16:  
+Hey.
+
+[03:17:00] Art Bell:  
+Yes.
 
 [03:17:00] Caller 16:  
 I'm going to try to be pretty concise with my question and hope I don't lose my train of thought on the way. I probably don't believe in God the same way you believe in God, and I definitely don't believe in religion the same way you do. I'm kind of a Taoist in that I think the God you can name is not God, and so my question is kind of a comment. I do believe that I have come in contact with something that is what you would call a higher intelligence, because what I experienced it manipulated, you know, the physical world that I experience every day in its own way, and I experienced it the same way I would experience you face to face. So I know it's out there. I don't know what it is, but it got me to think that if there is a higher intelligence such as this, wouldn't it be easy for them? And if it's not easy, wouldn't it at least be interesting for them to manipulate our world to make them appear godlike? That doesn't mean they are God, but they certainly could appear that way to us, and one of the things that got me thinking on this direction is I have a friend who's certain that he met Jesus in a vision, and he wants to tell everybody about it. You know, I had what you might call a vision, but I'm not going around saying that Jesus or Krishna or any other God came to me. Something I witnessed, I don't know what it was. It opened my eyes up. So how so? How can you trust anything you see? When I listen to you talk, I think the only things certain are death and taxes. Everything else is just a way to cope, right?

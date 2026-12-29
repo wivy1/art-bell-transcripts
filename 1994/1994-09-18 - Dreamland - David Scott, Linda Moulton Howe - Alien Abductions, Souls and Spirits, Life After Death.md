@@ -1985,7 +1985,13 @@ Yes, ma'am. Turn your radio off for us, please, and tell us where you're calling
 South Carolina.
 
 [02:09:47] Art Bell:  
-South Carolina. Okay. Go ahead.
+South Carolina.
+
+[02:09:48] Caller 27:  
+Yes.
+
+[02:09:48] Art Bell:  
+Okay. Go ahead.
 
 [02:09:50] Caller 27:  
 I just wanted to- I've been comforted by some of the things that have been said tonight because I'm a Baptist preacher's daughter, quote unquote, born again. But I've been through hell through trying to live by the Bible word for word, literally, literally, because that's what I was taught to do.

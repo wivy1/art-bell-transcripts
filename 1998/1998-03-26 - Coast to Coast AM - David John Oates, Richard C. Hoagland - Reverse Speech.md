@@ -2934,10 +2934,16 @@ Yes.
 I think that that's something to do with all of our El Nino and all the weather conditions that we're having. It can't take things out of the spirit and say,
 
 [02:30:52] Art Bell:  
-Well, look, it could well be. Oil is burned or is used as energy, and then converted to heat, which goes into the atmosphere.
+Well, look, it could well be. Oil is burned or is used as energy, and then converted to heat, which goes into the atmosphere. Right?
 
-[02:31:04] Caller 5 (Dominic):  
-Right. Yep. Okay. That could easily be. We got to think more about our environment in the future before. Think that Dames is right. He wants to move someplace where the last hurrah.
+[02:31:05] Caller 5 (Dominic):  
+Yep. Okay.
+
+[02:31:06] Art Bell:  
+So that could easily be.
+
+[02:31:08] Caller 5 (Dominic):  
+We have to think more about our environment in the future before. Think that Dames is right. He wants to move someplace where the last hurrah.
 
 [02:31:18] Art Bell:  
 All right. Well, thank you. I think, and I'm kind of glad to see it that Ed Dames is congruent now. Whether everything will occur as he said, and whether you think remote viewing is a valid discipline or not is an argument that you can have, but that Ed Dames believes with a passion what he says. I was convinced of before I heard the reversals. West of the Rockies, you're on the air.

@@ -965,10 +965,16 @@ Okay.
 And they use another term which listeners should want to make note of. In addition to being date sensitive, they're also mission critical.
 
 [00:54:40] Art Bell:  
-Mission critical. Mission critical. That sounds like a military term.
+Mission critical.
+
+[00:54:41] Stuart H. Rodman:  
+Mission critical.
+
+[00:54:42] Art Bell:  
+That sounds like a military term.
 
 [00:54:44] Stuart H. Rodman:  
-It originated there. I can't. I know. I heard in the last hour some discussion of the origin of other vocabulary.
+Right. It probably originated there. I can't. I know. I heard in the last hour some discussion of the origin of other vocabulary.
 
 [00:54:54] Art Bell:  
 Yeah, like discontinuity.

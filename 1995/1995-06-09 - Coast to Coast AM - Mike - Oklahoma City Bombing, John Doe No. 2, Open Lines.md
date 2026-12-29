@@ -1682,7 +1682,7 @@ I'm calling from Wichita.
 Wichita, Kansas. All right.
 
 [01:59:37] Caller 13:  
-Yes, and I'd like to find out if Mike knows this person that they think is number two. Would he have been out of the area today at all that he knows of? Like I'm saying, visiting or traveling or being in Wichita.
+Yes, and I'd like to find out if Mike knows this person that they think is number two. Would he have been out of the area today at all that he knows of? Like I'm saying, visiting or traveling or maybe in Wichita.
 
 [02:00:00] Art Bell:  
 In other words, was he out of Oklahoma City? You're talking about the day that has just passed, last 24 hours.

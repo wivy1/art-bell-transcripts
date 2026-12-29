@@ -285,7 +285,7 @@ Oh yes.
 What was the outcome of that? I had missed that completely.
 
 [00:28:15] Art Bell:  
-Down in Antarctica?
+Down in Antarctica, actually.
 
 [00:28:16] Caller 5:  
 Right. Right.
@@ -297,7 +297,13 @@ Would you turn your radio off for me, please?
 Sure. I'm sorry.
 
 [00:28:21] Art Bell:  
-Thank you. That's okay. All right. Now we mouths like they did with Cuba in the Arctic mouths snapped shut about what happened down there, and we don't really know what the final story is. I have my own view of what I think happened. I'll tell you what I think happened. As a matter of fact, it's just my opinion.
+Thank you. That's-
+
+[00:28:23] Caller 5:  
+Okay.
+
+[00:28:24] Art Bell:  
+All right. Now, we- mouths, like they did with Cuba, in the Antarctic, mouths snapped shut about what happened down there, and we don't really know what the final story is. I have my own view of what I think happened. I'll tell you what I think happened. As a matter of fact, it's just my opinion.
 
 [00:28:40] Caller 5:  
 Right.
@@ -360,7 +366,13 @@ Right. These were the identical pickup trucks. I must have seen at least a dozen
 Now, perhaps you'd be wanting to volunteer to infiltrate Dulce for us, and find out.
 
 [00:31:14] Caller 5:  
-No, no, thank you. No, no.
+No, no, thank you.
+
+[00:31:15] Art Bell:  
+No, huh?
+
+[00:31:16] Caller 5:  
+No, no.
 
 [00:31:16] Art Bell:  
 All right, then I'm going to put the question to Ed Dames. If you're not going to volunteer to infiltrate or storm the base, we'll just we'll have to take that. East of the Rockies, you're on the air. Hello. If I push this up, you're on the air. Hello.
@@ -730,7 +742,13 @@ It comes. It's very much well. There is an epiphany that happens, and it happens
 Right.
 
 [00:52:13] Edward A. Dames:  
-To keep our ego out of the picture because ego wants to draw a conclusion of its own all the time. Right. Mind is very fallible. We want to be right on the target and get only the information that pertains to that specific event. Okay. As we go through these protocols, that take about 45 minutes. We're very attentive. It's not an altered state per se. Very attentive, and we're collecting pieces of this jigsaw puzzle. We're not fitting them together. We're just collecting the pieces in terms of labels, ideas. The ideas come into our mind. Okay, so there's no word that there's no word that's attached to these ideas as they come into our brain from mind, right?
+To keep our ego out of the picture because ego wants to draw a conclusion of its own all the time.
+
+[00:52:19] Art Bell:  
+Right.
+
+[00:52:19] Edward A. Dames:  
+Mind is very fallible. We want to be right on the target and get only the information that pertains to that specific event. Okay. As we go through these protocols, that take about 45 minutes. We're very attentive. It's not an altered state per se. Very attentive, and we're collecting pieces of this jigsaw puzzle. We're not fitting them together. We're just collecting the pieces in terms of labels, ideas. The ideas come into our mind. Okay, so there's no word that there's no word that's attached to these ideas as they come into our brain from mind, right?
 
 [00:52:57] Art Bell:  
 But you need to quantify them in some way.

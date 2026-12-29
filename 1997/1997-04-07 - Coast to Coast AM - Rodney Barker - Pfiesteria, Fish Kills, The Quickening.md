@@ -47,10 +47,16 @@ Oh yes.
 And yet, after all the pronouncements by Cap Weinberger of this being this great breach in security, there was only one prosecution, and it was a fellow named Clayton Lounsbury. There were some interesting sort of irregularities about that whole court martial, and with the end of the Cold War, I thought here's a tremendous research opportunity. So, I went over to the old Soviet Union and actually almost put together my own operation. I hired some disgruntled ex-KGB people and to learn what happened over there on the Soviet side, how many secrets were compromised, and the whole sort of seduction of Westerners was part of the sexual recruitment. I learned about that strategy, and to meet the women who were involved in that too.
 
 [00:09:54] Art Bell:  
-You actually interviewed the women. Must not have. Was that a hard duty? Well, yeah,
+You actually interviewed the women.
+
+[00:09:55] Rodney Barker:  
+Mm-hmm.
+
+[00:09:57] Art Bell:  
+Must not have. Was that a hard duty?
 
 [00:10:00] Rodney Barker:  
-I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the KGB people I worked with. One of the strategies that I use in my investigative research, Art, is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
+Well, yeah, I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the KGB people I worked with. One of the strategies that I use in my investigative research, Art, is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
 
 [00:10:22] Art Bell:  
 Yes.
@@ -323,7 +329,19 @@ Oh my God! I Well, Good Morning America is pretty good. CNN is pretty good. But 
 I know. Well, that's why I'm so glad to be on your show because even the New York Times science section two weeks ago had an article about it. But this is getting out in a fragmentary way, and the opportunity to appear on shows like yours and reach a whole other audience is important.
 
 [00:31:20] Art Bell:  
-I understand the economic impact for North Carolina of what you're saying, Rodney. You bet. I'm sure you do too. But I guess we're apparently we're not telling the people of North Carolina anything. Is there a campaign going on in North Carolina, in some agencies, in your opinion, to keep this story minimized?
+I understand the economic impact for North Carolina of what you're saying, Rodney.
+
+[00:31:25] Rodney Barker:  
+You bet.
+
+[00:31:26] Art Bell:  
+I'm sure you do too.
+
+[00:31:28] Rodney Barker:  
+Mm-hmm.
+
+[00:31:28] Art Bell:  
+But I guess we're apparently we're not telling the people of North Carolina anything. Is there a campaign going on in North Carolina, in some agencies, in your opinion, to keep this story minimized?
 
 [00:31:44] Rodney Barker:  
 Well, you have a tough situation there because I mean, tourism is a big industry, of course, and so is the fishing industry, and then and they depend upon a clean and healthy environment. And while they privately have acknowledged to me, yeah, we got a problem, and we should never have been in this situation. On the other hand, they don't want their immediate industry to be impacted.

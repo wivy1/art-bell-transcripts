@@ -424,7 +424,13 @@ Getting rid of it, part of it, I want to hear right away.
 Okay. Well, it's kind of like getting out of sleep paralysis. You know, the harder you fight it, the worse it gets. You have to relax and let go of the fear, and it's kind of the same thing with these things.
 
 [00:43:09] Art Bell:  
-Right. So how do you do that? How do you get rid of fear? I mean, when you see something that is pretty much not of this world, I mean, you can see through it, and you can see other parts of the room, right? It's just a figure. I don't know how you conquer that fear because it's just abnormally-
+Right.
+
+[00:43:10] Caller 4:  
+I saw one-
+
+[00:43:10] Art Bell:  
+So how do you do that? How do you get rid of fear? I mean, when you see something that is pretty much not of this world, I mean, you can see through it, and you can see other parts of the room, right? It's just a figure. I don't know how you conquer that fear because it's just abnormally-
 
 [00:43:29] Caller 4:  
 What I did was the first time I saw the thing, it scared me to death. I mean, and I'm a fairly rational person, and I looked at this thing. I didn't blink, I didn't look away because I assume it was one of those things where, you know, my mind was mistaking shadows and making a shape that wasn't really there, like a coat rack looks like a guy standing there. Anyway, it wasn't that, and I never looked away from it. And the thing was standing in a stairwell, and it just kind of tipped back. And you know, I got up, I turned all the lights, I got a gun, I freaked out. Next day, I was telling a buddy at work about it, and I never heard tell of a shadow person my entire life. And I was describing it to him, and he said, "You know, that's a real thing. You could look it up on the internet. People have seen these things." So I went home and looked it up. I thought, well, this is horrible. So the more research I did, I never found anybody that got hurt by one. There was never, you know, nobody was sent to a hospital by a shadow person. So I was resolved that the next time I saw one, I was going to do the same thing I did with sleep paralysis. It didn't hurt me the first time I saw it. I'm just going to assume it's not going to hurt me the second time I see it. I'm going to relax.
@@ -1084,7 +1090,7 @@ I'm sorry, that's not me. That's really just me.
 All right, you're being funny and you're being, you know,
 
 [01:16:39] Art Bell:  
-Absolutely not. I'm really not. I'm being serious. I don't have a positive attitude about it. If someone does that to me, it's like I could strangle them. I could, with my bare hands, watch the breath go out of their bodies.
+Actually, I'm not. I'm really not. I'm being serious. I don't have a positive attitude about it. If someone does that to me, it's like I could strangle them. I could, with my bare hands, watch the breath go out of their bodies.
 
 [01:16:52] Caller 11:  
 Yeah, that's not good though.
@@ -1418,7 +1424,13 @@ It was me. It was a spitting image of me, but I didn't know.
 Okay, a younger you, an older you, or
 
 [01:37:38] Caller 17 (Kurt):  
-It was the same age as I was as a sophomore. But it was a spitting image. Even Diana said, "Curtis, there you are," laughing, and people looking around, laughing. And I said, "What was I to think?" But then the next year, no, two years later, when I was a senior, I had to do the announcements and say the pledge. Being president, I had made president, and so that was my duty. Second hour, I'd go in there and do the announcements. I forgot to go in and do the announcements on this one Tuesday or Wednesday, and there I'm sitting in geometry class, and my voice comes up on the air to do the pledge and do the announcements, and then I'm sitting listening to myself on the announcements.
+It was the same age as I was-
+
+[01:37:40] Art Bell:  
+Oh, brother.
+
+[01:37:41] Caller 17 (Kurt):  
+as a sophomore. But it was a spitting image. Even Diana said, "Curtis, there you are," laughing, and people looking around, laughing. And I said, "What was I to think?" But then the next year, no, two years later, when I was a senior, I had to do the announcements and say the pledge. Being president, I had made president, and so that was my duty. Second hour, I'd go in there and do the announcements. I forgot to go in and do the announcements on this one Tuesday or Wednesday, and there I'm sitting in geometry class, and my voice comes up on the air to do the pledge and do the announcements, and then I'm sitting listening to myself on the announcements.
 
 [01:38:18] Art Bell:  
 Right. So, in other words, you met your- I believe you. Thank you very much. No need to swear. I believe you met yourself twice. Outside the country, we go. Hello, Raymond.

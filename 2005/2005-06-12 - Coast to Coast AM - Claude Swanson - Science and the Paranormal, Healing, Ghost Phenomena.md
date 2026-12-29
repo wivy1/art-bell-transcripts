@@ -1426,16 +1426,22 @@ Yes, controlled experiments, and they're underway now. But they've done they sor
 What is it you wanted done, doctor?
 
 [01:36:45] Claude Swanson:  
-Well, I didn't have anything terribly wrong. My knees hurt a little bit, you know, but I mostly wanted to feel what it felt like. I just wanted to see if-
+Well, I didn't have anything terribly wrong. My knees hurt a little bit, you know, but I mostly wanted to feel what it felt like. I just wanted to see if there was-
 
 [01:36:53] Art Bell:  
-To be the subject of this energy intent or energy. Yes.
+To be the subject of this-
+
+[01:36:55] Claude Swanson:  
+Energy.
+
+[01:36:55] Art Bell:  
+Intent or energy. Yes. Mm-hmm. Okay.
 
 [01:36:57] Claude Swanson:  
-Exactly. And within about-
+Exactly. And, and within about a-
 
 [01:36:59] Art Bell:  
-Interesting.
+Very interesting.
 
 [01:36:59] Claude Swanson:  
 Within about a minute, there was this enormous peace that just enveloped me. It was almost like the sound in the room seemed to stop, and you just kind of get very, very quiet. Which for me is not a normal state.

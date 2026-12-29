@@ -2339,7 +2339,13 @@ Right.
 At first, I thought- that's right, I did, and then I started thinking about it, and the answer might be, no, we can't.
 
 [02:09:33] Caller 32 (The Human Catalyst):  
-So wouldn't that- I mean, that's not my main thing against the death penalty, but as a liberal, of course, I'm 100% against it. Oh. But wouldn't that argue that if you can't execute a celebrity, then why should anyone else be able to be executed?
+So wouldn't that- I mean, that's not my main thing against the death penalty, but as a liberal, of course, I'm 100% against it.
+
+[02:09:40] Art Bell:  
+Oh.
+
+[02:09:40] Caller 32 (The Human Catalyst):  
+But wouldn't that argue that if you can't execute a celebrity, then why should anyone else be able to be executed?
 
 [02:09:49] Art Bell:  
 I don't know that it argues that. It might. It might.

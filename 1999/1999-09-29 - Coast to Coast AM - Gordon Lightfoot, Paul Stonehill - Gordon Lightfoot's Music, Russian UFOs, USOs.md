@@ -2525,7 +2525,13 @@ Well, they are concerned about the possibility, of course, of an explosion, whic
 Oh, I'm sure. So, well, hopefully we go up quick.
 
 [03:10:22] Art Bell:  
-Yeah, yeah. Hopefully, I appreciate the call, sir. Well, thank you, sir, and have a good night. Right. It's in the Seattle Post-Intelligencer. Let's see, the Monday morning edition, September 27th. In case anybody wants to check it out, I'm torn between which one of these is the more meaningful one to hold up for the studio cam, but I've chosen the Portland Press Herald. We can get a link, no doubt, to the Post Intelligencer as well. Nuclear blob grows at Hanford. Great headline. Wouldn't it be nice if you had a sort of a scenic view out your window of Hanford? Wildcard line, you're on the air. Hello.
+Yeah, yeah. Hopefully, I appreciate the call, sir.
+
+[03:10:26] Caller 19 (Wayne):  
+Well, thank you, sir, and have a good night.
+
+[03:10:27] Art Bell:  
+Right. It's in the Seattle Post-Intelligencer. Let's see, the Monday morning edition, September 27th. In case anybody wants to check it out, I'm torn between which one of these is the more meaningful one to hold up for the studio cam, but I've chosen the Portland Press Herald. We can get a link, no doubt, to the Post Intelligencer as well. Nuclear blob grows at Hanford. Great headline. Wouldn't it be nice if you had a sort of a scenic view out your window of Hanford? Wildcard line, you're on the air. Hello.
 
 [03:11:04] Caller 20 (Carol):  
 Hello.

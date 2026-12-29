@@ -338,7 +338,13 @@ Beautiful question, and I'm still wrestling with it even after a few years in th
 Yes.
 
 [00:32:57] Phil Cousineau:  
-And this is the idea that the entire Earth is alive. It's not just human beings and dogs and cats. The entire world is alive. Yes. And you know this. This was commonly believed by all cultures up until right around the European so-called Enlightenment. And there are moments when you feel that the world is alive, and you feel connected. Sometimes it's called the web of life. Fritjof Capra, the great physicist, has just written a beautiful book about this called The Web of Life. In moments when you're truly awake and you're not a sleeping robot in life, you're truly awake. You feel connected. You know to the past, maybe even to the future, if you're uncannily sensitive. And so, there's an argument to be made that synchronicities are happening around us all the time, and it's in those moments when we wake up. You may have a dream that shivers you so much that you are very much awake for the next few days. Now, this is a good segue for me to go to my friendship with Joseph Campbell, who your listeners may remember was the famous mythologist. He was in The Power of Myth years ago with Bill Moyers. His writing, his books on mythology, have inspired, according to people I know in Hollywood, six or seven of the top ten films of all time.
+And this is the idea that the entire Earth is alive. It's not just human beings and dogs and cats. The entire world is alive.
+
+[00:33:05] Art Bell:  
+Yes.
+
+[00:33:05] Phil Cousineau:  
+And you know this. This was commonly believed by all cultures up until right around the European so-called Enlightenment. And there are moments when you feel that the world is alive, and you feel connected. Sometimes it's called the web of life. Fritjof Capra, the great physicist, has just written a beautiful book about this called The Web of Life. In moments when you're truly awake and you're not a sleeping robot in life, you're truly awake. You feel connected. You know to the past, maybe even to the future, if you're uncannily sensitive. And so, there's an argument to be made that synchronicities are happening around us all the time, and it's in those moments when we wake up. You may have a dream that shivers you so much that you are very much awake for the next few days. Now, this is a good segue for me to go to my friendship with Joseph Campbell, who your listeners may remember was the famous mythologist. He was in The Power of Myth years ago with Bill Moyers. His writing, his books on mythology, have inspired, according to people I know in Hollywood, six or seven of the top ten films of all time.
 
 [00:34:15] Art Bell:  
 Wow!
@@ -596,7 +602,13 @@ It's it stuns people in the whole UFO movement. But Jung was riveted by this as 
 Yes.
 
 [01:07:05] Phil Cousineau:  
-Images of circles have always been healing forces for people. And so he looked back and he saw, as you must well know, and I write about in the book, the first rash of sightings was 1947, and it's right after the cataclysm of World War II, the Hiroshima bombings, were in were beginning to heat up the war with the Soviets, and in many, many ways the world soul, to coin a phrase, is fractured. It's split right down the middle. We, you know, we lost 50 million people in World War II. 50 million people. That's right. That's a wound that this that the planet has not healed yet. And Jung's notion was quite amazing. It said that people have extraordinary powers when they are in a catastrophe, and what they do is spontaneously project images out there, and they see gods, and they see images from the heavens that come down to save them. Now, that's a psychological way of looking at this, and it does it. It doesn't debunk people's actual sightings. People are seeing something. There's no doubt about it. But the point I try to wrap up with in the book, I call the reenchantment of the night sky. Now, as someone who loves the constellations, who loves stars, who loves going camping, you know, lay on your back in the Grand Canyon and look at the stars, and isn't it one of the most miraculous things in life?
+Images of circles have always been healing forces for people. And so he looked back and he saw, as you must well know, and I write about in the book, the first rash of sightings was 1947, and it's right after the cataclysm of World War II, the Hiroshima bombings, were in were beginning to heat up the war with the Soviets, and in many, many ways the world soul, to coin a phrase, is fractured. It's split right down the middle. We, you know, we lost 50 million people in World War II. 50 million people.
+
+[01:07:40] Art Bell:  
+That's right.
+
+[01:07:40] Phil Cousineau:  
+That's a wound that this that the planet has not healed yet. And Jung's notion was quite amazing. It said that people have extraordinary powers when they are in a catastrophe, and what they do is spontaneously project images out there, and they see gods, and they see images from the heavens that come down to save them. Now, that's a psychological way of looking at this, and it does it. It doesn't debunk people's actual sightings. People are seeing something. There's no doubt about it. But the point I try to wrap up with in the book, I call the reenchantment of the night sky. Now, as someone who loves the constellations, who loves stars, who loves going camping, you know, lay on your back in the Grand Canyon and look at the stars, and isn't it one of the most miraculous things in life?
 
 [01:08:32] Art Bell:  
 It is, of course, yes. I have one more little thing to drop upon you. I have been doing shows, of course, on this sort of thing now for years and years. It was oh, I don't know now, a couple of years ago, that I decided I would try with millions of listeners, people interested in ufology, I would try a grand experiment, and so I suggested to the audience that we all concentrate, or as many as I could talk into it, concentrate at a specific time, asking whoever it is up there to show themselves in our skies over a major city somewhere. Within two weeks of that, actually less, we had the most remarkable mothership kind of sighting seen by hundreds or thousands of people in Phoenix, Arizona. Now, maybe something, maybe nothing, but again, it goes back to: I wonder if we are the creators of this phenomenon.
@@ -608,7 +620,19 @@ I suspect so. With the vast majority of sightings, in my book on UFOs, I actuall
 Dragons.
 
 [01:10:07] Phil Cousineau:  
-And this was recorded frequently throughout European history, and that's nevertheless Chinese history, which I'm not as familiar with. But there have been sightings in the sky of tremendous powers, colorful characters, and saving figures. Yes. The gods coming down to save us. That's the parallel. So what I try to do with the book is be very playful, rather than say this is the first time in human history that anything like this has ever happened, which is extremely dubious, and it's just being pretty unaware of history. Just find the parallels, look back, compare these things with other realms, with other periods of history, and then make up your own conclusion. But again, the glory of this, and part of it began with the sightings in '47, and then I think really accelerated with science fiction films, peaking with a movie like Close Encounters of the Third Kind.
+And this was recorded frequently throughout European history, and that's nevertheless Chinese history, which I'm not as familiar with. But there have been sightings in the sky of tremendous powers, colorful characters,
+
+[01:10:22] Art Bell:  
+Oh yes.
+
+[01:10:22] Phil Cousineau:  
+and saving figures.
+
+[01:10:24] Art Bell:  
+Yes.
+
+[01:10:24] Phil Cousineau:  
+The gods coming down to save us. That's the parallel. So what I try to do with the book is be very playful, rather than say this is the first time in human history that anything like this has ever happened, which is extremely dubious, and it's just being pretty unaware of history. Just find the parallels, look back, compare these things with other realms, with other periods of history, and then make up your own conclusion. But again, the glory of this, and part of it began with the sightings in '47, and then I think really accelerated with science fiction films, peaking with a movie like Close Encounters of the Third Kind.
 
 [01:11:02] Art Bell:  
 Right.
@@ -686,7 +710,13 @@ $14.95.
 Okay, very good. We've got lots of people who would like to talk to you, and we'll get to that in just one second. I said at the beginning of this hour that I think there are going to be a lot of people that get exactly what we're discussing tonight, and a lot of people sitting out there scratching their heads, saying no no no, this is just a show about coincidental things, and they just are not going to understand the concept of synchronicity, are they?
 
 [01:18:39] Phil Cousineau:  
-Well, the world seems to be divided right down the middle that way. Yes. I remember my father chastising me when I was a boy with a phrase like, "Oh Philip, you make mountains out of molehills." Remember that old phrase?
+Well, the world seems to be divided right down the middle that way.
+
+[01:18:43] Art Bell:  
+Yes.
+
+[01:18:43] Phil Cousineau:  
+I remember my father chastising me when I was a boy with a phrase like, "Oh Philip, you make mountains out of molehills." Remember that old phrase?
 
 [01:18:51] Art Bell:  
 Yes, I certainly do.
@@ -974,7 +1004,13 @@ You know, remember the movie Doctor Zhivago.
 I've seen it many times.
 
 [01:40:42] Phil Cousineau:  
-Yeah, it's a brilliant one, right? An incredible book by Boris Pasternak, the Russian author. Yes. Well, when that book first came out in 1961, the English and the American critics just crucified him. There was one very mean critic in London who actually said, "We know this is an important book. It's full of all this amazing symbolism and so on, but really, Boris, there are so many coincidences in this book. Who can possibly believe it?" Just for example, one, if anybody can remember, Doctor Zhivago, played by Omar Sharif, exiles himself out into Siberia, and lo and behold, he comes across. Was it Julie Christie?
+Yeah, it's a brilliant one, right? An incredible book by Boris Pasternak, the Russian author.
+
+[01:40:47] Art Bell:  
+Yes.
+
+[01:40:47] Phil Cousineau:  
+Well, when that book first came out in 1961, the English and the American critics just crucified him. There was one very mean critic in London who actually said, "We know this is an important book. It's full of all this amazing symbolism and so on, but really, Boris, there are so many coincidences in this book. Who can possibly believe it?" Just for example, one, if anybody can remember, Doctor Zhivago, played by Omar Sharif, exiles himself out into Siberia, and lo and behold, he comes across. Was it Julie Christie?
 
 [01:41:20] Art Bell:  
 Yes.

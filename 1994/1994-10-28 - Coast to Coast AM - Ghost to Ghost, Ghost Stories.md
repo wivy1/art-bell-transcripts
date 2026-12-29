@@ -1850,7 +1850,19 @@ It does. Oh yes, it does.
 [02:07:02] Caller 26 (Therese):  
 Okay. And after she said my name two or three times, she just kind of vanished, and I felt at peace. I wasn't afraid, and I didn't really even think anything more about it than getting up to get a drink of water. It just seemed totally natural to me.
 
-And later on that morning, when everybody was up about 9 o'clock, my mother called, and when the phone rang, I said to my brother and to my dad, "That's Mom. Grandma died last night." And they looked at me like I was nuts. And my brother said, "Yeah, sure." And he picked up the phone, and it was my mother saying my grandmother had died in New Mexico at three o'clock in the morning. Wow. While the time changed, it was exact same time I heard my name being called. Wow. And I've always felt that that was her way of making peace. And I never felt any guilt. I just felt like she understood. And it was just kind of a neat experience.
+And later on that morning, when everybody was up about 9 o'clock, my mother called, and when the phone rang, I said to my brother and to my dad, "That's Mom. Grandma died last night." And they looked at me like I was nuts. And my brother said, "Yeah, sure." And he picked up the phone, and it was my mother saying my grandmother had died in New Mexico at three o'clock in the morning.
+
+[02:07:38] Art Bell:  
+Wow.
+
+[02:07:38] Caller 26 (Therese):  
+Well, with the time change, it was exact same time I heard my name being called.
+
+[02:07:43] Art Bell:  
+Wow.
+
+[02:07:43] Caller 26 (Therese):  
+And I've always felt that that was her way of making peace. And I never felt any guilt. I just felt like she understood. And it was just kind of a neat experience.
 
 And the next one kind of has to do with an angel.
 
@@ -2198,7 +2210,13 @@ All right.
 [02:28:17] Caller 33 (Mike):  
 One of my employees came into work, and he has some weird dreams sometimes, but he came in and he says, "I got to tell you about this dream." And he says, "I had this dream that I was standing in a front yard of a house, and I was filming with this old video camera that my mom had given me."
 
-And he was standing there, and there was a white picket fence, and there was an open gate, and his girlfriend's- let's see. His- oh, first of all, his- his mother came walking through the gate, and his mother had just died this past- I think it was February. Oh. And then following her was his girlfriend's father, or no, grandfather.
+And he was standing there, and there was a white picket fence, and there was an open gate, and his girlfriend's- let's see. His- oh, first of all, his- his mother came walking through the gate, and his mother had just died this past- I think it was February.
+
+[02:29:05] Art Bell:  
+Oh.
+
+[02:29:06] Caller 33 (Mike):  
+And then following her was his girlfriend's father, or no, grandfather.
 
 [02:29:13] Art Bell:  
 This is all in the dream.

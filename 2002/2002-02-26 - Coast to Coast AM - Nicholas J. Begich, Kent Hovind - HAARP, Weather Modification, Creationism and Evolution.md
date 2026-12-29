@@ -824,7 +824,7 @@ Well, I don't know. I'm sure quite a few of the species are totally extinct. The
 Oh yes,
 
 [01:00:02] Kent Hovind:  
-And there have been a lot of sightings. If you go to `drdino.com`, my website, you can see, just abbreviate dr, you can see pictures like the one that washed up on the beach in California, 1925, that had a neck 20 feet long. The people that examined it said, "Man, this is a pliosaurus." There's a missionary friend of mine who's been in the Congo swamp for 42 years. Oh, it's the largest swamp in the world. It's bigger than the whole state of- about the same size as Illinois.
+And there have been a lot of sightings. If you go to `drdino.com`, my website, you can see, just abbreviate doctor, D-R, you can see pictures like the one that washed up on the beach in California, 1925, that had a neck 20 feet long. The people that examined it said, "Man, this is a pliosaurus." There's a missionary friend of mine who's been in the Congo swamp for 42 years. Oh, it's the largest swamp in the world. It's bigger than the whole state of- about the same size as Illinois.
 
 [01:00:31] Art Bell:  
 That's big.
@@ -1643,7 +1643,7 @@ Okay, there's your answer. Miracle. You're going to have to settle for a miracle
 That's the best I can do.
 
 [01:38:34] Caller 8:  
-The second one is how does the Earth become the center of the universe, and the sun and everything else evolve, rather, revolved around the Earth, and we've had people like Copernicus and Da Vinci gone ahead and hung by the church, but because of their belief and proof otherwise.
+The second one is how did the Earth become the center of the universe, and the sun and everything else evolve, rather, revolved around the Earth, and we've had people like Copernicus and Da Vinci gone ahead and hung by the church, but because of their belief and proof otherwise.
 
 [01:38:56] Kent Hovind:  
 Well, first, the church that did that is a far cry different from the church that I would belong to. Okay, and the people who have questioned, you know, established dogma have often encountered, you know, pretty harsh resistance. Same thing today when you question evolution, which is the current established dogma, you know, you lose your job, you lose your government grants, you know lose your teaching position. It's pretty incredible the persecution in America against those who dare to question this evolution mentality. As far as the Earth being the center, I taught Earth science for 15 years as one of the sciences I taught, and there's no question we're the third planet out. You know, the Sun is the center of our little solar system. I don't think anybody knows exactly where the center of the universe is. Of course, from our perspective, we see stars about the same all directions. So maybe we are the center. I don't know.

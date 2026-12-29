@@ -214,7 +214,13 @@ All right, we're about out of time. Last question: What would you want people to
 A couple of things. First of all, just be aware they can be on your site and on our website, `disclosureproject.org`. They can read this assessment. They can also read this other thing, the When Secrecy of Disclosure, sort of secrecy, which goes into greater detail on that. I think the other thing is that people can help us identify more of these direct witnesses to deception. We are actively looking to put under affidavit people who have knowledge of this scheme and who are willing to come forward, preferably identify, but if they are not identified, so long as we can have them vouch for, we will work with them. So people who can contact me at our website, `disclosureproject.org`, and and get us those that information of those sorts of people, both victims of these events as well as people who were had firsthand knowledge.
 
 [00:41:36] Art Bell:  
-You got it, doctor. We're out of time. Thank you. Great. Good night
+You got it, doctor. We're out of time. Thank you.
+
+[00:41:38] Steven M. Greer:  
+Great.
+
+[00:41:38] Art Bell:  
+Good night.
 
 [00:41:39] Steven M. Greer:  
 And happy birthday.

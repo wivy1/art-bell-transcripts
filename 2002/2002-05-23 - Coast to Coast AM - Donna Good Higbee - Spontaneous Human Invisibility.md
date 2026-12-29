@@ -66,7 +66,13 @@ Well, you know, I'm calling from an Orthodox Christian perspective, and I don't 
 Oh, there's many of you.
 
 [00:25:48] Caller 1:  
-Oh, really? Oh, that's good. Well, I was just really intrigued and very interested in the other night's guest, Mr. Jameison?
+Oh, really?
+
+[00:25:49] Art Bell:  
+Oh, yes. Sure.
+
+[00:25:49] Caller 1:  
+Oh, that's good. Well, I was just really intrigued and very interested in the other night's guest, Mr. Jameison?
 
 [00:25:57] Art Bell:  
 Yes.

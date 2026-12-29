@@ -2850,7 +2850,7 @@ Okay.
 And so I mean, you know, go to the bookstore.
 
 [03:45:15] Caller 18 (Dean):  
-Okay.
+Okay, and I'll get your address.
 
 [03:45:16] Dannion Brinkley:  
 Or you know, send me the money and I'll send you the book.

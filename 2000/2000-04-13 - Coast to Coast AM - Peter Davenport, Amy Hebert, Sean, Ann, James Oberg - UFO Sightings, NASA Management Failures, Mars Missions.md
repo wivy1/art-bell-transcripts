@@ -1832,7 +1832,19 @@ I sure would like them to. They, I think they were embarrassed by it, and it was
 Boy, Wildcard line, you're on the air with James Oberg. Good morning.
 
 [02:36:38] Caller 5 (Marcel):  
-Hello, Art. Hi. It's good to get a chance to talk to you again. This is Marcel calling from Massachusetts.
+Hello, Art.
+
+[02:36:39] Art Bell:  
+Hi.
+
+[02:36:39] Caller 5 (Marcel):  
+It's good to get a chance to talk to you again.
+
+[02:36:41] Art Bell:  
+Sure.
+
+[02:36:41] Caller 5 (Marcel):  
+This is Marcel calling from Massachusetts.
 
 [02:36:42] Art Bell:  
 Yes, sir.

@@ -545,13 +545,13 @@ Right, of course. Yes.
 So there will be so much pressure to stop it. It will stop immediately. Yes, a lot of loss of life.
 
 [00:58:56] Art Bell:  
-I recently, I put a link up on the website. I don't know if you happened to catch it. It was a tour through Chernobyl by this young lady. It was
+I recently, I put a link up on the website. I don't know if you happened to catch it. It was a tour through Chernobyl by this young lady who-
 
 [00:59:05] Edward A. Dames:  
-Great.
+It was great.
 
 [00:59:05] Art Bell:  
-You saw it. Oh, good.
+You saw it. Oh, good, you saw it.
 
 [00:59:07] Edward A. Dames:  
 It was. It was incredible.
@@ -1484,7 +1484,13 @@ Ah, but only after.
 Only after, I'm sorry to say.
 
 [02:04:33] Art Bell:  
-Clearly, they would be aware of what's going to happen. Yes. And could they intervene?
+Clearly, they would be aware of what's going to happen, yes?
+
+[02:04:37] Edward A. Dames:  
+Yes.
+
+[02:04:40] Art Bell:  
+And could they intervene?
 
 [02:04:45] Edward A. Dames:  
 I don't know.

@@ -2922,10 +2922,10 @@ Really, be boring. Actually.
 Oh no, not to me. It wouldn't be.
 
 [02:50:14] Art Bell:  
-You'd just enjoy. See, one person has pain, and then they there goes
+You'd just enjoy. See, one person has pain, and then they enjoy-
 
 [02:50:17] Caller 38 (Sue):  
-My gosh! Oh my god! You know, it'd just be really neat. you know. Because well, we just went through it, so.
+There goes my DOS! Oh my god! You know, it'd just be really neat. you know. Because well, we just went through it, so.
 
 [02:50:23] Art Bell:  
 Nah, you don't want to hear somebody screaming and yelling on the radio. Thank, thank you very much, Sue. No. No, that's a private moment between a man and his computer. Excuse me, Sue. Well, even in your case, it was your brother. You said. Computers become. Well, see, now I'm speaking nicely of machines, and I shouldn't be doing that because I'm angry at one at the moment. Wildcard line, you're on the air.

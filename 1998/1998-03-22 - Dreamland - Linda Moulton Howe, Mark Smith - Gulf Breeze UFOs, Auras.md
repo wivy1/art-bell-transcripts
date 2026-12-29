@@ -1040,10 +1040,10 @@ You're basically just reinforcing everything we've talked about tonight. It is m
 Well, yeah. I mean, if you're sick, it's going to affect the electrical flow of your bio electrical metabolism, and that's going to affect the field around you, and it's going to show up.
 
 [01:38:00] Mark Smith:  
-Absolutely, that's.
+Absolutely. That's exactly right.
 
 [01:38:01] Caller 1 (John):  
-And there is actual for all you skeptics out there, there is hard science behind what he's talking about.
+I mean, there is actual for all you skeptics out there, there is hard science behind what he's talking about.
 
 [01:38:06] Art Bell:  
 All right, caller, I really appreciate it. Thank you. And Mark, hold on, we're at the bottom of the hour. And again, his book, which seems to me like a book I'm going to have to read is I bet one you're going to have to read too. It's called Auras: See Them in Only 60 Seconds, and you can get it by calling 24 hours a day, or you can get it nationwide in bookstores. But otherwise, 24 hours a day, you can call 1-800-THE-MOON. That's a great number, 1-800-THE-MOON, and order it. I'm Art Bell from an area near Dreamland. This is Dreamland.

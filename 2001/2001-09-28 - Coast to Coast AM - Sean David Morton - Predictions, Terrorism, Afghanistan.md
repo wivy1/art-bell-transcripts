@@ -77,7 +77,13 @@ A lot of heroes.
 Mm-hmm. Bless you for taking my call. I saw above the smoke of the buildings, the smoke was rising very slowly, and you saw. I haven't seen that. I've seen it, but I and I see the devil sort of in that above the buildings.
 
 [00:09:27] Art Bell:  
-Oh, the devil face in the smoke. It's so obvious. Oh yeah. It reaches out and knocks you right in the nose.
+Oh, the devil face in the smoke. It's so obvious.
+
+[00:09:29] Caller 2 (Maggie):  
+Oh yeah.
+
+[00:09:29] Art Bell:  
+It reaches out and knocks you right in the nose.
 
 [00:09:31] Caller 2 (Maggie):  
 I know it, and but above the buildings and the smoke, it was rising very slowly. If you can imagine, a huge, giant eagle, our symbol, with his wings folded to his side, two huge eyes looking down on a huge bill, looking down on this scene, and he was angry, an angry eagle. And I wish that's what they call this. This angry eagle. Yeah, angry eagle. I think it'd be one. It's got a lot of bite to it. And the other thing is, Tommy, I've got a cat too. He wants to talk. We are inundated here in Ohio with chemtrails. Every beautiful clear day ends up with chemtrails, X's and boxes. And I wish during that week of no fly zones over here,
@@ -879,7 +885,13 @@ So, when suddenly that war ended, and then we decided that we needed a bad guy i
 Well, I don't know if we said go right ahead. I think we did say it's essentially not our business.
 
 [01:16:17] Sean David Morton:  
-Not our business, right? And when he did it, we were all surprised. And of course, what Saddam was doing is that the Kuwaitis, Kuwait used to be part of Iraq for 3,000 years, up until it was divided into a separate emirship by the British in 1959, and they were slant drilling underneath the border into the Iraqi oil fields. That's right. They'd gone into the World Court. That's why they lit all the oil fields on fire on their way out. Saddam is the only. I hate to say this because he's such a bad guy, but he's the only stabilizing influence in that area.
+Not our business, right? And when he did it, we were all surprised. And of course, what Saddam was doing is that the Kuwaitis, Kuwait used to be part of Iraq for 3,000 years, up until it was divided into a separate emirship by the British in 1959, and they were slant drilling underneath the border into the Iraqi oil fields,
+
+[01:16:34] Art Bell:  
+That's right.
+
+[01:16:34] Sean David Morton:  
+which they'd gone into the World Court. That's why they lit all the oil fields on fire on their way out. Saddam is the only. I hate to say this because he's such a bad guy, but he's the only stabilizing influence in that area.
 
 [01:16:45] Art Bell:  
 And that's why we keep him there. That's why we didn't go in and finish the job off because of who we were afraid of what might come next.
@@ -1038,7 +1050,19 @@ Actually, 1993 was the failed basement bombing of the World Trade Center. So it'
 You bet.
 
 [01:41:35] Sean David Morton:  
-Completely different from the coverage of the Oklahoma City bombing, where the story changed like every five minutes. First, it's a brown car, then it's a van, then it's a truck, then it's five guys. Now it's one guy. That's right. Two explosions. So this one was very open in a lot of different ways, which you know points to me that you know there's a lot of people saying oh maybe the government was behind this. You know I don't think so. I don't think that they would blow up a financial center. I mean, they would probably hit something symbolic that didn't really strike at the heart of the you know the world global banking system.
+Completely different from the coverage of the Oklahoma City bombing, where the story changed like every five minutes. First, it's a brown car, then it's a van, then it's a truck,
+
+[01:41:44] Art Bell:  
+Mm-hmm.
+
+[01:41:44] Sean David Morton:  
+then it's five guys. Now it's one guy,
+
+[01:41:46] Art Bell:  
+That's right.
+
+[01:41:46] Sean David Morton:  
+then it's two explosions. So this one was very open in a lot of different ways, which you know points to me that you know there's a lot of people saying oh maybe the government was behind this. You know I don't think so. I don't think that they would blow up a financial center. I mean, they would probably hit something symbolic that didn't really strike at the heart of the you know the world global banking system.
 
 [01:42:06] Art Bell:  
 No, I don't buy into that.
@@ -1184,7 +1208,13 @@ Was I think we were supposed to be last year? I think when this was all going to
 What is going on?
 
 [01:54:24] Sean David Morton:  
-Well, isn't unusual that it's actually anything that anything weird that happens as far as cycles 23 is a very odd mystical number, and this was why. Let me throw this in where I was just completely stumped on a lot of things this year. The stock market, as you know, goes by solar cycles because I think that it triggers, and I think a lot of the war and a lot of what's happening right now is, whenever the sun goes crazy like this, it triggers the limbic system, which is the reptilian mind, if you will, that only operates on, fight, flight, or sex. Sure. Can I eat it? Can I run away from it, or can I have sex with it? Those are basically the three main instincts that you know, which is what the markets run off too. I don't know about the sex market, you know what I call the three Fs, but I won't get into that.
+Well, isn't unusual that it's actually anything that anything weird that happens as far as cycles 23 is a very odd mystical number, and this was why. Let me throw this in where I was just completely stumped on a lot of things this year. The stock market, as you know, goes by solar cycles because I think that it triggers, and I think a lot of the war and a lot of what's happening right now is, whenever the sun goes crazy like this, it triggers the limbic system, which is the reptilian mind, if you will, that only operates on, fight, flight, or sex.
+
+[01:55:01] Art Bell:  
+Sure.
+
+[01:55:02] Sean David Morton:  
+Can I eat it? Can I run away from it, or can I have sex with it? Those are basically the three main instincts that you know, which is what the markets run off too. I don't know about the sex market, you know what I call the three Fs, but I won't get into that.
 
 [01:55:14] Art Bell:  
 Thank you.
@@ -1472,14 +1502,41 @@ Oh, hi. I'm phoning from Mid Canada.
 [02:16:53] Art Bell:  
 Yes, ma'am.
 
-[02:16:54] Caller 15:  
-Yay, Canada. Yeah. Sean, I want to run something by you. Please. You were mentioning the port of Ogden before. Yes. And.
+[02:16:54] Sean David Morton:  
+Yay, Canada.
+
+[02:16:55] Caller 15:  
+Yeah. Sean, I want to run something by you.
+
+[02:17:00] Sean David Morton:  
+Please.
+
+[02:17:00] Caller 15:  
+You were mentioning the port of Ogden before.
+
+[02:17:05] Sean David Morton:  
+Yes.
+
+[02:17:06] Caller 15:  
+And-
 
 [02:17:07] Sean David Morton:  
 Agde, A-G-D-E. It's a kind of a crummy little port in France, but we think it's Los Angeles.
 
 [02:17:12] Caller 15:  
-Yeah. Too get these type of visions in kind of when I'm awake. Right. And what you were saying really made a lot of sense with what I'd been seeing. What I've been seeing is some type of terrorist coming from Victoria on the ferry over to Port Angeles,
+Yeah. I too get these type of visions,
+
+[02:17:17] Sean David Morton:  
+Mm-hmm.
+
+[02:17:17] Caller 15:  
+and kind of when I'm awake.
+
+[02:17:19] Sean David Morton:  
+Right.
+
+[02:17:21] Caller 15:  
+And what you were saying really made a lot of sense with what I'd been seeing. What I've been seeing is some type of terrorist coming from Victoria on the ferry over to Port Angeles,
 
 [02:17:36] Sean David Morton:  
 Okay,

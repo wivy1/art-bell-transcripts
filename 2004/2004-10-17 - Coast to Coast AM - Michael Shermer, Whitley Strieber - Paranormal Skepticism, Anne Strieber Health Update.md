@@ -2380,10 +2380,10 @@ Would you say miracle?
 It's a miracle if we define a miracle as say million to one odds. But if you have enough places to try it, it will happen.
 
 [02:36:44] Art Bell:  
-But we, you know, but here's where it happened.
+But we, you know, but here's where it happened. So...
 
 [02:36:47] Michael Shermer:  
-So yeah, but wherever it happened, they're gonna that the people who it happened to are gonna think like the lotto winner. Wow, what are the odds that I won?
+Yeah, but wherever it happened, they're gonna that the people who it happened to are gonna think like the lotto winner. Wow, what are the odds that I won?
 
 [02:36:56] Art Bell:  
 So you think we're lotto winners? That's why we're here.

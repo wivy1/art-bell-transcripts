@@ -669,10 +669,10 @@ Yeah.
 Okay, lots and lots to talk about. Before we do that, I want to ask you. Last Monday, the Earth had a pretty close encounter with some rock that came within a couple of moon lengths or something of Earth, and I suppose in astronomical terms, pretty close. You know anything about that rock at all?
 
 [00:44:49] William R. Alschuler:  
-No, I'm afraid I don't. I missed that near miss, though. There have been a few others in the last decade that were sort of quickly upon us, and at least one of them looked like it was going to come back on another pass and possibly actually smack us and
+No, I'm afraid I don't. I missed that near miss, though. There have been a few others in the last decade that were sort of quickly upon us, and at least one of them looked like it was going to come back on another pass and possibly actually smack us.
 
 [00:45:05] Art Bell:  
-Hit us. Yeah.
+And hit us. Yes.
 
 [00:45:06] William R. Alschuler:  
 But when work was done after the near pass, the near miss, some more work was done on the orbit. It was pretty much discounted and decided that the thing would not come closer than the orbit of the Moon the next time around.
@@ -1857,7 +1857,13 @@ That's a good question. I suppose for something that's a mile in diameter, we mi
 That would have a fair amount of mass and energy.
 
 [02:04:17] William R. Alschuler:  
-Right. Absolutely. I mean, there's a crew of people also who might be interested in actually putting it into orbit around the Earth, capturing it as a new moon. And if it were a rocky item, it probably would have a reasonable proportion of metals, and might form a sort of orbital mine, where extraction of the metals would allow you to do major construction in space, either build space stations or ships, without having to leave Earth to do it.
+Right. Absolutely.
+
+[02:04:17] Art Bell:  
+Yes.
+
+[02:04:18] William R. Alschuler:  
+I mean, there's a crew of people also who might be interested in actually putting it into orbit around the Earth, capturing it as a new moon. And if it were a rocky item, it probably would have a reasonable proportion of metals, and might form a sort of orbital mine, where extraction of the metals would allow you to do major construction in space, either build space stations or ships, without having to leave Earth to do it.
 
 [02:04:45] Art Bell:  
 As a matter of curiosity, something a rock, say a mile or so in diameter, how far out in orbit? How far out would you get that, and would it be safe to have it out there orbiting about? The Moon, of course, is what, 250-some thousand miles away.

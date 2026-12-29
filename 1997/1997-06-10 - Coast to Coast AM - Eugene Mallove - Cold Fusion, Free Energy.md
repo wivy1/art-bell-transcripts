@@ -758,7 +758,13 @@ And it just seems like it's it. You know, is what is Joan Lunden and the other f
 Actually, that's a very good question because I understand this has already been taped. In other words, it is. Is that correct? Is that correct?
 
 [01:25:00] Eugene Mallove:  
-This probably won't be a very big segment, but as TV goes, my understanding it might be something like a four or five minute segment. As I say, it's been done in the past with less lesser performance, talked about and verified by other scientists on Good Morning America about a year ago, and also on Nightline. But it is being followed closely, and now we're seeing a rather quantum leap because of two things: we're seeing not only a much higher performance level over a long period of time, but we're also seeing what Art earlier mentioned, the transmutation of elements. That is taking radioactivity, okay, which indubitably exists in the system at the start, and then goes down, is dramatically reduced over a period of time, hours, not billions of years, and we get rid of the radioactive waste. By the way, they're not the only people that have done this. There are some other groups that we will be reporting on in Infinite Energy, we, in magazine, we have concrete evidence in hand that this process of reducing radioactivity, that is transmuting elements, what shall we call the back door of cold fusion, the opposite side of it, has occurred. The data seems to me to be without question, is extremely carefully done, and I have no doubt about it at all. It has enormous implications for the state of Nevada, to say the least.
+This probably won't be a very big segment, but as TV goes, my understanding it might be something like a four or five minute segment. As I say, it's been done in the past with less lesser performance, talked about and verified by other scientists on Good Morning America about a year ago, and also on Nightline. But it is being followed closely, and now we're seeing a rather quantum leap because of two things: we're seeing not only a much higher performance level over a long period of time, but we're also seeing what Art earlier mentioned, the transmutation of elements. That is taking radioactivity, okay, which indubitably exists in the system at the start, and then goes down, is dramatically reduced over a period of time, hours, not billions of years, and we get rid of the radioactive waste.
+
+[01:25:53] Art Bell:  
+That's incredible.
+
+[01:25:53] Eugene Mallove:  
+By the way, they're not the only people that have done this. There are some other groups that we will be reporting on in Infinite Energy, we, in magazine, we have concrete evidence in hand that this process of reducing radioactivity, that is transmuting elements, what shall we call the back door of cold fusion, the opposite side of it, has occurred. The data seems to me to be without question, is extremely carefully done, and I have no doubt about it at all. It has enormous implications for the state of Nevada, to say the least.
 
 [01:26:25] Art Bell:  
 Yes, sir. He also asked about our space program.
@@ -1013,10 +1019,13 @@ Well, it's true too that we don't understand electricity to its full extent. But
 Oh yes, I have to agree. And then there's one more thing. Obviously, they did not expect this result. Whatever engineering they did to be able to try and draw a predicted amount of electricity and use it. So whatever occurred was obviously unexpected. That would be a fair observation, considering the thing broke in half.
 
 [01:41:15] Eugene Mallove:  
-Yes, agreed.
+Yes.
 
 [01:41:15] Caller 3:  
-But why not try it again to see if that same anomaly?
+Agreed, but why not try it again to see if that same anomaly occurs?
+
+[01:41:18] Eugene Mallove:  
+Oh, absolutely.
 
 [01:41:19] Art Bell:  
 I absolutely agree with you. And by the way, what are you doing in Belize?

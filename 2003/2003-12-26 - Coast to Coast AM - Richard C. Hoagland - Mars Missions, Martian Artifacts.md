@@ -290,7 +290,19 @@ I mean, how many airlines now have reported, you know, stunning examples of peop
 Yes, of course.
 
 [00:18:25] Richard C. Hoagland:  
-And then had to call the FBI and say, Hey, by the way, there they are. Yep. So even in an era of incredible paranoia about security, there is no real security if you're determined. So the space program has stood naked because it was a civilian space program to begin with.
+And then had to call the FBI and say, Hey, by the way,
+
+[00:18:28] Art Bell:  
+Yep.
+
+[00:18:28] Richard C. Hoagland:  
+There they are.
+
+[00:18:29] Art Bell:  
+Yep.
+
+[00:18:29] Richard C. Hoagland:  
+So even in an era of incredible paranoia about security, there is no real security if you're determined. So the space program has stood naked because it was a civilian space program to begin with.
 
 [00:18:42] Art Bell:  
 But the very theory that would embody the final screwdriver action, essentially, you're trying to tell us occurred, would have to be gigantic in the sense of very high level people having made a decision that, ooh, there's secret stuff on Mars and we can't let the people see it, and so we're going to have to stop all these spacecraft going up from all these different places, and by nature that would be a very high level operation. At least you'd have to agree with that.
@@ -421,11 +433,29 @@ So we have a member of the agency, the CIA, who sees something with a colleague 
 [00:28:45] Art Bell:  
 Well, you and I both agree that something - what's the right word?
 
-[00:28:50] Richard C. Hoagland:  
-Something.
+[00:28:52] Richard C. Hoagland:  
+Untoward?
 
-[00:28:53] Art Bell:  
-Yeah. Yes, I guess. Anomalous. Yes, I guess. Politically incorrect. Yes, all of that is going on. That something is being tampered with, and something is woefully wrong. Let's go back to basics. Beagle 2. Exactly. It just has not.
+[00:28:52] Art Bell:  
+Something. Yeah. Yes, I guess.
+
+[00:28:56] Richard C. Hoagland:  
+Anomalous?
+
+[00:28:57] Art Bell:  
+Yes, I guess.
+
+[00:28:58] Richard C. Hoagland:  
+Politically incorrect?
+
+[00:29:00] Art Bell:  
+Yes, all of that is going on. That something is being tampered with, and something is woefully wrong. Let's go back to basics. Beagle 2.
+
+[00:29:11] Richard C. Hoagland:  
+Exactly.
+
+[00:29:11] Art Bell:  
+It just has not.
 
 [00:29:13] Richard C. Hoagland:  
 No, I may surprise you here, but I don't think Beagle 2 has fallen prey to this problem. I think Beagle 2, if in fact it is lost, and we don't know that yet. In fact, about half an hour ago, when you were just coming on the air,
@@ -1157,7 +1187,13 @@ Yes.
 That geometry is not the way mesas work. Not the way rocks, you know, sedimentary rocks pile up. Not the way geology splits things. This is anomalous in two ways. It's incredibly reflective before the sun is up, and it's incredibly geometric. In other words, it's look to me. This is the smoking gun image, Art, I have been working toward for 20.
 
 [01:09:08] Art Bell:  
-Why is it a smoking gun? What is it about the reflectivity of this? Certainly odd. I'll give you without the sun being appropriately high to be doing this, and even if it was, it wouldn't reflect like this. No. So what accounts for this amount of reflectivity?
+Why is it a smoking gun? What is it about the reflectivity of this? Certainly odd. I'll give you without the sun being appropriately high to be doing this, and even if it was, it wouldn't reflect like this.
+
+[01:09:19] Richard C. Hoagland:  
+No.
+
+[01:09:20] Art Bell:  
+So what accounts for this amount of reflectivity?
 
 [01:09:23] Richard C. Hoagland:  
 Well, unless the thing was solid obsidian, which is of course a volcanic extrusion.
@@ -1397,10 +1433,16 @@ Well, are you referring to? You don't know the photograph number, huh?
 It's number twelve, I believe. No, I'm sorry, it's not number twelve. It would be number seven.
 
 [01:19:01] Art Bell:  
-Well, okay, seven. Seven is a graph, Richard. DePalma's spinning ball. No, no, no, no, no, no.
+Well, okay, seven. Seven is a graph, Richard. DePalma's spinning ball experiment.
 
-[01:19:09] Richard C. Hoagland:  
-No, that is number six. No. Which was supposed to put it in the queue?
+[01:19:08] Richard C. Hoagland:  
+No, no, no, no, no, no. No, that is number six.
+
+[01:19:11] Art Bell:  
+No.
+
+[01:19:13] Richard C. Hoagland:  
+Which was supposed to put it in the queue?
 
 [01:19:15] Art Bell:  
 No, no, Richard, it's number seven. DePalma's spinning ball experiment.
@@ -1724,7 +1766,13 @@ We're dealing with really fundamental core beliefs, and I'm telling you right no
 Well, I watched.
 
 [01:40:28] Art Bell:  
-And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now 300 million people in America, whatever the current figure is. It's a lot.
+And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people.
+
+[01:40:36] Richard C. Hoagland:  
+Yes.
+
+[01:40:37] Art Bell:  
+And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now 300 million people in America, whatever the current figure is. It's a lot.
 
 [01:40:54] Richard C. Hoagland:  
 Yeah, it's coming up on 300 million.
@@ -2360,7 +2408,13 @@ Well,
 Well, the Bible is very clear about what the Nephilim were, and that they were not fully us.
 
 [02:17:34] Caller 2:  
-But, I think this subject would challenge every Christian to totally evaluate how they believe. Exactly. And they have to really, you know, we really have to wait for the evidence to be given to us. Are they? Is this a separate species, or are they our descendants? Is the Bible true?
+But, I think this subject would challenge every Christian to totally, totally evaluate how they believe.
+
+[02:17:41] Richard C. Hoagland:  
+Exactly.
+
+[02:17:43] Caller 2:  
+And they have to really, you know, we really have to wait for the evidence to be given to us. Are they? Is this a separate species, or are they our descendants? Is the Bible true?
 
 [02:17:52] Richard C. Hoagland:  
 Well, what does it say in the Bible about the Nephilim? It says they saw that the women of Earth were fair, and they took wives from them, right?
@@ -2651,10 +2705,22 @@ All right, just give me the brief theory. I mean, what did?
 Well, the theory is that you had Mars, which had an enormous catastrophe. Something you know unimaginable happened to that planet. The mainstream guys have come to the conclusion that something catastrophic happened. They don't know what. Our model, which we presented, it's on the website. The Mars tidal paper is that Mars used to orbit a bigger planet out in the asteroid belt, and that planet blew up. You know, there was two options: it could have blown up, or it could have been hit by something.
 
 [02:36:08] Art Bell:  
-You know, it even could have been our sun. No, Richard. Oh yes, it could.
+You know, it even could have been our sun,
+
+[02:36:11] Richard C. Hoagland:  
+No.
+
+[02:36:11] Art Bell:  
+Richard.
+
+[02:36:11] Richard C. Hoagland:  
+No.
+
+[02:36:11] Art Bell:  
+Oh yes, it could. Yes, it could have blown up.
 
 [02:36:12] Richard C. Hoagland:  
-Yes, it could have blown up. Not in this model.
+No, no, no, no, no, no, no. Not, not, not in this model.
 
 [02:36:14] Art Bell:  
 Well, maybe not in that model, but in another model, believe me, it could have been our sun that suddenly had a gigantic storm. There was a-

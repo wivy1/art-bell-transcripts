@@ -1522,10 +1522,10 @@ We didn't understand why the sun was why this behaving that way.
 Oh, I see.
 
 [01:48:09] Edward A. Dames:  
-Was happening at the same time. It didn't make any sense.
+Was happening at the same time. It didn't make any sense, though it does now.
 
 [01:48:11] Art Bell:  
-Oh, okay. Oh, that makes sense.
+Okay. Oh, that makes sense.
 
 [01:48:14] Edward A. Dames:  
 Yeah, it does now. We understand it now.
@@ -1639,7 +1639,7 @@ Yeah, and lately, it seems like there's just an endless supply of ways. Ed, hold
 Okay. Once again, here's Major Ed Dames.
 
 [01:54:49] Edward A. Dames:  
-If I may, I'd like to announce a new video that is out on. You know that each month, I and my partners put on remote viewing workshops in Los Angeles. And for those of you who can't attend the workshops or want to sign up for one, that there's a video that's produced on day one. It's an eight-hour, eight hours condensed into two hours by an Emmy Award-winning editor. And we just completed that, finished that. It comes with a 50-page booklet. It's the products, this, that Mindazzle, the remote viewing training kit, and our training video and our workshops that we use to generate income to allow us to do the public service work that we do.
+If I may, I'd like to announce a new video that is out on. You know that each month, I and my partners put on remote viewing workshops in Los Angeles. And for those of you who can't attend the workshops or want to sign up for one, that there's a video that's produced on day one. It's an eight-hour, eight hours condensed into two hours by an Emmy Award-winning editor. And we just completed that, finished that. It comes with a 50-page booklet. It's the products, this, that Mindazzle, the remote viewing training kit, and our training video and our workshops that we use to generate our income to allow us to do the public service work that we do.
 
 [01:55:35] Art Bell:  
 Yeah, that's how you make your money.

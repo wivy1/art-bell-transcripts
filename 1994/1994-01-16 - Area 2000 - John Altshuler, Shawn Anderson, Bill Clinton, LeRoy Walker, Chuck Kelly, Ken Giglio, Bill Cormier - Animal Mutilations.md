@@ -104,7 +104,7 @@ I think you know, predator may have may may drink blood for sure and tear the me
 Yes,
 
 [00:11:54] John Altshuler:  
-Even the eye, perhaps, and so on. But they will tear the tissue, and generally the tissue will be quite ragged. The area of penetration. It was pretty clear to me that they lost. They don't. They don't hold the bite. The sharpness. It doesn't seem like a practical way to do it.
+Even the eye, perhaps, and so on. But they will tear the tissue, and generally the tissue will be quite ragged. The area of penetration. It was pretty clear to me that they gnaw and tear. They don't. They don't hold the bite. The sharpness. It doesn't seem like a practical way to do it.
 
 [00:12:13] Art Bell:  
 Now, Doctor, are there frequently more than one animal in these trackless situations where they're way out in the middle of nowhere? Have there been multiple attacks? In other words, many dead animals, or typically one?
@@ -192,9 +192,9 @@ Not many cases. There are plenty of them that are in fact considered to be due t
 
 Then the one for cult behavior. I am continually in the process of trying to learn more about cults because I know precious little about them, and there isn't that much known about them except the fact that when cult sacrifices take place, they generally go for two areas. From what I've been able to learn, one of them is the heart, and the second are the sex organs, because it gives courage and special powers for the cultist to be able to be involved in eating or raising the blood of the animal that is being sacrificed.
 
-But it seems to me that if cult behavior were involved in these situations, that they would have to do it very quickly, and certainly by now they would have been caught. And they never happened. They've been caught for sure that are involved in animal death and animal kills, and they have been caught.
+But it seems to me that if cult behavior were involved in these situations, that they would have to do it very quickly, and certainly by now they would have been caught. And they never have been. There've been cults for sure that are involved in animal death and animal kills, and they have been caught a few times.
 
-I know that in India, about a year ago, I received a call from I think it was an investigator from the world who called me about an animal mutilation in India. You know, we have various incidents of animal mutilation cases, but 3 years ago we found a group of people that were, in fact, I think, the cult leaders, killed these animals, caught them, arrested them, and they were going to jail.
+I know that in England, about a year ago, I received a call from, I think it was an investigator from Scotland Yard who called me about an animal mutilation in England. You know, we have various incidents of animal mutilation cases, but 3 years ago we found a group of people that were, in fact, I think, the cult leaders, killed these animals, caught them, arrested them, and they were going to jail.
 
 [00:23:11] Art Bell:  
 As a matter of interest, in that case, since it is documented, what manner of mutilation was there? Were you privy to that knowledge?

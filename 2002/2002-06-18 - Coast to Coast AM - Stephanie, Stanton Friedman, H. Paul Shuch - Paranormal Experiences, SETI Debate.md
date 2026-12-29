@@ -266,7 +266,13 @@ Yeah, I don't know what.
 Or, or it's coming from you.
 
 [00:13:37] Stephanie:  
-I don't know. I don't know. I also had my a cat, another cat that was 17, and he died. And when he died, he died up in our room here. So the night he died, I buried him out in the back. And when he died, you know we were hearing all things up here like thumping and running around. And we were just like scared. My kids were like clinging to me, very scared to death.
+I don't know. I don't know. I also had my a cat, another cat that was 17.
+
+[00:13:42] Art Bell:  
+Mm-hmm.
+
+[00:13:43] Stephanie:  
+And he had died. And when he died, he died up in our room here. So the night he died, I buried him out in the back. And when he died, you know we were hearing all things up here like thumping and running around. And we were just like scared. My kids were like clinging to me, very scared to death.
 
 [00:14:03] Art Bell:  
 Mm-hmm.

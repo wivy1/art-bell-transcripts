@@ -59,7 +59,13 @@ Okay, and that is by decided by committee. That is as you pointed out, decided b
 Astronomy peer review committees.
 
 [00:08:55] Art Bell:  
-All right. In the letter, it suggested the major contribution of Hubble was to estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said, "Our current best preliminary estimate is 40 kilometers or 25 miles." In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate, I'm not sure what the right word would be, a degrading of the sharpness of the photographs since the 1995 photographs. Want to address that?
+All right. In the letter, it suggested the major contribution of Hubble was to estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be?
+
+[00:09:13] Ray Villard:  
+Yes.
+
+[00:09:14] Art Bell:  
+I would presume Dr. Weaver said, "Our current best preliminary estimate is 40 kilometers or 25 miles." In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate, I'm not sure what the right word would be, a degrading of the sharpness of the photographs since the 1995 photographs. Want to address that?
 
 [00:09:57] Ray Villard:  
 Oh wow. Well, Hubble has very sharp vision, but again, if you think of Hale-Bopp, a nucleus 25 miles across that's millions of miles away. If you do a little geometry, you figure out that that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. Estimates were based on the brightness of the nucleus and other behavior.
@@ -254,7 +260,19 @@ I understand. But I would recommend you you know you talk to someone at the SETI
 All right.
 
 [00:28:49] Ray Villard:  
-My understanding too are that these have been interesting, but one shot events. Yes. What I also heard that was interesting was that a number of them were along the galactic plane. Which that is interesting. You have more stars, and you would tend to see more things along there. So those are interesting questions.
+My understanding too, Art, that these have been interesting, but one shot events.
+
+[00:28:54] Art Bell:  
+Yes.
+
+[00:28:54] Ray Villard:  
+What I also heard that was interesting was that a number of them were along the galactic plane. Which
+
+[00:28:59] Art Bell:  
+That is interesting.
+
+[00:29:00] Ray Villard:  
+You have more stars, and you would tend to see more things along there. So those are interesting questions.
 
 [00:29:05] Art Bell:  
 We're actually in the galactic suburbs, aren't we?
@@ -542,7 +560,13 @@ Interested in the Cydonia region. This is a fairly extensive region of what they
 All right, let me address this to Ray. Ray, if there were not a civilization on Earth, cities and other signs of civilization, and we had an orbiting spacecraft or the equivalent of Hubble in Mars orbit, and we looked at Earth, what would we probably conclude about the Giza area of Egypt and the pyramids there? Would we conclude that this is a trick of light and shadow?
 
 [01:11:58] Ray Villard:  
-Oh, that's an interesting question, Art. Let me think about that. I think again, thinking of Hubble, if Hubble were at Mars and at the opposition, like the one we just had, we're talking again about 13 miles per pixel. Yes. So Hubble could not see those pyramids.
+Oh, that's an interesting question, Art. Let me think about that. I think again, thinking of Hubble, if Hubble were at Mars and at the opposition, like the one we just had, we're talking again about 13 miles per pixel.
+
+[01:12:12] Art Bell:  
+Yes.
+
+[01:12:12] Ray Villard:  
+So Hubble could not see those pyramids.
 
 [01:12:16] Art Bell:  
 What about an orbiting orbiting spacecraft? Much as we would have orbiting Mars.
@@ -680,7 +704,13 @@ Radio Network.
 It is. I'm Art Bell, and my guests are Don Savage and Ray Villard, both NASA personnel. Don Savage, the Public Affairs Officer for the Office of Space Science, and Ray Villard, the Public Affairs Officer for Space Telescope Science Institute, have kindly agreed to stay another hour. So we'll try some phone calls here in a bit. No guarantees. I want to talk to you for a second. Again, Don Savage and Ray Villard from NASA, gentlemen, we're back on the air. The question before the top of the hour was an intriguing one, I guess, and that was if NASA, through whatever investigation, whether through Hubble or through one of our probes, were to discover something amazing, life, even intelligent life. I ask first: Would you, as public affairs officers, in your own opinion, honest opinion, be told immediately about that? And then, of course, would the public be told about that? You were beginning to respond to that.
 
 [01:25:52] Don Savage:  
-Yes, this is Don Savage, and let me at least give you, I guess, a true case study of what actually happened when we had the announcement of the Mars Mars fossils, or the possibility that is of Mars on life on Mars. Excuse me. It's a little early in the morning here. Sure. Starting to catch up to me, think. But that occurred last August. We had a major press conference, as you all probably recall, in which we announced the findings that were being published in Science magazine from a team of NASA researchers. Right. That also included a number of researchers from Stanford and other institutions around the country. So it's a fairly extensive team. On that press conference, we also selected an individual not connected with the team who was skeptical of the findings and provided a counterbalance, I guess, to the team, saying what what it is that he felt that they needed to to prove their point.
+Yes, this is Don Savage, and let me at least give you, I guess, a true case study of what actually happened when we had the announcement of the Mars Mars fossils, or the possibility that is of Mars on life on Mars. Excuse me. It's a little early in the morning here. Sure. Starting to catch up to me, think. But that occurred last August. We had a major press conference, as you all probably recall, in which we announced the findings that were being published in Science magazine from a team of NASA researchers.
+
+[01:26:30] Art Bell:  
+Right.
+
+[01:26:31] Don Savage:  
+That also included a number of researchers from Stanford and other institutions around the country. So it's a fairly extensive team. On that press conference, we also selected an individual not connected with the team who was skeptical of the findings and provided a counterbalance, I guess, to the team, saying what what it is that he felt that they needed to to prove their point.
 
 [01:26:59] Art Bell:  
 But they'd been working on that a long time, right?
@@ -779,7 +809,19 @@ I think what we're doing now is starting on a the right path, which is to catalo
 Yeah, plenty that we don't know of. Yeah.
 
 [01:45:53] Don Savage:  
-So what we're doing is working using the partnerships with Air Force, with a number of observatories around the world. We're trying to get this started on a long-term basis to catalog these because once we do over a period of possibly a couple of decades, we we will able be able to determine the orbits of all of them that are out there that could threaten us. Then we'll be in pretty good shape as far as asteroids go. Comets are another matter because they're we we only know of you know Ray, maybe you know this. So there's a certain number, maybe 100 or thereabouts, that are periodic that we know come back on a scheduled basis, like Comet Halley. Sure. But plenty of comets just come in from the outer solar system in this large cloud of comets out there called the Oort cloud. Exactly. That we believe many comets come from. They just swoop in and they swoop back out again, and they travel at tremendous rates of speed. We don't know a whole lot about comets, so that's one of these discovery missions proposed to go look at a comet. I think should be of particular interest. We also have another mission that's going to be launching soon to go look at a comet as well.
+So what we're doing is working using the partnerships with Air Force, with a number of observatories around the world. We're trying to get this started on a long-term basis to catalog these because once we do over a period of possibly a couple of decades, we we will able be able to determine the orbits of all of them that are out there that could threaten us. Then we'll be in pretty good shape as far as asteroids go. Comets are another matter because they're we we only know of you know Ray, maybe you know this. So there's a certain number, maybe 100 or thereabouts, that are periodic that we know come back on a scheduled basis, like Comet Halley.
+
+[01:46:40] Art Bell:  
+Sure.
+
+[01:46:41] Don Savage:  
+But plenty of comets just come in from the outer solar system in this large cloud of comets out there called the Oort cloud.
+
+[01:46:49] Art Bell:  
+Exactly.
+
+[01:46:49] Don Savage:  
+That we believe many comets come from. They just swoop in and they swoop back out again, and they travel at tremendous rates of speed. We don't know a whole lot about comets, so that's one of these discovery missions proposed to go look at a comet. I think should be of particular interest. We also have another mission that's going to be launching soon to go look at a comet as well.
 
 [01:47:10] Art Bell:  
 Don, if something like Shoemaker-Levy 9 had been headed at Earth instead of Jupiter, could we have stopped it? Do we have that technology now?
@@ -839,7 +881,13 @@ Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely agai
 Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
 
 [01:53:16] Ray Villard:  
-Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't follow them.
+Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus.
+
+[01:53:26] Art Bell:  
+Yes.
+
+[01:53:27] Ray Villard:  
+You expect that the nucleus is rotating. The nucleus is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't follow them.
 
 [01:53:57] Art Bell:  
 Understand?
@@ -1070,13 +1118,25 @@ More. All right, my friend. Thank you. That's very kind. I feel the same way abo
 West of the Rockies, you're on the air. Good morning.
 
 [02:22:01] Caller 7:  
-Hey, Art. Just listening on KHVH,
+Hey, Art. Just listening on KHVH, 830 AM.
+
+[02:22:05] Art Bell:  
+Honolulu.
 
 [02:22:07] Caller 7:  
-830 AM Honolulu. Honolulu. On your little commentary, I was just was walking through my mind here, thinking about the government, and it dawned on me that that actually the people make the government. That's right. If we start to having a government that is afraid to act against terrorism or afraid to pay the price from the public for their actions, then truly I think maybe the public opinion is what drives the government. So if we have a government that is afraid to go in like the Peruvian government went in and did their thing, yes, and get out, our government wouldn't do that because the people making the call would pay the price in the case of many
+Honolulu. On your little commentary, I was just was walking through my mind here, thinking about the government, and it dawned on me that that actually the people make the government.
 
-[02:22:59] Caller 7:  
-Hostages being killed.
+[02:22:21] Art Bell:  
+That's right.
+
+[02:22:21] Caller 7:  
+If we start to having a government that is afraid to act against terrorism or afraid to pay the price from the public for their actions, then truly I think maybe the public opinion is what drives the government. So if we have a government that is afraid to go in like the Peruvian government went in and did their thing,
+
+[02:22:46] Art Bell:  
+Yes.
+
+[02:22:47] Caller 7:  
+And get out, our government wouldn't do that because the people making the call would pay the price in the case of many hostages being killed.
 
 [02:22:59] Art Bell:  
 Well, I'm not sure that I would compare what occurred in Peru to, for example, Waco or Ruby Ridge or any of the things that seem to be pushing people with bombs and guns to do things they ought not be doing. I'm not sure I would compare the two. I appreciate your call. I am just so terribly, terribly worried. It's part of what I call the quickening, this escalation, this this coming bloodbath between our government and our citizens, the coming distrust, the increasing distrust rather, the increasing cynicism, even hatred. And as this gentleman did correctly say, we are the government, despite the fact that they are out of control at times. And a lot of us feel we are not properly represented. I assure you that compared to a lot of other systems in the world, our representation remains pretty good. All right, far from perfect, but pretty good. And I would hate to think what might come next if we begin a cycle of violence that ends in a basic change that rewrites that document that we still live by, our Constitution, Bill of Rights, and so forth. West of the Rockies, you're on the air.

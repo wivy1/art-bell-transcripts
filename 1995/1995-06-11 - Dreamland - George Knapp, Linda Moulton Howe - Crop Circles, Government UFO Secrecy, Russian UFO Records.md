@@ -30,7 +30,13 @@ All right.
 That report now from Linda Moulton Howe.
 
 [00:06:50] Tom Blower (recording):  
-Was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green. It was very bright, and it's sort of dancing around in the sky. And at one point, it was like several like white bits dropping off it. You know, like it looked like sparks.
+Was a bright, a very bright green light. It was big. You know, like the traffic light, you see.
+
+[00:06:57] Linda Moulton Howe (recording):  
+Right.
+
+[00:06:58] Tom Blower (recording):  
+It was that kind of green. It was very bright, and it's sort of dancing around in the sky. And at one point, it was like several like white bits dropping off it. You know, like it looked like sparks.
 
 [00:07:12] Linda Moulton Howe (recording):  
 White sparks.
@@ -675,7 +681,13 @@ Oh.
 Big triangular, no sound, no nothing.
 
 [01:02:13] Art Bell:  
-I'm sorry. Where? So- yeah, where are you located again?
+I'm sorry. Where?
+
+[01:02:14] Caller 3 (Wilma):  
+So slow.
+
+[01:02:15] Art Bell:  
+Yeah, where are you located again?
 
 [01:02:16] Caller 3 (Wilma):  
 Fresno, California.

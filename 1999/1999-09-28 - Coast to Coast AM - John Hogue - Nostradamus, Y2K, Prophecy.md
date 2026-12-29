@@ -454,10 +454,10 @@ You don't know about the men in black?
 I think. Yeah, I think somebody coming by and you know, stealing evidence and stuff like that.
 
 [00:36:00] Art Bell:  
-Well, these are the fast black.
+Well, these are the fast black, they call them.
 
-[00:36:02] Caller 4 (Andrew):  
-They call them. Well, these guys, I tell you, they run like a wind. You can see the back of them when they about a half a block away before you even recognize what happened.
+[00:36:04] Caller 4 (Andrew):  
+Well, these guys, I tell you, they run like a wind. You can see the back of them when they about a half a block away before you even recognize what happened.
 
 [00:36:11] Art Bell:  
 All right. Well, I give that story about a 6 on a scale of 10. I'm not saying what you're saying is not so. I mean, over in the vegetable section. I don't spend enough time in grocery store to. Anybody else out there encounter an alien in the vegetable area of the grocery store? Producers, west of the Rockies. You're on the air. Hello.
@@ -625,7 +625,13 @@ Oh, you have it?
 Okay. Thank you, Andy. When I'm motivated, Doctor Bell. He was something else, really something else. East of the Rockies, you're on the air. Hi.
 
 [00:40:53] Caller 7 (Jim):  
-Hello. Hello. Who's this, Art?
+Hello.
+
+[00:40:53] Art Bell:  
+Hello.
+
+[00:40:54] Caller 7 (Jim):  
+Who's this, Art?
 
 [00:40:54] Art Bell:  
 Yes.
@@ -1033,7 +1039,19 @@ Oh yeah, large populations. And the only way to stop it as a pest controller was
 Got you.
 
 [01:25:44] John Hogue:  
-Yeah. All right. Well, what I'm simply saying is that people seem to be acting like mice.
+Yeah. So-
+
+[01:25:44] Art Bell:  
+All right.
+
+[01:25:45] John Hogue:  
+Well, what I'm simply saying is that people-
+
+[01:25:46] Art Bell:  
+Listen, listen.
+
+[01:25:47] John Hogue:  
+seem to be acting like mice.
 
 [01:25:48] Art Bell:  
 People like mice. Yeah, we are. All right, hold on. We'll be right back. From the High Desert, this is Coast to Coast AM. I'm Art Bell.
@@ -2293,7 +2311,16 @@ people get too scared and don't want to look at the positive ways to sort it all
 Ah, yes, it is. Wildcard line. You're on the air with John Hogue. Hello.
 
 [03:17:35] Caller 18:  
-Yeah. Hi, John. Hi, Art. Hi. Hi. Calling from Colette, Canada. And yeah, that just I want to talk about Nostradamus, but the Y2K thing. I've got a buddy at work, Cisco.com. He's been there since the beginning. And I asked him. I said, Hey, all the hype to the side. You know, there's there's so much other. I said, What's the bottom line next year? And he said, Ah, that says a lot of it's overblown. He said, But first two months of next year, there won't be electronic trading going on.
+Yeah. Hi, John. Hi, Art.
+
+[03:17:36] Art Bell:  
+Hi.
+
+[03:17:37] John Hogue:  
+Hi.
+
+[03:17:37] Caller 18:  
+Calling from Colette, Canada. And yeah, that just I want to talk about Nostradamus, but the Y2K thing. I've got a buddy at work, Cisco.com. He's been there since the beginning. And I asked him. I said, Hey, all the hype to the side. You know, there's there's so much other. I said, What's the bottom line next year? And he said, Ah, that says a lot of it's overblown. He said, But first two months of next year, there won't be electronic trading going on.
 
 [03:18:02] Art Bell:  
 Really?

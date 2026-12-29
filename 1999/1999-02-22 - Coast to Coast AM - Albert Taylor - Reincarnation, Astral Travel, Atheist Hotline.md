@@ -924,8 +924,14 @@ That's a natural reaction. The first thing I did was go to the doctor. I didn't 
 [00:50:39] Art Bell:  
 I don't. I mean, if you saw your body being worked on, and you came back and you told the paramedics what they had been doing when you were dead,
 
+[00:50:47] Albert Taylor:  
+Mm-hmm.
+
 [00:50:47] Caller 1:  
 Yeah,
+
+[00:50:48] Art Bell:  
+And they-
 
 [00:50:48] Albert Taylor:  
 And they verified it,
