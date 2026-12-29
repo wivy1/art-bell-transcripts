@@ -97,8 +97,8 @@ Well, then there ought to be a lot of material for you.
 [00:13:18] David John Oates:  
 There's a lot of material for me. Yes, there is. And it's interesting. The you know the more the one of the things I teach my analysts, you know, when they're interviewing people, sometimes, you know, there's a tendency on my analysts to push them to tell the truth, and then I say, "No, don't. Let them lie as much as they like."
 
-[00:13:38] Art Bell:  
-Let them go because that you'll be able to. So, so really, you help out therapists, or you are? Are you a therapist?
+[00:13:37] Art Bell:  
+Let them go. Let them go because that you'll be able to. So, so really, you help out therapists, or you are? Are you a therapist?
 
 [00:13:45] David John Oates:  
 Yes, I. Yeah, I've been in therapy for 10 years. I'm a certified hypnotherapist. I'm also an NLP master practitioner. I there, yeah. So they're so they're the qualifications I run. I run by. I have a fairly large practice in San Diego. I was shocked. You read that letter. You really took me by surprise. I'll have to ring up Cassandra tomorrow and speak to her about that. But
@@ -487,7 +487,7 @@ Well, actually, yeah, let's look at another kid one. This is a little bit older.
 Right.
 
 [00:35:33] David John Oates:  
-And she says, do you have an injection? Okay, which is Aussie for I think to use that term here. So here we go forward.
+And she says, do you have an injection? Okay, which is Aussie for- well, I think you use that term, term here. So here we go forward.
 
 [00:35:43] Unknown Speaker 1 (recording):  
 Do you have an injection?
@@ -688,7 +688,13 @@ I hate to ask you to do this, but very quickly, if you would please go back for 
 Oh, okay. Let me just cue that up on the computer, and while I'm cueing it up, I'll just set it up again. I just moved my child from one room to another for the purpose of taping. I just set up the table with my microphones. I was going, I was looking for speech speech reversals. So I'll run it forwards first, and you will hear a typical baby sound forward. So here we go. So forward, she says me my my dot. That's the pronunciation. It's just typical sound. And backwards at three speeds, it says I now come here.
 
 [00:48:12] Art Bell:  
-That's eerie, and I wanted them to hear that sort of ethereal, weird sound. Right. All right, all right.
+That's eerie, and I wanted them to hear that sort of ethereal, weird sound.
+
+[00:48:17] David John Oates:  
+Right.
+
+[00:48:18] Art Bell:  
+All right, all right.
 
 [00:48:19] Art Bell:  
 Let's move on now to some new material. I know that you are going to be taping the debates.
@@ -1048,9 +1054,18 @@ Okay, just want to run one small clip of that forward again. Listen to the nice,
 A gracious goodbye to an outgoing administration.
 
 [01:00:03] David John Oates:  
-And backwards he says, you're fired. Oh my God.
+And backwards he says, you're fired.
 
-[01:00:13] Wendell Ford (reversed recording):  
+[01:00:06] Wendell Ford (reversed recording):  
+You're fired.
+
+[01:00:08] Art Bell:  
+Oh my God.
+
+[01:00:09] Wendell Ford (reversed recording):  
+You're fired. You're fired.
+
+[01:00:13] Art Bell:  
 You're fired.
 
 [01:00:14] David John Oates:  
@@ -1797,6 +1812,9 @@ Oh my! Isn't this something? Okay, we're going to break here and let stations st
 [01:25:41] David John Oates:  
 Kip, and the greater, yeah. When I'm training my new students, most students cannot hear metaphors for at least six months.
 
+[01:25:48] Art Bell:  
+Well.
+
 [01:25:49] David John Oates:  
 It takes a long time to train your ears.
 
@@ -2076,7 +2094,13 @@ Okay. Well, then she should produce that letter. Do you want to see it?
 Oh, that was clear.
 
 [01:35:07] David John Oates:  
-Yes. Fairly simple conversation. I want to isolate a small section forward. Let's have a look. Have you seen the letter? And backwards he says, I want to see that letter.
+Yes. Fairly simple conversation. I want to isolate a small section forward.
+
+[01:35:12] Unknown Speaker 7 (recording):  
+Let's, let's have a look. Have you seen the letter?
+
+[01:35:14] David John Oates:  
+And backwards he says, I want to see that letter.
 
 [01:35:20] Art Bell:  
 I heard that.

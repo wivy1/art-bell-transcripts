@@ -83,13 +83,19 @@ Did he? Icky. Yeah, I'm familiar with him.
 He sounds like he would be right up your alley, and spoke of many things up the alley of Stan Deyo as well.
 
 [00:16:13] Art Bell:  
-Yes. Yes. Exactly. And he comes from about the same place as Stan Deyo, and I will have him on one of these days, no doubt.
+Yes. Yes. Exactly. And he comes from about the same place as Stan Deyo, and I will have him on one of these days, no doubt. I've got-
 
 [00:16:21] Caller 2:  
-I will be in Vegas in October.
+He will be in Vegas in October.
 
 [00:16:23] Art Bell:  
-It doesn't matter where he is. You know, it doesn't matter where he is. I don't do in studio guest visits anyway, so it doesn't matter. I can interview him from Timbuktu.
+Well, it doesn't matter where he is.
+
+[00:16:24] Caller 2:  
+What's that?
+
+[00:16:25] Art Bell:  
+You know, it doesn't matter where he is. I don't do in studio guest visits anyway, so it doesn't matter. I can interview him from Timbuktu.
 
 [00:16:32] Caller 2:  
 Okay.
@@ -365,10 +371,22 @@ I'm better than you are in Florida, where it's hot and fires are burning and.
 Well, I tell you, there's I've never seen nothing like it. I mean, I've only been down here four years.
 
 [00:37:39] Art Bell:  
-Where are you in Florida?
+Where, where are you in Florida?
 
 [00:37:41] Caller 6 (Andy):  
-I'm in Largo, which is near Tampa. Right. And the trees down here, the palm trees. I talked to you a couple times. The palm trees on here looked sick. We're on a water restriction. They're thinking about canceling the fireworks shows everywhere.
+I'm in Largo.
+
+[00:37:42] Art Bell:  
+Largo.
+
+[00:37:42] Caller 6 (Andy):  
+Which is near Tampa.
+
+[00:37:43] Art Bell:  
+Right.
+
+[00:37:44] Caller 6 (Andy):  
+And the trees down here, the palm trees. I talked to you a couple times. The palm trees down here looked s- uh, look sick. We're on a water restriction. They're thinking about canceling the fireworks shows everywhere.
 
 [00:37:55] Art Bell:  
 Let me tell you what CNN said earlier tonight. CNN said Florida has virtually become a desert. That it is, it things are so ready to burst into flames that it's just like a desert. Of course, when you have all that foliage and it becomes that dry.
@@ -380,7 +398,13 @@ Right.
 Bad, bad, bad.
 
 [00:38:16] Caller 6 (Andy):  
-And not only that, when I got out of work tonight, working in Clearwater Beach, if you look at the street lights, you can see this like haze. And I don't know if it's coming from the fires in Mexico or here. Right. But it's a combination of the two. And then with that and the heat, I mean, the health factor, asthma has gone up 200%.
+And not only that, when I got out of work tonight, working in Clearwater Beach, if you look at the street lights, you can see this like haze. And I don't know if it's coming from the fires in Mexico or here.
+
+[00:38:28] Art Bell:  
+Right.
+
+[00:38:28] Caller 6 (Andy):  
+But it's a combination of the two. And then with that and the heat, I mean, the health factor, asthma has gone up 200%.
 
 [00:38:35] Art Bell:  
 Yes, and in many places, people are simply being told, "Do not leave your home. Stay inside in air conditioning."

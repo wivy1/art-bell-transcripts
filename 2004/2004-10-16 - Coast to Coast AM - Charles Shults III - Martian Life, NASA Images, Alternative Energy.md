@@ -1026,8 +1026,8 @@ This would have to be a government effort, wouldn't it? In other words, the priv
 [01:45:06] Charles Shults III:  
 I would think that.
 
-[01:45:08] Art Bell:  
-Where are they?
+[01:45:07] Art Bell:  
+Or-or are they?
 
 [01:45:09] Charles Shults III:  
 I think that it could be done by a couple of large companies that were interested in doing it, and maybe one of the reasons it hasn't been pursued is because up until now the only way to get hardware off the planet has been through government agencies. Maybe because of the X Prize being won through the efforts of Burt Rutan, for instance, perhaps this will spur some companies to look at what the regulations really are and see if they couldn't, in fact, invest in such a venture. I can think of four or five companies that could easily afford to do this.
@@ -1497,8 +1497,11 @@ Well, the implication of what you said, when government money is removed, they d
 [02:18:50] Charles Shults III:  
 That may be correct, and now that the oil prices have gone up, it might be more economical to run wind generators. But You know, there's another source of power that we aren't tapping, and it has a lot of potential. And that would be wave generators that use the differences in tides and waves. Now, those sorts of systems could be put offshore, and as the height of the water changes, as the waves move over,
 
-[02:19:12] Charles Shults III:  
-It increases and decreases the pressure, driving a bladder or a container underneath the surface, and that runs your generators.
+[02:19:13] Art Bell:  
+Right.
+
+[02:19:13] Charles Shults III:  
+it increases and decreases the pressure, driving a bladder or a container underneath the surface, and that runs your generators.
 
 [02:19:21] Art Bell:  
 Huh?
@@ -1597,13 +1600,19 @@ Okay.
 And suppose you set these things up everywhere and start drawing off that charge difference. What happens? Well, lightning is responsible for the health and well-being of roughly 90% of the plant life on our Earth. And the reason for that is when lightning discharges, it creates oxides of nitrogen, and those dissolve in rainwater and place the nitrates in the soil that plants depend on to live. So if you begin drawing off this field, let's say you're able to use it, and let's say you cease the activity of lightning, what happens to all the plants that depend on those nitrates that arrive in rain from lightning discharges?
 
 [02:26:16] Art Bell:  
-Well, let me tell you a little story that happened since the last time you and I spoke.
+Well, let me-
+
+[02:26:17] Charles Shults III:  
+Ah.
+
+[02:26:18] Art Bell:  
+Let me tell you a little story that happened since the last time you and I spoke.
 
 [02:26:21] Charles Shults III:  
 Okay.
 
 [02:26:22] Art Bell:  
-One of the since I've got 13 towers up, one of the things I'm very fearful of course, is lightning.
+One of the-since I've got 13 towers up, one of the things I'm very fearful of, of course, is lightning.
 
 [02:26:29] Charles Shults III:  
 Sure.
@@ -1918,12 +1927,18 @@ Right. I heard that story. Yeah, through the transmission lines. My two question
 Oh, you're breaking up.
 
 [02:42:51] Caller 15 (Tom):  
-Recently, there's been talk about a space ladder from Earth to space. Would that be a elevator? Elevator. That's what I mean.
+Recently, there's been talk about a space ladder from Earth to space. Would that be a practical-
 
 [02:42:59] Art Bell:  
-Yes.
+Elevator.
 
 [02:43:00] Caller 15 (Tom):  
+Elevator, that's what I mean.
+
+[02:43:01] Art Bell:  
+Yes. Yes.
+
+[02:43:02] Caller 15 (Tom):  
 Practical way to get this mass up there that we need to generate this electric.
 
 [02:43:04] Art Bell:  

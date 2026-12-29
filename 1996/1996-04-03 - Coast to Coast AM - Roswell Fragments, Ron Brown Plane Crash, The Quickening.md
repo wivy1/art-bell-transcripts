@@ -1015,7 +1015,13 @@ Well, tell everybody, where is Belize? Not everybody knows. That's all right.
 Belize is.
 
 [01:17:28] Art Bell:  
-Wait, listen, listen, listen to me. Stop. We have a slight delay because of the great distance involved, so we just got to kind of work with that and and say something and then pause. So, where is Belize?
+We- listen-
+
+[01:17:28] Caller 15 (Bob):  
+I'm sorry.
+
+[01:17:29] Art Bell:  
+Listen, listen to me. Stop. We have a slight delay because of the great distance involved, so we just got to kind of work with that and and say something and then pause. So, where is Belize?
 
 [01:17:41] Caller 15 (Bob):  
 Okay, Belize is south of the Yucatán and south of Mexico and west and south of Belize is Guatemala. Belize is about 50 miles wide and about 180 miles long, and they speak English down here.
@@ -1198,10 +1204,10 @@ Well, well, yeah, you can call me back and just give me a little time to think a
 Okay.
 
 [01:32:30] Art Bell:  
-All right. All right.
+All right?
 
 [01:32:30] Caller 18:  
-Thank you.
+All right. Thank you.
 
 [01:32:31] Art Bell:  
 Thank you, and your band. Write a song about me. The name Bell ought to lend itself to all kinds of poetic license if you're with lyrics. But then again, you see, I don't play a lot of songs. Some songs with lyrics, occasionally. If I'm really stuck on it, but usually it's instrumentals. First-time caller line, you're on the air. Hello.
@@ -2109,13 +2115,19 @@ Well, the fax didn't say they got what they wanted, sir. It said they got what t
 That for you.
 
 [02:29:26] Art Bell:  
-Anybody remember this one? For those who sent it to me, thank you. Hi, Art. I'm a longtime listener, originally from the LA area, now living in beautiful Gig Harbor, Washington. Had to write a quick note tell you how totally cool I thought Vidian was. The picture quality was unbelievable. I also just downloaded the RealAudio software. I got a real kick out of it. The only complaint is these two software programs. Only complaint is I've got to boot Windows to use them, and he wants to be able to use them on OS/2 Warp or something or another. Ah, well, I guess you can't have it all. If by some chance you actually see and read this fax, please say hi to Hayden, Erin, Marilyn, and Greg at Super Value Grocery. At Super Value Grocery, as I'm sure they're at work right now and listening to you. Signed, Darrell. So, hello, you guys at Super Value, west of the Rockies. You're on the air. I'm on the air. On the air. Right this very minute.
+Anybody remember this one? For those who sent it to me, thank you. Hi, Art. I'm a longtime listener, originally from the LA area, now living in beautiful Gig Harbor, Washington. Had to write a quick note tell you how totally cool I thought Vidian was. The picture quality was unbelievable. I also just downloaded the RealAudio software. I got a real kick out of it. The only complaint is these two software programs. Only complaint is I've got to boot Windows to use them, and he wants to be able to use them on OS/2 Warp or something or another. Ah, well, I guess you can't have it all. If by some chance you actually see and read this fax, please say hi to Hayden, Erin, Marilyn, and Greg at Super Value Grocery. At Super Value Grocery, as I'm sure they're at work right now and listening to you. Signed, Darrell. So, hello, you guys at Super Value. West of the Rockies, you're on the air.
+
+[02:30:24] Caller 27 (Marilyn):  
+I'm on the air?
+
+[02:30:25] Art Bell:  
+On the air. Right this very minute.
 
 [02:30:29] Caller 27 (Marilyn):  
-I am.
+I am?
 
 [02:30:29] Art Bell:  
-If you're not, we're in trouble.
+Mm! If you're not, we're in trouble.
 
 [02:30:32] Caller 27 (Marilyn):  
 Is this Art?

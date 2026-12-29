@@ -265,7 +265,7 @@ I show, but it's usually I show for a reason. If I'm showing you my hand, I'm tr
 Tilt, tilt. That's such an interesting word, and also the title of a new ESPN. Have you been watching Tilt on ESPN?
 
 [00:26:46] Chris Moneymaker:  
-Unfortunately, I'm not around to watch too much TV. I've heard it, a different show.
+Unfortunately, I'm not around to watch too much TV. I've heard it's a different show.
 
 [00:26:50] Art Bell:  
 Yes.
@@ -463,7 +463,13 @@ I have. I've actually met him a couple times.
 The guy is crazy. I, you know, I interviewed him, and this guy over his lifetime, Chris has bet. I mean, he'll bet on how to get a cat to hold on to something. You know, anything in the world, this guy will bet on. Is there much of that in you? I mean, not just poker. Have you been a gambling guy all through your accounting career?
 
 [00:38:35] Chris Moneymaker:  
-Yeah, all the way up until where I won, and probably a year after I won. Now, not much anymore. I mean, I used to bet. You know, what time the sun would come up? It didn't matter. I mean, I could bet on anything, but anymore, I don't do that. It's just you know, I play poker now. So -
+Yeah, all the way up until where I won, and probably a year after I won. Now, not much anymore. I mean, I used to bet. You know, what time the sun would come up? It didn't matter. I mean, I could bet on anything, but-
+
+[00:38:46] Art Bell:  
+Ah.
+
+[00:38:46] Chris Moneymaker:  
+Anymore, I don't do that. It's just you know, I play poker now. So -
 
 [00:38:51] Art Bell:  
 Uh huh. It sounds like you've sort of, well, in other words, you'd gamble on anything, and now that you've hit the big one, you've retreated into sort of the higher world of the bigger name poker players. Is that right?

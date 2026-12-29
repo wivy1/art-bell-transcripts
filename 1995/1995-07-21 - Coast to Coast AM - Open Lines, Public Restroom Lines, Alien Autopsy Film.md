@@ -284,10 +284,10 @@ All right.
 He said that he was receiving a little bit of friction from the UFO community for the fact that he wasn't being very altruistic with his tape that he had economic means in line for it.
 
 [00:41:14] Art Bell:  
-Yeah, that's right. No, that's right. And
+Yeah, that's right. That- that's right.
 
-[00:41:16] Caller 5 (Steve):  
-I find that kind of incredulous because anybody I've ever seen in the UFO community, any self-proclaimed authority, always has an 800 number with something for sale for $29.95. Let me tell you, I have an 800 number. They're not cheap. They're in it for the money too.
+[00:41:18] Caller 5 (Steve):  
+And I find that kind of incredulous because anybody I've ever seen in the UFO community, any self-proclaimed authority, always has an 800 number with something for sale for $29.95. Let me tell you, I have an 800 number. They're not cheap. They're in it for the money too.
 
 [00:41:30] Art Bell:  
 Yeah, 800 numbers are cheap now.
@@ -517,10 +517,16 @@ I think that Governor Wilson is anticipating a hung jury.
 Yeah.
 
 [00:58:20] Art Bell:  
-And positioning himself to go that route accordingly, yes, sir.
+And positioning himself-
 
 [00:58:25] Caller 8 (Dennis):  
-Yeah. Did you hear the that former juror Michael Knox? He was on Tom Snyder the other night, and he said that he thinks this jury is going to reach a verdict. He said he thinks the prosecution did a good job.
+To go that route?
+
+[00:58:25] Art Bell:  
+Accordingly, yes, sir.
+
+[00:58:27] Caller 8 (Dennis):  
+Yeah. Did you hear the- that former juror Michael Knox? He was on Tom Snyder the other night, and he said that he thinks this jury is going to reach a verdict. He said he thinks the prosecution did a good job.
 
 [00:58:39] Art Bell:  
 Well,
@@ -2202,7 +2208,7 @@ How you doing, Art? Just kidding, yeah.
 Oh.
 
 [02:33:33] Caller 30:  
-Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet they all kind of
+Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- would you agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet they all kind of
 
 [02:33:47] Art Bell:  
 I would. Yes, I have a very good memory for voices.
@@ -2383,14 +2389,26 @@ Comment for Doc Democrat. Yes, I thought it was very clever of the BATF to save 
 
 Well, I'll tell you, you've got to pre-read these. I bring them in, I bring these in, and read them as I read them. And fortunately, early on in my life, I learned to scan a sentence ahead because a lot of these faxes are simply not airable.
 
-[02:41:08] Art Bell:  
-Wildcard line, you're on the air. What is your first name?
+[02:41:04] Art Bell:  
+No, wait a minute. Hold on. Slow down. First of all, you're not allowed to use your last name.
+
+[02:41:09] Caller 33 (Corey):  
+Oh, sorry.
+
+[02:41:10] Art Bell:  
+So, what is your first name?
 
 [02:41:12] Caller 33 (Corey):  
 Corey.
 
 [02:41:13] Art Bell:  
-Corey. Yeah. And where are you, Corey?
+Corey.
+
+[02:41:14] Caller 33 (Corey):  
+Yeah.
+
+[02:41:14] Art Bell:  
+And where are you, Corey?
 
 [02:41:15] Caller 33 (Corey):  
 I'm on. I'm Stanwood.

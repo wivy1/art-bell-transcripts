@@ -218,7 +218,13 @@ To whom have you reported this?
 Just my immediate friends and family, and they all believe me. You know, because I'm I don't walk around telling crazy stories.
 
 [00:35:56] Art Bell:  
-Oh, I believe you. I'm just suggesting that you should pursue this now and report it. Okay. Okay. There are any number of reporting agencies you can go to. So.
+Oh, I believe you. I'm just suggesting that you should pursue this now and report it.
+
+[00:36:03] Caller 4 (Steve):  
+Okay.
+
+[00:36:04] Art Bell:  
+Okay. There are any number of reporting agencies you can go to. So.
 
 [00:36:09] Caller 4 (Steve):  
 Well, I have a theory, and basically, when we were watching this thing, it was looked like it was searching for something in that field. It was flying very, very low and slow, and at one point it looked like about half a mile out it landed. About 15 seconds later, it took off almost straight up, made absolutely no sound. Now I used to be an airplane mechanic.
@@ -227,7 +233,13 @@ Well, I have a theory, and basically, when we were watching this thing, it was l
 Right.
 
 [00:36:34] Caller 4 (Steve):  
-I know the sound of props. Right. I know the sound of helicopter blades. I know the sound of the quiet military helicopters.
+I know the sound of props.
+
+[00:36:36] Art Bell:  
+Right.
+
+[00:36:36] Caller 4 (Steve):  
+I know the sound of helicopter blades. I know the sound of the quiet military helicopters.
 
 [00:36:40] Art Bell:  
 Yes.
@@ -473,7 +485,13 @@ And skydive back to Earth.
 Right. One of the things.
 
 [00:51:52] Art Bell:  
-Oh wait a minute. How high again? 15,000. 15,000 feet. And from there, you'll literally sort of jump out.
+Oh wait a minute. How high again?
+
+[00:51:54] Brian Walker:  
+15,000 feet.
+
+[00:51:55] Art Bell:  
+15,000 feet. And from there, you'll literally sort of jump out.
 
 [00:51:59] Brian Walker:  
 Right. The capsule that I'm in and the pictures of this or some of the pictures you have on your website show the rocket body of this. The capsule is one in which I'm not quite standing, not quite squatting inside.
@@ -968,13 +986,19 @@ Oh, really?
 Yeah, I was. I figured. Well, I'd better not put an animal in there. I'll get PETA after me. So, and I wouldn't. I wouldn't impose that on an animal anyway. So,
 
 [01:20:23] Art Bell:  
-Isn't that strange? I mean, if you put an animal in a rocket, an organization comes after you. Right. If you, as a human, get in a rocket,
+Isn't that strange? I mean, if you put an animal in a rocket, an organization comes after you.
+
+[01:20:30] Brian Walker:  
+Right.
+
+[01:20:30] Art Bell:  
+If you, as a human, get in a rocket,
 
 [01:20:33] Brian Walker:  
 They're there. It's like lighting the match for you.
 
-[01:20:34] Art Bell:  
-Yeah, they're lighting the match. That's an interesting world that we live in. It really is. So, okay, when might your wife be coming to join you?
+[01:20:33] Art Bell:  
+It's cool. Yeah, they're lighting the match. That's an interesting world that we live in. It really is. So, okay, when might your wife be coming to join you?
 
 [01:20:44] Brian Walker:  
 I'm hoping to go back over in May.
@@ -1052,7 +1076,7 @@ You know, well, worse than that. I mean, I had some people that are just. I thin
 But you said anger. That's interesting. There's always anger. Angry, I did a program last night and I knew it was coming, and I just knew it was coming. The kind of subject material we dealt with last night, just reams of angry email, and so I'm used to that. Any anybody in my position is. But what kind of angry? I mean, what appeared to motivate the anger in those few that you did get?
 
 [01:27:30] Brian Walker:  
-Oh, I don't. You know, maybe just disturbed people. I mean, I've had some from people just like you know, you're going to die, you're going to burn, I'm going to last, kind of you know, just some disturbed stuff.
+Oh, I don't. You know, maybe just disturbed people. I mean, I've had some from people just like you know, you're going to die, you're going to burn, I'm going to laugh, da da da, kind of you know, just some disturbed stuff.
 
 [01:27:41] Art Bell:  
 Oh, that's kind.
@@ -1247,7 +1271,7 @@ Yep.
 But that's why I have the spacesuit. Now, the length of time, of course, that I could survive in the spacesuit depends on the life support system it's connected to. Since this flight will only be about in duration 15 to 20 minutes long, the amount of air supply and the life support system that the spacesuit's hooked to has to only be a very short duration.
 
 [01:35:38] Art Bell:  
-Tell me something. What will the view be like at 30 miles? You must know what it'll look like, Russ.
+Tell me something. What will the view be like at 30 miles? You must know what it'll look like roughly.
 
 [01:35:47] Brian Walker:  
 Well, I'll tell you. From looking at it from the MiG, and there's pictures on my website that I took from the MiG at 80,000 feet. You know, at that altitude, you could see the you could see a very well defined curvature of the Earth.
@@ -1730,7 +1754,19 @@ Have you been contacted by any official agency?
 No.
 
 [01:59:07] Art Bell:  
-Even with all the publicity, nobody's come forward. Not. No, I've got. That's why I said only in America. You know that really is true about our country. Only in America could you do something like this.
+Even with all the publicity,
+
+[01:59:09] Brian Walker:  
+No.
+
+[01:59:09] Art Bell:  
+Nobody's come forward. Not-
+
+[01:59:11] Brian Walker:  
+No, I've had-
+
+[01:59:11] Art Bell:  
+Not so- That's why I said only in America. You know that really is true about our country. Only in America could you do something like this.
 
 [01:59:17] Brian Walker:  
 Yeah, I mean probably. I'm out. You know, ever since the ever since September 11th, one of the things that has kind of kept me going on in this is like, Dad, government, I'm not going to let them steal my dream. I'm not going to let them quench what the American spirit is. And it's been there's been too many people that have sent me emails saying don't, you know, don't
@@ -2549,7 +2585,13 @@ Thank you.
 Yeah, I'll be there too. First-time caller line, you're on the air with Brian Walker. Hello.
 
 [02:39:11] Caller 13:  
-Hello, Mr. Walker. Yes, Mr. Bell.
+Hello, Mr. Walker?
+
+[02:39:13] Brian Walker:  
+Yes.
+
+[02:39:13] Caller 13:  
+Mr. Bell?
 
 [02:39:14] Art Bell:  
 Yes, sir.

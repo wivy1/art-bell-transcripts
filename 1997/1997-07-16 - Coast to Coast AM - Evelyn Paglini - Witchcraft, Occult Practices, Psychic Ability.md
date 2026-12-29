@@ -968,7 +968,13 @@ A couple of months ago, Evelyn, I was in Mexico. I favor. I like Mexico. I go to
 In the figure in the middle of the altar, depending on the culture, may have been a demigod or a spirit that they are calling upon for guidance, assistance, energy, power.
 
 [01:39:56] Art Bell:  
-Whatever, huh? Whatever. All right, Evelyn, stay where you are. We'll be right back. It's the bottom of the hour. We're about to go to the phone, so if you want to get through and have a question, now would be the time. From the High Desert, I'm Art Bell. Good morning. I'm receiving bulletin information right now on a breaking news story. ABC News and others now are reporting that the Mir space station has lost synchronicity with the sun and is turning away from the sun. The Russian news agency is reporting that on the Mir space station, they are losing almost all their electrical power, and the temperatures have begun to drop on the space platform. This is potentially a serious or fatal problem with Mir. So we're going to continue to follow this story. Or here's another: the 12 midnight Pacific news break on KIRO in Seattle, another station, not mine in Seattle. I'm on KOMO and KVI. Nevertheless, reported a mini story about Mir. Evidently, it's lost its fix on the sun. No longer is charging batteries. Oxygen lights and communication equipment are the only things still powered. So we will follow closely that that breaking news story because we are live. Instead of some sort of repeated, regurgitated, recycled repeat, we are live. And if necessary, we will turn to continuing coverage of that program. My guest is Evelyn Paglini, Doctor Evelyn Paglini. She practices the craft. We'll get back to her in a moment. All right, going back now to Dr. Evelyn Paglini, who practices the craft and has been doing so all her life, and her father before her. If this sort of program and material causes you distress or bothers you, turn your radio off. Do not listen. Go listen to rock and roll or something. All right, Dr. Paglini, Evelyn. By the way, what should I call you?
+Whatever, huh?
+
+[01:39:57] Evelyn Paglini:  
+Whatever.
+
+[01:39:58] Art Bell:  
+All right, Evelyn, stay where you are. We'll be right back. It's the bottom of the hour. We're about to go to the phone, so if you want to get through and have a question, now would be the time. From the High Desert, I'm Art Bell. Good morning. I'm receiving bulletin information right now on a breaking news story. ABC News and others now are reporting that the Mir space station has lost synchronicity with the sun and is turning away from the sun. The Russian news agency is reporting that on the Mir space station, they are losing almost all their electrical power, and the temperatures have begun to drop on the space platform. This is potentially a serious or fatal problem with Mir. So we're going to continue to follow this story. Or here's another: the 12 midnight Pacific news break on KIRO in Seattle, another station, not mine in Seattle. I'm on KOMO and KVI. Nevertheless, reported a mini story about Mir. Evidently, it's lost its fix on the sun. No longer is charging batteries. Oxygen lights and communication equipment are the only things still powered. So we will follow closely that that breaking news story because we are live. Instead of some sort of repeated, regurgitated, recycled repeat, we are live. And if necessary, we will turn to continuing coverage of that program. My guest is Evelyn Paglini, Doctor Evelyn Paglini. She practices the craft. We'll get back to her in a moment. All right, going back now to Dr. Evelyn Paglini, who practices the craft and has been doing so all her life, and her father before her. If this sort of program and material causes you distress or bothers you, turn your radio off. Do not listen. Go listen to rock and roll or something. All right, Dr. Paglini, Evelyn. By the way, what should I call you?
 
 [01:44:51] Evelyn Paglini:  
 Well, you can call me Evelyn.
@@ -1121,10 +1127,10 @@ Where are you?
 I'm in Deer Trail, Colorado.
 
 [01:51:51] Art Bell:  
-Okay. Okay.
+Okay.
 
-[01:51:53] Caller 2:  
-I think I wanted to make more of an observation than a question. I am Wiccan Christian, and I have young children, and I am in the process of teaching them discipline of thinking. Oh gosh, I guess what I want to say is to discipline them to not think negatively. I think it needs to be expressed that, especially for teenagers, that this is not a game. You must be careful with what you're working with. This is very real energy, and without even intending to, you can send a negative energy to someone without meaning to. It is not a game; it is a discipline.
+[01:51:52] Caller 2:  
+Okay, um, I think I wanted to make more of an observation than a question. I am Wiccan Christian, and I have young children, and I am in the process of teaching them discipline of thinking. Oh gosh, I guess what I want to say is to discipline them to not think negatively. I think it needs to be expressed that, especially for teenagers, that this is not a game. You must be careful with what you're working with. This is very real energy, and without even intending to, you can send a negative energy to someone without meaning to. It is not a game; it is a discipline.
 
 [01:52:35] Art Bell:  
 That's a very good point, Evelyn. Is it possible that somebody who is a natural can harm others subconsciously, almost subconsciously, not consciously? In other words, again, I keep going back to motion pictures. But you remember Carrie, of course, and this young girl was persecuted by many around her in many ways, and finally, not fully consciously, but in the beginning, subconsciously, began to lash out and hurt people with her power.
@@ -2053,7 +2059,13 @@ I was wondering about the crop circles, and I was looking in a dictionary that I
 We'll ask about that.
 
 [02:55:56] Caller 18 (Susan):  
-Okay. Okay. And so I was kind of wondering about the symbols, you know, like the thunderstorm, the direction symbols, annual symbols, you know, like the circle and then the dot in the middle, stuff like that.
+Okay.
+
+[02:55:57] Art Bell:  
+Okay.
+
+[02:55:57] Caller 18 (Susan):  
+And, um, so I was kind of wondering about the symbols, you know, like the thunderstorm, the direction symbols, annual symbols, you know, like the circle and then the dot in the middle, stuff like that.
 
 [02:56:09] Art Bell:  
 Okay. You have a question for Dr. Paglini?

@@ -476,13 +476,25 @@ It certainly will. And so, oil will be a function of oil prices will be a functi
 Well, in that case, we should all be thankful the Middle East is so stable, huh?
 
 [00:52:24] Donald Wulfinghoff:  
-Yes, right. The Middle East, of course, is where most of the remaining oil remains. If you look at, I have some figures in front of me right here. If you look at where the remaining oil mostly resides, it's in Abu Dhabi, Iraq, Kuwait, and Saudi Arabia.
+Yes, right. The Middle East, of course, is where most of the remaining oil remains. If you look at, I have some figures in front of me right here. If you look at where the remaining oil mostly resides, it's in Abu Dhabi, Iraq,
+
+[00:52:42] Art Bell:  
+Uh-huh.
+
+[00:52:43] Donald Wulfinghoff:  
+Kuwait and Saudi Arabia.
 
 [00:52:44] Art Bell:  
 All our best friends. Yeah.
 
 [00:52:45] Donald Wulfinghoff:  
-All our best friends. Okay. And very a bad place to have to put an aircraft carrier if you've got everybody shooting at you.
+All our best friends.
+
+[00:52:46] Art Bell:  
+Okay.
+
+[00:52:47] Donald Wulfinghoff:  
+And very bad place to have to put an aircraft carrier if you've got everybody shooting at you.
 
 [00:52:53] Art Bell:  
 Mm. Well, there's going to be shooting. There's no question about that. We have plans. I'm sure of it now. They're talking about it to take out Saddam Hussein, and that could spark you know the entire region really.
@@ -599,7 +611,13 @@ Sure.
 So you burn it, you get carbon dioxide. The there's conjecture as to how severe the problem is, but then if you ask the question, is the problem of global warming real? I can answer it this way for you. Go to Las Vegas, which you've been talking about tonight. Stand there downtown, and then go 30 miles east into the desert.
 
 [00:59:07] Art Bell:  
-Yep, that's right. See what the temperature and look back at the city, and just looking back at the city will do it. Listen, we're at the bottom of the hour. Hold tight just a moment. We'll be right back. I'm Art Bell.
+Yep, that's right.
+
+[00:59:08] Donald Wulfinghoff:  
+See what the temperature is.
+
+[00:59:08] Art Bell:  
+And look back at the city, and just looking back at the city will do it. Listen, we're at the bottom of the hour. Hold tight just a moment. We'll be right back. I'm Art Bell.
 
 [00:59:17] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1322,7 +1340,7 @@ So you can expend energy, any kind of energy, nuclear energy, wind energy, whate
 Right.
 
 [01:42:47] Donald Wulfinghoff:  
-But in either case, does hydrogen function as an energy source? It's a something you have to make.
+But in neither case does hydrogen function as an energy source. It's a something you have to make.
 
 [01:42:54] Art Bell:  
 Okay, so it's a storage medium. It's not an energy source in and of itself.
@@ -1381,8 +1399,11 @@ That's correct. And so,
 [01:50:53] Art Bell:  
 You know, you are. I've got to tell you, you're getting some comments on my- I get these comments on a computer as we go through the program, and some people are regarding you as kind of anti-technology. And almost everything we're running by you here, sort of doesn't work.
 
+[01:51:10] Donald Wulfinghoff:  
+Well, the-
+
 [01:51:11] Art Bell:  
-Well, is that an unfair assessment? Are you? Would you say of yourself, you're kind of anti-technology?
+Is that an unfair assessment? Are you- Would you say of yourself, you're kind of anti-technology?
 
 [01:51:16] Donald Wulfinghoff:  
 Oh, not at all. In fact, if you look at my book, the thing is, you know, 1,500 pages of technology, but it's proven technology.
@@ -1745,10 +1766,10 @@ For quite a few years, so I appreciate your experience with airplanes and light 
 You bet. Thank you very much for the call, sir, and take care. I guess when you get right down to the engineering of building something, you begin to learn a lot, and that would certainly be true of light experimental aircraft, huh?
 
 [02:10:14] Donald Wulfinghoff:  
-Mm-hmm. Yeah, doesn't count if it doesn't work
+Mm-hmm. Yeah, doesn't count if it doesn't work right.
 
-[02:10:17] Art Bell:  
-Right. First-time caller line. You're on the air with Don. Hello.
+[02:10:18] Art Bell:  
+First-time caller line. You're on the air with Don. Hello.
 
 [02:10:21] Caller 11:  
 Hello.

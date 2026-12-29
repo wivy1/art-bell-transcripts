@@ -1242,8 +1242,8 @@ Yeah, but I don't go out to people's doors and try to teach them about it. What 
 [00:58:58] Art Bell:  
 So you never,
 
-[00:58:59] Albert Taylor:  
-I welcome.
+[00:58:58] Albert Taylor:  
+And if they want to come, I welcome them.
 
 [00:59:00] Art Bell:  
 It's like you never put on a suit and a tie and get on your bicycle and go around.
@@ -1257,8 +1257,11 @@ Knocking on doors. Let me tell you about how to get out of your body, ma'am.
 [00:59:08] Art Bell:  
 Can I come in for a moment?
 
+[00:59:08] Albert Taylor:  
+I haven't done it yet.
+
 [00:59:09] Art Bell:  
-Discuss how to get out of your body.
+Discuss how to get out of your body?
 
 [00:59:11] Albert Taylor:  
 I haven't done it yet, but I'll tell you. I had a real interesting conversation one morning with a couple of Jehovah's Witnesses that came to my door, and I was amazed, but because the time by the time they left, they really were thinking very differently than they were when they knocked on my door.
@@ -1408,10 +1411,16 @@ Now if the cracks weren't symmetrical,
 You're meticulous. Maybe your meticulous behavior would follow you.
 
 [01:06:41] Art Bell:  
-It's your
+It's compulsive.
 
 [01:06:41] Albert Taylor:  
-Perfection, seeking perfection.
+Your perfection.
+
+[01:06:42] Art Bell:  
+Compulsive.
+
+[01:06:43] Albert Taylor:  
+Seeking perfection.
 
 [01:06:44] Art Bell:  
 That's compulsive behavior, and that's exactly what I'm saying.
@@ -3184,7 +3193,13 @@ To be sure, but it only reinforces what I'm saying, and that is that an NDE is o
 Yeah,
 
 [02:39:51] Albert Taylor:  
-We have probability. Yeah, we have a likeliness that that based on everybody's story. I think to mention him again, Dannion, since he woke up in the morgue, I think his story is one of the most fascinating.
+We have probability.
+
+[02:39:55] Art Bell:  
+Yeah.
+
+[02:39:55] Albert Taylor:  
+We have a likeliness that that based on everybody's story. I think to mention him again, Dannion, since he woke up in the morgue, I think his story is one of the most fascinating.
 
 [02:40:04] Art Bell:  
 Oh, it is.

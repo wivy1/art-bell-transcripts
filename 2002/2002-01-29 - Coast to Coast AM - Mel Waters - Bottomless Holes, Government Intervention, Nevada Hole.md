@@ -1781,7 +1781,7 @@ And-
 On the whole.
 
 [01:23:45] Mel Waters:  
-You know I got a couple of other interesting things. These things are kind of loose ends, but they're not loose ends.
+You know, I had a couple of other interesting things. These things are kind of loose ends, but they're not loose ends.
 
 [01:23:50] Art Bell:  
 All right, you're going to have to hold on because we're at the top of the hour, and then we're going to shortly get to the next hole. Mel has a new apparently endless hole. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -1838,7 +1838,7 @@ Yep, yep, yep, yep.
 You name it; it was there. But my nephew coughed that little piece of information up for me, and I thought I'd pass that along to our listeners.
 
 [01:29:37] Art Bell:  
-Well, where do people get a load of this?
+Well, wait till people get a load of this.
 
 [01:29:39] Mel Waters:  
 And they can ask, why is it that that pretty innocuous? I mean, from you know all intents and purposes, very there. There's not a military base right there.
@@ -2006,13 +2006,16 @@ Yeah.
 What the heck? That's a dime. What? What are you, you know, going boo-hoo about your dime? Until you realize Roosevelt was alive.
 
 [01:33:55] Art Bell:  
-Well, it all, it finally all drove it home to me.
-
-[01:33:58] Art Bell:  
-All right, all right.
+Well, it all, it finally all drove it home to me. All right, all right.
 
 [01:33:58] Mel Waters:  
-Again, that was me too. I had these things in my hand. I did little soldering around them and stuff. I mean, I, you know, so don't feel bad.
+Well, again, that was me too. I had these things in my hand. I did little soldering around them and stuff. I mean, I-
+
+[01:34:04] Art Bell:  
+Sure.
+
+[01:34:04] Mel Waters:  
+You know, so don't feel bad.
 
 [01:34:07] Art Bell:  
 All right, now, now let in view of time here. Okay.
@@ -2804,7 +2807,13 @@ Water. What's going to happen to human being down there? What properties are goi
 Well, what did this man say his motivation was for wanting to go into the hole? I mean, obviously
 
 [02:03:38] Mel Waters:  
-He was just a young, stupid, long, you know, and it's probably late twenties, early thirties, fellow that wanted to go into it. He said, "This is going to be a great adventure. I want to go in here. I want to see what's going on." But he wasn't thinking with his brain.
+He was just a young-
+
+[02:03:40] Art Bell:  
+Stupid.
+
+[02:03:40] Mel Waters:  
+Headstrong, you know, in his probably late twenties, early thirties, fellow that wanted to go into it. He said, "This is going to be a great adventure. I want to go in here. I want to see what's going on." But he wasn't thinking with his brain.
 
 [02:03:54] Art Bell:  
 Well, there are obviously a lot of people like that, Mel, because I had two of them in the first hour of the program, and they said they would love to be lowered into such a hole, and this one-if anything-this one sounds more attractive.

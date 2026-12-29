@@ -1932,10 +1932,22 @@ Just let them know. Get real quiet. Sit very quietly and let the animals know th
 Well, I thought I was winning for a while until it came to blue jays, and it just- I was having dozens of them here, and I couldn't sleep because of their noise, and it was- they just would not listen.
 
 [02:21:59] Penelope Smith:  
-Well, that happens.
+Uh-huh.
 
 [02:22:01] Art Bell:  
-I guess they can choose not to listen to you, right? Definitely. They're not going to always agree with you or take a command.
+Yeah, well, that happens. I guess they can choose not to listen to you, right, Penelope?
+
+[02:22:04] Penelope Smith:  
+Definitely.
+
+[02:22:05] Art Bell:  
+Yeah. They're not going to always agree with you or-
+
+[02:22:08] Penelope Smith:  
+Exactly.
+
+[02:22:08] Art Bell:  
+Or take a command.
 
 [02:22:09] Penelope Smith:  
 Exactly.

@@ -1342,16 +1342,25 @@ You swear on TV Guide?
 Well, I swear to you, that's a true story. I told my son this story. Me and my son went and stayed out in Pahrump also for about a week. And I've listened to you over the years, but actually, I stayed in Crystal, that little city just north of Pahrump.
 
 [01:54:41] Art Bell:  
-Oh, that is a little city indeed.
+Oh, that is a little city indeed. Crystal.
 
 [01:54:43] Caller 18 (Chris):  
 Yeah, there's four rooms out there.
 
+[01:54:45] Art Bell:  
+Uh-huh.
+
 [01:54:45] Caller 18 (Chris):  
-That's what we spent the money on. Was just hanging around out there.
+But that's what we spent the money on, was just hanging around out there.
 
 [01:54:48] Art Bell:  
-7 grand. Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air. Hi.
+7 grand.
+
+[01:54:49] Caller 18 (Chris):  
+Yeah.
+
+[01:54:49] Art Bell:  
+Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air. Hi.
 
 [01:55:47] Caller 19 (Peter):  
 Hi, this is Peter from Sedona.
@@ -1594,7 +1603,13 @@ Well, let's just say I'm looking at something right now that wasn't made in this
 Well, right then, why don't we go ahead and just what? Why don't we go ahead and describe and describe it, whatever it is, or is it beginning to take off as we speak? I hear some weird noise.
 
 [02:04:52] Caller 22:  
-1979\. Order came down to terminate an unidentified flying object. We terminated it. All life was hunted down and terminating within 24 hours, as per the order, and we recovered what was left of the craft and my superiors, if you will. Well, let's just say it's about 280 foot long, probably about 150 feet wide, and there were 17 occupants on board, and it was deemed fit for the human race that we exterminate with extreme prejudice. The life forms on board, we with the technology that we had at the time, we froze what was left of the occupants on board.
+1979\. Order came down to terminate an unidentified flying object. We terminated it. All life was hunted down and terminating within 24 hours, as per the order, and we recovered what was left of the craft and my superiors, if you will. Well, let's just say it's about 280 foot long, probably about 150 feet wide, and there were 17 occupants on board, and it was deemed fit for the human race that we exterminate with extreme prejudice.
+
+[02:05:46] Art Bell:  
+Hmm.
+
+[02:05:46] Caller 22:  
+The life forms on board, we with the technology that we had at the time, we froze what was left of the occupants on board.
 
 [02:06:00] Art Bell:  
 You froze them.
@@ -2143,7 +2158,13 @@ Well, they lost 23 minutes.
 The same 23. Yeah, and then...
 
 [02:34:34] Art Bell:  
-Ah ha ha. In other words, you're saying that that entire city lost 23 minutes, as well as you in your car beneath that?
+Ah ha ha. In other words, you're saying that that entire city-
+
+[02:34:39] Caller 24 (Crystal):  
+Lost 23 minutes.
+
+[02:34:40] Art Bell:  
+As well- as well as you in your car beneath that?
 
 [02:34:44] Caller 24 (Crystal):  
 We did not lose it, Art. They lost.
@@ -2295,11 +2316,17 @@ This recording that you have.
 [02:40:41] Art Bell:  
 All right, hold on a moment. All right, she's referring, and I've got what I consider to be the real McCoy here, the real recording of what are called the voices from hell. Now, these were recorded by Siberian scientists who drilled what is the deepest hole that's ever been drilled into the earth. This was a Reuters story, and you can get copies of it and read it for yourself. Lowered microphones into the hole and recorded these seemingly hellish voices, and I will go ahead and play it, and I'm going to listen for what she said. And she said there was a sort of a male over voice, and see if any of you hear it. Here is that recording.
 
-[02:41:56] Art Bell:  
-You know, it's funny now that you mention it. Especially toward the end part of the recording, I did hear something, and-
+[02:42:03] Art Bell:  
+You know, you know, it's funny now that you mention it. Especially toward the end-
+
+[02:42:10] Caller 26 (Linda):  
+Mm-hmm.
+
+[02:42:10] Art Bell:  
+Part of the recording, I did hear something.
 
 [02:42:13] Caller 26 (Linda):  
-It almost sounds like these, you know, like movies you've seen of, you know, of Satan or a demon or whatever. It has that tone to it, even, you know. But I didn't know if there's any kind of technology the way that could be isolated.
+And it almost sounds like these, you know, like movies you've seen of, you know, of Satan or a demon or whatever. It has that tone to it, even, you know. But I didn't know if there's any kind of technology the way that could be isolated.
 
 [02:42:26] Art Bell:  
 Yes, you can take recordings like that, and I am told dissect them and remove, you know, frequency by frequency.

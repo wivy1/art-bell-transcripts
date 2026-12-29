@@ -425,7 +425,31 @@ Well, well, when they put it on the flatbed, they had to bring in a special flat
 Right.
 
 [00:18:13] Deek Richards:  
-Okay. What they do? The Army's got these stretch flatbeds where they can stretch them out because the frame moves. Right. Okay, and they had to move that out to 60 feet. Okay. Okay. And so the width of this thing was about 60 feet wide. And so we're going in there.
+Okay. What they do, the Army's got these stretch flatbeds
+
+[00:18:17] Art Bell:  
+Oh yes.
+
+[00:18:17] Deek Richards:  
+where they can stretch them out because the frame
+
+[00:18:18] Art Bell:  
+Right.
+
+[00:18:19] Deek Richards:  
+moves.
+
+[00:18:19] Art Bell:  
+Right.
+
+[00:18:20] Deek Richards:  
+Okay, and they had to move that out to 60 feet.
+
+[00:18:22] Art Bell:  
+Okay.
+
+[00:18:23] Deek Richards:  
+Okay. And so the width of this thing was about 60 feet wide. And so we're going in there.
 
 [00:18:31] Art Bell:  
 Circular?
@@ -1616,7 +1640,13 @@ Don't you normally have critically ill patients in critical care wards?
 Probably in the what? What do they call that? The- no, the critical care facility.
 
 [01:03:24] Art Bell:  
-Or I was in one of those. If they yes, you were. Or when you're very closely watched, monitored because-
+Or if-
+
+[01:03:24] Richard C. Hoagland:  
+I was in one of those.
+
+[01:03:25] Art Bell:  
+If they- yes, you were. Or when you're very closely watched, monitored because you're critical.
 
 [01:03:29] Richard C. Hoagland:  
 Oh, absolutely, you can't take a wink when people coming in and out, taking your blood, taking your temperatures, tubes and monitors-
@@ -2765,7 +2795,13 @@ All right, Paul, turn your radio off and pick up your telephone. That informatio
 Okay. Yes, I'm here, Art.
 
 [02:04:05] Art Bell:  
-Yeah, hi, Paul. I take it you're listening to a radio in a different room.
+Yeah, hi, Paul.
+
+[02:04:07] Paul:  
+How you guys doing?
+
+[02:04:07] Art Bell:  
+I take it you're listening to a radio in a different room.
 
 [02:04:10] Paul:  
 Yes. Yes, I'm actually in our other house, what we call our guest house, where people that come to skywatch and enjoy the craft stay.
@@ -3131,10 +3167,10 @@ Exactly.
 Wildcard line, you're on the air with James Gilliland. Hi.
 
 [02:27:00] Caller 3 (Tim):  
-That'd be like mad alien disease, like mad cow or something.
+That'd be like mad alien disease, like mad cow or something. I don't know.
 
 [02:27:03] Art Bell:  
-I don't know. Well, once it's widespread down here, then what price a hamburger, huh?
+Well, once it's widespread down here, then what price a hamburger, huh?
 
 [02:27:08] Caller 3 (Tim):  
 Or chicken?

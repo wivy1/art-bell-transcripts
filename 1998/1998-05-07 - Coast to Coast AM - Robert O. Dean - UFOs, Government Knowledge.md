@@ -3548,7 +3548,13 @@ Well, those are all lights that could be associated with aurora. So I'm not exac
 Good morning and greetings from the low desert.
 
 [03:40:22] Art Bell:  
-Oh, I'm trying to get Alaska, sir. Alaska. I appreciate your call, but I'm trying to get Alaska. Yes, that's what I've been saying. West of the Rockies, you're on the air. Hello. No. Wildcard line, you're on the air. Hello. West of the Rockies, you're on the air. Good morning.
+Oh, I'm trying to get Alaska, sir.
+
+[03:40:24] Caller 22:  
+Alaska?
+
+[03:40:25] Art Bell:  
+I appreciate your call, but I'm trying to get Alaska. Yes, that's what I've been saying. West of the Rockies, you're on the air. Hello. No. Wildcard line, you're on the air. Hello. West of the Rockies, you're on the air. Good morning.
 
 [03:40:39] Caller 23:  
 Oh yes. Hi, Art.

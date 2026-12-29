@@ -275,10 +275,10 @@ And this is a generally accepted view.
 Oh, it's very accepted. It's this is mainstream. Even the archaeologists have to acknowledge that it's true. But genetics comes out of some of the more scientific areas within medicine.
 
 [00:17:12] Art Bell:  
-But how can they acknowledge it's true without acknowledging that. Oh
+But how can they acknowledge it's true without acknowledging that-
 
 [00:17:17] Gregory Little:  
-Well, they've twisted around the findings to fit into their beliefs.
+Oh, well, they've twisted around the findings to fit into their beliefs.
 
 [00:17:20] Art Bell:  
 In what manner?
@@ -889,7 +889,7 @@ I'm sorry.
 And well, you know, it's well, thank you. But anyway, in these bodies, we got energy imprisoned in these bodies. That's the whole idea that Edgar Cayce was talking about. That we are literally souls trapped in physical matter, and we made this choice to come here. And the problem is, is that we don't understand that we are energy trapped in physical matter, and we make the choice. Made the choice to do this, and unfortunately, once we made that choice, we keep coming back again and again until we get out of here, till we escape the trap.
 
 [01:00:54] Art Bell:  
-Do you believe that the soul is a prized possession, fought over by whatever rules the good and evil side? Is that a yes or?
+Do you believe that the soul is a prized possession, fought over by whatever rules the good and evil side? Is that a yes or is that a no?
 
 [01:01:07] Gregory Little:  
 I think well, it's a- it's a- I'm not sure what you're visualizing. They're like demons and little beings and so on.
@@ -1063,7 +1063,7 @@ And do they have a boss?
 A boss? Maybe at one end of the- I think they're being pulled by one end of the electromagnetic energy spectrum.
 
 [01:09:44] Art Bell:  
-All right. Hold on, doctor. So, so close. And it's that little inch of difference between the good doctor here in fundamentalist. Really interesting. Being pulled to the other boss. Well, no. But being pulled by one side. Well, who's directing that side anyway? Not a big difference here. Not a really big difference. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+All right. Hold on, doctor. So, so close. And it's that little inch of difference between the good doctor here and fundamentalists. Really interesting. Being pulled to the other boss. Well, no. But being pulled by one side. Well, who's directing that side anyway? Not a big difference here. Not a really big difference. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:10:29] Ross Mitchell:  
 From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1183,13 +1183,13 @@ You're going to need to be. Okay, all right, J.C.
 Put on hold, and I have something to ask you first, Mister Bell. You're not going to be having the Devil Scribe on the radio anytime soon because I've prayed against it, and you will not be having him on the radio.
 
 [01:15:42] Art Bell:  
-Why don't you direct?
+Why don't you direct your comments-
 
 [01:15:44] Caller 2 (J.C.):  
 I'm talking about Stephen King. You're not going to be having the devil's scribe on the radio.
 
 [01:15:48] Art Bell:  
-Stephen is.
+You think Stephen is the-
 
 [01:15:49] Caller 2 (J.C.):  
 You will not be having that. And
@@ -1201,7 +1201,13 @@ The devil's scribe.
 He is the devil's scribe.
 
 [01:15:52] Art Bell:  
-You know he might take that. He might actually take right now that you. He might take that as a compliment, J.C.
+You know he might take that. He might actually take-
+
+[01:15:54] Caller 2 (J.C.):  
+I command you right now that you will not-
+
+[01:15:55] Art Bell:  
+He might take that as a compliment, J.C.
 
 [01:15:57] Caller 2 (J.C.):  
 Excuse me.
@@ -1348,7 +1354,13 @@ Good morning.
 Hi.
 
 [01:20:02] Caller 4:  
-Hi. I was talking about the portholes portals to heaven and hell. Ah, yes. How? Well, first of all, I wanted to point out that the people who interpreted the Native American beliefs, you know, back in the old days or whatever, they translated those based on their own experience, so they could have been misinterpreted. But to demons, I wanted to address that. I want to know, like, how deity fits into that. Like, could the could those demons be manifested by thought? Even if you believe in hell, you're going to see hell. If you believe in a demon, you're going to see a demon. If you believe that when you die, you go to heaven and there's your pearly gates and your golden road and all the stuff, and there's a you know white guy sitting on a throne with a white beard, you're going to see that. But if you believe that, say you go to the Summerlands, you're going to go to the Summerlands and your soul will get young again or whatever.
+Hi. I was calling about the portholes, portals to heaven and hell.
+
+[01:20:06] Art Bell:  
+Ah, yes.
+
+[01:20:06] Caller 4:  
+And how- Well, first of all, I wanted to point out that the people who interpreted the Native American beliefs, you know, back in the old days or whatever, they translated those based on their own experience, so they could have been misinterpreted. But to demons, I wanted to address that. I want to know, like, how deity fits into that. Like, could the could those demons be manifested by thought? Even if you believe in hell, you're going to see hell. If you believe in a demon, you're going to see a demon. If you believe that when you die, you go to heaven and there's your pearly gates and your golden road and all the stuff, and there's a you know white guy sitting on a throne with a white beard, you're going to see that. But if you believe that, say you go to the Summerlands, you're going to go to the Summerlands and your soul will get young again or whatever.
 
 [01:20:55] Gregory Little:  
 Well, it's you know all we have in this is just belief, and because I can't prove one thing or the other, your statement about the early interpretations of the Native Americans, that is true. They did interpret it the way that the white men that that did the interviewing of them perceived it. The more not modern Native Americans, of course, they are- they try to keep away. They try to keep their beliefs away from mainstream America, particularly white America. As far as the idea of manifesting whatever it is we believe, I do think that's true on a scale far more real than what people realize. It's like the earlier caller J.C. is manifesting that individuals manifesting their beliefs and bringing it out there.
@@ -1990,7 +2002,10 @@ I didn't say that. I didn't say that. I believe in the Bible. I just don't belie
 Do you believe that when he said he was not with me is against me? Do you believe that?
 
 [01:49:07] Gregory Little:  
-I can't recall the exact context of what he said, but I. Oh, he did say that.
+I can't recall the exact context of what he said, but I would-
+
+[01:49:11] Caller 11 (Mitch):  
+Oh, he did say that.
 
 [01:49:12] Art Bell:  
 It was President Bush that said that.

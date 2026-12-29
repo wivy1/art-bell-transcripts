@@ -2557,7 +2557,13 @@ It's 9.75 feet.
 9.75 feet.
 
 [01:34:48] Art Bell:  
-9 feet 9 inches in diameter. 9 feet 9 inches in diameter, he said.
+9 feet 9-
+
+[01:34:48] Mel Waters:  
+That's the diameter.
+
+[01:34:49] Art Bell:  
+9 feet 9 inches in diameter, he said.
 
 [01:34:51] Caller 20:  
 Okay, Mel. Through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard. Okay. And I'll guarantee you that'll open your eyes because the Earth is hollow. They've never proved the Earth is solid, and if the poles, it's totally a hole, and it's about 1,400 miles wide, and people can't see across it, and they don't realize they're going into the earth. But Admiral Byrd flew 1,700 miles inside the earth, and they shut it up. So the government's up to something here.
@@ -3291,7 +3297,13 @@ So that hole was probably there long before that.
 Way before that. And other people held the property, and you know, I don't know at what point did you know the rockery get built around it, but it's kind of nice. You know, it looks nice.
 
 [02:06:06] Art Bell:  
-So you're telling me like thousands of tires, refrigerators, oh, even dead cows,
+So you're telling me like thousands of tires, refrigerators,
+
+[02:06:08] Mel Waters:  
+Oh,
+
+[02:06:09] Art Bell:  
+even dead cows,
 
 [02:06:09] Mel Waters:  
 Dead animals, dead dogs, you know, whatever.
@@ -3939,7 +3951,10 @@ Well, as a matter of fact, you told- did you tell me you were going to Australia
 Yes.
 
 [02:32:26] Art Bell:  
-Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it in perpetuity.
+Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it-
+
+[02:32:33] Mel Waters:  
+In perpetuity.
 
 [02:32:34] Art Bell:  
 In perpetuity, in other words, forever or for your life, anyway.
@@ -4896,7 +4911,7 @@ Mel Waters.
 One word, run it together, at home dot com.
 
 [03:03:56] Art Bell:  
-Mel Waters. At home.
+Mel Waters. At hole?
 
 [03:04:02] Mel Waters:  
 Home. H-O-M-E.

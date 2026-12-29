@@ -609,7 +609,13 @@ Good morning, Art. Baker, San Diego, listening on KOGO Country on the road here.
 Okay.
 
 [01:13:35] Caller 10:  
-Enjoy your show, immensely. Thank you. Just one quick question, and I'll let you go. Have I? I wonder how come you have trouble admitting you're wrong all the time.
+Enjoy your show immensely.
+
+[01:13:36] Art Bell:  
+Thank you.
+
+[01:13:37] Caller 10:  
+Just one quick question, and I'll, and I'll let you go. Have- I, I wonder how come you have trouble admitting you're wrong all the time.
 
 [01:13:44] Art Bell:  
 Well, give me an example.
@@ -1301,8 +1307,17 @@ Yes.
 [01:59:38] Caller 21 (Elizabeth):  
 And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the wood of the ark would be encased.
 
+[01:59:48] Art Bell:  
+Mm-hmm.
+
 [01:59:49] Caller 21 (Elizabeth):  
-And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean, C H A L D E A N, were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
+And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean, C H A L D E A N, were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone
+
+[02:00:18] Art Bell:  
+Right.
+
+[02:00:18] Caller 21 (Elizabeth):  
+Mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
 
 [02:00:30] Art Bell:  
 Correct.
@@ -2727,10 +2742,16 @@ No. I've got a old sixty six two here, and I've also got a 100 megahertz laptop.
 Yeah, I got a forty six laptop. What kind of RAM are you using? You use more than four?
 
 [03:02:39] Art Bell:  
-No, yeah, eight megs in both both computers, and I've got a 540 hard drive on both.
+No, yeah, eight megs in both-
+
+[03:02:40] Caller 41 (Jim):  
+Oh, yeah, you'll be all right.
+
+[03:02:40] Art Bell:  
+Both, both computers, and I've got a 540 hard drive on both.
 
 [03:02:44] Caller 41 (Jim):  
-Yeah, you'd be right.
+Yeah, you'll be all right.
 
 [03:02:45] Art Bell:  
 So, you know, I've got all I need, but I still I I can't, you know, I linger over the click continue, and I can't make my finger do it.

@@ -1253,7 +1253,13 @@ Right.
 Yet a shaman is being trained at a very spiritual level, and some of the remote viewers, their training was more scientific, and I'm sure it was quite confusing.
 
 [01:49:34] Art Bell:  
-All right, first-time caller line, you're on the air with Dr. Barbie Taylor. Hello, hello, hi, where are you?
+All right, first-time caller line, you're on the air with Dr. Barbie Taylor. Hello.
+
+[01:49:39] Caller 10 (Matt):  
+Hello.
+
+[01:49:40] Art Bell:  
+Hi. Where are you?
 
 [01:49:41] Caller 10 (Matt):  
 I'm in Savoy, Illinois. This is Matt.
@@ -1457,7 +1463,7 @@ Right.
 No. Doctor?
 
 [02:01:52] Barbie Taylor:  
-No, that's not something unfamiliar.
+No, that's not something I'm familiar with.
 
 [02:01:54] Caller 14:  
 Well, anyway, last weekend I was traveling from- I live in Kansas City, and I was going to see my family in Missouri. And I was scanning the AM dial as I was driving, and I came across a program. I don't really know what who it was or really what station it was on, but I caught the tail end of it, and they were talking about thing that the DOD came out and announced about some kind of a craft that they had that that burnt exotic some kind of exotic fuel and it could reach speeds up to Mach 15.
@@ -1993,8 +1999,11 @@ Okay, and I don't have your address.
 [02:21:34] Art Bell:  
 All right. It is Art Bell.
 
-[02:21:36] Art Bell:  
-Huh. P.O. Box 4755.
+[02:21:36] Caller 21 (Lorraine):  
+Uh-huh.
+
+[02:21:37] Art Bell:  
+Uh, P.O. Box 4755.
 
 [02:21:42] Caller 21 (Lorraine):  
 Okay.
@@ -2633,7 +2642,13 @@ Yeah. Oh, just to have an amusing anecdote. I was switching through radio statio
 Yes.
 
 [02:46:48] Caller 33:  
-A lady was talking about Hale-Bopp. She happened to mention there's things going on in the heavens, and the radio host mentions, "What?" She mentions a comet, and then she mentions about the possible companion. Right. The host says, "Well, where have you heard about this? What?" "Well, a lot of people are talking about it." He proceeds to ask her, "Well, well, what astronomical authority has ever said anything about this? What's your reference?" And she goes, "Well, on the Art Bell show." And then, bam! He flipped her off the cyber stage. That was the end of her. He just got rid of her like that. I actually think a lot of the guys, like you said, they're really more upset you're cutting into their ratings.
+A lady was talking about Hale-Bopp. She happened to mention there's things going on in the heavens, and the radio host mentions, "What?" She mentions a comet, and then she mentions about the possible companion.
+
+[02:47:01] Art Bell:  
+Right.
+
+[02:47:01] Caller 33:  
+The host says, "Well, where have you heard about this? What?" "Well, a lot of people are talking about it." He proceeds to ask her, "Well, well, what astronomical authority has ever said anything about this? What's your reference?" And she goes, "Well, on the Art Bell show." And then, bam! He flipped her off the cyber stage. That was the end of her. He just got rid of her like that. I actually think a lot of the guys, like you said, they're really more upset you're cutting into their ratings.
 
 [02:47:30] Art Bell:  
 I know.

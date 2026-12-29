@@ -161,7 +161,13 @@ Can you tell us what you did on that aircraft carrier? I mean, what kind of job?
 I worked in the communications department.
 
 [00:28:49] Art Bell:  
-Communications? That figures. All right. Yeah. And so, what happened?
+Communications? That figures. All right.
+
+[00:28:51] Caller 1 (Jim):  
+Yeah.
+
+[00:28:51] Art Bell:  
+And so, what happened?
 
 [00:28:52] Caller 1 (Jim):  
 Well, one evening, all the communications went out. We heard on the intercom from a signal bridge that we heard a sailor yelling that God was here at the end of the world, and then another more rational sailor got on the intercom.
@@ -992,10 +998,22 @@ I am so glad that you are on this station. I actually heard you on there Friday 
 Well, here's what here's the thing. You see, usually when we get a new affiliate, we try and let them run the program for a day or two to be sure that technically it's working before we announce the fact that they were, they are there.
 
 [01:30:22] Caller 8 (Michelle):  
-It was really strange because I came across it and I was so excited because otherwise I have to the best signal that I can pick up is WBT out of Charlotte, North Carolina, and this is so much better. It's great. And I-
+It was really strange because I came across it and I was so excited because otherwise I have to the best signal that I can pick up is WBT out of Charlotte,
+
+[01:30:35] Art Bell:  
+Charlotte. Uh-huh.
+
+[01:30:35] Caller 8 (Michelle):  
+North Carolina,
+
+[01:30:36] Art Bell:  
+Right.
+
+[01:30:36] Caller 8 (Michelle):  
+and this is so much better. It's great. And I-
 
 [01:30:39] Art Bell:  
-And you're actually in Orlando?
+You're actually in Orlando?
 
 [01:30:40] Caller 8 (Michelle):  
 Well, I'm like 15 miles outside of Orlando, like north of Orlando, but
@@ -2961,7 +2979,13 @@ I absolutely can, and I absolutely will. How's that?
 Yeah, great. Thanks, Art.
 
 [02:37:09] Art Bell:  
-All right, my friend. Thank you. And hey, one more thing.
+All right, my friend.
+
+[02:37:10] Caller 23:  
+Good to talk to you again.
+
+[02:37:10] Art Bell:  
+Thank you. And hey, one more thing?
 
 [02:37:12] Caller 23:  
 Yes.
@@ -3123,7 +3147,13 @@ Well, look, I appreciate your calling in and telling us this and okay. Leave the
 I'm in the same as Kane, Minnesota.
 
 [02:41:28] Art Bell:  
-Minnesota. Yes. How's the weather been in Minnesota?
+Minnesota.
+
+[02:41:29] Caller 24 (Jaden):  
+Yes.
+
+[02:41:30] Art Bell:  
+How's the weather been in Minnesota?
 
 [02:41:33] Caller 24 (Jaden):  
 Here, cold, wet, hot, humid.
@@ -3200,10 +3230,16 @@ Yeah, that was really good. And
 I should have her back on. She is such a neat person.
 
 [02:48:52] Caller 26 (Paul):  
-Yeah, and see, I was just, you know, hoping to get through. I always miss you, miss the last hour here and everything. So, just tried to get through and wanted to say hello. And nothing like looking for a witch to divert the minds and well and have a pleasant evening and whatever.
+Yeah, and see, I was just, you know, hoping to get through. I always miss you, miss the last hour here and everything. So, just tried to get through and wanted to say hello. And nothing like looking for a witch to divert the mind and-
 
-[02:49:08] Art Bell:  
-That's the fact. Everybody needs a little bit of that. I'm definitely one of those. Thank you. He's right. Every now and then, I just will take off and do something utterly different, as you can tell. I probably always will do that. "Aloha, Art. Great clarity and really good refresh rates on your studio cam. Would you mind holding up color bars so I can adjust my monitor?" I don't have any color bars handy. I used to have some color bars. I don't have them right now. Let's see. I don't have anything that would really serve as color bars. You can go buy my t-shirt. You see that t-shirt there? You see where it says Helsinki, Finland? And see the red in the middle? That that color is red. If you're seeing red and then kind of orange on the very edge of it, then I would say you're okay. Those are not exactly color bars, but that's the best I can do.
+[02:49:06] Art Bell:  
+Well-
+
+[02:49:06] Caller 26 (Paul):  
+And have a pleasant evening and whatever.
+
+[02:49:07] Art Bell:  
+That's a fact. That's a fact. Everybody needs a little bit of that. I'm definitely one of those. Thank you. He's right. Every now and then, I just will take off and do something utterly different, as you can tell. I probably always will do that. "Aloha, Art. Great clarity and really good refresh rates on your studio cam. Would you mind holding up color bars so I can adjust my monitor?" I don't have any color bars handy. I used to have some color bars. I don't have them right now. Let's see. I don't have anything that would really serve as color bars. You can go buy my t-shirt. You see that t-shirt there? You see where it says Helsinki, Finland? And see the red in the middle? That that color is red. If you're seeing red and then kind of orange on the very edge of it, then I would say you're okay. Those are not exactly color bars, but that's the best I can do.
 
 [02:50:04] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -3845,10 +3881,16 @@ Especially if they were good. East of the Rockies, you're on the air with Art Be
 Yes. Does she have a website? And what is her view on the quickening of the Earth changes, undergoing the weather changes, so forth?
 
 [03:16:59] Art Bell:  
-All right. Well, everybody has a website, Doctor.
+All right. Well, everybody has a website. Doctor, do you-
 
 [03:17:03] Evelyn Paglini:  
-Mine is under construction. It is. It is called Mystical Blend. I also have a live late-night talk show of the same name, and as far as the quickening is concerned, he's right on the money. And unfortunately, or fortunately, I have been putting out a newsletter called Insight, and I have been talking about this for the last 25 years. We are in the countdown stages, 1997 to 2004.
+Mine is under construction.
+
+[03:17:06] Art Bell:  
+There you are.
+
+[03:17:06] Evelyn Paglini:  
+It is. It is called Mystical Blend. I also have a live late-night talk show of the same name, and as far as the quickening is concerned, he's right on the money. And unfortunately, or fortunately, I have been putting out a newsletter called Insight, and I have been talking about this for the last 25 years. We are in the countdown stages, 1997 to 2004.
 
 [03:17:31] Art Bell:  
 Oh yes,

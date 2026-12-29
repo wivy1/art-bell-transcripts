@@ -1613,7 +1613,7 @@ So you know, so I love doing that. Like and when I was in high school, like you 
 It could have gone the other way, though.
 
 [01:56:30] Kevin Mitnick:  
-Definitely, I remember the teacher. This is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti 110 baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
+Definitely, I remember the teacher. This is hilarious, Art. He- at the time we had dial phones in class, right? And we had this old Olivetti 110 baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
 
 [01:57:02] Art Bell:  
 Hmm.
@@ -1661,10 +1661,10 @@ Yeah, you basically, you know, you can basically, you know, if you have the timi
 So they actually have not disabled pulse. How much longer is pulse going to be part of the system? They'll eradicate it at some point, won't they?
 
 [01:58:05] Kevin Mitnick:  
-You think so? I mean, I know pulse exists because you know I've been traveling a lot in some of these hotels. Oh,
+You think so? I mean, I know pulse exists because you know I've been traveling a lot in some of these hotels.
 
 [01:58:10] Art Bell:  
-I know
+Oh, I know.
 
 [01:58:11] Kevin Mitnick:  
 They have a touchtone phone, but when you you you but it's not DTMF. You don't hear the tone. You you then you hear the click click click click click click.
@@ -1715,7 +1715,13 @@ And what I like, and this is the difference with Microsoft, let's say you get in
 Yes.
 
 [01:59:39] Kevin Mitnick:  
-And every time it emails the booty out to the bad guy, you'll never know it because by default it doesn't monitor your outgoing, only your incoming. It only blocks incoming connections. The Microsoft firewall doesn't really care about outgoing connections.
+And every time it emails the booty out to the bad guy, you'll never know it because by default it doesn't monitor your outgoing, only your incoming.
+
+[01:59:47] Art Bell:  
+Mm-hmm.
+
+[01:59:48] Kevin Mitnick:  
+It only blocks incoming connections. The Microsoft firewall doesn't really care about outgoing connections.
 
 [01:59:53] Art Bell:  
 How does the zone thing? And the Zone
@@ -2717,7 +2723,7 @@ Yeah, I think it's the same. You know, it's there's there's different risks for 
 How do you, how do you see the future of the internet? Period, Kevin.
 
 [02:46:27] Kevin Mitnick:  
-Well, with respect to security, I think it's no,
+Well, with respect to security, I think it's, uh, right-
 
 [02:46:29] Art Bell:  
 No, no, no, no. No, uh, no, a broader question.

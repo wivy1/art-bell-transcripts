@@ -5,7 +5,7 @@
 **Topics:** Science of UFOs, Extrasolar Planets, Open Lines  
 
 [00:00:11] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in all twenty-four time zones of the world. That here is this program. How are you? I'm Art Bell, and this program is Coast to Coast AM. In the next hour, William Alschuler, who is a professor Alschuler, I guess I should say, who is an astronomer, is going to be commenting on the likelihood of alien life, what it might be like, and such subjects. Having an astronomer comment on all of this will be very, very interesting, won't it?
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in all twenty-four time zones of the world that hears this program. How are you? I'm Art Bell, and this program is Coast to Coast AM. In the next hour, William Alschuler, who is a professor Alschuler, I guess I should say, who is an astronomer, is going to be commenting on the likelihood of alien life, what it might be like, and such subjects. Having an astronomer comment on all of this will be very, very interesting, won't it?
 
 So, welcome. Let's look at what's going on out there, shall we? War news: U.S. warplanes pounded terrorist hideouts in eastern Afghanistan on Monday, and bombing raids aimed at striking Osama bin Laden's die-hard supporters, but they still don't have him. They still don't have him. The military is looking to cut back what it's doing over the U.S. It has been flying, and flying, and flying, and flying at a cost of about $324 million. The round-the-clock patrols over our skies, designed to deter any terrorist, may be beginning to strain both the planes and the people involved in trying to do it, so they're going to be cutting back on some of that. Hopefully, the reason to cut back is a sound one, meaning the threat is less. Another category of what comes around goes around, or what goes around then comes around, I guess. A Palestinian militia leader who boasted of shooting Israelis was killed himself when a bomb exploded as he emerged from his West Bank hideout and walked along a quiet street on Monday. So, live by and die by, I guess, huh? Enron. Speaking of dying, there's another Enron story tonight. Washington, an Enron employee warned the company chairman in August that, and this is a quote: "We will implode in a wave of accounting scandals unless the company halted certain practices that eventually sent it into bankruptcy." Our stocks down 96 points on the Dow. The Tokyo Exchange at this hour following suit and dropping like a rock. Again, more stories. It seems to be a sure thing now. El Nino is on the way back. The periodic warming of the surface of the Pacific Ocean that can trigger severe worldwide weather and environmental disasters has been observed to be building up, by none less than a U.S. government agency. The phenomena brought droughts and floods, causing thousands of deaths and serious malnutrition across Latin America, Southern Africa, and the Pacific region. During its last appearance, that was '97, '98. Just millions of people losing their homes in China, while Hurricane Mitch devastated Honduras. The phenomena caused serious delays to the monsoons in India, severe flooding in Bangladesh. It impacts the whole planet. Scientists believe that the small rise in temperature in the Indian and Pacific Oceans was enough to also provoke a, get this, folks, a severe cold wave in Europe in October of '98 and a crippling ice storm in the southern U.S. So everybody gets affected when El Nino comes around and it's coming around once again. It just doesn't seem like it's been long enough, but I guess it has. Didn't we just finish talking about El Nino? I thought.
 
@@ -20,7 +20,7 @@ Now, stopping a loaded semi on an ice glazed road is one thing no trucker will d
 And Mark, if you would like to get hold of me and talk on the air about this, I would love to speak with you. All right. Why don't we do open lines for the balance of this particular hour, and then, as I said, it's going to be, I think, very, very interesting to hear an astronomer speak on the subject of aliens, an alien spacecraft. You don't frequently get an astronomer to do that. Actually, this one has written some books on the subject, so it should be pretty interesting. Here we go. First-time caller line. You're on the air. Hello.
 
 [00:12:20] Caller 1 (Joe):  
-Hey, you are.
+Hey, Art.
 
 [00:12:20] Art Bell:  
 Hey, sir.
@@ -2019,19 +2019,31 @@ Well, then you really could have a total monster.
 You could.
 
 [02:11:47] Art Bell:  
-Okay, west of the Rockies, you're on the air with Professor Alschuler.
+Okay, west of the Rockies, you're on the air with Professor Alschuler. Hi.
 
-[02:11:51] Caller 14:  
-Hi, Doctor. Hi, Art.
+[02:11:52] Caller 14:  
+Doctor.
+
+[02:11:53] William R. Alschuler:  
+Hi.
+
+[02:11:54] Caller 14:  
+Art?
 
 [02:11:55] Art Bell:  
 Yes, yes, sir. Where are you?
 
 [02:11:56] Caller 14:  
-Okay, I'm on. I'm not listening to my radio. I'm going to turn down.
+Okay, I'm on. I'm not listening to my radio.
+
+[02:11:58] Art Bell:  
+No, no, no.
+
+[02:11:58] Caller 14:  
+I got it turned down.
 
 [02:11:59] Art Bell:  
-Thank you. Where are you, sir?
+Thank you. Where, where are you, sir?
 
 [02:12:01] Caller 14:  
 I am in Ellensburg, Washington.

@@ -275,7 +275,7 @@ Is there any way to know more precisely, other than a time of great change, what
 Well, it's a matter of how you think about it. I think that we are coming into a situation that we could call an encounter with our cosmic source. Now, this is a very, very profound and artful event.
 
 [00:29:48] Art Bell:  
-Yes, it is an encounter with our cosmic source. You mean by that cosmic source? Read equate. Read creative creator.
+Yes, it is an encounter with our cosmic source. You mean by that cosmic source? Read equate. Read crea- creative force, creative- creator?
 
 [00:30:03] John Major Jenkins:  
 Yeah,
@@ -713,7 +713,13 @@ Okay, you take care. That's a great way to describe it, John. West of the Rockie
 Hi, Art and John. I have a couple of questions, actually, some quick questions. First, something that Linda brought up on Thursday, and something that seems to have been brought up often on your program, Art, is the idea of fractal geometry and how that seems to be relating to these things, and how, and also it's interesting to me that Terence McKenna writes the, if I'm correct, writes the introduction for John's book, and how Terence is really interested in how fractal geometry relates to this idea of 2012 and the Mayan prophecies, and I'm wondering if John had any comments as to that. That would be my first question, and the next quick comment I would have.
 
 [01:10:06] Art Bell:  
-Well, hold on, hold on. I like one at a time.
+Well, hold, hold on, hold on.
+
+[01:10:06] Caller 3:  
+Sure, no problem.
+
+[01:10:07] Art Bell:  
+I like one at a time.
 
 [01:10:08] John Major Jenkins:  
 Sure.
@@ -737,7 +743,13 @@ You bet.
 The pre, the imagery around that, yeah, yeah. But I think that he's brilliant, and he's also got a great B.S. meter, and he doesn't suffer fools gladly. And I think that you know he is saying something very you know for him to say that in his foreword that my book is a revolutionary work of discovery and synthesis. I think that's a very honorable thing to say. I have gone to great pains to make this a very well documented argument, and I don't really you know fall into talking about you know ancient astronauts for one. That's an interesting thing with the Maya material. You know, you look at these carvings and it seems like they're taking journeys into outer space. Well, in a sense, that's true.
 
 [01:11:59] Art Bell:  
-Okay. Well, he Well, he talks about a. Terence talks about a zero point, virtually a zero point. Is that 2012?
+Okay. Well, he talks about a- Terence talks about a zero point, virtually a zero point.
+
+[01:12:05] John Major Jenkins:  
+Right.
+
+[01:12:05] Art Bell:  
+Is that 2012?
 
 [01:12:06] John Major Jenkins:  
 Right.

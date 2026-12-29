@@ -303,7 +303,7 @@ Hopefully, we'll just do a preemptive strike and take out their facilities.
 Well, do you?
 
 [00:28:44] Caller 5 (Phil):  
-They know.
+But they know.
 
 [00:28:45] Art Bell:  
 Do you hope that, sir?
@@ -690,7 +690,13 @@ Well, Iran building the bomb. Let's stay with that for a second.
 Okay, go ahead.
 
 [00:49:49] Art Bell:  
-You're Jewish, right? So you let's see how you answer.
+You're Jewish, right?
+
+[00:49:50] Howard Bloom:  
+Right.
+
+[00:49:50] Art Bell:  
+So you- let's see how you answer.
 
 [00:49:52] Howard Bloom:  
 They want me dead.

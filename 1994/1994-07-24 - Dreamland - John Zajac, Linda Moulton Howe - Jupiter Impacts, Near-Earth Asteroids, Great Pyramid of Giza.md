@@ -1353,7 +1353,13 @@ Of course. Where are you calling from?
 I live in Sparks.
 
 [01:45:20] Art Bell:  
-Sparks, Nevada. All right, go ahead, sir.
+Sparks, Nevada.
+
+[01:45:21] Caller 9:  
+Yeah.
+
+[01:45:21] Art Bell:  
+All right, go ahead, sir.
 
 [01:45:22] Caller 9:  
 Well, your statement that modern technology can't reproduce the pyramid is wrong. In fact, I've seen a lot of stories and reports that a record of graduate engineering students actually made a model of the pyramid or a section thereof. It's been repeated more than once. So that statement that modern science can't do that is absolutely wrong. Secondly...

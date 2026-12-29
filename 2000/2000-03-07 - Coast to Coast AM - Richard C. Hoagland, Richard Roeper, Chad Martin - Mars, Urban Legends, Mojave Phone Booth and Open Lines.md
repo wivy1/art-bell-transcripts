@@ -3889,10 +3889,10 @@ It's a great book, though.
 But it was such a dark movie.
 
 [03:07:47] Caller 18 (Adam):  
-Yeah, I'll admit it. His life is a roller coaster.
+Yeah, I'll admit it. His life is a roller coaster. I mean-
 
 [03:07:52] Art Bell:  
-I mean, that was really dark. I even I.
+I mean, that was really dark. I- Even I-
 
 [03:07:56] Caller 18 (Adam):  
 It's all true.

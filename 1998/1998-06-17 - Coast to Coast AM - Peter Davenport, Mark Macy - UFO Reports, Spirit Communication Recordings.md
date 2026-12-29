@@ -1757,7 +1757,13 @@ Oh, he speaks just about any language he wants.
 You say he?
 
 [02:25:12] Mark Macy:  
-I call it. That was more more he than she. Yeah, it. I just like the word it, or I mean he. I just like to refer to him as he. Just habit I've gotten into, I guess.
+I call it- Sounds more-
+
+[02:25:15] Art Bell:  
+More he than she?
+
+[02:25:15] Mark Macy:  
+Sounds better than- Yeah, than it. I just like the word it, or I mean he. I just like to refer to him as he. Just habit I've gotten into, I guess.
 
 [02:25:23] Art Bell:  
 Pretty sexist.
@@ -2399,7 +2405,19 @@ No, no.
 Does anybody have these on a website, anyplace?
 
 [03:24:04] Mark Macy:  
-Not on a website. I've got a few of them on a web. A few of our contacts on a website is at `www.worlditc.org`. Worlditc is W-O-R-L-D-I-T-C one word. Not org. Okay. And I have some of our contacts on that website.
+Not on a website. I've got a few of them on a web. A few of our contacts on a website is at `www.worlditc.org`. Worlditc is W-O-R-L-D-I-T-C, one word.
+
+[03:24:18] Art Bell:  
+Dot org.
+
+[03:24:18] Mark Macy:  
+Dot org. And-
+
+[03:24:20] Art Bell:  
+Ah, okay.
+
+[03:24:21] Mark Macy:  
+I have some of our contacts on that website.
 
 [03:24:24] Art Bell:  
 `www.worlditc.org`, and hopefully we'll get a link up. I had no idea you had a website, or I would have had it up a long time ago.

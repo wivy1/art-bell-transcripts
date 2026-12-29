@@ -50,10 +50,10 @@ I walked out there and checked my cows and got to the end of the corral, and the
 What did you see?
 
 [00:07:33] Unknown Speaker 1 (recording):  
-It was about a quarter of a mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about 2 feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about 3 feet off the ground, something like that. And I just stared at it, and of course the hair in the back of your neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, like, it was dark, eh? What
+It was about a quarter of a mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about 2 feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about 3 feet off the ground, something like that. And I just stared at it, and of course the hair in the back of your neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, like, it was dark, eh?
 
 [00:08:37] Linda Moulton Howe (recording):  
-Did they look like?
+What did they look like?
 
 [00:08:39] Unknown Speaker 1 (recording):  
 Oh, I don't know. They were about, I'd say maybe 2.5, 3 feet tall or something like that, and ah, they looked something like a half, half dinosaur and half man or something like. They kind of had long, skinny bodies and longer heads on them.
@@ -242,10 +242,10 @@ All right. Very good. Well, we'll get it on again before the end of the program,
 So I'm interested in information on all fronts, from the human rights to mutilations, crop circles, abductions, all of the mysteries.
 
 [00:17:08] Art Bell:  
-All right. Very good. Thank you, Linda Moulton Howe. Look forward to talking to you next week again. I suppose. I hope Philadelphia.
+All right. Very good. Thank you, Linda Howe. Look forward to talking to you next week again. I suppose. I hope Philadelphia.
 
 [00:17:14] Linda Moulton Howe:  
-Yes, Yes, I will be here.
+Yes, I will be here.
 
 [00:17:16] Art Bell:  
 All right, talk to you then. Nine eight four two.
@@ -1017,8 +1017,11 @@ Oh, absolutely, absolutely, absolutely, positively. And that's, I mean, because 
 [01:12:17] Art Bell:  
 Yes.
 
-[01:12:18] Art Bell:  
-And what is the answer?
+[01:12:18] Elton Elliott:  
+And, uh-
+
+[01:12:19] Art Bell:  
+What is the answer?
 
 [01:12:19] Elton Elliott:  
 And the well, the answer is, is that they're talking about phased array diamond, diamond structures, diamond-like structures, so that you structure them very, very precisely and very hard patterns, so that they simply flow along.
@@ -1048,7 +1051,19 @@ Why
 I'm appalled I'm appalled by political correctness.
 
 [01:13:51] Art Bell:  
-Why, Elliott? If man had been meant to fly, he'd have been given little wings he could flap, just like the birds. Man will never fly, Elliott. Never, never fly. Nope, nope, nope. He just so there you are. Well, Elton, We're at the end of the time. The guy in Princeton's right. We don't have enough time. It has been a great pleasure, and we will we will have you back. I guarantee, and we will talk more about this.
+Why, Elliott? If man had been meant to fly, he'd have been given little wings he could flap, just like the birds.
+
+[01:13:56] Elton Elliott:  
+Absolutely.
+
+[01:13:56] Art Bell:  
+Man will never fly, Elliott. Never.
+
+[01:13:59] Elton Elliott:  
+Never fly. Nope, nope, nope. He just-
+
+[01:14:02] Art Bell:  
+So, uh, there you are. Well, Elton, We're at the end of the time. The guy in Princeton's right. We don't have enough time. It has been a great pleasure, and we will we will have you back. I guarantee, and we will talk more about this.
 
 [01:14:15] Elton Elliott:  
 I would love to be back,

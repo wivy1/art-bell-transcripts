@@ -1170,10 +1170,10 @@ I know that's what I said the other night.
 And coming forward, he has to prove himself now.
 
 [01:14:01] Art Bell:  
-Well, no, that's follows
+Well, no, that's-
 
 [01:14:02] Caller 14:  
-Up on it.
+If he follows up on it.
 
 [01:14:03] Art Bell:  
 No, that's right. Thank you very much for the call. That's exactly right. And I might have done the same thing. And I might have taken the shot too. I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
@@ -2038,10 +2038,10 @@ Yes, John.
 I tend to believe Bugs’ story there, and what I was thinking about, you know, we've been, you have been kicking this thing around for quite a while now. Can you imagine him calling his two buddies tomorrow morning and said, "Hey, I'm going to turn this whole thing over to Art and his audience."
 
 [01:55:41] Art Bell:  
-I don't imagine
+Well-
 
-[01:55:42] Caller 30 (John):  
-we've sat on this story now for 23 years, but I'm going to tell the whole thing. I think he said he wouldn't let it go unless they give him the go ahead.
+[01:55:41] Caller 30 (John):  
+I don't imagine they have. We've sat on this story now for 23 years, but I'm going to tell the whole thing. I think he said he wouldn't let it go unless they give him the go ahead.
 
 [01:55:50] Art Bell:  
 He said that, yes.
@@ -2512,12 +2512,10 @@ Yes, sir. KRAE.
 Yes, sir. I am listening to KRAE. I know just a little while ago you guys got hooked up in Laramie too.
 
 [02:19:54] Art Bell:  
-That's right.
-
-But
+That's right. Mm-hmm.
 
 [02:19:56] Caller 37:  
-I'm originally from Minnesota, northern Minnesota.
+But I'm originally from Minnesota, northern Minnesota.
 
 [02:20:00] Art Bell:  
 Yes, sir.
@@ -3258,16 +3256,16 @@ Well, but still, I mean, he said in his letter, he said that
 Let's see, coyotes were bringing $50 to $100 each, bobcats 750 or more. On good nights, you could average $400 or $500. So that's a significant earning for a night.
 
 [03:07:21] Caller 49:  
-But I would think that a bigfoot would bring a lot more with that, with the publicity and you know, I mean, it'd be like a big game deal. You know, it almost
+But I would think that a bigfoot would bring a lot more with that, with the publicity and you know, I mean, it'd be like a big game deal. You know, it'd almost be like
 
 [03:07:29] Art Bell:  
-Well. If you listen to what
+Well, if you listen to what-
 
 [03:07:30] Caller 49:  
-Yes,
+Catching the Loch Ness Monster.
 
 [03:07:31] Art Bell:  
-Yes, but if you listen to what he said, he was not entirely sure he had not shot a human.
+Yes, yes, but if you listen to what he said, he was not entirely sure he had not shot a human.
 
 [03:07:39] Caller 49:  
 Well, again, you know, humans don't have aren't covered with hair and

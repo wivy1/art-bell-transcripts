@@ -248,10 +248,7 @@ That's the norm. But in the animal mutilations, not every one. That's another st
 Isn't that something? I guess animals have senses and so forth that we're not sure about. But wouldn't there be some way of identifying what it is that is keeping those other animals away? It must be some scent. It must be something that science could identify.
 
 [00:29:50] Linda Moulton Howe:  
-Well, maybe. I- and
-
-[00:29:54] Linda Moulton Howe:  
-If there is any scientist listening to our program who has any ideas about how we could further investigate some aspects like this one, "Why would predators not touch an animal?" I am certainly happy to hear from anyone because that's what we're trying to do.
+Well, maybe. I- and if there is any scientist listening to our program who has any ideas about how we could further investigate some aspects like this one, "Why would predators not touch an animal?" I am certainly happy to hear from anyone because that's what we're trying to do.
 
 We've had resistance in the past to any kind of scientific investigation because professionals did not want to get involved, afraid that their reputations would be damaged. Now I think there's too much history on this, and there are too many files, and there's too much evidence, and I am beginning to see more and more interest by professionals. So anyone listening who has any idea how- what more we can do, please get in touch with me. And this might be a good point, Art, to give my address.
 
@@ -667,10 +664,25 @@ So do you feel like there's a possibility they may have something to do with the
 [01:09:09] Caller 5:  
 That's one of the possibilities because I suppose if you put them end to end instead of making a box out of them, they could be a gate.
 
-But nearby where this place is, there was a crash of one of those mysterious little black helicopters, and the local papers ran a story on it because some passersby came upon this thing. The Army was all over the place, but the pilot- they got there first, and the pilot was thrown from it. He was Asian. He had on a black jumpsuit with a white triangle in the upper left-hand corner. A white triangle. A white triangle. He spoke no English, but he had UN papers, and they were from a company in Germany, and I can spell it for you. It's called B-E-E-S-C-H, and the second word is M-E-R-K-A-T-O-R, and these were his papers, and they got the papers, okay. And it's the most local news story. Yeah, they tried to run it in the local paper, and mysteriously nobody got their paper that night. It's been a real to-do out here.
+But nearby where this place is, there was a crash of one of those mysterious little black helicopters, and the local papers ran a story on it because some passersby came upon this thing. The Army was all over the place, but the pilot- they got there first, and the pilot was thrown from it. He was Asian. He had on a black jumpsuit with a white triangle in the upper left-hand corner.
+
+[01:09:39] Linda Moulton Howe:  
+A white triangle?
+
+[01:09:40] Caller 5:  
+A white triangle. He spoke no English, but he had UN papers, and they were from a company in Germany, and I can spell it for you. It's called B-E-E-S-C-H, and the second word is M-E-R-K-A-T-O-R, and these were his papers, and they got the papers, okay. And it's the most-
+
+[01:10:00] Linda Moulton Howe:  
+And this was in a local news story?
+
+[01:10:02] Caller 5:  
+Yeah, they tried to run it in the local paper, and mysteriously nobody got their paper that night. It's been a real to-do out here.
 
 [01:10:09] Art Bell:  
-Boy, you know what I think? I think we better give you Linda Moulton Howe's number.
+Boy, you know what I think? I think we better give you Linda Howe's number. And-
+
+[01:10:14] Linda Moulton Howe:  
+Yes.
 
 [01:10:15] Caller 5:  
 Okay, I got a whole book I looked up for you.
@@ -900,10 +912,16 @@ Well, why don't you call me tomorrow, and we'll talk about this and see what mor
 Well, I had another UFO guy tell me that the fact that the spaceships, before they open up, they basically do this to all the insects.
 
 [01:23:05] Art Bell:  
-All right, sir. Again, we're out of time here, sir. So why don't you call her as she requests?
+All right, sir. Again, we're out of time here, sir.
+
+[01:23:07] Caller 9 (Tim):  
+Okay.
+
+[01:23:08] Art Bell:  
+So why don't you call her as she requests?
 
 [01:23:10] Caller 9 (Tim):  
-We'll do.
+Will do.
 
 [01:23:10] Art Bell:  
 All right, thank you. And let me give out that number again. It is area code 215-491-9840. Once again, area code 215-491-9840. Also a good number, by the way, to order Linda Moulton Howe's documentary at $35, or A Strange Harvest 1993. Actually, that is the documentary. Glimpses of Other Realities at $45. Linda Moulton Howe, our guest, back right after the top of the hour. This-
@@ -1376,10 +1394,16 @@ Most people don't realize that the figure of death, drawn as a cloaked figure wi
 And Bill made the point in the book: Is it possible that something has been manipulating and interacting with this planet down to the point of spreading disease in order to reduce population? He left it as a question mark, but it certainly is an interesting one to contemplate.
 
 [02:02:16] Art Bell:  
-We're very short on time. Wild card line, you're on the air with Linda Howe.
+We're very short on time. Wild card line, you're on the air with Linda Howe. Hi.
 
 [02:02:22] Caller 21 (Texas Bob):  
-Hi. Yeah, Texas Bob, San Jose, California. Very quickly. Yes, Roswell was a great show this evening. I think Linda will find the end notes very interesting if she has a chance to watch it. I hope you all taped it.
+Yeah, Texas Bob, San Jose, California.
+
+[02:02:24] Art Bell:  
+Very quickly.
+
+[02:02:25] Caller 21 (Texas Bob):  
+Yes, Roswell was a great show this evening. I think Linda will find the end notes very interesting if she has a chance to watch it. I hope you all taped it.
 
 [02:02:35] Art Bell:  
 I did tape it.

@@ -2122,10 +2122,16 @@ Those are pretty big questions, aren't they?
 Yes, they are. I mean, in other words, one thing I learned very quickly is that I realized immediately that I had past lives as a German tank commander and that I had died in World War II. And it was very clear to me; it wasn't any theoretical hocus pocus. I knew for a fact that I was a German officer during World War II, and I died on the Russian front.
 
 [01:15:39] Art Bell:  
-You know all this. You knew all this. How?
+You knew all this-
+
+[01:15:39] William Buhlman:  
+You just gain-
+
+[01:15:40] Art Bell:  
+You knew all this how?
 
 [01:15:42] William Buhlman:  
-Because it. You. You're interacting. Remember, when you leave your body, you're going inward. We are non-physical beings. Consciousness is non-physical. I think everybody in the audience would agree. Consciousness is not a physical thing.
+Because it- you're interacting. Remember, when you leave your body, you're going inward. We are non-physical beings. Consciousness is non-physical. I think everybody in the audience would agree. Consciousness is not a physical thing.
 
 [01:15:56] Art Bell:  
 Yes, I agree.
@@ -3506,7 +3512,13 @@ It's a great show tonight, by the way.
 Thank you.
 
 [02:41:38] Caller 15:  
-I do have a question for William, and to me, the last sounds like the last hour or two I've been listening, a lot of this is from a theosophical point of view, and I was wondering if William has ever attended a theosophical meeting, and what does he know about the works of Madame Blavatsky? This is what I've been studying for about 15 years now, and I've been really into it.
+I do have a question for William, and to me, the last sounds like the last hour or two I've been listening, a lot of this is from a theosophical point of view, and I was wondering if William has ever attended a theosophical meeting, and what does he know about the works of Madame Blavatsky? This is what I've been studying for about 15 years now,
+
+[02:42:00] Art Bell:  
+All right.
+
+[02:42:00] Caller 15:  
+And I've been really into it.
 
 [02:42:02] Art Bell:  
 All right, then take a listen. Go ahead, William.

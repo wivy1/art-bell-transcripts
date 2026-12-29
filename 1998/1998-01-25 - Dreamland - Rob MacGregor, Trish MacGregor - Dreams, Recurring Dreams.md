@@ -392,7 +392,13 @@ This is Joey. I tell you that I have lost my sight within the last three years, 
 Do you?
 
 [00:24:35] Caller 5 (Joey):  
-Yeah, and I'm able to recall my dreams just by clearing my mind and letting that feeling come back, and there seems to be some kind of feeling of just pleasantry, and then the feeling and the imagery all develops. It's so amazing that I've been able to do. I've actually been able to go out and surf because I had many, many visual, full color, brilliant colored dreams, and I finally just got up one morning and said, "I have to go to the beach." And well, my mom and dad said, "No, don't go out there." But I called a friend, and she came over, and we ended up paddling out and had a wonderful time. And I was told in one of my living beyond sight loss is that that is a very, very highly skilled thing that Olympic trainers do-that they visualize and basically dream everything mentally to really establish that programming.
+Yeah, and I'm able to recall my dreams just by clearing my mind and letting that feeling come back, and there seems to be some kind of feeling of just pleasantry, and then the feeling and the imagery all develops. It's so amazing that I've been able to do. I've actually been able to go out and surf because I had many, many visual, full color, brilliant colored dreams, and I finally just got up one morning and said, "I have to go to the beach." And well,
+
+[00:25:06] Trish MacGregor:  
+Wow.
+
+[00:25:06] Caller 5 (Joey):  
+my mom and dad said, "No, don't go out there." But I called a friend, and she came over, and we ended up paddling out and had a wonderful time. And I was told in one of my living beyond sight loss is that that is a very, very highly skilled thing that Olympic trainers do-that they visualize and basically dream everything mentally to really establish that programming.
 
 [00:25:38] Art Bell:  
 How old are you now?
@@ -758,19 +764,40 @@ Hi, Art. I've been listening to you for about a year, and I'm really enjoying th
 Thank you.
 
 [00:42:02] Caller 10:  
-Back before the break, your guests, the MacGregors, were talking about the flying dreams and the sensation that you know why can't I remember this and I've done it before and how come I can't remember? That hit me really, really strongly, and I was wondering if they could possibly say anything more about it.
+Back before the break, your guests, the MacGregors, were talking about the flying dreams and
+
+[00:42:07] Art Bell:  
+Yes.
+
+[00:42:08] Caller 10:  
+the sensation that you know why can't I remember this and I've done it before and how come I can't remember? That hit me really, really strongly, and I was wondering if they could possibly say anything more about it.
 
 [00:42:18] Trish MacGregor:  
 That was you talking, Rob. Say it.
 
 [00:42:21] Rob MacGregor:  
-Oh, that's what happens to me when I have these flying dreams. That it's so obvious that it's so easy to do, and that but it's exactly it's that other part of ourselves the that the invisible part, the non-physical part of ourselves that we are in more fully at that point, and we're really-it's almost like going home or something. And this is where we're from.
+Oh, that's what happens to me when I have these flying dreams. That it's so obvious that it's so easy to do, and that, but it-
+
+[00:42:30] Caller 10:  
+Exactly.
+
+[00:42:31] Rob MacGregor:  
+It's that other part of ourselves the that the invisible part, the non-physical part of ourselves that we are in more fully at that point, and we're really-it's almost like going home or something. And this is where we're from.
 
 [00:42:50] Caller 10:  
-Yeah, that makes a lot of sense to me. It's exactly how I feel too. I was just-I've never heard it expressed that way before. Thanks a lot.
+Yeah, that makes a lot of sense to me. It's exactly how I feel too. I was just-
 
-[00:42:57] Art Bell:  
-Keep flying. Thank you. Indeed. First-time caller line. You're on the air with the MacGregors. Where are you, please?
+[00:42:55] Trish MacGregor:  
+Keep-
+
+[00:42:55] Caller 10:  
+I've never heard it expressed that way before. Thanks a lot.
+
+[00:42:57] Trish MacGregor:  
+Keep flying.
+
+[00:42:58] Art Bell:  
+Thank you. Indeed. First-time caller line. You're on the air with the MacGregors. Where are you, please?
 
 [00:43:04] Caller 11:  
 El Paso. Hi, Art Bell.

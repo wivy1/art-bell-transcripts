@@ -577,7 +577,19 @@ And he died, and it's a gruesome scene. But that's like us. I mean, that you hav
 Well, we live in this world of the 24-hour news cycle, and then everything gets forgotten.
 
 [01:31:37] Richard Dolan:  
-Our news propaganda cycle. It's really, I think, designed to pacify most of us. It's my opinion. Mark and Miley Cyrus's twerking is the headline.
+Yeah, 24-hour news propaganda cycle.
+
+[01:31:39] Art Bell:  
+Well-
+
+[01:31:40] Richard Dolan:  
+It's really, I think, designed to pacify most of us. It's my opinion.
+
+[01:31:44] Art Bell:  
+Mark in- Mark-
+
+[01:31:44] Richard Dolan:  
+I mean, Miley Cyrus's twerking is the headline.
 
 [01:31:47] Art Bell:  
 Twerking.
@@ -586,7 +598,7 @@ Twerking.
 That's right. Caitlyn Jenner's transgender. I mean, this is the headline. I think we can see that we're dealing with distractions.
 
 [01:31:54] Art Bell:  
-I know. Mark in Pennsylvania recalls that you interviewed a 77-year-old man facing kidney failure, and he did tell you what he knew about Roswell. Is the man still alive, and what did he tell you?
+I know. I know. Mark in Pennsylvania recalls that you interviewed a 77-year-old man facing kidney failure, and he did tell you what he knew about Roswell. Is the man still alive, and what did he tell you?
 
 [01:32:09] Richard Dolan:  
 He is still alive. His health. He's been for the past year or more been placed into a nursing home because his family's been unable to care for him. This is on YouTube. Anyone can look at it. You can look up on YouTube. They call it "Dying CIA Officer Testifies About UFOs." He wasn't a CIA officer. He wasn't even a CIA employee. He worked in U.S. Army Signal Intelligence in the late 1950s and claimed. And by the way, he was interviewed years ago by Linda Moulton Howe back in the late '90s.
@@ -1050,10 +1062,10 @@ Okay. All right. Very quickly, Nancy, in Lincoln, something. You're on the air.
 Yeah, this is Bill calling from Bellevue, Washington.
 
 [02:10:11] Art Bell:  
-Oh, it says Nancy, but okay. Okay.
+Oh, it says Nancy, but okay.
 
-[02:10:15] Caller 7 (Bill):  
-I have a question for Richard. Richard, could you comment on the story of President Eisenhower possibly meeting face to face with extraterrestrials? And also, could you tell us what you know of what you've heard of a Holloman landing?
+[02:10:14] Caller 7 (Bill):  
+Okay. I have a question for Richard. Richard, could you comment on the story of President Eisenhower possibly meeting face to face with extraterrestrials? And also, could you tell us what you know of what you've heard of a Holloman landing?
 
 [02:10:32] Richard Dolan:  
 Yeah, those are both great things to discuss. The Eisenhower story actually leaked, or the version of it leaked, almost immediately back in 1954 by really the guy who was the Art Bell of his day, Frank Edwards, radio man who was very involved in the Flying Saucer Mystery at that time. Frank Edwards somehow got wind of the fact that Eisenhower went to Edwards Air Force Base and might have met with extraterrestrials. This was a rumor back then. There had been a number of other witnesses who have supported or corroborated that claim that there was a very, very major event at Edwards and that it seemed to have involved UFOs extraterrestrials. There's no confirmation on this, and I don't know. I mean, I actually can see the logic of it. 1954 was just when the United States was about to start detonating hydrogen bombs.

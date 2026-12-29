@@ -1654,25 +1654,22 @@ People don't believe this is real. I've talked about it on the air. The research
 Well, it's because you know they can't relate it to their ordinary experience.
 
 [02:06:11] Art Bell:  
-I guess.
-
-[02:06:12] Alan Vaughan:  
-I guess that's right.
+I guess. I guess, I guess that's right.
 
 [02:06:14] Alan Vaughan:  
-But I think it's probably because also they haven't paid attention to their ordinary experience. That there are some very extraordinary things going on all the time, and they just you know don't observe them. Just say, oh well, it must be coincidence, or I must be mistaken about that. For instance, well, phenomena like teleportation, which fascinated me, physicists don't like to think that that might exist on a large-scale level.
+But I think it's probably because also they haven't paid attention to their ordinary experience. That there are some very extraordinary things going on all the time, and they just you know don't observe them. Just say, oh well, it must be coincidence, or I must be mistaken about that. For instance, well, phenomena like teleportation, which fascinated me, physicists don't like to think that that might exist on a large-scale level. Yeah, they've- they- in Austria early this year, they-
 
-[02:06:47] Art Bell:  
-Yeah,
+[02:06:55] Art Bell:  
+Oh, I know.
 
-[02:06:47] Alan Vaughan:  
-They've they in Austria early this year. They did an experiment in teleportation.
+[02:06:56] Alan Vaughan:  
+They did an experiment in teleportation.
 
 [02:06:58] Art Bell:  
 You know, IBM is working on it too.
 
-[02:07:01] Alan Vaughan:  
-But when I give a lecture on this sort of thing, I ask people, "Have you ever had such an experience?" And it's interesting that will say, "Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. And another woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
+[02:07:00] Alan Vaughan:  
+Yeah. But when I give a lecture on this sort of thing, I ask people, "Have you ever had such an experience?" And it's interesting that will say, "Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. And another woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
 
 [02:07:48] Art Bell:  
 No, it's true,
@@ -1978,7 +1975,7 @@ And New York Bank. They were in some other states.
 Yes. See, these stories do
 
 [02:31:19] Alan Vaughan:  
-Well. That you know, she was able to get the money out.
+And that- well, that, that, you know, she was able to get the money out.
 
 [02:31:22] Art Bell:  
 I've got you. Now, these stories do impress me. No question about it. That's something you can put your hand on and understand. Hold on, doctor. Very nice fax from somebody from South Africa. "Hi there, Art. My name is Christian. I live in a farm in South Africa, Stellenbosch, it looks like, about 45 minutes from Cape Town. I see you're wearing your Cape Town T-shirt." Yes, he says. "You're always welcome back in the Cape. Come visit again. Regards, Christian." So they're listening to us down in South Africa. Nice to know. And good morning to you. I'm Art Bell. Phone calls coming up next.

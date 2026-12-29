@@ -818,10 +818,31 @@ Keep your eyes upward.
 We will.
 
 [00:36:25] Art Bell:  
-Take care. Good night. All right. Well, wow. What a wonderful night, Peter. Well, two really hot things here.
+Take care.
+
+[00:36:25] Peter Davenport:  
+Thanks, Ann.
+
+[00:36:26] Ann:  
+Good night.
+
+[00:36:26] Art Bell:  
+All right. Well, wow.
+
+[00:36:29] Peter Davenport:  
+Boy.
+
+[00:36:30] Art Bell:  
+What a wonderful night, Peter.
+
+[00:36:33] Peter Davenport:  
+Well-
+
+[00:36:33] Art Bell:  
+Two really hot things here.
 
 [00:36:35] Peter Davenport:  
-I'm really pleased to bring these two reports to our listeners tonight. Are the first one really dramatic? It sort of closes off an old case that I've been talking about now for four and a half years.
+I'm really pleased to bring these two reports to our listeners tonight, Art. The first one, really dramatic. It sort of closes off an old case that I've been talking about now for four and a half years.
 
 [00:36:45] Art Bell:  
 Either that or opens it wide open again.
@@ -1205,7 +1226,13 @@ Yeah, Mother Nature. You were talking about that earlier. I think she is married
 Well, that's it, and you can fake it. There are a lot of fields you can fake it in or make excuses in. People, I think, love aerospace for the reason is that when you succeed, you have faced the harshest judge in the universe, and if you've come out with your tail still intact, You have done something remarkable, and other people, other men and women in the field, recognize this and they respect each other for their successes because nothing is promised, and you can't BS your way through it.
 
 [01:25:45] Art Bell:  
-So you, Philip. Yes, I'm sorry, James. You generally agree with what Philip is saying?
+So you, Philip?
+
+[01:25:48] Caller 1 (Philip):  
+Yes.
+
+[01:25:48] Art Bell:  
+I'm sorry, James. You generally agree with what Philip is saying?
 
 [01:25:52] James Oberg:  
 We're speaking from the same sheet of music here. We're singing the same tune.
@@ -1667,7 +1694,13 @@ All right, two.
 Okay, question number two: Don't you agree that Michael Malin apparently degraded the Mars Global Surveyor 1998 photo of the face so that it was not a true fair test?
 
 [02:13:58] Art Bell:  
-All right, sir. Certainly, that first photograph of the face was terrible. That's true, James.
+All right.
+
+[02:13:58] James Oberg:  
+No.
+
+[02:13:58] Art Bell:  
+Certainly, that first photograph of the face was terrible. That's true. James?
 
 [02:14:05] James Oberg:  
 I don't think people degrade photographs. I think people get this information. I don't. I don't. I've seen too many accusations of cover-ups and distortions against people who that these accusations are made to satisfy other people's agendas, and so I react very, very negatively to those kinds of accusations and that kind of tone of voice.
@@ -1934,16 +1967,22 @@ Well, all right, James. We're at the top of the last hour, and I always ask my g
 Probably not, Art. I really got to get going, get the kids up in a little while, and do some work. So I'd like to. I know it's running toward the end of your current career here, but I've had a good time. But I really-
 
 [02:39:16] Art Bell:  
-That's it. You got to go back, James. Thank you.
+That's it. You got to go to bed.
+
+[02:39:17] James Oberg:  
+Go back-
+
+[02:39:18] Art Bell:  
+James, thank you.
 
 [02:39:19] James Oberg:  
 Life.
 
 [02:39:19] Art Bell:  
-Thank you, my friend. Good night.
+Thank you, my friend.
 
-[02:39:21] James Oberg:  
-See you again.
+[02:39:20] James Oberg:  
+Good night. See you again.
 
 [02:39:22] Art Bell:  
 For me, for Art Bell, that's it for tonight. See you next week. Night all.

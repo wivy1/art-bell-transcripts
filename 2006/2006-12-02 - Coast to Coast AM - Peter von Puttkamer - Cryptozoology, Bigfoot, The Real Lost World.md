@@ -239,7 +239,13 @@ Yes,
 And it was really my love of Native American mythology and my belief in their, you know, their. They often get dismissed, you know, indigenous people as oh, it's superstition, and they're not scientists, and you know, but they're so wise, you know, in so many levels that I don't dismiss the accounts of native peoples as just mythology.
 
 [00:45:34] Art Bell:  
-Well, some of it may be. It's you know, it's separating the wheat and the chaff. Yeah, usually really strong myths that survive generation after generation after generation have some basis in fact. They didn't just start from nothing. There's a reason for them. So I guess you operate on that principle, right?
+Well, some of it may be. It's you know, it's separating the wheat and the chaff.
+
+[00:45:40] Peter von Puttkamer:  
+Yeah.
+
+[00:45:41] Art Bell:  
+Usually really strong myths that survive generation after generation after generation have some basis in fact. They didn't just start from nothing. There's a reason for them. So I guess you operate on that principle, right?
 
 [00:45:58] Peter von Puttkamer:  
 Well, it's what got me into this, and then as I got into it, like with the Bigfoot, you know, research that we did, and we you know we actually got to work with the greats, you know, Peter Byrne and John Green and René Dahinden and Doctor Grover Krantz. So we feature the four, you know, the Horsemen of Sasquatchery.
@@ -644,7 +650,13 @@ Yeah, of course. We have rainforest here, and there, there are just you know, th
 Absolutely, and even handling, you know, Rick West, our arachnologist. I mean, he was finding new species of tarantulas there, some of which were, you know, again 10, 12 inches across. And if you don't know what you're doing with those, you know, you're going to get bitten too. And they these are actually bird-eating tarantulas, bird, and also a giant foot long centipede that we caught. It's of course dinosaur era descendants were 8 feet long. We had a mere foot long centipede that eats mice and frogs, but it's extremely you know painful bite and can make you very ill. So you.
 
 [01:29:38] Art Bell:  
-All right, look. You just said something. We have to follow up right away. Yes, you said you found something that might indicate extraterrestrial. What?
+All right, look. You just said something. We have to follow up right away.
+
+[01:29:41] Peter von Puttkamer:  
+Yes.
+
+[01:29:42] Art Bell:  
+You said you found something that might indicate extraterrestrial. What?
 
 [01:29:48] Peter von Puttkamer:  
 Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't want to. And
@@ -776,7 +788,19 @@ Good, good, good, good.
 And now I can tell you, you know, I can tell you about what you were asking. And
 
 [01:39:11] Art Bell:  
-Well, we've got a break coming up, so now I'm going to have you hold it. It's always, but find something that perhaps indicated extraterrestrial life. Yes, it was. What would you call it? The surprise of the expedition.
+Well, we've got a break coming up,
+
+[01:39:13] Peter von Puttkamer:  
+Okay.
+
+[01:39:13] Art Bell:  
+so now I'm going to have you hold it. It's always, but find something that perhaps indicated extraterrestrial life.
+
+[01:39:21] Peter von Puttkamer:  
+Yes.
+
+[01:39:22] Art Bell:  
+It was. What would you call it? The surprise of the expedition.
 
 [01:39:25] Peter von Puttkamer:  
 It was a surprise, and I will say that NASA is funding our cave biologists on a return trip.
@@ -817,10 +841,10 @@ So this area gets 30 feet of rain a year. There's no soil. There are floating is
 Anxious, I imagine. Anxious is a good word. There's other words I could think about before I'd do it, but anyway.
 
 [01:43:28] Peter von Puttkamer:  
-Yeah. So what we, as we went in there, we made three separate forays into the caves, and as I say, these turned out to be the fourth largest caves of their kind, namely quartzite caves. But they're very, very ancient, at over 125 million years. That's significantly older than most caves in this country. And what we started noticing, well, first, one of the first things you notice is that there's massive spider webs everywhere, three, four, five feet across. And you know, we're you know we're looking for different life forms at this point, and one of the first things you know we found was a brand new aquatic species of cricket that are about 3, 4 inches long that have never been seen before, and extremely unusual to see something like that in there. And then now, Hazel, Dr. Hazel Barton is specifically there. This is a lady who's gone down 700 feet through moving ice crevasses to find microbial life that's been left over from the ice age. Okay, so she's a hardcore lady, and she's looking for things that are unusual because she's advised NASA on life on other planets and how life might evolve because we're always looking for the obvious. We're looking for the way life typically evolves on Earth, but what if creatures are living or growing on a very small scale, and what if they're eating things that aren't the norm? And what we started finding were these unusual formations, and they look like stalactites, but there aren't. There's no water in this cave, and stalactites are formed from dripping limestone, typically. Yes, indeed.
+Yeah. So what we, as we went in there, we made three separate forays into the caves, and as I say, these turned out to be the fourth largest caves of their kind, namely quartzite caves. But they're very, very ancient, at over 125 million years. That's significantly older than most caves in this country. And what we started noticing, well, first, one of the first things you notice is that there's massive spider webs everywhere, three, four, five feet across. And you know, we're you know we're looking for different life forms at this point, and one of the first things you know we found was a brand new aquatic species of cricket that are about 3, 4 inches long that have never been seen before, and extremely unusual to see something like that in there. And then now, Hazel, Dr. Hazel Barton is specifically there. This is a lady who's gone down 700 feet through moving ice crevasses to find microbial life that's been left over from the ice age. Okay, so she's a hardcore lady, and she's looking for things that are unusual because she's advised NASA on life on other planets and how life might evolve because we're always looking for the obvious. We're looking for the way life typically evolves on Earth, but what if creatures are living or growing on a very small scale, and what if they're eating things that aren't the norm? And what we started finding were these unusual formations, and they look like stalactites, but there aren't. There's no water in this cave, and stalactites are formed from dripping limestone, typically, right?
 
-[01:45:36] Art Bell:  
-Yes, of course.
+[01:45:35] Art Bell:  
+Yes, indeed. Yes, of course.
 
 [01:45:37] Peter von Puttkamer:  
 And what we figured out, and Hazel figured out, is that what we're seeing are the remnants of spider webs that are coated with something that have been growing and getting longer for maybe 150,000 years.

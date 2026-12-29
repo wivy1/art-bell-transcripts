@@ -43,14 +43,14 @@ I really don't remember ever doing the show.
 [00:11:30] Art Bell:  
 No, there was a time, maybe even a couple of years before that, when we had you on for a short while.
 
-[00:11:37] Bob Lazar:  
-All right, I think he called in.
+[00:11:37] Gene Huff:  
+Art, I think he called in.
 
 [00:11:39] Art Bell:  
 That was it. That was it.
 
-[00:11:41] Gene Huff:  
-Called in when Lear was on the show.
+[00:11:40] Gene Huff:  
+Yeah, he called in when Lear was on the show.
 
 [00:11:42] Art Bell:  
 That's what it was. Yes, yes.
@@ -1123,8 +1123,26 @@ Well, we knew that much.
 [01:51:51] Stan Deyo:  
 So as a result, I ran and for a little over a year, I traveled in the Australian bush with you know let the hair grow out and wore the sunglasses and traveled with the hippies and whatever just disappeared. Finally, I got hungry and had to come back in. And when I did, I came in under a pseudonym and worked for a while. And but eventually they caught up with me because I applied for work in companies and had to show my passport. When I did,
 
-[01:52:18] Bob Lazar:  
-Can I interrupt you for a second? What was the threat that you presented to them? Well, were they afraid of the information that you had? Or yeah, okay, so that that was their main concern that you were running around with information that you could possibly divulge to someone else, and
+[01:52:17] Bob Lazar:  
+What was the, uh, can I interrupt you for a second?
+
+[01:52:19] Stan Deyo:  
+Sure.
+
+[01:52:19] Bob Lazar:  
+What, what was the threat that you presented to them?
+
+[01:52:23] Stan Deyo:  
+Well,
+
+[01:52:23] Bob Lazar:  
+Were they afraid of the information that you had, or,
+
+[01:52:25] Stan Deyo:  
+Yeah. Yeah.
+
+[01:52:26] Bob Lazar:  
+Okay, so that that was their main concern that you were running around with information that you could possibly divulge to someone else, and
 
 [01:52:33] Stan Deyo:  
 Well, first of all, I would be able to identify them. I mean, I could identify you know like by name the people that were head of it in the aeronautical research center at Fishermans Bend in Melbourne, and in the Australian Club, who of course control the prime ministers of this country. And there was a number of things that I was privy to that would be rather embarrassing. But in their defense, let me say this: now that I've had time to think about it, if I'd have been in their position and they were holding the secrets they were, and were under the pressures they were, I would probably have ordered my execution as well. It's bigger than one person's life. It's a really I'm sure you would appreciate this, Bob. What we're talking about is a cover-up of incredible proportions.
@@ -1277,10 +1295,10 @@ You bet, Bob.
 Not to interrupt too much, but didn't you say that that reactor put out as much power as Hoover Dam?
 
 [02:09:02] Bob Lazar:  
-I really, I remember I recorded all the data I had about it, but off the top of my head now, I don't remember. Anyway, that's the output of the reactor.
+I really, I remember I recorded all the data I had about it, but off the top of my head now, I don't remember what the output of the reactor,
 
-[02:09:09] Gene Huff:  
-The lay people like me in the audience, so they can imagine the type of power we're talking about.
+[02:09:07] Gene Huff:  
+Anyway, that's just for the lay people like me in the audience, so they can imagine the type of power we're talking about.
 
 [02:09:12] Bob Lazar:  
 But it's a huge amount of power coming out of essentially a very small, small place.
@@ -2570,13 +2588,13 @@ All right, but not everybody has a computer, so. Okay.
 Well, if you're interested, you could write to Tri-Dot Productions, T-R-I-D-O-T Productions, 2413 Southeastern Avenue, Suite 225, Las Vegas, Nevada, 89104, and we'll have the girls send you a postcard and give you prices and addresses and places to send money for a tape or poster if you'd like.
 
 [03:50:56] Art Bell:  
-Do it again, please,
+Do it, do it again, please.
 
 [03:50:57] Gene Huff:  
-David.
+Okay.
 
-[03:50:58] Bob Lazar:  
-It's not southeastern. It's south.
+[03:50:57] Bob Lazar:  
+It's not Southeastern. It's South Eastern.
 
 [03:51:00] Gene Huff:  
 Okay, it's Tri-Dot Productions. T-R-I-D-O-T Productions.

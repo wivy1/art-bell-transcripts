@@ -1283,7 +1283,10 @@ Do you want to hold on?
 Sure, no problem.
 
 [00:58:21] Art Bell:  
-All right, then hold on through the break. We'll be right back. This is Coast to Coast AM. Yes, it's about time cable came through with their original you're back on the air again, sir.
+All right, then hold on through the break. We'll be right back. This is Coast to Coast AM. Yes, it's about time cable came through with their original promise.
+
+[00:59:05] Art Bell:  
+All right, you're back on the air again, sir.
 
 [00:59:07] Caller 11 (Super Dave):  
 Okay, yeah, I was just talking about public access TV. I wanted to tell you a quick little story. You'd figure up here in Alaska, being in the vast, vast wilderness and area, you know where Girdwood is, right?
@@ -1928,10 +1931,13 @@ I know,
 And that's the end of any creativity. So I think they are filling a gap in that respect. But I'm wondering because I know that Bill Kennard of the FCC is interested in this. He's opened the door for the Mass Media Bureau to accept petitions. There's at least four petitions in front of the FCC now to open up some form of low power broadcasting, but I do wonder that if they do legitimize this, how many of these people that are pirates now will in fact get a license?
 
 [01:25:43] Art Bell:  
-It's a good question. The very nature of piracy suggests they are not interested in the traditional path to a license, or you might suggest that they would get a license if it was economically feasible. In other words, one of the reasons that some people are doing this is because right now to get a commercial broadcast license, well, you could probably tell me how much do you have to spend.
+It's a good question. The very nature of piracy suggests they are not interested in the traditional path to a license, or you might suggest that they would get a license if it was economically feasible. In other words, one of the reasons that some people are doing this is because right now to get a commercial broadcast license, well, you could probably tell me how much do you have to spend?
+
+[01:26:08] Pat Murphy:  
+Well, you-
 
 [01:26:08] Art Bell:  
-You know, from the time you have the idea until the thing goes on the air.
+Well, you know, from the time you have the idea until the thing goes on the air.
 
 [01:26:12] Pat Murphy:  
 We just built a station here, a 20,000-watt station, where we started from scratch. We cleared the land, we built the towers, right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
@@ -3089,7 +3095,11 @@ And he's doing that at 100 watts.
 [02:24:43] Art Bell:  
 At 100 watts.
 
-Yep. What do you think will come of this stalemate? I mean, are they going to wait for Stephen to die?
+[02:24:45] Pat Murphy:  
+Yep.
+
+[02:24:49] Art Bell:  
+What do you think will come of this stalemate? I mean, are they going to wait for Stephen to die?
 
 [02:24:56] Pat Murphy:  
 I think they're going to have to, since he has found a sympathetic ear with that federal judge in San Francisco, who has upheld all of the petitions that his attorneys have filed, saying that the FCC rules are unconstitutional. Either the FCC will have to modify their rules so that the judge will finally say yes, you have to shut down, or they're going to have to pass the low power FM petitions.

@@ -630,11 +630,18 @@ I think it's possible. Yeah, I think it's probable.
 Probable.
 
 [00:54:18] Katharina Wilson:  
-Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable. All right.
+Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable.
 
-I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
+[00:54:42] Art Bell:  
+All right.
 
-[00:55:00] Katharina Wilson:  
+[00:54:42] Katharina Wilson:  
+And I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
+
+[00:55:00] Art Bell:  
+Hmm.
+
+[00:55:02] Katharina Wilson:  
 You know, they're the gray. A gray is not a gray- is a gray. There are different types of greys, and that's something that I thought was very important to put out. And so I have the four different illustrations of those beings in the book.
 
 And oh, probably the most unusual looking being was the praying mantis. Something I call a praying-mantis-type being with ebony skin, kind of a oh maybe an exoskeleton, but when she walked, she she kind of oh I guess her back was at about a 45-degree angle, and her she would kind of rock back and forth as her legs would move, and that was probably the most unusual type of being I saw.
@@ -1212,10 +1219,10 @@ Well, yes. Gee, I'm gonna I'm gonna get kicked out of MUFON for that one. No, ac
 And my mother just out of the blue blurted out, "Well, your father was an alien. Your father was probably an alien." And-
 
 [01:31:53] Art Bell:  
-You know,
+Wow.
 
 [01:31:54] Katharina Wilson:  
-Oh, I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
+You know, oh, I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
 
 [01:32:26] Art Bell:  
 Unusual, Katharina, in what way?
@@ -1502,10 +1509,10 @@ Now, that happens hours after the sperm and egg meet, and this is not something.
 From Santa Barbara, why would a person not want to remember that they were a member of an alien race?
 
 [01:47:19] Katharina Wilson:  
-Did I say that? I don't know.
+Hmm. Did I say that? I don't know.
 
 [01:47:22] Art Bell:  
-No, it's-
+No, it's just-
 
 [01:47:23] Katharina Wilson:  
 I have no idea why somebody wouldn't want to remember if they were a member of an alien race or not. I don't know. I think it would be an individual decision. I mean, some people might, some people might not.
@@ -1570,7 +1577,13 @@ Yeah, he teleported himself, picked up a little ball, threw it through a little 
 And the gray was gone.
 
 [01:51:09] Katharina Wilson:  
-And the gray was an empty shell. Okay. And I saw it as kind of a sacrifice, but how do we know? You know, on the other hand, that the gray doesn't have now a better body, and maybe the little boy agreed to share his body. I don't know. I don't look at that as possession. I know some people might, but the little boy was fine. He was strong and healthy and went on to play.
+And the gray was an empty shell.
+
+[01:51:15] Art Bell:  
+Okay.
+
+[01:51:15] Katharina Wilson:  
+And I, I saw it as kind of a sacrifice, but how do we know? You know, on the other hand, that the gray doesn't have now a better body, and maybe the little boy agreed to share his body. I don't know. I don't look at that as possession. I know some people might, but the little boy was fine. He was strong and healthy and went on to play.
 
 [01:51:35] Art Bell:  
 All right, on the toll-free line, you're on the air with Katharina Wilson. Hi.
@@ -1594,7 +1607,13 @@ Yeah, I was just wondering. I'm not wanting to blaspheme or nothing like that, b
 And
 
 [01:52:03] Caller 10:  
-I was referring to angels. Huh. As far as, as the angel descended from the sky and-
+I was referring to angels.
+
+[01:52:05] Art Bell:  
+Uh-huh.
+
+[01:52:05] Caller 10:  
+As far as, as the angel descended from the sky and-
 
 [01:52:09] Art Bell:  
 Oh, yes, there have been such references. Yeah, it is an interesting question, Katharina. Do you think the references in the Bible, and there have been many that people interpret that way anyway, are referring to the aliens?

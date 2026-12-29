@@ -562,7 +562,13 @@ Yes, I'm a recovering Y2K prepper.
 Oh, how much stock did you have for Y2K?
 
 [00:43:03] Caller 7:  
-Well, I've been a long-time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time. Excellent. Actually, I've kind of dipped into that lately, and that stuff is still good.
+Well, I've been a long-time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time.
+
+[00:43:16] Art Bell:  
+Excellent.
+
+[00:43:16] Caller 7:  
+And actually, I've kind of dipped into that lately, and that stuff is still good.
 
 [00:43:24] Art Bell:  
 Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y2K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
@@ -625,7 +631,13 @@ Canada, yes, my tasty friend. Go
 Right ahead. And just started listening to your show for the first time yesterday. Very intrigued, having trouble sleeping, so I thought I'd give you a quick shout. The reason for my call-
 
 [00:48:51] Art Bell:  
-May I ask a question before you do? You said you just began listening like yesterday. So how did you learn of the show? Yeah, how did you learn about the program?
+May I ask a question before you do? You said you just began listening like yesterday. So how did you learn of the show?
+
+[00:48:59] Caller 8 (Bodan):  
+Yeah, first time.
+
+[00:49:00] Art Bell:  
+Yeah, how did you learn about the program?
 
 [00:49:02] Caller 8 (Bodan):  
 I was just going to brush my teeth yesterday and turned on the radio, and I started listening to your show, and it kind of hit me. Your topic, and I don't remember what you spoke about yesterday, but the topic was really interesting. Thought, oh, I'm going to give you guys a try another night tonight if I'm having trouble falling asleep. So here I am again.

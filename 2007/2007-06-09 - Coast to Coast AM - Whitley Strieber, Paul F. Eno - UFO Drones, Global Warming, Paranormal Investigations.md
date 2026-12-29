@@ -227,7 +227,7 @@ I wonder how, Whitley. Obviously, it's a nonlinear process. I'm wondering how mu
 It's going to be well. I think it's going to speed up even more because you can't. Unfortunately, you have these economies in China and India that are very very. These countries are very different from the West. In the West, we're going to win this thing, but we might be defeated from behind by countries which really can't control what they're doing. Like, for example, last week's Economist, which is one of the bellwether publications of business, has got the whole issue is devoted to the greening of the corporate world. Exxon, which has been a very anti-global warming element for years, has quit supporting the main think tank that is saying that global warming is not real or unproven. They pulled their funding out, and from top to bottom, the community of Western corporations is trying to figure out just how do we do this, and many of them, like DuPont, are discovering that not only can they do it, but they can make money doing it because a green company is a more efficient company. It's green because it's using its resources more efficiently, therefore more profitably. And there's all kinds of incredible stuff. Like 20 years ago, solar power cost about $20 a kilowatt. Now it's down to a couple of dollars a kilowatt. The same is true of wind power. And but what can we do when the Chinese can't change things? Their government is not an effective organization. I mean, what it can do is arrest political dissidents and throw them in jail, but what it can't do is something like regulate successfully regulate. Because there is, in the West, we start out with a basic respect for the law. In China, they start out having lived for years with laws that nobody could respect, with a basic disrespect for the law, and they ignore it.
 
 [00:32:08] Art Bell:  
-How do you suppose the world, Whitley, will handle the loss of, for example, Bangladesh? Now, how many people are you? Probably don't know. I wonder how many people are in Bangladesh. Millions, right?
+How do you suppose the world, Whitley, will handle the loss of, for example, Bangladesh? Now, how many people are- You probably don't know. I wonder how many people are in Bangladesh. Millions, right?
 
 [00:32:19] Whitley Strieber:  
 Millions. Yeah, it's. I think it might be 80 million.
@@ -436,8 +436,11 @@ There isn't. So why are we fascinated with paranormal? Because we want to know.
 [00:50:51] Paul F. Eno:  
 Absolutely, absolutely.
 
+[00:50:53] Art Bell:  
+So I think your ideas-
+
 [00:50:54] Paul F. Eno:  
-So I think your ideas dwindles to insignificance as a question when it comes to questions of life and death and life, you know.
+...bank account dwindles to insignificance as a question when it comes to questions of life and death and life, you know.
 
 [00:51:01] Art Bell:  
 I think you're you may be onto it. Maybe these are just sort of I don't know breakthrough echoes from a multiverse.

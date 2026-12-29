@@ -160,7 +160,7 @@ Yeah, and the other was about 4 miles under Mount Hood.
 Yes, I've been hearing about that.
 
 [00:35:30] Caller 3 (Pete):  
-Two points, something.
+Two point- two point something.
 
 [00:35:32] Art Bell:  
 You think Mount Hood's about to come to life?
@@ -708,10 +708,10 @@ New one?
 Yeah.
 
 [01:10:08] Caller 10 (Bob):  
-Ah
+Ah, no.
 
 [01:10:11] Art Bell:  
-No. That's too bad because what we're hearing is the Russians are very concerned, and they're saying the new $100 bill is different than the new domestic $100 bill. And I wanted to talk somebody outside the country who would be able to tell me.
+That's too bad because what we're hearing is the Russians are very concerned, and they're saying the new $100 bill is different than the new domestic $100 bill. And I wanted to talk somebody outside the country who would be able to tell me.
 
 [01:10:28] Caller 10 (Bob):  
 Well, I'm going here probably before the end of the month. I'm going to be transferring some money over to American money, but I would suspect I'm going to get greenbacks instead of the new ones. But if if that be the case, I get the new stuff, I'll surely give you a call from Houston.
@@ -792,7 +792,7 @@ Mm-hmm. One more thing, Art. Remember when this whole thing came down? You'll fi
 Yes, I recall.
 
 [01:15:52] Caller 11 (Murph):  
-You got a call from a gentleman who claimed he was a Freeman and he was arrested for not having his wanted on a warrant for not having
+You got a call from a gentleman who claimed he was a Freeman and he was arrested for not having- he was wanted on a warrant for not having
 
 [01:16:00] Art Bell:  
 Driver's license.
@@ -1274,8 +1274,12 @@ So there would be almost a religious or moral sort of like the Chinese revolutio
 Absolutely, it wouldn't be a question of suppressing a Galileo or a Buckminster Fuller or a Francis Bacon. It would just people like that just simply wouldn't be allowed to exist. There'd be a sort of like a steady state where, yeah, we've got just enough. We're producing, we're conceiving about as often as we're dying, and we're producing enough of this and that. So that would be it. I mean, it would be it would be.
 
 [01:32:52] Art Bell:  
-Do you think the technological Inquisition would be on every corner?
+Do you think-
 
+[01:32:53] Caller 15 (Gary):  
+The technological Inquisition would be on every corner.
+
+[01:32:55] Art Bell:  
 You think people would be out trying to string up Bill Gates if he lived through it all?
 
 [01:32:59] Caller 15 (Gary):  
@@ -1855,7 +1859,13 @@ Have some reservations. I'm one of them.
 Well, not only that, but they have reservations because number one, technology can be so easily abused, and it is some of the time. But it's so. It sometimes seems so vast, and
 
 [01:57:05] Art Bell:  
-You'll find. It is. I mean, look. Take you know this incredible technology that we have developed called Vidian. You know the two-way phone.
+It is.
+
+[01:57:06] Caller 22 (D):  
+You'll find some-
+
+[01:57:07] Art Bell:  
+It is. I mean, look. Take you know this incredible technology that we have developed called Vidian. You know the two-way phone.
 
 [01:57:15] Caller 22 (D):  
 Huh.
@@ -2375,10 +2385,10 @@ About this Unabomber's manifesto.
 Yes.
 
 [02:15:55] Caller 29:  
-You know, I think some of your professors in college had it right. Because technology is value neutral. I mean, until we touch it, it's like a gun that's just sitting there. You know, that's what the gun control. Well, it may be
+You know, I think some of your professors in college had it right. Because technology is value neutral. I mean, until we touch it, it's like a gun that's just sitting there. You know, that's what the gun control-
 
-[02:16:06] Art Bell:  
-Intrinsically value negative as well.
+[02:16:05] Art Bell:  
+Well, it may be intrinsically value negative as well.
 
 [02:16:08] Caller 29:  
 Well, yeah, but you know, that's the ambiguity that we have to accept with life. That not everything isn't just good or bad. It's a little bit of both, almost all the time. You know, we like to put things in little categories, but sometimes it doesn't work that way.

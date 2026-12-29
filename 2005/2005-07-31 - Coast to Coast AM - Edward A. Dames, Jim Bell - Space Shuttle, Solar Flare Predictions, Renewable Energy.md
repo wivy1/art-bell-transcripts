@@ -878,7 +878,7 @@ Yeah.
 And where did San Diego Gas and Electric make that statement in the newspaper or what?
 
 [01:01:10] Jim Bell:  
-I believe it was in the newspaper because it's been a big deal and it's actually been one of the frustrating things, because I've been somewhat involved in politics here and one of the frustrating things is they had this building showing this wonderful return, and I was going asking the mayor why aren't you know doing all the buildings? I mean, this is a positive cash flow deal.
+I believe it was in the newspaper because it's been a big deal and it's actually been one of the frustrating things, because I've been somewhat involved in politics here and one of the frustrating things is they had this building showing this wonderful return, and I was going asking the mayor why aren't you, you know, doing all the buildings? I mean, this is a positive cash flow deal.
 
 [01:01:28] Art Bell:  
 And the answer to that was?
@@ -2501,7 +2501,13 @@ Let me make an attempt at making these two relate to each other.
 Okay.
 
 [02:20:07] Art Bell:  
-Any civilization capable of exceeding the speed of light to get here to visit us, Jim, would have to have a source of energy that would be thousands ahead, years ahead of where we might be right now. I bet hundreds at least of years. And in other words, and there's leaders in ufology who are taking this angle that the science we would learn from visitors would save us in terms of energy. So you know, it does kind of fit in a way.
+Any civilization capable of exceeding the speed of light to get here to visit us, Jim,
+
+[02:20:15] Jim Bell:  
+Mm-hmm.
+
+[02:20:16] Art Bell:  
+would have to have a source of energy that would be thousands ahead, years ahead of where we might be right now. I bet hundreds at least of years. And in other words, and there's leaders in ufology who are taking this angle that the science we would learn from visitors would save us in terms of energy. So you know, it does kind of fit in a way.
 
 [02:20:44] Jim Bell:  
 Well, no, I agree with you because the way I looked at it was, you know, because I had that experience, and this, you know, this was like a jet, and you know, and it flew straight. It wasn't wiggly or wobbly. It was shiny. It was, you know, sort of silver or aluminum colored, and it came toward us, and it went took a ninety degree up, and then disappeared into the cloud, and that was it, you know, and it was.

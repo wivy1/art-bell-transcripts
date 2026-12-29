@@ -413,7 +413,7 @@ Right.
 Is totally black.
 
 [00:45:13] Art Bell:  
-Now, did he said black, and you couldn't see through the black? You couldn't see stars through the black or anything else?
+Now, did- he said black, and you couldn't see through the black? You couldn't see stars through the black or anything else?
 
 [00:45:20] Peter Davenport:  
 It was just black from his vantage point, as far as I know, like charcoal or dark gray. And he got a very good look at that object, even though he saw it for only an estimated three to five seconds, probably closer to three. It was a very very clear night. He reports he was on the second floor of his building. I've met this gentleman. He attended our monthly UFO meeting up here in Seattle as Saturday, and after I'd gone through describing his report, he very, very almost meekly raised his hand and he said, "I am the gentleman who reported that to you." So he surprised us by showing up at our meeting. We were delighted to have him. There, very urbane, very intelligent guy, very sincere, and I am inclined to believe every word he's told us so far. In fact, he was on TV news up here last night. A local TV station did a very fine report on this particular case. They first reported it as a probable meteorite the night of the event, but we woke them up and we shared with them some of the reports that have come to us. I don't know if your webmaster's had time to put up the summary of the 11 major reports of this event that have come to us from all over the state of Washington, but whereas last week, when I reported on your program that the object shot from north to south with a pause, a brief pause over Bangor submarine base, we now happen to know that that object hooked around to the east, down near Portland, just north of Portland, and we just on Sunday this past week received a report from a member of the law enforcement community in Yakima, Washington, that's southeast of Seattle, probably 150 miles or so, who saw an object streaking from south to north now out east of Yakima. He saw it for about two seconds, and during his brief sighting, it changed from green to red.
@@ -623,7 +623,13 @@ The same man.
 And he.
 
 [00:56:58] Art Bell:  
-Now, Peter, hold, hold, right there, all right. Yep. We're at the bottom of the hour, and I want a break here. And now, isn't this intriguing? Peter talks to a man who says one thing, and KOMO Television talks to the same man a day later or so, and he gets an entirely they get an entirely different story. What do you suppose they might have been looking at Bangor? I'm Art Bell, and this is Coast to Coast AM.
+Now, Peter, hold, hold, right there, all right?
+
+[00:57:01] Peter Davenport:  
+Yep.
+
+[00:57:01] Art Bell:  
+We're at the bottom of the hour, and I want a break here. And now, isn't this intriguing? Peter talks to a man who says one thing, and KOMO Television talks to the same man a day later or so, and he gets an entirely they get an entirely different story. What do you suppose they might have been looking at Bangor? I'm Art Bell, and this is Coast to Coast AM.
 
 [00:59:13] Art Bell:  
 You know, I really do wonder sometimes how long they are going to leave me on the air. We just keep pushing the envelope a little farther and a little farther, and it'll be kind of interesting to see when the envelope tears. All right, here we go. Here comes Peter Davenport once again from the UFO Reporting Center in Seattle. And as we began to discuss at the bottom of the hour, he had an initial report from this apparent civil service employee, a public relations type, who admitted yes there had been an incident at Bangor, but then when KOMO TV called him to check on the report, he apparently denied it to them. Correct, Peter?
@@ -1664,7 +1670,13 @@ Holy smokes! Really?
 Well, I thought I'd call let you know. I was trying to get a hold of you since the 22nd to let you know about it.
 
 [01:50:32] Art Bell:  
-Well, I definitely appreciate it. Thank you very, very much. And I'm just notified we have the website. Of course, it's horrendously busy tonight, so bear with us, please. But here's what I think we've got an image of this new comet. It comes from the SOHO satellite. The SOHO satellite is a project of international cooperation between ESA and NASA. It watches the sun, and apparently a SOHO image caught this comet. And yes, we've got it on the website now. Boy, talk about a night when things just happen, one after another, after another, after another. So if you go to the website, you can take a look at this new comet. And we are being told that it may be bright enough toward the end of this month, in southern latitudes, to be able to be seen during daylight hours. I bet the producers of Deep Impact ordered this one up. East of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please.
+Well, I definitely appreciate it. Thank you very, very much. And I'm just notified we have the website. Of course, it's horrendously busy tonight, so bear with us, please. But here's what I think we've got an image of this new comet. It comes from the SOHO satellite. The SOHO satellite is a project of international cooperation between ESA and NASA. It watches the sun, and apparently a SOHO image caught this comet. And yes, we've got it on the website now. Boy, talk about a night when things just happen, one after another, after another, after another. So if you go to the website, you can take a look at this new comet. And we are being told that it may be bright enough toward the end of this month, in southern latitudes, to be able to be seen during daylight hours. I bet the producers of Deep Impact ordered this one up, huh? East of the Rockies, you're on the air. Hello.
+
+[01:51:49] Caller 16:  
+Hello?
+
+[01:51:49] Art Bell:  
+Hello. Turn your radio off, please.
 
 [01:51:51] Caller 16:  
 Turn it off, John.

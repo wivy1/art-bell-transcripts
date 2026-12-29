@@ -551,10 +551,10 @@ Well, he's an interesting guy. I've got his phone number. I thought the exchange
 But you might find more interesting stuff.
 
 [00:40:02] Art Bell:  
-I might. That's called fishing, and I fish.
+I might. That's called fishing, and I fish. All right.
 
 [00:40:08] Caller 4 (Kevin):  
-All right.
+Good fishing, Art.
 
 [00:40:09] Art Bell:  
 Yeah. Thank you very much, and take care. Yeah, Sarah's NDE. It's one of those moments in radio history in years. Maybe, I don't know, maybe it won't affect you the same way that it did me. But I think it will. I really think it will. It was astounding. So, get hold of your friends. Tell them it's coming up. West of the Rockies, you're on the air. Hi.

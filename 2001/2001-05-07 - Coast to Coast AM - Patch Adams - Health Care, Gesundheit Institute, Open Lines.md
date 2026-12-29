@@ -2786,7 +2786,13 @@ Now you know what stigmata is.
 Yes, I do. Yes. For those who don't, it's the appearance of wounds and bleeding from the palms of the hand and that sort of thing. Go ahead.
 
 [02:53:44] Caller 24 (Paul):  
-Okay. She had visions of Christ for her entire life. Right. And at some of those visions, she was taken back to the time of the crucifixion. She was also taken back to the Last Supper, and she described the Last Supper, the consecration of the bread. Yes, which Ramona would you know? How she know about that? When Catholic Christ lifted up the bread, his body became translucent, and light rays were emitted from his body, and then he became almost invisible, and the bread had brilliant light like the sun shining from it.
+Okay. She had visions of Christ for her entire life.
+
+[02:53:48] Art Bell:  
+Right.
+
+[02:53:49] Caller 24 (Paul):  
+And at some of those visions, she was taken back to the time of the crucifixion. She was also taken back to the Last Supper, and she described the Last Supper, the consecration of the bread. Yes, which Ramona would you know? How she know about that? When Catholic Christ lifted up the bread, his body became translucent, and light rays were emitted from his body, and then he became almost invisible, and the bread had brilliant light like the sun shining from it.
 
 [02:54:23] Art Bell:  
 Well, of course, the crushingly important point at the end of the interview about the shroud was that it could only have been imprinted as it was by a man hovering in midair.

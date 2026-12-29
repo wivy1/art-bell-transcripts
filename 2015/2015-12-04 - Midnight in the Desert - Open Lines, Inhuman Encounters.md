@@ -1915,7 +1915,13 @@ Well, falling out drama. Yep.
 Yeah.
 
 [01:45:16] Art Bell:  
-Appreciate it, sir. Thank you. We'll look into Riley. On our special line, face to face with something non-human. Hello.
+Appreciate it, sir. Thank you. We'll-
+
+[01:45:18] Caller 19:  
+Yep.
+
+[01:45:18] Art Bell:  
+We'll look into Riley. On our special line, face to face with something non-human. Hello.
 
 [01:45:24] Caller 20 (Fontaine):  
 Art Bell.

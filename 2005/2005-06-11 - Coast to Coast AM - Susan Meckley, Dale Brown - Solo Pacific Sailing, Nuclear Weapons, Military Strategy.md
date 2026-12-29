@@ -1585,10 +1585,22 @@ Yes.
 I never even really heard the term Area 51 until relatively recently. We never used the term Area 51 before. It was and it has a restricted area number, and it has a name on it that we were careful not to overfly the area unless you had permission to do so. But we never called it Area 51, and I never really knew where all the rumors about aliens and you know, I never heard any of that stuff. And I've been to Wright-Patterson Air Force Base, and I've never heard anything about the you know the hangars that have the aliens in it until relatively recently. And in my Air Force experience,
 
 [01:49:47] Art Bell:  
-Until relatively recently, what have you heard relatively recently? I mean, just in the press or
+Until relatively recently, what have you heard relatively recently? I mean,
+
+[01:49:51] Dale Brown:  
+Well, I mean-
+
+[01:49:51] Art Bell:  
+Just in the press, or-
 
 [01:49:53] Dale Brown:  
-No? I mean, just the things that have come out in motion pictures and the press about so-called Area 51. And I really don't know. I mean, I know all the areas that Groom Lake and the different research centers and the you know various areas like the bomb disposal areas and things like that. But I'm not exactly sure where Area 51 is. I know where Groom Lake is. I'm very familiar with the airfields, but I don't exactly know where Area 51, unless they're talking about the same place.
+No, I mean, just the things that have come out in motion pictures
+
+[01:49:57] Art Bell:  
+Ah, ah.
+
+[01:49:57] Dale Brown:  
+And- and the press about- about so-called Area 51. And I really don't know. I mean, I know all the areas that Groom Lake and the different research centers and the you know various areas like the bomb disposal areas and things like that. But I'm not exactly sure where Area 51 is. I know where Groom Lake is. I'm very familiar with the airfields, but I don't exactly know where Area 51, unless they're talking about the same place.
 
 [01:50:25] Art Bell:  
 Uh huh. You've written so many great novels now, and so many people who try to write novels, of course, don't. They fail. Where is it they fail, and how do you think you succeeded?

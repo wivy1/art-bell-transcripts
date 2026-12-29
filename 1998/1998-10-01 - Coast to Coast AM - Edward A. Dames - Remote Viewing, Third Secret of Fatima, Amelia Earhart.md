@@ -1176,7 +1176,7 @@ It is true. It yeah, it is true. I've been reading the stories. It's just that I
 Well, you should see my hate mail.
 
 [01:35:20] Art Bell:  
-Really? You get a lot of good hate mail?
+I mean, really? Really? You get a lot of good hate mail?
 
 [01:35:23] Edward A. Dames:  
 Oh yeah, we'll sit down one day and we'll see whose stack is higher.
@@ -1371,7 +1371,13 @@ The mark we could do. The mark we could do. But I'll have to find another venue.
 I mean-
 
 [01:50:50] Edward A. Dames:  
-My website, for instance. Sure, it's going to be difficult to get around the libel issue.
+My website, for instance. Sure, it's going to be difficult to get
+
+[01:50:54] Art Bell:  
+Yeah.
+
+[01:50:54] Edward A. Dames:  
+Around the libel issue.
 
 [01:50:56] Art Bell:  
 Even there, Ed. Even there. But on the other hand, if you were really sure of what you were saying, how could you not tell?
@@ -1746,7 +1752,13 @@ I'm Barbara from Dallas.
 Hi, Barbara.
 
 [02:07:27] Caller 7 (Barbara):  
-Hi, Art. How, Ed? Hi, I mean. Just wanted to tell you I'm a Roman Catholic, and I don't know if you've ever heard about Garabandal, Spain. The apparitions there.
+Hi, Art. How, Ed?
+
+[02:07:28] Edward A. Dames:  
+Hi.
+
+[02:07:28] Caller 7 (Barbara):  
+Hi, I mean. Just wanted to tell you I'm a Roman Catholic, and I don't know if you've ever heard about Garabandal, Spain. The apparitions there.
 
 [02:07:39] Edward A. Dames:  
 I have, yes.
@@ -1950,7 +1962,13 @@ Right.
 But if you go, if you use technical remote viewing, this grand mind, this universal mind crunches all those problems for you and spits out the right answer if you know - if you have the skill because technical remote viewing is skill to download the answers.
 
 [02:17:43] Caller 10 (Mike):  
-Right. Art, thank you, Mr. Dames. Art, this is Mike in San Francisco in KSFO country.
+Right. Art, thank you, Mr. Dames. Art, this is
+
+[02:17:45] Art Bell:  
+Yes.
+
+[02:17:46] Caller 10 (Mike):  
+Mike in San Francisco in KSFO country.
 
 [02:17:48] Art Bell:  
 Yes, Mike.

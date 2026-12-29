@@ -435,9 +435,9 @@ Now, now remember where this came from.
 Okay, it's an.
 
 [00:48:23] Dannion Brinkley:  
-This is a 20-year-old.
+This is a 20-year-old- Go ahead.
 
-[00:48:23] Art Bell:  
+[00:48:24] Art Bell:  
 Well, I was going to just ask. Gordon-Michael has a newsletter. I haven't followed your life well enough to know the predictions that you made, and they're not really predictions. I'm sorry.
 
 [00:48:37] Dannion Brinkley:  
@@ -447,10 +447,13 @@ Well, this is what I saw.
 The visions.
 
 [00:48:39] Dannion Brinkley:  
-Yeah, they're not predictions. Yeah.
+Yeah, the visions. They're not predictions. Thank you very much, Art.
 
-[00:48:42] Dannion Brinkley:  
-Were they in some way similar to what he was experiencing?
+[00:48:41] Art Bell:  
+Yeah. Were they in some way, um-
+
+[00:48:46] Dannion Brinkley:  
+Similar to what he was experiencing?
 
 [00:48:48] Art Bell:  
 No, documented.
@@ -824,19 +827,28 @@ Is that your predisposition? In other words, if you're a very religious person, 
 But yes, I would have to say that yes, because the makeup by which a lot of people are met by relatives-I have not, I've never been to let you know what kind of person that I am. I've been over there twice, and no relatives ever come to meet me yet.
 
 [01:26:48] Art Bell:  
-Not yet,
+Not yet, huh?
 
 [01:26:49] Dannion Brinkley:  
-Okay.
-
-[01:26:50] Dannion Brinkley:  
-But a lot of people are met by relatives.
+Okay. But a lot of people are met by relatives.
 
 [01:26:52] Art Bell:  
 Were you favored by your family?
 
 [01:26:54] Dannion Brinkley:  
-Well, I think they liked me pretty well, but you know, they knew what kind of kid I was. Well, a lot of people are met by their relatives. Yes, are met by someone. Angels come to them. I've had people who I know weren't hallucinating who breathe their last breath and talk to me about angels or their mom or the person that they would most need to come to them to help them know it was a safe journey. And I've heard them describe angels and their moms and beings of light. And I've been here for 17 years and 150 people and families in dealing with these issues. And I write about them. And in dealing with the issues, I have to say that there's some things about how people look at stuff. Because Betty, I like Betty Eadie. I mean, I like her. A lot of that stuff I don't quite go along with. But you look at Betty, knowing that she was an Indian raised in a Catholic mission where they beat it into you, then became a Mormon, you know, trying to find a religious context to put it in, and hers is a description of all of that. I mean, I can't say that it's different from me, but I'm going to stick with what I say.
+Well, I think they liked me pretty well, but you know, they knew what kind of kid I was. Well, a lot of people, Art, are met by their relatives.
+
+[01:27:02] Art Bell:  
+Yes, I know.
+
+[01:27:02] Dannion Brinkley:  
+Or they're met by someone. Angels come to them. I've had people-
+
+[01:27:06] Art Bell:  
+Yes.
+
+[01:27:06] Dannion Brinkley:  
+Who I know weren't hallucinating who breathe their last breath and talk to me about angels or their mom or the person that they would most need to come to them to help them know it was a safe journey. And I've heard them describe angels and their moms and beings of light. And I've been here for 17 years and 150 people and families in dealing with these issues. And I write about them. And in dealing with the issues, I have to say that there's some things about how people look at stuff. Because Betty, I like Betty Eadie. I mean, I like her. A lot of that stuff I don't quite go along with. But you look at Betty, knowing that she was an Indian raised in a Catholic mission where they beat it into you, then became a Mormon, you know, trying to find a religious context to put it in, and hers is a description of all of that. I mean, I can't say that it's different from me, but I'm going to stick with what I say.
 
 [01:28:06] Art Bell:  
 All right, well, good enough. West of the Rockies, you're on the air with Dannion Brinkley. Hi.
@@ -1221,10 +1233,10 @@ Oh, I would say that all of it's for me. That's not the reason, but it's just as
 Must be a great comfort for a lot of people.
 
 [01:52:53] Art Bell:  
-Bottom of the hour clock. I have to pay attention to it. Dannion Brinkley is my guest. He'll be right
+Bottom of the hour clock. I have to pay attention to it. Dannion Brinkley is my guest. We'll be right back. I'm Art Bell.
 
-[01:52:57] Art Bell:  
-Back. I'm Art Bell. And by the way, you can begin calling that number now if you wish, Dannion. This question: Have you ever heard of any NDE near-death experiences where one does not remember seeing anything, but actually has gone through some sort of transformation from a near-death experience?
+[01:53:01] Art Bell:  
+And by the way, you can begin calling that number now if you wish, Dannion. This question: Have you ever heard of any NDE near-death experiences where one does not remember seeing anything, but actually has gone through some sort of transformation from a near-death experience?
 
 [01:53:18] Dannion Brinkley:  
 Melvin Morse writes, and Ken Ring write a lot about that. In Melvin Morse's book, *Closer to the Light*, he talks about kids changing and never and never remembering until they're like six and seven years old what happened. And some people changing and going back and doing hypnosis, being realized they had a near-death experience. But a lot of people block it out because dealing with being on the other side makes it really hard to do the stuff that you came back for. But a lot of people say they've been given a choice on it. You know, it's really systematic and wondrous about how the near-death experience affords such a comfort and understanding that we don't die, so we can get on about living. But a lot of people, a lot of people, when they're dealing with it, they are given a choice whether to come or to stay. No one ever gave me a choice because if someone had given me a choice, we wouldn't be having this conversation. You'd be gone. Oh, you can forget this. That means I wouldn't even think about it. Well, that's the first time. The second time when I was given a choice, but it's not really was a choice. I wanted to come back. I would not miss these times. And with what I go through, I wouldn't miss these times and the chance for to spiritually evolve from what I've seen to all the events that are coming. I wouldn't miss them to go back over there and say this is the greatest time for growth and unfoldment and understanding and the greatest opportunity that we as physical, mental, spiritual beings will ever get.
@@ -1430,13 +1442,10 @@ Hudot down in. What? Michaeline and In Light Time.
 Is there a phone number or something?
 
 [02:06:36] Dannion Brinkley:  
-Thank you, and thanks for letting me into the hearts and minds of your audience.
+Thank you, and thanks for letting me into the hearts and minds of your audience. I wrote down all eight hundred numbers.
 
-[02:06:42] Art Bell:  
-I wrote down all eight hundred numbers. You made it.
-
-[02:06:45] Art Bell:  
-Thanks, Dannion Brinkley.
+[02:06:44] Art Bell:  
+You made it. Thanks, Dannion.
 
 [02:06:46] Dannion Brinkley:  
 Bye, guys.

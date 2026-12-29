@@ -29,11 +29,20 @@ I'm not. Well, actually, I have heard the title somewhere. But go ahead.
 [00:25:47] Caller 1 (Jamie):  
 Okay. Well, it was really compelling to me that I just never really looked at this before, but I mean, there was some crazy things in there that just made me think.
 
+[00:25:58] Art Bell:  
+Mm.
+
+[00:25:58] Caller 1 (Jamie):  
+And, uh, I don't know.
+
 [00:26:00] Art Bell:  
 Think about what?
 
+[00:26:01] Caller 1 (Jamie):  
+Well, I -
+
 [00:26:01] Art Bell:  
-Well, what did you think about?
+What did you, what did you think about?
 
 [00:26:03] Caller 1 (Jamie):  
 I just think that those towers were somebody. They had explosives in the building.
@@ -489,10 +498,10 @@ So then, Doctor Carroll, it didn't say anything about that. I figured it had to 
 He called it spooky.
 
 [01:02:10] Art Bell:  
-Spooky. Yeah, that's it. Spooky interaction at a distance. He didn't like it because it didn't fit in, and it does indeed seem to violate everything. In other words, it wouldn't matter whether these two particles were Philippines to North America or North America to Alpha Centauri. They would interact at the same time. Now that necessitates, necessitates communication. You can't have, you just simply can't have a coordinated movement without a communication occurring. Maybe, maybe at some level that we don't possibly understand yet, but it exceeds the speed of light. However, it's happening. It's bending all the rules, which I guess explains why he didn't like it because he loves rules.
+Spooky. Yeah, that's it. Spooky interaction at a distance. He didn't like it because it didn't fit in, and it does indeed seem to violate everything. In other words, it wouldn't matter whether these two particles were Philippines to North America or North America to Alpha Centauri. They would interact at the same time. Now that necessitates, necessitates communication. You can't have, you just simply can't have a coordinated movement without a communication occurring. Maybe, maybe at some level that we don't possibly understand yet, but it exceeds the speed of light. However, it's happening. It's bending all the rules, which I guess explains why he didn't like it because he loves rules. Loved rules.
 
 [01:03:00] Sean Carroll:  
-Loved rules.
+Yeah.
 
 [01:03:01] Sean Carroll:  
 Well, okay. There's a couple things. One is that I, I mean, the good news is that your first statement, that according to the current laws of physics, time travel is impossible, is actually a bit too strong. I think according to the current laws of physics, it's an open question. It might not be possible, but we can get into the details of that without worrying about spooky quantum mechanics, if you like. But as far as the spooky entanglements are concerned, I really think that there we're simply being misled by the fact that the English language and all the other languages in the world were not developed in order to talk about quantum mechanics, and we're being misled by words, even though what's going on is not that spooky at all. In particular, the phenomenon of entanglement of two particles that are separated by large distances doesn't violate any rules at all, but it makes us nervous. But making us nervous is not one of the laws of physics.
@@ -1111,7 +1120,10 @@ I have. I have written a book.
 You have.
 
 [02:21:34] Sean Carroll:  
-Oh, but it's a sadly, it's a graduate level textbook. You're welcome to tout it, but I wouldn't really recommend it unless you're in graduate school. It's called Spacetime and Geometry. Oh,
+Oh, but it's a sadly, it's a graduate level textbook. You're welcome to tout it, but I wouldn't really recommend it unless you're in graduate school. It's called Spacetime and Geometry.
+
+[02:21:44] Art Bell:  
+Oh.
 
 [02:21:45] Sean Carroll:  
 Someday I will write a book that will be for my mom to read.
@@ -1167,6 +1179,9 @@ Did you happen to see the movie Contact?
 [02:29:08] Sean Carroll:  
 I did.
 
+[02:29:09] Art Bell:  
+Mm-hmm.
+
 [02:29:09] Sean Carroll:  
 Do you know the story about Carl Sagan and Kip Thorne?
 
@@ -1186,7 +1201,13 @@ Well, wormholes are a little bit different than black holes in a couple ways. On
 Doctor, do we have an Einstein alive on Earth now?
 
 [02:30:38] Sean Carroll:  
-No, Einstein's dead. We have lots of other people who are really smart in their own ways. I mean, Einstein was not Isaac Newton. Isaac Newton was not Galileo, and Galileo was not Aristotle. Every new genius is new in their own way. We have some incredibly smart people coming up with incredibly good ideas, but success in science is teamwork between an incredibly smart idea and the universe cooperating. So we'll have to wait to see when someone is really going to make a breakthrough that the universe agrees is a good way to act.
+No, Einstein's dead. We have lots of other people who are really smart in their own ways. I mean, Einstein was not Isaac Newton. Isaac Newton was not Galileo, and Galileo was not Aristotle. Every, uh -
+
+[02:30:47] Art Bell:  
+Right, right.
+
+[02:30:47] Sean Carroll:  
+New genius is, is new in their own way. We have some incredibly smart people coming up with incredibly good ideas, but success in science is teamwork between an incredibly smart idea and the universe cooperating. So we'll have to wait to see when someone is really going to make a breakthrough that the universe agrees is a good way to act.
 
 [02:31:16] Art Bell:  
 All right, east of the Rockies, John in Nashville. You're on with Dr. Carroll.

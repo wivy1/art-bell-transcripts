@@ -91,10 +91,13 @@ Today, and this is something that I show every single time I give a public talk.
 Sure.
 
 [00:08:15] Michael Lindemann:  
-Okay, Ziggy is driving along the street. It's after dark. There's a billboard, and on the billboard there is a flying saucer, very clear, a line drawn flying saucer. Under it, a couple of lines come down that look like probably what you'd say a beam of light. And in the beam of light, five or six little stick figures, kind of floating upwards. Okay.
+Okay, Ziggy is driving along the street. It's after dark. There's a billboard, and on the billboard there is a flying saucer, very clear, a line drawn flying saucer. Under it, a couple of lines come down that look like probably what you'd say a beam of light. And in the beam of light, five or six little stick figures, kind of floating upwards. Okay?
 
-[00:08:32] Michael Lindemann:  
-Huh. Well, that's a pretty clear symbol. You know what it means. I know what it means. Underneath it says three words. Next five miles. Now check it out. I use that. I believe that that is a Rorschach test of our culture. Okay. I believe that that is a symbolic test of a social experiment that has been wildly successful.
+[00:08:33] Art Bell:  
+Uh-huh.
+
+[00:08:34] Michael Lindemann:  
+Well, that's a pretty clear symbol. You know what it means. I know what it means. Underneath it says three words. Next five miles. Now check it out. I use that. I believe that that is a Rorschach test of our culture. Okay. I believe that that is a symbolic test of a social experiment that has been wildly successful.
 
 You know why? Every single time I throw that up, I do it without a comment. I just put it on the screen. Well, of course, what happens? Just what you did. People crack up. Then I say to them, "Now check it out. Why do you get this joke? Why does this mean something?"
 
@@ -774,7 +777,7 @@ Oh, not at all.
 All right, wildcard line three. You're on the air with Don Berliner in Las Vegas. Where are you calling from, please?
 
 [01:06:42] Caller 5 (Nancy):  
-Calling from Lake Tahoe. Lake Tahoe.
+I'm calling from, uh, Lake Tahoe.
 
 [01:06:45] Art Bell:  
 Lake Tahoe. All right.
@@ -795,13 +798,13 @@ Yes, Nancy. The worst place in the whole U.S. to live, Yuba City, is what they s
 Anyway, they. It was sighted at night. I don't know that it was a balloon. I don't know why people would be flying a hot air balloon at night. It was in the newspaper, the Healdsburg Tribune, and I think it was around November and December, or those months, that they sighted it, and they explain that it preambulated through the sky.
 
 [01:08:21] Art Bell:  
-It's really
+Hmm.
 
-[01:08:24] Caller 5 (Nancy):  
-Don.
+[01:08:23] Caller 5 (Nancy):  
+It's really-
 
 [01:08:24] Art Bell:  
-What? All right, let me take it from there, Nancy. Thank you, Don. What about UFO studies prior to the mid '40s? As you go on back, incidents like the ones, the one that she just described, or others. Is there a lot of history prior to the mid '40s?
+Don, what- um, all right, let me take it from there, Nancy. Thank you. Don, What about UFO studies prior to the mid '40s? As you go on back, incidents like the ones, the one that she just described, or others. Is there a lot of history prior to the mid '40s?
 
 [01:08:43] Don Berliner:  
 Oh sure. In fact, the first recognized wave of sightings was exactly what Nancy was talking about. There were reports from coast to coast of what became known as the 1897 airships.
@@ -925,10 +928,13 @@ But whether that's disinformation or not, we have no way of knowing, because we 
 All right, ma'am, we're going to have to scoot. Where are you?
 
 [01:18:29] Caller 7:  
-In the geometric design. Oh, why
+And the geometric design. Okay.
 
-[01:18:31] Art Bell:  
-I haven't heard about this one.
+[01:18:31] Don Berliner:  
+Oh, well, that I haven't heard about.
+
+[01:18:33] Art Bell:  
+She's gone.
 
 [01:18:34] Don Berliner:  
 But there's such a wide variety of designs and crop formations that you could find something just about anywhere to match one of them?
@@ -1047,10 +1053,13 @@ Or maybe they want to find out what the private community has learned recently.
 That's true. That is true. Good evening on the first-time caller line. You're on the air in Las Vegas with Don Berliner.
 
 [01:24:59] Caller 9:  
-Good evening, Art. Good evening, Don. Hi.
+Good evening, Art. Good evening, Don.
+
+[01:25:01] Don Berliner:  
+Hi.
 
 [01:25:01] Art Bell:  
-Where are you, sir?
+Now, where are you, sir?
 
 [01:25:02] Caller 9:  
 I'm right here in Las Vegas.
@@ -1510,10 +1519,10 @@ Yes, you're on the air, sir.
 I'm trying to investigate something concerning the caverns in the Grand Canyon that were written about by Smithsonian and the Phoenix Gazette. Have you ever heard of anything connected to the Egyptians with that?
 
 [01:45:41] Art Bell:  
-All right, we're way out of time here, Don.
+All right, we're way out of time here, Don. Any- any-
 
 [01:45:44] Don Berliner:  
-Any way out of our territory?
+And way out of our territory.
 
 [01:45:45] Art Bell:  
 Yeah, so obviously then no comments.

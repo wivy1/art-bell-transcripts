@@ -268,10 +268,10 @@ Why was it killed, Bob?
 Well, I won't give names. I won't give names of particular congressmen, but there was a particular congressman who was the chairman of a certain committee, and he felt that NASA was being distracted and wanted to maintain have them maintain their focus in other directions, and that this kind of system might encourage NASA to be too invigorated about going to Mars, and so they wouldn't. It was called the M word at that point at that time. They would say, "Well, don't say the M word here in the you know around the halls of headquarters or JSC or wherever you know. Don't talk about Mars. That's not the word you want to use." So again, that's the silliness of politics.
 
 [00:34:55] Art Bell:  
-I guess, but not mention the word Mars.
+I, I guess, but not mention the word Mars. Mars was unmentionable because?
 
 [00:35:03] Robert Bigelow:  
-Mars was unmentionable because it wasn't the agenda. It was not approved as an appropriate agenda for at that moment in time, at that point. And this goes back to 1999 and 2000, and it was not appropriate. There was this application to use this structure as a dormitory for the ISS, but somehow that was drowned in the noise of instead of that it, you know, being something that could be looked upon as applicable to Mars. So, you know, it was a good program that should have continued.
+It wasn't the agenda. It was not approved as an appropriate agenda for at that moment in time, at that point. And this goes back to 1999 and 2000, and it was not appropriate. There was this application to use this structure as a dormitory for the ISS, but somehow that was drowned in the noise of instead of that it, you know, being something that could be looked upon as applicable to Mars. So, you know, it was a good program that should have continued.
 
 [00:35:38] Art Bell:  
 Yeah, it should have. I don't get it, Bob. There's a breaking news story from Pasadena right now. New measurements of Mars' south pole region are indicating extensive frozen water. Now listen, the polar region contains enough water to cover the entire planet in a liquid layer about 11 meters or 36 feet deep. In other words, cover all of Mars to 36 feet deep. That's a lot of water, Bob.
@@ -292,7 +292,13 @@ So, if we go to Mars and come back, and or do that trip on any sort of regular b
 That's correct. You need to have. We incorporate water as part of our radiation shielding, because we intend to use that in a certain way that helps to provide supplemental protection for deep space missions for or even for long tours of duty in LEO. But deep space is worse once you exit LEO.
 
 [00:37:12] Art Bell:  
-LEO, low Earth orbit. Right. Right. Okay. You got to remember, a lot of us are not all up on all of these. By now, you've been doing this so long, the acronyms just fall right out of your mouth.
+LEO, low, low Earth orbit.
+
+[00:37:14] Robert Bigelow:  
+Right. Right.
+
+[00:37:15] Art Bell:  
+Right, okay. You got to remember, a lot of us are not all up on all of these. By now, you've been doing this so long, the acronyms just fall right out of your mouth.
 
 [00:37:24] Robert Bigelow:  
 No, I've gotten written all over my T-shirts and everywhere, on the dashboard of my car. You name it. Yeah, it gets confusing.
@@ -706,7 +712,7 @@ No.
 No?
 
 [01:15:07] Robert Bigelow:  
-No. As a matter of fact, they have difficulty launching from the Cape on one of the shuttles. I'm not sure if it's Atlantis or Discovery. A full payload because the inclination of the station is so difficult to get to, it can barely get to that. And the reason it's there is because the first modules. It's at a 64-degree inclination. That's because the first modules to the station were launched from Baikonur in Russia, and instead of the Cape, and had they been launched from the Cape, well, then they would have been probably a 28-degree orbit and been much easier to get to. So the shuttle has the shuttle fleet has is designed only for low Earth orbit for LEO operations and not really anything very altitude intense at that.
+No. As a matter of fact, as a matter of fact, they have difficulty launching from the Cape on one of the shuttles. I'm not sure if it's Atlantis or Discovery. A full payload because the inclination of the station is so difficult to get to, it can barely get to that. And the reason it's there is because the first modules. It's at a 64-degree inclination. That's because the first modules to the station were launched from Baikonur in Russia, and instead of the Cape, and had they been launched from the Cape, well, then they would have been probably a 28-degree orbit and been much easier to get to. So the shuttle has the shuttle fleet has is designed only for low Earth orbit for LEO operations and not really anything very altitude intense at that.
 
 [01:16:02] Art Bell:  
 I heard it suggested by someone somewhere that once you were in low Earth orbit, you were not that far from the Moon in some respects.
@@ -726,11 +732,20 @@ Oh yes, indeed, and let's talk about life for a second. On your first spacecraft
 [01:18:44] Robert Bigelow:  
 Yeah, yeah, little old Madagascar hissing beetles, and the little buggers survived a complete vacuum in our test. We tested a lot of little critters because we didn't know what to expect, and those things survived after being in a vacuum something like an hour or maybe it was even two hours-an unbelievable time. I forget what I was told exactly, but something in the order of an hour to two hours. And of course, they pulled them out, and their you know legs up, belly up, and oh, okay, another group didn't make it. Well, they came back. They came back, so they have the gold star seal of approval for flight.
 
+[01:19:21] Robert Bigelow:  
+Yeah, I mean-
+
 [01:19:21] Art Bell:  
-Yeah, how can that be? I mean, do you understand?
+How can that be? I mean, do you understand?
 
 [01:19:23] Robert Bigelow:  
-No, no, I have no clue, Art. I have no idea.
+I don't know. No.
+
+[01:19:24] Art Bell:  
+No?
+
+[01:19:24] Robert Bigelow:  
+No, I have no clue, Art. I have no idea.
 
 [01:19:28] Art Bell:  
 I don't know how anything could stand a complete lack of air, a complete decompression for an hour, and then live.
@@ -895,13 +910,19 @@ Well, if you are getting back to our two main categories of sovereign clients, i
 Are these people now able to go to NASA or able to go to anybody else if they want to get into space for a reason? Can they, you know, lay down a check and get there?
 
 [01:39:10] Robert Bigelow:  
-No.
+No. No.
 
 [01:39:11] Art Bell:  
-No, no?
+No? No, no?
 
 [01:39:11] Robert Bigelow:  
-No, no. They can't. NASA's on a prescription to finish up the space station, then shut the fleet down. So there are no payloads. The for life sciences has been severely cut, and for other kinds of experiments has severely been curtailed.
+No, they can't. NASA's on a prescription to-
+
+[01:39:13] Art Bell:  
+Wow.
+
+[01:39:13] Robert Bigelow:  
+To finish up the space station, then shut the fleet down. So there are no payloads. The for life sciences has been severely cut, and for other kinds of experiments has severely been curtailed.
 
 [01:39:26] Art Bell:  
 Okay, so yes, and then in 2010, we can't get to space, so we hand the keys to the space station to the Russians.

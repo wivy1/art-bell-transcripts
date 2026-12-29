@@ -157,19 +157,19 @@ All right.
 [00:32:07] Caller 2 (Lisa):  
 Hoping you did. I love your bumper music. It's. I love your music, your style, and everything about you, Art.
 
-[00:32:14] Art Bell:  
-Well, you're a sweetheart.
+[00:32:15] Art Bell:  
+Well, you're a sweetheart. Thank you.
 
-[00:32:15] Caller 2 (Lisa):  
+[00:32:16] Caller 2 (Lisa):  
 Thank you. You've made my weekend.
 
-[00:32:16] Art Bell:  
-Thank you very much. Okay,
-
-[00:32:18] Caller 2 (Lisa):  
-Ali.
-
 [00:32:18] Art Bell:  
+Thank you very much. Take-
+
+[00:32:19] Caller 2 (Lisa):  
+Okay, I'll let you-
+
+[00:32:20] Art Bell:  
 Take care. Yeah. So a couple little modifications up there. I think that the Fast Blast is particularly helpful because I don't think of all good questions, and a lot of you during the course of the event of a guest being here have the opportunity to blast one forth. And you're on the air, Coast to Coast AM, on the international line with Art Bell. Hi.
 
 [00:32:42] Caller 3 (Jeff):  

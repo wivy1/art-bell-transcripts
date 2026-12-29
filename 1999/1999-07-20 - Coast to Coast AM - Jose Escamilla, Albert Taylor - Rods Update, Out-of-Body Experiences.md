@@ -775,7 +775,13 @@ The gate swings open and the spirit emerges.
 Yes.
 
 [01:15:50] Albert Taylor:  
-In its natural state, because that's where you really come from. That's where you know things that you never ever dreamed about yourself. Once you get to that point, anything and the sky is the limit. I have not found any limitations as far as physical locations on where I could go and what I could access. But what I found out is that the physical is just a minute and very tiny part of where you can go. The non-physical is where you find the universe and things that you never dreamed existed, like life after death. Because I never believed in that. I never believed in that at all. I thought we were just this genetic accident that after you died that was it. You turned to dust. But that door swings open where you can find validation and personal validation. Not believing what I say, but you can actually experience it yourself. Where you see relatives that you know or that have passed away in the past, you can see strangers even, and you can see things, people or entities that you- that we've written books about, biblical books about like angels and things like that.
+In its natural state, because that's where you really come from. That's where you know things that you never ever dreamed about yourself. Once you get to that point, anything and the sky is the limit. I have not found any limitations as far as physical locations on where I could go and what I could access. But what I found out is that the physical is just a minute and very tiny part of where you can go. The non-physical is where you find the universe and things that you never dreamed existed, like life after death. Because I never believed in that. I never believed in that at all. I thought we were just this genetic accident that after you died that was it. You turned to dust. But that door swings open where you can find validation and personal validation. Not believing what I say, but you can actually experience it yourself. Where you see relatives that you know or that have passed away in the past, you can see strangers even, and you can see things, people or entities that you- that we've written books about, biblical books about like
+
+[01:16:55] Art Bell:  
+Non-human-
+
+[01:16:55] Albert Taylor:  
+Angels and things like that.
 
 [01:16:56] Art Bell:  
 Non-human entities.
@@ -784,7 +790,13 @@ Non-human entities.
 Right.
 
 [01:16:58] Albert Taylor:  
-Or you can see this light that everyone talks about when they've had the near-death experience.
+Or you can see this light that everyone talks about
+
+[01:17:02] Art Bell:  
+Yes.
+
+[01:17:02] Albert Taylor:  
+When they've had the near-death experience.
 
 [01:17:04] Art Bell:  
 Yes.
@@ -1939,13 +1951,16 @@ She's not here to answer.
 Oh, because if she stopped- if her heart stopped functioning, of course that's a physical abnormality that brought on a near-death experience, but I have-
 
 [02:13:06] Art Bell:  
-But could there be spontaneous OBEs?
+But could there be spontaneous
 
 [02:13:09] Albert Taylor:  
 Yes.
 
-[02:13:10] Albert Taylor:  
-Yes, and it's rare, but I have heard of people having problems staying in the physical form or in the body, and it happens spontaneous, but it's extremely rare. But it does happen.
+[02:13:10] Art Bell:  
+OBEs?
+
+[02:13:11] Albert Taylor:  
+Yes, I- and it's rare, but I have heard of people having problems staying in the physical form or in the body, and it happens spontaneous, but it's extremely rare. But it does happen.
 
 [02:13:24] Art Bell:  
 It does happen.
@@ -2701,7 +2716,7 @@ Eden. Was that- Was that? What? Tell me a little bit about it. Was that about?
 Me too.
 
 [02:51:43] Caller 13:  
-Yeah,
+Yeah, let me-
 
 [02:51:44] Albert Taylor:  
 Vietnamese, a woman and reincarnation?

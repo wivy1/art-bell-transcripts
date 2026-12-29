@@ -629,10 +629,16 @@ Yes.
 Well, I mean, I guess I'm a skeptic and everything. I'm in law enforcement. You know, I sometimes think I'm losing my mind, but I have dreams periodically. They're nothing significant. It's you know not the death of anybody. It's nothing, nothing important. It's almost random.
 
 [00:38:27] Art Bell:  
-Well, like life, you would think that would be the case more times than not of a precognitive dream. Why would it always be of dramatic events? It might just be of an event, something. Right. Yeah.
+Well, like life, you would think that would be the case more times than not of a precognitive dream. Why would it always be of dramatic events? It might just be of an event, something.
+
+[00:38:37] Caller 10 (Brad):  
+Right.
+
+[00:38:37] Art Bell:  
+Yeah.
 
 [00:38:38] Caller 10 (Brad):  
-And I had one here the other day that was just, you know, like I said, I'm in law enforcement. It's damn scary to be quite honest, because it's like what comes next. I just it's like two pictures that are out of focus.
+And I, and I had one here the other day that was just, you know, like I said, I'm in law enforcement. It's damn scary to be quite honest, because it's like what comes next. I just it's like two pictures that are out of focus.
 
 [00:38:50] Art Bell:  
 All right, what was it?

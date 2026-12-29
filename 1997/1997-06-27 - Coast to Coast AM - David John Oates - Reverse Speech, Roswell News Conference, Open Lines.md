@@ -412,10 +412,16 @@ And altered in what manner?
 The operator told Karen an extremely strange statement. She said, "Well, they will be a while in getting there." And Karen said, "They will be a while. Our house is on fire. You've got to come now." And that line was removed. Those two sentences were not in the tape that we got back. And you can actually hear the background noise shift. There's a difference. You can hear where it's been cut and spliced. And I was shocked. I was horrified. I can't believe that someone would go and actually alter the 911 tapes themselves. And we're in the process of filing suit against the fire department. They didn't come on scene for 45 minutes. So I don't know whether it's them trying to cover themselves.
 
 [00:41:16] Art Bell:  
-Well, yeah, you could imagine the motivation might be civil litigation, whatever. Right, right. But you doing all the work you have done, you can actually hear the change in the background. Oh yeah,
+Well, yeah, you could imagine the motivation might be civil litigation, whatever.
+
+[00:41:21] David John Oates:  
+Right, right.
+
+[00:41:22] Art Bell:  
+But you doing all the work you have done, you can actually hear the change in the background noise?
 
 [00:41:28] David John Oates:  
-It's extremely obvious. It's a very amateurish deletion. It hasn't been done well at all. I mean, I someone with not much technical knowledge did that. It just, quite frankly, it sounds like someone put the pause button on. It sounds like I got a tape back that was taped on a very cheap tape recorder, and the pause button was put on and then removed when those two lines were spoken. So it was not a high class job. And we've actually written back to them and asked for the original tapes. We're getting it analysed now to just to verify. So I don't know. I think it was a warning. There's no doubt in my mind. There's so many strange circumstances surrounding the fire and events following the fire. The private investigator who's researching it now says it's probably one of the most bizarre cases that she's ever worked on.
+Oh yeah, it's extremely obvious. It's a very amateurish deletion. It hasn't been done well at all. I mean, I someone with not much technical knowledge did that. It just, quite frankly, it sounds like someone put the pause button on. It sounds like I got a tape back that was taped on a very cheap tape recorder, and the pause button was put on and then removed when those two lines were spoken. So it was not a high class job. And we've actually written back to them and asked for the original tapes. We're getting it analysed now to just to verify. So I don't know. I think it was a warning. There's no doubt in my mind. There's so many strange circumstances surrounding the fire and events following the fire. The private investigator who's researching it now says it's probably one of the most bizarre cases that she's ever worked on.
 
 [00:42:18] Art Bell:  
 Have you since the fire and in your new location have you received any additional threats? You know, phone calls, things you would consider suspicious or worry about.
@@ -844,7 +850,19 @@ It's like, excuse me, what on earth is going on? And then you've got another rev
 So those kinds of things have always been very interesting. The face itself, to the degree that you know, people have enhanced the picture as I,
 
 [01:12:01] David John Oates:  
-And the reversal says forced to pierce it, force to pierce it, and I think that was relatively clear. Yes, to pierce it.
+And the reversal says forced to pierce it.
+
+[01:12:05] Don Savage (reversed recording):  
+Forced to pierce it.
+
+[01:12:06] David John Oates:  
+And I think that was relatively clear.
+
+[01:12:08] Art Bell:  
+Yes.
+
+[01:12:08] Don Savage (reversed recording):  
+Forced to pierce it.
 
 [01:12:09] Art Bell:  
 Forced to pierce it.
@@ -934,7 +952,13 @@ All right. Now there was this most amazing news conference. Colonel John Haynes 
 Right.
 
 [01:16:47] Art Bell:  
-He couldn't come up with one shred of evidence that pointed to the year 1947, not anything. Right. And I had a million faxes and emails. Nobody bought what he was saying, and the question I guess is, as we approach the reversals that we're about to hear, is, was he buying it?
+He couldn't come up with one shred of evidence that pointed to the year 1947, not anything.
+
+[01:16:53] David John Oates:  
+Right.
+
+[01:16:53] Art Bell:  
+And I had a million faxes and emails. Nobody bought what he was saying, and the question I guess is, as we approach the reversals that we're about to hear, is, was he buying it?
 
 [01:17:10] David John Oates:  
 Not even close. Not even close. The whole thing was extremely amusing, quite frankly. I had to stop myself from laughing just listening to it. And once you hear the reversal, it's like, who are they trying to kid?
@@ -1831,7 +1855,13 @@ Oh yeah, that's exactly what he was doing. You know, the very first reversal, he
 You may have also concluded that we have been talking about other things about space and things of that nature, and this altitude balloon research is quite fascinating. But it was left in the dust.
 
 [02:00:43] David John Oates:  
-Okay, this is right at the very end of the interview. I haven't played all of these reversals, just the highlights. Right. This is right at the very end, and he knows he's messed up. Reversal says, "I've been caught." I've been off.
+Okay, this is right at the very end of the interview. I haven't played all of these reversals, just the highlights.
+
+[02:00:50] Art Bell:  
+Right.
+
+[02:00:51] David John Oates:  
+This is right at the very end, and he knows he's messed up. Reversal says, "I've been caught." I've been off.
 
 [02:00:58] Art Bell:  
 Oh God.
@@ -2188,7 +2218,7 @@ Thank you very much.
 All right, thank you and take care. On my international line, you're on the air. Hi.
 
 [02:26:51] Caller 4:  
-How you doing, Eric?
+How you doing, Art?
 
 [02:26:52] Art Bell:  
 I'm doing.
@@ -2592,7 +2622,13 @@ Well,
 Thank you. Bye.
 
 [02:52:26] Art Bell:  
-Yes, yes, sir. Jim in Dagerfield. Take care. Yeah, they may not have our best interests in mind, or they may. East of the Rockies, you're on the air. Hi.
+Yes, yes, sir.
+
+[02:52:27] Caller 10 (Jim):  
+Jim in Dagerfield.
+
+[02:52:28] Art Bell:  
+Take care. Yeah, they may not have our best interests in mind, or they may. East of the Rockies, you're on the air. Hi.
 
 [02:52:37] Caller 11:  
 Yes, concerning the backward speech.

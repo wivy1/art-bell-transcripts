@@ -1775,7 +1775,7 @@ Awfully big, because it took us pushing with one truck and pulling with another 
 That's an incredible story. Do you swear that's true?
 
 [01:58:34] Caller 17 (Scott):  
-Oh yes, this happened in 1975 because it's when I got out of the service and all four of us got together because we used to go on camping trips when we were in high school. And to this day, we when we get together, I mean, this you know, this is something we always talk.
+Oh yes, this happened in 1975 because it's when I got out of the service and all four of us got together because we used to go on camping trips when we were in high school. And to this day, we when we get together, I mean, this you know, this is something we always talk about.
 
 [01:58:51] Art Bell:  
 You still talk about? I can imagine you would. Well, you know that one is almost a topper. I... what an absolutely incredible story there. And so that's where it ended. You hauled the rocks away, and that was it.
@@ -1860,10 +1860,10 @@ Right.
 And he had, we had no idea what the heck he was talking about, and he just kept going on. Somebody came by and said, "This isn't right." He just kept going on and on. So finally, we just left because he was just going ecstatic about it.
 
 [02:02:50] Art Bell:  
-That's weird. All right. That's very weird, and so you just never found out anything more about this.
+That's weird. All right. That's very weird, and so you just never found out anything more about this?
 
 [02:02:57] Caller 18:  
-Huh? He still. I mean, every time I talk to the guy, he still goes on about this. He still thinks I had somebody up there with us. But where we were, there was it was impossible for anybody to have found us. I mean, you know, it's one of those places. If you were to get hurt or something, nobody'd find you.
+Uh-uh. He still... I mean, every time I talk to the guy, he still goes on about this. He still thinks I had somebody up there with us. But where we were, there was it was impossible for anybody to have found us. I mean, you know, it's one of those places. If you were to get hurt or something, nobody'd find you.
 
 [02:03:13] Art Bell:  
 Well, I guess that's one of those things you're going to have to wonder about your whole life, huh?
@@ -3456,7 +3456,13 @@ Oh, pretty good. But that one did scare me.
 Oh boy. Oh boy.
 
 [03:06:44] Caller 35 (Mary):  
-I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about 18, 19. It was about 3:30 in the morning, I guess, and it was wintertime.
+I can just imagine that. If mine scared me, that one scared me more.
+
+[03:06:50] Art Bell:  
+All right.
+
+[03:06:50] Caller 35 (Mary):  
+Now this happened when I was about 18, 19. It was about 3:30 in the morning, I guess, and it was wintertime.
 
 [03:06:58] Art Bell:  
 Kind of like about now.

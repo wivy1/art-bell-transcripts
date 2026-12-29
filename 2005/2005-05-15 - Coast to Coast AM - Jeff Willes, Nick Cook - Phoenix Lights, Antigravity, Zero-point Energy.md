@@ -1114,10 +1114,10 @@ To get back to that case of Dr. Ning Li, for example, it's very interesting that
 Oh.
 
 [01:43:08] Nick Cook:  
-Oh yeah. It's very, very curious that this lady, you know, who was very free and open with her,
+Oh yeah. It's very, very curious that this lady, you know, who was very free and open with her-
 
-[01:43:15] Art Bell:  
-Disappeared? Let's stop there for a second. Disappeared off the planet. What do you mean?
+[01:43:14] Art Bell:  
+Disappeared? Disappeared? Let's stop there for a second. Disappeared off the planet. What do you mean?
 
 [01:43:19] Nick Cook:  
 Well, when I say off the planet, people have been trying to get in contact with her, me included, for the past two years since she surfaced at that conference.

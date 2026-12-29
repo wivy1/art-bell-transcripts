@@ -711,8 +711,8 @@ Oh well, there's only a tiny, tiny percentage of those that come forward.
 [01:05:26] Art Bell:  
 That would be my guess.
 
-[01:05:27] Budd Hopkins:  
-Any percentage?
+[01:05:26] Budd Hopkins:  
+Tiny percentage.
 
 [01:05:27] Art Bell:  
 Wildcard line three, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
@@ -768,10 +768,10 @@ You know-
 What, caller, what was the weather at the time outside? Do you know?
 
 [01:07:22] Caller 2:  
-I don't recall, but it was not in a place where you'd expect that it was in a place called Holly Drive in a canyon near Hollywood,
+I don't recall, but it was not in a place where you'd expect that. It was in a place called Holly Drive in a canyon near Hollywood.
 
 [01:07:34] Budd Hopkins:  
-And
+Mm-hmm.
 
 [01:07:34] Caller 2:  
 And it was not a place where one would expect that kind of phenomenon to happen.
@@ -1228,34 +1228,59 @@ And I... back in.
 [01:30:53] Budd Hopkins:  
 Well, I think that- I think this should be looked into. And again, if you have that address that we gave, write to me and tell me where when you do. What's the closest big city to where you are in California?
 
-[01:31:12] Caller 7:  
-Redding, California,
+[01:31:11] Caller 7:  
+I'm calling from Redding.
+
+[01:31:13] Art Bell:  
+Redding, California.
 
 [01:31:14] Budd Hopkins:  
-And that's well. I'll get it on the atlas and see who we can refer you to. But I think you want to look into it. It could be very important and helpful to you.
+And that's- well, I'll get it on the atlas and see who we can refer you to. But I think you want to look into it. It could be very important and helpful to you.
 
 [01:31:25] Caller 7:  
 A lot of things I've seen out there, but I was told again, not to say anything. I wasn't even supposed to mention anything to anybody else.
 
 [01:31:31] Art Bell:  
-All right, caller, thank you, and please contact Budd. You want to give that address one more time? It'll. Okay,
+All right, caller, thank you, and please contact Budd. You want to give that address one more time? It'll save-
 
-[01:31:36] Budd Hopkins:  
-It's just write to me at IF, Box 30233, New York, New York 10011.
+[01:31:35] Budd Hopkins:  
+Okay. It's just to write to me at IF, I-F, Box 30233, New York, New York 10011.
 
 [01:31:46] Art Bell:  
 All right, very good. Let's keep moving, Budd. Boy, I'll tell you, these are busy phones. Line three, you're on the air with Budd Hopkins in Las Vegas.
 
 [01:31:54] Caller 8 (Texas Bob):  
-Yeah, our Texas Bob. San Jose, California.
+Yeah, Art, Texas Bob. San Jose, California.
 
 [01:31:56] Art Bell:  
-San Jose. How you doing?
+San Jose.
+
+[01:31:57] Caller 8 (Texas Bob):  
+How you doing?
+
+[01:31:58] Art Bell:  
+Fine.
 
 [01:31:58] Caller 8 (Texas Bob):  
-Fine. Just a real quick comment. McDonald's paper, McDaniel's paper, referred to by Drasin, defines a very pragmatic methodology with which to prove or disprove Hoagland's Mars structures hypothesis, and it's kind of pertinent here. McDaniel's also, in the same paper, compares NASA's ignorance to the Catholic Church's condemnation of Copernicus's astronomy and mathematics, and it kind of goes hand in hand with some of the things that people are. Mr. Hopkins certainly is having experiences with that are being denied by the government.
+Just a real quick comment. McDonald's paper, McDaniel's paper, referred to by Drasin, defines a very pragmatic methodology with which to prove or disprove Hoagland's Mars structures hypothesis, and it's kind of pertinent here. McDaniel's also, in the same paper, compares NASA's ignorance to the Catholic Church's condemnation of Copernicus's astronomy and mathematics, and it kind of goes hand in hand with some of the things that people are. Mr. Hopkins certainly is having experiences with that are being denied by the government.
 
-Now, I have two questions for you, Mr. Hopkins, and then I'll take them off the air. Yeah, with reference to your paper, "Ethical Implications of UFO Abduction Phenomena," and Lear's public statements of alien farming human and animal body parts for sustenance. How do you see his story? And my second question is: Why would someone of your stature bother to acknowledge someone as inconsequential as Philip Klass? And I'll take my answers off the air. All right.
+[01:32:49] Budd Hopkins:  
+Yeah.
+
+[01:32:49] Caller 8 (Texas Bob):  
+I have two questions-
+
+[01:32:50] Budd Hopkins:  
+Mm-hmm.
+
+[01:32:51] Caller 8 (Texas Bob):  
+-for you, Mr. Hopkins, and then I'll take them off the air.
+
+[01:32:53] Budd Hopkins:  
+Yeah.
+
+[01:32:54] Caller 8 (Texas Bob):  
+With reference to your paper, "Ethical Implications of UFO Abduction Phenomena," and Lear's public statements of alien farming human and animal body parts for sustenance. How do you see his story? And my second question is: Why would someone of your stature bother to acknowledge someone as inconsequential as Philip Klass? And I'll take my answers off the air. All right.
 
 [01:32:58] Budd Hopkins:  
 Well, I appreciate the sentiment there. First of all, John Lear is a man I've known a long time, and I feel a genuine affection to John. Although I must say, I do not feel that the evidence has ever surfaced that would support the aliens using us as food, so to speak. Those issues, I think, just simply have gotten blown up out of rumors or whatever. I've worked with so many abductees for so many years. It's now 18 years. I've never run into this event, this kind of thing ever. So it's not an issue that I think. I think John's worries here are, let's say, vastly overblown.

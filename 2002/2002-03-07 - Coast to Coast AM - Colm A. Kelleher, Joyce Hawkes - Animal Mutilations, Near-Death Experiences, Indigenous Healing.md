@@ -770,7 +770,10 @@ Actually, I should read more of this story to you from the Chinese or about the 
 Yeah, and I'm not sure what. I don't follow that really closely. It seems like
 
 [01:05:11] Art Bell:  
-Premature aging or some really weird.
+And I can't rem- premature aging or some, some really weird-
+
+[01:05:11] Joyce Hawkes:  
+Yeah, it was-
 
 [01:05:14] Joyce Hawkes:  
 Right.
@@ -2210,7 +2213,13 @@ Yes,
 I said to my friend, I said Art's not feeling good.
 
 [02:36:50] Art Bell:  
-Yeah, I could tell.
+Yep.
+
+[02:36:50] Caller 8 (Joe):  
+I could tell.
+
+[02:36:50] Art Bell:  
+Yep, yep, yep.
 
 [02:36:51] Caller 8 (Joe):  
 Sorry about that, Art. Hope it feels better. I love your show, but let me get to my question. I'm Joe in San Diego, and I'm also legally blind. I guess he was fully blind, which is kind of an interesting coincidence. But my question is, my mother's got a whole bunch of symptoms like connective tissue disorder, autoimmune problems. She's got the fibromyalgia, and I was wondering if you've worked with people who have like these complexes where they have many different syndromes.

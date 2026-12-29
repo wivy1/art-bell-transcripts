@@ -227,8 +227,17 @@ And there is a test.
 [00:36:17] Joyce Riley:  
 That's correct.
 
+[00:36:18] Art Bell:  
+All right.
+
 [00:36:18] Joyce Riley:  
-There's only a couple of places that that can be done. One of them is at a lab called the Immunosciences Lab in Los Angeles. The other place is by Dr. Garth Nicolson. It's a very specific test, and it is not done obviously because mycoplasma is essentially a an agent that is not used in this country, is not seen in this country. At least it was until the Gulf War, pretty much. Now, Dr. Vojdani at the Immunosciences Lab has agreed to do this test, and is doing it for Gulf War veterans. So this, by the way, though, is what the Associated Press recently came out with the announcement, via Dr. Nicolson and via Dr. Representative Norm Dicks of Washington State, in which Representative Dicks wanted to know why haven't I heard about this information on the mycoplasma? Why are we this far after the war and we don't know about this? And Representative Dicks did call me personally and ask me why he hadn't heard about what we were talking about. I told him the information's been out there. We have been trying to get it out. It's been provided to Congress, Dr. Nicolson has provided it to the Pentagon, but it was going nowhere. So he called a news conference on the 23rd of December, and it hit the newspapers. The reason I think that it did was because Norm Dicks called in the Pentagon and said, "Let's look at this thing." Now, Norm Dicks sits on the Appropriations Committee over the Pentagon, and I think that is probably why the Pentagon listened to him. Be that as it may, we want it looked at. Now, right now, we're doing independent testing on Gulf War veterans. Dr. Nicolson has been doing it for three years on his own dime, and he was recently told by the MD Anderson Cancer Center, "Stop doing research on Gulf War veterans." He refused to do it. They terminated him, and he went to California. I shouldn't say terminated for whatever reason he left at that point. He was a tenured professor. Right. He went to California, where he is now setting up his own laboratory there to do it to do the test and the research on Gulf War veterans.
+There's only a couple of places that that can be done. One of them is at a lab called the Immunosciences Lab in Los Angeles. The other place is by Dr. Garth Nicolson. It's a very specific test, and it is not done obviously because mycoplasma is essentially a an agent that is not used in this country, is not seen in this country. At least it was until the Gulf War, pretty much. Now, Dr. Vojdani at the Immunosciences Lab has agreed to do this test, and is doing it for Gulf War veterans. So this, by the way, though, is what the Associated Press recently came out with the announcement, via Dr. Nicolson and via Dr. Representative Norm Dicks of Washington State, in which Representative Dicks wanted to know why haven't I heard about this information on the mycoplasma? Why are we this far after the war and we don't know about this? And Representative Dicks did call me personally and ask me why he hadn't heard about what we were talking about. I told him the information's been out there. We have been trying to get it out. It's been provided to Congress, Dr. Nicolson has provided it to the Pentagon, but it was going nowhere. So he called a news conference on the 23rd of December, and it hit the newspapers. The reason I think that it did was because Norm Dicks called in the Pentagon and said, "Let's look at this thing." Now, Norm Dicks sits on the Appropriations Committee over the Pentagon, and I think that is probably why the Pentagon listened to him. Be that as it may, we want it looked at. Now, right now, we're doing independent testing on Gulf War veterans. Dr. Nicolson has been doing it for three years on his own dime, and he was recently told by the MD Anderson Cancer Center, "Stop doing research on Gulf War veterans." He refused to do it. They terminated him, and he went to California. I shouldn't say terminated for whatever reason he left at that point. He was a tenured professor.
+
+[00:38:19] Art Bell:  
+Right.
+
+[00:38:20] Joyce Riley:  
+He went to California, where he is now setting up his own laboratory there to do it to do the test and the research on Gulf War veterans.
 
 [00:38:28] Art Bell:  
 All right. Another question for you: AIDS patients have been known to generate for the rest of the population all kinds of bronchial conditions and so forth that cannot be treated with traditional antibiotics. Is it possible that because of the AIDS connection, of the AIDS envelope gene, that what we have here is something from the Gulf War that some AIDS patients caught and then began infecting other people with?
@@ -486,10 +495,7 @@ Well, what we find out now is that it took one thousand times too much sarin gas
 Well, if 14,000 alarms went off, and they were false alarms, then what damn good were the units they had?
 
 [01:10:45] Joyce Riley:  
-Well, absolutely, and we had no biological monitoring systems. And so when Assistant Secretary of Defense Dorn went before the committee hearing and said, "Oh, there was no evidence, classified or unclassified, of biological or chemical agents," well, then they said to him, "By the way, were there any biological monitoring systems?" Well, no. So how do you know there weren't any biologicals?
-
-[01:11:04] Joyce Riley:  
-Well, nobody died. Well, there were a lot of people sick, and maybe it was a disease that was just to incapacitate, not to kill them on the field.
+Well, absolutely, and we had no biological monitoring systems. And so when Assistant Secretary of Defense Dorn went before the committee hearing and said, "Oh, there was no evidence, classified or unclassified, of biological or chemical agents," well, then they said to him, "By the way, were there any biological monitoring systems?" Well, no. So how do you know there weren't any biologicals? Well, nobody died. Well, there were a lot of people sick, and maybe it was a disease that was just to incapacitate, not to kill them on the field.
 
 [01:11:12] Art Bell:  
 Well, it just does not surprise me because we all know that Saddam was working hard on biological agents, very hard, and he was really backed into a corner. Did he use them? My guess would have been sure he used them. Now I can't be positive about that, but since we had no way to monitor, how do we know?
@@ -858,7 +864,13 @@ Well, you said Clinton is a Nazi fascist.
 That's the way I feel about it.
 
 [01:34:11] Art Bell:  
-The war occurred before. Well, I mean, Bill Clinton. No, ma'am.
+The war occurred before-
+
+[01:34:13] Caller 7 (Barbara):  
+Well, I mean-
+
+[01:34:14] Art Bell:  
+Bill Clinton. No, ma'am.
 
 [01:34:15] Caller 7 (Barbara):  
 Yeah.
@@ -1200,10 +1212,7 @@ I'm on?
 Yep, you're on.
 
 [01:54:07] Caller 16:  
-Huh?
-
-[01:54:08] Caller 16:  
-I'm on?
+Huh? I'm on?
 
 [01:54:08] Art Bell:  
 You're on. All right, turn that radio off.
@@ -2168,7 +2177,13 @@ Yes.
 The one thing I don't hear anybody bring up is that when a person gets sufficiently disabled that they're causing a great load on society, and with our technology we can make that an enormous load very, very quickly. Trying to just to maintain a person. That if I was in that situation, I would feel like if I'm not doing anybody any good, and people are just committing resources to me, what good is that?
 
 [02:38:05] Art Bell:  
-Yes, perhaps not at all. But that ought to be your judgment. And look, I am enough of a libertarian that no matter how I personally feel about the issue of suicide, doctor-assisted or otherwise, I know one thing for absolute sure, and that is it is not the government's business. It's not their business. It's yours. And if you want to go to a physician, or several, and have them assist you in some way to avoid the final, painful, agonized days of a fatal illness, then damn it, it's your choice, and that of the doctor. Not all doctors should do it, nor would they. But it sure isn't the government's business. You know, I listen to a lot of so-called Republicans with libertarian tendencies, and they're all the time for smaller government and less regulation. See, I'm going to start sounding just like Harry Browne. But when it really comes down to the moral issues that they cherish or claim to, then they're all set to make all the laws in the world to get in your face. And this is a one area where it's there's a very it's a very good example. East of the Rockies, you're on the air. Yeah. Good morning. Good morning.
+Yes, perhaps not at all. But that ought to be your judgment. And look, I am enough of a libertarian that no matter how I personally feel about the issue of suicide, doctor-assisted or otherwise, I know one thing for absolute sure, and that is it is not the government's business. It's not their business. It's yours. And if you want to go to a physician, or several, and have them assist you in some way to avoid the final, painful, agonized days of a fatal illness, then damn it, it's your choice, and that of the doctor. Not all doctors should do it, nor would they. But it sure isn't the government's business. You know, I listen to a lot of so-called Republicans with libertarian tendencies, and they're all the time for smaller government and less regulation. See, I'm going to start sounding just like Harry Browne. But when it really comes down to the moral issues that they cherish or claim to, then they're all set to make all the laws in the world to get in your face. And this is a one area where it's there's a very it's a very good example. East of the Rockies, you're on the air.
+
+[02:39:34] Caller 32:  
+Yeah. Good morning.
+
+[02:39:35] Art Bell:  
+Good morning.
 
 [02:39:36] Caller 32:  
 Yeah, I'm calling about your thing. You had a web page for the biological warfare.

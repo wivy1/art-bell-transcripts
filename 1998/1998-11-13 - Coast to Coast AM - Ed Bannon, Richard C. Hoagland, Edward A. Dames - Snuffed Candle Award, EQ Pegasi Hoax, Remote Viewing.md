@@ -1619,7 +1619,7 @@ And my name is Harold.
 Yes, sir.
 
 [01:58:59] Caller 6 (Harold):  
-I'm a news anchor, and I just want to make a comment for my question. About three months ago, we were covering a story about a United Methodist minister who had married a gay couple, and then President Clinton's pastor, who's a Methodist minister, said he condoned that, couldn't do it himself because he would probably be defrocked. But it's really interesting that I heard that comment tonight. It made me think about that particular story. Anyway, my question for the major is that my neighbor and I bought Module One. We're having a great time. We're getting an adrenaline rush just nailing these targets. I mean, it's really amazing. Question is, we wanted- we want to take the next step. My buddy said, if I got through tonight, ask the major. I want to remote view something 24 hours from now. I want to remote view myself looking at a picture that he has. So I'm sitting at the table with my pen and my paper, and I'm like, wait a minute, how do I do this? So how do I remote view myself 24 hours from now without the envelope in front of me? What do I do?
+I'm a news anchor, and I just wanted to make a comment before my question. About three months ago, we were covering a story about a United Methodist minister who had married a gay couple, and then President Clinton's pastor, who's a Methodist minister, said he condoned that, couldn't do it himself because he would probably be defrocked. But it's really interesting that I heard that comment tonight. It made me think about that particular story. Anyway, my question for the major is that my neighbor and I bought Module One. We're having a great time. We're getting an adrenaline rush just nailing these targets. I mean, it's really amazing. Question is, we wanted- we want to take the next step. My buddy said, if I got through tonight, ask the major. I want to remote view something 24 hours from now. I want to remote view myself looking at a picture that he has. So I'm sitting at the table with my pen and my paper, and I'm like, wait a minute, how do I do this? So how do I remote view myself 24 hours from now without the envelope in front of me? What do I do?
 
 [01:59:59] Edward A. Dames:  
 How do you remote view yourself the next day?
@@ -2297,7 +2297,7 @@ All right. Thanks.
 Thanks very much for the call. West of the Rockies. Without a lot of time, you're on the air with Major Ed Dames. Hi.
 
 [02:32:59] Caller 17 (Kevin):  
-Yeah. Yeah, hi. Hey, Art. I sent you an email and a fax a couple times over the last couple of weeks. This is Kevin from Aspen.
+Yeah, hi. Hey, Art. I sent you an email and a fax a couple times over the last couple of weeks. This is Kevin from Aspen.
 
 [02:33:05] Art Bell:  
 Yes, sir.

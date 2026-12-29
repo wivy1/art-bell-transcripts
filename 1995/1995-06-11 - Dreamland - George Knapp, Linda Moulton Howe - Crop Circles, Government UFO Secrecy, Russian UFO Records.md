@@ -54,7 +54,13 @@ Oh, it was like the size of, yeah, like a golf ball.
 Like a moving golf ball.
 
 [00:07:36] Tom Blower (recording):  
-Yeah, that sort of size. Okay. It was big.
+Yeah, that sort of size.
+
+[00:07:37] Linda Moulton Howe (recording):  
+Okay.
+
+[00:07:38] Tom Blower (recording):  
+It was big.
 
 [00:07:39] Linda Moulton Howe (recording):  
 All right. And how did it move in the sky? In the sky?
@@ -834,10 +840,10 @@ You would think this would be a matter of gigantic international contention. In 
 Well, I agree completely. In fact, that the Russians- the Russian sources that we interviewed, the Colonel Sokolov, who was the head of this 10-year nationwide UFO study by the Russian military, told us specifically that they were studying UFOs not to solve some cosmic mystery, but for practical reasons. They knew that UFOs could do things that our planes could not do: maneuver, appear on radar, disappear. And if they could solve that technology by studying them, that they would basically get a jump on us in stealth technology.
 
 [01:07:54] Art Bell:  
-Well, gee, maybe then our government meant by “UFOs are no threat to national security” that they are no threat to national security as long as we have the technology. Well,
+Well, gee, maybe then our government meant by “UFOs are no threat to national security” that they are no threat to national security as long as we have the technology.
 
 [01:08:04] George Knapp:  
-I agree completely with that.
+Well, I-I agree completely with that.
 
 [01:08:06] Art Bell:  
 All right, George. We'll be right back.

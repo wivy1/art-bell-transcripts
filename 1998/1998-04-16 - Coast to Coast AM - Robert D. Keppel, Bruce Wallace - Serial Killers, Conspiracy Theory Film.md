@@ -80,10 +80,10 @@ Well, that's an option.
 On a war, I mean, it's an option. I mean, you said verbatim.
 
 [00:05:05] Bruce Wallace:  
-Well,
+Well, I know.
 
 [00:05:05] Art Bell:  
-I know. If it's verbatim and you can prove when you wrote what you wrote, there should be no option about it. You should be going after them.
+If it's verbatim and you can prove when you wrote what you wrote, there should be no option about it. You should be going after them.
 
 [00:05:13] Bruce Wallace:  
 Well, there's different ways to win a war, and I think it's I've got plenty of time to exercise that option. But I'm relying on other tactics before then.
@@ -395,7 +395,7 @@ Well, that's one way, and I'd like to also get funding to get a get the movie do
 Get it done. Get it done right.
 
 [00:22:21] Bruce Wallace:  
-The censorship.
+Without the censorship.
 
 [00:22:23] Art Bell:  
 Well, now I asked you a little bit earlier if it accurately depicted your what you claim is your life, the movie with Mel Gibson, and you said yes.
@@ -470,10 +470,10 @@ Mm-hmm.
 And the reason I mentioned Midnight Express is because that's something that is some of the music that's used by the 306th Psyop Battalion, which I was part of, and at Los Alamitos Armed Forces Reserve Center right up the road, plus the 4 Psyop Company up in Sacramento. I was in the Army and the Marines.
 
 [00:25:52] Art Bell:  
-What is it about that music, and why would they use it? To what end? To bring
+What is it about that music, and why would they use it? To what end?
 
-[00:25:57] Bruce Wallace:  
-It's like a it's a switch it's a trigger it's a post hypnotic suggestion to get people to do things. For example, you know people talk about you know on a wide scale, how are you going to get UN troops, American troops, to
+[00:25:56] Bruce Wallace:  
+Um, to- to br- it's like a- it's a switch. It's a trigger it's a post hypnotic suggestion to get people to do things. For example, you know people talk about you know on a wide scale, how are you going to get UN troops, American troops, to
 
 [00:26:14] Art Bell:  
 Fire on American troops.
@@ -494,7 +494,7 @@ That's the music.
 And when you call tonight, you might remember I had it on too.
 
 [00:26:44] Art Bell:  
-Oh well, fine. Then I'm going to answer your question. But you're. Let me say this. There was not very long ago. There was an article done about me that was passed about all over the internet that said that I'm black ops. I and Black Ops, and that what happens with me and my show is no accident. That a lot of my guests do not or do come to public harm or harm, but I never do. And suggested that I am Black Ops myself. Now I can imagine with the way you feel about my theme song, that you might imagine the same thing. Do you?
+Oh well, fine. Then I'm going to answer your question. But you're. Let me say this. There was not very long ago. There was an article done about me that was passed about all over the internet that said that I'm black ops. I am Black Ops, and that what happens with me and my show is no accident. That a lot of my guests do not or do come to public harm or harm, but I never do. And suggested that I am Black Ops myself. Now I can imagine with the way you feel about my theme song, that you might imagine the same thing. Do you?
 
 [00:27:29] Bruce Wallace:  
 No, not really. It's something that you have to flash on for a second. But there's, but then at the same time you can be manipulated and wind up with that theme song somehow without knowing why you chose it.
@@ -512,7 +512,13 @@ I was in the military. I was medic in the military.
 I heard. I thought it was communications.
 
 [00:27:58] Art Bell:  
-No, I've been in communications all my life. I was. I was a medic in the military. Well, anyway, the point is, listen to me now, and I'll tell you how I chose that. All right?
+No, I've been in communications all my life. I was. I was a medic in the military, in the Air Force.
+
+[00:28:02] Bruce Wallace:  
+Well, well, no matter what-
+
+[00:28:03] Art Bell:  
+Anyway, the point is, listen to me now, and I'll tell you how I chose that. All right?
 
 [00:28:07] Bruce Wallace:  
 Okay.
@@ -781,8 +787,14 @@ Yeah, but he was saying it's still going on.
 [00:42:47] Caller 1:  
 Oh yeah, it's still going on. Read a book called Dope Incorporated.
 
-[00:42:50] Art Bell:  
-All right, I appreciate your call. So see you see what kind of response I'm getting. Yes, sir. Where are you?
+[00:42:52] Art Bell:  
+All right, I appreciate your call. So see, you see what kind of response I'm get-
+
+[00:42:59] Caller 2:  
+Yes, sir.
+
+[00:43:00] Art Bell:  
+Where are you?
 
 [00:43:01] Caller 2:  
 In West Memphis, Arkansas.

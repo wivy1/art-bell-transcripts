@@ -60,16 +60,22 @@ Yes, yes. And so, as a college student, you know, I reached out to Dr. Malin and
 All right, may I stop you enough to ask if you have reviewed the work of Richard C. Hoagland?
 
 [00:22:16] Jason Martell:  
-Of course, I have. You know, bought the Monuments of Mars. I think two editions. Had him sign one. Went to his birthday party in Del Mar many years back. I think the first time I met him was at a book signing of yours, which was in Encinitas, California, again, well over 10 years ago.
+Of course, I have. You know, bought the Monuments of Mars. I think two editions. Had him sign one. Went to his birthday party in Del Mar many years back. I think the first time I met him was at a book signing of yours, which was in Encinitas, California, again, well over
+
+[00:22:32] Art Bell:  
+I remember.
+
+[00:22:33] Jason Martell:  
+10 years ago.
 
 [00:22:34] Art Bell:  
 I remember.
 
 [00:22:35] Jason Martell:  
-I remember.
+All right.
 
 [00:22:35] Art Bell:  
-All right. All right. Well, you know, I have been a skeptic with Richard as well. Although the last time he was on the program here on Dark Matter, he did hit me, Jason, with something that I found. He called it number nine. I don't suppose you've seen number nine, have you?
+All right. Well, you know, I have been a skeptic with Richard as well. Although the last time he was on the program here on Dark Matter, he did hit me, Jason, with something that I found. He called it number nine. I don't suppose you've seen number nine, have you?
 
 [00:22:51] Jason Martell:  
 No.
@@ -177,7 +183,7 @@ I'm not sure that finding it would be a problem if a geneticist did find it. One
 Yes, well, I guess only time will tell as we, you know, our sciences advance more, so that we can use, you know, various quantum computing here in the future. I guess and do things where we can get a much more whole and complete view of our genetic code, and if we ever do get to interact with other, you know, publicly, if we ever get to interact with other life forms of intelligence, then there might be very interesting DNA samples from them that we can compare. But right now, right, it's all kind of a door shut. There aren't any aliens. No one's willing to cross that line scientifically. So that's why, you know, I've spent my time, you know, the last decade or so, really looking at the ancient evidence, all the modern things with aliens, and you know even our genetics and science and stuff. It's very interesting. But what we do have is just a wealth of information from all these ancient cultures and the things that they went to great lengths to communicate to us, which we now think of mainly as mythology. Really deserve another eye in looking at that evidence and saying, well, all these things that have happened in the past that we think are mythology as our sciences kind of start to merge more with what's possible in the science fiction realm. I think we can see that some of the stuff in the past starts to raise people's eyebrows a little bit more and pay attention when we look at you know various structures and understand that the architecture and building skills that went into some of these monuments is very intriguing.
 
 [00:37:05] Art Bell:  
-Okay, all right. Did you see the series After Man? I think it was called where they showed 100 years after man was gone from the planet, a thousand million.
+Okay, all right. Did you see the series After Man? I think it was called where they showed 100 years after man was gone from the planet, a thousand, million, ten million.
 
 [00:37:17] Jason Martell:  
 I don't think so.
@@ -213,13 +219,25 @@ Communist China with Bob Crane-
 Wow.
 
 [00:39:18] Art Bell:  
-And his wife, and this was years and years ago, just after it kind of opened, and we went into some small villages. And Bob Crane's wife is a blonde, and I'm telling you, Jason, people came out of their homes in these little towns and just stood and stared in almost disbelief. You know, they hadn't seen Westerners, and a Westerner with blonde hair-that's big time. So it's kind of like that, you know, in a way. I mean, they were so isolated that they were just amazed to see it. See Westerners, see blonde hair, yeah.
+And his wife, and this was years and years ago, just after it kind of opened, and we went into some small villages. And Bob Crane's wife is a blonde, and I'm telling you, Jason, people came out of their homes in these little towns and just stood and stared in almost disbelief. You know, they hadn't seen Westerners, and a Westerner with blonde hair-that's big time. So it's kind of like that, you know, in a way. I mean, they were so isolated that they were just amazed to see it. See Westerners, see blonde hair.
+
+[00:39:57] Jason Martell:  
+They were.
+
+[00:39:58] Art Bell:  
+Yeah.
 
 [00:39:59] Jason Martell:  
-And
+And-
 
 [00:39:59] Art Bell:  
-I'm sorry to interrupt you. Go ahead. Go ahead.
+So if-
+
+[00:40:01] Jason Martell:  
+I'm sorry to interrupt you.
+
+[00:40:01] Art Bell:  
+That's okay. Go ahead. Go ahead.
 
 [00:40:03] Jason Martell:  
 Just wanted to squeeze out that analogy before I get it. Was simply that the cargo cult is that you know when the soldiers left, the Aboriginals started to scrape out runways, made straw models of aircraft, and started to kind of worship these as items, hoping to entice the soldiers to come back.
@@ -1053,10 +1071,10 @@ Just Google that. The two dolphins at Cydonia, you will find it. Just like there
 
 Scientists will say, "Oh, well, maybe when that fusion happened, some sort of the DNA from some bug got in there somehow." Okay, all of this fits specifically and precisely in with the work of Zecharia Sitchin and the creation of humans by jump-starting evolution, taking that Homo erectus, something along those lines, and flipping over, fusing the genes together, and inserting their own. There is still a little bit of an open question: What was that required for? We can't be absolutely chromosome 2. Chromosome two, and if everybody just dives into that further, I think all of our answers ultimately. I one time was riding in the subway through Bethesda, Maryland, and I happened to see a gaggle of about 20 of these guys working from the NIH and the genetics department and I questioned them about this and they went stone faced when I confronted them with it. So again, there's a lot of questions still out there, but I think all of Sitchin's work will ultimately be recognized as correct. You know, on the large, you know, the overall value of it. And chromosome 2, I think, is where we're all going to be able to find out exactly what went on when humans were created.
 
-And again, this goes back to the lady earlier that was talking about the Torah and what have you. The Sumerian creation tablets are a much more detailed version of the Book of Genesis, the first book of the Torah, the first scroll. You can see, like you referenced before, MJ12. I actually don't take that as a joke. I actually personally think that that was sort of a little bit of a tongue, a little bit of a tongue. Who knows? You know,
+And again, this goes back to the lady earlier that was talking about the Torah and what have you. The Sumerian creation tablets are a much more detailed version of the Book of Genesis, the first book of the Torah, the first scroll. You can see, like you referenced before, MJ12. I actually don't take that as a joke. I actually personally think that that was sort of a little bit of a tongue-in-cheek, a little bit of a tongue-in-cheek.
 
 [02:21:00] Jason Martell:  
-Yeah.
+Who knows? You know, yeah.
 
 [02:21:01] Caller 2 (Mark):  
 When they set up the control group for the UFO phenomenon, I think they very well, definitely by then, you know, had that sort of access to some of the old information. Not the twelfth, you know, the twelve the Anunnaki pass between Mars and Jupiter every 3,600 years. And again, for the people that were wondering how does that work, you know, when you have a 3,600-year orbit that takes it 10 times out further than Pluto, and before it comes back from below the ecliptic and then comes back from beneath and passes through the asteroid belt, clearing out the spaces like you mentioned, you know, when that planet is out there, it's not receiving really any energy from the sun, so it's likely that Nibiru is an internally heated planet that the gold that they sought after to create the monatomic golden sphere around their home planet was something that they could only achieve from another, you know, an Earth-like planet where they could go and mine for the gold, which is why specifically said they came here, and that's why they then ultimately, after there was the mutiny and Ninhursag and her half brothers Enlil and Enki, you know, dealing with this mutiny, decided to jumpstart evolution, and that's why they created the easily hypnotizable gold-lusting after slave worker that we appear to have been, and ultimately both a worker slash worshiper, which is why we brought the burnt offerings of the Hebrew Bible. That's just bringing cooked food to the Anunnaki beings. Which, by the way,

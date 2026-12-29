@@ -1547,7 +1547,13 @@ So I think that that trend is big. I also believe that one of the things that's 
 That's right. All right, wildcard line. You're on the air with Bryce Zabel. Hi.
 
 [01:33:39] Caller 11:  
-Hi, Bryce. Hi. Talking to you is an honor.
+Hi, Bryce.
+
+[01:33:40] Bryce Zabel:  
+Hi.
+
+[01:33:40] Caller 11:  
+Nice talking to you. It's an honor.
 
 [01:33:42] Art Bell:  
 Well, where are you, sir?

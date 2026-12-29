@@ -88,7 +88,13 @@ Mm-hmm.
 At some specific harmonic, you would create that pattern, and that's what they're telling us. Now, what does that mean? Okay?
 
 [00:14:17] Art Bell:  
-Well, I'm sitting here thinking of what you're saying, and are you suggesting that a specific magnetic arrangement beneath the surface of the Earth is? Well, I don't know. I'm just guessing.
+Well, I'm sitting here thinking of what you're saying, and are you suggesting that a specific magnetic arrangement beneath the surface of the Earth is?
+
+[00:14:32] Doug Ruby:  
+No.
+
+[00:14:32] Art Bell:  
+Well, I don't know. I'm just guessing.
 
 [00:14:33] Doug Ruby:  
 Yeah, okay.
@@ -172,7 +178,7 @@ You approach crop circles the same way.
 So I said yes, exactly. I said the answers will lie in the simple. The directions will lie within the simple formations and lead me into the more complex formations.
 
 [00:20:53] Art Bell:  
-All right, hold it right there, Doug. Relax. You've got several minutes. We're going to take a break here at the bottom of the hour. Who you want to see this crop circle? It's a new one at Stonehenge. As of tonight, synchronicity, huh? Because I've got the man who says he's deciphered crop circles.
+All right, hold it right there, Doug. Relax. You've got several minutes. We're going to take a break here at the bottom of the hour. Whoo, you ought to see this crop circle! It's a new one at Stonehenge. As of tonight, synchronicity, huh? Because I've got the man who says he's deciphered crop circles.
 
 [00:22:50] Art Bell:  
 In a way, we're talking about the complex versus the simplistic, aren't we? Going back to the basics to decipher crop circles, not by looking for the fractal complexities of them, but by going back to the basics in the way one might teach and begin to communicate with a dolphin. I've got to read you this. Just cleared my fax machine. Hi, Art. During the heat of the space race in the 1960s, the U.S. National Aeronautics and Space Administration decided it needed a ballpoint pen to write in the zero gravity confines of its space capsules. After considerable research and development, the astronaut pen was developed at a cost of about $1 million. The pen worked and also enjoyed some modest success as a novelty item back here on Earth. The Soviet Union faced with the same dilemma, used a pencil. Thank you, Cooter. I appreciate that. That lives as one of the all-time great faxes. The Soviet Union faced with the same dilemma, used a pencil.
@@ -364,7 +370,13 @@ This is stunning. It’s stunning. I never, and I don't know why. When you look 
 Sure. Exactly. Once you get finished, and I'm not pushing the book here, but a lot of people I've talked to, a gal up in New Hampshire, I was doing a, she was interviewing me for a little thing in a magazine. She said, "Doug, I just read the book, and did you see the crop circle on TV last night?" And I said, "Yeah." I said, "since you've read the book, tell me, Eileen, do you know what it is?" She says, "I knew what it was immediately." She said, "it's so easy once you see it." And there is a caution here. There are many, many different forms of information conveyed by each of these information. These folks are extremely intelligent. They are going to hit you on subconscious level. There is a sacredness about them that when you visit the crop circles that you will feel this energy. And
 
 [00:37:53] Art Bell:  
-Doug, how specific is the message that we're getting? Now you said of the early crop circles back in '90, you were able to discern through the process you've described, and I'm afraid I'm going to have to make you describe it again after the next hour. Now, when I asked you about the crop circle that we've got up on the website, the brand new You said it's part of a propulsion system or a drive system.
+Doug, how specific is the message that we're getting? Now you said of the early crop circles back in '90, you were able to discern through the process you've described, and I'm afraid I'm going to have to make you describe it again after the next hour. Now, when I asked you about the crop circle that we've got up on the website, the brand new one.
+
+[00:38:17] Doug Ruby:  
+Mm-hmm.
+
+[00:38:18] Art Bell:  
+You said it's part of a propulsion system or a drive system.
 
 [00:38:23] Doug Ruby:  
 Sure. All they're showing you here is a specific harmonic, and this is very simple to understand. Geometry, sacred geometry, platonic geometry. This is not tough stuff, okay? If I understand it, it's not tough stuff. Geometry equals frequency equals energy, and you can put those in any order you want. They have shown us the geometry here. If we can convert that just by up by looking at this picture and setting up what I told you before, your magnets with your pan and running your frequency, what you think it is close to, that that iron dust in the pan, you will at some point match what you've got. Look at what you're looking at there. When you do, you have that frequency that you need for that portion of the power plant. And how do you know what portion of the power plant? Because this crop circle that you see right here, that was created within the last 24 hours,
@@ -1848,7 +1860,13 @@ It's complex.
 It's like a jigsaw puzzle about eight pieces missing.
 
 [02:55:06] Art Bell:  
-You got it. Thank you very much for the call. On my international line, you're on the air. Good morning. Hello. Hello there.
+You got it. Thank you very much for the call. On my international line, you're on the air. Good morning.
+
+[02:55:12] Caller 14 (Mary):  
+Hello, Art.
+
+[02:55:13] Art Bell:  
+Hello there.
 
 [02:55:13] Caller 14 (Mary):  
 Hi. This is Mary from Kamloops, British Columbia.

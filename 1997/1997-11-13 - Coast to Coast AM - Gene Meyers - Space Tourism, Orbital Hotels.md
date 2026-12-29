@@ -368,7 +368,13 @@ That would be made up of two external tanks, sort of butted up against each othe
 It would be like spacewalking without the bulky suit.
 
 [00:50:27] Gene Meyers:  
-Right, right. You'd be able to sit up there, and because it wouldn't rotate, you could look down on the Earth. And the architect said, you know, we could have a sort of a map appear on the glass as the Earth was going beneath you. That would list all the names of the rivers and the countries and the borders and all that, and you could turn that on and off so you could look at the United States, you know, as a whole. Right. And you could flip on this map that would appear on the glass, you know, sort of a clear see-through version of it that would have all the states listed, and you could point out the towns, and that would be especially helpful as you went through the dark side of the earth, because then you could see the cities, and you know you'd know exactly what you were looking down on.
+Right, right. You'd be able to sit up there, and because it wouldn't rotate, you could look down on the Earth. And the architect said, you know, we could have a sort of a map appear on the glass as the Earth was going beneath you. That would list all the names of the rivers and the countries and the borders and all that, and you could turn that on and off so you could look at the United States, you know, as a whole.
+
+[00:50:52] Art Bell:  
+Right.
+
+[00:50:52] Gene Meyers:  
+And you could flip on this map that would appear on the glass, you know, sort of a clear see-through version of it that would have all the states listed, and you could point out the towns, and that would be especially helpful as you went through the dark side of the earth, because then you could see the cities, and you know you'd know exactly what you were looking down on.
 
 [00:51:13] Art Bell:  
 Oh man, I'm just drooling thinking about it.
@@ -812,7 +818,19 @@ Joined into a circle that would resemble the space station that you saw in the m
 And so you would be able to fit about 80 people or more into each space shuttle cargo compartment, which would be converted with seats, kind of like a an airliner, I guess.
 
 [01:29:44] Gene Meyers:  
-It would actually look. It would actually be a cargo pod that fit into that that central section of the fuselage. The people would actually get climbing into this passenger compartment when it was detached from the shuttle. Right. And then this thing would be dropped into the cargo bay of the shuttle, and then the shuttle would be launched. Oh, so that way the shuttle, that particular shuttle, could be used for either carrying cargo up in that section, or you could put one of these passengers or people.
+It would actually look. It would actually be a cargo pod that fit into that that central section of the fuselage. The people would actually get climbing into this passenger compartment when it was detached from the shuttle.
+
+[01:29:58] Art Bell:  
+Right.
+
+[01:29:59] Gene Meyers:  
+And then this thing would be dropped into the cargo bay of the shuttle, and then the shuttle would be launched.
+
+[01:30:04] Art Bell:  
+Oh.
+
+[01:30:04] Gene Meyers:  
+So that way the shuttle, that particular shuttle, could be used for either carrying cargo up in that section, or you could put one of these passengers or people.
 
 [01:30:13] Art Bell:  
 All right, all the people. Now this would be a second generation shuttle. Presently, shuttles cost how much?
@@ -1424,7 +1442,13 @@ Oh, couple things. First off, why in the world did the United States get involve
 All right, it's a good question. Indeed, they're broke; they're having trouble keeping up with their end of the deal. Why did we get involved?
 
 [02:16:46] Gene Meyers:  
-The original reason that Gore had for this was about three years ago. He went to Chernomyrdin, the guy that was in charge of. He was like the prime minister of Russia. He wasn't the president, but he was the next guy down. Right. And Gore and Clinton were worried about Russia selling their rocket technology to Iran and Iraq and those countries. So they made an agreement with them that if they let the Russians come into the space station project, that Russia would agree not to sell their technologies to these you know possibly troublemaking Arab states over there, but that was never put in writing. So the space station was actually redesigned three years ago to include the Russians in it. They took as many components as they could salvage from the old design, which was called originally Freedom and then Alpha, and they redid it in the International Space Station, and you know built some of the Russian pieces into it. But it turned out that Chernomyrdin was just not able to keep his word.
+The original reason that Gore had for this was about three years ago. He went to Chernomyrdin, the guy that was in charge of. He was like the prime minister of Russia. He wasn't the president, but he was the next guy down.
+
+[02:17:01] Art Bell:  
+Right.
+
+[02:17:01] Gene Meyers:  
+And Gore and Clinton were worried about Russia selling their rocket technology to Iran and Iraq and those countries. So they made an agreement with them that if they let the Russians come into the space station project, that Russia would agree not to sell their technologies to these you know possibly troublemaking Arab states over there, but that was never put in writing. So the space station was actually redesigned three years ago to include the Russians in it. They took as many components as they could salvage from the old design, which was called originally Freedom and then Alpha, and they redid it in the International Space Station, and you know built some of the Russian pieces into it. But it turned out that Chernomyrdin was just not able to keep his word.
 
 [02:17:52] Art Bell:  
 So the bottom line answer is politics.

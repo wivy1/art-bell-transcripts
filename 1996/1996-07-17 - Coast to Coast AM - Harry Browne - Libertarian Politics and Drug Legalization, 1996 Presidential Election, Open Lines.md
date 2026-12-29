@@ -1446,16 +1446,16 @@ Oklahoma. All right. NAFTA and GATT. Well,
 As we discussed earlier, I believe that you should be free to buy whatever you want from whomever wants to sell it to you anywhere in the world. But I don't think we get that way by creating 1,300-page regulations like the NAFTA agreement or and all of the GATT agreements. I don't see any reason for the United States to be involved in any international agencies at all. I don't do not see where it furthers our interests in any way whatsoever.
 
 [02:51:00] Art Bell:  
-So you would just have open borders. In other words, you want to buy something from Japan? Fine, let the ship come in. We'll buy it.
+So you would just have open borders. In other words, you want to buy something from Japan? Fine, let the ship come in. We'll buy it. Right?
 
-[02:51:05] Harry Browne:  
+[02:51:06] Harry Browne:  
 Right.
 
-[02:51:06] Art Bell:  
-Right. All right. All right. Now
+[02:51:07] Art Bell:  
+All right. Well, the... All right. Now, now...
 
-[02:51:07] Harry Browne:  
-We Don't have to worry about foreign competition. What we have to worry about is our own government, which hamstrings American business and makes it uncompetitive. But
+[02:51:08] Harry Browne:  
+We don't have to worry about foreign competition. What we have to worry about is our own government, which hamstrings American business and makes it uncompetitive. But
 
 [02:51:15] Art Bell:  
 Harry, the question. I understand that aspect of it. It makes sense with your ideology. But what about the Japanese? In other words, the Japanese have all of these. They're not libertarians.

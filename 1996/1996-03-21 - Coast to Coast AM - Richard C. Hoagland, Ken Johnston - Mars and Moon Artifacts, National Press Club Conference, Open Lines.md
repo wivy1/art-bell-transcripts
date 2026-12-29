@@ -723,8 +723,8 @@ Oh, brother!
 [00:58:53] Richard C. Hoagland:  
 We also were building credibility. Remember we're making an extraordinary claim and I wanted to put forward people like Marvin Czarnik
 
-[00:59:00] Ken Johnston:  
-Of course
+[00:59:00] Art Bell:  
+Of course.
 
 [00:59:01] Richard C. Hoagland:  
 And and Ken and Ron Nicks. Ron Nicks was our resident geologist on the panel this morning. He has extensive background with Parsons and other major engineering firms in the oil industry. He stood up there for ten, fifteen minutes and again you know, Ken, you can testify if you would like. He basically said, "I'm looking at these pictures, and as a geologist, I cannot explain what is in these pictures. This is no moon I have ever learned about."
@@ -2756,10 +2756,10 @@ That's right.
 And I thought about
 
 [03:06:37] Art Bell:  
-So
+So somebody-
 
 [03:06:37] Caller 26:  
-Somebody we put cities of New York and all these big cities all over there. Were started to go up.
+How we put all- we put the cities of New York and all these big cities all over there. Were started to go up.
 
 [03:06:43] Art Bell:  
 I've got, I've got it, sir. I've got exactly what you're saying. Now all we need to do is take the right spot on the earth and nail a big old piece of metal into it.
@@ -2816,10 +2816,10 @@ Well, then, then my DNA looks like my hand.
 All of our DNA looks like your hand. Negative thoughts and negative emotions interfere with the production of the amino acids that make up the DNA chains.
 
 [03:09:24] Art Bell:  
-Yeah. So,
+Yeah, well, that figures.
 
 [03:09:25] Caller 27 (Elizabeth):  
-Do you know the difference between the DNA and mortals and the DNA and immortals?
+So do you know the difference between the DNA in mortals and the DNA in immortals?
 
 [03:09:32] Art Bell:  
 About the difference between smooth glass and the surface of the moon.
@@ -2978,7 +2978,7 @@ Yeah, that's I.
 And I'm anti. What I am is anti stupidity, and this whole gun ban is just plain stupid. Yeah, it is. Stupid. And and you know you're talking about a cosmetic difference, and they're arguing about it. And the only reason I didn't even bother bringing it up tonight is one, they don't have the votes. Two, this is a payoff to the NRA, and three, even if by some miracle it passed, this president is going to veto it. So it's not going to happen. I don't even know what they're fighting about.
 
 [03:18:53] Caller 29 (London):  
-Well, the funny thing is, is people are going to have them whether it's vetoed or not. Well, they're still going to be available. They're still going to enter the country whether they're made here or not. There, there, people are still going to get guns. And I think one of the things that separates this country from a lot of countries is the fact that the people have enough firepower to fight a police state. And I think you know it hasn't come to pass that that's become necessary, and you know heaven forbid it ever will. But I think that's an important factor, and I think I think you know basically if you want to if you say that that that one person shoots another and that's wrong outlaw guns if one person clubs another to death you don't outlaw clubs.
+Well, the funny thing is, is people are going to have them whether it's vetoed or not. Well, they're still going to be available. They're still going to enter the country whether they're made here or not. There, there, people are still going to get guns. And I think one of the things that separates this country from a lot of countries is the fact that the people have enough firepower to fight a police state. And I think you know it hasn't come to pass that that's become necessary, and you know heaven forbid it ever will. But I think that's an important factor, and I think I think you know basically if you want to if you say that that that one person shoots another and that's wrong outlaw guns if one person clubs another to death you don't outlaw clubs, you know?
 
 [03:19:42] Art Bell:  
 I I know I know sir thank you very much I it was not worth spending a lot of time on tonight or even very much at all simply because it baby it ain't going to happen. I'm a realist. I've been watching and listening to the argument going on in the Senate, and it's not going to happen. There's a lot of emotion and a lot of fire and a lot of hot air, And if the miracle of miracles occurred, and it passed, the president would veto that. So fast your head would spin, and Janet Reno would be right there holding part of the pen. So, I'm smarter than that. There's no point spending a lot of time on that. Now, if you get Bob Dole, and that's a different story. Still, I would only rate myself as semi-hopeful. But then we could have a talk about it. This gun ban is not going to be repealed. Stupid will stand. Stupidity will stand. No question about it. East of the Rockies, you're on the air. Hello.

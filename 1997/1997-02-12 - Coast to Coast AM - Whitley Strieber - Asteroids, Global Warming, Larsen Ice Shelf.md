@@ -676,13 +676,19 @@ Worldwide?
 Worldwide. Yeah, and then in two generations, we'd be out of the woods. You add to that thing, you know, it's little realized, but the human beings, the human species, has done a tremendous job of environmental conservation since the '70s. But that's why we don't have an oil crisis anymore, for example, because we are becoming much, much more efficient. It's- I wouldn't say that our record is all that bad.
 
 [01:11:11] Art Bell:  
-No, we actually we've done pretty well, Whitley. But take- we have-
+No, we actually we've done pretty well, Whitley. But take-
 
 [01:11:14] Whitley Strieber:  
-Yeah, yeah, but not well enough because there's just too many of them.
+We have, yeah.
+
+[01:11:15] Art Bell:  
+Yeah, but, Whitley-
+
+[01:11:16] Whitley Strieber:  
+But not well enough because there's just too many of them.
 
 [01:11:17] Art Bell:  
-Take a trip to Bangkok, for example.
+Listen. Take a trip to Bangkok, for example.
 
 [01:11:20] Whitley Strieber:  
 Mexico City is even closer.
@@ -1179,6 +1185,9 @@ I am. I am fairly optimistic. I think that we're going to experience more pressu
 [01:51:27] Art Bell:  
 All right, Whitley. Wildcard Line, you're on the air with optimistic Whitley Strieber.
 
+[01:51:32] Caller 6:  
+Hi, I-
+
 [01:51:32] Whitley Strieber:  
 Semi-optimistic.
 
@@ -1207,7 +1216,7 @@ Right?
 Are you looking at two different sets of aliens, or who are in conflict over what should be done here, or what are you looking at there? I don't know.
 
 [01:54:08] Art Bell:  
-I don't know. With respect to the word denial, here's the facts, Art. The majority of the human race will react to a known impending mega catastrophe of any kind as follows. First, there will be massive denial. Then, as the reality builds to irrefutable proportions, overwhelming mass terror and panic. Unfortunately, most of us cannot even handle moderate change in existing paradigms, much less an event of this degree of magnitude. Darrell and Rancho Mirage agree.
+I don't know. With respect to the word denial, here's the facts, Art. The majority of the human race will react to a known impending mega catastrophe of any kind as follows. First, there will be massive denial. Then, as the reality builds to irrefutable proportions, overwhelming mass terror and panic. Unfortunately, most of us cannot even handle moderate change in existing paradigms, much less an event of this degree of magnitude. Darrell in Rancho Mirage. Agree?
 
 [01:54:42] Whitley Strieber:  
 I think he's right on the money. Although the, I think that the species would go through the same process that an individual goes through when they face their impending death, when they realize they're going to die, they get some terminal disease. The first thing is denial, and that would absolutely be how it started off. The second thing is a frantic effort to avoid it, and then there comes a surrender, a time of peace. I just went through this recently with a friend. The whole process, and that time of peace is a time of absolute miracles in a person's life as it comes to its conclusion.

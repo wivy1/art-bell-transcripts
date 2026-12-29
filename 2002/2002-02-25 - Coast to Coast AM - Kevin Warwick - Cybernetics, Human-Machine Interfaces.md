@@ -565,7 +565,13 @@ Really? Really?
 Well, well, I think the... she's, she's sort of pulled along by the excitement of the whole experiment, and it depends on how mine goes. As long as everything is all right, so there's a lot of ifs and buts. Mine has to be okay and medically it's working all right, and there's no physical problems. But really, what we want to do is to send signals from nervous system to nervous system. Yeah.
 
 [00:41:16] Art Bell:  
-When you approach the surgeons about this, and you know you show them what you want to do.
+When you approach the surgeons about this, and-
+
+[00:41:21] Kevin Warwick:  
+Yep.
+
+[00:41:21] Art Bell:  
+You know, you show them what you want to do.
 
 [00:41:24] Kevin Warwick:  
 Yeah.

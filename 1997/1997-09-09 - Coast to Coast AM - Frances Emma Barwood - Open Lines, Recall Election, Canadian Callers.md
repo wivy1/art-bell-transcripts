@@ -788,7 +788,7 @@ I appreciate your call, sir.
 Thank you very much, Art.
 
 [00:56:54] Art Bell:  
-Take care. Yeah. Oh, that's right. Well, you know, we had to celebrate Canada. We had to celebrate Canada. Maybe I will open the lines just for Canada next hour. We're all over Canada now, all over Canada, and I haven't even really celebrated that fact. So I'll do that. Next hour, we'll have a Canadian hour, both on the east and west of the Rockies line and the international line. I'll close it off, and we'll have Canada only, eh? But see, now we're into the people who say that, eh? They're kind of in the west, and we're on the air now from actually. Let me tell you, from Nova Scotia to Montreal to London, and it just marches right across Canada. We're on the air all over the place up there now. That man's first idea was pretty good-a baghead nuclear video. East of the Rockies-
+Take care. Yeah. Oh, that's right. Well, you know, we ought to celebrate Canada. We ought to celebrate Canada. Maybe I will open the lines just for Canada next hour. We're all over Canada now, all over Canada, and I haven't even really celebrated that fact. So I'll do that. Next hour, we'll have a Canadian hour, both on the east and west of the Rockies line and the international line. I'll close it off, and we'll have Canada only, eh? But see, now we're into the people who say that, eh? They're kind of in the west, and we're on the air now from actually. Let me tell you, from Nova Scotia to Montreal to London, and it just marches right across Canada. We're on the air all over the place up there now. That man's first idea was pretty good-a baghead nuclear video. East of the Rockies-
 
 [00:58:07] Unknown Speaker 1 (recording):  
 Call us toll-free at 1-800-618-8255.

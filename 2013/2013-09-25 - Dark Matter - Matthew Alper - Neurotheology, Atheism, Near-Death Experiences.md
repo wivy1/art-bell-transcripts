@@ -161,13 +161,19 @@ Right. Well, even then the papers were like every day there was you know a ongoi
 Yeah, that's right. I call it head chop country.
 
 [00:23:53] Matthew Alper:  
-Yeah.
+Yeah. Yeah.
 
 [00:23:54] Art Bell:  
-Yeah. How long were you in the Philippines?
+How long were you in the Philippines?
 
 [00:23:56] Matthew Alper:  
-Like five months. Not too long. Yeah.
+Like five months. Not too long.
+
+[00:23:59] Art Bell:  
+Five months?
+
+[00:23:59] Matthew Alper:  
+Yeah.
 
 [00:24:00] Art Bell:  
 Okay, I was there for years.
@@ -1127,7 +1133,13 @@ Ian, yes.
 Ian. Thank you, Ian.
 
 [01:47:41] Art Bell:  
-Right. Okay. Now let's talk about humans evolving. Let's look another, I don't know, 1,000 years from now. I would assume we'll take another evolutionary leap of some sort. What do you expect as evolution continues to grind away?
+Right. Okay. Now let's talk about humans evolving. Let's look another-
+
+[01:47:48] Matthew Alper:  
+Mm-hmm.
+
+[01:47:49] Art Bell:  
+I don't know, 1,000 years from now. I would assume we'll take another evolutionary leap of some sort. What do you expect as evolution continues to grind away?
 
 [01:48:00] Matthew Alper:  
 Okay. Well, again, an opinion that probably isn't all that popular with the folk, but I believe.
@@ -1727,7 +1739,13 @@ Now available to 600 million more people, or you can go online to Amazon or barn
 You wouldn't happen to know the percentage of atheists in Russia, would you?
 
 [02:30:49] Matthew Alper:  
-No, I wouldn't. But it's fairly high, particularly since they just came from a communist regime that enforced atheism as the national religion.
+No, I wouldn't. But it's fairly high, particularly since they just came from a communist regime that enforced-
+
+[02:30:56] Art Bell:  
+Right.
+
+[02:30:56] Matthew Alper:  
+atheism as the national religion.
 
 [02:30:59] Art Bell:  
 Exactly. Okay. All right. Back to the phone. So wherever you can manage to get the book, get it. Barnes & Noble, whatever. You're on the air with Matthew Alper. Hello. Hello. Hello. Hello. Hello.

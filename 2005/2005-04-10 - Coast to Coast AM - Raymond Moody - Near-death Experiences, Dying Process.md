@@ -20,10 +20,7 @@ Great. Just want to ask about Ed Dames last night, if we could.
 What would you ask about him?
 
 [00:18:30] Caller 1:  
-Well, he mentioned that some of the little elements that he saw in the future could be changed.
-
-[00:18:36] Art Bell:  
-He spoke of changing small.
+Well, he mentioned that some of the little elements that he saw in the future could be changed. He spoke of changing small, uh, areas.
 
 [00:18:38] Art Bell:  
 Yes, smaller, smaller things. Maybe something, for example, at a personal level for you. I mean, if you saw you were going to get hit by a truck. You just wouldn't go there. You wouldn't get hit. Something else would happen. The larger things, out of control, he said.
@@ -460,6 +457,9 @@ Well, I think that you know, before I went to medical school, I had philosophy t
 [00:53:10] Art Bell:  
 All right, doctor.
 
+[00:53:10] Raymond Moody:  
+And that just-
+
 [00:53:12] Art Bell:  
 I'm sorry. If I can just ask one question before I forget it, and that is I've heard that it's possible to create this near-death experience, this separation from the body experience, with electrical stimulation to certain part of the brain. A certain part of the brain is that is that true?
 
@@ -695,7 +695,13 @@ Oh God!
 She was her body was cooled.
 
 [01:26:39] Art Bell:  
-Oh, I know. I know this, doctor. Listen, we're coming up to a break. Yeah, that's right. We are, but all of a sudden, like a ton of bricks, it fell on me. I know who you're talking about. I interviewed Pam.
+Oh, I know. I know this, doctor. Listen, we're coming-
+
+[01:26:43] Raymond Moody:  
+Up to a break.
+
+[01:26:44] Art Bell:  
+Yeah, that's right. We are, but all of a sudden, like a ton of bricks, it fell on me. I know who you're talking about. I interviewed Pam.
 
 [01:26:53] Raymond Moody:  
 Oh, good.
@@ -1210,7 +1216,13 @@ Yeah.
 And I was jamming to that. I was going about 45 miles an hour, and I come up to this hill, and right as I popped over the hill there, there was a four-wheel drive truck coming at me about. Ah, he's probably going about 45, 50. They said we had a head-on collision, car wreck, and only thing I remember is I remember floating above the wreck. I seen the whole accident above it, and then I remember about five minutes later. Actually, I don't remember the time, but going by, but the guy was in the other truck said I was out for about five minutes, and I woke up and when they come out to investigate the wreck, they said, well, he must impacted here, and I told them no, it was about 7 feet down. I watched it, you know, I watched it above the wreck, and they thought I was all crazy. But and then the recent one I had about two years ago, and I don't want to talk about that one. I'm still kind of tripping out about that one. You fellows have a good night.
 
 [02:25:40] Art Bell:  
-All right, you too, sir. Thank you, sir. Take care. East of the Rockies, you're on the air with Dr. Moody. Hi.
+All right, you too, sir.
+
+[02:25:40] Raymond Moody:  
+Thank you, sir.
+
+[02:25:41] Art Bell:  
+Take care. East of the Rockies, you're on the air with Dr. Moody. Hi.
 
 [02:25:46] Caller 14 (J.R.):  
 I'm sorry.

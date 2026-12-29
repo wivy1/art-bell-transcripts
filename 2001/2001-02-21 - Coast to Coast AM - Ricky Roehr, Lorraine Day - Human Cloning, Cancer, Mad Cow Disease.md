@@ -786,11 +786,11 @@ Yes, I started eating fruits, vegetables, and grains in their most natural form.
 [00:57:08] Art Bell:  
 And these are things that you had been eating previously, correct?
 
-[00:57:12] Lorraine Day:  
-Yes.
+[00:57:11] Lorraine Day:  
+Yes. Yes. Yes.
 
 [00:57:14] Art Bell:  
-Yes. You must have gone through, aside from the fact that you were very ill, you must have gone through one gigantic withdrawal all at once.
+Uh, you must have gone through, aside from the fact that you were very ill, you must have gone through one gigantic withdrawal all at once.
 
 [00:57:22] Lorraine Day:  
 No. Well, when I first did this, I wasn't really ill. I only had a small tumor at that time, and I did this. And you can say, "well, you mean the diet didn't work?" The diet was the right diet, but it's not enough by itself. You have to do other things. But I did not. I just decided I was going to do that. I decided I didn't want to die.
@@ -1024,10 +1024,10 @@ Well, nature certainly is beginning to get the best of us, isn't it?
 Well, because what we've done is we've violated all of the laws, and so that's why I said early on when you talked about cloning, everything that human beings do to improve on nature, they end up making a mess of, and so always it turns on us. When we started out with antibiotics in the '40s, everybody thought, oh, this is wonderful. What antibiotics allowed people to do was to not live healthy and not live sanely. They could live any way they wanted, and they could go get a pill to make them well. And for a while, it seemed to work. But you know now what's happened to antibiotics.
 
 [01:14:29] Art Bell:  
-Yes. Oh, yeah. Okay,
+Yes. Oh, yeah.
 
-[01:14:31] Lorraine Day:  
-And that's only in about 60 years.
+[01:14:30] Lorraine Day:  
+Okay, and that's only in about 60 years.
 
 [01:14:34] Art Bell:  
 In fact, actually, they're running out of new effective antibiotics, aren't they?
@@ -1078,13 +1078,13 @@ Okay, but the other side of the coin would be if the mammogram shows an early, v
 Well, the thing is that a breast exam by a physician has the same accuracy rate for finding a lump as a mammogram does, and it has no risk whatsoever. Isn't that better?
 
 [01:17:05] Art Bell:  
-Well, that's surprising. I didn't. That's true.
+Well, that's surprising. I, I didn't know that.
 
 [01:17:07] Lorraine Day:  
-The studies have-
+That's true. The studies have been done.
 
 [01:17:08] Art Bell:  
-Even for the smallest.
+Even, even for the smallest?
 
 [01:17:09] Lorraine Day:  
 That's correct. That's correct. Because I'll tell you this: you when you they have done studies on different radiologists diagnosing the lumps, and there's an enormous inaccuracy rate from one radiologist to another. So a breast exam by a physician is just the same. By the way, my tumor was completely missed by the best mammogram people in San Francisco. I found it myself nine months later. They missed it completely, and it was there.
@@ -1126,16 +1126,16 @@ Well, whatever it's a result of. When you look ahead and you see where it's goin
 It's going to change everything dramatically. There will be a tremendous decrease in the population. And but I can tell you this: the only people who will survive are the ones who are eating vegan, vegetarian. They will be the only ones who survive.
 
 [01:20:39] Art Bell:  
-Well, it said something about the meek inheriting.
+Well, it said something about the meek inheriting. Sorry, sorry.
 
-[01:20:41] Lorraine Day:  
-Sorry, sorry. Not weak, meek. Yeah, yeah, yeah.
+[01:20:45] Lorraine Day:  
+Not, not weak, meek. Yeah, right.
 
 [01:20:47] Art Bell:  
-That's right.
+Yeah, yeah, yeah. That's right. That's right.
 
 [01:20:48] Lorraine Day:  
-That's right. But the point is, you know, if you start changing over slowly, it's really not all that bad. You know that the greatest endurance animals and the strongest animals in the animal kingdom are vegetarians. Camels, elephants, horses-they are strong. And in fact, there are many athletes, including triathlon athletes, that are vegetarians because they have better endurance and better strength.
+But, but, but the point is, you know, if you start changing over slowly, it's really not all that bad. You know that the greatest endurance animals and the strongest animals in the animal kingdom are vegetarians. Camels, elephants, horses-they are strong. And in fact, there are many athletes, including triathlon athletes, that are vegetarians because they have better endurance and better strength.
 
 [01:21:23] Art Bell:  
 Now, see that-that's where I have a problem. For example, if do you watch, you ever watch the TV series Survivor?
@@ -1579,10 +1579,16 @@ Dr. Day. I wanted to ask you about the water. How do we get the water, you know,
 Well, first of all, tap water is very contaminated. It contains lots of bacteria and viruses. The Centers for Disease Control publishes the statistics on waterborne illness in America, and it is huge. They don't tell the public, but they do tell the doctors. So I get those statistics. Also, tap water contains chlorine, which is a poisonous gas, and it contains fluoride, which is a constituent of rat poison, and it is very damaging to the body. And you don't want to use it. It can cause death in toothpaste if a child just swallows the amount of fluoride in toothpaste that they would use to brush their teeth. They can die. That's why they're now putting warning labels on toothpaste.
 
 [01:49:57] Caller 6 (Shirley):  
-But what I'm asking you, where would, how would we get the water fresh, you know, able to drink it then? Because the tap water here is poisonous.
+But what I'm asking you, where would, how would we get the water fresh, you know, able to drink it then?
+
+[01:50:01] Lorraine Day:  
+Well-
+
+[01:50:01] Caller 6 (Shirley):  
+Because the tap water here is poisonous, I know.
 
 [01:50:04] Lorraine Day:  
-I know. Well, the first thing you can do is either you can buy bottled water, you can get distilled water or purified drinking water, and check on the way that the company purifies it, or you can get your own distiller for about $250. You can distill all your own water, or you can get a system of reverse osmosis and carbon filtration put in your home.
+Well, well, the first thing you can do is either you can buy bottled water, you can get distilled water or purified drinking water, and check on the way that the company purifies it, or you can get your own distiller for about $250. You can distill all your own water, or you can get a system of reverse osmosis and carbon filtration put in your home.
 
 [01:50:26] Caller 6 (Shirley):  
 Is that one of those little ones that that with the carbon filter that the water runs through?

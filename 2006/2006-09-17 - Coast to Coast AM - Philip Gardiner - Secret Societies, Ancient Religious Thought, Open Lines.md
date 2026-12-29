@@ -70,7 +70,7 @@ Well, not just cell phones, but all these satellite dishes and everything else a
 I, you know what? I hadn't thought about it, but it's something I guess to think about. I really don't know the answer to it, sir.
 
 [00:27:43] Caller 2 (Dave):  
-I think we got it from you because remember you know because I've listened to you for a long time, and you were saying about that time that you had your leg next to a satellite dish, and -
+I got it from you because remember you know because I've listened to you for a long time, and you were saying about that time that you had your leg next to a satellite dish, and -
 
 [00:27:52] Art Bell:  
 Oh yes.
@@ -712,13 +712,16 @@ Yeah. Well, you know that's exactly what's been told to me a hundred times. It's
 Well, then is it? How do we know then, Philip, that it is a real, meaningful experience at all, not just some chemical thing that happened in your brain?
 
 [01:18:13] Philip Gardiner:  
-Well, exactly. You know, Gopi Krishna, you've obviously heard of Gopi Krishna. He says the same thing. He says, you know, at the end of the day, we can science can say that it's a biological electromagnetic reaction within side of the head which causes these delusional aspects. Well, absolutely. But if the process occurs, it's got to have some sort of bioelectrical process. The question is, getting to a quantum state with this, getting to going and talking to quantum theorists and saying, Is this something else that can be going on here? Can we be doing something else? And what it could be, according to these quantum theorists, is that it could be quantum entanglement.
-
-[01:18:57] Philip Gardiner:  
-Okay?
+Well, exactly. You know, Gopi Krishna, you've obviously heard of Gopi Krishna. He says the same thing. He says, you know, at the end of the day, we can science can say that it's a biological electromagnetic reaction within side of the head which causes these delusional aspects. Well, absolutely. But if the process occurs, it's got to have some sort of bioelectrical process. The question is, getting to a quantum state with this, getting to going and talking to quantum theorists and saying, Is this something else that can be going on here? Can we be doing something else? And what it could be, according to these quantum theorists, is that it could be quantum entanglement. Okay?
 
 [01:18:58] Art Bell:  
-That would make sense, actually. Actually, that would make sense.
+That would make sense, actually.
+
+[01:18:59] Philip Gardiner:  
+Yeah.
+
+[01:18:59] Art Bell:  
+Actually, that would make sense.
 
 [01:19:01] Philip Gardiner:  
 Yeah, exactly, and that's the beauty of it because now we have a new explanation, and that's what's in the book is the explanation that it could possibly be here, quantum entanglement, and that's incredible because that means these theoretical other dimensions that they speak about in the quantum world. You know, especially people like James Gardner, who says that, for instance, he says that intelligence is actually programming the structure of evolution, and has done from the start, and that that structure is sending the message back like DNA into itself, so it's kind of evolving itself all the time. These are scientists that this is a peer-reviewed guy who is saying things like this. And quantum entanglement is where our particles entangle with other particles.
@@ -1150,10 +1153,10 @@ That's good. I thought I'd call in and since it's open lines and see what you th
 The walk-in experience, is that correct?
 
 [01:51:49] Caller 12:  
-The walk-in experience.
+The walk-in experience. Uh-huh.
 
 [01:51:51] Art Bell:  
-Huh. You mean okay? Well, you tell me what you think.
+You mean - okay. Well, you tell me what you think.
 
 [01:51:56] Caller 12:  
 Okay, walk-in experience is when you have a very traumatic experience in your life, and you basically have a near-death experience, and then when you come to, you're a totally different person. You know, you have a totally different life experience after from that point on.
@@ -1279,13 +1282,10 @@ Yeah, exactly.
 Okay, there are multiple triggering platforms for the Kundalini. Okay, what you're describing in your out-of-body experience sensations is the type of activation to awakening that occurs when a person does it on purpose. Okay, and yes, as the energy comes up and it flowers at the top of the seventh chakra, you become at one with everything. You become at one with the All That Is. You become at one with God. If you're a follower of Christianity, you will see Christ, and Christ does exist. If you're a follower of Buddhism, you'll see Buddha or Allah, you'll see Allah. All these religious figures do exist.
 
 [02:03:48] Art Bell:  
-Oh, okay.
+Oh, okay. They do exist.
 
-[02:03:49] Art Bell:  
-They do exist.
-
-[02:03:50] Caller 13 (Chris):  
-You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and sensations.
+[02:03:49] Caller 13 (Chris):  
+And you - you will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and sensations.
 
 [02:04:21] Art Bell:  
 Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.

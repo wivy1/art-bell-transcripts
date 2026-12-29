@@ -1616,7 +1616,19 @@ I'm going to try to be quick here so the other people can get a chance. I rememb
 That's right.
 
 [02:12:49] Caller 8:  
-And you went into how it was first postulated by a woman, and how she was laughed out and all that stuff. And then you went on to say, when they started looking into it more, they said there was a possibility, and that it went against, I guess, Newtonian laws. That's right. And so, rather than throw out the laws, they did something else, or in order to make it fit.
+And you went into how it was first postulated by a woman, and how she was laughed out and all that stuff. And then you went on to say, when they started looking into it more, they said there was a possibility,
+
+[02:13:04] Michio Kaku:  
+Mm-hmm.
+
+[02:13:04] Caller 8:  
+and that it went against, I guess, Newtonian laws or something like that.
+
+[02:13:08] Michio Kaku:  
+That's right.
+
+[02:13:09] Caller 8:  
+And so, rather than throw out the laws, they did something else, or in order to make it fit.
 
 [02:13:13] Michio Kaku:  
 Right.
