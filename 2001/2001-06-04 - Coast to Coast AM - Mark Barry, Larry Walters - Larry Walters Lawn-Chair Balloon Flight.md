@@ -58,8 +58,8 @@ And some weather balloons. A little unorthodox. I've often wondered how many wea
 [00:04:42] Mark Barry:  
 Well, we know it took 40, 35 or 40 to get him up.
 
-[00:04:47] Art Bell:  
-Really?
+[00:04:46] Art Bell:  
+Really? Really?
 
 [00:04:48] Mark Barry:  
 Yes, but that shot him up pretty quick.
@@ -294,13 +294,25 @@ All right, he did. He did a little error on his calculations, but for the most p
 All right, so okay, folks, here we go.
 
 [00:19:52] Larry Walters (recording):  
-Can you read me, anyone? Ron, the Inspiration, you read me, over. Right now, I can hear you. Okay, evidently I lost my glasses.
+Can you read me, anyone? Ron, the Inspiration, you read me, over.
+
+[00:20:03] Carol Van Deusen (recording):  
+Right now, I can hear you.
+
+[00:20:05] Larry Walters (recording):  
+Okay, evidently I lost my glasses.
 
 [00:20:10] Carol Van Deusen (recording):  
 Ron, cut him down. You gotta cut him down if you can't see. Cut him down.
 
 [00:20:14] Larry Walters (recording):  
-I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc. You copy over.
+I've got my other glasses. I can see perfectly. Don't worry.
+
+[00:20:19] Carol Van Deusen (recording):  
+Is everything okay?
+
+[00:20:20] Larry Walters (recording):  
+Everything's a-okay. Notify all the proper authorities, etc. You copy over.
 
 [00:20:29] Carol Van Deusen (recording):  
 I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
@@ -327,10 +339,16 @@ I don't want you to get over the fog. And if you're heading towards the ocean, a
 I'll land. Don't worry.
 
 [00:21:10] Carol Van Deusen (recording):  
-You're going to land. Let us know so we can come pick you up. We'll hurry you exactly where you are. We'll be over. Larry? He's talking. Yeah.
+You're going to land. Let us know so we can come pick you up. We'll hurry you exactly where you are.
+
+[00:21:18] Larry Walters (recording):  
+Will do, over.
+
+[00:21:24] Carol Van Deusen (recording):  
+Larry? He's talking.
 
 [00:21:27] Larry Walters (recording):  
-I'm okay. Everything's fine.
+Yeah, I'm okay. Everything's fine.
 
 [00:21:28] Carol Van Deusen (recording):  
 Can you see yet? Are you in clear skies?
@@ -393,19 +411,25 @@ Yes. He said if he gets to a safe terrain, he will, but now he's come down in fr
 Yes, I can read you, over.
 
 [00:23:13] Carol Van Deusen (recording):  
-You have to can keep talking. I mean, just constantly talk for me when we stop, okay? Larry, what's under you right now?
+You have to, you have to keep talking. I mean, just constantly talk for me when we stop, okay?
+
+[00:23:21] Ground crew member (recording):  
+Larry, what's under you right now?
 
 [00:23:24] Larry Walters (recording):  
 Okay, I can. I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current, over.
 
-[00:23:42] Carol Van Deusen (recording):  
-Okay. As soon as you get over some level terrain, come on and start descending. Larry, what direction are you headed right now?
+[00:23:42] Ground crew member (recording):  
+Okay. As soon as you get over some level terrain, come on and start descending.
 
-[00:23:53] Larry Walters (recording):  
-Around the airport right now. I am headed I'm headed, uh, north, north, slightly east.
+[00:23:51] Carol Van Deusen (recording):  
+Larry, what direction are you headed right now, around the airport right now?
+
+[00:23:57] Larry Walters (recording):  
+I am headed, uh, north, north, slightly east.
 
 [00:24:05] Carol Van Deusen (recording):  
-We can see your balloons, but not you. You're over, you're like north of our house right now. Can you try to find some kind of? You see anything below yours? It all falls.
+We can see your balloons, but not you. You're over, you're like north of our house right now. Can you try to find some kind of? Do you see anything below you or is it all fog?
 
 [00:24:15] Larry Walters (recording):  
 Negative. I'm over residential areas. Over.
@@ -423,13 +447,13 @@ It's moving. You're just in one spot. You're right. You're over us. We can see y
 Has the airport been notified, over?
 
 [00:24:57] Carol Van Deusen (recording):  
-No, they told us, but they need a lot of questions. Just keep telling us your directions when you move and exactly your operator every time you change. Roll through, over. Your alternative, every time you change.
+No, they told us, but they need a lot of questions. Okay, just keep, um, telling us your directions when you move and exactly your altimeter every time you change.
 
 [00:25:07] Larry Walters (recording):  
 Will do, over.
 
 [00:25:08] Carol Van Deusen (recording):  
-We can see you now. We see you right over north of us. We can see the whole craft. You are. You look like you're moving south towards yeah, towards San Pedro. So.
+We can see you now. We see you right over north of us. We can see the whole craft. You are. You look like you're moving south towards - down towards San Pedro. So.
 
 [00:25:18] Larry Walters (recording):  
 So what it comes down to is, be very hazardous. Even if I wanted There are houses, there are open fields, over.
