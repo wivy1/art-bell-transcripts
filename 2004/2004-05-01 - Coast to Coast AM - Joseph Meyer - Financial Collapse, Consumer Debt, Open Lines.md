@@ -1184,10 +1184,10 @@ So these credit card companies are, quite frankly, are making more money than ev
 I do.
 
 [01:32:55] Joseph Meyer:  
-Well,
+Well, you would know.
 
 [01:32:55] Art Bell:  
-You don't know. All right. Having said all that, and I agree with you, it is that bad. What could be done to change it? Isn't it like a force of nature almost, Joseph? In other words, money is going to seek money, and companies are going to go where they can make their widget to survive. It's just a, it's like a law of nature.
+All right. Having said all that, and I agree with you, it is that bad. What could be done to change it? Isn't it like a force of nature almost, Joseph? In other words, money is going to seek money, and companies are going to go where they can make their widget to survive. It's just a, it's like a law of nature.
 
 [01:33:20] Joseph Meyer:  
 Well, what angers me, quite frankly, Art, is they have a right to manufacture their widget anywhere that they can certainly go ahead and manufacture it profitably.
@@ -1919,10 +1919,16 @@ Joseph?
 Well, I think the information we're getting is certainly not accurate, and I think a lot of people like yourself who've been around a long time and have used technical and fundamental analysis and models are taking a look at the statistics that we're being given, and when you put them into the model, it doesn't add up.
 
 [02:28:56] Caller 13:  
-Add on.
+Dead on.
 
 [02:28:57] Art Bell:  
-Okay, so again, simplifying it. Thank you, caller. The numbers are cooked. Is that the case, Joseph?
+Okay, so
+
+[02:28:58] Caller 13:  
+Thank you.
+
+[02:28:58] Art Bell:  
+Again, simplifying it. Thank you, caller. The numbers are cooked. Is that the case, Joseph?
 
 [02:29:06] Joseph Meyer:  
 Well, I wouldn't go as far as to say they're cooked, but I have to question the validity of some of these statistics we're getting. I think one of the most important statistics, and I think you'll agree with me, are these unemployment numbers.

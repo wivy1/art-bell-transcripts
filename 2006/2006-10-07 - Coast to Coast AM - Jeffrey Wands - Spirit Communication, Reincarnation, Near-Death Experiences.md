@@ -1690,13 +1690,13 @@ Yes, my question for Jeff is: I'm a 47-year-old male, and I suffer from manic de
 Well, I mean, I would say to you, just based on my experiences from that point. I mean, it would be repeating again. I mean, it sounds that I really feel for you that you'd be going through all these things, but in that aspect, if you've moved towards turning your life around and you've moved towards, you know, working through that, you've already been through hell and back.
 
 [02:28:29] Art Bell:  
-Yeah, I certainly sympathize with that person very much. So, wild card line, you're on the air with Jeffrey Wands.
+Yeah, I certainly sympathize with that person very much. So, wild card line, you're on the air with Jeffrey Wands. Hello.
 
-[02:28:37] Caller 21 (Judy):  
-Hello. Am I talking?
+[02:28:38] Caller 21 (Judy):  
+Am I talking?
 
 [02:28:40] Art Bell:  
-You're talking.
+You're talking, yes.
 
 [02:28:41] Caller 21 (Judy):  
 Oh yes. Hi, hi, Art.
@@ -1705,7 +1705,13 @@ Oh yes. Hi, hi, Art.
 Yes.
 
 [02:28:44] Caller 21 (Judy):  
-This is Judy from Madison Heights, Michigan, and I have a question for Jeff. How to deal with an out-of-body experience? I've had - it was a three-way, meaning I was watching myself watch myself die, and after that, I have been able to see through mirrors like three way, like around. It's - and I thought maybe everyone could, so I thought everyone's lying to me. And on the floor, I see also there's images of lions and it's just not my imagination because when I go to my friend's house, they see lions, they see images of, and they don't want to speak with me or come around me because these things happen. My paintings, things change. Every - it's not normal. I don't know what to do with. I can go on and on with a book about what's going on with me, but I just don't know how to deal with these voices and that - the - that come over my telephone when I'm recording something, you know. And they'll go, "Oh God, not again!" Because they say in these voices, "Don't smoke, don't drink, read the Bible." So, just the other day, I mean, I'll give them to - I'll give it to my friend, and my friend will say, "I don't want to hear it no more, Judy. Don't bring the ghosts here." Because when I come to their house, things happen: doors slam, lights go out, and they're afraid. I'm not.
+This is Judy from Madison Heights, Michigan.
+
+[02:28:47] Art Bell:  
+Hi.
+
+[02:28:47] Caller 21 (Judy):  
+And I have a question for Jeff. How to deal with an out-of-body experience? I've had - it was a three-way, meaning I was watching myself watch myself die, and after that, I have been able to see through mirrors like three way, like around. It's - and I thought maybe everyone could, so I thought everyone's lying to me. And on the floor, I see also there's images of lions and it's just not my imagination because when I go to my friend's house, they see lions, they see images of, and they don't want to speak with me or come around me because these things happen. My paintings, things change. Every - it's not normal. I don't know what to do with. I can go on and on with a book about what's going on with me, but I just don't know how to deal with these voices and that - the - that come over my telephone when I'm recording something, you know. And they'll go, "Oh God, not again!" Because they say in these voices, "Don't smoke, don't drink, read the Bible." So, just the other day, I mean, I'll give them to - I'll give it to my friend, and my friend will say, "I don't want to hear it no more, Judy. Don't bring the ghosts here." Because when I come to their house, things happen: doors slam, lights go out, and they're afraid. I'm not.
 
 [02:30:10] Art Bell:  
 In other words, you live in a completely psychic kind of happening world. Jeffrey, I wonder how many people are in our mental institutions across America who hear voices, who are experiencing psychic phenomena, and have been diagnosed as mentally ill as a result of that, and are not necessarily so.

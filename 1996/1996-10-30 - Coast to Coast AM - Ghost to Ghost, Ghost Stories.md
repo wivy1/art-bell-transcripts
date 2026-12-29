@@ -1621,10 +1621,10 @@ Yeah, you bet.
 And I woke up. I thought, okay, wow, what a nightmare. I looked towards the stairs that led upstairs, and right by the foot of the stairs was the rubber mask, laying there.
 
 [01:21:58] Art Bell:  
-Oh my! Where? There.
+Oh my! Where, where-
 
 [01:22:00] Caller 17 (Paul):  
-That's when I got scared.
+It was there. That's when I got scared.
 
 [01:22:01] Art Bell:  
 Where had it been?
@@ -3061,7 +3061,13 @@ That's not- none of that is good.
 Do you stay down there and get the Coke, or do you go back upstairs and face it? The strange thing about this ghost, it was connected to one of the DJs that worked there. Before it ever appeared at the station, it was at his house, and I guess it was a pretty things that happened to me at the station weren't violent. Things that happened previously to other DJs that were pretty violent, things being thrown at them.
 
 [02:29:59] Art Bell:  
-Well, that can happen. Yeah. In other words, it can be transferred. Usually, because it occupies a person, and that person brings it to a new place.
+Well, that can happen.
+
+[02:30:01] Caller 32 (Grant):  
+Yeah.
+
+[02:30:01] Art Bell:  
+In other words, it can be transferred. Usually, because it occupies a person, and that person brings it to a new place.
 
 [02:30:09] Caller 32 (Grant):  
 Yeah, that's what happened with this. His wife left his house with his kids. Said it got it had gotten that bad. Told them to have a priest come in there and bless the house or move or whatever. But she wasn't coming back till something was done. Had a priest come in and bless the house. The minute they did that, stopped there. Everything started up out at the radio station where he worked.

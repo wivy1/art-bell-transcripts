@@ -359,7 +359,7 @@ Hi, Art.
 It's been a while.
 
 [00:46:42] Sylvia Browne:  
-Yes, it has. It's always good to be with you,
+Yes, it has. It's always good to be with you, though, Art.
 
 [00:46:45] Art Bell:  
 And it's always good to have you, Sylvia. You believe that then that this is carried genetically through families?
@@ -530,10 +530,10 @@ Then why would somebody who wouldn't attribute it to God, somebody who is perhap
 I don't think they do though. You know, I've been in this biz. I'll be 65 in October. I've been practicing. I mean, literally, as we call a card-carrying psychic for 48 years. I have never seen anyone that good that didn't believe in God. I mean, they might have a short stint, but what worries me is when I see these people and they don't attribute it to being a vehicle for God. And I'm not being humble. I think we're all tubes by which energy comes through and God's energy. I just don't think they have it then.
 
 [00:54:12] Art Bell:  
-Huh? So you think that most proclaimed atheists or no,
+Huh? So you think that most proclaimed atheists or-
 
 [00:54:19] Sylvia Browne:  
-I don't think they could have it. Or if they did have it,
+No, I don't think they could have it. Or if they did have it,
 
 [00:54:22] Art Bell:  
 Oh, that's interesting.
@@ -841,8 +841,11 @@ Well, then is all knowledge, Sylvia…
 [01:12:18] Sylvia Browne:  
 In the Akashic Records.
 
-[01:12:21] Sylvia Browne:  
-It is everything that man does. Everything that man does is accessible, because God already knows what man and woman is going to do. It's just our learning process that feeds data back. We're the experiencing part of God, that is not only learning, let's say our lessons, but I think we're feeding back the information for a God that is intellectual. And let's say, for lack of a better way to put it, we're the emotional side of God, experiencing for God. You see, everything is in duplications, in duality. We know we have a left and right brain. Let's say hypothetically God is left brain, we're right brain. So we're the emotional side of God, feeding data back.
+[01:12:21] Art Bell:  
+It is.
+
+[01:12:23] Sylvia Browne:  
+Everything that man does. Everything that man does is accessible, because God already knows what man and woman is going to do. It's just our learning process that feeds data back. We're the experiencing part of God, that is not only learning, let's say our lessons, but I think we're feeding back the information for a God that is intellectual. And let's say, for lack of a better way to put it, we're the emotional side of God, experiencing for God. You see, everything is in duplications, in duality. We know we have a left and right brain. Let's say hypothetically God is left brain, we're right brain. So we're the emotional side of God, feeding data back.
 
 [01:13:14] Art Bell:  
 Why did you decide to do with your talent what you have done? I mean, you're all over the media. I see you even on pay per view. Gee, you're everywhere now. What made you take the career path you have taken?
@@ -1192,7 +1195,7 @@ Now, what's interesting, if you've ever heard anybody talk about ghosts, they've
 Oh, what a good point! Others, theoretical physicists, really brilliant minds, have described other dimensions, which is another way of saying another vibratory level. You said vibration, right? So
 
 [01:40:25] Sylvia Browne:  
-Absolutely, vibration that goes. My spirit guide says that you, us, me, us. She said you're at a very, very dense, thick fog-like, you know, density. We go at a much lighter vibrational, and you know, and it really threw me for a loop as a young girl in Kansas City, Missouri. When she said, you know, we're just as real as you are, and I thought, now, you know, that sounds crazy because, I mean, you feel your skin, you know, you're here. She said, no, no, you're very, very, you know. In fact, she actually said you're ghosts in our world, which I
+Absolutely, vibration that goes. My spirit guide says that you, us, me, us. She said you're at a very, very dense, thick fog-like, you know, density. We go at a much lighter vibrational, and you know, and it really threw me for a loop as a young girl in Kansas City, Missouri. When she said, you know, we're just as real as you are, and I thought, now, you know, that sounds crazy because, I mean, you feel your skin, you know, you're here. She said, no, no, you're very, very, you know. In fact, she actually said you're ghosts in our world, which I thought-
 
 [01:41:11] Art Bell:  
 You're ghosts in our world.
@@ -1264,13 +1267,13 @@ Yeah, not that. Yes, I have, but not that often. And I also believe that a psych
 But isn't that very close to what you were talking about earlier when you go over the line and begin to play God?
 
 [01:45:44] Sylvia Browne:  
-No, because I think I was written into your chart. See, like I said, whether
+No, because I think I was written into your chart. See, like I said, whether I was-
 
 [01:45:49] Art Bell:  
 So you were supposed to be there at that time.
 
 [01:45:51] Sylvia Browne:  
-Absolutely, whether I was like I said, Sophie Glutz or Bill Smith,
+Absolutely, whether I was like I said, Sophie Glutz or Bill Smith or-
 
 [01:45:54] Art Bell:  
 Which means he was not. It was not his card that came up at all, really.
@@ -1447,7 +1450,13 @@ You know what, Sylvia? I've had after the flight of eight hundred that blew up. 
 Right,
 
 [02:01:47] Art Bell:  
-I just counted up to you know stupid background noise and nerves and ignored it. So I wonder how you'd know how you'd discern.
+I just counted up to, you know-
+
+[02:01:51] Sylvia Browne:  
+Nerves.
+
+[02:01:51] Art Bell:  
+Stupid background noise and nerves and ignored it. So I wonder how you'd know how you'd discern.
 
 [02:01:57] Sylvia Browne:  
 I don't know. It's a different feeling. It's almost a I don't know what it is. It's called like a silent alarm. I know the difference between anxieties that I might be having to that sort of dead calm,
@@ -1890,7 +1899,7 @@ Now, this was just like just the energy in the air. It was like voices so clearl
 So you both heard this.
 
 [02:27:34] Caller 2:  
-That there is no good or evil. That there is only this moment, and good and evil is a way to keep us fighting ourselves. And while we fight ourselves, they're going to sell us mindless, spineless consumerism. And that was what we heard clear as day. And that
+That there is no good or evil. That there is only this moment, and good and evil is a way to keep us fighting ourselves. And while we fight ourselves, they're going to sell us mindless, spineless consumerism. And that was what we heard clear as day. And that, you know-
 
 [02:27:47] Art Bell:  
 Yeah, you know that sounds like an anti-capitalist message.

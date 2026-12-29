@@ -2056,7 +2056,13 @@ I mean, you sound like a guy who's you know lost some serious bets.
 Well, no, no, no. I'm not a betting man because I don't want to jinx my own team by betting.
 
 [02:16:19] Art Bell:  
-I see. Okay, this will help. What is your team?
+I see. Okay.
+
+[02:16:21] Caller 47:  
+I actually-
+
+[02:16:21] Art Bell:  
+What- This will help. What is your team?
 
 [02:16:24] Caller 47:  
 The Raiders.

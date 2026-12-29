@@ -769,11 +769,8 @@ Some of it, yes. Some of it, no.
 [00:47:34] Art Bell:  
 So could we start with the classified stuff?
 
-[00:47:36] Charles R. Smith:  
-Look.
-
-[00:47:42] Art Bell:  
-So we'll go down this road instead. China, China, the nation. We're going to talk about China a little bit because you know there's this picture of what the Bigelow Aerospace people are doing on the front of Coast to Coast AM, and it's suggesting here that you fear or have concerns that China may use what Bigelow's developed for military purposes.
+[00:47:41] Art Bell:  
+Look, so we'll go down this road instead. China, China, the nation. We're going to talk about China a little bit because you know there's this picture of what the Bigelow Aerospace people are doing on the front of Coast to Coast AM, and it's suggesting here that you fear or have concerns that China may use what Bigelow's developed for military purposes.
 
 [00:48:11] Charles R. Smith:  
 Well, you know the. I think the real point of the article that I wrote on this was that the personnel that the Bigelow officials were talking to from a company called Great Wall Industries has been previously sanctioned for passing ballistic missile technology. Great Wall Industries is a division of China Army Inc. To be frank, it is owned and operated completely by the Chinese military. In fact, that was one of those little pictures that we have up on the web page. Was a DIA document that I obtained by the Freedom of Information Act. It was pretty badly tore up, so I recreated it in a GIF format, which essentially is a chart showing the direct connections between companies and the Central Communist Party Committee, as well as the CMC, which is the Central Military Command. And Great Wall Industries is very well known as a provider of space military assets, space-based equipment, rocket systems, ballistic missile systems. They are a prime contractor in their.
@@ -1151,10 +1148,10 @@ Right. I'm not saying they couldn't do it. I'm just saying they would pretty muc
 They would be confronting us directly. Yes.
 
 [01:31:21] Art Bell:  
-Well, it's a total act of war. Period.
+Well, it's a total act of war. Period. And-
 
 [01:31:25] Charles R. Smith:  
-And right now, here's one of the scenarios that we feared the Chinese currently have 550, 600 short-range and intermediate-range ballistic missiles, basically located in the Fujian province, pointed at Taiwan and Okinawa, Japan, etc.
+Right. Now, here's one of the scenarios that we feared. The Chinese currently have 550, 600 short-range and intermediate-range ballistic missiles, basically located in the Fujian province, pointed at Taiwan and Okinawa, Japan, etc.
 
 [01:31:43] Art Bell:  
 Sure.
@@ -1541,7 +1538,13 @@ Right.
 The- I'm very familiar with Unrestricted Warfare. In fact, I helped translate some of it. The point is of that book is that they are already at war with us. They are using economic and political means to weaken us. They will use terrorist incidents, proxy war by supporting independent movements such as Al Qaeda, and that was actually mentioned in the book, noting the 1993 attack, and mentioned Al Qaeda and the Taliban in particular. Proxies such as Pakistan and North Korea to pin us down, to cause us to disperse our forces. The economic war, such as pegging their currency at well below the actual rate to make their exports better, weaken our economy and our resolve. So I'd actually suggest the caller look at a report by the U.S.-China Commission, where they also mention Assassin's Mace, which is essentially a new physical doctrine for the PLA to use asymmetrical warfare systems, attacks behind the line, assassinations, advanced technology such as designer biological weapons, weapons designed specifically to disable our space-based weapons and navigation and reconnaissance. It's you know the obvious point of warfare is never go force on force, which is something that we've been talking about tonight. It's a losing proposition. You always put force on weakness, and they feel that by pressing at our weak points, that they may very well be able to win a conflict with the United States.
 
 [02:16:27] Art Bell:  
-Okay, wildcard line. You're on the air with Charles Smith. Hello, hello, hi.
+Okay, wildcard line. You're on the air with Charles Smith. Hello.
+
+[02:16:32] Caller 13:  
+Hello?
+
+[02:16:32] Art Bell:  
+Hi.
 
 [02:16:33] Caller 13:  
 Yes, I had read a while ago that there were actually border raiders, criminals, not politicos, going from North Korea into some Chinese villages on the Chinese-North Korean border, and apparently even the Chinese are starting to have problems with the North Koreans. My question is, if the North Koreans were to kick up and were to nuke anything in the West, how would the Chinese react to us taking a force intervention? Would they take matters in their own hands and use it as an excuse to roll down to the 38th parallel?

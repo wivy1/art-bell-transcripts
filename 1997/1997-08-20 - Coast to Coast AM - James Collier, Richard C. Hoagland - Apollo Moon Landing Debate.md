@@ -2624,10 +2624,10 @@ And I have photographs of him in the simulations,
 Simulations, yeah.
 
 [02:44:42] Richard C. Hoagland:  
-In a spacesuit, in a pressure suit.
+In a spacesuit, in a pressure suit. All right?
 
-[02:44:45] James Collier:  
-All right. The LM never flew on Earth. Never. What they have to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die,
+[02:44:46] James Collier:  
+The LM never flew on Earth. Never. What they have to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die,
 
 [02:44:59] Richard C. Hoagland:  
 Wait, you're changing subjects.

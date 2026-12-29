@@ -218,7 +218,13 @@ They're all missing.
 Missing,
 
 [00:16:33] Christopher Ruddy:  
-Even the ones they took. Missing. The new reusable cartridge.
+Even the ones they took.
+
+[00:16:35] Art Bell:  
+Missing.
+
+[00:16:35] Christopher Ruddy:  
+The new reusable cartridge.
 
 [00:16:36] Art Bell:  
 Ah, you're saying in a high profile this, even the new X-rays are missing. In this kind of high-profile case, how can that be?
@@ -2267,10 +2273,22 @@ No, that is not it, actually.
 But anyway, about the Phoenix Lights, you know, I think that's like the greatest UFO mystery of all time, modern time.
 
 [02:34:52] Art Bell:  
-Yeah, I think you're correct, Vince. Of modern time, I would say that is the greatest mystery.
+Yeah, I think you're correct, Vince. Of modern time, I would say that is the greatest mystery to date.
 
 [02:35:00] Caller 6 (Vince):  
-It's really a strange one. You want me to let you know what I heard? They said it's the shortwave broadcast. They said it's a military operation called Project Blue Smoke. How do they know? I guess some sources in the military are speaking on this, and they say it's got something to do with FEMA, the Federal Emergency Management. And no, it kind of plays into some of the, you know, if you think about it.
+It's really a strange one. You want me to let you know what I heard?
+
+[02:35:06] Art Bell:  
+Sure.
+
+[02:35:06] Caller 6 (Vince):  
+They said it's the shortwave broadcast. They said it's a military operation called Project Blue Smoke.
+
+[02:35:14] Art Bell:  
+How do they know?
+
+[02:35:15] Caller 6 (Vince):  
+I guess some sources in the military are speaking on this, and they say it's got something to do with FEMA, the Federal Emergency Management. And no, it kind of plays into some of the, you know, if you think about it.
 
 [02:35:29] Art Bell:  
 Well, I'm thinking about it, and it doesn't.
@@ -2339,7 +2357,7 @@ Hi there.
 Hi, I have a question or comment about Neil's theory, and I also had a question for you regarding Father Malachi Martin.
 
 [02:39:03] Art Bell:  
-Hi.
+All right.
 
 [02:39:04] Caller 8 (Janina):  
 I want to sort of extend what people were saying about thinking that these psychic abilities really still can be used for evil. And by the way, I'm, you know, I'm not any kind of right-wing person. But anyway, what about those people who purport to practice black magic in the context of the victim, as it were, not being aware that anything is being done, so that the power of suggestion isn't coming into play there?
@@ -2426,13 +2444,19 @@ MDMA, ecstasy. If you remember back in the early '80s.
 I recall now, yes.
 
 [02:44:07] Caller 10 (Ken):  
-Yes, the street term.
+Yes.
 
-[02:44:08] Art Bell:  
-What? What? But you know what? I never really quite understood what it was.
+[02:44:07] Art Bell:  
+Ecstasy, the street term. What? What? But you know what? I never really quite understood what it was.
 
 [02:44:13] Caller 10 (Ken):  
-You can't explain it. Of course, you cannot explain the feeling when he was talking or your guest was talking earlier tonight about the drive to do things for the whole group instead of just for yourself.
+You can't explain it.
+
+[02:44:15] Art Bell:  
+Of course.
+
+[02:44:15] Caller 10 (Ken):  
+You cannot explain the feeling when he was talking or your guest was talking earlier tonight about the drive to do things for the whole group instead of just for yourself.
 
 [02:44:30] Art Bell:  
 Yes.
@@ -2479,14 +2503,32 @@ Hello, Art. This is Tom in Rock Island.
 [02:47:49] Art Bell:  
 Yes, sir.
 
-[02:47:49] Caller 12 (Tom):  
-Illinois, right up the Illinois Sea, right. I've asked you a few times about psychic healing.
+[02:47:50] Caller 12 (Tom):  
+Illinois.
+
+[02:47:51] Art Bell:  
+Right.
+
+[02:47:51] Caller 12 (Tom):  
+WOC.
+
+[02:47:52] Art Bell:  
+Right.
+
+[02:47:53] Caller 12 (Tom):  
+I've faxed you a few times about psychic healing.
 
 [02:47:57] Art Bell:  
 Yes.
 
 [02:47:58] Caller 12 (Tom):  
-And I don't know if you had seen them or not. I'm sure I did. Okay, but what I want to do is just give a couple examples that people can test themselves on. And one of them, I'd like to give an analogy here that we've all experienced when we were children and stuff in school, is where we felt someone was staring at us. We turned around and we found that they were. Okay, and this is the concentration of energy.
+And I don't know if you had seen them or not.
+
+[02:48:01] Art Bell:  
+I'm sure I did.
+
+[02:48:02] Caller 12 (Tom):  
+Okay, but what I want to do is just give a couple examples that people can test themselves on. And one of them, I'd like to give an analogy here that we've all experienced when we were children and stuff in school, is where we felt someone was staring at us. We turned around and we found that they were. Okay, and this is the concentration of energy.
 
 [02:48:27] Art Bell:  
 That's a good point.
@@ -2774,10 +2816,16 @@ Pick a topic. Cover up. Why have they not wanted us to find this out because the
 That's a theory. That's not scientific evidence.
 
 [02:59:20] Caller 16:  
-Talking about a bunch of gold diggers, like you mentioned to your friend the other day, who was talking about the Sumerians. And that's all true.
+Talking about a bunch of gold diggers, like you mentioned to your friend the other day, who was talking about the Sumerians and-
+
+[02:59:29] Art Bell:  
+Yes.
+
+[02:59:29] Caller 16:  
+That's all true.
 
 [02:59:30] Art Bell:  
-Yes.
+Oh yes.
 
 [02:59:30] Caller 16:  
 That's absolutely true. In lock.

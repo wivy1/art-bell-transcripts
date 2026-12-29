@@ -215,7 +215,13 @@ Yeah, I keep trying to give people the measure of the magnitude of this story, s
 Yeah, he didn't.
 
 [00:26:50] Art Bell:  
-Yeah, he didn't. Yeah. Well, so then, if that's not the environment affecting us real quick, I know is a dirty word. Dirty word.
+Yeah, he didn't. Yeah. Well, so then, if that's not the environment affecting us real quick, I know is a-
+
+[00:26:59] Whitley Strieber:  
+Well, you know, we have-
+
+[00:27:01] Art Bell:  
+Dirty word. Dirty word.
 
 [00:27:03] Whitley Strieber:  
 There's a real failure of leadership worldwide, and it's not just one president. It's all presidents for more or less a whole quarter of a century, as well as most European leaders. Because there's been we have the Kyoto protocols, but it's based around an idea which is very dubious of planting large numbers of trees. The problem being that it's been discovered that saplings are actually emitters of carbon dioxide. So if you plant too many trees at once, you're going to make things a whole lot worse. Ironically, a couple of years ago, the Prime Minister of Canada came out with what I was referring to earlier in the program-a simple, straightforward way of reducing CO2 emissions. Now we know this is all part of a large natural cycle that's going to happen anyway, but we can slow it down. And as we slow it down, we can maybe learn more about how to handle it.
@@ -856,16 +862,13 @@ And they, you know, they and the thing about India and Pakistan specifically is 
 I'm not happy with it, Sean. I've called for technical support recently and getting somebody that you cannot converse with straight on, where the two of you are struggling to understand each other. And there are cases like that, Sean. That they all don't speak perfect English by a long shot. Believe me, it's extremely frustrating when you sort of half know what you're trying to ask. You've got some technical problem that's driving you nuts, and a guy on the other end doesn't speak English that well. It's just impossible.
 
 [01:23:25] Sean David Morton:  
-I think these are the people that are picking the football teams for the BCS.
+I think these are the people that are picking the football teams for the BCS, I think, aren't they?
 
-[01:23:29] Art Bell:  
-I think,
-
-[01:23:29] Sean David Morton:  
-Aren't they the ones that made LSU the national champion?
+[01:23:30] Sean David Morton:  
+Aren't they the ones that made LSU the national champion? I don't know.
 
 [01:23:32] Art Bell:  
-I don't know. It is going to create this need for everybody to get retrained because, like it or not, and the answer is pretty much not for most. Our economy, the very basis of the structure, is all changing.
+It is going to create this need for everybody to get retrained because, like it or not, and the answer is pretty much not for most. Our economy, the very basis of the structure, is all changing.
 
 [01:23:46] Sean David Morton:  
 Well, we're being foreclosed on, in essence, and all of our heavy industry, because of that foreclosure, if you will, is being shipped overseas. By the way, the only company that is not doing that is Apple Computer. Once again, I'm an Apple fan, though, and have been from the beginning. But Apple is not doing that, and but Dell tech support is every single one of the other major computer companies.
@@ -1368,10 +1371,10 @@ Also, so that people understand who Zahi is, tell them who he is.
 Doctor Zahi Hawass is the he was used to be the director of the Giza Plateau. He started out originally as a guard there, actually for years and years.
 
 [02:16:07] Art Bell:  
-And then now director.
+And then became director.
 
-[02:16:08] Sean David Morton:  
-He is now the director of the Supreme Council of Antiquities, which is an executive position appointed by President Mubarak in Egypt. So he is now the supreme director of all the antiquities and all of the ancient sites in all of Egypt. So he's the big guy, the grand poobah. We also met with John Anthony West while I was there as well. We interviewed him, and John Anthony West is putting together a an expedition to do a sounding and what he believes will be a final time coding or dating, not only on the Sphinx itself, which of course Anthony West believes is 12,500 years old or so, but also a sounding around the Giza Plateau that will show them what's beneath the Sphinx itself. So, outside of that, hopefully, Prophecy of the Pyramids, which is the documentary I wrote and hosted, will hopefully be on well some TV station coming up this fall.
+[02:16:07] Sean David Morton:  
+He is now- He is now the director of the Supreme Council of Antiquities, which is an executive position appointed by President Mubarak in Egypt. So he is now the supreme director of all the antiquities and all of the ancient sites in all of Egypt. So he's the big guy, the grand poobah. We also met with John Anthony West while I was there as well. We interviewed him, and John Anthony West is putting together a an expedition to do a sounding and what he believes will be a final time coding or dating, not only on the Sphinx itself, which of course Anthony West believes is 12,500 years old or so, but also a sounding around the Giza Plateau that will show them what's beneath the Sphinx itself. So, outside of that, hopefully, Prophecy of the Pyramids, which is the documentary I wrote and hosted, will hopefully be on well some TV station coming up this fall.
 
 [02:17:02] Art Bell:  
 What can you imagine that Zahi has discovered that would so change what he believes?
@@ -1497,7 +1500,7 @@ What about the people who say you can find anything in the Bible? I mean, I've b
 Well, you're in there. George Noory's in there. It's once again.
 
 [02:28:13] Art Bell:  
-That's what I mean.
+Yeah, see, that's what I mean.
 
 [02:28:14] Sean David Morton:  
 The attitude being that if you're written in the Book of Life, you know, you're somewhere in the code, and for hundreds of years, rabbis from every country have claimed have actually proved the veracity of the code by finding great rabbis and great spiritual men, and finding them within the code. It's a mystery. It is really honestly a mystery. And for some of the greatest mathematical minds on the planet right now, working with this code and working with the supercomputers that they're doing it, and having intelligence communities now meeting with Drosnin and Rips and
@@ -1542,10 +1545,16 @@ Really,
 Kerry has the backing of virtually every single one of the pharmaceutical companies. I believe it's going to be Kerry. I don't think I. I also don't think the Democrats have really any intention of winning this election.
 
 [02:32:42] Art Bell:  
-Opinion, opinion, or prediction.
+Opinion, opinion, or prediction?
 
 [02:32:44] Sean David Morton:  
-This is my. This is my opinion. My opinion is it doesn't matter. Bush is going to crush whoever they put up against them. You know, we look at. I try to look at results and outcomes, and so there you go. I mean, it's it doesn't matter. I will say Kerry because I think Kerry probably has the least likelihood of actually winning against Bush.
+Opinion. This is my. This is my opinion. My opinion is it doesn't matter. Bush is going to crush whoever they put up against him.
+
+[02:32:49] Art Bell:  
+Well, yeah.
+
+[02:32:51] Sean David Morton:  
+You know, we look at. I try to look at results and outcomes, and so there you go. I mean, it's it doesn't matter. I will say Kerry because I think Kerry probably has the least likelihood of actually winning against Bush.
 
 [02:33:06] Art Bell:  
 And funny, the Democrats are saying he has the best chance, and that's why they're easily in the pack. Anyway,

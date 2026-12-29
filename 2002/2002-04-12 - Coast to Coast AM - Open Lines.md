@@ -1000,11 +1000,11 @@ So they started kind of at first, it's just like they were chatting with each ot
 [00:54:26] Art Bell:  
 What really?
 
-[00:54:27] Caller 9 (Chuck):  
-The cat. What's that? And nothing. I said, "What, really?"
+[00:54:26] Caller 9 (Chuck):  
+So the cat- What's that?
 
-[00:54:31] Art Bell:  
-I'm picturing this one cat started a fight among the other three.
+[00:54:29] Art Bell:  
+Nothing. I said, "What, really?" I'm picturing this one cat started a fight among the other three?
 
 [00:54:35] Caller 9 (Chuck):  
 Yeah, it's like he came in and just kind of stirred the pot up a little bit. So the cats were going crazy, and Chris, well, we call him Stav, but he ran in the other room, grabbed a blanket and came out, and we tried to separate the cats. Well, while we're trying to separate the cats, the orange one-he was like a little baby-he took off, and we're trying to separate the old. Now, at this point, this cat was probably about 13 years old. I mean, it was this old thing; it would lick itself and forget to pull its tongue, and it was a mess. And it was sitting there. We were trying to separate them, and it was the big gray tabby. And this cat-we're trying to separate them, and the-
@@ -1343,22 +1343,34 @@ Yes. My former rank was full colonel.
 In what?
 
 [01:08:12] Caller 12:  
-At Roswell, at Area 51. You for 11.5 years.
+At Roswell, at Area 51.
+
+[01:08:15] Art Bell:  
+You-
+
+[01:08:15] Caller 12:  
+For 11.5 years.
 
 [01:08:17] Art Bell:  
-You worked at Area 51 underground, over the hill from me, or
+You worked at Area 51?
 
-[01:08:20] Caller 12:  
-Underground on 27 levels.
+[01:08:19] Caller 12:  
+Underground.
+
+[01:08:19] Art Bell:  
+Just over the hill from me. Oh, underground!
+
+[01:08:21] Caller 12:  
+All 27 levels.
 
 [01:08:23] Art Bell:  
 You know, okay, that's first I've heard of that. 27 levels.
 
 [01:08:26] Caller 12:  
-Yep. 27 levels underground.
+Yep. 27 levels.
 
-[01:08:29] Art Bell:  
-So those photographs we see, usually Russian satellite photographs of the above-ground stuff, that's nothing compared to what's underground.
+[01:08:28] Art Bell:  
+Underground. So those photographs we see, usually Russian satellite photographs of the above-ground stuff, that's nothing compared to what's underground.
 
 [01:08:36] Caller 12:  
 Nothing compared to what's underground.
@@ -2657,13 +2669,19 @@ Art, I have the- I've been blessed with the gift of being able to have time stop
 Oh. Have time stop for you? When time stops for, now, but by that do you mean that everything else around you stops and you are able to continue to observe, or what?
 
 [01:57:04] Caller 21 (Brian):  
-Correct. I'm affected by. I guess the best way to describe it would be to have. You were playing a VCR tape, and you freeze framed it.
+Correct. I'm affected by- I guess the best way to describe it would be to have- you know, if you were playing a VCR tape and you freeze framed it.
 
 [01:57:15] Art Bell:  
-You can do that. And then, well, okay,
+You can do that?
+
+[01:57:17] Caller 21 (Brian):  
+Well, I-
+
+[01:57:17] Art Bell:  
+And then, well, okay, so-
 
 [01:57:18] Caller 21 (Brian):  
-So on very rare occasions, been able to actually make it happen, but-
+Have on very rare occasions been able to actually make it happen, but-
 
 [01:57:23] Art Bell:  
 Yeah, but what I'm saying is, when you freeze everything around you, you can then continue to move around and interact if you wanted with the frozen objects.
@@ -3202,7 +3220,13 @@ Now, what do I mean by that? Now, for example, there are people who remember tha
 East of the Rockies, you're on the air. Hello.
 
 [02:33:02] Caller 29 (Rebecca):  
-Hello, Art. This is Rebecca from the Midwest. What's going on?
+Hello, Art. This is Rebecca from the Midwest.
+
+[02:33:05] Art Bell:  
+Hello.
+
+[02:33:05] Caller 29 (Rebecca):  
+What's going on?
 
 [02:33:06] Art Bell:  
 Ah, well, you, at the moment.

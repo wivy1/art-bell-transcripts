@@ -793,7 +793,13 @@ Huh.
 And that was it. We turned around and went right back to school.
 
 [00:49:44] Art Bell:  
-First smart move you made. That's some story. All right. Thank you very much. Okay. Yes. Take care. Oh, you know, when you look up at a statue, and the eye opens and then closes, it's really time to go. I bought the whole thing, and the only thing that could have caused me to reject that entire story would be if they'd have you know climbed up to investigate the statue or gone in the house. That would have been too much for me. But I'll buy what he gave. That wasn't bad. First-time caller line, you're on the air. Hello.
+First smart move you made. That's some story. All right. Thank you very much.
+
+[00:49:49] Caller 9 (Andrew):  
+Okay, Art.
+
+[00:49:50] Art Bell:  
+Yeah, take care. Oh, you know, when you look up at a statue, and the eye opens and then closes, it's really time to go. I bought the whole thing, and the only thing that could have caused me to reject that entire story would be if they'd have you know climbed up to investigate the statue or gone in the house. That would have been too much for me. But I'll buy what he gave. That wasn't bad. First-time caller line, you're on the air. Hello.
 
 [00:50:21] Caller 10 (Russ):  
 Hello.
@@ -1153,10 +1159,16 @@ Right.
 Well, at a full moon.
 
 [01:11:10] Caller 14 (Andy):  
-Yeah, the reason they replaced the tombstone is because I guess some kids got in there and-
+Yeah, the reason they replaced the tombstone is because I guess some kids got in there and actually-
 
-[01:11:14] Art Bell:  
-Actually stole the stones. I got you. All right. But the new one glowed.
+[01:11:15] Art Bell:  
+Oh, vandalism, I see.
+
+[01:11:15] Caller 14 (Andy):  
+And actually stole the stone.
+
+[01:11:16] Art Bell:  
+I've got you. All right. But the new one glowed as well.
 
 [01:11:19] Caller 14 (Andy):  
 And the new one glowed too. Well, when I was like, oh please! Well, when I went up there on vacation, I looked up the Post farm because I used to know the family, and most of the kids are all grown up and have their kids now. But Helen remembered me, and she talked to me for a little bit. It was nice talking to him, and I thought it was their mercury light or something reflecting, you know, because everybody had cornfields out there, and the cemetery is so old. I mean, the headstone said 1843 to 1920.
@@ -1663,10 +1675,22 @@ That's as scared as I've ever been.
 And I take it you didn't go back?
 
 [01:44:23] Caller 22 (Leonard):  
-Oh no, we never went back into that area ever again.
+Oh no, we never went back into that area ever again. But-
 
 [01:44:30] Art Bell:  
-But, well, I guess even these days, after a few beers, that'll slow you up. Yeah. You just don't suggest that kind of thing anymore.
+Well, I guess-
+
+[01:44:30] Caller 22 (Leonard):  
+You can imagine.
+
+[01:44:31] Art Bell:  
+I guess even these days, after a few beers, that'll slow you up, and you-
+
+[01:44:34] Caller 22 (Leonard):  
+Yeah.
+
+[01:44:35] Art Bell:  
+You just don't suggest that kind of thing anymore.
 
 [01:44:37] Caller 22 (Leonard):  
 Oh well, you know, we were pretty darn sober right about the time that house started shaking.

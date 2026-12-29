@@ -1022,7 +1022,13 @@ I'm sure you don't. Oh, you weren't conscious.
 Okay. Well, that no, that doesn't mean I wasn't conscious. It isn't a near death experiences. You are conscious.
 
 [01:29:04] Art Bell:  
-Not in the sense. Yeah, I understand. No, not but believe me. Yeah. Look, folks, trust me. Go up to my website. Look at those photographs. During that period of time, he was not conscious. Period. But you were describing what I was seeing. You, you were, you were.
+Not in the sense. Yeah, I understand. No, not but believe me.
+
+[01:29:09] Dannion Brinkley:  
+Yeah, I was-
+
+[01:29:09] Art Bell:  
+Look, look, folks, trust me. Go up to my website. Look at those photographs. During that period of time, he was not conscious. Period. But you were describing what I was seeing. You, you were, you were.
 
 [01:29:24] Dannion Brinkley:  
 That's great. See, I didn't know that. Art, thanks. I mean, these things, because I'm aware of what was happening with me, not what people were seeing, and that was going on the whole time. And it wasn't like a normal near-death experience. It was a like a gathering of some kind, and like it was, we had assembled and we had taken a look at the distance traveled and where we stood, and you know what had to get done and what would be the next part. And I'm trying to write that down. I mean, I'll bring that out. I'll be able to tell it in a couple. You have to find words to piece that together because it's taken me years to find the language. But and I know a lot of what it is. Does that make sense?
@@ -1060,7 +1066,13 @@ Terrific. All right.
 It covers what I'm describing.
 
 [01:33:22] Art Bell:  
-All right. There's a lot of news going on right now. We've got. I could run. I could tick it off. You know, we've got right now in Hong Kong a species jump of a new deadly flu from birds to human beings, and now transmissible apparently from humans to humans. We've got. They had a big argument about frogs. Wow, I'll probably get that for sure. Yeah, we had had frogs, Dannion, with legs more than they ought to have, eyes in their throats, horrible things, deformities. People said, "Oh, it's not UV radiation." Well, wrong. Yes, it is. New studies show it is. We've got dolphins now coming down with deadly cancers. We've got simple cell organisms in the Antarctic beginning to show actual DNA change, which is really scary. We've got the breakup of ice caps down there, ice floes that are in entire ice floes that are breaking off. We have a lot of environmental things going on. We are moving toward an event. We are moving toward something.
+All right. There's a lot of news going on right now. We've got. I could run. I could tick it off. You know, we've got right now in Hong Kong a species jump of a new deadly flu from birds to human beings, and now transmissible apparently from humans to humans. We've got. They had a big argument about frogs.
+
+[01:33:42] Dannion Brinkley:  
+Wow, I'll probably get that for sure.
+
+[01:33:45] Art Bell:  
+Yeah, we had, we had, we had frogs, Dannion, with legs more than they ought to have, eyes in their throats, horrible things, deformities. People said, "Oh, it's not UV radiation." Well, wrong. Yes, it is. New studies show it is. We've got dolphins now coming down with deadly cancers. We've got simple cell organisms in the Antarctic beginning to show actual DNA change, which is really scary. We've got the breakup of ice caps down there, ice floes that are in entire ice floes that are breaking off. We have a lot of environmental things going on. We are moving toward an event. We are moving toward something.
 
 [01:34:33] Dannion Brinkley:  
 Oh, isn't it exciting?
@@ -1129,7 +1141,13 @@ Well, they're all similar, Dannion. Tomorrow night I'm going to interview Robert
 Wonderful person.
 
 [01:42:13] Art Bell:  
-Wonderful person. Yes. I interviewed recently Father Malachi Martin. All right. I've interviewed remote viewers. I've interviewed Dannion Brinkley and people like him. I've interviewed people from every discipline you can imagine, Dannion. And you know, they all come at it from sort of a different perspective. But the story, in the end, is just about the same. We're about to go through a big change.
+Wonderful person. Yes. I interviewed recently Father Malachi Martin.
+
+[01:42:18] Dannion Brinkley:  
+All right.
+
+[01:42:19] Art Bell:  
+I've interviewed remote viewers. I've interviewed Dannion Brinkley and people like him. I've interviewed people from every discipline you can imagine, Dannion. And you know, they all come at it from sort of a different perspective. But the story, in the end, is just about the same. We're about to go through a big change.
 
 [01:42:40] Dannion Brinkley:  
 Now, there's going to be fun.
@@ -1704,7 +1722,13 @@ While we're on the subject of cruises, we've got one we're going to do together.
 Oh God!
 
 [02:10:43] Art Bell:  
-May 10th through the 17th. This is going to be a whiz banger because the Wild Man himself, Dr. Zahi Hawass, the director of Antiquities in at Giza. Yeah. He's going to be there. You'll be there. Hancock, Graham Hancock, Robert Bauval, Dr. Ed Krupp, and I'm going to try and moderate this whole thing.
+May 10th through the 17th. This is going to be a whiz banger because the Wild Man himself, Dr. Zahi Hawass, the director of Antiquities in at Giza.
+
+[02:10:55] Dannion Brinkley:  
+Yeah.
+
+[02:10:57] Art Bell:  
+He's going to be there. You'll be there. Hancock, Graham Hancock, Robert Bauval, Dr. Ed Krupp, and I'm going to try and moderate this whole thing.
 
 [02:11:04] Dannion Brinkley:  
 And

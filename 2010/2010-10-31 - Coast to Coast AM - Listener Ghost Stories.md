@@ -268,10 +268,10 @@ All right, thank you for the story, and you take care, okay?
 Okay.
 
 [00:31:07] Art Bell:  
-Okay. Bye, bye. The young ones. What happens to the young ones? And maybe it doesn't have as much to do with bravery as it does with just acceptance. When you're really young, you just accept a lot of things. I mean, my daughter, who is now three years and five months. Oh, by the way, you can sure see a good picture of her. And what they did tonight was very interesting. I sent the current photograph, and they put a series of photographs by it that date all the way back to 2007. So you can see her growing up. It's kind of cool. And so that's all on `coasttocoastam.com`, along with a lot of Halloween-related kind of stuff. But you can see her since she was a baby. No, they just selected some pictures along the way, and you can literally see her growing up. Really cool. East of the Rockies, top of the morning. Well, no, I'll tell you what. East of the Rockies, hold tight for a moment. We're going to do a break, and then we'll go east of the Rockies. You know, Asia lives in her imagination a lot of the time. It's a really good imagination. In fact, it must be a wonderful world. So, if you were to see something like that at a young age, seems to me it would just be a component part of your imagination, or you would interpret it that way. And you might not stop seeing these things until you were taught that you ought not be seeing them. East of the Rockies, let's give it a try. Now you're on the air. Hi.
+Okay. Bye, bye. The young ones. What happens to the young ones? And maybe it doesn't have as much to do with bravery as it does with just acceptance. When you're really young, you just accept a lot of things. I mean, my daughter, who is now three years and five months. Oh, by the way, you can sure see a good picture of her. And what they did tonight was very interesting. I sent the current photograph, and they put a series of photographs by it that date all the way back to 2007. So you can see her growing up. It's kind of cool. And so that's all on `coasttocoastam.com`, along with a lot of Halloween-related kind of stuff. But you can see her since she was a baby. No, they just selected some pictures along the way, and you can literally see her growing up. Really cool. East of the Rockies, top of the morning. Well, no, I'll tell you what. East of the Rockies, hold tight for a moment. We're going to do a break, and then we'll go east of the Rockies. You know, Asia lives in her imagination a lot of the time. It's a really good imagination. In fact, it must be a wonderful world. So, if you were to see something like that at a young age, seems to me it would just be a component part of your imagination, or you would interpret it that way. And you might not stop seeing these things until you were taught that you ought not be seeing them. East of the Rockies, let's give it a try. Now you're on the air. Hi. Hello. Are you there?
 
-[00:32:49] Caller 5 (Chris):  
-Hello. Are you there?
+[00:32:51] Caller 5 (Chris):  
+Art?
 
 [00:32:52] Art Bell:  
 Yes.
@@ -678,13 +678,7 @@ And now the business at hand. All the way from Montreal in Canada is Don. Hi, Do
 Hi, Art. It's actually Montreal, Missouri.
 
 [01:20:28] Art Bell:  
-Montreal.
-
-[01:20:29] Caller 15 (Don):  
-Okay.
-
-[01:20:30] Art Bell:  
-Montreal, Missouri. Sorry.
+Montreal. Oh, okay. Montreal, Missouri. Sorry.
 
 [01:20:31] Caller 15 (Don):  
 It's okay. Not a problem. But I have a great story. It's a true story. It did happen.

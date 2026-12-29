@@ -1473,13 +1473,19 @@ Yes, that's right.
 Another.
 
 [01:46:44] Brian Greene:  
-That's one of the ways around the traditional paradoxes that people either know on their own or have seen in movies like Back to the Future. Right.
+That's one of the ways around the traditional paradoxes that people either know on their own or have seen in movies like Back to the Future.
 
 [01:46:51] Art Bell:  
-Maybe one of the only answers.
+Right. Maybe one of the only answers to that.
 
 [01:46:54] Brian Greene:  
-Well, there's another answer too, one that people find less satisfying.
+Well, there's another answer too, one-
+
+[01:46:56] Art Bell:  
+What?
+
+[01:46:56] Brian Greene:  
+-that people find less satisfying.
 
 [01:46:57] Art Bell:  
 Oh.

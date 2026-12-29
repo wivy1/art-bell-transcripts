@@ -950,7 +950,13 @@ Do you have any idea, either one of you, the nature of that machine?
 We really don't.
 
 [00:54:30] Barbara McBeath:  
-The family wasn't too hot on the subject. Yeah.
+The family wasn't too-
+
+[00:54:32] Art Bell:  
+Hot on the subject?
+
+[00:54:34] Barbara McBeath:  
+Yeah.
 
 [00:54:34] Art Bell:  
 Yeah.
@@ -1159,8 +1165,11 @@ Huh. Have any of your group passed on yet?
 [01:02:52] Barbara McBeath:  
 No.
 
+[01:02:52] Brendan Cook:  
+No.
+
 [01:02:53] Art Bell:  
-No. No, they're all still alive.
+No, they're all still alive.
 
 [01:02:54] Barbara McBeath:  
 Yes.
@@ -1340,6 +1349,9 @@ No one told me we came here. There's trucks parked up there. He just had his car
 It's Daddy's car. It's Daddy's car. It does sound like that's what's being said, and it certainly is a very young voice, huh?
 
 [01:14:10] Brendan Cook:  
+Yes.
+
+[01:14:10] Barbara McBeath:  
 Yes.
 
 [01:14:12] Art Bell:  
@@ -2009,6 +2021,9 @@ It had told me something pretty horrible after I had said I heard you.
 Ah, right. So there's even a little of that over on the other side, eh?
 
 [01:46:25] Brendan Cook:  
+Oh yes, yes.
+
+[01:46:25] Barbara McBeath:  
 Oh yes.
 
 [01:46:27] Art Bell:  
@@ -2066,7 +2081,7 @@ Because I, I get the emails, and that's what people have to understand that they
 And you don't have to do it at nighttime by yourself. You some of our best EVPs have been picked up in broad daylight. So people that are leery about doing it in the dark, you know, by themselves out in a cemetery, they can take a stroll through a cemetery at noon.
 
 [01:51:45] Art Bell:  
-See, I've got to be honest with you. I'm one of those people. I really wouldn't go strolling into a cemetery late at night in the dark by myself. No.
+See, I've got to be honest with you. I'm one of those people. I really wouldn't go strolling into a cemetery late at night in the dark by myself. No way.
 
 [01:51:53] Barbara McBeath:  
 And you really shouldn't go by yourself. You should have at least another person with you, because the conversation between the two will likely generate EVP if there is a presence there.

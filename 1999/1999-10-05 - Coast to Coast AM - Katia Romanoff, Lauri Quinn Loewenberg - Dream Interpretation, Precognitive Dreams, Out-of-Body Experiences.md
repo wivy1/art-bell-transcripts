@@ -34,10 +34,16 @@ I got this faxed to me by a man who obviously saw something kind of like I saw. 
 You know, I thought it would be interesting moving toward the end of this 1,000 years, to play some music that would call up some memories for you, and that's what we're doing. Actually, I'm doing it because I'm having fun doing it too. I have literally now have a stash of hundreds of memory makers, and we're going to kind of roll through those between now and the beginning of the next 1,000 years. What do you think music will be like in 1,000 years? We can't even imagine the next generation, much less the next 1,000 years. A lot is going to happen, indeed, between now and the turn of the century. More in a moment.
 
 [00:26:59] Art Bell:  
-All right, am I happy? Somebody asks. With the NFL's instant replay, answer yes. Absolutely yes. Thank God they did as I hoped they would and brought back instant replay. I think it has been fair, with very little, relatively very little trouble, and it has corrected some otherwise game-altering bad decisions of what otherwise are very good umpires. They're good umps, but you know, they can't. It's hard to beat the camera. It's really hard to beat the camera, and so I think the answer from me would be that instant replay absolutely is working. If you're a football fan, you might want to offer up your opinion, but I'd say it's working. All right, to the lines, open lines west of the Rockies. You're on the air, Talihoo.
+All right, am I happy? Somebody asks. With the NFL's instant replay, answer yes. Absolutely yes. Thank God they did as I hoped they would and brought back instant replay. I think it has been fair, with very little, relatively very little trouble, and it has corrected some otherwise game-altering bad decisions of what otherwise are very good umpires. They're good umps, but you know, they can't. It's hard to beat the camera. It's really hard to beat the camera, and so I think the answer from me would be that instant replay absolutely is working. If you're a football fan, you might want to offer up your opinion, but I'd say it's working. All right, to the lines, open lines west of the Rockies. You're on the air. Tally-ho.
 
-[00:27:52] Caller 1:  
-Hey, Talihoo. Yep. Art, I have an idea. I'd like to run by you.
+[00:27:53] Caller 1:  
+Hey, tally-ho.
+
+[00:27:54] Art Bell:  
+Yep.
+
+[00:27:56] Caller 1:  
+Art, I have an idea I'd like to run by you.
 
 [00:27:58] Art Bell:  
 All right.

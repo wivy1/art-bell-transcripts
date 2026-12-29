@@ -1148,7 +1148,7 @@ Okay. The rumors-I personally never seen it, but the rumors of this-these storie
 Okay, but look, what I don't understand out of all of this is how do a few shows modeled after mine shown on television there result in somebody getting fired with the police coming in and shutting the whole station down? Come on, folks.
 
 [01:11:11] Caller 11 (Eric):  
-Well, it's drawing all this publicity to Door County and it's directly tied to Door County, the Door County Advocate, the Green Bay.
+Well, it's drawing all this publicity to Door County and it's directly tied to Door County, the Door County Advocate, the Green Bay Press-Gazette.
 
 [01:11:23] Art Bell:  
 Yeah, but why would that stop tourism? I mean,
@@ -1454,7 +1454,13 @@ How do they do that?
 Well, they can call me at 414.
 
 [01:22:30] Art Bell:  
-Now you be careful. You give out your all right. All right.
+Now you be careful. You give out your-
+
+[01:22:32] John McKinnon:  
+Ah, that's all right.
+
+[01:22:33] Art Bell:  
+All right.
 
 [01:22:33] John McKinnon:  
 414\.
@@ -2774,10 +2780,16 @@ Yeah, that's what it seems like.
 Well,
 
 [02:23:47] Caller 37:  
-I mean, why would why else would they be? I mean, you know what I think we have to do. You know,
+I mean, why would- why else would they be? I mean,
+
+[02:23:49] Art Bell:  
+You know what I think we ought to do?
+
+[02:23:49] Caller 37:  
+You talked about this before, you know.
 
 [02:23:51] Art Bell:  
-you know what I think we have to do.
+You know what I think we ought to do?
 
 [02:23:51] Caller 37:  
 What should we do?
@@ -3603,7 +3615,7 @@ And by the way, I'm very much looking forward to hearing from, as I have been al
 And there is no good rational explanation for why I didn't think about that 8-millimeter camera and go and get it. You know, it does no good to kick myself now. I might have had a chance with that actually. The 35 millimeter would have been useless. That much ran through my little consumed brain, but the rest did not. So I have no excuse, except that we were transfixed. And when you see something like this, believe me, trust me, you are transfixed. It's not like it was affecting me in any way. I don't think it was just that I was transfixed. I couldn't move. We were in the business of trying to get it with the binoculars. Trying to, it was visible with the naked eye, but the binoculars brought it to a resolution that made it an obvious saucer, circle, and it was glowing, glowing like a light bulb turned on. Now the jet, on the other hand, which by this time was moving to the west northwest, was not glowing at all. Nor did the sun glint off it in any way. So, besides, the sun was behind the object, so the glow we saw was actually coming from the object. East of the Rockies, you're on the air. Hi.
 
 [03:02:08] Caller 48:  
-I get the radio.
+I'll get the radio.
 
 [03:02:10] Art Bell:  
 Good. Get that radio.

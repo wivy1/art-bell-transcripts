@@ -326,7 +326,7 @@ Art, the big one, as I call it, the big one, is the question of the power system
 Right.
 
 [00:30:44] Gary North:  
-That's the big one. Men that, and I trust them, say you're going to get at least blackouts, brownouts, and unpredictable behavior throughout the year 2000. I think that's the minimum that you say is likely. The difficulty we're facing is that we have never had one of these production systems get compliant. They're operating with embedded chips that have the programs in them, and worse, this is the biggest problem. This is the horrendous one. All of them exchange information and data with each other.
+That's the big one. Good men that, and I trust them, say you're going to get at least blackouts, brownouts, and unpredictable behavior throughout the year 2000. I think that's the minimum that you say is likely. The difficulty we're facing is that we have never had one of these production systems get compliant. They're operating with embedded chips that have the programs in them, and worse, this is the biggest problem. This is the horrendous one. All of them exchange information and data with each other.
 
 [00:31:20] Art Bell:  
 That's true.
@@ -560,7 +560,7 @@ Yeah, I'm probably being optimistic there.
 Optimistic?
 
 [00:53:14] Gary North:  
-Probably. Yeah, yeah, it's up because it's going to take the ones down in the two and the five thousand category too. At as of Wall Street Journal, April 28th made a report that said Howard Rubin's study already has said of the largest companies, the Fortune 100. Two thirds of them have yet to devise a plan, not begin working on it. Art, two thirds of the Fortune 100 companies have not devised a plan to begin working on it.
+Probably. Yeah, it's op- because it's going to take the ones down in the two and the five thousand category too. At as of Wall Street Journal, April 28th made a report that said Howard Rubin's study already has said of the largest companies, the Fortune 100. Two thirds of them have yet to devise a plan, not begin working on it. Art, two thirds of the Fortune 100 companies have not devised a plan to begin working on it.
 
 [00:53:48] Art Bell:  
 Well, give me an example of what will happen in a Fortune five hundred company, for example, on that day. What is going to happen on January?
@@ -1589,7 +1589,7 @@ They'll tell you we are really diligently working on this, and we've hired this 
 So that's a monstrous hardware problem. That's a monstrous personnel-
 
 [02:05:21] Gary North:  
-Kind of hardware. It's impossible. It can't be done. And yet, to get accurate testing, that's what you need to do.
+You can't get that kind of hardware. It's impossible. It can't be done. And yet, to get accurate testing, that's what you need to do.
 
 [02:05:29] Art Bell:  
 All right. The size of this problem is just staggering to mind. Now, again, let me go back to when our government will begin dealing with it in the sense of beginning to make announcements, beginning to mandate-that's what the government does-and beginning to address the people with regard to what's going to occur. How are they going to? How do you imagine the government is going to approach this to the masses?
@@ -1844,7 +1844,7 @@ Hello, Art. First, I'd like to say I enjoy your show tremendously.
 Thank you.
 
 [02:22:41] Caller 11 (Bernada):  
-And I've listened for over three years. I own a piece of property in Michigan where I plan to retire in a small town of about 150, and I have it has its own well and septic system and everything. Does they don't have the public one? Okay. I don't know about wells, but my first question is, don't they need electricity to start them? And are we going to have that, or will we need compressors, or build our own the kind of electricity that people had when they-I'm not sure exactly what it is-but I know some people that used to have their own produce their own electricity. If I'm making any sense?
+And I've listened for over three years. I own a piece of property in Michigan where I plan to retire in a small town of about 150, and I have- it has its own well and septic system and everything. It does- they don't have the public one. Okay. I don't know about wells, but my first question is, don't they need electricity to start them? And are we going to have that, or will we need compressors, or build our own the kind of electricity that people had when they-I'm not sure exactly what it is-but I know some people that used to have their own produce their own electricity. If I'm making any sense?
 
 [02:23:24] Gary North:  
 No, you're making eminently good sense. It depends on the depth of the well. Some wells that are less than 100 feet can be pumped by hand pump, but that's not the way we'd like to do it. Sure, if you could have a small generator or solar power, something of that nature, I think that would be a good investment to do. That sounds like a very good property, and I would keep that property. I would strongly recommend that you begin to get up into that area, make your friends, get things rolling. This is not so easy to do as I have found. It's expensive. It's difficult. The transition tough. You're in a position to do it. I would recommend you do it.

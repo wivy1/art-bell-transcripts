@@ -1132,7 +1132,7 @@ Hi, Charlie.
 Hi.
 
 [01:12:15] Richard C. Hoagland:  
-It's Richard C. Hoagland.
+It's Richard Hoagland.
 
 [01:12:16] Charlie Plyler:  
 Hello, Richard. How are you?
@@ -1316,6 +1316,9 @@ So someone has done the calculation, taken those frequencies, translated them in
 
 [01:17:41] Art Bell:  
 I see.
+
+[01:17:42] Charlie Plyler:  
+Mm-hmm.
 
 [01:17:42] Richard C. Hoagland:  
 Like singing in the shower.
@@ -1714,7 +1717,25 @@ No no no!
 That's my assumption.
 
 [01:38:38] Richard C. Hoagland:  
-According to Smith, Albright said he was hiding in the cave to avoid meteor showers, which he said will hit the Atlantic, causing a 200-foot tidal wave, which is accurate if this were to happen.
+The point here is, according to Smith, Albright said he was hiding in the cave
+
+[01:38:41] Art Bell:  
+Yeah.
+
+[01:38:41] Richard C. Hoagland:  
+In the cave to avoid meteor showers,
+
+[01:38:44] Art Bell:  
+Yep.
+
+[01:38:44] Richard C. Hoagland:  
+Which he said will hit the Atlantic,
+
+[01:38:45] Art Bell:  
+Yep.
+
+[01:38:46] Richard C. Hoagland:  
+Causing a 200-foot tidal wave, which is accurate if this were to happen.
 
 [01:38:50] Art Bell:  
 Right,
@@ -1756,7 +1777,13 @@ Richard knows, to answer your question, knows Mike Bara, who has the website.
 Okay. So.
 
 [01:39:18] Art Bell:  
-Oh no, that's not true either. I'm sorry. The Millennium Group knows Mike Bara, who knows Richard C. Hoagland, who has the website.
+Oh no, that's not true either. I'm sorry.
+
+[01:39:19] Richard C. Hoagland:  
+No, no, no, no, no.
+
+[01:39:21] Art Bell:  
+The Millennium Group knows Mike Bara, who knows Richard C. Hoagland, who has the website.
 
 [01:39:26] Matt:  
 So he won't be offended by my disclosure of whatever, if this is true or not. Basically, two days ago, the Millennium Group website, according to him, and I've never been to the website before, was the front end to a psychic 900 type of group where you pay. He was very distraught over the fact that in this Cassini question, the paper that information in that document has changed within the past two days, and he has proof of that, whatever that may be. So this all comes back to I think that this man is extremely hysterical, distraught over his divorce, and I in the conversation I have with him, I'm thoroughly convinced that we have nothing to worry about.
@@ -2014,7 +2041,7 @@ All right,
 Because
 
 [01:52:52] Art Bell:  
-I know actually you had a lot of things you wanted to discuss.
+I know actually you had a lot of things you wanted to discuss that we didn't get-
 
 [01:52:54] Richard C. Hoagland:  
 Oh, I mean, tonight has been totally. You said at the top of the hour we're totally unplanned. I mean, I wanted to talk about Abydos in Egypt and the circle.

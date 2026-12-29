@@ -1502,7 +1502,7 @@ Absolutely,
 You must spend a lot of time thinking about that. I certainly would. That's incredible. Listen, Doctor, hold on. We're at the top of the hour, so you've got a good break here. Oh my! Did any of you have any idea that this was going on? That you can actually move forward, accelerate time, manipulate time in a forward direction, or to some degree in reverse as well, and it's being done now. We'll be right back.
 
 [01:18:21] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:55] Art Bell:  
 Incredible stuff, Doctor David Anderson on Long Island is my guest, and he's telling us he has achieved time control. Has achieved time control, and I'll tell you again because it's such a fantastic claim. More about Doctor Anderson in a moment. What a night!
@@ -2542,8 +2542,8 @@ Oh, Timeline.
 [02:33:54] Art Bell:  
 Timeline. Thank you.
 
-[02:33:55] Art Bell:  
-The answer is I have the audio tapes, and the plastic is still wrapped around them. So
+[02:33:55] David Anderson:  
+The answer is I have the audio tapes, and the plastic is still wrapped around them. So, no, I have not.
 
 [02:34:00] Art Bell:  
 I see. In Timeline, they achieve time travel, but one of the very difficult side effects of it turn out to be something called transcription errors. In other words, some of the people who are incorrectly sent through time and return end up, for example, they do an MRI on the person, and a blood vessel that should be connected in an ongoing stream, as blood vessels are suddenly, is disjointed by a quarter of an inch or an eighth of an inch, and with obvious, horrible effects, transcription errors. They talk about.
@@ -2852,13 +2852,16 @@ Isn't that nice?
 It is good. We paid our dues, though.
 
 [03:03:24] Art Bell:  
-I hear that. West of the Rockies, you're on the air.
-
-[03:03:27] Caller 13:  
-Hi.
+I hear that. West of the Rockies, you're on the air. Hi.
 
 [03:03:28] Caller 13:  
-Yeah. Good morning, Art. Good morning. Again, you've done a show that only you can do, I think, and I'm sorry to hear that you won't be here very much longer for us, but I'm sure you'll do the best you can to not hurt us as far as the quality of your excellent program.
+Yeah. Good morning, Art.
+
+[03:03:29] Art Bell:  
+Good morning.
+
+[03:03:29] Caller 13:  
+Once again, you've done a show that only you can do, I think, and I'm sorry to hear that you won't be here very much longer for us, but I'm sure you'll do the best you can to not hurt us as far as the quality of your excellent program.
 
 [03:03:43] Art Bell:  
 Thank you.
