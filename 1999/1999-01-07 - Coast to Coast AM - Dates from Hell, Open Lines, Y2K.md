@@ -1426,10 +1426,16 @@ Ah, that's true.
 I mean, let's face it. You know, I mean, Canadians don't get too upset over politics or things that don't affect them, you know, directly. That is.
 
 [01:07:29] Art Bell:  
-Now, your attitude about politics is much like mine. Not much of what is done in Washington, nor I assume your capital, very much affects your everyday life.
+Now, your attitude about politics is much like mine. Not much of what is done in Washington, nor I assume your capital, very much affects your everyday life at all.
 
 [01:07:38] Caller 16:  
-No, it doesn't. No, it's a bunch of BS. As far as I'm concerned, I mean, it makes humorous reading sometimes, but at least your politics has got some humor attached to it-a little bit of scandal, you know. But you know, ours-the I guess the big deal last year was the pepper spray, you know.
+No, it doesn't. No, it's a bunch of BS.
+
+[01:07:39] Art Bell:  
+Yeah. Yeah. I know.
+
+[01:07:41] Caller 16:  
+As far as I'm concerned, I mean, it makes humorous reading sometimes, but at least your politics has got some humor attached to it-a little bit of scandal, you know. But you know, ours-the I guess the big deal last year was the pepper spray, you know.
 
 [01:07:56] Art Bell:  
 Pepper spray?

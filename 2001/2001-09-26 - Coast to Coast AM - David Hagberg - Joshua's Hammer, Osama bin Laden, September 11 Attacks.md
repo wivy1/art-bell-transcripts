@@ -1913,7 +1913,13 @@ Okay, he's in Santa Barbara.
 There's, I'm not telling anybody else's book. Yes, I am, but there's a book, a nonfiction book by Yossef Bodansky. It's called Bin Laden: The Man Who Declared War on America. This came out maybe three or four years ago, and in it he talks about the bin Laden organization connection. And he had, it's one of my primary research sources. He didn't have a lot of information, but he just said, I think it was Garden City, New Jersey, Santa Barbara, California, and maybe one or two other cities that were where bin Laden banking, where bin Laden money. Now, not the bin Laden family, but Osama bin Laden, where he had some connections. But they're so tenuous and so well done that we have been able to seize or freeze very little of his actual operating funds until now. So it's not information that I, you know, went out to Santa Barbara let's say and sat down with a bank manager and researched. It's something that and Bodansky is a very well-respected historian.
 
 [02:40:28] Art Bell:  
-All right, let's skip a few time zones here and date lines and say on the international line you're on the air. Where are you, please?
+All right, let's-
+
+[02:40:29] David Hagberg:  
+That's my source of it anyway.
+
+[02:40:31] Art Bell:  
+Let's skip a few time zones here and date lines and say on the international line you're on the air. Where are you, please?
 
 [02:40:36] Caller 15:  
 From Australia.

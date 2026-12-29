@@ -2126,13 +2126,19 @@ So from that I knew I was in the right place.
 Sure.
 
 [02:04:06] Mike Rogers:  
-And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out of the truck yet or not. Finally we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half-hour-long search up and down and along the ridge there, and the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And once you know putting the whole thing together, by the time we concluded the search, the best search we could right there in the immediate area, I concluded personally from that as well as the other guys there that that Travis did not leave their own foot.
+And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out of the truck yet or not. Finally we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half-hour-long search up and down and along the ridge there, and the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And once you know putting the whole thing together, by the time we concluded the search, the best search we could right there in the immediate area, I concluded personally from that as well as the other guys there that Travis did not leave there on foot.
 
 [02:04:52] Art Bell:  
-In other words, there were no footprints going either back toward the road or in any other
+In other words, there were no footprints going either back toward the road or in any other direction?
 
 [02:04:57] Mike Rogers:  
-Or in any other direction. And you know it wasn't like there was a dense layer of pine needles there. I mean they had logged there and they'd piled that brush pile up there several years before, and there was a lot of bare ground there.
+Or in any other direction.
+
+[02:04:59] Art Bell:  
+Uh-huh.
+
+[02:04:59] Mike Rogers:  
+And you know it wasn't like there was a dense layer of pine needles there. I mean they had logged there and they'd piled that brush pile up there several years before, and there was a lot of bare ground there.
 
 [02:05:09] Art Bell:  
 All right, you would have seen the footprints. You two hold on. We're at the top of the hour. We'll be right back. Travis Walton and Mike Rogers are my guests. Fire in the Sky.

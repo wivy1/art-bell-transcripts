@@ -62,7 +62,7 @@ Yes, yes. Hello.
 You're on the air, sir.
 
 [00:16:45] Caller 1:  
-Well, it's about time. I'm me. I'm your old from KDWN. Met you in the hall outside. Put my hand out. You put your lunch down. You brought down your square. You thought I was going to clean your truck, and you finally realized I just wanted to shake your hands. And you took me inside, showed me around, and then I left. That was about 1990, somewhere along there,
+Well, it's about time. I'm me. I'm your old from KDWN. Met you in the hall outside. Put my hand out. You put your lunch down. You brought down your square. You thought I was going to clean your clock, and you finally realized I just wanted to shake your hands. And you took me inside, showed me around, and then I left. That was about 1990, somewhere along there,
 
 [00:17:15] Art Bell:  
 A long time ago. Yes, well, welcome back.

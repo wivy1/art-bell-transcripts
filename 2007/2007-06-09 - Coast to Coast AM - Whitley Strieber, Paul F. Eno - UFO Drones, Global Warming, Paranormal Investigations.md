@@ -323,9 +323,15 @@ For another year or so. I understand China will pass us in about a year and anyw
 Well, to an extent, that's true. But the world has changed and they have to face the fact they're not in the world of 50 or 100 years ago. They're in the world of now, and it's wonderful that they're industrializing. But if
 
 [00:39:35] Art Bell:  
-I know
+I know.
 
 [00:39:36] Whitley Strieber:  
+They end up-
+
+[00:39:37] Art Bell:  
+I know.
+
+[00:39:37] Whitley Strieber:  
 They end up living in a land of bones. What's it worth?
 
 [00:39:40] Art Bell:  

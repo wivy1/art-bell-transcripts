@@ -2006,13 +2006,13 @@ Say the matter turns into energy, which then turns into the light body with cons
 Right. All right. Well, let's boil all this down to a well. I guess a broader question, and that is, Professor, isn't it possible with the directions that we're moving that one day science will, in effect, meet religion in some way, in the sense that we are, of course, energy? We have energy, and that energy does not, of course, cease to exist. It continues in some form or another, in some way or another. And is it not plausible that there's some sort of conscious continuance?
 
 [02:50:58] Lawrence M. Krauss:  
-Well, it's
+Well, uh-
 
 [02:51:00] Art Bell:  
-Bad question here. It's you know yeah.
+It's a bad question here.
 
-[02:51:02] Lawrence M. Krauss:  
-As the other question was, I think I have to say that this astral stuff, as far as it doesn't hold water when it comes to the laws of physics as we know it. But the idea of whether consciousness could exist again, there's no. If you're, it is a reasonable postulate, although we don't know for sure. But it is not unreasonable to imagine that we are nothing other than the sum of our electrons and protons, and that our thoughts are you know it's all chemistry.
+[02:51:01] Lawrence M. Krauss:  
+It's, you know, yeah, as the other question was, I think I have to say that this astral stuff, as far as it doesn't hold water when it comes to the laws of physics as we know it. But the idea of whether consciousness could exist again, there's no. If you're, it is a reasonable postulate, although we don't know for sure. But it is not unreasonable to imagine that we are nothing other than the sum of our electrons and protons, and that our thoughts are you know it's all chemistry.
 
 [02:51:30] Art Bell:  
 Yes.

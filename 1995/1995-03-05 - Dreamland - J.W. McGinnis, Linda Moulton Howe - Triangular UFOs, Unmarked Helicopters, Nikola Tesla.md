@@ -432,13 +432,25 @@ I thought it was 250 50-watt bulbs.
 Okay,
 
 [00:33:43] J.W. McGinnis:  
-Multiply that, and what do we have? We have, you know, that's quite a bit of wattage to be producing.
+Multiply that, and what do we have? We have, you know, that's quite a bit of wattage to-
+
+[00:33:47] Art Bell:  
+Yes, it is.
+
+[00:33:48] J.W. McGinnis:  
+Be producing.
 
 [00:33:49] Art Bell:  
-Yes, it is. Yes, it is. Was it produced efficiently, Mr. McGinnis? In other words,
+Yes, it is. Was it produced efficiently, Mr. McGinnis? In other words-
 
-[00:33:54] J.W. McGinnis:  
-Well, I do believe. I'll tell you how efficient it was. When he finished upward, when he got to his final plan, all of this would have operated under its own initiative. No power coming from anywhere. The Earth itself, as Tesla had explained, is nothing but a huge, huge capacitor.
+[00:33:55] J.W. McGinnis:  
+Well-
+
+[00:33:55] Art Bell:  
+How much did-
+
+[00:33:56] J.W. McGinnis:  
+I do believe. I'll tell you how efficient it was. When he finished up, Art, when he got to his final plan, all of this would have operated under its own initiative. No power coming from anywhere. The Earth itself, as Tesla had explained, is nothing but a huge, huge capacitor.
 
 [00:34:14] Art Bell:  
 Capacitor.
@@ -842,10 +854,10 @@ Huh. And how was it applied?
 [01:03:00] Caller 1:  
 I have two antennas, circular antennas, and I just sit between the antennas.
 
-[01:03:03] Art Bell:  
-Now that's remarkable. Have you ever heard of anything like that, or is that Tesla technology?
+[01:03:11] Art Bell:  
+Now that's remarkable. Have you ever heard of anything like that, or is that Tesla technology, Mr. McGinnis?
 
-[01:03:16] J.W. McGinnis:  
+[01:03:17] J.W. McGinnis:  
 Well, it is basically Tesla technology, but it was brought forth by George Lakhovsky, the great Russian scientist. I'm trying to think of some period, but it was early early 1900s or late 1800s when it was first introduced.
 
 But that that device itself, I use it myself. I have one that I suspend over my bed. It's not charged with any exterior electricity all. I'm just using the magnetic field coming off of the Earth itself, and I use it rarely. But when those times arrive when I'm really low on energy and I just can't seem to go or anything else like that, I hang that over my head and I'll be up, you know, two hours earlier than when I-

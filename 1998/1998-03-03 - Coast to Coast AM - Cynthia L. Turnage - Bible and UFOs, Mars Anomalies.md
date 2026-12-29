@@ -1738,11 +1738,17 @@ Mm-hmm. So you believe he is?
 [01:19:26] Cynthia L. Turnage:  
 I think he's the Antichrist. Yes, I do. I think because of everything that I have written about in my book War in Heaven, the evidence does seem to point to Saddam Hussein. Remarks. See, the controversy that is going on between the serpent faction and the forces of home planet was played out. If you look in Daniel, Nebuchadnezzar's god was Marduk, and it doesn't say that in the Bible, but I've found these ancient texts, Mesopotamian texts, that tie Nebuchadnezzar to the god Marduk, and there are other texts also that indicate that Marduk is the adversary of the Old Testament, a god of the Old Testament. He's the Satan. That's what that word means. It means adversary, Satan.
 
+[01:20:11] Art Bell:  
+Satan.
+
+[01:20:12] Cynthia L. Turnage:  
+Satan. Mm-hmm.
+
 [01:20:12] Art Bell:  
 So, how do you think it'll play out?
 
 [01:20:15] Cynthia L. Turnage:  
-I think that what's going to happen is the serpent faction is going to appear on Earth because Jesus did say that there would be false Christ that would appear on Earth before He came back and not to be fooled by them.
+Well, I think that what's going to happen is the serpent faction is going to appear on Earth because Jesus did say that there would be false Christ that would appear on Earth before He came back and not to be fooled by them.
 
 [01:20:26] Art Bell:  
 Right.
@@ -1976,7 +1982,13 @@ My husband and they have a company. They're working now. This water will eventua
 Well, I commend you on your courageous outrageousness.
 
 [01:34:10] Cynthia L. Turnage:  
-Thank you.
+Well, thank you.
+
+[01:34:10] Art Bell:  
+All right.
+
+[01:34:11] Caller 12:  
+Okay. Thank you.
 
 [01:34:12] Art Bell:  
 You know, Cynthia, a strange thing has been occurring, and that happens when you allow open lines radio like this. And that is, I'm going to be honest with you. At the beginning of the interview, you sounded a little... I'm searching for the right word.

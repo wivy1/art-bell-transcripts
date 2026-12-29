@@ -1007,7 +1007,7 @@ Oh, great! And I was the one that discussed nerve agents in Laos and Cambodia.
 Yes, sir. Thought of it.
 
 [01:58:16] Caller 6 (Fred):  
-And I'd like to discuss with Stanton an item that happened to me. I've had four separate encounters. The last one '94, and I was a air traffic controller in Reno, Nevada.
+And I'd like to discuss with Stanton an item that happened to me. I've had four separate encounters. The last one being in '94, and I was a air traffic controller in Reno, Nevada.
 
 [01:58:38] Art Bell:  
 Uh huh.

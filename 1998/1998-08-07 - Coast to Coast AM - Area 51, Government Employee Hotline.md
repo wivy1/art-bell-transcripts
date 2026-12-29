@@ -379,10 +379,10 @@ Well,
 In the Old West, I think it meant that you wrangled cows, but I.
 
 [00:19:28] Caller 3:  
-Well, of like that. It there's a
+Well, it's sort of like that. It- there's a-
 
 [00:19:33] Art Bell:  
-Are we the cows?
+Are we, are we the cows?
 
 [00:19:35] Caller 3:  
 Well, no.

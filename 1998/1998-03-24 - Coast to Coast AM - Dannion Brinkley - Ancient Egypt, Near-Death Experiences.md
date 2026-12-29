@@ -167,13 +167,13 @@ Now here we go again.
 I mean, here's another year. Yeah, in 1998 and 1999, we sit right where we can watch it with the discoveries. Here's something that's even as just as important, Art. Think about the fact that they had laborers digging in the desert 450 miles that southwest of Cairo that no one's been there because it's so dry until Lake Nasser and they're now irrigating it in 1998, and they find temples that they know, because of the some of the writings, is over 10,000 years old that predate everything that they find at Abydos, which is the oldest possible place in the Old Kingdom.
 
 [00:10:04] Art Bell:  
-Here you are talking about something that's 10,000 years old minimum with something else below it. Now this would literally shatter, and in fact bring up questions about whether the Egyptians, in fact, did build the pyramids. This would really seriously threaten all of Egyptian culture and history and understanding of themselves. It would be the think it would do
+Here you are talking about something that's 10,000 years old minimum with something else below it. Now this would literally shatter, and in fact bring up questions about whether the Egyptians, in fact, did build the pyramids. This would really seriously threaten all of Egyptian culture and history and understanding of themselves. It would be the-
 
 [00:10:29] Dannion Brinkley:  
-That to the whole world, Art.
+I think it would do that to the whole world, Art.
 
 [00:10:30] Art Bell:  
-Well, that's true. Yeah, that's true.
+Well, that too. Yeah, that's true.
 
 [00:10:32] Dannion Brinkley:  
 You know, I can include the whole world because, as I watch this, the same way you watch it, and the same way so many other people out there who listen to this show are looking, I get the opportunity that I can go literally any place I want to go there because I'm I care about the preservation of a certain perspective of the culture of Egypt and the preservation of how it's done. And I look at they have the procedures that they use. Some are bureaucratic handicaps, but others are really surrounding protection. But I look at the work of Graham and I look at the work of Robert and John Anthony West, and I look at this work and I walk the ground. I go over there and I can feel that there is something happening. A lot of things that I don't really understand about myself, Art. Things that I sense and feel since I've been through these near-death experiences and the things that go on that that literally let them walking through different levels of time and the things that I sense. I know something's happening.

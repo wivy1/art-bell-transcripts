@@ -955,13 +955,31 @@ Oh, good. Good.
 But you've got to admit, caller, those numbers are just flat frightening.
 
 [02:16:05] Caller 9 (Kevin):  
-They're way off the chart. It's unbelievable. It's
+They're way off the chart. It's
+
+[02:16:08] Art Bell:  
+Yeah.
+
+[02:16:08] Caller 9 (Kevin):  
+Unbelievable. It's
 
 [02:16:11] William Louis McDonald:  
-It's way past depression. It's way past diabetes. It's way past all of the other
+It's way past depression. It's way past diabetes.
+
+[02:16:14] Caller 9 (Kevin):  
+Right.
+
+[02:16:14] William Louis McDonald:  
+It's way past all of the other-
 
 [02:16:17] Art Bell:  
-Cancer. You mentioned cancer. It's way past cancer. We've had an explosion in cancer, 300%, something like that in men. But it's way past that. It's way past everything.
+Cancer. You mentioned cancer.
+
+[02:16:19] William Louis McDonald:  
+Oh, way past can-
+
+[02:16:19] Art Bell:  
+It's way past cancer. We've had an explosion in cancer, 300%, something like that in men. But it's way past that. It's way past everything.
 
 [02:16:27] William Louis McDonald:  
 Yeah. Well, part of the problem with cancer, Art, and a lot of people don't realize this. And also, UFO community. Hey, everybody's dying of cancer. Let me explain something to everybody. If you live long enough, you have a fifty-fifty shot at getting cancer anyway. Death by natural causes includes a lot of cancers,

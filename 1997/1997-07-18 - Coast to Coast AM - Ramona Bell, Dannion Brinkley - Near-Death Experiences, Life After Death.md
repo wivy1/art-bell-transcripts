@@ -1136,7 +1136,13 @@ Let me tell you something, Dannion. There was a UPI story yesterday. I don't kno
 I can believe it.
 
 [02:14:19] Art Bell:  
-The technicians that came to get his body finally heard him screaming. They pulled him out. One of the technicians had a heart attack on the spot and died. And this man lives now. This was just the other day. These things do happen.
+The technicians that came to get his body finally heard him screaming. They pulled him out. One of the technicians had a heart attack on the spot and died.
+
+[02:14:33] Dannion Brinkley:  
+Bless him.
+
+[02:14:34] Art Bell:  
+And this man lives now. This was just the other day. These things do happen.
 
 [02:14:40] Dannion Brinkley:  
 Oh, there's no question about it. It happens every day. When I began hospice, when I came back, I ended up in my body. They had to rush me in and stabilize me and put oxygen and pump on my chest a little. And then they put me in intensive care. And then I started my recovery. And as I started coming back after six days of paralysis and then months and months of having to think about it every day, I met Raymond. Then I started to do hospice work, and I think, arguably, was because I missed the place so much that I wanted to be close to people who were going back there, so that I could talk to them and I could see what they experienced and people being resuscitated. And now I'm in my 18th year as a hospice volunteer, and I love to be around people who are getting ready to make their transition because there I make a difference. Remember the panoramic life review. You're not only going to see your whole life pass before you. You're going to see yourself from a second person's point of view. Then you're going to become every person that you've ever encountered. Then you will judge yourself. And you get a chance to realize that if I'm going to be every person I've been encounter, then my whole way I treat people, and the whole way I focus on helping, and having gone through two near-death experiences, and having gone through that one, I found that people in crisis and trying to make the right decisions about hospice programs and what to do with Medicaid and Medicare or alternative therapies, that I was like a stabilizing factor because I'm not afraid to die. I've had this experience.
@@ -2353,10 +2359,10 @@ I believe this. You know, Art. After going there for years and years, and having
 And I know you have an orphanage in Cairo, don't you?
 
 [04:39:20] Dannion Brinkley:  
-Yeah. Support these issues, and I try to give back to these people because they're there guarding treasures of the whole world, the best state know-how with the money that they have. And I every time I hear this stuff, it's not the person that I know or the things that I go and see. I have seen things that are more wilder, that are wilder. Unfolding over there, and then I even hear on your show.
+Yeah. Support these issues, and I try to give back to these people because they're there guarding treasures of the whole world, the best state know-how with the money that they have. And I every time I hear this stuff, it's not the person that I know or the things that I go and see. I have seen things that are more wilder, that are wilder, that's unfolding over there, and then I even hear on your show.
 
 [04:39:49] Art Bell:  
-I know that you're close to Zahi, so you may not want to answer this, or you may want to answer it, or respond to it, or not. I don't. It doesn't matter. But I'll say it anyway. There are charges made by people that organizations, institutions, people with money are invited to Giza to do experimental work, to do X-ray photography, all that sort of thing, looking inward toward an exploration of this or that. And a lot of money is spent. People go over there and do that preliminary work, and then get tossed out of Giza, with the follow-up work then being done by Zahi and company. Would you respond to that?
+All right. I know that you're close to Zahi, so you may not want to answer this, or you may want to answer it, or respond to it, or not. I don't. It doesn't matter. But I'll say it anyway. There are charges made by people that organizations, institutions, people with money are invited to Giza to do experimental work, to do X-ray photography, all that sort of thing, looking inward toward an exploration of this or that. And a lot of money is spent. People go over there and do that preliminary work, and then get tossed out of Giza, with the follow-up work then being done by Zahi and company. Would you respond to that?
 
 [04:40:41] Dannion Brinkley:  
 Well, I can look at it from all the experience. I can't say that maybe that has not happened. I can't say that because there's a lot of things that goes on in digs and sites and universities and people with grants. And I'm not saying that if there was a major discovery that someone in the hierarchy of Egyptology, like in any other one, tries to take more credit than the other. I mean, there's a lot of competition and pride in those kinds of lot of professions,

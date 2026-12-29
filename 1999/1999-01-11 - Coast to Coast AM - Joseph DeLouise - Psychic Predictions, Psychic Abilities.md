@@ -2122,7 +2122,7 @@ Yeah, but
 But it comes through the air like a radio wave
 
 [02:10:13] Art Bell:  
-Through the air like radio. That's
+Through the air like radio. That's possible.
 
 [02:10:15] Joseph DeLouise:  
 Or like a radio wave or some kind of wave that we don't have the signature on.

@@ -1525,10 +1525,16 @@ It was a stock exchange building.
 Originally, yeah, in the 19 I believe 20s, it was a stock exchange building, and then
 
 [01:24:01] Barbara McBeath:  
-Cattle and sheep, and
+For cattle and sheep, and-
 
 [01:24:03] Brendan Cook:  
-Then it switched over. It was offices. It was a bank, and then it turned into a health and human services building. So, mental health facility.
+Then it switched over. It was offices. It was a bank, and then it turned into-
+
+[01:24:10] Barbara McBeath:  
+Mental health.
+
+[01:24:10] Brendan Cook:  
+A health and human services building. So, mental health facility.
 
 [01:24:13] Art Bell:  
 No kidding.
@@ -2959,10 +2965,16 @@ True, I've never thought of that. That's probably an imprint. Then there. Well, 
 You're very welcome. And I didn't mean to answer the question for you, but I'm doing it.
 
 [02:24:43] Caller 19 (Cat):  
-Oh, no. Well, right. No, I just wanted to know if maybe I could pick it up better, or it's probably and
+Oh, no. Well, right. No, I just wanted to know if maybe I could pick it up better, or it's probably-
 
 [02:24:49] Art Bell:  
-Recorded over. You would have to imagine because it's been recorded so many times that it is exactly that. You guys would agree, I'm sure, right?
+It-
+
+[02:24:49] Caller 19 (Cat):  
+Been recorded over.
+
+[02:24:49] Art Bell:  
+Yeah, you would have to imagine because it's been recorded so many times that it is exactly that. You guys would agree, I'm sure, right?
 
 [02:24:57] Brendan Cook:  
 Oh yes, yes, definitely.

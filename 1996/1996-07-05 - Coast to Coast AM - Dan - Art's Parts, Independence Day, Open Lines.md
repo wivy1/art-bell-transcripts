@@ -799,10 +799,16 @@ Well, it was. It became much more apparent over over as the time that I started 
 Yes. So all right, look. Did the DIA mention me?
 
 [01:07:32] Dan:  
-No. They mentioned they were just interested if I had any conversations with a scientific journalist.
+No. They mentioned they were just interested if I had any conversations with a scientific journalist on the East Coast.
 
 [01:07:40] Art Bell:  
-Yeah. Yeah. It figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
+Named Linda Howe, yeah.
+
+[01:07:42] Dan:  
+Yeah.
+
+[01:07:43] Art Bell:  
+That figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
 
 [01:08:15] Dan:  
 Well, I've given Linda quite a number of contacts back into Sandia and back into Los Alamos, getting around some of the people that she's talked to, because she's talked primarily to the heads of the departments,

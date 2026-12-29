@@ -596,10 +596,16 @@ I got what I asked for.
 That's right, and and.
 
 [00:59:09] Art Bell:  
-Meaning he asked NASA for the very worst faxes
+Meaning he asked NASA for the very worst faxes that you fi-
 
 [00:59:13] Lindsey Tackett:  
-That you. That's right. He asked. His exact words were, I wanted, I wanted the absolute, the most tirating, rampaging. Whatever the way he wanted, that he wanted the worst of the bunch. And his exact words were, NASA gave me about two dozen of the best ones that they could find. Worst. Well, he said best, the best ones that they could find.
+That's right. He asked. His exact words were, I wanted, I wanted the absolute, the most tirating, rampaging, what- however the way he worded it, he wanted the worst of the bunch. And his exact words were, NASA gave me about two dozen of the best ones that they could find.
+
+[00:59:31] Art Bell:  
+Worst.
+
+[00:59:32] Lindsey Tackett:  
+Well, he said best, the best ones that they could find.
 
 [00:59:34] Art Bell:  
 His language translating to the most irate.
@@ -659,13 +665,13 @@ No, it was March 21, 1996. We held-
 Right.
 
 [01:02:22] Richard C. Hoagland:  
-at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable. It was it
+at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable?
 
-[01:02:51] Lindsey Tackett:  
-Was atrocious,
+[01:02:50] Lindsey Tackett:  
+It was, it was atrocious, more or less.
 
 [01:02:53] Richard C. Hoagland:  
-More or less. What did he say?
+What did he say?
 
 [01:02:53] Lindsey Tackett:  
 Well, he said that he couldn't see anything. You were just pointing out to him natural structures, and and you were a charlatan. You were pointing out things that had no consequence as being unnatural or alien structures. Which I commented and said, look, Mr. Rosenthal, you can see a shadow on the shard, and that's what's questioning me because I wonder I wanted that explained. If that's just an artifact, which it ought, then why in the heck does it have a shadow?
@@ -1178,13 +1184,19 @@ That's exactly what we're doing, and the only salvation is a press which will gi
 Well, particularly, Richard, at a national level. I mean, you assume that ethical journalism perhaps takes a bit of a slip occasionally as you get to the lower levels, but at the highest level, you would expect the highest level of journalistic integrity. And if the opposite is true, if there's no longer any difference between the news areas and the op-ed or editorial areas, then a very, very profound, dangerous thing has occurred in America, and that's the central theme I think of what we should be driving at here. Not picking apart the article for all its slanted content, but instead complaining about where journalism is going. And if we can prove it in this case, Richard, it's kind of like UFOs. You know, if you've got one in your hand, if the government has one, then that's all you need.
 
 [01:40:06] Richard C. Hoagland:  
-Well, as my grandmother used to say, it only takes one white crow to prove all crows are black.
+Well, as my grandmother used to say, it only takes one white crow to prove all crows-
+
+[01:40:12] Art Bell:  
+Are-
+
+[01:40:12] Richard C. Hoagland:  
+Black.
 
 [01:40:13] Art Bell:  
-That's right. That's that's
+That's right. That's exactly right.
 
 [01:40:14] Richard C. Hoagland:  
-Exactly in this case because sometimes of the excruciating experience I put your audience through. There's an awful lot of people in America who know exactly and remember exactly what I say, what I believe, what I distrust, what I suspect, what I will not put confidentiality. In other words, I try to stick to the facts. This article is such a blatant contradiction of the experience of your audience in terms of our discussions that it really does make a wonderful test case for the biases. Even if we didn't have Lindsey Tackett's reporting, that in fact Mr. Rosenthal is not only free with his opinions, he is proud of his opinions in his reporting. This is very strange.
+In this case because sometimes of the excruciating experience I put your audience through. There's an awful lot of people in America who know exactly and remember exactly what I say, what I believe, what I distrust, what I suspect, what I will not put confidentiality. In other words, I try to stick to the facts. This article is such a blatant contradiction of the experience of your audience in terms of our discussions that it really does make a wonderful test case for the biases. Even if we didn't have Lindsey Tackett's reporting, that in fact Mr. Rosenthal is not only free with his opinions, he is proud of his opinions in his reporting. This is very strange.
 
 [01:41:00] Art Bell:  
 No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. "Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo 1, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is CBC.

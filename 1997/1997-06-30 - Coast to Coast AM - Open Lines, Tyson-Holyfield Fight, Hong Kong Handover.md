@@ -440,7 +440,13 @@ And the Cold War is supposedly over,
 Mm-hmm.
 
 [00:33:33] Caller 5:  
-And a lot of the secrecy was due to the Cold War. But some of my friends, when we compared notes and got talking, a lot of the things that have been questioned, people have been not sure of or wondering about. We've talked it over for years, and one of the things one of my friends was involved in development of secret craft. I guess you'd call spacecraft that were tested in the Nevada Test Range, Area 51. I don't know for sure. He wouldn't talk about the exact area, but he said that they had developed three configurations, and these are the things that are silent. They got a lot of lights on them, and they've been observed by including me. Yeah, in Nevada, and he also informed me recently that there were so darn many people with cameras and sneaking around some of these sites that they moved the whole thing down to Arizona.
+And a lot of the secrecy was due to the Cold War. But some of my friends, when we compared notes and got talking, a lot of the things that have been questioned, people have been not sure of or wondering about. We've talked it over for years, and one of the things one of my friends was involved in development of secret craft. I guess you'd call spacecraft that were tested in the Nevada Test Range, Area 51. I don't know for sure. He wouldn't talk about the exact area, but he said that they had developed three configurations, and these are the things that are silent. They got a lot of lights on them, and they've been observed by many people.
+
+[00:34:32] Art Bell:  
+Including me.
+
+[00:34:33] Caller 5:  
+Yeah, in Nevada, and he also informed me recently that there were so darn many people with cameras and sneaking around some of these sites that they moved the whole thing down to Arizona.
 
 [00:34:49] Art Bell:  
 I heard it went to Utah. Well, frankly, I think it's still right where it always was.

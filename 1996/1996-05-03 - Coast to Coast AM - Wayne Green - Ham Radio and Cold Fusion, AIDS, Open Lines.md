@@ -1718,7 +1718,7 @@ That's amazing. I would love to read it myself.
 Well, I have made an arrangement with a fellow, and for 28 bucks, postage paid, I can send them.
 
 [01:35:44] Art Bell:  
-I can-
+I can- I certainly can do that.
 
 [01:35:44] Wayne Green:  
 And this fellow naturally wants to remain

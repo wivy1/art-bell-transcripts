@@ -3925,9 +3925,15 @@ Yeah.
 The parent loads it into the system. So, in other words, it requires parental intervention.
 
 [02:57:40] Caller 37 (Mark):  
-Yeah, the parent, you know, the and and there are some kids. I mean, like kids learn so much about computers and schools nowadays and everything.
+Yeah, the parent, you know, the and and there are some kids. I mean, like kids learn so much about computers and schools nowadays-
 
 [02:57:48] Art Bell:  
+That's right.
+
+[02:57:48] Caller 37 (Mark):  
+And everything.
+
+[02:57:49] Art Bell:  
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
 
 [02:57:56] Caller 37 (Mark):  
