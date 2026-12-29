@@ -414,10 +414,10 @@ Yes,
 The McDaniel Report, he spends an entire chapter as an independent referee, simply looking at Carl's behavior vis-a-vis Cydonia. He and Sagan are peers. You know they are in the academic club. Remember, I am not in the academic club. It may be, and again, this is speculation, that some of the severe criticism of Carl from Dr. McDaniel in the McDaniel Report, which was hand delivered to NASA headquarters hours before Mars Observer disappeared a couple years ago, some of that criticism has found its way home, and that what Carl is attempting to do is to maintain a really objective perspective for historians, such that no matter how this comes out, Carl will be on the side of the angels. Carl will come out looking like he wants to look, which is he wants to look scientific and objective. And so, in future years, regardless of whether I'm right or wrong, Carl can always be viewed historically as someone who tried to maintain objectivity and who, although he held one point of view, said objectively in the latter decade of the 20th century that, in fact, he might be wrong.
 
 [00:44:42] Art Bell:  
-Let's try the same thing out on you, same test, Richard. We've seen the photographs. We've heard you, many of us, many times. Could you be wrong about
+Let's try the same thing out on you, same test, Richard. We've seen the photographs. We've heard you, many of us, many times. Could you be wrong?
 
 [00:44:51] Richard C. Hoagland:  
-Which part?
+About which part?
 
 [00:44:53] Art Bell:  
 About the part that says there are these large protrusions on the moon, These large structures. Could you be wrong?
@@ -1139,10 +1139,16 @@ Ah, that's what I thought.
 All right.
 
 [01:14:04] Art Bell:  
-That's what I thought.
+That's what I thought when I heard it.
 
 [01:14:05] Richard C. Hoagland:  
-All it is is the mediating transfer medium. The ZPF, the zero-point function, the zero point energy, is the boundary, the interface, the layer, between the invisible hyperdimensions that I'm talking about and the visible reality of physics and the universe that we all can see? Why do all these energy events occur at 19.5 all over the solar system?
+All it is is the mediating transfer medium. The ZPF, the zero-point function, the zero point energy, is the boundary, the interface, the layer, between the invisible hyperdimensions that I'm talking about,
+
+[01:14:23] Art Bell:  
+Mm-hmm.
+
+[01:14:23] Richard C. Hoagland:  
+And the visible reality of physics and the universe that we all can see. Why do all these energy events occur at 19.5 all over the solar system?
 
 [01:14:33] Art Bell:  
 Yes, why do they?
@@ -1824,7 +1830,13 @@ Well, here is the quintessence of the predictive model of hyperdimensional physi
 Right?
 
 [01:50:07] Richard C. Hoagland:  
-The spinning balls. What was one of the first things after they rounded the moon that the flight directors had them turn off in both spacecraft to save electricity and water. They powered down everything, including, including, what are called the inertial platforms.
+The spinning balls. What was one of the first things after they rounded the moon that the flight directors had them turn off in both spacecraft to save electricity and water? They powered down everything, including-
+
+[01:50:23] Art Bell:  
+Minimal.
+
+[01:50:24] Richard C. Hoagland:  
+Including what are called the inertial platforms.
 
 [01:50:28] Art Bell:  
 Right.

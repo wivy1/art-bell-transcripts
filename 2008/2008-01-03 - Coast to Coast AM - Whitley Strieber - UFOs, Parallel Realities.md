@@ -86,7 +86,13 @@ You know, the very fastest, biggest engines that run on the biggest high-test ga
 And then I was reading. I was in the library reading an article. It was Popular Mechanics, or Popular Science. You know the talk show, the TV guy named Jay Leno that collects cars.
 
 [00:16:30] Art Bell:  
-I've heard of him. Yes, Jay Leno. Yes.
+I've heard of him. Yes.
+
+[00:16:31] Caller 1:  
+Yeah.
+
+[00:16:31] Art Bell:  
+Jay Leno. Yes.
 
 [00:16:32] Caller 1:  
 Claiming he's driving 10 days at that time. He's probably still driving it. A car that gets 75 mile-75.8 or 10 miles on a gallon of hydrogen.

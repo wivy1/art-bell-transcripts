@@ -416,9 +416,15 @@ Does what is suggested and what we see on the side scan radar and all the rest o
 Yes, it does. I mean, again, this has been a primary focus for me for the last four or five years. Has been the quest that has led to the new book Underworld and the point of Underworld.
 
 [00:54:37] Art Bell:  
-By the way, how did you begin this quest? I mean, why suddenly looking under?
+By the way, how did you begin this quest? I mean, why suddenly looking under the -
 
 [00:54:43] Graham Hancock:  
+Underwater.
+
+[00:54:43] Art Bell:  
+Yeah.
+
+[00:54:44] Graham Hancock:  
 Well, it was partly - it was a number of things. It was partly a reaction to my critics, and I have many of those who said, "Listen, Hancock is talking about lost civilizations, and he's comparing strange similarities all around the world. And well and good, but he's not giving us any hard evidence." So I looked long and hard at the mythology of the world, which is dominated by flood myths, and which speaks of a terrible series of cataclysms that destroyed a former civilization. It's amazing how many myths and traditions there are around the world like this. So that what they all have in common is that that civilization was destroyed by water, was destroyed by being covered by the sea, by the ocean. And I asked myself, "could this ever have happened within the reasonable past of our culture as we know it?" And true enough, it did happen at the end of the ice age between roughly 17,000 and 7,000 years ago. There was this 400-foot rise in sea level, and a staggering amount of land went underwater and disappeared from view.
 
 And archaeologists will tell you, hey, we've got that tape too. We have marine archaeologists, and they've explored underwater. Well, no, they haven't really explored underwater. There is marine archaeology; they do good work, but more than 90% of it is concerned with looking for shipwrecks. And the place you look for shipwrecks is not necessarily the place you look for lost civilizations. The marine archaeology that's been done specifically looking for sites on those areas of land that were flooded at the end of the ice age is an extremely tiny proportion of the whole, and set against the more than 10 million square miles of good land that were washed away and covered at the end of the ice age, it's infinitesimally small. They've hardly touched it. Virtually the entire coast of India, vast coastline, has just never been inspected by archaeologists at all. For example, same with Africa, same with Southeast Asia, and oddly enough, in India, in the two places that have been inspected, we found extremely unexpected underwater ruins, which don't make sense at all.
@@ -975,7 +981,13 @@ Yeah.
 In specific directions for -
 
 [01:54:02] Graham Hancock:  
-Yes, that's right. Huge forces are at work, which is very hard for any individual to deal with. So what I come back to is, what is the sphere in which an individual can operate, and that's in the immediate sphere that surrounds us. And if we take the trouble to make that better, if everybody takes the trouble to make that better, and I know it sounds wishy washy, but it's true. If everybody takes the trouble to make that better, then it is going to change the world. It is going to change the world. But if we give up and we don't hope and we don't believe that we can do something, if we just feel utterly powerless and don't bother, then of course the world will go along on its present direction.
+That's right. Huge forces are at work, which it's very hard for -
+
+[01:54:04] Art Bell:  
+Yes.
+
+[01:54:05] Graham Hancock:  
+For any individual to deal with. So what I come back to is, what is the sphere in which an individual can operate, and that's in the immediate sphere that surrounds us. And if we take the trouble to make that better, if everybody takes the trouble to make that better, and I know it sounds wishy washy, but it's true. If everybody takes the trouble to make that better, then it is going to change the world. It is going to change the world. But if we give up and we don't hope and we don't believe that we can do something, if we just feel utterly powerless and don't bother, then of course the world will go along on its present direction.
 
 [01:54:42] Art Bell:  
 And its present direction is very worrisome.

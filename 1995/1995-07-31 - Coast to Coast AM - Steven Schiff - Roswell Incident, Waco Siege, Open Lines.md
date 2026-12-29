@@ -1670,7 +1670,13 @@ And let me tell you where my anger comes in as a German national. I have relativ
 That the attitude that you take is not one of Democrat against Republican, but one of them against us. By that I mean the elite in Washington, D.C. who have truly no concern whatsoever for you or Mr. Art Bell or for others of your nationality.
 
 [02:12:04] Caller 13 (Doc Democrat):  
-Okay, we got your point. Now hold it right there. Number one, Mr. Schumer is Jewish. That's right.
+Okay, we got your point. Now hold it right there. Number one, Mr. Schumer is Jewish.
+
+[02:12:09] Caller 14 (Peter):  
+That's right.
+
+[02:12:09] Caller 13 (Doc Democrat):  
+So he definitely-
 
 [02:12:10] Caller 14 (Peter):  
 That's exactly what I'm telling you.
@@ -2632,8 +2638,8 @@ Hi, Art. I'm calling from Fairbanks.
 [03:00:10] Art Bell:  
 Fairbanks, Alaska. Yes.
 
-[03:00:13] Caller 27:  
-One thing that really bothers me, and I haven't heard anybody really comment on. Maybe I've just missed it, but I get very angry and tired of hearing the cop-out by Doc Democrat, people such as that, saying, "Well, Janet Reno didn't know what the gas was all about." Why? I mean, this is a lady that is the top decision maker, and she they are going to allow whether it be Congress or anyone else to use a cop-out. I didn't know what it was, and then they keep referring to the fact that her biggest concern was molestation of the children. That would have been a concern of mine had I been the proper law enforcement agency that should have been looking into that. But that is not a federal offense. That feds crossed the line to go after child molester. That would have been the Texas Rangers or the police officers within that area, which had checked on it and had found no sign of it.
+[03:00:11] Caller 27:  
+Yes. One thing that really bothers me, and I haven't heard anybody really comment on. Maybe I've just missed it, but I get very angry and tired of hearing the cop-out by Doc Democrat, people such as that, saying, "Well, Janet Reno didn't know what the gas was all about." Why? I mean, this is a lady that is the top decision maker, and she they are going to allow whether it be Congress or anyone else to use a cop-out. I didn't know what it was, and then they keep referring to the fact that her biggest concern was molestation of the children. That would have been a concern of mine had I been the proper law enforcement agency that should have been looking into that. But that is not a federal offense. That feds crossed the line to go after child molester. That would have been the Texas Rangers or the police officers within that area, which had checked on it and had found no sign of it.
 
 [03:01:13] Art Bell:  
 I know, but even even whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
@@ -2942,8 +2948,8 @@ And they sure look real to me. And why couldn't they enter this evidence?
 [03:22:32] Art Bell:  
 Because, in some cases, for example, the famous scene where the tank is seen coming out on the Thompson tape with a flame.
 
-[03:22:43] Caller 34:  
-Right.
+[03:22:42] Caller 34:  
+Uh-huh. Right.
 
 [03:22:43] Art Bell:  
 If- there, there is more to that video, and if you keep watching, there is a piece of drywall burning and hanging on the tank, but Linda Thompson never shows that in her tape. Oh.

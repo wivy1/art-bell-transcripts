@@ -140,10 +140,10 @@ That's fine.
 Okay, and let's see. Oh, the other one, the cataclysm topic. It's interesting. It keeps coming up because I've got some thoughts on it myself. I make no claim to being a great clairvoyant or anything like that, but every now and then I get nudges myself when I keep coming up, hitting something coming up. I know somewhere around 2004 is what I keep getting, but I can't get a picture of it or anything.
 
 [00:25:01] Art Bell:  
-Well, you and I are exactly alike. Thank you. I too don't know, but I keep getting glimpses of it. Interesting way to put it. There is something out there, something coming, something looming. You can feel it, can't you? But you can't quite put your finger on it. And I am not Gordon-Michael, nor am I Ed Dames. I just know it so, and that to me makes it all the more powerful. I am not a psychic. I am not a Dannion. East of the Rockies, you're on the air.
+Well, you and I are exactly alike. Thank you. I too don't know, but I keep getting glimpses of it. Interesting way to put it. There is something out there, something coming, something looming. You can feel it, can't you? But you can't quite put your finger on it. And I am not Gordon-Michael, nor am I Ed Dames. I just know it so, and that to me makes it all the more powerful. I am not a psychic. I am not a Dannion. East of the Rockies, you're on the air. Hi.
 
 [00:25:41] Caller 3 (Brian):  
-Hi. Yeah. Yeah. This is Brian from South Carolina.
+Yeah. Yeah. This is Brian from South Carolina.
 
 [00:25:44] Art Bell:  
 Yes, Brian.
@@ -505,14 +505,14 @@ It's been a very bad week for military aviation.
 [00:36:36] Caller 6 (Matt):  
 I just went to Ellsworth Air Force Base a few months ago. Saw the B-1 flight line.
 
-[00:36:45] Art Bell:  
-And yeah,
+[00:36:46] Art Bell:  
+And?
 
-[00:36:47] Caller 6 (Matt):  
-Just a comment.
+[00:36:46] Caller 6 (Matt):  
+Yeah, just a comment. That's pretty interesting.
 
 [00:36:48] Art Bell:  
-That's pretty interesting. All right, well, thank you very much for the call. Yeah, I have no idea. I have no idea. Very, very, very bad luck for military aviation. Now these things seem to go in cycles, both civilian and military aviation. And for a long time, everything is okay, and then suddenly the roof caves in. Why that occurs, I don't know. It's like life: the good and the bad all at once. Why? East of the Rockies, you're on the air. Hi.
+Okay. All right, well, thank you very much for the call. Yeah, I have no idea. I have no idea. Very, very, very bad luck for military aviation. Now these things seem to go in cycles, both civilian and military aviation. And for a long time, everything is okay, and then suddenly the roof caves in. Why that occurs, I don't know. It's like life: the good and the bad all at once. Why? East of the Rockies, you're on the air. Hi.
 
 [00:37:19] Caller 7:  
 Well, hi, Art. How are you doing?
@@ -1325,7 +1325,13 @@ And they have just said, you know, they have seen this not only in space, but th
 I know. I've heard the same thing always privately from astronauts. I'm going to be interviewing a couple shortly. I'm looking forward to it. First-time caller line. You're on the air with Gordon-Michael Scallion. Good morning.
 
 [02:31:28] Caller 12 (John):  
-Ah, hello. Hello. My name is John. I'm calling from San Diego.
+Ah, hello. Yes.
+
+[02:31:29] Art Bell:  
+Hello. Yes.
+
+[02:31:29] Caller 12 (John):  
+My name is John. I'm calling from San Diego.
 
 [02:31:31] Art Bell:  
 Hi, John.

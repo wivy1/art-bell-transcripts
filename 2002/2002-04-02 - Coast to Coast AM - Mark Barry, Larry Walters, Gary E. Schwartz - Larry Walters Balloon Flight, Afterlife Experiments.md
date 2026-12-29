@@ -1118,7 +1118,19 @@ Right.
 So that's the logic of what leads us to realize that when we literally die, we don't lose the history of our neurons or the history of our ears or the history of our eyes. All that information is preserved as a system, a living energy system, in the quote vacuum of space. That's the explanation.
 
 [01:11:53] Art Bell:  
-Right. When you investigated people like John Edward, sure, Laurie Campbell, I guess, Susy Smith, so many of these mediums that you investigated, you haven't got around to some of them yet, but this would be enough. When you went to investigate them, how did you investigate them, and what were your findings?
+All right. When you investigated people like a John Edward,
+
+[01:12:00] Gary E. Schwartz:  
+Sure.
+
+[01:12:00] Art Bell:  
+And Laurie Campbell, I guess,
+
+[01:12:03] Gary E. Schwartz:  
+Mm-hmm.
+
+[01:12:03] Art Bell:  
+Susy Smith, so many of these mediums that you investigated, you haven't got around to some of them yet, but this would be enough. When you went to investigate them, how did you investigate them, and what were your findings?
 
 [01:12:19] Gary E. Schwartz:  
 Okay. Well, the best way to explain this is to pick like a prototypic experiment, because the first thing that you have to do with these mediums is you have to rule out any possibility that what they're doing is that they're engaged in fraud.
@@ -1639,8 +1651,8 @@ Yes, and when she had been a teenager, some kids had teased her, and guess who s
 [01:39:40] Art Bell:  
 Oh mackerel!
 
-[01:39:42] Gary E. Schwartz:  
-That kind of data, you see, is just more than jaw dropping.
+[01:39:41] Gary E. Schwartz:  
+Now, that kind of data, you see, is just more than jaw dropping.
 
 [01:39:48] Art Bell:  
 Yeah, it's more than jaw dropping. You must have even gone back on yourself and said, "No, he has to have gotten this information some other-"
@@ -1712,7 +1724,13 @@ Yeah, the p-values are in the billions or trillions in terms of this occurring b
 I bet, I bet. So, oh my.
 
 [01:43:15] Gary E. Schwartz:  
-So you know, once you've done enough of these studies, you know what happens is I ended up surrendering to the data. I finally said, I give up. I give up. Yeah. Something's going on.
+So you know, once you've done enough of these studies, you know what happens is I ended up surrendering to the data. I finally said, I give up. I give up.
+
+[01:43:26] Art Bell:  
+Yeah.
+
+[01:43:27] Gary E. Schwartz:  
+Something's going on.
 
 [01:43:29] Art Bell:  
 All right, hold it right there. That's a good place to hold it. Actually, I'm going to gather my thoughts together. The odds of that, of course, as he said, millions or trillions for individual data under either one of the conditions described. All of this would seem to support, with absolute proof, the existence of consciousness following death. That is no that's no trivial matter to be sure. I'm Art Bell. This is Coast to Coast AM.
@@ -1804,7 +1822,13 @@ Right.
 That would do it. All right. So, was the initial reason for this experiment, this long-distance experiment, to determine if distance was any factor at all?
 
 [01:51:12] Gary E. Schwartz:  
-Yes. It was part of the reason.
+Yes.
+
+[01:51:12] Art Bell:  
+It was.
+
+[01:51:13] Gary E. Schwartz:  
+Part of the reason was-
 
 [01:51:14] Art Bell:  
 But you ended up with unintended consequences.

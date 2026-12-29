@@ -246,10 +246,10 @@ All right, back away from your phone a little bit. You're too loud.
 Okay.
 
 [00:34:33] Art Bell:  
-Yeah. Yeah.
+Yeah.
 
 [00:34:35] Caller 7 (Randy):  
-It's. I really appreciate the kind words that you say about, especially our area forecast discussions, because a lot of us put a lot of thought into that now that it's a public product.
+Yeah, it's- I really appreciate the kind words that you say about, especially our area forecast discussions, because a lot of us put a lot of thought into that now that it's a public product.
 
 [00:34:46] Art Bell:  
 I know, and I don't think that many people read it, and I'm trying to urge them to. It's really interesting. I mean, it's like getting inside the forecaster's mind.
@@ -2255,7 +2255,13 @@ There are some people who say maybe if there was a God, He set in motion evoluti
 Yeah, and I think that also John Muir about 100 and something years ago came up with the concept of that there was not a creation and then it stopped and then the world now we're living in what's created, but that it's a continual process of creation, and I think possibly he was not the first to come up with that. But as far as I know, he was. And so, if you look at it from that point of view, a lot of things, like, for instance, things you refer to as mistakes. Obviously, if something bad happens to me or you, we refer to that that was a mistake, or someone did something.
 
 [02:25:52] Art Bell:  
-No, no, no, no, no, no. No, no, no. She was talking about things like the appendix.
+No, no, no, no, no, no.
+
+[02:25:53] Caller 11:  
+From a larger-
+
+[02:25:54] Art Bell:  
+No, no, no. She was talking about things like the appendix.
 
 [02:25:57] Caller 11:  
 Right. Exactly. Well, I was going to use your what you spoke about. The appendix was actually very brilliant in a way because if you look at the appendix as an analogy, a lot of from a lot of old-fashioned viewpoints, they used to be viewed Antarctica or the Arctic as wastelands. They were sort of useless, or volcanoes and earthquakes were just useless and terrifying things that served no purpose, and now we can see that Antarctica regulates our climate. Now we can see that volcanoes actually created our climate. We wouldn't breathe if it weren't for volcanoes.

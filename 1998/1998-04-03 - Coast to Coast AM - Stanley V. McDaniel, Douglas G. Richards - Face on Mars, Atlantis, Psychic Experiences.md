@@ -308,7 +308,13 @@ Of course.
 Yeah.
 
 [00:32:42] Art Bell:  
-So that's just a silly rumor. So you are confident then that? Tell me a little bit about the procedure. When this is received, it will then be bounced by microwave and satellite and other directions to get it to Dr. Malin. First, is that what's going to occur?
+Um, of course.
+
+[00:32:42] Stanley V. McDaniel:  
+So that's just a silly rumor.
+
+[00:32:44] Art Bell:  
+So you are confident then that- Tell me a little bit about the procedure. When this is received, it will then be bounced by microwave and satellite and other directions to get it to Dr. Malin. First, is that what's going to occur?
 
 [00:32:58] Stanley V. McDaniel:  
 It goes into Malin Space Science Systems, and he has to process it. The data management plan for NASA requires that images of public interest should be processed within one week, as compared with the six-month allowance for other types of data. However, that's it's amazing. NASA is going to try to get it out within 24 hours.
@@ -1292,7 +1298,13 @@ Well, we covered that in the beginning of this interview.
 Oh, then I-
 
 [02:29:54] Art Bell:  
-And I think the answer is that there is no definitive answer yet to that question. Is that so, Doctor?
+And I think the answer is that there is no definitive answer yet to that-
+
+[02:29:58] Caller 2 (Richard):  
+Okay.
+
+[02:29:59] Art Bell:  
+To that question. Is that so, Doctor?
 
 [02:30:00] Douglas G. Richards:  
 Well, there's no definitive answer. If somebody has experiences like that, one that you had with everything kind of collapsing there, one of the things that, of course, is that if it only happens once, you might say, okay, this was probably precognition. If you're someone where, when you're in the room, things generally tend to collapse and computers break and cars won't start, that's become known as a poltergeist. People think of poltergeist as a ghost, but the researchers have found that it's often someone's unconscious psychokinesis ability.
@@ -1457,10 +1469,10 @@ All right.
 First question.
 
 [02:39:02] Art Bell:  
-All right.
+All right. Well, I-
 
-[02:39:02] Caller 4 (Steve):  
-Well, my second question is regarding the Earth changes and prospect of 1998, 1999, and the millennium. How likely are those to happen in his appraisal?
+[02:39:03] Caller 4 (Steve):  
+And my second question is regarding the Earth changes and prospect of 1998, 1999, and the millennium. How likely are those to happen in his appraisal?
 
 [02:39:17] Art Bell:  
 Doctor?

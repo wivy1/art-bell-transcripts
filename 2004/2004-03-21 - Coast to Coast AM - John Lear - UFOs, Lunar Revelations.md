@@ -671,13 +671,13 @@ Correct.
 Either way, you're actually seeing cross-matched souls.
 
 [00:56:51] John Lear:  
-That's what's happening.
+That's what's happening, yeah.
 
 [00:56:55] Art Bell:  
-Yeah. Well, how did you do? You know that the same way you know about the fact that we're an experiment.
+Yeah. Well, how did- do you know that the same way you know about the fact that we're an experiment?
 
 [00:57:05] John Lear:  
-Well, you just figured out. Take the facts and figured out. I mean, you know, nobody has to tell you that.
+Well, you just figure it out. Take the facts and figure it out. I mean, you know, nobody has to tell you that.
 
 [00:57:13] Art Bell:  
 Yeah, I guess not. I mean, if you accept one, then why not the other?
@@ -1064,10 +1064,10 @@ So they had this was obviously not their first crash retrieval,
 Obviously.
 
 [01:34:35] Art Bell:  
-And so
+And-
 
 [01:34:37] John Lear:  
-Doug told me the story, and I had him read Steinman's book, and he made a few corrections in Steinman's book. There's a story about helicopters coming in and flying overhead. He said no, there were no helicopters, and he also had a comment. Steinman said that they used something else to poke the lever that made the door come open, and Doug says no, no, no, that was whatever it was, welding rod or something.
+So Doug told me the story, and I had him read Steinman's book, and he made a few corrections in Steinman's book. There's a story about helicopters coming in and flying overhead. He said no, there were no helicopters, and he also had a comment. Steinman said that they used something else to poke the lever that made the door come open, and Doug says no, no, no, that was whatever it was, welding rod or something.
 
 [01:35:05] Art Bell:  
 John, your dad, what was his attitude about all of this? I've heard stories. What was your dad? Because obviously, your dad would have influenced you.

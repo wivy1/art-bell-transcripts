@@ -92,10 +92,10 @@ That's right. Remember, I said I'll buy you the best steak you've ever had in yo
 Oh, that's right. At least until then, huh?
 
 [00:18:59] Caller 2 (John):  
-Uh huh. That's right.
+Uh huh.
 
-[00:19:00] Art Bell:  
-You would be out of a job, wouldn't you?
+[00:18:59] Art Bell:  
+That's right. You would be out of a job, wouldn't you?
 
 [00:19:01] Caller 2 (John):  
 Yeah. Well, I just.
@@ -155,7 +155,13 @@ Yours wasn't too bad as they go. Anyway, what's up?
 Well, you know, I know you're doing open lines. I was on a flight from Florida up to Providence, and a craft had come alongside our aircraft.
 
 [00:20:05] Art Bell:  
-Really? On the way up. Did the pilot see it?
+Really?
+
+[00:20:06] Caller 3:  
+On the way up.
+
+[00:20:07] Art Bell:  
+Did the pilot see it?
 
 [00:20:08] Caller 3:  
 Well, I don't know. I asked the flight attendant, "Stewardess, look at this! Oh my God, it's on the wing." Well, it wasn't on the wing. I'm not going to exaggerate, but it was very close to the aircraft.
@@ -1837,8 +1843,8 @@ I never thought of any of that until you just now said it. But it does. If a liv
 [01:58:45] Evelyn Paglini:  
 It's the vibration and the energies that are left behind. Yes.
 
-[01:58:51] Art Bell:  
-That's why I like new houses. I think I love moving into homes where nobody has lived before. That's what I did in the case of this house, and it's worked out very well. It's just our vibrations are here, and they've been 99% great ones, so I think there really is there is something to that. But what about the ground upon which the house sits?
+[01:58:49] Art Bell:  
+Mm-hmm. That's why I like new houses, I think. I love moving into homes where nobody has lived before. That's what I did in the case of this house, and it's worked out very well. It's just our vibrations are here, and they've been 99% great ones, so I think there really is there is something to that. But what about the ground upon which the house sits?
 
 [01:59:13] Evelyn Paglini:  
 Oh, again, if you happen to have built a structure or a home on, let's say, a battlefield or an Indian burial ground or where an awful lot of people that had died from a plague, you're going to get that essence, that energy, back into that home. It makes no difference how much cleansing you do on the home; you have to appease the land, otherwise, it's going to continue manifestation.
@@ -1895,13 +1901,25 @@ Really?
 And I also have the five-hour crash course in the craft for those people who really want to become a student of the craft.
 
 [02:03:40] Art Bell:  
-The craft. The craft is, and we haven't really used that term until now. The craft is what it's called. I guess that's the craft of the wise.
+The craft. The craft is, and we haven't really used that term until now. The craft is what it's called. I guess that's-
 
-[02:03:50] Evelyn Paglini:  
-It means knowledge. Yeah.
+[02:03:49] Evelyn Paglini:  
+The craft of the wise. It means knowledge.
 
 [02:03:51] Art Bell:  
-How to use maybe. Maybe it's a nicer way to put it than witchcraft, I guess. But it's all one and the same. The craft. All right. So you actually have a crash course in the craft.
+Yeah, maybe, maybe-
+
+[02:03:52] Evelyn Paglini:  
+And how to use that knowledge.
+
+[02:03:52] Art Bell:  
+Maybe it's a nicer way to put it than witchcraft, I guess. But-
+
+[02:03:56] Evelyn Paglini:  
+Yes.
+
+[02:03:56] Art Bell:  
+It's all one and the same. The craft. All right. So you actually have a crash course in the craft.
 
 [02:04:00] Evelyn Paglini:  
 Yes, a five-hour crash course in the craft, beside the introduction to ritual, which is a must, and also love rituals on tape. So they want to know how to bind a person to them, how to attract a mate, how to bring more peace and harmony within their own family or in their marriage, it's all there. Step by step instructions.
@@ -2237,7 +2255,7 @@ All right. Here we go. Well, wait a minute. A couple things. On my fast blast, a
 Absolutely. I have a very large amount of my family in law enforcement, and they have called me in on cases repeatedly. I'll be more than happy to offer my assistance anytime I can.
 
 [02:23:53] Art Bell:  
-Okay, and that contact number, what, sir? All right.
+Okay, and that contact number would serve. All right. What about-
 
 [02:23:56] Evelyn Paglini:  
 You can also email me at `qep@msn.com`.

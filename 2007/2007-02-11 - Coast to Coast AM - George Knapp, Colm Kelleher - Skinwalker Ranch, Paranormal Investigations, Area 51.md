@@ -1157,10 +1157,13 @@ Well, I would say, come on in. The water's fine. However, these are treacherous 
 Yeah, that and plus what you mentioned earlier that then when you go back to another story, they're going to be tossing little green men at you for the rest of your career.
 
 [02:19:14] George Knapp:  
-That's true, and I think that that has a great deal to do with why the networks don't give it more coverage. You know that you know see a History Channel has a UFO show on every night, and they do fine work. But if we really want to generate some change to get people fired up, you need somebody like CBS News covering this stuff. When they've done UFO stories, they always get a tremendous reaction. But those network correspondents don't want to be slammed with this. I remember when 48 Hours came here to do a UFO special. They did an hour show, and of course Area 51 was part of it. They had to drag those reporters kicking and screaming into doing that program because they were worried it would follow them. It doesn't have to be that way. You know, you can do good reporting.
+That's true, and I think that that has a great deal to do with why the networks don't give it more coverage. You know that you know see a History Channel has a UFO show on every night, and they do fine work. But if we really want to generate some change to get people fired up, you need somebody like CBS News covering this stuff. When they've done UFO stories, they always get a tremendous reaction. But those network correspondents don't want to be slammed with this. I remember when 48 Hours came here to do a UFO special. They did an hour show, and of course Area 51 was part of it. They had to drag those reporters kicking and screaming into doing that program because they were worried it would follow them. It doesn't have to be that way. You know, you can do good reporting in this field.
 
 [02:19:54] Art Bell:  
 And the Peter Jennings, you remember the Peter Jennings special?
+
+[02:19:56] George Knapp:  
+Oh my God.
 
 [02:19:57] George Knapp:  
 Yeah.

@@ -2579,7 +2579,13 @@ Yeah, well, actually, it's really not a constitutional issue. It has to do with,
 Well, what do you think would happen if South Dakota said you could have all the wives you want? Don't you think the feds would step in?
 
 [02:45:07] Caller 33:  
-Well, they might, but just think back to when Utah was a territory; they had that, and it was, of course, not part of our cultural tradition until they got rid of that tradition there, the Mormon tradition. Right. They weren't admitted to the Union.
+Well, they might, but just think back to when Utah was a territory; they had that, and it was, of course, not part of our cultural tradition until they got rid of that tradition there, the Mormon tradition.
+
+[02:45:22] Art Bell:  
+Right.
+
+[02:45:22] Caller 33:  
+They weren't admitted to the Union.
 
 [02:45:24] Art Bell:  
 That's right.
@@ -2588,7 +2594,13 @@ That's right.
 Yeah. Oh, I have an amusing anecdote for you.
 
 [02:45:29] Art Bell:  
-But before we leave that, you know of no specific constitutional prohibition?
+But before we leave that,
+
+[02:45:31] Caller 33:  
+Uh-huh.
+
+[02:45:31] Art Bell:  
+You know of no specific constitutional prohibition?
 
 [02:45:36] Caller 33:  
 No, no.

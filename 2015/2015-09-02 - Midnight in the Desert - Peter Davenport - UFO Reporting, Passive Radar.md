@@ -452,7 +452,7 @@ You've got credible sources on that?
 Absolutely. I have played on your program before that audio clip of my conversation with that U.S. Air Force airman who was involved in the intercept. He was involved in the launch of the F-15s out of Luke Air Force Base, and he asserted that the reason that the F-15s were launched because Luke Air Force Base in 1997 was exclusively an F-16 training base. They didn't even have F-15s. And I debated, or was on a radio program based in Phoenix at the time with a public affairs officer, a young woman from the U.S. Air Force, and she made that point. And I said, "Well, that is true. I accept your point. However, I said, 'Are you familiar with the Air Force One and Air Force Two protection group? Had aircraft on your base that night, the night of the Phoenix Lights, at which point she could hear her mother's voice calling her away from the phone. I'm speaking facetiously, of course, but she refused to continue in that conversation on a live radio program because it was an issue that she couldn't talk about. When the president or vice president or any dignitary flies, they are protected as aggressively when they're in the air as they are when they're on the ground, and the way they're protected is with not just one or two aircraft, but with a fleet of aircraft that includes an AWACS to be able to reach out 500 or a thousand miles to look for any bogies or bad guys, and in addition, doesn't do any good to have AWACS if you don't have fighter jets that are heavily armed, prepared to bring something down if it gets anywhere close to the president's aircraft.
 
 [00:57:14] Art Bell:  
-That's correct, and we rarely launch F-15s or F-16s to go see about flares, right? I mean, it is one military.
+That's correct, and we, we rarely launch F-15s or 16s to go see about flares, right? I mean, it is one military.
 
 [00:57:23] Peter Davenport:  
 Exactly, and I have my read of the events. Is the reason Luke Air Force Base scrambled the F-15s is because they were on hot pads, fueled, armed, ready to go, because they were part of the president's Air Force One protection group, and they have to be ready, 24 hours a day, to launch. If the president gets a sudden hankering for a Big Mac, they have to be in the air within minutes, prepared to rendezvous with Air Force One when it takes off.
@@ -1019,10 +1019,10 @@ Yeah. Well, the one thing I see immediately is the leader in the Soviet Union, t
 So, is it your view that we're headed right back into a cold war?
 
 [01:56:08] Peter Davenport:  
-I don't know. Unlike so many UFO investigators, I'm unable to read future events clearly, I can't see, I don't know, but when I look at the economic situation that the world finds itself in, and the markets find themselves in, and you stop to consider history, I'm not a serious student of history, but know enough to know that oftentimes military wars are preceded by economic wars or conflicts, and God only knows we have enough of those economic conflicts now. You look at Greece. Oh
+I don't know. Unlike so many UFO investigators, I'm unable to read future events clearly, I can't see, I don't know, but when I look at the economic situation that the world finds itself in, and the markets find themselves in, and you stop to consider history, I'm not a serious student of history, but know enough to know that oftentimes military wars are preceded by economic wars or conflicts, and God only knows we have enough of those economic conflicts now. You look at Greece.
 
 [01:56:47] Art Bell:  
-Yes.
+Oh yes.
 
 [01:56:47] Peter Davenport:  
 Almost anywhere you look in the world, there's there are economic strains to use a more neutral tone, and I look at what the Federal Reserve must be doing behind the scenes, unbeknownst to the American people, and I do get very alarmed.
@@ -1085,13 +1085,16 @@ Hi.
 Good evening.
 
 [02:02:29] Caller 1:  
-I have 30 years of radar system design. I've read your paper. I think that there are several ways that you could approach your passive radar system, and in fact, the paper that you cite out in Washington State was actually delivered at an IEEE conference on passive radar in Boston that I attended. So I am familiar with that particular system. Oh
+I have 30 years of radar system design. I've read your paper. I think that there are several ways that you could approach your passive radar system, and in fact, the paper that you cite out in Washington State was actually delivered at an IEEE conference on passive radar in Boston that I attended. So I am familiar with that particular system.
+
+[02:02:57] Art Bell:  
+Hmm.
 
 [02:02:57] Peter Davenport:  
-Yes.
+Oh yes.
 
 [02:02:58] Caller 1:  
-And I was wondering, how does one get in touch with you? I don't want to bore Art's listeners with all the details, but
+And, and I was wondering, how does one get in touch with you? I don't want to bore Art's listeners with all the details, but
 
 [02:03:06] Art Bell:  
 It's not boring.

@@ -1485,7 +1485,13 @@ They still ignored, though, a lot of that report.
 Oh yeah, the worst way to accomplish anything is to let the federal government do it.
 
 [01:55:57] Art Bell:  
-Did you during your career, and I haven't even realized how you got started, Jack? Did you? I just saw the HBO movie on Walter Winchell. You know, people people have accused you of dirt dishing all your life, and I was wondering if your career at any point ran parallel with, or did you know Walter at all?
+Did you during your career, and I haven't even really asked how you got started, Jack. Did you- I just saw the, the HBO movie on Walter Winchell. You know, people-
+
+[01:56:07] Jack Anderson:  
+Yeah.
+
+[01:56:08] Art Bell:  
+People have accused you of dirt dishing all your life, and I was wondering if your career at any point ran parallel with, or did you know Walter at all?
 
 [01:56:18] Jack Anderson:  
 Yeah, I knew Walter. What happened is that he and Drew worked together quite often, and that put me when I worked for Drew Pearson.

@@ -470,10 +470,10 @@ I can imagine it, but in practice, it would be hard to foresee.
 It's going to be a big fight. So anyway, you did work with Spooks for a very long time.
 
 [00:47:57] Edward A. Dames:  
-I worked at the Office of Secretary of Defense level. I've offices at CIA, Los Alamos National Lab, National Security Agency, and a few other places like Day of the Condor operations, hither and yon.
+I worked at the Office of Secretary of Defense level. I've offices at CIA, Los Alamos National Lab, National Security Agency, and a few other places like Day of the Condor operations, hither and yon. Yes.
 
 [00:48:10] Art Bell:  
-Yeah. Yeah. So anyway, we'll get back to all of that. Listen, you're doing a movie, Suspect Zero, and you are you so you're a technical consultant, which means that you showed him how it was supposed to be done, right?
+Yeah. So anyway, we'll, we'll get back to all of that. Listen, you're doing a movie, Suspect Zero, and you are you so you're a technical consultant, which means that you showed him how it was supposed to be done, right?
 
 [00:48:27] Edward A. Dames:  
 I trained. I gave Sir Ben Kingsley a crash course for the movie, Art.
@@ -758,7 +758,13 @@ Well, it wasn't just fear per se; it was also fear of association. Like everybod
 Huh? That's understandable, I guess.
 
 [01:07:31] Edward A. Dames:  
-It is, and I just deal-I deal with police officers all the time, police chiefs. I just got through briefing one yesterday, and he said, "Look, I'm skeptical, but I need help, and I-and you know, I'm desperate." Willing to take any leads that I can. I said, "Look-"
+It is.
+
+[01:07:32] Art Bell:  
+And-
+
+[01:07:33] Edward A. Dames:  
+I, I just deal-I deal with police officers all the time, police chiefs. I just got through briefing one yesterday, and he said, "Look, I'm skeptical, but I need help, and I-and you know, I'm desperate." Willing to take any leads that I can. I said, "Look-"
 
 [01:07:48] Art Bell:  
 Probably the word is desperate. I don't think they get psychics and remote viewers until they get to the D word, desperate.

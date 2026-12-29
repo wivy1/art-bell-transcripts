@@ -194,7 +194,13 @@ It would be, and we need it. But Peter, I've got to tell you, incontrovertible. 
 That's true. And this is one of the reasons I get sort of short tempered with people who ufologists who do nothing but work with Freedom of Information Act requests, because, as you say, I think it's correct: if the government doesn't want us to know, the government isn't going to let us know. And I was thinking back to your earlier comments about Chile and their new committee. Isn't it at least lamentable, and I would go so far as to say somewhat frightening from my vantage point to live in a country like ours, where we purport to be free, where we purport to have a representative government which is sensitive to our wishes, the mere citizens, and yet lowly. No, not lowly. Chile, a much smaller country, yes, much less sophisticated defense establishment.
 
 [00:19:25] Art Bell:  
-Also, you know their press ask questions. I like that about Chile and other countries. Yeah. Anyway, soon, maybe with luck, we'll be a democracy. Stand by. This is Coast to Coast AM.
+Also, you know their press ask questions. I like that about Chile and other countries.
+
+[00:19:30] Peter Davenport:  
+Yeah.
+
+[00:19:30] Art Bell:  
+Anyway, soon, maybe with luck, we'll be a democracy. Stand by. This is Coast to Coast AM.
 
 [00:19:44] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
@@ -452,7 +458,13 @@ Arrived where they were going, and realized they had some missing time. The vide
 During missing time, as
 
 [00:54:41] Whitley Strieber:  
-During missing time, and incredibly, at the very end of the video. One of the three women, one of the four women who were there, utters something in what sounds like an unknown language. It's hard to hear, and we're still trying to pull out all of the extraneous noises without losing with words that are not understandable. It's very hard because if you like remove the static and so forth, you remove pieces of the words also, and that makes it even more difficult to understand. Right. But right now, it does not appear to be spoken in a known language, and you'll hear that when we play the audio from this.
+During missing time, and incredibly, at the very end of the video. One of the three women, one of the four women who were there, utters something in what sounds like an unknown language. It's hard to hear, and we're still trying to pull out all of the extraneous noises without losing with words that are not understandable. It's very hard because if you like remove the static and so forth, you remove pieces of the words also, and that makes it even more difficult to understand.
+
+[00:55:12] Art Bell:  
+Right.
+
+[00:55:13] Whitley Strieber:  
+But right now, it does not appear to be spoken in a known language, and you'll hear that when we play the audio from this.
 
 [00:55:20] Art Bell:  
 And let me add for my listeners that a still photograph, which does not do justice, obviously, to a moving video shot of an object videotape Whitley is talking about. We've got a still photograph on the website. Go take a look at `www.artbell.com`. You'll see the cloud and you'll see the object there. Can you describe to them what's for those who don't have the internet? Whitley,
@@ -515,19 +527,49 @@ Oh, I see, I see. All right, all right. At any rate, we've got Darren, and I ask
 Okay, Darren, why don't you tell us a little bit about what happened to you growing up in Glenrock?
 
 [00:58:06] Darren Young:  
-My own personal earliest strange experience with any of this. It does extend back further into the family. My grandmother and my mother had both seen UFOs around that area. Right. But we were coming back in '72 from Montana, right? And in between Sheridan and Casper, we ran into a thunderstorm. A thunderstorm and was had to slow down to probably about 30 miles an hour along the road. Tremendous thunderstorm. Right. And I was playing at the window in the passenger side.
+My own personal earliest strange experience with any of this. It does extend back further into the family. My grandmother and my mother had both seen UFOs around that area.
 
-[00:58:49] Whitley Strieber:  
+[00:58:17] Whitley Strieber:  
+Right.
+
+[00:58:19] Darren Young:  
+But we were coming back in '72 from Montana.
+
+[00:58:26] Whitley Strieber:  
+Right.
+
+[00:58:26] Darren Young:  
+And in between Sheridan and Casper, we ran into a thunderstorm and was- had to slow down to probably about 30 miles an hour along the road. Tremendous thunderstorm.
+
+[00:58:41] Whitley Strieber:  
+Right.
+
+[00:58:44] Darren Young:  
+And I was playing at the window in the passenger side.
+
+[00:58:48] Whitley Strieber:  
 You were how old at this point?
 
-[00:58:53] Darren Young:  
-I was about five. Right. And I don't recall who started the game, but I started receiving these knocks on the window, coming from the outside. Yeah, just and it's specifically on the window. It didn't come from the door. It didn't come from you know the front window or anyone.
+[00:58:50] Darren Young:  
+I was about five.
+
+[00:58:51] Whitley Strieber:  
+Right.
+
+[00:58:55] Darren Young:  
+And I don't recall who started the game, but I started receiving these knocks on the window.
+
+[00:59:02] Whitley Strieber:  
+Coming from the outside.
+
+[00:59:03] Darren Young:  
+Yeah, just- and it's specifically on the window. It didn't come from the door. It didn't come from, you know, the front window or anyone.
 
 [00:59:09] Whitley Strieber:  
-Anyone else in the car notice it?
+Did anyone else in the car notice it?
 
 [00:59:10] Darren Young:  
-Not on the roof. Not at the moment. Mom and me were the only ones in the car, and the car, and she was concentrating pretty hard on driving.
+Not on the roof. Not at the moment. Mom and me were the only ones in the car, and she was concentrating pretty hard on driving.
 
 [00:59:18] Whitley Strieber:  
 Right.
@@ -1211,10 +1253,10 @@ $24.90.
 Ninety. Two four nine zero.
 
 [01:53:06] Art Bell:  
-$24.90
+$24.90. Twenty-four dollars and ninety cents.
 
 [01:53:07] Whitley Strieber:  
-$24.90. And they accept Visa and Mastercard.
+Right, and they- and they accept Visa and Mastercard.
 
 [01:53:11] Art Bell:  
 And even better yet, I understand. Now I want to be careful here, I want to advise you to be careful because we've done this before and people get absolutely swamped. You are willing to autograph these tapes?
@@ -1244,7 +1286,19 @@ All right. Do you have a number they can call? Is it a 24-hour number?
 All right.
 
 [01:54:07] Whitley Strieber:  
-It's 800, right, 350-4639. 4639. Right. And if you are in contacting in a close encounter experience, this is important to have. If you want to get out of it will help. If you if the main thing it will help you get into control of it. If you want to experiment with getting into one, it's liable to help both.
+It's 800.
+
+[01:54:08] Art Bell:  
+Right.
+
+[01:54:09] Whitley Strieber:  
+350-4639.
+
+[01:54:12] Art Bell:  
+4639.
+
+[01:54:14] Whitley Strieber:  
+Right. And if you are in contact, in a close encounter experience, this is important to have. If you want to get out of it, it will help. If you- if the main thing is, it will help you get into control of it. If you want to experiment with getting into one, it's liable to help also.
 
 [01:54:31] Art Bell:  
 That's why I said pure dynamite. And actually, a name maybe that's what you should have called it. It's called Pure Balance. That's the name of the tape, and it's $24.90. Visa, Mastercard, whatever, the number is 1-800-350-4639. If it's busy, I don't know. Can they take a lot of calls?

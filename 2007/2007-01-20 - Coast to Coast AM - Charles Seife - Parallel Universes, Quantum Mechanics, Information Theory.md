@@ -695,13 +695,13 @@ You sure do.
 For example, another-you almost had a second Jesus come up in, I believe it was 16th century in the Middle East. There was a gentleman named Sabbatai Zevi, and he was comes from a Jewish community, not that different from what Jesus came from. And he got a large following that was a messianic following. And he happened to be captured by the Muslim caliph at the time, and he was given the choice whether or not to convert to Islam. He would either be convert to Islam or be executed. And he chose to convert to Islam, and even so, even so, the Sabbatianism lasted for another century. Had he been executed, it could have been exactly parallel to Christianity. So I think, just from my point of view, I find the Bible one of the best pieces of literature out there. It's just fascinating and beautiful, and it also has a lot of wisdom. I don't see it as something that is divine. I think that if there's any divinity, I think it's within us.
 
 [01:46:26] Art Bell:  
-Well, the Quran also has much wisdom. It is distorted by many, as by the way, as the Bible for that matter.
+Well, the Quran also has much wisdom. It is distorted by many, as, by the way, is the Bible for that matter.
 
 [01:46:31] Charles Seife:  
-Absolutely.
+Absolutely. Absolutely.
 
 [01:46:33] Art Bell:  
-Absolutely. The same sort of wisdom. There's a lot of parallels, actually. Now, I interviewed a fellow who wrote a book called "The God Part of the Brain." It's his view that our greatest fear is our own mortality, and that in defense of that gigantic fear, our brains literally have a place that demands worship and demands belief in a life after this physical life. Does that sound right to you?
+The same sort of wisdom. There's a lot of parallels, actually. Now, I interviewed a fellow who wrote a book called "The God Part of the Brain." It's his view that our greatest fear is our own mortality, and that in defense of that gigantic fear, our brains literally have a place that demands worship and demands belief in a life after this physical life. Does that sound right to you?
 
 [01:47:11] Charles Seife:  
 It has a it definitely has some truth to it. If you think about it, all the great religions-what do they answer? I mean, there's several basic questions, and the biggest of them all is, what happens after we die? And where did we come from? How was the universe created? Where is it going? Why are we here? Those are the big basic questions that religions try to answer.

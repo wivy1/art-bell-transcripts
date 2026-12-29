@@ -1385,10 +1385,10 @@ Oh, I'm sure you're right.
 And so it's okay, I think, to respond in a reasonable way to a reasonable threat. And we have made reasonable responses, but I think we've gone way beyond that. The other thing that's part of this is the linking of databases, which is really problematic. And that's where the real loss of privacy. Once you're in there, you don't get out. And there have been estimates that your name runs through government databases and commercial databases at least 100 times per day. That will only increase. This kind of expansion of power doesn't go the other way. And we know there will be other attacks, perhaps not from Al Qaeda, but from someone. And after two, three of those, what we end up with, Art, is really the terrorists rewriting big parts of the U.S. Constitution.
 
 [02:23:17] Art Bell:  
-That's what's happening. You're absolutely correct. It's underway.
+That's what's happening. You're absolutely correct. It's underway. I-
 
 [02:23:22] Bart Kosko:  
-I think about that. There's been only 27 amendments to the Constitution, but Bin Laden amended it.
+Think about that. There's been only 27 amendments to the Constitution, but Bin Laden amended it.
 
 [02:23:31] Art Bell:  
 No, you're absolutely correct. You're absolutely correct. And eventually, I suppose, at the end of this, should it continue, and it shows every sign of continuing, it's going to deepen and it's going to get worse before it ever gets better, if it ever gets better.

@@ -21,7 +21,7 @@ All right, Peter, you're here tonight from New Jersey because there's some hot s
 Well, I don't think we'll have to get to having Peter depose me. He and I have exchanged a couple of emails on this, and I actually support his work to the hilt. I think he's doing a wonderful job. I did consent in one of my emails to him to contact these individuals and request their permission to release their names and addresses to Peter so he may contact them. I think Peter is probably dissatisfied because I haven't done that yet. But on the other hand, he probably doesn't understand how busy I've been for about the last two months. It's been inhumanly busy, and I'll get in touch with him when I get back to Seattle. But I don't think it'll have to come down to his deposing me. After all, that's a very expensive process in terms of time and treasury. I think we can avoid that. I will do the best I can to put him in touch with these individuals, and he can proceed from there. I frankly think it's a good idea. I agree with Peter.
 
 [00:07:38] Art Bell:  
-And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, 100 names, a couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talk-
+And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, 100 names, a couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talks of it.
 
 [00:07:54] Peter Davenport:  
 Peter Gersten will. Yeah.
@@ -225,7 +225,7 @@ Yeah.
 And the whole time, I felt like I was alone.
 
 [00:17:34] Peter Davenport:  
-And you're sure that that object was traveling to the east. You know the lay of the land in your area.
+And you're sure that that object was traveling to the east. You know the lay of the land in your area, do you?
 
 [00:17:39] Brixon Price:  
 Yes, I do.
@@ -236,8 +236,11 @@ Mm-hmm. You're sure it was going from your left to right if you were looking to 
 [00:17:45] Brixon Price:  
 Yes.
 
+[00:17:46] Peter Davenport:  
+Mm-hmm.
+
 [00:17:46] Art Bell:  
-Mm-hmm. Brixon, do you want to know if you were abducted?
+Brixon, do you want to know if you were abducted?
 
 [00:17:49] Brixon Price:  
 Yeah, I would.
@@ -1467,10 +1470,10 @@ Yep.
 Got a 100-foot tower outside now. I'm into it big time, and I prepared myself, Roy, for cycle 23, which we're in right now.
 
 [01:37:48] Roy A. Tucker:  
-Yep.
+Yep. Mm-hmm.
 
 [01:37:49] Art Bell:  
-Mm-hmm. You know, I could finally afford it, so I got the equipment and the antennas I wanted. I said, "By God, this time I'm going to be ready."
+You know, I could finally afford it, so I got the equipment and the antennas I wanted. I said, "By God, this time I'm going to be ready."
 
 [01:37:55] Roy A. Tucker:  
 Yeah.

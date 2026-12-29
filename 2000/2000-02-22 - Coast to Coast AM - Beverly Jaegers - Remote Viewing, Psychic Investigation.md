@@ -3139,10 +3139,10 @@ So, in other words, you're saying you could take the original CNN footage?
 Yes, it is right there.
 
 [02:33:15] Art Bell:  
-And it's right there. Oh, cool. Yeah,
+And it's right there. Oh, cool.
 
 [02:33:16] Caller 21:  
-What it is is a pattern. I would imagine how they designed it was a pattern of faint stars in the background. But when you look at the bottom of how when it comes together, Art, I'm telling you, you're going to love this image.
+Yeah, what it is is a pattern. I would imagine how they designed it was a pattern of faint stars in the background. But when you look at the bottom of how when it comes together, Art, I'm telling you, you're going to love this image.
 
 [02:33:29] Art Bell:  
 Now, as you consider the demonic image, was it looking more toward Bradley or more toward Gore? Could you tell?

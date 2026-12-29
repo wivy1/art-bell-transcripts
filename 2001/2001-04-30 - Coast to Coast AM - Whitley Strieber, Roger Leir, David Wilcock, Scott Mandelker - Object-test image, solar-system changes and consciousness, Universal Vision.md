@@ -218,7 +218,22 @@ In other words, what he's saying: if they have the basic characteristics of sili
 Do you know how thick the coating is on the silicon? Is it a coating that accounts for the other materials, or is it mixed in?
 
 [00:18:02] Roger Leir:  
-Well, on the surface. Yeah, yeah. The scientists seem to think that it's on the surface only. Right. But the piece measures probably about three quarters of an inch to an inch, and it's about a half of a cube in thickness. Now we've lost some of it, you know, because of the testing that we've done.
+Well-
+
+[00:18:02] Whitley Strieber:  
+It's on the surface.
+
+[00:18:03] Art Bell:  
+It's on- okay.
+
+[00:18:03] Roger Leir:  
+Yeah, yeah. The scientists seem to think that it's on the surface only.
+
+[00:18:08] Whitley Strieber:  
+Right.
+
+[00:18:08] Roger Leir:  
+But the piece measures probably about three quarters of an inch to an inch, and it's about a half of a cube in thickness. Now we've lost some of it, you know, because of the testing that we've done.
 
 [00:18:23] Art Bell:  
 Well, I know in- of course you have. I know that in forensics you can take, you know, a skull and turn it into a face. Can you take this little object and project what it might have been or might have been part of or any projections at all from this little?
@@ -704,7 +719,13 @@ Well, are you saying- let me stop you right there, and let's talk about that. Yo
 A rock.
 
 [00:53:26] Art Bell:  
-It's a rock, right? And we are people. Yeah. In what sense are we the same?
+It's a rock, right? And we are people.
+
+[00:53:29] Scott Mandelker:  
+Yeah.
+
+[00:53:29] Art Bell:  
+So, in what sense are we the same?
 
 [00:53:31] Scott Mandelker:  
 The Earth's rock is the body of its consciousness. The human fleshy body is the form of our consciousness. The sun's radiant, luminous sphere is the body of its consciousness. It's not so different from sort of high-level animism, which is not so different from the mystics' view all around the world that it's all alive.

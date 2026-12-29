@@ -1675,7 +1675,13 @@ Who is this?
 This is three four seven.
 
 [01:18:38] Caller 22:  
-Three four seven. Oh. That badge number. I think. Wait. I just heard something. I I have to go.
+Three four seven? Oh.
+
+[01:18:40] Art Bell:  
+That badge number.
+
+[01:18:41] Caller 22:  
+I think. Wait. I just heard something. I I have to go.
 
 [01:18:44] Art Bell:  
 All right. Goodbye. See. Well, I see that line is functioning fine.

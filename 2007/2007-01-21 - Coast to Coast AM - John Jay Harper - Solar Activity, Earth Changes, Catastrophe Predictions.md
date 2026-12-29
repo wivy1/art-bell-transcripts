@@ -357,7 +357,13 @@ It's not just Europe, buddy. It's all over.
 Yes.
 
 [00:38:36] Art Bell:  
-Even where I just came from in the Philippines on Mindanao, it's really pretty widespread.
+Even where I just came from in the Philippines-
+
+[00:38:39] Caller 7 (Michael):  
+Yep.
+
+[00:38:40] Art Bell:  
+On Mindanao, it's really pretty widespread.
 
 [00:38:44] Caller 7 (Michael):  
 Yeah, it's also getting widespread in Australia and North America. You're aware of that, terror cells.
@@ -369,7 +375,13 @@ I am. Yes.
 Yeah, and I hope Airyn adapts to North American life. And this is a little ice age we're having, by the way. So does global warming.
 
 [00:38:59] Art Bell:  
-A little ice age. Yeah. It was quite a greeting for her. And again tonight, yeah, we're having. Listen, we're having weather into the upper twenties, along with 20 and 30 mile an hour winds tonight.
+A little ice age. Yeah. It was quite a greeting for her. And again tonight-
+
+[00:39:03] Caller 7 (Michael):  
+Twenty-five degrees.
+
+[00:39:05] Art Bell:  
+Yeah, we're having- Listen, we're having weather into the upper twenties, along with 20 and 30 mile an hour winds tonight.
 
 [00:39:12] Caller 7 (Michael):  
 Ooh,
@@ -1095,7 +1107,19 @@ Third time caller. I just had a couple questions for you. I was pursuant and see
 What do you mean? Oh, you mean attacks on satellites?
 
 [02:16:17] Caller 16 (Eric):  
-What you guys were talking about attacks on the satellites? The Chinese are testing all this stuff.
+What you guys were talking about-
+
+[02:16:18] Art Bell:  
+Yeah.
+
+[02:16:18] Caller 16 (Eric):  
+Attacks on the satellites.
+
+[02:16:19] Art Bell:  
+Okay.
+
+[02:16:19] Caller 16 (Eric):  
+The Chinese are testing all this stuff.
 
 [02:16:23] John Jay Harper:  
 Well, of course, we're very concerned. The military always runs these drills and scenarios on all of these types of tactical considerations, but you know this is why the alarm is going up at the White House. I don't know if you read some of the press reactions, but you know Tony Snow, the president's press, you know officer, was very emphatic, very sensitive to this realization that this might create a panic among journalists, especially, and then filter through to the population. That's why they jumped on it so quick. But right now they're taking a position of just silence, and so we're going to have to wait and see exactly how they do approach this. But yes, it's sensitive, and absolutely, if the satellites are taken out, you know it's game over as far as our society is concerned in the West.

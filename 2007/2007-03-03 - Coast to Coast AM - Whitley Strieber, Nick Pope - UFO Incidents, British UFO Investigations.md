@@ -293,7 +293,13 @@ But here's what they don't do: is leave a thick spiral of smoke coming up from t
 They'd be jumping up and down.
 
 [00:32:44] Whitley Strieber:  
-They'd be. We'd have pieces of that thing on every newscast in the world if they found a spy craft.
+They'd be. We'd have pieces of that thing on every newscast in the world if they
+
+[00:32:50] Art Bell:  
+You bet.
+
+[00:32:50] Whitley Strieber:  
+Found a spy craft.
 
 [00:32:52] Art Bell:  
 You bet.
@@ -1036,7 +1042,13 @@ And that- that's what we call a Section 26 defence exemption.
 Uh huh. But of course, the United States has said again and again that whatever these things are, they are not a threat to national security.
 
 [02:19:17] Nick Pope:  
-Well, my own view is that until we know what they are,
+Well,
+
+[02:19:17] Art Bell:  
+Right?
+
+[02:19:17] Nick Pope:  
+My own view is that until we know what they are,
 
 [02:19:20] Art Bell:  
 No threat.

@@ -434,7 +434,19 @@ There is.
 Latest being the earthquake a couple hours ago at Mammoth. Ah, and we see this incredible, profound weather change. I saw pictures of crops earlier tonight on CNN, in Texas that were burned literally to a crisp. I mean, they simply don't exist. They're gone. Why? What's going on?
 
 [00:33:45] Richard C. Hoagland:  
-Well, the Gore model, you know Al Gore, Vice President of the United States, yes, is taking his cue from the experts that are talking to him at NASA, at NOAA, various agencies like that, and they're basically saying, okay, Al, this is global warming due to fossil fuels, all right. The bigger view is that that may be a small component of it, but it can't be affecting the weather on Mars. It can't be affecting the weather on Titan. Can't be affecting the weather out on Neptune. There is a solar system set of changes, which if you follow the literature,
+Well, the Gore model, you know Al Gore,
+
+[00:33:49] Art Bell:  
+Yes.
+
+[00:33:49] Richard C. Hoagland:  
+Vice President of the United States,
+
+[00:33:50] Art Bell:  
+Yes.
+
+[00:33:51] Richard C. Hoagland:  
+Is taking his cue from the experts that are talking to him at NASA, at NOAA, various agencies like that, and they're basically saying, okay, Al, this is global warming due to fossil fuels, all right. The bigger view is that that may be a small component of it, but it can't be affecting the weather on Mars. It can't be affecting the weather on Titan. Can't be affecting the weather out on Neptune. There is a solar system set of changes, which if you follow the literature,
 
 [00:34:22] Art Bell:  
 Okay, are you saying that there are similar changes taking place on Mars on Titan?

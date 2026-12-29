@@ -1610,7 +1610,13 @@ Believe me, the title of my second book is "Earthquake Games," and isn't it inte
 Yes, I thought it was interesting.
 
 [01:51:58] Bonnie Ramthun:  
-Yeah, it's the premise of my book, "Earthquake Games," is that the United States government has a Tesla machine, originally designed by Nikola Tesla, which generates magnetic Earth resonance pulse, which causes a fault line then to vibrate harmonically and sets off an earthquake.
+Yeah, it's the premise of my book, "Earthquake Games," is that the United States government has a Tesla machine, originally designed by Nikola Tesla, which generates magnetic Earth resonance pulse,
+
+[01:52:14] Art Bell:  
+Oh.
+
+[01:52:15] Bonnie Ramthun:  
+Which causes a fault line then to vibrate harmonically and sets off an earthquake.
 
 [01:52:21] Art Bell:  
 Uh-huh.
@@ -1691,7 +1697,13 @@ Yep.
 It was a lot of fun to write the book, but the more I delved into it, the more I realized that it parallels reality, almost too much.
 
 [01:54:38] Art Bell:  
-Almost too much, right? All right, let's try this one. Buildings came down in New York. The Pentagon was attacked by yet another plane, and behind this, it is said in quotes, is Osama bin Laden. What do you think you know about Osama bin Laden, and what should we, if you were war gaming the scenario, knowing what you know now-
+Almost too much, right? All right, let's try this one. The buildings came down in New York. The Pentagon was attacked by yet another plane,
+
+[01:54:52] Bonnie Ramthun:  
+Mm-hmm.
+
+[01:54:53] Art Bell:  
+And behind this, it is said in quotes, is Osama bin Laden. What do you think you know about Osama bin Laden, and what should we, if you were war gaming the scenario, knowing what you know now-
 
 [01:55:08] Bonnie Ramthun:  
 Mm-hmm.

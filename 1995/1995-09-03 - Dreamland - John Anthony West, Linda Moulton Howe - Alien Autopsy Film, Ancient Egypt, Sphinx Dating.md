@@ -868,13 +868,19 @@ All right.
 Yes.
 
 [01:21:49] Caller 6 (Mark):  
-And they say this thing is 3,000 miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?
+And they say this thing is 3,000 miles across,
+
+[01:21:51] John Anthony West:  
+Uh-huh.
+
+[01:21:52] Caller 6 (Mark):  
+Or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?
 
 [01:22:01] Art Bell:  
 Oh yes,
 
-[01:22:01] John Anthony West:  
-We got to sort of think about Zecharia Sitchin again.
+[01:22:01] Caller 6 (Mark):  
+And we got to sort of think about Zecharia Sitchin again.
 
 [01:22:05] Art Bell:  
 There are present estimates of two- to three-thousand-year orbit.
