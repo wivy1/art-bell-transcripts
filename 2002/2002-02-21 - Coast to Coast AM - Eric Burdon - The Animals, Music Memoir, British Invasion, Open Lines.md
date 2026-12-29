@@ -878,10 +878,10 @@ Scary, huh?
 And you're still at it. We're both still at it, really.
 
 [00:46:29] Eric Burdon:  
-Still rocking,
+Still rocking, yeah.
 
-[00:46:30] Art Bell:  
-Yeah. Ha ha. You grew up in, what, the shadow of World War II? What do you remember of the war and the aftermath of the war, a lot?
+[00:46:31] Art Bell:  
+Ha ha. You grew up in, what, the shadow of World War II? What do you remember of the war and the aftermath of the war, a lot?
 
 [00:46:43] Eric Burdon:  
 Well, I remember. I mean, sometimes I think it's my imagination, but I remember POWs. They were dressed in British military fatigues, but they had a black diamond patch on their arms, and they would be in Woolworths and various other stores on the weekend shopping like anybody else. Italians, Germans, Russians, and of course Americans too. I remember being taken to a USO club with my aunt, who used to serve the troops tea at a club in one of the main thoroughfares in my hometown. So the first time I ever heard big band jazz, and first time I ever saw a black man, you know, in uniform, black man, period.
@@ -1321,14 +1321,14 @@ By-
 [01:28:06] Eric Burdon:  
 Well, read my book.
 
-[01:28:08] Art Bell:  
-Yeah,
+[01:28:09] Art Bell:  
+Ha ha ha ha ha.
 
 [01:28:12] Eric Burdon:  
-But that's a fact. He was kidnapped, and when I was told about it, I immediately knew the M.O. and who was behind it.
+Yeah, but that's a fact. He was kidnapped, and when I was told about it, I immediately knew the M.O. and who was responsible.
 
-[01:28:24] Art Bell:  
-Yeah,
+[01:28:23] Art Bell:  
+Behind it. Yeah.
 
 [01:28:25] Eric Burdon:  
 But his management towards the end got involved in some very dodgy characters. He was a sort of wannabe mafia type, and although I don't think the mafia were directly involved, directly involved.
@@ -1352,7 +1352,7 @@ I remember it,
 And we had you know tanks up against painted ponies, and it was just incredible imagery. And I think that if Hendrix had have lived, he certainly could have gotten sucked into that vacuum because he had Indian blood to start with, and where he got his knowledge from in his early years. And he certainly knew a lot about Indian philosophy, Indian practices, the belief in the four winds, the belief in animal contact, and receiving messages from animals, and chasing storm clouds and all this kind of stuff. This was a guy who had just been in the U.S. military. I was like, "Wow, where did you get? Where did he get all this from?"
 
 [01:30:48] Art Bell:  
-Where'd all come from, you?
+Where'd it all come from, yeah?
 
 [01:30:50] Eric Burdon:  
 And I just found out recently that he often took advice from a great Indian shaman, Rolling Thunder, and I'm now friends with Rolling Thunder's grandson.

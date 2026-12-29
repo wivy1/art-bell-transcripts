@@ -716,10 +716,7 @@ That is remarkable, Linda. He discussed the ability that we don't have yet. We b
 Right.
 
 [01:25:03] Art Bell:  
-And I thought thought about that.
-
-[01:25:06] Art Bell:  
-If climate control was achieved, it would be achieved by one of the major industrial scientific powers, i.e., probably us. Do you think that's a fair assumption?
+And I thought about that. If climate control was achieved, it would be achieved by one of the major industrial scientific powers, i.e., probably us. Do you think that's a fair assumption?
 
 [01:25:19] Linda Moulton Howe:  
 Well, I think the United States right now is the driving technological force.

@@ -550,13 +550,25 @@ Well, you know, having been inside Afghanistan before 9/11 and having a very goo
 All right. Well, you make all this sound like amateur city, but on the other hand, if you look carefully and examine 9/11 carefully, it was anything but. This was a well-planned, well-supplied, well-financed, well-done operation. There's no other way to put it.
 
 [00:55:55] Robert Young Pelton:  
-Well, 9/11. There were no Afghans, of course, and there were no Iraqis, and there were no Pakistanis. What these were were educated, middle-class Arabs who had planned for months to learn how to fly planes and to destroy strategic targets in the U.S.
+Well, 9/11. There were no Afghans, of course, and there were no Iraqis,
+
+[00:55:59] Art Bell:  
+Right.
+
+[00:55:59] Robert Young Pelton:  
+And there were no Pakistanis. What these were were educated, middle-class Arabs who had planned for months to learn how to fly planes and to destroy strategic targets in the U.S.
 
 [00:56:13] Art Bell:  
 Exactly.
 
 [00:56:14] Robert Young Pelton:  
-There's no linkage to the Taliban other than the camps that were allowed to run in the Khost area, which is along the border there between Pakistan and Afghanistan. But they didn't get any flight training in Afghanistan, and they didn't really get any funding from Afghanistan. That came through groups that were based in Pakistan, using money from the Gulf region. So the Saudis, you couldn't really draw a direct line from Afghanistan to 9/11.
+There's no linkage to the Taliban other than the camps that were allowed to run in the Khost area, which is along the border there between Pakistan and Afghanistan. But they didn't get any flight training in Afghanistan, and they didn't really get any funding from Afghanistan. That came through groups that were based in Pakistan, using money from the Gulf region. So-
+
+[00:56:36] Art Bell:  
+The Saudis?
+
+[00:56:36] Robert Young Pelton:  
+9/11- You couldn't really draw a direct line from Afghanistan to 9/11.
 
 [00:56:44] Art Bell:  
 The Saudis, money from the Saudis.

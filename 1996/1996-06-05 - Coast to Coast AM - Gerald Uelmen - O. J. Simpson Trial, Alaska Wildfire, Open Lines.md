@@ -732,7 +732,7 @@ And the sun shines through this smoky sky, just like an orange ball. It's real w
 Well, from what I can hear of the conditions, it's dry. You haven't had enough moisture. Didn't have enough snow. Didn't have enough rain, and this is just the beginning of the fire season. And this one's totally out of control.
 
 [01:31:10] Caller 8:  
-It's real bad. It's real bad. And earlier, you're talking about you know strange weather and weather changes, and there's a big group of people up here that probably feel the same as I. Very definitely could be something to do with HAARP. The testing going on up there is unbeknownst to the public.
+It's real bad. It's real bad. And earlier, you're talking about you know strange weather and weather changes, and there's a big group of people up here that probably feel the same as I. Very definitely could be something to do with HAARP. The testing going on up there is unbeknownst to the public. And-
 
 [01:31:32] Art Bell:  
 I know. Well, you know whether it does or does not have something to do with HAARP. People are going to blame it on HAARP. You can be damn sure of that. I mean, weather control was part of what what effect a lot of people believe HAARP could have. So even if it's not responsible, this really weird twist in the weather is definitely going to get blamed on HAARP.
@@ -1224,7 +1224,19 @@ He wasn't. He was on a wild card line.
 Oh, he was.
 
 [01:52:53] Art Bell:  
-Yeah. Oh, okay. All right. All right, take care. I don't when when I restrict a line or restrict a line. East of the Rockies, you're on the air. Hello.
+Yeah.
+
+[01:52:54] Caller 16:  
+Oh, okay.
+
+[01:52:55] Art Bell:  
+All right?
+
+[01:52:55] Caller 16:  
+All right.
+
+[01:52:56] Art Bell:  
+Take care. I don't- when, when I restrict a line, I restrict a line. East of the Rockies, you're on the air. Hello.
 
 [01:53:02] Caller 17:  
 Hey, how you doing?
@@ -1898,10 +1910,22 @@ Oh, okay. You know the one where the White House blows up?
 I I have I don't keep track of movies too much. That's why I was asking because sometimes they change the names of them between the time they make them and come out. You know.
 
 [02:20:04] Art Bell:  
-Well, ID four just Independence Day. Independence Day four. Right.
+Well, ID four just Independence Day.
+
+[02:20:06] Caller 27 (Bob):  
+Independence Day.
+
+[02:20:07] Art Bell:  
+ID four.
+
+[02:20:07] Caller 27 (Bob):  
+Right.
+
+[02:20:08] Art Bell:  
+July-
 
 [02:20:08] Caller 27 (Bob):  
-When is supposed to be released?
+Do you know when it's supposed to be released?
 
 [02:20:10] Art Bell:  
 July 3rd.
@@ -2906,7 +2930,7 @@ No, I'm still trying to figure out how to work it.
 Figure out how to work it. I under I do understand. So the answer to your question is nobody owns it. The answer to your question is people to provide service have to have servers, have to provide access lines. All of that costs money, so they charge people for access. That's all.
 
 [03:01:10] Caller 42:  
-Is access? It's very difficult to access. That I take it then.
+Is access- it's very difficult to access it, I take it then?
 
 [03:01:14] Art Bell:  
 No, it's not difficult at all.

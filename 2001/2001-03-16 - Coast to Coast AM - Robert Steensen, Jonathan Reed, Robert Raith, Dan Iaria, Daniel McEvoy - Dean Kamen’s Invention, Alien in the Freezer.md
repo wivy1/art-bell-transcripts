@@ -62,7 +62,7 @@ O.J. Simpson civil trial.
 Who did you do that for?
 
 [00:34:27] Robert Steensen:  
-I did that for Hard Copy.
+I did that for Hard Copy as well.
 
 [00:34:29] Art Bell:  
 *Hard Copy*. All right. So you've got a big background in breaking these kinds of stories or working on very high-profile stories. How did you get onto the IT story?
@@ -392,7 +392,7 @@ Yeah, myself and some other people. Yeah, I could talk about it. It's been almos
 I'm sure it would be.
 
 [00:50:25] Robert Steensen:  
-If that isn't weird enough, my life isn't strange enough. Did that? That is actually the outside part of the stealth that absorbs radar. Is what I used to do.
+If that isn't weird enough, my life isn't strange enough. Did that, and that is actually the outside part of the stealth that absorbs radar. Is what I used to do.
 
 [00:50:37] Art Bell:  
 Well, and how do you make a transition from that kind of thing, that kind of team effort in defense and science, to what you're doing now?
@@ -1877,10 +1877,10 @@ Yeah, yeah,
 Yeah. With a lot of people photographing it, moving the wound, taking samples of the blood and the tissue, and now it's alive and screaming at me. I was-
 
 [02:29:59] Robert Raith:  
-And somehow the cold was conducive to the elements of healing. Somehow that freezing temperature was part of why I healed.
+And somehow the cold was conducive to the elements of healing. Somehow that freezing temperature was part of why it healed.
 
 [02:30:11] Jonathan Reed:  
-Later on, I went back out and opened the freezer, and it would stop screaming. It would look at me and watch me, and I would watch it. And eventually, it actually got out of the freezer by itself.
+Art, later on, I went back out and opened the freezer, and it would stop screaming. It would look at me and watch me, and I would watch it. And eventually, it actually got out of the freezer by itself.
 
 [02:30:27] Art Bell:  
 Really?
@@ -2518,14 +2518,14 @@ Oh, you have transcriptions of the interviews?
 [03:18:35] Daniel McEvoy:  
 They're in a safe location. I won't say that I have them here. No, they are they do exist, and they are in a safe location that I do have access to.
 
-[03:18:44] Jonathan Reed:  
-All right.
+[03:18:45] Jonathan Reed:  
+Art?
 
 [03:18:45] Art Bell:  
 Yes.
 
 [03:18:46] Jonathan Reed:  
-Mr. McEvoy had the rare chance to interview the analysis team people in person. He met them, he talked with them, and I'd like him to say something about.
+Mr. McEvoy had the rare chance to interview the analysis team people in person. He met them, he talked with them, and I'd like him to say something about that.
 
 [03:19:01] Art Bell:  
 Okay, these are the people that tested the blood and the tissue and all the rest of it.

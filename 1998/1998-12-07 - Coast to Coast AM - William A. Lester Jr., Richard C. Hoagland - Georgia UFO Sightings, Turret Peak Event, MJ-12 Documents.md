@@ -191,7 +191,13 @@ Oh, it was quite a story.
 "I'm kind of depressed, and maybe it's just the weather," and we interpreted that to be code.
 
 [00:16:49] Art Bell:  
-He said, "Maybe it's just the weather." Yeah, he did say that.
+He said,
+
+[00:16:50] Richard C. Hoagland:  
+Well, we also-
+
+[00:16:50] Art Bell:  
+"Maybe it's just the weather." Yeah, he did say that.
 
 [00:16:52] Richard C. Hoagland:  
 He referenced the weather.
@@ -294,7 +300,13 @@ We had a series of events.
 We did not.
 
 [00:27:59] Richard C. Hoagland:  
-The biggest one hit over Phoenix, exactly when Encke, which is part of the - remember Sitchin? Remember our dear friend Zach Sitchin?
+The biggest one hit over Phoenix, exactly when Encke, which is
+
+[00:28:02] Art Bell:  
+Right.
+
+[00:28:02] Richard C. Hoagland:  
+part of the - remember Sitchin? Remember our dear friend Zach Sitchin?
 
 [00:28:05] Art Bell:  
 Of course.

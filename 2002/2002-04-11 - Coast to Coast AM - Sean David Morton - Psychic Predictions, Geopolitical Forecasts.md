@@ -1499,10 +1499,10 @@ Well, that doesn't make sense to me, and let me tell you why. Because what's hap
 Well, because he was a disgruntled worker that was actually creating anthrax for various arms of the military, and he tried to pin it on an Egyptian scientist.
 
 [02:08:55] Art Bell:  
-That's what the story says. He was one of our guys, right?
+That's what the story says. He was one of our guys.
 
 [02:08:58] Sean David Morton:  
-It was an Egyptian scientist, but they, like I said, this guy will never see the light of day. There was one article that was done on it in American Free Press that talked about it. But she also intimated that we didn't have to worry about the you know the anthrax bombs anymore, or not the anthrax bombs, but the stuff that was being sent through the mail
+Right. It was an Egyptian scientist, but they, like I said, this guy will never see the light of day. There was one article that was done on it in American Free Press that talked about it. But she also intimated that we didn't have to worry about the you know the anthrax bombs anymore, or not the anthrax bombs, but the stuff that was being sent through the mail
 
 [02:09:17] Art Bell:  
 Yeah.
@@ -1583,7 +1583,19 @@ Boy, there's a lot of breaking news out there. There has apparently been a milit
 East of Kabul, on the Afghan-Pakistan border.
 
 [02:16:41] Art Bell:  
-Near Kabul is all I can give you right now. All right. So, you know, we have dropped a lot of interesting bombs on Afghanistan. And my question is, do you think there's any relationship between the war going on there, what we're doing, and the incredible number of earthquakes right there? I mean, I know they're in a fairly hot zone, but this is hot and hot and hot and hot. There, coincidence?
+Near Kabul is all I can give you right now. All right. So, you know, we have dropped a lot of interesting bombs on Afghanistan. And my question is, do you think there's any relationship between the war going on there, what we're doing, and the incredible number of earthquakes right there? I mean, I know they're in a fairly hot zone, but-
+
+[02:17:04] Sean David Morton:  
+Yes.
+
+[02:17:05] Art Bell:  
+This is hot and hot and hot and hot.
+
+[02:17:08] Sean David Morton:  
+There are-
+
+[02:17:08] Art Bell:  
+Coincidence?
 
 [02:17:09] Sean David Morton:  
 No, they're artificially induced with extra low frequency waves. As a matter of fact, there's a woman that I recommended to your show, a Bonnie Ramthun, and she wrote a book called.
@@ -1592,10 +1604,10 @@ No, they're artificially induced with extra low frequency waves. As a matter of 
 I had her on.
 
 [02:17:24] Sean David Morton:  
-Called Ground Zero, yeah,
+Called Ground Zero, yeah, and-
 
 [02:17:25] Art Bell:  
-And I had her on. Oh, what an incredible interview!
+I had her on. Oh, what an incredible interview!
 
 [02:17:27] Sean David Morton:  
 She's great, and you know, and you've had some great people on this week. My, I listened to the other night. My buddy Mike Brown with George Noory.

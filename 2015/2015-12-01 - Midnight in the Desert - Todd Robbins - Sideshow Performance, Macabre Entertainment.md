@@ -283,13 +283,25 @@ Yep, sounds like fun. All right, now,
 Yes.
 
 [00:33:12] Art Bell:  
-My producer, when she got hold of you, she told me "Art, Todd Robbins eats light bulbs." I said, "Yeah, right." I said, "You know, Heather, those are made of you know some sort of sugary substance, just like the windows in movies that break so easily and look like they're real."
+My producer, when she got hold of you, she told me "Art, Todd Robbins eats light bulbs." I said, "Yeah, right." I said, "You know, Heather, those are made of you know some sort of sugary substance, just like the windows in movies that break so easily and
+
+[00:33:32] Todd Robbins:  
+Candy glass.
+
+[00:33:32] Art Bell:  
+look like they're real."
 
 [00:33:33] Todd Robbins:  
 Candy glass.
 
 [00:33:34] Art Bell:  
-Candy glass. That's right. And she said, "No, no, no, no, no. Todd actually eats light bulbs."
+Candy glass. That's right.
+
+[00:33:35] Todd Robbins:  
+Mm-hmm.
+
+[00:33:36] Art Bell:  
+And she said, "No, no, no, no, no. Todd actually eats light bulbs."
 
 [00:33:43] Todd Robbins:  
 Yeah.
@@ -532,7 +544,7 @@ Yeah,
 I can only just I can barely imagine. But have you ever had to go to the emergency room? I guess not. You're saying not, huh?
 
 [00:50:35] Todd Robbins:  
-Not for this. I
+Not, not for this. I-
 
 [00:50:38] Art Bell:  
 Or to a dentist?
@@ -959,10 +971,16 @@ All little kings of the world, right?
 Oh, there's so much so that when I walked out of there, I had but one very dark thought on my mind, which is if I woke up the next day and found out that everyone there was dead. It wouldn't bother me.
 
 [01:21:48] Art Bell:  
-Yeah, yeah. Now, now that's a rough audience.
+Yeah, yeah.
+
+[01:21:50] Todd Robbins:  
+Now-
+
+[01:21:51] Art Bell:  
+Now that's a rough audience.
 
 [01:21:53] Todd Robbins:  
-Yeah, it's a rough audience. Yes, and here's the quirky little thing. This is sort of like what we do on True Nightmares. A strange tale that has an ironic twist to it. All the guys in that room were working at their little cubicles there in their office,
+It's a rough audience. Yes, and here's the quirky little thing. This is sort of like what we do on True Nightmares. A strange tale that has an ironic twist to it. All the guys in that room were working at their little cubicles there in their office,
 
 [01:22:12] Art Bell:  
 Right.
@@ -1388,7 +1406,13 @@ Yeah,
 It's probably- Yeah, it's just there's it's it is with along the lines of glass eating. It is the most dangerous thing to do. The thing about it is that if you do it and you're having trouble, you can stop. Whereas once you swallow the glass, you don't have that option any longer.
 
 [01:51:03] Art Bell:  
-Well, that's true. There's a rumor that Anton LaVey, founder of the Church of Satan, and I've had somebody on from that church, has sent you a fan letter?
+Uh-huh. Well, that's true.
+
+[01:51:05] Todd Robbins:  
+Mm-hmm.
+
+[01:51:05] Art Bell:  
+There's a rumor that Anton LaVey, founder of the Church of Satan, and I've had somebody on from that church, has sent you a fan letter?
 
 [01:51:14] Todd Robbins:  
 Yeah, I did a instructional video. There was so much bad information out there about sideshow stunts.

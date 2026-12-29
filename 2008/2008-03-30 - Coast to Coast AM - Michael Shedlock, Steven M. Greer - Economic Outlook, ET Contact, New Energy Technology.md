@@ -739,7 +739,7 @@ Okay. Primo, I believe it is in Fresno, California. You're on with Dr. Greer.
 [02:10:57] Caller 3 (Primo):  
 Good morning, Art, and good morning, Dr. Greer.
 
-[02:11:00] Art Bell:  
+[02:11:00] Steven M. Greer:  
 Good morning.
 
 [02:11:01] Caller 3 (Primo):  
@@ -779,7 +779,13 @@ Well, you know, first of all, we do know that there's going to be increasing lik
 Another interesting headline I saw on AOL earlier tonight was that as of right now, the Muslims have outnumbered the Catholics, becoming the largest religion in the world. And I wonder how the various religions are prepared to deal with contact.
 
 [02:14:47] Steven M. Greer:  
-Well, you know, it's interesting. I've actually had discussions with people at the Vatican, as you know, with Monsignor Balducci, members of my team met with Ratzinger before he became Pope to discuss this matter. I didn't meet with him personally, but and we've met with other, you know, Christian leaders, Jewish, and from various traditions. I really don't see as well as the Buddhists and the Dalai Lama, most mainstream spiritual traditions don't have a problem with the idea that there's intelligent life out there in the cosmos, and I don't think the moderate Islamic societies would either. It was interesting. One of the comments that Monsignor Balducci made to me when we were there at the Vatican, he said, "You know, what a terrible waste of space it would be if God left it empty of intelligent life and pinned all of his hopes only on humanity here on Earth," and that in his view of it, was that all of these life forms and all of these intelligent species were all the children of God. And I think that this is going to be pretty well accepted. Now, of course, there'll be sort of a lunatic fringe that will, you know, sort of screaming all kinds of apocalyptic things about it. But I think most, and maybe that's 10% or 15%, and they're noisy. But I think most people will be able to understand that the universe is teeming with life. Why not intelligent life? And that it's sort of like a quantum holographic fractal, a quantum intelligent conscious hologram that every human being has folded within us the entire universe. And that's-
+Well, you know, it's interesting. I've actually had discussions with people at the Vatican, as you know, with Monsignor Balducci.
+
+[02:14:53] Art Bell:  
+Mm-hmm.
+
+[02:14:54] Steven M. Greer:  
+Members of my team met with Ratzinger before he became Pope to discuss this matter. I didn't meet with him personally, but and we've met with other, you know, Christian leaders, Jewish, and from various traditions. I really don't see as well as the Buddhists and the Dalai Lama, most mainstream spiritual traditions don't have a problem with the idea that there's intelligent life out there in the cosmos, and I don't think the moderate Islamic societies would either. It was interesting. One of the comments that Monsignor Balducci made to me when we were there at the Vatican, he said, "You know, what a terrible waste of space it would be if God left it empty of intelligent life and pinned all of his hopes only on humanity here on Earth," and that in his view of it, was that all of these life forms and all of these intelligent species were all the children of God. And I think that this is going to be pretty well accepted. Now, of course, there'll be sort of a lunatic fringe that will, you know, sort of screaming all kinds of apocalyptic things about it. But I think most, and maybe that's 10% or 15%, and they're noisy. But I think most people will be able to understand that the universe is teeming with life. Why not intelligent life? And that it's sort of like a quantum holographic fractal, a quantum intelligent conscious hologram that every human being has folded within us the entire universe. And that's-
 
 [02:16:27] Art Bell:  
 "What a waste of space." Monsignor lifted that right from Contact.
@@ -812,13 +818,13 @@ What was that?
 And that was there's more important issues than UFOs, and I don't like the idea. Words to that effect that he said? I'm surprised you're asking these candidates this question. We have to focus on more important issues.
 
 [02:17:15] Steven M. Greer:  
-Well, I heard him say that. I'd like to, you know, hear it again.
+Well, I-
 
-[02:17:18] Caller 4 (Dan):  
-But I don't want to hear it again.
+[02:17:16] Caller 4 (Dan):  
+I heard him say that, and I'd like to, you know, hear it again, but, well, actually, I don't want to hear it again, but-
 
 [02:17:19] Steven M. Greer:  
-He's saying that from the point of view of conventional wisdom, you know the hidebound Ivy League mindset that you know if we don't know about it, it doesn't exist. He wasn't saying it from a point of view of informed knowledge. If you believe me, if he becomes the president of the United States, his worldview is going to change very quickly. Just like you know Bill Clinton, who came out of the Ivies, the Yale Law School, etc. and so forth. I'm sure at one point, if this had been asked to him, he would have gone "Pshaw," and he has since. But when he was in the Oval Office, just like Jimmy Carter, he wanted to know. The question is, when they find out, what will they do? And that's the question. Who has the independence and the courage to actually fix the problem? I'm not saying he does, but I think he has a reasonable chance because he's not particularly beholden to the interests that want to keep-
+Yes, but you have to understand, he's saying that from the point of view of conventional wisdom, you know the hidebound Ivy League mindset that you know if we don't know about it, it doesn't exist. He wasn't saying it from a point of view of informed knowledge. If you believe me, if he becomes the president of the United States, his worldview is going to change very quickly. Just like you know Bill Clinton, who came out of the Ivies, the Yale Law School, etc. and so forth. I'm sure at one point, if this had been asked to him, he would have gone "Pshaw," and he has since. But when he was in the Oval Office, just like Jimmy Carter, he wanted to know. The question is, when they find out, what will they do? And that's the question. Who has the independence and the courage to actually fix the problem? I'm not saying he does, but I think he has a reasonable chance because he's not particularly beholden to the interests that want to keep-
 
 [02:18:15] Art Bell:  
 Hold it right there, doctor. We'll be right back. Good morning, everybody. I am Art Bell, and Doctor Steven Greer is my guest. Turned away from emergency medicine and all the money connected with it a long time ago to pursue CSETI, and it's a very, very serious effort. So, if you have a question, I hope it will be a serious one. We'll be right back. Well, as always, I'd like to remind everybody: if you'd like to email me, you may do so at a number of places, Art Bell, A-R-T-B-E-double-L at AOL dot com, or perhaps better, `artbell@mindspring.com`. That's A-R-T-B-E-double-L at MindSpring dot com. Doctor Greer, if you have anything you'd like to promote, now would be a good time.

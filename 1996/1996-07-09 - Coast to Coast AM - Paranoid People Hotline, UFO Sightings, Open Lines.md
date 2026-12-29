@@ -646,10 +646,16 @@ KTRH, Houston, Texas.
 Houston,
 
 [00:45:47] Caller 9:  
-Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, "No,
+Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said-
 
 [00:45:59] Art Bell:  
-No, I from a personal point of view, I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think.
+No, no, I- from a personal point of view, I don't give a rat's patootie.
+
+[00:46:05] Caller 9:  
+Right.
+
+[00:46:06] Art Bell:  
+I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think.
 
 [00:46:19] Caller 9:  
 Yeah.
@@ -1824,7 +1830,13 @@ I do too. I love my web.
 I know it. And I was wondering if you ever answer your email or you ever get a chance to.
 
 [01:24:41] Art Bell:  
-Yes, I do. You know, now I've got to be selective because I get hundreds of emails, but yes, I do. All right.
+Yes, I do. You know, now I've got to be selective because I get hundreds of emails, but-
+
+[01:24:46] Caller 24:  
+Right.
+
+[01:24:46] Art Bell:  
+Yes, I do. All right?
 
 [01:24:49] Caller 24:  
 Yeah. Cool.
@@ -2058,13 +2070,13 @@ Well, I understand. Are you coming back or are you going to just keep going? Plu
 Well, I'd have to make it. I'd have to. I'm paranoid. I'd want air with me.
 
 [01:32:31] Art Bell:  
-Well, I don't consider that paranoia. No.
+Well, I don't consider that paranoia.
 
-[01:32:34] Caller 25:  
-Okay.
+[01:32:33] Caller 25:  
+No, okay. All right.
 
 [01:32:34] Art Bell:  
-All right. All right, sir. Well, let me know when you've got the machine going.
+All right, sir. Well, let me know when you've got the machine going.
 
 [01:32:37] Caller 25:  
 I'll let you know.
@@ -2553,7 +2565,19 @@ Really? Ah, well, it will slowly begin to irradiate your leg until it falls off.
 Very well.
 
 [01:51:16] Art Bell:  
-All right. In the meantime, enjoy whatever you've got it set on. You, man. All right. See you later. East of the Rockies. You're on the air. Hello.
+All right. In the meantime, enjoy whatever you've got it set on.
+
+[01:51:21] Caller 31:  
+You, man.
+
+[01:51:22] Art Bell:  
+All right.
+
+[01:51:23] Caller 31:  
+Later.
+
+[01:51:23] Art Bell:  
+See you later. East of the Rockies. You're on the air. Hello.
 
 [01:51:28] Caller 32 (Chris):  
 Yes, Art.
@@ -2964,7 +2988,19 @@ What happened? Tell me.
 There was an engine, a jet engine exploded, and two people were killed.
 
 [02:04:44] Art Bell:  
-Oh, yeah, I know all about that. Yes, a Delta Airlines crash. Right.
+Oh, yeah, I know all about that. Yes.
+
+[02:04:46] Caller 35:  
+Right.
+
+[02:04:46] Art Bell:  
+A Delta Airlines crash.
+
+[02:04:47] Caller 35:  
+Right.
+
+[02:04:48] Art Bell:  
+Yes.
 
 [02:04:48] Caller 35:  
 Well, I had called you previously in the beginning of June, and I had told you that I saw an explosion over the skies of New Orleans, and but the plane didn't explode. Just the right jet engine exploded in the rear section. It was a Pratt and Whitney.
@@ -3192,7 +3228,13 @@ You know anything about that?
 Well, quite a bit about it. Yes, the project to develop the atomic bomb. Yes.
 
 [02:12:10] Caller 38 (Chris):  
-Well, no, I was referring to the one, the cloaking device. Cloaking device. Yeah, my friend is into this. I don't know if you understand. He's read my pages. What is the cloaking device? Is that something he made up, or is that just like an exaggeration of what the government's trying to conceal?
+Well, no, I was referring to the one, the cloaking device.
+
+[02:12:14] Art Bell:  
+Cloaking device?
+
+[02:12:15] Caller 38 (Chris):  
+Yeah, my friend is into this. I don't know if you understand. He's read my pages. What is the cloaking device? Is that something he made up, or is that just like an exaggeration of what the government's trying to conceal?
 
 [02:12:26] Art Bell:  
 Well, a cloaking device is very simply a device used when you wish to make your ship invisible.

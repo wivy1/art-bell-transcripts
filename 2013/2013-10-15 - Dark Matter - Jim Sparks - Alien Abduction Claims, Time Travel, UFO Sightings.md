@@ -93,7 +93,13 @@ I they look gray to me most of the time. I've never seen any other color but tha
 And would you, Jim? Would you call it skin or does it have a different texture than human skin? Do you know?
 
 [00:26:19] Jim Sparks:  
-I would say it looks thicker. Well, it looks thicker than human skin, and it is grayish in color, almost sandy like looking in a sense. The texture of it.
+I would say it looks thicker. Well, it looks thicker than human skin.
+
+[00:26:23] Art Bell:  
+Okay.
+
+[00:26:24] Jim Sparks:  
+And it is grayish in color, almost sandy like looking in a sense. The texture of it.
 
 [00:26:32] Art Bell:  
 All right. So these are the beings, these smaller gray ones that initially your initial contact was with.
@@ -401,13 +407,13 @@ Yeah, yeah. Well, you know, I later learned what the purpose of that was, and it
 Well, apparently they've been watching our Congress here in the U.S.
 
 [01:18:06] Jim Sparks:  
-Well, you know, I mean, you know, they created, they worked on creating a better human being. So in case we did self-destruct, it would be one that's more intelligent, more environmentally concerned.
+Well, you know, I mean, you know, they created, they worked on creating a better human being. So in case we did self-destruct, it would be one that's more intelligent, more environmentally concerned. And
 
 [01:18:22] Art Bell:  
 Well, let's elect one of them.
 
-[01:18:23] Jim Sparks:  
-Pull ourselves to pieces, you know. But you know, with that being said, you know, I was seeing part of that process, but you know, it made me scared to death, and I, you know, they had blacked me out because I. But it was the beginning stages of letting me walk around, and you know, then I, you know, I'm going to go into a period where I just kind of failed miserably for them to for me to adapt to what they are, and I came out of it and another abduction experience where I got pulled again, and when I got pulled this time, it was again I was able to move around. They I was on a gurney. They were doing a procedure with a test, and I was laying there. And then they asked me to get up off the gurney and walk over to another one. Now I had the freedom to walk to that. There was a semen extraction where usually what I'm seeing during those times, and this is the stuff that was just went and along with this was periodically that's what they would do, and the way they would do it was to create images of something pleasant. And you know, all like this story I like to tell because it was a breaking story in a sense where this was happening.
+[01:18:22] Jim Sparks:  
+In case we blow ourselves to pieces, you know. But you know, with that being said, you know, I was seeing part of that process, but you know, it made me scared to death, and I, you know, they had blacked me out because I. But it was the beginning stages of letting me walk around, and you know, then I, you know, I'm going to go into a period where I just kind of failed miserably for them to for me to adapt to what they are, and I came out of it and another abduction experience where I got pulled again, and when I got pulled this time, it was again I was able to move around. They I was on a gurney. They were doing a procedure with a test, and I was laying there. And then they asked me to get up off the gurney and walk over to another one. Now I had the freedom to walk to that. There was a semen extraction where usually what I'm seeing during those times, and this is the stuff that was just went and along with this was periodically that's what they would do, and the way they would do it was to create images of something pleasant. And you know, all like this story I like to tell because it was a breaking story in a sense where this was happening.
 
 Where I was pulled, I was laying on a gurney, and to my left were two very attractive women, but they weren't real, but they were made to look real. And one of them was talking very nice to me, and the other one was touching my hair. At least in my mind, they were and saying, "My, isn't he handsome?" And you know, as soon as they said that, I'm thinking, I don't know these women, and I you know, I shake my head around, and everything it blinks out, and what I can see in front of me was exactly what they were doing, which was they had an instrument on my groin, and there was one in the middle holding it in place, and then there was two on the right and the left, and I panicked and I kicked him, the one in the middle, and I actually physically kicked him, and he went into the back of the wall, so he went backwards and hit a wall back there. He lunged up, he came for, started coming at me, and I'm laying in the gurney. I'm scared to death. What is he going to do? And he put his face right within an inch of my face and stopped right there, and those big eyes were looking in my eyes, and he had a hundred thoughts he raced into my mind in just a matter of a second, meaning that if I slowed him down, why did you kick me? You shouldn't have kicked me. You know it's dangerous to kick me. You can get hurt. I can get hurt. This and this and that. And then I blacked out. So, with that being said, I found myself back home and I wasn't very happy with things. I'm thinking, you know, what's going to happen next? They gave me some freedom to go around on board. You know, they're showing me some of the things we're conducting, and I panic. They gave me some freedom to, as far as what they're doing and some of the agendas they're up to at the time. And I kicked one of them, and I didn't mean to, and so for several months afterwards I didn't get abducted again. That was the end of it. And I thought to myself, well, that's it. You know.
 
@@ -672,7 +678,13 @@ Right?
 And he's walking by, and I said to myself, Oh my God, it's that guy! It's that guy.
 
 [02:15:54] Art Bell:  
-Okay, so finally there was somebody. Oh, good.
+Okay, so finally
+
+[02:15:54] Jim Sparks:  
+And
+
+[02:15:55] Art Bell:  
+There was somebody. Oh, good. Okay.
 
 [02:15:56] Jim Sparks:  
 Yeah, yeah, yeah, yeah. And then to watch him walk by. He stops, and the camera's rocking back and forth. And I'm gonna, you know, when the camera rocks back and forth, because he takes a stop, because obviously he sees me, and it occurs to him I must know this person. And he turns around and walks up to me, and he says, "Do I know you?" And guess what I said? No.

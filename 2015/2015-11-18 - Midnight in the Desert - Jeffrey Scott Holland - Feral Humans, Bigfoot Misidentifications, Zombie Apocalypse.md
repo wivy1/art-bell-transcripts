@@ -1969,7 +1969,7 @@ They claim, and yet,
 And usually they show the guy taking a big.
 
 [01:56:16] Jeffrey Scott Holland:  
-It smells like sewage. You can smell it a mile away.
+It stinks like sewage. You can smell it a mile away.
 
 [01:56:21] Art Bell:  
 Yeah, yeah, yeah, yeah. All right, let's go to next call. Hello, in Seattle, Washington, I believe. Hello, in Seattle. Going once.

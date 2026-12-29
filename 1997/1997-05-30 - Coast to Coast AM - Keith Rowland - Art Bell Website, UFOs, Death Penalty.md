@@ -3545,13 +3545,25 @@ I thought maybe that would that gave that some proof or some evidence there.
 Well, maybe so. Thank you. It's kind of like hitting a reset button on a computer. Whoosh! Everything's gone east of the Rockies, and cleaned, and starting again. East of the Rockies, you're on the air. Hi. No, we missed you. I think. West of the Rockies, you're on the air. Good morning.
 
 [03:03:55] Caller 67 (Richard):  
-Yeah, Art Bell. This is Richard from Tucson, Arizona. Hello. Hello, and you had just had a gentleman on about seeing things, comets falling, blue comets falling into the atmosphere.
+Yeah, Art Bell. This is Richard from Tucson, Arizona.
+
+[03:03:58] Art Bell:  
+Hello.
+
+[03:03:59] Caller 67 (Richard):  
+Hello, and you had just had a gentleman on about seeing things, comets falling, blue comets falling into the atmosphere.
 
 [03:04:08] Art Bell:  
-Blue things. Yes. Not necessarily comets. Well,
+Blue things.
+
+[03:04:09] Caller 67 (Richard):  
+Yes.
+
+[03:04:09] Art Bell:  
+Not necessarily comets.
 
 [03:04:11] Caller 67 (Richard):  
-There was an article in the paper that stated that the Earth is being constantly bombarded by
+Well, there was an article in the paper that stated that the Earth is being constantly bombarded by
 
 [03:04:18] Art Bell:  
 By cometary material that accounts for about one inch of moisture every 10,000 years.

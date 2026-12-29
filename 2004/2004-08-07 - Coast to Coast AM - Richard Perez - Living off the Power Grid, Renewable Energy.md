@@ -1563,7 +1563,13 @@ Well, it's going to require a change in the utilities mentality. All right, you 
 Yeah, they really are now. That's why I asked you the question. In other words, how? What argument do you make to make it attractive for them?
 
 [01:34:07] Richard Perez:  
-Well, the argument I used on a major utility in Oregon was, "Do you want to keep these people as customers?" All right, I can throw an additional 20% on the system in terms of money. I can install batteries, and I can tell you to take your electric meter and shove it. Okay. So, do you want to keep these people as customers? And the advantage is you get this clean electricity, and I'm talking clean: no carbon dioxide, no carbon monoxide, no nuclear waste, no acid rain. I'm talking clean. You're getting it on peak. You're not paying a cent for the generating capability of this. There's lots of advantages for it, so much so that in company in countries that are a bit more advanced than we are, notably Japan and Germany.
+Well, the argument I used on a major utility in Oregon was, "Do you want to keep these people as customers?" All right, I can throw an additional 20% on the system in terms of money. I can install batteries, and I can tell you to take your electric meter and shove it. Okay.
+
+[01:34:28] Art Bell:  
+Yeah.
+
+[01:34:28] Richard Perez:  
+So, do you want to keep these people as customers? And the advantage is you get this clean electricity, and I'm talking clean: no carbon dioxide, no carbon monoxide, no nuclear waste, no acid rain. I'm talking clean. You're getting it on peak. You're not paying a cent for the generating capability of this. There's lots of advantages for it, so much so that in company in countries that are a bit more advanced than we are, notably Japan and Germany.
 
 [01:35:03] Art Bell:  
 Yeah.

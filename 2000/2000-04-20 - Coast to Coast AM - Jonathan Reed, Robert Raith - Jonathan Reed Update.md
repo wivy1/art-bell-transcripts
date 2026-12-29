@@ -428,10 +428,16 @@ The Link. Yeah, we've got a photo of that on the website too.
 Yes, and I've had that analyzed and stored away, and I no longer have control of that item. I'm going to make that perfectly clear that I do not have that with me. But some people think that they can get that information out of me, and they have tried several times. And again, we have hard evidence. Hard evidence that can be viewed. Hard evidence that can be seen. That's been looked at by other people. That has been analyzed. That this is some type of a controller of sorts.
 
 [00:30:07] Art Bell:  
-All right, you've got a website, and obviously the latest information is going to be up there. And you've finally written a book. Yeah. Called Link: An Extraterrestrial Odyssey.
+All right, you've got a website, and obviously the latest information is going to be up there. And you've finally written a book.
+
+[00:30:16] Jonathan Reed:  
+Yes.
+
+[00:30:16] Art Bell:  
+Called Link: An Extraterrestrial Odyssey.
 
 [00:30:19] Jonathan Reed:  
-Yeah.
+Yes.
 
 [00:30:20] Robert Raith:  
 Would it be all right if I gave that phone number out?
