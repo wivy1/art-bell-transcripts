@@ -365,7 +365,13 @@ That's correct.
 So, would it be true that something that passes through our atmosphere would heat to the degree that it would self sterilize, and we'd be protected against anything inside, or is there a danger from things that collide with Earth on a regular basis?
 
 [00:54:44] Peter Ward:  
-There's quite a danger. There have been two sets of experiments. One was done by friends of mine at Caltech. There's a property of minerals where you lose your magnetic field, and it only comes when the rocks are heated up to about 100 degrees centigrade. They noticed that some rocks coming in, some impact rocks, still had their magnetic field, so they never heated to 100 centigrade. And to check it further, some scientists put actually some rock hunks on one of the heat shields of a returning Soviet spacecraft, and repeatedly, these hunks of rock that had bacteria put within them in their center had viable bacteria after coming through. So the rock outside heats. I mean, QED. There you go. It can be done.
+There's quite a danger. There have been two sets of experiments. One was done by friends of mine at Caltech. There's a property of minerals where you lose your magnetic field, and it only comes when the rocks are heated up to about 100 degrees centigrade. They noticed that some rocks coming in, some impact rocks, still had their magnetic field, so they never heated to 100 centigrade. And to check it further, some scientists put actually some rock hunks on one of the heat shields of a returning Soviet spacecraft, and repeatedly, these hunks of rock that had bacteria put within them in their center had viable bacteria after coming through. So the rock-
+
+[00:55:23] Art Bell:  
+Wow.
+
+[00:55:24] Peter Ward:  
+Outside heats. I mean, QED. There you go. It can be done.
 
 [00:55:28] Art Bell:  
 Wow. So something like the Andromeda Strain is entirely possible.
@@ -549,7 +555,13 @@ Well, one of them, actually, yes, and it scared me. I had dinner tonight with tw
 Now, are you talking about an Asian virus, or are you talking about the 1918 Spanish?
 
 [01:17:22] Peter Ward:  
-The 1918. But he said that the analogy or the similarity between what happened then and what could happen now is what scared him. He thought, oh yes, this reminded him of the first phase of that particular plague, which actually was quite benign, just like this one. Everybody thought the worst. It wasn't six months later. It mutated in a slightly different form, far more dangerous and lethal, and then ravaged the world.
+The 1918. But he said that the analogy or the similarity between what happened then and what could happen now is what scared him. He thought that-
+
+[01:17:30] Art Bell:  
+Oh yes.
+
+[01:17:31] Peter Ward:  
+This reminded him of the first phase of that particular plague, which actually was quite benign, just like this one. Everybody thought the worst. It wasn't six months later. It mutated in a slightly different form, far more dangerous and lethal, and then ravaged the world.
 
 [01:17:46] Art Bell:  
 That's exactly right. In fact, the 1918 virus came in the spring, was really scary, then went away, sort of went away, just as this one is presently doing, and then came ravaging back between August and November. It killed millions and millions. It actually went around the Earth two or three times, and that was in an era when there weren't airplanes carrying it around the Earth. So, you have heard you've heard that rumor. Have you heard the one that says that it may have been something that was worked on in a lab and got away from them?
@@ -1216,7 +1228,13 @@ The whole thing is we've got to raise up the rest of the world to standards of l
 Sounds like it'll be some sort of new world order.
 
 [02:28:12] Peter Ward:  
-Oh no! Don't say that. White helicopters. Oh no! Here they come.
+Oh no!
+
+[02:28:12] Art Bell:  
+John-
+
+[02:28:13] Peter Ward:  
+Don't say that. Black helicopters. Oh no! Here they come.
 
 [02:28:16] Art Bell:  
 I know. I know. I know. John in British Columbia, you're on with Professor Ward.

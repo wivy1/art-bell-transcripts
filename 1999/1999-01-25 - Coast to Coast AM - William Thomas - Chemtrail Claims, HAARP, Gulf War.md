@@ -68,7 +68,13 @@ No, I don't mind. But I might mind if this continues to dominate my life. As I s
 That's where I am, by the way, in Nevada.
 
 [00:08:09] William Thomas:  
-Oh, very. I know that. Yeah, they're just south of Las Vegas. Okay. Okay. She call me up to get on this story. We've got a report from a William Wallace out in Washington State, right near my residence, and he's reporting these contrails over his house. And he says that he and his wife Anne are getting a strange taste in their mouth, and they're getting sick, and they don't have any energy. And I frankly didn't know what to make of this story, but I contacted Mr. Wallace, and he kindly sent me a video that he has made. That video, Art, gave me the creeps. Anyone seeing the video or seeing this phenomena in real life will know instantly that these are not commercial airliners. Commercial airliners do not come at each other, form X's in the sky, and weave grid patterns all afternoon over a single spot.
+Oh, very. I know that. Yeah, they're just south of Las Vegas.
+
+[00:08:13] Art Bell:  
+Okay.
+
+[00:08:14] William Thomas:  
+Okay. She called me up and said get on this story. We've got a report from a William Wallace out in Washington State, right near my residence, and he's reporting these contrails over his house. And he says that he and his wife Anne are getting a strange taste in their mouth, and they're getting sick, and they don't have any energy. And I frankly didn't know what to make of this story, but I contacted Mr. Wallace, and he kindly sent me a video that he has made. That video, Art, gave me the creeps. Anyone seeing the video or seeing this phenomena in real life will know instantly that these are not commercial airliners. Commercial airliners do not come at each other, form X's in the sky, and weave grid patterns all afternoon over a single spot.
 
 [00:09:09] Art Bell:  
 All right. So you were put onto the story by your editor.
@@ -185,7 +191,13 @@ God, William, you understand what you're saying, right?
 Well, we have President Clinton coming out warning Americans against bio attack. Art, we have a report out of London that genetic weapons targeting ethnic groups, specific populations, ethnic bombs are a reality in 10 years or less.
 
 [00:22:22] Art Bell:  
-Well, maybe less, maybe now. Ethnic bombs-they're called. Yeah. No, all of this is sadly true, and all the gazillions of reports of contrails making people sick are also see or seem to be true. I've had masses of them, and I just I can't decide whether what I'm hearing is some new urban legend, or whether there is enough substance to this, and how we even proceed from here to decide what the hell's being done.
+Well, maybe less, maybe now. Ethnic bombs-they're called.
+
+[00:22:26] William Thomas:  
+Yeah.
+
+[00:22:27] Art Bell:  
+No, I- all of this is sadly true, and all the gazillions of reports of contrails making people sick are also see or seem to be true. I've had masses of them, and I just I can't decide whether what I'm hearing is some new urban legend, or whether there is enough substance to this, and how we even proceed from here to decide what the hell's being done.
 
 [00:23:00] William Thomas:  
 It's very hard journalistically to report on this story. For one thing, I don't have a single verified lab report of this substance that could tell me what the heck this stuff is. In fact, the cobwebby material been draped over power lines and trees and people's banisters and ships disappears soon after contact with the ground and almost immediately after contact with human hands. So again, no verifiable lab tests of a substance that seems to disappear very quickly indeed.

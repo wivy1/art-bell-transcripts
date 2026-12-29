@@ -220,16 +220,22 @@ Could be anything. Could be. It's just that it was there. It was being heard her
 That's right.
 
 [00:33:36] Art Bell:  
-And so, if it was moving, and at that rate, you would expect all kinds of things. For one, you would expect it to disappear, and you would expect to hear certain properties to a signal traveling at that speed.
+And so, if it was moving, and at that rate, you would expect all kinds of things. For one, you would expect it to disappear.
+
+[00:33:44] Caller 4:  
+Yep.
+
+[00:33:45] Art Bell:  
+And you would expect to hear certain properties to a signal traveling at that speed.
 
 [00:33:48] Caller 4:  
 Doppler.
 
 [00:33:49] Art Bell:  
-Yeah, Doppler effect.
+Yes, Doppler effect.
 
 [00:33:51] Caller 4:  
-This Mr. Dan Burisch. This whole idea of a secret Ph.D. doesn't pass the smell test. People do secret work at universities, and the report, the work product may be classified, but the DOD can't classify anything that doesn't belong to them. And besides, it would be very impractical because if you or I got a Ph.D. that nobody else knew about, we'd be indentured to the DOD, and we could never move anyplace else because no one would recognize our credentials.
+This Mr. Dan Burisch affair, this whole idea of a secret Ph.D. doesn't pass the smell test. People do secret work at universities, and the report, the work product may be classified, but the DOD can't classify anything that doesn't belong to them. And besides, it would be very impractical because if you or I got a Ph.D. that nobody else knew about, we'd be indentured to the DOD, and we could never move anyplace else because no one would recognize our credentials.
 
 [00:34:18] Art Bell:  
 What surprised me more than anything else was that Linda Moulton Howe gave it that much credibility, frankly.
@@ -1253,13 +1259,19 @@ Well, I mean, officially,
 Yes.
 
 [01:44:06] Lauren Weinstein:  
-We don't know, right? We know what we believe, but we don't know what we don't know.
+We don't know, right?
+
+[01:44:08] Art Bell:  
+Well.
+
+[01:44:09] Lauren Weinstein:  
+We know what we believe. We don't know what we don't know.
 
 [01:44:12] Art Bell:  
-Well,
+Well, what do you-
 
 [01:44:12] Lauren Weinstein:  
-I'm not trying to be oblique about.
+I'm not trying to be oblique about this, but-
 
 [01:44:14] Art Bell:  
 What do you believe, Lauren?
@@ -1583,7 +1595,13 @@ I'm sorry to report.
 Oh.
 
 [02:12:29] Lauren Weinstein:  
-That yeah. Yeah. There is technology like that that has been developed. The level of accuracy is a matter of some dispute, but it is in its infancy, and it is an area that people are watching very closely. The way it works, it's called generically, it's called brain fingerprinting, brain printing, different ways. But it operates on the theory that if, for example, you have seen something, you have seen a, you have been at a murder scene,
+That, yeah.
+
+[02:12:31] Art Bell:  
+Yeah?
+
+[02:12:32] Lauren Weinstein:  
+There is technology like that that has been developed. The level of accuracy is a matter of some dispute, but it is in its infancy, and it is an area that people are watching very closely. The way it works, it's called generically, it's called brain fingerprinting, brain printing, different ways. But it operates on the theory that if, for example, you have seen something, you have seen a, you have been at a murder scene,
 
 [02:13:05] Art Bell:  
 Yes.
@@ -1613,10 +1631,10 @@ Yeah, I think it has to be changed, but I mean it would have to be changed to ca
 But
 
 [02:16:19] Lauren Weinstein:  
-But that may be a decision people will make, and I think the courts will eventually go along with that.
+But that may be a decision people will make, and I think the courts will eventually go along with that if people vote that way.
 
 [02:16:24] Art Bell:  
-However, that way, yes, but an interpretation can only go so far when our privacy rights really are completely gone, then the Fourth Amendment has no meaning at all, and it will have to be redacted or changed or something.
+And however- Yes, but an interpretation can only go so far when our privacy rights really are completely gone, then the Fourth Amendment has no meaning at all, and it will have to be redacted or changed or something.
 
 [02:16:39] Lauren Weinstein:  
 Well, but remember, privacy per se isn't really in there. Exactly, it's not. There is no specific amendment that addresses privacy, and everything that we have that relates to privacy in law is based on interpretation, interpretations, and broad definitions. So those could be narrowed down if as a society we make the decision that we're not interested in privacy. I think the courts will find a way to meet our wishes in that regard.
@@ -2096,7 +2114,10 @@ Hello.
 Yes.
 
 [02:49:51] Caller 15 (Chris):  
-Yeah, it's Chris. Listen, I wanted to know something about the pass-through laws that exist concerning banking laws and how certain machines and operating systems and languages at the bank cannot be corrupted. How can it be applied to internet? And not only that, what about ordonnance laws? The ancient laws of the Europeans that would not allow certain you know images of people around the idolatry thing, and only that. What about policing the internet with some sort of quantum shift cop or a cabal or something like that? They can look into it by means of pass-through laws and sort of overcome all of this bad odometry. Lauren,
+Yeah, it's Chris. Listen, I wanted to know something about the pass-through laws that exist concerning banking laws and how certain machines and operating systems and languages at the bank cannot be corrupted. How can it be applied to internet? And not only that, what about ordonnance laws? The ancient laws of the Europeans that would not allow certain you know images of people around the idolatry thing, and only that. What about policing the internet with some sort of quantum shift cop or a cabal or something like that? They can look into it by means of pass-through laws and sort of overcome all of this bad ordonnance.
+
+[02:50:31] Art Bell:  
+Lauren?
 
 [02:50:32] Lauren Weinstein:  
 Well, I think that the basic answer to that is that we need to look very carefully at both the technical side, which is part of what he's talking about there, and the legal side of how the internet is going to be controlled and governed. And we don't know what the right answers to that you know really are going to be.

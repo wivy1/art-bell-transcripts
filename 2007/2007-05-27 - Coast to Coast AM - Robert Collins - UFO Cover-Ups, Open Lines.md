@@ -516,7 +516,19 @@ Let's stick with that one for just a moment. If you were to fire a salvo of miss
 Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of object, right? And these things used to back in the '50s, especially around Misawa, I understand that they used to just sit there and come in and just sit for hours and hours and just hover above the base.
 
 [00:44:58] Art Bell:  
-My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
+My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you.
+
+[00:45:09] Robert Collins:  
+Yeah.
+
+[00:45:09] Art Bell:  
+You go, oh, uh-oh. Uh-oh.
+
+[00:45:11] Robert Collins:  
+Sure.
+
+[00:45:11] Art Bell:  
+I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
 Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these UFOs.

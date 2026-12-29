@@ -800,10 +800,10 @@ All over the world.
 Probably.
 
 [01:00:21] Kynthia:  
-I'd like to add here that the spin that they put on it is that they added, and the experts have concluded it is just a mesa. All right.
+I'd like to add here that the spin that they put on it is that they added, and the experts have concluded it is just a mesa. And what are these experts?
 
 [01:00:30] Art Bell:  
-All right. Kynthia, you're going to have to hold on. We're at a break point here. We'll be right back. The problem is, it. That's what it looks like, a mesa.
+All right. Kynthia, Kynthia, you're going to have to hold on. We're at a break point here. We'll be right back. The problem is, it. That's what it looks like, a mesa.
 
 [01:01:27] Art Bell:  
 Well, that would be Art Bell and Richard C. Hoagland and Kynthia, all of us talking about the new image that NASA has provided, and a very good image it is, of the mesa slash face on Mars. However, you seem to think about it. We'll do one more segment, then we'll head toward open lines on a Friday night, Saturday morning.
@@ -1193,16 +1193,28 @@ That's what I said too.
 Yeah, but it's not an either or; it's a both. Cydonia stands apart as its own complex, with its own math, its own integrity, its own consistency, its own art, and it's separate from the other structures. I mean, on the 70,000 pictures, which again, NASA didn't give us. We had to force them, with the help of John McCain, out of this system at the point of a gun, practically, to get what the American people paid for on the table. So the political process is functioning if we get involved and stay involved.
 
 [01:14:30] Art Bell:  
-Okay, well let me throw this out, Richard, and maybe you want to tangle with this a little bit. One case that has been made, if not by you, then certainly by many, is that there was no re-imaging of the same angle, roughly time of day photograph. That they haven't gone back and do it and done it because they had something to hide.
+Okay, well let me throw this out, Richard, and maybe you want to tangle with this a little bit. One case that has been made, if not by you, then certainly by many, is that there was no re-imaging of the same angle, roughly time of day photograph. That they haven't gone back and do it and done it because they had something to hide. Now.
 
 [01:14:52] Richard C. Hoagland:  
-Now, how did my friend at JPL know a year ago that the right side was a feline image when he had seen my UN? I don't know, but you got to answer the question. Questions.
+How did my friend at JPL know a year ago that the right side was a feline image when he hadn't seen my UN thing?
+
+[01:14:57] Art Bell:  
+Oh, I don't know. I don't know, but that, that-
+
+[01:14:58] Richard C. Hoagland:  
+No, but, but you got to answer the question.
 
 [01:15:00] Art Bell:  
-How? What, Richard?
+How, how-
 
-[01:15:02] Art Bell:  
-Richard, that's the only answer I'll give you. I don't know.
+[01:15:01] Richard C. Hoagland:  
+You can't say you don't know.
+
+[01:15:01] Art Bell:  
+Well, Richard, Richard, that's the only answer I can give you. I don't know.
+
+[01:15:02] Richard C. Hoagland:  
+How'd he know?
 
 [01:15:04] Richard C. Hoagland:  
 Well, there's only one or two explanations. Either he lied to me, he knew what I'd done with the UN, and he was feeding me my own stuff.
@@ -2714,7 +2726,13 @@ No, and I'm going to miss the sports programming myself because, you know, in te
 Have you ever heard any country that has more gardening shows in your whole life?
 
 [02:33:30] Caller 15:  
-No. It's incredible. You know, I mean, for a place that's the kind of
+No.
+
+[02:33:35] Art Bell:  
+It's incredible what they do.
+
+[02:33:36] Caller 15:  
+You know, I mean, for a place that's the kind of
 
 [02:33:40] Art Bell:  
 They live to garden.

@@ -818,13 +818,22 @@ They got to where they are by stepping over bodies.
 Mm-hmm. And that's part of what we call the Dark Horse prophecy, and part of that Dark Horse prophecy is in the quickening that we stand on a razor's edge, and then I can put it in the exact words that, in the land of the eagle, which is considered to be the Americas,
 
 [00:59:50] Art Bell:  
-The land of the eagle. Did you say eagle?
+The land of the ego, did you say?
 
 [00:59:52] Thunder Strikes:  
 Eagle.
 
 [00:59:52] Art Bell:  
+Eagle.
+
+[00:59:53] Thunder Strikes:  
+Yeah.
+
+[00:59:53] Art Bell:  
 Oh, eagle. Eagle. Yes.
+
+[00:59:54] Thunder Strikes:  
+Yeah.
 
 [00:59:54] Art Bell:  
 We're the eagle, right?
@@ -833,7 +842,7 @@ We're the eagle, right?
 And-
 
 [00:59:55] Art Bell:  
-And the eagle.
+And the ego.
 
 [00:59:56] Thunder Strikes:  
 In the land of the eagle, in the land of the lizard, which is basically South America, that there would come a time when the talking leaves of the land of the eagle would hang by a silver thread, the Constitution, and that there would be an election that would split the beast asunder, and that it would go in two separate directions.
@@ -1607,7 +1616,25 @@ Okay, those are not the shadow beings.
 That's not shadow beings.
 
 [01:48:50] Thunder Strikes:  
-What those are is that you've got to realize that ancestor spirit beings, loved ones that have crossed over to the other side, frequently come back, and because they were- they assembled us into their world, and then they have left our world, but we still have them assembled there. It's our heart space. It's our connection to them.
+What those are is that you've got to realize that ancestor spirit beings,
+
+[01:48:53] Caller 1 (Sarah):  
+Uh-huh.
+
+[01:48:53] Thunder Strikes:  
+loved ones that have crossed over to the other side,
+
+[01:48:56] Caller 1 (Sarah):  
+Oh wow.
+
+[01:48:57] Thunder Strikes:  
+frequently come back, and because they were- they assembled us into their world,
+
+[01:49:03] Caller 1 (Sarah):  
+Uh-huh.
+
+[01:49:03] Thunder Strikes:  
+and then they have left our world, but we still have them assembled there. It's our heart space. It's our connection to them.
 
 [01:49:10] Caller 1 (Sarah):  
 Oh wow!
@@ -2102,10 +2129,10 @@ Buck.
 Oh.
 
 [02:06:56] Art Bell:  
-What wow!
+What in the world? What-
 
-[02:06:57] Thunder Strikes:  
-That one put chills through my spine.
+[02:06:56] Thunder Strikes:  
+Wow. That one put chills through my spine.
 
 [02:06:59] Art Bell:  
 What is that one? What in heaven's name is that?
@@ -2360,13 +2387,13 @@ That wanted to see them?
 Yeah, like how would I be able to see them?
 
 [02:13:39] Thunder Strikes:  
-I don't know.
+I don't know that's something that I-
 
 [02:13:41] Caller 7:  
 To seek them out.
 
 [02:13:42] Thunder Strikes:  
-That's something that I would request.
+that I would request.
 
 [02:13:44] Art Bell:  
 Young lady, just before you go on, Thunder, young lady, how old are you?
@@ -2585,10 +2612,10 @@ And good for you. And the 800 number?
 And the 800 number for the publisher is 877-855-055.
 
 [02:18:01] Art Bell:  
-That's not enough. No, that's not enough numbers. 877-855-0
+That's not enough. No, that's not enough numbers. 877-855-
 
 [02:18:07] Thunder Strikes:  
-Zero five five.
+Zero zero five five.
 
 [02:18:08] Art Bell:  
 Oh, 0055. Okay, I've got it.

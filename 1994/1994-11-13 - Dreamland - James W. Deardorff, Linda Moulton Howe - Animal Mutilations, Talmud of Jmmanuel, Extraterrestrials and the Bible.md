@@ -687,7 +687,7 @@ That certainly would be true. Yes. Yes. Absolutely, devoting the rest of your li
 That's the way it worked. Although I keep trying to look at the other side of the argument as I go along here, and it indicates over and over, scholars have taken the wrong route, especially where it ever, in any case, where there was something embarrassing for the early church, they picked a solution that was as least unsatisfactory as possible that they could get.
 
 [00:51:54] Art Bell:  
-I absolutely do not put it beyond mankind to have done this. History is full of examples of mankind doing this sort of thing, and so it could easily be. Jim, I would like to begin to take some calls from the audience and questions, and so let us do that in just one moment. Professor Emeritus Jim Deardorff, who has been studying and would be glad to talk to you about a document called the Talmud of Jmmanuel, and we'll be back with him in just a moment. Give us the phone numbers. That'd be a good idea, huh? If you are a first-time caller to the program, the number is area code 702-727-1222, 702-727.
+I absolutely do not put it beyond mankind to have done this. History is full of examples of mankind doing this sort of thing, and so it could easily be. Jim, I would like to begin to take some calls from the audience and questions, and so let us do that in just one moment. Professor Emeritus Jim Deardorff, who has been studying and would be glad to talk to you about a document called the Talmud of Jmmanuel, and we'll be back with him in just a moment. Give us the phone numbers. That'd be a good idea, huh? If you are a first-time caller to the program, the number is area code 702-727-1222, 702-727-1222.
 
 [00:52:50] Art Bell:  
 The wild card direct-dial lines are area code 702-727-1295, 702-727-1295, and toll-free wherever you are, it's 1-800-618-8255, 1-800-618-8255. Jim, are you there?
@@ -1429,13 +1429,16 @@ Good evening, sir.
 [01:34:54] Art Bell:  
 Good evening.
 
+[01:34:54] James W. Deardorff:  
+Evening.
+
 [01:34:56] Caller 13:  
 You mentioned that you have translated some of the Book of Matthew, but not all. My specific question is on Matthew 13 and some of the parables of Jesus Christ, specifically Matthew 13:37, where the parable of the good seed and the son of man is explained in private to the disciples, and in the Talmud of Jmmanuel, that parable is in there-the sowing of the seed, that the various seed lands in the hard rocks, or finally in the good soil-but the explanation for it is not there in the Talmud of Jmmanuel, as I recall, and certainly nothing about well, evildoers being tossed into the furnace of fire and stuff. Well, the field there is there is two, and then the field being the world and the good seed, and then those are the children of the kingdom, and then the tares are the children of the wicked one, and the enemy that sowed them is the devil.
 
 [01:36:01] James W. Deardorff:  
 Yeah, the concept of the devil doesn't appear in the Talmud of Jmmanuel. That is very much the writer of the Gospel of Matthew's idea. It appears sprinkled all over the gospel. But that same parable is in the Talmud of Jmmanuel to indicate that those who are far enough along to be able to accept the teaching would be able to accept it, and for them the beneficial aspects would be as if things are multiplied in many fold.
 
-[01:36:33] Art Bell:  
+[01:36:33] Caller 13:  
 The word Talmud. What does that translate mean?
 
 [01:36:37] James W. Deardorff:  
@@ -1565,7 +1568,7 @@ Well, this was just what what as I'm remembering, of course, this was back in 19
 This was an automatic writing with it.
 
 [01:47:21] Caller 17:  
-Yes, as I understood, someone was channeling through him, and he did this out of typewriter. Yeah, there were other subjects that were covered, but that's what's coming to my memory tonight.
+Yes, as I understood, someone was channeling through him, and he did this at a typewriter. Yeah, there were other subjects that were covered, but that's what's coming to my memory tonight.
 
 [01:47:32] James W. Deardorff:  
 The Talmud of Jmmanuel would indicate that the baby born in Bethlehem had his same spirit from then on. That entered his body, and it was he never had an exchange of spirits during any baptism or anything.
@@ -1573,14 +1576,17 @@ The Talmud of Jmmanuel would indicate that the baby born in Bethlehem had his sa
 [01:47:46] Caller 17:  
 Yeah. Well, that's just happened to be what was in this document that Bill Jenkins loaned me.
 
+[01:47:53] Art Bell:  
+All right, well-
+
 [01:47:53] James W. Deardorff:  
-Yeah, there's a lot of channelings that come through, and some claim that Jmmanuel wasn't a theme, and that isn't borne out by Talmud of Jmmanuel. Some would say that he married Mary Magdalene or something, and that isn't borne out by Talmud of Jmmanuel either. Although it has Jmmanuel getting married later in life, maybe at age 40 or so in India, some Indian woman, and having several children, and the oldest child being the one that, after he died, carried back the writings Talmud of Jmmanuel all the way back to Palestine and circulated one copy there apparently, and buried the other one for posterity to dig up a couple thousand years later.
+Yeah, there's a lot of channelings that come through, and some claim that Jmmanuel was an Essene, and that isn't borne out by Talmud of Jmmanuel. Some would say that he married Mary Magdalene or something, and that isn't borne out by Talmud of Jmmanuel either. Although it has Jmmanuel getting married later in life, maybe at age 40 or so in India, some Indian woman, and having several children, and the oldest child being the one that, after he died, carried back the writings Talmud of Jmmanuel all the way back to Palestine and circulated one copy there apparently, and buried the other one for posterity to dig up a couple thousand years later.
 
 [01:48:32] Caller 17:  
 Well, I just thought it was an interesting coincidence that I had read this document many years ago.
 
 [01:48:38] Art Bell:  
-It is.
+It is, and-
 
 [01:48:39] Caller 17:  
 And listening to your show tonight.

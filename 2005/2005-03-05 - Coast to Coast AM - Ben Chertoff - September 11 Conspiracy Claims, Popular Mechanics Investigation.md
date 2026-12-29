@@ -237,7 +237,13 @@ All right. So start wherever you want to.
 Well, we've got. I mean, we can go in the order of the magazine, or we can any way you want.
 
 [00:58:11] Art Bell:  
-All right, let's go with the magazine. I've got it right in front of me. The pod question.
+All right, let's go with the magazine.
+
+[00:58:13] Ben Chertoff:  
+Okay, right.
+
+[00:58:13] Art Bell:  
+I've got it right in front of me. The pod question.
 
 [00:58:16] Ben Chertoff:  
 Yeah, the pod theory shows up a lot.
@@ -852,7 +858,7 @@ I would say, in the initial blast of emails, and this is before the story was ou
 Yes.
 
 [01:54:31] Ben Chertoff:  
-We get these emails from people who would say, "Well, you know, what about jet fuel? It doesn't burn hot enough to melt steel." And you know, you'd sit and kind of slap.
+We get these emails from people who would say, "Well, you know, what about jet fuel? It doesn't burn hot enough to melt steel." And you know, you'd sit and kind of slap yourself.
 
 [01:54:39] Art Bell:  
 Been covered. Hey.
@@ -1170,7 +1176,7 @@ And there's something here too about you. You were talking about your connection
 Yes.
 
 [02:22:15] Caller 5:  
-This came from the mailbag, and it said the "Chert" part of his name means devil. My Russian dictionary also adds "spirit of evil" to the definition. This man's name means of the devil. "Chert," devil. O-F-F, of the. And I just somebody just sent me this.
+This came from the mailbag, and it said the "Chert" part of his name means devil. My Russian dictionary also adds "spirit of evil" to the definition. This man's name means of the devil. "Chert," devil. O-F-F, of the. And I just - somebody just sent me this yesterday.
 
 [02:22:31] Art Bell:  
 Do you hear that, Ben? Of Chertoff, of the devil.
@@ -1371,7 +1377,7 @@ Hi there, Art. I'm a first-time caller. I've been listening to you for-I don't k
 Okay.
 
 [02:37:16] Caller 8:  
-When?
+When, uh -
 
 [02:37:17] Art Bell:  
 All right. Well, be specific.

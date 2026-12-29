@@ -916,7 +916,13 @@ The V-2 experiments, the beginning of Project Vanguard, the transition from the 
 Including development of radar, I believe.
 
 [01:43:40] Richard C. Hoagland:  
-Radar, sonar, the early space program, probably polar research, anything the Navy was involved in terms of science. There was 2,500 cubic feet, 600 boxes, 4,000 plus notebooks. You know, scientists take down their notes in laboratory notebooks. These original notebooks somehow got slated for destruction a decade ago, and the systems simply collapsed, and they all went to the shredder and then got pulped. God. Well, the current head of the NRL wrote an angry letter, a two-page angry letter, which I have a copy of because Steve got it this afternoon from the admiral and faxed it to me. Basically, blowing the whistle. If it hadn't been for the admiral blowing the whistle, we wouldn't even know that this had occurred. Apparently, it was discovered in July of this year, on or about July 20th.
+Radar, sonar, the early space program, probably polar research, anything the Navy was involved in terms of science. There was 2,500 cubic feet, 600 boxes, 4,000 plus notebooks. You know, scientists take down their notes in laboratory notebooks. These original notebooks somehow got slated for destruction a decade ago, and the systems simply collapsed, and they all went to the shredder and then got pulped.
+
+[01:44:07] Art Bell:  
+God.
+
+[01:44:08] Richard C. Hoagland:  
+Well, the current head of the NRL wrote an angry letter, a two-page angry letter, which I have a copy of because Steve got it this afternoon from the admiral and faxed it to me. Basically, blowing the whistle. If it hadn't been for the admiral blowing the whistle, we wouldn't even know that this had occurred. Apparently, it was discovered in July of this year, on or about July 20th.
 
 [01:44:32] Art Bell:  
 Well, as you know, Linda Moulton Howe kicked this off really with an interview with the archivist, who, and I can't quite accurately characterize the way he answered her questions, but he was very tentative and very sheepish, and I think, as you said earlier in the day to me, he wants to be on the side of the gods on this one, but the answers were insufficient.
@@ -1876,10 +1882,16 @@ And Chris Ruddy's throwing some pretty big rocks in the pond himself.
 And one of the critical things is that David told me to tell you and to tell the audience coast to coast tonight. That in fact he has reversals, completely confirming what Chris Ruddy has found.
 
 [03:19:37] Art Bell:  
-Oh my God! Well, I'll be in touch with David, and actually we're going to plan a show with him next week. So actually, that'll be a wild one.
+Oh my God! Well, I'll be in touch with David, and actually we're going to plan a show with him next week. So-
+
+[03:19:44] Richard C. Hoagland:  
+Excellent.
+
+[03:19:44] Art Bell:  
+That'll be a wild one.
 
 [03:19:45] Richard C. Hoagland:  
-He needs the air cover.
+Well, he needs the air cover.
 
 [03:19:46] Art Bell:  
 Wild card. I know. Public, being public, I know.

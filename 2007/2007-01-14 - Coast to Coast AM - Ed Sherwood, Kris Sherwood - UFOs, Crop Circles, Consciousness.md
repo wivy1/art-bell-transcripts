@@ -1346,7 +1346,13 @@ Thank you very much, sir.
 You're very welcome. Take care. And I would think there's probably nothing wrong with some meditation on trying to heal Earth. I would hesitate to call some great group to bear on all of that right now, but there may come a day when I will do exactly that. West of the Rockies, you're on the air, Diane.
 
 [02:12:18] Caller 16 (Diane):  
-Hi, this is really exciting. I just wanted to tell you and thank you for everything you do. My one comment is that I think our collective consciousness that you talk about is so important, especially when so many folks are concentrating on Armageddon. I really think that it's possible to bring something like that about if you you know concentrate on it long enough with enough people. And then my question to you is: Is I was wondering if you've been following the story of the avian flu that hit the chickens in Texas? I was reading something online. I typed in "dying birds Texas" in on Yahoo, and it said in Sulphur Springs, 24,000 chickens had to be destroyed because of the avian flu.
+Hi, this is
+
+[02:12:19] Art Bell:  
+Hi.
+
+[02:12:19] Caller 16 (Diane):  
+really exciting. I just wanted to tell you and thank you for everything you do. My one comment is that I think our collective consciousness that you talk about is so important, especially when so many folks are concentrating on Armageddon. I really think that it's possible to bring something like that about if you you know concentrate on it long enough with enough people. And then my question to you is: Is I was wondering if you've been following the story of the avian flu that hit the chickens in Texas? I was reading something online. I typed in "dying birds Texas" in on Yahoo, and it said in Sulphur Springs, 24,000 chickens had to be destroyed because of the avian flu.
 
 [02:13:09] Art Bell:  
 And
@@ -1715,7 +1721,13 @@ Well, good. Our driver is on top of the boat and it's kind of like dark, and he'
 Right. Right.
 
 [02:32:39] Caller 26 (James):  
-And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a 30-degree angle. What I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
+And you have to watch very quickly because it's just a red streak behind his head, and it's
+
+[02:32:46] Art Bell:  
+Okay.
+
+[02:32:46] Caller 26 (James):  
+coming down about like a 30-degree angle. What I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
 
 [02:33:03] Art Bell:  
 Right,
@@ -1727,7 +1739,7 @@ And I jogged it, I jogged it back across the screen, frame by frame,
 Right,
 
 [02:33:10] Caller 26 (James):  
-And I was able to see in front of the streak a white light, and it went all the way across the screen down behind his head, and then went out of the focus, went out of the picture, but I continued to watch, and as you look, they kind of panned back with the movie, that they were taking, and the boat was just bobbing in the water, and if you look over to the left, you can see, which I think it came back around and went into the clouds up on the left-hand side. Okay,
+And I was able to see in front of the streak a white light, and it went all the way across the screen down behind his head, and then went out of the focus, went out of the picture, but I continued to watch, and as you look, they kind of panned back with the movie, that they were taking, and the boat was just bobbing in the water, and if you look over to the left, you can see, which I think it came back around and went into the clouds up on the ri- left-hand side.
 
 [02:33:45] Art Bell:  
 Okay, how far into the movie is that?

@@ -834,25 +834,28 @@ Of how it happened.
 No, of why it happened. I want to under. I want to understand what thinking drove these men, father and son, to commit suicide that way. What were their reasons?
 
 [01:36:55] Bill Sweet:  
-Well, okay, I'll do my best.
+Well, okay, I'll do my best. I don't-
 
 [01:36:57] Art Bell:  
-Please
+Please.
 
 [01:36:57] Bill Sweet:  
-Don't. Okay, in the suicide note to me, they wrote to me. They said that they were under a lot of pressure, and they were being being attacked for a lot of pressure. And that's all. That's about all they said.
+Don't- Okay, in the suicide note to me, they wrote to me. They said that they were under a lot of pressure, and they were being being attacked for a lot of pressure. And that's all. That's about all they said.
 
 [01:37:11] Art Bell:  
 That's not sufficient.
 
 [01:37:13] Bill Sweet:  
-It isn't sufficient. I don't have a sufficient answer. We do this a mystery. This whole thing is a mystery to us.
+It isn't sufficient. I don't have a sufficient answer. We do- It's a mystery. This whole thing is a mystery to us.
 
 [01:37:17] Art Bell:  
 So the police
 
 [01:37:18] Bill Sweet:  
 Psychologists would say all you need to have for a suicide is people who are depressed. Well, okay, so maybe they had a little depression.
+
+[01:37:24] Art Bell:  
+All right.
 
 [01:37:25] Bill Sweet:  
 But I don't think that that answers it because these things just don't fit.
@@ -861,10 +864,16 @@ But I don't think that that answers it because these things just don't fit.
 All right, now wait a minute. You were the president of Spindrift, right?
 
 [01:37:31] Bill Sweet:  
-Correct.
+Yes, correct.
 
 [01:37:32] Art Bell:  
-And so you were intimately involved with these men. Yeah. When the police asked you if they were depressed, what did you say?
+And so you were intimately involved with these men.
+
+[01:37:35] Bill Sweet:  
+Yeah.
+
+[01:37:35] Art Bell:  
+When the police asked you if they were depressed, what did you say?
 
 [01:37:40] Bill Sweet:  
 I didn't. I didn't think they were. No.
@@ -938,6 +947,9 @@ It doesn't fit. No, no, no.
 [01:40:17] Bill Sweet:  
 No.
 
+[01:40:17] Art Bell:  
+Doesn't fit.
+
 [01:40:18] Bill Sweet:  
 I don't have the answer for you, Art. The thing is, it's still a mystery because we're trying to figure out how that could happen. There are a lot of people who work for Spindrift that were stranded out there and in Salem, Oregon, because I was still back here in Illinois, and
 
@@ -947,8 +959,11 @@ That's where it was, Salem.
 [01:40:31] Bill Sweet:  
 That was where it was. Yeah, the they Spindrift originated here in the Chicago area, and when it got too hot, the subject area.
 
+[01:40:40] Art Bell:  
+Uh-huh.
+
 [01:40:41] Bill Sweet:  
-Huh. Bruce Klingbeil lost his church job. He was a practitioner. He lost his job over these experiments.
+Bruce Klingbeil lost his church job. He was a practitioner. He lost his job over these experiments.
 
 [01:40:49] Art Bell:  
 Oh.
@@ -1957,7 +1972,13 @@ Because the answers were being filed away in the library of mass consciousness.
 Yes.
 
 [02:47:05] Art Bell:  
-And so the more people did them, the more answers were out there, more readily to be plucked from the ether.
+And so the more people did them, the more answers were out there, more readily to be
+
+[02:47:10] Bill Sweet:  
+Right.
+
+[02:47:10] Art Bell:  
+Plucked from the ether.
 
 [02:47:12] Bill Sweet:  
 More adroitly aimed people hearts,

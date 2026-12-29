@@ -414,7 +414,13 @@ And it really is a new life they walk into at that moment.
 How does one come to the self-realization that, "Well, I'll be damned! I'm a vampire."
 
 [00:13:55] Morgan:  
-Well, that's it. Happens around puberty for most people, and it's a lust for blood.
+Well, that's- It happens around puberty for most people,
+
+[00:13:59] Art Bell:  
+Mm-hmm.
+
+[00:13:59] Morgan:  
+And it's a lust for blood.
 
 [00:14:04] Art Bell:  
 Yeah, you're making that very clear.
@@ -1173,7 +1179,13 @@ Well, really, what do you imagine hell might be, Morgan?
 I, it would not be, as in the Christian Bible.
 
 [00:32:07] Art Bell:  
-You don't think there'd be, you know, pitchforks and fire and brimstone and all the traditional hell accoutrements?
+You don't think there'd be, you know,
+
+[00:32:10] Morgan:  
+No.
+
+[00:32:10] Art Bell:  
+Pitchforks and fire and brimstone and all the traditional hell accoutrements?
 
 [00:32:15] Morgan:  
 No.
@@ -2502,10 +2514,10 @@ You've done the drug route, right?
 I have. They're called plant medicines.
 
 [01:43:51] Art Bell:  
-What? Whatever. So I've
+What? Whatever. So-
 
 [01:43:52] William Buhlman:  
-I've done with shamans. I've done plant medicines that induce altered states.
+I've, I've, I've done with, with shamans. I've done plant medicines that induce altered states of consciousness.
 
 [01:43:57] Art Bell:  
 Well, all right then.
@@ -3407,7 +3419,7 @@ Well, is that a precognitive OBE, kind of like your cruise ship thing?
 It sure sounds like it.
 
 [02:38:39] Art Bell:  
-Yeah, does.
+Yeah, does, doesn't it?
 
 [02:38:40] William Buhlman:  
 That's what it sounds like to me. Often we have experiences. All of us do this, not just certain people. We have experiences on the inner dimensions that are parallel to this one, and then they end up manifesting in the physical. It's very common.

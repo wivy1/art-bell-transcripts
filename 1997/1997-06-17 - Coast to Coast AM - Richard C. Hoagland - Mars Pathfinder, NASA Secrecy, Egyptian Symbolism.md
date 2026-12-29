@@ -431,16 +431,22 @@ Da da da da da.
 19.5.
 
 [00:35:16] Art Bell:  
-Of course. What else? But Richard, there is no way that somebody viewing this tape-we've got to draw word pictures for people. There's no way anybody viewing this tape cannot come away with an understanding that the camera person, or wherever, whoever was in control, was obviously, absolutely himself fascinated with, or even directed to capture these objects on videotape. And the city was without question. I mean, the guy went down and stayed on that city until the event occurred. So we've got something significant. When might the public see this? How far away? Well,
+Of course. What else? But Richard, there is no way that somebody viewing this tape-we've got to draw word pictures for people. There's no way anybody viewing this tape cannot come away with an understanding that the camera person, or wherever, whoever was in control, was obviously, absolutely himself fascinated with, or even directed to capture these objects on videotape. And the city was without question. I mean, the guy went down and stayed on that city until the event occurred. So we've got something significant. When might the public see this? How far away?
 
 [00:36:05] Richard C. Hoagland:  
-You know the old Orson Welles thing for Paul Masson. You know, we make no wine before its time.
+Well, you know the old Orson Welles thing for Paul Masson. You know, we make no wine before its time.
 
 [00:36:10] Art Bell:  
 Yeah,
 
 [00:36:10] Richard C. Hoagland:  
-You can't really rush this analysis because you understand that the critics, the folks that are trying to discredit this and to basically you know tell us we're all crazy, they will do their damnedest to try to make it go away by basically arm waving and saying, oh, it's just debris and ice crystals. What I have assembled is a first class blue ribbon team of ex NASA, ex aerospace engineers where I worked with major companies. I'm just going to list companies. These are not necessarily the companies that they worked for. You know, Boeing and McDonnell Douglas and Lockheed and Martin Marietta and whatever. We're putting together a broad field of people to look at this, to write an analysis, to actually write a report, and to do some computer simulations, so that we can do side by side split screen and show people what Newtonian test particles look like, and what these things look like. For instance, the one big object in the main event, the one that enters camera bottom right, and appears in the shadow of the shuttle.
+You can't really rush this analysis because you understand that the critics, the folks that are trying to discredit this
+
+[00:36:17] Art Bell:  
+Right.
+
+[00:36:17] Richard C. Hoagland:  
+and, and, and to basically you know tell us we're all crazy, they will do their damnedest to try to make it go away by basically arm waving and saying, oh, it's just debris and ice crystals. What I have assembled is a first class blue ribbon team of ex NASA, ex aerospace engineers where I worked with major companies. I'm just going to list companies. These are not necessarily the companies that they worked for. You know, Boeing and McDonnell Douglas and Lockheed and Martin Marietta and whatever. We're putting together a broad field of people to look at this, to write an analysis, to actually write a report, and to do some computer simulations, so that we can do side by side split screen and show people what Newtonian test particles look like, and what these things look like. For instance, the one big object in the main event, the one that enters camera bottom right, and appears in the shadow of the shuttle.
 
 [00:37:17] Art Bell:  
 Yes.
@@ -1617,7 +1623,19 @@ They have a lot of fuel.
 All right. So in other words, run the numbers. They've got enough fuel that they could do a little retro rocket fire.
 
 [01:55:31] Richard C. Hoagland:  
-It's not retro rocket. No, no. What you want to do is they had 93 kilograms, which is about 200 pounds. They use 25% of that in their first mid-course burn. They have four of these mid courses targeted or planned. Right. By the way, the first burn was 33.3 meters per second.
+It's not retro rocket. No, no. What you want to do is they had 93 kilograms, which is about 200 pounds. They use 25% of that in their first mid-course burn. They have four of these mid courses targeted or, or planned.
+
+[01:55:45] Art Bell:  
+Mm-hmm.
+
+[01:55:45] Richard C. Hoagland:  
+Right?
+
+[01:55:46] Art Bell:  
+Mm-hmm.
+
+[01:55:46] Richard C. Hoagland:  
+By the way, the first burn was 33.3 meters per second.
 
 [01:55:50] Art Bell:  
 All right. So what are you suggesting they will do to change the mechanics of this?
@@ -2641,7 +2659,7 @@ And there's a certain president who lived and worked in Little Rock.
 Little Rock, yeah, that's true.
 
 [03:09:27] Richard C. Hoagland:  
-Currently, president when all this is going to hit the proverbial fan.
+Who's currently president when all this is going to hit the proverbial fan.
 
 [03:09:31] Art Bell:  
 Well, just knowing the president you're speaking of, he'll figure a way to turn it into a plus.

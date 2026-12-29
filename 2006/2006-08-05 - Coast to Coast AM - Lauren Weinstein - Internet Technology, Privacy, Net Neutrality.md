@@ -1038,7 +1038,13 @@ Well, you're sort of taking the anti-net neutrality stance, I'd say here. You're
 Right?
 
 [02:12:06] Lauren Weinstein:  
-Which is the opposite of my stance, and that's good. That's good. I like this. The - I think the issue here is that Google or anybody, any service provider, Google gets used as an example a lot because they're big and obvious and they're the 800-pound gorilla right now.
+Which is the opposite of my stance, and that's good. That's good. I like this. The -
+
+[02:12:10] Caller 9:  
+Right.
+
+[02:12:11] Lauren Weinstein:  
+I think the issue here is that Google or anybody, any service provider, Google gets used as an example a lot because they're big and obvious and they're the 800-pound gorilla right now.
 
 [02:12:23] Caller 9:  
 Right?

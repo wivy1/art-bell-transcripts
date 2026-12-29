@@ -1202,25 +1202,19 @@ He might offer a different perspective on alien thing.
 I know pretty much the Marrs Agenda. Let me put it that way. First-time caller line, you're on the air with not Tex, but Jim Marrs. Hi.
 
 [01:50:49] Caller 5:  
-Yeah. Hi.
-
-[01:50:49] Art Bell:  
-How are you doing?
-
-[01:50:50] Caller 5:  
-Fine.
+Yeah. Hi. How are you doing?
 
 [01:50:50] Art Bell:  
-Where are you?
+Fine. Where are you?
 
 [01:50:51] Caller 5:  
-I'm calling from Canada.
+Calling from Canada.
 
 [01:50:55] Art Bell:  
-Canada.
+Canada. Okay.
 
 [01:50:55] Caller 5:  
-Okay. That's a Jim. That's a hell of a good name for a book. Alien Agenda.
+That's, uh, Jim, that's a hell of a good name for a book. Alien Agenda.
 
 [01:50:59] Art Bell:  
 Yeah. That is a good name.
@@ -1400,19 +1394,25 @@ You interviewed somebody that was a some kind of a jet pilot.
 I did.
 
 [02:08:31] Caller 7 (Robert):  
-Oh, I can't saber jet.
+Oh, I can't- Sabre jet.
 
 [02:08:33] Art Bell:  
-I can't think of the saber jet's name.
+I, I can't, I can't think of the, uh-
+
+[02:08:35] Caller 7 (Robert):  
+Sabre jet.
+
+[02:08:35] Art Bell:  
+man's name.
 
 [02:08:36] Caller 7 (Robert):  
-He flew a saber jet.
+He flew a Sabre jet.
 
 [02:08:37] Art Bell:  
-Yes.
+Yes, uh-huh.
 
 [02:08:38] Caller 7 (Robert):  
-Huh. And he said he was threatened.
+And he said he was threatened.
 
 [02:08:39] Art Bell:  
 Yes, he did.
@@ -1463,10 +1463,10 @@ Sounds good.
 Keep going.
 
 [02:09:52] Art Bell:  
-All right. Thank you very much. I'll tell you, it's of course off into the land of conjecture. But if there were others, and if they could travel, and if they are watching us, and if you conclude that much is possible, then at the moment we begin to invent atomic energy. At the moment, we have the ability to launch vehicles off our own planet. It seems to me the level of interest would increase. Oh, absolutely,
+All right. Thank you very much. I'll tell you, it's of course off into the land of conjecture. But if there were others, and if they could travel, and if they are watching us, and if you conclude that much is possible, then at the moment we begin to invent atomic energy. At the moment, we have the ability to launch vehicles off our own planet. It seems to me the level of interest would increase.
 
-[02:10:21] Jim Marrs:  
-Absolutely. In fact, let me find this real quick. This is going to blow you away. It certainly blew me away. This is, and keep in mind, this is not an absolute certainty. But according to Major Keyhoe, who, as I studied and research, came to have a kind of a grudging admiration for, he says that in 1946, a Dr. Fritz Zwicky participated in a secret Army ordnance project to bombard the Moon, Mars, and other planets with projectiles launched on V-2 rockets in 1946. So the idea was they would place these things on top of V-2s, fire the V-2 up as far as would go, and then basically like a second stage, zoom this thing on out into space with a warhead on it to create an explosion on the moon and on Mars and on maybe on Venus, other planets. And then astronomers then would look at this, and from the size, configuration, and density, and everything of these explosions, they could hopefully learn more about the planets.
+[02:10:22] Jim Marrs:  
+Oh, absolutely. Absolutely. In fact, let me find this real quick. This is going to blow you away. It certainly blew me away. This is, and keep in mind, this is not an absolute certainty. But according to Major Keyhoe, who, as I studied and research, came to have a kind of a grudging admiration for, he says that in 1946, a Dr. Fritz Zwicky participated in a secret Army ordnance project to bombard the Moon, Mars, and other planets with projectiles launched on V-2 rockets in 1946. So the idea was they would place these things on top of V-2s, fire the V-2 up as far as would go, and then basically like a second stage, zoom this thing on out into space with a warhead on it to create an explosion on the moon and on Mars and on maybe on Venus, other planets. And then astronomers then would look at this, and from the size, configuration, and density, and everything of these explosions, they could hopefully learn more about the planets.
 
 [02:11:30] Art Bell:  
 Oh, that's great!
@@ -1837,8 +1837,11 @@ Hello, Art and Jim.
 [02:38:48] Art Bell:  
 Hi.
 
-[02:38:49] Caller 12 (Doug):  
-Howdy. First-time caller.
+[02:38:49] Jim Marrs:  
+Howdy.
+
+[02:38:50] Caller 12 (Doug):  
+First-time caller.
 
 [02:38:50] Art Bell:  
 Where are you?
@@ -1888,7 +1891,10 @@ Yeah, but still, in all, I'm set loose. I mean, nobody's come after me yet.
 [02:40:52] Jim Marrs:  
 That's true.
 
-[02:40:52] Jim Marrs:  
+[02:40:52] Art Bell:  
+Um.
+
+[02:40:53] Jim Marrs:  
 And I, I wrote this book and it got published.
 
 [02:40:56] Art Bell:  
@@ -2246,10 +2252,10 @@ All right, Jim, you've been a real trooper. So give out the eight hundred number
 Everybody, rush out because, like I said, this is the book you want to get. If you're a believer, this is the book you want to give to your non-believing friends.
 
 [02:56:24] Art Bell:  
-Right.
+All right.
 
 [02:56:24] Jim Marrs:  
-The thing where you read it cover to cover and look you in the eye and say, "Oh, there's nothing happening," then they're a better man than me.
+If they can read it cover to cover and look you in the eye and say, "Oh, there's nothing happening," then they're a better man than me.
 
 [02:56:30] Jim Marrs:  
 Yeah, you can order a copy of Alien Agenda by calling 800, toll-free, 905-8367.
@@ -2846,8 +2852,11 @@ I really don't know. I can't remember the talk show, but evidently it wasn't too
 [03:25:59] Caller 22:  
 Excuse me, I asked him if I could talk about aliens, and they said, "No, call Art Bell up," and they hung up on me. I can't believe how rude some people can be.
 
+[03:26:11] Art Bell:  
+Well-
+
 [03:26:11] Caller 22:  
-Well, I just really appreciate your show.
+But I, I just really appreciate your show.
 
 [03:26:14] Art Bell:  
 Thank you. That's the way it is. There are more talk shows, and not sir, I appreciate that are not open line talk. I mean, that's all there is to it. They're not open line talk. They are not what they say they are. They don't allow anything on. They don't want talked about. They screen calls either for content or demographic. They won't let older people talk. They won't let younger people talk. They won't let people talk about subjects that they don't feel they can handle or want to handle. If another talk show host is mentioned, it's oh my god, and so you never get on the air, and that's fine. But really, when they then advertise themselves as being open line talk radio, it's sort of a misrepresentation, isn't it? So que sera, they can do their thing, and I shall do mine. First-time caller line, you're on the air. Hi.

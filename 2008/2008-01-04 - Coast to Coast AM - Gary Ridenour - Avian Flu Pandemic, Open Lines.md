@@ -1730,10 +1730,22 @@ There's a possibility, sure. I mean, when Halley's comet came back in 1800s, the
 Comet pills? The first time I heard about that. All right, doctor, sit tight. Again, the book is Pandemic by Doctor Gary C. Ridenour, and you can get it on the web at `pandemicdirect.com`. `pandemicdirect.com`. All right, we've got one more segment coming up, and indeed, this is scary stuff. I'm Art Bell. Doctor Gary Ridenour is my guest. He's talking about the bird flu, the avian flu, but he's not the only one. And if the Conservative Center for Disease Control has called it the greatest threat to mankind in the history of the world, then I guess you ought to pay attention too, eh? In a moment, we'll get back to the doctor and your questions. I'd like to add that it's been my pleasure to host for you four days this week. It's been just an absolute blast. This one a little scary. Doctor Gary Ridenour is my guest, and we're going to go back to phone lines right now to specifically Ray in Gainesville, Florida. You're on the air.
 
 [02:17:22] Caller 22 (Ray):  
-Yeah, on this high radio station. Good morning, Art and Gary. Hi. What is the difference between a pandemic and an epidemic? And two more questions. Well,
+Yeah, on this high radio station. Good morning, Art and Gary.
+
+[02:17:27] Art Bell:  
+Hi.
+
+[02:17:28] Caller 22 (Ray):  
+What is the difference between a pandemic and an epidemic? And two more questions.
 
 [02:17:34] Art Bell:  
-Hold it. One at a time. One time. One at a time. Go ahead, Doctor.
+Well, hold it. One at a time. One time.
+
+[02:17:36] Caller 22 (Ray):  
+All right.
+
+[02:17:36] Art Bell:  
+One at a time. Go ahead, Doctor.
 
 [02:17:38] Gary C. Ridenour:  
 Okay. An epidemic is more localized. Okay, like let's say it's. We'll make it simple. It's inside of a like a country. Okay, or it may be just in a contained in a town or something like that. A pandemic is something where the infection is through the entire world. Okay, it's everyone's been hit by it, and-

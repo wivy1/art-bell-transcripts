@@ -347,13 +347,13 @@ Yes, yes, yes, yes. If we were standing back and looking at it, how big would th
 Within the Earth's atmosphere, and particularly in the area of the Earth's atmosphere where we have weather, you would want something that was more beefed up. Once you're beyond the Earth's atmosphere, you can start thinning it out. And to make to get to that first step of efficient use, to be able to haul things up, I'm looking at a 20-ounce bottle of soda on my table right now. That's about the diameter.
 
 [00:44:36] Art Bell:  
-Wow. All right. My next question is this: I'm trying to envision how you would get the first thread of nanotubes or whatever from geosync to Earth. Would you?
+Wow. All right. My next question is this: I'm trying to envision how you would get the first thread of nanotubes or whatever from geosync to Earth. Would you -
 
 [00:44:53] William R. Forstchen:  
 That's the challenge.
 
 [00:44:55] Art Bell:  
-I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nanotube, and I start dropping and dropping and dropping and dropping. But that's probably not going to work, right?
+Oh yeah, I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nanotube, and I start dropping and dropping and dropping and dropping. But that's probably not going to work, right?
 
 [00:45:16] William R. Forstchen:  
 Again, it's like you and I have a synchronistic link tonight, a Vulcan mind meld, if you will, because that's how I envision it. It would be the equivalent.
@@ -575,7 +575,7 @@ Yeah, so you really would have to go up there and garbage collect.
 Yes.
 
 [00:57:12] Art Bell:  
-If a glove, professor hit your space pillar to the sky, that would be enough to fracture it.
+If a glove - if a glove, Professor, hit your space pillar, pillar to the sky, that would be enough to fracture it?
 
 [00:57:25] William R. Forstchen:  
 Potentially, particularly in the opening stage of construction, but it's another reason. While working on the book and some of the new research coming out, I myself was moving from the concept of a thread to something that looks like 35-millimeter film, that if need be you can turn sideways or you stitch 50, 20, 100 of these films together. You have a structure that's 10, 20, 30 meters wide. Yes, a glove could damage it, but the rest of the structure will survive.
@@ -1355,7 +1355,13 @@ Right.
 And according to one study presented in Impact America, 80% of our generating capacity would still be offline five years later.
 
 [01:50:29] Art Bell:  
-Professor, minus an EMP, our electrical grid in the U.S. is a patchwork mess of deteriorating rut in the road, slung together junk anyway.
+Professor, minus an EMP, our electrical grid in the U.S. is a patchwork mess of -
+
+[01:50:38] William R. Forstchen:  
+Oh.
+
+[01:50:38] Art Bell:  
+Deteriorating rut in the road, slung together junk anyway.
 
 [01:50:45] William R. Forstchen:  
 It's the Yugo of electrical systems.

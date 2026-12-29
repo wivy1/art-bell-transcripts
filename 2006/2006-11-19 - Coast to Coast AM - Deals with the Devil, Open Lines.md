@@ -1553,13 +1553,13 @@ Yeah, really, very strange, but I'll tell you one thing: I would rather be in th
 Yeah, but that's like joking about bombs while you're in line to board an aircraft. You know,
 
 [02:01:07] Caller 19 (Ray):  
-Right, right. And then you know, I was kind of you know one of those guys that just thought, oh, there's no hell, there's no Satan and stuff like that, and it just it really came home hard on me. Oh, there's one more thing.
+Right, right. And then you know, I was kind of you know one of those guys that just thought, oh, there's no hell, there's no Satan and stuff like that, and it just it really came home hard on me. Oh, there's one more thing before-
 
 [02:01:23] Art Bell:  
-But even though you blasted him with a fiddlesticks unlimited, what?
+Even though you blasted him with a fiddlesticks unlimited.
 
-[02:01:29] Caller 19 (Ray):  
-Excuse me. What did you say?
+[02:01:27] Caller 19 (Ray):  
+What? Excuse me. What did you say?
 
 [02:01:31] Art Bell:  
 Fiddlesticks of the F Unlimited.
@@ -1826,10 +1826,10 @@ Well, okay. All right. Well, you don't like capitalism, huh?
 No, don't really. I mean, I am one. I have to be one because I'm on this planet. The thing is,
 
 [02:14:43] Art Bell:  
-No, no, there are some few select countries you could go to, sir, and be a communist. There's Vietnam. There's North Korea. There's Cuba. None of them very attractive places, particularly.
+No, no, there are some few select countries you could go to, sir, and be a communist. There's Vietnam. There's North Korea. There's Cuba. None of them very attractive places, particularly, but-
 
 [02:14:54] Caller 22 (Jim):  
-But they all use money, though, don't they?
+They- they all use money, though, don't they?
 
 [02:14:58] Art Bell:  
 Oh yes.
@@ -2084,10 +2084,16 @@ Yes.
 All right. Well, at the very best, we get to live maybe into our 90s. That'd be pushing it, right?
 
 [02:25:52] Caller 24 (Vincent):  
-Yes.
+Yes. Uh-huh.
 
 [02:25:53] Art Bell:  
-Huh. So you've already lived, in all probability, over half your life, Vince. Right. And it seems as though you know to me anyway that you're willing to sell your soul for the balance of a relatively few number of years that you have left versus all of eternity, because you see, Vince, when you sell your soul, you are selling it well for all time.
+So you've already lived, in all probability, over half your life, Vince.
+
+[02:25:59] Caller 24 (Vincent):  
+Right.
+
+[02:26:01] Art Bell:  
+And it seems as though you know to me anyway that you're willing to sell your soul for the balance of a relatively few number of years that you have left versus all of eternity, because you see, Vince, when you sell your soul, you are selling it well for all time.
 
 [02:26:21] Caller 24 (Vincent):  
 I understand that. I am willing to.

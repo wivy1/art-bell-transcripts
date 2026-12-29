@@ -530,10 +530,16 @@ No, I didn't. No, I didn't. No, I didn't. I should have.
 I guess gotta do these things.
 
 [00:38:45] Caller 7:  
-Yeah, need to. But what did happen though? In about an hour, I guess almost an hour later, there were I heard two helicopters. And we went. I mean, I heard the helicopters. I went outside and at once two helicopters come over my house.
+Yeah, need to. But what did happen though? In about an hour, I guess almost an hour later, there were I heard two helicopters. And we went. I mean, I heard the helicopters. I went outside and it was two helicopters come over my house.
 
 [00:38:59] Art Bell:  
-That is so typical. So typical.
+That is so typical.
+
+[00:39:01] Caller 7:  
+Yep.
+
+[00:39:01] Art Bell:  
+So typical.
 
 [00:39:02] Caller 7:  
 Yeah, it was two helicopters come come across there.
@@ -2279,7 +2285,7 @@ In other words, you don't want anything to do with that.
 No.
 
 [02:16:17] Brendan Cook:  
-That really is a good idea.
+That really is a completely-
 
 [02:16:18] Barbara McBeath:  
 Those are two different things.

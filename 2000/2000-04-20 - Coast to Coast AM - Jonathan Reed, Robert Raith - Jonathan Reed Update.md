@@ -505,8 +505,11 @@ I know that.
 [00:34:48] Art Bell:  
 And so I'm really happy for you. I hope that, and I trust, frankly, that the Japanese will give it the proper exposure. You may, in fact, if you want to know the truth, you do. You'll be a lot better off with the Japanese media than you will be the American media.
 
-[00:35:07] Robert Raith:  
-Yes, I understand that. It's an unfortunate thing, Art, when it comes to the reality to truth, such as what's going on in our weather, as you've talked about a great deal, and Linda Moulton Howe, and Jonathan, and others. It's a reality, but when it comes to the mainstream American media, unfortunately, they attack it.
+[00:35:07] Jonathan Reed:  
+Yes, I understand that, Art, and-
+
+[00:35:08] Robert Raith:  
+It's an unfortunate thing, Art, when it comes to the reality to truth, such as what's going on in our weather, as you've talked about a great deal, and Linda Moulton Howe, and Jonathan, and others. It's a reality, but when it comes to the mainstream American media, unfortunately, they attack it.
 
 [00:35:29] Art Bell:  
 I know.
@@ -572,7 +575,13 @@ And we've got a link on our website right now, as well as the photographs and th
 Well, there's one other way.
 
 [00:37:37] Art Bell:  
-All right. Well, let me give the phone number. Okay. 1-800-905-8367. That's 1-800-905-8367. Or you can write, I guess. Is that right?
+All right. Well, let me give the phone number. It's one-
+
+[00:37:39] Jonathan Reed:  
+Okay.
+
+[00:37:39] Art Bell:  
+1-800-905-8367. That's 1-800-905-8367. Or you can write, I guess. Is that right?
 
 [00:37:50] Jonathan Reed:  
 That's right. We now have a newsletter which is brand new for people who do not have computers, and there are a lot of them.
@@ -599,10 +608,25 @@ That's right.
 All right. Well, we're out of time. It's not enough time to have done a follow-up on this, but I'm glad we got to do it. I did hear a few new things tonight. I had no idea the alien had been that apparently friendly.
 
 [00:38:41] Robert Raith:  
-There's so much more to say, and perhaps we'll have the opportunity to do that with your predecessor. But I'd like to say that I'm really going to miss you, Art. Actually, he's one of the human beings. Thank you.
+There's so much more to say, and perhaps we'll have the opportunity to do that with your predecessor. But I'd like to say that I'm really going to miss you, Art.
 
-[00:38:56] Art Bell:  
-He's going to be my successor. Successor. I'm not sure who my predecessor was. Might be Long John Nebel. Successor. Excuse me.
+[00:38:54] Art Bell:  
+Actually, he's my- he-
+
+[00:38:54] Robert Raith:  
+You're a hell of a human being.
+
+[00:38:55] Art Bell:  
+Thank you. He's going to be my successor.
+
+[00:38:57] Robert Raith:  
+Successor.
+
+[00:38:58] Art Bell:  
+I'm not sure who my predecessor was. Might be Long John Nebel.
+
+[00:39:00] Robert Raith:  
+Oh, successor. Excuse me.
 
 [00:39:01] Jonathan Reed:  
 Art, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners. Thank you so very much.

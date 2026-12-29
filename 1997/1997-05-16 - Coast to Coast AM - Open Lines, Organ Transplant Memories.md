@@ -853,10 +853,10 @@ Nobody really knows that for sure.
 Well,
 
 [01:00:26] Art Bell:  
-Do they? I mean, we don't know that scientifically, huh? Well,
+Do they? I mean, we don't know that scientifically, huh?
 
 [01:00:29] Caller 11:  
-Scientifically, the moment they that cell becomes an individual.
+Well, scientifically, the moment they that cell becomes an individual.
 
 [01:00:38] Art Bell:  
 All right. Well, listen to me for a second. I'm going to have to put you on hold because we're at the bottom of the hour. All right. This is definitely going to provoke a conversation. What a story on 20/20.
@@ -1228,7 +1228,7 @@ Well, let me put it this way:
 That he is helping her positively.
 
 [01:17:11] Art Bell:  
-Okay, maybe so. But I'm a 51-year-old, soon to be 52 fifty-two-year-old man,
+Okay, maybe so. But I'm a 51-year-old, soon to be 52-year-old man,
 
 [01:17:15] Caller 16 (Rebecca):  
 Right?
@@ -2466,16 +2466,22 @@ I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I
 Yeah.
 
 [02:23:53] Caller 29 (Amos):  
-You would know for sure that the doctor alone makes the determination, and he makes it long time before there's any danger, the people are lined up in rows for this thing. They do several; every doctor does several of them in a day, and the people are in the two or three days ahead of time to get themselves opened up. And the way you do it, okay, well,
+You would know for sure that the doctor alone makes the determination, and he makes it long time before there's any danger, the people are lined up in rows for this thing. They do several; every doctor does several of them in a day, and the people are in the two or three days ahead of time to get themselves opened up. And the way you do it, you-
 
 [02:24:13] Art Bell:  
-That's murder.
+Okay, well, that's murder.
 
 [02:24:14] Caller 29 (Amos):  
-Now, wait a minute, you and yes, it is murder,
+Now, wait a minute, you and- Yes, it is murder.
 
 [02:24:16] Art Bell:  
-Absolutely. I have no arguments with you, but also hold it, sir. There are times when there are last-minute emergencies. Well, God knows, lots of women, sir, lots of women have died in childbirth.
+All right.
+
+[02:24:16] Caller 29 (Amos):  
+Absolutely is murder.
+
+[02:24:17] Art Bell:  
+I have no argument with you, but also hold it, sir. There are times when there are last-minute emergencies. Well, God knows, lots of women, sir, lots of women have died in childbirth.
 
 [02:24:29] Caller 29 (Amos):  
 Well, yes, there are quite a few die in childbirth. Most of them without because they're doing it without a doctor at all, as my mother did. How many of us? Seven out of nine, my mother had, without a doctor, and I'm the first one. So that
@@ -2496,10 +2502,16 @@ I don't think there's any excuse for thinking the woman's life is in danger.
 Oh yes, there is.
 
 [02:25:10] Caller 29 (Amos):  
-I don't think there's 1 out of 1,000. Well,
+I don't think there's
+
+[02:25:11] Art Bell:  
+Yes, yes.
+
+[02:25:11] Caller 29 (Amos):  
+1 out of 1,000.
 
 [02:25:13] Art Bell:  
-If it's if it's 1 out of 1,000,
+Well, if it's if it's 1 out of 1,000,
 
 [02:25:15] Caller 29 (Amos):  
 You shouldn't have a doctor determine the other 999. They're going to be killed and murdered.
@@ -2508,7 +2520,19 @@ You shouldn't have a doctor determine the other 999. They're going to be killed 
 I don't disagree with you.
 
 [02:25:21] Caller 29 (Amos):  
-I'm glad you don't. Now, now that I have you, and it's the first time I've been able to reach you in almost two years. I dial sometimes for an hour and a half in a row, the phone rings and rings, and then the operator cuts it off. I know, I know,
+I'm glad you don't. Now, now that I have you, and it's the first time I've been able to reach you in almost two years. I dial sometimes for an hour and a half in a row, the phone rings and rings, and then
+
+[02:25:31] Art Bell:  
+I know.
+
+[02:25:31] Caller 29 (Amos):  
+The operator cuts it off and
+
+[02:25:33] Art Bell:  
+I know, I know.
+
+[02:25:33] Caller 29 (Amos):  
+The whole thing.
 
 [02:25:34] Art Bell:  
 I know.
@@ -3972,10 +3996,10 @@ Hello there. Where are you?
 Arlington, Texas.
 
 [03:16:17] Art Bell:  
-Arlington,
+Arlington, Texas.
 
-[03:16:18] Caller 43:  
-Texas. I was your first caller when you came into five seventy.
+[03:16:19] Caller 43:  
+I was your first caller when you came into five seventy.
 
 [03:16:23] Art Bell:  
 No kidding.

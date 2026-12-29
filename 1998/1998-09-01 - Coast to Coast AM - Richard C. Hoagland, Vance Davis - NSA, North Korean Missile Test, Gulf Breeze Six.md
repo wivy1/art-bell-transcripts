@@ -677,10 +677,16 @@ I don't believe so, because I think someone or a group of someone in the governm
 Okay, then what is it?
 
 [00:29:04] Vance Davis:  
-I think that we foresaw and were told, and actually saw certain actions going on that this country was slowly being out, brought into out of democracy into a total different avenue of thought, which I call fascism.
+I think that we foresaw and were told, and actually saw certain actions going on that this country was slowly being sold out, brought into - out of democracy into a total different avenue of thought, which I call fascism.
 
 [00:29:24] Art Bell:  
-I know, I know. I will understand what fascism is. But what specific things did you see or know that would have caused them to drop this whole thing? What?
+I know, I know. I well understand what fascism is, but -
+
+[00:29:27] Vance Davis:  
+Okay.
+
+[00:29:27] Art Bell:  
+What specific things did you see or know that would have caused them to drop this whole thing? What?
 
 [00:29:35] Vance Davis:  
 I think that we were given, and it's a long story. Art, we were given the whole icon of event through our security accesses, through other avenues of information and of intelligence, and you learned through other officers that there was a whole distinct long-term plan to set into motion, starting in 1990, to bring about a new power into this world, if it could be done, and the one sticking point was that the United States was blocking that move, and they had to move to knock down the United States from within. And they give us on, and then we. Some of the things have occurred to point to the economic, the political, the social, and among other things, even the Earth changes.
@@ -689,10 +695,16 @@ I think that we were given, and it's a long story. Art, we were given the whole 
 Did you have? Are you suggesting that you had information about a virtual coup d'état in the United States?
 
 [00:30:42] Vance Davis:  
-Yeah. It's so quiet that the public is very unaware because of all the stuff going on over the past eight years.
+Yes. And it's so quiet that the public is very unaware because of all the stuff going on over the past eight years.
 
 [00:30:54] Art Bell:  
-Well, as I call shadows. Look, what would have stopped everybody from considering you to be a raving lunatic if you'd have made this stuff public? In other words, it was so strong and so important that they dropped their prosecution of you and the others involved in all of this. This is a serious issue.
+Well -
+
+[00:30:55] Vance Davis:  
+Which I call shadows.
+
+[00:30:56] Art Bell:  
+Look, what would have stopped everybody from considering you to be a raving lunatic if you'd have made this stuff public? In other words, it was so strong and so important that they dropped their prosecution of you and the others involved in all of this. This is a serious issue.
 
 [00:31:14] Vance Davis:  
 Yeah, very serious.
@@ -1187,10 +1199,10 @@ In a time of war. Just the same as it's treated as a deserter is treated in a ti
 Sure.
 
 [00:58:48] Vance Davis:  
-That is called special dispensation upon people who have TSC clearances and work in the intelligence community.
+That is called special dispensation upon people who have TSC clearances and work in the intelligence community. That bothers us.
 
 [00:59:00] Art Bell:  
-That I can imagine that actually I can imagine.
+I can imagine that, actually. I can imagine.
 
 [00:59:03] Vance Davis:  
 So in that sense, yes, Mister or Major Ed Dames is correct.
@@ -1366,7 +1378,13 @@ We are the Great Western Snake. Now there used to be an old flag of the Republic
 Yeah,
 
 [01:12:07] Richard C. Hoagland:  
-There is one of the original 13 colonies. I think it's Vermont, state of Vermont, whose state flag is still the don't tread on me. Today, Yeltsin presented in Moscow a replica of that old flag to William Jefferson Clinton.
+There is one of the original 13 colonies. I think it's Vermont, state of Vermont, whose state flag is still the don't tread on me.
+
+[01:12:16] Art Bell:  
+Mm-hmm.
+
+[01:12:17] Richard C. Hoagland:  
+Today, Yeltsin presented in Moscow a replica of that old flag to William Jefferson Clinton.
 
 [01:12:28] Vance Davis:  
 And as I told Richard, and Richard kind of knew this, he's seen it. They do have a golden torch in Moscow, given as a gift and built to replace the stolen statue,
