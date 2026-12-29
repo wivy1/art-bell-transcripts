@@ -89,7 +89,7 @@ And instead we got more than we bargained for.
 Well, describe as best you can what occurred.
 
 [00:07:58] Brit Elders:  
-Well, we had stayed one night in Atlixco, and we were going into an area where we could be closer to the volcano and really watch what was going on. A little place called Campo Marconi. We'd been there many times before. We'd had several sightings there, so we thought this is great. The only thing was, was the volcano, which had been steaming in the morning, erupted, and it sent ash and all this debris and everything else all over. We were camped seven miles from the base of it as it was going off, and all night long we had hot ash falling in our faces. So it was a phenomenal experience. It's something that most people say were crazy, but
+Well, we had stayed one night in Atlixco, and we were going into an area where we could be closer to the volcano and really watch what was going on. A little place called Campo Marconi. We'd been there many times before. We'd had several sightings there, so we thought this is great. The only thing was, was the volcano, which had been steaming in the morning, erupted, and it sent ash and all this debris and everything else all over. We were camped seven miles from the base of it as it was going off, and all night long we had hot ash falling in our faces. So it was a phenomenal experience. It's something that most people say we're crazy, but
 
 [00:08:43] Art Bell:  
 What is that like? I mean, you said hot ash falling in your face. What is it? Wouldn't the my well, that's me. I would run. I would say. I mean, at that point, how could you know you were not in the middle of a major Eruption, something that that might have killed you?
@@ -209,10 +209,10 @@ Huh. What? Of course, we had the recent sightings in Arizona while you all were 
 Well, Phoenix resembles Mexico City, '91, '92, early '93, the flap down there, with the exception of the July 11, '91, solar eclipse. Right after that occurred, the flap moved into the heart of the volcano zone, and it led us into the volcano zone at that time. But at that, for a period of about six, seven months, all that was being taken was night footage, intense bright balls of light, and a lot of people listening will probably say, "Well, it could be ball lightning. It could be something else." But these balls of light, we have footage showing docking, four objects coming together, forming one. Yes, we have four minutes of footage taken near the volcano Popocatépetl, by a professional cameraman of Channel Three out of Puebla, that zeroed in on it. And first there were two that joined, became one intense light. Then two more came in and joined those. Then they formed a triangle, and flew off at a great rate of speed, which tells us we have onboard intelligence working. It's not just a random light show of some kind. And the Phoenix footage resembles what we saw down there in '91, '92. I talked to the man today that filmed the famous what we call the Ark footage over Phoenix, and what it is is seven intense bright lights that come on at different stages. They almost form a flange of maybe a huge ship, but then there's a small light that gets intense that's farther below them.
 
 [00:22:00] Art Bell:  
-And
+Uh-huh.
 
-[00:22:01] Lee Elders:  
-This lasted for almost two minutes. And the light is once you see this intense light, you'll never forget it. It's just remarkable. It's not like a flare. It's not like anything you've seen before. It is so bright and so intense that you can't see what's inside.
+[00:22:00] Lee Elders:  
+And this lasted for almost two minutes. And the light is once you see this intense light, you'll never forget it. It's just remarkable. It's not like a flare. It's not like anything you've seen before. It is so bright and so intense that you can't see what's inside.
 
 [00:22:20] Art Bell:  
 What do you think we're seeing? How would you? Some people call these things plasma balls.
@@ -305,16 +305,22 @@ Well, Dr. Vogel with IBM used a scanning electron microscope to look inside the 
 Destructive testing,
 
 [00:30:04] Lee Elders:  
-Yes. Nothing unusual about it. However, Vogel took a scanning electron microscope, peered inside of it, and all of a sudden, a whole new world came alive. For example, there was a bonding technique that we couldn't duplicate. There was isolated crystal, isolated silver thulium, and other different type of components that were in this metal. And there was no crossbreeding between them. In other words, no heat had been applied to make this metal. The only way you could manufacture it or duplicate it was in zero gravity, of which our shuttle is doing today. Right. With certain type of metals. However, we're talking back in 1978, '79.
+Yes. Nothing unusual about it. However, Vogel took a scanning electron microscope, peered inside of it, and all of a sudden, a whole new world came alive. For example, there was a bonding technique that we couldn't duplicate. There was isolated crystal, isolated silver thulium, and other different type of components that were in this metal. And there was no crossbreeding between them. In other words, no heat had been applied to make this metal. The only way you could manufacture it or duplicate it was in zero gravity, of which our shuttle is doing today.
+
+[00:30:51] Art Bell:  
+Right.
+
+[00:30:52] Lee Elders:  
+With certain type of metals. However, we're talking back in 1978, '79.
 
 [00:30:59] Art Bell:  
-Right. We didn't have a shuttle up.
+Right.
 
-[00:31:01] Lee Elders:  
-So
+[00:31:00] Lee Elders:  
+We didn't have a shuttle up. So the metal-
 
 [00:31:01] Art Bell:  
-The metal. Did Billy Meier hand you this stuff personally?
+Did, did, did Billy Meier hand you this stuff personally?
 
 [00:31:04] Lee Elders:  
 Yes, he did.

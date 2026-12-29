@@ -1709,7 +1709,19 @@ I think George heard me in Florida when I discovered what I was looking at. Beca
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?
 
 [01:38:09] Clif High:  
-No, no, we know we know precisely where it's going. We know where because of the Chinese. By the way, the way they approached it was to have their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. Theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
+Oh, no, no, we know, we know precisely where
+
+[01:38:11] Art Bell:  
+Oh.
+
+[01:38:12] Clif High:  
+it's going. We know where
+
+[01:38:13] Art Bell:  
+Oh.
+
+[01:38:13] Clif High:  
+because of the Chinese. By the way, the way they approached it was to have their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. Theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
 
 [01:38:40] Art Bell:  
 Really?
@@ -1826,10 +1838,10 @@ We still need the humans as the antenna.
 Yeah. But but I mean everything you're saying goes nowhere in saying no to what I said. I mean, ultimately, it seems to me that some future form of what you're doing or I don't know what's being done at Princeton, all of this is going to coalesce into a pretty fine, reliable
 
 [01:48:47] Clif High:  
-Receiver or
+Receiver or tuner.
 
 [01:48:49] Art Bell:  
-Whatever you want to call it. It it does yeah, much more reliable than an individual human experience.
+Recei- whatever you want to call it. It, it does- yeah, much more reliable than an individual human experience.
 
 [01:48:57] Clif High:  
 There is one problem. How I used to explain it to George and anybody who asked. It's rather odd that you would ask that question about psychics because I used to explain it this way and people could grasp it relatively easily. That imagine that there's 10,000 psychics born to every million people. Only most of these 10,000 don't know they're psychic. They are, but they're just not aware of it. Well, some of that psychic ability is leaking through in the language that they use on a day-to-day basis.

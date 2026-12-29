@@ -105,7 +105,13 @@ No, you don't. This is going to take us back to last week. All right, that's pro
 Don't you find that remarkable that to a total stranger he is accusing me of being behind one of the greatest hoaxes of modern-
 
 [00:12:16] Art Bell:  
-Well, in the sense that he should be sensitive to false allegations. Absolutely.
+Well, in the sense that he should be sensitive to false allegations.
+
+[00:12:22] Richard C. Hoagland:  
+Absolutely.
+
+[00:12:23] Art Bell:  
+One would think.
 
 [00:12:23] Richard C. Hoagland:  
 Mister Dore. I think he does protest a bit too much here because he himself has been in high dudgeon that someone would accuse him of this without ever physically calling him.

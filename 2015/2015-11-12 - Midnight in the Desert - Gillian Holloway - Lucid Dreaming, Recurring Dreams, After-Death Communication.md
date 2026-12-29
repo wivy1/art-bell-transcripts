@@ -582,7 +582,19 @@ Mom.
 Yes.
 
 [00:40:14] Art Bell:  
-Like that, like mom walks in. Oh God. Okay. Well, yeah, I suppose so. Those come pretty close to nightmares. And that brings up another good topic too. I've had a few nightmares. Are they more meaningful than you know otherwise silly dreams?
+You know, like that.
+
+[00:40:15] Gillian Holloway:  
+Yeah.
+
+[00:40:16] Art Bell:  
+Like mom walks in. Oh God.
+
+[00:40:17] Gillian Holloway:  
+Yeah.
+
+[00:40:18] Art Bell:  
+Okay. Well, yeah, I suppose so. Those come pretty close to nightmares. And that brings up another good topic too. I've had a few nightmares. Are they more meaningful than you know otherwise silly dreams?
 
 [00:40:38] Gillian Holloway:  
 Well, they can be very important to look at, or to at least consider what might be going on. I don't know that they're always, always meaningful. Sometimes they're stress dreams, they're anxiety. But they can be very, very important. And the good news is that they're not always about something terrible going on in your life. The dreaming mind tends to use nightmare imagery as volume control. So this is the equivalent of your own mind shouting at you.
@@ -2242,10 +2254,10 @@ Yeah, maybe,
 Gillian.
 
 [02:13:13] Gillian Holloway:  
-Well, real quickly, how long have you been having it? Couple years?
+Real quickly, how long have you been having it? Couple years, or-
 
-[02:13:16] Caller 16 (Andrew):  
-So I've got that.
+[02:13:13] Caller 16 (Andrew):  
+Well, well, let me just say this. I haven't found any toys in my attic, so I've got that going-
 
 [02:13:17] Art Bell:  
 Hold on, caller. Hold on. Question. Go ahead, Gillian.

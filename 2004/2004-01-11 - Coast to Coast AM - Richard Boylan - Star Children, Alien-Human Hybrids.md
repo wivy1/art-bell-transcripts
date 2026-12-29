@@ -1111,14 +1111,14 @@ Well, you understand why I asked you that question because I mean we're constant
 [01:36:55] Richard Boylan:  
 Well, I think there's certainly a lot of literary coloration in the story, and knowing the way literature in that time is written and the cultural lens it's written from, I think we have to approach the high details with caution. This is that was a very vertical society. The king, strong man, ruled. Everybody else was essentially higher or lesser grades of serfs or slaves. That's how they saw society, and any story of interaction in their history is going to be told with that kind of perspective. In anthropology, we call that culture-bound thinking. It's hard to see reality outside of your own culture. You're inside of. So I think the caution signals are up about taking every last detail as literal fact.
 
-[01:37:49] Art Bell:  
-Okay.
+[01:37:48] Art Bell:  
+Mm-hmm. Okay.
 
 [01:37:50] Richard Boylan:  
 I think the primitiveness of Homo sapiens versus the higher intelligence and sophistication of Homo sapiens sapiens, modern man, suggests that our the earlier version was less capable and may have needed more direction to find its place.
 
 [01:38:12] Art Bell:  
-In your research, at some point, you got diverted enough to go out, actually yourself, to Area 51. Is that correct?
+Mm-hmm. In your research, at some point, you got diverted enough to go out, actually yourself, to Area 51. Is that correct?
 
 [01:38:20] Richard Boylan:  
 Yes, I've been out there a number of times.

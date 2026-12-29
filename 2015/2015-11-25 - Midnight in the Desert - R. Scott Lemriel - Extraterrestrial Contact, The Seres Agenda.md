@@ -1217,10 +1217,16 @@ They do. The bases for the bad guys are pretty much, you might say, on house arr
 All right. Here's a really good question for you. We have this whole history that we don't know about. We have this whole set of lives that we don't know about that have occurred before the present life we now have, and presumably they are keeping us from remembering all of this.
 
 [01:42:20] R. Scott Lemriel:  
-Right.
+Right. Correct.
 
 [01:42:21] Art Bell:  
-Correct. And they're doing this how? I mean, we don't all have implants, right?
+And they're doing this how? I mean, we-
+
+[01:42:24] R. Scott Lemriel:  
+Well, first of all-
+
+[01:42:24] Art Bell:  
+We don't all have implants, right?
 
 [01:42:27] R. Scott Lemriel:  
 They reinforce the stimulation of implants to play on people's nervous system to keep them afraid of finding out deeper truth through the satellite system. That's the same system we're running through for this radio show. But if you haven't noticed, this is important. I bring this up. If the timewits were really in control right now, they would shut this program down or close off this phone, and they can't do it, Art.
@@ -1505,7 +1511,13 @@ Yes. If you remember the old Om that came out of India, so many you go Om.
 Om. Yes. Yes. Yes. Yes.
 
 [01:56:03] R. Scott Lemriel:  
-Yeah. When you do that, it vibrates the throat and chest area. People need to experience this for themselves. But when you do the HU, it vibrates basically the pineal gland, the center of the brain, upward.
+Yeah. When you do that, it vibrates the throat and chest area.
+
+[01:56:06] Art Bell:  
+Yeah.
+
+[01:56:06] R. Scott Lemriel:  
+People need to experience this for themselves. But when you do the HU, it vibrates basically the pineal gland, the center of the brain, upward.
 
 [01:56:14] Art Bell:  
 Okay.

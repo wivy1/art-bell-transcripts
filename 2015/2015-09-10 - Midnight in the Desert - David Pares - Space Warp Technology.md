@@ -216,7 +216,7 @@ I imagine so.
 You actually, I'm going to jump way ahead, and then we'll come back. You say you have developed, designed, or even built a warp drive. Is that true?
 
 [00:23:45] David Pares:  
-Yes.
+Yes. Uh-huh.
 
 [00:23:46] Art Bell:  
 Good Lord. If that really was true, you seems to me you wouldn't be talking to Art Bell. You'd be talking to, let's see, who would you talk to? NASA, I guess, would be really interested. Who else might be interested? Well, all kinds of great big media. I mean, that's a very serious claim-a space warp. And are you suggesting? And again, I know I'm jumping ahead, but I can't resist that you may be ready to test it pretty soon.
@@ -1263,13 +1263,25 @@ Yes. You don't have any ground. How far do you have your ground rod in?
 Oh, six, seven feet.
 
 [02:03:45] David Pares:  
-Ah, you don't have a ground,
+Ah, you don't have a ground.
 
 [02:03:47] Art Bell:  
-Right? Not essentially not a ground. That's right.
+Right. Not-
+
+[02:03:47] David Pares:  
+That's-
+
+[02:03:47] Art Bell:  
+Essentially not a ground. That's right.
 
 [02:03:49] David Pares:  
-Well, you literally have to go. I run into this problem. Omaha has a 40 ohm resistance at the surface. You go down eight feet, it's 34 ohms. It doesn't really change a whole lot. Right. So essentially, everybody who has a ground all throughout Omaha and the surrounding metropolitan area, they don't have grounds.
+Well, you literally have to go. I run into this problem. Omaha has a 40 ohm resistance at the surface. You go down eight feet, it's 34 ohms. It doesn't really change a whole lot.
+
+[02:04:01] Art Bell:  
+Right.
+
+[02:04:01] David Pares:  
+So essentially, everybody who has a ground all throughout Omaha and the surrounding metropolitan area, they don't have grounds.
 
 [02:04:08] Art Bell:  
 Right.

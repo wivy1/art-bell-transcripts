@@ -89,13 +89,25 @@ Well, I have fun when I work. That's how I can do it. But it is going to be fun.
 Okay, well the I had it all written down there for you. There, it's.
 
 [00:06:39] Art Bell:  
-You know what? That by the way, you sent me the various points that you thought we ought to cover, right? Once again, that same page did not come through.
+You know what? That by the way, you sent me the various points that you thought we ought to cover?
+
+[00:06:46] Sean David Morton:  
+Right.
+
+[00:06:46] Art Bell:  
+Once again, that same page did not come through.
 
 [00:06:49] Sean David Morton:  
 Oh, it didn't.
 
 [00:06:51] Art Bell:  
-No. All right. Well, no. So I have some of the things we can cover, but I'm missing some of the middle section. So I'll depend on you to help out with that.
+No.
+
+[00:06:52] Sean David Morton:  
+All right, well...
+
+[00:06:53] Art Bell:  
+No, so I have some of the things we can cover, but I'm missing some of the middle section. So I'll depend on you to help out with that.
 
 [00:06:59] Sean David Morton:  
 Okay. Well, we'll just, I'll just ramble then. It's usually a free train of thought stream. Is usually how we work best.
@@ -491,7 +503,13 @@ All right, I'm sure you've got everybody's attention. Any anybody? Here's anothe
 Back now to Sean David Morton, and we've got so much material we've got to cover that I'm going to just sort of let Sean lay it out, and then we'll get to phones when we can, Sean.
 
 [00:46:42] Sean David Morton:  
-That's great. Okay. You were going to ask me prophet. Let me tell you what the word prophet actually means. Do you? Well, well, yes. Okay. Do you? The word prophet in the Old Testament had very little to do with predicting the future. The actual word in the Hebrew had to do with someone who was a teacher. It literally meant singer of righteousness, and it was simply a person who, back in the Old Testament, taught the laws of creation, and that if you obeyed the laws of creation, certain things would happen: positive things. The nation would be strong and powerful, and the people would be happy. And if you disobeyed those laws, that you would then have fires and famines and floods and earthquakes and eventually foreign occupation. Maybe so many people call themselves the prophet of doom. I'd just as soon be known as the prophet of doom because I think that all of these things that are happening are the birth pangs of a new and remarkable age, and that I think that it's a an amazing opportunity for people to express themselves individually, to begin to form community, to begin to literally change the timeline and change the future and create and fight for the future that we want. I think that it is destructive and ultimately self-defeating to simply say to people that well you know the western part of the United States is going to fall in the ocean and it's going to be all terrible and you know I can guarantee that if by this time next year that the Western United States falls into the ocean, that I will guarantee everybody gets a refund on their newsletter subscription. But it's you know I would rather focus on
+That's great. Okay. You were going to ask me prophets. Let me tell you what the word prophet actually means.
+
+[00:46:50] Art Bell:  
+Do you? Well, well, yes. Okay. Do you?
+
+[00:46:52] Sean David Morton:  
+The word prophet in the Old Testament had very little to do with predicting the future. The actual word in the Hebrew had to do with someone who was a teacher. It literally meant singer of righteousness, and it was simply a person who, back in the Old Testament, taught the laws of creation, and that if you obeyed the laws of creation, certain things would happen: positive things. The nation would be strong and powerful, and the people would be happy. And if you disobeyed those laws, that you would then have fires and famines and floods and earthquakes and eventually foreign occupation. Maybe so many people call themselves the prophet of doom. I'd just as soon be known as the prophet of doom because I think that all of these things that are happening are the birth pangs of a new and remarkable age, and that I think that it's a an amazing opportunity for people to express themselves individually, to begin to form community, to begin to literally change the timeline and change the future and create and fight for the future that we want. I think that it is destructive and ultimately self-defeating to simply say to people that well you know the western part of the United States is going to fall in the ocean and it's going to be all terrible and you know I can guarantee that if by this time next year that the Western United States falls into the ocean, that I will guarantee everybody gets a refund on their newsletter subscription. But it's you know I would rather focus on
 
 [00:48:13] Art Bell:  
 Just one little problem with that.
@@ -764,10 +782,10 @@ Okay.
 I don't know if you prepared for that or not.
 
 [01:14:05] Sean David Morton:  
-I mean,
+I got to...
 
 [01:14:05] Art Bell:  
-They're just to the north of us.
+I mean, they're just to the north of us, and...
 
 [01:14:06] Sean David Morton:  
 I got to sort of look up there. I mean the primary thing with Canada is going to be the fact that that most of the most of Canada, the tundra is simply melting. The entire climate of Canada is very much changing as the sort of the Siberian cold front or these horrific Siberian winters are moving down into the central part of the United States, where we grow most of our food. And that's another thing that's going to happen in 1999 is that you're going to see for the first time very substantial food shortages in the United States, lasting all the way through the year 2000, because the weather is going to be so harsh and severe in the central part of the U.S. that the bees will not be able to pollinate and that farmers will just not be able to grow food over entire expanses of the West. The primary thing that occurs with Canada is that the eventually, and I'm talking down the line here, around 2005 or so, the western part of Canada actually becomes part of a confederation of the United States. What I see the U.S. eventually becoming is 13 independent nation states, or the sovereign countries of America, that eventually become known as the NAU or the North American Union. And of this, Mexico, the central part of Mexico and Canada, eventually become part of the North American Union. And the flag for the NAU is the old Gadsden flag, which is the and has the serpent on it on the yellow field that says "Don't Tread on Me." Eventually, becomes that that the flag for the northern part of the United States. That whole North American Union and Omaha, Nebraska, strangely enough, becomes the central capital of finance for the entire world. This is very far off in the future. This is somewhere you know. This is from my projections, almost 100 years from now, which we're actually going to get into really quick here. I hope about 100 years from now, Omaha, Nebraska, is the central hub of the U.S. because the entire economy is based very much on commodities. It's based primarily on food and being able to feed the world. So there's nothing really major going on in Canada now, other than sort of the slow melt and the climate change that's occurring with the tundra melting as the Canadian climate becomes much warmer.
@@ -907,7 +925,7 @@ Very specifically, for the stations that are going to lose us, there's a, Nostra
 [01:42:48] Art Bell:  
 We've got to hold it right there. Stand by. We'll be right back.
 
-[01:42:51] Art Bell:  
+[01:43:01] Art Bell:  
 Welcome back.
 
 [01:43:01] Sean David Morton:  
@@ -1018,11 +1036,17 @@ Yes.
 [01:53:16] Caller 4 (Tim):  
 My name is Tim. I'm in Columbus, Ohio.
 
-[01:53:18] Sean David Morton:  
+[01:53:18] Art Bell:  
 Yes, sir.
 
 [01:53:19] Caller 4 (Tim):  
-A question for Sean. How does he, what does he think about the Edgar Cayce, the rest of the predictions Edgar Cayce made from the beginning of '98 through '99?
+A question for Sean.
+
+[01:53:21] Sean David Morton:  
+Yes, sir.
+
+[01:53:21] Caller 4 (Tim):  
+How does he, what does he think about the Edgar Cayce, the rest of the predictions Edgar Cayce made from the beginning of '98 through '99?
 
 [01:53:32] Sean David Morton:  
 Well, very specifically, he. Let me state two things here with all respect to Mr. Cayce. I think that the physical timelines have changed. On the one hand, I think that humanity has managed to create a much different holographic reality, where the Edgar Cayce timeline was in place, you know, up to about '72. But I literally think that the timelines that we're living on changed in '93 and changed again in '95 through prayer, meditation, and intelligent action, and I think Cayce would be the first to agree that he's constantly talking about mind being the builder. If you read the rest of Edgar Cayce as well, and for those people that get the Delphi Associates newsletter, I actually had a number of quotes in the newsletter from Cayce where Cayce said that the majority of his prophecies and predictions did not happen until well after the year 2000. And there's four different exact quotes that I took from various Edgar Cayce material that show that he's that the period he's talking about, the formative period, is from 1958 to 1998. But the majority of his predictions, major earth changes predictions, do not happen until about 2004, 2005, which relates much more with what I see happening with the collapse of material civilization, sometime around starting in 2004, and then leading up to 2012, 2020 or so.
@@ -1052,7 +1076,13 @@ But see, that may be because a timeline is changing.
 That's exactly what I just said.
 
 [01:55:24] Art Bell:  
-Yep, exactly. Different way, but basically that a consciousness that's forming is beginning to modify things.
+Yep.
+
+[01:55:25] Sean David Morton:  
+Exactly.
+
+[01:55:25] Art Bell:  
+Different way, but basically that a consciousness that's forming is beginning to modify things.
 
 [01:55:30] Sean David Morton:  
 Well, probably the best explanation was José Argüelles with the Harmonic Convergence and a lot of the Mayan prophecies. He felt and he put this out to the rest of the world that if they could get 144,000 people to greet the dawn on August 17th, 18th, and 19th of those three days, that all the various predictions would be pulled down by a factor of 10. I believe that you are going to see the pattern of what Edgar Cayce talked about. In other words, when Mount Pelée erupts, when Etna erupts, when Vesuvius erupts, when you have these various volcanoes erupt, that there were going to be earth changes on the western part of the United States. I think you're going to see the pattern, but I do not think that you are going to see them in the magnitude which Cayce originally predicted.

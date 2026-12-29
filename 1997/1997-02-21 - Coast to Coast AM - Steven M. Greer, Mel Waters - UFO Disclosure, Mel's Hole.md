@@ -2712,10 +2712,10 @@ Yeah, it's an old shark fisherman's trick. There, we used to send our bait out o
 Yeah.
 
 [02:53:18] Mel Waters:  
-And then eventually the Life Savers would melt, and the bait would fall to the bottom. You know, you couldn't cast a big old mackerel out there that far.
+And then eventually the Life Savers would melt, and the bait would fall to the bottom. You know, you couldn't cast a big old mackerel out there that far, so-
 
 [02:53:28] Art Bell:  
-So amazing. So, what do you- You got any guesses?
+That's amazing. So, what do you- You got any guesses?
 
 [02:53:33] Mel Waters:  
 I don't. I have no idea. I thought it could have been- I could have been a mine shaft, but the thing about it is the surface part of it's been very well cared for. I mean, someone built a very lovely wall around it.
@@ -3804,7 +3804,13 @@ If the 100, well, the monofilament and the lead would certainly survive 100 degr
 Not a cat.
 
 [03:24:08] Art Bell:  
-No, not a cat. No cats, but a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
+No, not a cat.
+
+[03:24:09] Mel Waters:  
+No cats.
+
+[03:24:10] Art Bell:  
+No cats, but, but a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
 
 [03:24:25] Mel Waters:  
 Oh boy! Again, I'm intrigued. Again, I've been running line down there for quite a while, and I don't think I've hit bottom. That the weight seems to be hanging plumb over there, and like I say, we've been throwing things down there for a long, long, long, long time, and you know, this hole has not filled up. Keeps- I don't know. Maybe it's getting incinerated down there. I don't know.

@@ -1049,7 +1049,13 @@ Sure.
 You're damn right I believe that they have life force. You bet they have life force.
 
 [01:02:21] James Van Praagh:  
-You bet. And they will be with us again. There's another story, which a wonderful story about this man. And this was done from the story is from an English medium back in, gosh, early 1930s or '40s. And when my research, I read this story about a man. He had a horse. Everyone had died in his family, and only had his horse like oh 20 odd years or whatever. Right. And it turns this old nag. Well, the man passed over. The horse died. The horse died. The man was heartbroken. And about you know 15, well whatever it was, five years later the man died. And the first thing that he saw on the other side when he got there, when he came to consciousness, over this green hill, came this beautiful white horse, and it was not the old nag that he knew. It was the same horse, but it was as full as could be, and healthy, and young, and that bond was so strong. That's the first image he got about you know the horse.
+You bet. And they will be with us again. There's another story, which a wonderful story about this man. And this was done from the story is from an English medium back in, gosh, early 1930s or '40s. And when my research, I read this story about a man. He had a horse. Everyone had died in his family, and only had his horse like oh 20 odd years or whatever.
+
+[01:02:41] Art Bell:  
+Right.
+
+[01:02:42] James Van Praagh:  
+And it turns this old nag. Well, the man passed over. The horse died. The horse died. The man was heartbroken. And about you know 15, well whatever it was, five years later the man died. And the first thing that he saw on the other side when he got there, when he came to consciousness, over this green hill, came this beautiful white horse, and it was not the old nag that he knew. It was the same horse, but it was as full as could be, and healthy, and young, and that bond was so strong. That's the first image he got about you know the horse.
 
 [01:03:13] Art Bell:  
 Okay, then if animals have souls, they have spirit, they have life as we do, just the way we do, life force, and I absolutely believe that. Then, what about people who eat animals?
@@ -1616,7 +1622,13 @@ Hi, Paul.
 Hi, Paul.
 
 [01:28:03] Caller 4 (Paul):  
-And yeah, just I wanted to say a few things. First, when Jim was talking about like questioning God when he was a little when he was like a little kid, I had the same thing. And actually, I prayed for a certain toy to come to me-a dump truck-and it did come to me. And yeah, that was my first questioning of God, and I thought that was kind of funny that that happened to me. Also, a comment made about like feeling a little guilty about maybe eating animals and stuff like that. Right. I really won't worry about because I think, yeah, he says animals definitely have consciousness. I think plants do, and rocks do as well. You know, it's like kind of a thing that steps down.
+And yeah, just I wanted to say a few things. First, when Jim was talking about like questioning God when he was a little when he was like a little kid, I had the same thing. And actually, I prayed for a certain toy to come to me-a dump truck-and it did come to me. And yeah, that was my first questioning of God, and I thought that was kind of funny that that happened to me. Also, a comment made about like feeling a little guilty about maybe eating animals and stuff like that?
+
+[01:28:34] James Van Praagh:  
+Right.
+
+[01:28:35] Caller 4 (Paul):  
+I really wouldn't worry about it because I think, yeah, he says animals definitely have consciousness. I think plants do, and rocks do as well. You know, it's like kind of a thing that steps down.
 
 [01:28:47] James Van Praagh:  
 Totally true. The vibration is different. Rocks, yeah.

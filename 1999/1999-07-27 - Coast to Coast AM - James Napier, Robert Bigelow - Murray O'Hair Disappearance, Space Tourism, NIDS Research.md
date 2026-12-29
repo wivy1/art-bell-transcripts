@@ -1094,7 +1094,13 @@ That's right.
 You'd have a window.
 
 [01:39:29] Robert Bigelow:  
-You would have a window. There would be other places on board, Art, that would have massive systems that would- rooms that you would stand in that would have massive screens that are projecting a view from telescopes and optical equipment outside the craft, so that you would see- you would have an environment where you are feeling that you're able to not just be limited to what you see out of a porthole out of your little cabin, but there would be other facilities on board that would take you into deep space telescopically.
+You would have a window.
+
+[01:39:35] Art Bell:  
+This is-
+
+[01:39:36] Robert Bigelow:  
+There would be other places on board, Art, that would have massive systems that would- rooms that you would stand in that would have massive screens that are projecting a view from telescopes and optical equipment outside the craft, so that you would see- you would have an environment where you are feeling that you're able to not just be limited to what you see out of a porthole out of your little cabin, but there would be other facilities on board that would take you into deep space telescopically.
 
 [01:40:21] Art Bell:  
 Wow. So the trip for the passenger would probably be what, about six days, and it would be like a cruise ship. There would be music, there'd be dancing, there'd be, as you just pointed out, the ability to look into deep space as you're on your way to the moon.

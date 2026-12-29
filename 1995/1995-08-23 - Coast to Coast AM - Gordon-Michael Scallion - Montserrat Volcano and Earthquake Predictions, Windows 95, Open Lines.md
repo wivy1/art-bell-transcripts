@@ -2364,13 +2364,19 @@ I sure did.
 Yeah.
 
 [02:48:00] Caller 35:  
-Yeah. Yeah. Right now, this looks just fantastic.
+Yeah.
+
+[02:48:01] Art Bell:  
+Huh.
+
+[02:48:01] Caller 35:  
+Yeah. Right now, this looks just fantastic.
 
 [02:48:04] Art Bell:  
 All right. Well, that's very encouraging. Very encouraging.
 
-[02:48:07] Caller 35:  
-It really is for me too.
+[02:48:06] Caller 35:  
+Isn't it? It really is for me too.
 
 [02:48:08] Art Bell:  
 All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
@@ -2475,7 +2481,7 @@ Oh, your video card?
 Yeah.
 
 [02:53:24] Art Bell:  
-A conflict? Oh.
+A conflict? Uh-oh.
 
 [02:53:26] Caller 38:  
 Well, it wasn't a conflict. It's one of those 16 million color cards.

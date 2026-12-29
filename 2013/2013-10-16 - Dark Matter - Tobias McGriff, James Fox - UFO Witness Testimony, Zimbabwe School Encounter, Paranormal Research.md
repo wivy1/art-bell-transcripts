@@ -188,7 +188,13 @@ So I get in the car, ride over there, and I pull up into the yard. Fred is waiti
 Yes, you do get there. I'm there now. I really, you know, I'll just let it rip. I don't care. And that does happen with age. I guess when you're younger, you think about, oh, I better not do this. I better not do that, or all something will happen. Get to point we just don't care. So, I guess we had to wait until he gets on and let him explain his own sighting. What do you think? Or do you want to describe what he saw?
 
 [00:34:05] Tobias McGriff:  
-Well, I guess James will be coming on later. You know, Fred people you know people can look at Fred's testimony through the actual through the video or the sizzle reel that we have up. Right. But yeah, Fred's take on the whole thing.
+Well, I guess James will be coming on later. You know, Fred people you know people can look at Fred's testimony through the actual through the video or the sizzle reel that we have up.
+
+[00:34:17] Art Bell:  
+Right.
+
+[00:34:18] Tobias McGriff:  
+But yeah, Fred's take on the whole thing.
 
 [00:34:21] Art Bell:  
 Would you rather describe it or James? Is what I meant to say.

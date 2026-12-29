@@ -568,10 +568,10 @@ Well, that may be one of the answers. Well, in 1997, they said, "Well, you know,
 Social Security.
 
 [00:45:03] Ronald Klatz:  
-Well-
+Well, social-
 
 [00:45:04] Art Bell:  
-I mean, I consider all other issues aside. If anything makes us live longer, the social implications are mind-boggling.
+I mean, I consider- All other issues aside. If anything makes us live longer, the social implications are mind-boggling.
 
 [00:45:15] Ronald Klatz:  
 Absolutely true.
@@ -754,7 +754,13 @@ Well, I don't think he's on anti-aging therapies.
 Well, he may or may not be, but there doesn't seem to be anything particularly obstructing his sexual interest.
 
 [00:54:54] Ronald Klatz:  
-Well, Art, I would love to tell you all about Bill, but you know, patient-physician confidentiality prevents us.
+Well, Art, I would love to tell you all about Bill, but you know,
+
+[00:54:58] Art Bell:  
+We don't have to go there.
+
+[00:54:58] Ronald Klatz:  
+patient-physician confidentiality prevents us.
 
 [00:55:00] Art Bell:  
 All right, Doctor, hold on. We'll be right back to you from the High Desert on the day after Election Day. This is Coast to Coast AM. Back now to Doctor Klatz. Doctor, what- There's something going on with respect to computer chip implants. We are really- we're on the absolute edge of getting implants, aren't we?
@@ -1147,7 +1153,13 @@ A soulless intellect, a soulless consciousness.
 That's true. That under that circumstance, that is absolutely true.
 
 [01:13:57] Art Bell:  
-Well, such a consciousness would probably be inherently dangerous to human beings.
+Well, such a-
+
+[01:13:58] Ronald Klatz:  
+Now-
+
+[01:13:58] Art Bell:  
+Such a consciousness would probably be inherently dangerous to human beings.
 
 [01:14:06] Ronald Klatz:  
 Not necessarily. You're assuming that compassion and that goodness are components of the soul.

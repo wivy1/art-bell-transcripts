@@ -978,7 +978,7 @@ Oh lord! I never thought about this. So somebody could come along and just build
 Yeah, we wouldn't even know it. Right. However, let me also point out that-
 
 [01:44:56] Art Bell:  
-Very depressing.
+It's very depressing.
 
 [01:44:57] Michio Kaku:  
 Yeah, we physicists and astronomers have now located 32 extrasolar planets in outer space, orbiting other star systems.
@@ -1193,7 +1193,13 @@ Yes.
 From Neil at Topaz Ranch. Art. So here we are, stuck with all our primal instincts inside the bubble foot of some balloon horse that a clown has made for some kid at a circus midway in some circus that's so huge we don't even know it exists. Well, just another reason not to quit smoking, right, Art? In other words, that is certainly one possibility that people like yourself have to consider. And how do you, at times, as you mull these things over, Professor, keep from getting depressed? Okay.
 
 [02:03:33] Michio Kaku:  
-Well, when I open up the newspaper, not only do I see dire warnings of global warming and pollution and the proliferation of nuclear weapons to India and Pakistan, right? I also see the seeds of a Type 1 civilization blossoming before our eyes. What is the internet? The internet is nothing but a Type 1 telephone system. It's the beginning of a telephone system of an emerging Type 1 civilization. There's a Type 1 language emerging before our eyes. It's called English. You can go to any place on the earth and talk to educated people, and we can converse in English as a universal Type 1 language. There's a emerging Type 1 economy coming out of the ground. Look at the European Union. These countries have slaughtered each other for the last 10,000 years, ever since the ice melted over Europe. Right. And now, for the first time in 10,000 years, these peoples have banded together to form a common economic union.
+Well, when I open up the newspaper, not only do I see dire warnings of global warming and pollution and the proliferation of nuclear weapons to India and Pakistan, right? I also see the seeds of a Type 1 civilization blossoming before our eyes. What is the internet? The internet is nothing but a Type 1 telephone system. It's the beginning of a telephone system of an emerging Type 1 civilization. There's a Type 1 language emerging before our eyes. It's called English. You can go to any place on the earth and talk to educated people, and we can converse in English as a universal Type 1 language. There's a emerging Type 1 economy coming out of the ground. Look at the European Union. These countries have slaughtered each other for the last 10,000 years, ever since the ice melted over Europe.
+
+[02:04:28] Art Bell:  
+Right.
+
+[02:04:29] Michio Kaku:  
+And now, for the first time in 10,000 years, these peoples have banded together to form a common economic union.
 
 [02:04:36] Art Bell:  
 Yes,

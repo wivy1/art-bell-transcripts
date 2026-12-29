@@ -299,7 +299,13 @@ Well, first of all, based on my surveying of all the research and all the materi
 Ah.
 
 [00:48:27] William Louis McDonald:  
-Further, being a military veteran and a veteran of working with responsible individuals and responsible agencies and professions, my first response would be absolutely and utterly not. It would cause a lot of hardship, both economically and physically, to a lot of people.
+Further, being a military veteran and a veteran of working with responsible individuals and responsible agencies and professions, my first response would be absolutely and utterly not.
+
+[00:48:42] Art Bell:  
+Yeah.
+
+[00:48:42] William Louis McDonald:  
+It would cause a lot of hardship, both economically and physically, to a lot of people.
 
 [00:48:51] Art Bell:  
 Might even destroy the country.
@@ -917,10 +923,16 @@ You got it, Art. Compare what that strand tells us about ourselves to what's in 
 Probably. Yes, probably. But so all these people then are either genuinely being approached by a very small minority of friendly aliens, or the great majority of them are just what taken in, just what?
 
 [01:36:26] William Louis McDonald:  
-They are taken, and cells are harvested. And there's three kinds of cells that they take.
+They are taken, and cells are harvested. And there's three kinds of cells that they take, Art.
 
 [01:36:31] Art Bell:  
-But what I mean is, why do they have so much more of a positive attitude than they ought to have under the circumstances? I mean, if you're hauled up into a spaceship, put on a table, and stuff is ripped out of you, you're going to have an attitude about that in the normal scheme of things.
+But what I mean is, why do they have so much more of a positive attitude than they ought to have under the circumstances?
+
+[01:36:37] William Louis McDonald:  
+Well -
+
+[01:36:37] Art Bell:  
+I mean, if you're hauled up into a spaceship, put on a table, and stuff is ripped out of you, you're going to have an attitude about that in the normal scheme of things.
 
 [01:36:46] William Louis McDonald:  
 Okay. Well, now you're looking at the psychology of male rape. Okay. When, and this can upset a lot of people too, but forensic anthropology and behavioral for behavioral anthropology demonstrates that rape against females by males has been perpetrated for as long as human beings have been human beings. In fact, we've even observed the behavior in chimpanzees. Okay.

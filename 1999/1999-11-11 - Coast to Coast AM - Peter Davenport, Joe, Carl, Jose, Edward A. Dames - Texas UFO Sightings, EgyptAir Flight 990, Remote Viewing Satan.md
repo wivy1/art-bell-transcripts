@@ -1500,13 +1500,19 @@ They're engineers. They engineer circumstances. That's one thing that I know. Th
 All right. Let me try this one out. We have had really reliable reports. I've had them on the air here, Ed, of UFOs hovering over U.S. strategic silos, ICBM silos. There have been reports on national television of objects hovering over Russian silos. In our case, missiles were actually shut down. In the case of the Russians, they were actually sent into a launch sequence. Now, I have information that you believe that not only are angels real, but that they disarmed-I repeat, disarmed-nuclear missiles worldwide, and nobody could explain it. And you believe that this is what they did. Is that accurate?
 
 [01:53:42] Edward A. Dames:  
-In a couple of cases, there's something that I call-I term-transcendental technology, glowing spheres that hovered. Let's say, a securo in New Mexico was a good example. There was a case where a typical of this of this class of the phenomenon, a phenomenon, where a glowing sphere, actually several, hovered outside a nuclear weapon storage depot near Sakhalin.
+In a couple of cases, there's something that I call-I term-transcendental technology, glowing spheres that hovered. Let's say, Socorro, New Mexico was a good example. There was a case where a typical of this of this class of the phenomenon, a phenomenon, where a glowing sphere, actually several, hovered outside a nuclear weapon storage depot
+
+[01:54:07] Art Bell:  
+Right.
+
+[01:54:07] Edward A. Dames:  
+Near Socorro.
 
 [01:54:08] Art Bell:  
 Right.
 
 [01:54:09] Edward A. Dames:  
-Right. There, the physical security of the depot was not breached. The locks were not penetrated on the doors of the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
+There, the physical security of the depot was not breached. The locks were not penetrated on the doors of the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
 
 [01:54:30] Art Bell:  
 So they could not have been used.
@@ -1720,7 +1726,13 @@ Depending on what you believe, you may do it over again.
 Well, we you know that's problematic, but I'm we're here and now right here where the you know rubber meets the road and the focus is generally in this narrow bandwidth of time right here in this physical reality that we're in.
 
 [02:11:54] Art Bell:  
-Are you willing? Are you willing?
+Are you willing-
+
+[02:11:55] Edward A. Dames:  
+What-
+
+[02:11:55] Art Bell:  
+Are you willing-
 
 [02:11:55] Edward A. Dames:  
 How do we optimize that? That was-
@@ -2088,7 +2100,13 @@ Let me ask you a question.
 I have my sources. I can tell you're shocked at the question.
 
 [02:34:38] Edward A. Dames:  
-Yes, I am. It's rather personal. I was five of MJ5. There were you were I I think I I've heard of MJ5 before. Yes.
+Yes, I am. It's rather personal. I was five of MJ5. There were-
+
+[02:34:48] Art Bell:  
+You were-
+
+[02:34:48] Edward A. Dames:  
+I know- I think I've heard of MJ5 before. Yes.
 
 [02:34:52] Art Bell:  
 Yeah, and you were a member of it.

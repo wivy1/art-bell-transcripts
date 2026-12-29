@@ -314,13 +314,13 @@ Yeah. Okay, my arms. Okay, you see, you have little hair over your arms. It look
 Oh no, I understand. You said you're saying you were burned, like a sunburn.
 
 [00:16:15] Caller 2 (Amelia):  
-Mm-hmm.
+Mm-hmm. Yeah, I mean-
 
-[00:16:16] Art Bell:  
-Yeah.
+[00:16:17] Art Bell:  
+Wow.
 
-[00:16:17] Caller 2 (Amelia):  
-Wow. My eyebrows.
+[00:16:18] Caller 2 (Amelia):  
+My eyebrows.
 
 [00:16:19] Art Bell:  
 Again, you know, that sounds just like Close Encounters of the Third Kind. Remember when they interviewed the guy in the beginning and he said the sun came up?
@@ -374,7 +374,13 @@ As a matter of fact, there's a lot of water, so to speak, under the bridge since
 Oh, there is much that I want to talk about tonight, and a great deal of that I think really we're not going to be able to get into until I think after Steven Greer, CSETI, has come on, but we can allude a little bit to some of these things. But very quickly, Sarah McClendon is continuing to look into the issues, and it's likely that we will see follow-ups of that article. She continues to get calls from all over the country. She has had people who have actually traveled a couple of thousand miles, in a sense, not totally to see her, but not insignificant to see her, just to pay their respects. And so there is a lot going on there, which I want to touch on later.
 
 [00:21:34] Art Bell:  
-Why don't we have more? Why don't we have more Sarah McClendons? I mean, she is such a feisty, independent, if there's a story here, I'll go after it kind of person. And of course, she's still going strong at what about 88? 87. 87. Soon 88. And where are the new Sarah McClendons?
+Why don't we have more? Why don't we have more Sarah McClendons? I mean, she is such a feisty, independent, if there's a story here, I'll go after it kind of person. And of course, she's still going strong at what, about 88? Something like-
+
+[00:21:50] Stephen Bassett:  
+87.
+
+[00:21:51] Art Bell:  
+87. Soon 88. And where are the new Sarah McClendons?
 
 [00:21:55] Stephen Bassett:  
 Where are the new Everett Dirksens and Andrew Jacksons and we are we have become a we are in an age of great success and great wealth and we're having a great time we've all got cable and we're enjoying ourselves and it's a little harder for people to put their comfort on the line. There's a lot more to lose I think on the part of people particularly people who have success and power and accomplished things and so maybe that's part of the reason who knows maybe it's just bad TV. But Sarah McClendon has the ultimate journalist's heaven. The perhaps the greatest story of all time is bubbling right up underneath the surface. And of all the White House correspondents and all the gin joints in the world, she is the only one who will address the subject.
@@ -653,10 +659,22 @@ That's astounding. All right, Doctor Greer. Well, we are at the bottom of the ho
 Doctor Steven Greer, CSETI's Doctor Steven Greer is my guest along for the ride at the moment. Stephen Bassett, the nation's only UFO, I guess representative, lobbyist probably is a better word in Washington. All right, back now to Doctor Steven Greer taking time out from a very, very busy medical moment in his medical career to spend time with us, and I know Steve, you have a question, but I want to ask one, and it is as follows: Doctor, everybody applauds what you did in terms of getting the witnesses in front of representatives. But if everything else you said is true, isn't it though a valiant effort doomed to failure?
 
 [01:00:29] Steven M. Greer:  
-Well, I don't think so because we always have viewed it as a process, not as something that was going to immediately result in the result everyone would like to see. For example, there has been tremendous learning curve for some of these members of Congress that we've been meeting with, and for people in the administration, and we think that's very, very important that they have an alternate advisory entity besides the just denials coming out of these black programs, these covert programs. So, I think that's very important in a democracy to provide that kind of education and dialogue. But in addition to that, we have to remember that if the if enough people contact certain key committee chairmen and say, "Look, we really need to see you doing some hearings on this," then the subject would be disclosed. Because even if they are lied to and they make an inquiry, for example, Steven Schiff, Congressman Schiff, certainly was deceived, and so was the GAO and others when they made inquiries into the 1947 New Mexico Roswell crash. However, a hearing which does not depend passively on the cooperation of covert programs, but has ready a stage built through a congressional hearing process to have dozens and dozens of top secret witnesses stand up and say, I was at Roswell and here's what I saw and did, or I was at Atlantic Command in an underground facility and this is what I saw and this is what we handled, or I was at Sandia National Laboratories and these are the materials of extraterrestrial origin that I personally handled. We have those kind of witnesses. So if the Congress would hold open hearings, it will not then be dependent on. We've done the work, we've done our homework. So this means that if the hearings could be held, the subject would be disclosed. There's enough top secret whistleblowers and government witnesses who do not want to take this story to their grave, who would testify. Now, if the Congress will not hold hearings, and if the executive branch, meaning the president, CIA director, SecDef, and others, are being lied to or being told, look, we closed Blue Book in 1969, yada yada yada, then it is incumbent on us to go to the other parallel track that we've always said existed, and that is the track of a civilian-led disclosure process, which is exactly if you look at what we've recently put up on our website, which by the way is `www.cseti.org` because we're a nonprofit. You will see that what we're beginning to outline is a strategic approach that can bypass the U.S. government. In other words, would not be dependent on them. Of course, then you're talking about something that's a very large global effort that is going to be a huge undertaking, unlike anything in the history of the UFO field. But I think that the one will feed the other. I have had people in the Pentagon at meetings within the last year in the Joint Chiefs' offices, who, as well as in congressional offices, who have said, "Look, Dr. Greer, we don't doubt this is real, but we can't get to the bottom of it, and we don't see that there's the political courage to hold the hearings that the American people deserve to have. So why don't you and your group of people find a way to just forget about the government?" And if the people lead, the leaders will then have to follow. So that is where we think this may all be heading because we have given them a very good chance and certainly good information. And there have been thousands of people who have written and called congressional committee chairmen and what have you, suggesting these open hearings, and they haven't committed to doing them. And we said a year ago that if they would not do that then what we would have to do is begin to put a tremendous amount of pressure on the process by privatizing the whole disclosure momentum. Now the question is, can that be done? Well, quite frankly, yes. The material, the assets are there to do it right now in terms of evidence and witnesses. The financial assets are not there to do it because you're not going to do it by you know renting a ballroom at the Holiday Inn and inviting a few minor media. Well, if you had all the if you very extensive project, right?
+Well, I don't think so because we always have viewed it as a process, not as something that was going to immediately result in the result everyone would like to see. For example, there has been tremendous learning curve for some of these members of Congress that we've been meeting with, and for people in the administration, and we think that's very, very important that they have an alternate advisory entity besides the just denials coming out of these black programs, these covert programs. So, I think that's very important in a democracy to provide that kind of education and dialogue. But in addition to that, we have to remember that if the if enough people contact certain key committee chairmen and say, "Look, we really need to see you doing some hearings on this," then the subject would be disclosed. Because even if they are lied to and they make an inquiry, for example, Steven Schiff, Congressman Schiff, certainly was deceived, and so was the GAO and others when they made inquiries into the 1947 New Mexico Roswell crash. However, a hearing which does not depend passively on the cooperation of covert programs, but has ready a stage built through a congressional hearing process to have dozens and dozens of top secret witnesses stand up and say, I was at Roswell and here's what I saw and did, or I was at Atlantic Command in an underground facility and this is what I saw and this is what we handled, or I was at Sandia National Laboratories and these are the materials of extraterrestrial origin that I personally handled. We have those kind of witnesses. So if the Congress would hold open hearings, it will not then be dependent on. We've done the work, we've done our homework. So this means that if the hearings could be held, the subject would be disclosed. There's enough top secret whistleblowers and government witnesses who do not want to take this story to their grave, who would testify. Now, if the Congress will not hold hearings, and if the executive branch, meaning the president, CIA director, SecDef, and others, are being lied to or being told, look, we closed Blue Book in 1969, yada yada yada, then it is incumbent on us to go to the other parallel track that we've always said existed, and that is the track of a civilian-led disclosure process, which is exactly if you look at what we've recently put up on our website, which by the way is `www.cseti.org` because we're a nonprofit. You will see that what we're beginning to outline is a strategic approach that can bypass the U.S. government. In other words, would not be dependent on them. Of course, then you're talking about something that's a very large global effort that is going to be a huge undertaking, unlike anything in the history of the UFO field. But I think that the one will feed the other. I have had people in the Pentagon at meetings within the last year in the Joint Chiefs' offices, who, as well as in congressional offices, who have said, "Look, Dr. Greer, we don't doubt this is real, but we can't get to the bottom of it, and we don't see that there's the political courage to hold the hearings that the American people deserve to have. So why don't you and your group of people find a way to just forget about the government?" And if the people lead, the leaders will then have to follow. So that is where we think this may all be heading because we have given them a very good chance and certainly good information. And there have been thousands of people who have written and called congressional committee chairmen and what have you, suggesting these open hearings, and they haven't committed to doing them. And we said a year ago that if they would not do that then what we would have to do is begin to put a tremendous amount of pressure on the process by privatizing the whole disclosure momentum. Now the question is, can that be done? Well, quite frankly, yes. The material, the assets are there to do it right now in terms of evidence and witnesses. The financial assets are not there to do it because you're not going to do it by you know renting a ballroom at the Holiday Inn
 
-[01:04:53] Art Bell:  
-If you had all the money you wanted, Doctor, how would you do it?
+[01:04:50] Art Bell:  
+Exactly.
+
+[01:04:50] Steven M. Greer:  
+and inviting a few, few minor media.
+
+[01:04:52] Art Bell:  
+Well, if you had all the- if you-
+
+[01:04:53] Steven M. Greer:  
+It's gonna be a very extensive project.
+
+[01:04:55] Art Bell:  
+Right. If you had all the money you wanted, Doctor, how would you do it?
 
 [01:04:57] Steven M. Greer:  
 All right, here's how it would be done. And by the way, this is not just a pipe dream concocted by me or a couple. We have had discussions with RAND Corporation. We've had major think tanks and PR firms meet with us to discuss how this needs to be done. What we know would have to be done to make a difference. And I have to emphasize, there's no point in these top-secret witnesses taking the risk of coming forward unless it's going to be efficacious.
@@ -1673,7 +1691,13 @@ Well, we got a five-year, we got a seven-year Mexico flap going on with so much 
 Sure,
 
 [02:49:32] Stephen Bassett:  
-They're all over the place. Sure, and you rule out 98% of them. All that means is you've got maybe what nine eight nine hundred thousand every couple of months of probably very significant anomaly sightings. In fact, what's happening, Rick, is that there are so many sightings now that they're simply being devalued.
+They're all over the place.
+
+[02:49:34] Art Bell:  
+Sure.
+
+[02:49:34] Stephen Bassett:  
+And you rule out 98% of them. All that means is you've got maybe what nine eight nine hundred thousand every couple of months of probably very significant anomaly sightings. In fact, what's happening, Rick, is that there are so many sightings now that they're simply being devalued.
 
 [02:49:51] Art Bell:  
 Well, look, even I agree with that. I have, with the exception of ongoing current sightings, I generally don't take sightings on the radio anymore. It's pointless. Millions of Americans have seen something they cannot explain, and they're willing to tell the story, and it doesn't get us anywhere. If, on the other hand, we have something massive over an American city, an ongoing situation, I'm on it like a flies on stink. But to sit here and tell anecdotal stories is not going to move all of this forward.
@@ -1697,7 +1721,7 @@ We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton 
 You've opened up an interesting question. Let me tell you, I have some restraints here, constraints, but let me say this: for those who haven't been paying attention for the last couple of weeks, we've got some photographs from Mars that are brand new.
 
 [02:51:38] Caller 4 (John):  
-Oh, see them.
+Oh, I've seen them.
 
 [02:51:39] Stephen Bassett:  
 Let me make it quite clear: these photographs are filled with anomalies.
@@ -1972,8 +1996,8 @@ No, it doesn't. And plus, I don't think he had such a terribly high-pitched voic
 [03:00:50] Art Bell:  
 All right. Well,
 
-[03:00:51] Caller 5 (Galana):  
-That's letting me get it off my chest. I've been waiting for months.
+[03:00:53] Caller 5 (Galana):  
+Thanks for letting me get it off my chest. I've been waiting for months.
 
 [03:00:55] Art Bell:  
 All right. Well, it's off, and I've got to go because it's the bottom of the hour. All right. Thank you. And indeed, we will be right back. Stephen Bassett is my guest. I'm Art Bell. And this indeed is a truly open forum. It's called Coast to Coast AM. Glad you're here. Stay right there. We'll be back and do a final segment.

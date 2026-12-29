@@ -961,7 +961,7 @@ Of course.
 Versions.
 
 [00:52:26] Paul Moller:  
-I'm talking about a basic vehicle that does the job of getting it from point A to point B. If you want all the luxuries in it, of course, it would become more expensive.
+Yeah, I'm talking about a basic vehicle that does the job of getting it from point A to point B. If you want all the luxuries in it, of course, it would become more expensive.
 
 [00:52:35] Art Bell:  
 West of the Rockies, you're on the air with Dr. Paul Moller. Hi.
@@ -982,7 +982,7 @@ I believe there's legitimacy to all of that. I've read many of the articles. I'v
 You did!
 
 [00:53:30] Paul Moller:  
-I met a lot of very intelligent people who personally shared experiences with me that other people hadn't - they hadn't shared with other people. So I have evidence to my satisfaction, at least, that there's something very real going on. And of course, I personally met.
+I met a lot of very intelligent people who personally shared experiences with me that other people hadn't - they hadn't shared with other people. So I have evidence to my satisfaction, at least, that there's something very real going on. And of course, I personally met Jacques -
 
 [00:53:44] Art Bell:  
 Oh my!
@@ -1575,6 +1575,9 @@ Okay.
 [01:26:35] Art Bell:  
 All right.
 
+[01:26:36] Paul Moller:  
+Thank you.
+
 [01:26:36] Caller 10 (Ed):  
 Thank you.
 
@@ -1764,14 +1767,17 @@ It can do everything the helicopter can do, and it does everything an airplane d
 [01:34:24] Caller 13 (Linda):  
 And so that means that if they buy them in South America or wherever, and they're just a citizen of that country, what implications would that make for immigration?
 
+[01:34:41] Art Bell:  
+Hmm.
+
 [01:34:43] Paul Moller:  
 I don't know if I understand precisely what your point is.
 
 [01:34:46] Caller 13 (Linda):  
 Where would that leave our -
 
-[01:34:47] Art Bell:  
-Well our Border Patrol. Where would it leave our Border Patrol and Customs and all the rest of that?
+[01:34:49] Art Bell:  
+Well, our Border Patrol. Where would it leave our Border Patrol and Customs and all the rest of that?
 
 [01:34:54] Paul Moller:  
 Well, I think it gives them another tool if you're trying to deal with the border patrol options because since you can land anywhere, and you can move very quickly, you know, you certainly would have another source for protecting our boundaries if that's your -

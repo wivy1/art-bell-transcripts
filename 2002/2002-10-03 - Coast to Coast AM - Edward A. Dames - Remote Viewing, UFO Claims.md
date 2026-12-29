@@ -829,7 +829,7 @@ They are machines. They are and these terrestrial intelligence, and they are ver
 Oh yeah, I you know I'm trying to grasp this.
 
 [01:08:54] Edward A. Dames:  
-We can back up and cover slowly.
+We can back up and cover it slowly.
 
 [01:08:56] Art Bell:  
 Are these machines that have been manufactured by others. I mean, we usually think of machines as being manufactured by us, right?
@@ -1555,7 +1555,19 @@ There's nominally six times as many spores of certain species of fungi in the ai
 Yes,
 
 [01:59:22] Edward A. Dames:  
-He played Erin Brockovich's boyfriend, Julia Roberts' character in the movie.
+He played Erin Brockovich's boyfriend, Julia Roberts'-
+
+[01:59:29] Art Bell:  
+Yes.
+
+[01:59:29] Edward A. Dames:  
+Character-
+
+[01:59:30] Art Bell:  
+Yes.
+
+[01:59:30] Edward A. Dames:  
+In the movie.
 
 [01:59:30] Art Bell:  
 Yeah, I saw the movie.
@@ -1792,7 +1804,13 @@ She had smallpox?
 I'm sorry, she had chickenpox.
 
 [02:13:32] Art Bell:  
-Chickenpox. Okay, well, smallpox is eradicated in the world, right?
+Chickenpox.
+
+[02:13:33] Edward A. Dames:  
+Chickenpox, right.
+
+[02:13:33] Art Bell:  
+Okay, well, smallpox is eradicated in the world, right?
 
 [02:13:38] Edward A. Dames:  
 Yeah, right. It's eradicated, except in biological warfare laboratories, where it's just a great weapon.
@@ -1951,7 +1969,13 @@ Or if you eat it, and starving people will eat anything. Okay, if you eat this c
 Which will then proceed to fall
 
 [02:21:07] Edward A. Dames:  
-Off at the joints. This happens if you look in the literature. Cows, cattle that are fed infected crops, their tails fall right off their body, their ears fall off their body, you know, and this kind of thing. People happen to people too,
+Off at the joints. This happens if you look in the literature. Cows, cattle that are fed infected crops, their tails fall right off their body, their ears fall off their body, you know, and this kind of thing. People-
+
+[02:21:20] Art Bell:  
+Oh, God.
+
+[02:21:21] Edward A. Dames:  
+Happen to people too.
 
 [02:21:22] Art Bell:  
 And so you see, have seen, I should say, this occurring en masse.

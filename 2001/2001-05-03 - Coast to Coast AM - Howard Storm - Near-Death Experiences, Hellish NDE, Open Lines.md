@@ -1295,13 +1295,25 @@ Yeah.
 Gotcha.
 
 [01:56:45] Howard Storm:  
-And I asked them questions about religion, like for example, I said, "Which is the best religion?" And I was expecting them to say, you know, Presbyterian or Methodist or Catholic or something.
+And I asked them questions about religion, like for example, I said, "Which is the best religion?"
 
-[01:57:01] Art Bell:  
-Well, I would be interested in the answer.
+[01:56:53] Art Bell:  
+Huh.
+
+[01:56:53] Howard Storm:  
+And I was expecting them to say, you know, Presbyterian or Methodist or Catholic or something.
+
+[01:57:00] Art Bell:  
+Yeah. Well, I would be interested in the answer.
 
 [01:57:03] Howard Storm:  
-And the answer was, "The one that brings you closest to God." That's exactly what they said. And I said, "Well, which is the one that brings you closest to God then?" Yes. And they said, "It depends on the culture and the tradition that the person was raised in. Would be the one." And I said, "Well, are religions all the same then?" And they said, "No." They said, "There's good religions that have good and bad people in them, and there's bad religions with good and bad people in them. And it really doesn't have to do with religion. It's about what a person does with it." So you can have a perfectly awful religion, and have a really good person doing good in it, and you can conversely have a really fine religion and people tearing it down. And that has been my experience since then. Religions are not inherently good or bad; it's what the individual does with it that makes it either worthwhile or a detriment to, you know, human progress in respect to love. I asked them about what happens to people when they die, and they said that when a good person dies, that God sends angels and/or emissaries, and the emissaries might be loved ones that have preceded them, like for example, your grandmother or parent, or brother, or sister, or something,
+And the answer was, "The one that brings you closest to God." That's exactly what they said. And I said, "Well, which is the one that brings you closest to God then?"
+
+[01:57:12] Art Bell:  
+Yes.
+
+[01:57:13] Howard Storm:  
+And they said, "It depends on the culture and the tradition that the person was raised in. Would be the one." And I said, "Well, are religions all the same then?" And they said, "No." They said, "There's good religions that have good and bad people in them, and there's bad religions with good and bad people in them. And it really doesn't have to do with religion. It's about what a person does with it." So you can have a perfectly awful religion, and have a really good person doing good in it, and you can conversely have a really fine religion and people tearing it down. And that has been my experience since then. Religions are not inherently good or bad; it's what the individual does with it that makes it either worthwhile or a detriment to, you know, human progress in respect to love. I asked them about what happens to people when they die, and they said that when a good person dies, that God sends angels and/or emissaries, and the emissaries might be loved ones that have preceded them, like for example, your grandmother or parent, or brother, or sister, or something,
 
 [01:58:24] Art Bell:  
 Right?

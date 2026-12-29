@@ -635,10 +635,10 @@ Really? You know, they've been on where I saw them first in Colorado Springs in 
 I know, I know. I hear about these things. Give me the name of a company and the number here on the air, if you wish, where I can order one of these.
 
 [00:45:04] Gregg Braden:  
-I don't have it at my fingertips, sir Art, and I'd be happy to dig that out for you.
+I don't have it at my fingertips, sir Art, and I'd be happy to dig that out for you, and-
 
 [00:45:09] Art Bell:  
-And that's because I don't think they exist.
+That's because I don't think they exist.
 
 [00:45:11] Gregg Braden:  
 You don't think they're there, huh?
@@ -1207,7 +1207,13 @@ You're right, you're right.
 And things like that, because it was viewed as an independent, discrete, non-related study, and that's the way these things are coming out.
 
 [01:29:30] Art Bell:  
-Okay, but non-related to modern man. Now, if what I really asked you, Gregg, sure, was with respect to modern man.
+Okay, but non-related to modern man. Now, if- what I really asked you, Gregg,
+
+[01:29:35] Gregg Braden:  
+Mm-hmm. Sure.
+
+[01:29:36] Art Bell:  
+was with respect to modern man.
 
 [01:29:39] Gregg Braden:  
 Yes.
@@ -1525,7 +1531,13 @@ Oh, Gregg, neither one of us are in dispute with that.
 Yeah.
 
 [01:49:45] Caller 2 (Nancy):  
-Don't want to see it though, Gregg, because they make you. They will not allow you to open. Okay. I said. I said to my brother-in-law, who's a pastor, not a year ago, that I had just seen a wonderful program on the Dalai Lama, and his instant remark was, "There's a man that's going straight to hell," and I was horrified. Now, how do you deal with that mindset? Because they will not read any books about Tibetan Buddhists. They won't read about Native Americans. They think are all Satanists.
+Don't want to see it though, Gregg, because they make you. They will not allow you to open books.
+
+[01:49:50] Gregg Braden:  
+Okay.
+
+[01:49:51] Caller 2 (Nancy):  
+I said, I said to my brother-in-law, who's a pastor, not a year ago, that I had just seen a wonderful program on the Dalai Lama, and his instant remark was, "There's a man that's going straight to hell," and I was horrified. Now, how do you deal with that mindset? Because they will not read any books about Tibetan Buddhists. They won't read about Native Americans. They think are all Satanists.
 
 [01:50:17] Art Bell:  
 Yeah, right.
@@ -1908,8 +1920,11 @@ Thank you.
 [02:11:24] Gregg Braden:  
 These key elements were taken out of our traditions. One of those elements was the understanding of the uniqueness of this time in history. History points to now as being very unique, and everyone seems to know that except us in the Western world. The second one is the relationship between us and our world that we have direct access to our world through a highly sophisticated vibratory technology that we call thought, feeling, and emotion-based in prayer, which is very different than the prayer that's taught today. The relation number three, the relationship between how we view ourselves and the forces of this world-if we see them as good or bad, light and dark-and we just barely touched on that a little earlier. And number four is a very ancient science of thought, feeling, and emotion that we call compassion. And it's interesting that compassion is receiving so much focus within these last months because it is a quality of thought, feeling, and emotion that triggers these codes in our bodies. So Art, we were talking. We had some callers earlier. Nancy that called earlier, for example, and said, "What about people that that don't want to accept this in their lives?" We can go back to these models of thought, feeling, and emotion. And if they're angry about these new ideas, then we all know what that anger is doing to their immune system, what it's doing to cellular functions. It's been very well documented, and that's a choice they're making in their lives. Until it no longer works, and then they'll fall back on something else. And we simply are asked to support our loved ones, you know, as they make those choices in life.
 
-[02:13:16] Art Bell:  
-I really sorry. He finished as they make those choices in life. He said-
+[02:13:16] Caller 6 (Heather):  
+I rea- Sorry?
+
+[02:13:18] Art Bell:  
+He finished, "As they make those choices in life," he said.
 
 [02:13:21] Caller 6 (Heather):  
 I wanted to thank you for doing so much to remove a lot of the fear that's going on out there and putting people back into control of.
@@ -2173,16 +2188,19 @@ Thunder Bay.
 Ontario.
 
 [02:28:15] Art Bell:  
-All right. Good morning.
+All right.
+
+[02:28:16] Gregg Braden:  
+Good morning.
 
 [02:28:17] Caller 10 (Ken):  
-Morning, Gregg. We speak to you on 1110 KFAB out of Omaha.
+Morning, Gregg. Listening to you on 1110 KFAB out of Omaha.
 
 [02:28:22] Art Bell:  
 Yes, sir.
 
 [02:28:24] Caller 10 (Ken):  
-You've more or less touched on my question with your last one, but has there been any studies how can I'm very nervous. Aid in helping a physical injury. You know, you're talking a lot about diseases and viruses and whatnot, but like physical injuries, certainly.
+You've more or less touched on my question with your last one, but has there been any studies showing- how can- I'm very nervous. Aid in helping a physical injury? You know, you're talking a lot about diseases and viruses and whatnot, but like physical injuries, certainly.
 
 [02:28:44] Art Bell:  
 We literally just covered that. Now, physical injury, I suppose to a lesser degree than we just had a discussion about. Yes, healing. I think he was talking about healing, right?

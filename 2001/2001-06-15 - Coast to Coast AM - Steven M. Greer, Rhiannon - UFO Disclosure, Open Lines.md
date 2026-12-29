@@ -998,7 +998,13 @@ Okay.
 Longest continuous broadcast is what this man is talking about.
 
 [01:40:49] Caller 6 (Rick):  
-Yeah. Yes. I never heard nothing else after the 90 hours. I didn't know if he got you or not.
+Yeah.
+
+[01:40:49] Art Bell:  
+Yes.
+
+[01:40:50] Caller 6 (Rick):  
+I never heard nothing else after the 90 hours. I didn't know if he got you or not.
 
 [01:40:54] Art Bell:  
 Oh, sir, I was had years ago.

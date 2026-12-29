@@ -1735,7 +1735,13 @@ Okay.
 Not an actual baseball bat.
 
 [01:32:32] Caller 10 (Dave):  
-Okay. Well, okay. I'm okay. Thanks for clearing that up. But then the second part was, shouldn't you have been 100% sure what you were smashing before you did it?
+Okay. Well, okay. I'm- okay. Thanks for clearing that up. But-
+
+[01:32:35] Art Bell:  
+And then the second part was?
+
+[01:32:37] Caller 10 (Dave):  
+Shouldn't you have been 100% sure what you were smashing before you did it?
 
 [01:32:44] Jonathan Reed:  
 Well, I think at the moment I wasn't being completely rational. I was being extremely emotional and physical, and I had just witnessed my dog's head literally ripped from its skull. At that moment, I was kind of defending myself and/or what was going on. But you're right. If I had a moment to think, is this a child? I would have probably stopped.

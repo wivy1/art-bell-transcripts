@@ -445,10 +445,16 @@ Well, I think two things happened. And look, I'm going to put my intelligence ha
 When you say they're just toasters,
 
 [01:13:19] Derrel Sims:  
-Well, they're they give you an example. Whenever I saw the entities when I was a little boy, they didn't have the entity didn't he didn't have any clothes on, and what would a 4-year-old child look at if you were nude? It didn't have any titty. It didn't have a belly button, and it didn't have any nipples like I did. And I couldn't understand what, why that thing, that little man, didn't have anything. I couldn't understand it. But after 38 years of investigating and looking at this from genetics and other points of view, if you don't have genitalia, you don't multiply. If you don't,
+Well, they're they give you an example. Whenever I saw the entities when I was a little boy, they didn't have the entity didn't he didn't have any clothes on, and what would a 4-year-old child look at if you were nude? It didn't have any titty. It didn't have a belly button, and it didn't have any nipples like I did. And I couldn't understand what, why that thing, that little man, didn't have anything.
+
+[01:13:44] Art Bell:  
+Mm-hmm.
+
+[01:13:44] Derrel Sims:  
+I couldn't understand it. But after 38 years of investigating and looking at this from genetics and other points of view, if you don't have genitalia, you don't multiply. If you don't have-
 
 [01:13:54] Art Bell:  
-Well, certainly not as we do.
+Well, certainly not, not, not as we do.
 
 [01:13:56] Derrel Sims:  
 Not as we do. And if you don't have a belly button, so to speak, a navel, you weren't born. Not like we were. Now you might have been cloned, you might have been hatched, or you might have been manufactured. But you didn't nurse, and you didn't do these other things.
@@ -816,7 +822,13 @@ Yes, sir.
 Okay. I it's been a little frustrating, Derrel, in the sense that we hear about smoking guns and things ready to be tested, and but no more than that, and so let's see what the public thinks coming up in a moment. My guest is Derrel Sims, and we have certainly been, I guess, the right word is teased a little bit, huh? Do you feel teased? I certainly do, but I guess I understand, and I guess I understand the distrust. After all, I said it myself: the UFO community shreds itself on a regular basis. I'm Art Bell, and this is Coast to Coast AM. All right, those are the phone numbers. My guest tonight is Derrel Sims. He's been a UFO investigator for 38 years, and obviously, he's at a critical juncture in his own career where he's collected quite a bit of evidence. He's got a case that he's really hot about that he can't tell us about. And now it's your turn. So those are the portals to get in and interact with Derrel yourself and tell us what you think and or ask a question. Listen, just a reminder. Coming up after tomorrow is the yearly, the annual Ghost to Ghost program. So if you've got a really good ghost story, that'll be the night for that. In a moment, back with all of you and Derrel Sims. One question from the Fast Blast that I get, Derrel, before we go to the phones, comes from Mike in Auburn, Washington, who asks, "Please ask Derrel if he's investigated contactee James Gilliland. James Gilliland has claimed he's had a lot of warm, loving contacts with ETs. Does Derrel believe that this warm claim by James is just another screensaver implanted in his mind?" He is a pretty big name these days in what's going on out there.
 
 [02:00:41] Derrel Sims:  
-Yeah, there. I don't know him personally, but I do know of a case in England that is similar in that sense. The word they've their events actually started out horrific and with MIBs and all kinds of other things, and now the young man who is involved in that case is literally thanks to the best thing since ice cream. And I've talked to his mother at great length, and I said, "Young lady, I said, I you know I love you people to death, but I'm telling you, you're getting the wool pulled over your eyes. You have no idea what you're stepping into here." And there and that's fine. You know, I'm not here to try to convince anybody of anything different. I mean, if you're happy with your experience, hey, more power to you. But-
+Yeah, there. I don't know him personally, but I do know of a case in England that is similar in that sense. The word they've their events actually started out horrific and with MIBs and all kinds of other things, and now the young man who is involved in that case is literally thanks to the best thing since ice cream.
+
+[02:01:03] Art Bell:  
+Hmm.
+
+[02:01:03] Derrel Sims:  
+And I've talked to his mother at great length, and I said, "Young lady, I said, I you know I love you people to death, but I'm telling you, you're getting the wool pulled over your eyes. You have no idea what you're stepping into here." And there and that's fine. You know, I'm not here to try to convince anybody of anything different. I mean, if you're happy with your experience, hey, more power to you. But-
 
 [02:01:24] Art Bell:  
 You just don't, you don't-
@@ -1256,7 +1268,7 @@ Yeah. And I'd be able to open my eyes and look around a little bit, and then all
 As a matter of fact, I have one online, and if you'll email me, I'll be glad to put you online with a support group of a bunch of wonderful people. In fact, MUFON LA is a wonderful organization out there with the indomitable Jolene Rae Harrington and others out there. And the staff are fixing to put some of their people in our support group there as well. It's all online. It's available.
 
 [02:36:17] Art Bell:  
-This gentleman is in Buffalo, New York. I think he needs something a little further east.
+Well, this gentleman is in Buffalo, New York. I think he needs something a little further east.
 
 [02:36:21] Caller 19 (Larry):  
 Yeah, that's a distance.

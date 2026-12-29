@@ -353,8 +353,8 @@ Yep,
 [00:21:59] Art Bell:  
 And my question, Richard, just to cut to the chase here, you're not trying to tell us that there's really a shattered lunar dome that we're looking at, are you? Or are you?
 
-[00:22:12] Richard C. Hoagland:  
-Why would I not be telling you that? That's the truth.
+[00:22:10] Richard C. Hoagland:  
+'Course I am. Why would I not be telling you that? That's the truth.
 
 [00:22:16] Art Bell:  
 Okay, fine.
@@ -390,13 +390,19 @@ Exactly. If you're outside, you're looking in.
 Okay, fine.
 
 [00:23:02] Richard C. Hoagland:  
-And if you're inside the shattered dome, you're looking out. The key thing is that it's a wall of geometric glass. Now we've all had the experience of driving west at sunset or east at sunrise on a long trip with windshield full of bugs and scratches and dust and all that, and you know you can barely see out of it because of a phenomenon known as scattering, the sunlight bounces off every little imperfection on the glass, including scratches if there are any, and you can't see out because of the haze created by the bouncing sunlight. Right.
+And if you're inside the shattered dome, you're looking out. The key thing is that it's a wall of geometric glass. Now we've all had the experience of driving west at sunset or east at sunrise on a long trip with windshield full of bugs and scratches and dust and all that, and you know you can barely see out of it because of a phenomenon known as scattering, the sunlight bounces off every little imperfection on the glass, including scratches if there are any.
+
+[00:23:34] Art Bell:  
+Okay.
+
+[00:23:34] Richard C. Hoagland:  
+And you can't see out because of the haze created by the bouncing sunlight. Right.
 
 [00:23:38] Art Bell:  
-Yes, I even see a scratch on there, like it was.
+Yes, I even see a scratch on there, like it was some sort of-
 
 [00:23:42] Richard C. Hoagland:  
-This well, that's probably a hair in the enlarger when NASA did this picture. This was scanned from a NASA print. I got an early generation print. I got from the National Space Science Data Center at Goddard Space Flight Center outside Washington D.C. years and years and years ago. In fact, I probably got it before you and I even first met.
+This- well, that's probably a hair in the enlarger when NASA did this picture. This was scanned from a NASA print. I got an early generation print. I got from the National Space Science Data Center at Goddard Space Flight Center outside Washington D.C. years and years and years ago. In fact, I probably got it before you and I even first met.
 
 [00:24:05] Art Bell:  
 All right, but here is the thing, Richard. Please don't explain the definition of a dome to me again. I understand that. I guess what I am really asking is, come on, dome. If it's a dome, and I acknowledge it looks like one with a hole in it, but if it's a dome, that means a we put it there, or the Russians put it there, or the extraterrestrials put it there. Or what? It's got. Or what?

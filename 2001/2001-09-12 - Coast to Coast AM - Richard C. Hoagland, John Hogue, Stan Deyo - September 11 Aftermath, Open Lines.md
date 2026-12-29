@@ -244,7 +244,19 @@ Yeah, there's simply no way that passengers. There should not even be a handle o
 That's all that said, though, sir. Let me ask you about what you think about the people, the men of Flight 93.
 
 [00:34:58] Caller 3 (Gary):  
-Oh, I agree with you. I believe that they were heroes. I don't know if we ever know for sure, but I believe that they were. In fact, a friend of mine even brought up an interesting thing we discussed today. The other flight did at the Pentagon. They know now from tracking it, it was headed for the White House, and they think it was going to go to the White House, and the Pentagon was its backup. That's right. And he said, Because you start to think about this, the people on there probably didn't know that most of those planes were going to be crashed because they just knew they were taken over. And the people heading for the White House, they were low enough they might have figured out that they were going to crash it into the White House, and maybe there was a struggle because that plane slowed down and turned sideways.
+Oh, I agree with you. I believe that they were heroes. I don't know if we ever know for sure, but I believe that they were. In fact, a friend of mine even brought up an interesting thing we discussed today. The other flight did at the Pentagon. They know now from tracking it, it was headed for the White House, and they think it was going to go to the White House,
+
+[00:35:12] Art Bell:  
+That's right.
+
+[00:35:12] Caller 3 (Gary):  
+and the Pentagon was its backup.
+
+[00:35:14] Art Bell:  
+That's right.
+
+[00:35:14] Caller 3 (Gary):  
+And he said, Because you start to think about this, the people on there probably didn't know that most of those planes were going to be crashed because they just knew they were taken over. And the people heading for the White House, they were low enough they might have figured out that they were going to crash it into the White House, and maybe there was a struggle because that plane slowed down and turned sideways.
 
 [00:35:32] Art Bell:  
 Well, they knew that one plane had already slammed into one of the towers. We know they knew that, and we know they took a vote. Can you imagine? Can you imagine? I mean, you would know almost for sure what would happen if you, without pilots, you know, just as a bunch of passengers who took a vote went up and rushed the cockpit. You know how that's going to turn out.
@@ -1002,7 +1014,13 @@ How you doing?
 I'm doing all right, sir. Where are you?
 
 [01:26:08] Caller 13:  
-I'm in Atlanta, Georgia. Okay. Yeah. Well, first thing I wanted to say, I'm just totally outraged about all the innocent people that died, and people that are rejoicing and parading around-you know-that they're just ugly. And I was watching the news tonight, and they were saying one hijacker was trained at a U.S. flight school.
+I'm in Atlanta, Georgia.
+
+[01:26:10] Art Bell:  
+Okay.
+
+[01:26:11] Caller 13:  
+Yeah. Well, first thing I wanted to say, I'm just totally outraged about all the innocent people that died, and people that are rejoicing and parading around-you know-that they're just ugly. And I was watching the news tonight, and they were saying one hijacker was trained at a U.S. flight school.
 
 [01:26:30] Art Bell:  
 It may be more than one.
@@ -2075,7 +2093,13 @@ Instead, there's quiet, right?
 Yes, it was very. When I first entered the church, there was the praise and worship songs going on, and I felt like I was at a memorial service. And growing up Catholic, I've been to many rosaries and memorial services, and I really felt the feeling. My whole body felt like I was, you know, when I looked up toward the pastor, I almost felt like I was going to see a coffin or something because I had that same feeling that I've had over the years since I was a child when I've gone to you know a memorial service or a rosary.
 
 [02:42:12] Art Bell:  
-There's a profound change. We're never going to be quite the same. No. We're going to, I hope, still be the home of the you know home of the brave and the free and all the rest of it. But something has profoundly changed. That's just the way it is. Listen, I got to run.
+There's a profound change. We're never going to be quite the same.
+
+[02:42:16] Caller 26 (Rita):  
+No.
+
+[02:42:16] Art Bell:  
+We're going to, I hope, still be the home of the you know home of the brave and the free and all the rest of it. But something has profoundly changed. That's just the way it is. Listen, I got to run.
 
 [02:42:28] Caller 26 (Rita):  
 Thank you very much.

@@ -117,7 +117,13 @@ Well, that's why I was asking. You've got coffee or maybe tea?
 Yeah, yeah. I've got stuff. I'm fine.
 
 [00:15:10] Art Bell:  
-Okay, stuff. All right. All right. We are going to talk about mind control, and so for that purpose, define mind control.
+Okay, stuff. All right. All right. We are going to talk about mind control, and-
+
+[00:15:17] Neil Sanders:  
+Mm.
+
+[00:15:17] Art Bell:  
+And so for that purpose, define mind control.
 
 [00:15:21] Neil Sanders:  
 Well, I mean, it's a very, very broad spectrum, really. I mean, anything that causes you to change your perspective or act in a way that would not be your own preferred way of acting could be defined as mind control. I mean, in the realm of sort of you know military application, MKULTRA, social control, and that sort of thing. It basically falls into to four subjects. The first would be truth serums, the search for some sort of mystical drug or potion or powder or whatever that can basically render somebody completely open in an interrogation scenario. The second would be the flip side to that, which is
@@ -724,7 +730,13 @@ I couldn't really tell you because at the minute it's too mired in propaganda. I
 Actual skeletons.
 
 [01:09:15] Neil Sanders:  
-Iran-Contra, you know, El Salvador, places like that. You show me a leader of a country, and I'll show you somebody that's got skeletons in their closet. Even Obama's been killing people in Pakistan illegally with drone strikes, children and civilians. So again, it's a sliding scale. It's not as straightforward as is this guy bad? Let's get him.
+Iran-Contra, you know, El Salvador, places like that. You show me a leader of a country, and I'll show you somebody that's got skeletons in their closet.
+
+[01:09:25] Art Bell:  
+Usually, yes.
+
+[01:09:26] Neil Sanders:  
+Even Obama's been killing people in Pakistan illegally with drone strikes, children and civilians. So again, it's a sliding scale. It's not as straightforward as is this guy bad? Let's get him.
 
 [01:09:40] Art Bell:  
 Well, so he's not as bad as Saddam in your mind.

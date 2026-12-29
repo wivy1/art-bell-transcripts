@@ -692,7 +692,13 @@ I know of 300 people who have gotten well from AIDS. I didn't know about this wh
 Mm-hmm.
 
 [00:53:27] Lorraine Day:  
-That is not true. You can be cured of cancer, as I have been cured of cancer, because you can reverse the factors that allowed the cancer to develop in the first place, and you can rebuild the immune system. Now, AIDS is just a form of cancer. AIDS is acquired immune deficiency syndrome, is an acquired condition where your immune system is deficient. Well, cancer is virtually the same thing. In fact, virtually all disease is a result of the immune system not working properly. Every doctor will admit that.
+That is not true. You can be cured of cancer, as I have been cured of cancer, because you can reverse the factors that allowed the cancer to develop in the first place, and you can rebuild the immune system. Now, AIDS is just a form of cancer. AIDS is acquired immune deficiency syndrome, is an acquired condition where your immune system is deficient. Well, cancer is virtually the same thing. In fact, virtually all disease is a result of the immune system not working properly.
+
+[00:54:01] Art Bell:  
+Well, cancer-
+
+[00:54:01] Lorraine Day:  
+Every doctor will admit that.
 
 [00:54:03] Art Bell:  
 Cancer is the out of control growth of cellular material, right? In other words, a tumor that just for some reason everything goes berserk. I mean, in a lot of ways, if you could control cancer, you might live forever.

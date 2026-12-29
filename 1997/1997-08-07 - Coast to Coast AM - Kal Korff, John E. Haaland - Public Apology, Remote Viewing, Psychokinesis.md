@@ -1175,7 +1175,13 @@ That's right.
 I've got this on my computer, folks, and here's basically what it is. We've talked about it on the air before. This program, when you load it, will enable you. Will see if I recall correctly, several choices of photographs at the top of your screen. Everything from all gee, I can't remember now. It doesn't matter. A mountain, I think, is one photograph. What are the others, Doctor?
 
 [01:35:08] John E. Haaland:  
-Stonehenge, an ancient, a large, giant boulder from India, a wave, the Earth, chaos, those type of images.
+Stonehenge.
+
+[01:35:09] Art Bell:  
+Stonehenge.
+
+[01:35:09] John E. Haaland:  
+An ancient, a large, giant boulder from India, a wave, the Earth, chaos, those type of images.
 
 [01:35:20] Art Bell:  
 All right, chaos. Chaos meaning random noise.

@@ -154,10 +154,10 @@ Uh huh. I think as I explained then, and I will explain now. If I run into someb
 Hello. This is Michael from Albany.
 
 [00:28:01] Art Bell:  
-Yes, Michael.
+Yes, Michael. Yes, sir.
 
-[00:28:02] Caller 4 (Michael):  
-Yes, sir. I wanted to say to Art Bell that-
+[00:28:04] Caller 4 (Michael):  
+I wanted to say to Art Bell that-
 
 [00:28:09] Art Bell:  
 I am Art Bell.
@@ -226,7 +226,7 @@ Hi.
 Pleasure to talk to you. Thank you very much.
 
 [00:32:07] Art Bell:  
-These really are unscreened calls, you know, so you're coming directly to me.
+But these really are unscreened calls, you know, so you're coming directly to me.
 
 [00:32:12] Caller 6:  
 Oh, great, great. But yeah, I like I said, I was just kind of talking to him. He's an EMT technician. Him and his wife both there in Bakersfield, and we were talking about what we listened to on the radio late at night. I was telling him about your program, and we were kind of talking about things, you know, that y'all talk about, of course. And I got telling him about those the triangle you saw there in Pahrump, and his mouth just dropped open. You know, he said, "Oh my God!" I said, "What?" And he said, "You're not going to believe this." He said, "Me and my wife were there at Lake Isabella last summer, and we saw the same thing." He said, "I was afraid to say anything to anybody because I was afraid they thought I was crazy."
@@ -644,8 +644,14 @@ That may be, that may be. But again, I object to the analogy. It's not a simple 
 [01:23:54] Maurice Cotterell:  
 I think it is.
 
-[01:23:55] Art Bell:  
+[01:23:54] Art Bell:  
+It's a big-
+
+[01:23:55] Maurice Cotterell:  
 God is-
+
+[01:23:55] Art Bell:  
+Oh.
 
 [01:23:56] Maurice Cotterell:  
 God is light, and we shouldn't argue with that. It's not for us to argue with it.
@@ -795,16 +801,19 @@ Okay, now I'm there.
 And you'll see some moving animated pictures.
 
 [01:32:14] Art Bell:  
-Yes, Click here for synopsis, and I see some little animated.
+Yes, click here for synopsis, and I see some little-
 
 [01:32:18] Maurice Cotterell:  
 No, below that.
 
+[01:32:19] Art Bell:  
+Animated.
+
 [01:32:20] Maurice Cotterell:  
 It's below that.
 
-[01:32:21] Art Bell:  
-Okay.
+[01:32:20] Art Bell:  
+Below that. Okay.
 
 [01:32:22] Maurice Cotterell:  
 There's actually some pictures moving towards each other and overlaying themselves.
@@ -1005,11 +1014,8 @@ I got two questions for Maurice. One is, what's the difference between the livin
 [02:08:35] Art Bell:  
 Okay.
 
-[02:08:36] Caller 11 (Michael):  
-Okay.
-
 [02:08:36] Maurice Cotterell:  
-They're quite involved questions. A dead person doesn't have any voltage because the organic voltage stops as soon as the heart stops pumping blood around the body and the nervous system collapses because there's no voltage to feed it. So a dead person has no bodily voltage. As soon as that bodily voltage stops, the soul is released from the body. It evacuates the body. So dead people don't have voltage. It's as simple as that. In regard to the Mayan calendar and our conventional calendar, our conventional calendar really is for astronomical purposes to measure the length of time. The Mayan calendar was specifically to convey information, information which explains how the sun affects life on Earth and how the soul can get to heaven. And it's only when we start to investigate the Mayan calendar with our knowledge, the knowledge of the day, and don't forget this stuff's been encoded for 1,250 years. We had to wait for our technology to arrive before we could understand it. Then we can understand why it was so important for the Mayas to leave this down in a higher scientific form. In other words, they knew that once we were in a position to understand the sun, sunspot cycles, magnetic cycles, that's when we would be intellectually developed enough to understand the spiritual side of life. It's no good trying.
+Okay. They're quite involved questions. A dead person doesn't have any voltage because the organic voltage stops as soon as the heart stops pumping blood around the body and the nervous system collapses because there's no voltage to feed it. So a dead person has no bodily voltage. As soon as that bodily voltage stops, the soul is released from the body. It evacuates the body. So dead people don't have voltage. It's as simple as that. In regard to the Mayan calendar and our conventional calendar, our conventional calendar really is for astronomical purposes to measure the length of time. The Mayan calendar was specifically to convey information, information which explains how the sun affects life on Earth and how the soul can get to heaven. And it's only when we start to investigate the Mayan calendar with our knowledge, the knowledge of the day, and don't forget this stuff's been encoded for 1,250 years. We had to wait for our technology to arrive before we could understand it. Then we can understand why it was so important for the Mayas to leave this down in a higher scientific form. In other words, they knew that once we were in a position to understand the sun, sunspot cycles, magnetic cycles, that's when we would be intellectually developed enough to understand the spiritual side of life. It's no good trying.
 
 [02:09:57] Art Bell:  
 We're very close to that now, right?

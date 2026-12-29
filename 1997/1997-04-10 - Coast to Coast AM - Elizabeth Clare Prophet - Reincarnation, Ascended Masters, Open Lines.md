@@ -1754,10 +1754,10 @@ Well, I just wanted to set that straight. But in any case, you know, their freed
 That's right
 
 [02:14:44] Caller 18 (Bob):  
-And she has this common belief but anyway on the visit to the ranch we my wife and I were especially impressed by their teaching of the children they had they're making do the best they can with you know the resources they have and we had an opportunity to visit there. There, they had converted some mobile homes into classrooms, and we visited several grades. And they use a Montessori instruction system. Right.
+And she has this common belief but anyway on the visit to the ranch we my wife and I were especially impressed by their teaching of the children they had they're making do the best they can with you know the resources they have and we had an opportunity to visit there. There, they had converted some mobile homes into classrooms, and we visited several grades. And they use a Montessori instruction system.
 
-[02:15:18] Art Bell:  
-So you really got a pretty good look.
+[02:15:16] Art Bell:  
+Right. Right, so you really got a pretty good look.
 
 [02:15:19] Caller 18 (Bob):  
 Oh yeah, we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.

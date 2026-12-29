@@ -2106,10 +2106,22 @@ Well, we've got all the links there. They can follow them. What a joy it has bee
 I've totally enjoyed it.
 
 [02:35:50] Art Bell:  
-I've been waiting a long time for you, Penelope. Thank you so much. And come back, will you come back?
+I've been waiting a long time for you, Penelope. Thank you so much.
+
+[02:35:53] Penelope Smith:  
+Thank you.
+
+[02:35:53] Art Bell:  
+And come back, will you come back?
 
 [02:35:55] Penelope Smith:  
-Okay, sounds good. Good fun.
+Okay, sounds good.
+
+[02:35:56] Art Bell:  
+Good.
+
+[02:35:56] Penelope Smith:  
+Was fun.
 
 [02:35:57] Art Bell:  
 Good night.

@@ -351,7 +351,7 @@ Oh, I'm doing pretty good. Talking from KARN radio station in Little Rock. Appre
 Yes, sir.
 
 [00:47:56] Caller 1 (Truett):  
-I- Ed Dames was talking about the kill shot. I was curious. In the past, you've talked about how you really don't want to use the collective mind power of your audience to influence weather conditions and things. And of course, with something like the kill shot, it would happen before we would know it, so we would have to do it way beforehand. But I was wondering if you'd ever recant that decision in order to perhaps stop imminent death on Earth of all life that there is, I guess, but-
+I- Ed Dames was talking about the kill shots. I was curious. In the past, you've talked about how you really don't want to use the collective mind power of your audience to influence weather conditions and things. And of course, with something like the kill shot, it would happen before we would know it, so we would have to do it way beforehand. But I was wondering if you'd ever recant that decision in order to perhaps stop imminent death on Earth of all life that there is, I guess, but-
 
 [00:48:29] Art Bell:  
 Yeah, well, what I've always said, sir, is that I will stop toying with it. I will stop experimenting with it. But I've always had a caveat that if something was coming our way that would virtually wipe out mankind, then, at that point, I guess we wouldn't have much to lose, would we? So-

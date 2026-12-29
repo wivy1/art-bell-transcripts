@@ -641,7 +641,13 @@ Okay, can I -
 Another -
 
 [01:34:40] Art Bell:  
-Can I ask a question here? You say it covers everything. In other words, it becomes totally, seemingly, overcast with this crap. Now, would that be a fairly localized situation, or would somebody 50 miles or 100 miles away in New Jersey or New York or wherever, would they also perceive the entire sky to be overcast? Yeah, there's a reason I'm asking that because you might have that perception from something laid at a relatively low level, and it would be more local than it would regional.
+Can I ask a question here?
+
+[01:34:41] William Thomas:  
+Hmm.
+
+[01:34:42] Art Bell:  
+You say it covers everything. In other words, it becomes totally, seemingly, overcast with this crap. Now, would that be a fairly localized situation, or would somebody 50 miles or 100 miles away in New Jersey or New York or wherever, would they also perceive the entire sky to be overcast? Yeah, there's a reason I'm asking that because you might have that perception from something laid at a relatively low level, and it would be more local than it would regional.
 
 [01:35:18] William Thomas:  
 It would be local. In fact, you could drive in and out of it.
@@ -1118,6 +1124,9 @@ Okay, William, is that -
 
 [02:27:08] Caller 3 (Jean):  
 Hi, William.
+
+[02:27:09] Art Bell:  
+Is that -
 
 [02:27:09] William Thomas:  
 Hello, Jean. Your meningitis could be - underline "could be" - could have been caused by an infection of Pseudomonas aeruginosa. It is known for causing meningitis, and I keep seeing meningitis among developed symptoms in my investigation into these chemtrails that are woven at two altitudes, very high, in excess of 34, 35 thousand feet. You can just get a sense that the aircraft is at very high altitude, hard to pick out any detail, and also at around 9,000 to 10,000 feet, where you can see the aircraft more clearly. Those two altitudes.
@@ -1837,10 +1846,16 @@ Hi, Dan.
 Yeah, I want to report a sighting of contrails. This was, I don't know, three six months ago.
 
 [03:21:11] Art Bell:  
-Well, contrails or chemtrails? Well,
+Well, contrails or chemtrails?
 
 [03:21:13] Caller 13 (Dan):  
-these were in a grid pattern. They looked like tic tac toe in the sky. This was have been southwestern New Jersey. It's hard to tell. They were at a high altitude, so it could have been like the Delaware area, or possibly extending over southeastern Pennsylvania. And it was very strange. I, you know, grew up in this area. It's very heavily traveled area for aircraft, military and civilian. And I've never seen it like this before. It was a bright, clear morning, and very still, very calm, which I would think would be ideal for spraying. Very high altitude. I'm ex-military. I was Air Force. I have seen lots of different things, and as I said, it's a very heavily traveled area. But I'm wondering: where are the air traffic controllers? There must be people who, with the FAA and various airports, must have some knowledge of being at a certain time, certain place, having things on radar that could verify.
+Well, these were in a grid pattern. They looked like tic tac toe in the sky.
+
+[03:21:18] Art Bell:  
+Hmm.
+
+[03:21:19] Caller 13 (Dan):  
+This was - would have been southwestern New Jersey. It's hard to tell. They were at a high altitude, so it could have been like the Delaware area, or possibly extending over southeastern Pennsylvania. And it was very strange. I, you know, grew up in this area. It's very heavily traveled area for aircraft, military and civilian. And I've never seen it like this before. It was a bright, clear morning, and very still, very calm, which I would think would be ideal for spraying. Very high altitude. I'm ex-military. I was Air Force. I have seen lots of different things, and as I said, it's a very heavily traveled area. But I'm wondering: where are the air traffic controllers? There must be people who, with the FAA and various airports, must have some knowledge of being at a certain time, certain place, having things on radar that could verify.
 
 [03:22:24] William Thomas:  
 By law, you must be under radar contact above certain altitudes. Certainly, up in the 30,000-foot range, you must be under radar surveillance. Your transponder must be operating. That transponder will give you heading, airspeed, and altitude. It will give the type aircraft and the airline you belong to, if you belong to an airline. That is, the air traffic controllers are still mum on this issue. They've been called in cities. I've gotten reports, and they say to a man and a woman, "Nothing on our scopes." I have some close friends who called; they were watching the aircraft spread these trails, and as they were watching, the radar controller said, "Nothing on our scopes." Maybe they better get some new radars, or maybe somebody with a conscience can come forward and tell us either nothing is going on and prove it, or give us some inside information.

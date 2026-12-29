@@ -218,7 +218,13 @@ Wow.
 Of course, there's not much traffic between those towns. In Roswell, a town of 50,000, 192 miles from Albuquerque, and it's you know mania, if you will, on the media stuff. Cover story, Popular Science in June, the Popular Mechanics for next month. Next month, not the current issue which has an Area 51 cover, but after the 10th, there will be an article in Popular Mechanics that comes up with a totally different explanation for Roswell. Time magazine has been talking to Roswell researchers. Lord knows what they're going to do.
 
 [00:45:37] Art Bell:  
-All right, look, here's a good question which should bring an easy answer. Since you were the original investigator on Roswell, and since certain publications are now coming out with stories, and I can paraphrase the fiftieth anniversary of a myth. Yeah. How do you answer that?
+All right, look, here's a good question which should bring an easy answer. Since you were the original investigator on Roswell, and since certain publications are now coming out with stories, and I can paraphrase the fiftieth anniversary of a myth.
+
+[00:45:57] Stanton Friedman:  
+Yeah.
+
+[00:45:57] Art Bell:  
+How do you answer that?
 
 [00:45:59] Stanton Friedman:  
 Well, I say these are people who haven't done their homework, who have, you know, they're accusing Roswell of making commercial contact. It's interesting that they highlight the stories, trying to sell newspapers and magazines and whatever. There's no question that at least one, and Kevin Randle and I have differences in degree about some of the details, but we spoke together today, and we agree that indeed at least one crashed flying saucer of alien origin was recovered by the U.S. government in New Mexico in early July 1947. That there was strong intimidation of witnesses. That bodies were recovered. That the Project Mogul explanation or any other we've listened to stands up under careful scrutiny.

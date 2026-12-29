@@ -633,7 +633,13 @@ You bet, you bet. Okay, now I want to step further. A couple, I tried that for a
 But the thing is, where you live, where I live, we can at least garden. We can. We are more self-sufficient. It's much more difficult. The government can't harass everybody all across the hinterland at one time. Okay, another area of self-sufficiency.
 
 [01:12:17] Art Bell:  
-All right, but before we leave it, Don, you're lucky. I'm lucky. We've both been able to do this. Right. What about the massive numbers of people we're talking about now that are not going to be able to get out of the city? What do you say to them?
+All right, but before we leave it, Don, you're lucky. I'm lucky. We've both been able to do this.
+
+[01:12:21] Don McAlvany:  
+Right.
+
+[01:12:21] Art Bell:  
+But what about the massive numbers of people we're talking about now that are not going to be able to get out of the city? What do you say to them?
 
 [01:12:29] Don McAlvany:  
 Well, I have a whole section in here on urban self-sufficiency and what you need to do as far as being armed in the city. How women should always carry a number ten pepper mace. What you need to do when you're in parking lots. You know, I list about or thirty different things if you can't leave that you need to do. As a matter of fact, twenty-eight to be exact. There's a great book I suggest, "The Urban Survival Handbook" by John "Lofty" Wiseman, who's a former chief survival trainer for the British SAS Special Air Service. And I give a lot of different advice for people if they have to live in the city. It's not the best, but I understand some people just can't move out. They can't afford to move out. They can't even afford to move out 40, 50 miles, 65 miles, like you and I have done. So I've got some. I think some constructive ideas there.
@@ -656,13 +662,13 @@ It reduces the overall quality of life.
 [01:15:58] Don McAlvany:  
 Absolutely, your stress level is going to be higher. You can't let your kids play out in the streets. You know when I lived in Denver, the kids, the teenagers, their form of entertainment, their form of entertainment was to go walk around the shopping center. That was it. That was the best thing they could find to do.
 
-You know, living in the country, my kids climb mountains. They go camping. They
+You know, living in the country, my kids climb mountains. They go camping. They-
 
 [01:16:20] Art Bell:  
-You know
+Sure.
 
 [01:16:20] Don McAlvany:  
-They do backpacking. They're rock climbing. They do kayaking. They do fishing. They do you all this kinds of stuff. But you know, your lifestyle is going to be different. And I would say that most listeners who say, "I'm tied to a job I'm right in the middle of of a big city. I can't move," they ought to get my September '93 newsletter on self-sufficiency where we deal with cottage and home-based businesses, because, because of the computer, because of the fax machine, it is so easy to do businesses in remote areas even if you're pulling business from around the country and high-tech is working on our side as well as the other guy's side as far as making us independent and being able to decentralize.
+You know, they do backpacking. They're rock climbing. They do kayaking. They do fishing. They do, you know, all this kinds of stuff. But you know, your lifestyle is going to be different. And I would say that most listeners who say, "I'm tied to a job I'm right in the middle of of a big city. I can't move," they ought to get my September '93 newsletter on self-sufficiency where we deal with cottage and home-based businesses, because, because of the computer, because of the fax machine, it is so easy to do businesses in remote areas even if you're pulling business from around the country and high-tech is working on our side as well as the other guy's side as far as making us independent and being able to decentralize.
 
 [01:17:00] Art Bell:  
 Has the information explosion got a good chance against the powers that that press?
@@ -1051,7 +1057,13 @@ Arkansas, Arkansas is kind of a closed-up sort of affair. We're on the air right
 Probably embarrassing. I would say it's probably embarrassing, like the folks, like the folks from Georgia when Jimmy Carter was president. I mean, this president is the most embarrassing president in the history of the United States.
 
 [01:59:26] Art Bell:  
-It's incredible, Don. That looks good, Don, I got to tell you, that's the exact word, the word embarrassing, that a lot of the people called from Little Rock the other day used. They said embarrassing, embarrassing.
+It's incredible, Don. That, that-
+
+[01:59:26] Don McAlvany:  
+He makes Jimmy Carter look good.
+
+[01:59:27] Art Bell:  
+Don, I got to tell you, that's the exact word, the word embarrassing, that a lot of the people called from Little Rock the other day used. They said embarrassing, embarrassing.
 
 [01:59:36] Don McAlvany:  
 Absolutely, and you know, the incredible thing is, we don't read the foreign press in this country, but if you read the London Daily Telegraph and a lot of other European papers, they understand, they're writing, they're writing stuff that our press is totally covering up and spiking on Whitewater, on Vince Foster, on the women, all the different things, and people around the world are laughing at America. I remember I travel abroad a lot and I read a lot of the international press, and I remember we were the laughingstock of the world when Jimmy Carter was president. People looked at us and said, "How can you Americans let a buffoon like that be president of the United States?" And, and now they're looking back and saying, "Hey, we were wrong about Carter. Carter's looking good. You guys are really idiots for letting these these people run your country straight into the ground."
@@ -1125,13 +1137,13 @@ And the food, foreign food processing ships, North Korea, Japan.
 It's all part of the New World Order, folks. You got to think internationally, and don't worry about U.S. jobs because you don't mind if you guys lose jobs up there, but you're helping to employ North Koreans or Taiwanese or, or, or Chinese or whatever. I mean, after all, we're raising the standard of living for the entire world, and the folks that fact that you folks are losing jobs on the Pacific Northwest - we're not to worry about those things because basically, the overall everybody is going to be better off on average.
 
 [02:04:58] Art Bell:  
-All right,
+All right, well, it was-
 
 [02:04:58] Don McAlvany:  
-Well, the thinking of these idiots - obviously, that's not the case.
+That's the thinking of these idiots. Obviously that's not the case.
 
-[02:05:01] Art Bell:  
-All right, you touched on Korea. Korea, make a prediction for me now. The way I looked at it, Don, we've been played for absolute suckers in Korea. They've played us for time. We bought it hook, line, and sinker. Are the Koreans suddenly giving it up? Are they going to be nice all of a sudden, or what's going on behind the scenes in Korea?
+[02:05:00] Art Bell:  
+Right. All right, you touched on Korea. Korea, make a prediction for me now. The way I looked at it, Don, we've been played for absolute suckers in Korea. They've played us for time. We bought it hook, line, and sinker. Are the Koreans suddenly giving it up? Are they going to be nice all of a sudden, or what's going on behind the scenes in Korea?
 
 [02:05:21] Don McAlvany:  
 Well, there are no nice guys in North Korea. They're the nastiest communists in the world. Although communists are communists everywhere, I, you know, I think that we're going to have potential conflict there.

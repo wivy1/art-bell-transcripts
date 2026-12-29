@@ -234,7 +234,19 @@ And yes, and then they turn around once they have it going back in history and p
 Would you be shocked, Linda, if I told you I've got breaking news from Reuters right now, from Sydney, Australia? Towns along Australia's remote northwest coast were told on Wednesday to prepare for one of the most powerful cyclones ever to threaten the country as it approached with winds of up to 260 kilometers an hour, or 161 miles per hour.
 
 [00:44:20] Linda Moulton Howe:  
-Westerlies are getting stronger, and when we come back after the break, you're going to hear from an atmospheric physicist, Dr. Drew Shindell, who was one of the ones who has been working on a computer model that was showing that with global warming and a certain change in the North Atlantic from Arctic ice melt, that the westerlies would get stronger with possibly amazing consequences. They are. We'll hear that.
+Westerlies are getting stronger, and when we come back after the break, you're going to hear from an atmospheric physicist, Dr. Drew Shindell, who was one of the ones who has been working on a computer model that was showing that with global warming and a certain change in the North Atlantic from Arctic ice melt, that the westerlies would get stronger with possibly
+
+[00:44:49] Art Bell:  
+Well, they are.
+
+[00:44:49] Linda Moulton Howe:  
+Amazing consequences.
+
+[00:44:51] Art Bell:  
+They are.
+
+[00:44:51] Linda Moulton Howe:  
+We'll hear that.
 
 [00:44:51] Art Bell:  
 All right, Australia, look out! Here comes tropical cyclone Rosita, 161 miles per hour right now and getting stronger. This is Coast to Coast.

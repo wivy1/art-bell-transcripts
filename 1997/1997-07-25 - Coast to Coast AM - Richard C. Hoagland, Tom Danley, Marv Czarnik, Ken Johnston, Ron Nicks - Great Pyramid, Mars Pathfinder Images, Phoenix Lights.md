@@ -755,7 +755,13 @@ Well, the thing I was talking about is the imaging. We have come now 20 years do
 Sure.
 
 [01:02:35] Richard C. Hoagland:  
-In 1976, the technology that we had to prosecute Viking, this $1 billion mission, with much more primitive cameras and much more primitive DSN, Deep Space Network operation, etc., etc., was amazing. It was seamless. It was flawless. When you look at the panoramas produced from those scans, they're cruder, their lower resolution, because the Itek scanning system was not CCD technology. It wasn't what's in the camera on Pathfinder now. Right. But the whole technology around it was working coherently so much better. Now we have modern digital computers. We have laptops. We have the internet. We have you know micro encoders. They know where this camera is pointed to within fractions of a fraction of a degree. And there are programs that exist which you can download from the internet yourself that would allow one to seamlessly stitch together with no flaws from the lander right out to the horizon within you know an hour or so, all these pictures. And yet, when you look at the web, when you look at what NASA is putting out there, it's amateur night. And gentlemen, Ken, Marvin.
+In 1976, the technology that we had to prosecute Viking, this $1 billion mission, with much more primitive cameras and much more primitive DSN, Deep Space Network operation, etc., etc., was amazing. It was seamless. It was flawless. When you look at the panoramas produced from those scans, they're cruder, their lower resolution, because the Itek scanning system was not CCD technology. It wasn't what's in the IMP camera on Pathfinder now.
+
+[01:03:10] Art Bell:  
+Right.
+
+[01:03:11] Richard C. Hoagland:  
+But the whole technology around it was working coherently so much better. Now we have modern digital computers. We have laptops. We have the internet. We have you know micro encoders. They know where this camera is pointed to within fractions of a fraction of a degree. And there are programs that exist which you can download from the internet yourself that would allow one to seamlessly stitch together with no flaws from the lander right out to the horizon within you know an hour or so, all these pictures. And yet, when you look at the web, when you look at what NASA is putting out there, it's amateur night. And gentlemen, Ken, Marvin.
 
 [01:03:55] Art Bell:  
 Well, Ken, I know is an expert in this area. Is that an accurate statement, Ken? Amateur night.
@@ -1913,10 +1919,22 @@ Yeah,
 And bragging that he would be able to geologically now figure out the high water mark, the flows, the deposition of rocks, and all that. Now you know, and I know, Ron, that in geology 101, geology is based on stratigraphy, and stratigraphy gives you a time sequence. The oldest stuff is on the bottom, and the youngest stuff is usually on top. All right. So why would you image the top of the hill and not the bottom of the hill to get the dating from the bottom up, it makes no sense at all.
 
 [02:13:32] Ron Nicks:  
-From a stratigraphic standpoint, that's correct. Out of deference to NASA, I can see a reason for looking at the edge. After all, remember what I started out with: we look for discontinuities and anomalies, and that's certainly a discontinuity between atmosphere and rock. Right. And the reason you look at such a huge discontinuity is because along those edges is where you begin to understand the nature of the materials on both sides of that edge, if you will.
+From a stratigraphic standpoint, that's correct. Out of deference to NASA, I can see a reason for looking at the edge. After all, remember what I started out with: we look for discontinuities and anomalies, and that's certainly a discontinuity between atmosphere and rock.
+
+[02:13:46] Richard C. Hoagland:  
+Right.
+
+[02:13:46] Ron Nicks:  
+And the reason you look at such a huge discontinuity is because along those edges is where you begin to understand the nature of the materials on both sides of that edge, if you will.
 
 [02:13:55] Richard C. Hoagland:  
-But if you move the frames down, exactly, it didn't take all that sky, which is noise.
+But if you move the frames down-
+
+[02:13:58] Ron Nicks:  
+Exactly. It could have-
+
+[02:13:58] Richard C. Hoagland:  
+It didn't take all that sky, which is noise.
 
 [02:14:01] Ron Nicks:  
 That's exactly right. They could have very well gotten the edge as well as those features that can be seen on the face of that hill by simply moving that same size frame down a little bit. But for whatever reason, they chose not to. And it was interesting in the clip that you played, Richard. He even joked about that.
@@ -2135,7 +2153,13 @@ And that's why we landed here. If I'm right, if I'm right, this mission has two 
 Oh yes.
 
 [02:22:06] Richard C. Hoagland:  
-Is a fantasy, is a non-reality. Scooby Doo and Clubber Doo and Glam Chomp and Ghost and whatever. Yep, yep, yep. Okay, that I think is part of this tongue and cheek business that we're being dealt with by this team. The real mission is the mission we're not getting to see. But we got a tip of the iceberg when Peter Smith deliberately put this bait out there, the top of the pyramid withdrew it, but has left enough clues on the mirror site. So we, the American people, if we demand to get the ground truth that this mission can give us, but we politically have to really want to know, Art, we can now make a stunning breakthrough in this 15-year agonizing saga: Is there or ever was there life on Mars?
+Is a fantasy, is a non-reality. Scooby Doo and Clubber Doo and Lamb Chop and Ghost and whatever.
+
+[02:22:10] Art Bell:  
+Yogi, Yabba Dabba Doo, yeah. Yep, yep, yep.
+
+[02:22:15] Richard C. Hoagland:  
+Okay, that I think is part of this tongue-in-cheek business that we're being dealt with by this team. The real mission is the mission we're not getting to see. But we got a tip of the iceberg when Peter Smith deliberately put this bait out there, the top of the pyramid withdrew it, but has left enough clues on the mirror site. So we, the American people, if we demand to get the ground truth that this mission can give us, but we politically have to really want to know, Art, we can now make a stunning breakthrough in this 15-year agonizing saga: Is there or ever was there life on Mars?
 
 [02:22:51] Art Bell:  
 Well, look. I'll say this much: I'm not a geologist, and I'm not Richard C. Hoagland. But the one very interesting photograph, the high-resolution photograph that we now confirm really was theirs, was removed intentionally for some reason from their site. Thank God for mirror sites that caught it. But why would they remove such an interesting, high-resolution photograph. That is a very reasonable question, and it demands a reasonable answer.

@@ -74,7 +74,7 @@ Appendages on the side of the -
 Appendage is a good thing as a living thing, right? Only living things have appendages. But is there any chance that you could be wrong about this? That they might not be living things. That they really might be at a greater distance than we imagine, and they might be craft of some sort.
 
 [00:28:48] Jose Escamilla:  
-You know, I could be totally 100% wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything.
+You know, I could be totally 100% wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything. I just -
 
 [00:29:11] Art Bell:  
 Well, you have video on the side of your argument, you have video of rods very clearly chasing divers inside a cave, right?
@@ -659,8 +659,8 @@ Can you explain Gnosticism?
 [01:25:54] Graham Hancock:  
 Yes, in a sense, it is seeking the knowledge of the mystery of life, understanding, absolutely understanding why we're here, realizing there is much in common with Buddhism and Hinduism also, realizing that what we see as material life is not reality, or at any rate, is not the only reality. It's a place into which we're plunged. It's a theatre of experience. We're dealt the cards almost according to a lottery. Who knows what we're what kind of life circumstances we're going to get? But only we are in control of the choices we make, confronted by those circumstances and what we do with them. And the ancient Egyptian religion always dwelt on that, that our choices are our own, but we must live with the consequences of those choices.
 
-[01:26:46] Art Bell:  
-But it didn't embrace the traditional creation model.
+[01:26:44] Art Bell:  
+Mm-hmm. But it didn't embrace the traditional creation model.
 
 [01:26:54] Graham Hancock:  
 Oh, there is a - well, not the creation model as we see it through Christianity, but there indeed is a notion of creation, a very beautiful notion of material reality being sung into existence by the gods. With the voice and the word of a god, specifically the god Thoth, the god of wisdom, brings the world into existence with a word, with a word - and that, you are reminded there of the New Testament notion of the word as something above and beyond just the plain simple meaning of a word. So there is a notion of creation as though this level of reality is created and is created for creatures in material form to face challenges, to confront themselves to learn why they're there. And when you learn the - it seems that the first point of learning why we're here is to understand that it's an illusion, that it is not all there is, that it's only a tiny fragment of reality. Once you understand that, then you understand many other things as well.

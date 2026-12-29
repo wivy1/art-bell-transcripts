@@ -488,7 +488,13 @@ I'll use a- a loose- loose term.
 Yes.
 
 [00:41:52] Edward A. Dames:  
-Then and they are not balanced individually, emotionally or mentally stable,
+Then, and they are not balanced individually,
+
+[00:41:56] Malachi Martin:  
+Already.
+
+[00:41:56] Edward A. Dames:  
+emotionally or mentally stable,
 
 [00:41:58] Malachi Martin:  
 Yes.
@@ -1500,10 +1506,10 @@ Have you found the battle with the flesh to be a difficult one, or did you early
 Ah, I must be ultra frank on this point because otherwise I wouldn't be happy with myself.
 
 [01:43:55] Art Bell:  
-Please do.
+Please do. Please do.
 
-[01:43:57] Malachi Martin:  
-Please do. The battle with the flesh stopped from the last nail is put in your coffin. As far as I'm concerned, that's when it stopped.
+[01:43:56] Malachi Martin:  
+Um, the battle with the flesh stops when the last nail is put in your coffin. As far as I'm concerned, that's when it stops.
 
 [01:44:05] Art Bell:  
 I'm sure that's correct.

@@ -856,7 +856,13 @@ So you know there could be linkage there. Was during the right time periods. We 
 What case can there be made that this was an intelligently controlled craft?
 
 [01:12:26] George Zeiler:  
-Well, that's an easy one. I mean, the video by itself, coupled with the initial eyewitnesses, you know, here's a craft following a street line, right over the top of the trees. It, you know, it comes to an intersection and does a 90-degree left-hand turn or going east across this park at 500 feet. Okay. Yeah. Now we had another witness that had called in from your last show with Stan that actually called us and they have another video now we've not been able to get that video yet but her comment exactly was this: "When I started videoing it, it was as if it knew we were there and it hovered and then it slowly drifted off away." Now, part of the thing is, it was obviously not a helicopter. It wasn't an airplane. It wasn't any kind of plane structure that I've been able to determine that's known to us. Okay, it isn't a balloon because balloons don't fly against the wind. You know, we called the National Weather Service. You know, balloons don't go into clouds and create lightning bolts that the weather service doesn't detect.
+Well, that's an easy one. I mean, the video by itself, coupled with the initial eyewitnesses, you know, here's a craft following a street line, right over the top of the trees. It, you know, it comes to an intersection and does a 90-degree left-hand turn or going east across this park at 500 feet. Okay.
+
+[01:12:57] Art Bell:  
+Yeah.
+
+[01:12:57] George Zeiler:  
+Now we had another witness that had called in from your last show with Stan that actually called us and they have another video now we've not been able to get that video yet but her comment exactly was this: "When I started videoing it, it was as if it knew we were there and it hovered and then it slowly drifted off away." Now, part of the thing is, it was obviously not a helicopter. It wasn't an airplane. It wasn't any kind of plane structure that I've been able to determine that's known to us. Okay, it isn't a balloon because balloons don't fly against the wind. You know, we called the National Weather Service. You know, balloons don't go into clouds and create lightning bolts that the weather service doesn't detect.
 
 [01:14:02] Art Bell:  
 Not usually.
@@ -1792,7 +1798,13 @@ Yes, indeed. All right, hold on. An investigator and deputy international direct
 All right, back now to George Zeiler. George, I've got a request from Misty in Montague, California. Please, she says, ask George to tell more about the Vandenberg missile thing. I hadn't heard anything about this. So, what do you know? Say it again.
 
 [02:21:26] George Zeiler:  
-Oh my goodness, that's a that's an awful large case in a very short period of time. But essentially, they were firing a test rocket, test missile, downrange. Right. And when it launched, they always photograph it, just like they do any of the missile launches at Cape Canaveral, and as it's going up into the atmosphere, on the film they showed it going around the warhead. It just virtually kept circling around it until it was went out. Then they lost the guidance system, and it went out over the ocean and self-destructed.
+Oh my goodness, that's a that's an awful large case in a very short period of time. But essentially, they were firing a test rocket, test missile, downrange.
+
+[02:21:37] Art Bell:  
+Right.
+
+[02:21:38] George Zeiler:  
+And when it launched, they always photograph it, just like they do any of the missile launches at Cape Canaveral, and as it's going up into the atmosphere, on the film they showed it going around the warhead. It just virtually kept circling around it until it was went out. Then they lost the guidance system, and it went out over the ocean and self-destructed.
 
 [02:22:06] Art Bell:  
 Would these be? Was that? Now we see them from where I am here. We see the Vandenberg shots go up. They're quite spectacular if they're held just after sunset. Really neat to watch. Was that one of the ones sent out over the Pacific as a target for you know a Star Wars type?

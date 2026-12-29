@@ -194,10 +194,19 @@ Very good report, and we're trying to follow up with him on that to find out. He
 Oh, really?
 
 [00:17:12] Michael Curta:  
-And Peter, maybe you can refresh my memory here. I can pull up your email quick and look at it, but I believe that they stated that they were military personnel, had the area blocked off, said that they were doing some type of contamination testing. What?
+And Peter, maybe you can refresh my memory here. I can pull up your email quick and look at it, but I believe that they stated that they were military personnel, had the area blocked off, said that they were doing some type of contamination testing.
+
+[00:17:30] Art Bell:  
+What?
 
 [00:17:30] Peter Davenport:  
-Correct. I'd love to know what kind of contamination testing that was. When did the military start doing contamination testing at random in public areas?
+That's exactly correct.
+
+[00:17:31] Michael Curta:  
+In the area.
+
+[00:17:32] Peter Davenport:  
+I'd love to know what kind of contamination testing that was. When did the military start doing contamination testing at random in public areas?
 
 [00:17:42] Art Bell:  
 Oh man!

@@ -1982,22 +1982,28 @@ Right. That means you're no longer unemployed. Congratulations.
 Yeah. So you're no longer on the unemployed list, which is crazy.
 
 [02:00:31] Benjamin Baruch:  
-How about consumer price inflation? Have any of our listeners seen prices going up lately? For
+How about consumer price inflation? Have any of our listeners seen prices going up lately? For- how about everything?
 
-[02:00:36] Art Bell:  
-How about everything? Gasoline.
+[02:00:37] Art Bell:  
+How about gasoline?
 
 [02:00:39] Benjamin Baruch:  
 Yeah.
 
 [02:00:39] Art Bell:  
-Gee, gasoline's only worth. Yeah, prices are going up. Yes.
+And everything.
+
+[02:00:39] Benjamin Baruch:  
+Gee, gasoline's only worth-
+
+[02:00:40] Art Bell:  
+Yeah, prices are going up. Yes.
 
 [02:00:42] Benjamin Baruch:  
-Prices are going up.
+Prices are going up, but we have no inflation.
 
 [02:00:43] Art Bell:  
-We have noticed inflation. Yes, we have noticed.
+We have noticed. Yes, we have noticed.
 
 [02:00:46] Benjamin Baruch:  
 Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious. They've got to go back and work on the memo.
@@ -2767,7 +2773,10 @@ Okay. On the international line, you're on the air with Benjamin Baruch. Hello. 
 Hello. Art, I was wondering. I wanted to ask Benjamin, how does he know that God is speaking to him? Does he hear it or does he?
 
 [02:41:52] Art Bell:  
-You mean aloud? He. The answer was he hears it aloud. Correct, Benjamin.
+You mean aloud? He- the answer was he hears it aloud. Correct, Benjamin?
+
+[02:41:55] Caller 20:  
+He hears it aloud?
 
 [02:41:56] Benjamin Baruch:  
 That's correct. Yes.
@@ -2806,13 +2815,19 @@ Okay. You wrote a book called The Day of the Lord Is at Hand.
 That's right.
 
 [02:42:48] Art Bell:  
-Is this book in the mainstream? I don't know usual places.
+Is this- is this book in the mainstream, I don't know, usual places?
 
 [02:42:56] Benjamin Baruch:  
-No, no, no.
+No.
+
+[02:42:56] Art Bell:  
+No.
+
+[02:42:57] Benjamin Baruch:  
+No.
 
 [02:42:57] Art Bell:  
-So this is a self-published deal.
+No. So this is a self-published deal.
 
 [02:43:00] Benjamin Baruch:  
 Actually, it was published by a very wealthy businessman. I wrote it as a manuscript, thinking I would merely give it to my friends and family. A very wealthy friend took the manuscript on vacation to Hawaii. His wife began reading it at nine o'clock.

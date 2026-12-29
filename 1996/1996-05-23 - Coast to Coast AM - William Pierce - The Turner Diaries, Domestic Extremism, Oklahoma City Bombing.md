@@ -20,16 +20,16 @@ Oh no, I would not have been out in the street demonstrating on behalf of the en
 Doctor, which one do you believe, even with today's perspective, would be true that they should, or that we should have gone all the way. Which which do you think?
 
 [00:05:17] William Pierce:  
-You know, if it had been my choice to make, I would have stayed out from the beginning. But once in, once committed, once having made a major sacrifice, my inclination would have been to go ahead and finish the thing.
+You know, if it had been my choice to make, I would have stayed out from the beginning. But once in, once committed, once having made a major sacrifice, my inclination would have been to go ahead and finish the thing quick.
 
-[00:05:29] Art Bell:  
-Quick atomic weapons,
+[00:05:30] Art Bell:  
+Atomic weapons?
 
 [00:05:32] William Pierce:  
 If necessary.
 
-[00:05:36] Art Bell:  
-Actually, I agree with you on all of that. I really do. I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner Diaries.
+[00:05:33] Art Bell:  
+Mm-hmm. Um, actually, I agree with you on all of that. I really do. I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner Diaries.
 
 [00:06:12] William Pierce:  
 Well, let me continue.
@@ -107,13 +107,13 @@ How do you suppose the American Native perceived our arrival?
 Well, I guess that different tribes perceived this in different ways, but the that certainly many of them must have looked upon us as invaders, as a threat to their way of life.
 
 [00:16:03] Art Bell:  
-As we were indeed.
+Mm-hmm. As we were indeed.
 
 [00:16:04] William Pierce:  
 As we were indeed.
 
 [00:16:05] Art Bell:  
-Do, do we carry any genetic guilt for that, Doctor?
+Mm-hmm. Uh, do, do we carry any genetic guilt for that, Doctor?
 
 [00:16:10] William Pierce:  
 Oh, I don't believe that we do. You know, the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the land.
@@ -629,16 +629,22 @@ Well, there were people who were hung for having betrayed their race. I remember
 Doctor, what would you say to a happily married interracial couple?
 
 [01:03:41] William Pierce:  
-Well, you know, I don't know that I have anything to such a couple myself. I don't believe that miscegenation is healthy for a society. I know that it is increasing among us today. I know that we have people who advocate that as a solution to the racial conflict.
+Well, you know, I don't know that I have anything to say to such a couple myself. I don't believe that miscegenation is healthy for a society. I know that it is increasing among us today. I know that we have people who advocate that as a solution to the racial conflict.
 
 [01:04:06] Art Bell:  
 Are you certain that it is not?
 
 [01:04:09] William Pierce:  
-Excuse me. Are you? Am I certain that it's not a solution?
+Excuse me?
 
-[01:04:12] Art Bell:  
-Yes.
+[01:04:09] Art Bell:  
+Are you cer-
+
+[01:04:10] William Pierce:  
+Am I certain that it's not a solution?
+
+[01:04:11] Art Bell:  
+Yes. Yes, mm-hmm.
 
 [01:04:12] William Pierce:  
 Well, I don't believe it is. I mean, I've seen miscegenation increasing over the last three decades, and I've also seen the racial conflict increasing over the last three decades.

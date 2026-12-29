@@ -34,8 +34,8 @@ What else?
 [00:04:40] Nicholas J. Begich:  
 Affect climate and weather. In terms of being able to manipulate it or move it, and the idea that it could affect human beings, biological systems, and in a negative way was pointed out as well. And the idea, and I don't know whether I did mention this, the idea of over the horizon radar capability and a number of things that went along with that, and those were the things that just showed up in that really short article. But they were all very startling kinds of activities, and it was really characterizing and describing to me something, in it, you know, in the back of my mind, having read a lot over the course of years and read some references to Nikola Tesla's work, that was my intuition. And what the intuition proved out with the library stop and pulling the documents was, in fact, much of this technology. At least the creative stimulus for this technology was indeed based on earlier ideas of Nikola Tesla, who was a quite brilliant turn of the century inventor.
 
-[00:05:42] Art Bell:  
-Were these all? Well, obviously, then at that point you went to investigate yourself. I mean, these are not trivial goals. And is this a private? Let's start out this way: is it a private venture or a government venture?
+[00:05:40] Art Bell:  
+Huh. Were these all- Well, obviously, then at that point you went to investigate yourself. I mean, these are not trivial goals. And is this a private? Let's start out this way: is it a private venture or a government venture?
 
 [00:06:00] Nicholas J. Begich:  
 It's a government project. It's run by the Air Force and Navy in cooperation with a number of academic institutions and large private corporations. The private corporations actually develop the science. The military develops the applications, and the academic community provides a core of scientists and researchers who also have, of course, other interest in the project as well. That I'm sure their research involves non-military uses as well as the military applications.
@@ -264,10 +264,10 @@ That's correct. That's the way it's described. This is by one of the top atmosph
 All right. We also have, in fact, I use every day. I take weather photographs. NOAA satellites, which orbit just a couple hundred, three hundred miles, whatever it is, above the Earth, and they are called polar orbiters. Now, clearly, they would be in the range. You said the ionosphere goes 30 miles to hundreds of miles up, so they could blow a hole ahead of one of these satellites. And when the satellite hit this denser atmosphere that had been pushed up, it would create drag and bring that sucker down, wouldn't it?
 
 [00:39:21] Nicholas J. Begich:  
-That's correct.
+That's correct. That is absolutely correct.
 
 [00:39:24] Art Bell:  
-That is absolutely. Wow.
+Wow.
 
 [00:39:25] Nicholas J. Begich:  
 And you know, from and the thing about it is, when if they're right and it does fill in relatively quickly,
@@ -430,11 +430,11 @@ Is anybody speaking up and cautioning against this project? I know certainly you
 [00:57:21] Nicholas J. Begich:  
 You know, that's it's interesting, as they used to grant interviews, at least short ones that they could feel were fairly contained, and they even quit doing that this summer. They denied an interview to Spiegel TV, one of the largest TV in Germany. They denied an interview to the Learning Channel's Ultra Science program to do an interview.
 
-[00:57:41] Art Bell:  
-Really.
+[00:57:40] Art Bell:  
+Really. Really.
 
 [00:57:42] Nicholas J. Begich:  
-Really. And so that's quite uncharacteristic. It's a big shift. It tells us that the questions that they're being asked are becoming more and more sophisticated. One of the things that happened early on, about a year ago, we got the interest of Alaskan legislators, and we had a public hearing, a legislative hearing on HAARP.
+And so that's quite uncharacteristic. It's a big shift. It tells us that the questions that they're being asked are becoming more and more sophisticated. One of the things that happened early on, about a year ago, we got the interest of Alaskan legislators, and we had a public hearing, a legislative hearing on HAARP.
 
 [00:57:58] Art Bell:  
 Right.
@@ -1182,10 +1182,10 @@ Remo Williams.
 Huh. All right, well I'll certainly check my catalog and see if I can get a copy of it. No kidding.
 
 [02:03:08] Nicholas J. Begich:  
-That's interesting.
+That's interesting. That is interesting.
 
-[02:03:09] Art Bell:  
-That is interesting. I wonder how long has HAARP actually been in the concept? From when was it conceived?
+[02:03:10] Art Bell:  
+I wonder how long has HAARP actually been in the concept? From when was it conceived?
 
 [02:03:17] Nicholas J. Begich:  
 Mid-'80s, actually. It was conceived in the mid-'80s by Bernard Eastlund, who then took it to. Actually, he was retained by ARCO, which is a large oil and gas company, and then they asked him to find a market. He developed it mid-'80s and began the meetings with the military. In fact, we have a whole list of military people he spoke with through the '80s into the early '90s.

@@ -798,11 +798,17 @@ Well, in other words, she was complaining about the card and she was saying, loo
 [00:58:07] Caller 9:  
 Okay, well, instead of not paying your taxes, right? If people like thinking about doing that, right? How about like fighting the waste? Now I feel a lot better now because just like today, okay. I was well. It happened Friday, but today I took care of the problem. I think I did anyway. I tried to help this woman. Okay, she said she had no food, and she she but she was trying to sell me food stamps.
 
-[00:58:35] Art Bell:  
+[00:58:36] Art Bell:  
 Right.
 
 [00:58:36] Caller 9:  
-Right. $160 worth of food stamps for $25.
+Okay?
+
+[00:58:36] Art Bell:  
+Right.
+
+[00:58:37] Caller 9:  
+$160 worth of food stamps for $25. Okay?
 
 [00:58:40] Art Bell:  
 I see.

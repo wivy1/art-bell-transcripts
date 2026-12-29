@@ -1366,7 +1366,13 @@ By all means.
 All right, here it comes. The Pauli exclusion principle claims no two electrons in an atom may possess the same four quantum numbers. Since these numbers determine the behavior of electrons in an atom, the principle is used to establish the number of arrangements of electrons in the atomic structure. Good God! Are the event horizons going to be connected to said atomic structure? Since scalar propulsion technology can fold or flip magnetic fields inside out, unfolding a space-time structure.
 
 [01:41:54] Charles Ostman:  
-Well, I'm going to say that this is not the area of physics I could claim to be a specialist. Now we're crossing these so-called hyperdimensional domains, and we're talking about. Now I have friends that do this kind of. This is their theoreticians, and this is their cup of tea, and they'll talk about things like right now us creatures, us here in the domain that we're familiar with, we are equipped, cognitively and sort of interstitial fabric of awareness, we can see three spatial and one temporal dimension. That's what we know about. That's what we're designed to interact with. Right. Doesn't mean there aren't others out there, and in fact, right here at UC Berkeley, every year a bunch of physicists get together. They're the kind of folks that probably would answer this question, and they say, "Well, have we resolved special relativity yet? No, we're getting closer though. We're throwing a dimension at it, so right now they're up to twenty-three or twenty-four spatial dimensions and some number of temporal ones. I don't
+Well, I'm going to say that this is not the area of physics I could claim to be a specialist. Now we're crossing these so-called hyperdimensional domains, and we're talking about. Now I have friends that do this kind of. This is their theoreticians, and this is their cup of tea, and they'll talk about things like right now us creatures, us here in the domain that we're familiar with, we are equipped, cognitively and sort of interstitial fabric of awareness, we can see three spatial and one temporal dimension. That's what we know about. That's what we're designed to interact with.
+
+[01:42:26] Art Bell:  
+Right.
+
+[01:42:27] Charles Ostman:  
+Doesn't mean there aren't others out there, and in fact, right here at UC Berkeley, every year a bunch of physicists get together. They're the kind of folks that probably would answer this question, and they say, "Well, have we resolved special relativity yet? No, we're getting closer though. We're throwing a dimension at it, so right now they're up to twenty-three or twenty-four spatial dimensions and some number of temporal ones. I don't
 
 [01:42:44] Art Bell:  
 Really
@@ -1909,7 +1915,13 @@ Right now, the politicians, you can imagine, have the control.
 They think they do.
 
 [02:05:10] Art Bell:  
-They think they do. All right. So if there is an argument there, that's right. If you begin doing what you're talking about. You would threaten their domain. You would threaten their control. You would threaten their power. You would just be a flat-out threat. Period. Oh
+They think they do. All right. So if you be-
+
+[02:05:12] Charles Ostman:  
+There's an argument there.
+
+[02:05:13] Art Bell:  
+That's right. If you begin doing what you're talking about. You would threaten their domain. You would threaten their control. You would threaten their power. You would just be a flat-out threat. Period. Oh
 
 [02:05:26] Charles Ostman:  
 Well, even now, I mean, everything from the Clipper chip to all kinds of nonsense was being. Well, I can expose you one project which is not classified, but it was from a foreign client, and I can't tell you the country. I'm sorry, but they came to me and said, "Well, Charles, we know you know a lot about. Oh, and by the way, you talked earlier about what was that guy's name, Kramer? The guy within the fractal compression
@@ -3214,7 +3226,19 @@ Precisely. Okay, so then, so then, no, you haven't taken a stand then.
 Well, I do have certain what I would call ethical or moral criteria that I think should be rules that everyone would want to abide by. But to the extent that a lot of folks, I mean, for instance, a lot of the folks that I work with or you know run into at various symposiums, like don't know that I write for magazines like Mondo and so forth. And if they did, they'd be horrified. So I really have to kind of play this rather careful, yeah, delicate game where I don't want to lie to anybody. I never want to misrepresent anything, but I might be careful about how I reveal what I'm doing, just because it's the only way I can get access to the world that they are embedded in.
 
 [03:15:25] Caller 27 (Jamie):  
-I understand. I am in the somewhat in the same realm where I deal in construction and law and technology, and very comfortable. I feel I understand the protocol that you're talking about. But as I get older, I'm now 41. I realize that the technology I don't have to worry about because I can. If you sneeze today, the technology passes you by. But it doesn't take more than you know a few weeks to catch up on every week lost. It's pretty simple that way if anybody's willing to study enough. Right. So I don't worry about that. But I know one thing that the moral, ethical, spiritual questions sit there silently, and they will wait there until I'm done with my folly to address the real issue.
+I understand. I am in the somewhat in the same realm where I deal in construction and law and technology, and very comfortable. I feel I understand the protocol that you're talking about. But as I get older, I'm now 41. I realize that the technology I don't have to worry about because I can. If you sneeze today, the technology passes you by. But it doesn't take more than you know a few weeks to catch up on every week lost. It's pretty simple that way if anybody's willing to study enough.
+
+[03:15:51] Charles Ostman:  
+Right.
+
+[03:15:52] Caller 27 (Jamie):  
+So I don't worry about that. But I know one thing that the moral, ethical, spiritual questions sit there silently, and they will wait
+
+[03:15:59] Art Bell:  
+Yes.
+
+[03:15:59] Caller 27 (Jamie):  
+there until I'm done with my folly to address the real issue.
 
 [03:16:04] Charles Ostman:  
 And this is perhaps part of the test that we're about to be tried by, I. E. And if you want to go into the religion, you know, one thing I will say about the prophecy and all this thing, I'm not a religious person by nature per se. I mean, I have my own personal internal spiritual belief system.

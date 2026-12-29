@@ -2374,7 +2374,7 @@ Hold on, sir. I've got to take a break. Hold on. All right.
 Okay.
 
 [02:08:10] Art Bell:  
-Stay. Oh, good. Stay right there. We definitely have to get back to this. From the high desert, in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
+Can you stay? Oh, good. Stay right there. We definitely have to get back to this. From the high desert, in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
 
 [02:10:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2620,7 +2620,13 @@ Yes,
 And he is saying that all the companies should go into each country. Ours should come back to our country, and then we only trade in what we have in our country. Own like if it's copper or metal or whatever, that's the kind of trade you do. But I remember buying a can of beans from France, and I thought that was pretty expensive to take a can of green beans and ship it clear over here to buy it at the store.
 
 [02:21:45] Art Bell:  
-I would be wary of French beans anyway. All right, all right, thanks. Right and yep, take care. And so jobs then. Well, that's true. I mean, if there were jobs everywhere, there'd be people eating, and there wouldn't be a problem, would there? But I'm not sure that yanking all American jobs back from overseas would exactly accomplish that for any other than right here in our borders. Would do a lot for that. Wildcard line, you're on the air. Hello.
+I would be wary of French beans anyway. All right, all right, thanks. Right and
+
+[02:21:52] Caller 34:  
+Welcome.
+
+[02:21:53] Art Bell:  
+Yep, take care. And so jobs then. Well, that's true. I mean, if there were jobs everywhere, there'd be people eating, and there wouldn't be a problem, would there? But I'm not sure that yanking all American jobs back from overseas would exactly accomplish that for any other than right here in our borders. Would do a lot for that. Wildcard line, you're on the air. Hello.
 
 [02:22:19] Caller 35:  
 Hello, Art.

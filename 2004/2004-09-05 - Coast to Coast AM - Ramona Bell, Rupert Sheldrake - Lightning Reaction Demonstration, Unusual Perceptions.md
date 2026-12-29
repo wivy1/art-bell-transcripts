@@ -922,7 +922,7 @@ Yes, but memory is a thing of the past, and granted, that's a different kind of 
 I agree. It's really hard to conceive of how this can happen. But I think that the discovery that it's to do with a connection with our own mind in the future narrows down the field of inquiry a bit. It's not like we're getting a kind of readout from the external world. We're getting a readout from our own minds in the future. So the connection is with our own mind in the future, just as we have a connection with our own mind in the past through memory. Of course, it's different from memory, and it poses far more theoretical problems.
 
 [01:39:35] Art Bell:  
-Now, how much difference do you notice in the testing you do, Professor, between individuals? In other words, do you stumble into the occasional absolute psi genius? I mean, somebody who will score far, far beyond others in precognitive skills and so forth.
+Now, how much difference do you notice in the testing you do, Professor, between individuals? In other words, do you stumble into the occasional absolute P-S-I genius? I mean, somebody who will score far, far beyond others in precognitive skills and so forth.
 
 [01:39:58] Rupert Sheldrake:  
 Yes, yes, there's certainly quite a big difference. I've been doing a lot of work recently on telephone telepathy and email telepathy. That's the phenomenon whereby somebody, you think of someone and then they call.

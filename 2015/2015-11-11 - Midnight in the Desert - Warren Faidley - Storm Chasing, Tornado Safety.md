@@ -785,7 +785,7 @@ It must have been.
 Thank you.
 
 [01:42:11] Caller 6:  
-But beautiful. I'll take care.
+But beautiful. I'll take- take care. Bye.
 
 [01:42:13] Art Bell:  
 All right, take care. Thank you very much for the call. To Joe in- well, I don't know where you are, Joe.
@@ -875,7 +875,7 @@ I don't know. This is, and that's all I remember. You know, I don't ever remembe
 Okay, see, that's the part of the story that doesn't ring true to me. If some hooded figure appeared when I was a kid at the foot of my bed, the very last thing in the world that I would do is follow it into the closet because everybody knows that's where you get eaten.
 
 [01:45:41] Caller 7 (Joe):  
-But here's the thing: I.
+But here's the thing. I'd never told this-
 
 [01:45:44] Art Bell:  
 So what kind of crazy kid were you?
@@ -887,7 +887,13 @@ I don't know, but I'd never told this story to anybody.
 Don't.
 
 [01:45:51] Caller 7 (Joe):  
-And then, but here's the kicker: when the internet started taking off, you know, like early internet, I'm talking like pre-
+And then, but here's- here's the kicker.
+
+[01:45:54] Art Bell:  
+Yeah.
+
+[01:45:54] Caller 7 (Joe):  
+When the internet started taking off, you know, like early internet, I'm talking like pre-
 
 [01:45:58] Art Bell:  
 I remember early internet. I'm not old.
@@ -1055,10 +1061,7 @@ Yes, sir, I sure did.
 Boy, did I ever get it! Listen to this. Order in the studio.
 
 [01:54:54] Caller 10 (Tim):  
-That is great. Oh my gosh.
-
-[01:54:56] Art Bell:  
-That's awesome.
+That is great. Oh my gosh. That's awesome.
 
 [01:54:57] Art Bell:  
 Got it right here.

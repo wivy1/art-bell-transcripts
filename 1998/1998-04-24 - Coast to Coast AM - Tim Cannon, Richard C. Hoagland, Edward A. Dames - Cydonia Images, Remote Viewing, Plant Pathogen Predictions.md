@@ -595,17 +595,20 @@ There was an- everybody should know an X-class event on the sun is really seriou
 [01:01:39] Edward A. Dames:  
 Well, if we're cut off tonight and you lose one of your comsats, your communication satellites, I did not do it. It's not my fault.
 
-[01:01:47] Art Bell:  
-So, but your conspiracy theorists,
-
-[01:01:49] Edward A. Dames:  
-Well, of course, the I have a rich, rich field. Actually, the maximum geomagnetic effects, the energetic particles,
+[01:01:47] Edward A. Dames:  
+So, but your conspiracy theorists will, of course, be- have a rich, rich field. Actually, the maximum geomagnetic effects, the energetic particles,
 
 [01:01:59] Art Bell:  
 Right?
 
 [01:02:00] Edward A. Dames:  
-Some protons will hit right about now. So while you're on the air, while we're on the air here, so it figures.
+Some protons will hit right about now. So while you're on the air, while we're on the air here, so-
+
+[01:02:05] Art Bell:  
+It figures.
+
+[01:02:06] Edward A. Dames:  
+Mm-hmm.
 
 [01:02:06] Art Bell:  
 So, in other words, you think? Are you saying this could be the precursor event itself?
@@ -1148,7 +1151,13 @@ This is already as far as I want to go.
 All right. All right. All right. All right. We'll let people chew that one over.
 
 [01:47:50] Edward A. Dames:  
-I will say one more thing, however. They do they these particular embryonic forms appear to be connected in some way with the earlier Martian race, and that's all I know. That I want to say.
+I will say one more thing, however.
+
+[01:47:51] Art Bell:  
+Just- sure.
+
+[01:47:52] Edward A. Dames:  
+They do- they- these particular, these particular embryonic forms appear to be connected in some way with the earlier Martian race, and that's all I know. That I want to say.
 
 [01:48:10] Art Bell:  
 Is there- I can't resist. This earlier Martian race of humanoid type creatures?
@@ -1382,16 +1391,22 @@ Right,
 There's some very, very there's some very interesting, enigmatic features about the edges of this structure that optical analysts cannot explain, and that explains it. That's the reason why it's created by this sphere that's moving like well, very, very rapidly create the illusion of a disc and a saucer for the people there. But in fact, it's this very same tool, this very unique tool, that another race uses for a very for a variety of functions here on Earth. One of which is to create crop circles.
 
 [02:07:49] Art Bell:  
-Uh huh. You once, I think, referred to crop circles as markers. Yeah, some kind of markers.
+Uh huh. You once, I think, referred to crop circles as markers.
+
+[02:07:54] Edward A. Dames:  
+Yeah.
+
+[02:07:54] Art Bell:  
+Some- some kind of markers.
 
 [02:07:55] Edward A. Dames:  
-Yeah, they're temporal markers. They leave on another program. I referred to them as a temporal marker. They are purposely made imperishable media to mark that specific day for vehicles that travel in time.
+Yeah, they're temporal markers. They leave- On another program, I referred to them as a temporal marker. They are purposely made imperishable media to mark that specific day for vehicles that travel in time.
 
 [02:08:14] Art Bell:  
-Mm
+Mm-hmm. Poof!
 
-[02:08:15] Edward A. Dames:  
-Other words, if you're traveling in time and you're looking for a specific day, and in the central register, let's say that you want to return to January 6, 1998, right? And on that particular day, in another mission, you laid a crop circle down, or you had your tool, this little tool, programmed to make a specific crop circle that appeared a specific way in a register that you have on board your craft, or on board or somewhere else, and you want to return to this specific day and navigate back to that day and make sure that you're in the same point in time again, locally in a local area in time space. Well, one can be assured of doing that if you come back and see a nice fresh crop circle because it was these crop circles degrade very rapidly. They're purposely placed in perishable media like grain and wheat. And so when you see a fresh one and that matches the register that you have for that particular day in that particular place, then you know you're back at that area on January 6th, 1998, locally.
+[02:08:16] Edward A. Dames:  
+So in other words, if you're traveling in time and you're looking for a specific day, and in the central register, let's say that you want to return to January 6, 1998, right? And on that particular day, in another mission, you laid a crop circle down, or you had your tool, this little tool, programmed to make a specific crop circle that appeared a specific way in a register that you have on board your craft, or on board or somewhere else, and you want to return to this specific day and navigate back to that day and make sure that you're in the same point in time again, locally in a local area in time space. Well, one can be assured of doing that if you come back and see a nice fresh crop circle because it was these crop circles degrade very rapidly. They're purposely placed in perishable media like grain and wheat. And so when you see a fresh one and that matches the register that you have for that particular day in that particular place, then you know you're back at that area on January 6th, 1998, locally.
 
 [02:09:23] Art Bell:  
 That's amazing. That's just amazing. And that really is what crop circles are. How much confidence do you have in that?

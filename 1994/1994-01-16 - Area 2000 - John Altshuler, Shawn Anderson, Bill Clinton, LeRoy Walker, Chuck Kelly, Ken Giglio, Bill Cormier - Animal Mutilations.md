@@ -450,7 +450,7 @@ Well, I know this. The Bigelow Foundation, in an effort to get cooperation from 
 Bigelow Foundation is clearly highly supportive of the investigation, and I think it's the only research-oriented organization that is willing to support and help establish beyond a shadow of a doubt the unusual nature of these killings. I mean, the Bigelow Foundation has been very supportive and really, I think, instrumental to try and come to some rational and good conclusions. Nobody else seems to be willing to do it, and that's very encouraging to those of us that are somewhat involved with the Bigelow Foundation and Mr. Bigelow himself.
 
 [00:48:42] Art Bell:  
-Yes, yes, very great team, good work. area. do you have any more associated with this that was in appearances that that you're able to right away and head toward the scene?
+Yes, yes, very great deal of good work in this area. Do you have any more associated with this that was in appearances that that you're able to right away and head toward the scene?
 
 [00:48:59] John Altshuler:  
 I haven't done very much of that, but I think that may change in the future. At the present time, I've made several trips, not a great many. One of the biggest problems that faces me is the fact that I'm informed about these deaths days and in some cases weeks after the animals have been found.

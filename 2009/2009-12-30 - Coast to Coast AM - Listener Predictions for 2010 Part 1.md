@@ -31,7 +31,7 @@ Good to talk to you, Mister Bell. I'm calling from Salem, Oregon.
 Salem, Oregon.
 
 [00:17:06] Caller 1 (Tom):  
-My name's Tom. Yep.
+Yeah, my name's Tom. Yep.
 
 [00:17:07] Art Bell:  
 Tom.
@@ -238,13 +238,19 @@ You bet. Number 5 is what it'll be.
 Okay.
 
 [00:29:12] Art Bell:  
-Where are you? I need to ask.
+Where are you? I need to ask because I don't-
 
 [00:29:14] Caller 5:  
 North Carolina.
 
 [00:29:15] Art Bell:  
-Okay, oh, North Carolina. Okay, my birth state.
+Okay, oh, North Carolina.
+
+[00:29:16] Caller 5:  
+Yes.
+
+[00:29:16] Art Bell:  
+Okay, my birth state. Mm-hmm.
 
 [00:29:17] Caller 5:  
 And I was thinking, NSPD will be initiated.
@@ -391,7 +397,13 @@ Hey, you never heard of it?
 Oh, of course I have. Sure.
 
 [00:35:01] Caller 8:  
-Oh, great, great. It's up in Canada. Anyways, my prediction for this year is we're going to have one of the coldest winters on record.
+Oh, great, great. It's up in Canada.
+
+[00:35:04] Art Bell:  
+Mm-hmm.
+
+[00:35:05] Caller 8:  
+Anyways, my prediction for this year is we're going to have one of the coldest winters on record.
 
 [00:35:11] Art Bell:  
 Really?
@@ -981,7 +993,13 @@ I have a prediction for 2010.
 Of course.
 
 [01:08:31] Caller 19 (Joe):  
-I always have crazy dreams. I'm not no expert at dreams. I've always been a prolific dreamer. And anytime I go to bed at night with a question, I always get answered. I was just listening to a past Coast to Coast. I can't remember who the guest was, but they were talking about a ghost and how a lot of times ghosts don't realize it when they're dead. And I went to bed that night wondering how can you not realize you're dead? And I got my answer. I ain't going to get into the details of how that dream happened, but I just know now. But last night when I went to bed, I said I want a prediction for 2010, and I got my dream, and it scared me. And I hope I get a bonk on this next year. But- and I hate to-
+I always have crazy dreams. I'm not no expert at dreams. I've always been a prolific dreamer. And anytime I go to bed at night with a question, I always get answered. I was just listening to a past Coast to Coast. I can't remember who the guest was, but they were talking about a ghost and how a lot of times ghosts don't realize it when they're dead. And I went to bed that night wondering how can you not realize you're dead? And I got my answer. I ain't going to get into the details of how that dream happened, but I just know now. But last night when I went to bed, I said I want a prediction for 2010, and I got my dream, and it scared me. And I hope I get a bonk on this next year.
+
+[01:09:11] Art Bell:  
+Mm-hmm.
+
+[01:09:12] Caller 19 (Joe):  
+But- and I hate to sound-
 
 [01:09:12] Art Bell:  
 What should I write down?
@@ -1348,10 +1366,22 @@ Okay.
 But I have a prediction that. Well, it's kind of interesting. It's the going to be the rediscovery of the Hollow Earth North Polar Entrance by September of next year.
 
 [01:28:36] Art Bell:  
-Okay, rediscovery of hollow Earth entrance. Wow!
+Okay, rediscovery of hollow Earth entrance.
+
+[01:28:41] Caller 27:  
+Entrance.
+
+[01:28:43] Art Bell:  
+Wow!
 
 [01:28:43] Caller 27:  
-North Polar Hole, the one that Admiral Byrd flew into in 1947.
+North Polar Hole, the one that Admiral Byrd
+
+[01:28:48] Art Bell:  
+Right.
+
+[01:28:48] Caller 27:  
+flew into in 1947.
 
 [01:28:51] Art Bell:  
 Do you think - you really think the world is hollow?
@@ -1651,10 +1681,10 @@ I'm 26 years old right now.
 That's a statement.
 
 [01:44:22] Caller 33 (Leonard Osborne):  
-Yeah, I do. Okay, I'm 26 years old right now. I had an experience when I was seven years old while my sister had a paper route.
+Yeah, I do. Okay, I'm 26 years old right now. I had an experience when I was seven years old while my sister had a paper route, okay?
 
-[01:44:30] Art Bell:  
-Okay. Yeah.
+[01:44:31] Art Bell:  
+Yeah.
 
 [01:44:31] Caller 33 (Leonard Osborne):  
 And I never questioned it until last year. I'm not lying. I've heard a lot of stuff on the show.

@@ -54,7 +54,13 @@ Laughing?
 Yeah, I was laughing at it hysterically, and then my mom came in and started resuscitating me.
 
 [00:23:46] Art Bell:  
-Wait, wait, wait, wait, wait. Yeah. What did you find humorous about the situation?
+Wait, wait, wait, wait, wait.
+
+[00:23:48] Caller 1 (Chris):  
+Yeah.
+
+[00:23:48] Art Bell:  
+What did you find humorous about the situation?
 
 [00:23:51] Caller 1 (Chris):  
 I got to tell you, it was almost as though I couldn't figure that out why I was pointing at my body, laughing at, however, the feeling was no feeling of fear or anxiety, or it was a wonderful feeling. I must admit to you. And then, you know how you know what you look like, but you're really not looking at yourself right now? I was looking at myself, watching myself, laughing at the body on the ground.

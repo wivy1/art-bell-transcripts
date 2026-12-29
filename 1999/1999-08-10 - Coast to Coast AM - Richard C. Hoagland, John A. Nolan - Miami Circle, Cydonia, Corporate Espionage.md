@@ -1006,8 +1006,8 @@ That's true.
 [01:08:28] Art Bell:  
 That is,
 
-[01:08:30] John A. Nolan:  
-We've become a much less stable world. The conditions of bipolarity, when it used to be the United States against the Soviet Union, and all the rest of them fell in pretty handily on one side of the equation or the other, and there was a clear set of leaders. Now, in these conditions of multipolarity, with many different sources of potential panic and terrorism and black rain, that you're going to have to look all more closely at who your adversaries are, and unfortunately, the current administration doesn't seem to think that that's a plausible way of looking at the world. It's a lot easier to hug all the trees and to hug all of the people around those trees and call them all your friends.
+[01:08:29] John A. Nolan:  
+And we've become a much less stable world. The conditions of bipolarity, when it used to be the United States against the Soviet Union, and all the rest of them fell in pretty handily on one side of the equation or the other, and there was a clear set of leaders. Now, in these conditions of multipolarity, with many different sources of potential panic and terrorism and black rain, that you're going to have to look all more closely at who your adversaries are, and unfortunately, the current administration doesn't seem to think that that's a plausible way of looking at the world. It's a lot easier to hug all the trees and to hug all of the people around those trees and call them all your friends.
 
 [01:09:19] Art Bell:  
 Well, Jimmy Carter, yeah, Jimmy Carter pretty well dismantled effectively a lot of our intelligence operations and really slashed and burned his way through them. Then they were sort of revived during the Reagan administration,
@@ -1919,7 +1919,7 @@ And disuse. My understanding is that now they've got almost 2,000 people working
 Great.
 
 [02:33:33] John A. Nolan:  
-I've just been told that I have no firm assurance of that, but it is sufficient enough for me to understand that I'm not going to discuss things over the phone that I ought not.
+Now, I've just been told that. I have no firm assurance of that, but it is sufficient enough for me to understand that I'm not going to discuss things over the phone that I ought not.
 
 [02:33:44] Art Bell:  
 In other words, you should always assume

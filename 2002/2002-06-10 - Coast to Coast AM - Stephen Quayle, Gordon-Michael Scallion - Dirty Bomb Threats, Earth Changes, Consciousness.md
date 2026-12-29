@@ -464,16 +464,22 @@ Yes.
 Well, there's a story that broke on multiple news services. Freedom News dot com, and it's also
 
 [00:34:40] Art Bell:  
-Okay. What rather than specify that, let's just tell them where they can find that story. What is it?
-
-[00:34:46] Stephen Quayle:  
-`americanfreedomnews.com`.
-
-[00:34:47] Art Bell:  
-Yeah. Okay.
+Okay. What rather than specify that, let's just tell them where they can find that story. What is it, `americanfreedomnews.com`?
 
 [00:34:47] Stephen Quayle:  
-And it's also on my website. They can just go to my website.
+Yeah.
+
+[00:34:47] Art Bell:  
+Okay, all right.
+
+[00:34:47] Stephen Quayle:  
+And it's also on my website.
+
+[00:34:48] Art Bell:  
+We'll leave it there.
+
+[00:34:49] Stephen Quayle:  
+They can just go to my website. It's on there.
 
 [00:34:50] Art Bell:  
 All right, that's fine.
@@ -482,7 +488,19 @@ All right, that's fine.
 Yeah, and what I'm trying to say, though, Art, is the thing is, is that if the very court that oversees the intelligence requests for wiretaps is basically,
 
 [00:35:04] Art Bell:  
-You don't have to go any further. Yeah, it's obvious. So let them go to the website and read about that. Now, so you're suggesting to the average person listening tonight that if they're in a likely target city, right? They take what specific steps?
+You don't have to go any further.
+
+[00:35:07] Stephen Quayle:  
+Yeah.
+
+[00:35:07] Art Bell:  
+It's obvious. So let them go to the website and read about that.
+
+[00:35:11] Stephen Quayle:  
+Sure.
+
+[00:35:12] Art Bell:  
+Now, so you're suggesting to the average person listening tonight that if they're in a likely target city, right? They take what specific steps?
 
 [00:35:25] Stephen Quayle:  
 Well, first of all, if they're in a target city, you know they basically and they can go to again my website because remember we talked about the last time was on your show. We show the 120 cities that the FBI has pointed out as are the most likely terrorist target cities.
@@ -1193,7 +1211,7 @@ Yeah.
 Did you have any hint of something the magnitude of 9/11 coming?
 
 [02:05:42] Gordon-Michael Scallion:  
-Not the magnitude. I never saw a vision of the plane. I had the visions I reported on were flames and fire, but I never saw a plane. I assumed that what it was a bomb. As I saw the visions, I saw the flames.
+Not the magnitude. I never saw a vision of the plane. I had the visions I reported on were flames and fire, but I never saw a plane. I assumed that what it was was a bomb. As I saw the visions, I saw the flames.
 
 [02:06:02] Art Bell:  
 So did a lot of other people when it happened.
@@ -1235,7 +1253,7 @@ However, I do see it in the Middle East, as it pertains to areas from Iran to Ir
 Certainly, Israel has them. Everybody knows that. Iraq is probably either got them already or about to have them, and who knows about Syria?
 
 [02:12:11] Gordon-Michael Scallion:  
-Well, Arafat, I maybe I don't. Earlier this year, I said in my newsletter that as a political leader, that he was his time was through, but it would take some time before that's replaced. And then I saw him being replaced by a woman, and then later I saw the initials H.A.
+Well, Arafat, I maybe I don't. I think earlier this year, I said in my newsletter that as a political leader, that he was his time was through, but it would take some time before that's replaced. And then I saw him being replaced by a woman, and then later I saw the initials H.A.
 
 [02:12:38] Art Bell:  
 H A.

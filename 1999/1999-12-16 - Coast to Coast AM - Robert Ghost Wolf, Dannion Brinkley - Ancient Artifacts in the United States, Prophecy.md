@@ -890,7 +890,7 @@ I get involved with him because when he Ronnie Mound said a man was in trouble a
 Right.
 
 [00:42:24] Dannion Brinkley:  
-Well, I'm doing a real bad job of that, Art, because I send those photographs off to a Celtic study of ancient language.
+Well, I'm doing a real bad job of that, Art, because, listen, I send those photographs off to a Celtic study of ancient language.
 
 [00:42:35] Art Bell:  
 Yes.
@@ -991,10 +991,16 @@ Yeah, you know when they merge.
 You know, and bottom line here is capstone or not, these ancient civilizations, which may have known how to prevent these cyclical extinctions.
 
 [00:51:45] Dannion Brinkley:  
-Limit them, or to focus them in a certain direction.
+Or could limit them, or to focus them in a certain direction.
 
 [00:51:47] Art Bell:  
-Were not successful. Well, or else they'd still be here.
+Were not successful.
+
+[00:51:50] Dannion Brinkley:  
+Well.
+
+[00:51:50] Art Bell:  
+Or else they'd still be here.
 
 [00:51:53] Dannion Brinkley:  
 Well, people did survive. The story of the epics of Gilgamesh and the Great Flood, and they did care enough to store their data and their information so that one day the events that we would find them again, and that the growth and the cycle would begin again. The Earth is growing, and it's unfolding in its own universe and what it does. I mean, you know, magnetic shifts and 3 billion planets in this, in just the Milky Way, 4.3 billion planets. It's unfolding, ever evolving, and evolution. But the knowledge of this, and that they did this, and that, I have one I can check myself. And all of a sudden, even as it is fearful, it is a natural cycle, and it is a way that proves to us we have a spiritual commitment here, and that this world is unfolded and is not controlled by but our wills and our consciousness to understand. And there are still monuments and things that exist to verify it. That is the most exciting stuff. I mean, it's the most exciting stuff I've ever been around, because here on this earth, it's so much that I wondered about, and I hear people talk about. But I'm, you know, I'm, I don't believe all that stuff. I deal with death, and if it's true, and we take it step by step, we do right, and we report it, and we keep it trusted, and we re-verify it.
@@ -1042,7 +1048,7 @@ Yeah.
 The environmental religion. Okay?
 
 [00:56:33] Art Bell:  
-Then who?
+Then, then, then who?
 
 [00:56:36] Dannion Brinkley:  
 Hold on a second, Art. Can I just say this?
