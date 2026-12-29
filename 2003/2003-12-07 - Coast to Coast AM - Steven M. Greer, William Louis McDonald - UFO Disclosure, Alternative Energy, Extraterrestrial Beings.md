@@ -1667,7 +1667,13 @@ Oh yeah.
 So the place we apparently disagree is where you think that might be an icky thing?
 
 [02:36:02] Caller 6 (Dan):  
-No, no, no. I agree that there's gang members in L.A. I don't agree that the entire world here, the planetary population, is gang members. Because we have negative on the planet doesn't mean we're all bloodsuckers. And if the aliens came down here and looked at our news reports and looked at some of the trouble and gangs and wars that we have on the planet and wrote up their thesis on planet Earth, we wouldn't get a very damn good report card, now would we? Probably not. But we do have people like Mother Teresa, the late Mother Teresa, and very positive, uplifting, spiritual type of people on the planet. And I don't think it's a fair portrayal. We have everything from good, bad to indifferent on the planet. And I think if you go out there in the stars, you're going to find the same thing. I don't think it's fair to portray them all as bloodsuckers that are here to abduct us. That does go on.
+No, no, no, Art. I agree that there's gang members in L.A. I don't agree that the entire world here, the planetary population, is gang members. Because we have negative on the planet doesn't mean we're all bloodsuckers. And if the aliens came down here and looked at our news reports and looked at some of the trouble and gangs and wars that we have on the planet and wrote up their thesis on planet Earth, we wouldn't get a very damn good report card, now would we?
+
+[02:36:26] Art Bell:  
+Probably not.
+
+[02:36:26] Caller 6 (Dan):  
+But we, but we do have people like Mother Teresa, the late Mother Teresa, and very positive, uplifting, spiritual type of people on the planet. And I don't think it's a fair portrayal. We have everything from good, bad to indifferent on the planet. And I think if you go out there in the stars, you're going to find the same thing. I don't think it's fair to portray them all as bloodsuckers that are here to abduct us. That does go on.
 
 [02:36:49] William Louis McDonald:  
 I have to disagree with you on one thing. Mother Teresa was a rare and special, and just thoroughly unusual human being. Statistically, for every type of person who had the kind of heart and the kind of personal sacrifice that Mother Teresa had, you know, there's easily 800,000 people who are predatory or scavenging by their personal nature, one degree or other.

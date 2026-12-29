@@ -487,7 +487,13 @@ Yes. What am I looking at?
 Okay. If you look just beside the circle to the left and at about the ten o'clock position.
 
 [00:56:30] Art Bell:  
-Yes, I see. I see an arrow. Yes.
+Yes, I see an ar-
+
+[00:56:31] Don Ecker:  
+Okay.
+
+[00:56:31] Art Bell:  
+I see an arrow. Yes.
 
 [00:56:32] Don Ecker:  
 There is, and you have to look at it. I realize that if your eye is not trained, it's going to be hard to see at first.
@@ -583,7 +589,13 @@ Yeah.
 Okay.
 
 [00:59:29] Art Bell:  
-I see. Now, now, are you sure? I mean, I do see these things. Now that you bring me straight to it, Don, I sure do see it. But are you sure that we're just not... I mean, you could look at these photographs until you go blind, and eventually you'll begin to see. Even in the most random video noise, you will begin to see things. And now that you point it out, yeah, I see it. But are you sure we're not a victim of looking at lunar photographs too close up for too long?
+I see it.
+
+[00:59:30] Don Ecker:  
+Now.
+
+[00:59:30] Art Bell:  
+Now, are you sure? I mean, I do see these things. Now that you bring me straight to it, Don, I sure do see it. But are you sure that we're just not... I mean, you could look at these photographs until you go blind, and eventually you'll begin to see. Even in the most random video noise, you will begin to see things. And now that you point it out, yeah, I see it. But are you sure we're not a victim of looking at lunar photographs too close up for too long?
 
 [01:00:05] Don Ecker:  
 Well, until I would go to the moon, Art, I would have to leave that possibility open. I personally am 95% positive that what I'm looking at are artificial anomalies.
@@ -918,10 +930,22 @@ You see no flash with that. It's just a puff of gas.
 Right.
 
 [01:26:31] Don Ecker:  
-That will push the shuttle around. But yet, whatever that flash of light was, a split second later, this projectile thing came flashing up through the screen, exactly at the position where this unidentified object had been just a split second before it made the dramatic turn. Now they tried to say on that broadcast that this was simply ice from a wastewater dump. In other words, it was frozen urine that the astronauts were dumping. Now the problem with that was the water dump took place about two or three minutes after this event happened. So you've got a lot of inconsistencies there.
+That will push the shuttle around. But yet, whatever that flash of light was, a split second later, this projectile thing came flashing up through the screen, exactly at the position where this unidentified object had been just a split second before it made the dramatic turn. Now they tried to say on that broadcast that this was simply ice from a wastewater dump. In other words, it was frozen urine that the astronauts were dumping. Now the problem with that was the water dump took place about two or three minutes after this event
+
+[01:27:10] Art Bell:  
+Hmm.
+
+[01:27:10] Don Ecker:  
+happened. So you-
+
+[01:27:12] Art Bell:  
+Well.
+
+[01:27:12] Don Ecker:  
+You've got, you've got a lot of inconsistencies there.
 
 [01:27:16] Art Bell:  
-I know. All right, Jim, hold on, Don. I mean, thank you, Jim. Don Ecker from UFO Magazine. Well, I don't know. What do you all think? We'll have the lines open after a while. Take a look at the lunar photographs. I'm Art Bell. This is Coast to Coast AM.
+I, I know. All right, Jim, ho- hold on. Don, I mean. Thank you, Jim. Don Ecker from UFO Magazine. Well, I don't know. What do you all think? We'll have the lines open after a while. Take a look at the lunar photographs. I'm Art Bell. This is Coast to Coast AM.
 
 [01:32:00] Art Bell:  
 My guest is Don Ecker. We're talking about moon photographs and a lot more. We're also following a mysterious signal on 39, make that 3390. That's 3.390. Here's one of zillions that I'm getting. It's being heard all over. Calibrated receiver with a Wavetek 3000 signal generator, 3.390 megahertz. Longwire antenna, 100, and the X160 receiver. Signal strength in the Bay Area, Santa Clara, is 20 microvolts. Wow! As you know, that's a bunch, and that's kind of typical of what I'm getting. Just slamming in all over the place. Whatever it is, it's interesting. Remember, folks, listen to that signal during the day. It's the only way we're going to get a real reading on where this might be. I heard it during the day here in the high desert, which I should not have. So we'll try and figure out exactly where it's coming from. In a moment, Don Ecker will be right back. We'll continue talking about the moon and, of course, much more.
@@ -960,10 +984,10 @@ While McDaniel was preparing a critique of NASA in reference with the Cydonia qu
 Sure.
 
 [01:35:18] Don Ecker:  
-And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early '60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very, very famous name in anthropology.
+And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early '60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very, very famous name in anthropology. Okay?
 
 [01:35:57] Art Bell:  
-Okay. Yes.
+Yes.
 
 [01:35:58] Don Ecker:  
 And Margaret Mead, among others, pointed several things out that once we go to space, what happens if and when we encounter either the remnants of an extraterrestrial civilization or actual ETs?

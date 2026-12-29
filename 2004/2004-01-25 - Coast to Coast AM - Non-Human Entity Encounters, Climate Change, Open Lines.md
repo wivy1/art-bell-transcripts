@@ -597,7 +597,25 @@ Yes, I do.
 Oh, you do?
 
 [00:55:34] Caller 7 (Luke):  
-Actually, yes. Along with other cataclysms that they know are on the way, but one thing that comes to my mind is the prophecy in Ezekiel, where Russia and different tribes-I could go through the biblical names of all of them-but a lot of those have to do with Central Europe, especially East Germany. So, you should include the Germans in this.
+Actually, yes. Along with other cataclysms that they know are on the way, but one thing that comes to my mind is the prophecy in Ezekiel, where Russia and different tribes-I could go through the biblical names of all of them, but-
+
+[00:55:51] Art Bell:  
+That's all right.
+
+[00:55:53] Caller 7 (Luke):  
+A lot of those have to do with Central Europe,
+
+[00:55:57] Art Bell:  
+Mm-hmm.
+
+[00:55:57] Caller 7 (Luke):  
+Especially East Germany. So-
+
+[00:55:59] Art Bell:  
+Oh, yes.
+
+[00:55:59] Caller 7 (Luke):  
+You should include the Germans in this.
 
 [00:56:01] Art Bell:  
 Oh, absolutely.

@@ -1472,7 +1472,13 @@ By the way, I'm sure it's nothing but just a little of the subject material affe
 My lines, I am positive, are open for all kinds of scrutiny.
 
 [02:09:08] Art Bell:  
-You know, if it's a tap, it's an awfully crude tap. Yeah, you're not supposed to hear tapped phones.
+You know, if it's a tap, it's an awfully crude tap.
+
+[02:09:13] Nicholas J. Begich:  
+Yeah.
+
+[02:09:13] Art Bell:  
+I mean, you're not supposed to hear tapped phones, clicks and all that.
 
 [02:09:15] Nicholas J. Begich:  
 No, you're not. And this is a dedicated single line, so I know it's not any other extensions in my house. But it's interesting in just the way you know, sort of all of this evolves. You know, the work that I do used to be called investigative reporting, and about two years ago, the military coined a phrase called accumulators, where people who kind of peruse the public databases, whether they're libraries or internet or the combination of all kinds of things.

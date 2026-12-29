@@ -176,10 +176,10 @@ That's right.
 Give us more money.
 
 [00:10:12] Art Bell:  
-That's right. That's right. Well, I guess that's what we do here: the inexplicable.
+That's right. That's right. Well, I guess that's what we do here: the inexplicable, and-
 
 [00:10:18] Richard C. Hoagland:  
-And oh, it only goes to show you, Art, that the Bell family, as I was saying earlier, is coast to coast and beyond. And it's those of us that really want to get to the bottom of this that are ultimately going to make a difference, I guess.
+Oh, it only goes to show you, Art, that the Bell family, as I was saying earlier, is coast to coast and beyond. And it's those of us that really want to get to the bottom of this that are ultimately going to make a difference, I guess.
 
 [00:10:30] Art Bell:  
 Yep. All right. Let's talk about Mission to Mars.

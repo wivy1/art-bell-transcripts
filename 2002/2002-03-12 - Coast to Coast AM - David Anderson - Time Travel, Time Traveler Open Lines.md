@@ -1427,7 +1427,7 @@ I'm sure you've heard the expression, "Time is God's way of ensuring that everyt
 Exactly. It's one of my favorite quotes.
 
 [01:02:57] Art Bell:  
-How is it? Well, so we have this thing, but you're suggesting you really believe, as they do, it's kind of an illusion.
+Oh, is it? Well, so we have this thing, but you're suggesting you really believe, as they do, it's kind of an illusion.
 
 [01:03:07] David Anderson:  
 I think I stick to the ground that that that time is really still a place where our rational minds bump into their own limitation. It's a concept that's difficult for us to understand. You know, again, it's amazing to me. We've known since the 1920s the first scientific proof came in that time was not a constant. In the 1940s, it was proven over again, 20, 30, 40 ways that yes, time is changeable. You look at what happened, what's happened in the last 20 years. You look at Dr. Wang at the NEC who was able to inject a pulse into a cesium block and actually have it leave before it finished entering-absolutely amazing. But how many people are walking down the street today, fascinating with you know what is time?

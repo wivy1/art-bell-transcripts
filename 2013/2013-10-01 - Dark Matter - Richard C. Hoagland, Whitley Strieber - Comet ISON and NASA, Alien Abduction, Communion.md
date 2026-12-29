@@ -1230,7 +1230,10 @@ I'm telling you, we're just starting out. We can go way down the road.
 Oh, I'll take it.
 
 [01:57:43] Whitley Strieber:  
-Into another level of reality. into another kind of truth.
+Into another level of reality. Into another kind of truth.
+
+[01:57:45] Art Bell:  
+All right.
 
 [01:57:47] Art Bell:  
 Okay, Jeff asks the following: Could it be possible that these abductees aren't seeing deceased people? But could it be that the abductors are using their memories to calm them somehow during this experience?

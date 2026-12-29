@@ -211,7 +211,13 @@ It won't happen because society at that time was just young enough and naive eno
 But hey, we've got lots of groups, sir, that get tons of promotion.
 
 [00:27:03] Caller 5:  
-That's the problem. It's just that everything's being promoted today, and a lot of it's not-
+That's the problem.
+
+[00:27:04] Art Bell:  
+It's just that-
+
+[00:27:05] Caller 5:  
+Everything's being promoted today, and a lot of it's junk.
 
 [00:27:07] Art Bell:  
 Yeah, yeah, yeah. Yeah, yeah, but in the case of the Beatles, the promotion didn't even do justice to the product.
@@ -1678,10 +1684,10 @@ And travel well. East of the Rockies, you're on the air. Hello.
 Hi, Art. This is Scott calling from Monroe, Louisiana.
 
 [01:36:13] Art Bell:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [01:36:14] Caller 23 (Scott):  
-Yes, sir. And I want to talk to you about cloning, but first I want to ask you about something I hadn't heard about in a long time, and that's there was a tunnel that led from the big pyramid to the Sphinx, supposedly leading to the Hall of Records. Right. You remember that?
+And I want to talk to you about cloning, but first I want to ask you about something I hadn't heard about in a long time, and that's there was a tunnel that led from the big pyramid to the Sphinx, supposedly leading to the Hall of Records. Right. You remember that?
 
 [01:36:30] Art Bell:  
 Oh well, yes, of course.

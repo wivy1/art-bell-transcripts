@@ -1367,16 +1367,16 @@ Can you talk about it at all? I mean, for example, our own CIA, which once spent
 We, we of course at CSL Lab are the kind of the sciences lab have never endorsed espionage of any kind. We're primarily interested in trying to uncover the mechanisms that support psi functioning. We've recently done three, three or four very interesting pilot studies have indicated that we may be onto something with regard to two or three of those mechanisms, and if those prove out, which we have every reason to believe they will, there'll be some very astounding findings that will open the door to a whole lot more research.
 
 [02:09:09] Art Bell:  
-Do you guys ever scare yourselves? Sometimes
+Do you guys ever scare yourselves?
 
 [02:09:15] Lyn Buchanan:  
-Joe scares me, but no. I am no longer surprised at this science, but I'll never quit being amazed by it.
+Sometimes Joe scares me, but no. I am no longer surprised at this science, but I'll never quit being amazed by it.
 
 [02:09:30] Joseph McMoneagle:  
-I would agree with that,
+I would agree with that statement.
 
-[02:09:33] Art Bell:  
-Stephen. Is it one of those things that once you have begun? I mean, I have yet to talk to a remote viewer who was involved in the government program or otherwise who has said this is lousy. I'm bored or I'm uninterested. I'm not doing it anymore. Is it one of those things that once you've done, you will always do?
+[02:09:34] Art Bell:  
+Is it one of those things that once you have begun? I mean, I have yet to talk to a remote viewer who was involved in the government program or otherwise who has said this is lousy. I'm bored or I'm uninterested. I'm not doing it anymore. Is it one of those things that once you've done, you will always do?
 
 [02:09:57] Joseph McMoneagle:  
 This is Joe. It's I. I always tell people that if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me 10 million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
@@ -2323,7 +2323,13 @@ And how might that be influencing people's lives today?
 Oh, good one. Sure. If we talked about the presence of Jesus, and that that was fascinating. What about the opposite? Do you know of anybody? Have you, or has anybody ever run into what we would think of or know of as the devil?
 
 [03:07:54] Lyn Buchanan:  
-Absolutely. Oh, there have been times I know in my viewing when there has been just a presence of evil, but generally, the evil that I've found has been, and the people we were tasked with, the rogues gallery of our targets was pretty severe.
+Absolutely.
+
+[03:07:57] Art Bell:  
+Oh?
+
+[03:07:57] Lyn Buchanan:  
+There have been times I know in my viewing when there has been just a presence of evil, but generally, the evil that I've found has been, and the people we were tasked with, the rogues gallery of our targets was pretty severe.
 
 [03:08:20] Art Bell:  
 Did that get really tiresome?

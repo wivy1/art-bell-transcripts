@@ -707,7 +707,13 @@ Or scoops him.
 Exactly.
 
 [01:06:28] Art Bell:  
-I suppose. Exactly. All right, Prudence. If in a reasonable time you have the photographs, I've got them. Professor Brown has them. Whitley Strieber has them. If within a reasonable time there is not a news conference, would you release these photos?
+I suppose.
+
+[01:06:29] Prudence Calabrese:  
+Exactly.
+
+[01:06:29] Art Bell:  
+All right, Prudence. If in a reasonable time you have the photographs, I've got them. Professor Brown has them. Whitley Strieber has them. If within a reasonable time there is not a news conference, would you release these photos?
 
 [01:06:48] Prudence Calabrese:  
 We have given this astronomer our word that we would not release the photos at this time. We will be in contact with him after this show, and we'll check his reaction to all this and to see what kind of decisions he's come to, and then I guess we'll reevaluate depending on what he plans on doing.
@@ -950,7 +956,13 @@ Good morning. The program tonight contains news which will be very disturbing to
 Yeah.
 
 [01:25:02] Art Bell:  
-I guess we're about to take some calls. I guess that Professor Brown, though he's tenured at Emory, that's right. And yourself certainly, as well as Whitley Strieber, all of you, and to some degree myself as well, have our necks out on the line on this one.
+I guess we're about to take some calls. I guess that Professor Brown, though he's tenured at Emory,
+
+[01:25:11] Prudence Calabrese:  
+That's right.
+
+[01:25:13] Art Bell:  
+And yourself certainly, as well as Whitley Strieber, all of you, and to some degree myself as well, have our necks out on the line on this one.
 
 [01:25:23] Prudence Calabrese:  
 That is correct.
@@ -1657,10 +1669,28 @@ So it's got to have a low mass. One of the guys looked at this, said to me, you 
 I mean, we don't know what it may be. It's a single creature, like one of the listeners early on suggested that possibility. Another one said, well, Lucifer, the bringer of light, and I think that people in the fundamentalist Christian community will have a lot of trouble with this object for that reason.
 
 [02:16:26] Art Bell:  
-I know. What is your take on it now, Professor Brown, and Prudence both seem to feel that it is entirely benign, beneficial to us, coming to help us. You and I have had private conversations. Yeah. Might as well air these. Yeah. I'm not altogether sure that is the case. I'm not a remote viewer, and even you have wondered, though you think it's benign, there's a little area of wonder, isn't there, about whether it may not be.
+I know. What is your take on it now, Professor Brown, and Prudence both seem to feel that it is entirely benign, beneficial to us, coming to help us. You and I have had private conversations.
+
+[02:16:42] Whitley Strieber:  
+Yeah.
+
+[02:16:42] Art Bell:  
+Might as well air these.
+
+[02:16:44] Whitley Strieber:  
+Yeah.
+
+[02:16:44] Art Bell:  
+I'm not altogether sure that is the case. I'm not a remote viewer, and even you have wondered, though you think it's benign, there's a little area of wonder, isn't there, about whether it may not be.
 
 [02:16:58] Whitley Strieber:  
-Well, benign or not, it's here, and we're not doing anything about that. I mean, you're not going to get this thing with an F4. You might as well forget it. It's a good point. You know, we've got we've got it, and it's here in our laps. What I really have, you know, 10 years ago, I realized it was about 10 years ago. At this time, I was having my first sort of semi-conscious encounters. I just had them. It was 11 years ago in October of '85, and my marriage was breaking up, and I was going through an absolute living hell in November of that year because I was in denial about the encounters. Then in December, they would become conscious, and things settled down. Over that 10-year period, I have learned that the visitors are does not work if you live with them as if they were monsters or as if they were angels. It just isn't enough. You have to form your side of the relationship as a complete person, and then the thing starts to come into focus. They begin to recognize you and react to you as a complete human being, as a complete person. And once I managed to do that, and it took years of effort, years of vacillating between loving them and hating them and going on and on and on, then it began to focus and became a real adventure.
+Well, benign or not, it's here, and we're not doing anything about that. I mean, you're not going to get this thing with an F4. You might as well forget it.
+
+[02:17:08] Art Bell:  
+It's a good point.
+
+[02:17:08] Whitley Strieber:  
+You know, we've got we've got it, and it's here in our laps. What I really have, you know, 10 years ago, I realized it was about 10 years ago. At this time, I was having my first sort of semi-conscious encounters. I just had them. It was 11 years ago in October of '85, and my marriage was breaking up, and I was going through an absolute living hell in November of that year because I was in denial about the encounters. Then in December, they would become conscious, and things settled down. Over that 10-year period, I have learned that the visitors are does not work if you live with them as if they were monsters or as if they were angels. It just isn't enough. You have to form your side of the relationship as a complete person, and then the thing starts to come into focus. They begin to recognize you and react to you as a complete human being, as a complete person. And once I managed to do that, and it took years of effort, years of vacillating between loving them and hating them and going on and on and on, then it began to focus and became a real adventure.
 
 [02:18:33] Art Bell:  
 To be honest, not all of your encounters were positive.
@@ -2020,7 +2050,16 @@ All right.
 And Whitley, I just wanted to relate a story that I called the other night and told Art a little bit about this. When I was a kid, I was 11 years old, and I had a very vivid experience where I was taken and shown all kinds of things about what's happening with the UFOs? And they said that that aliens brought us here in a big ship like this, and that there may be a time in the future that they'd be coming to pick us back up. And
 
 [02:57:56] Whitley Strieber:  
-Oh my, the abduction to end all abductions. Yeah. Well, let me tell you this. I was talking with one of the actually was a physicist about this this afternoon, and we were speculating about if if it's if it's four times the size of the Earth, and it's a Dyson sphere, which means a gigantic sphere with all of the planetary surfaces on the inside. Something that's been created, built.
+Oh my, the abduction to end all abductions.
+
+[02:57:59] Art Bell:  
+Yeah.
+
+[02:58:00] Caller 12 (Sid):  
+I'm sorry?
+
+[02:58:00] Whitley Strieber:  
+Well, let me tell you this. I was talking with one of the actually was a physicist about this this afternoon, and we were speculating about if if it's if it's four times the size of the Earth, and it's a Dyson sphere, which means a gigantic sphere with all of the planetary surfaces on the inside. Something that's been created, built.
 
 [02:58:26] Art Bell:  
 All right, we've got a break point here. Okay, but broken down, they may be coming to take us home. Ha ha

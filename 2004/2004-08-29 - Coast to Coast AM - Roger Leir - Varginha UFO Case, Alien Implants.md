@@ -1808,7 +1808,13 @@ Well, it did because of number one of the amount of witnesses that come forth. A
 Is there any indication, Doctor Leir, that the U.S. government at any level that we're aware of got involved in this?
 
 [02:13:56] Roger Leir:  
-Oh yes, yes, yes, yes, yes, yes. Unfortunately.
+Oh yes, yes, yes.
+
+[02:13:58] Art Bell:  
+Yes, yes, yes.
+
+[02:13:58] Roger Leir:  
+Unfortunately.
 
 [02:14:00] Art Bell:  
 Oh really? Okay. How?

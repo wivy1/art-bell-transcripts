@@ -125,10 +125,22 @@ Yes.
 Relating to the potential secret tunneling and the bags of limestone that are photographed and are clearly there in the article that we published.
 
 [00:15:59] Art Bell:  
-Well, not just the bags, but the camera turned away.
+Well, not just the bags, but the camera turned away-
+
+[00:16:04] Richard C. Hoagland:  
+Exactly.
+
+[00:16:04] Art Bell:  
+The, um-
 
 [00:16:05] Richard C. Hoagland:  
-Exactly. The power cord, the whole thing. Yep. Well, what Hawass flatly claimed to Cherady was that there was no such tunneling going on. Period. Absolutely not.
+Yep.
+
+[00:16:05] Art Bell:  
+The power cord, the whole thing.
+
+[00:16:07] Richard C. Hoagland:  
+Yep. Well, what Hawass flatly claimed to Cherady was that there was no such tunneling going on. Period. Absolutely not.
 
 [00:16:18] Art Bell:  
 Really.

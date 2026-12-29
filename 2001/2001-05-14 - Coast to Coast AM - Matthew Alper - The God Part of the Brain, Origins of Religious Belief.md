@@ -410,7 +410,13 @@ And just discuss- let's discuss you, for example.
 Okay,
 
 [00:49:50] Art Bell:  
-If we were to get you into an MRI, we would find probably not so much temporal lobe activity. Yes. Would be your theory?
+If we were to get you into an MRI, we would find probably not so much temporal lobe activity? Yes?
+
+[00:49:58] Matthew Alper:  
+Um-
+
+[00:49:59] Art Bell:  
+Would be your theory?
 
 [00:50:00] Matthew Alper:  
 Well, I can't say on national radio which parts of my brain would be active, but it wouldn't be the religious one, right?
@@ -553,7 +559,13 @@ ultimately it comes down to like, why is there anything? You know, why is there 
 Right. Well, that's where you run into a pretty good argument for creation because there's simply nothing in science, the study of the brain or anything else that that can explain to us how you create so much from nothing.
 
 [01:01:23] Matthew Alper:  
-Okay. My explanation for this is simply that the universe, the cosmos, operates in a manner which is perhaps beyond human comprehension. So whereas we're trying to find these finite solutions to problems which might be persisting in universes or dimensions which are incomprehensible to us, we're projecting our own particular perceptions, our mode of perception. Again, the human animal, we are prisoners of our brain. Our brains frame the entire manner by which we process and interpret reality. So we're trying to apply these human notions onto a cosmos which probably surpasses our intelligence, our capacity for intelligence. What comes before a big bang. Is there a big bang? Honestly, I won't even. You know, there are theories. Some I believe in more than others. Can I say I feel that I know these things with absolute certainty? No, not at all. However, do I feel that the lack of knowledge implies that there must be a God? That there must be some conscious divine creator? That we as humans must be immortal? That we must be connected to some spiritual reality? The fact that we can't answer, like ultimately, where does the physical universe begin? Where did it all come from? I don't think represents evidence that there must be a God. That there must be a soul and there must be an afterlife.
+Okay. My explanation for this is simply that the universe, the cosmos, operates in a manner which is perhaps beyond human comprehension. So whereas we're trying to find these finite solutions to problems which might be persisting in universes or dimensions which are incomprehensible to us, we're projecting our own particular perceptions, our mode of perception. Again, the human animal, we are prisoners of our brain. Our brains frame the entire manner by which we process and interpret reality. So we're trying to apply these human notions onto a cosmos which probably surpasses our intelligence, our capacity for intelligence. What comes before a big bang. Is there a big bang? Honestly, I won't even. You know, there are theories. Some I believe in more than others. Can I say I feel that I know these things with absolute certainty?
+
+[01:02:26] Art Bell:  
+No.
+
+[01:02:26] Matthew Alper:  
+Not at all. However, do I feel that the lack of knowledge implies that there must be a God? That there must be some conscious divine creator? That we as humans must be immortal? That we must be connected to some spiritual reality? The fact that we can't answer, like ultimately, where does the physical universe begin? Where did it all come from? I don't think represents evidence that there must be a God. That there must be a soul and there must be an afterlife.
 
 [01:02:56] Art Bell:  
 All right, but surely the existence of a God center in the brain, I think, scientifically now, established a victory for you, a big victory for you, but it certainly does not logically preclude the existence of God.
@@ -914,7 +926,13 @@ And you know, we do not see their spirit rise and, you know, sit with us at the 
 Or we see that person suffer physically.
 
 [01:34:15] Matthew Alper:  
-That too. Yeah. And we say, you know, what kind of creator could this be that is that has subjected us to so much torment? And it's true; it does death does tend to make you know people at times turn away from their gods, but generally, it's more protective mechanism, and it actually it makes more people than that turn toward their gods and toward their religion. They embrace religion in having to confront death of themselves or of others.
+That too.
+
+[01:34:16] Art Bell:  
+Yeah.
+
+[01:34:17] Matthew Alper:  
+And we say, you know, what kind of, what kind of creator could this be that is that has subjected us to so much torment? And it's true; it does death does tend to make you know people at times turn away from their gods, but generally, it's more protective mechanism, and it actually it makes more people than that turn toward their gods and toward their religion. They embrace religion in having to confront death of themselves or of others.
 
 [01:34:45] Art Bell:  
 The exceptions are interesting, though. East of the Rockies, you're on the air with Matthew Alper.

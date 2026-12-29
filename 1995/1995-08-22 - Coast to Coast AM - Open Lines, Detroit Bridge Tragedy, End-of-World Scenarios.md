@@ -337,7 +337,13 @@ Oh, hi. Let me turn my radio down.
 Yes, off. Off.
 
 [00:38:06] Caller 6:  
-How are you? It's a wonderful program. I enjoy you so much.
+How are you?
+
+[00:38:08] Art Bell:  
+I'm-
+
+[00:38:09] Caller 6:  
+It's a wonderful program. I enjoy you so much.
 
 [00:38:10] Art Bell:  
 Thank you.
@@ -1802,7 +1808,13 @@ Yes.
 I do. Yes.
 
 [02:03:57] Caller 24:  
-There were at least 40 people. You know, this occurred, you know, in the middle of the morning too, where a man was beating and raping her in front of a brownstone.
+There were at least 40 people. You know, this occurred, you know, in the middle of the morning too,
+
+[02:04:03] Art Bell:  
+Mm-hmm.
+
+[02:04:04] Caller 24:  
+where a man was beating and raping her in front of a brownstone.
 
 [02:04:08] Art Bell:  
 That's right.
@@ -2527,10 +2539,10 @@ Oh yeah.
 Thank you.
 
 [02:36:18] Caller 33:  
-You bet. See you later.
+You bet.
 
-[02:36:21] Art Bell:  
-You guys have got to see the Space Needle. I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
+[02:36:19] Art Bell:  
+See you later. You guys have got to see the Space Needle. I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
 
 [02:37:15] Caller 34 (Steve):  
 Yes, Art. This is Steve calling from Tempe, Arizona.

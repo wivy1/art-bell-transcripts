@@ -1991,7 +1991,13 @@ It's amazing. All right, Wayne, let's take some calls, or they'll scout me.
 Oh, by the way, it's also patented by MIT, Harvard Hospital, and so forth. Stevens Hospital.
 
 [01:46:20] Art Bell:  
-All right. Very good, Wayne. Yeah. Hold on. Let's go to some calls. East of the Rockies. You're on the air with Wayne Green. Where are you, please?
+All right. Very good, Wayne.
+
+[01:46:21] Wayne Green:  
+Yeah.
+
+[01:46:21] Art Bell:  
+Hold on. Let's go to some calls. East of the Rockies. You're on the air with Wayne Green. Where are you, please?
 
 [01:46:26] Caller 2:  
 Hi. I'm in Flint, Michigan.
@@ -4078,7 +4084,13 @@ Not at all.
 Well, you've found a product that works for you.
 
 [02:48:40] Art Bell:  
-Yeah. Seat goes way back. I've got plenty of room. Sounds good. All right, thank you very much for the call. First-time caller line, you're on the air.
+Yeah. Seat goes way back. I've got plenty of room.
+
+[02:48:44] Caller 26:  
+Sounds good.
+
+[02:48:45] Art Bell:  
+All right, thank you very much for the call. First-time caller line, you're on the air.
 
 [02:48:50] Caller 27:  
 Yeah, how you doing?

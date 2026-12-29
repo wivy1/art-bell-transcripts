@@ -1834,7 +1834,7 @@ I find them so credible, so articulate, so mentally fit
 When they have demonstrated behavior that's outside the normal curve.
 
 [01:42:16] Art Bell:  
-That is, yeah, clearly outside the norm.  I surely agree with you. Would have been think there would have been some sort of check and some sort of reference in the news article. I just all of this
+That is, yeah, clearly outside the norm, the norm. I surely agree with you. Would have been- think there would have been some sort of check and some sort of reference in the news article. I just- all of this is-
 
 [01:42:32] Richard C. Hoagland:  
 Doesn't feel right.

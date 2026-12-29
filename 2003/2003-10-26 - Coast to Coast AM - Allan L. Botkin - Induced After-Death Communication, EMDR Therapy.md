@@ -398,7 +398,13 @@ Okay. And at about what time did you have to evacuate? And what were the conditi
 Well, it was about 11 o'clock or so, and the conditions at that time weren't too bad, but if you looked up in the sky, the smoke was so thick you could actually-it acted as a filter. You could see the sunspots on the sun.
 
 [00:33:54] Art Bell:  
-Oh my! It was. Yeah, there's some gigantic sunspots now, and you're saying there was enough filter from the smoke to look right at the sun.
+Oh my!
+
+[00:33:56] Caller 6 (Rick):  
+It was-
+
+[00:33:56] Art Bell:  
+Yeah, there's some gigantic sunspots now, and you're saying there was enough filter from the smoke to look right at the sun.
 
 [00:34:02] Caller 6 (Rick):  
 Exactly.
@@ -2357,7 +2363,7 @@ Of course.
 Thanks to Jimmy. Jimmy was our first caller.
 
 [02:48:37] Art Bell:  
-Yes. Oh, yes.
+Yes. Oh, yes. Your patient.
 
 [02:48:38] Allan L. Botkin:  
 And he was the one that put the list together, and some of the others weren't available. But I also want to thank Bobby. Bobby, you know who you are. You helped set this thing up, but most importantly, I want to thank the many hundreds of combat vets I've worked with over the years, because they shared in this discovery with me, and it's because of their courage to confront their pain that I was able to get to this point. And so, my hat's off to all the guys I've worked with over the years, and I love each and every one of you.

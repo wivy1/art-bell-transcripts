@@ -1267,7 +1267,13 @@ Ah, this is John from Seattle, listening to you on a mighty KOMO.
 KOMO, yes, sir.
 
 [01:52:23] Caller 20 (John):  
-Yeah. I was listening to you on the radio, and you were talking about April is the month of Quicken, or what you know, something big's going to happen this month. Well, I was thinking. I heard last month, Mister Scallion, on your station, you were talking about the West Coast and the big one hitting at the end of this month. I just wanted the people to know that got to be prepared. Can't forget about that.
+Yeah. I was listening to you on the radio, and you were talking about April is the month of Quicken, or what you know, something big's going to happen this month. Well, I was thinking. I heard last month, Mister Scallion, on your station, you were talking about the West Coast and the big one hitting-
+
+[01:52:47] Art Bell:  
+Yes.
+
+[01:52:47] Caller 20 (John):  
+At the end of this month. I just wanted the people to know that got to be prepared. Can't forget about that.
 
 [01:52:55] Art Bell:  
 No, everybody, sir, should be prepared, whether you're on the West Coast or wherever else you are. We live in a time when things are happening. Things are happening: floods, earthquakes, natural disasters, more severe weather. I, even though they don't forecast it, I am expecting a very severe hurricane season. I bet there is, and there is a quickening. So you should do the basics. You know, have food around. You don't have to go nuts. You don't have to have underground bunkers, but have some emergency food. Have an emergency radio. Have candles. Have emergency power. Solar power, if you can handle it. Do those things. Be ready. He's right. Scallion or not, you only have to look around at the headlines to know that what I'm saying makes sense. I have prepared thusly, and so should you. On the first-time caller line, you're on the air. Hi.

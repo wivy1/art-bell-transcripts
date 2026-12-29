@@ -467,7 +467,7 @@ That's right.
 I'm not sure if I am or not. Really, I'm really not sure. I was just so grateful to be brought back, and it was such an adventure to be brought back by Coe. I think that really I didn't have time to stop and think about that.
 
 [00:36:06] Art Bell:  
-Do you think that means cats have souls? Animals have souls? Is that what that means?
+Do you think that means cats have souls? Animals have souls? Is that- is that what that means?
 
 [00:36:14] Anne Strieber:  
 Well, I really don't know. I would be kind of surprised if they didn't.
@@ -668,10 +668,16 @@ Well, it was a challenge for a kid my age, and I learned a lot from it. Today or
 Doctor, that early in all of this, even at that stage, were you, as a physicist, concerned with what you were doing? In other words, not just the fact that you could create the power and you could cause the chain reaction and do what you were supposed to do, but did you begin thinking at that early stage? I've always wondered about this, about the consequences of it and about the byproducts of it and all the rest of that that we're going to have to talk about. Did any of that occur to you that early on?
 
 [00:50:51] Charles Till:  
-The principal thing, of course, that bothered one was the use of it as a weapon. It wasn't the waste. It wasn't even that you couldn't solve perfectly adequately the safety of it of the of a power reactor. If you had a crisis of conscience, it was strictly
+The principal thing, of course, that bothered one was the use of it as a weapon. It wasn't the waste. It wasn't even that you couldn't solve perfectly adequately the safety of it of the of a power reactor.
+
+[00:51:10] Art Bell:  
+Mm-hmm.
+
+[00:51:11] Charles Till:  
+If you had a crisis of conscience, it was strictly
 
 [00:51:21] Art Bell:  
-The weapon part.
+The weapon part of it.
 
 [00:51:22] Charles Till:  
 The weapons aspect of it.
@@ -959,10 +965,10 @@ Well, it wasn't because the construction was never able to proceed without being
 Then the lawsuits and all of that, even today, remain the reason why more are not being built. Is that fair?
 
 [01:15:25] Charles Till:  
-The fear of that, yes. And but let me also say, and it will bring me to the central point that I feel strongly about, and that is that for these reactors do not use their fuel efficiently at all. They use less than 1%, closer to 0.5%, of the uranium that's actually mined from the ground.
+The fear of that, yes. And but let me also say, and it will bring me to the central point that I feel strongly about, and that is that for- for the- these reactors do not use their fuel efficiently at all. They use less than 1%, closer to 0.5%, of the uranium that's actually mined from the ground.
 
 [01:15:57] Art Bell:  
-And that results in a very great deal of a waste.
+And that results in a very great deal of a waste material.
 
 [01:16:02] Charles Till:  
 Yeah, results

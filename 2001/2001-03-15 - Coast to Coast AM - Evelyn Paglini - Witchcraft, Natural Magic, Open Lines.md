@@ -50,7 +50,19 @@ Yeah. Good evening, Art. It's John, Scottsdale. How are you?
 I'm fine, John.
 
 [00:17:41] Caller 2 (John):  
-Yeah, that's good. I wanted to tell you, pursuant to your comment about or the headline about cows being endangered species, DC Zoo to receive rare cow. 50 years hence. Yeah. I certainly hope not. Where I should have gone the other night, I called and I picked a bad time to tell you a good story. Was that I think a lot of this stuff on TV, you know, with hoof and mouth and mad cow disease and everything else. I really think that there's some serious problems, but I also believe that they're being overblown and made into sort of a well.
+Yeah, that's good. I wanted to tell you, pursuant to your comment about or the headline about cows being endangered species, you know-
+
+[00:17:50] Art Bell:  
+DC Zoo to receive rare cow.
+
+[00:17:53] Caller 2 (John):  
+50 years hence.
+
+[00:17:54] Art Bell:  
+Yeah.
+
+[00:17:55] Caller 2 (John):  
+I certainly hope not. Where I should have gone the other night, I called and I picked a bad time to tell you a good story. Was that I think a lot of this stuff on TV, you know, with hoof and mouth and mad cow disease and everything else. I really think that there's some serious problems, but I also believe that they're being overblown and made into sort of a well.
 
 [00:18:18] Art Bell:  
 All right, I don't know about that, partner. Listen, I was watching CNN, the full half hour, just to see what was going on before the show, and they were showing slaughtered animals, miles and miles and miles of slaughtered animals.
@@ -266,10 +278,22 @@ No, that's all right.
 I thought you were saying your name was Eric Collin.
 
 [00:25:16] Caller 4 (Eric):  
-No, I kind of hope not unless it's healthy. Quite frankly, Art, what do you think? As far as I was looking through the book, "Book of Knowledge: The Keys of Enoch" by J.J. Hurtak, kind of making reference to, from a philosophy standpoint, of the pyramids being more of a focal point for celestial time travel, higher light beings.
+No, I kind of hope not unless it's healthy. Quite frankly, Art, what do you think? As far as I was looking through the book, "Book of Knowledge: The Keys of Enoch" by J.J. Hurtak, kind of making reference to, from a philosophy standpoint, of the pyramids being more of a focal point for celestial time travel,
 
 [00:25:46] Art Bell:  
-It's entirely possible. Absolutely. I mean, most things are in this world. But well, I'll tell you what we know about the pyramids. We know they're not burial places for the dead. And when we, you know, in school, remember school days? Said, well, they were tombs for the dead. No, they were not. They are not. We're not, and are not. Not that at all. In fact, the rare was the person to be buried in there at all. Most of those who built it had catacombs of burial elsewhere, off from the side of Giza. I don't think we truly understand what the pyramids are for, but we know that scientifically they are fascinating in their construction. It's impossible. In fact, even today we could not build those pyramids. Can't be done. Dr. Hawass showed me how you might split the stones, but he had no explanation, nor does anybody else, for how they got up there. And many have tried. The Japanese had a project to show how it was done, and they failed miserably, and so did everybody else. To this very day, we couldn't duplicate it. So we have no idea what they're for. Could they be for time travel? Oh my, yes, of course they could. West of the Rockies, you're on the air. Hello.
+It's-
+
+[00:25:46] Caller 4 (Eric):  
+higher light beings.
+
+[00:25:47] Art Bell:  
+It's entirely possible.
+
+[00:25:49] Caller 4 (Eric):  
+Yeah, absolutely. I mean, most things are in this world, but-
+
+[00:25:52] Art Bell:  
+Well, I'll tell you what we know about the pyramids. We know they're not burial places for the dead. And when we, you know, in school, remember school days? Said, well, they were tombs for the dead. No, they were not. They are not. We're not, and are not. Not that at all. In fact, the rare was the person to be buried in there at all. Most of those who built it had catacombs of burial elsewhere, off from the side of Giza. I don't think we truly understand what the pyramids are for, but we know that scientifically they are fascinating in their construction. It's impossible. In fact, even today we could not build those pyramids. Can't be done. Dr. Hawass showed me how you might split the stones, but he had no explanation, nor does anybody else, for how they got up there. And many have tried. The Japanese had a project to show how it was done, and they failed miserably, and so did everybody else. To this very day, we couldn't duplicate it. So we have no idea what they're for. Could they be for time travel? Oh my, yes, of course they could. West of the Rockies, you're on the air. Hello.
 
 [00:27:11] Caller 5:  
 Hello.
@@ -458,7 +482,19 @@ Yeah, it should be. But we could do it. Anyway, I have two things. First of all,
 Yes.
 
 [00:32:30] Caller 7:  
-And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but you came from a baby deficit time then. Yeah. Okay. Anyway. I can remember the contrails in the air and maintaining their shape for very, very long periods of time. Mmm. Maybe 20 minutes.
+And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but-
+
+[00:32:44] Art Bell:  
+You came from a baby deficit time then.
+
+[00:32:48] Caller 7:  
+Yeah.
+
+[00:32:49] Art Bell:  
+Okay. Anyway.
+
+[00:32:49] Caller 7:  
+Okay. I can remember the contrails in the air and maintaining their shape for very, very long periods of time. Mmm. Maybe 20 minutes.
 
 [00:33:05] Art Bell:  
 Oh yeah, well, depending on the atmosphere, that can certainly occur. It can still occur today, but chemtrails are a very different story from a white puffy little contrail. Very different. I mean, the sky can turn dirty, oily. You can get rainbow effects in the sky, that sort of thing, indicating there's a lot more in it than just you know, water mist.
@@ -2108,7 +2144,13 @@ Yep.
 Yep. She just said it. There'll be a happy medium. My other question is that how does the Native American philosophical let me just put it real quickly Don Juan Matus written by Carlos Castaneda.
 
 [02:16:06] Evelyn Paglini:  
-Right. Excellent series. Very heavy magic medicine. Yeah. Excellent series. I recommend it.
+Right. Excellent series.
+
+[02:16:09] Caller 14 (Eric):  
+Very heavy magic medicine.
+
+[02:16:12] Evelyn Paglini:  
+Yeah. Excellent series. I recommend it.
 
 [02:16:13] Caller 14 (Eric):  
 Oh, I you know I'm glad you say that and you didn't hesitate not at all. That one they you've they love saying Rampa, the Rampa series, excellent. Yes, and quite frankly, you know, it should be mandatory reading for anybody who wants to claim to go into magic. Which I don't claim. I'm just one who is searching for power and I'm looking deep inside and wanting a little help. That's all.

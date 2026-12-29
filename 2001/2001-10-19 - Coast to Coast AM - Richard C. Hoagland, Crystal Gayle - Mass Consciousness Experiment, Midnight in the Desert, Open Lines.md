@@ -1531,7 +1531,7 @@ All right. Simply go to my website `artbell.com` and it's under the first item u
 I sure will.
 
 [01:54:58] Art Bell:  
-All right. Thank you. Huh.
+All right. Thank you, hon.
 
 [01:54:59] Caller 19 (Marsha):  
 Mhm.

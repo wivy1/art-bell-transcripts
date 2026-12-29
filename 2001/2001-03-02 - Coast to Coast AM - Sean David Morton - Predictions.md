@@ -1904,10 +1904,19 @@ Right.
 Then how you know are we doing enough to prepare for the point when we don't have any more oil?
 
 [02:47:08] Sean David Morton:  
-No, and it's just there's no easy answer to it. It's going to be you know he's going to play to the people that put them in office. You know that's the you know the best way I can put it. Wow.
+No, and it's just there's no easy answer to it. It's going to be you know he's going to play to the people that put him in office.
+
+[02:47:16] Art Bell:  
+Yeah.
+
+[02:47:16] Sean David Morton:  
+So that's the, you know, the best way I can put it.
+
+[02:47:18] Art Bell:  
+Wow.
 
 [02:47:18] Caller 9:  
-Because slashing this renewable fuels you know by 22% instead it seems like we should be keeping that and instead of giving this tax cut, and I think most people would agree with that.
+Yeah, because slashing this renewable fuels you know by 22% instead it seems like we should be keeping that and instead of giving this tax cut, and I think most people would agree with that.
 
 [02:47:31] Sean David Morton:  
 Well, the only thing I can tell you is that you know the only thing that might reverse it would be if there's some kind of you know and God forbid this doesn't happen, but if there is some kind of massive Islamic jihad that comes together, and they decide to basically grab the United States by the short hairs and squeeze.

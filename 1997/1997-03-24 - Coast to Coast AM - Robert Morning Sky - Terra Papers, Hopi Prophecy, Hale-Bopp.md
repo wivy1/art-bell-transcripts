@@ -404,7 +404,13 @@ All right, returning back to the prophecy, and this is an amazing prophecy. It f
 All right.
 
 [00:54:51] Robert Morning Sky:  
-The prophecy begins with two brothers, the younger brother and the older brother, who are assigned a specific task by Taiaua, by the Great Spirit. The older brother is specifically told to go towards the rising star. This essentially implies the sun to most people, but I interpret it to mean in the direction of Venus and direction of the solar system. The younger brother is to remain on Earth. The younger brother will assist the good people, the Hopi people. He is responsible for making sure that he travels the entire planet. He is instructed to mark his footsteps well, and to cover the entire earth during the absence of the older brother. Now, what was the key for me in interpreting this prophecy and assigning it to events in the sky versus actual beings on earth? Were the instructions given to the older brother? He is very specifically told to go to a specific point and immediately turn around. He is not given a task at that point. He does not stop. He does not pick anything up. He simply returns. That was the first inkling I had that we were talking about an orbit, where a body goes out
+The prophecy begins with two brothers, the younger brother and the older brother, who are assigned a specific task by Taiaua, by the Great Spirit. The older brother is specifically told to go towards the rising star. This essentially implies the sun to most people, but I interpret it to mean in the direction of Venus and direction of the solar system. The younger brother is to remain on Earth. The younger brother will assist the good people, the Hopi people. He is responsible for making sure that he travels the entire planet. He is instructed to mark his footsteps well, and to cover the entire earth during the absence of the older brother. Now, what was the key for me in interpreting this prophecy and assigning it to events in the sky versus actual beings on earth-
+
+[00:55:57] Art Bell:  
+Mm-hmm.
+
+[00:55:58] Robert Morning Sky:  
+Were the instructions given to the older brother. He is very specifically told to go to a specific point and immediately turn around. He is not given a task at that point. He does not stop. He does not pick anything up. He simply returns. That was the first inkling I had that we were talking about an orbit, where a body goes out
 
 [00:56:21] Art Bell:  
 Sure.
@@ -470,7 +476,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Robert Morning Sky is my guest, half Hopi, half Apache, and we're talking about prophecy. I've got kind of an interesting little story to tell you here in a moment. All right, here are a couple of comments on Robert Morning Sky. One, Art, I had the opportunity to meet Robert Morning Sky at his recent appearance at the prophecy conference in Los Angeles. It was a big one. For over a year before and subsequent to this, I have familiarized myself with his work. When one sees the totality of his research, which extends from the very origins of man, through our religious conditioning, New Age dogma, UFO, alien phenomena, culminating in prophecy. It becomes very clear he is far from a nobody. His information is the result of hard, extensive research, and his tapes are accompanied by transcripts and a bibliography of his references and documentation. Sorry about that. Since most people have to be hit over the head with a tree before they realize they're standing in a forest, Robert does not hesitate to swing the tree. Agree with him or not, he challenges you to think and take a hard look for yourself. This is not the description of a nobody. That's from Darrell in Rancho Mirage, and just one other quick one from Rod in Sacramento. Art, wouldn't a comet heading straight for Earth appear to pause? That's a very good question. You know, it might. What about that, Robert? Normally, a comet is on a trajectory grazing Earth in some way or grazing the Sun, and so we see it moving. But if something were headed directly for us, indeed, it would appear to be as a fuzzy star only, without apparent movement otherwise, wouldn't it?
 
 [01:04:35] Robert Morning Sky:  
-Absolutely, and it's a very, very good observation. It is one that that had occurred to us. If it's aimed at us, essentially, to reword the statement, yes, it could be moving towards us and suddenly make a turn, directly pointed at us, and it would appear to pause. That's absolutely correct. Unfortunately, that only adds to the somewhat chaotic scenario that's presented in the prophecies that that there might be a more impending or ominous ending to the planet. But he's absolutely correct. Those are the kind of things that we do need to consider and
+Absolutely, and it's a very, very good observation. It is one that that had occurred to us. If it's aimed at us, essentially, to reword the statement, yes, it could be moving towards us and suddenly make a turn, directly pointed at us, and it would appear to pause. That's absolutely correct.
+
+[01:04:56] Art Bell:  
+Hmm.
+
+[01:04:56] Robert Morning Sky:  
+Unfortunately, that only adds to the somewhat chaotic scenario that's presented in the prophecies that that there might be a more impending or ominous ending to the planet. But he's absolutely correct. Those are the kind of things that we do need to consider and
 
 [01:05:16] Art Bell:  
 All right. And what I want my audience to consider is the following. I have no problem moving, as you may have noticed, between two worlds: the world of Dr. Alan Hale, who is a scientist and who describes the science of this comet, and the world of Robert Morning Sky, who describes the prophecy that this comet represents. And you really ought to think about the same thing. There are a lot of very dogmatic people out there who must live in one world or the other. I prefer to move through both. And by the way, let me ask you about something rather interesting, Robert. Before I nail you down on crop circles. I'm going to make an announcement here that is kind of intriguing to me. We've got a new. I don't normally announce things ahead of time, but we've got a big new affiliate coming online on the 31st of this month. It's in a very unique place called Window Rock, Arizona. Do you know where that is, Robert?
@@ -974,13 +986,19 @@ Okay. Now, during what times?
 Usually, there is someone who is in the office, which is really in my home, anywhere from 7 or 8 in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophecies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
 
 [01:50:32] Art Bell:  
-All right, and again, area code 602-404-8050, or area code 602-404-8094. Call between 8 in the morning and midnight Pacific time.
+All right, and again, area code 602-404-8050, or area code 602-404-8094. Call between 8 in the morning and midnight Pacific time?
 
 [01:50:52] Robert Morning Sky:  
-I'm Mountain
+I'm Mountain time, sir.
 
 [01:50:53] Art Bell:  
-Time. Mountain time. All right, thank you. Mountain time.
+Mountain time. All right.
+
+[01:50:54] Robert Morning Sky:  
+Thank you.
+
+[01:50:54] Art Bell:  
+I'm sor- Mountain time.
 
 [01:50:55] Robert Morning Sky:  
 Thank you for that.

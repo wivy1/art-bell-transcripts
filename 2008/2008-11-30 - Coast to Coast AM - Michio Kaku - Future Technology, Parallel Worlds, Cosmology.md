@@ -638,7 +638,7 @@ Actually, I've already got a computer that's got a pair of 2.4s. So you know thi
 Oh, that you can buy commercially?
 
 [01:32:47] Art Bell:  
-That is reasonably available. Yes.
+That is reasonably available. Yes. Mm-hmm.
 
 [01:32:50] Michio Kaku:  
 Oh yeah, I'm not sure. I haven't kept up, but you know, as soon as you buy it, then you know next year you have another one that's almost twice as powerful. But sooner or later, you've got to get on the escalator, right? Sooner or later, you got to jump in and get one of these things.

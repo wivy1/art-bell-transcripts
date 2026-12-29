@@ -996,7 +996,19 @@ I wasn't really thinking. I can't believe it. But anyway, so I can't believe I'm
 Right. This is not your friend, Paul.
 
 [01:31:55] Caller 16 (Paul):  
-Yeah, I know. I know. And I really, really thought it was. Anyway, so I sit down on the couch, and you know, your natural reaction is thinking that your friend is going to walk you through this. He invited you to his house to do mushrooms with him. So I kind of was still, even though he just told me something upsetting, I was still wanting to believe that he was helping me. So I laid down on the couch.
+Yeah. I know.
+
+[01:31:56] Art Bell:  
+Yeah.
+
+[01:31:56] Caller 16 (Paul):  
+I know.
+
+[01:31:57] Art Bell:  
+Yeah.
+
+[01:31:57] Caller 16 (Paul):  
+And I really, really thought it was. Anyway, so I sit down on the couch, and you know, your natural reaction is thinking that your friend is going to walk you through this. He invited you to his house to do mushrooms with him. So I kind of was still, even though he just told me something upsetting, I was still wanting to believe that he was helping me. So I laid down on the couch.
 
 [01:32:22] Art Bell:  
 See now, right away, I have a problem with that. The moment he said, "Today is your day to go to hell," you know that has such a negative connotation to it, Paul. That I don't see how you could think he was helping you.

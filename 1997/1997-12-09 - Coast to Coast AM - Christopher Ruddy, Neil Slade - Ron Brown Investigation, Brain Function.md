@@ -152,13 +152,13 @@ Well, you said it. I didn't.
 Destruction of evidence of would be, in other words, if they were specific. No, what you said was you said that they noted there was a quote lead. What is it?
 
 [00:13:50] Christopher Ruddy:  
-No, snowstorm.
+Snowstorm.
 
 [00:13:51] Art Bell:  
-Thank you. And that they didn't want to have. Now, if it was really there and not just a byproduct or an artifact because sensitivity was set too high somehow or another, then the destruction of that would, under those circumstances, constitute crime.
+Snowstorm, thank you. And that they didn't want to have. Now, if it was really there and not just a byproduct or an artifact because sensitivity was set too high somehow or another, then the destruction of that would, under those circumstances, constitute a crime. Covering up evidence.
 
 [00:14:13] Christopher Ruddy:  
-Covering up evidence. They admit the first one was destroyed. Now they're saying that what happened was there was a defect in the reusable X-ray cartridge, and they had to do several X-rays to.
+Well, the Air Force admits - they admit the first one was destroyed. Now they're saying that what happened was there was a defect in the reusable X-ray cartridge, and they had to do several X-rays to.
 
 [00:14:25] Art Bell:  
 Okay, so they're claiming then that it was a, as I just suggested, some sort of artifact of the machine being too sensitive or whatever.
@@ -371,10 +371,10 @@ Well, as a matter of fact, Chris, you know me, and I haven't been doing a lot of
 And the actions of the investigators after they find this apparent bullet hole and the failure to do an autopsy, the missing X-rays,
 
 [00:32:24] Art Bell:  
-Not consistent with a professional at all, right?
+Not consistent with a professional at all.
 
 [00:32:29] Christopher Ruddy:  
-And it just raises the red flag and possibilities of cover-up come to mind and things like that. I think it is very, very serious and there's a big problem here that they're not going to get around and there may have to be another autopsy. There wasn't a first one.
+Right. And it just raises the red flag and possibilities of cover-up come to mind and things like that. I think it is very, very serious and there's a big problem here that they're not going to get around and there may have to be another autopsy. There wasn't a first one.
 
 [00:32:51] Art Bell:  
 Yeah. Well, a lot of people, some people after you were on last time, faxed me incredulous, saying, "Why would anybody bother to shoot somebody who was about to die in a plane crash?"

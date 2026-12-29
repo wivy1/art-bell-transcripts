@@ -83,10 +83,10 @@ Yes, turn your radio off, please.
 Okay. Calling you from the Virgin Islands.
 
 [00:16:39] Art Bell:  
-Oh, really? The Virgin Islands. Yes,
+Oh, really? The Virgin Islands.
 
 [00:16:41] Caller 2:  
-Where you have not been yet.
+Yes, where you have not been yet.
 
 [00:16:43] Art Bell:  
 Oh, what do you mean? Oh, you mean why I physically have not come to visit you all? I'm gonna.
@@ -224,7 +224,7 @@ Have you guys any idea how good this song sounds in stereo? Well, you see, I hav
 Well, we're beginning to get some comments. I see on the ghost video, pretty good comments too. Paul says, "Hey, I'm a security camera system guy, Art. The image is spooky, not image burn-in, not a faint passerby. Love it." Let's see. Who else have we got here? Sweet Jenny just says, "Wow," and so forth and so on. These look like pretty good comments. Generally, this is one of the better ghost videos I've ever seen. So if you get an opportunity, knew 24 hours ago this was going to come, and I was just sort of biding my time, counting it down till I could tell you about it. This is a good ghost video. I've been on a real ghost kick, you know, life after deathing lately. Oh, by the way, coming up in this next hour, we have a real serious, credentialed expert on the subject of cloning and the ethics of cloning and all the rest of it. It's going to be very interesting, I suspect. Back to my caller. You're on the air, sir.
 
 [00:25:31] Caller 2:  
-All right.
+Art.
 
 [00:25:32] Art Bell:  
 Yes.
@@ -1277,7 +1277,13 @@ I wouldn't mind at all. But I then ask, what price? There are two ways of asking
 Would you?
 
 [01:37:47] Ronald Munson:  
-If I believe you, I certainly would swallow the pill. Now, the second way of asking that question is: How are we going to get to that point? Are we willing to do what it is that it takes to get to that point? And there, I think we're not quite so sure anymore. There, I think we have to ask: Are we going to have to break a lot of eggs to get to this omelet? If so, maybe we don't want the omelet badly enough to break the eggs that the price is too high to get there.
+If I believe you, I certainly would swallow the pill.
+
+[01:37:50] Art Bell:  
+Mm-hmm.
+
+[01:37:51] Ronald Munson:  
+Now, the second way of asking that question is: How are we going to get to that point? Are we willing to do what it is that it takes to get to that point? And there, I think we're not quite so sure anymore. There, I think we have to ask: Are we going to have to break a lot of eggs to get to this omelet? If so, maybe we don't want the omelet badly enough to break the eggs that the price is too high to get there.
 
 [01:38:16] Art Bell:  
 Is it likely to be too high?
@@ -2117,10 +2123,10 @@ And the downside for the donor, aside from pain,
 The risk of infection.
 
 [02:45:58] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:46:01] Ronald Munson:  
-Sure. There's a very little downside. It's not a pleasant experience. I believe that typically this is a bone marrow is drawn out of a big hollow needle from the hip bone. It's not something that anyone would choose to do for anything less than a serious reason. But on the other hand, it's not something considering that a life is at stake, and presumably in this case, the life of someone is close.
+There's a very little downside. It's not a pleasant experience. I believe that typically this is a bone marrow is drawn out of a big hollow needle from the hip bone. It's not something that anyone would choose to do for anything less than a serious reason. But on the other hand, it's not something considering that a life is at stake, and presumably in this case, the life of someone is close.
 
 [02:46:29] Art Bell:  
 It's a serious reason, it obviously.

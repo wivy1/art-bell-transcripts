@@ -464,7 +464,13 @@ It's unusual because, for the most part, storms tend to move from west to east a
 All right.
 
 [00:17:07] Steven M. Sambol:  
-And now start that circle elongating so it becomes an oval, and still pointing towards the west. Okay, you got an oval, right?
+And now start that circle elongating so it becomes an oval, and still pointing towards the west.
+
+[00:17:19] Art Bell:  
+Okay.
+
+[00:17:19] Steven M. Sambol:  
+Okay, you got an oval, right?
 
 [00:17:20] Art Bell:  
 Right.
@@ -1034,7 +1040,25 @@ Kathleen, how close were you to Father Martin?
 Close enough that some of his intimacies would make the hair on the back of your neck stand up.
 
 [00:52:32] Art Bell:  
-Yes, I know. I was that close as well. Without being able to say everything that I know about it, I will ask you, as I have many others, this question. The third secret of Fatima supposedly has been revealed, as you know. In your opinion, has it really been completely revealed?
+Yes, I know. I was that close as well. Without being able to say everything that I know about it, I will ask you, as I have many others,
+
+[00:52:42] Kathleen A. Keating:  
+Okay.
+
+[00:52:43] Art Bell:  
+This question. The third secret of Fatima supposedly has been revealed,
+
+[00:52:49] Kathleen A. Keating:  
+Mm-hmm.
+
+[00:52:50] Art Bell:  
+As you know.
+
+[00:52:50] Kathleen A. Keating:  
+Mm-hmm. Well-
+
+[00:52:52] Art Bell:  
+In your opinion, has it really been completely revealed?
 
 [00:52:56] Kathleen A. Keating:  
 No, what they released last June was a lie, an outright lie. The document that they released was too long for Sister Lucy to have released it. We know that it was on one piece of paper. It didn't contain any of the specifics regarding the third secret, as far as the chastisements that the earth would see, it made us think that the pope being shot was the fulfillment of the prophecy, when nothing could be further from the truth. It was filled with misconceptions. I was notified by a Vatican intelligence officer before they released that secret exactly that they would be releasing a bunch of gobbledygook that was meant to mislead and to mollycoddle people into thinking that we passed the bullet, it's not going to hit us, we're not doomed as we think we are. And I'll be darned if that document that was released wasn't word for word what the intelligence officer told me.
@@ -1289,13 +1313,19 @@ Yeah, and in Western Nebraska, that looks really odd.
 Way out of place.
 
 [01:09:59] Kathleen A. Keating:  
-Way out of place. And there he was, and he was about six feet, 6′2″, trim, and a good-looking guy. And he said hi. And.
+Way out of place. And there he was, and he was about six feet, 6′2″, trim, and a good-looking guy. And he said hi. And I, I did-
 
 [01:10:14] Art Bell:  
-He said what? Hi there.
+You said what? Hi there?
 
 [01:10:16] Kathleen A. Keating:  
-Yeah, he said hi, and I didn't say a word. I kind of closed the door because I thought, who is this guy? And I got a good look at him, and I thought, oh my God, it's this purported Antichrist, and my heart started going a little bit, and I thought, what do you do? And I looked at my dog. I was hoping that she was going to do something. She couldn't move. She had one paw up in the air. She tried to bark. You could see her trying to move her mouth. Nothing came out.
+Yeah, he said hi, and I didn't say a word. I kind of closed the door because I thought, who is this guy?
+
+[01:10:21] Art Bell:  
+Uh-huh.
+
+[01:10:21] Kathleen A. Keating:  
+And I got a good look at him, and I thought, oh my God, it's this purported Antichrist, and my heart started going a little bit, and I thought, what do you do? And I looked at my dog. I was hoping that she was going to do something. She couldn't move. She had one paw up in the air. She tried to bark. You could see her trying to move her mouth. Nothing came out.
 
 [01:10:45] Art Bell:  
 Nothing.
@@ -1784,13 +1814,25 @@ Absolutely, and it would be very convincing, wouldn't it? And I think that's goi
 Yes, yes. In fact, I talked to somebody earlier today, a very lucid person who claims that he talks with Christ. And you would say he does not.
 
 [01:40:22] Kathleen A. Keating:  
-Well, I wouldn't know. I would have to go through what he's hearing and what has been said to him, and whether it is validated by the fruits of how he lives his life. Sooner or later, if it's not good, that person will bear the fruit of what the vision is-good or bad.
+Well, I wouldn't know. I would have to go through what he's hearing and what has been said to him, and whether it is validated by the fruits of how he lives his life.
+
+[01:40:33] Art Bell:  
+Huh. So-
+
+[01:40:35] Kathleen A. Keating:  
+Sooner or later, if it's not good, that person will bear the fruit of what the vision is-good or bad.
 
 [01:40:44] Art Bell:  
 Oh, brother.
 
 [01:40:45] Kathleen A. Keating:  
-Yeah, and it's going to get real confusing with these end times.
+Yeah.
+
+[01:40:45] Art Bell:  
+So-
+
+[01:40:45] Kathleen A. Keating:  
+And it's going to get real confusing, Art, with these end times.
 
 [01:40:47] Art Bell:  
 Well, that's exactly what I was about to say. That's very confusing. I would automatically presume it was Christ talking to me. Believe me, if a picture started, you wouldn't, huh?
