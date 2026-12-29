@@ -629,7 +629,13 @@ All right. I really want to dive into all of this, but before we leave it, you'r
 Okay.
 
 [01:08:00] Art Bell:  
-And I thought it was a very, very interesting question, and it was as a representative of all of humanity to a type one, two, or three civilization, a good 95% of the people on Earth, you know where I'm going, believe in the God of the Bible. Actually, I'm not sure that's quite an accurate statement, but one form or another, Buddha, God, whatever. Do you believe in such a God?
+And I thought it was a very, very interesting question, and it was as a representative of all of humanity to a type one, two, or three civilization, a good 95% of the people on Earth, you know where I'm going, believe in the God of the Bible.
+
+[01:08:19] Michio Kaku:  
+Mm-hmm.
+
+[01:08:20] Art Bell:  
+Actually, I'm not sure that's quite an accurate statement, but one form or another, Buddha, God, whatever. Do you believe in such a God?
 
 [01:08:31] Michio Kaku:  
 Well, when Jodie Foster was asked that question before that congressional committee, "Do you believe in God?" that was the most embarrassing two minutes of cinema that I've ever sat through. You squirmed for two minutes as she hemmed and hawed, and then finally said, "I answered that. I would have answered it differently. I would have said God by whatever symbols or words you describe the deity, by whatever concepts you ascribe to the deity, this machine, this wormhole machine to the planet Vega, would take you as close as humanly possible to that conception of God. So, God, by whatever symbols, signs, conventions, and mythologies we ascribe to the deity, these machines that we scientists are building are going to take us as close as possible to the deity. Now, let me give you an example. But-

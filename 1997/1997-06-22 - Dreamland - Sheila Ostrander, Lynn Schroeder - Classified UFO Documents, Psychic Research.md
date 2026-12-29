@@ -269,10 +269,10 @@ Well, well, you wonder about a lot of this, but this went on for years and years
 Well, what's come out now, now that the Soviet regime is gone, is that the KGB people now, KGB Major General Oleg Kalugin, has now revealed that the Russian scientists were successful in developing psychic warfare devices, and that they had 500 million ruble budget. I mean, it's enormous amount of money thrown into it, and what they hoped was that they could create exotic weapons, with which the West was totally unfamiliar, and would never be aware that any of these things were turned on them. And they were able to explore the mysterious powers that certain people held, and they were able to find a way to simulate them with machines.
 
 [00:25:07] Art Bell:  
-Well,
+Well, when you look at-
 
 [00:25:08] Sheila Ostrander:  
-When you look at turn them on, you see.
+Then you could turn them on, you see.
 
 [00:25:10] Art Bell:  
 When you look at some events that have occurred in this country, where there is much violence, where leaders have been assassinated, uh huh, ah, you might stop for a moment and wonder if there was remote influencing involved.

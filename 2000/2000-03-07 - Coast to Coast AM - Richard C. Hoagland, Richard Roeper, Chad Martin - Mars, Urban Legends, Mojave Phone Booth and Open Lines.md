@@ -380,7 +380,7 @@ No, no, no, no, no.
 You said that you had word that there were two endings.
 
 [00:24:39] Richard C. Hoagland:  
-This afternoon, this afternoon again, David got confirmation from Disney. This is an official Touchstone campaign, and the person who talked to David says, “I just wish we’d done it a lot earlier.” Because she, and it was a she, realized the enormous PR value of getting the entire Art Bell audience, that's been following our work for the last, you know, what, 5 years, 8 years, 10 years, whatever it is, to go and see this film to find out what the hell they buried.
+This afternoon, this afternoon again, David got confirmation from Disney. This is an official Touchstone campaign, and the person who talked to David says, “I just wish we’d done it a lot earlier.” Because she, and it was a she, realized the enormous PR value of getting the entire Art Bell audience, that's been following our work for the last, you know, what, 5 years, 8 years, 10 years, whatever it is, to go and see this film to find out what the hell they buried in this film.
 
 [00:25:05] Art Bell:  
 Yeah, but Richard, Richard, that might be the reason for the second trailer. That might be the only reason for the second trailer.
@@ -1052,10 +1052,16 @@ Really?
 Really?
 
 [01:10:01] Art Bell:  
-Yeah. And all this is buoyed, of course, by Scream One, Scream, Scream One, Scream Two, Scream Three, Scream Ten, whatever it is, slasher movies. And so everybody's going to be ready to believe it. They
+Yeah. And all this is buoyed, of course, by Scream One, Scream, Scream One, Scream Two, Scream Three, Scream Ten, whatever it is, slasher movies.
+
+[01:10:07] Richard Roeper:  
+Exactly.
+
+[01:10:09] Art Bell:  
+And so everybody's going to be ready to believe it.
 
 [01:10:11] Richard Roeper:  
-Really do, and you know the story. That's a pretty good little cautionary tale, the one about the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
+They really do, and you know the story. That's a pretty good little cautionary tale, the one about the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
 
 [01:11:01] Art Bell:  
 I wonder why Oprah, why they picked Oprah, just because she has some manner of credibility. If it's on Oprah, it's got to be true.

@@ -179,7 +179,13 @@ Yes,
 Is that fair or is that inaccurate?
 
 [00:18:24] Jim Dilettoso:  
-Well, I think it's a fair way to do it when you're trying to tell a story to the general public who is rarely exposed to any kind of UFO story in national media such as USA Today. Multiple sightings, multiple witnesses. Was it one object that could separate and then come back together, or was it multiple objects? And right now we view it as four separate incidents.
+Well, I think it's a fair way to do it when you're trying to tell a story to the general public who is rarely exposed to any kind of UFO story in national media such as USA Today.
+
+[00:18:38] Art Bell:  
+Mm-hmm.
+
+[00:18:40] Jim Dilettoso:  
+Multiple sightings, multiple witnesses. Was it one object that could separate and then come back together, or was it multiple objects? And right now we view it as four separate incidents.
 
 [00:18:53] Art Bell:  
 All right, Jim, hold tight. We'll be right back to you. Bottom of the hour. This is CBC.

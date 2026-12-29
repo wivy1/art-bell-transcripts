@@ -790,8 +790,17 @@ Sure.
 [01:05:53] Caller 7 (Al):  
 I'd like to ask you, Mr. Henry, if you believe that Enki will return, and number two, how much do you know of Apollonius of Tyana, and do you believe it was possible that Apollonius of Tyana was the real teacher of the New Testament? I thank you.
 
-[01:06:17] William Henry:  
-All right. Thank you. All right. Enki, for everyone's information, was part of the Sumerian pantheon, believed to have been an extraterrestrial bioengineer who came to Earth from a planet, twelfth planet in our solar system, called Nibiru, and genetically altered humanity and put us on our present spiritual path.
+[01:06:17] Art Bell:   
+All right.
+
+[01:06:17] William Henry:   
+Thank you.
+
+[01:06:18] Art Bell:   
+All right.
+
+[01:06:19] William Henry:   
+Enki, for everyone's information, was part of the Sumerian pantheon, believed to have been an extraterrestrial bioengineer who came to Earth from a planet, twelfth planet in our solar system, called Nibiru, and genetically altered humanity and put us on our present spiritual path.
 
 [01:06:39] Art Bell:  
 Sitchin's work.
@@ -1061,7 +1070,13 @@ I have read a new book called The Tomb of God.
 Mhm.
 
 [01:23:40] Caller 11:  
-About and I really am into this the story of Mary Magdalene and Joseph of Arimathea. Mhm. And I'd like to know your comments on that. And also, I would like to point out to everybody that the Bible is history, and the word history is a compound word, meaning his story. So you know we can take and we can learn from that, but at the same time, it's stories.
+About and I really am into this the story of Mary Magdalene and Joseph of Arimathea.
+
+[01:23:49] William Henry:  
+Mhm.
+
+[01:23:50] Caller 11:  
+And I'd like to know your comments on that. And also, I would like to point out to everybody that the Bible is history, and the word history is a compound word, meaning his story. So you know we can take and we can learn from that, but at the same time, it's stories.
 
 [01:24:13] William Henry:  
 Thank you. The Tomb of God is another book on Rennes-le-Chateau. It purports to locate the actual tomb of Jesus at Rennes. The idea being that he would have lived out his lifetime after the crucifixion in or near that area, and was up to some pretty sneaky activity there, apparently. And it was a sensational bestseller in England. And we really don't have this type of discussion about Rennes-le-Chateau and the survival of Jesus after the crucifixion in this country as they do in Europe. They're well. They're deeply rooted in the Gnostic tradition there, and are actively pursuing many of these secrets right now. And in fact, I have a book coming out probably next year called Blue Apples, which represents a potential solution to the mystery of Rennes-le-Chateau.

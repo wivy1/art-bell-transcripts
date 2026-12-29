@@ -1771,16 +1771,22 @@ Thank you.
 I wanted to get on the air and talk about the Waco situation, and then the other topic was on the blood situation with that patient in California.
 
 [01:40:08] Art Bell:  
-Yes. We
+Yes.
 
 [01:40:08] Caller 19:  
-Had crystallized blood.
+Who had crystallized blood.
 
 [01:40:10] Art Bell:  
 Yes.
 
 [01:40:10] Caller 19:  
-And I was following the Waco situation, and then I listened to Agent X and you know the series that you did. Right. And I was really intrigued by the whole situation, and I didn't get to follow the whole show because it went for four hours, and I was wondering if you could sort of in the future summarize in a way of what exactly is going on because I'm having a real hard time understanding exactly what you feel about the Waco situation as far as what it meant. And I think I understand. I think what you're saying is that in the Waco situation is you had the standoff, and during the standoff, the people used the force to take care of the situation in the wrong way, and certain individuals in the armed forces, I guess, were used when maybe they shouldn't have been used.
+And I was following the Waco situation, and then I listened to Agent X and you know the series that you did.
+
+[01:40:18] Art Bell:  
+Right.
+
+[01:40:18] Caller 19:  
+And I was really intrigued by the whole situation, and I didn't get to follow the whole show because it went for four hours, and I was wondering if you could sort of in the future summarize in a way of what exactly is going on because I'm having a real hard time understanding exactly what you feel about the Waco situation as far as what it meant. And I think I understand. I think what you're saying is that in the Waco situation is you had the standoff, and during the standoff, the people used the force to take care of the situation in the wrong way, and certain individuals in the armed forces, I guess, were used when maybe they shouldn't have been used.
 
 And so I was wondering if you could sort of clarify on that situation,
 

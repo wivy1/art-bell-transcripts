@@ -394,10 +394,10 @@ Let me interject here.
 Sure,
 
 [00:36:48] Ken Johnston:  
-That was one of the questions a lot of people asked when they look at the pictures I had in my collection: is why is the sky absolutely totally black? And of course, the explanation I was given at the time was with all the brightness on the lunar surface and the astronauts' white spacesuits that you had to step down the focus on it, and not the focus, but the
+That was one of the questions a lot of people asked when they look at the pictures I had in my collection: is why is the sky absolutely totally black? And of course, the explanation I was given at the time was with all the brightness on the lunar surface and the astronauts' white spacesuits that you had to step down the focus on it, and not the focus, but the—
 
 [00:37:08] Art Bell:  
-f-stop,
+The f-stop.
 
 [00:37:09] Ken Johnston:  
 Yeah, the f-stop to the point to where it caused the sky and everything to be totally black. That's the story we were given. That's the explanation I gave up until just recently.
@@ -2024,7 +2024,13 @@ All right.
 Hold on, just a second.
 
 [02:41:29] Art Bell:  
-All right. That was it, huh? Have I ever lived in—hello? Yes, hello.
+All right. That was it, huh? Have I ever lived in—
+
+[02:41:31] Caller 17:  
+Hello?
+
+[02:41:32] Art Bell:  
+Yes, hello.
 
 [02:41:32] Caller 17:  
 Hi. I’m a little bit nervous here.

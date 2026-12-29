@@ -1118,7 +1118,7 @@ He was a veteran broadcaster in my business, devoted, loved the work that he did
 Well, certainly, anti-aging medicine is not about gerontology. We're actually about putting an end to aging as we know it, and no one in anti-aging medicine is interested in keeping people alive on ventilators or keeping people alive in a vegetative state. We're, you know, when that happens, it's time to call in our friend Dr. Kevorkian.
 
 [01:53:28] Art Bell:  
-All right, I'm again, I'm 52. If I were to go to the doctor and I were to go through every regime you might suggest in 1998, what could you do for me? Could you sort of slow my aging? Could you begin to roll me back? What could you do?
+All right, I'm again, I'm 52. If I were to go to the doctor and I were to go through every regime you might suggest in 1998, what could you do for me? Could you sort of slow my aging? Could you begin to roll me back? What could you do for me?
 
 [01:53:46] Ronald Klatz:  
 Probably roll you back a few years.

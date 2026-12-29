@@ -570,7 +570,13 @@ Oh, it's gorgeous.
 And there are and from my house I can see both Kilauea, which I live on, and Mauna Loa, and I actually saw both of them erupt simultaneously when I was in bed one morning.
 
 [00:43:48] Art Bell:  
-Oh, and that didn't move you away, huh? You didn't move away.
+Oh, and that didn't-
+
+[00:43:49] John Dvorak:  
+And it- it was- it was intriguing.
+
+[00:43:49] Art Bell:  
+That didn't move you away, huh? You didn't move away.
 
 [00:43:52] John Dvorak:  
 Oh no! If anything, people come here for eruptions. The eruptions are spectacular. I've never seen anybody not be awed the first time when they see molten rock.
@@ -624,13 +630,13 @@ Okay, so really, when you boil everything you've said down, we just don't unders
 That's right, and we don't even know if the physics of large earthquakes even permit it. For example, scientists talk about something being non-deterministic, or it is determined. For example, the orbit of the moon is determined, and I can tell you when an eclipse is going to happen. All that is deterministic. Earthquakes seem to be non-deterministic, which means we may not have any hope of predicting them.
 
 [00:48:25] Art Bell:  
-I know they
+I know they, they, they-
 
 [00:48:25] John Dvorak:  
-The physics of it. Right.
+That's just the physics of it.
 
 [00:48:26] Art Bell:  
-They've set up lasers looking across mountain ranges and looked for movement, and they've done all these different things, and so you just can't predict.
+Right. They've set up lasers looking across mountain ranges and looked for movement, and they've done all these different things, and so you just can't predict.
 
 [00:48:37] John Dvorak:  
 It certainly isn't possible today.
@@ -1278,7 +1284,7 @@ You would conclude there's something outside the swimming pool producing this cu
 Probably.
 
 [01:29:21] John Dvorak:  
-Okay. Because this current is always pulling you from one side of the pool to the other. And you say, well, there's got to be something outside the pool. So what these people look at are large clusters of galaxies, and they claim that large clusters of galaxies they're all moving in the same direction. And the only way for that coherent motion to happen is that there must be matter, gravitational matter outside the visible universe pulling it. Now, this is very much on the edge. Nobody has come up with any supportive evidence. This is a very minority view, but things like this can certainly change in very short time. So that's a possible way. You might be hearing more about this concept of dark flow. Also, have you talked much about in inflation theory in astronomy?
+Okay. Because this current is always pulling you from one side of the pool to the other. And you say, well, there's got to be something outside the pool. So what these people look at are large clusters of galaxies, and they claim that large clusters of galaxies they're all moving in the same direction. And the only way for that coherent motion to happen is that there must be matter, gravitational matter outside the visible universe pulling it. Now, this is very much on the edge. Nobody has come up with any supportive evidence. This is a very minority view, but things like this can certainly change in very short time. So that's a possible way. You might be hearing more about this concept of dark flow. Also, have you talked much about in inflation theory in astronomy? About the inflation?
 
 [01:30:24] Art Bell:  
 Well, that's where everything's going away from everything, right?
@@ -2177,10 +2183,22 @@ Yes, sir.
 Yes.
 
 [02:28:16] Caller 11 (Dustin):  
-Is there a physical boundary at the edge of the expansion, and if so, what might that be? And further, if so, what might lie beyond that? That. God bless you. I'll take my answer on the air.
+Is there a physical boundary at the edge of the expansion, and if so, what might that be? And further, if so, what might lie beyond
+
+[02:28:32] Art Bell:  
+That.
+
+[02:28:32] Caller 11 (Dustin):  
+That? God bless you. I'll take my answer on the air.
 
 [02:28:36] Art Bell:  
-Thank you. Okay. All of us wonder.
+Thank you.
+
+[02:28:37] John Dvorak:  
+Okay.
+
+[02:28:37] Art Bell:  
+All of us wonder.
 
 [02:28:38] John Dvorak:  
 Well, there is an edge to the universe. The easiest way to think of it is that it's an edge in time. The universe is only so old, and light can only travel so far in that time frame. There is a physical edge to it. There's a wall of radiation, and as I mentioned earlier, it's known as the cosmic microwave background radiation, and we've known about this since 1965. That's as far as radiation is able to go. And that is what you and I say is the universe. And the question is, for many reasons, some observations for inflation theory, there is there must be mass and energy beyond that. And exactly what it is, how similar or different it is from us, that's what people are trying to figure out. But that gets us into the question of the multiverse,

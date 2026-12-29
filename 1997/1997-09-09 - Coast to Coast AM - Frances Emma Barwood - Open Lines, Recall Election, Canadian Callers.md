@@ -1340,10 +1340,10 @@ I'll look it up. Thank you.
 All right, take care.
 
 [01:43:05] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Good morning.
 
 [01:43:08] Caller 19:  
-Good morning. Good morning, Art.
+Good morning, Art.
 
 [01:43:09] Art Bell:  
 How are you?
@@ -3314,13 +3314,13 @@ Let's all write Dan a letter and demand to know the frequency.
 Okay.
 
 [02:54:17] Art Bell:  
-All right. Thanks for the call. That's a true story. Those of you who are perhaps not old enough to remember, Dan Rather, some years ago, was accosted by a man on the street who demanded to know the frequency. Dan, of course, had no idea what he was talking about, or at least made out that way. And the guy was chasing Dan Rather down, wanted to know what the frequency was. West of the Rockies, you're on the air.
+All right. Thanks for the call. That's a true story. Those of you who are perhaps not old enough to remember, Dan Rather, some years ago, was accosted by a man on the street who demanded to know the frequency. Dan, of course, had no idea what he was talking about, or at least made out that way. And the guy was chasing Dan Rather down, wanted to know what the frequency was. West of the Rockies, you're on the air. Hi.
 
 [02:54:48] Caller 37:  
-Hi. Hello.
+Hello.
 
 [02:54:49] Art Bell:  
-Hello. Extinguish the radio.
+Hello. Extinguish thy radio.
 
 [02:54:51] Caller 37:  
 Expect to get through.
@@ -3470,10 +3470,7 @@ Wow.
 Yeah.
 
 [02:59:22] Art Bell:  
-Ah, well, that's quite a story. I don't know how I missed it. Thank you very much. A man who has a dog who gets cats, who are injured. Probably a generally enjoyable job for a dog anyway. Dogs like to chase cats. It's in their nature.
-
-[02:59:46] Art Bell:  
-Hello.
+Ah, well, that's quite a story. I don't know how I missed it. Thank you very much. A man who has a dog who gets cats, who are injured. Probably a generally enjoyable job for a dog anyway. Dogs like to chase cats. It's in their nature. East of the Rockies, you're on the air. Hello. Hello?
 
 [02:59:47] Art Bell (recording):  
 Probably a generally enjoyable job for a dog, anyway.
@@ -3989,10 +3986,10 @@ Maybe I'll prostate myself and watch a little TV. All right. All right. All righ
 All right.
 
 [03:18:17] Art Bell:  
-See ya. No, I haven't seen that commercial yet. McDonald's has done some pretty cute commercials. In fact, commercials are some of the most creative things on television. East of the Rockies, you're on the air.
+See ya. No, I haven't seen that commercial yet. McDonald's has done some pretty cute commercials. In fact, commercials are some of the most creative things on television. East of the Rockies, you're on the air. Hi.
 
 [03:18:31] Caller 46 (Scott):  
-Hi. Hey, this is Scott from Southport, North Carolina. How you doing?
+Hey, this is Scott from Southport, North Carolina. How you doing?
 
 [03:18:35] Art Bell:  
 Okay, Scott.

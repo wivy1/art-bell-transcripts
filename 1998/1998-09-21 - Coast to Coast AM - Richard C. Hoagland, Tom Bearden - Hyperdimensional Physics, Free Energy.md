@@ -1735,8 +1735,17 @@ Once again, here I am. Tom Bearden, who is a nuclear engineer, a retired lieuten
 [01:50:59] Tom Bearden:  
 Yes, what they did is they simply put an interference zone directly on the Thresher, so that normal electromagnetic energy appeared, jamming their controls, jamming the electrical controls, so the sub would not respond to the controls. They simply couldn't direct it to come back up. So, being helpless and without any control, it just sank to crush depth and the hull imploded.
 
-[01:51:25] Art Bell:  
-All right, may I bring up something? Just let me say two things, and either one of you can come in or not. Flight 800, Swissair Flight 111. Now, if you can do that to a submarine, what can you do to an aircraft that is controlled, basically, electronically?
+[01:51:25] Richard C. Hoagland:  
+Art.
+
+[01:51:26] Art Bell:  
+May I bring up something?
+
+[01:51:28] Richard C. Hoagland:  
+Absolutely.
+
+[01:51:28] Art Bell:  
+Just let me say two things, and either one of you can comment or not. Flight 800, Swissair Flight 111. Now, if you can do that to a submarine, what can you do to an aircraft that is controlled, basically, electronically?
 
 [01:51:48] Tom Bearden:  
 Well, you can easily shoot it down, and they've shot down several. The Arrow DC-8 at Gander, Newfoundland, was a direct kill. There's all kind of signatures on that, including an eyewitness that actually saw the streak come down and hit the aircraft. And the hole is in the right fuselage, ahead of the wings. They found the hole, tested it. There's no explosive residues on it, so they killed that on December the 12th, 1985.
@@ -2242,7 +2251,13 @@ I mean disaster. If major problems occur as the physics changes, we've discussed
 Yep.
 
 [02:24:52] Richard C. Hoagland:  
-Well, as Earth changes progress with a changing physics, you need an absolutely surefire mechanism of point-to-point communications. You can't depend on landlines, and you won't be able to depend on the geosynchronous satellites because they've been too exposed. So Iridium and there's other stuff we could bring in later on is this backup. And you cannot go and buy commercially an Iridium contract. We've tried. We wanted to do a beta test for the trip that we're discussing to Egypt in December 31 of this year. We cannot walk in the front door and buy an Iridium contract. And other people who've tried it on our behalf are being mysteriously stonewalled.
+Well, as Earth changes progress with a changing physics, you need an absolutely surefire mechanism of point-to-point communications. You can't depend on landlines, and you won't be able to depend on the geosynchronous satellites because they've been too exposed. So Iridium and there's other stuff we could bring in later on is this backup.
+
+[02:25:14] Art Bell:  
+Wow.
+
+[02:25:14] Richard C. Hoagland:  
+And you cannot go and buy commercially an Iridium contract. We've tried. We wanted to do a beta test for the trip that we're discussing to Egypt in December 31 of this year. We cannot walk in the front door and buy an Iridium contract. And other people who've tried it on our behalf are being mysteriously stonewalled.
 
 [02:25:32] Art Bell:  
 Very interesting.

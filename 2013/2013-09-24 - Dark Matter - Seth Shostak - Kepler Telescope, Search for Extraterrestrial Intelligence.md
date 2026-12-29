@@ -302,7 +302,13 @@ Yeah.
 You know, Jodie Foster was modeled on her, right?
 
 [00:45:59] Seth Shostak:  
-Yes. Well, yes. I mean, that's a complicated thing. I think that the Jodie Foster character Ellie Arroway in the movie Contact was modeled on several people that Carl Sagan knew, and one of them certainly was Jill Tarter. There are others that have been mentioned as well that you know were down the hall from Sagan at Cornell or whatever. So I think it's probably an amalgam of several people. But you know, Jodie Foster's character's father died when she was young. Well, that happened to Jill Tarter. She went into SETI. Well, that happened to Jill Tarter. She had trouble getting money. Well, that happened to Jill Tarter. So, yes.
+Yes. Well, yes. I mean, that's a complicated thing. I think that the Jodie Foster character Ellie Arroway in the movie Contact
+
+[00:46:10] Art Bell:  
+Right. Right.
+
+[00:46:10] Seth Shostak:  
+was modeled on several people that Carl Sagan knew, and one of them certainly was Jill Tarter. There are others that have been mentioned as well that you know were down the hall from Sagan at Cornell or whatever. So I think it's probably an amalgam of several people. But you know, Jodie Foster's character's father died when she was young. Well, that happened to Jill Tarter. She went into SETI. Well, that happened to Jill Tarter. She had trouble getting money. Well, that happened to Jill Tarter. So, yes.
 
 [00:46:41] Art Bell:  
 Contact is actually, I believe for sure, Seth. It's my favorite movie of all time.

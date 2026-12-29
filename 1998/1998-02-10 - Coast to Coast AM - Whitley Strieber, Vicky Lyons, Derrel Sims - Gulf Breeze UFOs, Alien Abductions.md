@@ -956,7 +956,13 @@ Well, Art, this is to me made sense. We did three years' research. Dale Mustard,
 Really,
 
 [01:27:07] Derrel Sims:  
-It's equivalent to one out of three out of every ten astronauts that walk in having a rare drug allergy of the same exact kind. It's never going to happen. In fact, your dentist will laugh at you if you even mention it to him. But we found a lot of stats like that. We found the fluorescence on these people after immediately after their abduction scenarios.
+It's equivalent to one out of three out of every ten astronauts that walk in having a rare drug allergy of the same exact kind. It's never going to happen. In fact, your dentist will laugh at you if you even mention it to him.
+
+[01:27:18] Art Bell:  
+Mm-hmm.
+
+[01:27:19] Derrel Sims:  
+But we found a lot of stats like that. We found the fluorescence on these people after immediately after their abduction scenarios.
 
 [01:27:26] Art Bell:  
 Fluorescence.
@@ -968,7 +974,13 @@ Yes, fluorescence that permeates the skin on contact and it will stay there. It 
 Fluorescence. What is the material made up of?
 
 [01:27:53] Derrel Sims:  
-It's a fluorophore that it's not a phosphorescent thing. It's a fluorophore that will only light up under the excitation of or the use of a black light brought next to it. And what this basically means, we think we can't prove this, of course. We think what it means is that the individual in their abduction scenario has been touched by these beings, and there seems to be an exuding of some kind of fluid, like an oil or something, that penetrates the skin on contact, and it literally colors the skin with a fluorescence.
+It's a fluorophore that it's not a phosphorescent thing. It's a fluorophore that will only light up under the excitation of or the use of a black light brought next to it.
+
+[01:28:06] Art Bell:  
+Uh-huh.
+
+[01:28:06] Derrel Sims:  
+And what this basically means, we think we can't prove this, of course. We think what it means is that the individual in their abduction scenario has been touched by these beings, and there seems to be an exuding of some kind of fluid, like an oil or something, that penetrates the skin on contact, and it literally colors the skin with a fluorescence.
 
 [01:28:27] Art Bell:  
 Wow! Wow!
@@ -1550,10 +1562,10 @@ That's what I'm doing.
 Right. All right. But along that line, then from Hawaii, the following: With the aliens possessing such advanced technical capabilities, wouldn't it be rather easy for them to create a false memory that we would be unable to unlock, even with hypnosis and regression, and that in fact the information Mr. Sims is bringing forth might just as likely be planted?
 
 [02:08:37] Derrel Sims:  
-Well, this is entirely possible. One of the things that was rather amusing in the mass abduction event is I had given Dale a posthypnotic suggestion as well that if he ever came into contact with these beings, to take control of him the same way they do us, and he did. And it was amazing to me that the beings that were present giving the being instructions to get Dale out of the area, the being couldn't do it, and the being was just shaking because Dale was giving it commands mentally, the same way that they give them to us. That suggests to me that the neurology of the beings, especially the smaller ones, seems to be very simplistic and very easy to maneuver. The beings themselves, in my opinion, just based on what I'm finding, seems to have an enormous hierarchy. The ones that we normally come into contact with and see are really low end of the food chain. There's no question of that. But to address back in the other direction for this other guy's question and for this person, there are a few cases where angelic beings apparently, or at least reportedly, and I have to use that term "reported" because we don't know. Reportedly, show up on occasion. This is usually pretty rare when you hear these stories. But in cases where that has occurred, the alien presence, regardless of their rank or ability or whatever they are, they hightail it. Now that, to me, signals some real interesting things. If the story is true, it does.
+Well, this is entirely possible. One of the things that was rather amusing in the mass abduction event is I had given Dale a posthypnotic suggestion as well that if he ever came into contact with these beings, to take control of him the same way they do us, and he did. And it was amazing to me that the beings that were present giving the being instructions to get Dale out of the area, the being couldn't do it, and the being was just shaking because Dale was giving it commands mentally, the same way that they give them to us. That suggests to me that the neurology of the beings, especially the smaller ones, seems to be very simplistic and very easy to maneuver. The beings themselves, in my opinion, just based on what I'm finding, seems to have an enormous hierarchy. The ones that we normally come into contact with and see are really low end of the food chain. There's no question of that. But to address back in the other direction for this other guy's question and for this person, there are a few cases where angelic beings apparently, or at least reportedly, and I have to use that term "reported" because we don't know. Reportedly, show up on occasion. This is usually pretty rare when you hear these stories. But in cases where that has occurred, the alien presence, regardless of their rank or ability or whatever they are, they hightail it. Now that, to me, signals some real interesting things. If the story is true.
 
-[02:10:06] Art Bell:  
-If it is, hello, Art. Ask Derrel about means of protection against these beings. There has to be a way. Let's not portray humans as totally defenseless. I don't think you've done that. You've pointed out that they do have weak points. What is a good defense?
+[02:10:05] Art Bell:  
+It does. It does, if it is. Hello, Art. Ask Derrel about means of protection against these beings. There has to be a way. Let's not portray humans as totally defenseless. I don't think you've done that. You've pointed out that they do have weak points. What is a good defense?
 
 [02:10:25] Derrel Sims:  
 Well, there are resistance techniques that Ann Druffel and others have worked on, and others, and I'm working with a group of people now to explore this because it's important for me to be able to offer somebody if they feel like they need defense techniques to do just that.

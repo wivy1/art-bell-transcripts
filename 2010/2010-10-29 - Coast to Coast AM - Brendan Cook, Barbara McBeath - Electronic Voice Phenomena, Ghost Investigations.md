@@ -834,7 +834,13 @@ Yeah, yeah, I think that's putting it perfectly.
 All right, Jet in Colorado Springs, Colorado says, "Hi, Art, I'm somewhat skeptical about EVPs. Here's my comment and/or question. I realize that I listen to English stations and that shows like yours talk about subjects in English. Are there any other languages found in EVPs?" What about it? Are other languages present?
 
 [01:01:16] Brendan Cook:  
-Yeah, in fact, there'll be a couple of examples of that towards the end of the clips we're going to play tonight, and we're actually going to play them, hoping that somebody can translate them for us.
+Yeah, in fact, there'll be a couple of examples of that towards the end of the clips we're going to play tonight,
+
+[01:01:24] Art Bell:  
+Mm-hmm.
+
+[01:01:24] Brendan Cook:  
+and we're actually going to play them, hoping that somebody can translate them for us.
 
 [01:01:29] Art Bell:  
 Okay, that's certainly fair. What percentage of the time do you get?
@@ -1050,10 +1056,16 @@ Can I see it? Can I see it?
 Okay, there you have it, and I agree. Can I see it? And again, I'm bothered by these children. Gosh.
 
 [01:11:26] Brendan Cook:  
-Well, it almost sounds like a curious kind of voice. Like the child is curious about you know the equipment, the camera. That's why you know, can I see it?
+Well, it almost sounds like a curious kind of voice. Like the child is curious about you know the equipment, the camera.
 
-[01:11:37] Art Bell:  
-And if children have anything, they have lots and lots of curiosity. No question about that. I can vouch for that with my little princess.
+[01:11:34] Art Bell:  
+Mm-hmm.
+
+[01:11:34] Brendan Cook:  
+That's why you know, can I see it?
+
+[01:11:36] Art Bell:  
+Mm-hmm. And if children have anything, they have lots and lots of curiosity. No question about that. I can vouch for that with my little princess.
 
 [01:11:50] Barbara McBeath:  
 She's talking really good, by the way.

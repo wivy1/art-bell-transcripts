@@ -282,10 +282,10 @@ All right. Actually, it's an interesting, interesting question, dear. Thank you.
 Oh, hello, Art.
 
 [00:33:00] Art Bell:  
-Yes, sir. Okay,
+Yes, sir.
 
 [00:33:00] Caller 4:  
-I'm one of those clowns that didn't turn the radio down yet. I'm sorry.
+Okay, I'm one of those clowns that didn't turn the radio down yet. I'm sorry.
 
 [00:33:04] Art Bell:  
 It's all right.
@@ -886,10 +886,10 @@ Oh yes, yes, yes.
 Well, you know, one night here after the fourth, I was listening to that, and you know, it sounded like it'd pop and then it'd go off and come on. I had the same thing over here.
 
 [00:54:44] Art Bell:  
-Yeah, but look, everybody needs to understand, sir. Thank you. That look, this is radio. It begins here in little Pahrump, Nevada. All right, it goes up to a satellite, then it comes back down and is received in Oregon, processed, sent up on yet another satellite, which then comes down in New Jersey, where it is received and then retransmitted on a C band satellite. Then it is received by radio stations around the country, processed and retransmitted to you. Now that's a pretty long chain of things that can go wrong. Not that they do frequently, But things can go wrong, and not every technical failure has the hand of Rockefeller and the Trilateral Commission behind the switch. If you follow me, Wildcard Line, you're on the air.
+Yeah, but look, everybody needs to understand, sir. Thank you. That look, this is radio. It begins here in little Pahrump, Nevada. All right, it goes up to a satellite, then it comes back down and is received in Oregon, processed, sent up on yet another satellite, which then comes down in New Jersey, where it is received and then retransmitted on a C band satellite. Then it is received by radio stations around the country, processed and retransmitted to you. Now that's a pretty long chain of things that can go wrong. Not that they do frequently, But things can go wrong, and not every technical failure has the hand of Rockefeller and the Trilateral Commission behind the switch. If you follow me, Wildcard Line, you're on the air. Hello.
 
 [00:55:43] Caller 13 (Ann):  
-Hello. Hi, Art.
+Hi, Art.
 
 [00:55:44] Art Bell:  
 Yes.
@@ -898,7 +898,13 @@ Yes.
 Excuse me. It's Ann from Southern Quakey State.
 
 [00:55:48] Art Bell:  
-Okay, Southern California. Yes, Ann.
+Okay, Southern-
+
+[00:55:49] Caller 13 (Ann):  
+Southern California.
+
+[00:55:49] Art Bell:  
+Southern California. Yes, Ann.
 
 [00:55:51] Caller 13 (Ann):  
 I just want to mention a couple of things, and then I've got a what if.
@@ -1015,10 +1021,10 @@ I did. Okay. I mean, that's all a bunch of baloney. I mean, do I care if people 
 No, I just was. I guess all of us are a little concerned about you.
 
 [00:58:30] Art Bell:  
-Well, thank you, but that that was nonsense. I mean, it conjures up visions of people skulking about out there in the desert, crawling in fatigues with automatic weapons, closing in on me from every side. Come on, west of the Rockies, you're on the air.
+Well, thank you, but that that was nonsense. I mean, it conjures up visions of people skulking about out there in the desert, crawling in fatigues with automatic weapons, closing in on me from every side. Come on, west of the Rockies, you're on the air. Hello.
 
 [00:58:48] Caller 14 (Buzz):  
-Hello. Good morning, Art. This is Buzz the Radio Spy in Seattle.
+Good morning, Art. This is Buzz the Radio Spy in Seattle.
 
 [00:58:51] Art Bell:  
 Yo, Buzz.
@@ -1087,10 +1093,10 @@ I've already been approached about two dozen times. No, and no.
 Well, curious. At least you're being consistent.
 
 [01:01:09] Art Bell:  
-Yeah, I'm trying to be. Have a good morning, Eric. Take care. Look, there is enough to do. Number one, I don't like television. You know, a motion picture, it might be all right, but I don't like TV generally. You know that, and so I turn it down always. Occasionally, we'll do a newspaper article, you know, a newspaper. As a matter of fact, the I think the Review-Journal in Las Vegas is going to do one here shortly. But I don't like TV, and I this is my medium. I like radio, and I don't want to do anything but radio. And frankly, the people that I see doing TV, who do radio generally, look terrible. Don't transfer in the mediums well. And television is so structured; it is so rehearsed. It's no fun. Radio is fun. I can come on here and do what I want. You know, I can go nuts if I want to. I do sometimes. On television, everything has to be just so so. It's all rehearsed, all pre-done, and it's not fun, so I don't do it. And besides, I get five hours a night, and that is enough. Wildcard line, you're on the air.
+Yeah, I'm trying to be. Have a good morning, Eric. Take care. Look, there is enough to do. Number one, I don't like television. You know, a motion picture, it might be all right, but I don't like TV generally. You know that, and so I turn it down always. Occasionally, we'll do a newspaper article, you know, a newspaper. As a matter of fact, the I think the Review-Journal in Las Vegas is going to do one here shortly. But I don't like TV, and I this is my medium. I like radio, and I don't want to do anything but radio. And frankly, the people that I see doing TV, who do radio generally, look terrible. Don't transfer in the mediums well. And television is so structured; it is so rehearsed. It's no fun. Radio is fun. I can come on here and do what I want. You know, I can go nuts if I want to. I do sometimes. On television, everything has to be just so so. It's all rehearsed, all pre-done, and it's not fun, so I don't do it. And besides, I get five hours a night, and that is enough. Wildcard line, you're on the air. Hello.
 
 [01:02:25] Caller 15 (Jim):  
-Hello. Hello, Art. How you doing?
+Hello, Art. How you doing?
 
 [01:02:27] Art Bell:  
 Okay.
@@ -2086,10 +2092,10 @@ So that's the best thing you've got to tell to the world. Take a deep breath.
 Yeah. Take it easy. Take a breath.
 
 [01:36:00] Art Bell:  
-All right. Thank you very much for the call. And I can tell it's only one step from there to the chairmanship of the UN General Secretary of the UN. Be replacing Boutros Boutros. On my paranoid line, you're on the air.
+All right. Thank you very much for the call. And I can tell it's only one step from there to the chairmanship of the UN General Secretary of the UN. Be replacing Boutros Boutros. On my paranoid line, you're on the air. Hello.
 
 [01:36:17] Caller 28 (Joe):  
-Hello. Hi, Art.
+Hi, Art.
 
 [01:36:17] Art Bell:  
 Hello.
@@ -2372,10 +2378,10 @@ Well, of course not.
 Yeah. Well, then you belong on this line properly. I understand. Thank you very much for the call.
 
 [01:45:28] Art Bell:  
-The police. It is true we pay them, but if you're not doing anything, of course you wouldn't understand that because you're paranoid. But generally, if you're not doing anything wrong, then they are there to protect you, and that would be the proper way to think about it. Not that they are there to get you. But on the other hand, if you write, well, you know, I mean, there are certain things you can do in life that you can expect to bring certain consequences. Like if you have a bumper sticker that says "Cops suck," the likelihood or percentage of likelihood that you're going to get pulled over is going to be significantly higher than the guy who doesn't have that kind of bumper sticker. You know, as one says, "We support the police" or something like that. I don't know if that makes you less likely. It'd be interesting. It'd make an interesting study, wouldn't it? A pro and anti-police bumper sticker car driven around for a year. How many moving violations each vehicle got? Identical vehicles, nearly identical simply different bumper stickers. East of the Rockies, you're on the air.
+The police. It is true we pay them, but if you're not doing anything, of course you wouldn't understand that because you're paranoid. But generally, if you're not doing anything wrong, then they are there to protect you, and that would be the proper way to think about it. Not that they are there to get you. But on the other hand, if you write, well, you know, I mean, there are certain things you can do in life that you can expect to bring certain consequences. Like if you have a bumper sticker that says "Cops suck," the likelihood or percentage of likelihood that you're going to get pulled over is going to be significantly higher than the guy who doesn't have that kind of bumper sticker. You know, as one says, "We support the police" or something like that. I don't know if that makes you less likely. It'd be interesting. It'd make an interesting study, wouldn't it? A pro and anti-police bumper sticker car driven around for a year. How many moving violations each vehicle got? Identical vehicles, nearly identical simply different bumper stickers. East of the Rockies, you're on the air. Hello.
 
 [01:46:37] Caller 30 (Steve):  
-Hello. Hi, Art. Steve from South Dakota.
+Hi, Art. Steve from South Dakota.
 
 [01:46:39] Art Bell:  
 Yes, sir.
@@ -3715,10 +3721,16 @@ When you shoot at the feds, a lot of times they shoot back.
 True.
 
 [02:30:01] Art Bell:  
-All right, sir. Thank you very much. I, you know, it was proper that you are on that line. A lot of people think their guns are going to be confiscated. I am not one of those people. West of the Rockies, you're on the air.
+All right, sir. Thank you very much. I, you know, it was proper that you are on that line. A lot of people think their guns are going to be confiscated. I am not one of those people. West of the Rockies, you're on the air. Hi.
 
 [02:30:13] Caller 46:  
-Hi. Good morning, Art. Good morning from Grand Junction, Colorado.
+Good morning, Art.
+
+[02:30:14] Art Bell:  
+Good morning.
+
+[02:30:14] Caller 46:  
+From Grand Junction, Colorado.
 
 [02:30:16] Art Bell:  
 Yes, sir.
@@ -3744,11 +3756,8 @@ And somehow everybody assumes that when something goes wrong, it's always the Tr
 [02:30:43] Caller 46:  
 I hardly think so. I was in radio for a number of years, just like yourself, there, Art, and I understand all these things too. But what's it like to talk to millions of people every night? What are you on 277 stations now?
 
-[02:30:58] Caller 46:  
-Yeah,
-
 [02:30:58] Art Bell:  
-It's better not to think about. It's neat, it's fun, but it's better not to think about because if you think about it, then you begin to get very nervous and paranoid, and paranoid.
+Yeah. It's better not to think about. It's neat, it's fun, but it's better not to think about because if you think about it, then you begin to get very nervous and paranoid, and paranoid.
 
 [02:31:11] Caller 46:  
 And you start setting up paranoid phone lines, you know, and people start calling in and thinking that they're just as scared as you are to be talking to 12 million people.
@@ -4137,10 +4146,10 @@ All right, my dear.
 Bye bye.
 
 [02:49:49] Art Bell:  
-Thank you. See you later. Way out in Virginia, west of the Rockies, you're on the air.
+Thank you. See you later. Way out in Virginia, west of the Rockies, you're on the air. Hi.
 
 [02:49:54] Caller 53 (Ross):  
-Hi. Hi, Art. This is Ross in Phoenix.
+Hi, Art. This is Ross in Phoenix.
 
 [02:49:56] Art Bell:  
 Yes, sir.

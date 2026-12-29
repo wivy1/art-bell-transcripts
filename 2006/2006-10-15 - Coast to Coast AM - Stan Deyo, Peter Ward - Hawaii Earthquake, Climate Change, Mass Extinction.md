@@ -1283,7 +1283,7 @@ Yeah, that's a tough question. I get involved. I work not only in science but in
 Sure, wherever you can get it, east of the Rockies, you're on the air with Professor Peter Ward. Hello.
 
 [02:22:30] Caller 17 (David):  
-Hello. Hello, this is David from Indiana.
+Hello, this is David from Indiana.
 
 [02:22:32] Art Bell:  
 Hi, David.

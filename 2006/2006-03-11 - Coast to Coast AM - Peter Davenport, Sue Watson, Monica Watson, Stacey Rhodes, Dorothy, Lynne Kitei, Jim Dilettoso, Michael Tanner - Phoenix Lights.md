@@ -176,10 +176,10 @@ Hi. Hi, Art.
 Hi.
 
 [00:23:35] Caller 3:  
-Okay. I have got a theory of how we got down here to Earth.
+Okay. I have got a theory of how we got down here to Earth. Okay.
 
 [00:23:40] Art Bell:  
-Okay. Okay.
+Okay.
 
 [00:23:41] Caller 3:  
 All right. First, Adam and Eve were sent down here, and their job was to procreate and build the Great Pyramid.

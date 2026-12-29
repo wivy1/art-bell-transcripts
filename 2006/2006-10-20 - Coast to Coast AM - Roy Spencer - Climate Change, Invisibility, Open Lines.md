@@ -188,7 +188,13 @@ Well, the concern about the North Polar sea ice cover is that as it melts, since
 Well, it's probably at you know at least a fifty-fifty bet since we neither one of us has the ability to look back, and we didn't have satellites to know if it ever happened before. So, you know, it's kind of like fifty-fifty. I would think, wouldn't you?
 
 [00:38:42] Roy Spencer:  
-Well, now let me make a big-picture comment. The climate system, weather, every drop of rain that falls, every gust of wind, are all acting as part of one huge process that is constantly trying to move heat from where there's too much to where there isn't enough. The atmosphere and the ocean are gigantic heat engines, and what they do best is find a way to get rid of excess heat. It is my belief that we aren't going to see much climate change due to whatever, because I believe that is fundamentally a stabilizing mechanism on the climate. Now, some people point to, well, you know, then how did we get the ice ages? I'm not sure that we have much of a clue at all what caused the ice ages, and I did say earlier in the show that chaotic changes in the climate system are possible, but you know, given like you said, you know, if it's going to happen, if there is the possibility, the best thing mankind can do is be ready for it, so that we can adapt to it.
+Well, now let me make a big-picture comment.
+
+[00:38:45] Art Bell:  
+Sure.
+
+[00:38:45] Roy Spencer:  
+The climate system, weather, every drop of rain that falls, every gust of wind, are all acting as part of one huge process that is constantly trying to move heat from where there's too much to where there isn't enough. The atmosphere and the ocean are gigantic heat engines, and what they do best is find a way to get rid of excess heat. It is my belief that we aren't going to see much climate change due to whatever, because I believe that is fundamentally a stabilizing mechanism on the climate. Now, some people point to, well, you know, then how did we get the ice ages? I'm not sure that we have much of a clue at all what caused the ice ages, and I did say earlier in the show that chaotic changes in the climate system are possible, but you know, given like you said, you know, if it's going to happen, if there is the possibility, the best thing mankind can do is be ready for it, so that we can adapt to it.
 
 [00:39:51] Art Bell:  
 Boy, am I ever in favor of that! All right, well, listen, Doctor, I'm not going to hold you. We've got open lines coming up, but I really, really appreciate your joining us in the first hour, and we will soon have you back to do an entire program. How's that?
@@ -267,7 +273,19 @@ I know, my friend. What I'm trying to get at is, I studied geology and paleontol
 And what was that interesting thing? A direct correlation between the amount of sun they get and
 
 [00:50:23] Caller 1:  
-There was more heat. They had more water. They grew bigger. They grew faster. And this stuff that Mister, what's his name, A. G. Gore is running around saying, "Well, it's because of our SUVs that's causing almost global warming." No, no, no, no, no, no, no. It's not that. It's all the garbage in the universe that's being funneled into the big stove, which is called the sun.
+There was more heat. They had more water. They grew bigger.
+
+[00:50:26] Art Bell:  
+Yes.
+
+[00:50:26] Caller 1:  
+They grew faster.
+
+[00:50:30] Art Bell:  
+Right.
+
+[00:50:30] Caller 1:  
+And this stuff that Mister, what's his name, A. G. Gore is running around saying, "Well, it's because of our SUVs that's causing almost global warming." No, no, no, no, no, no, no. It's not that. It's all the garbage in the universe that's being funneled into the big stove, which is called the sun.
 
 [00:50:57] Art Bell:  
 I see. All right. So this gentleman feels that the sun, like a wood stove, continually gobbling comets and other planetary debris, like a wood stove, is getting hotter and causing global warming. Well, that's a new one on me. But one never knows, I suppose. Let's go to the first-time caller line and say in Beaver Falls, Pennsylvania. Ron, you're on the air.
@@ -438,7 +456,13 @@ Ghost to Ghost. And I had to ask you because you are halfway across the earth fr
 Well, are you sure they're not actually decorating for Christmas? They start that earlier and earlier now.
 
 [01:05:10] Caller 6 (Mister Bill):  
-Right, right. Is the phenomenon in the Philippines? Because I know that people around the world do celebrate Halloween, otherwise known as Samhain. Have you noticed anything extraordinary going on there? Because here in Tucson, things are just - we've never seen this before.
+Right, right. Is the phenomenon in the Philippines? Because I know that people around the world do celebrate Halloween, otherwise known as Samhain. Have you noticed anything extraordinary going on there?
+
+[01:05:25] Art Bell:  
+No.
+
+[01:05:25] Caller 6 (Mister Bill):  
+Because here in Tucson, things are just - we've never seen this before.
 
 [01:05:31] Art Bell:  
 Well, maybe Tucson has turned to the dark side.
@@ -1826,7 +1850,13 @@ I - you know, I started off wanting to follow up on something I told you about a
 No, no. So you'll have to forever wonder or become invisible and actually visit one. Yeah, Can you imagine though actually becoming invisible? For example, would you? I guess you would be able to see nothing of yourself. Somebody suggested you wouldn't have vision; you wouldn't be able to see. But I don't think that's true. I think you would be able to see. You would simply be invisible to everybody else.
 
 [02:08:34] Caller 24 (Jim):  
-I'm not sure quite how that would work, but I guess another element of that is if you know if you do have the ability to manipulate what is seen to make it invisible, then presumably it wouldn't be long before you could. A company is going to market a suit that you could wear that might make you look 20 pounds lighter. And I suspect that would be a pretty good money maker.
+I'm not sure quite how that would work, but I guess another element of that is if you know if you do have the ability to manipulate what is seen to make it invisible, then presumably it wouldn't be long before you could. A company is going to market a suit that you could wear that might make you look 20 pounds lighter.
+
+[02:08:58] Art Bell:  
+Huh.
+
+[02:08:59] Caller 24 (Jim):  
+And I suspect that would be a pretty good money maker.
 
 [02:09:02] Art Bell:  
 Now, I hadn't considered that aspect of it, but people who are really fat, or really skinny, or really short, or really ugly-well, it would certainly even us all out, wouldn't it? Invisibility.
@@ -2027,7 +2057,13 @@ Good morning, Art. Well, yeah, I just want to say thank you. Because of my child
 Well, you're obviously, probably, I shouldn't say obviously. You sound like an American in Great Britain. What are you doing there?
 
 [02:19:54] Caller 27 (Deborah):  
-I fell in love. I was born in Charleston, South Carolina. Lived in New York where I modeled for five years, and I've been in England for seven. And I've got a beautiful little boy, Border Collie. I got the whole English thing. I've even already had my tea this morning.
+I fell in love. I was born in Charleston, South Carolina. Lived in New York where I modeled for five years, and I've been in England for seven. And I've got a beautiful little boy,
+
+[02:20:02] Art Bell:  
+The things we do for love.
+
+[02:20:04] Caller 27 (Deborah):  
+Border Collie. I got the whole English thing. I've even already had my tea this morning.
 
 [02:20:09] Art Bell:  
 My goodness, what time is it in England right now?

@@ -602,7 +602,13 @@ I know what the astronomers say.
 Yeah, and so if you look at what the seismologists say and go back to the records, there were not times of major seismic activity. So since the you have heard that the combined effect of all of the planets on our tides is about one ten thousandth that of the moon alone. So unless there's something else going on, and there may be something mystical or electrical, then I really can't be concerned about this coming lineup except as a beautiful, heavenly view.
 
 [00:49:38] Art Bell:  
-Well, I hope you're right, but it does seem like an awful lot is coming together at once, doesn't it? Yeah, you know, right around that time.
+Well, I hope you're right, but it does seem like an awful lot is coming together at once, doesn't it?
+
+[00:49:45] Jim Berkland:  
+Yeah.
+
+[00:49:46] Art Bell:  
+You know, right around that time.
 
 [00:49:47] Jim Berkland:  
 Go to the past, just like I did with these solar flares, and see what kind of quake activity there was. And I have done that, and it was not a big time. 1982, 1803, and it went back before then. There was just wasn't the big year for quakes. It popped up at 1812 or 1976, 1899. These are big earthquake years.

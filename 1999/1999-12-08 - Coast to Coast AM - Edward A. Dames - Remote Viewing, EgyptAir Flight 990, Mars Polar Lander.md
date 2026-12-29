@@ -839,10 +839,7 @@ I know.
 Every other instance on Aurora, advanced deep space propulsion projects, electrogravitational vehicles, those kinds of things, I was able to say I got this through remote viewing. But in this case, it is something that I was part and parcel of in terms of intelligence collection while I worked at the levels of Office of Secretary of Defense as a scientific and technical intelligence collection officer.
 
 [01:06:32] Art Bell:  
-Enough said.
-
-[01:06:33] Art Bell:  
-All right. This then. Art. What about the people who could avoid being killed by knowing when and where to avoid the terrorist act predicted by Mr. Dames? seems irresponsible not to give out this information. Ron in Mountain View, California.
+Enough said. All right. This then: "Art, what about the people who could avoid being killed by knowing when and where to avoid the terrorist act predicted by Mr. Dames? It seems irresponsible not to give out this information." Ron in Mountain View, California.
 
 [01:06:51] Edward A. Dames:  
 It's a tough call, Art. It's a tough call because I am not sure if I would be able to prevent any death, not even one, for instance, by giving away the attack site, the center of mass of the attack site.

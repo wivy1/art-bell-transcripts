@@ -38,7 +38,13 @@ Well, in 1992, *Newsweek* did a big story on comets and asteroids and things str
 Exactly.
 
 [00:04:55] Whitley Strieber:  
-And they said at that time that there is no threat from any known comet or asteroid in the next 200 years. That's what they said in 1992.
+And they said at that time that there is no threat from any known comet or asteroid in the next 200 years.
+
+[00:05:06] Art Bell:  
+Mm-hmm.
+
+[00:05:07] Whitley Strieber:  
+That's what they said in 1992.
 
 [00:05:09] Art Bell:  
 Are they saying that now?
@@ -973,7 +979,13 @@ Okay, based on what they were saying, which I didn't get into the program, so I 
 Yeah, that I know.
 
 [01:38:40] Caller 3:  
-Okay, the hidden part of it. See, Satan doesn't want people to know exactly what he's doing. Okay, now how this gets into alien entities, I don't know if you've ever heard of Dr. Carl Baugh, out of Texas. Okay, he's an archaeologist, and what he does is he's got a lot of tapes and videos and stuff where he's actually come across, you know, some very interesting facts about which going to the Bible talks about the firmament around the heavens. Okay, and it's a two, it was a two-inch form of water that was what the firmament was, and the occult side of it is from the point that you know when a person commits sin, Art- I'll tell you something else too. I don't want to jump the subject here, but-
+Okay, the hidden part of it. See, Satan doesn't want people to know exactly what he's doing.
+
+[01:38:48] Art Bell:  
+Mm-hmm.
+
+[01:38:49] Caller 3:  
+Okay, now how this gets into alien entities, I don't know if you've ever heard of Dr. Carl Baugh, out of Texas. Okay, he's an archaeologist, and what he does is he's got a lot of tapes and videos and stuff where he's actually come across, you know, some very interesting facts about which going to the Bible talks about the firmament around the heavens. Okay, and it's a two, it was a two-inch form of water that was what the firmament was, and the occult side of it is from the point that you know when a person commits sin, Art- I'll tell you something else too. I don't want to jump the subject here, but-
 
 [01:39:43] Art Bell:  
 Well, I'm not sure what you said in the first part, so don't jump to anything else until you explain to us what you're saying here.

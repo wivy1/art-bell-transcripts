@@ -1640,7 +1640,13 @@ And to the large extent they are, but people will be people, Art, and people kno
 Big bucks.
 
 [01:36:43] Harold Ort:  
-Yeah. And there isn't a broadcaster alive, or I say not a broadcaster, but the cell industry would love to take more of our- Well, they would love 2 meters. Wouldn't they love 440? Sure. So you know we've got to be good boys and girls, and most people, really most people, 99% of the folks I speak with, are staunchly behind Riley Hollingsworth. He's a good man.
+Yeah. And there isn't a broadcaster alive, or I say not a broadcaster, but the cell industry would love to take more of our- Well, they would love 2 meters. Wouldn't they love 440?
+
+[01:36:56] Art Bell:  
+Sure.
+
+[01:36:57] Harold Ort:  
+So you know we've got to be good boys and girls, and most people, really most people, 99% of the folks I speak with, are staunchly behind Riley Hollingsworth. He's a good man.
 
 [01:37:06] Art Bell:  
 Yeah, he is.
@@ -1703,7 +1709,19 @@ There was a recent proposal considered, I guess, seriously, put forth by Alan Di
 Yeah. Could you hear the Gestapo? Sure. Exactly.
 
 [01:39:12] Art Bell:  
-Yeah. That was the rule, and oh, it was strict. Yeah. Then slowly things began to change, and people realized they could talk to each other, kind of like over the neighborhood back fence.
+Yeah. That was the rule, and-
+
+[01:39:13] Harold Ort:  
+Yeah.
+
+[01:39:13] Art Bell:  
+Oh, it was strict.
+
+[01:39:15] Harold Ort:  
+Yeah.
+
+[01:39:15] Art Bell:  
+Then slowly things began to change, and people realized they could talk to each other, kind of like over the neighborhood back fence.
 
 [01:39:23] Harold Ort:  
 Yeah.
@@ -3656,7 +3674,13 @@ Yeah, how are you? I'm from Minneapolis.
 Yes, sir.
 
 [03:22:24] Caller 20 (Brad):  
-And 1500 KSTP, the monster. Yeah. Just wondering here. Did you see the program on? Did we really go to the moon? Did you ever see that?
+And 1500 KSTP.
+
+[03:22:27] Art Bell:  
+The monster.
+
+[03:22:29] Caller 20 (Brad):  
+Yeah. Just wondering here. Did you see the program on? Did we really go to the moon? Did you ever see that?
 
 [03:22:37] Art Bell:  
 I certainly did.

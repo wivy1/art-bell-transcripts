@@ -3341,7 +3341,13 @@ Well, yeah, that would be it.
 Uh-huh.
 
 [02:14:37] Mel Waters:  
-Holy smokes. And then I did something which I thought I would never do, and that is I contacted one of the people that were my contacts when I was in Australia.
+Holy smokes. And then I did something which I thought I would never do,
+
+[02:14:45] Art Bell:  
+What?
+
+[02:14:45] Mel Waters:  
+and that is I contacted one of the people that were my contacts when I was in Australia.
 
 [02:14:51] Art Bell:  
 Okay.
@@ -3503,7 +3509,19 @@ I have a feeling
 Before the bulldozers come in with the suits and the military uniforms.
 
 [02:24:23] Mel Waters:  
-This has been my discussion with the Basque over there. Is that at this point here, it's time to basically come clean on all of this stuff here? Let someone from a university out there. They don't want. I mean, they're just there. You know, I mean, I can't see them profiting by it or anything. It's on public land. I mean, it doesn't belong to them.
+This has been my discussion with the Basque over there. Is that at this point here, it's time to basically come clean on all of this stuff here? Let someone
+
+[02:24:34] Art Bell:  
+Exactly.
+
+[02:24:35] Mel Waters:  
+from a university
+
+[02:24:36] Art Bell:  
+Exactly.
+
+[02:24:36] Mel Waters:  
+out there. They don't want. I mean, they're just there. You know, I mean, I can't see them profiting by it or anything. It's on public land. I mean, it doesn't belong to them.
 
 [02:24:49] Art Bell:  
 A lot of people, of course, probably haven't heard this whole story, and I'll tell you now, Mel. We're going to take this segment and we're going to repeat Mel's Hole Two on Christmas, and so we're going to take the segment we're in right now, play it back then. So Merry Christmas.

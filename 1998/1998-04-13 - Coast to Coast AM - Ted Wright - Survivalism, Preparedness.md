@@ -77,13 +77,19 @@ No, I'll give you the good thing.
 All right.
 
 [00:14:29] Caller 1:  
-You have some of the top notch scientists on the air, and that's what I listen for.
+You have some of the top notch scientists on the air, and that's what I listen for, okay?
 
-[00:14:34] Art Bell:  
-Okay. Okay.
+[00:14:35] Art Bell:  
+Okay.
 
 [00:14:35] Caller 1:  
-You know, top notch astronauts, Mitchell, you know, et cetera, et cetera, right? And then and again, some of the weird things we have to use their own discretion. And I've got to tell you something else. When you had David Oates on one night, I bought, I spent hundreds of dollars on a tape recorder so I could do reverse speech, right?
+You know, top notch astronauts, Mitchell, you know, et cetera, et cetera, right?
+
+[00:14:41] Art Bell:  
+Mm-hmm.
+
+[00:14:42] Caller 1:  
+And then and again, some of the weird things we have to use their own discretion. And I've got to tell you something else. When you had David Oates on one night, I bought, I spent hundreds of dollars on a tape recorder so I could do reverse speech, right?
 
 [00:14:55] Art Bell:  
 Yes.
@@ -980,7 +986,13 @@ Matter of fact, I'm going to have Ed Dames on at the end of next week. You may o
 Right.
 
 [01:10:39] Art Bell:  
-And I'm looking at the scale, and the scale is mR forward slash hour HR.
+And I'm looking at the scale,
+
+[01:10:42] Ted Wright:  
+Yes.
+
+[01:10:42] Art Bell:  
+and the scale is mR slash forward slash hour HR.
 
 [01:10:46] Ted Wright:  
 Right. Right.

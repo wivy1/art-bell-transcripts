@@ -869,7 +869,13 @@ You could really speculate on that, and it didn't make any sense to her at the t
 Right. What would be if you were to speculate? What would be the motive for doing that? Why bring the bridge down? What do you affect when you do that? What's the idea?
 
 [01:23:06] John A. Keel:  
-Well, I, there is another thing that happened when the bridge fell. Was the there was a stoplight at either end of the bridge, and they were stuck on red, so the traffic on the bridge was not moving. It was cluttered with traffic, and these stoplights were not working. So,
+Well, I, there is another thing that happened when the bridge fell. Was the there was a stoplight at either end of the bridge,
+
+[01:23:18] Art Bell:  
+Right.
+
+[01:23:18] John A. Keel:  
+and they were stuck on red, so the traffic on the bridge was not moving. It was cluttered with traffic, and these stoplights were not working. So,
 
 [01:23:30] Art Bell:  
 So in other words, the entire bridge was covered with traffic.
@@ -1319,7 +1325,13 @@ Yeah, and the director did a fine job. He-
 Were you part of it?
 
 [01:56:28] John A. Keel:  
-Not really, because I was undergoing some eye problems and I couldn't go. They shot it in Pennsylvania, and I was supposed to go out there and you know take a cameo part, but I had medical problems and I couldn't go. And otherwise, you'd see me in the movie sitting on a park bench or something. You know how they do that.
+Not really, because I was undergoing some eye problems and I couldn't go. They shot it in Pennsylvania,
+
+[01:56:35] Art Bell:  
+Uh-huh.
+
+[01:56:36] John A. Keel:  
+and I was supposed to go out there and you know take a cameo part, but I had medical problems and I couldn't go. And otherwise, you'd see me in the movie sitting on a park bench or something. You know how they do that.
 
 [01:56:50] Art Bell:  
 Yeah, that's right. It would have been fun, though.
@@ -1394,7 +1406,13 @@ Regarding the pterodactyl picture that I think I put up the 9/11 photo up on the
 With what I've heard, I can now easily see how this is going to make a really, really, really good motion picture. It's got all the elements, and I'm kind of curious. Of course, Richard Gere is in the movie, but who plays you, John?
 
 [02:04:05] John A. Keel:  
-Well, there's also Alan Bates, the English actor, in it, and he does a little cameo. He's very good. He plays an eccentric scientist, and I think the Gere character and his character are sort of a composite of me
+Well, there's also Alan Bates, the English actor, in it,
+
+[02:04:09] Art Bell:  
+Uh-huh.
+
+[02:04:10] John A. Keel:  
+and he does a little cameo. He's very good. He plays an eccentric scientist, and I think the Gere character and his character are sort of a composite of me
 
 [02:04:24] Art Bell:  
 Of you.

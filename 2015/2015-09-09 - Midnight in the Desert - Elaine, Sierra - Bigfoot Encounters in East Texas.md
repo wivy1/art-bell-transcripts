@@ -2070,7 +2070,13 @@ I have to. I agree with you. I think there's so many different descriptions of t
 Sure. Well, you've heard her story. I take it you believe what she says.
 
 [02:24:50] Caller 22:  
-Wholeheartedly. And and you know when she said that she heard them quack. Mhm. I've never heard that before. I have recordings of them quacking, making a quacking sound. I record almost every single night. Yeah. And and you were talking about your recordings and stuff. And you know, if you're ever interested, I can tell you how to get through those recordings in record time. because every night, in fact, I'm recording right now. We record every night here and get some amazing sounds and some their chatter and the talking and and just you know different knocks. I mean, you didn't mention any knocking. Did they knock for you?
+Wholeheartedly. And and you know when she said that she heard them quack.
+
+[02:24:56] Art Bell:  
+Mhm.
+
+[02:24:56] Caller 22:  
+I've never heard that before. I have recordings of them quacking, making a quacking sound. I record almost every single night. Yeah. And and you were talking about your recordings and stuff. And you know, if you're ever interested, I can tell you how to get through those recordings in record time. because every night, in fact, I'm recording right now. We record every night here and get some amazing sounds and some their chatter and the talking and and just you know different knocks. I mean, you didn't mention any knocking. Did they knock for you?
 
 [02:25:26] Elaine:  
 Yeah, I do the tree. They used to answer back, but I don't do that anymore. But I used to knock on wood with them.

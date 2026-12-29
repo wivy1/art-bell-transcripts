@@ -248,7 +248,19 @@ Well, concerning the Y2K problem.
 Yes.
 
 [00:29:33] Caller 4:  
-Up here in Quebec, they sent us out a whole bunch of pamphlets with our bill. I thought this was a kind of proof that it does exist concerning hydroelectricity or electricity in general. They said that they figured that they'll have the problem fixed by the mid 1999, and that brownouts and blackouts should not be a problem. So I thought that was kind of interesting. You know that they put it in black and white, that they do have a problem, and that at the moment they are not, you know, 2000 compliant.
+Up here in Quebec, they sent us out a whole bunch of pamphlets with our bill. I thought this was a kind of proof that it does exist concerning hydroelectricity or electricity in general. They said that they figured that they'll have the problem fixed by the mid 1999,
+
+[00:29:52] Art Bell:  
+Mm.
+
+[00:29:53] Caller 4:  
+and that brownouts and blackouts should not be a problem.
+
+[00:29:56] Art Bell:  
+Mm-hmm.
+
+[00:29:57] Caller 4:  
+So I thought that was kind of interesting. You know that they put it in black and white, that they do have a problem, and that at the moment they are not, you know, 2000 compliant.
 
 [00:30:05] Art Bell:  
 Yeah.
@@ -1967,7 +1979,19 @@ That is true.
 Believe me, I hear from them.
 
 [02:03:00] Caller 19 (Zivia):  
-And what will happen? There is also a misunderstanding about what the rapture is. But what will happen are those human beings who have very much compassion within them, and are of pure thinking, even though they make mistakes as human beings, will be able to shift directly into that dimension when some of these things start happening, not in the beginning, and this will save them on a temporary basis.
+And what will happen? There is also a misunderstanding about what the rapture is. But what will happen are those human beings who have very much compassion within them,
+
+[02:03:19] Art Bell:  
+Yes.
+
+[02:03:20] Caller 19 (Zivia):  
+and are of pure thinking,
+
+[02:03:22] Art Bell:  
+Yes.
+
+[02:03:22] Caller 19 (Zivia):  
+even though they make mistakes as human beings, will be able to shift directly into that dimension when some of these things start happening, not in the beginning, and this will save them on a temporary basis.
 
 [02:03:39] Art Bell:  
 This is also very interesting because it is virtually what Dr. Goldberg said on Sunday. I mean, so this really is very, very interesting.

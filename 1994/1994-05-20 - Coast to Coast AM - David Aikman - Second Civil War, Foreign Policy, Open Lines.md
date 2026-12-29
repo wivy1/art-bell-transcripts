@@ -2858,7 +2858,7 @@ Yeah, Art. Just because Nixon was pardoned, you know, if you pardon Rostenkowski
 Yes, I do know. Uh huh.
 
 [02:55:26] Caller 42:  
-Is they're using that pardon and creating among themselves a privileged nobility.
+What it is, is they're using that pardon and creating among themselves a privileged nobility.
 
 [02:55:34] Art Bell:  
 That certainly, thank you. The way it's going to be perceived by the American people, no question. I'm still trying to set up my debate. I don't know what happened. I lost first. I lost one, then I lost the other. I believe that we had a massive telephone disconnect, so I apologize for that. And on the wild card line, you're on the air.

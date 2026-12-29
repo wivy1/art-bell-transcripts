@@ -1529,10 +1529,10 @@ That's right. Just a million miles an hour, generally blowing out from
 A million miles an hour. So I've read lots of good science fiction where they put up these giant solar sails, and they catch these waves, and pretty soon, before you know it, they're doing darn near the speed of light.
 
 [02:01:30] Ramon E. Lopez:  
-Well, you won't do a speed of light because you'll get up to 1 million miles an hour, which is 400 kilometers.
+Well, you won't do a speed of light because you'll get up to 1 million miles an hour, which is 400 kilometers a second.
 
 [02:01:35] Art Bell:  
-Yeah, I said darn near.
+No, I said- Yeah, I said darn near.
 
 [02:01:37] Ramon E. Lopez:  
 But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse, a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.

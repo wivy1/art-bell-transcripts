@@ -337,8 +337,8 @@ It might. It might. That's how evolutionary jumps are taken, I suppose. You know
 [00:50:53] William Louis McDonald:  
 We'd be making a sacrifice for the species.
 
-[00:51:00] Art Bell:  
-A tough trigger to pull, my friend.
+[00:50:57] Art Bell:  
+Huh. Um, that's a tough trigger to pull, my friend.
 
 [00:51:03] William Louis McDonald:  
 I don't know. Bruce Willis did a great job in that meteorite movie.
@@ -1724,10 +1724,10 @@ Two.
 All right, hold on.
 
 [02:47:09] William Louis McDonald:  
-I can't hear him, Art.
+I can't hear him, Art. What's he saying?
 
 [02:47:10] Art Bell:  
-What's he saying? You can't hear him. Do you think they're a false religion? That aliens are a false religion, as described, would come up in the Bible?
+You can't hear him. Do you think they're a false religion? That aliens are a false religion, as described, would come up in the Bible?
 
 [02:47:18] Caller 9:  
 In Revelation.

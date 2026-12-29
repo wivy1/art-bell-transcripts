@@ -1643,7 +1643,13 @@ Well, just like your book that's coming out here about contacting your spirit gu
 Mm.
 
 [02:11:13] Caller 1 (Sean):  
-Two months ago, I've been just started doing meditations on contacting my spirit guide.
+Two months ago, I've been just started doing meditations
+
+[02:11:17] Sylvia Browne:  
+Right.
+
+[02:11:18] Caller 1 (Sean):  
+On contacting my spirit guide.
 
 [02:11:19] Sylvia Browne:  
 Yes.

@@ -782,7 +782,13 @@ Well, I'm one too. What can I say? I wish I could tell you, but I knew for a fac
 Yes.
 
 [01:13:58] Michael Fumento:  
-There are very intelligent, computer-oriented people, like, as you know, Bill Joy is one. Raymond Kurzweil is another, who think that this is probably what's going to happen, that essentially computers will either rule or else, to some extent, we will combine with computers in a sort of seamless combination, where you kind of really won't be able to tell where the human leaves off and the computer begins.
+There are very intelligent, computer-oriented people, like, as you know, Bill Joy is one. Raymond Kurzweil is another,
+
+[01:14:07] Art Bell:  
+Mm-hmm.
+
+[01:14:08] Michael Fumento:  
+who think that this is probably what's going to happen, that essentially computers will either rule or else, to some extent, we will combine with computers in a sort of seamless combination, where you kind of really won't be able to tell where the human leaves off and the computer begins.
 
 [01:14:26] Art Bell:  
 Well, one has to wonder, for example, Michael, if all of the decisions at a national or even worldwide level were made completely on a logical basis, if human emotion, human jealousies, and all the things that these carbon things have were not a part of the decision making, but only logic-you know, Mr. Spock times ten-then we might have a really different world, Michael, a really different world. Who knows what a computer might design would be, as best you know, for infestations like ourselves.
@@ -1070,7 +1076,13 @@ There is Murphy, and things will go wrong with biotech as well. But the amount o
 Figures.
 
 [01:39:53] Michael Fumento:  
-Yeah, because they stack better, whatever. I don't think it ever caught on. You make a you cross two different you know you cross a kiwi fruit with a watermelon, you can bring that straight to market, and there's no regulation stopping you. Some years ago, people developed a new type of lettuce that turned out to be very harmful to the hands of lettuce pickers, but it was brought straight to market. They didn't bother to test it. Nobody looked at it. Next thing you know, it was harming workers. Well, with biotech plants,
+Yeah, because they stack better, whatever. I don't think it ever caught on.
+
+[01:39:59] Art Bell:  
+Yes.
+
+[01:39:59] Michael Fumento:  
+You make a you cross two different you know you cross a kiwi fruit with a watermelon, you can bring that straight to market, and there's no regulation stopping you. Some years ago, people developed a new type of lettuce that turned out to be very harmful to the hands of lettuce pickers, but it was brought straight to market. They didn't bother to test it. Nobody looked at it. Next thing you know, it was harming workers. Well, with biotech plants,
 
 [01:40:29] Art Bell:  
 How was it harming them, out of curiosity?
@@ -1391,7 +1403,13 @@ Well, what I remember was there was a certain degree of hype there.
 You think so?
 
 [02:00:52] Michael Fumento:  
-Yeah, it did turn out that ultimately, we all know nothing did happen, and I think for even these people who work with it to speculate, time and again we hear about things suddenly becoming either airborne when they're not normally, and Ebola virus naturally is very, very hard to get. Most of the people who contract Ebola, almost all of them, are either health care workers who work with patients' bodily fluids.
+Yeah, it did turn out that ultimately, we all know nothing did happen, and I think for even
+
+[02:00:59] Art Bell:  
+Right.
+
+[02:00:59] Michael Fumento:  
+these people who work with it to speculate, time and again we hear about things suddenly becoming either airborne when they're not normally, and Ebola virus naturally is very, very hard to get. Most of the people who contract Ebola, almost all of them, are either health care workers who work with patients' bodily fluids.
 
 [02:01:22] Art Bell:  
 Right.
@@ -1445,7 +1463,13 @@ So you know, this is how, again, this is a perfect example, to my mind, of biote
 Hmm. Again, you know, the central question, of course, is how ready we are for a biological 9/11, I guess I'm asking, and your answer is you're not sure.
 
 [02:04:44] Michael Fumento:  
-Well, I can't be sure. Even DARPA isn't sure. I mean, DARPA, you know, gives money to promising labs who say we think we can develop this vaccine or that drug or this or that. Again, the CIA is part of it. The FBI is part of it, as far as, you know, preventing these things from happening. We actually co-opted Russia's top bioterror person. He works where I live, I think, in Alexandria, Virginia, Arlington, Virginia. He's working for us now, and instead of developing the weapons, he's developing counters to weapons-
+Well, I can't be sure. Even DARPA isn't sure. I mean, DARPA, you know, gives money to promising labs who say we think we can develop this vaccine or that drug or this or that. Again, the CIA is part of it. The FBI is part of it, as far as, you know, preventing these things from happening. We actually co-opted Russia's top bioterror person. He works where I live, I think, in Alexandria, Virginia, Arlington, Virginia.
+
+[02:05:16] Art Bell:  
+Mm-hmm.
+
+[02:05:16] Michael Fumento:  
+He's working for us now, and instead of developing the weapons, he's developing counters to weapons-
 
 [02:05:22] Art Bell:  
 I guess that's really good.

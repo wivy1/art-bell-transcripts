@@ -566,7 +566,13 @@ Is it according to you the light is actually at the end of everything?
 That's right, and this merges these two ideas into one picture, so that there is an ocean of Nirvana of nothing with a capital N, but it's unstable. It's unstable because of the quantum principle. So in the beginning was the word, and the word was the quantum, which means that nothing is unstable, and it means that it begins to boil, just like water boiling, which is a very interesting quantum effect. And that one bubble was our bubble, and it's expanding at a very rapid rate. And it's about 15 billion light years across the visible universe, anyway. And it means that there are perhaps other bubbles out there. Now you can calculate, as Stephen Hawking has calculated in his book Black Holes and Wormholes, the probability of sliding from one bubble to another.
 
 [00:44:41] Art Bell:  
-All right, we'll get back to bubbles in a second. But before we leave our bubble, let me ask you this: If the Big Bang is as described, then I don't understand how galaxies come to be in collision with each other. In other words, we should all be blown out from the same central point at that instant at roughly the same acceleration.
+All right, we'll get back to bubbles in a second. But before we leave our bubble, let me ask you this: If the Big Bang is as described,
+
+[00:44:52] Michio Kaku:  
+Mm-hmm.
+
+[00:44:53] Art Bell:  
+then I don't understand how galaxies come to be in collision with each other. In other words, we should all be blown out from the same central point at that instant at roughly the same acceleration.
 
 [00:45:13] Michio Kaku:  
 That's right.

@@ -431,7 +431,13 @@ Matt Lauer. But there was an answer to that one, and so that all worked out well
 It is already here. A lot of it. Yeah.
 
 [00:37:57] Art Bell:  
-But even through that, I just I don't consider myself any sort of prophet. I don't know about you. Just intuit and just generally intuitive. That's all. And I think that's the general population. They can feel it.
+But even through that, I just I don't consider myself any sort of prophet. I don't know about you.
+
+[00:38:02] Whitley Strieber:  
+No.
+
+[00:38:02] Art Bell:  
+Just intuit and just generally intuitive. That's all. And I think that's the general population. They can feel it.
 
 [00:38:09] Whitley Strieber:  
 Art. I just look at what I what's there. I don't filter things out. I mean, that's why in the earlier days I was saying there was a lot of good in the close encounter experience. It was possibly dangerous at times and very heavy, and there were things that I knew and that I talked about that had happened that were pretty scary. But basically, there was not too many people getting hurt. I can't say that anymore.
@@ -1067,10 +1073,16 @@ Oh yeah, we're on the edge.
 Have you ever been offered?
 
 [01:54:21] Nick Begich:  
-Yes. And we declined,
+Yes.
+
+[01:54:22] Art Bell:  
+Oh, oh, you-
+
+[01:54:22] Nick Begich:  
+And we declined.
 
 [01:54:23] Art Bell:  
-And you've declined.
+And, and you've declined.
 
 [01:54:24] Nick Begich:  
 Yep, and we've declined because we don't know whether we're being set up for the fall.

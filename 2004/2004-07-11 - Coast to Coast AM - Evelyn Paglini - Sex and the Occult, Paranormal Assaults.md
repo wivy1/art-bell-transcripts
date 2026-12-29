@@ -1611,7 +1611,19 @@ You have to have balance.
 Well,
 
 [01:56:00] Evelyn Paglini:  
-You're not going to go and violate someone. You are not going to take away their free will. To play is to play with a lover or a mate. That's play. But not this. This is sinister.
+You're not going to go and violate someone. You are not going to take away their free will. To play is to play with a lover or a mate.
+
+[01:56:12] Art Bell:  
+Yeah.
+
+[01:56:12] Evelyn Paglini:  
+That's play.
+
+[01:56:13] Art Bell:  
+Yeah.
+
+[01:56:14] Evelyn Paglini:  
+But not this. This is sinister.
 
 [01:56:17] Art Bell:  
 But I can see so many doing it.
@@ -1623,13 +1635,19 @@ That's right. That's the dark side of magic, Art. And for the past seven years, 
 That's right. And again, not too many people admit it. I mean, most people just they say there is no dark side. That's rubbish. But it's actually rubbish to say that.
 
 [01:56:40] Evelyn Paglini:  
-You once a long time ago put out the call. You got me, and I always told you, Art, I would tell it to you like it is, and I have.
+You once a long time ago put out the call. You got me, and I always told you, Art, I would tell it to you like it is.
 
-[01:56:49] Art Bell:  
-You did.
+[01:56:47] Art Bell:  
+That's right.
+
+[01:56:47] Evelyn Paglini:  
+And I have.
+
+[01:56:48] Art Bell:  
+You did. Uh-huh. You did.
 
 [01:56:49] Evelyn Paglini:  
-Uh-huh. You did. I've never let you down. I tell it like it is.
+I've never let you down. I tell it like it is.
 
 [01:56:52] Art Bell:  
 Well, in this whole thing, Evelyn, in compelling people, in influencing people, I just I don't see how and where you draw the line between the ethical and the not ethical. And I don't know if any of it's ethical. And I'm sure there are people who would say, as far as I'm concerned, none of-if it's real, none of it's ethical.

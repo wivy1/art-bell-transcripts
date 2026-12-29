@@ -657,7 +657,13 @@ Wait, you have to hear this funny little story.
 That would be demoralizing.
 
 [00:37:43] Jennifer LaVoie:  
-Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it does. It definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
+Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it does. It definitely demoralizes men.
+
+[00:38:18] Art Bell:  
+I see.
+
+[00:38:19] Jennifer LaVoie:  
+And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
 
 [00:38:28] Art Bell:  
 Oh, message board people are really mean.
@@ -1020,7 +1026,13 @@ I have some theories about that.
 Uh huh. Well, you know, it says here, aside from deceased relatives, what else is being seen in these visions? And when I saw that question, I thought, huh, how about these so-called shadow people?
 
 [01:06:48] Carla Wills-Brandon:  
-Interestingly, a lot of times individuals will share that they see either celestial beings bathed in white light, or what they will see, and this is very interesting. And I'm not just getting this from 1, 2, 3, 10, or 20 people. They will have visions of somebody dressed in black coming to visit them. A lot of times, the person who is getting ready to pass will talk about this. And initially, when they see these people or these visitors, they're startled, frightened at times, but a calmness seems to come over them. Sometimes people will report seeing what would be termed angels. Interesting in a body of research that was done in the 1920s, this individual took accounts from children, and children reported seeing angels, but the children also reported that the angels did not have wings. So people are seeing something at the moment of a passing, and also people who are near to them also are seeing something. I want to share something with you now.
+Interestingly, a lot of times individuals will share that they see either celestial beings bathed in white light, or what they will see, and this is very interesting. And I'm not just getting this from 1, 2, 3, 10, or 20 people.
+
+[01:07:05] Art Bell:  
+Right.
+
+[01:07:06] Carla Wills-Brandon:  
+They will have visions of somebody dressed in black coming to visit them. A lot of times, the person who is getting ready to pass will talk about this. And initially, when they see these people or these visitors, they're startled, frightened at times, but a calmness seems to come over them. Sometimes people will report seeing what would be termed angels. Interesting in a body of research that was done in the 1920s, this individual took accounts from children, and children reported seeing angels, but the children also reported that the angels did not have wings. So people are seeing something at the moment of a passing, and also people who are near to them also are seeing something. I want to share something with you now.
 
 [01:07:58] Art Bell:  
 Sure.
@@ -1229,7 +1241,13 @@ Very common.
 Really?
 
 [01:32:17] Carla Wills-Brandon:  
-Yes. I've had lots of accounts of that, of a sense that something is leaving, or a sense that, oh, I felt him move through me. I felt her move through me. I felt him pass. Yes. And some people also report that after a passing, they will sense the loved one's presence still there somewhere in the room. That's not uncommon at all. And some people have visual experience. Lots and lots of accounts. My husband, who is a, you know, a Texas kind of guy, no nonsense, didn't believe in any of this sort of stuff. Right before he had his own experience at his father's side, right before his father passed, he saw something leave his father's body. My cousin also saw something leave her mother's body, and I've also.
+Yes. I've had lots of accounts of that, of a sense that something is leaving, or a sense that, oh, I felt him move through me. I felt her move through me. I felt him pass.
+
+[01:32:31] Art Bell:  
+Really?
+
+[01:32:32] Carla Wills-Brandon:  
+Yes. And some people also report that after a passing, they will sense the loved one's presence still there somewhere in the room. That's not uncommon at all. And some people have visual experience. Lots and lots of accounts. My husband, who is a, you know, a Texas kind of guy, no nonsense, didn't believe in any of this sort of stuff. Right before he had his own experience at his father's side, right before his father passed, he saw something leave his father's body. My cousin also saw something leave her mother's body, and I've also.
 
 [01:33:15] Art Bell:  
 Were they able to give you any description at all?
@@ -1976,7 +1994,13 @@ That's it. Yes, that's been reported time and time again throughout history, cur
 There was quite a bit of blue in there,
 
 [02:30:23] Carla Wills-Brandon:  
-And that's and typically the colors are white, bluish gray, or sometimes a pastel.
+And that's and typically the colors are white, bluish gray,
+
+[02:30:27] Caller 4:  
+Mm-hmm.
+
+[02:30:28] Carla Wills-Brandon:  
+Or sometimes a pastel.
 
 [02:30:30] Caller 4:  
 Yeah, it was kind of tinged around the edges with white.
@@ -2117,7 +2141,13 @@ See the strong intuitive sense that is being discussed here. It's like an immedi
 You don't think that our minds just find it, do you?
 
 [02:40:45] Carla Wills-Brandon:  
-I think in some situations, yes, that's true. But the adamant sense of intuitively, this is just so obvious. It also sounds like this gentleman has an awful lot of grieving to do. I mean, witnessing a tragedy such as this is going to create for him possibly unfinished business with regard to passings that he's experienced in the past. But and I don't know if this is the case for this gentleman, but oftentimes in situations when we're confronted with death and there are other coincidences happening around us, it seems as if everything makes sense at that moment.
+I think in some situations, yes, that's true. But the adamant sense of intuitively, this is just so obvious. It also sounds like this gentleman has an awful lot of grieving to do. I mean, witnessing a tragedy such as this
+
+[02:41:03] Art Bell:  
+Sure.
+
+[02:41:04] Carla Wills-Brandon:  
+Is going to create for him possibly unfinished business with regard to passings that he's experienced in the past. But and I don't know if this is the case for this gentleman, but oftentimes in situations when we're confronted with death and there are other coincidences happening around us, it seems as if everything makes sense at that moment.
 
 [02:41:31] Art Bell:  
 All right, Wildcard Line, you're on the air with Dr. Wills-Brandon. Good morning.

@@ -1630,13 +1630,28 @@ Yeah.
 Yeah. So that you know, it might not be readily accepted, but it still is a whale of a concept.
 
 [01:45:12] David Darling:  
-And it's a perfectly reasonable one. You know, each step of it is okay. It's perfectly scientific, if you like. It makes sense. You know, so you know maybe that's what we'll do eventually when we get to be very advanced 1 million years hence. We might be seeding, you know, DNA around the galaxy. Either that, or maybe it instructs us how to breathe and enjoy large amounts of carbon dioxide and carbon monoxide and all sorts of chemical mixes and.
+And it's a perfectly reasonable one. You know, each step of it is okay. It's perfectly scientific, if you like. It makes sense. You know, so you know maybe that's what we'll do eventually when we get to be very advanced 1 million years hence. We might be seeding, you know, DNA around the galaxy.
+
+[01:45:30] Art Bell:  
+Either that, or maybe it instructs us how to breathe and enjoy large amounts of carbon dioxide and carbon monoxide and
+
+[01:45:38] David Darling:  
+To cope with, uh, to cope-
+
+[01:45:38] Art Bell:  
+all sorts of chemical mixes and-
 
 [01:45:40] David Darling:  
 Right. Right. So you don't have to get rid of the pollution. You just get used to it.
 
 [01:45:44] Art Bell:  
-You learn to love it like the bomb, uh huh. But the whole anyway, folks, drifting away. But the concept of a message within our DNA, within this so-called we call junk DNA. Maybe it's not junk at all. Maybe oh well. Some would say it once had a purpose, or it may, in our evolutionary path, yet have a purpose, or maybe it's just a message. Ah. All right. That would also suggest, Professor, that we are the aliens, that we were designed in the fashion you suggested possible, and that we basically are the aliens, right?
+You learn to love it like the bomb.
+
+[01:45:45] David Darling:  
+Mm-hmm.
+
+[01:45:46] Art Bell:  
+Uh huh. But the whole anyway, folks, drifting away. But the concept of a message within our DNA, within this so-called we call junk DNA. Maybe it's not junk at all. Maybe oh well. Some would say it once had a purpose, or it may, in our evolutionary path, yet have a purpose, or maybe it's just a message. Ah. All right. That would also suggest, Professor, that we are the aliens, that we were designed in the fashion you suggested possible, and that we basically are the aliens, right?
 
 [01:46:27] David Darling:  
 Well, that we are part alien, at least, yeah. That we are not entirely of this world, as it were. Yeah, yeah. There's certainly that whole aspect to it.
@@ -2276,10 +2291,28 @@ Black triangle. I could have thrown a rock at the damn thing.
 Yeah, yeah, and I know people have seen these things. I know somebody personally who is very much involved in the SETI community who has regularly seen these things out in I think his home is in New Jersey, and he's totally convinced of them. He's plotted the flight paths. He knows they're not regular airliners or anything, and they fit this classic description.
 
 [02:27:39] Art Bell:  
-You've got to stay close to the phone for me. There you go.
+You've got to stay close to the phone for me, please.
+
+[02:27:41] David Darling:  
+Of a large-
+
+[02:27:41] Art Bell:  
+There you go.
 
 [02:27:42] David Darling:  
-Of a large triangle, you know, maybe 200 feet across, something like that. Yes, typical size, yes. Lit up like a Christmas tree. Not hiding. That's the interesting thing about them. They don't seem to be.
+Of a large triangle, you know, maybe 200 feet across, something like that.
+
+[02:27:48] Art Bell:  
+Yes.
+
+[02:27:48] David Darling:  
+Be typical size, you know.
+
+[02:27:49] Art Bell:  
+Yes.
+
+[02:27:50] David Darling:  
+Lit up like a Christmas tree. Not hiding. That's the interesting thing about them. They don't seem to be.
 
 [02:27:55] Art Bell:  
 Well, actually, even beyond that, Professor, NIDS did a study on these triangular craft and found that they tend to frequent the interstate highways.

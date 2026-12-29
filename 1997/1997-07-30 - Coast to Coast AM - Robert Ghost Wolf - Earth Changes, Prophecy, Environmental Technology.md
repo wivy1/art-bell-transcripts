@@ -82,10 +82,10 @@ Oh man, it's just startlingly beautiful.
 Thank you.
 
 [00:08:43] Art Bell:  
-And we'll tell everybody how to get it as the show goes on. All right. Look, there's been a lot of water under the bridge in more ways than one since we last talked. There are things going on that I think are more than just initial little canary type warning signs for humanity, and I don't even know where to start. Linda Moulton Howe had an extended report on Dreamland this last Sunday that I repeated a couple of nights ago on Pfiesteria, this cell from hell thing, which was in the estuaries of North Carolina. Now it is spread into the ocean, surviving very well, thank you, in the salt water, and there are millions, not hundreds of thousands, but millions of fish with large open bleeding sores, dying off the coast. Now that's a fact. This is on
+And we'll tell everybody how to get it as the show goes on. All right. Look, there's been a lot of water under the bridge in more ways than one since we last talked. There are things going on that I think are more than just initial little canary type warning signs for humanity, and I don't even know where to start. Linda Moulton Howe had an extended report on Dreamland this last Sunday that I repeated a couple of nights ago on Pfiesteria, this cell from hell thing, which was in the estuaries of North Carolina. Now it is spread into the ocean, surviving very well, thank you, in the salt water, and there are millions, not hundreds of thousands, but millions of fish with large open bleeding sores, dying off the coast. Now that's a fact.
 
 [00:09:38] Robert Ghost Wolf:  
-The east coast.
+This is on the east coast?
 
 [00:09:39] Art Bell:  
 Yeah, that's on the east coast, and it's spreading up and down the coast at a very rapid pace. And worse yet, it's beginning to be transmitted to human beings, who now, in many areas, simply cannot any longer go in the water. Period. And the only advice they're giving is, if you see dead fish, don't go in the water. That is one item. You can look at Antarctica, where the ozone now is beginning to get so thick and so bad that they're getting actual DNA changes in simple cell organisms. How school children have to wear headgear when they go outside. We've got frogs with a gazillion legs. I had a story of one with 11 legs the other day. I talked to Bob Crane earlier tonight, a couple hours ago, he lives up in Fortuna, California, up where the redwoods are. And he said, "Art, I've never seen anything like it. The leaves are turning yellow and falling off the trees." He said, "This has never, ever, happened before. My crops are ripening early." I just got a message from Salt Lake City saying the NBC affiliate there reported that Fish and Game has spotted migratory birds flying south already. Birds flying south in July, middle of September maybe, but July seasons don't fear the reaper. In other words, everywhere you turn and look at Mother Nature and Earth, something's going on, Robert.
@@ -561,13 +561,43 @@ Well, anybody who calls up tonight and lets us mentions your name, we're going t
 When oh I hear you. When can they call this number?
 
 [01:36:57] Robert Ghost Wolf:  
-They can call right now. There's people on the phones now. All right. Area code nine four six five one six zero six. Let me give it again. Area code five zero nine. No,
+They can call right now. There's people on the phones now.
+
+[01:37:00] Art Bell:  
+All right. So area code—
+
+[01:37:00] Robert Ghost Wolf:  
+509-465-1606.
+
+[01:37:03] Art Bell:  
+Let me give it again. Area code five—
+
+[01:37:04] Robert Ghost Wolf:  
+509.
 
 [01:37:05] Art Bell:  
-I'll give it. Let me give it. Okay. 509 area code. The number is 465-1606. But I'll tell you something. The fifty are going to be gone like in a couple of hours. Then. Probably. Yeah. Then that's it until the book, huh?
+No, I'll give it. Let me give it.
+
+[01:37:07] Robert Ghost Wolf:  
+Okay.
+
+[01:37:07] Art Bell:  
+509 area code. The number is 465-1606. But I'll tell you something. The fifty are going to be gone like in a couple of hours. Then—
+
+[01:37:20] Robert Ghost Wolf:  
+Probably.
+
+[01:37:21] Art Bell:  
+Yeah. Then that's it until the book, huh?
 
 [01:37:24] Robert Ghost Wolf:  
-That's it for now. The Hopi's. Yes. A lot of Hopi prophecies. They go on endless. We could spend a whole night just talking about the Hopi prophecies. But the ones that deal with this specific time, the ones that I speak about on Last Cry, and it looks like I might even come out with a volume 2, because there wasn't enough. There wasn't enough. There was too much to put into the book, into one book. What they see now at this time is that basically we have some time between now and the year 2003. We're going to experience a major shift in energy, whether that's due to the various predictions about electromagnetic fields fluctuating.
+That's it for now. The Hopis.
+
+[01:37:29] Art Bell:  
+Yes.
+
+[01:37:31] Robert Ghost Wolf:  
+There are a lot of Hopi prophecies. They go on endless. We could spend a whole night just talking about the Hopi prophecies. But the ones that deal with this specific time, the ones that I speak about on Last Cry, and it looks like I might even come out with a volume 2, because there wasn't enough. There wasn't enough. There was too much to put into the book, into one book. What they see now at this time is that basically we have some time between now and the year 2003. We're going to experience a major shift in energy, whether that's due to the various predictions about electromagnetic fields fluctuating.
 
 [01:38:21] Art Bell:  
 Your stories about going into the three days of darkness.
@@ -987,7 +1017,13 @@ No. Listen, just listen, please.
 I'm listening, but you're going to have to get it out.
 
 [02:44:32] Caller 4:  
-Okay. What it is is at this time, everything we know of is in a matter state. Matter, and that breaks down to atoms. And what is an atom made up of? A positive, a zero, and a negative charge. The first two signs on the prophecy rock are a plus and a zero. In every cave that is across the United States, and I know a little bit about archaeology, there are signs represented with a circle and a plus sign way before Christians or white men came onto this planet. The same and the same with Australia, and you'll find the plus sign represented by cultures all over the world. Okay, Jesus was teaching the plus sign. The Native Americans knew him without a Bible, as White Cloud, and the prophecy is: is our magnetic field will be altered because of the gravity. The gravity is, Mr. Bell, I've heard you talk about this before. Is actually this Earth is a generator?
+Okay. What it is is at this time, everything we know of is in a matter state. Matter, and that breaks down to atoms. And what is an atom made up of? A positive, a zero, and a negative charge. The first two signs on the prophecy rock are a plus and a zero. In every cave that is across the United States, and I know a little bit about archaeology, there are signs represented with a circle and a plus sign way before Christians or white men came onto this planet. The same and the same with Australia, and you'll find the plus sign represented by cultures all over the world.
+
+[02:45:16] Art Bell:  
+Mm-hmm.
+
+[02:45:17] Caller 4:  
+Okay, Jesus was teaching the plus sign. The Native Americans knew him without a Bible, as White Cloud, and the prophecy is: is our magnetic field will be altered because of the gravity. The gravity is, Mr. Bell, I've heard you talk about this before. Is actually this Earth is a generator?
 
 [02:45:43] Art Bell:  
 No, we're talking about. We've talked certainly about pole shifts, caller. Thank you. And I think you made some reference to that a little bit earlier tonight, didn't you, Robert?

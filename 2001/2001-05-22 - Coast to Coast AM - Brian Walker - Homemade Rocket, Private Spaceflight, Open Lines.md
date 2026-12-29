@@ -635,7 +635,13 @@ Well, actually, it'll react with anything organic, and of course, the different 
 All right, that's what's getting you from what point to what point?
 
 [00:56:14] Brian Walker:  
-Well, that will burn. That will actually, at the beginning of the launch, the rocket itself is hurled upwards off of a pneumatic launcher, and that will give it basically its momentum. And the motor, from the moment the motor's firing, it's actually not trying to lift all this dead weight because the weight is already in motion. But that engine will run for between 85 and 90 seconds, and it's during that time that I accelerate to Mach a little over Mach 4.
+Well, that will burn. That will actually, at the beginning of the launch, the rocket itself is hurled upwards off of a pneumatic launcher.
+
+[00:56:24] Art Bell:  
+Right.
+
+[00:56:24] Brian Walker:  
+And that will give it basically its momentum. And the motor, from the moment the motor's firing, it's actually not trying to lift all this dead weight because the weight is already in motion. But that engine will run for between 85 and 90 seconds, and it's during that time that I accelerate to Mach a little over Mach 4.
 
 [00:56:45] Art Bell:  
 Holy smokes!
@@ -1631,7 +1637,19 @@ So I'm in total favor. I have no problems, and the place where I plan to launch 
 Don't you have to have a license?
 
 [01:51:25] Brian Walker:  
-Well, I will apply for a waiver and say, hey, here's where I want to launch. This is where I want to go, and if the FAA determines that my flight will not cause any threat and danger to existing air traffic, then they're compelled to issue me a waiver. The FAA's concern is not for my general health and well-being; it's for the safety of the general public. That's what they're there for. And more power to them for that. But if it comes down to someone saying, "Well, no, we're not going to let you go," then you know they're basically telling me I'm a prisoner on the planet, and if I want to go off-world, I can't even do that.
+Well, I will apply for a waiver and say, hey, here's where I want to launch. This is where I want to go, and if the FAA determines that my flight will not cause any threat and danger to existing air traffic, then they're compelled to issue me a waiver. The FAA's concern is not for my general health and well-being; it's for the safety of the general public. That's what they're there for.
+
+[01:51:48] Art Bell:  
+Absolutely.
+
+[01:51:48] Brian Walker:  
+And more power to them for that.
+
+[01:51:50] Art Bell:  
+Yeah, yeah.
+
+[01:51:51] Brian Walker:  
+But if it comes down to someone saying, "Well, no, we're not going to let you go," then you know they're basically telling me I'm a prisoner on the planet, and if I want to go off-world, I can't even do that.
 
 [01:52:01] Art Bell:  
 Right.

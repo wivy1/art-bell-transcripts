@@ -646,7 +646,7 @@ Well, you know, it makes me wonder because Bill Gates hasn't called me yet.
 He hasn't?
 
 [00:49:06] Ronald Klatz:  
-And no. And if I had 65 billion good reasons to want to live a long and healthy life, I would certainly be calling anyone I knew who was involved in this area of science. But you're absolutely right, Art. There is going to be a dark underbelly to this science. I don't know what it is yet because right now it's all brand new.
+And no. And if I had 65 billion good reasons to want to live a long and healthy life, I would certainly be calling anyone I knew who was involved in this area of science. But you're absolutely right, Art. There is going to be a dark underbelly to this science. I don't know what it is yet because right now it's all brand new, shiny and clean.
 
 [00:49:26] Art Bell:  
 Well, you just named one aspect of it. I think clearly when this technology becomes available, there'll be the haves and the have-nots, as there always are with everything else.

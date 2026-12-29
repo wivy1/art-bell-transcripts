@@ -1046,10 +1046,13 @@ I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank y
 Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is far beyond what our capabilities or even understanding is at this point.
 
 [01:31:47] Art Bell:  
-All right, let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell.
+All right, let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell. Hi.
 
 [01:31:51] Caller 2:  
-Hi. Hey, Art. Hey, Prudence. How's it going? Hey.
+Hey, Art. Hey, Prudence. How's it going?
+
+[01:31:54] Prudence Calabrese:  
+Hey.
 
 [01:31:55] Art Bell:  
 Where are you, sir?
@@ -1864,10 +1867,10 @@ As a matter of fact, why don't we just do that? Yeah, let's go
 Right.
 
 [02:48:50] Art Bell:  
-All right. East of the Rockies, you're on the air with Whitley Strieber and Art Bell.
+All right. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:48:53] Caller 10 (Felix):  
-Hi. Oh hi. Hey, my name is Felix. I'm calling from Milwaukee.
+[02:48:55] Caller 10 (Felix):  
+Oh hi. Hey, my name is Felix. I'm calling from Milwaukee.
 
 [02:48:58] Art Bell:  
 Hello, Felix.

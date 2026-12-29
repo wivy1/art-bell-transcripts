@@ -731,7 +731,13 @@ That's not necessarily time travel. You know all the different theories of time 
 So you're bending of time, and then you can get into well, what is time really?
 
 [01:17:46] Art Bell:  
-Yes, we could, and maybe we should, because look, this was an event that had not yet occurred. It was in the future. Now, how could I possibly know an event in the future unless the nature of time is not quite what we think it to be?
+Yes, we could, and maybe we should, because look, this was an event that had not yet occurred.
+
+[01:17:52] Lauri Quinn Loewenberg:  
+Right.
+
+[01:17:52] Art Bell:  
+It was in the future. Now, how could I possibly know an event in the future unless the nature of time is not quite what we think it to be?
 
 [01:18:03] Lauri Quinn Loewenberg:  
 Right.
@@ -2300,7 +2306,19 @@ Yes, I'll. It's my phone. I'll take care of that.
 And going to sleep for, you know, when you're, oh, I don't know, stoned or took LSD or whatever. What's the difference?
 
 [02:42:26] Katia Romanoff:  
-Drugs and chemicals affect the dreaming mind. Anything that's going to mess with your mind and the brain waves, the speed of what's going on in there, is going to induce these kinds of states. So we can induce it artificially. You know, if we didn't have this technology, we wouldn't be able to anesthetize people before surgery. Right. For all the same stuff. So he was messing with his mind. Those chemical substances.
+Drugs and chemicals affect the dreaming mind. Anything that's going to mess with your mind and the brain waves, the speed of what's going on in there, is going to induce these kinds of states. So we can induce it artificially.
+
+[02:42:41] Art Bell:  
+Mm-hmm.
+
+[02:42:42] Katia Romanoff:  
+You know, if we didn't have this technology, we wouldn't be able to anesthetize people before surgery.
+
+[02:42:47] Art Bell:  
+That's right.
+
+[02:42:47] Katia Romanoff:  
+It's all the same stuff. So he was messing with his mind. Those chemical substances.
 
 [02:42:53] Art Bell:  
 Well, most of these drugs come from something that's grown in the ground, right?

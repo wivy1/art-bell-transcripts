@@ -421,7 +421,13 @@ Yeah, and what you have there is you have a people who are calling evil good,
 Yeah,
 
 [00:49:41] Jack Ashcraft:  
-Good, evil and you know they justify everything from rape and murder to theft. I mean, pedophilia. All of this is somehow in this twisted worldview that they have. Somehow, a godly thing, and this is what Scripture tells us is going to occur in the world. And you know, I'm going to be politically incorrect here.
+Good, evil and you know they justify everything from rape and murder to theft. I mean, pedophilia.
+
+[00:49:51] Art Bell:  
+Right.
+
+[00:49:51] Jack Ashcraft:  
+All of this is somehow in this twisted worldview that they have. Somehow, a godly thing, and this is what Scripture tells us is going to occur in the world. And you know, I'm going to be politically incorrect here.
 
 [00:50:09] Art Bell:  
 Oh, be my guest.
@@ -887,7 +893,25 @@ Okay.
 I'm just disappointed that this man denies the authority of the Holy See and the false prophet Pope Francis, but will not accept justification by faith alone. But that's not my question.
 
 [01:36:12] Art Bell:  
-Well, let him respond to that, or at least soothe your disappointment. Or not, or not, Father.
+Well, let him respond to that.
+
+[01:36:14] Caller 1 (Matthew):  
+Okay.
+
+[01:36:14] Art Bell:  
+Or at least-
+
+[01:36:15] Caller 1 (Matthew):  
+I'm sorry.
+
+[01:36:15] Art Bell:  
+Soothe, soothe your disappointment.
+
+[01:36:18] Caller 1 (Matthew):  
+Yes, sir.
+
+[01:36:18] Art Bell:  
+Or not, or not, Father.
 
 [01:36:20] Jack Ashcraft:  
 Well, Scripture says we're. I'm getting a little bit of feedback there, Art. Scripture says that we are justified by grace through faith. So I would say that, biblically speaking, you're a little off.

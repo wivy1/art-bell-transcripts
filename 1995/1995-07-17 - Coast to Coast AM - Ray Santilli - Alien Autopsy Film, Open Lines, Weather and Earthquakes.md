@@ -2252,7 +2252,13 @@ Oh, you came in pretty good. I was kind of close to your neck of the woods. I wa
 I must have been blasting in then.
 
 [02:01:28] Caller 29 (D.W.):  
-Yeah, and also the final filter. I've got a set of three-year-old twins. One of them doesn't breathe real well.
+Yeah, and also the final filter.
+
+[02:01:31] Art Bell:  
+Mm-hmm.
+
+[02:01:31] Caller 29 (D.W.):  
+I've got a set of three-year-old twins. One of them doesn't breathe real well.
 
 [02:01:36] Art Bell:  
 Yes, sir.
@@ -3357,7 +3363,13 @@ Oh, I was under the impression that
 No, this was just the autopsy.
 
 [02:59:41] Caller 43 (Danny):  
-Oh, just the autopsy. Oh, okay. Well, I would have to see that, but I think just based on just just the pictures I've seen on the internet, I mean it's they may be authentic, they may be a hoax, but even if they are authentic, they're not compelling enough to change any skeptics' opinions on the subject.
+Oh, just the autopsy.
+
+[02:59:42] Art Bell:  
+Mm-hmm.
+
+[02:59:43] Caller 43 (Danny):  
+Oh, okay. Well, I would have to see that, but I think just based on just just the pictures I've seen on the internet, I mean it's they may be authentic, they may be a hoax, but even if they are authentic, they're not compelling enough to change any skeptics' opinions on the subject.
 
 [03:00:03] Art Bell:  
 Well, that may be so. It may be so, sir. I think these are the best I've ever seen.

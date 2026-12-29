@@ -585,7 +585,13 @@ That which we're moving towards. Yes, in our path back home, what I believe is t
 I'm sorry, the mansion worlds?
 
 [00:43:47] Star Johnsen-Moser:  
-The mansion worlds. Yes, of the higher multidimensional levels that are the promise, the kingdom of heaven. These are the kinds of things that I've seen and.
+The mansion worlds.
+
+[00:43:49] Art Bell:  
+What are those?
+
+[00:43:49] Star Johnsen-Moser:  
+Yes, of the higher multidimensional levels that are the promise, the kingdom of heaven. These are the kinds of things that I've seen and.
 
 [00:44:02] Art Bell:  
 As described, for example, by Robert Monroe, that sort of ascension.

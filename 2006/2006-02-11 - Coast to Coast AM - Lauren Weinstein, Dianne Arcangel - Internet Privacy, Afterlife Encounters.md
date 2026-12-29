@@ -1848,10 +1848,10 @@ Yes.
 Felt with my own fingertips. This is what I'm going to present. I don't want to present anything that I have not myself observed.
 
 [02:16:25] Art Bell:  
-Well, that's good. West of the Rockies, you're on the air with Dianne Arcangel.
+Well, that's good. West of the Rockies, you're on the air with Dianne Arcangel. Hello.
 
 [02:16:30] Caller 4 (Cindy):  
-Hello. Hi, Art. Hi, Dianne.
+Hi, Art. Hi, Dianne.
 
 [02:16:32] Dianne Arcangel:  
 Hi.
@@ -1875,10 +1875,10 @@ I don't think she wanted to answer that. I - she's gone, but I really don't thin
 Okay. Yeah, I would have to know more information in order to help her.
 
 [02:18:02] Art Bell:  
-Okay, the international line. You're on the air with Dianne Arcangel.
+Okay, the international line. You're on the air with Dianne Arcangel. Hi.
 
 [02:18:08] Caller 5 (Dave):  
-Hi. Hi. This is Dave. Hi, Art. Good morning, Dianne.
+Hi. This is Dave. Hi, Art. Good morning, Dianne.
 
 [02:18:12] Dianne Arcangel:  
 Hello, Dave.

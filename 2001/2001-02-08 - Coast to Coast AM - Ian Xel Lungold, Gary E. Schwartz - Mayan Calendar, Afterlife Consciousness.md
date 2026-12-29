@@ -1889,7 +1889,13 @@ Wait a second, sir. Can I ask you a question? Are you conscious?
 Am I conscious? Of course.
 
 [02:27:53] Gary E. Schwartz:  
-But how do I make that assumption? All I'm doing is talking to somebody over the telephone.
+But how do I make that assumption?
+
+[02:27:56] Caller 3 (Michael):  
+How do you assume it?
+
+[02:27:56] Gary E. Schwartz:  
+All I'm doing is talking to somebody over the telephone.
 
 [02:27:58] Caller 3 (Michael):  
 You assume it because you are because we are interacting directly.
@@ -2015,7 +2021,7 @@ Thank you.
 Evening, Doctor Schwartz, or good morning.
 
 [02:38:19] Gary E. Schwartz:  
-Good morning, Gary.
+Good morning, Gary to Gary.
 
 [02:38:21] Caller 5 (Gary):  
 Yes, I was wanting to ask Doctor Schwartz about: Is there any way to maybe communicate with an infant who had, you know, died that would not be able to, would not have been able to communicate at the time of death? Yeah, at the time of death, he was, you know, very, very young, less than a month old.

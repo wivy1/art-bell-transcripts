@@ -3827,7 +3827,7 @@ Are you an over the road truck driver?
 Yes.
 
 [03:23:52] James A. Peters:  
-So have you had any experience with something large splattering on your windshield or anything like that didn't was like anything to be an-
+So have you had any experience with something large splattering on your windshield or anything like that that didn't- was like too big to be an insect or anything?
 
 [03:23:59] Caller 18 (Mike):  
 Yes and no. I've had times you'll be driving along, won't be a cloud in the sky, and you'll get a drop, a couple drops of water on your windshield. But it's one of those things you just kind of figure, you know, maybe a plane flying overhead or something. You don't really think about it, you know.

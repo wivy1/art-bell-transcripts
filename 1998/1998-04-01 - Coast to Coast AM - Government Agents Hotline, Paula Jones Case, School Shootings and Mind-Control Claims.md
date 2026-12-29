@@ -2173,10 +2173,16 @@ Well, I appreciate your being there. Thank you. This was the heartbreaker of all
 Yeah, this is Doug in St. Joseph.
 
 [02:07:34] Art Bell:  
-Hello, Doug. Ah, yes, sir.
+Hello, Doug.
+
+[02:07:35] Caller 21 (Doug):  
+Is this Art?
+
+[02:07:35] Art Bell:  
+Ah, yes, sir.
 
 [02:07:36] Caller 21 (Doug):  
-Oh, hi there. Let me turn the radio off. St.
+Oh, hi, Art. Let me turn the radio off here.
 
 [02:07:38] Art Bell:  
 St. Joseph, Missouri.

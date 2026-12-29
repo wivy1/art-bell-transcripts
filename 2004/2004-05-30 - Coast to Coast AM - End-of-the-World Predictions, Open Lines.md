@@ -520,16 +520,22 @@ So you think that would do the trick?
 Pretty much. I think that's more likely the way things are going right now.
 
 [00:32:23] Art Bell:  
-I'm afraid. I agree with you. I do agree that I think the most likely scenario is by our own hand, one way or the other, by our own hand. And I do understand that MAD or mutual assured destruction, which it definitely is, has present prevented until this moment at least a nuclear exchange and nuclear holocaust and virtually the end of the world. Perhaps as described best by "On the Beach." Remember that. Those of you that saw either the original or the revised and newer edition, both were very, very good, and it could certainly end in about that manner. East of the Rockies, you're on the air.
+I'm afraid. I agree with you. I do agree that I think the most likely scenario is by our own hand, one way or the other, by our own hand. And I do understand that MAD or mutual assured destruction, which it definitely is, has present prevented until this moment at least a nuclear exchange and nuclear holocaust and virtually the end of the world. Perhaps as described best by "On the Beach." Remember that. Those of you that saw either the original or the revised and newer edition, both were very, very good, and it could certainly end in about that manner. East of the Rockies, you're on the air. Hi.
 
-[00:33:08] Caller 7 (Nancy):  
-Hi. Hi, Art.
+[00:33:10] Caller 7 (Nancy):  
+Hi, Art.
 
 [00:33:11] Art Bell:  
 Hello.
 
 [00:33:12] Caller 7 (Nancy):  
-This is Nancy from Worcester, Mile High City.
+This is Nancy from Worcester.
+
+[00:33:14] Art Bell:  
+Nancy.
+
+[00:33:14] Caller 7 (Nancy):  
+Mile High City.
 
 [00:33:15] Art Bell:  
 Yes, ma'am.
@@ -1414,10 +1420,10 @@ And that'll cause the pole flip.
 That? Oh yeah, without a doubt.
 
 [01:13:28] Art Bell:  
-Okay. All right. I've got it. Well, yes, you know, it kind of hit me during the program last night that these, all these various people we've had on, from scientists to people intuitives, to remote viewers, to archaeologists, to, well, like my guest last night, all of them talk about cycles in the same range, 11,000, 13,000 years, right in there, cycles that sort of cleanse the planet and you know, like hitting a reset switch or something. Personally, I think it's going to be our own hand, a scientist inventing some new totally resistant bug. So the first sound of the end of the world might be. That could be it, the end of the world. Wildcard line, you're on the air.
+Okay. All right. I've got it. Well, yes, you know, it kind of hit me during the program last night that these, all these various people we've had on, from scientists to people intuitives, to remote viewers, to archaeologists, to, well, like my guest last night, all of them talk about cycles in the same range, 11,000, 13,000 years, right in there, cycles that sort of cleanse the planet and you know, like hitting a reset switch or something. Personally, I think it's going to be our own hand, a scientist inventing some new totally resistant bug. So the first sound of the end of the world might be. That could be it, the end of the world. Wildcard line, you're on the air. Hello.
 
 [01:14:26] Caller 19 (Robert):  
-Hello. Hello.
+Hello.
 
 [01:14:26] Art Bell:  
 Hi. What is your first?
@@ -2641,13 +2647,19 @@ Yes, Tom.
 Okay. Instead of commenting on the end of the world, I thought I'd give you a comment on how your world will end. Okay. You see, somebody's gonna call you up, and they're gonna go, "Here, kitty, kitty, kitty, kitty." And then the headlines tomorrow will read, "Art Bell Killed in Cat Stampede."
 
 [02:04:56] Art Bell:  
-You know, you're really right on the money, sir. We think, we don't know, but we think that I mean, all of our cats have come to us pretty much out of you know, just out of the desert. And there's this secret little sign out there that flashes from time to time. Cat lovers, cat lovers, and so that wandering cats, just ambling by in the desert, somehow know there, that's the house where the suckers live. And if I go and I hang out there for a little while, I'll have it made. And we think there's some kind of sign like that out there. First-time caller line, you're on the air.
+You know, you're really right on the money, sir. We think, we don't know, but we think that I mean, all of our cats have come to us pretty much out of you know, just out of the desert. And there's this secret little sign out there that flashes from time to time. Cat lovers, cat lovers, and so that wandering cats, just ambling by in the desert, somehow know there, that's the house where the suckers live. And if I go and I hang out there for a little while, I'll have it made. And we think there's some kind of sign like that out there. First-time caller line, you're on the air. Hi.
 
-[02:05:39] Caller 35 (Dave):  
-Hi. Hi. I.
+[02:05:40] Caller 35 (Dave):  
+Hi. I-
 
 [02:05:43] Art Bell:  
-Yes. You're on the air.
+Yes?
+
+[02:05:44] Caller 35 (Dave):  
+Is this Art?
+
+[02:05:44] Art Bell:  
+You're on the air.
 
 [02:05:45] Caller 35 (Dave):  
 Okay. This is Dave from Iowa.
@@ -2926,7 +2938,13 @@ In one aspect, I would have to say, with the amount of different calls you've ha
 Man is the only one who can arrange his own demise. He's the only one who has the intelligence. Better put a question mark after that to destroy himself, to remove every vestige of human presence on Earth. He's the only species that has the power that to do that to himself. West of the Rockies, you're on the air. Hello.
 
 [02:18:27] Caller 39 (Diane):  
-Hello. Hello. Hi, this is Diane from Ocean Park, Washington.
+Hello.
+
+[02:18:28] Art Bell:  
+Hello.
+
+[02:18:28] Caller 39 (Diane):  
+Hi, this is Diane from Ocean Park, Washington.
 
 [02:18:31] Art Bell:  
 Hey, Diane.
@@ -3097,10 +3115,10 @@ Yes. Take care, my friend.
 You too.
 
 [02:25:09] Art Bell:  
-West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hi.
 
 [02:25:11] Caller 42 (Ann):  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:25:12] Art Bell:  
 Yes.
@@ -3619,13 +3637,7 @@ Indeed. Thank you very much.
 All right, thanks, Art.
 
 [02:47:40] Art Bell:  
-Take care. West of the Rockies, you're on the air.
-
-[02:47:42] Art Bell:  
-Hello.
-
-[02:47:44] Art Bell:  
-Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
+Take care. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [02:47:50] Caller 50 (Joe):  
 Hello, Art.

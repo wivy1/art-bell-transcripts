@@ -888,10 +888,10 @@ And there's plants hanging above the television set, and I look up, and the thin
 Invisible shape going through the plants.
 
 [01:03:05] Caller 13:  
-Yeah, it's the only way to explain it. Is if you-
+Yeah, it's the only way I can explain it is if-
 
 [01:03:09] Art Bell:  
-Mean as though you could see the plants moving aside for something that was moving in them.
+You mean as though you could see the plants moving aside for something that was moving in them.
 
 [01:03:14] Caller 13:  
 But it was as if inside the little shape that was moving, it was like a swirled, clear color. Just- you could tell something was there moving really fast, and it was just gone.
@@ -1860,7 +1860,7 @@ Yes.
 [02:08:22] Caller 26 (Therese):  
 And I thought, I'm going to try this. You know, I believed in guardian angels as a kid. What the heck? So I just said, "Oh Lord, please send your angels to protect me and stop this wind." And it immediately stopped.
 
-And my daughter was on her way to school that morning. She was on the way to the bus stop, and she said, "Mom, it was so weird." She said, "It was blowing and everything, and all of a sudden it was just like somebody turned off the switch." So I knew it wasn't my imagination. So that's just a couple of incidents.
+And my daughter was on her way to school that morning. She was on the way to the bus stop, and she said, "Mom, it was so weird." She said, "It was blowing and everything, and all of a sudden it was just like somebody turned off the switch." So I knew it wasn't my imagination. So that's just a couple of incidents that happened.
 
 [02:08:54] Art Bell:  
 Couple of very good stories, and I thank you.

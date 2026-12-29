@@ -1991,10 +1991,16 @@ Yeah, and you see this almost that bad on TV every day. The TV show Tour of Duty
 But look, when I was young, we had on TV people killed Indians by the thousands. I mean, thousands of them. Just boom, boom, boy, and they pull the wagons in a circle and they kill Indians like they were in an arcade,
 
 [02:47:33] Caller 16:  
-Up close and personal.
+Up close and personal?
 
 [02:47:35] Art Bell:  
-Well, I mean, no, I mean, not so much. They pretty much just fell off the horse sometimes in a very spectacular fashion, and sometimes even the horses got shot.
+Well, I mean, no, I mean-
+
+[02:47:36] Caller 16:  
+Did you see blood, guts and gore and veins?
+
+[02:47:38] Art Bell:  
+Not so much. They pretty much just fell off the horse sometimes in a very spectacular fashion, and sometimes even the horses got shot.
 
 [02:47:46] Caller 16:  
 You remember the tail end of the movie? I think it's called The Bounty Hunter. Rutger Hauer.

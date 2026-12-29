@@ -196,8 +196,14 @@ I'm doing all right. You're on the air.
 [00:13:27] Caller 5:  
 Oh, thank you. I think it's great that caught them, and they ought to try them right there,
 
-[00:13:32] Art Bell:  
-Right there in Iraq. Do you think that'll happen?
+[00:13:29] Art Bell:  
+Right there in Iraq.
+
+[00:13:31] Caller 5:  
+Yeah.
+
+[00:13:31] Art Bell:  
+Do you think that'll happen?
 
 [00:13:36] Caller 5:  
 Probably not.

@@ -206,7 +206,13 @@ Using carbon nanotubing C60, for example, which is being developed in the lab an
 Okay, so let's keep it easy. Such a structure from the Earth to geosync orbit is just impossible to contemplate from any number of angles. Number one, let us begin with where would you begin building it on Earth or in space, or would you begin both simultaneously?
 
 [00:36:30] William R. Forstchen:  
-That's the great part of it. Let's look at a different angle. Impossible to conceptualize building it from the Earth's surface after 22,000 miles. Utterly absurd. The idea is to loft up to geosynchronous orbit, a thread made out of carbon nanotube, and then string that thread back down to the equator. Once anchored in place,
+That's the great part of it. Let's look at a different angle. Impossible to conceptualize building it from the Earth's surface after 22,000 miles. Utterly absurd. The idea is to loft up to geosynchronous orbit, a thread made out of carbon nanotube,
+
+[00:36:49] Art Bell:  
+Okay.
+
+[00:36:49] William R. Forstchen:  
+and then string that thread back down to the equator. Once anchored in place,
 
 [00:36:56] Art Bell:  
 By the way, this folks is where it's got to be is at the equator.
@@ -1130,7 +1136,19 @@ Yes.
 I mean, I do believe in being armed. I believe in our right to be armed, and I exercise that.
 
 [01:40:26] William R. Forstchen:  
-That's why when I wrote One Second After, I was thinking top down, still of hoping the influence at the federal level. My thinking has shifted in six years, and I take delight when I get a chance to talk at length with somebody like you, reaching out to a lot of people. Think from the bottom up. Plan for yourself. Plan for your family. Then plan for your neighbors and your friends, and learn to work together. Now, do it now, not later.
+That's why when I wrote One Second After, I was thinking top down, still of hoping the influence at the federal level. My thinking has shifted in six years, and I take delight when I get a chance to talk at length with somebody like you, reaching out to a lot of people. Think from the bottom up. Plan for yourself. Plan for your family. Then plan for your neighbors and your friends,
+
+[01:40:52] Art Bell:  
+Right.
+
+[01:40:52] William R. Forstchen:  
+and learn to work together.
+
+[01:40:54] Art Bell:  
+Right.
+
+[01:40:54] William R. Forstchen:  
+Now, do it now, not later.
 
 [01:40:57] Art Bell:  
 I also have a water well in the ground. That's where we get our water, Professor, and the battery backup and the alternative energy that I've got: wind generator and solar panels. Pull will drive the of the pump in the ground, so I have water, and the and water probably is going to be your first, most important asset. Without water, you don't live.

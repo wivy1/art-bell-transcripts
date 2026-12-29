@@ -209,7 +209,19 @@ Yeah. No, that's right. Okay. So you have researched cases of what you call fera
 Well, originally my interest was that, and I must say I'm not a Bigfoot skeptic. I'm all for Bigfoot, but we have to at least consider the possibility that some of these sightings are actually people.
 
 [00:19:56] Art Bell:  
-Of course, yes. You mean that? Sure, that Bigfoot sightings are actually feral humans.
+Of course, yes.
+
+[00:19:58] Jeffrey Scott Holland:  
+Let's see.
+
+[00:20:00] Art Bell:  
+You mean-
+
+[00:20:00] Jeffrey Scott Holland:  
+Say what?
+
+[00:20:00] Art Bell:  
+You mean that, oh sure, that Bigfoot sightings are actually feral humans.
 
 [00:20:07] Jeffrey Scott Holland:  
 The possibility of that, yes. There's there were four original case studies on the Feral Humans website that I had at the time of the old show, and two of them are from the body of Bigfoot reportings. One of they're both in Kentucky. All of my research at the time was in Kentucky because that's where I was from. It was my focus. But November 5, 1980, in Mason County, Kentucky, a truck driver saw what he described as a humanoid creature with a head of white hair, and he didn't call it a Bigfoot sighting. He didn't think of it in those terms, but the Bigfoot lore built up around it after the fact, of course, and he apparently he didn't get enough of a good glimpse of it to determine because he didn't know what it was. He didn't call it a Bigfoot. But it's interesting to note that there's another case also in Mason County, Kentucky, in October 7, 1980. There's a family who were watching television when they heard their pet rooster outside start crowing, and they went outside to see that there was what he described. The man, the husband of the house, described as a man-like creature,
@@ -2154,7 +2166,13 @@ Are you prepared for the poop? Are you prepared for the zombie poop?
 Yeah, that's a good point. And you know that's something never addressed on the show.
 
 [02:10:43] Caller 19 (Bill):  
-You know what? I know. I just laughed. Well, it's actually not funny.
+You know what? I know. I just laughed.
+
+[02:10:45] Art Bell:  
+Well, you-
+
+[02:10:45] Caller 19 (Bill):  
+But it's actually not funny.
 
 [02:10:46] Art Bell:  
 Yeah, actually not. And zombies probably don't poop because they don't eat.

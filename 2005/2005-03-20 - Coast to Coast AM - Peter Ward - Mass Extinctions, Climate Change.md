@@ -1958,10 +1958,16 @@ Hmm. All right, let's go to the phones and see what love awaits us there. First-
 Hello, am I on?
 
 [02:15:15] Art Bell:  
-Oh, you are? Yes.
+You are, yes.
 
 [02:15:16] Caller 11 (Alan):  
-This is Alan. I'm calling from Dallas. Yes, KLIF.
+This is Alan. I'm calling from Dallas.
+
+[02:15:18] Art Bell:  
+Yes, Alan.
+
+[02:15:18] Caller 11 (Alan):  
+KLIF.
 
 [02:15:19] Art Bell:  
 Oh, KLIF, of course.

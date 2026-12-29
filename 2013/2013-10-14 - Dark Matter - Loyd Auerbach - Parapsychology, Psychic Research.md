@@ -520,7 +520,13 @@ Right.
 Where can you go with that?
 
 [00:55:18] Loyd Auerbach:  
-Well, I mean, whether it's vibrational or that's where we think the electromagnetic field comes in, the geomagnetic field of the Earth. That seems to be the case because we also have hauntings of living people, recordings of living people. I've had many cases where what's reported as the phenomena turns out to be images or sounds or even voices of people who are still alive because it's living people who make those impressions, not deceased people.
+Well, I mean, whether it's vibrational or that's where we think the electromagnetic field comes in, the geomagnetic field of the Earth. That seems to be the case because we also have hauntings of living people, recordings of living people. I've had many cases where what's reported as the phenomena turns out to be images or sounds or even voices of people who are still alive
+
+[00:55:41] Art Bell:  
+Wow.
+
+[00:55:41] Loyd Auerbach:  
+because it's living people who make those impressions, not deceased people.
 
 [00:55:46] Art Bell:  
 And those impressions linger in a place.

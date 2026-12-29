@@ -938,7 +938,13 @@ It's one of those small worded things that makes a difference in the military th
 Okay. Well, while we're on the subject of Ed for a second, Ed seems to have, you know, when we're talking about being able to virtually ask any kind of question, the really deep ones we all want to know about, Ed seems to have gone down more of that road than perhaps anybody else. You think?
 
 [01:05:15] Lyn Buchanan:  
-That is a very seductive road, and many people go down it. The one problem with it is that you have so much pollution in the process that you have really got to know whether or not what you're finding is true.
+That is a very seductive road,
+
+[01:05:21] Art Bell:  
+Yeah.
+
+[01:05:21] Lyn Buchanan:  
+and many people go down it. The one problem with it is that you have so much pollution in the process that you have really got to know whether or not what you're finding is true.
 
 [01:05:39] Art Bell:  
 And then there's that nasty timeline thing, right?
@@ -1256,7 +1262,13 @@ Right, there's a lot of hemming and hawing going on there.
 You bet.
 
 [01:26:21] Lyn Buchanan:  
-The reason I was brought to the unit by General Stubblebine was to do remote influencing on computers, on enemy computers. Okay. The Congress had pretty well put out an edict saying, not no, but you know, expletive deleted no, you will not do mind control, and that's what they saw it as.
+The reason I was brought to the unit by General Stubblebine was to do remote influencing on computers, on enemy computers. Okay. The Congress had pretty well put out an edict saying, not no, but you know, expletive deleted no,
+
+[01:26:48] Art Bell:  
+Uh-huh.
+
+[01:26:49] Lyn Buchanan:  
+you will not do mind control, and that's what they saw it as.
 
 [01:26:53] Art Bell:  
 And well, yeah, you mean they believed enough in it to actually say, don't do it.
@@ -1286,13 +1298,25 @@ Well, the thing was that they told me, I mean, that first day, you know, you wil
 We don't,
 
 [01:28:08] Lyn Buchanan:  
-And so on, and so from the first day, it was just understood that I was to be a remote viewer instead of a remote controller.
+And so on, and so from the first day, it was just understood that I was to be a remote viewer
+
+[01:28:16] Art Bell:  
+Yes.
+
+[01:28:16] Lyn Buchanan:  
+instead of a remote controller.
 
 [01:28:19] Art Bell:  
 Okay, let's go back before that a little bit. Obviously, you had a rep for being able to do remote influencing, and how did you get that? I mean, how did you? What do you know about remote influencing? What have you done, and what can be done?
 
 [01:28:36] Lyn Buchanan:  
-Well, actually, I didn't know that much about it. It was just sort of a natural talent that has always been there, and it came out one fateful day when I got just absolutely flaming angry and sort of cost our government several big big dollars for computer equipment. And I didn't know at the time that this General Stubblebine, who was our commander, you know, of the intelligence forces, had people out who were trained to spot these events, and so you know I wasn't going to.
+Well, actually, I didn't know that much about it. It was just sort of a natural talent that has always been there, and it came out one fateful day when I got just absolutely flaming angry and sort of cost our government several big big dollars for computer equipment. And I didn't know at the time that this General Stubblebine, who was our commander, you know, of the intelligence forces,
+
+[01:29:15] Art Bell:  
+Yes.
+
+[01:29:15] Lyn Buchanan:  
+had people out who were trained to spot these events, and so you know I wasn't going to.
 
 [01:29:23] Art Bell:  
 Are you telling me you got angry, and that anger manifested itself by ruining some computers? Is that what I heard?
@@ -1514,7 +1538,13 @@ Absolutely.
 You agree with that too?
 
 [01:41:28] Lyn Buchanan:  
-I absolutely do. Yeah, you know, oops, when you're swinging a hammer and a nail is one thing. Oops, when you're doing something on a global basis, you don't want an oops at that time.
+I absolutely do. Yeah, you know, oops, when you're swinging a hammer and a nail is one thing. Oops, when you're doing something on a global basis,
+
+[01:41:41] Art Bell:  
+Yes.
+
+[01:41:42] Lyn Buchanan:  
+you don't want an oops at that time.
 
 [01:41:45] Art Bell:  
 No, you don't want an oops, and there could be an oops, right?

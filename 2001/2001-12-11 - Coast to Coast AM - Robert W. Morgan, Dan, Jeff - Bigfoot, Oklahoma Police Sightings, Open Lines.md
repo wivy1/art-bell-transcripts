@@ -269,7 +269,7 @@ And he's got some people under him that are, I'd say, their IQ is above average.
 Perhaps so.
 
 [00:35:24] Caller 5 (Dale):  
-Well, given that, and if he was to go and take out the World Trade Centers, and being like I said, being as intelligent as he is, wouldn't you think he would have a plan B after, in fact, he did what he did?
+Well, given that, and if you was to go and take out the World Trade Centers, and being like I said, being as intelligent as he is, wouldn't you think he would have a plan B after, in fact, he did what he did?
 
 [00:35:41] Art Bell:  
 Oh, absolutely.

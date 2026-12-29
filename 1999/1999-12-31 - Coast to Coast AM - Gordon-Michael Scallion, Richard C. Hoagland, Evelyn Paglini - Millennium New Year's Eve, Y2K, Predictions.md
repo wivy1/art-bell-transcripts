@@ -3102,10 +3102,22 @@ You did order one, anchovies, right?
 No, no anchovies. I can't stand anchovies.
 
 [03:56:56] Art Bell:  
-No. No. All right. Well, all right. You sure you're canceling this order then? No, no, no pizza. All right. Well, all right. Fine. On the international line, you're on the air.
+No?
+
+[03:56:57] Caller 20:  
+No.
+
+[03:56:57] Art Bell:  
+All right. Well, all right. You sure you're canceling this order then?
+
+[03:57:01] Caller 20:  
+No, I'm- no, no pizza.
+
+[03:57:03] Art Bell:  
+All right. Well, all right. Fine. On the international line, you're on the air. Hello.
 
 [03:57:09] Caller 21 (Dave):  
-Hello. Yeah, this is Dave from London, Ontario, calling.
+Yeah, this is Dave from London, Ontario, calling.
 
 [03:57:12] Art Bell:  
 Dave, we're trying to hold this line for you.
@@ -6467,13 +6479,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, "Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go." And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
 [05:49:37] Caller 49 (Chris):  
-Oh, you ought to, especially around actually later this month or early in February.
-
-[05:49:43] Art Bell:  
-You'd have that
-
-[05:49:44] Caller 49 (Chris):  
-Time to come up here
+Oh, you ought to, especially around actually later this month or early in February. Be the best time to come up here.
 
 [05:49:45] Art Bell:  
 When she's hovering around 60 or 65 below?
@@ -6882,10 +6888,16 @@ Yes.
 And apparently on their new album, CD, whatever, they have a song called "Dreadmonboogaloo."
 
 [06:06:45] Art Bell:  
-Do indeed. I've got a copy of it here. Okay, and they and they use Ross Mitchell, my announcer, East of the Rockies, West Western Rockies, Wild Card Line. Okay, Walt says that the name of the song is based
+They do indeed. I've got a copy of it here.
 
-[06:07:00] Caller 54:  
-On the reggae expression "dread," which means the beard or cool. So a dread man is sort of a dude in the know. That part of the title was inspired by Art Powell, who is the host of a late night AM radio show. We tune in after working in the studio.
+[06:06:48] Caller 54:  
+Okay, originally-
+
+[06:06:49] Art Bell:  
+And they and they use Ross Mitchell, my announcer, East of the Rockies, West- West of the Rockies, Wild Card Line.
+
+[06:06:55] Caller 54:  
+Okay, Walt says that the name of the song is based on the reggae expression "dread," which means the beard or cool. So a dread man is sort of a dude in the know. That part of the title was inspired by Art Powell, who is the host of a late night AM radio show. We tune in after working in the studio.
 
 [06:07:15] Art Bell:  
 I know. I was so honored by that. I mean, ZZ Top. That's a sort of a way of being immortalized.

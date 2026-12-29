@@ -221,7 +221,7 @@ Well, this particular time, I was 19. I'm a long-time abductee. I was water skii
 And you noticed this along with everything else that well came out.
 
 [00:27:33] Caller 2 (Rod):  
-Yes. Yeah. Scared me to death because.
+Yes. Yeah. Scared me to death because this-
 
 [00:27:36] Art Bell:  
 Yeah. Oh, that wouldn't be. Listen. Any time you sneeze up plastic, it's got to be or whatever in the hell it was.
@@ -2276,10 +2276,10 @@ I guess you know.
 No guessing. No, no guessing.
 
 [02:08:07] Caller 20 (Philip):  
-No guessing.
+No guess- Okay, fine, I'm-
 
 [02:08:08] Art Bell:  
-Ra would agree with me. You're- you either are or you aren't.
+Ra, Ra would agree with me. You're- you either are or you aren't.
 
 [02:08:13] Caller 20 (Philip):  
 Yes. Okay. I guess I'm an alien.
@@ -2642,7 +2642,13 @@ Ah, all right. Well, I see then how you reached that conclusion. I don't know. I
 Hello, Art.
 
 [02:29:42] Art Bell:  
-Turn your radio off, please. Okay, good.
+Turn your radio off, please.
+
+[02:29:43] Caller 25 (Ron):  
+It is.
+
+[02:29:43] Art Bell:  
+Okay, good.
 
 [02:29:44] Caller 25 (Ron):  
 Hello, Art.

@@ -425,7 +425,13 @@ Yes, sir. Turn your John, John, John. Turn off your radio.
 Yeah, hang on, Art.
 
 [00:33:27] Art Bell:  
-I'll wait. You see, you get all confused just like he did if you don't turn your radio off. Okay. Yes. Okay, John. Go ahead.
+I'll wait. You see, you get all confused just like he did if you don't turn your radio off.
+
+[00:33:32] Caller 8 (John):  
+Okay.
+
+[00:33:32] Art Bell:  
+Yes. Okay, John. Go ahead.
 
 [00:33:35] Caller 8 (John):  
 I don't know.
@@ -506,10 +512,10 @@ Yeah.
 How can we talk about it if we don't know what it is?
 
 [00:36:07] Caller 9:  
-Well, because the thing is that there's a lot of things about the Mayan culture that are not explained in the even in the Book of Mormon, and that are like, for instance, the Mayan calendar. I'm really
+Well, because the thing is that there's a lot of things about the Mayan culture that are not explained in the even in the Book of Mormon, and that are like, for instance, the Mayan calendar. Where did that come from?
 
 [00:36:26] Art Bell:  
-Where did it come from? All right. See, the guest last night said that we were just going to have the anniversary of the arithmetic you applied to Mayan calendar to get out so far, and you would just start a new one.
+I'm really- Where did it come from? All right. See, the guest last night said that we were just going to have the anniversary of the arithmetic you applied to Mayan calendar to get out so far, and you would just start a new one.
 
 [00:36:38] Caller 9:  
 Right. Well,
@@ -1444,7 +1450,13 @@ And I think it's like 300,000, 450,000 people a year. They say it's costing us l
 Yeah.
 
 [01:55:15] Gerald Celente:  
-Yet the prisons are filled with you know people selling marijuana, and you know what's going on here? Marijuana? You put all the hard drugs together, all of them: cocaine, heroin. You're talking about 5,000 people a year. So what's the sense? I don't understand.
+Yet the prisons are filled with you know people selling marijuana, and you know what's going on here? Marijuana? You put all the hard drugs together, all of them: cocaine, heroin. You're talking about 5,000 people a year.
+
+[01:55:31] Art Bell:  
+Dying.
+
+[01:55:31] Gerald Celente:  
+So what's the sense? I don't understand. If somebody could explain to me-
 
 [01:55:33] Art Bell:  
 Well, I do. I do. I do. The power structure in America regards drugs with some reason as anti productive, anti capitalistic, anti productive. In other words, get high, get lazy, don't go out, get a job, sit back, contemplate the nature of the world or your navel or whatever. But that's not productive. Ultimately, that's not good for America. That's not good for the way our economy works if people get high and lazy. And that's why we have laws against it. What do you think? Is that true?
@@ -1513,7 +1525,10 @@ So yeah, I did. I withdrew for a number of years, and then I finally realized th
 Yes, good question. And so, how do you handle it?
 
 [02:00:05] Gerald Celente:  
-Well, the way I handle it is, I try to improve who I am. I try to make myself a better person, and I try to live by my Aunt Zizi's golden rule, which is the golden rule: do unto others as you would have them do unto you. So each day, I really do try to be a better person, and by feeling some fulfillment in that, I feel there's more of a value to life. Do I do it all the time? No. Do I fall back often? But I keep trying to move ahead.
+Well, the way I handle it is, I try to improve who I am. I try to make myself a better person, and I try to live by my Aunt Zizi's golden rule, which is the golden rule: do unto others as you would have them do unto you. So each day, I really do try to be a better person, and by feeling some fulfillment in that, I feel there's more of a value to life. Do I do it all the time? No. Do I fall back? Often. But I keep trying to move ahead.
+
+[02:00:33] Art Bell:  
+Mm-hmm.
 
 [02:00:33] Art Bell:  
 There are people who believe, and I might even be one of them, that we're on the verge of discovering entire new realities, new aspects of physics and the world that we did not understand previously. Perhaps even other dimensions. Perhaps getting in touch with other dimensions. All kinds of things. When you talk to the real brains, the theoretical physicists in this country, and I talk to them, they have some very incredibly hopeful things to say about what might be possible. And there could be an entire revolution that would come from some discovery of, oh, I don't know, proof of life after death, or another dimension where things are different, and we can interact and change our entire world. That sort of thing.

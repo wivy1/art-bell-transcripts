@@ -1341,7 +1341,13 @@ I think it's an excellent observation, Matthew. I personally am not familiar wit
 Nor am I. Wildcard line, Lawrence in Billings, Montana.
 
 [02:24:21] Caller 15 (Lawrence):  
-Good evening, gentlemen. It's an honor to speak to you, Mr. Bell. Thank you. Thank you for taking my call. I had a near-death experience. I'd like to relate and then a question.
+Good evening, gentlemen. It's an honor to speak to you, Mr. Bell.
+
+[02:24:25] Art Bell:  
+Thank you.
+
+[02:24:26] Caller 15 (Lawrence):  
+Thank you for taking my call. I had a near-death experience. I'd like to relate and then a question.
 
 [02:24:31] Art Bell:  
 Mm-hmm.

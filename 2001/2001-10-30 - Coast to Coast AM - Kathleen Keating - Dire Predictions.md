@@ -488,10 +488,10 @@ And then, so you wait the appropriate amount of time and push the damn button.
 That works too, man. But I figured if it was something of really high importance that they would think you know could be very, very useful to them, that they would obviously take it and it would be taken to the leaders to Bin Laden or whatever.
 
 [00:32:25] Art Bell:  
-Absolutely, another good idea, sir. All right, hit the button. I like it. Thank you very much. A very, very, very good idea. Yes, sure. Although I think they would be suspicious of an American nuke, they would probably figure a Russian nuke. Now, one of those could somehow be lying around, and then you wait until, of course, the lieutenants would rush it to Bin Laden. Look, look, boom. I don't know those kinds of ideas. First-time caller line. You're on the air.
+Absolutely, another good idea, sir. All right, hit the button. I like it. Thank you very much. A very, very, very good idea. Yes, sure. Although I think they would be suspicious of an American nuke, they would probably figure a Russian nuke. Now, one of those could somehow be lying around, and then you wait until, of course, the lieutenants would rush it to Bin Laden. Look, look, boom. I don't know those kinds of ideas. First-time caller line. You're on the air. Hi.
 
 [00:33:01] Caller 10 (Stephen):  
-Hi. Good evening, Art.
+Good evening, Art.
 
 [00:33:03] Art Bell:  
 Good evening.
@@ -2447,10 +2447,10 @@ It's such a firm, fixed belief, and they're quick to say, "Oh, we don't believe 
 Yes, they do.
 
 [02:07:00] Art Bell:  
-Sure. East of the Rockies, you're on the air with Kathleen Keating.
+Sure. East of the Rockies, you're on the air with Kathleen Keating. Hello. Hello.
 
 [02:07:05] Caller 27 (Val):  
-Hello. Hello. Good morning.
+Good morning.
 
 [02:07:06] Art Bell:  
 Yes, good morning.

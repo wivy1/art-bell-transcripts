@@ -901,7 +901,19 @@ It's like your radio. When you're done with your show, you shut it off and you g
 I've never been good at shutting things off. That's why I did not stay a dispatcher in Monterey County, because I kept taking it home with me. I couldn't stop thinking about it. If it, you know, if somebody was killed, no matter how good a job you do in getting the response there and the rest of it, it weighs so heavily on you, and you sit and you dissect whether you did the right thing, whether if you'd done something else you could have saved somebody's life. Too much responsibility, way too much responsibility, Beverly. That's how I reacted to it.
 
 [00:49:44] Beverly Jaegers:  
-Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case, especially a big case, and it carries you. You don't sleep, you don't eat until you've got something you can give them.
+Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case,
+
+[00:49:58] Art Bell:  
+Mm-hmm.
+
+[00:49:58] Beverly Jaegers:  
+especially a big case,
+
+[00:50:00] Art Bell:  
+Mm-hmm.
+
+[00:50:01] Beverly Jaegers:  
+and it carries you. You don't sleep, you don't eat until you've got something you can give them.
 
 [00:50:08] Art Bell:  
 Yeah, yeah. Well, I guess that's what I mean. That's a pretty heavy endeavor to begin, and and once you have acquired that ability. Now, let's talk about. I guess you're saying that everybody has the ability.
@@ -2634,7 +2646,13 @@ Had cut my hair for seven or eight years, and we used to talk all the time.
 Sure.
 
 [02:14:00] Caller 14 (Dan):  
-But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got boned. I mean, just and I really didn't drink that much. I just got really, really bombed, and I remember going into the bathroom and looking at myself in the mirror, and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, "Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
+But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got bombed. I mean, just- and I really didn't drink that much. I just got really, really bombed.
+
+[02:14:19] Art Bell:  
+Hmm.
+
+[02:14:20] Caller 14 (Dan):  
+And I remember going into the bathroom and looking at myself in the mirror, and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, "Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
 
 [02:14:43] Art Bell:  
 Yes.

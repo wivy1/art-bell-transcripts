@@ -2128,7 +2128,7 @@ That's coming, yes, that's-
 I was just testing how really truly optimistic you were. So
 
 [01:35:32] Caller 35 (Susan):  
-No, no,
+No, no, I'm a realist.
 
 [01:35:33] Art Bell:  
 You're optimistic and realistic as well.

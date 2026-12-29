@@ -1371,7 +1371,13 @@ Well,
 I'm not saying I'm enjoying what they're doing. I'm not-
 
 [01:42:03] Art Bell:  
-Katharina. I almost share her feeling of unease about the way you presented this, and I think I now know why. It's as though you're talking to us human beings, as though you are a, yourself, a third party. Have you noticed that's the way you present so many things, as though?
+Katharina. I almost share her feeling of unease about the way you presented this, and I think I now know why.
+
+[01:42:09] Katharina Wilson:  
+Mm-hmm.
+
+[01:42:09] Art Bell:  
+It's as though you're talking to us human beings, as though you are a, yourself, a third party. Have you noticed that's the way you present so many things, as though?
 
 [01:42:25] Katharina Wilson:  
 Well, that that is what I feel my role is, my involvement in all of this, and that's the one thing I'm pretty darn sure of is that, you know, I feel like I'm supposed to be some kind of spokesperson or an educator, and I try to remain neutral and I try to present both sides of you know whatever of the information that I have, and I try to do it in a neutral way.
@@ -1462,7 +1468,13 @@ A couple of questions for Katharina.
 Sure.
 
 [01:49:13] Caller 9 (Tom):  
-Number one, what did the life force of the alien that went into the child look like? You said you saw it. And number two, I heard a UFO speaker present the theory that the Greys are here to- they had done something that had- they'd lost their emotions, and that they needed to hybrid with us to get this emotional capacity restored to them.
+Number one, what did the life force of the alien that went into the child look like? You said you saw it.
+
+[01:49:21] Art Bell:  
+Mm-hmm.
+
+[01:49:21] Caller 9 (Tom):  
+And number two, I heard a UFO speaker present the theory that the Greys are here to- they had done something that had- they'd lost their emotions, and that they needed to hybrid with us to get this emotional capacity restored to them.
 
 [01:49:47] Art Bell:  
 All right, that was their purpose. Katharina.

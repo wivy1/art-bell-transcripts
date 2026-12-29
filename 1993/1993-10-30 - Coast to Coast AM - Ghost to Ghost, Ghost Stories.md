@@ -1167,7 +1167,13 @@ Mm.
 [01:31:50] Caller 20 (Tom):  
 And it was early in the morning, and I was outside of Winnemucca about 5:30 or 6 o'clock, and I was by myself, and I'm out of breath. Okay.
 
-As I was driving along, it was out in the desert area, and there was absolutely virtually uninhabited, and a car came up behind me with two inhabitants who they started following right on my bumper, and I became concerned because it became apparent that they had they were really interested in getting me stopped, and they would pull up alongside and motion me over and things like that.
+As I was driving along, it was out in the desert area, and there was absolutely virtually uninhabited,
+
+[01:32:11] Art Bell:  
+Right.
+
+[01:32:11] Caller 20 (Tom):  
+and a car came up behind me with two inhabitants who they started following right on my bumper, and I became concerned because it became apparent that they had they were really interested in getting me stopped, and they would pull up alongside and motion me over and things like that.
 
 [01:32:32] Art Bell:  
 Mm.
