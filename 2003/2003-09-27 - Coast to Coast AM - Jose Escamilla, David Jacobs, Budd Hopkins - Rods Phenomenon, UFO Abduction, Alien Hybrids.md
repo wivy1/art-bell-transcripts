@@ -1840,10 +1840,10 @@ Yes, yes, I clearly understand that you do.
 Uh-huh.
 
 [02:47:18] Art Bell:  
-That's
+That's... that's-
 
 [02:47:19] Caller 2 (Mary):  
-That's, and we look we look for what the saints in the past have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
+And we look, we look for what the saints in the past have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
 
 [02:47:35] Art Bell:  
 So in the end, though, it's just

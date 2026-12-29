@@ -258,7 +258,13 @@ Yeah, they do.
 What would be the implications for them if they had to use these weapons? Would there be implications? In other words, would they be poisoning themselves?
 
 [00:20:49] Jeffrey Nyquist:  
-No. The bombs today are very clean burning. They are not the dirty bombs that we had before. Remember, fission bombs and fusion bombs are different. In a fusion bomb, most of the fuel is consumed. There's not as many isotopes created. If you air burst them, you don't even create a long-term fallout. And you know the Australian government did a study on the effects of this long-term radiation and the hazard. And they determined that in Australia, the long-term fallout problem would yes, there would be some increase of cancers. But overall, cancer would go down in Australia because the import of tobacco from the United States would be cut off by the war.
+No. The bombs today are very clean burning. They are not the dirty bombs that we had before. Remember, fission bombs and fusion bombs are different.
+
+[00:21:01] Art Bell:  
+Yes.
+
+[00:21:02] Jeffrey Nyquist:  
+In a fusion bomb, most of the fuel is consumed. There's not as many isotopes created. If you air burst them, you don't even create a long-term fallout. And you know the Australian government did a study on the effects of this long-term radiation and the hazard. And they determined that in Australia, the long-term fallout problem would yes, there would be some increase of cancers. But overall, cancer would go down in Australia because the import of tobacco from the United States would be cut off by the war.
 
 [00:21:36] Art Bell:  
 Yeah. Oh God. I know. Well, do you remember On the Beach?
@@ -492,13 +498,25 @@ Yes. Yes, that's right. We have ground sensors to detect the nuclear hits on our
 I'm well aware of that.
 
 [00:39:27] Jeffrey Nyquist:  
-Yeah, and they're called PALs, or permissive action links, so that the president has to send the code to the submarine commander, and of course, if you enter the wrong code in to arm the missile, it will dump the warhead. So you have to have the right code in order to launch.
+Yeah, and they're called PALs, or permissive action links, so that the president has to send the code to the submarine commander, and of course, if you enter the wrong code in to arm the missile, it will dump the warhead.
+
+[00:39:40] Art Bell:  
+Mm.
+
+[00:39:41] Jeffrey Nyquist:  
+So you have to have the right code in order to launch.
 
 [00:39:44] Art Bell:  
 All right, I'm going to read you a critical fax. Most I'm getting are supportive of you, but in order to elicit a response, I'm going to read you a very critical one. All right. "Your guest, Art, should change his medication. I have yet to hear one good reason why Russia would start a nuclear war or attack the U.S. in any way. Russia exists only because of aid, particularly food from the U.S. The U.S. economy drives much of the world's economy. Our purchases of oil and other products support the Persian Gulf, South America, Asia. Our food is sent to Asia, Europe, and Africa. Can a nuclear war happen? Sure. Will it happen? Maybe. Will it be because Russia attacks the U.S.? Not freaking likely." That's Bud in San Diego.
 
 [00:40:35] Jeffrey Nyquist:  
-You know, with all due respect to Bud, I'm afraid that the Russian leaders talk of war, and our leaders talk of money. His attitude is the same arrogance that we see in Clinton. That because Russia has no money, that we can insult them, we can attack their ally, we can call their diplomacy into question, we can make their leaders look totally ineffectual to the world. I mean, Russia defeated Hitler while they were starving. They have won number of wars while they were very poor and starving, and they can fight World War III the same way.
+You know, with all due respect to Bud, I'm afraid that the Russian leaders talk of war, and our leaders talk of money. His attitude is the same arrogance that we see in Clinton. That because Russia has no money, that we can insult them, we can attack their ally, we can call their diplomacy into question, we can make their leaders look totally ineffectual to the world.
+
+[00:41:06] Art Bell:  
+Mm-hmm.
+
+[00:41:07] Jeffrey Nyquist:  
+I mean, Russia defeated Hitler while they were starving. They have won number of wars while they were very poor and starving, and they can fight World War III the same way.
 
 [00:41:20] Art Bell:  
 Let's, for a second, even though I don't believe that you can separate Russian involvement with what apparently lies ahead. Let's just say we send 200 troops, 200,000 troops into Yugoslavia, and we intensify the bombing campaign, double it, triple it, quadruple it, whatever we're going to do. What do we face when our troops hit the ground in Yugoslavia? What do we face if, even if we don't face something from Russia? What kind of war is going to be occurring?
@@ -582,7 +600,13 @@ And therefore, they have deduced and are claiming, in fact, that we have used th
 Non-conventional.
 
 [00:48:59] Jeffrey Nyquist:  
-Which society? Which society here is more vulnerable to electromagnetic attack? Theirs or ours? Who is more computer dependent? Who is more electronic? Who would be hurt more by this, us or them? This is bad strategy. You do not want to start this game.
+Which society? Which society here is more vulnerable to electromagnetic attack? Theirs or ours? Who is more computer dependent? Who is more electronic? Who would be hurt more by this, us or them?
+
+[00:49:14] Art Bell:  
+Mm-hmm.
+
+[00:49:15] Jeffrey Nyquist:  
+This is bad strategy. You do not want to start this game.
 
 [00:49:18] Art Bell:  
 Yeah, I don't even want to dignify that one with an answer. It's obvious.
@@ -1011,7 +1035,13 @@ Right. If it doesn't have the electronics.
 Right. If it doesn't have a computerized ignition.
 
 [01:20:05] Caller 6 (John):  
-Right. Here is an article in May, Popular Mechanics. Well, not an article, but a little news thing, page 22. And catch this: "Dynamite Generator: a novel generator developed by the Russian Institute of Chemical Physics, can produce the equivalent of 1 billion watts of power, but only for one millionth of a second. The trick to the generator's high output is its two pounds of high explosive." Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
+Right. Here is an article in May, Popular Mechanics. Well, not an article, but a little news thing, page 22. And catch this: "Dynamite Generator: a novel generator developed by the Russian Institute of Chemical Physics, can produce the equivalent of 1 billion watts of power, but only for one millionth of a second."
+
+[01:20:28] Art Bell:  
+Mm-hmm.
+
+[01:20:29] Caller 6 (John):  
+"The trick to the generator's high output is its two pounds of high explosive." Now, catch this one: the Air Force, our Air Force, has purchased three of the generators. They are eighteen inches, as like a pipe, eighteen inches by a long five-inch diameter, and for testing in its missile defense program. Now, was it a Russian weapon we used? And they show this thing.
 
 [01:20:58] Jeffrey Nyquist:  
 No, I don't think so.
