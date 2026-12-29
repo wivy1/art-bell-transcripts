@@ -142,7 +142,25 @@ It doesn't say that here, but-
 Why no? But I mean, you know, Noah got it together and saved some animals, but everybody else more or less went under.
 
 [00:16:07] Caller 2:  
-Yes. Okay. And in the Jerusalem back then, there was a holy land, and he says that he keeps coming back. He's coming back in clouds and with power and glory. And I figured if he's coming back, there's got to be a more holy land. So I sat there and figured it out for a while, and I'm pretty sure it's Colorado. And Colorado. Yeah.
+Yes. Okay. And in the Jerusalem back then,
+
+[00:16:11] Art Bell:  
+Yes. Yes.
+
+[00:16:12] Caller 2:  
+There was a holy land,
+
+[00:16:13] Art Bell:  
+Mm-hmm.
+
+[00:16:13] Caller 2:  
+And he says that he keeps coming back. He's coming back in clouds and with power and glory. And I figured if he's coming back, there's got to be a more holy land. So I sat there and figured it out for a while, and I'm pretty sure it's Colorado. And-
+
+[00:16:29] Art Bell:  
+Colorado.
+
+[00:16:29] Caller 2:  
+Yeah.
 
 [00:16:30] Art Bell:  
 Really.

@@ -2627,8 +2627,20 @@ Yeah, I would not disagree with that. I think it's a valid theory.
 [02:18:03] Art Bell:  
 All right, on my Hollywood line, you're on the air.
 
+[02:18:06] Caller 23:  
+Oh.
+
+[02:18:07] Art Bell:  
+Hello.
+
 [02:18:07] Caller 23:  
-Oh, hello. Hi, hi. Is the Art Bell show?
+Hi.
+
+[02:18:08] Art Bell:  
+Hi.
+
+[02:18:08] Caller 23:  
+Is the Art Bell show?
 
 [02:18:10] Art Bell:  
 Yes, we can barely hear you. You're going to have to speak up for us.

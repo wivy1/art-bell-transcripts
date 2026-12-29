@@ -2041,7 +2041,7 @@ How does it? I'm curious. How does it play in the afternoon? In the middle of th
 Well, I've been listening. I did miss last night, so I caught it, a lot of it, between 12 noon and 3.
 
 [01:35:27] Art Bell:  
-Well, listen. Do you obviously must claim? Yeah, you're the dog. You must claim to be the Antichrist.
+Well, listen. Do you- you, you obviously must claim- yeah, I hear the dog. You must claim to be the Antichrist.
 
 [01:35:33] Caller 15:  
 Absolutely not.
@@ -2962,7 +2962,13 @@ Well, what is it? You're going to have to give me some preview. What are you goi
 It's going to play what they're talking about, the mark of the beast.
 
 [02:14:27] Art Bell:  
-The mark of the beast? Okay. All right. Ah, what the hell? Go ahead.
+The mark of the beast?
+
+[02:14:28] Caller 20 (Astor):  
+Okay, hang on.
+
+[02:14:29] Art Bell:  
+All right. Ah, what the hell? Go ahead.
 
 [02:14:31] Caller 20 (Astor):  
 If I can get this.

@@ -3088,10 +3088,10 @@ You bet. Thank you, and take care.
 Yeah.
 
 [02:39:54] Art Bell:  
-Why would I not be here? We'll talk the new year in, actually the new millennium, and I don't think it's going to be. I don't think a lot is going to happen that night. I mean, there are going to be intense, gigantic celebrations going on. There's going to be a lot of consternation and worry, but I don't think it's going to be apparent on New Year's Eve. I think that if Y2K is going to bite, it will bite on the first business day after the new year, and I think that, of course, is going to be time to watch when people begin using computer programs that are not compliant. A lot of small companies are going to have a problem. First-time caller line, you're on the air.
+Why would I not be here? We'll talk the new year in, actually the new millennium, and I don't think it's going to be. I don't think a lot is going to happen that night. I mean, there are going to be intense, gigantic celebrations going on. There's going to be a lot of consternation and worry, but I don't think it's going to be apparent on New Year's Eve. I think that if Y2K is going to bite, it will bite on the first business day after the new year, and I think that, of course, is going to be time to watch when people begin using computer programs that are not compliant. A lot of small companies are going to have a problem. First-time caller line, you're on the air. Hi.
 
-[02:40:41] Caller 39:  
-Hi. Hi. This is I'm calling from Nebraska.
+[02:40:42] Caller 39:  
+Hi. This is - I'm calling from Nebraska.
 
 [02:40:46] Art Bell:  
 Okay.

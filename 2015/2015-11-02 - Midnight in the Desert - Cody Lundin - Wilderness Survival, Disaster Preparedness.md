@@ -1589,7 +1589,7 @@ Wow, there you go.
 Yeah, yeah, there you go.
 
 [02:00:32] Cody Lundin:  
-So I mean, you're a godsend. I mean, I have a book on communicate or a chapter on communications, and ham is where it's at. And I keep- I have some- there is a local ham community in Prescott, and some of the guys keep saying, "Cody, come here," and I just haven't had the time. But I would love a ham unit myself because communications are I mean, they're worth their weight in gold. Clearly, of course, in a down situation, and you guys are it. So are you still an active ham? You have your whole setup at your place there.
+So I mean, you're a godsend. I mean, I have a book on communica- or a chapter on communications, and ham is where it's at. And I keep- I have some- there is a local ham community in Prescott, and some of the guys keep saying, "Cody, come here," and I just haven't had the time. But I would love a ham unit myself because communications are I mean, they're worth their weight in gold. Clearly, of course, in a down situation, and you guys are it. So are you still an active ham? You have your whole setup at your place there.
 
 [02:00:58] Art Bell:  
 I do indeed.

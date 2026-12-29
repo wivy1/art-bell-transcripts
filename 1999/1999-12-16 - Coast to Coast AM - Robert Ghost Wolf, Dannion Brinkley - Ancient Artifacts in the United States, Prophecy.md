@@ -95,7 +95,19 @@ Oh yeah.
 And what I'm seeing in front of me, that
 
 [00:06:35] Dannion Brinkley:  
-One Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the, when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi. Zahi Hawass. Yes, and I asked him. Our mutual friend. And I said, look, Zahi, look at this and tell me when and what period it would come from. And as he was telling me where and the designs and when that period would be, if we had a small piece of this stone, and Zahi overlooking, you know, the research of it, then we would know exactly when and where it came from.
+One Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the, when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi.
+
+[00:06:57] Art Bell:  
+Zahi Hawass.
+
+[00:06:58] Dannion Brinkley:  
+Yes, and I asked him.
+
+[00:06:59] Art Bell:  
+Our mutual friend.
+
+[00:07:00] Dannion Brinkley:  
+Mm-hmm. And I said, look, Zahi, look at this and tell me when and what period it would come from. And as he was telling me where and the designs and when that period would be, if we had a small piece of this stone, and Zahi overlooking, you know, the research of it, then we would know exactly when and where it came from.
 
 [00:07:21] Art Bell:  
 I'm surprised Zahi didn't do his usual. You know, it's illegal to take things like this out of Egypt speech.
@@ -152,10 +164,22 @@ I know. What is the opposition saying? Why are they not doing it? Why will they 
 Because they think a helicopter or a terrorist might shoot it, then the helicopter falls. Or the two helicopters. And they don't think it would be right, because too many pyramid dollars, New Age, all these typical ways of stopping it from happening. And I mean, it was a battle Zahi stood and fought and lost, and it's not going to happen.
 
 [00:09:21] Art Bell:  
-So you're saying it's not Zahi, that whoever's controlling that stuff, isn't that wonderful? You're saying, isn't it wonderful that they're not going to do it?
+So you're just-
+
+[00:09:22] Dannion Brinkley:  
+No, it means it wasn't, it's not Zahi, that whoever's controlling that stuff... Isn't that wonderful?
+
+[00:09:33] Art Bell:  
+You're saying, isn't it wonderful that they're not going to do it?
 
 [00:09:36] Dannion Brinkley:  
-Well, not wonderful about that part, Art, but that there is truly something happening. And I'll put that capstone on. Somebody knows something or is afraid of something.
+Well-
+
+[00:09:38] Art Bell:  
+I don't know.
+
+[00:09:38] Dannion Brinkley:  
+Not wonderful about that part, Art, but that there is truly something happening. And I'll put that capstone on. Somebody knows something or is afraid of something.
 
 [00:09:51] Art Bell:  
 Yeah, I agree with you. Somebody either knows that that this will activate what a lot of people believe to be some kind of machine, and something will begin to happen, or maybe it's not so wonderful, Dan. Maybe with the state of the world right now, that capstone is supposed to be replaced, and if it isn't, sentence trails off.
@@ -779,7 +803,7 @@ There's a lot more. We've just scratched the surface. But if this one exists, th
 Boy, don't you hope it's a hoax? I'm not sure. I'm not exactly sure what I hope as a result of this.
 
 [00:40:25] Dannion Brinkley:  
-If it's a hoax, we can just go on. Everybody can keep believing the same old crap they're doing and living an everyday life, but if it is not a hoax, we have to change and we have to realize there's a whole world of existence spiritually, mentally, and physically, categorically, historically, culturally, ethnologically, politically.
+If it's a hoax, we can just go on. Everybody can keep believing the same old crap they're doing and living an everyday life, but if it is not a hoax, we have to change and we have to realize there's a whole world of existence spiritually, mentally, and physically, categorically, historically, culturally, anthropologically, biblically.
 
 [00:40:44] Art Bell:  
 Somebody would have had to have gone to an unbelievable amount of trouble to make it a hoax. I mean, how could it would not have been easily done? It would have been extremely, incredibly expensive.
@@ -1196,7 +1220,13 @@ I'm going to say that at this point, there's some things that we have not put up
 You know, it reminds me of the beginning of Close Encounters of the Third Kind. You remember they're out in the desert, middle of the desert, and the airplanes that disappeared in the Bermuda Triangle are all sitting there, brand new with a gas in them, and it's just unbelievable. All right, here's one more. Art, I just wanted to say that it's a really great show tonight. Great topic. Wondering if you were aware that the timeline that Robert and your guests are talking about, with regard to these artifacts, is the same basic timeline that the Book of Mormon is setting. The Book of Mormon also says that these people wrote in a form of revised Egyptian. Is it possible that Joseph Smith was indeed a prophet, and the Book of Mormon is all true? I'd like to hear you and your guests discuss this issue. Has it been brought up to you?
 
 [01:11:50] Robert Ghost Wolf:  
-It's been brought up to me several times. I am not at all qualified to be an expert on that book. From what I understand and people who I have discussed this with um it's an absolute affirmation as to the information in the book. As far as the historical records, as far as accuracy, again, I'm not the expert to speak about that. But as you go through what we have here, just on the site, yes, it talks about everything from the Ark of the Covenant to the priesthood of Aaron, who was Moses's brother. It talks about how it came here. We have a picture on one of those stones, which is obviously the Ark of the Covenant. Next to it, we have a seal of Solomon.
+It's been brought up to me several times. I am not at all qualified to be an expert on that book. From what I understand and people who I have discussed this with um it's an absolute affirmation as to the information in the book. As far as the historical records, as far as accuracy, again, I'm not the expert to speak about that.
+
+[01:12:21] Art Bell:  
+Okay.
+
+[01:12:22] Robert Ghost Wolf:  
+But as you go through what we have here, just on the site, yes, it talks about everything from the Ark of the Covenant to the priesthood of Aaron, who was Moses's brother. It talks about how it came here. We have a picture on one of those stones, which is obviously the Ark of the Covenant. Next to it, we have a seal of Solomon.
 
 [01:12:46] Art Bell:  
 What number is that? Can you tell me offhand?
@@ -1271,7 +1301,13 @@ Just as there are certain symbols that are over and over and over, which is a se
 Oh, you really mean the really old ones?
 
 [01:18:21] Robert Ghost Wolf:  
-The really old ones. And there's the Hebrew transcriptions and pieces that we found are just incredible. There's just a lot of them. And you'll see there on one page, I think it's number eight, we have a picture of a menorah, right? And what I did next to it was put an example of a menorah that just appeared in England. Which is, is somebody trying to tell us something? Why does that appear there and this appear here and they're identical?
+The really old ones. And there's the Hebrew transcriptions and pieces that we found are just incredible. There's just a lot of them. And you'll see there on one page, I think it's number eight, we have a picture of a menorah, right? And what I did next to it was put an example of a menorah that just appeared in England. Which is, is somebody trying to tell us something?
+
+[01:18:52] Art Bell:  
+Oh, yes.
+
+[01:18:53] Robert Ghost Wolf:  
+Why does that appear there and this appear here and they're identical?
 
 [01:18:55] Art Bell:  
 I don't know.
@@ -1529,7 +1565,7 @@ I figured you probably.
 In Days of Destiny, I go into a lot of that with actual pictures and deciphering of what those rock drawings are actually saying.
 
 [01:37:36] Caller 4 (William):  
-Yeah, in his book he had the pictures of the palaces and the caves and the mother goddess and that. But I have another thought that you might be interested in on the Anasazi or the ancient ones. Yes. I believe that they are Cain and the descendants of Cain, which God said in the Bible would be the teachers and instructors of all the scientific advancements on the earth. Had you considered that?
+Yeah, in his book he had the pictures of the phalluses and the caves and the mo- Earth goddess and that. But I have another thought that you might be interested in on the Anasazi or the ancient ones. Yes. I believe that they are Cain and the descendants of Cain, which God said in the Bible would be the teachers and instructors of all the scientific advancements on the earth. Had you considered that?
 
 [01:38:05] Robert Ghost Wolf:  
 Very much so.

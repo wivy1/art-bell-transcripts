@@ -499,7 +499,7 @@ Well, you know, we don't know the problem with you know. I didn't- really was ho
 And in Israel, it occurs if not daily on a very frequent basis. Peo- blow themsel-
 
 [00:57:21] Fred Alan Wolf:  
-Well, I lived in Israel for a while, and during the time that in the '60s and early '70s, and it was on wartime footing. Then I lived in during the time that in Northern Ireland, I lived in Belfast for a while during the time that that insanity was going on.
+Well, I lived in Israel for a while, and during the time that in the '60s and early '70s, and it was on a wartime footage then. I lived in during the time that in Northern Ireland, I lived in Belfast for a while during the time that that insanity was going on.
 
 [00:57:42] Art Bell:  
 Boy, you've lived in some very contentious areas.

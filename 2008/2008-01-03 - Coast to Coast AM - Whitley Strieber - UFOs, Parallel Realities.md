@@ -1449,7 +1449,13 @@ All right, to Pittsburgh, Pennsylvania, and Jeff. Hi, Jeff. You're on the air.
 Hi. Good evening, Art, Whitley. It's a pleasure speaking with both of you, gentlemen.
 
 [02:18:44] Art Bell:  
-And you as well, sir. What's up?
+And you as well, sir.
+
+[02:18:45] Whitley Strieber:  
+Indeed.
+
+[02:18:46] Art Bell:  
+What's up?
 
 [02:18:47] Caller 11 (Jeff):  
 Briefly, Whitley, I had an experience to share with you similar to what you were discussing. I wanted to apologize. I tuned in a little later, but there was a conversation, a dialogue between you and Art where you were speaking of... I'm not sure. I guess it was about the there were the two young boys. Personally, I'm a father of two adopted boys. I'm a proud father. One, Sean, and Craig. And there was a period for about the past two years where I would have these reoccurring dreams. I suppose you would call them, where I would be. It was an older house. Well, really, the type of house isn't important. But I briefly want to explain to you. I would see these two young boys. However, they were not my sons. And what I basically want to ask you is, since I tuned in late, I'm not really familiar with what your expertise is, your study is. If you could tell me if there's any sort of resources, or if you could maybe provide me with some sort of explanation, because it was, I've never really had a reoccurring dream, especially for such a long period of I would say about a couple years. I'll let you go. Thank you, gentlemen.

@@ -1038,13 +1038,13 @@ You know, this this what we really wanted to do too is give give a good overview
 All right, a lot of people have a lot of questions for you, so let's go explore. First-time caller line, you're on the air with Doctor Begich. Good morning.
 
 [02:01:18] Caller 6 (Ricardo):  
-Yes, I'm on the line.
+Yes, am I on the line?
 
 [02:01:20] Art Bell:  
 Yes, you're on the line. You're going to have to speak up good and loud. Where are you?
 
 [02:01:23] Caller 6 (Ricardo):  
-In Los Angeles, Ricardo
+In Los Angeles, Ricardo here.
 
 [02:01:26] Art Bell:  
 Yes.

@@ -2327,7 +2327,13 @@ Well, we use the word awful, and we forget what it originally means. I mean, awe
 Mm-hmm. Precisely. All right, west of the Rockies, you're on the air with Brad Steiger, the one and only, and Art Bell. Hi.
 
 [02:50:05] Caller 17 (Steve):  
-Hello. Hello, Art.
+Hello.
+
+[02:50:06] Art Bell:  
+Hello.
+
+[02:50:06] Caller 17 (Steve):  
+Art.
 
 [02:50:07] Art Bell:  
 Yes.

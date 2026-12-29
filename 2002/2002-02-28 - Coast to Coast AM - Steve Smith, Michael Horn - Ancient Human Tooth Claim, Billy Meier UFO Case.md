@@ -1042,7 +1042,7 @@ Okay. And he also talked about Europa as being an icy moon. These things apparen
 And the storms and so forth.
 
 [01:38:29] Michael Horn:  
-And the storms. In his 150th contact of October 10, 1981, he reports that there are actually 19 moons of Saturn, and that he notes the existence and the origin of the Adonis asteroids from the former planet Malona or Maldek or Phaeton that used to exist that was destroyed. That's another piece of speculation in terms of the origin of the asteroids, but that's what they have told him. So we still don't know that there's 19 moons.
+And the storms. In his 150th contact of October 10, 1981, he reports that there are actually 19 moons of Saturn, and that he notes the existence and the origin of the Adonis asteroids from the former planet Malona or Maldek or Phaeton that used to exist that was destroyed. That's another piece of speculation in terms of the origin of the asteroids, but that's what they have told him. So we still don't know that there's 19 moons on Saturn.
 
 [01:38:57] Art Bell:  
 And all of this information is based on Mr. Meier actually going to these places,
@@ -1249,10 +1249,10 @@ And if we don't,
 We are contributing to our own destruction. And here are the other four steps. If we don't cease the exploitation of the earth and environment, see, it doesn't take an ET to tell you this. I'll tell you right away. But here's what they said: extracting petroleum and gas and ores and destroying forests, we're killing ourselves. If we don't cease, next point, atomic testing and development of what they call the chain reaction bomb. They this was told in Meier in '76 and it hasn't been changed. There was a bomb in development that would have ignited the atmosphere of the planet within eight minutes. There would have been no chance of saving anything here, and they were going to test it. That test was interfered with. They also suggest the destruction of all constructed dams.
 
 [01:48:54] Art Bell:  
-Wait a minute. Hold on. That's too big. What you said? Yeah. You said there was a weapon developed, some sort of chain reaction nuclear device or whatever that would have actually would have ignited the atmosphere, which was what they were worried about when they built the first atomic bombs. They were worried that could occur, and you're saying they actually they, as in we, as in the U.S. Probably, or the likely
+Wait a minute. Hold on. That's too big. What you said? Yeah. You said there was a weapon developed, some sort of chain reaction nuclear device or whatever that would have actually would have ignited the atmosphere, which was what they were worried about when they built the first atomic bombs. They were worried that could occur, and you're saying they actually they, as in we, as in the U.S. probably, or the U.S.S.R.?
 
 [01:49:18] Michael Horn:  
-Work towards the creation and testing of that.
+More than likely worked towards the creation and testing of that device.
 
 [01:49:20] Art Bell:  
 And you're saying they tried to deploy and test that device.

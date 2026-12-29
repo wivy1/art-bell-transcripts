@@ -2769,10 +2769,10 @@ Okay. Like I was telling Art, I think Danny Boy should get a pardon because the 
 You got anything to say about that up there in Seattle? Hello, sir.
 
 [02:52:47] Caller 38 (Doctor Democrat):  
-I must be debating myself.
+I must be debating myself, huh?
 
-[02:52:49] Art Bell:  
-Are you?
+[02:52:49] Caller 39:  
+Are you-
 
 [02:52:50] Art Bell:  
 Yeah, where are you?

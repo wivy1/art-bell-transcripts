@@ -308,7 +308,19 @@ Now, the third secret.
 But I mean that still is a future though.
 
 [00:28:03] Caller 5:  
-The third secret. How close? The third secret was revealed by a gentleman by the name of Bill Gertz of the Washington Times and Charles Smith of `softwar.net`, who have been following what the Russians have been doing for the last four or five years. Oh yes. And they have been building large underground.
+The third secret-
+
+[00:28:04] Art Bell:  
+Albeit kind of a bleak one.
+
+[00:28:06] Caller 5:  
+How close? The third secret was revealed by a gentleman by the name of Bill Gertz of the Washington Times and Charles Smith of `softwar.net`, who have been following what the Russians have been doing for the last four or five years.
+
+[00:28:22] Art Bell:  
+Oh yes.
+
+[00:28:23] Caller 5:  
+And they have been building large underground cities.
 
 [00:28:25] Art Bell:  
 Yeah, they've been doing that for a long time.
@@ -602,10 +614,28 @@ I'd like to discuss chemtrails.
 Would you now? All right. What do you want to say?
 
 [00:37:41] Caller 11:  
-You were talking about aluminum and chemtrails. Aluminum and chemtrails. Yes. Right. You know, Alcoa makes atomized aluminum. Aluminum. Right.
+You were talking about aluminum in chemtrails.
+
+[00:37:44] Art Bell:  
+Aluminum in chemtrails, yes.
+
+[00:37:47] Caller 11:  
+Right. You know, Alcoa makes atomized aluminum.
 
 [00:37:53] Art Bell:  
-It's a hard word to say, aluminum. Yes, it is. Now, are you shutting down windows or just opening them?
+Aluminum.
+
+[00:37:53] Caller 11:  
+Right.
+
+[00:37:53] Art Bell:  
+It's a hard word to say, aluminum.
+
+[00:37:56] Caller 11:  
+Yes, it is.
+
+[00:37:57] Art Bell:  
+Mm-hmm. Now, are you shutting down windows or just opening them?
 
 [00:38:03] Caller 11:  
 Well, actually, I was just opening them.
@@ -2537,13 +2567,25 @@ You can, but it would take an awful long time, and it would take a lot of psycho
 Mm-hmm.
 
 [02:49:10] Caller 21 (Zen Man):  
-I've had some luck getting rid of some of these. I don't know what you would call it-a low-level possession, maybe. Mm-hmm. Just with the you know the force of my will. I haven't done any rituals or anything. I've just, you know, confronted the thing, whatever it is. And it, you know, it's scary to listen to these tapes because you can hear the thing. I'll try to imitate the sound. It goes kind of like that in the background of the tape, and it's nothing that I heard at the time I was talking to him.
+I've had some luck getting rid of some of these. I don't know what you would call it-a low-level possession, maybe.
+
+[02:49:18] Art Bell:  
+Mm-hmm.
+
+[02:49:19] Caller 21 (Zen Man):  
+Just with the you know the force of my will. I haven't done any rituals or anything. I've just, you know, confronted the thing, whatever it is. And it, you know, it's scary to listen to these tapes because you can hear the thing. I'll try to imitate the sound. It goes kind of like that in the background of the tape, and it's nothing that I heard at the time I was talking to him.
 
 [02:49:46] Evelyn Paglini:  
 Well, that is an energy that goes into the body and takes possession, and once in possession, can do God knows what.
 
 [02:49:58] Caller 21 (Zen Man):  
-Yeah, and they usually do God knows what. Exactly, I'm being kind. I've seen some very, very bizarre behavior out of these individuals.
+Yeah, and they usually do God knows what.
+
+[02:50:01] Evelyn Paglini:  
+Exactly, I'm being kind.
+
+[02:50:04] Caller 21 (Zen Man):  
+I've seen some very, very bizarre behavior out of these individuals.
 
 [02:50:07] Evelyn Paglini:  
 If you opened up my case history in my filing cabinet, you would not believe what you would find in there. And these are all testimonials from people who have lived it.
@@ -2936,7 +2978,13 @@ Okay, who are really calling down demons and they are making sacrifices to them.
 Gotcha. West of the Rockies, you're on the air with Dr. Paglini. Hello.
 
 [03:08:26] Caller 27:  
-Hi, hi, Evelyn. Hi, Art. I'm really thankful that I got on. I don't know what to talk about first, but I had a personal question about these fallen angels, like the fallen ones that, like Elizabeth Clare Prophet wrote about in the Origins of Evil, and the ones that came down. Mm-hmm. Do you believe that they are among us in human form?
+Hi, hi, Evelyn. Hi, Art. I'm really thankful that I got on. I don't know what to talk about first, but I had a personal question about these fallen angels, like the fallen ones that, like Elizabeth Clare Prophet wrote about in the Origins of Evil, and the ones that came down.
+
+[03:08:45] Art Bell:  
+Mm-hmm.
+
+[03:08:47] Caller 27:  
+Do you believe that they are among us in human form?
 
 [03:08:50] Evelyn Paglini:  
 There are some that have been able to manifest in a body and walk the land. Yes.
@@ -3095,10 +3143,16 @@ Okay. I'm. I was saying that I was wondering about the connection between posses
 Well, what is happening to you?
 
 [03:17:52] Caller 30:  
-What's been going on my whole life, or what was the latest thing, or well, in general, I guess.
+What's been going on my whole life, or what was the latest thing, or-
+
+[03:17:58] Art Bell:  
+Well-
+
+[03:17:58] Caller 30:  
+In general?
 
 [03:17:59] Art Bell:  
-Just- we don't have a lot of time, so-
+I guess just- we don't have a lot of time, so make the point the best you can.
 
 [03:18:00] Caller 30:  
 Okay. Well, I think the thing that I don't like the biggest problem of all is I don't like the possession. I don't like when they show up, and usually they present themselves in some form and take over. And it's very hard to fight them out.

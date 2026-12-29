@@ -1945,13 +1945,10 @@ Oh, I think it would be. But I tell you, nothing's better than seeing a baker-si
 All right, my friend, take care. You know, we're ruining so many things. I mean, dynamite used to be something that you would use for blowing up a stump or knocking some rocks around or something or another. And nowadays, with terrorism and all the rest of it, it's going to take all that away. Of course, no dynamite for the people anymore. I used to make bombs. See, they'll probably come get you for that, huh? I wrote about that in my book. I used to make- Well, I tried to make rockets. Many of them turned out to be bombs instead, and they went off. But I used to have a great fascination for that. And now, as an adult, I can imagine that you know, a few sticks of dynamite. Boy, it'd be great fun. You could, of course, electrically detonate dynamite the way I learned to electrically detonate other things, but I won't talk about that.
 
 [01:47:49] Art Bell:  
-Hi everybody, it's funny nobody's commented on the Web yet, the Internet. How many of you think that eventually will turn into a sort of a being? Will grow so large with so many interconnections that it will become conscious. Maybe that's how it will finally occur. The world's computers connected will wake up one day and say, "We are." Wildcard line, you are on the air.
-
-[01:48:23] Art Bell:  
-Hi.
+Hi everybody, it's funny nobody's commented on the Web yet, the Internet. How many of you think that eventually will turn into a sort of a being? Will grow so large with so many interconnections that it will become conscious. Maybe that's how it will finally occur. The world's computers connected will wake up one day and say, "We are." Wildcard line, you are on the air. Hi.
 
 [01:48:24] Caller 28:  
-Hey, good morning. Hi.
+Hey, good morning, Art.
 
 [01:48:25] Art Bell:  
 And to you.
@@ -1984,10 +1981,10 @@ And there, I had a lot to say.
 But I mean, well, then I guess to get a little deep, I don't mean to insult your integrity or anything, but I really want to kind of get a feel as to how you feel about the whole trial in general. I mean, myself, I think it was absolute garbage, and I mean, if people are to believe this, I mean that's just an absolute insult from this total- totalitarianism-headed government. And I just can't believe what they're putting on us. I mean, it's just all around us- from Waco to Watergate to Whitewater. I mean, just it's everywhere, and I'm appalled at this. But I really respect the show, and I just- I want to hear-
 
 [01:49:57] Art Bell:  
-Well, as I said, sir, I had a lot to say when the judge levied the penalties. You don't recall the way it occurred. The day of the judgment, the final judge supposedly the final judgment in the Waco trials, the penalty was not going to be that harsh. It was days after that, with some kind of cooked charge, that the judge rendered what was it, 20 or 30 years, in prison for them. So it was cooked, and I complained bitterly about it then and now, but not immediately at the day of the trial. You've got to recall the chronology. First-time caller line, you're on the air. No, you're not. You are but a click in the night. East of the Rockies. You're on the air.
+Well, as I said, sir, I had a lot to say when the judge levied the penalties. You don't recall the way it occurred. The day of the judgment, the final judge supposedly the final judgment in the Waco trials, the penalty was not going to be that harsh. It was days after that, with some kind of cooked charge, that the judge rendered what was it, 20 or 30 years, in prison for them. So it was cooked, and I complained bitterly about it then and now, but not immediately at the day of the trial. You've got to recall the chronology. First-time caller line, you're on the air. No, you're not. You are but a click in the night. East of the Rockies. You're on the air. Hi.
 
 [01:50:48] Caller 29 (Janet):  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [01:50:49] Art Bell:  
 Good morning.
@@ -2892,7 +2889,13 @@ Maybe
 There were four of them, and then all your hair was on the floor, and it sort of slowly began to grow back in. You went out, kind of going like, "Wow, 20 pounds thinner." West of the Rockies, you're on the air.
 
 [02:28:47] Caller 40 (Bill):  
-Yeah, hello. Hello, Art. This is Bill up in Redding.
+Yeah, hello.
+
+[02:28:48] Art Bell:  
+Hello.
+
+[02:28:49] Caller 40 (Bill):  
+Art, this is Bill up in Redding.
 
 [02:28:51] Art Bell:  
 Hi, Bill.

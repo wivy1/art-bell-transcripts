@@ -680,16 +680,22 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 What was it about science so advanced as to be indistinguishable from magic? I know it seems that way, but we really are on the edge of all of that. And Michael Fumento is the guy to tell us all about it. Biotechnology is going to change. It's going to change everything. We'll be right back. I had a guest. Gee, when was it? It was a couple of weeks ago. But basically, my guest at that time, Michael, suggested that we're on our way to becoming gods. That that is what he believes our evolution eventually will be. That we will extend our lives. Perhaps we will even become, at some point, immortal. That science will discover, you know, how to not only keep us alive longer, not only perhaps conquer cancer, but if necessary, move us into machines. I know this starts to get pretty far out, but maybe it's not as far out as we think. We're taking some pretty large steps right now, and if you look at the anti-aging revolution going on, there's some pretty wild stuff happening, Michael.
 
 [01:08:37] Michael Fumento:  
-Yes, I prefer really to stick with things which are
+Yes, I prefer really to stick with things which-
 
 [01:08:42] Art Bell:  
-Happening now.
+Are happening now?
 
 [01:08:43] Michael Fumento:  
 Right.
 
 [01:08:45] Art Bell:  
-Well, that's fine, but you also do some projection. I mean, you're looking out to the year 2025. If you look out another 100 years, just based on where we could go, it does start to get a little strange.
+Well, that's fine,
+
+[01:08:46] Michael Fumento:  
+But-
+
+[01:08:46] Art Bell:  
+But you also do some projection. I mean, you're looking out to the year 2025. If you look out another 100 years, just based on where we could go, it does start to get a little strange.
 
 [01:08:58] Michael Fumento:  
 Right. I always tell people actually, any prediction past 25 years is just utter folly.
@@ -2018,10 +2024,10 @@ I agree.
 Right, have faith in science. Do not have faith in your government.
 
 [02:39:59] Art Bell:  
-Okay, yeah, that's right, that's right. Unfortunately, I always see things somehow darker. It's just my nature, Michael, and me. I see a hearing going on after some terrible bioterror sort of disaster, asking government people, grilling them with senators, asking, "Well, why was the United States not prepared to distribute an agent when we knew there was a significant possibility of a bioterror attack on the United States?" I see it that way. No, it's because they
+Okay, yeah, that's right, that's right. Unfortunately, I always see things somehow darker. It's just my nature, Michael, and me. I see a hearing going on after some terrible bioterror sort of disaster, asking government people, grilling them with senators, asking, "Well, why was the United States not prepared to distribute an agent when we knew there was a significant possibility of a bioterror attack on the United States?" I see it that way.
 
 [02:40:30] Michael Fumento:  
-Were busy getting a million dollars to renovate a train depot.
+No, it's because they were busy getting a million dollars to renovate a train depot in town.
 
 [02:40:33] Art Bell:  
 Because we're constantly operating by, I don't know, crisis. We don't move. We do real well once it happens, but before it happens, we just don't do much at all, Michael. Anyway, Wildcard line, you're on the air with Michael Fumento. Hello.

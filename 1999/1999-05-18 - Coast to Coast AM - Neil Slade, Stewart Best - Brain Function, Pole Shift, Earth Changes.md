@@ -49,7 +49,13 @@ Yeah, and it blew a lot of people away.
 We were trying to show people that it was very simple to dissolve complete clouds, not just punch a hole in a cloud.
 
 [00:09:51] Art Bell:  
-Well, punching a hole is a good first shot, and then from there moving on. But you're absolutely- and then we did all the weather experiments.
+Well, punching a hole is a good first shot.
+
+[00:09:53] Neil Slade:  
+Yeah.
+
+[00:09:53] Art Bell:  
+And then from there moving on. But you're absolutely- and then we did all the weather experiments with my audience.
 
 [00:09:58] Neil Slade:  
 Weather modification that seemed to work out.
@@ -220,7 +226,7 @@ Yes. There's many, many cases of this. There's a terrible disease, hydroencephal
 When you first told me about this, I didn't believe it, and I joked about it. I said I call them stem people, and I shouldn't have joked about it because, as usual, it turns out it was true. I just flat didn't believe it that you couldn't live without your brain.
 
 [00:16:51] Neil Slade:  
-Yes, you go to the library and you can find good photographic evidence of this. People- and they maintain their IQ up until death. Now, eventually-
+Yes, you can. You can go to the library and you can find good photographic evidence of this. People- and they maintain their IQ up until death. Now, eventually-
 
 [00:17:05] Art Bell:  
 Wait, no, no, no, wait, wait, wait, wait, wait, wait. What do you mean they maintain their IQ?
@@ -2707,7 +2713,7 @@ I'm calling from Lake Geneva, Wisconsin.
 All right.
 
 [02:51:41] Caller 9:  
-Number one for your guest, I need to know. You keep referring to the scriptures, and I need to know. Do you have any actual scripture to back all the stuff that-
+Number one for your guest, I need to know. You keep referring to the scriptures, and I need to know. Do you have any actual scripture to back all the stuff that you're saying?
 
 [02:51:51] Art Bell:  
 Yes, yes, he does. But I asked him not to quote that. I asked him to, and I do that with everybody on my program, ma'am. I don't mind discussion of religion or the Bible, but we don't sit here and quote scriptures like Sunday school.

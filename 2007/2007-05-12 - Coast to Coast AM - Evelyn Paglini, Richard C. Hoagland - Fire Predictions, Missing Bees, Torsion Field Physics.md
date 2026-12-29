@@ -1515,7 +1515,13 @@ Yeah, it is. And.
 Okay, Pat. We appreciate it. Bees in Hawaii. Doreen in Northern California. You're on with Richard C. Hoagland.
 
 [02:09:36] Caller 8 (Doreen):  
-Hi. Hi. This is Doreen. I thank you very much for taking my call. Your last statement before the break, Richard, was telling the truth, and I'm finding that to be quite true in my hemisphere, if you will. I want to know what you believe to be the most important and significant part of our history and truth at this point. I believe the politicians are going to start spewing things that they never thought would come out of their mouths.
+Hi.
+
+[02:09:37] Art Bell:  
+Hi.
+
+[02:09:38] Caller 8 (Doreen):  
+This is Doreen. I thank you very much for taking my call. Your last statement before the break, Richard, was telling the truth, and I'm finding that to be quite true in my hemisphere, if you will. I want to know what you believe to be the most important and significant part of our history and truth at this point. I believe the politicians are going to start spewing things that they never thought would come out of their mouths.
 
 [02:10:04] Richard C. Hoagland:  
 Yep.

@@ -86,7 +86,7 @@ From 1988.
 Yes.
 
 [00:27:33] Caller 1 (Nick):  
-And I just want to. You might ask Michio Kaku if he thinks that book is a good book for the public. It was published in 1988. It's probably you know a lot more have been discovered since then by Davies and Brown, with editors.
+And I just want to. You might ask Michio Kaku if he thinks that book is a good book for the public. It was published in 1988. It's probably you know a lot more have been discovered since then by Davies and Brown were the editors.
 
 [00:27:49] Art Bell:  
 All right, all right. Thank you very much. I appreciate it. And of course, string theory, superstring theory. Well, actually, Dr. Kaku is mandatory reading for college physics students around the world, and he is the co-founder of string theory. I mean, when you talk to Dr. Kaku, you are really perusing a fertile mind. East of the Rockies, you're on the air. Hello. Hello.

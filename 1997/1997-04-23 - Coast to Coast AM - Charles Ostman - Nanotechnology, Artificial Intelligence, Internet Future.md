@@ -227,10 +227,22 @@ And you go into this virtual domain populated by, I'm not kidding now, virtual a
 Could I go back live to 90210 for a while?
 
 [00:26:00] Charles Ostman:  
-Sure. Well, anything you want. And the point is, the reward for investing in that kind of infrastructure is that now you can back annotate these psycho and socio demographic data streams that come from the activity of you participating in that environment, now all of a sudden I could perhaps have a 30% hit rate of what I can sell you as opposed to 3%. This is very attractive stuff. Virtual malls, virtual entertainment domains, where everything is connected in an intelligence fabric. This is big money.
+Sure. Well, anything you want. And the point is, the reward for investing in that kind of infrastructure is that now you can back annotate these psycho and socio demographic data streams that come from the activity of you participating in that environment, now all of a sudden I could perhaps have a 30% hit rate of what I can sell you as opposed to 3%.
+
+[00:26:23] Art Bell:  
+Uh-huh.
+
+[00:26:23] Charles Ostman:  
+This is very attractive stuff. Virtual malls, virtual entertainment domains, where everything is connected in an intelligence fabric. This is big money. Billions of dollars.
 
 [00:26:32] Art Bell:  
-Where, where? Let's stay with commercials for a second. You're suggesting that you would be so immersed in this material that you would understand without being told,
+Where, where? Let's stay with commercials for a second.
+
+[00:26:35] Charles Ostman:  
+Sure.
+
+[00:26:35] Art Bell:  
+You're suggesting that you would be so immersed in this material that you would understand without being told,
 
 [00:26:44] Charles Ostman:  
 Right,
@@ -904,7 +916,19 @@ Well, the reason I ask is I tell, you know, fellow students, professors I have, 
 I think the reasoning is just because as follows, and I want to be careful not to throw stones in a glass house. Scientific American came out. I actually read it. They had a very stupid essay. Why are they doing this? And I'm sad to see Scientific American stumbling around trying to find a new dummy for itself, it's like they're trying to become sort of a popular science magazine, which is very sad. But at one point, they had extraordinarily high standards. Unlike the journal Nature, which is a very solid, serious scientific journal, Scientific American sadly has kind of gotten a little fluffier in their presentation material. The thing is, nanotechnology is not a singularity. You can go to the Foresight Institute and talk with Eric Drexler and Ralph Merkle and all those folks, or visit the website. You'll see their particular implementation of a diamondoid or silicon-based nanomechanical machine system, which is probably like the classical vision that most people theorize about nanotech. That's only one really small, no pun intended, little side note of a much larger plethora of both biological and non-biological systems, some of which are self-assembling, some of which are self-organizing, some of which involve machine-like systems, others which involve more evolutionary aspects, or like controlled organisms. If you want to look at it from that perspective.
 
 [01:25:41] Art Bell:  
-Well, I'll tell you what scares me. You know what really scares me? From the last time you were on this program to this time, what you are talking about now is such a leap from where you were that that really is frightening.
+Well, I'll tell you what scares me.
+
+[01:25:43] Charles Ostman:  
+Okay.
+
+[01:25:43] Art Bell:  
+You know what really scares me?
+
+[01:25:45] Charles Ostman:  
+Sure.
+
+[01:25:45] Art Bell:  
+From the last time you were on this program to this time, what you are talking about now is such a leap from where you were that that really is frightening.
 
 [01:25:57] Charles Ostman:  
 Well, I agree, and that's why when we first talked just before I actually went on the air, I said it's amazingly timely and seminal that you would release your book The Quickening, because this is like the ultimate metaphor of that process actually occurring, at least in this domain.
@@ -1903,7 +1927,13 @@ That's why this profound question has to be figured out before we do anything. W
 Well, I wish that such a utopian thing were possible. I must say that statistically, I think it's a fairly slim. I think you know, out there in the Gaussian curve, we're sort of like in the middle somewhere, and I think it's the select few that kind of get past the filter, if you will. However, the question that Art and I were debating back and forth the previous hour about, well, for a dot somewhere on the map, what would be the point if they decide to drop in say okay enough of this already, they could go one of two ways. They could either, in a very dictatorial fashion, simply illuminate whatever the problem is, including us, and say okay that's that we're done. Or perhaps if they think this enough here worth salvaging, and that's a good question mark, they might give us a little plug and say okay well here's the purpose and why and blah blah blah. I think though that we're designed that as part of the macro design we're supposed to kind of squabble amongst ourselves and sort of make a mess and then see if we can clean up the mess and go you know clumsily if you will. There is you know I'm sorry to say
 
 [02:11:47] Art Bell:  
-May I ask a question. Sure. What is the process of evolution? Do you think what does it bring? Does it bring benevolence as you proceed, or does it bring a simple cold, hard logic, and I speak now as one who would be looking at our development.
+May I ask a question?
+
+[02:11:49] Charles Ostman:  
+Sure.
+
+[02:11:49] Art Bell:  
+What is the process of evolution, do you think? What does it bring? Does it bring benevolence as you proceed, or does it bring a simple cold, hard logic, and I speak now as one who would be looking at our development.
 
 [02:12:05] Charles Ostman:  
 I think both examples exist out there in the universe, and each flavor is a series of branching structures. Like I was saying at the very beginning, Wallace.

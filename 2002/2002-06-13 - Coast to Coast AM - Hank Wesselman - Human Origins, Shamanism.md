@@ -39,10 +39,22 @@ Art.
 Yes.
 
 [00:20:36] Caller 1:  
-Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long-time listener. It's been like maybe about seven months. I had a friend you know he sort of turned me on, and he said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
+Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long-time listener. It's been like maybe about seven months. I had a friend you know he sort of turned me on, and he said you need to listen to this guy because you're crazy. And I said no, I'm not. But-
+
+[00:20:55] Art Bell:  
+Well.
+
+[00:20:55] Caller 1:  
+I've been listening to you, and you just-
 
 [00:20:57] Art Bell:  
-Don't don't super. Don't rule that out. We have we have crazy people listening. There's no doubt about it, but you know they're welcome. They're absolutely welcome.
+Don't, don't-
+
+[00:20:57] Caller 1:  
+Really super.
+
+[00:20:58] Art Bell:  
+Don't rule that out. We have we have crazy people listening. There's no doubt about it, but you know they're welcome. They're absolutely welcome.
 
 [00:21:06] Caller 1:  
 I get you on 55KRC Cincinnati. It's like a sister station to 700 WLW.
@@ -1801,7 +1813,13 @@ Half the world's population endures life ways in which starvation and you know a
 And that's half of the world's half of the world. That's really something for people to consider because they just don't think about that. Half the world is starving.
 
 [01:50:06] Hank Wesselman:  
-They are, and they're sort of watching television and they're seeing what we have. And you know, this is not a good situation. You know, basically without going political, you know, I personally feel that there's just much too much money concentrated on the top, and it's not filtering down. It's not filtering out into the countryside. It's not filtering out into these third world countries, which are really the first world countries. And you know, if we're going to resolve this question, we have to go in there and feed these people, and train them, and make their life better. And they have to understand that we're doing that for them. Either either that place of service.
+They are, and they're sort of watching television and they're seeing what we have. And you know, this is not a good situation. You know, basically without going political, you know, I personally feel that there's just much too much money concentrated on the top, and it's not filtering down. It's not filtering out into the countryside. It's not filtering out into these third world countries, which are really the first world countries. And you know, if we're going to resolve this question, we have to go in there and feed these people, and train them, and make their life better. And they have to understand that we're doing that for them.
+
+[01:50:43] Art Bell:  
+Either, either that or-
+
+[01:50:43] Hank Wesselman:  
+It has to come from that place of service.
 
 [01:50:45] Art Bell:  
 Yeah, either that or kill them, because they'll try to kill us.
@@ -2211,10 +2229,10 @@ Yeah, that's right.
 No, no, no. The fossils are real. Yeah, the only reason they could be fossilized in the first place is to be buried under a worldwide flood deep enough to where the bacteria could not get to it. We have millions and billions of bison, and not a single fossil. There was no flood when the bison were killed off.
 
 [02:15:03] Hank Wesselman:  
-Oh, we've got lots
+Oh, we've got lots of fossil bison.
 
 [02:15:03] Caller 9:  
-Of dinosaur. We have dinosaur fossils, no doubt about it. But it's just like they used to say that coal itself is millions of years old, and there's already coal forming right there at Mount St. Helens. It's just another, it's another example of how wrong we have been, you know, so far.
+No, we have dinosaur- We have dinosaur fossils, no doubt about it. But it's just like they used to say that coal itself is millions of years old, and there's already coal forming right there at Mount St. Helens. It's just another, it's another example of how wrong we have been, you know, so far.
 
 [02:15:23] Hank Wesselman:  
 You're up in Oregon,

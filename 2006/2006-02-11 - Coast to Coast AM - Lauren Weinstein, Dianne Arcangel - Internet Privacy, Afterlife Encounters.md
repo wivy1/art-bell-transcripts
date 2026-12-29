@@ -1599,7 +1599,7 @@ And the people who were at home, like the grandmothers and so forth, who were no
 I know.
 
 [02:02:06] Dianne Arcangel:  
-They just set their little recording device, their little recorder, and captured it. And the difference is, they also captured children, but they were happy. They were giggling. They were saying "I love you." There wasn't anything frightening or negative. Or doesn't sound like the.
+They just set their little recording device, their little recorder, and captured it. And the difference is, they also captured children, but they were happy. They were giggling. They were saying "I love you." There wasn't anything frightening or negative. Or doesn't sound like the same type of thing.
 
 [02:02:24] Art Bell:  
 Well, that's exactly what might have been. I can clearly see in that area the people that I deal with these GIS people who are not profiteers. They don't write books. They don't take money for what they do. They're just fascinated with this. They're a group, and they do it. And the fact that they don't, you know, write books-no offense-or whatever, you know, gives them, in my mind, anyway, some credibility. They just do this and spend their own money on it. That's that. They've never, in all the years I've interviewed them, asked for a thing. So, you know, it's quite interesting. They tend to go to graveyards and prisons and mental hospitals, and so they get associated material that you would expect to get in those places. If in fact these tape loops that we were talking about earlier really are true.

@@ -933,10 +933,10 @@ So are you sometimes so boring that you look over at the person and oh my God, t
 It happens. That's what I call starting without me. Be that as it may,
 
 [01:01:19] Art Bell:  
-You do have that quality in your voice, and that I-
+You do have that quality in your voice, and-
 
-[01:01:23] Gregory Paxson:  
-Am I successfully boring you?
+[01:01:22] Gregory Paxson:  
+What, that I'm- am I successfully boring you, Art?
 
 [01:01:25] Art Bell:  
 No, it's a kind of a reserved, soft power. I can hear it, and I think probably the few people listening tonight can hear it too. So,
@@ -2068,10 +2068,16 @@ They can, and I can. But I can't like maintain the focus for more than 5 or 10 m
 Uh huh.
 
 [02:06:43] Gregory Paxson:  
-What I tell my clients is this: I'm driving the car so you can look at the scenery. You know, it's a division of labor. When you're driving the car and looking at the scenery at the same time, have you ever driven through the Rocky Mountains? I'm sure you have.
+What I tell my clients is this: I'm driving the car so you can look at the scenery. You know, it's a division of labor.
+
+[02:06:50] Art Bell:  
+Uh-huh.
+
+[02:06:51] Gregory Paxson:  
+When you're driving the car and looking at the scenery at the same- you ever driven through the Rocky Mountains? I'm sure you have.
 
 [02:06:55] Art Bell:  
-I have.
+I have, yes.
 
 [02:06:56] Gregory Paxson:  
 A lot of people have, and there's some incredible scenery. But you better watch the road.

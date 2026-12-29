@@ -2174,7 +2174,19 @@ Well, if we didn't, we would have the team would have been disbanded much earlie
 I'm sure. You forecast the frog problem a good 18 months ahead of time that we- frogs would begin to mutate and that sort of thing. There were really- there was a whole string of things that you predicted.
 
 [02:31:12] Edward A. Dames:  
-Well, isn't the- I think it may have been wrong to go forward with predictive intelligence. Except we were concerned about these kinds of things, and people have moved as a result of that, and it's good. Lives will have been saved. But remote viewing is best served as an investigative tool, rather than a predictive tool. The reason I got involved personally in the predictive aspect was because these very- these kinds of geophysical events are life-threatening to the point where many thousands of people's lives are threatened. And out of your listening audience, some people will get up and say we've got to move, or we need to store fresh water or food, and we may have- we may be able to save some lives that way.
+Well, isn't the- I think it may have been wrong-
+
+[02:31:16] Art Bell:  
+I guess prediction-
+
+[02:31:17] Edward A. Dames:  
+To go forward with predictive intelligence.
+
+[02:31:19] Art Bell:  
+Yeah.
+
+[02:31:19] Edward A. Dames:  
+Except we were concerned about these kinds of things, and people have moved as a result of that, and it's good. Lives will have been saved. But remote viewing is best served as an investigative tool, rather than a predictive tool. The reason I got involved personally in the predictive aspect was because these very- these kinds of geophysical events are life-threatening to the point where many thousands of people's lives are threatened. And out of your listening audience, some people will get up and say we've got to move, or we need to store fresh water or food, and we may have- we may be able to save some lives that way.
 
 [02:32:00] Art Bell:  
 And other people will ignore it and say it's a bunch of crap, and that's fine too.

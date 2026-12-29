@@ -893,7 +893,16 @@ Or resolve whatever the karmic debt might be that you're having this relationshi
 Right.
 
 [01:43:39] Pat Fregia:  
-But if you'll put a pad in your pencil beside your bed or a tape recorder and tell your unconscious mind that you're serious, you will get the answer. But phrase the question in a simple form, yes or no. Okay.
+But if you'll put a pad in your pencil
+
+[01:43:41] Caller 2:  
+Okay.
+
+[01:43:41] Pat Fregia:  
+beside your bed or a tape recorder and tell your unconscious mind that you're serious, you will get the answer. But phrase the question in a simple form, yes or no.
+
+[01:43:52] Caller 2:  
+Okay.
 
 [01:43:52] Art Bell:  
 All right. Well, then I plan to write on a piece of paper and say three times aloud before I go to sleep tomorrow, Alicia Silverstone. All right. West of the Rockies, you're on the air with the Dream Team.

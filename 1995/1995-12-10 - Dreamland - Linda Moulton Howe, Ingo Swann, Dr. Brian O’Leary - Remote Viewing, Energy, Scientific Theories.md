@@ -663,10 +663,7 @@ Huh.
 But my thing, what I got from my school was they were pretty upset with me because I went without their permission to write these letters.
 
 [01:06:52] Art Bell:  
-All right.
-
-[01:06:53] Art Bell:  
-I don't know what to make out of all that.
+All right. I don't know what to make out of all that.
 
 [01:06:56] Dr. Brian O'Leary:  
 Well, I think you know anybody with new ideas, whether they turn out to be proven or not, or let's say corroborated by others, and that's part of the scientific method, by the way, is that if somebody has an idea and it's confirmed by somebody else, then that becomes very powerful, and that's why when I describe what I consider to be a truth, I really mean it. It has plenty of evidence from many, many different directions, just like in the UFO phenomenon. So I, you know, I would say just just go with the idea and present it to various people, and if it's corroborated, but any authority figure that tries to put you down, I wouldn't let that get in my way. I haven't so far. All right.

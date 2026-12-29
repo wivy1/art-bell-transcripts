@@ -409,7 +409,13 @@ I wanted to talk about near-death experience.
 Oh, you had one?
 
 [00:52:02] Caller 1:  
-Yes, and what happened was I was in the hospital, a young man, for appendicitis, and stamped all over my chart in red was allergic to penicillin. And a foreign intern came in. He was supposed to go to the room across the hall. Came into my room and gave me 1 million units of penicillin.
+Yes, and what happened was I was in the hospital, a young man, for appendicitis, and stamped all over my chart in red was allergic to penicillin.
+
+[00:52:12] Art Bell:  
+Uh-huh.
+
+[00:52:12] Caller 1:  
+And a foreign intern came in. He was supposed to go to the room across the hall. Came into my room and gave me 1 million units of penicillin.
 
 [00:52:19] Art Bell:  
 Oh man, away you went.
@@ -2227,7 +2233,19 @@ Oh, hi, Mr. Bell. My name is Marianne, and I'm phoning from New Zealand.
 New Zealand, welcome.
 
 [02:04:31] Caller 24 (Marianne):  
-Thank you. I have a couple of premonitions, or whatever you want to call them. I actually sent you an email back on 27th September, stating a couple of premonitions that I had had, and I know you get thousands of emails, so you probably didn't even see them. One of them happened. One of the things that I predicted then happened, and that was the plane that blew up that your government said was an accident, but it wasn't.
+Thank you. I have a couple of premonitions.
+
+[02:04:39] Art Bell:  
+Okay.
+
+[02:04:39] Caller 24 (Marianne):  
+Or whatever you want to call them. I actually sent you an email back on 25th of September,
+
+[02:04:46] Art Bell:  
+Uh-huh.
+
+[02:04:46] Caller 24 (Marianne):  
+stating a couple of premonitions that I had had, and I know you get thousands of emails, so you probably didn't even see them. One of them happened. One of the things that I predicted then happened, and that was the plane that blew up that your government said was an accident, but it wasn't.
 
 [02:05:04] Art Bell:  
 Which plane are you referring to?

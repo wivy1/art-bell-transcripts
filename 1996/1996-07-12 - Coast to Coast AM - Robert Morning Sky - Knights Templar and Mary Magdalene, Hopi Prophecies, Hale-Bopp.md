@@ -143,10 +143,10 @@ Okay. Not too long ago, at the end of May, I received a package in the mail from
 I don't know what they are. What are the Templar?
 
 [00:13:12] Robert Morning Sky:  
-Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than 10 years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very, very basic premise that they had. They
+Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than 10 years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very, very basic premise that they had.
 
 [00:14:56] Art Bell:  
-Were seen as rebellious to the Church and religion, and blasphemous, no doubt.
+They were seen as rebellious to the Church and religion, and blasphemous, no doubt.
 
 [00:15:01] Robert Morning Sky:  
 Blasphemous and sacrilegious.
@@ -895,10 +895,10 @@ Oh, you know I can't comment on. Yeah,
 I know. I know you can't. That's
 
 [01:16:58] Art Bell:  
-Why it's not important. But Robert can, and yes, I already asked him. He said there is a connection. You want to expand on it, Robert? Only in
+Why it's not important. But Robert can, and yes, I already asked him. He said there is a connection. You want to expand on it, Robert?
 
-[01:17:06] Robert Morning Sky:  
-That the power behind the Templars is the same power that we find behind the Freemasons. What what is most clever and most devious about the family? Here we go. More coffin, more nails in the coffin. Is that these organizations like the Freemasons, the Templar Knights, and other society, secret societies of note, including the Illuminati? They're the front. This secret family has been manipulating them again. The documentation shows for thousands of years, and so the link between the Freemasons and the Templar appears to be through the family that manipulates or utilizes, I should say, the two of them.
+[01:17:05] Robert Morning Sky:  
+Only in that the power behind the Templars is the same power that we find behind the Freemasons. What what is most clever and most devious about the family? Here we go. More coffin, more nails in the coffin. Is that these organizations like the Freemasons, the Templar Knights, and other society, secret societies of note, including the Illuminati? They're the front. This secret family has been manipulating them again. The documentation shows for thousands of years, and so the link between the Freemasons and the Templar appears to be through the family that manipulates or utilizes, I should say, the two of them.
 
 [01:17:51] Art Bell:  
 Soon it's going to be hard to get more nails in.
@@ -1096,8 +1096,12 @@ Okay.
 The first one is, let me ask you, Robert. Do you believe that Caesar crossed the Rubicon? Do you believe that Alexander the Great conquered most of known world?
 
 [01:27:56] Robert Morning Sky:  
-Do I believe that? Yeah.
+Do I believe that?
 
+[01:27:57] Caller 13 (Ken):  
+Yeah.
+
+[01:27:59] Robert Morning Sky:  
 Well, you know, again, it comes down to the question of you know George Washington was the first president. Do I believe that? There are records and documentations to show that. Perhaps the better way to put it is that I accept that because it is you know a matter of record. On the other hand, I'm the first to say that historical records can be altered. So, based on the fact that there appear to be historical records to support what you have suggested, yes, I am not, however, against saying that perhaps they were fabricated and they may be false.
 
 [01:28:27] Caller 13 (Ken):  
@@ -1246,10 +1250,10 @@ I have a couple of questions.
 Fire away.
 
 [01:41:44] Caller 17:  
-I read an article in Perceptions magazine by Morning Sky, and he referred to a group of beings from Sirius that were a dog like race. And I wanted to know the first in the first question, I wanted to know how does this connect with Sitchin saying that they were from Nimro and looking more like human beings? Was that symbolic or was that an actual likeness in your article that they look like dog-like beings? Okay,
+I read an article in Perceptions magazine by Morning Sky, and he referred to a group of beings from Sirius that were a dog like race. And I wanted to know the first in the first question, I wanted to know how does this connect with Sitchin saying that they were from Nimro and looking more like human beings? Was that symbolic or was that an actual likeness in your article that they look like dog-like beings?
 
-[01:42:18] Robert Morning Sky:  
-Number one, the article that was in Perceptions magazine, and I am an admirer. The magazine was I did not write it; it was written by a lady who I have respect for up in the Northwest.
+[01:42:17] Robert Morning Sky:  
+Okay, number one, the article that was in Perceptions magazine, and I am an admirer. The magazine was I did not write it; it was written by a lady who I have respect for up in the Northwest.
 
 [01:42:28] Robert Morning Sky:  
 The individuals that I talk about, the beings that I talk about from the star system Sirius, I have portrayed them or or suggested that they are descended from a canine type race. However, they are humanoid.
@@ -1519,13 +1523,19 @@ Exactly,
 And I might burn them.
 
 [02:03:19] Robert Morning Sky:  
-That's our position, and I have spoken to two other researchers who are known on a global scale. And the question that we have is, do you tell the public? I don't think so. No. And and you're absolutely correct. I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to
+That's our position, and I have spoken to two other researchers who are known on a global scale. And the question that we have is, do you tell the public? I don't think so. No. And and you're absolutely correct. I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to do that.
 
 [02:03:50] Art Bell:  
-Do that. The world is not ready for what you're saying. I believe. I mean, some of the people that are calling, or even a majority tonight, amazingly, are. But I'm. I know.
+No, the world is not ready for what you're saying.
+
+[02:03:53] Robert Morning Sky:  
+I believe-
+
+[02:03:54] Art Bell:  
+I mean, some of the people that are calling, or even a majority tonight, amazingly, are. But I'm- I know. Without question.
 
 [02:03:58] Robert Morning Sky:  
-Without question, I believe you're absolutely correct. And again, that has played no small part in our saying no. We're not going to continue. The agony of doing this.
+I believe you're absolutely correct. And again, that has played no small part in our saying no. We're not going to continue. The agony of doing this.
 
 [02:04:09] Art Bell:  
 Sure.

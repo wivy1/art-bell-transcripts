@@ -1799,12 +1799,18 @@ So you're always close to them, and they're close to you. But we have a job to f
 Okay.
 
 [03:45:46] Art Bell:  
-Yeah, that makes sense. Thank you very much. First-time caller line. You're on the air with Dannion Brinkley.
+Yeah, that makes sense. Thank you very much. First-time caller line. You're on the air with Dannion Brinkley. Hi.
 
-[03:45:54] Caller 5 (Frankie):  
-Hi. Hi, Dannion. This is Frankie Haynes in Wimberley, Texas.
+[03:45:55] Caller 5 (Frankie):  
+Hi, Dannion?
 
-[03:45:59] Art Bell:  
+[03:45:56] Dannion Brinkley:  
+Yes.
+
+[03:45:56] Caller 5 (Frankie):  
+This is Frankie Haynes in Wimberley, Texas.
+
+[03:45:59] Dannion Brinkley:  
 Hello.
 
 [03:45:59] Caller 5 (Frankie):  

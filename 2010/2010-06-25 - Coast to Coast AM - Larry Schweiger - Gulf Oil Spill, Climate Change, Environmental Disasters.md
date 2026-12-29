@@ -815,13 +815,16 @@ So, you know, we've seen in the past when we pass the right kind of legal framew
 So, you know, in my mind, it's a matter of setting the policy in place first, and you know, we have a congressional system. We just need to make it work. It's up to us to be the lubricant to force our senators and house members to do the right thing. And once we do that, we'll see a tremendous opportunity for new jobs and for truly a green economy coming out of this dark age of carbon.
 
 [02:30:05] Art Bell:  
-Well, Larry, I think that's going to be the game, all right. It's just that I think the major player in the game is going to be closer to me here in the Philippines than to you there.
-
-[02:30:17] Art Bell:  
-Let's go to the, oh, I guess perhaps the first-time caller line. You're on the air.
+Well, Larry, I think that's going to be the game, all right. It's just that I think the major player in the game is going to be closer to me here in the Philippines than to you there. Let's go to the, oh, I guess perhaps the first-time caller line. You're on the air.
 
 [02:30:23] Caller 9:  
-Hi. Hi. Can you hear me?
+Hi.
+
+[02:30:24] Art Bell:  
+Hi.
+
+[02:30:25] Caller 9:  
+Can you hear me?
 
 [02:30:27] Art Bell:  
 I hear you indeed.

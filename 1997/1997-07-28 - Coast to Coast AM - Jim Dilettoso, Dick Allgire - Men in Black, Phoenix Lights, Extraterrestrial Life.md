@@ -2177,10 +2177,28 @@ I've really got to tell you that I have no idea what you're talking about.
 Well, it basically.
 
 [02:09:32] Art Bell:  
-I mean, anybody can play with words and say, "Oh, I can understand it." Lou is Israel. I mean, we could do that until the cows come home, but how can you prove that it has any meaning?
+I mean, anybody can play with words and say, say-
+
+[02:09:35] Caller 29 (Mike):  
+Oh, I can, I can understand that.
+
+[02:09:36] Art Bell:  
+Lou is Israel. I mean, we could do that until the cows come home, but-
+
+[02:09:41] Caller 29 (Mike):  
+Exactly.
+
+[02:09:41] Art Bell:  
+How can you prove that it has any meaning?
 
 [02:09:43] Caller 29 (Mike):  
-Exactly. Well, well, for me, it certainly does. I mean, there was events that took place in Cleveland that marked beginnings and endings.
+Exactly. Well, well, for me, it, it certainly does.
+
+[02:09:46] Art Bell:  
+For you it has meaning.
+
+[02:09:47] Caller 29 (Mike):  
+I mean, there was events that took place in Cleveland that marked beginnings and endings.
 
 [02:09:51] Art Bell:  
 Right, but for all this to have meaning for anybody else, you've got to be able to impart to them why it means something. Why you're not just grasping words and putting them together to have meanings that mean something to you and nobody else.
@@ -2616,7 +2634,19 @@ How?
 Out of time. Thank you very much for the call. Eastern, yeah. Hello.
 
 [02:43:42] Caller 33:  
-Hello, Art. Hello. How are you? Earlier in the show, we had somebody come on, and they were talking about the Ark of the Covenant.
+Hello, Art.
+
+[02:43:43] Art Bell:  
+Hello. How are you?
+
+[02:43:44] Caller 33:  
+Earlier in the show-
+
+[02:43:45] Art Bell:  
+Yes.
+
+[02:43:45] Caller 33:  
+You had somebody come on, and they were talking about the Ark of the Covenant.
 
 [02:43:48] Art Bell:  
 That's right.

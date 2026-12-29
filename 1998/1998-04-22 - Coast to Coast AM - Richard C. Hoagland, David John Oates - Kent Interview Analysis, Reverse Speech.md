@@ -506,13 +506,13 @@ Put the cap onto the Federal Express cylinder, seal it, take it down to the lady
 Sure.
 
 [00:43:42] David John Oates:  
-Okay. He's talking about the cylinder which the photos were in.
+Okay. He's talking about the cylinder which the photos were in, and-
 
 [00:43:48] Art Bell:  
-And that's right. Right.
+That's right.
 
 [00:43:49] David John Oates:  
-Okay. Now the first reversal, it's not so much what it told me. It was as you probably know, reversals are generally complementary. By complementary, I mean they relate to the forward dialogue. They either confirm or deny what the man is saying forwards. Now the first thing about those Kent reversals is that the reversal itself was not totally related to what he was saying forwards. It was more of a commentary of thought that he was thinking at the time. The first one says, "We deal with the snide bigot."
+Right. Okay. Now the first reversal, it's not so much what it told me. It was as you probably know, reversals are generally complementary. By complementary, I mean they relate to the forward dialogue. They either confirm or deny what the man is saying forwards. Now the first thing about those Kent reversals is that the reversal itself was not totally related to what he was saying forwards. It was more of a commentary of thought that he was thinking at the time. The first one says, "We deal with the snide bigot."
 
 [00:44:20] Kent (recording):  
 You deal with a snide bigot.

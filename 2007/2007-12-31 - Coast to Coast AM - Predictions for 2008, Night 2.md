@@ -720,10 +720,10 @@ Well, this is Chris in South Texas.
 Okay, Chris.
 
 [00:36:47] Caller 14 (Chris):  
-WOAI, WOAI,
+WOAI.
 
 [00:36:48] Art Bell:  
-The monster on 1200.
+WOAI, the monster on 1200.
 
 [00:36:52] Caller 14 (Chris):  
 Yes, sir. All right, I guess you want a prediction, don't you?
@@ -987,7 +987,13 @@ Into a paradise if we come together, it's great.
 UFOs, reptilians, 9/11, and probably many other conspiracy theories, all to be proven true in 2008. Well, I must say the story, the government is saying, the telling in Pakistan is appears to be a bunch of bunk, and it looks very much to me as though Benazir Bhutto was shot, and they've got a recent, clear video showing her head going forward, showing what she was wearing coming off. I mean, clearly she was shot, and the government didn't want to tell the story. Why? Because that makes her a martyr, whereas the apparently very small distinction of bumping her head on something interior in the car doesn't. So I've been kind of nauseated watching all of that going on. So you know these conspiracies do occur. First-time caller line, you're on the air. Hi.
 
 [00:50:23] Caller 20 (Sherry):  
-Hi. Hi. This is Sherry.
+Hi.
+
+[00:50:24] Art Bell:  
+Hi.
+
+[00:50:25] Caller 20 (Sherry):  
+This is Sherry.
 
 [00:50:26] Art Bell:  
 Hi, Sherry.

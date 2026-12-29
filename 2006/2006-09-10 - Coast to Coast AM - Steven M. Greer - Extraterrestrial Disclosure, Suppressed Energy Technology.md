@@ -825,13 +825,16 @@ First-time caller, long, long-time listener. I love your show, Art. Oh, unbeliev
 Well, yeah, I think that we may be in that period and have been for 100 or 150 years, and I explain this in my new book, Hidden Truth, Forbidden Knowledge, and sort of give a blueprint of what the next cycle of around half a million years will look like from the information that we've had given to us. And I think that as I see this, you know, the whole 2012 issue, whether that date in particular, but it comes up a lot, and it comes up in some really strange quarters. For example, if you look at one of our books, we have a document in there that was a wire transcript of the CIA tapping Marilyn Monroe's phones because she was threatening to hold a press conference to disclose what Jack Kennedy had told her, in apparently pillow talk about this issue that what he had seen, and it was signed by James Jesus Angleton III, a big mole hunter and leak stopper in the CIA back in the early '60s. It was signed the day or so before they found Marilyn Monroe dead. And Burl Ives, the very famous actor and singer who had been on our executive committee for my group before his death, told me that Marilyn Monroe had been murdered. They all knew she had been murdered. No one knew why until I got this document from an NSA source, and it is a top secret document. Now, what's interesting about that is that a relative of James Jesus Angleton called me the day after the Disclosure Project's press club event in 2001 and discussed the fact that we were moving the envelope up from their planned announcement in 2012 with the world's religious leaders and NATO leaders in Europe on a disclosure in the year 2012, and that date was given to me, so it's quite interesting. But he said that you know that we had done a very good job, but that we were moving the date up a bit. And I said, well, good. It should have been moved up into the 1950s, but that was another reason. I had to agree with that.
 
 [02:34:57] Art Bell:  
-Maybe there is something to it all. All right, east of the Rockies, your turn with Dr. Greer.
+Maybe there is something to it all. All right, east of the Rockies, your turn with Dr. Greer. Hi.
 
 [02:35:03] Caller 17:  
-Hi. Hey there.
+Hey there.
+
+[02:35:04] Steven M. Greer:  
+Hi.
 
 [02:35:04] Art Bell:  
-Hi. Hey there.
+Hey there.
 
 [02:35:05] Caller 17:  
 Hey, Art Bell. I'd like to thank you and Mr. Greer for everything y'all done.

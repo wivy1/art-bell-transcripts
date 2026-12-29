@@ -1305,10 +1305,19 @@ Okay, well let me plug the book, The Case for the Face. Probably the easiest way
 
 And there are a couple papers on my website now. They're geology papers, of course, but they talk about water on Mars and possible ice on Mars. You know, found possibly way before the polar lander that just went off. This is water. A paper by Harry Moore and it's appears to be ice that is found in an impact crater. And go ahead and read Harry's analysis of that and my analysis of the face itself, which shows evidence of water erosion, possible shoreline features. So one of the things about Mars is, and life in general, and what NASA is looking for is they're looking for water.
 
-I mean, we talk about it in Europa, we talk about it in Mars, we talk about it on Earth. You know, water is an essential ingredient. The thing that kind of bothers me about Mars is they always seem to downplay it, no matter what. We have these vast areas of stream channels. I mean, you know, almost certainly water had rushed through these. But you know, well, the answer from NASA is, well, it was a very short period of time. There were tremendous floods. There wasn't any long-standing water. We have a possible area on Mars which they were calling a Pacific Basin, possibly an ocean as large as the Pacific. But then some research came out recently about groundwater.
+I mean, we talk about it in Europa, we talk about it in Mars, we talk about it on Earth. You know, water is an essential ingredient. The thing that kind of bothers me about Mars is they always seem to downplay it, no matter what. We have these vast areas of stream channels. I mean, you know, almost certainly water had rushed through these. But you know, well, the answer from NASA is, well, it was a very short period of time. There were tremendous floods. There wasn't any long-standing water. We have a possible area on Mars which they were calling a Pacific Basin, possibly an ocean as large as the Pacific. But then some research came out recently about finding lava in it.
+
+[02:41:23] Jim Marrs:  
+James, may I ask you, is it true that they found traces-
 
 [02:41:27] Art Bell:  
-Hold on a second. Hold on, one at a time.
+Hold on a second.
+
+[02:41:27] James Erjavec:  
+They're downplaying it again.
+
+[02:41:28] Art Bell:  
+Hold on, one at a time.
 
 [02:41:30] Jim Marrs:  
 Oh, I'm sorry,

@@ -1430,10 +1430,16 @@ And this is a phone call from his main spirit colleague named Keyserling. He's a
 Okay.
 
 [02:02:11] Mark Macy:  
-Very wispy sounding. Well, do you hear? All right, there it goes.
+Very wispy sounding. Well, you'll hear.
+
+[02:02:13] Art Bell:  
+All right.
+
+[02:02:13] Mark Macy:  
+Okay, here it goes.
 
 [02:02:14] Art Bell:  
-I'll get good and close.
+I'll get it good and close.
 
 [02:02:36] Mark Macy:  
 Yeah. All the details. Yeah. Oh. So that was in German. Oh. To speak German is pretty hard to understand. Oh.
@@ -2033,10 +2039,22 @@ Yes, hello, Mark. All right. What do you think, Mark? What do you think of James
 Oh, that's an awfully good question. I've had James Van Praagh on. He's been on with Larry King and many others, and he speaks to those who have passed. What's your take on Van Praagh?
 
 [03:01:55] Mark Macy:  
-Yeah, he's a friend of mine. He's an excellent psychic, the best I've ever met, and I've sat in groups with him in California, where he has contacted Konstantin Raudive, who has told James of the importance of this work, and James has very high esteem for the work we're doing. He sees it as a valuable step toward eventually a scientific verification or a authentication of life after death. So he's very much aware of what we're doing,
+Yeah, he's a friend of mine. He's an excellent psychic, the best I've ever met, and I've sat in groups with him in California, where he has contacted Konstantin Raudive, who has told James of the importance of this work, and James has very high esteem for the work we're doing. He sees it as a valuable step toward eventually a scientific verification or a authentication of life after death. So he's very much aware of what we're doing.
 
 [03:02:26] Art Bell:  
-Mark, if you were to receive a voice on the telephone, uh huh. In order to confirm that you were receiving this truly from somebody you're not, you don't know. Have you ever tried changing your phone number?
+Mark?
+
+[03:02:27] Mark Macy:  
+Yes.
+
+[03:02:27] Art Bell:  
+If you were to receive a voice on the telephone,
+
+[03:02:31] Mark Macy:  
+Uh-huh.
+
+[03:02:33] Art Bell:  
+In order to confirm that you were receiving this truly from somebody you're not, you don't know. Have you ever tried changing your phone number?
 
 [03:02:46] Mark Macy:  
 I've not done that yet.

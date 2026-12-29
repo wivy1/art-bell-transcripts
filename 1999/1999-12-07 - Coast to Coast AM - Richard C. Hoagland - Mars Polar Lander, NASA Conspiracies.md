@@ -562,7 +562,7 @@ And that's what we've seen, and what McDaniel documented before he turned weird 
 Yeah.
 
 [00:47:17] Richard C. Hoagland:  
-So the goal card is a specious argument. The stick is in. If it had been honest, this would have been the opening gambit to more money, more probes, building toward a manned mission. You start small. You say, "Yo, we got to do the science," but you don't try to build these things in some Radio Shack garage. You put the proper teams on. You put the proper amount of money, and you actually go and you look.
+So the goal card is a specious argument. The fix is in. If it had been honest, this would have been the opening gambit to more money, more probes, building toward a manned mission. You start small. You say, "Yo, we got to do the science," but you don't try to build these things in some Radio Shack garage. You put the proper teams on. You put the proper amount of money, and you actually go and you look.
 
 [00:47:40] Art Bell:  
 But I've still got to ask you to be somewhat speculative with regard to motive. Is it religion?

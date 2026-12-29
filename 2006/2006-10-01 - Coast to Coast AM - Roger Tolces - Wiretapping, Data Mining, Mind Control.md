@@ -617,7 +617,13 @@ I'm sure it did.
 They came into the library. They asked about went to the librarian, said they were going to do this, asked who the guy was, and you know, he knew she knew who it was, and literally came and removed him. There was not a warrant. There was not a court order. There was nothing other than just removing him, and removing his information, copying his information, and they didn't ask permission; they just did it.
 
 [01:12:10] Art Bell:  
-Uh huh. Ah, okay. Well, that's not exactly, you know. Certainly, that's a worrisome story. But it's not exactly what I meant. I'm worried. Was he tossed in jail?
+Uh huh. Ah, okay. Well, that's not exactly, you know. Certainly, that's a worrisome story. But it's not exactly what I meant.
+
+[01:12:18] Roger Tolces:  
+When do you get worried?
+
+[01:12:21] Art Bell:  
+Was he tossed in jail?
 
 [01:12:23] Roger Tolces:  
 No, no, they didn't toss him in jail, but they copied all of his information on a warrantless basis. I'm just wondering when do you get worried about what's happening?
@@ -1247,7 +1253,13 @@ Well, what would happen would be revolution.
 Well, I'm just wondering. I mean, when is too much too much?
 
 [02:11:48] Art Bell:  
-When is too much too much? I don't know. You have to have something specific. Certainly, that would be too much. I mean, if you're asking, would that be too much? Yes, of course, it would be too much.
+When is too much too much? I don't know. You have to have something specific. Certainly, that would be too much.
+
+[02:11:55] Roger Tolces:  
+Well, I'm saying if you put the-
+
+[02:11:56] Art Bell:  
+I mean, if you're asking, would that be too much? Yes, of course, it would be too much.
 
 [02:12:00] Roger Tolces:  
 Okay, but it's not much different in the sense that the Fourth Amendment's being sidelined and the Fifth Amendment's being sidelined.

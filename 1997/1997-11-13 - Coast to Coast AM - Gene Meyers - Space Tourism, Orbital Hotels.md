@@ -374,7 +374,7 @@ Oh man, I'm just drooling thinking about it.
 Well, it's they've given quite a bit of thought to this, and then these zero g hotel suites. This is something that always comes up in these conversations. Is the romantic possibilities?
 
 [00:51:26] Art Bell:  
-I have wanted to talk about sex in space for a long, long time. As a matter of fact, Gene, I've even had NASA representatives on the air, and I have asked them because obviously I know it's a sensitive subject, but I don't care. I never have cared about asking about this kind of thing. Obviously, if you're going to make sublight to any nearby system with a star and planets, it's going to take a lifetime or two or three or whatever to do this, and you're going to have generations in space, which means you're going to have reproduction in space, which means you're going to have sex in space.
+I have wanted to talk about sex in space for a long, long time. As a matter of fact, Gene, I've even had NASA representatives on the air, and I have asked them because obviously I know it's a sensitive subject, but I don't care. I never have cared about asking about this kind of thing. Obviously, if you're going to make long journeys sublight to any nearby system with a star and planets, it's going to take a lifetime or two or three or whatever to do this, and you're going to have generations in space, which means you're going to have reproduction in space, which means you're going to have sex in space.
 
 [00:52:11] Gene Meyers:  
 Exactly.
@@ -395,10 +395,10 @@ Uh huh. So these bigger external tank stations give you plenty of room to play a
 You'd have a cabin. I mean, oh sure, right?
 
 [00:53:38] Gene Meyers:  
-Yeah, right. You'd have a cabin that was if it was in the central column where the you know where there wouldn't be any gravity, you could have windows that could look down on the Earth or out at the Moon or watching other ships docking with the you know the station itself, which I would think in itself would be a very dramatic, romantic backdrop
+Yeah, right. You'd have a cabin that was if it was in the central column where the you know where there wouldn't be any gravity, you could have windows that could look down on the Earth or out at the Moon or watching other ships docking with the you know the station itself, which I would think in itself would be a very dramatic, romantic backdrop to any activities that went on.
 
-[00:53:59] Art Bell:  
-Romantic, Gene. What kind of bed would you have?
+[00:54:00] Art Bell:  
+Oh, romantic. Romantic. Gene, What kind of bed would you have?
 
 [00:54:05] Gene Meyers:  
 Well,
@@ -461,7 +461,13 @@ Yes, and by selling the tank, in effect, to you know to this consortium that was
 Cabin
 
 [00:59:03] Gene Meyers:  
-Of the cabin itself. A 10 by 20 foot cabin, with you know that was about 7.5 to 8 feet tall, high. Right. Would if you were going to pay for the whole station through tourist income, would be something on the order of $3,000, $2,000 to $3,000 per day.
+Of the cabin itself. A 10 by 20 foot cabin, with you know that was about 7.5 to 8 feet tall, high.
+
+[00:59:16] Art Bell:  
+Right.
+
+[00:59:17] Gene Meyers:  
+Would if you were going to pay for the whole station through tourist income, would be something on the order of $3,000, $2,000 to $3,000 per day.
 
 [00:59:28] Art Bell:  
 That's not much.
@@ -761,7 +767,13 @@ Okay, well, this is an idea that was originally developed almost 25 years ago wh
 Oh, that's just little noise from all the rain. Yeah. Blame it on damn El Niño noise.
 
 [01:28:16] Gene Meyers:  
-That a dozen of these tanks, which are about the size of a 747, could be joined together. Joined together, almost welded into a circle. It's breaking up pretty badly here.
+That a dozen of these tanks, which are about the size of a 747, could be-
+
+[01:28:25] Art Bell:  
+Joined together.
+
+[01:28:26] Gene Meyers:  
+Joined together, almost welded into a circle that- oh dear, it's breaking up pretty badly here.
 
 [01:28:32] Art Bell:  
 Yes, it is.
@@ -836,7 +848,7 @@ It would be both at separate times. Right. Right.
 So you'd in effect be leaving half of the shuttle system, the external tank, in orbit. And actually, if they changed those solid rocket boosters that they have on the sides. Yes. One of the designs was going to replace those with liquid boosters that had the same kind of engine on the bottom that the shuttle has, and then after two minutes, just those little engines on the bottom of these two boosters would fall off, and the booster shells, which would in effect be slender external tanks, would be carried to orbit, and that would be the spokes for the wheel. So you know you're ending up converting most something like 65% of all the shuttle launch vehicle into a long-term revenue generator in orbit, instead of trying to get everything back from this you know eight and a half minutes.
 
 [01:33:40] Art Bell:  
-So you would have astounding space when you were done. You would if you were to count all the circle plus the spokes of this luxury cruise space station, how much square footage would you end up with?
+So you would have astounding space when you were done. You would have- if you were to count all the circle plus the spokes of this luxury cruise space station, how much square footage would you end up with?
 
 [01:33:57] Gene Meyers:  
 Well, the basic design here that we looked at is a dozen in the ring, two more through the center, acting like a sort of an axle through a wheel. That's that would be the zero g section, and then we also wanted to have six more tanks that were floating free around the edges of the station, so that people could go out there and be in complete isolation. For these would be maybe a quarter of a mile away from the tank proper, and you would have these little almost van like you know shuttles that would carry people out there for a day or two, and then come back. So that whole complex of, and of course these free floating ones would have their own very small engines on them to make sure they didn't drift too far away. That whole complex of 20 ETs would have about 1.5 million cubic feet of interior space.

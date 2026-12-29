@@ -2798,7 +2798,13 @@ When we do past life regressions, for example, and people have experiences, and 
 Well, the reason I was coming to this was I had heard someone once before, I believe, on Coast to Coast AM last summer when Art wasn't there, say something to the effect that they believed that people were born sometimes with memories from their prior lives, and that they would have dreams about this, and then that's when they would get into past regression, past life regression. And the reason that this kind of touched chord with me was that I remember when I was very, very young, having these just strange nightmares where I was repeatedly, very vividly watching myself from the point of view of an older man falling to my death. And it just the idea that, gee, is that just some kind of leftover memory from a prior life? And now you're saying is it could be a resonance from someone else? That makes sense. I was just that's why that's what keyed this question.
 
 [03:27:41] Gary E. Schwartz:  
-I hear what you're saying. I mean, I don't have an answer to your question. I guess the further to do is just adding more complication to your question.
+I hear what you're saying. I mean, I don't have an answer to your question.
+
+[03:27:45] Caller 13 (Brian):  
+Right.
+
+[03:27:45] Gary E. Schwartz:  
+I guess the further to do is just adding more complication to your question.
 
 [03:27:48] Caller 13 (Brian):  
 Right, but you're giving some good ideas.

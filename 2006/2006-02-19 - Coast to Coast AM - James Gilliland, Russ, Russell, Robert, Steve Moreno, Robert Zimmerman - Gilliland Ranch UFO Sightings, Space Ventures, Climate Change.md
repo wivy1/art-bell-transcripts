@@ -1768,7 +1768,13 @@ You know, once again, the report that he the quote he just gave us was talking a
 I think he said those models are correct predictions. I think he said the most conservative models.
 
 [02:15:09] Robert Zimmerman:  
-But those are still models, and they themselves in the report say that the models are not only not quite matching what is happening, but that they don't even have enough data yet to trust the models.
+But those are still models.
+
+[02:15:11] Art Bell:  
+Uh-huh.
+
+[02:15:12] Robert Zimmerman:  
+And they themselves in the report say that the models are not only not quite matching what is happening, but that they don't even have enough data yet to trust the models.
 
 [02:15:26] Art Bell:  
 Okay, all right.

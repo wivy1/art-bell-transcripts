@@ -577,10 +577,10 @@ Hi.
 Hi. I've got a different perspective of both pictures. I think that every GI in the in every army should be given a camera and they should use them because then you could document the true horrors of war, and both the really bad things. Plus, you'd probably also take pictures of the real heroism that goes on at the same time.
 
 [00:40:42] Art Bell:  
-And-
+Mm-hmm.
 
 [00:40:43] Caller 10 (Jason):  
-The pictures would also prevent, you know, I'll cover your butt, you cover my butt, and we won't tell, you know, the next higher up. And I think a lot of the abuses that go on would suddenly be limited if you're under camera scrutiny at all times.
+And the pictures would also prevent, you know, I'll cover your butt, you cover my butt, and we won't tell, you know, the next higher up. And I think a lot of the abuses that go on would suddenly be limited if you're under camera scrutiny at all times.
 
 [00:40:58] Art Bell:  
 So maybe we could issue a camcorder to you know everybody who goes into combat. While they're not firing, they could shoot some footage.
@@ -598,10 +598,10 @@ Yeah, and that way you can you could if you know that you could have your pictur
 People who are in combat, sir, have their attention divided. I doubt that taking photographs would be I don't know real high on their list.
 
 [00:41:52] Caller 10 (Jason):  
-Yeah, in the heat of the battle, you might not be getting that, but in the things that happen, say in the prison or someplace else where you're
+Yeah, in the heat of the battle, you might not be getting that, but in the things that happen, say in the prison or someplace else where you're not under direct fire.
 
 [00:41:59] Art Bell:  
-Not so wrong that would occur during war then would be worthy of a photograph, huh?
+So anything wrong that would occur during war then would be worthy of a photograph, huh?
 
 [00:42:05] Caller 10 (Jason):  
 Or well, yeah, because there would be back in World War II or Vietnam, they had you know journalists with cameras taking pictures as the action happened, and maybe you get a better perspective on the on it. And this time,

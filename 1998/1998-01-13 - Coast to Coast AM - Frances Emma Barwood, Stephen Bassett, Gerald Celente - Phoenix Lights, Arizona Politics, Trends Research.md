@@ -128,7 +128,7 @@ Now you're running for a very, very high office, and the ridicule factor is prob
 Not only is it because it's a high office, and because I'm taking on something that you know people would rather just not discuss, or government would rather just not discuss, but I'm also taking on some very high money people that have been, you know, a kind of power structure in the state for a long time, and it's going to be very interesting.
 
 [00:19:14] Art Bell:  
-Again, referencing the great pressure you're under right now, without detailing it, Frances, if you don't respond to the pressure you're under to not do this, which obviously you haven't, because it went if you don't cave in, what do you personally think will happen?
+Again, referencing the great pressure you're under right now, without detailing it, Frances, if you don't respond to the pressure you're under to not do this, which obviously you haven't, because you went and announced. If you don't cave in, what do you personally think will happen?
 
 [00:19:36] Frances Emma Barwood:  
 Well, that's going to be, you know, I wish I knew, but I'm hoping that the majority of the people of Arizona do feel the way that an awful lot of the people I've talked to feel, and that's that we need to have openness of government. You know, it's become a them, excuse me, a them against us attitude, and that's pretty sad. So we need to get back the way it was that, you know, when I was a teenager in the '50s, sure, where we went and he said, "We're here from the government. We're here to help you." It was a good thing. Now, when you hear that phrase, everybody kind of gets real nervous.

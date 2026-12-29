@@ -458,19 +458,19 @@ Hey, how's it going?
 All right.
 
 [00:48:23] Caller 7 (Matt):  
-Hey, I have a question. Wasn't there like a $1 million reward for the arrest and prosecution of the
+Hey, I have a question. Wasn't there like a $1 million reward for the arrest and prosecution of-
 
-[00:48:30] Art Bell:  
-Unabomber?
+[00:48:29] Art Bell:  
+The Unabomber?
 
 [00:48:30] Caller 7 (Matt):  
-The Unabomber.
+The Unabomber?
 
 [00:48:31] Art Bell:  
-I think so. Yes. Will
+I think so. Yes. Mm-hmm.
 
 [00:48:32] Caller 7 (Matt):  
-The brother take the money and run, or what?
+Will the brother take the money and run, or what?
 
 [00:48:37] Art Bell:  
 That's an interesting question.

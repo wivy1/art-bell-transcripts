@@ -830,7 +830,13 @@ Dude.
 Real progress in this in the last decade for power transmission. You can actually buy superconducting coil these power cables these days.
 
 [01:41:46] Art Bell:  
-Have we made so we've made good progress in this area? I know they're trying to get superconducting at room temperature. Are we moving in that direction?
+Have we made... So we've made good progress in this area?
+
+[01:41:51] John C. Mankins:  
+Mm-hmm.
+
+[01:41:53] Art Bell:  
+I know they're trying to get superconducting at room temperature. Are we moving in that direction?
 
 [01:41:59] John C. Mankins:  
 That one is room temperature is still very, very hard, but the big I think a big step in the right direction would be if you had large power cables that were just at the temperature of liquid nitrogen. So there's a lot of difference between one liquefied gas temperature and another. The super cool helium is so incredibly cold. That's what normal superconductors require. Liquid nitrogen, which is what you see out on the highways going around in trucks occasionally, that stuff is much, much warmer. That's only minus 70 or 100 degrees. So it's much easier to make and to keep cold.

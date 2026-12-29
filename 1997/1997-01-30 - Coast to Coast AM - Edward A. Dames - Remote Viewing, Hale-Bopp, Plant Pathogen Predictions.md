@@ -679,7 +679,13 @@ Particles, and those particles are form sort of an organic soup, a brown soup, a
 Yes.
 
 [01:07:16] Ed Dames:  
-You're familiar with the idea that comets produce meteor showers. The comet goes away, and then in the ensuing months, you have meteor showers. The meteor showers are a result of debris that breaks off from the comet and as it passes through the solar system, and then Earth passes through that debris, and we have meteor showers that are associated with comets.
+You're familiar with the idea that comets produce meteor showers. The comet goes away,
+
+[01:07:23] Art Bell:  
+Yes.
+
+[01:07:23] Ed Dames:  
+And then in the ensuing months, you have meteor showers. The meteor showers are a result of debris that breaks off from the comet and as it passes through the solar system, and then Earth passes through that debris, and we have meteor showers that are associated with comets.
 
 [01:07:38] Art Bell:  
 Correct.
@@ -967,7 +973,19 @@ I guess it's too early since you haven't done the work to ask you what a number 
 That's a little bit harder work than finding Mr. Kramer or Mr. Kramer's remains. Yes, we have to be careful there because we're in a homogeneous environment. Philip Kramer is a pinpoint target, and that's easy. It's an easy thing to do, but in this case, we have actually a problem to solve, and we have to be careful. It would be tantamount to finding someone who is stealing something from a corporation.
 
 [01:31:33] Art Bell:  
-Ed. Ed. Yeah. Not that I know the realm, but I think I should ask. Could there be a war between remote viewers? In effect, a war.
+Ed.
+
+[01:31:33] Ed Dames:  
+It's dicey.
+
+[01:31:34] Art Bell:  
+Ed.
+
+[01:31:35] Ed Dames:  
+Yeah.
+
+[01:31:35] Art Bell:  
+Not that I know the realm, but I think I should ask. Could there be a war between remote viewers? In effect, a war.
 
 [01:31:46] Ed Dames:  
 You mean in the ether, so to speak?
@@ -2548,7 +2566,13 @@ Okay, well, which, which UFOs are you referring to?
 The ones here on Earth, the ones we see every day.
 
 [03:06:52] Ed Dames:  
-Which ones? There's... If you name a specific sighting, that's what we target. If you look at UFOs in general, there's all kinds of species.
+Which ones? There's... If you name a specific sighting, that's what we target.
+
+[03:07:01] Caller 25:  
+Yeah.
+
+[03:07:01] Ed Dames:  
+If you look at UFOs in general, there's all kinds of species.
 
 [03:07:03] Caller 25:  
 Right. That well, those are some of the most important questions that we have. Now I got another question. I just want to know if you could describe the inside of a UFO after I finish the second question. It would seem to me that if you could remote view something, the first thing you would be remote viewing would be the well the UFOs here. I already said that. Okay, but you call it technically remote viewing, right?

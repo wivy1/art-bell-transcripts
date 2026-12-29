@@ -65,10 +65,10 @@ I think that'll be over our dead bodies, collectively, sir. I don't agree with y
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
-This is a group called Métisse, and I know it's driving a lot of people crazy. It's one of those earworm songs, and I get it and I love it. It's from. It was used in Dead Like Me on Showtime. If you haven't caught that yet, I bet a lot of you have by now. Much as I talked about it, you've got to check it out. Dead Like Me is a very cool program. It'll be coming back in the summer on Showtime, and I would love to have George grab my soul in a situation. I don't even like TV, so that tells you what I think of it. So hey, George, my soul is up for grabs. We'll continue with open lines in a moment. By the way, coming up in the next hour is Nick Cook from Jane's Defence Weekly, and we'll talk about zero-point energy. By the way, we just watched on DVD Matchstick Men. Now that was a cool movie. I mean that that movie, without giving you any hint at all of what I'm talking about, takes you at the end and twists you like a pretzel with no mercy whatsoever. That ending, it takes you and just grabs you and turns you all the way around mentally. It takes your brain and smashes it on the table. It's that kind of movie. Anyway, back to the phones. First-time caller line, you're on the air.
+This is a group called Métisse, and I know it's driving a lot of people crazy. It's one of those earworm songs, and I get it and I love it. It's from. It was used in Dead Like Me on Showtime. If you haven't caught that yet, I bet a lot of you have by now. Much as I talked about it, you've got to check it out. Dead Like Me is a very cool program. It'll be coming back in the summer on Showtime, and I would love to have George grab my soul in a situation. I don't even like TV, so that tells you what I think of it. So hey, George, my soul is up for grabs. We'll continue with open lines in a moment. By the way, coming up in the next hour is Nick Cook from Jane's Defence Weekly, and we'll talk about zero-point energy. By the way, we just watched on DVD Matchstick Men. Now that was a cool movie. I mean that that movie, without giving you any hint at all of what I'm talking about, takes you at the end and twists you like a pretzel with no mercy whatsoever. That ending, it takes you and just grabs you and turns you all the way around mentally. It takes your brain and smashes it on the table. It's that kind of movie. Anyway, back to the phones. First-time caller line, you're on the air. Hi.
 
 [00:24:56] Caller 2 (Dan):  
-Hi. Hi, Art. This is Dan. KFI 640 AM, Riverside.
+Hi, Art. This is Dan. KFI 640 AM, Riverside.
 
 [00:24:59] Art Bell:  
 Yes, sir. Welcome.
@@ -1376,7 +1376,13 @@ Yeah, you know, kind of stock response. But bug off. Basically, yeah.
 First-time caller line. You're on the air with Nick Cook. Hello.
 
 [02:44:07] Caller 13 (Steve):  
-Hi. Hi. My name's Steve, and I'm in Phoenix.
+Hi.
+
+[02:44:07] Art Bell:  
+Hi.
+
+[02:44:07] Caller 13 (Steve):  
+My name's Steve, and I'm in Phoenix.
 
 [02:44:09] Art Bell:  
 Hey, Steve.

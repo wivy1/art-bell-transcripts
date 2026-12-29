@@ -1201,7 +1201,7 @@ Well, I'm basically leaving because some of the employment where I'm at right no
 Well,
 
 [01:57:53] Caller 14 (Mark):  
-As employment,
+As far as employment.
 
 [01:57:53] Art Bell:  
 I've never asked it the other way around, but it might be fun to do. All right, thank you very much.

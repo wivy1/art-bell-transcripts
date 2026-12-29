@@ -1139,7 +1139,19 @@ Sure.
 Which you- A hard one, too, which you're welcome to avoid. Now remember, at any point here, Doctor, you can tell me to get stuffed. But you know, a professor of mathematics at Columbia, professor of theoretical physics, would be exactly the kind of guy that our government, our defense establishment, this giant establishment we have that makes weapons and thinks up new ways to kill people and break things, you would be the kind of guy that they would associate with. Have you been approached by our folks? Are you now dealing with our folks? Would you deal with our folks? Would you refuse to deal with our folks? Would you rather not answer this question?
 
 [01:42:33] Brian Greene:  
-No, I'm happy to answer it. I've never been approached, and I'm certainly not involved with anything of that sort, and never have been. And I think part of it may be that the work that I do is really seeking to answer basic, intriguing, compelling, wonderful questions. Questions such as, you know, why is there a universe? What is space? What is time? What makes up everything? And these questions, although very compelling and they really cut to the heart of human nature, don't really lend themselves particularly well to practical applications such as building weaponry.
+No, I'm happy to answer it. I've never been approached, and I'm certainly not involved with anything of that sort, and never have been. And I think part of it may be that the work that I do is really seeking to answer basic, intriguing, compelling, wonderful questions. Questions such as, you know, why is there a universe? What is space? What is time?
+
+[01:42:58] Art Bell:  
+Sure.
+
+[01:42:59] Brian Greene:  
+What makes up everything?
+
+[01:43:00] Art Bell:  
+Sure.
+
+[01:43:01] Brian Greene:  
+And these questions, although very compelling and they really cut to the heart of human nature, don't really lend themselves particularly well to practical applications such as building weaponry.
 
 [01:43:10] Art Bell:  
 Until perhaps you begin to get answers.
@@ -1187,7 +1199,13 @@ Right.
 And she couldn't do it, and you can't quite do it, can you?
 
 [01:46:49] Brian Greene:  
-I can't quite do it. I think you know, often it comes down to a question of what one really means by God. Does one mean, you know, some fellow with a long white beard or some other human-like form that is the be-all and end-all of power and knowledge about the universe? That image doesn't strike me in a compelling enough way for me to have faith that that's true.
+I can't quite do it. I think you know, often it comes down to a question of what one really means by God.
+
+[01:46:55] Art Bell:  
+Yes, sir.
+
+[01:46:55] Brian Greene:  
+Does one mean, you know, some fellow with a long white beard or some other human-like form that is the be-all and end-all of power and knowledge about the universe? That image doesn't strike me in a compelling enough way for me to have faith that that's true.
 
 [01:47:15] Art Bell:  
 Understand. I know. I understand. I have no problem with that. That's a good answer. But- And I thought the end of the movie was kind of poignant, in that she had been through this experience, which she was forced to then ask roughly the same group and the world, to take on faith because she couldn't prove it. And so she was sitting there at the end, asking them to do what they had asked her to do.
@@ -1868,7 +1886,25 @@ How would that apply? Now the reason I even brought this up was string theory. W
 Doctor, I think all of this makes some sense to me. What about you?
 
 [02:34:12] Brian Greene:  
-Well, I'm having trouble following it in great detail. But if what the caller is referring to is a very fine correlation that he's established between colors that the human eye can see and the microchemical composition of whatever it is one is looking at, yes, it makes some sense to me too.
+Well, I'm having trouble following it in great detail. But if what the caller is referring to is a very fine correlation that he's established between colors that the human eye can see
+
+[02:34:23] Art Bell:  
+Right.
+
+[02:34:24] Brian Greene:  
+and the microchemical composition
+
+[02:34:26] Caller 6 (Michael):  
+Exactly.
+
+[02:34:27] Brian Greene:  
+of whatever it is one is looking at,
+
+[02:34:29] Art Bell:  
+Yes.
+
+[02:34:30] Brian Greene:  
+it makes some sense to me too.
 
 [02:34:31] Art Bell:  
 Yeah.
@@ -2561,7 +2597,13 @@ Do you- I had heard years ago that voices and speech is suspended in space, and 
 Well, actually, let me just rephrase it a little bit. I have heard that there is research being done, Doctor, that, for example, a window or even other inanimate objects are in fact recorders of vibrations that pass by them, and that you might, in fact, be able to, if you knew how, to recover those vibrations and translate them back into intelligent sounds or speech or whatever.
 
 [03:17:21] Brian Greene:  
-Yes, in principle, that's true. You see, when somebody speaks, the vocal cords cause air to vibrate, and it's the vibrations in the air which is what we normally call sound. And those vibrations, those air molecules moving back and forth, when they slam into other objects, be it a window or a table, do influence the window or the table so much so that if you understood the makeup of the table and its particular history well enough, you could imagine trying to reverse the effects and try to work out what it was that caused them to evolve in the way that they did, and thereby recreate the sound vibrations which caused them to evolve to the present form. Now, actually carrying that out is so unimaginably difficult that I'd almost put the word impossible on it, but in principle that information could still be within the object.
+Yes, in principle, that's true. You see, when somebody speaks, the vocal cords cause air to vibrate, and it's the vibrations in the air which is what we normally call sound. And those vibrations, those air molecules moving back and forth, when they slam into other objects, be it a window or a table, do influence the window or the table so much so that if you understood the makeup of the table and its particular history well enough, you could imagine trying to reverse the effects
+
+[03:17:52] Art Bell:  
+Yes.
+
+[03:17:53] Brian Greene:  
+and try to work out what it was that caused them to evolve in the way that they did, and thereby recreate the sound vibrations which caused them to evolve to the present form. Now, actually carrying that out is so unimaginably difficult that I'd almost put the word impossible on it, but in principle that information could still be within the object.
 
 [03:18:15] Art Bell:  
 So, in other words, that bed might talk.

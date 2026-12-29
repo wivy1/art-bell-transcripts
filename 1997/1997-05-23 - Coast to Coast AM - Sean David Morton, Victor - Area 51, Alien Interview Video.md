@@ -427,7 +427,13 @@ Okay, that settles that one. Were you an employee, or are you now an employee of
 In September, they asked me the same question after we had a pre-interview in which I stated that I would not answer it. I suppose it's a question that has to be asked. I'm not going to answer whether I was an employee at S4, but I have been physically on the site, and you can look into the various options available to an individual to bring them to that.
 
 [00:47:12] Art Bell:  
-All right. Well. All right, Victor. Well, not too many people get invited as just visiting to Area S-4. So, right. So, is it reasonable to ask you how you were transported to the base? I live in Pahrump, Nevada, where every morning there are buses, Victor, that take employees to Area 51. Hell, it says Area 51 right on the side. Other people are flown out to Area 51.
+All right. Well. All right, Victor. Well, not too many people get invited as just visiting to Area S-4. So, we'll- we'll-
+
+[00:47:18] Victor:  
+I would say that's a fair assessment.
+
+[00:47:20] Art Bell:  
+Right. So, is it reasonable to ask you how you were transported to the base? I live in Pahrump, Nevada, where every morning there are buses, Victor, that take employees to Area 51. Hell, it says Area 51 right on the side. Other people are flown out to Area 51.
 
 [00:47:37] Victor:  
 Yes, for well, again, I don't want to specify too specifically because it will tend to indicate when I was there. But they do run the EG&G 737 out of McCarran, and more recently CT-43 transports. And I suppose I can say I did not take the bus.
@@ -1027,10 +1033,10 @@ In a generic way. In other words, I don't want to know how you got this out, bec
 Do you mean personnel security? Well, the Groom Dry Lake facility is actually relatively low tech. The they have badges, they have fingerprint readers. S-4 goes a step further with retinal scan.
 
 [01:40:07] Art Bell:  
-Uh-huh. But as far as-
+Uh-huh.
 
 [01:40:08] Victor:  
-The transfer of materials out of either facility, this is strictly controlled. In fact, it's an interesting example of how the government fails in its efforts, even on this level, because mementos which were not supposed to be brought in and somehow were which is a never ending source of amazement to me.
+But as far as the transfer of materials out of either facility, this is strictly controlled. In fact, it's an interesting example of how the government fails in its efforts, even on this level, because mementos which were not supposed to be brought in and somehow were which is a never ending source of amazement to me.
 
 [01:40:51] Art Bell:  
 Well, if somebody can get somebody in something in, then one would presume you could get them out as well. Is a body search a normal course of events?
@@ -1183,7 +1189,7 @@ Yes.
 What was your motivation? Why did you take this tape to him? Did you want-
 
 [01:54:11] Victor:  
-I took it to Rocket Video because I had decided that I wanted money, and at the time I had more rationalizations than I have today. But I felt that I was putting myself in danger, putting my career in danger, and that I needed to give myself as much latitude for essentially fleeing as I could, and that I needed money and- money, and when I went to Hollywood, hat in hand, rather foolishly, I it quickly became apparent to me that almost everyone well that almost no one could be trusted to maintain my privacy, not because they particularly you know cared about upending my plans, but simply because they felt that the publicity would be to their benefit, or in some cases in some of the larger organizations, the I didn't get to the point of actually discussing this, but I intuited that they were worried about their reputation. This business with the alien autopsy, I guess, I assume, that to a certain extent Fox Television has suffered some ridicule that they don't seem to be able to-
+I took it to Rocket Video because I had decided that I wanted money, and at the time I had more rationalizations than I have today. But I felt that I was putting myself in danger, putting my career in danger, and that I needed to give myself as much latitude for essentially fleeing as I could, and that I needed money and- money, and when I went to Hollywood, hat in hand, rather foolishly, I it quickly became apparent to me that almost everyone well that almost no one could be trusted to maintain my privacy, not because they particularly you know cared about upending my plans, but simply because they felt that the publicity would be to their benefit, or in some cases in some of the larger organizations, the I didn't get to the point of actually discussing this, but I intuited that they were worried about their reputation. This business with the alien autopsy, I guess, I assume this from things I- that have been said, that to a certain extent Fox Television has suffered some ridicule that they don't seem to be able to-
 
 [01:55:48] Art Bell:  
 But you're honest. You're-
@@ -1750,7 +1756,7 @@ Okay, all right.
 For example, IBM is already has already advertised in every major magazine in the world that they are already working on digital teleportation. Literally, they took out two-page ads in most major magazines that said that teleport that IBM engineers were now working on a digital teleportation system and it would change the way we think in the future. And if you remember the ads that had a
 
 [03:01:00] Art Bell:  
-Break that down to English. Digital teleportation, do you mean-
+Break that down to English. Digital teleportation, do you mean the breaking down-
 
 [03:01:04] Sean David Morton:  
 Breaking matter down into energy, transmitting specifically inorganic matter from one place to another and then reconstructing it.

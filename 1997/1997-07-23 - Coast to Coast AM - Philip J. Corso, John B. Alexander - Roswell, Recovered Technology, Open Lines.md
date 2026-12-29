@@ -674,7 +674,13 @@ Yeah, I think John's right there.
 All right. Well, clearly the acts were or appeared to be overt, but from what you have told me, short of people who may have died, it seems hard to conclude that their action was that of an enemy that that wanted to come at us or have a war with us, because surely they had the technology to wage a much larger scale war than.
 
 [00:55:55] Philip J. Corso:  
-Well, Art, on that, we always we used to discuss if they fight a war against us, are they going to fight on our level or their level? Now that's a question we never quite answered. We didn't think that they were going to fight a war with guns and missiles like we do. They were. Remember, they were DNA experts. They made these clones of a superintelligence, and when I analyzed that clone, what a marvelous thing that was! We were remiss on that. We should have diagnosed that thing very minute. That was one of the greatest things they left us, and we were sort of remiss. We didn't do enough.
+Well, Art, on that, we always we used to discuss if they fight a war against us, are they going to fight on our level or their level? Now that's a question we never quite answered. We didn't think that they were going to fight a war with guns and missiles like we do.
+
+[00:56:12] Art Bell:  
+Uh-huh.
+
+[00:56:13] Philip J. Corso:  
+They were. Remember, they were DNA experts. They made these clones of a superintelligence, and when I analyzed that clone, what a marvelous thing that was! We were remiss on that. We should have diagnosed that thing very minute. That was one of the greatest things they left us, and we were sort of remiss. We didn't do enough.
 
 [00:56:34] Art Bell:  
 How much?

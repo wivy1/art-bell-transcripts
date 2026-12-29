@@ -116,10 +116,10 @@ Okay, so now at this point, you think you've got a comet? What are the odds that
 Ordinarily, they would be pretty slim, but since this comet was next to a fairly well-known star cluster, really, anyone who was looking at that star cluster at that same time, that same night, should have seen the same object.
 
 [00:11:00] Art Bell:  
-Would have gone, wow! What's that? In fact,
+Would have gone, wow! What's that?
 
 [00:11:03] Alan Hale:  
-I was surprised that there was only one other report.
+Yeah. In fact, I was surprised that there was only one other report.
 
 [00:11:07] Art Bell:  
 Oh, so was that report lodged roughly at the same time prior to you, just after you, or how does that work?
@@ -346,7 +346,13 @@ Actually, actually, it was brighter and much more of a pinpoint with the telesco
 Yeah, in fact, if you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
 
 [00:27:31] Art Bell:  
-As a matter of fact, Doctor, the recent space shuttle mission, there was radio commentary, and others have said that they see two tails. Can that be?
+As a matter of fact, Doctor, the recent space shuttle mission, there was radio commentary, and others have said that they see two tails.
+
+[00:27:45] Alan Hale:  
+Mm-hmm.
+
+[00:27:45] Art Bell:  
+Can that be?
 
 [00:27:46] Alan Hale:  
 Yes, I'm seeing two tails myself.
@@ -1201,7 +1207,13 @@ Good for you.
 If you're in Mongolia about this time, well, and actually in about the 20 hours from now, you will get to see both.
 
 [01:25:47] Art Bell:  
-Wow! I also understand that in the middle of March there will be a nearly full lunar eclipse. Will that be an interesting time to view the comet?
+Wow! I also understand that in the middle of March there will be a nearly full lunar eclipse.
+
+[01:25:57] Alan Hale:  
+Mm-hmm.
+
+[01:25:57] Art Bell:  
+Will that be an interesting time to view the comet?
 
 [01:25:59] Alan Hale:  
 Yes, it will. That's on the night of the twenty third.

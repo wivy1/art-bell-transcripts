@@ -1352,13 +1352,37 @@ Okay, now where the basis is when the devil was thrown down to earth was approxi
 Thank you.
 
 [02:14:42] Caller 12:  
-I'm on the other side. I'm a believer in God. I totally 100% praise Jesus's name, and the best part of it is, okay, I'm not going to be saved.
+I'm on the other side. I'm a believer in God. I totally 100% praise Jesus's name, and
+
+[02:14:48] Harlot the Witch:  
+May, may I say something?
+
+[02:14:48] Caller 12:  
+The best part of it is,
+
+[02:14:50] Harlot the Witch:  
+May I-
+
+[02:14:50] Caller 12:  
+Okay?
+
+[02:14:50] Harlot the Witch:  
+May I, may I-
+
+[02:14:51] Caller 12:  
+Because I'm not going to be saved.
 
 [02:14:52] Art Bell:  
 All right, let her say something.
 
 [02:14:54] Harlot the Witch:  
-May I inflect myself in this? Thank you, sir. Now Satan has been on Earth before 1914. I can guarantee you that. If he wasn't, well, I think you search Scripture out and you'll find that answer for yourself. I agree with the caller. I agree with him 100% on what he says, and I do thank him. I do thank him kindly for saying those words, because I will not enter into the kingdom of heaven. Caller, are you there?
+May I-
+
+[02:14:54] Caller 12:  
+Oh, sure.
+
+[02:14:54] Harlot the Witch:  
+Influx myself in this? Thank you, sir. Now Satan has been on Earth before 1914. I can guarantee you that. If he wasn't, well, I think you search Scripture out and you'll find that answer for yourself. I agree with the caller. I agree with him 100% on what he says, and I do thank him. I do thank him kindly for saying those words, because I will not enter into the kingdom of heaven. Caller, are you there?
 
 [02:15:21] Caller 12:  
 Oh yeah.
@@ -1442,7 +1466,7 @@ Can I ask you one question before Art goes to another caller?
 Yes, sir. Feel free.
 
 [02:18:13] Caller 12:  
-Okay. My question is to you. From which line do you come from? In terms of if it's not your birth parents' line, from which line do you come from? This line of
+Okay. My question is to you. From which line do you come from? In terms of if it's not your birth parents' line, from which line do you come from? This line of, of witches?
 
 [02:18:24] Harlot the Witch:  
 My mother, my mother's side of the family. It is my mother's side of the family. I said that maybe I didn't make myself clear, but it was my mother's side of the family, not my father's. It was my mother's.

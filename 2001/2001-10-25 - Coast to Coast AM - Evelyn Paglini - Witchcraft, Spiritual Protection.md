@@ -2450,7 +2450,13 @@ And it would take you probably a good 10 years in order to understand the call. 
 Okay.
 
 [02:20:38] Art Bell:  
-All right. Thank you very much. All right, thank you. First-time caller line, you're on the air with Dr. Paglini. Hello.
+All right.
+
+[02:20:39] Caller 25:  
+Thank you very much.
+
+[02:20:40] Art Bell:  
+Right, thank you. First-time caller line, you're on the air with Dr. Paglini. Hello.
 
 [02:20:45] Caller 26:  
 Hello.
@@ -2534,10 +2540,10 @@ Yeah.
 Yeah. So you're not the only one, and that is because of the heightened awareness.
 
 [02:23:56] Art Bell:  
-There you are. Okay, east of the Rockies, you're on the air with Dr. Paglini.
+There you are. Okay, east of the Rockies, you're on the air with Dr. Paglini. Hello.
 
-[02:23:59] Caller 28 (Keith):  
-Hello. Hello, Art.
+[02:24:00] Caller 28 (Keith):  
+Yes, hello, Art.
 
 [02:24:01] Art Bell:  
 Yes, sir.

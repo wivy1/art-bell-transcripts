@@ -860,7 +860,19 @@ That happens to be the temperature where nuclear reactions will take place. We c
 Right.
 
 [01:18:23] Lawrence M. Krauss:  
-And the amazing thing is, we predict, on the basis of things we measure in the laboratory, we predict that roughly 25% of the universe should end up as helium, whereas only one part in 10 billion or so of the universe should be lithium, the next lightest element. When we go out and measure with telescopes the abundance of light elements in the universe, what do we find? 25% of the universe is helium. One part in 10 to the 10th is lithium. Predictions that vary by 10 orders of magnitude are bang on with observations. We also predict there should be a hot afterglow of the Big Bang. 1965. It was discovered in, of all places, New Jersey.
+And the amazing thing is, we predict, on the basis of things we measure in the laboratory, we predict that roughly 25% of the universe should end up as helium, whereas only one part in 10 billion or so of the universe should be lithium, the next lightest element. When we go out and measure with telescopes the abundance of light elements in the universe, what do we find? 25% of the universe is helium. One part in 10 to the 10th is lithium. Predictions that vary by 10 orders of magnitude are bang on with observations.
+
+[01:18:54] Art Bell:  
+Okay.
+
+[01:18:54] Lawrence M. Krauss:  
+We also predict there should be a hot afterglow of the Big Bang.
+
+[01:18:58] Art Bell:  
+There is.
+
+[01:18:58] Lawrence M. Krauss:  
+1965, it was discovered in, of all places, New Jersey.
 
 [01:19:02] Art Bell:  
 Right.

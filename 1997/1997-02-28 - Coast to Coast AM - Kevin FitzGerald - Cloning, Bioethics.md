@@ -221,10 +221,10 @@ Well, the interesting thing with that is, one we may have some evidence of somet
 Oh,
 
 [00:32:46] Kevin FitzGerald:  
-There is now. This is again this is the cutting edge right now in science, and it's I don't know how definitively this has been shown, but it is something that's being investigated, and this would be something, of course, that we'd have to ask ourselves certainly with a with an organ transplant, and I'm sure the people who transplanted the baboon heart had these issues in mind too. Now, there
+There is now. This is again this is the cutting edge right now in science, and it's I don't know how definitively this has been shown, but it is something that's being investigated, and this would be something, of course, that we'd have to ask ourselves certainly with a with an organ transplant, and I'm sure the people who transplanted the baboon heart had these issues in mind too. Now, the-
 
 [00:33:11] Art Bell:  
-Was also let me stop you and remind you if you if you had not heard, there was in essence I believe the transfer of a baboon's immune system to an AIDS patient in San Francisco, whose immune system had been intentionally or completely eradicated. In other words, they had an AIDS patient, a human, and they eliminated his immune system almost entirely, and took the baboons and substituted it, and told us the public about it afterwards.
+There was also- let me stop you and remind you if you if you had not heard, there was in essence I believe the transfer of a baboon's immune system to an AIDS patient in San Francisco, whose immune system had been intentionally or completely eradicated. In other words, they had an AIDS patient, a human, and they eliminated his immune system almost entirely, and took the baboons and substituted it, and told us the public about it afterwards.
 
 [00:33:47] Kevin FitzGerald:  
 Right.
@@ -933,13 +933,13 @@ Yes, I have a- I was wondering, do you think that this technology will lead to t
 Oh, there's an ugly question. Could such a thing, in your wildest imagination, doctor, occur-a half human, a half animal?
 
 [01:48:30] Kevin FitzGerald:  
-Well, I mean, crossing species and things like that is, of course, you know, one of the ways that it's prevented is to keep breeding from happening between species. So, you know, that half human, half animal kind of thing, I find difficult to imagine. I
+Well, I mean, crossing species and things like that is, of course, you know, one of the ways that it's prevented is to keep breeding from happening between species. So, you know, that half human, half animal kind of thing, I find difficult to imagine.
 
 [01:48:53] Art Bell:  
-Would, I would simply add, I hope not. Yeah, well,
+Well, I would simply add, I hope not.
 
 [01:48:55] Kevin FitzGerald:  
-I mean, I certainly hope not, right? Even to talk about it as being possible and that sort of thing.
+Yeah, well, I mean, I certainly hope not, right? Even to talk about it as being possible and that sort of thing.
 
 [01:49:00] Art Bell:  
 All right, doctor, hold on. We're at the bottom of the hour. We'll be right back.
@@ -1137,10 +1137,10 @@ German Shepherds more you know broadly applied through military, police, those k
 Okay,
 
 [02:01:51] Kevin FitzGerald:  
-One of the breeds that's suffering greatly from being so inbred is a German Shepherd. That in the fact of trying to fine tune this so much and inbreed them so much and keep these traits that they what happens is when you do this when you are doing all this kind of breeding and trying to keep the same genetic constitution always in everyone in you myself all of us have certain combinations of genes in our makeup, which are basically not good for us, okay. To put it on a very basic level, we all carry these. Now we all carry different ones because we're all genetically different. If you were to try and clone some kind of quote-unquote superhuman, and clone that superhuman, then they would still have somewhere in their genetic constitution these recessive traits, as we say recessive because in a sense there you need both genes to have this weakness. Okay, it would be there. You would not be able to get those out. I mean that that's part of the shuffling of the genes and things. So somebody, some scientists, could come along and say, "Well, let's find out what those are, and use those again against any kind of supposed superhuman that you could genetically, you know, get through breeding." Here's
+One of the breeds that's suffering greatly from being so inbred is a German Shepherd. That in the fact of trying to fine tune this so much and inbreed them so much and keep these traits that they what happens is when you do this when you are doing all this kind of breeding and trying to keep the same genetic constitution always in everyone in you myself all of us have certain combinations of genes in our makeup, which are basically not good for us, okay. To put it on a very basic level, we all carry these. Now we all carry different ones because we're all genetically different. If you were to try and clone some kind of quote-unquote superhuman, and clone that superhuman, then they would still have somewhere in their genetic constitution these recessive traits, as we say recessive because in a sense there you need both genes to have this weakness. Okay, it would be there. You would not be able to get those out. I mean that that's part of the shuffling of the genes and things. So somebody, some scientists, could come along and say, "Well, let's find out what those are, and use those again against any kind of supposed superhuman that you could genetically, you know, get through breeding."
 
 [02:03:24] Art Bell:  
-A horrible little question: Would it ever be possible? Could it ever be possible for a woman to be created from a man's DNA?
+Here's a horrible little question: Would it ever be possible? Could it ever be possible for a woman to be created from a man's DNA?
 
 [02:03:38] Kevin FitzGerald:  
 For a woman to be created from a man's DNA.
@@ -1173,13 +1173,13 @@ Well, I think this is, you know, sexual orientation is similar to intelligence. 
 But you admitted to being extremely surprised when you heard about the cloning of the sheep the other day too.
 
 [02:06:24] Kevin FitzGerald:  
-That's true, but that's
+That's true, but that's a technical breakthrough.
 
-[02:06:24] Art Bell:  
-A technical breakthrough. All right, west of the Rockies, you're on the air with Doctor FitzGerald. Hello. Hello,
+[02:06:26] Art Bell:  
+It is. All right, west of the Rockies, you're on the air with Doctor FitzGerald. Hello.
 
 [02:06:32] Caller 10 (Greg):  
-Art. This is Greg in California.
+Hello, Art. This is Greg in California.
 
 [02:06:33] Art Bell:  
 Hi, Greg.

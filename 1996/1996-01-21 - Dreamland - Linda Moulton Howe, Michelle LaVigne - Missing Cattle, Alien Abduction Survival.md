@@ -865,10 +865,13 @@ No, I'm just, I'm, I'm trying to ask what I know would be in the audience, in th
 Okay.
 
 [00:59:43] Art Bell:  
-And and it's been with you all your life. They're just introduced to you tonight. Right on the wildcard line, you're on the air with Michelle LaVigne.
+And and it's been with you all your life. They're just introduced to you tonight.
 
-[00:59:52] Art Bell:  
-Hi.
+[00:59:49] Michelle LaVigne:  
+Right.
+
+[00:59:49] Art Bell:  
+On the wildcard line, you're on the air with Michelle LaVigne. Hi.
 
 [00:59:53] Caller 2 (Mark):  
 Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of the questions we'd like to know is what kind of changes in Michelle's spirituality has occurred from the beginning to now, relevant to her experiences.

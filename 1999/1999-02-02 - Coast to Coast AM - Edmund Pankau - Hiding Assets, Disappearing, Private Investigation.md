@@ -461,10 +461,10 @@ I believe that may be correct. That's sort of the it's the remnant of a program 
 Right.
 
 [00:34:40] Art Bell:  
-Yeah, I think you're right. All right, my friend. Thank you. Good to talk to you. Take care. I think he's right, but it's that small. East of the Rockies, you're on the air.
+Yeah, I think you're right. All right, my friend. Thank you. Good to talk to you. Take care. I think he's right, but it's that small. East of the Rockies, you're on the air. Hi.
 
 [00:34:48] Caller 7 (John):  
-Hi. Hi, my name's John.
+Hi, my name's John.
 
 [00:34:50] Art Bell:  
 Hi, John.
@@ -2593,8 +2593,8 @@ I'm looking forward to.
 [02:17:41] Edmund Pankau:  
 I need your website address, Art, and I'm sure some of them do too.
 
-[02:17:45] Art Bell:  
-All right, it's `www.artbell.com`. Not real hard. That's A-R-T-B-E-L-L, all in lowercase, dot com. And as I said to everybody, if you go to my website and we have millions and millions of visitors, Ed, And just scroll down to Ed's name and click on the link. You'll be on his website. Boom, like that. Now, here's an interesting email question. This person says, "Look, you can get away with a lot of this stuff right now, but there's legislation pending right now to create a new national ID card, and of course, they are working on that, as we all know. Now, are they going to remove all of these little cute loopholes that we can jump through if we know what we're doing with a national ID card, Ed?
+[02:17:43] Art Bell:  
+It's- All right, it's `www.artbell.com`. Not real hard. That's A-R-T-B-E-L-L, all in lowercase, dot com. And as I said to everybody, if you go to my website and we have millions and millions of visitors, Ed, And just scroll down to Ed's name and click on the link. You'll be on his website. Boom, like that. Now, here's an interesting email question. This person says, "Look, you can get away with a lot of this stuff right now, but there's legislation pending right now to create a new national ID card, and of course, they are working on that, as we all know. Now, are they going to remove all of these little cute loopholes that we can jump through if we know what we're doing with a national ID card, Ed?
 
 [02:18:34] Edmund Pankau:  
 Well, eventually, yes. But the way to circumvent all that is to go be a go live in another country, and you can travel back here. Once you leave the United States, you fall off the chart of most computers and most government surveillance.

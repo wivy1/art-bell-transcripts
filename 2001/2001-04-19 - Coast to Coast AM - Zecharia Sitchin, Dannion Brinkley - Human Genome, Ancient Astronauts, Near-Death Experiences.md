@@ -1823,7 +1823,13 @@ All of a sudden, Art, I'm back in a hallway. I've never seen the hallway before,
 You're having to look for your own body?
 
 [01:59:38] Dannion Brinkley:  
-Yeah, I did. I had to find it once they gave me the mission to come back and build the centers. Once they finished with the 12 boxes of knowledge and this being of light, then the beings of light, the central being of light gave me a mission. You know, it's- I wrote it the best I know how, but what it was was to create a system that would bridge from this world back to that world. I mean, that's what this whole Sitchin story is about.
+Yeah.
+
+[01:59:38] Art Bell:  
+Yeah.
+
+[01:59:39] Dannion Brinkley:  
+I didn't- I had to find it once they gave me the mission to come back and build the centers. Once they finished with the 12 boxes of knowledge and this being of light, then the beings of light, the central being of light gave me a mission. You know, it's- I wrote it the best I know how, but what it was was to create a system that would bridge from this world back to that world. I mean, that's what this whole Sitchin story is about.
 
 [02:00:06] Art Bell:  
 And that's what all of that was for.

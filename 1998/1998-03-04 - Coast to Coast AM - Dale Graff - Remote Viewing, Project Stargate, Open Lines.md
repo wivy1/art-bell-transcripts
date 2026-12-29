@@ -1724,7 +1724,13 @@ In terms of myself, no, I've never really purposely sought that. You know, sensi
 Right. Right. All right. Wildcard line, you're on the air with Dale Graff. Good morning. Where are you, please?
 
 [02:20:09] Caller 9:  
-Hello. Hi. Oh, hi. I'm in Indiana.
+Hello.
+
+[02:20:10] Art Bell:  
+Hi.
+
+[02:20:10] Caller 9:  
+Oh, hi. I'm in Indiana.
 
 [02:20:12] Art Bell:  
 Indiana. Okay.

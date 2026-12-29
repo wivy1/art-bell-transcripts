@@ -1630,10 +1630,10 @@ Well, I didn't tell him not to. That's up to him.
 Well, I don't. No, I'm just curious. How come he didn't say? Well, you know what? You really need to go see a physician. He needs to go see a physician.
 
 [02:14:02] Art Bell:  
-Well, maybe she doesn't absolutely believe that, caller. In other words, she said a lump, whether it's benign or cancerous, can
+Well, maybe she doesn't absolutely believe that, caller. In other words, she said a lump, whether it's benign or cancerous-
 
 [02:14:13] Lorraine Day:  
-Be reversed.
+Can be reversed.
 
 [02:14:13] Art Bell:  
 Can be reversed in the same manner. That's all she said. She didn't say don't see a doctor. She said I heard clearly what she said.

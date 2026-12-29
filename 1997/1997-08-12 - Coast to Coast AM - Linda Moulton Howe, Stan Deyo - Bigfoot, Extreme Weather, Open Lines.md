@@ -980,7 +980,7 @@ Yeah, I would have guessed that. Actually, I thought it was pretty good. Well, l
 Well, yeah, but if you put sideburns on her and make her take that stance, there is a similarity there.
 
 [01:17:32] Art Bell:  
-None that I see. Thanks very much for the call. Yeah, I'm not doing anything on Elvis. And I've had a lot of people come to me that do Elvis. You know, I won't mention the groups that are big time. And I just I've never really been interested in this whole Elvis thing. Elvis was cool. There were a bunch of songs he did I like, but I don't understand the hysteria behind it. Particularly the Elvis is still alive thing. No, he's not. He's dead as a doornail, and he's so. That's my view, and I just I don't jump on it when it comes along every year. West of the Rockies, you're on the air. Hello.
+None that I see. Thanks very much for the call. Yeah, I'm not doing anything on Elvis. And I've had a lot of people come to me that do Elvis. You know, I won't mention the groups that are big time. And I just I've never really been interested in this whole Elvis thing. Elvis was cool. There were a bunch of songs he did I like, but I don't understand the hysteria behind it. Particularly the Elvis is still alive thing. No, he's not. He's dead as a doornail, and he's no- So that's my view, and I just I don't jump on it when it comes along every year. West of the Rockies, you're on the air. Hello.
 
 [01:18:23] Caller 12 (Mr. Fidget):  
 On the air.

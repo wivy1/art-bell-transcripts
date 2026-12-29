@@ -1574,7 +1574,7 @@ Okay. The most obvious error there is that the density of the energy in this bea
 Uh huh.
 
 [01:48:15] Charles Shults III:  
-So to be used as a weapon, this is really a very impractical weapon. It's like
+So to be used as a weapon, this is really a very impractical weapon. It's like using a flyswatter to kill somebody.
 
 [01:48:20] Art Bell:  
 Well, I think they were thinking more like an accident, not so much a weapon, but I'm sure there are applications there. I was thinking more of just an accident where the satellite begins to drift and stays hot. We'll address that when we get back. We're at the bottom of the hour, Sir Charles Shults III is my guest, and we're talking about power from the sun, from space to Earth, courtesy of a microwave beam. We'll be right back.
@@ -2171,7 +2171,13 @@ Green? No, it's a red laser.
 It's a good red laser. Okay, well then you're not the guy. Somebody was messing with green lasers. You know, that's quite a story you've got there. All right, you connect with me, sir, by email if you would please. I'd like to pursue this story and perhaps talk to a couple of your buddies. So be sure and email me `artbell@aol.com` or `artbell@mindspring.com`. This sounds like the kind of story that I would wish to pursue. I mean, you never know. You hear these people just laying this stuff on us. Well, I launched a satellite, Art, a hundred pounds, and now it's 8 minutes radio time out, which would put it as you know far away as the sun at least, and you just never know. What if he did? East of the Rockies, you're on the air. Hi.
 
 [02:23:22] Caller 12:  
-Yes, sir. Hello. This would be helpful to the shuttle program also. That if
+Yes, sir.
+
+[02:23:23] Art Bell:  
+Hello.
+
+[02:23:23] Caller 12:  
+This would be helpful to the shuttle program also. That if we-
 
 [02:23:27] Art Bell:  
 You mean the last guy or Sir Charles?

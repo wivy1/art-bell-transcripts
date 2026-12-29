@@ -1814,7 +1814,25 @@ And backwards, he says some we lost. There's no one lost. There's no one left. Y
 Play it again, please at regular speed backwards.
 
 [02:11:29] David John Oates:  
-Okay. Oops. I just go back to it. Some we lost. There's no one left. Yeah, and I think he's referring to the aliens because he actually says later on in the interview that the aliens are all dead. Uh huh. Okay. So you know that's a fairly congruent statement. Yes, it is. From what I can see. Yes. This. Now, when I found this reversal, I started to change my mind about Victor. And your forwards, your oh, he's talking about the maltreatment of the aliens.
+Okay. Oops. I just go back to it. Some we lost. There's no one left. Yeah, and I think he's referring to the aliens because he actually says later on in the interview that the aliens are all dead.
+
+[02:11:42] Art Bell:  
+Uh huh.
+
+[02:11:43] David John Oates:  
+Okay. So you know that's a fairly congruent statement.
+
+[02:11:47] Art Bell:  
+Yes, it is.
+
+[02:11:48] David John Oates:  
+From what I can see.
+
+[02:11:49] Art Bell:  
+Yes.
+
+[02:11:49] David John Oates:  
+This. Now, when I found this reversal, I started to change my mind about Victor. And your forwards, your oh, he's talking about the maltreatment of the aliens.
 
 [02:12:01] Victor (recording):  
 Yes the alien was the intention uh the maltreatment of the aliens stems from our essential helplessness to uh either help or affect them.
@@ -2561,10 +2579,22 @@ You really so you need to see a pattern.
 Oh, absolutely.
 
 [02:51:01] Art Bell:  
-To make a judgment, and that was what was so interesting about all those NASA reversals. Oh, right. It was such a pattern. Just went on and on. I know. All right. West of the Rockies, you're on the air with David Oates.
+To make a judgment, and that was what was so interesting about all those NASA reversals.
+
+[02:51:08] David John Oates:  
+Oh, right. It just went-
+
+[02:51:09] Art Bell:  
+It was such a pattern.
+
+[02:51:10] David John Oates:  
+Just went on and on and on and on.
+
+[02:51:12] Art Bell:  
+I know. All right. West of the Rockies, you're on the air with David Oates. Hi.
 
 [02:51:17] Caller 4:  
-Hi. Hi. I have a- I was wondering, you call him Victor. Now he's on one of the things that said he feels lost. Was Victor maybe reprogrammed or different things done to him to make him different? Maybe he's lost because he developed something within himself. Maybe he's an entity within himself.
+Hi. I have a- I was wondering, you call him Victor. Now he's on one of the things that said he feels lost. Was Victor maybe reprogrammed or different things done to him to make him different? Maybe he's lost because he developed something within himself. Maybe he's an entity within himself.
 
 [02:51:40] David John Oates:  
 It's hard to give an answer to that question. I think that he was just overwhelmed by the emotional experience of connecting to the E.T.s, but they do have that reversal. They grow in my head, but what does that mean? It's just one isolated reversal. I think that I feel lost was actually referring to the overwhelming emotional the emotions he felt connecting to these beings.
@@ -2825,12 +2855,12 @@ I would say I don't. I don't think it's that clear.
 I know. I'm just. You're quite right. As soon as I played it, I knew that wasn't there.
 
 [03:01:50] Art Bell:  
-Okay. All right. All right. Back to the phones. East of the Rockies. You're on the air with David Oates.
+Okay. All right. All right. Back to the phones. East of the Rockies. You're on the air with David Oates. Hi.
 
-[03:01:53] Caller 7 (Rex):  
-Hi. Hi, Art and David. This is Rex from Green Bay.
+[03:01:54] Caller 7 (Rex):  
+Hi, Art and David. This is Rex from Green Bay.
 
-[03:02:01] Art Bell:  
+[03:02:00] David John Oates:  
 Hi, Rex.
 
 [03:02:02] Caller 7 (Rex):  

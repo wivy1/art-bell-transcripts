@@ -411,10 +411,16 @@ Yeah.
 Is, what is the interaction for? Why are they interacting with us? What's the purpose?
 
 [00:27:31] Joy Gilbert:  
-It's time for them to interact. It's time for us to remember who we are, Art. You know, you see, if you look around the globe, you know, you see thousands and thousands of people finally becoming just becoming aware that they aren't the only beings here, you know, all the people down in Mexico, in Mexico City who saw the sighting, you know of. I know. You know, I mean, thousands and thousands of people from hundreds,
+It's time for them to interact. It's time for us to remember who we are, Art. You know, you see, if you look around the globe, you know, you see thousands and thousands of people finally becoming just becoming aware that they aren't the only beings here, you know, all the people down in Mexico, in Mexico City who saw the sighting, you know, of the-
 
-[00:27:58] Art Bell:  
-Actually hundreds of thousands.
+[00:27:53] Art Bell:  
+Oh, I know.
+
+[00:27:54] Joy Gilbert:  
+You know, I mean, thousands and thousands of people for the first time-
+
+[00:27:57] Art Bell:  
+Hundreds, actually hundreds of thousands.
 
 [00:27:59] Joy Gilbert:  
 Hundreds of thousands. Well, thank you. First time in their first time ever in their lives, they had a cognition that they weren't the only intelligent beings in, in, in, on this planet or in life. That is a powerful...

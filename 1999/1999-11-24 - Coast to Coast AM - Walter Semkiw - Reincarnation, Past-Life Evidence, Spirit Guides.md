@@ -959,10 +959,19 @@ They had two kids. The kids look the same. Well, then they got divorced, and the
 Right.
 
 [01:22:37] Walter Semkiw:  
-Well, when she got remarried and they said that she was very happy, I just had a hunch that I betcha it was the first husband from the past life who died, and then you know they got married.
+Well, when she got remarried and they said that she was very happy, I just had a hunch that I betcha it was the first husband from the past life who died,
+
+[01:22:45] Art Bell:  
+Ah.
+
+[01:22:46] Walter Semkiw:  
+And then you know they got married.
+
+[01:22:48] Art Bell:  
+That she had found. That she had found.
 
 [01:22:49] Walter Semkiw:  
-That she had found. I said, "Please get me a picture of this guy."
+So I said, I said, "Please get me a picture of this guy."
 
 [01:22:53] Art Bell:  
 So, in other words, you're really talking about soulmates here.

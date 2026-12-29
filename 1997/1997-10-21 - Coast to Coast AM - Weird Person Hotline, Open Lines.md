@@ -469,7 +469,13 @@ I'm sorry.
 There would be a definite use for that machine in, say, a sperm bank, right?
 
 [00:45:14] Caller 5:  
-That makes sense. I mean, certainly we've sold a few, but because of the age that we live in, there's a lot of people who either, let's say, in the case of men who do not have access to ladies, or who think that they don't, which amounts to the same thing, and who are afraid to take care of those matters the way people did 50 years ago, or maybe even 15 or 20 years ago, or 10 years ago.
+That makes sense.
+
+[00:45:16] Art Bell:  
+I mean, where were you going-
+
+[00:45:17] Caller 5:  
+Certainly we've sold a few, but because of the age that we live in, there's a lot of people who either, let's say, in the case of men who do not have access to ladies, or who think that they don't, which amounts to the same thing, and who are afraid to take care of those matters the way people did 50 years ago, or maybe even 15 or 20 years ago, or 10 years ago.
 
 [00:45:41] Art Bell:  
 And then, of course, there's safe sex and AIDS and all the rest of that too.
@@ -730,7 +736,10 @@ All right.
 Will do.
 
 [00:55:04] Art Bell:  
-All right. I'll look for them, and you know me, I'm willing to do just about anything. All right, back we are now. I am taking calls from people who are weird. Now, you have to really qualify as weird, much like that last guy did. Can you imagine that as a living, building machines that produce orgasms? Machines? Ah, welcome to the brave new world. On my international line, you're on the air. Good morning.
+All right. I'll look for them, and you know me, I'm willing to do just about anything.
+
+[00:55:17] Art Bell:  
+All right, back we are now. I am taking calls from people who are weird. Now, you have to really qualify as weird, much like that last guy did. Can you imagine that as a living, building machines that produce orgasms? Machines? Ah, welcome to the brave new world. On my international line, you're on the air. Good morning.
 
 [00:55:41] Caller 7:  
 Good morning, Mister Bell, and welcome back.

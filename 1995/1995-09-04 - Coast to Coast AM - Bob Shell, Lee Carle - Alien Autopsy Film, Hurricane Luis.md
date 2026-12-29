@@ -866,7 +866,13 @@ Or may not even be able to do it right now.
 No, the time frame just wasn't realistic. I mean, if you do things correctly, it takes time. So I couldn't give them what they wanted, which is why I wasn't on the program. I may be on the follow-up program if, by the time they get ready to do the follow-up, I'm able to give them what they're after.
 
 [00:49:35] Art Bell:  
-This is completely off course for a second, but with the story they told about the crash, if we, for the sake of the argument here, assume this is a valid film and a valid story, I was so saddened at the way humans treated what seemed to be alien creatures. You know, rifle butting the head, that kind of thing, to get the box away. I'm not- I guess I'm not surprised by it, but I was saddened by it. Did you have any reaction?
+This is completely off course for a second, but with the story they told about the crash, if we, for the sake of the argument here, assume this is a valid film and a valid story, I was so saddened at the way humans treated what seemed to be alien creatures. You know, rifle butt in the head, that kind of thing,
+
+[00:49:58] Bob Shell:  
+Mm-hmm.
+
+[00:49:59] Art Bell:  
+To get the box away. I'm not- I guess I'm not surprised by it, but I was saddened by it. Did you have any reaction?
 
 [00:50:06] Bob Shell:  
 Well, the first time I read the cameraman's transcribed statement, it made me physically sick because here are badly injured creatures crying out in pain, and they're being hit with rifle butts, and they're having what to them is obviously something very crucial that they're clutching to themselves tightly, torn away from them by force.

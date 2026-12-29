@@ -1826,7 +1826,7 @@ And what I'm thinking is, is really, we do need to be praying. We, but first of 
 My guess is Kathleen agrees with that.
 
 [01:40:46] Caller 13 (Marlena):  
-And so I believe with your show, and we can get out there and be praying and change a lot of events that are happening. Maybe they'll still happen, but maybe not to the extreme that the negative side is wishing it to happen. As you said, 25,000 people were saved through prayer.
+And so I believe with your show, and we can get out there and be praying and change a lot of events that are happening. Maybe they'll still happen, but maybe not to the extreme that the negative side is wishing it to happen. As she said, 25,000 people were saved through prayer.
 
 [01:41:05] Art Bell:  
 Yes.

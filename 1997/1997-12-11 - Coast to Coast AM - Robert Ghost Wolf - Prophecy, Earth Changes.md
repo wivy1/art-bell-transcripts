@@ -296,10 +296,16 @@ Wow!
 So that you are not affected by the electromagnetic frequencies, and you can move through time. You can move through time. You can actually go to a place and see it. You can. It's like you're in a dream, but you're not in a dream. You can go back to when something happened when we did it at the ghost dance. A lot of people had memories of the last ghost dance when they were on their way, and they didn't make it. At Wounded Knee. Some of them had memories of the ghost dance that they did with Wovoka. We did. We were doing round the clock lodges back then, so we must have done a couple of hundred lodges.
 
 [00:35:53] Art Bell:  
-Do you? Are you able to specifically see what you wish to see, or are you simply shown what those who would have you see something want shown to you? That's an
+Do you? Are you able to specifically see what you wish to see, or are you simply shown what those who would have you see something want shown to you?
 
 [00:36:07] Robert Ghost Wolf:  
-Interesting question, and I understand the necessity because there's a lot of people who don't understand. I'm one of them. So I'm going to do like Indian 101.
+That's an interesting question, and I understand the necessity because there's a lot of people who don't understand.
+
+[00:36:12] Art Bell:  
+I'm one of them.
+
+[00:36:13] Robert Ghost Wolf:  
+So I'm going to do like Indian 101.
 
 [00:36:16] Art Bell:  
 Yeah.
@@ -1568,10 +1574,10 @@ Oh, okay.
 No, we go. We build them in different places. My ceremonial grounds right now, where I go a lot for my own personal things, is one's in Idaho, around Sandpoint, and the other one is down in Arizona.
 
 [02:40:46] Caller 12 (Christine):  
-So, is there one in Washington?
+So, is there one in Washington? If I was to call-
 
-[02:40:49] Robert Ghost Wolf:  
-If I was there are places that I go to where we have gatherings for this. Yes.
+[02:40:50] Robert Ghost Wolf:  
+There are places that I go to where we have gatherings for this. Yes.
 
 [02:40:55] Caller 12 (Christine):  
 Okay. Well, I had a question. You made a comment earlier about the frustration that you felt because we have a lot of technology that you feel could help with everything.

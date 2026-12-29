@@ -263,10 +263,7 @@ No, you've heard that, have you?
 Yes.
 
 [00:27:43] Art Bell:  
-It would seem to be a possibility. I thank you for your call from Australia. If the Iraqis were to be as silly as to use biological or chemical weapons against us, I think it entirely probable that we would return with nuclear theater nuclear devices. Ones probably that go deep into the ground and explode and take out bunkers and whatever else might be underground. I'm told the coming fracas will use nearly all smart weapons, whereas the last war used a very small percentage of them. I don't know. Would a president start a war to divert attention from a domestic difficulty? If you saw Wag the dog, east of the Rockies, you're on the air.
-
-[00:28:39] Art Bell:  
-Hello.
+It would seem to be a possibility. I thank you for your call from Australia. If the Iraqis were to be as silly as to use biological or chemical weapons against us, I think it entirely probable that we would return with nuclear theater nuclear devices. Ones probably that go deep into the ground and explode and take out bunkers and whatever else might be underground. I'm told the coming fracas will use nearly all smart weapons, whereas the last war used a very small percentage of them. I don't know. Would a president start a war to divert attention from a domestic difficulty? If you saw Wag the dog, east of the Rockies, you're on the air. Hello.
 
 [00:28:40] Caller 6 (Tim):  
 Hello. How are you doing?
@@ -1949,10 +1946,10 @@ Well, I've seen that on the internet. I don't remember it.
 I saw it for the commercials. I knew that it was fake immediately because it was the exact same thing, just different camera angles and different people.
 
 [02:55:41] Art Bell:  
-Probably the outtakes, huh? All right, thank you, my friend, and take care. West of the Rockies, you're on the air with Stanton Friedman.
+Probably the outtakes, huh? All right, thank you, my friend, and take care. West of the Rockies, you're on the air with Stanton Friedman. Hi.
 
 [02:55:48] Caller 24 (Aileen):  
-Hi. Hi. This is Aileen from Santa Cruz.
+Hi. This is Aileen from Santa Cruz.
 
 [02:55:50] Art Bell:  
 Yes.
@@ -2039,13 +2036,16 @@ Right.
 We were talking thousands of trees, and 6 inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking 6 inches.
 
 [02:58:13] Art Bell:  
-Well, I had, and had is the proper way to put it. An affiliate in Quebec, their tower iced up and came down on top of itself, and we're now on a different affiliate temporarily in Quebec. So the damage was just stupendous, things are really changing. It's frightening. Wildcard line, you're on the air with Stanton Friedman.
+Well, I had, and had is the proper way to put it. An affiliate in Quebec, their tower iced up and came down on top of itself, and we're now on a different affiliate temporarily in Quebec. So the damage was just stupendous, things are really changing. It's frightening. Wildcard line, you're on the air with Stanton Friedman. Hi.
 
 [02:58:37] Caller 25 (Tiki):  
-Hi. Good evening, gentlemen.
+Good evening, gentlemen.
 
 [02:58:39] Art Bell:  
 Good evening.
+
+[02:58:39] Stanton Friedman:  
+Hi.
 
 [02:58:39] Caller 25 (Tiki):  
 Tiki from Huntington Beach.
@@ -2234,16 +2234,25 @@ How do you handle that being in the book? By the way, I mean you must literally 
 Well, you know a lot of people don't realize that there's another time zone here east of Maine. So yeah, I get some strange phone calls, but you know maybe I'm remote enough so people don't bother. I don't know.
 
 [03:16:18] Art Bell:  
-All right, Wildcard Line, you're on the air with Stanton Friedman.
+All right, Wildcard Line, you're on the air with Stanton Friedman. Hello.
 
 [03:16:21] Caller 26 (Steve):  
-Hello. Hello. Hi. Hi. This is Steve calling from Lake Geneva, Wisconsin.
+Hello.
+
+[03:16:22] Art Bell:  
+Hi.
+
+[03:16:22] Stanton Friedman:  
+Hi.
+
+[03:16:23] Caller 26 (Steve):  
+Hi. This is Steve calling from Lake Geneva, Wisconsin.
 
 [03:16:25] Stanton Friedman:  
-Oh, I'm going to be not too far from you.
+Oh, I'm going to be not too far from you. Yeah.
 
 [03:16:29] Caller 26 (Steve):  
-Yeah. Yeah. And hi, I love your show. I've been listening to it for a while.
+Yeah. And hi, Art, I love your show. I've been listening to it for a while.
 
 [03:16:32] Art Bell:  
 Thank you,

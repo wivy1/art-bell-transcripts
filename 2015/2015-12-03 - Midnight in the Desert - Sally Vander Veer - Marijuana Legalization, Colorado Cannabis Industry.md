@@ -1987,10 +1987,10 @@ Really? It sounds like a good reason for a trip, actually. So you really think t
 I hear that every day from people in my store. Again, it may not work for you, but I hear it all the time. Herniated discs, you know, post-surgical issues, just general back pain. Depending on the strain, typically a heavy indica will help that.
 
 [02:15:21] Art Bell:  
-Right. Well, somebody had to ask, of course. Wilmington, North Carolina.
+Right. Well, somebody had to ask, of course. Wilmington, North Carolina. Hello.
 
-[02:15:24] Caller 18:  
-Hello. Hello, Art.
+[02:15:26] Caller 18:  
+Hello, Art.
 
 [02:15:28] Art Bell:  
 Back there in tobacco country, right?

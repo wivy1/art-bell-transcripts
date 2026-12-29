@@ -807,7 +807,7 @@ No, see, yeah. The more I think about it, the more I think you know. I've got to
 All right, let's take a couple of calls, see what people have to say about this. East of the Rockies, you're on the air with Patrick Combs. Where are you, please?
 
 [01:12:56] Caller 7:  
-Columbia, South Carolina, WBOC.
+Columbia, South Carolina, WVOC.
 
 [01:12:59] Art Bell:  
 Yes, sir.

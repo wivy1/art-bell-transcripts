@@ -1592,10 +1592,10 @@ Well, it carried on until about 7,000 years ago. But if you were looking for a c
 Yeah. Okay. Well, anyway, the thing is, I sit at 65 feet above. I'm on the on an inlet bay, is where I'm at. Anyway, I'm 65 feet above the bay. Anyway, but I was looking at this. They talk about if Antarctica melted off, that we'd have a rise of 300 feet. Well, we've already risen what 150 feet, have we not?
 
 [02:42:09] Graham Hancock:  
-Since the end of the ice age-
+Since the end of the ice age? More.
 
 [02:42:10] Caller 20 (Jack):  
-More.
+Yeah. More than that.
 
 [02:42:11] Graham Hancock:  
 The sea level rise since the end of the ice age has been 400 feet.
@@ -1805,10 +1805,10 @@ Okay, my name is Ralph. I'm from Montana.
 Yes, sir.
 
 [02:56:24] Caller 25 (Ralph):  
-I've got a question regarding the great floods of Missoula. I'm sure you're Missoula flood.
+I've got a question regarding the great floods of Missoula. I'm sure you're-
 
 [02:56:31] Graham Hancock:  
-Yes, the Lake Missoula, glacial Lake Missoula.
+The Missoula flood, yes, the Lake Missoula, glacial Lake Missoula.
 
 [02:56:34] Caller 25 (Ralph):  
 Yeah, and I was wondering how that might relate to your the overall scheme of your discussion.
@@ -1922,10 +1922,10 @@ Yeah, that's called isostasy. You'd get the effect on the other side of the plan
 So I don't know if that's a good theory or bad theory. It just seems to fit the bill.
 
 [03:02:38] Graham Hancock:  
-It's good. It's. I mean, certainly, if you're looking at, let's take an example of a known asteroid strike, which is the so-called KT event, 65 million years ago, where a big asteroid in-
+It's good. It's. I mean, certainly, if you're looking at, let's take an example of a known asteroid strike, which is the so-called KT event, 65 million years ago, where a big asteroid-
 
 [03:02:48] Caller 27 (David):  
-The Yucatan.
+In the Yucatan.
 
 [03:02:49] Graham Hancock:  
 In the Yucatan hit into the Yucatan. Well, that caused disruption on the antipodal, the opposite side of the Earth, when that happened,
@@ -2090,7 +2090,13 @@ Well, I have to say I believe in lots of things, or I'm open-minded to lots of t
 Well, of course we know something about the Earth's innards, but not a very great deal.
 
 [03:08:04] Graham Hancock:  
-No, it's true. It's a great terra incognita, literally, literally, and a fascinating subject, but sometimes I find that it's possible to move the argument on too far. So you find yourself so far out on a limb that you're not arguing about anything sensible, and that's why I personally stay away from Hollow Earth.
+No, it's true. It's a great terra incognita, literally, literally, and a fascinating subject, but sometimes I find that it's possible to move the argument on too far. So you find yourself so far out on a limb that you're not-
+
+[03:08:19] Art Bell:  
+Oh, yes.
+
+[03:08:20] Graham Hancock:  
+You're not arguing about anything sensible, and that's why I personally stay away from Hollow Earth.
 
 [03:08:24] Art Bell:  
 Yeah, what you're doing is tough enough and going to meet stiff enough resistance without-

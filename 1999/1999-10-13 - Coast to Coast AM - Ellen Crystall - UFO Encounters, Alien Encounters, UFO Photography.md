@@ -918,7 +918,13 @@ Yeah, it's sad, you know, because you up until a point, you know, if you're luck
 It's inevitable.
 
 [01:11:07] Ellen Crystall:  
-Yeah. So anyway, we snapped away, and about a week later, I guess I took about 10 photographs that night. About a week later, now this was 1980. I took my film to, you know, mass processing like Fotomat, I think it was at that time, and you know, it takes a week to get it back. The meantime, we were still going up there taking pictures, and when we got, I got my film back. I saw all these bright sprays of color on my film, and we're looking at my film, saying, "Where are the ships? This isn't what we saw. I mean, we saw clear ships."
+Yeah. So anyway, we snapped away, and about a week later, I guess I took about 10 photographs that night.
+
+[01:11:19] Art Bell:  
+Yeah.
+
+[01:11:19] Ellen Crystall:  
+About a week later, now this was 1980. I took my film to, you know, mass processing like Fotomat, I think it was at that time, and you know, it takes a week to get it back. The meantime, we were still going up there taking pictures, and when we got, I got my film back. I saw all these bright sprays of color on my film, and we're looking at my film, saying, "Where are the ships? This isn't what we saw. I mean, we saw clear ships."
 
 [01:11:51] Art Bell:  
 Yes.
@@ -1676,7 +1682,13 @@ I know this was my plan.
 No, knocking is perfectly logical. Okay.
 
 [02:06:11] Ellen Crystall:  
-What else you gonna do? Kick it. Unless they had a doorbell, and then. Anyway. Yeah. So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on something like fluttery. So I'm thinking, oh, it's a moth. And I'm shining the flashlight, and I'm looking at the thing, and I was in a little clearing at that point, and I'm saying, "Well, that's not a moth. What is that?" And my foot is on the brake at this point, and I'm shining the light, and then I happen to see there's something below what I think is a moth. So I'm shining the flashlight down, and part of me, it's starting to sink in. Well, this thing ran across this little clearing and stopped, and when it stopped, my whole flashlight lit this thing, and that's when I saw this basically three and a half foot tall being. It just stood there, and what threw me off, and I discuss this at length in the book, is it had a worried look on its face.
+What else you gonna do? Kick it. Unless they had a doorbell, and then. Anyway. Yeah. So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on something like fluttery. So I'm thinking, oh, it's a moth.
+
+[02:06:46] Art Bell:  
+Yes.
+
+[02:06:46] Ellen Crystall:  
+And I'm shining the flashlight, and I'm looking at the thing, and I was in a little clearing at that point, and I'm saying, "Well, that's not a moth. What is that?" And my foot is on the brake at this point, and I'm shining the light, and then I happen to see there's something below what I think is a moth. So I'm shining the flashlight down, and part of me, it's starting to sink in. Well, this thing ran across this little clearing and stopped, and when it stopped, my whole flashlight lit this thing, and that's when I saw this basically three and a half foot tall being. It just stood there, and what threw me off, and I discuss this at length in the book, is it had a worried look on its face.
 
 [02:07:30] Art Bell:  
 A worried look.
@@ -2520,7 +2532,13 @@ You know, was it did it track a lot to the left and right or more up and down?
 Oh yeah, I well, I didn't see it long enough to you know make that kind of determination.
 
 [03:07:13] Caller 8 (Al):  
-All right, let me tell you why I'm asking this. I'm a chiropractor, and as part of my professional training, we had an awful lot of anatomy, very specific anatomy about all the little bumps, the bumpsies on bones where the muscles attached, and what I learned from listening to your program, Art, was that in the orbits of the Starchild, there were very few bumpsies that which you normally would expect to see the extraocular muscles attached. And what I read in the New Orleans newspaper about the Starchild, and from what I heard in your program, the type of eye that Ellen is describing, is the type of eye you would expect to see on an anatomically complete Starchild, if the osteological information is correct.
+All right, let me tell you why I'm asking this. I'm a chiropractor, and as part of my professional training, we had an awful lot of anatomy, very specific anatomy about all the little bumps, the bumpsies on bones where the muscles attached,
+
+[03:07:29] Ellen Crystall:  
+Uh-huh.
+
+[03:07:30] Caller 8 (Al):  
+And what I learned from listening to your program, Art, was that in the orbits of the Starchild, there were very few bumpsies that which you normally would expect to see the extraocular muscles attached. And what I read in the New Orleans newspaper about the Starchild, and from what I heard in your program, the type of eye that Ellen is describing, is the type of eye you would expect to see on an anatomically complete Starchild, if the osteological information is correct.
 
 [03:07:58] Ellen Crystall:  
 What's a Starchild?
@@ -2802,7 +2820,13 @@ Yeah. And let me.
 That's very earthly.
 
 [03:26:10] Caller 10:  
-Well, I know exactly. And let me elaborate. I when I saw it immediately, in this dream or whatever it was, I said, "Okay, I've got to remember this." So I associated it with an acronym. I said, "Door D O R E." Right now, the thing that was interesting is I thought, "Okay, this is different than Department of Engineering Research." In other words, you know, finding different ways to engineer certain technologies. This was a way to. It was a way to do different means of research, as opposed to engineering.
+Well, I know exactly. And let me elaborate. I when I saw it immediately, in this dream or whatever it was, I said, "Okay, I've got to remember this." So I associated it with an acronym. I said, "Door D O R E." Right now, the thing that was interesting is I thought, "Okay, this is different than Department of Engineering Research."
+
+[03:26:34] Art Bell:  
+Mm-hmm.
+
+[03:26:35] Caller 10:  
+In other words, you know, finding different ways to engineer certain technologies. This was a way to. It was a way to do different means of research, as opposed to engineering.
 
 [03:26:50] Art Bell:  
 All right, we'll hold it right there, Ellen.
@@ -3072,10 +3096,16 @@ Oh, it just stood there in midair with complete silence, and then it took off ve
 Well, I don't know what to say about that. I'm enjoying the club. Welcome to the club. Yeah, many of us have seen things like that.
 
 [03:37:00] Ellen Crystall:  
-I always tell people draw a picture and write up the account because it helps you articulate better what you experienced, and also you tend to remember little details that you wouldn't remember if you hadn't written it down and thought about it. So write it down and draw a picture.
+I always tell people draw a picture and write up the account because it helps you articulate better what you experienced, and also you tend to remember little details that you wouldn't remember if you hadn't written it down and thought about it.
 
-[03:37:23] Art Bell:  
-Even that really does help. I mean, even if you have a dream at night, dream analysts will tell you the same thing. Before it goes away, before the details fade, sit and write it out.
+[03:37:21] Art Bell:  
+Mm-hmm.
+
+[03:37:21] Ellen Crystall:  
+So write it down and draw a picture. Even...
+
+[03:37:24] Art Bell:  
+That really does help. I mean, even if you have a dream at night, dream analysts will tell you the same thing. Before it goes away, before the details fade, sit and write it out.
 
 [03:37:36] Ellen Crystall:  
 Yeah.

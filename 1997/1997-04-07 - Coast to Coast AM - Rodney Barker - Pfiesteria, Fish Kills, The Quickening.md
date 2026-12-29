@@ -1088,7 +1088,7 @@ Is airborne?
 It is airborne. All right. Being that I'm just about two minutes away from the ocean, and a few minutes away from several branches of off the Cape Fear River, is it possible that I could be affected? And if so, should I be in the thought of moving someplace else?
 
 [01:28:49] Rodney Barker:  
-Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then and apologies, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
+Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then - and the problem is, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
 
 [01:29:40] Caller 6 (Steve):  
 Okay.
@@ -1142,7 +1142,7 @@ All right. In the meantime, we've got a related article now on our website, call
 Evolution more than I am this horrible little bug.
 
 [01:32:51] Rodney Barker:  
-Well, you know, I really see when we talk about North Carolina is a signal event, sending up a flare for a lot of other states to see, and that's what my hope is, and that's why I really appreciate the opportunity to be here, artist, to bring this issue to the attention of people around the country. Because yes, we have a major problem in North Carolina, but other states are just standing in line. It's going to be coming their way.
+Well, you know, I really see when we talk about North Carolina is a signal event, sending up a flare for a lot of other states to see, and that's what my hope is, and that's why I really appreciate the opportunity to be here, Art, is to bring this issue to the attention of people around the country. Because yes, we have a major problem in North Carolina, but other states are just standing in line. It's going to be coming their way.
 
 [01:33:15] Art Bell:  
 All right, east of the Rockies, you are on the air with Rodney Barker. Hi.

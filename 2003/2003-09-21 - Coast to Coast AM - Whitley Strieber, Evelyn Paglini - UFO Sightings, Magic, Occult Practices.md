@@ -708,7 +708,7 @@ Is there any way that you know that what this spell that you have cast has taken
 That's what I saw. How it was going to come about, I did not know. I just put it out there, and I see it in its completion. Now, depending on what the ritual is, it can be an immediate reaction, or it can be something that may take a little bit of time. When you are dealing with a person, especially one of that ill repute, you realize that they are going to increase their, let's say, con, and so therefore they're going to become more and more daring. So what you're doing is waiting for the ultimates where they're going to be caught, where they're going to do something and make a mistake, and you make sure that that's what happens. That you give them false pride, false ego, false power, and then you destroy them.
 
 [01:00:40] Art Bell:  
-So really, it wouldn't matter what they would endeavor do it would go all wrong.
+So really, it wouldn't matter what they would endeavor to do, it would go all wrong.
 
 [01:00:48] Evelyn Paglini:  
 When I got done with him, yeah. And I'm being very sincere, Art. It's not something I do often.

@@ -1178,7 +1178,19 @@ Sometimes I do.
 Well, actually, that's one of the questions coming up. But again, I want to know when you do communicate with spirits from the other side, you not only get a contemporary message from them sometimes, but do you at the same time feel everything they're feeling? Is it like a mind meld sort of deal?
 
 [01:07:14] James Van Praagh:  
-You know, I almost feel like you're a medium because you're describing it perfectly. It's exactly what it is. So if it's their energy is blending with my energy because they have to transmit this energy to me, this consciousness, their consciousness, they're throwing this at me. They want to throw a thought at me with as much as their personality, as their force, as possible. So of course, I will many times pick up traits of theirs, personality traits. I'll pick up dialects. I'll pick up phrases they would say. Their personality, their behavior comes through many, many times. It's like a mind melding, very much that way. And you know, trance is that way when the consciousness, when you let go and release, and they can really, well, going to trance is releasing and letting them come through you into your consciousness. But it's very much that way. Even a mental medium like myself, I will somewhat, and I noticed from the very beginning when I first started developing my abilities, I noticed when I sat in my meditation circles that there was a part of me, James, which kind of stepped aside, and I felt another energy come near me or through me, and I still feel that. Even children, it's amazing when kids come through. Little kids come through, and I've had studies done where my face changes. The actual face will change.
+You know, I almost feel like you're a medium because you're describing it perfectly. It's exactly what it is. So if it's their energy is blending with my energy because they have to transmit this energy to me, this consciousness, their consciousness, they're throwing this at me. They want to throw a thought at me with as much as their personality, as their force, as possible. So of course, I will many times pick up traits of theirs, personality traits. I'll pick up dialects. I'll pick up phrases they would say. Their personality, their behavior comes through many, many times. It's like a mind melding, very much that way. And you know, trance is that way when the consciousness, when you let go and release, and they can really, well, going to trance is releasing and letting them come through you into your consciousness. But it's very much that way. Even a mental medium like myself, I will somewhat, and I noticed from the very beginning when I first started developing my abilities, I noticed when I sat in my meditation circles that there was a part of me, James, which kind of stepped aside, and I felt another energy come near me or through me.
+
+[01:08:17] Art Bell:  
+Hmm.
+
+[01:08:18] James Van Praagh:  
+And I still feel that. Even children, it's amazing when kids come through. Little kids come through, and I've had
+
+[01:08:23] Art Bell:  
+Does it-
+
+[01:08:24] James Van Praagh:  
+studies done where my face changes. The actual face will change.
 
 [01:08:28] Art Bell:  
 Yes.
@@ -2204,22 +2216,37 @@ But, James, literal people will say you can't cherry-pick that way.
 Well, religions do it.
 
 [02:14:36] Art Bell:  
-Well, that's beside the point. You're picking stuff they haven't picked, and so they make it fit their reasoning. I try to make it fit mine. Wildcard line. You're on the air with James Van Praagh. Hello. Hello. Yes. Yes. Yes.
+Well, that's beside the point. You're picking stuff they haven't picked, and so they make it fit their reasoning. I try to make it fit mine. Wildcard line. You're on the air with James Van Praagh. Hello. Hello?
+
+[02:14:50] Caller 2 (Bridget):  
+Hello?
+
+[02:14:50] Art Bell:  
+Yes, yes, yes.
 
 [02:14:52] Caller 2 (Bridget):  
-Hello. Hello.
+Hello?
 
 [02:14:52] Art Bell:  
-Hi.
+Hello.
 
-[02:14:53] Caller 2 (Bridget):  
-Hi. My name is Bridget.
+[02:14:52] James Van Praagh:  
+Hello.
+
+[02:14:52] Caller 2 (Bridget):  
+Hi, this- Hi, my name is Bridget.
 
 [02:14:55] Art Bell:  
 Okay, Bridget.
 
 [02:14:56] Caller 2 (Bridget):  
-Hi, James. First of all, I want to thank you for being the man you are, you really are purpose.
+Hi, James.
+
+[02:14:57] James Van Praagh:  
+Hi.
+
+[02:14:57] Caller 2 (Bridget):  
+First of all, I want to thank you for being the man you are, you really are purpose.
 
 [02:15:02] James Van Praagh:  
 Ah, thanks.
@@ -2864,9 +2891,12 @@ John Lear. I'm sorry, I mixed the Lear guys. Years ago, before his last intervie
 Yeah, my take is, I wish I'd never heard that, and I would be glad to share this and burden you with it as well, James. But I did have a man on that I respect, John Lear, and one time he did say to me, "When you die, the traditional thinking is go to the light." And certainly, I've heard that all my life, right? He said, in a dead serious to me, he said, "Don't do it. It's a trick. And if you go to the light, you're really going to the darkness." Oh man, I haven't been able to shake that since it was laid on me. Just the sort of oh God, what if you know what if you're faced with that moment? There's a light, and you're going. But John said it was a trick, and you go dashing off in the wrong way. So now you can think about that, James. International line, you're on the air with James Van Praagh. Hello.
 
 [02:46:10] Caller 14:  
-Hello. Hello.
+Hello?
 
 [02:46:10] Art Bell:  
+Hello.
+
+[02:46:11] James Van Praagh:  
 Hello.
 
 [02:46:13] Caller 14:  

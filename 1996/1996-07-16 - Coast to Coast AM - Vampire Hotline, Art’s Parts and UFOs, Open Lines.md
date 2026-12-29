@@ -856,16 +856,10 @@ There was 25 of us who, in the condition we were in, could have took the soul if
 In other words, if she'd been pretty enough, and she would have been after that many beers or whatever. Oh, that's
 
 [01:15:17] Caller 13 (Robert):  
-Right, Val. They could have just grabbed up a bunch of us in a heartbeat. You'd have
+Right, Val. They could have just grabbed up a bunch of us in a heartbeat.
 
 [01:15:21] Art Bell:  
-Taken one look at her. You'd have said yes,
-
-[01:15:23] Caller 13 (Robert):  
-And she'd have said soul,
-
-[01:15:25] Art Bell:  
-And you'd have said yes, sure.
+You'd have taken one look at her. You'd have said yes! And she'd have said soul? And you'd have said yes, sure!
 
 [01:15:26] Caller 13 (Robert):  
 And there's not even four floors to the place. It's a little small place on a corner.
@@ -940,10 +934,10 @@ No, no. Now it's just a real big party town, and we're waiting for you to come h
 Well, I'm going to be doing that.
 
 [01:16:40] Caller 13 (Robert):  
-You said you're going to come down from Montego on one of these years. You got
+You said you're going to come down for Mardi Gras one of these years. You got to come.
 
 [01:16:42] Art Bell:  
-The. And I'm, I'm going to. Yes, I'm going to. But you need to understand, they chain me here.
+And I'm, I'm going to. Yes, I'm going to. But you need to understand, they chain me here.
 
 [01:16:47] Caller 13 (Robert):  
 Believe that.
@@ -2125,7 +2119,7 @@ Well, one of the reasons that I opened this line was I wanted to find out if it 
 Yeah, it's real.
 
 [02:03:30] Art Bell:  
-That's what I thought. I really did think it was real. I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are embraced, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. They cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
+That's what I thought. I really did think it was real. I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are, quote, embraced, end quote, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. They cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
 
 [02:05:44] Caller 25 (Stewart):  
 Well, Glorievsky, I got through with you. Art, my name's Stewart. I'm in Oakland, KSFO country.
@@ -3886,10 +3880,16 @@ No, not yet.
 It's about 13 years old. I'm surprised you haven't heard anything about any of that stuff. Anyhow, I thought that you'd be probably cutting out that joke about the 99th degree Mason that you've been working on.
 
 [03:16:39] Art Bell:  
-Who told you it was a joke? I know it's a joke. Okay. It doesn't go up
+Who told you it was a joke?
+
+[03:16:41] Caller 50 (Dave Pinhead):  
+I know it's a joke.
+
+[03:16:42] Art Bell:  
+Okay.
 
 [03:16:43] Caller 50 (Dave Pinhead):  
-To that.
+It doesn't go up to that.
 
 [03:16:44] Art Bell:  
 You're right, sir. Both on both my right side. You're correct. You're correct, sir. It doesn't go up that high. It's a. It is a joke. I admit it is a joke.

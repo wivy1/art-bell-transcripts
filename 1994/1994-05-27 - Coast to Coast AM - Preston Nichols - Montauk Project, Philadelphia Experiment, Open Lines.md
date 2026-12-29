@@ -44,16 +44,16 @@ We do electronics manufacturing, small manufacturing, R and D work, testing. We 
 Very good. All right, Preston. What in the world is or was? Is the Montauk Project still going on?
 
 [00:02:57] Preston Nichols:  
-Yes,
+Yes, it is.
 
 [00:02:58] Art Bell:  
 It is.
 
 [00:02:58] Preston Nichols:  
-It is. Mhm.
+Mhm.
 
 [00:03:00] Art Bell:  
-It begin, and what can you tell us about it?
+When did it begin, and what can you tell us about it?
 
 [00:03:04] Preston Nichols:  
 Well, as far as we know, it traces back to about 1947, when they decided to restart the Philadelphia Experiment to find out what actually went wrong and why the people on the boat were not able to take the field.
@@ -647,7 +647,7 @@ Exactly.
 [00:34:19] Preston Nichols:  
 We're finding that there's quite a few sailors that came from the Eldridge to Montauk and did different things. And the Montauk Project was the other end of the time loop between '43 and '83. They use this totally fixed time loop in between two points, actually three points, '63 as well.
 
-They use this time loop as like a master loop to anchor open-ended loops. That means there's equipment only on one end. Wherever somebody like Duncan Cameron could picture the time vortex going, if the fidelity was good enough, it would go there. But you'd have to have an anchor, the whole little stable, and that's what they use '43, '63, '83 for.
+They use this time loop as like a master loop to anchor open-ended loops. That means there's equipment only on one end. Wherever somebody like Duncan Cameron could picture the time vortex going, if the fidelity was good enough, it would go there. But you'd have to have an anchor to hold it all stable, and that's what they use '43, '63, '83 for.
 
 [00:35:01] Art Bell:  
 What made Montauk the other end of it? In other words, what focused on Montauk as the other end, or how did that?
@@ -772,10 +772,10 @@ What did they tell you you were working on?
 They told me that we were working on equipment to interface human beings to technology, the mind of man to technology, which was very interesting to me.
 
 [00:40:40] Art Bell:  
-I should say, I should say, but you were actually working on the pulsing of the signal that would carry a transmission, not so much-that is to affect other human beings, right? Where you
+I should say, I should say, but you were actually working on the pulsing of the signal that would carry a transmission, not so much-that is to affect other human beings, right? Where you were-
 
 [00:40:55] Preston Nichols:  
-Were, I didn't realize this until later on in the project. This is what they were really doing. At that time, I was so involved in it, I couldn't see myself getting out of it easily.
+I didn't realize this until later on in the project. This is what they were really doing. At that time, I was so involved in it, I couldn't see myself getting out of it easily.
 
 [00:41:07] Art Bell:  
 Well, it seems to me that's a very, very dangerous technology. Very dangerous.
@@ -2072,7 +2072,19 @@ Well, that's what I thought when I read it too.
 That should be front page. Unbelievable.
 
 [01:42:33] Art Bell:  
-Yeah, if it's true. Now, I don't know what the McAlvany intelligence advisor is, but you know, we need to follow up on this. I just I felt all of you needed to hear it, anyway.
+Yeah, if it's true. Now, I don't know what the McAlvany intelligence advisor is.
+
+[01:42:38] Caller 18:  
+I get that too.
+
+[01:42:39] Art Bell:  
+But you know, we need to follow up on this.
+
+[01:42:41] Caller 18:  
+Sure do.
+
+[01:42:41] Art Bell:  
+I felt all of you needed to hear it, anyway.
 
 [01:42:46] Caller 18:  
 And the gun confiscation, Art. I mean, this guy's like right out of Orwell, really.
@@ -2343,7 +2355,7 @@ The corporations of America, not the mom and pop shops. Yeah, the mom and pop on
 The big ones,
 
 [01:56:20] Caller 23 (Bronx Brother):  
-The guys that have foot in the bill for the senators, the congressmen, and the president, and they're just there to take the heat for the corporations.
+The guys that are footing the bill for the senators, the congressmen, and the president, and they're just there to take the heat for the corporations.
 
 [01:56:29] Caller 23 (Bronx Brother):  
 But but that's all aside. That's an aside. That's you know, and like I say, divide and conquer. If they can keep us thinking liberal, conservative, boom, they've divided us. So they're doing what they want to do, no matter what, and we're just sitting around debating liberal, conservative.
@@ -3383,10 +3395,16 @@ Let me tell you something. You can make your idle threats as much as you like.
 These are not idle threats, sir.
 
 [02:44:26] Caller 38 (Charlie, Big C):  
-Well,
+Well, that's exac-
 
 [02:44:26] Caller 41:  
-These are not idle threats. That's exactly. Chinese American and all kinds of weapons used and turned upon each other. If you attempt to take weapons,
+These are not idle threats.
+
+[02:44:28] Caller 38 (Charlie, Big C):  
+That's exactly right.
+
+[02:44:29] Caller 41:  
+You're gonna- Chinese, American and all kinds of weapons used and turned upon each other. If you attempt to take weapons,
 
 [02:44:38] Caller 38 (Charlie, Big C):  
 Let me assure you.

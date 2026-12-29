@@ -792,13 +792,10 @@ There is a face in a crop circle on my website tonight. As of about an hour ago,
 And this is a really a holy crap kind of night. I'm not kidding you. With all we've had already, with the Wiltshire crop circle, the 409-circle circle, which will make your head hurt if you look at it for long. And now, what's come about an hour ago? This came from the Crop Circle Connector, and this, it'll just plain blow your mind. That's all I can tell you. Go to my website `artbell.com` under What's New. You will see Keith has added in the last hour or so yet another reported crop formation. And I'm telling you, folks, this one near Wherwell, Hampshire, it's a face. It's a face. Just scroll down a little bit, put it on your screen, move away from the monitor a little bit, and it's obvious. It's a face. I mean, it's obvious. It's a face. It's symmetrical. Eyes, nose, mouth, and maybe even a tongue. I don't know what that is down there. God knows what that is. Anyway, it's a face, and so if you get back from your monitor, it's a face. It's a face, even close up, frankly, and as you look at it, you go, "That's not human. That's not a human. Or if it is, it's not one I want to meet." All right, stay right there. Open lines are ahead.
 
 [01:50:39] Art Bell:  
-So. We've got the face. The face, a face crop circle, the other one for you to look at, and of course from Nova Scotia, I've got a video which is, believe me, a new thing. This is a video, moving video of a ghost crossing a street. Oh, that's right, of a ghost crossing a street, taken by this man's wife, with a video camera as they vacationed in Nova Scotia. It was just sent to me about two days ago, and I held it for tonight. It's a total, blow away. I mean, it's a total blow away. All right, You know, there are many things that I could bring to the table that I really ought to hold for, I guess, you know, other shows, because what's happening tonight is so unbelievable. These crop circles are-the first one we had was inexplicable and brain torturing to even look at. Obviously, humans didn't do it. This second one is going to put chills down your spine. I really mean it, folks. It's about an hour and a half old now in terms of our receiving it. It came from the Crop Circle Connector. It's on my website right now. It's a face. It's obviously a face, and it's not human. That's all I can say. It's not human. Listen, tomorrow night is going to be very interesting. I have never interviewed a bishop, and we are going to interview a bishop tomorrow night, the Right Reverend Sean Manchester, and he is a bishop in the Old Catholic Church. He'll come to us tomorrow night from Britain, and this man is a little different, folks. A bishop, mind you, is a member of all kinds of prestigious organizations in Great Britain, and he's an exorcist. That's right, he's an exorcist. Even more, he is brace yourself, a vampire hunter. I repeat, a vampire hunter. And now, really brace yourself. He claims, this bishop claims, that he has killed, I repeat, killed a vampire. That's tomorrow night, in the second hour. But tonight, you know, I just, I don't see any point in opening up any other topics. If there's a topic hotter than this right now, I sure as hell don't know what it is. We've got a crop circle just now appearing in England that is a face. It's on my website at `artbell.com`. Let's see what's on minds out there, shall we? Open lines.
+So. We've got the face. The face, a face crop circle, the other one for you to look at, and of course from Nova Scotia, I've got a video which is, believe me, a new thing. This is a video, moving video of a ghost crossing a street. Oh, that's right, of a ghost crossing a street, taken by this man's wife, with a video camera as they vacationed in Nova Scotia. It was just sent to me about two days ago, and I held it for tonight. It's a total, blow away. I mean, it's a total blow away. All right, You know, there are many things that I could bring to the table that I really ought to hold for, I guess, you know, other shows, because what's happening tonight is so unbelievable. These crop circles are-the first one we had was inexplicable and brain torturing to even look at. Obviously, humans didn't do it. This second one is going to put chills down your spine. I really mean it, folks. It's about an hour and a half old now in terms of our receiving it. It came from the Crop Circle Connector. It's on my website right now. It's a face. It's obviously a face, and it's not human. That's all I can say. It's not human. Listen, tomorrow night is going to be very interesting. I have never interviewed a bishop, and we are going to interview a bishop tomorrow night, the Right Reverend Sean Manchester, and he is a bishop in the Old Catholic Church. He'll come to us tomorrow night from Britain, and this man is a little different, folks. A bishop, mind you, is a member of all kinds of prestigious organizations in Great Britain, and he's an exorcist. That's right, he's an exorcist. Even more, he is brace yourself, a vampire hunter. I repeat, a vampire hunter. And now, really brace yourself. He claims, this bishop claims, that he has killed, I repeat, killed a vampire. That's tomorrow night, in the second hour. But tonight, you know, I just, I don't see any point in opening up any other topics. If there's a topic hotter than this right now, I sure as hell don't know what it is. We've got a crop circle just now appearing in England that is a face. It's on my website at `artbell.com`. Let's see what's on minds out there, shall we? Open lines. First-time caller line, you're on the air. Hello.
 
-[01:53:34] Art Bell:  
-First-time caller line, you're on the air.
-
-[01:53:35] Caller 1:  
-Hello. Hey, Art, how you doing?
+[01:53:36] Caller 1:  
+Hey, Art, how you doing?
 
 [01:53:37] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -1790,8 +1787,14 @@ Okay. Thank you. Thank you, Art.
 [02:40:23] Art Bell:  
 Thank you, sir. Take care. East of the Rockies, you're on the air. Hello.
 
-[02:40:26] Caller 15 (Lou):  
-Hi. My name is Lou. Hello.
+[02:40:27] Caller 15 (Lou):  
+Hi.
+
+[02:40:28] Art Bell:  
+Hi.
+
+[02:40:28] Caller 15 (Lou):  
+My name is Lou. Hello.
 
 [02:40:29] Art Bell:  
 Yes, hello.

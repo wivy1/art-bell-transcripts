@@ -700,7 +700,25 @@ Well, immortality is not the word that springs to mind to describe these people,
 Would you be thinking more along the lines of vampirism, that sort of thing?
 
 [01:12:19] Frank Joseph:  
-Well, no, I don't. I don't subscribe to any of those things. I'm afraid my open mindedness has certain limitations. I suppose you know in the rational world. You know, I mean there can be psychological disorders. People can go through things like that. Explained in that way, I suppose, in terms of psychology. But I'm afraid I'm not too.
+Well, no, I don't. I don't subscribe to any of those things. I'm afraid my open mindedness has certain limitations, I suppose, you know.
+
+[01:12:27] Art Bell:  
+Well, the interesting-
+
+[01:12:28] Frank Joseph:  
+In the rational world, you know.
+
+[01:12:29] Art Bell:  
+I hear you.
+
+[01:12:29] Frank Joseph:  
+I mean there can be psychological disorders. People can go through things like that.
+
+[01:12:32] Art Bell:  
+That's right.
+
+[01:12:33] Frank Joseph:  
+Can be explained in that way, I suppose, in terms of psychology. But I'm afraid I'm not too.
 
 [01:12:38] Art Bell:  
 Well, the interesting aspect, of course, of anybody who would actually be immortal would be they might be able to give you some insights into Well,

@@ -2220,7 +2220,7 @@ Very true, very true. But this is some of the questions that I get. Or what? Wha
 And what do you say?
 
 [02:16:17] Albert Taylor:  
-Well, first of all, the panoramic past life review is kind of pretty much the way the norm. I mean, that's almost 90%. Whatever individuals he's hurt in that life, and and even it could go on for generations. If you've hurt one person and they go out and hurt another person, and then their child does, and on and on, you get to experience all of that.
+Well, first of all, the panoramic past life review is kind of pretty much the way the norm. I mean, that's almost 95%. Whatever individuals he's hurt in that life, and and even it could go on for generations. If you've hurt one person and they go out and hurt another person, and then their child does, and on and on, you get to experience all of that.
 
 [02:16:40] Art Bell:  
 So

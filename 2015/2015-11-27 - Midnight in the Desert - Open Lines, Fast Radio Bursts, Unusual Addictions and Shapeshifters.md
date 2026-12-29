@@ -25,10 +25,7 @@ And then there is this person on the Wormhole tonight. "Art, make-" Who is this 
 And the numbers for everything are as follows. I call this the talk. Sorry, our national number is area code 952-225-5278. Easy, right? That's 952-CALL-ART now. If you would like to come to us via the cool way, and you've got a really good connection in Skype, then come on. It's easy. Put Skype on your phone, Android or Apple or whatever. Actually, it's free to download, and then you know, add us as a contact. We are MITD51. That's in North America only. MITD51. Now, outside the country, outside North America, that is, it's MITD55. That's Midnight in the Desert MITD. Case doesn't matter, 55. And wherever you are in the world, you can call us for free. Okay, let's see. We have a couple of more numbers to give out, and then we're underway. That is the first-time caller line, in case you have never called the show, never, never have called the show. That number is area code 775-285-5800, 775-285-5800. I wonder if we're about to actually make contact. It sure does feel like it. The special line the four special things you can do would be at area code 575-208-7787. So, if you have a weird addiction, if you hate me, if you don't have a soul, or you're a shapeshifter, you can call area code 575-208-7787. I think that about sums it up and sets up a pretty wild night. Actual radio contact out there, seriously.
 
 [00:13:24] Art Bell:  
-Somebody calling themselves Wildcard Line is going to be on the air on Skype.
-
-[00:13:29] Art Bell:  
-Hello.
+Somebody calling themselves Wildcard Line is going to be on the air on Skype. Hello.
 
 [00:13:30] Caller 1:  
 Hello, Art. Thanks for taking my call.
@@ -508,10 +505,7 @@ Dark Matter Network News. This is Amy Martin. Russia's foreign minister announce
 A possible alien signal being received at the Parkes Radio Telescope in Australia. Now you're welcome to go read the story yourself at `artbell.com`. It doesn't say it is an alien signal. It says it could be. They actually use the word extraterrestrial. So we may be in a time, you know, when I'm telling you what I have been waiting for and waiting for and waiting for virtually all my life may be in the process of coming true. And then let us not forget, along with everything else. If you have a weird addiction you'd like to cop to, if you hate my guts, if you are a soulless person, be interested in talking to a person who doesn't think they have a soul, and or a shapeshifter, then you can call our special line designed for any of those weirdnesses. It is area code 575-208-7787. Now I blew right through the break in the first half hour, so I'll take care of it this half hour. But boy, there is a lot of news cooking out there, of just the kind that I love. I mean, I really, really love it, and I'm getting so many Skype calls that I cannot see who I'm about to be answering. They're actually covered up. I'm moving Skype calls as I speak.
 
 [00:33:08] Art Bell:  
-All right, Phantom, I believe it is. You're on the air.
-
-[00:33:11] Art Bell:  
-Hello.
+All right, Phantom, I believe it is. You're on the air. Hello.
 
 [00:33:12] Caller 5 (Phantom):  
 Hello, Art, how are you?
@@ -1327,10 +1321,7 @@ Well, it doesn't sound like right now, anyway. Life as a Martian, as it were, wo
 It'd be dreadfully cold, and you know, very low pressure. If you ever lost pressure, it'd be just the same as being out of space. Your blood would just boil. It's only 1% pressure. But maybe terraforming over time is a possibility. We could certainly learn if there is a real if that crab is a real creature and it's a living thing. Observing that could teach us a lot about Martian biology and how maybe to adapt the human species.
 
 [01:08:55] Art Bell:  
-Well, yes, what yes, what was lost, thank you, can be found again or created again. I too think that eventually Martian atmosphere can be restored. I think it can be done, and I hope it becomes within our ability to do. I really do, because we may need a place to go. The way we're treating Earth, we may need a place to go. Outside the country. You're on the air.
-
-[01:09:24] Art Bell:  
-Hello.
+Well, yes, what yes, what was lost, thank you, can be found again or created again. I too think that eventually Martian atmosphere can be restored. I think it can be done, and I hope it becomes within our ability to do. I really do, because we may need a place to go. The way we're treating Earth, we may need a place to go. Outside the country. You're on the air. Hello.
 
 [01:09:25] Caller 14 (Mark):  
 Hello, Art.
@@ -2325,10 +2316,7 @@ All right. Well, if you're a spiritual warrior, I'm sure you'd dispatch them qui
 Actually, I think it was the angel. I can't take any credit for it at all.
 
 [01:52:57] Art Bell:  
-Well, an angel wouldn't be there to curse you, unless we really, really misunderstand angels. But according to everything I've ever seen, they're supposed to be kind, soft, loving, what have you? First-time caller line. You are on the air.
-
-[01:53:21] Art Bell:  
-Hello.
+Well, an angel wouldn't be there to curse you, unless we really, really misunderstand angels. But according to everything I've ever seen, they're supposed to be kind, soft, loving, what have you? First-time caller line. You are on the air. Hello.
 
 [01:53:22] Caller 26 (Sunny):  
 Hello, Art. Can you hear me?

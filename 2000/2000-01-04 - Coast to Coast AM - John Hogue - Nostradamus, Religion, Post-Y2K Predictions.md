@@ -358,7 +358,13 @@ I'm in Redding, California, and I listen to KQMS.
 Close to the infamous Redding River.
 
 [00:32:02] Caller 3:  
-Yeah. Mm-hmm. Anyway, I called because I listen to your program. I've been listening to it since 1994, and I noticed that a lot of times people come on and they say things, and you have guests that say things that are absolutely indefensible and are completely untrue. And people, no one ever challenges these things. For example, you have people on that say, in regards to reincarnation, that the early church taught reincarnation.
+Yeah.
+
+[00:32:03] Art Bell:  
+Mm-hmm.
+
+[00:32:04] Caller 3:  
+Anyway, I called because I listen to your program. I've been listening to it since 1994, and I noticed that a lot of times people come on and they say things, and you have guests that say things that are absolutely indefensible and are completely untrue. And people, no one ever challenges these things. For example, you have people on that say, in regards to reincarnation, that the early church taught reincarnation.
 
 [00:32:35] Art Bell:  
 Yes.
@@ -619,10 +625,10 @@ Yes.
 Wow!
 
 [00:59:52] John Hogue:  
-It is in the context of what Whitley and I were talking about. We were looking at how a lot of things in the new millennium are going to be reexamined. Not only what we're going to talk later about with terrorism, but even the whole issue of I think what's going to be the most burning issue in prophecy for the next year, and that is, okay, we've reached the millennium. According to over 30 religions, mainstream and fringe, we're expecting 30 messiahs to come from eastern sources.
+It is in the context of what Whitley and I were talking about. We were looking at how a lot of things in the new millennium are going to be reexamined. Not only what we're going to talk later about with terrorism, but even the whole issue of I think what's going to be the most burning issue in prophecy for the next year, and that is, okay, we've reached the millennium. According to over 30 religions, mainstream and fringe, we're expecting 30 messiahs to come from Eastern and Western sources.
 
-[01:00:25] Art Bell:  
-Huh?
+[01:00:23] Art Bell:  
+Thirty messiahs. Huh?
 
 [01:00:25] John Hogue:  
 And the thing that's usually happened there is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for a certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. The vast majority of people miss it. Just look back 2,000 years ago.
@@ -1429,7 +1435,13 @@ Well, they do. This we can agree on. But I'm saying that you're just the dogma j
 No, I wasn't.
 
 [02:14:44] John Hogue:  
-And you know it can very well be that let's say yes, that's all true. What happened? But I have seen with the frailties of human beings that let's I've seen living mystics in this time die and have their teachings immediately get altered and changed and politicized. Which was being stated that Buddha, when he died, that all his disciples split into 32 sects. There were 31 versions of the Koran around when Muhammad died. Which one was the right one, and which one did they burn?
+And you know it can very well be that let's say yes, that's all true. What happened? But I have seen with the frailties of human beings that let's I've seen living mystics in this time die and have their teachings immediately get altered and changed and politicized.
+
+[02:15:03] Art Bell:  
+Which would bring us to Nostradamus, but-
+
+[02:15:03] John Hogue:  
+It is even stated that Buddha, when he died, that all his disciples split into 32 sects. There were 31 versions of the Koran around when Muhammad died. Which one was the right one, and which one did they burn?
 
 [02:15:18] Art Bell:  
 Caller, I've got a quick question for you.

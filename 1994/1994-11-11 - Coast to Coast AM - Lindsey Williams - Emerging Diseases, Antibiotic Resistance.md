@@ -95,10 +95,10 @@ You familiar with Dr. Duesberg?
 No, I am not.
 
 [00:10:16] Art Bell:  
-No. All right. He is a University of Berkeley researcher, and he has a theory about AIDS that basically says the HIV virus does not cause-
+No. All right. He is a University of Berkeley researcher, and he has a theory about AIDS that basically says the HIV virus does not cause it.
 
 [00:10:29] Lindsey Williams:  
-I have heard that.
+Yes, I have heard that.
 
 [00:10:32] Art Bell:  
 Do you hold with that theory, or do you think it is HIV, positive agent?
@@ -467,7 +467,13 @@ Ah, very good. In fact, on 48 Hours, when they did the one-hour documentary, one
 When I heard that, yes, so it's coming, and the more we continue down our present path, the more likely it becomes.
 
 [00:41:22] Lindsey Williams:  
-Well, we heard nothing about this three, four years ago. Uh huh. Time magazine, all of the major magazines, the medical periodicals. Now, 48 Hours, 20/20, in one year.
+Well, we heard nothing about this three, four years ago.
+
+[00:41:26] Art Bell:  
+Uh huh.
+
+[00:41:27] Lindsey Williams:  
+Time magazine, all of the major magazines, the medical periodicals. Now, 48 Hours, 20/20, in one year.
 
 [00:41:36] Art Bell:  
 In one year, yes, it's as though they are preparing us for it. Should we be prepared for it? And, well, better, better question. How do you prepare for it? I guess your answer is strengthen your immune system.
@@ -494,10 +500,10 @@ Good morning, welcome back to the best talk radio in the nighttime. Live through
 
 All right, back now to Lindsey Williams. Lindsey, here's a fax from Honolulu, Hawaii, and it asks the following:
 
-"In 1986, BSE, a slow-moving virus that causes a brain disease like scrapie in sheep, was found in British cattle. There may be a lag time of four to five years in cattle between infection and symptoms. An article in Nature, 15 March 1990, claimed that laboratory mice contracted BSE after eating infected cattle tissue. Have Britons eaten this infected meat or dairy product? BSE may not be destroyed by cooking. Scrapie can survive a temperature of 360 degrees centigrade. It would be no surprise to discover that BSE could as well. If Britons have consumed BSE through infected cattle, what is their probable prognosis? And can this happen again with another disease? As far as I know, there is no known treatment for BSE. BSE is 100% fatal." I-
+"In 1986, BSE, a slow-moving virus that causes a brain disease like scrapie in sheep, was found in British cattle. There may be a lag time of four to five years in cattle between infection and symptoms. An article in Nature, 15 March 1990, claimed that laboratory mice contracted BSE after eating infected cattle tissue. Have Britons eaten this infected meat or dairy product? BSE may not be destroyed by cooking. Scrapie can survive a temperature of 360 degrees centigrade. It would be no surprise to discover that BSE could as well. If Britons have consumed BSE through infected cattle, what is their probable prognosis? And can this happen again with another disease? As far as I know, there is no known treatment for BSE. BSE is 100% fatal."
 
 [00:44:57] Lindsey Williams:  
-Would say that this is very similar to Ebola, and they say that there is no known drug that will touch it.
+I would say that this is very similar to Ebola, and they say that there is no known drug that will touch it.
 
 [00:45:05] Art Bell:  
 That's right.
@@ -615,7 +621,7 @@ Oh, I know. Oh, I know.
 Why? Because I have a license, and if they have anything they can pull, then they come after you.
 
 [00:57:41] Art Bell:  
-You're absolutely correct. You mentioned aggressive treatments. Well, wisdom treatment for cancer is chemotherapy or radiation or a combination of the two, and this extends to a lot of other diseases. In other words, the cure- it's many times a race to see which kills you first: the disease or the cure. And they are kind of big, blunt instruments where you go and you kill cellular material, quite a bit of it, and I guess you try and kill the cancer before the cancer kills you. Is that about right?
+You're absolutely correct. You mentioned aggressive treatments. Well, the traditional conventional wisdom treatment for cancer is chemotherapy or radiation or a combination of the two, and this extends to a lot of other diseases. In other words, the cure- it's many times a race to see which kills you first: the disease or the cure. And they are kind of big, blunt instruments where you go and you kill cellular material, quite a bit of it, and I guess you try and kill the cancer before the cancer kills you. Is that about right?
 
 [00:58:14] Lindsey Williams:  
 Well, either burn you up with radiation, I'll pickle you with chemotherapy, I'll cut you apart, and in the meantime, they make as a member of our distant family recently had leukemia, and by the time they got through with all the bone transplants and everything else, they died, and it's been over $200,000. And the doctor really gave them no hope when they started. So where are we? We go right back to what do we do about it?
@@ -1049,7 +1055,13 @@ And I would urge before you listen to your dentist, but at the same time, explor
 Well, I don't think most dentists are using mercury now, are they? It's mostly an amalgam of some sort.
 
 [01:31:41] Lindsey Williams:  
-Quite to the contrary, they are. Doctors still use mercury. In fact, the doctor who is a Mexican doctor who wrote the chapter in my book on mercury fillings was asked to speak to the dental association in San Diego, California.
+Quite to the contrary.
+
+[01:31:43] Art Bell:  
+They are using-
+
+[01:31:43] Lindsey Williams:  
+Most doctors still use mercury. In fact, the doctor who is a Mexican doctor who wrote the chapter in my book on mercury fillings was asked to speak to the dental association in San Diego, California.
 
 So he came across the border from Tijuana, and after he finished, he said, "Why don't you American doctors?" Now, this is his word privately to me. He said, "Why don't you American doctors tell the American people the truth? Why do you have to ask a person from Tijuana to come over and speak to your dental association?" And the response was, "If the American people-" Now this is his personal words to me, almost verbatim, if I can remember it correctly. He said, "If the American people knew the truth about how deadly mercury is, the American Dental Association would have so many suits on their hands that they could never handle them."
 

@@ -615,7 +615,13 @@ I'd love to do that, Art, because the story of Mars is just the most mysterious 
 One last real clincher question: You expressed that you feel there is great danger for Earth and that it is imminent. Do you have any sort of timeline?
 
 [01:20:08] Graham Hancock:  
-Yes, I do. Before the year 2030, it's the fragments of a giant comet. This is what the whole book that I've done on Mars is really focusing on: it's the fragments of a giant comet. The astronomy behind this is absolutely 100% sound. The top academics and what the you see a comet in itself is a relatively for a comet a full comet to hit the Earth is something that doesn't easily happen. But what people don't understand is that when these comets fragment and when you have a giant comet which is 400 kilometres across fragmenting, then these fragments spread out along the whole of the orbit of the original comet and they create a much bigger target for the Earth to collide with. And the evidence is that we have a 30 kilometre fragment of comet on an Earth crossing orbit which will hit us before the year 2030 unless we do something about it.
+Yes, I do. Before the year 2030, it's the fragments of a giant comet. This is what the whole book that I've done on Mars is really focusing on: it's the fragments of a giant comet. The astronomy behind this is absolutely 100% sound. The top academics and what the you see a comet in itself is a relatively for a comet a full comet to hit the Earth is something that doesn't easily happen. But what people don't understand is that when these comets fragment and when you have a giant comet which is 400 kilometres across
+
+[01:20:39] Art Bell:  
+My God.
+
+[01:20:39] Graham Hancock:  
+fragmenting, then these fragments spread out along the whole of the orbit of the original comet and they create a much bigger target for the Earth to collide with. And the evidence is that we have a 30 kilometre fragment of comet on an Earth crossing orbit which will hit us before the year 2030 unless we do something about it.
 
 [01:20:59] Art Bell:  
 Kind of like a sawed-off shotgun, Graham. We're out of time.

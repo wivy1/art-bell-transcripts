@@ -644,10 +644,10 @@ Snatch.
 Yeah.
 
 [00:47:01] John A. Nolan:  
-Those kinds of things. Now all of those things, and all of the variations in the various languages, of course, and so it's not just listening to people speaking in English, but people speaking in other languages.
+Those kinds of things. Now all of those things, and all of the variations in the various languages, of course, and so it's not just listening to people speaking in English, but people speaking in other languages. That's the reason that they have so many different linguists.
 
-[00:47:15] Art Bell:  
-Certainly includes English, John, and apparently at times includes us.
+[00:47:19] Art Bell:  
+But it certainly includes English, John, and apparently at times includes us.
 
 [00:47:28] John A. Nolan:  
 Now,
@@ -1114,10 +1114,10 @@ She may not. As a matter of fact, that's, that's why she's sleeping upstairs.
 These shows are archived.
 
 [01:08:49] John A. Nolan:  
-Yes, the deal is that if you know what it is that you need to protect, whether it's your secret patent application elements, whether it's your mistress, whether it's your bank account, whether it's the dope that you're selling to the guy down the street, whatever it is, and you know that that's got certain nuggets to it, then you just don't place those nuggets out there where people can find them. You don't put them in the newspaper, you don't talk about them over the phone, and etc. The second part of it is knowing who can get that from you, who has an interest in getting that from you. Okay, may I
+Yes, the deal is that if you know what it is that you need to protect, whether it's your secret patent application elements, whether it's your mistress, whether it's your bank account, whether it's the dope that you're selling to the guy down the street, whatever it is, and you know that that's got certain nuggets to it, then you just don't place those nuggets out there where people can find them. You don't put them in the newspaper, you don't talk about them over the phone, and etc. The second part of it is knowing who can get that from you, who has an interest in getting that from you.
 
-[01:09:28] Art Bell:  
-Ask you a question?
+[01:09:27] Art Bell:  
+Well, okay, may I ask you a question?
 
 [01:09:29] John A. Nolan:  
 Sure.
@@ -1564,10 +1564,10 @@ Omelet maker,
 Omelet maker, and so you have to make those kinds of choices at certain points, right? Well, at the same, and this is the interesting paradox of the intelligence community is while you get people who will be willing to do those things that are necessary to be done,
 
 [01:31:12] Art Bell:  
-You at
+Yes.
 
-[01:31:12] John A. Nolan:  
-This and sometimes you're asking, many times you're asking them to break international laws because as you are well aware, espionage is one of the few international crimes.
+[01:31:13] John A. Nolan:  
+You at this- and sometimes you're asking, many times you're asking them to break international laws because as you are well aware, espionage is one of the few international crimes.
 
 [01:31:23] Art Bell:  
 Right.
