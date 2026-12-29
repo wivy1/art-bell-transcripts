@@ -17,7 +17,13 @@ Don't you get the feeling Mother Earth is getting ready to get our attention? Th
 Now NBC, lo and behold, finally, Tom Brokaw and company. So maybe now the rest of the country are going to believe it. They did an extended segment on Monday night on the changing weather. Their opening comments were: Everywhere you look, violent weather. Denver slammed with violent weather, hail, inch and a half, whatever it was. Germany flooding, the worst flooding in 600 years in Germany. Hurricanes that literally develop off the coast of Texas or anywhere else overnight. There's a typhoon now churning its way through the Pacific with 200 mile an hour gusts, class five. In the last century, according to NBC, the temperature, ocean temperature is up 1.8 degrees. Sea levels are up one full foot. Global warming? I don't know. I don't know. They're doing some undersea coring right now, and that means they punch something down below the seabed and they pull up a core, and from that, geologists try to discern what the weather has been like in the last 10 million years. They don't know, and I don't know whether what we are now headed toward is a cyclical change or a human-driven change. But we better find out because the only thing that's for sure true is that the weather is changing and rapidly. Don't ask me how I knew before it began. I just knew it was coming. We've had a very. I live in the desert, so I can only you know judge where I am. But it's already beginning to cool off now. As a matter of fact, it's getting downright cool at night. And if you know summer here in the desert came very late, and if it goes away very early, I'm going to be concerned. Migratory patterns for birds are changing. Migratory patterns for tropical fish are moving into the North Atlantic. The fish and crab kills are occurring by the millions. I'm telling you that what I wrote about in The Quickening, which I suggest you get and read, is upon us. I repeat, is upon us now. So I think I want to talk about that a little bit, and we are going to get Bigfoot in. I don't know when it feels appropriate. So I'm going to begin answering calls now, and you can talk about anything you want. It's up to you. Anything is a fair game. West of the Rockies. Good morning. You're on the air.
 
 [00:30:19] Caller 1:  
-Hello, Art. Yes, hello. Yeah, Art. You were talking a minute ago on the air about whether the weather has been changed manually or whether it's just a natural occurrence.
+Hello, Art?
+
+[00:30:20] Art Bell:  
+Yes, hello.
+
+[00:30:21] Caller 1:  
+Yeah, Art. You were talking a minute ago on the air about whether the weather has been changed manually or whether it's just a natural occurrence.
 
 [00:30:30] Art Bell:  
 Yes.
@@ -716,13 +722,19 @@ All right, stay there. Vince in Chicago, WLS Country. I'm Art Bell.
 Good morning, everybody. At midnight tonight, I am going to replay a very special segment by Linda Moulton Howe. In that segment, you're going to hear several witnesses, seven. Actually, there were a total seven. You will hear from some who saw a Bigfoot. We have the photograph in question. By itself, it doesn't mean much. With what you're going to hear, it means a great deal. That occurred on Dreamland Sunday, and I'm going to repeat it. I think after midnight. That's when I pretty well decided I'm going to do it. I could do it now, but I might as well wait about a half hour because I want to talk with more of you about this weather change. And I have one other thing that I want to mention here in a moment. First, though, it's back to Vincent in Chicago.
 
 [01:08:06] Caller 8 (Vince):  
-Yeah, Art. I'd like to speak about the March 13th lights in Phoenix.
+Yeah, Art. I'd like to speak about the March 13th lights in Phoenix incident.
 
 [01:08:10] Art Bell:  
 Yes, sir. Sure.
 
 [01:08:11] Caller 8 (Vince):  
-You know, a few things about that that really pique my interest is how the media just picked up on that. You know, like three months later, when Richard Hoagland was talking about the incident, wasn't that amazing? That was amazing. And you know, another thing, you know, Hale-Bopp. The Hale-Bopp comment was big in the news. Just as you know that was happening on March 13th in Phoenix, and I wonder if there's any relationship there. And like what Malachi Martin talks about, Father Malachi Martin, he talks about the Mount Graham Vatican's planetarium right over there in Phoenix. Somehow, I think maybe some of that stuff is all related.
+You know, a few things about that that really pique my interest is how the media just picked up on that. You know, like three months later, when Richard Hoagland was talking about the incident.
+
+[01:08:23] Art Bell:  
+Wasn't that amazing?
+
+[01:08:24] Caller 8 (Vince):  
+That was amazing. And you know, another thing, you know, Hale-Bopp. The Hale-Bopp comet was big in the news. Just as you know that was happening on March 13th in Phoenix, and I wonder if there's any relationship there. And like what Malachi Martin talks about, Father Malachi Martin, he talks about the Mount Graham Vatican's planetarium right over there in Phoenix. Somehow, I think maybe some of that stuff is all related.
 
 [01:08:50] Art Bell:  
 Father Malachi Martin did not equivocate. He said the Vatican clearly did that because they are looking for something.
@@ -1463,10 +1475,16 @@ Absolutely correct. We live in a section. At least I operate in a section of wha
 There is another thing I would think you would be very concerned about this year, or I would be concerned for you, and that is hurricanes. I don't think it's going to be a good year for hurricanes in the Gulf.
 
 [01:46:38] Caller 15:  
-The people in New Orleans are quite scared, to be perfectly honest with you, and they don't really talk very much about it because New Orleans, being a crescent city, if you will, hinges between Lake Pontchartrain and, of course, Mississippi River. If there would ever be a storm that would verge, make its way into Lake Borgne, the Rigolets area, and enter into Lake Pontchartrain, not only would it probably cause a tidal surge that would probably just devastate the city. The number of lives, you know, it's just phenomenal. I couldn't even contemplate putting a figure on it. There's no evacuation route out of New Orleans except for Interstate 10. You know, I'm going
+The people in New Orleans are quite scared, to be perfectly honest with you, and they don't really talk very much about it because New Orleans, being a crescent city, if you will, hinges between Lake Pontchartrain and, of course, Mississippi River. If there would ever be a storm that would verge, make its way into Lake Borgne, the Rigolets area, and enter into Lake Pontchartrain, not only would it probably cause a tidal surge that would probably just devastate the city. The number of lives, you know, it's just phenomenal. I couldn't even contemplate putting a figure on it. There's no evacuation route out of New Orleans except for Interstate 10.
 
 [01:47:18] Art Bell:  
-Down to New Orleans right around the 14th or something of September, somewhere. Really, yeah, to the NAB convention, and it would be the first time I've ever visited New Orleans. I'm really looking forward to it, but that'll be right in the middle of the hurricane season.
+You know, I'm going down to New Orleans right around the 14th or something of September, somewhere in there.
+
+[01:47:24] Caller 15:  
+Really?
+
+[01:47:25] Art Bell:  
+Yeah, to the NAB convention, and it would be the first time I've ever visited New Orleans. I'm really looking forward to it, but that'll be right in the middle of the hurricane season.
 
 [01:47:32] Caller 15:  
 Yeah, absolutely, absolutely. Well, if you ever take a walk out on the river and you see these big white boats rolling around shoving grain barges, you'll know it's it might be one of us.
@@ -2393,16 +2411,22 @@ He seems like a pretty extreme gentleman.
 Well, I think you've got that right.
 
 [02:32:30] Caller 23:  
-Yes. Yeah, he's pretty extreme. He makes some pretty wild claims in his book.
+Yes.
+
+[02:32:32] Art Bell:  
+Yeah, he's pretty extreme.
+
+[02:32:33] Caller 23:  
+He makes some pretty wild claims in his book.
 
 [02:32:35] Art Bell:  
-He does that too.
+He does that too. Behold, beyond, Behold a Pale Horse or whatever it is.
 
-[02:32:37] Caller 23:  
-Behold, beyond, Behold a Pale Horse or whatever it is.
+[02:32:39] Caller 23:  
+Yes.
 
 [02:32:40] Art Bell:  
-Yes. Uh huh.
+Uh huh.
 
 [02:32:41] Caller 23:  
 We are also wondering about a pirate radio.
@@ -3386,7 +3410,13 @@ Okay, stay right there. We'll be right back.
 From Mike in El Cajon, California, "Art, I've got some bad news and good news. The bad news is aliens have invaded Earth. The good news is they eat politicians." Well, I want to get my interview first, and then they can have their way with them. As far as I'm concerned.
 
 [03:15:19] Art Bell:  
-All right, sir, you're back on the air again. Hello there. Yes. Hello. Yes, you're back on the air.
+All right, sir, you're back on the air again. Hello there.
+
+[03:15:24] Caller 29:  
+Yeah. Hello?
+
+[03:15:25] Art Bell:  
+Yes, you're back on the air.
 
 [03:15:27] Caller 29:  
 Okay, I'm back on the air. Okay, thank you.

@@ -992,19 +992,19 @@ Well, they won't be here in a couple hundred years, right?
 No,
 
 [01:10:40] Art Bell:  
-They'll be far gone. Well,
+They'll be far gone.
 
 [01:10:41] Caller 12:  
-What if?
+Well, what if-
 
 [01:10:42] Art Bell:  
-So, what if I'm
+So, so, in other words-
 
 [01:10:43] Caller 12:  
-An immortal,
+What if I'm an immortal, though?
 
 [01:10:44] Art Bell:  
-Though? Another. Well, are you?
+Another- Well, are you?
 
 [01:10:46] Caller 12:  
 No.
@@ -2910,13 +2910,19 @@ Well, what do you have?
 Well, I've got. I don't know if you've seen it. There's a couple videos out that were made by Linda Thompson, on Waco.
 
 [03:04:52] Art Bell:  
-You mean the same Linda Thompson that called for people to go marching on Washington and? Yeah, you know what's funny. And wait a minute. And have, have people's trials and hang congressmen from the street if they don't meet her demands?
+You mean the same Linda Thompson that called for people to go marching on Washington and have, have-
+
+[03:04:57] Caller 32:  
+Yeah, you know what's funny too is-
+
+[03:04:58] Art Bell:  
+And have, and wait a minute. And have, have people's trials and hang congressmen from the street if they don't meet her demands?
 
 [03:05:05] Caller 32:  
-That sure sounds like a great idea.
+That sure sounds like a great idea. No, I'm kidding. I'm kidding.
 
 [03:05:09] Art Bell:  
-No, I'm kidding. I'm kidding. Well, no, no, no, sir. Stop. Linda Thompson was on my program back when she was doing her initial work on Waco. It had value. Linda Thompson blew herself out of the water.
+Well, no, no, no, sir. Stop. Linda Thompson was on my program back when she was doing her initial work on Waco. It had value. Linda Thompson blew herself out of the water.
 
 [03:05:21] Caller 32:  
 But not not, not the pictures. I mean, I'm talking about the pictures.

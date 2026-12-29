@@ -910,10 +910,10 @@ No, I have what we term a naturalistic philosophy, and quite simply, what that m
 All right. Well, um, don't call me Noah, but there would have to be more than just one if they are to continue. There would have to be quite a few, right?
 
 [00:44:04] James McMullen:  
-Well, what I found really extremely exciting was that I found my first cat. It took me about eight months. I did find tracks, and then I had a beautiful and wonderful sighting of the cat downrange in the Big Cypress Swampland, and out of that I realized, well, if there's this one healthy cat out there, there must be more. Over the years, tracking not only in the Everglades but other key areas in the state of Florida, I have found, verified with physical evidence, 64.
+Well, what I found really extremely exciting was that I found my first cat. It took me about eight months. I did find tracks, and then I had a beautiful and wonderful sighting of the cat downrange in the Big Cypress Swampland, and out of that I realized, well, if there's this one healthy cat out there, there must be more. Over the years, tracking not only in the Everglades but other key areas in the state of Florida, I have found, verified with physical evidence, 64 cats.
 
 [00:44:37] Art Bell:  
-Oh.
+Oh my!
 
 [00:44:38] James McMullen:  
 Male and female.

@@ -899,13 +899,19 @@ Listen now, William Bennett was opposed to the very reasonable stipulations of C
 I'm aware of that.
 
 [01:39:21] Caller 7 (Rittmeister Gerhardt):  
-Now, anybody who is opposed to One Eighty Seven is not only not a conservative, but doesn't even deserve to call themselves a Republican. Well, again,
+Now, anybody who is opposed to One Eighty Seven is not only not a conservative, but doesn't even deserve to call themselves a Republican. And -
 
 [01:39:32] Art Bell:  
-Though, this is measured by Rittmeister Gerhard.
+Well, again, though, this is measured by Rittmeister Gerhardt.
 
 [01:39:35] Caller 7 (Rittmeister Gerhardt):  
-That's right. Okay, and they are in fact probably stealth Democrats, stealth who who are probably closer to Bob Dole and Bill Clinton than they are to a real conservative. But you know what the hell does Charlie know anyway?
+That's right.
+
+[01:39:36] Art Bell:  
+Okay.
+
+[01:39:36] Caller 7 (Rittmeister Gerhardt):  
+And they are in fact probably stealth Democrats, stealth who who are probably closer to Bob Dole and Bill Clinton than they are to a real conservative. But you know what the hell does Charlie know anyway?
 
 [01:39:51] Art Bell:  
 Who is, in Rittmeister's opinion, a real conservative?

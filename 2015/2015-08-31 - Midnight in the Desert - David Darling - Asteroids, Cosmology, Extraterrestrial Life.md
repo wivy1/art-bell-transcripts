@@ -1310,10 +1310,10 @@ What do you think about something like that?
 Well, I think it's an interesting idea. It's it would make a great story. Nothing wrong with it in principle. I mean, humans started to evolve millions of years ago. There was certainly time for us to have several civilization peaks in the past, and to have evolved space travel. There was actually time for it. The question is, where's the evidence that it actually happened? So, nothing wrong with the idea in principle. It's just, you know, tell me why I should believe in it. But if we do find life, you know, relics of advanced life in the solar system, whether they are our ancestors or not, who knows? I don't see the evidence that there was that actually happening. That would be my point.
 
 [02:12:39] Art Bell:  
-Okay. Let's see. Short on time to be sure, but you're on the air with Dr. Darling.
+Okay. Let's see. Short on time to be sure, but you're on the air with Dr. Darling. Hello.
 
 [02:12:46] Caller 16 (Colin):  
-Hello. Hello.
+Hello.
 
 [02:12:47] Art Bell:  
 Yes, hi.

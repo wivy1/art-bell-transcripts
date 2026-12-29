@@ -14,7 +14,13 @@ Thanks a lot, Art. I feel like my entire career has been a warm-up for appearing
 Oh no, no, no. I'm sure that What's it like, by the way, to give birth to a television series like that? I bet there's a lot of nail biting and wondering. And what was it like?
 
 [00:04:39] Bryce Zabel:  
-Well, you-I mean, you know-it is. Any TV series is hard to get on the air these days. It's incredibly difficult. There's a lot of hoops to jump through. And with the material that we've got here, you can imagine there were a lot of extra added attractions to you know conspiring to keep us from getting on the air. Oh yes. And so it's been quite an interesting run. I'm sure we'll end up talking a little bit about that tonight.
+Well, you-I mean, you know-it is. Any TV series is hard to get on the air these days. It's incredibly difficult. There's a lot of hoops to jump through. And with the material that we've got here, you can imagine there were a lot of extra added attractions to you know conspiring to keep us from getting on the air.
+
+[00:04:58] Art Bell:  
+Oh yes.
+
+[00:04:58] Bryce Zabel:  
+And, and, and so it's been quite an interesting run. I'm sure we'll end up talking a little bit about that tonight.
 
 [00:05:05] Art Bell:  
 Okay. Who who who? And well, I don't give me names, but I mean, what kind of static did you take?
@@ -905,7 +911,13 @@ I think we can. I think that's our goal, and we certainly intend to do that. You
 That's true. First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [01:04:59] Caller 6 (Jim):  
-Yes. Hello. Hi. Jim calling from I'm in Redding, California. KQMS.
+Yes. Hello.
+
+[01:05:00] Bryce Zabel:  
+Hi.
+
+[01:05:00] Caller 6 (Jim):  
+This is Jim calling from, I'm in Redding, California. KQMS.
 
 [01:05:05] Art Bell:  
 Yes, sir.
@@ -917,16 +929,16 @@ And a couple of questions, Bryce. You mentioned that you were a TV journalist. G
 Really?
 
 [01:05:21] Bryce Zabel:  
-That's quite true. I did the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time? I
+That's quite true. I did the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time?
 
 [01:05:33] Caller 6 (Jim):  
-I think you do. Yes.
+I, I think you do. Yes.
 
 [01:05:34] Bryce Zabel:  
-Is this Jim? Hey, Jim.
+Is this Jim? Hey!
 
 [01:05:36] Caller 6 (Jim):  
-I really live in Eugene.
+This is Jim. I really live in Eugene.
 
 [01:05:40] Bryce Zabel:  
 Jim was the original weatherman, and I sort of studied under him, and never actually got it as right as he got it.
@@ -2450,7 +2462,13 @@ No, they took her to a doctor or something, but they didn't know what it was.
 All right. Well, I appreciate the information. That's true. There was, I am told by several people, a similar case. Now, let me tell you something. When I got off the air yesterday morning, I went up to the `cnn.com` site, and they had photographs, which I'm sure glad I downloaded. And they had a handful of these crystals. They actually had a close-up of a hand, and these crystals in a hand. And they also had a close-up of the little girl's eye, and they showed one of the crystals actually coming out. And I downloaded both of those photographs, and they are remarkable. I saw no follow-up on the story today. None. East of the Rockies, you're on the air. Hello. Hello. Well, that's a cellular connection gone bad. I'm sorry to say. West of the Rockies, you're on the air.
 
 [02:19:00] Caller 25 (David):  
-Hi, Art. Yes. Hi, this is David. I'm in Riverside, California.
+Hi, Art?
+
+[02:19:01] Art Bell:  
+Yes.
+
+[02:19:02] Caller 25 (David):  
+Hi, this is David. I'm in Riverside, California.
 
 [02:19:05] Art Bell:  
 Yes, sir.
@@ -3683,7 +3701,13 @@ Hello.
 Yeah, I'm not an alien, but Art Bell.
 
 [02:59:20] Art Bell:  
-Well, if you're not an alien, then you're out of here. West of the Rockies, you're on the air. Yeah. Call the wildcard lines, area 702-727-1295.
+Well, if you're not an alien, then you're out of here. West of the Rockies, you're on the air.
+
+[02:59:25] Caller 45:  
+Yeah-
+
+[02:59:26] Art Bell:  
+Call the wildcard lines, area 702-727-1295.
 
 [02:59:31] Caller 45:  
 Ah.
@@ -3701,7 +3725,13 @@ Good morning to you. Where are you?
 Oh, I'm traveling through Texas in a big truck.
 
 [02:59:43] Art Bell:  
-Through Texas in a big truck. Okay. Yes, sir. Well, I wouldn't expect anything else to be traveling through Texas. Everything else is big.
+Through Texas in a big truck. Okay.
+
+[02:59:45] Caller 46 (Art):  
+Yes, sir.
+
+[02:59:46] Art Bell:  
+Well, I wouldn't expect anything else to be traveling through Texas. Everything else is big.
 
 [02:59:50] Caller 46 (Art):  
 Oh yeah. My name is Art. Also.
@@ -4406,7 +4436,13 @@ I mean, this breaks it down to child's play.
 Child's play?
 
 [03:21:12] Caller 54:  
-Yes. And I've showed this to not only Christian people, but the atheist people without Christian background.
+Yes. And I've showed this to not only Christian people, but the atheist people
+
+[03:21:20] Art Bell:  
+Really?
+
+[03:21:20] Caller 54:  
+without Christian background.
 
 [03:21:21] Art Bell:  
 Don't they object to that? I mean, regard it as preaching?

@@ -1262,13 +1262,19 @@ It's probably the sunspots, but anyway, I found out from a friend of mine what e
 All right. Well, I'm glad to hear it. I'm glad to hear that you're better. And it is interesting that so many people have either one experience or the other. They don't remember calling nine one one. They don't remember soliciting help, or the exact opposite, and they remember everything. They're out, or they're even clinically dead, and they remember hearing everything. Isn't that odd? I don't really want that experience. Thank you very much. Let's go to the wildcard line and Scott in California.
 
 [02:30:33] Caller 30 (Scott):  
-Hi. Hello, Art. Good afternoon.
+Hi. Hello, Art.
+
+[02:30:34] Art Bell:  
+Hi.
+
+[02:30:34] Caller 30 (Scott):  
+Good afternoon.
 
 [02:30:36] Art Bell:  
-Good afternoon. Hi.
+Good afternoon.
 
 [02:30:37] Caller 30 (Scott):  
-I guess it would be good afternoon there, huh?
+Hi. I guess it would be good afternoon there, huh?
 
 [02:30:39] Art Bell:  
 Yes.

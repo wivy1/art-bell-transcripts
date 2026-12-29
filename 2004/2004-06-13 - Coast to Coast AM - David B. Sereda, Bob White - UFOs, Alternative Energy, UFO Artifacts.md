@@ -83,7 +83,13 @@ Oh.
 And I said, "Yeah, you're right."
 
 [00:07:50] Art Bell:  
-So about the size of the sun. Yes. Okay.
+So about the size of the sun, in-
+
+[00:07:52] Bob White:  
+Yes.
+
+[00:07:52] Art Bell:  
+In- okay.
 
 [00:07:54] Bob White:  
 And I said, "I'll stay awake and watch this thing." Well, as we got closer, we rounded a curve in the highway, and the lights turned out to be on the left-hand side. And as we got closer, he got huge.
@@ -908,7 +914,19 @@ And they turned around, checked with the scientist, who said, "I never said anyt
 Well, my friend at the newspaper called him.
 
 [00:35:39] Art Bell:  
-Ah, and I see. Well, that would do the trick. Well, yeah. And so the newspaper fellow called Los Alamos, and yes, uh huh, yes, I get the picture.
+Ah, and I see. Well, that would do the trick.
+
+[00:35:42] Bob White:  
+Well, yeah.
+
+[00:35:42] Art Bell:  
+And so the newspaper fellow called Los Alamos, and-
+
+[00:35:45] Bob White:  
+Yes.
+
+[00:35:45] Art Bell:  
+Uh huh, yes, I get the picture.
 
 [00:35:47] Bob White:  
 Yeah, Michael O'Brien. He did. He worked at the News-Leader here. He did two or three write-ups on this.
@@ -1508,7 +1526,13 @@ I had always heard, David, that the moon rocks were unremarkable, that they were
 I've seen them at the Smithsonian Universe. Let's see, undistinguishable? No, they're a little different looking. They're kind of, you know, I mean, a rock is a rock is a rock, but there's something different about them. But moon dust is different than the rocks, I believe. I mean, they're not quite the same thing.
 
 [01:15:08] Art Bell:  
-There's quite a bit of moon dust, although not as much as they thought, as I recall. When they landed, they thought there was some chance they might actually sink in moon dust, and that didn't occur. But there was nevertheless dust there, and you're saying it has a very high concentration of helium-3 enough so that it would make it financially feasible if we were using that as fuel to bring it from the moon.
+There's quite a bit of moon dust, although not as much as they thought, as I recall. When they landed, they thought there was some chance they might actually sink in moon dust, and that didn't occur. But there was nevertheless dust there, and you're saying it has a very high concentration of helium-3-
+
+[01:15:23] David B. Sereda:  
+Very high. It's loaded.
+
+[01:15:24] Art Bell:  
+Enough so that it would make it financially feasible if we were using that as fuel to bring it from the moon?
 
 [01:15:31] David B. Sereda:  
 Yes, yeah, it would be very feasible. In fact, they actually did studies into that. Clinton Ashworth at PG&E was doing studies, and incidentally, when I brought Edison, John Bryson had a bunch of his junior physicists, and you should have seen these guys. I mean, this guy was name was Glenn Ducket, Doctor Glenn Ducket, and he was probably in his late twenties. And I bring him into a room with Murray Gell-Mann and Glenn Seaborg and Maglich, and he is his jaws dropping. I mean, these guys are his mentors, and he's supposed to come in and evaluate for Edison helium-3 fusion and how it works and is it feasible. And in the end, Edison said, and this was the final word from Bryson's office. We don't really need a new energy source right now. We've got all the electric power we can use, and we're not going to do anything. That was the final word from Edison, and it just it was just ridiculous. I mean, every single person said no, and to see Al Gore personally knew about the hearing and the date, and had no interest in showing up to even learn about it, was terrifying to me. And even Greenpeace, their head nuclear scientist Eric Fursch was not even interested in the conversation. Meanwhile, NASA, Earl Van Landingham, head of propulsion, power, and energy at NASA, and James Fletcher are like begging Congress, please give us the money. We only need ten, twenty million.
@@ -2123,7 +2147,7 @@ And our job is basically the craft was too big to move, so we are currently guar
 You claim you're guarding an extraterrestrial craft.
 
 [02:16:25] Caller 1 (John Doe):  
-Yes, I am. My CO won't let me. He allowed me to use our phone to call out
+Yes, I am. My CO won't let me. He allowed me to use our phone to call out, and here I am.
 
 [02:16:33] Art Bell:  
 To call a talk show and say, "Hey, we're guarding an extraterrestrial craft." Your CO approved that?

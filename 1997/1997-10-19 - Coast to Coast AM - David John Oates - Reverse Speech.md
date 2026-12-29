@@ -1387,7 +1387,13 @@ Well, they can't. They have no basis. They were essentially saying that I, the b
 I see.
 
 [00:49:43] David John Oates:  
-I told them that they were not the great person they thought they were. The woman claimed I insulted her and was rude and unsympathetic.
+I told them that they were not the great person they thought they were. The woman claimed I insulted her and was rude and-
+
+[00:49:51] Art Bell:  
+I see.
+
+[00:49:51] David John Oates:  
+and unsympathetic.
 
 [00:49:54] Art Bell:  
 When we come back, we're at the bottom of the hour. I would like to hear what the judge had to say about that one.

@@ -59,10 +59,10 @@ All right. Well, that listen, that's reaching a little bit. I'm sorry. I don't. 
 Oh, great! That's so great.
 
 [00:21:11] Art Bell:  
-Yes. All right.
+Yes.
 
 [00:21:12] Caller 2:  
-I have a short story and then a question for you, Art.
+All right. I have a short story and then a question for you, Art.
 
 [00:21:15] Art Bell:  
 All right.

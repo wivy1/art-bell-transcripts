@@ -90,10 +90,10 @@ That's kind of the answer. I know they can't travel too much, so they tend to do
 Well, that that sounds that sounds interesting to me. I'm still going to listen to them nonetheless, and thank you very much for making me more aware of so many topics. That it quite frankly it amazes some of my friends because I talk about something that I've heard on the show, and then like a couple of months go by, and they say, "Hey, you weren't kidding."
 
 [00:28:32] Art Bell:  
-Yes, I know. Thank you very, very much. That's the highest compliment. Not everything that you hear on Coast to Coast AM is true, or comes true, obviously. However, I think one reason for the show's phenomenal success over the years is that a whole lot of what you hear does come true. Things that are heard here, 3, 6, even 12 months later, come to pass, and so you get to hear them here first. And that's always been part of the beauty of the show, in that we deal with things and people that other shows wouldn't touch with a ten-foot pole. And sometimes that results in silliness or BS, and sometimes it results in magic, absolute magic. East of the Rockies, you're on the air.
+Yes, I know. Thank you very, very much. That's the highest compliment. Not everything that you hear on Coast to Coast AM is true, or comes true, obviously. However, I think one reason for the show's phenomenal success over the years is that a whole lot of what you hear does come true. Things that are heard here, 3, 6, even 12 months later, come to pass, and so you get to hear them here first. And that's always been part of the beauty of the show, in that we deal with things and people that other shows wouldn't touch with a ten-foot pole. And sometimes that results in silliness or BS, and sometimes it results in magic, absolute magic. East of the Rockies, you're on the air. Hi.
 
 [00:29:23] Caller 3 (Alessandra):  
-Hi. Hi, this is Alessandra listening in Chicago.
+Hi, this is Alessandra listening in Chicago.
 
 [00:29:27] Art Bell:  
 Well, all right.
@@ -195,10 +195,7 @@ That's work.
 That's work. You bet it's work. My God, the teeth are getting close, and you know when you wake up, you're in a sweat, and you go, "Oh my God! Thank God, it was a dream." Oh, okay. Thank you very much for the call.
 
 [00:33:49] Caller 3 (Alessandra):  
-Thank you.
-
-[00:33:50] Caller 3 (Alessandra):  
-It's been great talking to you.
+Thank you. It's been great talking to you.
 
 [00:33:50] Art Bell:  
 Take care. Yeah. Lately, I've been sleeping exceptionally well, which probably indicates that I have a fairly, you know, that life is pretty good right now, and I've been getting a lot of sleep, which I think also is good. I think the body, you know, does a lot of healing. It's best healing work when it's getting deep sleep. But what do I know? West of the Rockies, you're on the air. Hi.

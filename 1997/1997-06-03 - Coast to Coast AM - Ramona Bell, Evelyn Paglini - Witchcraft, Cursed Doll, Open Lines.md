@@ -3734,10 +3734,10 @@ Better do it again.
 That's Dr. Evelyn Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, California 91413.
 
 [03:20:16] Art Bell:  
-Got it. All right. If I can get it, they can get it. That's the way I figure. All right. East of the Rockies. You're on the air with Art Bell and Dr. Evelyn Paglini.
+Got it. All right. If I can get it, they can get it. That's the way I figure. All right. East of the Rockies. You're on the air with Art Bell and Dr. Evelyn Paglini. Hi.
 
-[03:20:24] Caller 34:  
-Hi. Hi, Art. How are you doing?
+[03:20:25] Caller 34:  
+Hi, Art. How are you doing?
 
 [03:20:26] Art Bell:  
 I'm all right, sir.
@@ -3770,10 +3770,10 @@ I understand. So call me tomorrow night.
 Okay.
 
 [03:20:58] Art Bell:  
-All right. Take care. See, you shouldn't do that. Don't call the blind like that. West of the Rockies, you're on the air with Dr. Evelyn Paglini and Art Bell.
+All right. Take care. See, you shouldn't do that. Don't call the blind like that. West of the Rockies, you're on the air with Dr. Evelyn Paglini and Art Bell. Hi.
 
-[03:21:04] Caller 35 (Aaron):  
-Hi. Hello. This is Aaron.
+[03:21:05] Caller 35 (Aaron):  
+Hello. This is Aaron.
 
 [03:21:06] Art Bell:  
 Aaron, turn your radio off, please.

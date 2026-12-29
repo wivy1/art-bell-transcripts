@@ -788,7 +788,19 @@ That could be compared to the reptilian brain core that a human has.
 Right.
 
 [01:01:21] Neil Slade:  
-If we look at our spine, it comes up and it goes right into the center of the brain. It's the innermost part. Correct. Okay. Then, around the hard seeds of an apple, we've got a pulpy type of core, which takes up, let's say, another 10% of the brain. You know, the seeds are very tiny, but the core is makes up maybe 10% of that bulk there.
+If we look at our spine, it comes up and it goes right into the center of the brain. It's the innermost part.
+
+[01:01:29] Art Bell:  
+Correct.
+
+[01:01:29] Neil Slade:  
+Okay?
+
+[01:01:30] Art Bell:  
+Yes.
+
+[01:01:30] Neil Slade:  
+Then, around the hard seeds of an apple, we've got a pulpy type of core, which takes up, let's say, another 10% of the brain. You know, the seeds are very tiny, but the core is makes up maybe 10% of that bulk there.
 
 [01:01:44] Art Bell:  
 All right.
@@ -1310,7 +1322,13 @@ Our brain, most of the electrochemical activity in the brain is sent backwards i
 We are now using more of our brain.
 
 [01:34:04] Neil Slade:  
-Yes. Okay. Okay. The reptile brain and mammal brain make up 10, 15% of the bulk of our brain, and the rest of our brain is this huge primate brain and frontal lobes. Okay.
+Yes.
+
+[01:34:04] Art Bell:  
+Okay.
+
+[01:34:05] Neil Slade:  
+Okay. The reptile brain and mammal brain make up 10, 15% of the bulk of our brain, and the rest of our brain is this huge primate brain and frontal lobes. Okay.
 
 [01:34:20] Art Bell:  
 They are the areas of intense interest for us this night, right? Particularly that outermost portion. All right, Neil, hold on. We'll be right back. We're going to break here at the bottom of the hour. Pretty interesting stuff, huh? Which way do you think your switch is this night? A lot to learn. Stick around. From the high desert, I'm Art Bell, and this is the program that sort of doesn't do the same thing every night. Have you noticed? It's called Coast to Coast AM. And if you'll stick around for a while, it'll be quite an adventure. Don't move.
@@ -1922,19 +1940,37 @@ You know our brains are amazing computers. We have something between 10 billion 
 Okay.
 
 [02:09:33] Neil Slade:  
-And the processing ability of the human brain is incredible. Now, probably what happens is, in the case of déjà vu, is you computed the probabilities of an event before coming to that event. You may have thought precognition.
+And the processing ability of the human brain is incredible. Now, probably what happens is, in the case of déjà vu, is you computed the probabilities of an event before coming to that event.
+
+[02:09:54] Art Bell:  
+Mm-hmm.
+
+[02:09:56] Neil Slade:  
+You may have thought-
 
 [02:09:58] Art Bell:  
-Precognition, right?
+Precognition?
+
+[02:09:58] Neil Slade:  
+Precognition. Right.
+
+[02:10:00] Art Bell:  
+Oh, right.
 
 [02:10:00] Neil Slade:  
-When you arrive,
+And when you arrive at-
 
 [02:10:02] Art Bell:  
-That makes sense.
+Oh, that makes sense.
 
 [02:10:03] Neil Slade:  
-And when you arrive at that event, you say, "Oh, I've already been here because you've already computed that scenario in your brain, and so it all feels very familiar."
+And when you arrive at that event, you say, "Oh, I've already been here."
+
+[02:10:07] Art Bell:  
+Okay.
+
+[02:10:07] Neil Slade:  
+Because you've already computed that scenario in your brain, and so it all feels very familiar.
 
 [02:10:14] Art Bell:  
 Excellent, Neil. Excellent. All right. Does that answer your question, caller?

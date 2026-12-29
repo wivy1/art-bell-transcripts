@@ -2203,8 +2203,17 @@ That would do it.
 [03:02:53] Ed Dames:  
 Appeared in my mind the concepts that were in my mind at the time I was remoting, was that there was an entity that was aware of my presence, and there was a reaction, an emotional reaction in me that was one of fear.
 
-[03:03:17] Art Bell:  
-I see. All right, thank you, sir. All right, thank you very much for the call. And wildcard line, you're on the air with Major Ed Dames. Hi.
+[03:03:17] Caller 1:  
+I see.
+
+[03:03:18] Art Bell:  
+All right.
+
+[03:03:18] Caller 1:  
+Thank you, sir.
+
+[03:03:19] Art Bell:  
+All right, thank you very much for the call. And wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [03:03:24] Caller 2:  
 Hi. Good morning. It's nice to hear you and Ed back on the radio again. It's really great.
@@ -2711,10 +2720,10 @@ So it'll be marketed elsewhere.
 Yes.
 
 [03:30:07] Art Bell:  
-Oh, okay. East of the Rockies, you're on the air with Major Ed Dames.
+Oh, okay. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
-[03:30:12] Caller 10 (Linda):  
-Hi. Hi. Good morning, Art and Ed. Ed, I had a question for you, please. I know that when you've remote viewed, you've seen a lot of people with, like, come or the Earth or people on the Earth coming down with different plagues and things. But I had a different kind of question about health. It seems like a lot of people are having like waves of dizziness and frontal headaches, and even like children, my children and other children that I know, have you seen this in remote viewing? And is this due, like, to different frequencies of the Earth and the way the Earth is revolving right now, and if you have seen something like this, have you also seen any different healing modalities that could help people that are going through that?
+[03:30:13] Caller 10 (Linda):  
+Hi. Good morning, Art and Ed. Ed, I had a question for you, please. I know that when you've remote viewed, you've seen a lot of people with, like, come or the Earth or people on the Earth coming down with different plagues and things. But I had a different kind of question about health. It seems like a lot of people are having like waves of dizziness and frontal headaches, and even like children, my children and other children that I know, have you seen this in remote viewing? And is this due, like, to different frequencies of the Earth and the way the Earth is revolving right now, and if you have seen something like this, have you also seen any different healing modalities that could help people that are going through that?
 
 [03:30:59] Ed Dames:  
 What is your name?

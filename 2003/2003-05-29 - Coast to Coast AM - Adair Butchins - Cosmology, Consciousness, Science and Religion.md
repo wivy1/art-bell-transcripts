@@ -41,7 +41,13 @@ All right, I thought this worthy of your consideration too. I thought it was ver
 East of the Rockies, you're on the air. Hello.
 
 [00:28:10] Caller 1:  
-Hi. Hi. I have well. First, I'd like to congratulate you that you're well enough to be doing the show. I and a lot of other people have been praying for you.
+Hi.
+
+[00:28:11] Art Bell:  
+Hi.
+
+[00:28:12] Caller 1:  
+I have- Well, first, I'd like to congratulate you that you're well enough to be doing the show. I and a lot of other people have been praying for you.
 
 [00:28:20] Art Bell:  
 As long as I can stand, I can do it. As long as I can be straight, I can do it.

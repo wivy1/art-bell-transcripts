@@ -798,10 +798,10 @@ It was absolutely.
 So the book is absolutely free, but the video is startling and right in the middle of what we're talking about right now. Be a great time, or maybe after whatever, for people to watch this video and get a sense of the impact that this sighting had on this man, along with Jimmy Carter. So, yeah, I had people begging me to repeat the website. So there you go.
 
 [02:07:30] Tobias McGriff:  
-And also, I'm sorry, Art, I didn't mean to interrupt you.
+And also, I'm sorry, Art, I didn't mean to interrupt you. Go ahead.
 
 [02:07:33] Art Bell:  
-Go ahead. That's right. No, you're not. Go.
+That's all right. No, you're not. Go.
 
 [02:07:35] Tobias McGriff:  
 I was just going to say the articles are there too, and I think anyone who's into reading about this kind of stuff, these articles, to my knowledge, aren't available anywhere else on the web. I mean, we had to hand dig these out of a small newspaper in Southwest Georgia. So that was written by this newspaper. So to my knowledge, if they're not out there in this quantity, certainly not combined together. So if someone's interested in reading about just how many sightings there were, they can see those articles at that website as well.
@@ -1621,7 +1621,7 @@ $100,000. All right, James. That's great. The trouble is the following. I said t
 Yeah, yeah. No, I hear what you're saying, Art. I really do. But there are, you know, even if it's zero zero zero zero, you know, percent- 1% chance of coming across this. There's so many military guys that I've talked to that maybe during their official duties at White Sands, New Mexico, or Vandenberg Air Force Base, where they were to document missile launches, where they've had anomalous objects enter frame, you know, disc shape objects, and these things have disappeared. And there are probably military guys out there listening, possibly tonight, that might know where those are, and it might be a bit of a risk for them to come forward. But if any of them out there listening would come forward, I can assure you, we can make it worth your while financially, so you wouldn't have to. So, like I said, I'm aware of all those things, and I know the likelihood is rare, but I know it's out there. We know it's out there, and we'd love to get our hands on something like that, and we'd love to compensate someone properly for taking the risk to come forward.
 
 [03:14:02] Art Bell:  
-Okay, fine. Last caller. Do you have anything else? I've held you on all this time.
+Okay, fine. Let's- Caller, do you have anything else? I've held you on all this time.
 
 [03:14:07] Caller 15 (Bob):  
 Oh, that's fine. No, I was just I just thought it'd be kind of cool. Hell, if I seen a crash, and you know, I'd bent my truck, and then give you a call.

@@ -464,7 +464,19 @@ Well, he concludes that NASA has... There's some other film that was taken at th
 So he concludes they fiddled with it.
 
 [00:38:26] Caller 6 (Gordon):  
-Well, he leaves me with the conclusion that there are two sets. There's the film, and then there are still pictures, and that the still pictures have been fiddled with, and the film apparently clearly shows this enormous saucer coming down towards the moon in a falling leaf pattern.
+Well, he leaves me with the conclusion that there are two sets. There's the film, and then there are still pictures, and that the still pictures have been fiddled with, and the film
+
+[00:38:43] Art Bell:  
+Uh-huh.
+
+[00:38:43] Caller 6 (Gordon):  
+Apparently clearly shows this enormous saucer
+
+[00:38:48] Art Bell:  
+Yes.
+
+[00:38:49] Caller 6 (Gordon):  
+Coming down towards the moon in a falling leaf pattern.
 
 [00:38:55] Art Bell:  
 Well, let's talk about that a little bit. Suppose there was a flying saucer that NASA got a photograph of during an Apollo mission. What do you think they would do with that photograph? Well, I can tell you, they'd fiddle with it. And why would they fiddle with it? Because, well, because of Brookings. Same old reason. The Brookings report made it absolutely crystal clear that if there was contact with others, the American people, the world's people, would not be told because they couldn't handle it. So, do I think they might fiddle with a photograph like that? Why, yes, I do. So that some scientists would be, or at least give that man the impression in the article that something had been fiddled with. Well, maybe. First-time caller line, you're on the air. Hello.

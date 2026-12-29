@@ -1666,10 +1666,10 @@ So terrorist action or possibly war. Who would you imagine we would have the war
 Well, you know that one caller you had that said a bunch of terrorist activities in the United States, like shooting. I believe that is a possibility. I think it's going to happen when we attack Iran or when Israel hits Iran. This is when it's all going to start unraveling.
 
 [01:46:45] Art Bell:  
-Certainly, is certainly is possible. All right, all right. Chaos in the U.S. and this in the first weeks of the new year, and possibly some sort of war, albeit the ongoing terrorist war. You know, I'm I do a lot of flying, and I've been to Guam, you know, a couple times the last few months, that kind of thing, and you know, now that we've had Fancy Pants Bomber, it's just it's getting so miserable to fly. It's hard to imagine what they can do next. I guess the full body scan is going to be what's next, but I don't know any more of this. And there's going to be a full cavity search or something before you can fly in a plane. Anybody remember the old days? It was so cool. Yeah, you went through one metal detector, you know, and that maybe was it. And flying was fun. Now that's what the terrorists have done. They've absolutely ruined. They've ruined flying. They've just ruined it. It's not fun anymore. And what's the new regulation that you can't get out of your seats last hour of the flight or something? And they're going to have the full body scans, and it's hard to imagine what else they can do. Stupid terrorists! Wildcard line, you're on the air.
+Certainly, is certainly is possible. All right, all right. Chaos in the U.S. and this in the first weeks of the new year, and possibly some sort of war, albeit the ongoing terrorist war. You know, I'm I do a lot of flying, and I've been to Guam, you know, a couple times the last few months, that kind of thing, and you know, now that we've had Fancy Pants Bomber, it's just it's getting so miserable to fly. It's hard to imagine what they can do next. I guess the full body scan is going to be what's next, but I don't know any more of this. And there's going to be a full cavity search or something before you can fly in a plane. Anybody remember the old days? It was so cool. Yeah, you went through one metal detector, you know, and that maybe was it. And flying was fun. Now that's what the terrorists have done. They've absolutely ruined. They've ruined flying. They've just ruined it. It's not fun anymore. And what's the new regulation that you can't get out of your seats last hour of the flight or something? And they're going to have the full body scans, and it's hard to imagine what else they can do. Stupid terrorists! Wildcard line, you're on the air. Hi.
 
-[01:48:15] Caller 35 (Orion):  
-Hi. Hi, this is Orion from Indiana.
+[01:48:17] Caller 35 (Orion):  
+Hi, this is Orion from Indiana.
 
 [01:48:19] Art Bell:  
 Yes.
@@ -2123,10 +2123,10 @@ All right. San Diego Chargers go all the way. Prediction number 42. May it be so
 Happy New Year, sir.
 
 [02:08:53] Art Bell:  
-All right. Very happy New Year to you as well. This is you know it's 31st here, evening of the 31st. It's what is it? About 22 minutes past five o'clock in the afternoon. We're going to have fireworks at midnight tonight. That's how it's done here. Everything is done at midnight, so the new year is just hours away here. Okay, let's see. Let's go to our east of the Rockies line. You are on the air.
+All right. Very happy New Year to you as well. This is you know it's 31st here, evening of the 31st. It's what is it? About 22 minutes past five o'clock in the afternoon. We're going to have fireworks at midnight tonight. That's how it's done here. Everything is done at midnight, so the new year is just hours away here. Okay, let's see. Let's go to our east of the Rockies line. You are on the air. Hello.
 
-[02:09:23] Caller 45 (Heather):  
-Hello. Hi. Hello.
+[02:09:24] Caller 45 (Heather):  
+Hi. Hello.
 
 [02:09:25] Art Bell:  
 Hi.
@@ -2306,10 +2306,10 @@ That's not too bad. A five earthquake is something you know you feel it and you 
 Well, that's true, but the thing is, well, I guess the biggest thing is that anything above a 3.5 around here, I would say, anything above 4.0, we're gonna feel. Anything below that, we don't really feel. You know, we really don't. In spite of popular belief, it takes a pretty good rumble here to alert it. We have hundreds of them a day, but anyway, yeah, that's pretty much it, Art.
 
 [02:18:14] Art Bell:  
-Okay, all right. Well, it's recorded, and I think the odds, you know, of a 5.0 or better are really good in the San Francisco area. We have very few earthquakes here. I suppose a big one is certainly possible, but in all the time I've been here, I can only say that I've felt two. I think, and they were very minor. It's sort of one of those things where you say, "Hey, didn't I get enough sleep?" Or something like that. And you know, you're swaying a little bit, but that's about it. You would think we'd have many more here, being as close as we are to the center of so many earthquakes, but no. Wildcard line, you're on the air.
+Okay, all right. Well, it's recorded, and I think the odds, you know, of a 5.0 or better are really good in the San Francisco area. We have very few earthquakes here. I suppose a big one is certainly possible, but in all the time I've been here, I can only say that I've felt two. I think, and they were very minor. It's sort of one of those things where you say, "Hey, didn't I get enough sleep?" Or something like that. And you know, you're swaying a little bit, but that's about it. You would think we'd have many more here, being as close as we are to the center of so many earthquakes, but no. Wildcard line, you're on the air. Hello.
 
-[02:18:50] Caller 49 (Pete):  
-Hello. Hi, Art.
+[02:18:51] Caller 49 (Pete):  
+Hi, Art.
 
 [02:18:52] Art Bell:  
 Yes, hi.
@@ -2318,7 +2318,13 @@ Yes, hi.
 How are you doing?
 
 [02:18:55] Art Bell:  
-Very well. Your first name, and you, and where are you?
+Very well. Your first name?
+
+[02:18:56] Caller 49 (Pete):  
+Happy New Year.
+
+[02:18:57] Art Bell:  
+And you, and where are you?
 
 [02:18:59] Caller 49 (Pete):  
 My name is Pete, and I'm from Denver, North Carolina.
@@ -2498,10 +2504,10 @@ That makes yeah, but that makes sense to me.
 Yeah, but the military-industrial complex knows what he's doing. They're going, oh my god, this is going to be the end of our cash cow.
 
 [02:25:15] Art Bell:  
-Ah, there's always a war if you need a war. There's always a war. All right, thank you very much. It's a decent enough. Obama gets Osama. Yeah, I you know that is a very likely outcome in 2010, and certainly he's gone after him, and them, in Afghanistan, and we should have done that a long time ago. We instead, of course, went to Iraq, and I won't really comment on that. But I mean, going to Afghanistan and neighbors, because you know we're doing that when they run away to adjacent countries, we always go after them. We may not publicize that, but it occurs. And that's the right thing to do. Why didn't we do it before? As far as I'm concerned, it's right thing to do. Go get them, for God's sakes! It's been too long. He shouldn't be taking any additional breaths. Wildcard line, you're on the air.
+Ah, there's always a war if you need a war. There's always a war. All right, thank you very much. It's a decent enough. Obama gets Osama. Yeah, I you know that is a very likely outcome in 2010, and certainly he's gone after him, and them, in Afghanistan, and we should have done that a long time ago. We instead, of course, went to Iraq, and I won't really comment on that. But I mean, going to Afghanistan and neighbors, because you know we're doing that when they run away to adjacent countries, we always go after them. We may not publicize that, but it occurs. And that's the right thing to do. Why didn't we do it before? As far as I'm concerned, it's right thing to do. Go get them, for God's sakes! It's been too long. He shouldn't be taking any additional breaths. Wildcard line, you're on the air. Hello.
 
-[02:26:04] Caller 53:  
-Hello. Hi, Art. Aloha from Hawaii.
+[02:26:06] Caller 53:  
+Hi, Art. Aloha from Hawaii.
 
 [02:26:09] Art Bell:  
 Oh, Hawaii again, eh?

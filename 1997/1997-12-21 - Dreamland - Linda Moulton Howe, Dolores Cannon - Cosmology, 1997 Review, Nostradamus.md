@@ -932,16 +932,28 @@ I think that it could be boiled down to when you say it, you begin to make it so
 Well, I think that's probably true of anything, because everything has to be preceded by thought. Everything that is ever created in the world must start first with thought, with the dream, to become a reality.
 
 [01:14:59] Art Bell:  
-There you are. Good answer. All right, here we go. First-time caller line. You are on the air with Dolores Cannon.
+There you are. Good answer. All right, here we go. First-time caller line. You are on the air with Dolores Cannon. Hi.
 
 [01:15:05] Caller 1:  
-Hi. Hello, Mr. Bell. Hello, Miss Cannon.
+Hello, Mr. Bell. Hello, Miss Cannon.
 
 [01:15:07] Art Bell:  
-Where? Where are you, sir?
+Where?
+
+[01:15:07] Dolores Cannon:  
+Hello.
+
+[01:15:07] Art Bell:  
+Where are you, sir?
 
 [01:15:08] Caller 1:  
-I'm calling from Las Vegas. All right. My question. I have read some of the works of Nostradamus, and he gave some specific ideas as to when extraterrestrials or alien people would make themselves known to us here on Earth. Yeah. And can you comment on some of those?
+I'm calling from Las Vegas.
+
+[01:15:10] Art Bell:  
+All right.
+
+[01:15:11] Caller 1:  
+My question. I have read some of the works of Nostradamus, and he gave some specific ideas as to when extraterrestrials or alien people would make themselves known to us here on Earth. Yeah. And can you comment on some of those?
 
 [01:15:25] Dolores Cannon:  
 Okay. Yeah. That's people always ask me that. Did he have any quatrains dealing with the UFOs or aliens? And yes, he did. I was surprised when I found this out. He called them the others are the watchers, and he said he called them the others because they were like us but other than us, and he called them the watchers because they've been watching mankind since the beginning of time, but by the time I got into the third volume that I was writing, there were specific quatrains that that he they would make contact after the time of troubles. We have to go through this first, because if we get past this, we'll be going into the thousand years of peace and what the time of what he called the great genius, the man who would have wonderful inventions to benefit mankind. And he said at that time we would be living in space on space cities, platforms, and we would be traveling in space. By that time we would have open contact with the aliens and be part of the galactic community, and it would be solidified by that time. But first we have to get through the time of troubles because actually they are afraid of us. We are so violent. That's why we're quarantined, actually, over here in this part of the universe.
@@ -1445,16 +1457,25 @@ There is a messiah complex, but then on the other hand, one of these days, one o
 Who's to say?
 
 [01:42:17] Art Bell:  
-Yeah, who's to say? Exactly. West of the Rockies. You're on the air with Dolores Cannon.
+Yeah, who's to say? Exactly. West of the Rockies. You're on the air with Dolores Cannon. Hello.
 
-[01:42:21] Caller 8 (Suleiman):  
-Hello. Hi, Art, this evening, and Dolores. Merry Christmas and blessings to both of you.
+[01:42:22] Caller 8 (Suleiman):  
+How you doing, Art, this evening, and Dolores? Merry Christmas and blessings to both of you.
 
 [01:42:27] Art Bell:  
 Thank you.
 
-[01:42:27] Caller 8 (Suleiman):  
-I would like to validate some of the things that Dolores is saying. My name is Suleiman. I'm calling from Richmond, California. Yes. I left Los Angeles six months prior to the last earthquake because I knew that it was going to occur. I come from a family that's very psychic. My mother's Portuguese, my father's a mixture, and it's interesting that tonight that you had Dolores on because I had my book open in regards to reading some of the quatrains from Nostradamus before your show started. Anyway, number one is that I was part of an organization called Communication East in Los Angeles that was started by Casey Kasem, who was Lebanese, and he gathered all these very powerful Jews and Arabs in the United States to help resolve the problems in the Middle East, and they invited me to join their organization. And during that time, I was given a very strong vision in regards to something similar to what Dolores basically spoke about the Antichrist. I saw this young brown-skinned Arab. He was about 14 or 15 when the vision first started, and I saw all these powerful people around him in a circle initiating the ceremony. The next scene, he was about 21 or 22, and it was a triangle and he fought off two different young challengers. He became the focal point of the Arab world, and in the fourth scene, or the third scene, I saw all the Arab world unite with this particular young man, and I saw a war started in the Middle East that carried into Europe.
+[01:42:27] Dolores Cannon:  
+Okay.
+
+[01:42:28] Caller 8 (Suleiman):  
+I would like to validate some of the things that Dolores is saying. My name is Suleiman. I'm calling from Richmond, California.
+
+[01:42:35] Art Bell:  
+Yes, sir.
+
+[01:42:35] Caller 8 (Suleiman):  
+I left Los Angeles six months prior to the last earthquake because I knew that it was going to occur. I come from a family that's very psychic. My mother's Portuguese, my father's a mixture, and it's interesting that tonight that you had Dolores on because I had my book open in regards to reading some of the quatrains from Nostradamus before your show started. Anyway, number one is that I was part of an organization called Communication East in Los Angeles that was started by Casey Kasem, who was Lebanese, and he gathered all these very powerful Jews and Arabs in the United States to help resolve the problems in the Middle East, and they invited me to join their organization. And during that time, I was given a very strong vision in regards to something similar to what Dolores basically spoke about the Antichrist. I saw this young brown-skinned Arab. He was about 14 or 15 when the vision first started, and I saw all these powerful people around him in a circle initiating the ceremony. The next scene, he was about 21 or 22, and it was a triangle and he fought off two different young challengers. He became the focal point of the Arab world, and in the fourth scene, or the third scene, I saw all the Arab world unite with this particular young man, and I saw a war started in the Middle East that carried into Europe.
 
 [01:43:56] Art Bell:  
 All right, well that sounds right about on the same page as Dolores.

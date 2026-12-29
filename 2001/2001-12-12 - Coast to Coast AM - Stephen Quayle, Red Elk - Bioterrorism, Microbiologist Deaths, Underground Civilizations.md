@@ -800,7 +800,13 @@ Lucifer takes great pleasure in that.
 We, Red Elk, we have souls, no question about it. We are consciousness, whatever it is that our soul is. It survives physical death, right?
 
 [01:01:34] Red Elk:  
-Oh, certainly. Oh, yes. Yeah. There is no death, not yet.
+Oh, certainly. Oh, yes. Yeah.
+
+[01:01:36] Art Bell:  
+Uh-huh.
+
+[01:01:36] Red Elk:  
+There is no death, not yet.
 
 [01:01:38] Art Bell:  
 Uh-huh. But there is a hell. There is a place where a soul of this sort, if it virtually sentenced itself to this place, would go.
@@ -2378,13 +2384,19 @@ When few dream it, my brother, they mostly become it, and in daylight or night, 
 All right, west of the Rockies, you're on the air with Red Elk. Where are you, please?
 
 [02:34:13] Caller 7 (Rick):  
-Hello, this is Rick. I'm in Apache Junction, Arizona.
+Hello, this is Rick. I'm in Apache Junction,
+
+[02:34:16] Art Bell:  
+Yes.
+
+[02:34:16] Caller 7 (Rick):  
+Arizona.
 
 [02:34:17] Art Bell:  
 Yes.
 
 [02:34:17] Caller 7 (Rick):  
-Yes. And I listen to you on KFYI.
+And I listen to you on KFYI.
 
 [02:34:20] Art Bell:  
 Yes, sir.

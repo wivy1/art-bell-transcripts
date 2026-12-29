@@ -1031,10 +1031,10 @@ That's wonderful. It was probably a case of a newspaper serializing something in
 Yes, that could be.
 
 [01:46:51] Phil Cousineau:  
-But the original story is available in the book. So, thank you for the call.
+But the original story is available in the book. So, thank you for the call. That's quite a coincidence.
 
-[01:46:55] Art Bell:  
-That's quite a coincidence. Yes. East of the Rockies, you're on air with
+[01:46:56] Art Bell:  
+Yes. East of the Rockies, you're on air with
 
 [01:46:59] Ross Mitchell (recording):  
 Call the Wild Card Lines, area 702-727-1295.

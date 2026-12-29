@@ -536,7 +536,13 @@ Steven Gibbs? You want to talk to Steven, huh?
 Since he is just
 
 [00:37:59] Art Bell:  
-You know what, I think he would be ideal for a chat club, and when I call Steven probably tomorrow, I will ask him about exactly that. How about that? Okay. Okay.
+You know what, I think he would be ideal for a chat club, and when I call Steven probably tomorrow, I will ask him about exactly that. How about that?
+
+[00:38:08] Caller 6 (Ron):  
+Okay.
+
+[00:38:09] Art Bell:  
+Okay?
 
 [00:38:09] Caller 6 (Ron):  
 I'll send you an email with my email address.
@@ -845,7 +851,7 @@ Well, the initial there's several degrees of protocol here, or several versions 
 Let me read you a fax that I just got. Right. Remote viewing or remote feuding. Hey Art, is it just me or do you detect a little bit of contention between the various remote viewing camps? I've been checking out the various websites and I'm seeing a lot of quote. I'm the only one who knows what he's talking about. End quote. Attitude. Maybe we could have a contest between the various camps and you could decide who really knows what's up. The question is, why are so many people feuding like crazy? People who were in your program.
 
 [01:03:21] Dale Graff:  
-That is very astute observation. I like. I like to send an email to that writer. He's right on target. It's a puzzling thing. I've often wondered about this over the years, and I've noticed this with different people that have even been in the laboratory situation, not just simply people that were on the remote viewing project in government. I think there's a lot of personal ego involved. I think it's like not inventiveness. We see that all over in ordinary research too, not just this area. Yeah, you get a certain personal commitment to a procedure, and it works for you know. And by damn, it's gonna it's got to work for everybody else.
+That is very astute observation. I like. I like to send an email to that writer. He's right on target. It's a puzzling thing. I've often wondered about this over the years, and I've noticed this with different people that have even been in the laboratory situation, not just simply people that were on the remote viewing project in government. I think there's a lot of personal ego involved. I think it's like not-invented-here-ness. We see that all over in ordinary research too, not just this area. Yeah, you get a certain personal commitment to a procedure, and it works for you know. And by damn, it's gonna it's got to work for everybody else.
 
 [01:04:04] Art Bell:  
 Is Ingo Swann the father of remote viewing?

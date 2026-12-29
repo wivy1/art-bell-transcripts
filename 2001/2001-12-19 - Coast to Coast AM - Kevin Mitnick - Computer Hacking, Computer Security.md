@@ -1676,10 +1676,10 @@ No, I'm on my cell phone.
 Cell phone, okay.
 
 [02:18:33] Caller 9 (Garf):  
-And well, so
+And well,
 
 [02:18:34] Kevin Mitnick:  
-What's your question, Garf?
+So what's your question, Garf?
 
 [02:18:38] Caller 9 (Garf):  
 Mainly just saying hi.

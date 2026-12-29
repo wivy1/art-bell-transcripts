@@ -2230,10 +2230,16 @@ So then we might be in trouble.
 Yeah. Well.
 
 [02:14:51] Art Bell:  
-All right. Wildcard line, you're on the air with Burt Kearns. Good morning. Hello.
+All right. Wildcard line, you're on the air with Burt Kearns. Good morning.
+
+[02:14:55] Caller 8 (Dolores):  
+Hello.
+
+[02:14:56] Art Bell:  
+Hello.
 
 [02:14:56] Caller 8 (Dolores):  
-Hello. Hi, I'm Dolores from KFAR, and-
+Hi, I'm Dolores from KFAR, and-
 
 [02:15:00] Art Bell:  
 That's way up in Fairbanks, Alaska.
@@ -2524,7 +2530,13 @@ And what happened is it rubbed off on the shows, and the shows themselves, you k
 All right, back to the calls. We've got a lot of calls for you. Wildcard line, you're on the air with Burt Kearns. Hi.
 
 [02:33:21] Caller 11:  
-Hello, Burt. Hi. Hi. That's a small world out there. You remember so-called Hard Copy, right?
+Hello, Burt.
+
+[02:33:22] Burt Kearns:  
+Hi.
+
+[02:33:23] Caller 11:  
+Hi. That's a small world out there. You remember so-called Hard Copy, right?
 
 [02:33:28] Burt Kearns:  
 Sure do.

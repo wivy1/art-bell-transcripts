@@ -1851,13 +1851,25 @@ Didn't get my last year's right, so we'll try something new this year. That was 
 Well, you'll be 98 this year.
 
 [02:04:09] Caller 46 (Jason):  
-Okay. Hopefully, a higher number will be better. First things first. You had a caller earlier who mentioned that wrestling death, and he said it was 1997. It was actually 1999 in April.
+Okay. Hopefully, a higher number will be better. First things first. You had a caller earlier who mentioned that wrestling death,
 
-[02:04:22] Art Bell:  
-Right.
+[02:04:17] Art Bell:  
+Yes.
+
+[02:04:17] Caller 46 (Jason):  
+and he said it was 1997. It was actually 1999 in April.
+
+[02:04:21] Art Bell:  
+Okay. All right.
 
 [02:04:22] Caller 46 (Jason):  
-So it was 8 years and not 10 years for him. So my prediction this year will be that a major restaurant chain won't be around at the start of '08.
+So it was 8 years and not 10 years for him.
+
+[02:04:25] Art Bell:  
+Mm-hmm.
+
+[02:04:26] Caller 46 (Jason):  
+So my prediction this year will be that a major restaurant chain won't be around at the start of '08.
 
 [02:04:35] Art Bell:  
 So, a major restaurant chain fails.
@@ -2091,7 +2103,13 @@ New Madrid Fault, Ohio Valley.
 Really?
 
 [02:14:08] Caller 50 (Neil):  
-July final week. It happened once before in 1980. I was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
+July final week. It happened once before in 1980.
+
+[02:14:16] Art Bell:  
+Mm-hmm.
+
+[02:14:16] Caller 50 (Neil):  
+I was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
 
 [02:14:31] Art Bell:  
 Well, are you talking now about an earthquake like the one that made them?

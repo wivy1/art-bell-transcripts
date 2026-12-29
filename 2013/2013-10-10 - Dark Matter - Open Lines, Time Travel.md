@@ -289,7 +289,13 @@ Wonderful to hear you again. I'm Anne Marie from New York City.
 All right.
 
 [00:26:03] Caller 6 (Anne Marie):  
-And my comment, you had mentioned something about time travel previously, and I think have you ever heard of quantum jumping?
+And my comment, you had mentioned something about time travel previously,
+
+[00:26:09] Art Bell:  
+Yes.
+
+[00:26:09] Caller 6 (Anne Marie):  
+and I think have you ever heard of quantum jumping?
 
 [00:26:14] Art Bell:  
 Oh yes, it's all over the web.
@@ -2095,7 +2101,19 @@ I didn't notice that I had lost any time or anything like that. It's just, it ju
 So there was no permanent shift. There was a temporary shift. You went bouncing back or something, right?
 
 [02:26:44] Caller 42:  
-No, like if it was supposed to say take me an hour to run the whole line, I think it took me an hour. Like I don't see that I lost or gained any time, but like I said, was it was it's the Toronto subway system, so I'm like going through the stops. Okay, Jane, Washington, Old Mill, or whatever, and then you know went through three stops that I wasn't looking at, and then say I'm back like three or four stops, and then like kind of went through the stops again.
+No, like if it was supposed to say take me an hour to run the whole line,
+
+[02:26:50] Art Bell:  
+Right.
+
+[02:26:50] Caller 42:  
+I think it took me an hour. Like I don't see that I lost or gained any time,
+
+[02:26:56] Art Bell:  
+Right.
+
+[02:26:56] Caller 42:  
+but like I said, was it was it's the Toronto subway system, so I'm like going through the stops. Okay, Jane, Washington, Old Mill, or whatever, and then you know went through three stops that I wasn't looking at, and then say I'm back like three or four stops, and then like kind of went through the stops again.
 
 [02:27:16] Art Bell:  
 Okay, I think I've got it, but you were still in the same time frame, so it was sort of a mind trick. This is Dark Matter, and you're on the air. Hi.

@@ -30,7 +30,13 @@ It is indeed. In a moment, we will randomly dip into the waiting gene pool and s
 You really think so? That it would be an example at all? Do you think anybody who is not-you know-I'm told, though I don't know-that that most homosexuals find out when they're very young, even though they may not realize it fully. They find out when they're very young. It's not like if marriage in that category was available, they would, you know, somebody who's heterosexual suddenly going to become homosexual. I just don't think that's going to happen, realistically. I mean, think about yourself. Please think about yourself here for a moment. Would you in any way be threatened by this, really? And if it was legal to marry somebody of the same sex, would you suddenly say, "Wow, look at that! I can marry a man and go out and, you know"? No, of course not. So I don't know. I don't know if that's a good argument. First-time caller line, you're on the air. Good morning. Now you would have been if I pushed the button. Now you're on the air. Hello.
 
 [00:24:44] Caller 1:  
-Good morning. Hi. What you're saying about the gay marriage is well. What happened in Sodom and Gomorrah? I mean, we're the house of David here. Don't you think that we should follow what God wants for us, or do you? I mean, do we want God's blessings or not?
+Good morning.
+
+[00:24:45] Art Bell:  
+Hi.
+
+[00:24:46] Caller 1:  
+What you're saying about the gay marriage is well. What happened in Sodom and Gomorrah? I mean, we're the house of David here. Don't you think that we should follow what God wants for us, or do you? I mean, do we want God's blessings or not?
 
 [00:24:57] Art Bell:  
 Don't you suppose we're going to get a rock pretty soon anyway?
@@ -231,7 +237,13 @@ You're very welcome. First-time caller line. You're on the air. Hello.
 Yes.
 
 [00:32:46] Art Bell:  
-Hello. Yes. Yes. Now, now, number one, turn off your radio.
+Hello.
+
+[00:32:47] Caller 6 (Kathy):  
+Yes.
+
+[00:32:47] Art Bell:  
+Yes. Now, now, number one, turn off your radio.
 
 [00:32:53] Caller 6 (Kathy):  
 Okay.
@@ -306,7 +318,19 @@ He had this experience. That's proving also that he was in such a state that he 
 Well, all right, that's why Edgar Mitchell is there in the first place, and that's why he established the institute that he did for people who have had this. But I must tell you, I know there's a bunch of people. I'm not one of them who think we didn't go to the moon. Their case is to some degree bolstered by, in my opinion, by what Edgar said on the show once, and that was that he had few memories of the emotions and what he felt and what he thought about when he was on the moon. I mean that sounded strange to me. Now that may have been part of what happened to Edgar and what he went through in this epiphany that she was just talking about. It may all be part of it. I don't know, but it kind of bolstered the cases, the case that people make, saying we didn't go to the moon. He should be able to remember all the details. Maybe not. Wildcard line, you're on the air. Hi.
 
 [00:36:15] Caller 7:  
-Oh my goodness, it's Art Bell. Yes. My husband was telling me about a show that you had years ago, where a gentleman was in a plane flying it. Oh yes. Area 51.
+Oh my goodness, it's Art Bell.
+
+[00:36:16] Art Bell:  
+Yes.
+
+[00:36:17] Caller 7:  
+My husband was telling me about a show that you had years ago, where a gentleman was in a plane flying it.
+
+[00:36:24] Art Bell:  
+Oh yes.
+
+[00:36:25] Caller 7:  
+Area 51?
 
 [00:36:26] Art Bell:  
 Yep.

@@ -843,10 +843,10 @@ Well, the first thing I would do, I think, one of the most dangerous things that
 Detroit though has a problem. They're a business and they have to provide what people want. And what people want right now are great big, you know, sort of civilian tanks.
 
 [01:24:40] Peter Ward:  
-They are, but I think
+They are, but I think that-
 
 [01:24:41] Art Bell:  
-That and that you know they're a business. They have to give people what they want, don't they?
+And that, you know, they're a business. They have to give people what they want, don't they?
 
 [01:24:46] Peter Ward:  
 That will change with $5-a-gallon gasoline, and once we start getting disruptions in climate, we are certainly going to find that transportation systems, fuel, everything is going to be in a whole new world. And if I were in charge, I would certainly start mobilizing for a lower oil economy than we have in the present day.

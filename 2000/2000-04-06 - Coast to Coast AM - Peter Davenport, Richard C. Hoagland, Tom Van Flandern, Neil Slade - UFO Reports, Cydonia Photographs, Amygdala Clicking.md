@@ -1441,13 +1441,13 @@ Yes.
 But I can't. I cannot say that in trying to concentrate and click my. Maybe you should explain to everybody the basic brain function so that we all know what we're talking about. Because some people are new and they're not going to even know what we're doing.
 
 [01:12:38] Neil Slade:  
-Every time I'm on your show, I get this down to shorter and quicker.
+Each time I'm on your show, I get this down to shorter and quicker.
 
 [01:12:40] Art Bell:  
-Good. Okay. Go ahead. We've got to do it. So go ahead. Okay.
+Good. Okay. Go ahead. We've got to do it. So go ahead.
 
 [01:12:43] Neil Slade:  
-Yeah. Your brain is three layers. The innermost layer, like the seeds of an apple, is called the reptile brain. It's really just the end of your spinal cord. It's where your spinal cord comes out of, and that computes basic survival, keeps your heart going, your breathing rate, your body temperature. Okay, that's called the reptile brain.
+Okay. Yeah. Your brain is three layers. The innermost layer, like the seeds of an apple, is called the reptile brain. It's really just the end of your spinal cord. It's where your spinal cord comes out of, and that computes basic survival, keeps your heart going, your breathing rate, your body temperature. Okay, that's called the reptile brain.
 
 [01:13:01] Art Bell:  
 All the basic stuff.
@@ -1786,13 +1786,25 @@ In sympathy with that string.
 Absolutely true.
 
 [01:38:42] Neil Slade:  
-Now you talked earlier about the chemical magnetite, which you felt was in the brain.
+Now you talked earlier about the chemical magnetite, which you
+
+[01:38:45] Art Bell:  
+Yes.
+
+[01:38:45] Neil Slade:  
+felt was in the brain.
 
 [01:38:46] Art Bell:  
 Yes.
 
 [01:38:46] Neil Slade:  
-Yes. Okay. There's. We also know that the brain is 80 or 90% water. Okay. Very high water content in the brain. Right. In the brain, we know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very, very low voltage.
+Okay. There's. We also know that the brain is 80 or 90% water. Okay. Very high water content in
+
+[01:38:56] Art Bell:  
+Right.
+
+[01:38:56] Neil Slade:  
+in the brain. We know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very, very low voltage.
 
 [01:39:44] Art Bell:  
 That's correct. It's like affecting a cloud.

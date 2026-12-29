@@ -1015,7 +1015,13 @@ As a matter of fact, it is interesting you would bring that up. I'm hearing stor
 Exactly.
 
 [01:41:05] Art Bell:  
-I'm hearing stories about a new disease that is jumping from horses to humans in Australia. All kinds of weird building information in these areas, and I guess that goes back to your theory of Earth and us human beings as leeches.
+I'm hearing stories about a new disease that is jumping from horses to humans
+
+[01:41:10] Dr. Rod Lewis:  
+Right.
+
+[01:41:10] Art Bell:  
+in Australia. All kinds of weird building information in these areas, and I guess that goes back to your theory of Earth and us human beings as leeches.
 
 [01:41:26] Dr. Rod Lewis:  
 Well, I said parasite.

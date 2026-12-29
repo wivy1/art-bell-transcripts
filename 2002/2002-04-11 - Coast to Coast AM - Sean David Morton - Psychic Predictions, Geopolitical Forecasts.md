@@ -416,10 +416,10 @@ Darn. I try and tell people I'm Art Bell all the time, you know, and sometimes t
 USA Radio Network News. I'm Jason Walker. A military coup in Venezuela. A National Guard general says that President Hugo Chavez' government has been overthrown. At least 13 people have died in violent street demonstrations. More than 100 others injured. 500,000 protesters taking to the streets Thursday. Reports indicate Chavez' inability to rein in that country's growing poverty, making him increasingly unpopular. White House denying reports that President Bush is frustrated with the slow pace of Israel's withdrawal from Palestinian areas. Judith Smelser has more.
 
 [00:44:54] Judith Smelser:  
-Last week, President Bush called on Israel to withdraw from Palestinian towns and refugee camps immediately, but White House spokesman Ari Fleischer has hinted that "immediate" might have been too strong a word. When
+Last week, President Bush called on Israel to withdraw from Palestinian towns and refugee camps immediately, but White House spokesman Ari Fleischer has hinted that "immediate" might have been too strong a word.
 
 [00:45:06] Ari Fleischer:  
-The president said what he said in the Rose Garden, he did not expect all three parties that night to salute and say yes. That's not how the Middle East works.
+When the president said what he said in the Rose Garden, he did not expect all three parties that night to salute and say yes. That's not how the Middle East works.
 
 [00:45:15] Judith Smelser:  
 Israel has withdrawn its troops from some towns, but it's also deployed new forces in other areas. Mr. Fleischer said the Palestinians and Arab nations in the region have also not heeded the president's request to denounce terrorism and cut off support for militant groups. Judith Smelser, Washington.

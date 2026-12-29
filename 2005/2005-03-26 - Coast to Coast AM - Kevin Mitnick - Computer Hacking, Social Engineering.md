@@ -20,7 +20,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 All right. In a moment, we'll do the rest of the Kane the Cat story and then dive into the phone lines. Stay right there. All right, let's continue with Kane the cat. Now again, Kane's family lived in the islands. You know why? Kane liked drawers. Remember all of this. Well, Kane went missing. The Fifes, who owned Kane, stayed or were you know part of the family stayed in the Iroquois Point home five more days. Five more days waiting out on the lanai every night for Kane to possibly return. The day before they moved into a hotel, Marianne and her 18-year-old daughter drove around the neighborhood looking for Kane. "She was crying, calling out his name," Marianne said. Marianne gave the neighbors and maintenance workers her number and said, "You know, call if you see Kane. Call." And the family left Hawaii on December 26 without Kane. Very sad. The Fifes settled in Crofton, Kentucky. That's a long ways away, and their household items arrived January 27. Just in case Kane had been packed with the furniture, Larry Fife sent his wife and daughter away from the house before the movers arrived. You know, expecting to find the worst, of course. When the movers unloaded the dresser, there was indeed a foul odor. Larry thought the worst was about to be realized. But when he opened the dresser, Kane was in one of the drawers, staring back at him, meowing. He called Marianne with the news. He said, "You're not going to believe this. The cat's alive." Marianne was driving around with her daughter. I told her she was jumping up and down. She was crying. I was crying. We were all hyperventilating. Kane had weighed 13.5 pounds in Hawaii. When he arrived in Crofton after 44 days inside the dresser, he weighed less than 3 pounds. But Kane's alive. And of course, got him water right away. Took him to an animal clinic, stayed overnight there, was released the following day. No liver or kidney damage. It's a miracle. Up to 11.5 pounds right now, and definitely charged one of his cat lives. So there you have that story of Cain. 44 days without food or water. 44 days without food or water. Boy, we wouldn't do that to an animal, would we? Mm mm. We wouldn't do that to a dog or a cat. We wouldn't starve them to death, would we? Mm mm. First-time caller line. You're on the air. Hello.
 
 [00:27:00] Caller 1 (Mike):  
-Hey, Art. Yes. Hey, this is Mike from Circus.
+Hey, Art.
+
+[00:27:01] Art Bell:  
+Yes.
+
+[00:27:02] Caller 1 (Mike):  
+Hey, this is Mike from Syracuse.
 
 [00:27:04] Art Bell:  
 Hello, Mike.

@@ -1036,10 +1036,10 @@ And it kind of folds back into its original line.
 Yes, but that's not entirely true, because what they were using was a time machine, which was operating on a single line reality only. Montauk was capable of encompassing all the alternate realities.
 
 [01:42:28] Art Bell:  
-Oh my. Wait, let's keep moving here. A lot of people want to talk to you, Al. Out of state, you're on the air with Al Bielek in Phoenix. Where are you calling from, please?
+Oh my. Wait, let's keep moving here. A lot of people want to talk to you, Al. Out of state, you're on the air with Al Bielek in Phoenix. Where are you calling from, please? Hello.
 
-[01:42:36] Caller 7:  
-Hello. Yes, I'm calling from Medford, Oregon.
+[01:42:37] Caller 7:  
+Yes, I'm calling from Medford, Oregon.
 
 [01:42:40] Art Bell:  
 Medford, Oregon. All right.

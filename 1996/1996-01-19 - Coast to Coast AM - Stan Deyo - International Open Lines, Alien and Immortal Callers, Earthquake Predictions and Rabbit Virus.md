@@ -3843,7 +3843,7 @@ Yep, that's true. You may I may be there, but see the ones whoever these beings 
 All right. Well, see now you've cast out, so you can come to the book signing in Portland because they don't really know whether you're going to be there or not.
 
 [03:05:39] Caller 32 (Gabriella):  
-So how can I signal you? I can't. I have to be very discreet. There's no way I can tell you who I was.
+So how can I signal you? I can't. I have to be very discreet. There's no way I can tell you who I was, except for my name.
 
 [03:05:45] Art Bell:  
 We need a secret sign.

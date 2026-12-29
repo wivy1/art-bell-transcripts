@@ -929,7 +929,7 @@ Yeah,
 [unclear: where that were you?]
 
 [01:31:00] John Lear:  
-Yes, it was.
+Yes, I was.
 
 [01:31:02] Art Bell:  
 Naval aviators. Have you ever landed on an aircraft carrier?

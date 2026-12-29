@@ -601,13 +601,19 @@ Midnight in the Desert is a wild trip across the day's divider. Get your ticket 
 Skype in America and Canada is MITD 51. MITD 51. Outside the U.S., yes, sir, it's a free call on Skype. MITD 55. TD 55. That'll ring us up. Let me qualify something. When I said real, maybe I shouldn't have said real because whatever it was, you know, I couldn't run over and grab it, nor would have I done that. But I don't know about real. It was something. It was of some substance. It was, you know, I want to say not of this earth, but I don't know that. It could be, it could have been a ghost, could have been a spirit, could have been a hex. I don't know. Well, let's see where to go. Let's try Stephen on Skype. Stephen, hello.
 
 [00:55:29] Caller 6 (Stephen):  
-Hi! Hi!
+Hi! Hi, Art!
 
 [00:55:30] Art Bell:  
-Hi! Good to have you.
+Hi! Hi! Good to have you.
 
 [00:55:32] Caller 6 (Stephen):  
-Really surprised I got on. I just wanted to ask. You were talking about Doctor Greer before, and I actually wanted to ask you a question.
+Really surprised I got on. I just wanted to ask. You were talking about Doctor Greer before.
+
+[00:55:37] Art Bell:  
+Yes.
+
+[00:55:37] Caller 6 (Stephen):  
+And I actually wanted to ask you a question.
 
 [00:55:39] Art Bell:  
 Did you hear what he said?

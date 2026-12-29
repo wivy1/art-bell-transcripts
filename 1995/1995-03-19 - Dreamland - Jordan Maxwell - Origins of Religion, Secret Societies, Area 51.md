@@ -1019,7 +1019,7 @@ It is interesting, though, bringing up about how the government lies to us, and 
 All right. West of the Rockies, you're on the air with Jordan Maxwell.
 
 [01:20:38] Caller 13:  
-Yes, sir. I'm surprised you didn't say anything about [unclear: our importation of a death brush on the Nazis] when they knew they were losing the war, and also the fact that the Pope could have stopped the death camps by excommunicating anybody that had anything to do with any of the extermination camps.
+Yes, sir. I'm surprised you didn't say anything about our importation of the upper echelon of the Nazis when they knew they were losing the war, and also the fact that the Pope could have stopped the death camps by excommunicating anybody that had anything to do with any of the extermination camps.
 
 [01:21:06] Art Bell:  
 All right, thank you. The Nazis?

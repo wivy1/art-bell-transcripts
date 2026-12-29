@@ -936,7 +936,13 @@ Sure.
 You can't consider that to be a trivial occurrence, considering what it would do to the ocean levels and the coastal areas now inhabited with billions of people.
 
 [01:24:59] Gregg Braden:  
-I believe that there are many different levels of looking at this. On a physical level, our technology is based on electromagnetics. Anything based on electromagnetics in an electromagnetic null zone obviously is not going to function during that time. Weather patterns that are driven or buffered by Earth's magnetics and solar winds-the very impulses that we're looking at right now-coming to Earth-we're buffered in large part by the magnetic fields of the Earth,
+I believe that there are many different levels of looking at this. On a physical level, our technology is based on electromagnetics. Anything based on electromagnetics in an electromagnetic null zone obviously is not going to function during that time. Weather patterns that are driven or buffered by Earth's magnetics and solar winds-the very impulses that we're looking at right now-
+
+[01:25:26] Art Bell:  
+Yes.
+
+[01:25:27] Gregg Braden:  
+Coming to Earth-we're buffered in large part by the magnetic fields of the Earth,
 
 [01:25:33] Art Bell:  
 The Van Allen belts,

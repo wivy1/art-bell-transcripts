@@ -1503,10 +1503,16 @@ Colm, we're coming toward the end of all this. Of course, you should give out yo
 Well, yes. The hotline number is area code 702-798-1700. We keep all of the identities of our eyewitnesses completely confidential. That goes for animal mutilations. People reporting animal mutilations. Our website address is `www.nidsci.org`, and if you go to the website. One of the reports that we've just put up today is on the Carteret, New Jersey, series of sightings. We now have transcripts from 13 separate eyewitnesses on the website. That's both from the New Jersey Turnpike side and as well as the Staten Island side. In other words, we're beginning to triangulate from two different locations the eyewitness accounts of that V-shaped formation of lights that occurred in New Jersey last month. So you can go to the website to check out the all of the transcripts from all 13 eyewitnesses are now on the website. Furthermore, we do have some preliminary information from the FAA regarding the Newark International Airport, that does say that there were objects in the air at the time that did not have transponders.
 
 [02:05:26] Art Bell:  
-Oh, really? Yeah, as in seen on radar?
+Oh, really?
+
+[02:05:28] Colm Kelleher:  
+Yeah.
+
+[02:05:28] Art Bell:  
+As in seen on radar?
 
 [02:05:30] Colm Kelleher:  
-As in seen on radar.
+As in seen on radar. And-
 
 [02:05:32] Art Bell:  
 Oh, you should have told me that a lot earlier. I didn't know that.

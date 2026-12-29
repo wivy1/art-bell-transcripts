@@ -1755,10 +1755,10 @@ Sure, that happens to me, and then sometimes there's just no way to get follow-u
 That's absolutely.
 
 [01:56:30] Art Bell:  
-All right, east of the Rockies, you're on the air with Jim Forbes.
+All right, east of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [01:56:33] Caller 17:  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [01:56:35] Art Bell:  
 Good morning, sir. Where are you?
@@ -2255,10 +2255,10 @@ Well, they actually depicted people, Phil. I thought in a very realistic manner.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:24] Art Bell:  
-Once again, here I am, sort of. Good morning, everybody. It is good to be here. It beats wandering around the house aimlessly with nothing to do. But I'll tell you, I'm here by a thread. Airplane air. Hi, Art. I too found fault with the TV movie asteroid. The mere idea that an astronomer would get preferential treatment-in other words, the jeep ride to go look for the rugrat when all holy heck is taking place and the city's falling apart-she got a personal ride into the condemned city to look for the rugrat when no one else was allowed to go in. Oh, come on, Anne in Albuquerque. Yeah, I completely agree, Anne. Ludicrous. I guess they had to focus on some sort of human element, but it could have been done so well, and they began so well, and it just sort of deteriorated into this silly pursuit of this little rugrat who was determined to go to Ground Zero. The only upshot was that it was Kansas City that was hit, and then Dallas, and for a change, it was not Las Vegas that was destroyed. That's about the only upside. East of the Rockies, you're on the air.
+Once again, here I am, sort of. Good morning, everybody. It is good to be here. It beats wandering around the house aimlessly with nothing to do. But I'll tell you, I'm here by a thread. Airplane air. Hi, Art. I too found fault with the TV movie asteroid. The mere idea that an astronomer would get preferential treatment-in other words, the jeep ride to go look for the rugrat when all holy heck is taking place and the city's falling apart-she got a personal ride into the condemned city to look for the rugrat when no one else was allowed to go in. Oh, come on, Anne in Albuquerque. Yeah, I completely agree, Anne. Ludicrous. I guess they had to focus on some sort of human element, but it could have been done so well, and they began so well, and it just sort of deteriorated into this silly pursuit of this little rugrat who was determined to go to Ground Zero. The only upshot was that it was Kansas City that was hit, and then Dallas, and for a change, it was not Las Vegas that was destroyed. That's about the only upside. East of the Rockies, you're on the air. Hi.
 
 [02:23:47] Caller 26:  
-Hi. Hi. Do you suppose, Art, that it was broadcast that you were dead over a lot of different stations? Have you heard that?
+Hi. Do you suppose, Art, that it was broadcast that you were dead over a lot of different stations? Have you heard that?
 
 [02:23:56] Art Bell:  
 Well,

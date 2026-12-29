@@ -802,7 +802,13 @@ Oh, and I'm very glad we're doing it, quite frankly, because I get so many email
 Hear, hear.
 
 [00:56:09] David John Oates:  
-I see a learning curve with all new students I train. For the first three months, they're lost. I mean, well, not yeah, most likely lost. It's like, oh, is that there? Is that there? I don't know. But after three or four months, as the learning curve progresses, they gradually begin to hear them, and without being prompted. And in class, we run tapes back live, and after about six months or so, many of the students will hear the same reversal at the same time.
+I see a learning curve with all new students I train. For the first three months, they're lost. I mean, well, not yeah, most likely lost. It's like, oh, is that there? Is that there? I don't know. But after three or four months, as the learning curve progresses, they gradually begin to hear them.
+
+[00:56:26] Art Bell:  
+Right.
+
+[00:56:26] David John Oates:  
+And without being prompted. And in class, we run tapes back live, and after about six months or so, many of the students will hear the same reversal at the same time.
 
 [00:56:38] Art Bell:  
 I would like to ask you a question. You teach. You have students. You have classes. You have sessions. Yeah. When your students graduate, David, what use do most of them generally go and make of this new acquire newly acquired skill?
@@ -1144,7 +1150,13 @@ Okay, well, the reversals I generally found the clarity to be down just a touch.
 He was getting tired.
 
 [01:21:57] David John Oates:  
-He was getting tired, and you also had a couple of them come out of left field. It was like, huh, what does that mean? It seemed to have no relationship or context to the forward dialogue. Just, just, just you know, just maybe a half a dozen of them, and you can track it. His mind's drifting. He's going off into some other place. So that's what I noticed. Not at the beginning of the interviews, but towards the end, they would drop off, particularly in clarity, and seem to lose their contextual relationships. So that's what I let's look at another one here. This he's just talking about the general again, I think.
+He was getting tired, and you also had a couple of them come out of left field. It was like, huh, what does that mean? It seemed to have no relationship or context to the forward dialogue. Just, just, just you know, just maybe a half a dozen of them, and you can track it. His mind's drifting. He's going off into some other place.
+
+[01:22:16] Art Bell:  
+Uh-huh.
+
+[01:22:16] David John Oates:  
+So that's what I noticed. Not at the beginning of the interviews, but towards the end, they would drop off, particularly in clarity, and seem to lose their contextual relationships. So that's what I let's look at another one here. This he's just talking about the general again, I think.
 
 [01:22:37] Philip J. Corso (recording):  
 The projects that went out were normal research and development contracts.
@@ -1672,7 +1684,13 @@ I have been initially. It actually wasn't David's transcription. It was one of h
 We of course on the air concentrate on the clear, simple reversals. We tend not to get into the metaphoric side of things because it's very difficult for the audience to embrace unless they've had a lot more training. But I understand that would be the primary, I would suppose, use that you would look toward in therapy.
 
 [01:59:56] Caller 1 (Dennis Gersten):  
-Yes, it's absolutely for me essential to find out what the quote broken metaphors are, as David says, you have like metaphor pairs like an eagle and a wolf, and they need to be working in a healthy way. And if one's defective, then it's got to be fixed. And that's something David has been amazing at not only picking out those broken metaphors, but in finding out a way to repair them. But it's also useful just for the clear things, not just deep metaphors. I mean, David mentioned that I was working with a fellow today. Was actually a businessman who was making a multi-million-dollar decision that had to be made within six days. And he was very close to making the decision, about 95%, but 5% left over.
+Yes, it's absolutely for me essential to find out what the quote broken metaphors are, as David says, you have like metaphor pairs like an eagle and a wolf.
+
+[02:00:06] Art Bell:  
+Sure.
+
+[02:00:06] Caller 1 (Dennis Gersten):  
+And they need to be working in a healthy way. And if one's defective, then it's got to be fixed. And that's something David has been amazing at not only picking out those broken metaphors, but in finding out a way to repair them. But it's also useful just for the clear things, not just deep metaphors. I mean, David mentioned that I was working with a fellow today. Was actually a businessman who was making a multi-million-dollar decision that had to be made within six days. And he was very close to making the decision, about 95%, but 5% left over.
 
 [02:00:43] Art Bell:  
 Yes.

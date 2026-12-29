@@ -396,10 +396,10 @@ Yes.
 When I went to the breeder, this one climbed up in my lap and told the other puppies to get away from me. He was mine.
 
 [00:36:55] Art Bell:  
-Well, that okay. That's how it works, and that's how you know when the moment has arrived. In the case of one of my other cats, I'm sure I've told this before. Shadow is her name. It was the one cat that we adopted from a cattery, and we went. Oh God, we saw you know like hundreds of cats. We went into about I don't know six giant cat enclosures where there were like 100 or 200 cats in each one. When we got to this final enclosure, and we had seen a couple of really pretty cats, but we got to this final enclosure, and here comes this black, ah, this black streak of lightning. I mean, this cat flew across the bodies of the other cats at about a thousand miles an hour, ran across all of them, out the little door that was open, right up my pant leg, grabbed me around the neck, put her two paws around my neck, and held on for dear life and wouldn't let go. And I looked at her and I said, "Well, I guess that's the one, huh?" More often than not, they pick you. East of the Rockies, you're on the air.
+Well, that okay. That's how it works, and that's how you know when the moment has arrived. In the case of one of my other cats, I'm sure I've told this before. Shadow is her name. It was the one cat that we adopted from a cattery, and we went. Oh God, we saw you know like hundreds of cats. We went into about I don't know six giant cat enclosures where there were like 100 or 200 cats in each one. When we got to this final enclosure, and we had seen a couple of really pretty cats, but we got to this final enclosure, and here comes this black, ah, this black streak of lightning. I mean, this cat flew across the bodies of the other cats at about a thousand miles an hour, ran across all of them, out the little door that was open, right up my pant leg, grabbed me around the neck, put her two paws around my neck, and held on for dear life and wouldn't let go. And I looked at her and I said, "Well, I guess that's the one, huh?" More often than not, they pick you. East of the Rockies, you're on the air. Hello.
 
 [00:38:00] Caller 8 (Gerald):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:38:01] Art Bell:  
 Hi. Head start already, Gerald. All we can allow you to do on the air is give a first name only. So your name is Gerald.

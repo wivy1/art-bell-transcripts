@@ -3459,7 +3459,13 @@ In the beginning, you were talking about land.
 Yes.
 
 [03:24:18] Caller 46:  
-And a lot of the hunting, homestead, horse, and camping magazines are warning about bills floating through Congress. Excuse me. About fees and taxes and outlawing general use of these lands for just about any purpose on trails, parks, all of these things. And it seems like they're coming after it like gun control. And these environmentalists are just, they're really fueling the fire, and it's just getting out of control. And I just wanted to make that point.
+And a lot of the hunting, homestead, horse, and camping magazines are warning about bills floating through Congress. Excuse me. About fees and taxes
+
+[03:24:34] Art Bell:  
+Yes.
+
+[03:24:34] Caller 46:  
+and outlawing general use of these lands for just about any purpose on trails, parks, all of these things. And it seems like they're coming after it like gun control. And these environmentalists are just, they're really fueling the fire, and it's just getting out of control. And I just wanted to make that point.
 
 [03:24:53] Art Bell:  
 Well, you made it, sir. Thank you, and you're dead right. And that, too, is beginning to get to be very worrisome.

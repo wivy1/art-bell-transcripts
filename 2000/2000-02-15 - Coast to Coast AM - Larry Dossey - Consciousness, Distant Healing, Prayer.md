@@ -2133,7 +2133,7 @@ Oh, it's steady. It'll have like the little.
 No, that's not normal at all, and you should immediately apply to an electric company as somebody who can produce electricity. That is not normal. There could be a quick static discharge that would certainly show. Had you acquired that much static, but if you're putting off real juice, then there are a lot of people who would like to talk to you. All we need is a whole bunch of people like you, and we don't need Con Ed anymore in New York. Wildcard line, you're on the air.
 
 [02:34:37] Caller 23 (Jason):  
-Hi, Art. It's Jason, [unclear: Pahrump].
+Hi, Art. It's Jason, Pahrump.
 
 [02:34:39] Art Bell:  
 Hello.

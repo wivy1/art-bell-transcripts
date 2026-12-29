@@ -2561,16 +2561,28 @@ God, I love this thing.
 I've got a little supposed news release here. I don't believe it, but you never know. Says Bob Dole will be our next president. Phil Gramm has just been chosen for vice president. Wonderful news! Now I, there's no ID here. I suspect this might be a hoax, but you never know. Could it be true? Has anybody else heard that?
 
 [02:25:20] Art Bell:  
-Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back to the phones. West of the Rockies, you're on the air.
+Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back to the phones. West of the Rockies, you're on the air. Hi.
 
 [02:25:50] Caller 33 (Dan):  
-Hi. Hi, this is Dan from Garden Grove, California. How are you doing?
+Hi, this is Dan from Garden Grove, California. How are you doing?
 
 [02:25:52] Art Bell:  
 Fine, Dan.
 
 [02:25:53] Caller 33 (Dan):  
-I got a couple of statements and a couple of questions. All right, that's all right. Statements first. Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five-foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
+I got a couple of statements and a couple of questions.
+
+[02:25:56] Art Bell:  
+All right.
+
+[02:25:56] Caller 33 (Dan):  
+If it's all right.
+
+[02:25:57] Art Bell:  
+Statements first.
+
+[02:25:58] Caller 33 (Dan):  
+Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five-foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
 
 [02:26:18] Art Bell:  
 Of course, you can. We're number one in Houston. Did you know? KTRH in Houston. Okay.

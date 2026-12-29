@@ -341,7 +341,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 That's what it is. I'm Art Bell. We have NASA with us in the personages of Don Savage, who is the Public Affairs Officer of the Office of Space Science, Ray Villard, who is the Public Affairs Officer for Space Telescope Science Institute, and we'll get back to them in a moment. We're about to talk about Europa. Listen, if you own any stock, four three eight. Back now to Don Savage and Ray Villard. Ray, I think this one is for you. It has been said that Hubble's resolution is approximately one pixel at the distance of Mars, or about 1.5 miles per pixel, is that about right, or is that wrong? For some reason, I'm not hearing you. Ray, are you there? You know, for some reason, I'm not hearing you. I don't know why. Let me try something here. Let me put you on hold. Don, are you hearing me?
 
 [00:43:54] Don Savage:  
-Yes, I can hear you. Can hear me?
+Yes, I can hear you. Can you hear me?
 
 [00:43:56] Art Bell:  
 I sure do. Let's try again and see if we can get Ray back. Ray, are you there? No. For some reason, Ray, it's like you have suddenly disappeared on us.
@@ -1024,8 +1024,8 @@ But he is on video stating that pretty strongly, like on the Today Show, that he
 [02:20:40] Art Bell:  
 Knowledge. Absolutely, he has said that. But I don't think there would have been any productivity in asking these two NASA gentlemen about something that he should answer.
 
-[02:20:49] Caller 5 (Martin):  
-Careful with them because they're in there, they're in the jobs, and you did a great job, though.
+[02:20:47] Caller 5 (Martin):  
+Yeah, that's right. You have to be careful with them because they're in there, they're in the jobs, and you did a great job, though.
 
 [02:20:55] Art Bell:  
 Well, I appreciate that.

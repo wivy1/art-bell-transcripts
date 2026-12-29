@@ -1241,10 +1241,7 @@ Okay, that's a little bit of a misnomer. Let me explain to you on the radio abou
 Hi.
 
 [01:19:58] Art Bell:  
-Hi.
-
-[01:19:59] Art Bell:  
-Turn your radio off, please.
+Hi. Turn your radio off, please.
 
 [01:20:00] Caller 11 (Jeff):  
 Yes, sir.
@@ -2005,10 +2002,7 @@ Thank you. Where are you?
 Los Angeles area.
 
 [01:57:25] Art Bell:  
-L.A.
-
-[01:57:26] Art Bell:  
-Okay.
+L.A. Okay.
 
 [01:57:26] Caller 21:  
 Yes, sir. As I told you when you pick up the phone, I had part of an exorcism about two minutes.
@@ -2657,7 +2651,13 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 We're rocking into the night of the unknown. Good morning, everybody from the high desert. We'll continue with all of this almost immediately. Well, I've got to admit, it certainly is a trip getting to talk to all of you again, east of the Rockies. You're on the air. Good morning. Hello.
 
 [02:30:12] Caller 30 (Ryan):  
-Hello. Hello. Oh gosh, Ryan here in Kansas City. I'd be embarrassed were you to have remembered some of the conversations we've had in the past.
+Hello.
+
+[02:30:13] Art Bell:  
+Hello.
+
+[02:30:14] Caller 30 (Ryan):  
+Art, gosh, Ryan here in Kansas City. I'd be embarrassed were you to have remembered some of the conversations we've had in the past.
 
 [02:30:21] Art Bell:  
 I'd be amazed. Anyway, give it.

@@ -728,7 +728,7 @@ Okay, well. Right. Let some of these things. Let's hit them. I mean, how do you 
 Yeah.
 
 [00:53:30] Art Bell:  
-What do you know about antigravity? I didn't know there was any such thing.
+What do you know about antigravity? I didn't know there was any such thing yet.
 
 [00:53:33] Jan Newcombe Hodges:  
 No, there isn't.

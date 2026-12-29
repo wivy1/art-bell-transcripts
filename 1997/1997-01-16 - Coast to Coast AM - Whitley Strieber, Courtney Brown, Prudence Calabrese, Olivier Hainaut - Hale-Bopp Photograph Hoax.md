@@ -1698,7 +1698,13 @@ Hi, Vicki.
 I, my question went back to what the last caller just said, but I wonder, in order to make the fraud, in order to add that article to that print, yeah. Wouldn't he have to have some kind of an original print, and how would he have accessed that? Would that have been a problem?
 
 [01:47:48] Art Bell:  
-Okay. The answer is easy, Vicki. Yeah. The photograph in question, the only photograph, has been on the Hawaii University's webpage since September 1st. So all they had to do was take that photograph and modify that photograph. And if you look on my webpage, you will see an example of the photograph given to us by Prudence and Professor Brown. And right next to it, you will see the original photograph on the Hawaiian website since September 1.
+Okay. The answer is easy, Vicki. Yeah. The photograph in question, the only photograph, has been on the Hawaii University's webpage since September 1st.
+
+[01:48:04] Caller 3 (Vicki):  
+Okay.
+
+[01:48:04] Art Bell:  
+So all they had to do was take that photograph and modify that photograph. And if you look on my webpage, you will see an example of the photograph given to us by Prudence and Professor Brown. And right next to it, you will see the original photograph on the Hawaiian website since September 1.
 
 [01:48:24] Caller 3 (Vicki):  
 Okay, and I have one other comment.

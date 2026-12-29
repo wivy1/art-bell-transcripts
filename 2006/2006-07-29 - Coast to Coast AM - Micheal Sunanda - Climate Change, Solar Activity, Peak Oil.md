@@ -1035,7 +1035,13 @@ Aloha, Art, from the Big Island.
 Yes, sir. Yes, sir. The Big Island.
 
 [02:07:40] Caller 17:  
-Hey, you sound so much more relaxed from the Philippines, and you found yourself a niche.
+Hey, you sound so much more relaxed from-
+
+[02:07:43] Art Bell:  
+I am.
+
+[02:07:43] Caller 17:  
+The Philippines, and you found yourself a niche.
 
 [02:07:47] Art Bell:  
 Yes, I think I have.
@@ -1400,10 +1406,22 @@ Why don't we try your question? What actually is your question?
 Well, let's see. Let's see if you made the oxygen atoms the size of a golf or a tennis ball, and hydrogen atoms the size of a golf ball. So you put 200 tennis balls in the deal and 400 hydrogen deals. It seems to me like they come out about level. It wouldn't be the same amount of volume, and I don't know why there's a difference in the volume.
 
 [02:32:27] Art Bell:  
-Okay, I wish I could answer your question, but I'm not sure that I properly understand your question. One interesting experiment I recall regarding water and electrolysis is to take. Don't do this at home, please. Don't do this because somebody's going to get hurt. Try maybe I should not even describe the. I you know what I won't do it because inevitably somebody will try it and get hurt. It is a very interesting experiment, but it involves using 110 volts of electricity. So I'll refrain. West of the Rockies, you're on the air.
+Okay, I wish I could answer your question, but I'm not sure that I properly understand your question. One interesting experiment I recall regarding water and electrolysis is to take. Don't do this at home, please. Don't do this because somebody's going to get hurt. Try maybe I should not even describe the. I you know what I won't do it because inevitably somebody will try it and get hurt. It is a very interesting experiment, but it involves using 110 volts of electricity. So I'll refrain. West of the Rockies, you're on the air. Hello.
 
 [02:33:01] Caller 27:  
-Hello. Yes. Hi. This is my first time talking to you. So, actually, I had an interesting experience when I was 18. Now there were witnesses, and it was hard to explain because they were hovering. I'm calling from Washington State. These three were hovering over Clover Park Technical College. They were kind of like chariots of fire. These three have changed my life forever. Ever since I saw them, I wanted to get a video camera. But that night, the lights went out on the West Coast. Now there were reports of those lights going out. They don't know what happened. I was 18 at the time. I'm turning 30 now. So I just it's kind of like chariots of fire. I just kept on seeing blue cross. This guy came out and yelled in my ear and screamed, and we all ran. There were like 50 witnesses.
+Yes. Hi. This is my first time talking to you. So-
+
+[02:33:04] Art Bell:  
+Well, welcome.
+
+[02:33:04] Caller 27:  
+Actually, I had an interesting experience when I was 18.
+
+[02:33:08] Art Bell:  
+Okay.
+
+[02:33:08] Caller 27:  
+Now there were witnesses, and it was hard to explain because they were hovering. I'm calling from Washington State. These three were hovering over Clover Park Technical College. They were kind of like chariots of fire. These three have changed my life forever. Ever since I saw them, I wanted to get a video camera. But that night, the lights went out on the West Coast. Now there were reports of those lights going out. They don't know what happened. I was 18 at the time. I'm turning 30 now. So I just it's kind of like chariots of fire. I just kept on seeing blue cross. This guy came out and yelled in my ear and screamed, and we all ran. There were like 50 witnesses.
 
 [02:33:53] Art Bell:  
 Okay, and a lot of people saw this.

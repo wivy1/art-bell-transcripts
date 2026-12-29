@@ -202,7 +202,19 @@ How old were you then?
 I was 19 years old, old enough. So to understand how how mean things they ask to do, and of course I refused because at that time my father, my daddy, had a very active social life in Moscow. He was a famous person, and he connected to the foreign people too. And this fact really bothered the agents of KGB, and they asked me many times to just to give them some information about the people around my relatives, and I refused. That's all.
 
 [00:26:33] Art Bell:  
-So, they viewed you as uncooperative, at the very least, and full of information, dangerous at worst, and they actually beat you up.
+So, they viewed you as uncooperative, at the very least, and
+
+[00:26:39] Luba Brezhneva:  
+Oh, sure, of course.
+
+[00:26:40] Art Bell:  
+and full of information, dangerous at worst, and they actually
+
+[00:26:44] Luba Brezhneva:  
+Yeah.
+
+[00:26:45] Art Bell:  
+they actually beat you up?
 
 [00:26:46] Luba Brezhneva:  
 Yeah, they beat me up twice. They damaged my spine, my kidney, and right now, even right now, the doctors here in America, I'm lucky to be in America. They're trying to help me Now I feel much better, much better. I have two doctors who take care of my health. So and now you can imagine how I feel or the people like me feel right now. Seeing the former agents of KGB, not only former but the present day agents of KGB here in America, and I see them sometimes, elegant, speaking fluently English, and driving wonderful, very expensive cars. They have they're buying their lands and their houses here, and the you know they're getting the red carpet treatment here in America. Red carpet and the people, even Americans, they very easily forgot how many lives were broken by these guys. Now they are looking very attractive. They are businessmen, and they are very polite, smiling. Their English is perfect, but and the people just forgot. It's the you know, it hurts me very deeply.
@@ -399,7 +411,13 @@ And it seems to me that now we have to be the world needs to be more concerned h
 All right, Luba, I want some people to be able to ask you questions. So let's do that. Wildcard line, you're on the air with Luba Brezhnev. Hello.
 
 [00:47:47] Caller 1 (Art):  
-Hi, Art. Hi, Luba. This is Art in Spokane. Very honored to talk to both of you.
+Hi, Art. Hi, Luba. This is Art
+
+[00:47:49] Luba Brezhneva:  
+Hi.
+
+[00:47:49] Caller 1 (Art):  
+in Spokane. Very honored to talk to both of you.
 
 [00:47:52] Art Bell:  
 Thank you,
@@ -693,7 +711,7 @@ Dobro utro.
 If I understand the situation, I have two questions. If I understand the situation over there correctly, the next government will be a Kerensky type government, whether it's Yuganov or Yeltsin.
 
 [01:07:15] Luba Brezhneva:  
-Kerensky would mean
+Kerensky, what do you mean?
 
 [01:07:18] Caller 5:  
 Like back in 1917.

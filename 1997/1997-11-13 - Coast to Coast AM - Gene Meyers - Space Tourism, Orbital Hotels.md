@@ -1496,10 +1496,10 @@ Yeah,
 And that could very easily happen if this commercial, you know, venture gets going. Once the real world finds out about it, and the you know the heavy hitters step into it.
 
 [02:32:40] Art Bell:  
-All right. Well, we'll make that happen. West of the Rockies, you're on the air with Gene Meyers.
+All right. Well, we'll make that happen. West of the Rockies, you're on the air with Gene Meyers. Hello.
 
-[02:32:45] Caller 5 (Dave):  
-Hello. Hi, Art and Gene. This is Dave from Mack, Colorado.
+[02:32:46] Caller 5 (Dave):  
+Hi, Art and Gene. This is Dave from Mack, Colorado.
 
 [02:32:48] Art Bell:  
 Hi, Dave.
@@ -1778,10 +1778,10 @@ Oh, you bet it would.
 Plus, I think it could make them into media stars much more than anything NASA has ever done since Apollo.
 
 [03:00:25] Art Bell:  
-I know some astronauts. I'll work on it. East of the Rockies, you're on the air with Gene Meyers.
+I know some astronauts. I'll work on it. East of the Rockies, you're on the air with Gene Meyers. Hello.
 
 [03:00:30] Caller 11:  
-Hello. Hello. Thank you very much. I was wondering if either one of you had heard of a related project that's going on for mass colonization of outer space called the First Millennial Foundation, after the book by Marshall Savage.
+Hello. Thank you very much. I was wondering if either one of you had heard of a related project that's going on for mass colonization of outer space called the First Millennial Foundation, after the book by Marshall Savage.
 
 [03:00:43] Gene Meyers:  
 Yes, I've heard of that, and I've read Marshall's book, and I've spoken with him a couple of times about this. He's got a much sort of grander vision of what could happen as far as building very large space colonies, perhaps over the next 50 or 75 or 100 years. You know, he look he takes a very long-term view of this, and I agree with all of the ideas that he has in there. But I think the first thing you have to do is get sort of your foot in the water and businesses commercial foot in the water in orbit. And I think that's what these external tanks could do. I think that 50 years from now, the external tank station idea, the space islands idea, will probably be looked on as quaint. You know, the way we look at biplanes today. Sure, going to be crucial to get you know get the ball rolling.

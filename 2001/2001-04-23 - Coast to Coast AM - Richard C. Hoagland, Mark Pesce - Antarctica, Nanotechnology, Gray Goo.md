@@ -1556,7 +1556,13 @@ It'll give you- at the minimum, it'll give you a headache. It'll give you eye st
 In other words, their little brains, which are just in the formative stages, would or could perhaps take that as the reality, and then the real world would be the non-reality for them.
 
 [01:46:06] Mark Pesce:  
-Exactly, and they would have trouble moving through the real world because their brains had adapted to something that wasn't real. In the mid-1990s, I participated in a project with Sega, the video game company,
+Exactly, and they would have trouble moving through the real world because their brains had adapted to something that wasn't real.
+
+[01:46:12] Art Bell:  
+Ay yi yi.
+
+[01:46:13] Mark Pesce:  
+In the mid-1990s, I participated in a project with Sega, the video game company,
 
 [01:46:18] Art Bell:  
 Yes.

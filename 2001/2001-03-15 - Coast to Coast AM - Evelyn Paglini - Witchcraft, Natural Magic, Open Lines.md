@@ -104,10 +104,16 @@ Yeah.
 Authentic year 2000 chad sells for $6.9 million at South Beach.
 
 [00:19:15] Caller 2 (John):  
-Love it.
+Love it. Love it.
 
-[00:19:15] Art Bell:  
-All right. See you later. Take care. How about this nursing home lawsuit case? Clinton denies candy striper's allegations. East of the Rockies, you're on the air. Hello.
+[00:19:16] Art Bell:  
+All right. See you later.
+
+[00:19:17] Caller 2 (John):  
+Take care.
+
+[00:19:17] Art Bell:  
+Uh-huh. How about this nursing home lawsuit case? Clinton denies candy striper's allegations. East of the Rockies, you're on the air. Hello.
 
 [00:19:29] Caller 3:  
 Hi. I have to turn off the radio.

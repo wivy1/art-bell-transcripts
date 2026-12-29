@@ -311,7 +311,19 @@ If he's in the mood, if he's in the mood, he'll come up to me and he wants me to
 Yeah. I fully- listen, I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 6:  
-Hello, Art. What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
+Hello, Art.
+
+[00:24:31] Art Bell:  
+Hi.
+
+[00:24:31] Caller 6:  
+What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too.
+
+[00:24:39] Art Bell:  
+Uh-huh.
+
+[00:24:39] Caller 6:  
+And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
 
 [00:25:21] Art Bell:  
 I think an invasion?

@@ -936,10 +936,10 @@ Yes,
 That are concerned about their business, their careers, their children, and when I'm looking at an 18- or 19-year-old young man that a mother is concerned about, and I progress him two years and I see him in war.
 
 [01:15:09] Art Bell:  
-Yes. Yeah.
+Yes. Yeah. Well-
 
 [01:15:11] Evelyn Paglini:  
-Well, and it's not one person.
+I mean, and it's not one person.
 
 [01:15:14] Art Bell:  
 That's what I-

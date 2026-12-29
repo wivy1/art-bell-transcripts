@@ -2376,7 +2376,7 @@ And I've been interested in this field for some years, and what really intereste
 What happened?
 
 [02:33:49] Caller 20 (Reuben):  
-I saw. We saw. I. I have two witnesses with me, and we saw seven spherical objects in formation pass over us in the evening when we were sitting in the hot springs.
+I saw. We saw. I. I have two witnesses with me, and we saw seven spherical objects in formation pass over us in the evening when we were sitting in the hot springs on the Virgin River.
 
 [02:34:08] Art Bell:  
 And did you have some sort of encounter with these?

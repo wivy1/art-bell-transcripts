@@ -548,7 +548,13 @@ I'm, hey, that's the road I walk.
 All right, as long as we know we're on that road.
 
 [00:48:54] Art Bell:  
-That's right. So we've got SETI, which is looking for, you know, radio signals near the hydrogen marker, right? Should we have an equivalent of SETI looking at anomalous magnetic waves?
+That's right. So we've got SETI, which is looking for, you know, radio signals near the hydrogen marker, right?
+
+[00:49:02] Lisa Randall:  
+Mm-hmm.
+
+[00:49:03] Art Bell:  
+Should we have an equivalent of SETI looking at anomalous magnetic waves?
 
 [00:49:08] Lisa Randall:  
 Well, magnetism - it's not really that different. I mean, really, what you'd like ultimately is to get better gravitational detectors, because the point is that if we're assuming that those other life forms are experiencing electromagnetism, suppose they're not. Well, then how are we going to know about them?
@@ -773,7 +779,13 @@ Well, let's separate these issues. We don't know that these phenomena have been 
 Well -
 
 [01:07:09] Lisa Randall:  
-Now, of course, if there are extra dimensions, it is possible there are phenomena that would not happen if there were only three dimensions of space. Something could appear from another dimension. Something could disappear into another dimension. Energy even could appear and disappear into these other dimensions. So yes, there would be phenomena that would not be explicable with only three dimensions, I just very much doubt that we've observed any of them yet.
+Now, of course, if there are extra dimensions, it is possible there are phenomena that would not happen if there were only three dimensions of space. Something could appear from another dimension. Something could disappear into another dimension. Energy even could appear and disappear into these other dimensions. So yes, there would be phenomena that would not be explicable with only three dimensions.
+
+[01:07:29] Art Bell:  
+Yes.
+
+[01:07:29] Lisa Randall:  
+I just very much doubt that we've observed any of them yet.
 
 [01:07:34] Art Bell:  
 Well, if you take the totality of the unexplained, it is pretty impressive. Now, I understand that you might be able to discard a good, healthy percentage of the reports of the unusual. However, perhaps not all of it, and so that just sort of led me down the path of well, if there are other dimensions -

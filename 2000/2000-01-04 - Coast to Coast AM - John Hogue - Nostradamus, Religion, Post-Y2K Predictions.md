@@ -1033,7 +1033,13 @@ Oh really? Oh really?
 Yes.
 
 [01:36:15] Art Bell:  
-Ah. Well, you just struck a dagger right through the heart of what I've been working on for some time now. As you, I guess you know.
+Ah.
+
+[01:36:16] John Hogue:  
+Global warming.
+
+[01:36:16] Art Bell:  
+Well, you just struck a dagger right through the heart of what I've been working on for some time now. As you, I guess you know.
 
 [01:36:22] John Hogue:  
 Yes. I figured it might, but I am convinced, and I put my prophetic interpretive authority on it that we are at the beginning of a 30-year window where our greatest enemy, perhaps it's not an antichrist, but it's anti-consciousness. It's the traditions of waste that we could get away with up until the twenty-first century, but now we're faced with the payback day, where the terror is our own pollution descending from the skies, heating up the atmosphere, creating these immense storms, which I think in our last show together I talked to you about Anton Johanson, who was a Swedish prophet who lived in Denmark in the northern Norwegian fjords.

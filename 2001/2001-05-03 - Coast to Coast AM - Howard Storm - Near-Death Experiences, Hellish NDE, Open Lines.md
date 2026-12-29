@@ -2189,7 +2189,19 @@ Take care. That's a new one. Suicide in a dream, and then seeing it as a third p
 Hi.
 
 [02:48:20] Art Bell:  
-Hello. Hello. Yes. Extinguish your radio and proceed. How's that? If it's off, it's fine.
+Hello.
+
+[02:48:21] Caller 22:  
+Hello.
+
+[02:48:21] Art Bell:  
+Yes. Extinguish your radio and proceed.
+
+[02:48:24] Caller 22:  
+Okay. How's that?
+
+[02:48:25] Art Bell:  
+If it's off, it's fine.
 
 [02:48:27] Caller 22:  
 Okay. Hey, I was calling about an experience I had, and I wanted to talk about how it related to your caller, your guest.
@@ -2501,10 +2513,10 @@ Thank you.
 I didn't- I haven't caught any of the previous calls, but I have kind of a dream story that does end in that. Well, you know how you have the falling dreams?
 
 [03:03:14] Art Bell:  
-Oh yes, falling dreams. Yes, of course. Yeah.
+Oh yes, falling dreams. Yes, of course.
 
-[03:03:17] Caller 25 (Jeff):  
-You know how you always wake up right before you hit?
+[03:03:16] Caller 25 (Jeff):  
+Yeah. You know how you always wake up right before you hit?
 
 [03:03:19] Art Bell:  
 Right.
@@ -2513,7 +2525,13 @@ Right.
 Well.
 
 [03:03:21] Art Bell:  
-You hit. Yeah. You hit, right?
+You hit.
+
+[03:03:22] Caller 25 (Jeff):  
+Yeah.
+
+[03:03:23] Art Bell:  
+You hit, right?
 
 [03:03:24] Caller 25 (Jeff):  
 Yeah.

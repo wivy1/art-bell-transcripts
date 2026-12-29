@@ -1500,7 +1500,13 @@ Gotcha. All right. So if they're small or not able to measure it at this point.
 You're on the air. Hello.
 
 [02:22:38] Caller 7:  
-Hello. Hello. I've got a question for David.
+Hello?
+
+[02:22:38] Art Bell:  
+Hello.
+
+[02:22:40] Caller 7:  
+I've got a question for David.
 
 [02:22:43] David Pares:  
 Yes.

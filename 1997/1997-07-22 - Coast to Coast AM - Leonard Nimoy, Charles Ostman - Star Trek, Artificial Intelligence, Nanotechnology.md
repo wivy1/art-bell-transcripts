@@ -1094,7 +1094,13 @@ No.
 No.
 
 [01:12:30] Art Bell:  
-No, absolutely not. No, the Select-A-Tenna by inductive coupling actually focuses the energy that it gathers to the internal antenna in the radio. And obviously in a car, your antenna is outside, sticking up in the air.
+No, absolutely not. No, the Select-A-Tenna by inductive coupling actually focuses the energy that it gathers to the internal antenna in the radio.
+
+[01:12:45] Caller 10 (Floyd):  
+Mm-hmm.
+
+[01:12:46] Art Bell:  
+And obviously in a car, your antenna is outside, sticking up in the air.
 
 [01:12:51] Caller 10 (Floyd):  
 Well, not all of them. Some of them are in the windshield. Mine is.
@@ -1649,7 +1655,25 @@ Well, let me tell you this: the former Prime Minister of Britain, John Major,
 Yes,
 
 [01:55:29] Art Bell:  
-Said clearly one day in sort of a final word to everybody that look, it's already out of our hands overnight while you sleep. Literally trillions of dollars are dispatched by machine from one location to another across the world instantly by satellite. Absolutely, machines are handling all of this. And he said one of these days, and you can just sort of let that trail off.
+Said clearly one day in sort of a final word to everybody that look, it's already out of our hands overnight while you sleep. Literally trillions of dollars are dispatched by machine from one location to another
+
+[01:55:45] Charles Ostman:  
+Absolutely correct.
+
+[01:55:45] Art Bell:  
+across the world instantly by satellite.
+
+[01:55:48] Charles Ostman:  
+Absolutely correct.
+
+[01:55:48] Art Bell:  
+Machines are handling all of this.
+
+[01:55:50] Charles Ostman:  
+Right.
+
+[01:55:51] Art Bell:  
+And he said one of these days, and you can just sort of let that trail off.
 
 [01:55:56] Charles Ostman:  
 Well, yes, and one of these days. Now, here's what I suggest. In fact, I've actually had quite a bit of discussion with people who are either currently or in the past were involved in certain government agencies, some of which I really can't name actually. But I was in fact in San Francisco about six months ago and had a chat with a fellow who was in fact the former director of artificial intelligence development for the DNA, and the reason we had the chat was because, and I very much understood what he was getting at, that if somebody really wanted to cause harm from a strategic implementation perspective, I.e., you know, sabotage a country, cause it to fail, if you will, it wouldn't be by military action in the traditional sense. It wouldn't be by blowing something up or even releasing biohazards. Although those kinds of events would certainly be terrible and cause some kind of localized damage, but what would bring a country to its knees almost instantly would be sabotaging the telecommunications infrastructure. Sure, believe me, it's taken very seriously. In fact, I'll give you a little another little anecdote, if you will. Dr. Adleman, who's very well known for having invented, if you will, the DNA computer, which is a whole other subject, by the way, which could go on for a long time, but perhaps we shouldn't. But the theory is that DNA can, in fact, be used as a computational engine. Why? Because proteins, when they're broken apart and then allowed to reassemble, can, in fact, perform the process of numerical. I'm sorry, symbolic representation of very large numerical processes.
@@ -2000,7 +2024,13 @@ Nor can they spell.
 Exactly. And this kind of lack of the basic survival tools of literacy and numeracy necessary for the 21st century is not their fault necessarily.
 
 [02:19:55] Art Bell:  
-So then, if we, all right, fine. Let's go along with that. You have described accurately, I think, a healthy percentage of the population. If we get a machine capable of improving itself, looking at the environment, and making decisions that that allow it to adapt to the environment,
+So then, if we, all right, fine. Let's go along with that. You have described accurately, I think, a healthy percentage of the population.
+
+[02:20:04] Caller 15 (Marcus):  
+Right.
+
+[02:20:04] Art Bell:  
+If we get a machine capable of improving itself, looking at the environment, and making decisions that that allow it to adapt to the environment,
 
 [02:20:19] Caller 15 (Marcus):  
 Right?

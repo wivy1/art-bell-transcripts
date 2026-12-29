@@ -3796,10 +3796,10 @@ Well, exactly.
 Basic thing.
 
 [02:31:12] Caller 40:  
-Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's
+Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's some of it-
 
 [02:31:35] Art Bell:  
-some of it. Do you willingly accept your lot in life?
+Do you willingly accept your lot in life?
 
 [02:31:41] Caller 40:  
 Yeah, I do. It's beautiful. It's supposed to happen. Nothing's happening by mistake. This is supposed to happen. You're living a story, and you're being taught along those lines up till this point. Do you really think that life can just go on? That that we can just that in 2,000 years they'll still be thinking of Christ and Christianity the way they are now? You have to, of course not. You have it has to evolve, and the evolution of that is slightly painful, sort of like losing your virginity. You're going to evolve mentally, and you're going to have to face suffering to do that. And something has come along to cause it.
@@ -4222,7 +4222,13 @@ Temptation.
 So, is the Antichrist if she is a female? Is would she be an attractive woman?
 
 [02:46:15] Art Bell:  
-That's a really good question. I would think probably yes. So was just thinking, like, it was an old song, "Marry an Ugly Woman." You remember that?
+That's a really good question. I would think probably yes.
+
+[02:46:24] Caller 43:  
+So I was just thinking, like-
+
+[02:46:27] Art Bell:  
+There was an old song, "Marry an Ugly Woman." You remember that?
 
 [02:46:31] Caller 43:  
 No,

@@ -431,7 +431,13 @@ Yeah, I'd really hope you get Dr. Mel Prueitt on. He's a former Livermore physic
 That's really fascinating. And I'll tell you what: our government and our highest officials are eventually going to have to turn to people like that and ideas like that. They're going to be forced to, if you simply read the right stories, like the ones that I've been presenting you with, that tell you what's coming. Then you realize that efforts of that magnitude are going to have to be looked at, along with a lot of other things, when people wake up and realize what's going on. First-time caller line, you are on the air. Hello.
 
 [00:29:05] Caller 8 (Deb):  
-Hi there. Hi. It's Deb from Venice, California. 640 KFI.
+Hi there.
+
+[00:29:06] Art Bell:  
+Hi.
+
+[00:29:06] Caller 8 (Deb):  
+It's Deb from Venice, California. 640 KFI.
 
 [00:29:09] Art Bell:  
 KFI. Yes, ma'am.
@@ -740,7 +746,13 @@ That was the very night that Caesar got popped.
 Yep.
 
 [00:39:39] Art Bell:  
-Uh huh. That's a heartwarming story. Thank you for that. The night Caesar got popped. First-time caller line, you're on the air. Hello. Hello. Hi.
+Uh huh. That's a heartwarming story. Thank you for that. The night Caesar got popped. First-time caller line, you're on the air. Hello.
+
+[00:39:50] Caller 12:  
+Hello.
+
+[00:39:51] Art Bell:  
+Hi.
 
 [00:39:52] Caller 12:  
 Hi there.
@@ -1124,13 +1136,19 @@ Oh yeah, oh yeah. There's no question of that. The, I mean, for one thing, just 
 But I don't know how you balance this, Robert, because an awful lot of money was spent by the USSR on defense. I mean, enormous amounts of money, so by percentage, so much more than we do. You know, against GNP.
 
 [01:00:07] Robert Zimmerman:  
-Yeah. You mean then?
+Yeah. You mean then? Yes, absolutely.
 
 [01:00:09] Art Bell:  
-Yes, absolutely.
+Yes. Mm-hmm.
 
 [01:00:10] Robert Zimmerman:  
-Yes. And it went bankrupt. That's the part that went bad. Yes. I'm focusing on what the space program, on what did work, and I think it's because they went to the. In this respect, their space program, their specific trying to explore the universe, to bring their dream, their nation, their culture into space, and make it dominant in space, was a great thing, and that was them trying to do the best they could be, and in that respect, they succeeded.
+And it went bankrupt. That's the part that went bad.
+
+[01:00:13] Art Bell:  
+Yes.
+
+[01:00:13] Robert Zimmerman:  
+I'm focusing on what the space program, on what did work, and I think it's because they went to the. In this respect, their space program, their specific trying to explore the universe, to bring their dream, their nation, their culture into space, and make it dominant in space, was a great thing, and that was them trying to do the best they could be, and in that respect, they succeeded.
 
 [01:00:38] Art Bell:  
 Chinese are going for it too.

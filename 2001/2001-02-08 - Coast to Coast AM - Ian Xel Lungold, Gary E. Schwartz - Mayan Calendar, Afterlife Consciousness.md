@@ -2513,7 +2513,13 @@ He's well one of the well tested ones.
 Sure.
 
 [03:04:57] Caller 9 (John):  
-I've not seen George because he's very busy. But when the book flashed on the page, I got this communication from my wife, like you should go see one of those because that will handle your own self doubt. This is a telepathic communication. So then I started doing research on lots of mediums, and now, within the last five to six months, I've seen six different ones.
+I've not seen George because he's very busy. But when the book flashed on the page, I got this communication from my wife, like you should go see one of those because that will handle your own self doubt. This is a telepathic communication. So then I started doing research on lots of mediums,
+
+[03:05:14] Gary E. Schwartz:  
+Mm-hmm.
+
+[03:05:14] Caller 9 (John):  
+And now, within the last five to six months, I've seen six different ones.
 
 [03:05:20] Gary E. Schwartz:  
 Wow!
@@ -2618,13 +2624,43 @@ Great show tonight.
 Thank you.
 
 [03:13:15] Caller 10 (Ed):  
-Oh, welcome back, Mr. Bell and Dr. Schwartz. You know, earlier today in the program, you were talking about how Einstein was imagining himself to be a- I'm sorry. To imagining himself as a beam of light, and that you imagined yourself to be in a feedback loop. Well, I was trying to imagine what it would be like for myself to be a spirit on the other side.
+Oh, welcome back, Mr. Bell and Dr. Schwartz. You know, earlier today in the program, you were talking about how Einstein was imagining himself to be a- I'm sorry. To imagining himself as a beam of light,
+
+[03:13:35] Gary E. Schwartz:  
+Mm-hmm.
+
+[03:13:35] Caller 10 (Ed):  
+And that you imagined yourself to be in a feedback loop. Well, I was trying to imagine what it would be like for myself to be a spirit on the other side.
 
 [03:13:46] Gary E. Schwartz:  
 Yeah.
 
+[03:13:46] Art Bell:  
+Mm-hmm.
+
 [03:13:47] Caller 10 (Ed):  
-And so I was thinking, well, would I be able to both see the past, present, and future? And if I were able to do that, then could I not also observe myself in the present from the other side? And that if I were able to do that, then that might give some insight into The how we actually look at our existence that we actually exist on the other side all the time, and we exist only on this side temporarily, and that during the out-of-body experience, like if I have a near-death experience, what really happens is that when my body dies, what's left is the part that's always there on the spirit side observing myself, and that when I actually return to my body, I don't actually follow through on the complete death. Then my consciousness is no longer aware of myself on the other side, but again the consciousness becomes prevalent on this side, and I wanted to know what you thought of that.
+And so I was thinking, well, would I be able to both see the past, present, and future?
+
+[03:13:54] Gary E. Schwartz:  
+Mm-hmm.
+
+[03:13:54] Caller 10 (Ed):  
+And if I were able to do that, then could I not also observe myself in the present from the other side? And that if I were able to do that, then that might give some insight into The how we actually look at our existence that we actually exist on the other side all the time, and we exist only on this side temporarily, and that during the out-of-body experience, like if I have a near-death experience, what really happens is that when my body dies, what's left is the part that's always there on the spirit side observing myself,
+
+[03:14:44] Art Bell:  
+Hmm.
+
+[03:14:45] Gary E. Schwartz:  
+Wow.
+
+[03:14:45] Caller 10 (Ed):  
+And that when I actually return to my body, I don't actually follow through on the complete death. Then my consciousness is no longer aware of myself on the other side, but again the consciousness becomes prevalent on this side,
+
+[03:15:03] Art Bell:  
+Hmm!
+
+[03:15:03] Caller 10 (Ed):  
+And I wanted to know what you thought of that.
 
 [03:15:05] Gary E. Schwartz:  
 Wow. Well, let me first of all tell you that it's extremely creative. Okay, I've not heard anything like that before. Secondly, I have to just comment to you and to Art that this has been a most illuminating show. Your audience are asking absolutely wonderful questions.

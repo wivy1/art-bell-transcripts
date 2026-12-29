@@ -950,7 +950,13 @@ Well, please understand, sir, that I saw them when I'm having a near-death exper
 Okay.
 
 [01:28:19] Brad Steiger:  
-So, as well, I'll just tell you very briefly. I saw my bloodied, mangled body on the ground. I was moving toward the light, and I suddenly had this: I'm dying. You know, I don't want to die. And then I saw a series of geometric forms that gave me the most ecstatic peace I could ever imagine, and let me know that there was a meaning, there was a purpose. Whatever happened, it was all part of some divine plan, and we're all a part of it. And there is a meaning to life. There is a meaning to history, and that's what the symbols meant to me.
+So, as well, I'll just tell you very briefly. I saw my bloodied, mangled body on the ground. I was moving toward the light, and I suddenly had this: I'm dying. You know, I don't want to die. And then I saw a series of geometric forms that gave me the most ecstatic peace I could ever imagine, and let me know that there was a meaning, there was a purpose. Whatever happened, it was all part of some divine plan, and we're all a part of it. And there is a meaning to life.
+
+[01:29:06] Caller 2:  
+Right.
+
+[01:29:06] Brad Steiger:  
+There is a meaning to history, and that's what the symbols meant to me.
 
 [01:29:10] Caller 2:  
 I have seen forms like that, and I am also at the same time I experience I don't know what it is. It's like it's not music. It's like cosmic sound.
@@ -1795,7 +1801,13 @@ Thank you.
 And that's about it.
 
 [02:29:52] Art Bell:  
-That's it, huh? Okay. Well, take care. It is different. That's for sure. This show is really, really, really different. It's hardly ever the same. West of the Rockies, you're on the air with Art Bell and Brad Steiger. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
+That's it, huh?
+
+[02:29:53] Caller 14:  
+Yep.
+
+[02:29:54] Art Bell:  
+Okay. Well, take care. It is different. That's for sure. This show is really, really, really different. It's hardly ever the same. West of the Rockies, you're on the air with Art Bell and Brad Steiger. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
 [02:30:11] Caller 15:  
 Hello.

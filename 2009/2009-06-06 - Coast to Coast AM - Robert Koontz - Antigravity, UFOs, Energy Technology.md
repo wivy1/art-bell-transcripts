@@ -1195,10 +1195,10 @@ Well, I'll tell you, Art, I pretty much tapped into my lungs to the point where 
 Okay. For some reason the good doctor appears to have just disappeared. Raising money-it always really does come down to raising money, doesn't it? I'm sure we'll get him back on the line here in a moment. I kind of feel sorry for him. People who have a life-transforming event, as this man has had, and then begin experimentation and trying to look into what they saw, or I guess prove the technology behind what they saw, can get to the point where it becomes all-consuming, and in fact, all-consuming of your money as well. Are you back, doctor?
 
 [02:34:12] Robert Koontz:  
-Hello there. Yes.
+Hello there. Yes, I'm back.
 
 [02:34:13] Art Bell:  
-Yes. Okay. So that it is all-consuming, and apparently it's consumed your finances. Is there anywhere to turn?
+Good. Yes. Okay. So that it is all-consuming, and apparently it's consumed your finances. Is there anywhere to turn?
 
 [02:34:22] Robert Koontz:  
 Well, I don't know. I'm going. I was thinking about writing to the Department of Energy, but you know the atmosphere is so hostile against anything associated with free energy that I've been hesitant. Now maybe this will change things. Maybe things will change. I don't know. But so and then I tell you something. There's me and there's some other people like John Hutchison. I'm telling the people of Canada, you can make yourself some money. You could really, you know, it's going to take a couple years to get it worked out. But if you help this fellow out, it's you know, I can't.

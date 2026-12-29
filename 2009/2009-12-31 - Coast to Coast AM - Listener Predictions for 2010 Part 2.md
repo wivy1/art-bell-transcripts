@@ -1788,8 +1788,8 @@ If the universe is round, I think they will eventually connect.
 [02:00:34] Art Bell:  
 No, you're right. You're right. You're right. Light, even light itself would not curve, but it would if it went all the way around. Okay, I'm with you, but I don't know how they would prove it.
 
-[02:00:48] Caller 39 (John):  
-One of the greatest discoveries.
+[02:00:46] Caller 39 (John):  
+I think that that will be one of the greatest discoveries.
 
 [02:00:50] Art Bell:  
 Okay, thank you very much. That's number 93. The trouble is, it would take so long, at the speed of light, to determine that we're not going to find out about that in 2010, are we? But the universe might be discovered to be round. Who knows? Fascinating. First-time caller line. You're on the air. Good morning.
@@ -2362,7 +2362,13 @@ Actually, this is John from Roseburg, Oregon. But I do have a prediction for you
 Okay.
 
 [02:28:02] Caller 54 (John):  
-Now, probably not this year, but I think within the next year or the next few years, I honestly think they're finally gonna get it us to a cashless society. I really, really do. The way everything's speeding toward it, you know, and the credit, everything, the way everything's interlocked. I've just had this feeling for some time, and I wanted to share it with you.
+Now, probably not this year, but I think within the next year or the next few years, I honestly think they're finally gonna get it us to a cashless society. I really, really do.
+
+[02:28:18] Art Bell:  
+Really?
+
+[02:28:18] Caller 54 (John):  
+The way everything's speeding toward it, you know, and the credit, everything, the way everything's interlocked. I've just had this feeling for some time, and I wanted to share it with you.
 
 [02:28:29] Art Bell:  
 Well, you remember the fancy pants bomber here recently? He paid cash for his ticket, right?

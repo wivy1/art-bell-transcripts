@@ -261,7 +261,13 @@ It has a very wide band of capability, but the actual assigned frequencies, what
 That's interesting because the ionosphere at levels would react very, very differently to these different frequencies.
 
 [00:56:39] Nicholas J. Begich:  
-Right, and they have a number of, as I said, they have a number of effects that are possible based upon the way they shape it, and that's the other thing: is the shaping capability of the wave is very broad. The parameters in the contract document, in terms of frequency.
+Right, and they have a number of, as I said, they have a number of effects that are possible based upon the way they shape it, and that's the other thing: is the shaping capability of the wave
+
+[00:56:51] Art Bell:  
+Yes.
+
+[00:56:51] Nicholas J. Begich:  
+is very broad. The parameters in the contract document, in terms of frequency.
 
 [00:56:57] Art Bell:  
 I don't want to get too. I don't want to get too technical. We have a slight lay, so we have to be careful here, doctor. I don't want to get too technical, but I assume they can configure the antenna array to deliver, depending on how they feed it, these differing patterns. Is that correct?
@@ -1383,10 +1389,16 @@ Any progress?
 It has been developed. It's not being produced as of yet. You know, everyone that's on our mailing list, which is everyone that's ever bought a book from us, will have access to that as soon as it's available, and we'll also make it known to Art that it is available when it is on the market. I've gotten an opportunity to meet with Patrick Flanagan, talk with Patrick about the devices. They, you know, the technology's there. He's got a prototype of a personal device for that purpose, and the home unit is just a basic principle applied on a little.
 
 [03:01:19] Art Bell:  
-Well, okay, that brings me to a question, Doctor. Thank you, caller. Good question. What kind of levels of white noise generation per millimeter do you think you would need? To let me
+Well, okay, that brings me to a question, Doctor. Thank you, caller. Good question. What kind of levels of white noise generation per millimeter do you think you would need to-
 
 [03:01:34] Nicholas J. Begich:  
-Describe it the way he described it to me, okay? Because again, we're moving out of my area. But let me describe it. First of all, for the kinds of things that we'd be protecting against, would be ELF in terms of the kinds of ELF power densities that would be relatively low, the kind that would be affecting, say, behavior and health, and also this would also guard against ELF generated from other sources, not necessarily just HAARP, but we're talking about those power line transmissions and that kind of ELF generation. And what he described, I'll describe the circuit because how it matches up. That is getting out of my area again, but let me describe it as he described it to me. And people with electronics background would be able to figure out how to build one of these if they wanted to build one on their own.
+Let me describe it the way he described it to me, okay?
+
+[03:01:37] Art Bell:  
+Sure.
+
+[03:01:37] Nicholas J. Begich:  
+Because again, we're moving out of my area. But let me describe it. First of all, for the kinds of things that we'd be protecting against, would be ELF in terms of the kinds of ELF power densities that would be relatively low, the kind that would be affecting, say, behavior and health, and also this would also guard against ELF generated from other sources, not necessarily just HAARP, but we're talking about those power line transmissions and that kind of ELF generation. And what he described, I'll describe the circuit because how it matches up. That is getting out of my area again, but let me describe it as he described it to me. And people with electronics background would be able to figure out how to build one of these if they wanted to build one on their own.
 
 [03:02:20] Art Bell:  
 Sure.
@@ -1446,7 +1458,19 @@ Yeah. Is there any connection?
 You know, it's again one of those questions that that comes up now during that particular period of time. There was a scheduled test of HAARP, but whether or not it was firing at that specific moment where we started having those power outages. Again, without that independent monitoring, we can't answer the question. We know that it was scheduled to be firing during that period, but it's intermittent. It's not always like kept on continuously. And without that independent monitoring, we cannot make those you know those statements that says, hey, this was it. Could it have been? Absolutely. With what we know, it could have been. But we just we just don't have enough independent.
 
 [03:05:57] Art Bell:  
-Very interesting theory, though, because I'm well aware of the fact that during intense magnetic storms, entire power grids are overloaded. Breakers go. Lots of things go down. A magnetic storm disruption on the sun can cause voltage spikes in long lines that absolutely blow your mind, and if HAARP indeed is a small leverage for a big occurrence, then it's not beyond reason, is it?
+Very interesting theory, though, because I'm well aware of the fact that during intense magnetic storms, entire power grids are overloaded. Breakers go. Lots of things go down. A magnetic storm disruption on the sun can cause voltage spikes in long lines that
+
+[03:06:17] Nicholas J. Begich:  
+Yep.
+
+[03:06:17] Art Bell:  
+absolutely blow your mind,
+
+[03:06:19] Nicholas J. Begich:  
+Yep.
+
+[03:06:19] Art Bell:  
+and if HAARP indeed is a small leverage for a big occurrence, then it's not beyond reason, is it?
 
 [03:06:25] Nicholas J. Begich:  
 That's right, and this is the kind of thing that was attributed to the woodpecker signal happening at one point in Canada.

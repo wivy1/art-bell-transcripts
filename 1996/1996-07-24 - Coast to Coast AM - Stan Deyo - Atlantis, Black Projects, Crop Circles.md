@@ -197,13 +197,13 @@ Well, he's going to speak on a number of things. One of them relating to a moon 
 Ah, yeah, because it changed a lot on the terrain between the missions. Is that the one?
 
 [00:25:20] Art Bell:  
-Well, they may have. I can't talk about it, Stan, on the air. Right.
+Well, they may have. I can't talk about it, Stan, on the air.
 
 [00:25:24] Stan Deyo:  
-Right.
+Right. Right. Right. Right. Okay.
 
 [00:25:25] Art Bell:  
-Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What do you know about Atlantis?
+Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What do you know about Atlantis?
 
 [00:25:34] Stan Deyo:  
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.
@@ -754,13 +754,16 @@ And so it really is getting pretty deep. This is getting a lot of fun. Sometimes
 Well, I yeah, I think it'll be less of a burden soon. I think you've probably made enough noise. They're going to have to do something now. Just one technical point: you don't necessarily have to put the high voltage on a structure like that. You can ring it at a certain frequency, and it will start to convert ambient energy into electricity and develop the high voltage itself.
 
 [01:05:12] Art Bell:  
-That's right on target with what people have been saying. All right, very good. Let us go back to the phones. First-time caller line, you're on the air with Stan Deyo in Perth, Australia.
+That's right on target with what people have been saying. All right, very good. Let us go back to the phones. First-time caller line, you're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [01:05:21] Caller 10:  
+Yes, hello. Stan-
+
+[01:05:23] Stan Deyo:  
 Hello.
 
 [01:05:24] Art Bell:  
-Yes. Hello. Hello. Yes, sir. Where are you?
+Yes, sir. Where are you?
 
 [01:05:26] Caller 10:  
 I'm from Portland, Oregon.
@@ -2508,7 +2511,13 @@ Well, maybe it'd be nice. I hope I'm in an area where I can see him. I'm sure I 
 Oh yeah, about 2 miles or more of concourse there.
 
 [02:25:38] Art Bell:  
-Oh man. All right, my friend. Thank you. Okay. Bye. Take care of that, St. Louis, west of the Rockies. You're on the air. Hi.
+Oh man. All right, my friend. Thank you.
+
+[02:25:41] Caller 36 (Mike):  
+Okay. Bye.
+
+[02:25:42] Art Bell:  
+Take care of that, St. Louis, west of the Rockies. You're on the air. Hi.
 
 [02:25:47] Caller 37:  
 I was just wondering who exactly was that Stan Deyo guy? I'm not quite sure that I know.
@@ -2745,10 +2754,16 @@ Hi, Art.
 Yes, sir.
 
 [02:33:29] Caller 41 (Jim):  
-Art, this is Jim, Farmington.
+Art, this is Jim, Farmington,
 
 [02:33:31] Art Bell:  
-Yes. Okay.
+Yes.
+
+[02:33:31] Caller 41 (Jim):  
+New Mexico.
+
+[02:33:32] Art Bell:  
+Okay.
 
 [02:33:33] Caller 41 (Jim):  
 I love your show. Listen to it every night. Really keeps me going through the hours here at work.
@@ -3663,7 +3678,13 @@ Take care. If you can tell us what station you're on, that helps. First-time cal
 Hi, Art.
 
 [03:04:02] Art Bell:  
-Hello. Yes, sir.
+Hello.
+
+[03:04:03] Caller 53:  
+Wrong line.
+
+[03:04:03] Art Bell:  
+Yes, sir.
 
 [03:04:04] Caller 53:  
 Wrong line. Sorry.

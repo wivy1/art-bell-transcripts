@@ -1491,10 +1491,10 @@ Okay. Where are you?
 I'd rather not say, and rather not give a name either. I'm an ex-marine, and I was in a helicopter squadron. Once every year, for two weeks, you'll have a deployment to Long Island.
 
 [02:01:42] Art Bell:  
-Right. Okay.
+Right.
 
 [02:01:44] Caller 17:  
-For purposes of [unclear: Musak] training.
+Okay, for purposes of MEU(SOC) training.
 
 [02:01:46] Art Bell:  
 Well, we know there were live fire exercises going on.

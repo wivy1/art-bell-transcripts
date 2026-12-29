@@ -326,7 +326,13 @@ Oh, we'll be watching.
 Pick some tape in and roll tape because as you know with Pathfinder there were cool things around that lander in '97 and they changed.
 
 [00:16:45] Art Bell:  
-So everybody roll your tape. Exactly. All right. I was watching CNN when they were discussing the possibility of life, past or present or whatever, on Mars, and the scientist being interviewed said it's wonderful. He said it's almost theological. And boy, that one stopped me cold in my tracks. It's almost theological. Well, we're getting close.
+So everybody roll your tape.
+
+[00:16:47] Richard C. Hoagland:  
+Exactly.
+
+[00:16:47] Art Bell:  
+All right. I was watching CNN when they were discussing the possibility of life, past or present or whatever, on Mars, and the scientist being interviewed said it's wonderful. He said it's almost theological. And boy, that one stopped me cold in my tracks. It's almost theological. Well, we're getting close.
 
 [00:17:11] Art Bell:  
 How's it? How's it theological?

@@ -1200,7 +1200,13 @@ All right.
 Monster on the lake.
 
 [01:15:27] Art Bell:  
-Yes, sir. Oh, yeah! Such a big monster. Oh, here. You know, we get reports. I'm. I kid you not, of be of three we being heard in Wyoming, Nebraska.
+Yes, sir. Oh, yeah! Such a big monster.
+
+[01:15:31] Caller 10:  
+Oh, it is.
+
+[01:15:31] Art Bell:  
+You know, we get reports. I'm. I kid you not, of be of three we being heard in Wyoming, Nebraska.
 
 [01:15:40] Caller 10:  
 Quite true.
@@ -2228,7 +2234,19 @@ I'd love to.
 All right. In Ohio, you are holding, and we'll be back.
 
 [02:04:12] Art Bell:  
-Live, unscreened, unpredictable talk radio in the nighttime, right here, and we'll talk about anything you want to talk about. I've got a caller holding on line one, so let me take care of business here. You're on the air. Hi. All right. Yes, sir. You're back back on the air again.
+Live, unscreened, unpredictable talk radio in the nighttime, right here, and we'll talk about anything you want to talk about. I've got a caller holding on line one, so let me take care of business here. You're on the air. Hi.
+
+[02:04:27] Caller 21:  
+Art.
+
+[02:04:28] Art Bell:  
+Yes, sir. You're back-
+
+[02:04:28] Caller 21:  
+Okay, sorry.
+
+[02:04:29] Art Bell:  
+Back on the air again.
 
 [02:04:29] Caller 21:  
 Okay. We were talking about all the hate nonsense.
@@ -3392,10 +3410,10 @@ Yes.
 Did you know that Editor's Note had not won a race in nine races?
 
 [02:58:30] Art Bell:  
-I I did know that. Yes. Okay.
+I I did know that. Yes.
 
-[02:58:32] Caller 39:  
-Yeah, that was very interesting when I saw that.
+[02:58:31] Caller 39:  
+Okay. Yeah, that was very interesting when I saw that.
 
 [02:58:33] Art Bell:  
 I know. I hope that man will contact me. We'll get him on the air.

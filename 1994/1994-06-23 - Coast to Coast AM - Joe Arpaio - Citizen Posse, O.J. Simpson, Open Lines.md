@@ -1376,7 +1376,7 @@ Hold on, let me go inside. I'm out watching the moon. Sorry.
 It is a beautiful moon, and it is a beautiful night. And as far as I'm concerned, you could stay out there.
 
 [01:31:35] Caller 19 (Sean):  
-Oh, okay. Well, I don't know. I live on a busy street here in Missoula. Anyways, for the sheriff, I'm really glad to hear that. It's about time that [unclear: Susan] start taking over this country.
+Oh, okay. Well, I don't know. I live on a busy street here in Missoula. Anyways, for the sheriff, I'm really glad to hear that. It's about time that citizens start taking over this country.
 
 [01:31:46] Art Bell:  
 Yeah, wasn't that quite an interview?
@@ -2212,7 +2212,7 @@ Boy, for a full moon night, you should have a serious show going tonight.
 Yep.
 
 [02:05:54] Caller 31:  
-Yeah, I faxed you earlier about a fax I sent you last month, to lighten things up here a little bit about the infamous ‘they,’ and kind of wanted to apologize for them taking the [unclear: wrath bites] and then all them rabbits after your cable.
+Yeah, I faxed you earlier about a fax I sent you last month, to lighten things up here a little bit about the infamous ‘they,’ and kind of wanted to apologize for them taking the wrath by sending all them rabbits after your cable.
 
 [02:06:10] Art Bell:  
 Well, you're right about it being serious tonight, sir. It is. There's a lot of serious stuff going on. Did you hear the sheriff?

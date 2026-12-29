@@ -512,7 +512,13 @@ So what we did at the time, in order to basically conceal the location, because 
 Sure.
 
 [00:59:20] Boris Said:  
-We filmed these guys rappelling down that shaft, which actually led nowhere. The well is accessible by a fairly rickety and dangerous ladder, and the well is, I would say, 120 meters west and slightly south of that shaft.
+We filmed these guys rappelling down that shaft, which actually led nowhere.
+
+[00:59:26] Art Bell:  
+Okay.
+
+[00:59:26] Boris Said:  
+The well is accessible by a fairly rickety and dangerous ladder, and the well is, I would say, 120 meters west and slightly south of that shaft.
 
 [00:59:42] Art Bell:  
 All right, hold it right there, and we'll pick up when we get back. All right, now the first photograph you'll see is of this home crew standing by this immense cavern, which you can readily see would be hidden by those normal tourists around the Great Pyramid. And the second picture you'll see is of somebody rappelling down the side of this immense cavern, which Boris has just told us leads absolutely nowhere. When we come back, we'll find out exactly where we're going next. This is Coast to Coast.

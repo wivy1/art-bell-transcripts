@@ -1071,7 +1071,19 @@ All right. I personally have very strong feelings against suicide and would not 
 I agree.
 
 [01:24:36] Art Bell:  
-However, it is my view, Guy, that if somebody is sitting out there in a terminal condition, racked with pain, absolutely is going to die a very agonizing and painful death. I'm a libertarian. As far as I'm concerned, if they make and they can make a rational decision to take their own life, that is their business, not mine and not the government's. That's right, or any other body. I agree. Okay. Wildcard line, you're on the air with Guy Finley. Good morning. Hello. Hello. Yes, sir. You're on the air. Where are you?
+However, it is my view, Guy, that if somebody is sitting out there in a terminal condition, racked with pain, absolutely is going to die a very agonizing and painful death. I'm a libertarian. As far as I'm concerned, if they make and they can make a rational decision to take their own life, that is their business, not mine and not the government's.
+
+[01:25:04] Guy Finley:  
+That's right, or any other body. I agree.
+
+[01:25:08] Art Bell:  
+Okay. Wildcard line, you're on the air with Guy Finley. Good morning. Hello.
+
+[01:25:15] Caller 2:  
+Hello.
+
+[01:25:16] Art Bell:  
+Yes, sir. You're on the air. Where are you?
 
 [01:25:19] Caller 2:  
 First call, Champaign, Illinois.
@@ -1125,7 +1137,19 @@ No,
 Because I'm measuring myself. I'm knowing who I am by looking at what other people are doing towards me or thinking about me. That is what Art said. Putting a victim label on your forehead.
 
 [01:28:28] Art Bell:  
-Are you a salesman? No. No. Okay. Well, that that was the example you used. Yes. All right. And it's a pretty good one. Now, let's say there was there are several salesmen. I remember Death of a Salesman. You remember that? Mm-hmm. They all wallowed in jealousies and worries about each other. They were growing older and weaker, and very in a very competitive situation. Now, my reaction in a competitive situation like that, if somebody wronged me, would be to go out and sell the hell out of things until I won the car or I won the prize or I got whatever I got. That would be my rational reaction to being wronged. That's what I call a rational reaction to being wronged.
+Are you a salesman?
+
+[01:28:29] Caller 2:  
+No.
+
+[01:28:29] Art Bell:  
+No. Okay. Well, that that was the example you used.
+
+[01:28:32] Caller 2:  
+Yes.
+
+[01:28:32] Art Bell:  
+All right. And it's a pretty good one. Now, let's say there was there are several salesmen. I remember Death of a Salesman. You remember that? Mm-hmm. They all wallowed in jealousies and worries about each other. They were growing older and weaker, and very in a very competitive situation. Now, my reaction in a competitive situation like that, if somebody wronged me, would be to go out and sell the hell out of things until I won the car or I won the prize or I got whatever I got. That would be my rational reaction to being wronged. That's what I call a rational reaction to being wronged.
 
 [01:29:17] Caller 2:  
 Yeah,
@@ -2109,7 +2133,13 @@ To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area 
 That's what it is, all right. Good morning. And if all the clouds and the rain weren't there, I suspect we'd have a nice, clear desert night, and it would be sand, not mud. But that's not the case, as the tropical storm spreads itself out. All right. Ramona wanted to add that any of you with additional questions, and I can understand you might have some, you should address them to Cruise Masters now through the weekend and or whenever you leave. And you can reach Cruise Masters at 1-800-848-7120. That's 1-800-848-7120. We're preparing to embark on a fairly serious journey here. East of the Rockies, you're on the air. Hi.
 
 [02:46:43] Caller 13 (Brian):  
-Hello, Art. Hello. Hi. Change your voice here. This is Brian from Philadelphia.
+Hello, Art.
+
+[02:46:44] Art Bell:  
+Hello.
+
+[02:46:44] Caller 13 (Brian):  
+Hi. Change your voice here. This is Brian from Philadelphia.
 
 [02:46:47] Art Bell:  
 Hi, Brian.

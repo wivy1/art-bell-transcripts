@@ -1468,10 +1468,10 @@ What is it?
 It's the actually the heartbeat of the Earth is increasing in frequency or in beating faster, and that's something to do with our vibrational frequency that we're trying to accelerate and you know, vibrate at a higher level. So I really believe all that stuff is true. I do. I'm not into all of the New Age things because I don't have time to really educate myself on them because I you know tied to UFO phenomena. But I believe that there's a lot of truth in all of this.
 
 [01:19:28] Art Bell:  
-Well, I've heard about the heartbeat of the earth. I know there is a resonance frequency, and so I too am not into all of this new age stuff. But I have been a talk host for well over a decade now, and I observe this change that we're going through. East of the Rockies, you're on the air with Joyce Murphy and Art Bell.
+Well, I've heard about the heartbeat of the earth. I know there is a resonance frequency, and so I too am not into all of this new age stuff. But I have been a talk host for well over a decade now, and I observe this change that we're going through. East of the Rockies, you're on the air with Joyce Murphy and Art Bell. Hi.
 
 [01:19:50] Caller 11 (Charlie):  
-Hi. Hi.
+Hi.
 
 [01:19:50] Art Bell:  
 Where are you, sir?
@@ -2915,10 +2915,7 @@ Yes.
 And to be so inhumane.
 
 [02:24:01] Art Bell:  
-Well, I look. I don't. All right, thank you. I don't know for sure that the government did anything. I have no proof of that. But with respect to past actions by the government, yeah, the government is people. I mean, ultimately, somebody's got to push a button, pull a switch, yank a lever, do something that is going to spray something or another onto the civilian population. Could you do that? Are you surprised that there are people out there who can do that?
-
-[02:24:34] Art Bell:  
-I am. We'll be right back.
+Well, I look. I don't. All right, thank you. I don't know for sure that the government did anything. I have no proof of that. But with respect to past actions by the government, yeah, the government is people. I mean, ultimately, somebody's got to push a button, pull a switch, yank a lever, do something that is going to spray something or another onto the civilian population. Could you do that? Are you surprised that there are people out there who can do that? I am. We'll be right back.
 
 [02:24:46] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -3059,10 +3056,10 @@ Thanks, Cindy.
 Okay.
 
 [02:29:40] Art Bell:  
-See you later, Cindy. Right here in Pahrump. Figure the odds of that. One night, I've got to do it again. Open a Pahrump line. There are strange people here. I say that affectionately. The people who live in Pahrump, Nevada, are independent, a little different. I mean, you've got to be. This is like the last frontier. I have heard there is a meteor shower going on. As a matter of fact, my wife said something about it on the way back. She took my mom to the airport. She's safely on her way, I trust now. And said there was a meteor shower going on. So I guess I'm going to have to go out and take a look. East of the Rockies, you're on the air.
+See you later, Cindy. Right here in Pahrump. Figure the odds of that. One night, I've got to do it again. Open a Pahrump line. There are strange people here. I say that affectionately. The people who live in Pahrump, Nevada, are independent, a little different. I mean, you've got to be. This is like the last frontier. I have heard there is a meteor shower going on. As a matter of fact, my wife said something about it on the way back. She took my mom to the airport. She's safely on her way, I trust now. And said there was a meteor shower going on. So I guess I'm going to have to go out and take a look. East of the Rockies, you're on the air. Hi.
 
 [02:30:29] Caller 34:  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
 [02:30:30] Art Bell:  
 Yes, sir.
@@ -3773,10 +3770,10 @@ Yeah.
 So very- It happens very frequently.
 
 [03:06:41] Art Bell:  
-Well, I don't know how that exactly relates to OBEs. Thank you. I do know this. I have the ability to wake up, and I think a lot of people can do this. I can program myself to wake up exactly when I want to, to the minute. If I decide before I go to sleep I want to be up at a certain time, I wake up, I look at the clock, and it's like an internal alarm clock went off. Now I've only been able to do that as an adult. When I was a child, you couldn't get me out of bed with a stick of dynamite. I mean, I could sleep through people pounding on me, and I was always late to this or that because I would oversleep, and I-I for the life of me, alarm clocks-they meant nothing. I would either turn them off and not remember that I did it. But now, as an adult, the exact opposite. I can wake up like that on a dime. West of the Rockies, you're on the air.
+Well, I don't know how that exactly relates to OBEs. Thank you. I do know this. I have the ability to wake up, and I think a lot of people can do this. I can program myself to wake up exactly when I want to, to the minute. If I decide before I go to sleep I want to be up at a certain time, I wake up, I look at the clock, and it's like an internal alarm clock went off. Now I've only been able to do that as an adult. When I was a child, you couldn't get me out of bed with a stick of dynamite. I mean, I could sleep through people pounding on me, and I was always late to this or that because I would oversleep, and I-I for the life of me, alarm clocks-they meant nothing. I would either turn them off and not remember that I did it. But now, as an adult, the exact opposite. I can wake up like that on a dime. West of the Rockies, you're on the air. Hi.
 
 [03:07:46] Caller 44:  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
 [03:07:47] Art Bell:  
 Yes, sir.

@@ -175,7 +175,7 @@ Well, thank you very much, Bob. As a matter of fact, I recall the newspaper head
 Good morning to you. This is Kathleen, Houston.
 
 [00:30:52] Art Bell:  
-Houston. Oh yes. Hey, have you seen any of those ants? I was reading.
+Houston. Oh yes. Hey, have you seen any of those ants? I was reading about-
 
 [00:30:56] Caller 3 (Kathleen):  
 No, that's what I couldn't understand. Did he say the lady was from Pearland? Is that what he said?
@@ -474,7 +474,7 @@ If I were an epidemiologist, and I'm on your show right now, I would just simply
 Unless it's famine, Ed. Unless people are virtually starving to death.
 
 [01:01:03] Edward A. Dames:  
-Well, if people are hungry, that depresses their immune system, and any disease will take them down faster. The same way as plants, plant diseases. Let's not forget, in terms of phytopathology and plant disease, plants, the immune system of many of our food crops are being suppressed now because of climate, and they're susceptible to fungi and some hard hitting other plant diseases as well. So we're in for or Mr. Toad's wild ride here. And as you were saying earlier in the show, I caught the first hour. It is going to be very difficult for us spoiled Americans to countenance this. I live now on the Russian border in Ukraine. I have a U.S. headquarters in Sacramento. That's where I'm at now. But I live in Ukraine, and when the Soviet Union collapsed there, it was not much of anything to anyone there because they would go to the stores and it would be business as usual. You were lucky to find anything in the stores, especially something that you wanted. And when the economy collapsed, people lived off out of the gardens anyway. So what the heck? But in the United States, uh huh, we are spoiled.
+Well, if people are hungry, that depresses their immune system, and any disease will take them down faster. The same way as plants, plant diseases. Let's not forget, in terms of phytopathology and plant disease, plants, the immune system of many of our food crops are being suppressed now because of climate, and they're susceptible to fungi and some hard hitting other plant diseases as well. So we're in for or Mr. Toad's wild ride here. And as you were saying earlier in the show, I caught the first hour. It is going to be very difficult for us spoiled Americans to countenance this. I live now on the Russian border in Ukraine. I have a U.S. headquarters in Sacramento. That's where I'm at now. But I live in Ukraine, and when the Soviet Union collapsed there, it was not much of anything to anyone there because they would go to the stores and it would be business as usual. You were lucky to find anything in the stores, especially something that you wanted. And when the economy collapsed, people lived off out of the gardens anyway. So what the heck? But in the United States, uh-uh. We are spoiled.
 
 [01:02:09] Art Bell:  
 We are, and I have great doubts about how many will react to very, very difficult times. We simply have not had them.

@@ -1089,10 +1089,22 @@ This is how it's done in remote viewing, folks. A number is assigned to a projec
 Well, mind, unconscious knows everything. You can't fool—conscious awareness is just the tip of the iceberg.
 
 [01:12:38] Art Bell:  
-So that's all you gave him? That number you just gave us?
+So that's all you gave him?
+
+[01:12:40] Edward A. Dames:  
+That's cor-
+
+[01:12:40] Art Bell:  
+Was that- that number you just gave us?
 
 [01:12:42] Edward A. Dames:  
-Right. And from that, he came up with—he knew in a matter of 20 minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
+Right.
+
+[01:12:43] Art Bell:  
+And from that, he came up with-
+
+[01:12:45] Edward A. Dames:  
+He knew in a matter of 20 minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
 
 [01:13:44] Art Bell:  
 Yeah.
@@ -1401,7 +1413,13 @@ All right. Well, a year, maybe a year, huh?
 I'd say at the most.
 
 [01:32:23] Art Bell:  
-At the most, that's very close in. All right, black mold.
+At the most, that's very close in.
+
+[01:32:26] Edward A. Dames:  
+Mm-hmm.
+
+[01:32:27] Art Bell:  
+All right, black mold.
 
 [01:32:29] Edward A. Dames:  
 This is a big one because it's happening now, and it's a. I want to alert people to this. It's very, very important because of all the hurricanes and the water problems in the eastern seaboard and the Gulf Coast. This black mold problem isn't just a problem; it's deadly. There's so much mycotoxins that are being produced from this black mold, and that's the byproduct of the growth that it is going to cause death. And I'm using the D word this time. People are going to die because of this,
@@ -1488,7 +1506,7 @@ Well, you know, that's in fact any trained remote viewer if they look at that to
 You're saying they'll get the same result.
 
 [01:38:34] Edward A. Dames:  
-They'll get the same results. You know, and if the you think about 3,000, 4,000 years ago, somebody trying to describe what a television is, or what a computer is, or what a telephone is, or a car, an automobile, it's beyond their ken, but they do their best and they put it in terms that are in terms of the vernacular then. Well, well, I mean, I have the same problem with some of these ET races. You know, how do I describe what propulsion? Scientists have often asked me out in the field when we're doing proprietary ET studies. These are some of the best scientists in the U.S. and engineers. You know, Ed, what's the propulsion system behind this thing?
+They'll get the same results. You know, and if the you think about 3,000, 4,000 years ago, somebody trying to describe what a television is, or what a computer is, or what a telephone is, or a car, an automobile, it's beyond their ken, but they do their best and they put it in terms that are in terms of the vernacular then. Well, well, I mean, I have the same problem with some of these ET races. You know, how do I describe what propulsion is? Scientists have often asked me out in the field when we're doing proprietary ET studies. These are some of the best scientists in the U.S. and engineers. You know, Ed, what's the propulsion system behind this thing?
 
 [01:39:17] Art Bell:  
 Sure.

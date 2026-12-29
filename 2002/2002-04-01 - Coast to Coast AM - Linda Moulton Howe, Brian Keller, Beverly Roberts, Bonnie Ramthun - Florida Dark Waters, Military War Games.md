@@ -305,7 +305,13 @@ Well, I'll tell you something. What's so interesting is the of course the facili
 You've got me. So this was built after the movie, and it looks like the movie.
 
 [00:46:00] Bonnie Ramthun:  
-Yes. In fact, when they did the redo of NORAD, now I'm sure almost everyone knows, but for those who might have been off the planet for the last few years, NORAD is the giant underground facility in Colorado Springs. It's built inside a mountain, Cheyenne Mountain. Well, they did a redo of Cheyenne Mountain after the movie WarGames came out. Not because of the movie; it was just that time.
+Yes. In fact, when they did the redo of NORAD, now I'm sure almost everyone knows, but for those who might have been off the planet for the last few years, NORAD is the giant underground facility in Colorado Springs.
+
+[00:46:13] Art Bell:  
+Right.
+
+[00:46:13] Bonnie Ramthun:  
+It's built inside a mountain, Cheyenne Mountain. Well, they did a redo of Cheyenne Mountain after the movie WarGames came out. Not because of the movie; it was just that time.
 
 [00:46:24] Art Bell:  
 Yeah.
@@ -515,10 +521,22 @@ And there are people in Congress who revealed secrets during the Gulf War that g
 Did you give them a copy of the book to review?
 
 [00:53:29] Bonnie Ramthun:  
-I spoke quite extensively with the security director, and found exactly you know what parameters I needed to have. And he was unhappy with some of the lengths that I went to in my book, but it was not an unhappiness that he could put me in jail for. No, he wasn't happy about some of the things I did.
+I spoke quite extensively with the security director, and found exactly you know what parameters I needed to have. And he was unhappy with some of the lengths that I went to in my book, but it was not an unhappiness that he could put me in jail for.
+
+[00:53:45] Art Bell:  
+Uh-huh.
+
+[00:53:46] Bonnie Ramthun:  
+No, he wasn't happy about some of the things I did.
 
 [00:53:49] Art Bell:  
-Your books are Earthquake Games and Ground Zero.
+Your books are Earthquake Games
+
+[00:53:51] Bonnie Ramthun:  
+Yeah.
+
+[00:53:51] Art Bell:  
+and Ground Zero.
 
 [00:53:52] Bonnie Ramthun:  
 Ground Zero that came out before September 11th, so it was an unhappy coincidence of names.
@@ -539,7 +557,13 @@ Yeah.
 I'm sure your bosses, ex-bosses, were real happy about that.
 
 [00:54:37] Bonnie Ramthun:  
-Yeah. Well, especially because the scenarios that we ran, I had such fun with the scenarios. There was one scenario that we ran that I mention in the book, where England tried to take us back as a colony. We would play all sorts of different games, and the world that we created was a essentially think of it as a three-dimensional chess board. This was not a canned scenario where you just sit around and look at a computer screen.
+Yeah. Well, especially because the scenarios that we ran, I had such fun with the scenarios. There was one scenario that we ran that I mention in the book, where England tried to take us back as a colony. We would play all sorts of different games, and the world that we created was a essentially think of it as a three-dimensional chess board.
+
+[00:54:59] Art Bell:  
+Uh-huh.
+
+[00:54:59] Bonnie Ramthun:  
+This was not a canned scenario where you just sit around and look at a computer screen.
 
 [00:55:05] Art Bell:  
 Actually, it's much like chess wargaming, isn't it?
@@ -1121,7 +1145,13 @@ Right.
 And we responded. Let's say it was Iraq, and we responded with nuclear weapons. What would be the consequences of that? Do you imagine in the games you play? What? In other words, how many dead would there be in Iraq? How much territory would be unlivable for how long? That sort of thing. Would others likely get involved, or would they stand back on the sidelines, saying we don't want a piece of that action? Thank you very much.
 
 [01:28:59] Bonnie Ramthun:  
-We don't want a piece of that. What the point of nuking back is not revenge. That's not the whole idea. The whole idea of launching a nuclear assault, shall we say, is to remove the possibility of them hurting us again.
+We don't want a piece of that. What the point of nuking back is not revenge. That's not the whole idea. The whole idea of launching a nuclear assault, shall we say,
+
+[01:29:10] Art Bell:  
+Yes.
+
+[01:29:11] Bonnie Ramthun:  
+is to remove the possibility of them hurting us again.
 
 [01:29:15] Art Bell:  
 Right.
@@ -2302,8 +2332,17 @@ What is your assessment, Bonnie, of the White Plague scenario?
 [02:25:29] Art Bell:  
 White Plague.
 
+[02:25:30] Caller 4:  
+Yeah.
+
 [02:25:30] Bonnie Ramthun:  
-Is that Frank Herbert's book regarding making women sterile? Is that the
+Is that Frank Herbert's book
+
+[02:25:33] Caller 4:  
+Right.
+
+[02:25:34] Bonnie Ramthun:  
+regarding making women sterile? Is that the
 
 [02:25:37] Caller 4:  
 Well the concept that a rogue genius level molecular biologist could change the face of humanity alone?
@@ -2483,7 +2522,13 @@ To stop it.
 Yes, to stop the war.
 
 [02:33:45] Art Bell:  
-You may remember a movie in which Moscow was destroyed essentially by accident, and then New York was destroyed to prevent what otherwise would have occurred.
+You may remember a movie in which Moscow was destroyed essentially by accident,
+
+[02:33:51] Bonnie Ramthun:  
+Mm-hmm.
+
+[02:33:52] Art Bell:  
+and then New York was destroyed to prevent what otherwise would have occurred.
 
 [02:33:58] Bonnie Ramthun:  
 Right, it was a sacrifice play.

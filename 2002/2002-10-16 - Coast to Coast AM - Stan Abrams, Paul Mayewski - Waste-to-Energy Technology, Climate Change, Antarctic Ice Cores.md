@@ -1430,7 +1430,13 @@ Only a fine, obviously a finite amount, and one can use it up pretty quickly. An
 Yes, I know. And now here is one pretty far out for you, Doctor. Man has long talked about the weather and been able to do nothing about it. There's a lot of talk about man changing the climate, and I don't mean with our everyday actions of driving automobiles and the rest of that and that change that's underway. I mean actually manipulating the climate. In fact, I think it's the Air Force which has a website which claims that by the year so and so, 2050, I believe it is, they will own the weather. They will own the weather. Now, are you aware of any serious research going on that could lead to our owning the weather? I know that's a pretty wild, wild thing to say, but being able to control the weather, Doctor.
 
 [02:28:41] Paul Mayewski:  
-There are certainly claims that have been made in the past. The former Soviet Union they talked about actually reversing the flow of rivers in order to send fresh water into the Arctic and change the temperature of the Arctic. Right. Those it they could all have dramatic alternate consequences. Without you simply can't play around with a giant system like that. The probability is that it wouldn't fix anything.
+There are certainly claims that have been made in the past. The former Soviet Union they talked about actually reversing the flow of rivers in order to send fresh water into the Arctic and change the temperature of the Arctic.
+
+[02:28:57] Art Bell:  
+Right.
+
+[02:28:58] Paul Mayewski:  
+Those- it- they could all have dramatic alternate consequences without- You simply can't play around with a giant system like that. The probability is that it wouldn't fix anything. The prob-
 
 [02:29:12] Art Bell:  
 Well, you can play around with it, though. In fact, the Soviets. Now that you brought it up, even the Russians, actually, since the breakup of the Soviet Union, offered to create a cyclone for I forget Indonesia or somewhere out there in order to put out fires that were raging a couple of years ago, and said they would create the first. Well, this was in Pravda. They said they'd create the first cyclone for free to demonstrate what they would do, and then they'd charge after that. Now, that may be. That was in the mainstream press. That may be in the category of an unsupported claim. But do you think there is research going on into the possibility of doing something like this by satellite, or who knows what?
@@ -1526,7 +1532,7 @@ Doc, about four or five years ago, the NOVA television series on PBS did a show 
 Yes.
 
 [02:39:49] Caller 4:  
-Okay, so you're familiar with what I'm talking about. Yeah, you've dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if our whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked 4 or 5 degrees, it would still be happy vacation weather compared to what happened in the past?
+Okay, so you're familiar with what I'm talking about. Yeah, you've dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if I were- Oh, the whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked 4 or 5 degrees, it would still be happy vacation weather compared to what happened in the past?
 
 [02:40:30] Art Bell:  
 Is that accurate, doctor?

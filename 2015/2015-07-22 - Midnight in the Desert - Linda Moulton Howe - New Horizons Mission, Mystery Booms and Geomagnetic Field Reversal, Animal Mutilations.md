@@ -642,7 +642,13 @@ Well, very good question. I know `change.org` has had one of their submissions t
 Okay, overseas on Skype, you are on Midnight. Hi.
 
 [02:18:25] Caller 4 (Charlie):  
-Hello. Hello. How copy?
+Hello.
+
+[02:18:26] Art Bell:  
+Hello.
+
+[02:18:28] Caller 4 (Charlie):  
+How copy?
 
 [02:18:29] Art Bell:  
 Just fine. Go ahead.

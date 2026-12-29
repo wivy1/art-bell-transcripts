@@ -22,10 +22,7 @@ Now, this last Sunday on Dreamland, I interviewed the producer of the movie Some
 I thought James made a particularly compelling case for Somewhere in Time, perhaps being more than just a movie. And I would urge any of you, as I have over the years, and it's been years now, to get a chance. Go to your video store if you have one, and ask them for a movie called Somewhere in Time. You'll never be sorry. It is a remarkable, wonderful love story. It's not what I would traditionally call a chick flick because I don't gravitate toward those at all. It's for everybody, everybody. And then again, it has to do with time travel, and in a way that I suspect actually may be possible. All right, we'll be right back with open lines. It's going to be an interesting night tonight.
 
 [00:24:16] Art Bell:  
-Okay, here we go. Unscreened talk radio. Expect anything. Oh, don't forget, we're going to tell ghost stories all night, Friday night, Saturday morning. I promised you I would do that. I'm about a week late, but I'm doing it. Friday night, Saturday morning. A good night for it. Incidentally, we will tell nothing but true ghost stories. If you have one, prepare it. First-time caller line. You're on the air.
-
-[00:24:42] Art Bell:  
-Hi.
+Okay, here we go. Unscreened talk radio. Expect anything. Oh, don't forget, we're going to tell ghost stories all night, Friday night, Saturday morning. I promised you I would do that. I'm about a week late, but I'm doing it. Friday night, Saturday morning. A good night for it. Incidentally, we will tell nothing but true ghost stories. If you have one, prepare it. First-time caller line. You're on the air. Hi.
 
 [00:24:42] Caller 1 (Monty):  
 Hi. This is Monty in Linwood.

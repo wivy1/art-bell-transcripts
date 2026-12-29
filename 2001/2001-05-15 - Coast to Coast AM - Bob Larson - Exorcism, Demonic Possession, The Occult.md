@@ -1046,10 +1046,16 @@ Deception, deception.
 Deception? What kind of deception? Are you part of a curse?
 
 [01:34:56] Mary (recording):  
-Yes, yes, hundreds of years, hundreds of years, hundreds. Yeah,
+Yes, yes, hundreds of years, hundreds of years, hundreds.
 
 [01:35:00] Bob Larson (recording):  
-Came down through the family line through her brother, didn't it? Passed on to you, didn't it? Did you deceive her?
+Yeah, came down through the family line through her brother, didn't it? Passed on to you, didn't it?
+
+[01:35:03] Mary (recording):  
+Yes.
+
+[01:35:04] Bob Larson (recording):  
+Did you deceive her?
 
 [01:35:05] Mary (recording):  
 Yes. Yeah.
@@ -1661,7 +1667,13 @@ Yeah, I really enjoy your show too. Quite entertaining.
 I actually interviewed Chuck a number of years ago.
 
 [02:17:20] Caller 8:  
-You did? Oh, I missed.
+You did?
+
+[02:17:21] Art Bell:  
+Mm-hmm.
+
+[02:17:21] Caller 8:  
+Oh, I missed it.
 
 [02:17:22] Art Bell:  
 Didn't know that, huh?
@@ -1907,10 +1919,10 @@ Yeah.
 Did you?
 
 [02:33:43] Caller 13 (Brett):  
-A portion of that. Yeah.
+Yeah, I heard a portion of that.
 
 [02:33:44] Art Bell:  
-My question was, did you think he was a big fraud?
+Yeah, my question was, did you think he was a big fraud?
 
 [02:33:47] Caller 13 (Brett):  
 You know, not necessarily. I'd have to look into it more. But Bob Larson's somebody I've really looked into.

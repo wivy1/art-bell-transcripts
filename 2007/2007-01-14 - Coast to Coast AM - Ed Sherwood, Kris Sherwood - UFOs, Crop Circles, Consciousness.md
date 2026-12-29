@@ -1214,10 +1214,10 @@ Well, Mister Bell, I've never been so insulted by you in my entire life as I sta
 Insultated, buddy. Later. You know, I'm asked a lot of times if JC is real, and he is. He is real. I've had private emails from JC. I've had private emails from Edna over the years, and I know it's difficult to envision that anybody like that really does exist on the face of the earth, and makes it through more than a week with that kind of blood pressure, but apparently he does. Let's go to the wild card line and say hello in Alberta, Canada. Mark, you're on the air.
 
 [02:09:12] Caller 14 (Mark):  
-Hi there, Art. How are you? Hi.
+Hi there, Art. How are you tonight?
 
-[02:09:14] Art Bell:  
-Well, I'm all right, sir.
+[02:09:13] Art Bell:  
+Hi. Well, I'm all right, sir.
 
 [02:09:16] Caller 14 (Mark):  
 Yeah, you got me following JC there. He knows "insultated" is not a word, right?

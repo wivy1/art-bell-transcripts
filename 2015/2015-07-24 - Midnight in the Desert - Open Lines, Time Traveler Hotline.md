@@ -2556,7 +2556,13 @@ Wow.
 Okay. First of all, I got two questions. I have two questions for you, and then I will let everybody else get in because I know it's like a madhouse.
 
 [02:19:47] Art Bell:  
-It is. Go ahead. Go ahead. Questions number one, please.
+It is. Go ahead.
+
+[02:19:48] Caller 26 (Eagle):  
+It is.
+
+[02:19:48] Art Bell:  
+Go ahead. Questions number one, please.
 
 [02:19:51] Caller 26 (Eagle):  
 Number one is: Have you ever heard of a person named Freeman Fly before?

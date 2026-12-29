@@ -738,7 +738,7 @@ At least.
 But this is the astronomer, the eponymous astronomer whom the Hubble Space Telescope was named after.
 
 [00:56:30] Art Bell:  
-Thank you. Okay.
+That Hubble. Thank you. Okay.
 
 [00:56:31] Charles Seife:  
 And in the 1920s, he did some nice observations that showed that the universe was expanding. And so Einstein tried to fix his equations and realized he had made a mistake. And since then, no one figured that there would be an anti-gravity force until the late '90s, '97, '98, when scientists began to be led there, despite themselves. There was-
@@ -759,10 +759,10 @@ And by looking at these supernovae at various distances, you can measure how fas
 You're looking back 13 billion years or something like that.
 
 [00:57:37] Charles Seife:  
-Yes. Okay.
+Right.
 
 [00:57:38] Art Bell:  
-But it also means that that light emitter 13 billion years ago might now be dead as a doornail, and we might not know that for 11 billion more years or something.
+Yes. Okay. But it also means that that light emitter 13 billion years ago might now be dead as a doornail, and we might not know that for 11 billion more years or something.
 
 [00:57:52] Charles Seife:  
 That's absolutely correct. Much of what scientists are looking at in the universe has long since ceased to exist.

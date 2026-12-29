@@ -1583,7 +1583,19 @@ All right. I've had a lot of people talk to me about a pole shift. I've had a lo
 Well, that's a fast answer. 12.5 degrees?
 
 [01:57:35] Edward A. Dames:  
-Yes, temporarily inside the magnetic, the actual core of the Earth would shift 12.5 degrees, and that would cause the Earth to wobble. When the coefficient of friction, as you know, between the magma, the loose inside of the Earth, and the mantle isn't matched. I'm sure you're familiar with the example of this. If you take an uncooked egg, a chicken's egg, and you spin it on a table, there's a moment where the yolk and the albumen catches up with the shell.
+Yes, temporarily inside the magnetic, the actual core of the Earth would shift 12.5 degrees, and that would cause the Earth to wobble. When the coefficient of friction, as you know, between the magma, the loose inside of the Earth, and the mantle isn't matched. I'm sure you're familiar with the example of this. If you take an uncooked egg, a chicken's egg,
+
+[01:58:02] Art Bell:  
+Yes.
+
+[01:58:02] Edward A. Dames:  
+And you spin it on a table,
+
+[01:58:04] Art Bell:  
+Yes.
+
+[01:58:05] Edward A. Dames:  
+There's a moment where the yolk and the albumen catches up with the shell.
 
 [01:58:10] Art Bell:  
 That's right.

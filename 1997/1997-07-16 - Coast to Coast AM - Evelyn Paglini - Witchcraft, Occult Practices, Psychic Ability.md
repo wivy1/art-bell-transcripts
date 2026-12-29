@@ -14,10 +14,10 @@ Thank you, and welcome to you.
 Your doctorate is in parapsychology, is that correct?
 
 [00:09:51] Evelyn Paglini:  
-That's one of them,
+That's one of them, yes.
 
 [00:09:52] Art Bell:  
-Yes. Mm-hmm. I probably, according to the literature I've here, I mischaracterized you. You called in that night that I was calling for the cauldron stirring, broom riding witch. You remember that?
+Mm-hmm. I probably, according to the literature I have here, I mischaracterized you. You called in that night that I was calling for the cauldron stirring, broom riding witch. You remember that?
 
 [00:10:05] Evelyn Paglini:  
 Yes, I do, sir.
@@ -1682,7 +1682,13 @@ Okay, fire away.
 And I was just asking. I had y'all were talking in the first part of the show about something about being Catholic or something.
 
 [02:34:05] Art Bell:  
-Well, what do you mean being Catholic? Yeah. Evelyn's background is as a Catholic, is what she said. What is it you want to know?
+Well, what do you mean being Catholic?
+
+[02:34:06] Caller 11:  
+Yeah.
+
+[02:34:07] Art Bell:  
+Evelyn's background is as a Catholic, is what she said. What is it you want to know?
 
 [02:34:14] Caller 11:  
 Well, does she proclaim herself as a Christian?

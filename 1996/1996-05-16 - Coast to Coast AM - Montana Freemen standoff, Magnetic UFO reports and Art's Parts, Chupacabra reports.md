@@ -1589,10 +1589,10 @@ Mm.
 You know something? I am honestly sick and tired of listening to these extremist people calling in, defending the Montana types. You know something, Mike. One of my heroes was a guy named William Tecumseh Sherman. I don't know if you're familiar with that, but he was an individual in time of the Civil War who understood the fact that when the government is threatened with violence, that you have to react violently. I do not believe that any government can stand that allows people to snub their nose at it for two months.
 
 [01:53:28] Art Bell:  
-I don't
+Yeah, it's a legit-
 
 [01:53:29] Caller 27 (Charlie Liberal):  
-Believe that.
+I don't believe that.
 
 [01:53:30] Art Bell:  
 It is a legitimate problem. I agree.

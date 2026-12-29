@@ -686,7 +686,13 @@ You know, I looked back up, and the impression that I get was as if you're in a 
 Could you judge altitude and by that have a guess at how many other people might have seen this?
 
 [00:31:42] Caller 4:  
-Oh man, I okay. I'm right over the flight path, going into Dulles, and it was maybe that altitude of where the planes are, roughly that speed, maybe higher though. I mean, for all I know, they were way, way up.
+Oh man, I okay. I'm right over the flight path, going into Dulles, and it was maybe that altitude of where the planes are,
+
+[00:31:49] Art Bell:  
+Yeah.
+
+[00:31:49] Caller 4:  
+roughly that speed, maybe higher though. I mean, for all I know, they were way, way up.
 
 [00:31:56] Art Bell:  
 Then a whole lot of people should have seen.
@@ -1919,8 +1925,14 @@ The speed shows that they're actually capable of reasoning at a rate that makes 
 [01:22:07] Art Bell:  
 And what kind of venue would this race be conducted on? Certainly not the highways of Nevada, or is it?
 
+[01:22:14] Ron Fink:  
+Well, we are negotiating
+
+[01:22:16] Art Bell:  
+Yes.
+
 [01:22:16] Ron Fink:  
-Well, we are negotiating with cities. Las Vegas is among them, and we are going to begin and end in Las Vegas, probably.
+with, with cities. Las Vegas is among them, and we are going to begin and end in Las Vegas, probably.
 
 [01:22:27] Art Bell:  
 Oh,
@@ -2199,13 +2211,19 @@ That's right.
 Yeah. Okay.
 
 [01:33:44] Ron Fink:  
-And actually, we have an old '57 Pontiac that has grill work that looks a lot like Christine.
+And actually, we have an old '57 Pontiac
 
-[01:33:54] Art Bell:  
-Yeah,
+[01:33:49] Art Bell:  
+Uh-huh.
+
+[01:33:50] Ron Fink:  
+that has grill work that looks a lot like Christine.
+
+[01:33:53] Art Bell:  
+Yeah. And so-
 
 [01:33:56] Ron Fink:  
-And so we also have three dune buggies.
+We also have three dune buggies.
 
 [01:33:59] Art Bell:  
 Three dune buggies. And so, all right. So what these cameras are taking in, whatever they're taking in, and making what kind of decisions at the level you're at now?
@@ -3153,7 +3171,19 @@ Let's say that the insurance companies are charging you $150 a month for your in
 Okay,
 
 [02:26:11] Ron Fink:  
-And you have an accident rate. That means that, according to their actuarial tables, they're going to have to pay out an average of $125 over the next five years. So they're making a $25-a-month profit. Let's just throw that up in the air.
+And you have an accident rate. That means that, according to their actuarial tables, they're going to have to pay out an average of $125 over the next five years.
+
+[02:26:21] Art Bell:  
+All right.
+
+[02:26:21] Ron Fink:  
+So they're making a $25-a-month profit.
+
+[02:26:23] Art Bell:  
+Yeah.
+
+[02:26:23] Ron Fink:  
+Let's just throw that up in the air.
 
 [02:26:27] Art Bell:  
 All right.

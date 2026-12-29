@@ -1018,10 +1018,16 @@ Yeah. Aunts, uncles, the whole nine yards.
 Yeah. Pardon me.
 
 [00:53:04] Caller 1:  
-Aunts, uncles.
+Aunts, uncles, the whole nine yards.
 
 [00:53:05] Art Bell:  
-Aunts, uncles, and the other lots of relatives in Tennessee. Nearly everybody in Tennessee is a relative. Anyway, your mom, your dad, are they alive?
+Aunts, uncles, and the- lots, lots of relatives in Tennessee.
+
+[00:53:09] Caller 1:  
+Uh-huh.
+
+[00:53:09] Art Bell:  
+Nearly everybody in Tennessee is a relative. Anyway, your mom, your dad, are they alive?
 
 [00:53:16] Caller 1:  
 My mother is. As far as my real father, I have no idea.
@@ -1042,7 +1048,16 @@ Definitely.
 Prove it.
 
 [00:53:27] Caller 1:  
-Okay. Wow, aren't you shrewd? Okay, that is a slick one, Art. I'll give you that.
+Okay.
+
+[00:53:28] Albert Taylor:  
+Wow, Art, you're shrewd!
+
+[00:53:31] Caller 1:  
+Okay, that is a slick one, Art. Yeah, I'll give you that.
+
+[00:53:33] Albert Taylor:  
+That was pretty shrewd, Art.
 
 [00:53:34] Art Bell:  
 It's not mine. It came from the movie Contact.
@@ -1393,10 +1408,7 @@ Well, I tell you, most of the people. This is what that's interesting. I'm glad 
 Well, when I get up there, Al, I'm not even going to. I'm just going to. I'm going to bypass the whole life review because I know I'm in deep doo-doo, and I'm just going to plead nolo contendere and send me straight down.
 
 [01:09:12] Albert Taylor:  
-You can't do that.
-
-[01:09:14] Albert Taylor:  
-If you believe in reincarnation, the past life review is very instrumental in helping you pick out the next life.
+You can't do that, Art. If you believe in reincarnation, the past life review is very instrumental in helping you pick out the next life.
 
 [01:09:20] Art Bell:  
 All right. Well, here's some people who don't believe in that kind of stuff. A first-time caller line. You're on the air with Al Taylor. Hi.

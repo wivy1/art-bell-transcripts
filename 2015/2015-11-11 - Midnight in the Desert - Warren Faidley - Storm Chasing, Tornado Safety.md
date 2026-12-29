@@ -1199,7 +1199,13 @@ Yes,
 Is he trying to make a case that it was an inside job? Is that the sort like the bottom line?
 
 [02:03:15] Caller 12:  
-He coined that phrase, actually. Yeah, he sure did in regards to 9/11, and I just think it honestly. I just think it'd be a fascinating interview between you two. I know he holds you in high esteem, and I just if I could pick one person you could interview, I think it would be him. And just one more thing, I know the JFK assassination anniversary is coming up, and there's this lady out there named Judyth Vary Baker. She has a book called Me and Lee, and she claims that's Lee Harvey Oswald's girlfriend. And I've listened to her on interviews, different areas, and she's got interesting information. They have these conferences coming up here.
+He coined that phrase, actually.
+
+[02:03:20] Art Bell:  
+Did he?
+
+[02:03:20] Caller 12:  
+Yeah, he sure did in regards to 9/11, and I just think it honestly. I just think it'd be a fascinating interview between you two. I know he holds you in high esteem, and I just if I could pick one person you could interview, I think it would be him. And just one more thing, I know the JFK assassination anniversary is coming up, and there's this lady out there named Judyth Vary Baker. She has a book called Me and Lee, and she claims that's Lee Harvey Oswald's girlfriend. And I've listened to her on interviews, different areas, and she's got interesting information. They have these conferences coming up here.
 
 [02:03:58] Art Bell:  
 All right, listen, brother. I've got to run. We're in a break, but you know, Alex is an interesting, energetic guy. Now he has talked about conspiracy theories. Have they yet been proven to be true? I don't know. I'm not immune. I think of them myself personally. I think 9/11 was an outside job.

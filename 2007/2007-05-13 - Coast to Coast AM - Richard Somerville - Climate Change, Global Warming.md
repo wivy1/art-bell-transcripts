@@ -749,7 +749,13 @@ And I think where the disagreement might come, and it's not a great disagreement
 Professor, if nothing changes, at what point will all, virtually all of the Arctic ice be gone?
 
 [01:49:16] Richard Somerville:  
-I think if nothing changes, it's largely gone by the end of this present 21st century. You know, and that has profound effects. It may allow navigation around northern Canada, for example, the Northwest Passage. It may destroy the indigenous way of life of Inuit people. It may have strong effects ecologically on species that depend on that ice. But we're not talking about something that's many, many, many years in advance. Some of our children and many of our grandchildren will see that.
+I think if nothing changes, it's largely gone by the end of this present 21st century.
+
+[01:49:22] Art Bell:  
+Wow. Wow.
+
+[01:49:23] Richard Somerville:  
+You know, and that has profound effects. It may allow navigation around northern Canada, for example, the Northwest Passage. It may destroy the indigenous way of life of Inuit people. It may have strong effects ecologically on species that depend on that ice. But we're not talking about something that's many, many, many years in advance. Some of our children and many of our grandchildren will see that.
 
 [01:49:53] Art Bell:  
 Joe in Los Angeles, you're on the air.

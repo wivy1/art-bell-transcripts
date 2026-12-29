@@ -1379,7 +1379,7 @@ I mean, we know the phenomena exist. We know that there are some very talented p
 Well, that's certainly true. Is there any indication to you that the government, with all this explosive interest, is seeing any of the implications of this? Have they reached out and touched anybody yet?
 
 [01:33:15] Dean Radin:  
-I don't know. Well, of course, if I did know, I couldn't say, but I'm not being coy.
+I don't know. Well, of course, if I did know, I couldn't say, but I'm not being coy. I really don't know.
 
 [01:33:21] Art Bell:  
 That's also a very good answer. And you're right, of course. You could not say, but it's hard for me to imagine that some forward thinking people in our Defense Department wouldn't want to know what's going on here.

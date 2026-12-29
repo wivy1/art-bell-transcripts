@@ -692,7 +692,13 @@ Okay, stem cells are the progenitor cells of our body. They're the early cells t
 Are they Are they the cells that are located at the top of the spine near the brain?
 
 [01:03:27] Ronald Klatz:  
-Well, during the during the during in the fetus, it is. They're it's the early fetal cells that go on to create these organs. Those are what stem cells are.
+Well, during the during the during in the fetus, it is.
+
+[01:03:32] Art Bell:  
+Okay.
+
+[01:03:32] Ronald Klatz:  
+They're- it's the early fetal cells that go on to create these organs. Those are what stem cells are.
 
 [01:03:40] Art Bell:  
 Okay.
@@ -737,7 +743,25 @@ I had a feeling. All right, Doctor Vernon Howard. Yes. Every time I've had Docto
 Yes.
 
 [01:06:20] Art Bell:  
-Immediately. Number one, I guess, should we do this? Is it a wise thing for humanity to even endeavor to do this? So, what do you say to that? Is it?
+Immediately. Number one, I guess, should we do this?
+
+[01:06:26] Vernon A. Howard:  
+Yes.
+
+[01:06:26] Art Bell:  
+Is it a wise thing for humanity to-
+
+[01:06:29] Vernon A. Howard:  
+Mm-hmm.
+
+[01:06:29] Art Bell:  
+To even endeavor to do this?
+
+[01:06:32] Vernon A. Howard:  
+Mm-hmm.
+
+[01:06:32] Art Bell:  
+So, what do you say to that? Is it?
 
 [01:06:34] Vernon A. Howard:  
 Well, you raise the crucial moral question, and already the economic, social, political implications of a growing population are being hotly debated among demographers and other social scientists, whether or not we shall ever defeat death. I think that point is moot. I cannot speak from a clinical point of view, but I defer to Dr. Klatz on that. However, I think it's important to note that extended longevity, as a goal, espoused by medical scientists, refers not to mere long life, but to long vigorous life in full possession of one's faculties and powers.
@@ -2482,7 +2506,13 @@ Yeah, I was wondering what the doctors had to say about it.
 Yeah, in other words, Doctor, somebody who who has had just had a bout with cancer, the uncontrolled growth of cells might be tampering with something they ought not if they're prone to.
 
 [03:20:28] Ronald Klatz:  
-Certainly, the latest evidence on human growth hormone. There was a concern with prostate cancer with human growth hormone. The latest reports on human growth hormone is that there is no association between it and cancer. Certainly, at least not prostate cancer. Some cancers are stimulated by growth factors, whether they be testosterone, estrogen, human growth hormone, or whatever it is that's a stimulatory agent. If you have cancer, you really need. If you're doing anti-aging medicine, period, you need to be under a physician's supervision because this is not, you know, this isn't like taking a little extra vitamin C every day. This is a very complex, complicated type of therapeutics that requires laboratory analysis and lots of it
+Certainly, the latest evidence on human growth hormone. There was a concern with prostate cancer with human growth hormone. The latest reports on human growth hormone is that there is no association between it and cancer. Certainly, at least not prostate cancer. Some cancers are stimulated by growth factors, whether they be testosterone, estrogen, human growth hormone, or whatever it is that's a stimulatory agent. If you have cancer, you really need. If you're doing anti-aging medicine, period, you need to be under a physician's supervision-
+
+[03:21:01] Art Bell:  
+Sure.
+
+[03:21:01] Ronald Klatz:  
+Because this is not, you know, this isn't like taking a little extra vitamin C every day. This is a very complex, complicated type of therapeutics that requires laboratory analysis and lots of it
 
 [03:21:13] Art Bell:  
 For the real downtown version of anti-aging. You know, when you come in with whatever dollars you need to undergo a year-by-year program, how expensive is it?

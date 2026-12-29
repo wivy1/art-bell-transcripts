@@ -133,7 +133,19 @@ All right. The gal who called, by the way, tells me she has photographs, and she
 Great. Was that [unclear: Iowa's] or Carol Patterson?
 
 [00:12:04] Art Bell:  
-I'm, I'm sorry. Okay. I wouldn't have gotten the names, but somebody's doing it. All right.
+I'm, I'm sorry.
+
+[00:12:06] Linda Moulton Howe:  
+Okay.
+
+[00:12:07] Art Bell:  
+I wouldn't have gotten the names, but...
+
+[00:12:08] Linda Moulton Howe:  
+Fine.
+
+[00:12:09] Art Bell:  
+But somebody's doing it. All right.
 
 [00:12:10] Linda Moulton Howe:  
 Well, that's good. And so even while our attention has been out in the solar system, much has been happening on our own planet in these strange other mysteries.

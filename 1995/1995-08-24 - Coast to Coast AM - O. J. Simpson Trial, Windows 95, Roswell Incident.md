@@ -182,8 +182,14 @@ And you think? Would you call them architects of the quickening?
 [00:38:51] Caller 3 (Bob):  
 Yes, I would.
 
+[00:38:53] Art Bell:  
+You would.
+
+[00:38:53] Caller 3 (Bob):  
+At least the founding stone.
+
 [00:38:55] Art Bell:  
-At least the founding stone. Mm-hmm. Do you have Windows 95?
+Mm-hmm. Do you have Windows 95?
 
 [00:38:57] Caller 3 (Bob):  
 No, Art. I've I'm a programmer, and I use computers quite often.

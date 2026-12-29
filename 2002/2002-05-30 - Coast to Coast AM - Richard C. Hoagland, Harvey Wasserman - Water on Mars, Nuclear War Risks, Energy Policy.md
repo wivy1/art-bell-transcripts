@@ -470,10 +470,16 @@ Well, if all they say is that basically that the leaks have said it all, so we d
 Wouldn't that be logical inference?
 
 [00:24:38] Art Bell:  
-Well, that's one way of looking at
+Well, that's one way of looking at it.
 
 [00:24:39] Richard C. Hoagland:  
-It. If we have boldly gone where some at NASA would like to go before, huh. I mean, that's what you read between the lines. The speculations and the leaks and all this have said it all. We don't need to say anything. When in the world does a responsible, public, taxpayer-supported agency take that position that lets the free-for-all take place without the official story? I mean, can you imagine the FBI doing that? Oh, all the leaks around.
+If we have boldly gone where some at NASA would like to go before.
+
+[00:24:43] Art Bell:  
+Uh-huh.
+
+[00:24:45] Richard C. Hoagland:  
+I mean, that's what you read between the lines. The speculations and the leaks and all this have said it all. We don't need to say anything. When in the world does a responsible, public, taxpayer-supported agency take that position that lets the free-for-all take place without the official story? I mean, can you imagine the FBI doing that? Oh, all the leaks around.
 
 [00:25:08] Art Bell:  
 Well, the FBI has their own problems.
@@ -1024,10 +1030,10 @@ It's a theory. It's a myth. It won't happen. You can't define cleanup. You can't
 What is the current situation in Chernobyl?
 
 [00:51:05] Harvey Wasserman:  
-Well, they've got several hundred square miles of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where there were hundreds of thousands. But it's a dead zone. And how
+Well, they've got several hundred square miles of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where there were hundreds of thousands. But it's a dead zone. And, um, it would-
 
 [00:51:32] Art Bell:  
-Long how long is it going to remain a dead zone?
+How long, how long is it going to remain a dead zone?
 
 [00:51:34] Harvey Wasserman:  
 Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, 10 years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
@@ -2023,13 +2029,13 @@ Uh-huh.
 It's something that's-
 
 [02:03:35] Harvey Wasserman:  
-Well, so what? I mean you know if not all the radiation and doesn't harm all the people, some of the radiation harms some of the people some of the time and that's enough. All right, you're
+Well, so what? I mean you know if not all the radiation and doesn't harm all the people, some of the radiation harms some of the people some of the time and that's enough.
 
 [02:03:45] Caller 1 (Brian):  
-Not arguing
+All right, well-
 
-[02:03:46] Harvey Wasserman:  
-For the introduction of more radiation into our atmosphere, are you?
+[02:03:45] Harvey Wasserman:  
+You know, you're not arguing for the introduction of more radiation into our atmosphere, are you?
 
 [02:03:49] Caller 1 (Brian):  
 I'm not saying that we should just go out and do it, but as we have fall if we get into the circumstances where we do have fallout, it is not going to be worldwide deaths.

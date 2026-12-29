@@ -630,7 +630,19 @@ You know, yeah. You can. You don't feel totally detached from your physical body
 Geez, it's like, you know, doing an EVA from the space station with no tether.
 
 [01:01:45] Albert Taylor:  
-Right, like the old days, we used to have the umbilical, like when Ed White was walking in Gemini, he had the umbilical that he would use, and then later on, when I was in the space program, we used the MMU, which is the Manned Maneuvering Unit, which is totally like in Gravity, the movie Gravity, which was totally untethered.
+Right, like the old days, we used to have the umbilical, like when Ed White was walking-
+
+[01:01:50] Art Bell:  
+Yes.
+
+[01:01:50] Albert Taylor:  
+In Gemini, he had the umbilical that he would use.
+
+[01:01:54] Art Bell:  
+Uh-huh.
+
+[01:01:54] Albert Taylor:  
+And then later on, when I was in the space program, we used the MMU, which is the Manned Maneuvering Unit, which is totally like in Gravity, the movie Gravity, which was totally untethered.
 
 [01:02:05] Art Bell:  
 Oh, by the way, how did you like the movie Gravity?

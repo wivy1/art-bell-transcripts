@@ -632,7 +632,13 @@ Well, it's kind of like you know one of these neighborhoods that's halfway betwe
 Yeah, that was an economic comment.
 
 [01:12:15] Douglas Mulhall:  
-It's one of the reasons. That's one of the reasons I'm here, because these guys are serious business. So this tiny little place where I am has, as I said, the world headquarters of Sandoz and Hexal, and they also have people who have Teslas in their driveway. But I also have a farmer who spreads manure on his field. So you have this sort of contradiction of technologies.
+It's one of the reasons. That's one of the reasons I'm here,
+
+[01:12:18] Art Bell:  
+Yes.
+
+[01:12:19] Douglas Mulhall:  
+because these guys are serious business. So this tiny little place where I am has, as I said, the world headquarters of Sandoz and Hexal, and they also have people who have Teslas in their driveway. But I also have a farmer who spreads manure on his field. So you have this sort of contradiction of technologies.
 
 [01:12:41] Art Bell:  
 So inside the Tesla doesn't smell great when he drives by.
@@ -758,7 +764,13 @@ Tiny. It's a drone that is so small that it's light enough to flow in the wind, 
 Now, people think about this: drones so small that you cannot see them, perhaps under a microscope. I don't know. Could you see them under a microscope?
 
 [01:19:06] Douglas Mulhall:  
-Well, how small they can get is still open to speculation. But definitely so small that you wouldn't be able to distinguish them from a speck of dust. That's why they're called smart dust.
+Well, how small they can get is still open to speculation.
+
+[01:19:11] Art Bell:  
+I see.
+
+[01:19:11] Douglas Mulhall:  
+But definitely so small that you wouldn't be able to distinguish them from a speck of dust. That's why they're called smart dust.
 
 [01:19:19] Art Bell:  
 Douglas, what is the application of smart dust?
@@ -1174,7 +1186,13 @@ There's somewhat of a transition.
 Yes, like nanoparticles, some are good and some are not so good.
 
 [01:50:38] Douglas Mulhall:  
-Exactly. So, but the third thing is you have to remember history, and the history is the Holocaust. So Germany is extremely and rightfully sensitive to the idea of let's put them in camps. You know that really doesn't work here, and so Germany has a particular history that it is very, very sensitive to. So number one, successful economy looking for. And remember, a lot of these people coming here are highly trained university graduates that are going to be very beneficial. So the German economy is going to turn this to their advantage. No doubt about it.
+Exactly. So, but the third thing is you have to remember history, and the history is the Holocaust. So Germany is extremely and rightfully sensitive to the idea of let's put them in camps. You know that really doesn't work here, and so Germany has a particular history that it is very, very sensitive to. So number one, successful economy looking for. And remember, a lot of these people coming here are highly trained university graduates that are going to be very beneficial. So the German economy is going to turn this to their advantage.
+
+[01:51:14] Art Bell:  
+Okay.
+
+[01:51:14] Douglas Mulhall:  
+No doubt about it.
 
 [01:51:16] Art Bell:  
 All right, you can argue however you want with the climate, but it does seem to be warming. It does seem to be changing. And the question is, does nanotechnology have anything of worth to offer in terms of remediation of climate change?

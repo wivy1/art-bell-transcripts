@@ -1017,12 +1017,16 @@ Both saw something similar to what you saw go shooting by them and shook them up
 Go for it, Carl.
 
 [01:08:28] Captain Carl:  
-No, I would like to hear more from air traffic control, just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much, much further away than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
+No, I would like to hear more from air traffic control, just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much, much further away than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like that.
 
 [01:09:27] Jose:  
-That.
+Well, that's kind of interesting hearing that.
 
-Well, that's kind of interesting hearing that. You know, I think it'd be kind of kind of difficult at that time.
+[01:09:31] Art Bell:  
+You know, I think-
+
+[01:09:32] Jose:  
+It'd be kind of kind of difficult at that time.
 
 [01:09:36] Captain Carl:  
 Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because on a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
@@ -1268,10 +1272,10 @@ Our decompression is a desensitization to prepare the public for such a scenario
 Not your show. That's really interesting. Oh, I don't know about that. Ed, I mean, people find ways to get information to me from credible sources that want to remain anonymous, and I really mean credible. I get these reports, and I I just I guess I'm at a point in my life where I don't give a damn anymore. So I usually report them to the audience. I mean, if I hear it, I report it, and then something turns out to be true. So more times than not. So I-I think they use my program. Ed, I'm used. I-I have no doubt about it.
 
 [01:34:03] Edward A. Dames:  
-Well, the West Nile virus variant appears to be of natural origin. The etiology is the same as basically any other virus. It just the aircraft flies so fast and so often and carries so many people. That's
+Well, the West Nile virus variant appears to be of natural origin. The etiology is the same as basically any other virus. It just the aircraft flies so fast and so often and carries so many people.
 
-[01:34:25] Art Bell:  
-True.
+[01:34:24] Art Bell:  
+That's true.
 
 [01:34:25] Edward A. Dames:  
 We're going to see these what was called orphan diseases in the past because they were subtropical, being carried into temperate climates and mutations will do just fine now. Mosquito-borne diseases in the East Coast it's real now.
@@ -2220,10 +2224,10 @@ All matter. A chain reaction.
 Yeah. Yeah, but here we're talking about a mini Big Bang, and I have a hard time getting my mind, wrapping my mind around the concept of what a mini Big Bang might be.
 
 [02:49:42] Edward A. Dames:  
-It's a good advanced target because it deals with physics, and I can present the material to the scientific community, and I like I like that. I mean, if you
+It's a good advanced target because it deals with physics, and I can present the material to the scientific community, and I like that dialogue.
 
-[02:49:52] Art Bell:  
-Were to see a gigantic spike there, I'd be concerned. If you
+[02:49:51] Art Bell:  
+I mean, if you were to see a gigantic spike there, I'd be concerned. If you
 
 [02:49:55] Edward A. Dames:  
 Well, I would wouldn't not be perceiving it, of course, as a spike. Only allegorically, I would be perceiving the actual physicality. Yes. The of the event, what is happening at both the atomic cloud level, all the way up to the macrocosmic world in the laboratory itself, or hopefully, it's confined to the laboratory and to whatever they're using, linear accelerator or what, and be able to describe it somewhat, and then relook relook the experiment for the details, describe it in a general fashion, then use more technical remote viewing sessions to go back in and explore each aspect of what I might find.

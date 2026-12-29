@@ -127,10 +127,10 @@ Ah ha. Well, when you buy it, you will only see my name. But oh,
 I know, but it'll be exciting.
 
 [00:26:40] Art Bell:  
-It was for me, and I isn't that strange? I've been in the biggest publications in America, you know, Newsweek and Time, and all the major papers and all that. But somehow, for some idiotic reason, when it when I saw my name there in TV Guide, it freaked me out. I mean, I went wow, and I think that's because, I guess that's because I've been reading TV Guide since I was. Well, I was brought up with it. Right.
+It was for me, and I isn't that strange? I've been in the biggest publications in America, you know, Newsweek and Time, and all the major papers and all that. But somehow, for some idiotic reason, when it when I saw my name there in TV Guide, it freaked me out. I mean, I went wow, and I think that's because, I guess that's because I've been reading TV Guide since I was. Well, I was brought up with it.
 
-[00:27:09] Caller 2 (Marianne):  
-Well, I had an experience once where I was in the Chronicle, but it didn't mean as much to me as to when I was in the Chronicle in Herb Caen's column once, and that was like it, and it felt real nice. So it's sort of a similar feeling, probably for you. I wanted to say about this seed thing. This really, I mean, I don't know where you got this information, if it's off of Reuters or what, but why aren't they giving an explanation as to why they're doing it? I heard this gentleman's explanation, but I'd like to hear whoever is releasing this what their explanation is.
+[00:27:06] Caller 2 (Marianne):  
+Right. Right. Well, I had an experience once where I was in the Chronicle, but it didn't mean as much to me as to when I was in the Chronicle in Herb Caen's column once, and that was like it, and it felt real nice. So it's sort of a similar feeling, probably for you. I wanted to say about this seed thing. This really, I mean, I don't know where you got this information, if it's off of Reuters or what, but why aren't they giving an explanation as to why they're doing it? I heard this gentleman's explanation, but I'd like to hear whoever is releasing this what their explanation is.
 
 [00:27:44] Art Bell:  
 Oh, right. Right now, let me give you what I've got. A little more of what I've got. All right.

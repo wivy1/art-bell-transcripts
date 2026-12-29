@@ -1134,7 +1134,31 @@ Now this is documented.
 I agree that. Okay. A lot of things were changed by man.
 
 [01:49:43] Dannion Brinkley:  
-No, no, not saying that they were changed by man. I'm not taken away by that because what I'm trying to say is that the blood of Jesus Christ and the symbolic nature that spirit through the Christ consciousness through the consciousness that is the Christ that changed your life. Right. I support that with all my heart and my soul.
+No, no, not saying that they were changed by man. I'm not taken away by that
+
+[01:49:47] Caller 3 (Sean):  
+Right.
+
+[01:49:48] Dannion Brinkley:  
+because what I'm trying to say is, is that the blood of Jesus Christ and the symbolic nature that spirit
+
+[01:49:55] Caller 3 (Sean):  
+Right.
+
+[01:49:55] Dannion Brinkley:  
+through the Christ consciousness
+
+[01:49:57] Caller 3 (Sean):  
+Mm-hmm.
+
+[01:49:57] Dannion Brinkley:  
+through the consciousness that is the Christ that changed your life.
+
+[01:50:01] Caller 3 (Sean):  
+Right.
+
+[01:50:02] Dannion Brinkley:  
+I support that with all my heart and my soul.
 
 [01:50:04] Caller 3 (Sean):  
 No, it was Jesus Christ Himself.
@@ -2121,7 +2145,13 @@ Hello?
 Heaven gained her. She didn't die.
 
 [03:00:27] Caller 13 (Will):  
-Yeah, I went to a Lutheran Christian college, and I used to be confronted with the question of why should a young lady, young girl, suffer? She had committed no sin, and I had some great Christian teachers, and I had Howard Hong, who's deceased now, who was the authority on Søren Kierkegaard, and he and others used to say, "To believe is a matter of leap of faith. You can never prove if there's a life hereafter." And anyway, I finally came to the conclusion that there's millions, billions of us souls, and some child. You may wonder why they suffer, but they probably might be born again. Who knows? We really don't know the great answers.
+Yeah, I went to a Lutheran Christian college, and I used to be confronted with the question of why should a young lady, young girl, suffer? She had committed no sin,
+
+[03:00:37] Art Bell:  
+Mm-hmm.
+
+[03:00:37] Caller 13 (Will):  
+and I had some great Christian teachers, and I had Howard Hong, who's deceased now, who was the authority on Søren Kierkegaard, and he and others used to say, "To believe is a matter of leap of faith. You can never prove if there's a life hereafter." And anyway, I finally came to the conclusion that there's millions, billions of us souls, and some child. You may wonder why they suffer, but they probably might be born again. Who knows? We really don't know the great answers.
 
 [03:01:09] Art Bell:  
 Sir, do you have a question?
