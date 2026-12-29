@@ -1613,10 +1613,10 @@ And there's plenty of land up there now.
 Exactly.
 
 [01:31:22] Caller 21:  
-And I think most of the population of the world would, once this broke, would just be at a point of just absolute panic, it'd be hard to
+And I think most of the population of the world would, once this broke, would just be at a point of just absolute panic, it'd be hard to survive that.
 
 [01:31:32] Art Bell:  
-Survive that. Yeah, you do. Yeah, you do agree, don't you, that the government would and may be now burrowing down deep in the ground, preparing an area for who knows, maybe a few million people even. And so the government would certainly go down there because they dug the hole, and then they would invite some of us, huh?
+Yeah, you do. Yeah, you do agree, don't you, that the government would and may be now burrowing down deep in the ground, preparing an area for who knows, maybe a few million people even. And so the government would certainly go down there because they dug the hole, and then they would invite some of us, huh?
 
 [01:31:51] Caller 21:  
 Well, I think they'd, you know, scientists, doctors, and maybe they'd do a small lottery for average folks to get a few regular people down in there as well.
@@ -1975,7 +1975,19 @@ What would you do?
 I think. Well, I would probably be one the one person that would probably want to survive, but don't know that I would. The way they say it's going to happen, because we live like 40 miles off the coast of Galveston, here in Houston, Texas. Oh. So I don't know. Unless I have a boat ready to float, I don't know that I would have a chance. So I would have to prepare.
 
 [01:50:48] Art Bell:  
-Well, I mean, you could move. You could. Right. You could move way up into the center part of the U.S.
+Well, I mean, you could move. You could-
+
+[01:50:50] Caller 25 (Mary):  
+Right.
+
+[01:50:50] Art Bell:  
+You could move way up
+
+[01:50:51] Caller 25 (Mary):  
+Right.
+
+[01:50:51] Art Bell:  
+Into the center part of the U.S.
 
 [01:50:52] Caller 25 (Mary):  
 Right, and that's exactly what we're looking at right now. What worries me is the government declaring martial law and not giving their and
@@ -2382,10 +2394,10 @@ Right.
 But what if you don't
 
 [02:04:10] Caller 28 (Natalie):  
-Believe in God?
+Well, if you believe in God, period.
 
 [02:04:11] Art Bell:  
-Period. But what? Yeah, I know. But you know, a lot of people call the show. They don't.
+But what? Yeah, I know. But you know, a lot of people call the show. They don't.
 
 [02:04:15] Caller 28 (Natalie):  
 Well, they don't. Some people don't believe in God. I agree.
@@ -3048,10 +3060,10 @@ Yeah, from coast to coast.
 And do you recall the reason for that?
 
 [02:34:36] Art Bell:  
-Oh God, I you know I've really got to dig in my memory. Okay,
+Oh God, I you know I've really got to dig in my memory for that night.
 
-[02:34:44] Caller 37:  
-Me too. But two years later, Russia fell. Okay, well.
+[02:34:43] Caller 37:  
+Okay, me too. But two years later, Russia fell. Okay, well.
 
 [02:34:49] Art Bell:  
 Oh yeah, I know where you're going exactly, and I support what you're saying. I mean, it's part of this collective consciousness thing we're working on.

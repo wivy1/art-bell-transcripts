@@ -3226,7 +3226,13 @@ Well, I don't know. That's from what I've heard of the other callers selling the
 Actually, there are stories about Catholic girls. You know that, of course.
 
 [02:10:32] Caller 36:  
-This is true. But the reason for my call is I wanted to know. Down the street from you is the Amargosa Opera House. Have you spent any time there?
+This is true. But the reason for my call is I wanted to know. Down the street from you is the Amargosa Opera House.
+
+[02:10:40] Art Bell:  
+It is.
+
+[02:10:40] Caller 36:  
+Have you spent any time there?
 
 [02:10:42] Art Bell:  
 You mean as in a lot of time? No, I've been there and by it many times, and I know the story of you know it was purchased for that woman. Yeah, it's an amazing romantic story.

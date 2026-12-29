@@ -739,9 +739,12 @@ I appreciate that.
 Okay. And I've read several other books more recently. And I have a sense with all the various books that I've read that obviously our government has known about. We'll something flying in our around our planet, which they probably felt for perhaps their own reasons that us people on the planet didn't need to know about it. But in the various cases where people have actually had contact, there seems they almost all allude to some type of human experimentation of which we are being used. Yes. And the type of experimentation almost always implies that the stories imply that they are using human embryo for their own benefit.
 
 [01:04:33] Art Bell:  
-It appears to be genetically related. Right,
+It appears to be genetically related, in other words.
 
 [01:04:36] Caller 1 (Jean):  
+Right.
+
+[01:04:36] Art Bell:  
 Right.
 
 [01:04:37] Caller 1 (Jean):  
@@ -772,10 +775,10 @@ We didn't need E.T.s to prove that. We proved that again and again here on Earth
 I was going to suggest that the mere introduction of the horse to the Plains Indians after the Spanish arrived in the New World certainly altered their lifestyle, and of course, now we, where are the Indians today? Their civilizations were destroyed.
 
 [01:06:51] Art Bell:  
-So my question is, are we still operating under the premise presented in the Brookings?
+So my question is, are we still operating under the premise presented in the Brookings report?
 
 [01:06:57] Kevin Randle:  
-I think we're operating under that premise. We're operating on under a lot of different premises, but it strikes me that we're operating under big brotherism. We are so childlike, I guess, that if the government were to come out and tell us that there were extraterrestrial entities flying through our atmosphere, that it would be disastrous. We just couldn't handle this sudden knowledge that we are not alone in the universe, and we can see that kind of attitude by the U.S. government all the in a lot of the laws they pass and the things they do. So yeah, I think we're still operating under that sort of a auspices, if you will.
+I think, I think we're operating under that premise. We're operating under, under a lot of different premises, but it strikes me that we're operating under big brotherism. We are so childlike, I guess, that if the government were to come out and tell us that there were extraterrestrial entities flying through our atmosphere, that it would be disastrous. We just couldn't handle this sudden knowledge that we are not alone in the universe, and we can see that kind of attitude by the U.S. government all the in a lot of the laws they pass and the things they do. So yeah, I think we're still operating under that sort of a auspices, if you will.
 
 [01:07:41] Art Bell:  
 Okay. Let me change course here just for a second with you, Kevin. I've got an important question. I've had, as you know, Richard C. Hoagland on the program many times. Richard has concentrated on things like the face on Mars, artifacts on the moon, and 17 years ago, life on Europa, and those sorts of things. He has been pressuring a long time now NASA. Two days ago, I got a letter from NASA. directly from me to from NASA to me, and they finally have begun to react to this, particularly with respect to the announcement that there will not be amazingly will not be a mission to Europa. Very suspicious, and so tomorrow night I'm going to have Don Savage, who is the public affairs officer, office of space science, from NASA, and Ray Villard, who is the public affairs officer for the Hubble Space Sciences Institute. They're both going to be on the show, and NASA has finally decided to publicly respond. Now, this goes to an argument made by Tom Van Flandern, and it's all centering around Hubble. In other words, I'm told that Hubble can look at Comet Hale-Bopp and make a decision, though it's a narrow window, about whether comets are made up of a solid piece or many smaller orbiting pieces that we see as a solid nucleus, but in fact is not. And that would prove the Van Flandern model that a planet long ago exploded, and these comets are pieces of that planet. A non-trivial argument. NASA, it seems, doesn't want to look at a comet Hale-Bopp as it leaves. NASA doesn't particularly want to look at the face on Mars, and they don't seem to want to go back to Europa. So I would like to get your take on this prior to talking to NASA tomorrow. Has NASA been straight with us?
@@ -922,10 +925,16 @@ Oh yeah. When I first put you on the air out here in California, they were talki
 I'm not now. I'm not following you.
 
 [01:22:29] Caller 3 (Mike):  
-Oh, the UFO stories here about you know people actually seeing the stuff at night time.
+Oh, the UFO stories here about you know people actually seeing the stuff at night time. UFOs. First I thought-
 
-[01:22:34] Art Bell:  
-UFOs. First, I thought. Well, are you talking about the Arizona sightings now? Yeah. Now that you bring up the topic of UFOs here. All right. Again, the Arizona sightings. The investigation is ongoing. And I don't know where it's going to go. I mean, they offered up the whole flare business, Kevin, as an explanation. Does that fit with what you know?
+[01:22:35] Art Bell:  
+Well, are you talking about the Arizona sightings now?
+
+[01:22:38] Caller 3 (Mike):  
+Yeah. Now that you bring up the topic of UFOs here.
+
+[01:22:42] Art Bell:  
+All right. Again, the Arizona sightings. The investigation is ongoing. And I don't know where it's going to go. I mean, they offered up the whole flare business, Kevin, as an explanation. Does that fit with what you know?
 
 [01:23:01] Kevin Randle:  
 The explanations being offered by the government rarely fits with what we know. They feel I guess they feel compelled to explain them as quickly as they possibly can, regardless of how ridiculous those explanations begin to look, and we can go back to the very earliest UFO sightings and see government attempts to explain these things away. Kenneth Arnold, which we were speaking about much, much earlier, I think the government and Donald Menzel, the Harvard astronomer who was the great debunker, offered six or seven different explanations. And when somebody found a particular explanation to be ridiculous, well Menzel had another one, including raindrops on the canopy of the aircraft drifting across the canopy, and that apparently Arnold was such an incompetent pilot he couldn't recognize moisture on the canopy of his aircraft.
@@ -1003,10 +1012,10 @@ Lee and Brit Elders are down in Mexico City right now, where it has become so no
 Absolutely, absolutely. So it is. It is clearly a worldwide phenomenon. And again, I think it's our own narrow view. I mean, we're interested in what's happening in our country, and of course, the news media isn't interested in carrying UFO stories from around the world unless there's some kind of spectacular event that happens.
 
 [01:31:04] Art Bell:  
-They don't even carry them when they're here, much less somewhere else. That's true. West of the Rockies, you're on the air with Kevin Randle.
+They don't even carry them when they're here, much less somewhere else. That's true. West of the Rockies, you're on the air with Kevin Randle. Hello.
 
 [01:31:11] Caller 6 (Don):  
-Hello. Hello, Art Bell.
+Hello, Art Bell.
 
 [01:31:12] Art Bell:  
 Yes, sir.
@@ -1168,10 +1177,10 @@ Well, they claimed it was a balloon train designed to look for Russian nuclear t
 Well, and one hell of a fine balloon train too. Of course, there's no documentation to prove that. There's no evidence of it, and nobody saw it. But that's okay. We'll buy that one anyway.
 
 [01:40:53] Art Bell:  
-All right. First-time caller line. You're on the air with Kevin Randle.
+All right. First-time caller line. You're on the air with Kevin Randle. Hi.
 
 [01:40:57] Caller 8:  
-Hi. Hi. Good evening, Art.
+Hi. Good evening, Art.
 
 [01:40:58] Art Bell:  
 Good evening. Where are you, please?
@@ -1459,10 +1468,10 @@ Yes, I'm Frank in Seattle.
 Hello, Frank.
 
 [01:51:52] Caller 12 (Frank):  
-Hi, how you doing? Listen, I communicated to NASA myself the other day, and I got a response back from. And I
+Hi, how you doing? Listen, I communicated to NASA myself the other day, and I got a response back from-
 
 [01:52:01] Art Bell:  
-Bet they sent a copy of the letter that they sent to me.
+And I, I bet they sent a copy of the letter that they sent to me.
 
 [01:52:04] Caller 12 (Frank):  
 Well, they may have sent something like that, but I've got it from Doug Isbell, who was the person they contact as a NASA spokesman in the Orlando Sentinel.
@@ -1614,10 +1623,10 @@ Yeah, absolutely. That you, if you go far enough in a straight line from the Ear
 Well, if you look at what conventional science says about the Big Bang, it seems to look out about 15 billion years and say the objects that we can see as far as we can see are it's about 15 billion years, and that the Big Bang all began from one central point and through began throwing objects in an outward direction, and the most distant we can see is about 15 billion years out. Well, a really good question is what's beyond that.
 
 [02:04:13] Kevin Randle:  
-And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about 6 billion years out, and now it's 15 billion years. And the Hubble is pushing that back even further. So, yeah,
+And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about 6 billion years out, and now it's 15 billion years. And the Hubble is pushing that back even further. So, yeah, who knows?
 
 [02:04:40] Art Bell:  
-Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.
+All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.
 
 [02:04:54] Kevin Randle:  
 And let's say we could see beyond that to 20 billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.
@@ -1758,10 +1767,10 @@ As if to suggest that if we could just get the date right, why they admit it?
 Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we agree on it happening somewhere between the 2nd of July and the 5th of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and the FOIA requests that we filed, then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.
 
 [02:15:19] Art Bell:  
-Okay. Wildcard line, you're on the air with Kevin Randle.
+Okay. Wildcard line, you're on the air with Kevin Randle. Hello.
 
 [02:15:22] Caller 17:  
-Hello. Good morning, gentlemen. I'm calling from Roswell.
+Good morning, gentlemen. I'm calling from Roswell.
 
 [02:15:25] Art Bell:  
 Roswell. Speaking of.

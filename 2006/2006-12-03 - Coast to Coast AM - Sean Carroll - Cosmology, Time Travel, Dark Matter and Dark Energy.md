@@ -692,13 +692,22 @@ So then, if life is fairly common, which you know, in my way of thinking, when y
 Well, I don't know if it's concerning or not, but it's certainly true, and it's information. It's giving us a little bit of data when we try to answer this question: how common is both life and advanced, civilized life on other planets? And the thing is that there are a large number. Very, very probably, there are a very large number of star systems with planets in the observable universe, and probably most of them don't have life on them. So, if you want to know the total number that do, you have to take the very large number of planets and multiply them by the very small number, which is the percentage that have some sort of life, and the answer is we have no idea what the answer to that is right now.
 
 [01:30:52] Art Bell:  
-Well, except that we have no hard evidence that we've been visited. We certainly have no evidence that we've received a signal yet, despite our best efforts.
+Well, except that we have no hard evidence that we've been visited. We certainly have no evidence that we've received a signal yet,
+
+[01:31:01] Sean Carroll:  
+That's right.
+
+[01:31:01] Art Bell:  
+Despite our best efforts.
 
 [01:31:03] Sean Carroll:  
 That's right.
 
 [01:31:03] Art Bell:  
-Should we be working?
+Should we be working-
+
+[01:31:03] Sean Carroll:  
+So it's not overwhelmingly common.
 
 [01:31:05] Art Bell:  
 Yeah, should we be working harder at that? In your opinion, we have you know SETI is now basically only a privately funded effort. Should it be getting a lot more attention? Be receiving more funds?
@@ -1114,13 +1123,10 @@ Dr. Carroll, Nikola Tesla was working on energy essentially from the ether, from
 Well, all I can say is that I would be extremely surprised if that were the case. The dark energy, in particular, is sort of the most useless kind of energy there can possibly be. You know, if you imagine having a gallon of water, if that gallon of water is at the top of a mountain, you can do something useful with it because as it comes down the mountain, as it rolls down, you can put a little flywheel there and extract energy from it. But once the water is down in the valley, it's useless to you in terms of getting energy out. And all the dark energy is down at the bottom of the valley in this particular metaphor. So the fact that the dark matter and the dark energy are very hard to interact with at all, and the fact that, especially for the dark energy, their form of energy is kind of useless. Would make it extremely, extremely surprising to me that we will ever tap into them as practical energy sources. But I don't -
 
 [02:26:25] Art Bell:  
-We better find one pretty soon. West of the Rockies, you're on the air with Dr. Sean Carroll.
-
-[02:26:30] Art Bell:  
-Hi.
+We better find one pretty soon. West of the Rockies, you're on the air with Dr. Sean Carroll. Hi.
 
 [02:26:31] Caller 11 (Dave):  
-Hey, hey, Sean. How are you guys doing?
+Hey, Art. Hey, Sean. How are you guys doing?
 
 [02:26:33] Sean Carroll:  
 Good.
@@ -1186,10 +1192,7 @@ Going back to his initial comments, what do we actually know about Einstein's re
 Well, Einstein had sort of subtle and complicated religious beliefs, and I don't want to speak for his religious beliefs, except to say that he was very comfortable himself using religious language in ways that didn't always correspond to a traditional religious belief. He grew up Jewish, and he often would say things like, "His interest was in figuring out God's thoughts." But as far as I can tell, from having read a lot of what Einstein wrote, what he meant by that is he wanted to know the laws of physics. He thought, you know, that those two things were more or less interchangeable. That God had the vision of God to him was sort of the beauty of the way the universe works, and I don't want to go into the details of what he meant by that because I don't have the ability to speak for what he meant. But he wasn't a church-going kind of guy either. And finally, it doesn't really matter, you know. Einstein was very smart, but he was wrong sometimes. He was right sometimes. We have to figure out for ourselves how we should think about the universe.
 
 [02:34:53] Art Bell:  
-Okay.
-
-[02:34:54] Art Bell:  
-Wildcard line three, Mike in Ohio. You're on with Dr. Carroll. Hi.
+Okay. Wildcard line three, Mike in Ohio. You're on with Dr. Carroll. Hi.
 
 [02:34:58] Caller 13 (Mike):  
 Good evening, Art. Dr. Carroll. Dr. Carroll, in the Christmas Carol, when Scrooge is taken by the Ghost of Christmas Past, he could watch, but he wasn't able to interact. And Dr. Carroll, since observation affects our experiments, if we traveled out ten light years and erected a giant reflector, and we used a super telescope to see our reflection ten light years out, if this let us see 20 years into the past without being able to say change that past, would this observation have any more of an effect than say watching an old movie?

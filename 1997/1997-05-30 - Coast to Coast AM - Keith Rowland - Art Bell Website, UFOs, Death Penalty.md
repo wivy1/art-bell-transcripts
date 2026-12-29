@@ -182,10 +182,16 @@ All of that
 Baloney. It's tribal baloney. It's tribal warfare.
 
 [00:15:21] Caller 2 (Will):  
-International. No, come on now, sir. Look, look. Now it's the
+International ba- the monetary fund.
 
-[00:15:24] Art Bell:  
-International bankers. Look, listen to me. The human race is a violent group of people: black, white, and purple, all colors. Asians they've been murdering each other regularly for a long time. Blacks in Africa, whites in Europe and the Americas. It's everywhere, sir.
+[00:15:22] Art Bell:  
+No, come on now, sir. Look, look, look.
+
+[00:15:23] Caller 2 (Will):  
+International bankers, all of that.
+
+[00:15:25] Art Bell:  
+Now it's the international bankers. Look, listen to me. The human race is a violent group of people: black, white, and purple, all colors. Asians they've been murdering each other regularly for a long time. Blacks in Africa, whites in Europe and the Americas. It's everywhere, sir.
 
 [00:15:46] Caller 2 (Will):  
 No.
@@ -1133,10 +1139,16 @@ Just highlight the text and
 Yeah, yeah, you can anything that's on your web browser screen, you can highlight it with your mouse and you know cut or copy and then call up any one of your favorite editors or word processing programs, paste it in it, and then use that program to print it.
 
 [01:17:01] Art Bell:  
-That's correct. It takes a little more know. A little
+That's-
+
+[01:17:01] Keith Rowland:  
+Correct.
+
+[01:17:01] Art Bell:  
+It takes a little more know-how.
 
 [01:17:03] Keith Rowland:  
-More time, you know, a little more to do. Sure.
+A little more time, you know, a little more to do. Sure.
 
 [01:17:05] Art Bell:  
 Wildcard line, you're on the air with Keith Rowland. Good morning.

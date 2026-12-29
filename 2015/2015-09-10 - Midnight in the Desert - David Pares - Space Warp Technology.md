@@ -1200,7 +1200,13 @@ Right. I understand. As a physicist, I would love to. I would love to ask you ab
 Wow!
 
 [02:02:17] Art Bell:  
-And there is a voltage on it that is inexplicable. That voltage is not coupling from any power lines or is not storm related. It's there during clear air. I've got 13 towers up actually, about 75 feet on average, with the center feed at 100 feet, and it's truly all number double number 10 wires going around, and it collects a tremendous amount of energy. I actually killed a few transceivers before I figured out what was going on. I now shunt it to ground, but I have watched this 13 tower array around goes around both properties I have, and during thunderstorms, it is most particularly interesting. I have never been hit by lightning in 20 years. I've not been hit by lightning. Knock on wood, if I could. Yeah, here's time. Every time I say that, I have to knock on wood. But what I do see is very interesting. During a lightning storm, I will see a kind of a purplish plasma form at the top of the towers. They're all grounded, and then I'll see the lightning strike. Sometimes inside the loop. Never, but never hitting the towers. And then that plasma immediately dissipates, just like that.
+And there is a voltage on it that is inexplicable. That voltage is not coupling from any power lines or is not storm related. It's there during clear air. I've got 13 towers up actually,
+
+[02:02:29] David Pares:  
+Uh-huh.
+
+[02:02:30] Art Bell:  
+About 75 feet on average, with the center feed at 100 feet, and it's truly all number double number 10 wires going around, and it collects a tremendous amount of energy. I actually killed a few transceivers before I figured out what was going on. I now shunt it to ground, but I have watched this 13 tower array around goes around both properties I have, and during thunderstorms, it is most particularly interesting. I have never been hit by lightning in 20 years. I've not been hit by lightning. Knock on wood, if I could. Yeah, here's time. Every time I say that, I have to knock on wood. But what I do see is very interesting. During a lightning storm, I will see a kind of a purplish plasma form at the top of the towers. They're all grounded, and then I'll see the lightning strike. Sometimes inside the loop. Never, but never hitting the towers. And then that plasma immediately dissipates, just like that.
 
 [02:03:34] David Pares:  
 Now let me guess. Your soil's out there, very sandy, right?

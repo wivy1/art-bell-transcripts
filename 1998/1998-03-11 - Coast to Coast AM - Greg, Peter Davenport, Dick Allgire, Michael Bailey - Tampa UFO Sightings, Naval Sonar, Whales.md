@@ -173,7 +173,7 @@ Okay, can I say one thing really quick to people in Hawaii?
 Oh yes.
 
 [00:16:52] Dick Allgire:  
-Every time I call into your show, I get calls for weeks at the station. Please, people in Hawaii. Yes, I'm an Art Bell fan too, and I'd love to talk to you, but I just don't have time. Please don't flood calls to the. I get so many calls from people they hear me. Oh, Dick, you're an Art Bell fan. I heard you on Art Bell, and they want to talk about this and that. So,
+Every time I call into your show, I get calls for weeks at the station. Please, people in Hawaii. Yes, I'm an Art Bell fan too, and I'd love to talk to you, but I just don't have time. Please don't flood calls to the- I get so many calls, Art, from people. They hear me. Oh, Dick, you're an Art Bell fan. I heard you on Art Bell, and they want to talk about this and that. So,
 
 [00:17:13] Art Bell:  
 So in other words, don't bug the station.

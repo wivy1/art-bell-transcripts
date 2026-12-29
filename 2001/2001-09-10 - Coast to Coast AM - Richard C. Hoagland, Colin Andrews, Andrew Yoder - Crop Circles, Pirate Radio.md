@@ -54,10 +54,10 @@ Because that's kind of a good overview.
 All right. If you want a visual aid as we talk about this, do that and go ahead, Richard.
 
 [00:06:21] Richard C. Hoagland:  
-Well, all right. So we've got this extremely extensive analysis which at everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or 90 minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish. It's a
+Well, all right. So we've got this extremely extensive analysis which at everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or 90 minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish.
 
 [00:06:49] Art Bell:  
-Big one.
+That's a big one.
 
 [00:06:50] Richard C. Hoagland:  
 Big one, used for astronomy, used for weather, used for radio communications experiments. Had a thing appear in the field across the fence, a few hundred feet away, on the morning of the 14th. And Colin Andrews, who was also our guest tonight, and had done extensive work on a glyph that appeared in that same field a year ago, was able to get a guy named Darcy Ladd, who was the manager of Chilbolton, on the phone a few days ago, and confirmed that this glyph appeared literally overnight, just like all the most interesting ones seem to do. And it is, you know, maybe 100 and some feet wide and 180 feet long, and it looks like a face. It eerily reminds people of a face.
@@ -228,10 +228,10 @@ As in the intel crowd.
 That's right,
 
 [00:16:43] Richard C. Hoagland:  
-Black ops intel. And Colin and I are
+Black ops intel. And Colin and I are in agreement.
 
 [00:16:45] Art Bell:  
-Either way. It's got to be the big story of the year.
+So either way. It's got to be the big story of the year.
 
 [00:16:47] Richard C. Hoagland:  
 No, no, I am. You know, I've said from the beginning that I didn't think this was ET because it's too human a message. If we'll get into with Colin, the history of the crop circle phenomenon has been one of mystery, ineffable ambiguity. It hasn't been straightforward. This, these two things-the face and the answer from Arecibo-are very human. They're very like we would do, and that initially made me very suspicious that it was us. But when we say us, this is not what Seth Shostak thinks-a bunch of college kids and nothing better to do than drink a, you know, half a bottle of beer and go out and have fun in the fields.
@@ -722,7 +722,13 @@ Now, if it's extraterrestrials, then they're trying to tell us something pretty 
 You bet.
 
 [00:50:35] Richard C. Hoagland:  
-And in government about hangout, limited hangout, clam up, cover up. You know who's going to win? Yeah. You know we have called them over here the owls and the roosters, taken directly from you know The X-Files analogy.
+And in government about hangout, limited hangout, clam up, cover up. You know who's going to win?
+
+[00:50:42] Art Bell:  
+Yeah.
+
+[00:50:42] Richard C. Hoagland:  
+You know we have called them over here the owls and the roosters, taken directly from you know The X-Files analogy.
 
 [00:50:49] Art Bell:  
 All right, straight out, Richard. If this is from some clandestine operation of the U.S. government-
@@ -2118,13 +2124,25 @@ They got humor out of it.
 Yeah, people thought we were actual legit. We had listed phone numbers. We had receptionists. We had PSAs. We had sponsors.
 
 [02:29:51] Art Bell:  
-I get the picture. Oh, sponsors. Mm-hmm. Sponsors.
+I get the pic- Oh, sponsors?
+
+[02:29:53] Caller 2:  
+Mm-hmm.
+
+[02:29:54] Art Bell:  
+Sponsors.
 
 [02:29:54] Caller 2:  
-People running ad time.
+You know, people running ad time.
 
 [02:29:55] Art Bell:  
-Uh huh. Car lots. So you were charging? You were actually charging people money to run ads.
+Uh-huh.
+
+[02:29:56] Caller 2:  
+Car lots.
+
+[02:29:56] Art Bell:  
+So you were charging? You were actually charging people money to run ads.
 
 [02:30:00] Caller 2:  
 Correct. And for this, they thought it was the biggest thing they had ever seen.

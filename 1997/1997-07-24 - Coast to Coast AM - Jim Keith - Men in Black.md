@@ -833,7 +833,7 @@ Yeah, and the most, along with this, the most horrific thing that I know about t
 Anti-ethnic,
 
 [01:10:33] Jim Keith:  
-Anti-ethnic, specifically an anti-Oriental bioweapon agent.
+Anti-ethnic, specifically an anti-Oriental biowarfare agent.
 
 [01:10:42] Art Bell:  
 You know, it's interesting you should say that because I've got a fax here that says, "Art, you may have covered this already, but I've read that most Men in Black are of Asian origin. A lot of them are,

@@ -1898,7 +1898,7 @@ This is a very serious individual, a technical individual who has great expertis
 Very heavily credentialed.
 
 [01:19:24] Richard C. Hoagland:  
-Heavily credentialed, very serious, not a frivolous person, not a flighty fancy person, not a paranoid person.
+Heavily credentialed, very serious, not a frivolous person, not a flight of fancy person, not a paranoid person.
 
 [01:19:32] Art Bell:  
 I agree with that completely. That's my personal assessment to the audience. We're not going to give this person's name for obvious reasons. I'm going to read you part of what he sent to Richard, leaving a couple of details that would identify this person out, and you can make up your own mind about what it all means. Richard, I'm not obviously for obvious reasons. I'm not going to read this entire thing, but I'm going to read enough so the audience understands what we're up against here. All right, here we go. This was a response to Richard from this person that we both respect, this credentialed person. Richard had written to this credentialed person with respect to the radar images that are on the `enterprisemission.com` site. Dear Richard, agree with much of what you have said, but it doesn't change things for me at all. As you know, I have an impression of the in quotes aliens, and that whole scene, very little change except the physics got better. In my view, we ourselves created a problem, so the critters remain rather insane, in quotes like a waking nightmare. Precisely what they are, no longer any concern of mine, as that too has been overridden by events.

@@ -155,10 +155,10 @@ Mm-hmm. Turn your radio off, please.
 If it was someone they knew or one of their relatives up there in New York, they'd be wanting to go after this Osama bin Laden, the vandals.
 
 [00:15:32] Art Bell:  
-Maybe. I sometimes wonder. I listened to those anti-war types that we had on that night. I thought it was very discouraging in a lot of ways, and I'm still getting them in droves. And people say, "Well, you were rude." Some people say you were rude to those. I wasn't rude to those people. I'm exasperated by what they say, but I let them say it, and that's more than you'll get in a lot of places. There is a growing sort of subculture movement out there right now of people who don't want this nation to do anything for one of many reasons. Perhaps they're scared. I think a lot of people are scared, and with some cause. But you can't let fear rule your life. And I can assure you that if I had to fly, if I had to go somewhere, and I had to fly, I would fly. It would not be my choice, and I wouldn't go out of my way. I wouldn't take, for example, a vacation that required a flight right now, but I wouldn't be afraid to fly. On the other hand, if I had to, so you can't let fear rule your life. And you also, I think there's another group out there, and this group seems to join the terrorists at least to the degree of their hate of this country. They feel that what we have done is so wrong in one way or another. Our foreign policies have been so wrong that essentially we deserved what we got. That's a little hard to swallow for me. East of the Rockies, you're on the air. I guess we missed you. West of the Rockies, you're on the air.
+Maybe. I sometimes wonder. I listened to those anti-war types that we had on that night. I thought it was very discouraging in a lot of ways, and I'm still getting them in droves. And people say, "Well, you were rude." Some people say you were rude to those. I wasn't rude to those people. I'm exasperated by what they say, but I let them say it, and that's more than you'll get in a lot of places. There is a growing sort of subculture movement out there right now of people who don't want this nation to do anything for one of many reasons. Perhaps they're scared. I think a lot of people are scared, and with some cause. But you can't let fear rule your life. And I can assure you that if I had to fly, if I had to go somewhere, and I had to fly, I would fly. It would not be my choice, and I wouldn't go out of my way. I wouldn't take, for example, a vacation that required a flight right now, but I wouldn't be afraid to fly. On the other hand, if I had to, so you can't let fear rule your life. And you also, I think there's another group out there, and this group seems to join the terrorists at least to the degree of their hate of this country. They feel that what we have done is so wrong in one way or another. Our foreign policies have been so wrong that essentially we deserved what we got. That's a little hard to swallow for me. East of the Rockies, you're on the air. I guess we missed you. West of the Rockies, you're on the air. Hi.
 
-[00:17:08] Caller 5:  
-Hi. Hi there.
+[00:17:09] Caller 5:  
+Hi there.
 
 [00:17:10] Art Bell:  
 Turn your radio off, please.
@@ -203,10 +203,10 @@ You mean so I should be hung up like a fish, huh?
 You should be stretched until the vertebrae and discs jump back into alignment.
 
 [00:18:12] Art Bell:  
-Okay, well, I'll just I'll lay on the floor and just push my back the way the back to where it ought to be the way you did with your shoulder. There are inversion setups that people talk about, and I may give that a try where you actually invert yourself totally. I mean, just upside down and spend some period of time, and that supposedly helps. But I'm not liable to pop anything, not voluntarily anyway. First-time caller line, you're on the air. Hello.
+Okay, well, I'll just I'll lay on the floor and just push my back the way the back to where it ought to be the way you did with your shoulder. There are inversion setups that people talk about, and I may give that a try where you actually invert yourself totally. I mean, just upside down and spend some period of time, and that supposedly helps. But I'm not liable to pop anything, not voluntarily anyway. First-time caller line, you're on the air. Hello. Hello?
 
 [00:18:42] Caller 6 (David):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:18:43] Art Bell:  
 Yes.

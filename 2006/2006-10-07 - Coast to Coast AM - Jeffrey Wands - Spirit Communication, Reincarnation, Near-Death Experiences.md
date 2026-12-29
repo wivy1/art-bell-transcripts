@@ -47,10 +47,10 @@ Thank you.
 God bless you, hon. That's all I can say.
 
 [00:22:33] Art Bell:  
-Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that Fast Blast hit me right between the eyes. East of the Rockies, you're on the air.
+Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that Fast Blast hit me right between the eyes. East of the Rockies, you're on the air. Hi.
 
 [00:22:49] Caller 2:  
-Hi. Hi, Art.
+Hi- Uh, hi, Art.
 
 [00:22:51] Art Bell:  
 Hello.
@@ -1420,10 +1420,10 @@ In other words, quiet the mind.
 Very much so.
 
 [02:16:29] Art Bell:  
-Got it. West of the Rockies, you're on the air with Jeffrey Wands.
+Got it. West of the Rockies, you're on the air with Jeffrey Wands. Hi.
 
-[02:16:33] Caller 16:  
-Hi. Hi, Art.
+[02:16:34] Caller 16:  
+Hi, Art.
 
 [02:16:35] Art Bell:  
 Yes.

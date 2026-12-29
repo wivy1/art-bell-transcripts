@@ -2020,7 +2020,13 @@ Hi, this is Greg from Augusta.
 Yes, sir.
 
 [02:16:15] Caller 9 (Greg):  
-Yeah, I mean, this whole deal, it seems like a great big disinformation campaign between Clinton and NASA, the Moon, the space station, yes, just everything. And I
+Yeah, I mean, this whole deal, it seems like a great big disinformation campaign between Clinton and NASA, the Moon, the space station,
+
+[02:16:25] Art Bell:  
+Yes.
+
+[02:16:25] Caller 9 (Greg):  
+And just everything. And I was-
 
 [02:16:27] Richard C. Hoagland:  
 Don't forget John Glenn.

@@ -539,10 +539,10 @@ I mean, they go, they sit in their offices, go, "Oh yeah, Bin Laden." He's been 
 Well, maybe not. I just want to say that you're an icon like Arthur Godfrey and Long John Nebel and all the greats. I think you're terrific. It's been a pleasure talking to you.
 
 [00:33:07] Art Bell:  
-Good night, my friend. Yeah, I don't want to be an icon. I never want to be an icon. For one thing, icons are usually gone in the past. East of the Rockies, you're on the air.
+Good night, my friend. Yeah, I don't want to be an icon. I never want to be an icon. For one thing, icons are usually gone in the past. East of the Rockies, you're on the air. Hello.
 
 [00:33:20] Caller 10:  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:33:20] Art Bell:  
 Hi.
@@ -1322,10 +1322,10 @@ Well, I don't believe they're endorsing the bombing of abortion clinics.
 [01:29:44] Art Bell:  
 I said a wink and a nod. I didn't say actual endorsement. But if you listen to their words, and I'm going to give you their words one more time, you can tell me at the end of it whether you really you think this is extreme beyond the pale or not? And if you think that I'm kidding about this, go to my website. Go to let's see, go to `artbell.com`, just so you can see this for yourself. Otherwise, you wouldn't believe. I wouldn't believe it. Click on program tonight's guest info, little announcement about what we're doing tonight, and then it says related article. God gave us what we deserve, Falwell says. Click on that. It'll take you to the Washington Post. You can read the entire article yourself, but in part.
 
-Television evangelist Jerry Falwell and Pat Robertson, two of the most prominent voices of the religious right, said liberal civil liberties groups, feminists, homosexuals, and abortion rights supporters bear partial responsibility for Tuesday's terrorist attacks because their actions have turned God's anger against America. God continues, quoting now, "God continues to lift the curtain and allow the enemies of America to give us probably what we deserve." Said Falwell yesterday, appearing yesterday on the Christian Broadcasting Network 700 Club hosted by Robertson. "Jerry, that's my feeling," Robertson responded. Quote, "I think we've just seen the antechamber to terror. We haven't even begun to see what they can do to the major population." End quote. Falwell said the American Civil Liberties Union, quote, "has got to take a lot of blame for this." Again, winning Robertson's agreement, who said, "Well, yes," and it just it went on and got worse and worse. And if you want to read about it, be my guest. And as you consider those words, consider extremism there and here. And as you read those words, and if you ever get the opportunity to read any Bin Ladens, putting them down side by side without attribution at the top, you might have a hard time telling the difference. It's God smiting the evil ones in both cases, right? First time caller line, you're on the air.
+Television evangelist Jerry Falwell and Pat Robertson, two of the most prominent voices of the religious right, said liberal civil liberties groups, feminists, homosexuals, and abortion rights supporters bear partial responsibility for Tuesday's terrorist attacks because their actions have turned God's anger against America. God continues, quoting now, "God continues to lift the curtain and allow the enemies of America to give us probably what we deserve." Said Falwell yesterday, appearing yesterday on the Christian Broadcasting Network 700 Club hosted by Robertson. "Jerry, that's my feeling," Robertson responded. Quote, "I think we've just seen the antechamber to terror. We haven't even begun to see what they can do to the major population." End quote. Falwell said the American Civil Liberties Union, quote, "has got to take a lot of blame for this." Again, winning Robertson's agreement, who said, "Well, yes," and it just it went on and got worse and worse. And if you want to read about it, be my guest. And as you consider those words, consider extremism there and here. And as you read those words, and if you ever get the opportunity to read any Bin Ladens, putting them down side by side without attribution at the top, you might have a hard time telling the difference. It's God smiting the evil ones in both cases, right? First time caller line, you're on the air. Hi.
 
 [01:32:04] Caller 22 (Barb):  
-Hi. Hi, Art. This is Barb in Anchorage.
+Hi, Art. This is Barb in Anchorage.
 
 [01:32:06] Art Bell:  
 Yes, Barb.

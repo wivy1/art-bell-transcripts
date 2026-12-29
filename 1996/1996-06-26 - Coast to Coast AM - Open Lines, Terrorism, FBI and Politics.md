@@ -638,10 +638,16 @@ Yep.
 And and I think we've got to we've got to stop it.
 
 [00:52:41] Art Bell:  
-All right. Thank you very much for the call. But that's like calling for motherhood and apple pie, and I see no realistic way to do it. I don't disagree. I'm fully aware of the entrenched bureaucrats that really run things, staffs that really run things. But that's going to be about as easy to change as the money, the mother's milk. You know, it is. It is the mother's milk of politics, and always will be, unless we want to change America into the kind of country that none of us really want. Think about it. East of the Rockies, you're on the air.
+All right. Thank you very much for the call. But that's like calling for motherhood and apple pie, and I see no realistic way to do it. I don't disagree. I'm fully aware of the entrenched bureaucrats that really run things, staffs that really run things. But that's going to be about as easy to change as the money, the mother's milk. You know, it is. It is the mother's milk of politics, and always will be, unless we want to change America into the kind of country that none of us really want. Think about it. East of the Rockies, you're on the air. Hi.
 
-[00:53:24] Caller 10:  
-Hi. Hi. Yes, I think I have an answer to your question about who hired Craig Livingstone.
+[00:53:25] Caller 10:  
+Hi. Yes, I think I have an answer to your question about who hired-
+
+[00:53:30] Art Bell:  
+Craig Livingstone?
+
+[00:53:30] Caller 10:  
+Livingstone.
 
 [00:53:31] Art Bell:  
 Really?
@@ -1996,7 +2002,7 @@ Okay, Jack. I'm.
 No, I'm Art. You're Jack.
 
 [02:12:09] Caller 29 (Jack):  
-Oh, I'm sorry. Just tuned in. Better, God. You had talked a few times. I've listened to your show as much as possible about the race wars that are coming up or could happen.
+Oh, I'm sorry. Just tuned in a bit ago. Sorry about that. You had talked a few times. I've listened to your show as much as possible about the race wars that are coming up or could happen.
 
 [02:12:22] Art Bell:  
 Yes.

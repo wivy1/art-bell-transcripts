@@ -1483,13 +1483,25 @@ Yeah. Yup. Yup. Yup. Yup. Yup. I know that what you talk about mainly-that leavi
 Right. Right.
 
 [01:29:26] Art Bell:  
-And you have always maintained, steadfastly maintained, throughout all of my challenges and all of my worries, and
+And you have always maintained, steadfastly maintained, throughout all of my challenges and all of my worries.
 
 [01:29:34] Albert Taylor:  
-Still do.
+And still do, but go on.
 
 [01:29:34] Art Bell:  
-Go on. No problem, Art. No sweat. You can leave your body. You will come back. There will not be a problem. There will not be somebody else waiting there, having taken your body. There will not be your body moved off somewhere. Right. You will not possibly go to a bad place.
+No problem, Art.
+
+[01:29:37] Albert Taylor:  
+Right.
+
+[01:29:37] Art Bell:  
+No sweat. You can leave your body. You will come back. There will not be a problem. There will not be somebody else waiting there, having taken your body. There will not be your body moved off somewhere.
+
+[01:29:47] Albert Taylor:  
+Right.
+
+[01:29:47] Art Bell:  
+You will not possibly go to a bad place.
 
 [01:29:50] Albert Taylor:  
 Right.

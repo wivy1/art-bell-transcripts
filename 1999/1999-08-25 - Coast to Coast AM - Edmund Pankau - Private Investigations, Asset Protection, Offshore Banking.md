@@ -1030,7 +1030,7 @@ That's right.
 Ah.
 
 [01:07:30] Edmund Pankau:  
-And he's having these women companions literally go out and do his errands and run his daily activities right now.
+And he's having these women companions literally go out and do his errands and then run his daily activities right now.
 
 [01:07:40] Art Bell:  
 Speaking of women, I'm sure he's not wanting in that category.
@@ -1345,10 +1345,16 @@ Oh, he can't. So in other words-
 First off-
 
 [01:31:11] Art Bell:  
-So in other words, the only people really in trouble from this guy turning over all these names are the people not who legitimately have the money there, tax already paid, but people who have secreted the money over there without having paid tax on it.
+So in other words, the only people really in trouble from this guy turning over all these names are the people not who legitimately have the money there, tax already paid, but people who have secreted the money over there without having paid tax on it. Yes?
 
-[01:31:29] Edmund Pankau:  
-Yes, those people that made cash money or whatever, or had money that they never declared the income on, and it's now there, and they're not declaring the interest as well. So the government can go back on them and say, "You did not pay the interest on your income. You did not report all your income. You are now a candidate for the criminal investigative division of the IRS, which is not a nice place to be."
+[01:31:30] Edmund Pankau:  
+Yes, those people that-
+
+[01:31:31] Art Bell:  
+Ah.
+
+[01:31:32] Edmund Pankau:  
+Made cash money or whatever, or had money that they never declared the income on, and it's now there, and they're not declaring the interest as well. So the government can go back on them and say, "You did not pay the interest on your income. You did not report all your income. You are now a candidate for the criminal investigative division of the IRS, which is not a nice place to be."
 
 [01:31:57] Art Bell:  
 No, no. So I guess then, will that collapse everything in the Caymans, or is it just big trouble for these 1,500 people, or however many?

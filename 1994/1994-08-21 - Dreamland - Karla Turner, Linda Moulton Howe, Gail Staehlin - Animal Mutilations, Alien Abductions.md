@@ -1053,13 +1053,13 @@ Well, I have very, very close friends, and myself, I have telepathic abilities, 
 All right, I- I do agree, but Dr. Turner, I've got to admit I'm one of the ones not very comfortable with the way you're laying it out. I don't know why. It's just- it kind of puts me on edge. I guess- I guess I-
 
 [01:14:51] Karla Turner:  
-Wish I could give you a beautiful picture. I just don't have one.
+Oh, I'm sorry. I wish I could give you a beautiful picture. I just don't have one.
 
 [01:14:54] Art Bell:  
 Oh no, I'm not asking you to do that. I'm just saying that my reaction to it, and I deal with this material all the time. My reaction is kind of an uncomfortable one.
 
 [01:15:03] Karla Turner:  
-In what sense, are?
+In what sense, Art?
 
 [01:15:07] Art Bell:  
 I guess in there- in- in the way you're describing what you think their intentions toward us may be. It's-

@@ -2275,7 +2275,16 @@ I believe it was Aztec.
 Aztecs, white god, bearded, supposedly was stayed with the people for a certain length of time, taught them everything, left, said he'd come back, and so that when Cortés arrived, they assumed that was him, and so that's how that small band of men could come in and conquer that great nation because they assumed he was their god returning.
 
 [02:45:43] Caller 2 (John):  
-And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the carving on the sarcophagus. Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
+And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And-
+
+[02:46:02] Lloyd Pye:  
+That's the Maya, the carving on the sarcophagus.
+
+[02:46:05] Art Bell:  
+Right.
+
+[02:46:06] Caller 2 (John):  
+Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
 
 [02:46:16] Art Bell:  
 Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.

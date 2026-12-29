@@ -155,7 +155,13 @@ Wow. All right. Well, I just clicked dial and it just went right straight to you
 That's how it's supposed to happen, buddy.
 
 [00:19:54] Caller 2 (Ronnie):  
-All right. Oh yeah. Donald. Yes. I was thinking about him. If he gets the White House, is he going actually stay there?
+All right. Oh yeah. Donald?
+
+[00:20:00] Art Bell:  
+Yes.
+
+[00:20:01] Caller 2 (Ronnie):  
+I was thinking about him. If he gets the White House, is he going actually stay there?
 
 [00:20:09] Art Bell:  
 I don't know. Every president we've had lately, they always say, oh, you know, there's going to be martial law, and the president will never leave, and he'll just stay there. But you know, with the Donald, you know that's actually a legitimate question. I don't know, Rob.

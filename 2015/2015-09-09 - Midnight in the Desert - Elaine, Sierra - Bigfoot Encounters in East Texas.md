@@ -1450,7 +1450,13 @@ You're welcome.
 And take care. Good night. Abby, You're on the air with Elaine.
 
 [01:48:25] Caller 12 (Abby):  
-Hi, Elaine. This is Abby. Hi. Hi. I just I'm listening to you, and at the beginning, it sounded like you were scared. You know, and all I kept thinking is, why wouldn't you move? Because how do you know he's not going to knock your door down? You do. But as you're talking about it, you're not afraid of him.
+Hi, Elaine. This is Abby. Hi. Hi. I just I'm listening to you, and at the beginning, it sounded like you were scared. You know, and all I kept thinking is, why wouldn't you move? Because how do you know he's not going to knock your door down?
+
+[01:48:44] Art Bell:  
+You don't.
+
+[01:48:44] Caller 12 (Abby):  
+But as you're talking about it, you're not afraid of him.
 
 [01:48:48] Elaine:  
 I'm afraid of him if he gets mad at me and wants to rip my house down. But that's why I offer him food, and I don't shoot guns around him, and I don't put cameras out there that will flash in his face and make him mad. I have to live here because I'm not financially able to move at this point in time. But I'm afraid of him because I know he's a powerful creature.
@@ -1683,7 +1689,13 @@ Yeah, the old man was so scared though he wouldn't come outside.
 I get it. Yep, I get it. All right, Skype, Aaron. You're on with Elaine.
 
 [02:03:27] Caller 16 (Aaron):  
-Hello. Good morning, Elaine. Art. Hi. My name is Aaron, and I actually run one of the stations that you mentioned tonight.
+Hello. Good morning, Elaine. Art.
+
+[02:03:30] Elaine:  
+Hi.
+
+[02:03:31] Caller 16 (Aaron):  
+My name is Aaron, and I actually run one of the stations that you mentioned tonight.
 
 [02:03:38] Art Bell:  
 Oh, which one?

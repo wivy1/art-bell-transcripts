@@ -2000,7 +2000,13 @@ Okay, is there any plans of doing anything with the backwards speech, or is that
 If another person comes along who's really good at it, I'll put him on the air.
 
 [03:19:29] Caller 18:  
-Okay, and I'm a friend of yours on Facebook. I got in there just at the right time. I love you, and I'm so glad to that you're on the air. I called Sirius about five times today to make sure you were premiering tonight.
+Okay, and I'm a friend of yours on Facebook. I got in there just at the right time. I love you, and I'm so glad to that you're on the air.
+
+[03:19:38] Art Bell:  
+All right.
+
+[03:19:38] Caller 18:  
+I called Sirius about five times today to make sure you were premiering tonight.
 
 [03:19:44] Art Bell:  
 They took care of you, okay?

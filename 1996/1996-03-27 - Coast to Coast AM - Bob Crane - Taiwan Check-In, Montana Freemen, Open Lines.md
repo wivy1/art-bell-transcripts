@@ -1005,10 +1005,16 @@ Somewhere in Oklahoma. I'm over the road truck driver.
 Yes, sir.
 
 [01:23:20] Caller 8:  
-I've recently, within the past couple months, started to involve myself in some of this conspiracy, anti-government, tax thing. And what I have found is that both sides of the argument, from the Internal Revenue Service, from these patriot groups, are purposely twisted to give only their side of the argument. Mm-hmm. Now, from what I have researched on my own. Oh,
+I've recently, within the past couple months, started to involve myself in some of this conspiracy, anti-government, tax thing. And what I have found is that both sides of the argument, from the Internal Revenue Service, from these patriot groups, are purposely twisted to give only their side of the argument.
+
+[01:23:41] Art Bell:  
+Mm-hmm.
+
+[01:23:42] Caller 8:  
+Now, from what I have researched on my own.
 
 [01:23:45] Art Bell:  
-I'm sure there's propaganda on both sides.
+Oh, I'm sure there's propaganda on both sides.
 
 [01:23:47] Caller 8:  
 Oh, yeah, and it's just that people need to know that whatever these patriot groups are telling them, they had darn well better go look into it on their own and be willing to, if they want to perform any type of non-violent civil disobedience, be willing to do it by themselves without a support group, and what I have found is I have not been able to find one of these so-called patriot groups that are logic-based. They're all either racially or religious-based.
@@ -1254,7 +1260,13 @@ All right. Look, I'm going to have to ask you, head of the Tri-State Militias or
 Okay, hold on. It's outside, actually.
 
 [01:42:54] Art Bell:  
-I'll wait. Hold on. All right. So this should be worthwhile. This is the head of the Tri-State Militias, and we're going to find out which three states constitute the Tri-State Militias, and then we'll go from there, and we'll try and ask him his view of what's going on up near a place called Justus. All right. Are you back?
+I'll wait.
+
+[01:42:55] Caller 11:  
+Hold on.
+
+[01:42:56] Art Bell:  
+All right. So this should be worthwhile. This is the head of the Tri-State Militias, and we're going to find out which three states constitute the Tri-State Militias, and then we'll go from there, and we'll try and ask him his view of what's going on up near a place called Justus. All right. Are you back?
 
 [01:43:15] Caller 11:  
 Yeah, I'm back, Art. I know you've hit this point all night long.

@@ -2917,10 +2917,10 @@ Really?
 Yeah, and the other way around. If it's a fairly benign entity and harmless, and just kind of interested in you, it's cooler. Yeah.
 
 [03:10:16] Art Bell:  
-Wow. Okay. Dark Matter, you're on the air with GIS.
+Wow. Okay. Dark Matter, you're on the air with GIS. Hi.
 
-[03:10:20] Caller 7:  
-Hi. Hello.
+[03:10:22] Caller 7:  
+Hello.
 
 [03:10:23] Art Bell:  
 Hello. Yes.

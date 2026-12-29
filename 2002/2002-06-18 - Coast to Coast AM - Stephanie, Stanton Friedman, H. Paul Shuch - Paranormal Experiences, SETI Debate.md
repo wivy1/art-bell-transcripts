@@ -868,7 +868,13 @@ Well, actually, the cable company made it for us.
 I see.
 
 [00:38:42] Caller 8:  
-But anyway, what I wanted to tell you is we listen to Art Bell every night. Uh huh. Faithfully, and we really enjoy you. And I wanted to tell you we've. I've seen pictures on your website of your wife, and I wanted to wish you a happy belated birthday. Take that woman out and have a good vacation, would you please?
+But anyway, what I wanted to tell you is we listen to Art Bell every night.
+
+[00:38:46] Art Bell:  
+Uh-huh.
+
+[00:38:47] Caller 8:  
+Faithfully, and we really enjoy you. And I wanted to tell you we've. I've seen pictures on your website of your wife, and I wanted to wish you a happy belated birthday. Take that woman out and have a good vacation, would you please?
 
 [00:39:05] Art Bell:  
 Oh, I hope so. If my back will permit me to walk straight, I'm sort of bowed a little bit right now. My back knows when I'm about to, you know, want to do something important, whether it's work or vacation. It doesn't matter. My back knows, and it goes. Gotcha.
@@ -2170,7 +2176,7 @@ Well, we got that from people like Stan.
 [02:22:51] Stanton Friedman:  
 Hey, hey, hey, how did I get on the hot seat there?
 
-[02:22:52] Art Bell:  
+[02:22:54] Art Bell:  
 Hey, you two. Hold on, all right. We're at the bottom of the hour and we'll be right back. Stanton Friedman, Dr. Paul Shuch, my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:24:36] Ross Mitchell (recording):  

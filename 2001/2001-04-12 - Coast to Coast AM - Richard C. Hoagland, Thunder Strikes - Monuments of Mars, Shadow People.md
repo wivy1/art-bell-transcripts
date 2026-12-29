@@ -197,7 +197,7 @@ Oh, wait a minute! In a court of law, you need means, motive, and opportunity. H
 But to convict, you'd never get a conviction, Richard, unless you proved your case beyond a shadow.
 
 [00:14:19] Richard C. Hoagland:  
-I'm not saying we have-
+I'm not saying we have a conviction. I'm saying-
 
 [00:14:20] Art Bell:  
 A shadow of a doubt. I'm saying we've got a controversy here.
@@ -929,7 +929,13 @@ Oh yes.
 You got to realize that almost every form of everything inside what we call the sacred laws of creation or the evolutionary laws is that all forms of all things are potentially transformable into all forms of all other things, and energy once created cannot be destroyed; it can simply be altered in the essence of its energy expression, its energy form. So these inorganic beings are parallel dimensional beings is the best way to refer to them that are pulled into our dimension, especially through the dream time, and engage and interact with us. The reason they occur out of peripheral vision is because we need to pick them up with our other eyes. We have 10 eyes, we have five ears. We're much more complex than medical science recognizes. We've even got a third genetic spiral that you're just now playing with called the ETA, the evolutionary transformational agent. We're luminous beings, and we have a tremendous capability of perception. The entire path in the things I study with.
 
 [01:12:11] Art Bell:  
-Okay, slow up again. Slow up again. I need to understand this. So, I believe that you are saying that we're not really seeing these beings with our eyes. We're not seeing them.
+Okay, slow up again. Slow up again.
+
+[01:12:14] Thunder Strikes:  
+Mm-hmm.
+
+[01:12:15] Art Bell:  
+I need to understand this. So, I believe that you are saying that we're not really seeing these beings with our eyes. We're not seeing them.
 
 [01:12:27] Thunder Strikes:  
 Not with your normal awareness eyes.
@@ -1007,10 +1013,10 @@ Were the shadow people, Thunder, ever alive? Were they living human beings?
 That's not in our world in this third dimension as we know it. They've always been present in our dream time in fifth dimension. They've always been present in the three parallel dimensions to the right and to the left of our awareness.
 
 [01:15:39] Art Bell:  
-You seem to be suggesting that they are vampires.
+You seem to be suggesting that they are vampires. They're emotional?
 
-[01:15:45] Thunder Strikes:  
-They're emotional. Say they are energy, and we call energy orenda to cover all forms of energy. They are orenda vampires.
+[01:15:46] Thunder Strikes:  
+In many ways, I would say they are energy, and we call energy orenda to cover all forms of energy. They are orenda vampires.
 
 [01:15:57] Art Bell:  
 Oh, so there's nothing particularly positive from our point of view about their presence. Is that right?
@@ -1280,7 +1286,13 @@ Oh, that's a memory. That was a hair-raising time, believe me.
 Now that's real fear.
 
 [01:36:57] Art Bell:  
-Hair raising. Yep, that's real fear. All right. And so the gray people or the dark shadow people must have been running around gathering strength like crazy. And every time I suppose a major event in time occurs, the assassination of a president of the United States. Mm-hmm. Oh my God! The outpouring of grief and fear and anger, negative emotions, must just really pump these little inorganic things up.
+Hair raising. Yep, that's real fear. All right. And so the gray people or the dark shadow people must have been running around gathering strength like crazy. And every time I suppose a major event in time occurs, the assassination of a president of the United States.
+
+[01:37:13] Thunder Strikes:  
+Mm-hmm.
+
+[01:37:14] Art Bell:  
+Oh my God! The outpouring of grief and fear and anger, negative emotions, must just really pump these little inorganic things up.
 
 [01:37:23] Thunder Strikes:  
 It's like they run amok, very much like a cockroach or a rat will.

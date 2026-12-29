@@ -17,7 +17,13 @@ Good day, Art. Good day. I was calling about your cat's near-death experience. I
 Isn't that wonderful?
 
 [00:18:44] Caller 1:  
-Don't you love living amongst people with this type of attitude? Well, to spare this cat's life, the hospital saw that he was going to be a very large adult male once he was full grown. He was a nice domestic short hair, and what they did is they used him as a blood donor. Whenever a cat would come in and need blood desperately, he was there to supply it.
+Don't you love living amongst people with this type of attitude? Well, to spare this cat's life, the hospital saw that he was going to be a very large adult male once he was full grown. He was a nice domestic short hair, and what they did is they used him as a blood donor. Whenever a cat would come in and need blood desperately,
+
+[00:19:01] Art Bell:  
+Wow.
+
+[00:19:01] Caller 1:  
+He was there to supply it.
 
 [00:19:02] Art Bell:  
 I see.

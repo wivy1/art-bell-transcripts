@@ -933,13 +933,16 @@ Yes, absolutely. You're on the air.
 Oh, I got a question. I want to know something about apparition. This was about, oh, five, six months ago now. I was sitting up in bed watching TV and I fell asleep. And all of a sudden I woke up and along the edge of my bed was a little man about 4 feet long and he had a brilliant colored red, green clothes and I mean I started I screamed and I turned. He said pick up my phone. I was going to call 911.
 
 [01:06:37] Art Bell:  
-911\.
-
-[01:06:37] Caller 1:  
-Yeah.
+911, yeah.
 
 [01:06:38] Caller 1:  
-And when I looked back, he was gone. But I saw him, plain as day. All right. How is that possible?
+And when I looked back, he was gone. But I saw him, plain as day.
+
+[01:06:41] Art Bell:  
+All right.
+
+[01:06:42] Caller 1:  
+How is that possible?
 
 [01:06:42] Art Bell:  
 Well, all right. It is. Actually, it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?

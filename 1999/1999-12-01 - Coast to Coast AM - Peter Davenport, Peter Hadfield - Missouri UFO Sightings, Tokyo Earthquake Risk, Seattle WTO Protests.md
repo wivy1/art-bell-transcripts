@@ -311,13 +311,7 @@ No noise.
 Could you see any substance to the craft? Anything at all that that said to you there's something in between these lights?
 
 [00:31:08] David Palmer:  
-No.
-
-[00:31:11] Art Bell:  
-Just
-
-[00:31:11] David Palmer:  
-The light.
+No. Just the lights.
 
 [00:31:13] Art Bell:  
 And the lights, even at that close, was it must have been a very dark night.
@@ -1468,13 +1462,10 @@ I had something very similar happen to me about five years ago.
 Oh.
 
 [02:30:35] Caller 9:  
-I had something on my chin, a rash on my chin. It was misdiagnosed as being impetigo. Finally, was determined that it was cancer, and my whole chin was covered with this cancer. Had to have general surgery. They slit my chin open from ear to ear. And before the surgery started, it was general surgery, of course. Before the surgery started, I there were three people in the room: a surgical nurse, the surgeon, and an anesthesiologist. During the surgery, I woke up. I looked up. That's a
+I had something on my chin, a rash on my chin. It was misdiagnosed as being impetigo. Finally, was determined that it was cancer, and my whole chin was covered with this cancer. Had to have general surgery. They slit my chin open from ear to ear. And before the surgery started, it was general surgery, of course. Before the surgery started, I there were three people in the room: a surgical nurse, the surgeon, and an anesthesiologist. During the surgery, I woke up. I looked up, and here -
 
 [02:31:12] Art Bell:  
-Horror!
-
-[02:31:13] Art Bell:  
-That's a horror all in itself. You actually woke up.
+That's a horror. That's a horror all in itself. You actually woke up.
 
 [02:31:16] Caller 9:  
 Yes, and there was a circle of people around me. Mine isn't quite as dramatic as his was, but there were 8 or 10 people around me, and I blinked, and then all of a sudden I started shaking violently, I've had enough work on the fringes of medicine and research and writing to just be a nuisance and have some small knowledge of what was going on. And I thought, gee, this must be what it feels like when you get defibrillated, and then I lost consciousness. After I went back in the for my checkup, after I got out of the hospital, I asked the doctor about it, and the body language was just amazing. All of a sudden, he saw somebody down the hall that he had to talk to right quick, and he never came back.
@@ -1845,10 +1836,10 @@ Anybody out there remember this? The man who did it was C. W. McCall, and I thou
 All right, back to my caller here in Pahrump of all things, right here in my own little town. Hi, sir.
 
 [02:58:05] Caller 16 (Rudy):  
-Hi, this is Rudy in Pahrump. Right. The thing that I wanted to bring up for people to think about, and I'll digress just a few minutes. All my wife and I's family both lives up there. My wife takes care of you guys's prescriptions here. Leslie says hi to Ramona. And it is that you
+Hi, this is Rudy in Pahrump. Right. The thing that I wanted to bring up for people to think about, and I'll digress just a few minutes. All my wife and I's family both lives up there. My wife takes care of you guys's prescriptions here. Leslie says hi to Ramona. And it is that -
 
 [02:58:29] Art Bell:  
-Can tell we're a small town.
+You can tell we're a small town.
 
 [02:58:30] Caller 16 (Rudy):  
 Yeah, the one of my wife's sisters works for a major bank from Washington, and they had literally concertina wire going to the elevator banks.

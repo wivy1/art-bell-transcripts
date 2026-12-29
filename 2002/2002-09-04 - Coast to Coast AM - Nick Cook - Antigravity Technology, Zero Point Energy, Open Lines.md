@@ -1300,7 +1300,13 @@ Well, I don't know about the chemical weapons part. We did certainly aid them.
 The biological, right? And I'm just surprised there. There was a lot of information several years back about it, and I'm surprised there's nobody talking about it today. And I would be willing to bet that Cheney could tell you quite a bit about it. And had a they had a big part in this. Saddam Hussein is who he is today because of them.
 
 [02:42:50] Art Bell:  
-Yeah, I know. Okay, all right. Sir, hold on. All right, that's a fair, reasonable thing to say based on what we know about the aid that we gave him back when he was having his little problem with Iran and all the rest of that. So, what do you say about that?
+Yeah, you know,
+
+[02:42:50] Caller 9:  
+And there's just no mistake about it.
+
+[02:42:51] Art Bell:  
+Okay, all right. All right, sir, hold on. All right, that's a fair, reasonable thing to say based on what we know about the aid that we gave him back when he was having his little problem with Iran and all the rest of that. So, what do you say about that?
 
 [02:43:08] Nick Cook:  
 Well, again, hi, and I'm very envious of you. Is there in New Mexico? It's one of my favorite places. But to address the question, I don't know about. I generally don't know about the chemical and biological weapons sides. It's not my expertise. What I do know, because we at Jane's Defence Weekly covered the exhibition, was in the late 1980s, Iraq, Baghdad held a defence exhibition, and you could see as you went around it that multiple companies and countries from the West were selling Saddam Hussein high-tech weaponry. But of course, they were doing that then in the context of the Iran War, and Iran was seen as the threat, and Saddam was seen as the ally. How quickly things change! I mean, that we see this all the time nowadays. In the days of the Cold War, when everything was very polarised, change was very slow, and we look back on that now with a great deal of nostalgia, which is strange given that annihilation, nuclear annihilation, was just around the corner. But what a much more dangerous world we live in now because friends can become enemies with frightening speed, and we've seen that unfortunately in the last year or two.

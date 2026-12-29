@@ -1658,10 +1658,10 @@ That's so wrong. What can be done in America, in your opinion?
 Well, I think that we, I think we as a society have, and you know, have kept death at a distance, and I think it's coming right to us right now. I mean, the events in the past, you know, couple of months have put it right in our face, and we've all been learning how to grieve again and how to live. And I think with our increasing consciousness and awareness and sensitivity and kindness, I think we'll all learn or remember together.
 
 [02:33:05] Art Bell:  
-That's interesting. Wildcard line, you're on the air with Dr. Janis Amatuzio.
+That's interesting. Wildcard line, you're on the air with Dr. Janis Amatuzio. Hi.
 
-[02:33:11] Caller 13 (James):  
-Hi. Hi, Art. Hi, Doctor. This is James from Phoenix. Art, you're just asking how often that is practiced. Well, that just happened to me a couple months ago. They told me I'm off the terminal list. They changed my medication because I keep going and going. But anyway, I had an ordeal with a scorpion a few years ago in the mid-'90s. It stung me in my jugular vein, and it just-I couldn't get to the vet hospital. I finally had to stop at one closer, and they didn't know what to do. I mean, I had to force myself to breathe, and come to find out later, it was a scorpion that was extinct in North America for 10 years. It got shipped up on a package from South America.
+[02:33:12] Caller 13 (James):  
+Hi, Art. Hi, Doctor. This is James from Phoenix. Art, you're just asking how often that is practiced. Well, that just happened to me a couple months ago. They told me I'm off the terminal list. They changed my medication because I keep going and going. But anyway, I had an ordeal with a scorpion a few years ago in the mid-'90s. It stung me in my jugular vein, and it just-I couldn't get to the vet hospital. I finally had to stop at one closer, and they didn't know what to do. I mean, I had to force myself to breathe, and come to find out later, it was a scorpion that was extinct in North America for 10 years. It got shipped up on a package from South America.
 
 [02:33:57] Art Bell:  
 Holy smokes!

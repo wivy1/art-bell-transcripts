@@ -649,7 +649,10 @@ Are you? I'm not sure exactly who you're referring to. I had Tom Van Flandern wa
 That was last night.
 
 [00:41:20] Art Bell:  
-Yes. Okay.
+Yes.
+
+[00:41:21] Caller 10:  
+Okay.
 
 [00:41:21] Art Bell:  
 Are you referring to the gentleman from NASA?
@@ -937,7 +940,13 @@ What they were doing was that they every year they do this festival and they cha
 Well, I was going to say it's probably why the mainland is experiencing the chupacabra.
 
 [00:59:33] Caller 15 (John):  
-You think they all came from Bimini? I wouldn't be surprised. I wouldn't be surprised. Oh, I'll give you a couple more reasons why the government doesn't want you skin diving on German submarines.
+You think they all came from Bimini, eh?
+
+[00:59:36] Art Bell:  
+I don't know.
+
+[00:59:37] Caller 15 (John):  
+I wouldn't be surprised. I wouldn't be surprised. Oh, I'll give you a couple more reasons why the government doesn't want you skin diving on German submarines.
 
 [00:59:45] Art Bell:  
 Why?
@@ -1924,10 +1933,10 @@ Where Where is it that Philadelphia does not cover?
 I don't know.
 
 [01:47:10] Art Bell:  
-It's maybe it would be easier taking calls from people who can't hear it. Right. right,
+It's maybe it would be easier taking calls from people who can't hear it.
 
-[01:47:15] Caller 33 (Barry):  
-And about the cats, I've seen I've seen a few cats eat rats before, eat mice rather.
+[01:47:14] Caller 33 (Barry):  
+Right. Right. And about the cats, I've seen I've seen a few cats eat rats before, eat mice rather.
 
 [01:47:20] Art Bell:  
 Well, then why not have the silly question of the night? Why not have mouse flavored cat food? Do you know what somebody wrote that really makes sense? Because not of cats, they'd like it, but because of the owners, because nobody, everybody would go yuck.
@@ -4647,10 +4656,16 @@ There is no speed.
 Well, it'd be instantaneous.
 
 [03:25:51] Art Bell:  
-That's not a speed, is it? A speed is something you can measure. Instantaneous is okay. Well, it
+That's not a speed, is it? A speed is something you can measure.
+
+[03:26:01] Caller 71 (Mike):  
+Yeah.
+
+[03:26:01] Art Bell:  
+Instantaneous is...
 
 [03:26:03] Caller 71 (Mike):  
-Be from one point to another.
+Okay. Well, it'd be from one point to another.
 
 [03:26:05] Art Bell:  
 Uh huh. All right. Well, right. It's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, "What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.

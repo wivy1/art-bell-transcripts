@@ -616,11 +616,8 @@ Okay, John. I'm Art.
 [01:16:04] Art Bell:  
 Yes, sir. What's up, John?
 
-[01:16:06] Art Bell:  
-Hello.
-
-[01:16:07] Caller 4 (John):  
-I just got a real quick one. About 15 years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
+[01:16:06] Caller 4 (John):  
+Hello. I just got a real quick one. About 15 years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
 
 [01:16:16] Art Bell:  
 Yes.
@@ -977,10 +974,10 @@ Did you say anything to your friend?
 I didn't say anything to my friend, but I actually said something to my boyfriend, and he actually confronted it in a dream. It came to him in a dream, and he told me he wasn't scared. So what it did was it reduced him back to his five-year-old self, and then proceeded to terrify him.
 
 [01:37:14] Art Bell:  
-Well, there you have it. Apparently, it's not good to mock these things, as she found out. I don't know. What do you think? You know, as you listen to these people, they're not joking with you. They're not just having a little fun, and they're not just trying to get on the air and make some noise. They're telling you stories about things that really happened to them, or maybe you just disbelieve no matter what. First-time caller line, you're on the air.
+Well, there you have it. Apparently, it's not good to mock these things, as she found out. I don't know. What do you think? You know, as you listen to these people, they're not joking with you. They're not just having a little fun, and they're not just trying to get on the air and make some noise. They're telling you stories about things that really happened to them, or maybe you just disbelieve no matter what. First-time caller line, you're on the air. Hello.
 
 [01:37:44] Caller 9 (Dean):  
-Hello. Hello, Art. This is Dean. I'm listening in Providence, Rhode Island on WPRO.
+Hello, Art. This is Dean. I'm listening in Providence, Rhode Island on WPRO.
 
 [01:37:49] Art Bell:  
 Welcome.
@@ -1151,10 +1148,16 @@ Oh.
 In my dreams.
 
 [01:44:16] Art Bell:  
-Okay, well, I appreciate passing that on. I'm not sure that maybe it does constitute an attack of sorts, doesn't it? West of the Rockies, you're on the air.
+Okay, well, I appreciate passing that on. I'm not sure that maybe it does constitute an attack of sorts, doesn't it? West of the Rockies, you're on the air. Hello.
 
 [01:44:29] Caller 12 (Gismo):  
-Hello. Hello. Hello. Is this Art?
+Hello.
+
+[01:44:30] Art Bell:  
+Hello.
+
+[01:44:30] Caller 12 (Gismo):  
+Is this Art?
 
 [01:44:31] Art Bell:  
 It is, yes, sir.

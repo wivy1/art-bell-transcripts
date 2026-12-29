@@ -1036,7 +1036,19 @@ Okay. Well, there's an interesting article in the July 10th edition, and it says
 No change in talk radio audience. What does that mean?
 
 [00:59:09] Caller 14 (Buzz):  
-Well, that day, the Times Mirror Center took a poll, and they've been following the same people from 1990 or we've been following people who listen to talk radio from '93 to '96, right? And the audience, and you know, there's a lot of talk. All conservative radio is dead. No one's listening to it.
+Well, that day, the Times Mirror Center took a poll,
+
+[00:59:12] Art Bell:  
+Oh yes.
+
+[00:59:12] Caller 14 (Buzz):  
+And they've been following the same people from 1990 or we've been following people who listen to talk radio from '93 to '96?
+
+[00:59:20] Art Bell:  
+Right.
+
+[00:59:20] Caller 14 (Buzz):  
+And the audience, and you know, there's a lot of talk. Oh, conservative radio's dead. No one's listening to it.
 
 [00:59:26] Art Bell:  
 Oh yeah, yeah,

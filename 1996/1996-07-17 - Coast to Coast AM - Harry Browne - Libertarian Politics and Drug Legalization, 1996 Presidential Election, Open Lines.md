@@ -433,7 +433,19 @@ How did you know what I was going to do?
 Could turn out any sort of little drug at all, and that drug turned up to be hurting people. In other words, is there a legitimate reason for something like the FDA to exist?
 
 [01:16:48] Harry Browne:  
-We wish there were. We wish that the FDA had the power to make these decisions correctly. But the fact is that whenever you turn anything over to the government, it becomes a political issue, and everything is decided on the basis of politics rather than science, on the basis of morality or anything else. Everything becomes a political issue. And let me give you an example. You're an FDA commissioner, and there's some drug that you're trying to decide whether you should approve. One person on your staff says, "Well, you know, they sell this thing in Europe. They've been selling it for a year. They've had no problems whatsoever." Another person on your staff says, "Well, but you never know. In a year or two, somebody might come up with a side effect and die. And if that happens, they will drag you before Congress. They will pillory you. The press will will crucify you. You'll lose your job. This, that, and the other thing. And so you keep it off the market another couple of years. And what happens during those couple of years? 20,000 people die because that life-saving medicine was not available. Because you know that if you keep it off the market and people die, no one will ever hold you accountable. But then there was on the market, and one person dies, then you will be in real trouble.
+We wish there were. We wish that the FDA had the power to make these decisions correctly. But the fact is that whenever you turn anything over to the government, it becomes a political issue, and everything is decided on the basis of politics rather than science, on the basis of morality or anything else. Everything becomes a political issue. And let me give you an example. You're an FDA commissioner, and there's some drug that you're trying to decide whether you should approve. One person on your staff says, "Well, you know, they sell this thing in Europe. They've been selling it for a year. They've had no problems whatsoever." Another person on your staff says, "Well, but you never know. In a year or two, somebody might come up with a side effect and die. And if that happens, they will drag you before Congress. They will pillory you. The press will will crucify you. You'll lose your job. This, that, and the other thing. And so you keep it off the market another couple of years. And what happens during those couple of years? 20,000 people die because that life-saving medicine was not available. Because you know that if you keep it off the market and people die, no one will ever hold you accountable. But
+
+[01:17:55] Art Bell:  
+Then there was-
+
+[01:17:55] Harry Browne:  
+if you put it on the market, and one person dies,
+
+[01:17:57] Art Bell:  
+Mm-hmm.
+
+[01:17:57] Harry Browne:  
+then you will be in real trouble.
 
 [01:17:59] Art Bell:  
 What about thalidomide? I mean, there have been serious problems.

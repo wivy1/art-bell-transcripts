@@ -22,7 +22,13 @@ Virginia. Well, Virginia, good morning to you. Where are you?
 I'm in Arkansas.
 
 [00:04:17] Art Bell:  
-In Arkansas. Uh huh. And what do you? Well, fire away.
+In Arkansas.
+
+[00:04:18] Caller 1 (Virginia):  
+Uh-huh.
+
+[00:04:18] Art Bell:  
+And what do you- Well, fire away.
 
 [00:04:21] Caller 1 (Virginia):  
 Okay. This happened 2 years ago. It was the end of summer, and I had taken my 9-year-old son down to Galveston. The idea was to, you know, lay in the sun and relax.
@@ -1090,7 +1096,13 @@ And then another set of eyes sees it.
 And then we called Justice police, and they didn't want to, you know, get into it. And then I called Richard Crowe.
 
 [01:03:07] Art Bell:  
-Well, can you blame them? Of course. They want bodies.
+Well, can you blame them?
+
+[01:03:09] Caller 9 (Tom):  
+Oh, of course. You know, they-
+
+[01:03:10] Art Bell:  
+They want bodies.
 
 [01:03:11] Caller 9 (Tom):  
 Of course.
@@ -1153,7 +1165,7 @@ And he had promised, you know, at the time he was driving for a trucking firm, a
 Okay. All right.
 
 [01:08:11] Caller 10 (Elizabeth):  
-Well, on August 5, 1995, I had worked night shift, and you know, so I didn't get to bed till like about 5 o'clock that morning. And at about 11:20,
+Well, on August 5, 1995, I had worked night shift, and you know, so I didn't get to bed till like about 5 o'clock that morning. And at about 11:20, I woke up.
 
 [01:08:26] Art Bell:  
 You've got your radio on, don't you?

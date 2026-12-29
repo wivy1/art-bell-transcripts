@@ -1547,10 +1547,10 @@ Are you aware of some?
 No.
 
 [02:22:30] Art Bell:  
-Well, then. So I
+Well, then.
 
-[02:22:31] Caller 17:  
-Mean, I don't understand how he could be outraged when he, you know, he turns his TV on and sees women and children being murdered in front of his eyes.
+[02:22:33] Caller 17:  
+So, I mean, I don't understand how he could be outraged when he, you know, he turns his TV on and sees women and children being murdered in front of his eyes.
 
 [02:22:37] Art Bell:  
 You don't, you don't. Well, you apparently don't understand a lot of things, sir.

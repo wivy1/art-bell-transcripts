@@ -1029,7 +1029,13 @@ But it's not cashed the normal way. You put it back through directly to the comp
 Well, then it's not a bad check.
 
 [01:20:01] Caller 14 (Steve):  
-It's not a bad check, exactly, and it is not. And I have a number of copies of these that have been paid out by the IRS on the U.S. Treasury. People that have overpaid their taxes using these lien drafts, and the Treasury has refunded extra money, and I have.
+It's not a bad check, exactly, and it is not. And I have a number of copies of these that have been paid out by the IRS on the U.S. Treasury. People that have overpaid their taxes using these lien drafts, and the Treasury has refunded extra money.
+
+[01:20:17] Art Bell:  
+Mm-hmm.
+
+[01:20:18] Caller 14 (Steve):  
+And I have copies of those.
 
 [01:20:19] Art Bell:  
 Well, somebody somebody must have had trouble cashing a check because that's one of the charges,
@@ -2246,10 +2252,10 @@ And there's no court in the world I can go into.
 You boy. You can go to my court, man. I'll back you up.
 
 [02:18:27] Caller 24 (Bob):  
-Well, the thing here's the point. Sure, the
+Well, the thing is, here's, here's the point. Sure, the United States-
 
 [02:18:29] Caller 25 (Jim):  
-United. You can't take it in your own, man. You can't pick up a gun, start shooting.
+You can't take it in your own, man. You can't pick up a gun, start shooting. This is America, man.
 
 [02:18:32] Caller 24 (Bob):  
 I never said that. Matter of fact, we are trying to use the laws. Matter of fact, I wrote Art tonight. We tried to arrest our sheriff here, and we-
@@ -2492,13 +2498,19 @@ Nonetheless, there is something. There's something wrong. There's something brok
 Yeah, there is. I think it's money.
 
 [02:26:59] Caller 24 (Bob):  
-You've got, you've got a government that's whistling a happy tune, saying you know nothing's wrong, everything's okay, and then you've got people at real crisis. Pardon? You've got people, Americans, at real crisis, and I'm talking
+You've got, you've got a government that's whistling a happy tune, saying you know nothing's wrong, everything's okay, and then you've got people at real crisis.
+
+[02:27:08] Caller 25 (Jim):  
+Pardon?
+
+[02:27:09] Caller 24 (Bob):  
+You've got people, Americans, at real crisis, and I'm talking about crisis
 
 [02:27:12] Caller 25 (Jim):  
-About crisis
+I, I agree with you.
 
 [02:27:13] Caller 24 (Bob):  
-Where they're not paying their phone bill.
+where they're not paying their phone bill.
 
 [02:27:16] Caller 25 (Jim):  
 I understand. Hey, I'm hanging on by the skin of my teeth.
@@ -2734,10 +2746,10 @@ No. Oh, that is a system that has been rejected by American values and American 
 Oh, horse crap.
 
 [02:36:21] Caller 27 (Kevin):  
-No, I'm not kidding. If you look at, I'm
+No, I'm not kidding. If you look at, uh, two gentlemen-
 
 [02:36:23] Art Bell:  
-Not kidding either. Read the Constitution.
+I'm not kidding either. Read the Constitution.
 
 [02:36:25] Caller 27 (Kevin):  
 I have read it.

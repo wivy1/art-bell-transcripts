@@ -1524,10 +1524,7 @@ If not tracking, then manipulation.
 Well, it could be manipulation, but I think they're. I think they do support you know the idea that information is being derived from them, but I think that it has to do more with some kind of a genetic experiment. You know, how well is it going? And you know, there's basic information that's coming out, which is useful to some entity.
 
 [02:38:17] Art Bell:  
-Fourth wild card line, Jonathan. You are on the air with Dr. Leir.
-
-[02:38:21] Art Bell:  
-Hi.
+Fourth wild card line, Jonathan. You are on the air with Dr. Leir. Hi.
 
 [02:38:22] Jonathan Reed:  
 Hi. This is Jonathan Reed. How are you doing, Art?

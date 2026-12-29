@@ -307,7 +307,7 @@ It's not going faster there, but it's a necessity. So there's something called a
 Right.
 
 [00:37:22] Marcus Hutter:  
-And then we came up with the heliocentric model. Oh, if we put the sun in the middle, and we allow for ellipses, then everything is easy. All planets are just ellipses around the sun. It's a much easier explanation of our observations compared to the geocentric model. And indeed, this simpler model also then makes much better predictions, like you could predict, you know, the further planets out there based on distortions of the ellipses.
+And then we came up with the heliocentric model. Oh, if you put the sun in the middle, and we allow for ellipses, then everything is easy. All planets are just ellipses around the sun. It's a much easier explanation of our observations compared to the geocentric model. And indeed, this simpler model also then makes much better predictions, like you could predict, you know, the further planets out there based on distortions of the ellipses.
 
 [00:37:52] Art Bell:  
 Okay, I'm still not understanding the aspect of compression, and maybe you just explained it to me and it went right past me. Okay, I understand.

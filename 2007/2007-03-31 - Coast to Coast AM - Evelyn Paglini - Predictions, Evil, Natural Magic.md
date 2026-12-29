@@ -867,7 +867,13 @@ And so how can you say that there is no such thing as remote influencing? You ca
 Still scares me.
 
 [01:17:08] Evelyn Paglini:  
-One person influencing the mind of another's actions, the mind of another's thinking, the process of what they do, or controlling their bodily functions, vocal cords.
+One person influencing the mind of another's actions, the mind of another's thinking,
+
+[01:17:16] Art Bell:  
+Yes.
+
+[01:17:16] Evelyn Paglini:  
+The process of what they do, or controlling their bodily functions, vocal cords.
 
 [01:17:24] Art Bell:  
 Yeah, but you know, if all of that is possible, Evelyn, then if you combine that with a move toward evil, we're in real trouble.

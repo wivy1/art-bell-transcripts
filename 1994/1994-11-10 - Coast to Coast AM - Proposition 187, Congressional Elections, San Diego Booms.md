@@ -941,7 +941,13 @@ Oh, we're doing okay. Though we didn't get the same turnover in politics as you 
 Well, not quite, but I'm. You know, I guess you had some close elections, and at least you had the spirit of change.
 
 [01:08:03] Caller 15 (Rob):  
-Oh yeah, we had a huge amount of people went ahead and turned out to vote.
+Oh yeah, we had
+
+[01:08:05] Art Bell:  
+If not the reality.
+
+[01:08:05] Caller 15 (Rob):  
+a huge amount of people went ahead and turned out to vote.
 
 [01:08:09] Art Bell:  
 Yep.

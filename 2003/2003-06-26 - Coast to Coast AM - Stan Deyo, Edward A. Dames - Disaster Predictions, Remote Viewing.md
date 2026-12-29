@@ -1561,10 +1561,10 @@ They're connected to an oversight, yeah, and what you can call, let's call it ex
 Certainly are.
 
 [02:18:36] Edward A. Dames:  
-Now, what's the meaning of those two things? What would be the meaning of, let's say, a very elaborate crop circle to
+Now, what's the meaning of those two things? What would be the meaning of, let's say, a very elaborate crop circle to you?
 
-[02:18:46] Art Bell:  
-I my thinking about crop circles is that many of them I have seen. In fact, a couple being previewed tomorrow night are more examples. I mean, there is no way in hell, Ed, that they were done by human beings.
+[02:18:49] Art Bell:  
+I- my thinking about crop circles is that many of them I have seen. In fact, a couple being previewed tomorrow night are more examples. I mean, there is no way in hell, Ed, that they were done by human beings.
 
 [02:19:03] Edward A. Dames:  
 I agree. Now, what would the meaning-
@@ -1783,7 +1783,7 @@ That's why I want to teach children because I want them to know the limits of mi
 Is there? Can you give us any clue about some of those larger questions? Ed, I mean, who are we, and what are we, and why are we here? It seems to me remote viewing would look at these questions.
 
 [02:28:16] Edward A. Dames:  
-No, we have, yeah, very much. So the planet is a garden. That's why there's not going to be a massive nuclear war. A nuclear holocaust is not going to be allowed.
+Oh yeah. Yeah, very much so. The planet is a garden. That's why there's not going to be a massive nuclear war. A nuclear holocaust is not going to be allowed.
 
 [02:28:24] Art Bell:  
 We are a garden.

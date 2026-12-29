@@ -1353,10 +1353,10 @@ All right, I understand that answer.
 Authority is a very, very fixed thing, because I have no other guide on this face of this earth except the voice of the Roman teaching, the Magisterium Romanum, as we call it.
 
 [02:08:27] Art Bell:  
-All right, Father. First-time caller line. You're on the air with Father Malachi Martin.
+All right, Father. First-time caller line. You're on the air with Father Malachi Martin. Hi.
 
-[02:08:31] Caller 7 (John):  
-Hi. Good morning, Father.
+[02:08:32] Caller 7 (John):  
+Good morning, Father.
 
 [02:08:33] Malachi Martin:  
 Morning.
@@ -1521,7 +1521,13 @@ She. It was so violent that I was afraid to try to put her shoulders down on the
 Yes. Yes.
 
 [02:15:39] Caller 8 (Barbara):  
-This. It was just horrible. She was shrieking the entire time. I'd never heard her shriek. She's not screamer. Never has been, even before she became ill. This went on for three or four minutes. When suddenly she collapsed backwards and her head fell slightly to the left. The color drained out of her face, turning yellow-gray. I beg your pardon?
+This. It was just horrible. She was shrieking the entire time. I'd never heard her shriek. She's not screamer. Never has been, even before she became ill. This went on for three or four minutes. When suddenly she collapsed backwards and her head fell slightly to the left. The color drained out of her face, turning yellow-gray.
+
+[02:15:56] Malachi Martin:  
+What's your question?
+
+[02:15:59] Caller 8 (Barbara):  
+I beg your pardon?
 
 [02:15:59] Malachi Martin:  
 What's your question about all that?

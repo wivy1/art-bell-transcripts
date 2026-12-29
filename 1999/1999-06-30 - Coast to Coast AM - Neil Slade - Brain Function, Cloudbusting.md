@@ -319,7 +319,7 @@ Charlie Manson had his amygdala clicked fully backwards into reptile brain. Okay
 Yes.
 
 [00:23:17] Neil Slade:  
-Okay. That's a person with the amygdala pushed all the way backward. Mother Teresa is someone who we could say had her amygdala tipped fully forward. The energy flowed out from Mother Teresa to the universe.
+Okay. That's a person with the amygdala clicked all the way backward. Mother Teresa is someone who we could say had her amygdala tipped fully forward. The energy flowed out from Mother Teresa to the universe.
 
 [00:23:36] Art Bell:  
 Yes.

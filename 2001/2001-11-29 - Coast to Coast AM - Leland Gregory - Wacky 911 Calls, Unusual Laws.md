@@ -17,7 +17,13 @@ Yes, sir.
 Ian Gomm, Hold On.
 
 [00:12:42] Art Bell:  
-I beg your pardon. The name of the song is Ian Gomm. And Hold On. No, wait a minute. Hold On would be the name of the song, right?
+I beg your pardon?
+
+[00:12:43] Caller 1:  
+The name of the song is Ian Gomm. And Hold On.
+
+[00:12:47] Art Bell:  
+No, wait a minute. Hold On would be the name of the song, right?
 
 [00:12:51] Caller 1:  
 Yes, the artist is Ian, I-A-N, Gomm, G-O-M-M, I believe.
@@ -3607,7 +3613,13 @@ Oh yeah, it's going to be a rich resource. Yeah, there are people out there, Lel
 Right.
 
 [02:00:52] Art Bell:  
-They call celebrities. Mm-hmm. And somehow, no matter how you try, I've changed my phone number. Uh huh. Probably a dozen times, easily more.
+They call celebrities.
+
+[02:00:54] Leland Gregory:  
+Mm-hmm.
+
+[02:00:54] Art Bell:  
+And somehow, no matter how you try, I've changed my phone number. Uh huh. Probably a dozen times, easily more.
 
 [02:01:06] Leland Gregory:  
 Yeah.
@@ -4258,10 +4270,10 @@ I think criminals are going to be a truly rich area for you as well.
 I hope so, and that's putting- in the fall of next year, I should have out my new book called "Stupid Criminal Tricks," and then the year after that, I've got the 2003 911 calendar coming out, which will be a collection from the CDs and the two books. Also working on something very actually serious, a 911 educational initiative that I'm putting together with the Metropolitan Education Department in Nashville. We're going to take 911 awareness and proper usage to pre-K and kindergarten, and develop a curriculum that will carry through to junior high school. Hopefully, we'll go nationwide. We're looking at starting it here as a test site. So, if anyone has any information about 911 for educational purposes for kindergarten, please send me some information. Let me know if there's any programs out there already that we can emulate or help enhance. They can reach me again through the website `wacky911.com`. Go down to the bottom of the page and click on my name. So we're putting them out in the schools. It should be out in the school systems.
 
 [02:13:55] Art Bell:  
-That's very nice. And also the toll-free number again is 1-800-617-7792. 1-800-617-7792. Leland, I've got to split. I've got a little breaking news. I've got to verify. So I
+That's very nice. And also the toll-free number again is 1-800-617-7792. 1-800-617-7792. Leland, I've got to split. I've got a little breaking news. I've got to verify. So-
 
 [02:14:09] Leland Gregory:  
-Got you, Art.
+I got you, Art.
 
 [02:14:09] Art Bell:  
 I want to thank you again for being here.

@@ -577,7 +577,13 @@ Oh, pretty good. I'm in Seattle.
 Yes.
 
 [00:26:03] Caller 5:  
-And I've been in and out of Edwards and Palmdale since 1967. Mm-hmm. With many of the companies that work in those locations.
+And I've been in and out of Edwards and Palmdale since 1967.
+
+[00:26:08] Art Bell:  
+Mm-hmm.
+
+[00:26:09] Caller 5:  
+With many of the companies that work in those locations.
 
 [00:26:13] Art Bell:  
 Oh, there's a lot that goes on at Edwards.

@@ -100,7 +100,7 @@ That level of detail, I do not know, and all I do know is that it was confirmed 
 All I can tell you is that when I have the opportunity to interview people from SETI, they sound very sincere when they make the claim that there's really no way the way it's set up because they would need confirmation from other radio telescopes and other people prior to the ability to announcing anything. Right. And I, frankly, I'm like you. I have always questioned very carefully this whole concept that it would immediately be made public. What one would think it would be such a national security issue that there's no way in hell it would be made public. That's always been my position.
 
 [00:16:57] Steven M. Greer:  
-No, there are filters in place, and you have to remember also that even figures like Carl Sagan, you know, one of his best friends is a friend of mine, and it's on our team. And he said that he remembered to the day when Carl Sagan was turned as an asset of this covert group trying to keep this stuff secret, and became sort of an official debunker of all things ufological and what have you. Even though in his early career he said that there was some something to it, and I think that you know the ability for these particular interests to corrupt efforts, whether they be private or governmental, is well documented and is not theoretical. And I think in this case, what I would like to see happen are other scientists who have been in whatever compartmented operation has detected these signals come forward and come forward publicly. Now, I think that would be that's difficult, but I am I'm asking for that, and I know that when I discussed this with the former Minister of Defense in Canada, Paul Hellyer, he also would like to see that happen.
+No, they're not, and there are filters in place, and you have to remember also that even figures like Carl Sagan, you know, one of his best friends is a friend of mine, and it's on our team. And he said that he remembered to the day when Carl Sagan was turned as an asset of this covert group trying to keep this stuff secret, and became sort of an official debunker of all things ufological and what have you. Even though in his early career he said that there was some something to it, and I think that you know the ability for these particular interests to corrupt efforts, whether they be private or governmental, is well documented and is not theoretical. And I think in this case, what I would like to see happen are other scientists who have been in whatever compartmented operation has detected these signals come forward and come forward publicly. Now, I think that would be that's difficult, but I am I'm asking for that, and I know that when I discussed this with the former Minister of Defense in Canada, Paul Hellyer, he also would like to see that happen.
 
 [00:18:09] Art Bell:  
 There's one other way we can approach this, Doctor, and that would be to have some idea of the frequency range that they were dealing with. Now, traditionally, they have looked near hydrogen. That's been sort of a marker frequency where they thought perhaps they would get a signal because it's kind of universal. So, if we had any idea of what frequency range they were listening to when they got these multiple signals, there are a number of amateurs who are able to listen to those frequencies, and we could get a private effort going as well. So, do you have any idea of the frequencies that might have been involved?
@@ -332,13 +332,19 @@ Well, it's because of the datings and astrological predictions of Nostradamus, w
 Right
 
 [00:59:43] John Hogue:  
-Now, he talked about 1999 as a very important date when the King of Terror descend from the skies, and it seems to relate in similar language to his famous New York, what could be called the New City of New York, being attacked prophecies. the the great hollow mountains falling into the cauldron of their own explosions and debris, or the tub. That's actually what the basement of the World Trade Center was called, the tub, because it was watertight. From the I
+Now, he talked about 1999 as a very important date when the King of Terror descend from the skies, and it seems to relate in similar language to his famous New York, what could be called the New City of New York, being attacked prophecies. the the great hollow mountains falling into the cauldron of their own explosions and debris, or the tub. That's actually what the basement of the World Trade Center was called, the tub, because it was watertight. From the-
 
 [01:00:13] Art Bell:  
-Didn't I didn't know that.
+I didn't know that.
 
 [01:00:14] John Hogue:  
-Yeah, it's called. It was actually called the tub, and he called it the tub. He said they've seized and plunged these hollow mountains into a boiling cauldron or tub. The cuvee is used in both terms in French, and so all that's happening 1999 and seven months. When he talks about 1999 and seven months in a prophecy, that could be a code where you play the game of reversing the numbers because seven months also can mean septmois, September month. So with what has happened in the certain September early in this century, you look at one nine nine nine. Reverse the numbers, and what do you get? Nine one one one.
+Yeah, it's called the tub.
+
+[01:00:15] Art Bell:  
+It was actually called the tub.
+
+[01:00:16] John Hogue:  
+And he called it the tub. He said they've seized and plunged these hollow mountains into a boiling cauldron or tub. The cuvee is used in both terms in French, and so all that's happening 1999 and seven months. When he talks about 1999 and seven months in a prophecy, that could be a code where you play the game of reversing the numbers because seven months also can mean septmois, September month. So with what has happened in the certain September early in this century, you look at one nine nine nine. Reverse the numbers, and what do you get? Nine one one one.
 
 [01:00:56] Art Bell:  
 Right.
@@ -406,10 +412,10 @@ And he uses this real shrewd sixteenth century pun. He calls them demies, which 
 That's close enough for me, John. Pirates is a good enough analogy, I think, to what we understand to be modern terrorism. I think that's close enough for me.
 
 [01:19:14] John Hogue:  
-Yeah, and he says the words. He says they use subterfuge and ambush. That they are three, and you know he was talking about the axis of evil 450 years ago, before the president's speechwriters coined the phrase for the president, and they have been implied to be Persia, Mesopotamia, Iraq, and the Great Mongol from the East, which is either China or North Korea. So it would seem, and one could argue that one could look at biblical prophecy and beyond trying to see it as fundamentally written in stone. One can look a little more at it as well. It's several thousand years farther back. They might not have seen things as clearly as somebody from 500 years ago would see. So I do you
+Yeah, and he says the words. He says they use subterfuge and ambush. That they are three, and you know he was talking about the axis of evil 450 years ago, before the president's speechwriters coined the phrase for the president, and they have been implied to be Persia, Mesopotamia, Iraq, and the Great Mongol from the East, which is either China or North Korea. So it would seem, and one could argue that one could look at biblical prophecy and beyond trying to see it as fundamentally written in stone. One can look a little more at it as well. It's several thousand years farther back. They might not have seen things as clearly as somebody from 500 years ago would see. So I sometimes-
 
 [01:20:13] Art Bell:  
-Think do you think the phrase "axis of evil" was just a perhaps unhappy coincidence?
+Do you think the phrase "axis of evil" was just a perhaps unhappy coincidence?
 
 [01:20:20] John Hogue:  
 Well, the story that I read is that it wasn't originally "axis of evil." It was-I don't-I don't remember what the first go through was, but it was the speechwriter who coined the phrase "evil," and then it sounded good, and they went with it. Well,
@@ -418,10 +424,10 @@ Well, the story that I read is that it wasn't originally "axis of evil." It was-
 There was the "evil empire" from Ronald Reagan, right?
 
 [01:20:41] John Hogue:  
-Yeah, it was Russia, and actually got
+Yeah, it was Russia, and actually-
 
 [01:20:44] Art Bell:  
-To "axis of evil."
+And then we got to "axis of evil."
 
 [01:20:46] John Hogue:  
 That that statement so riled and spooked the Soviet Politburo. It later became known that that they, for the first time in their history, thought of a first strike because they thought Reagan had lost his mind and by saying that, and it was only Gorbachev that got the current premier at the time, Andropov, to calm down, saying, "No, I think he's just breathing fire rhetoric. I don't think he really means we are that," and calmed him down because the premier of the Soviet Union in that 1984 was seriously considering a first strike on America because of that speech. So when I hear another president, another generation later, making a statement like that, it's like, oh no, it looks like history repeating itself. But this time around, ironically, I think George Bush hit upon something that that had been foreseen by Nostradamus 400 years before.
@@ -578,7 +584,7 @@ So to answer your question about, let's say that a ceasefire happens, his in in 
 That's right.
 
 [01:52:19] John Hogue:  
-So it it is isolated that government and tried to undermine it financially. Hamas turns to Iran and now is being financed and supported by the most radical nation in the region. So, so what I'm gathering here is that there are certain times in history where these hammer blows fall because opportunities were missed. We had an opportunity to either go into the war and destabilize Iraq in 2003, or not do that and keep it isolated, Saddam Hussein in a box. We we could have we had a choice. The U.S. government, everybody had a choice in 2002 to say, well, maybe he does have weapons of mass destruction, Saddam Hussein, and maybe we should just let the United Nations give him six months as they ask to go snooping around there, see if there's really anything there, and one thing you can say about that: if that decision had been chosen, there would be 2,500 plus Americans still alive today. There would be a couple hundred thousand Iraqis still alive today. Iraq would not be
+So it it is isolated that government and tried to undermine it financially. Hamas turns to Iran and now is being financed and supported by the most radical nation in the region. So, so what I'm gathering here is that there are certain times in history where these hammer blows fall because opportunities were missed. We had an opportunity to either go into the war and destabilize Iraq in 2003, or not do that and keep it isolated, Saddam Hussein in a box. We we could have we had a choice. The U.S. government, everybody had a choice in 2002 to say, well, maybe he does have weapons of mass destruction, Saddam Hussein, and maybe we should just let the United Nations give him six months as they ask to go snooping around there, see if there's really anything there, and one thing you can say about that: if that decision had been chosen, there would be 2,500 plus Americans still alive today. There would be a couple hundred thousand Iraqis still alive today. Iraq would not be breaking apart.
 
 [01:53:31] Art Bell:  
 Here's one way that I see the whole damn thing could blow up. You'll, I'm a Vietnam era guy, and I recall that for a while it was very much thought in the White House that Cambodia was in support of North Vietnam, or at least a lot of what was occurring in Cambodia was in support of North Vietnam. And so covertly, we began, as you know from history, a bombing campaign in Cambodia, and it sort of was never admitted. I watched the B-52s take off every day. I just wonder if a similar sort of proxy situation that will not be publicly acknowledged might begin to occur with either Iran or Syria.

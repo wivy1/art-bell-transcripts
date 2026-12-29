@@ -36,7 +36,19 @@ Sure. Well, I was glad to be able to get them up on your site. I don't think my 
 None of them do. Anyway, listen, Bonnie. You know, I know you seek out the deepest caves in the world, like a mountain climber has been asked so many times. Why? Why do you do this? Why do you go? I'm curious. Everybody's curious about what's in our earth, but I'm not so curious that I would go down into a cave 5 feet, much less 1,000 or 1,500. Not a chance. Why do you do this?
 
 [00:06:56] Bonnie Crystal:  
-Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that, that mommy wouldn't let me do. You know, "Don't go in that cave, Bonnie." You know, don't. But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
+Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that, that mommy wouldn't let me do. You know.
+
+[00:07:08] Art Bell:  
+Yeah.
+
+[00:07:08] Bonnie Crystal:  
+"Don't go in that cave, Bonnie." You know?
+
+[00:07:10] Art Bell:  
+Yeah, don't go in that cave.
+
+[00:07:10] Bonnie Crystal:  
+But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
 
 [00:07:36] Art Bell:  
 Yeah.
@@ -601,10 +613,10 @@ Increasing lifespan?
 Improving quality of life, absolutely increasing lifespan almost certainly.
 
 [00:57:16] Art Bell:  
-What are the possibilities for increasing lifespan? How very high?
+What are the possibilities for increasing lifespan? How-
 
-[00:57:20] Ronald Klatz:  
-You see, you can't. Well, how can I say it? You cannot improve the quality of life without axiomatically increasing the quantity of life. They're two sides of the same coin. For example, if you don't have a heart attack, you're going to live longer because you're not going to die of that. You're going to have to die of something else.
+[00:57:19] Ronald Klatz:  
+Very high. You see, you can- Well, how can I say it? You cannot improve the quality of life without axiomatically increasing the quantity of life. They're two sides of the same coin. For example, if you don't have a heart attack, you're going to live longer because you're not going to die of that. You're going to have to die of something else.
 
 [00:57:38] Art Bell:  
 Right.
@@ -1342,7 +1354,13 @@ How about Parkinson's disease? There are thousands of people now who are signifi
 There are some critics of stem cell research who say, "Look, put it on hold," because what stem cells promise, nanotechnology quite quickly may deliver around it. What do you say to that?
 
 [01:44:14] Ronald Klatz:  
-Well, if you put it on hold, and it really is on hold to a large extent already in this country, not millions will die, and millions will suffer needlessly. Realize that in America right now, over 100 million people have a chronic degenerative disease.
+Well, if you put it on hold, and it really is on hold to a large extent already-
+
+[01:44:20] Art Bell:  
+In this country.
+
+[01:44:20] Ronald Klatz:  
+Thousands, if not millions, will die, and millions will suffer needlessly. Realize that in America right now, over 100 million people have a chronic degenerative disease.
 
 [01:44:33] Art Bell:  
 But incredible as it is, explain those who are there is a there are a body of people right who say that nanotechnology will come along and just take over in this area to the point where stem cell research is not needed. What do you say to that argument? Is that true?

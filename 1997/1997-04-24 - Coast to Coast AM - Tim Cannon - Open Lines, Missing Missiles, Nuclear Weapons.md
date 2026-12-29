@@ -632,7 +632,7 @@ An object from another planet?
 Sure. Mhm.
 
 [00:31:00] Art Bell:  
-Was aliens?
+With aliens?
 
 [00:31:02] Caller 8:  
 Possibly, yeah. I don't see why not. But another thing about it that wasn't the only one. It happened like about probably two seconds later, another one, the same from the same area, everything went the same direction, same speed, same ball of light, red.
@@ -1501,7 +1501,13 @@ I tell you, this is a very Darwin night, Mr. Negative, the ham guy, and the movi
 Oh yes, the inert missiles. Yes.
 
 [01:10:44] Caller 23 (Dana):  
-What would you do? Okay, I'm now appointing you as president of the United States. You cannot decline this appointment.
+What would you do? Okay, I'm now appointing you as president of the United States.
+
+[01:10:48] Art Bell:  
+Mm-hmm.
+
+[01:10:48] Caller 23 (Dana):  
+You cannot decline this appointment.
 
 [01:10:50] Art Bell:  
 All right.
@@ -1657,10 +1663,10 @@ Oh, because I was just thinking, with all this stuff that's going on, that I won
 No, they were Ouija board guys. I heard the story. Believe me, they allegedly went AWOL from Europe and ended up, as you know, in the Gulf Breeze area, and it was all as a result of messages from a Ouija board. No, they were not remote viewers.
 
 [01:14:49] Caller 24 (Ann):  
-Oh, I see. Well, I heard one was living, I believe, in Denver, if I'm not mistaken. But I just found it real interesting how he said on the show that they. It's
+Oh, I see. Well, I heard one was living, I believe, in Denver, if I'm not mistaken. But I just found it real interesting how he said on the show that they are-
 
 [01:14:58] Art Bell:  
-Like they were told by a force to leave.
+It's like they were told by a force to leave.
 
 [01:15:01] Caller 24 (Ann):  
 Right.
@@ -2397,10 +2403,10 @@ Right. The San Antonio Club telephone number. Someone was calling and asking.
 Yes. Now get it right.
 
 [01:36:32] Tim Cannon:  
-Oh, I most certainly will. In San Antonio, if you're interested in attending the meeting next Tuesday night, the
+Oh, I most certainly will. In San Antonio, if you're interested in attending the meeting next Tuesday night-
 
 [01:36:39] Art Bell:  
-Cell.
+The cell.
 
 [01:36:40] Tim Cannon:  
 The area code is 210.

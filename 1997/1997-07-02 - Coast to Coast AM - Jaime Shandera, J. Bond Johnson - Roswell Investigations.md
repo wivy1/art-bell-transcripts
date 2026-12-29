@@ -1448,16 +1448,22 @@ Well, tomorrow night I will have a guest on this subject, so we will and then of
 I hope so. And you know the next step, of course, is then the laying of that foundation. My approach is you have to look at an investigation like it's a crime scene. You've got to be able to find out who got into this area, who got out of this area, and where did everything go. If you can't build a solid base for making that determination, you're never going to find the perpetrator or what went on.
 
 [02:25:17] Art Bell:  
-All right, let's go to a few calls. And first-time caller line, you're on the air with Jaime Shandera.
+All right, let's go to a few calls. And first-time caller line, you're on the air with Jaime Shandera. Hi.
 
 [02:25:23] Caller 1 (Roberta):  
-Hi. Hi. This is Roberta from Media, Pennsylvania.
+Hi. This is Roberta from Media, Pennsylvania.
 
 [02:25:26] Art Bell:  
 Hi.
 
 [02:25:26] Caller 1 (Roberta):  
-Hi. Hi there. And I was out in Roswell last December. My uncle lives in Rio Hondo, which is not far from Roswell. And living out there, he said he always heard the crash site was really somewhere in the Capitan Mountains. Has have you ever heard of anything about that?
+Hi.
+
+[02:25:27] Jaime Shandera:  
+Hi there.
+
+[02:25:27] Caller 1 (Roberta):  
+And I was out in Roswell last December. My uncle lives in Rio Hondo, which is not far from Roswell. And living out there, he said he always heard the crash site was really somewhere in the Capitan Mountains. Has have you ever heard of anything about that?
 
 [02:25:46] Jaime Shandera:  
 Well, there have been a whole series of stories about different crash site areas. There seems to be clear evidence that there was more than one crash site. However, there's still a considerable amount of consternation as to where all of these different crash sites were. It seems clear because I know that that CIC officer Rickett, who went out there with Sheridan Cavitt the next day on July 8th, he was subsequently assigned to get Dr. LaPaz from the University of New Mexico to go out there, and Dr. LaPaz determined the trajectory to where this craft had come down. And so what they did is they followed that trajectory into the back country and found Indians, found people in line shacks and everything else, and tried to get their stories as to what they might have or might not have seen. And what they did see apparently were three lights in the sky, and they saw one go down, then they saw another one go down, and then they don't know what happened the other one, whether it went off into the horizon or it also went down, which is very interesting. So I mean it does lend credence to more than one crash site.
@@ -1475,10 +1481,16 @@ And this is fairly, of course, off into the area of speculation. But if it was a
 Sure. Yeah, it was at the point where you know there's nuclear waste outside of our atmosphere. We're dangerous. We're we got to be watched now.
 
 [02:27:53] Art Bell:  
-All right, Wildcard Line, you're on the air with Jaime Shandera.
+All right, Wildcard Line, you're on the air with Jaime Shandera. Hi.
 
 [02:27:58] Caller 2 (Katya):  
-Hi. Hi. Hi there. Good morning.
+Hi.
+
+[02:27:58] Jaime Shandera:  
+Hi there.
+
+[02:27:59] Caller 2 (Katya):  
+Good morning.
 
 [02:27:59] Art Bell:  
 Good morning. Where are you?
@@ -1727,10 +1739,10 @@ You. Yeah, yeah, that's quite true. See, he's also named as one of the original 
 Well, you know that back to that wonderful organization, the CIA, and all the horrors they've vested upon us and visited upon us. I mean, and I hope Art gets a chance to have Craig Roberts on again, where he can talk about more of their handiwork.
 
 [02:45:15] Art Bell:  
-I will do that. All right, thank you very much. Craig Roberts, of course, was on some time ago, and we will get him on again. Wildcard line, you're on the air with Jaime Shandera.
+I will do that. All right, thank you very much. Craig Roberts, of course, was on some time ago, and we will get him on again. Wildcard line, you're on the air with Jaime Shandera. Hi.
 
 [02:45:25] Caller 6 (Ek):  
-Hi. Hi, this is Ek in San Diego, and I'm also on your website right now, and they're all discussing it. But something I've been dying to ask is, why has none of the major media asked Gordon Cooper about his open statements about ET crashes and landings that he's witnessed? Do they think he's crazy? Do they just dismiss it? They don't say anything.
+Hi, this is Ek in San Diego, and I'm also on your website right now, and they're all discussing it. But something I've been dying to ask is, why has none of the major media asked Gordon Cooper about his open statements about ET crashes and landings that he's witnessed? Do they think he's crazy? Do they just dismiss it? They don't say anything.
 
 [02:45:48] Jaime Shandera:  
 The biggest problem that the media has is they're uneducated, and you know that that seems like a you know a cheap shot in one sense, but it isn't. The problem that the media has is that they operate under the what is what I refer to as a broadcast mentality, and Art knows I think exactly what I'm talking about. They work on immediate deadline, and if you're talking about something that needs a story needs to develop over a few months, let alone years, forget it.

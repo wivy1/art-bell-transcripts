@@ -725,16 +725,16 @@ Well, not exactly. I mean, I do it too. I'm off the grid. I have capability here
 That's true.
 
 [00:51:45] Art Bell:  
-That's true. Thank you very much. The average person has got to be able to afford this technology, and if ever there was a good reason to give a subsidy for something, tax breaks. And you know, it's common knowledge that there are some given, but I mean, more tax breaks, whatever it takes, to get people to begin to en masse purchase solar panels and inverters and the kinds of things that will, at least at the very least, augment the power we use. These are just duh, obvious steps. Wildcard line, you're on the air.
+That's true. Thank you very much. The average person has got to be able to afford this technology, and if ever there was a good reason to give a subsidy for something, tax breaks. And you know, it's common knowledge that there are some given, but I mean, more tax breaks, whatever it takes, to get people to begin to en masse purchase solar panels and inverters and the kinds of things that will, at least at the very least, augment the power we use. These are just duh, obvious steps. Wildcard line, you're on the air. Hi.
 
 [00:52:21] Caller 3 (Steve):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:52:22] Art Bell:  
 Hello.
 
 [00:52:23] Caller 3 (Steve):  
-Hello. I live in Pahrump.
+Hey, I live in Pahrump.
 
 [00:52:25] Art Bell:  
 You live in Pahrump.
@@ -2068,10 +2068,28 @@ Neither could I. Neither could I. But I'm assuming it must have had something to
 I'm pleased you did. I appreciate the call. And again, while it's up there, don't. I'm telling you, this is something you don't want to miss. This will go down as this tour that you will take on `coasttocoastam.com` website will go down as one of the major impressions of your life. So you don't want to let that go. And it's probably going to be gone tomorrow. But I've had it up for you over the weekend. It's a young lady who takes a bike tour through Chernobyl, and it's so profound. I lived at Blue Ridge Summit, Pennsylvania, when Three Mile Island happened, and I well remember the media coverage because I was glued to my television and my radio when that occurred. I intensely remember the media coverage, and what I remember most about it was they kept saying, "Do not be concerned. Do not worry. Everything is under control." Well, nothing was under control, and they had a hydrogen bubble that had formed. The whole thing was very close to going up, but they kept telling us, "Don't worry about a thing." Wildcard line, you're on the air.
 
 [01:57:43] Caller 17 (Jerry):  
-Yes. Hi. Hi. This is Jerry, and I'm calling from Olympia, and we listen to KVI.
+Yes. Hi.
+
+[01:57:44] Art Bell:  
+Hi.
+
+[01:57:45] Caller 17 (Jerry):  
+This is Jerry, and I'm calling from Olympia, and we listen to KVI.
 
 [01:57:49] Art Bell:  
-KVI in Seattle. Yes, ma'am.
+KVI in
+
+[01:57:49] Caller 17 (Jerry):  
+Yeah.
+
+[01:57:50] Art Bell:  
+In Seattle.
+
+[01:57:51] Caller 17 (Jerry):  
+Right.
+
+[01:57:51] Art Bell:  
+Yes, ma'am.
 
 [01:57:52] Caller 17 (Jerry):  
 I was talking about Chernobyl. Just made me think of Joanna Macy. Are you familiar with her work?
@@ -2377,10 +2395,10 @@ Well, still not great, but go ahead.
 Well, I live in an apartment that's probably about 40 years old, and I've seen shadow people here several times. And I live here alone, and I woke up one morning and I found my front door wide open, and it can only be opened from the inside. So, do you think that's maybe the shadow people saying they're here, or what do you think?
 
 [02:14:24] Art Bell:  
-Oh, well, okay, I would have no idea. The door could only be opened from the inside, but it's always possible that it simply swung open that you didn't have it all the way closed. I don't know. I really don't know. Wildcard line, you're on the air.
+Oh, well, okay, I would have no idea. The door could only be opened from the inside, but it's always possible that it simply swung open that you didn't have it all the way closed. I don't know. I really don't know. Wildcard line, you're on the air. Hello.
 
 [02:14:44] Caller 22 (Walter):  
-Hello. Hello, Art.
+Hello, Art.
 
 [02:14:44] Art Bell:  
 Yes, sir.
@@ -3066,10 +3084,10 @@ What do you think?
 Obviously,
 
 [02:47:24] Art Bell:  
-I then you do that, write that letter. I don't care if it's a postcard or a letter to your congressman or senator. It's the only thing that's going to work. And I'm not even saying don't do it. There may be alternatives, like running it at a couple of gigahertz or whatever, and get it not wiping out the whole shortwave band and emergency communications. The whole mess they're talking about. There's got to be a better way. Let's take the time to find it. West of the Rockies, you're on the air.
+I then you do that, write that letter. I don't care if it's a postcard or a letter to your congressman or senator. It's the only thing that's going to work. And I'm not even saying don't do it. There may be alternatives, like running it at a couple of gigahertz or whatever, and get it not wiping out the whole shortwave band and emergency communications. The whole mess they're talking about. There's got to be a better way. Let's take the time to find it. West of the Rockies, you're on the air. Hi.
 
 [02:47:53] Caller 33 (Greg):  
-Hi. Hi, Art. This is Greg from Eugene.
+Hi, Art. This is Greg from Eugene.
 
 [02:47:56] Art Bell:  
 Hey, Greg.

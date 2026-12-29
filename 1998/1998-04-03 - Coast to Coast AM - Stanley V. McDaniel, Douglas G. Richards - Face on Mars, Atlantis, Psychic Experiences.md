@@ -713,7 +713,25 @@ Sometimes you'll have the opposite problem too. That what happens is that people
 And then there are also those who do not experience the warm light, the tunnel, the relatives, any of that. It's not very widely reported because people don't like to talk about it. But they had horrid experiences, even hellish experiences. Now, this is one that you really would be unlikely to tell in public.
 
 [01:31:15] Douglas G. Richards:  
-Yeah, I when I did a survey, it was of a couple hundred people, and I think that there weren't a lot of those, but I would say at least 10% of the near-death experiences were pretty negative. And it's been written about. It's not the sort of thing that sells popular books, and so I find a lot less written about the negative ones than the positive ones. I know. People are less willing to share them, but it does seem to happen now and then.
+Yeah, I when I did a survey, it was of a couple hundred people, and I think that there weren't a lot of those, but I would say at least 10% of the near-death experiences were pretty negative. And it's been written about. It's not the sort of thing that sells popular books, and so
+
+[01:31:29] Art Bell:  
+I know.
+
+[01:31:29] Douglas G. Richards:  
+I find a lot less written about the negative ones than the positive ones.
+
+[01:31:33] Art Bell:  
+I know.
+
+[01:31:33] Douglas G. Richards:  
+People are less willing to share them, but
+
+[01:31:35] Art Bell:  
+That's right.
+
+[01:31:35] Douglas G. Richards:  
+it does seem to happen now and then.
 
 [01:31:40] Art Bell:  
 What would that say to you, or would you stay away from trying to analyze that? It, you know, to obviously to a religious person, it would say a lot.

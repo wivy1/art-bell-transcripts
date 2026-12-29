@@ -544,10 +544,10 @@ Yes,
 [00:35:48] Caller 7 (Tim):  
 And also that then, well, actually, 25, possibly 30 years ago, I thought the country was falling apart. I really, in my soul and heart, thought the country was falling apart.
 
-We were well.
+We were protesting in the streets.
 
 [00:36:00] Art Bell:  
-What makes you think you were wrong?
+Well, what makes you think you were wrong?
 
 [00:36:05] Caller 7 (Tim):  
 Because I see the way the country is today, and I think
@@ -1916,10 +1916,16 @@ Boy, it sure is ugly, isn't it?
 Oh, it is. It's I don't know why they decided to change it so dramatically, but yeah, looking at the two different bills side side. They didn't look like they were much different.
 
 [01:41:18] Art Bell:  
-Well, maybe it is a difference that we are unable to detect. It's hard to say. I know they had intention to do that for counterfeiting. Now, since you have been gone, you would not know. But there are now plans to have 50 separate quarters. One, you know, the 25¢ piece. One for one for each state of the union. So that's no, I'm not kidding you. And I
+Well, maybe it is a difference that we are unable to detect. It's hard to say. I know they had intention to do that for counterfeiting. Now, since you have been gone, you would not know. But there are now plans to have 50 separate quarters. One, you know, the 25¢ piece. One for one for each state of the union. So that's-
 
-[01:41:42] Caller 24:  
-Want to fly. There's one more thing, though. I'd like to share with you. When you get over here, you have to check out their cellular phones.
+[01:41:39] Caller 24:  
+You're kidding me.
+
+[01:41:40] Art Bell:  
+No, I'm not kidding you. And I want to fly-
+
+[01:41:43] Caller 24:  
+Hey, there's one more thing, though, I'd like to share with you. When you get over here, you have to check out their cellular phones.
 
 [01:41:49] Art Bell:  
 Really?
@@ -4326,10 +4332,10 @@ At least.
 Yeah.
 
 [03:11:04] Caller 56 (Josh):  
-And the second point I had was on your question: if I knew, if I if
+And the second point I had was on your question: if I knew, if I knew 20 years ago-
 
 [03:11:09] Art Bell:  
-You if you knew 20 years ago what you know now.
+If you knew 20 years ago what you know now.
 
 [03:11:13] Caller 56 (Josh):  
 Right. It was two major things come out. Would be watch how much you spend. It doesn't seem to cost so much when you're using plastic.

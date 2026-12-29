@@ -2982,10 +2982,7 @@ Really? I mean, here you go now, spreading new information. I haven't heard it w
 There's an article in Outside Magazine. I think.
 
 [02:28:48] Art Bell:  
-Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air.
-
-[02:28:59] Art Bell:  
-Hi.
+Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air. Hi.
 
 [02:29:00] Caller 29:  
 Hi, sir. I'm calling from Murfreesboro, Tennessee.

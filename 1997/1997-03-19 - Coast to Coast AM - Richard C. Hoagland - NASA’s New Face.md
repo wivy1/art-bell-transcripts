@@ -254,10 +254,22 @@ AM 1500 KSTP.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:58] Art Bell:  
-Well, good morning. I love the way this commercial starts. If you're over forty and want to feel like you're twenty again, listen to me because this message is for you. I mean, would we ask if you're twenty and want to feel forty, or how about fifty or sixty? This is for you. No one would. The number again: 1-800-921-3000. Back now to Manhattan and Richard C. Hoagland. Richard. Mhm. The ozone. So we've got the ozone layer. Or yeah,
+Well, good morning. I love the way this commercial starts. If you're over forty and want to feel like you're twenty again, listen to me because this message is for you. I mean, would we ask if you're twenty and want to feel forty, or how about fifty or sixty? This is for you. No one would. The number again: 1-800-921-3000. Back now to Manhattan and Richard C. Hoagland. Richard.
+
+[00:24:39] Richard C. Hoagland:  
+Uh-huh.
+
+[00:24:39] Art Bell:  
+The ozone. So we've got the ozone layer. Or-
 
 [00:24:44] Richard C. Hoagland:  
-I mean ozone is life is not possible without ozone, and ozone is not possible without life. In fact, one of the interesting things about this new rash of planets.
+Yeah, I mean-
+
+[00:24:45] Art Bell:  
+We had it.
+
+[00:24:46] Richard C. Hoagland:  
+Ozone is life is not possible without ozone, and ozone is not possible without life. In fact, one of the interesting things about this new rash of planets.
 
 [00:24:57] Art Bell:  
 Wait, wait, which came first, Richard?
@@ -395,10 +407,28 @@ Not everybody knows about that. I've got a lot of new affiliates. I always have 
 There was an there was a physicist and colleague at the university at Tampere University, who was about to publish a paper describing extended recent experiments using superconducting technology and spinning discs that appeared to replicate in a predictable manner a significant weight loss up to maybe a percent or something under certain conditions, and this was a follow on to experiments that apparently the same physicists had conducted in 1992, which had been published in one of the preeminent scientific journals of the world, the Physica C, and had been reviewed by people of no less credibility than the physicists at the Max Planck Institute.
 
 [00:35:48] Art Bell:  
-So in other words, under controls, they actually determined that a mass under these conditions weighed less, which means that you are shielding.
+So in other words, under controls, they actually determined that a mass under these conditions weighed less-
 
-[00:35:59] Richard C. Hoagland:  
-Well, that's one possible interpretation, but in fact, if you get into the nitty gritty and people can go back and listen to the archive tapes of the Art Bell Show, right? It's probably not shielding. It's probably hyperdimensional physics, but that's a detail. All right. The geopolitical thing of incredible significance is that Final Frontier magazine, in the last couple of months, apparently ran an extensive article describing the Finnish physicist and his colleagues, and the fear over the paper that was suddenly withdrawn, the second paper, and the fact that NASA Huntsville was planning to replicate the experiment, and they promised their readers to follow the story, to stay tuned, and that NASA there were NASA people who were seriously interested. Well, obviously, if this experiment is replicated, and in a future show I will bring finally to your audience a physicist who has replicated it to my satisfaction, and we are about to put this on our website with proper documentation and all that. It's taken a while. This is cutting-edge stuff, and you can't leap for the first lily pad. So, if this guy has done it, which I believe he has, and he represents a military laboratory, all right, was employed, has been employed, is employed at one of the key military research laboratories, and did this work not in that lab but in a private college lab, then the NASA experiments cannot be far behind, Given the bureaucracy, they could be a little further behind, but eventually they will replicate. This appears to really be replicable. It appears to really stand still. Now, if that is true, then you can imagine the day, someday. I'm not going to put a time frame on it, when you can get rid of these idiot things called rockets and go to what we would term field propulsion or gravity manipulation. In which case, the impact of leaving the Earth on the environment becomes zero.
+[00:35:55] Richard C. Hoagland:  
+Yes.
+
+[00:35:55] Art Bell:  
+Which means that you are shielding-
+
+[00:35:58] Richard C. Hoagland:  
+Well, that's one possible interpretation-
+
+[00:35:58] Art Bell:  
+In some way, shielding.
+
+[00:36:01] Richard C. Hoagland:  
+But in fact, if you get into the nitty gritty and people can go back and listen to the archive tapes of the Art Bell Show-
+
+[00:36:06] Art Bell:  
+Right.
+
+[00:36:07] Richard C. Hoagland:  
+It's probably not shielding. It's probably hyperdimensional physics, but that's a detail. All right. The geopolitical thing of incredible significance is that Final Frontier magazine, in the last couple of months, apparently ran an extensive article describing the Finnish physicist and his colleagues, and the fear over the paper that was suddenly withdrawn, the second paper, and the fact that NASA Huntsville was planning to replicate the experiment, and they promised their readers to follow the story, to stay tuned, and that NASA there were NASA people who were seriously interested. Well, obviously, if this experiment is replicated, and in a future show I will bring finally to your audience a physicist who has replicated it to my satisfaction, and we are about to put this on our website with proper documentation and all that. It's taken a while. This is cutting-edge stuff, and you can't leap for the first lily pad. So, if this guy has done it, which I believe he has, and he represents a military laboratory, all right, was employed, has been employed, is employed at one of the key military research laboratories, and did this work not in that lab but in a private college lab, then the NASA experiments cannot be far behind, Given the bureaucracy, they could be a little further behind, but eventually they will replicate. This appears to really be replicable. It appears to really stand still. Now, if that is true, then you can imagine the day, someday. I'm not going to put a time frame on it, when you can get rid of these idiot things called rockets and go to what we would term field propulsion or gravity manipulation. In which case, the impact of leaving the Earth on the environment becomes zero.
 
 [00:38:01] Art Bell:  
 Right.
@@ -728,10 +758,16 @@ What NASA is doing, and it is confounding that nobody in the mainstream communit
 Right.
 
 [01:02:54] Richard C. Hoagland:  
-So that you can't tell ultimately what's real and what's Memorex. And the idea that they have such limited engineering understanding of computer compression technology that they would choose the most lossy mechanism to provide the American public that are paying for this data versions of this data for anyone who knows anything about imaging, it's obvious that this is a very sophisticated level of sequestration. Well, I would
+So that you can't tell ultimately what's real and what's Memorex. And the idea that they have such limited engineering understanding of computer compression technology that they would choose the most lossy mechanism to provide the American public that are paying for this data versions of this data for anyone who knows anything about imaging, it's obvious that this is a very sophisticated level of sequestration
+
+[01:03:26] Art Bell:  
+Well, I would expect that-
+
+[01:03:26] Richard C. Hoagland:  
+Of the real data.
 
 [01:03:27] Art Bell:  
-Expect that yeah, that these photographs would be put up there in the uncompressed mode, which means they're large files, so there could be peer review, and that they are not doing that is very suspicious.
+Yeah, that these photographs would be put up there in the uncompressed mode, which means they're large files, so there could be peer review, and that they are not doing that is very suspicious.
 
 [01:03:39] Richard C. Hoagland:  
 Well, they have said in all the captions they're claiming that there can be no official release for a year, and that no scientific conclusions can be drawn. And at one sense, they are correct. I mean, you would you'd be a fool to stake anything on what is in the public domain because it has been subjected to such lousy compression technology. To give you an example, on the last few days on the NSSDC website, which is the National Space Science Data Center in Washington, there has appeared an image of the face on Mars, taken from I believe 35A72, which is one of the two Viking shots taken back in 1976. Right. It has been cropped from the original full frame.
@@ -863,7 +899,19 @@ Well, if you read into the second page, yeah, that's right. We don't have video.
 But we do have video of STS-48. That's right. Apparently, there's another example that was shown where we have video of things equally as impressive as STS-48. And I don't remember which mission, but we, you know, I just think we'd get into shuttle missions and see weird things.
 
 [01:08:45] Art Bell:  
-Okay, well, you know, all of this makes no sense to me if there is this technology that either others have or we have. Yes. that uses the kind of forces that you've talked about so many times on this program, right? Then, what are the Russians doing, launching Mir? What are we doing, launching the shuttle? What are we doing, scooting around with old-fashioned rocketry, burning holes in the ozone? Why are we doing all this? I mean, it's a good question, Richard.
+Okay, well, you know, all of this makes no sense to me if there is this technology that either others have or we have-
+
+[01:08:53] Richard C. Hoagland:  
+Yes.
+
+[01:08:55] Art Bell:  
+That uses the kind of forces that you've talked about so many times on this program-
+
+[01:09:01] Richard C. Hoagland:  
+Right.
+
+[01:09:02] Art Bell:  
+Then, what are the Russians doing, launching Mir? What are we doing, launching the shuttle? What are we doing, scooting around with old-fashioned rocketry, burning holes in the ozone? Why are we doing all this? I mean, it's a good question, Richard.
 
 [01:09:15] Richard C. Hoagland:  
 This gets to the heart of what I want to talk about this evening. Good, go. Okay, let me let me start with some background. I'm going to mention a name that I am not very fond of, which is Bill Cooper. All right. I have never been a fan of Bill's work.

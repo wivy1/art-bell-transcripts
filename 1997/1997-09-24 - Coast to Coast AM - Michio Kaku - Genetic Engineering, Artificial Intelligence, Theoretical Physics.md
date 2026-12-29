@@ -1625,10 +1625,10 @@ Okay. All right. So the instruments then are not expanding.
 That's right.
 
 [02:22:09] Art Bell:  
-All right. That's comforting, actually. Western Rockies, you're on the air with Professor Kaku.
+All right. That's comforting, actually. West of the Rockies, you're on the air with Professor Kaku. Hi.
 
 [02:22:14] Caller 3 (David):  
-Hi. Hi. This is David in Colorado.
+Hi, Art. This is David in Colorado.
 
 [02:22:16] Art Bell:  
 Yes, sir.

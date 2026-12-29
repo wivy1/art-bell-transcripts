@@ -739,16 +739,22 @@ Well, I wonder how much of this- this apparent intimidation or intrusion that he
 Oh, positively! And after all, remember they made money off of that shot.
 
 [01:08:46] Art Bell:  
-Oh, well, that's true. Of course they did. On the wildcard line, you're on the air with Lindsey Williams.
+Oh, well, that's true. Of course they did. On the wildcard line, you're on the air with Lindsey Williams. Hi.
 
 [01:08:52] Caller 2 (Diana):  
-Hi. Hi, my name's Diana, and I want to thank you so much for doing this work, Lindsey Williams. This is incredible.
+Hi, my name's Diana, and I want to thank you so much for doing this work, Lindsey Williams. This is incredible.
 
 [01:08:58] Art Bell:  
 Diana, where are you?
 
 [01:08:59] Caller 2 (Diana):  
-I'm in Santa Rosa, California.
+I'm in Santa Rosa.
+
+[01:09:00] Art Bell:  
+Okay.
+
+[01:09:00] Caller 2 (Diana):  
+California.
 
 [01:09:01] Art Bell:  
 Very good.
@@ -1262,19 +1268,16 @@ You're being heard all over Alaska right now, Lindsey. Oh, Anchorage, Fairbanks,
 In fact, I think it appeared in the Homer newspaper, if I remember correctly, or the Anchorage newspaper. Someone there sent me the article about it, and they said that many people there are accounting it to possibility of the mosquito transmitting it. So yes, these vectors that he's speaking of could be for real. Lorraine Day says they positively are.
 
 [01:42:56] Art Bell:  
-On the wild card line, you're on the air with Lindsey Williams.
-
-[01:43:00] Art Bell:  
-Hello.
+On the wild card line, you're on the air with Lindsey Williams. Hello.
 
 [01:43:01] Caller 11 (Nikki):  
 Hello there. This is Nikki in Belltown, downtown Seattle.
 
 [01:43:06] Art Bell:  
-Yes.
+Yes, hi.
 
 [01:43:07] Caller 11 (Nikki):  
-Hi. I have a question because I've often- I have chronic fatigue syndrome, and then all of the other things that go along with it. And it seems to me that is a new complaint. I hadn't heard about it before. Is this something that is a mutation, or-
+I have a question because I've often- I have chronic fatigue syndrome, and then all of the other things that go along with it. And it seems to me that is a new complaint. I hadn't heard about it before. Is this something that is a mutation, or-
 
 [01:43:30] Art Bell:  
 That is a really good question, ma'am. Lindsey, there are a lot of blankety blank syndromes appearing these days. A lot of people tend to say, "Well, these people are faking it, or it's a bunch of baloney." Chronic fatigue-we'll call it chronic laziness-and there is no real disease. Is there a real disease? Do you think, Lindsey?
@@ -1462,10 +1465,10 @@ That's right.
 -and we don't come in contact with certain diseases. But that's what we are facing right now: is new mutated diseases that our bodies have not built up an immune system or have not built up antibodies against. And there again, if that immune system is not strong, we definitely are in trouble. But if it is strong, at least we have
 
 [01:57:45] Art Bell:  
-Right. On the toll-free line, you're on the air with Lindsey Williams.
+All right. On the toll-free line, you're on the air with Lindsey Williams. Good morning.
 
 [01:57:50] Caller 14:  
-Good morning. Good morning. What I wanted to ask you, I've had great results with people with the colloidal silver and the pignad and all.
+Good morning. What I wanted to ask you, I've had great results with people with the colloidal silver and the Pycnogenol.
 
 [01:57:58] Art Bell:  
 Okay. Goodbye. I recognize that voice. I don't talk to that lady. On the wild card line, you're on the air.

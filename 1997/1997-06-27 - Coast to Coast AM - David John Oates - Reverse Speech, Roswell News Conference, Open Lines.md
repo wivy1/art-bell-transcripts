@@ -2053,7 +2053,7 @@ Oh, you did?
 Oh, sure. I've read a lot of books on Tesla, and he's incredibly impressive. Some of the things attributed to him, I think, are more myth than reality. That doesn't mean that he is not one of the world's greatest men, because he is.
 
 [02:25:06] Caller 2 (Amadeus):  
-Was. I'm glad to hear you say that because I was only taught about Edison in school. I never even heard about Nikola Tesla, and when I started to read the information, I just couldn't believe what I was reading. Well, I realized that that electromagnetical energy was present everywhere in the universe that God created. A perpetual motion machine.
+Was. I'm glad to hear you say that because I was only told about Edison in school. I never even heard about Nikola Tesla, and when I started to read the information, I just couldn't believe what I was reading. Well, I realized that that electromagnetical energy was present everywhere in the universe that God created. A perpetual motion machine.
 
 [02:25:25] Art Bell:  
 Today, sir, we call it zero point energy. Yes, I look. I fully agree with you. All I'm trying to suggest is that the man, as great as he was, probably is greater today than he in fact was, and that's no slam down. That's simply an observation. It's kind of like the old West legends that were built around the gunfighters. You know, there were seeds of truth, or even more than seeds of truth, in the behavior of a lot of them. But the real nitty gritty truth was probably not quite generally did not quite live up to the myth, and that's all I'm trying to suggest here. First-time caller line, you're on the air. Hi.

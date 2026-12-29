@@ -50,10 +50,10 @@ Yeah, well, listen. He doesn't want to cut gas prices down to what they were.
 No, he's going to let the price of gas float, and it's going to float up to about 3 bucks is what's going to happen, but he is not the Antichrist.
 
 [00:31:01] Caller 1 (Jeremy):  
-Ah, why not? He's the all the stuff that's been going on lately is the
+Ah, why not? He's the all the stuff that's been going on lately is-
 
 [00:31:06] Art Bell:  
-Antichrist. It will deal in things far more significant than this summer's price of gas. I guarantee.
+The Antichrist, it will deal in things far more significant than this summer's price of gas. I guarantee.
 
 [00:31:14] Caller 1 (Jeremy):  
 It's almost like the crisis of 1979, then.
@@ -452,13 +452,19 @@ Boy, I didn't catch that. No, you're talking about the doctor.
 No, no, no, I'm talking about your man. He's got-he's got something around his neck.
 
 [00:55:16] Neil Slade:  
-Oh, I'll have to look at that. It's probably just a necklace.
+Oh, I'll have to look at that. It's probably just a necklace, or-
 
 [00:55:20] Art Bell:  
-Or well, can do you? Is your own computer hooked up? Or have you?
+Well, can- do you- is your own computer hooked up? Or have you- have you-
 
-[00:55:26] Neil Slade:  
-Yeah, it would take me a second, and I can do that without disconnecting myself here, and I'll fire this right up, and I'll look at that. All right, and then I'll tell you what that is.
+[00:55:25] Neil Slade:  
+I can probably- yeah, it would take me a second, and I can do that without disconnecting myself here, and I'll fire this right up, and I'll look at that.
+
+[00:55:32] Art Bell:  
+All right. Anyway-
+
+[00:55:33] Neil Slade:  
+And then I'll tell you what that is.
 
 [00:55:35] Art Bell:  
 All right, good. Anyway,
@@ -479,7 +485,13 @@ Okay.
 So what the physician is doing now, he is creating electricity in his body. Now you've heard of electric acupuncture, where they hook the acupuncture needles up to an electrical generating machine.
 
 [00:56:15] Art Bell:  
-Can I stop you for just one second? Yeah. We'll come right back here.
+Can I stop you for just one second?
+
+[00:56:16] Neil Slade:  
+Yeah.
+
+[00:56:16] Art Bell:  
+We'll come right back here.
 
 [00:56:18] Neil Slade:  
 Sure.

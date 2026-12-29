@@ -3617,10 +3617,22 @@ Oh, off of television. It was on the Comedy Channel last night.
 That's what I wanted to know.
 
 [02:58:01] Caller 41:  
-But don't let anyone tell you the end because it's very surprising and it stars Loretta Swit as president. But every inch of it is totally funny. I tell you, and just get a check of it. And then something else. Let's see. I talked with someone who is over from China recently, last night, and I asked them about the pyramids that are supposed to be over there, and he did not know anything about it. But surprisingly, without him even knowing of my interest in your show or UFOs, he said, "But there are UFOs, and so I'm going to talk to him again, maybe later, and try to ask more questions very carefully."
+But don't let anyone tell you the end because it's very surprising and it stars Loretta Swit as president. But every inch of it is totally funny. I tell you, and just get a check of it. And then something else. Let's see. I talked with someone who is over from China recently-
 
-[02:58:43] Art Bell:  
-All right, I would appreciate that. There's also a lot of news coming from China, and it's not good. The Communist Chinese have already squarely indicated that the people in Hong Kong can kiss off their civil rights, and there's going to be a big crackdown. Hong Kong is going to be taken over in July, and I'm going to have a guest on. As a matter of fact, I'm looking for a good guest on the takeover of Hong Kong. What a sad, sad thing this is going to be. Yes, the communists will maintain some sort of economic open door to the West through Hong Kong, I'm sure. But for the many residents of Hong Kong, life is about to change drastically and sadly. And I think that I would not go back to Hong Kong. It was a very, very happy place when I was there a couple of years ago, and Communist China was a very, very unhappy place. And the only real difference, other than a substantial economic difference, a Would be the government that was running these places, and when the government in Hong Kong is the same as that in Communist China, there are going to be a lot of very unhappy people. It's just not going to be the same place. So I'm going to have a guest about that. Wildcard line, you're on the air. Hi. Missed you. West of the Rockies, on the air. Good morning.
+[02:58:20] Art Bell:  
+Yes.
+
+[02:58:20] Caller 41:  
+Last night, and I asked them about the pyramids that are supposed to be over there.
+
+[02:58:24] Art Bell:  
+Mm-hmm.
+
+[02:58:25] Caller 41:  
+And he did not know anything about it. But surprisingly, without him even knowing of my interest in your show or UFOs, he said, "But there are UFOs." And so I'm going to talk to him again, maybe later, and try to ask more questions very carefully.
+
+[02:58:42] Art Bell:  
+Mm-hmm. All right, I would appreciate that. There's also a lot of news coming from China, and it's not good. The Communist Chinese have already squarely indicated that the people in Hong Kong can kiss off their civil rights, and there's going to be a big crackdown. Hong Kong is going to be taken over in July, and I'm going to have a guest on. As a matter of fact, I'm looking for a good guest on the takeover of Hong Kong. What a sad, sad thing this is going to be. Yes, the communists will maintain some sort of economic open door to the West through Hong Kong, I'm sure. But for the many residents of Hong Kong, life is about to change drastically and sadly. And I think that I would not go back to Hong Kong. It was a very, very happy place when I was there a couple of years ago, and Communist China was a very, very unhappy place. And the only real difference, other than a substantial economic difference, a Would be the government that was running these places, and when the government in Hong Kong is the same as that in Communist China, there are going to be a lot of very unhappy people. It's just not going to be the same place. So I'm going to have a guest about that. Wildcard line, you're on the air. Hi. Missed you. West of the Rockies, on the air. Good morning.
 
 [03:00:20] Caller 42 (Italian Stallion):  
 Hey, all right. This is the Italian Stallion.

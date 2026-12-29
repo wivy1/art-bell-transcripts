@@ -425,7 +425,7 @@ I don't know. What, six months, five months, something like that. Well, and then
 No comment, sir.
 
 [00:38:24] Art Bell:  
-Well, that's. Have a good night. Thank you very much. At any rate, I was very listen. That's a very prestigious award, the Marconi. Marconi is like the god of radio, like the father of radio. So it's a very prestigious award, and I was one of the five finalists for syndicated talk show host. So I was very, very honored. East of the Rockies, you're on the air. Good morning.
+Well, that's- no. Have a good night. Thank you very much. At any rate, I was very listen. That's a very prestigious award, the Marconi. Marconi is like the god of radio, like the father of radio. So it's a very prestigious award, and I was one of the five finalists for syndicated talk show host. So I was very, very honored. East of the Rockies, you're on the air. Good morning.
 
 [00:38:49] Caller 5 (John):  
 Good morning, Mr. Bell.

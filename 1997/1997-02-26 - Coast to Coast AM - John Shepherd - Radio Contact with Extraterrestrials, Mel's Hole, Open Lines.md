@@ -2044,10 +2044,10 @@ Dreamland will most assuredly, either on the station you're now listening to or 
 Okay. Thank you very much, Art.
 
 [02:41:55] Art Bell:  
-All right. Take care. All things given time. West of the Rockies, you're on the air.
+All right. Take care. All things given time. West of the Rockies, you're on the air. Hello.
 
 [02:42:02] Caller 28:  
-Hello. Hi. Let me turn my radio off here.
+Hi. Let me turn my radio off here.
 
 [02:42:03] Art Bell:  
 Turn it off.
@@ -2767,7 +2767,13 @@ I was just wondering, did he? Do you know when the actual date was?
 No, I'm terribly sorry. I don't. There have been various predictions made, of course, about what is going to be found under the paw of the Sphinx. There have been some archaeological and X-ray studies that have shown that there are areas to explore and things to see that we have not yet seen. But the Egyptian authorities, thus far, and probably until 1998, late '97 or '98, are not going to allow any further explanation or exploration, I mean to say. West of the Rockies, you're on the air.
 
 [03:14:42] Caller 37:  
-Hello. Hello. Is this Art Bell?
+Hello.
+
+[03:14:43] Art Bell:  
+Hello.
+
+[03:14:44] Caller 37:  
+Is this Art Bell?
 
 [03:14:46] Art Bell:  
 Yes, turn your radio off, please.

@@ -857,7 +857,7 @@ Yeah, they've prepared themselves for that. If somebody gets hit by you know a M
 Or you have an embolism, and
 
 [01:08:19] Brendan Cook:  
-Yeah, exactly. I mean,
+Yeah, exactly. I mean, you haven't prepared yourself.
 
 [01:08:21] Art Bell:  
 Then you don't even know. I wonder where do you think you first wake up? Well, maybe that's a poor choice of words. Where do you think your consciousness first becomes aware of a new location?
@@ -2093,10 +2093,10 @@ Will you stay here? Huh? All right. Here we go.
 Will you please show yourself to us? Will you make a noise?
 
 [02:18:45] EVP recording:  
-Will you stay here? Will you stay here?
+Will you stay here? Will you stay here? Will you stay here?
 
-[02:19:05] Art Bell:  
-Will you stay here? Yeah, no, not only no, but hell no. Will you stay here? That's and you say that sounds like a mausoleum.
+[02:19:04] Art Bell:  
+Yeah, no, not only no, but hell no. Will you stay here? That's and you say that sounds like a mausoleum.
 
 [02:19:13] Barbara McBeath:  
 Yes, it's very echoey.
@@ -2551,6 +2551,9 @@ Yeah, there's actually there's a recording on our website of. Trying to, there's
 [02:37:47] Barbara McBeath:  
 Yeah, we've got we've recorded a few. There was one in a restaurant. That says it's completely two different voices. It's two men's voices, and one says, "Come here," and the other voice says, "What?" And there was just me and the restaurant owner, which was a woman. There at that time, and these were two men's voices.
 
+[02:38:17] Art Bell:  
+Huh.
+
 [02:38:18] Caller 10 (Lee):  
 Can you also give out the second part of your PO box? I didn't quite catch it.
 
@@ -2714,7 +2717,13 @@ Yes, you could record these in any area.
 Any area that would have ghosts, you know, ghost activity taking place.
 
 [02:41:24] Caller 12:  
-But do you think it's more likely in like cemeteries and places where, you know, I guess I don't know, dead people have been, or how do you? I'm just trying to figure out why.
+But do you think it's more likely in like cemeteries and places where, you know, I guess I don't know, dead people have been, or- or how do you-
+
+[02:41:31] Barbara McBeath:  
+It seems like places that are-
+
+[02:41:32] Caller 12:  
+I'm just trying to figure out why.
 
 [02:41:33] Barbara McBeath:  
 It seems like places that are associated with death often has ghost activity taking place. We have gone to cemeteries, certain cemeteries where we have not recorded any EVP, but on another day, if we would go back to that location, we might, because we have gone to locations that are very active. We get a lot of voices, but we can return the very next day and not get anything there, right?

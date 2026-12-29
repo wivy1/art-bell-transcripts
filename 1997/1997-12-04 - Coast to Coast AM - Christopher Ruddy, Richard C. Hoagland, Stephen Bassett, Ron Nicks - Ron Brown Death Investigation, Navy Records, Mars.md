@@ -922,10 +922,10 @@ Yeah.
 The documents that were destroyed were not UFO or fringy stuff. They were the core corporate memory of the Naval Research Laboratory, which for most of this century has been the central research organ of the United States government.
 
 [01:56:31] Stephen Bassett:  
-Oh yeah, let's be clear about that. We have no information whatsoever that there was any specific UFO evidence lost in there, and in fact, but we do know that the
+Oh yeah, let's be clear about that. We have no information whatsoever that there was any specific UFO evidence lost in there, and in fact, it is a significant event purely on its-
 
-[01:56:40] Richard C. Hoagland:  
-Foundation of NASA, early on, the origin of the V-2 rocket program in this country, and the Viking program, and the first satellite, and a lot of other things was destroyed, and that's part of the paper trail that Enterprises is following.
+[01:56:39] Richard C. Hoagland:  
+But we do know that the founding of NASA and the origin of the V-2 rocket program in this country, and the Viking program, and the first satellite, and a lot of other things was destroyed, and that's part of the paper trail that Enterprises is following.
 
 [01:56:53] Stephen Bassett:  
 Oh yeah, I mean we have no specific evidence that anything directly impacts UFO evidence, but we know that the material is clearly in the ballpark, all right. But the reason I'm raising this point is that this it just this highlights the fact that there are a lot of things going on in the government that could fall into this category where people that simply are not knowledgeable are aren't in a position where they could be doing damage and they wouldn't even know it. And this is something we forget.
@@ -1834,10 +1834,16 @@ Wow, interesting. I'll have to record that then. So, well, thank you, Art, for l
 All right, you bet. What is Alternative Three, basically, Richard?
 
 [03:24:55] Richard C. Hoagland:  
-Well, basically, the thesis was in the '70s that a an in group of governments decided that the planet Earth was not long for this solar system because of environmental degradation. That we were basically using everything up, from rainforests to greenhouse effects to you know rampant diseases to technology gone wild, and that an in group, an elite group, had planned to escape. And there were three modes of escape. One was down in underground cities. Another was up, and the third one was farther up. The up being the moon, and the farthest up being Mars. And what's eerie is that the pattern of what we are now finding in terms of the politics of who might be obstructing knowledge of ruins elsewhere in the solar system, and the pattern of research that our researchers have been uncovering in terms of activities by the U.S. government on the part of the Army Corps of Engineers for the last 50 years, is eerily supportive of some of that scenario. And the details, you know, the devil is always in the details. Sure. Is part of the archival record trail, which is being methodically destroyed.
+Well, basically, the thesis was in the '70s that a an in group of governments decided that the planet Earth was not long for this solar system because of environmental degradation. That we were basically using everything up, from rainforests to greenhouse effects to you know rampant diseases to technology gone wild, and that an in group, an elite group, had planned to escape. And there were three modes of escape. One was down in underground cities. Another was up, and the third one was farther up. The up being the moon, and the farthest up being Mars. And what's eerie is that the pattern of what we are now finding in terms of the politics of who might be obstructing knowledge of ruins elsewhere in the solar system, and the pattern of research that our researchers have been uncovering in terms of activities by the U.S. government on the part of the Army Corps of Engineers for the last 50 years, is eerily supportive of some of that scenario. And the details, you know, the devil is always in the details.
+
+[03:26:08] Art Bell:  
+Sure.
+
+[03:26:09] Richard C. Hoagland:  
+Is part of the archival record trail, which is being methodically destroyed.
 
 [03:26:15] Art Bell:  
-Right, my friend, we are woefully out of time. If you would please give your address one more time. These are not tax deductible contributions. Be aware of that. But if you want to help out, how do they do it?
+Destroyed. All right, my friend, we are woefully out of time. If you would please give your address one more time. These are not tax deductible contributions. Be aware of that. But if you want to help out, how do they do it?
 
 [03:26:29] Richard C. Hoagland:  
 Send us check, whatever amount please, to the Enterprise Mission P.O. Box 1130. That's 1-1-3-0. Placitas, P-L-A-C-I-T-A-S, New Mexico 87043. And our fax number. If you just want to wish us good luck, we certainly appreciate that too. Yeah. 505-771-0820.

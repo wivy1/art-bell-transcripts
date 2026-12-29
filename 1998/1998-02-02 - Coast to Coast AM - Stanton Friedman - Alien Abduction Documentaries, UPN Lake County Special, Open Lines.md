@@ -2132,7 +2132,13 @@ Well, I was in there when we did. Those are real. I was very favorably impressed
 They sure wrote a good book.
 
 [03:03:23] Stanton Friedman:  
-Yeah, I was going to say anybody who thinks that that case has been explained away by Philip Klass or Kevin Randle in his new book, The Randle Report, ought to read Travis's book. And one of the problems here is we have this cultural stereotyping, if you will. Gee, Travis Walton used to cut down trees in a near a town called Snowflake, Arizona. Obviously a country bumpkin. Well, you don't need to spend many minutes with Travis to know he's not a country bumpkin. The very bright guy, very sharp guy, very decent guy. So I am very much satisfied that indeed. Now, of course, I Lorenzen of APRO. Jim is Jim Lorenzen is dead. Anyway, I had done a lot of checking on Travis, and so I'm satisfied that he was indeed abducted. It's not a conventional abduction. I think it was a. They have taken any number of lie detector tests. The arguments, one by one, systematically doesn't duck any, and also Klass's crazy argument that it was the woods thinning contract of Mike Rogers that was delayed, so they had to come up with a crazy story. I mean, that's about
+Yeah, I was going to say anybody who thinks that that case has been explained away by Philip Klass or Kevin Randle in his new book, The Randle Report, ought to read Travis's book. And one of the problems here is we have this cultural stereotyping, if you will. Gee, Travis Walton used to cut down trees in a near a town called Snowflake, Arizona. Obviously a country bumpkin. Well, you don't need to spend many minutes with Travis to know he's not a country bumpkin. The very bright guy, very sharp guy, very decent guy. So I am very much satisfied that indeed. Now, of course, I Lorenzen of APRO. Jim is Jim Lorenzen is dead. Anyway, I had done a lot of checking on Travis, and so I'm satisfied that he was indeed abducted. It's not a conventional abduction. I think it was a-
+
+[03:04:00] Art Bell:  
+They have taken any number of lie detector tests.
+
+[03:04:03] Stanton Friedman:  
+The arguments, one by one, systematically doesn't duck any, and also Klass's crazy argument that it was the woods thinning contract of Mike Rogers that was delayed, so they had to come up with a crazy story. I mean, that's about
 
 [03:04:39] Art Bell:  
 Phil Klass.

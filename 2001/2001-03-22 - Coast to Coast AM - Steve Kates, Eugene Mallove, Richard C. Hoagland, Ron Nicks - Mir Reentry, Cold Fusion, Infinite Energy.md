@@ -278,10 +278,10 @@ Inches.
 Two or three inch- Oh, I see. Two or three. Oh, so it wasn't as bad.
 
 [00:49:23] Eugene Mallove:  
-Wasn't as bad as they thought, this one. But it's been pretty bad.
+Wasn't as bad as they thought, this one. But it's been pretty bad. Yeah, it's amazing.
 
-[00:49:25] Art Bell:  
-Yeah, it's amazing. All right.
+[00:49:27] Art Bell:  
+All right.
 
 [00:49:27] Eugene Mallove:  
 Global warming at work.
@@ -1523,7 +1523,13 @@ What TV?
 PAX TV, which is owned partially by the NBC television network. Oh. And it is going to be part of a series called Encounters with the Unexplained, which is hosted by Jerry Orbach. It will deal solely with the question of is there something remarkable and artificial on the planet Mars, and the title of the show is What Is Really on Mars. Now, this subject has been dealt with as a snippet, as a soundbite, in various other shows, but it's never had a solid hour devoted to something.
 
 [02:26:22] Art Bell:  
-No, that's right. When is this going to run?
+That's right. No, that's right.
+
+[02:26:23] Richard C. Hoagland:  
+Wonderful.
+
+[02:26:23] Art Bell:  
+When is this going to run?
 
 [02:26:25] Richard C. Hoagland:  
 This will run in three weeks.

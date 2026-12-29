@@ -2439,7 +2439,13 @@ Are basically beneficial for the planet.
 All right, first-time caller line, your turn with Robert D. Miles. Hello.
 
 [02:42:02] Caller 10 (Nikki):  
-Hello. Hi. My name is Nikki, and I'm from Oklahoma.
+Hello.
+
+[02:42:02] Art Bell:  
+Hi.
+
+[02:42:02] Caller 10 (Nikki):  
+Hi. My name is Nikki, and I'm from Oklahoma.
 
 [02:42:07] Art Bell:  
 Okay.

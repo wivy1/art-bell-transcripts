@@ -887,7 +887,7 @@ Yes.
 Remote viewers, psychics, people who claim powers and insight that others do not have, are they dabbling and moving within and joining with this middle plateau?
 
 [01:27:40] Malachi Martin:  
-They are. Dabbling is a is is a mild word. They're doing much more than that, and it's a very dangerous thing because you can be locked into it and eventually end up possessed, suddenly obsessed, and it is a very tempting one for many people who have psychic gifts. I had an interview with somebody there a few days ago, and he wants out of it. He originally entered it voluntarily because it corresponded to his sensitivity, and he felt that he could get certain wisdom from it. Now he knows it's slavery, and he wants out of it, and he will get out of it too. So the middle plateau is a very dangerous thing, and people who use Ouija boards, who do transcendental meditation, who engage in spiritual seances, properly so-called, who indulge in black Wicca, or in direct cultivation of demons, they are entering, willingly, the middle plateau, and it's very dangerous. It is very dangerous.
+They are. Dabbling is a is is a mild word. They're doing much more than that, and it's a very dangerous thing because you can be locked into it and eventually end up possessed, certainly obsessed, and it is a very tempting one for many people who have psychic gifts. I had an interview with somebody there a few days ago, and he wants out of it. He originally entered it voluntarily because it corresponded to his sensitivity, and he felt that he could get certain wisdom from it. Now he knows it's slavery, and he wants out of it, and he will get out of it too. So the middle plateau is a very dangerous thing, and people who use Ouija boards, who do transcendental meditation, who engage in spiritual seances, properly so-called, who indulge in black Wicca, or in direct cultivation of demons, they are entering, willingly, the middle plateau, and it's very dangerous. It is very dangerous.
 
 [01:28:56] Art Bell:  
 All right, let us go to the lines on my special line. You're on the air with Father Malachi Martin. Good morning.
@@ -998,7 +998,7 @@ All right, cool. Well then, yeah, everything that I'm fixing to say kind of rela
 You are blabbering. So get to the point, please.
 
 [01:36:24] Caller 2 (Richard):  
-All right. Okay. The best way I can describe it, sir, would be echoes. All right. Say when everything first started it out. Right. You got nothing, and then what happened is this nothing took consciousness. That consciousness is that gets you up filling in the morning and it's just zinging right out there? That's what God is right there. He's everything that's good and it's great and it's creating all right. Okay, as far as satanistic goes, I mean you can stretch it out on a line. Okay, on one end you got totally just hell, and on the other end you got just heaven, and in the middle you got what y'all were talking about earlier-the third plane. That's what you might want to call the color magic. That's what's easiest for most people to understand.
+All right. Okay. The best way I can describe it, sir, would be echoes. All right. Say when everything first started it out. Right. You got nothing, and then what happened is this nothing took consciousness. That consciousness is that get-you-up feeling in the morning and it's just zinging right out there? That's what God is right there. He's everything that's good and it's great and it's creating all right. Okay, as far as satanistic goes, I mean you can stretch it out on a line. Okay, on one end you got totally just hell, and on the other end you got just heaven, and in the middle you got what y'all were talking about earlier-the third plane. That's what you might want to call the color magic. That's what's easiest for most people to understand.
 
 [01:37:08] Art Bell:  
 Is that the world you're in?
@@ -1745,7 +1745,13 @@ Well, that's the good. That's the good version of it, which you share. That's wh
 So you don't hear a lot of this sort of thing, then, Father?
 
 [02:05:02] Malachi Martin:  
-No, there's a certain quantum I've come across it in a certain amount of people. It's a minority as far as I'm, my experience goes. But as I've heard about it and talked with them, but I've always had to inquire about their families. There's a generational aspect to this, which must be sorted out, especially if it has a negative effect. When it has a positive effect, as it has in this man's, as this man just said, then I still would inquire about it because I'd be very curious. It's a rare trait.
+No, there's a certain quantum I've come across it in a certain amount of people. It's a minority as far as I'm, my experience goes. But as I've heard about it and talked with them, but I've always had to inquire about their families.
+
+[02:05:18] Art Bell:  
+Mm-hmm.
+
+[02:05:19] Malachi Martin:  
+There's a generational aspect to this, which must be thought out, especially if it has a negative effect. When it has a positive effect, as it has in this man's, as this man just said, then I still would inquire about it because I'd be very curious. It's a rare trait.
 
 [02:05:39] Art Bell:  
 Boy, I'm learning a lot tonight. West of the Rockies, you're on the air with Father Malachi Martin. Hi. Hello.

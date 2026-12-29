@@ -2120,7 +2120,7 @@ Yeah.
 Stock market curve. Yeah. You start out losing most of your games, and then you start winning, and then you plateau out. So only the most serious situations descend into really nuclear strikes, succeeding in landing and killing people. Most of the scenarios that we played, once we got our, I'm trying to think of a phrase that is not scatological in reference. Once we got our manure in a group, we started winning these battles without a nuclear weapon hitting the ground, and that includes our own. So yeah, it was pretty optimistic after a while, and you know the occasional scenario would be run where that wouldn't happen.
 
 [02:19:23] Art Bell:  
-Yeah, I was going to ask, are there ways that we could win with first use of a nuclear weapon in a situation like, for example, Iraq. Suppose we didn't have the thermonuclear bomb. Or suppose it's not considered an appropriate response to something that might yet occur.
+Yeah, I was going to ask, are there ways that we could win with first use of a nuclear weapon in a situation like, for example, Iraq. Suppose we didn't have the thermobaric bomb. Or suppose it's not considered an appropriate response to something that might yet occur.
 
 [02:19:41] Bonnie Ramthun:  
 Yeah.

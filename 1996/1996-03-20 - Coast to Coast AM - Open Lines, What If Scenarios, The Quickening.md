@@ -1511,13 +1511,13 @@ Marijuana doesn't have that in it, so you still have the ability to clean your l
 I'm not fighting for. But still, as I said earlier, I think it's been shown that cigarette for cigarette, or joint for joint, marijuana has more tar and potentially difficult stuff in it for you than does tobacco.
 
 [01:59:19] Caller 22 (Sub Boy):  
-Most definitely, especially since it's been bred from gutter weed to
+Most definitely, especially since it's been bred from gutter weed to-
 
 [01:59:23] Art Bell:  
-Well, a
+Yeah.
 
-[01:59:24] Caller 22 (Sub Boy):  
-Kind. Anyway, and the other thing, what Charlie was talking about-I mean, you caught onto this, I'm sure-about bomb tracing and such, fertilizer. Charlie didn't know what he was talking about. I'm sure you, being on the internet, you found out that there's a lot of bomb recipes out there.
+[01:59:23] Caller 22 (Sub Boy):  
+Well, the kind. Anyway, and the other thing, what Charlie was talking about-I mean, you caught onto this, I'm sure-about bomb tracing and such, fertilizer. Charlie didn't know what he was talking about. I'm sure you, being on the internet, you found out that there's a lot of bomb recipes out there.
 
 [01:59:45] Art Bell:  
 Oh yes.

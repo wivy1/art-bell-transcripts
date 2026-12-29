@@ -707,7 +707,7 @@ Will promise, you know, the moon to humanity, but in fact he is really the devil
 Yes.
 
 [01:03:08] Benjamin Creme:  
-Which will be the next 2,350 to 500 years, plus half the succeeding age, the age of Capricorn, when the beast will be released once again. There will be another great war at that time, which will be fought out on the mental planes, and will end in a complete destruction of the forces of evil on this planet. It has been released on the astral planes for thousands of years. Over the last 100,000 years, that war has been going on the astral planes, precipitated by Hitler and company onto the physical plane, really from 1914 to 1918, and then again from 1939 to 1945. Because from the Master's point of view, that is really one war which went underground in '18 and came up above ground again in 1939.
+Which will be the next 2,350 to 500 years, plus half the succeeding age, the age of Capricorn, when the beast will be released once again. There will be another great war at that time, which will be fought out on the mental planes, and one day it will end in a complete destruction of the forces of evil on this planet. It has been released on the astral planes for thousands of years. Over the last 100,000 years, that war has been going on the astral planes, precipitated by Hitler and company onto the physical plane, really from 1914 to 1918, and then again from 1939 to 1945. Because from the Master's point of view, that is really one war which went underground in '18 and came up above ground again in 1939.
 
 [01:04:01] Art Bell:  
 You said that you.
@@ -746,10 +746,10 @@ That's correct.
 The third of the world of which we are a part uses up and wastes three-quarters of the world's food and 83% of all other resources.
 
 [01:06:15] Art Bell:  
-Oh well,
+Oh well, for example,
 
 [01:06:15] Benjamin Creme:  
-For example, because we have a wasteful society.
+Because we have a wasteful society.
 
 [01:06:18] Art Bell:  
 Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone. Now, if one third of the world or less is using all of this oil, and the other two-thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
@@ -2879,7 +2879,13 @@ Now, I was wondering if you heard of a book called The Bible Code.
 Yes, Michael Drosnin.
 
 [02:56:24] Caller 29 (Ray):  
-Yeah. Mm-hmm. Have you looked into that at all?
+Yeah.
+
+[02:56:25] Art Bell:  
+Mm-hmm.
+
+[02:56:26] Caller 29 (Ray):  
+Have you looked into that at all?
 
 [02:56:29] Art Bell:  
 I have.

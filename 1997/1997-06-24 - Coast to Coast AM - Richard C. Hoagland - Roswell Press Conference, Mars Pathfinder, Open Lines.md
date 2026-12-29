@@ -1382,10 +1382,10 @@ Well, I think there's a reason they did it, Fritz. It couldn't truly be that bad
 And I could all I want to say is to the closing here, the display over Phoenix. I have a feeling will repeat over many cities, and you can take that, you can take that to the bank.
 
 [01:46:06] Art Bell:  
-Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more and more. First-time caller line, you're on the air.
+Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more and more. First-time caller line, you're on the air. Hi.
 
 [01:46:23] Caller 19 (Rick):  
-Hi. Hi. My name's Rick. I'm a first-time caller here, Art.
+Hi. My name's Rick. I'm a first-time caller here, Art.
 
 [01:46:27] Art Bell:  
 Where are you, Rick?
@@ -3552,10 +3552,10 @@ Did you get any video or pictures?
 No, I didn't. I have glasses, and I, you know, put my glasses out like binoculars, and it was there, and it stayed there.
 
 [03:22:35] Art Bell:  
-All right, sir. Well, I appreciate the report. By the way, so that you don't think I was rude to that lady, that lady was banned from my show. I have a very, very good memory. Seven years ago, that lady was banned from my program, and she will remain banned until she apologizes publicly. So, Jeannie, you know who you are, and I know who you are too. I have an indelible memory. There have been over the years probably about eight people, I would say, that I have banned from my program forevermore, or until I get an apology. And she is one of them. East of the Rockies, you're on the air.
+All right, sir. Well, I appreciate the report. By the way, so that you don't think I was rude to that lady, that lady was banned from my show. I have a very, very good memory. Seven years ago, that lady was banned from my program, and she will remain banned until she apologizes publicly. So, Jeannie, you know who you are, and I know who you are too. I have an indelible memory. There have been over the years probably about eight people, I would say, that I have banned from my program forevermore, or until I get an apology. And she is one of them. East of the Rockies, you're on the air. Hi.
 
-[03:23:18] Caller 53:  
-Hi. Hi, Art.
+[03:23:19] Caller 53:  
+Hi, Art.
 
 [03:23:20] Art Bell:  
 Hello.

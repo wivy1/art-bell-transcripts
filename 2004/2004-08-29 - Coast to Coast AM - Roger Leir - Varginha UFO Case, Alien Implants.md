@@ -170,7 +170,13 @@ Thank you.
 Right, west of the Rockies, you're on the air. Cheerio.
 
 [00:30:56] Caller 5:  
-Yeah. Hi. Hi. You know the ABC interview that you guys did the with Peter Jennings going to do that?
+Yeah. Hi.
+
+[00:30:57] Art Bell:  
+Hi.
+
+[00:30:58] Caller 5:  
+You know the ABC interview that you guys did the with Peter Jennings going to do that?
 
 [00:31:03] Art Bell:  
 Yes. There's going to be a special. It is my understanding in February of 2005 on ABC. That's awful, Peter Jennings. Yeah.

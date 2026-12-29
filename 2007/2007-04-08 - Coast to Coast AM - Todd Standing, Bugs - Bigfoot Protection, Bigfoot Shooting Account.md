@@ -1484,7 +1484,7 @@ When it was crouched down, it looked like a bear. We and you got to understand a
 Was it obvious?
 
 [02:06:00] Bugs:  
-It was a cow because you know.
+And we knew it wasn't a cow because, you know-
 
 [02:06:02] Art Bell:  
 Yeah, was it obvious at that distance that it was covered with hair?

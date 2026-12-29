@@ -454,10 +454,10 @@ And I haven't read the story on it, but this cult is assuring authorities that t
 Okay, maybe I can make a different one. All right.
 
 [00:30:53] Art Bell:  
-Take care. Thank you very much for the call. West of the Rockies, you're on the air.
+Take care. Thank you very much for the call. West of the Rockies, you're on the air. Hi.
 
 [00:30:59] Caller 7:  
-Hi. Hey, Art.
+Hey, Art.
 
 [00:31:01] Art Bell:  
 Hey, yes.

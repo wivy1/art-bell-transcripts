@@ -746,7 +746,10 @@ And you guys swear this is true.
 Swear
 
 [01:10:56] Laura Lee Mistycah:  
-No, and it gets better.
+No, and it gets better, Art.
+
+[01:10:58] Art Bell:  
+All right.
 
 [01:10:59] Ronnie Rennae Foster:  
 We swear. The one thing as a little angel girl is I don't believe in lying. Integrity is everything, and I know Laura Lee is the same way. Our book, every tale in that book.
@@ -1433,7 +1436,13 @@ Really?
 Yep.
 
 [02:02:18] Art Bell:  
-Okay, let me see. Was there a typo there? I think you do. Yes, `ghostbustersstories.com`. That's well, no, it's `ghostbusterstories.com`. I just read it as `ghostbustersstories.com`, and I was wrong. So it's `ghostbusterstories.com`. Yes.
+Okay, let me see what I've got here.
+
+[02:02:19] Ronnie Rennae Foster:  
+Was there a typo there?
+
+[02:02:21] Art Bell:  
+I think you do. Yes, `ghostbustersstories.com`. That's well, no, it's `ghostbusterstories.com`. I just read it as `ghostbustersstories.com`, and I was wrong. So it's `ghostbusterstories.com`. Yes.
 
 [02:02:36] Ronnie Rennae Foster:  
 Yes, and we also have `ghostbustergals.com`. That's a fun website.
@@ -1889,10 +1898,10 @@ I'm not sure what you're asking. Intertwined with what?
 Are they the same? Are they the same beliefs, practices, and like that?
 
 [02:28:49] Ronnie Rennae Foster:  
-Yes, absolutely. I do a lot of Native work myself, and of course,
+Yes, absolutely. I do a lot of Native work myself, and of course, Laura Lee's Wiccan.
 
 [02:28:55] Art Bell:  
-I'm sorry, I missed it. He meant Native American and Wiccan. Is that correct?
+Oh, he meant- I'm sorry, I missed it. He meant Native American and Wiccan. Is that correct?
 
 [02:29:01] Ronnie Rennae Foster:  
 Yes. Yes, I got that.

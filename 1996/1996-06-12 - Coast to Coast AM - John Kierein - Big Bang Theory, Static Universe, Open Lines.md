@@ -1404,7 +1404,7 @@ I could see if I could get a hold of the one of the original scientists that was
 [02:08:03] Art Bell:  
 All right, look. If you can do that, you put them in touch with me. I'll put them on the air.
 
-[02:08:06] Art Bell:  
+[02:08:06] Caller 22 (Bill):  
 All right.
 
 [02:08:07] Art Bell:  

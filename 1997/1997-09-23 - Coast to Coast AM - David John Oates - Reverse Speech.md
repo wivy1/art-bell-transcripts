@@ -890,7 +890,7 @@ Yeah, that's true.
 No, it's risky. I mean, when you begin to do this to people, to reverse them and expose them, you're not going to be their best friend all the time.
 
 [00:37:11] David John Oates:  
-Well, our world lives. We live in a world of illusions and lies and half truths and incongruities. And I personally think reverse speech is probably the first real technology available to us yet that can go straight to the source of truth. And, you know, I don't want to sound like I've got a blasé attitude about it, but this is what I do, and this is what reverse speech is, and I'm certainly not going to stop doing it. I think it's a tremendous technology, and more and more people are using it all the time. We have literally thousands of people out there now with machines and finding reversals, and it's not going to stop in the long term. In my lectures, I use a phrase: I want to start a revolution, and it's a revolution of truth because we need it so desperately. It's the only thing that will save our planet in the long run.
+Well, our world lives. We live in a world of illusions and lies and half truths and incongruities. And I personally think reverse speech is probably the first real technology available to us yet that can go straight to the source of truth. And, you know, I don't want to sound like I've got a blasé attitude about it, but this is what I do, and this is what reverse speech is, and I'm certainly not going to stop doing it. I think it's a tremendous technology, and more and more people are using it all the time. We have literally thousands of people out there now with machines and finding reversals, and it's not going to stop in the long term. In my lectures, I use a phrase: I want to start a revolution, and it's a revolution of truth because we need it so desperately. It's the only thing that will save our planet in the long run. That's what I believe.
 
 [00:38:12] Art Bell:  
 Well, you might want to check into what occurred to most of those fine men who signed the Declaration of Independence.
@@ -1947,10 +1947,10 @@ Necked up. Okay, okay. Here we go. The first reversal. And your voice is actuall
 All right.
 
 [01:25:52] David John Oates:  
-You can call me by my first name. Reversal is make it up. Now whether that refers to the name or his story, we'll wait and see. Necked up. Necked up. Necked up. Can you hear that with your voice? Yeah,
+You can call me by my first name. Reversal is make it up. Now whether that refers to the name or his story, we'll wait and see. Necked up. Necked up. Necked up. Can you hear that with your voice?
 
-[01:26:04] Art Bell:  
-Make it up.
+[01:26:03] Art Bell:  
+Yeah, make it up.
 
 [01:26:05] David John Oates:  
 Yeah, and then he moves right along.

@@ -657,7 +657,13 @@ Nobody answered first, right?
 Yes, sir.
 
 [00:54:25] Art Bell:  
-So he called the same way you just did. So I have no way of knowing if it was drama, just entertainment, or deadly serious.
+So he called the same way you just did.
+
+[00:54:27] Caller 8:  
+Mm-hmm.
+
+[00:54:28] Art Bell:  
+So I have no way of knowing if it was drama, just entertainment, or deadly serious.
 
 [00:54:34] Caller 8:  
 Sure. But I was just-that's the next thing I was going to say-is if you'd ever gotten any follow-up from any other people that called in to maybe substantiate or

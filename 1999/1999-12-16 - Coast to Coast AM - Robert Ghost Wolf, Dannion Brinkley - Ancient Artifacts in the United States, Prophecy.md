@@ -191,7 +191,7 @@ Yeah.
 Okay.
 
 [00:11:50] Robert Ghost Wolf:  
-That the world might not be the way we were told it was, and the story goes quest in this was always trying to find the truth behind a particular fable, and that fable had to do with the pale prophet.
+That the world might not be the way we were told it was, and the story goes on to- My particular quest in this was always trying to find the truth behind a particular fable, and that fable had to do with the pale prophet.
 
 [00:12:12] Art Bell:  
 The pale prophet?
@@ -839,7 +839,19 @@ Beautiful world that dawned the millennium. Anything is possible. Institutions, 
 Ah, there's going to be a lot of people very upset about this. Though, nevertheless, I know there, as you point out, there are going to be a lot of people who will say, "I knew it." It doesn't surprise me. I always believe this was true. Sure, there will be those people, but there's going to be a lot of other people who are going to be really, really, really upset.
 
 [00:45:16] Dannion Brinkley:  
-Give them my phone number, Art, and tell them to call me just after I drink that bottle of wine on the full moon. Uh huh. Let me at them. Huh. Because I'm going to look at it like you see me doing Egypt and everywhere else, Compassion in Action, hospice work, and taking a near-death experience to a place that it can be used in service and helping soldiers. But I also know it. What I've been through in the spiritual places that I'm learning about, that as I go and look at this is important.
+Give them my phone number, Art, and tell them to call me just after I drink that bottle of wine on the full moon.
+
+[00:45:22] Art Bell:  
+Uh-huh.
+
+[00:45:24] Dannion Brinkley:  
+Let me at them.
+
+[00:45:25] Art Bell:  
+Uh-huh.
+
+[00:45:25] Dannion Brinkley:  
+Because I'm going to look at it like you see me doing Egypt and everywhere else, Compassion in Action, hospice work, and taking a near-death experience to a place that it can be used in service and helping soldiers. But I also know it. What I've been through in the spiritual places that I'm learning about, that as I go and look at this is important.
 
 [00:45:48] Art Bell:  
 Well, here's I think this will satisfy you. I hope it will, Dan. This is the fax that I just got. It says, "Hey Art, it's wonderful to hear Dannion again tonight. Please, if you have the time, let him know that I went home to see my parents a couple of weeks ago. Took Saved by the Light with me for my dad to read. He's eighty three, and I believe he's getting ready to leave. He read the book from cover to cover and loved it. It opened up a lot of conversation between us, and we were able to talk about so many things and say so many things that needed saying. I took this journey specifically to say those things to Dad. Bless you, Dannion, for the help you gave us. The unsaid words have all been said, and love is clear and shining between us. For this incalculable gift, you will always be in my prayers. Aloha."
@@ -1177,8 +1189,8 @@ Yeah, and if they order them through us, they get an autographed copy. Oh, and t
 [01:10:01] Art Bell:  
 I've got a couple of questions, and then we're going to go to the phones. All right. Could these? This is from Plano, Texas, Dave, and it's as good a question as any, considering what we're talking about tonight-the impossibility of it all. Could these artifacts of Robert Ghost Wolf's digs be evidence of time travel?
 
-[01:10:22] Robert Ghost Wolf:  
-I'm going to say that at There's some things that we have not put up here. I mean, like I said, we have over 200 artifacts that I've seen. I have close to 2,000 photographs. There are things there that indicate that that could be a total probability, and then beyond that, we go into a personal understanding, which is that it's totally probable because it happens.
+[01:10:28] Robert Ghost Wolf:  
+I'm going to say that at this point, there's some things that we have not put up here. I mean, like I said, we have over 200 artifacts that I've seen. I have close to 2,000 photographs. There are things there that indicate that that could be a total probability, and then beyond that, we go into a personal understanding, which is that it's totally probable because it happens.
 
 [01:10:58] Art Bell:  
 You know, it reminds me of the beginning of Close Encounters of the Third Kind. You remember they're out in the desert, middle of the desert, and the airplanes that disappeared in the Bermuda Triangle are all sitting there, brand new with a gas in them, and it's just unbelievable. All right, here's one more. Art, I just wanted to say that it's a really great show tonight. Great topic. Wondering if you were aware that the timeline that Robert and your guests are talking about, with regard to these artifacts, is the same basic timeline that the Book of Mormon is setting. The Book of Mormon also says that these people wrote in a form of revised Egyptian. Is it possible that Joseph Smith was indeed a prophet, and the Book of Mormon is all true? I'd like to hear you and your guests discuss this issue. Has it been brought up to you?
@@ -1583,16 +1595,16 @@ Thank you.
 I was just curious and wondering when will this be news, like on CNN, when we start hearing about this, or will we?
 
 [01:43:21] Art Bell:  
-You mean what we're discussing tonight?
+You mean what we're discussing tonight? The-
 
 [01:43:22] Caller 5:  
-The yeah. Uh huh.
+Yeah.
 
-[01:43:25] Art Bell:  
-That's a pretty good question. In other words, when will it hit the mainstream media? Well, good question, Robert. Maybe over the next
+[01:43:23] Art Bell:  
+Uh-huh. That's a pretty good question. In other words, when will it hit the mainstream media? Well, good question, Robert.
 
-[01:43:33] Robert Ghost Wolf:  
-Few months, when the wet weather allows, and we can go in and do the proper excavations. And I think I mentioned earlier one of the things that Dannion and I wanted to do is to bring Art down there, just because he has to be there.
+[01:43:32] Robert Ghost Wolf:  
+Maybe over the next few months, when the wet weather allows, and we can go in and do the proper excavations. And I think I mentioned earlier one of the things that Dannion and I wanted to do is to bring Art down there, just because he has to be there.
 
 [01:43:47] Art Bell:  
 Oh, I'll come. But I'm, you know, I'm just, I'm me. Now there's CNN and there's the various networks and there's.

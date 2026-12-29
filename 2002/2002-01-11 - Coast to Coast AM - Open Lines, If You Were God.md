@@ -828,10 +828,16 @@ Then the power would be revoked, huh?
 Yes.
 
 [00:49:44] Art Bell:  
-You don't honestly think that's well? Of course, you'd be God, so you could absolutely have it that way. But nothing but good deeds going on. Wonder what kind of world that would be.
+You don't honestly think that's- Well, of course, you'd be God, so you could absolutely have it that way. But nothing but good deeds going on.
+
+[00:49:51] Caller 15:  
+Mm-hmm.
+
+[00:49:53] Art Bell:  
+Hmm. Wonder what kind of world that would be.
 
 [00:49:57] Caller 15:  
-I know it's kind of interesting, but you couldn't be more powerful than God, though. God would have, you know.
+Hmm. I don't know. It's kind of interesting, but you couldn't be more powerful than God, though. God would have, you know.
 
 [00:50:04] Art Bell:  
 No, you'd have to have powers with a small p.
@@ -3249,7 +3255,13 @@ Hello, Mr. Bell.
 Hello, sir.
 
 [02:39:32] Caller 57:  
-Yes, sir. A couple things, I may. I think you should bring back the trumpets, old Gabe, to open the show like you used to. That would be cool.
+Yes, sir. A couple things, I may. I think you should bring back the trumpets, old Gabe, to open the show like you used to in the old days.
+
+[02:39:42] Art Bell:  
+I should- I should- I should-
+
+[02:39:43] Caller 57:  
+That would be cool.
 
 [02:39:44] Art Bell:  
 I should bring back what?
@@ -3273,13 +3285,13 @@ I would bring back a replica, a brazen replica of me, in all four corners.
 Really.
 
 [02:40:14] Caller 57:  
-Yes, there would be
+Yes, there would be a-
 
 [02:40:16] Art Bell:  
-A the kind of thing. The kind of thing.
+The kind of thing, the kind of thing-
 
-[02:40:17] Caller 57:  
-My in my image, of course.
+[02:40:16] Caller 57:  
+Image, in my- in my image, of course.
 
 [02:40:19] Art Bell:  
 That'd be like the kind of thing the Taliban blew up. I'm still thinking about that. The Taliban, and I've really been thinking about this for a long time since it occurred, and I said it here on the air when it occurred. Do you remember when the Taliban blew up the Buddhas? I mean, just took explosives out there. This was their heyday, and blew up the Buddhas. I knew there was going to be big trouble for the Taliban. That there would be big, serious karma as a result of that. And I'm not saying that there has been, but frankly, there has been. So you can put it down to coincidence or whatever you want. East of the Rockies, you're on the air.
@@ -3372,16 +3384,16 @@ I must say that's pretty good. That's pretty doggone good.
 I'm honored.
 
 [02:44:19] Art Bell:  
-I don't even hear. I don't even see an immediate catch in that. If we had empathy and felt what others felt when we when
+I don't even hear. I don't even see an immediate catch in that. If we had empathy and felt what others felt when we-
 
 [02:44:31] Caller 59:  
-We hurt them
+When we hurt them.
 
 [02:44:31] Art Bell:  
-When we hurt
+When we hurt them.
 
 [02:44:32] Caller 59:  
-Them without knowing you know what their thoughts were or being able to read their minds, just feeling the painful, emotional or physical if we're beating the crap if I can say crap on the radio?
+Now, without knowing you know what their thoughts were or being able to read their minds, just feeling the painful, emotional or physical if we're beating the crap if I can say crap on the radio?
 
 [02:44:43] Art Bell:  
 Yeah, you can.

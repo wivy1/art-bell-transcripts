@@ -683,7 +683,7 @@ But see, if this was a cheating situation, I couldn't do it. Just like getting t
 And so, could you go to the future and view the manner of your own death?
 
 [01:30:51] Bruce Goldberg:  
-Oh, sure, I can. In fact, that's age progression. You can. Oh, that's very simple to do, actually. Oh yeah. In fact, I recommend people doing that because it helps get them over the fear of death.
+Oh, sure you can. In fact, that's age progression. You can. Oh, that's very simple to do, actually. Oh yeah. In fact, I recommend people doing that because it helps get them over the fear of death.
 
 [01:30:59] Art Bell:  
 And the time of your death.

@@ -1462,10 +1462,13 @@ Yeah, that would make sense to a cat. All right,
 It does make sense, and it does work better.
 
 [02:27:00] Art Bell:  
-Jennifer in Tennessee, you're on the air with Amelia. Hi,
+Jennifer in Tennessee, you're on the air with Amelia. Hi.
 
 [02:27:03] Caller 15 (Jennifer):  
 Hi. Good morning, both of you.
+
+[02:27:06] Art Bell:  
+Good morning.
 
 [02:27:06] Amelia Kinkade:  
 Good morning.

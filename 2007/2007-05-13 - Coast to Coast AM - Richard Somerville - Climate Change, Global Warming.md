@@ -328,7 +328,13 @@ Right, but I think it would be only dimensional travel then.
 All right, sir. Well, I appreciate the theory, and I'm going to have to think about it a little bit. International line, you're on the air. Good morning.
 
 [00:33:38] Caller 10 (Brian):  
-Hi. Hi, this is Brian from HD.
+Hi.
+
+[00:33:39] Art Bell:  
+Hi.
+
+[00:33:39] Caller 10 (Brian):  
+This is Brian from HD.
 
 [00:33:42] Art Bell:  
 Okay, we don't have a very good connection here.

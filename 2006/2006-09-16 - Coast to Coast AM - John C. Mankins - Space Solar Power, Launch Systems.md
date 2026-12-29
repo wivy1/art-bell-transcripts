@@ -1289,16 +1289,16 @@ It doesn't necessarily directly relate, but I love this fast blast from Gary in 
 In terms of sort of exploratory R&D, a good place to look is to check out the website for the NASA Institute of Advanced Concepts. The NIAC gentleman named Robert Casanova is the director of that center, and they do a lot of innovative work. Seems to me they just recently selected a bunch of new projects that may be going forward.
 
 [02:20:52] Art Bell:  
-Gotcha. All right, let's go west of the Rockies. You're on the air with John Mankins.
+Gotcha. All right, let's go west of the Rockies. You're on the air with John Mankins. Hi.
 
-[02:20:57] Caller 11:  
-Hi. West of the Rockies. Hi.
+[02:20:58] Caller 11:  
+West of the Rockies. Hi.
 
-[02:20:59] Art Bell:  
+[02:21:00] Art Bell:  
 Hi.
 
 [02:21:01] Caller 11:  
-Hi. Hi, Art. Hi, John.
+Hi, Art. Hi, John.
 
 [02:21:03] John C. Mankins:  
 Hi.
@@ -1466,10 +1466,10 @@ Reasonable question, I think.
 I'm not. I'm not familiar with any specific report by OTA on that subject. I am familiar with the general theme, though, and there have been some published papers, I believe, at the International Astronautical Congress on this recently. The general line is that you have to choose the frequency at which you would do the power beaming specifically to modify the weather. Otherwise, if you go with a normal kind of frequency, the kind that you would use in a solar power satellite, you get very, very poor coupling with the troposphere, and you don't get good coupling to the climate, to storms or weather or that kind of thing. And if you wanted to affect them, this is the basis of these papers, then you'd have to choose a frequency that would be absorbed deliberately in things like weather patterns in order to get those effects, in order to modify the weather. But you couldn't do it with a normal solar power satellite. You'd have to build a system specifically for that purpose.
 
 [02:35:15] Art Bell:  
-Well, both of those are intriguing. International line, you're on the air with John Mankins.
+Well, both of those are intriguing. International line, you're on the air with John Mankins. Hi.
 
 [02:35:20] Caller 15:  
-Hi. Hi, George. Hi, John.
+Hi, George. Hi, John.
 
 [02:35:21] John C. Mankins:  
 Hi.

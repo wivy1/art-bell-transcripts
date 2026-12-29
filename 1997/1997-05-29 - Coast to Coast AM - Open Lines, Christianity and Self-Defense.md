@@ -439,10 +439,10 @@ I really can't answer whether they will begin doing that right away or will do i
 Okay, all right. Well, I won't keep you. And the weather is certainly changing. We have had an unsmooth transition from you know winter to spring. It's just not happening very fast around here. So.
 
 [00:34:01] Art Bell:  
-I hear that. Thank you very much for the call. Yup, it's changing. All right, sure it is. Now, you can imagine it to be a spike. An abnormally high spike in one direction or the other. You know that the weather is cyclical, and that we are just experiencing an abnormally strong spike of violent weather. Or you may conclude that we are in the birth pangs of a permanent change, or at least as far as the short life of human beings is concerned, a permanent change. I am beginning to believe the latter. West of the Rockies, you're on the air.
+I hear that. Thank you very much for the call. Yup, it's changing. All right, sure it is. Now, you can imagine it to be a spike. An abnormally high spike in one direction or the other. You know that the weather is cyclical, and that we are just experiencing an abnormally strong spike of violent weather. Or you may conclude that we are in the birth pangs of a permanent change, or at least as far as the short life of human beings is concerned, a permanent change. I am beginning to believe the latter. West of the Rockies, you're on the air. Hi.
 
 [00:34:45] Caller 7 (Scott):  
-Hi. Hi. This is Scott from Silver City, New Mexico.
+Hi. This is Scott from Silver City, New Mexico.
 
 [00:34:47] Art Bell:  
 Well, hi there.

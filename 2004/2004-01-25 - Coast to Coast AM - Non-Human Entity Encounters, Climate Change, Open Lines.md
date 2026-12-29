@@ -1346,10 +1346,16 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [01:27:46] Art Bell:  
 Actually, people's reactions to you know a story of this magnitude when they read it is interesting all by itself. Charles in Lake Wylie, is it South Carolina, says, you know, Art, I think you're placing way too much faith in technology. The greatest climate change in the history of modern instruments, presumes the accuracy of our scientific instruments is somehow conclusive, which has even you must admit is pure BS. Well, no, actually, I don't. I think our scientific instruments, in terms of say measuring the temperature of the current in the Atlantic, probably are pretty good, to be honest with you.
 
-Or let's see, John in Toledo says, "Art, global warming may be occurring, but very little, if any, of it can be blamed on human activity." You know, I'm at the stage, and I have been for a while, where I don't think it matters whether it's human activity or whether it's just a cyclic change. You know, every 13,000 x number of years, what difference does it make if our scientists, if you read this article, it's what it says. If our scientists are detecting that there's a massive change in the current in the Atlantic, then it's already underway, and there's nothing we can do about it, so we should stop arguing about whether the human hand has meaning in all of this or not, or whether it's simply cyclic. The fact that it's occurring means that we should be concentrating our efforts on what we're going to do about it. Back now to the chilly waters, the unknown waters of unscreened calls. First-time caller line, you're on the air.
+Or let's see, John in Toledo says, "Art, global warming may be occurring, but very little, if any, of it can be blamed on human activity." You know, I'm at the stage, and I have been for a while, where I don't think it matters whether it's human activity or whether it's just a cyclic change. You know, every 13,000 x number of years, what difference does it make if our scientists, if you read this article, it's what it says. If our scientists are detecting that there's a massive change in the current in the Atlantic, then it's already underway, and there's nothing we can do about it, so we should stop arguing about whether the human hand has meaning in all of this or not, or whether it's simply cyclic. The fact that it's occurring means that we should be concentrating our efforts on what we're going to do about it. Back now to the chilly waters, the unknown waters of unscreened calls. First-time caller line, you're on the air. Hello.
 
 [01:29:53] Caller 19:  
-Hello. Hello. Hello. Hey, how you doing?
+Hello.
+
+[01:29:54] Art Bell:  
+Hello.
+
+[01:29:54] Caller 19:  
+Hey, how you doing?
 
 [01:29:55] Art Bell:  
 I'm doing.

@@ -482,10 +482,10 @@ Here, my here, here you go. Slap them on. Take me away.
 Yeah, that's right. And you're using the Soviet satellite system, which you were so proud of.
 
 [02:44:02] Art Bell:  
-The Soviet satellite system. All right, that's it, JC. Some other time. Goodbye. The Soviet satellite system. It just so happens, folks, that the Sirius system of satellite coverage, which is unique, brilliant, was invented. He got something right out of all this by the Soviets. Actually, this great circle eight that these satellites go in. Of all things! All right, let's try a real call. You are on the air with Linda Moulton Howe.
+The Soviet satellite system. All right, that's it, JC. Some other time. Goodbye. The Soviet satellite system. It just so happens, folks, that the Sirius system of satellite coverage, which is unique, brilliant, was invented. He got something right out of all this by the Soviets. Actually, this great circle eight that these satellites go in. Of all things! All right, let's try a real call. You are on the air with Linda Moulton Howe. Hello.
 
 [02:44:35] Caller 2 (David):  
-Hello. Hello.
+Hello.
 
 [02:44:36] Art Bell:  
 Yes. Hello.
@@ -702,8 +702,14 @@ It was an amazing story. I'm going to leave it at that. It was just an incredibl
 [03:10:58] Art Bell:  
 You're on the air with Linda Moulton Howe. Hello.
 
-[03:11:00] Caller 7:  
-Hello. Hello. Yes, is I got a question for Linda. It's nice to hear from both of you.
+[03:11:02] Caller 7:  
+Hello.
+
+[03:11:03] Art Bell:  
+Hello.
+
+[03:11:04] Caller 7:  
+Yes, is, um, I got a question for Linda. It's nice to hear from both of you.
 
 [03:11:10] Linda Moulton Howe:  
 Yes.

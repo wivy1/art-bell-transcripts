@@ -574,10 +574,10 @@ Well, I want them. I want them to demand that of you, and I want to know how it 
 Be there in a minute.
 
 [00:41:48] Art Bell:  
-All right. I mean, really put him to the test, folks. Demand that he have proof positive. I mean, here he claims that these devils grabbed him twice, but he was quicker on the draw than they were. Used the name of Jesus Christ and warded them off. Well, how do we know? I suggest you make him prove that. West of the Rockies, you're on the air,
+All right. I mean, really put him to the test, folks. Demand that he have proof positive. I mean, here he claims that these devils grabbed him twice, but he was quicker on the draw than they were. Used the name of Jesus Christ and warded them off. Well, how do we know? I suggest you make him prove that. West of the Rockies, you're on the air. Hi.
 
 [00:42:17] Caller 12:  
-Hi. Hi, Art. It's been a while since I last talked to you. I was the one that sent in a tape to you of Willie Nelson and another interview of Dr. David Viscott, or the late Dr. David Viscott talking with the professor from Temple.
+Hi- Hi, Art. It's been a while since I last talked to you. I was the one that sent in a tape to you of Willie Nelson and another interview of Dr. David Viscott, or the late Dr. David Viscott talking with the professor from Temple.
 
 [00:42:31] Art Bell:  
 Yes, sir.

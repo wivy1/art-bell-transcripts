@@ -1076,7 +1076,13 @@ It is true. There are you have a lot of enemies, don't you?
 I make more every day. There's a lot of folks that want to shoot the messenger, and there's these are not glad tidings that I usually bring. But what again? What I want people to remember are things like chlorella and something else that I'll talk about. That when the going gets rough and one turns around and there is no food on grocery shelves or anything in the garden, there's other things that can keep you alive.
 
 [01:52:21] Art Bell:  
-Okay, well, we've talked about food. Now there are other areas of preparation. I suppose based on what you see, I can imagine economic disruption, social disruption, all kinds of disruption requiring other areas of preparation. Assuming you've got food, and you prepared, what else should you prepare for?
+Okay, well, we've-
+
+[01:52:21] Edward A. Dames:  
+May not be palatable.
+
+[01:52:22] Art Bell:  
+We've talked about food. Now there are other areas of preparation. I suppose based on what you see, I can imagine economic disruption, social disruption, all kinds of disruption requiring other areas of preparation. Assuming you've got food, and you prepared, what else should you prepare for?
 
 [01:52:43] Edward A. Dames:  
 Well, we are looking at a global economic collapse next year, mid-year next year at the latest. We're looking at the loss of a U.S. leader through a natural, an act of God, if you will. In fact, I'm going to send you a sealed envelope with the name of that leader in there. You can have it notarized if you wish.
@@ -1109,7 +1115,7 @@ Right. I don't think you're going to have that power, Art. I mean, you'll have A
 So there will be
 
 [01:56:46] Edward A. Dames:  
-A whole lot of prayer.
+And probably a whole lot of prayer.
 
 [01:56:47] Art Bell:  
 There will be those who will organize for protection of the common.
@@ -2189,7 +2195,19 @@ Oh yes.
 And I was wondering, you know, because I haven't ordered it yet. I do intend to, but I was wondering, did you have any experiences or like any opinion about it, like other than you do believe, you know, you put a lot of validity in it? I mean, what kind of experiences have you had so far?
 
 [02:58:25] Art Bell:  
-Have I remote viewed? Is that your question? No, I have not yet. I found the module to be incredibly informative, incredibly well produced. The real meat of remote viewing will occur in the second module. The meat of how to do it is, would that be a fair statement, Ed?
+Have I remote viewed? Is that your question?
+
+[02:58:26] Caller 21 (Catherine):  
+Yeah.
+
+[02:58:27] Art Bell:  
+No, I have not yet.
+
+[02:58:29] Caller 21 (Catherine):  
+Um, is that-
+
+[02:58:29] Art Bell:  
+I found the module to be incredibly informative, incredibly well produced. The real meat of remote viewing will occur in the second module. The meat of how to do it is, would that be a fair statement, Ed?
 
 [02:58:45] Edward A. Dames:  
 The first one exposes you to the techniques, let you know what it is, and that you can do it, and that it's real. But the second one is there are all the problem solving tools. That's a four tape set.
@@ -2360,7 +2378,13 @@ Well, I
 It's coming your way, Art.
 
 [03:09:19] Art Bell:  
-All right, I'll look for it, Ed. Okay. Thanks. Good night.
+All right, I'll look for it, Ed.
+
+[03:09:20] Edward A. Dames:  
+Okay.
+
+[03:09:20] Art Bell:  
+Thanks. Good night.
 
 [03:09:22] Edward A. Dames:  
 Good night.

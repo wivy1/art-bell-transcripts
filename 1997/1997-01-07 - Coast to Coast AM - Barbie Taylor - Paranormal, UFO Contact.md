@@ -227,7 +227,7 @@ Interested my whole life in that field, and I had been working professionally si
 All right. So how do you do it? How do you begin going to find the world's best medium?
 
 [00:24:18] Barbie Taylor:  
-Well, it led me into a five-month project where ultimately I was networking all over the world. And by the end of the project, I had lists of hundreds of mediums. One of the things that I found was that not London particularly, but the United Kingdom was the hotbed of medium activity. And when I'm talking about mediums here, I'm talking about the old-fashioned idea of a person who serves as a go-between with someone who has lost a loved one. That's essentially what my project was about, and it was fascinating. And it was through that work that ultimately I connected with Dr. Raymond Moody, and I just felt absolutely convinced by the end of my project. And part of what I did during this time-it wasn't just finding where they were located and getting lists and addresses and all that. Part of what my assignment was was to go and have appointments with some of these people and then make an evaluation as to their level of authenticity. So I had the experience of having private sessions with some pretty extraordinary people, and I am absolutely convinced from my work that it's a very thin veil between here and the other side, and then like I said, it ultimately led me to work with Dr. Raymond Moody, and in fact that came about from listening to your interview with Dr. Moody on the Area 2000 show.
+Well, it led me into a five-month project where ultimately I was networking all over the world. And by the end of the project, I had lists of hundreds of mediums. One of the things that I found was that not London particularly, but the United Kingdom was the hotbed of medium activity. And when I'm talking about mediums here, I'm talking about the old-fashioned idea of a person who serves as a go-between with someone who has lost a loved one. That's essentially what my project was about, and it was fascinating. And it was through that work that ultimately I connected with Dr. Raymond Moody, and I just felt absolutely convinced by the end of my project. And part of what I did during this time-it wasn't just finding where they were located and getting lists and addresses and all that. Part of what my assignment was was to go and have appointments with some of these people and then make an evaluation as to their level of accuracy. So I had the experience of having private sessions with some pretty extraordinary people, and I am absolutely convinced from my work that it's a very thin veil between here and the other side, and then like I said, it ultimately led me to work with Dr. Raymond Moody, and in fact that came about from listening to your interview with Dr. Moody on the Area 2000 show.
 
 [00:25:47] Art Bell:  
 I interviewed him right before his book *Reunions* came out.
@@ -2039,7 +2039,7 @@ Any subject you say.
 Any subject.
 
 [02:26:40] Caller 24:  
-I'm one of the white women in the world who think that O.J. could not have done the murders and left those bodies for his children to find.
+I'm one of the white women in the world who think that O.J. could not have done the murders and leave those bodies for his children to find.
 
 [02:26:48] Art Bell:  
 You mean would not have?

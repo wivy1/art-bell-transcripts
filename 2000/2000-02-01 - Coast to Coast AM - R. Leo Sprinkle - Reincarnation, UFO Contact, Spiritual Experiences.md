@@ -50,7 +50,13 @@ Good way to ruin an academic career.
 Went through a period of kind of a mild depression because of the change that I knew was happening in my views about science and reality. And then in 1956, my wife and I had a sighting, and so after that, I thought, okay, I'm slow, but I'm able to recognize that after two sightings, something is going on that can't be explained through the conventional views. And so that's when I began to read, and then when I finished...
 
 [00:06:46] Art Bell:  
-Do you remember much of that first? Well, I know you do. Of the one you and your wife had, what did you see?
+Do you remember much of that first? Well, I know you do. Of this-
+
+[00:06:49] R. Leo Sprinkle:  
+Yes.
+
+[00:06:49] Art Bell:  
+Of the one you and your wife had, what did you see?
 
 [00:06:51] R. Leo Sprinkle:  
 In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the Flatirons, not above, and so it wouldn't be a planet or a star. No. And yet it wasn't a helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
@@ -287,10 +293,22 @@ Until it was voted out. I hear
 Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
 
 [00:36:42] Art Bell:  
-Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that. Right.
+Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that sort of thing.
 
 [00:36:55] R. Leo Sprinkle:  
-If we can come back again and again to deal with our errors and to learn more, well, then we are much more confident. We are much power, more powerful as a soul. Whereas if we are taught that we have to listen to Big Daddy or Big Brother in order to get information, well, then we have a different attitude about ourselves. And so now it seems as if the urge for freedom around the world, politically, that France and the U.S. and others have helped to establish. I think now there's an intellectual freedom that's growing around the planet too.
+Right. If we can come back again and again
+
+[00:36:57] Art Bell:  
+Yes. Yes. Yes.
+
+[00:36:58] R. Leo Sprinkle:  
+to deal with our
+
+[00:36:59] Art Bell:  
+Yes.
+
+[00:36:59] R. Leo Sprinkle:  
+errors and to learn more, well, then we are much more confident. We are much power, more powerful as a soul. Whereas if we are taught that we have to listen to Big Daddy or Big Brother in order to get information, well, then we have a different attitude about ourselves. And so now it seems as if the urge for freedom around the world, politically, that France and the U.S. and others have helped to establish. I think now there's an intellectual freedom that's growing around the planet too.
 
 [00:37:33] Art Bell:  
 Do you think that there could be in the Western world social acceptance of multiple lives?
@@ -455,10 +473,10 @@ And wasn't it marvelous that the scientist came back only with her experience, a
 That's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
 
 [00:51:18] R. Leo Sprinkle:  
-That's incredible. Absolutely. And this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
+That's incredible. Absolutely. And this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful.
 
-[00:52:05] Art Bell:  
-I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of 12 to 15 hours on the air with him.
+[00:52:03] Art Bell:  
+Mm-hmm. I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of 12 to 15 hours on the air with him.
 
 [00:52:18] R. Leo Sprinkle:  
 Interesting.
@@ -2163,10 +2181,16 @@ Sarcophagus, yes.
 Now, was there like any type of like sound vibrating from the whole area that you were in at that time?
 
 [02:35:02] Art Bell:  
-The sound that I made resonated resonated came from you. In a way that I had never heard before. Does that help you? In other words, I made some sounds in the sarcophagus, and they came back to me in an echoey way, resonating in a way that I've never heard before. Kind of
+The sound that I made resonated resonated came from you. In a way that I had never heard before. Does that help you? In other words, I made some sounds in the sarcophagus, and they came back to me in an echoey way,
+
+[02:35:19] Caller 21 (Stan):  
+Oh.
+
+[02:35:19] Art Bell:  
+resonating in a way that I've never heard before.
 
 [02:35:21] Caller 21 (Stan):  
-Like a backfeed from it, or
+Kind of like a backfeed from it, or
 
 [02:35:23] Art Bell:  
 Something like that.

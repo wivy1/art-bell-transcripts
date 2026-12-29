@@ -1522,8 +1522,17 @@ Absolutely.
 [01:28:56] James Van Praagh:  
 I walked into a room once, and there I felt, I heard in my head all this screaming sound like, and I looked around, and the plants were dying. They needed water.
 
+[01:29:05] Art Bell:  
+Oh my.
+
 [01:29:05] Caller 4 (Paul):  
-Oh my. Okay. Okay. That's what happens. Yeah, that makes plenty of sense. Also, I want to just tell you about a certain few things that happened to me that I really haven't been able to talk to many people about because they obviously don't understand them. But you're talking about being more openly, psychically or spiritually, and having entities all of a sudden like coming over and wanting to play, to steal energy or whatever that may be for the lower forms. Yeah. Yes.
+Okay. Okay.
+
+[01:29:06] James Van Praagh:  
+That's what happens.
+
+[01:29:08] Caller 4 (Paul):  
+Yeah, that makes plenty of sense. Also, I want to just tell you about a certain few things that happened to me that I really haven't been able to talk to many people about because they obviously don't understand them. But you're talking about being more openly, psychically or spiritually, and having entities all of a sudden like coming over and wanting to play, to steal energy or whatever that may be for the lower forms. Yeah. Yes.
 
 [01:29:39] James Van Praagh:  
 Definitely. Mischievous, of course. Unevolved.

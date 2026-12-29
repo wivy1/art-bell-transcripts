@@ -2959,7 +2959,13 @@ Right. Well, I think you don't happen to have Johnnie Cochran's number, do you?
 Let's take some more calls. This is not so easy. First-time caller line, you're on the air with Robert W. Morgan.
 
 [02:59:01] Caller 15:  
-Yeah. Hello. Hello. Yes. How you doing, Art?
+Yeah. Hello.
+
+[02:59:03] Art Bell:  
+Hello.
+
+[02:59:03] Caller 15:  
+Yes. How you doing, Art? Robert?
 
 [02:59:03] Art Bell:  
 Okay, sir. Where are you?
@@ -3328,7 +3334,7 @@ Yes, this is Art calling from Arkansas.
 Hi, Art.
 
 [03:21:33] Caller 19 (Art):  
-Hey, Art. Let me get serious for a moment. We have been talking about Echelon on the programs. They have satellites up there.
+Say, Art. Let me get serious for a moment. We have been talking about Echelon on the programs. They have satellites up there.
 
 [03:21:40] Art Bell:  
 Oh, sure.

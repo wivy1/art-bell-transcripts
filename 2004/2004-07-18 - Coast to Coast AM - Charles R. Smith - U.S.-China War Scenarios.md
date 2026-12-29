@@ -53,7 +53,13 @@ Yes. Well, I would agree. It is Darwinistic, and I'm Darwinistic. I mean, that's
 Good afternoon. Good evening.
 
 [00:14:03] Art Bell:  
-You are? Yes, that would be me.
+Uh, well-
+
+[00:14:03] Caller 2:  
+Are you Art?
+
+[00:14:04] Art Bell:  
+Yes, that would be me.
 
 [00:14:05] Caller 2:  
 Yes. Hi. How are you this evening?
@@ -386,7 +392,13 @@ But just on the- yeah, the gentleman that was just talking about telekinesis.
 Yes.
 
 [00:32:59] Caller 7:  
-I am three-quarters Scot, and it runs in our family. What does? Tell our nieces. No, we're psychic, but we're not psychic enough that we can actually do anything with it. It's like if I sit in front of a TV and watch the lotto numbers being picked.
+I am three-quarters Scot, and it runs in our family.
+
+[00:33:02] Art Bell:  
+What does? Telekinesis?
+
+[00:33:05] Caller 7:  
+No, we're psychic, but we're not psychic enough that we can actually do anything with it. It's like if I sit in front of a TV and watch the lotto numbers being picked.
 
 [00:33:14] Art Bell:  
 Yes.

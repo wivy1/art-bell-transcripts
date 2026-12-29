@@ -308,7 +308,7 @@ That's correct. This is what I think is going to happen. I think interest rates 
 My God! I mean, this is Armageddon, virtually you're describing. Now let me-
 
 [00:30:12] Gary North:  
-Let's put it this way: small A,
+Let's put it this way: small A. Small A Armageddon.
 
 [00:30:15] Art Bell:  
 Small A Armageddon. All right. Is there a chance, Gary? That in other words, can you? Is there any way you can forecast how long this total trigger effect is going to last? Will we recover from it? And if so, in what form? What do you envision post-Y2K?
@@ -1010,13 +1010,7 @@ Are you speaking to me?
 Oh yes.
 
 [01:29:32] Gary North:  
-Or oh, you lost her? Yes, indeed. I think oh, she. We're both. We're all here.
-
-[01:29:39] Art Bell:  
-Good.
-
-[01:29:39] Gary North:  
-I think the right of self-defense is certainly legitimate, and I think, however, and this is important. Art, this is really important.
+Or- oh, you lost her? Yes, indeed. I think- oh, she- we're both- we're all here. Good. I think the right of self-defense is certainly legitimate, and I think, however, and this is important. Art, this is really important.
 
 [01:29:47] Art Bell:  
 Sure.
@@ -1712,7 +1706,7 @@ Yeah, I know. I know. It's not good enough just to have all of it written. It's 
 Yeah, I mean obviously the Washington Post, for example, is going to want an interview. Yeah, you know.
 
 [02:18:58] Gary North:  
-By the way, the interesting thing is this, Art. The Post has been really quite good for a major conventional media source. They have reported some of the scariest stuff around. They've been pretty good about this, and even the New York Times now has begun to focus on this much more. But the British press, especially the London Times, they have a Sunday report every Sunday. You can get online. I don't have to register, but for some reason, the British press has been much better about reporting this stuff.
+By the way, the interesting thing is this, Art. The Post has been really quite good for a major conventional media source. They have reported some of the scariest stuff around. They've been pretty good about this, and even the New York Times now has begun to focus on this much more. But the British press, especially the London Times, they have a Sunday report every Sunday. You can get online. I don't have to register, but for some reason, the British press has been much better about reporting this stuff than the American press.
 
 [02:19:35] Art Bell:  
 What about the Economist? The Economist is everywhere in Europe.
@@ -1850,7 +1844,7 @@ Yeah, the amassing of blame is going to be a full-time industry if you don't hav
 Yes,
 
 [02:27:05] Gary North:  
-And they were very efficient these machines for a while. But the knowledge now has been lost, and it's in retirement. And the systems that made that knowledge valuable, paper-based management systems, have all been scrapped. And now we're left with systems that we really don't understand that have been programmed badly. And it's the collapse of information that is the central fact, Art. That's the central fact. It is the loss of knowledge that is incarnated in the electronic machines. And the guy's right. You can't get it back overnight, and it is a problem. These people have been fired. The knowledge that they had was dismissed, and now how do you get it back and integrated? That is the central problem facing us.
+And they were very efficient these machines for a while. But the knowledge now has been lost, and it's in retirement. And the systems that made that knowledge valuable, paper-based management systems, have all been scrapped. And now we're left with systems that we really don't understand that have been programmed badly. And it's the collapse of information that is the central fact, Art. That's the central fact. It is the loss of knowledge that is incarnated in the electronic machines. And the guy's right. You can't get it back overnight, and it is a problem. These people have been fired. The knowledge that they had was dismissed, and now how do you get it back and integrated? That is the central problem facing us. That's the issue.
 
 [02:27:59] Art Bell:  
 If you try to look ahead, you obviously see what's coming. Is there going to be a day when the economy will rise again, like the phoenix from the ashes? And if so, how do you prepare for that? Do you get everything on paper? If you have money in the bank, if you have money invested in CDs or IRAs or whatever it is you've got it in, do you make sure that you've got a good paper trail so that when everything does come back someday, you'll be able-

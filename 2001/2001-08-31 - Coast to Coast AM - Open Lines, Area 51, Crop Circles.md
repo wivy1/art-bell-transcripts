@@ -2524,7 +2524,13 @@ That was the biggest thing that we were told to watch out for. We were at night 
 Did you ever see any aircraft fly there that did not fly in a conventional manner?
 
 [01:59:49] Caller 35:  
-Yes, I have, and it was not a very pleasant thing because I had a headache for a week when I flew one. Very, very low hum.
+Yes, I have, and it was not a very pleasant thing because I had a headache for a week when they flew one.
+
+[01:59:58] Art Bell:  
+Were you re-
+
+[01:59:58] Caller 35:  
+Very, very low, low hum.
 
 [02:00:01] Art Bell:  
 Were you required to sign any sort of security oath?

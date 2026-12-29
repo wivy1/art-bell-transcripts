@@ -886,10 +886,16 @@ Well, I tell you, a little maybe some of the hype actually is spreading because 
 And you're a government worker.
 
 [01:11:16] Caller 7:  
-Yes, indeed. All right, well, that's just my personal opinion. Doesn't reflect any facts that I have based on the government. I was out. Well, it's
+Yes, indeed.
+
+[01:11:18] Art Bell:  
+All right, well, listen-
+
+[01:11:18] Caller 7:  
+That's just my personal opinion. Doesn't reflect any facts that I have based on the government. I was out, uh, nine nine ninety-nine.
 
 [01:11:24] Art Bell:  
-A hell of a lot. Yeah, but it's a hell of a lot more honest, in my opinion, than what our president said earlier.
+Well, it's a hell of a lot- Yeah, but it's a hell of a lot more honest, in my opinion, than what our president said earlier.
 
 [01:11:31] Caller 7:  
 Well, maybe he's probably getting the same information that's going across the internet than what's going across your desk, and I know that you, as an individual, are very privy to information because I've heard you.
@@ -2758,19 +2764,25 @@ And I instantly she she was looking at me once she appeared. They were wearing s
 Yes.
 
 [03:00:31] Caller 14:  
-You know. chemical clothing. You know, whatever we wear, nylon. But it was really, really pretty, shiny, blackish-purple color with silver stripes on the parts of the limbs. And no real no real gadgetry. They were basically nude except for this like nylon webbing clothing over them. And they were both very attractive. I would say they were the most attractive humans I'd ever seen. They looked like supermodels, but they were very big. I've
+You know. chemical clothing. You know, whatever we wear, nylon. But it was really, really pretty, shiny, blackish-purple color with silver stripes on the parts of the limbs. And no real no real gadgetry. They were basically nude except for this like nylon webbing clothing over them. And they were both very attractive. I would say they were the most attractive humans I'd ever seen.
+
+[03:00:59] Art Bell:  
+And you-
+
+[03:00:59] Caller 14:  
+They looked like supermodels, but they were very big.
 
 [03:01:01] Art Bell:  
-Got you right. Probably from the German base. Supers. I
+Yeah, I've got you. Right. Probably from the German base. Super-
 
 [03:01:04] Caller 14:  
-Don't know.
+I don't know.
 
 [03:01:05] Art Bell:  
-Anyway, they were
+Anyway-
 
 [03:01:05] Caller 14:  
-Very exotic.
+They were very exotic.
 
 [03:01:06] Art Bell:  
 I've got you. All right. So you took something from the female. You said.
@@ -3307,10 +3319,16 @@ What?
 I heard that that it meant nothing. They actually said, it meant nothing, and that it was supposed to be interpretive.
 
 [03:32:08] Caller 18:  
-As nothing? No, no, no, no. Oh, you
+As nothing?
+
+[03:32:09] Art Bell:  
+No, no, no, no, no.
+
+[03:32:10] Caller 18:  
+Oh, oh, you were supposed to interpret it then.
 
 [03:32:11] Art Bell:  
-Were supposed to. In other words, the ear of the listener. You know, whatever you were to listen to it and assign your own meaning to it, kind of like an impressionistic painting.
+In other words, the ear of the listener. You know, whatever you were to listen to it and assign your own meaning to it, kind of like an impressionistic painting.
 
 [03:32:22] Caller 18:  
 I see. Well, that makes sense. The sound of silence.

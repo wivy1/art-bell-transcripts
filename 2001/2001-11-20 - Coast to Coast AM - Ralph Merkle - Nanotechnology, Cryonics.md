@@ -460,10 +460,10 @@ Okay, well, his name has to be God. I mean, if my last caller were on the line, 
 His name is God.
 
 [00:28:58] Art Bell:  
-I appreciate the call. Thank you. Yes, it has to be God. No other name will do. Is that true in today's modern world that there's a difference between a spiritual person and a religious person? I think there is. A lot of people seem to sort of cherry pick what they want to believe, reject a lot of traditional values and faiths, and nevertheless claim they are spiritual in their own way. And I guess that's right. Wildcard line, you're on the air.
+I appreciate the call. Thank you. Yes, it has to be God. No other name will do. Is that true in today's modern world that there's a difference between a spiritual person and a religious person? I think there is. A lot of people seem to sort of cherry pick what they want to believe, reject a lot of traditional values and faiths, and nevertheless claim they are spiritual in their own way. And I guess that's right. Wildcard line, you're on the air. Hi.
 
-[00:29:32] Caller 5:  
-Hi. Hi, Art. Is that fight between you and J.C. on pay per view? By the way.
+[00:29:33] Caller 5:  
+Hi, Art. Is that fight between you and J.C. on pay per view, by the way?
 
 [00:29:36] Art Bell:  
 If not, it probably ought to be.
@@ -2008,16 +2008,22 @@ All right. Well, of course, that's available on the web. But if you have the inf
 Well, Alcor is in Scottsdale, Arizona, and you can go on the web. They have a website: `www.alcor.org`, and you can get the information there off of the web, and you can also get information in Scottsdale.
 
 [02:15:50] Art Bell:  
-All right, east of the Rockies, you're on the air with Dr. Ralph Merkle.
+All right, east of the Rockies, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:15:55] Caller 13:  
-Hi. Hello, it's me.
+Hello, it's me.
 
 [02:15:55] Art Bell:  
 It's you.
 
 [02:15:56] Caller 13:  
-Great, Art. I can tell by your voice, you sound fabulous. Thank you. Sound really good.
+Great, Art. I can tell by your voice, you sound fabulous.
+
+[02:15:59] Art Bell:  
+Thank you.
+
+[02:16:00] Caller 13:  
+Sound really good.
 
 [02:16:00] Art Bell:  
 Thank you.
