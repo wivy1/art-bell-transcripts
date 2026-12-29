@@ -1246,8 +1246,11 @@ Minneapolis. All right.
 [01:45:51] Caller 8:  
 Art, I really love your show. I have a lot of converts. We listen to you religiously.
 
-[01:45:58] Caller 8:  
-Thank you, Elizabeth. I believe you are well intentioned. However, I believe you are rewriting the gospel, the Christian gospel, using bits and pieces to suit your own beliefs. And I know this will sound very strong. I think you are being misled by deceiving spirits, which the Bible warns against time and time again.
+[01:45:58] Art Bell:  
+Thank you.
+
+[01:45:59] Caller 8:  
+Elizabeth. I believe you are well intentioned. However, I believe you are rewriting the gospel, the Christian gospel, using bits and pieces to suit your own beliefs. And I know this will sound very strong. I think you are being misled by deceiving spirits, which the Bible warns against time and time again.
 
 [01:46:24] Art Bell:  
 All right. Go ahead and answer that, Elizabeth. Well,
@@ -1838,9 +1841,9 @@ Right.
 And and they paint her the same way every time.
 
 [02:21:27] Caller 20 (William):  
-Well, I'll tell you, I have a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can see through it.
+Well, I'll tell you, I have a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can, you can see through it.
 
-[02:21:47] Caller 20 (William):  
+[02:21:47] Art Bell:  
 Yeah.
 
 [02:21:48] Caller 20 (William):  
@@ -1886,7 +1889,7 @@ Yeah, and I think that you'll really like it. And I am sure. Oh, this is another
 Well look I've even wondered about myself sir I appreciate your call. I've had deep thoughtfulness about my own part in it. In other words, am I documenting it, or am I at the head of the parade? Well, I think that I'm documenting it. Am I ducking this one? No, I don't think so. I've thought it out carefully myself, and I believe that I am documenting it. And I believe that exposing its ongoing occurrence is an important thing to do. Hence the book, East of the Rockies. You're on the air. Hi.
 
 [02:25:27] Caller 21 (JJ):  
-Hi, Radio.
+Hi, let me get the radio.
 
 [02:25:28] Art Bell:  
 Yes, turn that sucker off.
@@ -1901,16 +1904,16 @@ All right. Where are you?
 This is JJ in Austin.
 
 [02:25:36] Art Bell:  
-All right. Hi, JJ. I lost you earlier.
+All right. Hi, JJ.
 
-[02:25:38] Caller 21 (JJ):  
+[02:25:37] Caller 21 (JJ):  
+Hi, I lost you earlier.
+
+[02:25:38] Art Bell:  
 You sure did.
 
-[02:25:40] Art Bell:  
-Yeah,
-
 [02:25:42] Caller 21 (JJ):  
-I was. I was going to ask a couple of questions. I didn't realize you were cut so short on time. I'm going to at least ask one of these questions to you to just get your take on it.
+Yeah, I was. I was going to ask a couple of questions. I didn't realize you were cut so short on time. I'm going to at least ask one of these questions to you to just get your take on it.
 
 [02:25:51] Art Bell:  
 Sure, go ahead.
@@ -2006,7 +2009,13 @@ How are you this morning?
 Very well.
 
 [02:35:04] Caller 23 (Rick):  
-All right. I'll mind a question about Rodney Barker. That was quite. That was probably one of your most intriguing shows I've heard. Glad liked it. My question is, did you do any more? How should I say, investigating or looking into basically his claims or what is really going on?
+All right. I'll mind a question about Rodney Barker. That was quite. That was probably one of your most intriguing shows I've heard.
+
+[02:35:13] Art Bell:  
+Glad you liked it.
+
+[02:35:15] Caller 23 (Rick):  
+My question is, did you do any more? How should I say, investigating or looking into basically his claims or what is really going on?
 
 [02:35:29] Art Bell:  
 I would say, I would say that about 90% of the people who responded, who had looked into this, verified that what he said is exactly true.

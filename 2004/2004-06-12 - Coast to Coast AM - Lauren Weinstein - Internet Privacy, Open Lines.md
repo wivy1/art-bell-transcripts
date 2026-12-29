@@ -537,10 +537,16 @@ Spam and cockroaches. Yes, you're probably right. If somehow, after a nuclear co
 Yeah, that's right.
 
 [00:49:29] Lauren Weinstein:  
-That's what's going to happen. You know, we're laughing about it, and it's the only, in a way, it's the only way to deal with it. But the really sad thing is that those kinds of messages and these kinds of problems are literally bringing the internet down. I mean, that the percentage of traffic now on the net, and this costs us all because we all have to pay for the infrastructure for all of this, is just astounding. And unless it's dealt with through major changes fairly soon, there's just not going to be anything left.
+That's what's going to happen. You know, we're laughing about it, and it's the only, in a way, it's the only way to deal with it. But the really sad thing is that those kinds of messages and these kinds of problems are literally bringing the internet down. I mean, that the percentage of traffic now on the net, and this costs us all because we all have to pay for the infrastructure for all of this, is just astounding. And unless it's dealt with through major changes fairly soon, there's just not going to be anything left. So...
 
-[00:49:59] Art Bell:  
-So, oh, that sounds rather apocalyptic. Yeah. Well, what do you mean?
+[00:50:00] Art Bell:  
+Oh, that sounds rather apocalyptic.
+
+[00:50:03] Lauren Weinstein:  
+Yeah, well...
+
+[00:50:04] Art Bell:  
+What do you mean? I mean...
 
 [00:50:04] Lauren Weinstein:  
 It's true. I mean, what's happened now is that more than half the email on the net is spam, and it's rising rapidly. Much of that is coming from zombie computers, which have been taken over by spammers, people have PCs sitting at home on cable modems or on DSL lines. They don't even realize that they've got viruses in these things that are sending out spam. They're part of the problem now.
@@ -1778,10 +1784,10 @@ Okay, and on a cell phone, right?
 Yes, sir, I am.
 
 [02:25:01] Art Bell:  
-Let's see. That'd be 26.4 miles south of Cincinnati if our readings are right. Here, go ahead. Just kidding.
+Let's see. That'd be 26.4 miles south of Cincinnati if our readings are right here. Go ahead. Just kidding.
 
-[02:25:09] Caller 10 (Michael):  
-I have a quick comment in the question. You were talking about black boxes earlier. I'm a third generation truck driver, and I can remember back in the mid to late '80s, companies could purchase these black boxes to put them in trucks, monitor how their drivers drove their trucks, and I can remember my father and my grandfather just throwing an absolute fit over it, and nowadays with all companies having satellite communications, I can look at my little keyboard over here and see how I'm driving my own truck. It's become the norm, so it's, you know, it's just one of those deals. But my question is, I'm kind of out of the loop when it comes to computers and internet doing the jobs that I do. But I keep hearing about this spyware.
+[02:25:10] Caller 10 (Michael):  
+I have a quick comment and a question. You were talking about black boxes earlier. I'm a third generation truck driver, and I can remember back in the mid to late '80s, companies could purchase these black boxes to put them in trucks, monitor how their drivers drove their trucks, and I can remember my father and my grandfather just throwing an absolute fit over it, and nowadays with all companies having satellite communications, I can look at my little keyboard over here and see how I'm driving my own truck. It's become the norm, so it's, you know, it's just one of those deals. But my question is, I'm kind of out of the loop when it comes to computers and internet doing the jobs that I do. But I keep hearing about this spyware.
 
 [02:25:52] Art Bell:  
 Oh yeah.

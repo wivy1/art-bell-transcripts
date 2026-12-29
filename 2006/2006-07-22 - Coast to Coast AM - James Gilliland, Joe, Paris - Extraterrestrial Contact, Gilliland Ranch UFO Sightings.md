@@ -212,7 +212,7 @@ I beg your pardon.
 You're against mass consciousness. I thought you were against it.
 
 [00:35:37] Art Bell:  
-Let me clarify that a little bit, okay? I'm not against the concept of mass consciousness. In fact, I sort of started the trend on the radio. I don't think anybody had ever done it previously. Of beginning some experiments that I thought went a little far on my part, with regard to mass consciousness, we did what 9 or 10 of them? I think nine. And every single last one of them was successful. Whether it was bringing rain to areas that had not previously had rain, changing the weather in some way, or affecting somebody's health in a positive manner. Now, all I said was, and I reiterate now that I'm a little bit afraid of the power. I don't understand the power. If I can get millions of you to concentrate on something, some single large event, and have it occur, certainly that is undeniably a gigantic power. Having done it nine times in a row successfully, one could begin to believe that it's real, and I did, and I do. Now, I'm not going to toy with it, and I mean toy with it, as in diverting, for example, a typhoon or a hurricane or something of that magnitude. However, if we're looking, as Newt Gingrich would suggest, at the beginning of the end of everything, the beginning stages of World War III, something of that magnitude occurred. I think I once told you on the air that I would be here to talk, talk in the last moments. You know, if some giant rock was headed toward Earth or something else that was going to be life-ending, I'd be here to talk us through it. And I guess I'm going to be. It certainly looks as though I might be, or perhaps not. I hope hope the answer really is not. But would I use it? Would I use it? Yes, I would, of course, at the last moment, or nearing the last moment, to prevent the inevitable, you bet I would use it. If I hope that in some way answers your question. Annette, another wild card line. You're on the air. Hi.
+Let me clarify that a little bit, okay? I'm not against the concept of mass consciousness. In fact, I sort of started the trend on the radio. I don't think anybody had ever done it previously. Of beginning some experiments that I thought went a little far on my part, with regard to mass consciousness, we did what 9 or 10 of them? I think nine. And every single last one of them was successful. Whether it was bringing rain to areas that had not previously had rain, changing the weather in some way, or affecting somebody's health in a positive manner. Now, all I said was, and I reiterate now that I'm a little bit afraid of the power. I don't understand the power. If I can get millions of you to concentrate on something, some single large event, and have it occur, certainly that is undeniably a gigantic power. Having done it nine times in a row successfully, one could begin to believe that it's real, and I did, and I do. Now, I'm not going to toy with it, and I mean toy with it, as in diverting, for example, a typhoon or a hurricane or something of that magnitude. However, if we're looking, as Newt Gingrich would suggest, at the beginning of the end of everything, the beginning stages of World War III, something of that magnitude occurred. I think I once told you on the air that I would be here to talk, talk in the last moments. You know, if some giant rock was headed toward Earth or something else that was going to be life-ending, I'd be here to talk us through it. And I guess I'm going to be. It certainly looks as though I might be, or perhaps not. I hope hope the answer really is not. But would I use it? Would I use it? Yes, I would, of course, at the last moment, or nearing the last moment, to prevent the inevitable, you bet I would use it. If- I hope that in some way answers your question. On yet another wild card line, You're on the air. Hi.
 
 [00:37:42] Caller 6 (Jim):  
 Hello, Art.
@@ -227,7 +227,13 @@ Jim in Hollywood, California.
 Art in Manila, the Philippines. Glad to meet you.
 
 [00:37:51] Caller 6 (Jim):  
-I remember an occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future. Right. As do other guests, and whether it's interesting conversations with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're afraid that they might not actually live to see that it be used.
+I remember an occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future.
+
+[00:38:05] Art Bell:  
+Right.
+
+[00:38:05] Caller 6 (Jim):  
+As do other guests, and whether it's interesting conversations with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're afraid that they might not actually live to see that it be used.
 
 [00:38:25] Art Bell:  
 Right.
@@ -610,13 +616,19 @@ I'm sure I can. They're exquisitely beautiful. Very.
 You sound. Wait. Wait a minute. You sound like you might be on a- Are you on some kind of speakerphone now?
 
 [01:24:05] James Gilliland:  
-No, I'm just a little bit away from it because I have a lot of people.
+No, I'm just a little bit away from it because I have-
 
 [01:24:07] Art Bell:  
-Okay. Yeah. Stay close to the phone.
+Okay. Yeah. Stay close to the phone for me.
 
 [01:24:09] James Gilliland:  
-Everybody came running in to talk to you. The people doing the-
+Everybody came running in to talk to you. The-
+
+[01:24:11] Art Bell:  
+Okay.
+
+[01:24:12] James Gilliland:  
+People doing the skywatch.
 
 [01:24:13] Art Bell:  
 All right. We'll get them on in a second, but I would like to get that myself. What did she look like?
@@ -938,6 +950,9 @@ Have you had any luck at all getting Peter Davenport there?
 
 [01:51:27] James Gilliland:  
 No, never have, and we pretty much gave up on that one.
+
+[01:51:32] Art Bell:  
+Mm-hmm.
 
 [01:51:33] James Gilliland:  
 You know, we've opened the door for him quite a few times to come up and see for himself, and you know offered the evidence to him, but you know there are a lot of armchair investigators that won't come up and check out what's going on here, or look at the evidence. But they seem to all have an opinion on what's going on here. And you know, Einstein made it pretty clear. You know, he said condemnation without investigation is the height of ignorance. And you know, people need to come up and do their own investigation.
@@ -1428,7 +1443,19 @@ Fine.
 Yeah. I just wanted to ask, really, like, honestly, is this? You know, this is not BS at all. Because I mean, like, I don't know. I just want to know, really, like, how significant of a change is going to come.
 
 [02:35:16] Art Bell:  
-Okay, I you know I'd be inclined to say it's all BS, caller, except that witness after witness after witness who really you know people who really know what they're talking about have come on the air and validated everything James has said about what's been going on there at the ranch. So that's got me a little bit stumped. If it's BS, then it's BS on the part of an awful lot of people.
+Okay, I, you know-
+
+[02:35:18] Caller 15 (Bill):  
+I know it's pretty vague, but I don't know. I-
+
+[02:35:18] Art Bell:  
+I'd be inclined to say it's all-
+
+[02:35:21] Caller 15 (Bill):  
+I don't know.
+
+[02:35:21] Art Bell:  
+I'd be inclined to say it's all BS, caller, except that witness after witness after witness who really you know people who really know what they're talking about have come on the air and validated everything James has said about what's been going on there at the ranch. So that's got me a little bit stumped. If it's BS, then it's BS on the part of an awful lot of people.
 
 [02:35:43] Caller 15 (Bill):  
 Yeah, and like also really like what how would it really work out like from you speaking with these other people, like afterwards, like when things change for our planet, like how is it going to change? I mean, like, I mean, do we all have to individually find our way to a higher state, or are they going to help us get there?

@@ -482,13 +482,13 @@ This is the situation in when it comes to the abduction phenomenon. Even though 
 Right.
 
 [00:49:58] Budd Hopkins:  
-That part of it is always somehow concealed, and we don't know how that concealment works. We know people are, as it were, switched off; they're rendered in sort of a comatose state, and then they're switched back on after the experience is over.
+That part of it is always somehow concealed, and we don't know how that concealment works. We know people are, as it were, switched off; they're rendered in sort of a comatose state, and then they're switched back on after the experience is over. So-
 
-[00:50:13] Art Bell:  
-So, would accounts for the missing time in a lot of cases.
+[00:50:15] Art Bell:  
+Which accounts for the missing time in a lot of cases.
 
 [00:50:17] Budd Hopkins:  
-Yes. Well, this is something that witnesses who were too close to the action, so to speak, are somehow put made to go to sleep, as it were, and so they don't actually see it happening. We know that happens, but there's some kind of shielding, and of course, the dread word invisibility comes up, etc. But we know that with all of the abduction cases that take place, even in big cities, and I've looked into cases in that occurred in Rome, in London, in New York City, Los Angeles, etc. We know that there should be witnesses. There should be people see the UFO and see the person being taken. All of a sudden, that fact that we don't see it was broken back in November 30th, 1989. And the story here is that a woman I was working with, who had reported abduction experiences, and she had written to me, and she's a Italian-American background housewife with two children, very stable and very nice person. She reported to me in the morning, and this is literally about five or six hours after the event occurred, that she had been abducted the night before. She thought because just before she went to bed, when she was in bed, but before she'd gone to sleep, she felt a paralysis coming up her body. She felt that. Terror-the sense that there's someone in the room. She opened her eyes, and there was a small, you know, gray figure with a big head, big black eye, standing at the foot of the bed.
+Yeah. Mm-hmm. Well, this is something that witnesses who were too close to the action, so to speak, are somehow put made to go to sleep, as it were, and so they don't actually see it happening. We know that happens, but there's some kind of shielding, and of course, the dread word invisibility comes up, etc. But we know that with all of the abduction cases that take place, even in big cities, and I've looked into cases in that occurred in Rome, in London, in New York City, Los Angeles, etc. We know that there should be witnesses. There should be people see the UFO and see the person being taken. All of a sudden, that fact that we don't see it was broken back in November 30th, 1989. And the story here is that a woman I was working with, who had reported abduction experiences, and she had written to me, and she's a Italian-American background housewife with two children, very stable and very nice person. She reported to me in the morning, and this is literally about five or six hours after the event occurred, that she had been abducted the night before. She thought because just before she went to bed, when she was in bed, but before she'd gone to sleep, she felt a paralysis coming up her body. She felt that. Terror-the sense that there's someone in the room. She opened her eyes, and there was a small, you know, gray figure with a big head, big black eye, standing at the foot of the bed.
 
 [00:51:58] Art Bell:  
 Now, again, this is in New York?
@@ -506,7 +506,13 @@ No, it isn't. Joan Rivers always used to say, "It's always the guy in bib overal
 No, that's right.
 
 [00:52:12] Budd Hopkins:  
-Case. That's right. This is right in New York City. Now, she happens to live in a big apartment complex right down on the East River near the Brooklyn Bridge. She had then further recollections, which were vague, after feeling this absolute paralysis all the way through her body. She remembered sitting on a table. She remembered some small hands going up and down her back and rapping on her back. They often do something. It's as if they're kind of checking the vertebra or something. The nervous system. We don't know what it is exactly, but this is often reported. She had some other recollections, but at any rate, that was that. And we did a hypnotic session, and she remembered that she had been floated out her window, the 12-story window of the apartment. She was terrified that she was going to fall. She was lifted up in a blue-white beam of light and taken up into the craft, and these various things happened there. And then she was returned. She remembered feeling as if she was being dropped on the bed from a foot or so above it, and this is really one of the touching aspects of it. This is really somewhat peripheral, but she was immediately terrified for her children, two little boys, because knowing that this had happened to her, what was going to happen to them? She rushed into their bedroom and she couldn't rouse either one of them, and she couldn't. She had no sign that they were actually breathing, and she was absolutely terrified that her family was dead. The same thing had happened, incidentally, to her husband; that she couldn't rouse him either. She went in the bathroom, grabbed a pocket mirror. She held the mirror up to her little boys' face, hoping that she would see signs of breath moisture on the mirror. But she said she was crying so much she couldn't see it herself at first, and then finally, she did see some moisture. And suddenly, both boys woke up simultaneously, as this- as if the state of suspended animation-
+Case.
+
+[00:52:12] Art Bell:  
+That's right.
+
+[00:52:13] Budd Hopkins:  
+This is right in New York City. Now, she happens to live in a big apartment complex right down on the East River near the Brooklyn Bridge. She had then further recollections, which were vague, after feeling this absolute paralysis all the way through her body. She remembered sitting on a table. She remembered some small hands going up and down her back and rapping on her back. They often do something. It's as if they're kind of checking the vertebra or something. The nervous system. We don't know what it is exactly, but this is often reported. She had some other recollections, but at any rate, that was that. And we did a hypnotic session, and she remembered that she had been floated out her window, the 12-story window of the apartment. She was terrified that she was going to fall. She was lifted up in a blue-white beam of light and taken up into the craft, and these various things happened there. And then she was returned. She remembered feeling as if she was being dropped on the bed from a foot or so above it, and this is really one of the touching aspects of it. This is really somewhat peripheral, but she was immediately terrified for her children, two little boys, because knowing that this had happened to her, what was going to happen to them? She rushed into their bedroom and she couldn't rouse either one of them, and she couldn't. She had no sign that they were actually breathing, and she was absolutely terrified that her family was dead. The same thing had happened, incidentally, to her husband; that she couldn't rouse him either. She went in the bathroom, grabbed a pocket mirror. She held the mirror up to her little boys' face, hoping that she would see signs of breath moisture on the mirror. But she said she was crying so much she couldn't see it herself at first, and then finally, she did see some moisture. And suddenly, both boys woke up simultaneously, as this- as if the state of suspended animation-
 
 [00:54:08] Art Bell:  
 Ended.
@@ -716,13 +722,19 @@ What is it about us they're interested in?
 Well, there we have I think a two level thing. First, physically, I think they are extremely interested in our genetic makeup, and they are using our DNA, our genetic human characteristics to blend with their own, as if they need some kind of revivification of their own species or something of this sort, that they are trying to create a hybrid mix. I think that is the most essential thing that we know about, actually, perhaps about the whole UFO phenomenon at this point. That this is what it seems to be centrally about. The next thing, of course, is that they seem to be extremely interested in our human personalities, our range of emotions, which they seem to lack. You know, it's interesting. If fantasy were involved, people would be fantasizing fierce aliens that have ray guns and shoot you full of laser holes and vicious aliens and loving wonderful aliens and everything else, but we don't get those. What we get reports are these sort of detached, emotionless, not malevolent, not cruel, but creatures who seem intensely interested in a kind of quasi scientific investigation of human beings. And I think that, and this is speculation, but it would seem to me that they are very, very interested and envious even of the range of differences that we have amongst ourselves emotionally and intellectually, even racially. That they seem to be wanting to achieve some of that emotional richness or spiritual richness. Put it that way, that human beings have that they seem to lack.
 
 [01:15:04] Art Bell:  
-All right. With the abduction syndrome of humans, may or may not fit the cattle mutilations. I mean, they're absolutely remarkable. That's where Lynn and Moltow's done a lot of work.
+All right. With the abduction syndrome of humans, may or may not fit the cattle mutilations. I mean, they're absolutely remarkable. That's where Linda Moulton Howe's done a lot of work.
 
 [01:15:16] Budd Hopkins:  
-Yes, exactly.
+Yeah, exactly.
 
-[01:15:17] Art Bell:  
-And one might have you mentioned DNA mixing and matching.
+[01:15:16] Art Bell:  
+And one might have- You mentioned DNA
+
+[01:15:20] Budd Hopkins:  
+Mm-hmm.
+
+[01:15:20] Art Bell:  
+mixing and matching.
 
 [01:15:22] Budd Hopkins:  
 Right.
@@ -1250,10 +1262,10 @@ Bradley's not a clown.
 You bet.
 
 [01:57:29] Budd Hopkins:  
-Clown type. Not at all.
+Clown type.
 
-[01:57:31] Art Bell:  
-East of the Rockies. You're on the air with Budd Hopkins. Not a lot of time. Hello.
+[01:57:30] Art Bell:  
+Not at all. East of the Rockies. You're on the air with Budd Hopkins. Not a lot of time. Hello.
 
 [01:57:34] Caller 5 (Dave):  
 Hey, Art. This is Dave from Cape Coral, Florida.
@@ -1343,10 +1355,16 @@ Absolutely.
 Excellent, Budd. It has been a pleasure. You've got a lot of traveling to do, and we'll catch up with you on the other side of that. I'm sure.
 
 [02:01:11] Budd Hopkins:  
-Okay. Thank you very much, Art. I appreciate it. Good night, my friend.
+Okay. Thank you very much, Art. I appreciate it.
+
+[02:01:12] Art Bell:  
+Good night, my friend.
+
+[02:01:12] Budd Hopkins:  
+Keep up the good work.
 
 [02:01:13] Art Bell:  
-The good work. Thank you. Take care.
+Thank you. Take care.
 
 [02:01:15] Budd Hopkins:  
 Okay.

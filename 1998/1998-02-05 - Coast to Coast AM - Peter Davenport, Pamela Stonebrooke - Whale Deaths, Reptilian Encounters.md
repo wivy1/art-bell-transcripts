@@ -2468,7 +2468,13 @@ I've had some bruises. I don't know exactly if they were induced in that manner.
 I all right, ma'am. Anything else?
 
 [02:10:08] Caller 7:  
-Heck, much more. So there's so many questions. Well. Okay. Yeah. Do you think that you know because of your astral projecting history, that it kind of tapped you into a different?
+Heck.
+
+[02:10:11] Pamela Stonebrooke:  
+Much more.
+
+[02:10:11] Caller 7:  
+So there's so many questions. Well. Okay. Yeah. Do you think that you know because of your astral projecting history, that it kind of tapped you into a different?
 
 [02:10:23] Pamela Stonebrooke:  
 I absolutely do. I think that's why I woke up to them, because I had been. I'm a real fearless soul. I will do just about anything.

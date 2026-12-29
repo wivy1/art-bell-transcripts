@@ -712,7 +712,13 @@ Well, no. Like you're saying, did I ever? I'm thinking you're asking me, did I e
 Well, no. I'm not asking that. I'm asking, have you ever had any verification that what you're seeing really is what you're saying? Say you're seeing aliens.
 
 [00:51:03] Caller 12:  
-I yeah. I can't say that.
+I-
+
+[00:51:04] Art Bell:  
+Think that would be an-
+
+[00:51:04] Caller 12:  
+Yeah, I can't say that.
 
 [00:51:05] Art Bell:  
 Yeah. All right. Well, thank you for the call. See, anybody who is prepared to come on the air here and say I see aliens, Art, has got to be prepared to say how they know they see aliens, how they know they're aliens. You would not have developed a talent like this over many, many years after a physical accident. I mean, whiplash does not transfer your vision to anyway. Why waste time? You're on the air.
@@ -2049,7 +2055,7 @@ And we just saw her chest just moving up and down for some reason.
 [01:50:05] Art Bell:  
 But
 
-[01:50:05] Caller 27 (Mike and his sister-in-law):  
+[01:50:05] Caller 27 (Mike):  
 Well, it was open casket funeral.
 
 [01:50:07] Art Bell:  
@@ -2452,7 +2458,13 @@ Yes, so it's been a long time.
 Now you're on my superpower line. You know that, right?
 
 [02:09:48] Caller 33:  
-Yes. Yes. Yes. Yes. Yes. So I, since I remember, I've been able to remember things since I was about a few months old, and including memories of my thoughts. I remember how I was not even able to communicate, but I understood, and I was trying to tell some things to my mom, and I couldn't know how to say them. Anyway,
+Yes.
+
+[02:09:49] Art Bell:  
+Yes.
+
+[02:09:49] Caller 33:  
+Yes. Yes. Yes. So I, since I remember, I've been able to remember things since I was about a few months old, and including memories of my thoughts. I remember how I was not even able to communicate, but I understood, and I was trying to tell some things to my mom, and I couldn't know how to say them. Anyway,
 
 [02:10:15] Art Bell:  
 How was this in any way different than any other baby?
@@ -2500,16 +2512,13 @@ Yes, in kindergarten, and I was in kindergarten, and I ended up breaking several
 Well, you know what? You should give it a try as an adult.
 
 [02:12:06] Caller 33:  
-Yeah, I tried it, but somehow I don't know how I did that. Yeah, I tried it, but I have not been successful since then. Also, I'm able to speak to clouds and make.
+Yeah, I tried it, but somehow I don't know how I did that. Yeah, I tried it, but I have not been successful since then. Also, I'm able to speak to clouds and make them rain.
 
 [02:12:23] Art Bell:  
 Excuse me. You're able to speak to clouds. Clouds.
 
 [02:12:27] Caller 33:  
-Uh huh. Clouds.
-
-[02:12:29] Art Bell:  
-Clouds. Make them rain, or-
+Uh huh. Clouds. Clouds, make them rain, or-
 
 [02:12:31] Art Bell:  
 Now that's quite a talent. Now, how do you? What do you say to a cloud?

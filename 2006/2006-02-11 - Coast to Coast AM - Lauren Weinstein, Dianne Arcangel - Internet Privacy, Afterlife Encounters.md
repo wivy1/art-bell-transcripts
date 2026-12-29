@@ -932,10 +932,10 @@ Oh, what a great question!
 Yeah.
 
 [01:07:23] Dianne Arcangel:  
-It's because I haven't had one.
+It's because I haven't had one. And when I beg-
 
 [01:07:26] Art Bell:  
-And when didn't you? Didn't you say at the very beginning of the interview you've had an NDE?
+Well, didn't you? Didn't you say at the very beginning of the interview you've had an NDE?
 
 [01:07:32] Dianne Arcangel:  
 I have, but and during my near-death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these 90 people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
@@ -1620,7 +1620,13 @@ Backmasking, yeah. But you know, again, I am in touch with this group that gets 
 I would love to. I'll make a point to do that.
 
 [02:00:42] Art Bell:  
-One very worrisome thing that they cannot account for, and I certainly cannot, is that perhaps even a majority of the voices that they capture are voices of children. Very concerning. Yeah.
+One very worrisome thing that they cannot account for, and I certainly cannot, is that perhaps even a majority of the voices that they capture are voices of children. Very concerning.
+
+[02:00:58] Dianne Arcangel:  
+Hmm.
+
+[02:00:59] Art Bell:  
+Yeah.
 
 [02:01:00] Dianne Arcangel:  
 And you don't believe that these voices could be captured from an ordinary means?

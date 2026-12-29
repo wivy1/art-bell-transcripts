@@ -109,7 +109,19 @@ Hi, Art. This is Jamie in South Dakota. Let me grab my radio.
 Okay, Jamie. Also, you're going to have to speak up, good and loud for us. You're not really strong.
 
 [00:25:43] Caller 3 (Jamie):  
-Okay, there we go. Good. I know a little bit about the Freeman thing with why women can't be on the jury. Okay. I heard a program. It must have been on CNN or something, and they don't allow women to vote or do much of anything in their society.
+Okay, there we go.
+
+[00:25:45] Art Bell:  
+Good.
+
+[00:25:45] Caller 3 (Jamie):  
+I know a little bit about the Freemen thing with why women can't be on the jury.
+
+[00:25:51] Art Bell:  
+Okay.
+
+[00:25:51] Caller 3 (Jamie):  
+I heard a program. It must have been on CNN or something, and they don't allow women to vote or do much of anything in their society.
 
 [00:25:59] Art Bell:  
 So it would seem.
@@ -525,7 +537,7 @@ Sure.
 [00:47:05] Caller 8 (Lucy):  
 Shoot the pit bull. Arthur's cat sucks. And Rusty's judge needs to grow some testimony. Thank you. Bye bye.
 
-[00:47:22] Art Bell:  
+[00:47:17] Art Bell:  
 Yeah. Yeah. Bye. Yes. I had a feeling that women were going to react this way. I don't think the Freemen have done a lot to engender support now from women. If this is true, that only those with the proper plumbing can be judges or witnesses, and I say as I said last hour. Now, suppose one of these Freemen were accused of murder, and the only witness that could absolutely testify and free one of these Freemen was a woman. Think they'd allow her to testify, make an exception? Otherwise, he goes to the gallows. So it seems to me there'd be a courtroom conversion, or maybe he'd go to the gallows, saying, "No, thank you, I don't want any mere woman testifying for me." No, thank you. West of the Rockies, you're on the air. Hello.
 
 [00:48:27] Caller 9:  

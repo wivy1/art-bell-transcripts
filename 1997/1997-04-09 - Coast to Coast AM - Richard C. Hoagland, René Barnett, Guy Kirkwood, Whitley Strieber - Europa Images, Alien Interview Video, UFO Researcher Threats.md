@@ -544,10 +544,16 @@ And I, by the way, I briefly discussed with him the Alien autopsy film, and he s
 I think you ought to have Roger Leir on the show. I think he's fascinating.
 
 [00:33:58] Art Bell:  
-I was afraid to get too many people on. I oh no, I mean
+I was afraid to get too many people on. I, I-
 
 [00:34:00] Whitley Strieber:  
-I think you should have him on on his own, just to talk about his experiences with implants.
+Oh no, I mean, I think you should have him on on his own, just to talk about his
+
+[00:34:03] Art Bell:  
+Right.
+
+[00:34:03] Whitley Strieber:  
+experiences with implants.
 
 [00:34:04] Art Bell:  
 Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is a genuine article. In fact, more so than the film that you saw and he didn't get to see it. And let me tell you what his comment was. He said, "Look, I didn't see the film, but I did hear some of the audio because I was in an adjacent room." And he said, "I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
@@ -652,7 +658,7 @@ Did you recognize the voice?
 No, I did not. And of course, it was very brief. And by the time I really, what had sunk in, what was said, he had hung up.
 
 [00:40:39] Art Bell:  
-All right. Again, you received that call when on Sunday
+All right. Again, you received that call when? On-
 
 [00:40:43] Guy Kirkwood:  
 Sunday night, about ten thirty.
@@ -732,11 +738,8 @@ This is why the FBI has been a great help, along with all local law enforcement.
 [00:44:36] Art Bell:  
 All right, Whitley Strieber is on the line. Whitley, does any of this surprise you?
 
-[00:44:42] Guy Kirkwood:  
-Well, it doesn't surprise me, and I'll tell you the most telling thing about all of this, and that everyone should remember. I think that as the lines are now being drawn pretty well clearly in the sand here, it's obvious that the people who are behind the cover-up
-
-[00:45:00] Whitley Strieber:  
-Do not have access to the normal authorities. In other words, it probably is, in general, an illegal activity, which is what was more or less concluded, I believe, by the there was a Senate investigation of this some years ago. It was very quiet, and I don't even know very much about it. But I did understand that they came to feel that if this existed, it had not been properly disclosed to the authorities. I mean, to the Senate to the oversight committees in Congress, meaning that all of the activities that had taken place or been initiated after the law changed, I believe in 1968, requiring such disclosure was not legal activity at all, and therefore people who have signed security agreements in connection with this, subsequent to that time, have not have not been in compliance with the law, and the agreements aren't even valid. And now we see a situation where instead of people who were scheduled to go to Greer's conference being given a quiet visit by the FBI and reminded of their security oaths, thugs appear on the scene, burning people out, and it's because of the fact that that that the individuals involved in this cover-up don't have access to the FBI because they're not an official organization. They are absolutely a rogue organization operating inside and using the facilities of the U.S. government. But I think it's becoming quite clear that that this is not legal activity,
+[00:44:42] Whitley Strieber:  
+Well, it doesn't surprise me, and I'll tell you the most telling thing about all of this, and that everyone should remember. I think that as the lines are now being drawn pretty well clearly in the sand here, it's obvious that the people who are behind the cover-up do not have access to the normal authorities. In other words, it probably is, in general, an illegal activity, which is what was more or less concluded, I believe, by the there was a Senate investigation of this some years ago. It was very quiet, and I don't even know very much about it. But I did understand that they came to feel that if this existed, it had not been properly disclosed to the authorities. I mean, to the Senate to the oversight committees in Congress, meaning that all of the activities that had taken place or been initiated after the law changed, I believe in 1968, requiring such disclosure was not legal activity at all, and therefore people who have signed security agreements in connection with this, subsequent to that time, have not have not been in compliance with the law, and the agreements aren't even valid. And now we see a situation where instead of people who were scheduled to go to Greer's conference being given a quiet visit by the FBI and reminded of their security oaths, thugs appear on the scene, burning people out, and it's because of the fact that that that the individuals involved in this cover-up don't have access to the FBI because they're not an official organization. They are absolutely a rogue organization operating inside and using the facilities of the U.S. government. But I think it's becoming quite clear that that this is not legal activity,
 
 [00:46:45] Art Bell:  
 A government within
@@ -777,14 +780,14 @@ They reflected sunlight. We lost all analog instruments in the aircraft. It was 
 [00:50:07] Art Bell:  
 Guy, I want to thank you for coming on the program and be safe. Keep an eye out. Do all that sort of thing. Let them surveil as much as they want and just be safe.
 
-[00:50:18] Whitley Strieber:  
+[00:50:18] Guy Kirkwood:  
 That's nice talking with you, Art.
 
 [00:50:19] Art Bell:  
-Guy, thank you. And we'll be right back with Whitley Strieber. Two one from Mike in Seattle. "Art, I suggest anyone who is threatened with any violent act should go as public as possible and contact all their neighbors. Set up 24-hour surveillance of their home from surrounding vantage points and catch these low-life S.O.B.s in the act. This type of terrorist threat can't and shouldn't be tolerated by free Americans." I absolutely agree with that. And Whitley, I know you have some comment on. Oh
+Guy, thank you. And we'll be right back with Whitley Strieber. Two one from Mike in Seattle. "Art, I suggest anyone who is threatened with any violent act should go as public as possible and contact all their neighbors. Set up 24-hour surveillance of their home from surrounding vantage points and catch these low-life S.O.B.s in the act. This type of terrorist threat can't and shouldn't be tolerated by free Americans." I absolutely agree with that. And Whitley, I know you have some comment on-
 
 [00:50:52] Whitley Strieber:  
-Yes,
+Oh yes.
 
 [00:50:52] Art Bell:  
 Please go right ahead.
@@ -964,10 +967,10 @@ And what you see is a situation where there is a being behind a like a glass. Th
 Yes,
 
 [01:02:21] Whitley Strieber:  
-A long, thin face with a small mouth that's prognathous a little bit. It's a little bit extended, and it has vertical folds in it. The being sits there motionless for a few moments, and then it begins to wobble in a peculiar manner, with its head sort of wobbling to one side. And material is seen, but not very well, on the video issuing from below its eyes and in its mouth, and as it organic
+A long, thin face with a small mouth that's prognathous a little bit. It's a little bit extended, and it has vertical folds in it. The being sits there motionless for a few moments, and then it begins to wobble in a peculiar manner, with its head sort of wobbling to one side. And material is seen, but not very well, on the video issuing from below its eyes and in its mouth, and as it wobbles-
 
-[01:03:02] Art Bell:  
-Organic material
+[01:03:01] Art Bell:  
+Organic, organic material?
 
 [01:03:03] Whitley Strieber:  
 You can't tell it just looks like some kind of
@@ -1249,10 +1252,10 @@ Yeah, kind of angry.
 It made me kind of happy. I thought it was great.
 
 [01:22:38] Art Bell:  
-Well, I know, but you've got a good open mind. Well,
+Well, I know, but you've got a good open mind.
 
 [01:22:41] Whitley Strieber:  
-It's gonna it's gonna I think it's gonna infuriate some people. Absolutely.
+Well, it's, it's gonna it's gonna I think it's gonna infuriate some people. Absolutely.
 
 [01:22:46] Art Bell:  
 So I appreciate what you said about the book, and that was very, very kind of you. And I know that you've written a number of books, and now mine is two days old, and it really it's like having a baby.

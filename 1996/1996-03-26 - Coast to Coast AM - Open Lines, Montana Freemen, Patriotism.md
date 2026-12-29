@@ -36,16 +36,25 @@ Yeah, probably a quick program changer. Also, did you happen to see or catch any
 No.
 
 [00:25:01] Caller 1:  
-It was amusing because or interesting, I should say, because George Carlin spoke quite in detail about him feeling that something is definitely going on, that the world is, as he said, heading quickly towards the drain. Really. And basically, he was explaining the quickening without using the terms.
+It was amusing because or interesting, I should say, because George Carlin spoke quite in detail about him feeling that something is definitely going on, that the world is, as he said, heading quickly towards the drain.
+
+[00:25:19] Art Bell:  
+Really?
+
+[00:25:19] Caller 1:  
+And basically, he was explaining the quickening without using the terms.
+
+[00:25:23] Art Bell:  
+Uh-huh.
 
 [00:25:24] Caller 1:  
-Huh. And from George Carlin, I thought that was real interesting.
+And from George Carlin, I thought that was real interesting.
 
 [00:25:26] Art Bell:  
-Very interesting. Okay.
+Very interesting.
 
 [00:25:27] Caller 1:  
-Have a good night, Art.
+Okay, have a good night, Art.
 
 [00:25:28] Art Bell:  
 Thank you very much. Yes, very interesting, Mr. Carlin, of course, has always derived his comedy from carefully observing everyday life and people. And you will note that much of his comedy routine is derived from the very simple things that we do in life, and always has. I've been a Carlin fan for many, many years, and so it does not surprise me that in his general observations, he's beginning to observe the same thing I've been observing for some time. Doesn't surprise me at all. First-time caller line, you're on the air. Hi.
@@ -662,10 +671,16 @@ And how there's a possible link with mad cow disease, and she let off a bombshel
 What was that?
 
 [00:56:10] Caller 9 (Pete):  
-Well, she was comparing how it was with how it resembles Alzheimer's disease. Alzheimer's is a genetic weakness, and CJD is an infectious agent that produces like a similar
+Well, she was comparing how it was with how it resembles Alzheimer's disease. Alzheimer's is a genetic weakness,
 
-[00:56:24] Art Bell:  
-Effect. That's correct. Yes.
+[00:56:20] Art Bell:  
+Mm-hmm.
+
+[00:56:21] Caller 9 (Pete):  
+And CJD is an infectious agent that produces like a similar effect.
+
+[00:56:25] Art Bell:  
+That's correct. Yes.
 
 [00:56:26] Caller 9 (Pete):  
 Now she said that she mentioned that in Slovakia, which is part of what used to be Czechoslovakia, there was a focus, in other words, a small outbreak of CJD infection in which cats were infected.

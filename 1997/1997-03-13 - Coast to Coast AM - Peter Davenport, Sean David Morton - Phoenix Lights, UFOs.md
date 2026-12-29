@@ -553,7 +553,13 @@ A lot to do with the environment, that kind of thing.
 Yes, the ancient Mayans, and they have, and they are much more concerned with dominion rather than domination.
 
 [00:47:46] Art Bell:  
-So maybe from the id, in other words, from within us. Indeed. Could be. All right, Sean David Morton is my guest, and there's much more, so stay right where you are. You're listening to the American CBC Radio Network. Got something I've got to read here. Comes from Michael, friend of mine. Please ask Sean about December 5th, 1997. He's the person who began the rumor of the great opening on December fifth. At a UFO convention in November of ninety six, he said the following: one, that he was given exclusive permission by Zahi Hawass to film the opening of the chambers underneath the Sphinx, too. That there was an entryway at the front of the Sphinx that was being guarded, and from this entryway were coming the sounds of chanting. God, you remember Richard Hoagland said that three. That there were Japanese and German film crews while drilling to place right light poles in the ground. Get this now. Found five layers underneath the Sphinx. Upon reaching the bottom of the fifth layer, the diamond-headed drill was destroyed, hitting a surface harder than was going over early with Doctor a Doctor Sherwood, and the doctor were supposed to participate in what he called a chakra ritual down the Nile. This was in preparation for their possible entry into the guarded entryway. And five, lastly, he said Doctor Sherwood is able to predict the appearance of crop circle formations. Apparently, he predicted the date, location, and shape of the Julia crop circle in England.
+So maybe from the id, in other words, from within us.
+
+[00:47:52] Sean David Morton:  
+Indeed.
+
+[00:47:53] Art Bell:  
+Could be. All right, Sean David Morton is my guest, and there's much more, so stay right where you are. You're listening to the American CBC Radio Network. Got something I've got to read here. Comes from Michael, friend of mine. Please ask Sean about December 5th, 1997. He's the person who began the rumor of the great opening on December fifth. At a UFO convention in November of ninety six, he said the following: one, that he was given exclusive permission by Zahi Hawass to film the opening of the chambers underneath the Sphinx, too. That there was an entryway at the front of the Sphinx that was being guarded, and from this entryway were coming the sounds of chanting. God, you remember Richard Hoagland said that three. That there were Japanese and German film crews while drilling to place right light poles in the ground. Get this now. Found five layers underneath the Sphinx. Upon reaching the bottom of the fifth layer, the diamond-headed drill was destroyed, hitting a surface harder than was going over early with Doctor a Doctor Sherwood, and the doctor were supposed to participate in what he called a chakra ritual down the Nile. This was in preparation for their possible entry into the guarded entryway. And five, lastly, he said Doctor Sherwood is able to predict the appearance of crop circle formations. Apparently, he predicted the date, location, and shape of the Julia crop circle in England.
 
 [00:50:10] Art Bell:  
 So, back to Sean David Morton. Sean, is that some of that true or none of it?
@@ -703,7 +709,13 @@ That's true.
 It's true.
 
 [00:59:45] Sean David Morton:  
-Yep, they did drill down there and they, but the thing was that once they started drilling down and they hit something, the government made them stop. There's some very strange things going on. What? There's a lot of people right know I might say Doctor Sherwood. You know, I don't even want to call him Doctor anymore. But this John Sherwood guy. You know, we got in a huge fight with him because he's the one that was putting all the information out about there being this tunnel and this door and that he was going to open it. And it basically, there's just a whole lot of people leading a lot of tourists and a lot of seekers on sort of a merry path.
+Yep, they did drill down there and they, but the thing was that once they started drilling down and they hit something, the government made them stop. There's some very strange things going on.
+
+[00:59:58] Art Bell:  
+What?
+
+[00:59:58] Sean David Morton:  
+There's a lot of people right now, you know, I might say Doctor Sherwood. You know, I don't even want to call him Doctor anymore. But this John Sherwood guy. You know, we got in a huge fight with him because he's the one that was putting all the information out about there being this tunnel and this door and that he was going to open it. And it basically, there's just a whole lot of people leading a lot of tourists and a lot of seekers on sort of a merry path.
 
 [01:00:20] Art Bell:  
 Sean, what could break a diamond tip drill?
@@ -736,7 +748,13 @@ And some don't.
 Other people hate him. Well, none of people. None of the people that I met hated him. All the people that I saw who worked there and worked for him were devoted to the guy. I mean, he's a wonderfully nice man. He's like you know everybody's sort of Egyptian papa.
 
 [01:02:22] Art Bell:  
-Well, Graham Hancock though and Robert Bauval, they are not exactly Zahi's favorite guys. No. As a matter of fact, it was said that Zahi said, "Should they show up, he will dig a pit, throw them in, tear their heads off, and and and urinate upon them."
+Well, Graham Hancock though and Robert Bauval, they are not exactly Zahi's favorite guys.
+
+[01:02:29] Sean David Morton:  
+No.
+
+[01:02:30] Art Bell:  
+As a matter of fact, it was said that Zahi said, "Should they show up, he will dig a pit, throw them in, tear their heads off, and and and urinate upon them."
 
 [01:02:43] Sean David Morton:  
 Well,
@@ -1231,7 +1249,13 @@ And what did they? What did they say?
 Criswell said it was fairly convincing that it was a very that he didn't think it was a puppet that he didn't think it was a mannequin. It had too many unusual facial muscles. Bob Dean actually cried when he saw it because he said that whatever this creature was, that it was absolutely terrified.
 
 [02:03:30] Art Bell:  
-All right, Sean, hold hold tight. Holy smokes! Once again, to avoid the barrage of faxes, the way to get a copy of this program when you can get through is to call 1-800-917-4278. That's 1-800-917-4278.
+All right, Sean, hold hold tight.
+
+[02:03:31] Sean David Morton:  
+Yeah.
+
+[02:03:32] Art Bell:  
+Holy smokes! Once again, to avoid the barrage of faxes, the way to get a copy of this program when you can get through is to call 1-800-917-4278. That's 1-800-917-4278.
 
 [02:05:02] Art Bell:  
 One other thing that we presently have on the website that I want Sean to comment on. It's going to lead us into an obvious area after some of the predictions and prophecy that has been laid down here in Kansas at a lady's house, there is a statue, a plaster statue, of the Virgin Mary. It is crying blood tears. Now I know this is coming at it from an entirely different direction, but the warning may be very much the same. This is going on all over the world. A religious apparitions, the Virgin Mary crying. Sean, does it all wind up together?
@@ -1408,7 +1432,13 @@ When I originally investigated the chupacabra, it was when I was one of the orig
 Right.
 
 [02:28:58] Sean David Morton:  
-Now I was in Puerto Rico for the better part of three weeks, and I was actually I'm good friends with Jorge Martín. And actually, Jorge is the man who is the Lord God Supreme of UFOs down there in Puerto Rico. Right. But in our around the island, for example, we went to. I spoke to the Secretary of Agriculture, who said that these attacks were nothing but monkeys that had escaped from a local park, claiming that they were baboons. Now there's no baboons in Puerto Rico, by the way. That these conceivably might be wild dogs that are attacking these animals, and there was nothing to it. That it was just something that these the Puerto Rican peasants had simply made up.
+Now I was in Puerto Rico for the better part of three weeks, and I was actually I'm good friends with Jorge Martín. And actually, Jorge is the man who is the Lord God Supreme of UFOs down there in Puerto Rico.
+
+[02:29:13] Art Bell:  
+Right.
+
+[02:29:13] Sean David Morton:  
+But in our excursions around the island, for example, we went to. I spoke to the Secretary of Agriculture, who said that these attacks were nothing but monkeys that had escaped from a local park, claiming that they were baboons. Now there's no baboons in Puerto Rico, by the way. That these conceivably might be wild dogs that are attacking these animals, and there was nothing to it. That it was just something that these the Puerto Rican peasants had simply made up.
 
 [02:29:40] Art Bell:  
 Well, here's the dividing line, though, Sean. As far as I know, there is no animal that sucks the blood from its victim. There are bats that bite and lick, but they don't suck the blood from their victims. Now, did you find animals with blood removed?

@@ -890,7 +890,13 @@ But we did get a letter commendation. I mean, once again, there are people who s
 So, real psychic ability, rare it is, right? I mean, it really is at the Price level or some others we could mention. It is that level of ability is.
 
 [01:45:26] Russell Targ:  
-Joe McMoneagle, who's still alive today, is functions at that level.
+Joe McMoneagle, who's still alive today, is-
+
+[01:45:29] Art Bell:  
+Yes.
+
+[01:45:29] Russell Targ:  
+Functions at that level.
 
 [01:45:32] Art Bell:  
 Yes. Yes. So I've heard, but it's fairly rare, is it not? How much of a gap between somebody at home right now who could train themselves to some level of remote viewing, and the kind of people we're talking about now. How much of a gap is there between?
@@ -1265,7 +1271,13 @@ All right. Can you target a human soul?
 I'm not actually. I'm not actually sure what a soul is.
 
 [02:28:15] Art Bell:  
-Okay. I'm not sure. You can suppose I let's change word.
+Okay.
+
+[02:28:16] Russell Targ:  
+I'm not sure you can-
+
+[02:28:19] Art Bell:  
+Suppose I- let's change word. Can you target-
 
 [02:28:21] Russell Targ:  
 What does that mean to you?
@@ -1574,7 +1586,13 @@ Institute for
 N-O-E-T-I-C.
 
 [02:49:04] Art Bell:  
-Noetic. Noetic. Noetic Sciences.
+Noetic.
+
+[02:49:05] Caller 14:  
+Noetic. Okay.
+
+[02:49:05] Art Bell:  
+Noetic Sciences.
 
 [02:49:07] Caller 14:  
 Although, Art, you just mentioned about the ethics, maybe it is unethical to heal people before their time. I don't know. My other.

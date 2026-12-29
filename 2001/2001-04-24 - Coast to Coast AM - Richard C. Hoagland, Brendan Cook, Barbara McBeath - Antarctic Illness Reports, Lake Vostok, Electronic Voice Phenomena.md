@@ -484,8 +484,11 @@ You know, a lot of what we do here on the program is chronicled in our newslette
 [00:35:38] Barbara McBeath:  
 Thank you, Art.
 
-[00:35:39] Art Bell:  
-Thank. Okay, Brendan and Barbara, you take what kind of recorders into the field with you, please?
+[00:35:39] Brendan Cook:  
+Thank-
+
+[00:35:40] Art Bell:  
+Okay, Brendan and Barbara, you take what kind of recorders into the field with you, please?
 
 [00:35:48] Barbara McBeath:  
 Well, I myself, I use a small microcassette tape recorder. It has a microphone that we usually place towards our back of our neck or on our shoulder or in our sleeve, away from our mouth.
@@ -1014,7 +1017,7 @@ Oh my God! I got to hear that again. What a laugh! Now the joke. Oh no no no no 
 My mom wears a combination of Chanel No. 5 and Ben-
 
 [01:17:14] Art Bell:  
-Only was that a laugh, that was a geek laugh.
+Not only was that a laugh, that was a geek laugh.
 
 [01:17:18] Barbara McBeath:  
 Yes.
@@ -1494,10 +1497,28 @@ Right.
 And these are no different.
 
 [02:05:18] Art Bell:  
-I mean, in real life, if you're getting in line at Albertsons with Charlie Manson, you know, you react in some way, right? He's a real negative kind of guy. Whoever it is, exactly. And so you probably back away or avoid confrontation or something like that. But in your investigations into something a whole lot scarier, in my opinion, you plow forward.
+I mean, in real life, if you're getting in line at Albertsons with Charlie Manson, you know, you react in some way, right? He's a real negative kind of guy. Whoever it is.
+
+[02:05:31] Brendan Cook:  
+Exactly.
+
+[02:05:32] Art Bell:  
+And so you probably back away or avoid confrontation or something like that. But in your investigations into something a whole lot scarier, in my opinion, you plow forward.
 
 [02:05:42] Brendan Cook:  
-Well, the thing is, it's only scary because we don't understand it yet. Yeah, I mean, that's just human nature to be scared of anything you don't understand. Right. In regards to the slap, originally when it happened, I didn't know it was from a ghost. I thought it was another member named Jenny, and when I turned around,
+Well, the thing is, I- it's only scary because we don't understand it yet.
+
+[02:05:47] Art Bell:  
+Yeah.
+
+[02:05:47] Brendan Cook:  
+I mean, that's just human nature to be scared of anything you don't understand. And-
+
+[02:05:52] Art Bell:  
+Right.
+
+[02:05:52] Brendan Cook:  
+In regards to the slap, originally when it happened, I didn't know it was- it was from a ghost. I thought it was another member named Jenny, and when I turned around, I thought-
 
 [02:06:03] Art Bell:  
 Little dissension in the troops there.
@@ -1509,10 +1530,28 @@ Excuse me.
 I say a little dissension in the troops there.
 
 [02:06:08] Brendan Cook:  
-Well, no, I thought it was just kind of a playful. Oh, I see. You know, I mean, it wasn't hard enough to really hurt. It left a little bit of a mark, but-
+Well, well, no, I thought it was just kind of a playful little thing, like-
+
+[02:06:10] Art Bell:  
+Oh, I see.
+
+[02:06:11] Brendan Cook:  
+You know.
+
+[02:06:11] Art Bell:  
+I see.
+
+[02:06:12] Brendan Cook:  
+I mean, it wasn't hard enough to really hurt. It left a little bit of a mark, but-
 
 [02:06:16] Art Bell:  
-Well, that's hard. It was- it- that's hard enough. I mean, here's Amber in Utah. Amber says, "Gosh, a ghost would slap him, and they don't consider that harmful. I think telling people to head on out is asking for trouble and putting people in harm's way from the dead or the living." Well, that may be. And here's one that a lot of people are asking, and then we'll go back to the CD. Have Brendan and Barbara ever recorded animal ghosts?
+Well, that's hard-
+
+[02:06:17] Brendan Cook:  
+That was it.
+
+[02:06:17] Art Bell:  
+That's hard enough. I mean, here's Amber in Utah. Amber says, "Gosh, a ghost would slap him, and they don't consider that harmful. I think telling people to head on out is asking for trouble and putting people in harm's way from the dead or the living." Well, that may be. And here's one that a lot of people are asking, and then we'll go back to the CD. Have Brendan and Barbara ever recorded animal ghosts?
 
 [02:06:47] Brendan Cook:  
 I don't know if we have.
@@ -1665,7 +1704,13 @@ I don't imagine you're welcome in hospitals.
 Yeah, that's a hard one to get into. Many places, you know, they don't want to admit that they have ghosts, but many employees will be the ones that tell us about.
 
 [02:17:30] Art Bell:  
-Oh, sure, I understand that, and I hear from a lot of people in the medical community. But I mean, to walk into a hospital and to talk to some administrator, and you tell them why you were there, and you'd be there for about two seconds flat. Right. You'd be out on your ear. "I'm here to record people who have died or who are dying or whatever."
+Oh, sure, I understand that, and I hear from a lot of people in the medical community. But I mean, to walk into a hospital and to talk to some administrator, and you tell them why you were there, and you'd be there for about two seconds flat.
+
+[02:17:42] Barbara McBeath:  
+Right.
+
+[02:17:43] Art Bell:  
+You'd be out on your ear. "I'm here to record people who have died or who are dying or whatever."
 
 [02:17:49] Brendan Cook:  
 Yes, that's true.

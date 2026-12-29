@@ -274,7 +274,13 @@ Yeah, and it was called Reptilian, is what they call him.
 Okay, well, now how can you not believe once you've seen with your own eyes?
 
 [00:28:01] Caller 7:  
-I do believe because I've been researching it and watching for 10 years and videotaping. Yes, and I do have videotape of UFO activity in that area.
+I do believe because I've been researching it and watching for 10 years and videotaping.
+
+[00:28:08] Art Bell:  
+Yes.
+
+[00:28:08] Caller 7:  
+And I do have videotape of UFO activity in that area.
 
 [00:28:13] Art Bell:  
 Okay, well then the answer is you do believe, and there's nothing like seeing something with your own eyes, as the song said. Don't let anybody tell you what you haven't seen, and they will try. Believe me, they will try any excuse. You know, you've you had a little too much of this or that, as I sort of jokingly mentioned to him, or anything else they might suggest. You know, the moon was bright, the moon was full. You had an illusion. Anything except you saw something from somewhere else. Wild card line, you're on the air.
@@ -804,7 +810,13 @@ Yeah.
 It's knowing. There is no doubt.
 
 [01:08:04] Art Bell:  
-Evelyn, is there any way to develop that? Because I had no way of knowing it was coming. It's never happened since, and I've never. Well, actually, I've sort of opened because it did happen. Yeah, a couple times I tried to open myself to something like that again. It's never happened,
+Evelyn, is there any way to develop that? Because I had no way of knowing it was coming. It's never happened since, and I've never. Well, actually, I've sort of opened because it did happen.
+
+[01:08:16] Evelyn Paglini:  
+Yeah.
+
+[01:08:16] Art Bell:  
+Couple times I tried to open myself to something like that again. It's never happened,
 
 [01:08:21] Evelyn Paglini:  
 But it will. Because see, the more and even though you've talked about it now tonight and last week, the more you talk about it, the more you're giving your mind permission to give you more. It's the same thing when you're having premonitions and you start writing them down, and you see that they're coming true. When you keep a journal like that, psychologically and subconsciously, you're giving yourself what we call in hypnosis a posthypnotic suggestion, so that it gives your mind the permission to give you more. In other words, you're not afraid,

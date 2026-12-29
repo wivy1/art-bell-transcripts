@@ -406,7 +406,13 @@ He's got a good point. Maybe if there's enough psychic focusing. We can blow tha
 Wow. Hey, Art. This is Jed. Listening on KNST in Tucson, Arizona.
 
 [00:30:02] Art Bell:  
-Hi, Jed. Yell at me. You're not very loud.
+Hi, Jed.
+
+[00:30:03] Caller 7 (Jed):  
+Um.
+
+[00:30:04] Art Bell:  
+Yell at me. You're not very loud.
 
 [00:30:05] Caller 7 (Jed):  
 I'm sorry. I was just thinking. The reason why the Russians might be doing this is because of the Y2K thing. They figure that the power's going to go out.

@@ -206,7 +206,13 @@ I'm sure it is. Things that you can't say on the radio.
 You got it.
 
 [00:24:46] Caller 4:  
-Yeah. Listen, I'm trying to cram in about four years' worth of stuff into about 30 seconds. So excuse me if I go a little fast. So yeah, because I never thought I heard the phone ring. I never thought in my life that he would answer, and there you were.
+Yeah. Listen, I'm trying to cram in about four years' worth of stuff into about 30 seconds. So excuse me if I go a little fast. So yeah, because
+
+[00:24:53] Art Bell:  
+Go ahead.
+
+[00:24:54] Caller 4:  
+I never thought- I heard the phone ring. I never thought in my life that he would answer, and there you were.
 
 [00:24:57] Art Bell:  
 Yes.
@@ -488,7 +494,19 @@ Well, I tend, you know, if you listen to my bumper music, I'm sure you know. I t
 Right.
 
 [00:35:15] Art Bell:  
-And but I will go back and take a re-listen. Music is very very important to me. But showing my age, I still enjoy music that I don't know. I guess I don't want to anger anybody out there, but you know it's music. When you hear it, you can hum along. You can tap your foot. You can even sing along if you want to. And some of which issues today and passes muster among some demographics is music I reject as the next thing to white noise. East of the Rockies, you're on the air. Hello. Hello. Hello. Extinguish your radio for us, please. Turn it off. Yes. Okay, on the air you are.
+And but I will go back and take a re-listen. Music is very very important to me. But showing my age, I still enjoy music that I don't know. I guess I don't want to anger anybody out there, but you know it's music. When you hear it, you can hum along. You can tap your foot. You can even sing along if you want to. And some of which issues today and passes muster among some demographics is music I reject as the next thing to white noise. East of the Rockies, you're on the air. Hello.
+
+[00:35:53] Caller 9:  
+Hello.
+
+[00:35:54] Art Bell:  
+Hello. Extinguish your radio for us, please. Turn it off.
+
+[00:35:58] Caller 9:  
+Yes.
+
+[00:35:59] Art Bell:  
+Yes. Okay, on the air you are.
 
 [00:36:02] Caller 9:  
 Cool. Is this Art?
@@ -503,7 +521,13 @@ This isn't Art. Okay. Well, I have a question, but I was just listening to the r
 Well, see, that's why you're confused.
 
 [00:36:15] Caller 9:  
-I know with somebody else. Okay. I have a question that you know about the anthrax.
+I know, with somebody else. Okay.
+
+[00:36:17] Art Bell:  
+Uh-huh.
+
+[00:36:18] Caller 9:  
+I have- I have a question that, you know, about the anthrax.
 
 [00:36:26] Art Bell:  
 Yes.

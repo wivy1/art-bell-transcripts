@@ -218,13 +218,25 @@ The only way to find something like that is to have detectors that could do it. 
 Wait a minute. What about RVing?
 
 [00:15:48] Edward A. Dames:  
-That's what I'm saying. That's the only option we have. Remote viewing.
+That's what I'm saying. That's the only option we have.
+
+[00:15:50] Art Bell:  
+Oh.
+
+[00:15:50] Edward A. Dames:  
+Remote viewing.
 
 [00:15:51] Art Bell:  
-Oh, all right. Well,
+Oh.
+
+[00:15:52] Edward A. Dames:  
+That's it.
+
+[00:15:52] Art Bell:  
+All right. Well,
 
 [00:15:54] Edward A. Dames:  
-In terms of-
+In terms of conventional-
 
 [00:15:55] Art Bell:  
 I think a lot of Americans, Ed, want to know. So, whatever work you've been doing on nuclear terrorism, let's have it. What do you see? What have you seen? What do you know?

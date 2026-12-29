@@ -677,7 +677,13 @@ Okay, brilliant. And congratulations on your award. You deserve it.
 Thank you. Thank you.
 
 [01:13:02] Caller 1 (Angela):  
-All right, Brian. Well, what I've been thinking as I've been hearing all this is the current state of overpopulation, and that we don't have enough resources to support basically our current population now, and it's declining. And I'm thinking, you know, you preserving these people, and you know, I mean, it's just gonna get worse. And I mean, what's gonna happen? You know, I mean, right now, medical science has advanced so far that our lives are longer, etc. And now people are getting themselves frozen. Right. And another, maybe a sensitive topic which touches me, is that how many animals have to be tortured for this cloning process? I mean,
+All right, Brian. Well, what I've been thinking as I've been hearing all this is the current state of overpopulation, and that we don't have enough resources to support basically our current population now, and it's declining. And I'm thinking, you know, you preserving these people, and you know, I mean, it's just gonna get worse. And I mean, what's gonna happen? You know, I mean, right now, medical science has advanced so far that our lives are longer, etc. And now people are getting themselves frozen.
+
+[01:13:45] Brian Shock:  
+Right.
+
+[01:13:45] Caller 1 (Angela):  
+And another, maybe a sensitive topic which touches me, is that how many animals have to be tortured for this cloning process? I mean,
 
 [01:13:57] Art Bell:  
 Well, you're asking something out of his field of expertise. And with respect to the population question, I'm not sure it exactly bears on that. You presently have 35 people.
@@ -1344,7 +1350,13 @@ Yes, but it's not very clear cut, caller, because as I gave an example earlier, 
 She was in a frozen lake, right?
 
 [02:00:38] Art Bell:  
-No, that the one you're talking about. No, no, no, no. There are cases like that, but in this particular case, the woman had a brain aneurysm, and they couldn't operate, so they literally drained all the blood from her body. They reduced her body temperature, and her brainwaves stopped. Her heart stopped. Her breathing stopped. Clinical death for 45 minutes. They operated on the aneurysm. They warmed her blood, and reanimated her. 60 Minutes did that, sir. Now you tell me, where was she for 45 minutes?
+No.
+
+[02:00:39] Caller 8:  
+Is that the one you're talking about?
+
+[02:00:40] Art Bell:  
+No, no, no, no. There are cases like that, but in this particular case, the woman had a brain aneurysm, and they couldn't operate, so they literally drained all the blood from her body. They reduced her body temperature, and her brainwaves stopped. Her heart stopped. Her breathing stopped. Clinical death for 45 minutes. They operated on the aneurysm. They warmed her blood, and reanimated her. 60 Minutes did that, sir. Now you tell me, where was she for 45 minutes?
 
 [02:01:18] Caller 8:  
 Well, I can't say that. But at the same time, none of us during that 60 minutes, she was cooled and everything.
@@ -1515,7 +1527,13 @@ Yes, it may well be true, sir. Certainly, God, if He is, is greater than man. Bu
 Once again, here I am. I love this thing. I don't know what it is about this group, ABBA. I've always been in love with them. Anyway, we are talking about something very unusual. There is nothing unusual about that. We do that all the time. My guest is Brian Shock. He's from the Alcor Life Extension Foundation, which is the largest organization of its kind in the world. An organization that takes you down once you are dead to cryogenic temperatures, approximately minus 320 degrees Fahrenheit, in the hopes that one day whatever was wrong with you can be cured and you can be reanimated. And while you might imagine that it won't work, you might be right. But then again, it might, because who a year ago would have thought we would be cloning? I'm hesitant to say human beings, but I know damn well we are. We are cloning, and you know we are. There is a company now in the Bahamas that, for $200,000, will clone you. So, all of these things that yesterday were not possible, tomorrow are probably going to be possible. And this definitely fits into that category. And you know, for those of you that would be religious fundamentalists, I kind of had a thought about an hour ago, as I was thinking about all of this, and it occurs to me that what have you got to lose, unless your view is that somehow, once frozen after dead, your soul is trapped, and I don't believe that. If you believe you have a soul and there is an afterlife, and I do believe that, then your soul is gone, no problem. If, on the other hand, you don't like taking chances, and you feel that reanimation one day might be possible, then what do you have to lose? Really, nothing. So even from a religious perspective, there really isn't a problem, or at least not in my way of thinking. Now I may not be fundamentalist enough to come up with the proper objections. I'm sure some of you are. Brian Shock is my guest from Alcor Life Extension Foundation, and Brian, while I have you on the line, not everybody out there has a computer, of course. If they want to get some kind of information on your organization and what you do, how do they go about it?
 
 [02:11:54] Brian Shock:  
-Well, there are a number of ways. Of course, you can look in at our website at www.alcor.org. That's alcor.org. Right. And we have what I think is a real wealth of information there. We have the entire text of our handbook, Cryonics: Reaching for Tomorrow. We have brochures. We have information about the company and the staff, and we have links to other organizations as well. So that's certainly a good source. If they'd really like, they can call us at 1-800-367-2228.
+Well, there are a number of ways. Of course, you can look in at our website at www.alcor.org. That's alcor.org.
+
+[02:12:02] Art Bell:  
+Right.
+
+[02:12:04] Brian Shock:  
+And we have what I think is a real wealth of information there. We have the entire text of our handbook, Cryonics: Reaching for Tomorrow. We have brochures. We have information about the company and the staff, and we have links to other organizations as well. So that's certainly a good source. If they'd really like, they can call us at 1-800-367-2228.
 
 [02:12:29] Art Bell:  
 Wait a minute. Hold it. Too fast. One eight hundred,
@@ -2678,7 +2696,19 @@ Right. I'd rather be alive and in debt than dead and free.
 Right, wild card line. You're on the air with Brian Shock. Hi.
 
 [03:11:47] Caller 28:  
-Hi, I'm in California, and the American Indians that lived in this Southern California area prior to the missionaries coming here had a pretty simple belief system that that by cremating the dead body, the spirit would, as smoke, would return to the father in the sky, and that the ashes would return to the mother in the earth. Right. And they were very careful and thorough about cremating because first they burnt the body, then they gathered the charred and ashes and whatever, and they bundled them up and they burnt them again all night long. The reason being was to make sure that no part of that person lingered here, so as to be impeded in his furthering.
+Hi, I'm in California, and the American Indians that lived in this Southern California area prior to the missionaries coming here had a pretty simple belief system that that by cremating the dead body, the spirit would, as smoke, would return to the father in the sky,
+
+[03:12:10] Art Bell:  
+Right.
+
+[03:12:10] Caller 28:  
+And that the ashes would return to the mother in the earth.
+
+[03:12:14] Art Bell:  
+Right.
+
+[03:12:15] Caller 28:  
+And they were very careful and thorough about cremating because first they burnt the body, then they gathered the charred and ashes and whatever, and they bundled them up and they burnt them again all night long. The reason being was to make sure that no part of that person lingered here, so as to be impeded in his furthering.
 
 [03:12:36] Art Bell:  
 Right. Well, they would be very unlikely to spring for cryonic suspension.
