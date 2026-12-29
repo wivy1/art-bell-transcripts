@@ -1328,7 +1328,13 @@ Okay. Well, there, there's supposed to be there's a sheriff of De Baca County. C
 Well, it's not necessary. Okay.
 
 [01:19:54] Caller 8:  
-What? He's a sheriff at De Baca County. Yes. He's getting a court order to exhume the grave. It's been on the news all over the country the last couple weeks, and I think the reason why they're doing is because there's always been people that were close to Billy that that claimed that that that was not him that Pat Garrett killed that the whole thing was staged so the Calvary and everyone else would quit looking for him.
+What? He's a sheriff at De Baca County.
+
+[01:19:57] Art Bell:  
+Yes.
+
+[01:19:57] Caller 8:  
+And he's getting a court order to exhume the grave. It's been on the news all over the country the last couple weeks, and I think the reason why they're doing is because there's always been people that were close to Billy that that claimed that that that was not him that Pat Garrett killed that the whole thing was staged so the Calvary and everyone else would quit looking for him.
 
 [01:20:18] Art Bell:  
 Ah, really?
@@ -1814,13 +1820,19 @@ Yeah. Now, do you think there's some significance to that?
 I don't know. I really don't know. I mean, humans make give significance to numbers. Whether numbers on their own have significance or not, I haven't made up my mind about that one. But, you know, we celebrate anniversaries, and we do that in some cases by having violence and killing people on anniversaries of certain things. So yeah, we attach importance to numbers.
 
 [01:41:41] Caller 13:  
-Well, here I want to say I want to continue this on knowing the significance given to the numbers six, eleven, and thirteen, or multiples thereof by the occultic controllers. You know, who are trying to phase in this new world order. I continued counting the days leading up to 6/6/2004. And guess how many days there are? No man. So that day, 999.
+Well, here I want to say I want to continue this on knowing the significance given to the numbers six, eleven, and thirteen, or multiples thereof by the occultic controllers. You know, who are trying to phase in this new world order. I continued counting the days leading up to 6/6/2004. And guess how many days there are?
+
+[01:42:03] Art Bell:  
+How many?
+
+[01:42:03] Caller 13:  
+To that day, 999.
 
 [01:42:06] Art Bell:  
-Okay.
+Okay. Well, all I can say to you-
 
-[01:42:06] Caller 13:  
-Well, all I can say here. Is that a coincidence or what? I mean, what would you call that?
+[01:42:07] Caller 13:  
+Is that a coincidence or what? Well, I mean, what would you call that?
 
 [01:42:10] Art Bell:  
 Possibly a coincidence, but probably not. I, you know, I'll say this to you: you're a shortwave listener, right?
@@ -1829,7 +1841,19 @@ Possibly a coincidence, but probably not. I, you know, I'll say this to you: you
 Yes, sir.
 
 [01:42:16] Art Bell:  
-Well, try and imagine if you were trying to listen to shortwave, and all you could hear is. Oh. Yeah. Well, that's what BPL is about to bring us, my dear, and so the shortwave broadcasters ought to be real concerned too. You're on the air, Coast to Coast AM with Art Bell. Hi, where are you, please? Hello.
+Well, try and imagine if you were trying to listen to shortwave, and all you could hear is-
+
+[01:42:24] Caller 13:  
+Oh.
+
+[01:42:25] Art Bell:  
+Yeah. Well, that's-
+
+[01:42:25] Caller 13:  
+Oh.
+
+[01:42:26] Art Bell:  
+That's, that's what BPL is about to bring us, my dear, and so the shortwave broadcasters ought to be real concerned too. You're on the air, Coast to Coast AM with Art Bell. Hi, where are you, please? Hello.
 
 [01:42:36] Caller 14 (Theo):  
 Hello, Art.
@@ -2536,7 +2560,13 @@ Yeah, this is Dennis. I'm calling from Phoenix.
 Yes, Dennis.
 
 [02:17:15] Caller 23 (Dennis):  
-To 550 KFYI. Of course. I'm calling about something that I've been kind of putting together for a long time. First of all, I'm a long-time listener. I've learned a heck of a lot from your show and your guests.
+To 550 KFYI.
+
+[02:17:17] Art Bell:  
+Of course.
+
+[02:17:18] Caller 23 (Dennis):  
+I'm calling about something that I've been kind of putting together for a long time. First of all, I'm a long-time listener. I've learned a heck of a lot from your show and your guests.
 
 [02:17:31] Art Bell:  
 So have I.
@@ -3192,13 +3222,7 @@ It was a true story, sir.
 Yeah. Well, this was. Oh, really? The woman you could actually found her. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I missed parts of your show, but
 
 [02:49:07] Art Bell:  
-There was a- okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story.
-
-[02:49:49] Caller 33 (Greg):  
-All right.
-
-[02:49:49] Art Bell:  
-Well, we've come away from tonight's. Well, one more, maybe very quickly. East of the Rockies, you're on the air. Hello.
+There was a- okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story. All right. Well, we've come away from tonight's. Well, one more, maybe very quickly. East of the Rockies, you're on the air. Hello.
 
 [02:49:56] Caller 34:  
 Good morning, sir.

@@ -1190,7 +1190,13 @@ Oh yeah.
 Good website.
 
 [02:39:32] Stephen Bassett:  
-Be happy to. Let me tell you the ways that you can get this petition. There's one really easy way, and that is that you can simply email one of these two addresses, and it'll be emailed back to you as an attachment. You can email Stargate International's email, which is `stargate@rtd.com`, and one of Bob and Cecilia's tireless volunteers will email you back a Word 6.0 attachment so that you can then take that document, print it, copy it, distribute it further, or even pass it out by email to other people. Or you can email me at paradigmrg, P-A-R-A-D-I-G-M-R-G, @`aol.com`, and I will be happy to send out an attachment. But it's turning up elsewhere. Microsoft Network, the Internet wing of the growing Microsoft media empire, which is non-trivial, believe me, and I think this is a very significant thing.
+Be happy to. Let me tell you the ways that you can get this petition. There's one really easy way, and that is that you can simply email one of these two addresses, and it'll be emailed back to you as an attachment. You can email Stargate International's email, which is `stargate@rtd.com`, and one of Bob and Cecilia's tireless volunteers will email you back a Word 6.0 attachment so that you can then take that document, print it, copy it, distribute it further, or even pass it out by email to other people. Or you can email me at paradigmrg, P-A-R-A-D-I-G-M-R-G, @`aol.com`.
+
+[02:40:17] Art Bell:  
+All right.
+
+[02:40:17] Stephen Bassett:  
+And I will be happy to send out an attachment. But it's turning up elsewhere. Microsoft Network, the Internet wing of the growing Microsoft media empire, which is non-trivial, believe me, and I think this is a very significant thing.
 
 [02:40:32] Art Bell:  
 I believe you.

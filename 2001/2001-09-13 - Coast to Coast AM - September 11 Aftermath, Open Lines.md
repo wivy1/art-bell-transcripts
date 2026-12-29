@@ -1172,13 +1172,13 @@ My name is Brandi. I'm in East Tennessee.
 Okay.
 
 [01:19:19] Caller 24 (Brandi):  
-I feel like somebody needs to. We need to wake up. We need to wake up. People are reacting terribly and taking it out on the wrong people.
+I feel like somebody needs to. We need to wake up. We need to wake up. People are reacting terribly and taking it out on the wrong people. Okay, um...
 
-[01:19:36] Art Bell:  
-Okay. No, I'm not really tracking.
+[01:19:39] Art Bell:  
+No, I'm not really tracking with you.
 
 [01:19:41] Caller 24 (Brandi):  
-Well, okay, everybody is getting to the point where they're really starting to get to the point where they're angry.
+Well, okay, everybody, everybody is getting to the point where they're really starting to get to the point where they're angry.
 
 [01:19:46] Art Bell:  
 Yeah.

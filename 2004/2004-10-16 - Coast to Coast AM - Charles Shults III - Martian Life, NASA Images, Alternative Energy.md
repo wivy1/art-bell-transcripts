@@ -118,7 +118,19 @@ Hi, Art. It's Barry from Pennsylvania. It's good to talk to you again.
 Yo, Barry.
 
 [00:29:22] Caller 4 (Barry):  
-What I'm calling about is the high price of gasoline. I'm a small businessman. Yes. I have my own delivery service.
+What I'm calling about is the high price of gasoline.
+
+[00:29:25] Art Bell:  
+Huh.
+
+[00:29:25] Caller 4 (Barry):  
+I'm a small businessman.
+
+[00:29:27] Art Bell:  
+Yes.
+
+[00:29:27] Caller 4 (Barry):  
+I have my own delivery service.
 
 [00:29:31] Art Bell:  
 Yes, sir.
@@ -610,10 +622,10 @@ Yes.
 And I have to admit that during those hurricanes, I thought about your movie, which I saw, and I found it was quite entertaining.
 
 [01:15:39] Art Bell:  
-It was entertaining. Of course, it was an exaggeration.
+It was entertaining. Of course, it was an exaggeration. But-
 
 [01:15:42] Charles Shults III:  
-But it has a message.
+True, but it has a message.
 
 [01:15:44] Art Bell:  
 But it has a message. That's right. And we're increasingly seeing signs that the ocean currents that drive in part our climate are changing radically. And when you look at the North Pole and you look at the South Pole, and you look at them over, say, 10 years, if you don't get rocked back in your seat and go, "Oh my God," you know, the top and the bottom of the world appear to be melting.
@@ -1201,7 +1213,13 @@ It's a little more to it than that. You would have a solar collector that was li
 Sure.
 
 [02:01:24] Charles Shults III:  
-What happens if you inject water into it and convert it into live plasma? Oh. You've got an engine exhaust.
+What happens if you inject water into it and convert it into live plasma?
+
+[02:01:28] Art Bell:  
+Uh.
+
+[02:01:28] Charles Shults III:  
+Now you've got an engine exhaust.
 
 [02:01:30] Art Bell:  
 Well, steam, right?
@@ -1498,7 +1516,13 @@ Oh, absolutely. The man was brilliant, and he had a great body of work behind hi
 Well, all right, here's another one for you, and I don't know whether it really means anything in the long run or not, but I've put up one of the world's largest antennas of its sort, literally in my backyard, over about 5 acres here. It's on 13 towers. It's a very, very large antenna, and it does collect just an incredible amount of voltage, somewhere in the order of about 300 volts. And it does that on a cloudless, windless, calm, blue sky, real nice day. And to answer another question that you might anticipate, it also does it when there's a power outage in my area, meaning that the lines adjacent to my antenna are not electrified or being coupled. We've tested that part of it at least. Now, to also anticipate some of your questions, we put a scope, and there's AC and DC components both involved here, and frankly, it's an antenna. So my interest was in taking all of this radio killing stuff to ground and getting rid of it, which is what I've done. But it's still there. I mean, I've just you know put in inductors to ground and resistors to ground to make damn sure that it doesn't damage my radios. But that voltage is there, and somehow or another, it involves thousands and thousands of feet of wire that are in the ground or above ground rather, 75 feet or so, 68 and 75 feet respectively, and this voltage is there from what I don't know, some sort of capacitive effect between the atmosphere and the earth, perhaps, who knows? But based on what I've just told you, what do you think we might be dealing with, and might it have any real-world use?
 
 [02:24:09] Charles Shults III:  
-And you know, we did talk about this on the first show that I did. Yes. Part of it is probably due to the space charge that is carried in the atmosphere. There's a field that builds up in the atmosphere between the ground and the sky, and this is where lightning comes from eventually. And so there's always some sort of a charge present, and that could be accumulating on the antenna. And I've thought about it since. And what you mentioned about measuring the AC and DC components with an oscilloscope reminds me that it's also very possible that your antenna is acting as a tuned system and picking up extremely low-frequency wavelengths.
+And you know, we did talk about this on the first show that I did.
+
+[02:24:12] Art Bell:  
+Yes.
+
+[02:24:12] Charles Shults III:  
+And part of it is probably due to the space charge that is carried in the atmosphere. There's a field that builds up in the atmosphere between the ground and the sky, and this is where lightning comes from eventually. And so there's always some sort of a charge present, and that could be accumulating on the antenna. And I've thought about it since. And what you mentioned about measuring the AC and DC components with an oscilloscope reminds me that it's also very possible that your antenna is acting as a tuned system and picking up extremely low-frequency wavelengths.
 
 [02:24:42] Art Bell:  
 Could be.
@@ -1761,8 +1785,23 @@ I had a full-scale. It was an actual Viking lander in my custody for about six m
 [02:40:58] Art Bell:  
 No kidding.
 
-[02:40:58] Charles Shults III:  
-That's probably the opportunity. Yeah. To see the sampling arm and all the hardware on it, I went over the thing in great detail because I had a lot of curiosity about it. That arm is a real piece of work. Yes. It's basically two pieces of sheet metal.
+[02:41:00] Caller 14:  
+That's probably-
+
+[02:41:00] Charles Shults III:  
+And I had the opportunity-
+
+[02:41:02] Caller 14:  
+Yeah.
+
+[02:41:02] Charles Shults III:  
+To see the sampling arm and all the hardware on it, I went over the thing in great detail because I had a lot of curiosity about it. That arm is a real piece of work.
+
+[02:41:11] Caller 14:  
+Yes.
+
+[02:41:11] Charles Shults III:  
+It's basically two pieces of sheet metal.
 
 [02:41:12] Caller 14:  
 It's a tape measure.
@@ -1990,7 +2029,13 @@ Phone is up.
 Okay, and turn off your radio, and then proceed.
 
 [02:49:12] Caller 19:  
-Yes. I was wondering why we're not using the black triangle-shaped craft in trying to get into outer space. What does he know about that? I am a patent holder of one of the black triangle-shaped craft.
+Yes. I was wondering why we're not using the black triangle-shaped craft in trying to get into outer space. What does he know about that?
+
+[02:49:25] Art Bell:  
+Hm.
+
+[02:49:25] Caller 19:  
+I am a patent holder of one of the black triangle-shaped craft.
 
 [02:49:27] Art Bell:  
 Okay. Well, that's pretty far out, question. A lot of people have been seeing black triangles that appear to defy gravity.

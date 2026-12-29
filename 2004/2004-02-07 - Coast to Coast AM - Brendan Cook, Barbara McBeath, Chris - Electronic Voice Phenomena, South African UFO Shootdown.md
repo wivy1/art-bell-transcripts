@@ -1853,22 +1853,40 @@ It could, and that would certainly be something that we would love to do. The on
 Gotcha. I gotcha. So you're in such a position because you know you really could be making a lot of money with this. I mean, you could write books. Oh, without a doubt. You could publish CDs. You could probably do a lot of things. One thing you can do is, for example, go on television. Have you done TV after doing this radio program? Have you been contacted by?
 
 [01:43:15] Brendan Cook:  
-We have been contacted by a few people. It's nothing that has been worked out or finalized on anything. Right. I mean, there's some things that are still kind of floating out there, and eventually something may happen with it.
+We have been contacted by a few people. It's nothing that has been worked out or finalized on anything.
+
+[01:43:23] Art Bell:  
+Right.
+
+[01:43:23] Brendan Cook:  
+I mean, there's some things that are still kind of floating out there, and -
+
+[01:43:26] Art Bell:  
+Sure.
+
+[01:43:26] Brendan Cook:  
+Eventually something may happen with it.
 
 [01:43:28] Art Bell:  
 Sure.
 
 [01:43:29] Brendan Cook:  
-But I mean, it's certainly something that we would look into. I don't know about as far as being paid for it. Maybe, you know, in exchange for equipment or having to go to investigations, travel to places to do investigations, things like that.
+But I mean, it's certainly something that we would look into. I don't know about as far as being paid for it. Maybe, you know, in exchange for equipment or -
+
+[01:43:39] Art Bell:  
+There you go.
+
+[01:43:39] Brendan Cook:  
+Having to go to investigations, travel to places to do investigations, things like that.
 
 [01:43:44] Art Bell:  
 Well, I do think it is important that you keep your 503c status intact, whatever it is, you know, so that people keep a healthy respect for what you're doing. Otherwise, it would be too easy to say.
 
 [01:43:58] Brendan Cook:  
-Oh, definitely.
+Oh, definitely. Yeah.
 
 [01:43:58] Art Bell:  
-Yeah, you know that already.
+Yeah, you know that already. Okay -
 
 [01:44:00] Brendan Cook:  
 I mean, there is no way we would accept money for doing this.

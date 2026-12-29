@@ -617,7 +617,19 @@ No question about it. It's going to be a really good movie.
 Yeah, we looked at it pixel by pixel, and we think we spotted us there on the bridge.
 
 [00:29:09] Art Bell:  
-Pixel by pixel, huh? Yeah. Well, Roland, baby, we're depending on you. All right, sir. Thank you. Take care. That's I don't know if you've seen it. If you've been to the movies, they're now showing it in the movie theaters. You know, as a tease, it is a hell of a trailer for The Day After Tomorrow, based in part on The Coming Global Superstorm. And so, obviously, there'll be much more about that. But we're all very anxiously waiting to see how it's going to turn out. East of the Rockies, you're on the air. Hello.
+Pixel by pixel, huh?
+
+[00:29:11] Caller 3 (Eric):  
+Yeah.
+
+[00:29:13] Art Bell:  
+Well, Roland, baby, we're depending on you. All right, sir. Thank you.
+
+[00:29:16] Caller 3 (Eric):  
+Bye.
+
+[00:29:17] Art Bell:  
+Take care. That's I don't know if you've seen it. If you've been to the movies, they're now showing it in the movie theaters. You know, as a tease, it is a hell of a trailer for The Day After Tomorrow, based in part on The Coming Global Superstorm. And so, obviously, there'll be much more about that. But we're all very anxiously waiting to see how it's going to turn out. East of the Rockies, you're on the air. Hello.
 
 [00:29:45] Caller 4:  
 Yeah. How you doing?
@@ -1206,10 +1218,10 @@ We are hoping that we can build in ethics.
 Ethics?
 
 [00:53:48] Ron Fink:  
-Yes. Have you read the three laws of robotics?
+Yes. Have you, have you read the robotics, the three bo-, three laws of robotics?
 
-[00:53:53] Art Bell:  
-Remind me of them. Not to hurt humans. That's one, right?
+[00:53:52] Art Bell:  
+The laws? Remind me of them. Not, not to hurt humans. That's one, right?
 
 [00:53:57] Ron Fink:  
 Science fiction great Isaac Asimov incorporated the three laws of robotics in all of his robotic stories, and I can't remember the three right off the top.
@@ -1533,7 +1545,13 @@ You mean DARPA inspectors or
 Yes, yes, a team of four DARPA inspectors came to our place.
 
 [01:06:25] Art Bell:  
-No kidding! Yeah, that must have been unnerving.
+No kidding!
+
+[01:06:26] Ron Fink:  
+Yeah.
+
+[01:06:26] Art Bell:  
+Now, that must have been unnerving.
 
 [01:06:29] Ron Fink:  
 It was interesting, to say the least.
@@ -1674,13 +1692,13 @@ Let me tell you why.
 Were you in touch with any of the other teams?
 
 [01:11:55] Ron Fink:  
-Yes. Yes.
+Yes.
 
-[01:11:57] Art Bell:  
-Okay.
+[01:11:56] Art Bell:  
+Yes. Okay.
 
-[01:11:58] Ron Fink:  
-And teams needed a venue. Many of them lost sponsors they had already gotten because DARPA had put them in the questionable status, the questionable category.
+[01:11:57] Ron Fink:  
+Yes. And the teams needed a venue. Many of them lost sponsors they had already gotten because DARPA had put them in the questionable status, the questionable category.
 
 [01:12:11] Art Bell:  
 And that was the last straw for the sponsors.
@@ -1707,7 +1725,13 @@ Well, oh, what a surprise!
 They did have to limit the field. They did have to make choices, and I have to respect DARPA for the thing that they started. But what we did is in November, when we saw this coming down the road.
 
 [01:13:10] Art Bell:  
-See Ron, you know what you should have done on your model on paper. You should have had a big damn gun on it. Yeah, I had a big gun on it, Ron. You'd be in.
+See, Ron, you know, you know what you should have done on, on your, on your model on paper?
+
+[01:13:15] Ron Fink:  
+Mm-hmm.
+
+[01:13:16] Art Bell:  
+You should have had a big damn gun on it. You'd have had a big gun on it, Ron, you'd be in.
 
 [01:13:21] Ron Fink:  
 There you go.
@@ -2829,13 +2853,13 @@ Trying to slide it by me. Well, actually, we don't want to achieve sentience unt
 Oh.
 
 [02:04:18] Ron Fink:  
-See, I don't want anybody to have to go back in time and kill my mother or anything like that.
+See, I don't want anybody to have to go back in time and kill my mother or anything like that, you know?
 
 [02:04:23] Art Bell:  
-You know. Well, yes.
+Well, yes.
 
 [02:04:26] Ron Fink:  
-We want this to be a safe and synergistic relationship, if it ever happens.
+We, we want this to be a safe and synergistic relationship, if it ever happens.
 
 [02:04:31] Art Bell:  
 You're telling me there are dangers, and maybe even big ones, in sentience.
@@ -3276,7 +3300,25 @@ All right, here we go. What about the cops? I mean, now that's no small matter. 
 Yes, in places where it had to do that. Yes.
 
 [02:30:50] Art Bell:  
-Like where there were signs that said 55 miles an hour, 45, 35, 25, school zone, 15, whatever. It would observe those.
+Like where there were signs-
+
+[02:30:52] Ron Fink:  
+Mm-hmm.
+
+[02:30:52] Art Bell:  
+That said-
+
+[02:30:53] Ron Fink:  
+Thirty-five?
+
+[02:30:53] Art Bell:  
+55 miles an hour, 45, 35, 25, school zone, 15-
+
+[02:30:58] Ron Fink:  
+Yes.
+
+[02:30:58] Art Bell:  
+Whatever. It would observe those.
 
 [02:31:00] Ron Fink:  
 Yes.

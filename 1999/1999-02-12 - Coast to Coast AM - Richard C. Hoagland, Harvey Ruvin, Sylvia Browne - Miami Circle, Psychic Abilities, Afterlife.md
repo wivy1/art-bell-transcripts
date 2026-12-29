@@ -1544,11 +1544,17 @@ Right.
 [02:19:59] Art Bell:  
 He may have lost someone he loved
 
-[02:20:02] Sylvia Browne:  
-Or whatever.
+[02:20:01] Sylvia Browne:  
+Or one, a loved one, or whatever.
 
 [02:20:03] Art Bell:  
-Something of that magnitude, and he may have said, "Look, I'll sell my soul to do this," and then somehow it turned out that
+Something of that magnitude, and he may have said, "Look, I'll sell my soul to do this."
+
+[02:20:06] Sylvia Browne:  
+Right.
+
+[02:20:06] Art Bell:  
+And then somehow it turned out that
 
 [02:20:09] Sylvia Browne:  
 He got it.

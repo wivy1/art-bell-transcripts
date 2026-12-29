@@ -1331,7 +1331,13 @@ Okay, let's go. SETI, in terms of radio SETI, right? Turns out, has it backwards
 Yes.
 
 [01:33:00] Edward A. Dames:  
-In Mexico. Oh yes, turns out looks like this plasma ball that is flitting back and forth in this man's backyard. That happens to be a tool that that is essentially a window, an opening through time, space by another race in a distant world. That particular one is a culture of creatures that look like upright newts. Upright newts on a gas giant planet, a planet that we could not survive at, and yet the technology that they use to project this particular tool, this window, to explore other worlds, is the same as other worlds exploring their world. It's standardized. It's a technology that's very advanced. They can use it to peer into our world, to look around like you would, let's say, a laser endoscopy, where you stick a device in a car engine or inside a human being and look around for a tumor.
+In Mexico.
+
+[01:33:00] Art Bell:  
+Oh yes.
+
+[01:33:01] Edward A. Dames:  
+Turns out looks like this plasma ball that is flitting back and forth in this man's backyard. That happens to be a tool that that is essentially a window, an opening through time, space by another race in a distant world. That particular one is a culture of creatures that look like upright newts. Upright newts on a gas giant planet, a planet that we could not survive at, and yet the technology that they use to project this particular tool, this window, to explore other worlds, is the same as other worlds exploring their world. It's standardized. It's a technology that's very advanced. They can use it to peer into our world, to look around like you would, let's say, a laser endoscopy, where you stick a device in a car engine or inside a human being and look around for a tumor.
 
 [01:34:03] Art Bell:  
 Yes.
@@ -1577,7 +1583,13 @@ Hi, John.
 Ed, are you aware of this object that is supposed to be in close proximity orbit around the sun?
 
 [01:53:44] Edward A. Dames:  
-I've heard the report. Yes. Then that's all.
+I've heard the report.
+
+[01:53:45] Art Bell:  
+Oh, yes.
+
+[01:53:46] Edward A. Dames:  
+And that's all.
 
 [01:53:48] Caller 3 (John):  
 Could you do us all a magnificent favor and do a remote view of it and find out what it is? Because I believe that it might be.

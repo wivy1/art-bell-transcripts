@@ -923,10 +923,10 @@ Bright yellow color, but it was hollow in the center. It felt like it was hollow
 Well. Generally, Jeremy, I've found that if you have a sample of something that is really anomalous, I can guarantee you that somebody will come along, Linda Moulton Howe, or somebody at that level who is interested in real science. And if they find that it's anomalous, they will get it to the right labs. I can promise you.
 
 [01:31:10] Jeremy Meador:  
-I know. I think they wanted like $3,000 or something like that to look at a similar sample from the Kingman UFO crash. I know he said he paid for it out of pocket. So after hearing that, I didn't even think
+I know. I think they wanted like $3,000 or something like that to look at a similar sample from the Kingman UFO crash. I know he said he paid for it out of pocket. So after hearing that, I didn't even think I -
 
 [01:31:23] Art Bell:  
-I. Oh, listen! Make no mistake, Jeremy. It's going to cost money to get it tested. What I'm saying, though, is if what you have is really anomalous, trust me. The people who count will find a way to get the money to get it done. No problem.
+Oh, it's - listen! Make no mistake, Jeremy. It's going to cost money to get it tested. What I'm saying, though, is if what you have is really anomalous, trust me. The people who count will find a way to get the money to get it done. No problem.
 
 [01:31:40] Jeremy Meador:  
 Yeah.
@@ -1223,13 +1223,19 @@ I said, "Would you like to speak to us? Would you like to ask us questions? We'd
 I don't think I could have done that. Honestly, I don't.
 
 [01:56:58] Caller 1 (Teresa Freilicher):  
-Well, we did not feel. Now, Mary's mother is in the front seat, crying hysterically, "Get in the car! Get in the car! I don't like this. I'm frightened." And Mary says, "Ma, shut up."
+Well, we did not feel. Now, Mary's mother is in the front seat, crying hysterically, "Get in the car! Get in the car!"
+
+[01:57:06] Art Bell:  
+Uh-huh.
+
+[01:57:07] Caller 1 (Teresa Freilicher):  
+"I don't like this. I'm frightened." And Mary says, "Ma, shut up." And, um, so -
 
 [01:57:14] Art Bell:  
-All right, listen. We're about out of time here. But what did the craft take off, or did you just drive away?
+All right, listen. We're about out of time here. But what did the craft take off, or did you just drive away, or -
 
-[01:57:21] Caller 1 (Teresa Freilicher):  
-This is the thing that was amazing. It just lifted straight up without making a sound, and then elevated as if to go up. But while it was with us, right in front of us, it wasn't. It wasn't. We weren't a foot from it. I mean, I could put my arm out and touch it. And it just lifted straight up, and then sort of took off, and as it took off, lights around it started circling, and different colors, and we could see people inside, and we waved goodbye.
+[01:57:19] Caller 1 (Teresa Freilicher):  
+Well, this is - this is the thing that was amazing. It just lifted straight up without making a sound, and then elevated as if to go up. But while it was with us, right in front of us, it wasn't. It wasn't. We weren't a foot from it. I mean, I could put my arm out and touch it. And it just lifted straight up, and then sort of took off, and as it took off, lights around it started circling, and different colors, and we could see people inside, and we waved goodbye.
 
 [01:58:02] Art Bell:  
 People, people, well, people, as in creatures.

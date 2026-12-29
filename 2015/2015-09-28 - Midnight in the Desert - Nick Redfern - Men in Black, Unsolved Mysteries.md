@@ -519,7 +519,13 @@ Well, you may have well done. I mean, people get quite disturbed when I've actua
 Yes, or you know, the thinking about it. I was doing research on the paranormal, and maybe that's like an invitation to come through the door. I don't know. Outside the country, Magus, is it?
 
 [01:37:43] Caller 4 (Magus):  
-Yes. Yes. Hi. Hello.
+Yes. Yes.
+
+[01:37:44] Art Bell:  
+Hi.
+
+[01:37:44] Caller 4 (Magus):  
+Hello.
 
 [01:37:45] Art Bell:  
 Where are you?
@@ -594,10 +600,16 @@ In Australia.
 In Australia. Okay.
 
 [01:42:57] Caller 5 (Peter):  
-Yep. All right. I rang up the other day about the disappearing watch off me son's wrist.
+Yep.
 
-[01:43:02] Art Bell:  
-Yes. Yes.
+[01:42:58] Art Bell:  
+All right. Tha-
+
+[01:42:58] Caller 5 (Peter):  
+I rang up the other day about the disappearing watch off me son's wrist.
+
+[01:43:01] Art Bell:  
+Oh yes. Yes, yes.
 
 [01:43:03] Caller 5 (Peter):  
 Peter from Bendigo.
@@ -957,7 +969,7 @@ Hi.
 Hello. Hello.
 
 [02:19:26] Caller 16 (Flippy):  
-Hello. Yes, can you hear me okay?
+Yes. Yes, can you hear me okay?
 
 [02:19:27] Art Bell:  
 I hear you. Yes, turn your device off, please.

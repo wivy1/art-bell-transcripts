@@ -928,7 +928,13 @@ All right. Well, you know, the question that we began with was: Are UFOs real?
 Well, you know, that's a very fundamental issue, and we're we feel we've researched that very thoroughly, and it's probably the most difficult research area we've ever undertaken because of all the screwball stuff that's out there. There's so many hoaxes, so much nonsense, and I've also was shocked to discover very well-funded disinformation in that area. But when you strip all that away, you're left with a residue that is really pretty undeniable.
 
 [01:05:45] Art Bell:  
-Okay, going back just a little bit, you guys absolutely concede, both of you, that there are people paid to disinform.
+Okay.
+
+[01:05:45] Chuck Missler:  
+Something is going on.
+
+[01:05:46] Art Bell:  
+Going, going back just a little bit, you guys absolutely concede, both of you, that there are people paid to disinform.
 
 [01:05:53] Chuck Missler:  
 Absolutely, absolutely, yes. I have. I got to speak carefully here, because I am not on any active clearances at the moment, but I have held them in the past, and because of my background, I work hard to honor those. I have friends in the classified community that have helped me.

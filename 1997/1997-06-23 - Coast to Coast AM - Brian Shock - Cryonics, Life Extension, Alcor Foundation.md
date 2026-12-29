@@ -1715,7 +1715,13 @@ Well, of course, I can't say exactly what there will be, but I think it's fair t
 Oh, she is.
 
 [02:23:52] Brian Shock:  
-Most of my friends are signed up. So they are. Yeah. So I won't.
+Most of my friends are signed up, so-
+
+[02:23:54] Art Bell:  
+Oh, they are?
+
+[02:23:55] Brian Shock:  
+Yeah. So I won't be coming back alone.
 
 [02:23:56] Art Bell:  
 So you would all come back and you'd come come back and hang out together.
@@ -2753,7 +2759,13 @@ Well, I suppose so. Of course, no one really knows how much time he has.
 Isn't that a fact? Isn't that a fact? And that brings up one last question, and that is: you don't know. So suppose you sign up for all of this, and then you are hit by an eighteen-wheeler, and there's nothing really left to cryonically preserve.
 
 [03:24:04] Brian Shock:  
-Mm-hmm. What would happen? Well, I mean, I wouldn't. I certainly wouldn't be any worse off than if I hadn't done this at all. If I.
+Mm-hmm. What would happen?
+
+[03:24:07] Art Bell:  
+Yeah.
+
+[03:24:07] Brian Shock:  
+Well, I mean, I wouldn't. I certainly wouldn't be any worse off than if I hadn't done this at all. If I.
 
 [03:24:15] Art Bell:  
 But what I mean is,

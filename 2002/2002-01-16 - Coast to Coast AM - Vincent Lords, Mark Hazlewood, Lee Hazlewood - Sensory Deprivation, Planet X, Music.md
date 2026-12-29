@@ -326,7 +326,25 @@ So then there's more of that than there is of weightlessness.
 Right. It's sort of like a dream, but it's kind of like I you couldn't really describe it as weightlessness because my mind is just 100% clear. It's not wow, this is weird. I'm levitating because the first time I did that, I told you I felt myself physically fall. I mean, I'm not floating 20 feet in the air, you know, 12 inches or whatnot. So it's hard to describe the feeling because my mind is 100% blank, and that's why I questioned my sanity. I was scared. I didn't know if this was a dream. What was going on until I did document it. I have had witnesses.
 
 [00:22:49] Art Bell:  
-Right. All right. Nine days buried alive. 12 days without food. Now this is going to do things to you, as we discussed earlier. It's going to do things to you. There's no question about it. Right. And I'm sure that your doctor warned you of that, didn't he?
+Right. All right. Nine days buried alive. 12 days without food. Now-
+
+[00:22:55] Vincent Lords:  
+Right.
+
+[00:22:55] Art Bell:  
+This is going to do things to you, as we discussed earlier. It's going to do things to you.
+
+[00:22:58] Vincent Lords:  
+Right.
+
+[00:22:58] Art Bell:  
+There's no question about it.
+
+[00:22:59] Vincent Lords:  
+Right.
+
+[00:23:00] Art Bell:  
+And I'm sure that your doctor warned you of that, didn't he?
 
 [00:23:03] Vincent Lords:  
 Absolutely.
@@ -977,13 +995,13 @@ The song was written for a Nancy TV special in '67, I think it was, and they had
 Huh.
 
 [00:59:04] Lee Hazlewood:  
-That's what he mailed, and I said that's end, E N D N. I said, you know, I'm a Southerner. I say in and end the same way.
+That's what he mailed, and I said that's end, E N D, end. I said, you know, I'm a Southerner. I say in and end the same way.
 
 [00:59:12] Art Bell:  
-Right. Oh, okay, then that's fine, Lee.
+Right.
 
-[00:59:14] Lee Hazlewood:  
-So it went right on by. It didn't make any difference.
+[00:59:12] Lee Hazlewood:  
+"Oh, okay, then that's fine, Lee." So it went right on by. It didn't make any difference.
 
 [00:59:16] Art Bell:  
 What about Phaedra?
@@ -2111,10 +2129,16 @@ The present line of the Atlantic Ocean, you mean, right?
 That's true. This seems to be a recurring theme here with the Hopis, Father Malachi Martin, Major Ed Dames. Many, many, and it seems like sometimes these dates come and go, and people say, "Ah, this is just another one." And I think what happens is that these people, legitimately through history, through sensitivity, through spiritualism, really, really see something coming. But what they don't see is the divine intervention that stops these things. And I think what the caller, about five callers ago, said, is very, very true. And I'd like to add that I think the lesson in all this may be just the knowledge that the impending doom is coming, and if people really don't want it to happen, and they are able to vibrate, let's say, with a higher being, I believe that this thing could come by here, and either not hit us, or not come by here, or that the poles can shift without that violent maneuver, in that the people at a certain latitude simply adopt the season of the opposite latitude below or above the equator. Right. And so I think that this one sounds very real because it shows up across the board. And in looking at Mark's website, you see all of the different names that has been called in the past. But I really believe that we're here for a higher purpose, and if we're meant to go, we're going to go. But I think that we are protected, and we don't really know everything about that. And I think that the lesson here may be just in the knowing that it's coming and how we react to that.
 
 [02:27:56] Art Bell:  
-Well, I look. I don't discount what you say at all, and I don't necessarily agree yet with Mark with regard to the surety of this event. But if I did, I would not discount what we've done here with experiments of the mind, and that it could be that that ultimate power that we talked about as a possibility when we did all these programs, the latest being the graphs. Oh my God, the graphs that human beings could affect such an event under some special circumstances. I would be the last to deny that. So there's a little bit of hope for somebody. Yeah, east of the Rockies. You're on the air with Mark Hazlewood. Hello, hello,
+Well, I look. I don't discount what you say at all, and I don't necessarily agree yet with Mark with regard to the surety of this event. But if I did, I would not discount what we've done here with experiments of the mind, and that it could be that that ultimate power that we talked about as a possibility when we did all these programs, the latest being the graphs. Oh my God, the graphs that human beings could affect such an event under some special circumstances. I would be the last to deny that. So there's a little bit of hope for somebody. Yeah, east of the Rockies. You're on the air with Mark Hazlewood. Hello.
 
 [02:28:46] Caller 11:  
-Hi. Yes, I was just thinking if it's accepted that this disaster is on course to happen, do you think it's possible that we could do a mass concentration to try to stop it?
+Hello.
+
+[02:28:46] Art Bell:  
+Hi.
+
+[02:28:47] Caller 11:  
+Yes, I was just thinking if it's accepted that this disaster is on course to happen, do you think it's possible that we could do a mass concentration to try to stop it?
 
 [02:28:58] Art Bell:  
 Same thing I just dealt with before you got on the air here.

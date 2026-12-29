@@ -670,10 +670,10 @@ Ah,
 The sun.
 
 [00:54:56] Art Bell:  
-Well, the sun, I guess. Yes. Well,
+Well, the sun, I guess. Yes.
 
 [00:54:58] Stan Deyo:  
-It does. It's the thermal and the electromagnetic and magnetic interaction, the solar wind, etc.
+Well, it does. It's the thermal and the electromagnetic and magnetic interaction, the solar wind, etc.
 
 [00:55:04] Art Bell:  
 Yes.
@@ -2448,10 +2448,10 @@ Pretty good. A couple things on the chupacabra.
 Oh, finally somebody says it correctly.
 
 [02:24:11] Caller 36 (Mike):  
-Yeah. Oh
+Yeah. Oh yeah.
 
 [02:24:12] Art Bell:  
-Yeah. Thank you. Good.
+Thank you. Thank you. Good.
 
 [02:24:13] Caller 36 (Mike):  
 I don't think Charlie Liberals got to worry too much about it because I believe they're larval Democrats.

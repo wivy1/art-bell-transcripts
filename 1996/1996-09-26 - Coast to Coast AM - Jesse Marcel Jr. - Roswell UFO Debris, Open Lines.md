@@ -2074,7 +2074,13 @@ Well, I hate to do it again. Maybe I will, though. I'll see if I can hunt up the
 If it sounds like a bunch of really quick beeps with a pause between them, that's what alarms sound like.
 
 [01:50:54] Art Bell:  
-Yeah, it was obviously looking for a response of some kind. Yeah. Uh huh. So that's my best guess. Thank you very much. So there you are. See, Alberta got a pretty good look. I thought Alberta would be about right. Now the Alaskans would have had a good look, had it not been for nearly total cloud cover over Fairbanks and Anchorage. First-time caller line, you're on the air. Hello.
+Yeah, it was obviously looking for a response of some kind.
+
+[01:50:58] Caller 16:  
+Yeah.
+
+[01:50:59] Art Bell:  
+Uh huh. So that's my best guess. Thank you very much. So there you are. See, Alberta got a pretty good look. I thought Alberta would be about right. Now the Alaskans would have had a good look, had it not been for nearly total cloud cover over Fairbanks and Anchorage. First-time caller line, you're on the air. Hello.
 
 [01:51:18] Caller 17:  
 Hi, Art Bell.
@@ -2319,7 +2325,13 @@ Jeff from Omaha.
 Yes, sir.
 
 [02:00:48] Caller 20 (Jeff):  
-On your Coral Castle. Yes. Remember the old series, In Search of Leonard Nimoy?
+On your Coral Castle.
+
+[02:00:49] Art Bell:  
+Yes.
+
+[02:00:49] Caller 20 (Jeff):  
+Remember the old series, In Search of Leonard Nimoy?
 
 [02:00:54] Art Bell:  
 Sure.
@@ -3302,7 +3314,13 @@ And it sounds like it's something that's going to be coming up on ABC.
 I'll look for it.
 
 [02:46:56] Caller 32:  
-Very, very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting.
+And it was very, very interesting. I caught I just caught the last you know like half hour of it.
+
+[02:47:01] Art Bell:  
+Sure.
+
+[02:47:01] Caller 32:  
+But it was very interesting.
 
 [02:47:03] Art Bell:  
 All right.
@@ -3374,7 +3392,13 @@ Right.
 And so it depends on the event. A lot of many times, I would prefer an event to occur, and for me to be able to digest and form my own opinion, so we can come and talk about it intelligently on the air. So I don't know. That's no kind of answer, but.
 
 [02:49:11] Caller 33 (Tim):  
-Well, yeah, it is. Yeah, and it makes a lot of sense. Quick story I'd like to relate to you. I loaned a copy of your book to my brother, whose boss started listening. Oh. And when you returned the book to my brother, he said, "I asked how he liked it, and he said, 'I I really enjoyed it. There was a lot of information that I didn't know, and I said, "Yeah, there is." And he said, "For example, I didn't know Art was a ham," and I said, "Oh, yeah. The more you listen to him, he's a real cut up. He is a ham." And he started laughing. He says, "No, I meant ham radio."
+Well, yeah, it is. Yeah, and it makes a lot of sense. Quick story I'd like to relate to you. I loaned a copy of your book to my brother, whose boss started listening.
+
+[02:49:23] Art Bell:  
+Oh.
+
+[02:49:23] Caller 33 (Tim):  
+And when you returned the book to my brother, he said, "I asked how he liked it, and he said, 'I I really enjoyed it. There was a lot of information that I didn't know, and I said, "Yeah, there is." And he said, "For example, I didn't know Art was a ham," and I said, "Oh, yeah. The more you listen to him, he's a real cut up. He is a ham." And he started laughing. He says, "No, I meant ham radio."
 
 [02:49:42] Art Bell:  
 Absolutely, buried in ham radio all my life, and Busman's Holiday. Thank you very much for the call. I'm radio here. Radio really has been my life. You know, you hear people say that kind of thing, but it really has been since I was old enough to begin taking my mom's appliances apart. I took a lot of appliances apart. I got in a lot of trouble about that. Since that moment, and that was shortly after I could walk, I have been fascinated by electronics, by radio, and my whole life has been devoted to that. And when I'm not doing it here, then I'm doing it elsewhere. For example, when I get off here in a few minutes, you know the show's about to come to an end. I have an antenna to fix. I have an N connector to put on some coax, and I hate N connectors. Hams will know what I'm talking about. They're horrible. So, one way or the other, I'm consistently involved in radio up to my neck. First-time caller line, you're on the air. Hello.

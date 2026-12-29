@@ -1022,7 +1022,13 @@ Sure, because it's a hard thing to believe, not until you've had the experience.
 Do you remember what embarked you originally on this journey?
 
 [00:51:53] James Van Praagh:  
-Sure, definitely. When I was a little boy, I was always able to see spirits and feel things, and see lights and colors around people. And so interesting that there were some people that see dark colors and shadows, and other people I would see bright, bright lights. And when I asked my mother when I was a kid, "What about these things?" Because, of course, being a child, you're not judging anything because you take things at face value. Sure. It is.
+Sure, definitely. When I was a little boy, I was always able to see spirits and feel things, and see lights and colors around people. And so interesting that there were some people that see dark colors and shadows, and other people I would see bright, bright lights. And when I asked my mother when I was a kid, "What about these things?" Because, of course, being a child, you're not judging anything because you take things at face value.
+
+[00:52:09] Art Bell:  
+Sure.
+
+[00:52:09] James Van Praagh:  
+It is.
 
 [00:52:14] Art Bell:  
 Sure.
@@ -2012,7 +2018,13 @@ I know I have not seen it.
 You probably should begin watching. This really it really is quite something. I was going to get solicit your opinion of it, but I guess I'll have to wait till next season. Okay. So that is developing your psychic ability. Doing that exercise, for example, before bedtime, or is there more to developing one psychic?
 
 [02:02:48] James Van Praagh:  
-Oh, sure. I mean, people can do it and have fun with it. I mean, why not have fun with it? Part of it is have amusement and joy in one's work. I mean, I used to when I first started this work, I was developing my psychic ability in fun, wonderful ways. It's your intuition. It's using that muscle, and the more you use it, the more developing it becomes. The more you develop it, and do it in fun ways. For instance, let's say you have a meeting with someone at work. Yes. You've never met the person before.
+Oh, sure. I mean, people can do it and have fun with it. I mean, why not have fun with it? Part of it is have amusement and joy in one's work. I mean, I used to when I first started this work, I was developing my psychic ability in fun, wonderful ways. It's your intuition. It's using that muscle, and the more you use it, the more developing it becomes. The more you develop it, and do it in fun ways. For instance, let's say you have a meeting with someone at work.
+
+[02:03:09] Art Bell:  
+Yes.
+
+[02:03:09] James Van Praagh:  
+You've never met the person before.
 
 [02:03:14] Art Bell:  
 Right.

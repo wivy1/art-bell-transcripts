@@ -386,7 +386,7 @@ Okay, I think I can do that.
 All right, because I just might be missing something. West of the Rockies, you're on the air with Mel, who's got the hole in Washington. Hello. Hello. Do you have any questions for Mel? Hello. Okay. Well, I guess that guy gave up. East of the Rockies, you're on the air with Mel. Hello.
 
 [00:16:30] Caller 1:  
-Hello. Oh, you got a guest now.
+Hello. Oh, you got a- you got a guest now?
 
 [00:16:32] Art Bell:  
 I did. Well, I mean, sort of.
@@ -1433,10 +1433,10 @@ No. Tell me about it. What kind of airplane is it?
 Well, it's a Long-EZ. It's got 120 horsepower, Lycoming in it. But we had it bored, stroked, and fixed it up a little bit. It usually flies around 140s, 160 indicated airspeed. I'm right now at 7,000 feet. You know where this place called Indian Springs is?
 
 [00:56:23] Art Bell:  
-Indian Springs, yes. Yeah.
+Indian Springs, yes.
 
-[00:56:26] Caller 12 (Jimmy Joe):  
-Well, I've been flying now for about 45, 49 minutes here between Beatty, is that what you call it, in Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site or Nellis Air Force Base.
+[00:56:25] Caller 12 (Jimmy Joe):  
+Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty, is that what you call it, in Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site or Nellis Air Force Base.
 
 [00:56:44] Art Bell:  
 Listen.
@@ -2903,7 +2903,13 @@ Yeah, if you could maybe clarify one. I heard the last part of his call.
 Oh, all right. Well, then thank you for the call. But obviously, you're not going to be able to reasonably comment on it. I swear I'd play it back if I had the ability to do that. I should have recorded it so I could do exactly that. Darn. Well, we do have it of course at the network and it could be played back from there, but not tonight as the recording continues. East of the Rockies, you're on the air. Hello.
 
 [02:04:04] Caller 22 (Mike):  
-Hi. Hi. Mike from Flint.
+Hi.
+
+[02:04:05] Art Bell:  
+Hi.
+
+[02:04:05] Caller 22 (Mike):  
+This is Mike from Flint.
 
 [02:04:06] Art Bell:  
 Hello, Mike.
@@ -2981,7 +2987,13 @@ Okay.
 And you're going to have to sit for a while. Just relax. Let me do a little work here, and we'll get to those stories.                    Now, this came from a tabloid of some kind.
 
 [02:11:07] Caller 23 (Sky):  
-No, not a tabloid. No. No, there's a long time been floating around stories about what is it? Well, the.
+No, not a tabloid. No. No, there's a long time been floating around stories about what we call the Honey Island Swamp Monster.
+
+[02:11:16] Art Bell:  
+What is it?
+
+[02:11:17] Caller 23 (Sky):  
+Well, the- uh, basically-
 
 [02:11:18] Art Bell:  
 By the way, is your radio on, sir?
@@ -3287,10 +3299,22 @@ Hello, Mr. Bell. Bell.
 Hi.
 
 [02:29:15] Caller 27:  
-I had a kind of a folklore story from the Philippines. It has to do kind of with the chucacabra.
+I had a kind of a folklore story
+
+[02:29:18] Art Bell:  
+All right.
+
+[02:29:18] Caller 27:  
+from the Philippines. It has to do kind of with the chucacabra
 
 [02:29:22] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:29:22] Caller 27:  
+type thing.
+
+[02:29:22] Art Bell:  
+Yes. Mm-hmm.
 
 [02:29:23] Caller 27:  
 Over in the Philippines, they have what's called the manananggal. Have you ever heard of it?
@@ -3875,7 +3899,13 @@ So I can understand why they would not make it public.
 Right. Right.
 
 [03:09:28] Art Bell:  
-Now a lot of years have gone by, but you've got to wonder if that sort of thing is still going on today.
+Now a lot of years have gone by.
+
+[03:09:31] Robert Salas:  
+Mm-hmm.
+
+[03:09:32] Art Bell:  
+But you've got to wonder if that sort of thing is still going on today.
 
 [03:09:40] Robert Salas:  
 Right. Well, the point is, if the point is, the public needs to be involved in the debate as to what we ought to do about this. In other words, if we have been visited by these objects from not from this planet, the public ought to be able to enter into the debate as to exactly what we ought to do about it. It should not be in the hands of a small group of military intelligentsia or whoever has this information, and they can do pretty much what they want about it, whatever it is. If this is a threat to our, you know, to all of us, we ought to know about it, be able debate it and talk about it.

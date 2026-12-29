@@ -1141,7 +1141,7 @@ Please do.
 Might do that.
 
 [00:55:13] Art Bell:  
-Anyway, that's it's a bullet. I mean, here they are. Boom, just dumped on us like that, and they are high res, right?
+Anyway, that's- it's a bulletin, folks. I mean, here they are. Boom, just dumped on us like that, and they are high res, right?
 
 [00:55:19] Richard C. Hoagland:  
 They are very high res, and I've had a chance to look at some of the details, and there are exquisitely interesting and enigmatic features. And at that point, I'm going to turn this over to Tom Van Flandern because, unlike me, he's had about 24 hours to look at these pictures, to enlarge some of the objects, to actually do sectional enhancements, and he has some news.

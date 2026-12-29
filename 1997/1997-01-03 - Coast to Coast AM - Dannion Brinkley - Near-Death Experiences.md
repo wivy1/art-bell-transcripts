@@ -1995,7 +1995,10 @@ Hi, Dannion. Hi, Art.
 Hi.
 
 [02:49:09] Caller 11 (Sun Spirit):  
-This is Sun Spirit calling from Boulder, Colorado. Yes.
+This is Sun Spirit calling from Boulder, Colorado.
+
+[02:49:11] Art Bell:  
+Yes.
 
 [02:49:12] Dannion Brinkley:  
 Hi, Sun Spirit.

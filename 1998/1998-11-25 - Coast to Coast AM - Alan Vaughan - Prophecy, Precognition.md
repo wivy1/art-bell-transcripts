@@ -1873,13 +1873,25 @@ Well, look, I...
 Not the flesh and bone.
 
 [02:27:13] Art Bell:  
-Look, I firmly believe that our conscious brains we don't know a whole lot about. In fact, we probably know a fraction of what we ought to know about what our brains are capable of doing. And who's to say that what happened to me is not a function of a living, conscious, working brain? But that is not. I can't extend that to automatically include a life that follows this one, a soul, an immortal soul. Oh, yes, but that goes along with the Big G, God.
+Look, I firmly believe that our conscious brains we don't know a whole lot about. In fact, we probably know a fraction of what we ought to know about what our brains are capable of doing. And who's to say that what happened to me is not a function of a living, conscious, working brain? But that is not. I can't extend that to automatically include a life that follows this one,
+
+[02:27:49] Alan Vaughan:  
+No, well, no, I didn't, I didn't ask you about that.
+
+[02:27:49] Art Bell:  
+a soul, an immortal soul. Oh, yes, but
+
+[02:27:52] Alan Vaughan:  
+That's another question.
+
+[02:27:53] Art Bell:  
+that goes along with the Big G, God.
 
 [02:27:55] Alan Vaughan:  
-That's related,
+That's related, yeah.
 
 [02:27:56] Art Bell:  
-Yeah, yeah. So, I have a great deal of respect for what our living brains can do, but I have not yet made the extension to be able to accept a life following this one in existence of reincarnation, a whatever may lie over on the other side. I have not yet made that connection. How have you?
+Yeah. So, I have a great deal of respect for what our living brains can do, but I have not yet made the extension to be able to accept a life following this one in existence of reincarnation, a whatever may lie over on the other side. I have not yet made that connection. How have you?
 
 [02:28:20] Alan Vaughan:  
 Well, by experiencing entities on the other side. Now, when I first began doing research on this question in England in 1967, there were three mediums that told me that one day I would channel an entity, a Chinese entity named Li Sung. I said over my dead body. I mean, I was scared to death of the whole idea. Then 15 years later, it happens spontaneously while I was teaching a psychic seminar, or actually afterward. And he became. It was a wonderful feeling, though it was a feeling of shared consciousness.

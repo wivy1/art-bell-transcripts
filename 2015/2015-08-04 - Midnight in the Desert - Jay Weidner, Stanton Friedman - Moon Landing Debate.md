@@ -696,7 +696,7 @@ Well, isn't that true?
 Yeah. You don't want people to know because whoops, look what we did. Sorry about that, folks. You know, I.
 
 [01:18:06] Jay Weidner:  
-So I can understand though. Is you're saying that Philip Corso is not correct and we didn't have all these.
+So, well, what I'm trying to understand, though, is you're saying that Philip Corso is not correct and we didn't have all these.
 
 [01:18:13] Stanton Friedman:  
 Yes, I certainly am saying that Corso is not correct. I've written about Corso. I've got an article that I sent to people, Fraud and Ufology, and I focus on. Well, let me give you. Let me be specific. I don't want to just cast aspersions.

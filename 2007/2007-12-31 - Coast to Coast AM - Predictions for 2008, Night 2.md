@@ -256,10 +256,16 @@ Yes, you are.
 This is my first time calling. I just do you remember when the space shuttle burned up coming in?
 
 [00:15:51] Art Bell:  
-Yes. You know, predominantly over Texas, I believe.
+Yes.
+
+[00:15:51] Caller 4 (Neil):  
+You know, I-
+
+[00:15:52] Art Bell:  
+Over, predominantly over Texas, I believe.
 
 [00:15:54] Caller 4 (Neil):  
-Yeah, I knew that was going to happen about two weeks before.
+Yeah, I, I knew that was going to happen about two weeks before.
 
 [00:15:58] Art Bell:  
 Doesn't count unless you said it.
@@ -1989,16 +1995,16 @@ Yeah,
 I see. All right. And what about taxes?
 
 [01:40:56] Caller 40 (Peter):  
-Not too sure. I just saw it in a dream. It was a newspaper headline in a dream.
+Not too sure. I just saw it in a dream. It was a newspaper headline in a dream, so-
 
 [01:41:01] Art Bell:  
-So, okay. So that it wasn't a nightmare. It was a dream.
+Okay. So that, that it wasn't a nightmare. It was a dream.
 
 [01:41:04] Caller 40 (Peter):  
 It was a dream. Yeah.
 
-[01:41:06] Art Bell:  
-Sorry. All right. Thank you very much, and take care. That will be prediction number 95. And to the international line, you're on the air.
+[01:41:05] Art Bell:  
+Uh-huh. Sorry. All right. Thank you very much, and take care. That will be prediction number 95. And to the international line, you're on the air.
 
 [01:41:16] Caller 41 (Jerry):  
 Art.

@@ -1778,7 +1778,13 @@ Well, that's a lot of people who, when you touch on subjects like religion, are 
 There's a lot of people who are dying to talk about it and are not happy with it.
 
 [02:50:37] Art Bell:  
-Or maybe they've been afraid to talk about it. Sure. Sure. Well, all right. I will look forward to our next interview because surely there will be one. In the meantime, thank you, my friend.
+Or maybe they've been afraid to talk about it.
+
+[02:50:38] Bart Kosko:  
+Sure.
+
+[02:50:39] Art Bell:  
+Sure. Well, all right. I will look forward to our next interview because surely there will be one. In the meantime, thank you, my friend.
 
 [02:50:46] Bart Kosko:  
 Thank you.

@@ -1328,7 +1328,13 @@ I agree with you, 100%. You're not going to get any argument with me if somebody
 Yeah. Yep. Yeah. There'll be weak spots, of course. And then I don't think we need the oil out of the Middle East anymore. I would try and gradually stop invading countries there and let the Russians run things. It's their backyard. Let's let them take a lead, and I'm sure Putin would jump at that if we went over. He has jumped
 
 [01:54:51] Art Bell:  
-At that. He has jumped at it, but he at the time he said, "Let the Russians go bomb the hell out of ISIS." Right, right. The trouble is that they're not bombing ISIS.
+At that. He has jumped at it, but he at the time he said, "Let the Russians go bomb the hell out of ISIS." Right?
+
+[01:55:00] Caller 11 (Dale):  
+Right.
+
+[01:55:00] Art Bell:  
+The trouble is that they're not bombing ISIS.
 
 [01:55:04] Caller 11 (Dale):  
 Yeah, yeah. They're helping us to death.

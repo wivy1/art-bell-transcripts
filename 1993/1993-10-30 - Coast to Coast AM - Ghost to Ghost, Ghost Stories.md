@@ -130,7 +130,13 @@ Oh, that's very unnerving.
 Suddenly, be in the shower soaping up and feel the brush of another body next to you.
 
 [00:24:12] Caller 2:  
-Real sensation of something or somebody, and you quickly look out the curtain and no one's there. You quickly lather off and say, "But I know I did." But here again, I oh well, I guess it's my mind. Well, everyone was experiencing these things, but no one told anybody. I didn't for the specific purpose. I didn't want to scare the children. They didn't tell me, thinking as a child, think that if they told me it would come true.
+A real
+
+[00:24:12] Art Bell:  
+Oh, no.
+
+[00:24:12] Caller 2:  
+sensation of something or somebody, and you quickly look out the curtain and no one's there. You quickly lather off and say, "But I know I did." But here again, I oh well, I guess it's my mind. Well, everyone was experiencing these things, but no one told anybody. I didn't for the specific purpose. I didn't want to scare the children. They didn't tell me, thinking as a child, think that if they told me it would come true.
 
 [00:24:39] Art Bell:  
 Right.

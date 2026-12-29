@@ -2305,7 +2305,13 @@ Yeah, this is George in North Hills.
 Hello.
 
 [02:01:21] Caller 10 (George):  
-I was up in Bristlecone, about maybe two months ago, and I had my dogs with me in my truck, and I was just. It was out. It was. It was about 11:30 at night. My dog started growling, and then I could feel something really big was like breathing down my back.
+I was up in the Bristlecones about maybe two months ago.
+
+[02:01:25] Art Bell:  
+Uh-huh.
+
+[02:01:26] Caller 10 (George):  
+And I had my dogs with me in my truck, and I was just. It was out. It was. It was about 11:30 at night. My dog started growling, and then I could feel something really big was like breathing down my back.
 
 [02:01:45] Rob Riggs:  
 Oh man!

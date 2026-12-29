@@ -2061,7 +2061,13 @@ you know, his life story unfolded and it was really cool.
 Yeah, he was on the tour bus talking to you.
 
 [02:35:10] Art Bell:  
-That's right. That's right. Yeah. In fact, that's where he spent most of his life. Actually.
+That's right. That's right.
+
+[02:35:11] Caller 22 (John):  
+Yep. Yep.
+
+[02:35:12] Art Bell:  
+In fact, that's where he spent most of his life. Actually.
 
 [02:35:14] Caller 22 (John):  
 Huh. Speaking of ’97, also,

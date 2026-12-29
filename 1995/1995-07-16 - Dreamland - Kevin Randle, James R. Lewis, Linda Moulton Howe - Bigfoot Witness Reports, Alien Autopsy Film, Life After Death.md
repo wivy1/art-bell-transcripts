@@ -772,7 +772,13 @@ So do I. Let's discuss for a second the other side. What is your best guess? The
 Well, again, again, I don't normally talk about my own beliefs, but well, I guess, I guess, I think, I personally, I think in terms of different planes or levels or dimensions of reality that are separated from each other by what we might call a different vibratory rate.
 
 [00:51:36] Art Bell:  
-Okay, this comes very close to. Are you familiar with Dr. Monroe and the Monroe Institute? I have interviewed Dr. Monroe, and that is more or less what he believes that there there are levels,
+Okay, this comes very close to. Are you familiar with Dr. Monroe and the-
+
+[00:51:42] James R. Lewis:  
+Yeah.
+
+[00:51:42] Art Bell:  
+Monroe Institute? I have interviewed Dr. Monroe, and that is more or less what he believes that there there are levels,
 
 [00:51:49] James R. Lewis:  
 Yeah,
@@ -828,7 +834,13 @@ Talk 102.
 The computer has spawned a new medium that blends text, sound, pictures, and video. I'm Jim.
 
 [00:58:51] James R. Lewis:  
-You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is a major factor in traditional societies.
+You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious.
+
+[00:59:01] Art Bell:  
+Yes.
+
+[00:59:03] James R. Lewis:  
+And so, certainly, that is a major factor in traditional societies.
 
 I don't know. I mean, I guess where I tend to believe in magic is not in not in what we normally think of as magic, but more in terms of creative visualization. I mean, I think that the studies I've seen of people who are sick, for example, have something wrong with their foot, and if they visualize their foot being well, it gets better. Or if they, you know, are sending healing thoughts to somebody, they that's much more difficult to measure. I think that those that somehow those thoughts have an impact. It's as if thoughts or ideations- it's almost like you send out an energy. hard for me to.
 

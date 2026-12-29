@@ -1487,7 +1487,13 @@ Hello again, gentlemen. I'm in Romania.
 Okay, Romania. Go ahead.
 
 [01:42:13] Caller 11 (Magus):  
-I have a general question for all of you. Yes. Do you think that because the government allows discussions and talk shows about conspiracies, that people are less likely to give them a second thought? Do you think people just like living in denial of certain things?
+I have a general question for all of you.
+
+[01:42:18] Art Bell:  
+Yes.
+
+[01:42:19] Caller 11 (Magus):  
+Do you think that because the government allows discussions and talk shows about conspiracies, that people are less likely to give them a second thought? Do you think people just like living in denial of certain things?
 
 [01:42:36] Art Bell:  
 What a good, what a really good question. Actually, it's yeah, that's an excellent question.

@@ -71,13 +71,19 @@ He does.
 Yes. It says, "The Lord said, 'If as one people speaking the same language, have begun to do this, then nothing they plan to do will be impossible for them.'"
 
 [00:31:35] Art Bell:  
-Huh? That's why.
+Huh? That's wild.
 
 [00:31:37] Caller 1 (Sean):  
 That was referring to the Tower of Babel.
 
 [00:31:38] Art Bell:  
-That is wild. Yes, sir. Well, I again, you know, maybe it's God. I would never say otherwise. And maybe it's the will of man in conjunction with God. I don't know. There's so many, you know, there's so many ways that you can think about it. But the mass concentration of the will of man seems to do things. I've seen the weather change, sir. I've seen things that would curl your hair. We've done it on this program. I haven't done it for years because I started to get scared of what I was doing.
+That is wild.
+
+[00:31:40] Caller 1 (Sean):  
+Yes, sir.
+
+[00:31:41] Art Bell:  
+Well, I, I again, you know, maybe it's God. I would never say otherwise. And maybe it's the will of man in conjunction with God. I don't know. There's so many, you know, there's so many ways that you can think about it. But the mass concentration of the will of man seems to do things. I've seen the weather change, sir. I've seen things that would curl your hair. We've done it on this program. I haven't done it for years because I started to get scared of what I was doing.
 
 [00:32:13] Caller 1 (Sean):  
 Well, yeah, God was saying specifically that it's a power inherent in man. That if we all collectively put our will to anything, we will accomplish it.
@@ -370,7 +376,7 @@ In some places, you know it depends on where you are. Anyway, they a bunch of th
 I'm going to interview Dean Radin soon.
 
 [00:57:22] Richard C. Hoagland:  
-Ah, well, Dean, you actually or Costa's had on when you've not been there. One of his deputies, a very bright gal, who is part of their ESP project or has founded their ESP project or is director of it or whatever. Anyway, these people all kind of had like minds, and beginning about 1996 in December '96, as I piece together the history, they had a few informal meetings where they kind of wanted to know, based on the paradigm of a guy named Pierre de Chardin. Have you ever heard of him?
+Ah, well, Dean, you actually or Costa's had on when you've not been there. One of his deputies, a very bright gal, who is part of their ESP project or has founded their ESP project or is director of it or whatever. Anyway, these people all kind of had like minds, and beginning about 1996 in December '96, as I piece together the history, they had a few informal meetings where they kind of wanted to know, based on the paradigm of a guy named Teilhard de Chardin. Have you ever heard of him?
 
 [00:57:54] Art Bell:  
 I've heard the name. Yes.
@@ -1332,7 +1338,13 @@ It's a public fact.
 It's his office. HHS fax number, Health and Human Services. Remember, he is the guy who was front and center in the war on terrorism on the home front. You know, under the president, who is basically, you know, he sits in front of these committees and says, "We're ready to respond," and the senators say, "You know, will you still love me if I tell you I don't believe you?"
 
 [02:12:26] Art Bell:  
-So say, drop the nanobomb now. Exactly.
+So say, drop the nanobomb now.
+
+[02:12:28] Richard C. Hoagland:  
+Exactly.
+
+[02:12:29] Art Bell:  
+Yeah.
 
 [02:12:29] Richard C. Hoagland:  
 Now, I would also recommend, as per our previous extraordinarily successful results with NASA, that you simultaneously send the same fax to a whole list of people, and we have them on the website. You know, Capitol Hill senators, congressmen, the White House, the president, of course, you know, he's not aware of this, but the media is very important. Remember, the media now are on the front line of this war. Peter Jennings has had staff people sick. You know, Dan Rather today said that he had a very valued staff person that's down with this.

@@ -215,7 +215,13 @@ Precisely. And if we're to believe the text, that's precisely what happened. And
 All right, we will do that. We're getting close to the bottom of the hour. Percentage-wise, do you know how many people it took to start the American Revolution?
 
 [00:19:21] Gregg Braden:  
-Do I know? Huh. I know it took just a handful.
+Do I know?
+
+[00:19:21] Art Bell:  
+Uh-huh.
+
+[00:19:22] Gregg Braden:  
+I know it took just a handful.
 
 [00:19:23] Art Bell:  
 Ah, nowhere near 20%, Gregg.
@@ -1126,7 +1132,13 @@ This was the belief before, Art, and this is what's different. It goes beyond th
 Sure.
 
 [01:27:06] Gregg Braden:  
-We change pH in our brain. We change ion potential across the cell walls. Absolutely. That's a technology. Because as we choose very specific kinds of thoughts and emotions, we're choosing the chemistry of our bodies. That is where we tie back into the ancient traditions. Because I believe in the only words they knew, 1,500, 2,000, 2,500 years ago, or even older. They left us the codes, literally the equations of logic and emotion that would allow us to enable these genetic links in our bodies and successfully carry us through this time in human history. That this pivotal point in human history.
+We change pH in our brain. We change ion potential across the cell walls.
+
+[01:27:11] Art Bell:  
+Absolutely.
+
+[01:27:11] Gregg Braden:  
+That's a technology. Because as we choose very specific kinds of thoughts and emotions, we're choosing the chemistry of our bodies. That is where we tie back into the ancient traditions. Because I believe in the only words they knew, 1,500, 2,000, 2,500 years ago, or even older. They left us the codes, literally the equations of logic and emotion that would allow us to enable these genetic links in our bodies and successfully carry us through this time in human history. That this pivotal point in human history.
 
 [01:27:51] Art Bell:  
 Let's take another specific to talk about for a second.

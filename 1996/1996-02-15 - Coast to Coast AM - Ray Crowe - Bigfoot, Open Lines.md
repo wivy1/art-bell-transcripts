@@ -1493,16 +1493,22 @@ Well, it just doesn't seem like anybody. It's not that there aren't good candida
 Nobody, nobody sets you on fire.
 
 [02:18:21] Caller 16:  
-Yeah, exactly, exactly. It's not like they're not. I mean, a lot of them have conviction keys and, you know, mechanics, but that.
+Yeah, exactly, exactly. It's not like they're not. I mean, a lot of them have conviction, Keyes and, you know, Buchanan, but that-
 
 [02:18:34] Art Bell:  
-There's no overwhelmingly strong, obvious,
+There's no overwhelmingly strong, obvious-
 
 [02:18:37] Caller 16:  
-Exactly
+Exactly.
 
 [02:18:37] Art Bell:  
-Candidate. All right. Well, thank you. You actually said that very well by stumbling around and not being able to find the words, you really said it very well. For many of us, Keyes is a candidate of the future, or he's a vice president for somebody. Maybe even now. Maybe the best move Buchanan would make would be to immediately court Keyes if you want to. If you want to turn back any allegations of, you know, racism or anti-Semitism or that certainly would go a long way toward doing that. That'd be a good political move. I repeat that I really don't enjoy what has occurred yesterday. Not so much the allegations about Pratt, but the way it was handled by the Buchanan campaign. And I believe Pat Buchanan. You know, people are sending texts saying, "Well, they did it." I'm not that naive. The stakes are enormous. You know, whether there's anything to the allegations or not, the stakes are enormous. And to imagine the candidate did not have a part in the decision to allow Pratt to leave for whatever stated reason is just way too naive for my taste.
+Candidate.
+
+[02:18:38] Caller 16:  
+Exactly.
+
+[02:18:38] Art Bell:  
+I- All right. Well, thank you. You actually said that very well by stumbling around and not being able to find the words, you really said it very well. For many of us, Keyes is a candidate of the future, or he's a vice president for somebody. Maybe even now. Maybe the best move Buchanan would make would be to immediately court Keyes if you want to. If you want to turn back any allegations of, you know, racism or anti-Semitism or that certainly would go a long way toward doing that. That'd be a good political move. I repeat that I really don't enjoy what has occurred yesterday. Not so much the allegations about Pratt, but the way it was handled by the Buchanan campaign. And I believe Pat Buchanan. You know, people are sending texts saying, "Well, they did it." I'm not that naive. The stakes are enormous. You know, whether there's anything to the allegations or not, the stakes are enormous. And to imagine the candidate did not have a part in the decision to allow Pratt to leave for whatever stated reason is just way too naive for my taste.
 
 [02:20:34] Art Bell:  
 West of the Rockies, you're on the air.

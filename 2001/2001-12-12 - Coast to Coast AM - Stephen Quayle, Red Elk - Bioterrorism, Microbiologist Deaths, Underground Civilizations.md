@@ -197,7 +197,13 @@ And so they're going to sit him down, and I'm sure the CIA does a version of goo
 Well, I would think that information, but again, you know, remember they went to him prior to this, okay? They were, you know, interrogating him prior to all of these revelations, and they obviously had reason to believe he had some form of information because if he were just, quote, the American guy who is fighting for the Taliban as a Muslim convert, okay, that's one thing. But what did he know, and when did he know it, and why did they send two of their field agents to debrief him? That's an interesting. That's an interesting. What would you say? Question mark. And now it's interesting because again, one group of people is saying, listen, he's too low on the totem pole, he wouldn't know anything. The other group is saying they're all totally compartmentalized in Al Qaeda, and it's on a need-to-know basis.
 
 [00:18:50] Art Bell:  
-Well, yes, but our government, contrary to what some people say, they're not dummies. And if he were so low on the totem pole that his warnings meant nothing, then the U.S. government, based on his warnings, apparently would not have issued a warning that something might be about to happen. Wouldn't you think? Exactly. Yeah, yeah, yeah. Exactly. All right, hold on. We're at the bottom of the hour. So somebody's aerosolized Ebola. 140 camps along the Pakistan-Afghan border. 140 camps full of Ebola victims. Gee, I wonder what we're not being told. From the high desert, this is Coast to Coast AM. All right, I've got a fast blaster here, who I think effectively sums up what should be a question, and that is, Stephen, with a story as big as the one you're breaking here tonight. 140 camps, for God's sake, with Ebola victims. That's a big story. And somebody asked me last how could the press, not you know the mainstream press, not be all over this?
+Well, yes, but our government, contrary to what some people say, they're not dummies. And if he were so low on the totem pole that his warnings meant nothing, then the U.S. government, based on his warnings, apparently would not have issued a warning that something might be about to happen. Wouldn't you think?
+
+[00:19:13] Stephen Quayle:  
+Exactly.
+
+[00:19:14] Art Bell:  
+Yeah, yeah, yeah. Exactly. All right, hold on. We're at the bottom of the hour. So somebody's aerosolized Ebola. 140 camps along the Pakistan-Afghan border. 140 camps full of Ebola victims. Gee, I wonder what we're not being told. From the high desert, this is Coast to Coast AM. All right, I've got a fast blaster here, who I think effectively sums up what should be a question, and that is, Stephen, with a story as big as the one you're breaking here tonight. 140 camps, for God's sake, with Ebola victims. That's a big story. And somebody asked me last how could the press, not you know the mainstream press, not be all over this?
 
 [00:20:30] Stephen Quayle:  
 Well, first of all, they weren't over it. And if you remember when Keith put it, your webmaster put it up. He, you know, the sources that I got it from were right there.
@@ -482,7 +488,13 @@ Yes, it is. It actually, I have to revamp what I just said. Over two thousand ye
 Over two thousand. Over 2,000 years.
 
 [00:44:33] Red Elk:  
-Yes. That in my training as an inner Heyoka, this is my main society. It takes many, many more years to be an inner Heyoka than to be a standard, if you want to call that, medicine person. And most medicine people will train all seven, sometimes even 14 years, and Cherokee, 17 years. Wow! And that's a long time to be trained before you go out to do your work.
+Yes. That in my training as an inner Heyoka, this is my main society. It takes many, many more years to be an inner Heyoka than to be a standard, if you want to call that, medicine person. And most medicine people will train all seven, sometimes even 14 years, and Cherokee, 17 years.
+
+[00:45:05] Art Bell:  
+Wow!
+
+[00:45:05] Red Elk:  
+And that's a long time to be trained before you go out to do your work.
 
 [00:45:09] Art Bell:  
 It certainly is.

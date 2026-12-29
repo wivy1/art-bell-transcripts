@@ -1028,7 +1028,13 @@ I believe right in that area of the country.
 Yeah. Okay. Yes, I know who you're speaking of. Yes.
 
 [02:10:34] Caller 11 (Mark):  
-Yeah. He's referred to as a smuggler also, in certain circles. And he, after a year's torture, after he got caught smuggling Bibles across the Iron Curtain, he came to the United States and began having what he described as visits from the archangel Gabriel. And in one vision that he was shown, the archangel Gabriel took him above the Earth and showed him the part of it that the United States lied upon. And he saw nuclear. First, there was a he saw radio towers and the signal stopped in the radio towers, and he took that symbolically to mean all communications. And then he saw nuclear clouds on various parts of the continent or the United States here, and also I've always understood that George Washington had the same vision and wrote about it in his memoirs. And I wanted to ask you if you've seen anything that could be possibly interpreted. I know you're such an expert on Nostradamus as far as the United States coming under a massive destruction sometime in the future. And God bless you, both, and thank you for your great humanitarian service, both you guys. Y'all are just great, Art and John.
+Yeah. He's referred to as a smuggler also,
+
+[02:10:36] John Hogue:  
+Mm-hmm.
+
+[02:10:37] Caller 11 (Mark):  
+In certain circles. And he, after a year's torture, after he got caught smuggling Bibles across the Iron Curtain, he came to the United States and began having what he described as visits from the archangel Gabriel. And in one vision that he was shown, the archangel Gabriel took him above the Earth and showed him the part of it that the United States lied upon. And he saw nuclear. First, there was a he saw radio towers and the signal stopped in the radio towers, and he took that symbolically to mean all communications. And then he saw nuclear clouds on various parts of the continent or the United States here, and also I've always understood that George Washington had the same vision and wrote about it in his memoirs. And I wanted to ask you if you've seen anything that could be possibly interpreted. I know you're such an expert on Nostradamus as far as the United States coming under a massive destruction sometime in the future. And God bless you, both, and thank you for your great humanitarian service, both you guys. Y'all are just great, Art and John.
 
 [02:11:45] Art Bell:  
 Thank you. Okay, Mark. Thank you very much. Anything indicating our total destruction?

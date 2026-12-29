@@ -200,10 +200,16 @@ Pretty devastating. I mean, if it were a sudden shift, you know, I would expect 
 200 or 300 miles an hour.
 
 [00:23:11] Nicholas J. Begich:  
-Yeah, yeah, that kind of you know, 300-mile-an-hour winds, I think would be you know expected. You know what else happens when you lose? You know, when the pole actually makes that shift, nobody really knows. You know, but every organism, every living organism, has a biomagnetic component that's very important to life on the planet. So, what happens on those shifts, I think, is going to be really interesting. I mean, migration patterns that are organized based -
+Yeah, yeah, that kind of you know, 300-mile-an-hour winds, I think would be you know expected. You know what else happens when you lose? You know, when the pole actually makes that shift, nobody really knows. You know, but every organism, every living organism, has a biomagnetic component that's very important to life on the planet. So, what happens on those shifts, I think, is going to be really interesting. I mean, migration patterns that are organized based on orientation.
 
 [00:23:38] Art Bell:  
-Magnetite, I believe, isn't it? Magnetite in brains, including the human brain -
+It's magnetite, I believe, isn't it? Magnetite in brains -
+
+[00:23:41] Nicholas J. Begich:  
+Right.
+
+[00:23:41] Art Bell:  
+Including the human brain -
 
 [00:23:43] Nicholas J. Begich:  
 Right.
@@ -266,10 +272,10 @@ And then you start to see people like William Cohen when he was commenting on we
 All right. By way of the HAARP experiment and other stuff, we probably don't know about, Doctor. There's no question about the fact that governments are intensely interested in weather control. Now, you can either take the view that they are, in fact, controlling the weather, or that somebody in the in a private Situation Room meeting at the White House said, "Look, here's the here are the real facts. We're in deep crap. We need to do something." And HAARP at least has the possibility to perhaps control the weather. So, do you think that privately, secretly, our government is saying we are in deep stuff here, and we need a way to get a handle on it. Let's give more money to the people at HAARP or whatever.
 
 [00:30:03] Nicholas J. Begich:  
-You know, in terms of this type of technology, absolutely yes. Because the military and our government and every good government plans for every possible contingency. And when the scientific is evidence is mounting, you know, and this administration hasn't always been the most responsive to that scientific evidence, but nonetheless,
+You know, in terms of this type of technology, absolutely yes. Because the military and our government and every good government plans for every possible contingency. And when the scientific is evidence is mounting, you know, and this administration hasn't always been the most responsive to that scientific evidence, but nonetheless -
 
-[00:30:21] Art Bell:  
-Publicly.
+[00:30:20] Art Bell:  
+Publicly. Publicly.
 
 [00:30:21] Nicholas J. Begich:  
 Yeah. But bureaucracies function apart from the leadership to one level, and that is when you get deep enough in bureaucracies, the research, the programs, and the preparedness, the machine kind of runs on. It's just too big, and as a consequence, you've got a direction has already been set of preparedness because everyone who is who understands what's happening climate wise agrees that the changes are here and they're not going away in the short run. And so it's not you know it's not a time to get all panicky and uptight. It's a time to say okay, given this, and we know it's happened historically. Let's get our best minds together to say first of all, what
@@ -555,7 +561,7 @@ There have been reports, and it has been done by astronomers and both amateur an
 Yes.
 
 [01:03:56] Glenn Steckling:  
-I know. I discussed this with John Lear, and I consider John a friend, even though we agree on some things, we disagree on others. But we share the same desire for the truth, and we serve together flying airplanes. So we have talked about this subject.
+I know. I discussed this with John Lear, and I consider John a friend, even though we agree on some things, we disagree on others. But we share the same desire for the truth, and we served together flying airplanes. So we have talked about this subject as well.
 
 [01:04:12] Art Bell:  
 No kidding, you served with John, huh?
@@ -564,7 +570,13 @@ No kidding, you served with John, huh?
 Yes, we have.
 
 [01:04:15] Art Bell:  
-John, as you know, is quite a good friend of mine. Did you ever have the opportunity, just an offhand remark here, to hear the program I did with John, in which he did what I called the Lear test?
+John, as you know, is quite a good friend of mine.
+
+[01:04:19] Glenn Steckling:  
+Mm-hmm.
+
+[01:04:19] Art Bell:  
+Did you ever have the opportunity, just offhand remark here, to hear the program I did with John, in which he did what I called the Lear test?
 
 [01:04:29] Glenn Steckling:  
 No.

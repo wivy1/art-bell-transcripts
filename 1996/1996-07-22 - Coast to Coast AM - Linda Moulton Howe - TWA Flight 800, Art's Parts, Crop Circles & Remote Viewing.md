@@ -1515,7 +1515,19 @@ Turn them loose. Yeah. You mean like on the farm?
 Yeah.
 
 [01:28:27] Art Bell:  
-That's works for me. Truly cruel, sir. You have a good morning. Yeah, all right. Thank you. People are so cruel these days. So cruel. If aliens are communicating with us by making crop circles, then how do we reply? Doug and Dave will be very busy, I suppose. That's from Ryan in Santa Barbara. East of the Rockies, you're on the air. Hi.
+That's-
+
+[01:28:27] Caller 19:  
+Works for me.
+
+[01:28:28] Art Bell:  
+That's truly cruel, sir. People-
+
+[01:28:30] Caller 19:  
+You have a good morning.
+
+[01:28:32] Art Bell:  
+Yeah, all right. Thank you. People are so cruel these days. So cruel. If aliens are communicating with us by making crop circles, then how do we reply? Doug and Dave will be very busy, I suppose. That's from Ryan in Santa Barbara. East of the Rockies, you're on the air. Hi.
 
 [01:28:54] Caller 20 (Denny):  
 Good morning, Art Bell.
@@ -1775,13 +1787,25 @@ I would think so too, but I haven't seen it again. And I just thought when you b
 All right, sir. I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, Coast to Coast, AM with Art Bell. Good morning.
 
 [01:34:38] Caller 23 (Ken):  
-Good morning, Art. Hi. How in the world are you?
+Good morning, Art.
+
+[01:34:39] Art Bell:  
+Hi.
+
+[01:34:40] Caller 23 (Ken):  
+How in the world are you?
 
 [01:34:41] Art Bell:  
-Fairly well. Where in the world are you? Arkansas.
+Fairly well. Where in the world are you?
 
 [01:34:44] Caller 23 (Ken):  
-This is Ken. Arkansas. Yeah.
+Arkansas. This is Ken.
+
+[01:34:46] Art Bell:  
+Arkansas.
+
+[01:34:47] Caller 23 (Ken):  
+Yes.
 
 [01:34:47] Art Bell:  
 Where in Arkansas?
@@ -2150,7 +2174,13 @@ Well, I again, I don't want to give anything away, but it wouldn't surprise me t
 Really, that would be. Do you think you might have him back too sometime? If possible, I know he's going. He said something about going.
 
 [01:50:23] Art Bell:  
-He's in Africa now. Yeah, but I think we probably did the defining show with Graham while he was in this country, so you'll get to hear that one again.
+He's in Africa now.
+
+[01:50:24] Caller 27 (Dylan):  
+Yeah.
+
+[01:50:25] Art Bell:  
+But I think we probably did the defining show with Graham while he was in this country, so you'll get to hear that one again.
 
 [01:50:35] Caller 27 (Dylan):  
 I'd like to. I'd be interested to make sure, find out what's going on with the chambers.
@@ -2258,10 +2288,10 @@ Well, I think that's what I suggested when I said it's not pinging anymore. It h
 Right. Well, I just happened to hear something on the news Friday. I don't know if anybody else heard it or mentioned it to you, but about 11:00 a.m. Pacific time on the news on the radio, I heard on I believe CBS that that they had found one of the black boxes. They even said they weren't sure which black box it was, but they had found it.
 
 [01:53:41] Art Bell:  
-And
+Uh...
 
 [01:53:43] Caller 29 (J.R.):  
-Then I never heard anything else.
+And then I never heard anything else after that.
 
 [01:53:44] Art Bell:  
 Yeah. Right. Well, there's been a lot of that kind of reporting. You know, flash reporting. One, I think these reporters are talking to each other. If you want to know the truth.

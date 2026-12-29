@@ -2416,7 +2416,13 @@ Yeah, it's actually a five-story complex which is about 3 acres and it's extreme
 The reason I give some credence to what you're saying is because IBM actually is working right now on the transportation of a matter. They actually are working on that. There's all kinds of stories you can go look it up. IBM is really working on that teleportation, and so it might follow that what you're saying would lead to a form of time travel. Eventually, it was that the genesis of it.
 
 [02:45:41] Caller 26 (Steve):  
-Well, the machine is actually self-learning and self-replicating using a separate complex, which is purely nanotechnology, essentially rebuilt itself according to. We have thousands and thousands of programmers working around the clock. This was in the year 2008 when it finally became operational, but it wasn't involved in time travel at that time. But
+Well, the machine is actually self-learning and self-replicating using a separate complex, which is purely nanotechnology.
+
+[02:45:48] Art Bell:  
+Very good.
+
+[02:45:48] Caller 26 (Steve):  
+The nanotechnology essentially rebuilds itself according to. We have thousands and thousands of programmers working around the clock. This was in the year 2008 when it finally became operational, but it wasn't involved in time travel at that time. But
 
 [02:46:04] Art Bell:  
 Well, 2012 is a particularly interesting year to have come from without risking a paradox. Can you tell us generally what was going on then?
@@ -2734,7 +2740,13 @@ Yeah.
 You know I've got to be honest. I have no idea. But I appreciate your report. And you know what'll probably happen. We'll get a lot more reports now. You're not alone.
 
 [03:01:47] Caller 29 (Chris):  
-I'm not sure of what explanation Evelyn gave last night because after hearing that gentleman describe what he saw, it took me out for a few minutes. I just couldn't believe what I was hearing.
+I'm not sure of what explanation Evelyn gave last night because after hearing that gentleman describe what he saw, it took me out for a few minutes.
+
+[03:01:58] Art Bell:  
+I bet it did.
+
+[03:01:58] Caller 29 (Chris):  
+I just couldn't believe what I was hearing.
 
 [03:02:00] Art Bell:  
 Yep, I bet it did. All right, thank you very much. We'll get more reports like that, I'm sure. And you know why you don't hear about it or you don't hear about it elsewhere? It's because when people come forward and say something like that, what they usually get is laughed at, or made fun of, or ridiculed, and that's hard to take. And so you tend to keep your mouth shut. Well, I simply don't do that, and will not. Maybe that has to do with the fact that I've met up with a few things in my life that I flat can't explain, and probably never will be able to. But there's a lot more apparent going on than the scientists can explain, or the philosophers can tell us about. You might get out a recorder. I get so many requests for this. I am a deep believer, I think, in reincarnation, and there is a song that I found some time ago that seems to be all about reincarnation. And I get so many people asking me to play it. So I say it's a country half hour, and I'm going to try and dig it out here. It's by Kris Kristofferson. Actually, hold on, get all the artists here so I know what I'm talking about if I can find it. And I just get I get so many requests to play it, and I obviously can't stop a talk show to do it that frequently. But every now and then I can. It's a very special song to me and to a lot of other people out there. And here I am talking about it. I can't find it. Great.

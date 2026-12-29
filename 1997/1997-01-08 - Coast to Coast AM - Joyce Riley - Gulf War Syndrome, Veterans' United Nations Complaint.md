@@ -1785,7 +1785,13 @@ Hi. Good evening. Good. Good morning. I'm sorry.
 Ah, that's all right. Whatever it is.
 
 [02:18:19] Caller 25:  
-Yes. You know, I find it quite fascinating on this Gulf War syndrome. Yes. The first person to bring it out in the media was some talk show guy. Can't think of his name right now. However, on the national screen when it came out during the primaries, this is the same time that Colin Powell went into hiding. If you think back.
+Yes. You know, I find it quite fascinating on this Gulf War syndrome.
+
+[02:18:24] Art Bell:  
+Yes.
+
+[02:18:24] Caller 25:  
+The first person to bring it out in the media was some talk show guy. Can't think of his name right now. However, on the national screen when it came out during the primaries, this is the same time that Colin Powell went into hiding. If you think back.
 
 [02:18:43] Art Bell:  
 Basically, that's about right.

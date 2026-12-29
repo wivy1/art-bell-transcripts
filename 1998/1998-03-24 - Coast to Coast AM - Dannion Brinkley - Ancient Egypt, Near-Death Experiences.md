@@ -1033,16 +1033,25 @@ Hi, Gilbert.
 Hi, Gilbert.
 
 [01:17:11] Caller 9 (Gilbert):  
-One question, just out of pure curiosity, and then I'd like to propose just a kind of a thought-provoking question. First of all, as far as that new discovery of the temple in Egypt, yes, has there been any resonance work done there yet, or is it not yet?
+One question, just out of pure curiosity, and then I'd like to propose just a kind of a thought-provoking question. First of all, as far as that new discovery of the temple in Egypt-
+
+[01:17:24] Art Bell:  
+Yes.
+
+[01:17:24] Caller 9 (Gilbert):  
+Has there been any resonance work done there yet, or is it not yet?
 
 [01:17:28] Art Bell:  
 No, too early.
 
-[01:17:29] Dannion Brinkley:  
-Too early.
+[01:17:29] Caller 9 (Gilbert):  
+Too early?
 
-[01:17:30] Caller 9 (Gilbert):  
-Yep. Okay, I was really curious about that.
+[01:17:30] Art Bell:  
+Yep.
+
+[01:17:31] Caller 9 (Gilbert):  
+Okay, I was really curious about that.
 
 [01:17:33] Dannion Brinkley:  
 Well, what they did-they just discovered it. This is a month less than a month old, and no one has been in that desert in like 5,000 years. And they were digging, and they looked at the monument, and they looked at the hieroglyphics or the inscriptions, and they knew it was nothing that they've seen before. And they looked at the dates of those that were prior to that, and they know it's over 10,000 years old. This is a temple, and it's buried under enormous amounts of silt and desert sand. You know, they would have not discovered it if they weren't digging holes 20, 30 feet deep in the middle of the desert to irrigate it. I wonder what else is lying out there. All right, did we tell people that they can learn more about all that tour business and the stuff by calling 1-800-888-5509?

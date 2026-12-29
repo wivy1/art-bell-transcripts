@@ -713,7 +713,13 @@ No, no, because she was following through the normal process. A ghost is someone
 Oh, isn't that interesting? That - that really - that comment is really particularly interesting because of the fax I've got here. And somebody said exactly that: that is our life, or could it be something like a tape loop, endlessly playing, and again and again forever?
 
 [01:02:18] Chet Snow:  
-Well, that's what a ghost gets into, and one can help the energy to dissipate. And I do do that kind of work privately occasionally. It's not really what I'm known for or seek to be known for. But there are sometimes when these energies you can move into a house, for example, and it's going on there. It has nothing to do with you, and so you know, you need to have that released. But the real thing about our lives is it's not like they're just a tape loop. They're a spiral.
+Well, that's what a ghost gets into, and one can help the energy to dissipate. And I do do that kind of work privately occasionally. It's not really what I'm known for or seek to be known for. But there are sometimes when these energies you can move into a house, for example, and it's going on there.
+
+[01:02:36] Art Bell:  
+That's right.
+
+[01:02:36] Chet Snow:  
+And it has nothing to do with you, and so you know, you need to have that released. But the real thing about our lives is it's not like they're just a tape loop. They're a spiral.
 
 [01:02:47] Art Bell:  
 Are these things that we know as ghosts? Are they the souls? Are they actual souls that are trapped or confused or is it sort of a reflection of what was that won't go away?
@@ -939,7 +945,7 @@ And I understand. From what I understand, he, the doctor is in the. You said spi
 Sociology. No, no, my degrees are in history and sociology. I later went back to school after the things that I was talking about earlier in the program occurred about 12 years ago in counseling, and I am actually a regression therapist, a person who helps other people to get in touch with their spiritual reality through what we call regression therapy.
 
 [01:17:53] Caller 5:  
-Okay, well that might have. I'm just. I don't want to be off the topic here, but I heard a caller something about chronic déjà vu.
+Okay, well that might have. I'm just. I don't want to be off the topic here, but I heard a caller last half hour ask you something about chronic déjà vu.
 
 [01:18:03] Chet Snow:  
 Right.

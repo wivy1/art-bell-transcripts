@@ -1216,10 +1216,10 @@ Oh yeah, see, I imagine all that, and I imagine very high deals made and swaps o
 No, let's go to another piece of it, though that may be a little bit more close to home, that that you may even find of some interest, and it may have been what Rod was talking about. As you know, my company, the whole reason for my book, and the whole reason for me being on with you tonight, is that I'm a former intelligence officer, and that now we do business intelligence work. Companies hire us to find out what their competitors are doing and to help protect them from their competitors.
 
 [01:13:14] Art Bell:  
-Right. Right.
+Right.
 
-[01:13:16] John A. Nolan:  
-And we don't operate just in the United States; we operate outside the country as well.
+[01:13:15] John A. Nolan:  
+Right? And we don't operate just in the United States; we operate outside the country as well.
 
 [01:13:21] Art Bell:  
 No kidding.
@@ -1591,13 +1591,13 @@ Right?
 Do you follow your orders? The truth.
 
 [01:32:24] John A. Nolan:  
-Would I?
+Would I? No.
 
-[01:32:26] Art Bell:  
-No. Do you think that most? Not commenting on yourself. All right. Yeah.
+[01:32:27] Art Bell:  
+Do you think that most? Not commenting on yourself. All right.
 
-[01:32:31] John A. Nolan:  
-I and I and
+[01:32:30] John A. Nolan:  
+Yeah. I and I and
 
 [01:32:32] Art Bell:  
 I pull you away from this. What percentage of those serving our government in such capacity, in your view, would refuse to refuse those orders?

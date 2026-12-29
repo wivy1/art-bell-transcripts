@@ -77,7 +77,13 @@ And it's a point by point.
 A point by point. We missed a couple things, like the crosshatches on the photographs. We didn't get in, but we, Mike Bara and I, were working you know the last several days, knowing this was coming. We wanted to get something very substantive up, and we're going to do a series of articles in the next few days.
 
 [00:05:09] Art Bell:  
-Well, that's fine, but Richard, you missed the most important thing in my estimation of all they talked about, and we'll get to some of the other stuff. The crosshairs that were etched in the camera lenses. I mean, look, Richard. Let's settle. Let's you and I settle on one thing. Were those fake pictures? Yes or no?
+Well, that's fine, but Richard, you missed the most important thing in my estimation of all they talked about, and we'll get to some of the other stuff. The crosshairs that were etched in the camera lenses. I mean, look, Richard. Let's settle-
+
+[00:05:21] Richard C. Hoagland:  
+We see those differently.
+
+[00:05:22] Art Bell:  
+Let's you and I settle on one thing. Were those faked pictures? Yes or no?
 
 [00:05:26] Richard C. Hoagland:  
 Oh, I think they were fake. Yes.
@@ -647,7 +653,13 @@ Well, given enough money and enough secrecy, I suppose anything is, quote, "poss
 Well, they had a lot of money.
 
 [00:30:47] Richard C. Hoagland:  
-Well, we've had about $20 billion in the constant dollars of '69, which is about $40 billion now. So yeah, you had a lot of money. I go back to all the little things we found on the actual evidence, the data that came back, which is evidence of lunar ruins taken by handheld Apollo astronauts using Hasselblad cameras. How do you explain that away? How do you explain the little things that were carefully placed, almost in time capsules for some future generation to trip over and reconstruct what we really did discover on the lunar surface? This idea that it was done at Area 51 is fashionable because it's a place that you know no one even admits exists, and you can't get into it. You can't see what's there. The Soviets released some satellite imagery, which was very provocative, but that proves nothing. I mean, this show went to the height of lunacy, pun intended, of claiming there were breezes that were waving the flag. Oh yeah, the flag. Obviously, the astronauts were vigorously trying to insert the damn pole in the ground, and they had one shot of the flag sitting there with no astronaut touching it, and it was absolutely motionless. I happen to know that the flag was a two-part affair. It was a bottom, you know, pole and then a top pole to fit it into it, and then the flag stuck out on a wire at right angles, a stiff wire, and when you wagged it back and forth because of inertia and lag, it made it look if you were wiggling it as if yes, it was blowing in the breeze.
+Well, we've had about $20 billion in the constant dollars of '69, which is about $40 billion now. So yeah, you had a lot of money. I go back to all the little things we found on the actual evidence, the data that came back, which is evidence of lunar ruins taken by handheld Apollo astronauts using Hasselblad cameras. How do you explain that away? How do you explain the little things that were carefully placed, almost in time capsules for some future generation to trip over and reconstruct what we really did discover on the lunar surface? This idea that it was done at Area 51 is fashionable because it's a place that you know no one even admits exists, and you can't get into it. You can't see what's there. The Soviets released some satellite imagery, which was very provocative, but that proves nothing. I mean, this show went to the height of lunacy, pun intended, of claiming there were breezes that were waving the flag.
+
+[00:31:42] Art Bell:  
+Oh yeah, the flag. The flag.
+
+[00:31:42] Richard C. Hoagland:  
+But obviously, the astronauts were vigorously trying to insert the damn pole in the ground, and they had one shot of the flag sitting there with no astronaut touching it, and it was absolutely motionless. I happen to know that the flag was a two-part affair. It was a bottom, you know, pole and then a top pole to fit it into it, and then the flag stuck out on a wire at right angles, a stiff wire, and when you wagged it back and forth because of inertia and lag, it made it look if you were wiggling it as if yes, it was blowing in the breeze.
 
 [00:32:12] Art Bell:  
 Yeah, I absolutely agree with you. And here's another thing.

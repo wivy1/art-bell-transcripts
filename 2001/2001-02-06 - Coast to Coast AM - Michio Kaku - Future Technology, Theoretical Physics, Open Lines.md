@@ -413,7 +413,13 @@ Right, right.
 So, well, yeah, thank you very much for the call. That's right. I that that was a nervous time for me. I had this big box in the other room, you know, and it's high-speed internet, two-way from the satellite, done through the dish company, and I was really hot to get it on. It's really a lot of fun. They're still working the bugs out of it, but it does work. You get high-speed internet, both transmitted up to and transmitted back from the satellite-that's the big difference. We've always had a sort of a one-way deal before, but now you can actually transmit up to a satellite. And I'm doing that now. They're ironing the bugs out of it, but it's pretty cool. On the international line, you're on the air. Where did I get rid of this echo? Now you're on the air. Hello there.
 
 [00:32:33] Caller 6:  
-Hi, Art. Hello. Greetings from down under.
+Hi, Art.
+
+[00:32:34] Art Bell:  
+Hello.
+
+[00:32:35] Caller 6:  
+Greetings from down under.
 
 [00:32:36] Art Bell:  
 Well, Australia.
@@ -455,7 +461,13 @@ Yeah. Well, it's apparently not too far away from our mainland.
 Well, you know, I was thinking the same thing. They frequently, of course, say they're going to bring it down in a certain spot, and most times it doesn't come down there at all. In fact, sometimes it misses by as much as a continent spatially, a continent. And you know, a frequent target for stuff that has fallen has been Australia. Now, I wonder what would happen if this thing came down. Well, not on you, but near you, even.
 
 [00:33:52] Caller 6:  
-Well, it would be a major catastrophe. I can tell you that. Yes, sir.
+Well, it would be a major catastrophe. I can tell you that.
+
+[00:33:57] Art Bell:  
+Mm-hmm.
+
+[00:33:58] Caller 6:  
+Yes, sir.
 
 [00:33:59] Art Bell:  
 Well, keep your eyes on the sky, and I forget when they're going to bring it down in the next few months.
@@ -1100,7 +1112,19 @@ Almost a god. They would have the power of the continuum, and we now believe tha
 Well, we're going to talk a lot about dark energy, but before humans who are listening to this get their heads too swelled, they should know. I've asked you in the past. We're Type Zero plus .001 or whatever it is way down on the scale right now, but the chances of our making it from zero to one are not exactly really hot, are they? In other words, most Type Zero civilizations probably blow themselves up.
 
 [01:21:19] Michio Kaku:  
-Yeah, I think you hit the nail on the head. When we scan outer space and we don't see much out there, there should be thousands of Type One civilizations out there communicating by radio, television, the internet, what have you. Right. Yes. We don't see anything out there.
+Yeah, I think you hit the nail on the head. When we scan outer space and we don't see much out there, there should be thousands of Type One civilizations out there communicating by radio, television,
+
+[01:21:31] Art Bell:  
+Mm-hmm.
+
+[01:21:32] Michio Kaku:  
+the internet, what have you. Right.
+
+[01:21:34] Art Bell:  
+Yes.
+
+[01:21:34] Michio Kaku:  
+We don't see anything out there.
 
 [01:21:35] Art Bell:  
 Worrisome. Yes.

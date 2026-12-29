@@ -178,7 +178,7 @@ Right. You said you can't talk about the technical aspects of whatever allowed, 
 Yes, because I did not sign for that. They use mind control to make anyone that worked on the project forget what they did.
 
 [00:11:47] Art Bell:  
-Well, all right. How? What? What technology is behind that? I know radio waves, but radio waves generally are totally harmless and without effect to biological entities they're all around us.
+Well, all right. How? What? What technology is beyond, uh, behind that? I know radio waves, but radio waves generally are totally harmless and without effect to biological entities they're all around us.
 
 [00:12:01] Preston Nichols:  
 Well, this, as you've probably been reaching, this is coming up to a lot of debate at this point. Exactly how harmless are these electromagnetic waves?
@@ -3013,10 +3013,10 @@ You know, I think some look.
 It'll turn your head around.
 
 [02:27:41] Art Bell:  
-Yeah, all right. Well, I think definitely the CIA was involved in some of that from South America, but it was
+Yeah, all right. Well, I think definitely the CIA was involved in some of that from South America, but it was-
 
 [02:27:47] Caller 33 (Bob):  
-The Nicaraguan army was armed with drug money.
+They say the Nicaraguan army was armed with drug money.
 
 [02:27:51] Art Bell:  
 All right,

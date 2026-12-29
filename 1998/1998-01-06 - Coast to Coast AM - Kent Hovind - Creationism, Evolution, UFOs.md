@@ -14,10 +14,10 @@ Well, thank you, sir. It's good to be here.
 I understand you are having storms in Pensacola, Florida, right now.
 
 [00:10:53] Kent Hovind:  
-Well, we do get a lot of rain, but we don't have to shovel it.
+Well, we do get a lot of rain, but we don't have to shovel it. We do like that part of it.
 
-[00:10:55] Art Bell:  
-We do like that. Yeah, that's true. I've had a lot of bad luck with that lately. I had a guest last night, Mr. Marrs, who I'm going to have on the program again soon, because he was having storms down in Texas, and just as we were putting him on the air, his phone line blew up, and we never did get him on the air.
+[00:10:57] Art Bell:  
+That's true. Yeah, that's true. I've had a lot of bad luck with that lately. I had a guest last night, Mr. Marrs, who I'm going to have on the program again soon, because he was having storms down in Texas, and just as we were putting him on the air, his phone line blew up, and we never did get him on the air.
 
 [00:11:14] Kent Hovind:  
 Oh, you'll enjoy him, Tex Mars. I've been on his program. He's really good.
@@ -512,10 +512,16 @@ Yeah, starlight. Okay, if somebody tells you a star is 15 billion light years aw
 Yeah,
 
 [00:49:21] Kent Hovind:  
-I would like to know how they figured that number. You know, who held the other end of that ruler? How did you measure that? I taught trigonometry. From trigonometry, you can only measure, you can measure a triangle if you know two sides and one angle, or two angles and one side.
+I would like to know how they figured that number. You know, who held the other end of that ruler? How did you measure that? I taught trigonometry. From trigonometry, you can only measure, you can measure a triangle if you know two sides and one angle,
+
+[00:49:36] Art Bell:  
+Right.
+
+[00:49:36] Kent Hovind:  
+Or two angles and one side.
 
 [00:49:37] Art Bell:  
-Right. Right.
+Right.
 
 [00:49:39] Kent Hovind:  
 You can get a little further by using what's called the parallax method, where you once you know one point, you compare it to another point as we move around the sun. But Earth's orbit around the sun is 16 light minutes across.
@@ -668,7 +674,19 @@ Right. It's all a bunch of baloney. It's true the Earth has many layers, and it'
 Okay.
 
 [00:58:20] Kent Hovind:  
-He will have to respond if he's honest by saying, "Well, we can tell which age it is by the fossils it contains. If it contains a dinosaur bone, it must be Jurassic and 100 million years old. If it is the trilobite, it is therefore Cambrian, 600 million.
+He will have to respond if he's honest by saying, "Well, we can tell which age it is by the fossils it contains. If it contains a dinosaur bone, it must be Jurassic and
+
+[00:58:30] Art Bell:  
+Right.
+
+[00:58:31] Kent Hovind:  
+100 million years old.
+
+[00:58:32] Art Bell:  
+Right.
+
+[00:58:32] Kent Hovind:  
+If it is the trilobite, it is therefore Cambrian, 600 million.
 
 [00:58:34] Art Bell:  
 Right. Right.

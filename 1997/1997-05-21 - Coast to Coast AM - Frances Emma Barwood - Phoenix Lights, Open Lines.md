@@ -670,8 +670,11 @@ Sure.
 [00:48:56] Frances Emma Barwood:  
 And I'd really like to kind of hear everything that you saw.
 
-[00:49:01] Art Bell:  
-Okay. Really?
+[00:49:01] Caller 1:  
+Okay.
+
+[00:49:02] Art Bell:  
+Really?
 
 [00:49:02] Frances Emma Barwood:  
 I'm keeping track of everybody.
@@ -1635,13 +1638,19 @@ Ah, she's not on, sir.
 Oh, she's gone.
 
 [01:56:31] Art Bell:  
-No, she's gone.
+No, she's gone. Right.
 
 [01:56:32] Caller 15:  
-Right. Okay. Well, listen.
+Okay. Well, listen.
 
 [01:56:33] Art Bell:  
-Now let's you and I clash because I happen to agree with Frances. In other words, here you had a piece of art, and I'll put that in quotes,
+Now let's you and I clash because
+
+[01:56:36] Caller 15:  
+Sure.
+
+[01:56:36] Art Bell:  
+I happen to agree with Frances. In other words, here you had a piece of art, and I'll put that in quotes,
 
 [01:56:43] Caller 15:  
 Mm-hmm.
@@ -2244,16 +2253,22 @@ All right. Maybe I'll wait and get it through you guys.
 Well, why don't you wait and hear the deal? Because it's going to be a good one.
 
 [02:24:12] Caller 21 (Carl):  
-Okay. Also, I wanted to bring up the fact. I think you might have got a little gun shy last week with that Rosenthal guy, because you were planning last week to have another telephone call to the aliens.
+Okay. Also, I wanted to bring up the fact. I think you might have got a little gun shy last week with that Rosenthal guy, because you were planning last week to have another telephone call to the aliens, if you remember.
 
 [02:24:27] Art Bell:  
-If you. Oh no no no! I'm not gun shy at all. Hell no.
+Oh no no no! I'm not gun shy at all. Hell no. I just-
 
 [02:24:31] Caller 21 (Carl):  
-Well, you didn't do it. You said you were going to do it. No,
+Well, you didn't do it. You said you were going to do it. You didn't do it.
 
 [02:24:32] Art Bell:  
-I know. I said that, and I. I said I put it off, and it has nothing to do with Rosenthal. I could give a damn less about Rosenthal. I'll do what I want when I want. Rosenthal had nothing to do with it. However, the need to take up airtime on the Rosenthal matter loaded me up with you'll recall Richard C. Hoagland and a lot of other things that were going on. So I just didn't get around to it, but I will.
+No, I know. I said that, and I-
+
+[02:24:34] Caller 21 (Carl):  
+And it didn't even come up, so I think-
+
+[02:24:35] Art Bell:  
+I said I put it off, and it has nothing to do with Rosenthal. I could give a damn less about Rosenthal. I'll do what I want when I want. Rosenthal had nothing to do with it. However, the need to take up airtime on the Rosenthal matter loaded me up with you'll recall Richard C. Hoagland and a lot of other things that were going on. So I just didn't get around to it, but I will.
 
 [02:24:58] Caller 21 (Carl):  
 Well, let me give you the Belmont, then.

@@ -352,7 +352,13 @@ It's all right.
 Okay. I was on the internet actually.
 
 [00:40:12] Art Bell:  
-I see. Well, then you're on your computer. Yes.
+I see.
+
+[00:40:13] Caller 5:  
+But okay.
+
+[00:40:13] Art Bell:  
+Well, then you're on your computer. Yes.
 
 [00:40:15] Caller 5:  
 Yes.

@@ -947,7 +947,13 @@ Hey, yes, sir. Here I am, live.
 All right, good. Where do you want to go, David? I'm going to leave it up to you. I know what the categories are, but oh, I'll tell you what-I've got a couple questions. Then I'll let you go where you want. Art, would you please ask David? This is Bob in Norco, California. If more than one person used the same sentence word for word, would the reversal be the same?
 
 [00:43:03] David John Oates:  
-Generally speaking, no, it would not be the same, especially if they are speaking in different intonations and accents. Reversals are not caused by the words that we use, but rather by the sounds of speech. But if you could repeat the same sentence exactly the same way as it was spoken-I mean, two people are speaking in exactly the same context, exactly the same accent-they may get something sounding similar, but generally the way we speak in natural conversation is not that way. Sentences vary, vary dramatically, and so that would generally not be the case.
+Generally speaking, no, it would not be the same, especially if they are speaking in different intonations and accents. Reversals are not caused by the words that we use, but rather by the sounds of speech. But if you could repeat the same sentence exactly the same way as it was spoken-I mean, two people are speaking in exactly the same context, exactly the same accent-they may get something sounding similar, but generally the way we speak in natural conversation is not that way. Sentences vary, vary dramatically.
+
+[00:43:39] Art Bell:  
+Okay.
+
+[00:43:39] David John Oates:  
+And so that would generally not be the case.
 
 [00:43:42] Art Bell:  
 All right.

@@ -211,7 +211,13 @@ All right. All right. All right. All right. Did you hear what I read at the begi
 Yes. Yes, I heard it. I'm like, ah.
 
 [00:22:13] Art Bell:  
-Yeah. This is a problem. So it's real. In other words, I've said jokingly a few times, you know, nasty on this side, nasty on that side. Do you think some truth to that?
+Yeah.
+
+[00:22:14] Preston Dennett:  
+This is a problem.
+
+[00:22:15] Art Bell:  
+So it's real. In other words, I've said jokingly a few times, you know, nasty on this side, nasty on that side. Do you think some truth to that?
 
 [00:22:25] Preston Dennett:  
 Oh yeah. There's kind of levels of vibration, and if you are vibrating, you know, with low-level emotions like lust or anger or greed or all of this kind of stuff, violence. You're not going to be able to move up to the, you know, the higher realms where it vibrates much faster. It's much more beautiful. You have many more, what I would call, I guess, supernatural powers. This sort of thing.

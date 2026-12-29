@@ -80,7 +80,13 @@ No, I don't think. And what I heard afterwards, off the record, I don't think th
 Right.
 
 [00:10:55] Peter Gersten:  
-And he seemed so unprepared and so as if uncomfortable that he didn't want to be there. I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion. Yes. And what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
+And he seemed so unprepared and so as if uncomfortable that he didn't want to be there. I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion.
+
+[00:11:15] Art Bell:  
+Yes.
+
+[00:11:15] Peter Gersten:  
+And that's what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
 
 [00:11:19] Art Bell:  
 Yes, indeed.
@@ -233,7 +239,13 @@ Well, I heard it's more than a little. But in any event, I would videotape them.
 Well, would you be allowed to take those videotapes and do anything with them afterwards?
 
 [00:21:17] Peter Gersten:  
-I would assume so. Yeah. Why not? I'm paying for them.
+I would assume so.
+
+[00:21:19] Art Bell:  
+Yeah.
+
+[00:21:19] Peter Gersten:  
+Why not? I'm paying for them.
 
 [00:21:24] Art Bell:  
 Huh? Well, in that case, you that that would be something to see. Would you just come straight? How would you if I was a DOD official? What would you ask me?
@@ -1166,7 +1178,13 @@ Well, my answer to that is that ever since this happened, I've been the best Joe
 And then there's this, and you might give an answer. After considering the question, Art, for about forty or of my fifty years, I've decided there are only two possibilities. One, once someone stays dead for an extended period, there is no way to return, no matter how badly the person wants to return or send a message. Two, the afterlife is so incredibly wonderful of an experience or existence that once we have passed over, we have no need or desire to ever return. I subscribe to the second option. It says, "Neil at Topaz Ranch, Nevada." In other words,
 
 [01:44:09] Joel Rothschild:  
-Got it. Great point. What if there's a great love? Yeah, really beautiful friendship, a really beautiful love between two people.
+Got it. Great point. What if there's a great love?
+
+[01:44:14] Art Bell:  
+Yeah.
+
+[01:44:15] Joel Rothschild:  
+Really beautiful friendship, a really beautiful love between two people.
 
 [01:44:19] Art Bell:  
 Then,
@@ -2871,7 +2889,13 @@ This is my first time calling. I'm a somewhat new person to you.
 Okay.
 
 [03:15:35] Caller 27:  
-I've been listening for about three months, and I just think you're the greatest. Mm. And we've got an Art Bell channel on DALnet.
+I've been listening for about three months, and I just think you're the greatest.
+
+[03:15:40] Art Bell:  
+Mm.
+
+[03:15:40] Caller 27:  
+And we've got an Art Bell channel on DALnet.
 
 [03:15:43] Art Bell:  
 Oh, on DALnet, huh?

@@ -839,7 +839,13 @@ And I said to her, "Babe, you know, last night I think I saw something in our ro
 Oh, I'm getting chicken skin right now. Oh. I know.
 
 [01:23:36] Caller 7 (Mike):  
-And she said, I didn't want to tell you, but there was about a 7 foot tall Hawaiian pissed off that came in through our window, and stood at the end of our bed. And I'm like, Oh man. And I'm like, Oh oh.
+And she said, I didn't want to tell you, but there was about a 7 foot tall Hawaiian pissed off that came in through our window, and stood at the end of our bed. And I'm like-
+
+[01:23:48] Art Bell:  
+Oh man.
+
+[01:23:49] Caller 7 (Mike):  
+And I'm like, Oh oh.
 
 [01:23:50] Art Bell:  
 Are you serious?
@@ -2002,7 +2008,13 @@ Yes.
 I am a witch.
 
 [02:09:20] Art Bell:  
-What kind of witch are you? Well, first of all, you're the kind of witch who's going to have to turn off his radio. So I'll wait that. Okay. Got it off?
+What kind of witch are you? Well, first of all, you're the kind of witch who's going to have to turn off his radio. So I'll await that.
+
+[02:09:30] Caller 19 (Kane):  
+Okay.
+
+[02:09:31] Art Bell:  
+Got it off?
 
 [02:09:32] Caller 19 (Kane):  
 Yes.

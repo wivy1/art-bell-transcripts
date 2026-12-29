@@ -382,7 +382,13 @@ Yes, I have a lot of cases, abduction cases, and I'm certainly not the only rese
 Almost like A Christmas Carol, where we're seeing - we get an opportunity to see Earth's possible future.
 
 [00:41:51] Nick Pope:  
-I think that's right. I think there are a number of possible futures, and I'm not a great believer that the future is set. I think we can change it, and again, the transformative nature of the abduction experience. Now, a psychologist will tell you any traumatic or sensational experience is traumatic - is transformative, rather. That's true. But the cases I have go beyond that. It's almost as if deliberate changes are being engineered in people.
+I think that's right. I think there are a number of possible futures, and I'm not a great believer that the future is set. I think we can change it, and again, the transformative nature of the abduction experience. Now, a psychologist will tell you any traumatic or sensational experience is traumatic -
+
+[00:42:12] Art Bell:  
+Mm.
+
+[00:42:12] Nick Pope:  
+is transformative, rather. That's true. But the cases I have go beyond that. It's almost as if deliberate changes are being engineered in people.
 
 [00:42:22] Art Bell:  
 Precisely. I've got a fax here that I consider worthy of reading to you. It says, "Both Nick Pope and a former military aide from Buckingham Palace were on a TV special that I saw recently. Could Nick possibly clarify about a Buckingham Palace military aide who apparently had unofficial permission from Prince Philip to look into at least one UFO event concerning military craft?"

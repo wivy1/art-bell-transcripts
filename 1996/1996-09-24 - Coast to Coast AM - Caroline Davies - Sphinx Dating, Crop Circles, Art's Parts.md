@@ -1664,10 +1664,22 @@ He is driving somewhere between Chicago Heights and Los Angeles area.
 Well, tell him good morning then.
 
 [01:20:24] Caller 23 (Sue Ann):  
-Good morning to Robert. Yes, I was calling in reference to the sleep paralysis sleep issue.
+Good morning to Robert. Yes, I was calling in reference to the sleep-
+
+[01:20:30] Art Bell:  
+Paralysis.
+
+[01:20:31] Caller 23 (Sue Ann):  
+Paralytic sleep
+
+[01:20:32] Art Bell:  
+Yes.
+
+[01:20:32] Caller 23 (Sue Ann):  
+Issue.
 
 [01:20:33] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:20:33] Caller 23 (Sue Ann):  
 And I think I heard him say, "Oh, I wish they could hear this." And I turned you on for the first time by myself, and a person was talking about almost an astral body experience.
@@ -2567,7 +2579,16 @@ No, I don't think it can be.
 Right. Right.
 
 [02:26:30] Caroline Davies:  
-Could be wrong, but I don't think so. Yeah. It's out of proportion to the rest of the body of the Sphinx. Right.
+Could be wrong, but I don't think so.
+
+[02:26:32] Caller 32 (Paul):  
+Yeah.
+
+[02:26:32] Caroline Davies:  
+It's out of proportion to the rest of the body of the Sphinx.
+
+[02:26:35] Caller 32 (Paul):  
+Right.
 
 [02:26:35] Art Bell:  
 Is there a way, if I can break in, is there a way to computer project what it might have been?
@@ -3284,10 +3305,22 @@ Where are you?
 I'm calling from Santa Ana.
 
 [02:54:13] Art Bell:  
-Santa Ana, California, Southern California. Okay.
+Santa Ana.
+
+[02:54:14] Caller 46 (Jim):  
+California, yes.
+
+[02:54:14] Art Bell:  
+Southern California. Okay.
 
 [02:54:18] Caller 46 (Jim):  
-And anyway, I wanted to talk about these round robotic space balls that have been hovering above my house for the last 9 years, since 1988 till now. Space balls.
+And anyway, I wanted to talk about these round robotic space balls that have been hovering above my house for the last 9 years, since 1988 till now.
+
+[02:54:28] Art Bell:  
+Space-
+
+[02:54:28] Caller 46 (Jim):  
+'96.
 
 [02:54:29] Art Bell:  
 Space balls. Yes, I know.
@@ -3719,7 +3752,25 @@ Well, naturally, you never should point it at an eye, including your cat's eye.
 A lot of people don't realize. They think it's just a toy, you know.
 
 [03:10:17] Art Bell:  
-No, it's a serious. These lasers are very serious. This, as a matter of fact, the one I'm advertising is very powerful. But I'm telling you, cats are absolutely, utterly convinced it is a red bug. And you know you can move it around just like a bug moves, you know. Yeah. And you can make it go up the wall, and their little eyes just follow it right up the wall, and they try and jump. I've got a cat that can do a 5-foot jump.
+No, it's a serious. These lasers are very serious. This, as a matter of fact, the one I'm advertising is very powerful. But I'm telling you, cats are absolutely, utterly convinced it is a red bug.
+
+[03:10:29] Caller 53 (Dan):  
+Well-
+
+[03:10:29] Art Bell:  
+And you know you can move it, you can move it around just like a bug moves, you know.
+
+[03:10:32] Caller 53 (Dan):  
+Yeah.
+
+[03:10:32] Art Bell:  
+And you can make it go up the wall,
+
+[03:10:34] Caller 53 (Dan):  
+Mm-hmm.
+
+[03:10:34] Art Bell:  
+And their little eyes just follow it right up the wall, and they try and jump. I've got a cat that can do a 5-foot jump.
 
 [03:10:40] Caller 53 (Dan):  
 Drives them crazy, doesn't it?

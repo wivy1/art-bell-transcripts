@@ -426,7 +426,13 @@ I suppose it's certainly possible.
 You know, instead of being a big secret and all that, it probably was very simple, something very simple.
 
 [00:39:54] Art Bell:  
-Mm-hmm. Alchemy of some sort. I, you know, I don't know. There may have been all sorts of science that was once known by some of mankind that has been forgotten or simply died with those who understood how to do it. You never know. West of the Rockies, you're on the air. Hi. Hello? Hello?
+Mm-hmm. Alchemy of some sort. I, you know, I don't know. There may have been all sorts of science that was once known by some of mankind that has been forgotten or simply died with those who understood how to do it. You never know. West of the Rockies, you're on the air. Hi. Hello?
+
+[00:40:17] Caller 11 (Bruce):  
+Hello?
+
+[00:40:18] Art Bell:  
+Hello?
 
 [00:40:19] Caller 11 (Bruce):  
 Is this Art?

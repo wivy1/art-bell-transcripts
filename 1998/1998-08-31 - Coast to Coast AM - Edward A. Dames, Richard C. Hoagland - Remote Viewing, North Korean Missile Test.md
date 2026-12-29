@@ -173,10 +173,16 @@ About 10 months ago, huh?
 Yes.
 
 [00:15:19] Art Bell:  
-Have you ever talked to Richard C. Hoagland?
+Have you ever talked to Richard Hoagland?
 
 [00:15:22] Ed Dames:  
-No. Yeah. I'm familiar with his Mars data.
+No.
+
+[00:15:23] Art Bell:  
+Yeah.
+
+[00:15:23] Ed Dames:  
+I'm familiar with his Mars data.
 
 [00:15:26] Art Bell:  
 Right.
@@ -1750,10 +1756,16 @@ The what problems?
 Millennium. The year 2000 problems.
 
 [01:55:09] Art Bell:  
-Oh, the Y2K problems.
+Oh, the Y2K problems. Yes.
 
 [01:55:10] Caller 10:  
-Y2K problems. Yes. Okay, and I just came up from Santa Clara, California, and I'm handling for the government of Nova Scotia here.
+Y2K problems.
+
+[01:55:11] Art Bell:  
+Yes.
+
+[01:55:12] Caller 10:  
+Okay, and I just came up from Santa Clara, California, and I'm handling for the government of Nova Scotia here.
 
 [01:55:20] Art Bell:  
 Yes.

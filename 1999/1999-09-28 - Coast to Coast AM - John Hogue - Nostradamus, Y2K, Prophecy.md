@@ -1567,7 +1567,19 @@ My question is: Is in his research on Nostradamus, did he ever come up with anyt
 All right. Other words, all the secret societies out there. Must well throw the Masons in. All of these different secret societies, the Illuminati, these societies that are supposedly holding earth-shaking or changing secrets.
 
 [02:19:48] John Hogue:  
-There's also the Ashoka. And I might as well bring the East in as well. Sure. There, Nostradamus is very careful, at least in my understanding of his old French, to not hint a lot about what his associations with his own secret groups were. And one could understand the problem of being a Christianized Jew dabbling in shady, on the fringe, legality, spiritually speaking,
+There's also the Ashoka Nine. Might as well bring the
+
+[02:19:51] Art Bell:  
+Might as well.
+
+[02:19:52] John Hogue:  
+East in as well.
+
+[02:19:53] Art Bell:  
+Sure.
+
+[02:19:53] John Hogue:  
+Yes. There, Nostradamus is very careful, at least in my understanding of his old French, to not hint a lot about what his associations with his own secret groups were. And one could understand the problem of being a Christianized Jew dabbling in shady, on the fringe, legality, spiritually speaking,
 
 [02:20:19] Art Bell:  
 Absolutely.
@@ -1588,13 +1600,25 @@ The Vatican?
 No, I haven't been there. I've only been.
 
 [02:21:34] Art Bell:  
-Well, I went to the Vatican. My wife is Catholic. I went to the Vatican. We wanted to see it. Walked right into the front door of the Sistine Chapel. We actually got to see the Pope. It was really cool. Wow. Coming out 15 minutes after we arrived, and he came out. So we walked into the front door of the Sistine Chapel, and the first thing you see in the Sistine Chapel is this gigantic globe in glass. It's encased in glass. It's you know half the size of a human being tall. I mean it's big.
+Well, I went to the Vatican. My wife is Catholic. I went to the Vatican. We wanted to see it. Walked right into the front door of the Sistine Chapel. We actually got to see the Pope. It was really cool. Pope was
+
+[02:21:44] John Hogue:  
+Wow.
+
+[02:21:44] Art Bell:  
+coming out 15 minutes after we arrived, and he came out. So we walked into the front door of the Sistine Chapel, and the first thing you see in the Sistine Chapel is this gigantic globe in glass. It's encased in glass. It's you know half the size of a human being tall. I mean it's big.
 
 [02:22:04] John Hogue:  
 Yeah.
 
 [02:22:05] Art Bell:  
-And on this globe are the 12 signs of the zodiac. Yes. And it just blew me away. I said, What? What's this doing in the Sistine Chapel? And right in the front door to boot.
+And on this globe are the 12 signs of the zodiac.
+
+[02:22:09] John Hogue:  
+Yes.
+
+[02:22:10] Art Bell:  
+And it just blew me away. I said, What? What's this doing in the Sistine Chapel? And right in the front door to boot.
 
 [02:22:18] John Hogue:  
 You know that many popes were great astrologers. I noted that in my book, The Last Pope, which we talked about last year. It's that some of the popes in the 17th century were some of the finest astrologers of the day. There's people in the 20th century have a misunderstanding about those times. You could do just about anything, even ritual magic. I mean, there were some popes who were great magicians, occultists. But if you did it in a wrong way at a wrong time, you kept it private, and you didn't get caught doing it, you were okay. You were more burned at the stake for just kind of doing it at the wrong time, to the wrong people.
@@ -2056,10 +2080,10 @@ Well, that that sounds practical.
 Yes.
 
 [03:04:21] Art Bell:  
-In other words, you're going to plant yourself someplace and bring in the New Year
+In other words, you're going to plant yourself someplace and bring in the New Year with some close friends?
 
-[03:04:24] John Hogue:  
-with some close friends. Yes. Nice quiet party. We'll probably look out the window and see the Space Needle do its fireworks number. Quite an amazing thing. The whole thing blows up, and I can see it right out my window right now. Actually, all the lights are off right now.
+[03:04:25] John Hogue:  
+Yes. Nice quiet party. We'll probably look out the window and see the Space Needle do its fireworks number. Quite an amazing thing. The whole thing blows up, and I can see it right out my window right now. Actually, all the lights are off right now.
 
 [03:04:40] Art Bell:  
 Really?

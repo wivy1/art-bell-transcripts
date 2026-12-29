@@ -332,7 +332,13 @@ And you read it every night, and we'll read it separately. And then when we get 
 That's right.
 
 [00:24:48] Richard C. Hoagland:  
-Now the technology in 2020, which is when this film is set, will be wideband laser communication. We saw that later in the film, where they were seeing, you know, the world space station and the guys on the space station were seeing the moon. Yes. So we know there was full color, wideband communication, limited by the speed of light. This astronaut's son. I mean, NASA would create a situation so the families, even as they're doing on the shuttle these days, would have family time, downtime, where he could read to his son from Mars.
+Now the technology in 2020, which is when this film is set, will be wideband laser communication. We saw that later in the film, where they were seeing, you know, the world space station and the guys on the space station were seeing the moon.
+
+[00:25:02] Art Bell:  
+Yes.
+
+[00:25:03] Richard C. Hoagland:  
+So we know there was full color, wideband communication, limited by the speed of light. This astronaut's son. I mean, NASA would create a situation so the families, even as they're doing on the shuttle these days, would have family time, downtime, where he could read to his son from Mars.
 
 [00:25:19] Art Bell:  
 But that would indicate an open mission.

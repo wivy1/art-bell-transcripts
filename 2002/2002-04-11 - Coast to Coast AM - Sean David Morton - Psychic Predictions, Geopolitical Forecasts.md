@@ -1406,16 +1406,16 @@ Portend change usually portend droughts. There was, I think, in '96, '97, when w
 You are in Southern California, right?
 
 [02:04:16] Sean David Morton:  
-I think California.
+Southern California. It's been actually very nice.
 
 [02:04:16] Art Bell:  
 Well, Southern California really doesn't have much of a season change.
 
 [02:04:20] Sean David Morton:  
-We don't have any weather at all now.
+We don't have any weather at all.
 
 [02:04:21] Art Bell:  
-Here, here in Southern Nevada, we have gone. We have, in fact, gone from winter time when you had to wear a coat during the day. That kind of at least cold. To now we're in the 90s, Sean, and it did that. You know, boom, just like that. It did it that fast. Now, maybe it's not that unusual for this area. It'd be interesting to hear from other people in areas of the country where normally they do have long seasonal changes, right? Springs and fall, and whether that's not been true, whether it's not true now.
+Now, here, here in Southern Nevada, we have gone. We have, in fact, gone from winter time when you had to wear a coat during the day. That kind of at least cold. To now we're in the 90s, Sean, and it did that. You know, boom, just like that. It did it that fast. Now, maybe it's not that unusual for this area. It'd be interesting to hear from other people in areas of the country where normally they do have long seasonal changes, right? Springs and fall, and whether that's not been true, whether it's not true now.
 
 [02:04:55] Sean David Morton:  
 Okay,
@@ -1514,7 +1514,7 @@ Possibly, but something-it's bigger than that, though. It can't just be those tw
 Well, you know, the other day there was a story. Our government issued a story that said there is now enough smallpox vaccine to vaccinate everybody in the country, and they've been really boring in on this smallpox thing, and you just have to know that they know something. I mean, they're not doing all this on spec. They,
 
 [02:12:10] Sean David Morton:  
-If there was one outbreak, Art, you know that they'd be rounding people up and inoculating with small. I mean, you know, it would certainly be a gigantic boon for the pharmaceutical companies. But then, whatever this is a windup. This is because something happens here in the United States that quite conceivably is used as an excuse to finally go after Iraq, to go after Iran, as you know, once again a sort of you know 9/11 attack scenario. But I see this one focused on DC on government, and then
+If there was one outbreak, Art, you know that they'd be rounding people up and inoculating with small. I mean, you know, it would certainly be a gigantic boon for the pharmaceutical companies. But then, whatever this is, this is a windup. This is because something happens here in the United States that quite conceivably is used as an excuse to finally go after Iraq, to go after Iran, as you know, once again a sort of you know 9/11 attack scenario. But I see this one focused on DC on government, and then
 
 [02:12:40] Art Bell:  
 Sean, if something like that happened, we would use a nuclear weapon.

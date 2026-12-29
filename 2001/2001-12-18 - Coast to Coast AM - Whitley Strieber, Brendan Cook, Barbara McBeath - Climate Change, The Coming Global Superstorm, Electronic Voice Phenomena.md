@@ -1140,7 +1140,7 @@ Well, you've got a good point. It could be exactly that. Maybe there we are the 
 Exactly.
 
 [01:28:00] Art Bell:  
-Ah, that's a well. Some way to think about it. Okay. That one creeped me out sufficiently. What's next?
+Ah, that's a- that's some way to think about it. Okay. That one creeped me out sufficiently. What's next?
 
 [01:28:11] Brendan Cook:  
 All right. I think you'll like this one. Oh. This was recorded by GIS member Jenny, and it was recorded in a cemetery. On the tape, you're going to hear Jenny say, "Is anybody here? Will you please talk to us?" Then you're going to hear a child's voice say they talk good, or do they talk good?
@@ -2091,16 +2091,25 @@ Does a little jingle.
 All right, let's subject you two to the audience and see what they've got to say. First-time caller line, you're on the air with GIS. Hello.
 
 [02:25:49] Caller 1 (James):  
-Hi. Hi. I think it was Clorets the gum.
+Hi.
+
+[02:25:49] Art Bell:  
+Hi.
+
+[02:25:49] Caller 1 (James):  
+I think it was Clorets the gum.
 
 [02:25:51] Art Bell:  
-That could be.
+That, that could be.
 
 [02:25:53] Caller 1 (James):  
 Hello. Good morning, Brendan and Barbara.
 
+[02:25:55] Barbara McBeath:  
+Hello.
+
 [02:25:56] Brendan Cook:  
-Hello. Good morning.
+Good morning.
 
 [02:25:57] Caller 1 (James):  
 This is James from Midland, Texas. I had a question about how you thought these voices were formed on the tape. I've been following EVP for a few years now, and I think the most fascinating thing is where the voices manipulate sounds in the environment, and it's almost like the sounds transform into the voice. I was wondering, do you think the voices are like imprinted on the tape, like telekinetically, or actually produced in the air around the tape?
@@ -2198,11 +2207,23 @@ Right.
 [02:29:30] Caller 2:  
 Well, I went immediately to my Oxford Complete Word Finder, and under white night, I found British for sleepless night. So maybe that puts another interpretation on it.
 
+[02:29:40] Barbara McBeath:  
+Oh.
+
 [02:29:40] Art Bell:  
-Wow, interesting.
+Wow.
+
+[02:29:41] Barbara McBeath:  
+Very interesting.
 
 [02:29:42] Caller 2:  
-Yeah. Oh, thank you very much, guys.
+Yeah.
+
+[02:29:42] Art Bell:  
+Yeah.
+
+[02:29:42] Caller 2:  
+So thank you very much, guys.
 
 [02:29:43] Art Bell:  
 All right, thank you, sir. Very interesting because again, my comment at the time was perhaps a British accent or a nasal voice, somebody with a cold. I think I said. East of the Rockies, you're on the air with GIS. Good morning.

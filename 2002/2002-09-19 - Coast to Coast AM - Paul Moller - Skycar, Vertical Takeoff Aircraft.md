@@ -326,7 +326,13 @@ Well, that's hilarious. We asked that.
 Yeah, well, and if you were part of the team when they played it, you know, in the room with a bunch of scientists huddled around, you were one of those guys. What would you have done?
 
 [00:40:17] Caller 7 (Kevin):  
-Well, I'll tell you what. The first time I heard it, I was totally spooked out. Yeah. But as I listened to it recently, it's sounding more and more like Grand Central Station.
+Well, I'll tell you what. The first time I heard it, I was totally spooked out.
+
+[00:40:21] Art Bell:  
+Yeah.
+
+[00:40:22] Caller 7 (Kevin):  
+But as I listened to it recently, it's sounding more and more like Grand Central Station.
 
 [00:40:28] Art Bell:  
 It could be. Yeah, it does except for the screams now.
@@ -809,7 +815,13 @@ So we have that much airspace.
 Tremendous amount. I mean, it's just it's you know, just walk outside your house at any time and look up in the air. Unless you're near a city, you're not likely to even see an airplane.
 
 [01:25:09] Art Bell:  
-That's fairly true. You got to sit there and wait for one. One will inevitably come by. Oh yeah. I mean, that is a lot of empty airspace. You make a very good point. So even fully commercialized, all those ground, all those cars down on the ground in the air, there'd be at least mile separation with a greater safety factor by far than we have on our highways now. When we were we what kill 50,000 people a year?
+That's fairly true. You got to sit there and wait for one. One will inevitably come by.
+
+[01:25:14] Paul Moller:  
+Oh yeah.
+
+[01:25:14] Art Bell:  
+I mean, that is a lot of empty airspace. You make a very good point. So even fully commercialized, all those ground, all those cars down on the ground in the air, there'd be at least mile separation with a greater safety factor by far than we have on our highways now. When we were we what kill 50,000 people a year?
 
 [01:25:31] Paul Moller:  
 Or we're approaching that.
