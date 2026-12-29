@@ -134,7 +134,13 @@ Well, you're doing a good job.
 Thanks for the call, Jason.
 
 [00:33:05] Caller 2 (Jason):  
-But you know what, Art? I was going to tell you. I'm sitting here looking out of my A.M.T. model two.
+But you know what, Art? I was going to tell you.
+
+[00:33:07] Art Bell:  
+Hmm?
+
+[00:33:07] Caller 2 (Jason):  
+I'm sitting here looking out of my A.M.T. model two.
 
 [00:33:10] Art Bell:  
 Oh, you are.
@@ -143,10 +149,10 @@ Oh, you are.
 I'm loving it.
 
 [00:33:12] Art Bell:  
-You've got the-
+You've got the night vision.
 
 [00:33:13] Caller 2 (Jason):  
-Get where I'm looking at.
+Guess where I'm looking at.
 
 [00:33:14] Art Bell:  
 What?
@@ -2087,7 +2093,13 @@ Sure. Pardon.
 Is it okay? Okay.
 
 [02:29:22] Caller 15 (Phyllis):  
-As I'm, as you know, there will always be people who will claim that they're messiahs and they're gods, and I'm sure you're wise to them. Why you would think this person's any different? That's you know that's your opinion.
+As I'm, as you know, there will always be people who will claim that they're messiahs and they're gods, and-
+
+[02:29:30] Art Bell:  
+Sure.
+
+[02:29:31] Caller 15 (Phyllis):  
+I'm sure you're wise to them. Why you would think this person's any different? That's you know that's your opinion.
 
 [02:29:37] Art Bell:  
 I didn't say I did. I just said that the man intrigued me enough so that I put him on the air.

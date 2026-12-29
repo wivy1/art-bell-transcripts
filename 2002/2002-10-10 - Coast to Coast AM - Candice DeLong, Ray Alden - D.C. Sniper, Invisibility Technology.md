@@ -296,7 +296,13 @@ Very good at it. He picks a target. He only kills that target.
 And that's the totality of the message.
 
 [00:19:24] Candice DeLong:  
-Well, that's my interpretation of it. Yes. When, and if there's ever an opportunity to talk with him, perhaps he'll be able to enlighten us more. He may not even be in touch with why he's doing this. I suspect to a degree he is. Do we all know why we do everything we do, especially something of this magnitude?
+Well, that's my interpretation of it.
+
+[00:19:27] Art Bell:  
+Yes.
+
+[00:19:28] Candice DeLong:  
+When, and if there's ever an opportunity to talk with him, perhaps he'll be able to enlighten us more. He may not even be in touch with why he's doing this. I suspect to a degree he is. Do we all know why we do everything we do, especially something of this magnitude?
 
 [00:19:44] Art Bell:  
 Yeah, I guess not. Right. Hold on, hold on, Candice. Yeah, he left a message in a way because somebody, one of the politicians, also covered by NBC, essentially asked on the air why would anybody do this, wanting an answer, obviously.

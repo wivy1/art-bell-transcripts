@@ -1362,13 +1362,19 @@ Zahi is a very sneaky individual, and it's entirely possible that there's a grea
 He's no, I, I'm not sure. I can't say that for sure. I mean, I can't tell you that. Even though we in the metaphysical community may disagree with him, I mean, he is still the greatest living archaeologist, the greatest living archaeologist. Period, and has discovered more in the tenure that he's been there, from the tombs of the golden mummies to the tomb of Osiris underneath the Sphinx Temple Complex. I mean, it's
 
 [02:19:12] Art Bell:  
-Oh, he's a real rough, tough, the real McCoy. Ah, he is the real McCoy.
+Oh, he's a real rough, tough, the real McCoy.
+
+[02:19:16] Sean David Morton:  
+Yeah.
+
+[02:19:16] Art Bell:  
+Zahi is the real McCoy, all right, but-
 
 [02:19:17] Sean David Morton:  
-Indiana Jones to shame.
+Indiana Jones to shame. And-
 
 [02:19:19] Art Bell:  
-And but he's sneaky.
+But he's sneaky.
 
 [02:19:20] Sean David Morton:  
 Yeah. Let me. Can I mention the newsletter before we take some calls?

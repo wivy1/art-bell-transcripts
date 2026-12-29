@@ -2023,7 +2023,13 @@ This is Susie from Jacksonville, North Carolina.
 Hi, Susie. Are you guys washed away? Apparently not.
 
 [02:31:03] Caller 36 (Susie):  
-No, we're not. Remarkably, we kept phone service during the whole thing. Well, that's excellent. I, you're calling for a guest, aren't you?
+No, we're not. Remarkably, we kept phone service during the whole thing.
+
+[02:31:08] Art Bell:  
+Well, that's excellent.
+
+[02:31:10] Caller 36 (Susie):  
+I, you're calling for a guest, aren't you?
 
 [02:31:12] Art Bell:  
 I have a guest on. Yes.

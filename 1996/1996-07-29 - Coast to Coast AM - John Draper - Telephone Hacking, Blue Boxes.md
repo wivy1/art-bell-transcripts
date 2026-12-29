@@ -1738,10 +1738,10 @@ Well, I guess the government does not like the idea that its citizens, and frank
 It's a double-edged sword.
 
 [01:16:24] Art Bell:  
-Yeah. And
+Yeah.
 
-[01:16:28] John Draper:  
-People want their privacy, but at the same time, criminals can certainly communicate without being tapped. And so, what are we going to do about that? Well, that's a good question. I can't answer that question.
+[01:16:25] John Draper:  
+And people want their privacy, but at the same time, criminals can certainly communicate without being tapped. And so, what are we going to do about that? Well, that's a good question. I can't answer that question.
 
 [01:16:42] Art Bell:  
 Well, okay. Here's an old one. Maybe you can answer, Captain. One of the other whistles in use at the time. I don't know this to be true. He says the Oscar Wire
@@ -3226,7 +3226,7 @@ Well, the thing, I mean, I get a lot of people asking asking these questions on 
 Lordy, all right, but
 
 [02:03:43] John Draper:  
-But the thing you know, I mean, all of this information that I'm giving is already published in public manuals.
+But the thing is, you know, there's- I mean, all of this information that I'm giving is already published in public manuals.
 
 [02:03:56] Art Bell:  
 Well, then one easy way for you to do this without sticking your neck out would be to reference them to certain...

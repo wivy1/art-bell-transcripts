@@ -934,13 +934,13 @@ Okay, let's go to Bruce in Los Angeles. You're on the air with Dr. Ekwurzel.
 Yeah, doctor. They may be looking at it, but not doing anything about it because Iran and North Korea already have the nuclear bombs. Anyway, you mentioned scientific credibility. This has nothing to do with science, in my opinion. You mentioned satellites. We had satellites back in '75, which actually is 30 years ago that you had mentioned. Ironically, 30 years ago, we had all of the same players and institutions talking about global cooling and the next ice age, including the institution where you got your doctorate, Lamont-Doherty Earth Observatory at Columbia in 1998. Correct.
 
 [02:24:24] Brenda Ekwurzel:  
-What we have is that there was a blip in recording some of the scientific research in some media articles, and then the scientific. If you follow all the journal articles, then that was resoundingly rejected by the scientific community.
+What we have is that there was a blip in recording some of the scientific research in some media articles, and then the scientific. If you follow all the journal articles, then that was resoundingly rejected by the scientific community as more research was done.
 
 [02:24:42] Caller 19 (Bruce):  
-Well, if that's the case, then why? How do we know you're not going to be rejected?
+Well, if that's the case, then why- how do we know you're not going to be rejected?
 
-[02:24:46] Art Bell:  
-Caller. Hold on. Let her finish. It was soundly rejected, she said.
+[02:24:44] Art Bell:  
+Hold on, caller. Caller. Hold on. Let her finish. It was soundly rejected, she said.
 
 [02:24:50] Brenda Ekwurzel:  
 Yes. The people were very concerned about the ice ages because there is a cycle. It looks like 20,000 years. You go through a warm period over this past, say, million years, and then you plunge back into an ice age because of the different aspects of the suns and the orbits, our relationship of the Earth in relation to the sun. There's an orbital, different aspect ratio that changes that sun's energy on the planet and drives ice age cycles primarily.

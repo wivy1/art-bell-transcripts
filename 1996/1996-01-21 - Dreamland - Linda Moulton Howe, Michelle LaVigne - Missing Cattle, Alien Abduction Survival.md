@@ -500,7 +500,13 @@ You know, but that's about the last thing I wanted to hear you say.
 Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the nature of eternity and things like that. There also seems to be some sort of, like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they're going to do that. If they are in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
 
 [00:35:34] Art Bell:  
-Well, the traditional theory I believe is that they have weakened themselves genetically, their entire genetic pool, and they need us to strengthen that.
+Well, the traditional theory I believe is that they have weakened themselves genetically, their entire genetic pool.
+
+[00:35:42] Michelle LaVigne:  
+Mm-hmm.
+
+[00:35:43] Art Bell:  
+And they need us to strengthen that.
 
 [00:35:47] Michelle LaVigne:  
 Right.

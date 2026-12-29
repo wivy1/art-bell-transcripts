@@ -653,10 +653,16 @@ Stay right there. We'll be right back to you. Lines are open, and we'll be back 
 All right. A lot of people are obviously taking this very seriously. Here's a fax from Anchorage. "Art, in April of '86, I had the opportunity to spend some time with the Crystal Skull in the Museum of Mankind in London. I had known of these skulls since the early 1970s, but had very little information about them. I'm a sensitive. The only information given on the skull was that it came from Mexico? It immediately drew me to it. There was a tremendous power about it. Looking into the eye socket seemed to sort of pull you into it. There was an energy consciousness imbued in it." Is that what you generally hear, JoAnn?
 
 [00:47:32] JoAnn Parks:  
-Exactly. I hear these same stories over and over again.
+Exactly. I hear these same stories over and over again. Exactly.
 
-[00:47:36] Art Bell:  
-Exactly. I guess I was trying, and I'll try one more time to delineate between sort of a psychic. In other words, I'm trying to find out whether there's the real power in Max, which you both seem to be insisting there is, or whether it's people believing in Max. I mean, I've understood the whole basis of voodoo was that you could be hurt even by somebody if you believed they could hurt you. Exactly. Conversely, you can be helped by somebody if you believe they can help you.
+[00:47:38] Art Bell:  
+I guess I was trying, and I'll try one more time to delineate between sort of a psychic. In other words, I'm trying to find out whether there's the real power in Max, which you both seem to be insisting there is, or whether it's people believing in Max. I mean, I've understood the whole basis of voodoo was that you could be hurt even by somebody if you believed they could hurt you.
+
+[00:48:08] JoAnn Parks:  
+Exactly.
+
+[00:48:08] Art Bell:  
+Conversely, you can be helped by somebody if you believe they can help you.
 
 [00:48:14] JoAnn Parks:  
 Right. That's what I think it is. I believe the power is within the person who holds the belief system. Now, for me, that's not for other people. That's just for me speaking.

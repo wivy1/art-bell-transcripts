@@ -820,10 +820,22 @@ Airplane with a camera, you know, one of them.
 Heat,
 
 [01:01:37] Elaine:  
-Night vision, not night vision, but picks up thermal imaging. That's right. Those can pick up lots of stuff.
+Night vision, not night vision, but picks up thermal imaging.
+
+[01:01:41] Art Bell:  
+That's right.
+
+[01:01:41] Elaine:  
+Those can pick up lots of stuff.
 
 [01:01:44] Art Bell:  
-That's right. Registering heat. Right. So you've had not one, but many, many experiences with Bigfoot, right?
+That's right. Registering heat.
+
+[01:01:46] Elaine:  
+Right.
+
+[01:01:47] Art Bell:  
+So you've had not one, but many, many experiences with Bigfoot, right?
 
 [01:01:53] Elaine:  
 Right.

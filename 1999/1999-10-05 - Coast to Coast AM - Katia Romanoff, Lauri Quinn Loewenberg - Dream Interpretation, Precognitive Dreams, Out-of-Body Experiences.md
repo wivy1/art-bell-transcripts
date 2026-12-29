@@ -2288,13 +2288,22 @@ Yeah. Yeah, and it was extremely vivid, vivid, and little guys chopping up our e
 Well, now you're not actually in the normal, natural Dream state.
 
 [02:30:45] Art Bell:  
-So the question is, under the influence of a drug...
+So the question is-
+
+[02:30:46] Lauri Quinn Loewenberg:  
+Under the influence of a drug.
 
 [02:30:48] Art Bell:  
 That's the question. Do we dream differently when under the influence of drugs?
 
 [02:30:53] Lauri Quinn Loewenberg:  
-Yes, we do. Alcohol and drugs, illegal drugs especially, will cause you to have nightmares.
+Yes. Yes.
+
+[02:30:54] Art Bell:  
+We do.
+
+[02:30:54] Lauri Quinn Loewenberg:  
+Alcohol and drugs, illegal drugs especially, will cause you to have nightmares.
 
 [02:31:01] Art Bell:  
 What's the difference between legal and illegal drug? In fact, hold. We'll come back to that question in a moment. Stay right there, and we'll get the other half of our team back together as well. And sorry about that. This occurs occasionally when we have multiple lines operating.

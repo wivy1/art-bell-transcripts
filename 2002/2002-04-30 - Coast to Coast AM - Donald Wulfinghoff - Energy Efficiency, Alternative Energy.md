@@ -1805,10 +1805,10 @@ You throw the wild card away for a second. Let's assume, which it won't, that ev
 I don't think so. I think that the Julian Simon faction is correct in that you can continue squeezing the sponge. Energy won't suddenly become absent. It'll become more expensive.
 
 [02:24:33] Art Bell:  
-Yeah, its price
+Yeah, it will.
 
 [02:24:34] Donald Wulfinghoff:  
-Its price will rise, and people will respond to that rise in price. What I am concerned about is that our ability to respond if we don't start doing things right, won't be there. We won't be able to respond quickly enough.
+Its price- its price will rise, and people will respond to that rise in price. What I am concerned about is that our ability to respond if we don't start doing things right, won't be there. We won't be able to respond quickly enough.
 
 [02:24:50] Art Bell:  
 Okay, fine. We have the '70s. It was a terrible crisis. Long gas lines. All of a sudden, Japanese come along with small cars, energy efficient cars, compared to what we have been driving. Right. Then it all loosened up again, and now we've got big cars again, and big, big, low mileage type cars. You know, the 8, 10, 12 miles per gallon. They're out there, and we're allowing them to be out there again, and we're kind of getting loose on the regulations that we said we were going to impose about gas mileage and all the rest of it. So it's like we don't react except to crises.

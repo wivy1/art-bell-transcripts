@@ -884,7 +884,7 @@ Okay. Well, this starts off with a Ouija board, and my brother was living in a h
 Oh yes, I know it. Yes.
 
 [00:58:42] Caller 5 (Wendy):  
-Yes. And anyway, he was there. Was like six or seven different apartments in the place that he stayed, that he lived in, that had all been carved out of this house. And he was using a Ouija board and started to communicate with this something he wasn't aware of what it was, but he was being alarmed that the house there was something in the house that was in danger that there was going to be a bad thing that was going to happen in the house, and it was driving him in his dreams, even when he wasn't on the Ouija board, to trying to find out what this was. He finally started to get a sense that there was a family living in the house, and the father had been really abusive, and there were like six or seven kids, and apparently the two smaller of the kids were abused. I don't know exactly to what extent or all the details on that, but anyway, the house was a place that was very sad because also at some point later the house had to be sold. My brother looked all the records up on the house later. The house had to be sold, and so actually because it was a depression, people often took their riches and they buried them someplace in these homes.
+Yes. And anyway, he was- there was like six or seven different apartments in the place that he stayed, that he lived in, that had all been carved out of this house. And he was using a Ouija board and started to communicate with this something he wasn't aware of what it was, but he was being alarmed that the house there was something in the house that was in danger that there was going to be a bad thing that was going to happen in the house, and it was driving him in his dreams, even when he wasn't on the Ouija board, to trying to find out what this was. He finally started to get a sense that there was a family living in the house, and the father had been really abusive, and there were like six or seven kids, and apparently the two smaller of the kids were abused. I don't know exactly to what extent or all the details on that, but anyway, the house was a place that was very sad because also at some point later the house had to be sold. My brother looked all the records up on the house later. The house had to be sold, and so actually because it was a depression, people often took their riches and they buried them someplace in these homes.
 
 [00:59:58] Art Bell:  
 You bet.
@@ -1426,7 +1426,13 @@ Well, I that is not a ghost. Whatever she experienced there, that's not a ghost.
 No, you would classify that.
 
 [01:26:53] Barbara McBeath:  
-That's a different kind of an entity. If she experienced something like that, and that's what she saw, that's a different kind of an entity.
+That's a different kind of an entity. If she experienced something like that, and that's what she saw.
+
+[01:27:00] Art Bell:  
+Uh-huh.
+
+[01:27:01] Barbara McBeath:  
+That's a different kind of an entity.
 
 [01:27:03] Art Bell:  
 Have you? I'm afraid to even ask, but have you encountered that different kind of entity in your work?

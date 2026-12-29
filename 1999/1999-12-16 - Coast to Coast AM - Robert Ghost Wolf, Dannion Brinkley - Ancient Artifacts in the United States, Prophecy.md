@@ -217,8 +217,11 @@ The late, the late Speaking.
 [00:11:37] Robert Ghost Wolf:  
 Yes, yes. And we were working on some projects together based upon the understanding through some ancient manuscripts and documents.
 
-[00:11:45] Art Bell:  
-You showed me some of those art. You've seen them, Dan?
+[00:11:45] Dannion Brinkley:  
+And he showed me some of those, Art.
+
+[00:11:47] Art Bell:  
+You've seen them, Dan?
 
 [00:11:48] Dannion Brinkley:  
 Yeah.

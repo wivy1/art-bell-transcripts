@@ -452,13 +452,19 @@ Yes, and and some of the what they did was to use that control to see if we were
 Oh brother.
 
 [00:32:29] Edward A. Dames:  
-In terms of this event, so there's an area on Mars that has sort of an air defense interrogation zone. If something overflies this area, it's going to be approached by machines. Something not
+In terms of this event, so there's an area on Mars that has sort of an air defense interrogation zone. If something overflies this area, it's going to be approached by machines.
 
-[00:32:43] Art Bell:  
-Of Earth.
+[00:32:41] Art Bell:  
+Ed, something, something not of Earth.
 
 [00:32:44] Edward A. Dames:  
-Correct. Machines made by another race. Oh. And they're essentially robots, sentient robots, only in one area of Mars.
+Correct. Machines made by another race.
+
+[00:32:49] Art Bell:  
+Oh.
+
+[00:32:50] Edward A. Dames:  
+And they're essentially robots, sentient robots, only in one area of Mars.
 
 [00:32:54] Art Bell:  
 All right, Ed. Hold it there. We'll be right back. We're at the top of the hour. PsiTech Major Ed Dames Dames is my guest, so there is something on Mars, and there's a forbidden no-fly zone. We're talking about so many remote viewers being out there. Somebody sent me this. Says I've got a question Ed may not wish to answer, but I think it's a good one. Ed, would it be possible for someone to technically remote view another's TRV session? For example, could one remote view your secret information regarding contrails or the spiritual evolution that you hinted at during the last program?
@@ -518,10 +524,10 @@ Well, I want very much what I to be what I saw from that perspective. And so it 
 What could you have been that you did not become?
 
 [00:36:13] Edward A. Dames:  
-Well, I'm back here trying to become what I can be. What I now know that I can be.
+Well, I'm back here trying to become what I can be. What I now know that I can be. It, um, I don't-
 
 [00:36:24] Art Bell:  
-It. That's very interesting. In other words, in other words, you can view your real potential.
+That's very- that's very interesting. In other words, in other words, you can view your real potential.
 
 [00:36:31] Edward A. Dames:  
 You can view yes, you can view. It turns out that this idea of destiny is real, but that most people, very few people, ever attain it. And it's something very profound. It's the idea that humans are a whole lot more, not just human potential in terms of skills and things that we can do, but much, much more, and that's perceivable using remote viewing. The best way to look at it is to look at your own depth using remote viewing, and then turn around and look back at what you could have been, what you really are, but don't know. It's like we're swimming around, and we're a bunch of larvae or maggots swimming around in the darkness, and we're all happy with the Super Bowl and you know with our jobs or to some degree or less degree, but we really don't know that there's a whole world out there that's very different, a whole world of light, we stay in this muck, and there's something that's very special about us. I don't want to give that away.
@@ -1169,10 +1175,13 @@ Yeah, one certain sp- uh, zone, yes.
 Yeah. Okay. I mean, what zone is this? Are we familiar with it? Would be like Cydonia or anything? And the other question is, I mean, what is it they're protecting, or why are they there?
 
 [01:24:27] Edward A. Dames:  
-This was the subject of a report that my company did a long time ago. It appears that they're escort. Again, I'm going to have to speak almost metaphorically because we don't understand what these machines are. They're sort of like sentient vehicles, very, very, not robots per se, but they act as escort vehicles. They there is a region in Mars, and where something underground exists, something important, like life.
+This was the subject of a report that my company did a long time ago. It appears that they're escort. Again, I'm going to have to speak almost metaphorically because we don't understand what these machines are. They're sort of like sentient vehicles, very, very, not robots per se, but they act as escort vehicles. They there is a region in Mars, and where something underground exists, something important.
+
+[01:24:57] Art Bell:  
+Like life?
 
 [01:24:59] Edward A. Dames:  
-Yes, late. Let's call it latent life, embryonic life. Let's just call it life right now.
+Yes, late- Let's call it latent life, embryonic life. Let's just call it life right now.
 
 [01:25:10] Art Bell:  
 Embryonic life. That's interesting. So you're saying it's relatively young. It's not an old-
@@ -1184,7 +1193,19 @@ No, it's ancient.
 It's... Oh, it's ancient.
 
 [01:25:18] Edward A. Dames:  
-Yes, very ancient. Anyway, these machines are let's say assigned to protect this area. Not necessarily protect, but escort vehicles. When a certain type of machine comes in the Martian atmosphere, these vehicles rise up and escort it down. So, I'll get. Let me get technical just for a moment. Sure. There's a certain type of vehicle that occasionally enters the Martian atmosphere. It projects a neutrino beam down into the surface, down into the planet. If you think of a radar corner reflector, there's sort of a reflector that reflects back in response to this neutrino beam. A glide path, like a Loren for a commercial airliner that we have these days and times. Sure. It reflects back a glide path. This machine rides this glide path down to the interior of the planet, but there's at least one type of vehicle, this sand dollar shaped, very large thing that rises up, and it's actually an emergency type of a vehicle. If anything goes wrong with its inbound vehicle, this emergency vehicle is there to assist.
+Yes, very ancient. Anyway, these machines are let's say assigned to protect this area. Not necessarily protect, but escort vehicles. When a certain type of machine comes in the Martian atmosphere, these vehicles rise up and escort it down. So, I'll get. Let me get technical just for a moment.
+
+[01:25:43] Art Bell:  
+Sure.
+
+[01:25:43] Edward A. Dames:  
+There's a certain type of vehicle that occasionally enters the Martian atmosphere. It projects a neutrino beam down into the surface, down into the planet. If you think of a radar corner reflector, there's sort of a reflector that reflects back in response to this neutrino beam. A glide path, like a Loren for a commercial airliner that we have these days and times.
+
+[01:26:10] Art Bell:  
+Sure.
+
+[01:26:11] Edward A. Dames:  
+It reflects back a glide path. This machine rides this glide path down to the interior of the planet, but there's at least one type of vehicle, this sand dollar shaped, very large thing that rises up, and it's actually an emergency type of a vehicle. If anything goes wrong with its inbound vehicle, this emergency vehicle is there to assist.
 
 [01:26:37] Art Bell:  
 So it's like an automated response, almost.
@@ -1757,7 +1778,13 @@ That's why I like my work so much.
 The, you know, just kind of leave that long because I've got a question. But maybe, perhaps, if we mention the Mars Polar Lander, because remember going to six day mode, safety mode, which would be today, Thursday, Thursday again. But it goes into safety mode. It had a hard landing or something. Today would actually be the last day when the safety mode would come off the six-day mode. So perhaps if we ask again, maybe it'll come on if it didn't burn up. But who knows? Well, if you listened earlier,
 
 [01:54:16] Edward A. Dames:  
-It appears to have burned up. It appears to have vaporized. No kidding. I did not use a team to work this. I worked it myself. So there's a 15% error rate when you work as a remote viewer and you technical remote viewing. A single individual has a ten. A professional has a 10% error rate. A neophyte, with someone with less than six months of training, has about a 15 to 20% error rate. So I run about 10% error. So there's a 90% chance that it burned up in the atmosphere. If I were to have used three other viewers and controls, I could give you a 100% answer.
+It appears to have burned up. It appears to have vaporized.
+
+[01:54:20] Art Bell:  
+No kidding.
+
+[01:54:21] Edward A. Dames:  
+I did not use a team to work this. I worked it myself. So there's a 15% error rate when you work as a remote viewer and you technical remote viewing. A single individual has a ten. A professional has a 10% error rate. A neophyte, with someone with less than six months of training, has about a 15 to 20% error rate. So I run about 10% error. So there's a 90% chance that it burned up in the atmosphere. If I were to have used three other viewers and controls, I could give you a 100% answer.
 
 [01:54:56] Art Bell:  
 Gotcha. East of the Rockies, you're on the air with Major Ed Dames. Where are you, please?

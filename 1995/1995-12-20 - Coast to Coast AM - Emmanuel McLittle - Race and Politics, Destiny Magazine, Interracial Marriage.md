@@ -635,7 +635,19 @@ Yep, but I grew up and was born and raised on Sewer and Bangor and Hancock, all 
 Yes.
 
 [00:57:10] Caller 1:  
-Actually, I grew up quite like yourself. Yes. The family of ten, father was self-employed. We grew up actually in the Nation of Islam. Yes. We grew up with this influence, and as I grew and I went to college in North Carolina, I realized that this Nation of Islam was not representative of Islam.
+Actually, I grew up quite like yourself.
+
+[00:57:12] Emmanuel McLittle:  
+Yes.
+
+[00:57:13] Caller 1:  
+The family of ten, father was self-employed. We grew up actually in the Nation of Islam.
+
+[00:57:19] Emmanuel McLittle:  
+Yes.
+
+[00:57:19] Caller 1:  
+We grew up with this influence, and as I grew and I went to college in North Carolina, I realized that this Nation of Islam was not representative of Islam.
 
 [00:57:29] Emmanuel McLittle:  
 Yeah.
@@ -659,13 +671,22 @@ Okay? But but I hear me what I'm saying, okay? America, in its attempt with man 
 Yes.
 
 [00:58:26] Caller 1:  
-So they have taught us well on how to take on these biases and understand. Understand me well. I don't subscribe to any tenets of racism. I know Muslim men and women, black, white, Somalian, Korean, who are Muslim and they live in harmony. They raise their children in harmony simply because they follow a specific type of belief system. Now, this is what divides mankind. Their beliefs. So you still, even though you're educated and well educated, have you? You still subscribe to this belief system that America teaches all of us, which is a secularism or this understanding. And you look at the life choices that you made. I've heard this program. You took a program off a television as a youngster, and it inspired you to sort of run away from your environment. When I understand it, no matter where you live, it doesn't matter where you are. It's how you live. How you live.
+So they have taught us well on how to take on these biases and understand. Understand me well. I don't subscribe to any tenets of racism. I know Muslim men and women, black, white, Somalian, Korean, who are Muslim and they live in harmony. They raise their children in harmony simply because they follow a specific type of belief system. Now, this is what divides mankind. Their beliefs. So you still, even though you're educated and well educated, have you? You still subscribe to this belief system that America teaches all of us, which is a secularism or this understanding. And you look at the life choices that you made. I've heard this program. You took a program off a television as a youngster, and it inspired you to sort of run away from your environment. When I understand it, no matter where you live, it doesn't matter where you are. It's how you live. How you live. My mother always taught me-
 
-[00:59:23] Emmanuel McLittle:  
-My mother always taught me that to disagree with you. I believe that human beings are quite unlike animals. Oh yes. A notion that we have been spiritual as well as physical.
+[00:59:24] Emmanuel McLittle:  
+Let me beg to differ with you. I believe that human beings are quite unlike animals.
 
-[00:59:33] Emmanuel McLittle:  
-Yes. Let me finish. We are quite unlike animals, and therefore we have what I believe to be a deeper, intuitive, soul side to us. Spirituality that has no territory, for an example.
+[00:59:30] Caller 1:  
+Oh yes.
+
+[00:59:31] Emmanuel McLittle:  
+A notion that we have been-
+
+[00:59:31] Caller 1:  
+Because we’re spiritual as well as physical. We have the ability-
+
+[00:59:34] Emmanuel McLittle:  
+Let me finish. We are quite unlike animals, and therefore we have what I believe to be a deeper, intuitive, soul side to us. Spirituality that has no territory, for an example.
 
 [00:59:46] Caller 1:  
 Oh yes, it does.
@@ -1636,7 +1657,19 @@ This is the beginning. This is actually the beginning. If you don't have that, a
 That's right. And if you don't have it in the first 12 years of life, you're out of the oven and almost done. I can't tell you. I wish I had three more hours to tell you the suffering, the psychologically skinned knees, the hurting that I've done, the overcoming of certain blocks in my own mind, getting beyond my own troubles, and it all came from having never experienced a whole happy environment. And this is an embarrassing thing for black people to talk about, but it must be discussed because if we continual.
 
 [01:46:23] Art Bell:  
-All right, all right, all right. Here is where I want to stop you for a second. We all know the bad stats in the black community. Yes. 25% of blacks in jail or on parole, whatever it is. Yes. Families broken up. Numbers of single family households. Black women pregnant early. All the rest of it.
+All right, all right, all right. Here is where I want to stop you for a second. We all know the bad stats in the black community.
+
+[01:46:30] Emmanuel McLittle:  
+Yes.
+
+[01:46:31] Art Bell:  
+25% of blacks in jail or on parole, whatever it is.
+
+[01:46:34] Emmanuel McLittle:  
+Yes.
+
+[01:46:35] Art Bell:  
+Families broken up. Numbers of single family households. Black women pregnant early. All the rest of it.
 
 [01:46:41] Emmanuel McLittle:  
 Yes.
@@ -2361,11 +2394,17 @@ Yes, sir.
 [02:26:07] Caller 15 (James):  
 Yeah. You know, I was listening to you guys talk about the O.J. case for a moment, and I've been listening to everybody talk about black and white and everything else, and it's starting to really burn me. And I looked at that case and I saw a black man on trial, and he looked guilty. But then I looked at who was investigating the case, and he couldn't be trusted. He couldn't have been trusted to walk a little girl across the street.
 
-[02:26:35] Art Bell:  
+[02:26:36] Emmanuel McLittle:  
 You mean Mark Fuhrman?
 
 [02:26:37] Caller 15 (James):  
-Mark Fuhrman? Yeah. He. I don't know if he did something wrong or if he did something right. All I know is he should never been on a case investigating that case. And to me, that's why the jury said, "Sorry, we can't trust the evidence. We can't convict a man." Who cares if he's black or white?
+Mark Fuhrman. Yes.
+
+[02:26:38] Emmanuel McLittle:  
+Yeah, yeah.
+
+[02:26:38] Caller 15 (James):  
+He- I don't know if he did something wrong or if he did something right. All I know is he should never been on a case investigating that case. And to me, that's why the jury said, "Sorry, we can't trust the evidence. We can't convict a man." Who cares if he's black or white?
 
 [02:26:56] Emmanuel McLittle:  
 Yeah.

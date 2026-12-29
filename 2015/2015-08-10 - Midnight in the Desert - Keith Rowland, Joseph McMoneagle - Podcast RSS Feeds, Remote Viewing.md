@@ -1680,10 +1680,10 @@ Sure would. All right, Debbie, you're on with Joe. Hi, Debbie.
 Hi, Art. Can you-
 
 [02:13:06] Art Bell:  
-Hi!
+I-
 
 [02:13:07] Caller 12 (Debbie):  
-Can you hear me okay?
+Hi, can you hear me okay?
 
 [02:13:07] Art Bell:  
 I can. Yes.

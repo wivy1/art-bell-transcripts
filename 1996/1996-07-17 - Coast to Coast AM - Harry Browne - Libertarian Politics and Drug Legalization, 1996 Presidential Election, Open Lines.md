@@ -1377,7 +1377,19 @@ Well, maybe maybe you should do that. First-time caller line, you're on the air 
 Hi there, Harry. I disagree with you on the issues. By the way, I mean you have a lot of good points, but I disagree with you on the issues as far as auctioning off land and whatnot that the federal government has. That's not the way to reduce debt. We need to do away with the Federal Reserve, and right there we would eliminate most of our federal national deficit. Right there, I believe. How would we do that?
 
 [02:48:56] Harry Browne:  
-Well, it may be that somebody has given you some bad information. The Federal Reserve owns a little of our federal debt, but it owns a very small part of it. Most of it is owned by individuals who buy government bonds through mutual funds and various other kinds of retirement accounts that own government bonds. Some foreigners own government bonds, but the great bulk of it is owned by the American public. Might as well face up to it. It's a real debt. Yes, it is a real debt. That's an ideal way of putting it, and it is going to have to be paid off by getting rid of government assets, either that or raising taxes. And of course, that has never worked in the past, and it's not going to work in the future. The only way we're going to do it is to get the government to divest itself of all these properties that it owns. You know, it's an amazing thing. You remember a few years ago the big deal about how they finally closed all these military bases. Oh yes, a great bipartisan accomplishment of the government. The government still owns those military bases. It still costs money in the federal budget to operate them, and it's still a drain on the taxpayers. It's just a different kind of a drain. Can you imagine how much money you could get for Presidio today if you sold that off at auction? Probably in the billions of dollars, because it is a fantastic piece of property in San Francisco.
+Well, it may be that somebody has given you some bad information. The Federal Reserve owns a little of our federal debt, but it owns a very small part of it. Most of it is owned by individuals who buy government bonds through mutual funds and various other kinds of retirement accounts that own government bonds. Some foreigners own government bonds, but the great bulk of it is owned by the American public. Might as well face up to it. It's a real debt. Yes, it is a real debt. That's an ideal way of putting it, and it is going to have to be paid off by getting rid of government assets, either that or raising taxes. And of course, that has never worked in the past, and it's not going to work in the future. The only way we're going to do it is to get the government to divest itself of all these properties that it owns. You know, it's an amazing thing. You remember a few years ago the big deal about how they finally closed all these military bases.
+
+[02:49:49] Art Bell:  
+Oh yes.
+
+[02:49:49] Harry Browne:  
+A great bipartisan accomplishment of the government.
+
+[02:49:52] Art Bell:  
+Hmm.
+
+[02:49:53] Harry Browne:  
+The government still owns those military bases. It still costs money in the federal budget to operate them, and it's still a drain on the taxpayers. It's just a different kind of a drain. Can you imagine how much money you could get for Presidio today if you sold that off at auction? Probably in the billions of dollars, because it is a fantastic piece of property in San Francisco.
 
 [02:50:14] Art Bell:  
 Certainly is.
@@ -1650,7 +1662,13 @@ I do have, like, on the drug thing.
 Right. I know.
 
 [03:10:53] Caller 19 (Brian):  
-I got mixed opinions. I keep on contradicting myself. I know. And one way, I'm an ex drug user. I'm no longer doing it because not because it was illegal, but because it's bad for me. Okay. And I think making this stuff legal now, to a lot of people, yeah, it's going to give them the right to, hey, let's go do it. Let's. I mean, it's free. Let's really, let's string string
+I got mixed opinions. I keep on contradicting myself.
+
+[03:10:56] Art Bell:  
+I know.
+
+[03:10:59] Caller 19 (Brian):  
+And one way, I'm an ex drug user. I'm no longer doing it because not because it was illegal, but because it's bad for me. Okay. And I think making this stuff legal now, to a lot of people, yeah, it's going to give them the right to, hey, let's go do it. Let's. I mean, it's free. Let's really, let's string string
 
 [03:11:19] Art Bell:  
 yourself out on it. This is the one place I disagree with Harry. I think that America has gone so far in the wrong direction for such a long time, and we're so close to the point of no return, if we have not already passed it, that to allow the kind of freedom that he would immediately allow her, as far as he could do so, there would be a period of great disruption because we're not ready.

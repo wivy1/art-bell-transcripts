@@ -129,7 +129,13 @@ Give me an example in some detail, if you can, of what you would consider to be 
 They saw a craft that was more heel-shaped than saucer-shaped.
 
 [00:12:25] Art Bell:  
-Heel-shaped? I'm sorry.
+Heel-
+
+[00:12:25] Kevin Randle:  
+It was a cr-
+
+[00:12:26] Art Bell:  
+Heel-sha- I'm sorry.
 
 [00:12:27] Kevin Randle:  
 Heel, heel, like the heel of a shoe.
@@ -2421,10 +2427,10 @@ Yeah, even the- even-
 And I would make- Pardon?
 
 [02:36:34] Art Bell:  
-How about the Masons?
+How about- how about the Masons?
 
 [02:36:36] Caller 33 (Monarchist):  
-Oh, I don't know. The Masons are charming. They have that sort of that that sort of peacock 18th, 17th century flair that I think is rather amusing, especially in a monarchy.
+Oh, I don't know. The Masons are charming. They have that sort of- that, that sort of piquant 18th, 17th century flair that I think is rather amusing, especially in a monarchy.
 
 [02:36:45] Art Bell:  
 Glad you're amused. So they'll be all right.
@@ -2823,7 +2829,13 @@ Why?
 Because he worked on the Project Blue Book.
 
 [02:58:11] Art Bell:  
-Well, why would that- well, so-
+Well, why would that-
+
+[02:58:11] Caller 38 (Christine):  
+Knew too much.
+
+[02:58:12] Art Bell:  
+Well, so-
 
 [02:58:13] Caller 38 (Christine):  
 You know,
@@ -3002,7 +3014,13 @@ Yes, Jose. All right.
 Listen, I think Clinton is just afraid of the religious right, if you will.
 
 [03:06:57] Art Bell:  
-Oh, afraid? Afraid of? Perhaps angry? Angry? Frustrated with? Kind of losing it with- yes?
+Oh, afraid? Afraid of? Perhaps angry at?
+
+[03:07:01] Caller 41 (Jose):  
+Angry.
+
+[03:07:02] Art Bell:  
+Frustrated with? Kind of losing it with- yes?
 
 [03:07:06] Caller 41 (Jose):  
 You know he's got some- you know, he needs to blame somebody for his healthcare and whatever else. I think his popularity is just awful.

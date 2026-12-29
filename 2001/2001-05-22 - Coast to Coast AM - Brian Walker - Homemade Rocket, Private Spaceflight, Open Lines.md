@@ -2351,7 +2351,7 @@ And so when it gets closer to that time, then that's when I'll start focusing on
 Sure, sure.
 
 [02:19:14] Brian Walker:  
-That's easy to do. What exact frequency? I don't have a-
+That's easy to do. What exact frequency? I don't have a clue.
 
 [02:19:17] Art Bell:  
 Okay. Will there be a camera focused on you in the capsule, so that we can see your little face going?
@@ -2549,7 +2549,13 @@ It's embarrassing, but I figured it out. It's really easy. See, women are more c
 But we all see the truth.
 
 [02:28:26] Brian Walker:  
-I'll tell you what-I would have easily done it again, because when I think of how many times I hung my head in old Mister Porcelain for stupid reasons, oh yeah, this was one reason that was well worth it.
+I'll tell you what-I would have easily done it again, because when I think of how many times I hung my head in old Mister Porcelain for stupid reasons-
+
+[02:28:36] Art Bell:  
+Oh yeah.
+
+[02:28:36] Brian Walker:  
+This was one reason that was well worth it.
 
 [02:28:39] Art Bell:  
 All right, caller, we've got to go.
@@ -3392,7 +3398,13 @@ No, no, no. I'm no suborbital flight, straight up, straight down. Total duration
 These are people that have joined the show late, I suppose.
 
 [03:10:07] Caller 18 (Dale):  
-Yeah, yeah, but I missed it earlier. Yeah. And how much power does it take to launch? I mean, you know, 747s, MD-80s are 280 miles an hour when they take off, but how what is your speed at takeoff?
+Yeah, yeah, but I missed it earlier.
+
+[03:10:10] Art Bell:  
+Yeah.
+
+[03:10:10] Caller 18 (Dale):  
+And how much power does it take to launch? I mean, you know, 747s, MD-80s are 280 miles an hour when they take off, but how what is your speed at takeoff?
 
 [03:10:21] Brian Walker:  
 Well, my speed at takeoff is it's not so much a matter of speed as it's acceleration rate because obviously I go from a standing still position to accelerating upwards, and the speed I'm hoping to accelerate to about or around the 140-mile-an-hour range in the first four to five seconds, and then from that point on, it's just a steady increase in velocity, and once I clear that 6 to 10 second danger zone. If it's still on a straight course upwards, then there's very little that can go wrong from that point on.

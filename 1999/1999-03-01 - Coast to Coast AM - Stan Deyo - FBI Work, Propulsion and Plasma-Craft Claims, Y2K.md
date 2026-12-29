@@ -797,11 +797,11 @@ What are the laws in Australia, Stan?
 [01:39:45] Stan Deyo:  
 Well, I, from what I saw, advertised. In fact, we caught the last five minutes of it here on TV the other night. They must not be too terribly bad. I mean, they just had a two-hour gay parade, or maybe three. I don't know how long it was. It's a very long thing, anyway, in Sydney, televised nationally, and it's the highest-rating show they have in the country.
 
-[01:40:06] Art Bell:  
-Is that right? And
+[01:40:05] Art Bell:  
+Is that right?
 
-[01:40:07] Stan Deyo:  
-Oh yeah, and it's. I mean, it dwarfs Mardi Gras completely. In fact, there's some statements that think this is going to be a country bigger for that kind of stuff than Brazil. Personally, I think that this is not a good thing. I don't see heterosexuals going out and holding parades and dressing up and being all weird like that. And I think there are other.
+[01:40:06] Stan Deyo:  
+And- Oh yeah, and it's- I mean, it dwarfs Mardi Gras completely. In fact, there's some statements that think this is going to be a country bigger for that kind of stuff than Brazil. Personally, I think that this is not a good thing. I don't see heterosexuals going out and holding parades and dressing up and being all weird like that. And I think there are other.
 
 [01:40:27] Art Bell:  
 No, but on the other hand, Stan, you don't see heterosexuals held back in the way that this man perceives that he's being held back, and he's got a point with regard to relationships. I'm kind of a libertarian, Stan, and not too much of a basic religious fundamentalist myself. And so my attitude is kind of that I understand his plight. In other words, he is unable. For example, if he's in a relationship, save a few companies out there that are beginning to change, he has no benefits that would accrue to people that are otherwise legally in a relationship called marriage. He doesn't get those benefits. He's just left out in the cold. So, anyway, I guess we'll leave it there. But there is a significant gay movement in Australia as well. I didn't know that.

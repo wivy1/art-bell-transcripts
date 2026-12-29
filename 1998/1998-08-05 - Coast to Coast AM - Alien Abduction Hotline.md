@@ -73,7 +73,13 @@ Yes, yes. They would grab me and float me. Where they float me was down in the b
 No, are you telling me they took you to the basement, and then from there to wherever, because in your memory of wherever there was is gone?
 
 [00:10:10] Caller 1:  
-It has been gone. Yes, I've gone. I've been to some of the top research. I talked. I've talked this and discussed this with some of the top researchers in the field. Yes. One was a Dr. Gotlib. I don't know whether you're familiar with him. He used to. He ran. He had a journal called a Bulletin of experience. Yay! That's when he was in Toronto. He's written up several aspects of my experience in his bulletin.
+It has been gone. Yes, I've gone. I've been to some of the top research. I talked. I've talked this and discussed this with some of the top researchers in the field.
+
+[00:10:20] Art Bell:  
+Yes.
+
+[00:10:21] Caller 1:  
+One was a Dr. Gotlib. I don't know whether you're familiar with him. He used to. He ran. He had a journal called a Bulletin of experience. Yay! That's when he was in Toronto. He's written up several aspects of my experience in his bulletin.
 
 [00:10:39] Art Bell:  
 Now, tell me, is abduction the abduction syndrome common in Canada as it is here?
@@ -550,7 +556,13 @@ They opened up my hand.
 Your hand?
 
 [00:57:40] Caller 3 (Woody):  
-Yep. They made a one-inch cut on my hand. I still have the scar to prove it. Yes. And removed a blue piece of plastic, and I don't know what it was.
+Yep. They made a one-inch cut on my hand. I still have the scar to prove it.
+
+[00:57:45] Art Bell:  
+Yes.
+
+[00:57:46] Caller 3 (Woody):  
+And removed a blue piece of plastic, and I don't know what it was.
 
 [00:57:56] Art Bell:  
 Okay.
@@ -718,7 +730,13 @@ Hi, my name is Jerry. I'm calling from New Mexico.
 Hello, Jerry.
 
 [01:03:54] Caller 5 (Jerry):  
-Hi. I have an explanation for my abduction that I came upon. I don't know if you have heard about it. It's a book written by Carl Jung, the famous psychologist. Yes. If you remember, he was wrote a lot of. He died in '58. He wrote a lot of stuff on flying saucers because he was very interested them in the '30s.
+Hi. I have an explanation for my abduction that I came upon. I don't know if you have heard about it. It's a book written by Carl Jung, the famous psychologist.
+
+[01:04:06] Art Bell:  
+Yes.
+
+[01:04:08] Caller 5 (Jerry):  
+If you remember, he was wrote a lot of. He died in '58. He wrote a lot of stuff on flying saucers because he was very interested them in the '30s.
 
 [01:04:18] Art Bell:  
 When were you abducted?
@@ -730,7 +748,25 @@ I was abducted in '86 when I first came to college here.
 And what do you recall of that abduction, please?
 
 [01:04:26] Caller 5 (Jerry):  
-Well, I was on a climbing trip with some friends. They were taking me to the Organ Mountains, which is nearby here, near about right. Gosh, 7,800 feet, I guess. I'm not sure. Yes. And we were at the top, and we were watching the a bunch of thunderheads coming toward us. Right. A lot of lightning, and you could see the cloud bursts underneath them, and they were real pretty. And but they were getting close, so we thought we better get down out of there because one of my friends' hair was starting to stick up, you know, from the static.
+Well, I was on a climbing trip with some friends. They were taking me to the Organ Mountains, which is nearby here, near about-
+
+[01:04:34] Art Bell:  
+Right. Right.
+
+[01:04:36] Caller 5 (Jerry):  
+Gosh, 7,800 feet, I guess. I'm not sure.
+
+[01:04:39] Art Bell:  
+Yes.
+
+[01:04:39] Caller 5 (Jerry):  
+And we were at the top, and we were watching the a bunch of thunderheads coming toward us.
+
+[01:04:44] Art Bell:  
+Right.
+
+[01:04:46] Caller 5 (Jerry):  
+A lot of lightning, and you could see the cloud bursts underneath them, and they were real pretty. And but they were getting close, so we thought we better get down out of there because one of my friends' hair was starting to stick up, you know, from the static.
 
 [01:05:00] Art Bell:  
 That's bad.
@@ -1759,7 +1795,13 @@ Well, it's always been as I was a young child. It hasn't happened since I, you k
 Okay, what happened?
 
 [02:18:05] Caller 17 (Daryl):  
-I'd be, I'd go to bed at night. Yes. I'd wake up, and there in my room was these short, little guys.
+I'd be, I'd go to bed at night.
+
+[02:18:07] Art Bell:  
+Yes.
+
+[02:18:08] Caller 17 (Daryl):  
+I'd wake up, and there in my room was these short, little guys.
 
 [02:18:16] Art Bell:  
 Greys.
@@ -1873,7 +1915,19 @@ I called the cops. A forensic unit came.
 In other words, they probably were going to treat this as a breaking and entering.
 
 [02:22:31] Caller 18:  
-That's right. Okay. They were looking for fingerprints, any physical evidence. Right. Up to that point, I still was treating it as a break-in. Yes. I was under the impression that something had occurred, and then after the police had left, some memories came back into my mind that I remembered that there was somebody in the room that night. And then I, it was almost like playing back a tape or whatever. And I could remember almost everything that they had asked me. A lot of the things like who I was, what my name was, and things like that. But it was dark, you know, and I, you know, I was in the middle of sleeping. So I think anybody who's woken up at that time of the morning is going to have a problem with that.
+That's right. Okay. They were looking for fingerprints, any physical evidence.
+
+[02:22:35] Art Bell:  
+Right.
+
+[02:22:36] Caller 18:  
+Up to that point, I still was treating it as a break-in.
+
+[02:22:41] Art Bell:  
+Yes.
+
+[02:22:44] Caller 18:  
+I was under the impression that something had occurred, and then after the police had left, some memories came back into my mind that I remembered that there was somebody in the room that night. And then I, it was almost like playing back a tape or whatever. And I could remember almost everything that they had asked me. A lot of the things like who I was, what my name was, and things like that. But it was dark, you know, and I, you know, I was in the middle of sleeping. So I think anybody who's woken up at that time of the morning is going to have a problem with that.
 
 [02:23:27] Art Bell:  
 So you're pretty well convinced you were abducted.
@@ -1891,7 +1945,13 @@ Well, the first time I just saw the impression of them in the room. The lights w
 These are creatures now that you would describe as what we call the greys.
 
 [02:23:59] Caller 18:  
-Yeah, that's what I understand them to be. Okay. But the second encounter was the most frightening. And what had occurred was I was taking a nap in the afternoon. Yes. And I was in the same bedroom in the same apartment. I had just barely closed my eyes. Then all of a sudden, it felt like I had been instantly gagged, like as if somebody had put a hand over your mouth. Right. Then I it felt like I'd been pinned to the bed, and a surgical instrument was inserted into my stomach.
+Yeah, that's what I understand them to be. Okay. But the second encounter was the most frightening. And what had occurred was I was taking a nap in the afternoon.
+
+[02:24:13] Art Bell:  
+Yes.
+
+[02:24:15] Caller 18:  
+And I was in the same bedroom in the same apartment. I had just barely closed my eyes. Then all of a sudden, it felt like I had been instantly gagged, like as if somebody had put a hand over your mouth. Right. Then I it felt like I'd been pinned to the bed, and a surgical instrument was inserted into my stomach.
 
 [02:24:39] Art Bell:  
 Oh my God.
@@ -2290,7 +2350,13 @@ Yeah. Well, well, it gets stranger. When I was about 18 or 19.
 Yes.
 
 [02:53:45] Caller 21:  
-I have. I had a bedroom. I had no windows, and it was very big. Yeah, they made it for me. And at night, it's black. And from my closet door, there came a mist and a light, and the door opened, and this tall gray, like a skeleton, like, had skin that it was very thin. Yes. Came toward me, and I turned around and I tried to reach for my light, and my light was a floor lamp. And when I reached for it grabbed me by the mouth and the my chest, and I felt like I knocked the floor lamp down. And I tried to scream, and I looked at, and when I looked to my right, there was another one holding my shoulder and my stomach.
+I have. I had a bedroom. I had no windows, and it was very big. Yeah, they made it for me. And at night, it's black. And from my closet door, there came a mist and a light, and the door opened, and this tall gray, like a skeleton, like, had skin that it was very thin.
+
+[02:54:13] Art Bell:  
+Yes.
+
+[02:54:14] Caller 21:  
+Came toward me, and I turned around and I tried to reach for my light, and my light was a floor lamp. And when I reached for it grabbed me by the mouth and the my chest, and I felt like I knocked the floor lamp down. And I tried to scream, and I looked at, and when I looked to my right, there was another one holding my shoulder and my stomach.
 
 [02:54:43] Art Bell:  
 Yes.

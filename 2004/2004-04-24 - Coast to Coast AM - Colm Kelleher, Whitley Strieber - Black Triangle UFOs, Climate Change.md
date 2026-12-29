@@ -655,10 +655,10 @@ The deputy administrator of NIDS. In terms of the kinds of cases we deal with, w
 Well, again, triangles in the sky, theirs and ours. Colm, I'm forced to ask you: Do you believe? Does NIDS believe that the military has had contact with aliens?
 
 [01:35:41] Colm Kelleher:  
-Contact with aliens. Contact with-
+Contact with aliens. I- I-
 
 [01:35:44] Art Bell:  
-Aliens. Yes.
+Contact with aliens, yes.
 
 [01:35:45] Colm Kelleher:  
 We have had information over the last several years that seems to indicate that certainly pieces of technology have been recovered. Now, I don't think that actually meets the question that you just asked.
@@ -1471,7 +1471,16 @@ Good. Go ahead.
 Yes. Hi. I was just wondering if you had ever considered anything with the Admiral Byrd. Are you familiar with Admiral Byrd?
 
 [02:47:21] Art Bell:  
-Oh yes, Admiral Byrd. Yes. From what perspective?
+Oh yes.
+
+[02:47:22] Colm Kelleher:  
+Admiral Byrd?
+
+[02:47:24] Caller 10:  
+Yes.
+
+[02:47:25] Colm Kelleher:  
+From what perspective?
 
 [02:47:27] Caller 10:  
 With the perspective of the Hollow Earth, the Hollow Moon.

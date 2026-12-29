@@ -59,7 +59,13 @@ Very perceptive of you.
 Yeah, I sort of understand it, but I don't totally. And I was hoping you could shed a little light on it.
 
 [00:26:45] Art Bell:  
-I know a little bit about- yes. My company, which is owned, the parent company is Clear Channel, which is a gigantic, gigantic company with zillions of radio stations, stopped streaming, and the reason, as I understand it, it's not just us. I guess it's everybody, is that the BMI/ASCAP types have said all of a sudden you will pay for streaming on the net, you know, royalty fees for streaming on the net, on top of broadcasting. So if you're a broadcaster, now you're going to get zonked twice: once for broadcasting a given song, let's say, and then you're going to get zapped again for streaming it on the net. And so they're at an impasse, I guess. And so a lot of broadcasters said, "Hell with this," and threw the switch and stopped streaming on the net. That's the way I understand it.
+I know a little bit about- yes. My company, which is owned, the parent company is Clear Channel.
+
+[00:26:52] Caller 1:  
+Uh-huh.
+
+[00:26:53] Art Bell:  
+Which is a gigantic, gigantic company with zillions of radio stations, stopped streaming, and the reason, as I understand it, it's not just us. I guess it's everybody, is that the BMI/ASCAP types have said all of a sudden you will pay for streaming on the net, you know, royalty fees for streaming on the net, on top of broadcasting. So if you're a broadcaster, now you're going to get zonked twice: once for broadcasting a given song, let's say, and then you're going to get zapped again for streaming it on the net. And so they're at an impasse, I guess. And so a lot of broadcasters said, "Hell with this," and threw the switch and stopped streaming on the net. That's the way I understand it.
 
 [00:27:46] Caller 1:  
 Do you know anything about AFTRA?
@@ -389,7 +395,13 @@ Listen, we live in a day and age now where I'm hearing about something new and u
 Yeah. Well, I've listened to you for years, Art. I think you're doing a great job.
 
 [00:41:14] Art Bell:  
-Well, thanks. Thank you, and thank you for the call. And we'll look forward to the results.
+Well, thanks. Thank you, and thank you for the call.
+
+[00:41:17] Caller 4 (Don):  
+Thank you.
+
+[00:41:17] Art Bell:  
+And we'll look forward to the results.
 
 [00:41:18] Caller 4 (Don):  
 Okay, sir.
@@ -1007,7 +1019,13 @@ I hear you. All right, so you arrived at his place. This was when? When were the
 1998\.
 
 [01:17:04] Art Bell:  
-'98, huh? All right.
+'98, huh?
+
+[01:17:05] Paul Coulbeck:  
+Mm-hmm.
+
+[01:17:06] Art Bell:  
+All right.
 
 [01:17:06] Paul Coulbeck:  
 That's when I was interviewing him for the book, and I wrote the book '98, '99.
@@ -1487,7 +1505,7 @@ And this one is full size.
 Yes.
 
 [01:39:53] Art Bell:  
-And that's what we're seeing the construction of in these photos?
+And that's what we're seeing the construction of in these photos, or-
 
 [01:39:58] Paul Coulbeck:  
 Yes.
@@ -2033,7 +2051,7 @@ Yep, and I understand.
 Frenzied people pounding on his door.
 
 [02:12:49] Art Bell:  
-No, no, believe me. I understand. All, I guess, all I want to say about this is, it was important for us to go ahead and say this because there are a lot of people who obviously know his name, and they're confirming this story right now. A lot of them are, and so it just it really adds to the credibility of what you're saying. I just guess I had to force you into doing this. I'm sorry.
+No, no, believe me, believe me. I understand. All, I guess, all I want to say about this is, it was important for us to go ahead and say this because there are a lot of people who obviously know his name, and they're confirming this story right now. A lot of them are, and so it just it really adds to the credibility of what you're saying. I just guess I had to force you into doing this. I'm sorry.
 
 [02:13:11] Paul Coulbeck:  
 That's okay. I'm trying to help him as best I can. He's all right.
@@ -2057,7 +2075,37 @@ I'm sorry, Daniel.
 I call him Daniel Hammer because he's kind of like Daniel in the Lion's Den.
 
 [02:13:54] Art Bell:  
-Yeah, I'm I said David, and but he's relentless. Yeah, he's like a hammer. He just keeps right on pounding. So we'll call him Daniel H. Yes. All right. Thank you, audience. I'm depending on you. And actually, if you do it, I'll bleep you because I do want to protect the man's identity, but this really does add to the credibility of the whole story. So, sorry about that, Paul.
+Yeah, I said David.
+
+[02:13:55] Paul Coulbeck:  
+In a way, and but he's relentless.
+
+[02:13:58] Art Bell:  
+Yeah.
+
+[02:13:58] Paul Coulbeck:  
+He's like a hammer. He just keeps right on
+
+[02:14:00] Art Bell:  
+Right.
+
+[02:14:00] Paul Coulbeck:  
+pounding.
+
+[02:14:01] Art Bell:  
+So we'll call him Daniel H.
+
+[02:14:03] Paul Coulbeck:  
+Yes.
+
+[02:14:04] Art Bell:  
+All right.
+
+[02:14:05] Paul Coulbeck:  
+Yes.
+
+[02:14:05] Art Bell:  
+Thank you, audience. I'm depending on you. And actually, if you do it, I'll bleep you because I do want to protect the man's identity, but this really does add to the credibility of the whole story. So, sorry about that, Paul.
 
 [02:14:16] Paul Coulbeck:  
 Okay, I'm glad to hear this of the feedback as well.
@@ -2300,7 +2348,13 @@ Maybe it's all.
 You know, what are we looking to? Is it forewarning us of something coming, like what is happening now with our sun and such?
 
 [02:22:16] Art Bell:  
-Yep. Yep. Appreciate the call. Thank you. Sure. Yeah, it all for me kind of falls together, Paul, in a way that really does make sense.
+Yep.
+
+[02:22:16] Caller 7 (Donna):  
+So-
+
+[02:22:16] Art Bell:  
+Yep. Appreciate the call. Thank you. Sure. Yeah, it all for me kind of falls together, Paul, in a way that really does make sense.
 
 [02:22:27] Paul Coulbeck:  
 Yes, when you get the entire picture, when you get the overview,
@@ -2615,7 +2669,13 @@ Yes.
 All right.
 
 [02:38:47] Paul Coulbeck:  
-He helped me while I was writing the book. I'd call him up and ask him questions, and he would clarify.
+He helped me while I was writing the book.
+
+[02:38:50] Art Bell:  
+All right.
+
+[02:38:50] Paul Coulbeck:  
+I'd call him up and ask him questions, and he would clarify.
 
 [02:38:52] Art Bell:  
 All right, that's good enough for me. That's good enough for me. All right, let's continue. So many questions. East of the Rockies, you're on the air with Paul Coulbeck. Hi.

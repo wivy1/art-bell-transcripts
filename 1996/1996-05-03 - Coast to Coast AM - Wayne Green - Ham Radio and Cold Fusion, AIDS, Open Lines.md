@@ -467,7 +467,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am. Good morning, everybody. Good to be here. We'll fill you in in the one o'clock hour or about an hour from now on some of the latest survey results that I gave the earlier audience. I've got a couple things I want to tell you about right now, and then back to Wayne Green and cold fusion. And that was for your cat. Watch your cats, folks. All right, back to Wayne Green now. Wayne Green is the editor-in-chief, chief guy at 73 Magazine. Is that right? Are you editor?
 
 [00:42:17] Wayne Green:  
-Yes, I'm editor, publisher, janitor.
+Yes, I'm editor,
+
+[00:42:18] Art Bell:  
+You're editor.
+
+[00:42:18] Wayne Green:  
+publisher, janitor.
 
 [00:42:20] Art Bell:  
 And janitor, yeah. All right, cold fusion. We were about to take off on that, and I really want to know, and a lot of the audience wants to know because, gee, Wayne, gas prices are hitting new highs. If we ever needed energy, we need it now. Does cold fusion really work?
@@ -587,7 +593,13 @@ Well, once you get it started, it keeps right on going. And one of the problems 
 How do you convert the heat energy into a usable form? Well, yeah, it might heat a room, might heat a room. All right, but how do you convert it? Could you, for example, reconvert it in some method to equal or be greater than the voltage you're using to activate it?
 
 [00:48:28] Wayne Green:  
-Oh yes. Well, now how are you getting your electricity that's coming out of your wall? You're getting it by burning coal. I think 70% of the electricity that we use is get is made from burning coal. Correct. Then turning the heat into electricity.
+Oh yes. Well, now how are you getting your electricity that's coming out of your wall? You're getting it by burning coal. I think 70% of the electricity that we use is get- is made from burning coal.
+
+[00:48:40] Art Bell:  
+Correct.
+
+[00:48:41] Wayne Green:  
+Then turning the heat into electricity.
 
 [00:48:43] Art Bell:  
 Correct. So, in other words,
@@ -1127,7 +1139,13 @@ And if you have a pacemaker, it would it might stop your heart, and that would m
 Sure.
 
 [01:13:28] Wayne Green:  
-And they put a little with flannel wrapped around it, tied with silk thread, and soak that in salt water, and use a little strap, one of these elastic straps with Velcro to hold it in place to hold those electrodes over the arteries. And as you turn up the voltage, you can feel it go bump, bump, bump, bump, bump. Wow! And what I've been using it, and what I do is I take an afternoon nap every day for about an hour, and I put this on there and just go to sleep and let it bump away for an hour while I'm sleeping.
+And they put a little with flannel wrapped around it, tied with silk thread, and soak that in salt water, and use a little strap, one of these elastic straps with Velcro to hold it in place to hold those electrodes over the arteries. And as you turn up the voltage, you can feel it go bump, bump, bump, bump, bump.
+
+[01:13:51] Art Bell:  
+Wow!
+
+[01:13:52] Wayne Green:  
+And what I- I've been using it, and what I do is I take an afternoon nap every day for about an hour, and I put this on there and just go to sleep and let it bump away for an hour while I'm sleeping.
 
 [01:14:05] Art Bell:  
 How does it do what it does?
@@ -2969,7 +2987,25 @@ And you'll send me one.
 Well, if you send me a couple dollars, I'll send you an overview on cold fusion, bringing you up to date on where the state of the art is, and that'll tell you how to subscribe, which isn't cheap.
 
 [02:12:34] Caller 10:  
-That'll be great. I'll do that. All right. And I got one more question, sir. Sure. If I made that AIDS and the virus killer. Right. you talked about patents. Is that legal to make it, and just as long as I didn't sell it?
+That'll be great. I'll do that.
+
+[02:12:36] Art Bell:  
+All right.
+
+[02:12:37] Caller 10:  
+And I got one more question, sir.
+
+[02:12:38] Art Bell:  
+Sure.
+
+[02:12:39] Caller 10:  
+If I made that AIDS and the virus killer.
+
+[02:12:42] Wayne Green:  
+Right.
+
+[02:12:43] Caller 10:  
+You talked about patents. Is that legal to make it, and just as long as I didn't sell it?
 
 [02:12:49] Wayne Green:  
 Oh yes, the patents that have been granted on that are by the hospitals for taking the blood out of the body and passing it through an electric current. There are no patents on the device for doing it in the body, in vivo, as they call it.

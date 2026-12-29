@@ -726,10 +726,16 @@ Okay.
 Maybe 2002. Yeah, I heard. Kalin, do you know where it's going to be?
 
 [00:39:39] Kalin Olson:  
-No. Africa.
+No.
+
+[00:39:40] Jennifer LaVoie:  
+Africa.
+
+[00:39:41] Kalin Olson:  
+Africa?
 
 [00:39:41] Jennifer LaVoie:  
-Africa? Yeah. Woo hoo!
+Yeah. Woo hoo!
 
 [00:39:43] Art Bell:  
 Now, see, I didn't know that. Africa, huh?
@@ -1985,7 +1991,13 @@ I'm in Oregon.
 Okay.
 
 [02:25:11] Caller 4:  
-I wanted to comment on actually seeing things after death. I've done nursing for quite a few years, and I've done some hospice work. Oh. And I'm also very much into the spiritual, metaphysical, etc. I do a lot of alternative type medicine as well. I myself, excuse me, have actually seen upon someone's passing a like a vapor that was described a little earlier.
+I wanted to comment on actually seeing things after death. I've done nursing for quite a few years, and I've done some hospice work.
+
+[02:25:23] Art Bell:  
+Oh.
+
+[02:25:24] Caller 4:  
+And I'm also very much into the spiritual, metaphysical, etc. I do a lot of alternative type medicine as well. I myself, excuse me, have actually seen upon someone's passing a like a vapor that was described a little earlier.
 
 [02:25:43] Art Bell:  
 You've seen her.
@@ -2000,7 +2012,7 @@ I'll tell you what, young lady. Hold on, we're at a break. All right.
 Sure.
 
 [02:26:00] Art Bell:  
-We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really? You're gonna. All you have to be able to do is see across about two-tenths of one centimeter to another dimension. How about that?
+We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really, all you have to be able to do is see across about two-tenths of one centimeter to another dimension. How about that?
 
 [02:27:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

@@ -932,10 +932,10 @@ Well, that certainly would account for the secrecy, wouldn't it?
 And by the way, that's not the former pope that's being shot. In that, that's a genetic key. That's a genetically manipulated human being who was brought here to bring about fat to bring about contact. Fatima is contact with a human progenitor in South America, and we kill him. We try to assassinate him, and without him, contact does not happen because we have one chance in life. This is our one chance to make contact.
 
 [01:10:35] Art Bell:  
-I know.
+I know, I know.
 
 [01:10:35] Aaron C. Donahue:  
-I know. Son of Lucifer.
+This is the son of Lucifer.
 
 [01:10:37] Art Bell:  
 I know that in remote viewing, and I assume PAN timelines are difficult. So, if you're telling me the third secret is that Lucifer is our father,

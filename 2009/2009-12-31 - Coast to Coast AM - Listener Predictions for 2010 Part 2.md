@@ -2008,7 +2008,13 @@ I certainly agree with you that they are going to begin taking over the region, 
 Do you think it's possible, though, that the United States of America could drift towards isolationism here in the next decade or two? And if we do, would that open the door to Chinese hegemony in Asia?
 
 [02:12:45] Art Bell:  
-It would absolutely open that door. Of course, yes, yes, of course. And a reasonable concern it is. All right, prediction number 100. Thank you very, very much that the Chinese would eventually invade the Philippines. Again, though, I don't think the United States would fade that far into isolationism to allow that to occur. But one never knows. One never, never knows. I think there would be a lot of other signs before they ever got to the Philippines. I think, for example, as I mentioned, Taiwan would be probably first on their list, and that it would radiate outward from there. But what the man says is absolutely possible. You can't deny the possibility of Chinese expansion. Well, I'll tell you what. This has been one really fascinating year for predictions. Absolutely, clearly, the best that we've had. From Manila, the middle of Manila, actually. I'm Art Bell. It's a brand new year. Been that way for a while. We'll be right back.
+It would absolutely open that door. Of course, yes, yes, of course.
+
+[02:12:49] Caller 46:  
+That's my con-
+
+[02:12:51] Art Bell:  
+And a reasonable concern it is. All right, prediction number 100. Thank you very, very much that the Chinese would eventually invade the Philippines. Again, though, I don't think the United States would fade that far into isolationism to allow that to occur. But one never knows. One never, never knows. I think there would be a lot of other signs before they ever got to the Philippines. I think, for example, as I mentioned, Taiwan would be probably first on their list, and that it would radiate outward from there. But what the man says is absolutely possible. You can't deny the possibility of Chinese expansion. Well, I'll tell you what. This has been one really fascinating year for predictions. Absolutely, clearly, the best that we've had. From Manila, the middle of Manila, actually. I'm Art Bell. It's a brand new year. Been that way for a while. We'll be right back.
 
 [02:13:59] Art Bell:  
 Here I am. All right. I am told that Heath Ledger indeed won an Oscar. So number 96 is converted from a bonk to a ding, ding, ding. That helps a little bit. All right. We're in the home stretch of doing predictions for 2010. Now solidly in place across most of America, and we'll continue with prediction number 100. I wanted to get my email address in. I'm trying to answer my emails. I'm doing the very best I can. If you'd like to fire me an email, I'm Art Bell, A R T B E L L at mindspring. M I N D S P R I N G, mindspring dot com. `artbell@mindspring.com`. Be right back.

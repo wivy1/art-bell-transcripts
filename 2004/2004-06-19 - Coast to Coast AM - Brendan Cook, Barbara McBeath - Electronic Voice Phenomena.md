@@ -99,7 +99,19 @@ Absolutely, a perfect story to listen to while you're out on a fishing trip.
 Oh, it was great. But yeah, I just I heard you talking about the ghost stories, and there's no shortage of them by far. I mean, jeez, I got tons of them too. But hey,
 
 [00:30:03] Art Bell:  
-No, that's one category. As I was saying, sir, the ghosts. Oh yeah, you should. You can always say, well, it's in somebody's mind. But what you're going to hear tonight? Oh no. No, baby, no. What you're going to hear tonight has to be by, you know, a reasonable person considered to be a pretty fair chunk of evidence of life after death.
+No, that's one category. As I was saying, sir, the ghosts.
+
+[00:30:07] Caller 2 (Chris):  
+Oh yeah, you should.
+
+[00:30:07] Art Bell:  
+You can always say, well, it's in somebody's mind. But what you're going to hear tonight?
+
+[00:30:10] Caller 2 (Chris):  
+Oh no.
+
+[00:30:11] Art Bell:  
+No, baby, no. What you're going to hear tonight has to be by, you know, a reasonable person considered to be a pretty fair chunk of evidence of life after death.
 
 [00:30:26] Caller 2 (Chris):  
 I believe it's hard to deny. You should replay the tape, the Siberian tape, where they dropped the microphone in that hole real far, and you hear the screams. That was creepy. That creeped me out.
@@ -120,7 +132,13 @@ Exactly. And if you can like see the occurrences, like they're not coincidence, 
 Was that the sound you were?
 
 [00:31:20] Caller 2 (Chris):  
-Yeah, you kind of caught me off guard. There, that was kind of creepy. There, Art, way to go. That's the one though. That is the first time I heard that. I'm like, yikes. Yes. That's interesting, but yeah, like just karma and synchronicity with things. And I got in an accident in January, wrecked my car, and I was in you know I was torn apart, didn't have a job or anything like that. All of a sudden, I've got this brand new job, brand new car, and I just I kept being positive about everything, and I'm a very positive person. It's just crazy how stuff works out, and you just got to look past.
+Yeah, you kind of caught me off guard. There, that was kind of creepy. There, Art, way to go. That's the one though. That is the first time I heard that. I'm like, yikes.
+
+[00:31:29] Art Bell:  
+Yes.
+
+[00:31:29] Caller 2 (Chris):  
+That's interesting, but yeah, like just karma and synchronicity with things. And I got in an accident in January, wrecked my car, and I was in you know I was torn apart, didn't have a job or anything like that. All of a sudden, I've got this brand new job, brand new car, and I just I kept being positive about everything, and I'm a very positive person. It's just crazy how stuff works out, and you just got to look past.
 
 [00:31:51] Art Bell:  
 And I don't think it is. I don't think so. I think no. I think you're onto it. You said it yourself. I didn't even have to solicit it from you. Even though something bad happened, you're a positive person. So you positive people will cause positive things to happen, and negative people will cause negative things to happen. That's just the way the world works. Usually, there can be rare cases of astounding bad luck, continuing unrelenting bad luck, but that's really very unusual. For the most part, positive people produce positive things. Negative people produce negative things. So, staying positive, your life turned around. Not a surprise. Nothing paranormal about that. East of the Rockies, you're on the air.
@@ -693,7 +711,13 @@ About half, and the other half?
 Cemetery, mausoleums,
 
 [00:59:21] Art Bell:  
-Yes, yes, yes. Theaters. Yes. Well, this gives you a chance to stay home and do what you do.
+Yes, yes, yes.
+
+[00:59:22] Barbara McBeath:  
+Theaters.
+
+[00:59:23] Art Bell:  
+Yes. Well, this gives you a chance to stay home and do what you do.
 
 [00:59:28] Barbara McBeath:  
 Yeah, we did do that for about a week.
@@ -852,9 +876,12 @@ There you go, folks. Interactive radio. So you go to the `coasttocoastam.com` si
 `ghostpix.com`. Spell that out.
 
 [01:11:32] Barbara McBeath:  
-G-H-O-S-T-P-I-X. Dot com.
+G-H-O-S-T-P-I-X.
 
-[01:11:35] Art Bell:  
+[01:11:34] Art Bell:  
+Dot com.
+
+[01:11:35] Barbara McBeath:  
 Right.
 
 [01:11:35] Brendan Cook:  
@@ -933,7 +960,16 @@ Yes, that was a child's voice. I need more. Wonder what you might make out of th
 Yes, that's up for speculation.
 
 [01:14:28] Art Bell:  
-And do you two do that? Do you speculate about what you get? Of course, yeah, you must, right?
+And do you two do that? Do you speculate about what you get?
+
+[01:14:32] Brendan Cook:  
+Of course, yeah.
+
+[01:14:32] Barbara McBeath:  
+Yes.
+
+[01:14:33] Art Bell:  
+You must, right?
 
 [01:14:33] Barbara McBeath:  
 Yes, yeah. I mean, it's just natural to do.
@@ -2612,13 +2648,13 @@ Hello.
 Yes. Hello, Barbara. Hello, Brendan.
 
 [02:47:52] Barbara McBeath:  
-Hello. Hello.
+Hello.
 
 [02:47:52] Brendan Cook:  
 Hello.
 
-[02:47:53] Caller 9 (Everett):  
-I would like to urge a little caution, and I refer to the works of Edgar Cayce. He indicated that at the death of each soul, a copy of that life is created. That copy stays close to the earth. That copy is for a specific purpose. When the soul returns, if there are habits such as drugs or various other things, that soul picks those up on the return. And this is a machine, a program that's running. Should not be confused with the true afterlife. And excuse me, there shouldn't be empathy for the young people or the old people, but they should be understood to be copies, to be operating programs.
+[02:47:52] Caller 9 (Everett):  
+Hello. I would like to urge a little caution, and I refer to the works of Edgar Cayce. He indicated that at the death of each soul, a copy of that life is created. That copy stays close to the earth. That copy is for a specific purpose. When the soul returns, if there are habits such as drugs or various other things, that soul picks those up on the return. And this is a machine, a program that's running. Should not be confused with the true afterlife. And excuse me, there shouldn't be empathy for the young people or the old people, but they should be understood to be copies, to be operating programs.
 
 [02:48:56] Art Bell:  
 So it's all nothing but listening to. They're listening to part of a machine. Is that what you believe?

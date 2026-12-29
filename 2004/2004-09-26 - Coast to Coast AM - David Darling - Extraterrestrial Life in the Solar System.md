@@ -220,10 +220,10 @@ Also, in other words, you came back here to like go to concerts and stuff.
 No, no, no. I came back for a lot of reasons just to be here. But I mean, that's been one of the coolest things. I mean, could you imagine like you being able to go back and see Frank Sinatra in concert and something like that? You know, I'm not sure.
 
 [00:24:54] Art Bell:  
-Well, no, okay, no, no, that's a fair analogy. I'll accept that. Yes. That
+Well, no, okay, no, no, that's a fair analogy. I'll accept that. Yes.
 
 [00:24:59] Caller 3:  
-I had. I think it's my mess up, not theirs. That I was going to be able to see Elvis, and I guess I'm a little late, from what I understand.
+That I had. I think it's my mess up, not theirs. That I was going to be able to see Elvis, and I guess I'm a little late, from what I understand.
 
 [00:25:09] Art Bell:  
 Well, you're, well, yeah, you're late.
@@ -2141,7 +2141,7 @@ Yeah.
 area 51s of the world.
 
 [02:20:14] David Darling:  
-Yeah. Yeah. Well, you know, that's true. That's true. I mean, yeah. Obviously, they're further ahead than anything we does out in the open. That's quite clear. I mean, the stealth aircraft, you know, suddenly appeared from you know the shadows.
+Yeah. Yeah. Well, you know, that's true. That's true. I mean, yeah. Obviously, they're further ahead than anything that's out in the open. That's quite clear. I mean, the stealth aircraft, you know, suddenly appeared from you know the shadows.
 
 [02:20:29] Art Bell:  
 Well, I mean, you're a scientist. Do you ever get other scientists whispering things in your ear about stuff they know?
@@ -2459,10 +2459,16 @@ Yeah. So attention. You know, I'm not sure if free will exists in the in truly i
 Oh, what a troublesome thought.
 
 [02:37:14] Caller 15:  
-Yeah, yeah. Well, thank you very much. And one other question, just a quick one, was just that with my background, and I'm looking at graduate schools, but I'm very interested in a lot of the more interesting, some people would say, far-out subjects, having to do with anything from cosmology to extraterrestrial, as well as traditional questions like the one I just asked you. Where would you recommend someone who wanted to get involved and wanted to find a way that he could start making it more of a bigger part of his life? Do that. That's a big
+Yeah, yeah. Well, thank you very much. And one other question, just a quick one, was just that with my background, and I'm looking at graduate schools, but I'm very interested in a lot of the more interesting, some people would say, far-out subjects, having to do with anything from cosmology to extraterrestrial, as well as traditional questions like the one I just asked you. Where would you recommend someone who wanted to get involved and wanted to find a way that he could start making it more of a bigger part of his life? Do that. That's a big question.
 
 [02:37:54] David Darling:  
-Become a writer, maybe I don't know. Right? Yeah, I think you know maybe you can have a conventional job and have all these thoughts in your spare time. It doesn't have to be part of your career, you know.
+Become a writer, maybe. I don't know.
+
+[02:37:56] Caller 15:  
+Right.
+
+[02:37:57] David Darling:  
+Yeah, I think you know maybe you can have a conventional job and have all these thoughts in your spare time. It doesn't have to be part of your career, you know.
 
 [02:38:07] Art Bell:  
 Yeah, because you could starve to death in today's environment. All right, let's go here. Well, wild card line, you're on the air with Professor Darling. Hello.
@@ -2631,7 +2637,13 @@ And another question. did we Did how should I say? Did the world change after Ro
 Actually, that's a pretty good one. There are a number of people, many of them I've interviewed. Colonel Corso comes to mind, Professor. Colonel Corso was a very credible person who was a colonel who claimed that he was given technology essentially from the Roswell crash, and that he integrated this technology into the private sector through government programs, and that's how many of today's modern inventions came to be. Modern inventions, you know, he siphoned this technology off. Now, I personally believed the man, or that he believed what he was saying. I guess I should put it that way. That he was giving this technology to private industry. You and indeed, about that time, technology started leaping forward.
 
 [02:47:39] David Darling:  
-Yeah, there's no doubt about that. That was a you know kind of post-war period because a lot of things were developed for military purposes. Sure. Then leaked out into public sector, nothing like radar and stuff like that.
+Yeah, there's no doubt about that. That was a you know kind of post-war period because a lot of things were developed for military purposes.
+
+[02:47:47] Art Bell:  
+Sure.
+
+[02:47:48] David Darling:  
+Then leaked out into public sector, you know, things like radar and stuff like that.
 
 [02:47:53] Art Bell:  
 And maybe we just got very bright very quickly, but it does seem like man.

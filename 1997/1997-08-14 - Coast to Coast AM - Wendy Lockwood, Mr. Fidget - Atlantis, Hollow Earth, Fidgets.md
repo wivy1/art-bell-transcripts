@@ -1016,10 +1016,10 @@ Yes, sir.
 I have a problem with the society or humanoids in the caverns of the Earth. I take it that they are breathing and eating. So where do they get their supplies? What do they do with their waste? Where?
 
 [01:05:57] Art Bell:  
-Okay, I see where you're going. Hold on for a second. All right, doctor, are these beings within the earth beings as we understand them? Physical beings with needs. Like their
+Okay, I see where you're going. Hold on for a second. All right, doctor, are these beings within the earth beings as we understand them? Physical beings with needs. Like-
 
 [01:06:08] Wendy Lockwood:  
-Needs are somewhat different than ours.
+Their needs are somewhat different than ours.
 
 [01:06:10] Art Bell:  
 Somewhat different.
@@ -4437,10 +4437,10 @@ Yeah.
 We saw them here.
 
 [03:16:59] Caller 31 (Susan):  
-Yeah, oh, years ago. Anyways, I was wondering about what you think about children who can't really concentrate in school. ADD
+Yeah, oh, years ago. Anyways, I was wondering about what you think about children who can't really concentrate in school.
 
-[03:17:10] Mr. Fidget:  
-Stuff?
+[03:17:09] Mr. Fidget:  
+Like ADD stuff?
 
 [03:17:11] Caller 31 (Susan):  
 Huh?

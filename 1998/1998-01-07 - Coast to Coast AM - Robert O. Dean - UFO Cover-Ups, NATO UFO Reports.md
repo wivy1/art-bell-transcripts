@@ -131,10 +131,10 @@ Well, technically, they're targeted at the ocean.
 Well, that's what they claim. That's what I've heard, and that's what we claim.
 
 [00:06:15] Art Bell:  
-And I see that's what we claim too.
+And I see that's what we claim too. But who believes it? Not me.
 
-[00:06:16] Robert O. Dean:  
-But who believes it? Not me. Let's keep our fingers crossed, huh?
+[00:06:18] Robert O. Dean:  
+Let's keep our fingers crossed, huh?
 
 [00:06:20] Art Bell:  
 And then there's the Chinese, and there are worrisome things going on in North Korea.
@@ -188,7 +188,25 @@ But what we did is we developed these systems, and they turned out to be rather 
 Well, then maybe you could tell me this. I have heard that we've got these hot response teams looking for exactly this kind of thing. Now, is it possible that somebody could get something like a suitcase nuke into this country without it being detected, one way or the other. I assume that we have tremendous detection techniques. I hope we do.
 
 [00:08:19] Robert O. Dean:  
-Well, the teams we call these guys the NEST team. Yeah, NEST, and they're pretty damn good, and they're better than most people realize. But, Art, nothing is failsafe. I don't know. I suspect that we would probably maybe get 90 to 95%, but there's always a few that might make it through, and it only takes one or two. That's right, and that worries me a lot. Well, I don't know. I think that we would we do the damnedest job we can. I've met a few of the guys. I've even trained with some of them, and they have some pretty good technology out there. They can fly over an area in a helicopter and tell whether there's radioactivity down there or not.
+Well, the teams-
+
+[00:08:20] Art Bell:  
+Satellites, whatever.
+
+[00:08:20] Robert O. Dean:  
+We call these guys the NEST team.
+
+[00:08:22] Art Bell:  
+Yeah, NEST.
+
+[00:08:23] Robert O. Dean:  
+And they're pretty damn good, and they're better than most people realize. But, Art, nothing is failsafe. I don't know. I suspect that we would probably maybe get 90 to 95%, but there's always a few that might make it through, and it only takes one or two.
+
+[00:08:40] Art Bell:  
+Yeah, that's right.
+
+[00:08:41] Robert O. Dean:  
+And that worries me a lot. Well, I don't know. I think that we would we do the damnedest job we can. I've met a few of the guys. I've even trained with some of them, and they have some pretty good technology out there. They can fly over an area in a helicopter and tell whether there's radioactivity down there or not.
 
 [00:09:00] Art Bell:  
 Uh huh.

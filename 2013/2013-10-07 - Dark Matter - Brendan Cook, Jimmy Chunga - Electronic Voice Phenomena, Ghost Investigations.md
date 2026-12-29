@@ -419,10 +419,28 @@ Yeah, absolutely.
 If you scan FM, you're going to hear FM stations.
 
 [00:42:35] Jimmy Chunga:  
-You are, but it's only for a fourth of a second. Now, think for a moment: how quickly, you know, Art Bell-that's what a second, second and a half. In that amount of time, you should hear four to five radio sweeps underneath that.
+You are, but it's only for a fourth of a second. Now, think for a moment: how quickly, you know, Art Bell-that's what a second, second and a half. In that amount of time, you should hear four to five radio sweeps underneath that. You'll hear the-
 
-[00:42:51] Art Bell:  
-You will hear that. In other words, these voices come over the scanning frequencies. I see. All right, I still don't like it as well as going in with a recorder, and a mic and a microphone.
+[00:42:52] Art Bell:  
+In other words, these voices come over
+
+[00:42:56] Jimmy Chunga:  
+Absolutely.
+
+[00:42:56] Art Bell:  
+the scanning frequencies.
+
+[00:42:58] Jimmy Chunga:  
+Yes, they do.
+
+[00:42:58] Art Bell:  
+I see.
+
+[00:42:59] Jimmy Chunga:  
+Yeah.
+
+[00:43:00] Art Bell:  
+All right, I still don't like it as well as going in with a recorder, and a mic and a microphone.
 
 [00:43:07] Brendan Cook:  
 Which is, I mean, all the voices that we brought tonight, none of them are from
@@ -458,7 +476,25 @@ Yes.
 With only a microphone hooked up, or in some cases, no mic. Have you experimented both ways?
 
 [00:43:50] Brendan Cook:  
-Well, yeah, and actually, some of the ones that you're going to hear are not even from digital. I mean, they are from real old analog. Yeah. Really? Not even analog. They're reel-to-reel recorders. Yeah. I mean, they're that bad.
+Well, yeah, and actually, some of the ones that you're going to hear are not even from digital. I mean, they are from reel-to-reel.
+
+[00:43:57] Jimmy Chunga:  
+Old analog, yeah.
+
+[00:43:59] Brendan Cook:  
+Like, no, they're not even analog.
+
+[00:43:59] Art Bell:  
+Really?
+
+[00:44:00] Brendan Cook:  
+They're reel-to-reel recorders.
+
+[00:44:02] Jimmy Chunga:  
+Yeah.
+
+[00:44:02] Brendan Cook:  
+I mean, they're that bad.
 
 [00:44:04] Art Bell:  
 Yeah, I know you guys have been doing this a long time.
@@ -1559,7 +1595,19 @@ Yeah. Oh, it gets worse.
 I'm sure it does. All right, this next one should be, I think, pretty interesting. There's nothing said before. This is, it just said, what it says is, I haven't heard these. It says baby laughing.
 
 [01:48:18] Jimmy Chunga:  
-Yeah. This was again. It's also in a cemetery. You'll hear wind blowing. This was the- this is one of those situations that we were referencing earlier, where occasionally we'll put a digital recorder down somewhere and then leave the scene. And what we did was we set a digital recorder down on a the grave of a baby. It's a baby grave. There's a little you know marble lamb kind of carved on top of the grave. Yeah, yeah, yeah. You get the idea. Yeah. So we set the digital recorder down and walked away. You'll hear wind blowing. Now there was some arguing within the GIS, Barbara, Brendan, myself, because some of us say that the baby is laughing, others of us say the baby is crying. It is it's really subjective, and you know I'm interested to see what you think about this.
+Yeah. This was again. It's also in a cemetery. You'll hear wind blowing. This was the- this is one of those situations that we were referencing earlier, where occasionally we'll put a digital recorder down somewhere and then leave the scene. And what we did was we set a digital recorder down on a the grave of a baby. It's a baby grave. There's a little you know marble lamb kind of carved on top of the grave.
+
+[01:48:44] Art Bell:  
+Ay yi yi. Yes.
+
+[01:48:46] Jimmy Chunga:  
+You get the idea. Yeah. So we-
+
+[01:48:47] Art Bell:  
+Right.
+
+[01:48:48] Jimmy Chunga:  
+We set the digital recorder down and walked away. You'll hear wind blowing. Now there was some arguing within the GIS, Barbara, Brendan, myself, because some of us say that the baby is laughing, others of us say the baby is crying. It is it's really subjective, and you know I'm interested to see what you think about this.
 
 [01:49:07] Art Bell:  
 Well, there's a lot of mothers out there. They should know. Here it comes. Holy moly!
@@ -2567,7 +2615,13 @@ Kind of thing. Yeah.
 All right, I want to turn the audience loose on you two, but we've got one more here, and then a quick break, and then we'll go to the phones. So, number twenty-one, the last one we've got tonight.
 
 [02:46:35] Brendan Cook:  
-Okay, so this is a private residence, and we had to say this is a private residence. So I can't even tell you where it's at because, yeah, we were kind of forced to. But it's one of my again standard questions that I ask when I go out. I'm just saying, how old are you? And then this woman says, "He's so little."
+Okay, so this is a private residence, and we had to say this is a private residence. So I can't even tell you where it's at because-
+
+[02:46:46] Art Bell:  
+Okay.
+
+[02:46:48] Brendan Cook:  
+Yeah, we were kind of forced to. But it's one of my again standard questions that I ask when I go out. I'm just saying, how old are you? And then this woman says, "He's so little."
 
 [02:47:05] Art Bell:  
 Here it is.

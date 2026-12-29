@@ -317,10 +317,10 @@ And
 Right.
 
 [00:57:52] Michio Kaku:  
-Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a 10-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in 10 years or so. It'll be
+Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a 10-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in 10 years or so. And-
 
 [00:58:30] Art Bell:  
-Safe.
+It'll be safe?
 
 [00:58:32] Michio Kaku:  
 Well, we don't know because we've never had an operating fusion reactor before. But fusion reactors do not melt down. Meltdowns are caused by nuclear waste. The heat emitted from nuclear waste causes meltdowns. While fusion

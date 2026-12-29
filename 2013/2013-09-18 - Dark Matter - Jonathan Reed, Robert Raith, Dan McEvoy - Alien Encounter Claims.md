@@ -454,10 +454,10 @@ Oh, absolutely.
 All right, here you are. You're trying to crawl away from this thing. You crashed into it. It's making you sick. Really sick.
 
 [00:44:09] Jonathan Reed:  
-Well, I wasn't sure what was making me sick, except I knew something in the whole area, was causing me to feel sick and me to feel out of anything that I felt natural with. My world was gone. This was a totally unusual, unparalleled feeling of being out of your own element. I mean, I thought I was either completely going insane or that I was going to die from this sickness just from the fact that my body was becoming so dehydrated, and I just couldn't control it. And after I fell against this thing for a brief second, just for a minuscule second, I almost felt like I was inside of it, and then got thrown out. So
+Well, I wasn't sure what was making me sick, except I knew something in the whole area, was causing me to feel sick and me to feel out of anything that I felt natural with. My world was gone. This was a totally unusual, unparalleled feeling of being out of your own element. I mean, I thought I was either completely going insane or that I was going to die from this sickness just from the fact that my body was becoming so dehydrated, and I just couldn't control it. And after I fell against this thing for a brief second, just for a minuscule second, I almost felt like I was inside of it, and then got thrown out. And-
 
 [00:45:07] Art Bell:  
-You felt it.
+So you, you felt it?
 
 [00:45:09] Jonathan Reed:  
 It felt like it was an intelligent machine.
@@ -1138,7 +1138,7 @@ Yeah, yeah, I did at that time, and I gave it to them. And then they said, "Okay
 In what sense? How?
 
 [01:37:23] Jonathan Reed:  
-In that it was almost hypnotic their conversation. It felt like you were a little bit sleepy when they were talking to you.
+In that it was almost hypnotic their conversation. It felt like you were a little bit sleepy when they were talking to you. Their clothes-
 
 [01:37:37] Art Bell:  
 Are these the traditional men in black?

@@ -455,10 +455,10 @@ Call Doctor Gold.
 But it has to be a doctor. It can be a nurse. It can be a dentist, also. But it's got to be somebody in the medical profession.
 
 [00:19:24] Art Bell:  
-All right. That's the way to do it. We can't really, obviously, dispense medical advice here on the air, and we're not
+All right. That's the way to do it. We can't really, obviously, dispense medical advice here on the air, and we're not, not going to do that.
 
 [00:19:30] Kathy Keeton:  
-Have just started my own website where I will answer questions. It's got a bulletin board where I'll be able to answer questions.
+And- no. And I have just started my own website where I will answer questions. It's got a bulletin board where I'll be able to answer questions.
 
 [00:19:36] Art Bell:  
 During the break, Kathy, I'm going to get.
@@ -3217,10 +3217,10 @@ The doctor said that most frequently it is connected sexually.
 Oh yeah.
 
 [02:31:49] Art Bell:  
-Was a big sexual connection, so I would imagine if you had a partner, that would
+Was a big sexual connection, so I would imagine if you had a partner, um-
 
 [02:31:54] Caller 28:  
-Probably be part of it, maybe.
+That would probably be part of it, maybe.
 
 [02:31:56] Art Bell:  
 Yeah.

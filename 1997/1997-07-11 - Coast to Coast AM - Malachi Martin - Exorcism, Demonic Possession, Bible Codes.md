@@ -2885,7 +2885,13 @@ To imagine that at one time Mars was like Waterworld, that there was a planet-wi
 It is a lot.
 
 [03:08:24] Art Bell:  
-Where there was water, where there is water, generally there is life. Three and a half billion years ago, and now it's a dried up desert of a planet. Yeah.
+Where there was water, where there is water, generally there is life. Three and a half billion years ago, and now it's a dried-
+
+[03:08:32] Malachi Martin:  
+Dried up-
+
+[03:08:33] Art Bell:  
+Desert of a planet. Yeah.
 
 [03:08:35] Malachi Martin:  
 Yep. It's very, very funny. You see, Art. I must sort of show my colours in one sense. We do not know yet, and probably we'll have to wait until eternity to find out. We do not know the extent of the damage done by the revolt against God. We don't know the extent of that damage.

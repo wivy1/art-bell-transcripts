@@ -899,7 +899,13 @@ So now what?
 I don't know. I say they should try him in Iraq, but I still don't know even why they bothered going after him, wasting all the money and lives, huh? You know what I'm saying?
 
 [00:41:18] Art Bell:  
-Well, I do. Yes, I don't know that I agree with it, but I know what you're saying. Sure. Actually, I was against the war. To be honest with you, I was pretty much against the whole concept in the first place, as you well know. I am nevertheless very pleased that the United States has this mass murderer in custody, and I think if you can draw any conclusions from what we've heard tonight in this first hour, it would be the majority of you calling, given a random sample, of course, think that he ought to be tried in his own country, that we should turn him over to the Iraqis, perhaps wait until the government's a little more stabilized than it is presently, and then let them be tried there. We will be right back with Harry Helms. Stay right where you are.
+Well, I do. Yes, I don't know that I agree with it, but I know what you're saying. Sure.
+
+[00:41:20] Caller 19:  
+Mm-hmm.
+
+[00:41:21] Art Bell:  
+Actually, I was against the war. To be honest with you, I was pretty much against the whole concept in the first place, as you well know. I am nevertheless very pleased that the United States has this mass murderer in custody, and I think if you can draw any conclusions from what we've heard tonight in this first hour, it would be the majority of you calling, given a random sample, of course, think that he ought to be tried in his own country, that we should turn him over to the Iraqis, perhaps wait until the government's a little more stabilized than it is presently, and then let them be tried there. We will be right back with Harry Helms. Stay right where you are.
 
 [00:42:21] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
@@ -1519,8 +1525,8 @@ That's it, huh? Do you think, Harry, that it's possible that a state of emergenc
 [01:43:36] Harry Helms:  
 I would ask the question: How many times has government ever received an increase in its power or its ability to impact our lives, and has ever voluntarily returned such power to the people? The answer is very seldom.
 
-[01:43:51] Art Bell:  
-Very rarely. Yes. Very rarely. So it would be your view then that if we really went off the cliff with this and began to invoke the really serious aspects of this, Harry, that we might not come back.
+[01:43:53] Art Bell:  
+Rarely. Very rarely. Yes. Very rarely. So it would be your view then that if we really went off the cliff with this and began to invoke the really serious aspects of this, Harry, that we might not come back.
 
 [01:44:05] Harry Helms:  
 It would. I could see us lapsing into a state of this permanent national emergency, leading to a permanent curtailment of certain key rights, particularly those relating to freedom of expression, assembly, property ownership rights, those sorts of things.

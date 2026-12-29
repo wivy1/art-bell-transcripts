@@ -651,7 +651,7 @@ It is exactly how it's cropped. Yeah.
 Yeah. Okay. All right.
 
 [00:38:15] Richard C. Hoagland:  
-The same image, but it's a 2009 NASA version from the NSSDC.
+It's the same image, but it's a 2009 NASA version from the NSSDC.
 
 [00:38:24] Art Bell:  
 Really?
@@ -2754,16 +2754,16 @@ Look, it's about number nine.
 Yep.
 
 [02:43:30] Art Bell:  
-Number nine is not a natural object. Is it possible that number nine could be something? I mean, the Russians launched a lot of stuff that crashed on Mars,
+Number nine is not a natural object. Is it possible that number nine could be something? I mean, the Russians launched a lot of stuff that crashed on Mars, right?
 
 [02:43:41] Richard C. Hoagland:  
-Right? No,
+No, they didn't. No.
 
 [02:43:43] Art Bell:  
-Well,
+Well, I think they did.
 
 [02:43:43] Richard C. Hoagland:  
-They actually did. They had two missions that landed. Well, they had three missions that disappeared. They had one that landed, and for a few seconds, like maybe 10 seconds after landing, it was transmitting, and then it stopped. And they think that maybe the high winds, you know, took the parachute and turned it over, so it killed it.
+They act- they had two missions that landed. Well, they had three missions that disappeared. They had one that landed, and for a few seconds, like maybe 10 seconds after landing, it was transmitting, and then it stopped. And they think that maybe the high winds, you know, took the parachute and turned it over, so it killed it.
 
 [02:44:03] Art Bell:  
 Right, right.

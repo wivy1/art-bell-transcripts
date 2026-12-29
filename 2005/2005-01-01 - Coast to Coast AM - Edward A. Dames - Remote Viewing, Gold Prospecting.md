@@ -1765,7 +1765,7 @@ Certainly, we've had a number of researchers. Well, not actually not anybody. Pe
 Okay. Anyway, we're talking psychokinesis here or telekinesis, mind over matter. What? There's a particular metal that my team has discovered that for some reason it's more reactive than- Remember the experiment, the- when I caught you off guard and slowed down your clock on the wall?
 
 [01:59:26] Art Bell:  
-I remember. Yes.
+I remember. Yes, yes, yes.
 
 [01:59:27] Edward A. Dames:  
 Okay. Well, there's a metal that's more responsive to mind action for some reason. Anyway, here's the deal: when the qigong master concentrates on this jar and on the glass barrier, somehow he slows. He interacts with gravity, the gravitational field, and the magnetic field around the jar. We don't know how this is done, but we know that the field- the interaction is at that level. So it isn't so much that he's disturbing the molecular and electronic structure per se of the glass jar, as he's slowing down the inertia of the jar as it moves through space as the Earth rotates.
@@ -1999,7 +1999,13 @@ Absolutely.
 Everybody went berserk.
 
 [02:16:49] Art Bell:  
-Sure. Yeah. Nevada. I live in Nevada, the Silver State. We've got gold too.
+Sure. Yeah. Nevada.
+
+[02:16:50] Caller 14:  
+And-
+
+[02:16:51] Art Bell:  
+I live in Nevada, the Silver State. We've got gold too.
 
 [02:16:53] Edward A. Dames:  
 Well, let's back up. The reason that I'm doing this and have done it is to show to demonstrate how effective remote viewing can be in practical situations. I'm not going to cover the entire range of its applicability, but that's the reason I'm doing it to demonstrate that.
@@ -2110,7 +2116,13 @@ And when your people have sketched people in that situation, they actually also 
 Oh, yep, many times, many times.
 
 [02:23:06] Art Bell:  
-West of the Rockies, you're on the air with Major Ed Dames. Hello. Hello. Apparently not. First-time caller line, you're on the air with Major Ed Dames. Good morning. Turn your radio off, please, dear.
+West of the Rockies, you're on the air with Major Ed Dames. Hello. Hello. Apparently not. First-time caller line, you're on the air with Major Ed Dames. Good morning.
+
+[02:23:19] Caller 17 (Robin):  
+Yes.
+
+[02:23:19] Art Bell:  
+Turn your radio off, please, dear.
 
 [02:23:20] Caller 17 (Robin):  
 Yes.

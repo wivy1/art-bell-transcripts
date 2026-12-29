@@ -257,7 +257,13 @@ He was a hunt- The story is that he was a hunter, and he was out there hunting, 
 It's not your story, but it's a story of a resurrected dog.
 
 [00:11:32] Mel Waters:  
-Yeah. This is you know as you can well imagine, this is all Native American land around here. Yeah. So one of the lines of inquiries I'd like to make is you know, is there anything about this hole in regards to the Native Americans? You know that's something I haven't really pursued right now.
+Yeah. This is you know as you can well imagine, this is all Native American land around here.
+
+[00:11:41] Art Bell:  
+Yeah.
+
+[00:11:41] Mel Waters:  
+So one of the lines of inquiries I'd like to make is you know, is there anything about this hole in regards to the Native Americans? You know that's something I haven't really pursued right now.
 
 [00:11:53] Art Bell:  
 But if you had a fatal disease, Mel, would you jump in the hole?
@@ -2911,7 +2917,13 @@ Mel.
 Yes.
 
 [01:49:55] Caller 29:  
-Now, with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines, is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain. Oh yeah, yeah, yeah. There would be a record of it somewhere.
+Now, with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines, is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
+
+[01:50:35] Art Bell:  
+Oh yeah, yeah, yeah.
+
+[01:50:36] Caller 29:  
+There would be a record of it somewhere.
 
 [01:50:38] Art Bell:  
 Well, unless
@@ -3087,7 +3099,13 @@ Yeah, there was there were several outbuildings out there, and I basically was d
 Yeah, I remember that. I remember that. I remember that.
 
 [01:59:28] Mel Waters:  
-That was my thing. That and actually, I used to spend a lot of time going to Nevada, dealing with the various bands of Indians down there because the herbs that they use are the ones that I've been researching, and we might talk a little bit about that too at some point. Sure. Because I think you might find that interesting as well.
+That was my thing. That and actually, I used to spend a lot of time going to Nevada, dealing with the various bands of Indians down there because the herbs that they use are the ones that I've been researching, and we might talk a little bit about that too at some point.
+
+[01:59:46] Art Bell:  
+Sure.
+
+[01:59:47] Mel Waters:  
+Because I think you might find that interesting as well.
 
 [01:59:50] Art Bell:  
 All right. Now the location of this is near Ellensburg.
@@ -3843,13 +3861,19 @@ Well, that's really intimidating. I've been in countries where I've encountered 
 You went to Israel. You got used to seeing people everywhere you go.
 
 [02:29:21] Art Bell:  
-Everywhere you go, Israel. That's right.
+Everywhere you go, there's guns in Israel. That's right.
 
 [02:29:24] Mel Waters:  
 You bet.
 
 [02:29:25] Art Bell:  
-Mel, hold on. We'll be right back. This is Coast to Coast AM.
+Mel, hold on.
+
+[02:29:27] Mel Waters:  
+I'll be here.
+
+[02:29:27] Art Bell:  
+We'll be right back. This is Coast to Coast AM.
 
 [02:29:54] Art Bell:  
 Once again, Mel from Mel's Hole fame, and Mel, somebody just sent me really interesting fax.
@@ -4275,10 +4299,10 @@ And you're gone for 12 days. Ah. You have to imagine there's a possibility of a 
 We could take the connection and we could put it on the back burner. But, you know, I've you know I'm a curious fellow. I mean any guy that runs 80,000 feet of line into a hole.
 
 [02:44:46] Art Bell:  
-Curious guy. Yeah.
+Is a curious guy, yeah.
 
 [02:44:46] Mel Waters:  
-A curious guy. Ah. You know I got back to my nephews and I'm still with my nephew now. And
+Is a curious guy. Ah. You know I got back to my nephews and I'm still with my nephew now. And
 
 [02:44:58] Art Bell:  
 Don't even say where.

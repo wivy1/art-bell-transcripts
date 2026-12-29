@@ -125,7 +125,13 @@ Sure.
 And the preparations to begin taking the body away?
 
 [00:12:05] Melvin Morse:  
-Oh, absolutely, Art. I think that's the main. Oh my. When people are profoundly comatose, you know, they still might hear little bits of conversation, or they might, you know, yeah, you know, there's when people are described as being in profound comas, you know, there's still some brain activity and there's still something going on. So I think, in fact, that's what most physicians think near-death experiences are. Most physicians, or medical scientists, would think that a near-death experience is just that your brain comes to the point of death. But of course, while you're comatose, maybe you hear little snatches of the operating room conversation. That's right. Maybe you hear little things going on around you, little, you know blips and blaps, and then when you're resuscitated, your mind hates a memory gap, and you hate the idea that you might have died, and so then you know you create a pleasing fantasy, something that you're calling confabulation.
+Oh, absolutely, Art. I think that's the main. Oh my. When people are profoundly comatose, you know, they still might hear little bits of conversation, or they might, you know, yeah, you know, there's when people are described as being in profound comas, you know, there's still some brain activity and there's still something going on. So I think, in fact, that's what most physicians think near-death experiences are. Most physicians, or medical scientists, would think that a near-death experience is just that your brain comes to the point of death. But of course, while you're comatose, maybe you hear little snatches of the operating room conversation.
+
+[00:12:41] Art Bell:  
+That's right.
+
+[00:12:42] Melvin Morse:  
+Maybe you hear little things going on around you, little, you know blips and blaps, and then when you're resuscitated, your mind hates a memory gap, and you hate the idea that you might have died, and so then you know you create a pleasing fantasy, something that you're calling confabulation.
 
 [00:12:58] Art Bell:  
 Sure, but you're talking about people who come back to tell us about that sort of thing. I'm talking about those who don't. In other words, there might be these few minutes where you could actually hear somebody like yourself say, "Sorry, he's gone."
@@ -1346,7 +1352,13 @@ Well, not really my belief system. I'm just telling you what the objective evide
 Objective evidence. Okay, objective evidence.
 
 [01:33:26] Melvin Morse:  
-You know, this is you know, well, it's one. I mean, my belief system would be you know, you believe in things like life after death, etc. But what does the science tell us? Yeah, sure. I think that the science tells us that we get so far, and then we don't know what's after that.
+You know, this is you know, well, it's one. I mean, my belief system would be you know, you believe in things like life after death, etc. But what does the science tell us? Yeah, sure.
+
+[01:33:36] Art Bell:  
+Yeah, yeah.
+
+[01:33:36] Melvin Morse:  
+I think that the science tells us that we get so far, and then we don't know what's after that.
 
 [01:33:41] Art Bell:  
 How do you feel about the concept of we're actually perhaps getting close in the next 100 years or so to not dying? It may well be that science will develop a way for us to remain essentially alive forever, barring some.
@@ -1625,7 +1637,13 @@ You do. Angels and demonic beings.
 Oh, there's no question in my mind that angels exist. You can, if you pay attention to your own life, are you can find angels. And I've seen angels in my own life.
 
 [01:52:33] Art Bell:  
-Well, all right then, doctor. Let's define angel. Sure. Angel, please.
+Well, all right then, doctor. Let's define angel.
+
+[01:52:36] Melvin Morse:  
+Sure.
+
+[01:52:36] Art Bell:  
+Angel, please.
 
 [01:52:37] Melvin Morse:  
 Okay. You know, there's. You know, our reality is based on you know a certain you know leptons and muons and you know certain subatomic particles.
@@ -2096,7 +2114,13 @@ Well, all it devalues is the concept of consciousness continuing.
 Sure.
 
 [02:16:12] Art Bell:  
-That's all. I'm not in any way devaluing the experience itself. I'm sure it's very spiritual, very wonderful, comforting, eases death, and does all of that. But heightens your psychical abilities, activates the areas of the brain. All of that. All of that. Yes. Listen. Since he brought that up, electrocution. Did you hear the story I read in the first hour before you got on the air?
+That's all. I'm not in any way devaluing the experience itself. I'm sure it's very spiritual, very wonderful, comforting, eases death, and does all of that. But then-
+
+[02:16:24] Melvin Morse:  
+Heightens your psychical abilities, activates the areas of the brain.
+
+[02:16:26] Art Bell:  
+There you go. All of that. All of that. Yes. Listen. Since he brought that up, electrocution. Did you hear the story I read in the first hour before you got on the air?
 
 [02:16:38] Melvin Morse:  
 No. Tell me.

@@ -191,7 +191,7 @@ Okay. There will be silences during the break, so do not interpret that as we ha
 All righty.
 
 [00:22:13] Art Bell:  
-All right. I mean, I sat here as I listened to you the first half hour in shock because I realized you were describing exactly what I wrote about and what I did, Terence. I realized that a lot of people say this quickening, or whatever you want to call it, whatever name you want to put to it, is a byproduct of mass communication, and I began to realize, uh-huh, no, it is not a product of mass communication. Yes, we're hearing about it more and more volumes of it, but in fact, in fact, what you are describing is really going on, and I documented that much in my book, in real everyday life, in each one of these areas and many more. I documented the fact that it is not mass communication that is beginning to quicken things, but there is another process at work. Now I don't know what that is, and I don't know where it's leading. In other words, people will say, "Well, when we finally get to this crunch point, whatever that is, what will happen?" And I don't have that answer. I'm just a talk show host, an observer. But maybe you do. When we finally reach what you call Timewave Zero, what is going to happen?
+All right. I mean, I sat here as I listened to you the first half hour in shock because I realized you were describing exactly what I wrote about and what I did, Terence. I realized that a lot of people say this quickening, or whatever you want to call it, whatever name you want to put to it, is a byproduct of mass communication, and I began to realize, uh-uh, no, it is not a product of mass communication. Yes, we're hearing about it more and more volumes of it, but in fact, in fact, what you are describing is really going on, and I documented that much in my book, in real everyday life, in each one of these areas and many more. I documented the fact that it is not mass communication that is beginning to quicken things, but there is another process at work. Now I don't know what that is, and I don't know where it's leading. In other words, people will say, "Well, when we finally get to this crunch point, whatever that is, what will happen?" And I don't have that answer. I'm just a talk show host, an observer. But maybe you do. When we finally reach what you call Timewave Zero, what is going to happen?
 
 [00:23:39] Terence McKenna:  
 Well, the only way to predict what's going to happen is to look at the quality of what has happened as the quickening, as you call it, has begun to accelerate. What it's been characterized by is dissolution of boundaries between classes of people, bodies of knowledge, pools of capital, language groups, so forth and so on, and so it seems to me, ultimate novelty must be a situation where all boundaries are dissolved. And of course, what that looks like, I don't know. I don't know whether it's a virtual reality where you become god through the public utilities, or exactly what it is. But it's clear to me that the human nervous system is globalizing itself, building a model of conscious thought on a planetary scale. Tens of thousands of people are participating in this. None of them have a real notion what it's all about, but everyone is serving this sort of unfolding grand design. And you know, I think the emergence of alphabets was part of the quickening. I think the emergence of hominids out of more primitive primates was part of this quickening. I think this is the business that this planet has been about for a very, very long time.
@@ -200,7 +200,13 @@ Well, the only way to predict what's going to happen is to look at the quality o
 Are you able to discern any timelines to Timewave Zero?
 
 [00:25:23] Terence McKenna:  
-Well, yes. I mean, we've been talking about this as a metaphor. What makes me, I hope, a little different from some of the other prophets in the marketplace is, I've got a formal mathematical theory that you know I mentioned habit and novelty, this dualistic flow. Yes. Well, because it is a dualistic flow, it can be portrayed like the ebb and flow of the price of a stock or something like that. In other words, it can be portrayed as a line graph. So I've written computer programs which produce what I call novelty waves. In other words, time-scaled waves that picture the ebb and flow of novelty, and by fitting known historical and paleontological and geological data against these waves at different scales, I was able to finally discern a best fit. But the conclusion that it led to was even well was very startling to me, which is this ultimate novelty, this transcendental object at the end of time, isn't millennia in the future. It is in fact slated to collide with historical necessity sometime in late 2012.
+Well, yes. I mean, we've been talking about this as a metaphor. What makes me, I hope, a little different from some of the other prophets in the marketplace is, I've got a formal mathematical theory that you know I mentioned habit and novelty, this dualistic flow.
+
+[00:25:44] Art Bell:  
+Yes.
+
+[00:25:44] Terence McKenna:  
+Well, because it is a dualistic flow, it can be portrayed like the ebb and flow of the price of a stock or something like that. In other words, it can be portrayed as a line graph. So I've written computer programs which produce what I call novelty waves. In other words, time-scaled waves that picture the ebb and flow of novelty, and by fitting known historical and paleontological and geological data against these waves at different scales, I was able to finally discern a best fit. But the conclusion that it led to was even well was very startling to me, which is this ultimate novelty, this transcendental object at the end of time, isn't millennia in the future. It is in fact slated to collide with historical necessity sometime in late 2012.
 
 [00:26:51] Art Bell:  
 2012\.
@@ -440,7 +446,13 @@ Yes, you can, but you cannot. You cannot assume that you're doing it probabilist
 So in other words, they're really relatively small, insignificant events that don't enter into the larger measurements you're making of this ebb and flow.
 
 [00:52:23] Terence McKenna:  
-Well, for instance, on a given day when the chart says novelty will be high, Certainly, somewhere in the world, someone is having a very unnovel day. It's a statistical thing, a bell curve. No reference to you, Art. Sure. But a bell curve where, when the wave is predicting high novelty, most people, most systems will experience that novelty. But of course, some will not. It's the idea that probability is ebbing and flowing. You know, when you study statistics, the first thing they teach you is when you flip a coin, the odds are 50-50, heads or tails. If that were true, the coin would land on its edge every single time. That's the rarest of all results in a coin toss.
+Well, for instance, on a given day when the chart says novelty will be high, Certainly, somewhere in the world, someone is having a very unnovel day. It's a statistical thing, a bell curve. No reference to you, Art.
+
+[00:52:41] Art Bell:  
+Thank you.
+
+[00:52:41] Terence McKenna:  
+But a bell curve where, when the wave is predicting high novelty, most people, most systems will experience that novelty. But of course, some will not. It's the idea that probability is ebbing and flowing. You know, when you study statistics, the first thing they teach you is when you flip a coin, the odds are 50-50, heads or tails. If that were true, the coin would land on its edge every single time. That's the rarest of all results in a coin toss.
 
 [00:53:15] Art Bell:  
 Indeed.
@@ -2118,7 +2130,13 @@ Anyway, concerning
 What do you think we've been living here in a vacuum?
 
 [02:51:16] Caller 24 (Mitch, the Magic Christian):  
-Yeah, well, okay. Anyway, getting back to the condemnation thing on Terence, you know, I want you guys out there that are listening, my brothers and sisters in Christ, to concentrate on the love of Jesus. You know, there is now no condemnation, that kind of thing. And I also want to talk about substances and things. After an acid trip that I had back during my teens, I realized that there were no evil things. You know, you don't give a child a gun, right? Because it's a dangerous object. Yes. And so you don't give people who are full of fear things like LSD or DMT or any of the other psychedelic drugs, because they're going to have, like Ted called her a couple callers ago, bad experiences. You got to be well grounded to, you know, what do you call it, the ally.
+Yeah, well, okay. Anyway, getting back to the condemnation thing on Terence, you know, I want you guys out there that are listening, my brothers and sisters in Christ, to concentrate on the love of Jesus. You know, there is now no condemnation, that kind of thing. And I also want to talk about substances and things. After an acid trip that I had back during my teens, I realized that there were no evil things. You know, you don't give a child a gun, right? Because it's a dangerous object.
+
+[02:51:50] Art Bell:  
+Yes.
+
+[02:51:50] Caller 24 (Mitch, the Magic Christian):  
+And so you don't give people who are full of fear things like LSD or DMT or any of the other psychedelic drugs, because they're going to have, like Ted called her a couple callers ago, bad experiences. You got to be well grounded to, you know, what do you call it, the ally.
 
 [02:52:06] Art Bell:  
 And that's a reasonable comment. Thank you. It really is one of the more reasonable comments you've ever made. And of course, we all know guns don't kill people. Rarely do they leap on up off the table and spray. That's the popular phrase. Spray bullets about the room, putting holes through Christian believing people. They just don't do that. It's the Christian believing people and others who do that. First-time caller line, you're on the air. Hello. Going, going, gone. East of the Rockies, you're on the air. Good morning.

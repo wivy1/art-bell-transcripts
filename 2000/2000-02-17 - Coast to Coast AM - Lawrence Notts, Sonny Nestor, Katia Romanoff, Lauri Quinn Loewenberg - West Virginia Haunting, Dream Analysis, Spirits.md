@@ -2828,7 +2828,7 @@ Hi. I have an answer for the guy who has the force on the land of the burial gro
 Native American. Yes.
 
 [02:53:16] Caller 7:  
-Yes, I'm Native American, and I think has something to do with it. Is on the burial ground, and he needs to contact a shaman for sure. He should get off of it, and there's something to call it like a sage.
+Yes, I'm Native American, and I think has something to do with... It is on the burial ground, and he needs to contact a shaman for sure. He should get off of it, and there's something to call it like a sage.
 
 [02:53:29] Art Bell:  
 So you would say, you know, he was warned that his life could be in danger, you agree with that?

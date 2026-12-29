@@ -638,10 +638,10 @@ But it's a- it, it is a force that is just as important as an atomic bomb. Subtl
 Control, you're suggesting, of another's mind at a great distance?
 
 [00:53:12] J.W. McGinnis:  
-Yes, even that. The first thing that I think we have to take into account is just how complex our minds are.
+Yes, even that. The first thing that I think we have to take into account is just how complex our minds are. Just how-
 
 [00:53:22] Art Bell:  
-Also, so let me understand. You are actually talking about controlling some material object at a great distance, an actual physical control, Mr. McGinnis.
+Oh, so, so let me understand. You are actually talking about controlling some material object at a great distance, an actual physical control, Mr. McGinnis.
 
 [00:53:34] J.W. McGinnis:  
 It goes into all fields, not only you know physical beings and controlling that, but also controlling thoughts. And they talk about these- what we would- I guess you would call them phase conjugate beams. We could talk about scalar waves. That the waves in themselves are harmless until they get to where they cross.

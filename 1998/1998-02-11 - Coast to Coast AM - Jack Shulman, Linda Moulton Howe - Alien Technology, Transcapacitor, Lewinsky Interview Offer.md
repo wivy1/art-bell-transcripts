@@ -353,7 +353,13 @@ Slightly, and I could see all aspects of it because I watched it tumble, and it 
 Well, all right. I thank you for the call and the sighting report. I have no idea what to say to you about that. You're one of millions. We generally don't do just sighting reports here because, frankly, as I said yesterday, and I'm going to say it again today, we are way past the threshold of whether they are here. They are here. Something is here. It's clear. More Americans than not have seen something. Take calls all night long. That threshold is now passed. A wild card line. You're on the air. Hello.
 
 [00:35:21] Caller 7 (Tim):  
-Hi. I was. I'm. My name is Tim, and I'm calling from Central Point. Yes, sir. Just wondering if you had heard anything else about the UN taking over nuclear bombs.
+Hi. I was. I'm. My name is Tim, and I'm calling from Central Point.
+
+[00:35:27] Art Bell:  
+Yes, sir.
+
+[00:35:27] Caller 7 (Tim):  
+And I was just wondering if you had heard anything else about the UN taking over nuclear bombs.
 
 [00:35:34] Art Bell:  
 Absolutely. Yes. I've heard that there is a proposal on the table. In front of the president to remove the nuclear warheads. And to consider putting them under the auspices of the UN. Now, if the Russians did the same thing, it might be a safer world. If the Chinese did it, Pakistan, India, the Israelis, Great Britain, France, and on and on, then it would be a safer world. But if you think all of that is going to happen, then I have a great bridge for you in Manhattan. Good price. East of the Rockies, you're on the air.
@@ -977,10 +983,10 @@ Well, Jack, if your story is accurate, it is one of the most important stories t
 Yeah, Art, and hi, Jack Shulman.
 
 [01:36:08] Jack Shulman:  
-Hello, Linda.
+Hello, Linda. How are you?
 
 [01:36:09] Linda Moulton Howe:  
-How are you? I have been so provoked to follow the American Computer Company story since September when I did that series of reports with you. The first one, I think, to get your story on the media, and in listening to the discussion right now on the transcapacitor, I wanted to just footnote that I was there in September and I did get to see that broken glass in your doorway and where they were fixing the wall, and we reported that more freshly. It wasn't very long after that break-in that I did that interview with you.
+I have been so provoked to follow the American Computer Company story since September when I did that series of reports with you. The first one, I think, to get your story on the media, and in listening to the discussion right now on the transcapacitor, I wanted to just footnote that I was there in September and I did get to see that broken glass in your doorway and where they were fixing the wall, and we reported that more freshly. It wasn't very long after that break-in that I did that interview with you.
 
 [01:36:48] Jack Shulman:  
 Yes, in fact, I believe you and I had an opportunity to take a look at how bad the job was done by Vinny and his wood contractors trying to put up that sort of silly secondary wood door with the metal frame, and how it looked like it was just about to fall off. And I think I said to you, you know, there are things that I would have liked to have kept here that I have to take out of here now because just about anybody can just knock this thing over.

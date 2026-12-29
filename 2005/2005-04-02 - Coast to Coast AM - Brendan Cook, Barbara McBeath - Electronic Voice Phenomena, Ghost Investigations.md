@@ -2475,7 +2475,7 @@ Thank you. Maybe I'm just as glad I didn't hear it. That is such an odd EVP. Any
 No, not yet. I mean -
 
 [02:46:29] Barbara McBeath:  
-Well, every time we record.
+Well, every time we record, I mean-
 
 [02:46:31] Brendan Cook:  
 Well, yeah, well, but I mean, as far as that location goes, we-I mean, that was so recent, we haven't even been able to do our follow-up investigation. That obviously is going to be done very soon.

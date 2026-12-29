@@ -263,10 +263,10 @@ Yes, please call them floaters. Yes.
 Yes. And like the next day, I was listening to the radio and they said that they had just pulled a body from a river, like in the same location that I was dreaming.
 
 [00:19:23] Art Bell:  
-How do you know it was not a coincidence? Simple coincidence. Because
+How do you know it was not a coincidence? Simple coincidence that you had-
 
 [00:19:27] Caller 3:  
-I had dreamed it the night before.
+Because I had dreamed it the night before.
 
 [00:19:31] Art Bell:  
 All right. Do you have any dreams you can impart to us of things that have not yet occurred that we might look for?
@@ -2315,10 +2315,10 @@ All right. Well, right now you guys are like the striving artists of the cyber w
 Problem is, we would have to send a human along with it. Bear in mind that really, what we end up with at the end of the software.
 
 [02:29:25] Art Bell:  
-Well, I know, but all you'd need to send is a lesson in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys. Sure,
+Well, I know, but all you'd need to send is a lesson in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys here.
 
 [02:29:39] Clif High:  
-Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've assigned a particular value to a particular word or group doesn't necessarily mean that someone else would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
+Sure, sure. I understand, Art. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've assigned a particular value to a particular word or group doesn't necessarily mean that someone else would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
 
 [02:30:27] Art Bell:  
 Well, see what you've got to do is wrap all that up into a program that'll run on Windows XP.

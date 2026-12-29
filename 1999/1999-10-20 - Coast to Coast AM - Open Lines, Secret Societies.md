@@ -3383,7 +3383,13 @@ I am.
 Yeah.
 
 [02:20:20] Caller 22:  
-Okay. I did speak about the Order of the Quest and the Jason Society. Now those two, you probably won't be able to get into. Anybody, nobody really goes into those because those are people that are heads of state that really make all the decisions for this new world order turnaround. But the Rosicrucia, and the Kabbalah, and the Knights Templar, the Knights of Malta, which is exactly what George Bush is a member of, the Knights of Columbus, the Jesuits, the Masons, the Ancient and Mystical Order of the Rosicrucians, which is actually the Rosicrucians, the Illuminati, the Nazi Party, the Communist Party, some executive members of the Council of Foreign Relations, and there is another society called the Group. Didn't nobody's probably ever heard of the Group. The Group.
+Okay. I did speak about the Order of the Quest and the Jason Society. Now those two, you probably won't be able to get into. Anybody, nobody really goes into those because those are people that are heads of state that really make all the decisions for this new world order turnaround. But the Rosicrucia, and the Kabbalah, and the Knights Templar, the Knights of Malta, which is exactly what George Bush is a member of, the Knights of Columbus, the Jesuits, the Masons, the Ancient and Mystical Order of the Rosicrucians, which is actually the Rosicrucians, the Illuminati, the Nazi Party, the Communist Party, some executive members of the Council of Foreign Relations, and there is another society called the Group that nobody's probably ever heard of.
+
+[02:21:02] Art Bell:  
+The Group.
+
+[02:21:03] Caller 22:  
+The Group.
 
 [02:21:03] Art Bell:  
 Now I never have heard of the Group.

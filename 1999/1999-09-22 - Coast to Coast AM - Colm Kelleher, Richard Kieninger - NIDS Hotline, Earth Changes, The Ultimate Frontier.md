@@ -555,16 +555,34 @@ Well, it's to learn. The process of developing a universe is a fairly complex bu
 It's like the kindergarten of the cosmos.
 
 [01:04:35] Richard Kieninger:  
-Right? And human spirits are created in the image of the creators, as to the extent of the mental powers that they have.
+Right.
+
+[01:04:36] Art Bell:  
+Mm-hmm.
+
+[01:04:36] Richard Kieninger:  
+And-
+
+[01:04:37] Art Bell:  
+Figures.
+
+[01:04:38] Richard Kieninger:  
+Um, human spirits are created in the image of the creators, as to the extent of the mental powers that they have.
 
 [01:04:48] Art Bell:  
-Well, wait a minute. Wait a minute. The creators? That was plural.
+Well, wait a minute. Wait a minute. The creators? That was plural. Who do you believe-
 
 [01:04:53] Richard Kieninger:  
-I said plural.
+I, I said plural.
 
 [01:04:54] Art Bell:  
-Yes, you did. Who do you believe the creators to be?
+Yes, you did.
+
+[01:04:55] Richard Kieninger:  
+Uh-huh.
+
+[01:04:55] Art Bell:  
+Who do you believe the creators to be?
 
 [01:04:59] Richard Kieninger:  
 Well, according to their cosmology, angels are the ones who gather together the necessary dust and what have you that's put out by the solar wind and into planets, the ones who then evolve life, step by step, from primitive one-celled plants and animals.

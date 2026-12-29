@@ -513,7 +513,19 @@ The next stage, they do some is kinesthetic target contact, where they do some c
 Yes.
 
 [00:56:16] Edward A. Dames:  
-And and we and we can anyway we proceed along these using these protocols in a very structured manner, where to the point where we can do accurate, very accurate drawings, distances, directions, vectors of a target. We can do clay models of a person, a place, a facility, those kinds of things, an object. For instance, right now we're modeling for a federal agency the next set of bombs that the Unabomber is making to use against civilians. Wow! So that kind of thing. That's what my company, Psi Tech, is doing now.
+And and we and we can anyway we proceed along these using these protocols in a very structured manner, where to the point where we can do accurate, very accurate drawings, distances, directions, vectors of a target. We can do clay models of a person, a place, a facility, those kinds of things, an object. For instance, right now we're modeling for a federal agency the next set of bombs that the Unabomber is making to use against civilians.
+
+[00:56:45] Art Bell:  
+Wow!
+
+[00:56:46] Edward A. Dames:  
+So that kind of thing.
+
+[00:56:48] Art Bell:  
+Um.
+
+[00:56:48] Edward A. Dames:  
+That's what my company, Psi Tech, is doing now.
 
 [00:56:49] Art Bell:  
 In the research at Psi Tech, or in that government work you did, was there ever any research into whether the target at any point becomes aware in any way or of any change, discomfort, probing, aware in any way that he or she is a target?
@@ -976,7 +988,7 @@ Well, this is what I had a hard time with when people were discussing the new wo
 That we don't know
 
 [01:38:12] Dr. Rod Lewis:  
-Coming. That's right, and they're making preparations.
+Is coming. That's right, and they're making preparations.
 
 [01:38:14] Art Bell:  
 All right, I've got you. Now, why the Nightline show the other night? Why, in the middle of all the news about Bosnia, would Ted Koppel take time out and talk about and reveal the government's involvement in this sort of thing, and then sort of wrap it up by saying, "Well, we did, but we're not all that interested in it anymore. We're turning it over to the private sector. We're getting out of the biz. That sort of thing." What motivations do you see for that program? I mean, obviously, if it is as serious as you say, they're very much they're still very much into the thick of it.
@@ -1735,7 +1747,13 @@ It possible, in your view, to remotely view not only across space but through ti
 Yes, in fact, that's one of the things that we pointed out that what they call Enigma penetration is one of the designs that they use where they go back and they look at past events like the Tunguska event to see what happened. So yes, it's not only something that is used to cross space, but it's also used to cross time.
 
 [02:24:07] Art Bell:  
-Well, I'm sure then one of the first targeted things would be the Kennedy assassination. That's correct. You have any thoughts on that?
+Well, I'm sure then one of the first targeted things would be the Kennedy assassination.
+
+[02:24:12] Dr. Rod Lewis:  
+That's correct.
+
+[02:24:13] Art Bell:  
+You have any thoughts on that?
 
 [02:24:14] Dr. Rod Lewis:  
 Well, you'd have to ask Major Dames whether he has had anybody do an Enigma penetration on the Kennedy assassination, I really don't know whether that's been accomplished or not.
@@ -1789,7 +1807,13 @@ Yes,
 And we hear about things like the Talisman and these different phenomenon, Area 51, and I think in case of a national emergency, like a cataclysm of some type, that they're they have these underground tunnels, they have air air freight. They have ways to move most of the really important personnel and really important quote stuff to these safe areas. And I think that's what they would do.
 
 [02:27:45] Art Bell:  
-All right. That having been said, the one person who probably ought to know certainly alluded to the fact that he knows is Major Dames. Correct. What's he doing in California?
+All right. That having been said, the one person who probably ought to know certainly alluded to the fact that he knows is Major Dames. Correct?
+
+[02:27:55] Dr. Rod Lewis:  
+Right.
+
+[02:27:56] Art Bell:  
+What's he doing in California?
 
 [02:27:58] Dr. Rod Lewis:  
 Well, he hasn't been there very long. He moved from Albuquerque, from what I understand, to California, and I believe he's in Beverly Hills someplace.

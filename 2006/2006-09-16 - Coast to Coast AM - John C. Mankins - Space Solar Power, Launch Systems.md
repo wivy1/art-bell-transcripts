@@ -605,10 +605,16 @@ All right, so it should be an international effort. No, that's an absolute yes.
 Yeah, absolutely.
 
 [01:25:48] Art Bell:  
-If we don't,
+If we don't do so-
 
-[01:25:49] John C. Mankins:  
-But just forgive me one second. But probably, it's problematic to think about it being an international sort of super scale government project like the International Space Station, which has been a stupendous engineering accomplishment. If you look at some of the more successful international business ventures like Airbus or Boeing jets or the communication satellites in the '60s, those are pretty good international business models.
+[01:25:48] John C. Mankins:  
+But, but, but just- forgive me one second. But probably-
+
+[01:25:51] Art Bell:  
+Sure.
+
+[01:25:51] John C. Mankins:  
+Probably it's problematic to think about it being an international sort of super scale government project like the International Space Station, which has been a stupendous engineering accomplishment. If you look at some of the more successful international business ventures like Airbus or Boeing jets or the communication satellites in the '60s, those are pretty good international business models.
 
 [01:26:18] Art Bell:  
 Would you say the International Space Station is a good model?

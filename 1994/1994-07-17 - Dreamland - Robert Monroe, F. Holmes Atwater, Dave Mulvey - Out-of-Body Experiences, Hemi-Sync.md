@@ -284,7 +284,13 @@ The Hemi-Sync stage, in other words, Hemi-Sync. Yes.
 Hemi, as in hemisphere of the brain, I take.
 
 [00:30:05] Robert Monroe:  
-That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat. Yes. It puts, say, 100 Hz signal in one ear, which you can hear, and 104 Hz signal in the other ear, and the brain has to synthesize that 4 Hz differential. That's what a binaural beat is.
+That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat.
+
+[00:30:25] Art Bell:  
+Yes.
+
+[00:30:25] Robert Monroe:  
+It puts, say, 100 Hz signal in one ear, which you can hear, and 104 Hz signal in the other ear, and the brain has to synthesize that 4 Hz differential. That's what a binaural beat is.
 
 [00:30:39] Art Bell:  
 So you end up with a 4 Hz that the brain itself hears?

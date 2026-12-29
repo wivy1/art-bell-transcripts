@@ -435,7 +435,13 @@ So these simply deepen the trance state that television automatically produces. 
 Well, you have an authoritative cadence.
 
 [00:45:12] Steven Jacobson:  
-That is correct. That is correct. They are authority figures. Sure. That's a very important element in programming because people will tend to accept information that comes from an authority figure, someone who they respect, someone who they accept as an authority.
+That is correct. That is correct. They are authority figures.
+
+[00:45:17] Art Bell:  
+Sure.
+
+[00:45:18] Steven Jacobson:  
+That's a very important element in programming because people will tend to accept information that comes from an authority figure, someone who they respect, someone who they accept as an authority.
 
 [00:45:30] Art Bell:  
 Well, that's why Walter Cronkite, as an example, was so very successful. He was an authoritative figure. He was even a father figure.

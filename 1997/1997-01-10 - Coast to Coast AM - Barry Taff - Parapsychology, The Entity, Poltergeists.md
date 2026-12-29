@@ -39,7 +39,13 @@ People are- well, look, it's still true today. People are afraid of what they ca
 Correct.
 
 [00:09:02] Art Bell:  
-Simple as that. So you began actually having your own experiences, and then I guess you psychophysiology.
+Simple as that. So you began actually having your own experiences.
+
+[00:09:07] Barry Taff:  
+Mm-hmm.
+
+[00:09:08] Art Bell:  
+And then I guess you- psychophysiology.
 
 [00:09:14] Barry Taff:  
 Right.
@@ -1067,7 +1073,13 @@ Was the endothermic, meaning it absorbs energy rather than creates energy.
 Exactly, exactly. So the key question is: Were the batteries run down?
 
 [01:34:28] Barry Taff:  
-No, the batteries were not run down. I reviewed our last show, and your question was, did the camera- was everything normal afterwards? In fact, yes, it was. The batteries were perfectly charged. The camera worked fine once it was out of that space.
+No, the batteries were not run down.
+
+[01:34:29] Art Bell:  
+Not run down.
+
+[01:34:30] Barry Taff:  
+I reviewed our last show, and your question was, did the camera- was everything normal afterwards? In fact, yes, it was. The batteries were perfectly charged. The camera worked fine once it was out of that space.
 
 Now, what's interesting is that from a haunting perspective, haunting seems to affect a physical environment. Poltergeist seems to be around people. Now we assume this was, you know, a haunting. I mean, poltergeist case because it was following Jackie, and now it looks like her original house is affected, which certainly throws a wrench into our theory. But again, if it's- if she can go to someone's house and then leave it, and phenomena breaks out, that suggests that she's acting like a capacitor, and she's charging up the environment. Once she leaves, people trigger the effect. In fact, she visited Barry Conrad's house middle of last year to look at the additional footage we were putting together for the video. And while she was sitting there, one of the glass doors on Barry's entertainment center just flew off and dropped right in the middle of the room for no apparent cause. That was- no, it's never done that before. So again, what's the source? And it's always when she's anxious and nervous and you know, kind of wired. And it's-
 

@@ -1060,7 +1060,13 @@ I'm calling from... This is John calling from Wilber, Nebraska.
 Yes, sir.
 
 [00:57:19] Caller 14 (John):  
-Listen to KFAB. Of course. 50,000-watt blowtorch.
+Listen to KFAB.
+
+[00:57:20] Art Bell:  
+Of course.
+
+[00:57:20] Caller 14 (John):  
+That 50,000-watt blowtorch.
 
 [00:57:23] Art Bell:  
 It is from Omaha. I think it goes right over.
@@ -1201,7 +1207,13 @@ Hello, Art. How you doing? This is Stephen from Baton Rouge, Louisiana.
 Baton Rouge. All right.
 
 [01:02:07] Caller 16 (Stephen):  
-All right. Hey, I was a little off the subject tonight, but I just wanted to tell you about something I read in Popular Mechanics magazine. Yes. I don't know if you get that magazine.
+All right. Hey, I was a little off the subject tonight, but I just wanted to tell you about something I read in Popular Mechanics magazine.
+
+[01:02:17] Art Bell:  
+Yes.
+
+[01:02:17] Caller 16 (Stephen):  
+I don't know if you get that magazine.
 
 [01:02:19] Art Bell:  
 Oh, about what?
@@ -3024,10 +3036,22 @@ Well, I think a great human solution or skill we have to deal with all these pro
 Earthquakes in unreasonable places lately. Believe me, even even in the Dakotas, which is very weird.
 
 [02:36:15] Caller 40:  
-Now, now we have the Concord here at an air show that's supposed to draw a quarter of a million people. No kidding. Now, when it goes up there, does it do anything to the ozone? As far as you know,
+Now, now we have the Concord here at an air show that's supposed to draw a quarter of a million people.
+
+[02:36:20] Art Bell:  
+No kidding.
+
+[02:36:20] Caller 40:  
+Now, when it goes up there, does it do anything to the ozone, as far as you know?
 
 [02:36:27] Art Bell:  
-The ozone layer. That no, I don't believe that it does. I rode the Concord to Paris.
+I-
+
+[02:36:27] Caller 40:  
+The ozone layer, that is.
+
+[02:36:28] Art Bell:  
+No, I don't believe that it does. I rode the Concord to Paris.
 
 [02:36:33] Caller 40:  
 You did?

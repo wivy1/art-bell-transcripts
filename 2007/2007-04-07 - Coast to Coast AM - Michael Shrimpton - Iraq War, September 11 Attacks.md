@@ -116,7 +116,13 @@ How are you doing?
 Just spiffy.
 
 [00:30:34] Caller 4 (Roxanne):  
-Good. I wanted to excuse me. I wanted to mention about the cat food. Yes. But what you came up with is we don't have anywhere to go, we need someone in agriculture to take notice because we don't even know if this has gone into the mainstream of human food.
+Good. I wanted to- excuse me. I wanted to mention about the cat food.
+
+[00:30:41] Art Bell:  
+Yes.
+
+[00:30:41] Caller 4 (Roxanne):  
+But what you came up with is we don't have anywhere to go, we need someone in agriculture to take notice because we don't even know if this has gone into the mainstream of human food.
 
 [00:30:56] Art Bell:  
 Oh well, they're beginning to suggest that might even be the case. What we need is a national reporting center like the CDC or the FDA for animals. It's as simple as that. We need the truth. We need it quickly. And if this doesn't do it, I can't imagine what would.

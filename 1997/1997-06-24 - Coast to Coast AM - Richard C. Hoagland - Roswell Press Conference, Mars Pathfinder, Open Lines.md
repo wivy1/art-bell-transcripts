@@ -146,7 +146,13 @@ Ah, missing. Yeah, missing entirely. And what he said is, well, when we were res
 I didn't see. I saw excerpts of it.
 
 [00:32:53] Art Bell:  
-I see. Yeah, you really had to see the whole thing because the networks, of course, without mercy, chopped it all up.
+I see.
+
+[00:32:54] Caller 3 (Raymond):  
+Um, tha-
+
+[00:32:54] Art Bell:  
+Yeah, you really had to see the whole thing because the networks, of course, without mercy, chopped it all up.
 
 [00:33:01] Caller 3 (Raymond):  
 Well, Art, the shame of it is, is if somebody picks up a newspaper, sees this report without knowing their full history of it, they're going to say, "Well, that explains it."
@@ -164,7 +170,13 @@ I know. Well, I'm afraid it doesn't work.
 No, it certainly doesn't, Art.
 
 [00:33:18] Art Bell:  
-I mean, not even close. Not even for the ready to accept and dispense press.
+I mean, not even close.
+
+[00:33:20] Caller 3 (Raymond):  
+No.
+
+[00:33:20] Art Bell:  
+Not even for the ready to accept and dispense press.
 
 [00:33:25] Caller 3 (Raymond):  
 You're absolutely right.
@@ -263,7 +275,7 @@ Oh, do you?
 Yep.
 
 [00:36:14] Caller 5:  
-You wouldn't recommend him, is it? I was hoping you'd have him on your program someday.
+You wouldn't recommend him as a- I was hoping you'd have him on your program someday.
 
 [00:36:19] Art Bell:  
 No. He called up and threatened to sue me.

@@ -944,13 +944,19 @@ But this time I woke up out of a sleep and my very first experience with the rep
 Oh my God!
 
 [01:14:51] Pamela Stonebrooke:  
-Yeah, that's what I said, and that's when from blonde
+Yeah, that's what I said, and that's when I completely lost it.
 
 [01:14:53] Art Bell:  
-Surfer to from blonde surfer to reptilian.
+From blonde surfer to- from blonde surfer to reptilian?
 
-[01:14:56] Pamela Stonebrooke:  
-Yeah, it was. Oh. But the thing, but what they shapeshift, and I don't know how many other species do as well. It's possible that the greys do as well. Maybe the greys are reptilians or can shapeshift into.
+[01:14:57] Pamela Stonebrooke:  
+Yeah, it was, it was-
+
+[01:14:57] Art Bell:  
+Ugh.
+
+[01:14:58] Pamela Stonebrooke:  
+But the thing, but what they shapeshift, and I don't know how many other species do as well. It's possible that the greys do as well. Maybe the greys are reptilians or can shapeshift into.
 
 [01:15:10] Art Bell:  
 Oh my God! Then it's possible. Then you have to imagine it's possible that women who are meeting men all over the planet actually are meeting shapeshifters.

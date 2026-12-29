@@ -1035,10 +1035,13 @@ You know, I think-
 It'd be kind of kind of difficult at that time.
 
 [01:09:36] Captain Carl:  
-Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because on a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
+Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because on a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all.
+
+[01:10:11] Art Bell:  
+Mm-hmm.
 
 [01:10:12] Jose:  
-I would go the same way and think with that whole situation. It does awaken me a little bit more. I never thought I would see anything like that whatsoever. I've heard people say things, and you're very skeptic about what they say and what you see, and what they would do, but you just never know. And now you fly with a different perspective. You really do. You have a lot of fun. Actually, look up out there at night, especially at night now.
+Exactly. I would go the same way and think with that whole situation. It does awaken me a little bit more. I never thought I would see anything like that whatsoever. I've heard people say things, and you're very skeptic about what they say and what you see, and what they would do, but you just never know. And now you fly with a different perspective. You really do. You have a lot of fun. Actually, look up out there at night, especially at night now.
 
 [01:10:46] Art Bell:  
 It might do you both good to know that the air traffic control. I asked the air traffic controller that we had on in the first hour if there was any official channel for him to report this to within the federal government. He works for the federal government. He said no. There really isn't.
@@ -1749,7 +1752,7 @@ But at the very fact that you could stand roughly at your moment of death and lo
 Yes, as a probable future. Yeah.
 
 [02:13:47] Art Bell:  
-Yeah.
+Yeah, yeah.
 
 [02:13:48] Edward A. Dames:  
 And it's tautological in nature. It's a paradox because by me doing that, if that's preordained, then I already know what the system knows, what I'm going to do, and what decisions I will make.
@@ -2159,13 +2162,13 @@ No, not not in the near future. In the out years. Yes.
 In the out years. So if you're able to look way out, there is a time when mankind actually does begin to spiritually evolve.
 
 [02:44:21] Edward A. Dames:  
-Yes, what's left of mankind? Yes,
+Yes. What's left of mankind, yes.
 
 [02:44:24] Art Bell:  
-Rebuilds and
+What's left-
 
-[02:44:25] Edward A. Dames:  
-Evolves.
+[02:44:24] Edward A. Dames:  
+Rebuilds and evolves.
 
 [02:44:26] Art Bell:  
 And what's left is is a pretty small sample compared to what we carry now.

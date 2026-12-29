@@ -923,7 +923,13 @@ You and I did a show. What on the seventeenth, right?
 Don't pin me down to dates. I guess.
 
 [01:42:18] Richard C. Hoagland:  
-Yeah. Well, dates are important here, and I had picked that time with your, you know, concurrence, because I wanted to get it on record before the nineteenth, which was the last time that NASA would be able to uplink data for this midcourse.
+Yeah. Well, dates are important here, and I had picked that time with your, you know, concurrence, because I wanted to get it on record before the nineteenth, which was the last time that NASA would be able to uplink data
+
+[01:42:32] Art Bell:  
+Oh.
+
+[01:42:33] Richard C. Hoagland:  
+for this midcourse.
 
 [01:42:34] Art Bell:  
 That's correct. Yes.

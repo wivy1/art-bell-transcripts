@@ -113,7 +113,13 @@ You want to get in? Well, I would. And you're 48 years old.
 Yes, sir.
 
 [00:26:32] Art Bell:  
-I wonder if you're past the age where they will take you or not. I'm honestly not sure, but you can sure give it a try. Have you been in before?
+I wonder if you're past the age where they will take you or not.
+
+[00:26:36] Caller 3:  
+Well-
+
+[00:26:36] Art Bell:  
+I'm honestly not sure, but you can sure give it a sh- a try. Have you been in before?
 
 [00:26:40] Caller 3:  
 I have not. However, I was named as an Air Force Academy alternate when I applied there back out of high school.
@@ -936,7 +942,7 @@ I just wanted to, I guess, somebody or just with Dr. Strassman earlier, and just
 Well, it's so much lesser known. I've never heard of it. What is it?
 
 [01:27:18] Caller 15 (Corey):  
-Well, it's a plant. It's a sage. It's of the Salvia genus or the Salvia family, and it's been used by like by shamans in Mexico for hundreds of years. And I mean, it's been used for those purposes. But it's I don't know. It's supposedly the most potent psychotropic known to man. And anyway, it's like I'll cut to the chase. Like I had a friend that had done it several times and had some pretty crazy experiences, and I took one hit from a water pipe of it, and I don't even know how to explain. Like it took me a while. Like I don't know. The whole thing lasted probably like in this dimension about 10 minutes, but in my head it probably took several hours. But I took a hit, and I went to set the water pipe down, and I just felt an explosion, and it took me a minute to regain myself, and I don't know. It was I would explain it like I mean I was totally in another time and another place. I'm I went through the whole I don't know like fractal repeating images of myself and stuff, and then I totally relived some crazy moments from my childhood. Like I was actually part of I don't know. It was kind of strange. Like I was seeing my mom talking to myself as a child, and she was just talking about-I mean, just repeating the same line, like "you kids don't know what you're playing with," and like, I don't know-it was really weird.
+Well, it's a plant. It's a sage. It's of the Salvia genus or the Salvia family, and it's been used by like by shamans in Mexico for hundreds of years. And I mean, it's been used for those purposes. But it's I don't know. It's supposedly the most potent psychotropic known to man. And anyway, it's like I'll cut to the chase. Like I had a friend that had done it several times and had some pretty crazy experiences, and I took one hit from a water pipe of it, and I don't even know how to explain. Like it took me a while. Like I don't know. The whole thing lasted probably like in this dimension about 10 minutes, but in my head it probably took several hours. But I took a hit, and I went to set the water pipe down, and I just felt an explosion, and it took me a minute to regain myself, and I don't know. It was I would explain it like I mean I was totally in another time and another place. I'm I went through the whole I don't know like fractal repeating images of myself and stuff, and then I totally relived some crazy moments from my childhood. Like I was actually part of I don't know. It was kind of strange. Like I was seeing my mom talking to myself as a child, and she was just talking about-I mean, just repeating the same line, like "you kids don't know what you're playing with," and like, I don't know-it was really weird and took me a while.
 
 [01:28:39] Art Bell:  
 Did it scare you?

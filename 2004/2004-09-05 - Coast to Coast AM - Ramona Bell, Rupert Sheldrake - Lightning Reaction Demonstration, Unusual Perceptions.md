@@ -727,7 +727,19 @@ It's pretty implausible when you consider the dogs on a daily basis responding t
 Okay.
 
 [01:16:58] Rupert Sheldrake:  
-So I think it would be very unlikely that on the occasions I was involved through paging her, it was responding to me rather than her. Yes. Dogs, after all, normally respond to only to one or two people-the people they're closest to-and although I know the dog, it's not particularly close to me.
+So I think it would be very unlikely that on the occasions I was involved through paging her, it was responding to me rather than her.
+
+[01:17:07] Art Bell:  
+Yes, well, the-
+
+[01:17:07] Rupert Sheldrake:  
+And dogs, after all, normally respond to only to one or two people-the people they're closest to.
+
+[01:17:12] Art Bell:  
+Mm-hmm.
+
+[01:17:12] Rupert Sheldrake:  
+And although I know the dog, it's not particularly close to me.
 
 [01:17:16] Art Bell:  
 The reason that I asked the question was because of the Princeton experiments, and the graph four hours prior to nine eleven, there was this gigantic spike four hours before nine eleven. In, in Prin- at, you know, are you aware, I'm sure you are, of what-
@@ -757,7 +769,13 @@ Well, I know we checked up. I and David Brown, who works with me in California. 
 I see.
 
 [01:19:29] Rupert Sheldrake:  
-So I'm not sure that it's that reliable a method. Partly because it's such a blunt way of measuring things-lost dogs and cats. Yes. I mean, it's an ingenious idea. I wanted Berkland's theory to be true and to be generally applicable, but we couldn't really confirm it. I think in one case it worked, but it's not a very reliable method. A much more reliable method for California would be to have a free phone number, say a one-eight-hundred number, one-eight-hundred Pet Quake, and have people ring in if they notice unusual behavior in their pets. You could do it with an internet site as well. So it would be quite possible, and by involving large numbers of people, to get a very good tracking of animal behavior on an ongoing basis. It wouldn't cost much, and I think it could be really effective.
+So I'm not sure that it's that reliable a method. Partly because it's such a blunt way of measuring things-lost dogs and cats.
+
+[01:19:37] Art Bell:  
+Yes.
+
+[01:19:37] Rupert Sheldrake:  
+I mean, it's an ingenious idea. I wanted Berkland's theory to be true and to be generally applicable, but we couldn't really confirm it. I think in one case it worked, but it's not a very reliable method. A much more reliable method for California would be to have a free phone number, say a one-eight-hundred number, one-eight-hundred Pet Quake, and have people ring in if they notice unusual behavior in their pets. You could do it with an internet site as well. So it would be quite possible, and by involving large numbers of people, to get a very good tracking of animal behavior on an ongoing basis. It wouldn't cost much, and I think it could be really effective.
 
 [01:20:17] Art Bell:  
 What a very interesting idea! Very interesting idea. One eight hundred. My pet's nervous, or something. Petquake! Yeah, petquake. There you go.

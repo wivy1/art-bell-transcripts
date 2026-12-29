@@ -446,7 +446,13 @@ Yeah. By the way, when they did this first rescue, it was- the chill was 144 bel
 That was the wind chill. Yes.
 
 [00:34:00] Art Bell:  
-That's right. So this really was life-threatening to get all of this done. And for him, on both occasions, not to say one gracious word about all these people who really risked their lives.
+That's right. So this really was life-threatening to get all of this done on-
+
+[00:34:03] Richard C. Hoagland:  
+And for him not to say one gracious word about all these people who really risked their lives.
+
+[00:34:04] Art Bell:  
+On both- on both occasions.
 
 [00:34:09] Richard C. Hoagland:  
 You know, there was a nurse on the plane. Apparently, there was a doctor brought in, Betty Carlisle, who substituted for him. She was from McMurdo, and he just walks away and says to Tuchman, "I'll talk about this later." Bizarre. Now this leads, however, into another major breakthrough we had today, which is we now have a confirmed on-the-record source that something has been going on in Antarctica that you and I did not know about that we apparently have been paying for for years, which is part of our scenario.

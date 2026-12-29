@@ -1513,11 +1513,11 @@ Not the oozing out of the walls.
 [01:35:25] George Lutz:  
 That was it. It's one of those things that, in fact, is sometimes, in my mind, at least, stranger than fiction. What really happened that I think they tried to draw that from. What really happened in the house was that there were keyholes, old, old-style doors. This is a house that was built in the '30s and it had old-style keyholes.
 
-[01:35:48] Art Bell:  
+[01:35:45] Art Bell:  
 I remember them. Yes.
 
-[01:35:49] George Lutz:  
-They had. We had drips that got longer and longer. They were black. They were almost like an epoxy. And the longer we were in the house, the longer the drips came out of certain keyholes in the second and third floor.
+[01:35:45] George Lutz:  
+And- They had- We had drips that got longer and longer. They were black. They were almost like an epoxy. And the longer we were in the house, the longer the drips came out of certain keyholes in the second and third floor.
 
 [01:36:00] Art Bell:  
 Oh, so there was some basis in truth.

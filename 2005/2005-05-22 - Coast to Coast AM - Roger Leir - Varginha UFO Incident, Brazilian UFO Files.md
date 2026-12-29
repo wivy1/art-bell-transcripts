@@ -1114,10 +1114,16 @@ Now, is there anything in all of this? Does that remind you anything, Art?
 Oh.
 
 [01:35:06] Roger Leir:  
-Did you ever hear what the symptomatology of an Ebola infection?
+Did you ever hear what the symptomatology of an Ebola infection was?
 
 [01:35:10] Art Bell:  
-Yeah, I was going to say that or Marburg, something like that, some sort of bleed out. Yeah, gee, I don't know where to begin here. What was done with his body?
+Yeah, I was going to say that or Marburg, something like that.
+
+[01:35:14] Roger Leir:  
+Yep.
+
+[01:35:14] Art Bell:  
+Some sort of bleed out. Yeah, gee, I don't know where to begin here. What was done with his body?
 
 [01:35:27] Roger Leir:  
 Well, it was supposedly buried, and they're trying to get the body interned. But guess what? They're having a lot of difficulty doing that, and I've got a sneaking suspicion there is no body, because you know, not just trying to keep the fact that maybe a UFO crashed with alien beings running around town, but maybe one of them had a terrible viral infection, an Ebola-like infection. Don't you think that's a good reason to put the hat on this? My God, you have scared everybody to death.
@@ -1768,7 +1774,13 @@ Yes, everything was eventually wound up at the University of Campinas, which is 
 Huh. And I suppose that's where everything terminates, more or less, once the U.S. gets involved.
 
 [02:28:00] Roger Leir:  
-Yes, yes, and there we know also from other testimony that an autopsy was done, and we know who did it-a very famous Brazilian pathologist by the name of Badan Palhares. He, if you remember, was the-
+Yes, yes, and there we know also from other testimony that an autopsy was done.
+
+[02:28:09] Art Bell:  
+Hmm.
+
+[02:28:09] Roger Leir:  
+And we know who did it-a very famous Brazilian pathologist by the name of Badan Palhares. He, if you remember, was the-
 
 [02:28:22] Art Bell:  
 How do we know he did the autopsy?

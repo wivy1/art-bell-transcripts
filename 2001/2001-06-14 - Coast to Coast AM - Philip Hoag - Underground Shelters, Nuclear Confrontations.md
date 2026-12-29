@@ -149,7 +149,13 @@ Let's talk about moving the Earth.
 Okay.
 
 [00:28:17] Caller 3 (Dan):  
-First of all, the Earth and the Moon are a two-body system. That's why. Right. Run your comet up and down, north south, directly between them.
+First of all, the Earth and the Moon are a two-body system.
+
+[00:28:21] Art Bell:  
+That's what I thought.
+
+[00:28:21] Caller 3 (Dan):  
+Run your comet up and down, north south, directly between them.
 
 [00:28:25] Art Bell:  
 Isn't that why we have? Yeah, but isn't that why we have tides and stuff? Because of the moon.
@@ -266,7 +272,13 @@ The messenger boy.
 I've been taking my information from the crop circles and giving it to the U.S. government.
 
 [00:30:56] Art Bell:  
-Messenger 666, right? That's what we'll call you. All right, thanks. Yeah, I remember him now. He's the guy who has decided and has received messages from God via the crop circles about what's going to happen. First-time caller line, you are on the air. Good evening.
+Messenger 666, right?
+
+[00:30:59] Caller 3 (Dan):  
+Yeah.
+
+[00:30:59] Art Bell:  
+That's what we'll call you. All right, thanks. Yeah, I remember him now. He's the guy who has decided and has received messages from God via the crop circles about what's going to happen. First-time caller line, you are on the air. Good evening.
 
 [00:31:18] Caller 4 (Red):  
 Hey, this is Red listening to you on screaming audio.
@@ -1400,10 +1412,10 @@ Well, I think it's in military strategy. It's pretty well established that in an
 Houston. I was going to let Buffalo go, but my God, Houston.
 
 [01:32:12] Philip Hoag:  
-Arum? No.
+Pahrump? No.
 
 [01:32:14] Art Bell:  
-Trump. Let's get to that quickly. All right. Well, so you think it would be a slow and steady escalation like that? I don't think there'd be many of those. You know, once Buffalo went, the political pressure, frankly, I mean, it's the home of the Bills, for God's sake. We'd smash them, and then they'd smash us, and then there would be On the Beach, and there might be a few subs running around out there for a while, and then people slowly dying in the southern hemispheres eventually, and that'd be all over.
+Pahrump. They'd get to that quickly. All right. Well, so you think it would be a slow and steady escalation like that? I don't think there'd be many of those. You know, once Buffalo went, the political pressure, frankly, I mean, it's the home of the Bills, for God's sake. We'd smash them, and then they'd smash us, and then there would be On the Beach, and there might be a few subs running around out there for a while, and then people slowly dying in the southern hemispheres eventually, and that'd be all over.
 
 [01:32:44] Philip Hoag:  
 But you need to realize there's a lot of disinformation out there from the unilateral disarmament groups that want to suggest that the planet would be sterilized by nuclear war, and that just is not the case.
@@ -1940,7 +1952,7 @@ I got one last thing.
 Yeah.
 
 [02:18:22] Caller 13 (Steve):  
-Can you get somebody? I haven't heard for a while since you've been back. But can you get somebody, a guest, that will talk about some of these new weapons that no- I haven't heard anybody talk about them. And I know they're out there, nano stuff like nanobots
+Can you, can you get somebody? I haven't heard for a while since you've been back. But can you get somebody, a guest, that will talk about some of these new weapons that no- I haven't heard anybody talk about them. And I know they're out there, nano stuff like nanobots
 
 [02:18:36] Art Bell:  
 Oh, yes. Oh, yes.

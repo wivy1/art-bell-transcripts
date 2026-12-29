@@ -83,10 +83,16 @@ Oh yes, sir.
 Yeah,
 
 [00:16:29] Art Bell:  
-I've truck driver, right?
+You're a truck driver, right?
 
 [00:16:31] Caller 2:  
-I am a truck driver. Yeah. And you're from just a little bit east of Amarillo and west of Oklahoma City.
+I am a truck driver. Yeah.
+
+[00:16:32] Art Bell:  
+Uh-huh.
+
+[00:16:33] Caller 2:  
+And you're from just a little bit east of Amarillo and west of Oklahoma City.
 
 [00:16:37] Art Bell:  
 Yes, sir.
@@ -701,7 +707,19 @@ I would like to say it's really strange, but I've seen it now several times here
 Okay.
 
 [00:39:18] Art Bell:  
-So strange or unusual, but not too weird for this area. We do live in a strange area. Oh yeah. Yeah. All right, sir. I appreciate the report.
+So strange or unusual, but not too weird for this area. We do live in a strange area.
+
+[00:39:23] Caller 9:  
+Oh yeah. Oh yeah.
+
+[00:39:24] Art Bell:  
+Oh yeah.
+
+[00:39:25] Caller 9:  
+Yeah.
+
+[00:39:25] Art Bell:  
+All right, sir. I appreciate the report.
 
 [00:39:27] Caller 9:  
 Thanks a lot.
@@ -1520,7 +1538,19 @@ And that we would have this, you know, this market, the beginning of this market
 You are confident you didn't cause it, right?
 
 [01:42:58] Sean David Morton:  
-I, you know, I am not. I'm telling you, this show, we say stuff on this show. I know. Days later, we see it all over the front page of the headlines. I know. It weirds me out. I don't know if we're actually enforcing the hologram or what it is we're doing. But anyway, the idea behind this is that I'd said that 2001 was going to be completely unstable. Numerologically, it's a three year, and in all three years numerologically, there have been crashes in the market, giant companies making ridiculous decisions. It's the number of the child. It's the you know one is sort of is the masculine, two is the feminine, the three represents the combination of the masculine and feminine, the child force, if you will. Whereas four coming up 2002 is a building year. It goes from the triangle to the four squares, like the foundation of a pyramid. And so, economically speaking, we're going to see we're continuing to see this flat period where they're doing the research now, they're laying down the technology, and then it's and then in the spring of this next year, and I think this is all going to coincide with at least the ending of the first phase of what's going on with Afghanistan and Osama bin Laden and his death slash execution with the release of some amazing things in the market, which also means, by the way, that the NFC will win the Super Bowl. So it's going to be Rams and Raiders.
+I, you know, I am not. I'm telling you, this show, we say stuff on this show.
+
+[01:43:05] Art Bell:  
+I know.
+
+[01:43:05] Sean David Morton:  
+Days later, we see it all over the front page of the headlines.
+
+[01:43:08] Art Bell:  
+I know.
+
+[01:43:08] Sean David Morton:  
+It weirds me out. I don't know if we're actually enforcing the hologram or what it is we're doing. But anyway, the idea behind this is that I'd said that 2001 was going to be completely unstable. Numerologically, it's a three year, and in all three years numerologically, there have been crashes in the market, giant companies making ridiculous decisions. It's the number of the child. It's the you know one is sort of is the masculine, two is the feminine, the three represents the combination of the masculine and feminine, the child force, if you will. Whereas four coming up 2002 is a building year. It goes from the triangle to the four squares, like the foundation of a pyramid. And so, economically speaking, we're going to see we're continuing to see this flat period where they're doing the research now, they're laying down the technology, and then it's and then in the spring of this next year, and I think this is all going to coincide with at least the ending of the first phase of what's going on with Afghanistan and Osama bin Laden and his death slash execution with the release of some amazing things in the market, which also means, by the way, that the NFC will win the Super Bowl. So it's going to be Rams and Raiders.
 
 [01:44:24] Art Bell:  
 All right. So this is what it boils down to is by spring. This is the Morton buy signal, right?
