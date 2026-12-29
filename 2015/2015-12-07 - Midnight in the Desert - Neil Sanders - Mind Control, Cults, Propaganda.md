@@ -1207,7 +1207,13 @@ To a chimpanzee, it could.
 Yeah, that's what I said.
 
 [01:55:00] Neil Sanders:  
-Yeah, yeah, absolutely. And I'll tell you for why. If you look at John, John's just got promotion. Well, how did John get promotion? Well, if I watch how he acts and copy how he acts, I might get promotion. If John's made fire, how did he do that? If I copy John, I can make fire, and that's why people are so obsessed with like celebrities and gossip because they're deemed the alpha males or the alpha people within our society. So subconsciously, you're trying to glean information to make yourself more in quotes successful. So when you're doing stuff like that with Facebook, it's more potent to your psyche than you would realize. So you put down a post, say you get a load of likes, that's marvelous. You get a massive rush of dopamine or whatever, just like gambling. You get nobody responds to it. All of a sudden, you feel terrible. Well, here's an interesting thing, Art. What you might try and do is you might try and cater your output. You might go, well, that post seems to get more response. That paints me as a nicer person. I'm going to do that rather than the stuff that I was trying previously. Now here's where it gets horrible, right? Okay, two points. A. Most people, for want of a better phrase, lie on Facebook. They post the most flattering photo. No, you know they give down the highlights, the edited highlights. You lie by omission.
+Yeah, yeah, absolutely. And I'll tell you for why. If you look at John, John's just got promotion. Well, how did John get promotion? Well, if I watch how he acts and copy how he acts, I might get promotion. If John's made fire, how did he do that? If I copy John, I can make fire, and that's why people are so obsessed with like celebrities and gossip because they're deemed the alpha males or the alpha people within our society. So subconsciously, you're trying to glean information to make yourself more in quotes successful. So when you're doing stuff like that with Facebook, it's more potent to your psyche than you would realize. So you put down a post, say you get a load of likes, that's marvelous. You get a massive rush of dopamine or whatever, just like gambling. You get nobody responds to it. All of a sudden, you feel terrible. Well, here's an interesting thing, Art. What you might try and do is you might try and cater your output. You might go, well, that post seems to get more response. That paints me as a nicer person. I'm going to do that rather than the stuff that I was trying previously. Now here's where it gets horrible, right? Okay, two points. A. Most people, for want of a better phrase, lie on Facebook. They post the most flattering photo.
+
+[01:56:13] Art Bell:  
+No. No.
+
+[01:56:14] Neil Sanders:  
+You know, they give down the highlights, the edited highlights. You lie by omission.
 
 [01:56:19] Art Bell:  
 Oh no, Neil, you're ruining it for me. Really?

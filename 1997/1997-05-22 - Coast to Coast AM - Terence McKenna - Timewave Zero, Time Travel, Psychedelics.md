@@ -1585,7 +1585,13 @@ Well, I just like to say...
 That is not to condone it.
 
 [02:26:35] Caller 13 (Don):  
-Yeah. Okay. I just want to say that the his idea and also the remote viewers' idea of this thing about this new age coming in 2012 or whatever it's bunk. Do you? I just think it's bunk.
+Yeah. Okay. I just want to say that the his idea and also the remote viewers' idea of this thing about this new age coming in 2012 or whatever it's bunk.
+
+[02:26:49] Art Bell:  
+Do you?
+
+[02:26:50] Caller 13 (Don):  
+I just think it's bunk.
 
 [02:26:51] Art Bell:  
 Really?

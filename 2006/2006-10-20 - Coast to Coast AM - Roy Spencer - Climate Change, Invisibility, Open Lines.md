@@ -1157,7 +1157,10 @@ I have three PhDs and a member of council for relations.
 Your book smarts don't mean nothing to me, Mister PhD.
 
 [01:33:07] Caller 13 (Timothy):  
-I'm a philosopher, and my brains aren't going to mean a darn thing. When Dr. Hansen projects upon you for your -
+I'm a philosopher, and I have a -
+
+[01:33:10] J.C.:  
+Your big brains aren't going to mean a darn thing when you're up in the - when God passes judgment upon you for your -
 
 [01:33:16] Art Bell:  
 Wait a minute, wait a minute, one at a time here, J.C. Give the guy a chance.
