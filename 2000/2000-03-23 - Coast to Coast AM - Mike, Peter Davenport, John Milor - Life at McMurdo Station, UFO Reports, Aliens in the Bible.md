@@ -986,7 +986,13 @@ So, in other words, an ongoing dialogue or a request for one
 That would be one indicator. Yeah, definitely. Or say if somebody contacted a spirit through a Ouija board. Well, that's a type of necromancy. That's where you're reaching out, and it wouldn't have to be a Ouija board. There's tons of things that are out there, and they're waiting for you to throw sticks on the ground or whatever it may be to reach out to them, and they're on it.
 
 [01:18:04] Art Bell:  
-Look, a long time now, John, I thought, when you even mentally open yourself to the possibility of this kind of thing, then you might as well be playing with a Ouija board because your door is open and something might walk through.
+Look, a long time now, John, I thought, when you even mentally open yourself to the-
+
+[01:18:14] John Milor:  
+That's right.
+
+[01:18:14] Art Bell:  
+To the possibility of this kind of thing, then you might as well be playing with a Ouija board because your door is open and something might walk through.
 
 [01:18:25] John Milor:  
 Right. Well, there's a difference between opening yourself up and opening yourself up to deception. You can have your eyes open and look and see what's going on around you. I mean, if you're sitting on your couch watching TV and a spirit pops up in front of you, and you just happen to see it, that doesn't mean that there's anything wrong with you or that you did anything wrong. Right. It happens, you know, and that kind of stuff happens.

@@ -591,19 +591,22 @@ Well, we did have the laissez passer. The thing is, you can't leave that country
 So how'd you get out?
 
 [01:03:57] Matthew Alper:  
-These people paid cousins of theirs to like walk us through the jungles, like you know, just crossing the invisible borders with the machetes and the jungle.
+These people paid cousins of theirs to like walk us through the jungles, like you know, just crossing the invisible borders with the machetes in the middle of the night.
 
-[01:04:05] Art Bell:  
-Oh, really?
+[01:04:04] Art Bell:  
+Through- you went through the jung- Oh, really?
 
 [01:04:06] Matthew Alper:  
-Yeah, yeah. It was scary. Said you know that there are border snipers and you know keep it down.
+Yeah, yeah. It was scary. They said, you know, that there are border snipers and you know keep it down.
 
 [01:04:14] Art Bell:  
 Oh God!
 
-[01:04:17] Art Bell:  
-It's pay for the trip. All right, let's dig in now. And if you would, a lot of the audience, believe it or not, will not have heard your thesis. They don't understand what you mean by the God part of the brain. So lay it out.
+[01:04:17] Matthew Alper:  
+It paid for the trip.
+
+[01:04:19] Art Bell:  
+All right, let's dig in now. And if you would, a lot of the audience, believe it or not, will not have heard your thesis. They don't understand what you mean by the God part of the brain. So lay it out.
 
 [01:04:31] Matthew Alper:  
 Okay, just to give a basic overview, what I'm hypothesizing is that essentially that spirituality is a genetically inherited trait, that the human animal is wired to be spiritual, and that this represents the consequence of an evolutionary adaptation that emerged in our species as a coping mechanism that enabled us to survive our unique aware of our own deaths. So that basically, all religion is the consequence of an impulse that we're born with to make us believe in some kind of higher being, and through the existence of this higher being, of this spiritual realm, something that every culture from the beginning of our species has believed in, which again I'm suggesting is more than just a coincidence. That it has to do with you know our essential wiring, and again we're wired to believe in. Well, there are three universal components to this inherent belief system. One is a belief in a higher force or power,
@@ -1146,7 +1149,13 @@ Not not in all of my exploration of books on social and cultural anthropology, w
 That's a strong argument. That's a terribly strong argument. And if God were the same God, why then the people down in the deep Amazon should be talking about Jesus and?
 
 [01:29:34] Matthew Alper:  
-That's right. Why if there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
+That's right. Why-
+
+[01:29:35] Art Bell:  
+They're not.
+
+[01:29:35] Matthew Alper:  
+If there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
 
 [01:29:56] Art Bell:  
 Yeah, there are a lot of people killed in His name.
@@ -1503,7 +1512,13 @@ Number.
 And it wasn't because like I felt like well hey you know there's no God so why not blow him up, and I guess a because I've decided that it brings me the most joy as an individual to spread the least harm, I suppose. So, you know, you deal with your frustration and you try and adopt the philosophy, you know, thou shalt not blow up thy neighbor. And it's not because you think you'll be punished in the eternal afterlife, but just because it makes for a nicer place to live in when everyone's not blowing everyone up. And that's basically it. It's you could call it even selfish, but I know that if I acted on my primitive impulses and so did my neighbors, none of us would survive, and it would be a wicked and painful and insufferable world.
 
 [01:58:24] Art Bell:  
-So the tribal instinct, really, right?
+So the tribal instinct, really.
+
+[01:58:26] Matthew Alper:  
+Mm-hmm.
+
+[01:58:27] Art Bell:  
+Right?
 
 [01:58:28] Matthew Alper:  
 Mm-hmm.
@@ -1527,7 +1542,13 @@ Here's Arthur from Cambridge, Massachusetts, who asks. Before we go to the phone
 We, as we know, they exist as relative terms. I mean, this is what 20th century physics has been telling us that something we took for granted as an absolute is really not an absolute. It's a human perception, and it's relative to our perception of reality, and not indicative of anything absolute.
 
 [02:04:42] Art Bell:  
-Well, then I would imagine you suspect ultimately travel to distant galaxies, even time travel, might be possible.
+Well, then I would imagine you suspect ultimately-
+
+[02:04:46] Matthew Alper:  
+Mm-hmm.
+
+[02:04:47] Art Bell:  
+Travel to distant galaxies, even time travel, might be possible.
 
 [02:04:54] Matthew Alper:  
 I don't think I said that.

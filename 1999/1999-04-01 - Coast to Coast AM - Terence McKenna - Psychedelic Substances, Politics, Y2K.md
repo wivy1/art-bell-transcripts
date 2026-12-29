@@ -123,7 +123,19 @@ It's certainly true. You know, the stereo- of the cannabis enthusiast can't thin
 Ah, that's quite true. Do you think that it would be fair to suggest - it would be certainly something that probably get us in a lot of trouble - but that there are some hallucinogenic drugs that do, in fact, give people legitimate - underline that word - insights that they would otherwise perhaps not realize?
 
 [00:20:10] Terence McKenna:  
-Oh, absolutely. I mean, you give me a lead-in to talk about one of the things I'm doing at the moment, which is after a conference in Mexico on hallucinogenic botany this year, a couple of friends of mine and I decided to organize a conference on the theme you just stated, the conference on the creative process and hallucinogenic substances, because there's a huge amount of the art, design, and fashion world that has for years been using these things to fuel the engines of creativity, but it's all been in the closet and very-
+Oh, absolutely. I mean, you give me a lead-in to talk about one of the things I'm doing at the moment, which is after a conference in Mexico on hallucinogenic botany this year, a couple of friends of mine and I decided to organize a conference on the theme you just stated, the conference on the creative process and hallucinogenic substances, because there's a huge amount of the art, design, and fashion world that has for years been using these things to fuel the engines of creativity,
+
+[00:20:47] Art Bell:  
+Precisely.
+
+[00:20:47] Terence McKenna:  
+but it's all been in the closet
+
+[00:20:49] Art Bell:  
+Okay.
+
+[00:20:49] Terence McKenna:  
+and very-
 
 [00:20:50] Art Bell:  
 Well, listen, we're at the bottom of the hour. We'll pick up on this when we come back. Terence McKenna in Hawaii is my guest. This is Coast to Coast AM.

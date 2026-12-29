@@ -479,7 +479,7 @@ Yeah.
 And I have never seen this country in such a disastrous, torn two and two equals three condition in my life. I mean, we are just an absolute social mess at the moment. And if I had to guess, based on present behavior and circumstances in America, the meteor's coming on.
 
 [00:35:47] Lori Toye:  
-Well, it's that old saying from the Hawaiian Kahuna: "Energy goes where attention flows." And we've been putting a lot of energy into
+Well, it's that old saying from the Hawaiian Kahuna: "Energy goes where attention flows." And we've been putting a lot of energy into chaos.
 
 [00:36:00] Art Bell:  
 Chaos. That's right. Drive-by shootings. Children who no longer care about themselves nor the life of others take life without a thought, without a conscious thought about it. The blank stare of those who have not much inside to care about or live for, and there's a lot of that around right now.
@@ -911,7 +911,13 @@ Yeah, and you know, it's interesting because I have studied a lot of the differe
 Very interesting. So was I, Lori.
 
 [01:01:15] Lori Toye:  
-Were you? Great. And I love religions. I think they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
+Were you?
+
+[01:01:15] Art Bell:  
+Yeah.
+
+[01:01:16] Lori Toye:  
+Great. And I love religions. I think they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
 
 [01:01:36] Caller 3:  
 All right. You said that you were a professional woman earlier in the day, earlier in the show. What type of professional woman were you?
@@ -1691,7 +1697,13 @@ And you know, I think you're bringing up something really good because I do ques
 Yeah. In other words, I keep hoping Ed McMahon's going to show up at my door, and I keep sending it in hopefully, but Ed hasn't been there yet.
 
 [01:42:37] Lori Toye:  
-Right. Exactly. Right. In fact, before we even released the map, I spent a good two months alone debating about the ramification of doing this.
+Right.
+
+[01:42:38] Caller 17 (Dino):  
+Exactly.
+
+[01:42:38] Lori Toye:  
+Right. In fact, before we even released the map, I spent a good two months alone debating about the ramification of doing this.
 
 Of course, I was encouraged by a lot of friends to put the information out. I had already been invited to go and give lectures, and there were free lectures, you know, around the states with the material. People had such a desire to hear the information and correlate it with other information that they had been getting too.
 

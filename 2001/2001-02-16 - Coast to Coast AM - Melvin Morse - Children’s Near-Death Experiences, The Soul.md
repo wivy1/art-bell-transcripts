@@ -719,7 +719,13 @@ That's right.
 Or that you know that we're actually patterns of energy that can be interpreted. You know, we think we're so solid. We think of ourselves as a biological machine, and nothing could be further from the truth. You know, the distance between the molecules in our body is greater than the distances between the planets. You know, we're really patterns of energy embedded in greater patterns of energy, and when you understand that, then you can understand the mechanism of how our brain can communicate with this you know greater reality because it's just we're just patterns of energy resonating with this greater one, and so then you can understand things like how a comatose brain could possibly be seeing and hearing things, because even though it has no energy itself, it's tapping into an energy source you know that's outside the body.
 
 [00:50:27] Art Bell:  
-Fine. All right. Answer this for me. Because I've done this radio program so long now, so many years, I have interviewed quite a number of people, including Sarah. We spoke of Sarah briefly before the program. My Sarah, that interview. I've talked to a number of people, doctor, who have had negative NDEs. Put straight on to you, they said they were. Sure. They said they went to hell.
+Fine. All right. Answer this for me. Because I've done this radio program so long now, so many years, I have interviewed quite a number of people, including Sarah. We spoke of Sarah briefly before the program. My Sarah, that interview. I've talked to a number of people, doctor, who have had negative NDEs. Put straight on to you, they said they were-
+
+[00:50:52] Melvin Morse:  
+Sure.
+
+[00:50:53] Art Bell:  
+They said they went to hell.
 
 [00:50:55] Melvin Morse:  
 Sure. Why not? I mean, of course. You know, the actual imagery of the experience comes from your own life, Art, and just to amplify your thought, I mean, let's think about near-death researchers just in this country. You look at the new age researchers, such as, you know, Ken Ring and such as that. Well, by and large, his subjects described very kind of new age type near-death experiences, floating out of their bodies, seeing a tunnel and the light, etc. Well, the negative experiences you talk about, you know, we would since you know the experience itself it comes from your own personal psychology. We would then predict that that would come from people who believe in heaven and hell. And sure enough, Maurice Rawlings, the Tennessee cardiologist.
@@ -1100,7 +1106,13 @@ Okay, fine. Take this one on then. I'm sure you know the story of the lady who r
 Yeah.
 
 [01:16:16] Art Bell:  
-She awakened. Have you? She had all the urgings that a young man would have.
+She awakened.
+
+[01:16:17] Melvin Morse:  
+Have you-
+
+[01:16:18] Art Bell:  
+She had all the urgings that a young man would have.
 
 [01:16:21] Melvin Morse:  
 Mm-hmm.
@@ -1403,7 +1415,13 @@ Yes, I've been hearing about that.
 So I think that you know the next step then is to take his apparatus and let's see whether people who have the induced God experience can communicate then, let's say, with the dead, or can demonstrate paranormal talents, or you know, I think once we start looking at those kinds of issues, that's going to be a lot more convincing to me. You know, most of the people that you interview on your show that communicate with the dead, you know, after all, you know, are professionals. I mean, they have kind of a bad track record in terms of being clever con men and such as that. I'm saying generically the field. Whereas if someone like Michael Persinger is able to, you know, take one of his college students, stimulate the right temporal lobe, and that college student discovers he can communicate with a dead relative, that would be very convincing to me. And that's what's exciting to me about my research is at least it points to new avenues of research. At least it looks at ways of trying to study these issues.
 
 [01:36:29] Art Bell:  
-Well, I start to become convinced when there is contemporary information relayed. That's what convinces me. Yeah. Otherwise, I'm kind of with you that an active human brain can probably draw from whatever source we care to name its own brain or an external source, as you theorize, memories of that person that I think sort of remain forever.
+Well, I start to become convinced when there is contemporary information relayed. That's what convinces me.
+
+[01:36:36] Melvin Morse:  
+Yeah, I agree.
+
+[01:36:36] Art Bell:  
+Otherwise, I'm kind of with you that an active human brain can probably draw from whatever source we care to name its own brain or an external source, as you theorize, memories of that person that I think sort of remain forever.
 
 [01:36:52] Melvin Morse:  
 Yeah.
@@ -1757,7 +1775,13 @@ Yeah.
 You know, I didn't know that there was evidence that something, some piece of energy or something, left our body when.
 
 [01:57:52] Art Bell:  
-Well, let me tell you a little story, and I'm going to have to ask Keith, my webmaster, to dig for it. I heard this as a sort of a myth for years that there had been a real medical study done, doctor. Well, long time ago. Well, it did study in Russia. Late 1800s, early 1900s. I can't remember. Yeah. Long time ago.
+Well, let me tell you a little story, and I'm going to have to ask Keith, my webmaster, to dig for it. I heard this as a sort of a myth for years that there had been a real medical study done, doctor. Well, long time ago. Well, it did study in Russia. Late 1800s, early 1900s. I can't remember.
+
+[01:58:13] Melvin Morse:  
+Yeah.
+
+[01:58:13] Art Bell:  
+Long time ago.
 
 [01:58:14] Melvin Morse:  
 Right.

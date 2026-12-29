@@ -97,7 +97,13 @@ Sure.
 To go out to the various sites, and you know it's just an indication of how much unusual activity we have at this time.
 
 [00:09:49] Art Bell:  
-I hear you, William. If people want to report activity and sightings to you, like you probably really need more reports, but how do they do that?
+I hear you, William. If people want to report activity and sightings to you,
+
+[00:09:54] William A. Lester Jr.:  
+Okay.
+
+[00:09:54] Art Bell:  
+like you probably really need more reports, but how do they do that?
 
 [00:09:58] William A. Lester Jr.:  
 Well, I'll give out a couple of phone numbers.

@@ -2309,7 +2309,13 @@ I don't know.
 Ah, that's where the break. I mean, I got to tell you that the emotional high (pun intended) of coming up with the answer to this and finding it was the answer to a whole series of mysteries going back to Lowell's time. It answers so many questions. That's why we've written this 32-page paper that we have published on Enterprise. You just go to `enterprisemission.com` or go through your website to us, and right at the very top, there's a big banner that says "Attention." You know, you're going to be swept away by the tides of Mars, and we explain in much more detail than we can tonight how this now answers so many extraordinary mysteries of Mars, including what happened to Mars' life.
 
 [01:45:52] Art Bell:  
-Okay, we'll answer it. Why do they have tides?
+Okay, we'll answer it.
+
+[01:45:53] Richard C. Hoagland:  
+Okay.
+
+[01:45:53] Art Bell:  
+Why do they have tides?
 
 [01:45:54] Richard C. Hoagland:  
 Why do they have tides? Because it has to be an echo. It has to be telling us about an ancient Mars, a condition, a situation, where Mars was close to a big object with good gravity, which maintained those tides.
@@ -2486,7 +2492,13 @@ There are two bulges in the crust and mantle of Mars that have never been explai
 Unless there was another big body there.
 
 [01:49:28] Richard C. Hoagland:  
-Unless yes, because what would happen over long periods of time, Art, is things get frozen in.
+Unless, yes, because
+
+[01:49:29] Art Bell:  
+Okay.
+
+[01:49:29] Richard C. Hoagland:  
+What would happen over long periods of time, Art, is things get frozen in.
 
 [01:49:35] Art Bell:  
 Right.

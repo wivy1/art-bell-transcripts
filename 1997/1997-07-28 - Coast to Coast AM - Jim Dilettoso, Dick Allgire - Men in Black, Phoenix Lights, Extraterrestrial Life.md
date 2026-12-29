@@ -578,10 +578,16 @@ Well, that's certainly one immediate question, isn't it?
 Yeah, I was listening the other night on your program on Dreamland, and it was very interesting. I don't know that I necessarily believe in the reincarnation between an animal for example, being an animal and then going to a person, and vice versa. I don't know that I believe in that interchange.
 
 [00:41:23] Art Bell:  
-Well, I've heard about a lot of hypnotic regression into past lives, and I have never yet heard of one that has regressed into, you know, a dog or a cat or a cow or something. So that that would tend to give support to that concept.
+Well, I've heard about a lot of hypnotic regression into past lives, and I have never yet heard of one that has regressed into, you know, a dog or a cat or a cow or something.
+
+[00:41:35] Caller 8 (Lisa):  
+Mm-hmm. Mm-hmm.
+
+[00:41:36] Art Bell:  
+So that that would tend to give support to that concept.
 
 [00:41:40] Caller 8 (Lisa):  
-Oh, absolutely! Yeah,
+Oh, absolutely! Yeah. Yeah.
 
 [00:41:42] Art Bell:  
 But nevertheless, if these animals have after lives and have some sort of substance that survives their physical death, then we need to rethink a lot of things about animals.
@@ -1556,7 +1562,7 @@ No. No, no, no. The bizmag was the second shipment, sir. These are Art's Parts.
 And have you tried to electrically?
 
 [01:21:25] Art Bell:  
-We've done all kinds of experiments. If you'll check my website, you'll see the a scanning electron microscope cross sections of them. You'll see full pictures of the parts.
+We've done all kinds of experiments. If you'll check my website, you'll see the elec- a scanning electron microscope cross sections of them. You'll see full pictures of the parts.
 
 [01:21:35] Caller 27 (Ricky):  
 The one particular test: have you tried to pass electricity from the magnesium to the bismuth?

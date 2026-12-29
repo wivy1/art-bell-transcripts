@@ -1064,7 +1064,13 @@ Yes, in fact, that's when I lost sight of it. I saw it when I was headed east. I
 Were there any other reports in your town to media or the police? Do you know?
 
 [00:37:00] Caller 6 (Reba):  
-This is a pretty small town, Art, and there is only one other gal that I've ever heard call from here, and I haven't heard her for quite a while. But I was hoping that she might have seen it. I not as far as I know. I we have a local paper that comes out once every Tuesday, and other than that, I don't have TV and I don't have computer. Or you would have heard from me for sure, and but I do have my radio that I rely on, so I didn't hear anything on the local news.
+This is a pretty small town, Art, and there is only one other gal that I've ever heard call from here, and I haven't heard her for quite a while. But I was hoping that she might have seen it. I not as far as I know. I we have a local paper that comes out once every Tuesday, and other than that, I don't have TV and I don't have computer. Or you would have heard from me for sure, and but I do have my radio that I rely on.
+
+[00:37:30] Art Bell:  
+All right. Well, your-
+
+[00:37:30] Caller 6 (Reba):  
+So I didn't hear anything on the local news.
 
 [00:37:33] Art Bell:  
 All right, your report is now on the air. Zillions have heard it.

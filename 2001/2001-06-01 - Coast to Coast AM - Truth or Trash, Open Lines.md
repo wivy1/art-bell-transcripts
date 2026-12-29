@@ -1261,7 +1261,13 @@ I was getting clammy.
 Yes.
 
 [00:59:38] Caller 22 (Nate):  
-I noticed that all a lot of the other people on the train were like really fidgety. Yeah. You might have gotten this email just recently too, but anyway. So to go on, they got real fidgety, pale looking. A woman, an older woman, started to cough and gag, and like was shaking, trembling to the point that one of the MBTA police came over to her and was like sitting with her, talking to her, and she'd say, "Oh, I'm okay. I'm okay."
+I noticed that all a lot of the other people on the train were like really fidgety.
+
+[00:59:43] Art Bell:  
+Yeah.
+
+[00:59:43] Caller 22 (Nate):  
+You might have gotten this email just recently too, but anyway. So to go on, they got real fidgety, pale looking. A woman, an older woman, started to cough and gag, and like was shaking, trembling to the point that one of the MBTA police came over to her and was like sitting with her, talking to her, and she'd say, "Oh, I'm okay. I'm okay."
 
 [01:00:04] Art Bell:  
 Okay, got to cut to the chase here.
@@ -1963,7 +1969,13 @@ All right. What do you say, truth or trash?
 I think that's the truth.
 
 [01:22:42] Art Bell:  
-Use the ring of truth. Yep. Okay. Thank you very much. One more truth, and we're there. Hello there, on the wildcard line. You're on the air. Where are you, and what is your name?
+Use the ring of truth.
+
+[01:22:43] Caller 36 (Inga):  
+Yep.
+
+[01:22:44] Art Bell:  
+Okay. Thank you very much. One more truth, and we're there. Hello there, on the wildcard line. You're on the air. Where are you, and what is your name?
 
 [01:22:53] Caller 37 (Steve):  
 Steve in Phoenix.

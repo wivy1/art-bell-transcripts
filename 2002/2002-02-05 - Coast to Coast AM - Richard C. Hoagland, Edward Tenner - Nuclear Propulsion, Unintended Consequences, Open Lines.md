@@ -83,10 +83,22 @@ I know you do.
 Well, two more dots have appeared on our radar screen as part of the pattern. A few days ago, the president, as part of the 2003 budget, which as you know is published every year at this time, announced a revitalization of NASA's nuclear electric program. Now you may not remember, and I'm sure a lot of the audience don't remember that about 10 years ago, NASA did have a nuclear reactor program for powering things in space, and it was headquartered at NASA Lewis, which is the center, the NASA center that I was invited to give Cydonia briefings at three times running several years ago.
 
 [00:10:00] Art Bell:  
-Well, yeah, I know that we have sent several packages into space with nuclear power of various kinds.
+Well, yeah, I know that we have sent several packages into space with nuclear power of various kinds, but what-
 
 [00:10:09] Richard C. Hoagland:  
-Okay, those are RTGs; those are the solid-state gadgets that produce heat.
+Okay, those are RTGs.
+
+[00:10:10] Art Bell:  
+That's right.
+
+[00:10:10] Richard C. Hoagland:  
+Those are the solid-state
+
+[00:10:11] Art Bell:  
+That's right.
+
+[00:10:11] Richard C. Hoagland:  
+Gadgets just produce heat.
 
 [00:10:13] Art Bell:  
 Right.

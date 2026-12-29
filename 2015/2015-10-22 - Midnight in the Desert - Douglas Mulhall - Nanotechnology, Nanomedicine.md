@@ -53,7 +53,13 @@ Oh no, I think no. I vote no. You know, it would take us, presumably, 1,500 ligh
 It also means that they probably have pretty good radio telescopes.
 
 [00:14:33] Art Bell:  
-It does, and you know, one of the things I wonder is, now that we have realized that they are here, have they realized that we now know they are there? I wonder. I wonder. Anyway, it's exciting. I mean, this is the kind of thing that you know, for my whole career, I've been hoping for. Frankly, that one day, you know, I'd get to read a headline like this, and the reaction to it is really amazing. It ranges from some people get angry. They, you know, they say it's a big hoax, and they get angry. Other people say, "No, I just don't believe it." Other people say it's the devil or hell or some religiously based comment. And there are a few of pure science out there who look at this and go, "Oh my God, this really may be it." But there's a lot of denial.
+It does, and you know, one of the things I wonder is, now that we have realized that they are here, have they realized that we now know they are there?
+
+[00:14:46] Douglas Mulhall:  
+Mm-hmm.
+
+[00:14:48] Art Bell:  
+I wonder. I wonder. Anyway, it's exciting. I mean, this is the kind of thing that you know, for my whole career, I've been hoping for. Frankly, that one day, you know, I'd get to read a headline like this, and the reaction to it is really amazing. It ranges from some people get angry. They, you know, they say it's a big hoax, and they get angry. Other people say, "No, I just don't believe it." Other people say it's the devil or hell or some religiously based comment. And there are a few of pure science out there who look at this and go, "Oh my God, this really may be it." But there's a lot of denial.
 
 [00:15:29] Douglas Mulhall:  
 But it's interesting because you and I have never heard any statement from any of the space agencies or any of the military agencies or governments stating, in the unlikely event that this were to happen, what would be the response of our governments or agencies? We've never ever heard any statement like that, and that would be the sensible thing to do. I mean, you've got people like Hawking saying, "Well, the history of superior civilizations meeting lesser civilizations is not great on Earth."
@@ -1204,7 +1210,13 @@ There's somewhat of a transition.
 Yes, like nanoparticles, some are good and some are not so good.
 
 [01:50:38] Douglas Mulhall:  
-Exactly. So, but the third thing is you have to remember history, and the history is the Holocaust. So Germany is extremely and rightfully sensitive to the idea of let's put them in camps. You know that really doesn't work here, and so Germany has a particular history that it is very, very sensitive to. So number one, successful economy looking for. And remember, a lot of these people coming here are highly trained university graduates that are going to be very beneficial. So the German economy is going to turn this to their advantage.
+Exactly. So, but the third thing is you have to remember history, and the history is the Holocaust.
+
+[01:50:43] Art Bell:  
+Oh, yes.
+
+[01:50:43] Douglas Mulhall:  
+So Germany is extremely and rightfully sensitive to the idea of let's put them in camps. You know that really doesn't work here, and so Germany has a particular history that it is very, very sensitive to. So number one, successful economy looking for. And remember, a lot of these people coming here are highly trained university graduates that are going to be very beneficial. So the German economy is going to turn this to their advantage.
 
 [01:51:14] Art Bell:  
 Okay.
@@ -1428,8 +1440,11 @@ Sounds like something from Star Trek.
 [02:03:12] Caller 7 (Mike):  
 Yeah. Maybe they'll find that. I didn't believe it. I didn't believe him, but he did weird shit in front of me and kind of woke me up to the possibility of mind over matter.
 
+[02:03:24] Art Bell:  
+Mm-hmm.
+
 [02:03:25] Douglas Mulhall:  
-Art, wouldn't it be great if they reached into the CERN accelerator and pulled out an orange?
+Art, Art, wouldn't it be great if they reached into the CERN accelerator and pulled out an orange?
 
 [02:03:32] Art Bell:  
 Yeah. Yeah, that'd be just super.

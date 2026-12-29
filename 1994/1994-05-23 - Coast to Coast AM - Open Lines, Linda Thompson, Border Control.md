@@ -2105,7 +2105,13 @@ And certainly, even if someone voted for the assault weapons ban, still be nice,
 Well, if you're not, then they dismiss you as a nutcase, and that verifies their vote in their mind.
 
 [01:33:15] Caller 28:  
-Definitely, and it reinforces all the stereotypes of gun owners as these, you know, beer-bellied, bearded idiots, and that's all you ever see in the editorial cartoons anymore, and all you ever see in the newspapers or on TV is the negative stereotype.
+Definitely, and it reinforces all the stereotypes of gun owners as these, you know, beer-bellied, bearded idiots, and that's all you ever see in the editorial cartoons anymore.
+
+[01:33:29] Art Bell:  
+That's right.
+
+[01:33:29] Caller 28:  
+It's all you ever see in the newspapers or on TV is the negative stereotype.
 
 [01:33:34] Art Bell:  
 That's right. And if Linda Thompson actually were to do what she said she was going to do, that act also would reinforce everything they're doing.

@@ -260,7 +260,13 @@ You hear people walking upstairs, you know, and she would be sleeping peacefully
 Oh, you had an entity in the house.
 
 [00:30:18] Caller 4:  
-Right. And this went on for months, and one night, I was sitting here watching TV, and she was on the footstool, and she just perked up, and she started hissing, and she was hissing in my direction. Right. And I was kind of glad I was on the phone with a friend of mine when all this was happening, because next thing I know, I told him I says this thing is around, whatever it is, whatever she sees, and the next thing I know, it passed right through me.
+Right. And this went on for months, and one night, I was sitting here watching TV, and she was on the footstool, and she just perked up, and she started hissing, and she was hissing in my direction.
+
+[00:30:32] Art Bell:  
+Right.
+
+[00:30:33] Caller 4:  
+And I was kind of glad I was on the phone with a friend of mine when all this was happening, because next thing I know, I told him I says this thing is around, whatever it is, whatever she sees, and the next thing I know, it passed right through me.
 
 [00:30:50] Art Bell:  
 The entity passed through you.
@@ -407,7 +413,13 @@ What kind of entities?
 Well, I actually was at a person's house. I've done some studying, you might say, from people, and I was at a person's house who was dying, and they had people visit. They had nurses there taking care of them, and I saw someone dancing in the other room, and I heard her say, "Please make the people who are in that room not be in my living room because I'm waiting for him to die so he could join me." So I don't know where it is that they're going or what's going on, but I actually have no fear of dying because of that particular instance. Have I had a couple of instances?
 
 [00:37:01] Art Bell:  
-Well, your stories are not so unusual. People who are around the dying, you know, and various organizations that take care of people who are terminal, you will hear a million stories like this. Just a million stories like this. Something apparently happens unless you're hit by a Mack truck and you don't know you're going. Yeah. As you get close to death, something begins to happen. An adjustment begins to take place, and you start seeing things that other people are not seeing. This is all, you know, no single bit of this proof that we're beginning to compile, that I'm beginning to notice, really heavily, is by itself going to prove that there is an existence on the other side. But like court cases that are finally assembled on, and convictions are made on circumstantial evidence, you know, an overwhelming amount of it. I think there's beginning to be no question that we're beginning to get the case a case big enough to say, hey folks, it's real. There really is something after we go. I think we're that close. If we're not already there, and I think it's pretty exciting. First-time caller line, you're on the air. Hi.
+Well, your stories are not so unusual. People who are around the dying, you know, and various organizations that take care of people who are terminal, you will hear a million stories like this. Just a million stories like this. Something apparently happens unless you're hit by a Mack truck and you don't know you're going.
+
+[00:37:22] Caller 6 (Richard):  
+Yeah.
+
+[00:37:23] Art Bell:  
+As you get close to death, something begins to happen. An adjustment begins to take place, and you start seeing things that other people are not seeing. This is all, you know, no single bit of this proof that we're beginning to compile, that I'm beginning to notice, really heavily, is by itself going to prove that there is an existence on the other side. But like court cases that are finally assembled on, and convictions are made on circumstantial evidence, you know, an overwhelming amount of it. I think there's beginning to be no question that we're beginning to get the case a case big enough to say, hey folks, it's real. There really is something after we go. I think we're that close. If we're not already there, and I think it's pretty exciting. First-time caller line, you're on the air. Hi.
 
 [00:38:17] Caller 7 (Kevin Bryant):  
 Hi, Art.
@@ -1016,7 +1028,13 @@ Yeah, what it does is the other secret program that the user doesn't is not awar
 Now I fully understand that there's a big press to get the terrorists and that there are extraordinary means being exercised right now, but this Magic Lantern, I mean, it's a virus, so that means unknowingly it would plant itself in computers, private computers all over the country, and they could literally sit there and watch every single thing you type.
 
 [01:34:23] Kevin Mitnick:  
-Yes. Well, what it would do is it would email or somehow send the information either through what they call FTP, which is File Transfer Protocol, or it would email, you know, keystrokes, screenshots, or anything to, I guess, you know, to some dead drop. Who knows if it would be at a, you know, federal location or where it would be? And it's very simple technology, and the FBI is already, you know, they already have other tools. They have Carnivore. You know, they you've heard of Echelon. They what they're doing is they're taking this, you know, 10 to 15 year old hacker technology of you know developing a Trojan horse. It's really not you know termed a virus. Right. And it's scary. And what's really scary about this is if the antivirus companies out there, like Norton, McAfee, right? You know, Symantec, they have publicly stated that if the FBI contacts them, they will not add that signature into their database.
+Yes. Well, what it would do is it would email or somehow send the information either through what they call FTP, which is File Transfer Protocol, or it would email, you know, keystrokes, screenshots, or anything to, I guess, you know, to some dead drop. Who knows if it would be at a, you know, federal location or where it would be? And it's very simple technology, and the FBI is already, you know, they already have other tools. They have Carnivore. You know, they you've heard of Echelon. They what they're doing is they're taking this, you know, 10 to 15 year old hacker technology of you know developing a Trojan horse. It's really not you know termed a virus.
+
+[01:35:02] Art Bell:  
+Right.
+
+[01:35:02] Kevin Mitnick:  
+And it's scary. And what's really scary about this is if the antivirus companies out there, like Norton, McAfee, right? You know, Symantec, they have publicly stated that if the FBI contacts them, they will not add that signature into their database.
 
 [01:35:22] Art Bell:  
 Yeah, I know, but the opposite of that is the FBI said they have the authority to order them to not pursue that particular virus.
@@ -1892,7 +1910,19 @@ On with on that website and some of these sites will deposit a cookie on your co
 What about laws? Now newspapers and broadcasters are responsible for defamation and things said that would be legally a problem. But on the internet, man, you can be anybody. You can say anything about anybody, and there is no apparent recourse.
 
 [02:22:42] Kevin Mitnick:  
-That's not necessarily true, Art, because I know of. I have a friend and colleague that's an attorney, and he handles a lot of these cases where companies are insulted or false information is posted on like Yahoo message boards regarding the financial position of the company or false rumors. Right. And a lot of these companies subpoena Yahoo and track the internet service provider, and then subpoena the ISP and find out who the user is, and then try to identify them if they're an employee or not. If they're employee, they get canned. And if they're not employee, they have a lawsuit filed.
+That's not necessarily true, Art, because I know of. I have a friend and colleague that's an attorney, and he handles a lot of these cases where companies are insulted or false information is posted on like Yahoo message boards regarding the financial position of the company or
+
+[02:23:02] Art Bell:  
+Right.
+
+[02:23:02] Kevin Mitnick:  
+False rumors.
+
+[02:23:03] Art Bell:  
+Right.
+
+[02:23:03] Kevin Mitnick:  
+And a lot of these companies subpoena Yahoo and track the internet service provider, and then subpoena the ISP and find out who the user is, and then try to identify them if they're an employee or not. If they're employee, they get canned. And if they're not employee, they have a lawsuit filed.
 
 [02:23:21] Art Bell:  
 But it's new. A lot of it's new law. It's just forming law, right, regarding the internet.

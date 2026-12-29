@@ -62,7 +62,13 @@ Well, if the government would honor Mel's request, and it was in the contract he
 Oh, really?
 
 [00:18:32] Art Bell:  
-Yeah. Oh, yes. Now there are certain stories to indicate that things that are thrown into the hole, do achieve some sort of immortality. Now it may not be what Mel expects. There was a story of the dog that went in the hole, and then, you know, it was dead, and then came back out of the hole. And I would presume that Mel, putting that clause in the deal, is imagining that if he's tossed into the hole, he may live again, and he may live again. You never know. But what if it's like *Night of the Living Dead*, where anything that's thrown in there does come back out again? But
+Yeah. Oh, yes. Now there are certain stories to indicate that things that are thrown into the hole,
+
+[00:18:38] Caller 1:  
+Yeah, I heard.
+
+[00:18:39] Art Bell:  
+do achieve some sort of immortality. Now it may not be what Mel expects. There was a story of the dog that went in the hole, and then, you know, it was dead, and then came back out of the hole. And I would presume that Mel, putting that clause in the deal, is imagining that if he's tossed into the hole, he may live again, and he may live again. You never know. But what if it's like *Night of the Living Dead*, where anything that's thrown in there does come back out again? But
 
 [00:19:06] Caller 1:  
 Something like *Pet Sematary*.
@@ -995,7 +1001,13 @@ So I, grabbing the bull by the horns, I walked out into it was actually a stormy
 Yes.
 
 [01:22:49] Robert Bruce:  
-Very deserted area, and so I said, right, that's where I'm going. And I packed up a swag and a couple of basics, like a blanket and that, and I headed out there. And I stayed out there in the hills for a week or so, starving, no food, just sleeping on the floor. And halfway through that, I nearly died of thirst. I ran out of water, and I was miles from anywhere. I'd never make it home, and I got another little bit of guidance. I was sitting up on the hill, waiting to die dry, and I wrote a few notes to my family and figured I'd be found one day because I wasn't taking that thing back with me. I was going to die first. I was absolutely, you know, committed to that, and I sort of, you know, said a prayer and said, "Hey, you know, I could use a bit of help down here." And the most curious thing happened. It was a cloudless day, brilliant blue sky, and a tiny little cloud appeared a few hundred yards from me up and above the valley. This got bigger and bigger and bigger until it formed this, you know, sizeable little cloud, and this formed into the shape of a person, of a head and shoulders, very, very clear, very distinct. And this was a deity I'd encountered several months earlier when I'd raised my kundalini.
+Very deserted area, and so I said, right, that's where I'm going. And I packed up a swag and a couple of basics, like a blanket and that, and I headed out there. And I stayed out there in the hills for a week or so, starving, no food, just sleeping on the floor. And halfway through that, I nearly died of thirst. I ran out of water, and I was miles from anywhere. I'd never make it home, and I got another little bit of guidance. I was sitting up on the hill, waiting to die dry, and I wrote a few notes to my family and figured I'd be found one day because I wasn't taking that thing back with me. I was going to die first. I was absolutely, you know, committed to that, and I sort of, you know, said a prayer and said, "Hey, you know, I could use a bit of help down here." And the most curious thing happened. It was a cloudless day, brilliant blue sky, and a tiny little cloud appeared a few hundred yards from me up and above the valley. This got bigger and bigger and bigger until it formed this, you know, sizeable little cloud, and this formed into the shape of a person, of a head and shoulders,
+
+[01:24:05] Art Bell:  
+Mm-hmm.
+
+[01:24:06] Robert Bruce:  
+very, very clear, very distinct. And this was a deity I'd encountered several months earlier when I'd raised my kundalini.
 
 [01:24:14] Art Bell:  
 You're certain you were not hallucinating because of the lack. Listen, we'll pick it up right here. We've got the top of the hour coming up, so relax, and we'll pick it up at that point. There are going to be those who will say it was a delusion induced by dehydration, lack of water. But others will know better. Some degree it just depends on what you believe. This really is a story, isn't it, Robert Bruce, from way, way down south in Australia, is my guest. You're in the nighttime with Coast to Coast AM.
@@ -1169,7 +1181,13 @@ It's just one point. There are areas, as I said, astral hospital, rest type area
 Just taking one moment to do this. My audience is probably bored with it. I've had one OBE in my life. It occurred in Paris. I was on vacation in Paris, France, in bed next to my wife, and in just one instant, I shot straight up out of the bed, and I was up above Paris. I was aware that I was way up above the city of Paris, and to where I could just see all a lot of France. And I had this overwhelming, I can't even describe it. This joyous, all-knowing, but pure joy, and some word that's beyond joy. And instantly, I went right back into my body. I was so shaken up by the experience. I woke up. My wife told her all about it, and it just-I've never had anything like it in my life. A couple of times, Robert, I have felt the approach of an OBE. I have felt the vibration, I've felt the noise, the buzzing. I've felt the beginning of being paralyzed. But in every instant, Robert, I've-I've always-I'm a kind of a control freak, and I've yanked myself back, scared to death of it. And the one I had in Paris, I had no choice. I had no warning. I had no vibration. I had no anything. It just happened. It just boom happened like that, and I couldn't control it. It was wonderful and it was frightening at the same time. But in every other instant, I have stopped it cold because it's scary.
 
 [01:51:04] Robert Bruce:  
-It is, yes. The reason why you remembered the first one is probably because of your excitement and that pure sense of freedom you get when you have that type of OBE. It's incredible, mind blowing experience. And I'd say the emotional content of that allowed you to remember it and probably jerked you back into your body as well. If you don't have a strong emotional content in your mind when you re-enter your physical body, you normally won't remember it. Your other cases, when you experience OBE type symptoms like vibrations, heartbeat, hearing the rushing noises, and that, and then it stops. You've probably got an OBE in progress at that time.
+It is, yes. The reason why you remembered the first one is probably because of your excitement and that pure sense of freedom you get when you have that type of OBE. It's incredible, mind blowing experience. And I'd say the emotional content of that allowed you to remember it and probably jerked you back into your body as well. If you don't have a strong emotional content in your mind when you re-enter your physical body, you normally won't remember it. Your other cases, when you experience OBE type symptoms like vibrations, heartbeat, hearing the rushing noises,
+
+[01:51:42] Art Bell:  
+You bet.
+
+[01:51:42] Robert Bruce:  
+and that, and then it stops. You've probably got an OBE in progress at that time.
 
 [01:51:49] Art Bell:  
 Yeah, but that's a very, very uncomfortable feeling, and I mean, really uncomfortable. It's extremely disconcerting. It's not something that anybody who likes control. I mean, it's so bad that it can cause nausea, Robert. I mean, it can cause you to feel sick.

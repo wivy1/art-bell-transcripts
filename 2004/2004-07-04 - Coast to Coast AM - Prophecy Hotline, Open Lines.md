@@ -364,7 +364,13 @@ Yeah.
 They come easily to me. Do you think the terrorists would try something to specifically influence the election?
 
 [00:34:54] Caller 5 (Tremaine):  
-Well, it's like saying that you know, the baby wants some ice cream. You know. Yeah. I mean, they probably try. You know, it's so unfortunate. I heard on one of the radio stations a while ago they were saying, "I'm glad our guys are in Iraq fighting the Arabians instead of it happening in America," and I'm thinking, well, they're surrounded by enemies there. You know, it's horrible. I mean, in America, at least, you know, you have everybody watching out for stuff like this. You know,
+Well, it's like saying that you know, the baby wants some ice cream. You know.
+
+[00:35:03] Art Bell:  
+Yeah.
+
+[00:35:03] Caller 5 (Tremaine):  
+I mean, they probably try. You know, it's so unfortunate. I heard on one of the radio stations a while ago they were saying, "I'm glad our guys are in Iraq fighting the Arabians instead of it happening in America," and I'm thinking, well, they're surrounded by enemies there. You know, it's horrible. I mean, in America, at least, you know, you have everybody watching out for stuff like this. You know,
 
 [00:35:26] Art Bell:  
 Well, hopefully so. I don't know how carefully we're watching. I mean, as I'm sure things have improved since 9/11, but as I pointed out, there was a great deal of confusion in our government when 9/11 began to occur. If you read the commission report, if you look at how events unfolded and the lack of communication between the towers, for example, and the military, and you know, it gives you pause to not exactly be fully in trust of our government when they say they are ready and they will take care of things and all the rest of it. Well, they weren't ready. There was much heroism, of course, in New York and elsewhere throughout the whole 9/11 business. But in terms of our government being prepared, I don't think you could say they were particularly. A first-time caller line. You are on the air. Good evening.
@@ -1507,7 +1513,13 @@ Yeah, no, I didn't call her chick. But you know, I was like, "Excuse me, ma'am, 
 Yes.
 
 [01:35:20] Caller 20:  
-And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year. Yes. There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get .11, or 11 minutes. Okay.
+And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year.
+
+[01:35:33] Art Bell:  
+Yes.
+
+[01:35:34] Caller 20:  
+There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get .11, or 11 minutes. Okay.
 
 [01:35:50] Art Bell:  
 Yeah.
@@ -2707,7 +2719,13 @@ Yes.
 Yes, sir.
 
 [02:27:58] Caller 36 (Jeff):  
-My prediction, just as a dream that comes to me, is on July 19th. There's going to be an earthquake down around between L.A. and San Diego. Oh. We're actually going to lose part of I-5 for a while, just north of Camp Pendleton.
+My prediction, just as a dream that comes to me, is on July 19th. There's going to be an earthquake down around between L.A. and San Diego.
+
+[02:28:07] Art Bell:  
+Oh.
+
+[02:28:08] Caller 36 (Jeff):  
+We're actually going to lose part of I-5 for a while, just north of Camp Pendleton.
 
 [02:28:13] Art Bell:  
 Wow. Wait a minute here. Between San Diego and L.A. And we're going to lose part of I-5.

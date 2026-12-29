@@ -377,7 +377,25 @@ These cameras, you know, drag it line by line by line as the spacecraft moves ac
 With what NASA wants and what you want, if we get all of this, are we going to be so motivated, in your opinion, by the results that we're going to announce a manned mission to Mars?
 
 [00:28:49] Richard C. Hoagland:  
-Well, I'm not done yet. All right, that appears to be the trend curve we're on. But what my Bush people have been telling me-the sources that keep calling me up and kind of giving me political play-by-play behind this-they told me last week. By the way, they called again this afternoon after the call to get my debrief on what I thought went on. Obviously, they know what went on. So there's a comparing, you know, left and right hand business.
+Well, I'm not done yet. All right, that appears to be the trend curve we're on. But what my Bush people have been telling me-the sources that keep calling me up and kind of giving me
+
+[00:28:58] Art Bell:  
+Yes.
+
+[00:28:58] Richard C. Hoagland:  
+political play-by-play
+
+[00:29:00] Art Bell:  
+Yes.
+
+[00:29:00] Richard C. Hoagland:  
+behind this-
+
+[00:29:01] Art Bell:  
+Yes.
+
+[00:29:01] Richard C. Hoagland:  
+they told me last week. By the way, they called again this afternoon after the call to get my debrief on what I thought went on. Obviously, they know what went on. So there's a comparing, you know, left and right hand business.
 
 [00:29:13] Art Bell:  
 Yes.
@@ -1973,7 +1991,7 @@ Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does ge
 Well, then, aren't we kind of making an interesting transition? Isn't humanity making an interesting transition in the sense that early man frequently worshipped the sun? Then we moved away from all of that as we became civilized. Now, now, we're in even passing the industrial age into the information age, and in our future, the sun is going to be more important the way it once was.
 
 [02:35:01] Ramon E. Lopez:  
-Oh, absolutely! The sun is going to be more important to our daily lives because we are wrapping ourselves up in so much technology. You know, for the past 150 years, humans have been using electricity and magnetism magnetism for all kinds of things, and as soon as we started doing that, we started running into space weather, because the telegraphs back in the 1800s they were vulnerable to space weather events,
+Oh, absolutely! The sun is going to be more important to our daily lives because we are wrapping ourselves up in so much technology. You know, for the past 150 years, humans have been using electricity and magnetism for all kinds of things, and as soon as we started doing that, we started running into space weather, because the telegraphs back in the 1800s they were vulnerable to space weather events,
 
 [02:35:26] Art Bell:  
 As are the long lines of the electric grids in the U.S. Right?

@@ -596,10 +596,10 @@ Well, there are, of course, as you can imagine, many, many scientists who are wo
 Pretty soon.
 
 [00:53:08] Richard Heinberg:  
-Yeah. Oh, definitely within the short-term planning parameters of all of us who are alive right now,
+Yeah. Oh, definitely within the short-term planning parameters of all of us who are alive right now.
 
-[00:53:18] Art Bell:  
-As much as we groan about the price of gasoline in America right now, certainly Europe, Canada, other parts of the world have it. Most of them much worse than we do. Absolutely, much more expensive, and so I'm not certain why ours is so inexpensive relatively. I guess we don't tax it as heavily as other countries do, or would that be the main reason?
+[00:53:17] Art Bell:  
+Mm-hmm. As much as we groan about the price of gasoline in America right now, certainly Europe, Canada, other parts of the world have it. Most of them much worse than we do. Absolutely, much more expensive, and so I'm not certain why ours is so inexpensive relatively. I guess we don't tax it as heavily as other countries do, or would that be the main reason?
 
 [00:53:42] Richard Heinberg:  
 Well, yeah, taxes are a big part of it, but there's also the matter of the pricing of oil exports. Most oil that is sold on the international market is sold for U.S. dollars, and this really goes back to the mid 1970s after the first oil shock, when the U.S. made a deal with its good friend Saudi Arabia to price all of its oil exports in U.S. dollars, and that rule was soon spread to the rest of OPEC. And what that means is that effectively the U.S. pays less for its oil. Actually, in effect, it pays less for almost all of its imports because other countries have to get U.S. dollars to pay for their oil. And how do they get U.S. dollars? Well, the U.S. has a monopoly on those things, and so countries have to either take out loans denominated in U.S. dollars or sell their products to the U.S. And of course, they'll be motivated to do so because they need to pay their energy bills, so they'll likely sell low, or they'll drive their currencies down in value deliberately in order to be able to afford, in order to be able to earn export capital to afford the oil imports. So this has been a strategy of Japan, for example, which has kept its yen very low in value for a long time, which keeps those Toyotas and Hondas affordable for Americans, and allows the Japanese to pay their energy bills. The Japanese don't have any indigenous oil or natural gas reserves, but the fact that other currencies are artificially kept low then keeps the dollar more valuable, which means that it's cheaper for us to buy oil. Now, what's happening right now? One of the reasons gasoline is so expensive is that the U.S. dollar is falling in value, primarily because the U.S. has such a tremendous debt. Debt, exactly. That other countries are less willing to invest in U.S. dollar denominated well investments. And so, as the dollar falls in value, gas gets more expensive because we have to import almost 60% of it of oil that we use.
@@ -767,7 +767,13 @@ Well, almost every U.S. president, in my memory, and it's a pretty good long one
 Yeah, this is the Carter Doctrine. So this is a bipartisan kind of policy. It's not just the current administration's policy. This goes back at least to the 1970s when it became apparent that U.S. oil production had peaked, the U.S. would be ever more dependent on foreign oil, and that oil could be used as a weapon. After 1973 and the Arab oil embargo, it became clear that the U.S. was vulnerable to the oil weapon, and so this has been really the centerpiece of American geostrategic policy ever since.
 
 [01:13:54] Art Bell:  
-Oil company executives, energy consultants, aren't stupid, right? If what you say is true, then why aren't they making other plans? If they see the party ending, then surely they want to be in on the beginning of whatever is going to come after to keep that old profit rolling in.
+Oil company executives, energy consultants, aren't stupid.
+
+[01:14:02] Richard Heinberg:  
+Right.
+
+[01:14:03] Art Bell:  
+If what you say is true, then why aren't they making other plans? If they see the party ending, then surely they want to be in on the beginning of whatever is going to come after to keep that old profit rolling in.
 
 [01:14:18] Richard Heinberg:  
 Right. Well, the oil companies are beginning to invest in renewable energies, solar, and primarily, and also wind.
@@ -929,13 +935,13 @@ Well, and to be honest, there's safety. I mean, you know, they've got a lot of m
 Well, actually, the statistics don't always bear that out. It's particularly unsafe if you happen to be in a car that's up against one of them.
 
 [01:30:27] Art Bell:  
-Well, exactly. In my little deal, if I hit an SUV, I'm toast. I understand that.
+Well, exactly. In my little Geo, if I hit an SUV, I'm toast. I understand that.
 
 [01:30:32] Richard Heinberg:  
-And also, some of them do tend to roll over more easily than regular cars.
+Right. And also, some of them do tend to roll over more easily than regular cars.
 
-[01:30:40] Art Bell:  
-But that's isn't that where most of the energy is going? It's going into our cars. In fact, there's the question: Is it what percentage of our energy or oil goes into continuing to keep the wheels rolling?
+[01:30:39] Art Bell:  
+Maybe. But that's- isn't that where most of the energy is going? It's going into our cars. In fact, there's the question: Is it what percentage of our energy or oil goes into continuing to keep the wheels rolling?
 
 [01:30:54] Richard Heinberg:  
 Yeah, a very high percentage of our petroleum usage goes to personal cars, and this is something that, again, sadly, we could be doing much better with. The hybrids, of course, Japanese hybrids get much better gas mileage, and the U.S. car companies had the opportunity to develop hybrid technology at the same time as the Japanese companies, and refused to do so. Also, there are alternative fuel vehicles. I personally drive a 25-year-old Mercedes diesel that I run with modified vegetable oil,

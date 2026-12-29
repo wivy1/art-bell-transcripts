@@ -235,10 +235,22 @@ Okay. Well, I'd like to be able to make a prognostication, if I may.
 Prognostication Central at your service.
 
 [00:15:37] Caller 5:  
-Okay. Well, great show tonight, even though it just started. But it is a great show. It always is.
+Okay. Well, great show tonight, even though it just started.
+
+[00:15:41] Art Bell:  
+Thank you.
+
+[00:15:41] Caller 5:  
+But it is a great show. It always is.
 
 [00:15:43] Art Bell:  
-Well, it could go straight downhill. You never know.
+Well, it could
+
+[00:15:44] Caller 5:  
+Well,
+
+[00:15:44] Art Bell:  
+go straight downhill. You never know.
 
 [00:15:46] Caller 5:  
 Yeah. Well. Okay. I understand. Well, what I'm calling about is, I'll be very straightforward. I think what we are going to do sometime, either as early as February or as late as June, we're going to see the process over three days called the day of the great political smash, when all the exchanges of the world are going to come to a grinding halt.
@@ -427,7 +439,13 @@ Yeah, just in a small area, not worldwide, but just in one little neck of the wo
 That's a very unusual, specific prediction. If I might ask, how did you come by this?
 
 [00:25:24] Caller 8 (Tommy):  
-Well, I'm just into astronomy and space and all that. It's just a feeling that I've had for a while. I was almost going to say that the Earth would shake; the whole Earth would shake. But I went with the meteorites instead.
+Well, I'm just into astronomy and space and all that. It's just a feeling that I've had for a while. I was almost going to say that the Earth would shake; the whole Earth would shake.
+
+[00:25:35] Art Bell:  
+Uh-huh.
+
+[00:25:36] Caller 8 (Tommy):  
+But I went with the meteorites instead.
 
 [00:25:39] Art Bell:  
 Okay, done deal. Number 53 and a very unusual one at that.
@@ -1426,10 +1444,16 @@ Ah, like parts of the country. Part, you know. Well, it'll be on the radio. That
 You know, it's funny. I had a bad orange the other day too.
 
 [01:09:43] Caller 24 (Jan):  
-And this was the normal. I was like, really, it was a well-known brand and everything. You know, I never. I buy most of my stuff now from health stores because I just it just doesn't. In fact, like a grapefruit, it looks so gorgeous and gorgeous in the vegetable store. And when I pick up energies, and when I touched it, it felt so horrible. So usually I touch everything, but I didn't hold on to that orange long enough. So.
+And this was the normal. I was like, really, it was a well-known brand and everything. You know, I never. I buy most of my stuff now from health stores because I just it just doesn't. In fact, like a grapefruit, it looks so gorgeous and gorgeous in the vegetable store.
 
-[01:10:16] Art Bell:  
-All right. So a big outbreak of
+[01:10:01] Art Bell:  
+Mm-hmm.
+
+[01:10:01] Caller 24 (Jan):  
+And when I- I pick up energies, and when I touched it, it felt so horrible. So usually I touch everything, but I- I didn't hold on to that orange long enough. So.
+
+[01:10:14] Art Bell:  
+That was it. Mm-hmm. All right. So a big outbreak of
 
 [01:10:16] Caller 24 (Jan):  
 It's really scary what's going on.
@@ -1627,10 +1651,16 @@ It could affect me here.
 It could affect us all.
 
 [01:16:05] Art Bell:  
-Oh yeah, it actually could. A major earthquake or major seismic event at Yellowstone. That it's going to be prediction number 71.
+Oh yeah, it actually could.
 
-[01:16:13] Caller 27:  
-Volcanic 71.
+[01:16:07] Caller 27:  
+Absolutely.
+
+[01:16:07] Art Bell:  
+A major earthquake or major seismic event at Yellowstone. That- it's going to be prediction number 71.
+
+[01:16:12] Caller 27:  
+Seismic, seismic or volcanic. 71.
 
 [01:16:15] Art Bell:  
 Yeah.
@@ -1864,7 +1894,7 @@ And I feel like it's a, you know, it's a positive prediction. A lot of these one
 Well, you know, predictions. I mean, predictions by and news, just by the very nature of it all, that tends to be negative. You know, it's just the way it is.
 
 [01:24:17] Caller 30 (Dan):  
-Well, I'm a I'm an optimistic person, so I'm putting my money on this one.
+Mm-hmm. Well, I'm a- I'm a- I'm an optimistic person, so I'm putting my money on this one.
 
 [01:24:23] Art Bell:  
 You're an optimist. How do you feel about the economy?
@@ -3346,13 +3376,19 @@ Well, one thing that I guess I could say is that the older people certainly have
 Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I don't know that we connect with them as well as we should in a meaningful level.
 
 [02:28:14] Art Bell:  
-I wonder what they could call it. I mean, it's not like skull and crossbones stuff like that. That's for older people. Maybe they call it smooth skin and skateboards or something. I don't know. Smooth skin and skateboards.
+I wonder what they could call it. I mean, it's not like skull and crossbones stuff like that.
 
-[02:28:27] Caller 54 (Catherine):  
-All right.
+[02:28:19] Caller 54 (Catherine):  
+No.
 
-[02:28:28] Art Bell:  
-Well, listen, it's a fascinating prediction, anyway, Catherine. Thank you very much.
+[02:28:19] Art Bell:  
+That's for older people. Maybe they call it smooth skin and skateboards or something.
+
+[02:28:25] Caller 54 (Catherine):  
+I don't know.
+
+[02:28:25] Art Bell:  
+Smooth skin and skateboards. All right. Well, listen, it's a fascinating prediction, anyway, Catherine. Thank you very much.
 
 [02:28:31] Caller 54 (Catherine):  
 Well, thank you, Art, and Happy New Year! Happy 2009.
@@ -3457,7 +3493,13 @@ Hi, and I know you've had some sort of similar predictions earlier tonight, but 
 Boy, wouldn't that be something! I hope you're right. Trying to get this all down: seeds and garden products sold like crazy in 2009. So a lot of people will start growing their own food this year. You believe?
 
 [02:31:22] Caller 56 (Terry):  
-Yes. Well, it's already started this past year. A lot of the seed producers actually ran out of seed much earlier in the season than they normally did, and I think that may be happening again this year.
+Yes. Well, it's already started this past year. A lot of the seed producers actually ran out of seed much earlier in the season than they normally did,
+
+[02:31:34] Art Bell:  
+Mm-hmm.
+
+[02:31:35] Caller 56 (Terry):  
+and I think that may be happening again this year.
 
 [02:31:39] Art Bell:  
 All right. Well, that foretells the possibility of a very bad year. Elsewise, you know, if we start actually running out of food,

@@ -793,7 +793,13 @@ Oh.
 And what it did was, because of the phasing of the power output of those transmitters, even though they were pulsed, you produced electrically a rotating field, and you will produce in the antenna from its actual RF output a rotating field also.
 
 [00:52:27] Art Bell:  
-Sure. Sure. Absolutely. So you've got a gigantic RF and a gigantic electric and magnetic field, field all rotating together.
+Sure. Sure. Absolutely. So you've got a gigantic RF and a gigantic electric and magnetic
+
+[00:52:37] Al Bielek:  
+Field.
+
+[00:52:37] Art Bell:  
+Field all rotating together.
 
 [00:52:39] Al Bielek:  
 Right.

@@ -1303,7 +1303,13 @@ No, it doesn't, because with enough stations on the air, if everybody picks a sl
 Okay.
 
 [01:58:17] H. Paul Shuch:  
-With only 70 stations on the air, we're still in the shakedown phase. We're still learning how to do this. But at some point, when we've got 1,000 or so stations on the air, we at headquarters will help to coordinate exactly where everybody should point. The Earth is a wonderful azimuth rotor, and somebody else is paying the electric bill on that one.
+With only 70 stations on the air, we're still in the shakedown phase.
+
+[01:58:20] Art Bell:  
+Of course.
+
+[01:58:20] H. Paul Shuch:  
+We're still learning how to do this. But at some point, when we've got 1,000 or so stations on the air, we at headquarters will help to coordinate exactly where everybody should point. The Earth is a wonderful azimuth rotor, and somebody else is paying the electric bill on that one.
 
 [01:58:35] Art Bell:  
 In other words, we are constantly seeing new stars from any single point with a single pointing from Earth, right?
@@ -2746,7 +2752,13 @@ Yeah, I already have that information.
 07643\. This is for everybody else, Gary.
 
 [03:21:09] Caller 18 (Gary):  
-Okay, good. Okay, hey, Art, I love your book, The Quickening.
+Okay, good.
+
+[03:21:10] Art Bell:  
+Okay, good.
+
+[03:21:11] Caller 18 (Gary):  
+Okay, hey, Art, I love your book, The Quickening.
 
 [03:21:14] Art Bell:  
 Thank you.

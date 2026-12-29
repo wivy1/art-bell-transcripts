@@ -35,7 +35,7 @@ Yes, I heard about it, Art, a little bit. But basically, my hypothesis is that w
 Okay, here's something that I don't understand. If it is a stealth aircraft of some sort, then why parade it over an American? Why would you do that?
 
 [00:04:23] Norio Hayakawa:  
-Well, Art, I've lived in Phoenix, Arizona, for about nine years, and Arizona has always been the place where major products are first tested by major companies, and so
+Well, Art, I've lived in Phoenix, Arizona, for about nine years, and Phoenix, Arizona, has always been the place where major products are first tested by major companies, and so
 
 [00:04:41] Art Bell:  
 You're saying the Phoenicians are test dummies.

@@ -446,7 +446,13 @@ Oh, it's nice to be with you, Art.
 I'm so happy to have you, Sylvia. The first thing I would like to ask you, We're going to go through so much incredible information tonight. I guess I'd like to know when you're not dealing specifically with a person. When you're dealing with general predictions or visions or communications or understandings, how specifically do these things come to you?
 
 [00:45:26] Sylvia Browne:  
-You know, it's easier, actually, Art, with one-on-one. When you're doing world predictions, it's tougher. Right. But you just have to, of course, there's so many variables. But I really have to sequester myself in a room and just sit there with pen and paper. And what I do is I go through different categories. I go through the economy, you know, the what's happening with the world in general, with war. I go through every single religiously, whatever, and it just comes through.
+You know, it's easier, actually, Art, with one-on-one. When you're doing world predictions, it's tougher, but
+
+[00:45:33] Art Bell:  
+Right.
+
+[00:45:33] Sylvia Browne:  
+You just have to, of course, there's so many variables. But I really have to sequester myself in a room and just sit there with pen and paper. And what I do is I go through different categories. I go through the economy, you know, the what's happening with the world in general, with war. I go through every single religiously, whatever, and it just comes through.
 
 [00:45:59] Art Bell:  
 All right,
@@ -1145,10 +1151,16 @@ Is that what it means, Sylvia? I do. You know, I have been absolutely fascinated
 That's right.
 
 [01:34:46] Art Bell:  
-But some of them are real. Oh my God! I've got a whole collection.
+But some of them are real.
 
-[01:34:50] Sylvia Browne:  
-I mean, Art, that sounds really crazy, but I've talked to them. And you know where I found the most is strangely enough, and I've been all over the world. Is the most that I've ever found is strangely enough in the British Isles, and I think I have somewhat of a scientific solution for that. Not only is an old country, but I think the atmosphere is so thick that electrically, because we're all electrical beings, they're able to get in easier. Because when I went back to Dublin this year, I ran into two ghosts, and you talked to them over there. They said, "Oh yeah, that was Marian Wiggins, and she was, you know, a waitress here, and we see her all the time." Ho hum. I mean, they don't pay any attention to it; they just realize it.
+[01:34:47] Sylvia Browne:  
+Oh my God!
+
+[01:34:48] Art Bell:  
+I'm convinced of it. I've got a whole collection up there.
+
+[01:34:49] Sylvia Browne:  
+I've talked to them. I mean, Art, that sounds really crazy, but I've talked to them. And you know where I found the most is strangely enough, and I've been all over the world. Is the most that I've ever found is strangely enough in the British Isles, and I think I have somewhat of a scientific solution for that. Not only is an old country, but I think the atmosphere is so thick that electrically, because we're all electrical beings, they're able to get in easier. Because when I went back to Dublin this year, I ran into two ghosts, and you talked to them over there. They said, "Oh yeah, that was Marian Wiggins, and she was, you know, a waitress here, and we see her all the time." Ho hum. I mean, they don't pay any attention to it; they just realize it.
 
 [01:35:32] Art Bell:  
 Well, we were talking about the topography of the other side a little while ago. Obviously, some spirits don't make it to that topography, so they instead remain here.

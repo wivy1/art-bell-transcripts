@@ -542,7 +542,13 @@ Notebook documenting not just the transcap, but a whole series of breakdown, eva
 Any idea who authored the?
 
 [00:57:22] Jack Shulman:  
-Well, actually, portions of it have people's names like D. Llewellyn comes up quite frequently. They do appear to be a mixture of not just research people in the Bell Labs context, but they also appear to be people from some military research apparatus, and possibly even people from other companies who were coming in as visiting consultative scientists.
+Well, actually, portions of it have people's names like D. Llewellyn comes up quite frequently.
+
+[00:57:30] Art Bell:  
+Mm-hmm.
+
+[00:57:31] Jack Shulman:  
+They do appear to be a mixture of not just research people in the Bell Labs context, but they also appear to be people from some military research apparatus, and possibly even people from other companies who were coming in as visiting consultative scientists.
 
 [00:57:50] Art Bell:  
 As a regular businessman with a regular IBM computer type company, you had to have been utterly blown away by all of this. I remember the first tentative websites that you had up about this, which sort of tentatively asked people questions about what they thought about Roswell.
@@ -704,7 +710,13 @@ What about speed? Today, I think we're coming up. IBM is brushing 333 megahertz 
 We have actually measured individual components in a speed lately of something like 6.6 billion bits of information per second.
 
 [01:10:12] Art Bell:  
-6.6 billion. Billion. How does that translate to a megahertz clock speed?
+6.6 billion.
+
+[01:10:14] Jack Shulman:  
+Billion.
+
+[01:10:15] Art Bell:  
+How does that translate to a megahertz clock speed?
 
 [01:10:18] Jack Shulman:  
 Well, that for the 333 million megahertz, as it were, million, compares to 6.6 billion as I guess what 20 times the speed of a Pentium II 333. So, it has that capability. However, you know we're running into an area now where we're missing a few other components that might be necessary to keep up with it to get a PC to run at that speed.
@@ -1088,10 +1100,16 @@ Okay. Now, I can't, Linda. Of course, you know me to be someone who will not say
 Close enough for interdimensional work.
 
 [01:46:57] Linda Moulton Howe:  
-And just so I understand clearly, Jack, yes, you don't physically have from the consultant or from anybody else an actual physical transcapacitor.
+And just so I understand clearly, Jack-
+
+[01:47:00] Jack Shulman:  
+Yes.
+
+[01:47:00] Linda Moulton Howe:  
+You don't physically have from the consultant or from anybody else an actual physical transcapacitor.
 
 [01:47:10] Jack Shulman:  
-Well, actually, we don't have. We have a transcapacitor. What you're describing may not have been the transcapacitor that we built. We spent a fair amount of money trying to reconstruct a research evolution from the drawings. Our own device, which we dubbed the transcapacitor.
+Well, actually, we don't have. We have a transcapacitor. What you're describing may not have been the transcapacitor that we built. We spent a fair amount of money trying to reconstruct a research evolution from the drawings. Our own device, which we dubbed the transfer capacitor.
 
 [01:47:35] Art Bell:  
 So, in other words, you built this from drawings. You were not handed a physical object.
@@ -1754,7 +1772,13 @@ Yeah. Yeah, it was a news story.
 I had in fact heard that there was someone in Switzerland who had done something similar once, like about six months or a year ago.
 
 [02:42:23] Linda Moulton Howe:  
-Well, is this photonitrone and the liquid memory? Is this also written down in this notebook?
+Well, is this photonitrone and the liquid memory?
+
+[02:42:27] Jack Shulman:  
+Mm-hmm.
+
+[02:42:27] Linda Moulton Howe:  
+Is this also written down in this notebook?
 
 [02:42:31] Jack Shulman:  
 Well, not the way that we've described it to you. We've tried to put it together in a form that the public can understand. For instance, the liquid memory-they didn't know what it was. We think we do. It has a ceramic metal composite, what looks like an electrolyte type of fluid. We've been talking with the Dow Chemical Corporation preliminarily about offering to them, in exchange for helping us determine exactly what is this fluid, some rights in its evolution. Because we don't think that we have the right mix for us as a company, we don't have the right mix of personnel in order to evaluate it. We are started the discussion. We intend to offer them non disclosure agreements because we think that they probably of all people might know a lot about what this device is. Because I'm led to believe they might have seen it before.

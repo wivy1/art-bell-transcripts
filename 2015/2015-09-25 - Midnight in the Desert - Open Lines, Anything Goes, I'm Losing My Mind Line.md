@@ -83,7 +83,13 @@ How are you? I hope I'm sounding okay here.
 You're sounding fine, and I don't rule out the fact that people calling on Skype may also be losing their minds. So, if that's the case, you know.
 
 [00:11:34] Caller 2 (Matthew):  
-Oh, I lost my mind years ago. That's all right. That's good. I was interested in last night's show. Doctor Jacobs, is it just me or is he getting more and more cynical?
+Oh, I lost my mind years ago. That's all right.
+
+[00:11:37] Art Bell:  
+That's good.
+
+[00:11:40] Caller 2 (Matthew):  
+I was interested in last night's show. Doctor Jacobs, is it just me or is he getting more and more cynical?
 
 [00:11:49] Art Bell:  
 Well, I think he is getting more cynical, but I can't blame him in view of the topic that he was talking about. I mean, he's saying there is an invasion of Earth going on right now, and he. You know what? I after the show, I went home last night, and my wife reminded me that about what is it now? 1, I think, in 58 males are now coming up with autism. Yes, 1 in 58, which is so totally through the roof that I don't know why it didn't occur to me last night. I wish he had. I said you should have texted me, but could it be that we're slowly being taken over and affected?

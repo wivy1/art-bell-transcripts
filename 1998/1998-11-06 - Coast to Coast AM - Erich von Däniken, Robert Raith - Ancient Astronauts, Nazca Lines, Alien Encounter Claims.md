@@ -756,7 +756,13 @@ All right. Well, the comment here might be, even though you are not familiar wit
 Uh-huh.
 
 [00:55:40] Art Bell:  
-There are so many theories now, so many conspiracy theories about who did it, how it happened, that if somebody were to come to a podium and stand up and say, "Here is the true story of Kennedy's death," and he were to tell the story, whatever it is, it would be just one more story. Even if it was absolutely true, we wouldn't see that; we would just hear one more story and add it onto the pile.
+There are so many theories now, so many conspiracy theories about who did it, how it happened, that if somebody were to come to a podium and stand up and say, "Here is the true story of Kennedy's death," and he were to tell the story, whatever it is, it would be just one more story.
+
+[00:56:02] Erich von Däniken:  
+I understand.
+
+[00:56:02] Art Bell:  
+Even if it was absolutely true, we wouldn't see that; we would just hear one more story and add it onto the pile.
 
 [00:56:09] Erich von Däniken:  
 I understand.

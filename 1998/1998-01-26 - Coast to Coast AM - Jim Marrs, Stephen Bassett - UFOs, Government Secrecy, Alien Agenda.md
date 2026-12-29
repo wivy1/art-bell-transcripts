@@ -218,19 +218,25 @@ Well, just look at the facts, Art. They started this program in the mid-'70s. It
 Sure.
 
 [00:24:24] Jim Marrs:  
-And so they continued this for over a quarter of a century through four administrations. Somebody obviously thought they were getting some valuable information, or it would have been stopped long before.
+And so they continued this for over a quarter of a century through four administrations. Somebody obviously thought they were getting some valuable information,
+
+[00:24:35] Art Bell:  
+All right.
+
+[00:24:35] Jim Marrs:  
+or it would have been stopped long before.
 
 [00:24:37] Art Bell:  
 All right. You said that's where a lot of Alien Agenda came from, and I think I've asked you this before. Alien Agenda, Jim. What is the agenda? What did Morehouse and the rest of them determine?
 
 [00:24:50] Jim Marrs:  
-Okay, these
+Okay. Well, we're- now we're getting into it.
 
 [00:24:51] Art Bell:  
-Fast walkers or whatever.
+These fast walkers or whatever. Yeah, we are.
 
-[00:24:53] Jim Marrs:  
-Yeah, we are. Let me touch briefly just on what I did with Alien Agenda. This is an overview. This is I did the same thing I did with the Kennedy assassination. That was a huge, complex issue full of all kinds of secondary issues, and what I did was pull it into one great big thing. Say here it all is without making any judgments as to this, that, and the other thing. Sifted it out to see what comes out. I did the same thing with the UFO thing. We go all the way back to the ancient astronauts. We take a look at the moon. We all think we know about the moon. We don't know squat about the moon. We've been there six times, and instead of answering all our questions, there's more questions now about the moon than there was when we started. Then we go into the saucers of the Third Reich. There's a whole story. Then we go to the recovery of craft and the allegations of such, the underground bases, the contactees, the abductees, cattle mutilations, crop circles, and then finally into the remote viewing.
+[00:24:55] Jim Marrs:  
+Let me touch briefly just on what I did with Alien Agenda. This is an overview. This is I did the same thing I did with the Kennedy assassination. That was a huge, complex issue full of all kinds of secondary issues, and what I did was pull it into one great big thing. Say here it all is without making any judgments as to this, that, and the other thing. Sifted it out to see what comes out. I did the same thing with the UFO thing. We go all the way back to the ancient astronauts. We take a look at the moon. We all think we know about the moon. We don't know squat about the moon. We've been there six times, and instead of answering all our questions, there's more questions now about the moon than there was when we started. Then we go into the saucers of the Third Reich. There's a whole story. Then we go to the recovery of craft and the allegations of such, the underground bases, the contactees, the abductees, cattle mutilations, crop circles, and then finally into the remote viewing.
 
 [00:25:54] Art Bell:  
 Yeah, let me stop you very quickly. There was a program about a week ago on an abduction of an entire family from was it Clear Lake? I think that was Clear Lake or something like that. Have you heard about that?
