@@ -821,7 +821,13 @@ And do the wild thing at 775-727-1295. No, no, no, no, no, no, no, no, no, no. S
 All right, let's not call it us and them.
 
 [00:36:33] Art Bell:  
-All right, turn your radio off first, and then I'll see. All right, okay. Turn the radio off. Thank you. So you think it's a collective we, huh?
+All right, turn your radio off first, and then I'll see. All right, okay.
+
+[00:36:38] Caller 7:  
+Turn the radio off.
+
+[00:36:39] Art Bell:  
+Thank you. So you think it's a collective we, huh?
 
 [00:36:44] Caller 7:  
 Pretty much. When I say collective we, I think more like-

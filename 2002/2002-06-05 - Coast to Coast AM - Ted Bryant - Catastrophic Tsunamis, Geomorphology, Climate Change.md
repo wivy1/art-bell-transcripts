@@ -127,7 +127,13 @@ Could they be using this to introduce a fear factor into people? I personally
 That would work. That would work.
 
 [00:26:18] Caller 2:  
-Now this is between you and I. If I looked up and I saw three craft or four craft or even one big craft, yes, I would say, yeah, okay. I think I'm seeing what I'm seeing. What am I to do about it? Turn left, turn right, jump up and down, go hurrah! You know.
+Now this is between you and I. If I looked up and I saw three craft or four craft or even one big craft...
+
+[00:26:27] Art Bell:  
+Yes.
+
+[00:26:28] Caller 2:  
+I would say, yeah, okay. I think I'm seeing what I'm seeing. What am I to do about it? Turn left, turn right, jump up and down, go hurrah! You know.
 
 [00:26:35] Art Bell:  
 Well, actually, I can answer, sir. Sir, I can answer that question for you.

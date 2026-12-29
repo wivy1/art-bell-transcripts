@@ -452,10 +452,10 @@ No, it's incredible. I when they released that film originally, was it an immedi
 The original?
 
 [00:33:51] Art Bell:  
-Yeah, the original. No. I mean, it's obviously a classic now.
+Yeah, the original. No. I mean, it's obviously a classic now. No. It wasn't a big smash.
 
-[00:33:55] Arnold Leibovit:  
-No. It wasn't a big smash. It was not a smash. In fact, it didn't have a big premiere. Alan Young is a friend of mine who was Filby in the original, who has a cameo in the new film. Told me that he didn't even know the film opened. He had to go to some theater in the Valley, San Fernando Valley.
+[00:33:57] Arnold Leibovit:  
+It was not a smash. In fact, it didn't have a big premiere. Alan Young is a friend of mine who was Filby in the original, who has a cameo in the new film. Told me that he didn't even know the film opened. He had to go to some theater in the Valley, San Fernando Valley.
 
 [00:34:14] Art Bell:  
 My my.
