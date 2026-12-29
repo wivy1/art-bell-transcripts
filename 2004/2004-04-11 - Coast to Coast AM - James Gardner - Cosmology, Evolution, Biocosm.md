@@ -95,7 +95,7 @@ Oh, incidentally, while we're on this subject, I heard earlier today that France
 Well, personally, I think everybody who's there right now should just get their asses out of there. You know, I mean, you guys basically. Well, you know, your president basically upset your own apple cart. You had Saddam Hussein effectively caged and defanged with a no-fly zone in the north and a no-fly zone in the south, and you've basically gone in and upset your own apple cart, and you're up to your neck in a substance that's a lot nastier than applesauce.
 
 [00:15:53] Art Bell:  
-I know, I know, I know, I know, I know. You don't need to preach to me. I know. I wasn't in favor of going in there in the first place, but the fact of the matter is, we're there now, and although it sounds an awful lot like psychology proffered in Vietnam, the fact of the matter is that we can't turn tail and run. Nor am I suggesting we ought to now. What we need to do is find a way to kill those who would have us dead. I mean, we just need to mop up with them, and if not, we're going to face another domestic horror of some sort. We may, anyway. But we are at war. Make no mistake, we're at war, and we are there now. So there is very little choice. No, I don't think we had to turn tail and run. Thank you very much. West of the Rockies, you are on the air. Hello.
+I know, I know, I know, I know, I know, I know. You don't need to preach to me. I know. I wasn't in favor of going in there in the first place, but the fact of the matter is, we're there now, and although it sounds an awful lot like psychology proffered in Vietnam, the fact of the matter is that we can't turn tail and run. Nor am I suggesting we ought to now. What we need to do is find a way to kill those who would have us dead. I mean, we just need to mop up with them, and if not, we're going to face another domestic horror of some sort. We may, anyway. But we are at war. Make no mistake, we're at war, and we are there now. So there is very little choice. No, I don't think we had to turn tail and run. Thank you very much. West of the Rockies, you are on the air. Hello.
 
 [00:16:42] Caller 4:  
 Hi.
@@ -650,7 +650,13 @@ All right.
 I know that's a heretical idea.
 
 [00:52:01] Art Bell:  
-Let's get to the evidence, if there is any. I mean, all right, fine on carbon. Yep. What other evidence would there be? I mean,
+Let's get to the evidence, if there is any. I mean, all right, fine on carbon.
+
+[00:52:09] James Gardner:  
+Yep.
+
+[00:52:10] Art Bell:  
+What other evidence would there be? I mean,
 
 [00:52:13] James Gardner:  
 One of the most important and very recent pieces of evidence comes from a theory of physics that the author Brian Greene has made famous, called superstring theory.
@@ -1595,7 +1601,13 @@ That you probably there's probably life all over this all over the whole univers
 Well, that's an interesting idea that in fact that if you view a human being as a communal organism, a set of cooperating single celled organisms, which in a way it is. Yeah, you could have, and that's similar to an idea that Fred Hoyle advanced of the sort of the black cloud that there could be intelligence in the form of a of an interstellar gas cloud. We just don't know. We're just at the beginning of understanding what forms intelligence could take. So I think what the caller is suggesting is certainly an area worth investigating.
 
 [01:57:19] Art Bell:  
-What about what's your view of we talked about germline therapy and of course we talked about Moore's law and where we're headed. Yep. Do you think which do you think is more likely to evolve first? Do you think it will be machine intelligence or awareness or whatever, or that they'll you know it'll be biological with germline therapy? In other words, where will the next leap occur? Which one do you look to?
+What about what's your view of we talked about germline therapy and of course we talked about Moore's law and where we're headed.
+
+[01:57:28] James Gardner:  
+Yep.
+
+[01:57:29] Art Bell:  
+Do you think, which do you think is more likely to evolve first? Do you think it will be machine intelligence or awareness or whatever, or that they'll you know it'll be biological with germline therapy? In other words, where will the next leap occur? Which one do you look to?
 
 [01:57:47] James Gardner:  
 I think they're going to be very. They're going to. They're. They're. For whatever reason, they're. They're pretty much on the same time frame.
@@ -2525,7 +2537,13 @@ I'm sure of that. All right, your book, "Biocosm: The New Scientific Theory of E
 `Amazon.com`, and also you can reach Amazon and Barnes and Noble and other booksellers through my website, which is `biocosm.org`.
 
 [02:49:14] Art Bell:  
-And we no doubt have a link on the website. You do. How's the? How long has the book been out?
+And we no doubt have a link on the website, right?
+
+[02:49:16] James Gardner:  
+You do.
+
+[02:49:17] Art Bell:  
+How's the- How long has the book been out?
 
 [02:49:19] James Gardner:  
 It's it was published first in September, and it's it was just selected last recently as one of the top ten science books published in 2003 by Amazon's editors.

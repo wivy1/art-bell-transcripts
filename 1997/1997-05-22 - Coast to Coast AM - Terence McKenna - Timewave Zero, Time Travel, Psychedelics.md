@@ -2196,7 +2196,13 @@ Ah, good. Welcome.
 Looks like the news is getting a little closer to me here with all this Air Force business you were talking about last night. I noticed the news is all full of that kind of business again. Everybody's saying how she was mistreated and it's a travesty of justice and all that kind of brouhaha.
 
 [02:53:10] Art Bell:  
-I think she got away rather lightly under the circumstances, and the circumstances were not just that she committed adultery. No. The circumstances were lies and disobedience, not following direct orders, and lots of stuff the military doesn't like.
+I think she got away rather lightly under the circumstances, and the circumstances were not just that she committed adultery.
+
+[02:53:20] Caller 25 (Clint):  
+No.
+
+[02:53:20] Art Bell:  
+The circumstances were lies and disobedience, not following direct orders, and lots of stuff the military doesn't like.
 
 [02:53:30] Caller 25 (Clint):  
 Yeah, I really couldn't agree with the argument that well everybody else does it. That was the big thing I thought. You know that never got me out of trouble when I was in grade school. I certainly don't think it should get anybody out of trouble in the Air Force.

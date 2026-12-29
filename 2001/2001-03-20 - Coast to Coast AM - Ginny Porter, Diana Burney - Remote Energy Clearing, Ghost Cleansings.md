@@ -502,8 +502,8 @@ Does that help you out a little?
 [00:34:19] Caller 7 (Dave):  
 Well, that's a shame because you know, I mean it's a cliche, but it truly is a beautiful country and it's just been so messed up.
 
-[00:34:26] Art Bell:  
-I appreciate the call. First-time caller on the air. Hello.
+[00:34:27] Art Bell:  
+Mm-hmm. I appreciate the call. First-time caller on the air. Hello.
 
 [00:34:30] Caller 8 (Ben):  
 Hi, this is Ben from Utah.
@@ -851,10 +851,10 @@ And I just don't mean like trapped on the earth plane, but I mean trapped and co
 I haven't heard of anything specifically like that, but we have removed lots of negative energies from computers.
 
 [00:49:00] Art Bell:  
-Negative energies from computers. In other words, you change from Microsoft to some other system.
+Negative energies from computers. In other words, you change from Microsoft to some other system?
 
-[00:49:09] Diana Burney:  
-That's a good one. They seem to some of the off-planet energies come in through the circuitry and the technology.
+[00:49:08] Diana Burney:  
+Yeah. That's a good one. They seem to some of the off-planet energies come in through the circuitry and the technology.
 
 [00:49:24] Art Bell:  
 You know, that just might be. I mean, there are people I know that have. There's really no answer, at the end of the day, for what's wrong with their computer. It's just a- it's destined to be, an evil computer, and when I say evil, I mean it will continue to do, upside down, awful things, driving its owner to thoughts of suicide. You know, it really gets that bad. If you're into computers, occasionally you can get a computer that, despite all the best logic in the world, is doing things that are unaccountable.
@@ -1289,10 +1289,19 @@ Well, there's two portals opening. There's openings for higher energy to come in
 The yin and the yang, I guess. Yeah, I see. Do you think right now, and this is something else I discussed with Evelyn, that on balance, when you look at everything that's happening in society, but you girls don't watch the news much, that the darker side is winning or the lighter side is winning?
 
 [01:10:53] Ginny Porter:  
-There's no doubt. We believe the lighter side is definitely winning. You do, yeah, definitely.
+There's no doubt. We believe the lighter side is definitely winning.
+
+[01:10:56] Art Bell:  
+You do?
+
+[01:10:56] Diana Burney:  
+Yeah, I agree.
+
+[01:10:57] Ginny Porter:  
+Yeah, definitely.
 
 [01:10:58] Diana Burney:  
-One of the reasons is the prophecies that we're all supposed to happen haven't really happened to the extent and the timing that they were predicted, and I believe a lot of that is because of the consciousness of the people.
+One of the reasons is the prophecies that were all supposed to happen haven't really happened to the extent and the timing that they were predicted, and I believe a lot of that is because of the consciousness of the people.
 
 [01:11:13] Art Bell:  
 Well, as you know, the most difficult thing it is said in prophecy or even remote viewing is timeline.
@@ -3095,7 +3104,13 @@ Actually, the new radar being a digital radar, yes, it is less likely. It looks 
 That's what I thought. Yeah.
 
 [02:42:17] Caller 21 (Dave):  
-Yeah. So you know, TCAS and other devices of that nature, it likes digital responses more than it does just core targets. So anyhow, try to really nail something down with the new equipment versus the old equipment, and considering the technology change right now, I would have to give a little bit more thought as to whether I really could think back and say I saw anything that was very disturbing, but what I did see is how we're all concerned about the energy crunch. Back in the '70s, I used to fly the New York route for oh a year or two or three, regular. And when we had what I call these phony fuel crunch, where there was supposed to be no more fuel in the world,
+Yeah. So you know, TCAS and other devices of that nature, it likes digital responses more than it does just core targets.
+
+[02:42:26] Art Bell:  
+Uh-huh.
+
+[02:42:27] Caller 21 (Dave):  
+So anyhow, try to try to really nail something down with the new equipment versus the old equipment, and considering the technology change right now, I would have to give a little bit more thought as to whether I really could think back and say I saw anything that was very disturbing, but what I did see is how we're all concerned about the energy crunch. Back in the '70s, I used to fly the New York route for oh a year or two or three, regular. And when we had what I call these phony fuel crunch, where there was supposed to be no more fuel in the world,
 
 [02:43:10] Art Bell:  
 Talking about in the '70s. Yeah,

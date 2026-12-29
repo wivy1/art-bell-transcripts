@@ -944,7 +944,13 @@ Yes.
 Yeah, and a year before I predicted an actress murdered, who was Adrienne Shelly. A year before that, I picked race wars. So before I can go 10 for 10, my last year's prediction was number 57.
 
 [01:07:32] Art Bell:  
-Now let me look at it. Okay, fifty-seven, fifty-seven. All right, that would be more school shootings.
+Now let me look at it.
+
+[01:07:34] Caller 18 (Keith):  
+Okay.
+
+[01:07:34] Art Bell:  
+Fifty-seven, fifty-seven. All right, that would be more school shootings.
 
 [01:07:42] Caller 18 (Keith):  
 Yes.

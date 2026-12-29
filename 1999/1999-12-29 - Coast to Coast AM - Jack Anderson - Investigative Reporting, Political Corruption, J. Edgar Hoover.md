@@ -510,7 +510,13 @@ There is no question about it. We owe him our gratitude for that, and we can be 
 Well, what was it specifically that caused him to say you were lower than regurgitated filth of vultures? Now that's pretty bad.
 
 [00:55:04] Jack Anderson:  
-That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You don't remember his name, Art, but-
+That's pretty bad, and I think that I think it was getting into his garbage. When Nixon-
+
+[00:55:10] Art Bell:  
+Oh. Oh.
+
+[00:55:11] Jack Anderson:  
+When Nixon came under fire, he sent his counsel. You don't remember his name, Art, but-
 
 [00:55:23] Art Bell:  
 Are you talking about Magruder?
@@ -1035,7 +1041,7 @@ Oh, that's true.
 So, I don't know. It's like-
 
 [01:28:29] Jack Anderson:  
-The real, the real tyrant in Washington is a benevolent tyrant, all right. The real tyrant is the bureaucrat. The bureaucrat in Washington is taking over. Increasingly, Americans have come to feel powerless and removed from the political process.
+The real, the real tyrant in Washington is a benevolent tyrant, Art. The real tyrant is the bureaucrat. The bureaucrat in Washington is taking over. Increasingly, Americans have come to feel powerless and removed from the political process.
 
 [01:28:58] Art Bell:  
 That's right. That's because they are.
@@ -1722,7 +1728,13 @@ I hadn't really thought about it. Somebody handsome.
 Your picture's in the book, so
 
 [02:09:54] Jack Anderson:  
-I don't want. Yeah, I want. I don't want people to think that I'm as ugly as I am. I've gotten an Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
+I don't want. Yeah, I want. I don't want people to think that I'm as ugly as I am. I've gotten an Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today.
+
+[02:10:23] Art Bell:  
+Well-
+
+[02:10:23] Jack Anderson:  
+And I'm going to insist upon a lead character that
 
 [02:10:27] Art Bell:  
 Portrays that.
@@ -1857,7 +1869,7 @@ Yeah, you and I, yeah, we, you and I need to commiserate on this because this is
 And the media in general, I mean, boy, I'll tell you, when Dan Rather or Brokaw or whatever, When they speak, it's like the word.
 
 [02:19:05] Jack Anderson:  
-Yeah, but they don't have the editorial flexibility that you do and that I do.
+Yeah, but they don't have, they don't have the editorial flexibility that you do and that I do.
 
 [02:19:15] Art Bell:  
 That's absolutely correct.
@@ -2538,10 +2550,16 @@ I know. I wonder if that's what's underway right now.
 And she said, "I'm going to leave her. I'm going to leave you." And he straightened up for a while, but I'm told that on a trip, a Secret Service agent alerted, tipped off the First Lady that he had a bimbo on board. She went rushing out to the Andrews Air Force Field, Andrews Field, and met the plane when it arrived, and caught him in the getting dressed after, afterwards, and she came back and said to one of her friends, "That bastard! If he, I'm going to divorce him and run against him in 1996." And of course, she didn't do but this is what she threatened to do. This was the period where even some of the rest of the press got pieces of the story told about her throwing a lamp at him or something like that.
 
 [03:16:12] Art Bell:  
-Pottering, various things. Yeah, I've heard all those stories.
+Pottery and various things.
 
-[03:16:19] Jack Anderson:  
-She not too long ago during the Lewinsky affair, a very good source of mine told me that she was visiting with Hillary in Hillary's office, and the president came in and started saying, "How's my favorite lady? How's my girlfriend? How's my sweetheart?" And she let the glasses slide down the end of her nose, looked up at him, and said, "Is there something I can do for you?" Very coldly. So things are not well between them.
+[03:16:14] Jack Anderson:  
+Yeah.
+
+[03:16:14] Art Bell:  
+I've heard all those stories.
+
+[03:16:15] Jack Anderson:  
+She, she, not too long ago during the Lewinsky affair, a very good source of mine told me that she was visiting with Hillary in Hillary's office, and the president came in and started saying, "How's my favorite lady? How's my girlfriend? How's my sweetheart?" And she let the glasses slide down the end of her nose, looked up at him, and said, "Is there something I can do for you?" Very coldly. So things are not well between them.
 
 [03:16:55] Art Bell:  
 Well, I sense that, and so I was kind of curious whether this New York thing might be-I guess not the beginning of the end, but near the end of the.

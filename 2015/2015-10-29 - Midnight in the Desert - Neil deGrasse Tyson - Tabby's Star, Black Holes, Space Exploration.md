@@ -267,7 +267,13 @@ Yeah, if something landed, the door opens, the ramp comes down, little green guy
 A hundred million guns in the United States would greet him first. Then we'll hand him over to the military.
 
 [00:29:44] Art Bell:  
-Yeah, that's right. I'm afraid. Yep. All right, let's move on to other things. So much while we're still while we quite have not left alien life. The big question is: Is it your view that somewhere out there, almost unquestionably, there is life?
+Yeah, that's right. I'm afraid.
+
+[00:29:46] Neil deGrasse Tyson:  
+Yep.
+
+[00:29:47] Art Bell:  
+All right, let's move on to other things. So much while we're still while we quite have not left alien life. The big question is: Is it your view that somewhere out there, almost unquestionably, there is life?
 
 [00:30:03] Neil deGrasse Tyson:  
 Well, the way you have to approach that is not saying yes or no. You just have to sort of assess likelihoods, and so if you look at Earth-
@@ -884,10 +890,16 @@ There we go.
 I heard your voice.
 
 [01:41:13] Art Bell:  
-I could hear. Suddenly, you heard my voice. Wow, incredible! Absolutely incredible. Okay, I got.
+I could hear. Suddenly, you heard my voice?
+
+[01:41:16] Neil deGrasse Tyson:  
+Yeah.
+
+[01:41:16] Art Bell:  
+Wow, incredible! Absolutely incredible. Okay, I got.
 
 [01:41:20] Neil deGrasse Tyson:  
-Because you just kind of blinked away.
+It was odd because you just kind of blanked away.
 
 [01:41:21] Art Bell:  
 Ah.

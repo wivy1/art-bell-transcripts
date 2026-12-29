@@ -267,7 +267,13 @@ In civvies.
 Okay. So they didn't bat an eye at you.
 
 [00:26:22] Caller 2 (Joyce):  
-No, and so I'm still thinking, what is this? And then I looked across, and there was some stairs that went down, which there's no stairs that should be any stairs there. And next to the stairs was a mop bucket with a mop in it. Yes. And I thought, well, what's that doing here? Because in today's hospitals, there's no such thing.
+No, and so I'm still thinking, what is this? And then I looked across, and there was some stairs that went down, which there's no stairs that should be any stairs there. And next to the stairs was a mop bucket with a mop in it.
+
+[00:26:40] Art Bell:  
+Yes.
+
+[00:26:40] Caller 2 (Joyce):  
+And I thought, well, what's that doing here? Because in today's hospitals, there's no such thing.
 
 [00:26:48] Art Bell:  
 Your story is holding up very well here.
@@ -384,7 +390,25 @@ You do?
 Well, oh, I don't. Where I'm at now.
 
 [00:30:10] Art Bell:  
-Oh well, if you can do it anywhere, it's `artbell@aol.com`. `aol.com`. Yep. Or you can write to me, or you can send me a fax. Okay. Or you can send a pigeon. Okay. All right. I'll look forward to it. Thank you very much. That was a good story. Now, that was the spirit that I'm after here. Actually, you know what? I kind of believe that story. How about you? I kind of believe it. That was told very well. Either that was very well told and thought out, or it was real. You tell me. A man, a normal hospital clerk, goes for a short elevator ride. But does he go to the floor he thinks he's going to? No, ladies and gentlemen. He goes to another time. Oh, west of the Rockies, you're on the air. Hello.
+Oh well, if you can do it anywhere, it's `artbell@aol.com`.
+
+[00:30:15] Caller 2 (Joyce):  
+`aol.com`.
+
+[00:30:17] Art Bell:  
+Yep. Or you can write to me, or you can send me a fax.
+
+[00:30:22] Caller 2 (Joyce):  
+Okay.
+
+[00:30:23] Art Bell:  
+Or you can send a pigeon.
+
+[00:30:25] Caller 2 (Joyce):  
+Okay.
+
+[00:30:26] Art Bell:  
+All right. I'll look forward to it. Thank you very much. That was a good story. Now, that was the spirit that I'm after here. Actually, you know what? I kind of believe that story. How about you? I kind of believe it. That was told very well. Either that was very well told and thought out, or it was real. You tell me. A man, a normal hospital clerk, goes for a short elevator ride. But does he go to the floor he thinks he's going to? No, ladies and gentlemen. He goes to another time. Oh, west of the Rockies, you're on the air. Hello.
 
 [00:31:16] Caller 3 (Fritz):  
 Hello there. This is Fritz calling from Phoenix.
@@ -981,7 +1005,19 @@ All right. So the next one, watch for me waving at you now.
 I will.
 
 [01:09:42] Art Bell:  
-All right. Okay. Bye bye. Yes. Now she violated my timeline. Look, I'm going to say this again because I know some of you may be joining the show late. I'm holding one line open only for people who have traveled in time, time travelers. Now, these do not include people who have been in airplanes and gone through time zones. These do not include people who have mentally traveled in time. These do not include people who have been in trances. What I am talking about here are stories we've had a couple that H.G. Wells would be proud of. Something involving a machine with knobs and levers and that sort of thing. The elevator story in the first hour was really good, representative, in fact, of what I want. East of the Rockies, you're on the air. Hi.
+All right.
+
+[01:09:42] Caller 11:  
+Okay.
+
+[01:09:43] Art Bell:  
+Bye bye.
+
+[01:09:43] Caller 11:  
+Bye.
+
+[01:09:45] Art Bell:  
+Yes. Now she violated my timeline. Look, I'm going to say this again because I know some of you may be joining the show late. I'm holding one line open only for people who have traveled in time, time travelers. Now, these do not include people who have been in airplanes and gone through time zones. These do not include people who have mentally traveled in time. These do not include people who have been in trances. What I am talking about here are stories we've had a couple that H.G. Wells would be proud of. Something involving a machine with knobs and levers and that sort of thing. The elevator story in the first hour was really good, representative, in fact, of what I want. East of the Rockies, you're on the air. Hi.
 
 [01:10:41] Caller 12 (Don):  
 Good morning, Art. This is your boy Don from KARV in Russellville, Arkansas. How you doing?
@@ -1677,10 +1713,10 @@ Oh, you bought one of you.
 Yeah, I remember. And I said I was getting phone calls from myself.
 
 [01:37:46] Art Bell:  
-Yes,
+Yes, I remember.
 
-[01:37:47] Caller 18 (Mike):  
-I remember. Yes. Well, those continued, and now I know why. Just you know. Anyway, gives us things. They didn't work very well.
+[01:37:48] Caller 18 (Mike):  
+Yes. Yes. Well, those continued, and now I know why. Just you know. Anyway, gives us things. They didn't work very well.
 
 [01:37:57] Art Bell:  
 Must have worked.
@@ -1764,7 +1800,13 @@ Well, those are reverse engineered vehicles, and when I was in the military, I l
 Well, will you now? You are a permanent resident now in 1997.
 
 [01:41:34] Caller 18 (Mike):  
-Well, no, actually, I had to come here and call in because I remember hearing this call. So I'm fulfilling my paradox. Oh my God! It's like the phone calls I was giving myself, and I called you about that. Gee,
+Well, no, actually, I had to come here and call in because I remember hearing this call. So I'm fulfilling my paradox.
+
+[01:41:40] Art Bell:  
+Oh my God!
+
+[01:41:42] Caller 18 (Mike):  
+It's like the phone calls I was giving myself, and I called you about that. Gee,
 
 [01:41:47] Art Bell:  
 Well,

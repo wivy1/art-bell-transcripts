@@ -65,7 +65,19 @@ Ah yes
 Into space, knowing adverse tragic effects could cause Jupiter to be turned into another sun.
 
 [00:28:48] Art Bell:  
-Yes, à la *2010*. Yes. Do you remember the movie *2010*?
+Yes.
+
+[00:28:48] Caller 1:  
+And-
+
+[00:28:49] Art Bell:  
+À la *2010*.
+
+[00:28:51] Caller 1:  
+Yes.
+
+[00:28:51] Art Bell:  
+Now, do you remember the movie *2010*?
 
 [00:28:54] Caller 1:  
 Yes, I do.
@@ -218,7 +230,13 @@ Right, take care. Now he's right. I just heard about the RF tagging thing. It is
 Hello, Art. My name is Caleb. I'm calling from Birmingham, Alabama. I'm listening to you on 960 WERC, and I'm sorry, I'm kind of a little nervous.
 
 [00:35:26] Art Bell:  
-Are you? Well, relax. Your telephone line, though, is kind of bad. It's crackling and crunching. Oh. Anyway, Birmingham. Okay. Well, welcome. What's up?
+Are you? Well, relax. Your telephone line, though, is kind of bad. It's crackling and crunching.
+
+[00:35:32] Caller 4 (Caleb):  
+Oh.
+
+[00:35:32] Art Bell:  
+Anyway, Birmingham. Okay. Well, welcome. What's up?
 
 [00:35:35] Caller 4 (Caleb):  
 Well, I've talked to you two years ago, about three or four times, but I just wanted to... Actually, I called to thank you. About last March, a Friday night last March,
@@ -710,7 +728,13 @@ Oh, really?
 Oh, yeah. So HAARP was busy measuring while the other side was producing the energy. There was a lot of microwave activity and things like that. And one of the things I did right away was I checked the satellites for atmospheric electricity, and there was none. The closest atmospheric electricity that day was in Kentucky, so way out of the picture.
 
 [01:08:11] Art Bell:  
-Huh. Huh. I have seen in the valley where I live here, little Pahrump Valley, and of course we live close to Area 51 here. But I have seen an electromagnetic blanket descend on this valley that didn't let anything through, and we proved it. I mean, it shut down. I've got a Ku-band uplink here that does a program, you know, sends a program to satellite and then on to New York and all over the world. But baby, it shut down. I could go in there and watch the EB level, and I watched it watched it decline to the point where after the satellite actually lost lock, and boom, it was gone. And then I've got microwave internet that I receive here, James. It stopped, and the graphs all coincided. It all happened at the same time. It's like some kind of electromagnetic blanket descended on this valley, and nothing worked. Nothing. Oh. So I've seen that happen, and I wonder if that's somebody toying around with who knows what. Tesla. Tesla related. I would have no way of knowing, but I've seen that happen.
+Huh. Huh. I have seen in the valley where I live here, little Pahrump Valley, and of course we live close to Area 51 here. But I have seen an electromagnetic blanket descend on this valley that didn't let anything through, and we proved it. I mean, it shut down. I've got a Ku-band uplink here that does a program, you know, sends a program to satellite and then on to New York and all over the world. But baby, it shut down. I could go in there and watch the EB level, and I watched it watched it decline to the point where after the satellite actually lost lock, and boom, it was gone. And then I've got microwave internet that I receive here, James. It stopped, and the graphs all coincided. It all happened at the same time. It's like some kind of electromagnetic blanket descended on this valley, and nothing worked. Nothing.
+
+[01:09:10] James McCanney:  
+Wow.
+
+[01:09:10] Art Bell:  
+So I've seen that happen, and I wonder if that's somebody toying around with who knows what. Tesla. Tesla related. I would have no way of knowing, but I've seen that happen.
 
 [01:09:23] James McCanney:  
 Well, and usually it's adjustment of the ionosphere because a lot of those, especially the satellite frequencies, especially the uplinks, I believe, are higher frequency than the downlinks.
@@ -2256,10 +2280,16 @@ All right. Well, James, you want to try and tackle that one?
 Well, theoretically, it would take us and everything else along with it.
 
 [02:47:18] Art Bell:  
-That was always my impression about that problem. Oh yeah, that's right. And out goes the baby with the bathwater, right?
+That was always my impression about black holes.
+
+[02:47:19] James McCanney:  
+We would cure the problem.
+
+[02:47:20] Art Bell:  
+Oh yeah, that's right. And out goes the baby with the bathwater, right?
 
 [02:47:24] James McCanney:  
-Yes.
+Yes, yes.
 
 [02:47:25] Art Bell:  
 And the baby's Mother Earth. Wow. Wildcard line, you're on the air with James McCanney. Hello. Hello. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air with James McCanney. Hello.

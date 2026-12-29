@@ -1148,10 +1148,28 @@ Right. What do you hear there, Richard? Let's do it one more time. No deal with 
 Yeah, I hear the L there, Richard.
 
 [01:09:20] David John Oates:  
-Yeah, I will have all this out by Saturday night, and we'll have this whole thing blown wide open. But I was disappointed. I was so much one of those pictures to be real.
+Yeah, I will have all this out by Saturday night.
+
+[01:09:23] Art Bell:  
+All right.
+
+[01:09:23] David John Oates:  
+And we'll have this whole thing blown wide open. But I was disappointed. I so much wanted those pictures to be real.
 
 [01:09:30] Richard C. Hoagland:  
-I'm not. Right. Look, regardless of whether Kent's story was true, Kent's real story is true.
+Oh, I'm not.
+
+[01:09:32] David John Oates:  
+Right.
+
+[01:09:32] Richard C. Hoagland:  
+Look, regardless of whether Kent's story was true-
+
+[01:09:37] David John Oates:  
+Yep.
+
+[01:09:37] Richard C. Hoagland:  
+Kent's real story is true.
 
 [01:09:39] David John Oates:  
 Right.

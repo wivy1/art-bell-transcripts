@@ -587,10 +587,10 @@ Bad timing to have that kind of experience.
 Well, it was because I could have been killed.
 
 [00:37:32] Art Bell:  
-Yeah, absolutely, absolutely.
+Yeah, absolutely.
 
 [00:37:34] Caller 10:  
-And so the train was clacking right next to me, and I just wanted to get on that train. That was all I was thinking. At one point, the universe just opened. I saw a starscape and a grid pattern, and it was flashing all these. I was taking in about 100,000 frames a second, and I think the whole thing lasted about two seconds. But I understood that the universe was okay as it was. It was okay. There was an equal amount of good and an equal amount of bad going on.
+Absolutely. And so the train was clacking right next to me, and I just wanted to get on that train. That was all I was thinking. At one point, the universe just opened. I saw a starscape and a grid pattern, and it was flashing all these. I was taking in about 100,000 frames a second, and I think the whole thing lasted about two seconds. But I understood that the universe was okay as it was. It was okay. There was an equal amount of good and an equal amount of bad going on.
 
 [00:38:04] Art Bell:  
 Probably true. Yeah, that's a good thing because we're sure not going to change it.
@@ -2146,10 +2146,16 @@ Well, but I think that's a political position because remember, if you've experi
 I know.
 
 [01:55:52] Richard C. Hoagland:  
-So you know, if he heard us back when we did this first show, which was what about five six years ago, when Larry brought those pieces back.
+So you know, if he heard us back when we did this first show, which was what, about five, six years ago?
+
+[01:55:59] Art Bell:  
+Mm-hmm.
+
+[01:56:00] Richard C. Hoagland:  
+When Larry brought those pieces back?
 
 [01:56:02] Art Bell:  
-Yes,
+Yes.
 
 [01:56:03] Richard C. Hoagland:  
 It was before I left Weehawken, and that was in '97. So it was somewhere around '97.

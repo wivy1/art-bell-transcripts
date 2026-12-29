@@ -1169,7 +1169,19 @@ I have a kind of a religious question for you. Now, I understand, Charles, that 
 Ah, that's a good question. It depends on whether you think that God is a creature of the universe or exists outside of it. If you see your God as embedded within the fabric of the universe that we're embedded in, every possible permutation of matter and energy. If God is created out of matter or energy or something like that, yes, there would have to be universes where God has different properties. If you see God as kind of sitting on top and external to this multiverse, and kind of sitting outside and watching it from afar, there's no reason why you'd have to have different gods with different properties.
 
 [02:07:34] Art Bell:  
-I have a question for you - a what-if question like his - that I can ask, and that is, in our universe with our laws of physics, if there is a god, does there also have to be an evil force?
+I have a question for you - a what-if question like his -
+
+[02:07:39] Charles Seife:  
+Mm-hmm.
+
+[02:07:40] Art Bell:  
+That I can ask, and that is, in our universe with our laws of physics, if there is a god,
+
+[02:07:51] Charles Seife:  
+Mm-hmm.
+
+[02:07:52] Art Bell:  
+Does there also have to be an evil force?
 
 [02:07:57] Charles Seife:  
 Well, it depends. I mean, the if you believe that there is an essence that is, I mean, created that is good, I would assume that. I mean, it would make sense because there's all sorts of conservation laws for other things. I would assume that there would be a conservation law that you'd have an equal and opposite evil to cancel it out in the equations, but of course this is not physical. I mean, this is all speculation.

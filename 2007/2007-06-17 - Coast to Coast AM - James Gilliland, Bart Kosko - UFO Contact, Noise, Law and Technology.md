@@ -35,7 +35,7 @@ All right, what kind of other than your NDE, other than your NDE, what contacts?
 Well, I've had about three different experiences. One was a face to face with a group called the Pleiadians, and they're exquisitely beautiful beings. They're very genetically refined and very advanced.
 
 [00:05:16] Art Bell:  
-Describe physically what these beings look like.
+Describe physically what these beings looked like.
 
 [00:05:20] James Gilliland:  
 The only ones I've seen are female, and because they say the first contacts are female, because when you meet a being that's very powerful like that, that has a lot of energy, and you see a male, a lot of times, people run for their gun or they run for something else.
@@ -952,7 +952,13 @@ So physical matter molecules are not in atoms. They're not like you learned in g
 Okay, Bart, if you could, we live in an amazing age. You know, with nanotechnology and all the bio stuff that's going on. If you could be in any field right now, or let me restructure that. What do you think is the fastest, most productive, moving field of technology right now?
 
 [01:38:25] Bart Kosko:  
-I think nanotech. I think I would combine chemistry with computer science, something like that.
+I think nanotech.
+
+[01:38:26] Art Bell:  
+Nano-
+
+[01:38:26] Bart Kosko:  
+I think I would combine chemistry with computer science, something like that.
 
 [01:38:32] Art Bell:  
 Uh huh. Do you see that?

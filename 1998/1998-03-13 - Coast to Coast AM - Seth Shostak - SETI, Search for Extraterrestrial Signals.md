@@ -311,7 +311,7 @@ That's the maybe that's a bad word too. But anyhow, that's the official candidat
 There you go. Candidates, that's better.
 
 [00:19:50] Seth Shostak:  
-Yeah, I'm not sure. Okay. Now candidates, and we've gone through about a third of the list. But even when you've gone through 1,000 candidates, you know, 1,000 nearby stars, they're on the order of a half trillion stars in our galaxy. Yes. Just our galaxy. So this has been likened to trying to find a needle in a haystack, and you know, we've taken maybe a teaspoonful of hay so far and not found the needle. And so it's kind of early days to say that maybe we should give up.
+Yeah, I'm not sure. Okay. Now candidates, and we've gone through about a third of the list. But even when you've gone through 1,000 candidates, you know, 1,000 nearby stars, they're on the order of a half trillion stars in our galaxy. And that's just our galaxy. So this has been likened to trying to find a needle in a haystack, and you know, we've taken maybe a teaspoonful of hay so far and not found the needle. And so it's kind of early days to say that maybe we should give up.
 
 [00:20:15] Art Bell:  
 Can you focus specifically on one star? I'm asking you a question about beam width now, in effect. In other words, can you be that narrow so that you're looking at one particular star or system?
@@ -1529,7 +1529,13 @@ The answer to that is no. I mean, if you want to buy a good communications grade
 So maybe they're communicating with us. Maybe they're not, as you know, I believe they are. So maybe their approach is never going to be the way that we think that it is.
 
 [01:41:08] Art Bell:  
-We have. Let me answer it this way, and then I've got to go. We have researchers that are doing hypnosis, a regression that are looking into the abduction syndrome. We have researchers that go out every time there's a crop circle, and lots of people looking at things that occur here on Earth. True. That should not take the place of looking for a signal from out there, where it is so likely.
+We have. Let me answer it this way, and then I've got to go. We have researchers that are doing hypnosis, a regression that are looking into the abduction syndrome. We have researchers that go out every time there's a crop circle, and lots of people looking at things that occur here on Earth.
+
+[01:41:23] Caller 3 (Scott):  
+True.
+
+[01:41:24] Art Bell:  
+That should not take the place of looking for a signal from out there, where it is so likely.
 
 [01:41:32] Caller 3 (Scott):  
 Point well taken.
@@ -1817,7 +1823,7 @@ I have an astronomy astrology question for the doctor. All right. I was wonderin
 All right. All right.
 
 [01:58:59] Seth Shostak:  
-Well, that last one's probably got me stumped, but I can maybe attack some of the others. Yeah, Pluto. You know, of course, ninth planet. It's the farthest one out there, and it's got this big moon, which is almost as big as it is. Carry on. But those, you know, we call them planets, and you could say, well, maybe they're just big asteroids that got captured into an orbit that makes them pretty much like a planet. The orbit of Pluto is a little bit unusual compared to the other planets, so there's some possibility that Pluto. I mean, it's even been suggested it was an escaped moon from Neptune and so forth. But let's call it a planet. If you go out beyond Pluto, there are other big rocks out there, okay? And something like a dozen have been discovered in the last 15 or 20 years. When I say big rocks, they're on the order of the size of a football field or a couple of miles across. Now, you're going to call those planets? Yes, almost a matter of definition. We don't. We call them asteroids. If you go further out, you hit the Oort cloud. Now, you can't really see the Oort cloud, but you know it's there. This is a big cloud of comets. When I say big cloud, I mean there are like maybe 100 trillion comets out there. Small things, the big things. This comet that was visiting us last spring,
+Well, that last one's probably got me stumped, but I can maybe attack some of the others. Yeah, Pluto. You know, of course, ninth planet. It's the farthest one out there, and it's got this big moon, which is almost as big as it is. Carry on. But those, you know, we call them planets, and you could say, well, maybe they're just big asteroids that got captured into an orbit that makes them pretty much like a planet. The orbit of Pluto is a little bit unusual compared to the other planets, so there's some possibility that Pluto. I mean, it's even been suggested it was an escaped moon from Neptune and so forth. But let's call it a planet. If you go out beyond Pluto, there are other big rocks out there, okay? And something like a dozen have been discovered in the last 15 or 20 years. When I say big rocks, they're on the order of the size of a football field or a couple of miles across. Now, you're going to call those planets? Yeah, it's almost a matter of definition. We don't. We call them asteroids. If you go further out, you hit the Oort cloud. Now, you can't really see the Oort cloud, but you know it's there. This is a big cloud of comets. When I say big cloud, I mean there are like maybe 100 trillion comets out there. Small things, the big things. This comet that was visiting us last spring,
 
 [02:00:10] Art Bell:  
 Hale-Bopp?
@@ -2153,7 +2159,7 @@ Like you saw in Contact, you know, in the end, that's what Jodie Foster did. She
 All right, because that kind of communication-if you could ever discover that medium-might be a very busy place indeed. We might be surprised.
 
 [02:23:33] Seth Shostak:  
-Well, that's right, and if that's the way to do things, then we're, of course, barking up the wrong tree. Let's we'll say that.
+Well, that's right, and if that's the way to do things, then we're, of course, barking up the wrong tree. That's- we'll say that.
 
 [02:23:42] Art Bell:  
 All right, Wildcard Line, you're on the air with Seth and Art. Good morning.

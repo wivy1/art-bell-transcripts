@@ -688,7 +688,13 @@ Hi. I was wondering with these future progressions and so forth, is this an effe
 Well, actually, it is because you know most scientific discoveries, if you look at them, have really come from dream levels, and people have used this. Edison used it. Da Vinci used it. You name it. Einstein did it too. Was his was his mentality with the theory of relativity? So yes, you can do that, and with all the online cyber maniacs and such going on, people can look upon the 21st century, 22nd century, and so on and beyond, or even going back to going ahead to 20 and 30 years, and actually pick out technology in their respective fields that they want and use it. I have no problem with that. People have people have done it.
 
 [01:00:43] Art Bell:  
-All right. Well, I have done Now let me tell you what I've done, doctor. It's very interesting. I'm an electronic nut. I've enjoyed electronics all my life. Became a ham at 12 years old, and I have been fixing electronic gadgets all my life. And I'm a madman when it comes to it. In other words, I either fix it or break it beyond any possibility of repair. Okay. And I'm that kind of madman. I keep going at it until I get it. That's impossible. Or that's right. That's right. And many times I've worked on something and worked on worked on it. Spent the whole day on it. I'm pounding on walls, hitting my head on the wall, and going nuts. And I finally give up and I say, "Damn it, that's it," and go to bed. And the next morning, this has happened many times. I wake up and I know what it is. I know exactly what was wrong, and I go straight to it and fix it.
+All right. Well, I have done Now let me tell you what I've done, doctor. It's very interesting. I'm an electronic nut. I've enjoyed electronics all my life. Became a ham at 12 years old, and I have been fixing electronic gadgets all my life. And I'm a madman when it comes to it. In other words, I either fix it or break it beyond any possibility of repair.
+
+[01:01:03] Bruce Goldberg:  
+Okay.
+
+[01:01:04] Art Bell:  
+And I'm that kind of madman. I keep going at it until I get it. That's impossible. Or that's right. That's right. And many times I've worked on something and worked on worked on it. Spent the whole day on it. I'm pounding on walls, hitting my head on the wall, and going nuts. And I finally give up and I say, "Damn it, that's it," and go to bed. And the next morning, this has happened many times. I wake up and I know what it is. I know exactly what was wrong, and I go straight to it and fix it.
 
 [01:01:30] Bruce Goldberg:  
 What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you're doing is actually-
@@ -1152,7 +1158,19 @@ All right, well-
 I really do. I mean, those are things I ques-
 
 [01:21:53] Art Bell:  
-This is something- Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing?
+This is something- Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent.
+
+[01:22:21] Bruce Goldberg:  
+Yeah.
+
+[01:22:21] Art Bell:  
+Inevitably, people will say that.
+
+[01:22:23] Bruce Goldberg:  
+Right.
+
+[01:22:23] Art Bell:  
+So why is there so much feuding going on out there over this kind of thing?
 
 [01:22:27] Bruce Goldberg:  
 Well, it's a question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get hundreds of calls.
@@ -1490,7 +1508,13 @@ Okay, now I do not dream.
 Yes, you do.
 
 [01:47:24] Bruce Goldberg:  
-Yes, you do. You dream for three hours a night, or you would be a corpse right now. You would be. Oh, yeah. Seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
+Yes, you do. You dream for three hours a night, or you would be a corpse right now. You would be.
+
+[01:47:28] Caller 11:  
+Oh.
+
+[01:47:28] Bruce Goldberg:  
+Yeah, seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
 
 [01:47:37] Art Bell:  
 What he means, what, doctor, what he means is he doesn't remember dreams.

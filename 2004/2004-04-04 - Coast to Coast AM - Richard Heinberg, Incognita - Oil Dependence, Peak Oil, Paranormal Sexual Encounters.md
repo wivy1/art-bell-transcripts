@@ -371,10 +371,10 @@ Art had to give his last name, so we'd know you two apart. This is Jeff in San B
 Yes, sir.
 
 [00:31:58] Caller 4 (Jeff):  
-And I called to talk to you a little bit about antennas, but I want to touch on what Nita brought up. You know, spiritually, music and meditation do a similar realm, and Pink Floyd for me resonates the human soul. And there's a song called "The Great Gig in the Sky" with absolutely no words, I believe the lady's name is Torry that sings that, and every time I hear it, it feels like I refer to it as cosmic orgasmic and
+And I called to talk to you a little bit about antennas, but I want to touch on what Nita brought up. You know, spiritually, music and meditation do a similar realm, and Pink Floyd for me resonates the human soul. And there's a song called "The Great Gig in the Sky" with absolutely no words, I believe the lady's name is Torry that sings that, and every time I hear it, it feels like I refer to it as cosmic orgasmic and interestingly enough-
 
 [00:32:23] Art Bell:  
-Interesting. Like the Big Bang.
+Like, like, like the Big Bang.
 
 [00:32:26] Caller 4 (Jeff):  
 That's it, and Nita brought that up, and when she said that, I just went, "Wow!" It just connected, and if you ever get a chance to play that for maybe some of your bumper music, I think people might get an opportunity who might not have been exposed to Pink Floyd, although that's been around since '73, Dark Side of the Moon. They'd be interested in maybe hearing a little bit of that to see how that kind of music might do it for them, or whatever type of music I personally like saxophone, like you've mentioned, and a guitar. It seems to touch that chord in the human soul.

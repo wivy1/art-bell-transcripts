@@ -998,7 +998,13 @@ I am in Las Vegas.
 All right.
 
 [01:50:23] Caller 5 (Tony):  
-This is Tony. Yeah, Dr. Goldberg. Yeah. I got a kind of worded question for you. It's somewhat long. That's the only one I got. How do we know that you're not working for the military, screening people that experience blue strobing light and paralysis, by claiming you are an out of body experience when really, what's happening is people that are experiencing the blue light and paralysis are experiencing maybe possibly the beginnings of an interdimensional abduction by interdimensional beings and subject to any number of you know involuntary.
+This is Tony. Yeah, Dr. Goldberg.
+
+[01:50:25] Bruce Goldberg:  
+Yeah.
+
+[01:50:26] Caller 5 (Tony):  
+I got a kind of worded question for you. It's somewhat long. That's the only one I got. How do we know that you're not working for the military, screening people that experience blue strobing light and paralysis, by claiming you are an out of body experience when really, what's happening is people that are experiencing the blue light and paralysis are experiencing maybe possibly the beginnings of an interdimensional abduction by interdimensional beings and subject to any number of you know involuntary.
 
 [01:50:55] Art Bell:  
 All right. Without winding this too far, you're simply asking him if he's a disinformation agent, right?

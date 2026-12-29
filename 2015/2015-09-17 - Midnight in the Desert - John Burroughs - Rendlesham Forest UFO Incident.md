@@ -688,7 +688,7 @@ This is where it gets real shady: they basically leave it as the fact that we've
 Wow!
 
 [00:58:33] John Burroughs:  
-Because they're classified. I mean, McCain's office said it. Kyl's office said it. Do I have any writing from the VA? No, they won't answer that question. But ultimately, my oh, and I even tried to get some of my stuff. I tried to pull a little fast one. I did get a little bit of it before the rest of it got locked down. But it's also what's interesting is it's all computerized now. It's in the VistA system. But the VistA system is a direct link between the VA and the Department of Defense, and all my stuff that relates to my heart. Even a couple of my lower level doctors can't get at it. They've even admitted it to me. They said we don't have the clearance to look at your records.
+Because they're classified. I mean, McCain's office said it. Kyl's office said it. Do I have it in writing from the VA? No, they won't answer that question. But ultimately, my oh, and I even tried to get some of my stuff. I tried to pull a little fast one. I did get a little bit of it before the rest of it got locked down. But it's also what's interesting is it's all computerized now. It's in the VistA system. But the VistA system is a direct link between the VA and the Department of Defense, and all my stuff that relates to my heart. Even a couple of my lower level doctors can't get at it. They've even admitted it to me. They said we don't have the clearance to look at your records.
 
 [00:59:13] Art Bell:  
 What about the-
@@ -868,7 +868,7 @@ Right.
 But they've really messed up here, severely messed up. And I kind of wonder whether we'll ever know. I mean, you must have days like that as well, John. You know, where they'll just come up to the date, and then somehow it'll be another date. It'll be further down the line.
 
 [01:13:05] John Burroughs:  
-Well, that's what they've done with this twice now.
+Well, that's what they've done with this twice now. Yeah.
 
 [01:13:07] Art Bell:  
 Well, there you have it. Yeah. All right. Hold on, John. We'll be right back.
@@ -1182,7 +1182,7 @@ Well, there's been speculation. If you go back, that this was mainstream. That r
 I remember.
 
 [01:43:46] John Burroughs:  
-A lot of people speculated that they were told that the nuclear weapons don't matter anymore. That we can counter that now. Does that mean that we could stop everything? Probably not. But does that mean we probably could stop the launching of missiles and do different things like that? That was the speculation that went on that day, and it wouldn't surprise me based on this technology I've seen when I was still on active duty. I was on active duty after 9/11. So yeah, we made huge advancements in technology, and based on these documents, you can't help but tie it into the study or whatever we dealt with.
+A lot of people speculated that they were told that the nuclear weapons don't matter anymore. That we can counter that. Now, does that mean that, that we could stop everything? Probably not. But does that mean we probably could stop the launching of missiles and do different things like that? That was the speculation that went on that day, and it wouldn't surprise me based on this technology I've seen when I was still on active duty. I was on active duty after 9/11. So yeah, we made huge advancements in technology, and based on these documents, you can't help but tie it into the study or whatever we dealt with.
 
 [01:44:24] Art Bell:  
 All right, let's go to Florida somewhere. You're on the air with John Burroughs. Hi,

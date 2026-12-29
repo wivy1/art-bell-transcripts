@@ -2214,13 +2214,25 @@ Okay, I got a couple of very quick questions. I'll try to make it very brief. I 
 I think that would depend on the traveler, right? In other words, you might be after the girl. The professor might be after something entirely different.
 
 [02:34:58] Caller 17:  
-Oh, okay. Well, I mean, the actual drive to actually learn how to time travel, like science, its goal.
+Oh, okay. Well, I mean, the actual drive to actually learn how to time travel, like science, its goal. What would-
 
 [02:35:07] Art Bell:  
 What would science's goal? Oh, that's a good question.
 
+[02:35:09] Caller 17:  
+Would it be-
+
+[02:35:09] Art Bell:  
+Yeah, that's-
+
 [02:35:10] Caller 17:  
-Yeah, would it rely on the actually in the individual, or would it actually rely in
+Would it, would it rely on the actually in the individual,
+
+[02:35:13] Art Bell:  
+No, that's-
+
+[02:35:13] Caller 17:  
+or would it actually rely in
 
 [02:35:15] J. Richard Gott III:  
 Yeah, we're trying to- we're trying to press the- we're interested in investigating this because we're trying to push the laws of physics to their limits.

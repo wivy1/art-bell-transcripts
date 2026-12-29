@@ -1433,7 +1433,19 @@ Yeah, and it's yeah. I guess it's just a different mindset, and also the immedia
 Well, I do get the sense there is still an awful lot you can't talk about. You said a couple of things, but then we can we keep touching on several things that still. There's aspects of it that you can't talk about. So I would say a lot of your life still is surrounded by having to keep secrets. Are you good at keeping secrets?
 
 [01:37:28] Bob Lazar:  
-No, I think it's proven pretty well that I can't do that. But it drives me crazy because the thing I would love-I could spend four hours on the phone, more pissed off than you can imagine-talking about this SWAT team thing. But I, my hands are tied right now. Oh no! Maybe in the future I can say something about that.
+No, I think it's proven pretty well that I can't do that. But it drives me crazy because the thing I would love-I could spend four hours on the phone, more pissed off than you can imagine-talking about this SWAT team thing. But I, my hands are tied right now, and
+
+[01:37:44] Art Bell:  
+Oh no, I-
+
+[01:37:45] Bob Lazar:  
+Maybe in the future I can
+
+[01:37:46] Art Bell:  
+Yeah.
+
+[01:37:46] Bob Lazar:  
+Say something about that, but
 
 [01:37:48] Art Bell:  
 No, no, attorneys are that way. I know when there's ongoing stuff, and they're right, of course. Ultimately, they're right, but it does kill you not to be able to talk about something.
@@ -2042,7 +2054,13 @@ What a pleasure to talk to both of you. It's been a while since I talked to you,
 Well, glad to have you back.
 
 [02:13:40] Caller 1:  
-Bob, I just missed meeting you by a day one time, and I regret that. Where was that? That was down in Nevada.
+Bob, I just missed meeting you by a day one time, and I regret that. I was wondering if you-
+
+[02:13:47] Bob Lazar:  
+Where was that?
+
+[02:13:48] Caller 1:  
+That was down in Nevada.
 
 [02:13:50] Bob Lazar:  
 Oh, okay.
@@ -2702,7 +2720,13 @@ Caller, a few seconds.
 Well, I'm all set.
 
 [02:50:12] Art Bell:  
-You're happy. All right, then. Bye. Yeah. Thank you. Thank you, and take care. And I'm afraid that time is slipping by. No, it has slipped by, and the end of the program is here. So hey, Bob, man, what a great program! Again, every time you come on, it's a great program.
+You're happy. All right, then. Bye.
+
+[02:50:14] Caller 7 (Ben):  
+I guess. Yeah, thank you.
+
+[02:50:15] Art Bell:  
+Thank you, and take care. And I'm afraid that time is slipping by. No, it has slipped by, and the end of the program is here. So hey, Bob, man, what a great program! Again, every time you come on, it's a great program.
 
 [02:50:30] Bob Lazar:  
 Hey, always great to talk to you, Art.

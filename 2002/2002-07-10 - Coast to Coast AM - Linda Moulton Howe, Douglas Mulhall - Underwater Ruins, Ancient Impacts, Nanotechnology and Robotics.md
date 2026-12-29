@@ -1238,7 +1238,7 @@ So nanotechnology might provide neural connection that doesn't presently exist.
 Yeah, and again, nanotechnology doesn't come from nowhere. It's it comes from a whole bunch of technologies and methodologies that exist now, and so it's just the next step.
 
 [02:42:39] Art Bell:  
-Kind of like the Krell learning machine.
+Uh-huh. Kind of like the Krell learning machine.
 
 [02:42:42] Douglas Mulhall:  
 For example.

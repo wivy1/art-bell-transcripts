@@ -2984,10 +2984,16 @@ Yes.
 All right. Listen, Thunder, I want you to look, reload, and look at the last photo that my webmaster has slavishly put up for us to see. Number 30.
 
 [02:34:51] Thunder Strikes:  
-He's definitely working overtime, isn't he?
+He's definitely working overtime tonight.
 
 [02:34:53] Art Bell:  
-Yeah, he sure is. Number 30 is really interesting because it's two- it's two of something that almost appear connected. Are you able to see it?
+Yeah, he sure is.
+
+[02:34:54] Thunder Strikes:  
+Good job.
+
+[02:34:54] Art Bell:  
+Number 30 is really interesting because it's two- it's two of something that almost appear connected. Are you able to see it?
 
 [02:35:08] Thunder Strikes:  
 Yes.

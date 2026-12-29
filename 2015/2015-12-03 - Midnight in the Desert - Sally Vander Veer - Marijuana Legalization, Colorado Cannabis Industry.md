@@ -611,10 +611,10 @@ Okay. So now the big question: you have people that come from adjacent and other
 If you are out of state and over the age of 21, you can purchase up to a quarter ounce every visit. So a quarter ounce is all you get if you're out of state. But again, that's plenty, as you pointed out.
 
 [00:40:24] Art Bell:  
-So this was done how? By the time of the distance to the drive to the border? In other words, maybe you can do the quarter ounce before he hits such-and-such a state. Maybe
+So this was done how? By the time of the distance to the drive to the border? In other words, maybe you can do the quarter ounce before he hits such-and-such a state.
 
 [00:40:39] Sally Vander Veer:  
-I'm not sure where they came up with.
+Maybe. I'm not sure where they came up with.
 
 [00:40:43] Art Bell:  
 Okay, all right, all interesting. We're learning, learning, learning here. And now, of course, I do want to ask about crime. You know, that was one of the great bugaboos way back when crime would go up, rape would go up, pillage, mayhem, general Mad Max stuff. So, from that point of view, is crime up, down? Obviously, the arrests for marijuana would be down, right? But how about the rest of crime? Any change?
@@ -671,7 +671,13 @@ That's fair.
 That's as fair as I can get on that.
 
 [00:42:53] Art Bell:  
-So here's an argument people make. Okay, I will concede. They will say marijuana is far less harmful in society than is alcohol. But that doesn't justify widely bringing another altering substance into legality. When they make that argument, what say you?
+So here's an argument people make. Okay, I will concede. They will say marijuana is far less harmful in society than is alcohol.
+
+[00:43:07] Sally Vander Veer:  
+Mm-hmm.
+
+[00:43:08] Art Bell:  
+But that doesn't justify widely bringing another altering substance into legality. When they make that argument, what say you?
 
 [00:43:18] Sally Vander Veer:  
 I say that marijuana has been here and has been used and will continue to be used, regardless of its if it's legal or illegal. So this isn't something that we have created. Marijuana has always been around. We've-I mean, you probably know people that have smoked marijuana, even though it's illegal.
@@ -926,7 +932,13 @@ Oh, what a business!
 There's one positive spin to that, isn't there?
 
 [01:01:55] Art Bell:  
-Well, that's all you think of. Nobody likes to be watched 24 hours a day. That's for sure. But I understand why. And okay, so is there is my some? It says here there's a patent on medical marijuana. Is that true?
+Well, that's all you think of. Nobody likes to be watched 24 hours a day. That's for sure. But I understand why. And
+
+[01:02:04] Sally Vander Veer:  
+Mm-hmm. Mm-hmm.
+
+[01:02:06] Art Bell:  
+Okay, so is there-is my-some- It says here there's a patent on medical marijuana. Is that true?
 
 [01:02:18] Sally Vander Veer:  
 It is true, and guess who holds that patent?
@@ -1586,7 +1598,13 @@ You mean as an alternative?
 They're different drugs, right? Different drugs, different drugs, different drugs, right, Sally?
 
 [01:45:00] Sally Vander Veer:  
-Is man-made, right? So it's a synthetic marijuana. So while I don't know anything about its effectiveness, it's still a Schedule One drug. I don't know why the state isn't bringing that up or why it's not being prescribed. My guess is that you know insurance companies aren't covering that. I don't know why it's not more widely used.
+Is man-made, right?
+
+[01:45:01] Art Bell:  
+I'm sorry.
+
+[01:45:01] Sally Vander Veer:  
+So it's a synthetic marijuana. So while I don't know anything about its effectiveness, it's still a Schedule One drug. I don't know why the state isn't bringing that up or why it's not being prescribed. My guess is that you know insurance companies aren't covering that. I don't know why it's not more widely used.
 
 [01:45:25] Art Bell:  
 Okay, it does bring up another subject, Sally.

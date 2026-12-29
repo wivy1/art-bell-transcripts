@@ -36,7 +36,13 @@ Actually, I went into my backyard a few months ago, Doctor, and I got. I was wor
 That was your stress test, huh?
 
 [00:06:14] Art Bell:  
-Yeah, it was. It was a coyote. I'll be darned. And I have never been so scared in my whole life. My God, this thing made a screeching sound and jumped me and the fence.
+Yeah, it was. It was a coyote.
+
+[00:06:16] Larry Dossey:  
+I'll be darned.
+
+[00:06:17] Art Bell:  
+And I have never been so scared in my whole life. My God, this thing made a screeching sound and jumped me and the fence.
 
 [00:06:25] Larry Dossey:  
 You know, in Native American lore, the coyote was the trickster. So it sounds like you may have had a confrontation with the trickster,

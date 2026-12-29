@@ -821,7 +821,13 @@ No, there's a difference. It's a question of intent. You can't. There's no such 
 Well, it's an intent, right? If your intent was to cause him to shoot you, then you have, as we understand it in the modern world, you've committed suicide.
 
 [02:03:56] Maurice Cotterell:  
-Legally, you have. Technically, you have. Right. But your soul will be will attach itself to fetus in a passing womb within seconds. It'll be reborn again. So you're not actually dead. Only the body is died, and that's the difference. We're talking about biological suicide, not spiritual suicide.
+Legally, you have. Technically, you have.
+
+[02:03:58] Art Bell:  
+Right.
+
+[02:03:58] Maurice Cotterell:  
+But your soul will be will attach itself to fetus in a passing womb within seconds. It'll be reborn again. So you're not actually dead. Only the body is died, and that's the difference. We're talking about biological suicide, not spiritual suicide.
 
 [02:04:13] Art Bell:  
 It- the whole process of reincarnation has always seemed, and maybe you can explain it, but it's always seemed so tragically unfair to me, since there is no continuity of consciousness or remembrance of acts for which you are now paying. You are paying with karma all through a life, all through a life, and you have no remembrance whatsoever of why you're paying this price. It doesn't seem fair, Maurice.

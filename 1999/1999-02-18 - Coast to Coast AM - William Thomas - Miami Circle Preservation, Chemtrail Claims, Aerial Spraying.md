@@ -1238,7 +1238,7 @@ Oh boy is right.
 She's been sick ever since. She says her eyes hurt. We heard that from a caller tonight. Her joints hurt. She's been coughing. She's acutely ill. Pat Edgar came back to me and said that many people in that area. He mentioned four dozen people are complaining of nosebleeds, respiratory ailments, and aircraft circling in the dark, spraying.
 
 [01:51:53] Caller 5 (Marcia):  
-What part of what? Excuse me. What part of Arkansas was he in?
+What part of Ar- What? Excuse me. What part of Arkansas was he in?
 
 [01:51:58] William Thomas:  
 Well, he's near Sallisaw himself.

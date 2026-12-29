@@ -644,7 +644,13 @@ Very protective. Very
 Territorial.
 
 [00:25:09] K. T. Frankovich:  
-Right. Now, I want to stress before I go any further because my reactions to this may seem very different than what you would expect from an average person, and I want to reiterate that I spent many years in the field observing wild and dangerous animals up close, right in there with the cinematographers. So observing animal behavior comes very naturally to me. It's my instinct. Makes sense. Even if I fear the animal, I will instinctively want to watch the behavior.
+Right. Now, I want to stress before I go any further because my reactions to this may seem very different than what you would expect from an average person, and I want to reiterate that I spent many years in the field observing wild and dangerous animals up close, right in there with the cinematographers. So observing animal behavior comes very naturally to me. It's my instinct.
+
+[00:25:43] Art Bell:  
+Makes sense.
+
+[00:25:43] K. T. Frankovich:  
+Even if I fear the animal, I will instinctively want to watch the behavior.
 
 [00:25:49] Art Bell:  
 Sure.
@@ -2062,7 +2068,13 @@ Thanks.
 All right. Take care. It certainly has, and that is the way you can put it, Richard. Thank you. East of the Rockies, you're on the air with Richard C. Hoagland. Not a lot of time to the top.
 
 [02:12:31] Caller 8:  
-All right, Richard. I got two more. One thing I wanted to say: the TWA 800. Yeah. Local news ran a story that this Eastwind Airlines, whatever it was, they played the pilots' voices, and he saw a light coming toward him.
+All right, Richard. I got two more. One thing I wanted to say: the TWA 800.
+
+[02:12:38] Richard C. Hoagland:  
+Yeah.
+
+[02:12:38] Caller 8:  
+Local news ran a story that this Eastwind Airlines, whatever it was, they played the pilots' voices, and he saw a light coming toward him.
 
 [02:12:47] Richard C. Hoagland:  
 Right.

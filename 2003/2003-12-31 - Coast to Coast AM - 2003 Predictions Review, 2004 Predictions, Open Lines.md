@@ -769,7 +769,13 @@ Usually, it comes in October traditionally. That kind of thing. It'll be late in
 Correct, right towards the very end.
 
 [00:31:43] Art Bell:  
-Yep, that's how it usually happens. All right, but that's a very interesting prediction with a pretty good, in my opinion, pretty good chance of coming true. Who knows? Well, yeah, I know, but traditionally, I mean, you are correct in elections at the eleventh hour, usually in October. There's some kind of really bad news.
+Yep, that's how it usually happens. All right, but that's a very interesting prediction with a pretty good, in my opinion, pretty good chance of coming true.
+
+[00:31:52] Caller 10 (Bob):  
+Who knows?
+
+[00:31:53] Art Bell:  
+Well, yeah, I know, but traditionally, I mean, you are correct in elections at the eleventh hour, usually in October. There's some kind of really bad news.
 
 [00:32:02] Caller 10 (Bob):  
 Yeah, that's true.
@@ -1468,7 +1474,13 @@ Yes.
 Well, again, I don't want to ruffle any feathers or anything, but I think to put it bluntly, I think 9/11 served its purpose.
 
 [01:00:11] Art Bell:  
-And scared the hell out of everybody right now. Okay, I got you. Because we've been terrorized. That's how terrorism works, right?  Yeah, but Mama didn't say anything about years.
+And scared the hell out of everybody right now.
+
+[01:00:13] Caller 22 (Michael):  
+That's right.
+
+[01:00:14] Art Bell:  
+Okay, I got you. Because we've been terrorized. That's how terrorism works, right?  Yeah, but Mama didn't say anything about years.
 
 [01:02:12] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
@@ -2344,7 +2356,13 @@ Oh yes.
 And apparently, there were thousands more people sick than were reported, you know, worldwide through the news.
 
 [01:39:40] Art Bell:  
-I'm sure it's true. Yeah. But still, in all, they did ultimately contain it even there, and it was scaring the you know what out of me. I thought that was pretty scary. Anytime you get a new anything,
+I'm sure it's true.
+
+[01:39:41] Caller 33 (Colleen):  
+Yeah.
+
+[01:39:41] Art Bell:  
+But still and all, they did ultimately contain it even there, and it was scaring the you know what out of me. I thought that was pretty scary. Anytime you get a new anything,
 
 [01:39:51] Caller 33 (Colleen):  
 Yes,
@@ -2506,13 +2524,19 @@ KONG Radio. I suppose the weather is eternally perfect, right?
 Oh yes, it's just a little cold in the cold snap we've had, but it's still above seventy. Usually in the eighties.
 
 [01:49:45] Art Bell:  
-You know why a cold snap means it goes down to seventy? Oh man! All right.
+In Hawaii a cold snap means it goes down to seventy. Oh man! All right.
 
 [01:49:51] Caller 37 (Charlie):  
 Okay, I have a good prediction for once.
 
 [01:49:52] Art Bell:  
-Very few. Well, yes, you're darn right. There have been few. Why do you think there have been so few good predictions?
+Oh, well-
+
+[01:49:53] Caller 37 (Charlie):  
+Very few.
+
+[01:49:53] Art Bell:  
+Well, yes, you're darn right. There have been few. Why do you think there have been so few good predictions?
 
 [01:49:59] Caller 37 (Charlie):  
 Maybe war and turmoil has just made us very unhappy. We don't see prosperity and abundance.

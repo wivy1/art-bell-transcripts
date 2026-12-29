@@ -511,10 +511,22 @@ Is there a way to actually speak to how much storage a human brain has?
 So, yeah, you can do stuff like this. This is, I think, Ray Kurzweil gets into this a lot. And one way to do that, well, actually, so my advisor at Carnegie Mellon was really interested in something he called. Now, I could be getting this name wrong, but he called it the Cyber Baby Project. And the idea was, you know, a lot of the reason why these AI algorithms, why the chatbots, they don't really understand what you mean whenever you say ice cream or going to the park. You know, they don't have all those experiences. And so the idea is to put a camera on a baby, you know, from the baby's perspective, and microphone, and just record every single thing that happens for an entire lifetime, and then if you took that childhood and stored it on a hard drive, then you could ideally train an artificial intelligence algorithm to know everything that a human knows. And as it turns out, you can calculate how much data the eyeballs are collecting every second. If you think of it as video and a camera, and how much data your ears are collecting, how much data all your senses are collecting, and then as it turns out, it's not that much. If you take if you run a video nonstop, it's a lot, but it's not infeasible even now to store that much data. So we are very finite. Everything we experience in our lives, someday soon, will fit, you know, on a every experience.
 
 [00:49:36] Art Bell:  
-Well, I know that processors certainly are increasing. I think still exponentially. I don't think that any laws have stopped. It's still doubling roughly 18 months or so every 18 months.
+Well, I know that processors certainly are increasing. I think still exponentially. I don't think that any laws have stopped. It's still doubling roughly 18 months or so,
+
+[00:49:50] Daniel H. Wilson:  
+Yeah.
+
+[00:49:50] Art Bell:  
+Every 18 months, right?
 
 [00:49:51] Daniel H. Wilson:  
-I think Moore's law is still in effect. Yeah. Right. Intel just announced another some new approach that they've got to put more transistors in less space. So it looks like it's still going strong.
+I think Moore's law is still in effect. Yeah.
+
+[00:49:53] Art Bell:  
+Right.
+
+[00:49:54] Daniel H. Wilson:  
+Intel just announced another some new approach that they've got to put more transistors in less space. So it looks like it's still going strong.
 
 [00:50:03] Art Bell:  
 Moore himself expressed some doubt about whether his law was going to be around much longer, but apparently it's still going strong.
@@ -862,7 +874,7 @@ Yeah, exactly. You know, and that's something else that's interesting about. It'
 That's true.
 
 [01:22:02] Daniel H. Wilson:  
-When you run away, there's a 50 chance you know it'll chase the other guy. So you have that going for you.
+Then when you run away, there's a 50 percent chance you know it'll chase the other guy. So you have that going for you.
 
 [01:22:09] Art Bell:  
 Well, this is all with today's technology in mind, right?
@@ -1397,8 +1409,8 @@ Yes, I know. But again, I ask, how do you know it was artificial? How do you kno
 [02:04:29] Caller 11 (Tom):  
 Ah, well, I could see orbiting electrons around copper atoms. The computer was based on the data storage of altering the orbits of electrons around the atoms, and you could see that inside the machine. And the entities would come up and talk, and so on. And another instance, I ran into a dead alien that was 450 years old, required by law to die, and had his mind installed inside a machine.
 
-[02:05:00] Art Bell:  
-I think you're ahead of us here. You're just a little bit ahead of us, Tom, in terms of what we're discussing at the moment. Carl in Missouri, you're on with Dr. Wilson. Hello,
+[02:04:59] Art Bell:  
+Uh-huh. I think you're ahead of us here. You're just a little bit ahead of us, Tom, in terms of what we're discussing at the moment. Carl in Missouri, you're on with Dr. Wilson. Hello,
 
 [02:05:13] Caller 12 (Carl):  
 Hello, Dr. Wilson. Art, how are you this evening?
@@ -1485,10 +1497,16 @@ I have a- I'd like for you to comment on a statement I'd like to make and see wh
 So what you're talking about is the fact that a lot of computer programs are deterministic. So every time you put a certain input in, you get the same output out. And a lot of times, especially with just programs, it is completely deterministic, and it's programmed in there, and it's never going to change. But the line gets blurred whenever you start having learning algorithms. So whenever you have something that can learn, the person who programmed it never told it what to do. It makes its own decision on what to do, and there's you can make that line blur even further. Some programs can actually rewrite themselves. So not only can it remap that input to output by learning, but it can also rewrite the even more basic aspects of how the input output works.
 
 [02:12:20] Caller 13 (Harry):  
-I understand, but isn't the human mind feeding in the information originally that allows it to do this algorithm and come up with variables? And it's dependent upon what that information was fed into them as to how it processes and comes to a new.
+I understand, but isn't the human mind feeding in the information originally that allows it to do this algorithm and come up with variables? And it's dependent upon what that information was fed into them as to how it processes and comes to a new-
 
 [02:12:35] Daniel H. Wilson:  
-Well, yeah, you could say that the human programmed it in the first place, but when it rewrites itself, I mean, then and really, I don't even know if that argument is enough either. I mean, I can program something in five minutes that will learn behavior and it will do things that you know. What's really interesting is whenever you get a lot of robots together. Let's say you have thousands, even if they're just simulated, they'll start exhibiting behavior that you could never, you can never imagine that they would. This is like they've got gotten robots that can flock like birds and they can swarm like ants, and all this behavior completely falls out without you know. In fact, you set it up and then as humans you study it to see what they'll do because you have no idea.
+Well, yeah.
+
+[02:12:36] Caller 13 (Harry):  
+Conclusion.
+
+[02:12:36] Daniel H. Wilson:  
+You could say that the human programmed it in the first place, but when it rewrites itself, I mean, then and really, I don't even know if that argument is enough either. I mean, I can program something in five minutes that will learn a behavior and it will do things that you know. What's really interesting is whenever you get a lot of robots together. Let's say you have thousands, even if they're just simulated, they'll start exhibiting behavior that you could never, you can never imagine that they would. This is like they've got gotten robots that can flock like birds and they can swarm like ants, and all this behavior completely falls out without you know. In fact, you set it up and then as humans you study it to see what they'll do because you have no idea.
 
 [02:13:22] Caller 13 (Harry):  
 I understand that, and I agree with you on that. I guess it's just a matter of how you look at freedom of choice, and I don't think the human mind, and I am a man that believes in a God. I don't believe a human mind can ever be recreated or even saved by a man, because I think that it's something totally independent of the body, and you know, of course, goes on to another place, and it's an energy.

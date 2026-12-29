@@ -637,7 +637,7 @@ Oh yeah, we're using spotlights off the top off the roof of the pickup, using 50
 And anything with eyes lights up real well.
 
 [00:51:43] Bugs:  
-Them eyes. The thing about it is, after you hunted as much as we did, you could tell by looking at set of eyes what they were. If they were a cow, they were wide apart and they were red. If they were a cow, they were mira and they were more blue red. I mean, it just after a period of time, aren't you? Just you knew what you were looking at scope and you knew what was there.
+Them eyes. The thing about it is, after you hunted as much as we did, you could tell by looking at set of eyes what they were. If they were a cow, they were wide apart and they were red. If they were a coyote, they were narrow and they were more blue red. I mean, it just- after a period of time, Art, you just- you knew what- you could look in that scope and you knew what was there.
 
 [00:52:08] Art Bell:  
 I'm not a hunter, so I just take your word for it.

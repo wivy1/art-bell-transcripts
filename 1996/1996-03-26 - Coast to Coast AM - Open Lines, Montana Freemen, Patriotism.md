@@ -1752,10 +1752,22 @@ For the United States.
 All across the whole U.S.
 
 [01:59:42] Caller 21 (Jason):  
-Yep. Wow. At 12:07 Eastern time.
+Yep.
+
+[01:59:43] Art Bell:  
+Wow.
+
+[01:59:44] Caller 21 (Jason):  
+At 12:07 Eastern time.
 
 [01:59:46] Art Bell:  
-9:07 here in the West. Yes. Yes.
+9:07 here in the West. Yes.
+
+[01:59:48] Caller 21 (Jason):  
+Yes.
+
+[01:59:49] Art Bell:  
+Mm-hmm.
 
 [01:59:49] Caller 21 (Jason):  
 So that comet that disappeared will reappear.

@@ -188,7 +188,13 @@ Oh my!
 Oh yes. We've all seen the movies.
 
 [00:34:27] Caller 2 (Teresa):  
-Yes, right. Right. Maybe they took some samples of the fungus and went took it to Destiny Space Lab and does some secret testing on it.
+Yes, right.
+
+[00:34:28] Art Bell:  
+Right?
+
+[00:34:28] Caller 2 (Teresa):  
+And maybe they took some samples of the fungus and went took it to Destiny Space Lab and does some secret testing on it.
 
 [00:34:35] Art Bell:  
 Well, they like to say it's you know refrigerator class fungus, like fungus you find behind your fridge.
@@ -812,13 +818,19 @@ That's absolutely true.
 Absolutely true.
 
 [01:11:07] Neil Slade:  
-And she can't. It's like, you know, totally surprised. Right.
+And she can't. It's like, you know, totally surprised because, like, so many-
 
 [01:11:12] Art Bell:  
-You will see and hear all of this, folks, on the video on the website,
+Right. You, you will see and hear all of this, folks, on the video on the website,
 
 [01:11:16] Neil Slade:  
-And I believe you actually hear the microphone pop. And I edited this tape so you don't see her doing this, but she starts tapping on the microphone to show that you know it picked up the sound of this electrical pop from her.
+And I believe you actually hear the microphone pop.
+
+[01:11:19] Art Bell:  
+Yep.
+
+[01:11:19] Neil Slade:  
+And I edited this tape so you don't see her doing this, but she starts tapping on the microphone to show that you know it picked up the sound of this electrical pop from her.
 
 [01:11:30] Art Bell:  
 Right.
@@ -1388,10 +1400,10 @@ Yes,
 One of the functions apparently of the orgasmic response was a cleansing out of the brain, as if it were as if the waste products from released trauma memories were cleansed out by this orgasmic process, and that ties in with what Wilhelm Reich stated many, many years ago about the function of the orgasm. So, what we what has been shown by the Stanford research has been something that that was discovered long ago at the brain lab as just being a byproduct of a healthy brain.
 
 [01:54:39] Art Bell:  
-So we may have unbelievable powers if we care to develop them, they're there now, they're latent. They only need to be developed through the proper mental techniques. Yes.
+So we may have unbelievable powers if we care to develop them, they're there now, they're latent. They only need be developed through the proper mental techniques. Yes?
 
 [01:54:54] Neil Slade:  
-This is yes, yes. This is what this is the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a 5% or 10% of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge
+This is- yes, yes. This is what- this is- this is the, the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a 5% or 10% of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge
 
 [01:55:38] Art Bell:  
 Right. That's correct.
@@ -1649,7 +1661,13 @@ Which is
 7589,
 
 [02:11:17] Neil Slade:  
-And that's 24 hours a day, and we get stuff out as quickly as we can. Of course, we get totally buried after your show, but we try to get everything out just as quickly as we can.
+And that's 24 hours a day,
+
+[02:11:19] Art Bell:  
+Okay.
+
+[02:11:19] Neil Slade:  
+and we, we get stuff out as quickly as we can. Of course, we get totally buried after your show, but we try to get everything out just as quickly as we can.
 
 [02:11:30] Art Bell:  
 All right.
@@ -1664,13 +1682,31 @@ All right, that's the easiest way. 888-331-7589. Now,
 And as you mentioned before, recommended by Mensa International Journal.
 
 [02:11:51] Art Bell:  
-Yeah, that's pretty impressive. All right, not bad. All right. So let's give them the quick how to click the amygdala.
+Yeah, that's pretty impressive. All right.
+
+[02:11:52] Neil Slade:  
+Not bad.
+
+[02:11:52] Art Bell:  
+All right.
+
+[02:11:53] Neil Slade:  
+Not bad.
+
+[02:11:53] Art Bell:  
+All right. So let's give them the quick how to click the amygdala.
 
 [02:11:58] Neil Slade:  
-Oh, you okay? The basic amygdala. Yeah.
+Oh, you- okay, the basic amygdala clicking?
 
 [02:12:00] Art Bell:  
-Let's give them that much so they understand. Here's what you do, folks.
+Yeah, let's, let's give them that much
+
+[02:12:01] Neil Slade:  
+Okay.
+
+[02:12:02] Art Bell:  
+so they understand. Here, here's what you do, folks.
 
 [02:12:05] Neil Slade:  
 Okay. We what we want to do is turn on the most advanced part of the brain, which is normally only a trickle of you know this energy is getting to this part of the brain. Right. This is called the frontal lobes. Okay. And the frontal lobes computes creativity, imagination, cooperation, intuition, and logic.
@@ -1739,13 +1775,19 @@ One click switch for the left, and one click switch for the right. Okay.
 Okay.
 
 [02:15:45] Neil Slade:  
-Now, the way we turn it on is really through abstract imaging. So get yourself comfortable. You'll probably get some subtle results here as we describe it on the air. If you're driving, just remember it and then do it when you get home and you're relaxed and you're not distracted. People report everything from very subtle responses to extremely dramatic currents flowing through their body.
+Now, the way we turn it on is really through abstract imaging. So get yourself comfortable. You'll probably get some subtle results here as we describe it on the air. If you're driving, just remember it and then do it when you get home and you're relaxed and you're not distracted. People report everything from very subtle responses to extremely dramatic currents
 
-[02:16:14] Art Bell:  
+[02:16:12] Art Bell:  
 Yes.
 
+[02:16:12] Neil Slade:  
+flowing through their body.
+
+[02:16:14] Art Bell:  
+Yes. And so-
+
 [02:16:15] Neil Slade:  
-Yes. Remarkable things.
+Remarkable things.
 
 [02:16:16] Art Bell:  
 And so, how do we click it?
@@ -1826,7 +1868,13 @@ You can do it. I mean, a million people will confirm it. You can go outside, get
 It's amazing what a little bit of focused. It goes back to that thing I was talking about, of focusing what is normally scattered brain energy. That's kind. Oh, what am I going to have for lunch? I got to get the tire fixed on my car. Oh, I'm going to let's see what movie. Normally we're scattered, okay. But when you learn brain self-control, when you do the exercises that we developed at the Brain Lab over all these years, you start bringing that energy in and focusing it and transforming it from low voltage to high voltage, and then all these things start happening, and suddenly your life starts working right, and your and things that were broken are suddenly working again, and it's kind of like it's the difference between walking into a room that you were talking about that you can't stand, right, right, but just picking up a few things here and there, we're not really dramatically changing, you know, massive amounts of, you know, of construction materials, we're just rearranging a few things. All of a sudden, you feel wonderful. So, by clicking this amygdala forward, you shifted the direction of brain energy and you focused it. And all of a sudden, things start changing. And as you do this over a long period of time, and I emphasize, people should keep a track record and actually keep a graph and keep a record of how things are changing. As you click your amygdala forward several times a day, the results accumulate and you change the neural pathways in the brain. And instead of cars going left and right and up and down, all of a sudden the traffic kind of starts going all in the same direction.
 
 [02:22:33] Art Bell:  
-Right. Yes, of course I do. And so pretty soon you're utilizing the more intuitive, creative, higher parts of your brain. The amygdala.
+Right.
+
+[02:22:34] Neil Slade:  
+You see what-
+
+[02:22:34] Art Bell:  
+Yes, oh, of course I do. And so pretty soon you're utilizing the more intuitive, creative, higher parts of your brain. The amygdala.
 
 [02:22:47] Neil Slade:  
 By clicking your amygdala forward, right, you're sending the energy from the more primitive, chaotic parts of the brain to the more organized, focused frontal.

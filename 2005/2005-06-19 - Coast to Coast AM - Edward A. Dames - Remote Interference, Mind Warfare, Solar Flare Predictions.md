@@ -865,16 +865,22 @@ Correct.
 That we threw up and threw up our hands.
 
 [00:52:32] Edward A. Dames:  
-Uh-huh. Wow, that was surprising to me.
+Uh-huh.
+
+[00:52:33] Art Bell:  
+Wow.
+
+[00:52:33] Edward A. Dames:  
+That was surprising to me.
 
 [00:52:35] Art Bell:  
 And they sell that to the general population there?
 
 [00:52:38] Edward A. Dames:  
-They did, and wow,
+They did, and effectively so.
 
-[00:52:40] Art Bell:  
-Wow, that's amazing, Ed. That's absolutely amazing. But I guess when I think about it, not a surprise. Every country, including ours, propagandizes its own citizens. I wonder if the whole prospect of a nuclear full-out, you know, conflict just finally scared both sides so damn badly, they agreed to get rid of a lot of it.
+[00:52:39] Art Bell:  
+Wow. Wow, that's amazing, Ed. That's absolutely amazing. But I guess when I think about it, not a surprise. Every country, including ours, propagandizes its own citizens. I wonder if the whole prospect of a nuclear full-out, you know, conflict just finally scared both sides so damn badly, they agreed to get rid of a lot of it.
 
 [00:53:05] Edward A. Dames:  
 Yeah, I'm not a politico. I'm an intelligence officer, so that's not my job, and my thoughts aren't along those lines. I don't know.

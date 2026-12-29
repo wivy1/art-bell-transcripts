@@ -971,13 +971,13 @@ What type of DNA?
 No, I was going to say Chinese, but I'm not because of your associations. I, you know, that.
 
 [01:55:09] Bart Kosko:  
-By the way, Art, my wife is Chinese.
+By the way, Art, my wife is Chinese, too.
 
 [01:55:12] Art Bell:  
-Mine's mixture. So I, well, gee, Iraqis. Ha! You know, doesn't matter. Yeah, you know that we're in some horrible.
+Mine's mixture. So I, well, gee, Iraqis. Ha! You know, doesn't matter. Yeah, you know that we're in some horrible-
 
 [01:55:22] Bart Kosko:  
-The only way you could morally do this, Art, would be as a defensive measure, the fighting fire with fire. If the only reasonable way to stop the spread of their likely nano goo is with a counter goo. Then you got to work on it. But to be the first one to pop that cork and look what happened with the nuclear weapon and the Cold War and how we almost came.
+I think the only way you could morally do this, Art, would be as a defensive measure, the fighting fire with fire. If the only reasonable way to stop the spread of their likely nano goo is with a counter goo. Then you got to work on it. But to be the first one to pop that cork and look what happened with the nuclear weapon and the Cold War and how we almost came.
 
 [01:55:43] Art Bell:  
 Well, if I were yeah, but if I were in the government, professor, I would come to you and I'd say, Professor Kosko, we have a goo gap. So and so is developing goo, and oh my God, we need a defense or we're history. Because anybody who'll crash an airplane into buildings in New York will surely release this in two seconds flat if they've got it. So I would convince you, and you would go to work on it at that point.

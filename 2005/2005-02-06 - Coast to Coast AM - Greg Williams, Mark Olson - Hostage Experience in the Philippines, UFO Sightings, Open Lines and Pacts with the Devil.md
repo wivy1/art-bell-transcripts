@@ -882,7 +882,13 @@ So I just want to, I bring that point out. So this is not someone who's hallucin
 Yes, sir. Gotcha.
 
 [01:10:17] Caller 3 (Bill):  
-So what happened, Bob, I mean, Art, was my brother, who was a firefighter too. We both our vacations sort of overlapped, and I said I would if I could, I would meet him down in West Virginia at his trailer. And what happened was, there's a psychological component that is at the time I was reading, Whitley Strieber's book "Communion" and "Above Top Secret" by Timothy Good.
+So what happened, Bob, I mean, Art, was my brother, who was a firefighter too. We both our vacations sort of overlapped, and I said I would if I could, I would meet him down in West Virginia at his trailer. And what happened was, there's a psychological component to this. At the time I was reading Whitley Strieber's book "Communion" and-
+
+[01:10:44] Art Bell:  
+Oh, yes.
+
+[01:10:44] Caller 3 (Bill):  
+And "Above Top Secret" by Timothy Good.
 
 [01:10:46] Art Bell:  
 So you were you had a sort of a mindset then.

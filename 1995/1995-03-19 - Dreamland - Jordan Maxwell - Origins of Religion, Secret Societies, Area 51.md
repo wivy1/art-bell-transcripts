@@ -79,7 +79,13 @@ Well, if I recall, there was a picture in one of Zecharia Sitchin's works that p
 I'm just wondering, and I don't know for sure. This is not a field in which I am proficient in, but I just wonder if we weren't in some way or another manipulated into being the creatures that we are today by some higher force.
 
 [00:07:45] Art Bell:  
-All right, let me talk to some- about something for a second that I think you are somewhat familiar with. My Area 51. I say my Area 51 because it is just adjacent to me here. Jordan, what are they doing there?
+All right, let me talk to some- about something for a second that I think you are somewhat familiar with. My Area 51. I say my Area 51 because it is just adjacent to me here.
+
+[00:07:56] Jordan Maxwell:  
+Uh-huh.
+
+[00:07:57] Art Bell:  
+Jordan, what are they doing there?
 
 [00:07:59] Jordan Maxwell:  
 Well, I'll tell you. I went up to see Pat and Joe, good friends of mine, up at Little A'Le'Inn, and I took two friends with me, Paul Tice, a publisher, and Ivy West, a lady from Hawaii who has a radio show. And she happened to be in town at the time I was going- and I was on my way to speak at Mesquite, I believe it was, and I was speaking at a UFO Congress there. And this was the first weekend in December.

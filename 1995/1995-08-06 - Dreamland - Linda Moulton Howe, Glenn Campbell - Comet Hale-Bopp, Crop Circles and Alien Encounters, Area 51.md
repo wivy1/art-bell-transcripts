@@ -545,7 +545,7 @@ We you can certainly speculate endlessly about where the saucers have been trans
 Now, as for whether the stuff has been moved, sure, you can move it. You can move something secret at any time, but you can't wipe out a history of a place. You can't wipe out all traces of it. And this is the sort of thing that that will continue to stay in the minds of workers. For example, there'll continue to be paperwork involved in it, and that's the sort of thing that I'm trying to track.
 
 [00:48:29] Art Bell:  
-All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
+All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to the infamous Black Mailbox. You might tell them about that.
 
 [00:48:49] Glenn Campbell:  
 Well, this is yeah. I call it a sacred site, a religious site. There is a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
@@ -712,16 +712,16 @@ Oh, okay.
 And 2% who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that this person is producing internally.
 
 [01:00:45] Art Bell:  
-All right, now Jared, whoever Jared is. Okay,
+All right, now Jared, whoever Jared is.
 
 [01:00:48] Glenn Campbell:  
-That's pronounced JAY-rod.
+Okay, that's pronounced JAY-rod.
 
 [01:00:50] Art Bell:  
-JAY-rod, I'm sorry.
+JAY-rod, I'm sorry. It's first time-
 
 [01:00:51] Glenn Campbell:  
-First time. This is a former government worker who I've reported on in my Desert Rat newsletter. He is 70 years old. He claims to have worked in essentially the same type of program that another aspect of the same program that Lazar was supposedly involved with.
+Someone-this is a former government worker who I've reported on in my Desert Rat newsletter. He is 70 years old. He claims to have worked in essentially the same type of program that another aspect of the same program that Lazar was supposedly involved with.
 
 [01:01:12] Art Bell:  
 Well, now this is really important. I had never heard this, and this is cooperation, then, for Lazar? Do their story? How well do their stories mesh?

@@ -1737,10 +1737,22 @@ Uh-huh.
 -kind of coast and whatever. And then it's got a wonderful display on the dash that says, "Oh, you've just hit 99 plus miles to the gallon because you're not honking it." And so I mean, it's got feedback.
 
 [01:44:55] Art Bell:  
-So it's giving you feedback all the time about how many miles per gallon you're. Yes. Oh, that's pretty cool.
+So it's giving you feedback all the time about how many miles per gallon you're-
+
+[01:44:59] Richard Perez:  
+Yes.
+
+[01:45:00] Art Bell:  
+Oh, that's pretty cool.
 
 [01:45:01] Richard Perez:  
-That is extremely cool, and it's telling you when the electric motor is working, when the gas motor is working, yes. When the gas motor is charging the batteries, when regenerative braking, when you stop, if you hit the brakes a little bit, then the electric motor that's in there recharges the battery. In other words, you recoup some of the energy you expended on accelerating the vehicle when you decelerate. Now, if you stomp the brakes real hard,
+That is extremely cool, and it's telling you when the electric motor is working, when the gas motor is working,
+
+[01:45:07] Art Bell:  
+Yes.
+
+[01:45:08] Richard Perez:  
+When the gas motor is charging the batteries, when regenerative braking, when you stop, if you hit the brakes a little bit, then the electric motor that's in there recharges the battery. In other words, you recoup some of the energy you expended on accelerating the vehicle when you decelerate. Now, if you stomp the brakes real hard,
 
 [01:45:29] Art Bell:  
 So wait a minute, let me get this straight. They capture the energy, and there would be energy in a stop,
@@ -1956,7 +1968,13 @@ A hybrid muscle car.
 Yeah, I mean, it's we're going to have all kinds of options, and what's going to make it happen is people doing it, people buying it. You know, I got to think that it's not politics or religion or whatever that is structuring our lives anymore. It's technology, and we vote for it by the technologies that we choose to adopt. We vote with our bucks. So when you buy an energy efficient refrigerator-
 
 [02:01:00] Art Bell:  
-That's true. I mean, that's it's supply and demand. That's how America works. What people want is so you got to make them want it.
+That's true. I mean, that's it's supply and demand. That's how America works.
+
+[02:01:04] Richard Perez:  
+That's right.
+
+[02:01:04] Art Bell:  
+What people want is- so you got to make them want it.
 
 [02:01:08] Richard Perez:  
 And you know, and particularly in the case of oil and hybrid vehicles, I mean, currently about 65% of the world's oil reserves are in the Persian Gulf states, and that's a good reason why we're there right now. And about 3% of the oil's reserves in the world are in the American states, in the 50 American states. So I mean, even if oil were to go on and on, which it's not, we don't have it anymore. They have it, which means we're going to have to import it. Which means we're over a barrel here. We're going to be having wars. We're going to be having economic problems based on energy, on fuel. And the thing that really frosts me to the max on this is that you know there's more energy delivered by the sun in a few hours than this whole entire planet uses in an entire year. So I mean, we've got a solar surplus here. All we have to figure is how to get a finger in it, how to use it, and the beginning of this is the photovoltaics and the solar hot water and the solar heating.
@@ -1998,7 +2016,13 @@ I understand we have some strategic oil reserves, but after that, if something b
 Oh, a matter of weeks.
 
 [02:05:29] Art Bell:  
-A matter of weeks. Yeah. And I, what I mean, grounding to a halt. I mean, the eighteen-wheelers that haul stuff from point A to point B get to the point where there's no more diesel for them, or diesel at such price that it's not worth it. That's what I mean by grind to a halt.
+A matter of weeks.
+
+[02:05:30] Richard Perez:  
+Yeah.
+
+[02:05:30] Art Bell:  
+And I, what I mean, grounding to a halt. I mean, the eighteen-wheelers that haul stuff from point A to point B get to the point where there's no more diesel for them, or diesel at such price that it's not worth it. That's what I mean by grind to a halt.
 
 [02:05:46] Richard Perez:  
 Yes. Matter of weeks. And you know, we're getting a lot of our oil from South America, from Venezuela, from Colombia, and but this is not enough to keep you know every gas station pumping. We're at the cusp here. We're at a point of decision, if you will. We cannot long continue doing as we are doing now, and you know the consequences economically are immense. I mean, currently, you know, the U.S. government. I mean, we're not paying a set price at the gas pump. You know, it's like we're not paying a set price at our electric meter in our home. You know, currently the U.S. government is subsidizing the oil industry to the tune of $1.8 billion a year. Approximately half of the cost of your electric bill is concealed in your taxes. So you know we've been lulled into thinking that energy is a very cheap commodity. If you go to Germany or to Great Britain, you're going to find that gas is twice as expensive, electricity is twice as expensive. Why? Because you're paying for the actual cost of the energy. You're not subsidizing it through your taxes. Right. We've been lulled into thinking that this stuff is cheap and plentiful, when in fact it's not.

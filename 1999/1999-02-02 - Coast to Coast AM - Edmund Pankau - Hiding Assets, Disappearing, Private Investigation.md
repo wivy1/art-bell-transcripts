@@ -281,7 +281,7 @@ What do you think could have happened had you continued? If you had continued to
 Well, I did. I continued for about a minute, but nothing happened.
 
 [00:29:25] Art Bell:  
-I understand, but if you had continued persistently, a beam would have come down, and your girlfriend would have vaporized. Now, how would you have felt had that occurred?
+I know. I understand, but if you had continued persistently, a beam would have come down, and your girlfriend would have vaporized. Now, how would you have felt had that occurred?
 
 [00:29:34] Caller 4 (Larry):  
 Well, quite bad, but I look. I like to.
@@ -794,7 +794,13 @@ Well, I have felt for some cases like that that either they deserved each other 
 In other words, you really got sick of that kind of work.
 
 [00:52:25] Edmund Pankau:  
-Well, to some degree, yes. I did a lot of the failed bank and savings and loan investigations, I saw a pattern of what went on there, and on one side of it there was a lot of fraud, there was a lot of problems, et cetera, et cetera. But on the other side of it, there's a lot of people that got caught up in something that they didn't know what was going on, and they were ruined for life.
+Well, to some degree, yes. I did a lot of the failed bank and savings and loan investigations.
+
+[00:52:31] Art Bell:  
+Oh yes.
+
+[00:52:31] Edmund Pankau:  
+I saw a pattern of what went on there, and on one side of it there was a lot of fraud, there was a lot of problems, et cetera, et cetera. But on the other side of it, there's a lot of people that got caught up in something that they didn't know what was going on, and they were ruined for life.
 
 [00:52:48] Art Bell:  
 Sure, sure. And so at times you would feel sorry for your targets.
@@ -2312,7 +2318,25 @@ Yeah, they're free.
 You know, there's a kind of a little bit of a worry there. I mean, isn't privacy in America beginning to, with the electronic age descending on us this quickly, it's beginning to disappear, isn't
 
 [02:00:00] Edmund Pankau:  
-Well, it really is, but most people give it up. See, we have a choice, Art. We have a choice between privacy or security. If you want privacy, then you have to give up information about yourself, so people can make credit decisions, loan you money, and give you mortgages, and give you airline points and free credit cards.
+Well, it really is, but most people give it up. See, we have a choice, Art. We have a choice between privacy or security. If you want privacy, then you have to give up information about yourself, so people can make credit decisions,
+
+[02:00:16] Art Bell:  
+Right.
+
+[02:00:16] Edmund Pankau:  
+to loan you money and
+
+[02:00:17] Art Bell:  
+Sure.
+
+[02:00:17] Edmund Pankau:  
+give you mortgages,
+
+[02:00:18] Art Bell:  
+Sure.
+
+[02:00:18] Edmund Pankau:  
+and give you airline points and free credit cards.
 
 [02:00:21] Art Bell:  
 You bet.
@@ -2375,7 +2399,13 @@ Yeah, it's a good question. Somebody CIA trained, they'd be a tough target, woul
 Well, they would, particularly if they were committed to it and to giving up their old life. But you know, time and time again I see that after a year or two, people think the coast is clear and they either call somebody do something that somehow lets people know what they're doing. Now another thing that really can be done, and if you've seen this new movie, Enemy of the State, you'll know a little what I'm talking about. Literally, we can profile somebody, and if we know enough about them, given A, B, and C, we can predict what they're going to do in the future.
 
 [02:02:37] Art Bell:  
-Wow! It's in other words, people really are habitual creatures, and if you learn enough about them, you'll know what they're going to do.
+Wow!
+
+[02:02:38] Edmund Pankau:  
+It's, it's, it's really scary, but-
+
+[02:02:39] Art Bell:  
+In other words, in other words, people really are habitual creatures, and if you learn enough about them, you'll know what they're going to do.
 
 [02:02:47] Edmund Pankau:  
 Yes, and you can predict you know what and where there if they have a particular interest. Like my former secretary said, Ed, I've worked for you for years. I know all your secrets. I could hide and you'd never find me, and I laughed at her. I said I can find you every month, and she said, "How? I'll tear up my credit cards. I'll have my driver's license go to my mother. I'll get a post office box in my maid mother's maiden name."
@@ -2909,7 +2939,13 @@ Yeah, well, in one of my books, The Investigator's Guidebook, which you'll find 
 Really?
 
 [02:28:48] Edmund Pankau:  
-Oh yeah. And it tells everybody's Social Security number when they were issued and where.
+Oh yeah.
+
+[02:28:49] Art Bell:  
+Oh, now-
+
+[02:28:49] Edmund Pankau:  
+And it tells everybody's Social Security number when they were issued and where.
 
 [02:28:53] Art Bell:  
 What about the last four numbers?
@@ -3237,8 +3273,11 @@ That's right.
 [02:38:59] Caller 25 (Dick):  
 Wow, other than my signature on the.
 
+[02:39:02] Art Bell:  
+There you go.
+
 [02:39:02] Edmund Pankau:  
-There you go. The thing is, you did accept responsibility by doing this. You should not do things for other people on your credit card because you do then accept the responsibility.
+Well, the thing is, you did accept responsibility by doing this. You should not do things for other people on your credit card because you do then accept the responsibility.
 
 [02:39:12] Caller 25 (Dick):  
 Yeah, I asked the woman at the counter though to get full coverage because I didn't want to be responsible for this.

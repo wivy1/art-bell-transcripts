@@ -693,7 +693,13 @@ Oh, really?
 Oh yeah. Now I'll give you an example.
 
 [00:48:07] Art Bell:  
-You know that sounds a little like the craft sort of some portion of magic or the craft or whatever you want to call it.
+You know that sounds a little like the craft, sort of—
+
+[00:48:10] Caller 4:  
+Oh yeah.
+
+[00:48:11] Art Bell:  
+Some portion of magic or the craft or whatever you want to call it.
 
 [00:48:15] Caller 4:  
 Oh yeah, they're wanting to develop people into healers and people with mind over matter powers. No doubt about that.
@@ -2600,7 +2606,13 @@ Right. Well, I was going to say, are we talking about spiritual warfare or physi
 Yeah, they actually mix the two. Actually, they're actually what they are trained to do.
 
 [01:51:10] Art Bell:  
-So let's set up a scenario. Let's say that there was an individual out there that the dragons regarded as an imminent threat to the Vatican secrets. What would the Chiru do?
+So let's set up a scenario.
+
+[01:51:12] Caller 19:  
+Okay.
+
+[01:51:12] Art Bell:  
+Let's say that there was an individual out there that the dragons regarded as an imminent threat to the Vatican secrets. What would the Chiru do?
 
 [01:51:26] Caller 19:  
 The Chiru are actually supposed to locate and the people and assassinate them.
@@ -2915,7 +2927,13 @@ Well, apparently,
 And did you when you went to Montreal? Did you get any hint of what lay beyond?
 
 [02:03:39] Caller 21:  
-No, I mean, they presented themselves as know, a very, very good organization. You know, I never got anything of this doomsday cult. Nothing. There was none of that.
+No, I mean, they presented themselves as, you know, a very, very good organization. You know, I never got anything of this doomsday cult. Nothing.
+
+[02:03:53] Art Bell:  
+Nothing.
+
+[02:03:53] Caller 21:  
+There was none of that, and—
 
 [02:03:56] Art Bell:  
 See, that's why when it comes to some of these other organizations that claim to be doing nothing but good, I won't name any.
@@ -3146,10 +3164,16 @@ All right, take care. Wildcard line, you're on the air. Hello.
 Hey, Art.
 
 [02:10:10] Art Bell:  
-Hey, how's it going, man?
+Hey.
 
-[02:10:12] Caller 22:  
-Not bad. Good. I want to expand a little bit about the gentleman earlier concerning the secret societies.
+[02:10:10] Caller 22:  
+How's it going, man?
+
+[02:10:12] Art Bell:  
+Not bad.
+
+[02:10:13] Caller 22:  
+Good. I want to expand a little bit about the gentleman earlier concerning the secret societies.
 
 [02:10:21] Art Bell:  
 Which ones?
@@ -3347,7 +3371,13 @@ Exactly. Now you've heard of, or we used to watch Shogun and all these masters o
 Yes.
 
 [02:16:04] Caller 22:  
-Okay, that's been around for many, many, many millennia. Those are that that those are some of the things that they do teach to protect the knowledge. That's for sure, spiritual and physical. Being able to magically be in one place fighting and then move to another ability.
+Okay, that's been around for many, many, many millennia. Those are that that those are some of the things that they do teach to protect the knowledge. That's for sure, spiritual and physical.
+
+[02:16:16] Art Bell:  
+Huh.
+
+[02:16:17] Caller 22:  
+Being able to magically be in one place fighting and then move to another ability.
 
 [02:16:22] Art Bell:  
 All right, listen, I am at the bottom of the hour. Can you hold on?
@@ -4925,7 +4955,19 @@ Oh, you didn't know that?
 No, I did not know that.
 
 [03:09:12] Art Bell:  
-Yes, and one of their camera people fell into the hole, yeah, never to be heard from again.
+Yes, and one of their camera people—
+
+[03:09:15] Caller 31:  
+Uh-huh.
+
+[03:09:16] Art Bell:  
+Fell into the hole.
+
+[03:09:17] Caller 31:  
+Yeah.
+
+[03:09:18] Art Bell:  
+Never to be heard from again.
 
 [03:09:20] Caller 31:  
 Never to be heard from.

@@ -2464,10 +2464,16 @@ You told me what?
 He died.
 
 [02:11:18] Caller 29:  
-Who died? Charlie
+Who died? Charlie Liberal?
 
 [02:11:21] Art Bell:  
-Liberal. Well, there's various kinds of deaths, sir. In your case, it sounds like brain death. Oh. Yeah, that confirms it. In some cases, it's a slow erosion. In other cases. It's a quick death in his case. Obviously, a quick passing. East of the Rockies, you're on the air. Hello.
+Well, there's various kinds of deaths, sir. In your case, it sounds like brain death.
+
+[02:11:27] Caller 29:  
+Oh!
+
+[02:11:29] Art Bell:  
+Yeah, that confirms it. In some cases, it's a slow erosion. In other cases. It's a quick death in his case. Obviously, a quick passing. East of the Rockies, you're on the air. Hello.
 
 [02:11:45] Caller 30:  
 Hi.

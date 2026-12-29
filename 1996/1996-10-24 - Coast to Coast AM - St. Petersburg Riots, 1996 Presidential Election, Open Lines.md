@@ -43,10 +43,10 @@ Okay. And I heard him the other night where he gave the where he taped the debat
 Isn't that slightly presumptive, sir?
 
 [00:18:23] Caller 1:  
-Yeah. Whoever becomes president,
+Yeah. Whoever becomes president, just, just to-
 
-[00:18:26] Art Bell:  
-Just just. I don't. I suppose so. Yeah. He tapes he tapes major events. I certainly would think so. Yes.
+[00:18:27] Art Bell:  
+I don't know. I suppose so. Yeah. He tapes he tapes major events. I certainly would think so. Yes.
 
 [00:18:32] Caller 1:  
 And you know when you'll have him back on again?
@@ -751,7 +751,13 @@ Do you?
 Yeah. If you weren't rude, I wouldn't listen to you.
 
 [00:42:00] Art Bell:  
-Get off my radio station. Okay. Goodbye. Sort of. Yeah, I picture her right. Mad, mad Maxine. Well, I can't give her another name. She's already ten. East of the Rockies, you're on the air. Hello.
+Get off my radio station.
+
+[00:42:02] Caller 9:  
+Okay.
+
+[00:42:03] Art Bell:  
+Goodbye. Sort of. Yeah, I picture her right. Mad, mad Maxine. Well, I can't give her another name. She's already ten. East of the Rockies, you're on the air. Hello.
 
 [00:42:16] Caller 10 (Steve):  
 Hi, Art. Steve from South Dakota.
@@ -2254,7 +2260,13 @@ Yeah, we're real. It's been raining lots here lately.
 Well, it's been dry here lots lately.
 
 [01:54:51] Caller 32 (John):  
-Yeah, I can imagine. Yeah. Well, anyways, I think that would be a great show if you did that, because you know, there's lots of more stuff going on than I think mankind has ever seen in terms of. I
+Yeah, I can imagine.
+
+[01:54:52] Art Bell:  
+Mm-hmm.
+
+[01:54:53] Caller 32 (John):  
+Yeah. Well, anyways, I think that would be a great show if you did that, because you know, there's lots of more stuff going on than I think mankind has ever seen in terms of. I
 
 [01:55:07] Art Bell:  
 Sure agree with that.
