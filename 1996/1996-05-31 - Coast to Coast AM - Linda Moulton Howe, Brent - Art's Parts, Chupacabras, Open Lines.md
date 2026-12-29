@@ -83,10 +83,10 @@ I was afraid to send it off because I only have one of that.
 That's right. Well, right now, what I'm going to focus on would be in the upper right corner of that photograph of all those little squares and two ovals and a circle.
 
 [00:10:21] Art Bell:  
-When
+Mm-hmm.
 
 [00:10:24] Linda Moulton Howe:  
-In the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as 1 to 2 microns. When you hear microns, think of a blood cell. A blood cell is about 7 microns in diameter. Right. So something that is 1 to 2 microns is one seventh or two sevenths the size of a blood cell.
+When, in the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as 1 to 2 microns. When you hear microns, think of a blood cell. A blood cell is about 7 microns in diameter. Right. So something that is 1 to 2 microns is one seventh or two sevenths the size of a blood cell.
 
 [00:11:13] Art Bell:  
 Right.

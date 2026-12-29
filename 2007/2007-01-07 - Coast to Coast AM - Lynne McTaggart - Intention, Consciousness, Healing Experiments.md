@@ -1075,7 +1075,13 @@ Yeah, I mean, this is you know, this is we can't prove this. You know, we don't 
 That'd be my bet. Wildcard line, Diana from California. You're on with Lynne.
 
 [02:11:54] Caller 11 (Diana):  
-Hello. I am so happy to be on with both Art and Lynne. Oh my gosh. So excited. Lynne! I read your book, The Field. Excellent book, excellent. Thank you. And I was kind of laughing about you saying that reality not set in stone. That's pretty much what I would tell my now ex husband when he couldn't find his keys, and he tried to tell me, "You know, I used him to open the door." And I'm going, "No, no, I don't. And you can't tell me I do because you know you can't change reality now because it's already set." But a friend of mine does actually work weather, and she also affects machinery. In fact, lately when she goes into the bank or the post office or the DMV, lately the machine and you know the monitor in front of the people that she goes up to, it goes blank, and she's like, "Hope they don't notice it's me." And she really works the weather too. I don't know if you know about two years ago in Indiana where they weren't going to have any snow for Christmas.
+Hello. I am so happy to be on with both Art and Lynne. Oh my gosh. So excited. Lynne! I read your book, The Field. Excellent book, excellent.
+
+[02:12:06] Lynne McTaggart:  
+Thank you.
+
+[02:12:07] Caller 11 (Diana):  
+And I was kind of laughing about you saying that reality not set in stone. That's pretty much what I would tell my now ex husband when he couldn't find his keys, and he tried to tell me, "You know, I used him to open the door." And I'm going, "No, no, I don't. And you can't tell me I do because you know you can't change reality now because it's already set." But a friend of mine does actually work weather, and she also affects machinery. In fact, lately when she goes into the bank or the post office or the DMV, lately the machine and you know the monitor in front of the people that she goes up to, it goes blank, and she's like, "Hope they don't notice it's me." And she really works the weather too. I don't know if you know about two years ago in Indiana where they weren't going to have any snow for Christmas.
 
 [02:13:05] Lynne McTaggart:  
 Mm-hmm.

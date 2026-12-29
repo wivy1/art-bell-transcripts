@@ -2807,7 +2807,13 @@ Hello.
 Hello.
 
 [03:06:26] Caller 20 (Bernard):  
-This is Bernard. This is calling. I’m calling from WHAS in Louisville, Kentucky.
+This is Bernard.
+
+[03:06:28] Art Bell:  
+This is Art.
+
+[03:06:29] Caller 20 (Bernard):  
+I’m calling. I’m calling from WHA- WHAS in Louisville, Kentucky.
 
 [03:06:33] Art Bell:  
 Louisville, yes, sir.

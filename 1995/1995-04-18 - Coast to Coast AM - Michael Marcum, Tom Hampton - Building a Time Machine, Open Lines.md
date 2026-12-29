@@ -1125,10 +1125,10 @@ Well, it's basically, let's, let's teach somebody how to make an atomic bomb, wh
 What do you think about that, Michael? How do you feel about that? Would you build an atomic bomb if you could?
 
 [00:40:50] Michael Marcum:  
-Ah, build an atomic bomb? No, I don't.
+Ah, build an atomic bomb? Huh. No, I doubt it.
 
 [00:40:55] Art Bell:  
-See, he wouldn't go for an atomic bomb, ma'am. He's talking about time travel now. What's so bad about that?
+No, see, he wouldn't go for an atomic bomb, ma'am. He's talking about time travel now. What's so bad about that?
 
 [00:41:02] Caller 1 (Maureen):  
 Well-
@@ -2717,7 +2717,7 @@ Oh, yeah. No, I believe you, sir. I believe you. I believe you. I believe you. W
 Thanks.
 
 [01:54:18] Art Bell:  
-Yeah. Right. That's too many cattle guards on the payroll.
+Yeah. Right. That's too many cattle guards on the payroll. God.
 
 Wildcard line, you're on the air. Hello. Wildcard line, you're on the air.
 
@@ -3010,7 +3010,7 @@ Hey, I really enjoyed the change of pace in your show, and I feel like everybody
 Every now and then.
 
 [02:02:05] Caller 23:  
-Every now and then. Hey, I want to say something to Mr. Marcum if he's still listening. I don't know if he is, but there's a lot of people laughing at him right now. But remember, sir, they laughed at Edison, they laughed at Leonardo da Vinci, and they laughed at the Wright brothers.
+Every now and then. Hey, I want to say something to Mr. Marcum if he's still listening. I don't know if he is, but there's a lot of people laughing at him right now. But remember, sir, they laughed at Edison, they laughed at Leonardo da Vinci, and they laughed at the Wright brothers. Okay?
 
 [02:02:21] Art Bell:  
 Isn't that - isn't that the truth?
@@ -3147,7 +3147,13 @@ I like that. I like that. I'll get back to you as soon as I find out anything mo
 Oh, hey, listen. If you get one willing to go on, have them call me.
 
 [02:14:55] Caller 24 (Mike):  
-They're notoriously closed-mouthed. I know.
+They're notoriously closed-mouthed.
+
+[02:14:57] Art Bell:  
+I know.
+
+[02:14:57] Caller 24 (Mike):  
+But-
 
 [02:14:58] Art Bell:  
 I know. They like talk around campfires, but you get them in front of a microphone, they clam right up.
@@ -3329,7 +3335,7 @@ Tachyon. Very good. Moves faster than the speed of light, so therefore it's goin
 It- well, that's what the theory is. Yes.
 
 [02:21:24] Caller 27 (Clayton):  
-Right. And we're also kind of reminding you about the Montauk Project.
+Right. And would also kind of remind you about the Montauk Project?
 
 [02:21:29] Art Bell:  
 Oh, indeed, Michael talked about that project, and I've had people on the air about that project. And look, I don't rule out what happened to Michael. You know his story. I don't rule it out at all. It may have exactly happened as he said.
@@ -3592,7 +3598,7 @@ Well, think about it. Right now, the economy is doing well.
 Well, yeah, reasonably well. Yes.
 
 [02:38:01] Caller 31 (Brian):  
-We are not in a state of war.
+We- we are not in a state of war.
 
 [02:38:03] Art Bell:  
 Mmm, that's true.
@@ -4201,7 +4207,7 @@ X-COM?
 The file.
 
 [03:02:33] Art Bell:  
-Oh, I loved it.
+Oh, oh, I, I- I loved it.
 
 [03:02:37] Caller 37:  
 Did you- did you really?
@@ -4611,7 +4617,13 @@ What a low-life thing to do! The Republicans stole Bill's ideas.
 That's right.
 
 [03:14:00] Art Bell:  
-And now, now he's - but, you know, only the only thing - there's just one thing I don't understand about all that.
+And now, now he's - but, you know, only the-
+
+[03:14:02] Caller 41 (Doc Democrat):  
+Line-item veto, Bill Clinton.
+
+[03:14:03] Art Bell:  
+Only thing - there's just one thing I don't understand about all that.
 
 [03:14:07] Caller 41 (Doc Democrat):  
 What's that?

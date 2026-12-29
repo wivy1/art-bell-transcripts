@@ -1309,7 +1309,19 @@ That she would be like God.
 Yes. All right. Very good. Thank you.
 
 [01:35:06] Elton Elliott:  
-Okay, but that wasn't necessarily the fruit of the tree of knowledge. That was the fruit of the tree of knowledge of good and evil. Yes, right. Good and evil, and in the Bible, knowledge meant knowing. Knowing somebody meant acting. There was some sort of action that that went along with eating the fruit of that particular tree. In this case, disobeying a direct order.
+Okay, but that wasn't necessarily the fruit of the tree of knowledge. That was the fruit of the tree of knowledge of good and evil.
+
+[01:35:14] Art Bell:  
+Yes, I-
+
+[01:35:14] Elton Elliott:  
+Good and evil.
+
+[01:35:15] Art Bell:  
+Yes.
+
+[01:35:15] Elton Elliott:  
+And in the Bible, knowledge meant knowing. Knowing somebody meant acting. There was some sort of action that that went along with eating the fruit of that particular tree. In this case, disobeying a direct order.
 
 [01:35:28] Art Bell:  
 All right, east of the Rockies, you are on the air with Elton Elliott. Hi,

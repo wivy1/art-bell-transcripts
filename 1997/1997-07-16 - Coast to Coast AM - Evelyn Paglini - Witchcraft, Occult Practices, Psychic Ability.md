@@ -554,7 +554,13 @@ First line of defense for purification of anything that has a repository of nega
 Why?
 
 [00:54:23] Evelyn Paglini:  
-Because it is a purifying agent. Second line of defense would be sea salt, even stronger. Third would be sulfur. Sulfur. Fourth would be black salt.
+Because it is a purifying agent. Second line of defense would be sea salt, even stronger. Third would be sulfur.
+
+[00:54:33] Art Bell:  
+Sulfur.
+
+[00:54:33] Evelyn Paglini:  
+And fourth would be black salt.
 
 [00:54:35] Art Bell:  
 Black salt.
@@ -566,7 +572,7 @@ Yes.
 In
 
 [00:54:37] Evelyn Paglini:  
-They're all purifiers, and what they do is they set up barriers so that that which is negative either cannot get out or get depending on which way you are placing it. So she was absolutely right. She picked up the vibration immediately that there was something negative and evil involved in this image doll, and she wanted not to allow that vibration to get into the home. And it could have, even though it wasn't intended for you. I have many artifacts in my altar room that have been given and sent to me, only because they have had a curse placed upon them, and they can wreak havoc in a person's life if they are not attended to or destroyed.
+They're all purifiers, and what they do is they set up barriers so that that which is negative either cannot get out or get in, depending on which way you are placing it. So she was absolutely right. She picked up the vibration immediately that there was something negative and evil involved in this image doll, and she wanted not to allow that vibration to get into the home. And it could have, even though it wasn't intended for you. I have many artifacts in my altar room that have been given and sent to me, only because they have had a curse placed upon them, and they can wreak havoc in a person's life if they are not attended to or destroyed.
 
 [00:55:19] Art Bell:  
 You have an altar room.

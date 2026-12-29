@@ -680,7 +680,13 @@ Oh, it's true, but even then, up until that moment, life seems good.
 Well, life seems good probably to a chicken. Look what we do to a fish, or let's say a marine mammal. We pull them out of the water.
 
 [01:41:34] Art Bell:  
-Yeah, you're making my case, Doctor. You're making my case. Sure. In other words, they may or may not be our friends, and you know they may have a timescale.
+Yeah, you're making my case, Doctor. You're making my case.
+
+[01:41:37] Roger Leir:  
+Sure, but-
+
+[01:41:37] Art Bell:  
+In other words, they may or may not be our friends, and you know they may have a timescale.
 
 [01:41:43] Roger Leir:  
 Well, let's say they're not.

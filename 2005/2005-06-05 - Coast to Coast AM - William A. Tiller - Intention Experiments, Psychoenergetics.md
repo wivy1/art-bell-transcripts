@@ -1957,7 +1957,7 @@ Yes, Professor, you are amazing. I had studied very briefly Edgar Cayce before, 
 Wait. Wait a minute. What's your -
 
 [02:04:25] William A. Tiller:  
-Didn't quite catch you.
+I didn't quite catch that either.
 
 [02:04:26] Art Bell:  
 Neither did I. What do - what is your question about conditioning the environment?

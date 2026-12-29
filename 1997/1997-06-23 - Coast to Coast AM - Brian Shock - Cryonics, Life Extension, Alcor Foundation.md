@@ -1688,10 +1688,16 @@ Okay. Say you know you're frozen, and you're thawed out later. You know you coul
 That's I. I don't know what to say.
 
 [02:21:47] Art Bell:  
-Yeah, we're off in areas where you know. Yeah, yeah. All we can do is all we can do at this point is
+Yeah, we're off in areas where, you know, it's interesting to speculate.
+
+[02:21:50] Caller 15:  
+Yeah, yeah. All we can do is, all we can do at this point is guess.
+
+[02:21:53] Art Bell:  
+Uh-huh.
 
 [02:21:54] Caller 15:  
-Yes. Huh. Okay, thank you.
+Okay, thank you.
 
 [02:21:56] Art Bell:  
 You bet. We're speculating about the nature of death, and again, it's almost not worth doing because we all don't have these answers. But in a way, it's like time travel. Now, suppose somebody comes back 500 years into the future. There is going to be a culture shock and a technological shock that I'm sure Alcor must have considered. How would you reintegrate somebody into a society that they don't even recognize?

@@ -2107,7 +2107,7 @@ Yep, it's done nothing but a disservice to everybody. Basically, ever since the 
 It's not a productive drug. Well, it can be. I mean, it depends on
 
 [02:22:25] Sally Vander Veer:  
-What you smoke.
+It depends on what you smoke.
 
 [02:22:26] Art Bell:  
 Yeah, that's right. In other words, you can use it for a variety of productive reasons. I think some people consider it to be something that increases creativity-that's no small matter.

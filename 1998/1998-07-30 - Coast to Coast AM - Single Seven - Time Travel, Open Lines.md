@@ -38,7 +38,13 @@ Yes, our travel time group.
 You claim to be coming from the year 2063, correct?
 
 [00:00:56] Single Seven:  
-Correct. 2063. I'm a paleo ag tech. When? I'm not a weather tech. I'm a paleo ag tech, and we're trying. In the future, they're trying to change the weather.
+Correct. 2063. I'm a paleo ag tech.
+
+[00:01:00] Art Bell:  
+When?
+
+[00:01:00] Single Seven:  
+I'm not a weather tech. I'm a paleo ag tech, and we're trying. In the future, they're trying to change the weather.
 
 [00:01:07] Art Bell:  
 What? What is a paleo ag tech?
@@ -197,7 +203,13 @@ Right. I've been briefed on
 Climate team is doing, and what is it that turned you against their mission so much so that you're now a rogue traveler?
 
 [00:10:21] Single Seven:  
-Well, you have to think of it. This is the best way I can describe it. Think of something that would save you in this time if you had the ability to time travel. Something that would save you, your friends, your neighbors, your family, and you go back 50 years per se, 80 years, and you had a choice of killing all those people to save yourselves and your friends. Those people you don't know their history; they're already dead in your mind. Correct. Killing them is not a huge thing. You can sacrifice them to save yourselves. So you know the paradoxes aren't.
+Well, you have to think of it. This is the best way I can describe it. Think of something that would save you in this time if you had the ability to time travel. Something that would save you, your friends, your neighbors, your family, and you go back 50 years per se, 80 years, and you had a choice of killing all those people to save yourselves and your friends. Those people you don't know their history; they're already dead in your mind.
+
+[00:10:54] Art Bell:  
+Correct.
+
+[00:10:56] Single Seven:  
+Killing them is not a huge thing. You can sacrifice them to save yourselves. So you know the paradoxes aren't.
 
 [00:11:05] Art Bell:  
 No, I understand. The justification is that really these people are already dead to them.
@@ -344,7 +356,13 @@ Yes, correct.
 That produced the tsunami that killed so many.
 
 [00:17:39] Single Seven:  
-Yes, and I don't know it for a fact. I do believe because part of it is, the main part would be, warming the water temperature. So they try to do it, underneath the ocean, try to get the, volcanism to come up and warm the water temperature as well. Wow. Let me ask one question of you. You said these volcanoes-they're happening at once. They're rumbling at once.
+Yes, and I don't know it for a fact. I do believe because part of it is, the main part would be, warming the water temperature. So they try to do it, underneath the ocean, try to get the, volcanism to come up and warm the water temperature as well.
+
+[00:17:59] Art Bell:  
+Wow.
+
+[00:18:01] Single Seven:  
+But let me ask one question of you. You said these volcanoes-they're happening at once. They're rumbling at once.
 
 [00:18:08] Art Bell:  
 Yes, rumbling and worse. Some are.
@@ -1020,8 +1038,11 @@ Okay.
 [00:49:44] Caller 6 (James):  
 And my name is James. I have a question. I have a quick few, and it's only because of certain things I've heard on the radio show in recent times. I don't know how Jonathan, how well you know about history, at least in your time and what's happened from I'll say from now until the time that you're from. I'm curious. Does California actually fall into the ocean?
 
-[00:50:06] Single Seven:  
-Uh huh. California falling into the ocean? No, we do surmise that it will be under the ocean.
+[00:50:06] Art Bell:  
+Uh huh.
+
+[00:50:07] Single Seven:  
+California falling into the ocean? No, we do surmise that it will be under the ocean.
 
 [00:50:13] Art Bell:  
 And again, that would be because of the warming, the melting of the ice caps.

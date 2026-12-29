@@ -2547,22 +2547,19 @@ That's true. That's true.
 That's the most disgusting thing I've heard from you yet. I mean, this really tops it all.
 
 [02:40:36] Caller 25 (J.C.):  
-Well, of course they're your familiars. They're used in witchcraft, and what they do is they go out and they enthrall people.
+Well, of course they're your familiars. They're used in witchcraft, and what they do is they go out and they entrance people.
 
 [02:40:42] Art Bell:  
 Oh, so now you're saying that cats are evil? Is that right?
 
 [02:40:45] Caller 25 (J.C.):  
-Inherently, that's correct.
-
-[02:40:48] Unknown Speaker 2:  
-Hello.
+Well, inherently, that's correct. Hello?
 
 [02:40:48] Art Bell:  
 Meow.
 
 [02:40:50] Caller 25 (J.C.):  
-All right, now listen. And another thing is about this adultery-that horrible hussy slut going around defaming our military should be should not get out of this should not be able to wiggle out of this her little ways you know she should be tried the way a man is tried and punished like a man if she wants to play like a man if she can't take it then then she should she should be you know it's just another sign of how they're infiltrating and demoralizing our American military.
+All right, all right, now listen. And another thing is about this adultery-that horrible hussy slut going around defaming our military should be should not get out of this should not be able to wiggle out of this her little ways you know she should be tried the way a man is tried and punished like a man if she wants to play like a man if she can't take it then then she should she should be you know it's just another sign of how they're infiltrating and demoralizing our American military.
 
 [02:41:20] Art Bell:  
 Well, what do you say about a man who gets away with it?

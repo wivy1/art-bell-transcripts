@@ -116,7 +116,13 @@ Confirming that, and believe it or not, we're heard way out there, so we may do 
 Great.
 
 [00:31:35] Art Bell:  
-I spoke. I heard you a little earlier, right before the bottom of the hour. You used the word weapon. Now, when I had my conversation with John the other day, the John Heckscher, the HAARP program manager, he calls himself or his title, I guess he is. Yes. He absolutely bristled when I used the same word, a weapon. It is not a weapon, he said. This is simple research being done for the Air Force to determine ionospheric characteristics for furthering better satellite communications and ground communications and so forth. But bristled, absolutely bristled when I used that word, weapon. How would you substantiate the use of that word, or how would you justify the use of that word?
+I spoke. I heard you a little earlier, right before the bottom of the hour. You used the word weapon. Now, when I had my conversation with John the other day, the John Heckscher, the HAARP program manager, he calls himself or his title, I guess he is.
+
+[00:31:57] Nicholas J. Begich:  
+Yes.
+
+[00:31:58] Art Bell:  
+He absolutely bristled when I used the same word, a weapon. It is not a weapon, he said. This is simple research being done for the Air Force to determine ionospheric characteristics for furthering better satellite communications and ground communications and so forth. But bristled, absolutely bristled when I used that word, weapon. How would you substantiate the use of that word, or how would you justify the use of that word?
 
 [00:32:35] Nicholas J. Begich:  
 Well, I think a careful review of the patent materials themselves leave no other conclusion, quite frankly. And when you look at it from his perspective, okay, and you look at the way he structures his written materials, and we've got a pretty good volume of the written materials on the project, and what they essentially do is they call this a proof of concept project where they're really just trying to prove certain things are true and work. But that is the precursor.
@@ -134,7 +140,25 @@ Doctor, doctor, that's the same thing as an or the same effect as an EMP. Now an
 Right, and that is what is described in some of these patents.
 
 [00:34:56] Art Bell:  
-Yes, but what I was going to say is previously to achieve that, I believe the theory, or in fact it may have been proven, is that you detonate a nuclear weapon at high altitude, and the pulse that emanates from it would destroy computers as you have described. That's right. Now you're saying HAARP can do that without a nuclear detonation.
+Yes, but what I was going to say is previously to achieve that, I believe the theory, or in fact it may have been proven, is that you detonate a nuclear weapon at high altitude,
+
+[00:35:08] Nicholas J. Begich:  
+Right.
+
+[00:35:08] Art Bell:  
+And the pulse that emanates from it would destroy computers as you have described.
+
+[00:35:14] Nicholas J. Begich:  
+That's right.
+
+[00:35:14] Art Bell:  
+Now-
+
+[00:35:14] Nicholas J. Begich:  
+That's right.
+
+[00:35:15] Art Bell:  
+Now you're saying HAARP can do that without a nuclear detonation.
 
 [00:35:18] Nicholas J. Begich:  
 That's right, and it's spoken to right in the patents. The beauty of it, from a military perspective, is you don't have the radioactive fallout. But from a practical standpoint, and people remember these reports, you know, numbers of years ago, where they were saying, you know, one thermal nuclear blast above the United States just would knock out all our communications and then find electronic equipment, and making you know the nuclear war just sort of end on us. And you know, this technology advances that whole idea much, much further. Now, granted, this particular HAARP transmitter at its current stage couldn't do it over a very, very large area, like was envisioned in those early reports of thermonuclear detonation. But where they're headed with this technology, what our information shows, and it's not just ours; we just collected it. It's their records. It's their it's their statement, and it shows that the power levels that they desire this system to go up to at some juncture is 100 billion watts of effective radiated power.
@@ -183,7 +207,11 @@ Yes, sir.
 [00:45:53] Nicholas J. Begich:  
 Is there well documented? No one can argue with that. If you look at anomalous weather patterns in terms of intensity, unusual patterns of weather, and not just in the United States, but globally around the world. And then, if you look at one other factor, the heights of the North Sea, which have been measured for over 30 years. Each of these things we document actually in our book, because it's a demonstration that the Earth is undergoing some major changes of, and because this is a way the Earth generates an energy release.
 
-Yes. And part of our concern with the HAARP project is we're about to dump unprecedented levels of energy into a system that is already demonstrating that it's disturbed, perturbed, however you want to call it. But but and our concern is is that maybe this is that last straw on this camel's back-that's going to put us into a very, very chaotic situation. In fact, the individual that wrote the foreword to our book, Dr. Patrick Flanagan, that was his strongest statement in terms of this ionospheric research: is that we may, in fact, generate a chaotic event in the ionosphere that might chain react through this system we call the Earth. So, you know, I think those are all legitimate legitimate concerns. The other consideration that I can point to is a-it's actually how the magnetic poles of the planet have shifted in recent times. In fact,
+[00:46:28] Art Bell:  
+Yes.
+
+[00:46:29] Nicholas J. Begich:  
+And part of our concern with the HAARP project is we're about to dump unprecedented levels of energy into a system that is already demonstrating that it's disturbed, perturbed, however you want to call it. But but and our concern is is that maybe this is that last straw on this camel's back-that's going to put us into a very, very chaotic situation. In fact, the individual that wrote the foreword to our book, Dr. Patrick Flanagan, that was his strongest statement in terms of this ionospheric research: is that we may, in fact, generate a chaotic event in the ionosphere that might chain react through this system we call the Earth. So, you know, I think those are all legitimate legitimate concerns. The other consideration that I can point to is a-it's actually how the magnetic poles of the planet have shifted in recent times. In fact,
 
 [00:47:27] Art Bell:  
 Yes,
@@ -325,9 +353,21 @@ Right, right, and that was discovered using just standard VLF kind of transmitte
 I was just about to bring that up. They did a segment on non-lethal weapons research, and apparently, it's the hottest, newest thing. They call it non-lethal, and perhaps it's planned that way. But the way you make it sound, it could be lethal for everybody.
 
 [01:10:11] Nicholas J. Begich:  
-That's right. In fact, we talk about this subject at length. Our book came out in September. Our research was done, you know, well into last year. And when we looked at non-lethal technologies, what HAARP represents is probably the biggest delivery system for this kind of non-lethal technology. And if people remember reading press reports on non-lethals, they talk about sticky foam and things that dissolve rubber tires and nets and this kind of thing. And at the very end, they usually mention, oh yeah, send radio frequency, and they kind of mumble microwave weapons, and they move on.
+That's right. In fact, we talk about this subject at length. Our book came out in September. Our research was done, you know, well into last year. And when we looked at non-lethal technologies, what HAARP represents is probably the biggest delivery system for this kind of non-lethal technology. And if people remember reading press reports on non-lethals, they talk about sticky foam and things that dissolve rubber tires and nets and this kind of thing. And at the very end, they usually mention, oh yeah, send radio frequency, and they kind of mumble
+
+[01:10:43] Art Bell:  
+Yeah.
+
+[01:10:44] Nicholas J. Begich:  
+Microwave weapon systems,
 
 [01:10:45] Art Bell:  
+Yeah.
+
+[01:10:46] Nicholas J. Begich:  
+And they move on.
+
+[01:10:46] Art Bell:  
 They talk about EMP research to stop automobiles, they talk about genetic soldiers and all kinds of things that they're beginning to get their fingers into. And I, I just, I have serious worries, doctor. For example, in a lot of medical experiments recently, we've been doing some genetic research of a baboon immune system. They tried to transplant that into a human being. They've got a rabbit virus going down in Australia, modeled after Ebola for rabbits, if you will, that now apparently has jumped species down there. We are in science right now, whether it's HAARP or genetic research or any other level, it seems to be of science, out on the very edge of absolutely not knowing what we're doing,
 
 [01:11:34] Nicholas J. Begich:  

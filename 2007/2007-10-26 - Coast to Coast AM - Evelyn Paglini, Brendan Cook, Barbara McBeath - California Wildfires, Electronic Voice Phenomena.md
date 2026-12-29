@@ -101,10 +101,16 @@ And I'm still gonna be right because he's not done.
 When you made your original prediction, Evelyn, you talked about three people.
 
 [00:12:14] Evelyn Paglini:  
-Yeah, three or four men.
+Yeah, I saw three or four men.
 
 [00:12:15] Art Bell:  
-Three or four men kneeling down. That's right.
+Three or four men.
+
+[00:12:15] Evelyn Paglini:  
+Kneeling down.
+
+[00:12:16] Art Bell:  
+Kneeling down. That's right.
 
 [00:12:17] Evelyn Paglini:  
 Yeah.
@@ -1223,7 +1229,10 @@ Damn it!
 No, no, no, no, no, no, no.
 
 [01:16:40] Art Bell:  
-There is concern in her voice, and here is evidence of a contemporary absolute response to something that just happened. Right.
+There is concern in her voice, and here is evidence of a contemporary absolute response to something that just happened, right?
+
+[01:16:52] Barbara McBeath:  
+Yeah.
 
 [01:16:52] Brendan Cook:  
 Exactly. So, so how, you know, when you hear things like that, how is that a baby monitor or radio transmission, or anything like that?
@@ -1346,10 +1355,16 @@ Oh yeah, squeaking open
 Cell door, and he's aware that we're there.
 
 [01:23:23] Art Bell:  
-I imagine a lot of people died in that prison. Yes.
+I imagine a lot of people died in that prison, yes?
 
 [01:23:26] Brendan Cook:  
-Oh yeah. Oh yes, definitely.
+Oh yeah.
+
+[01:23:26] Barbara McBeath:  
+Oh yes.
+
+[01:23:27] Brendan Cook:  
+Definitely.
 
 [01:23:29] Barbara McBeath:  
 It was built in the mid-1800s.
@@ -1430,10 +1445,19 @@ Wonderful.
 And it sounds like he's being tortured to me.
 
 [01:27:06] Art Bell:  
-Were there reports of torture in that? Oh
+Were there reports of torture in that?
+
+[01:27:09] Brendan Cook:  
+Oh yeah.
 
 [01:27:09] Barbara McBeath:  
-Yeah, yeah, yeah,
+Yeah.
+
+[01:27:09] Brendan Cook:  
+Yeah.
+
+[01:27:10] Barbara McBeath:  
+Yeah.
 
 [01:27:10] Brendan Cook:  
 Yeah.

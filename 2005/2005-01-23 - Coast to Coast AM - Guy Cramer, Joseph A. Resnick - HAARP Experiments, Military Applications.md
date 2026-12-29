@@ -1363,10 +1363,10 @@ And on that page, we show how HAARP can essentially be gone. It's still there, b
 Right. So you're saying -
 
 [01:36:33] Joseph A. Resnick:  
-Like Roadrunner, Road out, your way.
+Much like Roadrunner, Roadrunner Road out your way.
 
 [01:36:35] Art Bell:  
-Uh huh. So you're saying that the installation could be there and not there.
+Uh huh. So you're saying that the installation could be there and not there. In other words-
 
 [01:36:41] Guy Cramer:  
 Yeah, probably within the Poker Flat region, according to the HAARP information from the U.S. Air Force, U.S. Navy, it should have been built at the Poker Flat region, not in the area it is in Alaska.
@@ -2817,14 +2817,14 @@ Oh, okay. Well, my second question is, you guys could just explain a little bit 
 [02:46:55] Art Bell:  
 Fractals?
 
+[02:46:55] Joseph A. Resnick:  
+Fractals.
+
 [02:46:55] Caller 13 (John):  
 Yes.
 
 [02:46:56] Art Bell:  
 Okay.
-
-[02:46:56] Joseph A. Resnick:  
-Fractals.
 
 [02:46:56] Guy Cramer:  
 A fractal. Let's see. I'll give you

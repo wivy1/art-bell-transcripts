@@ -1230,13 +1230,13 @@ Yeah, that was basically how it was. I was dressed though. I thought it was the 
 Wow.
 
 [01:11:02] Travis Walton:  
-And then on the way back, they said something that kind of let me know, you know, that feel your face. You know, I had this five-day growth of beard. Look at your watch and And you know, so much time has gone by. It was quite a shock to me. I just kind of
+And then on the way back, they said something that kind of let me know, you know, that feel your face. You know, I had this five-day growth of beard. Look at your watch and And you know, so much time has gone by. It was quite a, quite a shock to me. I just kind of-
 
 [01:11:26] Art Bell:  
 As you...
 
 [01:11:26] Travis Walton:  
-Broke down at that point.
+Kind of broke down at that point.
 
 [01:11:27] Art Bell:  
 As you look back on this now, Travis, do you think you were taken just because you were crazy enough to walk out there under that craft? Do you think they decided you were a target of opportunity? Do you have any idea what they wanted with you?

@@ -2561,10 +2561,13 @@ The White Sox?
 No, Boston, a couple years ago.
 
 [02:15:09] Art Bell:  
-Yeah. Oh well, everybody believed that. Was there? There really was, Evelyn.
+Yeah. Oh well, everybody believed that. Was there? There really was, Evelyn?
 
 [02:15:13] Evelyn Paglini:  
-Yes, there was. Okay,
+Yes, there was.
+
+[02:15:14] Art Bell:  
+Okay.
 
 [02:15:14] Caller 23:  
 But not on the Cubs.

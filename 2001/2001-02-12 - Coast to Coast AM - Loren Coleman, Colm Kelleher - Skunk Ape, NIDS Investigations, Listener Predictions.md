@@ -611,7 +611,13 @@ They don't fly. They float, or they defy gravity, or however you want to put it.
 Right. Yeah, and your description fits the category beautifully.
 
 [01:17:11] Art Bell:  
-Well, it was a long time ago, and people weren't talking triangles except I think in Europe a little bit when I saw this. But since it's just been triangle after triangle after triangle. I was at the Super Bowl in Tampa, and they flew the B-2 bomber right over my head. Oh yeah. And I suppose if you were to see that, and it was low, you would think you were seeing an alien craft. The only thing is, it sounds like a jet aircraft.
+Well, it was a long time ago, and people weren't talking triangles except I think in Europe a little bit when I saw this. But since it's just been triangle after triangle after triangle. I was at the Super Bowl in Tampa, and they flew the B-2 bomber right over my head.
+
+[01:17:28] Colm Kelleher:  
+Oh yeah.
+
+[01:17:29] Art Bell:  
+And I suppose if you were to see that, and it was low, you would think you were seeing an alien craft. The only thing is, it sounds like a jet aircraft.
 
 [01:17:39] Colm Kelleher:  
 Yeah, the noise of the B-2 is pretty impressive.
@@ -1498,8 +1504,8 @@ Art Bell at mindspring.com.
 [03:03:52] Caller 2:  
 Okay, I'll do that right away.
 
-[03:03:54] Art Bell:  
-Oh, all right. Thank you. Thank you very much. And we'll see about the book thing.
+[03:03:53] Art Bell:  
+All right. Oh, all right. Thank you. Thank you very much. And we'll see about the book thing.
 
 [03:03:59] Caller 2:  
 Okay.
@@ -1580,7 +1586,13 @@ All right. Good. As a matter of fact, call me Wednesday. We'll be open lines all
 Okay. Then.
 
 [03:07:01] Art Bell:  
-All right. Take care. Wouldn't be fair to those who have been waiting so long. Not that person for sure. Wildcard line, you're on the air. Hi. Hi. Hello.
+All right. Take care. Wouldn't be fair to those who have been waiting so long. Not that person for sure. Wildcard line, you're on the air. Hi.
+
+[03:07:10] Caller 5:  
+Hi.
+
+[03:07:11] Art Bell:  
+Hello.
 
 [03:07:11] Caller 5:  
 Hello.

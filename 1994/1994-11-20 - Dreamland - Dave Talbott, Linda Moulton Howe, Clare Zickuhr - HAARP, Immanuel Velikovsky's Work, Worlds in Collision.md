@@ -1275,10 +1275,16 @@ Yeah, I need Linda Moulton Howe's full address. I have a ton of stuff to give he
 Well, okay, we-
 
 [01:52:42] Caller 21:  
-Stuff.
+HAARP stuff.
 
-[01:52:42] Art Bell:  
-Yes, we get that. Yes, we gave that earlier in the program, sir.
+[01:52:43] Art Bell:  
+Yes, we-
+
+[01:52:43] Caller 21:  
+Can I get that?
+
+[01:52:44] Art Bell:  
+Yes, we gave that earlier in the program, sir.
 
 [01:52:46] Caller 21:  
 I didn't get it all. I got P.O. Box 538, Huntingdon, and I just need the rest.

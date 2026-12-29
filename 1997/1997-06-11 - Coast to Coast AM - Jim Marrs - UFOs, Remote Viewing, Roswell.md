@@ -2682,10 +2682,10 @@ Yes.
 My mother always used to say, when a man stops looking, he's either dead from the neck up or the neck down,
 
 [03:22:01] Art Bell:  
-that's
+Yes.
 
 [03:22:01] Caller 21 (Juanita):  
-so he's right no good for you.
+so he's no good for you.
 
 [03:22:02] Art Bell:  
 That's right.

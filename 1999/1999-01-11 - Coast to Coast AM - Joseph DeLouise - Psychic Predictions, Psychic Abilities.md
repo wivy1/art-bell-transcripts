@@ -164,10 +164,10 @@ You know, if you're a creationist, then you've got to figure it that way. If you
 Preach it, brother Art.
 
 [00:27:59] Art Bell:  
-Hallelujah. Yeah.
+Hallelujah.
 
 [00:28:01] Caller 2 (Thad):  
-Okay. Well, thanks a lot. I mean, we like your show down here in Hesston and in Wichita area, and keep up the good work.
+Yeah. Okay. Well, thanks a lot. I mean, we like your show down here in Hesston and in Wichita area, and keep up the good work.
 
 [00:28:09] Art Bell:  
 All right. Thank you very much, and take care. Yeah. You know, it's just Abbey normal. It's a word I love. Abbey normal. Abbey normal. It's definitely Abbey normal to be messing around with what was put here either by nature or God or both, however you want to look at it. Marijuana has a purpose. I don't know what it is, but it's here for a reason. And who are we to make judgment that it should be eradicated forever by designing a weapon to use against it? That's not a good idea. First-time caller line. You're on the air. Hello.
@@ -2716,13 +2716,13 @@ No, absolutely, you can, and I'll tell you I don't necessarily
 But you didn't do it alone. You did it with thousands of other people,
 
 [02:39:35] Art Bell:  
-Maybe millions. That's right.
+Maybe millions. That's right. So-
 
 [02:39:36] Joseph DeLouise:  
 Maybe millions. Right.
 
 [02:39:37] Art Bell:  
-That's right. So
+So- that's right. So
 
 [02:39:39] Joseph DeLouise:  
 Is it possible? I would say yes.

@@ -1634,7 +1634,13 @@ Well, I don't want to be facetious here, but a lot of people believe that they d
 Oh, they do. They do.
 
 [02:52:53] Art Bell:  
-I see. Okay. You admit it.
+I see.
+
+[02:52:53] Caller 6 (Eric):  
+But, um-
+
+[02:52:53] Art Bell:  
+Okay. So you admit it.
 
 [02:52:54] Caller 6 (Eric):  
 Well, any time you have two officers in charge of 300 inmates, we have control because they let us have control.

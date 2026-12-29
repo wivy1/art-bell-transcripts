@@ -1457,10 +1457,10 @@ That's true. But that just shows how what our government thinks of us. You know,
 Grant.
 
 [01:47:14] Caller 19 (Rick):  
-You're right.
+You're right. Earlier?
 
-[01:47:14] Art Bell:  
-Earlier? Oh, you mean about Phoenix?
+[01:47:15] Art Bell:  
+Oh, you mean about Phoenix?
 
 [01:47:17] Caller 19 (Rick):  
 Yeah.

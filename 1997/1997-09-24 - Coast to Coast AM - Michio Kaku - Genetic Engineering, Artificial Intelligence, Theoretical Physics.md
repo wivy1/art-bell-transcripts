@@ -194,7 +194,13 @@ Well, you ask a very good question because when I interviewed these top scientis
 Yes.
 
 [00:20:11] Michio Kaku:  
-A nation of people that are just barely one foot in the grave, all their organs petering out, but they happen to be 240 years old. Yes. What about Medicare and what about the strain on the economy and all that? And they laugh at that image for two possible reasons. Okay. First of all, the organs can be replaced because we will be able to grow organs in that period of time, so we'll be healthy. And telomerase, as I pointed out, is implicated not only for the death of cells, but also for the senescence and the and cells becoming decrepit. And before they die, they start to lose cellular function. So we can extend cellular function so that the cells become still are supple, they still are functioning, they're active.
+A nation of people that are just barely one foot in the grave, all their organs petering out, but they happen to be 240 years old.
+
+[00:20:19] Art Bell:  
+Yes.
+
+[00:20:19] Michio Kaku:  
+What about Medicare and what about the strain on the economy and all that? And they laugh at that image for two possible reasons. Okay. First of all, the organs can be replaced because we will be able to grow organs in that period of time, so we'll be healthy. And telomerase, as I pointed out, is implicated not only for the death of cells, but also for the senescence and the and cells becoming decrepit. And before they die, they start to lose cellular function. So we can extend cellular function so that the cells become still are supple, they still are functioning, they're active.
 
 [00:20:57] Art Bell:  
 Right.

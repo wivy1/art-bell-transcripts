@@ -1952,7 +1952,13 @@ Well, well, I would rather believe that we're free spiritual beings, just as fre
 Well, basically we are now. I mean, they're not over here overseeing us the way they did before. So fundamentally, you're correct. But we didn't start out that way.
 
 [03:06:55] Caller 19 (Paul):  
-Those are theories that you have, and your theory has you know gets the respect that it deserves. And I appreciate your questioning the paradigms that we generally accept. But I would rather go for the free soul theory.
+Those are theories that you have, and your theory has you know gets the respect that it deserves. And I appreciate your questioning the paradigms that we generally accept. But-
+
+[03:07:04] Lloyd Pye:  
+Okay.
+
+[03:07:04] Caller 19 (Paul):  
+But I would rather go for the free soul theory.
 
 [03:07:09] Lloyd Pye:  
 You're certainly welcome to do that.

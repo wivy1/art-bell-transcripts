@@ -1045,7 +1045,13 @@ Otherwise, it wouldn't be a world war.
 Right.
 
 [00:52:17] Art Bell:  
-Right. Huh. And Condi Rice pushes the button, huh?
+Right.
+
+[00:52:19] Caller 19 (Reverend John):  
+Uh-huh.
+
+[00:52:19] Art Bell:  
+And Condi Rice pushes the button, huh?
 
 [00:52:22] Caller 19 (Reverend John):  
 Yep.
@@ -2491,7 +2497,13 @@ Okay.
 Am I better now? I'm here.
 
 [01:46:44] Art Bell:  
-Well, you're a little better. Okay. Anyway, what's up in San Antonio?
+Well, you're a little better.
+
+[01:46:45] Caller 46:  
+Okay.
+
+[01:46:46] Art Bell:  
+Anyway, what's up in San Antonio?
 
 [01:46:49] Caller 46:  
 Well, I have something that I don't know if you'd call it a prediction or just a realization. I frequently sense trends coming.
@@ -3178,10 +3190,10 @@ Hi, Art. Bruce in North Hollywood, California, KFI.
 Yes, Bruce.
 
 [02:14:57] Caller 59 (Bruce):  
-Well, at least my prediction is positive.
+Well, at least my prediction is positive. We are go-
 
 [02:15:01] Art Bell:  
-We are going. No.
+No.
 
 [02:15:02] Caller 59 (Bruce):  
 Yes. Believe it or not.
@@ -3631,7 +3643,13 @@ All right. So you think he might fall down or something might happen, and he's n
 Be wounded somehow. Yes.
 
 [02:29:17] Art Bell:  
-Uh huh. Well, I don't know why, but I guess that - okay. I guess that fits barely within the rules.
+Uh huh. Well, um-
+
+[02:29:20] Caller 68 (Donna):  
+I don't know why, but it just came to me.
+
+[02:29:21] Art Bell:  
+I guess that - okay. I guess that fits barely within the rules.
 
 [02:29:26] Caller 68 (Donna):  
 Okay. All right.

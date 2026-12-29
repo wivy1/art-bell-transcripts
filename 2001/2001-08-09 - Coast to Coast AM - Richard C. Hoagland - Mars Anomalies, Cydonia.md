@@ -1625,7 +1625,7 @@ So it's kind of like out here where I live, so dry that when the wind blows, it 
 Everything.
 
 [01:23:34] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. All right.
 
 [01:23:35] Richard C. Hoagland:  
 Now, except on Mars, it picks it up, and there's no precipitation falling to bring it back down. There's no nucleation or very little, you know, which would make it bigger and clump together and make it fall.
@@ -3152,10 +3152,10 @@ But if it is, this means a manned mission, a Mars base is cheap, cheap, cheap, c
 Because we know how to do it. The problem is living off the land, as Zubrin says, and this would allow us to live off the land.
 
 [02:20:10] Art Bell:  
-Live off the land. Live on Mars, and perhaps even begin slowly converting Mars back to
+Live off the land. Live on Mars, and perhaps even begin slowly converting Mars to make it
 
 [02:20:16] Richard C. Hoagland:  
-What it was.
+Back to what it was.
 
 [02:20:19] Art Bell:  
 All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, and he's laid it out for you. What he thinks the mystery of Mars was and is, and what it would mean for us, and might mean for us relatively soon if we get off our butts and get on the way back to Mars. We'll be right back.

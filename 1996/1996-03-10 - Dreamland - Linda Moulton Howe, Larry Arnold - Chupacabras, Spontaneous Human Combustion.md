@@ -647,7 +647,13 @@ All right, Art, please ask Mr. Arnold. This this is look, folks. This is a littl
 We've heard, I believe, about what Bill is referring to. That was a report that was carried by the tabloid Weekly World News. Ah. And as such, we give that report very little credence. The Weekly World News is one of the reasons that most people think spontaneous combustion is nothing more than a tabloid myth. And that paper in particular repeatedly runs stories about this phenomenon. We've tried to track them down, never knowing where one might find a credible leads, of course, and with only one exception have we ever found there to be validity to their stories. The rest of them have no support that we've been able to ascertain. And the reason that we needed one story and credibility was because we had already investigated the case. Obviously, ironically, what they worked with. With regard to that, regard is the case of upstate New York in 1986, of a retired fireman named George. We devote an entire chapter in Ablaze to his amazing internal incineration.
 
 [01:11:00] Art Bell:  
-All right. Let's get your book. Your book is very impressive, Larry. It's almost 500 pages long. It's well documented. It's got a lot of photographs in it to prove what you're saying.
+All right. Let's get your book. Your book is very impressive, Larry. It's almost 500 pages long. It's well documented. It's got a lot of photographs in it to prove what you're saying. Where do people get your book?
+
+[01:11:18] Larry Arnold:  
+Our publisher will laud you for asking that question.
+
+[01:11:20] Art Bell:  
+I'm sure.
 
 [01:11:22] Larry Arnold:  
 There are two ways. They can go to the local bookstore and either purchase it off the shelf or insist that it be ordered in. This is indeed one of the hottest books of 1996. Or, as a favor to your millions of listeners, we'll be glad to send the book out directly to them from our offices here in Harrisburg, Pennsylvania.

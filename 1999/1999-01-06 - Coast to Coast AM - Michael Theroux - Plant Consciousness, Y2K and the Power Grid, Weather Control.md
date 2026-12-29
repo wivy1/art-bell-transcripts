@@ -1157,10 +1157,10 @@ Well, no, because, and I'm, you know, I'm just a talk show host, but you can rea
 Yeah, I haven't. I haven't personally looked into it that much. I looked at it and I said, "Wow, there's definitely something going on here." We're we were fortunate enough to get those pictures.
 
 [01:26:56] Art Bell:  
-Yeah, we were, and you almost have to imagine they slipped through. Boy. Okay, back to global warming. You obviously then don't think that there is a profound change going on. We do know, after all, that the Earth has gone through ice ages, and then I guess warming trends, and then back to ice ages again. You think we're simply observing a small cycle within a much larger cycle? You don't think this is sort of the beginning of a really major change toward ice age or?
+Yeah, we were, and you almost have to imagine they slipped through. Boy. Okay, back to global warming. You obviously then don't think that there is a profound change going on. We do know, after all, that the Earth has gone through ice ages, and then I guess warming trends, and then back to ice ages again. You think we're simply observing a small cycle within a much larger cycle? You don't think this is sort of the beginning of a really major change toward ice age or toward-
 
 [01:27:32] Michael Theroux:  
-No, I see that you know what's happening. First, you have the sun that causes these changes in the weather. The different you know the peak in the solar cycle. Look at all of the data. You have the sun. You have the El Niño, La Niña, Southern Oscillation index,
+No, I, I see the, you know, what, what's happening. First, you have the sun that causes these changes in the weather. The different you know the peak in the solar cycle. Look at all of the data. You have the sun. You have the El Niño, La Niña, Southern Oscillation index,
 
 [01:27:47] Art Bell:  
 Right?

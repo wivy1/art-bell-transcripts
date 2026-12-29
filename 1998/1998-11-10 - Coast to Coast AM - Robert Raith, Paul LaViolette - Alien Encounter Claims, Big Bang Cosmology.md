@@ -798,7 +798,7 @@ Well, depends. Depends who it is. What their philosophy is.
 Well, mainstream science. This stuff that's in space that we can't see and can't feel and can't touch, but must be there. Scientists are beginning to refer to something called dark matter. Is that what we're talking about here?
 
 [01:14:14] Paul LaViolette:  
-No. Again, that would be matter. In some cases, they talk about neutrinos.
+No. No. Again, that would be matter. In some cases, they talk about neutrinos.
 
 [01:14:23] Art Bell:  
 Yes.

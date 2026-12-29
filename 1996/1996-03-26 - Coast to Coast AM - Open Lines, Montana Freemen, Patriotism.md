@@ -2012,13 +2012,31 @@ Pretty good.
 Let's go at it like this. What is your, what, don't you like about what they are doing?
 
 [02:11:38] Caller 25 (Jim):  
-Number one, do you know
+Um-
+
+[02:11:38] Caller 24 (Bob):  
+Number one, do you know-
+
+[02:11:39] Caller 25 (Jim):  
+I think-
 
 [02:11:40] Caller 24 (Bob):  
 What the government's allegations are?
 
 [02:11:43] Caller 25 (Jim):  
-Well, given that what I've heard over the, you know, over the airways is true, you know, I'm very good. The story's so new, who can really tell?
+Well, given that what I've heard over the, you know, over the airways is true-
+
+[02:11:48] Caller 24 (Bob):  
+Uh-huh.
+
+[02:11:48] Caller 25 (Jim):  
+You know, I'm-
+
+[02:11:49] Caller 24 (Bob):  
+Very good.
+
+[02:11:49] Caller 25 (Jim):  
+The story's so new, who can really tell?
 
 [02:11:52] Caller 24 (Bob):  
 Exactly. Well, remember Waco.
@@ -2366,10 +2384,7 @@ Yeah, but government doesn't have the enumerated authority to do it. The governm
 All right, let me let me for a second step in. Let's discuss some specifics. They say they don't have to pay income tax.
 
 [02:20:04] Caller 24 (Bob):  
-Well, let's
-
-[02:20:05] Caller 25 (Jim):  
-Do the driver's license. That's a little bit more readily explainable.
+Well, let's do the driver's license. That's a little bit more readily explainable.
 
 [02:20:08] Art Bell:  
 Really?

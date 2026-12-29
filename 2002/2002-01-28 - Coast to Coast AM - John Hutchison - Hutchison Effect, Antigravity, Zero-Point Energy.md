@@ -1801,10 +1801,16 @@ Honorary.
 There you go.
 
 [01:24:35] John Hutchison:  
-Somebody just sent me an AAAS thing, and then it got sort of in a website there, and some lady printed all. Oh, that's where I saw it on the website. Yeah, yeah. I like my coloring book and blocks. So, be quite a the official doctor. Well,
+Somebody just sent me an AAAS thing, and then it got sort of in a website there, and some lady printed all.
 
-[01:24:53] Caller 4:  
-You should be. But the couple questions that I had were the videos and the pictures are extraordinary. And I was just wondering, has anyone, like I said, I missed the first part of the show. Has any professional videographers gotten you know like pictures of I guess better video? And the pictures are great. But also, do you have any plans on reproducing? Has anybody attempted to give you funding or something like that to reproduce this equipment?
+[01:24:43] Caller 4:  
+Oh, that's where I saw it on the website.
+
+[01:24:46] John Hutchison:  
+Yeah, yeah. I like my coloring book and blocks. So, be quite a the official doctor.
+
+[01:24:52] Caller 4:  
+Well, you should be. But the couple questions that I had were the videos and the pictures are extraordinary. And I was just wondering, has anyone, like I said, I missed the first part of the show. Has any professional videographers gotten you know like pictures of I guess better video? And the pictures are great. But also, do you have any plans on reproducing? Has anybody attempted to give you funding or something like that to reproduce this equipment?
 
 [01:25:24] John Hutchison:  
 In other words, let's do it again.

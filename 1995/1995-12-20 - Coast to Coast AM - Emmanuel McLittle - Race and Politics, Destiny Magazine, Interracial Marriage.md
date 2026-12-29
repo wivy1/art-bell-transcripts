@@ -2032,7 +2032,19 @@ I think it's bull.
 All right, there you go. That's pretty intelligent, right there. See, I don't understand why you.
 
 [02:08:54] Art Bell:  
-I'm not sure that response is that of a free thinker. I'm sorry, Emmanuel. Well, you know, you're welcome to say what you want, as I said, and I'm letting you say what you want.
+I'm not sure that response is that of a free thinker. I'm sorry, Emmanuel.
+
+[02:09:01] Emmanuel McLittle:  
+Well.
+
+[02:09:02] Art Bell:  
+You know, you're welcome to say what you want, as I said, and I'm
+
+[02:09:05] Emmanuel McLittle:  
+Yeah.
+
+[02:09:05] Art Bell:  
+Letting you say what you want.
 
 [02:09:06] Emmanuel McLittle:  
 Yes.

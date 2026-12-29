@@ -2031,7 +2031,13 @@ I would like to understand what twisted reason the people who did this had for d
 There is nothing that remarkably like any, and you know, kind of looking for answers, but there is none right now.
 
 [02:37:21] Art Bell:  
-No, there is none. Normally, you would think an act of this magnitude would carry with it some sort of claim, and then you know, an attempt to affect a nation's policy. Oh yeah. But if they think that even hitting us in these strategic locations is going to do anything other than anger Americans, ultimately, they're crazy.
+No, there is none. Normally, you would think an act of this magnitude would carry with it some sort of claim, and then you know, an attempt to affect a nation's policy.
+
+[02:37:32] Caller 34 (Andy):  
+Oh yeah.
+
+[02:37:32] Art Bell:  
+But if they think that even hitting us in these strategic locations is going to do anything other than anger Americans, ultimately, they're crazy.
 
 [02:37:43] Caller 34 (Andy):  
 And you know, I've really been pretty numb today. I mean, my dad actually passed away about a year ago, and just everything from that. I've been reading about Robert Monroe and things with that, and Albert. I can remember, and I have a strong belief in the afterlife and that we do go on. So that I know that they're doing. People who unfortunately had died this morning had. I know they're doing well now, but I know their families. I pray for all the families and suffering. I'm just kind of in shock too because knowing my uncle almost was on that flight. Nothing really to say. I just needed a kind of comment on that.

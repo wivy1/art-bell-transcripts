@@ -689,12 +689,24 @@ There was us, and then they sent two foremen along.
 And how many groups of diggers were there?
 
 [00:32:48] Caller 5:  
-That's what they didn't tell us. But from radio conversations I heard later, there were at least six groups of six groupers, or six groups of six diggers.
+That's what they didn't tell us. But from radio conversations I heard later, there were at least six groups of six groupers, or
+
+[00:32:54] Art Bell:  
+No kidding.
+
+[00:32:54] Caller 5:  
+six groups of six diggers.
 
 [00:32:56] Art Bell:  
-No kidding. Yeah.
+No kidding.
 
 [00:32:57] Caller 5:  
+Yeah.
+
+[00:32:57] Art Bell:  
+And, um...
+
+[00:32:59] Caller 5:  
 And they were all...
 
 [00:33:00] Art Bell:  

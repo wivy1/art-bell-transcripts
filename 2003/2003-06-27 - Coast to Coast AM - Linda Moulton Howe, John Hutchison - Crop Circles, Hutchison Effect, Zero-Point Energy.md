@@ -1744,7 +1744,13 @@ Like a tricorder.
 You mean like in Star Trek?
 
 [01:52:48] John Hutchison:  
-Yeah, because you can walk around with this thing. I'm not kidding. You can. Boy, I'm not kidding. No, I'm not. You can walk around with this thing. Yes. With a liquid crystal display, and it will indeed seem to monitor environmental reflections and energy in that.
+Yeah, because you can walk around with this thing. I'm not kidding. You can. Boy, I'm not kidding. No, I'm not. You can walk around with this thing.
+
+[01:52:55] Art Bell:  
+Yes.
+
+[01:52:55] John Hutchison:  
+And with a liquid crystal display, and it will indeed seem to monitor environmental reflections and energy in that.
 
 [01:53:02] Art Bell:  
 And relay this information to you in what way?
@@ -2850,7 +2856,13 @@ Well, it's actually a hell of a good question. Can you believe then that given $
 I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, Art, it can be done.
 
 [02:39:28] Art Bell:  
-Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, 5 million wouldn't be anything at all. So that's quite an offer.
+Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government
+
+[02:39:38] John Hutchison:  
+That's right.
+
+[02:39:38] Art Bell:  
+projects of that that sort. I mean, 5 million wouldn't be anything at all. So that's quite an offer.
 
 [02:39:44] John Hutchison:  
 Yes, my offer there that I sent out, but done on a Manhattan-style project with proper scientists, well-renowned scientists that you and I both know, like Hal Puthoff and others we both know, it could be done. I'm sure of it. A team effort.

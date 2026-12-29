@@ -527,16 +527,34 @@ That's right. Yeah.
 Right. So I guess they may
 
 [00:56:22] Wayne Green:  
-They may eventually grandfather you into extra class anyway.
+They may eventually grandfather you into
+
+[00:56:25] Art Bell:  
+An extra.
+
+[00:56:26] Wayne Green:  
+Extra class anyway.
 
 [00:56:26] Art Bell:  
-Yeah. Well, maybe they will. Sure. But the good news for the general public, the short wave listeners, people who have contemplated maybe getting a ham license, the good news is, folks, you can go get it now without a problem. Five words a minute, you can do that in your sleep.
+Yeah. Well, maybe they will. Who knows?
+
+[00:56:29] Wayne Green:  
+Sure.
+
+[00:56:30] Art Bell:  
+But the good news for the general public, the short wave listeners, people who have contemplated maybe getting a ham license, the good news is, folks, you can go get it now without a problem. Five words a minute, you can do that in your sleep.
 
 [00:56:43] Wayne Green:  
 Now, why should somebody get a ham license?
 
 [00:56:45] Art Bell:  
-All right. Well, now there's the other question. You heard me in the open. I've got the internet. You've got the internet. I'm sure. Mm-hmm. I can talk to you and I can see somebody on the other side of the world without any fading, right? That is associated with shortwave communications or static or anything else. I can talk to somebody in Beijing or whatever over the internet. So and I can even see their face if I want to.
+All right. Well, now there's the other question. You heard me in the open. I've got the internet. You've got the internet, I'm sure.
+
+[00:56:55] Wayne Green:  
+Mm-hmm.
+
+[00:56:56] Art Bell:  
+I can talk to you and I can see somebody on the other side of the world without any fading, right? That is associated with shortwave communications or static or anything else. I can talk to somebody in Beijing or whatever over the internet. So and I can even see their face if I want to.
 
 [00:57:15] Wayne Green:  
 How about Burkina Faso or Swaziland?
@@ -1373,7 +1391,13 @@ Yeah.
 Some say it's going to be a like Y2K, a nothing. Others say, as you just said, it may be the biggest we've ever seen. You're leaning that way, huh?
 
 [01:38:25] Wayne Green:  
-Well, that's the way the sunspots seem to be going, and they're approaching record heights. Yeah. And you know, we've got what another few months before we're supposed to reach the peak.
+Well, that's the way the sunspots seem to be going, and they're approaching record heights.
+
+[01:38:33] Art Bell:  
+Yep.
+
+[01:38:33] Wayne Green:  
+And you know, we've got what another few months before we're supposed to reach the peak.
 
 [01:38:38] Art Bell:  
 They, to be fair, they really never know, folks, when the peak comes until after it has been passed. Isn't that right?
@@ -1928,7 +1952,13 @@ Right.
 Now dipoles. You can string those along the gutters, and are they good at different lengths?
 
 [01:57:59] Art Bell:  
-Or okay. All right. Listen. Obviously, this is going to take a little time, and I've got a secret or two for you, and I bet Wayne does too on this subject. So, hang tough through the break, and we'll come back to you. Oh yes, there are sneaky ways when you live in an apartment to get effective antennas that work. I'll tell you about a couple of them I've done, and I'm sure Wayne has a few suggestions as well. From the High Desert, this is Coast to Coast AM.
+Or okay. All right. Listen. Obviously, this is going to take a little time, and I've got a secret or two for you, and I bet Wayne does too on this subject. So, hang tough through the break, and we'll-
+
+[01:58:10] Caller 9 (Wayne):  
+Sure.
+
+[01:58:11] Art Bell:  
+And we'll come back to you. Oh yes, there are sneaky ways when you live in an apartment to get effective antennas that work. I'll tell you about a couple of them I've done, and I'm sure Wayne has a few suggestions as well. From the High Desert, this is Coast to Coast AM.
 
 [02:00:19] Art Bell:  
 Mama did, but she never told me the whole story. So we're going to talk about how do you put up a really cool antenna when you live in an apartment building where they don't allow you to do such things. And I have one answer. We'll see what Wayne has to say in a moment. All right. Well, let's see if I understand this correctly. You live in an apartment, sir?
@@ -2819,7 +2849,13 @@ Good night, my friend. I'm Art Bell, and this is Coast to Coast AM.
 Wayne Green is really a special person, isn't he? 77 years old and still rompin' and stompin'. That's Wayne. I'm Art Bell, and we've got a well, almost an hour of absolutely open lines, straight ahead. So anything you want to talk about is fair game. All right, here we go. Open lines. Anything you would like to chat about is fair game. I try to get open lines in some open lines every single night. Headless. There's headless people in the lower part of California, not Southern California, Baja. Got a story about it here. Headless people. There are nearly neckless people in the NFL, and I wonder if they could use headless people. I mean, with headless people, you wouldn't have to have a helmet. All there would be this massive body hitting you, boom. I suppose I'd still have knee problems, huh? East of the Rockies, you're on the air. Hello.
 
 [02:43:22] Caller 19 (Ken):  
-Hello. Hi. Good morning, Art Bell.
+Hello.
+
+[02:43:24] Art Bell:  
+Hi.
+
+[02:43:25] Caller 19 (Ken):  
+Good morning, Art Bell.
 
 [02:43:25] Art Bell:  
 Yes, indeed, that would be me.

@@ -26,10 +26,16 @@ And I'm trucking right through it. But I have an important question about one of
 Fire away.
 
 [00:21:08] Caller 1 (Chris):  
-Okay, when you were in the Philippines, did you happen to see any kind of memorials or statues to General MacArthur? And the second part of the question is, did
+Okay, when you were in the Philippines, did you happen to see any kind of memorials or statues to General MacArthur?
+
+[00:21:15] Art Bell:  
+Of course.
+
+[00:21:15] Caller 1 (Chris):  
+And the second part of the question is, did-
 
 [00:21:17] Art Bell:  
-The first part? Let me answer the first part. All right.
+The first part- Let me answer the first part. All right.
 
 [00:21:20] Caller 1 (Chris):  
 Okay.
@@ -317,16 +323,16 @@ I feel that way. Maybe it's the other signs that I see in addition to just that.
 All right.
 
 [00:36:26] Art Bell:  
-You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says "Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So don't really
+You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says "Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So
 
 [00:36:52] Caller 8 (Tiffany):  
-Tell you too much, or
+It don't really tell you too much, or-
 
 [00:36:54] Art Bell:  
-No, it does not
+No, it does not.
 
 [00:36:55] Caller 8 (Tiffany):  
-Tell you to be ready.
+It's just telling you to be ready.
 
 [00:36:57] Art Bell:  
 All right. Well, listen, Tiffany.
@@ -640,14 +646,20 @@ All right, all right, Ed and Kris, I want to ask you both. You're not the only o
 [01:09:07] Kris Sherwood:  
 Yes,
 
+[01:09:07] Ed Sherwood:  
+We're trying to encourage-
+
 [01:09:07] Art Bell:  
-We're trying to encourage.
+Why-
 
 [01:09:08] Kris Sherwood:  
-Yes, we are
+Yes, we are, and-
 
 [01:09:09] Ed Sherwood:  
 More people to do the same.
+
+[01:09:10] Kris Sherwood:  
+We are, definitely.
 
 [01:09:10] Art Bell:  
 I know, I understand that, and it works. My question, Ed and Kris, is why, if these are very advanced beings, either from our future or from some other world, some other star system, why toy around with appearing to people like Ed and Kris Sherwood and others, well-meaning people? What's the point of doing this as opposed to real contact? Contact with our government leaders, contact with our civilization, official contact. What are they doing?

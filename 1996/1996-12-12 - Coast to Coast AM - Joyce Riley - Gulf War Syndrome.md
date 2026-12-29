@@ -2283,7 +2283,13 @@ You know what their biggest enemy is, sir.
 Yes.
 
 [03:07:17] Art Bell:  
-The internet. That would be their biggest enemy.
+The internet.
+
+[03:07:19] Caller 39 (Paul):  
+Ah, okay.
+
+[03:07:19] Art Bell:  
+It's gotta be their biggest enemy.
 
 [03:07:20] Caller 39 (Paul):  
 Right. Yeah, I'm not yet on it, but I appreciate everything that that I hear that that is on it.

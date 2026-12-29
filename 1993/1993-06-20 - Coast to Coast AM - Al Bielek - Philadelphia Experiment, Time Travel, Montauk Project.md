@@ -876,7 +876,7 @@ Inner Light,
 Inner Light.
 
 [01:34:49] Caller 3:  
-Okay, and another question that is Doctor von Neumann still alive?
+Okay, and another question that re- is Doctor von Neumann still alive?
 
 [01:34:56] Al Bielek:  
 Yes, he is. He did not die in 1957, as the public record states.

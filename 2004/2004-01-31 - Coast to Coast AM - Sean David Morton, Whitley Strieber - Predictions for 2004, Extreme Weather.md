@@ -1159,7 +1159,10 @@ They appear in some cases to be jumping from other species to humans. You don't 
 I'll reserve an opinion on that. I'm saying that you're seeing on the one hand they're eating dogs and cats and you know a lot of animals that they should not be eating in Asia.
 
 [01:57:53] Art Bell:  
-But that's been occurring, you know, for hundreds of years.
+But that's been occurring, you know, for hundreds of thousands of years, yes.
+
+[01:57:55] Sean David Morton:  
+For hundreds of years.
 
 [01:57:56] Sean David Morton:  
 I'm saying that these and this is the kind of stuff that if you look at what's been happening politically in England also with people like David Kelly over there who committed supposedly committed suicide and a group of scientists that have disappeared. Every single one of these five scientists who either disappeared or committed suicide or been killed mysteriously were all working on DNA gene sequencing as a weapon. And I ran a in my newsletter November. I ran a an article that was by this man who claimed to be an insider in a lot of these secret government conspiracies from and the interview was from 1997 where he said specifically, "We're going to have a series of wars with Islam first to control the Islamic power blocks, and then these people are planning on releasing a series of diseases into the Asian populations to control the Asian population, Asian economy, and these will be DNA gene-specific viruses that will only kill very specific groups of people, literally races of people, if you will, that are all holdovers from the old experiments, the Project 721 experiments, where Truman was kind trying to come up with a bomb that would only kill Japanese, for example, rather if the atom bomb failed.

@@ -2053,7 +2053,13 @@ Oh, about five years, I guess.
 Five years? You on patrol duty?
 
 [01:45:11] Caller 7 (Doug):  
-I am. Yeah. Yeah. I was actually a border patrol agent before that, too.
+I am. Yeah.
+
+[01:45:12] Art Bell:  
+Yeah, okay.
+
+[01:45:12] Caller 7 (Doug):  
+I was actually a border patrol agent before that, too.
 
 [01:45:14] Art Bell:  
 Okay.

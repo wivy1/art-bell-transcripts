@@ -2041,10 +2041,16 @@ See, but, Art, realistically, animals and humans suffer in the same way. And I, 
 But Bruce, it is so damn hypocritical to, on the one hand, be touchy-feely with animals, which is fine, and on the other, be pro-abortion. That one just doesn't add up, brother.
 
 [02:03:50] Bruce Friedrich:  
-Well, you know, I might agree with you, Art, and I do agree with you. But I think that realistically, it's worth asking ourselves where we can have a positive influence for mercy and compassion. So, as a pro-life, as somebody who's a pro-life activist, you can go out and scream at other people. But as somebody who simply adopts a vegetarian diet, every time you sit down to eat, you're making an option for mercy and compassion. And I would encourage people when you sit down to eat, if you want to have a burger, think about the slaughterhouse. Paint a picture for yourself. Think about a treasured companion animal hanging upside down, dismembered and skinned alive, and ask yourself if that's something that jives with your concept of yourself as a moral person or an ethical person. Because we all know it's immoral to do that to a dog or a cat. None of us would advocate doing that to a dog or a cat. It's equally immoral to do that to a cow, a chicken, or any animal.
+Well, you know, I might agree with you, Art, and I do agree with you. But I think that realistically, it's worth asking ourselves where we can have a positive influence for mercy and compassion. So, as a pro-life, as somebody who's a pro-life activist, you can go out and scream at other people. But as somebody who simply adopts a vegetarian diet, every time you sit down to eat, you're making an option for mercy and compassion. And I would encourage people when you sit down to eat, if you want to have a burger, think about the slaughterhouse. Paint a picture for yourself. Think about a treasured companion animal hanging upside down, dismembered and skinned alive, and ask yourself if that's something that jives with your concept of yourself as a moral person or an ethical person. Because we all know it's immoral to do that to a dog or a cat. None of us would advocate doing that to a dog or a cat. It's equally immoral
 
-[02:04:41] Art Bell:  
-I don't agree with doing that. How about that? I don't agree with it. I think that.
+[02:04:39] Art Bell:  
+I don't-
+
+[02:04:39] Bruce Friedrich:  
+To do that to a cow, a pig, a chicken, or any animal.
+
+[02:04:40] Art Bell:  
+That's right. I don't, I don't agree with doing that. How about that? I don't agree with it. I think that.
 
 [02:04:45] Bruce Friedrich:  
 Well, then don't support it with your money.

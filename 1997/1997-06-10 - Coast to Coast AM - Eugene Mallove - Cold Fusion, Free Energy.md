@@ -1736,10 +1736,10 @@ And I was wondering possibly when he might be back on, because we were listening
 Well, we just had him on, so I can't answer that question. Of course, David will be back, but I can't give you a date now.
 
 [02:42:28] Caller 14 (Julie):  
-You can't give me a date now,
+You can't give me a date now, huh?
 
 [02:42:29] Art Bell:  
-Huh? No, of course not. I just had him on, so.
+No, of course not. I just had him on, so.
 
 [02:42:32] Caller 14 (Julie):  
 I know, but it was just-I don't know-some of the stuff that some of the reversals and stuff that he had on from NASA was quite interesting.
@@ -2360,7 +2360,13 @@ And this acid rain and flooding across the Midwest, you know. But then our gover
 I know.
 
 [03:03:39] Caller 26 (Dave):  
-I also had one other thing on remote viewing. I was reading *Cosmic Voyage*, and I was wondering can they travel back to ancient Egypt and find out how these pyramids were built? Yes, they can.
+I also had one other thing on remote viewing. I was reading *Cosmic Voyage*, and I was wondering can they travel back to ancient Egypt and find out how these pyramids were built, or-
+
+[03:03:50] Art Bell:  
+Yes.
+
+[03:03:51] Caller 26 (Dave):  
+They can?
 
 [03:03:52] Art Bell:  
 Yes.

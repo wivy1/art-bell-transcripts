@@ -61,16 +61,22 @@ And I was in Juneau and saw the glacier pulling back.
 Yeah, I imagine you did. We went down. We took that 26 Glacier tour this summer too, that's quite the trip. But they pointed out how far these glaciers have receded in just, you know, 20 years, 30 years.
 
 [00:31:57] Art Bell:  
-Well, here's something to bear in mind, and that is the following: glaciers do go through cycles of a growth and retreat. However, the amount of retreat in the last decade or two is unprecedented. They have never ever seen anything like it. Everything is melting. You think about it. Again, as I said yesterday, I think during the program, you visualize our globe as seen from space, and you've got ice on the top, and you've got ice on the bottom, right? And all of that ice is in the process of melting at the top and the bottom. Now, the effect that is going to have on our ocean currents and ultimately our weather is the precise theme of a dramatized, researched bit of fiction called *The Coming Global Superstorm*. I really, really, really suggest that you grab a copy as soon as you can. A Whit and I, Whitley and I, disagree a little bit about the consequences of this. He is hopeful that there can be remediation, that something can be changed to prevent what is going to occur. I am not, but that's me. You know me. I'm a pessimist, and I think the process is not only inevitable, but it's underway right now. So, if you want to read about it, you can get the book at my website, which will take you right over to `amazon.com`, and you get this wonderful discounted price. Or you can get it in a bookstore, or you can get it for a few more hours, autographed copy of it by calling 1-800-864-7991. I know, shameless book promotion, right? 1-800-864-7991. It's going to be a bestseller, and that's a good thing because there needs to be an immediate, national, really international sit down about what's going on, about what we're doing to ourselves. We better do that, and even if we do, I'm not saying that's going to prevent it. And frankly, if you want to know the truth, I don't think it will. West of the Rockies, you're on the air.
+Well, here's something to bear in mind, and that is the following: glaciers do go through cycles of a growth and retreat. However, the amount of retreat in the last decade or two is unprecedented. They have never ever seen anything like it. Everything is melting. You think about it. Again, as I said yesterday, I think during the program, you visualize our globe as seen from space, and you've got ice on the top, and you've got ice on the bottom, right? And all of that ice is in the process of melting at the top and the bottom. Now, the effect that is going to have on our ocean currents and ultimately our weather is the precise theme of a dramatized, researched bit of fiction called *The Coming Global Superstorm*. I really, really, really suggest that you grab a copy as soon as you can. A Whit and I, Whitley and I, disagree a little bit about the consequences of this. He is hopeful that there can be remediation, that something can be changed to prevent what is going to occur. I am not, but that's me. You know me. I'm a pessimist, and I think the process is not only inevitable, but it's underway right now. So, if you want to read about it, you can get the book at my website, which will take you right over to `amazon.com`, and you get this wonderful discounted price. Or you can get it in a bookstore, or you can get it for a few more hours, autographed copy of it by calling 1-800-864-7991. I know, shameless book promotion, right? 1-800-864-7991. It's going to be a bestseller, and that's a good thing because there needs to be an immediate, national, really international sit down about what's going on, about what we're doing to ourselves. We better do that, and even if we do, I'm not saying that's going to prevent it. And frankly, if you want to know the truth, I don't think it will. West of the Rockies, you're on the air. Hello.
 
-[00:34:41] Caller 2 (Mike):  
-Hello. Hey.
+[00:34:43] Caller 2 (Mike):  
+Hey, how you doing?
 
-[00:34:43] Art Bell:  
-Turn your radio down, please.
+[00:34:44] Art Bell:  
+Turn, turn your radio down, please.
 
 [00:34:44] Caller 2 (Mike):  
-I just grabbed it. I was surprised. It's Mike from Fairbanks.
+I just grabbed it. I was surprised.
+
+[00:34:47] Art Bell:  
+Thank you.
+
+[00:34:48] Caller 2 (Mike):  
+It's Mike from Fairbanks.
 
 [00:34:48] Art Bell:  
 Yes. Oh, Fairbanks. All right.
@@ -2001,10 +2007,10 @@ All right. Yeah, as a matter of fact, we'll do that. Now, in the first three hou
 Believe me, you listen to this song, it'll start going around and around in your mind. Just something about it. Good morning. Now here's somebody with an interesting fact. Dear Mr. Bell, our banks have convinced us they are Y2K ready, but what about our checkbooks? Ooh. What should we all do about the 19, the 19, on all of our checks? What do we do? Cross it out? What do you recommend? I don't have the slightest idea. He's right. I looked at my checkbook. It says one nine, and you fill in the blanks, right? Wow, our checkbooks are not Y2K ready. Do you suppose the banks are going to send us a new check? They don't barely have time to do it. I assume the checks will still be good, right? Well, certainly hope so. Anyway, there you have it. Checkbooks not Y2K compliant. I never thought about that.
 
 [02:15:18] Art Bell:  
-Well, here's another example of my probably getting in trouble. But here's a story from Associated Press entitled "NASA Hopes to Spot Lander Parachute." Now, let's think about this a little bit. Dateline San Francisco. NASA researchers are hoping the powerful camera aboard the Mars Global Surveyor will capture images showing them whether the Mars Polar Lander made it to the Red Planet. Mission controllers are going to aim the camera toward the lander's intended touchdown area on Thursday. Mission controllers say they do not expect to see the lander itself, but there is, they say, a good chance they might be able to see the parachute if it's spread out on the surface. Well, let's consider that. Fine. They'll use the global surveyor to look for the parachute. But now let's think about this a little bit, shall we? This is the same surveyor that was unable to spot gigantic things on Mars, like Cydonia, in any detail, right? Isn't that the same one? The lander is pretty small, and the parachute is pretty small, right? But yet, they think they can see it, and they can't see things a mile big, like the face, the ruins, the runway, the domes, all of those things that we wanted in good detail, and yet they're going to see a parachute. Come on, NASA, own up. Something is rotten in Houston, or wherever, Pasadena. I don't know. I just, I sort of don't buy that. We got cat box photos of Cydonia, you may recall. I mean, really horrible, horrible pictures. And they're going to find a parachute on the ground on Mars. I sure would like to interview Mr. Malin. I really would. East of the Rockies, you're on the air.
+Well, here's another example of my probably getting in trouble. But here's a story from Associated Press entitled "NASA Hopes to Spot Lander Parachute." Now, let's think about this a little bit. Dateline San Francisco. NASA researchers are hoping the powerful camera aboard the Mars Global Surveyor will capture images showing them whether the Mars Polar Lander made it to the Red Planet. Mission controllers are going to aim the camera toward the lander's intended touchdown area on Thursday. Mission controllers say they do not expect to see the lander itself, but there is, they say, a good chance they might be able to see the parachute if it's spread out on the surface. Well, let's consider that. Fine. They'll use the global surveyor to look for the parachute. But now let's think about this a little bit, shall we? This is the same surveyor that was unable to spot gigantic things on Mars, like Cydonia, in any detail, right? Isn't that the same one? The lander is pretty small, and the parachute is pretty small, right? But yet, they think they can see it, and they can't see things a mile big, like the face, the ruins, the runway, the domes, all of those things that we wanted in good detail, and yet they're going to see a parachute. Come on, NASA, own up. Something is rotten in Houston, or wherever, Pasadena. I don't know. I just, I sort of don't buy that. We got cat box photos of Cydonia, you may recall. I mean, really horrible, horrible pictures. And they're going to find a parachute on the ground on Mars. I sure would like to interview Mr. Malin. I really would. East of the Rockies, you're on the air. Hi.
 
 [02:17:40] Caller 22 (Marcia):  
-Hi. Hi, Art. This is Marcia in Fort Smith, Arkansas, listening on KWHN 1320.
+Hi, Art. This is Marcia in Fort Smith, Arkansas, listening on KWHN 1320.
 
 [02:17:44] Art Bell:  
 That's the way to do it.
@@ -2190,7 +2196,13 @@ Yep. I can't remember.
 Actually, Gordon-Michael Scallion, who will be here on New Year's Eve, said to watch Vesuvius. It will be one of the indicators. All right, last book plug, folks. I guess I can't resist. *The Coming Global Superstorm* is the brand new book by myself and Whitley Strieber. It is a drama. It's fiction, but it is researched fiction that I'm afraid we're living out at the moment. Are we having precursor events to what is described in the book? I am afraid, perhaps so. Will it happen soon? Perhaps so. Are the ocean currents changing? Yes. Is our weather changing? Yes. Is it going to culminate in what is described in this book, maybe, very possibly, there are several ways you can get the book. One is in any bookstore just about in America right now. Another is at `Amazon.com`, where they give you a big discount. Just absolutely amazing. Again, it brings up the topic of I don't know how these bookstores are going to survive. I really don't. Talking to Keith a little earlier, and he said there's a big debate going on about that right now. They're not taxing the internet, and they're not going to, and I'm certainly in favor of that. But how does the retail outlet survive when you can go and get a 30% off, that's serious discount, right, at Amazon? How in the world would one expect a retail outlet with a store and employees and benefits and all of that to survive? The answer might be ultimately they will not. Any more than outdoor theaters have survived. Oh yes, there are a few, but not many. You would have to drive perhaps hundreds of miles to get to one, and I wonder if one day you're going to have to drive hundreds of miles to get to a bookstore. Don't know. Anyway, there is one other way you can get it, and that way will expire at the end of the day today. Period. We're already over what we said we were going to do, so I'm telling you right now. At the end of the day today, the offer for a signed book is gone, done. So last time I'll give it this plug. The number is 1-800-864-7991. Now I am getting gazillions of complaints that people cannot get through. If you want to try here in the middle of the night to get through, go ahead and try. You might. Otherwise, they will have a larger staff during the day, and then at the end of the day today, it's going to be over. No more signed copies, unless you're in Manhattan and happen to attend our book signing there, the one that I'm going to do. So again, the number is 1-800-864-7991, and there you can get an autographed copy of my book. Otherwise, `Amazon.com` or your favorite bookstore. On the international line, you're on the air. Hi.
 
 [02:27:29] Caller 25 (Byron):  
-Hey, howdy. Howdy. Art Bell.
+Hey, howdy.
+
+[02:27:30] Art Bell:  
+Howdy.
+
+[02:27:31] Caller 25 (Byron):  
+Art Bell?
 
 [02:27:31] Art Bell:  
 Yes, indeed.
@@ -2592,7 +2604,13 @@ Oh, I'm sorry.
 It's all right.
 
 [02:43:13] Caller 31:  
-What I was talking about. I'm a Christian, and you had a guy on earlier talking about UFOs. Yep. And I'll tell you something. I believe if you look in Ezekiel, where
+Um, what I was calling about, I'm a Christian, and you had a guy on earlier talking about UFOs.
+
+[02:43:19] Art Bell:  
+Yep.
+
+[02:43:20] Caller 31:  
+And I'll tell you something. I believe if you look in Ezekiel, where
 
 [02:43:24] Art Bell:  
 A wheel within a wheel,

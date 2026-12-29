@@ -2083,10 +2083,10 @@ Is he really?
 Yeah. As soon as he said that, I got a flash, and I'm worried that something else is going to happen in New York.
 
 [01:45:56] Art Bell:  
-Well, I have not
+Well, they-
 
 [01:45:56] Caller 18 (Mary):  
-Had enough trouble.
+Like they've not had enough trouble.
 
 [01:45:57] Art Bell:  
 Yeah, New Yorkers are worried about that too. Thank you very much. Yeah, a lot of people, a lot of people concerned about that. Not the least of which would be New Yorkers. Everybody's concerned about it, and we really need to be extremely cautious. By the way, even though we're hearing that you know we're mopping up and wrapping up with the Taliban in Afghanistan, the you know this is far from over. Far from over, and so we really need to remain on alert and expect about anything, and we'll probably get it. West of the Rockies, you're on the air. Hello.

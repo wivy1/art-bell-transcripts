@@ -785,7 +785,13 @@ At the end of his administration.
 Before he was quite friendly to them. Beware, he said.
 
 [00:47:49] Bruce Rux:  
-That's right. And also, once again, what happened when Reagan came into office? This guy- I mean, you have to know Eisenhower was military friendly from the start. Of course. By the end of his tenure, he changed his tune substantially and warned everybody. Very shortly after that, we have Dealey Plaza, that whole mess. When Reagan comes in, again, we've got a very covert action-friendly president. He overturned so many different things against domestic CIA influence and signed all kinds of executive orders increasing their power. So you know, he was a real cowboy. This was a and former against communists during the McCarthy thing. He was Agent T-10. He just loved that kind of secret stuff and having all these clearances and playing cowboy. And bad guys,
+That's right. And also, once again, what happened when Reagan came into office? This guy- I mean, you have to know Eisenhower was military friendly from the start.
+
+[00:47:57] Art Bell:  
+Of course.
+
+[00:47:57] Bruce Rux:  
+Although by the end of his tenure, he changed his tune substantially and warned everybody. Very shortly after that, we have Dealey Plaza, that whole mess. When Reagan comes in, again, we've got a very covert action-friendly president. He overturned so many different things against domestic CIA influence and signed all kinds of executive orders increasing their power. So you know, he was a real cowboy. This was a and former against communists during the McCarthy thing. He was Agent T-10. He just loved that kind of secret stuff and having all these clearances and playing cowboy. And bad guys,
 
 [00:48:31] Art Bell:  
 George Bush,
@@ -922,7 +928,13 @@ Yes, sir.
 I think that Jacobs and Budd Hopkins are probably very largely targeted for exactly that kind of work, and to some extent, it's probably succeeding.
 
 [00:54:57] Art Bell:  
-They're some of my favorite guests. Yes. Well, yeah. I'm not speaking against them. Understand this? No, I do. I'm asking you to just level with me. I mean, could I be part of this?
+They're some of my favorite guests.
+
+[00:55:00] Bruce Rux:  
+Yes. Well, yeah, I'm not speaking against them, understand this?
+
+[00:55:03] Art Bell:  
+No, I do. I'm asking you to just level with me. I mean, could I be part of this?
 
 [00:55:09] Bruce Rux:  
 Well, I think how that works. What happens is that you get some genuine researchers with the best intent, and those are the easiest ones to lead astray. Frequently, what will happen is that if someone wages a sort of campaign against you, or sends enough people your way to say the same stories, or close enough to the same stories, you'll start believing them, whether they're true or not, and then they're sort of conditioning you and getting you ready for any other BS they want to throw your way. So potentially, yes. As to whether you are, I have no earthly idea.
@@ -1456,10 +1468,28 @@ Yep.
 Okay. And there are several other books too. I can't think them off top of my head. Victor Marchetti's books, Inside the CIA. Actually, Victor Marchetti's talked about in quite a few articles. Check my bibliography. I've got several things on it.
 
 [01:23:25] Art Bell:  
-Hey, caller. Yes. You would never kill anybody, right? Absolutely not. I mean, that's not something you do. No way. But let me ask you a question. If you thought somebody was about to kill you would probably defend yourself with lethal force if you had to.
+Hey, caller.
+
+[01:23:26] Caller 5:  
+Yes.
+
+[01:23:27] Art Bell:  
+You would never kill anybody, right?
+
+[01:23:28] Caller 5:  
+Absolutely not.
+
+[01:23:29] Art Bell:  
+I mean, that's not something you do.
+
+[01:23:31] Caller 5:  
+No way.
+
+[01:23:31] Art Bell:  
+But let me ask you a question. If you thought somebody was about to kill you, you would probably defend yourself with lethal force if you had to.
 
 [01:23:42] Caller 5:  
-Then they've done that.
+Been there, done that.
 
 [01:23:44] Art Bell:  
 I'm afraid I rest my case. In other words, if you could be convinced that you were in a fight or flight situation, and mentally you that's where you were, and you thought somebody was about to off you would off them first.
@@ -1876,7 +1906,13 @@ We were there was a show on the internet called The Spot that was very popular, 
 I am. Yes.
 
 [01:37:22] Caller 10 (Scott Nourse):  
-Yes. Anyway, he was the writer of Alien Nation, and we got him on board to write Eon-4, which, interestingly enough, we've come to find out in the long run the story of Eon-4 was very similar to the story of Contact. But anyway, I mean, my reason for calling was during the creative process of trying to get this show launched. It became very clear to us early on that we were going to have to make the aliens look like the Grays if we were going to get anyone to believe it. Aha! And it was very successful in getting people to believe it. In fact, I would say the show was on for all of about three days when we started getting a ton of traffic coming in, and we finally figured out where the traffic was coming from. It was coming from your show. Most of the people-
+Yes. Anyway, he was the writer of Alien Nation, and we got him on board to write Eon-4, which, interestingly enough, we've come to find out in the long run the story of Eon-4 was very similar to the story of Contact. But anyway, I mean, my reason for calling was during the creative process of trying to get this show launched. It became very clear to us early on that we were going to have to make the aliens look like the Grays if we were going to get anyone to believe it.
+
+[01:37:53] Art Bell:  
+Aha!
+
+[01:37:54] Caller 10 (Scott Nourse):  
+And it was very successful in getting people to believe it. In fact, I would say the show was on for all of about three days when we started getting a ton of traffic coming in, and we finally figured out where the traffic was coming from. It was coming from your show. Most of the people-
 
 [01:38:16] Art Bell:  
 Oh, I see a big circle here, don't you?
@@ -2248,7 +2284,13 @@ Yeah. Hi, Art.
 Hello.
 
 [01:55:47] Caller 14 (Goy):  
-This is the Oregon South Coast. This is Goy. Yes. Like in Goyboy.
+This is the Oregon South Coast. This is Goy.
+
+[01:55:50] Art Bell:  
+Yes.
+
+[01:55:51] Caller 14 (Goy):  
+Like in Goyboy.
 
 [01:55:52] Art Bell:  
 Okay.
@@ -2505,7 +2547,13 @@ Oh, I see. All right. Well, all right. Listen, I've got Mars, Mars, Mars. All ri
 Sure.
 
 [02:07:50] Art Bell:  
-I heard the program with Major Dames. You know who he is, right? Uh huh. A few weeks ago, concerning the remote viewing of Mars, in that broadcast, he specifically said Mars was occupied. However, the occupants were robots and not organic. Your guest tonight, Bruce, stated he believes that Mars is still occupied by organic beings living underground. This is a slight variance from Major Dames, and I'd like to know why he thinks there are still organic beings there. Now I'm not done. Also, Major Dames mysteriously stated that the that something is waking up when asked by you what's going on with Mars. Can Bruce speculate as to what the major might have been talking about?
+I heard the program with Major Dames. You know who he is, right?
+
+[02:07:55] Bruce Rux:  
+Uh huh.
+
+[02:07:56] Art Bell:  
+A few weeks ago, concerning the remote viewing of Mars, in that broadcast, he specifically said Mars was occupied. However, the occupants were robots and not organic. Your guest tonight, Bruce, stated he believes that Mars is still occupied by organic beings living underground. This is a slight variance from Major Dames, and I'd like to know why he thinks there are still organic beings there. Now I'm not done. Also, Major Dames mysteriously stated that the that something is waking up when asked by you what's going on with Mars. Can Bruce speculate as to what the major might have been talking about?
 
 [02:08:33] Bruce Rux:  
 I'm not sure about that. Run that one by me again in just a moment. But first off, I was not inaccurate in saying that Major Dames said that there were organic people behind the robots. He specifically stated, and it was on your show, but he said it. As a matter of fact, I can look it up in my book. It's in my introduction.

@@ -1068,10 +1068,10 @@ Hi.
 This is Mike from Cleveland, Ohio.
 
 [01:15:05] Art Bell:  
-Hello, Mike. How
+Hello, Mike.
 
 [01:15:06] Caller 14 (Mike):  
-Can you from 1100?
+Talking to you from 1100?
 
 [01:15:08] Art Bell:  
 Yes.

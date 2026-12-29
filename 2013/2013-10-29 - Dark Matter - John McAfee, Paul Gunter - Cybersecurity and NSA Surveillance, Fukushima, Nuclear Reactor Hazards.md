@@ -659,10 +659,10 @@ These are again, we're talking about not just a single unit. We're talking about
 Really? I had not heard that.
 
 [01:23:48] Paul Gunter:  
-Yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basement, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't.
+Yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basement, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't know.
 
 [01:24:39] Art Bell:  
-You mean, Paul? I'm sorry to interrupt. You mean that even with robotic help, they don't know where the cores are?
+So you mean, Paul? I'm sorry to interrupt. You mean that even with robotic help, they don't know where the cores are?
 
 [01:24:47] Paul Gunter:  
 Correct. So we've got three. We've got three molten cores that we don't have a status report on. We've also got in all six of these reactors. You know, five and six, by the way, are they didn't they were on higher ground. They also managed to keep one of the emergency diesel generators above the tsunami, and so we didn't have accidents at five and six. But we still got lots of nuclear waste there. The concern is is that if we have another severe earthquake. We just had a 7.3 earthquake there

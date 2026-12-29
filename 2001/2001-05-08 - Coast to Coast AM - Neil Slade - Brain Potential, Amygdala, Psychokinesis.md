@@ -926,7 +926,13 @@ Yeah,
 That's what people... some people are going to do now.
 
 [01:17:20] Neil Slade:  
-Sure, and I, you know, I've even gotten a couple emails already to that effect. Yep. And what you have to say to those kind of people is, well, number one, I implicitly trust the filmmakers. And we're talking about Lawrence and Lorne Blair, who are essentially documentary filmmakers, highly respected, have had their work on PBS. They are not out to fool or trick anyone, or to... there's no motive for them to presenting a fraudulent bit of information. That's number one.
+Sure, and I, you know, I've even gotten a couple emails already to that effect.
+
+[01:17:25] Art Bell:  
+Yep.
+
+[01:17:26] Neil Slade:  
+And what you have to say to those kind of people is, well, number one, I implicitly trust the filmmakers. And we're talking about Lawrence and Lorne Blair, who are essentially documentary filmmakers, highly respected, have had their work on PBS. They are not out to fool or trick anyone, or to... there's no motive for them to presenting a fraudulent bit of information. That's number one.
 
 [01:17:55] Art Bell:  
 Yeah, I wouldn't suggest that.
@@ -1013,7 +1019,19 @@ And so I bet he could use the million.
 Possibly, I you know he mentioned to Lawrence, and I get this via the producer that he was starting to have bad dreams about all the publicity, and he really has no desire for fame or fortune. He is it's his ability is a purely frontal lobes cooperative, compassionate service, and this ties very much in with what Patch Adams was talking about last night. The true healer has does not have the thoughts of riches or fame or material desires. Right, and I, you know, I would, in my opinion, one of the reasons that this particular doctor is able to draw upon these powers is because they are very much integrated with the whole system of compassionate cooperative behaviors.
 
 [01:22:04] Art Bell:  
-Obviously, though he didn't exactly say it, the power that he has could be used to heal, or it could also be used if you wanted it to, at his level, to kill. Absolutely. Very quickly, kill without ever touching somebody. Right. Yep. All right, hold it right there, Neil. We're at the top of the hour. Neil Slade is my guest, and we're talking about our brains. We all have one to some degree or another.
+Obviously, though he didn't exactly say it, the power that he has could be used to heal, or it could also be used if you wanted it to, at his level, to kill.
+
+[01:22:16] Neil Slade:  
+Absolutely.
+
+[01:22:17] Art Bell:  
+Very quickly, kill without ever touching somebody, right?
+
+[01:22:20] Neil Slade:  
+Yep.
+
+[01:22:21] Art Bell:  
+Yep. All right, hold it right there, Neil. We're at the top of the hour. Neil Slade is my guest, and we're talking about our brains. We all have one to some degree or another.
 
 [01:23:14] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1181,7 +1199,13 @@ Well, you're an electronics person. You understand the principles of transformer
 Ah, yes, I do.
 
 [01:39:44] Neil Slade:  
-Now, if you take a wire and you wrap it around and around and around, you can step up the voltage. Correct. From a very low amount of voltage to a very high
+Now, if you take a wire and you wrap it around and around and around, you can step up the voltage.
+
+[01:39:49] Art Bell:  
+Correct.
+
+[01:39:50] Neil Slade:  
+From a very low amount of voltage to a very high
 
 [01:39:53] Art Bell:  
 Correct
@@ -1535,7 +1559,13 @@ And if you're just ordering your first brain book from me, and this all comes fr
 This will actually teach them, right?
 
 [02:09:31] Neil Slade:  
-Absolutely, and we it's all the books are written so that even if you're a junior high school dropout, you'll get it, you'll understand how it works, and they're all fun. Everything is just we keep it all fun, so that's the first book to get. There's one called Brain Magic. There's a brand new one that we came out with this year called Cosmic Conversations, and we go back to the scientific data, and that actually comes with a CD of brain music. Really? There's 10 brain music CDs that are now available, and you can buy individual books, which we keep very reasonably priced. They're $14.94, and they all come with a 40-minute CD now.
+Absolutely, and we it's all the books are written so that even if you're a junior high school dropout, you'll get it, you'll understand how it works, and they're all fun. Everything is just we keep it all fun, so that's the first book to get. There's one called Brain Magic. There's a brand new one that we came out with this year called Cosmic Conversations, and we go back to the scientific data, and that actually comes with a CD of brain music.
+
+[02:10:02] Art Bell:  
+Really?
+
+[02:10:03] Neil Slade:  
+There's 10 brain music CDs that are now available, and you can buy individual books, which we keep very reasonably priced. They're $14.94, and they all come with a 40-minute CD now.
 
 [02:10:17] Art Bell:  
 Did you say $14.94?
@@ -1631,7 +1661,13 @@ Unfortunately, most of the time, just a trickle of energy is getting through to 
 And the brain is operating on its more basic levels, even instinctual levels. Yeah. Where things like jealousy and anger and flight or fight or flight, all of that resides.
 
 [02:13:09] Neil Slade:  
-You've got it exactly. Yes. Of course, our standard neuroscience joke: the more primitive part of the brain, the core brain, the reptile brain, computes the four Fs: feeding, fighting, fleeing, and reproduction. So most of the time, that's the part of our brain that we're operating out of, and a trickle gets through to the advanced frontal lobes, and we can kind of plan what movie we're going to go to or we're going to have for lunch. But you know, beyond that, it's kind of we're not using that infinite. We're not using the infinity circuits of the frontal lobe.
+You've got it exactly.
+
+[02:13:10] Art Bell:  
+Yes.
+
+[02:13:11] Neil Slade:  
+Of course, our standard neuroscience joke: the more primitive part of the brain, the core brain, the reptile brain, computes the four Fs: feeding, fighting, fleeing, and reproduction. So most of the time, that's the part of our brain that we're operating out of, and a trickle gets through to the advanced frontal lobes, and we can kind of plan what movie we're going to go to or we're going to have for lunch. But you know, beyond that, it's kind of we're not using that infinite. We're not using the infinity circuits of the frontal lobe.
 
 [02:13:43] Art Bell:  
 All right, but here on the radio tonight, you can actually describe to people how to really activate this creative, important part of your brain and use it more of the time. Right.
@@ -1799,7 +1835,19 @@ Looks like you guys are doing good.
 Where are you?
 
 [02:27:04] Caller 5:  
-I'm in St. Paul, Minnesota. Okay. Dick. Yes. I enjoy your program. I'm a new, fairly new listener within the last couple months.
+I'm in St. Paul, Minnesota.
+
+[02:27:05] Art Bell:  
+Oh, okay.
+
+[02:27:06] Caller 5:  
+Name's Dick.
+
+[02:27:06] Art Bell:  
+Yes.
+
+[02:27:07] Caller 5:  
+I enjoy your program. I'm a new, fairly new listener within the last couple months.
 
 [02:27:12] Art Bell:  
 Okay.
@@ -1937,13 +1985,25 @@ You don't want to miss it.
 Yeah, you really don't want to miss this one.
 
 [02:36:48] Caller 7 (Charlie):  
-Yeah, it sounds interesting. But you brought up a point about yeah creating a feedback with the nervous system and creating more and more energy. That's right. Like a lot,
+Yeah, it sounds interesting. But you brought up a point about yeah creating a feedback with the nervous system and creating more and more energy.
+
+[02:36:55] Art Bell:  
+That's right.
+
+[02:36:56] Caller 7 (Charlie):  
+Like with a lot-
 
 [02:36:57] Art Bell:  
 Like a transformer.
 
 [02:36:58] Caller 7 (Charlie):  
-Yeah, yeah. With a lot of psychic activity, sometimes it happens involuntarily. That, in other words, people that you know have OBEs and things, and they you know didn't have any kind of conscious discipline to do it. I mean, could spontaneous human combustion be this particular energy feeding back into the body and the person not really being able to control it or aware that it's happening to them?
+Yeah.
+
+[02:36:59] Art Bell:  
+Yeah.
+
+[02:36:59] Caller 7 (Charlie):  
+With a lot of psychic activity, sometimes it happens involuntarily. That, in other words, people that you know have OBEs and things, and they you know didn't have any kind of conscious discipline to do it. I mean, could spontaneous human combustion be this particular energy feeding back into the body and the person not really being able to control it or aware that it's happening to them?
 
 [02:37:23] Neil Slade:  
 I've never thought of that, but that's actually that could be an explanation of this latent current. Maybe there's a short circuit somehow, or maybe you know. And I have read you know pretty good documented instances of this spontaneous combustion. It's not at all common, but it has happened on it on occasion.
@@ -2018,10 +2078,10 @@ Yeah.
 The solar plexus is the energy center. Do you agree?
 
 [02:41:35] Neil Slade:  
-It seems that way from
+It seems that way from what we've seen on the video.
 
 [02:41:36] Caller 8 (Yogi Don):  
-What we've seen on the video about the internal combustion. That's a short circuit, correct? I was going to bring that up, but the previous caller brought that up.
+And the previous caller about the internal combustion, That's a short circuit, correct? I was going to bring that up, but the previous caller brought that up.
 
 [02:41:45] Art Bell:  
 Well, really, is a good point. I mean, if the kind of electrical voltage and current can be generated that we're talking about or is demonstrated in this video, then human combustion may be, huh?
@@ -2450,7 +2510,13 @@ Yeah. Yes. Yeah.
 All right.
 
 [03:05:59] Caller 14:  
-I was pretty dedicated there for the. I'm sure, well, a couple years now, I guess. Anyways, I was trucking, and after a long evening of trucking, I had parked at my last stop, and had been bent over to pick up something that had fallen out of my driving bag, and I was kind of rummaging around down there, and when I leaned up, I felt really lightheaded, like it stood up too fast, and gosh, I got this just intense amygdala click, and something pushed me back into the truck seat. I kind of sat there at attention, and I was seeing this image, and open, and it opened up and was filled with some really intense light, and I looked around and tried to gather information about what I was seeing, and after a while I came back through a barrier of sound, and was just sitting in the truck again. Wow! I wondered if you, if any of the others reporting had ever experienced things like that.
+I was pretty dedicated there for the. I'm sure, well, a couple years now, I guess. Anyways, I was trucking, and after a long evening of trucking, I had parked at my last stop, and had been bent over to pick up something that had fallen out of my driving bag, and I was kind of rummaging around down there, and when I leaned up, I felt really lightheaded, like it stood up too fast, and gosh, I got this just intense amygdala click, and something pushed me back into the truck seat. I kind of sat there at attention, and I was seeing this image, and open, and it opened up and was filled with some really intense light, and I looked around and tried to gather information about what I was seeing, and after a while I came back through a barrier of sound, and was just sitting in the truck again.
+
+[03:06:54] Neil Slade:  
+Wow!
+
+[03:06:56] Caller 14:  
+And I wondered if you, if any of the others reporting had ever experienced things like that.
 
 [03:07:03] Neil Slade:  
 Oh, I get that frequently. What is common is that this type of peak experience, and it was a pleasurable, intense sounds like you know just very unusual transcendence type of experience for you. Is that correct?

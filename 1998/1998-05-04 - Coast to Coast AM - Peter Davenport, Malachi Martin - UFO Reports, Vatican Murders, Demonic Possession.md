@@ -1882,8 +1882,11 @@ It is possible for a person who's possessed to what?
 [02:07:03] Caller 11:  
 To, you know, perform something akin to an exorcism on someone who does believe in God. In other words, where-
 
+[02:07:11] Malachi Martin:  
+Oh, yes.
+
 [02:07:11] Art Bell:  
-In other words, where evil to corrupt a good person.
+In other words, for evil to corrupt a good person?
 
 [02:07:15] Caller 11:  
 Yeah, in the way that you know you would exorcise an evil spirit from a person, could someone do the same? Take a good spirit from a person.

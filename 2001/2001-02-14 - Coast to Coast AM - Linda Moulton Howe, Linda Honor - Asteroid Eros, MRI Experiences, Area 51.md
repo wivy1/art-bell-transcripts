@@ -686,13 +686,25 @@ A herd of buffalo on a city street in Illinois, where there have been no free-ro
 Now you saw these buffalo.
 
 [01:39:11] Caller 3 (Sparrow):  
-I could see the form. Yeah.
+But I could see the form. Yeah, it was like they were running.
 
 [01:39:13] Art Bell:  
 No, no, wait, wait, wait, wait, wait! I need to know. Did you see these buffalo while you were in the MRI machine, or was this an after effect?
 
+[01:39:18] Caller 3 (Sparrow):  
+Oh, no, no. No, no.
+
+[01:39:19] Art Bell:  
+Afterwards.
+
 [01:39:19] Caller 3 (Sparrow):  
-After, after, after effect. After effect. I've seen many things. After effects.
+After.
+
+[01:39:20] Art Bell:  
+Afterwards.
+
+[01:39:20] Caller 3 (Sparrow):  
+After effect. After effect. I've seen many things. After effects.
 
 [01:39:25] Art Bell:  
 That would get your attention. A whole herd of buffalo down modern street.

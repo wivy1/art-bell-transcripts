@@ -966,7 +966,7 @@ Listen. Something I want to share with you. Curcumin stops the lethality of bird
 That's right.
 
 [02:08:58] Caller 12 (Gil):  
-And curcumin is- well, first of all, it's a derivative of turmeric. It comes from if you eat Indian food, you had turmeric.
+And curcumin is- well, it's- first of all, it's a derivative of turmeric. It comes from if you eat Indian food, you had turmeric.
 
 [02:09:07] John Jay Harper:  
 Curry

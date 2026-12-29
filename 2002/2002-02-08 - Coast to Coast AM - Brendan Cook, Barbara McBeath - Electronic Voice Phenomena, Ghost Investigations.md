@@ -1096,7 +1096,19 @@ I think I don't think it would be in good taste. I'm sure that I wouldn't be sur
 There certainly appears to be.
 
 [01:28:30] Barbara McBeath:  
-The World Trade Center, just because of people getting killed unexpectedly, unfinished business. That's right. I wouldn't be surprised at all about it, but I just don't. At this point in time, I myself the ethics about it. I wouldn't feel good about it.
+The World Trade Center, just because of people getting killed unexpectedly,
+
+[01:28:37] Art Bell:  
+Right.
+
+[01:28:38] Barbara McBeath:  
+Unfinished business.
+
+[01:28:39] Art Bell:  
+That's right.
+
+[01:28:41] Barbara McBeath:  
+I wouldn't be surprised at all about it, but I just don't. At this point in time, I myself the ethics about it. I wouldn't feel good about it.
 
 [01:28:51] Art Bell:  
 Well, maybe there are some people in that part of Pennsylvania that will take up the challenge and send us some EVPs from that area. But I respect what you said. All right, now on to our next one, short and sweet. It looks like.

@@ -391,10 +391,10 @@ I thought his public image was lousy. As I watched the trial, I fully expected D
 Yeah, he did have a chip on his shoulder.
 
 [00:49:32] Art Bell:  
-Boy, I'll tell
+Boy, I'll tell you.
 
-[00:49:34] Vincent Bugliosi:  
-That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
+[00:49:33] Vincent Bugliosi:  
+But- That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
 
 [00:49:56] Art Bell:  
 Yes.
@@ -697,7 +697,13 @@ Hello, Anne.
 Hi. Can I speculate a little bit?
 
 [01:22:38] Art Bell:  
-That's all we can do, Anne. That's all we've got.
+That's all we can do, Anne.
+
+[01:22:40] Caller 4 (Anne):  
+Okay.
+
+[01:22:40] Art Bell:  
+That's all we've got.
 
 [01:22:42] Caller 4 (Anne):  
 The morning after the crash, did you see President Clinton?
@@ -3035,13 +3041,19 @@ No, I can't say as I could verify that, or I mean, you ought to be able to tell 
 I live down here, but I just found out myself.
 
 [03:17:38] Art Bell:  
-Well, see, so there. If you've been living there all your life, all
+Well, see, so there. If you've been living there all your life, and-
 
 [03:17:41] Caller 36 (Kevin):  
-My life, and I didn't know nothing about it.
+Yeah, all my life, and I didn't know nothing about it.
 
 [03:17:43] Art Bell:  
-So then, poor Art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first-time caller line, you're on the air.
+So then, poor Art here in Nevada can't help you.
+
+[03:17:47] Caller 36 (Kevin):  
+All right, appreciate it.
+
+[03:17:48] Art Bell:  
+Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first-time caller line, you're on the air.
 
 [03:18:05] Caller 37 (Katie):  
 Oh wow! Oh wow!

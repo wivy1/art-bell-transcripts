@@ -966,13 +966,7 @@ I don't know what if they have anything after the B-2 I don't know if they have 
 You know anything about black triangles?
 
 [01:06:57] Robert Collins:  
-Yes.
-
-[01:06:58] Art Bell:  
-Uh-huh. No, are they, are
-
-[01:07:02] Robert Collins:  
-Yeah, I know some people say they're ours, but I don't believe that.
+Yes. Uh-huh. No, are they, are - yeah, I know some people say they're ours, but I don't believe that.
 
 [01:07:07] Art Bell:  
 Okay. Where exactly at Los Alamos are the UFO artifacts?

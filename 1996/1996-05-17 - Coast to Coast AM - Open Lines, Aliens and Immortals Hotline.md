@@ -1887,10 +1887,16 @@ There you are, thirty thirty eight ninety four point five.
 Yeah.
 
 [01:35:36] Art Bell:  
-Okay, well, you got to put the decimal in there, or we don't know what you're talking about. Ah, thirty eight ninety four point five. Why are they? Oh,
+Okay, well, you got to put the decimal in there, or we don't know what you're talking about. Ah, thirty eight ninety four point five. Why are they-
 
 [01:35:42] Caller 25:  
-Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've written to the FCC, but they don't seem to care. A friend of mine says they've been out there for years on that frequency.
+Oh, every single night they're out there playing music and noise and
+
+[01:35:47] Art Bell:  
+Really?
+
+[01:35:48] Caller 25:  
+Computer game noises, and it's just sickening. And I've written to the FCC, but they don't seem to care. A friend of mine says they've been out there for years on that frequency.
 
 [01:36:00] Art Bell:  
 Yeah. Well, the FCC has reduced its monitoring, as you know.

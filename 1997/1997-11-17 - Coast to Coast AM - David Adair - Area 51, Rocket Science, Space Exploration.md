@@ -3392,19 +3392,25 @@ Well, y'all just got through talking about anti-gravity or magnetic drive minute
 Gosh, this was really nice. And that's exactly the kind of description I've heard of these devices, capacitors, basically. Yes, David.
 
 [03:07:00] David Adair:  
-There's another guy that you need to check out. His name is Paul Hill. Heard of him? I read a book called Unconventional Flying Objects, UFO. He, Paul Hill, was a scientist with NASA for years and years and years, almost 30. I think 30 years. He was a doctor and physicist, and he died when he
+There's another guy that you need to check out. His name is Paul Hill. Heard of him? I read a book called Unconventional Flying Objects, UFO. He, Paul Hill, was a scientist with NASA for years and years and years, almost 30. I think 30 years. He was a doctor and physicist, and-
 
-[03:07:24] Art Bell:  
-Passed on.
+[03:07:22] Art Bell:  
+Oh! And, and, and when he-
+
+[03:07:23] David Adair:  
+He died, and his-
+
+[03:07:23] Art Bell:  
+When he passed on, his relatives-
 
 [03:07:24] David Adair:  
-His right. His daughter found all his works in a roll-up desk.
+Right, his daughter found all his works in a roll-up desk.
 
 [03:07:28] Art Bell:  
 God, I saw that on TV.
 
 [03:07:29] David Adair:  
-Produced it in the book, and I have it here in front of me. A friend of mine gave it to me, and I'll tell you what, you, this man, I can see why NASA's glad he had to die before he printed this thing. Like one, here's one of the chapters right here.
+And produced it in the book, and I have it here in front of me. A friend of mine gave it to me, and I'll tell you what, you, this man, I can see why NASA's glad he had to die before he printed this thing. Like one, here's one of the chapters right here.
 
 [03:07:44] Art Bell:  
 These were all privately kept notes.
