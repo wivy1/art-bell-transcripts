@@ -2099,16 +2099,22 @@ No.
 It's something you use to sand cars.
 
 [02:55:35] Art Bell:  
-Yeah, I was about to guess that, but I was afraid to. I and I don't know that I want to know how it applies to my back.
+Yeah, I was about to guess that, but I was afraid to. I, and I'm-
+
+[02:55:40] Caller 16 (Kathy):  
+You don't use sandpaper.
+
+[02:55:40] Art Bell:  
+I don't know that I want to know how it applies to my back.
 
 [02:55:42] Caller 16 (Kathy):  
 You do not use the sandpaper.
 
 [02:55:44] Art Bell:  
-Yeah, yeah,
+Yeah.
 
 [02:55:45] Caller 16 (Kathy):  
-Obviously, but it works. You've seen these great big massagers that they use in chiropractors' offices.
+Yeah, obviously, but it works. You've seen these great big massagers that they use in chiropractors' offices.
 
 [02:55:50] Art Bell:  
 Yes,
@@ -2126,13 +2132,7 @@ It's fantastic. Now, if for example, you have Ramona run it on you,
 try it. Look, she offered to walk on me in high heels, and I'm not going for that one either.
 
 [02:56:17] Caller 16 (Kathy):  
-But no, sometimes if you are feeling daring and have access to one, just make sure you have like a t-shirt because it'll get a little warm after a while, but
-
-[02:56:31] Art Bell:  
-No,
-
-[02:56:32] Caller 16 (Kathy):  
-I.
+But no, sometimes if you are feeling daring and have access to one, just make sure you have like a t-shirt because it'll get a little warm after a while, but- No, I'm serious, though. It feels good.
 
 [02:56:32] Art Bell:  
 I'd rather I'd rather take I'd rather I'd rather take a header off the Empire State into into a thumbtack.
@@ -2501,7 +2501,13 @@ Well, do you think it'd be worthwhile for anyone who's interested to send us an 
 Sure. What's your address?
 
 [03:20:55] Caller 23 (Ross):  
-Well, you can email I p p o z or z at I p p o z at hotmail.com.
+Well, you can email I-P-P-O-zed or zee. I-P-P-O-Z.
+
+[03:21:01] Art Bell:  
+Right.
+
+[03:21:02] Caller 23 (Ross):  
+At hotmail.com.
 
 [03:21:04] Art Bell:  
 Okay,
