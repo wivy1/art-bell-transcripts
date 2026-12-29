@@ -109,7 +109,13 @@ The dollar is doing okay because the rest of the currencies are crashing because
 All right, Dow's down 1,800 points in the last five sessions. Now, it looked like it was going to be up 400 to 600 this morning, and they started out well. By the time the day was done, down another 205. Now, forecast for me: Is this going to continue? It sounds like you're saying it will, or will it rebound? I mean, everybody's you know all the talking heads are saying, "Don't worry, keep your money in the market long term. Everything will be fine." What do you say?
 
 [00:12:57] Gerald Celente:  
-The fire in the North Tower is under control. Go back to your offices. That's what they said at 9/11 when the South Tower was in flames.
+The fire in the North Tower is under control. Go back to your offices. That's what they said at 9/11.
+
+[00:13:07] Art Bell:  
+Hmm.
+
+[00:13:07] Gerald Celente:  
+When the South Tower was in flames.
 
 [00:13:09] Art Bell:  
 Yeah. Are you? Wow. So you're comparing this? It's an economic 9/11. Is that-

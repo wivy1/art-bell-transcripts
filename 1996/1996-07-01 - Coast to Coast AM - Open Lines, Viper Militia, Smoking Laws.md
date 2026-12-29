@@ -1782,13 +1782,19 @@ Yeah. Hey, they kind of lucked out on that
 One.
 
 [01:57:48] Caller 28 (Larry):  
-Somebody ran into these guys when they were practicing in their fatigues up in Prescott or someplace up in there, and then they've also been out in the desert doing bombs. But these guys-that's
+Somebody ran into these guys when they were practicing in their fatigues up in Prescott or someplace up in there, and then they've also been out in the desert doing bombs. But these guys-
 
 [01:58:01] Art Bell:  
-What I heard-they were
+That's what I heard. They were out in the desert-
 
 [01:58:02] Caller 28 (Larry):  
-Out in the desert, you know what they were doing, and these guys in the military ran them off. Okay, in these fatigues. So then they reported these guys, and then they've got a an ATF agent in the group.
+Asked them, you know, what they were doing, and these guys-
+
+[01:58:03] Art Bell:  
+Setting off bombs, yeah.
+
+[01:58:05] Caller 28 (Larry):  
+In the military ran them off. Okay, in these fatigues. So then they reported these guys, and then they've got a an ATF agent in the group.
 
 [01:58:16] Art Bell:  
 Ah.
@@ -1826,13 +1832,13 @@ All right. Well, don't let him chew your. I'll tell you, cats are pretty bad abo
 East of the Rockies, you're on the air. Good morning. Where are you calling from, please?
 
 [01:59:40] Caller 29 (Eric):  
-All right, this is Eric from Omaha, Nebraska.
+Art, this is Eric from Omaha, Nebraska.
 
 [01:59:42] Art Bell:  
-Omaha? Yeah, yes, sir. I
+Omaha? Yeah, yes, sir?
 
 [01:59:44] Caller 29 (Eric):  
-Need to make a correction. There's a lot of people in the audience are kind of, I guess, liars maybe. The pronunciation is Kearney, Nebraska, not
+I need to make a correction. There's a lot of people in the audience are kind of, I guess, liars maybe. The pronunciation is Kearney, Nebraska, not
 
 [01:59:51] Art Bell:  
 Kearney. Kearney. Well, I had it wrong. Kearney,

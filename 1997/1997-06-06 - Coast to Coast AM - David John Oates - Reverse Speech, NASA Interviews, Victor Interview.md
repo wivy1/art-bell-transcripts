@@ -1730,7 +1730,7 @@ Yes.
 How interesting are the reversals from Victor?
 
 [02:00:46] David John Oates:  
-Oh, fascinating. They give extra information about the ET that he claimed. I have no doubt that he has had contact with ETs and knows a lot about them. I have a little bit of doubt about the video, at least where he got it from.
+Oh, fascinating. They give extra information about the ET that he claimed. I have no doubt that he has had contact with ETs and knows a lot about them. I have a little bit of doubt about the validity of the video, at least where he got it from.
 
 [02:01:03] Art Bell:  
 In other words, the voice changer did not stop you.

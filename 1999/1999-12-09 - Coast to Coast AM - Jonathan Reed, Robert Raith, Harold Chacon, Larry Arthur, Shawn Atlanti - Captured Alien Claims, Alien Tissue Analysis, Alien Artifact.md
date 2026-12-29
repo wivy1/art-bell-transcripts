@@ -383,13 +383,13 @@ Okay, there was actually three samples, tissue samples in vials, and there was o
 So in other words, you heard the original broadcast, so you knew the story.
 
 [00:55:41] Harold Chacon:  
-Yeah, yeah,
+Yeah, yeah.
 
 [00:55:42] Art Bell:  
-Knew the
+And-
 
 [00:55:42] Harold Chacon:  
-Website. Yeah,
+Knew the website, yeah.
 
 [00:55:43] Art Bell:  
 And so then you were contacted independently by.
@@ -398,7 +398,7 @@ And so then you were contacted independently by.
 I contacted them.
 
 [00:55:47] Art Bell:  
-You co? You contacted them?
+You co- Oh, you contacted them?
 
 [00:55:49] Harold Chacon:  
 I contacted them. Yep.

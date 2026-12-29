@@ -614,7 +614,13 @@ All right, you and I have done. What do you figure? Half dozen shows.
 This is the sixth one.
 
 [00:46:09] Art Bell:  
-Sixth one. Mm hmm. It all began when people would call me up at the phone and say, "Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it. And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
+Sixth one.
+
+[00:46:09] Albert Taylor:  
+Mm hmm.
+
+[00:46:11] Art Bell:  
+It all began when people would call me up at the phone and say, "Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it. And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
 
 [00:46:54] Albert Taylor:  
 Right. Correct. Correct. 100%.

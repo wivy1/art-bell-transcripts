@@ -1042,10 +1042,22 @@ Yes, sir.
 All right. I cannot guarantee what lies ahead. For when we open phone lines, anything can and will happen. But I think it would be interesting to see what. Oh, there is a question before we do that from Shirley in, get this, Manila, the Philippines, who asks. Then it must be bad juju for anybody building on a mound site. Why did they need doorways to hell? Cheers, Shirley.
 
 [01:12:39] Gregory Little:  
-Ah, well, it wasn't a doorway for the people to move through. It's for the spirits. They could commune with spirits. Oh, back and forth. The ancestors, you know. But they
+Ah, well, it wasn't a doorway for the people to move through. It's for the spirits. They could commune with spirits.
+
+[01:12:48] Art Bell:  
+O-
+
+[01:12:49] Gregory Little:  
+Back and forth.
+
+[01:12:49] Art Bell:  
+-kay.
+
+[01:12:50] Gregory Little:  
+The ancestors, you know, commune-
 
 [01:12:52] Art Bell:  
-Would they be the doorway to the nasty spirits?
+But they, they would, they would be the doorway to the nasty spirits.
 
 [01:12:57] Gregory Little:  
 Well, not necessarily nasty, but those that are lost. Yes, I mean they whether they're still nasty or not's another question. I believe that they used that this particular one I'm talking about in near Portsmouth. That one they used to literally walk people through these doorways. Oh, they also used hallucinogenic drugs during this. We even know what the drugs are now. But anyway.

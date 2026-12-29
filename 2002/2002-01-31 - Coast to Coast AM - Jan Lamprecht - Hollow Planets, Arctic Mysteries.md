@@ -504,7 +504,13 @@ Tell me about Crocker Land.
 Okay. In a nutshell, what happened was Admiral Peary, when he was travelling along the northern coastline of Alaska in preparation for his trip to the North Pole, he wandered along a place and he came to a place called Cape Colgate. And at this place, there was a mountain, and he went up onto this high hill. This was about 2,000 feet high, and he looked out over the Arctic and with his binoculars, and he saw a continent. He saw mountains, and he named this thing Crocker Land, and then he carried on for a few days, travelled to another point along the coast, went up a hill, looked out across the ocean, and he saw these mountains again. And he named this place Crocker Land. And when he prepared for his Arctic journey, he said that on his way back from the North Pole, if he gets a chance, he might send some people to go looking for Crocker Land. Now, not too far from there is another place called Bradley Land, very close by. And when Dr. Frederick Cook went to the North Pole, he was carrying along across the Arctic ice. He was far away from the coastline now, and as he was walking, he saw to the west of him, he saw land, and he walked parallel to the coastline for about 50 miles, and at a point he stopped and he took a photograph of it. That photograph is on my website in the latest news section, and you just go down there and you'll see a picture which shows an Eskimo sled, and far in the distance you see these round hills.
 
 [00:56:32] Art Bell:  
-I see them. I see them. I see. I see the sleds and the dogs pulling, and I see the what appear to be hills or mountains. It's hard to discern in this resolution, but obviously very large things.
+I see them. I see them.
+
+[00:56:35] Jan Lamprecht:  
+You see.
+
+[00:56:36] Art Bell:  
+I see the sleds and the dogs pulling, and I see the what appear to be hills or mountains. It's hard to discern in this resolution, but obviously very large things.
 
 [00:56:48] Jan Lamprecht:  
 What he said, based on him walking for 50 miles along its coast, is he estimated that those hills that you see there were 1,800 feet high, and were 40 miles away.

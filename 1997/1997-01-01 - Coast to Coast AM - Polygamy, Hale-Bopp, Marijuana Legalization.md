@@ -1999,7 +1999,19 @@ You know, that's by satellite and direct satellite distribution and all that sor
 Mm-hmm. Okay. Now the third question is: When are you going to have a station come to carry. Will there be a local station in the future in Winnipeg, Manitoba, to carry your entire program?
 
 [01:35:23] Art Bell:  
-Well, I'll tell you what you do. Okay. You figure out a good talk station, pick one in Winnipeg, Manitoba area, and call them up and request them to call our network. Mm-hmm. That's the way to get that done, and I will be glad to give you that phone number. Would you like it?
+Well, I'll tell you what you do.
+
+[01:35:25] Caller 30 (Val):  
+Okay.
+
+[01:35:25] Art Bell:  
+You figure out a good talk station, pick one in Winnipeg, Manitoba area, and call them up and request them to call our network.
+
+[01:35:36] Caller 30 (Val):  
+Mm-hmm.
+
+[01:35:36] Art Bell:  
+That's the way to get that done, and I will be glad to give you that phone number. Would you like it?
 
 [01:35:42] Caller 30 (Val):  
 Yes, please.

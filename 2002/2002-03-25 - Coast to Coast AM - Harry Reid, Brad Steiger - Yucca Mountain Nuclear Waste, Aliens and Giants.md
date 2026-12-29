@@ -713,7 +713,7 @@ Uh huh. Even that's a lot.
 Of course, it is.
 
 [01:19:45] Art Bell:  
-By measure, say when Christ was here.
+By measure of, say, when Christ was here.
 
 [01:19:48] Brad Steiger:  
 Well, I mean, we're having the enormous debate right now. The whole out of Africa, and who are we as a species, and when did we become a species? Is Neanderthal one of us, or is he a distant relative, or isn't he? Is he just a hominid? And that's the fascinating thing. Do you remember that movie, A Quest for Fire, some years ago?

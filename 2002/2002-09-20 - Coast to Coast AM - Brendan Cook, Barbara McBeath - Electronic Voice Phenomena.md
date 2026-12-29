@@ -2801,10 +2801,22 @@ Yeah. No, I can hear that in our house. It's like he's asking it with an emphasi
 I can almost hear that one.
 
 [02:35:00] Art Bell:  
-Caller, just a question. Mm-hmm. How does all this affect you?
+Caller, just a question.
+
+[02:35:02] Caller 12:  
+Mm-hmm.
+
+[02:35:03] Art Bell:  
+How does all this affect you?
 
 [02:35:05] Caller 12:  
-Actually, I'm going to do this. I'm. My son just bought a brand new miniature tape recorder, and I'm going to be taking that out. I'm going to try this. Yourself, I find it fascinating.
+Actually, I'm going to do this. I'm. My son just bought a brand new miniature tape recorder, and I'm going to be taking that out. I'm going to try this.
+
+[02:35:15] Art Bell:  
+Yourself.
+
+[02:35:16] Caller 12:  
+I find it fascinating.
 
 [02:35:17] Barbara McBeath:  
 It is fascinating.

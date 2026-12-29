@@ -314,7 +314,19 @@ Right.
 And I'm fascinated by that show. And I can say, if he's merely a showman, he is doing wonders of comforting people.
 
 [00:18:51] Art Bell:  
-Really good at what he does. Yes. Yes. You refer, of course, to John Edward. Yes. Can Jim hold on? We're at the bottom of the hour. We'll be right back. Jack Coles, talking about a seven or an eight. Jim Berkland, something lesser. Both in roughly the same area.
+Really good at what he does.
+
+[00:18:52] Jim Berkland:  
+Yes. Yes. Uh-huh.
+
+[00:18:54] Art Bell:  
+You refer, of course, to John Edward.
+
+[00:18:56] Jim Berkland:  
+Yes.
+
+[00:18:56] Art Bell:  
+Can- Jim, hold on. We're at the bottom of the hour. We'll be right back. Jack Coles, talking about a seven or an eight. Jim Berkland, something lesser. Both in roughly the same area.
 
 [00:21:27] Art Bell:  
 You know I don't much like what I'm hearing tonight. This is quadruple witching. Jack Coles with a prediction of a seven to eight earthquake. Jim Berkland, my guest right now, with his own prediction, roughly in the same time period, toward the end of February and the first part of March. Jack Coles with the electronics, and then there's the dogs and the cats. It's kind of a quadruple witching. And by the way, speaking of cats, on the front page of my website tonight, under What's New, you're going to want to look at this because researchers in Texas have cloned a cat. This is from the BBC, and I've got a link directly to it for you. And they have a picture of the cat up there. The cat's name is CC. It's a cute little cat, but take a good look at its blank little eyes. The work is described in the scientific journal Nature and is the first time anyone has cloned a pet. CC is a copy of her genetic mother, not of the surrogate cat which actually birthed her. Despite having the same genes and the same color coat as her genetic mother, CC has a different coat pattern. Given these patterns are not exclusively down to genes. The Wall Street Journal is saying the work at Texas A&M University was financed by an 81-year-old financier called John Sperling, who wants to charge wealthy pet owners to clone their animals. He was quoted by Reuters news agency as saying that he'd also like to see cloning used for socially useful animals, such as rescue dogs. If you want to see a picture of CC, I was kidding about the eyes. CC, along with the story, the full story is on my website right now.

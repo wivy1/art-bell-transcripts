@@ -1411,7 +1411,7 @@ Okay, okay. Well, basically, in 1933, there was a man who was teaching that the 
 Who is it? Who is it? Who said this?
 
 [03:10:28] Caller 1:  
-Was written by Elijah Muhammad in 1933, one of the first people he said, "You will say I'm crazy at first, but you will see these things toward the end times and the destruction of the present world." So that's something to consider. And I wondered how that tied in with poppy prophecies. He says that it is a wheel. In it is a wheel within a wheel, which is the same as described as an Ezekiel's wheel, and that in it is the likeness of the universe.
+This is written by Elijah Muhammad in 1933, one of the first people he said, "You will say I'm crazy at first, but you will see these things toward the end times and the destruction of the present world." So that's something to consider. And I wondered how that tied in with Hopi prophecies. He says that it is a wheel. In it is a wheel within a wheel, which is the same as described as an Ezekiel's wheel, and that in it is the likeness of the universe.
 
 [03:10:55] Art Bell:  
 All right, so you see a parallel, Robert.

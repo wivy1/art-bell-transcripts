@@ -882,7 +882,7 @@ That's exactly right. Now the air safety issue has not come up on the radar scre
 Well, the one that came over my wife and myself was 150 feet or so in the air. That was really low, and I-
 
 [01:07:25] Colm A. Kelleher:  
-Was silent?
+Was it silent?
 
 [01:07:26] Art Bell:  
 Oh, deadly! Absolutely silent. We were near the house, about a quarter mile away from the house here, and my wife said, "Oh my God, what's that?" She was in the passenger seat. We stopped the car, pulled over the side of the road here in Pahrump, and this- God, it was gigantic, Colm. I thought I'd told you about this.

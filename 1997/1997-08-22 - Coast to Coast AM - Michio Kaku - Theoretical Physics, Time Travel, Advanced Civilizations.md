@@ -1410,7 +1410,7 @@ Yeah, I can stay.
 All right, good. Stay right there. We'll be back. Doctor Michio Kaku is my guest, and this has been one fascinating night. If you have a question, we've got the time, at least another hour. So come join in.
 
 [02:37:31] Ross Mitchell:  
-The Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:37:43] Art Bell:  
 All right, back now to Dr. Kaku. Doctor, do you generally subscribe to the Big Bang theory?

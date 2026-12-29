@@ -697,7 +697,7 @@ Mm-hmm. And that plant pathogen will strike down, will actually lay a swath acro
 It will kill everything.
 
 [01:08:39] Ed Dames:  
-All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. You'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines
+All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and this is an airborne- these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. You'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines
 
 [01:09:19] Art Bell:  
 Hmm.

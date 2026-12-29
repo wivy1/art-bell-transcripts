@@ -498,10 +498,16 @@ Really good question. Why would you promote something that it's better I don't k
 Wow, that's a very fascinating take. And you know, I've I guess I've kind of I've dealt with that quite a bit because I've done a lot of research down in Mexico. And the way I always explain it to people is that you know Mexico is a very traditional culture, and a lot of that you know when you have traditional spirituality, a lot of times that does go hand in hand with sort of paganistic and almost superstitious belief systems. So it's just it's a matter of interpretation. And so you know, you're definitely onto something there from a cultural aspect. But you know, you're working on the premise that you know people are essentially I don't want to say creating or fabricating, because that- you know, I don't mean to insult you, but you know people are you know from my experience and my research they are- these are real experiences. So you know if you're saying it's a matter of perception or perspective, then I accept that. But it certainly still does not explain the fact that you know many people are sighting and encountering these strange creatures and there really is no scientific explanation for that.
 
 [01:23:06] Caller 1:  
-I just have one more quick question. It's also in relation to South America and stuff. In the last couple of years, there have been a lot of sightings coming online about gnomes or goblins, some people would call them, but specifically like very small sized humanoid individuals. And I'll take the answer to that off the air. But I was just wondering if you know anything about those. Thanks a lot, Art. Have a good one.
+I just have one more quick question. It's also in relation to South America and stuff. In the last couple of years, there have been a lot of sightings coming online about gnomes or goblins, some people would call them, but specifically like very small sized humanoid individuals. And I'll take the answer to that off the air.
+
+[01:23:24] Art Bell:  
+Wait a minute, wait a minute. Hold on.
+
+[01:23:25] Caller 1:  
+But I was just wondering if you'd heard anything about those. Thanks a lot, Art. Have a good night.
 
 [01:23:28] Art Bell:  
-Oh yeah, you see, he just he ran away. Anyway, small goblins and stuff and gnomes. You want to comment on that?
+Oh yeah. You. See, he just, he ran away. Anyway, small goblins and stuff and gnomes. You want to comment on that?
 
 [01:23:40] Ken Gerhard:  
 Yeah, gnome-like creatures. You know, we just the TV series that I'm currently co-hosting called Missing in Alaska. We actually did an episode. There are these strange little gnome-like creatures that are greatly feared by many of the Native Alaskan people, the Inuits, and so forth. And they have a variety of different names. They're known as the Inksjiak or the Jinxjihak, the Inukins, but essentially they are characterized. It's very similar to the fairy lore of Europe, but they are literally terrified of these little goblin-like creatures that are said to be 2 to 3 feet tall, and they're you know they're borderline malevolent, kind of tricksters and mischievous, but on the you know on the same token, greatly feared by many of the Inuit people. So you know it's just as with many things within the field of cryptozoology, it's just fascinating. You have all of these disparate worldwide traditions and cultures of little gnome-like creatures, and you know they're often portrayed as you know kind of sinister tricksters.

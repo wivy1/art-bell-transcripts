@@ -931,10 +931,10 @@ I do, yes.
 Their reasoning for this is that it is the end of the world as a matter of national security. So they're very interested in what's coming up around the pike.
 
 [01:34:31] Art Bell:  
-I'm not sure national security even serves serves what will occur properly. Of course, it's national security. It's the world security. It's the
+I'm not sure national security even serves serves what will occur properly. Of course, it's national security. It's the world security. It's the end.
 
 [01:34:42] Dr. Rod Lewis:  
-End. And if you look at what has happened over recent history, you see an inflection point right about eighty, eighty seven, eighty eight, eighty nine.
+And if you look at what has happened over recent history, you see an inflection point right about eighty, eighty seven, eighty eight, eighty nine.
 
 [01:34:50] Art Bell:  
 Uh-huh.

@@ -1481,7 +1481,13 @@ Oh, here it is. Right, it's number 55, and it was moon drifts closer to Earth.
 Or at least they'll notice it being closer. They'll notice it bigger and brighter, and my prediction for '09 is that it'll continue to do so.
 
 [01:30:05] Art Bell:  
-Well, yeah, but no, hold on. Okay. When I get down to number 55, I would have to, you know, bonk it. I mean,
+Well, yeah, but no, hold on.
+
+[01:30:07] Caller 26:  
+Okay.
+
+[01:30:08] Art Bell:  
+When I get down to number 55, I would have to, you know, bonk it. I mean,
 
 [01:30:12] Caller 26:  
 Yeah.

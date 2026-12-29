@@ -106,7 +106,13 @@ Anyway, I want to wish you the best wishes to you and your wife, and tell her in
 Okay, buddy. Thanks very much, and take care. We'll go to I think the first-time caller line and John in New York, someplace or another. Hi, John.
 
 [00:27:11] Caller 3 (John):  
-Oh, how are you doing? I'm glad your wife, you and your wife, are safe and secure. I just have a question for you. How far are you inland, and you have to worry about storm surge, and even though you're 19 stories up, but storm surge and flooding?
+Oh, how are you doing? I'm glad your wife, you and your wife, are safe and secure.
+
+[00:27:15] Art Bell:  
+Thank you.
+
+[00:27:15] Caller 3 (John):  
+I just have a question for you. How far are you inland, and do you have to worry about storm surge, and even though you're 19 stories up, but storm surge and flooding?
 
 [00:27:25] Art Bell:  
 Manila Bay. I can see. I can look out the window here, and I can see Manila Bay from here. But it's quite a ways away, and it would have to cross a lot of land and a lot of city before it would get to me. So, okay. I'm not saying it couldn't, but I think we're okay in that regard.

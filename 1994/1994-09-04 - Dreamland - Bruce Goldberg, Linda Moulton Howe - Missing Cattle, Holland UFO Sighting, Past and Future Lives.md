@@ -1141,10 +1141,10 @@ Second, if it's assuming this wasn't a dream or hallucination, which doesn't see
 Right,
 
 [01:40:28] Bruce Goldberg:  
-It was just there staring at.
+It was just there staring at him.
 
 [01:40:30] Art Bell:  
-Perceive, I guess, as a result of their environmental conditioning, they might perceive it to be a demon or an angel or any number of things.
+Do people perceive, I guess, as a result of their environmental conditioning, they might perceive it to be a demon or an angel or any number of things.
 
 [01:40:41] Bruce Goldberg:  
 Right. I mean, see, to me, I don't even like, for example, like the concept of angels is another one I have a problem with. In the sense that I'm not saying there aren't spirit entities that are what you would call angels, but I wouldn't call them angels. I would call them masters or guides or a representation of your own superconscious. I don't. I don't. I've never myself had a patient describe a winged entity with a chubby little cheek, you know, floating around.
@@ -1161,7 +1161,13 @@ Hi. This is Benita Plymail from Albuquerque.
 Albuquerque. All right. Welcome to the program.
 
 [01:41:36] Caller 9 (Benita Plymail):  
-Thank you. When you were listening to Linda at the beginning of the program, she was telling about the witnesses.
+Thank you. When you were listening to Linda at the beginning of the program,
+
+[01:41:42] Art Bell:  
+Yes. Uh huh.
+
+[01:41:42] Caller 9 (Benita Plymail):  
+And she was telling about the witnesses.
 
 [01:41:43] Art Bell:  
 Yes. Uh huh.
@@ -1284,13 +1290,7 @@ What I say is basically, I call what I do. This is my demographic technique. Whe
 So maybe, maybe if he's lucky, in the next life, his call will be friendlier,
 
 [01:51:41] Bruce Goldberg:  
-Or even more, even better.
-
-[01:51:42] Art Bell:  
-Maybe if he
-
-[01:51:43] Bruce Goldberg:  
-Sees the light, he'll be, he'll be a little bit more shall we say attuned in this life and maybe kind of like open up a little bit more.
+Or even more, even better. Maybe if he, if he sees the light, he'll be, he'll be a little bit more shall we say attuned in this life and maybe kind of like open up a little bit more.
 
 [01:51:49] Art Bell:  
 All right, on the toll-free line, you're on the air with Doctor Goldberg.
@@ -1571,10 +1571,10 @@ Hi, I'm calling from Gilroy, California.
 Yes, yes, sir.
 
 [02:03:13] Caller 18:  
-I've done some research on the theory about the Druids and the kundalini, which is a druid belief of antimatter body that- The
+I've done some research on the theory about the Druids and the kundalini, which is a druid belief of antimatter body that-
 
 [02:03:26] Bruce Goldberg:  
-Kundalini is an Eastern approach. It's not a Druid approach. It goes back to the ancient Indians. I mean, we're talking like India Indians. Many, many, many. Like you know about? Yeah,
+The kundalini is an Eastern approach. It's not a Druid approach. It goes back to the ancient Indians. I mean, we're talking like India Indians. Many, many, many. Like you know about? Yeah,
 
 [02:03:35] Caller 18:  
 It was brought by the Aryans. Anyway, what I was calling about is that they built, they- that as they conquered the chakras, they built up a- their solar body. It was sort of depicted in the second volume of Martian Chronicles.

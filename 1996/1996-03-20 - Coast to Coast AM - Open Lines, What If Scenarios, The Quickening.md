@@ -479,10 +479,10 @@ Because one of the fundamental human impetus and human rights is that of self-de
 Yes, but they also people also have a right not to carry a gun if they don't want to.
 
 [00:53:59] Caller 7 (Bob):  
-Well, they do so at their own risk. There are bad people in the
+Well, they do so at their own risk. There are bad people in the world, and if they- they want to live in a Pollyanna world where they-
 
 [00:54:03] Art Bell:  
-World. They want to live in a Pollyanna world. But sir, if it has come to the point in our world where you've got to wear a gun because the crime level or the random acts of violence and death and murder and mayhem have gone so far that the only way to continue to live is to carry a gun and kill before you're killed, I'm not suggesting we have a God-given right to do that. But if it has come to the point where everybody has got to do that, I got news for you: this is not such a hot place to be anymore.
+Well, yeah, but sir, but sir. Yes, but- but sir, if it has come to the point in our world where you've got to wear a gun because the crime level or the random acts of violence and death and murder and mayhem have gone so far that the only way to continue to live is to carry a gun and kill before you're killed, I'm not suggesting we have a God-given right to do that. But if it has come to the point where everybody has got to do that, I got news for you: this is not such a hot place to be anymore.
 
 [00:54:33] Caller 7 (Bob):  
 Well, no, it isn't at the present. But once you must admit that there are a hell of a lot more good people in the world than there are bad. If we get to the point where we see these social predators as nothing more than another species of game animal.

@@ -2531,10 +2531,10 @@ Well, I'm sure that causes a twitch in Richard's eye when he hears it,
 And a raised eyebrow at the very least.
 
 [02:54:59] Larry Hunter:  
-Now, I've done the broadcast a couple of years or last year or so on public television, of which it went bicycling, and I have no idea who ever saw it. But it was a program called Things You Should Know, and I discussed a lot of this on that program. But I know that the majority of very maybe few people have ever seen it. But I have copies of both of those TV tapings. It was two half-hour shows that I did to cover the secret room and concept, and then the
+Now, I've done the broadcast a couple of years or last year or so on public television, of which it went bicycling, and I have no idea who ever saw it. But it was a program called Things You Should Know, and I discussed a lot of this on that program. But I know that the majority of very maybe few people have ever seen it. But I have copies of both of those TV tapings. It was two half-hour shows that I did to cover the secret room and concept, and then the area of my research.
 
 [02:55:30] Richard C. Hoagland:  
-Area of my research. So the key thing here is that up until this night on your program, Art, this was hearsay. This is sources that cannot stand in front of a TV camera because pretty nasty things might happen. And a reliable, you know, independent Indiana Jones type archaeologist who can only come on media and discuss what he's been told, but he can't reveal the sources. So it basically is a stalemate. But tonight we have actual evidence of secret tunneling by a key director general of the you know Giza Plateau.
+So the key thing here is that up until this night on your program, Art, this was hearsay. This is sources that cannot stand in front of a TV camera because pretty nasty things might happen. And a reliable, you know, independent Indiana Jones type archaeologist who can only come on media and discuss what he's been told, but he can't reveal the sources. So it basically is a stalemate. But tonight we have actual evidence of secret tunneling by a key director general of the you know Giza Plateau.
 
 [02:56:08] Larry Hunter:  
 Well, at least his signature is the only one that can put the ladder up there. That much has been just been described.

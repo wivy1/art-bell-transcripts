@@ -83,7 +83,7 @@ Oh, God bless him.
 You know Dannion?
 
 [00:10:55] James Van Praagh:  
-Oh yes. Mm hmm. Very nice man.
+Oh yes. Mm hmm. Yes. Very nice man.
 
 [00:10:59] Art Bell:  
 James, tell me about yourself. You are you're a psychic.
@@ -140,7 +140,25 @@ Oh, I know that. Yeah. I'm going to have a guest on next week, James, that I hav
 Mm-hmm.
 
 [00:14:03] Art Bell:  
-And Gordon is going to come back on the air, but it's been a year, and he has not been well, and he's not been well because of visions. Mm-hmm. It just drains him, and does it do that to you?
+And Gordon is going to come back on the air, but it's been a year,
+
+[00:14:05] James Van Praagh:  
+Mm-hmm.
+
+[00:14:06] Art Bell:  
+and he has not been well, and he's not been well because of visions.
+
+[00:14:10] James Van Praagh:  
+Mm-hmm.
+
+[00:14:10] Art Bell:  
+It just drains him,
+
+[00:14:12] James Van Praagh:  
+Mm-hmm.
+
+[00:14:12] Art Bell:  
+and does it do that to you?
 
 [00:14:14] James Van Praagh:  
 You know something, Art? It's very interesting. I used to do that when I first began, but I had to learn how to control the energy because it's all energy. You're dealing with energy and frequencies, and attuning yourself to various frequencies. For instance, when I do my work, I will open myself and attune myself to a higher frequency. My whole physical body, of course, is involved and influenced. When I'm finished with the reading, I have to come back down into the frequency of my physical body. I have to slow myself down, and I have this a meditation. You know, my must do. I have to ground myself constantly. I'm constantly doing that, bringing myself back down.
@@ -995,8 +1013,8 @@ No.
 [01:13:27] James Van Praagh:  
 Waiting for my ship to appear and go back
 
-[01:13:30] Art Bell:  
-Who might feel that he's graduated and take matters into his own hands.
+[01:13:31] Art Bell:  
+No, somebody who might feel that he's graduated and take matters into his own hands.
 
 [01:13:35] James Van Praagh:  
 Oh God, no!
@@ -1275,7 +1293,25 @@ Very good. Oh, so is mine.
 I have a loaded eighth and a loaded twelfth.
 
 [01:29:05] Caller 2:  
-Yeah. The two death houses. Mhm. Well, I do work with birth. Mhm. I guess that would be an eighth house subject. Anyway, what my question was is, I do lot of bereavement work with parents grieving over the loss of their babies. Do you ever work with the souls who at the last minute decide not to be born? And if so, what have they communicated to you?
+Yeah.
+
+[01:29:05] James Van Praagh:  
+The two death houses.
+
+[01:29:06] Caller 2:  
+Loaded eighth. Mm-hmm. Well, I do work with birth.
+
+[01:29:09] James Van Praagh:  
+Mm-hmm.
+
+[01:29:10] Caller 2:  
+I guess that would be an eighth house subject. Anyway,
+
+[01:29:12] James Van Praagh:  
+Mm-hmm.
+
+[01:29:12] Caller 2:  
+what my question was is, I do a lot of bereavement work with parents grieving over the loss of their babies. Do you ever work with the souls who at the last minute decide not to be born? And if so, what have they communicated to you?
 
 [01:29:28] James Van Praagh:  
 As you're talking like miscarriages and things like this.
@@ -2415,7 +2451,19 @@ Good morning, James.
 Good morning.
 
 [02:00:07] Caller 8:  
-I was very fascinated when you mentioned this thing of people returning very quickly before they had chance to set up those vibrations or energies which would be more suitable for the lessons or the experiences they need in the next lifetime. Mm-hmm. Mm-hmm. As I feel in some ways that resonates with my experience, especially when I was younger, and I was wondering, you know, taking into consideration that people have different experiences that they need to go through in life, and if you're making an effort to get back on track, you know, do you have any specific advice or is there some sort of procedure to help that along if you're you feel like the timing was just way off?
+I was very fascinated when you mentioned this thing of people returning very quickly before they had chance to set up those vibrations or energies which would be more suitable for the lessons or the experiences they need in the next lifetime.
+
+[02:00:21] James Van Praagh:  
+Mm-hmm. Mm-hmm.
+
+[02:00:22] Caller 8:  
+As I feel in some ways that resonates with my experience, especially when I was younger,
+
+[02:00:26] James Van Praagh:  
+Mm-hmm.
+
+[02:00:27] Caller 8:  
+and I was wondering, you know, taking into consideration that people have different experiences that they need to go through in life, and if you're making an effort to get back on track, you know, do you have any specific advice or is there some sort of procedure to help that along if you're you feel like the timing was just way off?
 
 [02:00:47] James Van Praagh:  
 You know, I do believe that there are those souls that come back much before their time, and I think if you are here and that's happened to you, because you know it's so interesting. We get over there and we're so ashamed sometimes of what we did. We want to make the wrong, you know, we want to make our wrongs right, and we just rush right in there without thinking sometimes. If it's a human condition to be impatient, the more you know yourself, the better you'll be. I would strongly suggest, you know, getting more into inner knowledge of yourself, knowing how you tick, and really getting in tune to what you have to do in this life. What is your mission? What can you do to accomplish certain things? Because you know you don't have to waste your life here. It's not a waste. You can accomplish many things. So I would say learning to know yourself better, whether through meditation or prayer or however you can do that, that's what I would suggest.

@@ -1285,7 +1285,13 @@ You know, you're the first one to predict that a calm. We'll put a calm, ho-hum 
 Yeah, well, I mean, we're going to see some more, probably some escalation of the problem that we have over in the Middle East right now, but I don't think it's going to be anything drastic. I mean, think about the big K.O. punch that they threw us on 9/11.
 
 [01:23:51] Art Bell:  
-Right, and I think that's what everybody is thinking about, and I think that in combination with all the warnings we're getting and the worry about bioterrorism and nuclear weapons in India and Pakistan and you've got to admit it's a pretty lousy atmosphere out there right now.
+Right.
+
+[01:23:52] Caller 19:  
+And then, you know, I-
+
+[01:23:52] Art Bell:  
+I think that's what everybody is thinking about, and I think that in combination with all the warnings we're getting and the worry about bioterrorism and nuclear weapons in India and Pakistan and you've got to admit it's a pretty lousy atmosphere out there right now.
 
 [01:24:09] Caller 19:  
 Yes, I'll admit that. Yeah. Yeah. I just I.
@@ -1492,7 +1498,13 @@ Art, you sound the same on the phone as you do on the radio. I got the radio shu
 That's something that nobody ever says.
 
 [01:37:47] Caller 22 (Norm):  
-It's absolutely true. I've been listening to you since the days of KDWN, when the toilet overflowed and you were getting all that water down into the studio.
+It's absolutely true. I've been listening to you since the days of KDWN, when-
+
+[01:37:53] Art Bell:  
+That's a long time.
+
+[01:37:54] Caller 22 (Norm):  
+When the toilet overflowed and you were getting all that water down into the studio.
 
 [01:38:01] Caller 22 (Norm):  
 And I remember the glue on the lip.
@@ -2422,10 +2434,10 @@ Oh, I can give you some on that. They had a big article up here since I'm close 
 Really? Yeah. That would be horrible.
 
 [02:26:15] Caller 34 (Gary):  
-It would. I'm thinking of something like maybe they might even bring in some of those stolen or some of those Stinger missiles, smuggle some of those in on a boat offshore. If you lob two or three of those into a containment vessel,
+It would. I'm thinking of something like maybe they might even bring in some of those stolen or some of those Stinger missiles, smuggle some of those in on a boat offshore. If you lob two or three of those into a containment vessel, I'm sure it'd be-
 
-[02:26:27] Art Bell:  
-Yeah, that was going to be my next question. Would a Stinger, even though it's a ground air missile, if it hit a containment, would that take it out? I mean they just don't talk about these.
+[02:26:26] Art Bell:  
+Have they- Yeah, that was going to be my next question. Would a Stinger, even though it's a ground air missile, if it hit a containment, would that take it out? I mean they just don't talk about these.
 
 [02:26:38] Caller 34 (Gary):  
 I think it would have to be several.

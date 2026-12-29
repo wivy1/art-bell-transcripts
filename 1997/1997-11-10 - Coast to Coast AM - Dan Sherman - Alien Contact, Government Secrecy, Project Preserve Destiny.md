@@ -311,7 +311,7 @@ She knows that I. Actually, she doesn't even know that it's out yet, but she kno
 Ah.
 
 [00:24:37] Dan Sherman:  
-My mother is not the one or the type that's going to be listening to this some point in the future, she may come across it because you know some friends or whatever. But I'll just have to deal with that at the time, I guess.
+My mother is not the one or the type that's going to be listening to this type of stuff. She- at some point in the future, she may come across it because you know some friends or whatever. But I'll just have to deal with that at the time, I guess.
 
 [00:24:54] Art Bell:  
 But okay,
@@ -680,10 +680,22 @@ I've got you. I've got you there. All right. You had two communications with ali
 I had two contacts. Contacts. I communicate with them many times, though.
 
 [00:54:05] Art Bell:  
-All of it, though, intuitive. Never, never physical.
+All of it, though, intuitive. Never-
+
+[00:54:07] Dan Sherman:  
+Oh, yeah.
+
+[00:54:07] Art Bell:  
+Never physical.
 
 [00:54:08] Dan Sherman:  
-Oh no, no, no. Uh huh. Never.
+Oh no, no, no.
+
+[00:54:09] Art Bell:  
+Uh-huh.
+
+[00:54:09] Dan Sherman:  
+Never.
 
 [00:54:10] Art Bell:  
 What exactly have? Can you talk about the nature of the communications?
@@ -1355,7 +1367,13 @@ You know, that is exactly what you have to do. And but my background and the pla
 Yes. I was a military intelligence guy, and all of this was true, and I heard Dan Sherman on the radio saying what he had said, and only holding back the bases where he had been, of course I have no way of knowing what else he's holding back. I would think it would be time for the men in black to come and get Dan and dip him in something until he decided not to talk anymore.
 
 [01:52:59] Dan Sherman:  
-Well, that's You know, I constantly, every single day, think of that. I really do, and my wife thinks about it even more. But I don't think that that should be something that stops me from coming out because, and this goes back to a little bit what I was saying earlier. I'm I think I'm the first person that has actually gotten out of the military and Preserve Destiny. So I'm probably the first opportunity that anybody has had to speak of it, you know, not being communicate or not being in the military anymore.
+Well, that's-
+
+[01:53:00] Art Bell:  
+Or couldn't talk anymore.
+
+[01:53:01] Dan Sherman:  
+You know, I constantly, every single day, think of that. I really do, and my wife thinks about it even more. But I don't think that that should be something that stops me from coming out because, and this goes back to a little bit what I was saying earlier. I'm I think I'm the first person that has actually gotten out of the military and Preserve Destiny. So I'm probably the first opportunity that anybody has had to speak of it, you know, not being communicate or not being in the military anymore.
 
 [01:53:35] Art Bell:  
 How much of the story that you have told this morning? No, let me rephrase that. How much are you on? What percentage of the story are you unable to tell?
@@ -1511,7 +1529,13 @@ It is, and I'm back again, and my guest is Dan Sherman. And a funny thing has be
 Of course I do. Okay. My BS meter would be pegged too.
 
 [02:08:38] Art Bell:  
-Yeah, but it's come off the peg and it's down there somewhere now, and I'm beginning to become more and more interested. You took some pills, huh? Mm-hmm. Was this an ongoing thing? Did you take them only once, twice, or every week, month, what?
+Yeah, but it's come off the peg and it's down there somewhere now, and I'm beginning to become more and more interested. You took some pills, huh?
+
+[02:08:50] Dan Sherman:  
+Mm-hmm.
+
+[02:08:51] Art Bell:  
+Was this an ongoing thing? Did you take them only once, twice, or every week, month, what?
 
 [02:08:57] Dan Sherman:  
 In school, I took them every day that I went to school on weekends. And when I was at my first base, my second base, I actually took them when I was at work. I never took them when I was at home because I couldn't take them home. They were supposed to stay or reside at my workspace.

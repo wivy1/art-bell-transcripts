@@ -317,7 +317,13 @@ Turn the corner. In other words, from phone freaking and messing around in schoo
 Oh yeah. Well, you know, I start you know started more hacking into the phone company because at the time I was definitely interested in phone phreaking. Then I took the ability of learning about computer systems to breach Pacific Bell and General Telephones computer networks and gain control of you know what you know phone company switches, if you will. So basically, had the ability to do anything with anybody's phone service in you know in California at the time, California, Nevada, and that's kind of what. And we did it not really for any you know not any malicious purposes. It was more for pulling pranks, like changing what they call the line class code in a switch on a phone number. What that did is change the type of service. So you know we'd go in and change you know our friends' home phones to pay phones. Yeah. So every time they'd make a call, say please deposit you know 25¢ to the point of you know, changing their service to a prison phone, so they could only make collect calls.
 
 [00:30:49] Art Bell:  
-And I also seem to recall that phone freaks would get together on dead trunks and they would speak with each other. Now I only know these things, of course, because I've interviewed so many people like you. And please, folks, don't call yet. They're calling now, and I we're not ready for calls. But anyway, so there would be like party line conversations between phone freaks. All right.
+And I also-
+
+[00:30:50] Kevin Mitnick:  
+And just doing this type of stuff.
+
+[00:30:51] Art Bell:  
+Seem to recall that phone freaks would get together on dead trunks and they would speak with each other. Now I only know these things, of course, because I've interviewed so many people like you. And please, folks, don't call yet. They're calling now, and I we're not ready for calls. But anyway, so there would be like party line conversations between phone freaks. All right.
 
 [00:31:14] Kevin Mitnick:  
 Yeah, I remember those days.

@@ -329,10 +329,10 @@ If Comet Hale-Bopp is not the long-tailed comet, and I must say that's a possibi
 All right, Alan Hale and others. Alan Hale, being the co-discoverer of the comet, has said, particularly Alan Hale, I guess, that as the comet grows closer, all of this mania will increase, and he thinks it's nothing but rumors and mythology, and frankly, a bunch of baloney, cooked up. Literally, he will say, cooked up for you know whatever reason, sensationalist reason, and I'm sure that you get some of that too, and I wonder how you would answer somebody like that.
 
 [00:46:33] Robert Morning Sky:  
-I have been inundated with letters and phone calls and faxes with interpretations of what the comet Hale-Bopp is, and I'm sure that you have probably infinitely more numbers than I do. However, many
+I have been inundated with letters and phone calls and faxes with interpretations of what the comet Hale-Bopp is, and I'm sure that you have probably infinitely more numbers than I do. However-
 
 [00:46:46] Art Bell:  
-Many,
+Many, many.
 
 [00:46:47] Robert Morning Sky:  
 I am trying to be very, very cautious here, as I did a moment ago, and in this report that we're going to be issuing on the companion figure here on Friday, I am presenting the evidence and saying, folks, you take a look at it, you make a call. I will admit again, I am not an astronomer. That makes. I am, and as you and others, we are subject to what we are being told. There are certainly extraordinary circumstances around surrounding Hale-Bopp, which the astronomers, the professionals, including the Hale-Bopp people, are telling us. And we have extraordinary circumstances surrounding, and perhaps it's a coincidence that the Hubble telescope has not been studying the comet Hale-Bopp. What an extraordinary event! And yet it's not being monitored. And if it is, I'm sure you heard it too. Why have we not seen new photographs? Why do we not have updates from something? I mean, I would think that simply focusing and a handful of shots at the comet Hale-Bopp would once and for all lay to rest all of what is being said, but it isn't being done.

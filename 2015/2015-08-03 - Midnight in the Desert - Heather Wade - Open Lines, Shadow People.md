@@ -784,13 +784,13 @@ Wow, I'm sorry to hear that.
 Yeah.
 
 [01:03:44] Art Bell:  
-And I
+And I appre-
 
 [01:03:45] Caller 8 (Cameron):  
-Take the time to look into them when you're not busy.
+If you'll take the time to look into them when you're not busy.
 
-[01:03:48] Art Bell:  
-Thank you very, very much for the call. When I'm not busy, goodness, when is that? When you do a radio program, you're pretty busy a lot of the time. Going outside the country, I think to Ireland. Hello there.
+[01:03:47] Art Bell:  
+All right. Thank you very, very much for the call. When I'm not busy, goodness, when is that? When you do a radio program, you're pretty busy a lot of the time. Going outside the country, I think to Ireland. Hello there.
 
 [01:04:05] Caller 9 (Liam):  
 My name's Liam, I'm calling from Cork, Ireland. Correct.
@@ -1589,7 +1589,19 @@ You gotta love that. Hi everybody, I'm Art Bell, and this is Midnight in the Des
 Oh yeah.
 
 [01:48:00] Art Bell:  
-Oh yeah, just like that, huh? Yeah. Okay. Yeah. You're definitely a time traveler?
+Oh yeah, just like that, huh?
+
+[01:48:03] Caller 20:  
+Yeah.
+
+[01:48:04] Art Bell:  
+Okay.
+
+[01:48:04] Caller 20:  
+Um, yeah.
+
+[01:48:05] Art Bell:  
+You're definitely a time traveler?
 
 [01:48:08] Caller 20:  
 Without a doubt, Art, I am a time traveler.
@@ -2253,7 +2265,7 @@ I'm here. My name is Carlin. I'm from Ireland.
 Oh, Carlin, your Skype says Ido.
 
 [02:20:02] Caller 28 (Carlin):  
-Oh, I do not know. Yes, sorry, yeah, it's a silly name. I do not know because
+Oh, I do not know. Yes, sorry, yeah, it's a silly name. I do not know because I generally don't-
 
 [02:20:07] Art Bell:  
 It doesn't really say that, though. It says Ido space N O T K N O W. I get it now. I do not know.

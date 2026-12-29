@@ -1766,7 +1766,13 @@ Yeah, when I've found that when people have this ability to take spiritual energ
 Yeah, I've noticed that too.
 
 [02:37:02] Mark Macy:  
-And then you give the camera back to that person, like recharges that ability within it. Uh huh. Kind of interesting how certain people have that ability.
+And then you give the camera back to that person, like recharges that ability within it.
+
+[02:37:05] Caller 11:  
+Uh huh.
+
+[02:37:06] Mark Macy:  
+Kind of interesting how certain people have that ability.
 
 [02:37:08] Caller 11:  
 Yeah, and I believe it's a skill that can be trained and learned, as we, as some of our guests, the people who talk about the different protocols you need to learn for remote viewing and so forth. Yeah, Jose Silva's been teaching that for God for years, in the '60s. But anyway, the thing is, I got on that line of research with the photographic evidence through researching EVP, electronic voice phenomena, and the Father Ernetti time camera. Father Ernetti was a priest.

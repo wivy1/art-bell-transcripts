@@ -110,7 +110,7 @@ Right.
 And everything I've read in every science journal, every story has suggested that Alaska is in big trouble, disproportionately big trouble compared to the rest of the world right now. Is that fair?
 
 [00:14:00] Nicholas J. Begich:  
-That's a fair statement. In fact, you know we're the canary in the coal mine is literally what we are in Alaska.
+That's a fair statement. In fact, you know we're the canary in the coal mine is literally what we are in Alaska in terms-
 
 [00:14:08] Art Bell:  
 So how's the canary doing? What's going on up there?

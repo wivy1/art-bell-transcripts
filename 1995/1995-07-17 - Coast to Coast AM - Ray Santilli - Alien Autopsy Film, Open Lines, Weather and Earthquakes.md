@@ -1924,7 +1924,11 @@ Why are we doing this?
 [01:51:16] Caller 26 (Casey):  
 Well, they just want to put it to rest once and for all whether or not it was really him. One of our local newsmen erroneously called him Jesse Jackson today.
 
-Uh-huh. So, and I feel the same about Warren Christopher as you do.
+[01:51:28] Art Bell:  
+Uh, hmm.
+
+[01:51:30] Caller 26 (Casey):  
+So, and I feel the same about Warren Christopher as you do.
 
 [01:51:33] Art Bell:  
 Really? I- there's something about that guy. God, he's just nothing but a mouthpiece, a tool. It's like he has no original thought. What he says about Bosnia makes me sick. Our policy about Bosnia makes me sick. I suppose you could say he's saying what he should say. It's what the president feels, but it's disgusting.

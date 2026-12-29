@@ -1574,14 +1574,20 @@ I wonder what kind of car hit me.
 [02:23:01] Caller 1:  
 Well, okay, okay, okay. See, I got you. You're that's good.
 
+[02:23:06] Art Bell:  
+Probably a Geo Metro.
+
+[02:23:06] Caller 1:  
+You need to want to know.
+
 [02:23:07] Art Bell:  
 Probably a Geo Metro.
 
 [02:23:08] Caller 1:  
-Okay. Well, I
+Okay, well-
 
 [02:23:09] Art Bell:  
-Went right over my middle. Thump.
+Went right over my middle. Thump thump.
 
 [02:23:09] Caller 1:  
 You need to want to know. That's very important.

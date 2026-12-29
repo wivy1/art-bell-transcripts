@@ -389,13 +389,13 @@ Well, that is the prime question being asked today. And Catholics will say when 
 Well, Father, if this is happening to the church, yes, and if the need for exorcisms has arisen 800%,
 
 [00:36:39] Malachi Martin:  
-I know. I know. You can picture our difficulty. Then
+I know. I know. You can picture our difficulty, Art.
 
 [00:36:41] Art Bell:  
-You've got
+Then I-
 
-[00:36:42] Malachi Martin:  
-The picture.
+[00:36:41] Malachi Martin:  
+You've got, you've got the picture.
 
 [00:36:42] Art Bell:  
 I picture a war underway, one that at least at present we don't seem to be winning.
@@ -1691,7 +1691,19 @@ And and the angel Azazel, and how
 Azazel.
 
 [02:27:30] Caller 3:  
-Yes, in the newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis basically corrupted all species. The angel Now, would that not be a a answer for things like dinosaurs?
+Yes, in the newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis- basically corrupted all species. The angel
+
+[02:27:44] Malachi Martin:  
+That's right.
+
+[02:27:44] Caller 3:  
+Misgenated with them.
+
+[02:27:46] Malachi Martin:  
+That's right. That's right.
+
+[02:27:47] Caller 3:  
+Now, would that not be a a answer for things like dinosaurs?
 
 [02:27:56] Malachi Martin:  
 That's right.
