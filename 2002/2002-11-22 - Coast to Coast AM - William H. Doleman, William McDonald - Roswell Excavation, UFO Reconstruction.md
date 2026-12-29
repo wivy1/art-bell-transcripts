@@ -1316,10 +1316,16 @@ Len Stringfield was an Army intelligence officer in a C-47 Skytrain over Iwo Jim
 But there are things that you can tell about a person's voice when they're talking to you when they're telling you something.
 
 [01:40:33] William McDonald:  
-Oh, it's the profound truth, the tone. Because the reaper's fifteen minutes away, they can practically see the face of God. Most people aren't, no matter what their national security oath might have been, never lie. At the time of death,
+Oh, it's the profound truth, the tone. Because the reaper's fifteen minutes away, they can practically see the face of God. Most people, Art, no matter what their national security oath might have been, never lie.
+
+[01:40:47] Art Bell:  
+He-
+
+[01:40:47] William McDonald:  
+At the time of death.
 
 [01:40:49] Art Bell:  
-He knew he was dying. There was no-
+He knew he was dying. There was no question.
 
 [01:40:51] William McDonald:  
 Oh, absolutely! The lung cancer had been killing him for a long time, and lung cancer, Art, is one of the most painful ways to go.

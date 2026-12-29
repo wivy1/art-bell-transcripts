@@ -2267,7 +2267,13 @@ I see.
 Bootstrapcox.
 
 [01:47:35] Art Bell:  
-Surely you have run this idea by some men of some level of science, yes?
+Surely you have run this idea by some men of some level of
+
+[01:47:42] James Cox:  
+Yes.
+
+[01:47:42] Art Bell:  
+Of science, yes?
 
 [01:47:43] James Cox:  
 I've had anti-gravity conferences up here in Reno at the public library for the last two three years, and I haven't had one since the year 2000. And we've had some physics professors from UNR.

@@ -242,7 +242,13 @@ I have no idea what R.J. Reynolds has concluded, but there's been a-
 Do you think it's possible that with shrinking U.S. markets, R.J. Reynolds is contemplating galactic infestation?
 
 [00:25:09] Peter Gersten:  
-I see. You think that they might be appealing to the aliens? Well, they were stroking them on one hand.
+I see. You think that they might be appealing to the aliens?
+
+[00:25:12] Art Bell:  
+Well-
+
+[00:25:13] Peter Gersten:  
+They were stroking them on one hand.
 
 [00:25:15] Art Bell:  
 Well, it could be a big market, Peter.
@@ -1970,7 +1976,13 @@ Yeah.
 I'm in agreement with you. I mostly disagree with that very strict creationist biblical view of things, and you know maybe I'm going to burn and you are too for that.
 
 [01:58:00] Caller 7:  
-No, I go by the Bible, not by the pulpit.
+No, I go by the Bible.
+
+[01:58:02] Art Bell:  
+If they're right.
+
+[01:58:02] Caller 7:  
+Not by the pulpit.
 
 [01:58:03] Art Bell:  
 Well,

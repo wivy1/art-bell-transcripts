@@ -1782,7 +1782,13 @@ Nothing at all. It is simply just another expression of love.
 Yeah, and I felt when I was in there, I felt like I lived there before.
 
 [01:57:55] Patrick Quirk:  
-You have, actually, you've seen a picture, a glimpse of what home basically looks like.
+You have.
+
+[01:57:56] Art Bell:  
+Uh-huh.
+
+[01:57:56] Patrick Quirk:  
+Actually, you've seen a picture, a glimpse of what home basically looks like.
 
 [01:58:01] Art Bell:  
 There you are.

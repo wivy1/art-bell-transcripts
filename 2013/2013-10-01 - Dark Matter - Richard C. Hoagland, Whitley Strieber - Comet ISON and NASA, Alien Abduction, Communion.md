@@ -1146,10 +1146,10 @@ Well, listen, you want to be? I can take you down any path you want to go in ter
 Yeah, I see where the UFO community starts to have a problem with what you're saying.
 
 [01:54:56] Whitley Strieber:  
-Oh
+Oh, yeah.
 
 [01:54:57] Art Bell:  
-Yeah, you know when you start mixing souls in with this, we don't aliens.
+And, you know when you start mixing souls in with this, we don't aliens.
 
 [01:55:02] Whitley Strieber:  
 The soul is very unfashionable right now. I mean, the soul is we're meat. We don't we're scientists in the UFO community. We're scientists too. We don't want to talk about souls. Oh God, that's a less they. We want to be believed here. Well, well, if you tell the truth, you can forget being believed. It ain't going to happen.

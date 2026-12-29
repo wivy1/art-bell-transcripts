@@ -1100,7 +1100,7 @@ Where are you physically right now?
 Physically, I'm in Tucson, Arizona.
 
 [01:07:32] Art Bell:  
-Tucson, Arizona, huh? Well, tell me, did you hear about this mess in the West?
+Tucson, Arizona, huh? Well, tell me, did you hear about this mess in the West today?
 
 [01:07:39] Warren Faidley:  
 Yes, I sure did. We had some of the winds down here, but certainly not the intensity that you guys had up there.
@@ -1550,7 +1550,13 @@ They can approach some pretty good winds.
 They can, as a matter of fact, here in Tucson. Back, I believe, was in the '40s or '50s. A military cargo plane crashed after it flew into one. So they can be strong. I've heard winds that can reach 40, 50, maybe 60 miles per hour. I'm sure there's exceptions that have gone even higher than that.
 
 [01:48:18] Art Bell:  
-Yes, and you go from dead still to 60 miles an hour, boom, like that, and it just passes over. I just five zillion questions.
+Yes, and you go from dead still to 60 miles an hour, boom, like that.
+
+[01:48:23] Warren Faidley:  
+Absolutely.
+
+[01:48:23] Art Bell:  
+And it just passes over. I just five zillion questions.
 
 [01:48:30] Warren Faidley:  
 The note about dust devils. We were talking earlier about my first chases after the flood. I chased. I then moved on to dust devils, so it was kind of interesting. You brought that up.
@@ -1916,10 +1922,16 @@ Now this should be getting to get very interesting, Warren. You mentioned a phra
 You know, the elements that help create the large storm systems, like the Perfect Storm, for example, it's really a timing of elements coming together at the right time. Whether you're talking about your the wind you had today, or the perfect storm, you know it's like a machine. Everything has to work at the right time and come together at the right place to create,
 
 [02:33:09] Art Bell:  
-Or the wrong way, depending on your-
+Or the wrong way, depending on your point of view.
 
 [02:33:11] Warren Faidley:  
-The wrong way, correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Actually, it would be today. It would be Tuesday for portions of across Minnesota, western Wisconsin, northwestern Iowa.
+The wrong way, correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Actually, it would be today. It would be Tuesday.
+
+[02:33:21] Art Bell:  
+For?
+
+[02:33:22] Warren Faidley:  
+For portions of across Minnesota, western Wisconsin, northwestern Iowa.
 
 [02:33:28] Art Bell:  
 So all that heat is about to explode.
@@ -2540,10 +2552,10 @@ I would say so. You know, there's
 So that means there's 40% or 50% they don't understand.
 
 [03:18:35] Warren Faidley:  
-Absolutely, because there's still a lot of tornadoes that are produced in storms that you wouldn't think so.
+Absolutely, because there's still a lot of tornadoes that are produced in storms that you wouldn't think so. But again-
 
-[03:18:40] Art Bell:  
-But again, in other words, there could be some physics that are at work that they don't yet know about.
+[03:18:41] Art Bell:  
+So in other words, there could be some physics that are at work that they don't yet know about, right?
 
 [03:18:48] Warren Faidley:  
 I don't know if it's so much of physics involved as some of the mechanisms which may actually lead to the formation of a tornado. I think they're very close to unlocking it. A couple of researchers in Norman, Oklahoma, I think, are very close to figuring out. But one of the problems is why doesn't the perfect storm produce a tornado? And they've done.
@@ -2828,7 +2840,7 @@ What are those, Warren?
 Well, it depends. You know, the it depends on what kind of winds you're talking about. This winds from like you had today, which aren't necessarily associated with a convective type storm system, that are more associated with a low pressure system, are winds that are associated with a storm. You know, there's all kinds of complexities involved. In again, we were talking earlier about the microbursts being very narrow. You know, maybe less than 3 miles in width. It just depends on the type of storm or what's generating those winds. And I don't know specifically what he was referring to.
 
 [03:42:17] Art Bell:  
-Well, I've seen meteorologists say the jet stream touched down. That has been happening, hasn't it?
+All right. Well, I've seen meteorologists say the jet stream touched down. That has been happening, hasn't it?
 
 [03:42:25] Warren Faidley:  
 Well, I don't think technically that would be the correct way to phrase it because you know the jet stream is a term again used for those winds generally around you know 30,000 feet. What? Although there's different levels, but

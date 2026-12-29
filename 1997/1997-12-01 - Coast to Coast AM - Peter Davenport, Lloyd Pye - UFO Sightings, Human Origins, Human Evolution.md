@@ -2180,7 +2180,13 @@ I am. This is Jason in Encinitas.
 Yes.
 
 [03:22:15] Caller 23 (Jason):  
-Good question for you, Lloyd. All right. I'm. I'm not sure if I heard you mention this earlier. You heard. I heard you mention Nibiru.
+Good question for you, Lloyd.
+
+[03:22:16] Lloyd Pye:  
+All right.
+
+[03:22:16] Caller 23 (Jason):  
+I'm not sure if I heard you mention this earlier. You heard. I heard you mention Nibiru.
 
 [03:22:20] Lloyd Pye:  
 Uh-huh.

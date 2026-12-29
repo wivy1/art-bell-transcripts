@@ -1108,13 +1108,19 @@ Yes, yes.
 And yet, when we enter the world of quantum physics, two particles, without respect to any measurement of time at all, can react. And that just throws me off completely. And I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
 
 [01:48:38] T. Lee Baumann:  
-No,
+Oh, he was.
 
 [01:48:38] Art Bell:  
-He was spooky. I think it was spooky action at a distance. Exactly,
+Spooky. I think it was spooky action at a distance or some-
+
+[01:48:43] T. Lee Baumann:  
+Exactly.
+
+[01:48:44] Art Bell:  
+Something like that.
 
 [01:48:44] T. Lee Baumann:  
-Exactly. Something you know, quantum physics is so complicated and just so bizarre that we as humans-well, it took me 20 years to lend any credence to those concepts at all because they were just so fantastic. And that's what troubles so many people when I give my talks is the fact that if it's the first time that they have ever heard these concepts, you just can't buy them. They're just too ludicrous. It certainly took me 20 years, and that's not an extreme exaggeration at all. It took me 20 years to put and accept these concepts as being factual. You know, I would read about a study one day, and it would make perfect sense right at that time. The next morning, I'd wake up and review what I had just read, and it all of a sudden it didn't make any sense again. And I would have to go back and review it. Those concepts are just so challenging.
+Exactly. You know, quantum physics is so complicated and just so bizarre that we as humans-well, it took me 20 years to lend any credence to those concepts at all because they were just so fantastic. And that's what troubles so many people when I give my talks is the fact that if it's the first time that they have ever heard these concepts, you just can't buy them. They're just too ludicrous. It certainly took me 20 years, and that's not an extreme exaggeration at all. It took me 20 years to put and accept these concepts as being factual. You know, I would read about a study one day, and it would make perfect sense right at that time. The next morning, I'd wake up and review what I had just read, and it all of a sudden it didn't make any sense again. And I would have to go back and review it. Those concepts are just so challenging.
 
 [01:49:48] Art Bell:  
 Well, they are. Where does your research go now? Where does it go from here, Doctor?

@@ -149,10 +149,10 @@ Air traffic control manager.
 Yes, and he works at a major metropolitan airport in the Northeast.
 
 [00:12:12] Art Bell:  
-All right. Is he the first person you connected with on that day?
+All right. Is he the first person you connected with?
 
 [00:12:19] Tiffany Brendt:  
-No.
+On that day, no.
 
 [00:12:20] Art Bell:  
 No. So you had to go fishing around a little bit. What kind of answers did you get from the first people you called?

@@ -626,8 +626,11 @@ Yeah, yeah. What's the point? The point is you want to spread your seed, so to s
 [01:13:32] Art Bell:  
 Right. Well, she doesn't want a thing to do with it, though. Right?
 
+[01:13:33] David Jacobs:  
+I guess.
+
 [01:13:35] David Jacobs:  
-They- I'm sorry. Say that again.
+No. They- I'm sorry. Say that again.
 
 [01:13:38] Art Bell:  
 I said she wouldn't want a thing to do with it.
@@ -1276,10 +1279,13 @@ Yes. The question is: What if the professor is a defector of theirs?
 Actually, not such a crazy question in a way, Professor.
 
 [02:16:37] David Jacobs:  
-If I'm a defector,
+If I'm a defector?
 
 [02:16:39] Art Bell:  
 Yeah. If you're in essence a defector of theirs, I mean,
+
+[02:16:39] David Jacobs:  
+Okay.
 
 [02:16:47] David Jacobs:  
 Who me?

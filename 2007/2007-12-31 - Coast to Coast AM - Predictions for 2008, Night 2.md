@@ -220,7 +220,13 @@ Very same to you. New Year's now, of course, on the East Coast, swinging toward 
 Yeah. Okay, you ready for my prediction?
 
 [00:13:48] Art Bell:  
-No, wait a minute! I just screwed that up. It's already in the Midwest, headed toward the Mountain States now. All right, number 61. Go ahead.
+No, wait a minute! I just screwed that up. It's already in the Midwest, headed toward the Mountain States now.
+
+[00:13:53] Caller 3 (Bill):  
+That's right.
+
+[00:13:53] Art Bell:  
+All right, number 61. Go ahead.
 
 [00:13:55] Caller 3 (Bill):  
 61\. It's a business prediction, and I think a lot of people will make this, but I'm going to predict RIM, Research In Motion, the makers of the BlackBerry, will hit $2 billion in sales revenue in 2008.
@@ -660,7 +666,13 @@ Yes, hello. I have a prediction about Iran that if they don't have a nuclear wea
 Well, I know that Russia is currently assisting them in constructing a nuclear reactor. In fact, I think they're about to ship the nuclear fuel to Iran, and we're trying to get them not to do it. But if they do get a reactor going, eventually, of course, they'll have enough high grade to construct a bomb. And you're absolutely right; it's very unlikely that Iran or any other country would directly attack this country with a nuclear weapon, but they would give it to somebody who would.
 
 [00:34:18] Caller 12 (Maxine):  
-Yes, that's what I was thinking myself. And well, they don't have a good you know look at Ahmadinejad. He could give it to anybody, and so it could be a real problem. We'll all find out. Sometimes that's my prediction.
+Yes, that's what I was thinking myself. And well, they don't have a good you know look at Ahmadinejad. He could give it to anybody, and so it could be a real problem.
+
+[00:34:35] Art Bell:  
+All right.
+
+[00:34:35] Caller 12 (Maxine):  
+We'll all find out sometime. That's my prediction.
 
 [00:34:38] Art Bell:  
 Number 69.
@@ -2073,7 +2085,13 @@ Well, no, I'm saying finding an exoplanet that after using your different scient
 Right. That still wouldn't tell you that there's life. It might tell you life is likely.
 
 [01:43:18] Caller 41 (Jerry):  
-Yeah, you got a point. You're absolutely right. But I mean, it would be the first shred of evidence, and I think it's going to happen soon.
+Yeah, you got a point. You're absolutely right.
+
+[01:43:20] Art Bell:  
+Mm-hmm. All right.
+
+[01:43:21] Caller 41 (Jerry):  
+But I mean, it would be the first shred of evidence, and I think it's going to happen soon.
 
 [01:43:25] Art Bell:  
 Well, you're on to something with SETI. You know, they're really embarking on a big new project here, and they're going to be able to look at what they've not been able to look at previously many, many times greater. So we'll see. Cross fingers, knock on pressed wood. Thank you very much. It's prediction number 96.
@@ -2798,10 +2816,10 @@ Right. I don't know. Somehow the gravitational pull from Mars will deflect it.
 All right. So it hits California. Let's see. That would be a Tunguska size event. Pretty big.
 
 [02:20:12] Caller 57:  
-Yeah.
+Yeah. Unfortunately.
 
-[02:20:12] Art Bell:  
-Unfortunately. All right. Well, I very much appreciate the call, and yet another negative prediction. This time for California. California does suffer a lot, with the fault line and all. First-time caller line. You're on the air. Hi.
+[02:20:13] Art Bell:  
+Mm-hmm. All right. Well, I very much appreciate the call, and yet another negative prediction. This time for California. California does suffer a lot, with the fault line and all. First-time caller line. You're on the air. Hi.
 
 [02:20:26] Caller 58 (Dan):  
 Hi, Art. This is Dan from California.
@@ -3206,7 +3224,13 @@ But I hope I'm not right. I hope we're not right.
 If that really happens, sir, what do you think the city fathers would do?
 
 [02:32:29] Caller 65 (Stephen):  
-Art, if this has been in the works for five or six years now, they kind of knew it was coming. Atlanta's growing by the rate of about a half a million people a year, and I'm down south, about 100 miles south, so we're okay down here. We've got four reservoirs in between Atlanta and us, but the water that runs the Apalachicola River, you know, runs right down through Columbus down to Chattahoochee.
+Art, if this has been in the works for five or six years now, they kind of knew it was coming. Atlanta's growing by the rate of about a half a million people a year.
+
+[02:32:43] Art Bell:  
+Mm-hmm.
+
+[02:32:43] Caller 65 (Stephen):  
+And I'm down south, about 100 miles south, so we're okay down here. We've got four reservoirs in between Atlanta and us, but the water that runs the Apalachicola River, you know, runs right down through Columbus down to Chattahoochee.
 
 [02:32:59] Art Bell:  
 Right.

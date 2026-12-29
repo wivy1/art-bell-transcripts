@@ -745,10 +745,10 @@ When you went back to reread what you had written, you know, sometimes I've woke
 It not only made sense; it made such perfect sense that actually, when it did ultimately become a book, what you see in the book is exactly what I wrote with no editing, no changes, no alterations whatsoever from the original writing.
 
 [01:35:52] George Noory:  
-Wow, that's something. Just laid it right out there. Just had it all retyped, and that's it.
+Wow, that's something. Just laid it right out there. Just had it all retyped, and-
 
 [01:35:58] Neale Donald Walsch:  
-I had it all typed up by a stenographer because I thought I'm you know I'm going to test, but it was many months after I received that information. This will one day become a book that I had the courage really to even hand these typewritten, I mean these handwritten pages to a stenographer who I happened to run across in my daily work, and I said you know what you do stenography? She said yeah. I said do you do like transcribe?
+That's it. I had it all typed up by a stenographer because I thought I'm you know I'm going to test, but it was many months after I received that information. This will one day become a book that I had the courage really to even hand these typewritten, I mean these handwritten pages to a stenographer who I happened to run across in my daily work, and I said you know what you do stenography? She said yeah. I said do you do like transcribe?
 
 Can you take someone's handwritten notes and turn them into? He said oh yeah I do that all the time. But what kind of notes do you have? I said well it's a book. I expected her to laugh of course because everybody has a book.
 

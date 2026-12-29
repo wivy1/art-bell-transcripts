@@ -1361,7 +1361,13 @@ What have you actually created? I understand you're using the rotating magnetics
 What we created was let's just say it's an area within space where within that area, and it's a spherical field. Within that spherical field is an area where time rates will pass slower or faster, depending on how we set up the field.
 
 [01:22:09] Art Bell:  
-Good Lord, what sustains this field after you backed off your power levels? In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
+Good Lord, what sustains this field after you've backed off your power levels?
+
+[01:22:18] David Anderson:  
+Well-
+
+[01:22:18] Art Bell:  
+In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
 
 [01:22:29] David Anderson:  
 Well, it's the sustaining part of it is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the lasers that are using to you know maintain that we use to maintain the field. We have an array, as I mentioned, of 12 of them around the field today,
@@ -1813,7 +1819,19 @@ No, no, the no, no, no. The answer is once you move inside that field, you're th
 Yes,
 
 [01:54:40] David Anderson:  
-Is moving through time faster than outside, or slower time rate. If we put you in that field and retard the time rate, so in two days, three years passes on the outside. Yes, you're going to come out age two days.
+Is moving through time faster than outside,
+
+[01:54:46] Art Bell:  
+Right.
+
+[01:54:46] David Anderson:  
+Or slower time rate. If we put you in that field and retard the time rate, so in two days, three years passes on the outside.
+
+[01:54:51] Art Bell:  
+Yeah. Yes.
+
+[01:54:52] David Anderson:  
+You're going to come out age two days.
 
 [01:54:54] Art Bell:  
 Do you remember the H.G. Wells time machine movie?
@@ -2368,7 +2386,7 @@ Trust me see the movie. The question is as follows: perhaps before we're able to
 I believe, yes. I do. I believe that across long distances of time if I can say it that way yes that communication especially communication to the past would be achieved prior to actually sending a mass to the past meaning you know a person a ship or something like that
 
 [02:26:58] Art Bell:  
-Yes yes because of the problems inherent in biological transfers.
+Yes. Yes. Yes, because of the problems inherent in biological transfers.
 
 [02:27:03] David Anderson:  
 Exactly.

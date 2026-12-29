@@ -300,13 +300,13 @@ Yes, sir.
 Cool. All right. You ready to copy my address?
 
 [00:27:07] Caller 4:  
-Pen in hand.
+Pencil in hand.
 
 [00:27:09] Art Bell:  
 It's Art Bell, of course. P.O. Box 4755 in Pahrump. That's P-A-H-R-U-M-P.
 
 [00:27:22] Caller 4:  
-Been there.
+Been through there.
 
 [00:27:23] Art Bell:  
 Been there, huh?

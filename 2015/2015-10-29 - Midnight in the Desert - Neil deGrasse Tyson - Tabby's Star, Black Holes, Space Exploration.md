@@ -222,7 +222,13 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA.
 We are honored this night with the presence of Dr. Neil deGrasse Tyson. And I guess my pre-show notes just can't be right. Judging from what I've heard, I mean, it says here that he was prepared to come on tonight and completely reverse his position on the frequent transit in our atmosphere of UFOs. So, I guess I was wrong about that, Doctor.
 
 [00:27:54] Neil deGrasse Tyson:  
-Hey, hey. So you're putting words in my mouth. Is that what you're doing?
+Hey.
+
+[00:27:54] Art Bell:  
+Hey.
+
+[00:27:56] Neil deGrasse Tyson:  
+So you're putting words in my mouth. Is that what you're doing?
 
 [00:28:02] Art Bell:  
 No, I'm kidding. I know that you're not a real UFO kind of guy. So,
@@ -264,7 +270,7 @@ A hundred million guns in the United States would greet him first. Then we'll ha
 Yeah, that's right. I'm afraid. Yep. All right, let's move on to other things. So much while we're still while we quite have not left alien life. The big question is: Is it your view that somewhere out there, almost unquestionably, there is life?
 
 [00:30:03] Neil deGrasse Tyson:  
-Well, the way you have to approach that is not saying yes or no. You just have to sort of assess likelihoods, and so
+Well, the way you have to approach that is not saying yes or no. You just have to sort of assess likelihoods, and so if you look at Earth-
 
 [00:30:13] Art Bell:  
 How about probability?

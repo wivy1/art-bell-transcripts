@@ -627,7 +627,19 @@ Absolutely, 100% of the time. Bottom line,
 100% of the time.
 
 [01:16:10] Courtney Brown:  
-Well, what we're saying is the following: Like when you ride a bicycle, you fall down in the beginning. So you can you say, well, is that bicycle going to be stable 100% of the time? Well, in the beginning, you fall down. But you know, look at the Olympic bicyclists. You know, it's a very rare day on it's a very rare moon whenever they fall down off a bicycle, you know they're good at it. So the point is, when people do everything that we say that we have, that that we tell them to do, you know, it may be in the future that we'll find out that you know certain percentages of the targets don't work very well. But the reality is, when people become professional using this stuff, we don't, and they don't, and there's no gross mistakes being made in the procedures. We don't have a single case yet where people have completely gone off target.
+Well, what we're saying is the following: Like when you ride a bicycle, you fall down in the beginning. So you can you say, well, is that bicycle going to be stable 100% of the time? Well, in the beginning, you fall down. But you know, look at the Olympic bicyclists.
+
+[01:16:24] Art Bell:  
+Mm-hmm.
+
+[01:16:25] Courtney Brown:  
+You know, it's a very rare day on it's a very rare moon whenever they fall down off a bicycle.
+
+[01:16:31] Art Bell:  
+That's right.
+
+[01:16:32] Courtney Brown:  
+You know, they're good at it. So the point is, when people do everything that we say that we have, that that we tell them to do, you know, it may be in the future that we'll find out that you know certain percentages of the targets don't work very well. But the reality is, when people become professional using this stuff, we don't, and they don't, and there's no gross mistakes being made in the procedures. We don't have a single case yet where people have completely gone off target.
 
 [01:16:57] Art Bell:  
 That's quite a claim.
@@ -642,7 +654,19 @@ Diagnostics?
 But- but for very complicated diagnostics where you don't have the foggiest reason idea of what to do next, Doctors can use it and actually come up with very, very important information about what's wrong with people.
 
 [01:18:06] Art Bell:  
-This is really remarkable. All right, let me take you in a sort of a side direction for just one moment. Having established what you can do scientifically, and I think you have established that, let me ask you about ethics a little bit. If I were not an ethical person, and I came to you, and I came, and I went through your course, and I went all the way through your course and became very good at what I do, could I not, with my talent, attain great power, great riches, great everything? In other words, use this ability for personal gain. Must I be ethical with it, or is the very process itself driven to an ethical boundary, or stays within an ethical boundary? You see what I'm trying to ask-
+This is really remarkable. All right, let me take you in a sort of a side direction for just one moment.
+
+[01:18:11] Courtney Brown:  
+Oh, sure.
+
+[01:18:12] Art Bell:  
+Having established what you can do scientifically, and I think you have established that, let me ask you about ethics a little bit.
+
+[01:18:21] Courtney Brown:  
+Mm-hmm.
+
+[01:18:22] Art Bell:  
+If I were not an ethical person, and I came to you, and I came, and I went through your course, and I went all the way through your course and became very good at what I do, could I not, with my talent, attain great power, great riches, great everything? In other words, use this ability for personal gain. Must I be ethical with it, or is the very process itself driven to an ethical boundary, or stays within an ethical boundary? You see what I'm trying to ask-
 
 [01:19:01] Courtney Brown:  
 Right.

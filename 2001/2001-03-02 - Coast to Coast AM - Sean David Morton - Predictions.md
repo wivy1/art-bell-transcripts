@@ -626,7 +626,13 @@ I don't think I'd believe that.
 If it does, that's the worst case scenario. The worst case scenario is that if the Nasdaq goes down to 1,700, and this is once again a word that we're in a six week from now, through March to the beginning of April, and I see the actual bottom of the Nasdaq coming about 1,789, about the 15th of April or so. So you're going to see a downward slide of the Nasdaq. You're then going to, and this is the worst case scenario.
 
 [00:56:44] Art Bell:  
-All right. Well, then let's hope it's not. Here's the best case scenario. Yeah. Give me the best case.
+All right. Well, then let's hope it's not tech doomsday.
+
+[00:56:46] Sean David Morton:  
+Here's, here's the best case scenario.
+
+[00:56:47] Art Bell:  
+Yeah. Give me the best case.
 
 [00:56:48] Sean David Morton:  
 The best case scenario for this is going to be the Nasdaq will bounce off the barrier resistance line of 1,789, and if it goes to 1,789 and then starts to go sideways, in other words, through April and May,
@@ -1337,7 +1343,13 @@ You know, I don't know. I know that this is the first time that we've seen snow 
 But you know, his question, Sean, really is a good one, and I know you can't really answer it. But why would our own government screw with our weather, which would screw with our economy, and you know, shooting yourself in the foot? I mean, why would we? What possible reason and motive would we have for doing that?
 
 [02:15:28] Sean David Morton:  
-Exactly. I have no idea, other than they maybe just you know don't know their own strength that they're testing you know a Star Wars platform. I mean, you know, HAARP is used for a lot of different things. It's not just used to mess up the weather. It's used for you know long-range satellite. You can blow satellites out of the sky with this thing. You can create basically lenses in the upper atmosphere. It actually hardens pockets of the atmosphere, so you can then bounce things off it, like microwaves or various types of transmission. I know, I know. You know, it does a whole lot of different things, and we're on a war footing now, where we're getting ready to either go in back into Iraq or back into you know a very heavy war footing in the Middle East. And these are just weapons of mass destruction that, on an electromagnetic frequency, that are being tested. That unfortunately, because it is in Alaska, every time they turn this damn thing on.
+Exactly. I have no idea, other than they maybe just you know don't know their own strength that they're testing you know a Star Wars platform. I mean, you know, HAARP is used for a lot of different things. It's not just used to mess up the weather. It's used for you know long-range satellite. You can blow satellites out of the sky with this thing. You can create basically lenses in the upper atmosphere. It actually hardens pockets of the atmosphere, so you can then bounce things off it, like microwaves or various types of transmission.
+
+[02:15:59] Art Bell:  
+I know, I know.
+
+[02:16:01] Sean David Morton:  
+You know, it does a whole lot of different things, and we're on a war footing now, where we're getting ready to either go in back into Iraq or back into you know a very heavy war footing in the Middle East. And these are just weapons of mass destruction that, on an electromagnetic frequency, that are being tested. That unfortunately, because it is in Alaska, every time they turn this damn thing on.
 
 [02:16:22] Art Bell:  
 Yeah, I guess you can't test HAARP underground like nukes.

@@ -795,10 +795,16 @@ Last Cry was a word that was given out to me as I was assembling all the informa
 Right.
 
 [01:13:38] Robert Ghost Wolf:  
-And basically, in the book, I have some prophecies that are given by them, in which grandfather refers to releasing the prophecies and the knowledge to the people of the world. Now, they've tried several times to bring it to the United Nations because, and not just in the last few years, this has been going on for 60 years, where they have tried to go to the UN to present their prophecies about what would happen. We tend to look at them as myth. We tend to look at them as legend. They look at them as a calendar of events to come, and they felt that in the presenting of their prophecies, which are very numerous, there's hundreds of them that need to be understood by us because we now live here. We're now the new Native Americans, and we're talking about landings and interactions with galactic beings that have happened before.
+And basically, in the book, I have some prophecies that are given by them, in which grandfather refers to releasing the prophecies and the knowledge to the people of the world. Now, they've tried several times to bring it to the United Nations because, and not just in the last few years, this has been going on for 60 years, where they have tried to go to the UN to present their prophecies about what would happen. We tend to look at them as myth. We tend to look at them as legend. They look at them as a calendar of events to come, and they felt that in the presenting of their prophecies, which are very numerous, there's hundreds of them that need to be understood by us because we now live here. We're now the new Native Americans, and we're talking about landings and interactions with galactic beings that have happened before. We're talking about-
 
-[01:14:39] Art Bell:  
-We're talking about is this a generally held belief throughout the various tribes? Yes, landings, prior landings, that sort of thing.
+[01:14:41] Art Bell:  
+Is this a generally held belief throughout the various tribes? Beings,
+
+[01:14:51] Robert Ghost Wolf:  
+Yes.
+
+[01:14:52] Art Bell:  
+Landings, prior landings, that sort of thing.
 
 [01:14:54] Robert Ghost Wolf:  
 Absolutely, you can take the prophecies of the Inca, Maya, the Iroquois, the Hopi, and they all seem to start to weave a tapestry. And as you weave the tapestry, it's almost like each one has a certain part of the story. And then as you start to weave the tapestry of all these different prophecies together, you come out to see this magnificent picture, which not only reflects the prophecies of Edgar Cayce, but they also reflect the prophecies of Nostradamus and many of the present Christian philosophies that talk about these times being the end times.
@@ -903,13 +909,10 @@ And these are at least 10,000 years old. We don't know how old beyond that they 
 Is there any way they can actually scientifically date these?
 
 [01:23:02] Robert Ghost Wolf:  
-Yes, and and
+Yes, and, and they did-
 
 [01:23:05] Art Bell:  
-All right.
-
-[01:23:06] Art Bell:  
-Hold that thought. Hold that thought. We're here at the bottom of the hour, so take a break, and we'll be right back. You've got to see these stones. You tell me what you think they look like. It's at `www.artbell.com`. Bottom of the hour from the high desert. This is CBC.
+All right. Hold that thought. Hold that thought. We're here at the bottom of the hour, so take a break, and we'll be right back. You've got to see these stones. You tell me what you think they look like. It's at `www.artbell.com`. Bottom of the hour from the high desert. This is CBC.
 
 [01:23:32] Art Bell:  
 This is Art Bell. Find out what they don't want you to know: government conspiracies, UFOs, aliens, coverups-all these things and more on the Art Bell show. Yes, it's offbeat, it's original, it's always entertaining. In fact, if you like shows like X-Files and Unsolved Mysteries, you're going to like this. So, if you can't sleep, stay up late with me, Art Bell.

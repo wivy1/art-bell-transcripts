@@ -1845,8 +1845,14 @@ What if we use a satellite or something of the sort to kind of project like a tr
 [01:32:22] Art Bell:  
 You mean like Allah speaking in the sky?
 
+[01:32:24] Caller 26 (James):  
+Allah, yes, Allah.
+
+[01:32:25] Art Bell:  
+Yeah.
+
 [01:32:25] Caller 26 (James):  
-Yeah. Sound like Star Trek V if you've seen that.
+Sound like Star Trek V if you've seen that.
 
 [01:32:27] Art Bell:  
 Sure.
@@ -2218,7 +2224,13 @@ We'd bury the nukes so that it wouldn't be an upground explosion.
 So they would well now that's underground nukes. That's maybe doable. So they would think there was an earthquake going on.
 
 [01:44:40] Caller 30 (James):  
-Oh, I'm sure it would probably make one, and whatever didn't collapse, you know, we could spray them down, just hose them down with the aircraft.
+Oh, I'm sure it would probably make one, and-
+
+[01:44:43] Art Bell:  
+It would, yeah.
+
+[01:44:43] Caller 30 (James):  
+Whatever didn't collapse, you know, we could spray them down, just hose them down with the aircraft.
 
 [01:44:49] Art Bell:  
 You know, that also has some merit. I wonder. Yeah, I wonder what they do if you're in a cave and a big earthquake starts. The natural thing you would do would be to get the hell out of that cave.

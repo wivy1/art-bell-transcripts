@@ -667,7 +667,16 @@ Okay.
 This is the sound of the freezer basically opening, and the creature screaming and slamming the freezer down. This was done at a later time.
 
 [00:39:54] Art Bell:  
-All right. Yeah. I don't know how you lived through that. God. All right. Now, so you slammed the freezer shut. There, I have two new photographs tonight that you sent me.
+All right.
+
+[00:40:10] Art Bell:  
+Ugh.
+
+[00:40:11] Jonathan Reed:  
+That's it.
+
+[00:40:11] Art Bell:  
+I don't know how you lived through that. God. All right. Now, so you slammed the freezer shut. There, I have two new photographs tonight that you sent me.
 
 [00:40:26] Jonathan Reed:  
 Yeah.

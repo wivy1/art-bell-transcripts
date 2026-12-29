@@ -1000,7 +1000,13 @@ Yes. Doesn't matter.
 He explained how he didn't experiment while he was out of his body, and he went and spied on one of his friends and pinched her. And the next day, you know, while he did that, she actually jumped, you know, and the next day he went to her and told her that he did that, and she lifted up her shirt and had a bruise where that had happened.
 
 [01:09:11] Art Bell:  
-Well, okay, I see exactly, of course, where you're going. Now we know that the world is full of all kinds of different people, and if astral projection is real, which I believe it to be, I've interviewed many people on the subject. Definitely. Then some of the people out there might take sexual advantage of others in that condition. Let's face it, and so that could be one of the things we're talking about here.
+Well, okay, I see exactly, of course, where you're going. Now we know that the world is full of all kinds of different people, and if astral projection is real, which I believe it to be, I've interviewed many people on the subject.
+
+[01:09:24] Caller 10:  
+Definitely.
+
+[01:09:25] Art Bell:  
+Then some of the people out there might take sexual advantage of others in that condition. Let's face it, and so that could be one of the things we're talking about here.
 
 [01:09:35] Caller 10:  
 Yes, that was my comment. I was going to say people could consciously be doing this thing because they have the ability to leave their physical bodies and do such things, so yeah, that's basically my comment.

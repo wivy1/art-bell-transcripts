@@ -71,10 +71,16 @@ In the medical school, and so the dean appointed a three-person committee to see
 Well, you were tenured anyway, weren't you?
 
 [00:10:56] John Mack:  
-Well, not in the sense of being that Harvard's obligated to have an appointment that is without, you know, indeterminate duration, is how they call it. It means that as long as somebody's at a hospital or clinical base is willing to support it one way or another, I have- the appointment goes on, you know.
+Well, not in the sense of being that Harvard's obligated to-
+
+[00:11:01] Art Bell:  
+Mm.
+
+[00:11:01] John Mack:  
+Have an appointment that is without, you know, indeterminate duration, is how they call it. It means that as long as somebody's at a hospital or clinical base is willing to- I'm supported one way or another, I have- the appointment goes on, you know. But-
 
 [00:11:26] Art Bell:  
-But well, if they weren't trying to get rid of you, what are the other outcomes that could have been?
+Well, if they weren't trying to get rid of you, what are the other outcomes that could have been?
 
 [00:11:32] John Mack:  
 Oh, some sort of censure, I suppose, or some sort of turning it over to a medical board to look at whether I had done some wrongdoing in some way, or it could have been ugly in that way. But we, with Danny Sheehan's great help and another lawyer here in Boston, we were able to show that I simply had accurately reported what I was hearing and what I was learning and what it implied, and I had affidavits from many of the people that I'd worked with, and we had a lot of witnesses that argued for me, and basically we came to a kind of gentlemanly agreement that I should pursue the work, but following certain standards and involving more colleagues, which is something I thought was quite right. In other words, I was asked to put together a multidisciplinary group within and also outside of Harvard to look at how do we study something that doesn't fit our notions of reality, what we call anomalous experiences. So we- you mentioned PEER. We've been doing that. We had a two-day symposium, which was not Harvard-sponsored, but took place at the Harvard Divinity School, in which people from many different fields looked at this phenomenon and other anomalies. And, well, what do we do if something doesn't lend itself easily to the- it doesn't reveal itself through the methods of science as we have known them, and seems to fall into anthropology, philosophy, history of science, psychology, psychiatry, physics, many different fields. What do you do with it? You know, I'm talking now about the so-called alien abduction phenomenon.

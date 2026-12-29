@@ -1117,7 +1117,13 @@ Oh, listen, we no question about it. We propagandize our own people. Always have
 I think it's particularly dangerous right now. I think if you're going to serve the public, you should have somebody on from Covert Action Magazine, some of these former CIA and D and DIA officials.
 
 [01:35:28] Art Bell:  
-Well, haven't you noticed? I'm not doing that stuff. I'm leaving that to others.
+Well, haven't you noticed? I'm not doing that stuff.
+
+[01:35:32] Caller 14:  
+Well, I-
+
+[01:35:32] Art Bell:  
+I'm leaving that to others.
 
 [01:35:33] Caller 14:  
 Well, check out Covert Action Magazine and their org website because I think what we're going to find out here is that this is a deliberate plan to threaten what's left of our democratic rights. I think the people in the Pentagon and these demagogic politicians in the White House and Congress are grinning at the prospect of seizing on and twisting and perverting this situation, leaving out the fact that the United States has, contrary to what you said, killed millions of people around the world, from the 3 million people in Indochina with saturation bombing, with flaket bombs, with Agent Orange in Indonesia and in Latin America. Millions were killed as a result of CIA overthrows of governments, the support of and arming and training and creation of death squad regimes that have killed hundreds of thousands of people in Guatemala, El Salvador, Latin America, and for instance now in Iraq. According to Progressive magazine, they've got an article by a man who's got DIA Defense Intelligence.

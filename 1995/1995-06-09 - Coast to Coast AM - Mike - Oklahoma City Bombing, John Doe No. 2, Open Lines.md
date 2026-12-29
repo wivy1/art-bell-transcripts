@@ -1923,7 +1923,19 @@ Yes, I do. Basically, just to remember, it's not a country issue. It's not a nat
 And I wanted to come on the show because some comments were made and some things were being made that were untrue. And I thought, well, if you're going to go ahead and talk about it, you might as well talk about the truth because that's how things get twisted out. And you're the only talk show that we've talked in depth, you know, period, about, and, and I think your listeners would appreciate that.
 
 [02:11:28] Art Bell:  
-I do appreciate it. We're going to stay on this story. It's obvious you're going to stay on this story, and Mike, I'll stay in touch with you when more breaks. We'll talk with you again. Wonderful. Thank you, Mike. Thank you for your time. Good morning.
+I do appreciate it. We're going to stay on this story. It's obvious you're going to stay on this story, and Mike, I'll stay in touch with you when more breaks. We'll talk with you again.
+
+[02:11:40] Mike:  
+Wonderful.
+
+[02:11:41] Art Bell:  
+Thank you, Mike.
+
+[02:11:42] Mike:  
+Thank you for your time.
+
+[02:11:43] Art Bell:  
+Good morning.
 
 [02:12:38] Art Bell:  
 A lot to digest, huh, folks? That was some three hours. I will take comments on what's been heard. You're welcome to say whatever you like. This being an unscreened talk show, you know, within legal bounds and no bad language and all that, but beyond that, you may comment as you will on the previous three hours, and I'm sure that you will have comments. It provided some satisfaction for me in being able to draw some sort of closure and understanding of what we've been talking about for the last several days. It raises incredible issues. The possibilities are tremendous. It's a gigantic story, and I think you've just heard as much as there is to hear on it. Render your own judgments.
@@ -3155,7 +3167,13 @@ Hi, how are you?
 Turn my phone off.
 
 [03:17:19] Art Bell:  
-Yeah, turn. Well, don't turn your phone off or we can't talk. That's good. Where?
+Yeah, turn. Well, don't turn your phone off or we can't talk.
+
+[03:17:21] Caller 40:  
+My radio off.
+
+[03:17:22] Art Bell:  
+That's good. Where?
 
 [03:17:23] Caller 40:  
 You've got me excited.

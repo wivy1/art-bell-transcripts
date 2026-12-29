@@ -932,7 +932,13 @@ They'd had a million years of shining sanity, and the night they did this, monst
 That means a monster from the inner self.
 
 [00:50:55] James V. Hardt:  
-Right. Exactly. So as Freud came up with the terms the id, the ego, and the superego.
+Right.
+
+[00:50:55] Art Bell:  
+Uh-huh.
+
+[00:50:55] James V. Hardt:  
+Exactly. So as Freud came up with the terms the id, the ego, and the superego.
 
 [00:51:00] Art Bell:  
 Yes, the id got him.

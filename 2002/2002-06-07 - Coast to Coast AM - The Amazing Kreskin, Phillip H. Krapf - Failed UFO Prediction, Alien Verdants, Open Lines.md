@@ -662,7 +662,13 @@ Very important. Now, at the time they contacted you, they apparently had Mr. Sin
 Yes.
 
 [00:45:32] Art Bell:  
-For us, and we were beginning to look pretty good.
+For us.
+
+[00:45:33] Phillip H. Krapf:  
+Yes.
+
+[00:45:33] Art Bell:  
+And we were beginning to look pretty good.
 
 [00:45:36] Phillip H. Krapf:  
 Yes.

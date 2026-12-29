@@ -1619,28 +1619,28 @@ I think many of those claims-
 That's right. If one talks about, you know, levitating and so forth.
 
 [02:14:52] Art Bell:  
-All right. Well, let me give you a harder one.
+All right. Well, let me give you a harder one, all right?
 
 [02:14:54] Brian Greene:  
-All right.
+Okay.
 
 [02:14:55] Art Bell:  
-Okay. Let's say one claims that one can mentally, with their mind, affect a random number generator in a computer. Let's say one makes that claim.
+Let's say one claims that one can mentally, with their mind, affect a random number generator in a computer. Let's say one makes that claim.
 
 [02:15:10] Brian Greene:  
 Right. Well, I've seen some studies on that.
 
 [02:15:13] Art Bell:  
-Yeah, I know.
+Uh-huh. Yeah, I know, Prin-
 
 [02:15:14] Brian Greene:  
-I've read the papers.
+I've read the papers, and-
 
 [02:15:15] Art Bell:  
-Yeah, at Princeton.
+Yeah, at Princeton, yes.
 
 [02:15:16] Brian Greene:  
-Yes. That's right, at Princeton. And if you believe the papers, there seems to be some correlation between what one thinks and what actually happens in the random number generator.
+That's right, at Princeton. And if you believe the papers, there seems to be some correlation between what one thinks and what actually happens in the random number generator.
 
 [02:15:26] Art Bell:  
 Yes.

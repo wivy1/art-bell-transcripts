@@ -1375,10 +1375,16 @@ Well, it's odd for children to do that. How many was it again?
 About 60.
 
 [01:52:05] Art Bell:  
-Six-zero, 60. Huh. Wow. All right.
+Six-zero, 60?
+
+[01:52:06] Ed Dames:  
+Uh-huh.
+
+[01:52:07] Art Bell:  
+Wow. All right.
 
 [01:52:09] Ed Dames:  
-Yeah, and a number of these children were interviewed. I got the CDs on tape along with Professor Mack interviewing them. And again, these children, international, a multiracial group of children, very good school, very little exposure of the kids to Western media, Western TV,
+Yeah, and a number of these children were interviewed. I got to see these on tape along with Professor Mack interviewing them. And again, these children, international, a multiracial group of children, very good school, very little exposure of the kids to Western media, Western TV,
 
 [01:52:32] Art Bell:  
 Right?
@@ -2089,7 +2095,19 @@ Hi. Good morning, Art and Major Dames. First of all, Major Dames, I want to let 
 We're talking Mad Max, so you're going to see the worst that you can see today. Picture Bosnia Herzegovina years a few years ago. Picture Africa today. The picture of Vlad the Impaler. Picture the worst of mankind. The worst. That's what you're going to see. So, add that into the equation. You will need to be in an area that would preferably be isolated and with groups of people that are like-minded.
 
 [02:40:42] Art Bell:  
-You know, this sounds eerily to me like what was perhaps described generally as the third secret of Fatima, you know, by a number of clerics over the years. By Father Malachi Martin. Well, that's right, Father Malachi Martin. In other words, as bad as you can imagine and worse than that.
+You know, this sounds eerily to me like what was perhaps described generally as the third secret of Fatima, you know, by a number of clerics over the years.
+
+[02:40:57] Ed Dames:  
+And Father Malachi Martin.
+
+[02:40:58] Art Bell:  
+Well, that's right, Father Malachi Martin. Yeah.
+
+[02:41:00] Caller 6:  
+Do you believe-
+
+[02:41:01] Art Bell:  
+In other words, as bad as you can imagine and worse than that.
 
 [02:41:04] Ed Dames:  
 Yes.

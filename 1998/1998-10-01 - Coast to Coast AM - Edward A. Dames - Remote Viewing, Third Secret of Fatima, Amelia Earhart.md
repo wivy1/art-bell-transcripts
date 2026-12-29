@@ -74,7 +74,13 @@ Right.
 Well, in this case, we were attempting to design machinery. I'll use that term loosely now, to be able to accomplish the same goal using only the agent's mind and the switch.
 
 [00:04:08] Art Bell:  
-All right. Question. I can readily see how you would train for this using biofeedback. In other words, you would eventually train somebody to be able to send specific biofeedback signals that you would read at a distance. But I would imagine it would be fairly simple stuff at first. Big, emotional biofeedback blasts of one kind or another that could really be read strongly. Is that correct?
+All right. Question.
+
+[00:04:09] Edward A. Dames:  
+Mm-hmm.
+
+[00:04:10] Art Bell:  
+I can readily see how you would train for this using biofeedback. In other words, you would eventually train somebody to be able to send specific biofeedback signals that you would read at a distance. But I would imagine it would be fairly simple stuff at first. Big, emotional biofeedback blasts of one kind or another that could really be read strongly. Is that correct?
 
 [00:04:40] Edward A. Dames:  
 It's a mind... But remember, we're really two separate beings, really. One is our physical body, which is always thinking, planning, looking ahead. And the other is our emotional body, which is an experiential vehicle. It reacts to experiences.

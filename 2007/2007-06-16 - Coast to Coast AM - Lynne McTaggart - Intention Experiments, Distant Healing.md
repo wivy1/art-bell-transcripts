@@ -203,7 +203,13 @@ Excuse me.
 I gave you a compliment, J.C. Never mind. Go ahead. The birds. What about the birds?
 
 [00:24:25] Caller 5 (J.C.):  
-Let me tell you about the birds. Yes, the birds are being murdered by an overpopulation of cats. Too many demonic cats. They're killing chickens and turkeys, and they're trying to depopulate so the will starve to death.
+Let me tell you about the birds.
+
+[00:24:27] Art Bell:  
+Yes.
+
+[00:24:27] Caller 5 (J.C.):  
+The birds are being murdered by an overpopulation of cats. Too many demonic cats. They're killing chickens and turkeys, and they're trying to depopulate so the will starve to death.
 
 [00:24:39] Art Bell:  
 J.C. Cats are not demonic.
@@ -497,10 +503,10 @@ Well, there's undeniable proof. There's a lot of different scientific studies th
 So it's not like they're pollinating pot plants and then going, oh wow, man, I forget where the hive is.
 
 [00:35:45] Caller 7:  
-No,
+No, no.
 
 [00:35:46] Art Bell:  
-No. Well,
+I see. Well, what do you-
 
 [00:35:47] Caller 7:  
 Mankind is actually causing this to occur to himself. And what I was going to say is that if people want to know the truth, then they need to contact the House of Yahweh.
@@ -1437,19 +1443,19 @@ It seems like there's some sort of connection I have with this show in a way too
 Wow, Bob, I don't know what that says. You're on the west of the Rockies line. A lot of people trying to get through on that line, so I have no idea.
 
 [02:11:58] Caller 12 (Bob):  
-I did it twice. Amazing. Okay,
+And I did it twice. Yeah, I did it twice. Amazing. Okay, you have a great night.
 
 [02:12:00] Art Bell:  
-You have a great night.
+Yeah. All right.
 
 [02:12:01] Caller 12 (Bob):  
 Wonderful show. I've been listening for 10 years.
 
-[02:12:03] Lynne McTaggart:  
-Okay,
-
 [02:12:03] Caller 12 (Bob):  
-All the time.
+Thanks for the time.
+
+[02:12:03] Art Bell:  
+Okay.
 
 [02:12:04] Art Bell:  
 Thank you very much, and have a good night. Yes, it is interesting. David in California, you're on with Lynne.

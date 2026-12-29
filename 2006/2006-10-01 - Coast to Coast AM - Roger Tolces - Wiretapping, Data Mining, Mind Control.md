@@ -725,7 +725,13 @@ Well, we knew about all that afterward.
 And well, but these FBI agents that were notified by the flight school ended up exchanging paperwork with one another and getting nothing done with that piece of intelligence.
 
 [01:23:00] Art Bell:  
-Yeah, I am familiar with all that. But I mean, again, if yeah, yeah, but my point, Roger, my question was if this blanket, this vacuum cleaner of information, would have prevented 9/11, would it have been a reasonable use of power to do so?
+Yeah, I am familiar with all that. But I mean, again, if yeah, yeah, but my point, Roger, my question-
+
+[01:23:06] Roger Tolces:  
+Mm-hmm.
+
+[01:23:07] Art Bell:  
+My question was if this blanket, this vacuum cleaner of information, would have prevented 9/11, would it have been a reasonable use of power to do so?
 
 [01:23:18] Roger Tolces:  
 Yeah, I don't think that that's the kind of intelligence that would have prevented this kind of thing. I think the on-the-ground, personalized intelligence, like, hey, there's guys over here that are taking flying lessons, and they're way out of whack for the normal students that we have on that one-to-one. I don't think the electronic vacuum cleaning thing is going to be anywhere near successful. And in general, if you look at the intelligence community saying all this information about these weapons of destruction in Saddam Hussein's hands, and all of that ended up being inaccurate. There's a lot. I mean, you can give people the community these machines, but if they don't sift through the information in a meaningful manner, and they aren't organized enough to have their own internal communications working with that sifted information. Then it's kind of a wasted effort. We've all given up our rights to of privacy, and for what? Because they don't.
@@ -788,7 +794,7 @@ Yes.
 Okay. Well, one thing coming across the border is information, Roger. It's not just ships and airplanes. It's also one hell of a lot of information. Yeah, I read this correctly. They wanted to listen to communications that were coming from outside the U.S. to the U.S. or the other way around.
 
 [01:29:44] Roger Tolces:  
-I know, but the information is not going to blow up in New York City and cause millions of people to vapor.
+I know, but the information is not going to blow up in New York City and cause millions of people to, to vapor-
 
 [01:29:49] Art Bell:  
 No, but that's part. It's part of border protection. It's electronic border protection, Roger.
@@ -1007,10 +1013,10 @@ Really,
 We use a metallized fabric that will attenuate by about 80% most of those transmitted energies in those bands.
 
 [01:50:01] Art Bell:  
-Yeah,
+Mm-hmm.
 
 [01:50:02] Roger Tolces:  
-And she's had improvement in that. The other thing that we use is we use an electrostatic field system, where we use thermal blankets, which are conductive on one side, they're mylar on the other side, and we'll bring the we'll put those blankets on wall areas, and we'll hook those up to a high voltage DC supply at about 7,500 volts.
+Yeah, and she's had improvement in that. The other thing that we use is we use an electrostatic field system, where we use thermal blankets, which are conductive on one side, they're mylar on the other side, and we'll bring the we'll put those blankets on wall areas, and we'll hook those up to a high voltage DC supply at about 7,500 volts.
 
 [01:50:30] Art Bell:  
 And isn't that more likely to do damage to you than anything coming from a cell phone tower?
@@ -1256,7 +1262,7 @@ Right. So it's the my fear is the overzealous pursuit, justified but at times ov
 All right, thank you very much. Any comment, Roger?
 
 [02:08:58] Roger Tolces:  
-Well, I think that the point he made about, or that you made, is that oh, we'll have to keep an eye on them. But I think once you've relinquished the situation where the people that are supposed to be keeping the eye on them, the judiciary, relating to giving authorizations and warrants, that you're past the point of you know we can keep an eye on them, but you know we gave up the ability for there to be any lawful action in stopping it. So once you abrogate the judicial oversight, then the and the executive branch has become kings, able to do what they want to do. Then you know we keep our eye on everything, but it isn't doesn't mean we're going to have any ability to stop the abuse.
+Well, I think that the point he made about, or that you made, is that oh, we'll have to keep an eye on them. But I think once you've relinquished the situation where the people that are supposed to be keeping the eye on them, the judiciary, relating to giving authorizations and warrants, that you're past the point of you know we can keep an eye on them, but you know we gave up the ability for there to be any lawful action in stopping it. So once you abrogate the judicial oversight, then the and the executive branch has become kings, able to do what they want to do. Then you know we keep our eye on, on everything, but it isn't-doesn't mean we're going to have any ability to stop the abuse.
 
 [02:09:46] Art Bell:  
 West of the Rockies, you're on the air with Roger Tolces. Hi.

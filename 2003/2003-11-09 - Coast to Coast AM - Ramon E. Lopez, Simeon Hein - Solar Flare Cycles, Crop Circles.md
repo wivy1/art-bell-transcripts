@@ -409,7 +409,13 @@ It's logarithmic.
 It's logarithmic.
 
 [00:38:43] Ramon E. Lopez:  
-Yeah. So an X28 is you know 2.8 times more powerful than an X10. Right. So it's not. Yeah, it's no, I said that wrong. I gave you a linear scale. No, it is logarithmic. So yes.
+Yeah. So an X28 is you know 2.8 times more powerful
+
+[00:38:49] Art Bell:  
+Gotcha.
+
+[00:38:49] Ramon E. Lopez:  
+than, than an X10. Right. So it's not. Yeah, it's no, I said that wrong. I gave you a linear scale. No, it is logarithmic. So yes.
 
 [00:39:04] Art Bell:  
 Okay.

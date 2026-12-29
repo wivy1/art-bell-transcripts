@@ -958,7 +958,13 @@ I'm called a fixer.
 A fixer. So if so, something obviously has gone wrong in the timeline through somebody else's error or some other time traveler screwing up or just history going the wrong way, sideways or something. And is that it?
 
 [00:48:40] Caller 7 (Jay):  
-It's usually the former. Yeah. It's usually it's left up to just normal terrestrial people just making the wrong decision and shaking things up a little bit. Yeah.
+It's usually the former. Yeah. It's usually it's left up to just normal terrestrial people just making the wrong decision and -
+
+[00:48:49] Art Bell:  
+I see.
+
+[00:48:49] Caller 7 (Jay):  
+And shaking things up a little bit. Yeah.
 
 [00:48:52] Art Bell:  
 And so you fix these things, and time flows smoothly.
@@ -1483,7 +1489,19 @@ You heard the way I described it, right?
 Yeah.
 
 [01:05:11] Art Bell:  
-As kind of an animal in the woods with the predators sneaking quietly up and like that. Yeah. Get stay close to your microphone there.
+As kind of an animal in the woods with the predators sneaking -
+
+[01:05:15] Caller 11 (Kim):  
+Yeah.
+
+[01:05:15] Art Bell:  
+Quietly up and -
+
+[01:05:17] Caller 11 (Kim):  
+Yeah, yeah, yeah.
+
+[01:05:17] Art Bell:  
+Like that. Yeah. Get - stay close to your microphone there.
 
 [01:05:22] Caller 11 (Kim):  
 Oh yeah yeah yeah yeah. It's a PC setup, and I have to stay close to my mic.
@@ -1600,7 +1618,13 @@ Hello, can you hear me?
 You're a little loud, so you can back away a little bit. But I do hear you. Sure.
 
 [01:09:02] Caller 13 (Robin):  
-Oh, good. Hi. I just wanted to make a quick call from Berkeley, California. Oh. Welcome you back.
+Oh, good. Hi. I just wanted to make a quick call from Berkeley, California.
+
+[01:09:06] Art Bell:  
+Oh.
+
+[01:09:07] Caller 13 (Robin):  
+Welcome you back.
 
 [01:09:08] Art Bell:  
 Thank you.
@@ -1749,7 +1773,13 @@ Right, weather modification. I just heard this. I thought it was interesting. No
 Well, well, this time thing in September. It's all over the internet. Have you seen it?
 
 [01:18:44] Caller 14 (Pete):  
-I've heard some stories. Yeah. I don't really think it's anything. I just don't feel something inside. But what I've noticed, and maybe since about mid 2005 or so, is that time seems to go faster.
+I've heard some stories.
+
+[01:18:46] Art Bell:  
+Yeah.
+
+[01:18:46] Caller 14 (Pete):  
+I don't really think it's anything. I just don't feel something inside. But what I've noticed, and maybe since about mid 2005 or so, is that time seems to go faster.
 
 [01:18:58] Art Bell:  
 Well,

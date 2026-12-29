@@ -509,13 +509,25 @@ She found water, and that is precisely where they drilled. I'll never forget tha
 There are many people out there who make a living finding oil and finding water by the use of divining rods. It is a very, very well known topic and way of finding oil or water. So it's not uncommon.
 
 [00:50:33] Art Bell:  
-And a benign use of power,
+And a benign use of power, yes?
 
-[00:50:38] Evelyn Paglini:  
-Yes. A positive use of power.
+[00:50:37] Evelyn Paglini:  
+A positive use of power.
 
-[00:50:39] Art Bell:  
-Positive use. Oh yeah, positive. That's true. It's positive. No, that's right. It's positive. No question about it. Now another little revelation. Early in our relationship, my wife delivered the following items to me, in all kind of lashed together in a package. She delivered to me a package of forget-me-not seeds, a small package of Hawaiian hazelnut coffee, one small pair of handcuffs, little thumb cuffs, left as a gift for me at a certain place, and I looked at this and at the time I had no idea who it was from. I looked at this stuff. I said, "What the hell is this?" I mean, it was such an odd combination-a package of seeds, hazelnut coffee, little tiny pair of handcuffs.
+[00:50:40] Art Bell:  
+Positive use.
+
+[00:50:41] Evelyn Paglini:  
+Yeah. Not benign, a positive.
+
+[00:50:41] Art Bell:  
+Well, yeah, positive. That's true. It's positive. No, that's right. It's positive.
+
+[00:50:45] Evelyn Paglini:  
+Yes.
+
+[00:50:45] Art Bell:  
+No question about it. Now another little revelation. Early in our relationship, my wife delivered the following items to me, in all kind of lashed together in a package. She delivered to me a package of forget-me-not seeds, a small package of Hawaiian hazelnut coffee, one small pair of handcuffs, little thumb cuffs, left as a gift for me at a certain place, and I looked at this and at the time I had no idea who it was from. I looked at this stuff. I said, "What the hell is this?" I mean, it was such an odd combination-a package of seeds, hazelnut coffee, little tiny pair of handcuffs.
 
 [00:51:38] Evelyn Paglini:  
 I love it. I'm not going to give out her secret, but that is part of when you want to attract a particular person's vibration and bind them to you in their heart, it is called a binding action. She started the process. God love her. She is a natural.

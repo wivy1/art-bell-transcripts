@@ -407,7 +407,7 @@ They made made a big thing of that because that was found 7 months out. Most com
 All right. Well, my guest, Professor Courtney Brown, is going to have a lot to say about Hale-Bopp, and this is sort of a setup for that. You have just taken a photograph. When did you take it tonight?
 
 [00:43:17] Chuck Shramek:  
-I took it at six o'clock this evening.
+I took it at six o'clock this evening here in Houston.
 
 [00:43:20] Art Bell:  
 Six o'clock. All right. Hale-Bopp is how big?

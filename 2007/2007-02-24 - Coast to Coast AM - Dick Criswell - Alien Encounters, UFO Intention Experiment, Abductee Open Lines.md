@@ -596,7 +596,7 @@ There was two. There was two grays.
 Did they? Was there any physical contact?
 
 [00:49:27] Dick Criswell:  
-No, not that I can recall. They would get within oh I'd say maybe two foot of him two foot of me and I just thought they were you know nice playmates because they just kind of were entertaining the way they moved.
+No, not that I can recall. They would get within oh I'd say maybe two foot of me, two foot of me and I just thought they were you know nice playmates because they just kind of were entertaining the way they moved.
 
 [00:49:48] Art Bell:  
 So again, your age at 1953 would have been about what?
@@ -916,8 +916,8 @@ So we are to them as the ant would be to us.
 [01:10:57] Dick Criswell:  
 That's correct.
 
-[01:11:01] Art Bell:  
-Well, with these coming cataclysms that you describe as the main message that they carry, do they plan to intervene, or are they just warning us?
+[01:10:58] Art Bell:  
+Mm-hmm. Well, with these coming cataclysms that you describe as the main message that they carry, do they plan to intervene, or are they just warning us?
 
 [01:11:12] Dick Criswell:  
 I think there's a warning, and I think that there's also a. I think that they're there when this happens to help us in some way, and they're not allowed to get involved in it until this happens.

@@ -836,7 +836,7 @@ Oh yeah. Oh, we love that.
 Do you think that energy could be trapped?
 
 [00:48:19] Ginny Porter:  
-Yes, it absolutely is.
+Yes, it absolutely is trapped.
 
 [00:48:21] Art Bell:  
 Spirit, spirit energy.

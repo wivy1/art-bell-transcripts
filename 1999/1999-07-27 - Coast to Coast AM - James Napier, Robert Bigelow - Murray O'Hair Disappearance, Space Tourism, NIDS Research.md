@@ -608,7 +608,13 @@ That's correct.
 Now there was a specific incident that occurred with a cow on that ranch. Can you tell that story?
 
 [00:57:06] Robert Bigelow:  
-Are you talking? Well, there are several different incidences. You're staying with a cow. We've had- Are you thinking of a particular?
+Are you talking? Well, there are several different incidences.
+
+[00:57:11] Art Bell:  
+You-
+
+[00:57:11] Robert Bigelow:  
+You're saying with a cow. We've had- Are you thinking of a particular?
 
 [00:57:19] Art Bell:  
 Yes, you told me one on the phone.

@@ -95,13 +95,31 @@ Oh, I know. I know Nick is a good friend.
 So we're opening another can of worms, and it looks like there's going to be another book the way information is coming in. I'll hasten to add tonight that I do not know what is going on, but I'm going to work at this story until I find the truth.
 
 [00:11:13] Art Bell:  
-Well, let's go back again. You mentioned the Gulf War. Now I've been on that story for actually several years now. Okay. Incidentally, you didn't happen to catch me on Millennium, did you?
+Well, let's go back again. You mentioned the Gulf War. Now I've been on that story for actually several years now.
+
+[00:11:20] William Thomas:  
+Okay.
+
+[00:11:22] Art Bell:  
+Incidentally, you didn't happen to catch me on Millennium, did you?
 
 [00:11:25] William Thomas:  
 No, I didn't.
 
 [00:11:26] Art Bell:  
-Well, guess what? It was about the Gulf War, and I played myself in a story in which a young lady was kidnapped by a Gulf vet. It was obviously drama, but it was all about. In the original script, they had mycoplasma intermedia. Yes. They changed the name just before we did the taping, or the filming. Actually, they filmed. But it was all about the Gulf War syndrome, and I could not have been happier to have been in that episode. I was very pleased to have been in that particular episode, because this is something that's been close to my heart for a very long time, there is no question that our Gulf War vets are sick. A lot of their wives and children, even acquaintances, are sick. So I don't know what happened there. What do you think happens?
+Well, guess what? It was about the Gulf War.
+
+[00:11:29] William Thomas:  
+Ah.
+
+[00:11:30] Art Bell:  
+And I played myself in a story in which a young lady was kidnapped by a Gulf vet. It was obviously drama, but it was all about. In the original script, they had mycoplasma intermedia.
+
+[00:11:42] William Thomas:  
+Yes.
+
+[00:11:43] Art Bell:  
+They changed the name just before we did the taping, or the filming. Actually, they filmed. But it was all about the Gulf War syndrome, and I could not have been happier to have been in that episode. I was very pleased to have been in that particular episode, because this is something that's been close to my heart for a very long time, there is no question that our Gulf War vets are sick. A lot of their wives and children, even acquaintances, are sick. So I don't know what happened there. What do you think happens?
 
 [00:12:17] William Thomas:  
 I go with Dr. Garth Nicolson and Nancy Nicolson's findings of the mycoplasma in the anthrax vaccines given to American soldiers, and they back that up, as you know, by pointing out that about half of the sick veterans they've looked at have this mycoplasma.

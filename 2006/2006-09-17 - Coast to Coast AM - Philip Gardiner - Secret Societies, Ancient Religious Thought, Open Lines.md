@@ -757,10 +757,10 @@ Okay, and on whether Jesus and Mary really married?
 I don't actually see personally much evidence for them being the people that we're told in the Bible.
 
 [01:22:44] Art Bell:  
-Oh, really? In literal form like that?
+Oh, really?
 
-[01:22:46] Philip Gardiner:  
-No, because, like I say, there Jesus is based upon so many ancient myths, including solar deities, that it's difficult for me to actually pin him down as an actual, real person in all of that.
+[01:22:44] Philip Gardiner:  
+In literal form like that, no, because, like I say, there Jesus is based upon so many ancient myths, including solar deities, that it's difficult for me to actually pin him down as an actual, real person in all of that.
 
 [01:23:04] Art Bell:  
 No kidding. All right. It says it said in your bio the one I read that you're the author of Proof: Does God Exist? Okay, fine. Let's go into that a little bit. It sounds as though you feel as though he may not exist. Is that sort of where your book goes?

@@ -584,7 +584,13 @@ No, no, I'm the director of a limited company which I contract through.
 I see.
 
 [00:26:50] Paul Dore:  
-And that you have to register it, and you have to be a director of a registered company, and it's registered in my name, Paul Dore, and the name is Web Computing. My website is called Web Computing. I've been with Demon Internet for about four years now, and I will give Demon permission to say that it is my website.
+And that you have to register it, and you have to be a director of a registered company,
+
+[00:26:55] Art Bell:  
+I see.
+
+[00:26:55] Paul Dore:  
+and it's registered in my name, Paul Dore, and the name is Web Computing. My website is called Web Computing. I've been with Demon Internet for about four years now, and I will give Demon permission to say that it is my website.
 
 [00:27:15] Art Bell:  
 All right. Let's see if I can try something here, Paul. Do you acknowledge that Richard C. Hoagland might not be the hoaxer?

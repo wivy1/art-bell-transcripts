@@ -36,7 +36,7 @@ Are you serious? That's why they passed a law against it.
 Basically, that well, there was another factor there too.
 
 [00:06:31] Art Bell:  
-Wait, wait a minute. Does that they had speakeasies right during during prohibition?
+Does- wait, wait a minute. Does that- they had speakeasies, right, during Prohibition?
 
 [00:06:39] Chris Conrad:  
 Right, and as a result of that, the prohibition on alcohol there was a big increase in jazz clubs like down Central - Central Street in San Francisco, I mean, excuse me, in Los Angeles and in New York, the Harlem Renaissance was based around jazz clubs where you couldn't get alcohol, but there were people smoking marijuana.
@@ -489,13 +489,19 @@ and we're not going to want our doctor to say, "Well, you know, the best thing f
 All right. Other people will say this was just a foot in the door toward the eventual legalization of marijuana. Period. Would you agree with that?
 
 [00:56:12] Chris Conrad:  
-I would say,
+I would say that-
 
 [00:56:15] Art Bell:  
 If you're being bluntly honest,
 
 [00:56:18] Chris Conrad:  
-Well, bluntly honest, I would hope that it is. Realistically, there's no reason to think that would have to be like that at all. You know, morphine is a Schedule One drug. I mean, excuse me, Schedule Two drug. It can be prescribed, but it's not legal. So, you know, there's no reason to think that that is the case. I personally have never been seen the material to convince me that making marijuana illegal has helped anything, or that going to prison is better for a person than smoking marijuana. And particularly, the argument that's been put forward that somehow this is to protect families that we have marijuana illegal. Well, if you take the breadwinner of the family and you lock him away, you take the family car, you take the family house, you take all the bank accounts, you put the kids in foster care. How does that benefit the family again? Somebody's going to have to. Is one of the anti-marijuana people going to have to explain to me why that helps? Because I don't see it.
+Well, bluntly honest, I would hope that it is.
+
+[00:56:20] Art Bell:  
+All right.
+
+[00:56:20] Chris Conrad:  
+Realistically, there's no reason to think that would have to be like that at all. You know, morphine is a Schedule One drug. I mean, excuse me, Schedule Two drug. It can be prescribed, but it's not legal. So, you know, there's no reason to think that that is the case. I personally have never been seen the material to convince me that making marijuana illegal has helped anything, or that going to prison is better for a person than smoking marijuana. And particularly, the argument that's been put forward that somehow this is to protect families that we have marijuana illegal. Well, if you take the breadwinner of the family and you lock him away, you take the family car, you take the family house, you take all the bank accounts, you put the kids in foster care. How does that benefit the family again? Somebody's going to have to. Is one of the anti-marijuana people going to have to explain to me why that helps? Because I don't see it.
 
 [00:57:05] Art Bell:  
 Is that typical of what occurs when somebody's caught with a substantial substantial amount of marijuana?

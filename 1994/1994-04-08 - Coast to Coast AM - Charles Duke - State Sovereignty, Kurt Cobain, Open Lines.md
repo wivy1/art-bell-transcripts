@@ -1658,10 +1658,10 @@ Just that kind of stuff.
 Yeah. Be careful. I say.
 
 [02:00:53] Charles Duke:  
-Well, I really appreciate your caution.
+Well, I, I really appreciate your, your caution.
 
 [02:00:56] Caller 20:  
-Please discuss the term specifically, though, if you would, and I'll hang up.
+Please discuss the term specifically, though, if you would, and I'll hang up. Thank you.
 
 [02:00:59] Art Bell:  
 All right. Thank you. The term specifically.

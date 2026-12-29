@@ -1066,7 +1066,10 @@ I think, in many ways, yes. And
 Implying the Haitians, implying well, hell, implying Floridians.
 
 [01:13:09] Sean David Morton:  
-Well, yes.
+Mm. Well, um...
+
+[01:13:12] Art Bell:  
+Yes?
 
 [01:13:13] Sean David Morton:  
 Once again, I'm you know I go to Florida, and it's unfortunate, but you know when I go to the New Life Expos down there, and you know over the last couple of years or so, they were not particularly well attended. There were not a lot of people that seemed to be interested in very higher spiritual things, at least in the place where I was. Of course, there was a lot of there were a lot of problems with security because they had things down by the port, and they were searching people because the place where they're actually holding the conventions were like right near some an oil field, I believe it was. It's a you know at the same time though you know God causes the rain to fall on the good and the bad alike, as they say, and Florida just so happens to be geologically positioned in such a way that you know you have these massive storms, and I think that what's also going to occur, and this is once again, it's very unique that just over the last couple of days that we had the Jewish New Year, fifty seven sixty five.

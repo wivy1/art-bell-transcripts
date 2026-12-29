@@ -365,7 +365,19 @@ Yes.
 And the damn thing worked.
 
 [00:22:47] Art Bell:  
-Well, I understand that it would work. Hold on, Richard. We've got to take a break here at the bottom of the hour. Understand it works. I'm asking about the radiation for the occupants of the spacecraft. Mars dead ahead in our sights. Maybe nuclear power in space. Maybe. And by the way, we're going to find out this half hour all about what happened to Representative Kucinich. Kucinich, Kucinich, I believe it is Kucinich. That's the one. Remember, he was going to stop all those space beams and all kinds of things, including chemtrails. Listed, and then all of a sudden he changed his bill. We'll find out what happened there in a moment. By the way, in the next half hour, Doctor Edward Tenner and Doctor Tenner and his book is "Why Things Bite Back: Technology and the Revenge of Unintended Consequences." This should be very interesting. All right, back to the putt-putt mobile for a moment. I understand, Richard, that it works. That you could take conventional explosives and prove that it works. I mean, explosion, boom, you go forward. I saw. I've seen the films. Yep, yep, yep. Makes sense. But again, my question is: the lead shield would be sufficient to protect the astronauts who would be riding up front from any radiation?
+Well, I understand that it would work. Hold on, Richard. We've got to take a break here at the bottom of the hour. Understand it works. I'm asking about the radiation for the occupants of the spacecraft. Mars dead ahead in our sights. Maybe nuclear power in space. Maybe. And by the way, we're going to find out this half hour all about what happened to Representative Kucinich. Kucinich, Kucinich, I believe it is Kucinich. That's the one. Remember, he was going to stop all those space beams and all kinds of things, including chemtrails. Listed, and then all of a sudden he changed his bill. We'll find out what happened there in a moment. By the way, in the next half hour, Doctor Edward Tenner and Doctor Tenner and his book is "Why Things Bite Back: Technology and the Revenge of Unintended Consequences." This should be very interesting. All right, back to the putt-putt mobile for a moment. I understand, Richard, that it works. That you could take conventional explosives and prove that it works. I mean, explosion, boom, you go forward.
+
+[00:24:12] Richard C. Hoagland:  
+I saw-
+
+[00:24:12] Art Bell:  
+Makes sense.
+
+[00:24:13] Richard C. Hoagland:  
+I've seen the films.
+
+[00:24:13] Art Bell:  
+Yep, yep, yep. Makes sense. But again, my question is: the lead shield would be sufficient to protect the astronauts who would be riding up front from any radiation?
 
 [00:24:27] Richard C. Hoagland:  
 Well, remember, this was a vehicle designed to take a million-ton payload to Mars.
@@ -2305,7 +2317,13 @@ Yeah. Well, one, I have a problem with batteries. I seem to drain them pretty sl
 Right.
 
 [02:05:49] Caller 17 (Sam):  
-They used to just break. There you are. And her, she could not keep a light bulb in the house at all.
+They used to just break.
+
+[02:05:50] Art Bell:  
+There you are.
+
+[02:05:51] Caller 17 (Sam):  
+And her, she could not keep a light bulb in the house at all.
 
 [02:05:55] Art Bell:  
 This is exactly the kind of thing we're talking about.

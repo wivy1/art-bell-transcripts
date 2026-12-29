@@ -2644,19 +2644,31 @@ Well, listen, I'm sitting here waiting on the heart transplant myself.
 Oh, good luck to you.
 
 [02:30:45] Caller 30:  
-Well, thank you very much. Down in the medical university down here is going to do it for me, and I just don't know what to expect from it. And you know, I had to disabled, had to quit my job, and that sort of thing. How did you get through all that? You know, everything that you used to do is just Gone. Yeah. How you get through it?
+Well, thank you very much. Down in the medical university down here is going to do it for me, and I just don't know what to expect from it. And you know, I had to disabled, had to quit my job, and that sort of thing. How did you get through all that? You know, everything that you used to do is just-
+
+[02:31:04] Art Bell:  
+Gone.
+
+[02:31:05] Caller 30:  
+Gone.
+
+[02:31:05] Claire Sylvia:  
+Yeah.
+
+[02:31:06] Caller 30:  
+How you get through it? You know-
 
 [02:31:07] Claire Sylvia:  
-Yeah, I know.
+Yeah, I know. All my-
 
 [02:31:08] Caller 30:  
-All my income's gone. Everything's gone. I live off my wife's salary and that sort of thing right now.
+Income's gone. Everything's gone. I live off my wife's salary and that sort of thing right now.
 
 [02:31:12] Claire Sylvia:  
-Right. Yeah. I became very spiritual. I did a lot of prayer. I did a lot of meditation and visualization. I read books like Elisabeth Kübler-Ross, Stephen Levine, Gerald Jampolsky. They were wonderful books that helped me get through that very difficult time, and so
+Right. Yeah. I became very spiritual. I did a lot of prayer. I did a lot of meditation and visualization. I read books like Elisabeth Kübler-Ross, Stephen Levine, Gerald Jampolsky. They were wonderful books that helped me get through that very difficult time. I pray-
 
 [02:31:35] Art Bell:  
-Is that- is that the advice that you would give to somebody like that young man, waiting?
+And so is that- is that the advice that you would give to somebody like that young man, waiting?
 
 [02:31:39] Claire Sylvia:  
 Yes, just do the best you can every day. If you can learn to meditate, if you can find a psycho spiritual healer to help you through it, those are the kinds of things that I did.

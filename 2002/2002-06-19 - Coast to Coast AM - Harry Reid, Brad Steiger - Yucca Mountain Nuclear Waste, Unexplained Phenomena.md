@@ -971,7 +971,13 @@ Were found, and they had horns,
 Yes,
 
 [01:15:40] Art Bell:  
-And double rows of teeth. You say, is that really true?
+And double rows of teeth, you-
+
+[01:15:43] Brad Steiger:  
+Right.
+
+[01:15:43] Art Bell:  
+You say, is that really true?
 
 [01:15:44] Brad Steiger:  
 That is really true, and a couple mounds have been found, not with as many as the one with 68.

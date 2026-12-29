@@ -284,7 +284,7 @@ Right. Every reaction has a reaction, right?
 Pretty much. Yes.
 
 [00:30:25] Caller 3 (Dan):  
-Yeah. But you understand where I'm coming from, kind of like I see all this stuff happening on Earth, and then you see all these changes that we're not expecting, and it's like there's got to be a reason and a cause, and these scientists can't figure it out.
+Yeah. But do you understand where I'm coming from? Kind of like I see all this stuff happening on Earth, and then you see all these changes that we're not expecting, and it's like there's got to be a reason and a cause, and these scientists can't figure it out.
 
 [00:30:40] Art Bell:  
 So it would seem. I mean, fully half, if not three quarters, of the articles that you read about either the melting going on of the climate change or the sun going berserk up there, the scientists come straight out at least tell you honestly, we don't know.
@@ -404,7 +404,7 @@ Right.
 Right. So yes.
 
 [00:35:55] Caller 5 (John):  
-Not to bring God into this, but I just think they use that as you know to pray for the priests, and it is a real thing.
+Not to bring God into this, but I just think they use that as you know to pray for the priests, and it is a real, real thing.
 
 [00:36:01] Art Bell:  
 It's okay to bring God into it. That may be where the power comes from. I don't have a clue.
@@ -1652,10 +1652,10 @@ Well, there was a witness, two witnesses actually, and I they didn't come forwar
 Check
 
 [01:52:22] Whitley Strieber:  
-And big gray, cigar-shaped object out there, and he thought maybe it's in trouble. You know, he's a state policeman. He stopped his car immediately and got out, prepared to try to give them whatever aid he could. And climbed a fence and went into the field. And he could hear someone screaming.
+And big gray, cigar-shaped object out there, and he thought maybe it's in trouble. You know, he's a state policeman. He stopped his car immediately and got out, prepared to try to give them whatever aid he could. And climbed a fence and went into the field. And he could hear someone scream.
 
 [01:52:46] Art Bell:  
-Screaming.
+Screaming?
 
 [01:52:47] Whitley Strieber:  
 Screaming. Yeah.

@@ -53,7 +53,13 @@ And it was good, by the way. Did you enjoy doing that?
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
 
 [00:03:50] Art Bell:  
-I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
+I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country.
+
+[00:04:02] Willie Nelson:  
+Yeah.
+
+[00:04:02] Art Bell:  
+And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
 
 [00:04:58] Willie Nelson:  
 Yeah, if you're exposed to it over a period of time,

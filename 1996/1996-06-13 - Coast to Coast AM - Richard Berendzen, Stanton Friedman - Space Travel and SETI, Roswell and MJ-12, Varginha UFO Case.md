@@ -2274,7 +2274,7 @@ You didn't get a photograph, did you?
 Oh, I wish I would have had a camera at the time. There were two pieces to this unit, and one it was real big, and the other one was kind of small, and it was olive green. Couldn't tell if it was wood or plastic, but it was all framed in, tethered down, and back flap was flapping, and it was written in stencils with black.
 
 [03:13:05] Art Bell:  
-Not that's interesting. All right, Stan, what do you know about what's going on here near Area 51 now? Is this still an area where things are hot or not?
+Ah, that's interesting. All right, Stan, what do you know about what's going on here near Area 51 now? Is this still an area where things are hot or not?
 
 [03:13:17] Stanton Friedman:  
 Well, you know that area has received so much attention this past couple of years, partly because of Bob Lazar and all the other noise that's been made. That I've heard rumors. What else can I say? That much of the fancy activity has been moved from there to other locations. There are now much more remote places up in Utah, Nevada, for example, and up in Idaho. And people need to remember that was a perfectly legitimate reason for being that using building that secret area that was to test advanced propulsion systems.

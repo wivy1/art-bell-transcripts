@@ -720,10 +720,16 @@ No, not me.
 All right, I have had on my program, and we'll have on tomorrow night somebody who claims great psychic powers and has documented them to a great degree. Gordon-Michael Scallion.
 
 [01:14:44] Edward A. Dames:  
-I've heard of.
+I've heard of him.
 
 [01:14:44] Art Bell:  
-You know the name. Yes. He has predicted accurately weather cycles, volcanic action earlier in the year, and in March a series of earthquakes that he now believes may be culminating in a very, very large series of earthquakes soon. In your probing of the collective consciousness, do you run into any anything like this?
+You know the name.
+
+[01:14:45] Edward A. Dames:  
+Yes.
+
+[01:14:47] Art Bell:  
+He has predicted accurately weather cycles, volcanic action earlier in the year, and in March a series of earthquakes that he now believes may be culminating in a very, very large series of earthquakes soon. In your probing of the collective consciousness, do you run into any anything like this?
 
 [01:15:12] Edward A. Dames:  
 Yes, sir, we do.
@@ -1216,7 +1222,13 @@ And
 He explains the Tunguska event. And I, I, I have to tend to agree with his assessment that it was an impactor, an asteroid, or something comet.
 
 [01:52:21] Art Bell:  
-All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First-time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one?
+All right, let's let's try-
+
+[01:52:21] Dr. Rod Lewis:  
+Cometary fragment.
+
+[01:52:22] Art Bell:  
+All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First-time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one?
 
 [01:52:41] Caller 7 (Tim):  
 It's off, Art.
@@ -2413,10 +2425,10 @@ Yes. Oh, yes. I lived in Anchorage. Yes.
 Oh, yeah. But I listen to you all the time. But when I was you keep in contact with the representative in Washington. Our president is going to cut off our to for ANWR. Did you hear all about that?
 
 [02:55:49] Art Bell:  
-I'm very much aware of what's going on with ANWR. Yes. Yeah,
+I'm very much aware of what's going on with ANWR. Yes. And-
 
-[02:55:52] Caller 25 (Typen):  
-I know. But you know, some of the Alaskans are here, wondering that maybe if we can get ninety ten, then maybe we would. But I didn't want our governor to go fifty and fifty.
+[02:55:51] Caller 25 (Typen):  
+Yeah, I know. But you know, some of the Alaskans up here, wondering that maybe if we can get ninety ten, then maybe we would. But I didn't want our governor to go fifty and fifty.
 
 [02:56:08] Art Bell:  
 Are you an Alaskan native?

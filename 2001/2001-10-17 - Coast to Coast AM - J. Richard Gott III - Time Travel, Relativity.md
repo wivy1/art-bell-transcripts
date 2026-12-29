@@ -620,7 +620,13 @@ Princeton, oh yeah, you're at Princeton. I said Harvard. I thought, man, am I in
 No, I went there.
 
 [00:43:35] Art Bell:  
-That's good. That was just a stroke of luck, actually, dumb luck. Time travel, professor, is I guess my favorite subject in all the world, actually, and I have been thinking so hard about it for years and years and years. Is time travel going to be eventually possible, in your opinion?
+That's good. That was just a-
+
+[00:43:36] J. Richard Gott III:  
+Oh, that's okay.
+
+[00:43:37] Art Bell:  
+Stroke of luck, actually, dumb luck. Time travel, professor, is I guess my favorite subject in all the world, actually, and I have been thinking so hard about it for years and years and years. Is time travel going to be eventually possible, in your opinion?
 
 [00:43:59] J. Richard Gott III:  
 Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be 1,000 years older, but you would have only aged 10 years. So this is how you can visit the future.
