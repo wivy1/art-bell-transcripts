@@ -956,10 +956,10 @@ Yeah, I have a question. I'm actually a student pilot right now. I'm almost fini
 The Skycar is really the ultimate autopilot because it really takes over completely. And I'm giving you a vision, you know, down the road a few years, because at the beginning even it has on board all electronics to keep it one place in space accurately or move about as commanded. So really, what you do as a pilot, you tell it where you want it to go, and it'll take you there. There is no real need to have skill. You could fly through clouds, of course, but you're not going to fly through thunderstorms or large black clouds if you can avoid it for sure. Nobody goes in there. But certainly for anything else, you don't have to have visual rules because the vehicle itself will do the flying for you if you give it over to them.
 
 [01:33:04] Art Bell:  
-So to be viable on a commercial scale, the Skycar absolutely totally is going to be dependent on the controlled skyways. I mean that's as much of
+So to be viable on a commercial scale, the Skycar absolutely totally is going to be dependent on the controlled skyways. I mean that's as much a part-
 
 [01:33:16] Paul Moller:  
-For sure in the sense that this vehicle becomes a competitor for the automobile, and I don't mean by that to replace it necessarily, but it makes the automobile very efficient for the 50-mile distance and makes this the alternative for something over 50 miles. For that to be significant in people's lives, this has to be completely integrated into an airspace network, and I think that's really one of the things. When you ask the question, you know, people say it can't be done. They have that vision. If you put a bunch of these things in the air, and I would agree that's an impossible situation. So the organized airspace is an absolutely essential element, just like the rotary engine that we developed is an essential element.
+For sure, for sure, in, in, in the, in the sense that this vehicle becomes a competitor for the automobile, and I don't mean by that to replace it necessarily, but it makes the automobile very efficient for the 50-mile distance and makes this the alternative for something over 50 miles. For that to be significant in people's lives, this has to be completely integrated into an airspace network, and I think that's really one of the things. When you ask the question, you know, people say it can't be done. They have that vision. If you put a bunch of these things in the air, and I would agree that's an impossible situation. So the organized airspace is an absolutely essential element, just like the rotary engine that we developed is an essential element.
 
 [01:33:56] Art Bell:  
 All right, where are we with respect to development of that kind of system?
@@ -1538,10 +1538,16 @@ Oh, what a very good question!
 A really good question. Yes, I think you'd see us delivering high value parcels like UPS, very important local type overnight or even hourly delivery. We can't compete with trucking, of course, because there's nothing more efficient than a big truck running along the ground. I mean, you're in the air; it takes a lot of power to maintain yourself in the air. So, trucking is going to remain as it is and doing the job it does. But we can be very competitive if used as a high value delivery system.
 
 [02:04:22] Art Bell:  
-Uh huh. But not necessarily. In other words, the weight would
+Uh huh. But not necessarily. In other words, the weight would make it-
 
 [02:04:27] Paul Moller:  
-Not large quantities of just valuable quantities.
+Not large quantities of, of, of-
+
+[02:04:28] Art Bell:  
+Yeah.
+
+[02:04:29] Paul Moller:  
+Just valuable quantities.
 
 [02:04:31] Art Bell:  
 So then, maybe our traditional roads and, of course, railroads could continue to carry the do the heavy lifting, so to speak.

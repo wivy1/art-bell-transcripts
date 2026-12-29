@@ -409,7 +409,13 @@ So let's see. I think I was just saying that my next door neighbor, the old lady
 I'm sure.
 
 [00:24:15] Caller 2 (Eric):  
-Yeah, and so she was, of course, you know, distraught and hysterical. And she went back to the house and went into the bedroom, and she shot herself in the head with a gun. My God! And my next door neighbor said that she heard the shot, and she looked, and she could see through my the bedroom window that that far wall. I mean, she just saw blood splattered on it.
+Yeah, and so she was, of course, you know, distraught and hysterical. And she went back to the house and went into the bedroom, and she shot herself in the head with a gun.
+
+[00:24:25] Art Bell:  
+My God!
+
+[00:24:26] Caller 2 (Eric):  
+And my next door neighbor said that she heard the shot, and she looked, and she could see through my the bedroom window that that far wall. I mean, she just saw blood splattered on it.
 
 [00:24:40] Art Bell:  
 Blood there.
@@ -985,7 +991,13 @@ Well, this is a story that happened to me several years ago, we had some very go
 Sure.
 
 [00:54:25] Caller 8 (Pat):  
-Okay, so it was raining that weekend, like it can rain in Houston in the coastal areas. You know, it just rains and rains, and our husbands went on and went hunting. But my friend had told me that I may not want to stay with her that night because weird things had been happening in her house, and I told her, "Oh, you know, nothing scares me. I was young then, and I welcomed the time to go spend with her and her daughter." So we ate supper, and it got dark, and we went to bed. Well, their house was a long contemporary ranch-style house with one big bedroom on one end, and the living room in the middle, and the kitchen on the other end with an attached garage. Well, we talked for a while, and then we went to sleep. And I woke up all of a sudden; both of our daughters were just screaming loudly. Oh! They were in a little nursery that was kind of attached on the side of the bedroom we were in.
+Okay, so it was raining that weekend, like it can rain in Houston in the coastal areas. You know, it just rains and rains, and our husbands went on and went hunting. But my friend had told me that I may not want to stay with her that night because weird things had been happening in her house, and I told her, "Oh, you know, nothing scares me. I was young then, and I welcomed the time to go spend with her and her daughter." So we ate supper, and it got dark, and we went to bed. Well, their house was a long contemporary ranch-style house with one big bedroom on one end, and the living room in the middle, and the kitchen on the other end with an attached garage. Well, we talked for a while, and then we went to sleep. And I woke up all of a sudden; both of our daughters were just screaming loudly.
+
+[00:55:15] Art Bell:  
+Oh!
+
+[00:55:15] Caller 8 (Pat):  
+They were in a little nursery that was kind of attached on the side of the bedroom we were in.
 
 [00:55:22] Art Bell:  
 Yes.
@@ -1009,7 +1021,13 @@ Yes. And so it left, and I got up to see what the girls were doing, and they wer
 You're like every lady who dies in any horror flick I've ever seen. Yeah, sure. Let's go to the basement. Well, let's go open the door. Oh, let's see who's out there with the kitchen knife. Yeah, right. That's right. That's right. So you go to the door, huh?
 
 [00:56:43] Caller 8 (Pat):  
-Right. So I go. I'm headed for the kitchen to go to the garage door because that's where the pounding was. Well, then the pounding stopped there, and I looked over to my right, and those there were big patio doors looking out at their big backyard, and there was huge, just pounding, just frantic pounding, pounding like the glass would almost break. Yeah. But when I looked, there was nobody there. So by this time, I was really kind of afraid, and my friend was going.
+Right. So I go. I'm headed for the kitchen to go to the garage door because that's where the pounding was. Well, then the pounding stopped there, and I looked over to my right, and those there were big patio doors looking out at their big backyard, and there was huge, just pounding, just frantic pounding, pounding like the glass would almost break.
+
+[00:57:02] Art Bell:  
+Yeah.
+
+[00:57:03] Caller 8 (Pat):  
+But when I looked, there was nobody there. So by this time, I was really kind of afraid, and my friend was going.
 
 [00:57:12] Art Bell:  
 Well, it's about time.
@@ -1426,7 +1444,13 @@ Oh, yes.
 And the story I have is it's not so much a terrifying one, but a spooky one, nonetheless. My grandfather passed away when I was about 15, and he was an unusual guy. The best way to describe him would probably be as a little bit ornery. You know, he was 77 when he died, and he was still.
 
 [01:17:32] Art Bell:  
-You earn the right to be ornery. Exactly. By 77.
+You earn the right to be ornery.
+
+[01:17:33] Caller 12 (Brad):  
+Exactly.
+
+[01:17:34] Art Bell:  
+By 77.
 
 [01:17:36] Caller 12 (Brad):  
 Yeah, and he was still you know telling funny jokes and pulling pranks and grabbing the dog's tail when it walked by, and he was an interesting guy. And he had a heart attack, and he was in a coma, and of course the whole family gathered. You know, went to upstate New York and gathered around him, and my sister was there, and she was she had recently gotten married, and she was the apple of his eye. They were just so very close.
@@ -2944,7 +2968,13 @@ And so I'm screaming like a banshee at the top of these steps.
 This sounds like a nightmare.
 
 [02:45:31] Caller 28 (Aaron):  
-Yeah, except I lived it. And so then I jump down the entire flight of steps, and then with one more jump, I jump across the living room floor. Yes. And my mother, you know, of course the hair on the back of her neck stands up. She goes running upstairs with a butcher knife out of the kitchen, going to try to get whatever's getting at her kid.
+Yeah, except I lived it. And so then I jump down the entire flight of steps, and then with one more jump, I jump across the living room floor.
+
+[02:45:42] Art Bell:  
+Yes.
+
+[02:45:42] Caller 28 (Aaron):  
+And my mother, you know, of course the hair on the back of her neck stands up. She goes running upstairs with a butcher knife out of the kitchen, going to try to get whatever's getting at her kid.
 
 [02:45:51] Art Bell:  
 Oh,
@@ -3568,7 +3598,19 @@ And like moved up to the living room, and it got very, very intense and very, ve
 What noise? And what are you talking about?
 
 [03:16:24] Caller 33 (Michael):  
-It was almost like about the same growl we heard the night before, but very loud. Yes. The house was on, and it scared us so bad that we had so much adrenaline that we just sat there. On we didn't even move for almost an hour.
+It was almost like about the same growl we heard the night before, but
+
+[03:16:30] Art Bell:  
+Oh.
+
+[03:16:31] Caller 33 (Michael):  
+Very loud.
+
+[03:16:32] Art Bell:  
+Yes.
+
+[03:16:32] Caller 33 (Michael):  
+And the house was on, and it scared us so bad that we had so much adrenaline that we just sat there. On we didn't even move for almost an hour.
 
 [03:16:39] Art Bell:  
 Well, that's how young people react. Older people have they have heart attacks and die.
@@ -3616,7 +3658,13 @@ Yeah, this happened to me. It would be New Year's Eve, '79 into '80.
 All right.
 
 [03:18:40] Caller 34 (Stephanie):  
-And I had been living in a communal house, and the guy who owned the house and his girlfriend were- I don't know- I lived a sheltered life, and they were into what I've later found to be black arts. Oh. And they were talking about, you know, becoming possessed so that they could get power. And I eventually moved out of the house and was dating the guy's brother.
+And I had been living in a communal house, and the guy who owned the house and his girlfriend were- I don't know- I lived a sheltered life, and they were into what I've later found to be black arts.
+
+[03:18:55] Art Bell:  
+Oh.
+
+[03:18:56] Caller 34 (Stephanie):  
+And they were talking about, you know, becoming possessed so that they could get power. And I eventually moved out of the house and was dating the guy's brother.
 
 [03:19:06] Art Bell:  
 Really.

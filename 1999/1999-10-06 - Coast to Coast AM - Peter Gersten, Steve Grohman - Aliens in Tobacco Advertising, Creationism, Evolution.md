@@ -119,10 +119,19 @@ I'm trying to find out how many markets had actually appeared, and I'm not sure.
 Perhaps we should investigate and find out how many abductees are smokers.
 
 [00:15:59] Peter Gersten:  
-How could we find that out? I have no idea. I would say probably about 90%.
+How could we find that out?
+
+[00:16:00] Art Bell:  
+I have no idea.
+
+[00:16:01] Peter Gersten:  
+I would say probably about 90%.
 
 [00:16:05] Art Bell:  
-Well, abductees and astrologists.
+Well,
+
+[00:16:06] Peter Gersten:  
+Abductees and astrologists.
 
 [00:16:07] Art Bell:  
 No, that would not make sense. I mean, if they were smokers, then this tobacco company, RJ Reynolds, a big tobacco company, would be deriding their own, and they wouldn't want to do that. They're having enough trouble these days, aren't they?

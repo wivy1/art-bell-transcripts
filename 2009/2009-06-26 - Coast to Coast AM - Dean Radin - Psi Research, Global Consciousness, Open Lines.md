@@ -796,13 +796,13 @@ Nonordinary state of awareness combined with typically with emotional motivation
 Is there? I wonder if anybody's done any studies. You keep mentioning the geomagnetic field. It is in an unusual state right now, nearly not affected at all by the sun. The sun is so quiet right now that the geomagnetic field is simply unaffected by the sun. It's at an all-time quiet, and then of course, presumably, eventually we're going to move into a very active phase with the sun, and we're going to be getting all kinds of flares, and the geomagnetic field will get very active. There should be some sort of correlation between the active periods of the geomagnetic field and the quiet times, yes?
 
 [01:51:15] Dean Radin:  
-Yes. Although the now that we're beginning to understand that there are certain frequencies involved, the solar wind is still pushing.
+Yes. Although the now that we're beginning to understand that there are certain frequencies involved, the solar wind is still pushing. It's pushing
 
 [01:51:24] Art Bell:  
-Pushing. That's true.
+That's true.
 
 [01:51:25] Dean Radin:  
-Even though there aren't sunspots, we're still getting the solar wind. Fortunately, otherwise we'd all be fried by now.
+even though there aren't sunspots, we're still getting the solar wind. Fortunately, otherwise we'd all be fried by now.
 
 [01:51:31] Art Bell:  
 Believe it or not, there was actually some recent days there were articles about it, Dean, in which the solar wind slowed almost to nothing. It was remarkable,

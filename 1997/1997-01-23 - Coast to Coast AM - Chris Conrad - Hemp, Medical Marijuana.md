@@ -1283,10 +1283,10 @@ What's going to happen in that regard, I think, is that we're going to have to b
 So it would have to be incrementally then,
 
 [02:05:54] Chris Conrad:  
-Right? Because as the infrastructure grows, then at that point the amount of production grows. I think there's a real danger that you clearly and correctly pointed out that if one part of the production process gets too far ahead, it's going to throw the whole thing out of balance. If
+Right? Because as the infrastructure grows, then at that point the amount of production grows. I think there's a real danger that you clearly and correctly pointed out that if one part of the production process gets too far ahead, it's going to throw the whole thing out of balance.
 
-[02:06:11] Art Bell:  
-Somebody wants to get hold of you for information or get your book, what is the title of your book?
+[02:06:09] Art Bell:  
+Mm-hmm. Um, if somebody wants to get hold of you for information or get your book, what is the title of your book?
 
 [02:06:16] Chris Conrad:  
 Well, my book that is currently available is called Hemp: Lifeline to the Future, and that's available in various bookstores like Tower Records and Books, and any bookstore can order it. It's listed with the ISBN. In March, I'm having a new book that's going to be released. It's called Hemp for Health. That's going to be available in health food stores and bookstores, things like that too. So those are the two books for people who are interested in general information or who would like to make a donation to support some of the efforts of the Business Alliance for Commerce in Hemp,

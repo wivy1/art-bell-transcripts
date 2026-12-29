@@ -836,7 +836,13 @@ I imagine so, and from the stories I've heard, that it was quite a dangerous thi
 Do you know how they got their hands on these in the first place? I mean, how did they get them?
 
 [00:55:24] Bob Lazar:  
-I don't know. I don't know. Unfortunately, a lot of the information is compartmentalized, so nobody has no one person has the whole story about everything, and that's typically done in any government project. Absolutely. So nobody can walk away with, you know, the whole project or knowledge of everything. But yeah, I wish I had the complete picture of what was going on. Even just smaller pieces to the picture, I did have. I would be very interested in how the navigational system operated. That still kind of puzzles me, as do flight controls and things of that sort. But
+I don't know. I don't know. Unfortunately, a lot of the information is compartmentalized, so nobody has no one person has the whole story about everything, and that's typically done in any government project.
+
+[00:55:36] Art Bell:  
+Absolutely.
+
+[00:55:36] Bob Lazar:  
+So nobody can walk away with, you know, the whole project or knowledge of everything. But yeah, I wish I had the complete picture of what was going on. Even just smaller pieces to the picture, I did have. I would be very interested in how the navigational system operated. That still kind of puzzles me, as do flight controls and things of that sort. But
 
 [00:56:01] Art Bell:  
 And propulsion, this element, what is it? 116.
@@ -1121,7 +1127,13 @@ Oh, it was pretty widespread.
 Yeah,
 
 [01:19:14] Bob Lazar:  
-It went all over the place. You know, I had seen because they interrupt. Well, I don't know if they interrupted it, but it was in the middle of the 5 o'clock news. Oh yeah, a live broadcast, and I've seen that exact broadcast repeated on Japanese television and you know in Germany, so it made the world fast.
+It went all over the place. You know, I had seen because they interrupt. Well, I don't know if they interrupted it, but it was in the middle of the 5 o'clock news.
+
+[01:19:25] Art Bell:  
+Oh yeah.
+
+[01:19:25] Bob Lazar:  
+A live broadcast, and I've seen that exact broadcast repeated on Japanese television and you know in Germany, so it made the world fast.
 
 [01:19:36] Art Bell:  
 What was the nickname you used for that interview?

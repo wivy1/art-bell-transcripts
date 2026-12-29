@@ -386,19 +386,25 @@ Yeah, and the one reason that happened was I followed this vehicle into the Mart
 Yes.
 
 [00:27:57] Edward A. Dames:  
-When one remote views that, all they get is the Martian atmosphere. That's
+When one remote views that, all they get is the Martian atmosphere. That's it. So it vaporizes.
 
-[00:28:06] Art Bell:  
-It. So it vaporizes. That's very interesting because scientists have said that the Martian atmosphere has been variable with these sun flares we've been having. The Martian atmosphere, when it's hit with a CME or sun flare, expands further out than they thought. And I wasn't
+[00:28:04] Art Bell:  
+Well, that's, that's very interesting because scientists have said that the Martian atmosphere has been variable with these sun flares we've been having. The Martian atmosphere, when it's hit with a CME or sun flare, expands further out than they thought. And-
 
-[00:28:19] Edward A. Dames:  
-Aware of that.
+[00:28:18] Edward A. Dames:  
+I wasn't aware of that.
 
 [00:28:20] Art Bell:  
 So that's kind of an interesting result you just gave us. That well, the
 
 [00:28:26] Edward A. Dames:  
-Trajectory appeared to be correct, but the calculations for the atmosphere. We NASA needs to study the Martian atmosphere more before they do this again. And that was the problem.
+Trajectory appeared to be correct, but the calculations for the atmosphere. We NASA needs to study the Martian atmosphere more before they do this again.
+
+[00:28:36] Art Bell:  
+Okay.
+
+[00:28:36] Edward A. Dames:  
+And that was the problem.
 
 [00:28:37] Art Bell:  
 Could we even through through remote viewing, Ed? Could we even find out? For example, Mars once had a really thick atmosphere. It once had abundant water. I mean, rivers of water. It had a stronger magnetic field. It was a viable planet. It may well have had life. We've got this rock from Mars that has microbial life. They say within. And I remember you're once saying that something beneath the surface of Mars was awakening. Does whatever awakening beneath Mars have anything to do with our terrible, terrible record, as well as the Russians, of getting probes to Mars?
@@ -689,13 +695,13 @@ That's correct. So I want to cover just these few things for really the last tim
 And I know it's been true in past droughts that a cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
 
 [00:55:42] Edward A. Dames:  
-That's right, and there's going to be super droughts now, very, very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out
+That's right, and there's going to be super droughts now, very, very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out on the stand.
 
-[00:56:45] Art Bell:  
-On the stand. Probably can't get it yet. It's really not supposed to be out until December fourteenth, but that is what we wrote about it. Well,
+[00:56:46] Art Bell:  
+Probably can't get it yet. It's really not supposed to be out until December fourteenth, but that is what we wrote about, Ed.
 
 [00:56:53] Edward A. Dames:  
-That happens to be something that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
+Well, that happens to be, that happens to be something that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
 
 [00:57:07] Art Bell:  
 How far is it going to go in terms of human survival? In other words, how many of us are going to make it through to the other side? Is there any way to know that? There is,
@@ -944,10 +950,16 @@ In PsiTech. We're going to put an X on a pinpoint location of one one of the big
 Ah, and by that, I assume you don't mean a big chest filled with gold coins and trinkets.
 
 [01:10:55] Edward A. Dames:  
-No, no, actually we don't. That's not what that not the Lost Dutchman Mine, not General Yamashita’s treasure. Something else. Are you going? Something else is very apropos to the changing millennium. Are
+No, no, actually we don't. That's not what that not the Lost Dutchman Mine, not General Yamashita’s treasure. Something else.
 
-[01:11:10] Art Bell:  
-You going
+[01:11:05] Art Bell:  
+Are you going to-
+
+[01:11:05] Edward A. Dames:  
+Something else is very apropos to the changing millennium.
+
+[01:11:13] Art Bell:  
+Are you going to tell us?
 
 [01:11:15] Edward A. Dames:  
 Yeah.

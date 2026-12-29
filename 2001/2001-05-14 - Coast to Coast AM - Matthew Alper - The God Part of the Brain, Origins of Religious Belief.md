@@ -311,7 +311,19 @@ Well, that's true, and that's because you know
 That's why I'm asking.
 
 [00:40:08] Matthew Alper:  
-Eastern religions and philosophies promote things like tolerance and nonviolence. Yes. Though, nevertheless, not all of them do. You know, even the Buddhists and you know the Buddhists have a history of war too. They've been fighting the Hindus, you know, for all of these years, and you know, even well, there are different schools of Buddhism, but yes, often a spirituality can be devoid of all of the religious, you know, the potential threats involved in religiosity and religion.
+Eastern religions and philosophies promote things like tolerance
+
+[00:40:12] Art Bell:  
+Yeah.
+
+[00:40:13] Matthew Alper:  
+and nonviolence.
+
+[00:40:14] Art Bell:  
+Yes.
+
+[00:40:14] Matthew Alper:  
+Though, nevertheless, not all of them do. You know, even the Buddhists and you know the Buddhists have a history of war too. They've been fighting the Hindus, you know, for all of these years, and you know, even well, there are different schools of Buddhism, but yes, often a spirituality can be devoid of all of the religious, you know, the potential threats involved in religiosity and religion.
 
 [00:40:41] Art Bell:  
 Well, Japanese Buddhism, for example, since we fought the Japanese, you may recall they attacked us at Pearl Harbor. It's a bit different than other Eastern religions in that it's more ancestor worship than it is traditional Buddhism.
@@ -609,7 +621,13 @@ Ah. Or they can order it from my website, which is `godpart.com`. In which case,
 Have you ever heard the words John Lennon's "Imagine"? Have you ever heard "Imagine"?
 
 [01:10:22] Matthew Alper:  
-Ah, yes, I have. Yeah. You played it last time.
+Ah, yes, I have.
+
+[01:10:23] Art Bell:  
+You have.
+
+[01:10:24] Matthew Alper:  
+Mm-hmm. You played it last time.
 
 [01:10:26] Art Bell:  
 Yeah, it's an Alper song all the way. Listen, hold on. We'll go to the phones if you're up for it. All right?
@@ -666,7 +684,13 @@ Well, I'm in California.
 Okay.
 
 [01:15:03] Caller 1:  
-And I'd like to say hi to my good friend in Canada, who I believe is listening. His name's Corey. No. And I have three questions I'd like to put up front, so you can answer them in any order, because I am very logical minded, and I'd appreciate all.
+And I'd like to say hi to my good friend in Canada, who I believe is listening. Her name's Corey.
+
+[01:15:09] Art Bell:  
+No.
+
+[01:15:09] Caller 1:  
+And I have three questions I'd like to put up front, so you can answer them in any order, because I am very logical minded, and I'd appreciate all.
 
 [01:15:16] Art Bell:  
 Why don't we do one at a time? So pick your favorite.
@@ -1192,7 +1216,13 @@ But Matthew, how do you know?
 Because unless you can show me a miracle, unless you can handle on national television, you know, there's no reason for me to believe that we're believing in miracles because we're seeing them. We're believing in them because we're projecting our inherent perception of reality onto the world around us, and we're coming up with people who walk on water, and in other religions, people who can shoot fire bolts from their fingertips, et cetera. Do we see this in everyday life? Do we ever see this? Have we ever seen it? No, we've heard about it in ancient texts, but that doesn't prove that they're real. These miracles are projections of this inherent perception that we have, but our perception is not based on the miracles. Again, how many of us believe that someone can walk on water? A good percent of the human population. How much of us have seen someone walk on water? No one.
 
 [02:01:47] Caller 6:  
-So again, can I ask you, can I interject here just for a second?
+But Matthew?
+
+[02:01:47] Matthew Alper:  
+So again-
+
+[02:01:48] Caller 6:  
+Could I, can I ask you, can I interject here just for a second?
 
 [02:01:51] Matthew Alper:  
 Yes, go ahead.

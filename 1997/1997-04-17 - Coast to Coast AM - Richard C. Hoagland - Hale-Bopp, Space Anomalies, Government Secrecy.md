@@ -326,13 +326,13 @@ Yeah, I'm pretty proud.
 I was looking down here. KCBS is way down on the list.
 
 [00:40:20] Art Bell:  
-Well, I, you know, my
+Well, I, you know, I don't want-
 
 [00:40:22] Richard C. Hoagland:  
-Old alma mater out there. I don't.
+My old alma mater out there.
 
 [00:40:22] Art Bell:  
-I don't want to talk about what's happening to others so much, although there is.
+I don't, I, I don't want to talk about what's happening to others so much, although there is.
 
 [00:40:28] Richard C. Hoagland:  
 Well, you know what it is, Art. It's It doesn't sound weird. It's not you. It's the guest you have on.

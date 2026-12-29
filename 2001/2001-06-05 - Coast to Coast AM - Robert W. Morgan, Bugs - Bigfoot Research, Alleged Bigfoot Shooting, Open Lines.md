@@ -1411,7 +1411,7 @@ Black.
 Black.
 
 [01:34:43] Bugs:  
-I couldn't see any pupils or anything like that. I'm just black eyes, little larger than human eyes.
+Uh-huh. I couldn't see any pupils or anything like that. I'm just black eyes, little larger than human eyes.
 
 [01:34:55] Art Bell:  
 Okay.

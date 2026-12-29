@@ -1383,8 +1383,8 @@ I understand.
 [01:47:29] Edward A. Dames:  
 Okay. The so-called chemtrails are they are one of the two key components of an extremely sophisticated weapon system.
 
-[01:47:47] Art Bell:  
-One of two key components of a weapon system.
+[01:47:45] Art Bell:  
+Huh. One of two key components of a weapon system.
 
 [01:47:52] Edward A. Dames:  
 Yeah, very, very effective, very sophisticated.

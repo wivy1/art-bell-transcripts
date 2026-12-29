@@ -1318,19 +1318,25 @@ You know, and like I told you, I didn't think he was going to do it. And there's
 Was that used then in a movie?
 
 [01:23:54] Ky Michaelson:  
-No, it was used in an ABC special. Why the world's most spectacular
+No, it was used in an ABC special. No, the world's most spectacular stunt-
 
-[01:24:02] Art Bell:  
-What's something like that worth to the jumper?
+[01:24:00] Art Bell:  
+As a matter of curiosity, what's something like that worth to the jumpee?
 
 [01:24:06] Ky Michaelson:  
-We got $250,000 for that stuff.
+We got a quarter million dollars for that stunt.
 
 [01:24:07] Art Bell:  
 That's a lot of money.
 
 [01:24:09] Ky Michaelson:  
-That's a lot of money. You know, yeah. I, you know, the people will say to me, "Well, why do you risk your life?" You know, money. How far? What do you have to do to make $60,000? You know, a man that makes $60,000 in a year and he goes to work. You know, all those times, he's going to be at more risk than we are to stick our neck out for 30 seconds and make $60,000. And some of the bigger, larger high falls that we did, like in *Stick* and *Sharky's Machine*, those were what the payoffs.
+That's a lot of money. You know, yeah. I, you know, the people will say to me, "Well, why do you risk your life?" You know,
+
+[01:24:15] Art Bell:  
+Money?
+
+[01:24:16] Ky Michaelson:  
+How far? What do you have to do to make $60,000? You know, a man that makes $60,000 in a year and he goes to work. You know, all those times, he's going to be at more risk than we are to stick our neck out for 30 seconds and make $60,000. And some of the bigger, larger high falls that we did, like in *Stick* and *Sharky's Machine*, those were what the payoffs.
 
 [01:24:35] Art Bell:  
 And you're claiming that the reason is because it's all tested so well beforehand. You know, or you think you know exactly what's going to happen. What percentage of those high risk jumps go wrong?

@@ -766,7 +766,13 @@ But hey, you know what? You've always been the landmark.
 Well, I've always
 
 [00:52:23] Caller 6 (Joseph):  
-First started to have a dedicated website, streaming the web, international eight hundred numbers, all this stuff.
+First show to have a dedicated website, streaming the web,
+
+[00:52:25] Art Bell:  
+Yes.
+
+[00:52:26] Caller 6 (Joseph):  
+International eight hundred numbers, all this stuff.
 
 [00:52:29] Art Bell:  
 Do you know that I began with? I'm afraid this dates me, but I began with a BBS.
@@ -1441,10 +1447,10 @@ I believe that. Redacted. What do you think? This is your first shortwave appear
 Well, I appreciate Michelle calling in to let us know that we're on shortwave, but there will be some shows in the future that Art will have to add a warning ahead of time, and that's how you'll know it's going to be a good one.
 
 [01:27:18] Art Bell:  
-Ah. Yeah, she's right. I, you know, I some shows that I have like EVPs, you know, ghost voices and things like that. I do warn.
+Ah. Yeah, she's right. I, you know, I some shows that I have like EVPs, you know, ghost voices and things like that. I do warn people.
 
 [01:27:26] Caller 11 (Michelle):  
-I love that stuff.
+Oh, I love that stuff.
 
 [01:27:27] Art Bell:  
 You do? You love it?
@@ -1492,7 +1498,7 @@ Cold, dead eyes, yes, determined look on their face, and you instinctively just 
 Like shark eyes.
 
 [01:29:00] Heather Wade:  
-Mm-hmm. Yes.
+Mm-hmm. Yes. Yes.
 
 [01:29:02] Art Bell:  
 Cold, dead, and black.

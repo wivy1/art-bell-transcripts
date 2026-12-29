@@ -1841,7 +1841,13 @@ Yeah, pretty much. Yeah.
 Okay. Well, I met some people who told me that they were people that received writings, and they received a writing from space people for me.
 
 [01:49:06] Art Bell:  
-Automatic writings? That kind of thing? Yes.
+Automatic writings? That kind of thing?
+
+[01:49:07] Caller 18 (Steve):  
+Yes.
+
+[01:49:08] Art Bell:  
+Yeah.
 
 [01:49:08] Caller 18 (Steve):  
 And they read it to me, and it sounded more like me than me.

@@ -161,10 +161,10 @@ Yes.
 Yeah, that was an iron asteroid of quite small, under 100 feet in diameter.
 
 [00:27:31] Art Bell:  
-Under 100 feet.
+Under 100 feet. Wow!
 
 [00:27:33] Jerry Pournelle:  
-Wow! It was quite small. If it, you know, when it there was a company formed to go mine it, thinking that anything that made that big a crater would had to be a lot of very valuable nickel iron down there.
+Yeah. It was quite small. If it, you know, when it there was a company formed to go mine it, thinking that anything that made that big a crater would had to be a lot of very valuable nickel iron down there.
 
 [00:27:45] Art Bell:  
 Right.
@@ -233,7 +233,13 @@ It wouldn't do us any good. You'd have about four years with almost no crops. Yo
 No, it's unthinkable. It would destroy the economy of the world.
 
 [00:30:31] Jerry Pournelle:  
-The economy'd be gone. Some people would live through it, but you wouldn't have much crops. You wouldn't have much economy. You'd just a great deal of the electrical generating structure would be gone, that you're not going to grow stuff under lights, and you're talking about what? I don't know. In Lucifer's Hammer, I think we figured something like a quarter of the population survived. Maybe that, maybe less.
+The economy'd be gone. Some people would live through it, but you wouldn't have much crops. You wouldn't have much economy. You'd just a great deal of the electrical generating structure would be gone, that you're not going to grow stuff under lights, and you're talking about what? I don't know. In Lucifer's Hammer, I think we figured something like a quarter of the population survived.
+
+[00:30:56] Art Bell:  
+Mm-hmm.
+
+[00:30:57] Jerry Pournelle:  
+Maybe that, maybe less.
 
 [00:30:59] Art Bell:  
 Does our solar system? I'm not an astronomer, but does it move through areas of greater density of these objects?
@@ -2300,10 +2306,10 @@ He doesn't really want to meet it.
 Maybe he should go out in the woods and knock on some logs. He might be able to meet a bigfoot and chupacabra both.
 
 [02:02:05] Art Bell:  
-That's what I told him. Go on out there. Take a tape recorder so we can hear the sounds while it eats you. Yeah.
+That's what I told him. Go on out there. Take a tape recorder so we can hear the sounds while it eats you.
 
-[02:02:12] Caller 25 (Jason):  
-Another thing with that Hoagland debate. Is there a station west of the Rockies that I can pick up here?
+[02:02:11] Caller 25 (Jason):  
+Yeah. Another thing with that Hoagland debate. Is there a station west of the Rockies that I can pick up here?
 
 [02:02:20] Art Bell:  
 Oh, that's right. I might be late for you, huh?

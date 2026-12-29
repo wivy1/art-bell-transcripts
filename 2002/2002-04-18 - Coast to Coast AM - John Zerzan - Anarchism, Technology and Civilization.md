@@ -686,10 +686,10 @@ Well, first of all, I wouldn't want that power because if I did, I wouldn't be a
 Why do you see? What do you think are the main reasons people say government or control is even justified?
 
 [01:17:18] John Zerzan:  
-Why?
+Why? Why do people think government-
 
 [01:17:18] Art Bell:  
-Why do people think government? Yeah, that's right. I'm asking you to defend it from their point of view. Why is it? Why is it justified in their point of view?
+Yeah, that's right. I'm asking you to defend it from their point of view. Why is it? Why is it justified in their point of view?
 
 [01:17:27] John Zerzan:  
 Well, I think it isn't very much justified anymore. I mean, you can see.
@@ -1256,10 +1256,22 @@ No, no, these are small outfits. But I'm glad you brought it up because I was su
 So, in other words, plug your book.
 
 [02:08:29] John Zerzan:  
-Yeah. Yeah.
+Yeah.
 
 [02:08:29] Art Bell:  
-Okay. John, you're all right, John.
+Yeah, okay.
+
+[02:08:31] John Zerzan:  
+Yeah.
+
+[02:08:32] Art Bell:  
+John-
+
+[02:08:33] John Zerzan:  
+I've got- I-
+
+[02:08:33] Art Bell:  
+You're all right, John.
 
 [02:08:35] John Zerzan:  
 Some other stuff too.

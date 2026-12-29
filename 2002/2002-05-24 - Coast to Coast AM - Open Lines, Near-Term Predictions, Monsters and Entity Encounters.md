@@ -2209,10 +2209,10 @@ Well, I tell you what, Art, it left a lasting impression. I pretty much lost my 
 He, you were assaulted.
 
 [02:19:13] Caller 20:  
-I was. I was raped. But as I said, I was also mesmerized, so that I was raped. But this creature had the ability to be inside my mind and make himself extremely desirable to me. Yeah.
+I was. I was raped. But as I said, I was also mesmerized, so that I was raped. But this creature had the ability to be inside my mind and make himself extremely desirable to me. So much-
 
 [02:19:33] Art Bell:  
-Yeah. You see, I as I've listened tonight to these various stories, I'm beginning to see a connection. I think between out of body or astral travel and the kind of situation you're talking about, and so many others have tonight. And I know it's going to be a challenge for OBE investigators to really start talking about this, but I think it's time they did.
+Yeah, yeah. You see, I as I've listened tonight to these various stories, I'm beginning to see a connection. I think between out of body or astral travel and the kind of situation you're talking about, and so many others have tonight. And I know it's going to be a challenge for OBE investigators to really start talking about this, but I think it's time they did.
 
 [02:20:02] Caller 20:  
 Well, it's certainly not something like I was seeking. I wasn't. I wasn't looking on this radio. I was just, you know, like I say, people just pass the time of day or night, you know, on the dang thing, and I wasn't at all afraid. Well, the next thing that happens is hours later. This basically, Art. I have to say, this is a werewolf. He called himself Wolfman. Ah, yeah.

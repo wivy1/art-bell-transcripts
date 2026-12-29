@@ -1851,8 +1851,8 @@ Yeah, very slowly, and passes the sun. Well, lots of times, not really slowly. W
 [02:23:14] David B. Sereda:  
 Well, I got Joe Nuth to agree with me with that, and that's the head of astrochemistry at NASA. I don't. I'm not going to argue with you with things that happen on ice on the shuttle itself that may have been shaded from the sun. The idea.
 
-[02:23:28] James Oberg:  
-We didn't think of that. That's right.
+[02:23:27] James Oberg:  
+Oh, we should have thought of that. We didn't think of that. That's right.
 
 [02:23:29] David B. Sereda:  
 I mean, you. I'm not. I'm not going to go into that conversation. I'm only going to go into the hypothesis. And again, I've had many scientist scientists teachers that I've run the same question by about ice surviving in space. So, so the satellite,

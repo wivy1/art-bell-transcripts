@@ -1559,7 +1559,7 @@ Hi, Barbie.
 And I wanted to let you know about that odd soda that you guys have been talking about.
 
 [01:45:53] Art Bell:  
-You mean Love Potion Number Nine? That's what I'm.
+You mean Love Potion Number Nine? That's what I'm gonna call it.
 
 [01:45:57] Caller 18 (Barbie):  
 I wouldn't exactly call it that. That's guarana that they put in that, which is a really high caffeine herb from South America. It is not an aphrodisiac.
@@ -1880,7 +1880,13 @@ Well, no, I heard on a program there was maybe either Brazil or somewhere there 
 Well, the rumor was that it was a UFO crash. From what I heard from Stanton, it's not true. Ah. It grew out of the fact that he is going to a conference in Brazil.
 
 [01:56:30] Caller 24:  
-Okay. Well, I just thought. Well, what they talked about was that there was two bodies. One had passed away, then one was taken to the United States, and any possible for the chupacabra, you know, the alien connection, shall we say, is some sort of hybrid. Well, you know, yeah. The lady talked about opening that window, shall we say. Yes. The, well.
+Okay. Well, I just thought. Well, what they talked about was that there was two bodies. One had passed away, then one was taken to the United States, and any possible for the chupacabra, you know, the alien connection, shall we say, is some sort of hybrid. Well, you know, yeah. The lady talked about opening that window, shall we say.
+
+[01:56:56] Art Bell:  
+Yes.
+
+[01:56:57] Caller 24:  
+The, well.
 
 [01:56:59] Art Bell:  
 What do you think? Let me ask you what you think. Do you think this chupacabra thing is real, or do you think it is just some growing myth?
@@ -2255,10 +2261,22 @@ What?
 By then, it's kind of too late.
 
 [02:17:38] Caller 28 (DJ):  
-Well, you know, Art, you're right, but I think if I did anything else, I would be taking an offensive position, and that's not right.
+Well, you know, Art, you're right, but I think if I did anything else, I would be taking an offensive position,
+
+[02:17:47] Art Bell:  
+Mm-hmm.
+
+[02:17:48] Caller 28 (DJ):  
+And that's not right.
 
 [02:17:49] Art Bell:  
-I hear you. Well, thank you.
+I hear you.
+
+[02:17:50] Caller 28 (DJ):  
+Yeah.
+
+[02:17:50] Art Bell:  
+Well, thank you.
 
 [02:17:52] Caller 28 (DJ):  
 Thank you.

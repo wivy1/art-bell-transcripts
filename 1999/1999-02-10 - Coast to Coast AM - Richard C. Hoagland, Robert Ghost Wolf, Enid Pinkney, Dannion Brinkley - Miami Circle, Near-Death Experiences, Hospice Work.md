@@ -2639,7 +2639,7 @@ You know, you're right, Art. I agree.
 All right.
 
 [02:55:27] Dannion Brinkley:  
-I have to agree.
+I mean, I have to agree.
 
 [02:55:28] Caller 6 (David):  
 Yeah, I did have a question for Dannion, though.

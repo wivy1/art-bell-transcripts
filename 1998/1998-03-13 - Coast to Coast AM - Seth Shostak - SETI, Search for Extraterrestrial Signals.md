@@ -155,10 +155,22 @@ Well, you're right. Of course, you know ET hasn't sent us a fax telling us where
 Wait, wait, wait, wait. Why is it called Project Phoenix? Phoenix, of course, implies a rising from the ashes.
 
 [00:14:54] Seth Shostak:  
-Well, that's why the name was chosen. This used to be a NASA program up until 1993. Project I'm involved with was a NASA program. NASA federally funded, right? But then Congress killed it, 1993, and I think
+Well, that's why the name was chosen. This used to be a NASA program up until 1993. The project I'm involved with was a NASA program.
+
+[00:15:03] Art Bell:  
+NASA.
+
+[00:15:03] Seth Shostak:  
+Federally funded.
+
+[00:15:04] Art Bell:  
+Right.
+
+[00:15:05] Seth Shostak:  
+But then Congress killed it, 1993, and-
 
 [00:15:08] Art Bell:  
-You were due to receive like $100 million or something like that.
+I think you were due to receive like $100 million or something like that.
 
 [00:15:13] Seth Shostak:  
 Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than, you know, one-tenth of 1% of the NASA budget. It was something like 4¢ per year per taxpayer. That's-

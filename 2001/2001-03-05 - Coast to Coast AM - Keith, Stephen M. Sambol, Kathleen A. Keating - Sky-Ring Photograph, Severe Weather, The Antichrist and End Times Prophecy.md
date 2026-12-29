@@ -3845,10 +3845,16 @@ Well, it's very alarming. I talked to a former customs agent, John Carman. I thi
 Oh yeah, well, there's thousands a day at each border crossing coming across. I can't see how they could possibly thoroughly check every truck coming across.
 
 [03:14:56] Art Bell:  
-No, the answer is they don't.
+The an- the answer is they don't.
+
+[03:14:56] Kathleen A. Keating:  
+No, I-
+
+[03:14:57] Kathleen A. Keating:  
+They don't, and they-
 
 [03:14:57] Caller 25 (Michael):  
-They don't, and-
+No, they can't.
 
 [03:14:58] Kathleen A. Keating:  
 It's planned that they don't.

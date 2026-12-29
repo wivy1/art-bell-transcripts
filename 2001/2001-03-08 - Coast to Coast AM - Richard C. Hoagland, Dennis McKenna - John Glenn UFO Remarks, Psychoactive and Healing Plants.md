@@ -1931,19 +1931,13 @@ Shaman Pharmaceuticals.
 I worked there when they were first founded in around 1990, from 1990 to 1992. But that's a good point. They were attempting to exactly what you say, systematically investigate some of these rainforest remedies.
 
 [03:00:40] Caller 11:  
-What happened,
+What happened?
 
 [03:00:41] Dennis McKenna:  
-Nicole?
-
-[03:00:41] Caller 11:  
-Well, what happened to Shaman?
-
-[03:00:45] Dennis McKenna:  
-Well,
+Nicole? Well, what happened to Shaman? Well, I-
 
 [03:00:45] Caller 11:  
-Yeah. Well, what happened to the investigation of these plants?
+Yeah. Well, what happened to the, to the, to the investigation of these plants that-
 
 [03:00:49] Dennis McKenna:  
 Well, the company was not successful, but not because investigating these things is not a good idea. Probably because of more business decisions. You know, they're out there trying to compete in the world of venture capital and large pharmaceutical firms. I mean, I don't want to really get into it on the radio, but I just think that they made some decisions that were bad business decisions, and those didn't work out. They didn't have the resources to continue.

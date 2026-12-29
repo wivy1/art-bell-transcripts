@@ -497,10 +497,10 @@ All right. All right. We're going to take a break here. I want to talk more abou
 I'm 36.
 
 [00:59:29] Art Bell:  
-36. Well, I've got about 20 years and or so on you. And you know, I remember as I was growing up and beyond growing up in my twenties and to your age, I remember contrails real well. Yeah. I remember watching and observing contrails for years and years and years. You just look up and a puffy little white contrail. In a summer day, you
+36. Well, I've got about 20 years and or so on you. And you know, I remember as I was growing up and beyond growing up in my twenties and to your age, I remember contrails real well. Yeah. I remember watching and observing contrails for years and years and years. You just look up and a puffy little white contrail going overhead.
 
-[00:59:57] Jim Larranaga:  
-Look up and see them.
+[00:59:56] Jim Larranaga:  
+In a summer day, you look up and see them.
 
 [00:59:58] Art Bell:  
 Yeah, and it disappears, and you know, you can sort of see it wisping away and it wisps away. Well, beginning and I'm trying to think now when a few years ago, two or three or four years ago, here where I am, I'm out, Jim, where the skies are clear, the humidity is low. I'm near Death Valley in the desert,

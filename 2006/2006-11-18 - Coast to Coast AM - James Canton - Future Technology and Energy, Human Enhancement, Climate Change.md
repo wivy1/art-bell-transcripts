@@ -784,7 +784,13 @@ I have a hypothetical question about time travel.
 All right.
 
 [02:01:28] Caller 8 (Lou):  
-If - let's say someone developed either a device or a method to travel, and for instance, they did it and they were in Kansas City, and that was the point they started off at. No matter how long they're gone, or whether they go to the future or the past, because the Earth turns on its axis and because the Earth revolves around the sun, do you think he would the traveler would come back to a spot he left, which might even be empty space, or the spot that the method took him from?
+If - let's say someone developed either a device or a method to travel, and for instance, they did it and they were in Kansas City, and that was the point they started off at.
+
+[02:01:42] Art Bell:  
+Mm-hmm.
+
+[02:01:42] Caller 8 (Lou):  
+No matter how long they're gone, or whether they go to the future or the past, because the Earth turns on its axis and because the Earth revolves around the sun, do you think he would the traveler would come back to a spot he left, which might even be empty space, or the spot that the method took him from?
 
 [02:02:04] Art Bell:  
 Well, one would hope that he would come back to the same rough space. Now, I understand what you're saying. The Earth is, of course, all the time moving, and so would you come? Would you suddenly appear, for example, in empty space, a place where the Earth currently is not? And I suppose that's a possibility. But one would hope, whatever time travel method they came up with, that it would automatically return you to the Earth. But it's a very good question, and I don't have the full answer to it. That's for sure. If I did, I guess we'd have a time machine already, and we'd be traveling. So his question has been asked by many, and that is, of course, that the Earth is in orbit around the sun. So if you did time travel, would you suddenly appear in the vacuum of space, which wouldn't do you a whole lot of good, would it? Wild card line, Sean in New York, you're on the air. Hi.

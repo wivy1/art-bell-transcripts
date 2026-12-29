@@ -1927,10 +1927,10 @@ Yeah. The- yeah.
 And there was no one in the building at the time that this was recorded. We had set up the laptop and had left the building. You're also going to hear water in this building. I mean, in this recording, and there's no, there was no water.
 
 [01:46:41] Brendan Cook:  
-Now the water had been shut off at this building for, I believe, 15
+Now the water had been shut off at this building for, I believe, 15 years at this point.
 
 [01:46:44] Barbara McBeath:  
-Years at this point. Yeah, at least. And there was no source of water, but it was recorded in this recording.
+Yeah, at least. And there was no source of water, but it was recorded in this recording.
 
 [01:46:51] Brendan Cook:  
 And basically, we won't even give out what it's saying. I mean, that's pretty much up to everybody. A lot of people hear the same thing, but they can listen to it. You know, listeners can listen to it, figure out what they think it's saying. But just keep in mind, everything in this track should not have been recorded. Everything was just anomalous.

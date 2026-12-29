@@ -146,7 +146,13 @@ May have been made by a UCLA student because about the time we got out of Russia
 Did they really?
 
 [00:12:35] Lynn Schroeder:  
-They were sent to making chess pieces. The other interesting thing, when we were there for that conference during the Cold War, it was broken up in the middle. People had come about eight Westerners, but from all the communist countries, there were about 200 people, and all of a sudden it was attacked by Pravda. So then it was switched the last two days to the Czech embassy because that was a time when the Czechs were more liberal, which probably was a great political mistake for many of the Russians to get there. But they wanted to get the information out, and getting back to that question of good and evil that we had talked about before. Yes. What we kept getting from the Soviet scientists was these powers, these biological, natural powers, must be used for good, not for biological weapons. Well, they said it so many times, you began to wonder what the guys we weren't meeting were using it for. And people took really went out on a limb to give us stuff. We were given loads of bouquets, which is very common in Russia to greet visitors with flowers. But in the middle of ours, which filled the whole bathtub, were manuscripts. That's how we got a lot of manuscripts.
+They were sent to making chess pieces. The other interesting thing, when we were there for that conference during the Cold War, it was broken up in the middle. People had come about eight Westerners, but from all the communist countries, there were about 200 people, and all of a sudden it was attacked by Pravda. So then it was switched the last two days to the Czech embassy because that was a time when the Czechs were more liberal, which probably was a great political mistake for many of the Russians to get there. But they wanted to get the information out, and getting back to that question of good and evil that we had talked about before.
+
+[00:13:05] Art Bell:  
+Yes.
+
+[00:13:07] Lynn Schroeder:  
+What we kept getting from the Soviet scientists was these powers, these biological, natural powers, must be used for good, not for biological weapons. Well, they said it so many times, you began to wonder what the guys we weren't meeting were using it for. And people took really went out on a limb to give us stuff. We were given loads of bouquets, which is very common in Russia to greet visitors with flowers. But in the middle of ours, which filled the whole bathtub, were manuscripts. That's how we got a lot of manuscripts.
 
 [00:13:33] Art Bell:  
 I figured microphones.
@@ -401,7 +407,13 @@ I'm unilingual, so I just got the right person.
 Are Russians generally very open about this kind of thing, or do they, you know, in America when you talk about ufology, when you talk about nearly any area of psychic realm, you are criticized. As a matter of fact, there is a Phoenix City Councilwoman right now who has had the audacity to speak up and ask that there be an investigation into the Phoenix UFO sightings, and she is being roundly ridiculed and put down by her colleagues. What happens in Russia?
 
 [00:32:09] Lynn Schroeder:  
-Yeah, I think we call it the snicker effect here. Yeah. And so much is kept off the mainstream media. That's why shows like yours are so important. In Russia, it certainly seemed to be more open. Partially, this may be because it's an amalgam, really, of very ancient cultures, and people kept many of those beliefs. For example, the early parapsychologists, like Dr. Rhine, in this country, would have slit their throats before they ever admitted they'd had a psychic experience.
+Yeah, I think we call it the snicker effect here.
+
+[00:32:12] Art Bell:  
+Yeah.
+
+[00:32:12] Lynn Schroeder:  
+And so much is kept off the mainstream media. That's why shows like yours are so important. In Russia, it certainly seemed to be more open. Partially, this may be because it's an amalgam, really, of very ancient cultures, and people kept many of those beliefs. For example, the early parapsychologists, like Dr. Rhine, in this country, would have slit their throats before they ever admitted they'd had a psychic experience.
 
 [00:32:36] Art Bell:  
 Yes.

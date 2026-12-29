@@ -1145,13 +1145,13 @@ You don't think it's inevitably going to total destruction.
 Well, you recall the little red light, don't you? That I talked about.
 
 [01:28:16] Barbara Marx Hubbard:  
-Yes.
+Yes, right.
 
 [01:28:17] Art Bell:  
-Right. Yes, I think we have passed the point of no return. Now that doesn't mean that I think the world is going to end. I simply think that there is going to be very large change. Well, there
+Yes, I think we have passed the point of no return. Now that doesn't mean that I think the world is going to end. I simply think that there is going to be very large change. And-
 
 [01:28:27] Barbara Marx Hubbard:  
-We agree, Art.
+Well, there, there we agree, Art.
 
 [01:28:28] Art Bell:  
 And a lot of people are not going to make it to the other side.

@@ -1095,7 +1095,13 @@ And so the conclusions you've come to are that they had these underground facili
 That's correct, as far as we know.
 
 [01:13:58] Art Bell:  
-How much do you know now, Robert? I'm right out here. You may be near Wright-Patt, but I'm just around the corner from Area 51, just over the mountain from me here. And I'd be very interested in how much you know about Area 51. How compartmentalized the whole thing is.
+How much do you know now, Robert? I'm right out here. You may be near Wright-Patt, but I'm just around the corner from Area 51.
+
+[01:14:06] Robert Collins:  
+Mm-hmm.
+
+[01:14:06] Art Bell:  
+Just over the mountain from me here. And I'd be very interested in how much you know about Area 51. How compartmentalized the whole thing is.
 
 [01:14:16] Robert Collins:  
 All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual,

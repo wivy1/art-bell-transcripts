@@ -219,11 +219,11 @@ Is it possible? I have something for you to consider, Zecharia, that if we had a
 [00:36:12] Zecharia Sitchin:  
 Well, this is a hypothetical question. You may be really making a very important suggestion because if indeed the - what is it called in Turin? The Shroud of Turin
 
-[00:36:29] Art Bell:  
-Yes.
+[00:36:28] Art Bell:  
+The Shroud, yes.
 
 [00:36:30] Zecharia Sitchin:  
-Contains remains of the blood of Jesus, then it has the DNA of Jesus.
+Contains remainders of the blood of Jesus, then it has the DNA of Jesus.
 
 [00:36:36] Art Bell:  
 Yes, that's correct.

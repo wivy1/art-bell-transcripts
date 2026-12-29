@@ -1245,7 +1245,19 @@ But every now and then you need some meat.
 Yep.
 
 [01:34:02] Art Bell:  
-All right. A person here, Diana, up in Alaska, has a pot-bellied pig that is absolutely, totally an unhappy animal, grumpy, complaining, not happy, just leading an abysmal life. What advice do you offer such an owner with a pig?
+All right. A person here, Diana, up in Alaska, has a pot-bellied pig that is absolutely, totally an unhappy animal, grumpy, complaining, not happy.
+
+[01:34:19] Penelope Smith:  
+Mm.
+
+[01:34:20] Art Bell:  
+Just leading an abysmal life.
+
+[01:34:22] Penelope Smith:  
+Mm.
+
+[01:34:22] Art Bell:  
+What advice do you offer such an owner with a pig?
 
 [01:34:27] Penelope Smith:  
 Yeah. Well, it's a matter of tuning in to the pig, you know, I'd have to find out individually what's going on with the pig, whether it's uncomfortable physically, what its complaint is, you know, whether it's not in the right environment or whether it's been mistreated by previous people or whatever's going on. So I can't give sort of blanket advice. I'd have to actually tune into the pig, find out who it is, where it is.

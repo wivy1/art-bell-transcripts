@@ -1630,7 +1630,13 @@ Okay.
 All right, one more hour. It is. My guest is Alex Jason. He's in the Bay Area, and he'll be back one more hour of this expert guesting. I guess that's what you'd call it. I don't know about that last call. Yeah, call him back. Come back here and get this head. this part of this head. Yuck. Not my kind of work. Ladies and gentlemen, stay right where you are. It keeps coming from the high desert. I'm Art Bell.
 
 [02:06:31] Art Bell:  
-It absolutely is. Good morning. A riveting program. Alexander Jason is my guest, and he is an expert, a certified senior crime scene analyst, was an investigator, police officer in San Francisco, qualified expert witness, has a background that would take me the next 10 minutes to read, and we're talking about the use of deadly force when you can, when you can't, and attendant issues. Well, all right, Alex. Here, I've got a couple of faxes I want to read. All right. Art, Alex stated that using deadly force against your wife's ex-boyfriend was a different matter. My question is as follows: My wife-to-be's ex came to the house and just walked in. I didn't know him at the time. She was asleep on the couch. Now, if I would have had a gun and I had shot him, would I have gone to jail for murder?
+It absolutely is. Good morning. A riveting program. Alexander Jason is my guest, and he is an expert, a certified senior crime scene analyst, was an investigator, police officer in San Francisco, qualified expert witness, has a background that would take me the next 10 minutes to read, and we're talking about the use of deadly force when you can, when you can't, and attendant issues. Well, all right, Alex. Here, I've got a couple of faxes I want to read.
+
+[02:07:14] Alexander Jason:  
+All right.
+
+[02:07:16] Art Bell:  
+Art, Alex stated that using deadly force against your wife's ex-boyfriend was a different matter. My question is as follows: My wife-to-be's ex came to the house and just walked in. I didn't know him at the time. She was asleep on the couch. Now, if I would have had a gun and I had shot him, would I have gone to jail for murder?
 
 [02:07:40] Alexander Jason:  
 I don't know to give you a specific answer to that specific question. It depends on your state, state laws about that sort of thing. But what I was saying was, if some an intruder comes into your house, who's perceived to be a criminal, and it has criminal intent to burglarize your house or rob you or kill you,

@@ -2203,23 +2203,29 @@ Thank you.
 [02:16:47] Caller 6:  
 I used to work in a print shop, and we used to have guys come in from the state of Rhode Island to reproduce aerial maps of the state when they would build a highway.
 
-[02:16:56] Art Bell:  
+[02:16:56] Richard C. Hoagland:  
 Right.
 
 [02:16:56] Caller 6:  
-That's exactly what they look like. That's exactly what they look like. A very kind of grainy, black and white.
+And that's exactly what they look like. That's exactly what they look like. A very kind of grainy, black and white.
 
 [02:17:02] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [02:17:02] Caller 6:  
-Yeah. You can see the definition. Six for six. It's amazing. It's exactly what it looks like.
+You can, you can see the definition.
+
+[02:17:04] Richard C. Hoagland:  
+Six for six.
+
+[02:17:05] Caller 6:  
+It's amazing. It's exactly what it looks like.
 
 [02:17:08] Art Bell:  
 All right. Thank you, caller.
 
 [02:17:09] Caller 6:  
-Yep. I know.
+Yep. Bye now.
 
 [02:17:09] Art Bell:  
 Take care. East of the Rockies. You're on the air with Richard C. Hoagland and Art Bell. Hello.
@@ -3281,7 +3287,7 @@ Bill, Bill, Bill, Bill.
 Yeah. Yeah.
 
 [03:35:52] Art Bell:  
-Send me your phone number and email so I have it. That's how I can arrange it. When I get J.C. on someday, I'll call you.
+Send, send me your phone number and email so I have it. That's how I can arrange it. When I get J.C. on someday, I'll call you.
 
 [03:35:58] Caller 23 (Bill):  
 Let me say one more thing.

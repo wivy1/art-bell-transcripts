@@ -802,7 +802,13 @@ Okay, let's.
 In the '80s, especially, there was a lot of cases dealing. You know, we mentioned the government-related daycares and the military bases daycares. There was a lot of children that came out there with STDs, and we were talking about the military, and you know, while we're talking about Satanism, while we're talking about the military, let's bring up, you know,
 
 [01:26:32] Art Bell:  
-Well, all right, let's deal with one at a time. One at a time. Right? Now, of course. Of course. Satanic ritual abuse of children. That was addressed earlier. But Blanche, go ahead.
+Well, all right, let's deal with one at a time. One at a time, all right?
+
+[01:26:35] Caller 4:  
+Now, of course. Of course.
+
+[01:26:36] Art Bell:  
+Satanic ritual abuse of children. That was addressed earlier. But Blanche, go ahead.
 
 [01:26:44] Blanche Barton:  
 Yes, the McMartin preschool case. I believe one of the cases that he's referring to was one of the most expensive and perhaps to date still the most expensive and extensive court case in California history. A lot of accusations were thrown around, including that the kids were moved during the rituals. That there were that some of them said they'd been put naked into a cage with a lion. And Chuck Norris was identified as one of their molesters. They said that they had their faces smeared with feces and blood and urine, and that they'd seen babies cooked and eaten. And backhoes were brought in. Heavy machinery was brought in. All of this was supposed to have taken place in tunnels beneath the preschool by the people that were running the preschool. No tunnels were found. No lions were found. The most damning evidence that was found was toy rabbit ears and a candle. And it. I know that there was a lot of hysteria, but there were a lot of people going on shows to get attention. But it was all proven to be...

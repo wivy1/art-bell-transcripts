@@ -82,13 +82,19 @@ Mm-hmm.
 Said, I guess, what kind of mental state were you in when you got out of the military? Was it like I've had enough? I'm not ever doing this again?
 
 [00:08:14] Dannion Brinkley:  
-Or no, I loved it. I mean, the military was just a short part of my life. It just was the basic part of the training of what comes contracts, where you come to a person and you have a certain compartmentalized job, and what they do is they tell you that this is what you do. They pay you this much money, and you don't know all the rest of the stuff. Some of the things were years before I knew what it was, but you just did your part. I mean, I've seen because I'm 47 years old, and I was in that 20 years ago, almost 25 years ago. I can look now and see what it was I was doing, but then I didn't know, and that's the way they do it. Look at Eugene Hasenfus is a typical example. I mean, the guy that shot down in Nicaragua, his life. I have no problems with being able to identify with him. What happens to him? What went on with him? And where he got left in the whole? They let him sort of swing slowly in the breeze.
+Or no, I loved it. I mean, the military was just a short part of my life. It just was the basic part of the training of what comes contracts, where you come to a person and you have a certain compartmentalized job, and what they do is they tell you that this is what you do. They pay you this much money, and you don't know all the rest of the stuff. Some of the things were years before I knew what it was, but you just did your part. I mean, I've seen because I'm 47 years old, and I was in that 20 years ago, almost 25 years ago. I can look now and see what it was I was doing, but then I didn't know, and that's the way they do it. Look at Eugene Hasenfus is a typical example. I mean, the guy that shot down in Nicaragua, his life. I have no problems with being able to identify with him. What happens to him? What went on with him? And where he got left in the whole?
 
-[00:09:10] Art Bell:  
-Oh, they sold him out.
+[00:09:08] Art Bell:  
+They let him sort of swing slowly in the breeze.
 
 [00:09:11] Dannion Brinkley:  
-What are you talking about? Yeah, they. It's like we're like Handi Wipes. You use once and throw away. And if you survive, you use you again.
+Oh, they sold him out. What are you talking about?
+
+[00:09:13] Art Bell:  
+Yeah.
+
+[00:09:13] Dannion Brinkley:  
+They- It's like we're like Handi Wipes. You use once and throw away. And if you survive, you use you again.
 
 But I loved it, Art. I mean, my life was how fast that I could move and how quick and how I would think each thing through and what my particular job was, whether it was the setup or I did the reconnaissance or I did some part in the chain by which to create the single action. And it was the jazz they had me. I was addicted to adrenaline, and I was going through my life having a double life, like a lot of us. I'm not James Bond or anybody. I'm just some jerk out there that grew up at this time and believed that power and might was represented in how tough you could be or how much you could destroy something. And the whole mindset that we're taught, if like in a military point of view or war, and you're taught this, and you're, you know, you get so caught up in it, you never realize how really wrong so much of it is. But that's where I was. I would have stayed there and probably been there today. I mean, I had a company and a business, and I worked in this, and it gave me access to things, and I, this is the world I lived in, not any of this other stuff. I thought this stuff was all crap.
 

@@ -92,10 +92,10 @@ Well, working at the observatory in Hawaii that is somehow connected. Yes.
 All right. I appreciate the call from the islands. Have a good one.
 
 [00:10:52] Caller 1 (Aaron):  
-You too.
+You too. Thank you.
 
 [00:10:53] Art Bell:  
-Thank you. Wildcard line, you're on the air. Hi.
+Uh-huh. Wildcard line, you're on the air. Hi.
 
 [00:10:55] Caller 2 (Blair):  
 Good evening, Art. This is Blair in Sedona, Arizona.
@@ -1692,7 +1692,13 @@ Well, actually, no. Because if you go all the way back to 1991, I was talking to
 Yeah, all right. I know you're doing something at Mount Shasta now. You've got some sort of training. Are they classes going on, or what are you doing there?
 
 [01:52:43] Steven M. Greer:  
-What are we doing on Mount Shasta? Well, we have 33 people here, and we go up to this beautiful site on the side of Mount Shasta. And let me tell you what happened tonight. I wish so much we had been on the air and I'd had a sat phone to talk to you when this was happening. We were in this clearing up at about 5,000 feet, and we were sitting there doing our observation of the night sky. And it's a beautiful, crystal clear night here in Mount Shasta. And suddenly, at about 13,000 feet on the side of this huge volcano, which is what Mount Shasta is, this beautiful light illuminated, and then there were three of them, and we took our lasers out. We have these very high-powered lasers, and we started signaling to it, and they started flashing back. This went on for 50 minutes, and the only reason it ended is that I had to come here for this interview. But you know it was one of these things, and then suddenly we have all these electromagnetic detection devices with us. One of them is a battery-operated, state-of-the-art radar detector that has a laser band on it. And suddenly, as all this was going on, and we're seeing these objects on the side of at this absolutely vertical cliff where it's a glacier up there, signaling to us, the electromagnetic detectors we had there started beeping and going off. And we're way out in the wilderness. There's no source for electromagnetic pollution or radiation to do this. So this was going on up to literally within minutes of me leaving to come here for this interview. Wow! So we take groups out to areas, and of course this is a very important thing. I've talked to the people at ABC News about this. Is that we're bypassing this whole debate in a sense of you know are they out there? We've concluded they are, and we know they are.
+What are we doing on Mount Shasta?
+
+[01:52:44] Art Bell:  
+Yeah.
+
+[01:52:44] Steven M. Greer:  
+Well, we have 33 people here, and we go up to this beautiful site on the side of Mount Shasta. And let me tell you what happened tonight. I wish so much we had been on the air and I'd had a sat phone to talk to you when this was happening. We were in this clearing up at about 5,000 feet, and we were sitting there doing our observation of the night sky. And it's a beautiful, crystal clear night here in Mount Shasta. And suddenly, at about 13,000 feet on the side of this huge volcano, which is what Mount Shasta is, this beautiful light illuminated, and then there were three of them, and we took our lasers out. We have these very high-powered lasers, and we started signaling to it, and they started flashing back. This went on for 50 minutes, and the only reason it ended is that I had to come here for this interview. But you know it was one of these things, and then suddenly we have all these electromagnetic detection devices with us. One of them is a battery-operated, state-of-the-art radar detector that has a laser band on it. And suddenly, as all this was going on, and we're seeing these objects on the side of at this absolutely vertical cliff where it's a glacier up there, signaling to us, the electromagnetic detectors we had there started beeping and going off. And we're way out in the wilderness. There's no source for electromagnetic pollution or radiation to do this. So this was going on up to literally within minutes of me leaving to come here for this interview. Wow! So we take groups out to areas, and of course this is a very important thing. I've talked to the people at ABC News about this. Is that we're bypassing this whole debate in a sense of you know are they out there? We've concluded they are, and we know they are.
 
 So what we're saying, okay, here's an existential question: if we're not alone in the universe, and if they're here visiting Earth, what should we be doing to reach out to them instead of being passive? We've decided we should do something called the CE-5 Initiative, which is the Close Encounters of the Fifth Kind Initiative, where we basically go out and say, "Okay, if you're out there, we're willing to vector you in using these radio signals and all this other stuff we're using, and see if you can interact with us." Well, tonight, here were these objects way up on this on Mount Shasta, and then, of course, this strange electromagnetic pulse came down around the group that started setting off all our electromagnetic detectors. What I say to people is that there is the ability of humans, even if we're not senior diplomats at the State Department or the United Nations, to go out to areas and say, "Look, we're here and we're conscious, sentient beings. You're out there and you're conscious, sentient beings. Let's see how far we can take that experience." That's part of what the whole CSETI experience is about. We've been doing this since 1990.
 

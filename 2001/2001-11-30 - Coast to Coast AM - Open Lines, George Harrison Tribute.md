@@ -2617,13 +2617,19 @@ Well, yeah, I mean I agree completely.
 But so how do they decide whether or not you're a criminal?
 
 [02:30:25] Caller 36:  
-Well, by the background check. I would assume.
+Well, by the background check.
+
+[02:30:27] Art Bell:  
+Exactly.
+
+[02:30:27] Caller 36:  
+I would assume.
 
 [02:30:28] Art Bell:  
 Exactly. Yeah. Exactly.
 
 [02:30:30] Caller 36:  
-But it just you know you look at the memos and what have you. There was no well, you have to go in and give the state some money and.
+But it just you know you look at the amendments and what have you. There was no well, you have to go in and give the state some money and.
 
 [02:30:39] Art Bell:  
 Yeah, I know, but I still think it's a small bitch. You know, really, I want to protect our right to have guns, but I really don't want bad people to have guns. If we can keep them out of their hands, then it's probably worth the 20 bucks or whatever.

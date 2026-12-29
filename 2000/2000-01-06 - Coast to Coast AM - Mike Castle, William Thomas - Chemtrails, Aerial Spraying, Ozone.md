@@ -986,8 +986,8 @@ All right, Mike Castle, an environmentalist who's testified in front of Congress
 [01:29:15] William Thomas:  
 Yes, absolutely.
 
-[01:29:17] Mike Castle:  
-Yes, yes.
+[01:29:16] Mike Castle:  
+That's true. Yes, yes.
 
 [01:29:20] Art Bell:  
 Because a lot of people, to be honest with you, say, "Oh, come on, contrails. We've always had contrails. Some weather conditions cause them to linger. This is militia-like right-wing paranoia. It's just bunk." And the major networks and the New York Times and the Los Angeles Times, Chicago Sun-Times, they won't touch it with a ten-foot pole, as Richard said. And so, I guess it's important that the public understand if you two really feel that it's not normal, and it's a new phenomena, and it is likely causing a lot of ill effects here on the ground. Whatever else it's doing, if you all agree on that, then it's a serious, serious issue.

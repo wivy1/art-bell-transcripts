@@ -1224,10 +1224,10 @@ So then, person were to really get crude, those people who are deeply religious 
 They're totally junkies. Religion's the opiate of the masses. Sure, why let go?
 
 [01:37:03] Art Bell:  
-It has another important. This is kind of on the sidetrack, but it's a very important aspect. It has a societal function. In other words, if people believe there is a creator and that there is a life following this one in which you will be accountable for things you have done in this life, then you are to some degree your your actions and the way you interact with society is to some degree controlled. Correct.
+It has another important. This is kind of on the sidetrack, but it's a very important aspect. It has a societal function. In other words, if people believe there is a creator and that there is a life following this one in which you will be accountable for things you have done in this life, then you are to some degree your your actions and the way you interact with society is to some degree controlled. Correct?
 
-[01:37:29] Matthew Alper:  
-Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the strongest reason that prompted natural selection to modify our brains in such a way. But it also is utilized to play a role in our social organization.
+[01:37:28] Matthew Alper:  
+Mm-hmm. Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the strongest reason that prompted natural selection to modify our brains in such a way. But it also is utilized to play a role in our social organization.
 
 [01:38:02] Art Bell:  
 Okay, but if Matthew Alper's book suddenly went to number one on the New York Times bestseller list, it was embraced suddenly by millions of people. Wouldn't we have a Mad Max society on our hands?
@@ -2321,10 +2321,16 @@ It is a tangible. It's
 Tangible insofar as the existence of organic matter.
 
 [02:41:10] Caller 6:  
-Are ethics material or immaterial? Material, incorporeal or corporeal? Right,
+Are ethics material or immaterial?
+
+[02:41:12] Matthew Alper:  
+Material.
+
+[02:41:13] Caller 6:  
+Non-corporeal or corporeal?
 
 [02:41:15] Matthew Alper:  
-I got it. Material, corporeal.
+Right, I got it. Material, corporeal.
 
 [02:41:17] Caller 6:  
 Ethics are material. If ethics are material.

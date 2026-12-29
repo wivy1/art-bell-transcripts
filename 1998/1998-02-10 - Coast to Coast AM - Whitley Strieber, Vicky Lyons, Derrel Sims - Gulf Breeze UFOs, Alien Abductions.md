@@ -1415,7 +1415,13 @@ Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla
 Which are
 
 [01:53:46] Derrel Sims:  
-The physiological and psychological learning with very little training or no training. She said, "Prove it." And I said, "Well, young lady," I said, "I have a at the time a third degree black belt in Japanese karate." She says, "A lot of people have that." I said, "Well, this is not like some systems where you can order your belt in advance." I said, "Lady," I said, "this is something you have to earn. It's about like a four-year education."
+The physiological and psychological learning with very little training or no training.
+
+[01:53:50] Art Bell:  
+Mm-hmm.
+
+[01:53:51] Derrel Sims:  
+She said, "Prove it." And I said, "Well, young lady," I said, "I have a at the time a third degree black belt in Japanese karate." She says, "A lot of people have that." I said, "Well, this is not like some systems where you can order your belt in advance." I said, "Lady," I said, "this is something you have to earn. It's about like a four-year education."
 
 [01:54:08] Art Bell:  
 Yes.
@@ -1964,10 +1970,10 @@ And number two, you think we could be set up for some type of massive deception 
 Okay, sure. The possibility does in fact abduction exist, and if these beings can do strange things to the mind, human mind, therefore abductions may not have ever even occurred. This is entirely possible. The problem I have with that is this: number one, UFOs are real because they can be seen. If they can be seen, the reflecting light. If the reflecting light, they're real. The event is real. You're photographing something real. Often you can photograph, and in one case in Gulf Breeze, a UFO changed color 118 times in a second and a half. I talked to the expert, to Jeff Sainio, who studied that photo. The fact is that something is there. Some kind of craft is actually there. The beings are in fact really real. I'll be receiving a photograph within a few days, which alleges. And a very good friend of mine says that you'll see a craft here, and you'll also see two beings in it. If that's the case, that would be rather interesting to study to see.
 
 [02:36:29] Art Bell:  
-Wait a minute! Wait a minute! Something clear enough that you can actually see the beings sitting
+Wait a minute! Wait a minute! Something clear enough that you can actually see the beings in-
 
 [02:36:33] Derrel Sims:  
-In the inside the craft. Apparently. So, and I've got several other photographs that I've got some photographers are just going to blow your mind when you see them in the book. Being pictures of the aliens, it is my opinion that what we're going to see if we ever really quote unquote photograph one up close and we ever get it done and it can be done because I've got some techniques that I'm going to work on here very soon. I've got a benefactor said they would even help finance this project, but I think the beings can actually be photographed. I think you can actually photograph the abduction experience and not even let them know it.
+See the beings sitting in the- inside the craft, apparently. So, and I've got several other photographs that- I've got some photographs are just going to blow your mind when you see them in the book. Being pictures of the aliens, it is my opinion that what we're going to see if we ever really quote unquote photograph one up close and we ever get it done and it can be done because I've got some techniques that I'm going to work on here very soon. I've got a benefactor said they would even help finance this project, but I think the beings can actually be photographed. I think you can actually photograph the abduction experience and not even let them know it.
 
 [02:37:10] Art Bell:  
 Well, I know people have tried to video record abduction.

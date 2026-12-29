@@ -872,16 +872,16 @@ It fell right on my head.
 Yep. So this is not.
 
 [00:39:59] Art Bell:  
-It was so yellow. It was so yellow here that you had very limited visibility. I mean, it was that bad, Richard. Actually, they were
+It was so yellow. It was so yellow here that you had very limited visibility. I mean, it was that bad, Richard. Actually-
 
 [00:40:07] Richard C. Hoagland:  
-Ground bursts. If they you know design them to basically dig in,
+And if they were ground bursts. If they you know design them to basically dig in,
 
 [00:40:11] Art Bell:  
-Wouldn't be dirty. They
+Wouldn't be dirty, huh?
 
 [00:40:12] Richard C. Hoagland:  
-Would they would raise a huge amount of dust into the stratosphere that would float over. It would be intensely radioactive. This would not be like the test in Nevada. This would be a dirty fallout from a dirty war that would kill a whole bunch of people on the subcontinent. And the fact that Rumsfeld is going there and they're claiming it's not interesting or important.
+They would, they would raise a huge amount of dust into the stratosphere that would float over. It would be intensely radioactive. This would not be like the test in Nevada. This would be a dirty fallout from a dirty war that would kill a whole bunch of people on the subcontinent. And the fact that Rumsfeld is going there and they're claiming it's not interesting or important.
 
 [00:40:31] Art Bell:  
 No, I think he said he told reporters not to attach too much importance to his trip. But

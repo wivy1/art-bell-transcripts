@@ -719,7 +719,13 @@ Well, there's no question about it. These are pretty dark words from Sylvia Brow
 I think we, you know, I don't want to sound like you know they say on television, you know, these alerts and then nobody has any solutions. I have said I think we just should really live our lives, keep our families close to us, learn as much as we can, you know, for this planet. And I, you know, not to you know belabor your commercial, but I do believe in that growth hormone. I think that that's been a great benefit to mankind. I mean, this human growth hormone, I have found myself has been marvelous, and I think another thing that we can do to keep our systems insulated is to be on protein. And I don't mean a big fat bloody meat diet. You know what I mean? I don't care if you eat edamame or tofu or whatever, as long as you keep your cells' structure. You know.
 
 [01:05:37] Art Bell:  
-Well, I mean, obviously, keep your own immune system as strong as you can keep it against whatever might be coming. Exactly. But still, the question is, how afraid should we be of what's coming? Biologically, whether it's
+Well, I mean, obviously, keep your own immune system as strong as you can keep it against whatever might be coming.
+
+[01:05:43] Sylvia Browne:  
+Exactly.
+
+[01:05:43] Art Bell:  
+But still, the question is, how afraid should we be of what's coming? Biologically, whether it's
 
 [01:05:51] Sylvia Browne:  
 I don't know if it's fear so much as looking at it as being yes, it is fearsome, but I think I'd also look at it as a learning period because I think that no time in history are we facing, you know. Of course, they talk about the Black Plague, you know, and all the other things that we've had happen in the Holocaust. But I think we're facing, you know, it's strange because how?
@@ -1154,7 +1160,13 @@ It usually, always is some kind of, and it's so fluky because I've seen people d
 Exactly.
 
 [01:36:17] Sylvia Browne:  
-And it doesn't seem that if they were religious, non-religious, it just seems to be a fluke. It's something that is unfinished, undone, and what I have found that seems to be a thread that runs through it is that there is an unresolved love affair or a mother with a child. Yes. Always has to do with love somehow.
+And it doesn't seem that if they were religious, non-religious, it just seems to be a fluke. It's something that is unfinished, undone, and what I have found that seems to be a thread that runs through it is that there is an unresolved love affair or a mother with a child.
+
+[01:36:39] Art Bell:  
+Oh yes.
+
+[01:36:39] Sylvia Browne:  
+Always has to do with love somehow.
 
 [01:36:46] Art Bell:  
 Somehow. Is time either for a ghost or on the other side, does it have any relationship to what we think of as time?
@@ -2036,10 +2048,22 @@ Yes,
 Sylvia.
 
 [02:27:18] Sylvia Browne:  
-Yes, yes.
+Yes.
 
 [02:27:19] Caller 6:  
-Okay, you were talking about the rainforest. Yes. You know that we're pumping 75 million barrels of oil a day out of the Earth's crust. 75 million barrels. If you stood them side by side, they would go right around the circumference of the Earth. They do. One day.
+Yes. Okay, you were talking about the rainforest.
+
+[02:27:22] Sylvia Browne:  
+Yes.
+
+[02:27:22] Caller 6:  
+You know that we're pumping 75 million barrels of oil a day out of the Earth's crust. 75 million barrels. If you stood them side by side, they would go right around the circumference of the Earth.
+
+[02:27:34] Sylvia Browne:  
+They do.
+
+[02:27:35] Caller 6:  
+One day.
 
 [02:27:37] Art Bell:  
 And your question?
@@ -2183,7 +2207,13 @@ Okay. Well,
 We do have a spirit animal, but that's not the spirit guide.
 
 [02:30:58] Caller 8:  
-Okay. Because I have other people have seen it around me, the panther. Yeah. And I know I'm 53, and I know all my life I've been very healthy till the last year or two, and but anyone that's ever sent evil or harm to me or mine has something's always happened to them, and I was told that this is a spirit guide goes out and takes up for me and mine.
+Okay. Because I have other people have seen it around me, the panther.
+
+[02:31:02] Sylvia Browne:  
+Yeah.
+
+[02:31:02] Caller 8:  
+And I know I'm 53, and I know all my life I've been very healthy till the last year or two, and but anyone that's ever sent evil or harm to me or mine has something's always happened to them, and I was told that this is a spirit guide goes out and takes up for me and mine.
 
 [02:31:22] Sylvia Browne:  
 Oh, they do. They protect you, and they do. And I think the more we protect ourselves with our guides and the white light of the Holy Spirit, the God consciousness and Christ consciousness, the better off we're going to be. That's the only thing that's going to save us.

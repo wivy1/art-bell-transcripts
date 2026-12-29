@@ -1144,10 +1144,10 @@ Let's keep it close to home. Could you view your own death?
 I would say yes.
 
 [01:35:49] Art Bell:  
-Would
+Would you?
 
 [01:35:50] Albert Taylor:  
-You? Could I don't think there are any limitations.
+You could. I don't think there are any limitations.
 
 [01:35:52] Art Bell:  
 Would you?

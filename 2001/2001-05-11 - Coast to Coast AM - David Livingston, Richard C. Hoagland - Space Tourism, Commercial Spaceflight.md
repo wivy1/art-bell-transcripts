@@ -620,16 +620,16 @@ Well, that's exactly right. And I think there are several dimensions to properly
 Right.
 
 [01:01:04] David Livingston:  
-And Russia has not been a good financial partner. They have caused at least two years in delays and $5 billion in cost overruns, and this was stated recently by Representative Sensenbrenner, who's a Republican from Wisconsin, when he was objecting to Tito going up there. Except he equates Tito going up there to brazenly increasing the safety risk of the entire mission, and certainly I disagree with that, but furthermore in the Senate the Democratic senator from Maryland Barbara Mikulski also stood up during NASA budget hearings on May 9th, which was just two days ago on the NASA's 2002 fiscal budget, and she said I'm very cranky about the Russians. This is like being pimps, which is just it's like
+And Russia has not been a good financial partner. They have caused at least two years in delays and $5 billion in cost overruns, and this was stated recently by Representative Sensenbrenner, who's a Republican from Wisconsin, when he was objecting to Tito going up there. Except he equates Tito going up there to brazenly increasing the safety risk of the entire mission, and certainly I disagree with that, but furthermore in the Senate the Democratic senator from Maryland Barbara Mikulski also stood up during NASA budget hearings on May 9th, which was just two days ago on the NASA's 2002 fiscal budget, and she said I'm very cranky about the Russians. This is like being pimps, which is just unbelievable.
 
-[01:01:56] Art Bell:  
-Being pimps.
+[01:01:55] Art Bell:  
+It's like being pimps?
 
 [01:01:57] David Livingston:  
 P-I-M-P-S. Pimps.
 
-[01:01:59] Art Bell:  
-She really said that.
+[01:01:58] Art Bell:  
+Pimps? She really said that?
 
 [01:02:00] David Livingston:  
 Yeah, that's her quote. I'm very cranky about the Russians. This is like being pimps.
@@ -1211,10 +1211,10 @@ I know there are treaties, but since when has that ever stopped us?
 Yeah, but you don't need a manned space station of the complexity and cost under a civilian agency to weaponize space.
 
 [01:48:11] Art Bell:  
-Oh, I know. I'm not suggesting it has anything to do with the space station, but I'm suggesting that I think there are nuclear weapons in space. And I think
+Oh, I know. I'm not suggesting it has anything to do with the space station, but I'm suggesting that I think there are nuclear weapons in space.
 
-[01:48:19] Richard C. Hoagland:  
-You're probably right, and I think it's almost immaterial to what we're discussing tonight because
+[01:48:18] Richard C. Hoagland:  
+And I think you're probably right, and I think it's almost immaterial to what we're discussing tonight because
 
 [01:48:24] Art Bell:  
 Well, we started talking about the militarization of space.
@@ -1283,10 +1283,10 @@ Richard, the key question is how do you get from $10,000 a pound to $100 a pound
 Ah, David.
 
 [01:53:04] David Livingston:  
-Well, you need to have a market that can fuel the research and development and the production of a cost-effective vehicle, and that market is space tourism. There are numerous market studies that show that this is a billion-dollar industry. Including the well-kept
+Well, you need to have a market that can fuel the research and development and the production of a cost-effective vehicle, and that market is space tourism. There are numerous market studies that show that this is a billion-dollar industry. They're viable studies.
 
-[01:53:22] Richard C. Hoagland:  
-Secret of NASA's own study, which is important to tout over and over again.
+[01:53:20] Richard C. Hoagland:  
+Including the well-kept secret of NASA's own study, which is important to tout over and over again.
 
 [01:53:26] David Livingston:  
 That's right. You've got NASA's own study. You've got technology can do this. There's a space plane that's designed with Bristol Spaceplanes in England called the Ascender, which could do suborbital flights. There's a slightly larger model that called Spacebus that could actually go up into orbit. These are designs that could probably win approval and become successful, and they would be cost-effective. And what has to happen is that that somehow the financial industry and the markets they have to start seeing credible business plans, and they have to start seeing real opportunities in business with real business people, not just engineers and not just scientists touting they're going to use this kind of fuel or that kind of fuel.

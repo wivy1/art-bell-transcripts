@@ -1235,7 +1235,7 @@ It may be up now. I know most of the site's done, but the this particular ad is 
 There are going to be a lot of people going up there looking for it to see it before it's published in the Washington Post. So if you say it's there, you're sending people up there, and they're going to say where is it? There's
 
 [02:50:54] Stephen Bassett:  
-Plenty there. They also have the petition there. They've got information on Paradigm. They've got all the.
+Plenty there. They also have the petition there. They've got information on Paradigm. They've got all the contact information.
 
 [02:50:57] Art Bell:  
 So if it is not there, it'll be there within 24 hours, right?

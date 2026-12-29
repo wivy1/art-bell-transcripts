@@ -1235,10 +1235,16 @@ You know.
 So did it sit there and quiver?
 
 [01:35:25] Ellen Crystall:  
-What? The aliens have us tagged with fear. They know exactly what to do to really push our buttons. What it did, it set no up. No comment. I mean, nobody you know rolled down a window. It took one of those wings and swiveled it and fanned it over me in the car, and I froze. I mean, it was such like you know a basic thing to do, and I mean it set me right up.
+What? The aliens have us tagged with fear. They know exactly what to do to really push our buttons. What it did, it set no up. No comment. I mean, nobody you know rolled down a window. It took one of those wings and swiveled it and fanned it over me in the car, and I froze. I mean, it was such like you know a basic, a basic thing to do, and I mean it shut me right up.
 
 [01:35:58] Art Bell:  
-I understand. Yep, I understand. But you're the first person. You are the first person, doctor, who has screamed at a UFO. You're the first. I've actually had somebody who hit an alien, gave it a good right hook, and it went down like a house of cards. But nobody has ever yelled at a UFO in anger, and so that's pretty good.
+I understand. Yep, I understand.
+
+[01:36:00] Ellen Crystall:  
+But, you know-
+
+[01:36:01] Art Bell:  
+You're the first person. You are the first person, doctor, who has screamed at a UFO. You're the first. I've actually had somebody who hit an alien, gave it a good right hook, and it went down like a house of cards. But nobody has ever yelled at a UFO in anger, and so that's pretty good.
 
 [01:36:20] Ellen Crystall:  
 I got a response.
@@ -2422,16 +2428,16 @@ Oh, I.
 You know, you don't mind, do you?
 
 [02:56:40] Ellen Crystall:  
-Oh, now he is.
+Oh, now he asks.
 
 [02:56:42] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. Do you mind?
 
-[02:56:43] Ellen Crystall:  
-Do you mind? I'm acting very serious.
+[02:56:44] Ellen Crystall:  
+No, no, but-
 
-[02:56:45] Art Bell:  
-If you want.
+[02:56:44] Art Bell:  
+I'm acting very serious if you want.
 
 [02:56:45] Ellen Crystall:  
 Yeah, yeah. You have a good show.
@@ -4441,11 +4447,17 @@ I realize I only read it once, but it was man, not the world, right?
 [04:38:45] Caller 24:  
 Well, of mankind.
 
-[04:38:46] Art Bell:  
-The term "the world"
+[04:38:47] Art Bell:  
+Mankind.
 
-[04:38:48] Caller 24:  
-Speaking man of all the people of the world.
+[04:38:47] Caller 24:  
+The term "the world" is speaking-
+
+[04:38:48] Art Bell:  
+Mankind.
+
+[04:38:49] Caller 24:  
+of all the people of the world.
 
 [04:38:50] Art Bell:  
 Mankind. Yes.

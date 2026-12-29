@@ -2372,7 +2372,13 @@ Oh,
 It's just not like that.
 
 [01:47:58] Art Bell:  
-You say you saw Earth changes. How specific?
+You say you saw Earth changes.
+
+[01:48:01] Pamela Reynolds:  
+Mm-hmm.
+
+[01:48:02] Art Bell:  
+How specific?
 
 [01:48:03] Pamela Reynolds:  
 I'm thinking something like polar shifts. I'm thinking water where there was none.

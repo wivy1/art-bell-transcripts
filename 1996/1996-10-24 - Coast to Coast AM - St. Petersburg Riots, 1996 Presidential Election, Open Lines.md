@@ -844,10 +844,10 @@ Well, that would fly in the face of what the Pope said. The Pope is saying essen
 Why would he start coming out that with that now?
 
 [00:49:12] Art Bell:  
-Well, I don't think that necessarily have
+Well, I don't think that necessarily...
 
 [00:49:13] Caller 12:  
-Something to do with the Mars rock.
+Have something to do with the Mars rock?
 
 [00:49:16] Art Bell:  
 I don't see how.

@@ -980,10 +980,10 @@ All right, with regard to the tainting that he mentioned,
 I'm I could say a number of things about tainting.
 
 [01:21:16] Art Bell:  
-Collective, I'm not
+Collective-
 
-[01:21:17] Edward A. Dames:  
-Sure on what exactly what context.
+[01:21:16] Edward A. Dames:  
+But I'm not sure on what exactly what context.
 
 [01:21:19] Art Bell:  
 Well, all right, he was talking about the collective unconscious.

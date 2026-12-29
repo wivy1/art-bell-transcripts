@@ -488,7 +488,7 @@ And they're overextended as individuals.
 That's for sure.
 
 [00:33:52] Ed Dames:  
-Just extend that idea to our country, and you'll see where we're at. That when the markets collapse or when we devalue currencies, money evaporates immediately. Watch what happens in the next few months as jobs begin to evaporate. That's what I mean. This is going to be brought home very quickly. I am not an economist, but I am a good remote viewer. I'm telling you what's coming is. Well, I told you what was coming two years ago, and it's here now. The way it pans out, it's pretty. It's going to be. It's going to go from grim to gruesome.
+Just extend that idea to our country, and you'll see where we're at. That when the markets collapse or when we devalue currencies, money evaporates immediately. Watch what happens in the next few months as jobs begin to evaporate. That's what I mean. This is going to be brought home very quickly. I am not an economist, but I am a good remote viewer. I'm telling you what's coming is. Well, I told you what was coming two years ago, and it's here now. The way it pans out, it's pretty. It's going to be. It's going to go from grim to gruesome, Art.
 
 [00:34:27] Art Bell:  
 Okay, what? Yeah, I hear you. What did you say two years ago that is here today?
@@ -620,7 +620,13 @@ About a year ago. And I did.
 Of course.
 
 [00:43:58] Ed Dames:  
-It's sort of a cleansing. This solar thing, though, is that again renders all of the other human problems problematic. I understand. It is the grand cleanser. And that's what we had called two years ago when we first did your show. We called this discontinuity the thing that we did not understand. Couldn't see past.
+It's sort of a cleansing. This solar thing, though, is that again renders all of the other human problems
+
+[00:44:06] Art Bell:  
+Academic.
+
+[00:44:07] Ed Dames:  
+problematic. It is the grand cleanser. And that's what we had called two years ago when we first did your show. We called this discontinuity the thing that we did not understand. Couldn't see past.
 
 [00:44:20] Art Bell:  
 There was an event you could not see past that you called the discontinuity.
@@ -1001,7 +1007,13 @@ Yeah, it sure has. And to be honest, Art, I never bought into the conspiracy thi
 Well, do you doubt it?
 
 [01:07:33] Caller 3 (Todd):  
-I have no, I have not doubted it. In fact, if I had evidence and whatever, I would pretty much say to senators, dismantle the NSA. I'm really that mad about it. Have them come on the air and then admit it before America. But now to my question, Mr. Dames, you said in I think it was two sessions ago that you used an incredible amount of vigor on this kill shot, and the same amount of vigor was used on the nuke in Korea. That's correct. The one did not come true. The second one, all bets were off.
+I have no, I have not doubted it. In fact, if I had evidence and whatever, I would pretty much say to senators, dismantle the NSA. I'm really that mad about it. Have them come on the air and then admit it before America. But now to my question, Mr. Dames, you said in I think it was two sessions ago that you used an incredible amount of vigor on this kill shot, and the same amount of vigor was used on the nuke in Korea.
+
+[01:08:08] Ed Dames:  
+That's correct.
+
+[01:08:09] Caller 3 (Todd):  
+And the one did not come true. The second one, all bets were off.
 
 [01:08:14] Ed Dames:  
 That's correct.
@@ -1540,7 +1552,13 @@ When in your heart and whenever in everyone else's heart, when they're trying to
 All right, I look, I hear you, sir. Thank you, Ed. Would you care to comment on that? Let us, for the sake of the discussion, because I'm a believer now, Ed. I've seen it work six times, and I'm not that much of a believer in coincidence. So, you know, I think it's real, this power that we tried. But what he just said is that there's no way that there could be negative repercussions ever. Now, do you agree or disagree with that, with regard to the kind of experiments that? I'm curious what you have to say.
 
 [01:41:51] Ed Dames:  
-I'm wondering. I'm wondering. For instance, in my work, I know that in an attempting to use technical remote viewing to discern the cause and the treatments and cures of fatal problems, diseases. Sure. That we oftentimes run across the an individual who really caused the disease or the malady themselves. In other words, they wanted to check out.
+I'm wondering. I'm wondering. For instance, in my work, I know that in an attempting to use technical remote viewing to discern the cause and the treatments and cures of fatal problems, diseases, and
+
+[01:42:10] Art Bell:  
+Sure.
+
+[01:42:11] Ed Dames:  
+that we oftentimes run across the an individual who really caused the disease or the malady themselves. In other words, they wanted to check out.
 
 [01:42:24] Art Bell:  
 Yeah.
@@ -2295,7 +2313,13 @@ I'm all. I lose you at 5 o'clock, so I haven't heard the current conversation. H
 Yes.
 
 [02:15:03] Caller 16 (Morgan):  
-I must say I've been a bit of a psychic and a prophet for a number of years, and have had a bit of experience with that, both singularly and in groups. Yes. And I think there's a real simple answer to the quandary that you're in.
+I must say I've been a bit of a psychic and a prophet for a number of years, and have had a bit of experience with that, both singularly and in groups.
+
+[02:15:16] Art Bell:  
+Yes.
+
+[02:15:18] Caller 16 (Morgan):  
+And I think there's a real simple answer to the quandary that you're in.
 
 [02:15:23] Art Bell:  
 And what's that?

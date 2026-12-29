@@ -614,10 +614,10 @@ Cherry picking.
 Sure. Yeah. Exactly.
 
 [00:52:47] Art Bell:  
-And-
+Um.
 
-[00:52:49] Brian Walker:  
-A couple real quick things here. I just want to make sure that I am not attempting to go orbital. There's a very huge distinction between what I'm doing and the attempt to go orbital.
+[00:52:48] Brian Walker:  
+And, and ju- a couple real quick things here. I just want to make sure that I am not attempting to go orbital. There's a very huge distinction between what I'm doing and the attempt to go orbital.
 
 [00:52:59] Art Bell:  
 Right.
@@ -1718,7 +1718,19 @@ Oh, you're going to be really moving.
 It's well, it has 90 seconds to reach its top speed, and because once that fuel kicks out from there, it's a coast. It's just coasting.
 
 [01:54:45] Art Bell:  
-Are you married? No, you're not married. That's a good thing because women tend not to understand this.
+Are you, uh, are you married?
+
+[01:54:47] Brian Walker:  
+No.
+
+[01:54:47] Art Bell:  
+You're not married.
+
+[01:54:48] Brian Walker:  
+No.
+
+[01:54:48] Art Bell:  
+That's a good thing because women tend not to understand this.
 
 [01:54:51] Brian Walker:  
 Hey, I've been looking for like 44 years for someone to understand it.
@@ -1742,10 +1754,10 @@ You say here that a pickup truck will be waiting to drive you to a group of blea
 Well, that's the fantasy side of this. I'm hoping that by the time I'm ready to launch, I'll have 12 Hooters girls because you know, look, I got to have cheerleaders, right?
 
 [01:55:49] Art Bell:  
-Yeah. Oh, yeah.
+Yeah. Oh, yeah. Oh, yeah.
 
 [01:55:49] Brian Walker:  
-And I got to have triumphal champagne pours.
+And I got to have triumphal champagne pours, right?
 
 [01:55:51] Art Bell:  
 There's a bunch of XFL cheerleaders looking for some work anyway.

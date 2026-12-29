@@ -495,7 +495,7 @@ So anyway, there were animals like this. Well, in the summer, I had had a friend
 Sure.
 
 [00:51:44] Caller 1 (Kate):  
-So we were having dinner, and we got a call, and some woman out in Inyokern once again out in Inyokern, called and had complained about a week straight, saying that there was a bear going through her trash can, and she called and nobody paid any attention. She said, "I want somebody out here now." So they called my friend, and we went out there, and he told me, "You stay in the car." I'm like, "Yeah, right, sure." So I got out of the car with him. We walked around. She was out in Inyokern. There's mobile homes. There's not any houses, just to set the picture. There were three rows of mobile homes that went down about a mile. They're each on about an acre, and down at the very end of one of these little dirt roads was a big dumpster, and this woman was standing on the porch of her mobile home. Her dogs were in the front yard barking at this creature, and we went around. We heard this grunting noise. Go around the corner of the fence where the bushes, and we see what we thought was a bear, but there are no bears in the desert. But when it turned around, I could not believe my eyes, and my friend Daryl just about- I just -
+So we were having dinner, and we got a call, and some woman out in Inyokern once again out in Inyokern, called and had complained about a week straight, saying that there was a bear going through her trash can, and she called and nobody paid any attention. She said, "I want somebody out here now." So they called my friend, and we went out there, and he told me, "You stay in the car." I'm like, "Yeah, right, sure." So I got out of the car with him. We walked around. She was out in Inyokern. There's mobile homes. There's not any houses, just to set the picture. There were three rows of mobile homes that went down about a mile. They're each on about an acre, and down at the very end of one of these little dirt roads was a big dumpster, and this woman was standing on the porch of her mobile home. Her dogs were in the front yard barking at this creature, and we went around. We heard this grunting noise. Go around the corner of the fence where the bushes, and we see what we thought was a bear, but there are no bears in the desert. But when it turned around, I could not believe my eyes, and my friend Daryl just about- I just was-
 
 [00:53:06] Art Bell:  
 Try me. Give me the best description.
@@ -2022,10 +2022,10 @@ And we're talking to the doctor earlier, who you kept asking him, you know, was 
 Yeah, he did. He said he was going to become a lawyer. That's exactly right. Studying for medical school.
 
 [02:14:35] Caller 11 (Bill):  
-So that was the payback. Yeah.
+So that was the payback.
 
 [02:14:38] Art Bell:  
-Yeah. It kind of struck me the same way too.
+Yeah, yeah. It kind of struck me the same way too.
 
 [02:14:43] Caller 11 (Bill):  
 Well, I have kind of. I don't know if this was an incredible hoax or what exactly happened, but this goes back to 1991. And I'm an attorney, and had an appointment to write a will, and a lady comes in, an elderly lady, just as sweet as could be. I mean, she was like everyone's grandmother. And -

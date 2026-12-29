@@ -1297,7 +1297,7 @@ Well, it certainly doesn't look like rocks and shadows. The trouble is that the 
 All right. So the new photographs, high resolution, strengthen the case for it being artificial.
 
 [01:00:56] Tom Van Flandern:  
-Yeah.
+Yes.
 
 [01:00:56] Art Bell:  
 Yeah. And these photographs have sat in a desk.

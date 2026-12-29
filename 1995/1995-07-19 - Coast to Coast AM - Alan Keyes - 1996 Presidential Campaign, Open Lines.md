@@ -252,10 +252,10 @@ Dead right.
 It doesn't make any sense. This whole UN policy of maintaining a military imbalance that encourages the Serbs to continue the war in the belief that their military advantage will lead to victory. They won't lift the arms embargo. They perpetuate that situation, and then they send in so-called peacekeepers to defend people who could defend themselves by way of not defending them because they can't shoot and they don't do anything.
 
 [00:19:53] Art Bell:  
-Even
+Even the-
 
 [00:19:53] Alan Keyes:  
-Doesn't make any sense.
+It doesn't make any sense.
 
 [00:19:54] Art Bell:  
 Yeah, it doesn't. Even the liberal Joe Biden was up standing on the floor yesterday, similar, saying genocide, genocide, genocide. It is genocide, and if anything, I almost feel part of it. And, well,
@@ -2781,10 +2781,7 @@ You didn't call earlier, did you?
 No.
 
 [02:55:27] Art Bell:  
-No? Sounds like an extension of my earlier call.
-
-[02:55:30] Art Bell:  
-And so the difference is
+No? Sounds like an extension of my earlier call. Uh-huh. And so the difference is
 
 [02:55:33] Caller 30 (Old Joe):  
 The difference is that we're not disarmed yet.

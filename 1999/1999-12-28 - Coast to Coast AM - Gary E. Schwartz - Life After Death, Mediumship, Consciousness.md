@@ -1934,7 +1934,7 @@ Well, I do weather forecasting, and I predict the stock market. They're two diff
 That's right.
 
 [02:51:12] Caller 5 (Paul):  
-Why? That's why the stock market is hard to predict.
+That's why- That's why the stock market is hard to predict.
 
 [02:51:17] Art Bell:  
 Right.

@@ -1652,7 +1652,7 @@ I see.
 Put him in the Siberian area.
 
 [01:39:47] Art Bell:  
-Very, very easy to get your the mental picture from that. Yes.
+Very, very easy to get your men- the mental picture from that. Yes.
 
 [01:39:53] Caller 24:  
 Yeah.
@@ -2051,13 +2051,25 @@ Yes.
 Are you? Do you know how they do their clothes? Do they take? Do they have a big place to put underwear and things like that, or?
 
 [02:07:09] Art Bell:  
-Oh, I imagine. Or. I imagine her stockings are probably hanging from some of the more important equipment up there, and I see slamming the Russian astronauts and the cosmonauts, excuse me, in the face.
+Oh, I imagine-
 
-[02:07:20] Caller 32 (George):  
-You know, 140 days-that's a long time to try and.
+[02:07:11] Caller 32 (George):  
+Or- or-
+
+[02:07:11] Art Bell:  
+I imagine her stockings are probably hanging from some of the more important equipment up there, and-
+
+[02:07:16] Caller 32 (George):  
+I see.
+
+[02:07:17] Art Bell:  
+Slamming the Russian astronauts and the cosmonauts, excuse me, in the face.
+
+[02:07:19] Caller 32 (George):  
+Yes. Well, you know, 140 days-that's a long time to try and-
 
 [02:07:24] Art Bell:  
-Why? Yes, it is.
+Why, yes, it is.
 
 [02:07:25] Caller 32 (George):  
 Have clothes. I mean, they're going to change once in a while, and.

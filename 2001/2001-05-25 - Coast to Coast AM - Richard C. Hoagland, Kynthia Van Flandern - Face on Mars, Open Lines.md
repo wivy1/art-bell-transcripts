@@ -173,10 +173,10 @@ That's mass wasting.
 I'll buy that.
 
 [00:17:41] Richard C. Hoagland:  
-In the geological terminology, it's called mass wasting. Right.
+In the geological terminology, it's called mass wasting.
 
 [00:17:44] Art Bell:  
-Okay. I'll buy that.
+Right. Okay. I'll buy that.
 
 [00:17:46] Kynthia:  
 Okay. So what you've got here is you've got one side where it was probably at one time fuller. It may have been even- when I say fuller, imagine, you know how the face now looks very gaunt on the city side. On the humanoid side, it looks very lean. Now imagine at one time it was full, like a pharaoh sculpture.

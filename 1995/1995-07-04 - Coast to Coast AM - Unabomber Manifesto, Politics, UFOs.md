@@ -2176,12 +2176,12 @@ Charles, look, Charles works for the government.
 I'm, I'm,
 
 [03:14:39] Art Bell:  
-And I, you know, and I'm using, I'm, I'm using that word loosely. I mean, he has an association with the government that gives him a check, and so it gives him an attitude too. It's probably a snitch for the ATF. Actually, no, he's got two jobs. I believe Charles is a border guard. Believe it or not, a border guard and a
+And I, you know, and I'm using, I'm, I'm using that word loosely. I mean, he has an association with the government that gives him a check, and so it gives him an attitude too. It's probably a snitch for the ATF. Actually, no, he's got two jobs. I believe Charles is a border guard. Believe it or not, a border guard and-
 
-[03:15:01] Caller 28:  
-Border patrol agent, you mean?
+[03:15:00] Caller 28:  
+A border patrol agent, you mean?
 
-[03:15:01] Art Bell:  
+[03:15:02] Art Bell:  
 Yeah, that's right. And his second job, this one really put a chill down your spine, is he counsels juvenile delinquents.
 
 [03:15:12] Caller 28:  
@@ -2340,7 +2340,7 @@ Sacramento.
 Okay.
 
 [03:21:51] Caller 30:  
-Yeah, I don't trust our government. Our.
+Yeah, I don't trust our government, Art. I-
 
 [03:21:54] Art Bell:  
 Oh no! Really?
@@ -2482,10 +2482,16 @@ Didn't he suggest that possibly that we've already went and visited Mars with ou
 Well, I don't recall his saying that, but he might have.
 
 [03:35:16] Caller 32:  
-I
+I thought-
 
 [03:35:17] Art Bell:  
-I've had various guests that have said things like that, so. Well, what, what is your point?
+I've had various guests that have said things like that, so.
+
+[03:35:21] Caller 32:  
+Well, what-
+
+[03:35:22] Art Bell:  
+What, what is your point?
 
 [03:35:23] Caller 32:  
 Well, it just struck me that, you know, he said they may have already visited, but one other little point on KFOR.

@@ -638,13 +638,19 @@ Who did that?
 George Larby, Captain George Larby. Larby, he's still with the Springfield Sheriff's Department.
 
 [00:27:17] Art Bell:  
-Now, is this something you volunteered for, or did?
+Now, is this something you volunteered for-
+
+[00:27:19] Bob White:  
+Yes.
+
+[00:27:19] Art Bell:  
+Or did, did-
 
 [00:27:21] Bob White:  
 Yes, I did two of them.
 
 [00:27:23] Art Bell:  
-Two lie-
+Two lie detector tests?
 
 [00:27:24] Bob White:  
 And I passed both of them.
@@ -2114,7 +2120,13 @@ So well, it might be that.
 It might be that it's you know this is a well documented case.
 
 [02:14:19] Art Bell:  
-On the other hand, if they're our creators, that means that with technology they created us, and that would be in some conflict with the biblical version.
+On the other hand, if they're our creators, that means that with technology-
+
+[02:14:28] David B. Sereda:  
+Mm-hmm.
+
+[02:14:28] Art Bell:  
+They created us, and that would be in some conflict with the biblical version.
 
 [02:14:38] David B. Sereda:  
 Well, it would be you know if they I mean if what Zecharia Sitchin says from the Enuma Elish, which predates the Book of Genesis, the Seven Tablets of Creation described demigods and goddesses who collectively created us physically in vitro in test tubes, and they made they manipulated DNA, they mixed the DNA of themselves with the evolving Neanderthal species on Earth and co-created the first Adam and Eve, and that's again well documented.

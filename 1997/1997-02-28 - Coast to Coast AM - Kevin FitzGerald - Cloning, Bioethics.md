@@ -140,7 +140,13 @@ Yes. Yes, yes. So that if then it is possible to use any full genetic. You're go
 Yeah, genetic. Well, actually, not you because what you would end up with, as I said with the sheep, it's a delayed identical twin. So you know how much identical twins can be different, actually, in personality and likes and desires and all that sort of things. Or triplets or quadruplets, whatever, they can be genetically identical, but we could never, not that this go completely to your head, Art, but we could never make another you.
 
 [00:19:58] Art Bell:  
-Well, these would be differences attributed to environment, or given an identical environment. I know these questions are getting hard.
+Well, these would be differences attributed to environment?
+
+[00:20:07] Kevin FitzGerald:  
+Certainly.
+
+[00:20:07] Art Bell:  
+Or given an identical environment. I know these questions are getting hard.
 
 [00:20:12] Kevin FitzGerald:  
 Right.

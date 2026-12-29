@@ -183,8 +183,8 @@ Well, what else would the military do? Of course,
 [00:20:07] Caller 3:  
 Soldiers of the future.
 
-[00:20:09] Art Bell:  
-Well, I mean, yeah. If you were a soldier and you saw something like that coming at you.
+[00:20:08] Art Bell:  
+Uh-huh. Well, I mean, yeah. If you were a soldier and you saw something like that coming at you.
 
 [00:20:16] Caller 3:  
 Turn around.
@@ -1462,7 +1462,7 @@ Okay, Chris.
 Well, I've had stuff going through my head all year long, you know, and I don't blame you for thinking that this is the best prediction night-
 
 [01:39:37] Art Bell:  
-Oh, it is.
+Oh, it is. Clearly.
 
 [01:39:38] Caller 32 (Chris):  
 we've ever had. Yeah.

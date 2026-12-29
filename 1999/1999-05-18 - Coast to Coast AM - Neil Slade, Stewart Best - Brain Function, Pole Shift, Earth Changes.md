@@ -3161,17 +3161,20 @@ And it's a tradition. It's a traditional system. You do have your renegades, and
 [03:17:49] Caller 14 (John):  
 Well, there's been- I can't pinpoint it, but there's been some studies that I had read about that talked about, you know, the rapid evolution thing, that a lot of that takes place
 
-[03:18:02] Art Bell:  
-Out of-
+[03:18:03] Art Bell:  
+At a cl- cataclysmic point. That's right.
 
 [03:18:03] Caller 14 (John):  
 When these cataclysmic things happen.
 
-[03:18:05] Stewart Best:  
+[03:18:05] Art Bell:  
 That's correct.
 
 [03:18:06] Caller 14 (John):  
 All of a sudden, there is sort of big leaps in-
+
+[03:18:07] Stewart Best:  
+Mm-hmm.
 
 [03:18:08] Art Bell:  
 No, it makes- that- it makes all sense in the world.

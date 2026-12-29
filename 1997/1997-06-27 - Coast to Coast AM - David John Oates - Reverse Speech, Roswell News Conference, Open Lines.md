@@ -113,10 +113,10 @@ Oh, I am serious. I am. It is so clear.
 It's actually
 
 [00:17:08] David John Oates:  
-People can go to my website and download it if and listen to it. And point of fact, the whole song backwards is a sexual innuendo towards olive oil, and is
+People can go to my website and download it if and listen to it. And point of fact, the whole song backwards is a sexual innuendo towards olive oil, and it-
 
 [00:17:18] Art Bell:  
-It really?
+Is it really?
 
 [00:17:19] David John Oates:  
 Oh, it really is. It's. I found that one back. Gee whiz! I must have found that back in eighty, the early '80s, '84, '85, when I was doing music. I began in music, as you know, and then I moved on to speech fairly quickly. And I remember finding that and just being absolutely flawed.

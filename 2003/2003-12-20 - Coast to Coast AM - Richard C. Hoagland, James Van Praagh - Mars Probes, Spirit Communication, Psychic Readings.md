@@ -568,10 +568,16 @@ No, I'm on a very fast. But you know, we've sent everybody there, Richard. So it
 [00:26:34] Richard C. Hoagland:  
 At the very bottom, I put in a plea of this. This article is the analysis of this astonishing, you know, Mars Odyssey image, which shows the eastern side of the face to be polished like a brass, you know, Martian helmet.
 
-[00:26:50] Art Bell:  
-The connection refused. Forget it. I'm not going to make it. Yeah.
+[00:26:48] Art Bell:  
+The connection refused. Forget it. I'm not going to make it.
 
-[00:26:53] Richard C. Hoagland:  
+[00:26:50] Richard C. Hoagland:  
+Okay.
+
+[00:26:51] Art Bell:  
+Yeah.
+
+[00:26:51] Richard C. Hoagland:  
 All right. Well, at some point you can do all that, folks. Anyway, at the bottom of the article, I laid out Professor Neukum's email address, mailing address, phone numbers, the whole nine yards.
 
 [00:27:07] Art Bell:  

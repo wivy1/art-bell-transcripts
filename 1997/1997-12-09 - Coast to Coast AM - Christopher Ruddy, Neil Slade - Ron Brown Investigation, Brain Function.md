@@ -401,7 +401,13 @@ Yes.
 Okay, at the very crown apex of the head. They call it the vertex. It went. If it was a bullet, it went straight in down towards the neck.
 
 [00:34:34] Art Bell:  
-I understand. I see what you're saying. Sure.
+I unders-
+
+[00:34:34] Christopher Ruddy:  
+So it could have gone-
+
+[00:34:35] Art Bell:  
+Oh, I see what you're saying. Sure.
 
 [00:34:36] Christopher Ruddy:  
 Could have gone anywhere in the body cavity. Wouldn't have flown out to the right side of the face or the left side of the face. Wouldn't have blown apart the head.
@@ -626,7 +632,7 @@ Cooperative behaviors. Many times people say, "well, you know, if you've got pre
 It's a really good question. Now, in my case, I couldn't repeat it. I, it's never happened again. Maybe it never will in my life. I don't know. But if I could apply that power, then yeah, why not? You know, call it up at will and pick the lotto winner. Sure.
 
 [00:55:08] Neil Slade:  
-If it turns out, I know someone who lives near Las Vegas, and oh, they work at a community service organization,
+As it turns out, I know someone who lives near Las Vegas, and oh, they work at a community service organization,
 
 [00:55:21] Art Bell:  
 Yes.
@@ -2654,10 +2660,10 @@ I'm not used to talking on the radio. I'm used to selling it. I used to sell rad
 Well, I got out of it. Well, anyway, a DNA helix has been removed, and we're controlled by a very advanced what?
 
 [02:57:46] Caller 16:  
-Extremely advanced intelligence that comes from, I believe, a place near the Pleiades. Right.
+Extremely advanced intelligence that comes from, I believe, a place near the Pleiades.
 
 [02:57:53] Art Bell:  
-What? Let me interject here. What makes you believe all this?
+Why, why, what? Let me interject here. What makes you believe all this?
 
 [02:58:00] Caller 16:  
 Well, I'll talk about intuition. I have opened myself up to the concept. I've embraced the concept that we are not alone for a long time.

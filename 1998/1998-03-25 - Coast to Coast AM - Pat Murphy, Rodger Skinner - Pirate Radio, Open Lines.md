@@ -805,10 +805,16 @@ Oh my God!
 Now we really we did all kinds of stuff like this. Now I took her out the next night.
 
 [00:36:06] Art Bell:  
-Listen, we're going to have to
+Listen, we're going to have to break here.
 
 [00:36:07] Caller 4 (John):  
-Let me say this real quick before I could pick her up for the next night. I had to explain to her mother what had happened. She didn't believe her.
+Let me say this real quick.
+
+[00:36:09] Art Bell:  
+Yeah.
+
+[00:36:09] Caller 4 (John):  
+Before I could pick her up for the next night. I had to explain to her mother what had happened. She didn't believe her.
 
 [00:36:14] Art Bell:  
 I'm certain of it. I'm I really appreciate your call, sir. Thank you. Yeah, I've done some of the same sort of stuff. Heathkit, Heathkit. For those of you who don't know, is now, as far as I know, not in business. But in the early years, they manufactured kits for ham operators, and of course, frequently, very frequently, people who would buy Heathkit had never built anything electronic in their life, and some of the kits that were built were absolutely beyond belief. I mean, it just people did horrible things, and then as a last ditch opportunity, the Heathkit company would allow you to send your Heathkit back to them, and they would straighten it out for you.

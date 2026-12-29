@@ -1170,7 +1170,13 @@ Well, it could conversely be said: let's soothe every feeling and worry they hav
 No, that can be true too. But you see, they told me years ago, you'll never get anywhere because you're teaching just love. And I said, well, we'll see, you know, because I don't believe in the fear syndrome because the fear syndrome is a negative. And then if we're in a state of love, and God is love, then we are in a state of being in the grace of God. But all this negative and hellfire and damnation, and you're, you know, you've got to walk this line, and you've got to do what I tell you to do. And see that in itself is occultism. Any control factor is an occultism to me.
 
 [01:49:07] Art Bell:  
-Are there? I don't want to get you in any trouble, Sylvia. So if I get something here that you don't want to answer, feel free not to. All right. But I wanted to interview the real Sylvia Browne. Are there powers that some who practice what they call the craft are there powers that they can project that are as real as any other supernatural or religious type thing we can discuss? Do you believe that to be true?
+Are there? I don't want to get you in any trouble, Sylvia. So if I get something here that you don't want to answer, feel free not to.
+
+[01:49:15] Sylvia Browne:  
+All right.
+
+[01:49:15] Art Bell:  
+All right. But I wanted to interview the real Sylvia Browne. Are there powers that some who practice what they call the craft are there powers that they can project that are as real as any other supernatural or religious type thing we can discuss? Do you believe that to be true?
 
 [01:49:42] Sylvia Browne:  
 Well, I believe with all my heart that if a person believes it's true, we do know that there's such a thing as, and I think this is going back to what we originally talked about people being psychic. I think this is why people will back off of it because usually the rule of thumb is, after all my research, is that people will get negative images before they get positive images. It scares the hell, literally scares the hell out of them. They back up on it, but it's like bad thoughts travel faster. We do know, at least it's even been proven by Sylvan Muldoon and some of the other great. And I'm talking about even Julian Jaynes, his bicameral mind. That there is such a thing as telepathically contacting. Well, then if that's the case, and a person believes that voodoo or whatever it might be works, then it works. They put the chicken on my door, and I believe that. So I go to bed and I don't eat, I don't drink, I don't do anything, and I die. And everybody says, "Well, look, it worked."
@@ -3772,13 +3778,31 @@ That's absolutely true. Well, that's something to really look forward to. How lo
 Two hours.
 
 [04:44:55] Art Bell:  
-Two hours. Ah. Is it you by yourself? Is it-
+Two hours.
+
+[04:44:56] Sylvia Browne:  
+Uh-huh.
+
+[04:44:58] Art Bell:  
+Is it you by yourself?
+
+[04:44:59] Sylvia Browne:  
+Me.
+
+[04:44:59] Art Bell:  
+Is it-
 
 [04:44:59] Sylvia Browne:  
 Just me.
 
 [04:45:00] Art Bell:  
-Just you. That's really something. How did you endeavor to begin to just have you there?
+Just you.
+
+[04:45:01] Sylvia Browne:  
+Mm-hmm.
+
+[04:45:03] Art Bell:  
+That's really something. How did you endeavor to begin to just have you there?
 
 [04:45:11] Sylvia Browne:  
 Well, Hay House, the one that you know published my Adventures of a Psychic, and along with Montel Williams,

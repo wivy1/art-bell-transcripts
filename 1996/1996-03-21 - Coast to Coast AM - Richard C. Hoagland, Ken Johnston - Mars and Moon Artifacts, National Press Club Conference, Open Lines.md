@@ -523,10 +523,7 @@ Right. As we go back to our two guests, this report of coverage by KABC Televisi
 It's interesting about Alan Bean. We have a film that was released by NASA in 1969 called Apollo 12: Pinpoint for Science, which was the half-hour official NASA PR film on the Apollo 12 mission. And we have had that film analyzed frame by frame. There are some remarkable sequences from that film, and I have to describe how the film was made because when the Apollo program was underway, what people have to understand is there was this incredible demand for time. Ken, how many hours a day were you putting in on Apollo when you were there?
 
 [00:46:54] Ken Johnston:  
-Well, for most of it, the early stages, we were putting in anywhere from 12 to 14 hours, seven days a week, and it was back in Bethpage, Long Island, in the final assembly plant for the lunar module. We had one guy had been doing that for like three years, came in, clocked in, turned around, had a heart attack, and died because that was extremely stressful to do
-
-[00:47:10] Richard C. Hoagland:  
-That.
+Well, for most of it, the early stages, we were putting in anywhere from 12 to 14 hours, seven days a week, and it was back in Bethpage, Long Island, in the final assembly plant for the lunar module. We had one guy had been doing that for like three years, came in, clocked in, turned around, had a heart attack, and died because that was extremely stressful to do that.
 
 [00:47:11] Art Bell:  
 My.
@@ -976,10 +973,10 @@ Yes, yes. All right. The obviously the transcript of the press conference exists
 Keith must have worked overtime to get it up there.
 
 [01:19:29] Art Bell:  
-Well, I don't know where this came from. It may have come from my own website. For all I know, somebody will let us know. So it exists. It will get up there. And now your hand up in the air, promising that you will get those Russian photographs that you didn't get a chance to
+Well, I don't know where this came from. It may have come from my own website. For all I know, somebody will let us know. So it exists. It will get up there. And now your hand up in the air, promising that you will get those Russian photographs that you didn't get a chance to present.
 
 [01:19:44] Richard C. Hoagland:  
-Present. Actually, I may be able to do something from here in Washington because there's a computer sitting here in our hotel room, which a friend of mine, a technician, is coming over with a card tomorrow, so I can actually dub discs of images which exist on a mag optical drive that we couldn't access all day today. Very frustrating. And when I get those, I will modem them over to Keith, and we may be able to actually get them up before the weekend.
+Actually, I may be able to do something from here in Washington because there's a computer sitting here in our hotel room, which a friend of mine, a technician, is coming over with a card tomorrow, so I can actually dub discs of images which exist on a mag optical drive that we couldn't access all day today. Very frustrating. And when I get those, I will modem them over to Keith, and we may be able to actually get them up before the weekend.
 
 [01:20:08] Art Bell:  
 So the people will get to see what they didn't get to see at press club.

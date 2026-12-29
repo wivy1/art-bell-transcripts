@@ -1630,13 +1630,16 @@ Yep.
 But we already discussed the fact that time is linear here on Earth only in one place. You know what you said? You raise the clock, you get a different time. Raise the clock, you get a different time. Is that correct?
 
 [02:08:38] Chuck Missler:  
-Well, yes. But the point is, I think that the being out there's only I believe there's only one that's outside the total dimensionality of time. That's God Himself, and He's given us a record that anticipates all these things that we're experiencing. In fact, what really motivated the book was the reality that we are in a very substantial jeopardy by the time that we're in and what's going on around us. These UFOs are just part of a broader scenario that we're. I personally believe that you and I are being plunged into a scenario, into a period of time about which the Bible says more than it does about any other period of time in history, and that's and that was why when we first started the book, that was our original orientation. And
+Well, yes. But the point is, I think that the being out there's only I believe there's only one that's outside the total dimensionality of time. That's God Himself, and He's given us a record that anticipates all these things that we're experiencing. In fact, what really motivated the book was the reality that we are in a very substantial jeopardy by the time that we're in and what's going on around us. These UFOs are just part of a broader scenario that we're. I personally believe that you and I are being plunged into a scenario, into a period of time about which the Bible says more than it does about any other period of time in history, and that's and that was why when we first started the book, that was our original orientation. And, uh, it's-
 
 [02:09:28] Art Bell:  
-your your book is Alien Encounters, and I understand that you actually have a chapter called “The Quickening.”
+Your your book is Alien Encounters, and I understand that you actually have a chapter called “The Quickening.”
 
 [02:09:33] Mark Eastman:  
-Yes, we do, Art. That was done in appreciation of you and your show to discuss a biblical view of the quickening. You betcha.
+Yes, we do, Art. That was done in appreciation of you and your show to discuss a biblical view of the quickening.
+
+[02:09:41] Chuck Missler:  
+You betcha.
 
 [02:09:42] Art Bell:  
 I'll be darned.

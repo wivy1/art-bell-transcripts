@@ -1330,10 +1330,10 @@ Well, maybe Mars Observer was really like a nuclear missile to destroy the Cydon
 Well, now don't you think that if Cydonia was destroyed by a nuclear detonation, somebody would notice?
 
 [01:10:15] Caller 11:  
-Say an asteroid or something hit it.
+Say an asteroid or something hit it. We don't know what's going on Mars.
 
-[01:10:17] Art Bell:  
-We don't know what's going on Mars. Oh, that's true. All right. Well, so in other words, we get the photographs, and here's some great pit looking like Death Valley where Cydonia used to be, and NASA says, "Well, it was a meteor strike." What are we going to do? I never thought of that as one of the possible scenarios. Wildcard line, you're on the air. Hello.
+[01:10:19] Art Bell:  
+Oh, that's true. All right. Well, so in other words, we get the photographs, and here's some great pit looking like Death Valley where Cydonia used to be, and NASA says, "Well, it was a meteor strike." What are we going to do? I never thought of that as one of the possible scenarios. Wildcard line, you're on the air. Hello.
 
 [01:10:41] Caller 12 (Trish):  
 Hi.

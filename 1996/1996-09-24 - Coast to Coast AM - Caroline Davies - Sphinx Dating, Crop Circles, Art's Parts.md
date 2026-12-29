@@ -44,10 +44,16 @@ Yeah. Okay, well, there you go. It is the same thing. But I mean, this man died,
 No, what happened was he gave them the formula,
 
 [00:23:15] Art Bell:  
-That
+Mm.
 
 [00:23:15] Caller 1:  
-It was found to contain a certain amount of phosphoric acid water, and he walked away from the government with a happy sum of $10,000 and never heard from again.
+And it was found to contain a certain amount of prussic acid water.
+
+[00:23:19] Art Bell:  
+Yeah.
+
+[00:23:19] Caller 1:  
+And he walked away from the government with a hefty sum of $10,000 and never heard from again.
 
 [00:23:25] Art Bell:  
 See, I knew it.
@@ -4070,7 +4076,13 @@ A doctor
 To say it?
 
 [03:18:25] Caller 57 (Dan):  
-Yeah. Why? Because they're the expert. They're qualified.
+Yeah.
+
+[03:18:26] Art Bell:  
+Why?
+
+[03:18:27] Caller 57 (Dan):  
+'Cause they're the expert. They're qualified.
 
 [03:18:29] Art Bell:  
 Okay, thanks. The whole idea is that the medical people will give one of the above opinions, and then where do you go from there? You've got it. I think we know what the traditional explanation is. Obviously, if you've been listening to the calls over the last several days, there's a lot of people out there who feel there is a very non-traditional explanation, and that's what they want to look into. And I've got-I'm on the trail of somebody who can do that. East of the Rockies, you're on the air.

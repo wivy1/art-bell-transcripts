@@ -833,7 +833,13 @@ Yeah. No, actually, I have heard about this notion that we might be living in a 
 The Matrix, of course.
 
 [01:47:24] Ronald L. Mallett:  
-Right. Yeah. The thing is, is that once again, it has to be how does one verify that? You know, that's the limitation. In other words, yeah, maybe it's a possibility, but how do you actually verify it? So, it's one of these things that it's an interesting conjecture, but it's hard to know how one actually can, in an operational way, verify it.
+Right.
+
+[01:47:25] Caller 2:  
+Yeah.
+
+[01:47:25] Ronald L. Mallett:  
+The thing is, is that once again, it has to be how does one verify that? You know, that's the limitation. In other words, yeah, maybe it's a possibility, but how do you actually verify it? So, it's one of these things that it's an interesting conjecture, but it's hard to know how one actually can, in an operational way, verify it.
 
 [01:47:47] Caller 2:  
 Sure. And my last question is maybe I just wasn't following earlier, but if you're able to talk about the realistic and I guess the large-scale implications of being able to send information back to the past, maybe I wasn't following, but it sounds like you were saying that information sent back might go to a different timeline. So it just essentially just be charity to different universes. What am I misunderstanding?

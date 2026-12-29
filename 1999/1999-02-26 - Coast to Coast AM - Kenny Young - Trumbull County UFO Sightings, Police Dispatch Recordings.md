@@ -449,7 +449,7 @@ Well, I got a great, I got a tremendous response after the program aired. A grea
 And so people contacted you by email or on your website or whatever.
 
 [00:30:12] Kenny Young:  
-Oh sure. Yeah, and in fact, I guess I can if I could just let me give that out real quickly here.
+Oh sure. Sure. Yeah, and in fact, I guess I can- if I could, just let me give that out real quickly here.
 
 [00:30:19] Art Bell:  
 Well, you can, but we do have a link. Everybody probably is up on my site, so you can just go down to Kenny's name and click on it, or, Kenny, go right ahead.

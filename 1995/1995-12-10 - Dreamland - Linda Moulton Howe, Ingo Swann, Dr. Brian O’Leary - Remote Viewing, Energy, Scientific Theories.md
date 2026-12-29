@@ -285,10 +285,10 @@ About one part in 5,000, but I can elaborate on that story and talk about filter
 Oh, we can influence outcomes. Can we influence material objects? In other words, can we actually produce? anybody documented? I know the Russians have worked heavily on it. Physical movement of an object with the power of the mind. Oh
 
 [00:22:36] Dr. Brian O'Leary:  
-Yes, there have been a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sai Baba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things
+Yes, there have been a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sai Baba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things out of thin air.
 
 [00:23:39] Art Bell:  
-Out of thin air. Doctor, that would that that leads us down an interesting path. The influence of chemicals on on with regard to attaining some sort of altered state. Now you mentioned alcohol. What about the large group of drugs in the LSD family? That that sort of hallucinogenic type thing.
+Doctor, that would that that leads us down an interesting path. The influence of chemicals on on with regard to attaining some sort of altered state. Now you mentioned alcohol. What about the large group of drugs in the LSD family? That that sort of hallucinogenic type thing.
 
 [00:23:58] Dr. Brian O'Leary:  
 Well, I'm not too familiar with those experiments. I know folks like Terence McKenna and others have looked at that, but I know that in some instances it can elevate one's psychic abilities. And by psychic abilities, I mean any number of things like psychokinesis, teleportation, remote viewing, and all of these other phenomena that that involve the mind matter interaction.
@@ -768,10 +768,22 @@ Why Japan is moving ahead of us. Now I'm told that the government is very active
 Yes, there has been there have been innumerable suppression tactics and techniques used against many of these people, and it's very sad. A lot of the most the brightest and best inventors have become expatriated because they found no atmosphere conducive to doing research here. For example, Bruce DePalma, the inventor of the N machine, former MIT faculty member and free energy inventor, is now in New Zealand. He had to leave the country pretty much because there really was no support for his work here.
 
 [01:13:29] Art Bell:  
-That's
+That's absolutely...
 
 [01:13:30] Dr. Brian O'Leary:  
-Absolutely. There are a number of other people, Pons and Fleischmann, who developed cold fusion at the University of Utah in 1989. They're now in the south of France doing their research, being funded by a Japanese consortium.
+And there are a number of other people, Pons and Fleischmann, who developed cold fusion
+
+[01:13:34] Art Bell:  
+Fusion.
+
+[01:13:35] Dr. Brian O'Leary:  
+at the University of Utah
+
+[01:13:36] Art Bell:  
+Yep.
+
+[01:13:37] Dr. Brian O'Leary:  
+in 1989. They're now in the south of France doing their research, being funded by a Japanese consortium.
 
 [01:13:43] Art Bell:  
 Well, that's absolutely depressing. I mean, as an American, I find that depressing.
@@ -870,13 +882,7 @@ Yeah, I would say that Hoagland's scenario is one of many, many parallel scenari
 All right, that's not
 
 [01:17:54] Dr. Brian O'Leary:  
-So exciting about our time. All right. And I don't know whether I necessarily support that as the initial triggering event, but we are in for a paradigm shift, and I, boy, my trilogy of books amply describe that. I, the evidence is just so abundant. I think that's the good news. The bad news is that this chaotic transitional period is very queasy. It's almost like we
-
-[01:18:16] Art Bell:  
-We
-
-[01:18:17] Dr. Brian O'Leary:  
-Inhabit these two realities at once.
+So exciting about our time. All right. And I don't know whether I necessarily support that as the initial triggering event, but we are in for a paradigm shift, and I, boy, my trilogy of books amply describe that. I, the evidence is just so abundant. I think that's the good news. The bad news is that this chaotic transitional period is very queasy. It's almost like we, we inhabit these two realities at once.
 
 [01:18:19] Art Bell:  
 All right, hold it right there for a moment. We'll be right back to you. For several months now, we have been literally preaching to you, Doctor O'Leary. Back to the phone lines for a second. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air with Doctor O'Leary. Hello.

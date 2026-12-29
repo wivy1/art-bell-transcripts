@@ -666,10 +666,22 @@ Yeah.
 But that note got me home. That night, I experienced him coming to me again.
 
 [01:05:48] Art Bell:  
-Yeah, but what? Wait, wait, back up again. Okay. What did the police say? I mean, you come back over.
+Yeah, but what? Wait, wait, back up again.
+
+[01:05:51] Joel Rothschild:  
+Okay.
+
+[01:05:51] Art Bell:  
+What did the police say? I mean, you come back over-
 
 [01:05:53] Joel Rothschild:  
-You know what the police said. And you know what they. What the police said to me.
+You know what the police said?
+
+[01:05:54] Art Bell:  
+The fence with a note, and you know what? They-
+
+[01:05:55] Joel Rothschild:  
+You know what the police said to me?
 
 [01:05:56] Art Bell:  
 What
@@ -791,10 +803,10 @@ Well, I'll tell you.
 I'm not stuck for time.
 
 [01:11:15] Joel Rothschild:  
-All right. Well, I'll tell I'll tell you a really I've thought about these things over and over and over again, and I'll tell you the most powerful of all of them. And I feel like a little like Jodie Foster in the movie Contact. I don't know if you saw the movie, but she comes back and she only
+All right. Well, I'll tell I'll tell you a really I've thought about these things over and over and over again, and I'll tell you the most powerful of all of them. And I feel like a little like Jodie Foster in the movie Contact. I don't know if you saw the movie, but she comes back and she-
 
 [01:11:32] Art Bell:  
-About ten times.
+Only about ten times.
 
 [01:11:33] Joel Rothschild:  
 Okay, and what does she have as proof? Only her own story. So this is the worst for me to. This is the hardest story for me to tell you, because it's the most powerful signal and the most powerful contact. And I don't have a witness. It's just myself.
@@ -821,13 +833,7 @@ Absolutely, absolutely. And this event, which was the most powerful event? I ser
 Well, with that perspective, he would have realized that he made an error, or is that not right?
 
 [01:13:47] Joel Rothschild:  
-Well, that's not right because one of the things he said to me at that time was that it was his path and his destiny to take his life at that time, and and he. So he didn't acknowledge that he made an error. But
-
-[01:14:04] Art Bell:  
-That
-
-[01:14:04] Joel Rothschild:  
-That was the most.
+Well, that's not right because one of the things he said to me at that time was that it was his path and his destiny to take his life at that time, and and he. So he didn't acknowledge that he made an error. But that, that was the most-
 
 [01:14:05] Art Bell:  
 That's important because a lot of us don't understand the nature of life after life with regard to suicide and other things like it.
@@ -1136,10 +1142,10 @@ Well, I well I've been on them since they weren't you know in study experimental
 What is your prognosis now? By the way, the doctors who gave you not very long to live so long ago, what do they say now?
 
 [01:37:00] Joel Rothschild:  
-They don't know. You know, the immune system-they're discovering now that the immune system does bounce back, but the longer, the quicker. There's not a lot of people like me left, so they really don't know what they what they're finding now is that people that seroconvert or come down with AIDS now that get on the medicine, the immune system really bounces back very quickly. They can get the virus to a level of undetectable in the system, and their system bounces back. But what they found with me is that it won't bounce back to anywhere near a normal level, so I'm functioning as an AIDS patient, but a healthy AIDS patient. If that makes sense, it's
+They don't know. You know, the immune system-they're discovering now that the immune system does bounce back, but the longer, the quicker. There's not a lot of people like me left, so they really don't know what they what they're finding now is that people that seroconvert or come down with AIDS now that get on the medicine, the immune system really bounces back very quickly. They can get the virus to a level of undetectable in the system, and their system bounces back. But what they found with me is that it won't bounce back to anywhere near a normal level, so I'm functioning as an AIDS patient, but a healthy AIDS patient. If that makes sense.
 
 [01:37:43] Art Bell:  
-Not killing you.
+It's not killing you.
 
 [01:37:44] Joel Rothschild:  
 What?
@@ -1514,10 +1520,10 @@ Yeah. I guess he is.
 I don't know. I mean.
 
 [02:03:54] Caller 4 (Jeremy):  
-You know, because I want to. You describe
+You know, because I want to. You describe it as-
 
-[02:03:56] Art Bell:  
-It as there are. In other words, there are people, and I've had several of them on the show, nationally famous mediums, yeah, who are able to communicate with somebody who has passed away. Now, that seems different than what happened to you, Joel. Yours was specific.
+[02:03:57] Art Bell:  
+There are- In other words, there are people, and I've had several of them on the show, nationally famous mediums, yeah, who are able to communicate with somebody who has passed away. Now, that seems different than what happened to you, Joel. Yours was specific.
 
 [02:04:14] Joel Rothschild:  
 Well, I had some mediumistic experiences.

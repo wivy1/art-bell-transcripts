@@ -569,10 +569,16 @@ What do you think they'll be? What do you think they'll be like?
 I don't know. I mean, I think it's going to be a lot of frozen stuff. I mean, I think we'll find proof of buildings and stuff that was pretty sophisticated for that time.
 
 [00:36:54] Art Bell:  
-That certainly wouldn't surprise me. You know, of course, about what's going on off coast Cuba with underground under the water.
+That certainly wouldn't surprise me. You know, of course, about what's going on off the coast of Cuba.
+
+[00:37:01] Caller 9 (Mike):  
+With, undergr- under the water?
+
+[00:37:03] Art Bell:  
+Yes. Mm-hmm.
 
 [00:37:03] Caller 9 (Mike):  
-Yes. Yes, sir.
+Yes, sir.
 
 [00:37:04] Art Bell:  
 Right. Big news, and I, you're right. It could start happening all over the world. So why not there? Thank you very much.

@@ -339,13 +339,13 @@ We better take these on one at a time, or they'll- Let's see what Richard has to
 Well, unfortunately, James's numbers just don't add up. In 1994, I took a team of eight people-geologists, photo experts, producer types, media people-a friend of mine that works with Ted Koppel-and we descended on the National Space Science Data Center at Greenbelt and the Goddard Space Flight Center right outside Washington. And we spent two days going over every inch of film, and there are tens of thousands of feet of film, both in motion picture form and in the Hasselblad and the Pan camera and all the other photographic stuff that was during the lunar missions. And what I was doing was bringing to the lab problems that we had noted in the photography, anomalies, duplicate frames, curious administrative, bureaucratic kind of problems in managing the resource, as well as there on being there on a reconnaissance trip looking for new data to either prove or falsify the model that there's interesting stuff on the moon not built by us. And I must have seen during that two days at least half a dozen shots of the Earth from the Moon from the lunar surface. Some of which included the lunar module in the shot. Some of which included the flag. Some of which I think on Apollo 17 there's a shot of Cernan with the Earth above him. And one of the reasons why there's a paucity in the earlier missions of Earth shots and astronauts and Moon is because we landed at the lunar equator, basically more or less, and the Earth is directly overhead, which means it's 90 degrees to the horizon, more or less. It was only on the later missions, on fifteen and on seventeen, that we landed at a high enough latitude where you could actually begin to, by bending down and crouching down, which is hard in a spacesuit, get the Earth in the shot.
 
 [00:36:27] Art Bell:  
-But James says there were no such pictures except one, which was fakie.
+But James says there were no such pictures except one, which was fakie, he said.
 
 [00:36:30] James Collier:  
-He said no one has ever seen them except Richard. So if Richard, if you could get me
+No one has ever seen them except Richard. So if Richard, if you could get me a copy of that.
 
-[00:36:35] Richard C. Hoagland:  
-A copy of that, the reason no one's ever seen them is because no one's ever asked. One of my problems with the whole Apollo program is if you go to any textbook, you know, and you can pick out a textbook written in '69 or in '70 when the missions you know first really began, or go to a textbook written now in astronomy textbook, you'll find the same boring half dozen pictures of the moon. Now is this a conspiracy? Well, that's an interesting word, conspiracy. I think it's a paucity of imagination by publishers because basically they are thinking like Spiro Agnew, who said once you've seen one shot of Jupiter, you've seen them all. They think of a place with craters and holes in it. Once you've seen one shot, you've seen them all. So we'll just keep using the same picture over and over again. If you actually go to the archive and start looking through the pile of images, you'll find all kinds of interesting shots, including all kinds of interesting things on the shots that normally the general public does not have access to because they just don't go.
+[00:36:33] Richard C. Hoagland:  
+Well, the reason no one's ever seen them is because no one's ever asked. One of my problems with the whole Apollo program is if you go to any textbook, you know, and you can pick out a textbook written in '69 or in '70 when the missions you know first really began, or go to a textbook written now in astronomy textbook, you'll find the same boring half dozen pictures of the moon. Now is this a conspiracy? Well, that's an interesting word, conspiracy. I think it's a paucity of imagination by publishers because basically they are thinking like Spiro Agnew, who said once you've seen one shot of Jupiter, you've seen them all. They think of a place with craters and holes in it. Once you've seen one shot, you've seen them all. So we'll just keep using the same picture over and over again. If you actually go to the archive and start looking through the pile of images, you'll find all kinds of interesting shots, including all kinds of interesting things on the shots that normally the general public does not have access to because they just don't go.
 
 [00:37:37] Art Bell:  
 So, Richard, you're saying it's just a conspiracy of media stupidity and laziness?
@@ -936,13 +936,16 @@ That's taken a good mile away from the LM over the horizon.
 So you can see the pods of the LM in the reflection of his mask.
 
 [01:12:11] Richard C. Hoagland:  
-That's not the LM. That's the structures. That's the artificial structures that are in the faceplate reflected, James. Hear me out. Go to our website `www.enterprisemission.com`. Look just like
+That's not the LM. That's the structures. That's the artificial structures that are in the faceplate reflected, James. Hear me out. Go to our website `www.enterprisemission.com`.
 
 [01:12:22] James Collier:  
-The pods of the LM. But all right, I'll give you that. Look at those. And so they were standing
+Look just like the pods of the LM. But all right, I'll give you that.
 
-[01:12:26] Richard C. Hoagland:  
-On our website.
+[01:12:24] Richard C. Hoagland:  
+Look at those photographs on our website.
+
+[01:12:25] James Collier:  
+And so they were stan-
 
 [01:12:27] James Collier:  
 The picture was still supposedly taken by the man standing across from him with a camera on his chest, and it's taken from above. How did they do that?
@@ -1593,10 +1596,10 @@ All right, let me go into something else here that'll interest you. When they, w
 That's right. Los Angeles joined at midnight. That's correct.
 
 [01:42:20] James Collier:  
-Oh, because they didn't hear
+Oh, because they didn't hear the first two hours of this.
 
 [01:42:22] Art Bell:  
-The first two hours of this. No, that's correct. They did not.
+No, that's correct. They did not.
 
 [01:42:23] James Collier:  
 Okay, so let me in 30 seconds. I'm going to tell them this.
@@ -2659,14 +2662,14 @@ Look, look. It's like vector helicopter flight. If you tilt the thrust vector sl
 [02:51:11] James Collier:  
 No, it will not. It will not. It had a gimbaled engine on the bottom, and if it tilted at all, it would have thrown that thing off balance and tipped it over. It was not a helicopter. It was a hunk of junk.
 
-[02:51:23] Richard C. Hoagland:  
-You are absolutely flat out wrong.
+[02:51:20] Richard C. Hoagland:  
+Jim, you are absolutely flat out wrong.
 
 [02:51:24] James Collier:  
-No, I'm not. You're
+No, I'm not.
 
 [02:51:24] Richard C. Hoagland:  
-Physics.
+Don't know your physics.
 
 [02:51:25] James Collier:  
 No, my physics is absolutely correct, and you're wrong. That thing was a hunk of junk, unbalanced, and I haven't even given you the killer yet, Richard. I'm about to give you the killer. That let's say none of this really mattered, and I think the public has heard enough here to know damn well that they didn't go to the moon, and I haven't even given you the killer. One of the things I want to tell you before I give it to you is that I have Frank Hughes on tape, NASA official, the guy who trained the astronauts, and I say to him, "How did they get out of the LM if the door opened in and there was no room?" And I said, "What was the procedure? What is the you know you told them when to piss? How did you how? What was the procedure to get out?" And he said, "We left it up to them to figure it out for themselves." Okay, now the killer here, Richard, because I've nailed the NASA officials on this is the rover. First of all, the LEM itself never flew on Earth. They all they ever did was go into a simulator and pretend that you know what any kid can do in high school. And then they went there and they made this thing flow horizontal to the moon surface. And there is no dynamics at all that'll make this hunk of junk go horizontal. I don't care what you say.

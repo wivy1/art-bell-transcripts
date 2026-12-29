@@ -733,13 +733,25 @@ Maybe whatever created it. The Earth is sick. It has a disease. It needs an anti
 You know what you're describing, Ed?
 
 [01:10:02] Ed Dames:  
-Wormwood. Yeah. What I'm describing, in some terms.
+Wormwood.
+
+[01:10:03] Art Bell:  
+Yeah.
+
+[01:10:03] Ed Dames:  
+What I'm describing,
+
+[01:10:04] Art Bell:  
+That's right.
+
+[01:10:04] Ed Dames:  
+in some terms.
 
 [01:10:05] Art Bell:  
 That's right.
 
 [01:10:05] Ed Dames:  
-That's right. And that's what's coming, Art. And that's what's here. We have a global economic collapse right around the corner, beginning mid '98. When we look at the global economic collapse, it is not from war. It's from, and it's not from anything else. It's from a lack of food.
+And that's what's coming, Art. And that's what's here. We have a global economic collapse right around the corner, beginning mid '98. When we look at the global economic collapse, it is not from war. It's from, and it's not from anything else. It's from a lack of food.
 
 [01:10:24] Art Bell:  
 And I began to wonder some time ago. This goes back to last night's show and a lot of other shows That I've done recently, I began to wonder why the Vatican had such an intense interest in astronomy, so much so that they muscled their way onto Mount Graham and they've got an observatory up there in conjunction with the University of Arizona. But they mainly run the lion's share of it. The Vatican does. Why would the Vatican be so doggone interested in astronomy?

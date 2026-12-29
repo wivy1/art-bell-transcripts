@@ -2735,19 +2735,25 @@ They do, huh?
 Okay. For example, as everybody here has, okay, your audience has GSM phones.
 
 [02:42:43] Disorder:  
-Real quick, before Pete goes into that, the blank insert your favorite government agency likes to insert backdoors for their own use. Yes, and it's not just the CIA.
+Real quick, before Pete goes into that, the blank insert your favorite government agency likes to insert backdoors.
+
+[02:42:52] Art Bell:  
+For their own use.
+
+[02:42:53] Disorder:  
+Yes, and it's not just the CIA.
 
 [02:42:58] Art Bell:  
 NSA.
 
 [02:42:59] Disorder:  
-That No Such Agency one, yeah,
+That No Such Agency one, yeah, that one.
 
-[02:43:02] Art Bell:  
-That one. So they do this for their own purposes. In other words, the guys who write the programs for these people do it.
+[02:43:04] Art Bell:  
+So they do this for their own purposes. In other words, the guys who write the programs for these people do it. Or, or, or they, or, or-
 
 [02:43:10] Pete Shipley:  
-Or they. One example is GSM phones. You know, the latest in cellular phone technology gives you privacy and encryption.
+Okay, one example is GSM phones. You know, the latest in cellular phone technology gives you privacy and encryption.
 
 [02:43:18] Art Bell:  
 Right.
