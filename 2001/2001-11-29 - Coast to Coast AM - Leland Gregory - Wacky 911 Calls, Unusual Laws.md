@@ -1388,7 +1388,7 @@ Where do we begin here?
 Just start at the top of the CD.
 
 [01:01:12] Art Bell:  
-Uh huh. Yes, I'm there. Is there anything you wish to say about what we're about to hear?
+Uh huh. Yes, I'm, I'm there. Do you- is there anything you wish to say about what we're about to hear?
 
 [01:01:16] Leland Gregory:  
 Is it Kitty Kitty?
@@ -4542,10 +4542,10 @@ Oh yes. As I've been telling my audience, sir, the sun is going totally bananas.
 Yeah, I was. I went out hunting about 5 o'clock in the morning. The entire north sky was just beet red.
 
 [02:25:53] Art Bell:  
-Yep.
+Yep. Yep.
 
 [02:25:54] Caller 14 (Matt):  
-Yep. It was incredible. I've just been talking about wanting to see that, going up into Canada and wanting to see that, and it was nice to see it that morning.
+It was incredible. I've just been talking about wanting to see that, going up into Canada and wanting to see that, and it was nice to see it that morning.
 
 [02:26:02] Art Bell:  
 Did you know what you were seeing right away, or did you think it was a fire?

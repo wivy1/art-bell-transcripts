@@ -2040,7 +2040,7 @@ Mm-hmm.
 The larger urban areas, that they might have done something like that to quell the populace down.
 
 [02:52:17] Art Bell:  
-Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`. First-time caller line, you're on the air. Hi.
+Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`.
 
 [02:54:03] Art Bell:  
 First-time caller line, you're on the air. Hi.
@@ -2760,7 +2760,13 @@ Hi. I'd like to bring a bring up a couple of things about using the biological w
 The what was? Oh, the gel.
 
 [03:28:36] Caller 49:  
-Yeah. Yeah. And it was human bacteria.
+Yeah.
+
+[03:28:37] Art Bell:  
+Yeah.
+
+[03:28:37] Caller 49:  
+And it was human bacteria.
 
 [03:28:38] Art Bell:  
 Yep.

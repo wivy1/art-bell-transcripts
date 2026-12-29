@@ -685,7 +685,7 @@ It's a situation that would ultimately end up in court and is-
 Lib- libel, look- libel, Courtney,
 
 [00:55:00] Courtney Brown:  
-Or actually, as it said rather than.
+Or slander, actually, 'cause it's said rather than written.
 
 [00:55:02] Art Bell:  
 is only when you have told a lie, a libelous lie about somebody, and you've just told us that you've got an absolute trail to this person. Now, by naming him, by- wait a minute. No, Courtney, you are not, by naming this person, saying that he perpetrated the fraud. You're simply saying, "I received the material from the following person." That's all you're saying.
