@@ -153,7 +153,13 @@ Yeah, I did. I called, what I called was, in Tennessee he was called like star h
 Right.
 
 [00:17:13] Caller 2:  
-And by the time they actually got there, there was another guy come up in another car. We were all standing there, and the car was still running. And it happened very long. And I reached in and turned the car off, and the little girl, she was, you know, she was hysterical. Yeah. But it was like she. There was nobody else around but her, her mom. It was like two o'clock in the morning, and there was no one else around but her, the little girl, the lady who was driving, and this guy who was in the floorboard.
+And by the time they actually got there, there was another guy come up in another car. We were all standing there, and the car was still running. And it happened very long. And I reached in and turned the car off, and the little girl, she was, you know, she was hysterical.
+
+[00:17:31] Art Bell:  
+Yeah.
+
+[00:17:31] Caller 2:  
+But it was like she- there was nobody else around but her, her mom. It was like two o'clock in the morning, and there was no one else around but her, the little girl, the lady who was driving, and this guy who was in the floorboard.
 
 [00:17:46] Art Bell:  
 I've got the picture, sir. No way he could have been outside if he was trapped on the floorboard. I've got it. All right, all right. Listen, thank you very, very much. I appreciate the call and what you saw. You see, somebody who dies in those circumstances instantly, apparently trapped underneath. There's no way that man could have been outside, not in his real body, and I guess not in that lifetime. But you know, he knew what had happened at the instant or two before he died. He knew what was about to happen. His wife was there, and his little girl was there. And if ever you were able to cross the line in death and come back, if even for a short time, that would be the time you could do it, right? Your mind would be on your wife and on your child, and even if you only had an instant in which to manifest yourself, you would do it, and that would be the instant.
@@ -260,7 +266,13 @@ You know, the only thing I would say to that though, and something for you to th
 Uh-huh.
 
 [00:26:42] Art Bell:  
-An angel came to you, wrapped her wings around you, and said you were going to live. Yeah, okay, I got all that. I got all that. But what about all the children that burn up in fires? I know. What happens? Where are their angels? You know.
+An angel came to you, wrapped her wings around you, and said you were going to live. Yeah, okay, I got all that. I got all that. But what about all the children that burn up in fires?
+
+[00:26:51] Caller 4:  
+I know, you know.
+
+[00:26:51] Art Bell:  
+What happens? Where are their angels? You know.
 
 [00:26:54] Caller 4:  
 You know, I question that myself. You know, because we just lost a 14-year-old daughter. She was hit by Amtrak, and I question that, you know. But this is very true, and like I said, I was six years old, and it was on Christmas morning, and it was very real.
@@ -907,10 +919,28 @@ Oh, okay. So it's literally only about a week old.
 It was released on Halloween, which is kind of cute because it's you know NASA's way of saying trick or treat.
 
 [00:58:53] Art Bell:  
-Well, I don't see much here, Richard.
+Well, I don't see much here, Richard. I see-
 
 [00:58:55] Richard C. Hoagland:  
-Is it a trick or is it a treat, Baron? Right. The image on the left. Let me explain for folks that may not be following this that closely. These are two tilted images. The reason they're tilted is because the spacecraft orbit around the planet is tilted slightly to the pole.
+Is it a trick or is it a treat?
+
+[00:58:57] Art Bell:  
+Barren-
+
+[00:58:57] Richard C. Hoagland:  
+Is it-
+
+[00:58:58] Art Bell:  
+It looks-
+
+[00:58:58] Richard C. Hoagland:  
+Right. The image on the left.
+
+[00:58:59] Art Bell:  
+Yeah.
+
+[00:58:59] Richard C. Hoagland:  
+Let me explain for folks that may not be following this that closely. These are two tilted images. The reason they're tilted is because the spacecraft orbit around the planet is tilted slightly to the pole.
 
 [00:59:11] Art Bell:  
 Sure.
@@ -1906,7 +1936,13 @@ Well, it looks like we really broke one tonight. If you'll go to the Drudge site
 Once again, Richard C. Hoagland. And Richard James from Anchorage, Alaska, Fast Blast me the following. Pretty interesting stuff in view of what we were talking about. He said perhaps the radiation is the reason that the people, in quotes, got sick the first time the pyramid was entered. You'll recall the mummy's curse, or what they thought was the mummy's curse, when the pyramid was first entered. People did, in fact,
 
 [01:49:04] Richard C. Hoagland:  
-Yeah, except it wasn't the pyramid. The pyramid's been entered for hundreds and hundreds and hundreds of years. We don't know how far back you know people were going in. We know the Arabs were going in in the ninth century. Yes. You know, Al-Ma'mun's story.
+Yeah, except it wasn't the pyramid. The pyramid's been entered for hundreds and hundreds and hundreds of years. We don't know how far back you know people were going in. We know the Arabs were going in in the ninth century.
+
+[01:49:16] Art Bell:  
+Yes.
+
+[01:49:16] Richard C. Hoagland:  
+You know, Al-Ma'mun's story.
 
 [01:49:18] Art Bell:  
 But there were many myths.
@@ -2620,7 +2656,13 @@ Richard C. Hoagland is my guest. We're discussing our possible Martian ancestry,
 Of course, if we ever did get to Mars, we might be able to get a sample of some DNA from something or another, and you've got to wonder what kind of comparison there'd be between Martian DNA and human DNA, don't you?
 
 [02:10:34] Richard C. Hoagland:  
-Don't you? See, in a way, Zahi's right, because if this shakes out the way I think it's going to, obviously it's part of the family anyway. It's just they're a lot more ancient than he's willing to publicly presume or to admit or whatever. Yes. Anyway, let's get back to the images because I do have a point I'm trying to come up to here that I think is going to be very important for everybody.
+Don't you? See, in a way, Zahi's right, because if this shakes out the way I think it's going to, obviously it's part of the family anyway. It's just they're a lot more ancient than he's willing to publicly presume or to admit or whatever.
+
+[02:10:50] Art Bell:  
+Mm-hmm. Yes.
+
+[02:10:52] Richard C. Hoagland:  
+Anyway, let's get back to the images because I do have a point I'm trying to come up to here that I think is going to be very important for everybody.
 
 [02:10:58] Art Bell:  
 All right, we need to get there pretty quickly, though.

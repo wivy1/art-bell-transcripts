@@ -1067,7 +1067,13 @@ Oh yes, yes, yes, yes. So
 I've never his name is Father Martin?
 
 [01:46:16] Art Bell:  
-Yes, he's now passed on, Father Malachi Martin. Yes. So there are many priests like that. Second part of your question, Father.
+Yes, he's now passed on, Father Malachi Martin.
+
+[01:46:19] Caller 4:  
+Okay.
+
+[01:46:19] Art Bell:  
+Yes. So there are many priests like that. Second part of your question, Father.
 
 [01:46:28] Jack Ashcraft:  
 He had a question about what I thought about Fatima.

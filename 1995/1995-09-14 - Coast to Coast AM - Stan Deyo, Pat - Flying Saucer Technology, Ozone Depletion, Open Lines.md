@@ -604,7 +604,25 @@ That's-I think that's what's causing it. Yes, I'm also analyzing USGS earthquake
 All right, let's go to the phones again. East of the Rockies, you're on the air with Stan. Hello.
 
 [01:08:37] Caller 2 (Karen):  
-Yes, all right. This is Karen in Houston, and hey, Stan, I've read some of what you've written, and I've been a long time wanting to talk to you, fella. There's an organization here in Houston, and it's akin to MUFON. Yeah. And I've dropped in on some of their meetings, and out of their little library, I checked out one of your books, and I would like to ask you something very simple. But you don't have to respond if you don't want to. All right. All right. I've been very concerned about this topic. I'm like you. I read everything I can get my hands on and talk to everybody I can. When it comes to the grand experiment, is that part of what you're talking about? As far as the those who are hovering above us.
+Yes, all right. This is Karen in Houston, and hey, Stan, I've read some of what you've written, and I've been a long time wanting to talk to you, fella. There's an organization here in Houston, and it's akin to MUFON.
+
+[01:08:51] Stan Deyo:  
+Yes.
+
+[01:08:51] Caller 2 (Karen):  
+And I've dropped in on some of their meetings, and out of their little library, I checked out one of your books, and I would like to ask you something very simple. But you don't have to respond if you don't want to.
+
+[01:09:02] Stan Deyo:  
+All right.
+
+[01:09:02] Caller 2 (Karen):  
+All right. I've been very concerned about this topic.
+
+[01:09:06] Stan Deyo:  
+Right.
+
+[01:09:06] Caller 2 (Karen):  
+I'm like you. I read everything I can get my hands on and talk to everybody I can. When it comes to the grand experiment, is that part of what you're talking about? As far as the those who are hovering above us.
 
 [01:09:21] Stan Deyo:  
 Yes.
@@ -1814,7 +1832,13 @@ Oh yeah.
 And not only are we looking at American kids dying over there for people who are bound and determined to decimate each other and have been for centuries.
 
 [02:35:51] Art Bell:  
-You know what, sir? I've got a I do have a heart, and I'm subject to seeing, know the mortar round landing in the middle of the shopping area in Sarajevo and saying, God, this is awful. Of course. And so I feel it like everybody else does. But I guess a couple of weeks ago I began to think of this step back from it a little bit, and I began to consider what we're doing. We're taking these people who are bound and determined to kill each other, genocide, and we're bombing them to submission. We can do that. We have that power, and we may be on the verge of having done it. And then we're going to have to go in there, and enforce this ethnic geographic separation, for as long as we want the fighting to stop. And the minute we leave, it will begin again.
+You know what, sir? I do have a heart, and I'm subject to seeing, you know, the mortar round landing in the middle of the shopping area in Sarajevo and saying, God, this is awful.
+
+[02:36:07] Caller 23:  
+Of course.
+
+[02:36:07] Art Bell:  
+And so I feel it like everybody else does. But I guess a couple of weeks ago I began to think of this step back from it a little bit, and I began to consider what we're doing. We're taking these people who are bound and determined to kill each other, genocide, and we're bombing them to submission. We can do that. We have that power, and we may be on the verge of having done it. And then we're going to have to go in there, and enforce this ethnic geographic separation, for as long as we want the fighting to stop. And the minute we leave, it will begin again.
 
 [02:36:42] Caller 23:  
 Absolutely, it's inevitable, Art, and you know not only are we facing that, but I think that you know we've made lifelong enemies out of the Serbs. Now they have very long memories about that sort of thing.

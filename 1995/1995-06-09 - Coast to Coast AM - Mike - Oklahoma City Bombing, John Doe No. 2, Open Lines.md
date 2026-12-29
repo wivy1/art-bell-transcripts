@@ -481,6 +481,9 @@ All right, Mike, hold on just a moment. We'll be right back to you. Wow.
 [00:37:58] Art Bell:  
 Okay, Mike, we're back.
 
+[00:37:59] Mike:  
+I told-
+
 [00:37:59] Art Bell:  
 We're back, Mike. Are you there? Hello, Mike.
 
@@ -512,10 +515,16 @@ I think. Yeah, I bet. What do they want us to know?
 Basically where we're going. Just something that, that needs to be- I need to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the moment we started talking to them, through the whole setup.
 
 [00:38:52] Art Bell:  
-So you've got videotape even of these witnesses doing the-
+So you've got videotape even of these witnesses doing the, uh, ide-
 
 [00:38:56] Mike:  
-Oh, yes, sir. Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
+Yes, sir.
+
+[00:38:57] Art Bell:  
+Oh, that's, that's impressive.
+
+[00:38:57] Mike:  
+Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
 
 I know I told you we double sourced it, but our Jayna and I triple sourced it. You know, you know, sometimes four and five times we would source something to make sure we're on track.
 
@@ -2223,10 +2232,16 @@ Okay. Well, then consider it clarified to that degree. Thank you very much for t
 Hi, Art. This is Tim from Omaha.
 
 [02:31:04] Art Bell:  
-Tim from Omaha. Hi, Tim. Yes.
+Tim from Omaha.
 
-[02:31:07] Caller 24 (Tim):  
-Art, I do have a question for you, and that is, if and let's say all this stuff comes forward, would you have the transcript scripts available on your bulletin board?
+[02:31:05] Caller 24 (Tim):  
+Yes.
+
+[02:31:05] Art Bell:  
+Hi, Tim. Yes.
+
+[02:31:06] Caller 24 (Tim):  
+Hey, Art, I do have a question for you, and that is, if and let's say all this stuff comes forward, would you have the transcript scripts available on your bulletin board?
 
 [02:31:18] Art Bell:  
 Of what?

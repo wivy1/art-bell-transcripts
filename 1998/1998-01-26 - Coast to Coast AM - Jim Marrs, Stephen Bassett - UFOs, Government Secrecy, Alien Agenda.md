@@ -581,7 +581,13 @@ Well, until there is something to be stampeding about, I refuse to join in.
 Well, that's fantastic because we really need to get to the meat of what's really happening, and I think Jim's right on. Jim, you were getting ready to bring up a really important point before you didn't have a chance to finish it. It was concerning the what the president was saying about the desert.
 
 [00:57:19] Jim Marrs:  
-Oh, the reverse speech interpretation. Yes. Yeah. Okay. Let me finish that real quick, then. Thank you for bringing that back up. That just kind of got set over to the side. The statement that apparently they got in analyzing with reverse speech was he said to hell with the this and keep in mind this was when they were asking him about this sex scandal thing, and he says to hell with the earth, the desert will answer. Which you know that doesn't sound like he's got anything at all to do that. Apparently his mind's on other things. Okay, and as I pointed out first, to hell with the earth. There is the interpretation that what he means by that is that the way that people, including presidents, have been muzzled over the years about this issue is to tell them that if they speak out, if it causes widespread social disruption and perhaps launch an invasion against the earth and destroy the earth. Well, that's pretty serious stuff. A lot of people think twice before they bring that up. But I think that's just about played out its last because it to me anyway. It's obvious that there is nobody out there with an immediate goal of conquering the Earth, because if that was what they wanted to do, and if they had technology to the point to where they could go interstellar travel or go through walls or some of the stuff that's been reported that UFOs can do-knock out, you know, computers and all electromagnetic equipment-hey, they would have invaded us this long before now, right?
+Oh, the reverse speech interpretation.
+
+[00:57:23] Caller 4 (Dan):  
+Yes.
+
+[00:57:24] Jim Marrs:  
+Yeah. Okay. Let me finish that real quick, then. Thank you for bringing that back up. That just kind of got set over to the side. The statement that apparently they got in analyzing with reverse speech was he said to hell with the this and keep in mind this was when they were asking him about this sex scandal thing, and he says to hell with the earth, the desert will answer. Which you know that doesn't sound like he's got anything at all to do that. Apparently his mind's on other things. Okay, and as I pointed out first, to hell with the earth. There is the interpretation that what he means by that is that the way that people, including presidents, have been muzzled over the years about this issue is to tell them that if they speak out, if it causes widespread social disruption and perhaps launch an invasion against the earth and destroy the earth. Well, that's pretty serious stuff. A lot of people think twice before they bring that up. But I think that's just about played out its last because it to me anyway. It's obvious that there is nobody out there with an immediate goal of conquering the Earth, because if that was what they wanted to do, and if they had technology to the point to where they could go interstellar travel or go through walls or some of the stuff that's been reported that UFOs can do-knock out, you know, computers and all electromagnetic equipment-hey, they would have invaded us this long before now, right?
 
 [00:58:53] Art Bell:  
 And the reference to the desert.
@@ -647,7 +653,13 @@ Sure. First of all, well, I think what you may be getting into, Steve, would you
 That's an understatement. But I think I'm going to go one step further. I think it's. I'm just going to let your listeners know that for the last four days, a very intense, concerted effort has been underway to get information to the president's chief advisers.
 
 [01:06:07] Art Bell:  
-I know that you. I've seen internet messages, Stephen, that you were desperately trying to get numbers for the president's advisers. Exactly. What do you want to tell them?
+I know that you. I've seen internet messages, Stephen, that you were desperately trying to get numbers for the president's advisers.
+
+[01:06:14] Stephen Bassett:  
+Exactly. And I did-
+
+[01:06:14] Art Bell:  
+What do you want to tell them?
 
 [01:06:16] Stephen Bassett:  
 I did receive help. Well, the message that we and I say we is number of people involved in this. I think you can probably guess who they are too, but I don't want to speak for them. I want to be careful there, but I think I can say what I'm saying. Namely, that the message we are getting to the advisers is that there's a lot of agendas going on in this country that are very important, and ours is one of them. It's got a pretty long pedigree. It goes back about 50 years. I think the last 6 years are the most intense. And if this old business results in somehow the removal of the president, it's a disaster for these agendas. This is not the way the country should be run. Now, so in that sense, we don't have any more axe to grind than anybody else. However, our agenda may have a special option for the president, namely this: that if he sees this moment in history and calls for the Congress to convene a hearing, not say what he thinks about UFOs or what he believes doesn't believe, but simply calls for the Congress to give these government witnesses their day in Congress, their opportunity to speak, and their opportunity to speak without fear retribution. That the level of worldwide support will be nothing short of phenomenal, and I can't understate that. Now we have pulled every stop we can. We have tried everything we can. We've crawled in the basement windows. We've hid in the bushes. We've done everything we could do, and I can say, tell your listeners that this information, this the fact and the material, was gotten to the chief staff of Mrs. Clinton, a woman by the name of Melanne Verveer. It has gotten to the presidential chief of staff, Erskine Bowles. It has gotten to Bruce Lindsey. It has gone through some presidential personal supporters that are no longer with the White House. Also, thoroughly gotten the attention of James Carville, who unfortunately is in Honduras for the inauguration of the Honduras president, or maybe to find a job for Mrs. Lewinsky, but whatever the point is, that the people in the government I think have gotten this information, and what will happen next, we don't know. One of the reasons I'm lying here, not asleep, is because, well, because I like the Art Bell Show, but it's also because I'm so nervous about what could happen tomorrow that I cannot sleep.
@@ -877,11 +889,23 @@ Hello, Lisa.
 [01:42:09] Caller 10 (Lisa):  
 Hi. Great program tonight. Listen, I wanted to ask Jim or yourself if you know what happened to the Glomar Explorer that Howard Hughes built. Do you remember that?
 
-[01:42:21] Art Bell:  
-Oh yes, yes.
+[01:42:21] Jim Marrs:  
+Oh yes.
+
+[01:42:22] Art Bell:  
+Yes.
+
+[01:42:23] Caller 10 (Lisa):  
+Now-
 
 [01:42:23] Jim Marrs:  
-Well, yes, I do know what happened to it. And what happened? And it was built as an underwater ocean thing, but in reality, it was built to raise a sunken Soviet submarine.
+Well, yes, I do know what happened to it. And-
+
+[01:42:26] Caller 10 (Lisa):  
+What happened?
+
+[01:42:26] Jim Marrs:  
+And it was built as an underwater ocean thing, but in reality, it was built to raise a sunken Soviet submarine.
 
 [01:42:35] Art Bell:  
 That's right. Wasn't it used for that?
@@ -923,7 +947,13 @@ It's in my book, Alien Agenda. Yes, sir. I got a little section called JFK, Mari
 So he knew a lot.
 
 [01:47:15] Jim Marrs:  
-He knew a lot. I also quote in there a man by the name of Bill Holden, who was a steward aboard Air Force One, and he quotes Kennedy as saying, "In the summer of 1963, they were in Europe. You know, remember when he made his trip over there and made the famous 'Ich bin ein Berliner' speech? Of course. And they said there was a UFO conference taking place in Bonn, Germany, and so there was something about it in the newspapers. And he said Kennedy was pretty approachable, and he said, 'Mr. President,' he said, 'Yeah, what do you think about UFOs?' Something to that effect. And he said Kennedy got serious, thought a minute, and said, and this was his quote, and this is intriguing to me, and I'm sure it will be to you. Kennedy said, 'I would like to tell the people about the alien situation, but my hands are tied.'"
+He knew a lot. I also quote in there a man by the name of Bill Holden, who was a steward aboard Air Force One, and he quotes Kennedy as saying, "In the summer of 1963, they were in Europe. You know, remember when he made his trip over there and made the famous 'Ich bin ein Berliner' speech?
+
+[01:47:35] Art Bell:  
+Of course.
+
+[01:47:36] Jim Marrs:  
+And they said there was a UFO conference taking place in Bonn, Germany, and so there was something about it in the newspapers. And he said Kennedy was pretty approachable, and he said, 'Mr. President,' he said, 'Yeah, what do you think about UFOs?' Something to that effect. And he said Kennedy got serious, thought a minute, and said, and this was his quote, and this is intriguing to me, and I'm sure it will be to you. Kennedy said, 'I would like to tell the people about the alien situation, but my hands are tied.'"
 
 [01:48:06] Art Bell:  
 Let me tell you a little story about Jimmy Carter. I had a call from you know just a regular listener, Jim, who said that he went to a book signing of Jimmy Carter's, and of course, Jimmy Carter, in his campaign, had said that he would reveal what he could find out about UFOs if he got into office. Right. Well, this fellow went up to Jimmy Carter, who was keeping his head down, you know the way you are at a book signing, just signing one after another, and managed to capture his eye attention and asked Jimmy Carter, "Mr. President, what can you tell us now that you're actually out of office?" And the president looked up with actually a tear in his eye and made no comment at all, but was obviously very moved and knew something.

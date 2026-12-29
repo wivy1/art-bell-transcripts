@@ -1118,7 +1118,13 @@ No, it's true because I do think. I mean, because this is the biggest uncontroll
 You don't feel it's too late?
 
 [01:32:05] Lisa Randall:  
-I don't feel it's too late to avoid some consequences. I think, as we know, we've already seen some of the consequences of global warming. They haven't yet been that horrible, although we have seen a lot worse storms, for example, than we've seen in the past. There have been some disasters, but there can be a lot worse disasters. So when I say it's stoppable, I mean that we can keep it from being truly disastrous.
+I don't feel it's too late to avoid some consequences. I think, as we know, we've already seen some of the consequences of global warming. They haven't yet been that horrible, although we have seen a lot worse storms, for example, than we've seen in the past.
+
+[01:32:20] Art Bell:  
+We sure have.
+
+[01:32:20] Lisa Randall:  
+There have been some disasters, but there can be a lot worse disasters. So when I say it's stoppable, I mean that we can keep it from being truly disastrous.
 
 [01:32:29] Art Bell:  
 Okay, is that science speaking, or
@@ -1223,10 +1229,10 @@ There could be this intermixture. I've got a lot of people who would like to tal
 Well, when we say intermixture, absolutely. I mean, the universe consists of all these dimensions. It's not like we live here and the other dimensions are there. Those dimensions are here.
 
 [01:41:03] Art Bell:  
-Simultaneously.
+Simultaneously, right?
 
 [01:41:04] Lisa Randall:  
-Do they have effects?
+And the question is, do they have effects?
 
 [01:41:05] Art Bell:  
 Simultaneously, right?

@@ -386,7 +386,13 @@ You're either the hero or the scapegoat. Yeah. And when you're cooking for 200 p
 Mike, from about now, you said until August, shortly, nobody will come, nobody will go because they cannot. And so you all are locked in together. Do you all ever get on each other's nerves?
 
 [00:29:09] Mike:  
-Yes. It hasn't happened so much that I've seen yet this season. We've been together a month and a half, locked in as it were. But I did arrive during the period known as WinFly, the winter fly-in, where it's not officially the main body where everybody is flying in and everything's happening fast. It's more like the end of the winter when the first folks come in to start getting ready for the big onslaught. And when I got here in August, they warned us at our orientation: just stay out of people's way and be really nice, because the stresses of 24 hours of darkness and a great deal of time with a limited population are strong enough. Yeah. And then when you drop, you know, a fresh batch of eager people right in the middle of those, the situation can flare. But it's they choose carefully and they choose people that are mature and responsible enough to conduct themselves in appropriate manners. And most of the people that I've met down here are pretty adventuresome, fun people, and they've learned in whatever it is they've done before that you just if you're feeling a little stressed and you need to stay away from people, then you just stay away from people.
+Yes. It hasn't happened so much that I've seen yet this season. We've been together a month and a half, locked in as it were. But I did arrive during the period known as WinFly, the winter fly-in, where it's not officially the main body where everybody is flying in and everything's happening fast. It's more like the end of the winter when the first folks come in to start getting ready for the big onslaught. And when I got here in August, they warned us at our orientation: just stay out of people's way and be really nice, because the stresses of 24 hours of darkness and a great deal of time with a limited population are strong enough.
+
+[00:29:53] Art Bell:  
+Yeah.
+
+[00:29:53] Mike:  
+And then when you drop, you know, a fresh batch of eager people right in the middle of those, the situation can flare. But it's they choose carefully and they choose people that are mature and responsible enough to conduct themselves in appropriate manners. And most of the people that I've met down here are pretty adventuresome, fun people, and they've learned in whatever it is they've done before that you just if you're feeling a little stressed and you need to stay away from people, then you just stay away from people.
 
 [00:30:27] Art Bell:  
 And when you have your own time, spare time, other than talking to a talk show host up here, what do you do? Do you spend time reading books? Are you able to get live television there? Obviously, you can get radio through the internet, but what about TV or do you have to watch tapes?
@@ -1052,7 +1058,13 @@ Yeah, and Jesus said that we're going to have a return to the days of the flood 
 Well, question for you, John: If such a creature were to come down in a ship, land, claim to be God, and appear to have godlike powers, how many people now on Earth, 6 billion plus, percentage-wise, do you think would buy it?
 
 [01:27:57] John Milor:  
-A lot, if they brought with them, say, genetic enhancements. Sure. Amazing technology.
+A lot, if they brought with them, say, genetic enhancements.
+
+[01:28:02] Art Bell:  
+Sure.
+
+[01:28:03] John Milor:  
+Amazing technology.
 
 [01:28:04] Art Bell:  
 Better color TV, whatever.
@@ -2408,7 +2420,13 @@ Yes. Another quick thing: when you have your guests, speaker.
 Or maybe it would be `www.we'rehere.new.world.order`, dot order.
 
 [02:50:58] Caller 9 (Mike):  
-Oh, lovely. That's just what we need to hear. Yeah. But one quick point, Art. When you have your guest speakers on, can you get the international line up and running for them to use?
+Oh, lovely. That's just what we need to hear.
+
+[02:51:04] Art Bell:  
+Yeah.
+
+[02:51:05] Caller 9 (Mike):  
+But one quick point, Art. When you have your guest speakers on, can you get the international line up and running for them to use?
 
 [02:51:12] Art Bell:  
 No, no, because the international line is the line I use for guests, as you all know. So.

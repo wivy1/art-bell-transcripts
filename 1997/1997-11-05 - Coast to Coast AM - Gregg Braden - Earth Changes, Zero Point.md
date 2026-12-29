@@ -414,7 +414,13 @@ Oh, I'm not surprised. I'm in awe. I'm in awe of the process, Art, as it's unfol
 I told people we were having more earthquakes. They didn't believe me. I documented the facts and put them in my book. We sure are having more earthquakes.
 
 [00:32:43] Gregg Braden:  
-I can send you the study. There was a study. Oh yes. Study that was published recently between 1963 and 1993. There's been. I knew it was dramatic. I did not know that it was logarithmic, and so it's just a mathematical increase, both in the number globally and as well as seismically, and USGS, for example, has an 800 hotline on the west coast in Menlo Park, California, where they report level one, level two, level three on the Richter scale each day. And they've stopped reporting level one and level two because
+I can send you the study. There was a study.
+
+[00:32:45] Art Bell:  
+Oh yes.
+
+[00:32:46] Gregg Braden:  
+Study that was published recently between 1963 and 1993. There's been. I knew it was dramatic. I did not know that it was logarithmic, and so it's just a mathematical increase, both in the number globally and as well as seismically, and USGS, for example, has an 800 hotline on the west coast in Menlo Park, California, where they report level one, level two, level three on the Richter scale each day. And they've stopped reporting level one and level two because
 
 [00:33:16] Art Bell:  
 There are so many.
@@ -726,7 +732,13 @@ I believe that fully. And I'm looking at my clock. Do we have four minutes till 
 No, we have. I don't know, a couple.
 
 [01:01:29] Gregg Braden:  
-Okay, I'll make the statement now, and then we can pick it up after the break. Sure. Coupled with this discovery that there is at least in this population sample, global population sample, changes in human DNA, they're called spontaneous genetic mutation within the lifetime of the individual. One of the big questions still remains: What is it? What is the catalyst that turns these codes of DNA off or on again?
+Okay, I'll make the statement now, and then we can pick it up after the break.
+
+[01:01:34] Art Bell:  
+Sure.
+
+[01:01:36] Gregg Braden:  
+Coupled with this discovery that there is at least in this population sample, global population sample, changes in human DNA, they're called spontaneous genetic mutation within the lifetime of the individual. One of the big questions still remains: What is it? What is the catalyst that turns these codes of DNA off or on again?
 
 [01:02:02] Art Bell:  
 Yeah, exactly.
@@ -1211,7 +1223,13 @@ So I would expect that during this time, it's the change of Earth's rotation, th
 I know that you want to be optimistic, but give us a scientific assessment of what you really think would occur on the reversal.
 
 [01:46:58] Gregg Braden:  
-Well, I have to be to do it responsibly and professionally. Yes. In the brief period of time that we have here, what I would fully expect to see: high winds. I expect to see oceans sloshing on onto the continents. I would expect that there would be some portions of the world certainly that are experiencing more dramatic extreme than others. Anything based on our power grids would not work during that period of time.
+Well, I have to be to do it responsibly and professionally.
+
+[01:47:02] Art Bell:  
+Yes.
+
+[01:47:02] Gregg Braden:  
+And in the brief period of time that we have here, Art, what I would fully expect to see: high winds. I expect to see oceans sloshing on onto the continents. I would expect that there would be some portions of the world certainly that are experiencing more dramatic extreme than others. Anything based on our power grids would not work during that period of time.
 
 [01:47:27] Art Bell:  
 Oh boy!
@@ -1313,7 +1331,13 @@ So my question is, and this is what I refer to in the book Walking Between the W
 Right. I think Anne in Middletown, California, puts it just the way you would have it. She says, "Art, why would anybody choose?" And she underlines choose to not be optimistic, when it should be clear by now that optimism itself is the emotion that will create the DNA changes that will save us.
 
 [01:53:24] Gregg Braden:  
-There's a self-answering question. Yeah. And my response to that is, and the reason I'm sharing this tonight is, I would never choose to persuade or convince anyone of anything, and we're simply offering a possibility. And the reason, the answer to her question is because many people do not know that we have a choice in terms of how we respond to these great challenges.
+There's a self-answering question.
+
+[01:53:26] Art Bell:  
+Yeah.
+
+[01:53:26] Gregg Braden:  
+And my response to that is, and the reason I'm sharing this tonight, Art, is, I would never choose to persuade or convince anyone of anything, and we're simply offering a possibility. And the reason, the answer to her question is because many people do not know that we have a choice in terms of how we respond to these great challenges.
 
 [01:53:50] Art Bell:  
 Well, that's for sure. That's right. They think these changes are going to occur, and we are insignificant ants walking around waiting for the other shoe to drop.
@@ -1649,7 +1673,13 @@ Boy, rock and roll.
 Wow.
 
 [02:17:06] Caller 5:  
-Here we go. Yeah. My question is, I'm an amateur astronomer. I look at stars and stuff, and I watch this little. It's kind of like a five-minute TV show, and the guy that his first name is Mike. He said that there were in the year 2000, and he also related it to the Mayan calendar. That in the year 2000 on Cinco de Mayo, May 5th, the planets will align. Oh yes, behind the sun.
+Here we go. Yeah. My question is, I'm an amateur astronomer. I look at stars and stuff, and I watch this little. It's kind of like a five-minute TV show, and the guy that his first name is Mike. He said that there were in the year 2000, and he also related it to the Mayan calendar. That in the year 2000 on Cinco de Mayo, May 5th, the planets will align.
+
+[02:17:37] Art Bell:  
+Oh yes.
+
+[02:17:37] Caller 5:  
+Behind the sun.
 
 [02:17:39] Gregg Braden:  
 Yeah, the inner planets Mercury, Venus, Mercury, Venus, Earth, Mars, Jupiter, and Saturn are aligned.

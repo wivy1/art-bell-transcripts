@@ -2020,7 +2020,7 @@ Hello, Art. This is Daniel. I'm calling in from Queens, New York.
 Yes, Dan.
 
 [01:30:25] Caller 33 (Daniel):  
-I just like to express my condolences about your mother and wish you and your family a very happy New Year.
+I just like to express my condolences about your mother and wish you and your happy- wish you and your family a very happy New Year.
 
 [01:30:32] Art Bell:  
 Thanks, Dan.
@@ -3049,10 +3049,10 @@ Thank you. I predict that there will be a new energy source in the coming year.
 Well, I hope so.
 
 [02:19:00] Caller 50 (David):  
-Electricity.
+Static electricity.
 
-[02:19:02] Art Bell:  
-Okay, a new energy source. Any idea, inkling what it might be?
+[02:19:01] Art Bell:  
+Mm-hmm. Okay, a new energy source. Any idea, inkling what it might be?
 
 [02:19:07] Caller 50 (David):  
 Something with high energy and static electricity. And the

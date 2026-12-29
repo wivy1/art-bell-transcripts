@@ -2652,7 +2652,7 @@ Yeah.
 I appreciate your call, sir. Thank you, and have a good morning. $1 billion. Now Farrakhan could go a long way with $1 billion. Wants to organize the black people in America with $1 billion. I wonder if they're going to let them bring it in. Wildcard line, you're on the air. Hi.
 
 [02:47:41] Caller 41:  
-Hey, is this Brent Denver?
+Hi, Art. This is Brent, Denver.
 
 [02:47:43] Art Bell:  
 Yes, sir.

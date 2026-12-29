@@ -118,7 +118,13 @@ Yeah. So knowing all of that, knowing what we did before and now seeing this, is
 No, it doesn't seem to me doubt in my mind. No. Although it's something of a configuration that's you know within the parameters of further study.
 
 [00:28:35] Art Bell:  
-Ah, yeah, I know. Well, that's a scientist speaking. All right, thank you. All right, and take care. I'm sorry, did I miss something? No, I guess not. No, all you know, all doubt, frankly, to be honest with you, about doing this was gone before this experiment. Admittedly, I'm incredibly excited about this. I mean, how could you not be? Those of you who have been listening for years, those who participated in the experiment last night, and especially those who participated in years past, there's going to be no question in your mind. Now the question is, should we go ahead and prove it to the scientists? Should we do encore performances and drive their graph up off the charts again, just for the sake of science? I really don't need it proven to me. I my questions are different. Like, what do we do with it? West of the Rockies, you're on the air. Hello.
+Ah, yeah, I know. Well, that's a scientist speaking. All right, thank you.
+
+[00:28:39] Caller 1 (Mike):  
+All right.
+
+[00:28:39] Art Bell:  
+And take care. I'm sorry, did I miss something? No, I guess not. No, all you know, all doubt, frankly, to be honest with you, about doing this was gone before this experiment. Admittedly, I'm incredibly excited about this. I mean, how could you not be? Those of you who have been listening for years, those who participated in the experiment last night, and especially those who participated in years past, there's going to be no question in your mind. Now the question is, should we go ahead and prove it to the scientists? Should we do encore performances and drive their graph up off the charts again, just for the sake of science? I really don't need it proven to me. I my questions are different. Like, what do we do with it? West of the Rockies, you're on the air. Hello.
 
 [00:29:37] Caller 2:  
 Art.
@@ -574,7 +580,7 @@ Thank you.
 Good night. One more time. Listen to the words, folks.
 
 [00:57:20] Art Bell:  
-I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
+Gee, I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
 
 [00:58:58] Art Bell:  
 Oh, you tell me, does that capture this show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that... You know, I'm out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? All right. So much to think about. On the first-time caller line, you're on the air. Hello.
@@ -2443,10 +2449,22 @@ This is Tony out in Cincinnati.
 Yes, sir.
 
 [02:43:26] Caller 34 (Tony):  
-You're a little cautious. I can understand that. I want to throw something out. Most of the things that happen, if not everything in the universe, can be explained by physics. Correct? For the most part, not everything.
+You're a little cautious. I can understand that. I want to throw something out. Most of the things that happen, if not everything in the universe, can be explained by physics. Correct? For the most part,
+
+[02:43:36] Art Bell:  
+Well-
+
+[02:43:36] Caller 34 (Tony):  
+Not everything.
 
 [02:43:37] Art Bell:  
-Supposedly, exactly. Pretty much of everything out there is, according to scientists, can be explained in physics. Yeah.
+Supposedly.
+
+[02:43:38] Caller 34 (Tony):  
+Exactly.
+
+[02:43:39] Art Bell:  
+Pretty much of everything out there is, according to scientists, can be explained in physics. Yeah.
 
 [02:43:43] Caller 34 (Tony):  
 Okay. Well, if there is an equal and opposite reaction to every action, if it's a good action, isn't there an equal and opposite negative reaction?

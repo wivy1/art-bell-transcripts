@@ -107,7 +107,25 @@ Wow!
 Now, man in black asked Doctor Hopkins if he knew of another famous UFO abductee. Actually, Barney Hill. Oh yes. He had recently died from a heart attack, and Hopkins responded that he did. And the man in black told him that it was no heart attack that had taken Barney Hill, but the same thing had happened to Barney Hill's heart that had happened to that penny in the doctor's hand. And
 
 [00:13:23] Art Bell:  
-Wow! Yeah. As a matter of fact, we are at a break point, Jim. When we come back, I want you to tell that one more time. I like Penny's stories. So we're going to go through that one more time. The story of Doctor Hopkins. Do you recall yesterday when Colonel Corso said the alien bodies rapidly decomposed? Ed Dames said disappeared. And did you just hear what Jim said? We'll be right back. Men in Black tonight. Going back now to my guest, Jim Keith. Or am I doing that a bit prematurely? No, I'm not. Back to Jim Keith. Jim, the story of Doctor Hopkins is one of the coolest stories I've heard in a while, and it meshes with a lot of what we've been talking about. Would you please tell it one more time?
+Wow!
+
+[00:13:24] Jim Keith:  
+Yeah.
+
+[00:13:24] Art Bell:  
+As a matter of fact, we are at a break point, Jim. When we come back, I want you to tell that one more time.
+
+[00:13:31] Jim Keith:  
+Oh, really?
+
+[00:13:32] Art Bell:  
+I like penny stories. Yeah.
+
+[00:13:33] Jim Keith:  
+All right.
+
+[00:13:34] Art Bell:  
+So we're going to go through that one more time. The story of Doctor Hopkins. Do you recall yesterday when Colonel Corso said the alien bodies rapidly decomposed? Ed Dames said disappeared. And did you just hear what Jim said? We'll be right back. Men in Black tonight. Going back now to my guest, Jim Keith. Or am I doing that a bit prematurely? No, I'm not. Back to Jim Keith. Jim, the story of Doctor Hopkins is one of the coolest stories I've heard in a while, and it meshes with a lot of what we've been talking about. Would you please tell it one more time?
 
 [00:14:24] Jim Keith:  
 Sure. One of the reasons I like the Dr. Hopkins story is it wasn't anecdotal. When I received it was done in very much detail, and this detail was received from Dr. Hopkins' kids because Hopkins was not talking after this happened. But it took place in Maine in 1976, and Hopkins had been doing some UFO research on his own and regressing a an alleged UFO abductee. When a man showed up at his doorstep, and this was a man in black. This guy was bald. He had very pasty white skin and apparently he possessed no lips. The lips seem to have been painted on with lipstick, and oddly enough, that's a detail that's repeated in other stories where the face the facial features are simulated.
@@ -1538,7 +1556,13 @@ So- carful.
 And we got up to where we thought was the highest point in the cen-you know what was the highest point in the cemetery-and for where we were, the place we were, we could see a straight shot to my parents' house.
 
 [01:57:23] Art Bell:  
-Yes. Yes.
+Yes.
+
+[01:57:23] Caller 16 (Linda):  
+Okay?
+
+[01:57:24] Art Bell:  
+Yes.
 
 [01:57:24] Caller 16 (Linda):  
 It was everything was flat up there. That it was like there was an intersection, like a crossroads, like place there.
@@ -2059,7 +2083,19 @@ Well, good morning, Art.
 Good morning.
 
 [02:32:36] Caller 24:  
-Haven't talked to you since KDWN days. My God, it's been a while. Yeah. Well, I wanted to comment on this Cunanan mess. I don't think it's really that strange. I mean, you know, his actions, of course, are very strange, very sad. Of course, five people, but horrible.
+Haven't talked to you since KDWN days.
+
+[02:32:40] Art Bell:  
+My God.
+
+[02:32:41] Caller 24:  
+It's been a while.
+
+[02:32:41] Art Bell:  
+Long time.
+
+[02:32:42] Caller 24:  
+Yeah. Well, I wanted to comment on this Cunanan mess. I don't think it's really that strange. I mean, you know, his actions, of course, are very strange, very sad. Of course, five people, but horrible.
 
 [02:32:56] Art Bell:  
 But the way the police handled it is awful.

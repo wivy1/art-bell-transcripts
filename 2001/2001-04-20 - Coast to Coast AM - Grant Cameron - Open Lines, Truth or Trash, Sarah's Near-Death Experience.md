@@ -515,7 +515,13 @@ Yes.
 He was also, and probably still is, involved in UFO research, and was one of the publishers of a monograph on MJ-12 and government involvement with UFOs, and this dates back from-
 
 [00:39:02] Art Bell:  
-I wouldn't be surprised at any of that. Yeah, I wouldn't be surprised at any of that. He sounded like an aficionado, no question about it.
+I wouldn't be surprised at any of that.
+
+[00:39:04] Caller 4 (Kevin):  
+Late eight- late eighties.
+
+[00:39:05] Art Bell:  
+Yeah, I wouldn't be surprised at any of that. He sounded like an aficionado, no question about it.
 
 [00:39:10] Caller 4 (Kevin):  
 Yeah, he was one of the guys that got in contact with a professor from Penn State University, who knew people that were involved with crash recovery UFO research. And they called him and wrote to him and got some very enigmatic conversations. Obviously, the guy did not want to speak about it.
@@ -880,8 +886,8 @@ Oh.
 [00:54:48] Caller 6 (Sarah) (recording):  
 Yes.
 
-[00:54:51] Art Bell (recording):  
-Did you- did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, "Am I dead? Have I gone into another dimension? Have I time slipped? Something or another?" Did you think about any of that? In other words, why you were here, where you were, all of that?
+[00:54:49] Art Bell (recording):  
+My, my. Did you- did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, "Am I dead? Have I gone into another dimension? Have I time slipped? Something or another?" Did you think about any of that? In other words, why you were here, where you were, all of that?
 
 [00:55:15] Caller 6 (Sarah) (recording):  
 Only before the creature started coming toward me, did I think about anything like that. Once I realized that this was something that was coming toward me and had an intention of dealing with me, there was nothing but terror in my mind. You know, and I was just in awe because I'd never seen anything like this ever. It was so fantastic, so much beyond the realm of anything in ordinary reality. Especially because nothing-there was nothing else around it to compare it to. It's just black and this thing.
@@ -2684,7 +2690,13 @@ I would have to say it's truth. Based on a lot of these believe it or not storie
 All right. Thank you very much. First-time caller line, you are on the air. Does it have the ring of truth or the stench of trash?
 
 [02:23:41] Caller 25:  
-Stench of trash. Trash. He's lying.
+Stench of trash.
+
+[02:23:43] Art Bell:  
+Trash.
+
+[02:23:43] Caller 25:  
+He's lying.
 
 [02:23:44] Art Bell:  
 Lying through her teeth, huh?

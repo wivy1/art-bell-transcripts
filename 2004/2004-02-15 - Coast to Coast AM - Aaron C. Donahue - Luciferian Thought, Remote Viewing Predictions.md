@@ -1913,10 +1913,16 @@ Well, go ahead and put some dates on it.
 Okay, this is fascinating. If we go into nuclear exchange as a result of Bush inflaming things between China and the United States, and that's quite likely because of dwindling resources, then you will see a drastic reduction or a die-off of large numbers of human beings between the year 2009 and 2030. By the time we reach 2055, you're going to see human extinction. It's gone. There's no more humans. You can't live on the planet. I mean, we're polluted as it is now. You should see what it feels like then. The flies are thick because of the decaying matter so much that they block the sun and it's deafening in some cases. Flies. The air is stale and there's fungus everywhere. The only place where you find people alive, there are very few of them, along the seashores. They don't go up in the mountains because there's no oxygen, and they don't live down in caves. They're along seashores, and I wondered why, because of plankton. It's the only source of oxygen left.
 
 [02:27:32] Art Bell:  
-And so those few pathetic surviving humans will go to the seashore and try and take the last of the oxygen available. Otherwise,
+And so those few pathetic surviving humans will go to the seashore and try and take the last of the oxygen available. Otherwise, it sounds-
 
 [02:27:42] Aaron C. Donahue:  
-Oxygen farms there from technology that we develop has something to do with the movement of the sea.
+Oxygen farms there from technology that we develop.
+
+[02:27:44] Art Bell:  
+No.
+
+[02:27:44] Aaron C. Donahue:  
+It has something to do with the movement of the sea because our energy is-
 
 [02:27:48] Art Bell:  
 First-time caller line, you're on the air with cheerful Aaron.

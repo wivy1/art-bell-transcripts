@@ -1636,13 +1636,19 @@ Yeah.
 Most people probably, if they're really appealed to at that level. I mean, you tell me. I don't want to put the words in your mouth. What would you do?
 
 [01:39:25] Seth Shostak:  
-Well, I would say to them, I'd say it's you know to begin with, this is a private operation, and you don't have any jurisdiction here, and this, that, and the other. Yes, all that. But you're probably going to tell me that that isn't going to matter much to them. And tell me-
+Well, I would say to them, I'd say it's you know to begin with, this is a private operation, and you don't have any jurisdiction here, and this, that, and the other. Yes, all that. But you're probably going to tell me that that isn't going to matter much to them. And maybe-
 
 [01:39:40] Art Bell:  
-Now, it's like telling the IRS they don't have jurisdiction. But-
+Probably not. It's like telling the IRS they don't have jurisdiction. But okay.
 
 [01:39:43] Seth Shostak:  
-Okay. Right. Right. But you see, by the time they get there, you know, a lot of time has gone by.
+Right. Right. But you see, by the time they get there,
+
+[01:39:49] Art Bell:  
+Uh-huh.
+
+[01:39:49] Seth Shostak:  
+You know, a lot of time has gone by.
 
 [01:39:52] Art Bell:  
 I mean, you don't think they're watching you guys? Come on.
@@ -2231,10 +2237,10 @@ I see. All right. Well, then you must be familiar with his theory of type zeros,
 Civilizations.
 
 [02:14:45] Art Bell:  
-Yes.
+Yes. Uh-huh.
 
 [02:14:45] Seth Shostak:  
-Uh-huh. Yeah, actually, that theory. Maybe I shouldn't say this, but that actually was the idea of a Russian physicist by the name of Nikolai Kardashev.
+Yeah, actually, that theory. Maybe I shouldn't say this, but that actually was the idea of a Russian physicist by the name of Nikolai Kardashev.
 
 [02:14:54] Art Bell:  
 Okay. Well, whoever originated the idea, the concept is when you're talking about a Type Zero, when you discover element 92, which we would assume, you know, if they're intelligent civilizations, not dolphins, that they would discover element 92 in the industrial age, somewhere in the industrial age, as we did, and that most civilizations would probably end up blowing themselves to smithereens. Now, there's lots of evidence on the planet right now that we've got India and Pakistan and China and North Korea and countries that are hungry to get their hands on nuclear weapons and will buy them and use them if they can get them, and there's a pretty good chance that, you know, a nuclear weapon will be used in anger and that we will end up blowing ourselves up.
@@ -2393,10 +2399,22 @@ Oh yes, one of those.
 Typically, one that's in black and white, and usually there's like a two-headed baby on the front.
 
 [02:23:48] Art Bell:  
-Yes, yes. One of those. Yes.
+Yes, yes.
+
+[02:23:49] Caller 4:  
+One of those.
+
+[02:23:49] Art Bell:  
+Yes.
 
 [02:23:50] Caller 4:  
-Well, in this one, they had an article about SETI, and it was a full-page picture, yeah, of a I guess what looked like well they had like-
+Well, in this one, they had an article about SETI, and it was a full-page picture.
+
+[02:23:57] Art Bell:  
+Really?
+
+[02:23:58] Caller 4:  
+Yeah, of a I guess what looked like well they had like-
 
 [02:24:02] Art Bell:  
 Was it Seth holding an alien baby?

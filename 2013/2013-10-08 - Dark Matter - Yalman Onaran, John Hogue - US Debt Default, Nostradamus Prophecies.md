@@ -173,7 +173,13 @@ Or was that later? I don't. I don't. I wasn't in Manila that early. No, that wou
 Probably 2005.
 
 [00:43:15] Art Bell:  
-Two thousand three, six, six. I would say. Anyway, a long time, and so there's a lot to catch up on. I would say. Yeah. Now, why do you call yourself a rogue scholar? Why not just a scholar? Why rogue?
+Two thousand three, six, six. I would say. Anyway, a long time, and so there's a lot to catch up on. I would say.
+
+[00:43:27] John Hogue:  
+Yeah.
+
+[00:43:27] Art Bell:  
+Now, why do you call yourself a rogue scholar? Why not just a scholar? Why rogue?
 
 [00:43:36] John Hogue:  
 Well, when I was fighting my way through the de-education system, better known as our education systems, which seems to take, what I experienced, people that are naturally intelligent and turns them in about 21 years or so into functional mediocrities for the society. The last step in that process is quote unquote higher learning, which I call higher conditioning. At least that's when I took a look at the possibility I was going to go to USC on music scholarship. I was going to do some other things, and I looked at it and I said, "This looks like the icing on the cake of mediocrity for me, so I'm going to enroll in the University of Life, and I am going to travel around and experience things firsthand." I think what started that was that right at the time I was getting a music scholarship to be an opera singer at USC. I also ran into William Chapman, who was one of the lead baritones in New York City Opera, who was looking for a protege. He had been the protege of Lauritz Melchior, the Wagnerian tenor of repute, and I ended up going with him because I figured why do a couple shows in a year when I could do 30 and really learn my trade. So that kind of rolled on to other things, and it rolled on to getting out of opera and into the study of the mysteries of the world. And I started wandering around, and probably have done as much study as anyone who obtains a Rhodes scholarship. Rhodes scholarship, and I just thought, since I love alliterations, that what I really am is a rogue scholar. I'm, I'm not. I am free of the dogma of the education system. I'm also because my prophecy work often takes me into studying. Well, if you look at the future of countries, you're looking at the future of politics because a country is a political identity. And so in the same way, I try to look at it not as a left-wing person or a right-wing person, but as a free-wing that can just look beyond those polarities. And in the same way, I became fascinated with how the past repeats itself in cycles. And then, as I studied the spiritual world and the religions, I noticed in their scriptures and their future histories, their prophecies about tomorrow that there was the same pattern and the same hopes and fears that are in the past. And when I was also studying throughout India and Asia, studying at ashrams and others on the path of meditation, I came across concepts like the fact that the present is not really a part of the past that the present is where eternity exists in this moment-the same moment that the illusion says is 100,000 years from now or 100,000 years before now-and that's what the mystics propose in a very scientific discipline, unlike a lot of faith-based religions. Meditation is not a religion. In fact, many people who practice it are also atheists. Some of the great religions of the East are atheistic, like Buddhism, Buddhism and Jainism. It is a question. It is a path that became the core of my rogue scholarship, and I like to think it gives me that unique insight into the future.
@@ -850,7 +856,13 @@ You're predicting that that is going to happen. The Tea Party will split from th
 Yes.
 
 [02:14:05] Art Bell:  
-Wow. I guess that's possible. We'll certainly write that down as a prediction. Yes. Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
+Wow. I guess that's possible. We'll certainly write that down as a prediction.
+
+[02:14:11] John Hogue:  
+Yes.
+
+[02:14:11] Art Bell:  
+Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
 
 [02:14:15] Caller 2 (Kelly):  
 Good evening, gentlemen. How are you?
@@ -1578,7 +1590,13 @@ No, not in any distance. Not, not soon. No. I think I am now updating The Last P
 Why don't you call it? Why don't you call it the last pope?
 
 [02:56:32] John Hogue:  
-Well, interesting thing about the last pope, the almost last, the last, yes. It's like those the son of this, this the grandson of that, yes. Yeah. In the movies, yeah, it's a the problem with the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
+Well, interesting thing about the last pope, the almost last, the last, yes. It's like those the son of this, this the grandson of that, yes.
+
+[02:56:42] Art Bell:  
+Yeah.
+
+[02:56:42] John Hogue:  
+In the movies, yeah, it's a the problem with the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
 
 [02:57:46] Art Bell:  
 All right, John, we have such little time. I need a yes or no answer. Alien life.

@@ -1109,7 +1109,13 @@ Got you.
 The system that Ted is talking about and helped instrument only applies to conditions on and around the pad itself.
 
 [01:23:37] Art Bell:  
-But that that was part of the environment just prior to launch, right? That's right. Right now, Richard, why would they send somebody into that control room and throw a switch that would disable any remote reading of this data?
+But that that was part of the environment just prior to launch, right?
+
+[01:23:41] Richard C. Hoagland:  
+That's right. Now-
+
+[01:23:42] Art Bell:  
+Right now, Richard, why would they send somebody into that control room and throw a switch that would disable any remote reading of this data?
 
 [01:23:52] Richard C. Hoagland:  
 Okay, Ted. Okay. I want you to discuss our speculation.
@@ -1121,7 +1127,13 @@ Okay.
 All right. You want to do it? You want me to do it?
 
 [01:23:59] Ted Twietmeyer:  
-Well, think it's. Let me touch base on an item or two. The why would they do this? Yes, sir. What I was told the day it happened, or correction, the day after it happened, I was called by the customer who is a prime contractor to NASA at the time. One of the big
+Well, think it's. Let me touch base on an item or two. The why would they do this?
+
+[01:24:10] Art Bell:  
+Yes, sir.
+
+[01:24:10] Ted Twietmeyer:  
+Well, what I was told the day it happened, or correction, the day after it happened, I was called by the customer who is a prime contractor to NASA at the time. One of the big
 
 [01:24:27] Richard C. Hoagland:  
 Aerospace companies.
@@ -1208,7 +1220,13 @@ Began just pushing buttons.
 Just pushing buttons. Now that struck me strange, as I mentioned earlier, because access to the facility is very carefully controlled.
 
 [01:29:49] Art Bell:  
-As you mentioned, yes, especially around launch time. Of course. How close to launch was this, Ted?
+As you mentioned, yes. Security.
+
+[01:29:50] Ted Twietmeyer:  
+Especially around launch time.
+
+[01:29:53] Art Bell:  
+Of course. How close to launch was this, Ted?
 
 [01:29:56] Ted Twietmeyer:  
 Well, this had to be a matter of hours before because they would have gone through great number of pre-flight checks previous to that to make sure everything was up and running and set in the correct mode.
@@ -1409,7 +1427,13 @@ That's probably true.
 You know, but I think the truth is far more important.
 
 [01:39:24] Richard C. Hoagland:  
-Ted, let me pick up on something that we discussed this afternoon. What's that? We talked about integrity. We talked about honesty. We talked about, as I've said many times, most of the system is honest. You know, you're an engineer. Ken Johnston is an engineer. There are people at JPL during last fall that that provided us engineering confirmation of some extraordinary data that NASA does not acknowledge. What Ted and I discussed this afternoon are is how do we get more honest people like Ted to simply come forward and tell the American people the truth?
+Ted, let me pick up on something that we discussed this afternoon.
+
+[01:39:27] Ted Twietmeyer:  
+What's that?
+
+[01:39:27] Richard C. Hoagland:  
+We talked about integrity. We talked about honesty. We talked about, as I've said many times, most of the system is honest. You know, you're an engineer. Ken Johnston is an engineer. There are people at JPL during last fall that that provided us engineering confirmation of some extraordinary data that NASA does not acknowledge. What Ted and I discussed this afternoon are is how do we get more honest people like Ted to simply come forward and tell the American people the truth?
 
 [01:39:58] Art Bell:  
 Well, one at a time, and now that he's come forward, maybe others will. I want to ask both of you a question. Okay. Can either one of you supply me with a reason why an individual, on his own or more ominously, would be instructed to go and shut off the remote data capability hours before launch? Moreover, can either one of you answer why once it was shut off and wasn't being received, why it would not have aborted the launch automatically? Either one of you have to those questions. Ted,
@@ -1457,7 +1481,13 @@ Who has nothing to gain and everything to lose by coming forth with this in this
 Yeah, the average person in the public, Richard, I think can understand what he has to lose by telling what he just told. You know everything, virtually everything. Yeah. You can lose your job, your career, your retirement, your reputation. You can lose it all.
 
 [01:44:31] Richard C. Hoagland:  
-This is not an anonymous source. This is an individual, an engineer of many years' expertise, standing behind a very serious charge. And we need to get to the bottom because, to me, of course, Art, this merely reinforces a developing awful picture of an agency which is being manipulated and used for purposes that, frankly, no one can fathom. And every time we put a new piece of data on the board and say this is where it's going, more people keep saying to me, I don't want to go there, and I'm getting tired of it. For 15 years, I've been trying to answer a simple question: Why, with the most extraordinary possibility in human history, the discovery of alien artifacts or our own ancient artifacts right next door on another planet, has the space agency done everything to confuse, obfuscate, delay, lie, cheat, and simply, you know, use hypocrisy in dealing with the American people as opposed to trying to find out what's there? And as I have pursued this question, and more people have come on board, and we've now gotten people within the agency who, unfortunately, are not as brave as Ted is, and have had to go with to us quietly on background and not use their names. Yes. I have developed unfortunately really unassailable data indicating I'm going to use the c word a conspiracy of monumental proportions to the point where we're now on the verge of confirmation of who is behind this conspiracy and why.
+This is not an anonymous source. This is an individual, an engineer of many years' expertise, standing behind a very serious charge. And we need to get to the bottom because, to me, of course, Art, this merely reinforces a developing awful picture of an agency which is being manipulated and used for purposes that, frankly, no one can fathom. And every time we put a new piece of data on the board and say this is where it's going, more people keep saying to me, I don't want to go there, and I'm getting tired of it. For 15 years, I've been trying to answer a simple question: Why, with the most extraordinary possibility in human history, the discovery of alien artifacts or our own ancient artifacts right next door on another planet, has the space agency done everything to confuse, obfuscate, delay, lie, cheat, and simply, you know, use hypocrisy in dealing with the American people as opposed to trying to find out what's there? And as I have pursued this question, and more people have come on board, and we've now gotten people within the agency who, unfortunately, are not as brave as Ted is, and have had to go with to us quietly on background and not use their names.
+
+[01:45:51] Art Bell:  
+Yes.
+
+[01:45:52] Richard C. Hoagland:  
+I have developed unfortunately really unassailable data indicating I'm going to use the c word a conspiracy of monumental proportions to the point where we're now on the verge of confirmation of who is behind this conspiracy and why.
 
 [01:46:12] Art Bell:  
 All right. On that note, what I'm going to do is turn you over to the audience now, Richard. I think that I have asked most of the questions that I want to ask. Next comes the audience from the High Desert. This is Coast to Coast AM.
@@ -1952,7 +1982,19 @@ Yep.
 And they also had a liquid fueled rocket satellite onboard. That was part of the explosion.
 
 [02:25:26] Richard C. Hoagland:  
-Well, there was a TDRS satellite which had a solid interim upper stage, the so-called IUS, that would boost it into its geosynchronous orbit. There was not a liquid fuel. There was a plan later to send the Galileo spacecraft in the shuttle in a similar configuration on a liquid-fueled Centaur rocket, and that was immediately scrapped. Engineers said, "Good God! If this could happen, what could happen if something happened in the payload bay?" And so that was the reason for the inordinate delay in getting the Galileo ultimately to Jupiter. I want to make another point, though. What people don't remember is after the Challenger disaster, we had two other equally serious disasters. There was a Delta unmanned rocket that left the Cape and blew up, and there was a Titan III or Titan IV, I forget which, launched from Vandenberg, which also blew up in a spectacular cloud of debris. I recall. Within a few days or weeks, maybe, and at that point, for years, literally a couple of years, in the words of Scotty, not Scotty Rollin, but the real Scotty,
+Well, there was a TDRS satellite which had a solid interim upper stage, the so-called IUS, that would boost it into its geosynchronous orbit. There was not a liquid fuel. There was a plan later to send the Galileo spacecraft in the shuttle in a similar configuration on a liquid-fueled Centaur rocket, and that was immediately scrapped. Engineers said, "Good God! If this could happen, what could happen if something happened in the payload bay?" And so that was the reason for the inordinate delay in getting the Galileo ultimately to Jupiter. I want to make another point, though. What people don't remember is after the Challenger disaster, we had two other equally serious disasters. There was a Delta unmanned rocket that left the Cape and blew up, and there was a Titan III or Titan IV, I forget which, launched from Vandenberg, which also blew up in a spectacular cloud of debris.
+
+[02:26:24] Art Bell:  
+I recall.
+
+[02:26:24] Richard C. Hoagland:  
+Within a few days
+
+[02:26:25] Art Bell:  
+Yes.
+
+[02:26:25] Richard C. Hoagland:  
+or weeks, maybe, and at that point, for years, literally a couple of years, in the words of Scotty, not Scotty Rollin, but the real Scotty,
 
 [02:26:35] Art Bell:  
 Yeah,

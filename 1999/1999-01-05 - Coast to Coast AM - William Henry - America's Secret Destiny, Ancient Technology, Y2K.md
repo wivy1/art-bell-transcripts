@@ -1146,10 +1146,10 @@ Yeah, so in other words, I can imagine a technological civilization, very simply
 Right. Perhaps the person that would best understand the myths and the stories that I'm describing tonight is Dr. Michio Kaku.
 
 [01:28:09] Art Bell:  
-Dr. Kaku.
+Dr. Kaku, yeah.
 
 [01:28:10] William Henry:  
-I'm just he casually mentioned the other night that he's saying, wow, you know, if we could harness these energies, we could drill holes in space.
+I've just- He, he casually mentioned the other night that he's saying, wow, you know, if we could harness these energies, we could drill holes in space.
 
 [01:28:17] Art Bell:  
 That's right.
@@ -1701,7 +1701,13 @@ Yeah, absolutely. Yeah, I was there. I'm telling you.
 They were going to build the pyramid just south of the Sphinx, and they had the whole bottom structure laid out. And Djedefre came along and told them that there was water under there, and they couldn't build it there. So they built it north of it, where it is now.
 
 [01:59:47] Art Bell:  
-Well, there is now water under there. That was a remarkable woman. Wow. You know, I'm not sure about a couple of the things she said there, but what she described was an accurate description extending from what you said about the gold antenna.
+Well, there is now water under there. That was a remarkable woman. Wow. You know, I'm not sure about a couple of the things she said there, but
+
+[01:59:57] William Henry:  
+Yeah, you never know.
+
+[01:59:57] Art Bell:  
+What she- What she described, what she described was an accurate description extending from what you said about the gold antenna.
 
 [02:00:07] William Henry:  
 Right, I'm not a technically oriented person.

@@ -1024,10 +1024,10 @@ You know, definitely I do. If people went out there and just meditated and went 
 Do you see any downside to this?
 
 [01:41:57] James Gilliland:  
-I don't anymore. In the past, that was a possibility, but now there's anything negative is being very monitored and watched, and if it's here at all, most of it's been given eviction notice, you might say.
+I don't anymore. In the past, that was a possibility, but now there's anything negative is being very monitored and watched, and if it's here at all, most of it's been given eviction notice, you might say. So.
 
 [01:42:14] Art Bell:  
-So. Well, you remember the movie and all those people at the top of the building welcoming the aliens who got fried.
+Well, you remember the movie and all those people at the top of the building welcoming the aliens who got fried.
 
 [01:42:22] James Gilliland:  
 Yeah, there goes Hollywood again. You know.

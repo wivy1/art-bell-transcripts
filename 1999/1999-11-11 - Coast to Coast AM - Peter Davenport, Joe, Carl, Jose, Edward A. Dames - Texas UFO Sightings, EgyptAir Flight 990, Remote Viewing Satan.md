@@ -849,16 +849,16 @@ That that's exactly what they couldn't extend the landing gear.
 So that's what makes me believe it was not any kind of a fighter aircraft.
 
 [00:56:16] Jose:  
-I agree with you. They, they look like they didn't look like anything I've seen. The first thought we had was there's three f well there's three fighters up there. Torching their afterburners and moving in a fast pace. And it faded somewhat, but nothing like a fighter would. There are no aircraft that fighters that I know of that have lights that bright at that altitude. And if they did, I have no idea why they would have. Right.
+I agree with you. They, they look like they didn't look like anything I've seen. The first thought we had was there's three f well there's three fighters up there. Torching their afterburners and moving in a fast pace. And it faded somewhat, but nothing like a fighter would. There are no aircraft that fighters that I know of that have lights that bright at that altitude. And if they did, I have no idea why they would have, um-
 
 [00:56:55] Captain Carl:  
-Yeah. Why would they put a mama? Because we never did that altitude.
+Right, yeah. Why would they put 'em on? Because we never did that at altitude.
 
 [00:56:58] Art Bell:  
-Well, the two of you, the two didn't
+Well, the two of you, the two of you-
 
-[00:57:00] Jose:  
-So I have no idea.
+[00:56:59] Jose:  
+We didn't either, so I have no idea.
 
 [00:57:01] Art Bell:  
 Okay, the two of you are 100 miles apart. Is it likely you would have both seen the lights fade or disappear at the same time?
@@ -1978,8 +1978,8 @@ Yes,
 [02:30:28] Edward A. Dames:  
 Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. But then when you do, then it's a firestorm of condemnation and accusations.
 
-[02:30:51] Art Bell:  
-That's correct.
+[02:30:50] Art Bell:  
+That's right. That's correct.
 
 [02:30:52] Edward A. Dames:  
 Because you must be one of them. Well, I was one of them, and I did come forward, which is what everybody wanted. They thought.

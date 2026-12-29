@@ -33,10 +33,10 @@ Not at the beginning. No.
 Okay, all right.
 
 [00:09:40] John Burroughs:  
-I did not see it, and he got my attention and he told me to look out, you know, out in that direction. I've been there, you know, almost two years. He had just gotten there, so I'd been down there at night during alerts and other things, you know, when it was dark like that and everything else. And he first thing he wanted to know from me was, "Well, have you ever seen anything like that before?" And you know, at that point, I could see something in the forest itself, like there was kind of lit up white lights. As I tried to describe over the years, it almost looked like a Christmas light display, different coloring lighting and everything else that was down in the forest itself. So we went ahead and went down to the gate. He was a very conservative guy, so we kind of-
+I did not see it, and he got my attention and he told me to look out, you know, out in that direction. I've been there, you know, almost two years. He had just gotten there, so I'd been down there at night during alerts and other things, you know, when it was dark like that and everything else. And he first thing he wanted to know from me was, "Well, have you ever seen anything like that before?" And you know, at that point, I could see something in the forest itself, like there was kind of lit up white lights. As I tried to describe over the years, it almost looked like a Christmas light display, different coloring lighting and everything else that was down in the forest itself. So we went ahead and went down to the gate. He was a very conservative guy, so we kind of kicked back and forth.
 
 [00:10:24] Art Bell:  
-May I ask a quick question?
+May I ask you a quick question?
 
 [00:10:26] John Burroughs:  
 Sure.
@@ -83,7 +83,7 @@ Well, right. They. I mean, by that point I kept it going, so they had a funny fe
 Mm-hmm.
 
 [00:13:33] John Burroughs:  
-So went ahead and Sergeant Penniston came down to the gate. When he got down to the gate you know he met with Sergeant Steffens who was the ranking law enforcement guy. He gave him a quick synopsis of what's going on. They could both still see the lights in the forest. They were still there, and-
+So went ahead and Sergeant Penniston came down to the gate. When he got down to the gate you know he met with Sergeant Steffens who was the ranking law enforcement guy. He gave him a quick synopsis of what's going on. They could both still see the lights in the forest. They were still there, and at that point-
 
 [00:13:50] Art Bell:  
 Can you describe, John, what, you know, from that distance what they looked like? I mean was it a soft glow you were seeing? Could you see distinct lights or was it just sort of a blur? I mean what were your eyes seeing?
@@ -553,7 +553,13 @@ Well, first they said they weren't where they belonged.
 That's called lost.
 
 [00:47:11] John Burroughs:  
-Okay. Well, yeah, but what it came down to was she was smart enough to know because she had dealt with stuff with Agent Orange and stuff that isn't what was really the case. What they were, they were classified.
+Okay. Well, yeah, but what it came down to was she was smart enough to know because she had dealt with stuff with Agent Orange and stuff that isn't what was really the case.
+
+[00:47:19] Art Bell:  
+I hear that.
+
+[00:47:20] John Burroughs:  
+What they were, they were classified.
 
 [00:47:22] Art Bell:  
 Right.

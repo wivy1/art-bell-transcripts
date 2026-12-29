@@ -44,7 +44,13 @@ Oh, thank you. I had a question about kind of a phenomenon I've been experiencin
 Okay.
 
 [00:11:41] Caller 1:  
-Whenever I go to sleep at night, as I'm laying there and I start to relax and you know drift in that happy middle place. Sure. I start to hear what sounds like you know thousands and thousands and thousands of voices talking loudly, and you know I can't understand any of you know any words or anything, but it's kind of disturbing, frankly.
+Whenever I go to sleep at night, as I'm laying there and I start to relax and you know drift in that happy middle place.
+
+[00:11:48] Art Bell:  
+Sure.
+
+[00:11:49] Caller 1:  
+I start to hear what sounds like you know thousands and thousands and thousands of voices talking loudly, and you know I can't understand any of you know any words or anything, but it's kind of disturbing, frankly.
 
 [00:12:05] Art Bell:  
 Well, are you really sure that you would specifically describe it that way as thousands of voices, or could you describe it as sort of a gigantic hum or vibration?
@@ -1556,7 +1562,13 @@ Oh man, I have been listening to your show for years, and I have been looking fo
 Right.
 
 [02:19:07] Caller 19:  
-And we were we seen Dall sheep in the Nana, which is flat. Yeah. And we talked to this trooper and they said that they've never heard of that before. And someone was saying every 200 years that they'll stray off their migratory pattern, but I've never heard of a Dall sheep coming out of the mountain range into a you know flats you know like Tanana Flats and stuff like that.
+And we were we seen Dall sheep in the Nana, which is flat.
+
+[02:19:14] Nicholas J. Begich:  
+Yeah, the thing-
+
+[02:19:14] Caller 19:  
+And we talked to this trooper and they said that they've never heard of that before. And someone was saying every 200 years that they'll stray off their migratory pattern, but I've never heard of a Dall sheep coming out of the mountain range into a you know flats you know like Tanana Flats and stuff like that.
 
 [02:19:32] Art Bell:  
 All right, how about that migratory patterns, that sort of thing, doctor?

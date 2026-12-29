@@ -173,10 +173,10 @@ Wow.
 His attitude was that he worked on it and he helped to build the Nagasaki bomb. But then after that, enough is enough. He became quite anti-nuclear afterwards, realizing that war is war. You have to, you know, an all-out war. You have to create whatever you have to create. You got to do whatever you have to do. But once the war is over, you don't need these things anymore.
 
 [00:22:11] Art Bell:  
-Well, let's hope that.
+Well-
 
-[00:22:13] Michio Kaku:  
-Yeah.
+[00:22:11] Michio Kaku:  
+So let's hope that. Yeah?
 
 [00:22:13] Art Bell:  
 Yeah, I heard that we just committed $1 trillion to updating our nuclear stockpiles.

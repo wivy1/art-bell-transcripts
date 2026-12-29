@@ -860,10 +860,10 @@ Yes.
 Or ley lines, I think.
 
 [01:29:59] Art Bell:  
-Ley lines are in England, yeah.
+Ley lines are-
 
-[01:30:02] Donna Good Higbee:  
-In 1970s, a student of Buckminster Fuller discovered that if they immersed an inflated balloon in dye while subjecting that to a fixed vibration, the dye collected at certain fixed points on the balloon, and then they were connected by these thin lines, creating these geometric arrangements. Well, when they increased the frequency, the original points and the lines all disappeared, and they were all replaced by new dye points and lines of a much more complex configuration.
+[01:30:00] Donna Good Higbee:  
+In England, yeah. In 1970s, a student of Buckminster Fuller discovered that if they immersed an inflated balloon in dye while subjecting that to a fixed vibration, the dye collected at certain fixed points on the balloon, and then they were connected by these thin lines, creating these geometric arrangements. Well, when they increased the frequency, the original points and the lines all disappeared, and they were all replaced by new dye points and lines of a much more complex configuration.
 
 [01:30:34] Art Bell:  
 Wow!

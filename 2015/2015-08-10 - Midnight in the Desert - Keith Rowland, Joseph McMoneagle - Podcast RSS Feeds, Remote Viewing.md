@@ -925,7 +925,13 @@ Yes.
 Where you can use a washing machine to tap a computer.
 
 [01:20:20] Art Bell:  
-There you have it. Yeah. So it may be isolated, but it will find a way to get to the internet and its brothers and sisters out there calculating away.
+There you have it.
+
+[01:20:22] Joseph McMoneagle:  
+Yeah.
+
+[01:20:23] Art Bell:  
+So it may be isolated, but it will find a way to get to the internet and its brothers and sisters out there calculating away.
 
 [01:20:32] Joseph McMoneagle:  
 Yeah, that's right.
@@ -1120,7 +1126,7 @@ Well, if that were true, Art, then you would think that they would not want to f
 Well, what I'm saying is maybe they haven't.
 
 [01:38:27] Joseph McMoneagle:  
-Well, except that I know where all the science is, and all the science was in a storage unit that was under our control, so they just simply didn't have access to it, or if they did, they got it nefariously, and we certainly have no evidence of that. I know. I think it actually shut down because they had just previously fought a two-year battle with the Congress over the other black projects that they had done, MKUltra, as an example, where they used LSD for interrogation purposes, and gotten a whole raft of trouble over that, and so they weren't about to assume full authority over a psychic unit.
+Well, except that I know where all the science is, and all the science was in a storage unit that was under our control, so they just simply didn't have access to it, or if they did, they got it nefariously, and we certainly have no evidence of that. No, I think it actually shut down because they had just previously fought a two-year battle with the Congress over the other black projects that they had done, MKUltra, as an example, where they used LSD for interrogation purposes, and gotten a whole raft of trouble over that, and so they weren't about to assume full authority over a psychic unit.
 
 [01:39:18] Art Bell:  
 All right. Well, one last question, and that is: if we really did shut down our operation, what about the rest of the world? What do you know about China and Russia and other countries that might be still doing it?

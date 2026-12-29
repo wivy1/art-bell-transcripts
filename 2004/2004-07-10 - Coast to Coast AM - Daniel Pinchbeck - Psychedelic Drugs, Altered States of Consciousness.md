@@ -602,7 +602,25 @@ Yeah, I mean, you know, one thing I'm trying to do in the new book is try to lik
 Was there anything, Daniel, in your? I mean, did your present reality when you took the DMT dissolve entirely to this newer or different reality, or was there vestige of what was around you physically still?
 
 [01:01:20] Daniel Pinchbeck:  
-Complete delusion into this other reality, which takes over entirely, the entire perceptual field. And at first, you actually are like having a hard time remembering, you know, that you are, you know, anything. Wow. Then you kind of figure out that you are you, and that you're just in this, you know, alternate reality. Alternate reality. And then by the time you figure that out, you begin to come back into the normal reality.
+Complete delusion into this other reality, which takes over entirely, the entire perceptual field.
+
+[01:01:22] Art Bell:  
+Really?
+
+[01:01:24] Daniel Pinchbeck:  
+And at first, you actually are like having a hard time remembering, you know, that you are, you know, anything.
+
+[01:01:31] Art Bell:  
+Wow.
+
+[01:01:32] Daniel Pinchbeck:  
+Then you kind of figure out that you are you, and that you're just in this, you know, incredible-
+
+[01:01:36] Art Bell:  
+Alternate reality.
+
+[01:01:37] Daniel Pinchbeck:  
+Alternate reality. And then by the time you figure that out, you begin to come back into the normal reality.
 
 [01:01:42] Art Bell:  
 That quickly?
@@ -1478,7 +1496,13 @@ You know, but if you look at Stonehenge and Chaco Canyon and the way that indige
 Okay. All right. Good enough. Now, one other subject, very quickly. Sorry to push you, but I do want to get to the phone lines. Those that we regard as, and what we call the greys. Everybody knows, I think, what the greys are or what they look like. What is your experience with these little things?
 
 [02:14:09] Daniel Pinchbeck:  
-Well, yeah. I mean, because that's going to lead me into a long discourse, but I mean, I started studying the crop circles, and then some of the crop circles particularly referenced the Greys, and then I had sort of.
+Well, yeah. I mean, because that's going to lead me into a long discourse, but I mean, I started studying the crop circles, and then some of the crop circles particularly referenced the Greys, and-
+
+[02:14:21] Art Bell:  
+How?
+
+[02:14:21] Daniel Pinchbeck:  
+Then I had to sort of think about it.
 
 [02:14:22] Art Bell:  
 I mean, nobody's ever made any sense out of the crop circles. So where did you get that that it referenced Greys?

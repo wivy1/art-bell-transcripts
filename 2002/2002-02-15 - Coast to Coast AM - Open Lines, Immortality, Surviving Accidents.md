@@ -1792,10 +1792,22 @@ Incredible. Thank you.
 Well, thank you.
 
 [01:43:21] Art Bell:  
-Take care. Able to stop speeding bullets with his leg. That one's weird. Whole thing was weird. There are people like that. First-time caller line, you're on the air. Good morning. Hello.
+Take care. Able to stop speeding bullets with his leg. That one's weird. Whole thing was weird. There are people like that. First-time caller line, you're on the air. Good morning.
+
+[01:43:35] Caller 22:  
+Hello?
+
+[01:43:35] Art Bell:  
+Hello.
 
 [01:43:36] Caller 22:  
-Hello. Let me shut off my radio. All right. Hello, Art.
+Hey, um, let me shut off my, um-
+
+[01:43:38] Art Bell:  
+Radio.
+
+[01:43:39] Caller 22:  
+All right. Hello, Art.
 
 [01:43:41] Art Bell:  
 Hello, sir. Where are you?

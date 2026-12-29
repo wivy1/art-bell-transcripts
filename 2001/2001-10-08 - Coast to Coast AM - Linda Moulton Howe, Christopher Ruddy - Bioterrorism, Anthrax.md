@@ -710,7 +710,13 @@ It's also a great tactic in military planning and surprise.
 Constantly threaten.
 
 [01:30:39] Christopher Ruddy:  
-Yeah, I mean governments have done that. You constantly pretend like you're about to invade because or do something because then people will lay down their, let down their guard, and that's what's happened in this country. We know that the basic problem was, and `Newsmax.com` broke the story about how the CIA was not able to recruit spies in these networks, which is an incredible story.
+Yeah, I mean governments have done that. You constantly pretend like you're about to invade because or do something because then people will lay down their, let down their guard, and that's what's happened in this country.
+
+[01:30:50] Art Bell:  
+Mm-hmm.
+
+[01:30:51] Christopher Ruddy:  
+Did the- We, we know that the basic problem was, and `Newsmax.com` broke the story about how the CIA was not able to recruit spies in these networks, which is an incredible story.
 
 [01:31:03] Art Bell:  
 Well, they're so different in every way. I can understand it would be difficult for us, very difficult for us, not impossible, but very, very difficult.

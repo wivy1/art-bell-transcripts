@@ -85,10 +85,10 @@ Well, one never knows.
 You never know. Well, I guess we'll find out.
 
 [00:26:44] Art Bell:  
-Well, if I begin to hallucinate, you'll be the first to know. Yeah.
+Well, if I begin to hallucinate, you'll be the first to know.
 
-[00:26:49] Caller 1:  
-Yeah. Hey, my wife and I have been longtime listeners for years, and I'm so glad I finally got through to you.
+[00:26:48] Caller 1:  
+Yeah. Yeah. Hey, my wife and I have been longtime listeners for years, and I'm so glad I finally got through to you.
 
 [00:26:54] Art Bell:  
 Well, I'm glad.
@@ -439,10 +439,10 @@ Then you should go to a public library where they have computers you can use.
 And that's the only way to get to it.
 
 [00:41:25] Art Bell:  
-Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and simply inquire about that book by reciting his last name, Pankau. That would be my best guess for you right now. Wildcard line, you're on the air.
+Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and simply inquire about that book by reciting his last name, Pankau. That would be my best guess for you right now. Wildcard line, you're on the air. Hi.
 
 [00:41:44] Caller 9:  
-Hi. Hi, Art. Say, in regard to this antenna of yours,
+Hi, Art. Say, in regard to this antenna of yours,
 
 [00:41:47] Art Bell:  
 Yes, sir.
@@ -910,10 +910,16 @@ I would put it around there. I mean, you can't give it an exact number. But I've
 So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have 6 billion people, and if we were in excess at 1 billion, then what do we do?
 
 [01:18:31] Jim Motavalli:  
-Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss of plant life around the globe.
+Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss
+
+[01:18:56] Art Bell:  
+Yes.
+
+[01:18:57] Jim Motavalli:  
+of plant life around the globe. And-
 
 [01:18:58] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:18:58] Jim Motavalli:  
 Are we really capable of sustaining 10 billion people? And what quality of life will they have?

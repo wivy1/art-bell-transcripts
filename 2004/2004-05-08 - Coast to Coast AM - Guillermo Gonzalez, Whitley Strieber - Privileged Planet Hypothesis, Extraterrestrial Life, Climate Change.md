@@ -2367,13 +2367,19 @@ Right.
 or who knows or whatever. But I mean, it's so astounding the possibility that we could get in touch with another one. I think that is very unlikely personally, but to rule it out, I think it's absolute that they exist out there. I mean, that's that
 
 [02:48:44] Guillermo Gonzalez:  
-So you're saying that it may be a small probability, but the gain that you would have from a positive detection would right and compensate the small probability, so it's worth searching.
+So you're saying that it may be a small probability, but the gain that you would have from a positive detection would
+
+[02:48:52] Art Bell:  
+Right.
+
+[02:48:52] Guillermo Gonzalez:  
+more than compensate the small probability, so it's worth searching.
 
 [02:48:54] Art Bell:  
-I guess that's what he's saying.
+I guess that's what he's saying, yeah.
 
 [02:48:56] Guillermo Gonzalez:  
-Yeah, yeah, that's a that's probably the strongest argument in favor of continuing to search and listen to that, even if the probability is very, very small.
+Yeah, that's a that's probably the strongest argument in favor of continuing to search and listen to that, even if the probability is very, very small.
 
 [02:49:03] Art Bell:  
 And you would simply argue, I guess, it's so small that it's economically folly.

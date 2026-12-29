@@ -806,7 +806,7 @@ That's right, and we can't really- we can't control the variables, but that make
 One could also imagine time travel. I mean, there are many things that you could imagine.
 
 [01:09:39] Colm Kelleher:  
-Many different explanations, and really, what we need is the physics of what is happening, what we just described was really defying the laws of conventional physics as defined by kind of college-level textbooks. There's a lot of very interesting high-level physics research, theoretical research that's going on right now that may have some way of explaining some of this stuff, but it certainly hasn't filtered into the textbooks yet.
+Many different explanations, and really, what we need is the physics of what is happening, because what, what we just described was, was really defying the laws of conventional physics as defined by kind of college-level textbooks. There's a lot of very interesting high-level physics research, theoretical research that's going on right now that may have some way of explaining some of this stuff, but it certainly hasn't filtered into the textbooks yet.
 
 [01:10:10] Art Bell:  
 Doctor, when Bob Bigelow came to see me and I signed the non-disclosure agreement, he told me a story about two cameras that were recording 24 hours a day, mounted high on observation poles, which were more or less looking at each other. In other words, you had two cameras at a distance, looking at each other, each with a video recorder running, looking for some event or another. Are you able to tell any of that story?

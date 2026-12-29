@@ -520,7 +520,13 @@ I may be visited every night, but the screaming and the chaos usually happens ev
 Yeah, and some of the other recordings, you could really hear the coyotes going berserk. I mean, really berserk. It was obvious, and the dogs, and something big was out there, and that's what they were reacting to, and they sounded scared.
 
 [00:40:30] Elaine:  
-Oh yeah, yeah. It's scary sometimes when you hear that big screaming, yelling, howling, whatever it is he does, and it's like he doesn't care if anybody hears him or not. It's so loud and so close. It's just oh, let's get out of here. You know, let's get in the car and leave.
+Oh yeah, yeah. It's scary sometimes when you hear that big screaming, yelling, howling, whatever it is he does, and it's like he doesn't care if anybody hears him or not. It's so loud and so close. It's just oh, let's get out of here.
+
+[00:40:51] Art Bell:  
+Mm-hmm.
+
+[00:40:51] Elaine:  
+You know, let's get in the car and leave.
 
 [00:40:54] Art Bell:  
 Yes. Have you ever done that?
@@ -547,13 +553,19 @@ Wonderful. Would you do me a favor? Is your son handy somewhere?
 Yeah, yeah.
 
 [00:41:55] Art Bell:  
-Possible? I could talk to him.
+Is it possible I could talk to him?
 
 [00:41:57] Elaine:  
 Sure. Hold on.
 
 [00:41:58] Art Bell:  
-Okay. Really? Okay. This is worth doing. Another witness.
+Okay.
+
+[00:41:59] Elaine:  
+Sierra!
+
+[00:42:01] Art Bell:  
+Really? Okay. This is worth doing. Another witness.
 
 [00:42:09] Sierra:  
 Hello, Art.
@@ -1683,7 +1695,13 @@ They do, and he had feeling. He don't have much anymore. He doesn't get close to
 And so, what do you think the change is in his behavior?
 
 [01:58:12] Elaine:  
-I think since he has this new child that's come on and is growing, that he's changed, and I've changed. You know, I've changed. I don't go out at night. I don't try to communicate with him. I go out, give him food, and that's that. If he does something that makes me mad, because he takes my cats, I've probably lost 20 cats or more. Yeah, and so every afternoon we have to round up our favorite cats, and the rest of them, well, they may be here when sun comes up, and they may not. But he does. They do take my cats.
+I think since he has this new child that's come on and is growing, that he's changed, and I've changed. You know, I've changed. I don't go out at night. I don't try to communicate with him. I go out, give him food, and that's that. If he does something that makes me mad, because he takes my cats, I've probably lost 20 cats or more.
+
+[01:58:34] Art Bell:  
+Oh, God.
+
+[01:58:35] Elaine:  
+Yeah, and so every afternoon we have to round up our favorite cats, and the rest of them, well, they may be here when sun comes up, and they may not. But he does. They do take my cats.
 
 [01:58:48] Art Bell:  
 Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID than that. And Sierra, her son. They're in East Texas.

@@ -244,7 +244,13 @@ It is possible. There have been a couple of cases in my own life, as well as fri
 You bet.
 
 [00:30:26] Gordon-Michael Scallion:  
-And finally, on the fourth or fifth day, I'm looking down the highway. Get up there, and I get this eerie feeling, and I literally get up to the yield sign that merges onto the interstate, and I literally stop, and I turn. I don't see anything. I'm about to accelerate, and I stop, and I look one more time, just as that car is passing. Oh my! Same color. So in this case, I think dreams and insights and intuition are always working on us. We may not pay attention to it. We just react, but we can change those kind of events. There are other events, such as the seasons of the year, that unless we mess with nature, technically and also with our thoughts, are going to happen. We're going to have summer. We're going to have winter. We're going to have spring. Well, the Earth itself has a destiny, just as our sun has a destiny. Our destinies are a lot more fluid, and we have a lot more control.
+And finally, on the fourth or fifth day, I'm looking down the highway. Get up there, and I get this eerie feeling, and I literally get up to the yield sign that merges onto the interstate, and I literally stop, and I turn. I don't see anything. I'm about to accelerate, and I stop, and I look one more time, just as that car is passing.
+
+[00:30:48] Art Bell:  
+Oh my!
+
+[00:30:48] Gordon-Michael Scallion:  
+Same make, same color. So in this case, I think dreams and insights and intuition are always working on us. We may not pay attention to it. We just react, but we can change those kind of events. There are other events, such as the seasons of the year, that unless we mess with nature, technically and also with our thoughts, are going to happen. We're going to have summer. We're going to have winter. We're going to have spring. Well, the Earth itself has a destiny, just as our sun has a destiny. Our destinies are a lot more fluid, and we have a lot more control.
 
 [00:31:26] Art Bell:  
 Is there a? But there is a collective destiny, isn't there?
@@ -1002,7 +1008,13 @@ I know it very well, and it is gorgeous.
 Yeah,
 
 [02:09:13] Gordon-Michael Scallion:  
-And so the gorgeous part is still there. But the fires, the floods, the mudslides is disrupting that beautiful memory you have, and so it's part of it wants to recapture that memory, and keep it with you. And yet, you know what you've said that it's time for you to rethink things. And I think what you have to do, what so many people have done, who've contacted us, is that they, you know, you mentioned Montana, and maybe that is a place, maybe that was just the first name that came to your state, came to your mind, but you just need to go to those places. You go up, and if you're like me, you go to the place, and you immediately will reject it. But if it's something that's part of your inner guidance, you'll have dreams and things. Things will kind of unfold when we take the first step towards following intuition. Then we get a lot of other confirmations and steps. If we fight it, deny it, or argue it because we say it's going to affect my job, it's going to affect my house, my you know all the things I all my materialistic, worldly things can affect. I can't really do that. Then you shut that part down. Wow, and you can't go with my counsel to is to continue to trust your intuition, and you may have to take a trip. But we are now in the danger time period.
+And so the gorgeous part is still there. But the fires, the floods, the mudslides is disrupting that beautiful memory you have, and so it's part of it wants to recapture that memory, and keep it with you. And yet, you know what you've said that it's time for you to rethink things. And I think what you have to do, what so many people have done, who've contacted us, is that they, you know, you mentioned Montana, and maybe that is a place, maybe that was just the first name that came to your state, came to your mind, but you just need to go to those places. You go up, and if you're like me, you go to the place, and you immediately will reject it. But if it's something that's part of your inner guidance, you'll have dreams and things. Things will kind of unfold when we take the first step towards following intuition. Then we get a lot of other confirmations and steps. If we fight it, deny it, or argue it because we say it's going to affect my job, it's going to affect my house, my you know all the things I all my materialistic, worldly things can affect. I can't really do that. Then you shut that part down.
+
+[02:10:22] Caller 4:  
+Right, and you can't go to the next-
+
+[02:10:23] Gordon-Michael Scallion:  
+My counsel is to continue to trust your intuition, and you may have to take a trip. But we are now in the danger time period.
 
 [02:10:31] Caller 4:  
 Yeah.

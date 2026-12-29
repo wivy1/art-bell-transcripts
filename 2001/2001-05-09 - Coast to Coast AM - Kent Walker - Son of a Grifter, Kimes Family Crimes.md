@@ -1997,7 +1997,13 @@ That's very kind of you to say. Thank you.
 There were a series of incidents that I had with a woman that I believe may have been your mother in the some apartments along the Ala Wai Canal, and it involves a bunch of women that my friends and I would see her with that she seemed to have control over. It was a situation where they were the maids. They were maids in a apartment complex, and I wondered if I've always wondered if it was your mother. I became aware of the story after the arson incident out here in Hawaii Kai,
 
 [02:22:03] Kent Walker:  
-Right? On the Fort Walk House, right? Yeah, I know that there was a situation, and it's been a long time since I lived in Hawaii. But Waialae Iki Ridge, we had my father inspect a couple houses up there, and Mom had camped a couple of maids up there, and I believe that was part of the slavery case in Las Vegas. I'm not sure.
+Right? On the Fort Walk House, right?
+
+[02:22:06] Caller 8 (Rick):  
+Yeah.
+
+[02:22:07] Kent Walker:  
+I know that there was a situation, and it's been a long time since I lived in Hawaii. But Waialae Iki Ridge, we had my father inspect a couple houses up there, and Mom had camped a couple of maids up there, and I believe that was part of the slavery case in Las Vegas. I'm not sure.
 
 [02:22:26] Art Bell:  
 Wow,
@@ -2537,7 +2543,13 @@ I’m calling from WGST 640 AM in Atlanta.
 Atlanta, Georgia.
 
 [02:54:20] Caller 16:  
-Oh, yes. Yes, sir. And earlier it was 105.7. Your affiliate that turned you on the FM.
+Yes.
+
+[02:54:21] Art Bell:  
+Oh, yes.
+
+[02:54:22] Caller 16:  
+Yes, sir. And earlier it was 105.7. Your affiliate that turned you on the FM.
 
 [02:54:30] Art Bell:  
 That's right. We're now actually in several spots on the FM dial in Atlanta, and the whole idea was to get covered all over Atlanta, and apparently we have succeeded.

@@ -62,8 +62,14 @@ They did.
 [00:11:42] Caller 1 (Richard):  
 Okay, so you know about that. Anyway, what I wanted to ask you is, last night I was listening to your open lines show, and I had to go to sleep because I had to get up early this morning. But you made a comment, and I said, surely I couldn't have understood this right. Something about to the effect that us pulling out of Vietnam traumatized most of Americans, or something like that. Do you remember?
 
-[00:12:06] Art Bell:  
-Yes, I said that. Yes, our losing the war. What I really said was our losing the war in Vietnam, and it's widely, I think, accepted that we lost the war in Vietnam was a trauma for Americans. Yes, America had never lost a war, sir.
+[00:12:02] Art Bell:  
+Yes, I said that. Yes. Uh-huh. Our losing the war.
+
+[00:12:04] Caller 1 (Richard):  
+How did you mean-
+
+[00:12:05] Art Bell:  
+What I really said was our losing the war in Vietnam, and it's widely, I think, accepted that we lost the war in Vietnam was a trauma for Americans. Yes, America had never lost a war, sir.
 
 [00:12:23] Caller 1 (Richard):  
 Yeah, but you know, the trauma for Americans was being there in the first place. I mean, it put father against son.

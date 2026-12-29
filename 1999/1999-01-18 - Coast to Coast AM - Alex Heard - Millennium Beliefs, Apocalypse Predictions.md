@@ -137,10 +137,16 @@ Well, let me preface the answer by mentioning I haven't been at Wired very long.
 I know.
 
 [00:07:08] Alex Heard:  
-My gut feeling- I tend to believe that there could be some problems, but I definitely not believe there's going to be some kind of riots in the streets and doomsday scenarios. I think what the worst thing you might see. Again, this is just my feeling at this point. If you look at an area that has a big ice storm and the power goes out for a few days or a few weeks.
+My gut feeling- I tend to believe that there could be some problems, but I definitely not believe there's going to be some kind of riots in the streets and doomsday scenarios. I think what the worst thing you might see. Again, this is just my feeling at this point. If you look at an area that has a big ice storm and the power goes out for a few days
+
+[00:07:34] Art Bell:  
+Right.
+
+[00:07:35] Alex Heard:  
+or a few weeks.
 
 [00:07:35] Art Bell:  
-Right. Right.
+Right.
 
 [00:07:36] Alex Heard:  
 I don't see how it could be much of anything. Could be worse than that. People that go through that really suffer. You remember the Quebec and
@@ -754,7 +760,7 @@ I do,
 And it emerges in the novel that researchers at you know University of Texas Medical School or somewhere are working on this, and they decide if anyone deserves to be kept alive this way to continue what he's doing, it's this guy.
 
 [00:36:16] Art Bell:  
-He's the guy. Yeah.
+He's the one. Yeah.
 
 [00:36:18] Alex Heard:  
 So Fleming talks about that a lot in his book because you hear about this and you think it's insane. Why would anybody want it? And he talks about the kinds of people who would want it. Some of whom obviously would be evil people who want to keep going.
@@ -3128,13 +3134,19 @@ Well, no, wait a minute now. Hold it, hold it. Hold it, hold it. Hold it. 60 Min
 Right. Yeah.
 
 [02:21:18] Art Bell:  
-No, no, not you, Alex. I know you know it is. I am talking to the caller.
+No, no, not you, Alex. I know you know it is.
+
+[02:21:20] Alex Heard:  
+Oh, okay.
+
+[02:21:20] Art Bell:  
+I'm talking to the caller.
 
 [02:21:21] Caller 11 (Gina):  
-Yeah.
+Yeah. Uh huh.
 
 [02:21:22] Art Bell:  
-Uh huh. 60 Minutes is pretty big, right?
+60 Minutes is pretty big, right?
 
 [02:21:24] Caller 11 (Gina):  
 I have one more comment too from a news story out here.

@@ -800,7 +800,13 @@ It would make one hell of a reality TV show.
 Yeah, I think.
 
 [00:48:19] Art Bell:  
-I'll tell you that right now. And here goes, and another one bites the dust. Is this now? Now is how do you think the prisoners that you guard, who are listening to this program right now and will recognize your voice, are going to? Oh, sure, they will. I mean, how do you think they're going to feel about what you've suggested nationally here?
+I'll tell you that right now. And here goes, and another one bites the dust. Is this now? Now is how do you think the prisoners that you guard, who are listening to this program right now and will recognize your voice, are going to-
+
+[00:48:37] Caller 7:  
+Oh, I'm sure they will.
+
+[00:48:38] Art Bell:  
+Well, I mean, how do you think they're going to feel about what you've suggested nationally here?
 
 [00:48:42] Caller 7:  
 I actually imagine quite a few of them would go for the idea because they'd do anything just to get outside for a while.
@@ -1232,7 +1238,13 @@ Yep.
 And they may have already done it to Mars, and they could be doing it to us.
 
 [01:06:03] Art Bell:  
-So, in other words, Mars could actually now be a habitable planet for whoever's up there, and they could be converting our atmosphere to that that would suit them, which would be more like Mars. I get it. I see. Well, that would be entirely unsatisfactory, you know, for all the humans and even maybe the microbes. Now, I don't exactly know what the you know the atmosphere on Mars is like, but it wouldn't be good. Now, if that's the beginning of the change that we're getting right now, huh? That would just not be satisfactory. West of the Rockies, you're on the air.
+So, in other words, Mars could actually now be a habitable planet for whoever's up there, and they could be converting our atmosphere to that that would suit them, which would be more like Mars. I get it. I see.
+
+[01:06:16] Caller 11 (Willie):  
+Yeah.
+
+[01:06:16] Art Bell:  
+Well, that would be entirely unsatisfactory, you know, for all the humans and even maybe the microbes. Now, I don't exactly know what the you know the atmosphere on Mars is like, but it wouldn't be good. Now, if that's the beginning of the change that we're getting right now, huh? That would just not be satisfactory. West of the Rockies, you're on the air.
 
 [01:06:40] Caller 12:  
 Hello.
@@ -1565,7 +1577,13 @@ Oh yes, yes, it does. The way they put it to me was, they said, "No one will bel
 Well, you know, they could be right about that. All right. Anything else we should know about Area 51? Any high points that are very important?
 
 [01:14:42] Caller 12:  
-High points. Sure. We have a fleet of arrow ships there called XX-118s. They are sports craft models. They, I have flown one personally. Personally, they work on the touch control, so when you put your hands on the panels,
+High points?
+
+[01:14:43] Art Bell:  
+Sure.
+
+[01:14:43] Caller 12:  
+We have a fleet of arrow ships there called XX-118s. They are sports craft models. They, I have flown one personally. Personally, they work on the touch control, so when you put your hands on the panels,
 
 [01:15:05] Art Bell:  
 Yes.

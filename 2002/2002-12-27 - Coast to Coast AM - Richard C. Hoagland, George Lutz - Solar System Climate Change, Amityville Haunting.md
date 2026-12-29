@@ -845,7 +845,13 @@ No, all of us.
 Even the children, huh?
 
 [00:51:17] George Lutz:  
-Yes. And we had a criteria that was we were trying to find a home on the water because I had a boat then that wasn't trailerable really, and it was important to have the boat close by rather than travel back and forth to it since we tried to use it as much as we could.
+Yes. And we had a criteria that was we were trying to find a home on the water because I had a boat then that-
+
+[00:51:24] Art Bell:  
+That's right.
+
+[00:51:24] George Lutz:  
+Wasn't trailerable really, and it was important to have the boat close by rather than travel back and forth to it since we tried to use it as much as we could.
 
 [00:51:34] Art Bell:  
 Okay. Well, you knew, I presume you knew about the DeFeo massacre that six people had been murdered in that house. I mean, that's a very serious thing to have occurred.
@@ -1799,10 +1805,16 @@ Now we're moving into a 4,000-square-foot house, and we've got to fill it up if 
 Yep. Gotcha.
 
 [01:53:42] George Lutz:  
-And they had nice stuff. It wasn't like this was blood spattered or anything. It was, you know, good stuff.
+And they had nice stuff. It wasn't like this was blood spattered or anything. It was, you know-
 
 [01:53:48] Art Bell:  
-Yeah. Yeah.
+Good stuff, yeah.
+
+[01:53:49] George Lutz:  
+Yeah.
+
+[01:53:49] Art Bell:  
+Yeah.
 
 [01:53:49] George Lutz:  
 The dining room set was extraordinary. The kitchen set was lovely. The some of the dressers that were up in Missy's room were fine. There was no reason not to buy all of that. It was there.

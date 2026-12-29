@@ -286,13 +286,13 @@ Well, okay. Now I've got another thing here too. Has anybody at all been able to
 Not, not that I know of. But you would think that too would be possible,
 
 [00:32:31] Caller 6:  
-Right?
+Right.
 
 [00:32:32] Art Bell:  
-Maybe. Right.
+Maybe.
 
-[00:32:34] Caller 6:  
-And one more thing: the Freeman, the Justice Department can't make any findings on their legal issues. Only a court can.
+[00:32:32] Caller 6:  
+Right. And one more thing: the Freeman, the Justice Department can't make any findings on their legal issues. Only a court can.
 
 [00:32:44] Art Bell:  
 That ultimately is correct.
@@ -1955,13 +1955,19 @@ I'm calling with a comment regarding the death of the Chief of Naval Operations.
 Yes.
 
 [02:17:58] Caller 34 (Patrick):  
-Yeah, I saw a news broadcast on one of the networks regarding that earlier today, and one of the things they mentioned was that that when he was being questioned by somebody from Newsweek regarding, know what certain of the medals that he was wearing had been for.
+Yeah, I saw a news broadcast on one of the networks regarding that earlier today, and one of the things they mentioned was that that when he was being questioned by somebody from Newsweek regarding, um, you know, what the- certain of the medals that he was wearing
+
+[02:18:21] Art Bell:  
+Yes.
+
+[02:18:21] Caller 34 (Patrick):  
+Had been for,
 
 [02:18:22] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:18:23] Caller 34 (Patrick):  
-Was that he? He turned. Supposedly, he turned to one of his aides at that point, and said, "How should I handle this?" And don't know what the aide said then. But then he said, "In reply, well, maybe I'll tell the truth." Now I don't know. I mean, obviously that doesn't necessarily prove
+Um, was that he, um, he turned- supposedly, he turned to one of his aides at that point, and said, "How should I handle this?" And don't know what the aide said then. But then he said, "In reply, well, maybe I'll tell the truth." Now I don't know. I mean, obviously that doesn't necessarily prove
 
 [02:18:45] Art Bell:  
 Where...

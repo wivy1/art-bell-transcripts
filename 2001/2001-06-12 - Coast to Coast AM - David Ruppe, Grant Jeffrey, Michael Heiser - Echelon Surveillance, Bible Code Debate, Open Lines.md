@@ -80,7 +80,13 @@ They get permission, or and even then they have to have probable cause that you'
 Wouldn't all of this have to be determined after the fact? In other words,
 
 [00:16:22] David Ruppe:  
-Right, right, yeah. Now, now here's the trick: is they have very specific rules about when they can target U.S. citizens. However, the way the system works is it gathers in huge quantities of information, and then sort of pulls out the communications that it wants, and then they go and look at it and they see if it's a U.S. citizen. So, if you ask me, does the system collect U.S. telephone calls, faxes, email overseas? Sure, it does, absolutely. And you know, if you would speak to U.S. government officials candidly about the capabilities of their collection, as I have, they would tell you, sure, you know, we're bringing in all sorts of things, but we have specific rules designed to prevent illegal or you know improper use of U.S. person information.
+Right, right, yeah. Now, now here's the trick: is they have very specific rules about when they can target U.S. citizens. However, the way the system works is it gathers in huge quantities of information, and then sort of pulls out the communications that it wants, and then they go and look at it and they see if it's a U.S. citizen. So, if you ask me, does the system collect U.S. telephone calls, faxes,
+
+[00:16:50] Art Bell:  
+Email.
+
+[00:16:51] David Ruppe:  
+Overseas? Sure, it does, absolutely. And you know, if you would speak to U.S. government officials candidly about the capabilities of their collection, as I have, they would tell you, sure, you know, we're bringing in all sorts of things, but we have specific rules designed to prevent illegal or you know improper use of U.S. person information.
 
 [00:17:21] Art Bell:  
 How personally comforted are you by that?
@@ -89,7 +95,37 @@ How personally comforted are you by that?
 Well, that's a very good question because ultimately it comes down to trust, and you know that's what they say. They say, look, you know, we train our people so that they don't, you know, deviate from the regulations, and we have oversight within the federal government, within the Congress. But you know, ultimately, it's you know, day to day they're making decisions about you know which information to keep and which information not to keep.
 
 [00:17:50] Art Bell:  
-Well, here's an example, and I'll bring it right to your level, and that is, let's assume that a reporter from ABC dot com or ABC is overseas somewhere, right? And gets a really big story. They're not ready to go to print yet, but they're going to have a communication back to their editor. Right. What you would normally do. Sure. And so you send an email or whatever it is you send, and the story has obvious serious national security sure. Sure. It's about Bin Laden. Yeah, Bin Laden. Okay, there you are. Bin Laden. Fine. Is it really reasonable to assume that because you're an American and because you're a reporter, that information would not be processed and, if necessary used?
+Well, here's an example, and I'll bring it right to your level, and that is, let's assume that a reporter from ABC dot com or ABC is overseas somewhere.
+
+[00:18:00] David Ruppe:  
+Right.
+
+[00:18:00] Art Bell:  
+And gets a really big story. They're not ready to go to print yet, but they're going to have a communication back to their editor.
+
+[00:18:07] David Ruppe:  
+Right.
+
+[00:18:07] Art Bell:  
+It's what you would normally do.
+
+[00:18:09] David Ruppe:  
+Sure.
+
+[00:18:10] Art Bell:  
+And so you send an email or whatever it is you send,
+
+[00:18:14] David Ruppe:  
+Mm-hmm.
+
+[00:18:15] Art Bell:  
+And the story has obvious serious national security implications.
+
+[00:18:20] David Ruppe:  
+Sure, it's about Bin Laden.
+
+[00:18:21] Art Bell:  
+Yeah, Bin La- Okay, there you are. Bin Laden. Fine. Is it really reasonable to assume that because you're an American and because you're a reporter, that information would not be processed and, if necessary used?
 
 [00:18:39] David Ruppe:  
 Well, it depends. I mean, see, here's the thing. One of the exceptions that they have to that allows them to use communications by U.S. citizen overseas is if it's necessary for understanding or assessing the foreign intelligence, basically.
@@ -728,7 +764,19 @@ There's something we're missing here.
 What's that?
 
 [01:22:10] Michael Heiser:  
-They're counting during the Middle Ages. Yes. Hey, this is the era of the Masoretes. This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said 17 would make a great difference.
+They're counting during the Middle Ages.
+
+[01:22:12] Grant Jeffrey:  
+Yes.
+
+[01:22:13] Michael Heiser:  
+Okay, this is the era of the Masoretes.
+
+[01:22:15] Grant Jeffrey:  
+Yes.
+
+[01:22:15] Michael Heiser:  
+This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said 17 would make a great difference.
 
 [01:22:38] Grant Jeffrey:  
 No, I said that on the Internet, somebody had written that there were 17, and three of them were actually in a word light. Right. Right.
@@ -1045,7 +1093,13 @@ Well, how can you explain, Michael, something like the Bible code found in Isaia
 That's the one that begins at Isaiah 53:5.
 
 [01:50:14] Grant Jeffrey:  
-Yeah, gushing from above, Yeshua was my mighty name, and the clouds rejoiced. Wow. Now, Ed Sherman, who is a mathematician, has a
+Yeah, gushing from above, Yeshua was my mighty name, and the clouds rejoiced.
+
+[01:50:19] Art Bell:  
+Wow.
+
+[01:50:20] Grant Jeffrey:  
+Now, Ed Sherman, who is a mathematician, has a
 
 [01:50:23] Michael Heiser:  
 But not a text scholar.
@@ -1386,7 +1440,13 @@ But would we find a phrase like Mike Heiser's eternal soul is in big trouble?
 No, especially if you dump, especially in the space of a third of a page or about seven verses long. If you dump 63 more letters into it, then you wouldn't get it.
 
 [02:20:03] Art Bell:  
-But would we find meaningful phrases? Oh sure. Yes. Oh yes.
+But would we find meaningful phrases of-
+
+[02:20:06] Michael Heiser:  
+Oh sure.
+
+[02:20:07] Art Bell:  
+Yes? Oh yes?
 
 [02:20:08] Michael Heiser:  
 Yeah, and in the back of my book, I have an appendix where mathematicians have done this. You know. Again, the and it does include phrases, and it does include letters. You know, this from a statistical point of view, again. And Randall Ingermanson's book is the book for this. If you're a techie, okay, if you're a number cruncher kind of person, he says, and he should know. He's the computational physicist that the hits that people are getting, okay, including this, because the letters in here are so small, and you get to divide them up. You know how you won all that stuff, but most of them are so small that that the hits are not beyond chance.
@@ -1401,7 +1461,13 @@ Well, I would think so. I mean, somebody's going to have to
 Grant in support. All right, all right. Grant, in support of the Bible code, has that been tried?
 
 [02:21:05] Grant Jeffrey:  
-They have tried. They've tried it. Interesting. Who are they? Art. Well, people like Brendan McKay and that have tried it, and they have found that the best they found anywhere was seven words dealing with Hanukkah, and that was at least on what has been published that I have seen. No one has ever found any more than that, and that just doesn't compare. That compares like an apple to an orchard compared to what has been discovered.
+They have tried. They've tried it. Interestingly enough,
+
+[02:21:07] Michael Heiser:  
+Who are they?
+
+[02:21:08] Grant Jeffrey:  
+Art. Well, people like Brendan McKay and that have tried it, and they have found that the best they found anywhere was seven words dealing with Hanukkah, and that was at least on what has been published that I have seen. No one has ever found any more than that, and that just doesn't compare. That compares like an apple to an orchard compared to what has been discovered.
 
 [02:21:34] Art Bell:  
 Mathematically, it would be an apple to an orchard, I guess.
@@ -1786,7 +1852,13 @@ Hi, this is Albert in San Diego.
 Yes, Albert.
 
 [03:16:57] Caller 1 (Albert):  
-Yeah. I just wanted to say in regards to Grant and Mike. Yes. The thing is about Grant is that he didn't state that the Bible code theory is not a universally accepted doctrine in Christianity. You know, the Catholics don't accept it. The Eastern Orthodox and mainline Protestants.
+Yeah. I just wanted to say in regards to Grant and Mike.
+
+[03:17:01] Art Bell:  
+Yes.
+
+[03:17:02] Caller 1 (Albert):  
+The thing is about Grant is that he didn't state that the Bible code theory is not a universally accepted doctrine in Christianity. You know, the Catholics don't accept it. The Eastern Orthodox and mainline Protestants.
 
 [03:17:17] Art Bell:  
 Well, I think that went without saying.
@@ -3103,7 +3175,13 @@ Here's the way I let me tell you how I look at it. All right, believe it or not,
 Sure, sure, because I spent 35 minutes at least trying to call you.
 
 [04:41:07] Art Bell:  
-Yeah, there you go. You bet. Hey, listen. This way. You see, the bottom line is, if you're on one of the non-toll lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing.
+Yeah, there you go.
+
+[04:41:08] Caller 23 (Dave):  
+You bet. Hey, listen.
+
+[04:41:09] Art Bell:  
+This way, this way, you see, the bottom line is, if you're on one of the non-toll-free lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing.
 
 [04:41:21] Caller 23 (Dave):  
 I'll have to get a better job, I guess. For sure.

@@ -1127,10 +1127,16 @@ You feel something like that is on the way?
 I think it's possible.
 
 [01:26:17] Art Bell:  
-Yeah. All right.
+Mm-hmm.
+
+[01:26:17] Katharina Wilson:  
+Yeah.
+
+[01:26:18] Art Bell:  
+All right. Why-
 
 [01:26:18] Katharina Wilson:  
-Why? I would definitely- I mean, look what we're doing. We're manipulating the genetic code of other plants and animals, and this is nothing new for us.
+And I would definitely- I mean, look what we're doing. We're manipulating the genetic code of other plants and animals, and this is nothing new for us.
 
 [01:26:29] Art Bell:  
 Soon, humans. Why are so many aliens here at this time in history, do you think? I guess that goes to the answer you just gave. You think something is about to happen?

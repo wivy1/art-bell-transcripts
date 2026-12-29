@@ -257,13 +257,25 @@ No, but I was in there, and that really inspired me. It really inspired me to li
 Well, I don't know how it would be so because while he might be in Canada, he's not in Costa Rica. East of the Rockies. You're on the air with Michael Holm. Hello.
 
 [00:31:18] Caller 6 (Ann):  
-Hello. Hello. My name is Ann. I'm in Muskoka, Ontario, Canada.
+Hello.
+
+[00:31:19] Art Bell:  
+Hello.
+
+[00:31:20] Caller 6 (Ann):  
+My name is Ann. I'm in Muskoka, Ontario, Canada.
 
 [00:31:23] Art Bell:  
 In Canada.
 
 [00:31:24] Caller 6 (Ann):  
-Okay. Michael, one of the things that every time I hear your music, it's almost like you get a feeling of happiness and joy through the music that is really very, very rare. And I was wondering if you're the kind of person that gets up early in the morning and watches the sun come up. I have studied a lot of classical music, and you almost seem to have a minuet going on in the background with the melody. But the images that the music produces are so adaptable that I'm hoping maybe in the future you'll see maybe children's cartoons with your music in the background telling stories and things like that. Do you have any plans for the future?
+Yes.
+
+[00:31:24] Art Bell:  
+Okay.
+
+[00:31:25] Caller 6 (Ann):  
+Michael, one of the things that every time I hear your music, it's almost like you get a feeling of happiness and joy through the music that is really very, very rare. And I was wondering if you're the kind of person that gets up early in the morning and watches the sun come up. I have studied a lot of classical music, and you almost seem to have a minuet going on in the background with the melody. But the images that the music produces are so adaptable that I'm hoping maybe in the future you'll see maybe children's cartoons with your music in the background telling stories and things like that. Do you have any plans for the future?
 
 [00:32:13] Art Bell:  
 Oh, that's interesting. Have you done any work with television, Michael, providing backgrounds for things like children shows and that sort of thing?
@@ -449,7 +461,13 @@ Yeah, that'll be terrific.
 But I'd like to go down and see that myself.
 
 [00:46:03] Tim Cannon:  
-You'd like to see that yourself? Well, we do have a chat club in Las Vegas, and of course, Los Angeles, Portland, Denver, all over the country now. And we're real proud of the first one that's springing up here in Denver. It's the Rising Phoenix, and tonight we've all gathered listening to the show. The first hour was great with Michael Holm and celebrating the 24th birthday of Curtis Miller, one of our chat club members and a great fan of yours. And so they kept the bookstore open a little late so we can all gather and have a great time.
+You'd like to see that yourself, huh?
+
+[00:46:05] Art Bell:  
+Yeah.
+
+[00:46:05] Tim Cannon:  
+Well, we do have a chat club in Las Vegas, and of course, Los Angeles, Portland, Denver, all over, all over the country now. And we're real proud of the first one that's springing up here in Denver. It's the Rising Phoenix, and tonight we've all gathered listening to the show. The first hour was great with Michael Holm and celebrating the 24th birthday of Curtis Miller, one of our chat club members and a great fan of yours. And so they kept the bookstore open a little late so we can all gather and have a great time.
 
 [00:46:33] Art Bell:  
 Well, Saturday is going to be my day at a bookstore.
@@ -617,10 +635,28 @@ Yes, sir.
 Who is Satan, Harlot?
 
 [00:56:10] Harlot the Witch:  
-Satan is was one of the greatest of all angels in the kingdom of heaven at that time. All son of the morning, if you will, beauty, vast intelligence, Satan in our minds, and we're not afraid to say this, and we're not afraid of what God's going to do. What God does is what God does. We believe that the reason Satan was punished was because of the simple fact he had awakened up, awakened himself to God's plan. If you go through your scriptures and you find out in the beginning with Adam and Eve and so forth and so on, their eyes were pretty much closed, only opened to what God wanted them to see at that point and at that time. Satan decided that that was not right. Why close the eyes of human beings? Why not let the human race know good and evil? Let the human race begin to gain knowledge of all things.
+Satan is was one of the greatest of all angels in the kingdom of heaven at that time. All son of the morning, if you will, beauty, vast intelligence, Satan in our minds, and we're not afraid to say this, and we're not afraid of what God's going to do. What God does is what God does. We believe that the reason Satan was punished was because of the simple fact he had awakened up, awakened himself to God's plan. If you go through your scriptures and you find out in the beginning with Adam and Eve and so forth and so on, their eyes were pretty much closed, only opened to what God wanted them to see at that point and at that time. Satan decided that that was not right. Why close the eyes of human beings? Why not let the human race know good and evil? Let the human race begin to gain knowledge
+
+[00:57:20] Art Bell:  
+Okay.
+
+[00:57:21] Harlot the Witch:  
+of all things.
 
 [00:57:22] Art Bell:  
-Sure. All right. Sure. There's good and there's evil. But why would anybody? And I can only ask you because you're the only one here. Why would anybody, knowing the difference and understanding the difference between good and evil, choose evil?
+Sure.
+
+[00:57:22] Harlot the Witch:  
+Mm-hmm.
+
+[00:57:23] Art Bell:  
+All right. Sure. There's good and there's evil.
+
+[00:57:25] Harlot the Witch:  
+Mm-hmm.
+
+[00:57:25] Art Bell:  
+But why would anybody? And I can only ask you because you're the only one here. Why would anybody, knowing the difference and understanding the difference between good and evil, choose evil?
 
 [00:57:40] Harlot the Witch:  
 Well, Art, it was basically something that was chosen for me from birth. I had a very odd mark on my body when I was born. My mother, at that time, was very suspicious of the mark that was in a place that, well, we're not going to go there.
@@ -1844,7 +1880,13 @@ Thank you.
 Fax two follows it up. "Dear Art, okay, I believe she knows and accepts that she is on the path to hell and eternal damnation. Who in their right mind would choose pain? Pain hurts. Pain is not comfortable, especially for eternity. That is the only part I just don't understand." From Steve in Stateline, Nevada.
 
 [02:44:11] Harlot the Witch:  
-Steve, you're close to me. I love pain. I inflict pain on my own body, and it motivates me well. I have many scars on my arm. Each scar represents an act carried out against my victim, Mr. Bell. I would rather be tormented. I would rather burn and feel that the favorite that that heat, to have my body have done horrible things done to it in the kingdom of hell, than to step one foot, or even give God a blink to enter His kingdom. I hope that when I go before Him, that when those books are opened, my greatest dream come true is when they open that lamb's book of life that they call it. I am not found there. I wish not to be, and I will not be. And you brought up a question yourself, Art, that I am very glad you were going to ask me why. Correct? Why I would choose to live this way?
+Steve, you're close to me. I love pain. I inflict pain on my own body, and it motivates me well. I have many scars on my arm. Each scar represents an act carried out against my victim, Mr. Bell. I would rather be tormented. I would rather burn and feel that the favorite that that heat, to have my body have done horrible things done to it in the kingdom of hell, than to step one foot, or even give God a blink to enter His kingdom. I hope that when I go before Him, that when those books are opened, my greatest dream come true is when they open that lamb's book of life that they call it. I am not found there. I wish not to be, and I will not be. And you brought up a question yourself, Art, that I am very glad you were going to ask me why. Correct?
+
+[02:45:17] Art Bell:  
+Right.
+
+[02:45:17] Harlot the Witch:  
+Why I would choose to live this way?
 
 [02:45:19] Art Bell:  
 That's right. Sure.
@@ -2173,11 +2215,14 @@ You're going to contact me?
 [02:57:42] Harlot the Witch:  
 No, sir. I'm going to send you what you need.
 
-[02:57:46] Caller 16:  
-There you go. Okay.
+[02:57:46] Art Bell:  
+There you go.
+
+[02:57:47] Caller 16:  
+Okay.
 
 [02:57:47] Harlot the Witch:  
-When you feel the presence, you feel that.
+And when you feel the presence, you feel that strange-
 
 [02:57:51] Caller 16:  
 When should I expect this presence?

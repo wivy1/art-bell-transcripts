@@ -407,10 +407,10 @@ We shall see. I'll let you know after I watch, but I'm about to watch it because
 You'll like it.
 
 [00:37:17] Art Bell:  
-Thanks. All right. Thank you very much. Yes, I've been told that by about a million people. That character was supposed to be me. It seems like taking the host of a paranormal kind of program of this sort, and including them in a paranormal television show appears to have some weight in the minds of the producers and the writers and the directors of those shows. They use somebody like this a lot. West of the Rockies, you're on the air.
+Thanks. All right. Thank you very much. Yes, I've been told that by about a million people. That character was supposed to be me. It seems like taking the host of a paranormal kind of program of this sort, and including them in a paranormal television show appears to have some weight in the minds of the producers and the writers and the directors of those shows. They use somebody like this a lot. West of the Rockies, you're on the air. Hi.
 
 [00:37:53] Caller 9 (Olin):  
-Hi. Yes. This is Olin in Culver City.
+Yes. This is Olin in Culver City.
 
 [00:37:56] Art Bell:  
 Yes, Olin.

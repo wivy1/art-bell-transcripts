@@ -677,13 +677,13 @@ Now, if you were to photograph a mile of a city on Earth, a square mile, right? 
 All right, give us a little perspective. The original pictures, the ones that we are working with now, that are so old-what, 30 years old?
 
 [01:11:41] Richard C. Hoagland:  
-No, they're 22 years old.
+No, they're 22 years old. 1976.
 
 [01:11:42] Art Bell:  
 22 years old. Thank you. All right,
 
 [01:11:43] Richard C. Hoagland:  
-'76.
+1976.
 
 [01:11:44] Art Bell:  
 All right, what would? How small an object would have been resolved in those photographs?
@@ -746,13 +746,13 @@ Do you remember why the apes had hid the forbidden zone and wouldn't allow anybo
 I remember that incredible scene at the end with Heston and the Statue of Liberty.
 
 [01:16:27] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. That's right.
 
 [01:16:28] Richard C. Hoagland:  
-You fools!
+You fools! You idi- you know.
 
-[01:16:28] Art Bell:  
-You know. Yeah, that's right. Purposely scientifically suppressed any evidence of any prior civilization because they had knowledge that that prior civilization had destroyed itself, and they didn't want to resurrect that knowledge and start going down the same road again. That was Planet of the Apes, first part. And I can't remember the doctor's name. It'll come to me. But he was the one
+[01:16:29] Art Bell:  
+Yeah, that's right. They, they purposely scientifically suppressed any evidence of any prior civilization because they had knowledge that that prior civilization had destroyed itself, and they didn't want to resurrect that knowledge and start going down the same road again. That was Planet of the Apes, first part. And I can't remember the doctor's name. It'll come to me. But he was the one
 
 [01:16:56] Richard C. Hoagland:  
 In charge.

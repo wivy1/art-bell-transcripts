@@ -407,7 +407,13 @@ No, but the date of the endorsement. No, the way that you use a word processor. 
 Jim, the actual date that he wrote this is in there, and it was January 6, 1982, and it was in response directly to allegations you and Wendell Stevens made when you claim that my methods were unscientific. I checked with Bruce on it. He supplied a quote for it. It is. It begins the book.
 
 [00:39:38] Jim Dilettoso:  
-I know. I find that very interesting. But your credential that you used a few moments ago, Bob Kiviat, told me, which I then checked with Bruce, that Bruce had never really tested the pictures.
+I know.
+
+[00:39:39] Kal Korff:  
+And that's it.
+
+[00:39:39] Jim Dilettoso:  
+I find that very interesting. But your credential that you used a few moments ago, Bob Kiviat, told me, which I then checked with Bruce, that Bruce had never really tested the pictures.
 
 [00:39:54] Kal Korff:  
 The issue wasn't testing the pictures, Jim.
@@ -527,7 +533,13 @@ Have you talked to him?
 Yes, a long time ago. It says here, and this is also in Light Years, by the way, so you might want to quote Light Years more accurately. Okay. It says here, the quote: "The important thing would have been to have the original film. Without the very detailed information about the originals, there's almost nothing you can say." Then I, then according to Malin, he had requested from you, Jim, quote, "the stuff that actually went through the camera."
 
 [00:47:12] Jim Dilettoso:  
-I don't own that, but Kal, you found hoax. You found it to be a hoax on the same thing that Dr. Malin could find no evidence of a hoax.
+I don't own that, but Kal, you found it to be a hoax.
+
+[00:47:14] Kal Korff:  
+Well, I'm quoting Malin, okay?
+
+[00:47:16] Jim Dilettoso:  
+You found it to be a hoax on the same thing that Dr. Malin could find no evidence of a hoax.
 
 [00:47:22] Art Bell:  
 Yes, that does seem rather telling. In other words, Kal, you have declared these photographs to be a hoax minus the negatives, and Dr. Malin said it was not possible to make that judgment minus the negatives.
@@ -581,16 +593,16 @@ The photographs that Malin looked at are not the ones that we're not talking abo
 I've heard.
 
 [00:49:47] Kal Korff:  
-And I admit, and I'm very honest about this that I have not analyzed every single photo Meier ever took because
+And I admit, and I'm very honest about this that I have not analyzed every single photo Meier ever took because that's not possible.
 
-[00:49:56] Jim Dilettoso:  
+[00:49:55] Jim Dilettoso:  
 You ever analyzed any photo?
 
 [00:49:57] Kal Korff:  
 I'm sorry. What was the question?
 
 [00:49:59] Jim Dilettoso:  
-Have you ever analyzed any photo?
+Have you, have you ever analyzed any photo?
 
 [00:50:02] Kal Korff:  
 Yes, and the book is 439 pages, Jim, of that analysis and then some, including the photos of the dinosaurs. Yes.
@@ -2464,11 +2476,11 @@ I have it on the paper here.
 [02:39:25] Art Bell:  
 Okay, good.
 
-[02:39:25] Kal Korff:  
-Yes.
+[02:39:26] Kal Korff:  
+Yes, I do.
 
 [02:39:27] Art Bell:  
-So see, you did get it. All right. So I would suggest that you fax those directly to my webmaster. You can do that. I would also suggest or email, and I would suggest that you fax them to me as well as a backup, and we will get them up. Now, in the case of Jim, yes, Jim, you've been beat up pretty well here, and it seems justifiable to me. What have you to say about these documents?
+Well, so see, you did get it. All right. So I would suggest that you fax those directly to my webmaster. You can do that. I would also suggest or email, and I would suggest that you fax them to me as well as a backup, and we will get them up. Now, in the case of Jim, yes, Jim, you've been beat up pretty well here, and it seems justifiable to me. What have you to say about these documents?
 
 [02:39:54] Jim Dilettoso:  
 Well, I should apologize, but with a soft shoe, when Wendell Stevens came to me and asked me to replace the documents from three years earlier, I was very hesitant. In fact, I deliberated about it for some time,
@@ -2783,13 +2795,19 @@ I have one right here.
 Yeah. Well, I had a poster, a wall poster up there, and on there it explained that the portals would light up when the craft was energized, and was dark on a portal, and a white lettering on, and says that there was these.
 
 [03:01:35] Art Bell:  
-What is your question?
+And what is your question, sir?
 
 [03:01:36] Caller 4 (Roger):  
-So, was these scrolling designs on the portal things?
+There was these scrolling, these scrolling designs on the portal things.
 
 [03:01:41] Art Bell:  
-Yes, and your question, okay. Your challenge to the.
+Yes, and your question?
+
+[03:01:42] Caller 4 (Roger):  
+Okay.
+
+[03:01:42] Art Bell:  
+Your challenge to the debunk-
 
 [03:01:43] Caller 4 (Roger):  
 The question is, the challenge is, a representative from Billy Meier, I give a lecture in San Diego, and he showed these slides on there, and I showed a picture, a slide of Billy Meier, given and making a photograph out of the portal of a spacecraft of his buildings, his farm buildings.
@@ -2966,10 +2984,16 @@ Yes, he did. But do we just go? I was a little shocked at everyone voting emotio
 You know that's what it felt like. Well, there was some of that, but he also won by on those points with Mister Dilettoso. Rather sharp points.
 
 [03:11:43] Caller 8 (Cal):  
-Yeah, I wish we could have you know hit him with the same kinds of points.
+Yeah, I wish we could have you know hit him with the same kinds of points. Because he never answered his own.
 
 [03:11:47] Art Bell:  
-Well, if Mister Dilettoso had, actually three and a half hours to opportunity to talk, you know, to toss his punches.
+Well, if Mister Dil- Mister Dilettoso had, actually three and a half hours to-
+
+[03:11:53] Caller 8 (Cal):  
+Yeah, opportunity, and he didn't do it.
+
+[03:11:54] Art Bell:  
+to talk, you know, to toss his punches.
 
 [03:11:56] Caller 8 (Cal):  
 Yeah, and he didn't do it.

@@ -842,7 +842,13 @@ Well, I'll give you another perspective. I talked with our archaeologists and an
 Yeah,
 
 [01:15:39] Linda Moulton Howe:  
-That the lowest that the oceans have been since the ice age is 400 feet below where they are now, not 2,200 feet. And when you say, well, there could be seismic activity or earthquake activity or a catastrophe that might have sent a portion of something straight down into the ocean, the response has always been, but everything would be broken up and there would be nothing to find. Well, stone and large stone might not break up, floating down in the water. That's right. It depends. And what I'm trying to describe is that there is an I'm going to call it an academic straitjacket, and that there are people, even like Dr. Hiebert at the University of Pennsylvania, who is doing pioneering, groundbreaking work right now in Turkmenistan, and he found that there are large, they call them oval states, where there is also a mysterious language carved on a stone that they found in a carbon layer that they could date at 2,300 BC.
+That the lowest that the oceans have been since the ice age is 400 feet below where they are now, not 2,200 feet. And when you say, well, there could be seismic activity or earthquake activity or a catastrophe that might have sent a portion of something straight down into the ocean, the response has always been, but everything would be broken up and there would be nothing to find. Well, stone and large stone might not break up, floating down in the water.
+
+[01:16:16] Art Bell:  
+That's right.
+
+[01:16:16] Linda Moulton Howe:  
+It depends. And what I'm trying to describe is that there is an I'm going to call it an academic straitjacket, and that there are people, even like Dr. Hiebert at the University of Pennsylvania, who is doing pioneering, groundbreaking work right now in Turkmenistan, and he found that there are large, they call them oval states, where there is also a mysterious language carved on a stone that they found in a carbon layer that they could date at 2,300 BC.
 
 [01:16:57] Art Bell:  
 Wow.
@@ -1484,10 +1490,16 @@ Hi, welcome. Welcome back. Glad to have you back on your show.
 Thank you.
 
 [02:24:53] Caller 16 (Bill):  
-Hi, Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you about the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement? I didn't hear Linda.
+Hi, Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you about the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement?
+
+[02:25:33] Linda Moulton Howe:  
+No, I-
+
+[02:25:34] Art Bell:  
+I didn't hear Linda say that at all.
 
 [02:25:35] Linda Moulton Howe:  
-No, I'm not saying that. I was describing that people who have been investigating crop formations have reached as far as a Dutch man. I said that a Dutch man in Holland who says that the lights he has seen he thinks are angels. To people, other people who say that they think they're dealing with dimensional frequencies. This is not Linda Moulton Howe's opinion. This is the opinion of people who have encountered these lights.
+No, I'm not saying that. I'm say- I was describing that people who have been investigating crop formations have reached as far as a Dutch man. I said that a Dutch man in Holland who says that the lights he has seen he thinks are angels. To people, other people who say that they think they're dealing with dimensional frequencies. This is not Linda Moulton Howe's opinion. This is the opinion of people who have encountered these lights.
 
 [02:26:07] Art Bell:  
 It's a range of opinion.

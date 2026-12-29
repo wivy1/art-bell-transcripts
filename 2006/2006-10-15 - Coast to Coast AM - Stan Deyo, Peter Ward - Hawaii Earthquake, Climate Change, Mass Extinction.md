@@ -327,7 +327,13 @@ And imagine that is a hard granite needle that, if you tap on it on the top, you
 All right, Stan, on that note I've got to take a break that I should have taken a little while ago, so let's do that and we'll be right back.
 
 [00:33:11] Art Bell:  
-All right, Barry in Vancouver says, "Please tell Stan to make his earthquake predictions more prominent. His format is garbled mishmash, not plain language. Stan's a geek; he needs to popularize his format for the lowest reading level." Thanks, Stan. Let's discuss. Obviously, the people in San Francisco are going to be very concerned hearing what you're saying. What size quake do you expect? How far offshore?
+All right, Barry in Vancouver says, "Please tell Stan to make his earthquake predictions more prominent. His format is garbled mishmash, not plain language. Stan's a geek; he needs to popularize his format for the lowest reading level." Thanks. Stan.
+
+[00:33:27] Stan Deyo:  
+Fair enough.
+
+[00:33:27] Art Bell:  
+Let's discuss. Obviously, the people in San Francisco are going to be very concerned hearing what you're saying. What size quake do you expect? How far offshore?
 
 [00:33:36] Stan Deyo:  
 Well, it looks like it can be anywhere from about 50, 60 miles offshore, just south of the Juan de Fuca Plate, to onshore near Sacramento or just north of there at Eureka. Again, at this point, I'm waiting for a stronger signal before I get too excited about it, because the signal appeared and disappeared very rapidly during what two days ago, three days ago, Thursday I think it was.

@@ -238,10 +238,10 @@ Well, no, no.
 I mean, inevitably, the Prime Minister of Canada would then fall down dead, and we'd get blamed. You see, those are the kinds of things that I'm worried about with all of this, and it's why I don't experiment in these areas. I'm not even sure about what you just said, because
 
 [00:18:58] Caller 2 (Chris):  
-Well, if we find them, people will realize, hey, this is something real. You know, of course, the government would probably want to investigate into it and be upset with you. But what you said
+Well, if we find them, people will realize, hey, this is something real. You know, of course, the government would probably want to investigate into it and be upset with you. But what you said, they're already upset with you.
 
 [00:19:07] Art Bell:  
-Already, something awful would happen. They'd get him cornered in a cave, and we'd have a bunch of troops there, and he'd light off the only nuclear weapon he'd laid his hands on so far. Something-it's just tampering with things that we don't know about.
+I mean, something awful would happen. They'd get him cornered in a cave, and we'd have a bunch of troops there, and he'd light off the only nuclear weapon he'd laid his hands on so far. Something-it's just tampering with things that we don't know about.
 
 [00:19:21] Caller 2 (Chris):  
 Oh, and one other quick thing. Yeah. What is this free energy device challenge you have? Because I have a device I built. I don't know if you'd call it free energy.

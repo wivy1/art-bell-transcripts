@@ -1892,13 +1892,25 @@ All right.
 Hi.
 
 [02:07:19] Caller 22 (Trace):  
-Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice. was like this adult voice, saying, "I'm not ready for this yet."
+Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice.
+
+[02:07:30] Art Bell:  
+Uh-huh.
+
+[02:07:30] Caller 22 (Trace):  
+Was like this adult voice-
+
+[02:07:32] Art Bell:  
+Oh.
+
+[02:07:33] Caller 22 (Trace):  
+Saying, "I'm not ready for this yet."
 
 [02:07:36] Art Bell:  
 Really?
 
 [02:07:37] Caller 22 (Trace):  
-Yeah.
+Yes.
 
 [02:07:38] Art Bell:  
 In one other case, a young gal earlier said the voice that appeared to her or that she heard in her head was, "Are you sure you want to proceed?" or something like that.

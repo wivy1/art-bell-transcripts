@@ -917,7 +917,7 @@ And so at this point, it's cause and effect. In other words, you suddenly discov
 Yeah, it had this. What didn't have anything to do with faith or anything. It was just like, "This works. I'm going with it."
 
 [01:19:45] Art Bell:  
-Right. Oh yeah. Whatever works in a situation like that.
+Right. Right. Oh yeah. Whatever works in a situation like that.
 
 [01:19:48] Howard Storm:  
 Yeah. And so I'm trying to remember things that have God in them, and they're screaming and yelling at me and backing up and backing up further and further in darkness. And then I realized that the only thing I could hear anymore was me, and I stopped and I listened, and there was just silence around me. So I began to consider my situation, and I can't- I'm too broken and ripped up to crawl. And if I could crawl, where would I go? Because absolutely no sense of how I'd gotten there or where I was- just darkness. And I'm all alone in this place, and so I'm starting to think about my situation and what, since I didn't have any religious background at that time, what I thought had happened to me was that somehow I had gone down the sewer pipe of the universe into the cesspool, and this is where the human garbage goes.
@@ -1568,7 +1568,7 @@ Sir, I'm sorry, I have no idea what you're talking about.
 What you know that in the Bermuda Triangle, the reason they thought ships sank and you had you actually had a an oil rig that that sank because the density of the methane gas came up to the bottom of the ocean.
 
 [02:23:08] Art Bell:  
-Well, I've heard that methane can do that. Yes.
+Well, I've heard that methane can do that. Yes, uh-huh.
 
 [02:23:11] Caller 11:  
 Yes, and the density gets less, and therefore it would sink because it's less than water. But anyway, depending on
@@ -2735,10 +2735,10 @@ Yes. I thought that you might have had her as a host in the past.
 A host?
 
 [03:08:51] Caller 29 (Ed):  
-I mean, a guest in the past.
+I mean, I mean, a guest in the past. I'm sorry.
 
 [03:08:53] Art Bell:  
-I'm sorry. No, no, not that I'm aware of.
+No, no, not that I'm aware of.
 
 [03:08:56] Caller 29 (Ed):  
 I was just wondering, maybe you might have her as a guest.
@@ -3203,7 +3203,13 @@ NASA.
 No, yes.
 
 [03:28:38] Caller 37:  
-Is that different? Never a straight answer. Yes. Yeah. And the man who went up and spent $20 million,
+Is that different? Never a straight answer.
+
+[03:28:41] Art Bell:  
+Yes.
+
+[03:28:42] Caller 37:  
+Yeah. And the man who went up and spent $20 million,
 
 [03:28:47] Art Bell:  
 Mr. Tito.

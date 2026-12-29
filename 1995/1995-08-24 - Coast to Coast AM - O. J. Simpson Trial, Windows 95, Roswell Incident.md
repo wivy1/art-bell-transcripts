@@ -204,7 +204,13 @@ And I like you. I find DOS. I'm just secure with DOS. I don't like Windows. I do
 I do. I like both. I like DOS and I like Windows. And I would be sad not to have DOS anymore. Yeah. Now, that's probably. I'll tell you. I've been a ham radio operator all my life. In the early days of ham radio, we operated on AM, just like you know regular AM stations. Yeah. And then along came sideband, something called single sideband. Makes you sound a little like Mickey Mouse. But it was far more efficient. Did not use as much frequency or bandwidth, so more people could be on. It went farther, more efficiently. But I couldn't stand it. I loved the good old quality of AM, and I resisted for years and years and years. And just like I'm kind of resisting Windows 95 right now. All right, thank you very much. I'm just kind of stuck in my ways. Maybe that defines conservative. I don't know. Maybe that's the conservative part of me. I've been so close. I'm telling you, I put Windows 95 in there, and I pushed the button, and I've done the first initial things, and it's good because it always gives you the chance to chicken out and restore. And every time I've taken that opportunity, and I've chickened out and moused out, you might say. Wild card line, you're on the air.
 
 [00:40:55] Caller 4 (Nikki):  
-Hi there, Art. I haven't talked to you for a while. This is Nikki in Beltsville.
+Hi there,
+
+[00:40:56] Art Bell:  
+Hello.
+
+[00:40:57] Caller 4 (Nikki):  
+Art. I haven't talked to you for a while. This is Nikki in Beltsville.
 
 [00:41:00] Art Bell:  
 Washington. Yes.
@@ -935,7 +941,13 @@ Oh, they did. Oh, yes, they did. You make grown man cry, and they said, and inde
 Oh well, yeah. Let me ask you one last question.
 
 [01:25:58] Art Bell:  
-They estimated it'll yield about $3 billion for Microsoft. Wow. Yeah. Wow.
+They estimated it'll yield about $3 billion for Microsoft.
+
+[01:26:02] Caller 11 (Postman):  
+Wow.
+
+[01:26:03] Art Bell:  
+Yeah. Wow.
 
 [01:26:04] Caller 11 (Postman):  
 The Tuesday morning show that was great about the check.
@@ -2248,7 +2260,25 @@ Sometimes actually, I hear that on you. I don't hear it on a lot of other people
 I get it on the satellite seven hundred that I got from the C. Crane Company as well.
 
 [02:25:06] Art Bell:  
-Well, that's because it's probably there. What What radio station are you listening to? KX KEX KEX KEX in Portland. Yes. Well, there's you know there's a natural sort of ringing in phone connections generally, but and I do hear a little bit on you right now, kind of a very hard to describe sort of after is that what you're hearing?
+Well, that's because it's probably there. What- what radio station are you listening to?
+
+[02:25:12] Caller 30 (Jim):  
+KX, KYX?
+
+[02:25:16] Art Bell:  
+KEX?
+
+[02:25:17] Caller 30 (Jim):  
+KEX.
+
+[02:25:18] Art Bell:  
+In Portland?
+
+[02:25:19] Caller 30 (Jim):  
+Yes.
+
+[02:25:20] Art Bell:  
+Well, there's you know there's a natural sort of ringing in phone connections generally, but and I do hear a little bit on you right now, kind of a very hard to describe sort of after is that what you're hearing?
 
 [02:25:37] Caller 30 (Jim):  
 That's what I'm hearing, but when I'm not using the phone but just listening to the radio, I get it when someone is calling you, and every word that they modulate, you know, has that after ring to it.
@@ -2266,7 +2296,7 @@ I can't. Fairhaven? Where is that?
 Washington.
 
 [02:26:07] Art Bell:  
-Washington. Okay, sir, Mr. Atheist, you're going to have to speak up, good and loud, because your
+Washington. Okay, sir, Mr. Atheist, you're going to have to speak up, good and loud, because you're hard-
 
 [02:26:12] Caller 31 (Saren):  
 Well, I should because I have something very important to say.
@@ -2580,10 +2610,16 @@ If you listened.
 Yes. Well, I didn't hear that because I, you know, I'm we're off the air in Kansas City now.
 
 [02:38:54] Art Bell:  
-Oh, that's right. Uh huh. So,
+Oh, that's right. Uh huh.
 
 [02:38:55] Caller 35:  
-And I asked about Shadow the last time, and you told me to listen on the air on the air, and of course you were gone. Oh. So I didn't hear it on the air.
+So, and I asked about Shadow the last time, and you told me to listen on the air on the air, and of course you were gone.
+
+[02:39:03] Art Bell:  
+Oh.
+
+[02:39:04] Caller 35:  
+So I didn't hear it on the air.
 
 [02:39:05] Art Bell:  
 Well, thing to do is call me before we just went off the air in Kansas City. What 10 minutes ago or something?

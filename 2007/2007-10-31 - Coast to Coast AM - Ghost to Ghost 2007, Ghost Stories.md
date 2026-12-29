@@ -514,7 +514,13 @@ All of a sudden, a gentleman in gray appeared in a tattered, you know, tattered 
 Right,
 
 [00:38:19] Caller 9 (Chris):  
-With bayonet in hand, he ran up on the gentleman in blue and started sticking him. My God! Over and over, repeatedly gutting this gentleman with the bayonet. And when I say gutting, I mean intestines hanging off the end of the bayonet, kind of guy. It was quite nasty. And then, after a few moments of that sticking him, and she's forgive the term, freaking out, understandably, poof, vanish.
+With bayonet in hand, he ran up on the gentleman in blue and started sticking him.
+
+[00:38:26] Art Bell:  
+My God!
+
+[00:38:26] Caller 9 (Chris):  
+Over and over, repeatedly gutting this gentleman with the bayonet. And when I say gutting, I mean intestines hanging off the end of the bayonet, kind of guy. It was quite nasty. And then, after a few moments of that sticking him, and she's forgive the term, freaking out, understandably, poof, vanish.
 
 [00:38:49] Art Bell:  
 So it's like you. It's kind of like you had a North-South battle of manifest right in front of you on all apparently. You, I guess you would guess over a woman.
@@ -571,7 +577,13 @@ Yes.
 Okay.
 
 [00:43:43] Caller 10 (Judy):  
-Okay. My mother and dad bought me a doll. The last one they ever bought me was the size of a three-year-old child. One night, many years later, I had the doll sitting, standing up in the corner of the bedroom. I was reading a book, and all of a sudden, out of my peripheral vision, I saw something move. Yes. And it startled me, of course, and I looked up and I looked toward the doll, and the doll raised its arm and put it down.
+Okay. My mother and dad bought me a doll. The last one they ever bought me was the size of a three-year-old child. One night, many years later, I had the doll sitting, standing up in the corner of the bedroom. I was reading a book, and all of a sudden, out of my peripheral vision, I saw something move.
+
+[00:44:08] Art Bell:  
+Yes.
+
+[00:44:09] Caller 10 (Judy):  
+And it startled me, of course, and I looked up and I looked toward the doll, and the doll raised its arm and put it down.
 
 [00:44:18] Art Bell:  
 Oh, brother! Now, now, in this modern day, let me just stop you for a moment. I've seen the ads for them today. They sell dolls that are, you know, like a three year old size, a two or three year old size, and infant size.
@@ -607,7 +619,13 @@ No, it wasn't the doll. It was a dark figure standing beside her bed.
 Do you think the doll brought this to her?
 
 [00:46:03] Caller 10 (Judy):  
-I think it did, and also she had a plant on a plant stand, and I've seen this in other stories before about possession and different things like this. The plant was shaken by itself. Oh boy! And my mother was a very smart woman. You know, she wasn't given to delusions or anything like that, and she started telling me all this stuff. And I said, "Well, I think we need to get rid of this doll. I don't know what's wrong with it, but I'm-I think I'm going to try to get in touch with Ed and Lorraine Warren and try to, you know, see if there's something wrong with this doll."
+I think it did, and also she had a plant on a plant stand, and I've seen this in other stories before about possession and different things like this. The plant was shaken by itself.
+
+[00:46:19] Art Bell:  
+Oh boy!
+
+[00:46:20] Caller 10 (Judy):  
+And my mother was a very smart woman. You know, she wasn't given to delusions or anything like that, and she started telling me all this stuff. And I said, "Well, I think we need to get rid of this doll. I don't know what's wrong with it, but I'm-I think I'm going to try to get in touch with Ed and Lorraine Warren and try to, you know, see if there's something wrong with this doll."
 
 [00:46:41] Art Bell:  
 So, did you get rid of it?
@@ -691,7 +709,13 @@ Rebecca.
 Rebecca, go right ahead.
 
 [00:50:16] Caller 12 (Rebecca):  
-Hi. Okay. This happened many, many years ago, and hate to say it, but a friend of mine and I were using a Ouija board, and I since learned not to use Ouija boards, but this was before I knew better. Yeah. And we were talking to you know various spirits, and we eventually got an evil spirit that came on. So we decided, okay, let's get rid of the evil spirit, and that was enough for the night, and it kind of freaked us out a little bit. And the evil spirit was basically saying how she wanted to kill my friend, and she was going to get my friend, and all this kind of stuff. So before I left my friend's apartment while we were doing the Ouija board, I told her, well, you know, I don't know much about this stuff, but I'll try and help you however way I can, to you know, prevent you from being killed. So, so I left her apartment to go home, and it was around 2 in the morning at that time. And I'd taken maybe about ten steps out of her apartment, and you know, it was pitch black, no one was up, completely quiet. And all of a sudden, I heard something. It was like someone stood right next to me and screamed in my ear. And what it said was, "Don't help her, you jerk! Don't help her, you jerk!" So, of course, that totally freaked me out. So I ran back to my friend's apartment, and I'm like, "Help! Let me in!"
+Hi. Okay. This happened many, many years ago, and hate to say it, but a friend of mine and I were using a Ouija board, and I since learned not to use Ouija boards, but this was before I knew better.
+
+[00:50:29] Art Bell:  
+Yes.
+
+[00:50:30] Caller 12 (Rebecca):  
+And we were talking to you know various spirits, and we eventually got an evil spirit that came on. So we decided, okay, let's get rid of the evil spirit, and that was enough for the night, and it kind of freaked us out a little bit. And the evil spirit was basically saying how she wanted to kill my friend, and she was going to get my friend, and all this kind of stuff. So before I left my friend's apartment while we were doing the Ouija board, I told her, well, you know, I don't know much about this stuff, but I'll try and help you however way I can, to you know, prevent you from being killed. So, so I left her apartment to go home, and it was around 2 in the morning at that time. And I'd taken maybe about ten steps out of her apartment, and you know, it was pitch black, no one was up, completely quiet. And all of a sudden, I heard something. It was like someone stood right next to me and screamed in my ear. And what it said was, "Don't help her, you jerk! Don't help her, you jerk!" So, of course, that totally freaked me out. So I ran back to my friend's apartment, and I'm like, "Help! Let me in!"
 
 [00:51:35] Art Bell:  
 Sure.
@@ -997,7 +1021,13 @@ Well, back in the mid '70s, when The Exorcist first came out, I, my husband and 
 All by itself.
 
 [01:22:32] Caller 20 (Beverly):  
-All by itself, and I thought, well, maybe it's just the settling of the house and the change of the season. And but night after night, the door would open right around the same time. And then my son, he would say that there was something that was coming into his room, and it was scary. Oh, yeah. And of course, you dismiss these types of activities because it's a new home. And then one evening, my husband and I were asleep, and we both had a vision or a dream at the same time. We saw our daughter being raised up out of her bed and slammed to the floor.
+All by itself, and I thought, well, maybe it's just the settling of the house and the change of the season. And but night after night, the door would open right around the same time. And then my son, he would say that there was something that was coming into his room, and it was scary.
+
+[01:22:54] Art Bell:  
+Oh.
+
+[01:22:54] Caller 20 (Beverly):  
+Yeah. And of course, you dismiss these types of activities because it's a new home. And then one evening, my husband and I were asleep, and we both had a vision or a dream at the same time. We saw our daughter being raised up out of her bed and slammed to the floor.
 
 [01:23:22] Art Bell:  
 My God! And you both had this dream at the same moment.
@@ -1015,7 +1045,13 @@ Well, eventually I did move out, but we got holy water. I threw away my book, Th
 I don't know what I'd do. I doubt that I'd remain in the home. I'd get buckets of holy water. I'm not sure what I would do.
 
 [01:24:03] Caller 20 (Beverly):  
-Yeah, well, one of the things that people with knowledge how to release demons or entities recommended blessing each room with holy water, and then they said a lot of times there might be a new toy or something that you've brought in the home, because these entities like to hide in objects. Yes. There was one particular teddy bear that was fairly new and was handmade. That was a gift to my daughter, and I never felt comfortable with this teddy bear, so my husband, when I had mentioned that to him, he instantly grabbed the teddy bear, threw it in the fireplace.
+Yeah, well, one of the things that people with knowledge how to release demons or entities recommended blessing each room with holy water, and then they said a lot of times there might be a new toy or something that you've brought in the home, because these entities like to hide in objects.
+
+[01:24:31] Art Bell:  
+Yes.
+
+[01:24:32] Caller 20 (Beverly):  
+There was one particular teddy bear that was fairly new and was handmade. That was a gift to my daughter, and I never felt comfortable with this teddy bear, so my husband, when I had mentioned that to him, he instantly grabbed the teddy bear, threw it in the fireplace.
 
 [01:24:52] Art Bell:  
 My goodness! Teddy bears, dolls-it's not been a good night for toys,
@@ -1438,7 +1474,13 @@ And what I saw was I could see he had blonde hair. He had green eyes. He was wea
 Oh, my God. Why? I'm curious. If he was shaking you, why would you? The last thing I would have done was throw the covers off me. I'd probably bury myself in them.
 
 [02:01:49] Caller 29 (Jeannie):  
-Well, that's what I did. I yanked the covers right back over my head. I screamed for my mom. Yeah. And nobody came. And I tried to listen for footsteps going out of the door. Even though I could see through him, I could see my orange heater in the background.
+Well, that's what I did. I yanked the covers right back over my head. I screamed for my mom.
+
+[02:01:55] Art Bell:  
+Yeah.
+
+[02:01:56] Caller 29 (Jeannie):  
+And nobody came. And I tried to listen for footsteps going out of the door. Even though I could see through him, I could see my orange heater in the background.
 
 [02:02:04] Art Bell:  
 Right through him.
@@ -1855,10 +1897,10 @@ You might want to see an exorcist, actually. First-time caller line. You're on t
 Hey, Art. I'm in. All right. Great. How are you doing tonight?
 
 [02:32:50] Art Bell:  
-I'm just fine, sir. Don't have a lot of time here, so right on.
+I'm just fine, sir. Don't have a lot of time here, so lay it on us.
 
 [02:32:53] Caller 41:  
-Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, that night, I'm in bed and this lady appears right, and she goes, she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
+Okay, here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, that night, I'm in bed and this lady appears right, and she goes, she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
 
 [02:33:57] Art Bell:  
 Yes.

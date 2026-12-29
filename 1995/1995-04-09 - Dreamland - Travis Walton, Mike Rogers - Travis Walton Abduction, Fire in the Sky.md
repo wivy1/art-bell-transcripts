@@ -1301,7 +1301,19 @@ Oh.
 I went out real quick.
 
 [01:04:02] Art Bell:  
-Oh, in the movie, of course, it showed this really weird membrane-like stuff being put over you, but it was a mask? And you went out? It was, it was anesthesia of some kind?
+Oh, in the movie, of course, it showed this really weird membrane-like stuff being put over you, but it was a mask?
+
+[01:04:11] Travis Walton:  
+Mm-hmm.
+
+[01:04:12] Art Bell:  
+And you went out?
+
+[01:04:13] Travis Walton:  
+Yeah.
+
+[01:04:13] Art Bell:  
+It was, it was anesthesia of some kind?
 
 [01:04:15] Travis Walton:  
 Yeah. Apparently, I just went out real quick, and the next thing I knew, I was waking up on the roadway outside the town nearest where this happened.

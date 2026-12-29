@@ -66,7 +66,7 @@ Yeah. Yes.
 We're not really supposed to do that, but since you brought it up,
 
 [00:11:12] Caller 1 (Nina):  
-I know. So I'll maybe I'll email Airyn one of these days because you know, congratulations for the baby.
+I know. I know. So I'll maybe I'll email Airyn one of these days because you know, congratulations for the baby.
 
 [00:11:20] Art Bell:  
 Thank you. Yes, by all means, email Airyn.

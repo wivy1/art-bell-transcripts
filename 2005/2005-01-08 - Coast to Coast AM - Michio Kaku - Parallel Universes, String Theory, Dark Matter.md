@@ -347,10 +347,10 @@ Why, I don't think the Earth actually has a heartbeat, sir, so to speak. But it 
 The exact - it's a vibrational frequency, and the vibrational frequency is also intercellular in our bodies.
 
 [00:36:11] Art Bell:  
-Uh huh. Well, that would make sense all the way around. I mean, we are creatures of this earth, right? And so, anything the earth is doing, we are part of, and we are influenced by. And I think that's where a lot of Native American lore comes from. And I think a very great deal of it is true. As they look back on it, they find scientific evidence for a lot of Native American lore for exactly that reason, because it was true. Wildcard line, you're on the air.
+Uh huh. Well, that would make sense all the way around. I mean, we are creatures of this earth, right? And so, anything the earth is doing, we are part of, and we are influenced by. And I think that's where a lot of Native American lore comes from. And I think a very great deal of it is true. As they look back on it, they find scientific evidence for a lot of Native American lore for exactly that reason, because it was true. Wildcard line, you're on the air. Hello.
 
 [00:36:42] Caller 9:  
-Hello. Art, how are you this evening?
+Art, how are you this evening?
 
 [00:36:43] Art Bell:  
 Quite well. Where are you?

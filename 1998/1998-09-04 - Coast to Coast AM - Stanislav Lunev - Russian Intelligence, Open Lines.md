@@ -2636,13 +2636,25 @@ Right.
 But every single Saturday, and not only did they put it on once, they would continually put it on. I believe it was Channel Five. They would show UFO photographs of UFOs occurring over Washington D.C. in 1952.
 
 [03:28:05] Art Bell:  
-That's because it really happened. They were over the White House, over the Capitol.
+That's because it really happened. They were-
+
+[03:28:07] Caller 25:  
+Yes.
+
+[03:28:08] Art Bell:  
+They were over the White House, over the Capitol.
 
 [03:28:10] Caller 25:  
-And the but the videos, it wasn't video; it was film. They were so explicit, and they reversed it. I know. And they did experiment, but I haven't ever seen that before in any of the other media. Haven't seen those films, and I haven't seen any information about it. Well,
+And the but the videos, it wasn't video; it was film. They were so explicit, and they reversed it.
+
+[03:28:17] Art Bell:  
+I know.
+
+[03:28:17] Caller 25:  
+And they did experiment, but I haven't ever seen that before in any of the other media. Haven't seen those films, and I haven't seen any information about it.
 
 [03:28:28] Art Bell:  
-that's because it's just one of those subjects that they don't like to consider. I think that the answer is that our government may not have control over whatever these objects are, and what politicians cannot control, they don't talk about.
+Well, that's because it's just one of those subjects that they don't like to consider. I think that the answer is that our government may not have control over whatever these objects are, and what politicians cannot control, they don't talk about.
 
 [03:28:48] Caller 25:  
 Why didn't they show it at that time?

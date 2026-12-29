@@ -532,13 +532,19 @@ In Kentucky. I'm really glad to talk to you, Mr. Bell, because I listen to your 
 Thank you.
 
 [00:49:03] Caller 1 (Martha):  
-In fact, I sent you a few messages.
+In fact, I sent you a few, um, oh-
 
 [00:49:08] Art Bell:  
-Yeah. All right. Do you have a question for Mr. Cayce?
+Messages.
+
+[00:49:08] Caller 1 (Martha):  
+Yeah.
+
+[00:49:09] Art Bell:  
+All right. Do you have a question for Mr. Cayce?
 
 [00:49:10] Caller 1 (Martha):  
-I guess I would like to talk to Mr. Cayce. I got to know the A.R.E. when my sister had psoriasis really bad and nobody could fix it, and of course every doctor has you know ten different reasons why you would have psoriasis.
+Ah, yes, I would like to talk to Mr. Cayce. I got to know the A.R.E. when my sister had psoriasis really bad and nobody could fix it, and of course every doctor has you know ten different reasons why you would have psoriasis.
 
 [00:49:27] Art Bell:  
 Sure.

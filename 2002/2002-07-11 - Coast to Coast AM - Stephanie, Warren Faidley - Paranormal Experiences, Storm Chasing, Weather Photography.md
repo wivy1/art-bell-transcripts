@@ -2258,10 +2258,16 @@ There was a shot CNN got some video footage that a pilot took that I saw recentl
 Not the recent. I'm familiar with the helicopter footage. I believe was.
 
 [02:03:13] Art Bell:  
-Oh, that's what it was. I'm sorry, Minneapolis. That's right. Yep, yep.
+Oh, that's what it was. I'm sorry, helicopter.
+
+[02:03:14] Warren Faidley:  
+Minneapolis.
+
+[02:03:14] Art Bell:  
+That's right. Yep, yep.
 
 [02:03:16] Warren Faidley:  
-Amazing amount of work considering the danger he was in. Sometimes as close as he was to that vortex, there could have easily been another vortex form near him. So he was very, very lucky.
+Yeah, amazing amount of work considering the danger he was in. Sometimes as close as he was to that vortex, there could have easily been another vortex form near him. So he was very, very lucky.
 
 [02:03:27] Art Bell:  
 But those are some of the most amazing pictures, video footage I've ever seen.

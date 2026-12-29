@@ -1131,8 +1131,17 @@ Each one of these stars you see out there, a million miles lights away, supports
 [01:05:41] Art Bell:  
 West of the Rockies, you're on the air with Dr. Louis Turi. Hello.
 
+[01:05:45] Caller 14:  
+Yeah.
+
+[01:05:45] Louis Turi:  
+Hello.
+
+[01:05:46] Art Bell:  
+Hello.
+
 [01:05:46] Caller 14:  
-Hello. Hello.
+Hello.
 
 [01:05:47] Louis Turi:  
 I am listening.

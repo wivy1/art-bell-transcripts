@@ -1242,7 +1242,13 @@ I see.
 Okay, and the two women that were talking did get in a lot of trouble.
 
 [01:58:53] Gary North:  
-Yeah. Well. Okay. That then I guess would explain it. Yeah. But I will say I don't think there's any document that says it's October. I think they're going to just extend it as long as they possibly can.
+Yeah. Well. Okay. That then I guess would explain it.
+
+[01:58:57] Caller 4 (Brenda):  
+Yeah.
+
+[01:58:58] Gary North:  
+But I will say I don't think there's any document that says it's October. I think they're going to just extend it as long as they possibly can.
 
 [01:59:08] Art Bell:  
 Right, Gary. Here's an extension of that question. It is what actually would be the best advice for government and institutions right now. In other words, let's try and look on the bright, sunshiny day side of things for a second. Do they keep their mouths shut? Do they start a PR campaign trying to convince people that things are safe, their money is safe in the bank, and it's not going to be catastrophic? What do they do to best head off what you and I both fear?

@@ -153,6 +153,9 @@ No, because I don't think he's necessarily going to use them unless you invade t
 [00:28:56] Art Bell:  
 See, that's where you and I go off on a big fork in the road because if they really do have these weapons, they've already used them. Hell, they used them on the Kurds. Would they think twice about using them on us? No.
 
+[00:29:03] Caller 2:  
+Yeah, but nobody-
+
 [00:29:05] Caller 2:  
 Well, you know, I mean, America was supporting Iraq when they used them on the Kurds. I never heard America complaining about it then.
 
@@ -241,7 +244,13 @@ In what way?
 I just think the man's incredibly resilient, and he's just in a region that he can stand behind a religious factor.
 
 [00:33:49] Art Bell:  
-How could our current Bush wind up any war that we're about to have without having the head of Saddam Hussein on a platter? I don't think it could be allowed to happen politically. Do you? Do you really? I mean, if we're going to go to war, his head's coming back on a platter, dead or alive, one way or the other. Period.
+How could our-
+
+[00:33:50] Caller 3 (Scott):  
+And he's doing that expertly.
+
+[00:33:51] Art Bell:  
+How, how could our current Bush wind up any war that we're about to have without having the head of Saddam Hussein on a platter? I don't think it could be allowed to happen politically. Do you? Do you really? I mean, if we're going to go to war, his head's coming back on a platter, dead or alive, one way or the other. Period.
 
 [00:34:18] Caller 3 (Scott):  
 I think this man has a style of fighting that the Western mind can't understand.
@@ -547,7 +556,7 @@ Did you, gee, did you happen to hear the other day where the United States again
 That's right, but remember, if Saddam Hussein is going to go down, okay, he may want to take you know a few million Americans with him, okay, and I think that you know he certainly has the potential. If in fact he had, he got access to smallpox or got access to mustard gas.
 
 [01:01:30] Art Bell:  
-So then in answer to the question, you're saying that an attack, an intentional attack, could cost a few million American lives. Few million is what you.
+So then in answer to the question, you're saying that an attack, an intentional attack, could cost a few million American lives. Few million is what you're saying, right?
 
 [01:01:40] Michio Kaku:  
 Well, that's the worst case scenario.
@@ -909,7 +918,7 @@ So it is directly proportional and can be measured by the mass, the amount of ma
 That's right, and of course for small gravitational fields, it approximates Newton's old theory. But for black holes, okay, we see that Newton's theory has to be thrown out the window. For black holes, we really do see that spinning black holes behave as if you have a spinning bedsheet. If you have a spinning bedsheet with a depression inside, it looks as if you have like molasses being dragged around the black hole, right, around the bedsheet. We see this now. We actually have photographed this with the Hubble Space Telescope. You can actually see space like molasses being whipped around by the black hole, eating up star systems and clouds of stellar material, you can actually see what is called frame dragging, and again, for a low gravitational field, it's really hard to see the difference between Newton's theory and Einstein's theory. You need stars before you can see the difference. But with black holes, it stares at you in the face. You can really see that space time looks like molasses. That's being turned around by a spinning black hole, and we photographed this now with the Hubble Space Telescope. So we now have visual confirmation of Einstein's theory, not just experiments with satellites and laser beams, but visually, you can see it.
 
 [01:32:49] Art Bell:  
-All right. If we absolutely then understand what the force gravity is, wouldn't that be the first step in? Know if I want to say defying it, but the first step in, yeah, eventually defying it or finding a way to neutralize it, or in other words, coming up with something that will float.
+All right. If we absolutely then understand what the force gravity is, wouldn't that be the first step in- I don't know if I want to say defying it, but the first step in, yeah, eventually defying it or finding a way to neutralize it, or in other words, coming up with something that will float.
 
 [01:33:16] Michio Kaku:  
 Well, you're talking about anti-gravity, right?
@@ -1074,10 +1083,28 @@ Negative matter, right?
 Negative matter. I'm sorry.
 
 [01:44:19] Michio Kaku:  
-The way to do it is to send space probes. We would have to send instruments. Robots. Robots. Potentially, this is dangerous. You were talking about gravitational effects that we've never seen before in the laboratory. That's right. Negative matter, like I said, falls up. It repels ordinary matter.
+The way to do it is to send space probes. We would have to send instruments because
+
+[01:44:24] Art Bell:  
+Robots. Robots.
+
+[01:44:25] Michio Kaku:  
+potentially, this is dangerous. You were talking about gravitational effects that we've never seen before in the laboratory.
+
+[01:44:32] Art Bell:  
+That's right. That's right.
+
+[01:44:34] Michio Kaku:  
+Negative matter, like I said, falls up. It repels ordinary matter.
 
 [01:44:38] Art Bell:  
-Well, and so, Professor, hold it right there. Hold it right there. We're at the bottom of the hour. We'll pick up. Very, very interesting. Negative matter. If it was whizzing along up there, we'd send a robot to go get it. But then, if it was going to fall up, how could we bring it down? That's exactly what we'll ask when we get back. That is absolutely fascinating stuff. A time machine, coming and going. All we need is a little bit of negative matter.
+Well,
+
+[01:44:38] Michio Kaku:  
+And so, um-
+
+[01:44:39] Art Bell:  
+Professor, hold it right there. Hold it right there. We're at the bottom of the hour. We'll pick up. Very, very interesting. Negative matter. If it was whizzing along up there, we'd send a robot to go get it. But then, if it was going to fall up, how could we bring it down? That's exactly what we'll ask when we get back. That is absolutely fascinating stuff. A time machine, coming and going. All we need is a little bit of negative matter.
 
 [01:46:28] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

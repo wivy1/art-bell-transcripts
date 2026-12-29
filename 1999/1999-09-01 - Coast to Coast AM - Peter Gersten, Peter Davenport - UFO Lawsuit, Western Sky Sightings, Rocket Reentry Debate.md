@@ -1379,7 +1379,13 @@ Okay, that's 14.290 I'm listening to right now, and it's essentially quiet.
 Yeah.
 
 [01:32:11] Art Bell:  
-So I just wanted to let you know. All right, go ahead.
+So I just wanted to let you know.
+
+[01:32:13] Peter Davenport:  
+Yeah.
+
+[01:32:13] Art Bell:  
+All right, go ahead.
 
 [01:32:14] Peter Davenport:  
 A gentleman who lives very close to Kingsley Field said that he has heard no activity out of there tonight. Also, I just received a call from Gerald Rolwes, the state director for MUFON in the state of Washington. He contacted some of his military friends in eastern Washington. Apparently, no activity there. However, I have an audio cut here that I'd like to play. This comes from a young girl in Richfield, Utah. If I have this tape properly cued, she saw a distinct ball of light come across the mountain, viewed from her vantage point in Richfield. It stopped, visibly stopped for an estimated two to three seconds, and then blew into four parts, which went streaking off across the horizon, according to her.

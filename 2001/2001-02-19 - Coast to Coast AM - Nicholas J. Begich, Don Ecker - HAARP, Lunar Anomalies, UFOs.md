@@ -2457,7 +2457,7 @@ You know, honestly, I think anyone who open-mindedly looks at the evidence again
 All right. Thank you very much. Well, I don't think I'm brain dead, and I don't think you are, and I do think we went to the moon. It's as simple as that.
 
 [03:26:13] Don Ecker:  
-I don't think there's even any question about it.
+I don't think there's, there's any, there's even any question about it.
 
 [03:26:17] Art Bell:  
 Right. Sir Arthur Clarke, I thought made a crashingly good remark with regard to the reflectors and the laser stuff we were talking about earlier. Yeah, I think we went. East of the Rockies, you're on the air with Don Ecker. Hi.

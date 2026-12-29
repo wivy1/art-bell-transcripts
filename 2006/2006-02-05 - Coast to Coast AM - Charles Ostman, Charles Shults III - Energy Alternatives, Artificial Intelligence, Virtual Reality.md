@@ -2210,7 +2210,25 @@ Now, you know the reason an electroencephalogram works is because it's detecting
 All right, west of the Rockies, you're on the air with Sir Charles. Hi.
 
 [02:16:34] Caller 15 (Gypsy):  
-Hi, Sir Charles. This is a great honor to be speaking with you. Thank you. This is Gypsy. I'm a truck driver. I drive between Utah and Idaho every night. Got it. And I enjoy your program. Thank you. My question tonight is: How secure, Sir Charles, is my job? If we're coming onto the technology where the vehicles will drive themselves, how long is it before we see 18-wheelers driving themselves? And I'll take my answer off the air, and I thank you very much.
+Hi, Sir Charles. Um, Art, this is a great honor to be speaking with you.
+
+[02:16:41] Art Bell:  
+Thank you.
+
+[02:16:41] Caller 15 (Gypsy):  
+This is Gypsy. I'm a truck driver. I drive between Utah and Idaho every night.
+
+[02:16:45] Art Bell:  
+Gotcha.
+
+[02:16:45] Caller 15 (Gypsy):  
+And I enjoy your program.
+
+[02:16:47] Art Bell:  
+Thank you.
+
+[02:16:47] Caller 15 (Gypsy):  
+My question tonight is: How secure, Sir Charles, is my job? If we're coming onto the technology where the vehicles will drive themselves, how long is it before we see 18-wheelers driving themselves? And I'll take my answer off the air, and I thank you very much.
 
 [02:17:04] Art Bell:  
 In other words, she - I heard that she's wondering when she's going to get a pink slip.

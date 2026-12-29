@@ -2014,10 +2014,28 @@ Thanks very much.
 Yeah, thank you. I was listening to Art's show earlier, and I believe Sunday night you had a Dreamland thing where you had a séance. Is that correct, Art?
 
 [03:13:19] Art Bell:  
-I have a yeah, I have a recording. I didn't have a séance. I wouldn't. Yeah, yeah, I wouldn't do that. Yeah. But I had somebody on who had conducted a séance, and in the course of that, there was the sound of babies crying, and I played that on the air. Yes, yes, indeed. Yeah,
+I have a yeah, I have a recording. I didn't have a séance. I wouldn't.
 
-[03:13:38] Caller 6 (Bill):  
-I recall. I believe a woman called in and said she heard a female voice in the background as well.
+[03:13:23] Caller 6 (Bill):  
+Yeah, yeah, yeah, of course.
+
+[03:13:24] Art Bell:  
+I wouldn't do that.
+
+[03:13:25] Caller 6 (Bill):  
+Yeah.
+
+[03:13:25] Art Bell:  
+But I had somebody on who had conducted a séance, and in the course of that, there was the sound of babies crying.
+
+[03:13:34] Caller 6 (Bill):  
+Yeah.
+
+[03:13:34] Art Bell:  
+And I played that on the air. Yes, yes, indeed.
+
+[03:13:37] Caller 6 (Bill):  
+Yeah, I recall. I believe a woman called in and says she heard a female voice in the background as well.
 
 [03:13:42] Art Bell:  
 Yes,
@@ -2545,10 +2563,10 @@ Where are you, sir?
 I'm calling from California.
 
 [03:43:22] Art Bell:  
-All right. Yeah.
+All right.
 
-[03:43:23] Caller 9:  
-Okay. Thank you for the opportunity to speak with Dr. Malachi. I had a couple of questions, but for first, I was very concerned about something that you said. You, you had stated that something about the draining of your spirit.
+[03:43:22] Caller 9:  
+Yeah. Okay. Thank you for the opportunity to speak with Dr. Malachi. I had a couple of questions, but for first, I was very concerned about something that you said. You, you had stated that something about the draining of your spirit.
 
 [03:43:42] Malachi Martin:  
 Yes, that's right.

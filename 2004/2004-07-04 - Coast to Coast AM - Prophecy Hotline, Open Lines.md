@@ -1207,7 +1207,7 @@ I'm in Sarnia, Ontario.
 All right.
 
 [01:21:40] Caller 17 (John):  
-Osama bin Laden. He will die this Saturday, July
+Osama bin Laden. He will die this Saturday, July 10th.
 
 [01:21:46] Art Bell:  
 Wow! I asked for near term, and boy, did you give it to me. Saturday is Osama's last day.

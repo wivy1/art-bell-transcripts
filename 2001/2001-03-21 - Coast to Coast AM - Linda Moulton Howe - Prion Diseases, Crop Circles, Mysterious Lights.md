@@ -29,7 +29,19 @@ Oh hell, Bell, Art. How you doing?
 You have something very quickly. Go ahead.
 
 [00:15:46] Caller 1:  
-Yes. Well, a few things I have to say. That's that. It's in San Antonio, Texas, that you're referring to about the kids. Yes. And I'm a parapsychologist. Well, I'm parapsychologist, not I'm psychic, and I do a lot of things like that. And I've got other pictures that I've had that I went there myself, and you can actually see the fingers.
+Yes. Well, a few things I have to say. That's that. It's in San Antonio, Texas, that you're referring to about-
+
+[00:15:52] Art Bell:  
+Yes.
+
+[00:15:53] Caller 1:  
+About the kids.
+
+[00:15:54] Art Bell:  
+Yes.
+
+[00:15:54] Caller 1:  
+And I'm a parapsychologist. Well, I'm parapsychologist, not I'm psychic, and I do a lot of things like that. And I've got other pictures that I've had that I went there myself, and you can actually see the fingers.
 
 [00:16:08] Art Bell:  
 Oh yes.

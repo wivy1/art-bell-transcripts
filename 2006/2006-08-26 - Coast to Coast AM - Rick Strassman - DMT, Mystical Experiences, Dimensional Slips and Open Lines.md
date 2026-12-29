@@ -612,7 +612,13 @@ Yes, is this Art Bell?
 It is indeed.
 
 [01:05:49] Caller 9 (William):  
-Hello. Hello. Yes, can you hear me?
+Hello?
+
+[01:05:50] Art Bell:  
+Hello.
+
+[01:05:52] Caller 9 (William):  
+Yes, can you hear me?
 
 [01:05:53] Art Bell:  
 I hear you.
@@ -1337,7 +1343,7 @@ Sure.
 It's going back a while. Did you ever find the family cane?
 
 [02:04:28] Art Bell:  
-No. And worse. We're still looking. Thank you very, very much. We had a family cane, the Bell family, and it had inscribed on it the names of the Arthur Bells going back many generations. And I don't know what happened to it. My mom is still trying to locate it. It's probably somewhere still in our family. But that cane should have come to me, and we've been looking for it for years. So no, no progress on. But thank you very much for asking. West of the Rockies, you are on the air. Hello.
+No. And we're still looking. Thank you very, very much. We had a family cane, the Bell family, and it had inscribed on it the names of the Arthur Bells going back many generations. And I don't know what happened to it. My mom is still trying to locate it. It's probably somewhere still in our family. But that cane should have come to me, and we've been looking for it for years. So no, no progress on. But thank you very much for asking. West of the Rockies, you are on the air. Hello.
 
 [02:05:02] Caller 25:  
 Did you say west of the Rockies?

@@ -1227,10 +1227,16 @@ Huh.
 Because he was always a warrior, he was always a guardian, he was always a cop, he was a Vietnam veteran. He, you know, he was always in this lifetime the warrior.
 
 [01:12:24] Art Bell:  
-So when he came out of this, did he have detailed recollection of what he went through? Really?
+So when he came out of this, did he have detailed recollection of
+
+[01:12:32] Tish Owen:  
+Yes.
+
+[01:12:32] Art Bell:  
+what he went through? Really?
 
 [01:12:34] Tish Owen:  
-Yes. Yes.
+Yes. Yes. But I don't think you have to suffer for it.
 
 [01:12:36] Art Bell:  
 Gee, that could almost give you PTSD, huh?
@@ -1997,7 +2003,13 @@ So here's a question: If you go back to a very violent place where you, for exam
 I've had several of those.
 
 [01:48:43] Art Bell:  
-Yes, I understand. Is it always beneficial to know and remember those things, or could it be detrimental to remember it and sort of experience PTSD or something? Well, I guess that's what they're having in the first place, and that's why they come to you.
+Yes, I understand. Is it always beneficial to know and remember those things, or could it be detrimental to remember it and sort of experience PTSD or something?
+
+[01:48:58] Tish Owen:  
+Well, and that's why you-
+
+[01:48:59] Art Bell:  
+I guess that's what they're having in the first place, and that's why they come to you.
 
 [01:49:02] Tish Owen:  
 Right, but that's why you give all the prehypnotics and posthypnotics coming in and out, and a lot of times, if there was a reason or that somebody you know made you die for whatever reason, then I think it is beneficial to see why that happened and what to do next or how to resolve it. But it's because you were a guy with a sword and you were fighting for the king, and you got, you know, blown up by a, you know, treasure. What is it? Anyway, somebody dropped a rock on your head. Then I don't know that it's beneficial, but it might give you an idea of why you're afraid of rocks falling out of the sky.

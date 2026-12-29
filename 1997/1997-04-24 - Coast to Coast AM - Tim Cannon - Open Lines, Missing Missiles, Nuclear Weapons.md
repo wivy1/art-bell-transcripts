@@ -653,7 +653,7 @@ Oh no, no! Ever since I was a little kid, I believed in them. Ever since I was a
 Well, I don't believe in them. You know, I know they are there, but that does not translate to a belief that I know what they are. That sounds like a belief system, like a religion or something. And I don't believe in them. Like a religion, I investigate them, but that's very different than being a full-blown believer. You know, like the people in ID4 that went up to the top of the building, saying "Welcome to Earth." Of course, they were the first ones to get zapped. You'll recall, West of the Rockies, you're on the air. Hi.
 
 [00:32:14] Caller 9:  
-Hi. Hi. All right.
+Hi. Art?
 
 [00:32:16] Art Bell:  
 Yes.
@@ -2663,7 +2663,13 @@ Yes, Joyce Riley.
 Yes, and I wanted to talk to you about it because I suffer from Chronic Fatigue syndrome, which they affiliate the two together, or they think that the two might be one and the same.
 
 [01:44:51] Art Bell:  
-That's correct. Yeah, and it's Mycoplasma incognitus.
+That's correct.
+
+[01:44:52] Caller 33:  
+Yeah, and, um-
+
+[01:44:53] Art Bell:  
+It's Mycoplasma incognitus.
 
 [01:44:56] Caller 33:  
 Say that again.
