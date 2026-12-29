@@ -829,8 +829,8 @@ Exactly.
 [01:09:38] Lisa Randall:  
 But it's not necessarily observable.
 
-[01:09:46] Art Bell:  
-Well, again, can you - is there, for example, some difference in the way a theoretical physicist thinks about moving forward in time and back in time? The level of difficulty.
+[01:09:43] Art Bell:  
+Uh-huh. Well, again, can you - is there, for example, some difference in the way a theoretical physicist thinks about moving forward in time and back in time? The level of difficulty.
 
 [01:09:58] Lisa Randall:  
 No one knows how to go back in time, so there's an enormous amount of difficulty. No one has a theory that lets us go back in time.
@@ -1340,10 +1340,10 @@ Okay, let me see. Then, if I've got this, for example, if we learn to detect the
 That would require some additional theoretical input; it doesn't directly tell you, but we can say that in this coherent framework, where we solve Einstein's equations of general relativity in the presence of background energy in the universe, then the two are connected.
 
 [01:47:31] Art Bell:  
-Because that would virtually allow us to sort of map out some of the physical nature of another universe.
+Because that would virtually allow us to sort of map out some of the physical nature of another universe, yes?
 
 [01:47:38] Lisa Randall:  
-Yes, that's exactly what we want to do.
+That's exactly what we want to do.
 
 [01:47:43] Art Bell:  
 Oh boy, that's exciting stuff, isn't it?
@@ -1679,13 +1679,13 @@ I'm not conservative in the sense that I have worked on really ideas that people
 Yes, but isn't the job of a theoretical physicist to speculate to some degree? I mean,
 
 [02:09:39] Lisa Randall:  
-Absolutely, and we do speculate. And I mean, the extra-dimensional theories I'm telling you about, we don't know if they're right, but I do know that if I make certain assumptions, this is what Einstein's theory of general relativity predicts. I know how to work out the consequences of the equations. In the case of wormholes, I don't even especially know everything I need to know to work out, say, will they be formed. I can work out what they could look like in certain circumstances, but I can't work out everything I need to know. That's why I'm more hesitant to talk about it.
+Absolutely, and we do speculate. And I mean, the extra-dimensional theories I'm telling you about, we don't know if they're right, but I do know that if I make certain assumptions, this is what Einstein's theory of general relativity predicts. I know how to work out the consequences of the equations. In the case of wormholes, I don't even especially know everything I need to know to work out, say, will they be formed. I can work out what they could look like in certain circumstances, but I can't work out everything I need to know.
 
 [02:10:06] Art Bell:  
-Are you -
+Are you skep-
 
 [02:10:06] Lisa Randall:  
-Skeptical?
+That's why I'm more hesitant to talk about it.
 
 [02:10:08] Art Bell:  
 Yes. Yes. Are you skeptical of black holes?

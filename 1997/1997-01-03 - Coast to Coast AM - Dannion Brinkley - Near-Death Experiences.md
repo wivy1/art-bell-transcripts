@@ -669,10 +669,10 @@ But Dannion, no matter which it is from being there, your sense is that whatever
 But knowing the truth is important to humanity, unequivocally. Art, and the truth is there. There is no question. It's also somewhere in the Yucatan and in China. So we have two places that we can, in the coming of the next series of years, which I write about in my books. I talk about every day that we have a chance to protect, preserve, and to bring to a forum where the world looks at it to set compromises and negotiations between all these parties to come to some forum and to sit and discuss it and debate it in the issues without all this petty crap in it, and let the world decide. That's what I'd like. That's what I'm trying to do.
 
 [01:24:54] Art Bell:  
-All right.
+All right. I wan-
 
 [01:24:55] Dannion Brinkley:  
-Is it attack against religion? I'm not attacking religion.
+And is it attack against religion? I'm not attacking religion.
 
 [01:24:58] Art Bell:  
 Not strictly so.
@@ -2399,11 +2399,8 @@ Hello, Dannion. Hello, Art.
 [03:15:01] Art Bell:  
 Hi.
 
-[03:15:01] Caller 16 (Phil):  
-Hi.
-
-[03:15:02] Art Bell:  
-Who is this?
+[03:15:01] Dannion Brinkley:  
+Hi. Who is this?
 
 [03:15:04] Caller 16 (Phil):  
 This is Phil.
@@ -2412,7 +2409,7 @@ This is Phil.
 Where are you?
 
 [03:15:06] Caller 16 (Phil):  
-Huh? I'm in St. Charles.
+I'm in St. Charles.
 
 [03:15:07] Art Bell:  
 St. Charles, okay.

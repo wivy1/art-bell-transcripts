@@ -1376,7 +1376,13 @@ Well, yes.
 I mean, Louis Pasteur used to say that great discoveries are accidents observed by prepared minds. And I was continually floored. In fact, during the HBO experiment, which was the first time that I saw people like John Edward, Suzane Northrop, and George Anderson work, you know, literally side by side with me. The way I explained it is, my jaw dropped about fifty times during the day. My jaw was so tired at the end of the day from witnessing things that I could not believe. And what happened was, after experiment after experiment of witnessing this stuff under ever more controlled conditions, the way I put it is, I was finally quote pushed off the fence by the data. And then you know what happened the next morning, I climbed back up the fence.
 
 [01:21:16] Art Bell:  
-I know the feeling on this program. So many times I have really been pushed over the fence, particularly on this topic, and then I too withdraw a little bit back from it again, and reinstitute my doubts, and then inevitably I'll get pushed over again. It's a-
+I know the feeling on this program. So many times I have really been pushed over the fence, particularly on this topic, and then I too withdraw a little bit back from it again.
+
+[01:21:30] Gary E. Schwartz:  
+Exactly.
+
+[01:21:30] Art Bell:  
+And, and reinstitute my doubts, and then inevitably I'll get pushed over again. It's a-
 
 [01:21:36] Gary E. Schwartz:  
 It's a constant. You be pushed off, you climb back up.
@@ -1978,13 +1984,19 @@ You lying down?
 No, I'm sitting.
 
 [02:01:43] Gary E. Schwartz:  
-You're sitting down. Okay. I met a family, a physician and his wife, and they have some deceased relatives who, of course, I've never met and know virtually nothing about. When I met this family, because of their deep interest in this work, what I did was, in their presence, since they know about John Edward and are very interested in this research, I invited Susy to contact their deceased relatives and bring them to Janet in Missouri, St. Louis, Missouri. What I then told them was: this was on Friday that I did this. On Monday morning, I emailed Janet and asked and told Janet that I had met a family who had some deceased loved ones and that I had invited Susy to bring them to her. Janet was then to contact Susy and to ask Susy to then invite these people to come to Janet. Janet then received information from the deceased people and mailed this information to me. Now, of course, when it came to me, I had no idea whether any of it applied to the family or not.
+You're sitting down. Okay. I met a family, a physician and his wife, and they have some deceased relatives who, of course, I've never met and know virtually nothing about. When I met this family, because of their deep interest in this work, what I did was, in their presence, since they know about John Edward and are very interested in this research, I invited Susy to contact their deceased relatives and bring them to Janet in Missouri, St. Louis, Missouri. What I then told them was: this was on Friday that I did this. On Monday morning, I emailed Janet and asked and told Janet that I had met a family who had some deceased loved ones and that I had invited Susy to bring them to her. Janet was then to contact Susy and to ask Susy to then invite these people to come to Janet. Janet then received information from the deceased people and mailed this information to me. Now, of course, when it came to me, I had no idea whether any of it applied to the family or not, right?
 
 [02:03:04] Art Bell:  
-Right. Right. Of course.
+Right. Of course.
 
 [02:03:05] Gary E. Schwartz:  
-I then passed the email from Janet, from Susy, from these deceased people onto the doctor. And this doctor went through the material, and he emailed me back. Literally, I mean, I got on email a half hour before your show was to begin, and lo and behold, there was his email. And his email started off with a title that said something to the effect that Janet and Susy were more accurate than his tax accountant. And he went out to describe all the information that Janet had written in her email that precisely described his father, his deceased father, and other details about their deceased relatives. And I would say, does the accuracy, if I was scoring it from what he described, was probably close to 90%.
+I then passed the email from Janet, from Susy, from these deceased people onto the doctor.
+
+[02:03:14] Art Bell:  
+And?
+
+[02:03:15] Gary E. Schwartz:  
+This doctor went through the material, and he emailed me back. Literally, I mean, I got on email a half hour before your show was to begin, and lo and behold, there was his email. And his email started off with a title that said something to the effect that Janet and Susy were more accurate than his tax accountant. And he went out to describe all the information that Janet had written in her email that precisely described his father, his deceased father, and other details about their deceased relatives. And I would say, does the accuracy, if I was scoring it from what he described, was probably close to 90%.
 
 [02:04:02] Art Bell:  
 Holy smokes!

@@ -653,7 +653,19 @@ Precisely, yes.
 Just from what the children have said, they go to a place which they describe as heaven, and they're with other beings, and they're taken care of, and there is some kind of planning process. The children describe how they, with- working with someone else, they chose their present parents.
 
 [01:09:30] Art Bell:  
-Oh, yeah. Yeah. No, I've heard that before. That they get to literally choose their parents.
+Oh, ho.
+
+[01:09:31] Carol Bowman:  
+Yeah.
+
+[01:09:32] Art Bell:  
+Yeah, I- No, I've heard that before. That they
+
+[01:09:34] Carol Bowman:  
+Yeah.
+
+[01:09:34] Art Bell:  
+Get to literally choose their parents.
 
 [01:09:36] Carol Bowman:  
 Right, and this is what the children say, quite matter-of-factly, "Oh, I'm so glad I chose you as my parent." And I think most people in the West would completely dismiss this as some cute little thing their child is saying, when in fact they mean this quite literally - that they do remember choosing. You had Michael Newton on your program as a guest, recently.
@@ -1337,7 +1349,13 @@ Of course.
 Yeah. So-
 
 [02:12:07] Art Bell:  
-A child is like- you know, I'll get slapped for the comparison, but it's like an animal. They want to please you, and if you tell them something like that, they're going to try and please you. They're going to try to adjust their little brains
+A child is like- you know, I'll get slapped for the comparison, but it's like an animal. They want to please you.
+
+[02:12:15] Carol Bowman:  
+Mm-hmm.
+
+[02:12:15] Art Bell:  
+And if you tell them something like that, they're going to try and please you. They're going to try to adjust their little brains
 
 [02:12:23] Carol Bowman:  
 Mm-hmm.

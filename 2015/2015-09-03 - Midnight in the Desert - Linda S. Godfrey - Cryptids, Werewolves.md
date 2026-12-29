@@ -167,10 +167,10 @@ Exactly, exactly. And a few of them knew one another, but most of them didn't. T
 Folklore mostly doesn't have you calling the cops. You might make note of it. You might write about it, but you don't call the cops.
 
 [00:24:27] Linda S. Godfrey:  
-Exactly. Yeah. And the other thing was, if you're a hoaxer, you don't usually call the cops because who, knowing that they're committing fraud, are going to call the local officials and leave their handy information to be tracked down and charged with fraud? No.
+Exactly. Yeah. And the other thing was, if you're a hoaxer, you don't usually call the cops because who, knowing that they're committing fraud, are going to call the local officials and leave their handy information to be tracked down and charged with fraud, or-
 
 [00:24:43] Art Bell:  
-And you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time, you know.
+No, and I- you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time, you know.
 
 [00:25:03] Linda S. Godfrey:  
 Yeah, and that's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
@@ -1448,22 +1448,40 @@ No, it's the last name of the gentleman that it's a werewolf story.
 Okay.
 
 [02:08:54] Caller 11 (James):  
-And there was a gentleman that there's a town called Darbydale. A lot of people will call it a bigfoot, but it's not because they don't know. Anyways, the remnants of his home, which is brought from Eastern Europe, you can still see a couple of pylons that are in the creek. It's called Hell's Branch. And what ended up happening was a bunch of the people started dying. Well, they figured it out that it was Willy Berger, and they destroyed his home. So most of the homes along the river have parts of his old castle.
+And there was a gentleman that there's a town called Darbydale. A lot of people will call it a bigfoot, but it's not because they don't know. Anyways, the remnants of his home, which is brought from Eastern Europe, you can still see a couple of pylons that are in the creek. It's called Hell's Branch. And what ended up happening was a bunch of the people started dying. Well, they figured it out that it was Willy Berger, and they destroyed his home. So most of the homes along the river have parts of his old castle as their foundation.
 
 [02:09:33] Art Bell:  
-So you're telling me, okay, you're telling me this is a guy named Willy Berger.
+So you're telling me, you're- okay, you're telling me this is a guy named Willy Berger.
 
 [02:09:37] Caller 11 (James):  
 Yeah.
 
 [02:09:37] Art Bell:  
-Right. Okay. And he transformed into what?
+Right.
+
+[02:09:38] Caller 11 (James):  
+Yeah.
+
+[02:09:38] Art Bell:  
+Okay. And
+
+[02:09:38] Caller 11 (James):  
+Yeah.
+
+[02:09:38] Art Bell:  
+he transformed into what?
 
 [02:09:41] Caller 11 (James):  
 Into a werewolf.
 
 [02:09:42] Art Bell:  
-Into a werewolf. And killing people.
+Into a werewolf.
+
+[02:09:42] Caller 11 (James):  
+Anyway, so-
+
+[02:09:43] Art Bell:  
+And killed people.
 
 [02:09:45] Caller 11 (James):  
 Yeah, and so he was killed. They shoved a rock in his mouth, and there's a cemetery called Woolyberger Cemetery. After that, it's not Willie, it's Wooly. Wooly, I'm sorry.

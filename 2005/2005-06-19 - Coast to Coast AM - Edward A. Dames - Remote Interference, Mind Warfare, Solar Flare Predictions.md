@@ -1804,7 +1804,13 @@ Yeah, it's a very good point. We're not going to be flying shuttles very much lo
 Well, I mean that's what the old SS-18 is doing now. It's launching because it's the shuttle can. It's launching our satellites for us. The booster is the rocket is still in the inventory, so it's putting up satellites now because the space shuttle is not dependable.
 
 [01:48:37] Art Bell:  
-You really are absolutely right. And what you're saying is going to happen then is going to happen in the limited life of the shuttle yet, and so that means, soon. That means pretty soon, within the next few years, even.
+You really are absolutely right. And what you're saying is going to happen then is going to happen in the limited life of the shuttle yet, and so that means, soon.
+
+[01:48:48] Edward A. Dames:  
+We're close. Very close.
+
+[01:48:49] Art Bell:  
+That means pretty soon, within the next few years, even.
 
 [01:48:54] Edward A. Dames:  
 Correct. Correct.

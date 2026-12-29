@@ -1013,16 +1013,10 @@ Were you a pretty hyperactive teenage girl?
 Hyperactive? No, actually, I was very calm.
 
 [00:57:03] Art Bell:  
-Well, I mean, inner emotions boiling. Yeah,
+Well, I mean, inner, inner, inner emotions boiling.
 
 [00:57:06] Caller 12:  
-I,
-
-[00:57:06] Art Bell:  
-Yeah.
-
-[00:57:07] Caller 12:  
-I was probably yeah. As yeah.
+Yeah, I- yeah, I was probably, yeah. As- yeah.
 
 [00:57:09] Art Bell:  
 Well, there's been a lot of studies about teenage girls. I'm telling you, they project things, and so that it may have been that, or it may be that you were very lucky not to have gone out there
@@ -2889,10 +2883,10 @@ Yes.
 And you actually got to clap your hands to make some noise before it did that.
 
 [02:21:53] Art Bell:  
-Yes.
+That- yes.
 
 [02:21:53] Caller 31:  
-Yes. That thing was doing that, and there was nobody clapping. You know, the hands or making such noise. And when he came out the door, a side door which was not within my vantage point, you know, from behind.
+I said that thing was doing that, and there was nobody clapping, you know, the hands or making any such noise. And when he came out the door, a side door which was not within my vantage point, you know, from behind.
 
 [02:22:03] Art Bell:  
 Right.

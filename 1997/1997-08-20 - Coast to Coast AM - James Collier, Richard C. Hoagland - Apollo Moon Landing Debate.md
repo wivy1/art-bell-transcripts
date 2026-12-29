@@ -201,6 +201,12 @@ But he did say that God said, "Here's what ought to happen in this kind of a cas
 [00:19:19] Danuta Soderman:  
 Well, because the Bible does say that.
 
+[00:19:22] Art Bell:  
+I know it, but what concerns me, Danuta -
+
+[00:19:22] Danuta Soderman:  
+I mean, let's - let's be clear on that.
+
 [00:19:24] Art Bell:  
 I know that, but what concerns me is that somebody who takes every word as absolute gospel, no, pun intended. I guess I should say, is going to do something awful to somebody in the UFO community because of that.
 

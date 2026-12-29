@@ -2183,13 +2183,25 @@ Many possibilities to explain that. Generally, without trying to sound negative 
 That's right.
 
 [02:43:07] Nemo Hennessy:  
-So, the same way human beings give off energy, if it becomes, if you will, constipated, it actually can cause problems.
+So, the same way human beings give off energy, if it becomes, if you will, constipated,
+
+[02:43:12] Art Bell:  
+Yeah.
+
+[02:43:12] Nemo Hennessy:  
+It actually can cause problems.
 
 [02:43:14] Art Bell:  
+You bet.
+
+[02:43:14] Nemo Hennessy:  
 Flow of ki through the body,
 
+[02:43:16] Art Bell:  
+Absolutely.
+
 [02:43:16] Nemo Hennessy:  
-Absolutely, very positive.
+Very positive.
 
 [02:43:17] Art Bell:  
 So, you think of yourself as walking around and helping people?

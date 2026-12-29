@@ -2270,10 +2270,10 @@ Because I walk these people to the door.
 I know. It's wonderful. It's wonderful. People that have never done it don't know what they're missing.
 
 [02:33:38] Caller 9:  
-Oh, it's just, I'm truly, truly blessed. And I want to-
+Oh, it's just, I'm truly, truly blessed. And I want to- a lot of the credit goes actually to-
 
 [02:33:43] Sylvia Browne:  
-Incredible. Well, you can keep up the good work, honey.
+Well, you can keep up the good work, honey.
 
 [02:33:45] Caller 9:  
 A lot of the credit goes to both of you because, Art, you have so raised my awareness with your show.

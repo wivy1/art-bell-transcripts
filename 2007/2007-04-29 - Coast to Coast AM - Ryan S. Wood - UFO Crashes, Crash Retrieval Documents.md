@@ -553,7 +553,19 @@ That is certainly correct. I interviewed Colonel Corso many times, fortunately b
 Yeah, right. I think the short answer is yes. We have it's another whole book that I've been putting off, but I've been collecting information, tentatively titled "Purloined Progress." But the one that comes to mind that's mentioned in the Majestic Documents is a description of fiber optics in 1947, where it wasn't patented until 1954. And this is not to demean the importance and value of all the hardworking engineers and scientists that further developed fiber optics to bring it to the point it is today, or the laser, or the integrated circuit, or night vision goggles, or the host of other technologies that are suspect. There's loads of hard work that went into making those all happen from our terrestrial point of view. But the seed, the kernel, the starting point, the aha moment has its origin in viewing the future and seeing the alien artifact in essence, and that's all it takes. Really, sometimes is to know something is possible.
 
 [01:18:46] Art Bell:  
-That's right. Oh no, that's absolutely correct. It is the idea, and from there away you go.
+That's right.
+
+[01:18:47] Ryan S. Wood:  
+And-
+
+[01:18:47] Art Bell:  
+Oh no, that's absolutely correct.
+
+[01:18:49] Ryan S. Wood:  
+And, and-
+
+[01:18:49] Art Bell:  
+It is the idea, and from there away you go.
 
 [01:18:52] Ryan S. Wood:  
 That's right. And so I think there are a lot of reverse engineered technologies that are in the marketplace today, and they're important.
@@ -799,7 +811,13 @@ I know.
 You know, it's interesting, but it's it doesn't push things forward really. If, on the other hand, you've got somebody who's been in the military, been involved in a crash retrieval, or been involved with a hands-on something or another, you've got another story entirely,
 
 [01:48:02] Ryan S. Wood:  
-Right? Yeah, anybody that had you know been on a Moon Dust operation or a Blue Fly operation, or a military crash retrieval, those are the people that would be very interesting to hear from, even anonymously. You've been doing this for long, long time, and your listening audience has been you know had the opportunity to send you information in the mail endlessly.
+Right? Yeah, anybody that had you know been on a Moon Dust operation or a Blue Fly operation,
+
+[01:48:11] Art Bell:  
+Right.
+
+[01:48:12] Ryan S. Wood:  
+Or a military crash retrieval, those are the, the people that would be very interesting to hear from, even anonymously. You've been doing this for long, long time, and your listening audience has been you know had the opportunity to send you information in the mail endlessly.
 
 [01:48:36] Art Bell:  
 All my adult life, Ryan,

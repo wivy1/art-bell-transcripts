@@ -1178,19 +1178,25 @@ Well, you know, if you talk about the real Roswell cases, described for example 
 Yes.
 
 [01:21:59] Stanton Friedman:  
-Nonsense, or going to a reunion on Showtime. At least half of it was right, but half of it was wrong too. For what's the term?
+Nonsense, or going to a reunion on Showtime. At least half of it was right, but half of it was wrong too. For what's the term? Dramatic license?
 
-[01:22:06] Art Bell:  
-Dramatic license. Yes.
+[01:22:08] Art Bell:  
+Yes. Yes.
 
 [01:22:09] Stanton Friedman:  
-Yes. You know, it was even shot in Arizona instead of New Mexico.
+You know, it was even shot in Arizona instead of New Mexico.
 
 [01:22:13] Art Bell:  
-Well, that's all right. Trump was destroyed. It was shot in Arizona as well in Mars Attacks. You recall, same Trump destroyed.
+Well, that's all right. Pahrump was destroyed. It was shot in Arizona as well in Mars Attacks. You'll recall seeing Pahrump destroyed.
+
+[01:22:19] Stanton Friedman:  
+Oh, that's right.
+
+[01:22:21] Art Bell:  
+That was-
 
 [01:22:21] Stanton Friedman:  
-Right, but you know what I'm saying-that there is the fictional account. I just read something on the internet again. Somebody was quoting Sarah McClendon.
+But you know what I'm saying-that there is the fictional account. I just read something on the internet again. Somebody was quoting Sarah McClendon.
 
 [01:22:29] Art Bell:  
 You know, oh yes, reporter,

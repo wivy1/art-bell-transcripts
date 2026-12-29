@@ -35,7 +35,7 @@ Oh, it's the only way to go. Only way to go. Yep. Hey, I've been driving for abo
 Oh, that makes- yeah.
 
 [00:26:44] Caller 1 (Jay):  
-'Cause a lot of-
+You know, it's gonna cause a lot of-
 
 [00:26:45] Art Bell:  
 Absolutely makes sense, sir. Although I must say, even having said that, I've seen some loads going down the road. I bet a lot of other Americans have too. That look really suspicious with tarps-

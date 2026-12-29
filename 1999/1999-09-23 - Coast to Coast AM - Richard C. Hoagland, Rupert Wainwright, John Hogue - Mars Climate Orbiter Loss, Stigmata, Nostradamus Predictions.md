@@ -165,10 +165,10 @@ Well, it means the angle. Why? But-
 But the angle was established by the burn, right? So, was there too much burn or too little burn, or-
 
 [00:16:33] Richard C. Hoagland:  
-Too much? In other words, if you were slowing down too fast, you would dive deeper. But-
+It would have to be too much. In other words, if you were, if you were slowing down too fast, you would dive deeper. But I think it was an angle.
 
 [00:16:36] Art Bell:  
-I see an angle, right? Okay, I've got you.
+I see. Right. Okay, I've got you.
 
 [00:16:39] Richard C. Hoagland:  
 I think it was an angle, which is an attitude, meaning the spacecraft was skewed, so that it was actually shifting toward Mars as it was also slowing down.

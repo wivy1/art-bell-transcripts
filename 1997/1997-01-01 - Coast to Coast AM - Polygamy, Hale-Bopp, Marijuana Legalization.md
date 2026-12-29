@@ -253,16 +253,28 @@ Yeah, 940, actually.
 What is that anyway?
 
 [00:27:07] Art Bell:  
-I'm going to make a guess. I know that it's been there, and I think it's a countdown to a new format. It's a dramatic way to call attention to a change in a radio station format. That's only a guess.
+I'm going to make a guess. I know that it's been there, and I think it's a countdown to a new format. It's a dramatic way to call attention to a change in a radio station format.
+
+[00:27:21] Caller 5 (Waldron):  
+I see.
+
+[00:27:21] Art Bell:  
+That's only a guess.
 
 [00:27:24] Caller 5 (Waldron):  
 Huh? I could let you listen to it for a second if you'd like.
 
 [00:27:26] Art Bell:  
-Oh, that's all right. Okay. I don't need to do it. I know.
+Oh, that's all right.
+
+[00:27:27] Caller 5 (Waldron):  
+Okay.
+
+[00:27:28] Art Bell:  
+I don't need to do it. I know.
 
 [00:27:30] Caller 5 (Waldron):  
-I called three of my friends who are, you know, pretty smart. I mean, I'm six feet six. I've been around for a while, and we've never heard anything like this. We have no idea what it could be.
+I called three of my friends who are, you know, pretty smart. I mean, I'm sixty-six. I've been around for a while, and we've never heard anything like this. We have no idea what it could be.
 
 [00:27:37] Art Bell:  
 Well, that's what I'm going to lay my money on. All right.
@@ -319,13 +331,19 @@ I'm going to say this again, and I think I really mean it. If I had an alien arm
 Right?
 
 [00:30:50] Art Bell:  
-Capable of destroying entire cities. And I studied our planet for a while and watched our behavior. Day to day, I'd put the mother saucers over the cities, and I'd blow them to smithereens. Yeah.
+Capable of destroying entire cities. And I studied our planet for a while and watched our behavior. Day to day, I'd put the mother saucers over the cities, and I'd blow them to smithereens.
+
+[00:31:08] Caller 6 (Les):  
+Uh-huh.
+
+[00:31:09] Art Bell:  
+Yeah.
 
 [00:31:10] Caller 6 (Les):  
-Yes. Well, that yeah. Now that would be like they would actually be studying us for a while, but if, let's say, that the companion they call it. But I mean, what kind of-
+Yes. Well, that yeah. Now that would be like they would actually be studying us for a while, but if, let's say, that the companion they call it.
 
-[00:31:18] Art Bell:  
-What kind of a conclusion do you think they would come to?
+[00:31:17] Art Bell:  
+But I mean, what kind of- what kind of a conclusion do you think they would come to?
 
 [00:31:22] Caller 6 (Les):  
 Either total domination, or they want our planet for some reason.
@@ -664,10 +682,10 @@ Yeah, that's true.
 Somebody, for example, arrested for bigamy, could challenge it.
 
 [00:48:09] Caller 11 (Robert):  
-Yeah, I would assume so. I mean, it is a federal law. It was used by Congress, like I said, too. It was used as a ploy when the Mormon Church announced the the and quit using the system of plural marriage. It was within a couple of years after that they were allowed statehood and allowed to continue on with their religion. They were actually the reason why they were there. And you might have somebody from Missouri check on this, but I believe up until 1976, it was legal to shoot Mormons on sight in that state. They were actually chased. Really,
+Yeah, I would assume so. I mean, it is a federal law. It was used by Congress, like I said, too. It was used as a ploy when the Mormon Church announced the the and quit using the system of plural marriage. It was within a couple of years after that they were allowed statehood and allowed to continue on with their religion. They were actually the reason why they were there. And you might have somebody from Missouri check on this, but I believe up until 1976, it was legal to shoot Mormons on sight in that state. They were actually chased out to Utah.
 
-[00:48:38] Art Bell:  
-Really?
+[00:48:37] Art Bell:  
+Really? Really?
 
 [00:48:39] Caller 11 (Robert):  
 Yes.
@@ -2440,10 +2458,16 @@ Okay. I wanted to bring one last thing up, very important about these so-called 
 But very importantly, in having taken very excellent-
 
 [01:46:29] Art Bell:  
-What is- wait, wait, wait, wait. What does Colona mean?
+What is Colo- wait, wait, wait, wait. What does Colona mean?
 
 [01:46:32] Caller 34:  
-I'm going to get to that. Thank you for asking a question.
+I'm going to get to that.
+
+[01:46:33] Art Bell:  
+Good.
+
+[01:46:33] Caller 34:  
+Thank you for asking a question.
 
 [01:46:34] Art Bell:  
 You're welcome.
@@ -3178,7 +3202,7 @@ Hi, Russ. This is Robert.
 Robert? Yes.
 
 [02:02:55] Caller 33 (Robert):  
-Getting disconnected from you. This is about the static electricity.
+Sorry about getting disconnected from you. This is about the, the, the static electricity.
 
 [02:03:02] Art Bell:  
 Oh yes, what happened?
