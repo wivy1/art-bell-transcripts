@@ -344,7 +344,13 @@ Kathy from Woodbridge.
 You know, it's funny. Today, I talked to one of my- another talk show host that I call often, and he said to me, first thing he says to me is, "Oh, you must be very happy now at nighttime." Now, think about how that sounded to all the viewers who are listening. What did he mean? Now, I knew he meant that Art Bell was on. He knew that I knew that, but not many other people know that.
 
 [00:32:07] Art Bell:  
-Not if you take the entire tri-state area's population. That's right. Yeah, come on, you know. This was on WABC, of course.
+Not if you take the entire tri-state area's population.
+
+[00:32:10] Caller 2 (Kathy):  
+That's right. Yeah, come on, you know.
+
+[00:32:13] Art Bell:  
+This was on WABC, of course.
 
 [00:32:15] Caller 2 (Kathy):  
 Thought I would let you know that. Now I usually-I don't know why-I find myself telling you about movies the last two times I've called, but there's a movie out. It's-it wasn't the greatest movie in the world, but it was interesting. It was Space Cowboys with Clint Eastwood. You probably didn't rent it yet.
@@ -3158,7 +3164,19 @@ And the writing, on these black suits, the writing was in, like, in a silver gli
 Did they? No, wait. The bodies. Can you remember what the faces looked like? I mean, was it like humans? Were there noses, mouths, ears?
 
 [02:41:17] Caller 33 (Deek Richards):  
-Humanoid. They were humanoid. Some of them were face down. Some of them were face down. You know, like you were walking and then you just plopped right down. Yeah. And I didn't get a real good look. Close of an inspection to where I was right down there, kneeling to them like picking up a stone. I was about 4 feet from them.
+Humanoid. They were humanoid. Some of them were face down. Some of them were face down. You know, like you were walking and then you just plopped right down.
+
+[02:41:25] Art Bell:  
+Yeah.
+
+[02:41:26] Caller 33 (Deek Richards):  
+And I didn't get a-
+
+[02:41:29] Art Bell:  
+Real good look.
+
+[02:41:29] Caller 33 (Deek Richards):  
+-that close of an inspection to where I was right down there, kneeling to them like picking up a stone. I was about 4 feet from them.
 
 [02:41:36] Art Bell:  
 All right. All right.

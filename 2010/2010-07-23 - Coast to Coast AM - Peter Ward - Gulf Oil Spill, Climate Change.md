@@ -984,7 +984,25 @@ I don't want to go anywhere there. That's such a load of crap. Well, I've been t
 Yeah. Okay, you know, except for the last part, I don't know about Alex Jones, but perhaps somebody of I don't know some credentialed person who is in disagreement with you on the scientific facts, if we can find such a person.
 
 [02:20:35] Peter Ward:  
-Oh, I could do that. I mean, that sounds great. Sure. But, you know, that was a screed, and yeah, I don't want to do that.
+Oh, I could do that.
+
+[02:20:35] Art Bell:  
+That-
+
+[02:20:36] Peter Ward:  
+I mean, that sounds great.
+
+[02:20:37] Art Bell:  
+Yeah, that'd-
+
+[02:20:38] Peter Ward:  
+But, but-
+
+[02:20:38] Art Bell:  
+Sure.
+
+[02:20:39] Peter Ward:  
+You know, that was a screed, and yeah, I don't want to do that.
 
 [02:20:42] Art Bell:  
 I know. I know. Well, I said anybody who disagrees, fine, lay it on. I you know, I think he kind of destroyed his own case, and I'm not suggesting that governments are not using this in the way that governments use any problem, because they are. But whether or not you know, he stopped by saying global warming is ridiculous, and he gave us nothing beyond that. You know, he launched into the political side of things after that. So it's too bad. But if we get a credentialed person who would like to disagree with you, then I would think it might be of some interest.

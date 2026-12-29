@@ -77,7 +77,19 @@ No kidding.
 And so I tend to have people sort of out on the edge on the air, and that's just the way it is. And there's a lot of reaction to it. And you're a pretty controversial guy. You know that yourself, right?
 
 [00:07:18] Bob Larson:  
-Yes, I do. In fact, I remember you making that kind of a comment in your book, The Art of Talk, which someone was kind enough to send me, and I did a quick read on. You mentioned that about people making waves. That's right. That that you know, if you're not making some waves out there, you're not making a significant impact on your world. You're not making anybody upset.
+Yes, I do. In fact, I remember you making that kind of a comment in your book, The Art of Talk, which someone was kind enough to send me, and I did a quick read on.
+
+[00:07:26] Art Bell:  
+Oh.
+
+[00:07:26] Bob Larson:  
+You mentioned that about people making waves.
+
+[00:07:29] Art Bell:  
+That's right.
+
+[00:07:29] Bob Larson:  
+And that, that, you know, if you're not making some waves out there, you're not making a significant impact on your world. You're not making anybody upset.
 
 [00:07:36] Art Bell:  
 That's right. I don't make them just for the sake of making them, but I like things that are out on the edge. And if that's the way it is, and it's a natural thing, then fine. And that's what this is. I first explored exorcism other than the movie, The Exorcist, with Father Malachi Martin. Have you heard of him?
@@ -173,13 +185,25 @@ But in many cases, I will have people as they describe demons all the way from f
 That's right.
 
 [00:16:33] Bob Larson:  
-With no visible expression. That's right. Almost formless. That's right. It's just it'll be hovering over in a corner somewhere.
+With no visible expression.
+
+[00:16:35] Art Bell:  
+That's right.
+
+[00:16:35] Bob Larson:  
+Almost formless.
+
+[00:16:36] Art Bell:  
+That's right.
+
+[00:16:37] Bob Larson:  
+But it's just, it'll be hovering over in a corner somewhere.
 
 [00:16:39] Art Bell:  
-Exactly. Watching them.
+Exactly.
 
 [00:16:40] Bob Larson:  
-Oh yeah.
+Watching them. Oh yeah.
 
 [00:16:41] Art Bell:  
 And you think these are now? What specifically is a demon?
@@ -1529,7 +1553,7 @@ Yes.
 Well, it has been. You know, I should like to say a pleasure to have you on. You've been incredible to have on the air, and I would like to have you back again. And I would like to also ask that the next time you come, can you bring longer segments?
 
 [02:02:54] Bob Larson:  
-I can bring longer segments that will truly raise the hair on your neck. Absolutely. And I'll tell you what, I'm thrilled to be with you. I've admired your work for years, Art. You and I don't agree in everything.
+I can bring longer segments that will truly raise the hair on your neck. Absolutely. And I'll tell you what a thrill it has been with you. I've admired your work for years, Art. You and I don't agree in everything.
 
 [02:03:07] Art Bell:  
 No, no.
@@ -1820,7 +1844,13 @@ Like the Mayan calendar coming to close. Yeah, I don't know. I only know that I 
 Is it all? I've often wondered though, is it all part of a long-term evolutionary cycle of our development on this planet as we move through these various stages of our galaxy?
 
 [02:21:52] Art Bell:  
-Look what they're finding half a mile below the ocean near Cuba. All right, it's amazing. Now think about it for a moment. Maybe that means that there was another civilization on this Earth at one time, and we're just now discovering the remnants of it. People have frequently said, "Oh, that couldn't be." If there was another civilization, you know, where are the roads? Where are the buildings? Guess what? Maybe we just found some. Yeah. So it may be that humans, or that, excuse me, life comes and goes.
+Look what they're finding half a mile below the ocean near Cuba. All right, it's amazing. Now think about it for a moment. Maybe that means that there was another civilization on this Earth at one time, and we're just now discovering the remnants of it. People have frequently said, "Oh, that couldn't be." If there was another civilization, you know, where are the roads? Where are the buildings? Guess what? Maybe we just found some.
+
+[02:22:24] Caller 9 (Kevin):  
+Yeah.
+
+[02:22:24] Art Bell:  
+So it may be that humans, or that, excuse me, life comes and goes.
 
 [02:22:30] Caller 9 (Kevin):  
 Yeah, and to be that deep, it must have been there quite a while ago. Because the oceans 12,000 years ago were 100 feet lower.

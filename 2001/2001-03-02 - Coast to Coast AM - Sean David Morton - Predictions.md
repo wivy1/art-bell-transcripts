@@ -1394,7 +1394,13 @@ Oh God, you're scaring the hell out of me.
 I try not to.
 
 [02:17:58] Caller 2 (Christopher):  
-Well, I tell you what. What scares me about it is it rings so true. One thing I'll say briefly, Art, is you got if your flu is still hanging in there, you know the old remedy of chicken soup and lemon hot toddy.
+Well, I tell you what. What scares me about it is it rings so true.
+
+[02:18:05] Sean David Morton:  
+Thank you.
+
+[02:18:06] Caller 2 (Christopher):  
+One thing I'll say briefly, Art, is you got if your flu is still hanging in there, you know the old remedy of chicken soup and lemon hot toddy.
 
 [02:18:14] Art Bell:  
 Oh yes, I'm doing all that.

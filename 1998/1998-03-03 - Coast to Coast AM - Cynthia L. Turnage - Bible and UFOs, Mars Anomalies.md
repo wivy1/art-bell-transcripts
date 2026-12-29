@@ -470,7 +470,13 @@ It's on its way back. I've calculated when it'll be here, 2060 AD. That's based 
 Well, I won't be here. Well, I might be. Actually, you know, I had a doctor on the other night who said if we can all hang in there another 30 years, and he's a scientist, full M.D., that we will be immortal, virtually immortal.
 
 [00:22:49] Cynthia L. Turnage:  
-Well, I believe that because you know they've been talking about the immortality gene and cancer and trying to use that to immortalize cells. I can tell you one even better than that though. A guy here in Texas went over to Iraq before things got too hot to go over there. He dug up a clay tablet. The clay tablet had a little vial in it, and it said on it, "From the abode of a god or house of a god." He took the little vial and brought it back to the United States and tested this liquid that was in it, and he had to use a dark field microscope. But it had these little cross-like, tiny little things. I call them nanobots. They were so tiny; they're little machines. Yes. And he discovered that those, if you ingest them, they repair your DNA on a cellular level.
+Well, I believe that because you know they've been talking about the immortality gene and cancer and trying to use that to immortalize cells. I can tell you one even better than that though. A guy here in Texas went over to Iraq before things got too hot to go over there. He dug up a clay tablet. The clay tablet had a little vial in it, and it said on it, "From the abode of a god or house of a god." He took the little vial and brought it back to the United States and tested this liquid that was in it, and he had to use a dark field microscope. But it had these little cross-like, tiny little things. I call them nanobots. They were so tiny; they're little machines.
+
+[00:23:29] Art Bell:  
+Yes.
+
+[00:23:29] Cynthia L. Turnage:  
+And he discovered that those, if you ingest them, they repair your DNA on a cellular level.
 
 [00:23:35] Art Bell:  
 Well, that is the promise, Cynthia, of nanotechnology.
@@ -512,7 +518,25 @@ Oh, okay.
 You think he'd be up for doing that?
 
 [00:24:34] Cynthia L. Turnage:  
-Yeah, he probably will. Let me tell you about heaven, though. You wanted to know how, why I think that Nibiru is heaven. Yes. First of all, if you study Mesopotamian text, it's sometimes referred to as the kingdom of the heavens, and if you take the Bible and you look at its literal form, when it's talking about the kingdom of God or the kingdom of heaven,
+Yeah, he probably will. Let me tell you about heaven, though. You wanted to know how, why I think that-
+
+[00:24:40] Art Bell:  
+Nibiru.
+
+[00:24:40] Cynthia L. Turnage:  
+Nibiru is heaven.
+
+[00:24:41] Art Bell:  
+Yes.
+
+[00:24:41] Cynthia L. Turnage:  
+First of all, if you study Mesopotamian text,
+
+[00:24:44] Art Bell:  
+Yes.
+
+[00:24:45] Cynthia L. Turnage:  
+It's sometimes referred to as the kingdom of the heavens, and if you take the Bible and you look at its literal form, when it's talking about the kingdom of God or the kingdom of heaven,
 
 [00:24:57] Art Bell:  
 Right.
@@ -1094,7 +1118,13 @@ Hi.
 Hi.
 
 [00:58:43] Caller 1 (Laura):  
-This is Laura in Eugene. I'm just calling to. Usually, I've never called your show before. I listen to you every night, but this is actually upsetting me. The things I just wanted to clarify a couple of things for her. Sure. Number one, you can see stars in space. I don't know who told her that or where she got that, but that's one of the reasons that we build telescopes on mountains is because our atmosphere interferes with our collection of starlight.
+This is Laura in Eugene. I'm just calling to. Usually, I've never called your show before. I listen to you every night, but this is actually upsetting me. The things I just wanted to clarify a couple of things for her.
+
+[00:58:57] Art Bell:  
+Sure.
+
+[00:58:58] Caller 1 (Laura):  
+Number one, you can see stars in space. I don't know who told her that or where she got that, but that's one of the reasons that we build telescopes on mountains is because our atmosphere interferes with our collection of starlight.
 
 [00:59:13] Art Bell:  
 Now that's very good point, Cynthia. We go up high on mountains to lessen the atmosphere. What about that?
@@ -1400,7 +1430,16 @@ Yes, I do know about it, and I'm writing a book about the Hebrew temple and the 
 Yeah, according to what they said, it may have been also a transmitter too.
 
 [01:10:52] Cynthia L. Turnage:  
-Yes, it was. It was a transmitter, and I bring that out in my books. I talk about that extensively because this all ties into what's going on in the Middle East. Because when the Jews rebuild that temple over there, that is to be used in conjunction with the spaceport that was in the Sinai. Yeah. And they talk to God with that Ark. That's how they communicate with Him. That's how the high priest could go in there and ask God questions and then come out with answers. Wow!
+Yes, it was. It was a transmitter, and I bring that out in my books. I talk about that extensively because this all ties into what's going on in the Middle East. Because when the Jews rebuild that temple over there, that is to be used in conjunction with the spaceport that was in the Sinai.
+
+[01:11:07] Art Bell:  
+Yeah.
+
+[01:11:08] Cynthia L. Turnage:  
+And they talk to God with that Ark. That's how they communicate with Him. That's how the high priest could go in there and ask God questions and then come out with answers.
+
+[01:11:15] Art Bell:  
+Wow!
 
 [01:11:15] Caller 4 (Tom):  
 And I also know that there was some ancient, you know, drawings of the Hebrews when they was carrying the ark, showing them carrying the ark with bolts of lightning, which jumping out of the ark, destroying their enemies in front of them.

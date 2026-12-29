@@ -1432,10 +1432,16 @@ Great, and there was an elementary school teacher there that requested of the ma
 I think we all ought to be requesting an investigation.
 
 [02:58:10] Art Bell:  
-No, no kidding, no kidding. All right, first-time caller line, you're on the air with William Thomas. Hi. Hello.
+No, no kidding, no kidding. All right, first-time caller line, you're on the air with William Thomas. Hi.
+
+[02:58:17] Caller 7 (Anna):  
+Hello?
+
+[02:58:18] Art Bell:  
+Hello.
 
 [02:58:19] Caller 7 (Anna):  
-First-time caller.
+First-time caller?
 
 [02:58:20] Art Bell:  
 Yep.
@@ -1447,7 +1453,7 @@ Oh, that's me.
 That's you.
 
 [02:58:22] Caller 7 (Anna):  
-Hi.
+Hi. My name is-
 
 [02:58:23] Art Bell:  
 Where- where are you, dear?

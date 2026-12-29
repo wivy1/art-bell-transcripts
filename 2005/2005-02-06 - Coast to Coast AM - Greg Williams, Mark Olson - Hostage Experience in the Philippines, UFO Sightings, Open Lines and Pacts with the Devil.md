@@ -957,7 +957,13 @@ Yeah, that's fine.
 And she said he came up, and he mentioned there's something going on down at the antenna. She said he was like in a panic, and she wouldn't further elaborate. I went into this. This was that after of the incident I'm going to tell you about. I went to the administrative building, and I had learned at that date that antenna was going to be hooked up with radio telescopes all around the world. And when they had made the connections, it was going to effectively, you would have a telescope twice the diameter of the Earth. So I think. So what happened was, looking back on it now, I think it was taken out by the extraterrestrials for whatever reason. This was going to be used. I had spoken to one of the radio telescope astronomers, and he says that they also used it at that time to track Russian submarines. It had a dual purpose for these antennas.
 
 [01:15:26] Art Bell:  
-Well, it is true that you can put telescopes together and obtain you know a much larger than life picture by magnitudes as you hook them up. That's true. So you think something stepped in and you saw the proof? You saw something like a laser beam that cut through these steel beams.
+Well, it is true that you can put telescopes together and obtain you know a much larger than life picture
+
+[01:15:35] Caller 3 (Bill):  
+Yes.
+
+[01:15:36] Art Bell:  
+By magnitudes as you hook them up. That's true. So you think something stepped in and you saw the proof? You saw something like a laser beam that cut through these steel beams.
 
 [01:15:47] Caller 3 (Bill):  
 Well, no, I didn't see. You see what I -

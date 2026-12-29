@@ -123,7 +123,13 @@ Well, let's try this. If you were to be in charge of positioning FEMA resources 
 I put them all along the Gulf Coast as well as the Central Plains.
 
 [00:16:07] Art Bell:  
-And the Central Plains would be flooded areas, mostly. Okay.
+And the Central Plains would be flooded areas, mostly, or-
+
+[00:16:10] Evelyn Paglini:  
+Correct.
+
+[00:16:11] Art Bell:  
+Okay.
 
 [00:16:12] Evelyn Paglini:  
 Yeah. Yeah. You've got some major flooding there, and as well as the northern part of California. I don't like the dams and the levees I'm seeing.
@@ -1391,10 +1397,16 @@ Yes.
 Basic events.
 
 [01:57:39] Art Bell:  
-Yes, it's part of what I call the quickening. Yeah.
+Yes, it's part of what I call the quickening.
 
 [01:57:41] Richard C. Hoagland:  
-Sure. Have you noticed, for instance, that people seem to be more and more unable to lie? It's kind of like that Jim Carrey movie. They will blurt out. Look at the Don Imus thing. All right. Look at what happened with Al Sharpton a few days ago.
+Yeah.
+
+[01:57:41] Art Bell:  
+Sure.
+
+[01:57:41] Richard C. Hoagland:  
+Have you noticed, for instance, that people seem to be more and more unable to lie? It's kind of like that Jim Carrey movie. They will blurt out. Look at the Don Imus thing. All right. Look at what happened with Al Sharpton a few days ago.
 
 [01:58:00] Art Bell:  
 Oh yes.
@@ -1421,10 +1433,16 @@ Yeah, I hear you've got an actual email address now.
 Well, you know, I wanted to stay with boxes because I wanted to give people a little incentive to actually really want to communicate, not just nonsense. But so many people are so lazy these days; it's so easy to touch a button and send it electronically. So we do have an Enterprise Mission website address, email address on the website. Yes.
 
 [01:59:53] Art Bell:  
-Okay. Good. Now, before we get the call, I'm even willing to concede, Richard, that well,
+Okay. Good. Now-
+
+[01:59:55] Richard C. Hoagland:  
+Before we get the call-
+
+[01:59:55] Art Bell:  
+I'm even- I'm even willing to concede, Richard, that-
 
 [01:59:59] Richard C. Hoagland:  
-I don't want you to concede what you don't get. So let me try.
+Well, I don't want you to concede what you don't get. So let me try.
 
 [02:00:01] Art Bell:  
 No, no, I do get it. I'm willing to concede that these effects may be connected to even human behavior.

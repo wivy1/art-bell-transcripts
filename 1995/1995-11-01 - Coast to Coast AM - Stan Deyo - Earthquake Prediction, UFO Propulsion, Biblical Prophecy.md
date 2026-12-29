@@ -1214,7 +1214,7 @@ That's correct.
 Well, what helped the economy get out of the depression?
 
 [01:10:32] Art Bell:  
-What depression? Who's- who's the-
+What depression? Whose- whose econ-
 
 [01:10:33] Caller 13 (Pam):  
 '30s, 1930s. Was World War II, right?

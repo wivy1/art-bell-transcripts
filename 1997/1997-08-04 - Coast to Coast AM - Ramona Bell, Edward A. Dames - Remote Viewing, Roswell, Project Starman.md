@@ -749,7 +749,19 @@ That's correct.
 These people occasionally bumped into things while you were targeting obvious military targets, intelligence targets of various sorts, hardware, enemies of the U.S. Whatever they would encounter other things, wouldn't they? Things that you didn't want them encountering.
 
 [01:14:39] Ed Dames:  
-One of the most common things was glowing objects. As you might guess, a lot of our targets were, let's say, foreign submarines, submarine boomers, Soviet boomers, represented a big threat to this country.
+One of the most common things was glowing objects. As you might guess, a lot of our targets were, let's say, foreign submarines,
+
+[01:14:48] Art Bell:  
+Okay.
+
+[01:14:48] Ed Dames:  
+Submarine boomers,
+
+[01:14:49] Art Bell:  
+Sure.
+
+[01:14:49] Ed Dames:  
+Soviet boomers, represented a big threat to this country.
 
 [01:14:53] Art Bell:  
 Sure,

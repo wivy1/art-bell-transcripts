@@ -799,7 +799,13 @@ All right.
 They probably didn't need to talk to the plant. They could just probably think about it.
 
 [01:13:19] Art Bell:  
-I'm going to take you back to an easier one, and we'll come back to this. You recently wrote a sort of indictment of paranormal reality TV on your website, calling it on reality TV, listing a bunch of points of disagreement and problems. What? Go ahead.
+I'm going to take you back to an easier one, and we'll come back to this. You recently wrote a sort of indictment of paranormal reality TV on your website, calling it
+
+[01:13:30] Loyd Auerbach:  
+Yeah.
+
+[01:13:31] Art Bell:  
+On reality TV, listing a bunch of points of disagreement and problems. What? Go ahead.
 
 [01:13:37] Loyd Auerbach:  
 You want? Well,
@@ -1024,10 +1030,10 @@ You could call it God. I mean, some people do call it God. I don't call it God. 
 The Grand Unified Field.
 
 [01:28:17] Loyd Auerbach:  
-Yeah, something connects us all. I mean, everything in the universe is connected. It's that sense of interconnectedness, which you know, it's kind of what entanglement's about. Quantum entanglement. Yes.
+Yeah, something connects us all. I mean, everything in the universe is connected. It's that sense of interconnectedness, which you know, it's kind of what entanglement's about. Quantum entanglement's about.
 
 [01:28:27] Art Bell:  
-Yes. Yes. Yes. It is. Do you have any thoughts? The whole concept of entanglement-I just-I can't wrap my mind around it. For two particles that are separated by the world, or you know, even up to the moon or out into space, doing the same thing at the same time without some form of communication just doesn't make sense to me. And yet, it's the truth.
+Yes. Yes. Yes. Yes. It is. Do you have any thoughts? The whole concept of entanglement-I just-I can't wrap my mind around it. For two particles that are separated by the world, or you know, even up to the moon or out into space, doing the same thing at the same time without some form of communication just doesn't make sense to me. And yet, it's the truth.
 
 [01:29:00] Loyd Auerbach:  
 Right. It doesn't make sense to us yet. You know, it may make sense to us down the road when physics is able to figure out how information transfers, if in fact there is a transfer of information, rather than just simply something else going on. And I don't know what that...
@@ -1378,10 +1384,22 @@ And found it was really interesting. Talking to one of my colleagues, Jim Matloc
 So, the idea, I believe, is to keep improving. As your soul comes back again and again, you're supposed to keep getting better, or at least that's the goal, right?
 
 [02:00:30] Loyd Auerbach:  
-Well, that's if you're going by the karmic idea, that's the idea of reincarnation. Yeah.
+Well, that's if you're going by the karmic idea, that's the idea of reincarnation.
+
+[02:00:34] Art Bell:  
+Yes.
+
+[02:00:34] Loyd Auerbach:  
+Yeah. That's right.
 
 [02:00:35] Art Bell:  
-Yes. That's your. And I always wondered how that works because there are no conscious memories of prior lives, in order to correct, right?
+Yes. Mm-hmm.
+
+[02:00:37] Loyd Auerbach:  
+That's your-
+
+[02:00:38] Art Bell:  
+And I always wondered how that works because there are no conscious memories of prior lives, in order to correct, right?
 
 [02:00:48] Loyd Auerbach:  
 Yeah, I'm with you on that. That's one of the things that's always puzzled me about that idea too. That you know that you're trying to relive your life. It only would mean it would have to mean that your unconscious is guiding you for certain actions that you consciously can't remember, but your unconscious can. And actually, if you can regress someone, you're tapping into the unconscious at that point anyway. So that would be an indicator that the unconscious does know something that the conscious doesn't.
@@ -1623,8 +1641,8 @@ That's true. Boy, is that true? All right. By the way, from Keith Rowland, my we
 [02:22:32] Loyd Auerbach:  
 There are tons of them, actually. Yeah.
 
-[02:22:33] Art Bell:  
-Yeah, `artbell.com`, and he's going to get them up there. I want to see him myself. I you know seeing somebody actually physically move something under controlled circumstances, it seems to me, would change your life forever. Kind of like seeing a UFO in person. You're not going to be the same after you've seen this.
+[02:22:32] Art Bell:  
+Art Bel- Yeah, `artbell.com`, and he's going to get them up there. I want to see 'em myself. I you know seeing somebody actually physically move something under controlled circumstances, it seems to me, would change your life forever. Kind of like seeing a UFO in person. You're not going to be the same after you've seen this.
 
 [02:22:56] Loyd Auerbach:  
 If you accept it, and let's face it, people will look at that like they've looked at UFOs and completely take that as oh yeah, that's just simply you know it's not really
@@ -1873,10 +1891,16 @@ Professor, I've got a theory. You willing to listen?
 Sure.
 
 [02:44:24] Art Bell:  
-You know, when you have a dream at night, even a pretty striking dream, if you don't either talk about it with somebody immediately or write it down, it quite quickly fades into the ether. And an hour or so after you're awake, you don't remember it even a little. Right.
+You know, when you have a dream at night, even a pretty striking dream, if you don't either talk about it with somebody immediately or write it down, it quite quickly fades into the ether. And an hour or so after you're awake, you don't remember it even a little. Right?
 
 [02:44:47] Loyd Auerbach:  
-Right. For most people. Right. For most people.
+Mm. Right.
+
+[02:44:48] Art Bell:  
+Okay.
+
+[02:44:48] Loyd Auerbach:  
+For most people. Right. For most people.
 
 [02:44:49] Art Bell:  
 Is it possible that when you're born, this caller said you're born with all this information from some prior life or prior lives, and is it not possible that as you grow up as a child, kind of like in a dream, you start forgetting all of this information that was in your little baby brain?
@@ -1963,10 +1987,16 @@ It sounds vaguely familiar, but
 Okay. He wrote a book called *The God Part of the Brain*.
 
 [02:50:30] Loyd Auerbach:  
-Oh, yeah. Okay. Okay.
+Oh, yeah, yeah, yeah.
+
+[02:50:30] Art Bell:  
+And it-
+
+[02:50:31] Loyd Auerbach:  
+Okay. Okay. Yeah.
 
 [02:50:31] Art Bell:  
-Yeah. Okay. His contention is that our brains provide us with the need with God and the need to worship because of our innate fear of, you know, our mortality.
+Okay. His contention is that our brains provide us with the need with God and the need to worship because of our innate fear of, you know, our mortality.
 
 [02:50:45] Loyd Auerbach:  
 Sure, sure, and that's you know, you can kind of go that way with anthropology too-that we have a need for divinity and a need for an afterlife because we don't want to think this is the end. But that doesn't necessarily, you know, saying that may be true, but that doesn't negate the possibility there actually is an afterlife.

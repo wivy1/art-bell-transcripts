@@ -236,7 +236,13 @@ Oh, you are.
 Yeah, and since you live near there, I was wondering what your thoughts are on the topic.
 
 [00:29:33] Art Bell:  
-What are my thoughts on the topic? Yes, they're going to be storing that nuclear waste just over the hill, as it were, from where I'm located. They're not due to really get started for a long time yet. You know, years, maybe a decade, really. But Well, I'd rather it wasn't there. Why? Would be that's my why.
+What are my thoughts on the topic? Yes, they're going to be storing that nuclear waste just over the hill, as it were, from where I'm located. They're not due to really get started for a long time yet. You know, years, maybe a decade, really. But Well, I'd rather it wasn't there.
+
+[00:29:52] Caller 6:  
+Why?
+
+[00:29:52] Art Bell:  
+Would be- that's my- well, why?
 
 [00:29:54] Caller 6:  
 Yeah.

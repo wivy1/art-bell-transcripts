@@ -796,7 +796,7 @@ One of the things that is interesting about the Japanese phenomenon, of course, 
 Okay, Chuck in Fairbanks, Alaska. You're on with Ralph Sawyer. Hi.
 
 [01:41:18] Caller 11 (Chuck):  
-Yeah. Yes, Ralph and Art. I just show you how far-reaching the effect of the Chinese are. I deal in mammoth ivory. I've talked to you before, Art, and I just got a friend come back from China, and it's like you were saying, Art, that a lot of the business that was situated, the whole mammoth ivory business, was situated in Hong Kong.
+Yeah. Yes, Ralph and Art. I- just to show you how far-reaching the effect of the Chinese are. I deal in mammoth ivory. I've talked to you before, Art, and I just got a friend come back from China, and it's like you were saying, Art, that a lot of the business that was situated, the whole mammoth ivory business, was situated in Hong Kong.
 
 [01:41:37] Art Bell:  
 They're all gone.

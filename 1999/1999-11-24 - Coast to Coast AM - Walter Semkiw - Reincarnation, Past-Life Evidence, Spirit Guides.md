@@ -325,7 +325,7 @@ Reading it, it gave me some insight as to how the aircraft functions, and it ind
 Well, the seven- the 767 that actually glided to a landing up there in your country.
 
 [00:33:26] Caller 4 (Eric):  
-Yeah. North of where I live.
+Yeah. North of where I live, matter of fact.
 
 [00:33:28] Art Bell:  
 You've got to- you've got to understand that- was it close to you?
@@ -388,13 +388,19 @@ And then I got a million newspaper stories faxed to me, so I know it's absolutel
 But they're saying that once they, they without the auxiliary power, there's this ram turbine that you use to give you at least minimal control of the air surfaces, and if he had turned on the auxiliary power, it would have given control on the flaps. And without it, it probably would have had his flaps locked upwards.
 
 [00:35:26] Art Bell:  
-I understand. Yeah, I understand. They made a movie, and I really would like to get a copy of that movie.
+I understand. Yeah, I understand. They made a movie.
+
+[00:35:29] Caller 4 (Eric):  
+Yeah.
+
+[00:35:29] Art Bell:  
+And I really would like to get a copy of that movie.
 
 [00:35:31] Caller 4 (Eric):  
-Why not?
+Oh, I saw it, yeah.
 
-[00:35:32] Art Bell:  
-Yeah, you saw the movie.
+[00:35:31] Art Bell:  
+I don't know if anybody has it. You saw the movie?
 
 [00:35:33] Caller 4 (Eric):  
 Oh yeah.
@@ -1623,13 +1629,31 @@ I think that's how it works, and again, I have no way to prove it, but intuitive
 My cats would like them.
 
 [02:16:53] Walter Semkiw:  
-Yeah, they're tasty. But it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people. That's right.
+Yeah, they're tasty. But it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people and so forth.
 
 [02:17:09] Art Bell:  
-That's right. I was at one time in birds into birds. I had I had parrots. I had grays. I had all kinds of birds, and they're really interesting. Matter of fact, listen, we've got a few people waiting to talk to you. So let
+That's right. That's right.
+
+[02:17:11] Walter Semkiw:  
+And then also-
+
+[02:17:11] Art Bell:  
+I was at one time in birds into birds. I had I had parrots. I had grays. I had all kinds of birds, and they're really interesting. Matter of fact, listen, we've got a few people waiting to talk to you.
 
 [02:17:23] Walter Semkiw:  
-One more comment. There was a listener from Redondo Beach who called about her son remembering things and being with her before
+Oh.
+
+[02:17:23] Art Bell:  
+So let- let's-
+
+[02:17:23] Walter Semkiw:  
+One more comment.
+
+[02:17:24] Art Bell:  
+Sure.
+
+[02:17:25] Walter Semkiw:  
+There was a listener from Redondo Beach who called about her son remembering things and being with her before
 
 [02:17:33] Art Bell:  
 At four years of age.

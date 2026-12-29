@@ -688,7 +688,19 @@ But he's not anything like I am. But I'm going to be.
 In other words, honorable. He keeps his deals, and he expects those people that he deals with to keep their deals, right?
 
 [00:47:34] Caller 5:  
-His word is his bond. Yeah. And I mean, I love him. I love him dearly. And-
+His word is his-
+
+[00:47:36] Art Bell:  
+His bond.
+
+[00:47:36] Caller 5:  
+Bond, yeah.
+
+[00:47:37] Art Bell:  
+Uh-huh.
+
+[00:47:38] Caller 5:  
+And I mean, I love him. I love him dearly. And-
 
 [00:47:45] Art Bell:  
 Well, give me some quick idea of how long it could be before we could expect to see the mountain move.
@@ -970,16 +982,40 @@ Yes. I am one of the-
 Even Antichrists must turn their radios off.
 
 [00:56:18] Caller 8:  
-My radio isn't.
+My radio is off.
 
 [00:56:20] Art Bell:  
-Then turn off your television. Really? Then turn off those continuing instructions from your master.
+Then turn off your television.
+
+[00:56:23] Caller 8:  
+Television's off.
+
+[00:56:24] Art Bell:  
+Really? Then turn off those continuing instructions from your master.
 
 [00:56:29] Caller 8:  
-Is this the Antichrist line or the yes? The Antichrist delusional yes schizophrenic, yes, yes, yes.
+Is this the Antichrist line or the line for-
 
-[00:56:41] Art Bell:  
-It is.
+[00:56:33] Art Bell:  
+Yes, it's the Antichrist-
+
+[00:56:34] Caller 8:  
+-delusional-
+
+[00:56:35] Art Bell:  
+Yes!
+
+[00:56:36] Caller 8:  
+-schizophrenics-
+
+[00:56:37] Art Bell:  
+Yes!
+
+[00:56:37] Caller 8:  
+-and others?
+
+[00:56:38] Art Bell:  
+Yes. Yes, it is.
 
 [00:56:42] Caller 8:  
 I'm sorry, but we have a different way of thinking than some of you humans. There are many of us Antichrists. We are part of a collective. We're part of a quadrumvirate in the kingdom of hell.
@@ -1846,7 +1882,13 @@ Yeah, this is Connor in Strongsville, Ohio, outside of Cleveland.
 So how's Ohio this morning?
 
 [01:29:46] Caller 14 (Connor):  
-It's doing very nice. Very nice. Yes. I'm listening on WTAM.
+It's doing very nice. Very nice.
+
+[01:29:49] Art Bell:  
+Yes.
+
+[01:29:49] Caller 14 (Connor):  
+I'm listening on WTAM.
 
 [01:29:51] Art Bell:  
 Big one, yes.
@@ -2683,7 +2725,13 @@ And well, actually, they implanted human remains in his shop. He lived right in 
 But the truth is, they were not his human remains, and they did this just to what? To dispel the whole notion of time travel.
 
 [02:01:21] Caller 18:  
-Exactly, exactly. And he spent time committing. He's this man, the gentleman. I don't remember his name, but he was the owner of the flea market. He lived in the lower level. He was the owner of the warehouse. He was renting it out to the madman, of course, and the upper level for his experiments. And he lived in there also. It was that man never went nowhere, but he commuted with a few scientists and whatnots to get information and supplies. Of course, you know you need hush hush. Wow. On that deal, but the thing of it is, when he was the FBI came in and just busted his door in. You know what? There's it was on the news and it went blank. The news report came up in Kansas City that day, and it was unreal. There was quite a few reporters that brought it up. Next live coverage at a warehouse, a man has invented the time machine, and it never showed.
+Exactly, exactly. And he spent time committing. He's this man, the gentleman. I don't remember his name, but he was the owner of the flea market. He lived in the lower level. He was the owner of the warehouse. He was renting it out to the madman, of course, and the upper level for his experiments. And he lived in there also. It was that man never went nowhere, but he commuted with a few scientists and whatnots to get information and supplies. Of course, you know you need hush hush.
+
+[02:01:54] Art Bell:  
+Wow!
+
+[02:01:54] Caller 18:  
+On that deal, but the thing of it is, when he was the FBI came in and just busted his door in. You know what? There's it was on the news and it went blank. The news report came up in Kansas City that day, and it was unreal. There was quite a few reporters that brought it up. Next live coverage at a warehouse, a man has invented the time machine, and it never showed.
 
 [02:02:20] Art Bell:  
 Oh, be damned! That should have been the big hit. You just don't know how pleased I am to hear that that madman is all right. That he made it. God, it's just the best news I've had.
@@ -2893,7 +2941,13 @@ You do sound like Merle Haggard.
 Remember that.
 
 [02:10:35] Art Bell:  
-I vaguely remember that. I there was something the moment I heard your voice. There was something about it. Sure. Yep. Yep. Now, remind me. Even though you sound like Merle Haggard, you obviously are not Merle Haggard.
+I vaguely remember that. I there was something the moment I heard your voice. There was something about it.
+
+[02:10:41] Caller 20 (Astor):  
+Okay.
+
+[02:10:41] Art Bell:  
+Sure. Yep. Yep. Now, remind me. Even though you sound like Merle Haggard, you obviously are not Merle Haggard.
 
 [02:10:49] Caller 20 (Astor):  
 That's right. I'd like to distinctly tell everybody, I'm not Merle Haggard.
@@ -4189,7 +4243,13 @@ I know you're not joking. I just don't. Why would women be less likely to admit 
 Well, when you get to why is it about women, you have to ask yourself the question: Why is the time travel? And that I can't really.
 
 [02:52:20] Art Bell:  
-I've been struggling to understand time travel, and all my life I've been struggling to understand women. And I know. I know. I know more about time travel than I do women.
+I've been struggling to understand time travel, and all my life I've been struggling to understand women. And I know more-
+
+[02:52:25] Caller 30 (Rachel):  
+I know!
+
+[02:52:25] Art Bell:  
+I know more about time travel than I do women.
 
 [02:52:27] Caller 30 (Rachel):  
 Tell me about it. I know.

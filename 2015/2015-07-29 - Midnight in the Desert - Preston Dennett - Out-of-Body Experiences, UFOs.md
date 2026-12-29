@@ -1258,7 +1258,13 @@ You know, every whenever you think of it, you know, a couple times a day, and yo
 All right, so during the day, enlighten me. I get the between consciousness and sleep part, but during the day, how do you do this?
 
 [01:24:05] Preston Dennett:  
-Well, this is something you want to do all day long. You know, when you wake up, you know, in the break during breakfast, at work, when you come home, ask yourself, "Am I dreaming right now? Could this possibly be a dream? Could I be out of body?" And you look around. If you see any anomalies, this is a what's called a cue, and pretty much every dream will have one-something that's not quite matching up with reality as you know it. This is how you get lucid.
+Well, this is something you want to do all day long. You know, when you wake up, you know, in the break during breakfast, at work, when you come home, ask yourself, "Am I dreaming right now? Could this possibly be a dream? Could I be out of body?" And you look around. If you see any anomalies, this is a what's called a cue, and pretty much every dream will have one-something that's not quite matching up with reality-
+
+[01:24:30] Art Bell:  
+All right.
+
+[01:24:30] Preston Dennett:  
+As you know it. This is how you get lucid.
 
 [01:24:33] Caller 1 (Dino):  
 Yeah, I will try this out. I hope I don't hurt my finger. But love the show, Art. Love the show. Love that you're back, and Dino giving you a shout out there. Love you.

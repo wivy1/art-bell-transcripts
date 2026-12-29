@@ -1265,7 +1265,7 @@ Correct. Correct.
 Okay, professor.
 
 [01:47:53] Caller 19 (Jim):  
-The idea that we won't. Right.
+The idea that we won't- Go ahead.
 
 [01:47:55] Peter Ward:  
 Yeah, it's a great point, and actually, I was thinking about this the same thing a couple months ago. I tried to do some calculations on just how much new land would become available. It's really tough because it turns out you have to figure out what crops will grow at what latitudes. The two big ones, of course, would be Antarctica and Greenland. You know, let's say we get all the ice gone. The problem with both those is that when all that ice melts, the land rises, and so you have this sort of rebound effect taking place. But before that happens, it's still very depressed, and in both cases, we'll have large inland seas that cover it. And before we can turn it into a great lake scenario, you're going to get a salt lake in there, and you could never grow anything on it. With some engineering, you could certainly engineer your way around that. I think what we'd have to do is to ensure, because I mean, you're absolutely right. We are going to have new places that we will cultivate, and we're absolutely going to have to cultivate them. The downside of it is, even though you've got a globally warmed world, you still have the problem of at high latitudes of a shortened growing season. I mean, you've got all winter of darkness. I don't care if it's warm or cold or whatever; you still can't grow plants. And so, it's the closer you get to the equator, the larger the growing season that you have.

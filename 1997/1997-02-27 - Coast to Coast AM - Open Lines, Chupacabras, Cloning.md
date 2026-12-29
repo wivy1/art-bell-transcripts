@@ -3620,7 +3620,13 @@ She was. I I didn't know it either. I've known her all these years, and two week
 I did not know that.
 
 [02:59:42] Art Bell:  
-And I'm pressuring her to send a photograph of when she was Miss Idaho, and she's stalling. She's stalling. Yeah, that's right. So everybody should fax Linda Moulton Howe at area code 215-491-9842, and tell her to turn that photograph over.
+And I'm pressuring her to send a photograph of when she was Miss Idaho, and she's stalling. She's stalling. Yeah, that's right. So everybody should fax Linda Moulton Howe at area code 215-491-9842,
+
+[03:00:04] Caller 72 (Matt):  
+All right.
+
+[03:00:04] Art Bell:  
+And tell her to turn that photograph over.
 
 [03:00:07] Caller 72 (Matt):  
 Well, have you seen the new Miss Idaho?
@@ -3827,7 +3833,13 @@ And you would decide that.
 Yeah.
 
 [03:06:45] Art Bell:  
-Okay. All right. I think I've got it. Thank you, Madonna. See, I'm telling you, these women, women are naturally a notch or two or three more cruel than men. This is something I found out doing talk radio over the years. You know, every now and then somebody will commit a horrible crime, and I remember over the years there would be a show where, well, what do you think the punishment ought to be? Inevitably, the women calling in would be far more creative with the cruellest possible punishment and intimate descriptions of how they would disassemble the person. If you follow me, wild card line, you're on the air. Hi.
+Okay.
+
+[03:06:46] Caller 77 (Madonna):  
+I would.
+
+[03:06:46] Art Bell:  
+All right. I think I've got it. Thank you, Madonna. See, I'm telling you, these women, women are naturally a notch or two or three more cruel than men. This is something I found out doing talk radio over the years. You know, every now and then somebody will commit a horrible crime, and I remember over the years there would be a show where, well, what do you think the punishment ought to be? Inevitably, the women calling in would be far more creative with the cruellest possible punishment and intimate descriptions of how they would disassemble the person. If you follow me, wild card line, you're on the air. Hi.
 
 [03:07:36] Caller 78 (Nick):  
 Hi, Art. This is Nick in Seattle.

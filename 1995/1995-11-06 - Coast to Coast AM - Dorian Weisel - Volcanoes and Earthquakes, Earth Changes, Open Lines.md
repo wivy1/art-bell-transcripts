@@ -29,7 +29,13 @@ Fine. I'm a second time caller, and if I may, I'd like to run across the board w
 All right.
 
 [00:09:22] Caller 1 (Mike):  
-First of all, with the prime minister's assassination, I don't know what's going to happen with the peace process, but I can tell you that when I heard the news of his death, I had a deep sense of foreboding, and I thought that we are in deep, deep trouble, and I couldn't help but think that his death, in some way, had to do with what you've been referring to as the quickening. The other point that I had, if I could jump across the board again, is close to your Halloween show. You mentioned Ouija boards, and the very next day, I wake up and I'm flipping around the channels, and not only are they selling them, but they're advertising them on TV.
+First of all, with the prime minister's assassination, I don't know what's going to happen with the peace process, but I can tell you that when I heard the news of his death, I had a deep sense of foreboding, and I thought that we are in deep, deep trouble, and I couldn't help but think that his death, in some way, had to do with what you've been referring to as the quickening.
+
+[00:09:45] Art Bell:  
+Mm-hmm.
+
+[00:09:46] Caller 1 (Mike):  
+The other point that I had, if I could jump across the board again, is close to your Halloween show. You mentioned Ouija boards, and the very next day, I wake up and I'm flipping around the channels, and not only are they selling them, but they're advertising them on TV.
 
 [00:10:01] Art Bell:  
 Really?

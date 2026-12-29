@@ -342,10 +342,10 @@ Yeah, exactly. On that morning, they had radar stations ringing the coast. There
 Well, we're getting a lot of static on this line for some reason.
 
 [01:11:45] Ben Chertoff:  
-Are we? Oh no,
+Are we? Oh no.
 
 [01:11:46] Art Bell:  
-I'm not surprised. Anyway, it doesn't matter. We'll live with it or establish a new connection in a bit here. So, keeping in mind, NORAD at that time, pre 9/11, was looking outward for threats, not at domestic air travel, not NORAD.
+Yeah, I'm not surprised. Anyway, it doesn't matter. We'll live with it or establish a new connection in a bit here. So, keeping in mind, NORAD at that time, pre 9/11, was looking outward for threats, not at domestic air travel, not NORAD.
 
 [01:12:01] Ben Chertoff:  
 Exactly, that wasn't their job. And if you remember, before 9/11 and after the Cold War, NORAD was, to a certain extent, fighting for their existence. I mean, there was a lot of lobbying in Congress that you've got this expensive, sort of dinosaur agency out in Cheyenne Mountain that's you know tracking Soviet bombers that don't exist anymore. I mean, they had their big PR campaign. They do this every year, which is tracking Santa Claus. They tried to sort of reposition themselves as an agency to assist with domestic threats such as drug runners coming into the country. So they did, from time to time, track drug runners. Of course, those were all coming over the borders and into the U.S. But that morning, they only had, and this is again changed. There were only 14 fighters on alert. There were two up in Otis. They were called. They of course did scramble. And you have to understand, there have been all these reports that came out, and all these claims that you know there are hundreds of Air Force bases with fighter jets much closer. But the important fact to remember is, you can't get a fighter jet in the air right away. It's not like going out to the garage and turning on your car.

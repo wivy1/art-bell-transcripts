@@ -1564,7 +1564,13 @@ Well, I suppose we could contact you, and then it would get to him.
 That's true. Yes.
 
 [01:40:42] Caller 17 (Ed):  
-Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker. Yes. Yeah, a while back I this is 30 years ago, so I read a book something called the Mothmen.
+Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker?
+
+[01:40:50] Art Bell:  
+Yes.
+
+[01:40:51] Caller 17 (Ed):  
+Yeah, a while back I- this is 30 years ago or so, I read a book something called the Mothmen.
 
 [01:40:58] Art Bell:  
 The Mothmen.
@@ -1921,16 +1927,16 @@ Oh, you had Mr. Marshall on about the Philadelphia experiment. Yes,
 I did.
 
 [01:58:23] Caller 24:  
-Well, I was going to suggest that Dr. Jacques Vallée might be a good person. Perhaps he would be a counterpoint to this. Well,
+Well, I was going to suggest that Dr. Jacques Vallée might be a good person. Perhaps he would be a counterpoint to this. He wrote a-
 
 [01:58:34] Art Bell:  
-He would be a counterpoint. That's right. Now, Mr. Marshall did not think much of Mr. Vallée, as you know. Well,
+Well, he would be a counterpoint. That's right. Now, Mr. Marshall did not think much of Mr. Vallée, as you know.
 
-[01:58:41] Caller 24:  
-But
+[01:58:40] Caller 24:  
+Mm-hmm. Well, um-
 
 [01:58:42] Art Bell:  
-That's okay. I like having people with opposite points of view on the air.
+But that's okay. I like having people with opposite points of view on the air.
 
 [01:58:46] Caller 24:  
 Well, Doctor Vallée wrote an article called "The Anatomy of a Hoax" about that, and so for that reason, I'm sure some people disagree with him. But he recently wrote a book called "Fastwalker," and he's not a professional debunker. He's very open to UFOs and such as that.
@@ -3427,7 +3433,19 @@ All right. And I'm calling in reference to the- that Yeti. The Yeti that was on 
 Yes.
 
 [02:56:22] Caller 46 (Jim):  
-And I do have one discrepancy with it. I mean, I kind of believe in believing believe for a little bit, you know, until I'm proven, until they prove it wrong, you know. But when them hikers were walking up that trail, you can see clearly in the snow where their footprints coming up the mountain and stuff, and this Yeti was sitting right next to it. Yeah. However, you can't see where that Yeti came from, it looks like he just was like placed there right off the trail next to the hiker. So you know, that's why.
+And I do have one discrepancy with it. I mean, I kind of believe in believing believe for a little bit, you know, until I'm proven, until they prove it wrong, you know. But when them hikers were walking up that trail, you can see clearly in the snow where their footprints coming up the mountain and stuff.
+
+[02:56:40] Art Bell:  
+Mm-hmm.
+
+[02:56:40] Caller 46 (Jim):  
+And this Yeti was sitting right next to it.
+
+[02:56:43] Art Bell:  
+Yeah.
+
+[02:56:44] Caller 46 (Jim):  
+However, you can't see where that Yeti came from, it looks like he just was like placed there right off the trail next to the hiker. So you know, that's why.
 
 [02:56:53] Art Bell:  
 Well, would you have believed more or less if you had seen the yeti suddenly appear?
@@ -3607,13 +3625,19 @@ It's a sad and scary thing.
 Well, I'm not sure where it's all headed, but I guess a lot of us are going to find out.
 
 [03:05:20] Caller 49 (Jeff):  
-Yeah, I hope I'm around to see it, see the end of the story.
+Yeah, I hope I'm around to see it, so kind of-
 
 [03:05:25] Art Bell:  
-The rest of the story. That's right. All right, thank you very much. All right,
+Right.
+
+[03:05:25] Caller 49 (Jeff):  
+See the end of the story there.
+
+[03:05:25] Art Bell:  
+The rest of the story. That's right. All right, thank you very much.
 
 [03:05:28] Caller 49 (Jeff):  
-Thanks.
+All right, thanks a lot.
 
 [03:05:29] Art Bell:  
 Take care. Yeah, sure. I mean, people feel it. This is not something that is lightly felt nor trivial. It's something that a lot of Americans know about, particularly the Americans who have been around for a while, and frankly, some of them that haven't been around for a while, they can all feel it. It's non-trivial. You know, I'm surprised that more people right now are not writing about it. The declining state of civility and civilization. Events quickening at a pace. You know, I, I got actually had a piece of email from a priest yesterday who's writing a document, writing about the quickening, and asked me as best I could to explain it. It's not easy. I just can't, on a moment's notice, lay down everything that adds up to what it is that I feel is going on. I just know it, so I feel it, just like that last caller, just like so many other people. They know what I'm talking about. Everybody except Elizabeth, I guess, who says it's all false. Back to it, we go west of the Rockies. You're on the air. Hello.
@@ -3637,7 +3661,13 @@ I was listening to a talk show right before yours that comes on in Portland, rig
 Yes.
 
 [03:07:14] Caller 50 (Jill):  
-And this gal called, and she was saying how she thought that Margot Kidder had gotten abducted by aliens. That's what was wrong with her. Really? And she's telling the host this, and he's saying.
+And this gal called, and she was saying how she thought that Margot Kidder had gotten abducted by aliens. That's what was wrong with her.
+
+[03:07:24] Art Bell:  
+Really?
+
+[03:07:25] Caller 50 (Jill):  
+And she's telling the host this, and he's saying.
 
 [03:07:27] Art Bell:  
 Would you turn off your radio, please?

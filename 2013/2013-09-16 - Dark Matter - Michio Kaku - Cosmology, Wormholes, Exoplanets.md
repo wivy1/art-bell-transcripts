@@ -275,7 +275,13 @@ We made a mistake 50 years ago. We thought that the brain is a computer, but you
 My Windows 7 does not learn.
 
 [00:55:01] Michio Kaku:  
-Right. And you know, robots are adding machines, very sophisticated. So it gives you the appearance that it's thinking, but it's actually not thinking at all; just adding. While we are learning machines, and that's why at Fukushima, we have robots that can't even turn a screwdriver. That bad.
+Right. And you know, robots are adding machines, very sophisticated. So it gives you the appearance that it's thinking, but it's actually not thinking at all; just adding.
+
+[00:55:09] Art Bell:  
+Right, right.
+
+[00:55:10] Michio Kaku:  
+While we are learning machines, and that's why at Fukushima, we have robots that can't even turn a screwdriver. That bad.
 
 [00:55:20] Art Bell:  
 So they're no good. So are people going to lose their lives trying to get Fukushima under control eventually? Is that what it comes to?
@@ -554,7 +560,13 @@ That's amazing.
 Dark matter is some pretty freaky stuff.
 
 [01:16:50] Art Bell:  
-Yes, it is, and it's a perfect title for this program, I thought. So, you actually think we're going to be able to create dark matter?
+Yes, it is, and it's a perfect title for this program, I thought.
+
+[01:16:54] Michio Kaku:  
+Mm-hmm.
+
+[01:16:55] Art Bell:  
+So, you actually think we're going to be able to create dark matter?
 
 [01:16:59] Michio Kaku:  
 Yes, we're not sure that the Large Hadron Collider is powerful enough because we are, in fact, you know, we're recreating Genesis. We're recreating the instant of the creation of the universe with this machine, and we're not clear that the Large Hadron Collider is large enough to do this, but you know we have our hopes, and we think that the next animal we want to bag beyond the Higgs boson is dark matter. And there's a whole shelf full of Nobel prizes waiting for the young physicists who can figure out what dark matter is. You know, every high school textbook is wrong when they say that the universe is mainly made out of atoms. We now know that's wrong. The universe, as far as matter is concerned, is mainly made out of dark matter.
@@ -824,7 +836,7 @@ Well, when a supernova goes off, the radiation does damp down pretty rapidly. Ho
 Offered an opportunity to go underground, knowing this was either beginning to occur or was occurring, would you? Would you go, or would you stay up here and just sort of welcome it?
 
 [01:41:45] Michio Kaku:  
-Well, you know, even if there's a slightest chance of surviving, is is worthwhile to go underground? You would have to have, of course, canned foods and things to survive for several months when the worst of it is over. But then the ozone layer is going to be permanently damaged. So life as we know it will be permanently damaged.
+Well, you know, even if there's a slightest chance of surviving, is, is worthwhile to go underground. You would have to have, of course, canned foods and things to survive for several months when the worst of it is over. But then the ozone layer is going to be permanently damaged. So life as we know it will be permanently damaged.
 
 [01:42:03] Art Bell:  
 So any big sun flare, any sort of radiation at all after that would get us.
@@ -860,7 +872,7 @@ Of the whole planet, that's right.
 Right. And I would think this would be something that you would talk, I mean, reasonably talk to secretly, perhaps government leaders about.
 
 [01:46:04] Michio Kaku:  
-Well, you know, there are other things that we have to worry about. You know, talking about radiation from outer space, the sun, for example, could have a coronal mass discharge, and if that were if they hit the Earth, like it did in 1859.
+Mm-hmm. Well, you know, there are other things that we have to worry about. You know, talking about radiation from outer space, the sun, for example, could have a coronal mass discharge, and if that were if they hit the Earth, like it did in 1859.
 
 [01:46:20] Art Bell:  
 Yeah, I guess it's been such a lousy sun cycle. I mean, what happened to the sun cycle anyway? It's such a poop out.
@@ -1202,7 +1214,7 @@ Well, first go to my website because I have articles on this. It's `mkaku.org`, 
 So should I think of these strings like a I don't know like a harp, you know, parallel strings, parallel universes?
 
 [02:18:57] Michio Kaku:  
-We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about 4% of the universe.
+That's right. We are- What you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about 4% of the universe.
 
 [02:19:38] Art Bell:  
 Are they going to change the books?

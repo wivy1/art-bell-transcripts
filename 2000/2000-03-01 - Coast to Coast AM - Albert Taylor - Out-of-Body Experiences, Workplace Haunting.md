@@ -254,7 +254,13 @@ But tonight, you know, I couldn't, I couldn't say. Well, it was a muscle spasm, 
 Are you sure that you just didn't trip?
 
 [00:29:36] Caller 1:  
-Oh no, no, it wasn't a trip. It felt like something whacked me pretty good. And
+Oh no, no, it wasn't a trip. It felt like something whacked me pretty good.
+
+[00:29:43] Art Bell:  
+Um, hmm.
+
+[00:29:46] Caller 1:  
+And-
 
 [00:29:46] Art Bell:  
 You know, I. What do you figure your odds are of making it through 30 days? Just curious. I mean, if this is, if we're right, I mean, because I believe in that kind of thing, cause, and then relationship cause, when something happens, you know Occam's is most likely answer. Even though we're talking about a ghost here, that it's ticked off at you. You understand?
@@ -1483,10 +1489,22 @@ Thousands of Ginsu knives. Who knows?
 Right.
 
 [01:26:13] Art Bell:  
-Right. Anyway, if we had the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
+Right. Anyway, if we had the technology that you're talking about,
 
-[01:26:28] Albert Taylor:  
-Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
+[01:26:20] Albert Taylor:  
+Uh-huh.
+
+[01:26:21] Art Bell:  
+then why would we be testing this? Wouldn't this be sort of just like a cover thing
+
+[01:26:27] Albert Taylor:  
+Well, no, because the-
+
+[01:26:27] Art Bell:  
+for what the real capabilities are?
+
+[01:26:29] Albert Taylor:  
+Well, what's interesting about SDI, it's multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
 
 [01:27:10] Art Bell:  
 Like a slinky.
@@ -2912,7 +2930,19 @@ Yep.
 And you know, and like again, you know, we could talk about.
 
 [02:44:45] Art Bell:  
-All right, all right. Well, let's separate this little bit for a second. Now, Al, having an out-of-body experience as such, a generic OBE, in other words, rising out of your body, maybe like the guy was talking about here on the phone a little while ago, being above the bed. That would not necessarily lead you to believe suddenly stop fearing death, to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
+All right, all right. Well, let's separate this little bit for a second. Now, Al, having an out-of-body experience as such, a generic OBE, in other words, rising out of your body, maybe like the guy was talking about here on the phone a little while ago, being above the bed.
+
+[02:45:02] Albert Taylor:  
+Mm-hmm.
+
+[02:45:03] Art Bell:  
+That would not necessarily lead you to believe, suddenly stop fearing death,
+
+[02:45:10] Albert Taylor:  
+No.
+
+[02:45:10] Art Bell:  
+to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
 
 [02:45:22] Albert Taylor:  
 Right. No, that didn't convince me at all. Nothing more. Leaving the body and moving around the room-that is not what did it.
@@ -3038,7 +3068,13 @@ I think it also says after death comes judgment, what Dannion Brinkley describes
 Yeah, it is an awful lot like judgment. Sure.
 
 [02:56:37] Albert Taylor:  
-Well, you think about it this though. This is what I think is one is really interesting about the near-death experience panoramic life review is that the judgment doesn't appear to be coming from anyone external to you. It comes from you within, looking at yourself, which is tougher than anything because you realize what you with the mistakes and errors that you've made.
+Well, you think about it this though. This is what I think is one is really interesting about the near-death experience panoramic life review is that the judgment doesn't appear to be coming from anyone external to you. It comes from you within, looking at yourself, which is tougher than anything because
+
+[02:56:53] Art Bell:  
+Sure it is.
+
+[02:56:53] Albert Taylor:  
+you realize what you've- with the mistakes and errors that you've made.
 
 [02:56:57] Art Bell:  
 Sure, but that may be where God is.

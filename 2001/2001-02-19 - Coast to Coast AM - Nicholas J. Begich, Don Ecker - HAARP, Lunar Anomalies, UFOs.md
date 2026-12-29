@@ -884,8 +884,8 @@ Right?
 [01:25:39] Don Ecker:  
 Right, and you'll see these little items tossing and tumbling and twisting and turning.
 
-[01:25:44] Art Bell:  
-That's right. Yes.
+[01:25:43] Art Bell:  
+That's right. That's right. Yes.
 
 [01:25:46] Don Ecker:  
 Okay. This object never demonstrated any of that. It was flying in a nice straight lateral line across the screen.
@@ -1114,8 +1114,8 @@ They're real high-res photographs.
 [01:46:38] Don Ecker:  
 The high-resolution photographs. That's correct.
 
-[01:46:41] Art Bell:  
-No, folks, he's right about showing something the size of a pack of cigarettes, reading license plates, all that kind of thing. They can do that. I, on a regular basis, monitor the NOAA satellites, constellation of low Earth orbiting satellites, for weather, and they intentionally detune the resolution on those photographs so that you can see the weather, but you can't see much else. Occasionally, they've had it miscalibrated, and you can see buildings, you can see all kinds of things, but they intentionally miscalibrated. And Don Ecker is saying they've intentionally miscalibrated the photographs that are released to the public, and he's right about the resolution capability. So, yeah, I guess you could suggest, and you are, that they are hiding something that we could not digest, something that would ruin our institutions, ruin our religious faith or beliefs. I don't know, or something just related to national security, or maybe a secret perpetuated just because it's perpetuated. In other words, there was a reason 30 years ago to hide it. Maybe no reason today, except you don't want to admit you told a lie,
+[01:46:40] Art Bell:  
+Mm-hmm. No, folks, he's right about showing something the size of a pack of cigarettes, reading license plates, all that kind of thing. They can do that. I, on a regular basis, monitor the NOAA satellites, constellation of low Earth orbiting satellites, for weather, and they intentionally detune the resolution on those photographs so that you can see the weather, but you can't see much else. Occasionally, they've had it miscalibrated, and you can see buildings, you can see all kinds of things, but they intentionally miscalibrated. And Don Ecker is saying they've intentionally miscalibrated the photographs that are released to the public, and he's right about the resolution capability. So, yeah, I guess you could suggest, and you are, that they are hiding something that we could not digest, something that would ruin our institutions, ruin our religious faith or beliefs. I don't know, or something just related to national security, or maybe a secret perpetuated just because it's perpetuated. In other words, there was a reason 30 years ago to hide it. Maybe no reason today, except you don't want to admit you told a lie,
 
 [01:47:57] Don Ecker:  
 Or all of the above,
@@ -1964,7 +1964,13 @@ You know what? We're spending time arguing something we shouldn't be arguing. I 
 Well, that's true. Why haven't we been back? That's that's. That is the question.
 
 [02:51:48] Don Ecker:  
-Well, the rumors. The rumors that are going back now to the very early 1970s, and I'm certainly not the first to speak about this. Is that the basically the program was halted because we were warned off the moon? Now that's been a rumor that's been around since almost the last mission, Apollo 17.
+Well, the rumors. The rumors that are going back now to the very early 1970s, and I'm certainly not the first to speak about this. Is that the basically the program was halted because we were warned off the moon? Now that's been a rumor that's
+
+[02:52:05] Art Bell:  
+Yeah.
+
+[02:52:05] Don Ecker:  
+been around since almost the last mission, Apollo 17.
 
 [02:52:09] Art Bell:  
 Mm-hmm.
@@ -2330,8 +2336,8 @@ Okay.
 [03:22:36] Art Bell:  
 All right.
 
-[03:22:37] Caller 11:  
-All right. And also for Art-
+[03:22:36] Caller 11:  
+So, all right. And also for Art-
 
 [03:22:37] Art Bell:  
 All right. Thank you very much for the call. Oh, that's right. You had a question for me?

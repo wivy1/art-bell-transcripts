@@ -124,11 +124,11 @@ Yeah, but you know, Steve Stephen, I was just about to say. Look, I do all the r
 [00:32:57] Stephen Quayle:  
 And the best way to do that, you said a couple things that are interesting. First of all, when you're in the military, you receive all kinds of vaccinations, correct?
 
-[00:33:05] Art Bell:  
-Correct. Yes.
+[00:33:04] Art Bell:  
+Yeah. Correct. Yes.
 
 [00:33:05] Stephen Quayle:  
-And as you've traveled, you also came down. Did you come down with malaria? Were they treating you with?
+And as you've traveled, you also came down. Did you come down with malaria? Were they treating you with quinine?
 
 [00:33:09] Art Bell:  
 No, no, no, no, no, no, no.
@@ -749,7 +749,7 @@ Well, yes, exactly. And but here's one thing suggested from this: since the spik
 Oh, yes.
 
 [01:30:00] Art Bell:  
-Is the nature now remote viewing? As I understand it, is able is not sensitive to time, present, future, past. It's all mixed together. Yes.
+Is the nature- now remote viewing, as I understand it, is able- is not sensitive to time, present, future, past. It's all mixed together, yes?
 
 [01:30:12] Ingo Swann:  
 No, it is sensitive to time. We found in our experiments at SRI really quite early on. I'll tell you a cute little story.

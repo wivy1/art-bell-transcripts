@@ -961,7 +961,13 @@ Hello. This is John from Los Angeles.
 Hello, John, L.A. Huh?
 
 [00:46:08] Caller 11 (John):  
-L.A. My compliments to your unique radio show and your illustrious career, Mr. Bell.
+L.A.
+
+[00:46:09] Art Bell:  
+All right.
+
+[00:46:09] Caller 11 (John):  
+My compliments to your unique radio show and your illustrious career, Mr. Bell.
 
 [00:46:14] Art Bell:  
 Thank you. And speak up right into that phone. You're going to have to yell at us.
@@ -1405,7 +1411,13 @@ It's at a place called Wolf's Head.
 Wow. Now, out of curiosity, how did this come to you?
 
 [01:08:19] Caller 18 (Reverend Wolf):  
-You don't like channelers, right? I have this entity that I've been talking to for about 10 years, and he goes, "Well, I named him Charlie."
+You don't like channelers.
+
+[01:08:22] Art Bell:  
+Right.
+
+[01:08:22] Caller 18 (Reverend Wolf):  
+But I have this, this entity that I've been talking to for about 10 years, and he goes, "Well, I named him Charlie."
 
 [01:08:31] Art Bell:  
 And Charlie said it was going to happen.
@@ -1486,10 +1498,10 @@ That's not. That's come on. That's not. That's not lighthearted at all.
 Well, it's lighthearted that the Red Sox win it.
 
 [01:12:27] Art Bell:  
-Well, the Red Sox win. I'll put that down. Right.
+Well, the Red Sox win. I'll put that down.
 
 [01:12:31] Caller 20 (John):  
-George is ill, though. Right now.
+Right. George is ill, though, right now.
 
 [01:12:33] Art Bell:  
 Well, all right.
@@ -3121,10 +3133,16 @@ With regard to our effort against the terrorists, obstructionist all the way, re
 I don't know if it's maybe their connection to, you know, the United States.
 
 [02:21:16] Art Bell:  
-How they were even obstructionist with regard to our effort in Iraq.
+Hell, they were even obstructionist with regard to our effort in Iraq.
 
 [02:21:21] Caller 40 (Douglas):  
-So why would they? I'm at our founding, you know, United States. But I do believe that if this does happen, I'd like to preface it by saying I hope it doesn't happen. But I do believe that they will retaliate, and I do believe that they will destroy the holy mosque in Riyadh, Saudi Arabia.
+Uh-huh.
+
+[02:21:21] Art Bell:  
+So why would they-
+
+[02:21:22] Caller 40 (Douglas):  
+But I meant our founding, you know, United States. But I do believe that if this does happen, I'd like to preface it by saying I hope it doesn't happen. But I do believe that they will retaliate, and I do believe that they will destroy the holy mosque in Riyadh, Saudi Arabia.
 
 [02:21:52] Art Bell:  
 All right, got it. Basically, the dirty bomb in Paris is what I'm putting down here. You know, I would like to discuss with you a little bit of what I've heard about a dirty bomb because there is a probably a high probability that-that's a little redundant. There is a high probability that a dirty bomb will go off in a U.S. city. It may not be the reason for panic that people will make it. I mean, that's worth digesting right now. From what I've heard, a dirty bomb would be more psychologically effective than it would be in actually killing anybody. There would be a small radius, indeed, if what I've heard is correct. A small radius, indeed, where anybody might get enough radiation to actually get killed. This would be a psychological zinger, but not so much a killer, according to what I've read now and the people I've talked to. Now, these people could be wrong, but I don't think so. What they say makes sense with regard to TNT-propelled plutonium or whatever it is they get their hands on. So, you know, if you hear of a dirty bomb going off. You're going to want to do a little research. It may not be the catastrophic event it sounds like. West of the Rockies, you're on the air. Hello.

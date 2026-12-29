@@ -1232,7 +1232,19 @@ All right. Well, whether it's in the private sector or in the military, Charles,
 Yes, indeed.
 
 [01:25:56] Art Bell:  
-But also potentially extremely dangerous. This is true. And I want some real truth from you on this subject in the next hour. I mean, I think most of the audience has heard the gray goo story. Although I guess we'll run through the possibility of gray goo. We certainly can. Scientists, both in the private sector and in the government military sector, tend to go ahead and do things to see what happens. You know.
+But also potentially extremely dangerous. And I-
+
+[01:25:59] Charles Ostman:  
+This is true.
+
+[01:26:00] Art Bell:  
+And I want some real truth from you on this subject in the next hour. I mean, I think most of the audience has heard the gray goo story. Although I guess we'll run through the possibility of gray goo again.
+
+[01:26:12] Charles Ostman:  
+We certainly can.
+
+[01:26:12] Art Bell:  
+It's just that scientists, both in the private sector and in the government military sector, tend to go ahead and do things to see what happens. You know.
 
 [01:26:25] Charles Ostman:  
 And I'm not necessarily gleefully on that side of the fence. And there is certain dangers. And in fact, we will gladly go into.
@@ -2102,13 +2114,19 @@ That's exactly what's happening. In fact, a lot of the people who present at my 
 Really?
 
 [02:14:29] Charles Ostman:  
-A lot of it's sort of under wraps. I mean, people like Intel, for instance, have a huge investment stake in their current infrastructure in terms of traditional CMOS manufacturing. But even they get it. They they know quite well that. And let me give you an insight. It's not so much the laws of physics. I mean, there's a so-called Moore's Law that says we're going to be doubling computer speed every six months or whatever. That's not really relevant.
+A lot of it's sort of under wraps. I mean, people like Intel, for instance, have a huge investment stake in their current infrastructure in terms of traditional CMOS manufacturing. But even they get it. They they know quite well that. And let me give you an insight. It's not so much the laws of physics. I mean, there's a so-called Moore's Law that says we're going to be doubling computer speed every six months or whatever. That's not really relevant. What is relevant-
 
 [02:14:52] Art Bell:  
-Stay good and close to the phone for me.
+Stay good and- stay good and close to the phone for me.
 
 [02:14:53] Charles Ostman:  
-Okay, I'm sorry. What is relevant, though, is the cost of the manufacturer. That is, every time you push to a new scale of integration, as we call it, the cost of the fab setup keeps going up. That's exponentially, and so it's really an economic factor rather than a physics factor. So, what's being done as we speak? Well, once again, biology comes into the picture quite quite prominently because we can now use things like viruses to actually move bits of metal around on a surface and essentially grow a circuit, as opposed to having to etch one into piece of silicon.
+Okay, I'm sorry.
+
+[02:14:54] Art Bell:  
+Thank you.
+
+[02:14:55] Charles Ostman:  
+What is relevant, though, is the cost of the manufacturer. That is, every time you push to a new scale of integration, as we call it, the cost of the fab setup keeps going up. That's exponentially, and so it's really an economic factor rather than a physics factor. So, what's being done as we speak? Well, once again, biology comes into the picture quite quite prominently because we can now use things like viruses to actually move bits of metal around on a surface and essentially grow a circuit, as opposed to having to etch one into piece of silicon.
 
 [02:15:26] Art Bell:  
 To grow a circuit.

@@ -403,7 +403,7 @@ I was on my stomach.
 Well, the problem there is that you can't when patients become anesthetized, unconscious, they stop breathing and they don't maintain their airway. And when the patient is, if you're on your back, and we have access to your head and your airway, then it's no problem putting you to sleep. But if you're laying on your stomach, and you went to sleep, you would obstruct, and you might, you know, not breathe properly, and it'd be very difficult, if impossible, to insert a tube or whatever you need when the it would be very very unsafe. Let's put it that way.
 
 [00:53:43] Art Bell:  
-Well, then they told me the truth.
+All right, well, then they told me the truth.
 
 [00:53:45] Stuart Hameroff:  
 Yeah, I think they did, and they probably gave you the best care because had they, you know, had they opted to put you to sleep, they put you at risk for serious things, as opposed to you know enduring a bit of suffering. But in the end, it was the safest thing. So patients have to contribute too to their optimal care.
@@ -604,7 +604,7 @@ Yeah. Thank you.
 But I'm not trying to evade the question. Yes, I think that quantum effects can account for many non-local effects lumped together, paranormal, whatever you want to say. And I'd rather not address any in particular specifically, but just generally, yes. And we're getting some pretty good, you know, Rupert Sheldrake's new data on sense of being stared at with TV monitors and all kinds of things are very interesting. And I think quantum mechanisms are the only possible explanation. I think that consciousness is kind of a process on the edge between the quantum world and the classical world. It's the quantum world becoming the classical world, and so the not the quantum stuff is normally on the unconscious side, but of course we have direct access to it. So it's normally unconscious, but can be conscious. And yes, I think there can be non-local interactions due to quantum effects.
 
 [01:24:19] Art Bell:  
-Haha! All right. Well, you jumped off that one very well indeed. Are you aware of the work? You have to be going on at Princeton.
+Haha! All right. Well, you jumped off that one very well indeed. Are you aware of the work - you have to be - going on at Princeton?
 
 [01:24:29] Stuart Hameroff:  
 Yeah, the PEAR Labs, Roger Nelson, and -

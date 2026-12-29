@@ -1879,7 +1879,7 @@ I'm great, thanks. I do have a prediction for a friend of mine.
 All right.
 
 [02:30:07] Caller 30 (Jeff):  
-Who? Well, he's just entering retirement after 15 years in the radio broadcasting business with a show with over 530 affiliates. You know the song. Well, I reckon he's going to build a time machine. What do you think, Art?
+Who- well, he's just entering retirement after 15 years in the radio broadcasting business with a show with over 530 affiliates. You know the song. Well, I reckon he's going to build a time machine. What do you think, Art?
 
 [02:30:22] Art Bell:  
 Well, I'll tell you this. If I could, I would. And if I can, I will. How's that?

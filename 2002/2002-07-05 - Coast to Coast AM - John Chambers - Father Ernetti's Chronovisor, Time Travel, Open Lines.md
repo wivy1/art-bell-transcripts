@@ -137,7 +137,13 @@ And Enrico Fermi. So already that sounds improbable already. I know that, and it
 Well, do we know anything about the construction of the machine itself? How long it was in construction? Anything of the nature of it at all? What do we know?
 
 [00:31:15] John Chambers:  
-Yeah, we do of it, right? Yeah, we do. Well, we know what Ernetti said anyway, and it was something you know, the Alley Oop comic strips. I think they're still around. The Alley Oop is the caveman who was brought forward through our time by Doctor Wonmug in a time machine.
+Yeah, we do a bit. I-
+
+[00:31:16] Art Bell:  
+All right.
+
+[00:31:16] John Chambers:  
+Yeah, we do. Well, we know what Ernetti said anyway, and it was something you know, the Alley Oop comic strips. I think they're still around. The Alley Oop is the caveman who was brought forward through our time by Doctor Wonmug in a time machine.
 
 [00:31:31] Art Bell:  
 Yeah,
@@ -158,7 +164,13 @@ All right. Do you know in what way these things were manifested? I mean, what ye
 Well, he this is the mid in the mid '50s that he claimed that he did this. Yeah.
 
 [00:33:32] Art Bell:  
-All right. Well, that was gee whiz. Television was a fledgling thing at that point, wasn't it?
+All right. Well, that was gee whiz. Television was a fledgling thing at that point,
+
+[00:33:37] John Chambers:  
+Mm-hmm.
+
+[00:33:38] Art Bell:  
+wasn't it?
 
 [00:33:39] John Chambers:  
 Yeah. It was. It was. Of course, there was TV. It was certainly around. Yeah. It just started, right?

@@ -253,7 +253,13 @@ Saint Joseph, Missouri. Yes. All right. Again, recalling the movie I was talking
 Oh, I remember that.
 
 [00:24:21] Art Bell:  
-Do you? It was actually a beautiful movie.
+Do you?
+
+[00:24:21] JoAnn Parks:  
+Wonderful movie.
+
+[00:24:21] Art Bell:  
+It was actually a beautiful movie.
 
 [00:24:23] JoAnn Parks:  
 Yes, wonderful movie.
@@ -380,10 +386,10 @@ Oh, just sec. Where are you calling?
 From KRAM, St. Louis.
 
 [00:33:09] Art Bell:  
-Oh, St. Louis, right? Okay.
+St. Louis, all right.
 
 [00:33:10] JoAnn Parks:  
-When I was working with the healer, all types of people come from all over the world. We worked with cancer people. He worked with my own child. They gave her three months to live. She had osteogenic sarcoma and she was 12 years old and had her left leg amputated to the hip. And it was very only fifteen hundred children live in the United States. The healer worked with her. She touched the skull. They did keep her going and the tumors completely remissions from her lungs and she lived for over three more years, very well. However, the healer, when he got sick and he could no longer do his healing work, she became sick again and passed away when she was just 16 years old. We they healed all kind of things there, but I never know what's going to be healed. It's just people. It's like it's almost like the healing comes from within the person. The power of the skull is just the healing is within the person who holds the belief system.
+Okay. When I was working with the healer, all types of people come from all over the world. We worked with cancer people. He worked with my own child. They gave her three months to live. She had osteogenic sarcoma and she was 12 years old and had her left leg amputated to the hip. And it was very only fifteen hundred children live in the United States. The healer worked with her. She touched the skull. They did keep her going and the tumors completely remissions from her lungs and she lived for over three more years, very well. However, the healer, when he got sick and he could no longer do his healing work, she became sick again and passed away when she was just 16 years old. We they healed all kind of things there, but I never know what's going to be healed. It's just people. It's like it's almost like the healing comes from within the person. The power of the skull is just the healing is within the person who holds the belief system.
 
 [00:34:05] Star Johnsen-Moser:  
 May I say something as because I do spiritual healing with Max?
@@ -615,7 +621,7 @@ Oh yeah.
 And I commend you for that. But again, so many people, intuitives, say that we're headed down a very terrible path, and that it does not have to be the future, and that the future is dependent on our behavior.
 
 [00:45:32] Star Johnsen-Moser:  
-Exactly. Yes, if we focus on love and oneness, then that's what we are creating as co-creators.
+Exactly. Yes, if we, if we focus on love and oneness, then that's what we are creating as co-creators.
 
 [00:45:41] Art Bell:  
 I appreciate. Okay, I appreciate.
