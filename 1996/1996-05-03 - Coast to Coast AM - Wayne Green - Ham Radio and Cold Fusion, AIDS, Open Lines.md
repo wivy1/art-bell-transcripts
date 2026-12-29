@@ -1235,7 +1235,13 @@ That's right, hundreds of them.
 God, that's incredible, Wayne.
 
 [01:17:32] Wayne Green:  
-And herpes and Epstein Barr, yeah, and so forth. Yeah,
+And herpes and Epstein Barr.
+
+[01:17:34] Art Bell:  
+Yeah.
+
+[01:17:35] Wayne Green:  
+And so forth. Yeah,
 
 [01:17:37] Art Bell:  
 It's not.
@@ -1832,10 +1838,22 @@ One would think you could even use batteries.
 One can use batteries.
 
 [01:37:39] Caller 1:  
-Would that last for the several days that it takes to? If you can buy enough batteries, sure. That's a good point.
+Would that last for the several days that it takes to, uh-
+
+[01:37:42] Wayne Green:  
+If you can buy enough batteries, sure.
+
+[01:37:44] Caller 1:  
+That's a good point.
 
 [01:37:45] Wayne Green:  
-This you can you can use car batteries, and you know they provide 12 volts. So by the time you have three of those, you've got 36 volts, and you're in pretty good shape.
+It's-
+
+[01:37:46] Caller 1:  
+This, uh-
+
+[01:37:46] Wayne Green:  
+You can, you can use car batteries, and you know they provide 12 volts. So by the time you have three of those, you've got 36 volts, and you're in pretty good shape.
 
 [01:37:57] Caller 1:  
 That sounds fascinating. For what it's worth, this is purely anecdotal. But I had an acquaintance that was working on one of the government research facilities out west, and he had mentioned that he had seen an actual device was about the size of a suitcase. He said they flipped it open. It had two probes. There was no external power source. It was all inside the suitcase. It was designed to stick the two probes in the ground into sandy soil, and it generated enough energy to fuse the sand into glass. So you could have an instant hard stand for some purpose out in a sandy area.
@@ -2951,7 +2969,13 @@ That's great. I've always wanted to take off to a little south, maybe Christmas 
 Oh, I've got some contacts for you there.
 
 [02:10:52] Art Bell:  
-Do you? You, Pat, east of the Rockies. You're on the air with Wayne Green. Hello.
+Do you?
+
+[02:10:53] Wayne Green:  
+You bet.
+
+[02:10:54] Art Bell:  
+East of the Rockies. You're on the air with Wayne Green. Hello.
 
 [02:10:56] Caller 10:  
 Hello, Art.

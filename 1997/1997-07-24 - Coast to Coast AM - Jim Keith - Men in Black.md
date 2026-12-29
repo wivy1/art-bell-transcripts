@@ -179,7 +179,7 @@ Yeah. That seems to be the message. All right. Well, that was a fascinating case
 Well, you know, really any number of things. But one aspect that I would like to talk about is is sort of UFOs created by government, and I think there are a lot of reasons to believe that the U.S. and maybe other governments have been, in fact, since the early 1950s, testing these kind of exotic aircraft that the Men in Black might want to shut people up about. And
 
 [00:19:19] Art Bell:  
-All right, here's a mystery for you, Jim. You've seen, I'm sure, coverage of the recent lights over.
+All right, here's a mystery for you, Jim. You've seen, I'm sure, coverage of the recent lights over Phoenix.
 
 [00:19:24] Jim Keith:  
 Oh yes, sure.
@@ -719,7 +719,13 @@ Yeah, in fact, I don't have the specific call letters of the military operation 
 West of the Rockies, you're on the air with Jim Keith. Hi.
 
 [01:00:58] Caller 4:  
-Yes. Hello. Hello. Are you a screener?
+Yes. Hello.
+
+[01:00:59] Art Bell:  
+Hello.
+
+[01:01:00] Caller 4:  
+Are you a screener?
 
 [01:01:01] Art Bell:  
 No, we don't have a screener, sir. I'm Art Bell. Turn your radio off, please.
@@ -755,7 +761,13 @@ Okay, very good. I take that as the answer. Thank you. Goodbye.
 Okay, take care. East of the Rockies, you're on the air with Jim Keith. Good evening.
 
 [01:01:39] Caller 5:  
-Hi. Hi. We're on the air now?
+Hi.
+
+[01:01:40] Art Bell:  
+Hi.
+
+[01:01:40] Caller 5:  
+We're on the air now?
 
 [01:01:42] Art Bell:  
 I hope so.
@@ -2329,13 +2341,13 @@ I'm not going to divulge a lot. I am just going to say that the Miami Police Dep
 Well, I'm not surprised. I appreciate that inside information, but that's not a shock.
 
 [02:38:21] Caller 26 (George):  
-I know that, but there was a you know speculation. You kind of were saying, well, that's probably how they should. You yeah. I'm telling you that is how they felt. They didn't that is how they you know they this was talked about for a week. They didn't want him to take him.
+I know that, but there was a you know speculation. You kind of were saying, well, that's probably how they should. You yeah. I'm telling you that is how they felt. They didn't that is how they you know they this was talked about for a week. They didn't want him to take him. They wanted to- didn't-
 
-[02:38:43] Art Bell:  
-They wanted didn't. I don't doubt a word you're saying, and I appreciate you verifying what I thought. Okay, all right.
+[02:38:45] Art Bell:  
+I don't, I don't doubt a word you're saying, and I appreciate you verifying what I thought.
 
-[02:38:51] Caller 26 (George):  
-Have a good night.
+[02:38:50] Caller 26 (George):  
+Okay, Art. Have a good night.
 
 [02:38:52] Art Bell:  
 Yes, sir. You too.

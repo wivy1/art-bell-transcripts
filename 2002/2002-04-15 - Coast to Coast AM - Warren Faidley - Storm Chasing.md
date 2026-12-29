@@ -2108,7 +2108,13 @@ It was in the mainstream press.
 Yeah. Again, the amount of energy that you would have to expend to create a storm would be fantastic. I mean, it would do to modify it, I think, is possible, but to create but who knows? You know, it may there may be some methods someday. Who knows? It may be one of those situations where you can start something very small and it can grow in intensity.
 
 [02:42:09] Art Bell:  
-Yeah, like tickling an elephant or something. There you go. I don't know. And then even more controversial, I've got to at least run this by you. There are, Warren, thousands of people across the country right now, that believe they are seeing something they have not seen before. Now, we all know what contrails are. You know, the condensation, little wispy condensation things that appear behind airplanes. Sometimes linger for a little while, but most times just sort of fade away. Recent years, on my program and many others, people have begun to talk of what they are calling chemtrails, and they believe that something is. I guess that means that you're not too familiar with this, or it's just too controversial.
+Yeah, like tickling an elephant or something.
+
+[02:42:11] Warren Faidley:  
+There you go.
+
+[02:42:12] Art Bell:  
+Yeah, I don't know. And then even more controversial, I've got to at least run this by you. There are, Warren, thousands of people across the country right now, that believe they are seeing something they have not seen before. Now, we all know what contrails are. You know, the condensation, little wispy condensation things that appear behind airplanes. Sometimes linger for a little while, but most times just sort of fade away. Recent years, on my program and many others, people have begun to talk of what they are calling chemtrails, and they believe that something is. I guess that means that you're not too familiar with this, or it's just too controversial.
 
 [02:43:02] Warren Faidley:  
 No, I've heard of the donut-shaped contrails, which some people theorize are pulse-type experimental aircraft engines.
@@ -2189,7 +2195,7 @@ Well, I used to sleep in the vehicle, but fortunately, I don't do that anymore. 
 Do you have a crew that goes with you, or
 
 [02:47:59] Warren Faidley:  
-I have a volunteer chase crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in my lead partner, and chasing lives up. Him and his wife live up in Ely.
+I have a volunteer chase crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in- my lead partner in chasing lives up- him and his wife live up in Ely.
 
 [02:48:11] Art Bell:  
 Ah, you've got a wonderful URL. I mean, it's a wonderful URL, and I understand somebody tried to hijack this from you recently. `stormchaser.com`. That's a hot URL.

@@ -1150,8 +1150,11 @@ And on the words of Christ, we have this, what I could only describe as a blasph
 [01:07:03] Harlot (recording):  
 Well, I found myself two days later getting my bags packed and sent off to my grandmother's house.
 
-[01:07:10] David John Oates:  
-And this was at what age? And she's talking about you know being moved from her family's house. And reversal actually now this is one of the ones that doesn't totally relate to what she's saying forwards. It says be honest. Want a son? Yeah, I'm my son. Do you hear the emotion in that?
+[01:07:10] Art Bell (recording):  
+And this was at what age?
+
+[01:07:12] David John Oates:  
+And she's talking about you know being moved from her family's house. And reversal actually now this is one of the ones that doesn't totally relate to what she's saying forwards. It says be honest. Want a son? Yeah, I'm my son. Do you hear the emotion in that?
 
 [01:07:33] Art Bell:  
 Yes, I do.
@@ -1163,10 +1166,13 @@ And it wasn't until the end of the interview that I discovered that she had a so
 She said her ex-husband murdered her son. She said that she ensured it was the most chilling moment of the entire interview, right at the very end, where she said her son. I said, you know, Harlot, you're going to hell, and you're comfortable with that. But had you considered that your son will be going to heaven while you're going to hell? And she paused and said, No. I took steps before my son was killed to ensure he would be in hell with me.
 
 [01:08:29] David John Oates:  
-And you know, I want to play a reversal on that very section. I'm going to jump to the end of the transcript, okay? Okay.
+And you know, I want to play a reversal on that very section. I'm going to jump to the end of the transcript, okay?
 
-[01:08:35] Harlot (recording):  
-My mind has gone to hell. Right?
+[01:08:35] Art Bell:  
+Okay.
+
+[01:08:36] Harlot (recording):  
+My mind, he has gone to hell. Right?
 
 [01:08:40] Art Bell (recording):  
 How can you say that? Why? Based on what?
@@ -2315,10 +2321,10 @@ All right, take care. Thank you very much. Just on that point, my next training 
 Okay, East of the Rockies, you're on the air with David Oates. Hi.
 
 [02:13:57] Caller 9 (Aaron):  
-Hi. Hello.
+Hi.
 
-[02:13:58] Art Bell:  
-Where are you?
+[02:13:57] Art Bell:  
+Hello. Where are you?
 
 [02:13:59] Caller 9 (Aaron):  
 I was listening to the other caller and wasn't sure if I was up next or what.
@@ -2516,10 +2522,10 @@ Could it not be what spiritually influenced?
 Spiritually influenced.
 
 [02:20:08] David John Oates:  
-You know, I get asked that question all the time, and you know, to be frank, I try to avoid it. I've old. Ultimately, we don't know. Reverse speech is an unconscious function. I guess what I'm trying to do is to get the theory accepted that this does exist. What its source is will be a debate for philosophers for eons to come, I'm sure. It's possible, I guess. I mean, I but I just don't know. You know, I stick to the mainstream line. This is the unconscious mind speaking. But then the question arises: What is the unconscious? I mean, that's the only way I can answer that. All right.
+You know, I get asked that question all the time, and you know, to be frank, I try to avoid it. I've old. Ultimately, we don't know. Reverse speech is an unconscious function. I guess what I'm trying to do is to get the theory accepted that this does exist. What its source is will be a debate for philosophers for eons to come, I'm sure. It's possible, I guess. I mean, I but I just don't know. You know, I stick to the mainstream line. This is the unconscious mind speaking. But then the question arises: What is the unconscious? I mean, that's the only way I can answer that.
 
-[02:20:52] Art Bell:  
-East of the Rockies, you're on the air with David John Oates.
+[02:20:50] Art Bell:  
+All right. Uh, East of the Rockies, you're on the air with David John Oates.
 
 [02:20:55] Caller 13 (Dylan):  
 Let me get my radio here.
@@ -2570,7 +2576,13 @@ Yeah, that's true. I also had a comment. I was kind of hoping that Harlot would 
 And well, maybe we can get her comment, Harlot. You know how to contact me.
 
 [02:22:45] Caller 13 (Dylan):  
-I hope she does, because I'll make for a good show. Leave it at that. All right.
+I hope she does, because I'll make for a good show.
+
+[02:22:46] Art Bell:  
+Leave it at that.
+
+[02:22:47] Caller 13 (Dylan):  
+All right.
 
 [02:22:48] Art Bell:  
 All right.

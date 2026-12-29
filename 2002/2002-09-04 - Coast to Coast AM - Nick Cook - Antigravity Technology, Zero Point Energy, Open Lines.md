@@ -1195,7 +1195,7 @@ Mr. Cook is actually one of the more interesting people that you've had on the s
 Yeah.
 
 [02:32:52] Caller 7 (Jason):  
-I'm in the process actually of writing a novel, a sci-fi kind of post-apocalyptic kind of novel, and I kind of ran into a brick wall when trying to decide what kind of mode of transportation we were going to have in the future. And I was wondering, Mr. Cook, if you knew anything about the mechanics of anti-gravity, and if so, like how could they be applied, in your opinion, to like a personal mode of transportation?
+I'm in the process actually of writing a novel, a sci-fi kind of post-apocalyptic kind of novel, and I kind of ran into a brick wall when trying to decide what kind of mode of transportation we were going to have in the future. And I was wondering, Mr. Cook, if you knew anything about the mechanics of anti-gravity, and if so, like how could they be applied, in your opinion, to like a personal mode of transportation? Like a car?
 
 [02:33:18] Art Bell:  
 Oh, you mean okay? Well, he's talking about you know like an anti-grav car that we could all be zooming about the sky in, you know, like in the movies.
@@ -1267,7 +1267,7 @@ Possibly. Actually, I kind of take the opposite view, which is that I think that
 Ah.
 
 [02:38:50] Nick Cook:  
-That many people would much rather this information was not out there. So you know, it depends who you are and what you believe. But the view I take is that although I think this is a tremendously exciting technology and possibly brings us to the cusp of a new era as a civilization, you know there are people who don't like change and so you could really argue the other way.
+And that many people would much rather this information was not out there. So you know, it depends who you are and what you believe. But the view I take is that although I think this is a tremendously exciting technology and possibly brings us to the cusp of a new era as a civilization, you know there are people who don't like change and so you could really argue the other way.
 
 [02:39:13] Art Bell:  
 Yes, of course you could. West of the Rockies, you're on the air with Nick Cook. Hi.
@@ -1369,7 +1369,7 @@ And there's just no mistake about it.
 Okay, all right. All right, sir, hold on. All right, that's a fair, reasonable thing to say based on what we know about the aid that we gave him back when he was having his little problem with Iran and all the rest of that. So, what do you say about that?
 
 [02:43:08] Nick Cook:  
-Well, again, hi, and I'm very envious of you. Is there in New Mexico? It's one of my favorite places. But to address the question, I don't know about. I generally don't know about the chemical and biological weapons sides. It's not my expertise. What I do know, because we at Jane's Defence Weekly covered the exhibition, was in the late 1980s, Iraq, Baghdad held a defence exhibition, and you could see as you went around it that multiple companies and countries from the West were selling Saddam Hussein high-tech weaponry. But of course, they were doing that then in the context of the Iran War, and Iran was seen as the threat, and Saddam was seen as the ally. How quickly things change! I mean, that we see this all the time nowadays. In the days of the Cold War, when everything was very polarised, change was very slow, and we look back on that now with a great deal of nostalgia, which is strange given that annihilation, nuclear annihilation, was just around the corner. But what a much more dangerous world we live in now because friends can become enemies with frightening speed, and we've seen that unfortunately in the last year or two.
+Well, again, hi, and I'm very envious of you there in New Mexico. It's one of my favorite places. But to address the question, I don't know about. I generally don't know about the chemical and biological weapons sides. It's not my expertise. What I do know, because we at Jane's Defence Weekly covered the exhibition, was in the late 1980s, Iraq, Baghdad held a defence exhibition, and you could see as you went around it that multiple companies and countries from the West were selling Saddam Hussein high-tech weaponry. But of course, they were doing that then in the context of the Iran War, and Iran was seen as the threat, and Saddam was seen as the ally. How quickly things change! I mean, that we see this all the time nowadays. In the days of the Cold War, when everything was very polarised, change was very slow, and we look back on that now with a great deal of nostalgia, which is strange given that annihilation, nuclear annihilation, was just around the corner. But what a much more dangerous world we live in now because friends can become enemies with frightening speed, and we've seen that unfortunately in the last year or two.
 
 [02:44:21] Art Bell:  
 Well, that's fair answer. Friends can become very quick enemies. I guess we better be careful about who we befriend in the future. Listen, your book is The Hunt for Zero Point. I presume people can get it now. You said it's written as a thriller, which is very tempting for me. I love thrillers, particularly high-tech thrillers. Is it on `amazon.com`?

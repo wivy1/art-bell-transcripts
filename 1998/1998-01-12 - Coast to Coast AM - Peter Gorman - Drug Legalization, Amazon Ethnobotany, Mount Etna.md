@@ -614,7 +614,7 @@ Well, they synthesize. You know, in the real world, someone is going to profitee
 Nothing changes, huh?
 
 [01:11:53] Peter Gorman:  
-Ah, this. I mean, you know, if we're realistic human beings, somebody wants to try it. Somebody has access it. You can have it, whether it's bathtub gin. You can buy whatever you like at liquor store now, and yet still people are, you know, distilling spirits here and there, right? And I mean,
+Ah, this. I mean, you know, if we're realistic human beings, somebody wants to try it. Somebody has access to it. You can have it, whether it's bathtub gin. You can buy whatever you like at a liquor store now, and yet still people are, you know, distilling spirits here and there, right? And I mean,
 
 [01:12:11] Art Bell:  
 Peter, you can buy anything you got the money for.
@@ -1706,7 +1706,13 @@ Hi, Art Bell.
 Yes, sir.
 
 [02:25:37] Caller 21 (Seth):  
-My name is Seth, and I'm from Utah.
+My name is Seth, and I'm from Orem,
+
+[02:25:39] Art Bell:  
+Where?
+
+[02:25:40] Caller 21 (Seth):  
+Utah.
 
 [02:25:40] Art Bell:  
 Orem, Utah.
@@ -2039,10 +2045,16 @@ Well, I don't doubt it for a second. I don't doubt it. We tend to rewrite histor
 Absolutely.
 
 [02:43:05] Art Bell:  
-You know,
+You know, flares.
 
 [02:43:06] Caller 26 (Jim):  
-Flares. There was a crash retrieval case too. There was also residents that I've even had people who are in logging companies now, who were loggers back then and executives now, who claim to have almost gotten into fistfights with soldiers on the logging roads, not because they cared one bit about UFOs, but they wanted to go into the area to work and they were denied access.
+There was a crash retrieval case too.
+
+[02:43:08] Art Bell:  
+Uh-huh.
+
+[02:43:08] Caller 26 (Jim):  
+There was also residents that I've even had people who are in logging companies now, who were loggers back then and executives now, who claim to have almost gotten into fistfights with soldiers on the logging roads, not because they cared one bit about UFOs, but they wanted to go into the area to work and they were denied access.
 
 [02:43:29] Art Bell:  
 Uh-huh. I sincerely appreciate your report and believe every word of it. Thank you very much. Really typical. I get so much information from law officers regarding this topic. As a matter of fact, I've got a couple. I've just been biding my time to read you, and I will the next day or so. But tomorrow night, in the first hour of the program, Frances Emma Barwood is going to be on. You're not going to want to miss that. She's running for office, and I'm not going to steal her thunder tonight until you will let her sort of announce it for you tomorrow. So Frances Emma Barwood from Arizona tomorrow night, followed by Gerald Celente. Gerald Celente is a very, very interesting fellow. We had he's from the Trends Research Institute, and a couple of weeks ago, Linda Moulton Howe interviewed him on environmental questions. And he is, without question, an environmentalist and one who watches trends, real trends. As a matter of fact, has a book called Trends 2000. So we're going to be interviewing Gerald Celente tomorrow in the second hour of the program, following Frances Emma Barwood, it's going to be a very very interesting program tomorrow night. Do not miss it. On the first-time caller line, you're on the air. Hi.
@@ -2150,7 +2162,7 @@ You aren't.
 No.
 
 [02:50:17] Caller 28 (Will):  
-And that Victor, he's a scam artist.
+Oh. And that Victor, he's a scam artist.
 
 [02:50:20] Art Bell:  
 All right. Well, now you've jumped subjects on me, Will, which you always do. Wolves to Victor. Wolves to Victor. Now, I, you know, the way they used to trap wolves is, in my opinion, cruel as hell. And I'm going to be. You're going to have to convince me of the harm that wolves are doing before I say it's a good idea. And then, if it is, and if they need to be thinned, then they ought to be killed humanely, not left to try and chew their leg off before somebody can get to them the next day. I'm not favor that. Will. West of the Rockies, you're on the air. Hello.

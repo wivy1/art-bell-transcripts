@@ -554,16 +554,22 @@ Really?
 Usually at the new expanded in the broadcast band from sixteen ten up to seven seventeen hundred.
 
 [00:32:14] Art Bell:  
-A lot. A lot of people don't even know the AM band expanded. You know, the newer radios have it, of course, but the AM band used to end at 1600. Now it goes all the way up to what seventeen seventeen
+A lot. A lot of people don't even know the AM band expanded. You know, the newer radios have it, of course, but the AM band used to end at 1600. Now it goes all the way up to what, seventeen-
 
 [00:32:24] Harry Helms:  
-Hundred even
+Seventeen hundred even.
 
 [00:32:25] Art Bell:  
 1700. So there's a whole new part of the AM band, and you're telling me there are pirates that are jumping in that part of the band?
 
 [00:32:32] Harry Helms:  
-Particularly in Boston and South Florida, many of these pirates are almost community stations serving a new immigrant group.
+Particularly in Boston and South Florida.
+
+[00:32:35] Art Bell:  
+Really?
+
+[00:32:35] Harry Helms:  
+Many of these pirates are almost community stations serving a new immigrant group.
 
 [00:32:40] Art Bell:  
 How do you recognize? How would a listener out there recognize the fact that it's a pirate, not a just another station?
@@ -894,13 +900,13 @@ I know.
 It's the only way your voice is getting out there right now.
 
 [01:00:13] Edward A. Dames:  
-I understand.
+I understand. I understand. But if-
 
-[01:00:14] Art Bell:  
-Understand,
+[01:00:15] Art Bell:  
+Okay, so-
 
 [01:00:15] Edward A. Dames:  
-But if you want to come to that, you can hit. Anybody wants to do that, they can register via my website. If you can't make it to that, you can get a tape of it by going to a website. `arealiensreal.com`, and you can order the videotapes. But I would encourage you to attend because we'll be able to interact, especially if you're an intelligence officer.
+If you want to come to that, you can hit the- Anybody wants to do that, they can register via my website. If you can't make it to that, you can get a tape of it by going to a website. `arealiensreal.com`, and you can order the videotapes. But I would encourage you to attend because we'll be able to interact, especially if you're an intelligence officer.
 
 [01:00:37] Art Bell:  
 Well, maybe they tipped you over the edge, but you can't tell me that all the targeting you were doing in the military was Their idea, this exotic stuff. How else did you earn the moniker Doctor Doom?
@@ -1409,7 +1415,7 @@ Well, you know, I hate to say this, but I would say in that regard, thank God. A
 You're wrong, Art.
 
 [01:38:42] Art Bell:  
-Faded. Oh, but it did. Well, I mean,
+It faded. Oh, but it did. Well, I mean,
 
 [01:38:44] Edward A. Dames:  
 You're wrong.
@@ -1418,7 +1424,7 @@ You're wrong.
 Parts of it did, Ed. The manned part.
 
 [01:38:47] Edward A. Dames:  
-The civilian parts did, Art.
+The civilian- the civilian parts did, Art.
 
 [01:38:48] Art Bell:  
 Yeah, the part. Well, the- how about the part of going on past the moon to Mars and beginning to reach out a little bit? That part.
