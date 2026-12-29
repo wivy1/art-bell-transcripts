@@ -200,7 +200,13 @@ You know what? One of the most influential months of my life was when I read Gra
 Graham Hancock is rather convinced that lying below the left paw of the Sphinx is a chamber, which contains knowledge from a previous civilization. You aware of that?
 
 [00:19:36] William Henry:  
-Oh yes, absolutely. I go into detail into it in my book because, according to Nostradamus, one of the missions of the Peacemaker is to actually enter that Hall of Records.
+Oh yes, absolutely.
+
+[00:19:37] Art Bell:  
+Mm-hmm. You-
+
+[00:19:38] William Henry:  
+I go into detail into it in my book because, according to Nostradamus, one of the missions of the Peacemaker is to actually enter that Hall of Records.
 
 [00:19:46] Art Bell:  
 Yes.
@@ -1094,7 +1100,13 @@ And I'd like to know your comments on that. And also, I would like to point out 
 Thank you. The Tomb of God is another book on Rennes-le-Chateau. It purports to locate the actual tomb of Jesus at Rennes. The idea being that he would have lived out his lifetime after the crucifixion in or near that area, and was up to some pretty sneaky activity there, apparently. And it was a sensational bestseller in England. And we really don't have this type of discussion about Rennes-le-Chateau and the survival of Jesus after the crucifixion in this country as they do in Europe. They're well. They're deeply rooted in the Gnostic tradition there, and are actively pursuing many of these secrets right now. And in fact, I have a book coming out probably next year called Blue Apples, which represents a potential solution to the mystery of Rennes-le-Chateau.
 
 [01:25:03] Art Bell:  
-When the Hall of Records is opened, when this chamber under the Sphinx that they have definitely confirmed now is there, at least with radar, is open, and the Hall of Records is recovered, what specifically do you expect them to find?
+When the Hall of Records is opened, when this chamber under the Sphinx that they have definitely confirmed now is there, at least with radar, is open, and the Hall of Records is recovered,
+
+[01:25:19] William Henry:  
+Mm-hmm.
+
+[01:25:20] Art Bell:  
+what specifically do you expect them to find?
 
 [01:25:24] William Henry:  
 I expect them to find a 45-foot-high device, called the Great Ascender, Osiris's ladder into heaven, Jacob's ladder, the Tree of Life. These are various names for the same device. It has an Ark of the Covenant, a transdimensional device as a base, and it has this enormous golden pillar on top of it. In the stories recorded by Zecharia Sitchin and even recorded in the Book of Daniel, this device is used apparently to open up gateways to other dimensions. And I believe that among other artifacts, that this will be the primary artifact that is discovered within the Hall of Records.

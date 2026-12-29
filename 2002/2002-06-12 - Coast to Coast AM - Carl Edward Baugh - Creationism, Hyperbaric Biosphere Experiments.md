@@ -940,10 +940,10 @@ How long did it live?
 It lived that season.
 
 [01:19:40] Carl Edward Baugh:  
-Okay, that's all. That's
+Okay, now-
 
 [01:19:41] Art Bell:  
-All. Just that season.
+That's all. That's all. Just that season.
 
 [01:19:43] Carl Edward Baugh:  
 And you don't know what variant parameter you used to produce that.

@@ -735,7 +735,7 @@ Show me a politician that doesn't lie, and so the American people understand tha
 Yes,
 
 [00:55:36] Caller 3 (Doc):  
-I think the government is in denial that these were racist motivated, because I think the government is afraid of
+I think the government is in denial that these were racist motivated, because I think the government is afraid of a race war.
 
 [00:55:43] Art Bell:  
 You mean Clinton?

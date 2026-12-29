@@ -1678,8 +1678,8 @@ Well, I would think the Chinese would be good at it anyway, because the Chinese 
 [02:31:05] Edward A. Dames:  
 That, number one. And number two, it's just more acceptable- was more acceptable in their paradigm and their zeitgeist than it was here, where we viciously fought it in the Pentagon and other places.
 
-[02:31:18] Art Bell:  
-All right. Let's see. Wildcard line. You're on the air with Major Ed Dames. Hello.
+[02:31:17] Art Bell:  
+Mm-hmm. All right. Let's see. Wildcard line. You're on the air with Major Ed Dames. Hello.
 
 [02:31:23] Caller 9 (Greg):  
 Good morning, gentlemen. This is Greg in El Cajon, California.
@@ -1697,7 +1697,7 @@ Okay.
 Ed, you mentioned that the Earth changes would be of biblical proportions. Would these biblical changes include a large decrease in our Earth's population, and is this something that could possibly occur within the next 12 months? Thank you, gentlemen.
 
 [02:31:47] Art Bell:  
-All right. Of biblical proportions.
+Mm-hmm. All right. Of biblical proportions.
 
 [02:31:50] Edward A. Dames:  
 Yes, a large decrease in the population of mankind, and it's happening now. So it's- we're on the front end of this now.
@@ -2540,7 +2540,13 @@ My question was to Mr. Dames. Mr. Dames, I don't know if this will be like sacri
 Ooh, all right, Ed.
 
 [03:17:56] Edward A. Dames:  
-We could certainly use that as a search term. What it would end up resulting in, I have no idea, and I have never used it as a search term before. Now I've got one thing on my list already for our next show, and that's the Columbine event, which is a horrible event, and I have a feeling that I'm going to have a number two here in a moment.
+We could certainly use that as a search term. What it would end up resulting in, I have no idea, and I have never used it as a search term before. Now I've got one thing on my list already for Art's next show, and that's the Columbine event-
+
+[03:18:15] Art Bell:  
+Yes.
+
+[03:18:15] Edward A. Dames:  
+-which is a horrible event, and I have a feeling that I'm going to have a number two here in a moment.
 
 [03:18:22] Art Bell:  
 Boy, the resurrection, that is a whale of a target. That's a whale of a target.

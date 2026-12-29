@@ -728,10 +728,16 @@ It just explodes on them.
 An aneurysm. We should tell people who might not know is what is an aneurysm.
 
 [00:45:04] Pamela Reynolds:  
-Well, it's a ballooning of the vein or artery, where the wall of the artery becomes very thin, like the wall on a tire, and it'll bubble out and eventually explode. Of course, flooding the vital organ with blood, and that's certain death.
+Well, it's a ballooning of the vein or artery, where the wall of the artery becomes very thin, like the wall on a tire,
+
+[00:45:12] Art Bell:  
+Uh-huh.
+
+[00:45:12] Pamela Reynolds:  
+And it'll bubble out and eventually explode. Of course, flooding the vital organ with blood, and that's certain death. There's no way around it.
 
 [00:45:20] Art Bell:  
-And you virtually die instantly. Almost, I think.
+And you virtually die instantly almost, I think.
 
 [00:45:23] Pamela Reynolds:  
 Exactly.
@@ -1577,7 +1583,13 @@ But I've got to tell you, I felt about as attached to it, less attached to it th
 So, like, if you had had to leave at that moment, you wouldn't have mourned as you left your body.
 
 [01:12:33] Pamela Reynolds:  
-Oh no, no problem. But the feeling of coming out of it, especially having endured so much pain for so long, the feeling was total freedom, total peace. Complete serenity.
+Oh no, no problem. But the feeling of coming out of it, especially having endured so much pain for so long, the feeling was total freedom, total peace.
+
+[01:12:44] Art Bell:  
+Uh-huh.
+
+[01:12:45] Pamela Reynolds:  
+Just complete serenity.
 
 [01:12:48] Art Bell:  
 All right. Yeah, I wanted to understand the state of consciousness, and that sounds really complete. In fact, super consciousness.
@@ -1643,7 +1655,7 @@ No, I wanted to go. It was wonderful. I cannot find words to express how incredi
 Your grandmother.
 
 [01:14:29] Pamela Reynolds:  
-My grandmother, and I sort of turned around to look from where her voice was coming, and there she was.
+Mm-hmm. My grandmother, and I sort of turned around to look from where her voice was coming, and there she was.
 
 [01:14:38] Art Bell:  
 And there she was.
@@ -2000,7 +2012,13 @@ Absolutely, there was no, in my experience, there was no great merging into one 
 That you know, that's what I've always wanted to know. Although you have to wonder if, from where you were, you were to move onward, if that would change. There's no way to know that, huh?
 
 [01:31:57] Pamela Reynolds:  
-Well, no, not from where I am right now. I suspect it would not, though, and the reason I suspect that is because there was a great chorus going on, and the chorus contained the different tones of the different people that I was with. Now, as a musician, I can tell you that when you create that many tones, what you end up with is discordance. However, it was just the opposite. It was the most beautiful harmony I have ever experienced, and I cannot tell you. Even though my theory, I have a master's degree in classical composition, and I cannot tell you how that is possible. But it is possible. It happened, and I could easily see how leaving out even one of those tones would leave a great hole in the chorus, a very empty place in the chorus.
+Well, no, not from where I am right now.
+
+[01:31:59] Art Bell:  
+Uh-huh.
+
+[01:32:00] Pamela Reynolds:  
+I suspect it would not, though, and the reason I suspect that is because there was a great chorus going on, and the chorus contained the different tones of the different people that I was with. Now, as a musician, I can tell you that when you create that many tones, what you end up with is discordance. However, it was just the opposite. It was the most beautiful harmony I have ever experienced, and I cannot tell you. Even though my theory, I have a master's degree in classical composition, and I cannot tell you how that is possible. But it is possible. It happened, and I could easily see how leaving out even one of those tones would leave a great hole in the chorus, a very empty place in the chorus.
 
 [01:32:51] Art Bell:  
 Do you think that it? Of course, there's not going to be a way for you to answer this unless you had a conversation. But do you think it's going to be the same for everybody, or an individual experience for everybody?
@@ -2240,7 +2258,13 @@ I can certainly understand why it would be referred to as that.
 A heightened intuitiveness. How about that?
 
 [01:39:38] Pamela Reynolds:  
-Yeah, but it's a little more than that. I paid very close attention to how it works in me, and I notice that it's not purely telepathic. I've noticed that a lot of it, at least half of it, is Sherlock Holmes syndrome. Again, physical law: if you do this, this will happen. Cause and effect. I have a heightened perception of what's going on. If a person is telling me a story and swearing it's true while he's shaking his head backwards and forwards, I'm pretty sure they're lying. And that, to me, is not necessarily psychic phenomenon, as I understand it. And yet, when I think it's combination of things, I think that this is the thing that everyone has, and we've allowed our intellects to override it. I really believe that it's as primitive as animal instinct.
+Yeah, but it's a little more than that. I paid very close attention to how it works in me, and I notice that it's not purely telepathic. I've noticed that a lot of it, at least half of it, is Sherlock Holmes syndrome. Again, physical law: if you do this, this will happen. Cause and effect.
+
+[01:39:58] Art Bell:  
+Uh-huh.
+
+[01:39:59] Pamela Reynolds:  
+I have a heightened perception of what's going on. If a person is telling me a story and swearing it's true while he's shaking his head backwards and forwards, I'm pretty sure they're lying. And that, to me, is not necessarily psychic phenomenon, as I understand it. And yet, when I think it's combination of things, I think that this is the thing that everyone has, and we've allowed our intellects to override it. I really believe that it's as primitive as animal instinct.
 
 [01:40:30] Art Bell:  
 How soon after coming out of this did that begin? Did you notice?
@@ -2336,7 +2360,13 @@ Okay, tell us as much of that as you're able, if you would please, because this 
 Yes, I saw what a lot of people, other people see, vast earth changes. I see a consciousness change, and I think that's going to happen around 2012
 
 [01:46:33] Art Bell:  
-2012 end of the Mayan calendar.
+2012.
+
+[01:46:34] Pamela Reynolds:  
+Mm-hmm.
+
+[01:46:34] Art Bell:  
+End of the Mayan calendar.
 
 [01:46:36] Pamela Reynolds:  
 Really?
@@ -2474,7 +2504,13 @@ It does.
 Yes, it does. Now I would like to know why this terrible insult to my brain and my body did not interfere with that process. And again, the only way we're going to find that out is research.
 
 [01:51:58] Art Bell:  
-Well, you know, they have. There's some really interesting research, Pam. There have been people, believe it or not, who have had half their brains or better actually removed, and they remain functional in every way.
+Well, you know, they have. There's some really interesting research, Pam. There have been people, believe it or not, who have had half their brains or better actually removed,
+
+[01:52:11] Pamela Reynolds:  
+Mm-hmm.
+
+[01:52:11] Art Bell:  
+And they remain functional in every way.
 
 [01:52:15] Pamela Reynolds:  
 Precisely.
@@ -2624,7 +2660,13 @@ So, the very last bastion for the brainwave theory is that they don't believe th
 For an hour without oxygen, I don't think so.
 
 [01:57:55] Pamela Reynolds:  
-I don't think so either, and neither do my doctors. They feel like if that kind of hallucination would definitely record it, we would have seen something. And the whole theory behind, I heard what was going on in the operating room and built a picture. They put speakers in my ears that made such a loud clicking noise that I'm told if I were fully conscious, I couldn't have heard a thing.
+Uh-huh. I don't think so either, and neither do my doctors.
+
+[01:57:58] Art Bell:  
+Uh-huh.
+
+[01:57:59] Pamela Reynolds:  
+They feel like if that kind of hallucination would definitely record it, we would have seen something. And the whole theory behind, I heard what was going on in the operating room and built a picture. They put speakers in my ears that made such a loud clicking noise that I'm told if I were fully conscious, I couldn't have heard a thing.
 
 [01:58:22] Art Bell:  
 Why would they do that?
@@ -3239,10 +3281,10 @@ I have a number here too.
 So do I. Somebody passed it on to me. Well, great. Would that number happen to be 1-800-475-7161?
 
 [02:27:51] Pamela Reynolds:  
-Perfect, thanks.
+Perfect. Thank you.
 
 [02:27:52] Art Bell:  
-Really.
+Okay. Really.
 
 [02:27:52] Pamela Reynolds:  
 Or for those who want to contribute online, they can go to my website at `pamreynolds.com`, click on a message from Pam, and that will give you a link that will take you directly to the contribution page.

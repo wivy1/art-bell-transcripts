@@ -857,10 +857,10 @@ Yeah, I know.
 That's the advantage of the internet. We can actually get information to us without the paper trail of who sent it if they don't want to be known.
 
 [01:07:28] Art Bell:  
-I know. You can be a dog on the internet. You
+I know. You can be a dog on the internet, Richard.
 
 [01:07:31] Richard C. Hoagland:  
-Got it. They can email our kind of counter identity, which is lunaranomalies dot com. Mike Bara's website, my colleague and friend from Boeing, at www dot lunaranomalies dot com. If you go there, you will see an email address. Send email; it is forwarded to me after appropriate filtering, so I don't get any of the noise. Because there's no way that with our limited resources we could go through what you have to go through, Art. All right. So I have deliberately not had a public email for Enterprise because we would never get anything done. And a lot of this requires a lot of time and research and effort, and even paying people. There's the fax machine. Yep. And paying people to go through the National Archives. So in the next half hour, I'm going to detail some of the things I laid out at the preparedness conference in terms of what we found in the National Archives as to who is doing what to us in terms of hijacking the NASA program and what their agenda is, where it came from, and what we can do about it to change it. Because unless you can change it, it's pointless to even have the discussion.
+You got it. They can email our kind of counter identity, which is lunaranomalies dot com. Mike Bara's website, my colleague and friend from Boeing, at www dot lunaranomalies dot com. If you go there, you will see an email address. Send email; it is forwarded to me after appropriate filtering, so I don't get any of the noise. Because there's no way that with our limited resources we could go through what you have to go through, Art. All right. So I have deliberately not had a public email for Enterprise because we would never get anything done. And a lot of this requires a lot of time and research and effort, and even paying people. There's the fax machine. Yep. And paying people to go through the National Archives. So in the next half hour, I'm going to detail some of the things I laid out at the preparedness conference in terms of what we found in the National Archives as to who is doing what to us in terms of hijacking the NASA program and what their agenda is, where it came from, and what we can do about it to change it. Because unless you can change it, it's pointless to even have the discussion.
 
 [01:08:38] Art Bell:  
 Well, I suppose so. And unless you can tell me what you think the end game is, in other words, if we don't change anything, then what is the end game for those who are doing what you think they're doing?
@@ -1052,10 +1052,10 @@ The cliche we see in the Indiana Jones movies is not a cliche. It's real. They a
 I really believe I've seen quite a bit on that. I think you're right. Yeah.
 
 [01:26:22] Richard C. Hoagland:  
-So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: 19.5 degrees and 33, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and numbered their launch site for the V-2s launch site thirty three. It was
+So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: 19.5 degrees and 33, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and numbered their launch site for the V-2s launch site thirty three. It was the only one!
 
 [01:26:54] Art Bell:  
-The only one. Even all of this, Richard, going back to the Faxon's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
+Even all of this, Richard, going back to the faxer's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
 
 [01:27:12] Richard C. Hoagland:  
 But will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a clock ticking,
@@ -1289,10 +1289,10 @@ If you had been standing at the landing site watching this thing come down out o
 Right.
 
 [01:42:07] Richard C. Hoagland:  
-I mean, this sounds like a broken record, but unless you understand the kooky minds that have crafted this ritual, which is part of a lot of other kooky rituals that people all this planet for several
+I mean, this sounds like a broken record, but unless you understand the kooky minds that have crafted this ritual, which is part of a lot of other kooky rituals that people all over this planet for the last several thousand years.
 
 [01:42:19] Art Bell:  
-Thousand years, the mathematical odds are pretty interesting.
+I must admit that the mathematical odds are pretty interesting.
 
 [01:42:22] Richard C. Hoagland:  
 Oh, they're extraordinary.

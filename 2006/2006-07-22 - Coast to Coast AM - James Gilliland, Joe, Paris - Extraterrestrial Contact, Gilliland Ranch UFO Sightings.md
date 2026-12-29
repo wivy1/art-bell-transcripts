@@ -670,16 +670,25 @@ Yeah, one of our partners is a Lockheed Skunk Works guy that's retired, and he m
 All right. Exactly what have you been seeing tonight?
 
 [01:26:43] Joe:  
-Well, the one that I can absolutely tell you that appeared to the right of Mount Adams, and came out of nowhere, and -
+Well, the one that I can absolutely tell you -
+
+[01:26:48] Art Bell:  
+Mm-hmm.
+
+[01:26:48] Joe:  
+That appeared to the right of Mount Adams, and came out of nowhere, and -
 
 [01:26:59] Art Bell:  
 Describe it.
 
 [01:27:01] Joe:  
-It came out as a dull light, and then all of a sudden it was more of a white flash. It went off easily, 40, 50 miles. Went up about 10 degrees in angulation from where we are sitting, and then there was a second craft that caught up to it. I've seen UFOs before in Mexico in the day.
+It came out as a dull light, and then all of a sudden it was more of a white flash. It went off easily, 40, 50 miles. Went up about 10 degrees in angulation from where we are sitting, and then there was a second craft that caught up to it. I've seen UFOs before in Mexico in the day. I -
 
 [01:27:27] Art Bell:  
-All right, but what is nighttime here?
+All right, but what you saw tonight -
+
+[01:27:28] Joe:  
+You know, it is nighttime here.
 
 [01:27:31] Art Bell:  
 Yeah, what you are seeing tonight? I guess I ought to put it that way. There's no question in your mind; these are not conventional aircraft.

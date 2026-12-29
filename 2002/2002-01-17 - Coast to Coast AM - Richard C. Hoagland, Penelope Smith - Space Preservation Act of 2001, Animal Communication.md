@@ -18,10 +18,10 @@ Oh, good evening, Art.
 Good evening.
 
 [00:03:36] Richard C. Hoagland:  
-You had to use the word the M word. The mogul word.
+You had to use the word the M word.
 
-[00:03:40] Art Bell:  
-Yes.
+[00:03:39] Art Bell:  
+The mogul word. Yes.
 
 [00:03:41] Richard C. Hoagland:  
 You know, it really is fun being a mogul.
@@ -375,7 +375,13 @@ He mentioned that this was going on all over the solar system. In addition to pl
 Oh yes.
 
 [00:23:36] Richard C. Hoagland:  
-So if this is endemic to the whole solar system, as the hyperdimensional model says, then this chemtrail thing is a desperate last-gasp stopgap measure that really is not adequate to the task. Now, the reason you would do that is because you don't know any better, that you don't understand the physics of the cause. Therefore, you cannot even begin to think of the physics of the solution, because you are a tightly closed in group that doesn't get any information coming in from the outside that makes policy in a vacuum and is doing dumb, stupid stuff because you're not bringing in people that might show you how to do bright, non-stupid stuff. You see what this is? Why you need a public discussion and debate. The founding fathers were not dummies. They understood that public policy that is formulated in the back room can sometimes go radically awry because it doesn't get the right expertise coming into the room to say, "Wait a minute, guys, do this as opposed to that."
+So if this is endemic to the whole solar system, as the hyperdimensional model says, then this chemtrail thing is a desperate last-gasp stopgap measure-
+
+[00:23:47] Art Bell:  
+Hmm.
+
+[00:23:48] Richard C. Hoagland:  
+-that really is not adequate to the task. Now, the reason you would do that is because you don't know any better, that you don't understand the physics of the cause. Therefore, you cannot even begin to think of the physics of the solution, because you are a tightly closed in group that doesn't get any information coming in from the outside that makes policy in a vacuum and is doing dumb, stupid stuff because you're not bringing in people that might show you how to do bright, non-stupid stuff. You see what this is? Why you need a public discussion and debate. The founding fathers were not dummies. They understood that public policy that is formulated in the back room can sometimes go radically awry because it doesn't get the right expertise coming into the room to say, "Wait a minute, guys, do this as opposed to that."
 
 [00:24:40] Art Bell:  
 Okay, but again, I really do say that if it was something that radical for which we're seeking or attempting a remedy, then I understand why they wouldn't make it public. I really do. I understand that we would all like the public debate, but there'd be more than that, Richard. There would be public panic.

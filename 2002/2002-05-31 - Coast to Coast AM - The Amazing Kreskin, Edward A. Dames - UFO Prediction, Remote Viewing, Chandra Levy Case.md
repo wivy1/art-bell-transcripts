@@ -956,7 +956,7 @@ Do you think
 There'll still be a war.
 
 [01:11:22] Art Bell:  
-Yeah. Do you think it's possible that they could have a conventional war that wouldn't go nuclear? Now, there are what three wars are so deep now? If they have another war now, both sides have nuclear weapons. Could they have a war, and on both sides they'd restrain from using nuclear weapons? It doesn't seem likely, does it?
+Yeah. Do you think it's possible that they could have a conventional war that wouldn't go nuclear? Now, they're what, three wars or so deep now? If they have another war now, both sides have nuclear weapons. Could they have a war, and on both sides they'd restrain from using nuclear weapons? It doesn't seem likely, does it?
 
 [01:11:44] Edward A. Dames:  
 It doesn't seem likely, but who knows? Yes, it's possible. But we would still be watching. We would still be watching, especially the Pakistanis. We would in a moment they started. In fact, we wouldn't wait. We would not wait under those circumstances. We would probably preempt the Pakistanis. That's my guess. We have to choose sides, and the Indians are the winners. They're going to be-

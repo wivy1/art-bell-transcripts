@@ -246,7 +246,19 @@ What's troubling to me is something unknown has happened before, and we are not 
 In their mouths.
 
 [00:32:19] Whitley Strieber:  
-With the stuff their stomachs with temperate zone plants that they had been eating, and that they certainly could never have eaten in that place again from the day they died until the day they were unearthed. And so, whatever happened, happened very suddenly. Even if it was only over a few days, it happened suddenly, and it was effectively permanent. And if you look at what happened in Peru, the scientists who looked at those plants are saying it happened really very suddenly. And to get to the story, you just go to my website and put Peru in the search engine, and you'll find the story immediately.
+With the stuff-
+
+[00:32:21] Art Bell:  
+Their stomachs.
+
+[00:32:22] Whitley Strieber:  
+With temperate zone plants
+
+[00:32:24] Art Bell:  
+Yes.
+
+[00:32:24] Whitley Strieber:  
+that they had been eating, and that they certainly could never have eaten in that place again from the day they died until the day they were unearthed. And so, whatever happened, happened very suddenly. Even if it was only over a few days, it happened suddenly, and it was effectively permanent. And if you look at what happened in Peru, the scientists who looked at those plants are saying it happened really very suddenly. And to get to the story, you just go to my website and put Peru in the search engine, and you'll find the story immediately.
 
 [00:33:06] Art Bell:  
 Well, all of this evidence- I mean, whether it's the contemporary Woods Hole stuff or whether it's archaeological evidence that is so clear, or any of the rest of it- it just seems so overwhelming when you add it up with what's happening right now for them to be still just not coming off that position at all.
@@ -832,10 +844,10 @@ You know ordinary pieces of aluminum. But you know we're using what we consider 
 Yes.
 
 [01:52:34] Colm Kelleher:  
-Or objects that have come out of other extremities, they all said the same thing. They're all terrestrial, you know. They're all. In many cases, they have a mundane explanation. You know, we had a very very high quality interview with a family. It was a mother, daughter, and another child who wasn't there had a very intense abduction experience just outside San Francisco. We they came to our office here at NIDS, and we spent almost a day carefully interviewing several people involved, and there is no doubt in our minds that these people absolutely believed that outside San Francisco one night that this large object came right over their car. They pulled over their car, and both the mother and the daughter remembered that the husband was left in the car while the mother and daughter were floated up into this object. And after that event, the mother began to feel discomfort up in her sinus cavities. And make a long story short, one morning she was shaking her head because it was particularly uncomfortable, and something popped
+Or objects that have come out of other extremities, they all said the same thing. They're all terrestrial, you know. They're all. In many cases, they have a mundane explanation. You know, we had a very very high quality interview with a family. It was a mother, daughter, and another child who wasn't there had a very intense abduction experience just outside San Francisco. We they came to our office here at NIDS, and we spent almost a day carefully interviewing several people involved, and there is no doubt in our minds that these people absolutely believed that outside San Francisco one night that this large object came right over their car. They pulled over their car, and both the mother and the daughter remembered that the husband was left in the car while the mother and daughter were floated up into this object. And after that event, the mother began to feel discomfort up in her sinus cavities. And make a long story short, one morning she was shaking her head because it was particularly uncomfortable, and something-
 
 [01:54:04] Art Bell:  
-Out.
+Popped out.
 
 [01:54:04] Colm Kelleher:  
 Popped out, and she noticed it in the wash basin.

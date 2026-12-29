@@ -1358,7 +1358,19 @@ No, I don't think so. I think that it was plants, nuts, frogs, spiders.
 It was all biological material.
 
 [02:12:52] Art Bell:  
-Yes. Yes, but you said yourself, you felt the gravity with your hand. Now that's the biological effect.
+Yes.
+
+[02:12:52] Bob Lazar:  
+Hmm. That's -
+
+[02:12:54] Art Bell:  
+Yes, but you said yourself, you felt the gravity with your hand.
+
+[02:13:01] Bob Lazar:  
+Right.
+
+[02:13:01] Art Bell:  
+Now that's the biological effect.
 
 [02:13:03] Bob Lazar:  
 Right.

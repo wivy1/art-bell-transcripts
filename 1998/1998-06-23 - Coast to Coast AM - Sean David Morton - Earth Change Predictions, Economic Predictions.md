@@ -320,10 +320,10 @@ Well, here's where it begins. I mean, it begins with the China trip. I also said
 I recall.
 
 [00:23:23] Sean David Morton:  
-And then the and Nixon's political fortunes, I think, very much changed inside the media and inside his own advisers after his China trip. And I think that the same thing is going to happen with Clinton. It's going to start the beginning of the crux point of what's going to happen with him. And I believe that this is probably when indictments are going to be handed down, or when major witnesses and major embarrassments. But this is going to happen right around his birthday, which is August 17th. It's going to be about the third week of August that it's going to begin, and then he's got less than one year after that pattern, and it is my belief that you know. And as I said, watching his demise is going to be like watching a man falling off a cliff in a Charlie Chaplin movie. He's going to hit every rock on the way down, and I believe that he will leave office. The earliest would probably be January of '99. The latest would probably be by this probably the summer, early summer of 1999. But leave for
+And then the and Nixon's political fortunes, I think, very much changed inside the media and inside his own advisers after his China trip. And I think that the same thing is going to happen with Clinton. It's going to start the beginning of the crux point of what's going to happen with him. And I believe that this is probably when indictments are going to be handed down, or when major witnesses and major embarrassments. But this is going to happen right around his birthday, which is August 17th. It's going to be about the third week of August that it's going to begin, and then he's got less than one year after that pattern, and it is my belief that you know. And as I said, watching his demise is going to be like watching a man falling off a cliff in a Charlie Chaplin movie. He's going to hit every rock on the way down, and I believe that he will leave office. The earliest would probably be January of '99. The latest would probably be by this probably the summer, early summer of 1999. But leave-
 
 [00:24:26] Art Bell:  
-You think it'll be for stated health reasons.
+For, for, you think it'll be for stated health reasons.
 
 [00:24:29] Sean David Morton:  
 Stated health reasons, I think, to get him out of

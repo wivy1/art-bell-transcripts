@@ -266,10 +266,16 @@ I see.
 Which is why most of them stink to high heavens.
 
 [00:22:41] Art Bell:  
-Ah,
+Ah, so that -
 
 [00:22:41] Don Zaidle:  
-So that they tend to sleep on top of their food caches, which after a day or two become carrion. If it wasn't carrion when they found it in the first place, and by the way, don't if you happen to be hiking in bear country and you smell putrefacted meat,
+They tend to sleep on top of their food caches, which after a day or two become carrion.
+
+[00:22:47] Art Bell:  
+Ah.
+
+[00:22:47] Don Zaidle:  
+If it wasn't carrion when they found it in the first place, and by the way, don't if you happen to be hiking in bear country and you smell putrefacted meat,
 
 [00:22:57] Art Bell:  
 Yes,

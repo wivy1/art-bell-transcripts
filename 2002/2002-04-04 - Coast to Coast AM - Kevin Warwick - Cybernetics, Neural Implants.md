@@ -128,7 +128,13 @@ They say the motto of pagans is "do no harm." It's really different from people 
 You too, huh?
 
 [00:23:39] Caller 2 (Jenny):  
-I've been picking up something the last few days. Yeah.
+I've been picking up something the last few days.
+
+[00:23:42] Art Bell:  
+Mm-hmm.
+
+[00:23:42] Caller 2 (Jenny):  
+Yeah.
 
 [00:23:43] Art Bell:  
 Yeah.
@@ -266,6 +272,12 @@ Parked at the grocery store. It's wonderful.
 
 [00:29:07] Art Bell:  
 Ah, yes. We're out there giving away.
+
+[00:29:08] Caller 4:  
+You betcha.
+
+[00:29:09] Art Bell:  
+Yeah.
 
 [00:29:09] Caller 4:  
 You guys really are. I got a whole bunch of things to tell you.
@@ -1364,10 +1376,10 @@ Oh, I think, yeah, regularly a while back. I mean, she's known that it's been a 
 Well, you mentioned you've got 18 to 20 wires coming out just below the elbow there.
 
 [01:39:03] Kevin Warwick:  
-That's right.
+That's right, yeah.
 
 [01:39:03] Art Bell:  
-Yeah. How did she react to that? I mean, is it like, honey, those wires look actually handsome on you?
+How did she react to that? I mean, is it like, honey, those wires look actually handsome on you, or-
 
 [01:39:07] Kevin Warwick:  
 Well, oh, it's not every husband that has a bunch of wires coming out.
@@ -1916,7 +1928,7 @@ Okay.
 Kevin, have you ever heard of a game called Shadowrun?
 
 [02:20:24] Kevin Warwick:  
-Oh, haven't. No.
+I haven't, no. No.
 
 [02:20:25] Caller 12:  
 Okay. It's a role-playing game, and it's evolved into a series of novels and all sorts of you know spin-off stuff has come from it. It deals with futuristic technology, and they have source books that go into theoretical. I'm sure that nobody has done scientific research on it. Detail on the very subjects that you're discussing, everything from say wired reflexes to make a human faster.
@@ -2069,13 +2081,16 @@ Are you aware of the fellow who's doing research into antlers and the process th
 Oh, I'm not. I must admit, I'm not.
 
 [02:31:26] Caller 13 (Ray):  
-There's a fellow who's doing this, and his primary interest has been up until now amputees, because what happens with antlers is that this is a growth of bone that comes out through the skin, and then the skin forms a connection to it, which is then impervious to disease and so on and so forth. And that research has been going on for quite a while, and it's something that if you want to do long-term electrode through the skin, you might look into. Yes.
+There's a fellow who's doing this, and his primary interest has been up until now amputees, because what happens with antlers is that this is a growth of bone that comes out through the skin, and then the skin forms a connection to it, which is then impervious to disease and so on and so forth. And that research has been going on for quite a while, and it's something that if you want to do long-term electrode through the skin, you might look into.
 
-[02:32:02] Kevin Warwick:  
-Yeah. Yeah.
+[02:32:01] Kevin Warwick:  
+Yes. Yeah. Yep, yep, yep.
 
-[02:32:02] Caller 13 (Ray):  
-Yeah. Okay. Another question that I had was whether you looked into tattooing these external wiring things on, since they have to carry very low voltage, you could probably use a magnetic ink and tattoo them on.
+[02:32:03] Art Bell:  
+Okay.
+
+[02:32:03] Caller 13 (Ray):  
+Another question that I had was whether you've looked into tattooing these external wiring things on, since they have to carry very low voltage, you could probably use a magnetic ink and tattoo them on.
 
 [02:32:23] Kevin Warwick:  
 Yeah, I don't know. In the latter thing, I mean, the antlers point is a very good one as far as infection and that aspect. But the tattooing, I don't know, we're trying something different here with direct connections to the nervous system. So rather than just going locally under the skin or from the outside, we're trying essentially to make direct connections to the brain. And really, this is a stepping off point, just connecting onto the nervous system first.

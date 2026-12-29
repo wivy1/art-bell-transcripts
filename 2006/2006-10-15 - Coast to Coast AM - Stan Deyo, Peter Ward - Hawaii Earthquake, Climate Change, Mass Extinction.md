@@ -305,11 +305,11 @@ To the south, and to - yes, I think that'd be right.
 [00:30:44] Stan Deyo:  
 Okay. For people that can't see that one, they can see it on the website. Holly's got that picture from USGS earlier this afternoon up on the website of Coast to Coast AM Talking Points. They can see it on our site. Now, what I'm seeing there is like more like a caldera edge, you know, signal with all those little small aftershocks going around forming that semicircle.
 
-[00:31:09] Art Bell:  
-Right.
+[00:31:07] Art Bell:  
+Oh, right. Right.
 
 [00:31:09] Stan Deyo:  
-Right. That's what concerns me. It's like the whole, you know, main volcanic vent is collapsing on one side. You know, depending on how much has happened down there, it might continue to go. This is such a strange quake, as they're all saying. It's like a cascade collapse, you know, stages and the weight of the other does it, and sea action, and aftershocks, and waves coming back. I'd hold my breath for a few days there, anyway.
+That's, that's what concerns me. It's like the whole, you know, main volcanic vent is collapsing on one side. You know, depending on how much has happened down there, it might continue to go. This is such a strange quake, as they're all saying. It's like a cascade collapse, you know, stages and the weight of the other does it, and sea action, and aftershocks, and waves coming back. I'd hold my breath for a few days there, anyway.
 
 [00:31:38] Art Bell:  
 All right. Well, again, they had a seismologist on KITV in Honolulu, and he said historically, with these kinds of quakes, and they've had them previously. It's been quite a while now, but they have had them previously, and usually you get the main quake, and then things settle down. But you know, earthquakes are something that we just don't know a whole lot about, and so who knows?

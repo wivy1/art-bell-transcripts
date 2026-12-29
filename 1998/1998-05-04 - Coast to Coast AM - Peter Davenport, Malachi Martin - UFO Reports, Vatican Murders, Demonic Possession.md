@@ -47,7 +47,13 @@ They are, and they are refusing to give any of the more lurid details of the mot
 Why do you think that, Father?
 
 [00:05:25] Malachi Martin:  
-Well, it's also you're asking me why I think it's a good idea in general because it doesn't evoke the copycat syndrome. These things do because about 300 year, 200 years ago, they stopped doing exorcisms in public, precisely because it evoked the copycat syndrome in people, imitators.
+Well, it's also you're asking me why I think it's a good idea in general because it doesn't evoke the copycat syndrome.
+
+[00:05:36] Art Bell:  
+Mm-hmm.
+
+[00:05:38] Malachi Martin:  
+These things do because about 300 year, 200 years ago, they stopped doing exorcisms in public, precisely because it evoked the copycat syndrome in people, imitators.
 
 [00:05:52] Art Bell:  
 Well, you have told me many times since you have done so many exorcisms that there is real, very serious, very real danger. Is it not possible? It's got to be possible that that in his work, in some way, in the middle of some exorcism or as part of one an ongoing one, or you know, who knows?
@@ -245,7 +251,19 @@ Broadcasting to 20 states and five Canadian provinces with 50,000 watts of Twin 
 Was the fact that there's nothing more appalling for the mind that I have anyway, than to come across a person technically considered a child with the hard glare of consummate hatred and complete lack of the normal reactions of compassion and feeling and understanding, and we do find that today, I was going to say increasingly, but there's a certain increase amongst the age group of six, five, no, five to eight, and that's a very disturbing thing. And it's impossible to say that it's developed by TV, by violence on TV, and that sort of business. We don't know. There's no official inquiry into it because many of the people who should be, like for instance, there's one section of the FBI, I think, at the bioethical laboratory or something. I forget the exact title, but it's one of their institutes, one of their institutes in Washington, supposed to inquire into it, but they pooh-pooh the idea of active Satanism.
 
 [00:21:05] Art Bell:  
-Well, well, all right. Here's what it seems like to me, the layman. It seems like we have some soulless people being born. I mean, even little children. Certainly, when I was little, I remember I understood life-the value of life and right and wrong-and now we have children that are killing. And when asked why they did it, they get really interesting answers, like to see what it would feel like-that sort of thing. This is from what I would consider to be a soulless being. Either that, or otherwise, you covered the ground, television, the rest of it. So then, why? What's happening?
+Well, well, all right. Here's what it seems like to me, the layman. It seems like we have some soulless people being born. I mean, even little children. Certainly, when I was little, I remember I understood life-the value of life and right and wrong-and now we have children that are killing. And when asked why they did it, they get really interesting answers, like to see what it would feel like.
+
+[00:21:39] Malachi Martin:  
+That's right.
+
+[00:21:40] Art Bell:  
+That sort of thing.
+
+[00:21:41] Malachi Martin:  
+That's right.
+
+[00:21:42] Art Bell:  
+This is from what I would consider to be a soulless being. Either that, or otherwise, you covered the ground, television, the rest of it. So then, why? What's happening?
 
 [00:21:53] Malachi Martin:  
 Well, those of us who are engaged in the field of demonology always find, finally, the footprint of the goat, the footprint of Lucifer, and that is a very distinctive thing. Very distinctive thing, and what is disturbing is that many times young persons of this ilk are very brilliant mentally. They're not. They're not stupid. They're not dull. They're not yokels. They're not. You know. They're not stupid. On the contrary, they're quite intelligent. Outstrip their peers.
@@ -1385,7 +1403,13 @@ Yes, that was in one particular period of last year.
 Last year, '97. Christmas Eve, Christmas night, a halo in the sky.
 
 [01:37:57] Malachi Martin:  
-That's right. Well, no, it was a period from the beginning of spring to- no, from the end of winter to the end of spring. There was a possibility that there would be some sign in the skies. There wasn't.
+That's right. Well, no, it was a period from the beginning of spring to- no, from the end of winter to the end of spring.
+
+[01:38:04] Caller 5 (Ron):  
+Mm-hmm.
+
+[01:38:05] Malachi Martin:  
+There was a possibility that there would be some sign in the skies. There wasn't.
 
 [01:38:09] Caller 5 (Ron):  
 You saw halo.
@@ -1514,7 +1538,25 @@ Yes.
 And we stood in mute silence. Puzzled. We couldn't get our money. We couldn't. They couldn't take our money. We couldn't get our food. We didn't want to go. We had already taken our supplies in the usual little carts they give us. But it was a symbol of what can happen when the juice stops. It was very. It was very frightening.
 
 [01:44:36] Art Bell:  
-Yes. There was a movie that I recently saw, which I just at this moment cannot recall the title of, but it was about exactly that scenario. The power went off, and the power stayed off. And in the first little bit of the time, everything was relatively normal. People got candles, but very shortly, the food stopped, the sales stopped, cars stopped. Yep. People began running out of gas.
+Yes. There was a movie that I recently saw, which I just at this moment cannot recall the title of, but it was about exactly that scenario. The power went off, and the power stayed off. And in the first little bit of the time, everything was relatively normal. People got candles.
+
+[01:44:58] Malachi Martin:  
+That's right.
+
+[01:44:58] Art Bell:  
+But very shortly, the food stopped, the sales stopped.
+
+[01:45:03] Malachi Martin:  
+Tempers frayed.
+
+[01:45:04] Art Bell:  
+Cars stopped.
+
+[01:45:05] Malachi Martin:  
+Yep.
+
+[01:45:05] Art Bell:  
+People began running out of gas.
 
 [01:45:07] Malachi Martin:  
 That's right.
@@ -1526,7 +1568,13 @@ It turned into absolute anarchy, murderous, I might add, anarchy very quickly.
 And there had to be martial law.
 
 [01:45:17] Art Bell:  
-Oh well, where possible. Now we are a nation of 260 million people, and really the only thing that allows law and order to reign is the basic respect of the massive number of people.
+Oh well, where possible. Now we are a nation of 260 million people.
+
+[01:45:23] Malachi Martin:  
+Mm-hmm.
+
+[01:45:24] Art Bell:  
+And really the only thing that allows law and order to reign is the basic respect of the massive number of people.
 
 [01:45:34] Malachi Martin:  
 That's right. That's right.

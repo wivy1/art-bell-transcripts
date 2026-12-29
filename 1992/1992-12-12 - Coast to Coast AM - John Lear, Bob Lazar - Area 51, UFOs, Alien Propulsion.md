@@ -607,10 +607,10 @@ We certainly have to find an enemy because we have billions, hundreds of billion
 All right, another quick break, John. We'll be right back. And, you know, that's a good question. Exactly why are we flying that aircraft?
 
 [01:04:46] Art Bell:  
-Good morning again from Las Vegas. I'm Art Bell with John Lear, son of Bill Lear, creator of the eight-track tape deck, the Lear Executive Jet aircraft. And John has some strong views in many areas, including aliens, UFOs, and I guess our political course in this country as well. And back now to John. John, exactly why are we developing the Aurora aircraft? Now you know
+Good morning again from Las Vegas. I'm Art Bell with John Lear, son of Bill Lear, creator of the eight-track tape deck, the Lear Executive Jet aircraft. And John has some strong views in many areas, including aliens, UFOs, and I guess our political course in this country as well. And back now to John. John, exactly why are we developing the Aurora aircraft? And-
 
 [01:05:14] John Lear:  
-The exact same question that you just asked was asked by Senator Robert Byrd, who is the chairman of the Senate House Appropriations Committee, and he went to the Deputy Secretary of Defense and said, "Hey, what is that airplane that goes Mach 8? We don't see anything in the budgets." Now Senator Byrd is one of 16 people who is allowed to see everything in black budgets.
+Well, you know, the exact same question that you just asked was asked by Senator Robert Byrd, who is the chairman of the Senate House Appropriations Committee, and he went to the Deputy Secretary of Defense and said, "Hey, what is that airplane that goes Mach 8? We don't see anything in the budgets." Now Senator Byrd is one of 16 people who is allowed to see everything in black budgets.
 
 [01:05:36] Art Bell:  
 So he said, "I don't remember signing anything on there."

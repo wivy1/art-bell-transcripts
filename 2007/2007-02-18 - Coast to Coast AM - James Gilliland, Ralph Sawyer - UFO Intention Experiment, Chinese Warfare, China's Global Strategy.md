@@ -913,7 +913,13 @@ ICBMs, which they can kind of ramp off our coast and you know threaten our major
 Well, that's certainly true. And the current administration is getting quite old. So, change is probably in the air in China. I'm hoping it goes the right way, and I'm very much aware that you think it's probably going to go the wrong way. Ralph, your book is out. I hope people rush to get it. And again, the it's the Tao of Deception, right? Unorthodox warfare in historic and modern China.
 
 [01:57:44] Ralph Sawyer:  
-Yes, sir. Well, actually, I have a number of books out. Depending on what your readers are interested in, The Tao of Spycraft is about spies. As you see, the publisher creates these titles, not me. So-
+Yes, sir. Well, actually, I have a number of books out. Depending on what your-
+
+[01:57:47] Art Bell:  
+Yes.
+
+[01:57:47] Ralph Sawyer:  
+Readers are interested in, The Tao of Spycraft is about spies. As you see, the publisher creates these titles, not me. So-
 
 [01:57:57] Art Bell:  
 All right, Ralph. Thank you for being a guest on Coast to Coast AM, and take care.

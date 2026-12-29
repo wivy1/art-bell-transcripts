@@ -815,13 +815,43 @@ What would you then call cold fusion?
 Well, cold fusion is the next stage beyond the fossil. One of the next stages. There are some other energy sources we can talk about, but let's focus on something that's absolutely proven worldwide in numerous laboratories.
 
 [01:21:55] George Noory:  
-All right, but this is where I'm headed, and then we'll come right back. Right. I believe in life someplace out there. Do you, by the way?
+All right, but this is where I'm headed, and then we'll come right back.
+
+[01:21:57] Eugene Mallove:  
+Right.
+
+[01:21:59] George Noory:  
+I believe in life someplace out there.
+
+[01:22:01] Eugene Mallove:  
+Uh-huh.
+
+[01:22:01] George Noory:  
+Do you, by the way?
 
 [01:22:02] Eugene Mallove:  
-Alien civilization? Yeah, absolutely. No question about it. In my opinion,
+Alien civilization?
 
-[01:22:07] George Noory:  
-Life is everywhere. If there's a civilization out there that's 1 million years ahead of us,
+[01:22:04] George Noory:  
+Yeah.
+
+[01:22:04] Eugene Mallove:  
+Absolutely.
+
+[01:22:05] George Noory:  
+Okay.
+
+[01:22:05] Eugene Mallove:  
+No question about it. In my opinion,
+
+[01:22:06] George Noory:  
+Where-
+
+[01:22:07] Eugene Mallove:  
+life is everywhere.
+
+[01:22:08] George Noory:  
+If there's a civilization out there that's 1 million years ahead of us,
 
 [01:22:12] Eugene Mallove:  
 Right?
@@ -1618,14 +1648,23 @@ I have been listening since practically the beginning of the show tonight. I mis
 [02:51:48] George Noory:  
 Me too, Sharon. I'm in the same boat you are.
 
-[02:51:50] Caller 22 (Sharon):  
-We're talking about cold fusion now, perhaps? Right,
+[02:51:50] Eugene Mallove:  
+We're talking about cold fusion now, perhaps?
+
+[02:51:53] Caller 22 (Sharon):  
+Right.
 
 [02:51:53] Eugene Mallove:  
 Right.
 
 [02:51:54] Caller 22 (Sharon):  
-The cold fusion, and you said that the units would probably come out when they ever get in production, around 10,000.
+The cold fusion, and you said that the units would probably come out when they ever get in production,
+
+[02:52:01] Eugene Mallove:  
+Sure. Sure.
+
+[02:52:02] Caller 22 (Sharon):  
+around 10,000.
 
 [02:52:04] Eugene Mallove:  
 Yeah, 10,000 or less. I would say that would be the range. That would be my guess.

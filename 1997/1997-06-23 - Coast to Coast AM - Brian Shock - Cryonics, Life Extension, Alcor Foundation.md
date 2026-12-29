@@ -605,10 +605,10 @@ Some of our members have talked about it. As far as I know, no one has seriously
 All right. Regarding those who have had their heads frozen, is there any thinking that there could be a possible reanimation of a head without a body?
 
 [01:10:52] Brian Shock:  
-Well, there's. I think some people hear this concept and they envision heads on plates or something like that. Well,
+Well, there's. I think some people hear this concept and they envision heads on plates or something like that.
 
 [01:11:03] Art Bell:  
-I think of heads in boxes.
+Well, I think of heads in boxes.
 
 [01:11:04] Brian Shock:  
 Heads in boxes. I don't think any of our members want that. Some of our members are very well known computer scientists and might want to be uploaded into computers, but that's not exactly the same thing as being ahead in a box.

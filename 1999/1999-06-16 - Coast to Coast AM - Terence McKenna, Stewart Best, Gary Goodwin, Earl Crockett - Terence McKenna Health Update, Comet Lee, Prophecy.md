@@ -2044,7 +2044,19 @@ Good morning, Art. I'm Brad from Poulsbo, Washington.
 Hi, Brad.
 
 [02:56:14] Caller 7 (Brad):  
-I'm listening to you on KOMO 1000. And Stewart, I'm really kind of confused, guys. Please forgive it, but has the Millennium Group reported or found a comet that is heading in this general direction?
+I'm listening to you on KOMO
+
+[02:56:17] Art Bell:  
+Yes, sir.
+
+[02:56:17] Caller 7 (Brad):  
+1000. And Stewart?
+
+[02:56:20] Stewart Best:  
+Yes.
+
+[02:56:22] Caller 7 (Brad):  
+I'm really kind of confused, guys. Please forgive it, but has the Millennium Group reported or found a comet that is heading in this general direction?
 
 [02:56:36] Stewart Best:  
 No.

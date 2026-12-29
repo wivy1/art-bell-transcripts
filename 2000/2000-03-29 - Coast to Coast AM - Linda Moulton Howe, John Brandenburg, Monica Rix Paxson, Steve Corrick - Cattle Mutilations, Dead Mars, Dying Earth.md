@@ -185,7 +185,13 @@ Well, and now you know why. 21 years ago, after I had started my first research 
 Yeah, I think everybody should think a little bit about that. Through all of these, what thousands, I guess, of mutilations that have occurred over the years. Not one person has ever been caught or arrested.
 
 [00:24:05] Linda Moulton Howe:  
-And remember, Colonel Corso, before he died, had written in his own book and had talked to me in even more detail off the record, that he himself, with his own eyes, said that he read highly classified reports in the interests of national security when he was stationed in Washington about what? About the mutilation. That word was not used. It was the excision, bloodlessly, of tissue from animals in the United States and other parts of the world by what? He said the document said extraterrestrial biological entities, and that information was considered highly classified in the interests of national security to avoid panic. Well, this area southeast of Bend, Oregon, where we've just been talking about March of 2000 and March of 1999, it has long been an area where there have been reports of unusual animal deaths referred to as mutilations. And back in 1980, there was a man named Duane Wright. He was 34 years old. He had joined a friend on a hunting trip, and Wright, who received a PhD in psychology from UCLA and a master's degree in graphics design, went along really to enjoy the beauty of the outdoors, not really to hunt. The men were in a place called Sand Springs, where forest and open range desert meet, and the year before, Wright was very curious about the area because he had discovered a dead cow wedged in the upper limbs of a huge ponderosa pine tree. What? Yes, with no possible way for the cow to have gotten there except to have been dropped from above.
+And remember, Colonel Corso, before he died, had written in his own book and had talked to me in even more detail off the record, that he himself, with his own eyes, said that he read highly classified reports in the interests of national security when he was stationed in Washington about what? About the mutilation. That word was not used. It was the excision, bloodlessly, of tissue from animals in the United States and other parts of the world by what? He said the document said extraterrestrial biological entities, and that information was considered highly classified in the interests of national security to avoid panic. Well, this area southeast of Bend, Oregon, where we've just been talking about March of 2000 and March of 1999, it has long been an area where there have been reports of unusual animal deaths referred to as mutilations. And back in 1980, there was a man named Duane Wright. He was 34 years old. He had joined a friend on a hunting trip, and Wright, who received a PhD in psychology from UCLA and a master's degree in graphics design, went along really to enjoy the beauty of the outdoors, not really to hunt. The men were in a place called Sand Springs, where forest and open range desert meet, and the year before, Wright was very curious about the area because he had discovered a dead cow wedged in the upper limbs of a huge ponderosa pine tree.
+
+[00:25:43] Art Bell:  
+What?
+
+[00:25:44] Linda Moulton Howe:  
+Yes, with no possible way for the cow to have gotten there except to have been dropped from above.
 
 [00:25:51] Art Bell:  
 Cows don't climb trees.
@@ -1268,10 +1274,16 @@ They want a car or two in a garage. They want modern conveniences. They want the
 To have a better life than they have.
 
 [01:38:48] Art Bell:  
-You bet. They want lawns. They want lawn mowers. They want all the cool stuff we have. Stuff. Absolutely. And if they get it, then there's hard
+You bet. They want lawns. They want lawn mowers. They want all the cool stuff we have. Stuff. And
+
+[01:38:54] John Brandenburg:  
+Absolutely.
+
+[01:38:55] Art Bell:  
+if they get it, then there's, there's-
 
 [01:39:01] John Brandenburg:  
-If they have electric lawnmowers and electric cars, and if they generate their power for those cars using environmentally benign methods, then there's no reason they can't have everything we have.
+Well, Art, if they have electric lawnmowers and electric cars, and if they generate their power for those cars using environmentally benign methods, then there's no reason they can't have everything we have.
 
 [01:39:15] Art Bell:  
 What do you think George Bush would say to that?
@@ -2332,8 +2344,11 @@ You go. Let's say these scales of a fish had all artistical patterns on them, an
 [02:46:20] Art Bell:  
 Well, that's absolutely correct. They are. There are certain geometric patterns in the Cydonia area, for example, that simply cannot be explained, even with the photographs that we've got and the resolution we've got right now. Isn't that true?
 
+[02:46:36] Monica Rix Paxson:  
+It really is true.
+
 [02:46:36] Steve Corrick:  
-It really is. Absolutely. You know, one of the things that the SPSR has done, Art, and I think you know about this, but just to speak to our caller for a minute, we've done a lot of statistical analysis of the mathematical constructs there. And for instance, Horace Crater and Stan McDaniel have looked at the features called the mounds, and their statistical analysis, which is also backed up by another level of statistical analysis by Dr. James Strange, who's one of the editors of the Biblical Archaeology Review, show between four levels of significance and six levels of significance to the non-random pattern of the mounds. The base of the face, according to Mark Carlotto, is between 92 and 99% symmetric. It's incredibly symmetric. This is not what you see in any kind of ordinary mesa that we've seen anywhere else on any world. What happens ordinarily is nature does its thing, water does its thing, and you have a fractal pattern. Right. The base of the face is very, very symmetrical.
+Absolutely. You know, one of the things that the SPSR has done, Art, and I think you know about this, but just to speak to our caller for a minute, we've done a lot of statistical analysis of the mathematical constructs there. And for instance, Horace Crater and Stan McDaniel have looked at the features called the mounds, and their statistical analysis, which is also backed up by another level of statistical analysis by Dr. James Strange, who's one of the editors of the Biblical Archaeology Review, show between four levels of significance and six levels of significance to the non-random pattern of the mounds. The base of the face, according to Mark Carlotto, is between 92 and 99% symmetric. It's incredibly symmetric. This is not what you see in any kind of ordinary mesa that we've seen anywhere else on any world. What happens ordinarily is nature does its thing, water does its thing, and you have a fractal pattern. Right. The base of the face is very, very symmetrical.
 
 [02:47:40] Monica Rix Paxson:  
 I think it's this is something we've never seen before. I think it's also important to remember that we are looking at features that are tremendously old, very possibly 500 million years old. I mean that's almost inconceivable, but the fact that they still, after all of that time, retain some of the identifiable features of having been worked. And I agree with your caller that they do look like they were landforms that were altered.

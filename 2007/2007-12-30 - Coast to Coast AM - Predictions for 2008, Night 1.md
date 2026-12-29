@@ -265,7 +265,13 @@ And the Chinese India's growth will be will still be considered a major factor, 
 Well, I'm interested. Has the price of oil changed the way you live your life yet?
 
 [00:20:12] Caller 5 (Chris):  
-In New York, no, not really. No, in Manhattan, everything's so expensive that it hasn't changed. It hasn't changed most of the people I know around here.
+In New York, no, not really. No, in Manhattan, everything's so expensive that-
+
+[00:20:19] Art Bell:  
+Okay.
+
+[00:20:19] Caller 5 (Chris):  
+It hasn't changed. It hasn't changed most of the people I know around here.
 
 [00:20:25] Art Bell:  
 Has the price of a cab gone up?
@@ -828,8 +834,8 @@ Well, you know, it's a nuclear-armed nation. It might not be Armageddon, but it'
 [00:46:56] Caller 13 (Andrew):  
 Still trying to prove their military dominance by defeating the U.S.
 
-[00:47:02] Art Bell:  
-All right. Well, thank you very much. I think that's kind of a reach. There might be other reasons we would be in conflict with China, Taiwan, for example, or something even more significant. But I would think over the. I don't want to call them little things because they're not. If you have a child, you worry about the toys they get, but it's not worth a war, particularly one that would no doubt be nuclear in nature. When you talk about two nations in military conflict, nations that both possess nuclear weapons, if you're not talking about Armageddon, you're talking about something close enough. So you want to think real hard before doing it. Wildcard line two, you're on the air. Hello.
+[00:47:01] Art Bell:  
+Mm-hmm. All right. Well, thank you very much. I think that's kind of a reach. There might be other reasons we would be in conflict with China, Taiwan, for example, or something even more significant. But I would think over the. I don't want to call them little things because they're not. If you have a child, you worry about the toys they get, but it's not worth a war, particularly one that would no doubt be nuclear in nature. When you talk about two nations in military conflict, nations that both possess nuclear weapons, if you're not talking about Armageddon, you're talking about something close enough. So you want to think real hard before doing it. Wildcard line two, you're on the air. Hello.
 
 [00:47:45] Caller 14 (Josh):  
 Hey, Art. How are you?
@@ -1377,7 +1383,13 @@ In other words, you have already started the beginning. You know the half pills.
 No, I don't get the prescription till the seventh. So.
 
 [01:23:57] Art Bell:  
-Oh, okay. Well, the way you do it when you get Chantix, just so you know, Steve, is that you begin taking the half pills, half milligram pills, and at that point you set a date about a week away. So you've got a little longer to go. Okay. That in mind, your prediction coming up will be number 26.
+Oh, okay. Well, the way you do it when you get Chantix, just so you know, Steve,
+
+[01:24:02] Caller 27 (Steve):  
+Please.
+
+[01:24:02] Art Bell:  
+is that you begin taking the half pills, half milligram pills, and at that point you set a date about a week away. So you've got a little longer to go. Okay. That in mind, your prediction coming up will be number 26.
 
 [01:24:19] Caller 27 (Steve):  
 All righty. Well, I bonked big time last time around, but I think I have a good one. I think your pyramid pal Zahi is going to step down in '08. I don't have any sense about the replacement, but I do see him stepping down and moving on.
@@ -2473,7 +2485,13 @@ When I say natural, Etna going, for example, or Yellowstone, or something like t
 Absolutely.
 
 [02:06:23] Art Bell:  
-Yeah, that's what I thought. Okay, all right. Well, I put it down as number 44. I'm really sorry to hear that sort of thing, and that the American people seem to believe that is going to happen. I guess, naively perhaps, I have more faith in America and in George Bush and in just about every other president, that I just don't believe that'll occur. These men stand there and put their hands on Bibles and take their oath of office, and that really doesn't include orchestrating terrible events, things that will occur to the American people to grab and hold power, declare martial law, and virtually do away with the precious freedoms that they promise to protect. I just don't see it. But then again, maybe I'm that naive. Wildcard line, you're on the air. Hello. Hello.
+Yeah, that's what I thought.
+
+[02:06:25] Caller 46 (Scott):  
+Yeah.
+
+[02:06:25] Art Bell:  
+Okay, all right. Well, I've put it down as number 44. I'm really sorry to hear that sort of thing, and that the American people seem to believe that is going to happen. I guess, naively perhaps, I have more faith in America and in George Bush and in just about every other president, that I just don't believe that'll occur. These men stand there and put their hands on Bibles and take their oath of office, and that really doesn't include orchestrating terrible events, things that will occur to the American people to grab and hold power, declare martial law, and virtually do away with the precious freedoms that they promise to protect. I just don't see it. But then again, maybe I'm that naive. Wildcard line, you're on the air. Hello. Hello.
 
 [02:07:18] Caller 47 (Michael):  
 It's Art Bell?

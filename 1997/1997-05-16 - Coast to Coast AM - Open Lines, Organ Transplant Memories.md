@@ -1761,10 +1761,10 @@ And I did for about six months, and some other people did as almost for as much 
 I know, I know, I believe you.
 
 [01:45:35] Caller 21 (Ken):  
-That is also another finding. I
+That is also another finding.
 
 [01:45:38] Art Bell:  
-actually I think it's irrefutable. Ah, if you if you do it again and again and again, you find that what is said in reverse, in every instance when you detect reverse speech relates to that, either positively or negatively, what's being said in forward speech. I mean, it's not it's irrefutable as far as I'm concerned.
+I actually, I think it's irrefutable. Ah, if you if you do it again and again and again, you find that what is said in reverse, in every instance when you detect reverse speech relates to that, either positively or negatively, what's being said in forward speech. I mean, it's not it's irrefutable as far as I'm concerned.
 
 [01:46:00] Caller 21 (Ken):  
 It is absolutely irrefutable because, as I said, I thoroughly I put I put everything on everything that you say, everything that your guests say on your show. On tape. Everything to the test. But anyway, a couple of things give you some insight. A couple of you talking about what the president 50 years from now is going to apologize for.
@@ -2711,10 +2711,10 @@ That's good because I'm really swearing it off.
 Good.
 
 [02:30:56] Art Bell:  
-I'm of course. How could you
+I- I'll tell you what I've done. I've done-
 
-[02:30:58] Caller 30 (Ten):  
-Say that?
+[02:30:57] Caller 30 (Ten):  
+I'm so glad to hear you say that.
 
 [02:30:59] Art Bell:  
 Really?
@@ -3005,10 +3005,10 @@ Well, this one was the first time today.
 Yeah, but I mean,
 
 [02:41:08] Caller 31 (Margie):  
-Second
+Second time calling ever.
 
 [02:41:08] Art Bell:  
-Time. Collectively, you understand? All Right, I got to run. Thank you very much for the call. From in Ukiah, Dave says, “Art, I have had an artificial heart valve made of titanium. I've had it for a year and a half now, and and now I've developed a taste for WD-40.” That's an ugly thought, Dave. How do you take it, Dave? Do you squirt it, or use one of the spray bottles and just sort of slosh it around in your mouth and swallow? To answer the question of the people in the chat room right now on AOL. Yes, it is me. Every now and then I just pop in there. If you would like to join us, feel free. America Online. Go to keyword. You know, you check keyword up there at the top, and just type in Art Bell, my name. It'll take you to a place called the ParaScope Area, and you just click on the Grassy Knoll chat room. The Grassy Knoll chat room. I've always thought that was a particularly intriguing name for a chat room, the Grassy Knoll. And I am in there presently. Every now and then I just pop in, you know, and whenever I do, there is an immediate great argument about whether it's really Art Bell or not. Yes, it's really me. So if you'd like to join us and you're on AOL, that's where you go. The way you get there is just keyword, just type in my name and then click on the Grassy Knoll chat room, and there you'll be.
+Collectively, you understand? All Right, I got to run. Thank you very much for the call. From in Ukiah, Dave says, “Art, I have had an artificial heart valve made of titanium. I've had it for a year and a half now, and and now I've developed a taste for WD-40.” That's an ugly thought, Dave. How do you take it, Dave? Do you squirt it, or use one of the spray bottles and just sort of slosh it around in your mouth and swallow? To answer the question of the people in the chat room right now on AOL. Yes, it is me. Every now and then I just pop in there. If you would like to join us, feel free. America Online. Go to keyword. You know, you check keyword up there at the top, and just type in Art Bell, my name. It'll take you to a place called the ParaScope Area, and you just click on the Grassy Knoll chat room. The Grassy Knoll chat room. I've always thought that was a particularly intriguing name for a chat room, the Grassy Knoll. And I am in there presently. Every now and then I just pop in, you know, and whenever I do, there is an immediate great argument about whether it's really Art Bell or not. Yes, it's really me. So if you'd like to join us and you're on AOL, that's where you go. The way you get there is just keyword, just type in my name and then click on the Grassy Knoll chat room, and there you'll be.
 
 [02:43:10] Art Bell:  
 Wildcard line, you're on the air. Good morning.
@@ -3401,13 +3401,7 @@ Oh, well, I guess I can't then.
 That's right, you can't.
 
 [02:54:57] Caller 35 (Brian):  
-But it is very much like a woman in labor.
-
-[02:55:00] Art Bell:  
-You know
-
-[02:55:01] Caller 35 (Brian):  
-How the
+But it is very much like a woman in labor. You know how the-
 
 [02:55:01] Art Bell:  
 Yes, yeah, the first actually that's one definition of the quickening is the first feeling or flutter of life.
@@ -3728,13 +3722,13 @@ Well, now wait a minute. Who did? Who were you actually speaking with?
 Mr. Rosenthal.
 
 [03:08:39] Art Bell:  
-You were speaking.
+You were speaking to Mr.-
 
 [03:08:40] Caller 40 (Josie):  
-Yes, I was
+Yes, I was.
 
 [03:08:41] Art Bell:  
-To Harry Rosenthal.
+To Harry Rosenthal?
 
 [03:08:42] Caller 40 (Josie):  
 Yes, I was. And so he said, "Thank you very much." You know, he got the website address. I can't remember if I gave the phone number for Richard Hoagland, but I certainly gave the website address. I think he was interested in that. I also talked to John Holliman. Happened to get a hold of him at CNN. he said, "Oh, we've already checked into that, and you know they are going to Europa. You know, like that was false."

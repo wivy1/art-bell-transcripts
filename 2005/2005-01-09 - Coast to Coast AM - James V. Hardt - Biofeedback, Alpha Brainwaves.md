@@ -980,7 +980,13 @@ Well, this technology allows people to do the things to, in a sense, produce. It
 So, so improvement that you might get from biofeedback, couldn't it be used negatively as well? I mean, to be honest here.
 
 [00:52:09] James V. Hardt:  
-Well, first of all, we're not talking about biofeedback per se. We're talking about a subcategory of it, which is brainwave feedback, or the professionals call it neurofeedback.
+Well, first of all, we're not talking about biofeedback per se. We're talking about a subcategory of it.
+
+[00:52:14] Art Bell:  
+Okay.
+
+[00:52:14] James V. Hardt:  
+Which is brainwave feedback, or the professionals call it neurofeedback.
 
 [00:52:19] Art Bell:  
 Okay.
@@ -2489,7 +2495,7 @@ Yeah, there have been three people that I've worked with out of the 3,000 that b
 What was that?
 
 [02:08:31] James V. Hardt:  
-They had all had major surgery under general anesthetic, and they nearly died.
+They had all had major surgery under general anesthetic, and they nearly died. And so-
 
 [02:08:38] Art Bell:  
 Oh, really?

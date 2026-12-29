@@ -174,13 +174,13 @@ All right, I haven't paid him yet. No, I've been just kidding.
 You say things like that, and-
 
 [00:15:25] Richard C. Hoagland:  
-I know they'll- Well-
+I know they'll- Well, well, look-
 
 [00:15:26] Art Bell:  
 They're going to print them as I have-
 
 [00:15:28] Richard C. Hoagland:  
-Art, I don't care.
+Art, Art, I don't care.
 
 [00:15:30] Art Bell:  
 Yeah, I know.
@@ -687,10 +687,10 @@ Mountain View?
 Which is where Seth Shostak and SETI hangs out at NASA Ames.
 
 [00:35:17] Art Bell:  
-That would be convenient for- So when this-
+That would be convenient for Seth-
 
-[00:35:19] Richard C. Hoagland:  
-So I mean, yeah, I was, you know, we don't even have to walk across the street.
+[00:35:18] Richard C. Hoagland:  
+So when this- So I mean, yeah, I was, you know, we don't even have to walk across the street.
 
 [00:35:22] Art Bell:  
 That's right.
@@ -2806,10 +2806,10 @@ Hi, doctor. I have a question regarding- have you come across in your research a
 No, I'm afraid I haven't come across it, but perhaps you have more you can add.
 
 [03:04:11] Caller 24:  
-I was speaking to Brad Steiger, and he was on before. It was like I say, my first memory as a child, and then again, it turned out to be Brad Steiger's first memory, which blew me away. And he said he saw the same thing. That was his first memory of being, you know, on this earth. There was someone standing right by his crib. It was the exact same experience. I don't even know.
+I was speaking to Brad Steiger, and he was on before. It was like I say, my first memory as a child, and then again, it turned out to be Brad Steiger's first memory, which blew me away. And he said he saw the same thing. That was his first memory of being, you know, on this earth. There was someone standing right by his crib. It was the exact same experience. I don't even know the g-
 
 [03:04:34] Art Bell:  
-Actually, it was somebody outside his house that eventually was standing near him. Yes.
+Actually, it was out- somebody outside his house that eventually was standing near him. Yes.
 
 [03:04:39] Caller 24:  
 Oh, okay.
@@ -2818,7 +2818,7 @@ Oh, okay.
 That's correct.
 
 [03:04:40] Caller 24:  
-Okay, if you haven't come across it, then I won't.
+Okay, if you- if you haven't come across it, then I, I won't.
 
 [03:04:43] Jeffrey Mishlove:  
 No, no, I haven't. But it sounds intriguing.
@@ -2917,7 +2917,7 @@ Yes.
 You said not a natural ability or a natural ability? You learned how to use a natural ability. Is that fair?
 
 [03:06:50] Beverly Jaegers:  
-No, sir. No, sir. I had no ability. I was raised by a bunch of cops. They just thought I was funny. They'd have drowned me at birth, wouldn't they, Jeff? No, I learned it hard.
+No, sir. No, sir. I had no ability. I was raised by a bunch of cops. They just thought I was funny. They'd have drowned me at birth, wouldn't they, Jeff? No, I learned it, Art.
 
 [03:07:03] Art Bell:  
 You learned it how?

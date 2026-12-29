@@ -1074,7 +1074,13 @@ Would that be the? Would that apply to people who went to the dark side of the m
 No, I just call the dark side of the government anything to do with the national security, and I termed it the dark side because there is truly a dark side to our government. There is to every government.
 
 [01:13:04] Art Bell:  
-Well, there is a dark side to stealth work. Yes. But it is in the cause of national security. That doesn't make it always dark.
+Well, there is a dark side to stealth work.
+
+[01:13:09] Caller 22 (CJ):  
+Yes.
+
+[01:13:10] Art Bell:  
+But it is in the cause of national security. That doesn't make it always dark.
 
 [01:13:14] Caller 22 (CJ):  
 Oh, I understand that.
@@ -1137,10 +1143,16 @@ I have something to report. That I have an eight-millimeter movie film that is i
 Oh.
 
 [01:16:28] Caller 23:  
-That was taken in 1967. Yes. And is a view out of an airplane cockpit window.
+That was taken in 1967.
+
+[01:16:30] Art Bell:  
+Yes.
+
+[01:16:30] Caller 23:  
+And is a view out of an airplane cockpit window, look-
 
 [01:16:34] Art Bell:  
-Would you turn down your radio, please?
+Would you, would you turn down your radio, please?
 
 [01:16:36] Caller 23:  
 Okay.
@@ -2259,7 +2271,13 @@ Key word.
 Yes.
 
 [02:55:04] Edgar Mitchell:  
-You just hit the key word, Art. Yes. Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
+You just hit the key word, Art.
+
+[02:55:06] Art Bell:  
+Yes.
+
+[02:55:07] Edgar Mitchell:  
+Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
 
 [02:55:55] Art Bell:  
 Fascinating. So you think we, in all probability, will not actually get to awareness, and if we do, then we're getting toward the core of it all. And I have to wonder if we should even be there.
@@ -2749,7 +2767,13 @@ Well, Stu Roosa, now deceased, good Princeton command module pilot, used to call
 Yeah, that's right.
 
 [03:34:57] Edgar Mitchell:  
-And every time we would ignite the engines, he'd say, "Okay, gentlemen, it's sweaty palms time again," because there's always that moment of apprehension: Is it going to work? This equipment had never been tested in space, as you know. Yes. Throwaway equipment. Once you use it, you it's done.
+And every time we would ignite the engines, he'd say, "Okay, gentlemen, it's sweaty palms time again," because there's always that moment of apprehension: Is it going to work? This equipment had never been tested in space, as you know. It was
+
+[03:35:12] Art Bell:  
+Yes.
+
+[03:35:12] Edgar Mitchell:  
+throwaway equipment. Once you use it, you- it's done.
 
 [03:35:14] Art Bell:  
 Mm-hmm.

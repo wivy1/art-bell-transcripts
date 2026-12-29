@@ -125,7 +125,13 @@ That's the part that I can't grasp. Space is being bent by the Earth.
 That's right. If you have a play and the stage is bent and all the actors begin to move in a curved line, if the stage is invisible. Let's say, then you would say that there's a force acting on these actors and actresses, that's why they're moving. They're not drunk. They're simply being pulled by a mysterious force. Now we, with our eyes, can see that they're walking on a stage, and the stage is bent, curved, and what have you. And they're not being pulled at all. They're being pushed by the floor. The floor is pushing them.
 
 [00:18:21] Art Bell:  
-See, I can't. That doesn't make sense to me. They are exerting a force. The individual dancers, acting in a collective manner, are exerting a force that appears to move them around that stage. Right.
+See, I can't. That doesn't make sense to me. They are exerting a force. The individual dancers, acting in a collective manner, are exerting a force that appears to move them around that stage.
+
+[00:18:33] Michio Kaku:  
+That's right.
+
+[00:18:33] Art Bell:  
+Right?
 
 [00:18:35] Michio Kaku:  
 That's right. It turns out that the heavier you are, okay, the more bending of the stage you make. Okay.

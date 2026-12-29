@@ -1061,7 +1061,13 @@ Yeah,
 Absolutely. You know that's where it is. That's where it's at.
 
 [01:05:46] Art Bell:  
-Now I want to ask your advice on something. I live in a kind of a unique area, as you know, close to Area 51.
+Now I want to ask your advice on something.
+
+[01:05:49] Harold Ort:  
+Mm-hmm.
+
+[01:05:50] Art Bell:  
+I live in a kind of a unique area, as you know, close to Area 51.
 
 [01:05:54] Harold Ort:  
 Yes, sir.
@@ -3179,7 +3185,13 @@ Well, no, it. Well, but it might be. In other words, our sun is presently acting
 That's right. And we, you know, we'll think about this a minute. You know, it's 2001 now, but put another 11-year solar cycle on there, you get 2012, don't you? Now I don't know what to think about these end of the year- end-of-the-world predictions.
 
 [02:56:22] Art Bell:  
-Yeah, me either. But what would you do? What would you do if you woke up in the morning? You know, time for breakfast, whatever. Obviously, you're a night person. You wouldn't be here right now. And you woke up in the morning and you looked outside, and the sun wasn't up.
+Yeah, me either. But what would you do? What would you do if you woke up in the morning? You know, time for breakfast, whatever. Obviously, you're a night person. You wouldn't be here right now.
+
+[02:56:32] Caller 12 (Lee):  
+Mm-hmm.
+
+[02:56:33] Art Bell:  
+And, and you woke up in the morning and you looked outside, and the sun wasn't up.
 
 [02:56:39] Caller 12 (Lee):  
 Well, if we, you know, if this gentleman you had on before was talking about this could cause a magnetic pole shift, who knows what we would see?
@@ -3197,10 +3209,10 @@ It's 11 o'clock in the morning and it's pitch black. What would you do?
 Well, I'd be diving for my basement or my survival supplies, real quick, because it wouldn't take me long to figure out something was very abnormal.
 
 [02:57:04] Art Bell:  
-Yeah, abnormal indeed.
+Yeah, Abby Normal indeed.
 
 [02:57:06] Caller 12 (Lee):  
-Abnormal. You know, your comment about Dick Cheney, I also found fascinating.
+Abby Normal. You know, your, your comment about Dick Cheney, I also found fascinating.
 
 [02:57:10] Art Bell:  
 Well, it's incredible.

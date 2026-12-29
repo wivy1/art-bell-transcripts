@@ -405,7 +405,13 @@ Yes, and they're both basically wired together and they were gone and I wasn't t
 Yes.
 
 [00:26:49] Daryl Smith:  
-And as soon as I turned that ignition and saw that we weren't going anywhere, it was the beginning of a even more interesting night. So we then basically got out of the car and determined that well, we're not going to stay Turret Mountain or Turret Peak the whole evening. We had been there long enough. We had heard enough sounds. There was enough problems with radio reception that we were going to basically lock up the vehicle and basically start heading out of there. So we got everything locked up and we kind of like started on our kind of exodus away from there.
+And as soon as I turned that ignition and saw that we weren't going anywhere, it was the beginning of a even more interesting night. So we then basically got out of the car and determined that well, we're not going to stay Turret Mountain or Turret Peak the whole evening.
+
+[00:27:07] Art Bell:  
+All right.
+
+[00:27:08] Daryl Smith:  
+We had been there long enough. We had heard enough sounds. There was enough problems with radio reception that we were going to basically lock up the vehicle and basically start heading out of there. So we got everything locked up and we kind of like started on our kind of exodus away from there.
 
 [00:27:24] Art Bell:  
 So you were going to hike your way out?

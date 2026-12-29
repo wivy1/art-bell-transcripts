@@ -1274,7 +1274,19 @@ Oh, it's not only is not difficult to reconcile. It brings everything to light.
 I've got you
 
 [01:45:56] M. R. Franks:  
-On a personal level, I believe that there is a God, that there is a higher power. In fact, that came. That great astronomer who, back in the 19- oh, I would say the 1940s, around 1948.
+On a personal level, I believe that there is a God, that there is a higher power. In fact-
+
+[01:46:01] Art Bell:  
+That came-
+
+[01:46:01] M. R. Franks:  
+Fred Hoyle.
+
+[01:46:02] Art Bell:  
+That came through- that came- that came-
+
+[01:46:02] M. R. Franks:  
+Fred Hoyle, the late astronomer who, back in the 19- oh, I would say the 1940s, around 1948.
 
 [01:46:12] Art Bell:  
 Professor, hold it, hold it right there, professor. We're at the bottom of the hour. Even I can't stop the commercial break time. We might imagine a universe in which they don't happen, but I don't think so.

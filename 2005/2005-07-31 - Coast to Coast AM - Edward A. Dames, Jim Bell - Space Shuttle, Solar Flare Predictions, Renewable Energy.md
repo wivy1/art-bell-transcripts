@@ -1280,10 +1280,16 @@ Yeah, it's a very profitable idea, and because it brings the money back into the
 I got what? I'm sorry.
 
 [01:16:10] Jim Bell:  
-Energy security insurance at no extra cost. Yes.
+Energy security insurance at no extra cost.
 
 [01:16:13] Art Bell:  
-Oh, well, I don't know about no extra cost. I don't know about no extra cost.
+Yes. Oh, well, I don't know about no extra cost.
+
+[01:16:17] Jim Bell:  
+Well, you paid a lot for it.
+
+[01:16:18] Art Bell:  
+I don't know about no extra cost.
 
 [01:16:19] Jim Bell:  
 Well, okay.
@@ -2069,7 +2075,19 @@ Promoting, you know, promoting democracy, really promoting democracy around the 
 Yeah, we are agitating, Jim. There's no question about that. We're making it worse, but it was already bad, and certainly Islamic fundamentalism is, is growing, amazingly growing.
 
 [02:00:09] Jim Bell:  
-But we- but we pushed the youth. I mean, instead of the youth wanting freedom and rock and roll and latest clothes and all that, now they have a reason to you know become suicide bombers.
+But we- but we pushed the youth. I mean, instead of the youth wanting freedom and rock and roll and
+
+[02:00:14] Art Bell:  
+Yeah.
+
+[02:00:14] Jim Bell:  
+latest clothes and all that,
+
+[02:00:15] Art Bell:  
+Yeah.
+
+[02:00:15] Jim Bell:  
+now, now they, they have a reason to you know become suicide bombers.
 
 [02:00:18] Art Bell:  
 All right, a lot of people want to talk to you, so let me do that. East of the Rockies, you're on the air with Jim Bell. Hi.
@@ -2183,10 +2201,16 @@ And that's if you're doing it as an individual. I mean, if you have a you know l
 No, but I'm still, and I ask the question on behalf of all the homeowners because I want to know, and I think a lot of them want to know. Can I do it? Could - would it be reasonable for me to do it? And a payback of 8 or 9 years for an individual, I think, is kind of encouraging.
 
 [02:05:39] Jim Bell:  
-It kind of depends on how much energy you use. I mean, like if you're a bigger you know if you're like a more middle class or more affluent family, it's probably going to work better, you know, for you. I mean, if you're like a, you know, you're like you're a low income and, you know, it's going to take because you're not using so much energy, so the amount of money you have to actually, you know, make the payback over time.
+It kind of depends on how much energy you use. I mean, like if you're a bigger you know if you're like a more middle class or more affluent family, it's probably going to work better, you know, for you. I mean, if you're like a, you know, you're like you're a low income and, you know, it's going to take because you're not using so much energy, so the amount of money you have to actually, you know, make the payback over time is
 
 [02:06:02] Art Bell:  
-Absolutely. Yeah, sure. I've got it.
+Absolutely.
+
+[02:06:03] Jim Bell:  
+less.
+
+[02:06:03] Art Bell:  
+Yeah, sure. I've got it.
 
 [02:06:05] Jim Bell:  
 That's why you want. That's why you want to average it together instead of having these companies just pick the low hanging fruit. We want them to, we want you to have a good return, but we want you to maximize the efficiency improvements because that's what really improves the economic picture of the local economy.

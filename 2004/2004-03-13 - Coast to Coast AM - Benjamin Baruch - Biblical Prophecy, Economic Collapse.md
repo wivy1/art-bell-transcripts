@@ -721,7 +721,13 @@ $10 million. Well, so yeah, you can't miss.
 You can't get out early, but conversely, if you got out late, you could do some serious damage to your clients, to your customers.
 
 [00:52:49] Art Bell:  
-Yeah, yeah. So you here you are. I guess at this point, you sat down and you prayed to God, asking God if you ought to sell your stock, and God answered you. Is that what you're saying?
+Yeah, yeah. So you here you are. I guess at this point, you sat down and you prayed to God, asking God if you ought to sell your stock, and God answered you?
+
+[00:53:11] Benjamin Baruch:  
+Well -
+
+[00:53:11] Art Bell:  
+Is that what you're saying?
 
 [00:53:12] Benjamin Baruch:  
 It's not exactly like that.
@@ -1242,7 +1248,13 @@ I was actually in a concentration camp, watching people, families be separated, 
 So you see a future of concentration camps in the United States.
 
 [01:19:57] Benjamin Baruch:  
-That will come. Yes. I also saw nuclear bombs detonated. I saw nuclear war coming in the United States. Actually.
+That will come. Yes. I also saw nuclear bombs detonated. I saw nuclear war coming in the United States.
+
+[01:20:07] Art Bell:  
+Mm-hmm.
+
+[01:20:08] Benjamin Baruch:  
+Actually, in -
 
 [01:20:09] Art Bell:  
 Do you think you actually saw nuclear war, or do you think you saw terrorist acts?
@@ -1278,7 +1290,7 @@ Yeah.
 So. So you saw the U.S. hit with hundred megaton bombs and people dying in vast numbers, I suppose.
 
 [01:21:43] Benjamin Baruch:  
-Well, I didn't see that part, no. But obviously, if it were that we were hit with large nuclear weapons, yeah, I would assume there'd be massive casualties.
+Well, I didn't see that part, no. But obviously, if it were that we were hit with large nuclear weapons, yeah, I would assume there'd be massive casualties, unfortunately.
 
 [01:21:54] Art Bell:  
 All right. Any sense of when all of this unfolds? I mean, you know, I talk to remote viewers who claim to be able to, you know, look into the future and tell about this sort of thing. Is there any way that you have an understanding of how quickly this sort of thing is going to actually happen? The bombs falling, for example.

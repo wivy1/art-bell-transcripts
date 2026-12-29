@@ -467,7 +467,13 @@ Right.
 But these photographs. Let us discuss what is in the photographs.
 
 [00:52:15] Prudence Calabrese:  
-Right. First of all, I'd like to mention what in particular that he has seen, and then we'll get to the photographs because this is just one series of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
+Right. First of all, I'd like to mention what in particular that he has seen, and then we'll get to the photographs
+
+[00:52:25] Art Bell:  
+All right. All right.
+
+[00:52:25] Prudence Calabrese:  
+Because this is just one series of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
 
 [00:52:41] Art Bell:  
 One of those, by the way, is even on the Hale-Bopp website itself, showing an object next to Hale-Bopp of just about equal, exactly equal brilliance.
@@ -1211,7 +1217,13 @@ All right. In the last program with Professor Brown, he suggested this object is
 Right.
 
 [01:41:00] Art Bell:  
-He was talking about something at another level of consciousness, something that a lot of people on this planet are receiving, or could receive, and I wonder how many people out there, indeed, think that they are receiving some sort of message. Is that a reasonable question to ask?
+He was talking about something at another level of consciousness, something that a lot of people on this planet are receiving,
+
+[01:41:10] Prudence Calabrese:  
+That's right.
+
+[01:41:10] Art Bell:  
+Or could receive, and I wonder how many people out there, indeed, think that they are receiving some sort of message. Is that a reasonable question to ask?
 
 [01:41:22] Prudence Calabrese:  
 Oh, absolutely. And after the last show, I received just just myself over 4,000 emails. Most of those from people who have been having all kinds of experiences recently in the past six months, whether it's been experiences with visitors like what Whitley Strieber is going to be talking about later today.

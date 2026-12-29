@@ -781,7 +781,13 @@ So after about six weeks, oh, it was getting pretty old, and we, me and my four 
 Now, I wonder what her connection to that door was. Maybe
 
 [00:55:08] Caller 6 (Larry):  
-That was an old mental health building because part of our institution, especially on we had two sides, and the side that I was on, we had about a half a dozen of these old mental health buildings, and like I said, built around 1910, 1908.
+There was an old mental health building, because part of-
+
+[00:55:13] Art Bell:  
+Right.
+
+[00:55:14] Caller 6 (Larry):  
+Part of our institution, especially on we had two sides, and the side that I was on, we had about a half a dozen of these old mental health buildings, and like I said, built around 1910, 1908.
 
 [00:55:30] Art Bell:  
 No, no, maybe she had a dad or a mom that had been in that building.

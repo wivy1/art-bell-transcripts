@@ -295,7 +295,13 @@ Is this obviously it must be a very difficult to get to area because otherwise w
 It's in an out of the way place. It is an out of the way place. And some of the problems that I ran into when I was there was strictly the weather because it was still snowing, and I was trying to transverse through 16 inches of snow through the Rockies. And every day we had to climb up with my party of people, which included some representatives from the Blackfoot Nation up in Canada that came down to see these things because they had stories about them. There was supposed to be a Lakota elder that was supposed to come, but he wound up getting ill and didn't join us. But every day we had to climb up, basically 2,200 feet to the top of the site, which will be indicated when we get into the pictures. But we were at about 14,000 feet.
 
 [00:38:09] Art Bell:  
-14,000 feet. Wow. Well, then it's no wonder that nobody has seen this, at least in the outside world, until now.
+14,000 feet.
+
+[00:38:11] Robert Ghost Wolf:  
+Mm-hmm.
+
+[00:38:11] Art Bell:  
+Wow. Well, then it's no wonder that nobody has seen this, at least in the outside world, until now.
 
 [00:38:20] Robert Ghost Wolf:  
 There's a lot of things, if I can put it that way, that are right around the corner in the mountains, but you don't go there because there's not a road that goes there, or it's just too hard to transverse, or they have signs that say "Do not trespass." This is public park, but you can't come here. Or you can go into the canyons in Sedona and see things that people don't even know are there, and you can get lost in the labyrinth of canyons.
@@ -649,7 +655,13 @@ No, as in carvings, not petroglyphs. There are carvings down the bottom of faces
 So, so in other words, people who would say, "Oh, this is just a one in a gazillion formation of rock that happens to be identical to the Sphinx with the carvings." No way. There is no way.
 
 [01:07:50] Robert Ghost Wolf:  
-Plus, I went a step farther than that. As I disclosed where all the sites were, we brought a GPS with us, that wonderful thing that you advertise in your program, a global positioning satellite device where you connect to five, six satellites, seven satellites. It'll tell you how many satellites you're connected to. No matter where you're walking, you can tell what your location is, what the longitude, what the latitude was.
+Plus, I went a step farther than that. As I disclosed where all the sites were, we brought a GPS with us, that wonderful thing that you advertise in your program.
+
+[01:08:08] Art Bell:  
+A global positioning satellite device.
+
+[01:08:12] Robert Ghost Wolf:  
+Correct. Where you connect to five, six satellites, seven satellites. It'll tell you how many satellites you're connected to. No matter where you're walking, you can tell what your location is, what the longitude, what the latitude was.
 
 [01:08:22] Art Bell:  
 That's right. Hold it right there. It's a good place to hang everybody up. I'm telling you, you've got to see this. Robert Ghost Wolf has found a Sphinx in the Rocky Mountains. I'm Art Bell. This is Coast to Coast AM.

@@ -62,7 +62,13 @@ Good evening.
 Hi.
 
 [00:30:04] Caller 2:  
-Hi. I want to discuss something that you brought up a little while ago about Yellowstone. They had this on the Science Channel tonight, and they were explaining exactly what was going to happen if it did go.
+Hi. I want to discuss something that you brought up a little while ago about Yellowstone. They had this on the Science Channel tonight.
+
+[00:30:14] Art Bell:  
+Yes, ma'am.
+
+[00:30:14] Caller 2:  
+And they were explaining exactly what was going to happen if it did go.
 
 [00:30:17] Art Bell:  
 Yeah.
@@ -896,7 +902,13 @@ I'll just so I'll just have to say it for myself is that I would probably at fir
 So you'd be like every other president.
 
 [01:30:33] Robert Felix:  
-Mm-hmm. I would probably do nothing for fear, and if it's wrong, oh my gosh, you know, you have people evacuate, and then you're...
+Mm-hmm. I would probably do nothing for fear, and if it's wrong, oh my gosh, you know...
+
+[01:30:41] Art Bell:  
+Oh, yes.
+
+[01:30:42] Robert Felix:  
+You have people evacuate, and then you're wrong.
 
 [01:30:44] Art Bell:  
 So you would doubt the scientists then, even if they laid what appeared to be concrete evidence on your Oval Office desk.
@@ -1100,7 +1112,13 @@ No, what it is is you know the Earth is let me see if I can draw a picture here 
 Yes.
 
 [01:43:19] Robert Felix:  
-Okay, and if you could, if you ever watched a top as it spins, you've noticed that the top never stands perfectly straight up and down. It tilts. Sometimes it tilts to the right, sometimes it tilts to the left, but it's constantly on the move, and the Earth does the same thing, but on a much slower scale.
+Okay, and if you could, if you ever watched a top as it spins, you've noticed that the top never stands perfectly straight up and down. It tilts.
+
+[01:43:28] Art Bell:  
+Mm-hmm.
+
+[01:43:28] Robert Felix:  
+Sometimes it tilts to the right, sometimes it tilts to the left, but it's constantly on the move, and the Earth does the same thing, but on a much slower scale.
 
 [01:43:37] Art Bell:  
 Right.
@@ -1331,7 +1349,19 @@ Yes.
 Our fortune is with the.
 
 [02:01:07] Robert Felix:  
-No. But it's not all because temperatures in the atmosphere have been going down for decades. This comes from Alabama meteorologist John Christy. He's been studying satellite data for since 1970s, and he has found. And I haven't heard of any scientists who disagrees with this. Is that temperatures in the atmosphere are going down. Temperatures on land-I'll give you one to consider-is the United States Department of Agriculture draws a plant hardiness zone maps. These are the maps you see on the backs of seed packets that show you where it's safe to plant something.
+No. But it's not all because temperatures in the atmosphere have been going down for decades. This comes from Alabama meteorologist John Christy. He's been studying satellite data for since 1970s, and he has found. And I haven't heard of any scientists who disagrees with this. Is that temperatures in the atmosphere are going down. Temperatures on land-I'll give you one to consider-is the United States Department of Agriculture draws a plant hardiness zone maps.
+
+[02:01:42] Art Bell:  
+Yes.
+
+[02:01:42] Robert Felix:  
+These are the maps you see on the backs of seed packets.
+
+[02:01:44] Art Bell:  
+Sure.
+
+[02:01:44] Robert Felix:  
+That show you where it's safe to plant something.
 
 [02:01:47] Art Bell:  
 Absolutely.

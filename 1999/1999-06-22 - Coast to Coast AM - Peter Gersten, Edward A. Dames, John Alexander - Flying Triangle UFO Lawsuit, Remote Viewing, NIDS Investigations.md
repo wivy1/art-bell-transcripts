@@ -203,7 +203,19 @@ Peter Davenport.
 Yeah, I want to take a videotape deposition, and I'm going to pose to him basically the questions: "Who are these two people, Peter, and what agency?" And he has- You see, there are certain privileges within the law, attorney-client. See, I have a privilege. None of the other people have a privilege, so I can protect any of these witnesses actually better than any of the UFO researchers. Yeah, I want to know who these people are because I have a professional responsibility to follow this through. Now he said, "Listen, I promised I wouldn't tell them anything, and I don't want to jeopardize their position."
 
 [00:11:18] Art Bell:  
-Okay, let me stop you for a sec. You obviously talked to at least one, if not both, of these gentlemen. You talked to Peter. All right, Peter.
+Okay, let me stop you for a sec.
+
+[00:11:19] Peter Gersten:  
+Go ahead.
+
+[00:11:20] Art Bell:  
+You obviously talked to at least one, if not both, of these gentlemen.
+
+[00:11:24] Peter Gersten:  
+Just one.
+
+[00:11:24] Art Bell:  
+You talked to Peter. All right, Peter.
 
 [00:11:26] Peter Gersten:  
 Yeah.

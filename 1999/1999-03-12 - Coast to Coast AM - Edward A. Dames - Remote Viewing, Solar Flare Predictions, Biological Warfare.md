@@ -464,10 +464,10 @@ For a 10-day course?
 We trained. We trained mostly doctors, engineers, and scientists, and then we began to take the public, and only later, two years later, that we put together our video training tape program. There is a lot of knockoff courses out there. There's a growing number of camp followers who have taken our tapes and are have home brewed their own courses based on that and form bastardized versions.
 
 [00:42:14] Art Bell:  
-I'm sure that
+I'm sure that is very-
 
 [00:42:15] Edward A. Dames:  
-Is the professional takes. So you got to really be careful about these.
+Of the professional takes. So you got to really be careful about these.
 
 [00:42:18] Art Bell:  
 But you were the one who blew the doors off everything. I mean, in a way, you probably pissed off a lot of people when you put those tapes out. You probably ruined a lot of people's incomes, didn't you?

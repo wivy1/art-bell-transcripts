@@ -2406,7 +2406,7 @@ Right, but you're not going to have nearly as many shots. You're not going to be
 Well, have you ever heard of boxes of ammunition?
 
 [02:05:32] Caller 29:  
-But it takes
+But it takes you time to reload.
 
 [02:05:32] Caller 30:  
 The guy that was on top of the tower down in Texas had boxes of ammunition and regular hunting rifles. He wasn't up there with a machine gun mowing people down. He didn't convert an AR-15. These kids that are out there on the street committing all these crimes with these Uzis and stuff that look cool, none of them converted them to automatic. They just carried more ammunition. I mean, I can reload that I can reload a six-shot revolver a billion times.

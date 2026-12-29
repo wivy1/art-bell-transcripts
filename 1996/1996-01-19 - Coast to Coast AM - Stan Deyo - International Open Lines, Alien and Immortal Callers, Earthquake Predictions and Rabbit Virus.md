@@ -1282,8 +1282,8 @@ Right. Okay. So we're towing this, and the thermistor V-fin, an alarm went off, 
 [01:21:40] Art Bell:  
 Okay. Listen to me. Listen to me. Can you hold through the news? That's all I can do. I've got news. I've got to go to it. I want to hear the rest.
 
-[01:21:47] Caller 10 (John):  
-I understand. Okay.
+[01:21:46] Caller 10 (John):  
+Yeah, I understand. Okay.
 
 [01:21:47] Art Bell:  
 I want to hear the rest of the story. Can you hold?
@@ -2881,10 +2881,16 @@ Well,
 In other words, you said you saw Christ or knew Christ. You said, and if that is true, that would tend to affirm faith, unless you're going to come here on you're trying to tell us that Christ was just another guy.
 
 [02:31:27] Caller 22 (John):  
-No, no,
+No, no, no. No.
 
 [02:31:29] Art Bell:  
-No, no. Well, then what? Then what are you saying then?
+Well, well then what?
+
+[02:31:29] Caller 22 (John):  
+See-
+
+[02:31:31] Art Bell:  
+Then what are you saying then?
 
 [02:31:33] Caller 22 (John):  
 What am I saying? I'm saying that if you knew who I was, and if you know who I am, then you would know that Christ was a real man who was the Son of God and who rose from the dead.
@@ -3364,10 +3370,10 @@ Excuse me.
 I said, how can you be sure it's not just a series of secret face lifts?
 
 [02:46:42] Caller 29 (Matt):  
-Face lifts. Well, I'm talking about people that run into her that have some type of seemingly clairvoyant ability. Remark always. They always remark, "You have a very old soul."
+Face lifts. Well, I'm talking about people that run into her that have some type of seemingly clairvoyant ability. Remark always. They always remark, "You have a very old soul." So-
 
-[02:46:56] Art Bell:  
-Old soul. Yes.
+[02:46:57] Art Bell:  
+Oh, yes. Mm-hmm.
 
 [02:46:59] Caller 29 (Matt):  
 Right. You know, I don't know either way, but she has special abilities. One of which is to tell. She can tell me when we're going to get money, and an unusual large amount of money. Her

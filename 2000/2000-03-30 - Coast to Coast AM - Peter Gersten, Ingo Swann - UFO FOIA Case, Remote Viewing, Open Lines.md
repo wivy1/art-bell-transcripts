@@ -1406,10 +1406,10 @@ What is on the moon, Ingo?
 Stuff. Stuff. And them.
 
 [01:45:07] Art Bell:  
-And them. Their stuff. It's not
+And them. Their stuff.
 
 [01:45:13] Ingo Swann:  
-Our stuff.
+It's not our stuff.
 
 [01:45:14] Art Bell:  
 Well, there has been, when you think about the U.S. space program,

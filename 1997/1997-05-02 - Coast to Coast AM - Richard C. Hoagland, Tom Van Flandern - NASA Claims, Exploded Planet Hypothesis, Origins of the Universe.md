@@ -1364,16 +1364,19 @@ In other words, every piece of data we've got is telling us that Tom could be ri
 Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker-Levy 9. If something the size of Shoemaker-Levy 9 plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
 
 [01:48:17] Tom Van Flandern:  
-Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
-
-[01:48:57] Art Bell:  
-Of this planet.
+Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface of this planet.
 
 [01:48:58] Art Bell:  
-All right, we're getting close to the top of the hour here.
+All right, we're getting close to the top of the hour here, Richard.
 
 [01:49:00] Richard C. Hoagland:  
-Oddly enough, your question brings me back to STS-80. All right, how? Because if the objects on this shuttle video, this official NASA video now,
+Oddly enough, your question brings me back to STS-80.
+
+[01:49:04] Art Bell:  
+All right. How?
+
+[01:49:05] Richard C. Hoagland:  
+Because if the objects on this shuttle video, this official NASA video now,
 
 [01:49:10] Art Bell:  
 Yes,
@@ -1812,10 +1815,10 @@ And if out of that 1% of high-resolution data of the whole planet in the 2-year 
 Well, I think the reason that NASA wrote me the letter is because we are touching nerves. That's why. I mean, they obviously don't want a bad public image, and I don't blame them. They're a public agency. Of course, they don't want a bad public image.
 
 [02:17:12] Richard C. Hoagland:  
-The fact
+The fact is-
 
 [02:17:12] Art Bell:  
-They are afraid, Richard. Come on, because they're afraid it will degenerate into some sort of name calling. You know, you're hiding, you're hiding this, hiding that. It's a conspiracy, and they don't want to have to respond that way. But if we could have a good scientifically based argument about what should be done-
+They are afraid, Richard, to come on, because they're afraid it will degenerate into some sort of name calling. You know, you're hiding, you're hiding this, hiding that. It's a conspiracy, and they don't want to have to respond that way. But if we could have a good scientifically based argument about what should be done-
 
 [02:17:32] Richard C. Hoagland:  
 Wait, wait, wait, wait, let me back up here. NASA is a government agency.
@@ -2469,10 +2472,10 @@ But is it the most likely?
 No, but see, I'm not assigning probability. I'm just saying these are the options.
 
 [02:47:07] Art Bell:  
-Well, I'm asking
+Well, I'm asking you to assign probability.
 
 [02:47:09] Richard C. Hoagland:  
-You to assign probability. Option number, but I can't. I don't have enough information yet. We need more data. What we do know on the record is every time this space agency confronts a scenario where it might find life, it runs in the other direction. The pattern is now getting pretty interesting and pretty clear, and anybody can see it. The Europa thing is over the top.
+Option num- but I can't. I don't have enough information yet. We need more data. What we do know on the record is every time this space agency confronts a scenario where it might find life, it runs in the other direction. The pattern is now getting pretty interesting and pretty clear, and anybody can see it. The Europa thing is over the top.
 
 [02:47:30] Art Bell:  
 Yeah,

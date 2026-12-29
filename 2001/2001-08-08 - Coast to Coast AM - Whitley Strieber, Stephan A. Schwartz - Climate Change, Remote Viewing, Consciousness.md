@@ -1009,7 +1009,13 @@ Oh, I think climate change is a big time serious problem. Absolutely, I think it
 Do you think that our- Do you- I'm sorry. Do you think that our government is either, A, planning for it properly now, knowing what's coming, or, B, possibly even conducting some black programs right now, trying to modify it?
 
 [01:40:44] Stephan A. Schwartz:  
-Well, as to the latter, I mean, I just I don't know about that. Although I don't think so because you know there was this recent story about the seeding of this new chemical they found that produces rain, and it produces localized rain. But you see, weather, climate change, that's not a good solution. I mean, in fact, that's a really dumb solution because we know that this stuff is this is a global system. We have got to approach this globally. You can't do it locally.
+Well, as to the latter, I mean, I just I don't know about that. Although I don't think so because you know there was this recent story about the seeding of this new chemical they found that produces rain,
+
+[01:40:57] Art Bell:  
+Yes.
+
+[01:40:57] Stephan A. Schwartz:  
+and it produces localized rain. But you see, weather, climate change, that's not a good solution. I mean, in fact, that's a really dumb solution because we know that this stuff is this is a global system. We have got to approach this globally. You can't do it locally.
 
 [01:41:13] Art Bell:  
 Well, this is going to sound exactly like a repeat of the first hour, but for example, recently they found a way to drop some sort of powder into thunderstorms and virtually dry them up. Now, if a thunderstorm, as Whitley pointed out, is nature's way of dissipating energy, and if you toy around with it and prevent that energy from dissipating at one point, is it not likely to dissipate, whether you like it or not, at another point, perhaps even more violently?
