@@ -77,7 +77,13 @@ Right.
 So you did a lot of those operations, replaced a lot of those parts, probably hips and God knows what all else. Right. How do you get from that, as mainstream as you can be, to where you are now? How do you make that trip?
 
 [00:07:42] Lorraine Day:  
-Well, first of all, when I was replacing hips, I wasn't doing it with somebody else's hip. It was being done with metal and plastic, which is better than somebody else's, although it's not ideal. But I thought all along the way, I thought this is really barbaric. We ought to be able to reverse arthritis. We ought to be able to reverse many of these diseases. This is craziness to put metal and plastic in people, and then you don't have to be a rocket scientist to say, to treat cancer with something that causes cancer doesn't make any sense. You see, both radiation and chemotherapy cause cancer. I said when I developed cancer, I said why would I want to do that to myself? I already have cancer. I don't need more cancer. And that's what it does. At first, it gives you a false sense of security because it can both of them can reduce the size of your tumor. But while they're doing it, they're destroying your immune system, and so then you die from that.
+Well, first of all, when I was replacing hips, I wasn't doing it with somebody else's hip. It was being done with metal and plastic, which is better than somebody else's, although it's not ideal. But I thought all along the way, I thought this is really barbaric. We ought to be able to reverse arthritis. We ought to be able to reverse many of these diseases. This is craziness to put metal and plastic in people.
+
+[00:08:06] Art Bell:  
+Yeah.
+
+[00:08:06] Lorraine Day:  
+And then you don't have to be a rocket scientist to say, to treat cancer with something that causes cancer doesn't make any sense. You see, both radiation and chemotherapy cause cancer. I said when I developed cancer, I said why would I want to do that to myself? I already have cancer. I don't need more cancer. And that's what it does. At first, it gives you a false sense of security because it can both of them can reduce the size of your tumor. But while they're doing it, they're destroying your immune system, and so then you die from that.
 
 [00:08:42] Art Bell:  
 Well, in some cases, that kind of it's a blunderbuss kind of therapy. I understand radiation chemotherapy, but occasionally it does work. In other words, it manages to kill the cancer before it destroys your immune system beyond its recovery ability. Right?
@@ -182,10 +188,16 @@ So, it's not beyond the realm of possibility that a prion from a burned animal c
 Well, you know, again, the thing is that they say there's no evidence of that. I'm telling you, they've never done any studies.
 
 [00:15:25] Art Bell:  
-So then you have to imagine it's possible.
+So then you have to- you have to imagine it's- it's-
 
-[00:15:29] Lorraine Day:  
-That it is a possibility. But you see, they don't have to even worry about that because they're they when they feed rendered animal parts, which just means animal parts that aren't fit for consumption by animals or humans, they feed that to animals. The animals are going to get sick, and they're going to be fed diseased parts, and so they're going to get it that way. You don't have to worry about it being aerosolized.
+[00:15:28] Lorraine Day:  
+That- that it is a possibility.
+
+[00:15:30] Art Bell:  
+Mm-hmm.
+
+[00:15:31] Lorraine Day:  
+But you see, they don't have to even worry about that because they're they when they feed rendered animal parts, which just means animal parts that aren't fit for consumption by animals or humans, they feed that to animals. The animals are going to get sick, and they're going to be fed diseased parts, and so they're going to get it that way. You don't have to worry about it being aerosolized.
 
 [00:15:58] Art Bell:  
 Okay, here's something I would like to understand. Let's see, how can I put this so it makes sense? Is it the process of feeding rendered animals to other animals that actually caused this, or is that simply the main method of communication? Do you follow me?
@@ -2071,7 +2083,25 @@ Yes. Good evening.
 Good evening.
 
 [02:20:41] Caller 13:  
-I just wondered if you heard the report. They're going to kill 400,000 head in I think it's France, but India or something. Phoned them up and asked if they could have them cows before they killed them. What? I heard that today on the radio. I also heard the thing about the cats. They're getting because the cats, the cow is in the cat food, and also fish are now starting to do circles or something like that. I heard that also.
+I just wondered if you heard the report. They're going to kill 400,000 head in I think it's France, but India or something. Phoned them up and asked if they could have them cows before they killed them.
+
+[02:20:55] Lorraine Day:  
+What?
+
+[02:20:56] Caller 13:  
+I heard that today on the radio. I also heard the thing about the cats. They're getting- because the cats-
+
+[02:21:02] Art Bell:  
+Mad cow.
+
+[02:21:02] Caller 13:  
+The mad cow's in the cat food?
+
+[02:21:04] Lorraine Day:  
+Yep.
+
+[02:21:04] Caller 13:  
+And also fish are now starting to do circles or something like that. I heard that also.
 
 [02:21:13] Art Bell:  
 Yeah, there's a twirling disease.
@@ -2142,7 +2172,13 @@ Yeah. That's why the Bible says, "Love your enemies, do good to them that hate y
 You will stipulate, though, that as of at least right now we all die.
 
 [02:25:33] Lorraine Day:  
-Oh yes, the thing, but we're not supposed to die of disease. We can die from just getting old and wearing out. If you look at certain figures, say in the Bible, Moses was 120 years old. He climbed Mount Sinai and laid down and died. Abraham died a natural death without disease. His wife Sarah did. His son Jacob did. Son Jacob did. These are people who died a natural death, but not from disease. Disease is not necessary for a person to die.
+Oh yes, the thing, but we're not supposed to die of disease. We can die from just getting old and wearing out. If you look at certain figures, say in the Bible, Moses was 120 years old. He climbed Mount Sinai and laid down and died. Abraham died a natural death without disease. His wife Sarah did. His son Jacob did. Son Jacob did. These are people who died a natural death, but not from disease.
+
+[02:26:02] Art Bell:  
+Huh.
+
+[02:26:02] Lorraine Day:  
+Disease is not necessary for a person to die.
 
 [02:26:05] Art Bell:  
 So you think the biblical story of people living to incredible ages-

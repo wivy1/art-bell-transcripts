@@ -199,10 +199,10 @@ How you doing, Art? My wife and I were having a discussion after you mentioned t
 Uri Geller. Uri Geller is saying that it was a remote viewer that said where Saddam Hussein was down in the hole.
 
 [00:38:07] Caller 6 (Jim):  
-Right, and we got into a discussion, and I told her that I thought that I may have heard. Now I've listened to you for years, and I've heard Major Ed Dames, kind of a spooky guy. But I thought that there someone had mentioned that there were quite a few exorcisms performed on members of his unit. I was wondering if you knew anything about that, if that was you know just something that I mistakenly heard, or
+Right, and we got into a discussion, and I told her that I thought that I may have heard. Now I've listened to you for years, and I've heard Major Ed Dames, kind of a spooky guy. But I thought that there someone had mentioned that there were quite a few exorcisms performed on members of his unit. I was wondering if you knew anything about that, if that was you know just something that I mistakenly heard, or, you know, is-
 
 [00:38:32] Art Bell:  
-I think so. I don't. I don't recall a thing about exorcisms. Uh huh.
+I think so. I don't. I don't recall a thing about exorcisms. Uh-uh.
 
 [00:38:37] Caller 6 (Jim):  
 No, nothing at all.
@@ -300,7 +300,19 @@ Yeah, it's called `microlaunchers.com`. The idea is to do with space access what
 Well, how? Right. Okay. They're all small. How do you get them together to do something large?
 
 [00:51:48] Caller 8 (Charles):  
-Well, there's no need for that. Just shooting past NEOs, asteroids, and then eventually landing on them is doable one at a time.
+Well, there's no need for that. Just shooting past NEOs, asteroids, and
+
+[00:51:53] Art Bell:  
+Yes.
+
+[00:51:54] Caller 8 (Charles):  
+then eventually landing on them
+
+[00:51:56] Art Bell:  
+Yes.
+
+[00:51:57] Caller 8 (Charles):  
+is doable one at a time.
 
 [00:52:00] Art Bell:  
 Okay. With what purpose in mind? You mean to move their orbits?

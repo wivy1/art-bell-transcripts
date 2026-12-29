@@ -2162,10 +2162,10 @@ Yeah, at least.
 And five people see it.
 
 [02:16:31] Art Bell:  
-Five people see it. Yeah.
+Five people see it. Yeah, here's-
 
 [02:16:32] Richard C. Hoagland:  
-How come NASA?
+How come NASA at fifteen billion a year?
 
 [02:16:33] Art Bell:  
 I don't know, Richard. I don't know. Wild card line. You're on the air with Richard C. Hoagland and Art Bell. Hello.
@@ -3074,7 +3074,7 @@ Anybody's had that?
 We're going to ask. All right. We'll find out. Anybody else have that? Canada is going through a definite, gigantic flap right now. UFO sightings in Canada up 40%. That is gigantic. Now, maybe the UFOs are just sick of the reaction they're getting down here, and they decided to go see what the Canadians would do with it all. I don't know. They're pretty laid back in Canada. For the most part. It's a UFO, eh? Look at that. You know, and not much more than that. Maybe the UFOs operate more easily up there without getting people going as berserk as they do down here in the states. I don't know. East of the Rockies, you're on the air. Hello.
 
 [03:20:06] Caller 21:  
-Hi.
+Hi. Good morning.
 
 [03:20:06] Art Bell:  
 Hi there. Yes. Good morning.

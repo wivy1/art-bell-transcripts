@@ -41,10 +41,16 @@ And they actually, of all things, turned in their license to the government.
 Yeah, well, that's because they had this guy on who was always trashing them, so the government took the license away. But that's how things are run up here, right?
 
 [00:09:21] Art Bell:  
-Is it really? Yeah, I mean, is it really that bad?
+Is it really?
+
+[00:09:23] Caller 1:  
+Yeah, it is.
+
+[00:09:23] Art Bell:  
+I mean, is it really that bad?
 
 [00:09:24] Caller 1:  
-Yeah, it's really, really heavy government regulations up here on what you can see on the radio and such.
+Yeah, it's really, really heavy government regulations up here on what, what you can say on the radio and such.
 
 [00:09:28] Art Bell:  
 So I guess I better not say anything bad about the Canadian government.
@@ -161,10 +167,16 @@ And then that dog of yours-that dog is barking at something.
 Yeah, I wonder what it is, Art. You're making me suspicious now. I'm watching for headlights coming up my driveway.
 
 [00:12:59] Art Bell:  
-You take care, and let me know how it comes out. If you're able, if we don't hear from you, we will assume the worst. East of the Rockies, you're on the air. Hello.
+You take care, and let me know how it comes out. If you're able, if we don't hear from you, we will assume the worst. East of the Rockies, you're on the air.
+
+[00:13:11] Caller 2 (Amelia):  
+Hello?
+
+[00:13:11] Art Bell:  
+Hello.
 
 [00:13:12] Caller 2 (Amelia):  
-Hello. Art Bell.
+Art Bell?
 
 [00:13:13] Art Bell:  
 Good guess.

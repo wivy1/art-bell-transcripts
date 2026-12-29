@@ -1725,7 +1725,22 @@ Beats the alternative.
 Wildcard line, you're on the air with Stan and Holly Deyo in Australia.
 
 [02:26:42] Caller 4 (Dan):  
-Hey, good morning, Art and Stan and Holly. Good morning. Good morning. This is Dan in Virginia. I believe was July 29th. There was a crop circle that showed the eclipse, and I believe there were three objects, you know, on the side of the outside the eclipse. Yeah. And then I believe they took pictures during the eclipse that verified that. I think Richard C. Hoagland was talking about that on your show about six weeks ago.
+Hey, good morning, Art and Stan and Holly.
+
+[02:26:46] Holly Deyo:  
+Morning.
+
+[02:26:46] Stan Deyo:  
+Good morning.
+
+[02:26:47] Caller 4 (Dan):  
+This is Dan in Virginia. I believe was July 29th. There was a crop circle that showed the eclipse, and I believe there were three objects, you know, on the side of the outside the eclipse.
+
+[02:27:00] Stan Deyo:  
+Yeah.
+
+[02:27:01] Caller 4 (Dan):  
+And then I believe they took pictures during the eclipse that verified that. I think Richard C. Hoagland was talking about that on your show about six weeks ago.
 
 [02:27:10] Art Bell:  
 That's right.

@@ -1411,13 +1411,25 @@ Certainly, a lot of people I've interviewed, Lynne, about ghosts and about haunt
 Yeah, they say well, noisy, noisy energies. You know, usually I think they say it's teenagers who are just you know disgruntled kids are the ones who tend to have poltergeists. So it's almost like a physical manifestation of their mental state. It's I think a lot more needs to be done in that you know that effect in that mode. But the science that does exist, I think, is spectacular enough. So even though I don't think we've got evidence yet of demolishing a barn by thought alone, remember we've got Buddhist monks being studied by Harvard people and seeing that they can you know they can dry freezing blankets in a matter of minutes with their minds.
 
 [02:27:46] Art Bell:  
-That's pretty good too. It is east of the Rockies. You're on the air with Lynne McTaggart. Hello.
+All right.
+
+[02:27:46] Lynne McTaggart:  
+That's pretty good too.
+
+[02:27:47] Art Bell:  
+It is. East of the Rockies. You're on the air with Lynne McTaggart. Hello.
 
 [02:27:51] Caller 18:  
 Hello.
 
 [02:27:51] Art Bell:  
-Yes, sir. Yeah. Would you turn your radio off, please?
+Yes, sir.
+
+[02:27:53] Caller 18:  
+Yeah, I was-
+
+[02:27:53] Art Bell:  
+Would you turn your radio off, please?
 
 [02:27:55] Caller 18:  
 Okay.

@@ -281,7 +281,13 @@ Okay, if it's as Bernard Eastlund said, Doctor Eastlund said, for electron accel
 Nick, why would Alaska be a particularly appropriate place to be doing all this?
 
 [00:39:49] Nicholas J. Begich:  
-Well, the main couple things: one is you need vast amounts of energy, which are available here, and secondly, the closer you are to the poles, where the magnetic lines of force intersect the planet, the more capable, the easier it is to manipulate ionospheric processes and to manipulate what's happening within those lines of force. Both important to this program, and you know this is Alaska strategically as a point of defense is absolutely critical for over the pole attacks by any adversary trying to get to the United States. And this is the ideal place to locate a national missile defense system, as has been shown in the hearings that have taken place.
+Well, the main couple things: one is you need vast amounts of energy, which are available here, and secondly, the closer you are to the poles, where the magnetic lines of force intersect the planet, the more capable, the easier it is to manipulate ionospheric processes and to manipulate what's happening within those lines of force. Both important to this program, and you know this is Alaska strategically as a point of defense is absolutely critical for over the pole -
+
+[00:40:18] Art Bell:  
+Sure.
+
+[00:40:19] Nicholas J. Begich:  
+Attacks by any adversary trying to get to the United States. And this is the ideal place to locate a national missile defense system, as has been shown in the hearings that have taken place.
 
 [00:40:31] Art Bell:  
 There it is. That was a burst right there.
@@ -400,7 +406,13 @@ Yes.
 These objects rolled up and out of the crater. Notice the slightly larger one. Out of the crater, up and out of the crater.
 
 [00:54:20] Don Ecker:  
-Yeah. Now NASA says that you're not looking at anything unusual. These are just rocks that are rolling across the lunar surface because of some inexplicable geological event. What? But the problem is that they rolled up and out of the crater.
+Yeah. Now NASA says that you're not looking at anything unusual. These are just rocks that are rolling across the lunar surface because of some inexplicable geological event.
+
+[00:54:36] Art Bell:  
+What?
+
+[00:54:37] Don Ecker:  
+But the problem is that they rolled up and out of the crater.
 
 [00:54:40] Art Bell:  
 Well, wait a minute. Wait a minute. Wait a minute. Some they're saying nothing special, just some anomalous effect on the moon. What? A moonquake or something? Is that what they're talking about?

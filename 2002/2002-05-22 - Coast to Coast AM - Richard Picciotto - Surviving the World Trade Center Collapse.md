@@ -1016,7 +1016,13 @@ Oh, brother.
 And it also filled up. We were in the C stairwell. The same thing happened to the A stairwell. You know, once I realized that happened, I got out onto the floor and walked and ran to the other stairwell. It was the same thing; it was just clogged, not moving. So then I ran to the third stairwell, the C, the B stairwell, and that was moving. It was, and but the B stairwell was closer to the core of the building.
 
 [01:23:34] Art Bell:  
-Oh my God! So there's only one stairwell moving. So what do you do? You immediately start diverting the traffic from the other two to B.
+Oh my God! So there's only one stairwell -
+
+[01:23:37] Richard Picciotto:  
+Only one. Right.
+
+[01:23:38] Art Bell:  
+Moving. So what do you do? You immediately start diverting the traffic from the other two to B.
 
 [01:23:43] Richard Picciotto:  
 Exactly, I start diverting from A and C to B. I'm you know filtering people from those two stairwells to the B stairwell.
@@ -1475,7 +1481,13 @@ So all that smoke obscured that whole area. If you remember, you know anything t
 Day turned to night is what happened.
 
 [01:57:17] Richard Picciotto:  
-So that was going on for hours while we were there. And then once that's what starts when that started settling, some light started filtering through. So after a while, this light is getting brighter and brighter. I called up to the guys above me. I said, "Could we reach that?" And initially, they said no because they thought it was too unstable. So after again a little while longer, I'm just staring at it, and then I said, "I got to get further up. I got to see where you know where it goes." So I told everyone to stay where they are. I climbed up to where the other guys were a little bit higher than me. Uh huh. We talked for a few minutes about, you know, other things, what we could do, because the first time I actually saw them face to face, and then I said I'm going to go further up to that light. I got to see where it leads.
+So that was going on for hours while we were there. And then once that's what starts when that started settling, some light started filtering through. So after a while, this light is getting brighter and brighter. I called up to the guys above me. I said, "Could we reach that?" And initially, they said no because they thought it was too unstable. So after again a little while longer, I'm just staring at it, and then I said, "I got to get further up. I got to see where you know where it goes." So I told everyone to stay where they are. I climbed up to where the other guys were a little bit higher than me.
+
+[01:57:54] Art Bell:  
+Uh-huh.
+
+[01:57:54] Richard Picciotto:  
+We talked for a few minutes about, you know, other things, what we could do, because the first time I actually saw them face to face, and then I said I'm going to go further up to that light. I got to see where it leads.
 
 [01:58:05] Art Bell:  
 Could you tell? Were you able to tell roughly how far away the light was, and then by that, were you able to judge how big of an opening it might be?

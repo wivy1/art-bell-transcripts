@@ -751,7 +751,13 @@ Yes, you. Where are you?
 I'm calling from Miami, Florida.
 
 [00:37:01] Art Bell:  
-Miami. All right. Could you speak up a little? Yeah, you're going to have to yell at us.
+Miami. All right.
+
+[00:37:02] Single Seven:  
+Could you speak up a little?
+
+[00:37:03] Art Bell:  
+Yeah, you're going to have to yell at us.
 
 [00:37:05] Caller 3:  
 Yeah, I'm calling from Miami. The first question I have is: there's a lot of talk about government secrecy and Area 51 and the cover-up and UFO abductions. Does this information ever get revealed? And if it does, what's the outcome of the revelation?
@@ -991,7 +997,13 @@ Yes, and I, as really, I don't remember. I, he must have not been a hugely impor
 Well, that's a good answer. Yeah, that's a good answer. All right, on the first-time caller line, you're on the air with Jonathan. Hello.
 
 [00:49:38] Caller 6 (James):  
-Hey, how you doing? All right, where? I just beat on you on your show.
+Hey, how you doing?
+
+[00:49:39] Art Bell:  
+All right, where...
+
+[00:49:39] Caller 6 (James):  
+Nice to be on your show, Art.
 
 [00:49:42] Art Bell:  
 Where are you, sir?

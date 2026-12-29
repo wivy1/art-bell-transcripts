@@ -22,13 +22,13 @@ Yeah, well, it happens.
 Yeah. Just an incredible coincidence to be reading that story in the first hour. Actually, we did a lot of talking about it too. So your presence here is very, very timely.
 
 [00:04:46] Kevin Warwick:  
-Yeah, this is the family that are getting connected with ID chips.
+Yeah, this is the family that are getting connected with ID chips. Is that, that's right, the-
 
 [00:04:53] Art Bell:  
-Is that right?
+Yes.
 
 [00:04:54] Kevin Warwick:  
-Yes. Yeah, yeah, yeah.
+Yeah, yeah, yeah, yeah.
 
 [00:04:56] Art Bell:  
 Now you have actually, you've implanted a chip into your own arm. You did that when?
@@ -1324,10 +1324,10 @@ Yes.
 Yes, first-time caller, Brian from Chicago. How are you doing tonight?
 
 [01:44:47] Art Bell:  
-Fine. Thank you. Okay.
+Fine. Thank you.
 
-[01:44:49] Caller 7 (Brian):  
-Great show as always.
+[01:44:48] Caller 7 (Brian):  
+Okay. Great show as always.
 
 [01:44:50] Art Bell:  
 Thank you.

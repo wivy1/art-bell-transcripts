@@ -110,7 +110,13 @@ All right, there was a program on Fox last night that I fortunately know that yo
 It was an excellent show. What did you think of it?
 
 [00:16:06] John Lear:  
-I thought it was very interesting. It's about two or three years old, and I remember when Sightings did that program. It was one of their first ones. They did do the interview with Bob Lazar, which was very interesting, and of course George Knapp and Linda Howe were on there. You know, George, when I first went on George Knapp's program On the Record in 1987, you know, he, I clearly remember him, very very skeptical. You know, geez, John, you know it's kind of hard to believe. You know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did UFO Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
+I thought it was very interesting. It's about two or three years old, and I remember when Sightings did that program. It was one of their first ones. They did do the interview with Bob Lazar, which was very interesting, and of course George Knapp and Linda Howe were on there. You know, George, when I first went on George Knapp's program On the Record in 1987, you know, he, I clearly remember him, very very skeptical. You know, geez, John, you know it's kind of hard to believe. You know, extraterrestrial craft at the test site, and-
+
+[00:16:38] Art Bell:  
+Yeah.
+
+[00:16:39] John Lear:  
+After a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did UFO Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
 
 [00:17:00] Art Bell:  
 Right.

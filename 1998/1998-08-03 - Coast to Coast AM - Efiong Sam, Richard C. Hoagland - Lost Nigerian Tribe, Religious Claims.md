@@ -65,7 +65,13 @@ Jason, hi.
 Hey, how you doing, man?
 
 [00:31:29] Art Bell:  
-I'm all right. Glad to hear from you.
+I'm all right.
+
+[00:31:30] Caller 2 (Jason):  
+Good.
+
+[00:31:30] Art Bell:  
+Glad to hear from you.
 
 [00:31:31] Caller 2 (Jason):  
 Good. Hey, the Sheriff Lieseke thing.
@@ -3384,6 +3390,9 @@ Okay. In that case, that must be all you have to say.
 
 [03:21:02] Caller 33 (Rod):  
 Yes, sir.
+
+[03:21:03] Art Bell:  
+All right.
 
 [03:21:03] Caller 33 (Rod):  
 Thank you.

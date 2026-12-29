@@ -578,7 +578,13 @@ In Israelite religion
 That always was. Yeah, and that's an interesting concept all by itself. Always was.
 
 [00:55:49] Michael Heiser:  
-Right now, think of it in these terms. Now we've all heard stories, especially when you get into the Christian era, where Christians, of course, and Jews today both profess to be monotheists. Okay, isn't it odd? Doesn't it strike you as odd that when you get to the Christian era, the Christians, you know, they developed out of Judaism. The Christians would accept the God of Israel as being the true God, but then they would worship Christ as God.
+Right now, think of it in these terms. Now we've all heard stories, especially when you get into the Christian era, where Christians, of course, and Jews today both profess to be monotheists.
+
+[00:56:00] Art Bell:  
+Mm-hmm.
+
+[00:56:01] Michael Heiser:  
+Okay. Isn't it odd? Doesn't it strike you as odd that when you get to the Christian era, the Christians, you know, they developed out of Judaism. The Christians would accept the God of Israel as being the true God, but then they would worship Christ as God.
 
 [00:56:20] Art Bell:  
 Yes.
@@ -1274,10 +1280,16 @@ Right.
 Right.
 
 [02:10:07] Caller 5 (Mike):  
-Okay. And so, so fear and what that can you interpret what that would mean to me? I mean, I can tell you what I believe in my heart what that meant to me, that the Bible Code will save, because I mean, if you just give me a moment to explain, go ahead.
+Okay. And so, so fear and what that can you interpret what that would mean to me? I mean, I can tell you what I believe in my heart what that meant to me, that the Bible Code will save, because I mean, if you just give me a moment to explain.
+
+[02:10:22] Michael Heiser:  
+Go ahead.
+
+[02:10:22] Caller 5 (Mike):  
+The Bible- Okay.
 
 [02:10:23] Art Bell:  
-Okay. Other than the fact that it's self-evident, you mean?
+Other than the fact that it's self-evident, you mean?
 
 [02:10:26] Caller 5 (Mike):  
 Well, if it says the Bible Code will save, and it came out of the book of Daniel, and it is there for us to read. That means it's going to save us from fearing anything but God. See, if we have to fear man and treachery and Satan and all this stuff, we're falling into a big pillage pot here, you know. If and that's what that amounts to, because if we fear him, we'll believe what his book says, and we won't go whoring after other gods.
@@ -1394,7 +1406,13 @@ The one will identify the preacher to those who know him, and I don't want to sa
 Okay. All right. All right.
 
 [02:16:31] Caller 7:  
-And well, anyway, the first, very first sentence in the book of Genesis, Bible scholars have debated over it. I wonder how you come out on it. And my second question has to do with your hierarchy of God, and I want to ask you about an analogy to Henry Ford and the Ford Motor Company. What? Let me go back to the first one though. In the beginning, God created the heavens and the earth, and some scholars say that it should be translated, and the earth became formless, a formless wasteland. In other words, at some event, perhaps millions of years or even billions after its original creation, caused something to happen to the Earth that wasn't originally there. Do you join the side of those translators?
+And well, anyway, the first, very first sentence in the book of Genesis, Bible scholars have debated over it. I wonder how you come out on it. And my second question has to do with your hierarchy of God, and I want to ask you about an analogy to Henry Ford and the Ford Motor Company. What? Let me go back to the first one though. In the beginning, God created the heavens and the earth, and some scholars say that it should be translated, and the earth became formless, a formless wasteland.
+
+[02:17:15] Michael Heiser:  
+Mm-hmm.
+
+[02:17:16] Caller 7:  
+In other words, at some event, perhaps millions of years or even billions after its original creation, caused something to happen to the Earth that wasn't originally there. Do you join the side of those translators?
 
 [02:17:33] Michael Heiser:  
 Well, what you're articulating there is basically the gist of what's called the Gap Theory, that Genesis 1:1 does not describe the initial. Well, it good could describe the initial creation event, but something happened between 1:1 and 1:2 that caused the Earth to become, you know, this wasteland. Okay, and then of course in between those two verses, you can put all the millions of years, and God comes back and finishes the job. I personally don't like the gap theory, although grammatically, from a translation perspective, that translation is possible. Okay, I actually do not prefer, although I think that the text certainly you know could say this. I actually don't prefer the literal 24-hour creationist view. That you've had Hugh Ross on your show before.
@@ -1574,7 +1592,13 @@ I have two questions. First of all, I really appreciate Mike's tone and attitude
 Not familiar with it.
 
 [02:33:15] Caller 11:  
-He basically says that the entire Jesus story is mythology based on Orpheus and Dionysus from you know ancient mythologies going back to you know very ancient times, and that basically the entire story is plagiarized from other stories and other settings, you know, from Plato to you know fill in the blank. And I'm wondering if you haven't looked into that, if at some point if you could just jot the name down, there's a whole user group out there in the net, the Jesus Mysteries. If you might post something on your website after looking at that, because they have some pretty compelling things that they have to say regarding that. I won't waste a lot of time. Art, have you heard anything about that?
+He basically says that the entire Jesus story is mythology based on Orpheus and Dionysus from you know ancient mythologies going back to you know very ancient times, and that basically the entire story is plagiarized from other stories and other settings, you know, from Plato to you know fill in the blank. And I'm wondering if you haven't looked into that, if at some point if you could just jot the name down, there's a whole user group out there in the net, the Jesus Mysteries.
+
+[02:33:50] Michael Heiser:  
+Mm-hmm.
+
+[02:33:51] Caller 11:  
+If you might post something on your website after looking at that, because they have some pretty compelling things that they have to say regarding that. I won't waste a lot of time. Art, have you heard anything about that?
 
 [02:34:02] Art Bell:  
 Not a word.

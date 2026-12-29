@@ -59,7 +59,13 @@ Now, so about the face on Mars.
 Yes, sir.
 
 [00:08:33] Jim Berkland:  
-And so I finally, I don't know if I heard about Professor Stanley McDaniel. First, I heard from Hoagland, Richard Hoagland, and he was about to. He was in San Francisco and was being interviewed on a radio station out here, and he said that he was going to speak at the West Coast headquarters of NASA at Mountain View.
+And so I finally, I don't know if I heard about Professor Stanley McDaniel. First, I heard from Hoagland, Richard Hoagland,
+
+[00:08:43] Art Bell:  
+Mm-hmm.
+
+[00:08:43] Jim Berkland:  
+and he was about to- He was in San Francisco and was being interviewed on a radio station out here, and he said that he was going to speak at the West Coast headquarters of NASA at Mountain View.
 
 [00:08:56] Art Bell:  
 Ah.

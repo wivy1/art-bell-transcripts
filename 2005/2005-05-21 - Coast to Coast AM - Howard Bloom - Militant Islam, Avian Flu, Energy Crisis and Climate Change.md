@@ -2015,8 +2015,11 @@ Excuse me?
 [02:52:07] Howard Bloom:  
 You can't fight one submarine with another unless you can detect the submarine you're going up against, right?
 
-[02:52:15] Caller 25 (Derek):  
-One question, real quick, please.
+[02:52:13] Caller 25 (Derek):  
+Mm-hmm. I wanted a question, real quick, please.
+
+[02:52:17] Howard Bloom:  
+Go ahead.
 
 [02:52:17] Art Bell:  
 Very quickly, yes.

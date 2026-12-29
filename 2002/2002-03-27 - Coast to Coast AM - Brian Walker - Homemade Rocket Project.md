@@ -2279,7 +2279,28 @@ Oh yeah, especially with 1950s, early 1960s technology.
 All right, Wildcard line, you're on the air with Brian Walker. Good morning.
 
 [02:30:43] Caller 10 (George):  
-Top of the morning to you, Art, and thanks for taking my call. Sure, I admire Brian Walker's courage, but I'm also fearful. This is George calling from New York. Listen, you on the WABC, and I'm concerned that I'm a former aerospace engineer, and I used to design packaging for rocket flight, etc. The one of the toughest things for a launch condition is to design your electronics to survive the launch condition for random vibration and for shock loading. And I wonder if you're going to pre-qualify your electronics on shaker tables and vibration tables before you make actually put them through flight.
+Top of the morning to you, Art.
+
+[02:30:45] Art Bell:  
+Yes.
+
+[02:30:45] Caller 10 (George):  
+And thanks for taking my call.
+
+[02:30:47] Art Bell:  
+Sure.
+
+[02:30:48] Caller 10 (George):  
+I admire Brian Walker's courage, but I'm awful fearful. This is George calling from New York. Listen, you on the WABC, and I'm concerned that I'm a former aerospace engineer, and I used to design packaging for rocket flight, etc. The one of the toughest things for a launch condition is to design your electronics to survive the launch condition
+
+[02:31:19] Art Bell:  
+Yeah.
+
+[02:31:19] Brian Walker:  
+Mm-hmm.
+
+[02:31:20] Caller 10 (George):  
+For random vibration and for shock loading. And I wonder if you're going to pre-qualify your electronics on shaker tables and vibration tables before you make actually put them through flight.
 
 [02:31:35] Brian Walker:  
 Well, to a certain extent, yes, but then to another extent, I'm going to be relying very little on electronics for the actual mechanics of the flight.

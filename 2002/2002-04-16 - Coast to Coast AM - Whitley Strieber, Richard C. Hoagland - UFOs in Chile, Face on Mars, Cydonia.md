@@ -395,7 +395,13 @@ My webmaster Keith Rowland is on the road right now, so he didn't get a link up 
 Yep, that's right, Art.
 
 [00:32:35] Art Bell:  
-All right, all right. Listen, in 1947, we do have a fairly credible story in the world of ufology. And then I interviewed Colonel Corso any number of times before his passing, as you know. And he documents incredibly well a technological transfer that he made of that crashed stuff, you know, that led to all kinds of modern inventions that we have now. It is claimed. Now, so that would mean that we would know that there would be tremendous technological gain from something like this, and it just-it's hard for me to believe we'd turn our backs on that.
+All right, all right. Listen, in 1947, we do have a fairly credible story in the world of ufology. And then I interviewed Colonel Corso any number of times before his passing, as you know. And he documents incredibly well a technological transfer that he made of that crashed stuff, you know, that led to
+
+[00:33:03] Whitley Strieber:  
+Yes.
+
+[00:33:03] Art Bell:  
+all kinds of modern inventions that we have now. It is claimed. Now, so that would mean that we would know that there would be tremendous technological gain from something like this, and it just-it's hard for me to believe we'd turn our backs on that.
 
 [00:33:20] Whitley Strieber:  
 Well, I think though that it might be that there that the spiritual gains and gains in consciousness would be even greater, and

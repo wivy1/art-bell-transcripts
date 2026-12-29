@@ -1744,7 +1744,19 @@ Yes, sir. And
 Lizard people.
 
 [01:41:46] Caller 18:  
-Yes, there's a whole race of people in our universe, and it says it in the Bible. It says the dead are in deep anguish beneath the waters. Mm-hmm. Yep. And the earthquakes. Yes. Volcanoes.
+Yes, there's a whole race of people in our universe, and it says it in the Bible. It says the dead are in deep anguish beneath the waters.
+
+[01:41:56] Art Bell:  
+Mm-hmm.
+
+[01:41:57] Caller 18:  
+Yep. And the earthquakes.
+
+[01:41:59] Art Bell:  
+Yes.
+
+[01:41:59] Caller 18:  
+Volcanoes.
 
 [01:42:00] Art Bell:  
 Yes.

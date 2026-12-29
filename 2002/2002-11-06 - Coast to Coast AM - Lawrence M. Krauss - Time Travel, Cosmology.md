@@ -446,7 +446,13 @@ Of that number, what percentage do you think would, on first blush, almost go fo
 One, that's one in five.
 
 [00:40:45] Caller 6 (John):  
-Yeah, maybe. I think that's generous.
+Yeah, maybe.
+
+[00:40:46] Art Bell:  
+Huh.
+
+[00:40:47] Caller 6 (John):  
+I think that's generous.
 
 [00:40:49] Art Bell:  
 And then would they be the haves? In other words, that's the way to eventually convert everybody, isn't it? You've got the haves and the have-nots.

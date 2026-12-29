@@ -1502,7 +1502,13 @@ Good morning to both of you.
 Thank you.
 
 [01:29:56] Caller 7 (Bud):  
-This is Bud from Bandon-by-the-Sea, the wind-swept coast of Oregon. Yes, sir. I have sort of the middle of the road view on almost everything in life, and what I can agree with is that God had a hand in the creation. What I really have trouble with, and this is right out of Genesis 1, is the timeline.
+This is Bud from Bandon-by-the-Sea, the wind-swept coast of Oregon.
+
+[01:30:00] Art Bell:  
+Yes, sir.
+
+[01:30:01] Caller 7 (Bud):  
+I have sort of the middle of the road view on almost everything in life, and what I can agree with is that God had a hand in the creation. What I really have trouble with, and this is right out of Genesis 1, is the timeline.
 
 [01:30:18] Art Bell:  
 Yeah, the timeline. Right.
@@ -1934,13 +1940,16 @@ In your opinion, okay. I did have a comment after that. I do appreciate your ans
 If you're going from a saltwater croc to a freshwater croc to a saltwater croc, is a very minor change compared to the evolution theory, which says they went from a rock to a crock.
 
 [01:59:15] Caller 11:  
-I did have a comment, if that's okay.
+I did have a comment, if that's okay, Art?
+
+[01:59:18] Kent Hovind:  
+Sure.
 
 [01:59:18] Art Bell:  
-All right. Sure. Yes. Yes. Yeah.
+Yes, yes, yes.
 
 [01:59:19] Caller 11:  
-I have a problem with the attitude of certainty that I find on pretty much almost every area of human life, and especially in this kind of a debate. I guess is a good enough term for it. There seems to be a lot of certainty on both sides that things are a certain way, and I just don't buy any of it. Which is one of the reasons I like Cremo's book so much, although I haven't read the read it thoroughly yet. That you know, the pointing are the two authors pointing out that there's a lot of stuff in the history of science or the history of Darwinism specifically that they're you know punches a lot of holes in it in terms of it being the one true only theory. And I agree with the lot of creationists that say they teach a theory as fact. That does seem to be the position a lot of scientists take.
+Yeah, I have a problem with the attitude of certainty that I find on pretty much almost every area of human life, and especially in this kind of a debate. I guess is a good enough term for it. There seems to be a lot of certainty on both sides that things are a certain way, and I just don't buy any of it. Which is one of the reasons I like Cremo's book so much, although I haven't read the read it thoroughly yet. That you know, the pointing are the two authors pointing out that there's a lot of stuff in the history of science or the history of Darwinism specifically that they're you know punches a lot of holes in it in terms of it being the one true only theory. And I agree with the lot of creationists that say they teach a theory as fact. That does seem to be the position a lot of scientists take.
 
 [02:00:06] Art Bell:  
 Sure.
@@ -2639,7 +2648,13 @@ Well, mineral salts of all types exist on the planet, right?
 Which came from rocks, right? Basically.
 
 [02:28:04] Kent Hovind:  
-The ocean salt came from rocks. Yes. Yeah. Yeah. I don't think people came from rocks.
+The ocean salt came from rocks. Yes.
+
+[02:28:05] Art Bell:  
+Yeah. Yeah.
+
+[02:28:05] Kent Hovind:  
+I don't think people came from rocks.
 
 [02:28:07] Art Bell:  
 Well, I mean, but there is a theory that the salinity and the other factors, along with the bolt of lightning we discussed earlier, you know.

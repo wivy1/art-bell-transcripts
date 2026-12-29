@@ -155,10 +155,10 @@ Is there a difference, by the way, between the powers one can wield as a man or 
 No. It's just that most women normally did not reach the heights of occultism, did not study, and did not continue. They usually would get married and they would have children and they would usually take care of the home.
 
 [00:18:30] Art Bell:  
-Ah,
+Ah, yes.
 
 [00:18:31] Evelyn Paglini:  
-Yes. And they would not go on the scientific research, investigative end, and they would not spend years of their life in training as I have. I mean, I was-I learned how to read sand in my sandbox at five years old.
+And they would not go on the scientific research, investigative end, and they would not spend years of their life in training as I have. I mean, I was-I learned how to read sand in my sandbox at five years old.
 
 [00:18:45] Art Bell:  
 Sand in your sandbox.
@@ -2179,10 +2179,10 @@ Well, she said that. She said that. So obviously, she needs somebody who would t
 Unfortunately, karmically, he will have to come back, and he will finish out the prescribed amount of time that he was supposed to be on this planet. So he will reincarnate quickly.
 
 [03:08:49] Art Bell:  
-East of the Rockies, you're on the air with Dr. Evelyn Paglini.
+East of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [03:08:53] Caller 22:  
-Hello. Yeah. Good morning, Art.
+Yeah. Good morning, Art.
 
 [03:08:54] Art Bell:  
 Morning.
@@ -2341,10 +2341,10 @@ Huh? Interesting. In other words, many, many people may be controlled and certai
 Absolutely.
 
 [03:17:05] Art Bell:  
-Fascinating. Wildcard line, you're on the air with Dr. Paglini.
+Fascinating. Wildcard line, you're on the air with Dr. Paglini. Hello.
 
-[03:17:11] Caller 25 (Tammy):  
-Hello. Yes. Yes. I'm Tammy from Bakersfield.
+[03:17:12] Caller 25 (Tammy):  
+Yes. Yes. I'm Tammy from Bakersfield.
 
 [03:17:20] Art Bell:  
 Yes, Tammy.

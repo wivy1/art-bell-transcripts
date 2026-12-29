@@ -1969,10 +1969,16 @@ And really thick.
 All right.
 
 [01:58:22] Caller 18:  
-And then he was swirling. He was bent down, swirling in a clockwise position in the water. And when he looked up at me, you could see the mouth open. He went like that and looked up with big eyes. And at that moment, my heart just went boom. And I grabbed my friend. We turned around and I said, "Keep walking." And we turned around and kept walking. All of a sudden, he's-he goes, "What did you just see? What did you just see?" And I stopped. I turned to him and I said, "What did you just see?" And we both described the same thing. I said, "I am going back. This is an opportunity that I'm sorry I can't pass on." And he was grabbing me.
+And then he was swirling. He was bent down, swirling in a clockwise position in the water. And when he looked up at me, you could see the mouth open. He went like that and looked up with big eyes. And at that moment, my heart just went boom. And I grabbed my friend. We turned around and I said, "Keep walking." And we turned around and kept walking. All of a sudden, he's-he goes, "What did you just see? What did you just see?" And I stopped. I turned to him and I said, "What did you just see?" And we both described the same thing. I said, "I am going back. This is an opportunity that I'm sorry I can't pass on." And he was grabbing me, saying, "No, no, no!"
 
 [01:59:01] Art Bell:  
-This is just the way it happens in every horror movie ever made. The girl always goes back. All right.
+This is just the way it happens in every horror movie ever made.
+
+[01:59:06] Caller 18:  
+I'm sorry, but it was too much.
+
+[01:59:06] Art Bell:  
+The girl always goes back. All right.
 
 [01:59:09] Caller 18:  
 So I go back and fully expecting, Art, fully expecting that this being was going to be gone for the hills.

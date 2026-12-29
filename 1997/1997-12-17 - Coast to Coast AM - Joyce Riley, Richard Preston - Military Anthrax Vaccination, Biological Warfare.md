@@ -125,7 +125,13 @@ Well, I don't think there's any question. We're being set up for something. All 
 Absolutely.
 
 [00:12:17] Joyce Riley:  
-Now that's exactly why the troops are furious. My phone has been ringing off the hook all the way from Special Forces down to mothers of Gulf War veterans wanting to know what they can do. Now Andrea Mitchell was on TV on MSNBC stating that the United States learned that we had provided the University of Baghdad with three yeast cultures. Well, that's true, and that's on page 275 of my document 103-900. Now that's true. We knew that. What she failed to tell you was the other five pages of class three pathogens that the American Type Culture Collection provided to Saddam Hussein, and didn't bother to mention to you that there were culture after culture called Bacillus anthrax that we provided to him. So they're dribbling a little bit of the news out at a time, and they're trying to prepare us for the fact, just like Senator Secretary of Defense William Cohen said the other day, "Oh my goodness, we just found out that 25 other countries have biological agents, as if they had an aha experience and got a fax that said, 'By the way, guess what? Well, we've known it since 1980s, since we started providing it to them.'
+Now that's exactly why the troops are furious. My phone has been ringing off the hook all the way from Special Forces down to mothers of Gulf War veterans wanting to know what they can do. Now Andrea Mitchell was on TV on MSNBC stating that the United States learned that we had provided the University of Baghdad with three yeast cultures. Well, that's true, and that's on page 275 of my document 103-900. Now that's true. We knew that. What she failed to tell you was the other five pages of class three pathogens that the American Type Culture Collection provided to Saddam Hussein, and didn't bother to mention to you that there were culture after culture called Bacillus anthrax that we provided to him. So they're dribbling a little bit of the news out at a time, and they're trying to prepare us for the fact, just like Senator Secretary of Defense William Cohen said the other day, "Oh my goodness, we just found out that 25 other countries have biological agents." As if they had an aha experience and got a fax that said, "By the way, guess what?"
+
+[00:13:23] Art Bell:  
+Yeah.
+
+[00:13:23] Joyce Riley:  
+Well, we've known it since 1980s, since we started providing it to them.
 
 [00:13:27] Art Bell:  
 Yes, but I think they know something in the immediate, that we don't know. Absolutely, because there's a reason for all this, Joyce. There's a reason.

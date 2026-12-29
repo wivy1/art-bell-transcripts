@@ -1052,10 +1052,10 @@ Fine. I get my dander up because when somebody accuses me, not know what I'm tal
 Okay. First-time caller line. You're on the air with Scott Portzline. Hi.
 
 [01:24:47] Caller 7:  
-Hi, Doctor Scott.
+Hi, Doctor Scott. Hi, Art.
 
-[01:24:48] Scott Portzline:  
-Hi, Art. Not, not Doctor, just Scott Portzline.
+[01:24:49] Art Bell:  
+Not, not Doctor, just Scott Portzline.
 
 [01:24:51] Caller 7:  
 Okay, Scott, I'm calling from Central Florida. I think, Art, your dad lives down here, doesn't he?

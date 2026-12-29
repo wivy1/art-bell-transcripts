@@ -917,10 +917,10 @@ Yeah.
 So it's strange to have them rising up to join the U.S. Is what? What would it take to do that?
 
 [00:47:52] Caller 15 (Andy):  
-Well, I think each of us is going to be attacked, and the United States is pretty much going to help themselves, and we don't have any help for ourselves, so we're going to sort of feel like we need that.
+Well, I think each of us is going to be attacked, and the United States is pretty much going to help themselves, and we don't have any help for ourselves, so we're going to sort of feel like we need that big power.
 
 [00:48:09] Art Bell:  
-The security of being part of the U.S.
+The security, the security of being part of the U.S. is what-
 
 [00:48:12] Caller 15 (Andy):  
 That's right. Yeah.

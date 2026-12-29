@@ -842,10 +842,10 @@ There is metallic debris available. It came from the Ubatuba sighting from Septe
 And then, of course, there's all sorts of other types of physical evidence, landing trace cases where the craft interacts with the environment, photo cases, radar cases, where there's some kind of indirect evidence provided.
 
 [01:05:09] Art Bell:  
-All right, Kevin. Back to the telephones now on the toll-free line. You're on the air with Kevin Randle. Hi. Hi.
+All right, Kevin. Back to the telephones now on the toll-free line. You're on the air with Kevin Randle. Hi.
 
-[01:05:18] Caller 7:  
-When you were off the air, you were talking about he was talking about the crash site and then the debris field being 40 miles away. That was the part that was blacked out. When he had the thunderstorm, I was wondering if you could have him explain that further.
+[01:05:17] Caller 7:  
+Hi. When you were off the air, you were talking about he was talking about the crash site and then the debris field being 40 miles away. That was the part that was blacked out. When he had the thunderstorm, I was wondering if you could have him explain that further.
 
 [01:05:32] Art Bell:  
 All right, fine, Kevin. You want to roll back over that one more time?

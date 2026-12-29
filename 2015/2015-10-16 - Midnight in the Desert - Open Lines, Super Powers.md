@@ -583,7 +583,13 @@ Good to talk to you.
 Are you familiar with the term technology singularity?
 
 [00:43:56] Art Bell:  
-Technology singularity? Yeah. Well, I'm certainly familiar with singularity, technological singularity. Not so much.
+Technology singularity?
+
+[00:43:59] Caller 10 (Ben):  
+Yep.
+
+[00:44:00] Art Bell:  
+Well, I'm certainly familiar with singularity, technological singularity. Not so much.
 
 [00:44:07] Caller 10 (Ben):  
 So the idea is that at some point, our technology is going to get to the level that it will be able to go back and improve itself.

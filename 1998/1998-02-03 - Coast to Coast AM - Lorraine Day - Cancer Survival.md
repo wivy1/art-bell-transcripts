@@ -553,10 +553,16 @@ Okay, I have that information.
 Yeah, the two videos are called "Cancer Doesn't Scare Me Anymore," and then the exact plan I use to get well is on the video called "You Can't Improve on God," and they're available at 1-800-574-2437.
 
 [00:46:47] Art Bell:  
-Junkies, you're on the air with Doctor Day. Hello.
+-ockies, you're on the air with Doctor Day. Hello.
 
 [00:46:50] Caller 3 (Jim):  
-Hi there. Hi. I'm Jim, and I'm from Michigan.
+Hi there.
+
+[00:46:51] Art Bell:  
+Hi.
+
+[00:46:52] Caller 3 (Jim):  
+I'm Jim, and I'm from Michigan.
 
 [00:46:54] Art Bell:  
 Yes, Jim.

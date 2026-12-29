@@ -183,7 +183,13 @@ Good question.
 My wife, for example, she'll be, you know, get, she'll get up and she'll walk through the house and she will slam her toe into something, and I will fall on the floor just about laughing, while she is absolutely rolling around in agony. What is it about us that makes us enjoy other people's pain?
 
 [00:22:35] Caller 2 (Vince):  
-I don't know, but that little segment probably should be replayed for your audience because that was quite bizarre. But I have to ask you about Richard Hoagland, his appearance on the show about the Twin Peaks on Mars.
+I don't know, but that little segment probably should be replayed for your audience because that was
+
+[00:22:40] Art Bell:  
+Mm.
+
+[00:22:41] Caller 2 (Vince):  
+quite bizarre. But I have to ask you about Richard Hoagland, his appearance on the show about the Twin Peaks on Mars.
 
 [00:22:48] Art Bell:  
 Yes,

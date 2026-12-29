@@ -91,7 +91,13 @@ Well, yeah, but if those people and friends are sitting around smoking a joint o
 Well, it's different than that. I mean, you don't just you're not just around all the time smoking it. You're not that's not all you do all the time. I mean, you're either at home doing it or you're with a friend doing it. You're not. I mean, you don't have to be doing it 24 hours a day. You know, so when I'm around them, either I'm with them and they're doing something, and I just choose not to, which is okay with them. I mean,
 
 [00:24:50] Art Bell:  
-Well, that that's that that's interesting. And I listen. I appreciate your call, but I have a good recollection of the culture of drugs. And believe me, in the circles where they're being done, and he did admit to about half his friends, they do not long tolerate nor have interest in those who are not doing them, and those who are not doing them do not very long have interest in the culture that is. It's a really serious problem, and this report is a damned serious report. This 166% increase. I mean, we're talking about young people here in the use of cocaine, and I do believe in this case. And I, you know me, I don't jump to the cover-up charge, but I honestly believe this drive on tobacco right now is a cover-up, is a way of diverting the news about the really serious problem with hard drugs. It's political trouble for the Clinton administration. I really do view it that way. A wild card line. You're on the air. Good morning. If I push the button, you are wild card line. Now you're on the air. Hello. Hello there. Yes, sir.
+Well, that that's that that's interesting. And I listen. I appreciate your call, but I have a good recollection of the culture of drugs. And believe me, in the circles where they're being done, and he did admit to about half his friends, they do not long tolerate nor have interest in those who are not doing them, and those who are not doing them do not very long have interest in the culture that is. It's a really serious problem, and this report is a damned serious report. This 166% increase. I mean, we're talking about young people here in the use of cocaine, and I do believe in this case. And I, you know me, I don't jump to the cover-up charge, but I honestly believe this drive on tobacco right now is a cover-up, is a way of diverting the news about the really serious problem with hard drugs. It's political trouble for the Clinton administration. I really do view it that way. A wild card line. You're on the air. Good morning. If I push the button, you are wild card line. Now you're on the air. Hello. Hello there.
+
+[00:26:15] Caller 2:  
+Hello.
+
+[00:26:16] Art Bell:  
+Yes, sir.
 
 [00:26:17] Caller 2:  
 Oh.
@@ -361,7 +367,13 @@ Fine, sir. Where are you?
 I'm in Seattle, Washington.
 
 [00:35:32] Art Bell:  
-Seattle. Okay. Mm-hmm. Go ahead.
+Seattle. Okay.
+
+[00:35:33] Caller 5:  
+Mm-hmm.
+
+[00:35:34] Art Bell:  
+Go ahead.
 
 [00:35:34] Caller 5:  
 Okay. Well, first of all, I think I have thought from the time it happened that probably it was a Stinger missile that was used for this, just from the reports from the eyewitnesses in the area.
@@ -979,7 +991,13 @@ Because they have not behaved well. They have literally slashed and burned the e
 Good morning. We're back, and it's good to be here. We are discussing two, maybe three topics this morning. I had a guest scheduled, Doctor Hurtak, and he will be here next week. We've offset that because of the breaking news concerning Flight 800. And I will burden you only once more because there are stations joining us at this hour briefly with the outline of our discussion. The news is that something called PETN, PETN, a chemical used in plastic, has been found on a piece of the wreckage. Now, the piece of wreckage found would indicate that this explosion occurred on Flight 800 between rows 15 and 25. Not far, I guess, from the center of the aircraft. PETN is used in military explosives, primarily used, I guess, by the military. I've got an article on it here. It's very, very powerful, much more powerful than TNT. It, I think, increases the likelihood this was a missile that took down this aircraft. In addition, some parts of the aircraft had been sent without explanation to NASA, the space administration, to examine. Don't forget, there were about 100 eyewitnesses that saw something rise to this aircraft before it blew up. Now, there are several ways to look at this. One is that the U.S. somehow brought it down by mistake. I tend to dismiss this possibility because, a, we track missiles with this kind of capability very carefully. B, it would require a massive cover-up on the part of our military and our investigative agencies, and I don't believe that. So I tend to dismiss, not entirely, but dismiss the possibility that the U.S. brought it down by accident. Therefore, I think it is one of two things, and both are terrorist actions: either it was domestic terrorism or foreign. Either it was a small cell acting independently, unlikely now with this revelation, or it was a cell backed by a foreign government with foreign money, which is probably the highest likelihood. Either way, as far as I am concerned, this is an act of war. Whether it be civil or foreign, it's an act of war. This transcends what I would call a crime. This, in my estimation, is not a crime in the sense that we should identify and then arrest and put through the normal justice system those individuals responsible. Not that kind of a crime. This is an act of war, and when we find those responsible, we should do as Israel does and take them out-an executive order to just simply take them out. Goodbye, good night. You're dead. That's it. Now I know we are the U.S. and we don't do that kind of thing, but we should. In this case, we should. I'm sorry, but I don't view this as a traditional crime worthy of consideration by 12, 12 jurors, and then the full appeal system and all the rest of that. I'm sorry, and I know it sounds wrong, but to hell with that. When we find them, let's dust them. Is that too rough for you? That's my line of thinking. You may recall again, 100 witnesses saw something going up to that plane. You may recall a couple of military pilots who said, without ambiguity, that this was a missile. And I think with the evidence we have now, that it's ever more likely. So we are discussing that. That's one. The other is this drug thing. And here we've got the worst news in three decades. Three decades about drugs, every category of drugs, up to pandemic proportions, as it was 30 years ago. The use of cocaine up 166% over the last year, and we've got an administration's going after cigarettes. They're going to make cigarettes a controlled drug. Well, that's going to help. This administration slashed and burned the budget to fight drugs, and I mean slashed and burned. They deserve some blame for what's going on. Not all the blame, not by a long shot. Maybe not even the majority, but they sure as hell didn't help. A young lady called in the first, or was it the second hour of the show? I don't know. Said, "I think what's going on, and I think she's dead right, is that people have forgotten about what drugs do. That's why they're using them again because it feels good. Because this is a very instant gratification generation, which means that we're probably in more trouble than we were 30 years ago. There is no genetic memory about what drugs do. That's really why people stopped using them. I said this to the earlier audience, and I'll say it one more time, and then I won't repeat it. But you know, there are. I'm very much appreciative of the female form, and there are a lot of starlets and stars, beautiful young ladies that I have seen in Hollywood. That, much like the picture of Dorian Gray, whether it's through alcohol, or speed, or cocaine use, have destroyed themselves. I've watched it happen. I could name them, but I'm not going to. It's not necessary. Faces that were beautiful, faces to die for, that have wrinkled up, aged before their years, gum lines receding, wrinkles setting in, a very hollow look. You've seen it. I bet you've seen it. If you're old enough to remember, you've seen it. Even if you paid careful attention these days, you've seen it. But this generation-and this is really why there's a lot of increased drug use-they don't know. They don't remember. They weren't around for last time, and about the right amount of time has gone by-about 30 years. There is no genetic memory. So, in other words, here we go again. The drug problem is back, and I think it's going to be worse this time. And what is the response of this administration? To go after cigarettes. Great. All right, back to it. We go east of the Rockies. You're on the air. Hi.
 
 [01:29:37] Caller 15:  
-Hello. Hi there. How's it going?
+Hello.
+
+[01:29:38] Art Bell:  
+Hi there.
+
+[01:29:39] Caller 15:  
+How's it going?
 
 [01:29:40] Art Bell:  
 It's going. Where are you?
@@ -1543,13 +1561,25 @@ Morning, Art.
 Yes, sir.
 
 [02:01:10] Caller 22 (Russell):  
-Yeah, it's Russell.
+Yeah, it's Russell. Los Angeles.
 
 [02:01:11] Art Bell:  
 Oh, Roswell, New Mexico.
 
 [02:01:14] Caller 22 (Russell):  
-No, Russell in Los Angeles. Oh, okay. And yeah, welcome back. Thank you. I wanted to talk about the drug issue here because I've been I went through that. But first, I think the real, basically, I think we're looking for the solutions in all the wrong places, Gary. I mean, you know, they talk about we have this drug education introduction laws, this and that, and all these things. But you know, Gary Busey, he was on a show the other day, and he said that drug addiction, drug use, is just a way to fill a spiritual void in our lives. And it seems I think the biggest tragedy of the last 40 years is when we took prayer and Bible out of school in about 1961. If I mean, you look at it right after that Vietnam, the Kennedy assassination, we we've just gone. We went downhill from that point on, and this whole idea of well,
+No, Russell in Los Angeles.
+
+[02:01:15] Art Bell:  
+Oh, okay.
+
+[02:01:16] Caller 22 (Russell):  
+And yeah, welcome back.
+
+[02:01:18] Art Bell:  
+Thank you.
+
+[02:01:19] Caller 22 (Russell):  
+I wanted to talk about the drug issue here because I've been I went through that. But first, I think the real, basically, I think we're looking for the solutions in all the wrong places, Gary. I mean, you know, they talk about we have this drug education introduction laws, this and that, and all these things. But you know, Gary Busey, he was on a show the other day, and he said that drug addiction, drug use, is just a way to fill a spiritual void in our lives. And it seems I think the biggest tragedy of the last 40 years is when we took prayer and Bible out of school in about 1961. If I mean, you look at it right after that Vietnam, the Kennedy assassination, we we've just gone. We went downhill from that point on, and this whole idea of well,
 
 [02:02:10] Art Bell:  
 Not not entirely with respect to drugs. We went downhill Then you are correct, but then things began to get a whole lot better. People seemed to realize what drugs were doing. The usage of drugs dropped sharply. I mean, very sharply. And
@@ -1918,7 +1948,13 @@ Just to stop a missile, but it might have been a bomb.
 Well, it might have been. I think you're going down some strange roads there. Sorry, I'm beginning to lean toward the missile scenario number one. That doesn't mean there should not be increased airport security, but I'll tell you right now, it's pretty heavy at the moment. I just traveled. You can't imagine what the security was like at Heathrow. They searched nearly everything. They had many, many, many levels of security. It's getting to be a very expensive, very difficult process for the airline companies. Very, very difficult, and it may stop. It may not stop. What what what occurred? So I no, I tend not to think that all of this would have landed in Mr. Clinton's lap had the news that it was a bomb or a missile been out during the Republican convention. I don't think I buy that. Wildcard line, you're on the air.
 
 [02:26:20] Caller 28:  
-Hello, Art. Hi. Hi. I'm glad to get a hold of you.
+Hello, Art.
+
+[02:26:21] Art Bell:  
+Hi.
+
+[02:26:21] Caller 28:  
+Hi. I'm glad to get a hold of you.
 
 [02:26:24] Art Bell:  
 And I'm glad you made it in.
@@ -2026,7 +2062,13 @@ No, he said, "No, you're not sick. Get out of the rack and give me ten." I mean,
 Well, again, thank you, but that argues more for legalization than against it. It argues the libertarian point of view, which is the one area where I have difficulty with libertarianism, that is that the individual needs to be, can be, and should be responsible for their own actions; that laws should not govern that individual, but that responsibility should govern that individual. And if it were a perfect world, that would be fine. The answer is it isn't, and that's what's wrong with the libertarian point of view, from my point of view. Reminding you all, also tomorrow night, Richard Hoagland will be here, and I know a lot of you have been waiting for that. And Richard, of course, deserves a very great deal of credit for things that have occurred and been revealed that he said would be. I mean, the guy's been right on the money. He'll be here tomorrow evening. East of the Rockies, you're on the air.
 
 [02:30:24] Caller 29 (Joel):  
-All right. Yes, sir. Have you back? This is Joel from Minneapolis.
+Art?
+
+[02:30:25] Art Bell:  
+Yes, sir.
+
+[02:30:25] Caller 29 (Joel):  
+Good to have you back. This is Joel from Minneapolis.
 
 [02:30:27] Art Bell:  
 Yes, sir.

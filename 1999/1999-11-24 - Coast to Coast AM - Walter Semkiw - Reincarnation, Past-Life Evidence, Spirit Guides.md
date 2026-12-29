@@ -1752,10 +1752,16 @@ Yes, Steve, calling from Michigan. Listening on CKLW.
 Yes, sir.
 
 [02:23:11] Caller 9 (Steve):  
-Or that's 800 AM.
+Or that's 800 AM, I'm sorry.
 
 [02:23:13] Art Bell:  
-I'm sorry. The mighty 800. yes. Yeah. L W.
+The mighty 800, yes.
+
+[02:23:15] Caller 9 (Steve):  
+Yeah.
+
+[02:23:15] Art Bell:  
+CKLW. Mm-hmm.
 
 [02:23:16] Caller 9 (Steve):  
 Question for the doctor. You were talking about how they disregarded or the reincarnation up in the church.
@@ -1953,7 +1959,7 @@ Well, I didn't. You cut me off.
 Okay. Well, I the conversation ended there. We've got to hold to the rules. Wild card line, you're on the air.
 
 [02:29:54] Caller 11 (Gina):  
-Yes. All right. This is Gina from Las Vegas.
+Yes, Art, this is Gina from Las Vegas.
 
 [02:29:56] Art Bell:  
 Yes.

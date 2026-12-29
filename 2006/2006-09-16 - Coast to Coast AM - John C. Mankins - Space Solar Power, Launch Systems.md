@@ -1079,7 +1079,13 @@ Okay, east of the Rockies, you're on the air with John Mankins. Hi.
 Yes, sir.
 
 [02:05:15] Art Bell:  
-Hello. Yes, hello.
+Proceed.
+
+[02:05:16] Caller 5 (Bob):  
+Hello.
+
+[02:05:16] Art Bell:  
+Yes, hello.
 
 [02:05:17] Caller 5 (Bob):  
 This is Bob in Mansfield, Ohio.
@@ -1340,10 +1346,7 @@ You do gain acceleration, but very slowly, right?
 Exactly, and so you don't get anywhere very quickly, but you get places very, very efficiently. There one other comment with regard to interstellar flight. There actually was a concept that was looked at. It came up with come up with some years ago by Freeman Dyson. A truly brilliant man, to use a supermassive object like a neutron star to get up to relativistic speeds. The big dilemma, of course, is that there aren't any of those in our immediate neighborhood, which is a good thing, actually. And so they're not very useful in trying to get to starflight anytime soon.
 
 [02:25:52] Art Bell:  
-Okay, east of the Rockies, your turn with John Mankins.
-
-[02:25:56] Caller 13 (Christina):  
-Hi.
+Okay, east of the Rockies, your turn with John Mankins. Hi.
 
 [02:25:58] Art Bell:  
 Hello.

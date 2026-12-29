@@ -783,7 +783,19 @@ Well, I'll tell you one thing. They've always had roots and herbs and barks and 
 And in what way would that protect your home?
 
 [01:07:27] Evelyn Paglini:  
-Because it is a protectant. Sets up a shield. It sets up a barrier, and so therefore, those people that would let's say want to come in and wish you ill will or wish you harm, that would be absorbed by those herbs. Also, they would be uncomfortable and not want to stay.
+Because it is a protectant. Sets up a shield. It sets up a barrier, and so therefore, those people that would let's say want to come in and wish you ill will
+
+[01:07:42] Art Bell:  
+Yes.
+
+[01:07:42] Evelyn Paglini:  
+or wish you harm,
+
+[01:07:43] Art Bell:  
+Yes.
+
+[01:07:44] Evelyn Paglini:  
+that would be absorbed by those herbs. Also, they would be uncomfortable and not want to stay.
 
 [01:07:48] Evelyn Paglini:  
 And that's only one way. Of course, you use herbs magically too.
@@ -2523,7 +2535,13 @@ May I make a suggestion, sir? I'd like to give a warning out. You have been ment
 Yes.
 
 [02:43:22] Evelyn Paglini:  
-You are going to see an escalation of this, and I'm talking about what we have experienced with hurricanes and tornadoes. We're going to have volcanic uprisings, and we're going to have major earthquakes. The elements have been called into action, so please tell your audience, your listeners, to become prepared.
+You are going to see an escalation of this, and I'm talking about what we have experienced with hurricanes and tornadoes. We're going to have volcanic uprisings, and we're going to have major earthquakes.
+
+[02:43:41] Art Bell:  
+Mm-hmm.
+
+[02:43:42] Evelyn Paglini:  
+The elements have been called into action, so please tell your audience, your listeners, to become prepared.
 
 [02:43:44] Art Bell:  
 I think that a lot of people know that instinctually, as I did prior to writing that book. I just knew it. I could feel it with every fiber of my body. I knew what was coming, and I still do. All right, east of the Rockies, you're on the air with Dr. Evelyn Paglini. Hi,

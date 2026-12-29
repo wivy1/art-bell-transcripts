@@ -68,7 +68,13 @@ Did he have hair on his head?
 Yeah. Well, let's see. Her and I said, no, I don't think so. He certainly had green scales, so he was pretty lizard-like.
 
 [00:02:30] Cynthia L. Turnage:  
-The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas, and she also had a long-term affair with the reptilian that lasted about 18 months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
+The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas,
+
+[00:02:36] Art Bell:  
+Uh-huh.
+
+[00:02:37] Cynthia L. Turnage:  
+And she also had a long-term affair with the reptilian that lasted about 18 months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
 
 [00:02:58] Art Bell:  
 Well, you wrote-I mean, you wrote a whole book on the topic, so what did you conclude from the study you must have had to have done to write on this topic in the first place?
@@ -1046,7 +1052,13 @@ Really? Before we, before you leave me tonight, I want to tell everybody why I t
 Okay. Whatever. But I mean, right now, that the title of the book alone is so controversial that I've got to know what you're basing that on. That it's an extraterrestrial transmission.
 
 [00:55:30] Cynthia L. Turnage:  
-It's a series of mathematically coded transmissions. We've already talked about how it's based on a race of beings from this planet Nibiru. It is a legal contract because the word "testament," like Old and New Testament, that means covenant. And we know that Abraham had this covenant with God, and then it's extended through Jesus Christ to the Gentiles of Earth. That's what the New Testament means. We also know that in the Book of Revelation there was a special book that was sealed with seven seals, and the Mesopotamian deities sealed contracts with seven seals. And when that first seal was broken in Revelation, it signified the opening or the execution of this legal agreement. And if you know anything about Michael Drosnin's book, The Bible Code, that's that mathematics.
+It's a series of mathematically coded transmissions. We've already talked about how it's based on a race of beings from this planet Nibiru. It is a legal contract because the word "testament," like Old and New Testament, that means covenant.
+
+[00:55:49] Art Bell:  
+Right.
+
+[00:55:49] Cynthia L. Turnage:  
+And we know that Abraham had this covenant with God, and then it's extended through Jesus Christ to the Gentiles of Earth. That's what the New Testament means. We also know that in the Book of Revelation there was a special book that was sealed with seven seals, and the Mesopotamian deities sealed contracts with seven seals. And when that first seal was broken in Revelation, it signified the opening or the execution of this legal agreement. And if you know anything about Michael Drosnin's book, The Bible Code, that's that mathematics.
 
 [00:56:22] Art Bell:  
 Oh, I do.
@@ -1619,7 +1631,13 @@ I think that what's going to happen is the serpent faction is going to appear on
 Right.
 
 [01:20:27] Cynthia L. Turnage:  
-And I think what they'll do is they'll set up a totalitarian dictatorship here on the surface. They'll get everybody under their global regime. Anybody that won't pledge allegiance to them, they'll institute the mark of the beast, and if you won't take that, then you'll be killed. And by the way, in the Bible, in Ezekiel and in Exodus, they used marking systems on humans. In Ezekiel, they marked the people that were to be destroyed, and in Exodus, the Hebrews were marked so they wouldn't be destroyed. So they've used this kind of a system before.
+And I think what they'll do is they'll set up a totalitarian dictatorship here on the surface. They'll get everybody under their global regime. Anybody that won't pledge allegiance to them, they'll institute the mark of the beast, and if you won't take that, then you'll be killed. And by the way, in the Bible, in Ezekiel and in Exodus, they used marking systems on humans. In Ezekiel, they marked the people that were to be destroyed, and in Exodus, the Hebrews were marked so they wouldn't be destroyed.
+
+[01:21:01] Art Bell:  
+Mm-hmm.
+
+[01:21:01] Cynthia L. Turnage:  
+So they've used this kind of a system before.
 
 [01:21:05] Art Bell:  
 All right, Cynthia, here they come. East of the Rockies, you're on the air with Cynthia Turnage. Hi.

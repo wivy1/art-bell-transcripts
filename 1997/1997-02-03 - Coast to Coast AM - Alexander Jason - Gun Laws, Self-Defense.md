@@ -1318,19 +1318,13 @@ And if I happen to be carrying my 357, I carry 125 grains in my jacketed hollow 
 [01:47:47] Alexander Jason:  
 That's all hype. That's not true.
 
-Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, "Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet." So you write down what that was, a super-duper bullet that- whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave him a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the. I'm talking about mass
+Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, "Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet." So you write down what that was, a super-duper bullet that- whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave him a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the-
 
 [01:48:42] Caller 7 (Kevin):  
-Opuses. I'm sure you're familiar with Evan Marshall and the fraud I U. These are actual shootings. These are you know they're
+Well, I'm talking about autopsies here. I'm sure you're familiar with Evan Marshall and the fraud I U. These are actual shootings. These are, you know, they're doing autopsies.
 
 [01:48:48] Alexander Jason:  
-No no
-
-[01:48:48] Caller 7 (Kevin):  
-They're
-
-[01:48:49] Alexander Jason:  
-Not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases and said, "And this- with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes." The important thing is where did it hit him?
+No, no, they're not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases and said, "And this- with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes." The important thing is where did it hit him?
 
 [01:49:06] Caller 7 (Kevin):  
 Sure, sure.
@@ -1498,10 +1492,10 @@ I'm a law enforcement officer here and been listening to your show. I agree with
 Right.
 
 [01:56:43] Caller 9 (Paul):  
-I guess just a comment and maybe a question. Two years ago, almost to the day, we were involved in a fatal shooting of a suspect. And I guess I just want to say some to the callers as far as the responsibility of owning a weapon, we're trained law enforcement, and state of Wisconsin, I think, is thought after as one of the leaders in training. And what we've gone through in the last two years, and our civil suit is coming up in March, and this is just the start of it. What we as law enforcement officers have gone through in the last two years, and we're trained for this. I think people should prepare themselves for they're going to be in a confrontation if they do take somebody's life. What they're going to go through after that, and how they're going to be responsible for even if it's justified, what's going to happen to
+I guess just a comment and maybe a question. Two years ago, almost to the day, we were involved in a fatal shooting of a suspect. And I guess I just want to say some to the callers as far as the responsibility of owning a weapon, we're trained law enforcement, and state of Wisconsin, I think, is thought after as one of the leaders in training. And what we've gone through in the last two years, and our civil suit is coming up in March, and this is just the start of it. What we as law enforcement officers have gone through in the last two years, and we're trained for this. I think people should prepare themselves for they're going to be in a confrontation if they do take somebody's life. What they're going to go through after that, and how they're going to be responsible for even if it's justified, what's going to happen to them.
 
 [01:57:44] Alexander Jason:  
-Right, and make a good point. And I see you're very somber about this thing because you really know how it works, and that's what I'm trying to educate people that you're not going to shoot somebody and get carried away in a parade as a hero today. You may, but you may not. Those days are over.
+That's right, and you make a good point. And I see you're very somber about this thing because you really know how it works, and that's what I'm trying to educate people that you're not going to shoot somebody and get carried away in a parade as a hero today. You may, but you may not. Those days are over.
 
 [01:58:01] Caller 9 (Paul):  
 Right. Think John. Think the John Wayne mentality. I think people think, well, I have a gun, and somebody does something to me, I'm going to take them. Well, when it's all said and done, you don't feel fantastic about it. You go through a lot of mental stress, and it's not the happy thing. Okay, that's a good point.
@@ -1516,7 +1510,13 @@ Or I also wanted to mention if I can mention my phone number again.
 Of course you can. You've got describe your videotapes if you would one more time.
 
 [01:58:30] Alexander Jason:  
-Okay, I've got the- there's three basic tapes: deadly weapons, firearms, and firepower, which shows machine guns and silencers and shooting through engine blocks and windows and all sorts of things. Is a basic training to show what guns will do and what they won't do. One thing I do in there is I let someone shoot me with a 308 rifle while I'm wearing a bulletproof vest and standing on one leg to really to dispel the myth that a bullet will knock you down. Bullets do not knock people down. Really, complete nonsense.
+Okay, I've got the- there's three basic tapes: deadly weapons, firearms, and firepower, which shows machine guns and silencers and shooting through engine blocks and windows and all sorts of things. Is a basic training to show what guns will do and what they won't do. One thing I do in there is I let someone shoot me with a 308 rifle while I'm wearing a bulletproof vest and standing on one leg to really to dispel the myth that a bullet will knock you down. Bullets do not knock people down.
+
+[01:58:57] Art Bell:  
+Really?
+
+[01:58:58] Alexander Jason:  
+Complete nonsense.
 
 [01:59:00] Art Bell:  
 You that's a you had a lot of confidence, I take it, in that projection.

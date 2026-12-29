@@ -494,7 +494,13 @@ But isn't the Antichrist? You know, and I'm not a biblical scholar, so I'm just 
 Oh yeah, he'll be. You'll will be asked to worship him as God and believe in this figure as God. There's that's very clearly stated. The peacemaker is more of a behind the scenes type figure, whom you may never even truly appreciate as a global figure.
 
 [00:43:53] Art Bell:  
-All right, east of the Rockies, you're on the air with William Henry. Hello. Hello. Yes, sir.
+All right, east of the Rockies, you're on the air with William Henry. Hello.
+
+[00:43:57] Caller 2 (Dale):  
+Hello.
+
+[00:43:58] Art Bell:  
+Yes, sir.
 
 [00:43:59] Caller 2 (Dale):  
 Yeah, I basically want to ask him again to clarify his scenario of how Christ will appear in the second coming, as that's which that's the event that most Christians are looking forward to. I come from a particular from a denomination that teaches that when Christ comes, he's going to come in the clouds visibly, where every eye can will see him. And the first that the dead in Christ will rise, and then the righteous, the righteous dead that are in the graves will rise first, and then we who are righteous that are alive will be caught up in the air and meet the Lord in the air. How does he see that? I mean, that's I got that from several. I can give him some.

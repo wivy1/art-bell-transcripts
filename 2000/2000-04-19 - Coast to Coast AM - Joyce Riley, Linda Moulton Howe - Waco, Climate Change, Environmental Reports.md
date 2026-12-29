@@ -380,7 +380,7 @@ Right.
 That everything of consequence is underground.
 
 [01:28:05] Art Bell:  
-Of course. Well, of course, of course. So it's like case closed. Another Roswell case closed. Look, we've got the photographs. No little green guys. Ha ha ha. That's not so silly. And then the Pentagon actually yesterday denied that they were working with alien beings on technology. Now, is it not slightly amazing the Pentagon would feel a need come out and actually say that.
+Of course. Well, of course, of course. So it's like case closed. Another Roswell case closed. Look, we've got the photographs. No little green guys. Ha ha ha. That's not so silly. And then the Pentagon actually yesterday denied that they were working with alien beings on technology. Now, is it not slightly amazing the Pentagon would feel a need to come out and actually say that?
 
 [01:28:33] Linda Moulton Howe:  
 Thou protest too much, I would say, based on people I have talked with. The whole non-human subject is so difficult and so complex. And if you took the word of just half a dozen of the military people who have spoken, one of them who spoke in most detail was Lieutenant Colonel Philip J. Corso. But there have been others besides him, some off the record, about knowledge of not only technology that is not ours, but I've talked with people who have said that they have worked in underground laboratories where there were nonhumans, and these people don't have any reason to be making up these stories because they never go on the record and they die, and a person like me, a reporter, is left with transcripts or notes taken from what people have told me, but it never they never allowed it to be used. So, what would be the motive for them to make it up?

@@ -2091,7 +2091,7 @@ Well, let me ask this. You say it went critical. What exactly happened, Andy?
 Oh well, and actually that's when a nuclear reactor goes critical. It's not the running around waving your arms saying that we're all going to die. Reactors are critical. What that means is it's just operating at constant power. So we did low power physics testing on a reactor or a naval reactor I worked at, and it was making about enough energy to or to heat a cup of water, or we could be critical in making enough energy to drive the entire submarine or anything in between. So the Shoreham plant, what I was told is that they started it up, it went critical just to show that it would operate, but then they shut it down and they never started it up again.
 
 [02:43:03] Art Bell:  
-And that was because of what? I mean, they're so expensive, you wouldn't think they'd shut it down unless.
+And that was because of what? I mean, they're so expensive, you wouldn't think they'd shut it down unless, you know, a big problem there.
 
 [02:43:10] Andrew Karam:  
 Now, what I heard, and this is anecdotal, so I can't say that I've read the documents. I can just say that I've talked to people who were part of the argument. But what I heard was that there was so much public opposition to it that it was shut down for community, societal, political reasons, however you want to phrase it, but again, that's anecdotal.

@@ -483,7 +483,19 @@ Well, now we're 119 going on a hundred and - excuse me, 219 going on 220. It's h
 Talking about anything you want to talk about. I've got about 12 topics out on the table. I'll roll them past again at about in about another hour. For now, back to the lines directly west of the Rockies. You're on the air. Hello.
 
 [01:01:23] Caller 7:  
-Yes. Hello. Hello. Yeah, I'm calling from KSFO territory in Northern California,
+Yes. Hello?
+
+[01:01:25] Art Bell:  
+Hello.
+
+[01:01:26] Caller 7:  
+Yeah, I'm calling from KSFO territory
+
+[01:01:30] Art Bell:  
+Why,
+
+[01:01:30] Caller 7:  
+In Northern California.
 
 [01:01:31] Art Bell:  
 San Francisco?

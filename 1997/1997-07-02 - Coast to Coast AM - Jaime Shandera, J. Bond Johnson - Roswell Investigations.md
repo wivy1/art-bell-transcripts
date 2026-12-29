@@ -182,13 +182,13 @@ All right, in the movie Roswell, it was shown that this debris, this foil type m
 That is some of there's two actual locations ultimately that were discovered. The first was the debris site that Mac Brazel and that we're discussing right at this moment. Some of the and then there was eventually another site where the main part of the craft and bodies were located. But Mac Brazel wasn't aware of that, nor was Marcel or Cavitt as of July 7. Okay. Now I had talked to what was it, Master Sergeant Rickett. He was Counter Intelligence Corps. They don't normally go by the rank when they're Counter Intelligence. They can kind of move in their own way. The Counter Intelligence Corps units were not under the base commander's control. They were under Counter Intelligence Corps out of Washington, under their control. Anyway, they he told me very specifically when he was at the craft site that he held one of those pieces that you're talking about that would crumple in your hand and then you let go of it and it boom went right back to its original shape. So on back to the 7th now as they come back into town, Cavitt goes straight to the base with his material, and Marcel stops by his house, wakes his son up, had him come down to take some of the pieces out, and he was very excited about this otherworldly stuff they had because he had seen most everything that flew, and they tried to piece something together, but it was just too big of a task.
 
 [00:27:37] Art Bell:  
-All right, I have interviewed Jesse Marcel Jr. on this program. He tells the exact tale you're talking about. Remembers his father coming home, remembers handling material that was more substantial than the foil bars with very strange symbols. These
+All right, I have interviewed Jesse Marcel Jr. on this program. He tells the exact tale you're talking about. Remembers his father coming home, remembers handling material that was more substantial than the foil bars with very strange symbols.
 
 [00:27:56] Jaime Shandera:  
-I-beams with symbols embedded in the in
+These I-beams with symbols embedded in the, in the-
 
 [00:27:59] Art Bell:  
-The embedded. That's right. He ran his fingers over those symbols, and so he physically had them in his hands.
+Embedded. That's right. He ran his fingers over those symbols, and so he physically had them in his hands.
 
 [00:28:06] Jaime Shandera:  
 That's correct. Yeah, and I've talked to him once on it, gone through the you know all the different pieces on that. So anyway, so Major Marcel puts the stuff back in the vehicle and heads back to the base. Now, at that point, the next question is: At what point did this stuff get over to Fort Worth? Because we know the following day, on July 8th, that material shows up at Fort Worth, and there were pictures taken of material Fort Worth. Now the controversy, or the thing that was always thought was that the material shot in Fort Worth, and the reason Fort Worth comes into the picture is this. At Fort Worth was Carswell Airfield. Now Carswell was the home of the commanding general of the Eighth Army Air Forces. Roswell base was under the Roswell Army Airfield was under the Eighth Army Air Forces command, and so General Ramey would be the first general in the chain of command.
@@ -239,7 +239,13 @@ He had the sound bites. He had the highlights. The uninteresting stuff was the s
 In other words, I've got the photograph with you in it. What do you have to say about that?
 
 [00:38:21] Jaime Shandera:  
-He says, Well, I don't know what picture you're talking about. Uh huh. I said, Well, it's you. And he said, Well, please, he said, if you say I'm in the picture, I believe you. But I don't know what picture you're talking about. And then it dawned on me, this man hasn't seen this picture since 1947. He's forgotten the whole, all kinds of chunks of this thing, and nobody ever refreshed his memory. Nobody even put the picture in front of him when they talked to him. So I said, General, let me send you this picture. Would you look at it? And can I call you in a few days?
+He says, Well, I don't know what picture you're talking about.
+
+[00:38:24] Art Bell:  
+Uh-huh.
+
+[00:38:25] Jaime Shandera:  
+I said, Well, it's you. And he said, Well, please, he said, if you say I'm in the picture, I believe you. But I don't know what picture you're talking about. And then it dawned on me, this man hasn't seen this picture since 1947. He's forgotten the whole, all kinds of chunks of this thing, and nobody ever refreshed his memory. Nobody even put the picture in front of him when they talked to him. So I said, General, let me send you this picture. Would you look at it? And can I call you in a few days?
 
 [00:38:47] Art Bell:  
 Worth a thousand words.
@@ -674,7 +680,19 @@ Sorry.
 No, no problem.
 
 [01:26:43] Art Bell:  
-All right, Doctor Johnson is easier to pronounce. It certainly is, Doctor. Since you were there in the General's office, we are being joined by some new radio stations at this hour. Yes. You were there in the General's office. You took the photographs. You took them back to the star. Had them develop. They had a machine. They sent them out then nationwide, and I presume they appeared the next day in newspapers nationwide. Yes, is that correct?
+All right, Doctor-
+
+[01:26:44] J. Bond Johnson:  
+Johnson is easier to pronounce.
+
+[01:26:45] Art Bell:  
+It certainly is, Doctor. Since you were there in the General's office, we are being joined by some new radio stations at this hour.
+
+[01:26:54] J. Bond Johnson:  
+Yes.
+
+[01:26:55] Art Bell:  
+You were there in the General's office. You took the photographs. You took them back to the Star. Had them developed. They had a machine. They sent them out then nationwide, and I presume they appeared the next day in newspapers nationwide. Yes, is that correct?
 
 [01:27:12] J. Bond Johnson:  
 Yes.
@@ -1736,7 +1754,7 @@ To General Hoyt S. Vandenberg, and I remember he kicked back the 1948 top secret
 You. Yeah, yeah, that's quite true. See, he's also named as one of the original members of the Majestic 12 group, the Truman set up to investigate all this. In fact, there were four former directors of Central Intelligence on that group, and definitely General Vandenberg was one of them.
 
 [02:44:58] Caller 5:  
-Well, you know that back to that wonderful organization, the CIA, and all the horrors they've vested upon us and visited upon us. I mean, and I hope Art gets a chance to have Craig Roberts on again, where he can talk about more of their handiwork.
+Well, you know, that that may lead us back to that wonderful organization, the CIA, and all the horrors they've vested upon us and visited upon us. I mean, and I hope Art gets a chance to have Craig Roberts on again, where he can talk about more of their handiwork.
 
 [02:45:15] Art Bell:  
 I will do that. All right, thank you very much. Craig Roberts, of course, was on some time ago, and we will get him on again. Wildcard line, you're on the air with Jaime Shandera. Hi.

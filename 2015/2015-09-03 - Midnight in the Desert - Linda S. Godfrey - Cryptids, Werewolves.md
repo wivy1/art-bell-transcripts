@@ -815,13 +815,19 @@ Thank you.
 There you go. Sassy Abby, you're on with Linda. Hi.
 
 [01:27:27] Caller 4 (Abby):  
-Hi. Hello. I just met you the other night. Is it echoing?
+Hi.
+
+[01:27:28] Linda S. Godfrey:  
+Hello.
+
+[01:27:28] Caller 4 (Abby):  
+I just met you the other night. Is it echoing?
 
 [01:27:31] Art Bell:  
-A little bit, but not bad. Go ahead. Okay.
+A little bit, but not bad. Go ahead.
 
-[01:27:34] Caller 4 (Abby):  
-I just met you the other night when I was scared of the ghost that I don't believe in.
+[01:27:33] Caller 4 (Abby):  
+Okay. I just met you the other night when I was scared of the ghost that I don't believe in.
 
 [01:27:38] Art Bell:  
 Oh, that's right.

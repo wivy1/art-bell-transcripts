@@ -1772,7 +1772,13 @@ So the Air Force being interested in that seems to be quite timely.
 Synchronistic, one might say.
 
 [02:43:53] Caller 12 (Mike):  
-Yes. Medically, my wife and I both came down with a recurring flu after January 27th of a contrail, chemtrail flight over Chicago, and she has - while I recovered, basically after a couple months, she has continued to get worse and was even hospitalized with congestive heart failure. She's 50 years old and otherwise in fine health, but her upper respiratory illness was the worst part. And finally, I ran across the Strange Hay site and read up on doxycycline treatments for Gulf War.
+Yes. Medically, my wife and I both came down with a recurring flu after January 27th of a contrail, chemtrail flight over Chicago, and she has - while I recovered, basically after a couple months, she has continued to get worse and was even hospitalized with congestive heart failure.
+
+[02:44:19] Art Bell:  
+Oh my God. I'm sorry to hear that.
+
+[02:44:19] Caller 12 (Mike):  
+She's 50 years old and otherwise in fine health, but her upper respiratory illness was the worst part. And finally, I ran across the Strange Hay site and read up on doxycycline treatments for Gulf War.
 
 [02:44:33] Art Bell:  
 Yes.

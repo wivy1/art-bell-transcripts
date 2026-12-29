@@ -1989,16 +1989,28 @@ Take care.
 We'll be right back.
 
 [01:47:53] Art Bell:  
-East of the Rockies, you're on the air. Good morning. Hello. Yes, sir. Hello.
+East of the Rockies, you're on the air. Good morning. Hello.
+
+[01:47:57] Caller 18 (Sam):  
+Hello.
+
+[01:47:58] Art Bell:  
+Yes, sir. Hello.
 
 [01:47:59] Caller 18 (Sam):  
 Yes, this is Sam.
 
 [01:48:01] Art Bell:  
-Sam, turn your radio off.
+Sam, turn, turn your radio off.
 
 [01:48:03] Caller 18 (Sam):  
-Yeah, I'm going. All right, got it.
+Yeah, I'm going to.
+
+[01:48:03] Art Bell:  
+That's, that's number one.
+
+[01:48:04] Caller 18 (Sam):  
+All right, got it.
 
 [01:48:05] Art Bell:  
 Okay, good. Where are you?

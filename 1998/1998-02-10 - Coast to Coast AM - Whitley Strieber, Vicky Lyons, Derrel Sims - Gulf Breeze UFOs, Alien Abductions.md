@@ -1982,7 +1982,13 @@ Not a problem.
 All right, here they come. First-time caller line. You're on the air with Derrel Sims. Hi.
 
 [02:42:44] Caller 6 (Rick):  
-Hello. Hello. This is Rick from Fresno, California.
+Hello.
+
+[02:42:45] Art Bell:  
+Hello.
+
+[02:42:45] Caller 6 (Rick):  
+This is Rick from Fresno, California.
 
 [02:42:47] Art Bell:  
 Yes, sir. KFRE.

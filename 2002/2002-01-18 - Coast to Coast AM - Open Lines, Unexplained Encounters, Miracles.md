@@ -1909,7 +1909,13 @@ The only thing I can think of as to why they would want to do that is, it's not 
 Okay, I agree with you. The only thing I can come up with... Well, everybody says there should be absolute total openness, and I'm sorry, but that's generally bunk. There are some things that the public should not be told about, and I could think of several categories, but I happen to agree with that scenario, which does not make me popular.
 
 [02:06:20] Caller 33 (Dennis):  
-The only thing I can think of is that we happen to be in a contested region of space. That would fit with the last shell. Was it an FCS 100?
+The only thing I can think of is that we happen to be in a contested region of space.
+
+[02:06:26] Art Bell:  
+Mm-hmm.
+
+[02:06:27] Caller 33 (Dennis):  
+That would fit with the last shell. Was it an FCS 100?
 
 [02:06:31] Art Bell:  
 Well, it's good to know we've got good real estate.
@@ -2563,7 +2569,13 @@ Oh, I'm still laughing. Excuse me.
 That's quite all right.
 
 [02:41:20] Caller 43:  
-There are many coincidences between you and me. There seems to be a connection. We have the same feelings, but you're born on my mother's birthday. But that isn't a good thing. She wasn't a good person.
+There are many coincidences between you and me. There seems to be a connection. We have the same feelings, but you're born on my mother's birthday.
+
+[02:41:30] Art Bell:  
+Huh.
+
+[02:41:31] Caller 43:  
+But that isn't a good thing. She wasn't a good person.
 
 [02:41:34] Art Bell:  
 No.
@@ -2641,13 +2653,37 @@ I have a- I bought my, or actually, I adopted a kitten for my wife and my son ba
 Right.
 
 [02:44:50] Caller 44:  
-A couple of months, six or seven months after we got the cat got out of the apartment and was struck by a car and killed. Oh. I know that the cat was dead because I had to pick the cat up and bury him.
+A couple of months, six or seven months after we got the cat, the cat got out of the apartment and was struck by a car and killed.
+
+[02:44:56] Art Bell:  
+Oh.
+
+[02:44:57] Caller 44:  
+I know that the cat was dead because I had to pick the cat up and bury him.
 
 [02:45:01] Art Bell:  
 Right.
 
 [02:45:04] Caller 44:  
-A couple of months after that, I was getting ready for work one night. My son was in my wife and I's bedroom on a double bed crawling around, and I was standing facing a mirror, putting my uniform on, getting ready for work. Right. Getting ready for work, and out of my peripheral vision, I can see my son crawling around on the bed, and he's on all fours, and he is nose to nose with Jake, with the cat.
+A couple of months after that, I was getting ready for work one night. My son was in my wife and I's bedroom on a double bed crawling around.
+
+[02:45:14] Art Bell:  
+Right.
+
+[02:45:14] Caller 44:  
+And I was standing facing a mirror,
+
+[02:45:17] Art Bell:  
+Yeah.
+
+[02:45:17] Caller 44:  
+Putting my uniform on, getting ready for work.
+
+[02:45:20] Art Bell:  
+Right.
+
+[02:45:21] Caller 44:  
+Getting ready for work, and out of my peripheral vision, I can see my son crawling around on the bed, and he's on all fours, and he is nose to nose with Jake, with the cat.
 
 [02:45:31] Art Bell:  
 The cat you buried.

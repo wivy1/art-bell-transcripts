@@ -982,13 +982,13 @@ Leader of the pack, huh?
 Well, I wouldn't say that. Maybe the moron.
 
 [00:59:21] Art Bell:  
-The moron. Well, well. Have you tracked? Do you remain friends with these others?
+The moron. Well, well. Have you tracked- Do you remain friends with these, these others?
 
 [00:59:28] Caller 10:  
-Well, I
+Well, uh, I-
 
 [00:59:29] Art Bell:  
-Kept track of any of them.
+Have you kept track of any of them?
 
 [00:59:31] Caller 10:  
 Not really, because I moved out of state, and I haven't really. But
@@ -1759,7 +1759,7 @@ Had to stop 'cause of the heart. I heard many, many stories in the church. I wen
 Could have been a bishop.
 
 [01:32:38] Caller 16 (Paul):  
-Yeah, it could have been about five years ago to help assist him exorcise a person, and my wife firmly believes that whatever it was probably following me because the person took about a long time to get that entity out of the particular individual, and it was very very nerve wracking because it takes a lot of years to go through this training and at the time again I had the heart problem.
+Yeah, it could have, it could have been about five years ago to help assist him exorcise a person, and my wife firmly believes that whatever it was probably following me because the person took about a long time to get that entity out of the particular individual, and it was very very nerve wracking because it takes a lot of years to go through this training and at the time again I had the heart problem.
 
 [01:33:11] Art Bell:  
 Well, I hope in the future any future crisis you have brings something a little brighter, you know, to light your way, my friend. Thank you so much for the call.
@@ -2320,7 +2320,13 @@ And it blows up telephones, and fax machines, and refrigerators. And they ended 
 Crystal ball like that would utterly destroy the room I'm in right now.
 
 [01:57:43] Caller 21 (Tina):  
-Yeah. Well, you couldn't have it there from according to what I've read.
+Yeah. Well, you couldn't have it there from-
+
+[01:57:45] Art Bell:  
+No, no, no.
+
+[01:57:45] Caller 21 (Tina):  
+According to what I've read.
 
 [01:57:46] Art Bell:  
 No, no, no.

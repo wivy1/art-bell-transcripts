@@ -1829,10 +1829,22 @@ Oh yes, absolutely. All right. You know, we're bigger than our gonads. You know,
 Although some gonads are admirably big.
 
 [01:58:06] Alan Mesher:  
-Yeah, but even if- so what? We're still bigger than our gonads. Yes. And you know, if we never see that, and a lot of people don't, that's tragic.
+Yeah, but even if- so what? We're still bigger than our gonads.
+
+[01:58:09] Art Bell:  
+Yes.
+
+[01:58:10] Alan Mesher:  
+And you know, if we never see that, and a lot of people don't, that's tragic.
 
 [01:58:16] Art Bell:  
-Well, it is. Listen, back to where we were. Go ahead. Where do you imagine, present trends given, because that's all we have to go on right now, present trends given, that the planet is headed?
+Well, it is. Listen, back to where we were.
+
+[01:58:20] Alan Mesher:  
+Go ahead.
+
+[01:58:21] Art Bell:  
+Where do you imagine, present trends given, because that's all we have to go on right now, present trends given, that the planet is headed?
 
 [01:58:33] Alan Mesher:  
 In the next 20 years, where will it be in 20 years?

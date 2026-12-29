@@ -256,7 +256,13 @@ It did, huh?
 This has been quite of an experience. I really didn't know what I was getting into. I don't think I would have possibly not have volunteered for this if I'd known exactly. But I guess you need to be careful when you ask the Lord for something like this, and you'll take on the devil himself because he may just give it to you.
 
 [00:48:24] Art Bell:  
-You may get what you wish for, huh? All right. All right. Give me a sort of a 101. I don't know why, with a name like mine, I wouldn't know the history of the Bell Witch, but fill us all in a little bit on the history of the Bell Witch.
+You may get what you wish for, huh?
+
+[00:48:26] Neal Sibley:  
+Right.
+
+[00:48:27] Art Bell:  
+All right. Give me a sort of a 101. I don't know why, with a name like mine, I wouldn't know the history of the Bell Witch, but fill us all in a little bit on the history of the Bell Witch.
 
 [00:48:38] Neal Sibley:  
 Okay, this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family.

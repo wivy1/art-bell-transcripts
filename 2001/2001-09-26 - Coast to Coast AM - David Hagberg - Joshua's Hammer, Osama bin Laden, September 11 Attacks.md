@@ -430,10 +430,10 @@ Yes.
 Yes, I haven't got my radio on, but there seems to be an echo.
 
 [00:38:09] Art Bell:  
-I'm not hearing it, so that's okay.
+I'm not hearing it, so that's good.
 
 [00:38:11] Caller 5:  
-It's just on my line. Then I wanted to thank you for bringing both sides of this issue to light last night.
+Oh, okay. It's just on my line then. I wanted to thank you for bringing both sides of this issue to light last night.
 
 [00:38:16] Art Bell:  
 Sure.

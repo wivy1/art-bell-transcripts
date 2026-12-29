@@ -467,10 +467,10 @@ I noticed expecting a lot more here.
 I am.
 
 [00:35:04] Art Bell:  
-Yeah, I noticed the media was being, and I think they should get credit for it too. At the beginning of the coverage of the fires and the first several days, even though I think they knew damn well there was arson involved. They didn't really say it. I think they were trying to be sensitive, not give anybody any ideas, not that. And he didn't
+Yeah, I noticed the media was being, and I think they should get credit for it too. At the beginning of the coverage of the fires and the first several days, even though I think they knew damn well there was arson involved. They didn't really say it. I think they were trying to be sensitive, not give anybody any ideas, not that-
 
 [00:35:24] Evelyn Paglini:  
-Want any copycats, and there were.
+And he didn't want any copycats, and there were.
 
 [00:35:26] Art Bell:  
 Yeah, and there were. Nevertheless, I thought they were very sensitive to it and did a very good job of covering it in the way they did. Shane in Texas, somewhere in Texas, in a truck. You're on with Dr. Paglini.

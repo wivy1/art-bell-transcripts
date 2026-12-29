@@ -1075,10 +1075,10 @@ A lot of our mainstream media is rather Borg-like now.
 Yeah, maybe they've been Borged, but they're getting a little Borging. In fact. I'm gonna get shot for that.
 
 [01:09:48] Art Bell:  
-Oh, west of the Rockies, you're on the air with Whitley Strieber and Art Bell.
+Oh, west of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hello.
 
 [01:09:51] Caller 14 (Jessica):  
-Hello. Hello.
+Hello.
 
 [01:09:52] Art Bell:  
 Hi.
@@ -1087,10 +1087,13 @@ Hi.
 Hi. I was. My name's Jessica, and I'm from Pierce, California.
 
 [01:09:58] Art Bell:  
-Hi, Jessica. Hi.
+Hi, Jessica.
 
-[01:10:00] Caller 14 (Jessica):  
-I was wondering for Whitley more about visitations. So we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
+[01:09:59] Whitley Strieber:  
+Hi.
+
+[01:09:59] Caller 14 (Jessica):  
+Hi. I was wondering for Whitley more about visitations. So we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
 
 [01:10:37] Whitley Strieber:  
 Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.

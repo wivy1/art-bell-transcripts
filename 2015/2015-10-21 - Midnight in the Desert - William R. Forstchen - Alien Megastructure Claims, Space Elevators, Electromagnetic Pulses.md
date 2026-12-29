@@ -422,7 +422,13 @@ When I first proposed the book, it was back, gosh, was around 2010-2011. The ini
 Uh-huh.
 
 [00:50:33] William R. Forstchen:  
-And just in the last three or four years, there's been tremendous strides, and we're now up to manufacturing potentially up to. Last time I checked, definitely centimeter length. It will soon be going to millimeter length, and once you get that, it's like making steel wire in the 19th century. Wow. Steel wire really did not exist several hundred years back, except in very short lengths. It was difficult and expensive to make. And then it started getting mass produced. Once you start mass producing this material, you can weave it to whatever you want. Okay.
+And just in the last three or four years, there's been tremendous strides, and we're now up to manufacturing potentially up to. Last time I checked, definitely centimeter length. It will soon be going to millimeter length, and once you get that, it's like making steel wire in the 19th century.
+
+[00:50:51] Art Bell:  
+Wow.
+
+[00:50:51] William R. Forstchen:  
+Think about it. Steel wire really did not exist several hundred years back, except in very short lengths. It was difficult and expensive to make. And then it started getting mass produced. Once you start mass producing this material, you can weave it to whatever you want. Okay.
 
 [00:51:10] Art Bell:  
 All right. All right. All right. Try this for me, Professor. I'm imagining something like a shuttle trip. We don't have shuttle trips anymore, but some kind of spacecraft would go to geosync orbit, and would fire this rocket you spoke of, pretty much straight down. I guess.
@@ -905,7 +911,7 @@ Yeah. If you're doing a vertical launch, you're not achieving orbital velocity b
 All right, I'm getting messages here. Very dangerous person out there, I guess. So they could go off our coast. They could be in a sub. They could launch something that would get high enough to detonate. You mentioned a fusion bomb. One second after that thing went off, what would the effect be on the ground?
 
 [01:22:32] William R. Forstchen:  
-Everything was shut off. I remember last time you and I chatted, and you were describing your fascination with ham radio operation and the rig you have and everything else. So, you know the threat of a major static buildup hitting your antenna and your radio system.
+Everything was shut off. I remember last time you and I chatted, and you were describing your fascination with ham radio operation and the rig you have and everything else. So, you know the threat of a major static buildup hitting your antenna and feeding it to your radio system.
 
 [01:22:51] Art Bell:  
 I don't mean to laugh, professor. Let me tell you how much I understand the threat of it. I have what's called a double loop antenna, which extends around five acres of five acres.
@@ -1462,8 +1468,17 @@ And you're putting a lump in my throat. And would you do me a favor? Would you d
 [02:04:37] Caller 5 (Michelle):  
 I would love to too. I actually had a different name and a different gender at the time. And the other thing I was going to tell you was, you, I had to leave the college because of a depression and gender issues. And you sat me down in your office before I left, and you told me that whatever I do, go back to college because the most brilliant minds you've ever met in your life, many of them were working at gas stations. And I, because you told me that, several years later, I went back to college, and now I've gotten through college, and I'm teaching in Japan, which has always been my dream job.
 
-[02:05:14] William R. Forstchen:  
-You made my night. You've really made my night. Thank you.
+[02:05:12] William R. Forstchen:  
+Oh, God bless you. You made, you made my night.
+
+[02:05:14] Caller 5 (Michelle):  
+And I-
+
+[02:05:15] William R. Forstchen:  
+You've really made my night. Thank you.
+
+[02:05:16] Caller 5 (Michelle):  
+Oh, thank you.
 
 [02:05:17] Art Bell:  
 Thank you, Michelle. That's amazing. That's an amazing story. You really said that, Professor. What a.

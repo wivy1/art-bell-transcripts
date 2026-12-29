@@ -104,7 +104,7 @@ No, he would pull a flap back.
 Yeah. Right.
 
 [00:30:13] Caller 2:  
-The only way that I knew he was under there was the other cat's down.
+The only way that I knew he was under there was the other cats found him.
 
 [00:30:18] Art Bell:  
 I see. All right. Well, Yeti has been located inside a sofa. Ha ha ha ha ha ha. That's a new one. Inside the sofa. Ah, good. Anyway, he's there. Wildcard line, you're on the air. Hello.
@@ -323,10 +323,10 @@ Such as brain fireman, etc. I saw the whole documentary of their trip to Borneo.
 Yes,
 
 [00:39:17] Caller 5 (Tim):  
-Which was really anthropological.
+Which was really anthropological in this one section.
 
 [00:39:18] Art Bell:  
-It is. Yes, but the video nevertheless was representative of actually what happened.
+It- Yes, but the video nevertheless was representative of actually what happened.
 
 [00:39:24] Caller 5 (Tim):  
 Yes, except for amygdala, the word amygdala region was not in the original.
@@ -1004,10 +1004,10 @@ You don't think he deserves the death penalty?
 Kenny's guilty what he's charged of, and he's serving a life term, and I believe that's a just deal. Before all this happened recently with the arrest and everything, and I found out how severe the crimes were, I probably would have been the guy pretty easy to talking to the death penalty. I thought, yeah, the eye for the eye type deal.
 
 [01:19:54] Art Bell:  
-But there's obviously something mitigating here.
+But there's obviously something mitigating here about your brother.
 
 [01:19:56] Kent Walker:  
-There's circumstances here with Kenny that that would not serve justice. That would be vindictive, and the kid never had a chance. And you know, another thing that I realize now about the death penalty is that there's a lot more victims involved in that. You know, I don't care who you are, how bad you are, someone loves you, and having to deal with someone you love being executed is is is where's the justice in that? And I've got three children, who love these people. My kids haven't done nothing wrong, and I'm not sure how to explain that one to them.
+There's, there's circumstances here with Kenny that that would not serve justice. That would be vindictive, and the kid never had a chance. And you know, another thing that I realize now about the death penalty is that there's a lot more victims involved in that. You know, I don't care who you are, how bad you are, someone loves you, and having to deal with someone you love being executed is is is where's the justice in that? And I've got three children, who love these people. My kids haven't done nothing wrong, and I'm not sure how to explain that one to them.
 
 [01:20:32] Art Bell:  
 Well, you know, we could spend the rest of the night arguing the death penalty.
@@ -1286,7 +1286,7 @@ What has this done to you, long long term? What has this done to you?
 As far as
 
 [01:37:38] Art Bell:  
-Your life.
+Your life, your life.
 
 [01:37:39] Kent Walker:  
 Writing the book has been a has been pretty incredible experience. My wife and I were just talking about tonight, in fact. God bless her. If it weren't for her, I might be sharing a cell with my brother. But you know, it's opened up a lot of wounds. You know, when you research your past like this,
@@ -2774,13 +2774,19 @@ Hello.
 This is Bernard. This is calling. I’m calling from WHAS in Louisville, Kentucky.
 
 [03:06:33] Art Bell:  
-Louisville, yes, sir. Yeah.
+Louisville, yes, sir.
 
-[03:06:35] Caller 20 (Bernard):  
-All right. Two things. Number one, my wife is very upset with you.
+[03:06:34] Caller 20 (Bernard):  
+Yeah. All right. Two things. Number one, my wife is very upset with you.
 
 [03:06:40] Art Bell:  
-Oh. What have I done?
+Uh-oh. What ha-
+
+[03:06:42] Caller 20 (Bernard):  
+Yeah.
+
+[03:06:42] Art Bell:  
+What have I done?
 
 [03:06:44] Caller 20 (Bernard):  
 Well, you see, you get this cat. We got this cat about eight weeks ago, and she did a lot of research before she came out with the name Yeti.

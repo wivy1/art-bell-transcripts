@@ -1220,7 +1220,13 @@ I've got some water, and at the same time, I remembered, "God, I've got some cam
 Mm-hmm.
 
 [01:49:47] Jonathan Reed:  
-And I thought, okay, that's it. I'm taking pictures, if for no other reason to keep my own sanity. You know, so that I didn't know, you know, what was going on at this point. So I literally took out my camera and I took pictures of everything that was at the site. I took pictures of the obelisk. I took pictures of the alien. I took every bit of film I had, which at the time was about three rolls of color film, 35-millimeter film, and I shot a bunch of videotape.
+And I thought, okay, that's it. I'm taking pictures, if for no other reason to keep my own sanity. You know, so that I didn't know, you know, what was going on at this point. So I literally took out my camera.
+
+[01:50:02] Art Bell:  
+Right.
+
+[01:50:02] Jonathan Reed:  
+And I took pictures of everything that was at the site. I took pictures of the obelisk. I took pictures of the alien. I took every bit of film I had, which at the time was about three rolls of color film, 35-millimeter film, and I shot a bunch of videotape.
 
 [01:50:21] Art Bell:  
 And it seems like a good place just to stop here very quickly. Somebody in Milwaukee, Wisconsin says, "Look, if these pictures of the object, the obelisk, and the alien are real, why did they look computer generated?" It's a fascinating story nonetheless. Well, let me guarantee the audience, I'm the one who scanned those photographs, folks. I had the raw photographs in my hand, not computer generated anything. I'm telling the audience, fake, real, whatever. I'm the guy who scanned them, so they're real photographs. Moreover, they sent me the negative of the photographs. I even scanned the negative, and there's- the negative is up there as well. So whatever they are, they're not computer generated. Proceed, doctor.
@@ -1991,7 +1997,13 @@ A couple months after this all happened, I had called Dolly to go up and pick up
 Right.
 
 [02:42:38] Jonathan Reed:  
-During these nine days, as I acquired different amounts of film and different amounts of evidence, I would send it to different places, knowing that people were watching us, that they were going through our house, that they were following us in vans, and I was afraid of losing everything. And I had stored some of this with her. So I called her one morning and said, "I want to come and pick this up." And she said, "Fine, no problem." I said, "I'll be there in a short time." And when I got to her house, I found her dead on the floor in her kitchen. They said she died of natural causes. The package that she had said was set out was nowhere to be found.
+During these nine days, as I acquired different amounts of film and different amounts of evidence, I would send it to different places, knowing that people were watching us, that they were going through our house, that they were following us in vans, and I was afraid of losing everything. And I had stored some of this with her. So I called her one morning and said, "I want to come and pick this up." And she said, "Fine, no problem." I said, "I'll be there in a short time." And when I got to her house, I found her dead on the floor in her kitchen. They said she died of natural causes.
+
+[02:43:18] Art Bell:  
+Okay.
+
+[02:43:18] Jonathan Reed:  
+The package that she had said was set out was nowhere to be found.
 
 [02:43:23] Art Bell:  
 Gone, of course. All right, is that the point where you took off and you said, "Obviously my life is also in danger. I'm out of here," or what?

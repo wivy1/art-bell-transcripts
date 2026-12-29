@@ -1349,7 +1349,7 @@ I certainly will, and you've got to read the book.
 Apparently so. Everybody else certainly is. Number one.
 
 [01:45:41] Caller 8:  
-I saw it on the internet. Read a chapter of it on the internet before I actually got the book,
+Well, hey, I saw it on the internet. Read a chapter of it on the internet before I actually got the book,
 
 [01:45:46] Art Bell:  
 And that was it, huh?
@@ -1463,7 +1463,13 @@ Yeah, good morning, Art. This is Dan in Virginia.
 Hi there.
 
 [01:51:25] Caller 10 (Dan):  
-Sylvia. You're the most grounded psychic I've ever listened to. Yeah, you can hear it in your voice. I have two questions. The first one concerns the crop circles. Who is doing it? What is being communicated, and the purpose? I have my own ideas about that.
+Sylvia. You're the most grounded psychic I've ever listened to. Yeah, you can hear it in your voice. I have two questions. The first one concerns the crop circles. Who-
+
+[01:51:39] Sylvia Browne:  
+Right.
+
+[01:51:40] Caller 10 (Dan):  
+Who is doing it? What is being communicated, and the purpose? I have my own ideas about that.
 
 [01:51:47] Sylvia Browne:  
 Well, you know, they really actually started in England, and there's been an awful lot of disclosure on that. That so many of the crop circles were when they had infrared cameras out that people were actually running around doing them. But then there's a great majority of not a great, but there's quite a few, numerous ones that are that they can't explain them. If you look very, very carefully at some of them, they almost look like they're diagrams. And my spirit guide says some of them are almost like diagrams to a- pointing to a galaxy.

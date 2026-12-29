@@ -488,10 +488,10 @@ You do.
 But the- let's see, the- It's `www.psitech.net` that's p s i t e c h dot net.
 
 [00:34:11] Edward A. Dames:  
-And we have a wealth of information background on technical remote views. Anybody wants to investigate the background, but you
+And we have a wealth of information background on technical remote viewing, if anybody wants to investigate the background. But, uh-
 
-[00:34:19] Art Bell:  
-Said you said contrails. You couldn't talk about that it was a national security issue, and it was something that you had remote views. So the obvious question going back to this faxer, is could somebody have remote viewed your session, getting that information?
+[00:34:18] Art Bell:  
+You said, you said contrails you couldn't talk about, that it was a national security issue, and it was something that you had remote viewed. So the obvious question going back to this faxer, is could somebody have remote viewed your session, getting that information?
 
 [00:34:37] Edward A. Dames:  
 Unequivocally, yes. There are no secrets. No secrets. Using this very powerful technology, life is an open book. So it's a world without secrets. Yes, I can't keep any secrets, nor can anyone else. You still have to turn your attention and do the work using the protocols that we teach. Once you master that, Katie, bar the door.
@@ -524,10 +524,10 @@ Well, I'm back here trying to become what I can be. What I now know that I can b
 It. That's very interesting. In other words, in other words, you can view your real potential.
 
 [00:36:31] Edward A. Dames:  
-You can view yes, you can view. It turns out that this idea of destiny is real, but that most people, very few people, ever attain it. And it's something very profound. It's the idea that humans are a whole lot more, not just human potential in terms of skills and things that we can do, but much, much more, and that's perceivable using remote viewing. The best way to look at it is to look at your own depth using remote viewing, and then turn around and look back at what you could have been, what you really are, but don't know. It's like we're swimming around, and we're a bunch of larvae or maggots swimming around in the darkness, and we're all happy with the Super Bowl and you know with our jobs or to some degree or less degree, but we really don't know that there's a whole world out there that's very different, a whole world of light, we stay in this muck, and there's something that's very special about us. I don't want to give
+You can view yes, you can view. It turns out that this idea of destiny is real, but that most people, very few people, ever attain it. And it's something very profound. It's the idea that humans are a whole lot more, not just human potential in terms of skills and things that we can do, but much, much more, and that's perceivable using remote viewing. The best way to look at it is to look at your own depth using remote viewing, and then turn around and look back at what you could have been, what you really are, but don't know. It's like we're swimming around, and we're a bunch of larvae or maggots swimming around in the darkness, and we're all happy with the Super Bowl and you know with our jobs or to some degree or less degree, but we really don't know that there's a whole world out there that's very different, a whole world of light, we stay in this muck, and there's something that's very special about us. I don't want to give that away.
 
 [00:37:37] Art Bell:  
-That away. You don't want to give it away?
+You don't want to give it away?
 
 [00:37:39] Edward A. Dames:  
 No, no. I think that that's something that people need to do for themselves.
@@ -560,7 +560,7 @@ I I wouldn't. I just don't want to talk about on the air. There's no need to fri
 But go ahead and tell us what it's going to be and
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
+When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass of this area. This, this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
 
 [00:40:57] Art Bell:  
 Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking about?

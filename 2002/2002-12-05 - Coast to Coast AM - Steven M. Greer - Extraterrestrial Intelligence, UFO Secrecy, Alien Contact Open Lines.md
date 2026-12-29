@@ -1171,7 +1171,19 @@ Well, there was another time in the house. There were three experiences in that 
 All right. So you think then that there might be both the friendlies and the unfriendlies?
 
 [01:39:52] Caller 10 (Laura):  
-Well, that's what I thought at first, and in retrospect, I think that the little ones might have been excited, and the big one realized I was scared, and he made them go away. All right. So after that, I only saw a couple of, like three of the big ones.
+Well, that's what I thought at first, and in retrospect,
+
+[01:39:56] Art Bell:  
+Yes.
+
+[01:39:56] Caller 10 (Laura):  
+I think that the little ones might have been excited, and the big one realized I was scared, and he made them go away.
+
+[01:40:09] Art Bell:  
+All right, so-
+
+[01:40:09] Caller 10 (Laura):  
+And after that, I only saw a couple of, like three of the big ones.
 
 [01:40:12] Art Bell:  
 All right. So your overall impression now is that they are friendly.

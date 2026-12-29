@@ -1074,10 +1074,16 @@ They've got the natural resources to drive the generators to produce the power t
 Exactly, and the other part is, is these are the old DEW Line sites where they had the radar sites to protect us from incoming. So they already have airstrip infrastructure. Everything is already in place.
 
 [01:57:17] Art Bell:  
-I've got you all right. Let's go back to the phones. East of the Rockies, you're on the air with Dr. Nick Begich. Hi. Hi. Where are you?
+I've got you all right. Let's go back to the phones. East of the Rockies, you're on the air with Dr. Nick Begich. Hi.
+
+[01:57:23] Caller 6:  
+Hi.
+
+[01:57:23] Art Bell:  
+Where are you?
 
 [01:57:24] Caller 6:  
-I'm from Minnesota, out of KFTP.
+I'm from Minnesota, out of KSTP.
 
 [01:57:27] Art Bell:  
 Yes, sir.
@@ -1116,10 +1122,16 @@ Right.
 These same brain entrainment technologies, when deliberately used in a positive way, can slow that brain activity into the range where a child can learn.
 
 [02:00:32] Art Bell:  
-And so it is with most technologies, powerful technologies. They can be used for the good or the bad. Exactly. All right, west of the Rockies, you're on the air with Dr. Nick Begich. Hi. Yes.
+And so it is with most technologies, powerful technologies. They can be used for the good or the bad.
+
+[02:00:40] Nicholas J. Begich:  
+Exactly.
+
+[02:00:40] Art Bell:  
+All right, west of the Rockies, you're on the air with Dr. Nick Begich. Hi.
 
 [02:00:43] Caller 7:  
-Good morning, Art. Quick comment. Incidentally, I guess you knew that Secretary Perry came out of the exotic weaponry part of the Pentagon, wasn't they put him in? But
+Yes. Good morning, Art. Quick comment. Incidentally, I guess you knew that Secretary Perry came out of the exotic weaponry part of the Pentagon, wasn't they put him in? But
 
 [02:00:56] Art Bell:  
 Yes.

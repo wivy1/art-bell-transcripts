@@ -242,10 +242,10 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Pretty good stuff, actually. John Hogan is this man's name, and this song is all about this program, Coast to Coast AM. If you listen carefully, very carefully, you get it.
 
 [00:24:36] Art Bell:  
-Area 51. Ah, not bad, John Hogan from Canada, and all about Coast to Coast AM. My wife is in here dragging Yeti out of the room. We call this cat extraction. When the door is open, this little guy. But who is, by the way, in my webcam photograph right now? If you want to go and take a look, it's yet another Yeti photograph. Just give him one instant. He will sit out there during this show. He wants to be in here so much that I'll hear this. See if I can. That's what he'll sit out there doing. Come on, let me in, let me in, let me in. And of course, he will sneak in the moment we have a break, and he has an opportunity. And then, right in the middle of an interview or some other dramatic moment, when I don't even know he's in the room, he will jump up on my lap. And let me tell you, that'll get the adrenaline going. Wildcard line, you're on the air.
+Area 51. Ah, not bad, John Hogan from Canada, and all about Coast to Coast AM. My wife is in here dragging Yeti out of the room. We call this cat extraction. When the door is open, this little guy. But who is, by the way, in my webcam photograph right now? If you want to go and take a look, it's yet another Yeti photograph. Just give him one instant. He will sit out there during this show. He wants to be in here so much that I'll hear this. See if I can. That's what he'll sit out there doing. Come on, let me in, let me in, let me in. And of course, he will sneak in the moment we have a break, and he has an opportunity. And then, right in the middle of an interview or some other dramatic moment, when I don't even know he's in the room, he will jump up on my lap. And let me tell you, that'll get the adrenaline going. Wildcard line, you're on the air. Hi.
 
 [00:25:49] Caller 6:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:25:50] Art Bell:  
 Hey.
@@ -380,10 +380,10 @@ Man, that cat! I'm telling you. See you later, Catherine.
 Okay.
 
 [00:30:26] Art Bell:  
-All right. It's a Maine Coon cat. That this cat has been well identified by many of you out there. As I said, there's a picture of him on the webcam. He is something else. West of the Rockies, you're on the air.
+All right. It's a Maine Coon cat. That this cat has been well identified by many of you out there. As I said, there's a picture of him on the webcam. He is something else. West of the Rockies, you're on the air. Hi.
 
 [00:30:39] Caller 8 (Richard):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:30:40] Art Bell:  
 Yes.
@@ -536,10 +536,10 @@ Well, the new record is apparently in the area of about 5,000 miles an hour.
 Well, I heard that the high-altitude engines they would run that plane at 6,000 miles an hour.
 
 [00:39:10] Art Bell:  
-I cannot, I can neither confirm nor deny that. I have no idea what the Blackbird was able to do. It's probably still some degree classified. What the top end is, I don't know. But I think the 5,000-mile-per-hour mark eclipsed what the Blackbird is capable of. But then again, that's just an opinion. I really don't know. West of the Rockies, you're on the air.
+I cannot, I can neither confirm nor deny that. I have no idea what the Blackbird was able to do. It's probably still some degree classified. What the top end is, I don't know. But I think the 5,000-mile-per-hour mark eclipsed what the Blackbird is capable of. But then again, that's just an opinion. I really don't know. West of the Rockies, you're on the air. Hi.
 
 [00:39:31] Caller 12 (Dave):  
-Hi. Hi. This is Dave with the Seattle area KVI.
+Hi. This is Dave with the Seattle area KVI.
 
 [00:39:35] Art Bell:  
 On a cell phone, right, Dave?

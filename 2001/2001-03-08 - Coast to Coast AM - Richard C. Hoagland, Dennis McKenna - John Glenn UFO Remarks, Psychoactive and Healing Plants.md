@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good evening, Art.
 
 [00:05:22] Art Bell:  
-Good evening. Well, well, well, well. We did a little thing on Frasier the other night, and now what a brouhaha has ensued.
+Good evening. Well, well, well, well. We did a little thing on Frasier the other night, and now what a brouhaha has ensued because of it.
 
 [00:05:32] Richard C. Hoagland:  
 Well, it looks to me in some quarters as if it's damage control. The thing everyone needs to keep in mind is that John Glenn is not the first American astronaut to claim the U.S. government is not telling us the truth on these matters.
@@ -944,7 +944,13 @@ I would like to say I appreciate that you sort of put in that caveat there at th
 I too have a lot of trouble with the war on drugs, right? Particularly the way it's being orchestrated disproportionately with regard to marijuana, for example.
 
 [01:15:15] Dennis McKenna:  
-Well, it doesn't. For I mean, it simply doesn't work. I think the thing to do, you know, a better approach is to enable people to make informed choices. And you know, when I say form relationships with plants, I use that term deliberately because I think when you choose to use a drug of any sort, you're choosing to have a relationship with that substance, and you know, just as you should be careful in choosing your friends and choosing the people you want to hang out with, you should be careful and make informed choices in terms of the substances you know you put into your body. And particularly with the psychedelics, the circumstances, the set and setting that Leary talked about is so important for the effects. And that is why shamanism is really the model. These people have been working with these substances for thousands of years. And you know, if we're going to develop models, whether psychotherapeutic or shamanic or whatever, but we need you need to in order to use these substances safely and, you know, in a way that has benefits, and I believe they can be used safely and they can be beneficial, but the context is so important, and this is the problem that in this culture we lack that context. We lack that traditional context.
+Well, it doesn't. For I mean, it simply doesn't work. I think the thing to do, you know, a better approach is to enable people to make informed choices. And you know, when I say form relationships with plants, I use that term deliberately because I think when you choose to use a drug of any sort, you're choosing to have a relationship with that substance.
+
+[01:15:42] Art Bell:  
+That's for sure.
+
+[01:15:42] Dennis McKenna:  
+And you know, just as you should be careful in choosing your friends and choosing the people you want to hang out with, you should be careful and make informed choices in terms of the substances you know you put into your body. And particularly with the psychedelics, the circumstances, the set and setting that Leary talked about is so important for the effects. And that is why shamanism is really the model. These people have been working with these substances for thousands of years. And you know, if we're going to develop models, whether psychotherapeutic or shamanic or whatever, but we need you need to in order to use these substances safely and, you know, in a way that has benefits, and I believe they can be used safely and they can be beneficial, but the context is so important, and this is the problem that in this culture we lack that context. We lack that traditional context.
 
 [01:16:50] Art Bell:  
 Are there laws against these drugs now? In America,
@@ -1706,10 +1712,28 @@ Yeah, I think that the caller's got a point here. I think not so much with the s
 Yeah, they're viewed as anti-productivity.
 
 [02:48:41] Dennis McKenna:  
-Well, anti-productivity, or they just don't want people thinking too much. I mean, that's a more sinister aspect of the drug war that does concern me a lot. In that, you know, in some ways, the drug war is not about protecting people from harmful substances. It's about controlling states of mind. It's about saying certain states of mind, certain territories, are going to are just off limits, and people should not be allowed these types of experiences. You know, in within the next few years, this is almost certain to happen, and it's going to be interesting to see what happens. But within the next few years, probably through biofeedback or similar types of technology, direct neural stimulation, it'll be possible to have these experiences without using drugs by using some kind of, you know, electromagnetic mechanism. How is the government going to react?
+Well, anti-productivity, or they just don't want people thinking too much. I mean, that's a more sinister aspect of the drug war that does concern me a lot. In that, you know, in some ways, the drug war is not about protecting people from harmful substances. It's about controlling states of mind. It's about saying certain states of mind, certain territories, are going to are just off limits, and people should not be allowed these types of experiences. You know, in within the next few years, this is almost certain to happen, and it's going to be interesting to see what happens. But within the next few years, probably through biofeedback or similar types of technology, direct neural stimulation, it'll be possible to have these experiences without using drugs by using some kind of, you know, electromagnetic
+
+[02:49:36] Art Bell:  
+Sure.
+
+[02:49:36] Dennis McKenna:  
+Mechanism.
+
+[02:49:37] Art Bell:  
+Interesting you should mention that.
+
+[02:49:38] Dennis McKenna:  
+How is the government going to react when that happens?
 
 [02:49:41] Art Bell:  
-I don't know. That's fascinating. By passing laws. Doctor, by passing laws. Yeah, that's right. I always ask, Doctor.
+I don't know. That's fascinating. Well, by passing laws. Doctor,
+
+[02:49:45] Dennis McKenna:  
+By passing laws.
+
+[02:49:46] Art Bell:  
+Yeah, that's right. I always ask, Doctor. I was
 
 [02:49:48] Dennis McKenna:  
 Which of course will stop the problem.
@@ -1745,10 +1769,16 @@ Back east. All right, Doctor. Stay right there. We'll be right back. This is Coa
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:51:48] Art Bell:  
-Well, I'll tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About a little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again. All right. First-time caller line. You're on the air with Dr. McKenna. Hi.
+Well, I'll tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About a little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again.
 
-[02:52:31] Caller 10:  
-You doing, sir?
+[02:52:25] Dennis McKenna:  
+All right.
+
+[02:52:26] Art Bell:  
+First-time caller line. You're on the air with Dr. McKenna. Hi.
+
+[02:52:30] Caller 10:  
+Hi, how you doing, sir?
 
 [02:52:31] Art Bell:  
 Just fine. Where are you?

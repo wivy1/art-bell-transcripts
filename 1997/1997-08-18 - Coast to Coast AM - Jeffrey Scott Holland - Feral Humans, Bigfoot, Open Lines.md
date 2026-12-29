@@ -357,10 +357,10 @@ He is.
 Yeah. Well, you have a good night.
 
 [00:38:01] Art Bell:  
-All right, you too. Take care. I will be on the air the remainder of this week. I will be doing Dreamland this coming Sunday. Matter of fact, I wonder who I've got on. Let me see if I can find that. It's up on the website, so you guys might know before I get to it here. Well, I guess I'm going to have to look harder. Whenever I want to find something, I can't. Oh, here we go. All right, coming up this week is going to be Doctor Dean Radin, author of The Conscious Universe. Ooh, the scientific truth of psychic phenomena. Ooh, that sounds good. Anyway, I'll do Dreamland. Then I will be here Monday night, Tuesday morning, as well, and then off I go. So there you are. First-time caller line. You're on the air.
+All right, you too. Take care. I will be on the air the remainder of this week. I will be doing Dreamland this coming Sunday. Matter of fact, I wonder who I've got on. Let me see if I can find that. It's up on the website, so you guys might know before I get to it here. Well, I guess I'm going to have to look harder. Whenever I want to find something, I can't. Oh, here we go. All right, coming up this week is going to be Doctor Dean Radin, author of The Conscious Universe. Ooh, the scientific truth of psychic phenomena. Ooh, that sounds good. Anyway, I'll do Dreamland. Then I will be here Monday night, Tuesday morning, as well, and then off I go. So there you are. First-time caller line. You're on the air. Hi.
 
 [00:38:59] Caller 5:  
-Hi. Hey, Art.
+Hey, Art.
 
 [00:39:01] Art Bell:  
 Hey, yes.

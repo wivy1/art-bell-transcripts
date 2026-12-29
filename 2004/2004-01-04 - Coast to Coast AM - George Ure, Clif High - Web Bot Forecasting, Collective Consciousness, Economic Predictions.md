@@ -236,7 +236,13 @@ Like I can foretell a little bit, like what's going to happen.
 Yes.
 
 [00:18:44] Caller 3:  
-Just a tiny bit. Like I was sleeping one night and I had this dream, like that I found this body or whatever floating next to a river.
+Just a tiny bit.
+
+[00:18:45] Art Bell:  
+Mm-hmm.
+
+[00:18:46] Caller 3:  
+Like I was sleeping one night and I had this dream, like that I found this body or whatever floating next to a river.
 
 [00:18:57] Art Bell:  
 Yes.
@@ -1094,7 +1100,13 @@ Let me give you one more item of background, and that is that by putting our lit
 Yes,
 
 [00:57:43] Clif High:  
-And then allowing the dots to change over time, we get a sense of motion, and so these dots, which represent language groups and really represent an emotional content, like they represent how people feel in the aggregate about certain subjects, we see that change over time. And so, by watching for the changes, we can make predictions. Now, and I'll let George take it back.
+And then allowing the dots to change over time, we get a sense of motion, and so these dots, which represent language groups and really represent an emotional content, like they represent how people feel in the aggregate
+
+[00:57:57] Art Bell:  
+Yes.
+
+[00:57:57] Clif High:  
+about certain subjects, we see that change over time. And so, by watching for the changes, we can make predictions. Now, and I'll let George take it back.
 
 [00:58:07] Art Bell:  
 Okay, so at some point, in other words, I can see how this project began as a pure economic aid to attempting to predict, for example, what the stock market or even an individual stock. I would presume
@@ -1109,7 +1121,13 @@ Do and so that's plenty of motivation to be writing the kind of software that yo
 You're getting it.
 
 [00:58:40] Clif High:  
-You've got it. In fact, it was rather shocking because while it was very good for my personal small number of shares investment with Microsoft, because I saw the turn coming, it turns out that I was also able to look at larger and larger patterns. Now, let me also stop and say that that happens to be my forte in software is determining very early on in projects what are known as design patterns.
+You've got it. In fact, it was rather shocking because while it was very good for my personal small number of shares investment with Microsoft,
+
+[00:58:49] Art Bell:  
+Yes.
+
+[00:58:49] Clif High:  
+because I saw the turn coming, it turns out that I was also able to look at larger and larger patterns. Now, let me also stop and say that that happens to be my forte in software is determining very early on in projects what are known as design patterns.
 
 [00:59:05] Art Bell:  
 So, you, in other words, you began to see beyond the immediacy of the of what you were trying to achieve with respect to, say, a single stock or whatever. You began to see other gathering groups of dots that indicated to you something else, right?

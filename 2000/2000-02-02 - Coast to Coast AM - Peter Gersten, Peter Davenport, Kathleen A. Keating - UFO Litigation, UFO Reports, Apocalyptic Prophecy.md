@@ -1241,10 +1241,22 @@ Do you recall his saying that? Imagine the worst that you can imagine.
 Right, and then some.
 
 [01:13:58] Art Bell:  
-And then some, and it's worse than that.
+And then some,
+
+[01:13:59] Kathleen A. Keating:  
+Uh-huh.
+
+[01:14:00] Art Bell:  
+and it's worse than that.
 
 [01:14:01] Kathleen A. Keating:  
-It is. So it is enough to drive the strongest mental, the strongest, I suppose, person nuts.
+It is.
+
+[01:14:04] Art Bell:  
+So-
+
+[01:14:04] Kathleen A. Keating:  
+It is. It is enough to drive the strongest mental, the strongest, I suppose, person nuts.
 
 [01:14:15] Art Bell:  
 How close to all of this do you think we are now?
@@ -1282,7 +1294,13 @@ I don't think you have to be.
 I'm not even a very religious person.
 
 [01:19:59] Kathleen A. Keating:  
-I don't think you have to be to see the signs. I mean, you can feel them. You can just see what's. You can. You just know something's around the corner. Something big.
+I don't think you have to be to see the signs. I mean, you can feel them. You can just see what's. You can. You just know something's around the corner.
+
+[01:20:08] Art Bell:  
+Mm-hmm.
+
+[01:20:09] Kathleen A. Keating:  
+Something big.
 
 [01:20:11] Art Bell:  
 When you saw this man in this Armani suit.
@@ -2048,7 +2066,13 @@ Okay. East of the Rockies, you're on the air with Kathleen Keating. Hello.
 Yes, I would like to know if this cross that's going to be seen in the sky, like with me, I'm totally blind. So will that be like a physical sight or a spiritual sight that people people will see that?
 
 [02:05:00] Kathleen A. Keating:  
-What an excellent question. I think it's a spiritual thing and a physical thing, and I think that you're going to know about it. A lot of the visionaries now will notify people, and I, you know, I certainly will notify Art when I know that it's coming, so that he can get the word out, so that everybody will not miss it. That he'll have that.
+What an excellent question. I think it's going to be
+
+[02:05:01] Art Bell:  
+Yeah, it is.
+
+[02:05:02] Kathleen A. Keating:  
+a spiritual thing and a physical thing, and I think that you're going to know about it. A lot of the visionaries now will notify people, and I, you know, I certainly will notify Art when I know that it's coming, so that he can get the word out, so that everybody will not miss it. That he'll have that.
 
 [02:05:20] Art Bell:  
 So, in other words, you will see it as clearly as the sighted.
@@ -2195,7 +2219,13 @@ I do believe in the rapture. Not all Catholics do, which is unfortunate. It is. 
 Shortly after the warning, that would make sense.
 
 [02:12:50] Kathleen A. Keating:  
-And people will be going at odd times. There will be a mass plucking, so to speak, of good souls-souls that couldn't tolerate what is coming, innocent souls that are certainly targeted by the Antichrist for God knows what.
+And people will be going at odd times. There will be a mass plucking, so to speak, of good souls-souls that couldn't tolerate what is coming,
+
+[02:13:00] Art Bell:  
+Mm-hmm.
+
+[02:13:00] Kathleen A. Keating:  
+innocent souls that are certainly targeted by the Antichrist for God knows what.
 
 [02:13:06] Art Bell:  
 Again, a harvesting.
@@ -2674,7 +2704,13 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and benevolence and so forth. They don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch flies with vinegar, you know.
+There are a lot of stories about healings and benevolence and so forth.
+
+[02:40:08] Art Bell:  
+Exactly.
+
+[02:40:08] Kathleen A. Keating:  
+They don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.

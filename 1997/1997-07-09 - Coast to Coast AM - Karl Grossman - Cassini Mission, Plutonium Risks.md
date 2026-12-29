@@ -500,10 +500,10 @@ My, my.
 It was so funny, and, uh-
 
 [01:05:12] Art Bell:  
-Well, there are a couple things though about what we did. Thank you, That are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it. Everybody that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks, Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air.
+Well, there are a couple things though about what we did. Thank you, That are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it. Everybody that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks, Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air. Hi.
 
-[01:06:13] Caller 2 (Patricia):  
-Hi. Hi. This is Patricia, Missoula, Montana.
+[01:06:14] Caller 2 (Patricia):  
+Hi. This is Patricia, Missoula, Montana.
 
 [01:06:17] Art Bell:  
 Hi there.
@@ -1328,10 +1328,10 @@ My, my.
 It was so funny, and, uh-
 
 [01:47:22] Art Bell:  
-Well, there are a couple things though about what we did. Thank you, that are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it, everybody, that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks. Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air.
+Well, there are a couple things though about what we did. Thank you, that are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it, everybody, that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks. Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air. Hi.
 
-[01:48:23] Caller 12 (Patricia):  
-Hi. Hi. This is Patricia, Missoula, Montana.
+[01:48:24] Caller 12 (Patricia):  
+Hi. This is Patricia, Missoula, Montana.
 
 [01:48:28] Art Bell:  
 Hi there.
@@ -2714,10 +2714,10 @@ Well, I think that he has named himself Master of the Universe or something, str
 I my goodness, what a sight on real capitalism! Well, I'll let you go. It's been a great show. And from Australia, we want to just say keep up the good work and say hello to all the other Australians that are down here listening to you, including my friend Standeo.
 
 [02:38:28] Art Bell:  
-Oh yes, and good morning to you, Stan. Thank you very much for the call from down under, where the seasons are different. It is now their winter time there. You imagine that their winter time or summer time? Even though it hasn't quite been the summer it should have been so far, anyway. East of the Rockies, you're on the air.
+Oh yes, and good morning to you, Stan. Thank you very much for the call from down under, where the seasons are different. It is now their winter time there. You imagine that their winter time or summer time? Even though it hasn't quite been the summer it should have been so far, anyway. East of the Rockies, you're on the air. Hi.
 
-[02:38:53] Caller 23 (Jeff):  
-Hi. Hi, Art. This is Jeff from Pensacola, Alabama.
+[02:38:54] Caller 23 (Jeff):  
+Hi, Art. This is Jeff from Pinson, Alabama.
 
 [02:38:56] Art Bell:  
 How you doing, Jeff?

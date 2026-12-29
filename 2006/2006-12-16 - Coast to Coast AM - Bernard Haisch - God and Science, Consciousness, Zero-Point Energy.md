@@ -62,7 +62,7 @@ Oh God!
 Yeah. Now, in a Catholic country, would you think there would be a radio station on 666? No, but there is.
 
 [00:25:07] Caller 1 (Ken):  
-Oh, you, oh man, you think that one monster came out that you talked about? Oh, I can't remember the name of the monster.
+No, you, you, oh man, you think that one monster came out that you talked about? Oh, I can't remember the name of the monster.
 
 [00:25:12] Art Bell:  
 It's the aswang, sir.
@@ -782,10 +782,10 @@ It's a very good question, an excellent question. In fact, I tend to think that 
 Have you looked into any of the apparent evidence of, for example, hypnotic regression that does move into another life with some amazing things, sometimes including other languages spoken, that that sort of thing?
 
 [02:15:43] Bernard Haisch:  
-Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia, psychiatrist, and he began to investigate cases of reincarnation scientifically 60 years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so-and-so. And he he
+Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia, psychiatrist, and he began to investigate cases of reincarnation scientifically 60 years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so-and-so.
 
-[02:16:20] Art Bell:  
-Found it.
+[02:16:18] Art Bell:  
+And he, he found it.
 
 [02:16:21] Bernard Haisch:  
 He found thousands of cases. He spent years doing this, probably 40 years. There are a number of books that he's written and articles that he's published. Again, some of these appeared in the Journal of Scientific Exploration that that I edited, so I got to know him quite well. And I would say, if you're at all interested in that question of reincarnation, go find Ian Stevenson's books and read them because that's where the evidence is to be found.

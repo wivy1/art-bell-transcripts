@@ -743,7 +743,13 @@ And then the fact that the way it got covered after three months astounds me.
 Yeah.
 
 [00:49:34] Art Bell:  
-Now, do you recall the night itself? Of course, we began early on taking calls here. It was just beyond all imagination, Peter, what went on here on my phones.
+Now, do you recall the night itself? Of course, we began early on taking calls here. It was just-
+
+[00:49:42] Peter Davenport:  
+Yeah.
+
+[00:49:42] Art Bell:  
+Beyond all imagination, Peter, what went on here on my phones.
 
 [00:49:46] Peter Davenport:  
 Absolutely.
@@ -1829,7 +1835,16 @@ I've on Coast to Coast in years past. I've played that tape of my conversation w
 Over their own flares.
 
 [02:01:08] Peter Davenport:  
-Over their, yeah, they knew that what whatever it was that was happening was not of their making, and it was foreign to their operations.
+Over their, yeah, they knew that what whatever it was that was happening was not of their making.
+
+[02:01:16] Art Bell:  
+Uh-huh.
+
+[02:01:17] Peter Davenport:  
+And it was foreign to their operations.
+
+[02:01:19] Art Bell:  
+Uh-huh. All right.
 
 [02:01:20] Michael Tanner:  
 As we proceed, the orbs went to. By the time they were halfway between Phoenix and Tucson, they changed to a shade of red, and just short of Tucson, they split up and went in different directions. Meanwhile, and I believe from the information so far that the F-15s that Peter refers to as the ground crewmen talked about probably intercepted or attempted to intercept the orb formation. There are several sets of witnesses that emerged. Back up a neighbor to the Luke Air Force Base that said there were six to eight sorties or flights of jets that went out on that date on that night, primarily, we have Bill Greiner, the truck driver, who emerged early on, who paced a pair of orbs that, as they drew closer to Luke Air Force Base and then hovered, one of them, virtually over the base, was like a hot air balloon in shape, though without the basket, as he described it, and as two jets, then a third one coming behind it, did a steep bank and arc directly toward this object. It shot straight up and disappeared. Another set of witnesses described a giant triangle that hovered over the Deer Valley Airport area, which is North Phoenix, and they witnessed two jets coming from the direction of Luke, attempting to intercept this craft, and instead of disappearing or moving as the others did, it held its ground, and the jets had to veer away to avoid a collision.
@@ -2014,7 +2029,7 @@ Exactly, that was very unusual in the minds of the search party members.
 Well, the shoes 60 feet in the tree. Was Mr. Sees ever found?
 
 [02:19:58] Peter Davenport:  
-Also unusual. He was. His remains were found quite tragically. And they were found suspended in underbrush. According to the information available to me, he had a very unusual object clamped to his upper arm. I don't know what that object was, but people who saw it said it was very unusual. He was clad only in his undergarments, and it is reported to our center here in Seattle that the remains were so badly mutilated that apparently even perhaps his son could not recognize the remains as having been those.
+Also unusual. He was. His remains were found quite tragically. And they were found suspended in underbrush. According to the information available to me, he had a very unusual object clamped to his upper arm. I don't know what that object was, but people who saw it said it was very unusual. He was clad only in his undergarments, and it is reported to our center here in Seattle that the remains were so badly mutilated that apparently even perhaps his son could not recognize the remains as having been those of, or being those of-
 
 [02:20:38] Art Bell:  
 Oh, good Lord! Have you been able to confirm?
@@ -2221,7 +2236,13 @@ Now you can't buy some aspects of them without a license, but you can buy these 
 There you go.
 
 [02:31:38] Art Bell:  
-Um, just sort of a statement, you know. Mm-hmm. And so perhaps something like that would be in order. What what will be what will we see topside? Like a concrete bunker?
+Um, just sort of a statement, you know.
+
+[02:31:41] Peter Davenport:  
+Mm-hmm.
+
+[02:31:42] Art Bell:  
+And so perhaps something like that would be in order. What what will be what will we see topside? Like a concrete bunker?
 
 [02:31:49] Peter Davenport:  
 Well, there's not much you can see topside. The most visible part of it is the blast door, which is a vertical door that slides aside. It's my understanding is it weighs about 70,000 pounds. My back door, my screen door is about 70,000.

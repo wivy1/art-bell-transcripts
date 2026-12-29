@@ -347,7 +347,25 @@ Yeah,
 I've been kind of rigid in that area because, like I said, it's my belief that we're talking about, and I think, and when you really talk about some of the things that I've experienced, they really are an incredible thing to witness without a lot of hocus pocus. But yeah, I'm already I've already kind of been briefed by some actor friends of mine on the fact that they're going to throw in some stuff and they're going to want to see a lot of you know smoke and mirrors and sensationalism that type of thing. So I'm open. You know, I have to be open. I can't be too rigid.
 
 [00:46:35] Art Bell:  
-All right. Well, you described a scene to me a little while ago about being in your home, I think it was, and hearing the shower. And you said you imagined the walls and they disappeared, and you imagined the door, and it disappeared. Right. And there you were staring at the shower curtain.
+All right. Well, you described a scene to me a little while ago about being in your home, I think it was,
+
+[00:46:41] Albert Taylor:  
+Mm-hmm.
+
+[00:46:41] Art Bell:  
+and hearing the shower.
+
+[00:46:43] Albert Taylor:  
+Mm-hmm.
+
+[00:46:44] Art Bell:  
+And you said you imagined the walls and they disappeared, and you imagined the door, and it disappeared.
+
+[00:46:52] Albert Taylor:  
+Right.
+
+[00:46:52] Art Bell:  
+And there you were staring at the shower curtain.
 
 [00:46:55] Albert Taylor:  
 Right.
@@ -849,7 +867,13 @@ Yes, yeah, it's something that I don't talk about a lot either because it's such
 Well, but is that good? In other words, for that. Well, is it good in the sense that you've got to come back down to earth sometime, huh? Old phrase. And when you are back, if the real thing, the physical thing, is less than the astral thing, is that good?
 
 [01:33:20] Albert Taylor:  
-Well, I wouldn't say it's good, and I wouldn't say it's bad. It's kind of like this: when you leave the physical body, people who've had near-death experiences have had kind of a euphoria, nirvana, where this is where I'm really from. The earth is just a very temporary thing and just a school. So having that experience, which makes you understand yourself a hundredfold, and is a wonderful experience, then all of a sudden you come back to the physical body. Well, yes, it is tougher because that experience is far better and far more pleasurable than being in the physical body. But it also educates you and makes you more aware that you are something far more than the physical body. If so, I would say if you became obsessed with it, yes, I would say that would be negative. But if you just enjoyed the experience for what it is, a one-time thing, then it would be okay.
+Well, I wouldn't say it's good, and I wouldn't say it's bad. It's kind of like this: when you leave the physical body, people who've had near-death experiences have had kind of a euphoria, nirvana, where this is where I'm really from. The earth is just a very temporary thing and just a school.
+
+[01:33:40] Art Bell:  
+Right.
+
+[01:33:41] Albert Taylor:  
+So having that experience, which makes you understand yourself a hundredfold, and is a wonderful experience, then all of a sudden you come back to the physical body. Well, yes, it is tougher because that experience is far better and far more pleasurable than being in the physical body. But it also educates you and makes you more aware that you are something far more than the physical body. If so, I would say if you became obsessed with it, yes, I would say that would be negative. But if you just enjoyed the experience for what it is, a one-time thing, then it would be okay.
 
 [01:34:16] Art Bell:  
 All things in moderation. All right. Now, what about travel in time? This has long been one of my favorite subjects. And again, though a lot of theoretical physicists believe that time travel is possible, they look at it from a machine point of view. What would we have to build to achieve it?
@@ -1250,7 +1274,19 @@ I think you have something there.
 Well, the full bladder will call you back from an out-of-body experience, so be careful.
 
 [02:04:52] Art Bell:  
-Oh really? Thank you, gentlemen. Yes, thank you very much for the call. Yes, but that's a way of waking up, though.
+Oh really? Okay.
+
+[02:04:54] Caller 1 (Keith):  
+Thank you, gentlemen.
+
+[02:04:56] Art Bell:  
+Yes, thank you very much for the call.
+
+[02:04:56] Albert Taylor:  
+Okay.
+
+[02:04:58] Art Bell:  
+Yes, but that's a way of waking up, though.
 
 [02:05:01] Albert Taylor:  
 Yes.
@@ -1499,7 +1535,25 @@ Yeah. I don't know. My mother is in her seventies. I like to think she's a good 
 All right. Here comes the public again. Are you ready? All right. First-time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:17:32] Caller 4:  
-The question I have is: about 10 years ago, I had an experience, and what I had was I fell asleep after a real rough, hard night. I just moved into a home, and I was very, very half asleep, half awake when I heard a loud noise at the back door. Well, you know how you want to get up, but you really don't. And when I finally mustered up enough energy to get up, what happened was I kind of got up pretty quick and flipped on the light, but I had no light, so I figured well, blew a bulb. I went to the back room, back door, checked my back door, and it was locked. And when I went to check the front door, it was locked. I noticed it was raining out. When I went back to my room, just before I went through the doorway, my hand reached up to the door, and going through it was solid as a rock. And when I touched it going back, it was like a marshmallow. And you know it was dry and everything, but you know my hand just kind of like a sponge. And when I thought about it a second, I jumped back because I was pretty scared. Well, what happened was I reached out again, and my hand went straight through it like smoke.
+The question I have is: about 10 years ago, I had an experience, and what I had was I fell asleep after a real rough, hard night. I just moved into a home, and I was very, very half asleep, half awake when I heard a loud noise at the back door. Well, you know how you want to get up, but you really don't.
+
+[02:17:54] Art Bell:  
+Hmm.
+
+[02:17:54] Caller 4:  
+And when I finally mustered up enough energy to get up, what happened was I kind of got up pretty quick and flipped on the light, but I had no light, so I figured well, blew a bulb. I went to the back room, back door, checked my back door, and it was locked. And when I went to check the front door, it was locked. I noticed it was raining out. When I went back to my room, just before I went through the doorway, my hand reached up to the door, and going through it was solid as a rock. And when I touched it going back, it was like a marshmallow. And you know it was dry and everything, but you know my hand just kind of like a sponge.
+
+[02:18:38] Albert Taylor:  
+Mm-hmm.
+
+[02:18:39] Caller 4:  
+And when I thought about it a second, I jumped back because I was pretty scared.
+
+[02:18:43] Albert Taylor:  
+Mm-hmm.
+
+[02:18:44] Caller 4:  
+Well, what happened was I reached out again, and my hand went straight through it like smoke.
 
 [02:18:49] Albert Taylor:  
 Right.
@@ -1907,10 +1961,22 @@ Yeah, and actually he doesn't walk around too much. He just stares. He just stan
 Sure as hell would scare me.
 
 [02:50:01] Caller 10:  
-It would scare me too. It scares the hell out of me because he was laughing at me, and I remember he was black blacker than a shadow. Okay, he had dark blue hair. Now, don't ask me how I saw the color of his hair, but I did. And his teeth were as white as ivory, and he was laughing at me, and I could see the whites of his eyes.
+It would scare me too. It scares the hell out of me because he was laughing at me, and I remember he was black blacker than a shadow. Okay, he had dark blue hair. Now, don't ask me how I saw the color of his hair, but I did.
+
+[02:50:16] Albert Taylor:  
+Mm-hmm.
+
+[02:50:17] Caller 10:  
+And his teeth were as white as ivory, and he was laughing at me, and I could see the whites of his eyes.
 
 [02:50:24] Albert Taylor:  
-Very bad. That's a new one on me, especially since you see it whether you're in the state of paralysis or not. While out of body, I could probably give you some examples of what you might be seeing. But the fact that you see it when you're walking around the physical, I don't. I'm not exactly sure what to make of that. I'm not the only person. I did say that I don't. I don't label the entities that I've run into as evil, but I have. I do say that I have run into some that have tried to play games with me and scare me and do a lot of other things. But what I realized is, is that I'm not on uneven ground. I'm very much equal to them. I just didn't know it. And if I could control my fear, usually I'm very capable of handling the situation.
+Hmm.
+
+[02:50:24] Art Bell:  
+Very bad.
+
+[02:50:25] Albert Taylor:  
+That's, that's a new one on me, especially since you see it whether you're in the state of paralysis or not. While out of body, I could probably give you some examples of what you might be seeing. But the fact that you see it when you're walking around the physical, I don't. I'm not exactly sure what to make of that. I'm not the only person. I did say that I don't. I don't label the entities that I've run into as evil, but I have. I do say that I have run into some that have tried to play games with me and scare me and do a lot of other things. But what I realized is, is that I'm not on uneven ground. I'm very much equal to them. I just didn't know it. And if I could control my fear, usually I'm very capable of handling the situation.
 
 [02:51:13] Caller 10:  
 Well, see, I thought that I was the only person seeing this thing for a long time, but my wife has seen it. All my friends, well, my close friends.

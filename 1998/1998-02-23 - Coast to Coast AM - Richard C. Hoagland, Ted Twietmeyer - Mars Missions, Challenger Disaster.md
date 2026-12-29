@@ -1787,13 +1787,25 @@ That is hard to talk about. I watched in horror as that cockpit inside the sleek
 I agree, Richard. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:14:40] Caller 4 (Dave):  
-Hello, Art and Richard. Good evening, or I should say, good morning. Good morning. This is Dave from the Bay Area, and I have a question for both of you. I could give you both questions. Richard, you mentioned that if they keep harassing you, you will specifically expose what's going on. What generically can you say this evening about the who and the why? And the question I have for Art is, whatever that harassment and trouble that you had last year was, have you considered if buried layers and layers underneath, that are actually, it isn't what it seemed to be?
+Hello, Art and Richard. Good evening, or I should say, good morning.
+
+[02:14:44] Richard C. Hoagland:  
+Good morning.
+
+[02:14:45] Caller 4 (Dave):  
+This is Dave from the Bay Area, and I have a question for both of you. I could give you both questions. Richard, you mentioned that if they keep harassing you, you will specifically expose what's going on. What generically can you say this evening about the who and the why? And the question I have for Art is, whatever that harassment and trouble that you had last year was, have you considered if buried layers and layers underneath, that are actually, it isn't what it seemed to be?
 
 [02:15:19] Art Bell:  
 And of course, of course, I've considered that. Yes.
 
 [02:15:24] Caller 4 (Dave):  
-Yeah. So then, whichever, Richard, specifically, I'm interested in what. Okay. Well, generically, you can say tonight.
+Yeah. So then, whichever, Richard, specifically, I'm interested in what -
+
+[02:15:28] Richard C. Hoagland:  
+Okay. Well -
+
+[02:15:29] Caller 4 (Dave):  
+Generically, you can say tonight.
 
 [02:15:32] Richard C. Hoagland:  
 What I would like, of course, is Art's permission to do a show on this because we can be much more than generic. What I am deliberately not doing is naming people who are being manipulated, as opposed to the manipulators tonight. What I'm trying to do is to allow them the realization that they are about to step into deep quicksand, never to return if they continue in their actions at the behest of those behind the scenes who are pulling the strings. Now I have no compunction against naming the string pullers. I do have some sympathy for those who start out in one mode of being supportive, being courageous, wanting to do the right thing, and fall prey to vicious lies and deliberate manipulation to the point where they become avowed enemies through no basic fault other than that they have not done their homework. Let me give you an example in point. You know I have an extraordinary friend in Arthur Clarke, and I have had for many years. In the last couple of weeks, Arthur got Art, you know, Art Bell, got a communication from a third party, representing certain things said to Arthur without an opportunity for me to respond. One of those he just read a few minutes ago on the air.

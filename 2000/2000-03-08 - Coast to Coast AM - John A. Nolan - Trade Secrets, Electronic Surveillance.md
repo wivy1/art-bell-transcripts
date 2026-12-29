@@ -1057,13 +1057,16 @@ Yep.
 There's boy, we could just go on and on in every category you can. Business. Sure. G. Wiz, there's secrets you wouldn't want a competitor to know about. If you were an inventor, you might have a really big secret until the patent was approved.
 
 [01:07:18] John A. Nolan:  
-You're absolutely right. And all of these things could be at risk.
+You're absolutely right.
+
+[01:07:19] Art Bell:  
+And all of these things could be at risk.
 
 [01:07:23] John A. Nolan:  
-Right. And that's what I'm suggesting is that if you don't have an awareness of that to begin with, then you're going to go off willy-nilly, and you're going to say the wrong things in the wrong places through the wrong medium, and it's going to have the chance of being picked up and identified, identified with you, and etc. And then you have to have an understanding of what it is that is important for you to protect. I mean, that's at the very core of it. What is it that I want to protect? If I don't have one, but if I were to have a mistress, then I would say I want to maintain a certain level of secrecy. Are
+Right. And that's what I'm suggesting is that if you don't have an awareness of that to begin with, then you're going to go off willy-nilly, and you're going to say the wrong things in the wrong places through the wrong medium, and it's going to have the chance of being picked up and identified, identified with you, and etc. And then you have to have an understanding of what it is that is important for you to protect. I mean, that's at the very core of it. What is it that I want to protect? If I don't have one, but if I were to have a mistress, then I would say I want to maintain a certain level of secrecy.
 
-[01:07:58] Art Bell:  
-You married?
+[01:07:57] Art Bell:  
+Are you married?
 
 [01:07:59] John A. Nolan:  
 Oh, 31 years.
@@ -1642,7 +1645,13 @@ Yeah,
 Yeah. They will either undertake orders. They will undertake to fulfill illegal orders. There will always be those people, and it'll be a very, very small minority, whether they're in the military or whether the intelligence community or wherever they are in government or in business. There are people who will always do whatever it is that the boss wants them to do, in the interest of career enhancement. That's that's a that's got to be a given across every aspect of human endeavor. But I would
 
 [01:34:43] Art Bell:  
-Okay. So your book, anyway, your book. Back to that for a second. Will instruct what companies and individuals in ways to regain some of what obviously we've already discussed. It is already lost.
+Okay. So your book, anyway, your book. Back to that for a second. Will instruct what companies and individuals in -
+
+[01:34:51] John A. Nolan:  
+Sure.
+
+[01:34:51] Art Bell:  
+In ways to regain some of what obviously we've already discussed. It is already lost.
 
 [01:35:00] John A. Nolan:  
 Sure, sure. On one level, you know, the whole book was written for the purpose of leveling the playing field, and it the origins of it were in protection. That is helping people understand how others get information from you. The techniques used by intelligence people. Many of the people who bought the book as a result of the last time that we talked, and I thank you very much for your having mentioned it previously as well. Many of the people who have done that have written to me and said, "Hey, I'm a nurse. I bought this book and I used it to to deal better with my patients." Some guys, PIs, have written and said this opens a whole new realm for me of gathering information instead of having to interview or interrogate people for it. At the same time, when you understand how people get information from you, then you can take certain protective measures. You can once you appreciate how somebody's going to approach you, then you can be much more on guard, and that's whether you're afraid of a government guy coming to you, or a private guy, or a scam artist of some sort. Because I mean, these kinds of techniques are not peculiar only to the intelligence community.
@@ -2134,7 +2143,13 @@ Art, get this figure. We've spent $6 trillion on our military since World War II
 Well, now just a moment there. There is where I'll stop you, and I'll ask John. See, the thing is, actually, we do have a defense against that. We have this intelligence community that, on the one hand, seems so so intrusive, so anti-constitutional, so un-American in every way you can think of, but on the other hand, they are defending us against exactly that kind of thing, right, John?
 
 [01:53:48] John A. Nolan:  
-That's the objective, absolutely. And the issue is that there are many dollars being spent right now on national and theater missile defense things that are designed to identify launch vehicles and to knock them out of the air. This administration has not been particularly enthusiastic about that. But right now,
+That's the objective, absolutely. And the issue is that there are many dollars being spent right now on national and theater missile defense things -
+
+[01:54:03] Art Bell:  
+Yep.
+
+[01:54:04] John A. Nolan:  
+That are designed to identify launch vehicles and to knock them out of the air. This administration has not been particularly enthusiastic about that. But right now,
 
 [01:54:15] Art Bell:  
 Even that said, there were two shots fired toward Kwajalein. Right,
@@ -2340,7 +2355,13 @@ Right.
 And so they just came back at him in the same arena. It's not like they called the DA and said, No, no, no,
 
 [01:59:55] John A. Nolan:  
-Absolutely right. Absolutely right. What I'm suggesting to you, however, is that if it's going to be a thought control thing, as your caller from Texas is talking about, then we're almost partly there. If you really step back and think about it, from what is politically correct, the kinds of things that you are allowed to say publicly now, and that's not whether you're going to get in trouble with the law. If you say the wrong thing at work these days, you have any number of potential civil actions that can be brought to you.
+Absolutely right. Absolutely right. What I'm suggesting to you, however, is that if it's going to be a thought control thing, as your caller from Texas is talking about, then we're almost partly there. If you really step back and think about it, from what is politically correct, the kinds of things that you are allowed to say publicly now.
+
+[02:00:15] Art Bell:  
+Yeah.
+
+[02:00:16] John A. Nolan:  
+And that's not whether you're going to get in trouble with the law. If you say the wrong thing at work these days, you have any number of potential civil actions that can be brought to you.
 
 [02:00:30] Art Bell:  
 Not to mention goodbye job.

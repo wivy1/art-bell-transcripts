@@ -116,7 +116,13 @@ Have you noticed any physiological changes occurring in you? I mean, has one arm
 No, no, nothing to that effect. No, but I thought it was weird, and I thought that you know, since there's a lot of truck drivers that are out there, I'm sure that there are some military loads.
 
 [00:29:28] Art Bell:  
-Others, yeah, well, probably others that have run in. All right, well, listen, thank you very much. Others may have run into the same thing. Sure, of course, they use regular trucks. There's really a whole hell of a lot more security in just mixing in plain sight, right? I wonder what was in that. What could have been in that? They would have need. Why? What could have been in there that would have required something the size? Well, maybe just hiding it in plain sight. Maybe that was it. Anyway, keep checking the mirror. East of the Rockies, you're on the air. Hello. Yes.
+Others, yeah, well, probably others that have run in. All right, well, listen, thank you very much. Others may have run into the same thing. Sure, of course, they use regular trucks. There's really a whole hell of a lot more security in just mixing in plain sight, right? I wonder what was in that. What could have been in that? They would have need. Why? What could have been in there that would have required something the size? Well, maybe just hiding it in plain sight. Maybe that was it. Anyway, keep checking the mirror. East of the Rockies, you're on the air. Hello.
+
+[00:30:04] Caller 2 (Ryan):  
+Art?
+
+[00:30:04] Art Bell:  
+Yes.
 
 [00:30:05] Caller 2 (Ryan):  
 Ryan in Kansas City.
@@ -1823,10 +1829,16 @@ Sure, sure.
 Traveling to Mecca once in your life. Giving a significant amount of your income to charity. That's zakat. And living according to the laws of Sharia. That is living according to the holy laws that were handed to Muhammad himself. That's it. That's all they want. And that's what Muhammad tells you. What do we want from you? He says, "All we want from you is Islam." And I've just described to you the daily way of life of Islam.
 
 [02:46:34] Art Bell:  
-First-time caller line, you're on the air with Howard Bloom. Hello, hello,
+First-time caller line, you're on the air with Howard Bloom. Hello, hello.
+
+[02:46:38] Caller 14 (Roger):  
+Howard?
+
+[02:46:39] Howard Bloom:  
+Hi.
 
 [02:46:39] Caller 14 (Roger):  
-Hi. Yeah, this is Roger in Fort Worth, Texas.
+Yeah, this is Roger in Fort Worth, Texas.
 
 [02:46:43] Art Bell:  
 Hey, Roger.

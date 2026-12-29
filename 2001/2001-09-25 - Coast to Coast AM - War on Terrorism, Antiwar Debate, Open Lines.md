@@ -1162,7 +1162,13 @@ We don't want it, and we don't want to send our kids over to die. And we, you kn
 It could. And everybody has to bear that in mind. I've been preaching that for some time. You know, you don't know what you're getting into when you roll the war dice. You don't know.
 
 [00:56:30] Caller 10 (Brian):  
-Yeah, but we don't have a choice. We cannot let this stand. We have to go and get these guys, if for no other reason. You know, Grenada and the Falklands. Those were sending the message that you know, we're the world has gotten to be the kind of place where we cannot tolerate aggression. You know, you're the direct slap in the face.
+Yeah, but we don't have a choice. We cannot let this stand. We have to go and get these guys, if for no other reason. You know, Grenada and the Falklands. Those were sending the message that you know, we're the world has gotten to be the kind of place where we cannot tolerate aggression. But this was a direct slap in the face to us.
+
+[00:56:46] Art Bell:  
+You know, you're -
+
+[00:56:47] Caller 10 (Brian):  
+We have to respond.
 
 [00:56:47] Art Bell:  
 You're just the kind of person I'm looking for. I'm going to put you on hold if you can afford to stick around for a few minutes and hook you up with an anti-war type and see what happens. Okay. All right. Good. I'm putting you on hold. Stay right there. So I will survey my phones now during the break, and I will find an anti-war type, and that's not going to be very hard, judging from what I've heard so far. And we'll do a little bit of a debate here. So if that's you, pick up your phone now. This time I'll actively go out and find one of you anti-war folks. It's quite a night, unexpected. I wasn't ready for all this tonight. I'm Art Bell, and this, of course, is Coast to Coast AM, raging through the night time.

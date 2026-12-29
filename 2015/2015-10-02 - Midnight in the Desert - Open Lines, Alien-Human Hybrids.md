@@ -1524,25 +1524,31 @@ Yeah.
 At 200 degrees, you would be scorched.
 
 [01:18:51] Caller 20:  
-Yeah, I just, I might have exaggerated that one, but
+Yeah, I just, I might have exaggerated that one, but okay.
 
 [01:18:58] Art Bell:  
-Okay. So she's hot stuff.
+So she's hot stuff.
 
 [01:19:00] Caller 20:  
 Yes. Yeah.
 
 [01:19:02] Art Bell:  
-All right. Listen, I'm going to terminate this. Thank you. I don't. Yeah, I don't. I don't want you to get
+All right. Listen, I, I'm going to terminate this. I-
 
-[01:19:07] Caller 20:  
-One question for you before we go.
+[01:19:05] Caller 20:  
+Thank you.
 
-[01:19:08] Art Bell:  
-Yes.
+[01:19:05] Art Bell:  
+I don't. Yeah, I don't. I don't want you to get-
+
+[01:19:06] Caller 20:  
+I have one question for you before we go.
+
+[01:19:07] Art Bell:  
+Yes. Yes, yes.
 
 [01:19:08] Caller 20:  
-Yes. If you don't mind.
+If you don't mind.
 
 [01:19:09] Art Bell:  
 Yes.
@@ -1824,7 +1830,13 @@ See, there you have it. All right. Yet another happy couple, human and hybrid. Y
 Yeah, you too, Art. Thank you.
 
 [01:26:23] Art Bell:  
-I love it. Let's go to the phones. You're on the air. Hello. Hello. Yes, hello.
+I love it. Let's go to the phones. You're on the air. Hello. Hello.
+
+[01:26:29] Caller 22:  
+Hello?
+
+[01:26:30] Art Bell:  
+Yes, hello.
 
 [01:26:31] Caller 22:  
 Hey.

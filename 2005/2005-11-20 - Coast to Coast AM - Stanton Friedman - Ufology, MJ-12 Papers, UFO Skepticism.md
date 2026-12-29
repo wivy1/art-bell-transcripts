@@ -1912,10 +1912,10 @@ Yeah, of course, and so that's the price you pay. Look, gold miners are happy to
 But on the other hand, again, I pointed this out to somebody in the first hour, Stanton. The Catholic Church marched over all kinds of environmental obstacles to get this observatory in Arizona that they want to look into the heavens for obviously some very important reason, or they wouldn't go to all that trouble to you know really push their way through to get it. But they got it.
 
 [02:42:03] Stanton Friedman:  
-Well, the Catholic Church has been saying some interesting things about alien life,
+Well, the Catholic Church has been saying some interesting things about alien life, and they're not ruling -
 
 [02:42:07] Art Bell:  
-And they're not ruling - That's right. They have.
+No kidding. That's right. They have.
 
 [02:42:10] Stanton Friedman:  
 They're not ruling it out. They leave plenty of room. I heard Father Balducci -

@@ -278,10 +278,10 @@ Yeah, I understand a mind amplifier,
 And you led to all sorts of things, including mind control, precipitation of objects. You know, there was all sorts of things that were done from this.
 
 [00:16:37] Art Bell:  
-Well, let's
+Well, let's say-
 
 [00:16:38] Preston Nichols:  
-Say able to create an object out of the background ether, because if a person sitting at the input of this could visualize that object in their artificial reality or virtual reality, this equipment had the capability of making it real.
+They were able to create an object out of the background ether, because if a person sitting at the input of this could visualize that object in their artificial reality or virtual reality, this equipment had the capability of making it real.
 
 We're talking probably at least 100 million watts continuous, not pulsed power that they had out there. If the thing was modified to what's known as beam use, which had 100-megawatt continuous power.
 

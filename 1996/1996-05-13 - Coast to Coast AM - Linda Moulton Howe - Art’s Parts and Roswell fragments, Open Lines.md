@@ -2449,10 +2449,10 @@ Yes, sir.
 Wow. I called to tell you that I think the metal, it sounds like an aluminum can.
 
 [02:35:34] Art Bell:  
-No, it's not an aluminum can, sir. Oh, and it's the
+No, it's not an aluminum can, sir.
 
 [02:35:38] Caller 51:  
-Two pterodactyls thing.
+Oh, and this little chupacabra thing?
 
 [02:35:39] Art Bell:  
 Yes.

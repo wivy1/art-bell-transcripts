@@ -395,10 +395,10 @@ Well, the circuit court appointed an attorney because we kept taking it all to t
 Right.
 
 [00:24:44] James Collier:  
-And and a few other famous. His most recent one is he was Kathy Willett, the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every 10 minutes or something. I
+And and a few other famous. His most recent one is he was Kathy Willett, the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every 10 minutes or something.
 
 [00:25:04] Art Bell:  
-Remember that. Yeah, I remember that.
+I remember that. Yeah, I remember that.
 
 [00:25:05] James Collier:  
 Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he talked to the FBI and Organized Crime Bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
@@ -898,16 +898,13 @@ Right, that's done across the country. Same procedure. Maybe everything is stand
 Maybe you ought to get that videotape to Mr. Collier.
 
 [00:57:55] James Collier:  
-Oh, he's got mine. I got his. Well, I got
+Oh, he's got mine. I got his.
 
 [00:57:57] Caller 1 (Tom):  
-His,
+Well, I've got his, but his...
 
-[00:57:57] Art Bell:  
-But everybody
-
-[00:57:58] James Collier:  
-Talks to this man.
+[00:57:57] James Collier:  
+Everybody talks to this man.
 
 [00:57:59] Art Bell:  
 All right.
@@ -2372,19 +2369,22 @@ Okay, I had a conversation two days ago with the founder and CEO of that organiz
 Uh huh.
 
 [01:49:03] Caller 19:  
-And I just wanted to know your take about that. I heard you mention them earlier, but I wanted. What did you talk to him about? He
+And I just wanted to know your take about that. I heard you mention them earlier, but I wanted to hear your assessment.
 
-[01:49:11] James Collier:  
-Owns AIS.
+[01:49:09] James Collier:  
+What did you talk to him about? He owns AIS.
 
 [01:49:12] Art Bell:  
-You mean he owns the Omaha World-Herald?
+You mean he actually...
+
+[01:49:12] James Collier:  
+He also owns the Omaha World-Herald.
 
 [01:49:14] Art Bell:  
-You mean you mean he owns? All right, he owns the actual voting machines. Is that what you're saying?
+You mean he owns... All right, he owns the actual voting machines. Is that what you're saying?
 
-[01:49:19] James Collier:  
-He owns the company.
+[01:49:18] James Collier:  
+Yes. He owns the company.
 
 [01:49:20] Caller 19:  
 As far as I know, the people who own the Omaha World-Herald are different from the people that own American Information.

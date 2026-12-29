@@ -1390,7 +1390,13 @@ Good to talk to you again. Hello, Peter.
 Good evening.
 
 [01:32:09] Caller 18 (Steve):  
-Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're being portrayed in good, bad, just comical situations. I mean, everything.
+Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers.
+
+[01:32:26] Art Bell:  
+It's true.
+
+[01:32:27] Caller 18 (Steve):  
+They're being portrayed in good, bad, just comical situations. I mean, everything.
 
 [01:32:34] Peter Davenport:  
 I've noticed the same. I like your observation.

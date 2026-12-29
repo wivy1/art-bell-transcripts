@@ -709,10 +709,7 @@ All right. Take care, and I hope the weather treats you well in London. And once
 And what we're going to do is open lines. So, in back there in D.C., Evan, open the lines right now. That's, by the way, the name of my board op in Washington D.C. His name is Evan, and now Evan is going to answer the phone and probably ask you your name and where you're calling from. But that's all, and I would like to specify the reason we're doing that is because that will avoid the painful "is it me?" question. I do understand that when you get on the air, it is difficult to know that you're the one. We have many, many lines attached to all but one number, and that number, by the way, is 855-REAL-UFO, 855-REAL-UFO on your phone, or 855-732-5836. We are going to do unscreened calls. Now, you might say, "Oh, that is screening only, so that we can avoid that." They're not going to toss you for one reason or any reason. They're simply going to ask you your name and perhaps where you're located. And after that is done, you're going to be on with whatever you want to talk about. So you're not going to get rejected for any reason. I want to specify it is open lines, and I would be interested in your reaction to Timothy Good, among other things. There are a very great deal we can talk about tonight, but I'm going to ask your reaction to Timothy. And mine was, you know what? I'm not going to give you my reaction. How about that? I'm going to allow you to state your reaction, and eventually, I'm sure you'll, if you don't already know what it is, you'll get mine. I, see, how can I put this? You know what? I'm not going to put it at all. I'm simply going to allow you to react to what you heard, and we'll go from there. How's that?
 
 [01:31:22] Art Bell:  
-Let us begin in New York with Pete. You're on the air, Pete.
-
-[01:31:25] Art Bell:  
-Hi.
+Let us begin in New York with Pete. You're on the air, Pete. Hi.
 
 [01:31:26] Caller 1 (Pete):  
 Hi, Art. Am I getting any noise on my signal tonight?

@@ -806,7 +806,13 @@ Yes.
 And she went and saw her son, and she walked out of there, and she said, "That is not my son. My son does not have a green face and red eyes. Thank you very much." But a couple of days later, or the next day, that man reverted to normal and was left to face the consequences of what had happened. And no amount of talking will get you out of that one.
 
 [01:13:19] Art Bell:  
-I take it in Australia you do not have the death penalty, do you? No. No.
+I take it in Australia you do not have the death penalty, do you?
+
+[01:13:23] Robert Bruce:  
+No.
+
+[01:13:23] Art Bell:  
+No.
 
 [01:13:24] Robert Bruce:  
 No.

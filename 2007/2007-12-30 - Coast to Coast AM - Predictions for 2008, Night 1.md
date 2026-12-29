@@ -656,7 +656,13 @@ Well. You know what Reiki is, right?
 Sure.
 
 [00:39:04] Caller 11 (Darren):  
-Okay. We were taking a Reiki class, and the Reiki master was showing the points of you know touching on when I was laying down, so she could use me as a demonstration. And I went into a dream state, and I had fish and kelp around me, and I had a sea turtle swim over my head just before I came out of this vision. Well, that night we went to a, my wife and I went to a restaurant never been to before, ever. We sit down. It's a small restaurant, and lo and behold, all the walls around us all painted like the ocean floor.
+Okay. We were taking a Reiki class, and the Reiki master was showing the points of you know touching on when I was laying down, so she could use me as a demonstration.
+
+[00:39:14] Art Bell:  
+Mm-hmm.
+
+[00:39:14] Caller 11 (Darren):  
+And I went into a dream state, and I had fish and kelp around me, and I had a sea turtle swim over my head just before I came out of this vision. Well, that night we went to a, my wife and I went to a restaurant never been to before, ever. We sit down. It's a small restaurant, and lo and behold, all the walls around us all painted like the ocean floor.
 
 [00:39:36] Art Bell:  
 Wow!
@@ -1446,7 +1452,13 @@ No, no, I don't think to have that. But they would have the materials to for a d
 Okay, so you're just talking about a weapon that would scatter nuclear waste, for example, over a pretty good size area,
 
 [01:26:46] Caller 28 (Gary):  
-A populated area. Yeah. And this would, if it was done, maybe in the middle of the year, put our November elections on tilt.
+A populated area. Yeah.
+
+[01:26:48] Art Bell:  
+Mm-hmm.
+
+[01:26:49] Caller 28 (Gary):  
+And this would, if it was done, maybe in the middle of the year, put our November elections on tilt.
 
 [01:26:56] Art Bell:  
 Okay. All right. Well, I don't think that would happen. I don't think that a dirty nuke would put our elections on tilt, and what I've heard now-I could be wrong-but what I've heard from those really in the know that a dirty nuke, terrible as it sounds, in reality wouldn't be as bad as it sounds. That it would psychologically certainly have a gigantic effect. Probably on our economy, it would have a large effect. People would panic, but in reality, it wouldn't be as bad as it sounds. So that's something you might keep in mind because eventually there probably is going to be some sort of terrorist action that involves nuclear waste of some sort being scattered by conventional explosives. That's called a dirty nuke. So keep that in mind. I'm not saying it's something that anybody would want to happen, but it's just not as. I mean, the word "nuclear" just strikes terror into the hearts of just about everybody. It wouldn't be as bad as they suggest. First-time caller line, you're on the air.
@@ -2416,7 +2428,13 @@ Well, yeah.
 I suppose you never know. What do you think? Just for grins, let's pursue this a little bit. What kind of thing would be big enough to precipitate such an event from the president?
 
 [02:05:29] Caller 46 (Scott):  
-Well, maybe another 9/11 event, or just with the Book of Revelations and all the stuff that's going on. You already had a caller who said that Mount Etna was going to blow right by Rainier, so you never know if that's going to blow. And I think that if you had enough calamities going on like that, that you know.
+Well, maybe another 9/11 event, or just with the Book of Revelations and all the stuff that's going on. You already had a caller who said that Mount Etna was going to blow
+
+[02:05:40] Art Bell:  
+Right.
+
+[02:05:41] Caller 46 (Scott):  
+Right by Rainier, so you never know if that's going to blow. And I think that if you had enough calamities going on like that, that you know.
 
 [02:05:49] Art Bell:  
 Well, all right. Let me try this. Do you think that the calamity that you're talking about, whatever it would be, would be a natural event or an orchestrated event?

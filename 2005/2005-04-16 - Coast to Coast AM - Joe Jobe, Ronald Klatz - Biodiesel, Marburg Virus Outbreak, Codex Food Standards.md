@@ -122,10 +122,16 @@ Less.
 Less. Oh, 7% less. Oh,
 
 [00:13:53] Joe Jobe:  
-That's if you're using pure pure biodiesel. But most biodiesel currently is being used in blends, and the most common blend is a 20% blend of biodiesel with 80% petroleum. And the reason for that there's a couple of reasons. First of all, the 20% blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because you know if
+That's if you're using pure pure biodiesel. But most biodiesel currently is being used in blends, and the most common blend is a 20% blend of biodiesel with 80% petroleum. And the reason for that there's a couple of reasons. First of all, the 20% blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because, you know, if you find-
 
-[00:14:21] Art Bell:  
-You tell me maybe you know why, but diesel used to be much less than even regular gas, and then it surpassed regular gas. And damn, if its price isn't headed toward you know the more expensive gas. So what's up with that?
+[00:14:22] Art Bell:  
+Oh, you bet. Now, tell me, maybe you know why, but diesel used to be much less than even regular gas.
+
+[00:14:29] Joe Jobe:  
+Mm-mm.
+
+[00:14:30] Art Bell:  
+And then it surpassed regular gas. And damn, if its price isn't headed toward you know the more expensive gas. So what's up with that?
 
 [00:14:37] Joe Jobe:  
 Yeah, it is a very strange thing that I can't explain. Other than it does flip flop. It most people believe that it is always it's always been cheaper, but it does flip flop because diesel is somewhat of a seasonal fuel. In the summer, more people are traveling. They're using more gasoline. People are taking vacations. They're getting out on the roads, or going to Yellowstone Park, whatever.
@@ -372,7 +378,13 @@ Well, because that removal of sulfur also removes lubricity. There's most of the
 Wow!
 
 [00:37:28] Joe Jobe:  
-So it is. Wow! It is very likely that what will happen is, as we move forward into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
+So it is-
+
+[00:37:28] Art Bell:  
+Wow!
+
+[00:37:29] Joe Jobe:  
+So it is very likely that what will happen is, as we move forward into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
 
 [00:38:13] Art Bell:  
 Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
@@ -582,10 +594,10 @@ Huh. When I spoke to you the other day on the phone, I heard what is usually a v
 Art. Yes, I suppose we could say that. Yes.
 
 [01:00:01] Art Bell:  
-Just picked this story up tonight off `msnbc.com`. Headline: Two shipments of deadly flu missing. WHO says. Let's see. I haven't even read this myself. Health experts have destroyed two thirds of the specimens of a killer influenza virus sent as part of a routine test kit around the world. But we're still trying to trace two shipments that were supposed to go to Mexico and Lebanon. In other words, they're lost. The World Health Organization has been urging thousands of labs in 18 countries which received vials of the nearly 50-year-old H2N2 virus to please destroy the samples amid fears of a global pandemic, should the virus be released? Now, this rises to the top of the "I can't believe it" scale. The whole thing-it's
+Just picked this story up tonight off `msnbc.com`. Headline: Two shipments of deadly flu missing. WHO says. Let's see. I haven't even read this myself. Health experts have destroyed two thirds of the specimens of a killer influenza virus sent as part of a routine test kit around the world. But we're still trying to trace two shipments that were supposed to go to Mexico and Lebanon. In other words, they're lost. The World Health Organization has been urging thousands of labs in 18 countries which received vials of the nearly 50-year-old H2N2 virus to please destroy the samples amid fears of a global pandemic, should the virus be released? Now, this rises to the top of the "I can't believe it" scale. The whole thing.
 
 [01:00:57] Ronald Klatz:  
-A major oops-and one has to wonder if it's really an oops, or if it's a, you know, or if there is something a little bit more malignant behind it. First of all, why would the World Health Organization, through laboratories in the United States, by the way, this all came out of the U.S. Why they would send to 4,000 different laboratories a virus sample? Originally, these virus samples were supposed to be used for calibrating viral laboratories around the world, so the you know to test them to see that they had adequate proficiency in detecting you know one virus or another.
+It's a major oops-and one has to wonder if it's really an oops, or if it's a, you know, or if there is something a little bit more malignant behind it. First of all, why would the World Health Organization, through laboratories in the United States, by the way, this all came out of the U.S. Why they would send to 4,000 different laboratories a virus sample? Originally, these virus samples were supposed to be used for calibrating viral laboratories around the world, so the you know to test them to see that they had adequate proficiency in detecting you know one virus or another.
 
 [01:01:44] Art Bell:  
 Right. I want to be clear on this. In the story, it says they sent the killer influenza virus as part of a routine test kit. Yes. Now that that implies just what you said, but it shouldn't have been the really horrible form of. No. It shouldn't have been this virus at all, right?
@@ -1329,7 +1341,25 @@ It's a paint-on
 Solar cell. You can paint the whole building.
 
 [01:55:50] Art Bell:  
-Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should. No. it's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera, taking a picture. And the swarm, of course, you can't shoot a swarm. No, you might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of predator-prey mentality. And that's exactly, of course, what happened. It was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
+Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should.
+
+[01:56:06] Ronald Klatz:  
+Not yet, no.
+
+[01:56:07] Art Bell:  
+Oh. It's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera,
+
+[01:56:33] Ronald Klatz:  
+Mm-hmm.
+
+[01:56:33] Art Bell:  
+taking a picture. And the swarm, of course, you can't shoot a swarm.
+
+[01:56:38] Ronald Klatz:  
+No.
+
+[01:56:38] Art Bell:  
+You might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of predator-prey mentality. And that's exactly, of course, what happened. It was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
 
 [01:57:28] Ronald Klatz:  
 Well, that's the real problem with biologicals, and why they're so horrible. You know, why these are such horrible weapons because they do have a life of their own, and they do tend to mutate, and they can go in different directions than you intend them to, and as nanotechnology becomes more and more lifelike, and robotics becomes more and more lifelike, I mean, after all, we now have, you know, we started with robotic drones, airplanes, and as soon as we got airplanes that were autonomous, what's the first thing we did? We put we we put missiles on them.

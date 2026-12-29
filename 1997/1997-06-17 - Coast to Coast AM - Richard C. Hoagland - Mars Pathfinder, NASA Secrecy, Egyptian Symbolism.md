@@ -1267,7 +1267,19 @@ But it's the ideal way to land something if you need to get into a place that is
 All right.
 
 [01:43:26] Richard C. Hoagland:  
-What's really bizarre is it's the only time that NASA is ever going to do this. Now this is really peculiar. Think about this: you spend $150 million to develop a probe, which does what no probe has ever done before. Goes straight in like a rifle bullet. All right. When you get there, you slow down using brute force of the atmosphere. You literally land safely, not by retro rockets, gently lowering yourself down. Right. You've encased yourself in baggies, and you bounce to a halt.
+What's really bizarre is it's the only time that NASA is ever going to do this. Now this is really peculiar. Think about this: you spend $150 million to develop a probe, which does what no probe has ever done before. Goes straight in like a rifle bullet. All right.
+
+[01:43:41] Art Bell:  
+Mm-hmm.
+
+[01:43:42] Richard C. Hoagland:  
+When you get there, you slow down using brute force of the atmosphere. You literally land safely, not by retro rockets, gently lowering yourself down.
+
+[01:43:52] Art Bell:  
+Right.
+
+[01:43:52] Richard C. Hoagland:  
+You've encased yourself in baggies, and you bounce to a halt.
 
 [01:43:56] Art Bell:  
 Okay.

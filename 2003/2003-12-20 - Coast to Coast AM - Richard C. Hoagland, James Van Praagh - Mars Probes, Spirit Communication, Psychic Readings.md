@@ -959,7 +959,13 @@ Yeah, it is.
 So it's a specific details that really is the proof, I believe.
 
 [00:49:03] Art Bell:  
-Well, you know, of course, that skeptics say that that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this. That's the big charge.
+Well, you know, of course, that skeptics say that that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this.
+
+[00:49:15] James Van Praagh:  
+Right.
+
+[00:49:16] Art Bell:  
+That's the big charge.
 
 [00:49:22] James Van Praagh:  
 Sure, and that's a legitimate charge for them in their belief system. That's the way they think, and that's fine. But when there are so many details which they can't easily. I mean, how could someone have known about a chipped tooth? Or how would someone know about a tattoo?
@@ -2156,7 +2162,16 @@ Now, everything that you've talked about, I have experienced. I'm an Aquarius, a
 Sure.
 
 [02:12:38] Caller 1:  
-And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened. And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see him, but he does things that you can either hear or see.
+And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened.
+
+[02:12:48] Art Bell:  
+Mm.
+
+[02:12:48] James Van Praagh:  
+Uh-huh.
+
+[02:12:49] Caller 1:  
+And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see him, but he does things that you can either hear or see.
 
 [02:13:06] James Van Praagh:  
 Yes.
@@ -2411,7 +2426,13 @@ Yes. Yes. No, no, no. I'm wide awake. I can lay down, and if the music isn't pla
 That's a good one.
 
 [02:19:54] Caller 4:  
-Yeah, and James, I've tested it last year for the first time. Like they sang Silent Night to me, and then I asked for my sister's favorite Ave Maria. She's gone, and I've tested it many times. Could you just comment on where I'm at that these things happen to me?
+Yeah, and James, I've tested it last year for the first time. Like they sang Silent Night to me,
+
+[02:19:57] James Van Praagh:  
+Uh-huh.
+
+[02:19:57] Caller 4:  
+And then I asked for my sister's favorite Ave Maria. She's gone, and I've tested it many times. Could you just comment on where I'm at that these things happen to me?
 
 [02:20:12] James Van Praagh:  
 Well, you know, I could say this. I can say that, and I don't know because I'm not you. But I can tell you that there are some people who, before they go to sleep, fall into, if you call it, a light state, a trance state, if you will, and that they're partly in the body, partly out of the body, and that they, if you want to call it, part of the etheric, they're in the etheric world, but they're also still pretty much aware of the consciousness of the physical, which you are because you hear the music. In other words, you can be in two. It's almost like melding two dimensions, if you will. So you might be very aware of the etheric world where the music is playing, and also the physical. Happens a lot at the time of death. When there's a right before someone passes over, many times they'll hear voices. They get louder. Someone talking to them louder and louder, or they'll hear music. Or a lot of reports of that.

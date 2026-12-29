@@ -1984,16 +1984,16 @@ Really?
 And one woman was telling me she did that. Whenever she'd get a few wrinkles on her face, she'd just pop back to the 1960s, and a few seconds later, she'd be back, and her face would be back to normal again.
 
 [01:34:54] Art Bell:  
-I, you know, there's a few Hollywood- Well, anyway, let's go to the phones. West of the Rockies. You're on the air with Steven Gibbs.
+I, you know, there's a few Hollywood- Well, anyway, let's go to the phones. West of the Rockies. You're on the air with Steven Gibbs. Hi.
 
 [01:35:01] Caller 5 (Dan):  
-Hi. Hi. This is Dan from San Diego.
+Hi. This is Dan from San Diego.
 
 [01:35:04] Art Bell:  
-San Diego.
+San Diego. Yes, sir.
 
 [01:35:05] Caller 5 (Dan):  
-Yes, sir. Yes, I have three questions. One is for Steve, and that would be: Can you bring objects back from the future, or let's say people?
+Yes, I have three questions. One is for Steve, and that would be: Can you bring objects back from the future, or let's say people?
 
 [01:35:15] Art Bell:  
 Okay, we already covered that. We didn't cover people. How can you bring people back?
@@ -3811,10 +3811,10 @@ I will look for it, my friend. Thank you.
 Okay.
 
 [02:59:56] Art Bell:  
-I have always been fascinated with the concept of time travel. In fact, fascinated with the concept of time, period. Absolutely fascinated with the concept of time. I'm not sure that any of us properly understand it. I think that it is our invention. And if you embrace that concept, that time, you know, may be our invention, then you've got to allow that travel within this thing that we don't understand is entirely possible. Perhaps in a way we don't understand. Think about that. West of the Rockies, you're on the air.
+I have always been fascinated with the concept of time travel. In fact, fascinated with the concept of time, period. Absolutely fascinated with the concept of time. I'm not sure that any of us properly understand it. I think that it is our invention. And if you embrace that concept, that time, you know, may be our invention, then you've got to allow that travel within this thing that we don't understand is entirely possible. Perhaps in a way we don't understand. Think about that. West of the Rockies, you're on the air. Hi.
 
 [03:00:38] Caller 34 (B.J.):  
-Hi. Hi, Art. This is B.J. out in West Covina. Good evening.
+Hi, Art. This is B.J. out in West Covina. Good evening.
 
 [03:00:42] Art Bell:  
 Hi.

@@ -2447,19 +2447,19 @@ I am, and I when I told that to Whitley, I just thought, okay, because we were j
 Well, that qualifies.
 
 [03:29:34] Caller 16:  
-Well, ghosts, you know, I might hear them, but I don't see them.
+Well, ghosts, you know, I might hear them, but I don't see them, but-
 
 [03:29:36] Art Bell:  
-But. All right, now you said something about MRI.
+All right, now you said something about MRI. Let's go to that.
 
 [03:29:39] Caller 16:  
-Yeah. Well, this I love MRIs for some reason.
+Yeah. Well, this- I love MRIs for some reason.
 
 [03:29:43] Art Bell:  
-You love. I just.
+You love it.
 
-[03:29:46] Caller 16:  
-I'm not sure what it is about that sound.
+[03:29:44] Caller 16:  
+I just- I'm not sure what it is about that sound.
 
 [03:29:49] Art Bell:  
 So you're one of those people who like when you have some spare time, it's like, hey man, let's get an MRI, you know?

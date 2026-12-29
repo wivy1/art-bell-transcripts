@@ -467,7 +467,13 @@ Right.
 And that's been cordoned off. And also, I was out in that area where these people also photographed these lights, and they said they always appear exactly at the same place. And the reason for that is that their shot that they see their viewpoint is straight through where all these are going, so they have an end look at what's happening. Now, their future son-in-law who is in Buckeye says every time this happens, you can see the floor of the desert light up, and he says usually there is helicopter traffic around.
 
 [00:48:37] Jim Dilettoso:  
-I don't agree. I don't agree with that. Well, I think that's a person talking because I've gone to.
+I don't agree. I don't agree with that.
+
+[00:48:39] Caller 1 (Richard Motzer):  
+Well, I-
+
+[00:48:40] Jim Dilettoso:  
+I think that's a person talking because I've gone to-
 
 [00:48:43] Caller 1 (Richard Motzer):  
 I'm just giving you one person. I can give you a whole bunch of persons.
@@ -641,7 +647,22 @@ Then we have a cell phone record from the gentleman who got a call from his budd
 Oh, you two disagree with that? All right. Let me ask you both the following question, and I think it's a good one. The contention, whether it's earlier or later during this whole period of the sightings, 106 minutes in total. The contentious issue seems to be what can be seen from where. Am I correct?
 
 [00:59:51] Jim Dilettoso:  
-I think that's correct. All right. That's why we got a all right. Then topographical map.
+Yes, correct.
+
+[00:59:51] Caller 1 (Richard Motzer):  
+I think that's-
+
+[00:59:52] Art Bell:  
+All right.
+
+[00:59:52] Jim Dilettoso:  
+That's why we got a-
+
+[00:59:54] Art Bell:  
+All right, then-
+
+[00:59:54] Jim Dilettoso:  
+Topographical map.
 
 [00:59:55] Art Bell:  
 Right. Let me try this out on you. You know where the various locations were to both of you, where these various videos were shot.

@@ -584,10 +584,10 @@ Why that has not been solved is a bit of a puzzle. Isn't it? It should be should
 You wouldn't think so, would you? After all this time, with the ability to look at the genetic signature of it and that sort of thing, right?
 
 [01:10:45] Jon Beckwith:  
-Mm-hmm. Mm-hmm.
+Mm-hmm.
 
-[01:10:47] Art Bell:  
-You have been quite critical of some areas of scientific research, and I wonder how that's affected your career. I mean, sounding a large cautionary note is probably not a real popular thing among your colleagues.
+[01:10:46] Art Bell:  
+Mm-hmm. You have been quite critical of some areas of scientific research, and I wonder how that's affected your career. I mean, sounding a large cautionary note is probably not a real popular thing among your colleagues.
 
 [01:11:04] Jon Beckwith:  
 Some of them. Well, in the course of my career, particularly in the early days, it was a problem. It could be a problem at times for me. At the extreme, at one point, there was an effort at my institution where I had tenure as a professor to have that tenure removed.
@@ -665,7 +665,7 @@ Well, at present levels of technology, should such van roll in? Would I be wiser
 I think if you can take the test, you should take it. If there is some reason to think that they, first of all, that the information would be useful to you, but in addition, I think one should look very carefully into who, what kind of privacy is associated with that information.
 
 [01:18:21] Art Bell:  
-Well, yeah, but there lies a big problem because a lot of times when you're assured privacy regarding a matter, for example, all the people got tested for AIDS and that sort of thing, and then somehow it just doesn't work out, doggone it, and the list or whatever it is gets out.
+Well, yeah, but there's- there- therein lies a big problem because a lot of times when you're assured privacy regarding a matter, for example, all the people got tested for AIDS and that sort of thing, and then somehow it just doesn't work out, doggone it, and the list or whatever it is gets out.
 
 [01:18:39] Jon Beckwith:  
 Yeah, you're exactly right, and there are more. There have been efforts in a number of states to pass legislation that would restrict the use of that information, and that legislation exists. I believe there's a law in California. I'm not sure, but in most states, in fact, there is now legislation which has some restrictions on the use of genetic information. The problem is that if that information gets used, it's often hard to find out that that's what happened.
@@ -929,10 +929,16 @@ Not well.
 When you say not well, do you mean it won't be able to handle it, or
 
 [01:50:21] Art Bell:  
-Yeah, that's what I mean. It's not going to deal with it well. It should be not too hopeful. Big problem.
+Yeah, that's what I mean. It's not going to deal with it well. It's going to be a-
 
-[01:50:25] Jon Beckwith:  
-They have to. I mean, I would not be active around these issues if I didn't have some optimism and hope that as a species, we will ultimately arrive at the right. We may go through some problems, but that we'll arrive at the right answers to many of these problems.
+[01:50:23] Jon Beckwith:  
+Not too hope- not too hopeful.
+
+[01:50:25] Art Bell:  
+Big problem. They have to-
+
+[01:50:26] Jon Beckwith:  
+Yeah. I mean, I would not be active around these issues if I didn't have some optimism and hope that as a species, we will ultimately arrive at the right. We may go through some problems, but that we'll arrive at the right answers to many of these problems.
 
 [01:50:42] Art Bell:  
 Well, there's this public service announcement, you know, for organ donation. That it's kind of interesting. It has this fellow lying there, apparently dying of something or another, and they come to him and they tell him, "Well, you know, by golly, we just, you know, got a new liver in," or whatever it was. He was about to die from not having, and he said, "Oh, wonderful, let's go." And they said, "Oh, and by the way, it's from a Hispanic man." And then he says, "No, well, then you're going to die." And well, okay, then let's go. So you cling to life, and you do at the end whatever you have to do. And if you've got the money, I suppose why you would you know do this.

@@ -854,13 +854,7 @@ Well, I think that you know, isolated human beings operating from ego, we're not
 Do you believe in a creator in the biblical sense?
 
 [01:23:59] James Redfield:  
-I believe there's some creative force behind the universe and operating within all of the universe. Do I believe in a little old man with a long beard? No, of course not.
-
-[01:24:17] Art Bell:  
-But
-
-[01:24:18] James Redfield:  
-But I do think that the evidence from experience, and I think the great masters of the East, you know, have finally you know all that information is finally integrated into Western culture, so that we can maybe for the first time in the last 30 years, we've been able to really conceive that there, you know, we can think of some other way of conceiving God. You know, that there is an experience that we can discover that feels like a higher connection that would give us evidence that there is something to connect with in a higher way.
+I believe there's some creative force behind the universe and operating within all of the universe. Do I believe in a little old man with a long beard? No, of course not. But I do think that the evidence from experience, and I think the great masters of the East, you know, have finally you know all that information is finally integrated into Western culture, so that we can maybe for the first time in the last 30 years, we've been able to really conceive that there, you know, we can think of some other way of conceiving God. You know, that there is an experience that we can discover that feels like a higher connection that would give us evidence that there is something to connect with in a higher way.
 
 [01:24:53] Art Bell:  
 You believe there's life following, or an existence following this physical life?

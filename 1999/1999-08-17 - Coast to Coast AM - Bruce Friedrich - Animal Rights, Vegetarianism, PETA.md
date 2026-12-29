@@ -3001,7 +3001,13 @@ Hi, David.
 Hi. I have a couple of points to bring up. I actually am someone who has been a vegetarian for many years, and actually engaged in a vegan diet for several years.
 
 [02:52:27] Art Bell:  
-Yes. And you grew puny and weak, right?
+Yes.
+
+[02:52:28] Caller 13 (David):  
+And, um-
+
+[02:52:32] Art Bell:  
+And you grew pun- and you grew puny and weak, right?
 
 [02:52:35] Caller 13 (David):  
 Not really, but I was fairly meticulous about it. So in terms of nutrition, and making sure I got my requirements. But what I will say is that there's an interesting body of research that has to do with the blood typing of the human being.

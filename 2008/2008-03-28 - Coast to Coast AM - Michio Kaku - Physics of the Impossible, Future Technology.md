@@ -364,7 +364,13 @@ Of course. It's 1984, sir. It's 1984, sir.
 Big Brother.
 
 [00:34:12] Caller 7 (Brian):  
-Yo, of course. Well, cell phones and the computers.
+Yo, of course.
+
+[00:34:15] Art Bell:  
+Well-
+
+[00:34:15] Caller 7 (Brian):  
+Cell phones and the computers.
 
 [00:34:18] Art Bell:  
 So what are you going to do? You're going to make it through all this? You're going to make it to the other side? Well, or will you succumb and be shuffled off to a reeducation camp, sir?
@@ -526,7 +532,7 @@ You know, I teach optics to my students, and I used to teach 2 years ago that in
 Do you ever envision a day? I mean, we're talking about inanimate objects now, or at least I think we've been until this point. Do you? I read the Invisible Man long ago. God, the book was so much better than the movie. Would it be possible to make something biological invisible?
 
 [00:44:45] Michio Kaku:  
-That's right. That's where we're headed, and it's no accident, by the way, that the United States Pentagon has been funding this research on what are called metamaterials. The Pentagon wants not just you know stealth bombers and stealth fighters; they want invisible soldiers. They want invisible jet fighters, and it's not going to be quite like the Harry Potter cloak, which is of course made out of cloth. It'll probably be a cylinder where light will wrap around the cylinder and reform at the other end, so that a soldier or an airplane or a helicopter would be invisible.
+That's right. That's where we're headed, and it's no accident, by the way, that the United States Pentagon has been funding this research on what are called metamaterials. The Pentagon wants not just you know stealth bombers and stealth fighters; they want invisible soldiers. They want invisible jet fighters, and it's not going to be quite like the Harry Potter cloak, which is of course made out of cloth. It'll probably be a cylinder where light will wrap around the cylinder and reform at the other end, so that a soldier or an airplane or a helicopter would be invisible to the naked eye.
 
 [00:45:24] Art Bell:  
 Back up a little bit. What are metamaterials?
@@ -1519,7 +1525,13 @@ Solar hydrogen, right? The energy would come from the sun, and we would then cha
 Any idea how far we might be from that now, based on the skyrocketing cost?
 
 [02:23:51] Michio Kaku:  
-10 to 15 years ahead still. And meanwhile, the atmosphere is crumbling, and you know, Chicken Little was right, maybe. But the two curves will cross in about 10, 15 years, and I just hope that's in time to put the brakes on the rising temperature of the planet Earth. It's a race against time. That's what I'm trying to say.
+10 to 15 years ahead still. And meanwhile,
+
+[02:23:55] Art Bell:  
+Yeah.
+
+[02:23:56] Michio Kaku:  
+the atmosphere is crumbling, and you know, Chicken Little was right, maybe. But the two curves will cross in about 10, 15 years, and I just hope that's in time to put the brakes on the rising temperature of the planet Earth. It's a race against time. That's what I'm trying to say.
 
 [02:24:12] Art Bell:  
 That's what I worry about as well. Wildcard line, you're on the air with Professor Kaku. Hi. Hello.

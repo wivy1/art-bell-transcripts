@@ -1325,22 +1325,22 @@ All right.
 I have a question with respect to the global ramifications. When should this astronomer come public and with respect to the when this comet and its companion is in view in April, what do you think that could do to the say like the stock market,
 
 [01:49:40] Art Bell:  
-All the
+All right.
 
 [01:49:41] Caller 6:  
-Stock market?
+All the stock market?
 
 [01:49:42] Art Bell:  
 Yeah, in other words, economics, human activity, that sort of thing. Prudence, again, you're not a social scientist; you're not here to comment on that. But
 
 [01:49:49] Prudence Calabrese:  
-Right, well, just my personal feeling is that that's one of the main reasons that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, in our government still denies the existence of extraterrestrial life. And they're
+Right, well, just my personal feeling is that that's one of the main reasons that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, and our government still denies the existence of extraterrestrial life, and-
 
 [01:50:17] Art Bell:  
-Concerned about social disruption. I
+They're concerned about social disruption. So the-
 
 [01:50:19] Prudence Calabrese:  
-Absolutely.
+I- absolutely. Absolutely.
 
 [01:50:20] Art Bell:  
 Okay, then the question then is begged: Why are you coming forward? You can only answer for yourself. I know, but why are you coming forward now? If those are the consequences.
@@ -2080,10 +2080,10 @@ Well, we've only got time for a couple, so pick out the important ones.
 I'll do my best. Starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a guiding force, you know, some place where people could contact each other and come up with a plan on what to do when this all hits the fan.
 
 [03:07:33] Art Bell:  
-Well, you know, I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and I'm
+Well, you know, I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and-
 
 [03:07:46] Caller 14 (Andy):  
-Sure that you will.
+I'm sure that you will.
 
 [03:07:46] Art Bell:  
 Yeah, I'm sure. I'm sure we will too.
