@@ -620,7 +620,19 @@ So it's sort of like moving down the interstate highway with all the traffic mov
 All right. Let's take on the subject material in gravity for just a second. The working hypothesis there was that somebody, Chinese or whoever it is, blow up a satellite. And by the way, there has been a lot of that going on, or some of it going on. I know, just to prove that they could blow up a satellite. Right. Now you have lots of pieces and bolts and stuff, and what they theorized was a sort of a chain reaction. Isn't that possible?
 
 [01:00:52] William R. Forstchen:  
-It is possible, not to the degree that we saw in the movie. It made a heck of a good movie. Yeah, and I loved it. I think it was beautifully filmed, particularly that scene when she gets into the capsule and she turns the air back on. Oh yeah, that put me in tears. But they played a bit fancy with the math behind it. Yes, there is that possibility. But remember, again, it's like traffic moving on an interstate. As long as you're not a drunk driver going the other way, the car next to you going 80 miles an hour, you're just simply cruising alongside of each other.
+It is possible, not to the degree that we saw in the movie. It made a heck of a good movie.
+
+[01:01:00] Art Bell:  
+Yeah.
+
+[01:01:01] William R. Forstchen:  
+And I loved it. I think it was beautifully filmed, particularly that scene when she gets into the capsule and she turns the air back on.
+
+[01:01:07] Art Bell:  
+Oh yeah.
+
+[01:01:08] William R. Forstchen:  
+That put me in tears. But they played a bit fancy with the math behind it. Yes, there is that possibility. But remember, again, it's like traffic moving on an interstate. As long as you're not a drunk driver going the other way, the car next to you going 80 miles an hour, you're just simply cruising alongside of each other.
 
 [01:01:30] Art Bell:  
 Pretty much, but I mean, if you blow up something, you know, that weighs, yeah, that weighs a lot. You know, then you get a lot of little pieces, and they're all on their own trajectories, and yet orbiting at the same time. So it's like a shotgun blast.
@@ -644,7 +656,13 @@ Remember, the targets that were going to be hit are also moving in Earth orbit a
 Well, you know, this first story I read tonight that may definitely get the program on the move again. If we really think there's somebody else out there, Professor, I think that just might fire up the American people to the point that they say, "you know what, we better do it, and we better do it first."
 
 [01:02:58] William R. Forstchen:  
-Recall in the '50s with all the talk about flying saucers and everything else, and then the Russians putting up Sputnik. That was a major drive for people to be looking up and saying, you know, we got to get up there too. Yes. And when Apollo shut down, I was such a fan of the movie 2001. We're talking about looking 30 years in the future because of the movie Back to the Future and State Today. But back when 2001 came out, I assumed, hey, by the time I get to be 50, that's what we're going to be doing. We're going to be on the moon. We're going to be going as far as Saturn.
+Recall in the '50s with all the talk about flying saucers and everything else, and then the Russians putting up Sputnik. That was a major drive for people to be looking up and saying, you know, we got to get up there too.
+
+[01:03:11] Art Bell:  
+Yes.
+
+[01:03:12] William R. Forstchen:  
+And when Apollo shut down, I was such a fan of the movie 2001. We're talking about looking 30 years in the future because of the movie Back to the Future and State Today. But back when 2001 came out, I assumed, hey, by the time I get to be 50, that's what we're going to be doing. We're going to be on the moon. We're going to be going as far as Saturn.
 
 [01:03:33] Art Bell:  
 Oh, I thought that too. I thought that too. I'm so disappointed.
@@ -1244,7 +1262,13 @@ However, we're going to have to build the space elevators along the equator, and
 Right. And the further you get away from the equator, the more more stress you have. Is that correct?
 
 [01:47:23] William R. Forstchen:  
-Correct. But once you have one up, it could act like a large telephone pole, and you could string wires off of it, say to Hawaii or Australia, eventually. Really. Be running your power systems that way, and then relaying it back across the continental United States.
+Correct. But once you have one up, it could act like a large telephone pole, and you could string wires off of it, say to Hawaii or Australia, eventually.
+
+[01:47:35] Art Bell:  
+Really.
+
+[01:47:35] William R. Forstchen:  
+And be running your power systems that way, and then relaying it back across the continental United States.
 
 [01:47:43] Art Bell:  
 Okay, caller. Anything else?

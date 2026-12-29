@@ -542,7 +542,13 @@ Now imagine now you're on a planet around that nearby star, and you've got a sma
 Well, let me ask you this: an optical shot of the type you're talking about, how efficiently would that travel compared to radio?
 
 [00:33:48] Seth Shostak:  
-Well, it would be you know it goes at the speed of light. That's point one. So it's equally fast. Yes. Things all go at the same speed.
+Well, it would be you know it goes at the speed of light. That's point one. So it's equally fast.
+
+[00:33:53] Art Bell:  
+Yes.
+
+[00:33:53] Seth Shostak:  
+Things all go at the same speed.
 
 [00:33:55] Art Bell:  
 Now that's why I'm asking about efficiency of in terms of seeability or contactability or however you want to phrase it.
@@ -971,7 +977,13 @@ Yeah, well, they're not communicative life. Yeah, that's right. And you mentione
 Yes.
 
 [00:59:19] Seth Shostak:  
-And so, you know, maybe that's our problem. Maybe the extraterrestrials are sort of like dolphins-not that they live underwater, but that their intelligence is a little bit different. On the other hand, I got to say that you know the dolphins do share some similarities to humans. Yes. They you know they're social animals. Humans are social animals.
+And so, you know, maybe that's our problem. Maybe the extraterrestrials are sort of like dolphins-not that they live underwater, but that their intelligence is a little bit different. On the other hand, I got to say that you know the dolphins do share some similarities to humans.
+
+[00:59:35] Art Bell:  
+Yes.
+
+[00:59:35] Seth Shostak:  
+They you know they're social animals. Humans are social animals.
 
 [00:59:39] Art Bell:  
 That's right.
@@ -1267,7 +1279,13 @@ Well, anybody can go to the telescope. There's a big visitor center. But you kno
 Can I crawl up to the LNA and hang off and go, "Yahoo!"
 
 [01:21:45] Seth Shostak:  
-They did it in the movie GoldenEye. Although I have to tell you that I was told that the Pierce Brosnan didn't actually want to do any of that, and he insisted that it all be shot in a soundstage. But sure, you can do all that. But the point is that yeah, we have visitors. So there were a lot of people sitting there in the room when we were picking up the signal. That speaks a little bit to this whole business of secrecy. There can't be any secrecy because there's no policy of secrecy. So there are just people wandering around, and suddenly you know everybody's getting excited, and of course you're there, and then these visitors who are who knows where they're from are getting excited, and usually the visitors include a couple of people from the media. They tend to be you know people who are writing articles about SETI or perhaps it's a TV crew that's doing a bit of a documentary about SETI. You know, they're there. So, and in fact, when we got the signal in 1997 that had us going the longest, just as the signal was coming in, so was a TV crew. Really. And you know, they were they weren't too happy about this signal because they wanted to get some you know talking head interviews.
+They did it in the movie GoldenEye. Although I have to tell you that I was told that the Pierce Brosnan didn't actually want to do any of that, and he insisted that it all be shot in a soundstage. But sure, you can do all that. But the point is that yeah, we have visitors. So there were a lot of people sitting there in the room when we were picking up the signal. That speaks a little bit to this whole business of secrecy. There can't be any secrecy because there's no policy of secrecy. So there are just people wandering around, and suddenly you know everybody's getting excited, and of course you're there, and then these visitors who are who knows where they're from are getting excited, and usually the visitors include a couple of people from the media. They tend to be you know people who are writing articles about SETI or perhaps it's a TV crew that's doing a bit of a documentary about SETI. You know, they're there. So, and in fact, when we got the signal in 1997 that had us going the longest, just as the signal was coming in, so was a TV crew.
+
+[01:22:45] Art Bell:  
+Really.
+
+[01:22:46] Seth Shostak:  
+And you know, they were they weren't too happy about this signal because they wanted to get some you know talking head interviews.
 
 [01:22:53] Art Bell:  
 And you guys suddenly got real busy.

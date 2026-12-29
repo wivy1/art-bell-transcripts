@@ -437,13 +437,19 @@ All right, Richard, hold tight. We'll get right back to you. Richard C. Hoagland
 Now to Richard C. Hoagland and Richard, you're the science end of it, but I must tell you, a lot of people are faxing. I had Father Malachi Martin on. He said, "Watch the sky for an event." Now, that's a Catholic priest with a metaphysical sort of a word to us, but it kind of fits in. What might happen regarding the Northern Lights coming south?
 
 [00:17:59] Richard C. Hoagland:  
-Well, look, there's nothing mumbo jumbo or mystical about this. In terms of the physics
+Well, look, there's nothing mumbo jumbo or mystical about this. In terms of the physics that we-
 
 [00:18:03] Art Bell:  
-That
+I understand.
 
 [00:18:04] Richard C. Hoagland:  
-We all know, we know exactly what's going to happen. You have a huge blob of electrified stuff, which is damaging to sensitive electrical equipment. And what is going to do? It's going to hit the Earth's magnetosphere. Now, the Earth has a magnetic field. It's like a dipole magnet. It's got a north and a south pole. And this dipole magnetic field acts as a shield. It's kind of like the Enterprise putting up a shield. They're there all the time.
+That we all know, we know exactly what's going to happen.
+
+[00:18:06] Art Bell:  
+Yep.
+
+[00:18:06] Richard C. Hoagland:  
+You have a huge blob of electrified stuff, which is damaging to sensitive electrical equipment. And what is going to do? It's going to hit the Earth's magnetosphere. Now, the Earth has a magnetic field. It's like a dipole magnet. It's got a north and a south pole. And this dipole magnetic field acts as a shield. It's kind of like the Enterprise putting up a shield. They're there all the time.
 
 [00:18:30] Art Bell:  
 Okay.

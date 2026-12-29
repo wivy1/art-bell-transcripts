@@ -95,7 +95,13 @@ It was at least 8¼.
 That's correct. That's absolutely correct. And I just will fight to my final breath on the greatness of that earthquake.
 
 [00:11:41] Art Bell:  
-So, folks, you've been lied to. Again. Lied to. Lied to. Lied to again. Again and again. And people do rewrite history. And now you can see a few of the reasons. Another reason might be, Jim, that if it happened then, it could happen now.
+So, folks, you've been lied to.
+
+[00:11:44] Jim Berkland:  
+Again.
+
+[00:11:44] Art Bell:  
+You've been lied to, lied to, lied to again, again and again. And people do rewrite history. And now you can see a few of the reasons. Another reason might be, Jim, that if it happened then, it could happen now.
 
 [00:11:57] Jim Berkland:  
 Oh sure. Oh sure.
@@ -728,7 +734,13 @@ Yeah. Yeah. I just checked my ephemeris and did a rough calculation, and there w
 John, there are- there's a lot of energy in our universe that our scientists cannot account for. Some people refer to it as zero point energy. Some call it hyperdimensional energy, as Richard C. Hoagland does. But there is an energy produced, they believe, by the angular momentum of bodies, of planets, and that a lot of the energy within a planet is not generated from the sun as traditionally is believed, but rather is generated within the planet itself. A lot of energy that is not well understood at all. And so, is it possible that, as you just referred to history, on May 5th, 2000, this energy that we don't understand too well will suddenly come into play, causing some prophetic event?
 
 [01:19:21] John Hogue:  
-Well, I think it's highly likely, and you know, it is a lot of things that science so far says doesn't exist is pretty reminding me of how certain popes hundreds of years ago said the earth absolutely cannot move around the sun; it's the other way around. Yep. It's the same kind of dogma. Certainly, it would be more honest to say is as so far we have not found subtler energies that might interact. For instance, we have our own electromagnetic field around the planet. The Van Allen belt wasn't even known about until I think the late '50s, early '60s. We don't even Jim was talking about the influence of solar flares. Absolutely. And these, what we see here is maybe more something more holistic and interaction of several factors that can cause stresses in the world, not just in the earthquakes, but also in the strange weather we're having, and it's just basically hinting that there's a lot more interconnectivity going on in the universe than we think we know.
+Well, I think it's highly likely, and you know, it is a lot of things that science so far says doesn't exist is pretty reminding me of how certain popes hundreds of years ago said the earth absolutely cannot move around the sun; it's the other way around. Yep. It's the same kind of dogma. Certainly, it would be more honest to say is as so far we have not found subtler energies that might interact. For instance, we have our own electromagnetic field around the planet. The Van Allen belt wasn't even known about until I think the late '50s, early '60s. We don't- even Jim was talking about the influence of solar flares.
+
+[01:20:06] Art Bell:  
+Absolutely.
+
+[01:20:07] John Hogue:  
+And these, what we see here is maybe more something more holistic and interaction of several factors that can cause stresses in the world, not just in the earthquakes, but also in the strange weather we're having, and it's just basically hinting that there's a lot more interconnectivity going on in the universe than we think we know.
 
 [01:20:31] Art Bell:  
 If there is that interconnectivity, if there is that energy that's misunderstood and unleashed all at once, then what I read, the prophecy I read, could occur because it has occurred before.
@@ -857,7 +869,13 @@ Freeze dried them like the woolly mammoth. If suddenly there was this huge slide
 But doesn't a lot of archaeology, hard science, suggest that these shifts have occurred before? And when they did occur, archaeologically, they occurred like that.
 
 [01:37:51] John Hogue:  
-That is seemingly the case. I mean, we are still finding mammoths that seem to have been suddenly freeze dried. Yes. Oh yes. Yes. We just recently there was one lifted out of Siberia in pretty good condition, and-
+That is seemingly the case. I mean, we are still finding mammoths that seem to have been suddenly freeze dried.
+
+[01:37:58] Art Bell:  
+Yes. Oh yes. Yes, yes.
+
+[01:37:59] John Hogue:  
+We just recently there was one lifted out of Siberia in pretty good condition, and-
 
 [01:38:05] Art Bell:  
 You know what they're trying to say about those, John? They're trying to say that those poor woolly mammoths were munching and crunching and fell into a giant crevice of ice. And it's not working too well. It's not holding up.
@@ -1010,7 +1028,13 @@ Yes, it is. In the beginning, when I started writing books on prophecy about 12 
 How about genetic memory? Genetic memory that the man remembers genetically, and this may be the apocalyptic side of man. And the reason for these beliefs is that genetically, we do remember this happening before.
 
 [02:07:03] John Hogue:  
-Well, I'll give you an example. Perhaps the great reason why there's the wives' tale about the tail of the comet foreboding doom. Oh yes. Is that maybe some genetic memory way back in the Cretaceous era is collectively coming back through our genes and our cells about the big slam that happened in the Yucatan that ended the age of the dinosaurs?
+Well, I'll give you an example. Perhaps the great reason why there's the wives' tale about the tail of the comet foreboding doom-
+
+[02:07:10] Art Bell:  
+Oh yes.
+
+[02:07:11] John Hogue:  
+Is that maybe some genetic memory way back in the Cretaceous era is collectively coming back through our genes and our cells about the big slam that happened in the Yucatan that ended the age of the dinosaurs?
 
 [02:07:24] Art Bell:  
 Exactly. We may have a little bit of dinosaur memory left. Well, the dinosaurs looked up and they saw a very bright comet and or something with a tail and-
@@ -1028,7 +1052,13 @@ Yes. So yeah, it is. It there's a lot of factors more than just simply looking a
 Well, how do you get from- Okay, the big shift I don't think is going to happen although by the way how are you going to be sleeping on the fourth, going into the fifth?
 
 [02:08:17] John Hogue:  
-Well, I think it'll be-I'll have a party or something. Or you know, I live right here, right smack dab, on a pretty big fault line here in Seattle, Washington. Yes. And it's my rebellion against all the Earth changes prophets. I think, and I'm just going to happily stay in one of the more dangerous areas of the world. Have a party. Yeah, I've survived a few big earthquakes. I grew up in California. I remember the Sylmar quake. That was pretty amazing.
+Well, I think it'll be-I'll have a party or something. Or you know, I live right here, right smack dab, on a pretty big fault line here in Seattle, Washington.
+
+[02:08:27] Art Bell:  
+Yes.
+
+[02:08:28] John Hogue:  
+And it's my rebellion against all the Earth changes prophets. I think, and I'm just going to happily stay in one of the more dangerous areas of the world. Have a party. Yeah, I've survived a few big earthquakes. I grew up in California. I remember the Sylmar quake. That was pretty amazing.
 
 [02:08:45] Art Bell:  
 Well, amazing, but not of the scale that we're discussing here. No. Not even to-
@@ -1265,7 +1295,13 @@ Faster than Steve Martin could ever do.
 Yeah, yeah, exactly. In other words, how we think of things, we've got to modify a little bit how we think about things, in the world of what could be.
 
 [02:45:53] John Hogue:  
-Well, and here's the crux that comes in my work again and again, in prophecy is that the issue about what's coming the future dependent on awareness. It's awareness of our self, awareness of our love, our spiritual nature, and trying to bring that into balance with our physical world, and prophecy works because in a way our societies have gotten by with keeping us very mechanical, malleable. Sure. You know, journalism turning into euphemism, blind beliefs called religions, and essentially, kind of keeping us at arm's distance from our own innate intelligence and wisdom. That in a way we could get away with that in history's past, but in the 21st century, I see so many things coming together in prophecy. The big event that's happening is we can't keep going the way we've been going. We have to grow up. We could get away with the wars and the waste and the pollution in the past, but now there's too many of us, and the world is too small and too interconnected. Something's got to give, and either it's going to be our civilization in the next 20 years, or it's we're going to have to let go of a lot of our kind of fossilized beliefs and.
+Well, and here's the crux that comes in my work again and again, in prophecy is that the issue about what's coming the future dependent on awareness. It's awareness of our self, awareness of our love, our spiritual nature, and trying to bring that into balance with our physical world, and prophecy works because in a way our societies have gotten by with keeping us very mechanical, malleable.
+
+[02:46:23] Art Bell:  
+Sure.
+
+[02:46:24] John Hogue:  
+You know, journalism turning into euphemism, blind beliefs called religions, and essentially, kind of keeping us at arm's distance from our own innate intelligence and wisdom. That in a way we could get away with that in history's past, but in the 21st century, I see so many things coming together in prophecy. The big event that's happening is we can't keep going the way we've been going. We have to grow up. We could get away with the wars and the waste and the pollution in the past, but now there's too many of us, and the world is too small and too interconnected. Something's got to give, and either it's going to be our civilization in the next 20 years, or it's we're going to have to let go of a lot of our kind of fossilized beliefs and.
 
 [02:47:13] Art Bell:  
 Yeah, we're coming up on Earth Day now. Earth Day is a creation of man for a reason to consider the state of the Earth. It's just coming up the next few days, and why did we create such thing? A lot of people laugh at it. The anti environmentalists laugh at it, but the Earth is as our Native American friends say, it is alive. In a sense, it's alive. Not in perhaps in the sense that we are, but in the cyclic sense, in the sense that you know the Mother Earth doesn't get mad; she gets even. Even that's a bit of a stretch. In other words, it's just simply a reaction. That's all it is. If we do a lot of one thing that's really not good, and there's billions of us doing it. Then Mother Earth does something, and it just might turn out that we might not like what she does. Is that fair?

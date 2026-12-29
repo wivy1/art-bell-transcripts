@@ -844,7 +844,13 @@ And I'm saying, am I imposing my life anxieties? Am I neurotic? You know, but
 You may be listening to my program too much.
 
 [00:51:56] Caller 10 (Tanya):  
-Well, this could be true, but I mean, I did this before Kobe and Northridge and local earthquakes here in Santa Rosa, and I'm not saying earthquake, but I'm really curious as to-
+Well, this could be true, but I mean, I did this before Kobe and Northridge and local earthquakes here in Santa Rosa.
+
+[00:52:03] Art Bell:  
+Yeah.
+
+[00:52:03] Caller 10 (Tanya):  
+And I'm not saying earthquake, but I'm really curious as to-
 
 [00:52:07] Art Bell:  
 Something.
@@ -2520,10 +2526,10 @@ Well, actually, I'm not quite sure the thickness of the Earth, but somebody sugg
 Well, yes, I can hear you. I'm at a truck stop.
 
 [01:49:39] Art Bell:  
-I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the world and drill in about 25 or 30 miles. That's
+I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the world and drill in about 25 or 30 miles.
 
 [01:49:47] Caller 27:  
-What we were talking about. He's actually with me tonight.
+That's what we were talking about. He's actually with me tonight.
 
 [01:49:50] Art Bell:  
 Oh, I see.

@@ -866,10 +866,10 @@ Well, in the 12 cases, we've got I think eight that have this kind of electromag
 Oh my God! I mean, this is really important stuff. Because now, of course, I want to ask you what they were. Two alternating frequencies of radio transmission of some sort. Do you remember even in what range?
 
 [01:10:58] Roger Leir:  
-Yeah, they were in the FM band, and the
+Yeah, they were in the FM band, and-
 
 [01:11:01] Art Bell:  
-FM band.
+The FM band.
 
 [01:11:02] Roger Leir:  
 Yeah, I would remember that it would stay on one frequency for a fixed short amount of time, and then pop up to another one, stay on that one, and then pop back to the first one.

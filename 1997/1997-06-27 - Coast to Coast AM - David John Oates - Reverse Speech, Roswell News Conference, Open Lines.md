@@ -814,10 +814,10 @@ Oh yeah, yeah.
 I mean, who are they?
 
 [01:11:22] David John Oates:  
-We know who we is. We know who we are.
+We know who we is.
 
-[01:11:25] Art Bell:  
-That's right.
+[01:11:24] Art Bell:  
+We know who we are. That's right.
 
 [01:11:26] David John Oates:  
 We're involved with Cydonia? We're riding a shielded vessel? But are they hiding a fort? Does their ships hide with it?
@@ -1123,13 +1123,25 @@ Yeah, he doesn't give much away in terms of what really happened, because I don'
 This report has four main conclusions. If you have your books, turn to page 3. We'll have a lesson, and
 
 [01:24:46] David John Oates:  
-He simply says, "Sell the battle, sell the battle."
+He simply says, "Sell the battle."
+
+[01:24:49] John Haynes (reversed recording):  
+Sell the battle.
 
 [01:24:50] Art Bell:  
-Oh, that's clear. Sell the battle.
+Oh, that's clear.
+
+[01:24:51] John Haynes (reversed recording):  
+Sell the battle.
 
 [01:24:52] David John Oates:  
-Yeah, I mean, and we'll do it again. Sell the battle. You know, well, the battles are confusing reversal. Unless there's an internal struggle about it, maybe he doesn't. He's not totally happy with it. But sell the, sell this. The best way I can.
+Yeah, I mean, and we'll do it again.
+
+[01:24:55] John Haynes (reversed recording):  
+Sell the battle.
+
+[01:24:56] David John Oates:  
+You know, well, the battle's a confusing reversal. Unless there's an internal struggle about it, maybe he doesn't. He's not totally happy with it. But sell the, sell this. The best way I can.
 
 [01:25:09] Art Bell:  
 Sell the battle. Sell the battle.
@@ -1321,10 +1333,31 @@ We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we 
 Bodies observed in the New Mexico desert were probably test dummies that were carried aloft by U.S. Air Force high altitude balloons for scientific research.
 
 [01:37:11] David John Oates:  
-Right. Yeah. That's the reversals here actually don't relate to that. But the first one says, "Press, hurry up." He's obviously wants the press to cover this. Press, hurry up. Press, hurry up. Can you hear that one? Press,
+Right. Yeah. That's the reversals here actually don't relate to that. But the first one says, "Press, hurry up." He's obviously wants the press to cover this.
 
-[01:37:26] Art Bell:  
-Hurry up. Oh yes. Yeah. Press, hurry up. Somebody sent me a cartoon yesterday, David. It showed a saucer about to crash, and there were two aliens in the saucer. Alien one said, "Oh my God, we're going to crash." Alien two said, "Okay, throw out the air force dummies."
+[01:37:23] John Haynes (reversed recording):  
+Press, hurry up.
+
+[01:37:24] John Haynes (reversed recording):  
+Press, hurry up.
+
+[01:37:25] David John Oates:  
+Can you hear that one okay?
+
+[01:37:25] Art Bell:  
+Press, hurry up. Oh yes, sure.
+
+[01:37:26] David John Oates:  
+Yeah, press, hurry up.
+
+[01:37:27] John Haynes (reversed recording):  
+Press, hurry up.
+
+[01:37:28] David John Oates:  
+Now this is-
+
+[01:37:28] Art Bell:  
+Somebody sent me a cartoon yesterday, David. It showed a saucer about to crash, and there were two aliens in the saucer. Alien one said, "Oh my God, we're going to crash." Alien two said, "Okay, throw out the air force dummies."
 
 [01:37:47] David John Oates:  
 That's funny. That's hilarious. There was actually one that someone posted on my bulletin board about it. Said applying reverse psychology, and I thought it was interesting considering the program we're doing now. And I had the colonel saying, "We all lied. There was a UFO there, and there were alien bodies recovered." And then the public says, "Yeah, right." Reverse you know.

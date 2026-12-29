@@ -269,10 +269,10 @@ Man's appearance on Earth, if you were to appeal to a biblical date, would be ve
 So then you take the literal view of Genesis and creation.
 
 [00:29:02] Hugh Ross:  
-Yes, but we need to understand that a literal reading of the six days of creation could be six 12-hour periods, six 24-hour periods, or six long periods of time. All three of those are a literal reading of the text. We believe because of what you see in the Genesis text, it can only be six consecutive long periods of time. After all
+Yes, but we need to understand that a literal reading of the six days of creation could be six 12-hour periods, six 24-hour periods, or six long periods of time. All three of those are a literal reading of the text. We believe because of what you see in the Genesis text, it can only be six consecutive long periods of time. After all the-
 
 [00:29:28] Art Bell:  
-The, but but not necessarily Earth time.
+But but not necessarily Earth time.
 
 [00:29:33] Hugh Ross:  
 No, I think that is Earth time.

@@ -115,7 +115,13 @@ Oh my!
 Now, what we had were eighties and low nineties. We have it's finally gotten hot here now, but we have never seen anything like that here in the desert. It was weird, Whitley.
 
 [00:10:34] Whitley Strieber:  
-Well, it was weird all over the world, all over the northern hemisphere. The southern hemisphere, actually, in the past year, has had a more normal climate than the northern hemisphere. Although they've been suffering from extraordinary heat waves and droughts, what has happened now is that we have an amazing series of heat waves, and they're worldwide. The week, the last week in July, Japan temperatures were records were broken completely out of blown out of the water all over Japan, all over China, all over Southeast Asia. Now it's going to be 101 in Philly tomorrow. Who that? That's unbelievable. It was 99. I know. I believe it was 100 in New York today. Yes. But here's the one in terms of warming that is the scary one, the one that really has got me concerned, and that is that there was a major warming event in the Arctic.
+Well, it was weird all over the world, all over the northern hemisphere. The southern hemisphere, actually, in the past year, has had a more normal climate than the northern hemisphere. Although they've been suffering from extraordinary heat waves and droughts, what has happened now is that we have an amazing series of heat waves, and they're worldwide. The week, the last week in July, Japan temperatures were records were broken completely out of blown out of the water all over Japan, all over China, all over Southeast Asia. Now it's going to be 101 in Philly tomorrow. Who that? That's unbelievable. It was 99. I- no, I believe it was 100 in New York today.
+
+[00:11:23] Art Bell:  
+Yes.
+
+[00:11:26] Whitley Strieber:  
+But here's the one in terms of warming that is the scary one, the one that really has got me concerned, and that is that there was a major warming event in the Arctic.
 
 [00:11:39] Art Bell:  
 In the Arctic.
@@ -718,7 +724,19 @@ I think it happens. I mean, I can give you a half a dozen examples. Mickey Mouse
 Mickey Mouse, really?
 
 [01:12:06] Stephan A. Schwartz:  
-Absolutely. You show Mickey Mouse's little ears. Yes. Anywhere on the planet, you'd be amazed.
+Absolutely. You show Mickey Mouse's little ears.
+
+[01:12:09] Art Bell:  
+Yes.
+
+[01:12:09] Stephan A. Schwartz:  
+Anywhere on the planet,
+
+[01:12:11] Art Bell:  
+Yes.
+
+[01:12:11] Stephan A. Schwartz:  
+You'd be amazed.
 
 [01:12:12] Art Bell:  
 It's true.
@@ -931,7 +949,13 @@ Because all of the countries that develop equality and democracy to some degree,
 Some might say they get conservative. Others might say they get selfish.
 
 [01:35:50] Stephan A. Schwartz:  
-Well, it's no longer as important to have a lot of people to support you in your old age or to work on the farm. I mean, the reason people have lots of children is that when you're very poor, the work is backbreaking. You know, going back to nature, I mean, in the sort of an absolute sense, is really tough, and especially on women because they're the ones who end up having to do all the heavy lifting. And so they have lots of children because the mortality rate is high. You know, when you read about the founders, for instance, of the country, their correspondence is just filled with the description. This is in the 18th century of people dying and being sick chronically, and you can imagine what in impoverished countries, and they're all over the third world. You have to have a lot of kids because you want your gene pool to survive, and only a certain number of them are going to make it. And you're going to get old, and nobody's going to be around to look after you. Sure. If you don't have children, who's going to take care of you?
+Well, it's no longer as important to have a lot of people to support you in your old age or to work on the farm. I mean, the reason people have lots of children is that when you're very poor, the work is backbreaking. You know, going back to nature, I mean, in the sort of an absolute sense, is really tough, and especially on women because they're the ones who end up having to do all the heavy lifting. And so they have lots of children because the mortality rate is high. You know, when you read about the founders, for instance, of the country, their correspondence is just filled with the description. This is in the 18th century of people dying and being sick chronically, and you can imagine what in impoverished countries, and they're all over the third world. You have to have a lot of kids because you want your gene pool to survive, and only a certain number of them are going to make it. And you're going to get old, and nobody's going to be around to look after you.
+
+[01:36:46] Art Bell:  
+Sure.
+
+[01:36:46] Stephan A. Schwartz:  
+If you don't have children, who's going to take care of you?
 
 [01:36:48] Art Bell:  
 All right. So fewer people. What about the climate?

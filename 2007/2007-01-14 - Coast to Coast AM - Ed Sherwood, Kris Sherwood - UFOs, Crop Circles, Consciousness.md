@@ -74,7 +74,19 @@ The GAO last year, the year before, issued a report that the third leading cause
 Hmm. Yeah.
 
 [00:23:36] Caller 2 (Fred):  
-Now, what I want you to know is, starting in high school, when I had two fractured vertebrae in my neck from the silly game of football, I don't know if they still do these head-on contact drills where the backs go one-on-two against the linemen. Well, that's how the vertebrae were fractured. Well, funny thing, I got into pipe smoking, and I found some tobacco that, Art, everywhere I went and smoked, everyone around me would tell me how great it smelled. It tasted great. It made me feel great. But guess what? I could smoke nonstop six hours a day, and I was doing that every chance I got. And this went on for about 18 years until I finally realized it was having an adverse effect on my health, even though I loved it. And so I did a little research, found an article in Omni magazine, January '83. Omni.
+Now, what I want you to know is, starting in high school, when I had two fractured vertebrae in my neck from the silly game of football, I don't know if they still do these head-on contact drills where the backs go one-on-two against the linemen. Well, that's how the vertebrae were fractured. Well, funny thing, I got into pipe smoking, and I found some tobacco that, Art, everywhere I went and smoked, everyone around me would tell me how great it smelled. It tasted great. It made me feel great. But guess what?
+
+[00:24:09] Art Bell:  
+What?
+
+[00:24:09] Caller 2 (Fred):  
+I could smoke nonstop six hours a day, and I was doing that every chance I got.
+
+[00:24:16] Art Bell:  
+Mm.
+
+[00:24:16] Caller 2 (Fred):  
+And this went on for about 18 years until I finally realized it was having an adverse effect on my health, even though I loved it. And so I did a little research, found an article in Omni magazine, January '83. Omni.
 
 [00:24:35] Art Bell:  
 Yes.
@@ -1541,7 +1553,13 @@ Sorry. Sorry about that, Art.
 I think, I think, that's all right. No, it might be digital. You might be hearing some kind of digital signal.
 
 [02:26:12] Caller 22 (John):  
-Well, a listener called in probably about a month ago, was saying something about the old AM radios. There was like a Morse code that he used to hear. Oh yeah. There's some kind of Morse code. The screener I let her hear is right before I went on the air with you. It quit doing it.
+Well, a listener called in probably about a month ago, was saying something about the old AM radios. There was like a Morse code that he used to hear.
+
+[02:26:20] Art Bell:  
+Oh yeah.
+
+[02:26:21] Caller 22 (John):  
+There's some kind of Morse code. The screener I let her hear is right before I went on the air with you. It quit doing it.
 
 [02:26:29] Art Bell:  
 I'm going to guess that's a digital transmission of some sort, and that's just a guess.

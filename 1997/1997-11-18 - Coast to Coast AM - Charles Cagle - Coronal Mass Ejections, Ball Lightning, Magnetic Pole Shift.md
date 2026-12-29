@@ -1616,7 +1616,13 @@ Okay. Then my question, I guess, is would it not be possible to simulate a magne
 Interesting question. It is an interesting question. In other words, if yes, if we are protected by the Earth's magnetic field and it were to collapse, would there be any way to artificially create a field that would give us some temporary protection against more ejecta?
 
 [01:52:14] Charles Cagle:  
-No, it's beyond our technology, and it's beyond our you know we don't have that much power. We couldn't combine all the generating plants in the world and generate spit enough to produce something that would. You know, that could counteract this. You know, it's a process that's going to happen. It's not a case of something that, you know, I mean, it's kind of like an ant where, you know, a wave of the sea comes. Gotcha. He's not going to hold it back.
+No, it's beyond our technology, and it's beyond our you know we don't have that much power. We couldn't combine all the generating plants in the world and generate spit enough to produce something that would. You know, that could counteract this. You know, it's a process that's going to happen. It's not a case of something that, you know, I mean, it's kind of like an ant where, you know, a wave of the sea comes.
+
+[01:52:45] Art Bell:  
+Gotcha.
+
+[01:52:45] Charles Cagle:  
+He's not going to hold it back.
 
 [01:52:46] Art Bell:  
 Gotcha. East of the Rockies, you're on the air with Charles Cagle. Good morning. Where are you, please?

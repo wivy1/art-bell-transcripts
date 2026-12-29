@@ -418,8 +418,8 @@ In what sense?
 [00:56:03] Caller 5 (Mark):  
 In the sense of instead of us being in there to wipe out some dictatorship or regimes, you know, fundamentalist regimes, maybe we're there to actually change the country into something other than a dictatorship by request, other than
 
-[00:56:27] Art Bell:  
-I mean, clearly that's our goal. Whether they have requested it, and there are some in Iraq who certainly did, or not, that is our goal. But whether we can achieve that goal or not, particularly with the American people turning against the whole concept of our even being there, I think is very much open to question. So, you know, again, I'll make you the president, and the country just said, "Look, we don't like what you're doing." So
+[00:56:26] Art Bell:  
+Well, I mean, clearly that's our goal. Whether they have requested it, and there are some in Iraq who certainly did, or not, that is our goal. But whether we can achieve that goal or not, particularly with the American people turning against the whole concept of our even being there, I think is very much open to question. So, you know, again, I'll make you the president, and the country just said, "Look, we don't like what you're doing." So
 
 [00:56:53] Caller 5 (Mark):  
 Then I well, I guess if I was the president, I would ask the public to, or I would explain to the public this situation. I've never seen any light shed on the situation or the documentary that I had seen years ago about these Iraqi scholars that came here pleading with our government to help them.
@@ -511,7 +511,7 @@ Oh, well, certainly in terms of rules of engagement. Again, whilst I can't say m
 Yes, well, of course, if we're attacked, but
 
 [01:15:44] Nick Pope:  
-But you
+But you know, actually-
 
 [01:15:45] Art Bell:  
 Again. I'm going to drag you into areas where you can't really respond. Again, I'm saying here comes some object moving at several times the speed of sound across your airspace. Now, you're going to try to identify that craft as friend or foe. If you cannot do so, then you're. I guess you're going to scramble jet aircraft that are going to give chase to this thing, and if it doesn't respond, no, I've got you in a place where you can't answer.

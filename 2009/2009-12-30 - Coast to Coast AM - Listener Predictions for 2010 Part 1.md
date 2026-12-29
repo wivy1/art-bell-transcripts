@@ -951,7 +951,13 @@ My name is Joe. I'm calling from Pittsburgh.
 Okay. All right.
 
 [01:08:26] Caller 19 (Joe):  
-I have a prediction for 2010. Of course. I always have crazy dreams. I'm not no expert at dreams. I've always been a prolific dreamer. And anytime I go to bed at night with a question, I always get answered. I was just listening to a past Coast to Coast. I can't remember who the guest was, but they were talking about a ghost and how a lot of times ghosts don't realize it when they're dead. And I went to bed that night wondering how can you not realize you're dead? And I got my answer. I ain't going to get into the details of how that dream happened, but I just know now. But last night when I went to bed, I said I want a prediction for 2010, and I got my dream, and it scared me. And I hope I get a bonk on this next year. But- and I hate to-
+I have a prediction for 2010.
+
+[01:08:29] Art Bell:  
+Of course.
+
+[01:08:31] Caller 19 (Joe):  
+I always have crazy dreams. I'm not no expert at dreams. I've always been a prolific dreamer. And anytime I go to bed at night with a question, I always get answered. I was just listening to a past Coast to Coast. I can't remember who the guest was, but they were talking about a ghost and how a lot of times ghosts don't realize it when they're dead. And I went to bed that night wondering how can you not realize you're dead? And I got my answer. I ain't going to get into the details of how that dream happened, but I just know now. But last night when I went to bed, I said I want a prediction for 2010, and I got my dream, and it scared me. And I hope I get a bonk on this next year. But- and I hate to-
 
 [01:09:12] Art Bell:  
 What should I write down?

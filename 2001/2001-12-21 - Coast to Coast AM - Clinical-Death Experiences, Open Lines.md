@@ -1636,10 +1636,10 @@ Whoa.
 But I didn't know I was dead at the time.
 
 [02:21:25] Art Bell:  
-What kind of thoughts did you have? I mean, if you're outside your body and you have conscious thought, you're certainly going to be thinking some, you know, pretty strange thoughts. I mean, I
+What kind of thoughts did you have? I mean, if you're outside your body and you have conscious thought, you're certainly going to be thinking some, you know, pretty strange thoughts. I mean-
 
-[02:21:39] Caller 16 (Diana):  
-Actually wasn't thinking anything at that time. I was just like, I don't know, I was just doing something, but it was without thinking about it. I don't know how to put it. It's like you know, you're just you're not attached. I just like. And you know how you sit down and eat a dinner. Well, you're not thinking about it, right?
+[02:21:38] Caller 16 (Diana):  
+I, I actually wasn't thinking anything at that time. I was just like, I don't know, I was just doing something, but it was without thinking about it. I don't know how to put it. It's like you know, you're just you're not attached. I just like. And you know how you sit down and eat a dinner. Well, you're not thinking about it, right?
 
 [02:22:02] Art Bell:  
 And it didn't feel weird. I mean, you didn't recognize what a bizarre situation you were in.

@@ -239,10 +239,10 @@ Yes.
 All right. On that DVD, on that PDF, and I'm speaking fast just for the sake of time. If you go down three paragraphs in Minnesota last year, that's 2004. Researchers at the Mayo Clinic created pigs with human blood flowing through their bodies.
 
 [00:35:20] Art Bell:  
-That's fact, I know.
+That's fact, I know, yes.
 
 [00:35:21] Michael Horn:  
-Yeah, darn specific, isn't it? Well, if you look at my page there, where I have the quote, and I've got to just bring it up myself so I can see it, we have from Meier, and this is from 1995. I downloaded first '98. It's in your book, Art, sitting on your shelf. Human animal hybrids, and it talks right there. Blah blah blah blah. So-called semi-humans, whom they will produce by crossing humans with pigs.
+That's pretty darn specific, isn't it? Well, if you look at my page there, where I have the quote, and I've got to just bring it up myself so I can see it, we have from Meier, and this is from 1995. I downloaded first '98. It's in your book, Art, sitting on your shelf. Human animal hybrids, and it talks right there. Blah blah blah blah. So-called semi-humans, whom they will produce by crossing humans with pigs.
 
 [00:35:48] Art Bell:  
 All right. Have you looked into who the Underground Video Inc. was?
@@ -503,7 +503,7 @@ Have you ever mentioned weather modification or weather control on your TV show 
 What I'll do is point out anomalies that show up within the satellite or radar imagery, because it becomes very easy to spot them once you know what to look for.
 
 [00:52:53] Art Bell:  
-Right, but you dare not actually say it.
+Right, but you dare not actually say it, do you?
 
 [00:52:56] Scott Stevens:  
 I just last month you point out square clouds, large square indentations,
@@ -1397,10 +1397,10 @@ To- Yeah, because that's the explanation you would like to come to. Is that ther
 This picture has under it October 17th, 2004, 2215 Zulu, 4:15 p.m. local, southeast Idaho slash northern Utah. And I'm telling you, folks, this one I absolutely buy. Something happened here. Now, Scott, is this are we seeing actual weather control here, or are we seeing an artifact of weather control?
 
 [01:43:14] Scott Stevens:  
-Either way, either way, the-
+Either way, either way, the effect is the same.
 
 [01:43:16] Art Bell:  
-Hard to know, huh?
+Hard, hard to know, huh?
 
 [01:43:17] Scott Stevens:  
 Yeah, it is hard, but you have to look at this.

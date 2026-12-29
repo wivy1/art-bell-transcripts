@@ -1648,10 +1648,10 @@ Given some time, if you ask me, and to come back tomorrow night with a solution 
 All right, fine. Then let's move on to the second one. Blacks and Hispanics and other races are intermarrying with whites. What would you do about that?
 
 [01:35:19] Caller 23 (Douglas):  
-It's a difficult situation when you have freedom. People have to be free to do what they want. Here's a way to handle that, though. The way to handle that is to correct a couple of the problems that our forefathers gave us, and actually they didn't give us this problem. You know, they're brighter than me. You correct that by turning this into a meritocracy rather than a democracy, and that is you allow people to vote by how intelligent they are, and that makes sense. Take somebody like I don't know somebody whose intelligence you admire, who's widely admired for their intelligence. Maybe they should get more votes than a person who is developmentally disabled. Wait
+It's a difficult situation when you have freedom. People have to be free to do what they want. Here's a way to handle that, though. The way to handle that is to correct a couple of the problems that our forefathers gave us, and actually they didn't give us this problem. You know, they're brighter than me. You correct that by turning this into a meritocracy rather than a democracy, and that is you allow people to vote by how intelligent they are, and that makes sense. Take somebody like I don't know somebody whose intelligence you admire, who's widely admired for their intelligence. Maybe they should get more votes than a person who is developmentally disabled or something.
 
-[01:35:58] Art Bell:  
-A minute, you're acting disabled. You didn't respond to my question. My question was, how do you stop the racial mixture that's going on?
+[01:35:57] Art Bell:  
+Wait, wait, wait, wait a minute, you're acting disabled. You didn't respond to my question. My question was, how do you stop the racial mixture that's going on?
 
 [01:36:06] Caller 23 (Douglas):  
 That is the way you stop it, because people will know that if they are not as bright, they won't be able to have as much say in the government. So they'll be disinclined to diminish their intelligence by marrying into an inferior race. Inferior race.
@@ -2744,10 +2744,10 @@ Rickets caused by vitamin D deficiency. If you have dark skin and you get too fa
 I'm aware of it.
 
 [02:29:17] Caller 40 (Elizabeth):  
-Also, doesn't
+Also, I mean, I-
 
-[02:29:18] Art Bell:  
-Seem to make any difference. It's not regarded that way by those who have managed to learn to hate on that basis.
+[02:29:17] Art Bell:  
+Doesn't, doesn't seem to make any difference. It's not regarded that way by those who have managed to learn to hate on that basis.
 
 [02:29:26] Caller 40 (Elizabeth):  
 Well, it's so ridiculous, isn't it? And the other ridiculous thing is this: Yahve, Yahwe, Yahwe. I'm reading from the dictionary here: Yahwe, Yahve, Jaw. Anyway, there's about eight ways to pronounce it. You know, they despise the Jews, but they not only worship a religion that was written or compiled at least by the Hebrews, but the word Yahwe is a made-up name. It's not even in the Bible. It was created, invented by masterminded Jews, and then.
@@ -2759,10 +2759,16 @@ If we spent one tenth the time trying to be productive, for example, going to sp
 You're absolutely right, and I've got one final thought. What is the opposite of the quickening, Art?
 
 [02:30:20] Art Bell:  
-A time machine to go back to 1955. The
+A time machine to go back to 1955.
 
 [02:30:23] Caller 40 (Elizabeth):  
-Opposite of the quickening is community. The opposite of the quickening, and I'm absolutely serious about this. This is my college major. The opposite of the quickening, you know, this apocalyptic rocket ride to Armageddon. The opposite of the quickening is community.
+The opposite of the quickening is community.
+
+[02:30:26] Art Bell:  
+Yeah.
+
+[02:30:26] Caller 40 (Elizabeth):  
+The opposite of the quickening, and I'm absolutely serious about this. This is my college major. The opposite of the quickening, you know, this apocalyptic rocket ride to Armageddon. The opposite of the quickening is community.
 
 [02:30:39] Art Bell:  
 Elizabeth, have you been reinstated, or you still banned in Portland?

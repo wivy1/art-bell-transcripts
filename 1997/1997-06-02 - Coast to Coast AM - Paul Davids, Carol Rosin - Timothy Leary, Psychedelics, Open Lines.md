@@ -130,10 +130,16 @@ Unfortunately, I don't have that information.
 That's because that is because, sir, it does not exist. I appreciate your call, and I'm not saying that for sure. We have not executed people who are innocent. We might have. I know of no such case. We might have. Anyway, I don't think I'd let that stop me. In other words, wondering about Mr. McVeigh's innocence, I don't think he's innocent, and I'm not prepared to sit here and go through each piece as the jury had the opportunity to do of evidence against McVeigh. It was very extremely damning, and a jury of 12 people, and the key word in any judgment like this, there are no absolutes. It is reasonable, 12 reasonable people concluded reasonably, the evidence presented suggested that there was a, There it was proven that this man committed mass murder against a one people. That is the system. Arguably, it is not perfect, but it certainly is reasonable. West of the Rockies, you're on the air. Good morning.
 
 [00:29:28] Caller 3:  
-Good morning, Art. Let me turn my radio down. Hold on. All right.
+Good morning, Art. Let me turn my radio down. Hold on.
 
 [00:29:30] Art Bell:  
-Thank you, everybody. Get your radio close by, so when you when I answer the phone, you can immediately turn it down. Yes. Where are you?
+All right. Thank you. Everybody, get your radio close by, so when you when I answer the phone, you can immediately
+
+[00:29:35] Caller 3:  
+Art?
+
+[00:29:35] Art Bell:  
+turn it down. Yes. Where, where are you?
 
 [00:29:37] Caller 3:  
 Las Vegas, Nevada.
@@ -1229,7 +1235,13 @@ And had ordered from Sandoz in Switzerland, the company that manufactured the dr
 Yes.
 
 [01:49:09] Paul Davids:  
-Stockpiling it the way they would chemical weapons. Yes. And or nuclear weapons. Now, Tim was of that time. He was not party to that, but that was something that was going on behind the scenes. The concept that perhaps these drugs could be a chemical warfare or a biological warfare agent. I don't think Tim had anything to do with spiriting away, hiding supplies. I don't think that was part of his modus operandi. If you ask me about Owsley, who was the famous illegal manufacturer of illegal acid, why, yes, I mean he provided you know acid in quantities that found its way across the country.
+Stockpiling it the way they would chemical weapons.
+
+[01:49:12] Art Bell:  
+Yes.
+
+[01:49:13] Paul Davids:  
+And or nuclear weapons. Now, Tim was of that time. He was not party to that, but that was something that was going on behind the scenes. The concept that perhaps these drugs could be a chemical warfare or a biological warfare agent. I don't think Tim had anything to do with spiriting away, hiding supplies. I don't think that was part of his modus operandi. If you ask me about Owsley, who was the famous illegal manufacturer of illegal acid, why, yes, I mean he provided you know acid in quantities that found its way across the country.
 
 [01:49:57] Art Bell:  
 So there may be such a stash somewhere.
@@ -2115,10 +2127,16 @@ So I've got you.
 Yeah. People should know that. In other words, you can go to RealAudio, to the RealAudio side or the AudioNet side, and start that running. And then, if you've got a powerful enough computer, capable of multitasking, you can come over to my website and you can see me at the same time. It must be really weird.
 
 [02:45:40] Caller 19:  
-Yeah, it's great though.
+Yeah, it's great though. Good work.
 
 [02:45:42] Art Bell:  
-Good work. Television on radio, huh? You bet. So, tell me, are the image, do the images seem clear to you?
+Television on radio, huh?
+
+[02:45:45] Caller 19:  
+You bet.
+
+[02:45:46] Art Bell:  
+So, tell me, are the image, do the images seem clear to you?
 
 [02:45:50] Caller 19:  
 Yeah, they actually are clear. I just tried to refresh it.
@@ -2457,7 +2475,19 @@ About the death penalty.
 Yes, sir.
 
 [03:00:05] Caller 23 (Marty):  
-I think most people are right to go ahead and trust that the jury realizes what important decision they have to make. I don't know if I'll ever know exactly what's going on, and I feel like you like there's something I'm missing, but the jury probably isn't. They've got as complete a story as anybody. That's right. They say he's guilty. I say kill him.
+I think most people are right to go ahead and trust that the jury realizes what important decision they have to make. I don't know if I'll ever know exactly what's going on, and I feel like you like there's something I'm missing, but the jury probably isn't.
+
+[03:00:21] Art Bell:  
+Well-
+
+[03:00:21] Caller 23 (Marty):  
+They've got as complete a story as anybody.
+
+[03:00:23] Art Bell:  
+That's right.
+
+[03:00:23] Caller 23 (Marty):  
+And they say he's guilty. I say kill him.
 
 [03:00:25] Art Bell:  
 I'm with you, friend. Thank you.
@@ -2751,7 +2781,13 @@ No.
 No.
 
 [03:12:32] Caller 28 (Rob):  
-I heard on the I don't have the numbers on it, but I heard on the TV earlier today someone was talking about everybody's talking about this subject, and someone was saying that there were 60 cases I think within the last 10 or 15 years of people who were wrongly accused were on death row and released. Well, because of the system.
+I heard on the I don't have the numbers on it, but I heard on the TV earlier today someone was talking about everybody's talking about this subject, and someone was saying that there were 60 cases I think within the last 10 or 15 years of people who were wrongly accused were on death row and released.
+
+[03:12:47] Art Bell:  
+Well-
+
+[03:12:48] Caller 28 (Rob):  
+Because of the system. So I guess-
 
 [03:12:49] Art Bell:  
 Oh, oh, oh! I see. To me, yes.

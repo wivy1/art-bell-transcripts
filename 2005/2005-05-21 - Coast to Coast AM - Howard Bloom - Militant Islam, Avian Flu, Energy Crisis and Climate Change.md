@@ -625,7 +625,13 @@ Yes, yes. All right, we're going to enter some pretty dangerous territory. It lo
 Oh, oh, oh. Okay, hang on. Let me find it for you because I've-
 
 [00:50:06] Art Bell:  
-Well, it's not necessary. I can read it. I can read it. "The problem with conspiracy think. We are picking at each other and fighting over which one of us caused 9/11. Our enemies within may threaten our freedom of speech, but the enemies without threaten our very life. Never argue with a shoplifter over what's in his pocket when there's a killer right behind you who's about to skewer you with his knife." Now that's an interesting statement. The whole 9/11 thing, in fact. Let us begin there. I'm having and have had for months now a big go around, Howard, with the 9/11 conspiracy crowd.
+Well, it's not necessary. I can read it. I can read it.
+
+[00:50:11] Howard Bloom:  
+Okay.
+
+[00:50:12] Art Bell:  
+"The problem with conspiracy think. We are picking at each other and fighting over which one of us caused 9/11. Our enemies within may threaten our freedom of speech, but the enemies without threaten our very life. Never argue with a shoplifter over what's in his pocket when there's a killer right behind you who's about to skewer you with his knife." Now that's an interesting statement. The whole 9/11 thing, in fact. Let us begin there. I'm having and have had for months now a big go around, Howard, with the 9/11 conspiracy crowd.
 
 [00:50:50] Howard Bloom:  
 What do you think of them?

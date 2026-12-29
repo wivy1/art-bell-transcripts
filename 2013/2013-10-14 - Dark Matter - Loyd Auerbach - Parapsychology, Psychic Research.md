@@ -238,7 +238,13 @@ Yeah, you know, maybe if we got everybody in the country so fed up with Congress
 Oh, don't tempt me! I haven't been doing recent experiments, but you know that that one's really tempting. And besides, I'd go too far, you know. I'd harm them or something.
 
 [00:26:27] Loyd Auerbach:  
-Well, you know, I think there certainly is a folklore of affecting the weather, and there be people who have ostensibly been able to do that. And the idea of going too far, I think, it really just depends. Getting a million people or millions of people together to do anything is an amazing achievement, anyway. Whether it's physically or just simply thinking about doing something, that's kind of an amazing thing. And you know, most people with ESP experiments tend to get a little bored after a while in PK experiments. So I think you'd probably end up with the same thing unless you kept on upping the ante in some way.
+Well, you know, I think there certainly is a folklore of affecting the weather, and there be people who have ostensibly been able to do that. And the idea of going too far, I think, it really just depends. Getting a million people or millions of people together to do anything is an amazing achievement, anyway. Whether it's physically or just simply thinking about doing something.
+
+[00:26:49] Art Bell:  
+True. That's true.
+
+[00:26:50] Loyd Auerbach:  
+That's kind of an amazing thing. And you know, most people with ESP experiments tend to get a little bored after a while in PK experiments. So I think you'd probably end up with the same thing unless you kept on upping the ante in some way.
 
 [00:27:04] Art Bell:  
 Plus, we don't even really know, or do we, Professor? Whether one person concentrating on something really hard has an equal effect, along you know, with say a million, right?
@@ -1915,7 +1921,13 @@ You know, people have communications from deceased loved ones all the time. I ha
 Well, I know they do surveys on this kind of thing from time to time. Are surveys beginning to show that attitudes are changing?
 
 [02:49:26] Loyd Auerbach:  
-Well, you know, the surveys have always shown that people have had a belief in this subject, and it goes up and down. It depends on the population that they're actually surveying for the time. But college-educated people tend to believe more in ESP than non-educated people, and which is an interesting thing in and of itself, considering
+Well, you know, the surveys have always shown that people have had a belief in this subject, and it goes up and down. It depends on the population that they're actually surveying for the time. But college-educated people tend to believe more in ESP than non-educated people, and-
+
+[02:49:43] Art Bell:  
+Wow.
+
+[02:49:44] Loyd Auerbach:  
+For- which is an interesting thing in and of itself, considering
 
 [02:49:47] Art Bell:  
 Yeah, yeah, that's wow, that's a definite wow. You would think

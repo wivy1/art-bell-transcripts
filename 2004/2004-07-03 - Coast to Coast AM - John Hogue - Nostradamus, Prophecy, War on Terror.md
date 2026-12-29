@@ -1486,7 +1486,13 @@ Is it? Well, okay. Is Iran? Is Iran on the list? I mean, is this only?
 I mean, I think the president in his first in his Axis of Evil speech is quite historic speech. He basically laid down the gauntlet, and it has a prophetic parallel too, because Nostradamus talked about three a triumvirate of nations that attacked the Western princes and kings. He spoke in 16th century terms. These Eastern kings allied and using subterfuge and secrecy uses words to make a long story short that sound like a 16th century man trying to describe a terrorist triumvirate of nations. I've been writing about that since 1994. Iran being one of the nations involved, North Korea being the other, and I thought it was very interesting where our president was actually somewhat fulfilling prophecies that were predicted for centuries ago. So it could very well be a triumvirate, and I think in his second term the president will hopefully use political pressure, but probably if has to, he will use military pressure in those areas. He's out to end what he believes are a triumvirate of terrorist nations, and if Nostradamus's prophecies are accurately interpreted in this issue, the East Kings of the East will tremble and soon be annihilated. It says in the Epistle to Henry the Second, this letter that Nostradamus wrote to his king in 1558, and then it brings forth the real bigger issue coming down the road, and that is the breakdown of a friendship between the great northern brothers who are not yet brothers. That's the riddle. He calls them friends by using a strange spelling of demi spelled demis, and he uses it like demi, but it's spelled like the Latin demis, which means to separate and to be divided in half, to divide. And if you get to know Nostradamus's strange languages over years, you realize that he's trying to say there's a link between these brothers of the north. He uses constellations in the northern hemisphere above their skies, and that would be America and Russia. America and Russia, and that they are that down the road they are undermined by a Barbare power. Now Barbare can mean Tripollian or Libyan, North African, and that can also mean Middle Eastern in Nostradamus in a greater extent. Terrorists from North Africa, something like that, could be applied as an interpretation. This is just the first stage. It's 27-year war, and especially where history is moving so fast right now. 27-year war in this day and age would be like a 270-year war in any other era.
 
 [02:23:05] Art Bell:  
-Absolutely, going to happen. All right, all right. A lot of people waiting. Wildcard line, you are on the air with John Hogue. Hi.
+Absolutely.
+
+[02:23:05] John Hogue:  
+A lot's going to happen.
+
+[02:23:07] Art Bell:  
+All right, all right. A lot of people waiting. Wildcard line, you are on the air with John Hogue. Hi.
 
 [02:23:12] Caller 9 (Lisa):  
 Hello.

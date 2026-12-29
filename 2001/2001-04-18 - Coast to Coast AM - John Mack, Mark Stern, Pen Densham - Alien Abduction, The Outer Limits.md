@@ -302,10 +302,10 @@ Well, I mean, the whole question of standards of living, does it depend on fossi
 That's about right.
 
 [00:55:36] John Mack:  
-I mean, we would have to take the lead in, you know, what would you say, in abstinence? You know, in sort of- with reducing our own addiction to consumption. I mean, but-
+I mean, we would have to take the lead in, you know, what would you say, in abstinence? You know, in sort of- with reducing our own addiction to consumption. I mean, I don't care-
 
 [00:55:52] Art Bell:  
-We're not. We're not leading, though, are we?
+But we're not. We're not leading, though, are we?
 
 [00:55:54] John Mack:  
 No, we're not. I mean, but I think it starts at home. We can't sort of broadcast what the rest of the world should do until we begin ourselves to take responsibility as leaders of some kind of sane behavior around consumption. I mean, I don't hear conservation as a big part of the environmental program of this country right now.
@@ -605,10 +605,10 @@ Yeah, KRMR. I listen to things like this, and I'm reminded of a book named "The 
 So, global warming absurd to you, right?
 
 [01:15:38] Caller 2:  
-Not absurd, not totally absurd, but I think that the jury's really still out, and the way that it's presented in mainstream media is that it's etched-in-stone fact, and I really think that your-
+Not absurd, not totally absurd, but I think that the jury's really still out, and the way that it's presented in mainstream media is that it's etched-in-stone fact, and I really think the jury's still out.
 
 [01:15:51] John Mack:  
-Actually, you know, actually, that's one of the areas around the environment that the scientists have pretty much closed ranks on and agreed without exception. I mean that there are controversial areas, but that's not one of them. And I think if we- if the polar ice caps really do melt and cities are flooded, I mean, that isn't just about, you know, having a different temperature.
+Well, actually, you know, actually, that's one of the areas around the environment that the scientists have pretty much closed ranks on and agreed without exception. I mean that there are controversial areas, but that's not one of them. And I think if we- if the polar ice caps really do melt and cities are flooded, I mean, that isn't just about, you know, having a different temperature.
 
 [01:16:15] Caller 2:  
 Okay. Well, I'd like to ask a question and make a third point vis-a-vis on global warming. On my second point, if the ocean levels rose, wouldn't that create a larger surface area of water on the planet? And wouldn't that larger surface area give off more water vapor and create more clouds, which would reflect light and cause more rain and cause the planet to cool? And then my last point-

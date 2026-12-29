@@ -863,19 +863,25 @@ Well, then, how sure are you that that all of what's happening right now, or wha
 Oh, I think everything in this reality is by our own minds. See, I've always said this: this is the world of the unreality. You know, I think Plato said it better than anyone. We're nothing more than the shadows on the wall of the cave. But we can also distort the shadows. We are what we think. People used to say, "Tell me what you eat, and I'll tell you what you are." I always say, "Tell me what you think, and I'll tell you what you are."
 
 [01:15:39] Art Bell:  
-Huh. How sure of these predictions are you and that's to ask
+Huh. How sure of these predictions are you? And that's to ask more-
 
 [01:15:47] Sylvia Browne:  
-More?
+Deadly sure.
 
 [01:15:47] Art Bell:  
 I beg your pardon.
 
 [01:15:48] Sylvia Browne:  
-Deadly sure,
+Deadly sure.
 
 [01:15:50] Art Bell:  
-Deadly sure. Yeah. So many times with psychic predictions, there's always a qualifier. You know that well. So and so may happen, or it could be.
+Deadly sure.
+
+[01:15:51] Sylvia Browne:  
+Yeah.
+
+[01:15:52] Art Bell:  
+So many times with psychic predictions, there's always a qualifier. You know that well. So and so may happen, or it could be.
 
 [01:16:00] Sylvia Browne:  
 No, I don't. I don't deal in that. I, you know, if I get on a road and I get on a, let's say a, you know, a streak. I. No one can defer me. I'm just like a bulldog.
