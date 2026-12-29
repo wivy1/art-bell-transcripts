@@ -47,7 +47,13 @@ Calling from WHAM Country up here in Western New York.
 Welcome.
 
 [00:24:40] Caller 1:  
-I just, you know, I just wanted a couple points on the energy pending energy crisis, President Bush's energy policy. The two concerns I had. The way I understand it was the drilling to be done in the Arctic Reserve. That all most or all of that oil was going to be sold overseas. And they were all fired up to pass that ability to drill in the Arctic Reserve, and it's not going to be used here in our nation.
+I just, you know, I just wanted a couple points on the energy pending energy crisis,
+
+[00:24:48] Art Bell:  
+Mm-hmm.
+
+[00:24:48] Caller 1:  
+Um, President Bush's energy policy. The two concerns I had. The way I understand it was the drilling to be done in the Arctic Reserve. That all most or all of that oil was going to be sold overseas. And they were all fired up to pass that ability to drill in the Arctic Reserve, and it's not going to be used here in our nation.
 
 [00:25:20] Art Bell:  
 Well, it's really strange the way the whole oil thing works. I mean, we ship oil from Alaska to Japan, which doesn't seem right, but I guess economically somehow it is. I mean, the whole world's oil market is as operates in sort of a strange way, and you can't think of it from our point of view here in the U.S. But sort of as a, I don't know, a world market.
@@ -512,7 +518,13 @@ Oh yes. Oh my goodness, yes, sir.
 Way back in the old days,
 
 [00:41:05] Art Bell:  
-I had I ran a bulletin board. I wrote a bulletin board. I wrote the code for a Commodore 64 bulletin board, and I had that up for years.
+I had- I, I ran a bulletin board. I-
+
+[00:41:09] Caller 10 (Danny):  
+Did you?
+
+[00:41:09] Art Bell:  
+I wrote a bulletin board. I wrote the code for a Commodore 64 bulletin board, and I had that up for years.
 
 [00:41:17] Caller 10 (Danny):  
 Really? Which one? You remember?

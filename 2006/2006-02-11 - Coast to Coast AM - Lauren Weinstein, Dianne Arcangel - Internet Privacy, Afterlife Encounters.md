@@ -272,7 +272,7 @@ Well, we already have, as I was mentioning, in the Xbox that's already has.
 I hear you. No, I'm talking. I'm talking about a DVD recorder, Blu-ray, ready to go.
 
 [00:21:01] Lauren Weinstein:  
-A recorder?
+Oh, a recorder?
 
 [00:21:02] Art Bell:  
 Oh yeah.

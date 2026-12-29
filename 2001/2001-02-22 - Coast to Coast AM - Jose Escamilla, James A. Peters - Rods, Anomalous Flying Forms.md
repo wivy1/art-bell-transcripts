@@ -2045,7 +2045,19 @@ No, both. I've got both of you on here now. Jose, are you the first one to disco
 Yes.
 
 [02:10:12] Art Bell:  
-Then you. So then you could be the father, the father of rods, right? And James, I guess you are the chief and first investigator, serious investigator of rods.
+Then you-
+
+[02:10:12] Jose Escamilla:  
+I'm the Rod Man.
+
+[02:10:13] Art Bell:  
+So then you could be the father-
+
+[02:10:14] Jose Escamilla:  
+The Rodfather.
+
+[02:10:15] Art Bell:  
+The father of rods, right? And James, I guess you are the chief and first investigator, serious investigator of rods.
 
 [02:10:23] Jose Escamilla:  
 Yeah. You know there had been other people. I guess you know Trevor James Constable had photographed objects, but he was more into the amoeba-looking things. He'd captured a couple of these rod objects, but he never elaborated into it. Not taking anything away from Trevor. I mean, he was back in '58, man.

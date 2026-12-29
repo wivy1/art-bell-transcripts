@@ -1144,7 +1144,13 @@ It could. All right. Well, I appreciate your theory. It's definitely weird. Defi
 All right.
 
 [01:12:16] Art Bell:  
-Hi there. Yes, sir.
+Hi there.
+
+[01:12:17] Caller 11:  
+Hello?
+
+[01:12:17] Art Bell:  
+Yes, sir.
 
 [01:12:18] Caller 11:  
 Can you hear me?
@@ -1966,10 +1972,10 @@ Tomorrow?
 Yeah. Sure, I can do that. All right. I'll look forward to your. I'll think of you as a rock man. All right.
 
 [01:43:47] Caller 16:  
-Rock man.
+Rock man. All right.
 
 [01:43:48] Art Bell:  
-All right. All right. Thank you. Okay. What do you folks think? That deserves a good 8 out of 10.
+All right. Thank you. Okay. What do you folks think? That deserves a good 8 out of 10.
 
 [01:45:24] Art Bell:  
 Well, as you can see, I'm doing weird tonight, and I'm definitely not disappointed. We've had some real winners thus far. What do you folks think, Tony? Anyway, it continues. If you think you qualify as an exceptionally weird person for one reason or another, I have my weird person line open since I'm going to be an official judge in a contest of this sort. I thought I might prepare, and there probably is no way to prepare for something like this. So anyway, that's what we're doing for whatever that's worth.

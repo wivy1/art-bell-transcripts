@@ -1636,7 +1636,13 @@ All right. It is perhaps a little early. It's such a pleasure having you on the 
 I would love to come back, Art. It's a delight to talk to you. It's been many years. It's great to hear your voice. I'm so glad you're back on the air. I wanted to give you that solidarity. I regard you as an old friend, a great broadcaster, and I'm so glad that you're back on the airwaves, sharing your wisdom.
 
 [02:57:49] Art Bell:  
-Thanks, buddy. We'll do it again. Okay. Good night.
+Thanks, buddy. We'll do it again.
+
+[02:57:51] Graham Hancock:  
+Okay.
+
+[02:57:51] Art Bell:  
+Good night.
 
 [02:57:52] Graham Hancock:  
 Good night.

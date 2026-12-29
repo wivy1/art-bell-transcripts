@@ -83,10 +83,10 @@ I think he was smoking something funny at the time.
 You know, there have been a lot of people who've suggested that any number of songs, including Sugar Town, for example, are drug references out of the '60s, sort of, you know, slightly hidden, but not that hidden.
 
 [00:09:33] Nancy Sinatra:  
-Yeah, Lee used to joke about that, that Sugar Town was his homage to LSD, but I don't know if that's true. You know, he used to put me on a lot,
+Yeah, Lee used to joke about that, that Sugar Town was his homage to LSD, but I don't know if that's true. You know, he used to put me on a lot, so I don't know.
 
 [00:09:47] Art Bell:  
-The way you two sang at the time. I don't think there would be anybody who would not imagine. You know, these two must be in love. Either that, or you just did a hell of a job of sounding that way.
+You know, the way you two sang at the time. I don't think there would be anybody who would not imagine. You know, these two must be in love. Either that, or you just did a hell of a job of sounding that way.
 
 [00:10:02] Nancy Sinatra:  
 Yeah, it was a very sexy combination.

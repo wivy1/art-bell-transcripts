@@ -211,7 +211,10 @@ In other words, it's probably like an automatic mechanism that kicks in as a cir
 You're aware, I'm sure, both of you, that even as an adult, it has been said to be possible to hypnotize somebody and to regress them all the way back to their own birth, and then occasionally into another life. Are you aware of that?
 
 [00:30:18] Nicole Sebastian:  
-Yes. Yes. Mm-hmm.
+Yes.
+
+[00:30:18] Michael Sebastian:  
+Yes. Mm-hmm.
 
 [00:30:20] Art Bell:  
 You believe it?

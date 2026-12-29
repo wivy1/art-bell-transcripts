@@ -286,7 +286,13 @@ And I think we're due to get results on the hair samples in Florida on Friday. A
 Yeah, I got you. Get that right. Okay. Well, thanks a lot, Art.
 
 [00:31:30] Art Bell:  
-All right, sir. Take care. And good morning. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning. Good evening. Yes, sir.
+All right, sir. Take care. And good morning. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
+
+[00:31:41] Caller 4:  
+Good evening.
+
+[00:31:42] Art Bell:  
+Yes, sir.
 
 [00:31:43] Caller 4:  
 Morning or whatever.
@@ -771,13 +777,13 @@ Sure. Say you still have your air purification units.
 Absolutely, absolutely.
 
 [00:49:35] Caller 8 (Marty):  
-Yeah, great. Yep, I work with them and good units. Anyway, listen to you all the time. Really enjoy the show. It's hot up here, and I can't believe.
+Yeah, great. Yep, I work with them and good units. Anyway, listen to you all the time. Really enjoy the show. It's hot up here, and I can't sleep.
 
 [00:49:45] Art Bell:  
 Yeah, it's hot down here too, sir. Where are you? Oh, how close to Chehalis are you?
 
 [00:49:50] Caller 8 (Marty):  
-Chehalis. Ah, boy, I'm guessing I'm about an hour and a half north. I'm adjacent to Anaconda.
+Chehalis. Ah, boy, I'm guessing I'm about an hour and a half north. I'm adjacent to Anacortes.
 
 [00:49:57] Art Bell:  
 All right, very good. I appreciate your call, sir. Thank you. Chehalis, Washington, is where the latest crop circle has appeared, and she's a winner. I mean, this is-it's hard to tell because I've got it on facts. I don't have a high-res picture of it. I suspect I will shortly. Please, somebody, anybody with a good aerial view here-it looks really interesting. Really interesting. God, where are these things? What are these things? East of the Rockies, you're on the air. Hi.
@@ -942,7 +948,13 @@ Sure.
 Take care. West of the Rockies, you're on the air. Hi.
 
 [00:54:34] Caller 11 (Scott):  
-Hello. Hello. Art, this is Scott from Redmond, Washington.
+Hello.
+
+[00:54:34] Art Bell:  
+Hello.
+
+[00:54:35] Caller 11 (Scott):  
+Art, this is Scott from Redmond, Washington.
 
 [00:54:37] Art Bell:  
 Well, hi, Scott.
@@ -3041,7 +3053,13 @@ Yeah.
 I'd love to interview him again. This is a guy who invented blue box, what's called blue box technology, which was a way of cheating the phone company. And he became sort of a legend in his own time. He did, and I don't know what happened to him. He was in Central California. My best guess, he's still there. He didn't really want to talk about it. I was doing a talk show in Central California at the time, and I thought, "Man, what a great interview to do!" And so I did, and it was a great success, unless you happen to work for the phone company.
 
 [02:23:36] Art Bell:  
-First-time caller line, you're on the air. Hi. Hello there. Yes. Yes, sir. Yes.
+First-time caller line, you're on the air. Hi. Hello there.
+
+[02:23:41] Caller 36 (Bob):  
+Yes. Art?
+
+[02:23:41] Art Bell:  
+Yes, sir. Yes.
 
 [02:23:43] Caller 36 (Bob):  
 This is Bob from Colton, Oregon.
@@ -4447,7 +4465,13 @@ Bye.
 Take care. Yeah, that that that works. First-time caller line, you're on the air. Hi.
 
 [03:10:28] Caller 53 (Russ):  
-Hi, Mr. Bell. Yes. This is Russ from KHOW country in Denver.
+Hi, Mr. Bell?
+
+[03:10:29] Art Bell:  
+Yes.
+
+[03:10:30] Caller 53 (Russ):  
+This is Russ from KHOW country in Denver.
 
 [03:10:33] Art Bell:  
 Yes, Russ. How are you doing?

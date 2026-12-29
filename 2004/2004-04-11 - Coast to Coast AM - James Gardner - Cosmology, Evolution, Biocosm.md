@@ -1514,7 +1514,13 @@ By the way, when we can take Crystal's eyes, are- well, she's already got them. 
 We may be able to, or at least get some get a whole lot better strategies for dealing with it.
 
 [01:55:23] Art Bell:  
-We'd roughly be on that road by then, though, when we can actually change eye color. Yes. Okay. Wildcard line, you're on the air with James Gardner. Hi,
+We'd roughly be on that road by then, though, when we can actually change eye color.
+
+[01:55:25] James Gardner:  
+We would hope so, yes.
+
+[01:55:26] Art Bell:  
+Yes. Okay. Wildcard line, you're on the air with James Gardner. Hi,
 
 [01:55:31] Caller 14 (Daniel):  
 Is that me?

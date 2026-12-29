@@ -2630,7 +2630,19 @@ Thank you.
 Got a full line of people who would like to ask you a question. It's been a very interesting time with the callers, hasn't it?
 
 [03:12:35] Gary E. Schwartz:  
-It's been wonderful. Just by the way, before we begin, you know, one of the thoughts that occurred to me is that you've never done a show where we've talked about the whole energy systems approach and all the science about measuring electromagnetic signals from the body and all of its implications for healing and the like. And if you'd like to do that, focusing on those kinds of things rather than these topics, I mean, it would be very nice to continue the conversation.
+It's been wonderful. Just by the way, before we begin, you know, one of the thoughts that occurred to me is that you've never done a show where we've talked about the whole energy systems approach and all the science about measuring electromagnetic signals from the body and all of its implications-
+
+[03:12:53] Art Bell:  
+No, we have not.
+
+[03:12:53] Gary E. Schwartz:  
+For healing and the like.
+
+[03:12:54] Art Bell:  
+We have not.
+
+[03:12:55] Gary E. Schwartz:  
+And if you'd like to do that, focusing on those kinds of things rather than these topics, I mean, it would be very nice to continue the conversation.
 
 [03:13:02] Art Bell:  
 By all means, yes, indeed. All right, here we go. West of the Rockies, you're on the air with Dr. Schwartz. Hi.

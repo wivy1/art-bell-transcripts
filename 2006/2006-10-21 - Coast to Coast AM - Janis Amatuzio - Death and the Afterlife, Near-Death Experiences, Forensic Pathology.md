@@ -757,7 +757,13 @@ Well, yeah, it's not a line you can cross just a little.
 That's right.
 
 [01:10:48] Art Bell:  
-Now let's see how far across the line you really do go. Have you come to believe, Doctor, that there is a conscious existence after death?
+Now let's see how far across the line you really do go.
+
+[01:10:52] Janis Amatuzio:  
+Mm-hmm.
+
+[01:10:53] Art Bell:  
+Have you come to believe, Doctor, that there is a conscious existence after death?
 
 [01:11:00] Janis Amatuzio:  
 That is true for me, and I'm picking my words very carefully. That is true for me, and one of the most important things I say to my audiences, to the people I speak to, is, you know the most important thing is to come to your own truth about this, come to your own belief. It is more important to me that people learn to trust themselves, to listen to their own feelings. I don't care whether they agree with me or not, and I'm really careful because I know as an MD, as a forensic pathologist, what I say is listened to. But I think it's really important that you and our listeners realize that it doesn't matter what I say. Everybody has to arrive at their own truth about this because dying is a journey we take alone, and I have the strong sense that our beliefs, our hopes, beliefs, our knowing, do shape our experience after death, much like our thoughts and beliefs and knowings shape our lives before death. My absolute feeling is that life goes on. I am not arrogant enough to say I know exactly how it goes on, but I do have the sense that we as whatever part of human beings we are, our spirits, our minds, something goes on.
@@ -1378,7 +1384,25 @@ Hi. I just wanted to tell you a few things that happened after my husband passed
 Yeah.
 
 [02:28:18] Caller 19 (Nancy):  
-This was four years ago, and we had a lot of people at the house. He passed away on a Thursday. This was a Saturday, and after most of the people left, I had a dog I had to put away because he gets would get excitable. And I took him outside and we walked around outside for a while. And everything was quiet, and all of a sudden, this bird started singing. Now my husband and I were bird feeders. We fed the birds, and I had never heard anything like this in my life. I mean, it wasn't a continuous or it wasn't a repetitive.
+This was four years ago, and we had a lot of people at the house. He passed away on a Thursday. This was a Saturday, and after most of the people left, I had a dog I had to put away because he gets would get excitable. And I took him outside and we walked around outside for a while. And everything was quiet, and all of a sudden, this bird started singing.
+
+[02:28:47] Janis Amatuzio:  
+Mm-hmm.
+
+[02:28:47] Caller 19 (Nancy):  
+Now my husband and I were bird feeders. We fed the birds,
+
+[02:28:51] Janis Amatuzio:  
+Mm.
+
+[02:28:52] Caller 19 (Nancy):  
+and I had never heard anything like this in my life.
+
+[02:28:56] Janis Amatuzio:  
+Ah.
+
+[02:28:56] Caller 19 (Nancy):  
+I mean, it wasn't a continuous or it wasn't a repetitive.
 
 [02:29:03] Janis Amatuzio:  
 Uh huh.
@@ -1396,7 +1420,13 @@ And I just had something. It just went through me. It hit me that this was him t
 Really?
 
 [02:29:37] Caller 19 (Nancy):  
-Yes. And then my youngest daughter had gone home. She was engaged to be married in a couple months. She called me up later that evening to find out how I was doing, and she told me she said, "Mom, I have some things I have to tell you that happened." She said one of them has to do with a bird. And she said the other thing. And I said, "just a minute. Is the other thing a penny?" And she said, "yes." Just well, she said they were her and her fiance were standing out on the doorstep out in the backyard, and she had had a shower, wedding shower, and had this new mat she had put out there, and they were standing there. And she said this bird was making a real racket above them. She said it was almost like it was trying to get their attention. And she said they looked up, and it was just a blackbird sitting up there, but it just carried on. And she said they looked up at it, and it sat there for a couple of seconds, and then flew away. And then she looked down on the mat, and she said, "Her fiance had smoked a cigarette, and some ashes fell on the mat. She brushed them away, and walked out in the yard a bit. Came back and looked down. There was a penny laying on the mat."
+Yes. And then my youngest daughter had gone home. She was engaged to be married in a couple months. She called me up later that evening to find out how I was doing, and she told me she said, "Mom, I have some things I have to tell you that happened." She said one of them has to do with a bird. And she said the other thing. And I said, "just a minute. Is the other thing a penny?" And she said, "yes." Just well, she said they were her and her fiance were standing out on the doorstep out in the backyard, and she had had a shower, wedding shower, and had this new mat she had put out there, and they were standing there. And she said this bird was making a real racket above them.
+
+[02:30:27] Janis Amatuzio:  
+Uh huh.
+
+[02:30:28] Caller 19 (Nancy):  
+She said it was almost like it was trying to get their attention. And she said they looked up, and it was just a blackbird sitting up there, but it just carried on. And she said they looked up at it, and it sat there for a couple of seconds, and then flew away. And then she looked down on the mat, and she said, "Her fiance had smoked a cigarette, and some ashes fell on the mat. She brushed them away, and walked out in the yard a bit. Came back and looked down. There was a penny laying on the mat."
 
 [02:31:01] Art Bell:  
 That's an amazing story. Oh, that it would happen to two simultaneously like that. And I've always I felt there was some connection, Doctor. And this is really getting out there between birds, and it seems like they're messengers or harbingers, or they tell you something about death that has just occurred, or will is about to occur. I don't know. There's something about birds.

@@ -1150,7 +1150,7 @@ Well, I was thinking of consciousness as almost a synonym for soul. That there, 
 Absolutely.
 
 [01:55:01] Brian L. Weiss:  
-And so, of course, they seem to have that characteristic. So, they go on too. And I don't know that much about animal souls, or whether we come back as animals. I don't find that in my research, but I know that's an Eastern concept. It could be perhaps that we just don't remember lifetimes as animals, because maybe there's no cross-species memory. I don't know, but it's certainly fascinating that so many people do describe meeting loved animals, pets usually.
+And so, of course, they seem to have that characteristic. So, they go on too. And I don't know that much about animal souls, or whether we come back as animals. I don't find that in my research, but I know that's an Eastern concept. It could be perhaps that we just don't remember lifetimes as animals, because maybe there's no cross-species memory. I don't know, but it's certainly fascinating that so many people do describe meeting loved animals, pets usually, on the other side.
 
 [01:55:31] Art Bell:  
 Well, they do that, and you must be right about the other because you haven't run in, and I've never heard of anybody else running into, you know, a sudden memory of I don't know, I don't know, having fur, you know, leading an entirely different kind of life.

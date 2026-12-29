@@ -762,8 +762,8 @@ Oh yes, yes, we have a great lineup of guests coming. But you know, I really can
 [00:40:12] Caller 9 (Matt):  
 Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or do you have plans to maybe get him on in the future?
 
-[00:40:21] Art Bell:  
-Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's coming.
+[00:40:20] Art Bell:  
+No. Yes. I have plans. Yes, but you know, I can't tell you when. But yes, he's coming.
 
 [00:40:31] Caller 9 (Matt):  
 Well, sure. Great to have you back on, Art, and thanks for taking my call.
@@ -952,7 +952,13 @@ Can you hold on during our break?
 Going back now to our caller. Hello there. You were telling us you had made a deal with the devil, right?
 
 [00:46:35] Caller 12:  
-Yes. Okay. Anyway, 18 years ago, actually, on September 27, it'll be 18 years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
+Yes.
+
+[00:46:38] Art Bell:  
+Okay.
+
+[00:46:38] Caller 12:  
+Anyway, 18 years ago, actually, on September 27, it'll be 18 years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
 
 [00:47:37] Art Bell:  
 Well,
@@ -2513,16 +2519,22 @@ Just wanted to tell you, I did cut a deal. Not going into specifics.
 Oh, this must be MV.
 
 [01:43:35] Caller 29 (James):  
-No,
+No.
 
 [01:43:35] Art Bell:  
-No. Oh, I'm sorry.
+No.
+
+[01:43:35] Caller 29 (James):  
+No.
+
+[01:43:36] Art Bell:  
+Oh, I'm sorry.
 
 [01:43:36] Caller 29 (James):  
 No, I'm from a
 
 [01:43:38] Art Bell:  
-A little inside-
+A little inside humor.
 
 [01:43:39] Caller 29 (James):  
 Ohio.

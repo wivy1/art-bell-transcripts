@@ -2206,10 +2206,16 @@ You don't have that handy, do you?
 I still got the tape, but it's you know I've played it over and over so much, and I tried I've tried using like a Cool Edit technique to clean it up, and I don't know how to do it. It seems pretty complicated, and I wanted to. I'm glad I gave these. You gave up these people's email address because I want to get more information.
 
 [02:37:13] Art Bell:  
-All right. Well, that's the way to do it. Thank you very much for that story, boy. That's interactive, contemporary, and frightening. You're good looking too. Like he's just hanging there by his the picture on his grave. Oh man. East of the Rockies, you're on the air with the GIS Group. Hello. Yes.
+All right. Well, that's the way to do it. Thank you very much for that story, boy. That's interactive, contemporary, and frightening. You're good looking too. Like he's just hanging there by his the picture on his grave. Oh man. East of the Rockies, you're on the air with the GIS Group. Hello.
+
+[02:37:31] Caller 14:  
+Yes?
+
+[02:37:32] Art Bell:  
+Yes.
 
 [02:37:32] Caller 14:  
-Yes. I'm from Oklahoma. I'm an American Indian.
+I'm from Oklahoma. I'm an American Indian.
 
 [02:37:36] Art Bell:  
 Yes, sir.

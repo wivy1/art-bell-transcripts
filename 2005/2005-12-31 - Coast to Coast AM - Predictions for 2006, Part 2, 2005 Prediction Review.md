@@ -1059,10 +1059,16 @@ No, I'm not.
 Yes, you are.
 
 [00:50:45] Caller 18 (Patty):  
-Was your voice, please?
+I swear to God it was your voice. Please, please.
 
 [00:50:46] Art Bell:  
-No, no, no, no, no, no. What? No, no. We're doing predictions for 2006. I know. Not who's your daddy.
+No, no, no, no, no, no. What? No, no. We're doing predictions for 2006.
+
+[00:50:50] Caller 18 (Patty):  
+I know. I know.
+
+[00:50:52] Art Bell:  
+Not who's your daddy.
 
 [00:50:54] Caller 18 (Patty):  
 All right, my prediction 2006 from the Satanic feminist: Mexico will go to war over our border fence. We will continue to insist that it needs to be built. They will try diplomatic measures first, and I believe that I think it'll go to a bloody conflict. It'll be short-lived, but I think it'll be very bloody, and it'll rock everybody. It'll rock our entire hemisphere.

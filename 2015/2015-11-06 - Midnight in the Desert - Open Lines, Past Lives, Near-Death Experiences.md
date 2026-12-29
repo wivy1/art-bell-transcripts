@@ -732,10 +732,10 @@ Art?
 Art indeed.
 
 [00:45:06] Caller 10:  
-Hey, I started listening to you. Well, actually, watching you in 2000 with your show with Ramona on TV here in Pahrump.
+Hey, I started listening to you. Well, actually, watching you in 2000 with your show with Ramona on TV here in Pahrump, and now I'm listening-
 
 [00:45:14] Art Bell:  
-I no wait wait. Ramona and I never ever did a show here in Pahrump, so I appreciate the fact that you like the show. There is a couple that does a show or did a show some years ago. I don't know if they still do, but that wasn't me.
+I, I, no, wait, wait. Ramona and I never ever did a show here in Pahrump, so I appreciate the fact that you like the show. There is a couple that does a show or did a show some years ago. I don't know if they still do, but that wasn't me.
 
 [00:45:38] Caller 10:  
 Oh well, I'm sorry I mistook you for that.
@@ -1371,13 +1371,13 @@ This came to mind: two six-foot-tall mirrors that were 4 feet wide.
 Yes.
 
 [01:11:59] Caller 20:  
-And I kind of mark I'd mark the sun, and then I'd angle the light from the sun at the tail of the chemtrail, which erased it like if you're erasing something with a pencil eraser.
+And I kind of mark I'd mark the sun, and then I'd angle the light from the sun at the tail of the chemtrail, which erased it like if you're erasing something with a pencil eraser. And, uh, it worked. A day-
 
 [01:12:09] Art Bell:  
-And that is pretty cool.
+That is pretty, pretty cool.
 
 [01:12:12] Caller 20:  
-It was. It was a day later. A navy biplane buzzed the house about 300 feet over my house.
+It was. It was. A day later, a navy biplane buzzed the house about 300 feet over my house.
 
 [01:12:18] Art Bell:  
 Yeah, how could you be sure? Might I ask, please? How are you sure that you're on the chemtrail? That you've got the mirrors positioned properly so that your beam is hitting the chemtrail?

@@ -8,7 +8,19 @@
 And there he is.
 
 [00:00:02] Caller 1:  
-Well, yeah, there he is. Well, I didn't know. Well, somewhere along the line, he got back on the bus also. But we wound up talking to each other again. And so, you know, I didn't think nothing much. Well, I thought, well, you know, hey, how bizarre! That was kind of weird that I happened to meet up. No, it's not. It's not that weird. No, no. Well, wait, wait for this one. So I'm in a about a week and a half after that. After you know, I reached my destination. I was walking out of a pizza parlor in Nampa, Idaho, and as I was walking out, he was walking in. Now that's weird.
+Well, yeah, there he is. Well, I didn't know. Well, somewhere along the line, he got back on the bus also. But we wound up talking to each other again. And so, you know, I didn't think nothing much. Well, I thought, well, you know, hey, how bizarre! That was kind of weird that I happened to meet up with this guy.
+
+[00:00:21] Art Bell:  
+No, it's not. It's not that weird.
+
+[00:00:22] Caller 1:  
+No, no? Well, wait, wait for this one.
+
+[00:00:25] Art Bell:  
+Yeah.
+
+[00:00:25] Caller 1:  
+So I'm in a- about a week and a half after that. After you know, I reached my destination. I was walking out of a pizza parlor in Nampa, Idaho, and as I was walking out, he was walking in. Now that's weird.
 
 [00:00:43] Art Bell:  
 Well, I guess it is. I mean, did you come back to Nampa?
@@ -1048,7 +1060,19 @@ We're all going to be really paying close attention because-
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:52:21] Richard C. Hoagland:  
-So Oberg does this, NASA shoots back and says he's crazy, he's a wacko, nothing's true. Then the Young Report is published, proving that there were major management problems at JPL, and then Dan Goldin goes to JPL, gives a speech where he tells us, and you can go to our website and look at `enterprisemission.com`, that none other than the chief spook, the chief black ops intelligence agent of the United States, Admiral Bobby Inman, for an untold period of time has been heading a oversight committee at Caltech, basically sitting on JPL. What in the world is an intel agent doing, telling a civilian space program what to do? So they keep secrets. Well, that's the idea. You keep secrets. We have been saying for 20 years, folks, that there are huge secrets on Mars at a place called Cydonia, that the intelligence agencies do not want you to know because they don't think, among other things, you can handle it. And people look at me and they kept saying, Hoagland, you're crazy, you're crazy. Well, what is Bobby Inman doing, sitting on an oversight committee for JPL in the midst of all this? We were trying through this program, through this incredibly attuned and sharp audience, and I have many reasons to say that, but I don't have time to get into them. We have been watching carefully what's going on in Washington vis-a-vis Senator John McCain and the Congressional Senate Committee overseeing NASA, which, because of the faxes and emails and letters and phone calls from this audience, suddenly has stepped up to the plate and talked about much closer oversight of NASA in the wake of these two incredibly embarrassing failures.
+So Oberg does this, NASA shoots back and says he's crazy, he's a wacko, nothing's true. Then the Young Report is published, proving that there were major management problems at JPL, and then Dan Goldin goes to JPL, gives a speech where he tells us, and you can go to our website and look at `enterprisemission.com`, that none other than the chief spook, the chief black ops intelligence agent of the United States, Admiral Bobby Inman, for an untold period of time has been heading a oversight committee at Caltech, basically sitting on JPL. What in the world is an intel agent doing, telling a civilian space program what to do? So we can draw-
+
+[00:53:02] Art Bell:  
+Well, they keep, they keep secrets.
+
+[00:53:05] Richard C. Hoagland:  
+Yeah, but that's the idea. You keep secrets.
+
+[00:53:06] Art Bell:  
+Yeah.
+
+[00:53:07] Richard C. Hoagland:  
+We have been saying for 20 years, folks, that there are huge secrets on Mars at a place called Cydonia, that the intelligence agencies do not want you to know because they don't think, among other things, you can handle it. And people look at me and they kept saying, Hoagland, you're crazy, you're crazy. Well, what is Bobby Inman doing, sitting on an oversight committee for JPL in the midst of all this? We were trying through this program, through this incredibly attuned and sharp audience, and I have many reasons to say that, but I don't have time to get into them. We have been watching carefully what's going on in Washington vis-a-vis Senator John McCain and the Congressional Senate Committee overseeing NASA, which, because of the faxes and emails and letters and phone calls from this audience, suddenly has stepped up to the plate and talked about much closer oversight of NASA in the wake of these two incredibly embarrassing failures.
 
 [00:53:58] Art Bell:  
 Wanting, we've been certainly slamming them with faxes and emails, trying to get more photographs of Cydonia, and here, out of absolutely nowhere, gets released. How many photographs?

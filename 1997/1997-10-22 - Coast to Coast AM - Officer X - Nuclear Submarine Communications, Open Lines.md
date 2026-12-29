@@ -36,7 +36,13 @@ No, the submarine service is all volunteers. All volunteers. Unique branches of 
 How long? How long would you go out for?
 
 [00:08:16] Officer X:  
-Patrols typically last three months. They can extend. The patrol in question, and I'll talk to you about later, lasted over five months, and it was the longest patrol that I was on. Later, when I served on board a fast attack submarine, the USS Dallas, they make what are called Med runs or missions to the Mediterranean, and those can last seven, eight, nine months, sometimes even a year. So you're not, you know, underwater or, you know, even necessarily actively engaged that entire time.
+Patrols typically last three months. They can extend. The patrol in question, and I'll talk to you about later, lasted over five months, and it was the longest patrol that I was on. Later, when I served on board a fast attack submarine, the USS Dallas, they make what are called Med runs or missions to the Mediterranean, and those can last seven, eight, nine months, sometimes even a year.
+
+[00:08:45] Art Bell:  
+Wow.
+
+[00:08:45] Officer X:  
+So you're not, you know, underwater or, you know, even necessarily actively engaged that entire time.
 
 [00:08:51] Art Bell:  
 That was on the Dallas.
@@ -174,7 +180,13 @@ Los Angeles class submarines could also carry. Forgive me here. I'll have to rem
 Uh-huh.
 
 [00:18:29] Officer X:  
-And I believe the Los Angeles class submarines could carry as many as four of those, and those could be armed with conventional warheads. And more likely, they were normally armed with nuclear warheads. And in actuality, one of the reasons why, in fact, the primary reason why I left the service was because, after the incident that we'll discuss later, I was questioned by one of my superior officers who basically posed the question: Did I believe in the mission of the United States Nuclear Navy, which was basically to retaliate against you know the Russian government in the event of a nuclear war? And the inclusion of weapons like the Tomahawk cruise missile with nuclear capability is one of the reasons why I left the service.
+And I believe the Los Angeles class submarines could carry as many as four of those, and those could be armed with conventional warheads. And more likely, they were normally armed with nuclear warheads.
+
+[00:18:44] Art Bell:  
+Mm-hmm.
+
+[00:18:44] Officer X:  
+And in actuality, one of the reasons why, in fact, the primary reason why I left the service was because, after the incident that we'll discuss later, I was questioned by one of my superior officers who basically posed the question: Did I believe in the mission of the United States Nuclear Navy, which was basically to retaliate against you know the Russian government in the event of a nuclear war? And the inclusion of weapons like the Tomahawk cruise missile with nuclear capability is one of the reasons why I left the service.
 
 [00:19:16] Art Bell:  
 All right, I want to explore that. We're at the bottom of the hour. Take it easy. We've got several minutes break, and this is going to be a very interesting point to pick back up on, isn't it? I wonder how you would have answered that question, and we'll contemplate what the question really means when we come back. From the high desert, this is Coast to Coast AM.
@@ -815,7 +827,13 @@ Oh, I doubt that. I'm sure they contacted him.
 Yeah.
 
 [01:18:38] Caller 3:  
-Because when you're an officer, I'm pretty sure you don't you're you can be called back at any time. Like when a enlisted guy finishes his tour of duty, he's out. But an officer, you know, their ID cards say indefinite for the expiration date. So yeah, he's still susceptible to UCMJ, just like as if he was an active duty personnel.
+Because when you're an officer, I'm pretty sure you don't you're you can be called back at any time. Like when a enlisted guy finishes his tour of duty, he's out. But an officer, you know, their ID cards say indefinite for the expiration date.
+
+[01:18:54] Art Bell:  
+Mm-hmm.
+
+[01:18:54] Caller 3:  
+So, uh, yeah, he's, he's still susceptible to UCMJ, just like as if he was an active duty personnel.
 
 [01:19:00] Art Bell:  
 On the other hand, what he described was pretty damn scary. If it occurred, and I frankly believe every word that he said.

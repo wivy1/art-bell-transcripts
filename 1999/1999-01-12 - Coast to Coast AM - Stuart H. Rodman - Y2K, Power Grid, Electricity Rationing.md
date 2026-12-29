@@ -1448,13 +1448,25 @@ Exactly.
 Yeah, right.
 
 [01:15:06] Stuart H. Rodman:  
-That's in the early stages of that goes after the advisory. In order to bring demand down, the first line of response is to, for the electric companies, to take advantage of those contractual grants and start turning people's power, start turning people's substantive devices down.
+That's in the early stages of that goes after the advisory. In order to bring demand down, the first line of response is to, for the electric companies, to take advantage of those contractual grants.
 
-[01:15:23] Art Bell:  
+[01:15:18] Art Bell:  
+And start turning people's power-
+
+[01:15:20] Stuart H. Rodman:  
+Start turning people's-
+
+[01:15:20] Art Bell:  
+Consumptive devices down.
+
+[01:15:22] Stuart H. Rodman:  
 Right. Now, that of course is consensual.
 
-[01:15:24] Stuart H. Rodman:  
-Yes. And they also have another. They have interrupted service, which is another concept. That's where, for the most part, industrial customers who have their own independent power generating equipment, you know, standalone generators and so forth, backup provisions will then be shut off. They'll be cut off from the grid because they've agreed to allow this to happen, knowing that they have capacity of their own, which will get them through for some period of time. So that would be the next step in the alert. They'll cut them off if it should be necessary to do so. If demand continues to rise,
+[01:15:24] Art Bell:  
+Yes.
+
+[01:15:25] Stuart H. Rodman:  
+And they also have another. They have interrupted service, which is another concept. That's where, for the most part, industrial customers who have their own independent power generating equipment, you know, standalone generators and so forth, backup provisions will then be shut off. They'll be cut off from the grid because they've agreed to allow this to happen, knowing that they have capacity of their own, which will get them through for some period of time. So that would be the next step in the alert. They'll cut them off if it should be necessary to do so. If demand continues to rise,
 
 [01:16:06] Art Bell:  
 Yes,
@@ -2741,7 +2753,13 @@ Here I am, and here's an interesting piece of email. Hey Art, you used to be a d
 Hello.
 
 [02:34:50] Art Bell:  
-Hello. Yes. Welcome.
+Hello.
+
+[02:34:50] Caller 19 (Terry):  
+Yes.
+
+[02:34:51] Art Bell:  
+Welcome.
 
 [02:34:52] Caller 19 (Terry):  
 Is this Art Bell?

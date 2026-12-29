@@ -1309,6 +1309,12 @@ Now, what's astonishing to me is how damn artificial this looks. It has a rectil
 [01:15:57] Art Bell:  
 Actually, they do look that way. Yeah.
 
+[01:15:58] Richard C. Hoagland:  
+Yeah.
+
+[01:15:59] Art Bell:  
+Uh-huh.
+
 [01:15:59] Richard C. Hoagland:  
 Now, Malin said that his two criteria. I mean, this was years ago in the Washington Post after we held our first press conference in 1988. He told the Washington Post that he would only accept the idea of artificiality on Mars if he, one, could see repeating rectilinear geometry.
 
@@ -2849,7 +2855,13 @@ For example, Richard, people who believe in reincarnation lately have been telli
 Would it surprise you? I've met people who claim the reverses happen, and they have come here from other places over the years of this.
 
 [02:43:06] Art Bell:  
-No, I've talked to some of those same people, Richard. Believe me. East of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello. Yes, hello.
+No, I've talked to some of those same people, Richard. Believe me. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+
+[02:43:15] Caller 7 (Mario):  
+Hello.
+
+[02:43:15] Art Bell:  
+Hello. Yes, hello.
 
 [02:43:16] Caller 7 (Mario):  
 Hi, I'm calling from Niagara Falls, New York. My name is Mario, and I'm listening to you on WBEN 930 AM.
@@ -2918,7 +2930,13 @@ Are you there, caller?
 Yeah.
 
 [02:45:00] Art Bell:  
-Hello. Yes. Go ahead. Please continue.
+Okay.
+
+[02:45:00] Caller 8 (Bob):  
+Hello?
+
+[02:45:01] Art Bell:  
+Yes. Go ahead. Please continue.
 
 [02:45:03] Caller 8 (Bob):  
 Yeah, I took out Bucky Fuller on this guy's yacht, Serona, this boat in San Francisco Bay, and that was right after he did a seminar on tetrahedrons.

@@ -1174,7 +1174,13 @@ Wildcard line, you're on the air with Preston Nichols. Hello.
 Yes, my name is Charlie. I've had two quick questions for you, sir. The first thing is on time travel. Einstein was asked the question on time travel once, and he brought up a very interesting situation, saying that if you were to travel back in time and prevent yourself from being born, you would create an absurdity because you already exist. And since absurdities don't exist in science, doesn't that mean that time travel, as far as going backwards, is impossible?
 
 [00:58:27] Preston Nichols:  
-Not impossible. It's just you become part of history. And you really can't affect history because you become part of it.
+Not impossible. It's just you become part of history.
+
+[00:58:31] Caller 5 (Charlie):  
+Mm-hmm.
+
+[00:58:31] Preston Nichols:  
+And you really can't affect history because you become part of it.
 
 [00:58:36] Caller 5 (Charlie):  
 Wouldn't you have to? Wouldn't it mean that there would have to be almost two different? Is it possible that there might be two realities, parallel realities?
@@ -1388,13 +1394,31 @@ And now I'm 28 years old, and I'm intelligent. I know for a fact that I've got a
 You're not the only one.
 
 [01:08:08] Caller 8:  
-Yeah. No, I'm from Suffolk County. I'm from Huntington, and I moved in. It was July of '81, of '91 rather. July of '91, I moved from Suffolk County. I moved into Elmont in Nassau. That was where I had.
+Yeah. No, I'm from Suffolk County. I'm from Huntington.
+
+[01:08:12] Preston Nichols:  
+Mm-hmm.
+
+[01:08:13] Caller 8:  
+And I moved in. It was July of '81, of '91 rather. July of '91, I moved from Suffolk County. I moved into Elmont in Nassau.
+
+[01:08:22] Preston Nichols:  
+Mm-hmm.
+
+[01:08:23] Caller 8:  
+That was where I had-
 
 [01:08:24] Preston Nichols:  
-We call Suffolk County and Nassau County.
+We call Suffering County and Nauseous County.
 
 [01:08:27] Caller 8:  
-Yeah, that was where I first started listening to political commentary on talk radio. After that, I moved to New Orleans, and I really started to get involved. I started to know what was going on.
+Yeah, that was where I first started listening to political commentary on talk radio.
+
+[01:08:33] Preston Nichols:  
+Mm-hmm.
+
+[01:08:35] Caller 8:  
+After that, I moved to New Orleans, and I really started to get involved. I started to know what was going on.
 
 [01:08:42] Preston Nichols:  
 Well, what's the question?

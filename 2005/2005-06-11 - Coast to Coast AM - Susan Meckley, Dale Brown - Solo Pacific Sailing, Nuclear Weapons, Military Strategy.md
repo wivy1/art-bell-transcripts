@@ -496,7 +496,13 @@ This is Brooke. I'm calling from Newport, Rhode Island.
 And what was your name? I'm sorry, your name again. You're on a distorted cell phone.
 
 [00:27:44] Caller 3 (Brooke):  
-Oh, I'm sorry. The name was Brooke, and I'm calling from Newport, Rhode Island, home of the America's Cup.
+Oh, I'm sorry. The name was Brooke, and I'm calling from Newport, Rhode Island,
+
+[00:27:48] Art Bell:  
+Very good.
+
+[00:27:48] Caller 3 (Brooke):  
+home of the America's Cup.
 
 [00:27:49] Art Bell:  
 Okay. Oh, yes.
@@ -1012,7 +1018,13 @@ They were back there. You could kind of squeeze through the hatch, and you can
 Really?
 
 [01:08:58] Dale Brown:  
-Go back there and jump on one. But it's-I mean, you know, parts of that movie were crazy, but actually, most of the movie was really dead on. And Fail-Safe, of course, you know, felt more tense and more accurate and everything. But boy, you know, Dr. Strangelove was hauntingly, really chillingly accurate.
+Go back there and jump on one. But-
+
+[01:09:00] Art Bell:  
+Oh my God.
+
+[01:09:01] Dale Brown:  
+But it's-I mean, you know, parts of that movie were crazy, but actually, most of the movie was really dead on. And Fail-Safe, of course, you know, felt more tense and more accurate and everything. But boy, you know, Dr. Strangelove was hauntingly, really chillingly accurate.
 
 [01:09:22] Art Bell:  
 Dale, if I ask something that you can't answer, then just say so.

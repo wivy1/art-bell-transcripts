@@ -638,10 +638,16 @@ Right.
 So because phase two, we have to decide whether to take a towed magnetometer along with us that detects big pieces of metal at a depth, or whether or not we can spot the wreckage pieces visually at this moment in time.
 
 [00:37:07] Art Bell:  
-Yeah, makes sense.
+Yeah, makes sense. Sure.
+
+[00:37:08] Edward A. Dames:  
+Okay?
+
+[00:37:09] Art Bell:  
+Sure.
 
 [00:37:10] Edward A. Dames:  
-Sure. Okay. Sure. So specifically, we're in Micronesia. We're in the country of Kiribati. We're in the Gilbert Islands. Okay?
+So specifically, we're in Micronesia. We're in the country of Kiribati. We're in the Gilbert Islands. Okay?
 
 [00:37:20] Art Bell:  
 Kiribati.
@@ -1608,13 +1614,13 @@ It was a remarkable program, absolutely remarkable. And I expected a big clash, 
 Essentially, what I told Father Martin was that one does not lose one's spirituality when you remote view. You still have that same quality when you remote view, and it doesn't change you in that regard. Not giving up anything when you remote view.
 
 [02:04:28] Art Bell:  
-Right, exactly. Wildcard line, you're on the air with Major Ed Dames and Art Bell.
+Right, exactly. Wildcard line, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [02:04:33] Caller 6 (Gary):  
 Good morning.
 
 [02:04:33] Art Bell:  
-Good morning. Hi, where are you?
+Hi, where are you?
 
 [02:04:35] Caller 6 (Gary):  
 This is Gary calling from the Sacramento area, California.

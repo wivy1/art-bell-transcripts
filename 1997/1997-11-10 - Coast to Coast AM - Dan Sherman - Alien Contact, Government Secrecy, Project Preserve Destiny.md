@@ -128,7 +128,13 @@ So, right.
 Of course, electromagnetic energy spans a whole realm of things. So, yeah, we're kind of a jack of all trades as far as electromagnetic energy goes.
 
 [00:12:38] Art Bell:  
-All right. So you trained for that. How long did you spend retraining?
+All right. So you trained for that.
+
+[00:12:41] Dan Sherman:  
+Mm-hmm.
+
+[00:12:42] Art Bell:  
+How long did you spend retraining?
 
 [00:12:45] Dan Sherman:  
 I believe the unit school is three months, something like that, in Goodfellow Air Force Base, Texas.
@@ -320,7 +326,13 @@ But okay,
 I haven't brushed the subject yet, though.
 
 [00:24:57] Art Bell:  
-All right. Anyway, that's what they told you occurred-that your mother had been abducted and that you had been genetically manipulated in the womb-and then I. Do you have any idea how many people were so manipulated?
+All right. Anyway, that's what they told you occurred-that your mother had been abducted and that you had been genetically manipulated in the womb-
+
+[00:25:08] Dan Sherman:  
+Mm-hmm.
+
+[00:25:08] Art Bell:  
+and then I- Do you have any idea how many people were so manipulated?
 
 [00:25:15] Dan Sherman:  
 Well, no. I was led to believe that it was a lot. I mean, not just a handful of people. And I'm assuming they played some sort of statistical roulette, so to speak, because in order for them to get people into the program, you know, from the people that were genetically managed, and then actually out of those people, all the ones that go into the military, and then out of those ones that go into the military, that happen to get into career fields that they can hold high-level security clearances and work on black projects around the gray project. I mean, you know, it's just a numbers game.
@@ -1316,7 +1328,13 @@ Yes, sir.
 Yeah, no, I never received that. My impression of the physical appearance of aliens is just like everybody else's. Okay. The pop culture sure icon of it.
 
 [01:46:44] Art Bell:  
-All right. How did he record the contents of these communications? Well, you've answered that. You recorded to a computer screen to email that went to whoever was controlling you. Did you?
+All right. How did he record the contents of these communications? Well, you've answered that. You recorded to a computer screen to email that went to whoever was controlling you.
+
+[01:46:56] Dan Sherman:  
+Mm-hmm.
+
+[01:46:57] Art Bell:  
+Did you?
 
 [01:46:58] Dan Sherman:  
 I don't know. I don't think it went to my PPD commander. I thought it went probably back to the NSA headquarters somewhere.

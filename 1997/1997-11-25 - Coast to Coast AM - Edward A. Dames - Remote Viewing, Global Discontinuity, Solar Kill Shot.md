@@ -2312,7 +2312,13 @@ Well, I have to be careful here. Actually, PSI TECH is a junior partner on the S
 You said. You said this might be our last show. Is it possible we will squeeze one more in, or is it possible that from your new location, you've got to remember I'm as international as you can get. I can interview you from the other side of the world, no problem. That we might get a show in from your new location.
 
 [03:12:02] Edward A. Dames:  
-Our vice president Joni Dourif, who is in the chat room now with about a zillion other people, has asked me to do that. Has said, "Will you do one more show from the new site?" Yeah. And I'll announce where I'm at if I do that show. If we make it, I'll do that at that juncture.
+Our vice president Joni Dourif, who is in the chat room now with about a zillion other people, has asked me to do that. Has said, "Will you do one more show from the new site?"
+
+[03:12:16] Art Bell:  
+Yeah.
+
+[03:12:16] Edward A. Dames:  
+And I'll announce where I'm at if I do that show. If we make it, I'll do that at that juncture.
 
 [03:12:25] Art Bell:  
 Okay, that would be something. Wildcard line, you're on the air with Major Ed Dames. Hello.

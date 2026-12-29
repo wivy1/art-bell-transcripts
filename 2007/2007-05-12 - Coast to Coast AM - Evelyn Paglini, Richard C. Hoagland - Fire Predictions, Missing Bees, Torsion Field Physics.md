@@ -1304,10 +1304,16 @@ Well, there's nothing like bankruptcy to get you talking.
 Hopefully, they'll talk before they get to bankruptcy.
 
 [01:54:53] Art Bell:  
-Well, they've got to be close. If the numbers we're hearing about are anywhere near correct, Richard.
+Well, they've got to be close. If the numbers we're hearing about are anywhere near -
+
+[01:54:57] Richard C. Hoagland:  
+I think they're on the low side. I think -
+
+[01:54:58] Art Bell:  
+Are anywhere near correct, Richard, then there's -
 
 [01:55:00] Richard C. Hoagland:  
-I think they're on the low side. Art, I think we're getting filtered corporate media, and people don't want everybody to know how bad it really is. That's why you're getting all these theories that come out. New theories.
+I think they're on the low side, Art, I think we're getting filtered corporate media, and people don't want everybody to know how bad it really is. That's why you're getting all these theories that come out. New theories.
 
 [01:55:10] Art Bell:  
 As you know, it's in Europe as well. It's not just here.

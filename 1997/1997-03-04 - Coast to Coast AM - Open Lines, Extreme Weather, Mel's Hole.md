@@ -15,7 +15,13 @@ So tonight we're going to pretty much do open lines. There was a big newspaper a
 A lot of people get on my case because, as you well know, I specialize in the weird, the bizarre, the unexplainable, sometimes the tragic, strange stories. Right? But I hereby accuse the media, the mainstream media, of not doing their homework, or at least appearing, in my opinion, every bit as inconsistent as some of the things you will hear on this show, designed for the strange. One of the big stories this morning, and I'm sure you've heard it on the networks, is breast exams may not save lives. Say what? All these years, all these years, we have been subjected to commercials on television. Some of them really heart-tugging commercials or PSAs showing women in our lives, our wives, our sisters, our mothers, our grandmothers, women and the important place they play in our lives, and how one out of so and so will get breast cancer, and how they should be checking their own breasts. Right now, this breast self-exams do not appear to prevent cancer deaths, detect any more cancers, or even lead earlier diagnosis, according to early results of a large-scale study involving nearly 300,000 Chinese women. That'll go for another five years, but basically, it is suggesting that breast self-examination does no good whatsoever. Now, I could go through an endless litany of things that science or the news media mainstream has told us one day are good for us, and the next day may be killing us. Have any of you noticed that trend? I mean, one day it's, or even for years, we think one thing, and then all of a sudden, it's the exact opposite. Butter is good for you. Butter is bad for you. Milk is good for everybody. Milk is not good for you at all. Sugar, no, it's killing you. And on and on and on, you know, the litany could go on forever. Any of the rest of you notice that? West of the Rockies, you're on the air. Good morning.
 
 [00:12:55] Caller 1 (Jim):  
-Hi, Art. Hello. Hey, this is Jim in Farmington.
+Hi, Art.
+
+[00:12:56] Art Bell:  
+Hello.
+
+[00:12:56] Caller 1 (Jim):  
+Hey, this is Jim in Farmington.
 
 [00:12:58] Art Bell:  
 Hello, Jim.
@@ -78,7 +84,13 @@ When I tell you they would be at terminal velocity, or probably very much more t
 Wow. Yeah.
 
 [00:14:20] Art Bell:  
-See. See. So you think pieces of ice are going to break off and come heading toward us?
+See.
+
+[00:14:21] Caller 1 (Jim):  
+See.
+
+[00:14:22] Art Bell:  
+So you think pieces of ice are going to break off and come heading toward us?
 
 [00:14:29] Caller 1 (Jim):  
 Yeah, I do.
@@ -633,7 +645,7 @@ Hello. I'm from Volcano, Hawaii.
 Volcano, Hawaii. Yes, sir.
 
 [00:31:53] Caller 8:  
-You're talking about Loihi.
+Yeah. You're talking about Loihi.
 
 [00:31:55] Art Bell:  
 Loihi.
@@ -1149,7 +1161,13 @@ And this really brought it all back to me. And I wondered, I'd like to hear some
 Call in. Have more input. All right. Well, yes, it was Dannion Brinkley and Gordon-Michael Scallion, and it wasn't geographic, but geometric shapes they saw. And this was during a time of wakefulness, certainly for Gordon-Michael Scallion, not not dreaming. East of the Rockies, you're on the air. Hello.
 
 [00:52:19] Caller 16 (Mark):  
-Hello, Art. Yes. This is Mark from Illinois on Tedcom.
+Hello, Art.
+
+[00:52:20] Art Bell:  
+Yes.
+
+[00:52:20] Caller 16 (Mark):  
+This is Mark from Illinois on Tedcom.
 
 [00:52:22] Art Bell:  
 Hi, Mark.
@@ -1788,7 +1806,13 @@ Well, I'm not sure we're done with wars. As a matter of fact, that's what we nee
 Well, I mean, let's come up with a good thing, but you know, probably the hottest area in the world, by no least, with you know, Israel and Palestine and all that. So
 
 [01:35:41] Art Bell:  
-I don't think we want to declare war on Israel, and the Israelis are already at war with the Palestinians, more or less. But there ought to be some country out there that we could declare war against. You hate to see all this military hardware just sitting around rusting. East of the Rockies, you're on the air, hi. Yes.
+I don't think we want to declare war on Israel, and the Israelis are already at war with the Palestinians, more or less. But there ought to be some country out there that we could declare war against. You hate to see all this military hardware just sitting around rusting. East of the Rockies, you're on the air, hi.
+
+[01:36:04] Caller 28 (Ken):  
+Art?
+
+[01:36:05] Art Bell:  
+Yes.
 
 [01:36:06] Caller 28 (Ken):  
 Ken from Central Ohio.
@@ -2478,10 +2502,16 @@ All right.
 Yeah, about that comet.
 
 [01:55:44] Art Bell:  
-The comet Hale-Bopp. Yes.
+The comet Hale-Bopp.
+
+[01:55:45] Caller 35 (Barbara):  
+Yes.
+
+[01:55:46] Art Bell:  
+Yes.
 
 [01:55:47] Caller 35 (Barbara):  
-Yeah. Do you think it'll hit Earth?
+Do you think it'll hit Earth?
 
 [01:55:50] Art Bell:  
 Do I think it'll hit Earth?
@@ -2781,13 +2811,10 @@ There's some disinformation going out on you, and no one can recognize it.
 Keep up the good work.
 
 [02:03:17] Art Bell:  
-Take care. There, you know, you've got to understand my sense of humor, and obviously a lot of people don't. I think it's a riot myself, and I feed it a little bit by simply not denying it. I mean, you know, why bother? Anybody who's going to call up and seriously ask that, I'm going to tell them, sure. You betcha. I'm going to be at the head of the line when the new world order is instituted. By the way, it'll be overnight. I'll be right there, one of the officers. They promised me an arm band and everything. West of the Rockies, you're on the air.
+Take care. There, you know, you've got to understand my sense of humor, and obviously a lot of people don't. I think it's a riot myself, and I feed it a little bit by simply not denying it. I mean, you know, why bother? Anybody who's going to call up and seriously ask that, I'm going to tell them, sure. You betcha. I'm going to be at the head of the line when the new world order is instituted. By the way, it'll be overnight. I'll be right there, one of the officers. They promised me an arm band and everything. West of the Rockies, you're on the air. Good morning.
 
 [02:03:57] Caller 41:  
-Good morning. Yeah, good morning.
-
-[02:03:58] Caller 41:  
-I'm not sure if I'm talking to Art or if I'm talking to his clone, but if it is a clone, you're doing an awfully good job of imitating me.
+Yeah, good morning. I'm not sure if I'm talking to Art or if I'm talking to his clone, but if it is a clone, you're doing an awfully good job of imitating me.
 
 [02:04:04] Art Bell:  
 Well, that then underscores the success of cloning in America already.

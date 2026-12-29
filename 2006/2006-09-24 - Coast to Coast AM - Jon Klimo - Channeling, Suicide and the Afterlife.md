@@ -729,10 +729,16 @@ Many of the sources for this particular book were sort of one shot books. In oth
 All right, maybe I didn't ask the question properly. There are some who believe that within 21 days of a death, it's possible for the deceased to come back and make some kind of contact.
 
 [01:43:08] Jon Klimo:  
-Oh, yes, I see what you mean. Yes, yes.
+Oh, yes, I see what you mean. Yes, yes, yes.
 
 [01:43:09] Art Bell:  
-And so I was asking about-is there a kind of a window of opportunity for the deceased to?
+And so I was asking about-is there a kind of a window of opportunity for the deceased to-
+
+[01:43:13] Jon Klimo:  
+Yeah, yeah.
+
+[01:43:14] Art Bell:  
+Yeah.
 
 [01:43:15] Jon Klimo:  
 Right. Yeah. This is cross-cultural too. A lot of different cultures have some sometimes different, but often somewhat similar stories. A few. It's a matter of days, really. Maybe a week, three days. How many? How many suicides or people who naturally died visit their own funeral? You know, kind of hover out of body and watch the people there and have that opportunity to do it. But then, how long do you stick around like an unsettled ghost before you move on, go toward the light, as the saying goes? You know.
@@ -1047,10 +1053,10 @@ Yes. Yes. All right. All right. Wildcard line, you're on the air with Dr. Jon Kl
 Hi, Art. Hi, Jon.
 
 [02:20:07] Jon Klimo:  
-Hi. Hi there.
+Hi.
 
 [02:20:08] Caller 13:  
-By the way, Art, your woman screener is very helpful and very courteous.
+Hi there. By the way, Art, your woman screener is very helpful and very courteous.
 
 [02:20:13] Art Bell:  
 Oh, good. Good.
@@ -1151,11 +1157,14 @@ Okay, wildcard line. You've been waiting a while. You're on the air with Doctor 
 [02:31:12] Caller 16:  
 Hello.
 
+[02:31:13] Jon Klimo:  
+Hello.
+
 [02:31:13] Art Bell:  
 Hello.
 
 [02:31:14] Caller 16:  
-Hello. Yes. A quick question: If it's possible to opt out of this earthly plane, then it should also be possible to opt out of the whole being. You know, to escape the cycle of births and deaths completely and gain just pure oblivion, which you're calling the big sad void, if that's what you want,
+Yes. A quick question: If it's possible to opt out of this earthly plane, then it should also be possible to opt out of the whole being. You know, to escape the cycle of births and deaths completely and gain just pure oblivion, which you're calling the big sad void, if that's what you want,
 
 [02:31:35] Jon Klimo:  
 I question whether you can totally opt out of everything as you say. I think you get out of the karmic or the reincarnational wheel a cycle by reaching what's called enlightenment, or actually, you know, no longer needing to incarnate or go through this trial and error, soul slow growth learning, because you sort of arrived. But that's not going into oblivion. That's going into maybe connection to the kind of God consciousness, or having arrived and then really being a bodhisattva or a helper to others in the flesh or out of the flesh. And I think that's what we're all bound for eventually, evolutionarily. But to opt out of everything and just say I don't want reincarnation, I don't want anything. I want to choose that. That's a form. That's a form of maybe meta or ultimate suicide. That I don't want any more chances. I don't. I want. I want to opt out of everything. Everything. Everything. And I don't think you can. I don't think you can do that if you're kind of part of God in human form, in the flesh or out of the flesh, whether you have that option because you God isn't going to kill itself or part of itself or allow that to happen to its own offspring, so to speak.

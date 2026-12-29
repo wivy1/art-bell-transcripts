@@ -1660,7 +1660,19 @@ And the reason I did this is because, as part of the NASA PR, it was revealed th
 Yes.
 
 [01:53:29] Richard C. Hoagland:  
-330 miles above. Guess where? Closest approach. Well, all the possible places on Earth that it could have swung closest to the Earth.
+330 miles above. Guess where?
+
+[01:53:34] Art Bell:  
+Uh-
+
+[01:53:35] Richard C. Hoagland:  
+Moment of closest approach.
+
+[01:53:36] Art Bell:  
+Well, how-
+
+[01:53:37] Richard C. Hoagland:  
+All the possible places on Earth that it could have swung closest to the Earth, right over-
 
 [01:53:42] Art Bell:  
 Egypt. Egypt. Egypt.

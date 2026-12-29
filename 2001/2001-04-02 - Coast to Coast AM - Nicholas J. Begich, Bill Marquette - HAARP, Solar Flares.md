@@ -542,10 +542,10 @@ Yes.
 Yeah.
 
 [01:22:15] Art Bell:  
-Yeah. That actually is what I was talking about. Yes. Yeah.
+Yeah. That actually is what I was talking about. Yes.
 
 [01:22:17] Nick Begich:  
-That whole idea.
+Yeah. That whole idea of-
 
 [01:22:19] Art Bell:  
 The space shuttle camera focused on a point on Earth, folks, and then waited, and what you saw erupt from the Earth into space was like a ball, a plasma ball of something. It just went, boom! It was the most amazing, and obviously the shuttle cameras were waiting for it, so we knew there was some kind of experiment underway.

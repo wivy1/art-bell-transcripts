@@ -1967,7 +1967,19 @@ Have you been blind since birth, or?
 Yes, yes, sir. Uh huh.
 
 [02:24:37] Art Bell:  
-You have. Okay. All right. I wonder how she knows she's seeing color. Yeah. That's really smart.
+You have.
+
+[02:24:38] Allan L. Botkin:  
+Okay.
+
+[02:24:38] Art Bell:  
+All right. I wonder how she knows she's seeing color.
+
+[02:24:41] Allan L. Botkin:  
+Yeah.
+
+[02:24:41] Art Bell:  
+That's really smart.
 
 [02:24:42] Allan L. Botkin:  
 I have worked with one patient I can recall right off the bat who was legally blind. He did have some slight vision, and was able to follow a large object moving in front of his face.

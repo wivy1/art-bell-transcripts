@@ -368,7 +368,13 @@ Yes.
 Let ask the broader question. As you look back, history is an accomplished fact; it's already done. We can look at the modern technological age. Is there any point that you can point to that suggests historically an unaccountable, unaccountably large leap in technological capability?
 
 [01:07:10] Stanton Friedman:  
-Well, the difficulty with answering the question is that certainly the amount of money you spend has something to do with this, and that's where the annual black budget comes into the picture. The total National Science Foundation budget, say three years ago, was about $3.3 billion. That technology, mathematics, astronomy-you know, all over the place. The total budget of the three nuclear weapons labs that year was $3.5 billion. That's just three nuclear weapons. The annual black budget is estimated at about $30 billion. Now, when you think of what you can buy in terms of top-notch people doing exciting research with the best equipment, and I get angry at what I call the ancient academics suggesting, Carl Sagan did this in one place-that you know you've got to have freedom to do good research. And hey, I've been to Los Alamos, I've been to Oak Ridge, I've been to Hanford, and a whole bunch of other places doing highly classified research and tell you something got the best equipment around some of the best people around and you know the public isn't aware of it I get people I've been lecturing all over the world New Mexico what's there besides sand you tell them two of the three nuclear weapons labs are in White Sands Missile Range and you know the Kirtland Air Force Base all the rest of it and they're astonished the average American has no idea of how much really good research is going on that's black budget stuff I don't mean just classified programs whose existence you know
+Well, the difficulty with answering the question is that certainly the amount of money you spend has something to do with this, and that's where the annual black budget comes into the picture. The total National Science Foundation budget, say three years ago, was about $3.3 billion. That covers biology, technology, mathematics, astronomy - you know, all over the place.
+
+[01:07:33] Art Bell:  
+Mm-hmm.
+
+[01:07:34] Stanton Friedman:  
+The total budget of the three nuclear weapons labs that year was $3.5 billion. That's just three nuclear weapons. The annual black budget is estimated at about $30 billion. Now, when you think of what you can buy in terms of top-notch people doing exciting research with the best equipment, and I get angry at what I call the ancient academics suggesting, Carl Sagan did this in one place-that you know you've got to have freedom to do good research. And hey, I've been to Los Alamos, I've been to Oak Ridge, I've been to Hanford, and a whole bunch of other places doing highly classified research and tell you something got the best equipment around some of the best people around and you know the public isn't aware of it I get people I've been lecturing all over the world New Mexico what's there besides sand you tell them two of the three nuclear weapons labs are in White Sands Missile Range and you know the Kirtland Air Force Base all the rest of it and they're astonished the average American has no idea of how much really good research is going on that's black budget stuff I don't mean just classified programs whose existence you know
 
 [01:08:57] Art Bell:  
 Real black budget
@@ -746,10 +752,22 @@ Okay. Well, I've heard other stories.
 That's another. I know the creator, and anyway, I can't say anymore. Then this: whose UFO research do you really admire, and are there any publications or TV or radio programs that are reliable as sources of UFO information?
 
 [01:44:14] Stanton Friedman:  
-There are a lot of reliable sources. I even have a free list, and as a matter of fact, you've got this huge computer savvy audience. Let me give a web page,
+There are a lot of reliable sources. I even have a free list, and as a matter of fact, you've got this huge computer savvy audience. Let me give a web page, whatever you call it.
 
 [01:44:25] Art Bell:  
-Whatever. Well, before you do that, let me tell my audience that right now, if you go to my website and you go down to the guest area, you will see Stanton Friedman's name there, and if you click on that, it you will automatically be taken to Stanton's new website, and I highly recommend you do that. The link is up there right now, Stan. Oh, good. At `www.artbell.com`. So, having said that, give out your information. It's UFO dash paranormal dot com. UFO dash in the middle, right?
+Well, before you do that, let me tell my audience that right now, if you go to my website and you go down to the guest area, you will see Stanton Friedman's name there, and if you click on that, it you will automatically be taken to Stanton's new website, and I highly recommend you do that. The link is up there right now, Stan.
+
+[01:44:47] Stanton Friedman:  
+Oh, good.
+
+[01:44:48] Art Bell:  
+At `www.artbell.com`. So, having said that, give out your information.
+
+[01:44:55] Stanton Friedman:  
+It's UFO dash paranormal dot com.
+
+[01:45:01] Art Bell:  
+UFO dash in the middle, right?
 
 [01:45:03] Stanton Friedman:  
 Yeah. Not underline.

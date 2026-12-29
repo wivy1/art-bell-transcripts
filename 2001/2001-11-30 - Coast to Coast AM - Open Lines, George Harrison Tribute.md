@@ -598,10 +598,28 @@ Oh, of course they. You know, but I don't still don't think the Department of De
 Well, the positive sides are: I could get a new heart, I could get a new back, I could get a new liver, whatever it is.
 
 [00:50:10] Caller 11:  
-And we're a lot closer to doing. I know. Yeah, and I think we're a lot closer. The two are no, sir. Reality of creating those organs that are an entire person.
+And we're a lot closer to doing-
 
-[00:50:19] Art Bell:  
-The two of them are going to. Hey, the two of them are going to come together.
+[00:50:11] Art Bell:  
+Look, I know.
+
+[00:50:12] Caller 11:  
+Yeah, and I think we're a lot closer-
+
+[00:50:13] Art Bell:  
+The two are- No, sir.
+
+[00:50:14] Caller 11:  
+To reality of creating those organs-
+
+[00:50:16] Art Bell:  
+Sir? Sir?
+
+[00:50:17] Caller 11:  
+Than we are an entire person.
+
+[00:50:18] Art Bell:  
+The two- the two of them are going to- No, hey, the two of them are going to come together.
 
 [00:50:24] Caller 11:  
 Oh, I agree. There's going to be convergence of that, and I think without educating the public early on, then we're going to create people who are going to do this in the back rooms and also have an unreasonable fear of technology. Eric Lander, who heads up the genetic research arm of the Whitehead Institute, really down to earth guy. I have him on his show one time. I watched him on Charlie Rose earlier this year, and he said we're really only about 10 to 15 years away from mapping the entire process of every human disease, which means that we will know how it's how its infancy to completion.
@@ -1048,7 +1066,19 @@ All right. The dream was you had a dream about a pope that you saw standing in a
 You're right. You're right. You're right. And he was the pope was advertising the toothpaste.
 
 [01:12:29] Caller 18:  
-Uh-huh. Exactly. That's right. Now, if he went thumbs up, the people bought it. That was a hot seller. If he went thumbs down, people didn't buy it. They listened to him and they went with something else.
+Uh-huh.
+
+[01:12:29] Art Bell:  
+Yeah, yeah.
+
+[01:12:29] Caller 18:  
+Exactly.
+
+[01:12:30] Art Bell:  
+That's right.
+
+[01:12:31] Caller 18:  
+Now, if he went thumbs up, the people bought it. That was a hot seller. If he went thumbs down, people didn't buy it. They listened to him and they went with something else.
 
 [01:12:39] Art Bell:  
 Yeah, I mean, entire companies were going under in my dream because the pope would give a product a thumbs down, you know?
@@ -1501,10 +1531,10 @@ I would not take another life for my life, and I'm not afraid of death.
 All right. Well, that's a that's an absolutely honest answer, right?
 
 [01:31:49] Caller 21 (Sarah Jane):  
-Right. Okay.
+Right.
 
 [01:31:50] Art Bell:  
-All right. Well, then, all right. You pass. I don't know how many people would really give that answer, and you know that's it's not so unrealistic. This little test I'm giving you it's not unrealistic at all. There are of course a lot of deathbed conversions. They had a PSA that I really enjoyed, and I forget where I heard it running some radio station. But you know, it was exactly that situation. The guy was dying, and he was being offered a heart. And I don't know. It was a he was a white guy, and it was I can't remember. It was a heart of like a black man or an American Indian or something or another. And he you know he was sitting there saying, oh no no no no, and the doctor was saying, well then you're going to die. And there was this immediate conversion. So I don't know. When it got right down to it, I'm not sure how many people really would refuse. I mean, these are the dangers. This is life and death. It's life and death, and there's a lot of positive, possible aspects to this technology, but oh my gosh, the downside. Anyway, it doesn't really matter. It's academic because we are going to proceed. You and I both know we're going to proceed. If we can do it, we're going to do it. Wildcard line, you're on the air. Hello.
+Okay. All right. Well, then, all right. You, you, you pass. I don't know how many people would really give that answer, and you know that's it's not so unrealistic. This little test I'm giving you it's not unrealistic at all. There are of course a lot of deathbed conversions. They had a PSA that I really enjoyed, and I forget where I heard it running some radio station. But you know, it was exactly that situation. The guy was dying, and he was being offered a heart. And I don't know. It was a he was a white guy, and it was I can't remember. It was a heart of like a black man or an American Indian or something or another. And he you know he was sitting there saying, oh no no no no, and the doctor was saying, well then you're going to die. And there was this immediate conversion. So I don't know. When it got right down to it, I'm not sure how many people really would refuse. I mean, these are the dangers. This is life and death. It's life and death, and there's a lot of positive, possible aspects to this technology, but oh my gosh, the downside. Anyway, it doesn't really matter. It's academic because we are going to proceed. You and I both know we're going to proceed. If we can do it, we're going to do it. Wildcard line, you're on the air. Hello.
 
 [01:33:18] Caller 22:  
 Hey, good morning.
@@ -2010,11 +2040,23 @@ I appreciate the devotion, but that's really pushing it.
 [01:57:13] Caller 27 (John):  
 Well, she was. It was light labor at that time. So anyway, but the thing about Sean Morton, though, is he affirmed The Coming Global Superstorm at one point that I heard talking about that there was a military report saying nuclear testing has thrown the Earth's rotation off a bit and it's going to precipitate a pole shift about 2012.
 
-[01:57:32] Art Bell:  
-Many believe that. Yeah. That would also count to the end of the Mayan calendar.
+[01:57:33] Art Bell:  
+Many believe that, yes.
 
-[01:57:33] Caller 27 (John):  
-That's pretty much what I caught from that. But he was affirming that whole oh yeah scenario too.
+[01:57:34] Caller 27 (John):  
+And that's-
+
+[01:57:35] Art Bell:  
+That would also count, count to the end of the Mayan calendar.
+
+[01:57:38] Caller 27 (John):  
+That's pretty much what I, what I caught from that. But he was affirming that whole-
+
+[01:57:41] Art Bell:  
+Oh, yes.
+
+[01:57:42] Caller 27 (John):  
+Scenario too.
 
 [01:57:43] Art Bell:  
 Yeah. Anybody who thinks the weather isn't changing is out of their mind. We're slowly boiling frogs here. The weather is obviously changing. In fact, I think it's such a done deal that we should begin imagining how we're going to shift the farming to account for it, and that process should begin now. You know that'll prevent a lot of starvation. The weather is changing, so we have to change with it. But I think the argument about whether or not it is changing is over. It is global warming is occurring. A cycle is changing. Whether you want to believe it a natural cycle or you want to believe man's hand in there, sort of pushing it along a little bit. Either way, it's a done deal. It's a fact. So we should begin dealing with how we're going to modify what we do to maintain our good lifestyle. West of the Rockies. You're on the air. Hello.

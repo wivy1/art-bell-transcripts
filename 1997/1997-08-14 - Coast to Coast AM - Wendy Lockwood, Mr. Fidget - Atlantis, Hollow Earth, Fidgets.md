@@ -1238,10 +1238,10 @@ I got you all right, and I guess that is what you're saying too.
 Well, there's good and bad among all of them.
 
 [01:16:59] Art Bell:  
-All right, first-time caller line. You're on the air with Doctor Lockwood.
+All right, first-time caller line. You're on the air with Doctor Lockwood. Hi.
 
 [01:17:03] Caller 10 (Bill):  
-Hi. Yeah, hi. This is Bill from Nebraska.
+Yeah, hi. This is Bill from Nebraska.
 
 [01:17:05] Art Bell:  
 Hello, Bill.
@@ -3174,10 +3174,16 @@ I've never left and gone back a year or forward a year, but I have had instances
 Oh, what?
 
 [02:37:03] Mr. Fidget:  
-They didn't have a copy of that ticket. The DA had never heard of the case. The records people didn't have the ticket. They didn't have anything to go with the ticket. I'm currently seeking an out of court settlement with the company to deal with it because basically they threw me down and abused me for no reason. But I don't want to. I'm not a victim in this world because if you operate as a victim, you're going to get the victim experience. You know, I'm empowered to get beyond any difficulties that I've had, and I just want to make my life better and everybody else's too. Right,
+They didn't have a copy of that ticket. The DA had never heard of the case. The records people didn't have the ticket. They didn't have anything to go with the ticket. I'm currently seeking an out of court settlement with the company to deal with it because basically they threw me down and abused me for no reason. But I don't want to. I'm not a victim in this world because if you operate as a victim, you're going to get the victim experience. You know, I'm empowered to get beyond any difficulties that I've had, and I just want to make my life better and everybody else's too.
 
 [02:37:34] Caller 20:  
-Right. Yeah, yeah. The yeah, I was the first time I heard of you was on one night when Art Bell was taking calls about people who were talking about time travel or something like that.
+Right, right.
+
+[02:37:35] Mr. Fidget:  
+The best I can.
+
+[02:37:35] Caller 20:  
+Yeah, yeah, the, yeah, I was- the first time I heard of you was on one night when Art Bell was taking calls about people who were talking about time travel or something like that.
 
 [02:37:46] Mr. Fidget:  
 Oh, I'm sorry. You know what? I didn't answer your question. I got off on a whole sidetrack there. The answer to your question is that by having a fidget, the device that I described earlier, it allows you to take your mind off of the difficulties that are making time travel slowly. When you go one moment at a time with nothing to do, you get the sweaty palms and the itchy feet, and there you are. If you have a fidget, you at least have somewhere to put that energy, and that in itself is empowering.
@@ -3492,7 +3498,13 @@ You wouldn't argue with them necessarily?
 Well, I wouldn't argue with them necessarily, no, because I've had a real traumatic background. But you know I challenge them to do what I do based on what I've done. You know what I'm saying is I continue to show up every day in my life and do the little things that it takes to get through.
 
 [02:55:03] Art Bell:  
-All right, let's go back to the phones here. Yes, sir. All right, first-time caller line, you're on the air with Mr. Fidget,
+All right, let's go back to the phones here.
+
+[02:55:05] Mr. Fidget:  
+Yes, sir.
+
+[02:55:06] Art Bell:  
+All right, first-time caller line, you're on the air with Mr. Fidget.
 
 [02:55:09] Caller 22 (Phil):  
 Hi, this is Phil from Santa Cruz.
@@ -4440,13 +4452,16 @@ You're talking about two nights ago. Well, you know that could be a local statio
 KOH, KOH, KPNW, and also KNRY.
 
 [03:21:55] Art Bell:  
-Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first-time caller line, you're on the air with Mr. Fidget.
-
-[03:22:04] Mr. Fidget:  
-Hello.
+Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first-time caller line, you're on the air with Mr. Fidget. Hello.
 
 [03:22:05] Caller 33:  
-Hello. Hello. Am I on?
+Hello.
+
+[03:22:06] Art Bell:  
+Hello.
+
+[03:22:06] Caller 33:  
+Am I on?
 
 [03:22:07] Art Bell:  
 Yes, you are.

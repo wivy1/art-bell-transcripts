@@ -1285,13 +1285,13 @@ Yeah, yeah, that that has been an outcome along the way.
 Well, isn't that kind of difficult, touchy ground for you to be on?
 
 [01:39:39] Roger Tolces:  
-Well, yeah, it is. As a matter of fact, I did have one situation there that got a little heavy duty. But you know what happens is if there's a lawful warrant to wiretap somebody, I certainly don't want to interfere with it. You know, I don't certainly I don't want to be charged with obstruction of justice, which in fact could happen.
+Well, yeah, it is. As a matter of fact, I did have one situation there that got a little heavy duty. But you know what happens is if there's a lawful warrant to wiretap somebody, I certainly don't want to interfere with it. You know, I don't certainly I don't want to be charged with obstruction of justice, which in fact is-
 
 [01:39:54] Art Bell:  
-Right way
+Could happen, right?
 
 [01:39:54] Roger Tolces:  
-It happens. Yeah.
+Is the way it happens, yeah.
 
 [01:39:55] Art Bell:  
 Yeah.
@@ -1734,7 +1734,19 @@ Well, that's karmic for the person on the other end, isn't it?
 Yeah.
 
 [02:08:02] Art Bell:  
-So I guess. Yeah. Well, I can see that. I mean, bad information thought to be good is every bit as good as what the person was trying to do to you. Right. Okay. Hold on, Roger. We will open the phones in the next hour, and I know there's going to be a million questions out there, as there should be, for a guest of this caliber. We do, after all, live in a different day and age. So, 1984 was prophecy, I guess it was, wasn't it? This is Coast to Coast AM.
+So I guess. Yeah. Well, I can see that. I mean, bad information thought to be good is every bit as good as what the person was trying to do to you.
+
+[02:08:14] Roger Tolces:  
+Right.
+
+[02:08:14] Art Bell:  
+Right?
+
+[02:08:15] Roger Tolces:  
+Yep.
+
+[02:08:15] Art Bell:  
+Okay. Hold on, Roger. We will open the phones in the next hour, and I know there's going to be a million questions out there, as there should be, for a guest of this caliber. We do, after all, live in a different day and age. So, 1984 was prophecy, I guess it was, wasn't it? This is Coast to Coast AM.
 
 [02:09:50] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

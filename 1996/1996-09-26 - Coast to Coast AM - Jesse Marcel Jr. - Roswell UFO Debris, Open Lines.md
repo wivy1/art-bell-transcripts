@@ -647,10 +647,10 @@ Traded the car, huh?
 Traded the car in on a 1950 Studebaker. Because
 
 [00:36:22] Art Bell:  
-One, of course, has to wonder whether some little artifact might have been left back in that car, and somebody, no doubt, bought that car and drove it around and had no idea what that got
+One, of course, has to wonder whether some little artifact might have been left back in that car, and somebody, no doubt, bought that car and drove it around and had no idea what that was.
 
 [00:36:32] Jesse Marcel Jr.:  
-In no square does now.
+God only knows where it is now.
 
 [00:36:33] Art Bell:  
 Yeah, that's right. Well, I'm tempted to dip to the phone lines, let people ask a couple of questions of you. I really, really want to thank you for staying up. I know it's. I guess you had a long day today, and doctors have long days. Period. So you've got a number coming tomorrow.
@@ -824,7 +824,13 @@ All right.
 Number one, three nights ago, when you were talking about the midnight paralysis or the paralysis the middle of the night,
 
 [00:59:44] Art Bell:  
-Talking about the yes, well, we had a big guest on that last night. Yes.
+Talking about the- yes, well, we had a big guest on that
+
+[00:59:45] Caller 2 (Jason):  
+Yeah.
+
+[00:59:46] Art Bell:  
+last night. Yes.
 
 [00:59:47] Caller 2 (Jason):  
 It almost gave me a heart attack because that also happened to me, and I know you don't want any more reports, but it is a real phenomenon.
@@ -2349,13 +2355,19 @@ I'll look forward to that. Thank you. In the meantime, there is somebody who's g
 East of the Rockies, you're on the air. Good morning.
 
 [02:03:31] Caller 21 (Mark):  
-Hello. Hello. Yes, this is Mark from Murfreesboro.
+Hello.
+
+[02:03:32] Art Bell:  
+Hello.
+
+[02:03:32] Caller 21 (Mark):  
+Yes, this is Mark from Murfreesboro.
 
 [02:03:35] Art Bell:  
 Hi, Mark.
 
 [02:03:36] Caller 21 (Mark):  
-Yes, North wanted to ask Art Bell about the possibility of getting Jacques Ballet on the show.
+Yes, and I was wanting to ask Art Bell about the possibility of getting Jacques Vallée on the show.
 
 [02:03:43] Art Bell:  
 Well, you know,
@@ -2388,7 +2400,7 @@ Oh, Art.
 Yes.
 
 [02:03:55] Caller 21 (Mark):  
-Yes, Jacques Belaie.
+Yes, Jacques Vallée.
 
 [02:03:57] Art Bell:  
 Send me his number.

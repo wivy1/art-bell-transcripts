@@ -985,10 +985,22 @@ The I have some that are discernible, where they're just saying things that may 
 Do those come from four different kinds of entities?
 
 [01:27:01] Albert Taylor:  
-I would say the discernible, indiscernible, and the lower ones are kind of like a background noise, kind of like an echo. They're not interactive. They're always there because the robot seems to pick them up. If it was only there when humans, then I'd say they were, you know, had an interactive quality to them. But because the robots can pick them up, no matter if you can drive away for miles and the robot still records it.
+I would say the discernible, indiscernible, and the lower ones are kind of like a background noise, kind of like an echo. They're not interactive. They're always there because the robot seems to pick them up. If it was only there when humans, then I'd say they were, you know, had an interactive quality to them. But because the robots can pick them up, no matter if you can drive away for miles and the robot still records it, I'd say-
 
 [01:27:28] Art Bell:  
-Okay, okay. Your background noise, Doctor. Your robots were. Describe your robots to me. They could physically move. They could take video. They obviously record audio. What were they capable of doing, and why use a robot?
+Okay, okay. Your-
+
+[01:27:29] Albert Taylor:  
+They're like background noise.
+
+[01:27:30] Art Bell:  
+Yes, Doctor, your robots-
+
+[01:27:31] Albert Taylor:  
+Go ahead.
+
+[01:27:31] Art Bell:  
+Your robots were- describe your robots to me. They could physically move. They could take video. They obviously record audio. What were they capable of doing, and why use a robot?
 
 [01:27:44] Albert Taylor:  
 Well, one of my more popular ones that I really have used quite a bit is it has motion sensors. It also has an internal EMF meter, electromagnetic field meter, and it has directional a directional probe, which it can turn the probe toward the source of the EMF and move the whole entire the whole robot will move and follow or chase the EMF reading and record while it's doing that. And it will maneuver around furniture, walls, whatever. So that's one of my favorite ones. And through that one, and it will also send back the data to a base station, so I can record it on a recording device, so that's one of my favorite ones. Another one is that I have; it's very small, and I can. It's semi-autonomous, where I can control it via remote control. And while it's in the particular location, I can send it a program where it will go into autonomous mode and start patrolling and recording data on its own. So those are the kinds that I've been using over the years, and they have collected data.
@@ -1607,13 +1619,19 @@ Hey, Art. I just wanted to have a quick share something with you guys. I had my 
 My God. Well, how would you know? How would you know that?
 
 [02:25:25] Caller 12 (Thomas Short):  
-Well, I'm getting to get into that. This is pretty cool. Add my and a guy in military fatigues who I had no idea who it was. So fast forward to the next morning, my dad gets a phone call. Found out grandma died. Okay, so and then we went down to her where she was getting cleaning stuff going out. And I told my dad that he had a sister that passed away, which was an aunt of mine. He goes, "You're full of it." Fast forward two years later, we go to a family reunion. My dad's parents were split up, and my grandpa was telling my dad that he had a sister that died between him and his sister, and he was just looking at me, glaring at me like totally crazy. And the guy in the military fatigues, I later found out, was my grandpa who died in the First World War, one of my great grandfathers, actually.
+Well, I'm getting to get into that. This is pretty cool. Add my and a guy in military fatigues who I had no idea who it was. So fast forward to the next morning, my dad gets a phone call. Found out grandma died. Okay, so and then we went down to her where she was getting cleaning stuff going out. And I told my dad that he had a sister that passed away, which was an aunt of mine. He goes, "You're full of it." Fast forward two years later, we go to a family reunion. My dad's parents were split up, and my grandpa was telling my dad that he had a sister that died between him and his sister, and he was just looking at me, glaring at me like totally crazy. And the guy in the military fatigues, I later found out, was my grandpa who died in the First World War, one of my grand-
+
+[02:26:05] Albert Taylor:  
+Mm-hmm.
+
+[02:26:06] Caller 12 (Thomas Short):  
+Great grandfathers, actually.
 
 [02:26:07] Art Bell:  
 Wow.
 
 [02:26:08] Caller 12 (Thomas Short):  
-So yeah,
+So yeah, I wanted to share that with you.
 
 [02:26:09] Albert Taylor:  
 That touches on what I described earlier, where people have and children have met grandparents or great grandparents that died long before they were born. Yeah, that sounds quite common, and I've heard that people having that experience before.

@@ -2243,7 +2243,13 @@ Right?
 How these what look to us like ice ages can suddenly happen, and you recall that we have mammoths frozen solid, standing up with tropical food in their stomach.
 
 [02:05:42] Art Bell:  
-I yeah. By the way, while we're on the sub subject, the Japanese are presently in the process of bringing the woolly mammoth back, did you know that?
+I yeah. By the way, while we're on the sub subject, the Japanese are presently in the process of bringing the woolly mammoth back.
+
+[02:05:51] Wayne Green:  
+Mm-hmm.
+
+[02:05:51] Art Bell:  
+Did you know that?
 
 [02:05:52] Wayne Green:  
 I've heard about that. Yeah.
@@ -2339,10 +2345,22 @@ I.
 That's what comes up on twenty twelve.
 
 [02:07:56] Art Bell:  
-And that's right. And that's what leads into my next, I guess, question for you. I'm. I've been watching the weather. I mean, everybody does it, right? Right. Got to watch the weather.
+And that's right. And that's what leads into my next, I guess, question for you. I'm. I've been watching the weather.
+
+[02:08:05] Wayne Green:  
+Mm-hmm.
+
+[02:08:05] Art Bell:  
+I mean, everybody does it, right?
+
+[02:08:07] Wayne Green:  
+Right.
+
+[02:08:07] Art Bell:  
+Got to watch the weather.
 
 [02:08:08] Wayne Green:  
-Well, it's certainly increasing.
+Well, it's certainly increasing rapidly.
 
 [02:08:10] Art Bell:  
 It is. It is worsening and at a very fast clip, indeed. There's no question about it. The hurricane seasons are becoming more severe. Tornadoes more frequent and violent.
@@ -3326,7 +3344,13 @@ All right. Well, look. Let's see what we can find here. On my first-time caller 
 Hello, sir.
 
 [02:43:38] Art Bell:  
-Hello. Are you? Yes, you are.
+Hello. Are you a-
+
+[02:43:38] Caller 10:  
+Yes.
+
+[02:43:39] Art Bell:  
+You are.
 
 [02:43:39] Caller 10:  
 Yes, I drill them and I fill them.

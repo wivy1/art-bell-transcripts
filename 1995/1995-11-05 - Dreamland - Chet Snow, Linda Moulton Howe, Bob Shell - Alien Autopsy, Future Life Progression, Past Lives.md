@@ -1158,7 +1158,13 @@ Yeah. Yeah. I was kind of saying, you know, since everybody seems to be coming o
 [01:35:06] Chet Snow:  
 Oh, it's an adventure. Remember that we all chose, at some level of spirit or soul, to be here for this particular ride.
 
-I think that, as I say, you know that my point of view is not as perhaps gloomy as Mr. Bell's at the moment. But I think that there are things that we can do to help mitigate these and also to prepare. I mean, you got to do both at the same time. Self-reliance is a key thing. What's called downsizing, learning how to do certain things that we've kind of given up doing anymore. You might tune into your grandparents if they're still around, or if they're not, some other people who know how to do certain basic things of life.
+I think that, as I say, you know that my point of view is not as perhaps gloomy as Mr. Bell's at the moment. But I think that there are things that we can do to help mitigate these and also to prepare. I mean, you got to do both at the same time. Self-reliance is a key thing. What's called downsizing, learning how to do certain things that we've kind of given up doing anymore. You might tune into your grandparents if they're still around,
+
+[01:35:43] Art Bell:  
+Oh, yeah.
+
+[01:35:43] Chet Snow:  
+Or if they're not, some other people who know how to do certain basic things of life.
 
 [01:35:49] Art Bell:  
 All right. Well, everybody talks about downsizing, Doctor, and all I see is government getting bigger and bigger and bigger.

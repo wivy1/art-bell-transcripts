@@ -858,16 +858,10 @@ Our president's past record of saying one thing and then later doing another - t
 Yes, I'm right here.
 
 [01:10:33] Art Bell:  
-Okay, lots and lots of people would like to talk to you, so let us continue in that vein and kind of get an idea of generally what's out there. First-time caller line, you're on the air with Jeff Nyquist and Art Bell. Hi.
-
-[01:10:48] Caller 4 (Dale):  
-Hello? Hello?
-
-[01:10:49] Art Bell:  
-Yes, sir.
+Okay, lots and lots of people would like to talk to you, so let us continue in that vein and kind of get an idea of generally what's out there. First-time caller line, you're on the air with Jeff Nyquist and Art Bell. Hi. Hello? Hello?
 
 [01:10:49] Caller 4 (Dale):  
-Hi, Art. My name is Dale, and I'm listening to you on KFYI in Phoenix.
+Yes, sir. Hi, Art. My name is Dale, and I'm listening to you on KFYI in Phoenix.
 
 [01:10:54] Art Bell:  
 In Phoenix. Hi, Dale.
@@ -1585,10 +1579,16 @@ All right, according to even the estimates of, and I've seen an awful lot of peo
 Yeah.
 
 [01:54:00] Art Bell:  
-So your point is well taken. West of the Rockies, you're on the air with Jeff Nyquist. Hello.
+So your point is well taken. West of the Rockies, you're on the air with Jeff Nyquist.
 
-[01:54:06] Caller 17:  
-Hello. Yeah. You just brought up a subject there. I was listening to it. It's very interesting. Art, what do you think about Presidential Directive Decision 25? What's your opinion of it?
+[01:54:05] Caller 17:  
+Hello?
+
+[01:54:06] Art Bell:  
+Hello.
+
+[01:54:07] Caller 17:  
+Yeah. You just brought up a subject there. I was listening to it. It's very interesting. Art, what do you think about Presidential Directive Decision 25? What's your opinion of it?
 
 [01:54:18] Art Bell:  
 I've never read it.

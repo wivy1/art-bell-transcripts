@@ -1526,10 +1526,10 @@ Some preliminary things, at least.
 Reproduction?
 
 [01:39:02] Derrel Sims:  
-I don't know. I don't have a handle on this business of what it is that they are seem to be interested in genetically. We know that 45%
+I don't know. I don't have a handle on this business of what it is that they are - seem to be interested in genetically. We know that 45% -
 
-[01:39:17] Art Bell:  
-Inseminating people.
+[01:39:15] Art Bell:  
+Well, when they're inseminating people.
 
 [01:39:18] Derrel Sims:  
 Artificial insemination. Apparently, this takes place. Betty and Barney Hill. They reported it. This lady, this surgical nurse, she reported it. There again, as I told her, I said the what we're going to. I said eventually, I think what we're going to find, and I said I'm going to. After her case was over, I told her I said, "What I think we're going to find is if your story is true." And I said, "And I still don't know it is or isn't, but if it is true, what we're going to find is that your husband is not the daddy, but then that's not going to surprise anybody really. They're just going to say you slept with someone." She's a very moral lady. She would take that very personally if someone said that to her face. She'd probably slap you. The second thing I said I think we're going to find with some of these ladies, if their pregnancy comes to term, is that the mother is probably not going to be the mommy.

@@ -223,10 +223,16 @@ God, that was funny. All right, thank you very much. That was a riot. That was a
 Hi, I'm Archie.
 
 [00:32:15] Art Bell:  
-Hello there.
+Hello there. Hello?
 
 [00:32:17] Caller 5 (Archie):  
-Hello. Yeah. Hang on.
+Hello.
+
+[00:32:17] Art Bell:  
+Yes.
+
+[00:32:17] Caller 5 (Archie):  
+Yeah. Hang on.
 
 [00:32:18] Art Bell:  
 Okay, turn your radio off, please.
@@ -389,10 +395,22 @@ Good to have you. Well, you somehow before I ask you about Stan's case, your int
 That's a good question, Art. It's really the beginning of the seed, if you might say. I, you know, I pretty much was a skeptic for up until a few years ago, but having been stationed at Nellis and working in classified projects when I came back from Vietnam.
 
 [00:47:48] Art Bell:  
-Ah. Classified, as you know, being- excuse me, classified projects at Nellis.
+Ah. Classified-
+
+[00:47:50] George Zeiler:  
+And as you know, being-
+
+[00:47:51] Art Bell:  
+Excuse me, classified projects at Nellis?
 
 [00:47:54] George Zeiler:  
-Yes. Okay. Not that there are any classified projects at Nellis ever, but as you know, that's the test center.
+Yes.
+
+[00:47:55] Art Bell:  
+Okay.
+
+[00:47:56] George Zeiler:  
+Not that there are any classified projects at Nellis ever, but as you know, that's the test center.
 
 [00:48:04] Art Bell:  
 I know,
@@ -954,13 +972,13 @@ And it's my belief that we have the right to know the truth. I mean, if we're fa
 Yes.
 
 [01:31:40] George Zeiler:  
-It's different than we are. Right.
+It's different than we are.
 
 [01:31:41] Art Bell:  
-Okay.
+Right.
 
-[01:31:41] George Zeiler:  
-By taking that tact, when we have alien technology and when we have something that's foreign that's going on, we have the right to know what we're up against. That's been the rallying point of our people forever. In our right to speak like this and talk about subjects without scrutiny of government is part of what makes our culture great.
+[01:31:42] George Zeiler:  
+Okay, by taking that tact, when we have alien technology and when we have something that's foreign that's going on, we have the right to know what we're up against. That's been the rallying point of our people forever. In our right to speak like this and talk about subjects without scrutiny of government is part of what makes our culture great.
 
 [01:32:13] Art Bell:  
 So you would cite the 9/11 events as proof the American public could psychologically and in many other ways handle information that we are in fact being visited by some things. By it could be. Well, here's another one I want to throw at you. A good portion of my audience, George, agrees these things are out there and they are being seen and people are having experiences like Stan had, but that they are evil entities. And I don't think that that can be any more ruled out than any of the other things we might discuss here as possibilities that they're evil entities of some sort. You know, and these people are literal believers in the Bible, and the Bible says there will be things like this, and that when they appear, they will be evil entities. And so, a substantial portion of the population believes that. You can't really rule that out, can you?
@@ -1340,7 +1358,13 @@ Who thinks these things up anyway?
 I don't know, but you know they're got to be pretty funny. They got to have fun with it.
 
 [01:57:49] Art Bell:  
-Yeah, somewhere in a room, it's no doubt done by committee. Supernova came up. That's great. West of the Rockies, you're on the air with George Zeiler and Art Bell. Good morning. Morning. Hello, where are you?
+Yeah, somewhere in a room, it's no doubt done by committee. Supernova came up. That's great. West of the Rockies, you're on the air with George A. Zeiler and Art Bell. Good morning.
+
+[01:58:00] Caller 12 (Tim):  
+Morning.
+
+[01:58:01] Art Bell:  
+Hello, where are you?
 
 [01:58:02] Caller 12 (Tim):  
 Hamilton, Oregon.
@@ -1945,7 +1969,10 @@ Hi.
 This is David from Florida.
 
 [02:37:09] Art Bell:  
-Yes, sir. Hi, Dave.
+Yes, sir.
+
+[02:37:09] George Zeiler:  
+Hi, Dave.
 
 [02:37:10] Caller 17 (David):  
 I was contacted by UFOs in 1974 of December. I was sleeping on my mother's couch, and I heard voices. I thought my friends were like waking me up at night, and when I looked up, there was a UFO in a cloud, and it spoke. It said, "David, do you know of I?" And then a second one appeared and said, David, do you know of thee? And then a third one appeared and said, David, do you fear thou? And I answered back, I do not fear thee, because I do not know of thou. Boo. That was the first time. There was another time, but a week later I was arrested. And from the substation, I was taken to Homestead Air Force Base. And these two guys were talking to me that knew a lot about me, even my girlfriend's name, trying to get out what I just told you, but I didn't tell them. But this was '74, and I'm getting old. I thought I'd just like to get it off my chest.

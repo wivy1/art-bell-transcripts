@@ -134,10 +134,10 @@ The question, yes. What about it?
 I've been begging you and Rick Nolbe and Roger Fredinburg to get this book called The Illuminati and read what it says about this very issue.
 
 [00:08:34] Art Bell:  
-Oh.
+Oh. Yes. Mm-hmm.
 
 [00:08:35] Caller 3 (Leonard):  
-Yes. And what happened was the Christians all decided to have a peaceful march on Washington, and so the Illuminati supplied about half a dozen armed men in each group that was in the march, the peaceful marches.
+And what happened was the Christians all decided to have a peaceful march on Washington, and so the Illuminati supplied about half a dozen armed men in each group that was in the march, the peaceful marches.
 
 [00:08:54] Art Bell:  
 What march was this? When was this, Leonard?
@@ -622,7 +622,13 @@ On computer bulletin board about a week ago.
 About a week ago.
 
 [00:32:55] Caller 9 (Denise):  
-Right. Yeah.
+Right.
+
+[00:32:55] Art Bell:  
+Okay.
+
+[00:32:56] Caller 9 (Denise):  
+Yeah.
 
 [00:32:57] Art Bell:  
 Well, we'll just you know we'll mark time and see what she does.
@@ -924,8 +930,8 @@ I'm in Phoenix.
 [00:46:49] Art Bell:  
 Phoenix, KFYI. Yes.
 
-[00:46:51] Caller 13 (Charlie):  
-Good morning. I've been listening to you for years. I think this is a good move. Got you on longer. I think it's great.
+[00:46:50] Caller 13 (Charlie):  
+Yes, good morning. I've been listening to you for years. I think this is a good move. Got you on longer. I think it's great.
 
 [00:46:57] Art Bell:  
 Yeah, I'm glad.
@@ -3401,13 +3407,37 @@ Yeah, well, it was a news blackout, and I haven't heard anything else about it f
 Well, there are stories like that that run and then get dropped for whatever reason, and one way to combat that and to get information is to get short wave.
 
 [02:20:10] Caller 43:  
-Yeah, and another thing was all all today I had heard about this England, a it was like a it's like a bacteria called either staphylococcus or streptococcus in the medical one of the medical universities they've had six people die of this very strange they call it a mutated bacteria of the staphylococcus or streptococcus and it starts off like gangrene and within 24 hours it spreads all over your body and the people die.
+Yeah, and another thing was all all today I had heard about this England, a it was like a it's like a bacteria called either staphylococcus or streptococcus in the medical one of the medical universities they've had six people die of this very strange they call it a mutated bacteria
+
+[02:20:43] Art Bell:  
+Oh?
+
+[02:20:44] Caller 43:  
+Of the staphylococcus or streptococcus and it starts off like gangrene.
+
+[02:20:49] Art Bell:  
+Ri-
+
+[02:20:49] Caller 43:  
+And within 24 hours it spreads all over your body.
+
+[02:20:50] Art Bell:  
+Gangrene? Sounds bad.
+
+[02:20:53] Caller 43:  
+And the people die.
 
 [02:20:55] Art Bell:  
-Oh gee, sounds like
+Oh gee. Sounds like The Stand.
 
 [02:20:57] Caller 43:  
-That was all over the news today on ABC.
+And that was all over the news today
+
+[02:20:59] Art Bell:  
+All right.
+
+[02:20:59] Caller 43:  
+On ABC.
 
 [02:21:00] Art Bell:  
 Really?

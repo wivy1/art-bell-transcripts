@@ -725,7 +725,13 @@ Do it all the time.
 All right.
 
 [01:11:50] Mark Smith:  
-Okay. For those of you listening at home, kids, try this at home. Stand. Get someone that you want to look at, or you can do this in the mirror. You can look at yourself in the mirror and see your own aura. But it's probably a little bit easier when you're first starting. Get someone to stand about 18 inches in front of a white or at least a neutral-colored wall. Get them to breathe deeply, rock gently from side to side. I'll explain why you do that in a minute. But get them to rock gently from side to side, and you, the viewer, stand at least 8 to 10 feet away from them.
+Okay. For those of you listening at home, kids, try this at home. Stand. Get someone that you want to look at, or you can do this in the mirror. You can look at yourself in the mirror and see your own aura.
+
+[01:12:03] Art Bell:  
+Okay.
+
+[01:12:04] Mark Smith:  
+But it's probably a little bit easier when you're first starting. Get someone to stand about 18 inches in front of a white or at least a neutral-colored wall. Get them to breathe deeply, rock gently from side to side. I'll explain why you do that in a minute. But get them to rock gently from side to side, and you, the viewer, stand at least 8 to 10 feet away from them.
 
 [01:12:25] Art Bell:  
 Okay.

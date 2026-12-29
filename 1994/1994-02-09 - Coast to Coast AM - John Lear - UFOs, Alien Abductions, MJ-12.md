@@ -1697,7 +1697,13 @@ Hi.
 Yes, sir.
 
 [01:52:40] Caller 24:  
-Hi, John. Yeah. Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s.
+Hi, John?
+
+[01:52:41] John Lear:  
+Yeah.
+
+[01:52:42] Caller 24:  
+Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s.
 
 [01:52:51] John Lear:  
 Yeah, my favorite one,

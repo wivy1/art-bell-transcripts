@@ -674,7 +674,13 @@ Well, all right, Richard. I wish you well. We will be talking to you, of course,
 Thanks, Art.
 
 [01:02:29] Art Bell:  
-Thank you. Good night, Richard. That's Richard C. Hoagland, folks, in New York, and he's not going to be there very much longer. He'll be moving to the Great American Southwest, joining us out here. Here's yet another comment, folks, on the press conference yesterday. Art, it might be that the saucer in Roswell hit a government balloon, and the dummy stuck to the airfoil, causing the saucer to crash. It's from John in Cape May, New Jersey. Let's go over that again. It might be that the saucer in Roswell hit a government balloon, and the dummy stuck to the airfoil, causing the saucer to crash. East of the Rockies, you're on the air. Hi. Hi. Hello there.
+Thank you. Good night, Richard. That's Richard C. Hoagland, folks, in New York, and he's not going to be there very much longer. He'll be moving to the Great American Southwest, joining us out here. Here's yet another comment, folks, on the press conference yesterday. Art, it might be that the saucer in Roswell hit a government balloon, and the dummy stuck to the airfoil, causing the saucer to crash. It's from John in Cape May, New Jersey. Let's go over that again. It might be that the saucer in Roswell hit a government balloon, and the dummy stuck to the airfoil, causing the saucer to crash. East of the Rockies, you're on the air. Hi.
+
+[01:03:19] Caller 8 (John):  
+Hi.
+
+[01:03:20] Art Bell:  
+Hello there.
 
 [01:03:20] Caller 8 (John):  
 Hi, Art.
@@ -1442,7 +1448,13 @@ Earlier? Oh, you mean about Phoenix?
 Yeah.
 
 [01:47:17] Art Bell:  
-Yes. Yeah. Oh, I'm sorry, you missed it.
+Yes.
+
+[01:47:19] Caller 19 (Rick):  
+Yeah.
+
+[01:47:21] Art Bell:  
+Oh, I'm sorry, you missed it.
 
 [01:47:22] Caller 19 (Rick):  
 Yeah, and could you kind of review that, maybe?
@@ -1864,10 +1876,22 @@ Take care. So, listen, folks, that news conference is running right now on C-SPA
 Good morning, everybody. Hopefully, a lot of you are actually not here, but on C-SPAN 2, watching the news conference. As a matter of fact, once I'm aware that it is over, I intend to open a special line for those of you who just saw the news conference because I want to hear your opinion. We're beginning to get time capsule suggestions here. Number one, a stone wall in memory of Bill and Hillary, it'll last ten thousand years. Two, Dennis Rodman's head. All those chemicals in his hair might give him a half-life of ten thousand years. And Art Bell, one of the finest minds today, your head might not last as long as Rodman's, but the memory will go on. And this Art, you might want to put a copy of your book, *The Quickening*, in there. That way, it'll tell the future folks all they need to know about the '90s. It's true. By the way, I keep saying it, and I can't tell you how much longer it's going to go on, but not much. If you want a copy, a first edition copy of *The Quickening*, And it is only just beginning in distribution. By the way, there will never again be this opportunity. Maybe at Christmas or something. You know, every Christmas I sign a few copies, but other than that, we're coming down the home trail here, folks, on signed copies. So if you want an autographed copy of The Quickening, you call right now. 1-800-864-7991. 1-800-864-7991. I'm getting all kinds of reviews from everybody now who's read it, and they love it. And I understand that you should. Yeah, here's another one. Your new book definitely needs to go in the time capsule. The people in the future will know what happened to our society, drowned on a moral Titanic. From Michael, listening to KBC. It really is a good book. It really is an important book. And somebody else said they enjoyed the little fictional beginnings to each chapter, which we did to simply illustrate where we thought what we were about to document would be going. So that's the way the book is laid out, as it takes on each aspect of what I call the quickening. Anyway, autographed copies are coming to an end, so, You must not wait. 1-800-864-7991. West of the Rockies, you're on the air. Hi.
 
 [02:16:58] Caller 26:  
-Yes. I had. I was in the Air Force about three, four years ago. And in relation to what you're talking about on the air. Yes. I. It's real hard to believe what they're saying on the Roswell, New Mexico, conference. Hard to believe.
+Yes. I had. I was in the Air Force about three, four years ago. And in relation to what you're talking about on the air.
 
-[02:17:13] Art Bell:  
-Yeah. Yeah. Impossible to believe.
+[02:17:06] Art Bell:  
+Yes.
+
+[02:17:06] Caller 26:  
+Um, I- It's real hard to believe what they're saying on the Roswell, New Mexico, conference right now.
+
+[02:17:12] Art Bell:  
+Hard, hard to believe?
+
+[02:17:13] Caller 26:  
+Yeah.
+
+[02:17:14] Art Bell:  
+Yeah. Impossible to believe.
 
 [02:17:16] Caller 26:  
 Yeah. I had a top secret clearance when I was in the Air Force, and I was security policeman, and I just saw a lot of weird stuff that took place in Europe and all kinds of stuff. I worked around the highest priority weapons, and just you know what the public doesn't know goes on. We know, and the Air Force doesn't tell them. Is really amazing.
@@ -1915,7 +1939,13 @@ No, don't do that.
 No?
 
 [02:20:10] Art Bell:  
-No. Oh, okay. No, no singing.
+No.
+
+[02:20:11] Caller 27 (Matt):  
+Oh, okay.
+
+[02:20:12] Art Bell:  
+No, no singing.
 
 [02:20:13] Caller 27 (Matt):  
 No singing.

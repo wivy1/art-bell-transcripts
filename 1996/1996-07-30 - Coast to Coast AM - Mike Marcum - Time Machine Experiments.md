@@ -608,10 +608,10 @@ And then slowly edge your way up.
 Yeah.
 
 [00:21:54] Art Bell:  
-And then eventually, I suppose, if all of these creatures seem to survive, well, what if they didn't come back? Ah.
+And then eventually, I suppose, if all of these creatures seem to survive, well, what if they didn't come back?
 
-[00:22:07] Mike Marcum:  
-I'll be probably thinking, well, maybe, because I think with my small version, I think what I did was I sent it like a roughly half a second in the future, and that caught up with it. That's why, no, that's why I'm thinking, and that's the reason it reappeared on the table. Now, if it don't ever reappears, I'm thinking I'll be thinking, well, it either went like really far ahead, I'll be waiting forever to catch up with it, or the heck it could have been vaporized. The heck am I up there in another universe or something like? I don't know.
+[00:22:04] Mike Marcum:  
+Uh. Hmm. I don't know. I'd be probably thinking, well, maybe, because I think with my small version, I think what I did was I sent it like a roughly half a second in the future, and that caught up with it. That's why, no, that's why I'm thinking, and that's the reason it reappeared on the table. Now, if it don't ever reappears, I'm thinking I'll be thinking, well, it either went like really far ahead, I'll be waiting forever to catch up with it, or the heck it could have been vaporized. The heck am I up there in another universe or something like? I don't know.
 
 [00:22:37] Art Bell:  
 Yeah, these would be the questions, all right.

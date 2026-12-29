@@ -173,7 +173,13 @@ So that's a very healthy sample. It was a good one.
 Yeah, basically what it says is that any trends in this survey are significant, you know, and that they're real.
 
 [00:08:42] Art Bell:  
-Yes. Oh, I understand. Yeah. So it was. I don't know exactly how Roper does what they do. Was it completely random?
+Yes. Oh, I understand.
+
+[00:08:43] Colm Kelleher:  
+Yeah.
+
+[00:08:44] Art Bell:  
+So it was. I don't know exactly how Roper does what they do. Was it completely random?
 
 [00:08:54] Colm Kelleher:  
 What they do is they try to match the male-female demographics, age, you know, household income. They try to get a fairly representative demographic section of the population, and they go. I think they've got a lot of practice at it, and then they divide it up into sections. They ask the questions, and then they give us the results. But I think looking through the figures, they have a very representative demographic section. You know, political affiliations, marital status - they're all pretty even.

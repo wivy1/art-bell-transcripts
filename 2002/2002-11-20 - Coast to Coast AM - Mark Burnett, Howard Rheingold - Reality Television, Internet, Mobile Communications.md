@@ -625,7 +625,13 @@ At some point, family groups began to get together with other family groups. Peo
 Yes.
 
 [00:57:00] Howard Rheingold:  
-How do individualistic creatures get together with people they're not related to to cooperate on a larger and larger scale? Well, they use speech, they use the alphabet, they use printing presses. Now we use the internet. I think that when we're starting to carry around with us everywhere we go devices that are quickly evolving, they're becoming much more powerful. They communicate with each other. It's not just picking up the telephone and speaking. We can communicate data. We can surf the web. We can connect with devices in the environment. We are going to be able to solve that collective action dilemma on a much larger scale, and we're just seeing the beginning signs of it. So I think that in fact it's the human mind and it's human social contract and our communications with each other that brings us to the next level, but the technologies enable us to do it at a larger scale. Does that make sense? I think I can give you some examples.
+How do individualistic creatures get together with people they're not related to to cooperate on a larger and larger scale? Well, they use speech, they use the alphabet, they use printing presses. Now we use the internet.
+
+[00:57:18] Art Bell:  
+Right.
+
+[00:57:19] Howard Rheingold:  
+I think that when we're starting to carry around with us everywhere we go devices that are quickly evolving, they're becoming much more powerful. They communicate with each other. It's not just picking up the telephone and speaking. We can communicate data. We can surf the web. We can connect with devices in the environment. We are going to be able to solve that collective action dilemma on a much larger scale, and we're just seeing the beginning signs of it. So I think that in fact it's the human mind and it's human social contract and our communications with each other that brings us to the next level, but the technologies enable us to do it at a larger scale. Does that make sense? I think I can give you some examples.
 
 [00:58:12] Art Bell:  
 Well, I think it does make sense, and I think it argues that probably it is an evolutionary leap in progress.
@@ -1896,7 +1902,13 @@ Well, it's a better thing for some people and not a better thing for others, and
 Yeah, but before you really launch any further, what I'm talking about here is cell phones. Now, that's right down your alley. I mean, it's wireless city. But I've got to be honest with you, Howard. From my point of view, when I get somebody calling on a cell phone, Howard, it sucks. It really sucks. I mean, half the time they call, and you know, it's like I know a cell phone call is coming because you pick up the phone, and the first thing you hear is, and they're gone, and you wonder now, wonder who that was calling me on a cell phone. And then when they finally do get through, Howard, you got to listen to this, and despite commercials that say, "Can you hear me now? Can you hear me now? Can you hear me now?" Fact of the matter is, half the time you can't hear them because it's such a lousy connection, and when I get them here on the air, they sound like, well, the cell phones. That is not the people. Sound like crap, Howard. Just sound awful. And to me, in some ways, a cell phone may be a step forward, but it's also a big step in reverse. They sound lousy.
 
 [02:37:46] Howard Rheingold:  
-Yeah, they do. I think cell phone technology is pretty primitive. Well, you notice that I say mobile devices and mobile phones because I think cellular technology, in which you've got these cell towers every few miles that take your signal from your device. This is a transitional technology. I think we're going to see we are already seeing new wireless technologies emerge that are going to make it not only possible to have clearer and less expensive phone calls, transmit data at higher speeds, but it may be possible to do away with the network entirely, in which the devices will simply route messages from one to another without going to some kind of central switch. This, of course, scares the telephone operators tremendously.
+Yeah, they do. I think cell phone technology is pretty primitive.
+
+[02:37:50] Art Bell:  
+Yeah.
+
+[02:37:51] Howard Rheingold:  
+Well, you notice that I say mobile devices and mobile phones because I think cellular technology, in which you've got these cell towers every few miles that take your signal from your device. This is a transitional technology. I think we're going to see we are already seeing new wireless technologies emerge that are going to make it not only possible to have clearer and less expensive phone calls, transmit data at higher speeds, but it may be possible to do away with the network entirely, in which the devices will simply route messages from one to another without going to some kind of central switch. This, of course, scares the telephone operators tremendously.
 
 [02:38:38] Art Bell:  
 I'm sure it does.

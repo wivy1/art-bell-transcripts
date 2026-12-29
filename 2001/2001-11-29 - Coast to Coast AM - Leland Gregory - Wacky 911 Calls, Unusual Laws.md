@@ -1292,10 +1292,22 @@ You know. But there to be funny about.
 But well, yeah, but you know, life does go on, and humor is an incredibly important part of living life. It really is, and it can't disappear forever. And if it does, then they really have won. Right. If we have lost our sense of humor forever, then yeah, they've won, and we've really lost something very important because life without humor, boy, I don't know.
 
 [00:59:20] Leland Gregory:  
-Yeah, and America, you know, just think about it. We our whole society is based on humor. When we beat the English, we made up songs. I know it was just when Kennedy got assassinated. It was a while, but people start. You know, you got it. You got to bring it back.
+Yeah, and America, you know, just think about it. We our whole society is based on humor. When we beat the English, we made up songs. I know it was just when Kennedy got assassinated. It was a while, but people start. You know, you, you gotta...
+
+[00:59:37] Art Bell:  
+It came back.
+
+[00:59:37] Leland Gregory:  
+You gotta bring it back.
 
 [00:59:38] Art Bell:  
-It finally came back. That's right. Yeah. All right. Hold on. We'll be right back.
+It finally came back. That's right.
+
+[00:59:40] Leland Gregory:  
+Yeah.
+
+[00:59:40] Art Bell:  
+All right. Hold on. We'll be right back.
 
 [01:00:14] Art Bell:  
 Well, I knew that because just the numbers were similar-the date 911 and the title of his book and the title of his CD with 911. I knew it was going to be a big problem. I had no idea he was sitting in the studio ready to go on network television about all of this when it actually occurred down the street. My God! Then I suppose as the days went on, Leland, you probably were you know practicing saying stuff like, "Hey, would you like fries with that burger?"
@@ -2219,10 +2231,10 @@ Right.
 Are there two versions, one censored and one uncensored?
 
 [01:28:12] Leland Gregory:  
-Right. The first CD was called Wacky 911, and it's all censored.
+Right. The first CD was called Wacky 911, and it's all censored. So...
 
 [01:28:17] Art Bell:  
-So. Oh no, but I mean, of the second one, it is only uncensored.
+Oh no, but I mean, of the second one, it is only uncensored?
 
 [01:28:21] Leland Gregory:  
 Yes.
@@ -4527,7 +4539,13 @@ Yes, sir. Well, I love you, and you have a good holiday.
 Thank you very much, and take care. And hopefully, we'll hear from you before the holiday. Yeah, the police. You've got to understand. The average person really does not understand the police and 911 workers. The pressure and the life and death situations that you deal with on a regular daily basis really wear on you. I mean, really wear on you. They make officers cynical. It makes dispatchers cynical, and occasionally they blow off steam. You know, even if something doesn't seem funny, to the average person, it hits somebody in law enforcement in a very different way. And it's a kind of a defensive mechanism that sometimes they laugh. First-time caller line, you're on the air.
 
 [02:32:01] Caller 17 (Cynthia):  
-Hi, Art. Hello. This is Cynthia from Northern California.
+Hi, Art.
+
+[02:32:02] Art Bell:  
+Hello.
+
+[02:32:02] Caller 17 (Cynthia):  
+This is Cynthia from Northern California.
 
 [02:32:04] Art Bell:  
 Hi, Cynthia.

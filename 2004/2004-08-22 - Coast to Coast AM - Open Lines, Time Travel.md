@@ -890,10 +890,10 @@ Yeah. Well, I said that I published that September 11, 2001, was going to be the
 All based on the release date of your musical?
 
 [01:23:32] Caller 12 (Scott):  
-Of my- of a film, in this film.
+Of my- of a film, in this film festival that was going on.
 
 [01:23:34] Art Bell:  
-Okay, so that's a little bit different than predicting what actually occurred on that day.
+Okay, so, well, see, that's a little bit different than predicting what actually occurred on that day.
 
 [01:23:39] Caller 12 (Scott):  
 Well, it's not that different.

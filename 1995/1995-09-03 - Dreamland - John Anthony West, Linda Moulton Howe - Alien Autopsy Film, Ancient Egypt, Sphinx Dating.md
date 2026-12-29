@@ -588,8 +588,11 @@ Hello. How are you?
 [01:06:50] Caller 3 (Karen):  
 Fine. Fine. I've got a little response to your question about the evolution of mankind.
 
-[01:06:57] Art Bell:  
-Yes. Yes.
+[01:06:57] John Anthony West:  
+Yes.
+
+[01:06:58] Art Bell:  
+Yes.
 
 [01:06:58] Caller 3 (Karen):  
 All right. Speaking from personal experience, I think that can be gauged. And again, it has to be on the individual basis on the level of answer given to questions asked. And when you continually have answers coming to questions that, you know, are just sort of not in the norm, then you go, "Wow, okay." and it and if it's forward progress, then that's great. I can give you an example. Again.

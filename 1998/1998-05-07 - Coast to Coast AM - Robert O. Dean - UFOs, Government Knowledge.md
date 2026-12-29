@@ -242,7 +242,13 @@ You go along with that crab puffs.
 Yeah, I know. I was just thinking that myself. And then finally, lust.
 
 [00:31:16] Caller 2 (Bob):  
-Oh. Yeah.
+Oh.
+
+[00:31:17] Art Bell:  
+Yeah.
+
+[00:31:18] Caller 2 (Bob):  
+Uh.
 
 [00:31:18] Art Bell:  
 Hell yes, right?
@@ -2378,10 +2384,10 @@ No. It was still reading as being fired. Now this is where it really gets cool, 
 Right.
 
 [02:36:41] Caller 10 (William):  
-Now what this entailed is opening up the doorway which leads down to the missile,
+Now what this entailed is opening up the doorway which leads down to the missile, right?
 
 [02:36:48] Art Bell:  
-Right? Right.
+Right.
 
 [02:36:48] Caller 10 (William):  
 Now they did so. They opened that up. Now just over the top of every missile that you get is a protective piece of latex, okay? The black piece of latex which prevents weather from getting in and salt water.

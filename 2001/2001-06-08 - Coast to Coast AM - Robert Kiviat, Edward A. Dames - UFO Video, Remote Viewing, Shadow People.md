@@ -1252,7 +1252,13 @@ That's right.
 And they were picking up on a couple of frames these glowing objects,
 
 [01:55:37] Art Bell:  
-UFOs. Oh really?
+Oh.
+
+[01:55:37] Ed Dames:  
+UFOs.
+
+[01:55:38] Art Bell:  
+Oh really?
 
 [01:55:38] Ed Dames:  
 Yes. Now the reason the American public is not privy to those objects are mostly because it shows it would show what we're interested in terms of a military target, and it would give away. Although it's kind of antiquated now, it's still classified. It would give away the operational capabilities of the cameras in those days. We have much more sophisticated systems now. Nevertheless, the most that the American public could get would be a sketch, an artist's rendition of what one of those things looked like that was captured on a-

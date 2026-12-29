@@ -2726,10 +2726,10 @@ All right. Thank you.
 All right. Thank you. I had it, but you know, I got about a million faxes. That's another thing. You should have seen the fax machine yourself. Absolutely.
 
 [02:26:16] Art Bell:  
-And I have faxes all over my room. Oh well, I'll see what I can do. Wildcard line, you're on the air.
+And I have faxes all over my room. Oh well, I'll see what I can do. Wildcard line, you're on the air. Hi.
 
-[02:26:24] Caller 18:  
-Hi. Oh, hi, our fellow in New Mexico.
+[02:26:26] Caller 18:  
+Oh, hi, Art Bell. Doc in New Mexico.
 
 [02:26:29] Art Bell:  
 Okay, extinguish thy radio, please.
@@ -2803,10 +2803,10 @@ We are the ones. Good morning, everybody. Great to be here. I'm Art Bell. Anybod
 You getting sick of the O.J. Simpson business? Me too. Boy, man, that's back in the news again. Big time. Third story. Every day, O.J. Simpson. I'm sick of looking at his shoes. I don't even know anymore if I care whether they were his shoes or not. Fake photograph, real photograph. The whole thing. And I was one of those riveted to the O.J. Simpson trial, but I'm really sick of it. West of the Rockies, you're on the air. Hello.
 
 [02:29:56] Caller 19:  
-Let me turn my radio on.
+Oh, let me kill my radio, Art.
 
 [02:29:57] Art Bell:  
-Turn your radio. Yeah.
+Kill your radio. Yes.
 
 [02:29:58] Caller 19:  
 Yeah. I'm out driving on a cell phone, so I hope I can hang on. I've been trying to get a hold of you. Sam, you and Ramona got into the wormwood discussion with the Bible.
@@ -3157,10 +3157,16 @@ I didn't hear him say anything on the- on your talk show tonight.
 Yeah. All right. Well, I'll see what I can do.
 
 [02:40:30] Caller 23 (David):  
-Okay. Thank you.
+Okay.
+
+[02:40:30] Art Bell:  
+Thank you.
+
+[02:40:31] Caller 23 (David):  
+Okay.
 
 [02:40:31] Art Bell:  
-Okay. I did. I looked through so much stuff here, and I know it's here. I'm just not sure where. The other very, very interesting thing was that his device begins with the 7.8 hertz frequency, which is, as a matter of fact, a frequency that is thought to be the frequency in which the brain operates. Substitute word soul, whatever you want. The brain, the soul, the id, the whatever it is that we are, the energy we are, resonates at that frequency. That's where he begins. It was very interesting. Wildcard line, you're on the air. Hello.
+I did. I looked through so much stuff here, and I know it's here. I'm just not sure where. The other very, very interesting thing was that his device begins with the 7.8 hertz frequency, which is, as a matter of fact, a frequency that is thought to be the frequency in which the brain operates. Substitute word soul, whatever you want. The brain, the soul, the id, the whatever it is that we are, the energy we are, resonates at that frequency. That's where he begins. It was very interesting. Wildcard line, you're on the air. Hello.
 
 [02:41:13] Caller 24 (Dan):  
 Hi. All right. Great interview tonight. This is Dan from New District.

@@ -1819,10 +1819,16 @@ They love grass.
 They absolutely love grass. But they, I believe they eat it to throw up.
 
 [02:01:39] Lorraine Day:  
-Well, they eat it to be well. Well, when they're-
+Well, they eat it to be well.
 
-[02:01:44] Art Bell:  
-Frequently to be well. Yeah, but a lot of times after they eat grass, they throw up, right?
+[02:01:42] Art Bell:  
+Well-
+
+[02:01:43] Lorraine Day:  
+When they're sick, they eat it to be well.
+
+[02:01:43] Art Bell:  
+Frequent- frequently- Yeah, but a lot of times after they eat grass, they throw up, right?
 
 [02:01:48] Lorraine Day:  
 Well, they can't. They may throw up, but they don't always throw up. I can tell you, grasses are the main things that make people well. Grasses, because they have the green and the chlorophyll.
@@ -2199,10 +2205,10 @@ All right. You talked about a few of the ten laws. You want to go through them?
 [02:22:02] Lorraine Day:  
 Okay. Proper nutrition, as I talked about, I spent quite a bit of time. Exercise, water. Your body needs a minimum of ten glasses of water a day. When you drink caffeine, it causes your body to lose water, more water than comes in with the drink. The body is 75% water. The brain is 85% water. One of the biggest causes of Alzheimer's and Lou Gehrig's disease and Parkinson's is and cancer is dehydration. The next one is sunlight. Sunlight reduces the size of internal cancers, tumors, boosts your immune system. The next one is called temperance, where you eliminate the harmful substances from your diet, including refined sugar and NutraSweet and MSG and nicotine and caffeine and alcohol and things like that. Alcohol is a diuretic too, and so that dries out your body. You put alcohol on your hands, it dries out your skin. If you drink it dries out the inside of your body. And then the next one is fresh air. As I said, that the kind of air you breathe is very important because inside air causes your tumor to grow. And then proper rest at the proper time of night. The body needs to have its rest, and you cannot repair a car while you're driving it. So you have to have your proper rest at night, and then you have to learn how to get rid of your stress.
 
-I started out with meditation and visualization. I had some pretty horrible experiences. I went to the medical literature and found out that when you are practicing Eastern type of meditation, when you are subsequently confronted by another stress, your body reacts worse than if you hadn't been doing meditation at all. Whereas if you are practicing Bible study and prayer, and that's in the medical literature, that when you are then subsequently confronted by another stress, your body reacts far better. So I started reading my Bible. I started praying, and I learned to give my stress to the Lord. And the next one is an attitude of gratitude. Your attitude makes all the difference in the world. You have to give up grudge holding. Anger is the number one cause of death in America, and you have to get rid of it in order for your body to heal. You cannot heal if you are angry or harboring grudges. And the last one is benevolence. Selfishness is a problem with almost everyone, and you have to get outside yourself, and you have to forgive and forget and be interested in other people and willing to care for them. And then with those things, your health will spring forth speedily. You know, when you're angry, your stomach contracts, so you can't digest your food. Your intestinal peristalsis nervous system stops. You can't eliminate your waste, and your adrenal glands pour out all sorts of hormones like cortisol and adrenaline. That-
+I started out with meditation and visualization. I had some pretty horrible experiences. I went to the medical literature and found out that when you are practicing Eastern type of meditation, when you are subsequently confronted by another stress, your body reacts worse than if you hadn't been doing meditation at all. Whereas if you are practicing Bible study and prayer, and that's in the medical literature, that when you are then subsequently confronted by another stress, your body reacts far better. So I started reading my Bible. I started praying, and I learned to give my stress to the Lord. And the next one is an attitude of gratitude. Your attitude makes all the difference in the world. You have to give up grudge holding. Anger is the number one cause of death in America, and you have to get rid of it in order for your body to heal. You cannot heal if you are angry or harboring grudges. And the last one is benevolence. Selfishness is a problem with almost everyone, and you have to get outside yourself, and you have to forgive and forget and be interested in other people and willing to care for them. And then with those things, your health will spring forth speedily. You know, when you're angry, your stomach contracts, so you can't digest your food. Your intestinal peristalsis stops. You can't eliminate your waste, and your adrenal glands pour out all sorts of hormones like cortisone and adrenaline that suppress your immune-
 
 [02:24:52] Art Bell:  
-But are there other ways to inner peace? For example, I don't get angry. I get even, and when I get even, I'm happy, and I'm not stressed.
+Yeah, but I- but- But are there other ways to inner peace? For example, I don't get angry. I get even, and when I get even, I'm happy, and I'm not stressed.
 
 [02:25:02] Lorraine Day:  
 Actually, when you get even,

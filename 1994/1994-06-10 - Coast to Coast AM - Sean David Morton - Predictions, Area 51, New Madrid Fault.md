@@ -1578,11 +1578,17 @@ Hi, Matt.
 [02:04:39] Caller 10 (Matt):  
 Hi, Sean. First call. First of all, I sent you a fax, Art, about I mean the number of the beast.
 
-[02:04:45] Art Bell:  
-Six? About the triple six?
+[02:04:46] Art Bell:  
+Six, six, six, yes.
 
-[02:04:48] Caller 10 (Matt):  
-Six. Yes. Right. Okay.
+[02:04:46] Caller 10 (Matt):  
+Did you get that? About the triple sixes? Right.
+
+[02:04:49] Art Bell:  
+Mm-hmm.
+
+[02:04:49] Caller 10 (Matt):  
+Okay.
 
 [02:04:49] Art Bell:  
 Yes.
@@ -2396,6 +2402,9 @@ Yeah. Hi. Good morning. This is Debbie from Mesa, Arizona.
 
 [02:58:25] Art Bell:  
 Yes, Debbie.
+
+[02:58:26] Sean David Morton:  
+Hi, Debbie.
 
 [02:58:26] Caller 22 (Debbie):  
 KFYI. Hi, Sean. A couple of questions. First one is: Is Clinton intentionally trying to head this country towards a totalitarian government?

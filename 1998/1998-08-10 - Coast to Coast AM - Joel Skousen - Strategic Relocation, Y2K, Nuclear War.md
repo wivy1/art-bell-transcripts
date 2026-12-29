@@ -542,7 +542,13 @@ You don't share in totality Gary North's views on Y2K. I'm curious. Does Gary No
 Well, he used to more than he does now. Gary has a particular theology, Christian Reconstruction, which basically is looking for a way for any conspiracy new order to be taken down, and he believes that Y2K is going to do this so that the kingdom of God can be reestablished on Earth, and peace and prosperity can be reestablished before the second coming. That's kind of an oversimplification.
 
 [00:49:39] Art Bell:  
-Well, okay, but why wouldn't he embrace your scenario if that is the way he feels as an equally good way to do it?
+Well, okay, but why wouldn't he embrace your scenario if that is the way he feels
+
+[00:49:45] Joel Skousen:  
+Because my scenario-
+
+[00:49:45] Art Bell:  
+As an equally good way to do it?
 
 [00:49:47] Joel Skousen:  
 Because my scenario doesn't assume that even a nuclear war is going to bring down big government. In fact, it's going to be that which ushers in the most tyrannical form of worldwide big government that we've ever seen. See, I don't believe, in fact, that neither Y2K nor this war that they're planning is going to bring them down. That, in fact, that it is going to enhance their power, and I don't see us ever turning this situation around. I think this is fighting of withdrawal action of trying to really survive what's coming, rather than a you know we're going to win this ultimately. I think we've won the last of the wars we're ever going to win.

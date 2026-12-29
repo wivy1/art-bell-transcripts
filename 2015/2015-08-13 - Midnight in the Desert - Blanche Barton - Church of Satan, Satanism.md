@@ -170,7 +170,7 @@ Yeah. Well, exactly. Or what is it? The Field, McTaggart.
 Yes.
 
 [00:18:16] Blanche Barton:  
-You know, there's a lot that we do not understand about the interactions of time, space, matter. We're sort of nibbling around the edges, and we now understand that true to long, long history of witchcraft, that blood, semen, all the body fluids and hair that are used traditionally in magic, that now, lo and behold, contains people's DNA. So it is a direct link to an individual. When the witches started doing that, including blood and hair and stuff in their spells, so
+You know, there's a lot that we do not understand about the interactions of time, space, matter. We're sort of nibbling around the edges, and we now understand that true to long, long history of witchcraft, that blood, semen, all the body fluids and hair that are used traditionally in magic, that now, lo and behold, contains people's DNA. So it is a direct link to an individual. When the witches started doing that, including blood and hair and stuff in their spells so many millennia ago, they didn't know...
 
 [00:18:52] Art Bell:  
 I would never, I'd never argue with this. No, you're dead right. We are little snowflakes, and our DNA is definitely us. And so you're right: hair, blood, semen, bodily fluids-it's all the individual us. So if that is used in the right way by the right person, there is magic.
@@ -799,10 +799,10 @@ In the '80s, especially, there was a lot of cases dealing. You know, we mentione
 Well, all right, let's deal with one at a time. One at a time. Right? Now, of course. Of course. Satanic ritual abuse of children. That was addressed earlier. But Blanche, go ahead.
 
 [01:26:44] Blanche Barton:  
-Yes, the McMartin preschool case. I believe one of the cases that he's referring to was one of the most expensive and perhaps to date still the most expensive and extensive court case in California history. A lot of accusations were thrown around, including that the kids were moved during the rituals. That there were that some of them said they'd been put naked into a cage with a lion. And Chuck Norris was identified as one of their molesters. They said that they had their faces smeared with feces and blood and urine, and that they'd seen babies cooked and eaten. And backhoes were brought in. Heavy machinery was brought in. All of this was supposed to have taken place in tunnels beneath the preschool by the people that were running the preschool. No tunnels were found. No lions were found. The most damning evidence that was found was toy rabbit ears and a candle. And it. I know that there was a lot of hysteria, but there were a lot of people going on shows to get attention. But I mean,
+Yes, the McMartin preschool case. I believe one of the cases that he's referring to was one of the most expensive and perhaps to date still the most expensive and extensive court case in California history. A lot of accusations were thrown around, including that the kids were moved during the rituals. That there were that some of them said they'd been put naked into a cage with a lion. And Chuck Norris was identified as one of their molesters. They said that they had their faces smeared with feces and blood and urine, and that they'd seen babies cooked and eaten. And backhoes were brought in. Heavy machinery was brought in. All of this was supposed to have taken place in tunnels beneath the preschool by the people that were running the preschool. No tunnels were found. No lions were found. The most damning evidence that was found was toy rabbit ears and a candle. And it. I know that there was a lot of hysteria, but there were a lot of people going on shows to get attention. But it was all proven to be...
 
-[01:27:59] Art Bell:  
-I remember this, sir. Don't you? I mean, come on.
+[01:27:57] Art Bell:  
+I mean, I remember this, sir. Don't you? I mean, come on.
 
 [01:28:02] Caller 4:  
 Oh yeah, of course, yeah. But you know what I'm saying. I want to go deeper than that. Let's go deeper. There's, you know, let's. I mean, I've studied a lot into occultism. There is power, and you know, even going back to, you know, that's why anal sex, anal anilingus, so popular today.

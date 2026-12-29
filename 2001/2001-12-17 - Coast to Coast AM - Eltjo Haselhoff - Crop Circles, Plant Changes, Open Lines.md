@@ -1301,10 +1301,10 @@ Yeah, actually, this was suggested by one other person once during a lecture. Af
 So better than the lines at the grocery store.
 
 [02:27:53] Eltjo Haselhoff:  
-Absolutely,
+Absolutely. Absolutely.
 
 [02:27:54] Art Bell:  
-Absolutely. All right, west of the Rockies, you're on the air with Professor Haselhoff in the Netherlands. Hello.
+All right, west of the Rockies, you're on the air with Professor Haselhoff in the Netherlands. Hello.
 
 [02:27:59] Caller 10 (Bart):  
 Good evening. My name is Bart.

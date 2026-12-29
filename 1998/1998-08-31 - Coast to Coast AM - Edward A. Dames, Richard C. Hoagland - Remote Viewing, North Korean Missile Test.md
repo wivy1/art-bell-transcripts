@@ -389,7 +389,7 @@ Thank you for the report. And so your position on this, Ed, is that you don't bu
 Let me tell you, when President Clinton came into office, those of us in the military, we did not brief the President of the United States on anything because we knew he was a transient event. He was not one of ours, like George Bush, like Ronald Reagan.
 
 [00:26:07] Art Bell:  
-Yep.
+Yep. Boy, I can believe that.
 
 [00:26:08] Ed Dames:  
 And that happens to be the truth. And we kept him in the dark on a lot of things because he was a loose cannon, and he was not a supporter of the system. He didn't know what to ask for, and so we didn't tell him. I'm using we in a general sense. Is that wrong or right? It's probably wrong, but it also happens to be fact.
@@ -1360,7 +1360,19 @@ Okay, sir.
 Answer straight out. In other words, you see a war, and I pressed you a little, and you said Eastern Europe. Now that covers a lot of bases.
 
 [01:32:47] Ed Dames:  
-Actually, we think that war is going to be so widespread and that sporadic. Right now, two thirds of the African continent are at war, but because the African that two thirds is economically unimportant to the developed countries, us being one, we don't notice it. Who's who's and who's can kill each other, and that's of no consequence to us because they are not economically important to us. Now I use "us" generally.
+Actually, we think that war is going to be so widespread and that sporadic. Right now, two thirds of the African continent are at war, but because the African that two thirds is economically unimportant to the developed countries, us being one, we don't notice it.
+
+[01:33:09] Art Bell:  
+Boy, are you right about that.
+
+[01:33:09] Ed Dames:  
+The Hutus and the Tutsis can kill each other,
+
+[01:33:12] Art Bell:  
+I know.
+
+[01:33:12] Ed Dames:  
+And that's of no consequence to us because they are not economically important to us. Now I use "us" generally.
 
 [01:33:17] Art Bell:  
 Civil war going on in the Congo, and it hardly even makes the news.
@@ -1609,7 +1621,7 @@ Rituals.
 Yeah, well not like ritual. You do certain meditations or whatever you want to call them. And to bring down the white light around you and fill yourself with God and all goodness, and then, you know, I mean, if you're thinking negatively, then it's not a good idea to do. But if you're in a positive, loving, caring mood and you do it, then.
 
 [01:46:01] Art Bell:  
-Okay, I know, I hear you. Thank you. I hear people saying that Ed, as long as you're covered with a white light, they say nothing can go wrong. Well, I can't say from personal experience that I know that to be the case. Maybe it is, but I don't know it to be the case. And if you perform, she says, certain rituals, and if you hear from some divine source, I would never challenge her faith, or for that matter, even her rituals. But they're not mine, and so I don't know that to be true to you.
+Okay, I know, I hear you. Thank you. I hear people saying that Ed, as long as you're covered with a white light, they say nothing can go wrong. Well, I can't say from personal experience that I know that to be the case. Maybe it is, but I don't know it to be the case. And if you perform, she says, certain rituals, and if you hear from some divine source, I would never challenge her faith, or for that matter, even her rituals. But they're not mine, and so I don't know that to be true. Do you?
 
 [01:46:40] Ed Dames:  
 No, I don't. I mean, I have standards, personal standard, personal anchor points that I trust and that I use, but they're a result to some degree of my own culture, upbringing, and I believe in them, but I'm not going to recommend them or shove them down the throat of you know someone in another religion.

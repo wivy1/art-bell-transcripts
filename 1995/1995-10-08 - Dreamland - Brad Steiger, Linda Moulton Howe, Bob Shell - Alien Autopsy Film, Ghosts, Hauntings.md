@@ -1098,7 +1098,7 @@ I'll get a little skin mark on one side, then I'll get it in the same place on t
 Interesting.
 
 [01:19:13] Art Bell:  
-Interesting. What physically could explain? You're not a doctor. I'm not a doctor.
+Interesting. What, what physically could ex- You're not a doctor. I'm not a doctor.
 
 [01:19:20] Brad Steiger:  
 No. No.
@@ -1232,7 +1232,13 @@ I don't think I've read that one. No.
 Because he discusses it. You might want to. He discusses the same sort of geometric patterns that you've been talking about. Okay. So here it is. It's just a flood of information. You say it. Gordon-Michael Scallion says it, and all of a sudden we're flooded. Yeah. Let's try a quick call. See if we have time. West of the Rockies. You're on the air with Brad Steiger. Good evening.
 
 [01:23:43] Caller 3:  
-Hi, Art. Hi, Brad. Hi. I'm calling from California.
+Hi, Art. Hi, Brad.
+
+[01:23:44] Brad Steiger:  
+Hi.
+
+[01:23:45] Caller 3:  
+I'm calling from California.
 
 [01:23:46] Art Bell:  
 Okay.
@@ -1475,13 +1481,31 @@ Back now, a couple minutes for the bottom of the hour. You there, Brad?
 I am here, Art.
 
 [01:41:43] Art Bell:  
-All right. Let's see if we can get a couple calls in. Okay. East of the Rockies, you're on the air with Brad Steiger. Hi. Wait a minute. Let me do that. Okay. Now you're on the air. I think. Hello. Hello. Where are you?
+All right. Let's see if we can get a couple calls in.
+
+[01:41:45] Brad Steiger:  
+Okay.
+
+[01:41:46] Art Bell:  
+East of the Rockies, you're on the air with Brad Steiger. Hi. Wait a minute. Let me do that. Okay. Now you're on the air. I think.
+
+[01:41:54] Caller 6:  
+Hello.
+
+[01:41:54] Art Bell:  
+Hello. Where are you?
 
 [01:41:55] Caller 6:  
 I'm from Illinois.
 
 [01:41:57] Art Bell:  
-Illinois satellite. All right.
+Illinois.
+
+[01:41:57] Caller 6:  
+On satellite.
+
+[01:41:58] Art Bell:  
+All right.
 
 [01:41:59] Caller 6:  
 Hello, Art.

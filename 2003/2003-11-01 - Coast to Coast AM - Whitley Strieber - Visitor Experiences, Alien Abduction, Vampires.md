@@ -443,7 +443,13 @@ I don't know until you tell me about it. What is it?
 Well, the title is "Video Analysis of an Anomalous Image Filmed During Apollo 16,"
 
 [00:37:32] Art Bell:  
-Really? And I know there were a number of them. And what does it conclude?
+Really?
+
+[00:37:33] Caller 6 (Gordon):  
+And it-
+
+[00:37:34] Art Bell:  
+I know there were a number of them. And what does it conclude?
 
 [00:37:38] Caller 6 (Gordon):  
 Well, it the abstract says it's a video data of NASA film CL-862 showing a saucer shaped object moving in an unusual trajectory above the moon.
@@ -560,7 +566,7 @@ Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:15] Art Bell:  
-That would be us, pretty baby. How you doing? All right, coming up in a moment. A very good old friend of mine, Whitley and I, and we've come a long way. We really have. Whitley Strieber is the best-selling author of The Wolfen and The Hunger, both of which were made into successful films. His later books, the New York Times bestsellers, Communion: True Story, Transformation: The Breakthrough, and Breakthrough: The Next Step, details his personal encounters with his extraterrestrial intelligence type friends. He's going to talk a lot about the early years tonight because of something he's found. He also examined the famous Roswell incident in his science fiction novel *Majestic*. Now he co-authored one of my favorite books of all times. It's not even mentioned here. Called *Warday*. I don't know if you've never read *Warday*. That's one you're going to want to put on your list. God, that was a well, such a well-done book. Whitley and I have been through much together. In a moment, once again, Whitley Strieber, right here.
+That would be us, pretty baby. How you doing? All right, coming up in a moment. A very good old friend of mine, Whitley and I, man, we've come a long way. We really have. Whitley Strieber is the best-selling author of The Wolfen and The Hunger, both of which were made into successful films. His later books, the New York Times bestsellers, Communion: True Story, Transformation: The Breakthrough, and Breakthrough: The Next Step, details his personal encounters with his extraterrestrial intelligence type friends. He's going to talk a lot about the early years tonight because of something he's found. He also examined the famous Roswell incident in his science fiction novel *Majestic*. Now he co-authored one of my favorite books of all times. It's not even mentioned here. Called *Warday*. I don't know if you've never read *Warday*. That's one you're going to want to put on your list. God, that was a well, such a well-done book. Whitley and I have been through much together. In a moment, once again, Whitley Strieber, right here.
 
 [00:45:36] Art Bell:  
 You know, I thought about it, and there really is Whitley. We have been through so much together, so many years. The good times, the really bad times. There've been some of those. Some you don't know about. Hale-Bopp. Oh gosh, we've been through a lot together. We sure have. Yeah. When you actually think back over the years, Whit, it's been a lot, hasn't it?
@@ -1451,16 +1457,16 @@ Oh wait a minute, that's clearly reproductive oriented.
 Yes.
 
 [01:43:22] Art Bell:  
-Seriously, so right.
+Seriously so, right?
 
 [01:43:23] Whitley Strieber:  
-Yes. And what does it have to do?
+Yes. And what does it have to do-
 
 [01:43:27] Art Bell:  
-Well, maybe
+Well, maybe-
 
 [01:43:27] Whitley Strieber:  
-What they did to me.
+With what they did to me? Something.
 
 [01:43:28] Art Bell:  
 Well, maybe that gets a little closer, actually.

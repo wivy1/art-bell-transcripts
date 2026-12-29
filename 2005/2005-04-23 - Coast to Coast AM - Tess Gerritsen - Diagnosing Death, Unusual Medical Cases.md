@@ -671,10 +671,16 @@ The patient was fine.
 Fine.
 
 [00:53:47] Art Bell:  
-I can understand the doctor keeling over dead. Oh God, that's got to be the worst nightmare for a doctor.
+I can understand the doctor keeling over dead. Oh God, that's got to be the worst nightmare for, uh, oh.
 
-[00:53:56] Tess Gerritsen:  
-Yes. Oh. This is recent. I'm just going to give you some of these recent cases. I mean, you'd be shocked that this is still happening. There was a case in North Carolina that and this wasn't too long ago of a young man who was hit by a car.
+[00:53:55] Tess Gerritsen:  
+For a doctor, yes.
+
+[00:53:57] Art Bell:  
+Oh.
+
+[00:53:57] Tess Gerritsen:  
+But this, this is recent. I'm just going to give you some of these recent cases. I mean, you'd be shocked that this is still happening. There was a case in North Carolina that and this wasn't too long ago of a young man who was hit by a car.
 
 [00:54:11] Art Bell:  
 Hit by a car.
@@ -1187,7 +1193,13 @@ But for the younger ones, it might only be 1%. Maybe they're not so crazy.
 Maybe yeah, but do you want to take that chance?
 
 [01:22:12] Art Bell:  
-I would not do that. No, no, no. But I'm worried that there are people out there preparing to try, and I'm not sure you've helped them. What do you think of the idea, period, of seeking knowledge about whether there is something after physical death? Are you absolutely sure? I suppose, as a physician,
+I would not do that. No.
+
+[01:22:14] Tess Gerritsen:  
+No.
+
+[01:22:15] Art Bell:  
+No. But, but I, I am worried that there are people out there preparing to try, and I'm not sure you've helped them. What do you think of the idea, period, of seeking knowledge about whether there is something after physical death? Are you absolutely sure? I suppose, as a physician,
 
 [01:22:34] Tess Gerritsen:  
 I don't know. I don't think any of us knows. I mean, there are patients who come back from near-death experiences and say they had certain, you know, they saw lights, or they saw loved ones.

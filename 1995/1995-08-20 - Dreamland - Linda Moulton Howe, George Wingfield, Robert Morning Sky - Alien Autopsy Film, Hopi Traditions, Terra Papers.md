@@ -873,7 +873,11 @@ No.
 [01:55:27] Art Bell:  
 No. And I'm afraid I can't give you an opportunity for him to become familiar at this moment. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-Hi. Where are you, sir?
+[01:55:37] Caller 10:  
+Hi.
+
+[01:55:38] Art Bell:  
+Where are you, sir?
 
 [01:55:40] Caller 10:  
 East of the Rockies.

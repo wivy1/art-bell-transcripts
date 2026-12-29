@@ -560,10 +560,16 @@ So I'm gonna explore this one as much as I can. What else do you have for us?
 Well, I was going to comment about that boat. I heard Dick Allgire mention the name of that ship that he was on this morning, the Cory Chouest, I think he called it.
 
 [00:51:03] Art Bell:  
-We're about to get pictures on the website of.
+We're about to get pictures on the website of it, by the way.
 
 [00:51:05] Peter Davenport:  
-Yeah, you know that. I recall that that ship was off the coast of Washington State, and in fact, off the coast of Alaska and Canada as well in the 1990, '91 era. And the reason I know that is I remember an article from our local newspapers here in Seattle of a very tragic accident that occurred on the decks of that ship. Two Navy personnel were very badly injured. I think maybe one of them was killed when a very powerful explosive went off prematurely on deck. What they were doing was going up and down the coast of North the North American continent, setting off explosives and contouring or mapping.
+Chouest, yeah.
+
+[00:51:06] Art Bell:  
+Yeah.
+
+[00:51:06] Peter Davenport:  
+You know, that- I recall, Art, that that ship was off the coast of Washington State, and in fact, off the coast of Alaska and Canada as well in the 1990, '91 era. And the reason I know that is I remember an article from our local newspapers here in Seattle of a very tragic accident that occurred on the decks of that ship. Two Navy personnel were very badly injured. I think maybe one of them was killed when a very powerful explosive went off prematurely on deck. What they were doing was going up and down the coast of North the North American continent, setting off explosives and contouring or mapping.
 
 [00:51:49] Art Bell:  
 Oh yes.
@@ -1145,7 +1151,10 @@ Yeah, Mike in Detroit.
 Hi, Mike.
 
 [01:43:38] Caller 2 (Mike):  
-Yeah. First off, our finally after our 5-year quest, I got through. First off, I want to mention that I know studies have been done on other mammals such as bats with low and high frequency sound, and it's at times caused, as I understand it, major hemorrhaging and violent reactions with them in general, being that they use sonar as well. Don't you think that there would be evidence enough for our lovely government to have stopped it right there? Because don't cetaceans in general use the same or similar sonar theory, Michael?
+Yeah. First off, our finally after our 5-year quest, I got through. First off, I want to mention that I know studies have been done on other mammals such as bats with low and high frequency sound, and it's at times caused, as I understand it, major hemorrhaging and violent reactions with them in general, being that they use sonar as well. Don't you think that there would be evidence enough for our lovely government to have stopped it right there? Because don't cetaceans in general use the same or similar sonar theory?
+
+[01:44:21] Art Bell:  
+Michael?
 
 [01:44:22] Michael Bailey:  
 Is this a question for me? Yes, cetaceans do, of course, use sonar. Certain species more than other. The deep diving toothed whales, like the sperm whales and orca whales, use sonar. The humpback whales themselves use a low frequency sound to sing to each other, and perhaps may have navigational potential with sound that we have yet to even determine. And this is one of the things, of course, the Navy discovered years ago when using their own hydrophone devices scattered in the Atlantic Ocean and the Pacific when they were searching after Russian and other submarines, is that they were able to determine that the whales and the dolphins, particularly these deep diving whales, could communicate to each other across many, many miles of underwater area, and that's part of what this program is about. Simply duplicating some of the whales' technology.

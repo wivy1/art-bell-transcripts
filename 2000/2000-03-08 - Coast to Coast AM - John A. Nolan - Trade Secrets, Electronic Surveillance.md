@@ -1612,7 +1612,13 @@ Really?
 Absolutely. I mean, think about it. I'm not on my level. I would say, on a personal gut level, I'm not going to jail for some sob's political machinations.
 
 [01:32:58] Art Bell:  
-Well, I mean, that's on the one hand, right? But on the other hand, you're holding your career in your hands, right?
+Well, I mean, that's on the one hand, right? But-
+
+[01:33:02] John A. Nolan:  
+That's on one level.
+
+[01:33:03] Art Bell:  
+On the other hand, you're holding your career in your hands, right?
 
 [01:33:08] John A. Nolan:  
 Well, you know, that's the whole issue. Remember, I was talking about the level of morale, intelligence community these days.

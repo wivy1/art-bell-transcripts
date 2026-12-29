@@ -28,7 +28,13 @@ Oregon.
 Okay. Yes, sir.
 
 [00:22:38] Caller 1:  
-Portland. Yes. Eleven ninety.
+Portland.
+
+[00:22:39] Art Bell:  
+Yes.
+
+[00:22:39] Caller 1:  
+Eleven ninety.
 
 [00:22:40] Art Bell:  
 Yes.

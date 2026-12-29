@@ -170,7 +170,13 @@ I still see it as a. The only thing I can say is that the markets aren't finishe
 Oh no, they're not.
 
 [00:46:04] Sean David Morton:  
-The big end of the wave that I see. I mean, if you really want the dire, dire prediction, the end of the wave, this whole ride happens about 2005. And I've been on your show over and over and over again talking about how the market was going to go to you know just under 12,000. I mean, I said that years ago, and everybody when the market was at like 6,000, 5,000, 4,000. Yep. And I mean, the markets. I think the Dow Jones will still climb back up to by October of well, I'd say the spring of next year by 2002. I think we'll see the Dow Jones back around well over 12,000. I think we'll see it at about 13,100 or so.
+The big end of the wave that I see. I mean, if you really want the dire, dire prediction, the end of the wave, this whole ride happens about 2005. And I've been on your show over and over and over again talking about how the market was going to go to you know just under 12,000. I mean, I said that years ago, and everybody when the market was at like 6,000, 5,000, 4,000.
+
+[00:46:22] Art Bell:  
+You did say that. That's right. Yep.
+
+[00:46:25] Sean David Morton:  
+And I mean, the markets. I think the Dow Jones will still climb back up to by October of well, I'd say the spring of next year by 2002. I think we'll see the Dow Jones back around well over 12,000. I think we'll see it at about 13,100 or so.
 
 [00:46:42] Art Bell:  
 Wow.
@@ -572,7 +578,13 @@ It was at a- it was at a-
 Well, why would they take it from a repaired area in the first place?
 
 [01:34:29] Gilbert Lavoie:  
-Well, they took it from that corner. That was the designated area they were supposed to take. So, there they were near a repair area. They were near a burn mark. They were near a watermark. And if you were going to pick this cloth up, that would be the exact corner that you would have used to pick it up for 2,000 years. So, there's a lot of problems with that. Okay. And so, therefore, really, the carbon dating, because of the fact that the chemistry is different, is really of no value, unfortunately.
+Well, they took it from that corner. That was the designated area they were supposed to take. So, there they were near a repair area. They were near a burn mark. They were near a watermark. And if you were going to pick this cloth up, that would be the exact corner that you would have used to pick it up for 2,000 years. So, there's a lot of problems with that.
+
+[01:34:51] Art Bell:  
+Sure. Okay.
+
+[01:34:53] Gilbert Lavoie:  
+And so, therefore, really, the carbon dating, because of the fact that the chemistry is different, is really of no value, unfortunately.
 
 [01:35:04] Art Bell:  
 Oh no, that's-
@@ -1445,13 +1457,19 @@ Where am I in Maine? I'm from the great city of Portland, Maine.
 Okay.
 
 [03:10:09] Caller 5 (JD):  
-Listening to you on W, W.
+Listening to you on W, um-
 
-[03:10:14] Art Bell:  
-W is safe. I mean, they're pretty much everything easy. Yeah, everything easy to W. Pretty much. Except for KDKA. Yeah.
+[03:10:13] Art Bell:  
+W. W is safe. I mean, they're pretty much every- everything east of the-
+
+[03:10:18] Caller 5 (JD):  
+Yeah, everything east is W.
+
+[03:10:19] Art Bell:  
+Has a W. Pretty much. Except for KDKA.
 
 [03:10:23] Caller 5 (JD):  
-Anyways, I called in. It's amazing that I actually got through on the Shroud of Turin. Although, your guest is gone, so-
+Yeah, anyways, I called in. It's amazing that I actually got through on the Shroud of Turin. Although, your guest is gone, so-
 
 [03:10:31] Art Bell:  
 That's true.
@@ -1490,7 +1508,19 @@ And what is it? What does that mean? What are you? What?
 There's two things that an amillennialist does. The first thing is they take a look at Bible prophecy and they say, okay, this thing is written.
 
 [03:11:27] Art Bell:  
-First thing you got to do is learn how to say that. I can't even. Amillennial. Amillennialist. It's like trying to say unique New York three times fast. Anyway, so what are you all about?
+First thing you got to do is learn how to say that. I can't even. Amillennial-
+
+[03:11:31] Caller 5 (JD):  
+Amillennialist.
+
+[03:11:31] Art Bell:  
+See, it doesn't work.
+
+[03:11:33] Caller 5 (JD):  
+Yeah.
+
+[03:11:33] Art Bell:  
+It's like trying to say unique New York three times fast. Anyway, so what are you all about?
 
 [03:11:39] Caller 5 (JD):  
 The two things that we do. The first thing we do was we accept that this stuff was written 2,000 to 2,500 years ago, depending on which religion and what have you that you take all this prophecy from.

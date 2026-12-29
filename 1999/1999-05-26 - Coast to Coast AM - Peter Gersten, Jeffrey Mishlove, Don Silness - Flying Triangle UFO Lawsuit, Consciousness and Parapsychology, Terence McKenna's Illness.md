@@ -1116,7 +1116,13 @@ I did, yes, I did. But a lot of people in this generation that I see are- don't 
 I think there's something to that, but there's a funny paradox, which at least for me is that I'm beginning to feel that the distinction between internal and external is also something of an illusion. I'm now taking a renewed interest in a field that I had been avoiding all of my life, Art, which is the area of finance and commerce. I've gotten into it with a passion, and I used to reject it and think it was all materialistic. But now my feeling is that the marketplace, the world of commerce, is as much of an interior world, a reflection of the group mind, even the equivalent of a yoga ashram, as being isolated somewhere on a mountaintop.
 
 [01:24:05] Art Bell:  
-Well, where is the world of commerce better reflected than Wall Street and the stock market, both national and international? And right now it's really on a roll. I mean, it's what, at 10,700 and something or another? Went over 11,000. Just absolute boom times are underway. So, what does that mean to you, with respect to what you just said?
+Well, where is the world of commerce better reflected than Wall Street and the stock market, both national and international? And right now it's really on a roll. I mean, it's what, at 10,700 and something or another? Went over 11,000. Just absolute boom times are underway.
+
+[01:24:27] Jeffrey Mishlove:  
+Mm-hmm.
+
+[01:24:28] Art Bell:  
+So, what does that mean to you, with respect to what you just said?
 
 [01:24:34] Jeffrey Mishlove:  
 Well, it's very complex. The market goes up and down all the time. It's very volatile. Sometimes it's hard to tell whether it's about to crash. Many people say, you know, it's overinflated. Stocks are priced way too high.
@@ -1185,7 +1191,13 @@ Yes.
 Which is, "Art, would you please ask Doctor Mishlove to bring up, or bring up with him, the question of good and evil?" Is there a specific good and evil entity? In other words, do you view good as being an entity called God, bad as an entity called Satan or the devil? Is there that reality? Do you believe, or do you believe these are simply things within all of us, the God and the devil within all of us?
 
 [01:28:56] Jeffrey Mishlove:  
-I tend to agree with the second. The Zoroastrian religion is an ancient Persian religion that postulated two equal principles of good and evil constantly at battle with each other. And you find that in Christianity to some extent with the idea of Christ and Satan.
+I tend to agree with the second. The Zoroastrian religion is an ancient Persian religion that postulated two equal principles of good and evil constantly at battle with each other.
+
+[01:29:08] Art Bell:  
+Yes.
+
+[01:29:08] Jeffrey Mishlove:  
+And you find that in Christianity to some extent with the idea of Christ and Satan.
 
 [01:29:15] Art Bell:  
 Indeed.

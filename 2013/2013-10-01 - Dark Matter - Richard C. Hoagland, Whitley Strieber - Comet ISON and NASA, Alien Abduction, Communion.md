@@ -1611,7 +1611,13 @@ That may be when you learn about the next chapter. Who knows?
 Yeah, maybe.
 
 [02:44:11] Art Bell:  
-Let's see. You're on the air with Whitley Strieber. Hello. Hello. Hello, it's Dark Matter. You're on the air.
+Let's see. You're on the air with Whitley Strieber. Hello.
+
+[02:44:15] Caller 4 (Tim):  
+Hello?
+
+[02:44:16] Art Bell:  
+Hello, it's Dark Matter. You're on the air.
 
 [02:44:18] Caller 4 (Tim):  
 Hi, this is Tim calling from Louisiana.

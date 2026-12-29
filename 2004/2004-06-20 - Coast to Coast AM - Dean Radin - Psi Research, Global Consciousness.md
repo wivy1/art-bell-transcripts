@@ -534,13 +534,19 @@ Well, Art, the reason I called-do you remember last week a lady calling in about
 I do indeed, and then following that, an unexplained fire, which in her mind was attributed to the fireball.
 
 [00:36:56] Caller 6 (Danny):  
-Correct. She said she felt heat on her cheek,
+Correct. She said she felt heat on her cheek and-
 
 [00:36:58] Art Bell:  
-And that's right. Yes,
+That's right. Yes.
 
 [00:36:59] Caller 6 (Danny):  
-Different things like that. Yes. Well, the interesting part about that is the station that I listen to out here. Our local station is KFI.
+And different things like that.
+
+[00:37:00] Art Bell:  
+Yes.
+
+[00:37:00] Caller 6 (Danny):  
+Well, the interesting part about that is the station that I listen to out here. Our local station is KFI.
 
 [00:37:07] Art Bell:  
 Yes.

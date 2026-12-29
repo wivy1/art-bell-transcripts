@@ -983,7 +983,13 @@ Oh.
 And then we don't get you coast to coast though at all. I usually pick you up from KSTP Minneapolis.
 
 [01:13:22] Art Bell:  
-Yeah, you know why that is? It's because for some reason Canadian stations are afraid of American politics, and so they shy away from it. But my show is so, you know, kind of eclectic that I really think a number of Canadian stations would want to begin to reconsider. And we might have the one show that really would play very well in Canada.
+Yeah, you know why that is?
+
+[01:13:24] Caller 8:  
+Mm-hmm.
+
+[01:13:24] Art Bell:  
+It's because for some reason Canadian stations are afraid of American politics, and so they shy away from it. But my show is so, you know, kind of eclectic that I really think a number of Canadian stations would want to begin to reconsider. And we might have the one show that really would play very well in Canada.
 
 [01:13:47] Caller 8:  
 Oh yes, definitely. I know lots of people that listen to Dreamland because there is a lot of UFO sightings around here. Like I don't know, sightings. We have the one in Lockport, where like Lockport's about 30 miles north of Winnipeg, and they're in July in the summer. That like the whole town saw it. It was like about 200 feet in the air.
@@ -2570,7 +2576,13 @@ Oh my God, 35 years later! How can you be sure it was the same?
 Well, it looked exactly the same. So about, I made a date with her, and about six weeks later, we were married.
 
 [02:25:08] Art Bell:  
-Right. Fast, fast courtship.
+Right.
+
+[02:25:09] Caller 20:  
+Yeah.
+
+[02:25:09] Art Bell:  
+Fast, fast courtship.
 
 [02:25:10] Caller 20:  
 Yeah. So it didn't last all that long, and we got divorced. And 13 years later, I was working in Laughlin, Nevada. You know where that is?
@@ -3888,7 +3900,19 @@ The ratings are out.
 Yeah.
 
 [03:06:15] Art Bell:  
-And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in a book in a ratings book, sir.
+And we went from like about a number-I'm talking about my time slot now-
+
+[03:06:19] Caller 33 (Scott):  
+Uh-huh.
+
+[03:06:20] Art Bell:  
+From like about a number thirteen ranked-
+
+[03:06:22] Caller 33 (Scott):  
+Uh-huh.
+
+[03:06:23] Art Bell:  
+To like tied for number two in a book in a ratings book, sir.
 
 [03:06:26] Caller 33 (Scott):  
 That's three months?

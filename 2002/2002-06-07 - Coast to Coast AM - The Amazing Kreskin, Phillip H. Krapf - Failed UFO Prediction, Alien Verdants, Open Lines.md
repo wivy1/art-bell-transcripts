@@ -1112,7 +1112,13 @@ Yes, she does. She really does.
 And I'll tell you what I'll do. She has a very good friend named Evelyn Paglini, who is a witch, a witch, and we'll have them do another program together one of these days.
 
 [01:16:28] Caller 2:  
-Okay. How's that? Yeah. How are all your cats?
+Okay.
+
+[01:16:29] Art Bell:  
+How's that?
+
+[01:16:29] Caller 2:  
+Yeah. How are all your cats?
 
 [01:16:31] Art Bell:  
 All four of them are just spiffy, just spiffy.
@@ -1942,7 +1948,13 @@ Well, just to be safe, maybe so.
 Okay, well, maybe is right, but I don't think so. I think the most obvious explanation is the one that's probably true. And you know, I've seen the families, I've heard recounts of the cell phone conversations and all the rest of it, and those passengers obviously intended on taking that plane down as a last resort. They knew damn well where they were headed and what their fate was going to be, and they made a group decision on that airplane. I mean, we all know that from the conversations that occurred. So, to me, the most obvious is probably the truth, and I will consider those people to be heroes until I would learn otherwise, and I don't think I will. Wildcard line, you're on the air. Hello.
 
 [01:56:06] Caller 16:  
-Hey, Art. Hey yes. I'm in Honolulu, listening on KHVH.
+Hey, Art.
+
+[01:56:07] Art Bell:  
+Hey, yes.
+
+[01:56:08] Caller 16:  
+Um, I'm in Honolulu, listening on KHVH.
 
 [01:56:12] Art Bell:  
 Yes, sir.

@@ -741,7 +741,13 @@ All right, this first stone shows an image of what looks to me like, you know, i
 Yes. And they're the winged beings. Ken Carey wrote about them in a book called the *Return of the Bird Tribes*.
 
 [01:11:38] Robert Ghost Wolf:  
-And what will if if they go into those pictures? I also have petroglyphs that tell of ancient sightings where these figures are again duplicated. They're all over the place. I mean, there's I can take you to Central Idaho. I can take you to Illinois. I can take you up to Minnesota. I can take you to parts of New Mexico and down to South America where these wing beings appear. There are many carvings and petroglyphs in the stones of these wing beings, all throughout the St. Louis area where the mounds are, and they're just very interesting. The reason why I have them up on the web is because someone like me, who could be considered another recruit, and I talk about a lot of things, but a lot of people don't see where these stories are coming from. A lot of people don't see where the Native American stories are coming from.
+And what will if if they go into those pictures? I also have petroglyphs that tell of ancient sightings where these figures are again duplicated. They're all over the place. I mean, there's I can take you to Central Idaho. I can take you to Illinois. I can take you up to Minnesota. I can take you to parts of New Mexico and down to South America where these wing beings appear. There are many carvings and petroglyphs in the stones of these wing beings, all throughout the St. Louis area where the mounds are, and they're just very interesting. The reason why I have them up on the web is because someone like me, who could be considered a nut or a kook-
+
+[01:12:30] Art Bell:  
+Mm-hmm.
+
+[01:12:31] Robert Ghost Wolf:  
+And I talk about a lot of things, but a lot of people don't see where these stories are coming from. A lot of people don't see where the Native American stories are coming from.
 
 [01:12:41] Art Bell:  
 I appreciate you're doing this. It really does help, and you're right. Adding some visual aspect to what you're talking about helps a lot. That's why we have the website there. It's invaluable, and of course, then if it's okay with you, we will publish those in the newsletter as well.
@@ -910,7 +916,7 @@ All right, but again, with the stones, there's a pyramid, undisclosed location. 
 There were many statues that basically duplicated the figure that you're looking at on the stone that has the eagle head or the falcon head. Definitely a bird head. Sort of looks like what we saw on Stargate.
 
 [01:35:41] Art Bell:  
-Yeah, it does.
+Yeah, it does, doesn't it?
 
 [01:35:43] Robert Ghost Wolf:  
 Or again, like I said, could be Horus, could be Rigel. It depends on the interpretation. Over here, they're known as the Agua Hanui, the wing beings. The you asked me about the dating of stones and could they be dated?

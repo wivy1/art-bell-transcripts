@@ -1268,7 +1268,13 @@ Oh yes.
 This book is to come out in July. Colonel Corso, who was part of Eisenhower's staff, who had a distinguished and extraordinary military career, absolutely confirms that the Roswell incident was extraterrestrial. That he saw a body. That he was involved with the disposition of the pieces of the wreckage to various companies. This will break no ground, but I want to say I think we can go much farther than that. Much farther than that. And I'm looking forward to some things that will change the complexion of the way all of this is dealt with by the establishment. I'm really looking forward to that day.
 
 [01:53:46] Art Bell:  
-I'm not certain what I just heard. I think I just heard you say yes. There will be some things we will learn. Yes. That we haven't learned before. Is that right?
+I'm not certain what I just heard. I think I just heard you say yes. There will be some things we will learn-
+
+[01:53:53] Paul Davids:  
+Yes.
+
+[01:53:53] Art Bell:  
+That we haven't learned before. Is that right?
 
 [01:53:56] Paul Davids:  
 Yes. Yes.
@@ -1744,7 +1750,19 @@ Oh yes, but I'm just suggesting that he receive it sooner than later. It's merel
 Well, yes, maybe so, maybe not. I also am a strong believer of forgiveness, and That is important to forgive people, and that in some cases people can completely change their lives around. I've I actually work with youth here in Seattle who have gotten in a lot of trouble with the law. Not
 
 [02:22:44] Art Bell:  
-Yeah, you know, for certain transgressions, I certainly agree with you. In other words, second chanceville, no problem. All right, but for other transgressions like murder, no way, no second chance for a murderer. Not in my eyes. Goodbye, goodbye. It's a tough issue.
+Yeah, you know, for certain transgressions, I certainly agree with you.
+
+[02:22:48] Caller 12 (Nick):  
+Mm-hmm.
+
+[02:22:48] Art Bell:  
+In other words, second chanceville, no problem.
+
+[02:22:51] Caller 12 (Nick):  
+Mm-hmm.
+
+[02:22:51] Art Bell:  
+All right, but for other transgressions like murder, no way, no second chance for a murderer. Not in my eyes. Goodbye, goodbye. It's a tough issue.
 
 [02:23:05] Caller 12 (Nick):  
 Yeah, it's a very tough issue.
@@ -2439,7 +2457,13 @@ You're welcome.
 Take care. That's it. If they say guilty, I mean that is our system, and I know of no better system. 12 people, 12 citizens, who sit and listen to arguments, heated, passionate evidence presented on both sides, and then make a reasonable judgment. And every time you talk of things of this sort, you have to use the word reasonable, because there is no absolute. There's no absolute, so it has to be. You have to contend with the word reasonable, and you're going to come down to that every time. Guilt beyond any reasonable doubt, or a reasonable conclusion of innocence. Reasonable, reasonable, reasonable. East of the Rockies, you're on the air. Good morning.
 
 [03:01:18] Caller 24:  
-Oh, good. Pleasant. Good morning to you from Oklahoma. Yes, sir. I've missed quite a bit of your show tonight, but the fax you just read. Apparently, some people's been saying that their Christian belief teaches them to forgive, and therefore they can't go for the death penalty.
+Oh, good. Pleasant. Good morning to you from Oklahoma.
+
+[03:01:21] Art Bell:  
+Yes, sir.
+
+[03:01:22] Caller 24:  
+I've missed quite a bit of your show tonight, but the fax you just read. Apparently, some people's been saying that their Christian belief teaches them to forgive, and therefore they can't go for the death penalty.
 
 [03:01:35] Art Bell:  
 Actually, they're a little more pointed than that. They, I'm the one talking about revenge, and they tell me that I'm not Christian. I cannot be a Christian if I use and believe in revenge. Use the word revenge, and so then my response to that is that if that makes me non-Christian, then so be it.

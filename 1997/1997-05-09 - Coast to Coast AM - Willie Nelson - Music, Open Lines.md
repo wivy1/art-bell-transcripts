@@ -673,10 +673,10 @@ Deals along the way, compromises along the way that anything, any promise that y
 Yeah, yeah, that's this. It seems like you know such a great country, and we really do have a lot of freedom. But there's some basic things that are really wrong, and that's one of them. And it applies not just to the president, but it applies to all of our government. And I just don't know what we're going to do about that because it seems like it's getting worse, not better.
 
 [00:48:15] Willie Nelson:  
-It's Big Brother looking after us,
+It's Big Brother looking after us, you know.
 
 [00:48:18] Art Bell:  
-You know. Yeah. You ever wonder what it's going to be like, you know, for your children, for the next generation, generation after that, what this country, what the world is going to be like?
+Yeah. You ever wonder what it's going to be like, you know, for your children, for the next generation, generation after that, what this country, what the world is going to be like?
 
 [00:48:30] Willie Nelson:  
 Well, I think I know how some people would like for it to be.
@@ -2296,10 +2296,16 @@ Sure I'm sure that's the origin of it. That's the origin of the law that I'm tal
 Ah, well, all right then. What about all this crazy music that's out there right now? The rap stuff, the stuff -
 
 [01:48:31] Willie Nelson:  
-That's the ones they're after.
+That's the ones they're after, you know.
 
 [01:48:31] Art Bell:  
-Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flynt stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.
+Yeah, I know that.
+
+[01:48:31] Willie Nelson:  
+Yeah.
+
+[01:48:32] Art Bell:  
+I know that. But but so kind of like Larry Flynt stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.
 
 [01:48:59] Willie Nelson:  
 Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen to what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.

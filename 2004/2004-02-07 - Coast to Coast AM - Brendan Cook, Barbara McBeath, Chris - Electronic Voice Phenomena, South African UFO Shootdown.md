@@ -2735,7 +2735,13 @@ Yes.
 Okay.
 
 [02:38:06] Brendan Cook:  
-And she, this was the lady I was talking about earlier that originally, her and her husband had heard us on your show, and decided they were going to prove us wrong and show us how full of it we are.
+And she, this was the lady I was talking about earlier that originally, her and her husband had heard us on your show, and decided they were going to prove us wrong and-
+
+[02:38:15] Art Bell:  
+Oh, that's right.
+
+[02:38:15] Brendan Cook:  
+-show us how full of it we are.
 
 [02:38:17] Art Bell:  
 That's right. Yeah.

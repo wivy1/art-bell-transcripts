@@ -2165,10 +2165,10 @@ Ah, so if people aren't sure, they can go to my website, jump over to yours, and
 And remember, you know my old you know alma mater is no single point failure. So we're giving you three numbers. If one is working, Ted Koppel will get the message. I mean, I sat down with him years ago, and he said, you know, I had to bring him proof of a conspiracy. This is as close to proof on the Cydonia issue as anyone could come. Just before you're going to get the opportunity, after 22 years of waiting, you turn off the damn camera.
 
 [02:42:33] Art Bell:  
-And I suspect they're turning off their fax machines. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hi.
+And I suspect they're turning off their fax machines. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[02:42:42] Caller 11:  
-Good morning, Mr. Art, and Mr. Richard, calling from Seattle.
+[02:42:41] Caller 11:  
+Hi. Hi, good morning, Mr. Art, and Mr. Richard. Um, I'm calling from Seattle.
 
 [02:42:47] Art Bell:  
 Yes, sir.

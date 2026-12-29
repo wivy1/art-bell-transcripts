@@ -2000,10 +2000,16 @@ That's right. And even a simpler thing: if you throw a ball into the air, first 
 That's right.
 
 [02:43:59] Brian Greene:  
-And the question was: is the universe also expanding ever slower as it's getting ever bigger? And we thought the answer was yes, but now recent experiments seem to indicate that maybe the universe is expanding ever quicker. That would be as if you throw a ball into the air, and as it goes up, it starts to go faster and faster. Now-
+And the question was: is the universe also expanding ever slower as it's getting ever bigger? And we thought the answer was yes, but now recent experiments seem to indicate that maybe the universe is expanding ever quicker. That would be as if you throw a ball into the air,
+
+[02:44:14] Art Bell:  
+Uh-huh.
+
+[02:44:14] Brian Greene:  
+And as it goes up, it starts to go faster and faster. It doesn't slow down.
 
 [02:44:17] Art Bell:  
-Now what, sir, could account for that?
+Now, now what, sir, could account for that?
 
 [02:44:20] Brian Greene:  
 Well, it's an interesting story that might account for that. Many years ago, Albert Einstein introduced something to physics known as the cosmological constant. It's a fancy name for a fairly simple idea. It's the suggestion that throughout the universe there might be an energy that permeates the vacuum of empty space, and that energy, it turns out, could be responsible for pushing the universe to expand a little bit more quickly than we would have thought if there was no cosmological constant. So that may account for it.

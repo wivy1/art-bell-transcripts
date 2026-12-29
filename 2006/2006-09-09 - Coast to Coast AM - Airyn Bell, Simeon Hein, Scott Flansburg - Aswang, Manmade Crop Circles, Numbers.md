@@ -318,7 +318,13 @@ Yeah.
 Six bacteria, including anthrax and pneumonia. Nine chemicals, including acetylene chloride. 26 heavy metals, including arsenic, gold, lead, mercury, silver, uranium, and zinc. Four molds, seven viruses, two cancers, two vaccines, two sedatives. Now that's in a sample of chemtrails, sir.
 
 [00:27:25] Caller 4:  
-Well, that's what I was going-you know-the direction I was heading with his thermite findings. The three of the basic ingredients in thermite is iron, magnesium, and aluminum. And if you look at the building itself, it was made out of steel girders, and byproduct that is iron oxide or rust. Most of the airplane bodies are made out of aluminum, which when it starts corroding, you get aluminum oxide. And there are quite a few mechanical pieces that are made out of magnesium.
+Well, that's what I was going-you know-the direction I was heading with his thermite findings. The three of the basic ingredients in thermite is iron, magnesium, and aluminum. And if you look at the building itself, it was made out of steel girders, and byproduct that is iron oxide or rust. Most of the airplane bodies are made out of aluminum.
+
+[00:28:00] Art Bell:  
+That's correct.
+
+[00:28:00] Caller 4:  
+Which, when it - when it starts corroding, you get aluminum oxide. And there are quite a few mechanical pieces that are made out of magnesium.
 
 [00:28:06] Art Bell:  
 Are you one of these 9/11 people who thinks that the U.S. government did it to itself?

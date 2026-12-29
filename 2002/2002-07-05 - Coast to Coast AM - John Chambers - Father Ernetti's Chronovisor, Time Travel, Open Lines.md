@@ -1542,7 +1542,13 @@ Well, I've talked to people that doesn't, you know, they don't seem like they ha
 Yeah. No. Listen, I understand what you're saying, but you're saying that the room went away, the senses, the smell.
 
 [01:52:32] Caller 13 (Sue):  
-Well, everything about it came back, and it was so. I mean, it was just so real. But then I started to think about it a little bit more. And when I was younger, around that age, I would have always a sense of someone watching me. Oh. So I'm thinking there might be a connection to the fact that this event happens now, where I flash back to being, you know, 14.
+Well, everything about it came back,
+
+[01:52:35] Art Bell:  
+Wow.
+
+[01:52:35] Caller 13 (Sue):  
+and, um, and it was so- I mean, it was just so real. But then I started to think about it a little bit more. And when I was younger, around that age, I would have always a sense of someone watching me. Oh. So I'm thinking there might be a connection to the fact that this event happens now, where I flash back to being, you know, 14.
 
 [01:53:00] Art Bell:  
 Yes.
@@ -2141,7 +2147,13 @@ And I'd like to sort of put forward a little bit of a thought for your listeners
 You bet.
 
 [02:24:19] Caller 20 (Doug):  
-The only breaks that there are within these waves are because we don't have, let's say, instruments to measure them yet. We didn't know that microwaves existed until we had something that could detect them, and then that filled in that gap.
+The only breaks that there are within these waves are because we don't have, let's say, instruments to measure them yet. We didn't know that microwaves existed until we had something that could detect them, and then
+
+[02:24:36] Art Bell:  
+That's true.
+
+[02:24:37] Caller 20 (Doug):  
+that filled in that gap.
 
 [02:24:39] Art Bell:  
 That's absolutely correct. Yes, I mean they were all around us, and until we realized their presence and invented something ultimately to produce them. Yeah, we have no idea.

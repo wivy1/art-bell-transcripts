@@ -1798,7 +1798,13 @@ Oh man!
 Well, you know, graduating to a higher it does sound a little bit like that.
 
 [02:26:36] Alex Collier:  
-Well, when you die, you go to that place as well. You go to another dimensional realm, another density, only to come back into physicality. You do. I mean, reincarnation. Yes, Dannion went to that place, and he came back, and he remembers it.
+Well, when you die, you go to that place as well. You go to another dimensional realm, another density, only to come back into physicality. You do. I mean, look at Dannion.
+
+[02:26:48] Art Bell:  
+Reincarnation.
+
+[02:26:50] Alex Collier:  
+Yes, Dannion went to that place, and he came back, and he remembers it.
 
 [02:26:54] Art Bell:  
 I know.
@@ -1951,10 +1957,10 @@ Well, yeah, but you mentioned another gentleman who also received similar messag
 So he refused to go public.
 
 [02:31:39] Art Bell:  
-Yeah, exactly.
+Yeah, exactly. So...
 
-[02:31:40] Alex Collier:  
-So I mean, there's a burden, there's a risk. You know, you go through it every day yourself.
+[02:31:42] Alex Collier:  
+I mean, there's a burden, there's a risk. You know, you go through it every day yourself, Art.
 
 [02:31:46] Art Bell:  
 Yeah, I know. Do you feel that it was random that you were selected, just randomly?

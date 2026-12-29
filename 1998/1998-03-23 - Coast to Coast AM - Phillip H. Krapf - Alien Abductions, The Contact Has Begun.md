@@ -767,7 +767,7 @@ I see. Again, probably to calm you, to make you feel familiar,
 And also because they, at first, I could not distinguish between individual individuals because they all looked so much alike to me, except for the different sizes. And there was five, two to five, four, so that the people I was dealing with, Gus and some others, I wouldn't make the mistake of addressing someone else when I'm thinking I'm talking to him.
 
 [00:52:39] Art Bell:  
-Now you said they spoke to you in a language you'd never be able to discern, and yet you understood. How?
+Now you said they spoke to you in a language you'd never be able to discern, and yet you understood. How did that-
 
 [00:52:45] Phillip H. Krapf:  
 No, no. He spoke to me in English. Now, I did not see any lip movement. What I did was I compared it to a parrot. How a parrot could actually mimic human sounds without using lips or tongue, and I did not see any lip movement.
@@ -794,7 +794,13 @@ I don't think I ever learned how to communicate telepathically. So I spoke aloud
 Yeah, but that's a little difficult to truly discern because none of us really knows what it's like to hear someone speak to you telepathically.
 
 [00:54:21] Phillip H. Krapf:  
-At this point, I don't rule anything out. I think anything's possible. Before, I would have said no way. Well, now I'm not saying.
+At this point, I don't rule anything out. I think anything's possible. Before, I would have said no way.
+
+[00:54:28] Art Bell:  
+Well, I-
+
+[00:54:28] Phillip H. Krapf:  
+Now I'm not saying-
 
 [00:54:29] Art Bell:  
 Yeah, if something is speaking to you, some being is speaking to you, and the lips are not moving.
@@ -1136,7 +1142,13 @@ Was that what that is?
 Yeah.
 
 [01:18:17] Phillip H. Krapf:  
-I never. My wife's a Star Trek fan, and my daughter. I have seen a few of them, but I don't know. Anyway, so my question was, well, then you're going to, you know, you're going to take care of these people, and they said, no, absolutely not. That's your job. But when they see the poss when the good people of the world, and they estimate that at 80%, they figure all the mischief in the world, the crime, the mischief, the international terrorist is well, it's actually a pretty large percentage, about 20%, which is a lot of people.
+I never. My wife's a Star Trek fan, and my daughter. I have seen a few of them, but I don't know. Anyway, so my question was, well, then you're going to, you know, you're going to take care of these people, and they said, no, absolutely not. That's your job. But when they see the poss when the good people of the world, and they estimate that at 80%, they figure all the mischief in the world, the crime, the mischief, the international-
+
+[01:18:47] Art Bell:  
+Small percentage.
+
+[01:18:48] Phillip H. Krapf:  
+Terrorists is- Well, it's actually a pretty large percentage, about 20%, which is a lot of people.
 
 [01:18:54] Art Bell:  
 It is,
@@ -1274,9 +1286,9 @@ That's actually, I spent quite a bit of time in the book discussing the delightf
 I can hear a lot of people out there saying, "Beam me up, right now! I'm ready for that."
 
 [01:30:19] Phillip H. Krapf:  
-I should write a Verdant cookbook.
+Yeah. I should write a Verdant cookbook, except I can't get hold of their plant material.
 
-[01:30:21] Art Bell:  
+[01:30:25] Art Bell:  
 All right, here come the people. First-time caller line, you're on the air with Phillip Krapf. Hi.
 
 [01:30:31] Caller 1:  

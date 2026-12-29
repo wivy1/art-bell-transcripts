@@ -1223,7 +1223,25 @@ I don't know. That's a good question. But there I was. I got out my truck. Now I
 Good point. I mean, others have, in a situation like yours, actually run out and run under the craft. And what did he get for his effort? Abducted. So yeah, you're right.
 
 [02:07:57] Caller 6 (Ann):  
-I went home that day, that evening, that night after that, and I was very calm. I thought, well, that was really cool. I see my first UFO. And then this bump appears on my arm, Art. Oh. Yeah, a little tiny bump, not very big, but never been there before. I need to go to a scientist or a physician, have it removed, to see if there's anything in there. Right, right. I know they wouldn't be interested in me because I'm not capable of reproducing, so I don't think they're interested in, you know, probing me or anything. But it was, I was too calm after the whole thing happened.
+I went home that day, that evening, that night after that, and I was very calm. I thought, well, that was really cool. I see my first UFO. And then this bump appears on my arm, Art.
+
+[02:08:06] Art Bell:  
+Oh?
+
+[02:08:07] Caller 6 (Ann):  
+Yeah, a little tiny bump, not very big, but never been there before. I need to go to a scientist or a physician, have it removed, to see if there's anything in there.
+
+[02:08:16] Art Bell:  
+Right.
+
+[02:08:16] Caller 6 (Ann):  
+Okay?
+
+[02:08:17] Art Bell:  
+Right.
+
+[02:08:17] Caller 6 (Ann):  
+I know they wouldn't be interested in me because I'm not capable of reproducing, so I don't think they're interested in, you know, probing me or anything. But it was, I was too calm after the whole thing happened.
 
 [02:08:28] Art Bell:  
 So in other words, obviously something more occurred to you, something you don't consciously recall.
@@ -1906,17 +1924,23 @@ They said it was just this little blood vessel thing, but they didn't really che
 [02:57:08] Art Bell:  
 All right, Holly. Thank you. She had she was pretty hesitant to talk about that, but when she was first on the line, she said something was put up my nose. Now she finally broke down and told us here, but she obviously didn't want to talk too much about it for whatever reason. She said, "Oh, that's too gross." First time on the line, you're on the air. Good morning.
 
+[02:57:32] Caller 13:  
+Hello.
+
+[02:57:32] Art Bell:  
+Hello.
+
 [02:57:34] Caller 13:  
-Hello. Hello. Hello. Good to see you on the air again, Art.
+Hello. Good to see you on the air again, Art.
 
 [02:57:37] Art Bell:  
 Well, you can't actually see me unless you're looking at the webcam, but here I am.
 
 [02:57:40] Caller 13:  
-Here you. Here you. This is my first time. I'm a little bit nervous, but it's all right.
+Hear you. Hear you. This is my first time. I'm a little bit nervous, but-
 
-[02:57:45] Art Bell:  
-Where are you?
+[02:57:44] Art Bell:  
+It's all right. Where are you?
 
 [02:57:45] Caller 13:  
 I am in eastern Utah. Okay, I'm in northern, kind of more in the north.

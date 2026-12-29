@@ -1512,10 +1512,16 @@ Oh, I got started when I was 12 years old writing for... I grew up in Utah. And 
 All right, that's under. I began about twelve, too, with radio, very early. I knew exactly what I wanted to do, and you obviously did as well.
 
 [02:05:38] Jack Anderson:  
-What kind of radio did you do?
+What kind of radio did you do? Did you-
 
-[02:05:41] Art Bell:  
-You know, if you start out talking, it's really funny that you should bring that up because what started me in radio is something you took a shot at one time.
+[02:05:42] Art Bell:  
+You know, it's funny-
+
+[02:05:43] Jack Anderson:  
+Did you start out talking?
+
+[02:05:44] Art Bell:  
+It's really funny that you should bring that up because what started me in radio is something you took a shot at one time.
 
 [02:05:50] Jack Anderson:  
 Uh huh.

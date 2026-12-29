@@ -431,10 +431,16 @@ Well, after the show, sometimes I'll show up on 3830.
 38?
 
 [00:32:06] Art Bell:  
-30 on 75 meters.
+30 on 75 meters, yeah.
 
 [00:32:08] Caller 7:  
-Yeah. Oh, okay. Sometimes tried to get you last night, but I didn't hear you in there.
+Oh, okay. I-
+
+[00:32:09] Art Bell:  
+Sometimes.
+
+[00:32:10] Caller 7:  
+Tried to get you last night, but I didn't hear you in there.
 
 [00:32:14] Art Bell:  
 Well, I wasn't there last night, and even on the best of nights on seventy five, that's going to be a pretty long haul.
@@ -2261,10 +2267,22 @@ Oh, I'm in Southern Manitoba, Canada. I've spoken with you on the air in the pas
 Oh, this is a new one on me.
 
 [02:28:19] Caller 17:  
-Yeah, I didn't really bring this right out in the open to you, but I understand. Yeah. Well.
+Yeah, I didn't really bring this right out in the open to you, but-
+
+[02:28:23] Art Bell:  
+I understand.
+
+[02:28:24] Caller 17:  
+Yeah. Well.
 
 [02:28:25] Art Bell:  
-So you found this feral person when your onions were disappearing, living in your basement, and you did what?
+So you found this feral person when your onions were disappearing,
+
+[02:28:29] Caller 17:  
+Yeah.
+
+[02:28:29] Art Bell:  
+This person living in your basement, and you did what?
 
 [02:28:32] Caller 17:  
 Well, I didn't really know what to do at first. I tried coaxing him out of there and getting him to come out and see me and face me, and I caught a glimpse of him. He had long hair and long fingernails, and he was really afraid of me and afraid of everything. Yes. I spent a great deal of time trying to talk him out of there and you know get him to come out. Well, that didn't succeed. I had remembered a phone call I'd gotten from some lady about three weeks before I found him. I mean, I'd heard some coughing and sneezing coming from down there, and this lady had asked me on the phone. She said, "You know this person," and I said, "No." She says, "Well, this person gave me your name as a reference." I said, "Really? Well, I don't have any kids, and I'm here alone. At least I thought I was. Mind you, I'd had some little experiences with funny things happening, and I thought, well, maybe it's just some of the relatives playing games with me or something." Anyway, that was in January of 1997, and in December of 1997, somebody had dropped off a stray cat. Well, there's a few other things that happened regarding that feral person and things, but they dropped off a cat, and this had happened in the past. I just happened to adopt this little cat. Was just a big kitten, five months to the day exactly. Five months to the day, May of nineteen-, May 13th, 1998, I found this cat brutally smashed and mutilated, and it had definitely been tortured, and all the blood had been drained out of it.
@@ -2483,7 +2501,16 @@ Yeah, I kind of had my own homemade voodoo. I've kind of considered it. It's bee
 What he is doing is sending into the ethereal and then manifesting into the physical, and it will be in his general vicinity. That's excellent.
 
 [02:40:48] Caller 20 (Tony):  
-Oh, oh, good. Excellent. Good advice. Well, thanks, Evelyn. I'm here. Welcome. Thank you.
+Oh, oh, good.
+
+[02:40:49] Evelyn Paglini:  
+Excellent.
+
+[02:40:50] Caller 20 (Tony):  
+Good advice. Well, thanks, Evelyn, and good to speak to you.
+
+[02:40:51] Evelyn Paglini:  
+You're welcome.
 
 [02:40:52] Art Bell:  
 All right, is what that man is doing, Evelyn, as potentially powerful as somebody who would take a course and understand specifically, how to do a ritual? Could it is it potentially as powerful if he believes it that strongly?

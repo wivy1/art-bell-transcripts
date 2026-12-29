@@ -116,7 +116,7 @@ McAllen, Texas again.
 McAllen, Texas. Yes, sir.
 
 [00:26:12] Caller 2:  
-I like your show.
+First of all, I like your show.
 
 [00:26:14] Art Bell:  
 Well, that's good.
@@ -1175,19 +1175,19 @@ Thank you.
 Happy fiftieth.
 
 [01:18:28] Art Bell:  
-Yes, yes,
+Yes, yes, yes.
 
 [01:18:29] Caller 15 (Frances):  
-Yes. Yeah, and you know that black cape-it's par for the course.
-
-[01:18:32] Art Bell:  
-And
-
-[01:18:33] Caller 15 (Frances):  
-You need the black balloons for men.
+Yeah, and you know that black crepe-it's par for the course. And you need the black balloons for men.
 
 [01:18:36] Art Bell:  
-They're pretty funny balloons. I have black balloons.
+Let's see, do I have black balloons?
+
+[01:18:36] Caller 15 (Frances):  
+They're pretty funny.
+
+[01:18:37] Art Bell:  
+I have black balloons.
 
 [01:18:38] Caller 15 (Frances):  
 Do you have them?
@@ -2428,7 +2428,7 @@ And I just wrote it down tonight.
 You remember that commercial? Your brain, your brain on drugs.
 
 [02:19:03] Caller 32:  
-That's right. I hope I'm just disconnected, not completely.
+That's right. I hope I'm just disconnected, not completely discombobulated.
 
 [02:19:08] Art Bell:  
 No, sir. It's the beginning. I can tell you. I know the science.

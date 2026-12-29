@@ -1081,8 +1081,14 @@ Yeah, no kidding. But the IT, Ginger.
 [01:51:06] Art Bell:  
 Ah, yes.
 
-[01:51:11] Caller 6 (Chris):  
-You know, yeah. It's a provocative thing. I hope it's not a hoax because it really is about real. I'm thinking it's the preliminary phase in this new technology. We have these personal antigravity something or other, like a scooter or a small time thing that doesn't really go very high or you know very fast, but it gets us used to the idea. I used to watch The Jetsons when I was a kid, and I thought, oh yeah, that's the future for me. But you know, of course, we wait and see. It could be horses and buggies because if the technology breaks down, that's what we'll be back to.
+[01:51:07] Caller 6 (Chris):  
+You know, yeah. It's a provocative thing. I hope it's not a hoax because it really is about time for us to-
+
+[01:51:14] Whitley Strieber:  
+Let's hope it's something real.
+
+[01:51:17] Caller 6 (Chris):  
+I'm thinking it's the preliminary phase in this new technology. We have these personal antigravity something or other, like a scooter or a small time thing that doesn't really go very high or you know very fast, but it gets us used to the idea. I used to watch The Jetsons when I was a kid, and I thought, oh yeah, that's the future for me. But you know, of course, we wait and see. It could be horses and buggies because if the technology breaks down, that's what we'll be back to.
 
 [01:51:43] Art Bell:  
 That's right. All right.

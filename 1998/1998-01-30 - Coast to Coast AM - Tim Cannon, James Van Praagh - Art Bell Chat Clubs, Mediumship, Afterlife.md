@@ -647,7 +647,13 @@ Because by choosing that, perhaps they alleviate the negative karma of mankind t
 James, do they choose that, or is it predestined?
 
 [00:41:15] James Van Praagh:  
-I believe that well both. I believe they do choose it. I do believe they choose it, and I do believe you know you have to look at it also that maybe by taking on this condition of this AIDS or cancer, maybe they're teaching their family and their loved ones unconditional love. Maybe they're teaching them lessons in love. And how do we know that that soul who has this disease is not supposed to go through that experience for the whole experience of it?
+I believe that well both. I believe they do choose it. I do believe they choose it, and I do believe you know you have to look at it also that maybe by taking on this condition of this AIDS or cancer, maybe they're teaching their family and their loved ones unconditional love. Maybe they're teaching them lessons in love.
+
+[00:41:31] Art Bell:  
+Yeah.
+
+[00:41:31] James Van Praagh:  
+And how do we know that that soul who has this disease is not supposed to go through that experience for the whole experience of it?
 
 [00:41:39] Art Bell:  
 We don't know.
@@ -1856,7 +1862,19 @@ I'm here in the Central Valley in California. My name is Judy.
 Okay, Judy.
 
 [01:41:32] Caller 8 (Judy):  
-What I'm kind of curious about is, ever since I was a little girl, I've had experiences where I've felt like I'm not alone. And sometimes I would feel the presence, and actually, like out of the corner of my eye, I would see, you know, things being a little girl and stuff. I would see things like unicorns and things that were fun for me as a child, and I could talk to, and they were my friends because we were real isolated as children. And then as I grew older, I quit seeing the fantasy type things. I guess you would say.
+What I'm kind of curious about is, ever since I was a little girl, I've had experiences where I've felt like I'm not alone.
+
+[01:41:42] James Van Praagh:  
+Uh-huh.
+
+[01:41:42] Caller 8 (Judy):  
+And sometimes I would feel the presence, and actually, like out of the corner of my eye, I would see, you know, things being a little girl and stuff. I would see things like unicorns and things that were fun for me as a child, and I could talk to, and they were my friends because we were real isolated as children.
+
+[01:41:59] James Van Praagh:  
+Mm-hmm.
+
+[01:41:59] Caller 8 (Judy):  
+And then as I grew older, I quit seeing the fantasy type things. I guess you would say.
 
 [01:42:05] James Van Praagh:  
 Yeah.
@@ -1868,7 +1886,13 @@ And then I started not seeing anything, but I would still feel conversations fro
 Yes, you didn't lose it completely, I don't think.
 
 [01:42:17] Caller 8 (Judy):  
-No, I didn't. I kept that part of it. And then when I was about, I guess, 25 or 26 years old, another phase, I guess you'd call it, started in, and I started hearing one particular voice, and I kind of think he's maybe like my guide.
+No, I didn't. I kept that part of it.
+
+[01:42:20] James Van Praagh:  
+Uh-huh.
+
+[01:42:20] Caller 8 (Judy):  
+And then when I was about, I guess, 25 or 26 years old, another phase, I guess you'd call it, started in, and I started hearing one particular voice, and I kind of think he's maybe like my guide.
 
 [01:42:36] James Van Praagh:  
 Yeah, you're very mediumistic.

@@ -47,10 +47,16 @@ Oh, that's right. That she was not encouraged to lie, right, by Vernon Jordan or
 Which basically takes the entire serious legal aspect of the whole thing away. Now we're just into innuendo and personal morals.
 
 [00:06:56] Art Bell:  
-Ah, that's right. And according to all the-
+Ah, that's right. And according to all the surveys-
 
 [00:06:59] Jim Marrs:  
-So, what else is new? We got Gennifer Flowers, got Paula Jones. I mean, what else is new?
+So, what else is new? We got Gennifer Flowers, got-
+
+[00:07:02] Art Bell:  
+Yeah.
+
+[00:07:02] Jim Marrs:  
+Paula Jones. I mean, what else is new?
 
 [00:07:04] Art Bell:  
 Not much, not much.
@@ -812,10 +818,10 @@ All right, well, here's a good question: Is the president, in effect, being puni
 Well, it's obviously he's being neutralized. I mean, you know, rightly, wrongly, whatever. Let's face it. Look what's happening right now. I mean, you know, the whole, the media in the is leading the charge, and everybody's concerned over his sexual peccadilloes. Who's minding the store in the meantime?
 
 [01:36:29] Art Bell:  
-Well, yes, they are, and no, they're not. On the one hand, over 60% of the American public does not think the president ought to have to leave office if it's just purely a sexual matter with a 21-year-old
+Well, yes, they are, and no, they're not. On the one hand, over 60% of the American public does not think the president ought to have to leave office if it's just purely a sexual matter with a 21-year-old aide.
 
 [01:36:47] Jim Marrs:  
-Not that- That can't be the grounds for impeachment anyway. The grounds for impeachment would have to be this, you know, suborning of testimony to try to get her to lie.
+Well, but that's not- That can't be the grounds for impeachment anyway. The grounds for impeachment would have to be this, you know, suborning of testimony to try to get her to lie.
 
 [01:36:58] Art Bell:  
 You know, yeah, of course. But is he more of more use to those who want him neutralized, paralyzed?
@@ -896,7 +902,7 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 All right, back now to Jim Marrs, and you looked, you studied President Kennedy quite extensively. What did President Kennedy, if anything, know about this whole alien UFO question?
 
 [01:46:14] Jim Marrs:  
-It's in my book, Alien Agenda. Yes, sir. I got a little section called JFK, Marilyn, and the UFOs. Marilyn and the UFOs. Yep, I have in my possession a copy of what appears to be a CIA report in the summer of 1962, and it was a telephone wiretap between the famous reporter Dorothy Kilgallen and a friend of hers in Hollywood. And the friend of hers was telling her that Marilyn Monroe was causing quite a stink, and felt like she'd been jilted by the Kennedys, and was threatening to hold a press conference and go public with some secrets. And the very first secret listed was the fact that she said Kennedy had told her he had been taken to a secret base and shown things from space.
+It's in my book, Alien Agenda. Yes, sir. I got a little section called JFK, Marilyn, and the UFOs. Marilyn and the UFOs. Yep, I have in my possession a copy of what appears to be a CIA report, and it was done in the summer of 1962, and it was a telephone wiretap between the famous reporter Dorothy Kilgallen and a friend of hers in Hollywood. And the friend of hers was telling her that Marilyn Monroe was causing quite a stink, and felt like she'd been jilted by the Kennedys, and was threatening to hold a press conference and go public with some secrets. And the very first secret listed was the fact that she said Kennedy had told her he had been taken to a secret base and shown things from space.
 
 [01:47:14] Art Bell:  
 So he knew a lot.

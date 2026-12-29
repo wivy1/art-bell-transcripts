@@ -260,13 +260,25 @@ This is Jeff calling from Newmarket, Ontario, and listening to you on Mojo 640.
 Yes, sir.
 
 [00:37:58] Caller 4 (Jeff):  
-I have one quick question regarding when these people were taken out. There, you said there were 11 of them.
+I have one quick question regarding when these people were taken out. There, you said there were 11 of them taken out.
 
 [00:38:05] Art Bell:  
 You're talking about the Antarctic, right?
 
 [00:38:08] Caller 4 (Jeff):  
-Yes. Yes. Okay. Yes. When the 11 were taken out, was there any replacement personnel taken in?
+Yes. Yes.
+
+[00:38:09] Art Bell:  
+Okay.
+
+[00:38:09] Caller 4 (Jeff):  
+Yes. When the 11 were taken out,
+
+[00:38:11] Art Bell:  
+Yes.
+
+[00:38:12] Caller 4 (Jeff):  
+was there any replacement personnel taken in?
 
 [00:38:15] Art Bell:  
 I don't have the answer to that question. I didn't hear. I certainly did not hear about any replacements going in.
@@ -1250,7 +1262,13 @@ Good morning, Neil Slade is here and we're talking about our brains and he just 
 KCMO.
 
 [01:45:33] Art Bell:  
-All right, once again back to Neil Slade. Neil, welcome back. Thank you. So then we might have two brains. What do you think that our other brain thinks about? Does it? I think it. I think does it think stuff like, "Oh no, not popcorn again," or does it have higher thoughts? Like, I guess it does have higher thoughts, doesn't it? In other words, it contemplates almost subconsciously that something is either a good idea or a bad idea. Pit of my stomach. Gut feeling. All those expressions relate to an intuitive nature of some sort, right?
+All right, once again back to Neil Slade. Neil, welcome back.
+
+[01:45:39] Neil Slade:  
+Thank you.
+
+[01:45:39] Art Bell:  
+So then we might have two brains. What do you think that our other brain thinks about? Does it? I think it. I think does it think stuff like, "Oh no, not popcorn again," or does it have higher thoughts? Like, I guess it does have higher thoughts, doesn't it? In other words, it contemplates almost subconsciously that something is either a good idea or a bad idea. Pit of my stomach. Gut feeling. All those expressions relate to an intuitive nature of some sort, right?
 
 [01:46:28] Neil Slade:  
 That's what my gut feeling is telling me I think this is true. I think it's not a verbal brain. I think it's a more intuitive. It may very well tie in with the telepathic, paranormal, non-verbal sense that we get about things. This, you know, perfectly described by the word gut feeling. And I think what the teachers, such as Don Juan and Mantak Chia, are pointing to is learning how to integrate these non-verbal gut feelings into our whole being, so that we function as a whole rather than being, you know, compartmentalized, you know, into, you know, verbal information or logical information or, you know, that kind of thing. When we think of the belly, we tend to think of a big unit. We think it's the center of our whole body, as it were.
@@ -2063,10 +2081,10 @@ Oh, in bed? Yes, I wasn't dead. In bed, but I guarantee you, I know dreams, I kn
 Oh yeah, no, I believe you on that. It's this timeless sort of all-knowing unity, peak consciousness experience.
 
 [02:44:45] Art Bell:  
-I don't know. I don't know if I had to call it that, but it's a connection with outside yourself.
+I don't know. I don't know if I had to call it that, but-
 
 [02:44:50] Neil Slade:  
-It's going beyond the limitations of what you know in your own life.
+It's a connection with outside yourself. It's going beyond the limitations of what you know in your own life.
 
 [02:44:58] Art Bell:  
 Oh, big time! Yeah.

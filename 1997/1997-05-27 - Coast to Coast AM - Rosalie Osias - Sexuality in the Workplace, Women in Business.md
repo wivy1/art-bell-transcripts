@@ -529,19 +529,37 @@ Oh well, she seems to have that already.
 I haven't been able to get to a website so I can see that. But you made a comment that I agree with too on the sexuality, doesn't have to be somebody with Farrah Fawcett hair and Brooke Shields legs. It could be somebody with a Rosie O'Donnell body, but with the personality that she's got.
 
 [01:09:17] Art Bell:  
-No, you're exactly right. Thank you, brother. And here's one for you: "Take this one on, Art. Ask your guest Rosalie if she's saying to tease and flirt to get a job, or is she saying sleep her way to the top?" Before I go on with the fax, which is it, or is it both?
+No, you're exactly right. Thank you, brother. And here's one for you: "Take this one on, Art. Ask your guest Rosalie if she's saying to tease and flirt to get a job, or is she saying sleep her way to the top?" Before I go on with the fax, which is it, or is it both? I mean, one mo-
 
-[01:09:41] Rosalie Osias:  
-I mean, you know, it's either one. You know, I tell women that they've got to be smart and sexy, and that always equals power and money, and that's all you really need. But if you're going to have relationships in the office, anyway, and you know it happens, and I know people keep saying no, it doesn't. People don't have these relationships in there. They do, and you know, let's be honest.
+[01:09:42] Rosalie Osias:  
+You know, it's either one. You know, I tell women that they've got to be smart and sexy, and that always equals power and money, and that's all you really need. But if you're going to have relationships in the office, anyway, and you know it happens, and I know people keep saying no, it doesn't. People don't have these relationships in there. They do, and you know, let's be honest.
 
 [01:10:15] Art Bell:  
 So so being honest, you're saying both.
 
 [01:10:18] Rosalie Osias:  
-I'm saying both. All right then. Then look, don't sleep with the FedEx clerk. Sleep with the boss. Because the FedEx clerk can only teach you how to mail.
+I'm saying both.
+
+[01:10:19] Art Bell:  
+All right then. Then-
+
+[01:10:19] Rosalie Osias:  
+I am saying, look, don't sleep with the FedEx clerk. Sleep with the boss.
+
+[01:10:24] Art Bell:  
+When I hear th-
+
+[01:10:24] Rosalie Osias:  
+Because the FedEx clerk can only teach you how to mail-
 
 [01:10:26] Art Bell:  
-Yeah. I know. I know. All right. Fax goes on. "If she is saying that having sex with a guy is worth any job, she's crazy. Can you imagine how many sexual diseases you can get? What about pregnancy? What about fidelity with your mate? Most women I know already use the art of flirt at their jobs. If they go the next step and sleep with every guy up the ladder, are they any better than a prostitute?" This is from Lisa in Birmingham.
+Yeah.
+
+[01:10:27] Rosalie Osias:  
+You know, things out.
+
+[01:10:27] Art Bell:  
+I know. I know. All right. Then the fax goes on. "If she is saying that having sex with a guy is worth any job, she's crazy. Can you imagine how many sexual diseases you can get? What about pregnancy? What about fidelity with your mate? Most women I know already use the art of flirt at their jobs. If they go the next step and sleep with every guy up the ladder, are they any better than a prostitute?" This is from Lisa in Birmingham.
 
 [01:11:00] Rosalie Osias:  
 You know, we're all prostitutes in one way or another, both men and women. Unfortunately, it's the men who redeem all the benefits of that prostitution, and the women who are always the givers and get nothing in return. I say, you know, I don't know how she's using her flirtation. You know, flirtation alone doesn't get you anywhere. It doesn't work if it's not combined with brains and strategy. Okay, it's not enough just to show leg and breasts. That's okay for two, three days, and then you know everybody moves on. So there's got to be a real strategy behind the flirtation, the sexuality. But if that's not working, and that person wants to move on and feels that there is an opportunity by doing whatever it is that she would like to do with the employer, you know, it's going to happen anyway. And you know something? People think that sex isn't happening out there because of AIDS and all these diseases.
@@ -1729,13 +1747,19 @@ Why? Because it's the only way I'm going to get his attention. Otherwise, he's g
 You know, I realize deals are done over dinner and deals are done in the men's room. I'm not going in the men's room either.
 
 [02:13:53] Art Bell:  
-And let's face it-
+And let's face it, deals-
 
 [02:13:54] Rosalie Osias:  
 I wish I could.
 
 [02:13:55] Art Bell:  
-Let's face it, deals are also done in bed.
+Let's face it, deal-
+
+[02:13:56] Caller 13 (Cindy):  
+I bet.
+
+[02:13:56] Art Bell:  
+Deals are also done in bed.
 
 [02:13:59] Caller 13 (Cindy):  
 It seems to me that if you continue this, you will never change men's minds about women. They will just always think that they're right, that they were right all along.

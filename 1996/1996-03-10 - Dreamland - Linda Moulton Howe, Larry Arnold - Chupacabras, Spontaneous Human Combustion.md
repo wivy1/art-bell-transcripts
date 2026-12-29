@@ -327,7 +327,19 @@ His death was described as that of asphyxiation. Officially, that is how Doctor 
 Well, I suppose so, as he burned up.
 
 [00:36:49] Larry Arnold:  
-As he burned up, at some point, yes, he suffocated. But when you read in a coroner's report on an autopsy document, asphyxiation, you don't imagine or visualize a scene like we've described happened to Doctor Bentley, and it was found there.
+As he burned up, at some point, yes, he suffocated. But when you read in a coroner's report on an autopsy document, asphyxiation,
+
+[00:36:57] Art Bell:  
+Yes.
+
+[00:36:57] Larry Arnold:  
+You don't imagine or visualize a scene like we've described happened to Doctor Bentley,
+
+[00:37:01] Art Bell:  
+Of course not.
+
+[00:37:01] Larry Arnold:  
+And it was found there.
 
 [00:37:03] Art Bell:  
 Of course not.

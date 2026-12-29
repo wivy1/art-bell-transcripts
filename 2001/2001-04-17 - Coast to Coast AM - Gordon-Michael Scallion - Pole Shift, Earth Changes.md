@@ -1004,16 +1004,34 @@ Yes, yes.
 And then the vision snapped back to the 11 o'clock position. The car wash went away, and then I could see the leaves of the trees, the buds starting to move, and I could hear this high-pitched whistle, and then I could see the trees were really starting to blow. I mean, massive wind, and then there was a pop sound, and then I was back into, you know, my current time period. So I interpreted this to tell me that the car wash was just a symbol to kind of tell me that the Earth itself is not going to turn, but that the crust, the lithosphere, is going to slip over the next boundary layer.
 
 [01:33:26] Art Bell:  
-To us, that would be the Earth moving, yeah, and that-
+To us, that would be the Earth moving.
 
-[01:33:31] Gordon-Michael Scallion:  
-But it wouldn't.
+[01:33:28] Gordon-Michael Scallion:  
+Yeah.
+
+[01:33:29] Art Bell:  
+Sure.
+
+[01:33:29] Gordon-Michael Scallion:  
+And that-
 
 [01:33:31] Art Bell:  
-It wouldn't. Let me be clear. I'm sorry. I don't mean to interrupt, but I want to be really clear. The Earth would not be tilting as I first imagined, but rather the ground beneath our feet, all the ground, would itself be moving, as in the whole continent moving?
+But it wouldn't, it wouldn't-
+
+[01:33:31] Gordon-Michael Scallion:  
+And that it was moving in a westerly direction.
+
+[01:33:32] Art Bell:  
+Let me be clear. I'm sorry. I don't mean to interrupt, but I want to be really clear. The Earth would not be tilting as I first imagined, but rather the ground beneath our feet, all the ground, would itself be moving, as in the whole continent moving?
 
 [01:33:49] Gordon-Michael Scallion:  
-Correct. And so, again, the question remains is that it's moving westward in my particular vision. So what that tells me is that we will have a new North Pole from our reference point now, but the axis would remain the same. The axis itself may deviate somewhat, but it pretty much is the same. But what's happened is that to establish equilibrium, the Earth's crust kind of moves, and where it ends up, I'm not sure. I saw that movement dimension. I saw the time period it took. I know it's summer. Is it this summer? Is it 2012? I have no idea. I just have a feeling that this summer, regardless of that event, we're going to see great changes geophysically. And I have seen images of where those places are going to be this summer.
+Correct. And so, again, the question remains is that it's moving westward in my particular vision. So what that tells me is that we will have a new North Pole from our reference point now, but the axis would remain the same. The axis itself-
+
+[01:34:10] Art Bell:  
+Right, right.
+
+[01:34:11] Gordon-Michael Scallion:  
+May deviate somewhat, but it pretty much is the same. But what's happened is that to establish equilibrium, the Earth's crust kind of moves, and where it ends up, I'm not sure. I saw that movement dimension. I saw the time period it took. I know it's summer. Is it this summer? Is it 2012? I have no idea. I just have a feeling that this summer, regardless of that event, we're going to see great changes geophysically. And I have seen images of where those places are going to be this summer.
 
 [01:34:54] Art Bell:  
 How many type precursors do you think that we will see to this? I mean, obviously, we all know we're seeing the sun do really weird things right now. We're seeing the weather do extremely odd things. We're going through changes. They're talking- do you know they're now talking about- They're measuring another El Niño on the way, and out in the Pacific, and so all kinds of strange things are going on.

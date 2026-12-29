@@ -2038,7 +2038,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Perhaps a little humor here. We've got this cat. You've seen pictures of him plenty of times. Named Yeti, and boy, is he a smart cat. He's just really, you know, you can see his little brain ticking away. And so I went in there. I was joking around with him in Ramona's hobby room, which is next to mine, during this last break. And I bent my head down, got down on my hands and knees, put my face in his bowl of science diet pellets, and I looked up at him, and he looked at me like, "What the hell?" It wasn't enough, so I went back. I put my face back in, and I took a science diet pellet on my tongue, and I ate it. By the way, they're not bad. They're not good, but they're not really bad. And boy, did I get a look! I mean, if I'd had a camera, you'd have a picture right now worth a million dollars. His little face screwed up, and it was like, "Whoa, I've never seen a human do that before." I wonder if the I mean that was for young cats. I wonder if the pellets for the older cats have a different taste. Anyway, welcome back, you two. We'll continue to scare people to death. A good question from somebody named Shay in Sacramento. Ever had a ghost identify themselves by a name, first last name, anything like that, identification of any kind?
 
 [02:12:15] Brendan Cook:  
-Oh yeah, yes,
+Oh yeah, yes.
+
+[02:12:16] Barbara McBeath:  
+Yes, we have.
 
 [02:12:16] Art Bell:  
 Really. Really?

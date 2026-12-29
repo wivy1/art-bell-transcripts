@@ -1404,8 +1404,8 @@ Well, you know, people do funny things when their kids get hungry, right?
 [01:07:19] Art Bell:  
 Ah, that's true.
 
-[01:07:21] Caller 16:  
-You know, I mean, Canadians don't get too upset over politics or things that don't affect them, you know, directly. That is.
+[01:07:19] Caller 16:  
+I mean, let's face it. You know, I mean, Canadians don't get too upset over politics or things that don't affect them, you know, directly. That is.
 
 [01:07:29] Art Bell:  
 Now, your attitude about politics is much like mine. Not much of what is done in Washington, nor I assume your capital, very much affects your everyday life.
@@ -3133,7 +3133,7 @@ And he's like, "There's a restaurant out here I want to take you to." Well, he s
 Yes, it is.
 
 [02:14:03] Caller 35 (Kathy):  
-Okay, because we're in the suburb of Atlanta. So we drive. Then he goes back the other way, and we drove for like two and a half hours. And then he's just driving, wandering aimlessly. And I was like anything, anything's fine.
+Okay, because we're in the suburb of Atlanta. So we drive. Then he goes back the other way, and we drove for like two and a half hours. And then he's just driving, wandering aimlessly. And I was like, "Look, anything, anything's fine."
 
 [02:14:20] Art Bell:  
 Hello, are we getting close?
@@ -3883,10 +3883,10 @@ Yes.
 And at that point, the power steering is off because the battery is dead, of course.
 
 [02:50:19] Art Bell:  
-That's right.
+That's right. So you wouldn't have power steering.
 
 [02:50:20] Caller 40 (Mike):  
-So you. My hand, and so I'm trying to turn the wheel. My hand slips off the steering wheel. I literally punch myself in the nose. And so I'm getting out of the car. Blood is like dripping from my face.
+My hand, and so I'm trying to turn the wheel. My hand slips off the steering wheel. I literally punch myself in the nose. And so I'm getting out of the car. Blood is like dripping from my face.
 
 [02:50:38] Art Bell:  
 Yeah.

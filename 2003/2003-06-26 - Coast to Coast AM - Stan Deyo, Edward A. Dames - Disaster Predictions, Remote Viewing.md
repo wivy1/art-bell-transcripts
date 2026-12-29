@@ -1000,7 +1000,13 @@ Yeah, absolutely. Now that's a little bit further on over the horizon.
 Is it?
 
 [01:35:43] Edward A. Dames:  
-We reach a point where we get a grand slam and there's a mass cull and all of that kind of thing. But later on, and this we need to talk about this in the context of cattle mutilations as well. Really? I will say that a point's going to be reached because of not not viruses, but prions.
+We reach a point where we get a grand slam and there's a mass cull and all of that kind of thing. But later on, and this we need to talk about this in the context of cattle mutilations as well.
+
+[01:35:57] Art Bell:  
+Really?
+
+[01:35:57] Edward A. Dames:  
+I will say that a point's going to be reached because of not viruses, but prions.
 
 [01:36:06] Art Bell:  
 Mad cow disease,

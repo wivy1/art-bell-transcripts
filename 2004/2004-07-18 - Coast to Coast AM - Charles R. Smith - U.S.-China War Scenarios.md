@@ -233,7 +233,13 @@ Well, Israel in Mercedes, Texas, wants to know what's the picture in the webcam.
 Hello.
 
 [00:25:03] Art Bell:  
-Hello. Hello. Hello. Hello.
+Hello.
+
+[00:25:04] Caller 4 (Jay):  
+Hello.
+
+[00:25:05] Art Bell:  
+Hello. Hello.
 
 [00:25:09] Caller 4 (Jay):  
 Mr. Bell.
@@ -500,7 +506,13 @@ Hello there. If the solar mass ejections cannot go through 5 feet of dirt, but t
 Well, now I'm not sure that's fair. Right now our shields are doing just spiffy. I mean, they do get compressed a little when they get hit by a CME, but they rebound like a rubber ball. So so far so good. You know, this is just one of those things where it could happen if we had a tremendous number just battering it again and again and again. We're not there right now, so don't sweat it.
 
 [00:36:07] Caller 9 (Olin):  
-Well, I'm sure glad to hear that. Yeah. Because a year or so ago, the sun reversed its magnetic field, and I was thinking that if our magnetic was-
+Well, I'm sure glad to hear that.
+
+[00:36:10] Art Bell:  
+Yeah.
+
+[00:36:10] Caller 9 (Olin):  
+Because a year or so ago, the sun reversed its magnetic field, and I was thinking that if our magnetic was-
 
 [00:36:19] Art Bell:  
 Actually more than a year.
@@ -812,7 +824,13 @@ The Chinese military doctrine and analysis indicated that the United States woul
 Back to my question.
 
 [01:02:21] Charles R. Smith:  
-Yeah, what would we do? As I'm pointing out, is first and foremost, the Navy would mobilize our carrier battle groups in an attempt to save Taiwan before it is overwhelmed by an invasion. You would have the Air Force with their B-2s, the 117s, B-52s flying out of Guam and Okinawa. You have to look at what we've got facing us on the other side. The Chinese Air Force, although large, is somewhat obsolete. What is not obsolete is the 600 tactical ballistic missiles that they do possess, are extremely accurate, thanks to American technology.
+Yeah, what would we do? As I'm pointing out, is first and foremost, the Navy would mobilize our carrier battle groups in an attempt to save Taiwan before it is overwhelmed by an invasion. You would have the Air Force with their B-2s, the 117s, B-52s flying out of Guam and Okinawa. You have to look at what we've got facing us on the other side. The Chinese Air Force, although large, is somewhat obsolete. What is not obsolete is the 600 tactical ballistic missiles that they do possess-
+
+[01:03:00] Art Bell:  
+Mm-hmm.
+
+[01:03:01] Charles R. Smith:  
+Those missiles are extremely accurate, thanks to American technology.
 
 [01:03:06] Art Bell:  
 Is it your view the Chinese would not hesitate to shoot at our carriers and at our planes, and they would not hesitate to go nuclear?

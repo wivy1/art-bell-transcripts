@@ -530,7 +530,13 @@ Yes, and these crop circles were happening on dates and times that were, again, 
 We have the blue and white tail. We have the seven-year prediction for the purifier. After that, I can understand why your jaw dropped.
 
 [01:17:31] Robert Morning Sky:  
-Right. I mean, so much it was beginning to fit. And again, with the prophecy suggestion that the older brother is going to have the ability to write things down in a way that the younger brother could see. And what more dramatic way could there be than to write in a field of crops? Now, a lot of people are not aware that it isn't happening just in England. We have crop circles appearing all over the globe. As a matter of fact, there are ice circles that have been forming. Pardon me, in life, there are all kinds of formations that are occurring.
+Right. I mean, so much it was beginning to fit. And again, with the prophecy suggestion that the older brother is going to have the ability to write things down in a way that the younger brother could see. And what more dramatic way could there be than to write in a field of crops? Now, a lot of people are not aware that it isn't happening just in England. We have crop circles appearing all over the globe. As a matter of fact, there are ice circles that have been forming. Pardon me, in lakes.
+
+[01:18:02] Art Bell:  
+Yes, sir.
+
+[01:18:03] Robert Morning Sky:  
+There are all kinds of formations that are occurring.
 
 [01:18:05] Art Bell:  
 There are snow. Let me tell you, there are snow circles.

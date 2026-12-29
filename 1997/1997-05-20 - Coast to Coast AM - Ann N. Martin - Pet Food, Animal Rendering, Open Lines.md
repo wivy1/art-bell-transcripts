@@ -1108,7 +1108,7 @@ You can't. You can't. There there is no way. I don't know. I don't know. All rig
 Okay. West of the Rockies, you're on the air with Ann Martin. Hello. Hello.
 
 [01:08:05] Caller 6 (Melissa):  
-Hello. Hi, this is Melissa. I'm calling from Vista, California.
+Hi, this is Melissa. I'm calling from Modesto, California.
 
 [01:08:08] Art Bell:  
 All right, Melissa. Get good and close to your phone.
@@ -2902,10 +2902,10 @@ And also want to say that, you know I think you had a terrific show tonight. I m
 a lot of people will take the attitude that they don't want to know, you know. And it's like I told those people, just turn your radio off if you don't want to know. I sometimes you just need to do what you need to do. And I sat back and calculated this one needed to be on the air.
 
 [02:57:08] Caller 32 (Steve):  
-Well, okay, I just wanted to get your thought on that. I, you know, I kind of felt like maybe this was a form of cannibalism, you know, with the, you know, you know. Yeah.
+Well, okay, I just wanted to get your thought on that. I, you know, I kind of felt like maybe this was a form of cannibalism, you know, with the, you know, you know, with the organ-
 
-[02:57:18] Art Bell:  
-I'm going to give that some thought. Thank you. You know, he's really right in the sense that it is a full organ, taken from one human and put into another. And interestingly, ah, there was and we had quite a discussion about this last week. There was the story of the 57-year-old lady who got the transplant from the teenage boy, and immediately after the transplant, she had the cravings of a teenage boy. Now to understand that was on I think 20/20, and to understand the implications of that is to perhaps underscore what this man just said. I don't know. This is an area that I've really got to give some thought to, but it was is very well taken point. First-time caller line, you're on the air. Hi.
+[02:57:17] Art Bell:  
+Yeah, I'm- I'm going to give that some thought. Thank you. You know, he's really right in the sense that it is a full organ, taken from one human and put into another. And interestingly, ah, there was and we had quite a discussion about this last week. There was the story of the 57-year-old lady who got the transplant from the teenage boy, and immediately after the transplant, she had the cravings of a teenage boy. Now to understand that was on I think 20/20, and to understand the implications of that is to perhaps underscore what this man just said. I don't know. This is an area that I've really got to give some thought to, but it was is very well taken point. First-time caller line, you're on the air. Hi.
 
 [02:58:21] Caller 33:  
 Hi. This is the first time I ever called. Wow, I can't believe it.
@@ -3067,10 +3067,10 @@ Well, that doesn't matter. He, we have a mutual friend who came of the need for 
 Excuse me, sir. The person who introduced me to Linda Moulton Howe was Bob Bigelow.
 
 [03:07:04] Caller 35 (Scott):  
-Oh well, then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
+Oh well, then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe.
 
 [03:07:13] Art Bell:  
-he may have.
+Well, he may have.
 
 [03:07:14] Caller 35 (Scott):  
 Yes. Okay. Nevertheless, he arranged for a heart transplant for this mutual friend of ours, and ultimately, the friend ended up sleeping with the doctor's wife after the doctor gave him a place to live in the back of the of his estate and a car to drive.

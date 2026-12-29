@@ -701,10 +701,10 @@ Yeah, I am too.
 And the man that just called a few calls back. Don't go to Alaska in October.
 
 [00:47:04] Art Bell:  
-And I agree.
+And I agree. That was some freaky story.
 
-[00:47:05] Caller 9:  
-That was some freaky story too, and that freaked me out. And I heard it all, and I was listening so intently, and I was shaken, and I thought, no, he cannot go. He can come to Montana. There's a lot of bones to dig up out here.
+[00:47:06] Caller 9:  
+He said my birthday too, and that freaked me out. And I heard it all, and I was listening so intently, and I was shaken, and I thought, no, he cannot go. He can come to Montana. There's a lot of bones to dig up out here.
 
 [00:47:19] Art Bell:  
 You should also keep in mind the way I began the call. You know, you're not going to live very much longer, so you should take that as like a double warning.
@@ -1295,10 +1295,10 @@ It is. All right. Well, it sounds like you're in pain.
 Okay, Art. I needed to talk to somebody. That's for sure.
 
 [01:08:02] Art Bell:  
-Well, I hope you feel better, and I hope you make it through the night. There is going to be a big moon, you know, a super blood moon.
+Well, I hope you feel better, and I hope you make it through the night. There is going to be a big moon, you know, a super big blood moon.
 
-[01:08:11] Caller 14:  
-I know that's gonna come. Can I put a shameless plug out there too for me, Art?
+[01:08:10] Caller 14:  
+I know, Art. I know. I know that's gonna come. Can I put a shameless plug out there too for me, Art?
 
 [01:08:20] Art Bell:  
 Well, as what? Vampire?
@@ -1653,7 +1653,31 @@ And I, things start getting dark. Okay, and I'm just like, "oh, what's going on 
 Yes.
 
 [01:24:42] Caller 18 (Richard):  
-Well, come to find out, I they took me to the ER, and they said, "It seems like you had an anxiety attack." I'm like, "What is an anxiety? I thought that was made up." Oh no, it's real. Ativan, it's real. Ativan. You, I didn't. I thought it was made up. I couldn't believe what was happening. You know, and they're like, "Here's some Ativan." Every time you have an attack, you take the Ativan. Take this.
+Well, come to find out, I they took me to the ER, and they said, "It seems like you had an anxiety attack." I'm like, "What is an anxi- I thought that was made up."
+
+[01:24:52] Art Bell:  
+No, no, it's real.
+
+[01:24:53] Caller 18 (Richard):  
+They're like, "Here's some Ativan."
+
+[01:24:54] Art Bell:  
+It's real.
+
+[01:24:55] Caller 18 (Richard):  
+Here's Ativan.
+
+[01:24:56] Art Bell:  
+Yeah.
+
+[01:24:56] Caller 18 (Richard):  
+You, I didn't. I thought it was made up. I couldn't believe what was happening. You know, and they're like, "Here's some Ativan." And every time you have an attack, you-
+
+[01:25:03] Art Bell:  
+Take the Ativan.
+
+[01:25:04] Caller 18 (Richard):  
+Take this.
 
 [01:25:05] Art Bell:  
 Oh boy, pills. I, you know, I was going to make a fake ad for a pill. I am so sick of these ads on TV. Anybody else agree with that? That makes me mad as hell. These ads for these pills. It's like, then they have to list every possible side effect in the world, up to and including, you know, melting livers, death, all of it, right? I kind of feel like advertising a pill. Tired of your friends taking pills, unable to join them in taking a pill. Well, this pill does absolutely nothing, and then list about every side effect known to humanity, like they do on TV. You almost wonder why they run the commercial. I mean, by the time it's over, you're ready to say, "I wouldn't touch that thing, whatever it is, with a ten foot pole." I mean, it makes whatever it is that I've got that makes me want to take the pill look like nothing compared to what might happen. God, it's awful. All right, where was I? Let's go to next call. Hello.
@@ -2517,13 +2541,19 @@ Yes.
 Regarding near-death experiences, and I had an experience some twenty odd years ago, where I left my body and very convincingly looked down on myself, and I was continuing to dance like a madman.
 
 [02:02:53] Art Bell:  
-Was it a near-death experience, or is it?
+Was it a near-death experience, or is it just a-
 
 [02:02:56] Caller 31 (Michael):  
-It was no near-death experience, but I'm wondering because at the time I was under the effects of ecstasy, in a kind of rave club.
+It wasn't a near-death experience, but I'm wondering because at the time I was under the effects of ecstasy.
+
+[02:03:01] Art Bell:  
+Oh.
+
+[02:03:01] Caller 31 (Michael):  
+In a kind of rave club.
 
 [02:03:03] Art Bell:  
-Oh,
+Oh.
 
 [02:03:04] Caller 31 (Michael):  
 And it was a completely convincing experience. I could see myself still talking to my friends, still dancing, being you know quite lucid.

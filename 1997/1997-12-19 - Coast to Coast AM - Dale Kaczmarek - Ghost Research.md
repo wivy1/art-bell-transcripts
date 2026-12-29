@@ -314,7 +314,13 @@ All right, Neil, thanks a million. I really appreciate the input. Thank you.
 Okay.
 
 [00:49:59] Art Bell:  
-And take care. We will of course have you on again. That's Neil Slade, and he was talking to us about the brain. Back to Dale Kaczmarek. Haha. You see, I got it in just one moment. As a matter of fact, no. Let us do that right now, Dale Kaczmarek. See, I'm getting your name right now. Yes. My question to you is a real doozer, and it's not an easy answer, Dale. What is a ghost?
+And take care. We will of course have you on again. That's Neil Slade, and he was talking to us about the brain. Back to Dale Kaczmarek. Haha. You see, I got it in just one moment. As a matter of fact, no. Let us do that right now, Dale Kaczmarek. See, I'm getting your name right now.
+
+[00:50:21] Dale Kaczmarek:  
+Yes.
+
+[00:50:23] Art Bell:  
+My question to you is a real doozer, and it's not an easy answer, Dale. What is a ghost?
 
 [00:50:33] Dale Kaczmarek:  
 Well, the ghost, in my interpretation, is a disembodied spirit of a once living person, and there are many reasons that while that person's spirit has not, you know, moved on to the spirit world where it belongs, there are many obstacles in its way. Normally, it's due to an untimely death or something such as a murder or suicide. Something that the person's here one minute, gone the next. Perfect example that would be the movie Ghost with Patrick Swayze. He was being he was mugged, stabbed, and actually killed by a mugger. His spirits, he thought he was his real body, was running after this perpetrator to try to capture him. When he came back, he saw his body being held by his fiancee, and he was a ghost. He was earthbound for a time. There are two main categories, though, that I like to break down ghosts into, and for lack of a better term, I call them smart ghosts and dumb ghosts. A dumb ghost would be my interpretation of what's called a residual haunting effect. In other words, a particularly tragic or traumatic event that has taken place, such as a murder or suicide, is then replayed over and over again, maybe at the same place, the same time, or maybe an anniversary date or something of that nature. Like running a videotape in a loop over and over and over again, you see the same thing. There is no real intelligence behind this. It's simply like watching an old movie over and over again.

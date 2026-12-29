@@ -989,7 +989,13 @@ So, so not too many of the total frauds in the way I describe. But there's anoth
 Right, cold reading. They refer to that.
 
 [00:57:40] Art Bell:  
-Cold reading. Yes. Right. So let's talk.
+Co- co- cold reading, yes.
+
+[00:57:41] James Van Praagh:  
+That's right.
+
+[00:57:41] Art Bell:  
+So let's let's talk a little bit about that.
 
 [00:57:42] James Van Praagh:  
 I've been accused many times of that too. So we can talk about that.

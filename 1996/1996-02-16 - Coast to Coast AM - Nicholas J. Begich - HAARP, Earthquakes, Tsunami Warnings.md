@@ -872,10 +872,10 @@ A lot of people think what you're talking about is pure science fiction. They th
 That's right.
 
 [02:22:36] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Nick Begich. Hello. No, I think we just missed that person. East of the Rockies. You're on the air. Hello.
+All right, first-time caller line. You're on the air with Dr. Nick Begich. Hello. No, I think we just missed that person. East of the- East of the Rockies. You're on the air. Hello.
 
 [02:22:45] Caller 7:  
-Morning, Art. morning, Art.
+Morning, Art.
 
 [02:22:47] Art Bell:  
 Good morning. Where are you, sir?

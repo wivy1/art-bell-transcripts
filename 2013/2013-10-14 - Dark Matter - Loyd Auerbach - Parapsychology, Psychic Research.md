@@ -1195,10 +1195,10 @@ I wonder if when you pass to the other side, things like chocolate or the cravin
 No, you know, I'm just hoping that food is still there in some way, shape, or form. I hope that we still have a form of chocolate, even if it's mentally getting the sense of chocolate over there.
 
 [01:48:10] Art Bell:  
-Right. Well, I hope radio's over there. You know, I'm so in love with radio. I mean, whatever it is in your life, for heaven to be heaven, as we probably all think of it, you know, exactly what you want. I mean, just paradise for you. Paradise is no single thing. It's different things to different people. So there's gotta be radio there. My point of view. Right.
+Right. Well, I hope radio's over there. You know, I'm so in love with radio. I mean, whatever it is in your life, for heaven to be heaven, as we probably all think of it, you know, exactly what you want. I mean, just paradise for you. Paradise is no single thing. It's different things to different people. So there's gotta be radio there. My point of view.
 
-[01:48:33] Loyd Auerbach:  
-Yeah. That's right.
+[01:48:32] Loyd Auerbach:  
+Right. Yeah. That's right.
 
 [01:48:36] Art Bell:  
 By the way, since we're in that moving in that direction, do you have a sense, professor, of what the other side is like?
@@ -1864,10 +1864,10 @@ Oh, it's certainly possible. And in fact, what's interesting is that in the majo
 Yes, and I have a six-year-old, and at about six, you start replacing those with memories that will be with you when you grow up.
 
 [02:45:50] Loyd Auerbach:  
-Right, right. That's correct.
+Right, right. That's correct. Yeah.
 
-[02:45:51] Art Bell:  
-Yeah. Yes. Okay. Very, very interesting. You're on the air. This would be Bob in Canada somewhere.
+[02:45:52] Art Bell:  
+Yes. Okay. Very, very interesting. You're on the air. This would be Bob in Canada somewhere.
 
 [02:46:00] Caller 6:  
 Hi.
@@ -2011,13 +2011,13 @@ All righty. What about evil entities?
 Well, you know, maybe this is my anthropology background speaking here, but I don't believe in pure evil. People do evil things, and so there are certainly deceased people who might not have been nice in life, and certainly are not anymore. There's a there's an interesting book called The Science of Evil by Simon Baron-Cohen, which takes a look at the idea of evil as a lack of empathy, as rather than a force, you know, good versus evil kind of thing, and I think it's a good way of looking at it. That there certainly are. We've had cases where the entities have been, you know, they weren't nice people when they were alive, but they're not able to affect people that much, that dramatically, except on a psychological basis. They can certainly, you know, pop up and freak people out. That's for sure.
 
 [02:56:31] Art Bell:  
-Certainly, with a lack of empathy, any action that that spirit or even person does could be regarded as pure evil.
+Certainly, with a lack of empathy, any action that that spirit or even person does could be regarded as pure evil. Right?
 
 [02:56:41] Loyd Auerbach:  
 Right. Right.
 
-[02:56:43] Art Bell:  
-All right, hold it right there, professor. We're going to take a break. Whew, and I can use it too. I'm Art Bell. This is Dark Matter.
+[02:56:42] Art Bell:  
+Mm-hmm. All right, hold, hold it right there, professor. We're going to take a break. Whew, and I can use it too. I'm Art Bell. This is Dark Matter.
 
 [02:58:42] Ross Mitchell (recording):  
 Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.

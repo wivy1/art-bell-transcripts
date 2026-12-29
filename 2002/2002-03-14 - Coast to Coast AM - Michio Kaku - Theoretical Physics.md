@@ -434,13 +434,25 @@ That's right, and that's why we physicists are desperately. And I mentioned this
 Why is DNA attractive?
 
 [00:28:16] Michio Kaku:  
-Well, think of computer tape. Computer tape is a long series of zeros and ones,
+Well, think of computer tapes. Computer tape is a long series of zeros and ones, right?
 
 [00:28:21] Art Bell:  
-Right? Correct. Yes.
+Correct. Yes.
 
 [00:28:22] Michio Kaku:  
-Now think of a DNA molecule. A DNA molecule is not zeros and ones. It's ATCG. Right. Combination of A's and T's and C's and G's, all the nucleic acid. So a DNA molecule is actually more complicated than computer tape. And by cutting the computer tape, by cutting it up and remixing it, calculations on computer tape or calculations on DNA. And this was first proven around 1996 by Professor Adler at Princeton University. He got bottles of liquid containing DNA, mixed them like you do in a laboratory with bottles of water.
+Now think of a DNA molecule. A DNA molecule is not zeros and ones. It's ATCG.
+
+[00:28:29] Art Bell:  
+Right.
+
+[00:28:29] Michio Kaku:  
+Combination of A's and T's and C's and G's,
+
+[00:28:32] Art Bell:  
+Right.
+
+[00:28:32] Michio Kaku:  
+all the nucleic acid. So a DNA molecule is actually more complicated than computer tape. And by cutting the computer tape, by cutting it up and remixing it, calculations on computer tape or calculations on DNA. And this was first proven around 1996 by Professor Adler at Princeton University. He got bottles of liquid containing DNA, mixed them like you do in a laboratory with bottles of water.
 
 [00:28:59] Art Bell:  
 Right.

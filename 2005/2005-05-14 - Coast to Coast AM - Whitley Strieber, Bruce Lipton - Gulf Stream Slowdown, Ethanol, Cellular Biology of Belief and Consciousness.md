@@ -496,8 +496,8 @@ Yes, and people should know this as well. There's an equal and opposite effect c
 [00:56:35] Art Bell:  
 I'm sorry, son. You have a brain tumor. You have six months. It's irreversible and inoperable.
 
-[00:56:41] Bruce Lipton:  
-That belief system itself will promote that situation, and that's and it's a very important understanding because it says look, placebo, nocebo. It's this. It's the same concept. It's basically it says what you believe and your perceptions will change the biology that you're expressing, and this is actually a new understanding, and it's not that new. In fact, science has actually been publishing information about how this mechanism occurs since 1990, and it's a new understanding in the sense that it's not in the textbooks. It's been in the leading edge research for at least the last 15 years, and it's a concept called epigenetic control. And what does that mean? Well, genetic control is what we were talking about before. Genes control life.
+[00:56:39] Bruce Lipton:  
+At that point, that- that belief system itself will promote that situation, and that's and it's a very important understanding because it says look, placebo, nocebo. It's this. It's the same concept. It's basically it says what you believe and your perceptions will change the biology that you're expressing, and this is actually a new understanding, and it's not that new. In fact, science has actually been publishing information about how this mechanism occurs since 1990, and it's a new understanding in the sense that it's not in the textbooks. It's been in the leading edge research for at least the last 15 years, and it's a concept called epigenetic control. And what does that mean? Well, genetic control is what we were talking about before. Genes control life.
 
 [00:57:26] Art Bell:  
 But doesn't this leave a doctor who buys into what you're saying right now in a terrible position? Because if he tells a patient he's got an inoperable, fatal tumor, then he has just dispensed the piece of information that's going to kill that person.

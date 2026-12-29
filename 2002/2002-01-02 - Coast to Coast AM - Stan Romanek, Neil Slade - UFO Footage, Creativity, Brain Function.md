@@ -863,7 +863,13 @@ I had I belonged to the very first Art Bell chat group in the country in Colorad
 With the late Tim Cannon.
 
 [00:46:07] Neil Slade:  
-Yes. And I read about his experiences in the newsletter.
+Yes.
+
+[00:46:07] Art Bell:  
+Mm-hmm.
+
+[00:46:08] Neil Slade:  
+And I read about his experiences in the newsletter.
 
 [00:46:14] Art Bell:  
 Ah.

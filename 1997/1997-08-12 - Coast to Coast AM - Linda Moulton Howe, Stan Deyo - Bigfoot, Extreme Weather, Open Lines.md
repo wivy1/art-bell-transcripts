@@ -683,7 +683,7 @@ Yeah, he believed it, and I've done a few. I do reversals here and there, and he
 It's no difference, sir, than a lie detector. If you take a lie detector test and you genuinely believe something, even though it be untrue, you're going to pass because you believe it. It's that simple. It only detects a lie, an intentional misstatement of truth. It does not detect something that may be untrue but yet is believed.
 
 [01:03:45] Caller 7 (Ken):  
-Okay, Art, I do appreciate your opinion, and I'll be listening. Thank you.
+Okay, Art, I do appreciate your opinion, and I'll be listening. Thank you. Thanks a lot.
 
 [01:03:48] Art Bell:  
 That's all it is-is an opinion. Thank you very much. East of the Rockies, you're on the air. Hi.

@@ -2258,7 +2258,7 @@ I think he was trying to compliment you, but anyway, maybe not. I don't know. An
 What do we need a guest for? I know exactly how it's done. We don't need a guest for that.
 
 [02:37:38] Caller 31:  
-Well, I would like to know how.
+Well, I would like to know how, how it's possible.
 
 [02:37:41] Art Bell:  
 I got a little knob over here. I'll tell you, boy. When I turn it, huh? Thunderstorms. What do you want? Dry weather? You want a big collision of a high-pressure and low-pressure system and tornadoes?

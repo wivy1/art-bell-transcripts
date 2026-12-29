@@ -380,10 +380,16 @@ Yes, we had gotten this alert from the wire service, and the city editor came ov
 All right, you were a photographer, to be clear here.
 
 [00:54:09] J. Bond Johnson:  
-I was primarily a reporter for the Fort Worth Star Telegram.
+I was primarily a reporter.
+
+[00:54:11] Art Bell:  
+Reporter for the Fort Worth Star Telegram.
+
+[00:54:13] J. Bond Johnson:  
+That's correct.
 
 [00:54:14] Art Bell:  
-That's correct. All right,
+All right.
 
 [00:54:15] J. Bond Johnson:  
 I worked the at that time I worked the afternoon police run primarily and did feature stories, and so I had my own camera just to back up myself, you know, when I was out somewhere and grab a shot here and there. But I was not a regular photographer as such.
@@ -1565,10 +1571,10 @@ Well, I think yeah, I think somebody would be well served to call Mr. Bohannon a
 I wouldn't like to. I couldn't. I can't call him because you know we get him after. Yes. He's taking calls, but I was just incensed, and I just couldn't wait to get on the phone and tell you.
 
 [02:31:15] Art Bell:  
-Well, I appreciate that, ma'am, deeply. Thank you. I'm used to it. Jim Bohannon and others that I will not mention seem to have an agenda, and an anger with me that is in more than just a disagreement with regard to the issues that we are discussing this night. So I'll just drop it right there. East of the Rockies, you're on the air with Jaime Shandera.
+Well, I appreciate that, ma'am, deeply. Thank you. I'm used to it. Jim Bohannon and others that I will not mention seem to have an agenda, and an anger with me that is in more than just a disagreement with regard to the issues that we are discussing this night. So I'll just drop it right there. East of the Rockies, you're on the air with Jaime Shandera. Hi.
 
 [02:31:41] Caller 3 (Rand):  
-Hi. Yes, this is Rand from the Buffalo, New York area.
+Yes, this is Rand from the Buffalo, New York area.
 
 [02:31:43] Art Bell:  
 Yes, sir.

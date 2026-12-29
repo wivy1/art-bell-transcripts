@@ -1319,7 +1319,13 @@ Now I do believe actually there have been a number of people released from death
 Yeah, it's rather, to me, rather extraordinary how many cases there are of that happening.
 
 [02:27:50] Art Bell:  
-Very concerning. Yes. Yeah. But that's only the beginning of the use of this technology. I mean, it's almost blunderbuss, isn't it? Even though it's fantastic that we're able to do that, it's blunderbuss stuff compared to what we're going to be able to do when we really decode how it all works, not just the genome itself, but the combinations.
+Very concerning. Yes.
+
+[02:27:51] Jon Beckwith:  
+Yeah.
+
+[02:27:52] Art Bell:  
+Um, but that's, uh, that's only the beginning of the use of this technology. I mean, it's almost blunderbuss, isn't it? Even though it's fantastic that we're able to do that, it's blunderbuss stuff compared to what we're going to be able to do when we really decode how it all works, not just the genome itself, but the combinations.
 
 [02:28:15] Jon Beckwith:  
 Right. Well, you know, there are in some case there are supposedly safeguards. I mean, people have really been very concerned about taking the DNA of everyone who's in the military or taking DNA of people such as people on death row or other places and the military and the police argue that it's only going to be used for yes those identification purposes

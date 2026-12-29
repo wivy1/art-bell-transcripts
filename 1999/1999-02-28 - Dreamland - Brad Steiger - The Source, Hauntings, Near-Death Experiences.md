@@ -519,10 +519,10 @@ Yes, it presented itself in the term form sometimes of a large dog, and also the
 Okay, well then this is what I call ghost type two. In other words, not the repeating tape loop sort of.
 
 [01:05:25] Brad Steiger:  
-No. Yeah.
+No.
 
 [01:05:26] Art Bell:  
-This is ghost type two. Now, that would imply that indeed there's a life after death. But what kind of life? I mean, here's an entity that's living in the same place, reliving old times with the music, annoyed at people who are there, even you, a distant relative. And I don't know, Brad. In my mind, in some ways, it seems a little more like hell than heaven.
+Yeah. This is ghost type two. Now, that would imply that indeed there's a life after death. But what kind of life? I mean, here's an entity that's living in the same place, reliving old times with the music, annoyed at people who are there, even you, a distant relative. And I don't know, Brad. In my mind, in some ways, it seems a little more like hell than heaven.
 
 [01:05:56] Brad Steiger:  
 No. I think you know that's so difficult for us to assess. It could be. I know. You and I agree, and we state this in The Source that we create our own heaven-
@@ -991,7 +991,13 @@ Oh, that's a shame.
 Sad. Well, he may try back. We did lose him. East of the Rockies, you're on the air with Brad Steiger. Hi.
 
 [02:10:14] Caller 3 (Melinda):  
-Hello. Hello. This is Melinda from Lubbock.
+Hello?
+
+[02:10:14] Art Bell:  
+Hello.
+
+[02:10:15] Caller 3 (Melinda):  
+This is Melinda from Lubbock.
 
 [02:10:18] Brad Steiger:  
 Hi, Melinda.

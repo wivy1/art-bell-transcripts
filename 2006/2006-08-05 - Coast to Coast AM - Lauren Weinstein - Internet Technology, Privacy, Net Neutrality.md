@@ -110,7 +110,7 @@ Yeah. How could we kill out like 110% of the entire North Vietnamese nation?
 Uh huh. And still have to evacuate at the last moment.
 
 [00:26:49] Caller 1 (Ray):  
-Yeah, we're leaving. You guys win. We -
+Yeah, we're leaving. You guys win. We have honor.
 
 [00:26:53] Art Bell:  
 You have a good morning, sir. I really appreciate your call.

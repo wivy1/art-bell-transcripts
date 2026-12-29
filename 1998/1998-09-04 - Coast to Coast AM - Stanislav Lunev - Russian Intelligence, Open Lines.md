@@ -2402,16 +2402,22 @@ Well, our government officials giggle too.
 You're quite an apologist, ain't you?
 
 [03:17:26] Art Bell:  
-No, I'm just telling you the truth. Our government officials giggle about that question all the time. Do you- do you- Well, that- that- there is yet another candidate for Mensa. They better grab them up quick. Wildcard line, you're on the air.
+No, I'm just telling you the truth. Our government officials giggle about that question all the time. Do you- do you- Well, that- that- there is yet another candidate for Mensa. They better grab them up quick. Wildcard line, you're on the air. Hi.
 
 [03:17:48] Caller 20:  
-Hi. Yes, Mr. Bell.
+Yes, Mr. Bell.
 
 [03:17:50] Art Bell:  
 Yes.
 
 [03:17:51] Caller 20:  
-Calling from southwestern Virginia. Okay. Friend of mine. Never listened to your show before, but a friend of mine has, and she wanted me to contact you. She says that I may have some information that you would be interested in, as along the line of prophecies.
+Calling from southwestern Virginia.
+
+[03:17:56] Art Bell:  
+Okay.
+
+[03:17:56] Caller 20:  
+Friend of mine. Never listened to your show before, but a friend of mine has, and she wanted me to contact you. She says that I may have some information that you would be interested in, as along the line of prophecies.
 
 [03:18:09] Art Bell:  
 And this is a friend of yours. And your friend listens to the show.

@@ -713,7 +713,13 @@ There were two non-directional beacons. Listen, I've got to leave you at this po
 Good morning, everybody. I'm Art Bell. Good to be here. Want to remind you that we do have an international toll-free line. When I can get to it, and it does ring, but I can't always get to it. We treat it as we do the other lines, and we just let it ring until we answer. I try to give it some priority, but obviously, and you know, if we're in the middle of something else and I can't go to it, I can't. So there you have it. But no matter where you are in the world, you can call us toll-free as a man in Shenzhen Province, China did about a half hour ago. That's amazing, absolutely amazing. And I got a couple of faxes about it. And he just may not have been able to get back through yet. But here's one. Dear Art, maybe the reason call from China hasn't called back is because the communist government has realized that any of their citizens can call an American talk show. That's from San Diego. And comments on technology too. I'm getting those. I think that technology, Art, has not improved life on this planet the way it was expected to. I think it has enabled greedy and powerfully evil people to destroy whole tracts of prime land, wipe out whole species of plants and animals, and ultimately, Art, you'll see in your lifetime that technology drives us back to a mentality that we will wish we could hide from, and won't be able to anymore. That's from Mike. Interesting, huh? So there are a lot of people nervously, not exactly embracing this change in technology, this revolution taking place all around us right now. It is amazing what's going on. If you step back from it, absolutely amazing. Art, sometimes I think people get so involved in their fast-paced technological lifestyle that they don't realize what it would be like without it. The Unabomber, I feel, saw all too clearly how technology technology was destroying the human race, and may have gone over the edge in despair. Also, Art, did you know that all of the UPCs in the world have their code, six six six, the number of the Antichrist. Eventually, nobody will be able to buy or sell without the mark of the beast. So I know there are many, many of those who feel that it It is of the devil, so you see, I'm exactly right. I'm exactly right, and maybe that's why, with all my use of technology, some out there have decided to call me the Antichrist. What a terrible thing to be called! And yet, I understand their connection. I understand how they're getting there. On the wild card line, you're on the air. Hello.
 
 [01:07:13] Caller 11 (Craig):  
-Hi, Art. Hi. This is Craig from somewhere in Southern California.
+Hi, Art.
+
+[01:07:14] Art Bell:  
+Hi.
+
+[01:07:15] Caller 11 (Craig):  
+This is Craig from somewhere in Southern California.
 
 [01:07:18] Art Bell:  
 Okay. Unidentified, somewhere in Southern California. It's like saying, "Here I am, a needle somewhere in a haystack." But go ahead.

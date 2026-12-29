@@ -1236,16 +1236,31 @@ Okay.
 And it's going to be here next fall. Now, these comets have a gravitational effect on Earth as when they come by.
 
 [02:33:13] Jason Martell:  
-You're right. They also have a static charge that affects our planet's electromagnetics. Yeah. You know, that's a it's a really great point, sir. You know, these things, you know, have been cited many times. Where I'm not scared, I don't think anything's going to happen. But I do think it's interesting that now we're starting to pay attention. And because
+You're right. They also have a static charge that affects our planet's electromagnetics. Yeah. You know, that's a it's a really great point, sir. You know, these things, you know, have been cited many times. Where I'm not scared, I don't think anything's going to happen. But I do think it's interesting that now we're starting to pay attention. And-
+
+[02:33:35] Caller 7 (Bud):  
+To the-
+
+[02:33:36] Jason Martell:  
+To the comet.
 
 [02:33:36] Caller 7 (Bud):  
-They're the comets, yeah, they're like that. That the- Did I lose you?
+'Cause they're kind of like the clock.
+
+[02:33:37] Jason Martell:  
+Yeah.
+
+[02:33:37] Caller 7 (Bud):  
+They're like, they're like, they're like that, that, the, the, the, uh- Did I lose you?
+
+[02:33:44] Art Bell:  
+No.
 
 [02:33:44] Jason Martell:  
-No, no. Please continue.
+No, no. Please continue. They're, they're like-
 
 [02:33:46] Caller 7 (Bud):  
-They're like that device that they found in the sea out there that was so precise. And our universe and our solar system is just like that. I mean, it's a big clock that just works like that. You know, yeah. I've always thought that. I've always thought that. And you and when you're on your show, Ancient Aliens and everything, when you're explaining this, I love it. You know, and I just wanted to, you know, just your thoughts on these comets coming in. I don't think anything's going to happen either, as far as this comet, because they've already got it projected, and they ain't even going to be here till next fall.
+They're like that, that device that they found in the sea out there that was so precise. And our universe and our solar system is just like that. I mean, it's a big clock that just works like that. You know, yeah. I've always thought that. I've always thought that. And you and when you're on your show, Ancient Aliens and everything, when you're explaining this, I love it. You know, and I just wanted to, you know, just your thoughts on these comets coming in. I don't think anything's going to happen either, as far as this comet, because they've already got it projected, and they ain't even going to be here till next fall.
 
 [02:34:25] Art Bell:  
 Actually, ISON will be the closest approach to the sun, I believe, in November. I think that's correct. At the end of November is what I've heard. Now I know that comets have a pretty significant impact on the sun, and a lot of people believe that comets have a very significant relationship to our sun. And frequently, when there's a comet around, you see an awful lot of activity on the sun. And I would like to point out that right now we have lots of activity on the sun. Any comments, Jason?

@@ -352,7 +352,13 @@ Yes, I remember that. And Marty Feldman was the person who goofed, and I just th
 All right, I appreciate your call. While we're on the subject of movies, there's one you ought to check out. It is-it is so sad. It came on this morning, and I couldn't believe it. I think it was on Cinemax or something. After I got off yesterday morning, and I saw it coming up, and I taped it. Really did want that movie, but it is so sad, so sad. It is the saddest movie I have ever seen. It is so sad that I couldn't watch it again. I taped it because I want it, and one of these days when I'm in sort of some sort of melodramatic mood, I'll sit down and watch it again. I have seen the entire movie. It's called Testament, and it is about the aftermath of a nuclear war. And it is the saddest, saddest. I mean, you just-I don't want to give it away, but so it's running now, and a few more times this month. If you get a chance to see Testament, see it, and keep a crying towel nearby. East of the Rockies, you're on the air. Hi.
 
 [00:39:44] Caller 8 (Brian):  
-Yeah, Art. Yes. This is Brian outside of Houston.
+Yeah, Art.
+
+[00:39:45] Art Bell:  
+Yes.
+
+[00:39:45] Caller 8 (Brian):  
+This is Brian outside of Houston.
 
 [00:39:47] Art Bell:  
 Hi, Brian.
@@ -970,7 +976,13 @@ That's why the problem is the Internal Revenue Service is already.
 All right, I've had enough. The IRS is the problem. The Federal Reserve is a problem. What a total crock! Look, the argument about these agencies and your gripes and bitches with them aside for a second, there is no way they can sit and talk about the Federal Reserve or the IRS or anybody else or the fact that they didn't have the money to pay their mortgages, and justify what they're doing. It doesn't work that way. East of the Rockies, you're on the air.
 
 [01:12:11] Caller 17 (Ken):  
-Hello, Art. Hello. Yes, this is Ken in Fort Wayne.
+Hello, Art.
+
+[01:12:12] Art Bell:  
+Hello.
+
+[01:12:13] Caller 17 (Ken):  
+Yes, this is Ken in Fort Wayne.
 
 [01:12:15] Art Bell:  
 Hi, how you doing?
@@ -1213,7 +1225,13 @@ All right, thank you. Look, if you were so scared or paranoid that the feds woul
 It's open line talk radio. Good morning, everybody. Whatever's on your mind is fair game. Bob Dole is quit. He's going to run for the presidency full time. A lot of people almost excited. Chupacabra news. The Freemen. I guess the Freemen have been the main topic all night. Trying to figure out how to get them out of there without violence. If you have any ideas about that, you're welcome to chime in on that or anything else.
 
 [01:25:03] Art Bell:  
-Now, any subject, fair game. To the phones, we go. First-time caller line, you're on the air. Good morning. Good morning.
+Now, any subject, fair game. To the phones, we go. First-time caller line, you're on the air.
+
+[01:25:10] Caller 21:  
+Good morning.
+
+[01:25:11] Art Bell:  
+Good morning.
 
 [01:25:12] Caller 21:  
 And well, it's wet and rainy over here in California. Had a stretch in real hot weather, and now we're getting 50s and 60s and all kinds of stormy weather.
@@ -1837,10 +1855,10 @@ Thank you, sir. You raise a very good point. It is true that words count, and if
 Hi, Art. I really enjoy your show.
 
 [01:53:58] Art Bell:  
-Thank you. Turn your radio off,
+Thank you. Turn your radio off, please.
 
 [01:53:59] Caller 31:  
-Please. It's off.
+It's off.
 
 [01:54:00] Art Bell:  
 Good.
@@ -2527,7 +2545,13 @@ Yes,
 We had an electrical storm here. I'm calling from Murfreesboro, Tennessee.
 
 [02:24:37] Art Bell:  
-Yes, sir. Right.
+Yes, sir.
+
+[02:24:37] Caller 39 (John):  
+Outside Nashville.
+
+[02:24:38] Art Bell:  
+Right.
 
 [02:24:38] Caller 39 (John):  
 My name is John. So the second hour we had dead air.

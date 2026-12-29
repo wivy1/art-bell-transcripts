@@ -1852,7 +1852,13 @@ No, you know there's probably a lot of truth in that.
 Uh huh. All right, let's go to I Camp Twala. Is that right?
 
 [02:05:39] Caller 15 (Twala):  
-Yes. Hey, Art.
+Yes. Hey,
+
+[02:05:40] Art Bell:  
+Yeah.
+
+[02:05:41] Caller 15 (Twala):  
+Art.
 
 [02:05:41] Art Bell:  
 Yes, Twala. Where are you?

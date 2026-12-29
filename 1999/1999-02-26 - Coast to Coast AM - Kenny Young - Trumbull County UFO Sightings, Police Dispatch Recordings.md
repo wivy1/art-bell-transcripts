@@ -842,7 +842,13 @@ Right.
 It appears to be going up or down or sideways. However, I too know what that is, and it's it doesn't take a great intellect to discern that you are coming to an optical conclusion and you are seeing a star now.
 
 [00:45:44] Kenny Young:  
-So we drew a conclusion within about 30 seconds. Now contrast that with this case in which you have many people, police officers, astute citizens.
+So we drew a conclusion within about 30 seconds. Now contrast that with this case in which you have many people,
+
+[00:45:52] Art Bell:  
+Yes.
+
+[00:45:52] Kenny Young:  
+police officers, astute citizens.
 
 [00:45:55] Art Bell:  
 Are we to assume, with the earlier explanation, Kenny, that the refracting atmosphere was hovering only over Trumbull County?
@@ -3545,7 +3551,13 @@ All right.
 What this leads me to believe is that whatever is there wants to have nothing to do with us, or they really would talk to us. Now, once in a while, they let it be known that they're there, but they want to have nothing to do with us.
 
 [02:25:19] Art Bell:  
-That is, that's actually a fairly reasonable conclusion. Thank you, Kenny. How do you react to that? I mean, really, if you digest what we have here, what we had in Michigan, and so many other places-it's hard to name-then he's right, really. In other words, they're observing; they're on occasion allowing themselves to be seen, as in Phoenix, for example. Well, but they don't want to contact us.
+That is, that's actually a fairly reasonable conclusion. Thank you, Kenny. How do you react to that? I mean, really, if you digest what we have here, what we had in Michigan, and so many other places-it's hard to name-
+
+[02:25:36] Kenny Young:  
+Yeah.
+
+[02:25:37] Art Bell:  
+then he's right, really. In other words, they're observing; they're on occasion allowing themselves to be seen, as in Phoenix, for example. Well, but they don't want to contact us.
 
 [02:25:48] Kenny Young:  
 The I think the motive behind a speculation like that would be to, I guess, surmise that this is something extraterrestrial. Let's look at it from a different point of view. However, we don't know for sure about the subject of extraterrestrials or you know things like that. This is something where we look at what we're dealing with, and that is an unidentified flying object.

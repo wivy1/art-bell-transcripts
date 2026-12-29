@@ -1987,7 +1987,7 @@ Mm-hmm.
 Go ahead, sir.
 
 [01:59:54] Caller 10 (Pete):  
-And yeah, I was. I would just say to Mel that you need to get in contact with just about every media person that you can think of, and
+And yeah, I was. I would just say to Mel that you need to get in contact with just about every media person that you can think of, and get them out there.
 
 [02:00:02] Art Bell:  
 Well, he's done that with me, and I agree with you. I just said to Mel that he should take, you know, like an army of cameras out there, but he's afraid that he's going to end up in jail. Now, he's got a point. I mean, suppose the army of cameras with Mel in tow arrive, and they and there's feds there saying, "Sorry, this is a crime scene." Oh, are you? Is this is this a Mel Waters? Well, you're under arrest, Mel.

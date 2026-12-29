@@ -674,7 +674,13 @@ Fear. Instability breeds fear, and people do all sorts of wild things. It's very
 That's a strong motivator, isn't it?
 
 [01:09:50] Alan Mesher:  
-Fear is the strongest motivator. No doubt about it. But you know, Art, what's also interesting, your last comment before we went to break, we were talking about World War II, and you mentioned it sure killed a lot of people.
+Fear is the strongest motivator.
+
+[01:09:52] Art Bell:  
+Mm-hmm.
+
+[01:09:53] Alan Mesher:  
+No doubt about it. But you know, Art, what's also interesting, your last comment before we went to break, we were talking about World War II, and you mentioned it sure killed a lot of people.
 
 [01:10:02] Art Bell:  
 It sure did.
@@ -2247,7 +2253,13 @@ Right. And one of the things he said about healing it was he sounds so wonderful
 Right.
 
 [03:13:49] Caller 19:  
-And like he said, he was given a healing through a higher power, and it's a major gift. And he was talking about different ones being called. You know, he felt like that was his calling. Everybody can sing. Not everybody can sing. You know.
+And like he said, he was given a healing through a higher power.
+
+[03:13:54] Art Bell:  
+Yeah.
+
+[03:13:54] Caller 19:  
+And it's a major gift. And he was talking about different ones being called. You know, he felt like that was his calling. Everybody can sing. Not everybody can sing. You know.
 
 [03:14:08] Art Bell:  
 Well, he said everybody can sing, just not everybody can make beautiful music, and not everybody is an artiste. I'm Art Bell. This is Coast to Coast AM.

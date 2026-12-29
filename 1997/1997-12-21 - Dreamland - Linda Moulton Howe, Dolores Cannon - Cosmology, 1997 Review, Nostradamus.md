@@ -1043,7 +1043,13 @@ Yeah, I do see at this time a real effort underway to kind of bring together the
 Well, Nostradamus said they want power. That nothing will ever be enough for them, even though they are extremely rich now. He said they want all. They want it all. It's extreme power. And I said that doesn't sound sane. And he said it's not.
 
 [01:21:40] Art Bell:  
-Well, there's plenty of example on earth in our past to understand that there are many who pursue that, and there can never be enough power.
+Well, there's-
+
+[01:21:41] Dolores Cannon:  
+That's what they want.
+
+[01:21:42] Art Bell:  
+There, there is plenty of example on earth in our past to understand that there are many who pursue that, and there can never be enough power.
 
 [01:21:52] Dolores Cannon:  
 He said they were even building an underground city where they could go and let the world destroy itself, and then they figured they'd be able to come back and have the world to itself. So the whole thing does sound very crazy.

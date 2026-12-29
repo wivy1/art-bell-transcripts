@@ -679,7 +679,7 @@ Doesn't it?
 Yeah, clearly into the ground, just like-
 
 [00:36:16] Richard C. Hoagland:  
-It forks. Notice at the north there,
+And it forks. Notice at the north there, at the top-
 
 [00:36:18] Art Bell:  
 Like a tunnel within a tunnel.
@@ -937,7 +937,7 @@ The second one really is three photographs.
 Well, no, it's. There's a whole bunch on that page, and I've had Keith put them in order.
 
 [00:48:40] Art Bell:  
-All right, it may be the difference in our browsers. Help me out. Which one?
+All right, it may be the difference in our browsers. Help me out. Which one are you talking-
 
 [00:48:45] Richard C. Hoagland:  
 Okay, it says the title of it is "Clarke Confirms Enterprise July 18th Biological Discovery". That's the one you want.

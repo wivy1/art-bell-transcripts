@@ -412,7 +412,7 @@ No, we didn't have any cats.
 Hisses are really bad.
 
 [00:31:34] Caller 7 (Anita):  
-Yeah, but I had the light on all night. I was laying there on my back, you know, so I could see all around the sides of me. And anyway, I was so scared, I didn't know what to do. So I said, you know, I said a quick prayer, and that feeling went away. And we finally-
+Yeah, but I had the light on all night. I was laying there on my back, you know, so I could see all around the sides of me. And anyway, I was so scared, I didn't know what to do. So I said, you know, I said a quick prayer, and that feeling went away. And we finally, my son-
 
 [00:31:53] Art Bell:  
 And whatever it was went away.

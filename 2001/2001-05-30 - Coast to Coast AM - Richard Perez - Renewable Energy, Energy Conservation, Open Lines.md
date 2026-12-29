@@ -2453,10 +2453,10 @@ No, sir.
 Well, I heard him on a talk show, and he was saying something about he's tested this, and it's a biological spray that they're using, and he seven out of nine tests that he's ran on it, he's seen red blood cells in it and barium.
 
 [02:39:12] Art Bell:  
-Yeah, I know. I'm very well aware of what you're talking about as it relates to whatever's being sprayed, blood cells. What would blood cells be doing in it? You suppose that might be a contamination of the, you know, by the person taking the sample or even at the lab? Somehow you don't want to think of whatever it is coming out of the sky having blood cells in it of any kind. First-time caller line, you're on the air. Yes, sir.
+Yeah, I know. I'm very well aware of what you're talking about as it relates to whatever's being sprayed, blood cells. What would blood cells be doing in it? You suppose that might be a contamination of the, you know, by the person taking the sample or even at the lab? Somehow you don't want to think of whatever it is coming out of the sky having blood cells in it of any kind. First-time caller line, you're on the air.
 
-[02:39:42] Caller 18:  
-I was wanting to talk to Art a little bit about his last guest.
+[02:39:41] Caller 18:  
+Yes, sir. I was wanting to talk to Art a little bit about his last guest.
 
 [02:39:48] Art Bell:  
 Well, extinguish your radio for sure.
@@ -2483,10 +2483,10 @@ Yes, we are.
 I was just wondering, the gentleman that you had on there had some very interesting ideas.
 
 [02:40:21] Art Bell:  
-Ah, yes,
+Ah, yes. Yes.
 
-[02:40:21] Caller 18:  
-Yes. And I worked with Dr. Malcolm Lillywhite up in Colorado back in '73 on various alternate energy problems up there. You know, when we were first getting started in all of this. Yes. And my biggest question was: Did he see any future in balancing nuclear energy as a base load against
+[02:40:22] Caller 18:  
+And I worked with Dr. Malcolm Lillywhite up in Colorado back in '73 on various alternate energy problems up there. You know, when we were first getting started in all of this. Yes. And my biggest question was: Did he see any future in balancing nuclear energy as a base load against
 
 [02:40:53] Art Bell:  
 Well, all right, against yeah, I understand exactly what you're saying. How did he feel about nuclear power? Well, I guess we could have asked him, but that really is not. It would have been a almost a political view, which would have been fine, you know, if I'd thought to ask him that. But I think it's irrelevant to really everything that he was saying. What he really was saying is that we have more than adequate power supplies right now, if we just do a few basic things. I think that was the central tenet of his argument. Otherwise, on nuclear power, I couldn't and would not answer for him. West of the Rockies, you're on the air. Hello.

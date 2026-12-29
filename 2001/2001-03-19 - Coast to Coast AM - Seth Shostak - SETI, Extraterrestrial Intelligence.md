@@ -2324,7 +2324,7 @@ Yeah. Well, let's say it's 50-50. Let's just split the middle there. So 50-50, t
 Might not be good for us. Well, you know, here's a side of the argument for you. You've been looking for 40-plus years, haven't found anything yet. That might argue on the side of implosion. Might it?
 
 [02:20:34] Seth Shostak:  
-It could, but I don't think it does. You know,
+It could, but I don't think it does. You know, Art, it's-
 
 [02:20:38] Art Bell:  
 If life is plentiful, if life is common, then that might argue on that side, actually.

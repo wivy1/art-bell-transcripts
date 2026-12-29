@@ -845,10 +845,10 @@ That's an R.
 Well, this is a family radio station.
 
 [01:04:12] Art Bell:  
-Oh, I thank you very much. Thank you, thank you, Neil.
+Oh, I thank you very much. Thank you, thank you, Neil. Thank you.
 
 [01:04:16] Neil Slade:  
-These are the four F's. Okay, the reptile brain computes me, me, me type of consciousness.
+So these are the four F's. Okay, the reptile brain computes me, me, me type of consciousness.
 
 [01:04:23] Art Bell:  
 Sure, sure.
@@ -1160,13 +1160,13 @@ Well.
 Whether I'm okay with that or not. Another. In other words, I'm not sure. Still, it answers my question.
 
 [01:28:11] Neil Slade:  
-I'm getting to that. Okay.
+I'm getting to that.
 
 [01:28:13] Art Bell:  
-Oh. Okay.
+Okay. Oh, okay.
 
-[01:28:14] Neil Slade:  
-So if you let's say. You think okay, I'm going to pick some winning lotto numbers,
+[01:28:13] Neil Slade:  
+Okay. So if you let's say. You think okay, I'm going to pick some winning lotto numbers,
 
 [01:28:21] Art Bell:  
 Right?

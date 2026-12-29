@@ -1598,12 +1598,18 @@ Do we have to have a completely militarized, controlled society in order to prev
 Well, almost. If it is as strong on the negative side as I suspect it really is, then
 
 [02:05:42] Douglas Mulhall:  
-And you have a very valid point there. I you know, no one would ever deny that that is a risk. Now, and the question becomes: How do we cope with that risk? How do we manage that downside risk? And what I, the conclusion that I came to, and by the way, there's a lot of very smart people arguing about this right now, and they're not agreeing at all. Bill Joy does not agree with Ray Kurzweil, excuse me. For example,
+And you have a very valid point there. I you know, no one would ever deny that that is a risk. Now, and the question becomes: How do we cope with that risk? How do we manage that downside risk? And what I, the conclusion that I came to, and by the way, there's a lot of very smart people arguing about this right now, and they're not agreeing at all. Bill Joy does not agree with Ray Kurzweil, excuse me. For example, they-
 
 [02:06:13] Art Bell:  
-What are their basic positions and the differences?
+What are their basic positions-
 
 [02:06:16] Douglas Mulhall:  
+Well-
+
+[02:06:16] Art Bell:  
+And the differences?
+
+[02:06:17] Douglas Mulhall:  
 Bill Joy came out with this famous article several years ago now that was one of the most replicated articles in the history of humanity, which is called "Why the Future Doesn't Need Us." And Bill basically said that gray goo is a risk, and there are certain technologies that we just shouldn't go there.
 
 [02:06:35] Art Bell:  

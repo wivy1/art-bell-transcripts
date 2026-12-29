@@ -580,7 +580,7 @@ I think people have had real contact, and I think so much of what's called the a
 All right.
 
 [01:30:32] Steven M. Greer:  
-So every bit of information I get, whether it's on an abduction or this, I'm going: is it real or is it Memorex like the old commercials? Is it real or is it stage crafted? Because I've met with too many people who've been involved in the stagecraft and have seen too much evidence for it. So I'm always going. This is known. People say, "Oh, Dr. Greer says no one's had contact with real aliens and blah blah." I'm not saying that. I'm just saying that you have to bring into this some kind of discernment and a bigger database of information because otherwise you're going to get deceived.
+So every bit of information I get, whether it's on an abduction or this, I'm going: is it real or is it Memorex like the old commercials? Is it real or is it stage crafted? Because I've met with too many people who've been involved in the stagecraft and have seen too much evidence for it. So I'm always going- I'm- now this is- now people say, "Oh, Dr. Greer says no one's had contact with real aliens and blah blah." I'm not saying that. I'm just saying that you have to bring into this some kind of discernment and a bigger database of information because otherwise you're going to get deceived.
 
 [01:31:05] Art Bell:  
 Well, you think there's been plenty of contact? We're going to get to that in a minute. Ray in East Tennessee asked me by computer, "Art, please ask Dr. Greer why he doesn't fear for his family's life." He never finished the story. You did mention yourself, but Doctor, you do have a family, and would you really, really hold on through that kind of threat?

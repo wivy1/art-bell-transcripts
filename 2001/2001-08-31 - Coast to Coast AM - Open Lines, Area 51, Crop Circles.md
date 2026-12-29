@@ -220,7 +220,13 @@ You're very welcome. This is Art, sir.
 Oh, I'm on the air. Okay.
 
 [00:26:36] Art Bell:  
-Yeah, that's how. I don't have call screeners, so you just oh go on the air.
+Yeah, that's how we're- I don't have call screeners, so you just, like-
+
+[00:26:38] Caller 4:  
+Oh.
+
+[00:26:39] Art Bell:  
+Go on the air.
 
 [00:26:39] Caller 4:  
 Okay, great. Listen, I really want to thank you, Art, for that interview and asking Candice some tough questions there. I don't know if you've had these folks on as guests, but did you ever have Dan Gifford, the retired journalist who did the Rules of Engagement documentary?
@@ -727,7 +733,13 @@ Oh, from Dr. Greer, yes, fantastic. If I were to guess, you know, I'd guess Arms
 Oh yeah, that's what that was my first guess too. My question about it was: Is did he or do you know of any sort of timeline as far as when this might be revealed in regards to last night's guest, and also in regards to when these glyphs that were over in England might be explained a little deeper.
 
 [00:51:48] Art Bell:  
-Well, all right, one at a time. No, as far as the astronaut speaking timeline, I have no idea. I did ask, and the answer was never, unless the astronaut decides to speak of the matter. And that was Dr. Greer. That's what he said. That's where we had our microphone trouble. Pretty odd, right at the bottom of the hour, and then we picked it up again live just before the top of the hour. If you heard that interruption, so that's the answer to your first question. I don't know about your second. West of the Rockies, you're on the air. Hello. Hello.
+Well, all right, one at a time. No, as far as the astronaut speaking timeline, I have no idea. I did ask, and the answer was never, unless the astronaut decides to speak of the matter. And that was Dr. Greer. That's what he said. That's where we had our microphone trouble. Pretty odd, right at the bottom of the hour, and then we picked it up again live just before the top of the hour. If you heard that interruption, so that's the answer to your first question. I don't know about your second. West of the Rockies, you're on the air. Hello.
+
+[00:52:28] Caller 12 (Mitch):  
+Art?
+
+[00:52:28] Art Bell:  
+Hel- hello.
 
 [00:52:30] Caller 12 (Mitch):  
 This is Mitch.
@@ -919,10 +931,10 @@ Telescopes are really cool.
 Oh yeah, yeah. As a matter of fact, Hardin Optical donated one to my astronomy club for our big star party we have.
 
 [00:59:14] Art Bell:  
-Did they really? Oh, really?
+Did they really?
 
-[00:59:16] Caller 14:  
-I sent you some mail on it, some snail mail, so you'll probably get it. You'll see it.
+[00:59:15] Caller 14:  
+Oh, really. I sent you some mail on it, some snail mail, so you'll probably get it. You'll see it.
 
 [00:59:21] Art Bell:  
 That was really nice of them.
@@ -1339,7 +1351,13 @@ Well, come on, let's think about this. As the caller said, if you can travel in 
 Exactly. It didn't even hit me until I heard your caller point that out.
 
 [01:15:14] Art Bell:  
-Well, it makes sense, doesn't it? Yeah. And there have been a lot of sightings from military aircraft carriers and other sightings over the years that are absolutely spectacular of craft diving into or coming from the water.
+Well, it makes sense, doesn't it?
+
+[01:15:16] Caller 18 (Vicky):  
+Yeah, it does.
+
+[01:15:16] Art Bell:  
+And there- and there have been a lot of sightings from military aircraft carriers and other sightings over the years that are absolutely spectacular of craft diving into or coming from the water.
 
 [01:15:26] Caller 18 (Vicky):  
 Wow.
@@ -1792,10 +1810,16 @@ Of course, I mean, you're right.
 It makes it harder for me to consider.
 
 [01:31:22] Art Bell:  
-Oh, you're absolutely right. I couldn't agree with you more, and I think that is dependent upon- that's dependent upon- that there be reasonable doubt, no matter how good the claim, no matter how many scientists come out and say it couldn't have been made on the ground, couldn't have been done. Everybody will always have a doubt because of the guys with the boards and chains who claim they could do this. I think it would be a wonderful idea to give some graduate students a copy of this particular glyph and simply take the best and brightest and let them try and reproduce that in the overnight hours. I'll bet you it wouldn't happen in a million years. I'd love to see that tried. I thought that was a wonderful suggestion. East of the Rockies, you're on the air. Yes.
+Oh, you're absolutely right. I couldn't agree with you more, and I think that is dependent upon- that's dependent upon- that there be reasonable doubt, no matter how good the claim, no matter how many scientists come out and say it couldn't have been made on the ground, couldn't have been done. Everybody will always have a doubt because of the guys with the boards and chains who claim they could do this. I think it would be a wonderful idea to give some graduate students a copy of this particular glyph and simply take the best and brightest and let them try and reproduce that in the overnight hours. I'll bet you it wouldn't happen in a million years. I'd love to see that tried. I thought that was a wonderful suggestion. East of the Rockies, you're on the air.
 
 [01:32:14] Caller 24 (Steve):  
-Hi, Art. Hello. This is Steve from Western Pennsylvania.
+Yes, hi, Art.
+
+[01:32:15] Art Bell:  
+Hello.
+
+[01:32:16] Caller 24 (Steve):  
+This is Steve from Western Pennsylvania.
 
 [01:32:18] Art Bell:  
 Yes, Steve.
@@ -2593,10 +2617,10 @@ No, they actually talked to somebody on the ground there. It was a pretty extens
 Really?
 
 [02:02:26] Art Bell:  
-Yes. And they did.
+Yes, really.
 
 [02:02:27] Caller 36:  
-Did they speculate at all?
+And they did- did they speculate at all?
 
 [02:02:30] Art Bell:  
 Well, yes, they did. You know, on how this possibly could have occurred, and they went through the whole thing about how there would not have been enough time to possibly construct something this large and complex in the overnight hours while it was raining. Oh, yeah, they went into all of that.

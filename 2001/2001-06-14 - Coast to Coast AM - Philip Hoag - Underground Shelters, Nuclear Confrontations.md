@@ -635,7 +635,7 @@ Kids. Well, not only that they're being affected, but they are targeting childre
 Well, I'm I think it's ridiculous. Listen, I'm out of time because I'm at the top of the hour, but I got to tell you, I think it's stupid.
 
 [00:41:15] Caller 9:  
-I think it is too. I think I tell you what, keep it going on. I listen to you every night.
+I think it is too. I think I tell you what, keep it going on. I listen to you every night. I think it's great.
 
 [00:41:20] Art Bell:  
 I mean, look at television. Then the same case could be made against producers of TV shows where they have murders and mysteries and stuff, right?
@@ -2159,7 +2159,7 @@ Well, I'm saying if it happened on the other part of other countries, I think pe
 Sir, sir, it's scary either way. If what you are what you're laying out is no less frightening than what he laid out.
 
 [02:36:39] Caller 17:  
-Well, I think that what I'm laying out is the exactly the opposite of anything we're hearing on this media that he says is controlled. The media he's talking about, like General Electric owning NBC, is one of the biggest military contracts.
+Well, I think that what I'm laying out is the exactly the opposite of anything we're hearing on this media that he says is controlled. The media he's talking about, like General Electric owning NBC, is one of the biggest military contractors. They're not going to tell us this.
 
 [02:36:53] Art Bell:  
 Yeah, but I'm not. But I'm not controlled. I mean, I'm letting you say what you want to say, and to some degree, I'm agreeing with you. But I'm just saying that what you're describing, if it's true, is every damn bit as frightening and dangerous, perhaps, as what he described.
@@ -2168,7 +2168,7 @@ Yeah, but I'm not. But I'm not controlled. I mean, I'm letting you say what you 
 Well, I think you ought to have somebody on who represents that viewpoint rather than a Mr. Hoag again and again and again. That's all I've heard on your program.
 
 [02:37:16] Art Bell:  
-Well,
+Well, I have you.
 
 [02:37:16] Caller 17:  
 I think it's just an extreme version of the military-industrial propaganda that the media is peddling us.
@@ -2249,10 +2249,10 @@ Oh, Art. Good morning, Art.
 Good morning.
 
 [02:42:42] Caller 19:  
-Gee, that was quick. Didn't expect you to come on.
+Gee, that was quick. Didn't expect you to come on that soon.
 
 [02:42:45] Art Bell:  
-Says that.
+Everybody says that.
 
 [02:42:46] Caller 19:  
 Spooky stuff. Anyway, I so sorry I missed you on TV. I have to catch that pretty soon.

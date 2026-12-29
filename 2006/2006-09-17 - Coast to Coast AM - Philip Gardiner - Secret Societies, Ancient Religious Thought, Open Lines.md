@@ -232,7 +232,13 @@ Not at all. This idea is that you simply have to ignore what NASA is doing and p
 One gram.
 
 [00:36:15] Caller 5 (Charles Pooley):  
-One gram. Actually, 850 milligrams now. He put a smaller battery in it. If you can do that, you can build fairly sophisticated spacecraft that weigh much less than one pound complete.
+One gram. Actually, 850 milligrams now. He put a smaller battery in it.
+
+[00:36:20] Art Bell:  
+Uh-huh.
+
+[00:36:21] Caller 5 (Charles Pooley):  
+If you can do that, you can build fairly sophisticated spacecraft that weigh much less than one pound complete.
 
 [00:36:29] Art Bell:  
 Well, that's absolutely incredible, and I think you're on to the right thing. And I listen. I appreciate your call, and I think that on yesterday's program jarred me perhaps more than anything else. All right, let's go east of the Rockies and say, "Yo, you are on the air."
@@ -493,7 +499,13 @@ And at the far end of this hall, there's a really big sort of velvet curtain wit
 Okay.
 
 [00:55:01] Philip Gardiner:  
-Its flesh was just dripping, and it stunk. And the guys are stood either side of me in the white robes with the swords, blah blah blah, going through all these different rituals that they have to go through and blessing the sword and kissing and spitting on the cross and various other things.
+Its flesh was just dripping, and it stunk.
+
+[00:55:04] Art Bell:  
+Huh.
+
+[00:55:05] Philip Gardiner:  
+And the guys are stood either side of me in the white robes with the swords, blah blah blah, going through all these different rituals that they have to go through and blessing the sword and kissing and spitting on the cross and various other things.
 
 [00:55:20] Art Bell:  
 Spitting on the cross? Did you say?
@@ -598,7 +610,13 @@ Yeah, you know.
 All right, is there scientific evidence for the healing elements of venom and blood of the snake? Because you've got a new book called The Serpent Grail, so one would assume that the venom of the snake for this particular group is in some way healing. What does it heal? What's the deal?
 
 [01:02:53] Philip Gardiner:  
-Oh, right. Well, the Serpent Grail. Basically, what there's a few things to it, and it was to try and discover the truth behind the Holy Grail, and especially the elixir of life. And one night, I was in bed with my wife one night, and one o'clock in the morning, reading a book, and she turned to me and she says, "Do you know that snake venom has been found to boost the immune system?" And because I had been so deeply entrenched in alchemy and all those kind of things for a couple of years, something sparked in my brain, and I had to run downstairs, and for just days and days afterwards, I went through everything. And two years later, wrote the Serpent Grail with Gary Osborne, and what we discovered was that snake venom and blood, when mixed together, actually forms an incredible immune boosting system for the body, and that basically stops you from, you know, catching diseases and all kinds of different things, and it's been scientifically proven.
+Oh, right. Well, the Serpent Grail. Basically, what there's a few things to it, and it was to try and discover the truth behind the Holy Grail, and especially the elixir of life. And -
+
+[01:03:09] Art Bell:  
+Okay.
+
+[01:03:10] Philip Gardiner:  
+one night, I was in bed with my wife one night, and one o'clock in the morning, reading a book, and she turned to me and she says, "Do you know that snake venom has been found to boost the immune system?" And because I had been so deeply entrenched in alchemy and all those kind of things for a couple of years, something sparked in my brain, and I had to run downstairs, and for just days and days afterwards, I went through everything. And two years later, wrote the Serpent Grail with Gary Osborne, and what we discovered was that snake venom and blood, when mixed together, actually forms an incredible immune boosting system for the body, and that basically stops you from, you know, catching diseases and all kinds of different things, and it's been scientifically proven.
 
 [01:04:04] Art Bell:  
 What kind of snake? Any kind of snake?
@@ -1012,7 +1030,13 @@ Well, I have four of them in my house, and I'm not joking you. I can talk to the
 Doesn't that make them aliens as opposed to angels?
 
 [01:43:48] Caller 10 (Ronnie):  
-Well, they might be aliens, but they tell me they're angels. They say they have wings. They don't use any food, but they use oxygen. And they're from the bottom star in the constellation at the top of the Pleiades. And I did look at the Pleiades constellation, and I pointed to each star, and the one that and they are as tall as a door.
+Well, they might be aliens, but they tell me they're angels. They say they have wings. They don't use any food, but they use oxygen.
+
+[01:43:58] Art Bell:  
+Huh.
+
+[01:43:58] Caller 10 (Ronnie):  
+And they're from the bottom star in the constellation at the top of the Pleiades. And I did look at the Pleiades constellation, and I pointed to each star, and the one that and they are as tall as a door.
 
 [01:44:16] Art Bell:  
 Okay, let's try this. What questions did you ask that they answered? And -
@@ -1381,7 +1405,13 @@ Good. You know, your guest was hitting on something that I've dealt with pretty 
 We absolutely are.
 
 [02:17:01] Caller 17 (Kenny):  
-Well, you know, in the system and society that we are in, it teaches us to be a warrior species. But I don't believe, from my studies and from my the knowledge that I have of the past, and certainly from the information that is coming in now, there is a lot of evidence to show that the antediluvian world was not a warring world. People got along with each other. But one of the points I wanted to make was that because of capitalism, and I have to hit on capitalism because capitalism exists for aggression and conflict. If we because we live in a world of aggression and conflict.
+Well, you know, in the system and society that we are in, it teaches us to be a warrior species.
+
+[02:17:08] Art Bell:  
+Mm-hmm.
+
+[02:17:08] Caller 17 (Kenny):  
+But I don't believe, from my studies and from my the knowledge that I have of the past, and certainly from the information that is coming in now, there is a lot of evidence to show that the antediluvian world was not a warring world. People got along with each other. But one of the points I wanted to make was that because of capitalism, and I have to hit on capitalism because capitalism exists for aggression and conflict. If we because we live in a world of aggression and conflict.
 
 [02:17:57] Art Bell:  
 Oh, sir, that's rubbish. Capitalism doesn't mean aggression and conflict. It means competition. There's a difference.

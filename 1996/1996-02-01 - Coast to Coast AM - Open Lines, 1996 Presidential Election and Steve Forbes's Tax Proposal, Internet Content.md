@@ -849,10 +849,22 @@ Yep. Yep.
 It could happen again or go beyond.
 
 [00:51:59] Caller 7:  
-Yep. Anything. Who knows? It just the monthly charts don't don't look like that, but it's you know they're ready for big outbreaks. So. Okay.
+Yep. Anything. Who knows? It just the monthly charts don't don't look like that, but it's you know they're ready for big outbreaks. So...
+
+[00:52:07] Art Bell:  
+Mm-hmm.
+
+[00:52:07] Caller 7:  
+Okay.
 
 [00:52:08] Art Bell:  
-I appreciate the call. All right. We'll be right back.
+I, I appreciate the call, sir.
+
+[00:52:09] Caller 7:  
+All right.
+
+[00:52:10] Art Bell:  
+We'll be right back.
 
 [00:52:41] Art Bell:  
 Interesting facts, Art-you may not have heard, but yesterday in San Diego, the U.S.-Mexican border crossing southbound was closed for five hours because of a near riot. A church apparently formed a group called Pastors for Peace. They organized an effort to get computers into Cuba to assist in medical care. U.S. Customs received info weeks back about the effort, challenged the church with potential criminal action should the group attempt the border crossing. said that due to longstanding embargoes, no computers go to Cuba. The church rented trucks, had over 300 computers, for what they say is to help the many people who are being seriously hurt by our embargo. So the whole border got closed down going southbound for about five hours. There are a lot of border guards. There is military. I think that we are anticipating some difficulties at the Mexican border. That's just my take on things. First-time caller line, you're on the air. Hi.
@@ -2354,10 +2366,28 @@ Yeah, so that's good news for people like us,
 I guess. I guess, yes.
 
 [01:46:00] Caller 22:  
-Hey, my friend, I wanted to call you because who's going to be on tomorrow night? This Mayan or Mayan? Oh, I got to know because my son is part Mayan, and I want to listen to this.
+Hey, my friend, I wanted to call you because who's going to be on tomorrow night? This Mayan or Mayan?
+
+[01:46:08] Art Bell:  
+Oh, tomorrow night-
+
+[01:46:09] Caller 22:  
+I got to know because my son is part Mayan.
+
+[01:46:11] Art Bell:  
+Your s-
+
+[01:46:11] Caller 22:  
+And I want to listen to this.
 
 [01:46:12] Art Bell:  
-Really? Well, yeah. This is not a Mayan person who is going to be on. This is somebody who is going to be talking about. Her name is Krsanna. At least I don't think she's Mayan. What do I know? Maybe she is, and she's going to be talking about the Mayan calendar,
+Really? Well, uh-
+
+[01:46:13] Caller 22:  
+Yeah.
+
+[01:46:14] Art Bell:  
+This is not a Mayan person who is going to be on. This is somebody who is going to be talking about. Her name is Krsanna. At least I don't think she's Mayan. What do I know? Maybe she is, and she's going to be talking about the Mayan calendar,
 
 [01:46:27] Caller 22:  
 Mm.
@@ -3972,10 +4002,16 @@ Well, that is, of course, what they say, sir. We're such so short on time here. 
 Good morning, Mr. Bell. This is Jess in San Diego on KOGO.
 
 [03:06:41] Art Bell:  
-Yes, sir. The mighty KOGO 600, San Diego. Hot talk.
+Yes, sir. The mighty KOGO 600, San Diego.
 
 [03:06:46] Caller 39 (Jess):  
-Yes, sir. Well, I don't have enough time to really talk about what I wanted.
+Hot talk. Yes, sir. Well, I don't have enough time to really-
+
+[03:06:50] Art Bell:  
+No.
+
+[03:06:50] Caller 39 (Jess):  
+-talk about what I wanted to talk about.
 
 [03:06:51] Art Bell:  
 You do have enough time, though, to get the grand honor awarded each night to only one person. You know what it is?

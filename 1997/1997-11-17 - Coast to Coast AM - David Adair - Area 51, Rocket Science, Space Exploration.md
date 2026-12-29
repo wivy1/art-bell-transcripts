@@ -1634,7 +1634,13 @@ Right,
 Current pictures. X aircraft.
 
 [01:40:24] David Adair:  
-Yeah, well, this stuff was all new to me. One other item was way that interesting was way it was lit. It was always it was completely lit, but it was like iridescent lighting. You really couldn't see direct lighting coming from anywhere, and it was just neat. I thought that was interesting. Then we rode a little golf cart type thing for quite a ways down until we came up to a big door. Let's see, it's on our left, and the guy gets off the cart. He goes over and he punches a keypad and puts his palm on it, and I thought that was real interesting because you know we never see anything like that. I saw it in James Bond movies, but
+Yeah, well, this stuff was all new to me. One other item was way that interesting was way it was lit. It was always it was completely lit, but it was like iridescent lighting. You really couldn't see direct lighting coming from anywhere,
+
+[01:40:42] Art Bell:  
+Uh-huh.
+
+[01:40:42] David Adair:  
+and, uh, it was just neat. I thought that was interesting. Then we rode a little golf cart type thing for quite a ways down until we came up to a big door. Let's see, it's on our left, and the guy gets off the cart. He goes over and he punches a keypad and puts his palm on it, and I thought that was real interesting because you know we never see anything like that. I saw it in James Bond movies, but
 
 [01:41:06] Art Bell:  
 He really put his palm on.
@@ -1733,16 +1739,16 @@ Yeah, right.
 And I'm sitting. Well, you got to remember, I'm a child, and so they're going to talk to you like one. So I'm sitting there going, well, they leave you any notes? And they said, well, no, but we'd like your opinion on it if you'd walk over and take a look. You want to help your country, don't you, son? I went, yes, sir. I listened to Anita Bryant, and I did, I really did. So, but I knew something wasn't right. It just didn't feel right because I was looking at the alloys. I'm going, I have never seen anything like that in my life, and I'm and already I've seen a facility that seemed to be a little bit ahead of the true value hardware. So I'm going. Oh man, what have they got going here? And this thing had something running down its side, which there was a lot of devices or I don't know what they were contraptions on this thing. I guess they were some kind of interface or couplings for mass flows of the particle accelerator chambers. But there was a lot of devices on there. I didn't recognize. And there was this one thing in particular run down its side, which the only way I can describe is it looked like gills of a fish.
 
 [01:50:11] Art Bell:  
-Gills of a fish. Right,
+Gills of a fish.
 
 [01:50:12] David Adair:  
-And it was like baffles, some kind of baffling system. I'm not
+Right, and it was like baffles, some kind of baffling system. I'm not sure what these baffles were for.
 
-[01:50:15] Art Bell:  
-What do they expect from you? I mean, an opinion.
+[01:50:17] Art Bell:  
+So what did they expect from you? I mean—
 
-[01:50:21] David Adair:  
-That's basically what they're looking for. They ask me to take a close look at it and give them my opinion of what I think this thing is or how it functions.
+[01:50:19] David Adair:  
+An opinion. That's basically what they're looking for. They ask me to take a close look at it and give them my opinion of what I think this thing is or how it functions.
 
 [01:50:31] Art Bell:  
 Did you go up and touch it?
@@ -2738,7 +2744,7 @@ Satellite. Well, it's the Hubble Telescope. The command center is in Johns Hopki
 What?
 
 [02:41:17] David Adair:  
-Go look it up. That's exactly where it's at. The private contractor is housed at the Johns Hopkins Hospital. This is a dangerous thing when they play words in the space arena. They say they're privatizing the space program. That's not the word you want. You want commercializing. When they privatize, you get this situation. This private contractor that receives command signals from the Hubble telescope, the images does not have to show you what he sees for six months. Unacceptable. And that's the way the status quo is right now. So I believe in real time, like the Viking 76, when it lands there, we see it live, uncut, not delayed, and we see it together. The other thing she talked about, space, nothing. The National Technology Transfer Center of NASA. Okay, where do you think the headquarters of that should be? That's where we transfer the technology.
+Go look it up. That's exactly where it's at. The private contractor is housed at the Johns Hopkins Hospital. This is a dangerous thing when they play words in the space arena. They say they're privatizing the space program. That's not the word you want. You want commercializing. When they privatize, you get this situation. This private contractor that receives command signals from the Hubble telescope, the images does not have to show you what he sees for six months. Unacceptable. And that's the way the status quo is right now. So I believe in real time, like the Viking 76, when it lands there, we see it live, uncut, not delayed, and we see it together. The other thing she talked about—can I show you another thing? The National Technology Transfer Center of NASA. Okay, where do you think the headquarters of that should be? That's where we transfer the technology.
 
 [02:42:08] Art Bell:  
 Where do I think it is? Houston, probably.
@@ -3203,22 +3209,34 @@ All right. The answer is over a 400-page book
 Called America's Fall from Space, which is going to become a movie. I'm working with the studios now in negotiations on that. I got a flight out to Hollywood on Thursday. I hadn't had time to tell you that, Art.
 
 [03:01:20] Art Bell:  
-So there you are. They're going to do his life story, and but the book is not available, and so not yet.
+So there you are. They're going to do his life story.
 
-[03:01:27] David Adair:  
-I'm going to end up letting the studios do it for me.
+[03:01:23] David Adair:  
+Right.
+
+[03:01:23] Art Bell:  
+And, but the book is not available, and so we don't—
+
+[03:01:26] David Adair:  
+Not yet. I'm waiting. I'm going to end up letting the studios do it for me.
 
 [03:01:29] Art Bell:  
-So we even have anything to sell you.
+So we don't even have anything to sell you.
 
 [03:01:31] Caller 18:  
-Okay, well. Well, congratulations on New York City, Art.
+Okay, well, that's great to hear. Congratulations on New York City, Art.
+
+[03:01:31] David Adair:  
+Well—
 
 [03:01:34] Art Bell:  
 Thank you very much.
 
-[03:01:34] Caller 18:  
-Bye. Take care.
+[03:01:35] Caller 18:  
+Yep, bye.
+
+[03:01:35] Art Bell:  
+Take care.
 
 [03:01:35] David Adair:  
 There is one thing, Art. I do have four different videotapes, each of them an hour long, and they're on Apollo 13, Helium 3, Challenger, and space technology spinoffs. And I've made these in special effects studios, and I've just made these in the last few months.

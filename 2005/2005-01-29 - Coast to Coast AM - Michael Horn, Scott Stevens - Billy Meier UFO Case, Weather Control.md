@@ -851,7 +851,19 @@ Three months' time, it happened just that rapidly.
 There must have been a first step, something you did that got somebody's attention.
 
 [01:10:44] Scott Stevens:  
-I had written, Art, what's his name, George Ure, his UrbanSurvival site, and he had a little article about whether there was an imprint within the hurricanes or an intentionality within those hurricanes that affected Florida this past summer. I wrote back and said I believe there was, and then presented some images showing examples of this scalar imprint in the clouds, in the radar, and so forth, and he posted a page, and it has just snowballed since the second week of October.
+I had written, Art, what's his name, George Ure, his UrbanSurvival site.
+
+[01:10:51] Art Bell:  
+Mm-hmm.
+
+[01:10:51] Scott Stevens:  
+And he had a little article about whether there was an imprint within the hurricanes or an intentionality within those hurricanes that affected Florida this past summer.
+
+[01:11:03] Art Bell:  
+Mm-hmm.
+
+[01:11:03] Scott Stevens:  
+I wrote back and said I believe there was, and then presented some images showing examples of this scalar imprint in the clouds, in the radar, and so forth, and he posted a page, and it has just snowballed since the second week of October.
 
 [01:11:21] Art Bell:  
 Okay.
@@ -1052,7 +1064,7 @@ What I mean is, though, surely you've had feedback.
 I have had feedback, and it's stunned disbelief, stunned disbelief.
 
 [01:23:55] Art Bell:  
-Stunned disbelief. Well, the implication of that is that they're stunned at what they see and what they don't. They just absolutely don't believe what they're seeing, or they refuse to believe that -
+Stunned disbelief. Well, the implication of that is that they're stunned at what they see and, what, they don't - they just absolutely don't believe what they're seeing, or they refuse to believe that it could be -
 
 [01:24:09] Scott Stevens:  
 They need time to let it sink in, and they need to go out and then see the geometry in the sky for themselves, and then that knowing happens. But it doesn't happen at once. It doesn't happen in one sitting. It has to be just slowly absorbed because it's a mind shift. Okay, so having the carpet ripped out from underneath you.
@@ -2375,10 +2387,10 @@ Oh, I see.
 So I don't know if it ran though. So I have enough to read without getting the paper. I'm sorry, guys. But you know, there's just is too much going on to have to read. You know, mainstream news.
 
 [02:36:32] Art Bell:  
-So you may or may not have. Well, there were an awful lot of them here tonight. So I'm guessing they did run it. Or apparently,
+So you may or may not have. Well, there were an awful lot of them here tonight. So I'm guessing they did run it. Or if they didn't, they will.
 
-[02:36:39] Scott Stevens:  
-If you probably have other calls. If three have called, there are likely others.
+[02:36:38] Scott Stevens:  
+Apparently, if you're - if you probably have other calls. If three have called, there are likely others.
 
 [02:36:43] Art Bell:  
 What is your local paper?

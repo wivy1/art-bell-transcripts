@@ -1086,7 +1086,7 @@ Well, whether you think it's legend or myth, I think there's a lot of truth to t
 Yeah, it doesn't. It doesn't matter what they're called.
 
 [00:55:55] Robert O. Dean:  
-It doesn't matter what they're saying.
+It doesn't matter what they're called now.
 
 [00:55:55] Art Bell:  
 In other words, you believe there is a select group of people who, for years, have been managing this whole thing.
@@ -2009,13 +2009,19 @@ Whatever in the hell it is.
 Yeah, it's an interesting aside. Would you ask Robert Dean something for me?
 
 [01:53:40] Art Bell:  
-You'd ask Robert Dean something yourself, Robert.
+You can ask Robert Dean something yourself. Robert?
+
+[01:53:42] Robert O. Dean:  
+Yes, I'm here.
 
 [01:53:43] Caller 5 (Dick):  
 Okay.
 
 [01:53:43] Art Bell:  
-Dick in Hawaii wants to ask you a question. Hello, Dick.
+Dick in Hawaii wants to ask you a question.
+
+[01:53:45] Robert O. Dean:  
+Hello, Dick.
 
 [01:53:48] Caller 5 (Dick):  
 I've seen your video and it's very good. I was very impressed, and there's a point that you make on that you have not made on the program tonight, and it's something that I've experienced personally because I'm I've been trained as a remote viewer. I have seen things at a distance that the only way I could do this is if there's something more to us than our physical bodies. And a point that you make in your video is that we are essentially spiritual beings, and I'd like you to talk about that.

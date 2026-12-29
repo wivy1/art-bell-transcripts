@@ -1644,7 +1644,7 @@ What does he see? Does he see them coming to resolution, or does he see a financ
 Okay, good, good, good question. Does it go north or south, John?
 
 [03:02:38] John Hogue:  
-South in 2016, fiat economy in crisis, bonds away. Got good.
+South in 2016, fiat economy in crisis, bonds away. That good?
 
 [03:02:44] Art Bell:  
 Bonds away. That's the way to end a program, John. That's the way to do it, buddy. All right, it has been a blast.

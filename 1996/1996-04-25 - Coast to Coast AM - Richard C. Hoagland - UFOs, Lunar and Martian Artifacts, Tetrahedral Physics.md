@@ -2383,13 +2383,13 @@ Can you pronounce it?
 I Hyakutake.
 
 [02:29:23] Richard C. Hoagland:  
-That they're very close, very close, very close.
+That they're very close, very close. All right?
 
 [02:29:25] Art Bell:  
-Yes.
+Very close, yes. All right.
 
 [02:29:26] Richard C. Hoagland:  
-All right. Now, have you noticed a stunning coincidence?
+Now, have you noticed a stunning coincidence?
 
 [02:29:28] Art Bell:  
 What I've noticed, what I noticed was that there were sudden reports at its closest point to Earth of emission of tremendous amounts of X-ray radiation.

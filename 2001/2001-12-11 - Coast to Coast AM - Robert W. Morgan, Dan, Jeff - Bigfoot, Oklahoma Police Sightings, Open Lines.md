@@ -1295,7 +1295,13 @@ No. I have seen nothing, nothing whatsoever that was. Well, if we have to define
 That's right. Yeah.
 
 [01:59:43] Robert W. Morgan:  
-No, no, not at all. I, you know, and I appreciate the folks that are reaching for that because I think they're looking for some other force outside of ourselves.
+No, no, not at all.
+
+[01:59:43] Art Bell:  
+You don't think so.
+
+[01:59:44] Robert W. Morgan:  
+I, you know, and I appreciate the folks that are reaching for that because I think they're looking for some other force outside of ourselves.
 
 [01:59:53] Art Bell:  
 Sure.
@@ -1892,10 +1898,16 @@ Yeah.
 So when you're dealing with a hominid, I'm not sure how many monkeys have we found.
 
 [02:48:44] Art Bell:  
-Oh, it's a very good point. No, excellent point. Well said. East of the Rockies, you're on the air with Robert Morgan. Hi. Hello.
+Oh, it's a very good point. No, excellent point. Well said. East of the Rockies, you're on the air with Robert Morgan. Hi.
 
 [02:48:51] Caller 13:  
-Hello. Yes, I'm calling from New Franklin, Missouri.
+Hello?
+
+[02:48:51] Art Bell:  
+Hello.
+
+[02:48:52] Caller 13:  
+Yes, I'm calling from New Franklin, Missouri.
 
 [02:48:56] Art Bell:  
 Yes, sir.
