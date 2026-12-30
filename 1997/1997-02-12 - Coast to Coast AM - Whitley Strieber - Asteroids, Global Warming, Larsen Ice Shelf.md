@@ -95,7 +95,7 @@ Yeah, they're said they have long tails. The sun is causing them to be active, a
 Right.
 
 [00:07:50] Art Bell:  
-These dark rocks that are out there, which may have been what is the history of an asteroid? Whitley, was it once a comet that has had all the outside material burned off?
+These dark rocks that are out there, which may have been- What is the history of an asteroid? Whitley, was it once a comet that has had all the outside material burned off?
 
 [00:08:03] Whitley Strieber:  
 Well, the solar system is a real complicated place, and it has got a cloud of comets very far in the outer solar system, some of which occasionally will come into an orbit that traverses the near solar system. Such- these are the ones we see. Closer in, between Mars and Jupiter, there is a group of asteroids, a large area of asteroids, which some have theorized are the remains of a planet that broke up in prehistoric times because of for whatever reason. Others have other ideas about what may have caused this asteroid belt, but it's there. And again, sometimes objects come into this belt from- into an orbit close to the inner planets, such as Earth. However, there's also the possibility that there are larger clouds of debris that are orbiting in such big orbits that we're unaware of them, and this is what concerns me. That we may be moving into an area that is dirtier than areas that we've experienced in the recent past.

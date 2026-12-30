@@ -1549,7 +1549,7 @@ These are- well, it uses a process called L-system fractals, and I won't bore yo
 Oh, my gosh.
 
 [01:46:20] Charles Ostman:  
-But the point is, we have- Bruce actually invented this language called Nerve, which is a hybrid of Verml and it has special little hooks in it, so you can embed neural net and genetic algorithms within the verbal script, and you go in, you plant a seed, and this thing sprouts. There is a world out there.
+But the point is, we have- Bruce actually invented this language called Nerve, which is a hybrid of VRML and it has special little hooks in it, so you can embed neural net and genetic algorithms within the VRML script, and you go in, you plant a seed, and this thing sprouts. There is a world out there.
 
 [01:46:35] Art Bell:  
 What?
