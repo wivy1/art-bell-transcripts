@@ -1227,13 +1227,13 @@ There are some people that say what you think up in your mind is a parallel real
 Ah, that's very that's very interesting. One last point. Now, I had been in a debate with a fellow. I think it was a Christian or something. Anyway, he was under the impression that the Earth was very young, about 6,000 years old.
 
 [00:59:42] Caller 5 (Charlie):  
-Clarify this up. You're a scientist.
+Clear this up. You're a scientist.
 
 [00:59:45] Preston Nichols:  
 I don't know where he got that from.
 
 [00:59:47] Caller 5 (Charlie):  
-Clarify this up. Explain to the audience because there's a lot of people out there who don't have any scientific knowledge. Could you quickly? I know this is a little bit off the subject, but could you quickly explain to people out in the audience who are listening, why it's unlikely that the Earth is that young?
+Clear this up. Explain to the audience because there's a lot of people out there who don't have any scientific knowledge. Could you quickly? I know this is a little bit off the subject, but could you quickly explain to people out in the audience who are listening, why it's unlikely that the Earth is that young?
 
 [01:00:04] Art Bell:  
 All right, thanks, John.

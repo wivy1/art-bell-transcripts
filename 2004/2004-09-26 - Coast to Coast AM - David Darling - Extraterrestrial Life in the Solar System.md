@@ -1258,7 +1258,7 @@ Yeah. Yeah, yeah. Scientists don't like to be associated with anything that they
 So if they found it several thousand light years away, that'd be cool. But finding it here would just get you would just lose you your career.
 
 [01:13:22] David Darling:  
-Well, no, they're looking for it. Looking for it locally-
+Well, no, looking for it, looking for it locally-
 
 [01:13:27] Art Bell:  
 Yes.
