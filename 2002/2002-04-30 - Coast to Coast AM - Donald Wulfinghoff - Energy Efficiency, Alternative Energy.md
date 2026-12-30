@@ -1199,7 +1199,7 @@ All right.
 The payback period on that, by the way, is 10 to 20 years, depending on what your local energy costs are.
 
 [01:32:48] Art Bell:  
-As I told you at the beginning of the program, I'm off the grid. When the power around here goes out, people in my neighborhood are out walking around, wondering why the hell I've got power up here. They can see the lights up here, and they're going. You know, why's you got power? Well, I've got power because I spent a ton of money to make sure I have power. Is it a good idea or not a good idea? Are you behind the concept of going off grid or not? How do you feel about that? Don't worry about my feelings.
+As I told you at the beginning of the program, I'm off the grid. When the power around here goes out, people in my neighborhood are out walking around, wondering why the hell I've got power up here. They can see the lights up here, and they're going. You know, why has he got power? Well, I've got power because I spent a ton of money to make sure I have power. Is it a good idea or not a good idea? Are you behind the concept of going off grid or not? How do you feel about that? Don't worry about my feelings.
 
 [01:33:17] Donald Wulfinghoff:  
 I feel that going off the grid is essentially a hobby.
