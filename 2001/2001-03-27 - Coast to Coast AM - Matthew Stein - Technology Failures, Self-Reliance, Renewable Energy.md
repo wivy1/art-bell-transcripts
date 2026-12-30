@@ -1679,7 +1679,13 @@ Yeah, sure.
 Mr. Stein, you mentioned some inventions which intrigued me. For someone who has hundreds of companies available, who funds and wants to create jobs and make good environmentally safe products and things, is there a way for a person to get a hold of you to discuss these?
 
 [02:05:30] Matthew Stein:  
-Sure, I have a website for the book.
+Sure.
+
+[02:05:31] Caller 10 (Robert):  
+These products?
+
+[02:05:31] Matthew Stein:  
+I have a website for the book.
 
 [02:05:34] Art Bell:  
 Yeah, we've got a link to that on our website. Do you have an email address?

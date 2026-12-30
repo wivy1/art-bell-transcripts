@@ -460,7 +460,7 @@ And what they wanted to do was to somehow globalize it, so they could measure th
 Okay, how do you go about that?
 
 [01:01:23] Richard C. Hoagland:  
-Well, they basically did an offshoot from the software you just described. They decided that they had these little gadgets, which are called random number generators, which are really- they're not computers that spit out random numbers the way most people think of a random number generator. Who are in the field?
+Well, they basically did an offshoot from the software you just described. They decided that they had these little gadgets, which are called random number generators, which are really- they're not computers that spit out random numbers the way most people think of a random number generator who are in the field.
 
 [01:01:41] Art Bell:  
 Right.

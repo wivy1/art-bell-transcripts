@@ -2147,13 +2147,13 @@ Yeah, the whole thing is really strange. But I got a lot of good pictures and I 
 All right, and I can clearly see why it didn't. I'm going to try and rename.
 
 [02:30:26] Caller 5 (John):  
-When you see, you're going to be really excited because there's a lot more to it. Nobody's listened to me about this for a long time, and I finally finally get to tell you about it.
+When you see it, you're going to be really excited because there's a lot more to it. Nobody's listened to me about this for a long time, and I finally finally get to tell you about it.
 
 [02:30:32] Art Bell:  
 Well, no, there he had to know something. He had to obviously have to be onto something, right?
 
 [02:30:38] Caller 5 (John):  
-There's a lot of strange things, and even in the museum, he actually has. There's a piece of rock that has been unidentified. Also, nobody talked about that either. It's in the museum right now.
+There's a lot of strange things, and even in the museum, he actually has. There's a piece of rock that has been unidentified. Also, nobody talks about that either. It's in the museum right now.
 
 [02:30:49] Art Bell:  
 All right.

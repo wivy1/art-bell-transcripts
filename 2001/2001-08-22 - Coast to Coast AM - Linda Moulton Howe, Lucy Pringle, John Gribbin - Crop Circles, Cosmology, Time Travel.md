@@ -321,7 +321,7 @@ Yeah,
 He has done. He has done inestimable help and a terrific contribution towards recording this phenomenon most faithfully from the geometric point of view.
 
 [00:41:41] Art Bell:  
-All right, you two, we've got about a minute to wrap it up. The world's most complex crop circle just formed. We've got a photograph. I agree with that man to look at that and try and imagine that we did it. Man did it. Will make your brain hurt.
+All right, you two, we've got about a minute to wrap it up. The world's most complex crop circle just formed. We've got a photograph. I agree with that man. To look at that and try and imagine that we did it, man did it, will make your brain hurt.
 
 [00:41:53] Linda Moulton Howe:  
 And it is exciting about next summer, isn't it?
