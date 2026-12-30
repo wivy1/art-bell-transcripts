@@ -2330,7 +2330,7 @@ Yes, he has found a footprint, a man's footprint within a dinosaur's footprint.
 We know. I've had him on the air. I've interviewed him. Yeah, he believes firmly that they were on Earth together, and you know Dr. Baugh, right? Or of his work.
 
 [02:21:44] Stephan A. Schwartz:  
-I know the work. I know the work you're talking about,
+I know the work. I know the work he's talking about,
 
 [02:21:46] Art Bell:  
 And so I guess this caller then wanted to know your reaction to that. I mean, there they were, the footprints side by side.
