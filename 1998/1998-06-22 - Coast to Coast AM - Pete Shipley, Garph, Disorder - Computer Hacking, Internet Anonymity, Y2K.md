@@ -1508,7 +1508,7 @@ Well, a lot of people rely on the manufacturer provide security.
 Yeah.
 
 [01:42:42] Pete Shipley:  
-Well, that same is saying that the auto manufacturers to be relied upon to build, you know, to expectably to be relied upon to build cars that are reasonable and dependent.
+Well, that's the same as saying that the auto manufacturers to be relied upon to build, you know, to expectably to be relied upon to build cars that are reasonable and dependent.
 
 [01:42:54] Art Bell:  
 Well, they should.
