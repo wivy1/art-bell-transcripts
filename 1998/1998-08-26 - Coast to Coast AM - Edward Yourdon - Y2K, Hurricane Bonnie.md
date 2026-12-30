@@ -395,7 +395,7 @@ Something along those lines.
 Well, by the way, that's really a good question. If things go really wrong, which you seem to be leaning toward, and Gary certainly does, would there be could there be really a witch hunt like that? Such a terrible reaction against computer programmers.
 
 [00:46:12] Edward Yourdon:  
-I frankly really doubt it. It's more likely that you're going to see the witch hunt taking place between the politicians and business leaders and so on, who are going to be busily blaming each other for having allowed this to happen. But it is something that we computer people occasionally joke about it's really bad, you might not want to admit what career you've been in for the last 10 or 20 years.
+I frankly really doubt it. It's more likely that you're going to see the witch hunt taking place between the politicians and business leaders and so on, who are going to be busily blaming each other for having allowed this to happen. But it is something that we computer people occasionally joke about, that if it's really bad, you might not want to admit what career you've been in for the last 10 or 20 years.
 
 [00:46:39] Art Bell:  
 God. All right, let's talk about banking for a second. Now, money makes the world go round is the old saying, and if money makes the world go round, there's no money does the world stop going around? I mean, what's going to happen with banking?
