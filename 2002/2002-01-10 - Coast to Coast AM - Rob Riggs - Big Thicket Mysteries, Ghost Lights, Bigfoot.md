@@ -557,7 +557,7 @@ He told me that in his experience, there were more sightings of what he called b
 Yeah, that sounds right.
 
 [00:36:36] Rob Riggs:  
-Uh-huh. Between the ghostlight in West Texas and the ghostlight in the all right, you can go to any virtually any town between Houston and Beaumont, and a lot of people, even in the big cities, who have either heard of or actually seen these ghost lights.
+Uh-huh. Between the ghostlight in West Texas and the ghostlight in the- All right, you can go to any virtually any town between Houston and Beaumont, and a lot of people, even in the big cities, who have either heard of or actually seen these ghost lights.
 
 [00:36:53] Art Bell:  
 Can you, before we return to that, can you help me out with something that I really do need help with? All my life, I've heard everything in the world dismissed as swamp gas. Swamp gas, yeah. You know, I do. You live near the swamps?
