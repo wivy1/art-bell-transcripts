@@ -1159,7 +1159,7 @@ For where the organizing force of artificial intelligence is at. All modern info
 Okay, do you get any of this? Are you getting this, Professor? Because I'm not.
 
 [01:58:24] Marcus Hutter:  
-Let me try to convert that into two.
+Let me try to convert that into two questions.
 
 [01:58:26] Art Bell:  
 Hold on, caller.

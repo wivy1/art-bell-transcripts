@@ -2119,7 +2119,7 @@ Yeah, actually, depending upon the particular qualifiers you would add to the fo
 And can I ask, since you have such extensive scientific background, your opinion on someone say, like at the home brew level, for example, being able to access technology just from a electronic store?
 
 [02:15:44] Charles Ostman:  
-The home brew level is going to be a solid. It's going to be a functionality matrix that you connect to with a box that's smarter than the one that you've got now. But the intelligence at the box side is only going to be to sort of facilitate the interface and the localized process engine that connects to an easily scalable process engine out there.
+The home brew level is going to be as follows: It's going to be a functionality matrix that you connect to with a box that's smarter than the one that you've got now. But the intelligence at the box side is only going to be to sort of facilitate the interface and the localized process engine that connects to an easily scalable process engine out there.
 
 [02:16:02] Art Bell:  
 But what bothers me about all this now, if you project the present state of this growing web of the internet that we've got, and you were to project a even a fraction of the number number of troublemakers out there.
