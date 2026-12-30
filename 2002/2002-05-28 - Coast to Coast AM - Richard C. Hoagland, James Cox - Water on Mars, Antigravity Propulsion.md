@@ -2051,7 +2051,7 @@ That's true. That's true. And but you know, I mean, the first application seems 
 Incidentally, bees never collide. If you notice, bees have figured out how to do it. Humans ought to be able to do it.
 
 [01:40:10] Art Bell:  
-Come on, bees. Well, then I'm not smarter than a bee.
+Come on. Bees, well, then I'm not smarter than a bee.
 
 [01:40:14] James Cox:  
 Hovering around the beehives and the queen, you think they would collide with each other, but they don't.
