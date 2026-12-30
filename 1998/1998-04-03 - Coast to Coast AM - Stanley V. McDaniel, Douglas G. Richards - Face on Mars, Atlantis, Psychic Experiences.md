@@ -47,7 +47,7 @@ I think that that's where we stand right now, with all the promises they've made
 Sure.
 
 [00:04:21] Stanley V. McDaniel:  
-I think they'd be extremely embarrassed if they didn't really make a college try, call it. So, so yeah, I think they're quite motivated.
+I think they'd be extremely embarrassed if they didn't really make a college try, you call it. So, so yeah, I think they're quite motivated.
 
 [00:04:28] Art Bell:  
 All right, professor. That's the next really good question. As you well know, they have not always been so motivated. In fact, they have gone basically from ridicule of those who wanted this done to now outright support, and they've come right out and said it's because of public pressure. Is that fair to suggest?
@@ -1034,10 +1034,10 @@ Sure.
 That this would be something quite interesting to look for, and so unfortunately, because you only have 5 minutes of bottom time, is we have only been able to dive on a tiny fraction of the various anomalous hits that we had with the sonar, and so we don't know which of these might, in fact, be natural formations, which might be some kind of wreck debris, and which, in fact, might be truly ancient. So there's quite a bit of work to do. So that's what makes it a little bit like the face on Mars. Is that I've been following that whole argument both on your show and in the news and presentations by the various players in this, and everybody's been forced into making an awful lot of guesses based on some old pictures because no one's been able to go back and have another look. And so it's going to get pretty exciting here over the next couple weeks. And it's got a similar situation in Bimini that we've got some sonar that looks very interesting.
 
 [02:09:34] Art Bell:  
-Oh, certainly looks extremely unnatural.
+It certainly looks extremely unnatural.
 
 [02:09:37] Douglas G. Richards:  
-Oh, we can't make any statements at all about what we have until there's actual on the bottom careful examination of this, and that's the long-term process.
+But we can't make any statements at all about what we have until there's actual on the bottom careful examination of this, and that's the long-term process.
 
 [02:09:46] Art Bell:  
 All right, Doctor. The $64,000 question. If you were to suddenly stumble upon unambiguous evidence, would you immediately release it, or would you pause and think about the implications of a release of that sort before you ran to the New York Times or whatever?

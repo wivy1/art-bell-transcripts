@@ -1418,7 +1418,7 @@ Nikola Tesla not only gave us AC, not only did he give us most of the dynamics o
 Yes.
 
 [01:42:22] Michio Kaku:  
-And people thought he was a crackpot, and some of his ideas were kind of strange. I have collected works, and some of his ideas were pretty strange. But he thought you could extract energy from nothing, that nothing had energy. While people laughed at him, well, we don't quite laugh anymore. We now believe that there is a faint amount of energy contained in nothing.
+And people thought he was a crackpot, and some of his ideas were kind of strange. I have collected works, and some of his ideas were pretty strange. But he thought you could extract energy from nothing, that nothing had energy. Well, people laughed at him. Well, we don't quite laugh anymore. We now believe that there is a faint amount of energy contained in nothing.
 
 [01:42:42] Art Bell:  
 So nothing is really a misnomer.

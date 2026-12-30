@@ -1448,7 +1448,7 @@ They are. I didn't want to scare people prematurely and have them, you know, tak
 All right.
 
 [01:56:11] Edward A. Dames:  
-They need to learn it. They need to put it to the That they first have to go through the oh my God, it's real experience for themselves.
+They need to learn it. They need to put it to the test. They first have to go through the "Oh my God, it's real" experience for themselves.
 
 [01:56:18] Art Bell:  
 Sure.

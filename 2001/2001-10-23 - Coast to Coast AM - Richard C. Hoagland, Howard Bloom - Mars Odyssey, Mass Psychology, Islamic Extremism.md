@@ -2490,7 +2490,7 @@ Hey, John.
 Thanks so much, Art. Howard, I loved your anthem, and I honor your commitment to your research. In spiritual disciplines, they say that a master is someone who refuses to change his mind, and I just want to say that to you. I believe the spike on the Princeton computers before the attack on September 11th was a prayer of the followers of Bin Laden.
 
 [03:07:00] Art Bell:  
-Well, that's right. It could as easily be believed as an anticipatory spike that came from us. I mean, there's just not enough research in all of this yet to understand any of it, which is what causes me pause. We have to pursue. We have to full speed ahead figure out what it is. Yeah, I do agree with that. It is a fascinating thing, I suppose, for somebody like you, Howard, to contemplate that this really all might be true-that the powers of the mind and of many minds, millions even, might be the biggest power we have. It at least, Howard, it's a possibility.
+Well, that's right. It could as easily be believed as an anticipatory spike that came from us. I mean, there's just not enough research in all of this yet to understand any of it, which is what causes me pause. We have to proceed. We have to full speed ahead figure out what it is. Yeah, I do agree with that. It is a fascinating thing, I suppose, for somebody like you, Howard, to contemplate that this really all might be true-that the powers of the mind and of many minds, millions even, might be the biggest power we have. It at least, Howard, it's a possibility.
 
 [03:07:40] Howard Bloom:  
 It's a possibility, and I've made an entire list tonight for you of things that support your position. Even though you know I'm a skeptic about it, you know about Carl Jung's concept of synchronicity.
@@ -2499,7 +2499,7 @@ It's a possibility, and I've made an entire list tonight for you of things that 
 Yes.
 
 [03:07:54] Howard Bloom:  
-There's something you probably don't know. Alfred Kroeber, who was an extraordinary anthropologist back in the '20s, '30s, and '40s, Alfred Kroeber did a bunch of research into things that were synchronists in societies that were utterly and completely separated from each other and could not possibly, to the best of our knowledge today, have had any intercultural transmission? They couldn't have had any communication. Right. Those are the societies of the Americas, the Toltec, the Olmec, the Aztec, which had no way of making contact with the societies of Japan, China, India, or the United States, and not the United States. Sorry, or of Europe.
+There's something you probably don't know. Alfred Kroeber, who was an extraordinary anthropologist back in the '20s, '30s, and '40s, Alfred Kroeber did a bunch of research into things that were synchronous in societies that were utterly and completely separated from each other and could not possibly, to the best of our knowledge today, have had any intercultural transmission? They couldn't have had any communication. Right. Those are the societies of the Americas, the Toltec, the Olmec, the Aztec, which had no way of making contact with the societies of Japan, China, India, or the United States, and not the United States. Sorry, or of Europe.
 
 [03:08:34] Art Bell:  
 We got about one minute.

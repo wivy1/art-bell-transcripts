@@ -200,7 +200,7 @@ Oh, the special effects are dynamite. Now let me tell you the unsung backstory o
 Sure.
 
 [00:15:28] Richard C. Hoagland:  
-Except for one teensy weensy little problem. I'm not going to get any royalties from this.
+Except for one teensy weensy little problem. I'm not going to get any royalty checks from this.
 
 [00:15:33] Art Bell:  
 No, you're not. No, you're not. Nor are you going to even apparently up until now get any recognition for this.

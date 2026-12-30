@@ -335,9 +335,9 @@ Carl said, Oh no, no, he says we're putting out there without comment. You guys 
 Are they going to say anything at any point?
 
 [00:32:00] Richard C. Hoagland:  
-Well, they have to, but I think what they're waiting for is for us guys outside to basically drag them kicking and screaming to look at this, because then they can claim, Oh my gosh, look down there! We didn't know that was
+Well, they have to, but I think what they're waiting for is for us guys outside to basically drag them kicking and screaming to look at this, because then they can claim, Oh my gosh, look down there! We didn't know that was down there!
 
-[00:32:14] Art Bell:  
+[00:32:17] Art Bell:  
 So no question about it. We'll get it up on the website as soon as Keith Rowland makes his reappearance. That should be any time now.
 
 [00:32:25] Richard C. Hoagland:  

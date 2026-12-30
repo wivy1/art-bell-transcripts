@@ -1418,7 +1418,7 @@ No, you're absolutely correct. I mean, IBM, as most people out there know, or ma
 Well, that harks back to what I was just saying. In fact, this is in support. Our wireless quantum teleportation switching devices are in support of IBM's quantum computers because the quantum computers that they're developing have to be hooked up optically, and now they can only transmit or achieve the effects between two computers at distances that don't go much beyond 50 feet. What we're saying is we can provide them a medium, and the switch that will enable them to hook up any number of quantum computers at any distance - parsecs away, galactic distances, it doesn't matter - and instantaneously achieve this distributive communication. That's what we're saying.
 
 [02:05:54] Art Bell:  
-You get to work on interesting projects. I mean, this is really interesting.
+How do you get to work on interesting projects? I mean, this is really interesting.
 
 [02:05:59] Edward A. Dames:  
 Well, our end game is teleportation, as I've mentioned, and these are the steps that we think we have to take to get there.
