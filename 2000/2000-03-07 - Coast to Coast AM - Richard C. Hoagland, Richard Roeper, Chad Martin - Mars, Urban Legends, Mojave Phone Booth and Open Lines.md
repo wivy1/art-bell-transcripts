@@ -3695,7 +3695,7 @@ And the phone company sent somebody up to replace the old dial phone with a bran
 Probably took them longer to find it than it did to change the phone.
 
 [03:03:50] Art Bell:  
-Well, they must have added a map made out, you know, or something. I don't know.
+Well, they must have had a map made out, you know, or something. I don't know.
 
 [03:03:55] Caller 17 (Dago Dave):  
 Yeah.
