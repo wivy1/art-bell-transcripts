@@ -539,7 +539,13 @@ So, but I did make a couch disappear. But that's the weird part is basically a c
 Well, I what else could you possibly attribute a missing couch to?
 
 [00:29:41] Michael Marcum:  
-Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little party. Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So,
+Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little-
+
+[00:29:50] Art Bell:  
+Party?
+
+[00:29:51] Michael Marcum:  
+Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So,
 
 [00:30:05] Art Bell:  
 All right. So, how did you get busted? Did they knock on the door suddenly? I mean, how did this happen? Did somebody else give you up?
