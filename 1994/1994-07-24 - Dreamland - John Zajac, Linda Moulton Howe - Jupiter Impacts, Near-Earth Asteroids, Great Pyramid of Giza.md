@@ -1214,7 +1214,7 @@ Yes. Good evening from Albuquerque. Question. Now this was on your show, Art, a 
 John?
 
 [01:38:40] John Zajac:  
-Oh, you're asking me. I'm sorry. This is referring to an old program of yours. Well, not that I'm aware of. Apparently, from a previous caller, Edgar Cayce, you know, so stated. I have no opinion on the comment.
+Oh, you're asking me. I'm sorry, I thought you were referring to an old program of yours. Well, not that I'm aware of. Apparently, from a previous caller, Edgar Cayce, you know, so stated. I have no opinion on the comment.
 
 [01:38:52] Caller 3:  
 Okay.

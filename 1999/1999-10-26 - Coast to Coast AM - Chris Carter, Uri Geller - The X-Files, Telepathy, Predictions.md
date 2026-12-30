@@ -220,7 +220,13 @@ And I wonder if that got reflected in the demographics of the ratings.
 Well, I mean, we did very well in the 18-49. I mean, not as well as X-Files, of course. But I know my wife, if she's any indicator, was a big big fan.
 
 [00:20:12] Art Bell:  
-And my wife too. That's why I asked. Terry O'Quinn, for that matter, too. Listen, both the X-Files and this is a really serious question, and Millennium have hinted at some coming terrible something, some something that is pending right around the corner at the Millennium. And I wonder it's sort of a recurring theme. And if you believe that there's some basis to that, or if it's just serving up what you think people want to see.
+And my wife too. That's why I asked.
+
+[00:20:15] Chris Carter:  
+Terry O'Quinn, for that matter, too.
+
+[00:20:18] Art Bell:  
+Listen, both the X-Files and this is a really serious question, and Millennium have hinted at some coming terrible something, some something that is pending right around the corner at the Millennium. And I wonder it's sort of a recurring theme. And if you believe that there's some basis to that, or if it's just serving up what you think people want to see.
 
 [00:20:52] Chris Carter:  
 No, I'm actually one of these people who believes it's going to happen imminently anyway, in spite of the millennium. So it's really just a product of my general pessimism and paranoia.

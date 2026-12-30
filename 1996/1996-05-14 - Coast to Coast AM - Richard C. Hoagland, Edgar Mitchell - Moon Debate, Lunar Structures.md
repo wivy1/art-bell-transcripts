@@ -35,7 +35,7 @@ Yes, I sent. I received the computer disk. I have run them through my computer a
 All right. Richard?
 
 [00:01:19] Richard C. Hoagland:  
-Well, I'd like to hear what Ed has to say about what what we have saw and sent.
+Well, I'd like to hear what Ed has to say about what what we saw and sent.
 
 [00:01:25] Art Bell:  
 I'd like to know what we're looking for.
@@ -254,7 +254,7 @@ Okay, well let me stop you there. We are in the process of going through these p
 Okay, let me ask you another question here. What is the presumed density of such a structure? And I'm holding in my mind here the geodesic dome structure, the Buckminster Fuller dome structure, as kind of a basic model we're talking about. What is its density?
 
 [00:23:28] Richard C. Hoagland:  
-You mean the physical density as opposed to the optical density?
+You mean the physical density or the optical density?
 
 [00:23:31] Edgar Mitchell:  
 Well, they're related to each other. Okay, go ahead.
@@ -575,7 +575,7 @@ Well, that's speculation. I don't know.
 Well, what in the world are you doing?
 
 [00:53:08] Richard C. Hoagland:  
-No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
+No, no, no. There's a radical difference between looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
 
 [00:53:24] Edgar Mitchell:  
 But wait a minute, what type of I think the structure here is our problem. I don't have any problem at all with a molecular effect, but when you're talking an unnatural structure, then you're talking something that is not occurring by natural physics.

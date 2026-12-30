@@ -1717,7 +1717,7 @@ Yeah, well, let's not give Hoagland credit for that. It's sure it's closer, much
 It's energy that's all around us,
 
 [01:58:01] Edgar Mitchell:  
-All around us, everywhere, and is the fundamental fluctuation that's left over. If you were to reduce space to well, space is zero degrees Celsius. It's the quantum fluctuations that remain at zero degrees Celsius. Or you can also say it's the source of the Big Bang. It was there, and the Big Bang arose out of the zero point field.
+All around us, everywhere, and is the fundamental fluctuation that's left over. If you were to reduce space to well, space is zero degrees Celsius. It's the quantum fluctuations that remain at zero degrees Celsius. Or you could also say it's the source of the Big Bang. It was there, and the Big Bang arose out of the zero point field.
 
 [01:58:26] Art Bell:  
 Does it seem likely to you, Doctor, that a that the Big Bang is the correct theory?
@@ -2546,7 +2546,7 @@ But with good training and putting aside biases, quite often the information is 
 Fascinating. Moon rocks. Everybody would like to ask about moon rocks, and I've got a bunch of faxes here. You brought back, and the Apollo series brought back many, many, many rocks. Did we find anything in those moon rocks that surprised or shocked us in any way, or did we just find rocks?
 
 [03:11:21] Edgar Mitchell:  
-Well, we found rocks, and we found that they are, of course, the same minerals that we find on Earth, because the periodic table of elements is the same everywhere in the universe. But the combinations and the processes that formed the rocks are clearly quite different, which is what we set out to discover. What are the processes on the Moon that are different than the processes on Earth? And by and large, they're described by the lack of the lighter elements like oxygen, hydrogen, all of which boiled off very early in the lunar process because of the reduced gravity, the smaller size.
+Well, we found rocks, and we found that they are, of course, the same minerals that we find on Earth, because the periodic table of elements is the same everywhere in the universe. But the combinations and the processes that form the rocks are clearly quite different, which is what we set out to discover. What are the processes on the Moon that are different than the processes on Earth? And by and large, they're described by the lack of the lighter elements like oxygen, hydrogen, all of which boiled off very early in the lunar process because of the reduced gravity, the smaller size.
 
 [03:12:00] Art Bell:  
 Sure.
@@ -2841,7 +2841,7 @@ I don't- it was fitful sleeping because we were anxious. We were tilted a little
 When you leave the Earth, doctor, and you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?
 
 [03:32:50] Edgar Mitchell:  
-The best simulation of it is underwater. If you're a scuba diver, go underwater, ballast weightless, close your eyes so you don't see which way the bubbles go, and remain motionless. That's the way it feels. Or if you happen to be a pilot, you can go up into a ballistic trajectory, and let it kind of float like a rock floating through the sky, and you'll get the same feeling.
+The best simulation of it is underwater. If you're a scuba diver, go underwater, ballast weightless, close your eyes so you don't see which way the bubbles go, and remain motionless. That's the way it feels. Or if you happen to be a pilot, you can go up and do a ballistic trajectory, and let it kind of float like a rock floating through the sky, and you'll get the same feeling.
 
 [03:33:18] Art Bell:  
 I've heard it described as one falling too.
