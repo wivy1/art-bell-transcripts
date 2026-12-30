@@ -20,7 +20,7 @@ Well, back in the '60s, I was associate editor of Playboy for about five and a h
 Oh, really?
 
 [00:03:37] Robert Anton Wilson:  
-Then I started writing full time. My first major work was Illuminatus, written in collaboration with Robert Shea. Illuminatus was a three-volume comic melodramatic science fiction trilogy with a lot of facts in it, so that most readers weren't sure how much was real and how much was fiction. And people still are doing about it, and I enjoy the arguments very much because I'm not sure myself how much is true and how much is fiction.
+Then I started writing full time. My first major work was Illuminatus, written in collaboration with Robert Shea. Illuminatus was a three-volume comic melodramatic science fiction trilogy with a lot of facts in it, so that most readers weren't sure how much was real and how much was fiction. And people are still arguing about it, and I enjoy the arguments very much because I'm not sure myself how much is true and how much is fiction.
 
 [00:04:11] Art Bell:  
 That's too bad because that was going to be my next question. So you can't settle that at all, then?
@@ -671,7 +671,7 @@ Florence, Alabama.
 All right.
 
 [00:53:03] Caller 3:  
-Yes, Robert. I talked with you briefly a couple of years ago at the ill-fated Phenomicon in Atlanta, Georgia. You and Reverend Stang for a bit. I was wonder haven't didn't keep up with what's going on with the Illuminatus comic book.
+Yes, Robert. I talked with you briefly a couple of years ago at the ill-fated Phenomicon in Atlanta, Georgia. You and Reverend Stang for a bit. I was wondering, I haven't been keeping up with what's going on with the Illuminatus comic book.
 
 [00:53:26] Robert Anton Wilson:  
 That's that just went bust. I know the people putting it out didn't have the right distribution or something. It just the book itself keeps on selling and selling, but the comic book just didn't go anywhere. I don't know why. Maybe I'm not a comic book. Maybe my ideas don't fit into the comic book format.
