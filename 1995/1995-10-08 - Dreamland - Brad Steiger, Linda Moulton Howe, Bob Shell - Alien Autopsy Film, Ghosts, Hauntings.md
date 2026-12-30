@@ -914,7 +914,7 @@ And but we knew it was because of the footprints of Bigfoot, and he said, "This 
 You have talked many times of disappearances. I keep going back to movies, but I recently saw The Langoliers, which I guess the whole rest of the world saw some time ago. I went and actually rented it, and again, it comes back to either a dimension or a time slip, or I'm not exactly sure what it is. But there are a lot of disappearances, Brad. They're very hard to account for. People who just suddenly, literally, blink out.
 
 [01:07:00] Brad Steiger:  
-Yep, I have the chapter in my book, "Men and Women Who Walk Through Doorways to Other Dimensions." Yeah, my book, "Awful Thing in the Attic," because as I said, that is one of my favorite topics. And a man here, Minnesota, I believe it was, sent me a remarkable case that I include there. Where, and I think there's something here if we follow it. He started out from his house one day walking in the field, and then suddenly saw or was aware that it wasn't quite his field, and he looked around and it was not quite his normal environment.
+Yep, I have the chapter in my book, "Men and Women Who Walk Through Doorways to Other Dimensions." In my book, "Awful Thing in the Attic," because as I said, that is one of my favorite topics. And a man here, Minnesota, I believe it was, sent me a remarkable case that I include there. Where, and I think there's something here if we follow it. He started out from his house one day walking in the field, and then suddenly saw or was aware that it wasn't quite his field, and he looked around and it was not quite his normal environment.
 
 [01:07:43] Art Bell:  
 Right,

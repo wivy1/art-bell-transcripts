@@ -335,7 +335,7 @@ Well, we had two tornadoes within about a quarter mile of my house in Southwest 
 Yeah. Oh, I know.
 
 [00:35:53] Caller 6:  
-What I mean?
+You know what I mean?
 
 [00:35:54] Art Bell:  
 Yes, I do.
