@@ -862,7 +862,7 @@ There are some who don't work out that way. They're not quite so amicable at the
 Well, unfortunately, they're going to probably have to sooner or later become amicable because that's just how it works. When you have things to work out with people, you have to come back together again. And the thing is, actually, this is an interesting issue: the whole issue of why we don't remember past lives, or why we don't remember who we were.
 
 [01:02:31] Art Bell:  
-And yes, in other words, or another way to put it is, what good is reincarnation if you have no conscious memory of a prior life and no lessons have been learned, and you have to learn them all over again the hard way, usually? Then, what purposes serve by reincarnation?
+And yes, in other words, or another way to put it is, what good is reincarnation if you have no conscious memory of a prior life and no lessons have been learned, and you have to learn them all over again the hard way, usually? Then, what purpose is served by reincarnation?
 
 [01:02:52] Walter Semkiw:  
 Well, the answer is, it's the only way to learn. And if you ask me, what's the reason that we come on Earth to live, it's a very simple answer. Earth is proof of the pudding. It makes you really see who you are, and I can use an analogy just from this lifetime where I had to kind of deal with parts of myself that I didn't realize were there, and this had to do with I grew up playing hockey, and when I was younger, I was kind of the small guy who played forward, and I was always afraid of the defensemen who were going to crush me. Well, then I had a growth spurt, and then I was the big guy, and then I started to play defense and and
