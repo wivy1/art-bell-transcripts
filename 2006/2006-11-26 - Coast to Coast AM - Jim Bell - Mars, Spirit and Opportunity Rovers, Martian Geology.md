@@ -797,7 +797,7 @@ It's going to take millions of years, but it is slowly spiraling in, so its orbi
 Now we could only do it for a short period of time when it was summertime at the landing site of Spirit. We couldn't do it with Opportunity because one of the heaters on Opportunity's stuck on at night and it uses up an enormous amount of power, and we just didn't have enough power to run that rover at night. But Spirit doesn't have that problem, so for a short period of time, for about 35 nights or so, we were able to run an observatory in quotes on another planet. And boy, as an astronomer here, it was great fun, and we were doing some pretty good science too.
 
 [01:32:05] Art Bell:  
-So what you discovered is that eventually, millions of years, albeit Phobos will crash into Mars.
+So what you discovered is that eventually, millions of years, albeit Phobos will crash into Mars?
 
 [01:32:12] Jim Bell:  
 We didn't discover that with the rovers. That was known beforehand, but the rate that that was happening has not been monitored very well since the late 1980s, and so we're providing some new data to monitor that that the way that that orbit is changing.

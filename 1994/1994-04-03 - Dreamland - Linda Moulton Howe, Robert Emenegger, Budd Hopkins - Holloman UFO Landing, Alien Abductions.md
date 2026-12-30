@@ -882,7 +882,7 @@ This is Budd Hopkins.
 Oh, have you heard of the Sumerian story of how humans came to Earth?
 
 [01:04:27] Budd Hopkins:  
-This is you're talking about the ancient astronaut work and this is Sitchin's work and so forth.
+This is- are you talking about the ancient astronaut work and this is Sitchin's work and so forth?
 
 [01:04:36] Caller 5:  
 Yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.

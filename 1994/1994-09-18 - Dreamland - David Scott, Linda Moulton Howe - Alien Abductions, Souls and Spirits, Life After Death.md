@@ -1141,7 +1141,7 @@ They have somebody else on.
 I see.
 
 [01:21:22] Caller 10 (Bob):  
-You know what the story is.
+You know what the story is?
 
 [01:21:23] Art Bell:  
 I have no idea.

@@ -1219,7 +1219,7 @@ Well, all right. Here's I think a fair question: Does astral sex always have to 
 And no, and you know, and
 
 [01:17:34] Art Bell:  
-That was a no.
+That was a no?
 
 [01:17:34] Albert Taylor:  
 No, it doesn't. It can be something that can catch a person by surprise. They may not even be thinking about it. It no, it doesn't have to be at all. And you know, I've been involved. I run a paranormal research investigation group.

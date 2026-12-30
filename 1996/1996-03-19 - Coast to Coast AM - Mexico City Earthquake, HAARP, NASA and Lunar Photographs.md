@@ -2553,7 +2553,7 @@ It's too perfect.
 Yeah.
 
 [02:21:34] Caller 38 (Elizabeth):  
-Anyway, I have to agree with you on these huge changes in our consciousness, and you know, one of the things that I think. Well, remember that prediction that that the papacy would fall. The papacy would fall.
+Anyway, I have to agree with you on these huge changes in our consciousness, and you know, one of the things that I think. Well, remember that prediction that that the papacy would fall. The papacy would fall?
 
 [02:21:46] Art Bell:  
 Yes, I do.

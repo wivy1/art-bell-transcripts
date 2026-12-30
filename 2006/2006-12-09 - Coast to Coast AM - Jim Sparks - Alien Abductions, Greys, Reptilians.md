@@ -578,7 +578,7 @@ And are those the initial questions you did ask?
 I you know as I started to understand their nature, yeah I would ask basic questions but I started seeing what they were like and what other people would be around them, and what they were so used to hearing or absorbing. I don't know if they hear. And so I would plan questions based around something other than that, what perhaps they wouldn't expect. And I think that drew a lot of attention to me at times. Now there are some other parts of the reward sessions, or that I could play with some gizmos, meaning that is it okay for me to go to that?
 
 [01:08:47] Art Bell:  
-It is, but just before you do, if you wouldn't mind, you would ask a question vocally. They would give you an answer, which I presume was given to you mentally.
+It is, but just before you do, if you wouldn't mind, you would ask a question vocally. They would give you an answer, which I presume was given to you mentally?
 
 [01:08:59] Jim Sparks:  
 Yes, it was always telepathic. They never spoke.

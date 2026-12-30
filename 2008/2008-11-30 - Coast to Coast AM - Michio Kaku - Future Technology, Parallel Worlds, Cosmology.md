@@ -98,7 +98,7 @@ It's just as invisible as if it had gone with Mel.
 I guess that's probably true, but I have a question for you. It got me thinking. Oh, here a while back when those two guys from Georgia and the whole Bigfoot hoax thing was going on.
 
 [00:29:26] Art Bell:  
-Oh no no no wait, wait, wait. Oh well, I'm not sure which Bigfoot thing are you speaking of now.
+Oh no no no wait, wait, wait. Oh well, I'm not sure. Which Bigfoot thing are you speaking of now?
 
 [00:29:34] Caller 3:  
 There was a couple of guys in Georgia that gave tours for I guess Bigfoot tours or something.

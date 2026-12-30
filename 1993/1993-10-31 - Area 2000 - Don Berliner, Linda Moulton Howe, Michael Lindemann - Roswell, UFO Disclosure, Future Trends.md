@@ -551,7 +551,7 @@ And I don't know that you can answer the same question with regard to Velcro, bu
 Good question. Maybe a listener knows something.
 
 [00:51:24] Art Bell:  
-Perhaps so. So at any rate, given all the evidence that you've studied and all your study, you are absolutely convinced this is real.
+Perhaps so. So at any rate, given all the evidence that you've studied and all your study, you are absolutely convinced this is real?
 
 [00:51:34] Don Berliner:  
 Well, they say almost 100% convinced. 100% only when I have a piece of the thing in my hand. But short of that, yeah, yeah.
