@@ -1960,7 +1960,7 @@ That's right.
 Okay, so that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for 12 hours, waiting for it to come back up and continue looking at it.
 
 [02:12:37] Art Bell:  
-So that happened.
+So that happened?
 
 [02:12:39] Seth Shostak:  
 That will happen unless you call somebody up on the other side of the world.
@@ -2035,7 +2035,7 @@ Well, that's why everybody's getting excited.
 Sure.
 
 [02:14:06] Seth Shostak:  
-And in fact, at that point, Jill was looking through her Rolodex, looking for the phone numbers of people at other observatories, figuring on whether she should call them up. All right. Now, as I say, it turned out to be the SOHO satellite. This went on for close to a day. Now, the interesting thing was that clearly, people in our organization knew about this. We weren't calling up the you know the local radio stations, or we didn't even call you about this because, of course, we weren't 100% sure. Even after a day, we weren't sure.
+And in fact, at that point, Jill was looking through her Rolodex, looking for the phone numbers of people at other observatories, figuring on whether she should call them up. All right. Now, as I say, it turned out to be the SOHO satellite. This went on for close to a day. Now, the interesting thing, Art, was that clearly, people in our organization knew about this. We weren't calling up the you know the local radio stations, or we didn't even call you about this because, of course, we weren't 100% sure. Even after a day, we weren't sure.
 
 [02:14:39] Art Bell:  
 Right.

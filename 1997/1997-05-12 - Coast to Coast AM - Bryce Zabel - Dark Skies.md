@@ -533,7 +533,7 @@ Well, you know why? It's because when you play at the number one network level, 
 I know, but you didn't have very many innings.
 
 [00:32:36] Bryce Zabel:  
-No, no, you didn't. And I think by the way, it's a far far different world on network television than it was when Star Trek was on. At least then it was still primarily those three networks. And now there are so many people competing for the attention of the American viewers. It takes longer than a year for almost any good show to break out. Even a hit show now like X-Files was not a hit its first season was moderate in its second and didn't actually come to you know to be fully respected until its third season.
+No, no, you didn't. And I think by the way, it's a far far different world on network television than it was when Star Trek was on. At least then it was still primarily those three networks. And now there are so many people competing for the attention of the American viewers. It takes longer than a year for almost any good show to break out. Even a hit show now like X-Files was not a hit its first season, was moderate in its second, and didn't actually come to you know to be fully respected until its third season.
 
 [00:33:09] Art Bell:  
 Well, who, if I might ask, makes the decisions about or how do they make them about what lives or dies? I mean, as you pointed out, not all shows take off right away. So how do they make those decisions?

@@ -290,7 +290,7 @@ Yeah, that the sun was creating the noise that you were hearing, and anything th
 Well, that's not quite so likely because something like the sun usually makes what's called wideband interference-the kind of stuff you were talking about earlier in your program tonight.
 
 [00:19:09] Art Bell:  
-Oh, you heard that good. I want-I wanted the audience to understand a little bit about what spread spectrum is. I did a probably poor job of explaining it, but
+Oh, you heard that. Good. I want-I wanted the audience to understand a little bit about what spread spectrum is. I did a probably poor job of explaining it, but
 
 [00:19:19] Seth Shostak:  
 Listen, I understood it, and if I understood it, you know, anybody could have understood it.
@@ -779,7 +779,7 @@ Okay, because you know that builds up sensitivity, but then you lose all the sho
 Right.
 
 [00:51:26] Seth Shostak:  
-So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is 1 million miles away, has a 10-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
+So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which, as I say, is 1 million miles away. It has a 10-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
 
 [00:51:42] Art Bell:  
 What were you reading? A data stream coming from it?
