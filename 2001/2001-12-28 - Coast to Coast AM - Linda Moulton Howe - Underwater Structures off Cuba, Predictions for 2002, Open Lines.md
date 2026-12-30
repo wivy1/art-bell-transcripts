@@ -1165,13 +1165,13 @@ Yes, indeed.
 Yes, sir.
 
 [01:27:15] Caller 10 (Stu):  
-Hey, my prediction.
+Hey, my prediction...
 
 [01:27:17] Art Bell:  
 Uh huh.
 
 [01:27:17] Caller 10 (Stu):  
-SETI@home?
+Is SETI@home...
 
 [01:27:20] Art Bell:  
 Yes.
