@@ -533,7 +533,7 @@ Well, what if a lot of things? But here's something we can do. It's a hard searc
 In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial them up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
 
 [00:47:42] Art Bell:  
-All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this
+All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this up.
 
 [00:48:00] Unknown Speaker 1 (recording):  
 When dialing operator assisted calls with a zero or direct dial calls with a one, you must dial the area code and the telephone number.

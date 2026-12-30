@@ -1393,7 +1393,7 @@ If we don't get you, the repercussions are for every single person on the planet
 It'll start out. The food supply will go down first. I will say that, and that's all I will say. The food supply will dwindle down.
 
 [01:09:26] Art Bell:  
-Really going out on a broken rope there, huh? I appreciate your comment.
+Really going out on a broken rope there, huh? I appreciate your-
 
 [01:09:31] Caller 9:  
 Food supply goes first, people. That'll be the first warning.
