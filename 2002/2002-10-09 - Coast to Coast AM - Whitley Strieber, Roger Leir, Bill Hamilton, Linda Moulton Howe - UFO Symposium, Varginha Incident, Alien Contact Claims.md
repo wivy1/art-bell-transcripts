@@ -509,7 +509,7 @@ Probably.
 But it's going to be.
 
 [00:49:11] Art Bell:  
-I wouldn't do it unless they invited me and said, "Hey, Art, we need you and Whitley. We need your advice on this."
+I wouldn't do it unless they invited me and said, "Hey, Art, we really need you and Whitley. We need your advice on this."
 
 [00:49:16] Whitley Strieber:  
 Well, exactly. Then we'd do it. But these people-they're very, very skilled professionals at what they're doing, and they're doing their piece of this.
