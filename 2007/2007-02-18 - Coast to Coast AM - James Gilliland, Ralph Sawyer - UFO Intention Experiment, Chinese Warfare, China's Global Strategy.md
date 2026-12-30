@@ -225,7 +225,7 @@ Not at all.
 Enceladus or Enceladus, I think that's how it's pronounced anyway, is leaving a jet stream of oxygen through space.
 
 [00:27:29] Art Bell:  
-Oxygen.
+Oxygen?
 
 [00:27:29] Caller 4:  
 Oxygen, and they believe it's just a solid chunk of ice with maybe water in the middle.
