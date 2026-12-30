@@ -1859,10 +1859,10 @@ First of all, I am a first-time caller.
 Yes, sir.
 
 [02:34:06] Caller 12:  
-I've been listening for about a month. Our research really, really good.
+I've been listening for about a month. Art, your show's really, really good.
 
 [02:34:09] Art Bell:  
-It certainly is different.
+It certainly is different, is-
 
 [02:34:10] Caller 12:  
 It is. That's what is majorly interesting to me. I like all the different things that you go through. Ed, the question I have for you is: since I am in West Virginia, this is coal mine country, obviously. Would coal mines be an adequate place to be during this?

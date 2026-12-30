@@ -682,7 +682,7 @@ I would say in some cases you can, but in other cases because this is we're this
 Interesting. I'm not. It confuses me then about the nature of time. In other words, are things predestined? Or you're saying sometimes they are?
 
 [00:48:29] Albert Taylor:  
-Well, yes, sometimes some things have to occur. Not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are kind of guiding you through experiences that you agreed to have prior to coming here.
+Well, I- yes, sometimes some things have to occur. Not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are kind of guiding you through experiences that you agreed to have prior to coming here.
 
 [00:49:01] Art Bell:  
 What are these?
