@@ -2045,7 +2045,7 @@ This is the 600-pound gorilla.
 Well, normally humans don't get to experience change this quickly. We're not used to that happening. Things remain generally the same throughout our lifetime. So, are we not the first sort of generation to see this acceleration have begun?
 
 [02:05:52] Stephan A. Schwartz:  
-Well, there was a kind of mini ice age in the 1750s, earlier, 1712, 1750. Fact, the Battle of Valley Washington keeping the army at Valley Forge. Part of what made it difficult was that that took place during what's called the mini ice age, where things got real cold again. Which is why, if you look at paintings from that period, you see, for instance, the canals of Holland iced over and people ice skating on them. Because that's, but that's not going to happen now. What's going? We're going the other direction, and then it's going to get cold.
+Well, there was a kind of mini ice age in the 1750s, earlier, 1712, 1750. In fact, the Battle of Valley- Washington keeping the army at Valley Forge, part of what made it difficult was that that took place during what's called the mini ice age, where things got real cold again, which is why, if you look at paintings from that period, you see, for instance, the canals of Holland iced over and people ice skating on them. Because that's, but that's not going to happen now. What's going? We're going the other direction, and then it's going to get cold.
 
 [02:06:30] Art Bell:  
 Yeah,
