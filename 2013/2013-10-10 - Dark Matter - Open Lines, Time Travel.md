@@ -700,7 +700,7 @@ Vaguely lovable, yes.
 Hi, I'm Andy from Melbourne, Australia. And
 
 [00:48:30] Art Bell:  
-Wait, wait a minute, Andy, you're calling from Australia.
+Wait, wait a minute, Andy, you're calling from Australia?
 
 [00:48:33] Caller 14 (Andy):  
 I certainly am.
