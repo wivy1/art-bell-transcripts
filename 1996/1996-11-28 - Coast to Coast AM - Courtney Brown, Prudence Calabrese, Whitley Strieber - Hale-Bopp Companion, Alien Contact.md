@@ -947,7 +947,7 @@ Yes.
 And those are all accounted for. If you look at any star catalog, star chart, star chart program, computer program, those bright stars would show up. But where this large object is, there just is no star of any magnitude that would even approach showing such a large luminous object.
 
 [01:20:02] Art Bell:  
-All right, and so the audience understands it is not a single photograph. This man has taken how many? Over over many many hours in this particular series.
+All right, and so the audience understands it is not a single photograph. This man has taken how many? Over over many many hours in this particular series?
 
 [01:20:12] Prudence Calabrese:  
 In this particular series, most. I don't know how many he's taken total. We have five clear shots, but I know that there were much more. Probably a couple hundred would be my guess.
@@ -1456,7 +1456,7 @@ Okay, Prudence.
 Yeah, yeah, absolutely. At this point, we at the Farsight Institute have given our word that we would not release any of his information while he's in the process of collecting more data and analyzing it. And he thought that that would take around a week to do until he thought that that would be the point at which he would feel comfortable. Okay. And we'll be continuing to talk with him. And he may, if he decides to wait longer, he may decide to release the photograph. We're really not sure at this point.
 
 [01:53:04] Caller 7:  
-Okay. And my second question is, calling. I'm calling from Nebraska, Kearney, or we're in the middle of the United States. What part of the sky will we be able to see the comet in April?
+Okay. And my second question is, calling. I'm calling from Nebraska, Kearney, we're in the middle of the United States. What part of the sky will we be able to see the comet in April?
 
 [01:53:15] Art Bell:  
 All right, that's a good question. Can you answer that, Prudence?
