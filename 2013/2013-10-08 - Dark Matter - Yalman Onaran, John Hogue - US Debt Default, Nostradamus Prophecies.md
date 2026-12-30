@@ -1563,7 +1563,7 @@ My question is about Yosemite and the Ring of Fire. You know that with Mount Rai
 So, so your question is.
 
 [02:53:04] Caller 13:  
-When do when I when do you perceive? Yosemite going up, going up.
+When do when I when do you perceive Yosemite going up, going up?
 
 [02:53:11] Art Bell:  
 Yeah.
