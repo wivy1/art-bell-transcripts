@@ -1054,7 +1054,7 @@ And there's going to be a domino effect. Now, whether you buy into that serious 
 Yeah, I was thinking even if you always just sort of backtrack and kept it at 1999 for a few years. It might give you more headaches with a computer, but at least it wouldn't flip to 2000 and cause all this breakdown.
 
 [00:58:17] Art Bell:  
-Well, we'll see. They had quite a deal on C-SPAN earlier today about it, and it seems to me that most of what Gary North said seemed to be pretty much right on track. As does me. East of the Rockies, you're on the air. Hello.
+Well, we'll see. They had quite a deal on C-SPAN earlier today about it, and it seems to me that most of what Gary North said seemed to be pretty much right on track. That's just me. East of the Rockies, you're on the air. Hello.
 
 [00:58:34] Caller 15 (Mark):  
 Oh, hi, Art. I've got a news flash for you. This is Mark in Houston.
