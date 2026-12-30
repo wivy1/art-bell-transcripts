@@ -812,7 +812,7 @@ If that's what we get, then what have we got?
 Well, we have stronger evidence if that's all we get, but then those can be enhanced, and we might actually begin to see detail beyond that.
 
 [01:13:21] Art Bell:  
-Well, I mean, what have we got to get eyelashes? Or
+Well, I mean, what have we got to get? Eyelashes? Or
 
 [01:13:25] Stanley V. McDaniel:  
 Well, actually, Dr. Strange, who's the archaeologist in our group, has projected what we might predict based on archaeological and cultural projections. That's going to be in one of the articles in the book I mentioned. And he, for example, said we should find further examples of geometrical shapes similar to the ones we've already found.
