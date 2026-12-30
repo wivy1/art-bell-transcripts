@@ -590,7 +590,7 @@ She does.
 Yeah, and she's English. She's kind of English Irish, but she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. Her brother, the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
 
 [00:41:10] Art Bell:  
-The whole thing is classy, and and sorry you, Arnold, we're out of time.
+The whole thing is classy, and so are you, Arnold. We're out of time.
 
 [00:41:14] Arnold Leibovit:  
 Well, thank you.

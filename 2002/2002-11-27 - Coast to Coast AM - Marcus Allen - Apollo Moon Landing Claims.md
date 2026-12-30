@@ -503,7 +503,7 @@ Just south of London, about 30 miles south of London.
 Another wonderful, actually, it's a wonderful day like that in British Isles. Most people like days like that in British Isles. Do you?
 
 [00:48:18] Marcus Allen:  
-Always good.
+Oh, it’s good.
 
 [00:48:19] Art Bell:  
 I see.
