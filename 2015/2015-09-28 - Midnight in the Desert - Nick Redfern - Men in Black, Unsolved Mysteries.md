@@ -171,7 +171,7 @@ Well, you know that's interesting because, as I said, Bender's book was called "
 Well, all right. So obviously, since that time-not the time I mentioned, the one you mentioned in the '50s, following '47-I guess there have been many, many, many incidences of Men in Black. I think even Dan Aykroyd reported them, right?
 
 [00:33:04] Nick Redfern:  
-Yeah, I mean the Men in Black. A lot of people don't realise the sheer number of reports that surface. I mean, I mentioned at the beginning, I've written three books on the Men in Black, and the most recent one, which is just called, or actually the brand new one, which came out last week, the Men in Black. What I found is, and I think most authors get this when you write on a particular subject, people who've had their own experiences come to contact you on you know on that subject.
+Yeah, I mean the Men in Black. A lot of people don't realise the sheer number of reports that surface. I mean, I mentioned at the beginning, I've written three books on the Men in Black, and the most recent one, which is just called, or actually the brand new one, which came out last week, the Men in Black. What I found is, and I think most authors get this when you write on a particular subject, people who've had their own experiences tend to contact you on you know on that subject.
 
 [00:33:32] Art Bell:  
 In other words, same exact thing happens to talk show hosts, of course.

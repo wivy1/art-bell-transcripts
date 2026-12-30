@@ -173,7 +173,7 @@ Really?
 Yeah.
 
 [00:07:07] Art Bell:  
-An ape-like appearance.
+An ape-like appearance?
 
 [00:07:12] Dan Doty:  
 If you count the nose, the nose is very small. It's more like a bulldog's nose than a human.

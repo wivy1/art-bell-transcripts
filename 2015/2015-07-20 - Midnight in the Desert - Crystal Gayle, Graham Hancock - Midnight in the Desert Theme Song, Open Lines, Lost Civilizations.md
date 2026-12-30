@@ -677,7 +677,7 @@ I think that there is a change of consciousness underway. I am very aware of thi
 Well, okay, that's the upside of the internet.
 
 [01:28:05] Graham Hancock:  
-But to do with the communication of ideas. Now, I realise lots of negative things are happening on the internet as well. But this ability for people all around the world to communicate with one another instantly, to share ideas, and to expand those ideas is a great instrument for awakening. And I see that awakening taking place all around the world, and I see it particularly in the youth. It's small still. It's a small flickering flame, but it's growing. And you know, we reach a point of critical mass. Perhaps soon- the big corporations any longer. We're going to take matters into our own hands and make a better world. And I think that's coming. I feel very optimistic for that.
+But to do with the communication of ideas. Now, I realise lots of negative things are happening on the internet as well. But this ability for people all around the world to communicate with one another instantly, to share ideas, and to expand those ideas is a great instrument for awakening. And I see that awakening taking place all around the world, and I see it particularly in the youth. It's small still. It's a small flickering flame, but it's growing. And you know, we reach a point of critical mass. Perhaps sooner than- the big corporations any longer. We're going to take matters into our own hands and make a better world. And I think that's coming. I feel very optimistic for that.
 
 [01:28:46] Art Bell:  
 Well, I'm not as much of an optimist as you are. And what you point out about the internet is certainly true. It is also teaching teenagers or encouraging them to, you know, become radicalized, do something awful here, and or go to Syria and join up with the, you know, the bad guys.
@@ -1585,7 +1585,7 @@ Oh, I've been there. Yeah, been a week there and still didn't see everything.
 Amazing and majestic. And be there on the spring equinox. Be there on the 21st of March at dawn, and you'll see something amazing happen.
 
 [02:51:23] Caller 7 (Pete):  
-Yeah. I was in Chichén Itzá on an equinox, and the temple they light fires on the peaks of the temples, and they all line up in a row at night, and it's amazing to see. And then it lines up with the moonrise.
+Yeah. I was in Tikal on an equinox, and the temple they light fires on the peaks of the temples, and they all line up in a row at night, and it's amazing to see. And then it lines up with the moonrise.
 
 [02:51:36] Graham Hancock:  
 The ancients were masters of a lost science of connection of sky and ground. As above, so below.

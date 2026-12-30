@@ -1157,7 +1157,7 @@ I didn't get a bounce, but just in case, I upload them to a website. I could sen
 Well, at this point, it's not. It's not easy at all. Where did you send the? Are these photographs on the web now?
 
 [01:46:40] Jeremy Meador:  
-Yeah, right now I'm putting up right now.
+Yeah, right now I'm putting them up right now.
 
 [01:46:42] Art Bell:  
 You're putting them up now.
