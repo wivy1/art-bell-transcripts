@@ -2191,7 +2191,7 @@ Okay. I'm sorry. I'll go down to the regular phone.
 Oh, you don't have- You're on some sort of portable or something.
 
 [03:03:35] Caller 10 (Doug):  
-Yeah. So I'll be right there.
+Yeah. So I'll be right there in a-
 
 [03:03:37] Art Bell:  
 God save us from portable phones. Some of them, the newer ones, 900 megahertz phones are pretty good.
