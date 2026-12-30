@@ -2234,7 +2234,7 @@ Yes, Dr. Botkin. This is Michael in Norfolk, Virginia.
 Hi.
 
 [02:38:41] Caller 14 (Michael):  
-Let me just take off from what Art just said. Technology meeting the paranormal world.
+Let me just take off from what Art just said: technology meeting the paranormal world.
 
 [02:38:51] Art Bell:  
 Yeah.
