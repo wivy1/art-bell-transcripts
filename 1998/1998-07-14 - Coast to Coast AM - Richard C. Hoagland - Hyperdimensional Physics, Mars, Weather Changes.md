@@ -35,7 +35,7 @@ Really?
 Yes.
 
 [00:00:48] Art Bell:  
-Well, it is such a complete change of worlds from you know the desert where I live to Paris, which is old and filled with statues and you know the feeling of old. That it's kind of fun. It's just getting away, you know.
+Well, it is such a complete change of worlds from you know the desert where I live to Paris, which is old and filled with statues and you know the feeling of old, that it's kind of fun. It's just getting away, you know.
 
 [00:01:02] Richard C. Hoagland:  
 And when Graham's new book comes out, Graham Hancock.

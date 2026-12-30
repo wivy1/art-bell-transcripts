@@ -4071,7 +4071,7 @@ Which is the University of Idaho location, and they have a large dome there, and
 A is Gene Meyers going to be involved?
 
 [04:10:58] Caller 18 (Icos):  
-Well, Gene is going to be involved somewhat, but he's not actually involved in the movie per se. Fractal Films is directed by the director is Mark.
+Well, Gene is going to be involved somewhat, but he's not actually involved in the movie per se. Fractal Films is directed by, or the director is Mark.
 
 [04:11:11] Art Bell:  
 What is the idea? I mean, are the proceeds going to Space Island?

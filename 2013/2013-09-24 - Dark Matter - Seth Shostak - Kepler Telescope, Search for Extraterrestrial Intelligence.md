@@ -1629,7 +1629,7 @@ Hi, Art. Seth, thanks for a great program. This is Roger, a truck driver in Sout
 Sure.
 
 [02:43:52] Caller 8 (Roger):  
-Seth, what is the most efficient and fastest way to send signals off the planet directed at other at whatever is out there, and the very first signal left the Earth, and whatever year it was, can you estimate how far out there that signal might be right now? Thanks a lot.
+Seth, what is the most efficient and fastest way to send signals off the planet directed at other at whatever is out there? And the very first signal left the Earth, and whatever year it was, can you estimate how far out there that signal might be right now? Thanks a lot.
 
 [02:44:14] Art Bell:  
 Okay. Both really pretty good questions, actually. All right.
