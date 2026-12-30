@@ -491,7 +491,7 @@ Yes. May we confirm a couple of things?
 Sure.
 
 [00:46:24] Art Bell:  
-Is it true, as it seems to be, a prescribed on Dr. Malin's website, that the camera is either already turned off or is about to be turned off?
+Is it true, as it seems to be prescribed on Dr. Malin's website, that the camera is either already turned off or is about to be turned off?
 
 [00:46:37] Stanley V. McDaniel:  
 It's off now.
