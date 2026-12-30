@@ -1163,10 +1163,10 @@ Three times that amount.
 Three times that amount. That's a serious amount of electricity.
 
 [01:14:14] Richard Perez:  
-That is, per day, and yes, that if everybody was to move to efficient refrigeration, it would be oh a dozen or two dozen power plants. I'd have to work out the- crunch the numbers, but this is an even bigger change than using a compact fluorescent.
+That is, per day, and yes, that if everybody was to move to efficient refrigeration, it would be oh a dozen or two dozen power plants. I'd have to work out the- crunch the numbers, but this is an even bigger change than using a compact fluorescent. A bit more expensive, but-
 
-[01:14:31] Art Bell:  
-A bit more expensive, but- and you know, here's something for everybody to bear in mind: the California blackouts that are forecast to spread are happening because of a difference of just a few megawatts here and there. I mean, they really get tipped over the edge, I believe, by just a relatively few megawatts, don't they?
+[01:14:33] Art Bell:  
+And you know, here's something for everybody to bear in mind: the California blackouts that are forecast to spread are happening because of a difference of just a few megawatts here and there. I mean, they really get tipped over the edge, I believe, by just a relatively few megawatts, don't they?
 
 [01:14:53] Richard Perez:  
 Yes, it could be as small as 2 megawatts, and they start blacking out different areas.
