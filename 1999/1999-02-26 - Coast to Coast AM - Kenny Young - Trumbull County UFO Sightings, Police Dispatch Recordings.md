@@ -161,7 +161,7 @@ Well, so where was the press on what happened in Trumbull County originally?
 They were there.
 
 [00:14:59] Art Bell:  
-I didn't-
+I didn't say-
 
 [00:15:00] Kenny Young:  
 The press was there. The press was on top of the story, but interestingly enough, which makes this story quite interesting, they didn't report it.
