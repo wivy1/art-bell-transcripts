@@ -1564,7 +1564,7 @@ Hello.
 Hi.
 
 [02:00:13] Caller 4 (Joe):  
-Hear me?
+Can you hear me?
 
 [02:00:14] Art Bell:  
 Yep, sure.
