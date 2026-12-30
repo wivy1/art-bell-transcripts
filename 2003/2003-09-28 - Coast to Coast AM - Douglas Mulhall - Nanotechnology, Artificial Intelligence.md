@@ -1907,7 +1907,7 @@ First-time caller, and I'm glad you're back.
 Thank you.
 
 [02:40:33] Caller 16 (Brad):  
-A comment to your guest, sir. Are you familiar with the works of Charles Sheffield?
+A comment to your guest. Sir, are you familiar with the works of Charles Sheffield?
 
 [02:40:40] Douglas Mulhall:  
 No.

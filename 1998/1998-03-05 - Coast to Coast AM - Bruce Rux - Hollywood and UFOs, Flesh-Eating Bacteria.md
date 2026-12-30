@@ -2509,13 +2509,13 @@ Say, I had a question. The movie "The Day the Earth Stood Still" was taken from 
 Harry Bates.
 
 [01:58:55] Caller 16 (Dan):  
-I'm sorry.
+I'm sorry?
 
 [01:58:56] Bruce Rux:  
-Harry Bates. Well, that's who did it.
+By Harry Bates.
 
-[01:58:58] Caller 16 (Dan):  
-Yeah, okay. And I was wondering if you knew anything about him or how he got the inspiration for that, or.
+[01:58:57] Caller 16 (Dan):  
+Well, that's who did it. Yeah, okay. And I was wondering if you knew anything about him or how he got the inspiration for that, or.
 
 [01:59:05] Bruce Rux:  
 I'm not sure about Harry Bates. I do know that he was one of John W. Campbell Jr.'s proteges. Campbell is the one that wrote the story that "The Thing from Another World" was based on. Both stories were substantially changed from their original material to more closely match accurate ufological facts that were not then known at that time. They were not common knowledge at that time. I do know that much.
