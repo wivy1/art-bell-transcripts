@@ -3713,7 +3713,13 @@ Great, thank you.
 All right, thank you very much for the call. All right, let's see. We can squeeze one more in. I think first-time caller line. You're on the air with the Rod guys. Hi.
 
 [03:06:57] Caller 15 (David):  
-Yes. Hi, Art. This is David. I'm in Santa Cruz. David Santa Cruz. KSCO.
+Yes. Hi, Art. This is David. I'm in Santa Cruz.
+
+[03:07:01] Art Bell:  
+David Santa Cruz?
+
+[03:07:02] Caller 15 (David):  
+KSCO.
 
 [03:07:03] Art Bell:  
 Indeed.
