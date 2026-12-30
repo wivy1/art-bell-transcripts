@@ -152,7 +152,7 @@ Gotcha.
 And in several weeks, shall I say two or three weeks, you come back over very close to the original pass, very much like Earth orbiting in a Landsat.
 
 [00:12:49] Art Bell:  
-Then no no satellites that I use to get these weather photographs. Yeah.
+The NOAA satellites that I use to get these weather photographs. Yeah.
 
 [00:12:52] Richard C. Hoagland:  
 And the philosophy of Surveyor, building on the philosophy of Mars Orbiter, was basically to do that kind of global mapping with multiple spectral technology, meaning instruments that could see in the visible and in the infrared.
