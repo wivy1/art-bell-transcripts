@@ -734,7 +734,7 @@ The problem with time is that when you go back or forward in time, and let's I'm
 Yes.
 
 [00:40:13] Bruce Goldberg:  
-I've called the weather problems a virus in the fifth dimension. Okay, so that's Albert Alcubierre's and the other models. Now, the biggest, the most well known one was obviously Kip Thorne, the Caltech Pasadena here astrophysicist, extremely well known, as you sure you know who he used the concept of enlarging the black hole, which is what's going to actually happen in 1,000 years. By-
+I've called the weather problems a virus in the fifth dimension. Okay, so that's Albert Alcubierre's and the other models. Now, the biggest, the most well known one was obviously Kip Thorne, the Caltech Pasadena here astrophysicist, extremely well known, I'm sure you know who he is. He used the concept of enlarging the black hole, which is what's going to actually happen in 1,000 years. By-
 
 [00:40:35] Art Bell:  
 All right, stop. We're moving into the second one before we leave the first one. Okay, the machine that will, in 1,000 years, make time travel possible. The obvious question always asked, and I've got to ask it is: if time travel is developed in 1,000 years, assuming we haven't blown each other to smithereens, okay, then there should be the eternal question: where are the time travelers? They should be here.
