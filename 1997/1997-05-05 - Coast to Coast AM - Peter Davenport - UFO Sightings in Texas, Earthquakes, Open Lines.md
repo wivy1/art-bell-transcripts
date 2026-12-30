@@ -2398,7 +2398,13 @@ Good morning, Art. This is Michael from Kelso.
 Hi, Michael.
 
 [02:05:05] Caller 38 (Michael):  
-And I talked to you 3 years ago on a ham radio. I just bought a ham radio, brand new one, three years ago, and I talked to you then, and I asked you what you did for a living. After the conversation went on, you said you got to sit in a room and talk to talk on the radio and got paid for it. I thought that was just great. It's true. Yeah, I know. And so I wrote that in my logbook, and I listened to you. It must have been a couple days after I talked to you, and I really enjoy your program. Well, it's excellent. And well, I wish I could do the same thing. I mean, but it's great. And what I wanted to tell you about was that I think you could sell sand in the Sierra and get away with it. But I really enjoy your show.
+And I talked to you 3 years ago on a ham radio. I just bought a ham radio, brand new one, three years ago, and I talked to you then, and I asked you what you did for a living. After the conversation went on, you said you got to sit in a room and talk to talk on the radio and got paid for it. I thought that was just great.
+
+[02:05:24] Art Bell:  
+It's true.
+
+[02:05:25] Caller 38 (Michael):  
+Yeah, I know. And so I wrote that in my logbook, and I listened to you. It must have been a couple days after I talked to you, and I really enjoy your program. Well, it's excellent. And well, I wish I could do the same thing. I mean, but it's great. And what I wanted to tell you about was that I think you could sell sand in the Sierra and get away with it. But I really enjoy your show.
 
 [02:05:48] Art Bell:  
 Well, remember I live in the desert.
