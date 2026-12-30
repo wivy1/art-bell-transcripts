@@ -1048,7 +1048,7 @@ Is that you would sit there quietly in the dark and either meditate or play a mu
 All right, and that final-I promise-last question before I give you to the audience, and that is: Do you think that these creatures can sense? I'm going to have one more question. Darn it! Can sense whether you have goodwill or bad intent?
 
 [01:27:28] Michael Rugg:  
-I think that if such a thing is possible, then these guys would be able to do that. I think that these people still have-I'm calling them people. I like to think of them as forest people. I think that they have all the powers that the animal powers that we lost. You know, when we invented technology at all. Our other senses started atrophying.
+I think that if such a thing is possible, then these guys would be able to do that. I think that these people still have-I'm calling them people. I like to think of them as forest people. I think that they have all the powers that the animal powers that we lost. You know, when we invented technology at all, our other senses started atrophying.
 
 [01:27:48] Art Bell:  
 Sure.
