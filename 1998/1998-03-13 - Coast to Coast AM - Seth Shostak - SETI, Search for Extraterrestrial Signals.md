@@ -1751,7 +1751,7 @@ Well, there's no doubt in my mind that life could probably evolve in habitats th
 Would transmission through the air be a natural evolution of civilization?
 
 [01:52:12] Seth Shostak:  
-We say
+When you say-
 
 [01:52:12] Art Bell:  
 You mean transmission through the air of radio, television, RF. Oh, would that be a natural evolution?
