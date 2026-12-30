@@ -1136,7 +1136,7 @@ Well, it depends on the medium, but normally, which travels at the speed of ligh
 Or actually, it's slightly under, I think, the speed of light. Anyway, maybe whatever it goes fast, right? So it couldn't even be the moon if you do the math. Three, almost four seconds. It couldn't even be the moon, Seth. And there are a lot of ham operators that back me up. This is true. I grant you, I'm operating high power, legal limit, all that stuff, big antenna, yeah. But it's not possible. Now you're going to say somebody was screwing around with you, playing you back to yourself. No, because in order to prove it to myself, I went sliding up a few kilohertz, one way or the other, several times, and each time it came back on the same frequency. How could that be?
 
 [01:17:56] Seth Shostak:  
-Well, Art, I'm not sure I can answer the question. I long delay echoes. I've certainly heard about them, and you know, depending on the angle of the antenna and all that, it's conceivable maybe the signal bounced from the you know the ionosphere back to Earth and back up to the ionosphere all the way around the Earth. Maybe that doesn't sound.
+Well, Art, I'm not sure I can answer the question. Long delay echoes, I've certainly heard about them, and you know, depending on the angle of the antenna and all that, it's conceivable maybe the signal bounced from the you know the ionosphere back to Earth and back up to the ionosphere all the way around the Earth. Maybe that doesn't sound.
 
 [01:18:15] Art Bell:  
 Even so, even if it did, the math doesn't work.
