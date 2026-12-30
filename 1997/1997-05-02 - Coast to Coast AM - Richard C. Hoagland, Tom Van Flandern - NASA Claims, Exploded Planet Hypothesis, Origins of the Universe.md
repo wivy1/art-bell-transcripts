@@ -1514,7 +1514,7 @@ Well, remember, I had a life, even a professional life, before Cydonia, before M
 Right.
 
 [01:55:30] Richard C. Hoagland:  
-In the museum field. I taught astronomy. I was a science advisor to the network, to CBS, to Cronkite.
+I was in the museum field. I taught astronomy. I was a science advisor to the network, to CBS, to Cronkite.
 
 [01:55:37] Art Bell:  
 Sure.
