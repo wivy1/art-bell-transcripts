@@ -980,7 +980,7 @@ Well, when we know that getting things to orbit is too costly, then we look at f
 And you think it would be reasonable to microwave that power back from the moon to Earth? Would that be would it be economically feasible, technically feasible, and then economically feasible?
 
 [01:20:01] Charles Proser:  
-Yes. In fact, there's a very intelligent scientist, David Criswell, at the University of Houston, who's been working on the problem for last 20 years or so. Has done all the engineering data, and has come up with a you know very compelling paper, which is included both on my site and in the DVD.
+Yes. In fact, there's a very intelligent scientist, David Criswell, at the University of Houston, who's been working on the problem for last 20 years or so, has done all the engineering data, and has come up with a you know very compelling paper, which is included both on my site and in the DVD.
 
 [01:20:21] Art Bell:  
 Right, and you're making the case what that solar power in orbit, solar power in orbit in the long run is not economically nor scientifically feasible because things would hit it. The amount of junk after a while that we'd have up there would be overwhelming to the point that it would make it not practical.

@@ -452,7 +452,7 @@ Oh, it's definitely a full-time job because what you need to do is spread out ac
 What is your as a weatherman? I mean all weathermen across the country, I'm sure, have similar batting averages. They're mostly working from the National Weather Service information and so forth and so on. So it's not an exact science. We all know that. What is what do you think is your rough accuracy?
 
 [00:49:29] Scott Stevens:  
-Well, we kept numbers, we kept a log. Out about four days, I was about 3.2 degrees off on high temperatures, and that was kind of one of the red flags for me. Is that accuracy began to slip, even as technology and advances in the science should have stated otherwise.
+Well, we kept numbers, we kept a log. Out about four days, I was about 3.2 degrees off on high temperatures, and that was kind of one of the red flags for me, is that accuracy began to slip, even as technology and advances in the science should have stated otherwise.
 
 [00:49:48] Art Bell:  
 Ah!
