@@ -451,7 +451,7 @@ Yeah, I think you're right. I agree.
 What he said.
 
 [00:27:47] Caller 4 (Valerie):  
-I agree that we if that's the fact, then maybe we didn't reject us as the right way. But even if it's not right, even if you know what I'm so excited about them you know finding all these things. A matter of fact, probably about six months ago, I saw a program on cable, and I couldn't tell you what channel it was on, but they were talking about finding this find around Cuba.
+I agree that we if that's the fact, then maybe we didn't read Genesis the right way. But even if it's not right, even if you know what I'm so excited about them you know finding all these things. A matter of fact, probably about six months ago, I saw a program on cable, and I couldn't tell you what channel it was on, but they were talking about finding this find around Cuba.
 
 [00:28:14] Art Bell:  
 Yes.

@@ -1462,7 +1462,7 @@ You can go on the website. There's the belief book. It says book site informatio
 Boy, you're not kidding.
 
 [02:53:24] Bruce Lipton:  
-Yeah, and we are on a destination. We are in fact leaving behind a reptilian society and acquiring a mammalian society, and that is the difference. Is a reptilian society is run by dinosaurs, big corporations, with little awareness, and they think with a reptilian consciousness. So, like, reptilian people, they're there, not in reptile form. They're there in consciousness, meaning that they're doing things today without ever thinking about what this means to our planet tomorrow.
+Yeah, and we are on a destination. We are in fact leaving behind a reptilian society and acquiring a mammalian society, and that is the difference is, a reptilian society is run by dinosaurs, big corporations, with little awareness, and they think with a reptilian consciousness. So, like, reptilian people, they're there, not in reptile form. They're there in consciousness, meaning that they're doing things today without ever thinking about what this means to our planet tomorrow.
 
 [02:53:57] Art Bell:  
 All right, and on that note, we've got to go. We're out of time.

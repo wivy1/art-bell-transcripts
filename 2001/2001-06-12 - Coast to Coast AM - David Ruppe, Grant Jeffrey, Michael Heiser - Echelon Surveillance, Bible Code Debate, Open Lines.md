@@ -11,7 +11,7 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 Thank you.
 
 [00:12:35] Art Bell:  
-Great to have you. Where are you back? Ease somewhere, huh?
+Great to have you. Where are you? You're back East somewhere, huh?
 
 [00:12:37] David Ruppe:  
 Yeah, New York.

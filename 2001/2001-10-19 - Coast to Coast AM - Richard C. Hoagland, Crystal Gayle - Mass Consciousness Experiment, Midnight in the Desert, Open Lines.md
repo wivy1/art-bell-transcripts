@@ -1153,7 +1153,7 @@ Do you know Kathryn Kuhlman? Remember Kathryn Kuhlman from years ago?
 Oh yes.
 
 [01:32:55] Caller 13 (Patty):  
-She came out of Pittsburgh. She was a faith healer, and I was just thinking, well, maybe you'll be the next cast on call. Although I know, I mean, it's quite different. It's not
+She came out of Pittsburgh. She was a faith healer, and I was just thinking, well, maybe you'll be the next Kathryn Kuhlman. Although I know, I mean, it's quite different. It's not
 
 [01:33:06] Art Bell:  
 Okay. I appreciate the call. It's not me that did it at all. Believe me, I was just. You could think of me as the conductor. I only help by playing my own little instrument during the prescribed times. You know, I did my bit. I did my concentration. But you could only think of me as the conductor, and all of you are the orchestra. And the music is clearly printed out here on this graph. I'm telling you, this is just a mind blower. Wildcard line, you're on the air. Hello.
