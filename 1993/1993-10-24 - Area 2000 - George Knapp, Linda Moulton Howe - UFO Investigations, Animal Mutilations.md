@@ -1111,7 +1111,7 @@ Oh well, I'm from the source, but I'm from Mount Shasta here right this moment.
 All right.
 
 [01:31:30] Caller 13:  
-Oh, I'd like to talk, George. If he's aware of the disappearing, sure he's aware of the disappearing Mars Observer craft.
+Oh, I'd like to talk to George. If he's aware of the disappearing, sure he's aware of the disappearing Mars Observer craft.
 
 [01:31:39] George Knapp:  
 Sure.
