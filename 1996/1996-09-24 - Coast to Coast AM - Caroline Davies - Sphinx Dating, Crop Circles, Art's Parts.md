@@ -1151,7 +1151,7 @@ Yes.
 But I have an idea of what it might be, even though I haven't heard it. It could be a TTY machine.
 
 [01:10:15] Art Bell:  
-No, I know TTY. Okay. I've used TTY. I guarantee you, wasn't that. Wasn't a fax modem. Wasn't a regular computer modem. It was something altogether different.
+No, I know TTY. Okay. I've used TTY. I guarantee you it wasn't that. It wasn't a fax modem. Wasn't a regular computer modem. It was something altogether different.
 
 [01:10:25] Caller 18:  
 Yeah, like I said, I didn't get a chance to hear it last night. So, see, I was also wondering, anyone else heard about the other Roswell parts? I heard on my way home Friday morning.
