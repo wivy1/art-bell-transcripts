@@ -3360,7 +3360,7 @@ Oh, thirteen hundred.
 Yes, sir.
 
 [02:34:17] Caller 29 (Brian):  
-Yeah, I'll be looking forward.
+Yeah, I'll be looking forward to it.
 
 [02:34:18] Art Bell:  
 Actually, actually, I think it's twelve hundred, but they're about to go way up in power. East of the Rockies, you're on the air.
