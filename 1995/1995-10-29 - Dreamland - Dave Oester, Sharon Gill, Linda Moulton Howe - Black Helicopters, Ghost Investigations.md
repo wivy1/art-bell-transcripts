@@ -308,7 +308,13 @@ Uh huh.
 The ones that are as close to us as possible, we do like to go and talk to the people and share their experiences. And we take our equipment in and see what we can get. And the last two houses that we've investigated, we have picked up entities on film.
 
 [00:23:38] Art Bell:  
-On film. On film. Now that begins to get my interest. I have several pictures of ghosts as well. We have published them in the newsletter I just talked about a little while ago, and they are very good photographs. But I have not seen one. Did you get them on regular film or video or what?
+On film?
+
+[00:23:38] Sharon Gill:  
+On film.
+
+[00:23:40] Art Bell:  
+Now that begins to get my interest. I have several pictures of ghosts as well. We have published them in the newsletter I just talked about a little while ago, and they are very good photographs. But I have not seen one. Did you get them on regular film or video or what?
 
 [00:23:56] Sharon Gill:  
 I got them on regular. One place it was 400 ASA and another place it was 200 ASA color film. And they came out very well, very clear.
