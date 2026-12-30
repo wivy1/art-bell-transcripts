@@ -65,7 +65,7 @@ And you take a look at Dark Skies, and what we're telling is kind of an epic sto
 Well, they actually think after three weeks, they think you're canceled.
 
 [00:06:51] Bryce Zabel:  
-Well, in this environment, because let's face it, what have the networks done historically? But had a very hair trigger on these things and pulled shows off. I mean, there's one legendary show I don't remember what it was, but it got canceled between… Well, somebody was flying in an airplane from the east coast to the west coast. So you know they take you off pretty quickly these days.
+Well, in this environment, because let's face it, what have the networks done historically but had a very hair trigger on these things and pulled shows off? I mean, there's one legendary show I don't remember what it was, but it got canceled between… Well, somebody was flying in an airplane from the east coast to the west coast. So you know they take you off pretty quickly these days.
 
 [00:07:12] Art Bell:  
 Ah, right. That's because you guys survive day to day to day. In other words, you've got your overnight ratings, correct?
