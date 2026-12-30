@@ -749,7 +749,7 @@ Many, many, maybe like 5, 10 times brighter because you're seeing the reflection
 How could they have made the prediction?
 
 [01:13:28] Robert Ghost Wolf:  
-Right. They had to on some knowledge that they already had that this was going to happen. I mean, we can't travel 2,000 years ago the speed that we do today. So they knew months in advance, maybe years in advance, that this is going to happen at this time. They went to Bethlehem, and the star exactly as they saw it was there. So that would rule out to me any UFO incident because a UFO incident would be accidental, incidental. It would happen in the moment. Nobody would be able to predict that it was going to be there.
+Right. They had to base it on some knowledge that they already had that this was going to happen. I mean, we can't travel 2,000 years ago the speed that we do today. So they knew months in advance, maybe years in advance, that this is going to happen at this time. They went to Bethlehem, and the star exactly as they saw it was there. So that would rule out to me any UFO incident because a UFO incident would be accidental, incidental. It would happen in the moment. Nobody would be able to predict that it was going to be there.
 
 [01:13:59] Art Bell:  
 Correct.
