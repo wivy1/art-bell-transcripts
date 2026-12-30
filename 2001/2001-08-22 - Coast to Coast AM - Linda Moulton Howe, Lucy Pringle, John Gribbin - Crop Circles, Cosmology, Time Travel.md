@@ -828,7 +828,7 @@ Professor, we are at the end of our time. You promised an hour. Actually, I drag
 Yes, I have to get into work.
 
 [01:46:51] Art Bell:  
-All right, we've got to do it again, Professor, we've got to do it again.
+All right, we've got to do it again, Professor.
 
 [01:46:53] John Gribbin:  
 It will be a pleasure.
