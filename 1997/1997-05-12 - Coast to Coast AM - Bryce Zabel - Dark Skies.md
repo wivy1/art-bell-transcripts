@@ -41,7 +41,7 @@ Well, let's be honest. It's not that complicated. We didn't connect with enough 
 There's really no show, in my opinion, that could survive the number of preemptions that you had. How many did you actually have?
 
 [00:04:52] Bryce Zabel:  
-Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you if you look at it, if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And we didn't get that kind of treatment.
+Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you look at it, if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And we didn't get that kind of treatment.
 
 [00:05:37] Art Bell:  
 All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send-off.
@@ -53,7 +53,7 @@ It was terrific.
 We had advertising. We did here. I saw it everywhere. There was a big buildup, and I would bet that the ratings were quite good in the beginning.
 
 [00:05:53] Bryce Zabel:  
-They were. They were very good. Or at the very least, I'd say they were more than acceptable. They were strong. And then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's all very much, you know, modular-one one episode or another.
+They were. They were very good. Or at the very least, I'd say they were more than acceptable. They were strong. And then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's all very much, you know, modular-one episode or another.
 
 [00:06:27] Art Bell:  
 Sure.
