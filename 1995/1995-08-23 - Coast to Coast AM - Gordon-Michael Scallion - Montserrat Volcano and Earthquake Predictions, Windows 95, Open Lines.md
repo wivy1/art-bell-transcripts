@@ -1329,7 +1329,13 @@ But the two layers of the binding material encasing the inside and outside of th
 Absolutely.
 
 [02:01:04] Caller 21 (Elizabeth):  
-Anyway, I'd like to leave a little test for your callers about the millennium, if you don't mind. Not a minute. Get another sec.
+Anyway, I'd like to leave a little test for your callers about the millennium, if you don't mind.
+
+[02:01:09] Art Bell:  
+Not a minute.
+
+[02:01:09] Caller 21 (Elizabeth):  
+Get another sec.
 
 [02:01:10] Art Bell:  
 Yeah, sure. Go ahead.
