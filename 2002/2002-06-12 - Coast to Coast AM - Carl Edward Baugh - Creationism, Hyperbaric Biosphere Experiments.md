@@ -1422,7 +1422,7 @@ Well, no, because there's angelic life. There's the Creator Himself embracing us
 I interview those fellows all the time. In fact, one next week we will have a debate.
 
 [01:55:44] Carl Edward Baugh:  
-They're major scholars who admit that if intelligent signals had been broadcast, we would have found them by now.
+There are major scholars who admit that if intelligent signals had been broadcast, we would have found them by now.
 
 [01:55:52] Art Bell:  
 No. Well, no, no, they don't. I interviewed Dr. Seth Shostak. He's you know down at Arecibo, really doing the work, and they've examined a very tiny portion of it all so far, and there is lots and lots of reasons why we would not have found anything at all yet. We've only examined a small part of it, and of course, it would take a very long time. Not from your point of view, I understand, but it would take a very long. Well, actually, yes, it would.
