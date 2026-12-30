@@ -2318,7 +2318,7 @@ Good morning, sir.
 My name is Jason from Pocatello.
 
 [02:28:42] Art Bell:  
-What man? Do you watch Scott give the weather?
+Man, do you watch Scott give the weather?
 
 [02:28:47] Caller 5 (Jason):  
 Yes, I do.
