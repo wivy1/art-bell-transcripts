@@ -354,7 +354,7 @@ Ooh.
 There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are quite a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
 
 [00:38:03] Art Bell:  
-Well, it probably calls for conjecture, but I'm interested. Would you think which of these two possibilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
+Well, it probably calls for conjecture, but I'm interested. Would you think which of these two probabilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
 
 [00:38:29] Stanley McDaniel:  
 Oh, Art, you just outlined the two major theories on the subject.
@@ -939,7 +939,7 @@ Amazing. Well, I would think that that being a philosopher as you are, what prob
 [01:37:03] Stanley McDaniel:  
 Yes, there's material in my report. There's new research that hasn't been put in any other document so far, and it involves a very careful analysis of the what's called the geometry of the D&M pyramid that establishes very strong, very high probability that the model of that pyramid put forward by Erol Torun is accurate, and this particular side of the mathematics is in my report for the first time ever.
 
-As a matter of fact, that research was done while I was writing the report, and I got it from the author of it, and was able to insert it on the fly, you might say. So yes, I think you're right. This is, there is we didn't get to go into that as far as we could have, Art, when we talked earlier, but here's this mathematical side, yeah.
+As a matter of fact, that research was done while I was writing the report, and I got it from the author of it, and was able to insert it on the fly, you might say. So yes, I think you're right. This is, there is we didn't get to go into that as far as we could have, Art, when we talked earlier, but there's this mathematical side, yeah.
 
 [01:37:56] Art Bell:  
 All right, thank you, fellow.

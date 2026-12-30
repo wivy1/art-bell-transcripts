@@ -74,7 +74,7 @@ And we got up the following morning, and it was an absolutely crystal blue, clou
 Yeah,
 
 [00:11:32] Richard C. Hoagland:  
-And the comparisons with the Sphinx in Egypt of the math and geometry.
+And the comparisons with the Sphinx in Egypt and the math and geometry.
 
 [00:11:37] Art Bell:  
 And I'm sure that's where the problem began.
@@ -137,7 +137,7 @@ I'm standing. Well, and what really was weird is I had put this on the launch pa
 Okay, so they were objecting then to the content of the poster.
 
 [00:17:55] Richard C. Hoagland:  
-Absolutely, as she said, it was disturbing the press. So I stood there, and I was trying to make the point that you know there's such a thing as the First Amendment. So, she gets more and more adamant. Says I'm trying to be nice about this.
+Absolutely, and she said it was disturbing the press. So I stood there, and I was trying to make the point that you know there's such a thing as the First Amendment. So, she gets more and more adamant. Says I'm trying to be nice about this.
 
 [00:18:09] Art Bell:  
 Hold that story,
@@ -281,7 +281,7 @@ Hmm.
 And she walked away. She said, "Well, stay out of my way." Now Ken can describe what happened next.
 
 [00:29:26] Ken Johnston:  
-Well, that that caused people that may not have been paying any attention to certainly start taking a look at it. Let me jump ahead just a little bit there, Richard. Is it up until that point we really hadn't made any headway and hadn't really tried talking to very many members of the press. We were focusing on getting ready for the launch, and it seemed like everyone was just waiting. As soon as the bird was up and going and secure and safe and on its way, we lift the switch, you know, and every single one of the press, maybe about six of them, the major networks, starting off with CNN. Every one of them wanted to get Richard cornered and do a spotlight piece, and that's what they did. Throughout the next hour, there was just one right after the other. So it got, it created the attention that they were trying to avoid.
+Well, that that caused people that may not have been paying any attention to certainly start taking a look at it. Let me jump ahead just a little bit there, Richard. Is it up until that point we really hadn't made any headway and hadn't really tried talking to very many members of the press. We were focusing on getting ready for the launch, and it seemed like everyone was just waiting. As soon as the bird was up and going and secure and safe and on its way, we lift the switch, you know, and every single one of the press, maybe about six of them, the major networks, starting off with CNN. Every one of them wanted to get Richard cornered and do a spotlight piece, and that's what they did for about the next hour. There was just one right after the other. So it got, it created the attention that they were trying to avoid.
 
 [00:30:13] Art Bell:  
 Inevitably,
@@ -411,7 +411,7 @@ Sure.
 You know without you know several weeks delays, we are intending later this week to go to Washington to do what's called pickup shots around the nation's capital for these video series that we're putting together. They have a friend who is a filmmaker here in the metropolitan area who is finding free editing facilities for us because money is extraordinarily tight in this investigation and getting tighter as we try to do many more things. That successfully was achieved tonight. They are flying a colleague of ours up from Miami to actually direct both the editing and some of the Washington stuff. And then, as if that were not enough, they made the most incredible, generous financial contribution out of their own pocket. And I won't embarrass them by telling you how much, but it is a major financial contribution. So when you ask people if they get it, Art, there are two people sitting here tonight in Weehawken, New Jersey, who unequivocally get it, and I want to thank them publicly and across the nation because if we had a few more people like Dana and Nick, we would be on Mars tonight.
 
 [00:40:52] Ken Johnston:  
-Richard, I'd like to add something to that, and what a lot of people were picked up on, and that is the fact that the efforts to go down there to Florida to be there to be at the rally do a lot. Something that Richard had to put out of his own pocket. I mean, it was not out as a money-making type trip and things like that.
+Richard, I'd like to add something to that, and what a lot of people were picked up on, and that is the fact that the efforts to go down there to Florida to be there to be at the rally, do all that, something that Richard had to put out of his own pocket. I mean, it was not out as a money-making type trip and things like that.
 
 [00:41:11] Art Bell:  
 Right. And
@@ -1500,7 +1500,7 @@ Everything he's saying. Plus, I have been to the pyramid and the Sphinx and all 
 All right. Well, I don't think anybody here is trying to actually bash Masons, and I don't think that's Richard's intent at all. And so, don't sort of join in in a sort of a agreement with bashing because that's not what's going on. And
 
 [01:57:35] Richard C. Hoagland:  
-And now the previous caller who kind of you know snippily seemed to be challenging me in terms of my position on Masonry obviously is Listen.
+And now the previous caller who kind of you know snippily seemed to be challenging me in terms of my position on Masonry obviously is not listening.
 
 [01:57:45] Art Bell:  
 No, obviously.
