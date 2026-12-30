@@ -911,7 +911,7 @@ He's just more willing to speculate about things we just don't know about based 
 Why are you not?
 
 [01:11:43] Lisa Randall:  
-There's just no reason to think they are there. I mean, we cannot work it out, so we just don't know the answer. So I'm just - it's basically science fiction at this point. We just don't know the answer. We can see something that might exist, but we again, it's a question of really understanding quantum gravity better, how to combine together quantum mechanics and gravity to test whether these ideas are really right?
+There's just no reason to think they are there. I mean, we cannot work it out, so we just don't know the answer. So I'm just - it's basically science fiction at this point. We just don't know the answer. We can see something that might exist, but we again, it's a question of really understanding quantum gravity better, how to combine together quantum mechanics and gravity to test whether these ideas are really right.
 
 [01:12:05] Art Bell:  
 Can you make an attempt at explaining the quantum effect to me? In other words, how, for example, two particles that were together and now are separated by whatever amount of space you want to talk about act in unison?
