@@ -106,7 +106,7 @@ You get the video?
 I've got it. I don't know if you can get it. I've got one.
 
 [00:27:18] Caller 2:  
-It's we were about four of us listening to the video. We were just looking at each other and we were, and then when you compared it to the WOCA, less than half, but we just lost it. We laughed hysterically.
+It's we were about four of us listening to the radio. We were just looking at each other and we were, and then when you compared it to the WOCA, less than half, but we just lost it. We laughed hysterically.
 
 [00:27:28] Caller 2:  
 I just called. It's I don't know. It's more frustrating the political campaign or trying to get through to you on the phone. I was at the gym tonight working out, and I had C-SPAN2 on, and they were doing the immigration law, and they were all up there, up there showboating and you know giving their time and conceding their time and getting up and arguing, and we were all just looking at them. And one of the people in the gym said, "Whatever happened to the committee on un-American activities?" And Hefes had never didn't know what he was talking about. And he said that when he was younger, during the Truman years, there was a governor, I think, I mean, a Senator McCarran from the state of Nevada, who had a lot to do with starting the committee for un-American activities. And he said that they rooted up and got rid of a lot of people in politics who were actually harming this country. Do you know anything about that?
@@ -481,7 +481,7 @@ I I really really I I think I think that's true. I think there's a small percent
 Yeah, oh sure.
 
 [00:46:48] Caller 8 (Tim):  
-Was that none of us really all agreed with you on everything, which was kind of nice. We all agreed that you had a certain integrity. That's where we listened, a concern for people, and a real insight into what's going on. But we didn't necessarily agree with you, and I thought on every single point that you make.
+Was that none of us really all agreed with you on everything, which was kind of nice. We all agreed that you had a certain integrity. That's where we listen, a concern for people, and a real insight into what's going on. But we didn't necessarily agree with you, and I thought on every single point that you make.
 
 [00:47:11] Art Bell:  
 Well, if you did, it would be pretty boring.
@@ -1034,7 +1034,7 @@ Oh, I'm just kind of curious what you thought about it.
 Well, I guess a lot of people get to make a lot of money.
 
 [01:10:22] Caller 15 (Joe):  
-Well, I just thought tonight it looked kind of interesting. I just kind of kind of curious what you thought.
+Well, I just saw it tonight. It looked kind of interesting. I just kind of kind of curious what you thought.
 
 [01:10:28] Art Bell:  
 I've never sold it, so I can't tell you, and I can wish you luck. I guess it has worked for a lot of people. That's one thing I've never done. About the only thing I can think I've never done is direct sales, and actually going up and knocking on doors, that kind of thing. But just about everything else. So that's one thing I've never done. I don't know. What do you think? Cusco or Comet? Anyway, lots to talk about, and what do what would if you were Bob Dole, what would you do? At this point, would you choose Buchanan? Thinking a vice president is a good attractor for lightning. Would you choose him because you would bring back this twenty-five or well? In fact, there is a good question. If Buchanan was the vice presidential running mate of Bob Dole, would that bring you into the Dole camp? Because I've had people call this program saying, "I don't care what happens, I'd no more vote for Bob Dole than the man in the moon." Well, what if the man in the moon's running mate was Buchanan? Then what? Anybody want to answer that one? First-time caller line, you're on the air. Hi.
