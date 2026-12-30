@@ -2289,7 +2289,7 @@ In other words, Hubble could have in multiple wavelengths, and that's not includ
 All right. Well, look, I have no argument for you there, and I think that would be a good subject for debate. On the first-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:37:54] Caller 2 (Doc):  
-Okay. This is me. Then.
+Okay. This is me, then?
 
 [02:37:56] Art Bell:  
 Yes, that's you. Where are you?
