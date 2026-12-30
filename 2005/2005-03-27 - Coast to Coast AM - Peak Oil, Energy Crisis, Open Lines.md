@@ -2290,7 +2290,7 @@ Fantastic topic, Art.
 It is, yes.
 
 [02:15:16] Caller 24 (Joe):  
-You know, one one thing that I think sometimes gets missed. You know, we could look at the problem differently. I remember as a kid, you get an electric train set or a racing car, slot car, and why couldn't we change the transportation system so that we had an electric grid in the road, and then our cars could be electric and basically zip between L.A. and Vegas. We're trying to do it with fuel cells. We're hauling around thousands of pounds of batteries and so forth. Why not change the entire infrastructure?
+You know, one one thing that I think sometimes gets missed. You know, we could look at the problem differently. I remember as a kid, you get an electric train set or a racing car, slot car, and why couldn't we change the transportation system so that we had an electric grid in the road, and then our cars could be electric and basically zip between L.A. and Vegas. You know, right now we're trying to do it with fuel cells. We're hauling around thousands of pounds of batteries and so forth. Why not change the entire infrastructure?
 
 [02:15:54] Art Bell:  
 Okay, I see where you're coming from, but still, you've got to propel car A, B, C, and D, millions of them, from here to there, and that's going to cost a lot of energy, right?

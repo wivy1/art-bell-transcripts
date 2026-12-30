@@ -170,7 +170,7 @@ Very huge. And it's silver and it's very bright. And even when the sun comes up 
 Yes.
 
 [00:19:45] Caller 2:  
-You still see it in the sky. Very bright.
+You can still see it in the sky. Very bright.
 
 [00:19:49] Art Bell:  
 Well, this should be available. You know, seen by millions.
