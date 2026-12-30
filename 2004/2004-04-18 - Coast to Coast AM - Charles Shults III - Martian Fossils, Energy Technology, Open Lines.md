@@ -2045,7 +2045,7 @@ Yes, a couple of comments on a lighter note. First of all, your guest tonight th
 Well, that's because he did.
 
 [02:22:42] Caller 10:  
-Yeah. And one thing I wanted to say was about the Bible code, kind of like what you go along with, but it seems to me, and never ceases to amaze me. Wouldn't you think that as much trouble as people have trying to interpret the Bible as it is, why would somebody want to come up with the idea of going along with a code on top of that?
+Yeah. And one thing I wanted to say was about the Bible code. I like what you go along with, but it seems to me, and never ceases to amaze me. Wouldn't you think that as much trouble as people have trying to interpret the Bible as it is, why would somebody want to come up with the idea of going along with a code on top of that?
 
 [02:23:04] Art Bell:  
 I don't know. I don't have the answer to that, and I haven't made up my mind yet about whether I have confidence in the Bible codes' absolute authenticity. I but I know the numbers are staggering and all the rest of it, but I don't understand it well enough to have full confidence in it.
