@@ -593,8 +593,8 @@ Then I guess the software engineers wouldn't have anything to do.
 [00:41:47] Art Bell:  
 That'd be so mean. But on the other hand, on the other hand, the man who called, who's a content provider, well, you know, I mean, the other hand is those commercials pay for those TV shows, you know, high production values and all the rest costs a lot of money. So,
 
-[00:42:06] Caller 5 (Jeff):  
-Subscriber to any satellite network or a cable network, don't we also pay for those?
+[00:42:05] Caller 5 (Jeff):  
+As a subscriber to any satellite network or a cable network, don't we also pay for those?
 
 [00:42:13] Art Bell:  
 A very teeny weeny percentage of what you pay to the cable company or the satellite company goes, believe me, back to the actors and actresses. Most of it comes from the commercials, and that's you know that's something you really ought to think about. I gotta go, sir.
