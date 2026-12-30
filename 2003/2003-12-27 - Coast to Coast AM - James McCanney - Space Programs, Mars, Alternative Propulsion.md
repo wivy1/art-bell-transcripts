@@ -1685,7 +1685,7 @@ That really is quite true. I particularly like the pen thing. We did spend a lot
 You know, and that is the kind of thing. And the Russians are using today the big kerosene boosters.
 
 [02:03:34] Art Bell:  
-You know, I can't remember the movie it was, but it was funnier than hell. Maybe you can help me out here. There was a movie in which we had a mission, and we were trying to save the world. And we docked the shuttle at the Russian space station. And in fact, that's what the guy was doing. The Russian cosmonaut was so funny; he was kicking his machines, turning valves, and this is the way we do it here. You know, this is the way a Russian gets it done. And what you just had reminded me of that. Do you recall that movie?
+You know, I can't remember the movie it was, but it was funnier than hell. Maybe you can help me out here. There was a movie in which we had a mission, and we were trying to save the world. And we docked the shuttle at the Russian space station. And in fact, that's what the guy was doing. The Russian cosmonaut was so funny; he was kicking his machines, turning valves, and this is the way we do it here. You know, this is the way a Russian gets it done. And what you just said reminded me of that. Do you recall that movie?
 
 [02:04:10] James McCanney:  
 No, I did not see it. It was probably one of the where Bruce Willis saves the world with it.

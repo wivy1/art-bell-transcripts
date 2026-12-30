@@ -1414,7 +1414,7 @@ Well, I think there's two possibilities. Either we're simply under surveillance,
 What they would think of as an infestation,
 
 [01:23:16] David Darling:  
-Infestation, right? So, what kind of like a virus that might infect the galaxy, or it may be a phase, and I think this is perhaps the case that all technological civilizations go through, and maybe elder ones give a helping hand to get you through it. So, yeah, it could go either way, I guess. I mean, what do I know? But I think I can see both possibilities,
+Infestation, right? So, we're kind of like a virus that might infect the galaxy, or it may be a phase, and I think this is perhaps the case that all technological civilizations go through, and maybe elder ones give a helping hand to get you through it. So, yeah, it could go either way, I guess. I mean, what do I know? But I think I can see both possibilities,
 
 [01:23:36] Art Bell:  
 You know. But either way, you think we're not very far from going off the cliff, or having somebody intervene and saying, "Oh, you're about to go off a cliff here." Either way, we're within a couple of centuries of that.

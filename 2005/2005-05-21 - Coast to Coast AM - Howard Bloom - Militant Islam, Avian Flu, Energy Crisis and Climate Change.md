@@ -1446,7 +1446,7 @@ And me too. I have it all over the place. Well, the fact is, there's something c
 Indeed,
 
 [02:09:24] Howard Bloom:  
-23 labor unions, the AFL-CIO, again another traditional enemy of technology, and of the majority of the environmental organizations in the United States. And what have they suddenly put all of their weight behind? The advancement of technological solutions, everything from hydrogen powered cars to trains, and to see that happening in the environmental community is a blessing. That is a blessing. So if they continue to do this, if they're able to turn that into a platform, in the next election, that would be superb. They get my vote.
+23 labor unions, the AFL-CIO, again another traditional enemy of technology, and of the majority of the environmental organizations in the United States. And what have they suddenly put all of their weight behind? The advancement of technological solutions, everything from hydrogen powered cars to maglev trains, and to see that happening in the environmental community is a blessing. That is a blessing. So if they continue to do this, if they're able to turn that into a platform, in the next election, that would be superb. They get my vote.
 
 [02:10:01] Art Bell:  
 All right. Now, when we get back, we're about to take break here at the top of the hour. When we get back, I want to open up the phone lines, and I have this feeling it's going to be a very interesting ride over the next hour. All right. So gear up, grab a cup of coffee because you're going to need it. Stay right there, Howard. I'm Art Bell.
