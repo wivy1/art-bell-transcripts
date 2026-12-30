@@ -1067,10 +1067,10 @@ Well, sure. It's not so different from what happened to our world in times past,
 Okay.
 
 [01:33:27] Charles Shults III:  
-It was a snapshot of our world from years.
+It was a snapshot of our world from years ago.
 
 [01:33:29] Art Bell:  
-Oh, okay, okay. Well, if you've got that much, that's still incredible. I mean, that means that there was early life on Mars, just like there was early life here. That's exactly what it means. Now, that means really a lot more, Sir Charles, because that news would rock lots and lots of very religious folks out there who think that the life created here on Earth is unique, singular. There is no life anywhere else. God only did it here, cause it says that in the Bible. Virtually.
+Okie dokie. Well, if you've got that much, that's still incredible. I mean, that means that there was early life on Mars, just like there was early life here. That's exactly what it means. Now, that means really a lot more, Sir Charles, because that news would rock lots and lots of very religious folks out there who think that the life created here on Earth is unique, singular. There is no life anywhere else. God only did it here, cause it says that in the Bible. Virtually.
 
 [01:34:13] Charles Shults III:  
 Well, I, you know, I really don't think it says that. I'm a Christian myself, and I don't see a dichotomy between science and religion. It depends greatly on your interpretation of what you read.

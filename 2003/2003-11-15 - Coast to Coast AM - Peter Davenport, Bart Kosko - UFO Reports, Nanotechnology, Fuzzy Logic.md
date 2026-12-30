@@ -827,7 +827,7 @@ That's right.
 I wonder if they'll. Do you think that name, by the way, will stick to most products that get developed from this technology? A Nano this, a Nano that.
 
 [01:44:01] Bart Kosko:  
-Given the evidence and the success of the word micro, that's micro devices.
+Given the evidence of the success of the word micro, that's micro devices.
 
 [01:44:05] Art Bell:  
 Yeah,
