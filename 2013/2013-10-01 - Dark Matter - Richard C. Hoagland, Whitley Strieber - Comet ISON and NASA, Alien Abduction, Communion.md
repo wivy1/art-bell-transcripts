@@ -620,13 +620,13 @@ Okay, that was seen in 1957 in a comet called Markov. Google comet Markov 1957, 
 Okay.
 
 [00:52:26] Richard C. Hoagland:  
-Illusion. Because the dust is. It's kind of remember the McNaught image several images up showing those beautiful striations.
+Illusion. Because the dust is. It's kind of remember the McNaught image several images up showing those beautiful striations?
 
 [00:52:34] Art Bell:  
 I do.
 
 [00:52:34] Richard C. Hoagland:  
-Get that scene sideways projected ahead of the comet visually from our geometric angle.
+It's that scene sideways projected ahead of the comet visually from our geometric angle.
 
 [00:52:40] Art Bell:  
 Okay, so we've got to wrap up.
