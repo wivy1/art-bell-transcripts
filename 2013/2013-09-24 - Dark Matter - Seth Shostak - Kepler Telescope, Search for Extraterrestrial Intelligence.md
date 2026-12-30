@@ -1299,7 +1299,7 @@ Fine. Go ahead, sir.
 I actually have two questions, one for each of you. Seth, y'all were talking about comets a little earlier in the show, and I was wanting to know if there is one close that we're possibly going to be able to see soon, and if it's if there's one heading towards us.
 
 [02:16:47] Seth Shostak:  
-I'm sorry, I didn't quite get it. If there was,
+I'm sorry, I didn't quite—if there was,
 
 [02:16:49] Art Bell:  
 I didn't get it either. You're asking if there's one headed towards us, would we see it or what?
