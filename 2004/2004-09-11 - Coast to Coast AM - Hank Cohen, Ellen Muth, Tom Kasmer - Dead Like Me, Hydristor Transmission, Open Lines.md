@@ -1609,7 +1609,7 @@ How hard would that be to put a radio transmitter up on top of another planet or
 I don't know. You're right though when you say they're sort of throwing everything up, every red herring they can about what else it might be. But then, then if you read the stories, at the same time they say, you know, but it might be. They're saying that it might be.
 
 [01:34:45] Caller 7 (Steve):  
-And they've been listening to it for a year and a half or something.
+And they've been listening to it for a year and a half or something?
 
 [01:34:48] Art Bell:  
 Yeah, I know. And word would get out right away, huh?
