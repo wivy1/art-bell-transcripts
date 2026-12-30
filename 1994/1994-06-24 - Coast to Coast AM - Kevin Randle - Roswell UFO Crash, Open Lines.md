@@ -1041,10 +1041,10 @@ You mean you were in Roswell and actually saw it?
 No, I was actually in Phoenix.
 
 [01:10:46] Art Bell:  
-You were in Phoenix? See that that flash from Phoenix?
+You were in Phoenix?
 
-[01:10:48] Caller 11 (Roy):  
-Oh yes.
+[01:10:47] Caller 11 (Roy):  
+See that that flash from Phoenix? Oh yes.
 
 [01:10:48] Art Bell:  
 Oh, no kidding.
