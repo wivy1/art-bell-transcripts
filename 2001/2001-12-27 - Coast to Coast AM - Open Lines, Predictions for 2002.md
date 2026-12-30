@@ -2992,7 +2992,7 @@ A blonde joke. No, I stopped taking blonde jokes some time ago. East of the Rock
 Hi, this is Jeff.
 
 [02:44:50] Art Bell:  
-Joe.
+Joe?
 
 [02:44:51] Caller 42 (Jeff):  
 Jeff.
@@ -3004,7 +3004,7 @@ Jeff. Okay, Jeff, where are you?
 Ah, east.
 
 [02:44:57] Art Bell:  
-East. All right.
+East? All right.
 
 [02:44:58] Caller 42 (Jeff):  
 I can't really say.
@@ -3013,7 +3013,7 @@ I can't really say.
 I see.
 
 [02:45:02] Caller 42 (Jeff):  
-This next year.
+This next year?
 
 [02:45:03] Art Bell:  
 Yes.

@@ -530,7 +530,7 @@ All right, let's move away from that. Enough plugging into the movie, even thoug
 The speed of gravity, we think, is the speed of light.
 
 [00:51:18] Art Bell:  
-We think or we know.
+We think or we know?
 
 [00:51:20] Michio Kaku:  
 Well, that's one of the reasons why NASA sent a $700 million Gravity Probe B into outer space just last month. It's one of the most expensive space probes that NASA has ever sent, a robotic space probe into outer space, and it will try to test once and for all Einstein's theory of general relativity, the foundation of modern cosmology, the foundation of black hole research. We want to nail it to the wall, and this is big business now. You know, trying to confirm Einstein's theory.
