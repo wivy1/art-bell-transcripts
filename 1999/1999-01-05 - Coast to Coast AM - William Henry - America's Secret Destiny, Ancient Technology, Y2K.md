@@ -2235,10 +2235,10 @@ Yeah, but what I'm thinking is perhaps these beings that are considered gods or 
 It's a big cosmic egg.
 
 [02:32:43] Caller 12:  
-Have you factored into that into your?
+Have you factored into that into your thought?
 
 [02:32:46] William Henry:  
-Oh, absolutely. And you know, I have a problem reaching that far into my imagination to grasp that. Perhaps in the coming years, we'll be able to find the stories and the ideas that will unlock those parts of our brain that can think on those immense levels, but for me, it's a little bit scary to think on the scale of 450 billion galaxies out there. The picture that emerges from these ancient texts is that there's hallways, there's holes drilled in space linking these galaxies, and that if we can find the map, then we can travel amongst these 450 billion galaxies. I mean, I have a sometimes deciding which shopping mall to go to.
+Oh, absolutely. And you know, I have a problem reaching that far into my imagination to grasp that. Perhaps in the coming years, we'll be able to find the stories and the ideas that will unlock those parts of our brain that can think on those immense levels, but for me, it's a little bit scary to think on the scale of 450 billion galaxies out there. The picture that emerges from these ancient texts is that there's hallways, there's holes drilled in space linking these galaxies, and that if we can find the map, then we can travel amongst these 450 billion galaxies. I mean, I have a tough time sometimes deciding which shopping mall to go to.
 
 [02:33:22] Caller 12:  
 Are you talking wormholes?
