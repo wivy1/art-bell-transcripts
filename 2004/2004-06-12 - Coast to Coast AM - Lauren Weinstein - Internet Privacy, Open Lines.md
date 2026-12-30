@@ -953,7 +953,7 @@ It's funny about that.
 Is it?
 
 [01:19:35] Lauren Weinstein:  
-Because VeriSign actually operates in a vested situation because they were chosen for this? They were originally part of a company; they had to do with a company called Network Solutions, and VeriSign bought them.
+Because VeriSign actually operates in a vested situation because they were chosen for this. They were originally part of a company; they had to do with a company called Network Solutions, and VeriSign bought them.
 
 [01:19:46] Art Bell:  
 Yes.
