@@ -2843,7 +2843,7 @@ Uh, I-
 It tells me a lot about the archaeologists.
 
 [02:31:45] Art Bell:  
-It was in the Seattle Times, sir. It was about the age of man in Australia. They seem to have found evidence of modern man estimated to be about 176,000 years old.
+It was in the Seattle Times, sir, and it was about the age of man in Australia. They seem to have found evidence of modern man estimated to be about 176,000 years old.
 
 [02:31:56] Caller 36:  
 Why would they want to be in an uproar? Wouldn't that make them happy? Isn't that their job?
