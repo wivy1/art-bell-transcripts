@@ -709,7 +709,7 @@ But that's not a typical Bigfoot.
 Okay, okay, I understand. He's a gentle, beautiful creature. This will serve a dual purpose, Mike. This is reported by a very- a person close to me that many of you in the audience know to be the sound of a Bigfoot. It will also help you to understand whether you think Bigfoot is gentle or not. This comes to me via Linda Moulton Howe, and it also serves to check and see that all of you are still awake out there. This is the actual recorded sound of a real Bigfoot. All right, so if you were asleep, welcome back. Glad to have you back. Well, what woke you up was the sound of a Bigfoot, and if in real life that woke you up, and you're still alive, then fine. So, Mike, have you heard that sound before?
 
 [00:56:26] Michael Rugg:  
-Yes, I have. We had occasionally recorded something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
+Yes, I have. We had occasion to record something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
 
 [00:56:45] Art Bell:  
 There you've got it.
