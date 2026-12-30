@@ -1293,7 +1293,7 @@ Oh, they are.
 [01:40:18] Caller 30 (Don):  
 Yeah, I. What I did, Artie's. Oh, the caller earlier who said you were a national treasure.
 
-You Remember that?
+Do you remember that?
 
 [01:40:26] Art Bell:  
 Yes, sir.

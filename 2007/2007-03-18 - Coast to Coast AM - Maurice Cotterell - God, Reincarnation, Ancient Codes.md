@@ -100,7 +100,7 @@ Thank you. It was a great honor.
 Yes, and I'm, I was still waiting for like an autographed picture from you.
 
 [00:25:49] Art Bell:  
-Oh, you were.
+Oh, you were?
 
 [00:25:50] Caller 3:  
 Yes, I've been trying for months to get one.
