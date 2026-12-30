@@ -1705,8 +1705,14 @@ Yeah. Well, I've been listening to your and there's lots of news about this UFO 
 [01:51:53] Art Bell:  
 So even if you were to see one, you wouldn't believe it.
 
-[01:51:58] Caller 21:  
-Yeah, I think that would. I reject what I see. What yes, what you call a doubting Thomas, I guess. What flew over was probably a prank by some engineer students or something, you know.
+[01:51:55] Caller 21:  
+Yeah, I think that would-
+
+[01:51:58] Art Bell:  
+I reject what I see.
+
+[01:52:00] Caller 21:  
+What yes, what you call a doubting Thomas, I guess. What flew over was probably a prank by some engineer students or something, you know.
 
 [01:52:12] Art Bell:  
 Pretty good prank, I'd say.
