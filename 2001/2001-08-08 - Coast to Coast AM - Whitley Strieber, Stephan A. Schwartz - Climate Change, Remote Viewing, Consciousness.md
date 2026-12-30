@@ -1756,7 +1756,7 @@ I think you're going to see an incorporation of the thing about remote viewing i
 Yes,
 
 [02:48:49] Stephan A. Schwartz:  
-And I think you're going to see increasingly adaptations of remote viewing within the next 10 to 15 years. I mean, the very fact that you have as much programming about remote viewing as you do, and that people clearly are interested in it, shows you that there is a change occurring in the collective. What we started with at the beginning of this, there is a shift that is going on. I mean, when we started doing remote viewing research, when I first got into it, which is back in the late '60s, early '70s, I mean, there were like five people you could talk to about this. You know, now you've got so many people. You crashed my website, so, is a shift that is taking place. It's not necessarily going to look like the psychic, you know, woo-woo kind of psyche.
+And I think you're going to see increasingly adaptations of remote viewing within the next 10 to 15 years. I mean, the very fact that you have as much programming about remote viewing as you do, and that people clearly are interested in it, shows you that there is a change occurring in the collective. What we started with at the beginning of this, there is a shift that is going on. I mean, when we started doing remote viewing research, when I first got into it, which is back in the late '60s, early '70s, I mean, there were like five people you could talk to about this. You know, now you've got so many people. You crashed my website. So there is a shift that is taking place. It's not necessarily going to look like the psychic, you know, woo-woo kind of psyche.
 
 [02:49:40] Art Bell:  
 Sure.

@@ -434,7 +434,7 @@ Well, yes, it was in connection with a conference we had here in California, and
 Well, Sir Arthur has been making some incredible statements about what he calls large life on Mars. And now it's hard to know whether he means past or present, but it sounds like he means present. He's almost in a fight with NASA about it all, what's going on? Do you know anything about that?
 
 [00:27:48] Seth Shostak:  
-I don't know any more than what you just said because he said the same to us. He said there's some very intriguing photos that look like large life. Yeah, we haven't been able to track down the photos or quite understand what it is that he's talking about there. And you know, brother,
+I don't know any more than what you just said because he said the same to us. He said there's some very intriguing photos that look like large life. Yeah, we haven't been able to track down the photos or quite understand what it is that he's talking about there. And, you know, I’m rather-
 
 [00:28:01] Art Bell:  
 Well, I can help you out with the photos.
