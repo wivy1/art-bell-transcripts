@@ -1280,7 +1280,7 @@ I don't actually.
 You don't?
 
 [02:02:12] Richard Massey:  
-That's something that I've never actually been into.
+I've never actually been into.
 
 [02:02:15] Art Bell:  
 Well, that's very interesting. In other words, there is no telescope you could run out and buy that would be in any way satisfy you.
