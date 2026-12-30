@@ -322,7 +322,7 @@ Yes,
 I am tickled pink to talk to you. I'd like to talk to you about the Pan Am flying boats. I wondered if Pan Am flying boats could fly again. There's a seaplane ramp here at Coast Guard Station. It goes back 70 years, and we need to save it. And I wondered if you'd take an interest in trying to save the flying boats. The engines, technology is there. The four seaplane ramps still exist. One in San Francisco. One in San Diego.
 
 [00:40:09] Art Bell:  
-You want to save them for what? Historical reasons.
+You want to save them for what? Historical reasons?
 
 [00:40:12] Caller 4 (Ron):  
 Yes, sir. But they can be rebuilt again. The engines and the sites need to have historical designations, and we need to save a little bit of history. San Diego's harbor is just incredible. We have the largest aviation history anywhere in the country, yet it's been forgotten. 20 years before the Wright brothers, John J. Montgomery was flying gliders. From
