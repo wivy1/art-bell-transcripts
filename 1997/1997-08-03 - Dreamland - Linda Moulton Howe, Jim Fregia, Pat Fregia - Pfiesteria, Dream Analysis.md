@@ -995,7 +995,7 @@ Percentage-wise, that would be tough.
 Do we have more literal dreams, or do we have more metaphoric dreams?
 
 [01:47:01] Pat Fregia:  
-We have many more metaphoric dreams. Most of the time, our dreams come to us. I think this is where Carl Jung was so good. Most of the time, our dreams come to us in symbols, and there are universal symbols, and that's one thing that Gucaci was so valuable for in helping us to identify these universal symbols. But it's very important also that we identify our personal symbols. For you, Art, electronics are a personal symbol. And when you received anything with electronics in it would be vastly different for you than it would be for this lady from Alaska. Whereas,
+We have many more metaphoric dreams. Most of the time, our dreams come to us. I think this is where Carl Jung was so good. Most of the time, our dreams come to us in symbols, and there are universal symbols, and that's one thing that Edgar Cayce was so valuable for in helping us to identify these universal symbols. But it's very important also that we identify our personal symbols. For you, Art, electronics are a personal symbol. And when you received anything with electronics in it would be vastly different for you than it would be for this lady from Alaska. Whereas,
 
 [01:47:40] Jim Fregia:  
 You know, I think it depends also on the individual. I seem to have more literal dreams. Most of my dreams are just what they are. And Pat has dreams that require deep interpretation. I think it's just the kind of personality rather than anything else. But most people do have the symbolic dreams.
