@@ -2072,7 +2072,7 @@ That's right.
 So who knows what he's got?
 
 [02:45:48] Richard C. Hoagland:  
-Well, during the STS-80 mission, we know that the crew, while the incredible things that I brought that video down and showed you there in Pahrump, was going on outside. Inside the astronauts, we actually have a timeline. We know what they were doing. They were screwing bolts and nuts into a big metal plate with some kind of electric drill, in the mid deck of the shuttle. Nobody was looking out the windows, and everything that was captured on those cameras was being done by remote control from Houston.
+Well, during the STS-80 mission, we know that the crew, while the incredible things that I brought that video down and showed you there in Pahrump, was going on outside, inside, the astronauts, we actually have a timeline. We know what they were doing. They were screwing bolts and nuts into a big metal plate with some kind of electric drill, in the mid deck of the shuttle. Nobody was looking out the windows, and everything that was captured on those cameras was being done by remote control from Houston.
 
 [02:46:22] Art Bell:  
 By the way, Richard, maybe you can help me out here. I asked you when you brought the STS-80 stuff to me. You may recall. I said, "Man, we ought to get this on the web." And there were certain reasons then not to do it. Why can't we make up an MPEG of the STS-80 video, or one certainly exists somewhere, and get it up for people?
