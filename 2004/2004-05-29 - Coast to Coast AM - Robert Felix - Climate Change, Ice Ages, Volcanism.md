@@ -2375,7 +2375,7 @@ That's incredible. Well, it's obvious that you really feel what you write about,
 I am totally a believer, and you know this has been since 1991, and I'm more convinced now than ever.
 
 [02:50:34] Art Bell:  
-Uh huh. Well, if we could just I don't know who you appeal to NASA perhaps I mean NASA does large scale climate studies. Could you appeal to NASA to take these things into account? They influence a lot of the computer models.
+Uh huh. Well, if we could just- I don't know who you appeal to, NASA perhaps. I mean, NASA does large scale climate studies. Could you appeal to NASA to take these things into account? They influence a lot of the computer models.
 
 [02:50:53] Robert Felix:  
 A big one that I'm appealing to is it would be so simple during the next El Nino to take a submersible down and look at the source of the heat. Where is the heat coming from that causes El Nino?
