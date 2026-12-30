@@ -413,13 +413,13 @@ That's going to collapse. You might as well pull out your stocks because Silicon
 So it could be like the Pentium 8000, and that would be it.
 
 [00:26:52] Michio Kaku:  
-That would be it. Now the reason is, by that point, we will be etching on molecules of silicon, and silicon cannot be used as transistors at the molecular level. Silicon is leaky at the molecular level. Electrons do not stay in wires; they leak, they short circuit. So everything short circuits. Once components become so small that you're now having transistors the size of molecules. A Pentium chip, for example, that you have on your desk,
+That would be it. Now the reason is, by that point, we will be etching on molecules of silicon, and silicon cannot be used as transistors at the molecular level. Silicon is leaky at the molecular level. Electrons do not stay in wires; they leak, they short circuit. So everything short circuits once components become so small that you're now having transistors the size of molecules. A Pentium chip, for example, that you have on your desk,
 
 [00:27:20] Art Bell:  
 Yes,
 
 [00:27:20] Michio Kaku:  
-Has a layer of silicon about twenty atoms across. That's the smallest layer in your Pentium chip on your desktop. Twenty atoms across.
+Has a layer of silicon about twenty atoms across. That's the smallest layer in your Pentium chip on your desktop, about twenty atoms across.
 
 [00:27:29] Art Bell:  
 Okay.
