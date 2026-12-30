@@ -621,7 +621,7 @@ He's up. He's up in Boston. I'll get you.
 Believe me, I will be back on the Art Bell show with whatever I get from Charlie.
 
 [00:57:10] Richard C. Hoagland:  
-Well, now, is this investigation going to go all the way to Congress and say, "Believe me, this is why this film thing is so critical"?
+Well, now, is this investigation going to go all the way to Congress and Senate? Believe me, this is why this film thing is so critical.
 
 [00:57:16] James Collier:  
 Right, and I know. And everything I look for as an investigative reporter has a very interesting way of disappearing in smoke. But let me ask you a question. You said this film was so sensitive.
