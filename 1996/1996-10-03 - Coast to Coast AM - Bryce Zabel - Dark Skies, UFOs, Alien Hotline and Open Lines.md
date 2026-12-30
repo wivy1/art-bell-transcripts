@@ -689,7 +689,7 @@ Hey, Bryce, got a question for you here. Unfortunately, on the, as you know, on 
 Coincidence?
 
 [00:47:30] Caller 2:  
-I yeah, I don't know. Nonetheless, I'm wondering: is it possible that they're going to rerun the premiere, or can there some way I can get a copy of it on videotape? And got a nice little gag for you here if you want to hear about it.
+I yeah, I don't know. Nonetheless, I'm wondering: is it possible that they're going to rerun the premiere, or is there some way I can get a copy of it on videotape? And got a nice little gag for you here if you want to hear about it.
 
 [00:47:42] Bryce Zabel:  
 Yeah, let me answer those first. First, I think that they will re air probably not only the pilot but the first episode because they're really kind of linked episodes. I believe that that will be one of the first things NBC would want to do is to re air those when they can to kind of give people who missed them a chance to see them, so I think you'll get a chance to see them on the air. If you want tapes, I don't actually have anything to offer there. However, I will say the internet has a lot of news groups that have got people who have made tapes who might help you out there.

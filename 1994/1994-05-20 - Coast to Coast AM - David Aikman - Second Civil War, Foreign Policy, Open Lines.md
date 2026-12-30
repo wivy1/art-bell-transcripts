@@ -189,7 +189,7 @@ We know what the consequences would be.
 Yes, and so there is that aspect. Then there is the financial aspect. I believe this country is headed towards some sort of a fall off the cliff somewhere down the line economically if we don't begin really doing something about the debt. And we have reduced, of course, the percentage of growth of the deficit. But people don't really understand. We're just reducing the growth of it, and perhaps pushing the date back a little bit by which collapse would occur. But we have not yet solved the problem by a long shot.
 
 [00:14:48] David Aikman:  
-Well, you're absolutely right, Art. And of course, many quite sober people-not talking about novelists or screenplay writers here-have written books suggesting that the entire economic edifice very very vulnerable to something like a collapse in the Japanese banking system or the Japanese stock market, which would have a ripple effect across the entire globe.
+Well, you're absolutely right, Art. And of course, many quite sober people-not talking about novelists or screenplay writers here-have written books suggesting that the entire economic edifice is very very vulnerable to something like a collapse in the Japanese banking system or the Japanese stock market, which would have a ripple effect across the entire globe.
 
 [00:15:10] Art Bell:  
 Well, precisely. All right, and now your book. I'm curious. You decided to begin your book, and we won't tell them really about your book, right? But you did decide to begin your book in effect after the first fighting or the actual civil war had occurred.
