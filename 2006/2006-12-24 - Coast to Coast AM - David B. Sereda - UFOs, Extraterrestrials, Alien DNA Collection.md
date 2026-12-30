@@ -796,10 +796,7 @@ So let's do exactly that. Let's go to wildcard line one, Blair in Sedona. You're
 Blair, Merry Christmas, Art. Merry Christmas, David.
 
 [01:43:49] David B. Sereda:  
-Merry Christmas.
-
-[01:43:49] Art Bell:  
-Hey, Blair, how do you do that? How do you get on just like that?
+Merry Christmas. Hey, Blair, how do you do that? How do you get on just like that?
 
 [01:43:52] Caller 8 (Blair):  
 I have a mentor by the name of Dr. James Martin Peebles about four years ago that basically had me relax into it as long as it was for the benefit of the many rather than the few. David,
