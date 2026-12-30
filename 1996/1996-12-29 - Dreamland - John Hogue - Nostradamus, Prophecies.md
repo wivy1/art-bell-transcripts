@@ -122,7 +122,7 @@ And yet we fight these things. I can imagine in earlier days, for example, the w
 Yes, I'm underneath it right now. There you are.
 
 [00:18:05] Art Bell:  
-Where is it? You are, John.
+Where is it you are, John?
 
 [00:18:06] John Hogue:  
 I'm in Seattle.
@@ -131,7 +131,7 @@ I'm in Seattle.
 Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has been.
 
 [00:18:17] John Hogue:  
-I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like 2 feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
+I've never seen it this way. People who've lived there their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like 2 feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
 And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly plagues.
