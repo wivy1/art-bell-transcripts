@@ -494,7 +494,7 @@ And he's preparing a paper, a technical paper on this, we'll publish later in th
 Yeah,
 
 [00:25:32] Richard C. Hoagland:  
-It just takes long.
+It just takes longer.
 
 [00:25:32] Art Bell:  
 I understand the workload must be incredible.
