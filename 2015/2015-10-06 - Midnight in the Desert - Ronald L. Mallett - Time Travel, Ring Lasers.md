@@ -525,7 +525,7 @@ Here I am, and Professor Ronald Mallett is my guest, and I'm going to make a lea
 Yes, but not quite the way in which you think, and not possibly. You know, we have to be concerned because
 
 [01:17:25] Art Bell:  
-Not concerned. I'm just wondering.
+I'm not concerned. I'm just wondering.
 
 [01:17:27] Ronald L. Mallett:  
 Oh no, but what I'm the reason why I'm saying concerned is, and you'll see why. What I mean by that. Remember what I was saying about the grandfather paradox?

@@ -1325,7 +1325,7 @@ And we buy some stuff. Well, anyway, we left at. There's like this midnight madn
 Yeah. Okay.
 
 [00:57:50] Caller 29:  
-We were driving down the highway, and the headlights are on, and we're going down the road here, and we spot something there, and there's like eyes gleaming, and we thought it was deer, because there's lots of deer around the area.
+We were driving down the highway, and the headlights are on, and we're going down the road here, and we spot something there, and there was like eyes gleaming, and we thought it was deer, because there's lots of deer around the area.
 
 [00:58:07] Art Bell:  
 Glowing, glowing eyes.
@@ -1669,7 +1669,7 @@ So I got downtown and I looked at my little timesheet of what time the performan
 Sure.
 
 [01:09:55] Caller 42 (Reverend):  
-Then I started walking. You know, right as it hit three, I started walking, and then as I'm just about getting there, I realize that the call time was supposed to be one hour before the performance. So I'm actually like 15 minutes late at this point into the performance.
+Then I started walking. You know, right as it hit three, I started walking, and then as I'm just about getting there, I realized that the call time was supposed to be one hour before the performance. So I'm actually like 15 minutes late at this point into the performance.
 
 [01:10:10] Art Bell:  
 Right.
@@ -1681,7 +1681,7 @@ I started to panic, and I'm starting to think up of excuses to tell the stage ma
 Yeah, I know how that works. Yeah, believe me, I know.
 
 [01:10:22] Caller 42 (Reverend):  
-So, and then you know, see, I was pretty irresponsible as a kid. You know, so I've been late a couple times before, and I'm walking along, and I'm trying to think of some excuse, and I'm thinking of my stage manager's reaction. When I remember last week, she had said something, or I had made a send excuse, and she said, "Yeah, sure you did." Right. And I was thinking of that. Now, keep in mind, this is the theater is at the science museum, so at this point in the day, there are school buses lined up with kids taking field trips, right?
+So, and then you know, see, I was pretty irresponsible as a kid. You know, so I've been late a couple times before, and I'm walking along, and I'm trying to think of some excuse, and I'm thinking of my stage manager's reaction. And I remember last week, she had said something, or I had made a send excuse, and she said, "Yeah, sure you did." Right. And I was thinking of that. Now, keep in mind, this is the theater is at the science museum, so at this point in the day, there are school buses lined up with kids taking field trips, right?
 
 [01:10:51] Art Bell:  
 Right.
