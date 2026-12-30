@@ -2002,7 +2002,7 @@ All right. In other words, whether he's looked at similar things?
 Yeah.
 
 [03:18:19] Russell Targ:  
-Well, I'm of course a facilitator and not a psychic. My concern with Ed Dames is that his psychic operation and the people I've talked to say they're 100% accurate, but I've never seen any data from them about their psychic predictions at all. And in my experience, even with the very best remote viewers that we know of, we don't have anything like 100% accuracy. If we had 100% accuracy, then by now we'd have figured out how this all works. We tend to get two thirds of the time we can match up what a person says, and only about a quarter of the time do we have the photographic accuracy that makes remote viewing so exciting.
+Well, I'm of course a facilitator and not a psychic. My concern with Ed Dames is that his PSI TECH operation and the people I've talked to say they're 100% accurate, but I've never seen any data from them about their psychic predictions at all. And in my experience, even with the very best remote viewers that we know of, we don't have anything like 100% accuracy. If we had 100% accuracy, then by now we'd have figured out how this all works. We tend to get two thirds of the time we can match up what a person says, and only about a quarter of the time do we have the photographic accuracy that makes remote viewing so exciting.
 
 [03:19:06] Art Bell:  
 When you use a team of remote viewers independently working on the same thing, and you come up with a similar result in a very high percentage of those that you're tasking, does the percentage of accuracy rise?

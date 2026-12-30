@@ -172,7 +172,7 @@ No, I've never actually had any warnings. I had a funny thing happen to me when 
 Oh!
 
 [00:16:34] Chris Carter:  
-And well, we weren't even on the air then, so they didn't know I was just some you know upstart Hollywood type. And they, as the show came close to air, probably two weeks from air, the FBI called in a kind of alarming way and said, "Who are you and why are you doing this?" And it was one of those sort of you know instant fears where you think that the ghost of Uri Geller is going to come and shut you down.
+And well, we weren't even on the air then, so they didn't know I was just some you know upstart Hollywood type. And they, as the show came close to air, probably two weeks from air, the FBI called in a kind of alarming way and said, "Who are you and why are you doing this?" And it was one of those sort of you know instant fears where you think that the ghost of J. Edgar Hoover is going to come and shut you down.
 
 [00:17:01] Art Bell:  
 Well, they're not so obvious in the way they work, Chris. They're not so obvious. It can be in a lot more subtle ways. I mean, Harsh Realm is gone, but and we talk about a lot of things about why we think it might be gone, but maybe we don't truly know.

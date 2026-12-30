@@ -17,7 +17,7 @@ Thank you, Art.
 Great to have you back. Listen, Kevin, any sense of what the hell's going on in the world? I mean, we have kids killing kids. We've got schools closing. We've got corn that has been modified that now is going to do in the monarch butterfly. We've got ecological disasters going on all over the place. Something's going on out there beyond the usual. We've got- You said you heard the pilot. I- not the pilot, the first officer that I talked with quite extensively before the top of the hour. There's something going on, Kevin.
 
 [00:03:51] Kevin Ryerson:  
-There is, Art, and people are wondering, like, is there any one single thing that can be done, you know, to put context on, you know, this whole series of events as we sort of like rush towards the millennium?
+There is, Art, and people are wondering, like, if there's any one single thing that can be done, you know, to put context on, you know, this whole series of events as we sort of like rush towards the millennium.
 
 [00:04:06] Art Bell:  
 Right.
@@ -71,7 +71,7 @@ Mm-hmm.
 it began on CNN at the stroke of midnight. Boy, there were more Y2K stories than Carter had little liver pills, and then it just went on and on and on, and then boom, like an axe, somebody cut it all off. Now, does that mean that all the worries are now not worries? Everything has been solved and everything is just spiffy, or does it mean they have concluded that to not exacerbate the problem, it is now time to stop talking about it because those who are going to prepare have already done so, and those who haven't, it's too late?
 
 [00:09:18] Kevin Ryerson:  
-I think it borders on the second perspective. It's very typical of the government that once an issue has defined itself per se, once they begin to realize perhaps the extent of it, they have a tendency to clamp down on the information or try to control the information, and so therefore it's a little bit the classic ostrich effect. If you don't talk about it, maybe it won't be as bad, or it's not really trusting the citizenry's full capacity to simulate the impact of what Y2K and these phenomena may be, and then, quite frankly, be able to do something about it-not within a governmental context, but within an individual context.
+I think it borders on the second perspective. It's very typical of the government that once an issue has defined itself per se, once they begin to realize perhaps the extent of it, they have a tendency to clamp down on the information or try to control the information, and so therefore it's a little bit the classic ostrich effect. If you don't talk about it, maybe it won't be as bad, or it's not really trusting the citizenry's full capacity to simulate the impact of what Y2K and these phenomena may be, and then, quite frankly, be able to do something about it-not within a governmental context, but within an individualist context.
 
 [00:09:57] Art Bell:  
 Well, I think our government also is disinclined to not discuss and talk about something they have no control over. In other words, if something really is going to happen, they can't do anything about it. What good does it do for them to discuss it?
@@ -1127,7 +1127,7 @@ Hello.
 I heard somebody say once, the universe created us, so it can become aware of itself.
 
 [01:35:35] Kevin Ryerson:  
-You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or have an observer, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
+You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or haven't observed it, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
 
 [01:36:09] Caller 7:  
 Are you familiar with the works of Carlos Castaneda?

@@ -20,7 +20,7 @@ Hi.
 Well, this effigy thing, we're going to have to work up another intro because it's kind of wearing a little thin.
 
 [00:04:17] Art Bell:  
-Why I don't usually use effigy. I think I use of hallowed halls and maybe busts in lining the halls or something like that. Effigy is new.
+Well, I don't usually use effigy. I think I use of hallowed halls and maybe busts in lining the halls or something like that. Effigy is new.
 
 [00:04:26] Richard C. Hoagland:  
 Well, I've had feedback from listeners who actually think that you're serious. I'm serious. You know, I was astonished that people can't, you know, see firmly on the webcam, tongue in cheek, but some people can't.
