@@ -863,16 +863,16 @@ Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an ema
 Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than 10 years and lasting several hundred years and going away in less than 10 years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably 12 months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
 
 [01:09:18] Art Bell:  
-Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
+Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows? Or is there any scientific explanation for what occurred?
 
 [01:09:36] Paul Mayewski:  
-You're talking about for the woolly mammoth.
+You're talking about for the woolly mammoth?
 
 [01:09:37] Art Bell:  
 Yes, I am.
 
 [01:09:40] Paul Mayewski:  
-It could very well be an individual event. There could be possibly, some people have suggested, a catastrophic event that occurred, and I it is a very curious thing and I wish I could provide a little bit more help in that end. But our study of climate doesn't necessarily capture every single event. We can go to a different particular time period and find out what the climate was like at that time, but we can't necessarily do it for every place on Earth.
+It could very well be an individual event. There could be possibly, some people have suggested, a catastrophic event that occurred, and it is a very curious thing and I wish I could provide a little bit more help in that end. But our study of climate doesn't necessarily capture every single event. We can go to a different particular time period and find out what the climate was like at that time, but we can't necessarily do it for every place on Earth.
 
 [01:10:09] Art Bell:  
 Can you? Would it be possible to go to Siberia, for example, and take an ice core that would look at that event that would look at that particular time frame?
