@@ -1897,7 +1897,7 @@ I enjoy your show, and I'm looking at the photographs, and I was curious to know
 It's someone's name.
 
 [02:40:33] Caller 17 (Cynthia):  
-It's someone's name.
+It's someone's name?
 
 [02:40:34] Robert Ghost Wolf:  
 Yeah, in a lot of these sites, you know, they when they find out where they are,
