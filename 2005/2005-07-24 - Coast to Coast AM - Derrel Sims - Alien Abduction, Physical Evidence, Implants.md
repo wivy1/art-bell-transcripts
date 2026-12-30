@@ -1076,7 +1076,7 @@ Well, the question is, there's other kinds of light.
 35 seconds, and what I need to know is how you even knew to look with a black light.
 
 [01:14:48] Derrel Sims:  
-I sensed that these entities see in the invisible range, and that's the reason you. It's almost impossible to photograph them because they see your cameras on whenever you set them up, try to catch them.
+I sensed that these entities see in the invisible range, and that's the reason you. It's almost impossible to photograph them because they see your cameras on whenever you set them up.
 
 [01:14:57] Art Bell:  
 So, in other words, you were using an intuitive bit of knowledge.

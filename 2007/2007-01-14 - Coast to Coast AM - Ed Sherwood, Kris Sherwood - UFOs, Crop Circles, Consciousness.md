@@ -449,7 +449,7 @@ That is on our wish list,
 I know.
 
 [00:45:18] Kris Sherwood:  
-Right at the top of the wish list, believe me.
+Right at the top of the wish list.
 
 [00:45:19] Ed Sherwood:  
 Exactly. If there's any entrepreneurs out there that can afford that, we would love it because we have mentioned this to a number of producers around us who have cameras or have just obtained them, and we've said, "Look, you know, we're getting all these sightings. We don't have the best of the best equipment." But so far, no one has really come forward. Except we did have a very interesting offer from MUFON, who asked us if we'd be interested in fixing a permanent camera, a website camera from our location, which I would love to say yes to, because there'd be nothing better than for everyone at home to log on, go online, look at our view, participate in the meditations we've been doing that have preceded many of these sightings, and take part in the meditation at home, and then look at the view we're watching and then see something.

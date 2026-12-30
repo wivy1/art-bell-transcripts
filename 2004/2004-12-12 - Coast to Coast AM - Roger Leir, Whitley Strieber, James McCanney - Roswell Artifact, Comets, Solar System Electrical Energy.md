@@ -1513,7 +1513,7 @@ Right? And there again, now the use of ion engines has been used successfully. W
 The answer is possibly yes.
 
 [01:56:03] James McCanney:  
-Yeah, the answer is possibly yes. Which brings up a whole another scenario. Let's look way into the future to the point where we go out and we start. Say we want Venus to have a moon because we know it'll create a magnetic field there and condition that planet for future life or whatever. We're starting to construct solar systems.
+Yeah, the answer is possibly yes. Which brings up a whole another scenario. Let's look way into the future to the point where we go out and we start. Say we want Venus to have a moon because we know it'll create a magnetic field there and condition that planet for future life or whatever. We're starting to construct—
 
 [01:56:25] Art Bell:  
 Yes, there are those who say that our moon. Is this true or false? By the way, our moon is necessary to life on Earth.
