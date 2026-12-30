@@ -239,7 +239,7 @@ This is really quite out of character for Fife. I've known him for a while, and 
 And unlike the mayor, who you would not characterize as your best friend, you have had a good relationship with the governor, right?
 
 [00:27:28] Frances Barwood:  
-Yes, I have. It's this was really astonishing. Today has been kind of like going on a merry go round, but I've had so many calls from news media across the country, and I've been on radio stations in towns that I've never been to, and then you know to have this announcement on the TV on the news just a little afternoon was very exciting, and I received phone calls from people saying, "This is wonderful, you know he's looking into this, and you know now we'll get to the bottom of it."
+Yes, I have. It's this was really astonishing. Today has been kind of like going on a merry go round, but I've had so many calls from news media across the country, and I've been on radio stations in towns that I've never been to, and then you know to have this announcement on the TV on the news just a little after noon was very exciting, and I received phone calls from people saying, "This is wonderful, you know he's looking into this, and you know now we'll get to the bottom of it."
 
 [00:28:05] Art Bell:  
 And I'm sure you felt the exhilaration of some vindication because here was the governor of the state calling for what you had simply called for and got so much trouble for.
