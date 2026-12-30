@@ -2511,7 +2511,7 @@ Yeah, it would make sense even you know if all your stuff has vanished.
 Well...
 
 [02:29:01] Caller 14:  
-None of your stuff has vanished.
+None of your stuff-
 
 [02:29:02] Michael Marcum:  
 Well, I mean, the changing technology...
