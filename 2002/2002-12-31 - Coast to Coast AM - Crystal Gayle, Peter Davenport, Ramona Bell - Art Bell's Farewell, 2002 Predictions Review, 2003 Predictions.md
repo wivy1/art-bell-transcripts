@@ -1525,10 +1525,10 @@ And that was that the Dallas, you know, the Dallas hockey team, the Dallas Stars
 And what's the name of the team?
 
 [02:14:32] Caller 24 (Mike):  
-Dallas Stars.
+Dallas Stars. Used to be the-
 
-[02:14:33] Art Bell:  
-Used to be the Dallas Stars.
+[02:14:34] Art Bell:  
+Dallas Stars.
 
 [02:14:35] Caller 24 (Mike):  
 Used to be the Minnesota North Stars before they moved down south.
