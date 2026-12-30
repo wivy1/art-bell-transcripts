@@ -1846,7 +1846,7 @@ For some period of time.
 Sure.
 
 [01:41:16] Art Bell:  
-When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right? We didn't get anywhere -
+When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right?
 
 [01:41:30] Harry Braun:  
 Well, they were as high as - it was - gasoline was $2.30 a gallon in some parts of the country.
