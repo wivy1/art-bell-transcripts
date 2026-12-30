@@ -1888,7 +1888,7 @@ Well, we maybe we're going to get...
 I'm sure you thought about. Haven't you thought about how you would react to such a request in the past? You have to know in the back of your mind that it's probable.
 
 [01:47:19] Seth Shostak:  
-Yeah, I don't think. No, I don't think that is probable. But of course, we disagree on that. I have thought about how I'm going to react because I, you know, kind of seen that happen. I might cite again something that we've talked about in the past, and that is that 1997 signal that for well into one day, it was like 16 or 18 hours. That signal looked pretty darn good to us.
+Yeah, I don't think. No, I don't think that is probable. But of course, we disagree on that. I have thought about how I'm going to react because I've, you know, kind of seen that happen. I might cite again something that we've talked about in the past, and that is that 1997 signal that for well into one day, it was like 16 or 18 hours. That signal looked pretty darn good to us.
 
 [01:47:41] Art Bell:  
 Yeah, you probably started thinking about how we're going to handle this, right?
