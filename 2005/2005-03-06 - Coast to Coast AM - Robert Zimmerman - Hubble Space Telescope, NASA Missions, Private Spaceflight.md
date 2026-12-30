@@ -1652,7 +1652,7 @@ This is established bases there to learn the technology to go to Mars, and I thi
 The moon will never belong to any one nation, will it? Will it?
 
 [02:04:42] Robert Zimmerman:  
-Well, no. I let me answer the question. I think that assumption is a mistake. The law, according to the UN, right now is no, no nation can claim territory. But let's be realistic. When the time comes that people are starting to possess territory, that law will people can step out, back out of that law, and countries will start to do it. Secondly, if you start to have a thriving colony on the planet, the colonists are at some point going to say, we don't care what the UN and new Earth countries, decided we want to have our own nation.
+Well, no. I let me answer the question. I think that assumption is a mistake. The law, according to the UN, right now is no, no nation can claim territory. But let's be realistic. When the time comes that people are starting to possess territory, that law will people can step out, back out of that law, and countries will start to do it. Secondly, if you start to have a thriving colony on the planet, the colonists are at some point going to say, "We don't care what the UN and new Earth countries decided. We want to have our own nation."
 
 [02:05:18] Art Bell:  
 Yes.
