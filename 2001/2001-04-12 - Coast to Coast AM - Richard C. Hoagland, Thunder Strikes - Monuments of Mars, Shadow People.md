@@ -389,7 +389,7 @@ There's no mechanics involved. No prints. No paper prints. No darkroom stuff. Th
 This is a monstrous story. Monstrous.
 
 [00:19:35] Richard C. Hoagland:  
-It is huge because either way, it's a huge story. You're absolutely right. The reason I sat on them is because a few nights after I'd found them, that I'm groping with how to bring this out. I got a call from Tom Van Flandern, who, as you know, is the former head of the Mechanics Branch of the Naval Observatory. He did a press conference a few days ago. We can talk about that.
+It is huge because either way, it's a huge story. You're absolutely right. The reason I sat on them is because a few nights after I'd found them, as I'm groping with how to bring this out. I got a call from Tom Van Flandern, who, as you know, is the former head of the Mechanics Branch of the Naval Observatory. He did a press conference a few days ago. We can talk about that.
 
 [00:19:55] Art Bell:  
 Tell you what, we don't have time to develop this properly. Hold on, stay right there. We'll get to why he held these for three years. These are amazing photographs, and he held on to them for three years. So there's got to be a good story here. I'm Art Bell, and this is Coast to Coast AM.
