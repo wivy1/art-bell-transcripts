@@ -756,7 +756,7 @@ I appreciate the story, sir. There's one for you.
 And you hear that quite frequently, especially when they describe the eyes. Of course, it sounds like the classic descriptions of an age manifestation of an angel or something of that type.
 
 [01:09:30] Art Bell:  
-Angels are real.
+Angels are real?
 
 [01:09:32] Michael H. Brown:  
 Oh, I believe so. Yes, they're doing.
