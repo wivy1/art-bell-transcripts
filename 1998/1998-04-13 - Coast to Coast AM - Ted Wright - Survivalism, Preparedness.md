@@ -143,7 +143,7 @@ And you cut me off there. And guess what?
 What?
 
 [00:15:54] Caller 1:  
-I was talking on KVEN prior, and I and then the host came up and said, "Gee, the guy went up the Art Bell and finished this conversation." And then I called in on our local show and finished what I had to say. It was totally dynamite.
+I was talking on KVEN prior, and I and then the host came up and said, "Gee, the guy went up to Art Bell and finished this conversation." And then I called in on our local show and finished what I had to say. It was totally dynamite.
 
 [00:16:09] Art Bell:  
 Oh well, there's nothing bad about that.

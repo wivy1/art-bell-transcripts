@@ -4682,7 +4682,7 @@ Good morning.
 Sunny up in British Columbia.
 
 [03:23:27] Art Bell:  
-Yes,
+Yes, Sunny.
 
 [03:23:28] Caller 57 (Sunny):  
 I talked to the fellow on Mir just a few minutes ago at the last pass.
