@@ -179,10 +179,10 @@ Well, these things are really important to science fiction nuts, and I'm one of 
 Well, that's really great. I mean, it's gratifying to hear that, and I think I mean a lot of attention was placed on these very very specific things. And-
 
 [00:19:19] Art Bell:  
-Who gets the ti-
+Who gets the time?
 
 [00:19:20] Arnold Leibovit:  
-...think at the end of the day, I think the film turns out very well. I think it's - what I call it is I call it an action-adventure film with heart.
+I think at the end of the day, I think the film turns out very well. I think it's - what I call it is I call it an action-adventure film with heart.
 
 [00:19:30] Art Bell:  
 Who gets the time machine?

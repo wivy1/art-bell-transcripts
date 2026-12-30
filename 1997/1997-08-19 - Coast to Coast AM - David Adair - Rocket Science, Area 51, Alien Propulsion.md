@@ -2387,13 +2387,13 @@ Well, actually, that's a very good question. I cannot tell you where to tune. Th
 Oh, and I do, but I don't have a IP provider.
 
 [02:51:43] Art Bell:  
-We'll get an IP provider.
+Well, get an IP provider.
 
 [02:51:44] Caller 9:  
-Is a large clear channel station like WOI, like?
+Is there a large clear channel station like WOI, like?
 
 [02:51:47] Art Bell:  
-Yeah, they're probably as like try 890 Chicago. I bet they come roaring down there.
+Yeah, there probably is. Like, try 890 Chicago. I bet they come roaring down there.
 
 [02:51:52] Caller 9:  
 I'll try it.

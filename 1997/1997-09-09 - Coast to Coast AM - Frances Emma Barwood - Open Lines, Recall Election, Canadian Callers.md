@@ -1796,13 +1796,13 @@ Nope,
 You didn't.
 
 [01:54:36] Caller 21:  
-No, I didn't see.
+No, I didn't see Contact.
 
 [01:54:37] Art Bell:  
 All right. Well, it doesn't matter. You've got real good air there, don't you? In Canada, it's nice and it's cold, and you've got good air, right?
 
 [01:54:46] Caller 21:  
-Well, yeah, north. The southern part's more industrial, and there's sometimes some.
+Well, yeah, up north. The southern part's more industrial, and there's sometimes some.
 
 [01:54:51] Art Bell:  
 Well, sometimes when you get up north, you just good look in the good clear winter sky, and you'll see all those stars up there, zillions and zillions of stars. Those are all suns. Majority of them probably have planets going around them.
