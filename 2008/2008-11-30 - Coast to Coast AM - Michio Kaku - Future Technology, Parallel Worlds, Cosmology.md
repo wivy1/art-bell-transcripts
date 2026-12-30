@@ -1088,7 +1088,7 @@ To get some of the answers that we were hoping to get will be into the new year,
 Probably summer of 2009. That's the latest word from Geneva, Switzerland. A real shame. I was just there in Geneva last month, and when the whole thing was falling apart with this story that was hitting the wire services.
 
 [02:12:01] Art Bell:  
-So you had gone over.
+So you had gone over?
 
 [02:12:02] Michio Kaku:  
 I was in Geneva. I was also in Geneva filming with BBC 2 years ago. I touched the tube, which actually will contain the beam. I actually touched it for the TV camera.
