@@ -1526,7 +1526,7 @@ We've got a link up there too, and your new books are.
 It's a new book for teenagers, Looking Beyond, a Teenagers' Guide to Spirituality, and a book on meditations, 200 meditations. It's a pocket book.
 
 [01:29:35] Art Bell:  
-It's interesting that you would write to teens about the spiritual world because most teens are kind of wrapped up in the material world more than I think older people tend to be. Don't you think that's?
+It's interesting that you would write to teens about the spiritual world because most teens are kind of wrapped up in the material world more than I think older people tend to be. Don't you think that's true?
 
 [01:29:48] James Van Praagh:  
 Oh yeah, I think they need some guidance and some help, and I think we've not been forthright in giving them what they need. The you know we need to be there to help teach them and enlighten them and inspire them, and I don't feel we've done that.
