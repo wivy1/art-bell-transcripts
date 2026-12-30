@@ -506,7 +506,7 @@ And so and of course the wave when it went by then the Earth would careen off in
 Yes.
 
 [00:53:02] Anthony Rizzi:  
-And this wave, what these do these waves are floating all throughout space. And so imagine trying to be on a sea with many, many waves frothing up. Well, you wouldn't find a place to stand to look at the rest of the world.
+And this wave, what these do - these waves are floating all throughout space. And so imagine trying to be on a sea with many, many waves frothing up. Well, you wouldn't find a place to stand to look at the rest of the world.
 
 [00:53:16] Art Bell:  
 Right.
