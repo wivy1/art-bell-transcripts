@@ -233,7 +233,7 @@ Okay, so you're qualifying it now. You're saying that I can use the information.
 Well, I'm saying you know you could.
 
 [00:16:55] Peter Gersten:  
-Well, I don't. I don't. You see, the thing is, we're talking in a vacuum, and I don't really know what it is that I can use or not use. It depends on the agreement between the two parties. If the agreement is not to use the information in any way, shape, or form,
+Well, I don't. I don't. You see, the thing is, we're talking in a vacuum, and I don't really know what it is that I can use and not use. It depends on the agreement between the two parties. If the agreement is not to use the information in any way, shape, or form,
 
 [00:17:09] Art Bell:  
 Yeah. But if you can go down another highway and develop the same information because you know what the destination is, then you know information is power, right?

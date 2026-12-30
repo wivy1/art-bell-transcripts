@@ -1127,7 +1127,7 @@ Good evening. It's always an honor to be on the show. And well, my question was,
 No, I have not, and there's a specific reason. I'm always tempted to go to movies. I'm always tempted to read material, but I've taken the stand 19 years ago, and it holds true today. To avoid reading other material and seeing other movies as much as I want to, so as to not cloud the experiences that I'm having. So everything that I've discussed with you is coming firsthand from the experience.
 
 [02:31:06] Art Bell:  
-Boy, does that ever make sense to me! For that very reason, I don't listen to other talk shows anymore. I don't want to consciously, or worse yet, subconsciously, take anything from anybody else. And I'm sure it's very much the same with you.
+Boy, does that ever make sense to me! For that very reason, I don't listen to other talk show hosts anymore. I don't want to consciously, or worse yet, subconsciously, take anything from anybody else. And I'm sure it's very much the same with you.
 
 [02:31:21] Jim Sparks:  
 Yes, it is.
