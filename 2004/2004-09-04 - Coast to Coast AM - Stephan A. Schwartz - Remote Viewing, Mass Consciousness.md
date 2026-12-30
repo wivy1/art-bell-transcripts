@@ -1967,7 +1967,7 @@ Yeah.
 And there's going to be oceans, and they're going to be planning to navigate them and everything. So the world and the climate is absolutely before our eyes changing, and a lot of people have not grasped that
 
 [02:00:00] Stephan A. Schwartz:  
-It's the 600-pound gorilla. It's my biggest problem with the current administration is that they don't. We are at a place where this reaches a tip point, and once it tips, it's going to be almost impossible to reverse it because the inertia of the system is so immense that once it tips, once it reaches a critical tip point and tips, it's just going to happen. I mean, you know,
+Absolutely. It's the 600-pound gorilla. It's my biggest problem with the current administration is that they don't. We are at a place where this reaches a tip point, and once it tips, it's going to be almost impossible to reverse it because the inertia of the system is so immense that once it tips, once it reaches a critical tip point and tips, it's just going to happen. I mean, you know,
 
 [02:00:25] Art Bell:  
 It's well. That's interesting because that was sort of the contention in Global Superstorm that there is a threshold point, a virtual kind of switch, as you point out, and that when you pass a certain point, events escalate exponentially.

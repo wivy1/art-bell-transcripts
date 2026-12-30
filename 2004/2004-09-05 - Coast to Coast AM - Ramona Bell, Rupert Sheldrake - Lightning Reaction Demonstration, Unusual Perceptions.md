@@ -1180,7 +1180,7 @@ All right, but your own research, you stand by that.
 Oh heavens, yes. I mean, my own experiments are ones that I've done lots of times. They're properly statistically evaluated. They've been through the fire of skeptical scrutiny and criticism and so forth, and they're published in scientific journals. I think these, you know, I think the things I'm talking about, the sense of being stared at, telepathy, etc. I think are pretty well based scientific facts.
 
 [02:16:23] Art Bell:  
-Okay, but after all is said and done, you don't think you're going down, or you do agree that ultimately you're going down a quantum road.
+Okay, but after all is said and done, you don't think you're going down, or you do agree that ultimately you're going down a quantum road?
 
 [02:16:34] Rupert Sheldrake:  
 I think what these things are related to is ultimately quantum theory is the weirdest thing on the market in terms of established science, and what I'm talking about is as weird, if not weirder, than a lot of things in quantum theory from the point of view of conventional science.
