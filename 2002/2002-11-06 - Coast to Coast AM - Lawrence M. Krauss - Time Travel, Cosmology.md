@@ -1148,7 +1148,7 @@ On out to distances of billions of light years away.
 Yes.
 
 [01:35:44] Lawrence M. Krauss:  
-And the amazing thing that we happen to have discovered is that the laws of physics are the same everywhere, and we understand how stars work. And so, if there were incredible new power sources, we would generate. We should be able to see them, if you wish. And the nice thing about the universe is, it's big and it's old. So no matter how crazy something is, if it's not impossible, it happens all the time.
+And the amazing thing that we happen to have discovered is that the laws of physics are the same everywhere, and we understand how stars work. And so, if there were incredible new power sources, we would- We should be able to see them, if you wish. And the nice thing about the universe is, it's big and it's old. So no matter how crazy something is, if it's not impossible, it happens all the time.
 
 [01:36:12] Art Bell:  
 Right. How does this? Let's slide right into the question of whether there's probably life out there or not. Statistically, with what we know about the known universe and the physics of everything you said appears to be the same. Wouldn't that make it pretty? In fact, more likely than not, when you crunch the numbers, that there is going to be life out there, almost definitely, in fact.
