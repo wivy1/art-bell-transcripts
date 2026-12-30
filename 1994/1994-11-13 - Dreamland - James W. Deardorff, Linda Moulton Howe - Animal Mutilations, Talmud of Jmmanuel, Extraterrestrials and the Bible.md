@@ -530,7 +530,7 @@ That differs from the Hindu view he might have come across.
 What did it speak to? What did he speak to with regard to the nature of the soul, again?
 
 [00:39:28] James W. Deardorff:  
-Well, nothing particularly definite, except that it evolves through successive lifetimes and eventually, millions of lifetimes later, apparently will merge back again with the Creation. And thereby the Creation is always receiving new input from evolved souls all over the universe, from which it then evolves too, because it's continually receiving more and more knowledge and wisdom from all these evolved souls that merge with it.
+Well, nothing particularly definite, except that it evolves through successive lifetimes and eventually, zillions of lifetimes later, apparently will merge back again with the Creation. And thereby the Creation is always receiving new input from evolved souls all over the universe, from which it then evolves too, because it's continually receiving more and more knowledge and wisdom from all these evolved souls that merge with it.
 
 [00:40:02] Art Bell:  
 All right. Well, that is as much heresy as we can fit into this hour, Jim.
@@ -1503,7 +1503,7 @@ Good evening. Do you totally disbelieve the teachings of the Bible, and what mad
 All right, good question.
 
 [01:43:26] James W. Deardorff:  
-It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realize that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all, there are hundreds of millions of people that believe just what they're told and their traditions.
+It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realized that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all, there are hundreds of millions of people that believe just what they're told and their traditions.
 
 [01:43:47] Art Bell:  
 Let me rephrase his question, or repeat it rather. Do you totally disbelieve the teachings of the Bible?

@@ -229,7 +229,7 @@ Certainly is. I remember the story about the flight of a Japan Airlines flight b
 They later denied the radar, didn't they?
 
 [00:30:25] George Knapp:  
-Well, I think so, but there are all kinds of pressures can be brought to bear on that thing. So they tried to say that it was planet Venus right off the bat. Before the, oh excuse me, Jupiter, Jupiter, and a Jupiter twice the size of a battleship. Well, that's insulting to the pilots, you know. That's insulting to anyone's common sense that Jupiter does not look like a giant flying walnut. That kind of stuff goes on all the time.
+Well, I think so, but there are all kinds of pressures can be brought to bear on it. They tried to say that it was planet Venus right off the bat. Before the, oh excuse me, Jupiter, Jupiter, and a Jupiter twice the size of a battleship. Well, that's insulting to the pilots, you know. That's insulting to anyone's common sense that Jupiter does not look like a giant flying walnut. That kind of stuff goes on all the time.
 
 [00:30:47] Art Bell:  
 Yeah, after I read this article in the paper that a lady was kind enough to send me, I just was flat angry. I was- my whole face flushed. I was so angry I couldn't believe it.
@@ -563,7 +563,7 @@ Oh well, I mean it really don't bother me what happens. You know I'm starting to
 Uh-huh.
 
 [00:59:16] Caller 1:  
-You know, I think that you know, I'm starting to think that maybe they, you know, they're trying to change our minds in order for these people to take over the universe and do a little at a time because they got plenty of time. It don't mean that it may not happen.
+You know, I think that you know, I'm starting to think that maybe they, you know, they're trying to change our minds in order for these people to take over the universe and do a little at a time because they got plenty of time. It don't mean nothing. It may not happen.
 
 [00:59:30] Art Bell:  
 All right, sir, where are you calling from?

@@ -1200,7 +1200,7 @@ Yeah. Yeah. Well. Well, when I have done my best, not just this time, but in oth
 Now I want to ask a question. How does what you just described, pretty horrible, by the way, construct what we saw in this video?
 
 [01:19:58] Edward A. Dames:  
-That oh, they get it. They're extremely technologically advanced. Are extremely technologically advanced, and I mean I think horrible is anthropocentric. What they probably feel the same way about the way we look. But anyway, very, very, very technological.
+That oh, they get it. They're extremely technologically advanced. Are extremely technologically advanced, and I mean I think horrible is anthropocentrism. What they probably feel the same way about the way we look. But anyway, very, very, very technological.
 
 [01:20:15] Art Bell:  
 We're not flying around their planet; they're flying around ours.
