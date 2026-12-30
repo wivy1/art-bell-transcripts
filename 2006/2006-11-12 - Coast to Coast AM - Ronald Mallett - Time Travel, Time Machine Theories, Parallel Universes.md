@@ -933,7 +933,7 @@ Actually, I got your book, and I used time travel to get it myself. What I did, 
 Oh.
 
 [02:13:25] Caller 11 (Alan):  
-So that brings up a question I got. You're talking about before in the book. You were talking about the de Sitter universe.
+So that brings up a question I got. You're talking about before in the book. You were talking about the de Sitter universe?
 
 [02:13:32] Ronald Mallett:  
 Yes, that's right.
