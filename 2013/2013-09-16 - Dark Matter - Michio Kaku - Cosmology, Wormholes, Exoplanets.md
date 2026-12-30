@@ -1274,7 +1274,7 @@ Good morning, and QRZ, Art.
 Hi there. That's a ham radio thing.
 
 [02:20:59] Caller 2:  
-That's a ham radio thing. It's great to hear you back on this evening. We're member of the fraternity and a member of the International Order of the Crazy. So if you know what that is, you've got one of the crazies on, and another one of my fire brothers told me you were back on, and I am thrilled to hear you back on. It's been great to hear you listen to your first show back on tonight.
+That's a ham radio thing. It's great to hear you back on this evening. We're a member of the fraternity and a member of the International Order of the Crazies. So if you know what that is, you've got one of the crazies on, and another one of my fire brothers told me you were back on, and I am thrilled to hear you back on. It's been great to hear you and listen to your first show back on tonight.
 
 [02:21:21] Art Bell:  
 If I were to guess, you're in a truck, right?
