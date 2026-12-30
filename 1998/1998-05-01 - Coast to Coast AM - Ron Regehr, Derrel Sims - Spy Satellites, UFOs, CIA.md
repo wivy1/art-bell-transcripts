@@ -112,7 +112,7 @@ Oh yeah, it's terrible because I just bought it in February. It's a beautiful 26
 Well, what happened? What are the symptoms?
 
 [00:17:15] Caller 1:  
-All it is the light blinks. The keyboard won't show me any responses. I can't get anything on the monitor. I'm calling tech support in the morning. See, I had to come to work and I couldn't play with it. But I'm not that savvy when it comes to that. So
+All it does is the light blinks. The keyboard won't show me any responses. I can't get anything on the monitor. I'm calling tech support in the morning. See, I had to come to work and I couldn't play with it. But I'm not that savvy when it comes to that. So
 
 [00:17:28] Art Bell:  
 Sounds serious. Scary, doesn't it?

@@ -1750,7 +1750,7 @@ Well, beautiful nowhere.
 Well, yeah. Compared to wherever.
 
 [01:36:23] Art Bell:  
-Well, this time I got compared to my last caller in New York City.
+Well, compared to my last caller in New York City.
 
 [01:36:26] Caller 15 (Larry):  
 Oh well, I didn't hear that call because I'm not near a phone. In order to I'm not near a radio in order to use the phone. I
