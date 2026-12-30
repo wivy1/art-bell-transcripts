@@ -1424,7 +1424,7 @@ You're here. You're here in Pahrump, Nevada, right?
 Yes.
 
 [01:32:50] Art Bell:  
-Yeah. You tell them how cool are the stars from here?
+Yeah. You tell them. How cool are the stars from here?
 
 [01:32:54] Caller 19:  
 They're beautiful. I love the stars at night.
