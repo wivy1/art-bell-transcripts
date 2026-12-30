@@ -1390,10 +1390,10 @@ Wow.
 You can actually pick it up on your radio tonight.
 
 [01:55:28] Art Bell:  
-Wow. Well, I wouldn't be able to discern it, but you're saying that percentage is indeed that hissing sound, yeah.
+Wow. Well, I wouldn't be able to discern it, but you're saying that percentage is indeed...
 
-[01:55:33] Michio Kaku:  
-A good fraction of the hissing sound. Another large fraction comes from Jupiter. Jupiter also causes a lot of disruption of our radio, but the background hissing sound. A lot of it comes from Genesis itself. So again, you don't have to believe in the Big Bang theory, but we have pictures of it, photographs of the explosion, and you can even detect it tonight on your radio.
+[01:55:34] Michio Kaku:  
+That hissing sound. Yeah, a good fraction of the hissing sound. Another large fraction comes from Jupiter. Jupiter also causes a lot of disruption of our radio, but the background hissing sound. A lot of it comes from Genesis itself. So again, you don't have to believe in the Big Bang theory, but we have pictures of it, photographs of the explosion, and you can even detect it tonight on your radio.
 
 [01:55:57] Art Bell:  
 Well, I've not had that experience, but I understand what you're saying. What I have been able to discern is 50 megahertz, 6-meter amateur band. You do a lot of listening there, Professor, waiting for an opening. You know, an E-skip opening or something. But every now and then, you'll just you'll hear this sudden rise in background levels. I mean, 10 or even 15 dB rise, and then all of a sudden, you'll get the news that there's just been a big solar flare. But you heard it first. We'll be right back.
