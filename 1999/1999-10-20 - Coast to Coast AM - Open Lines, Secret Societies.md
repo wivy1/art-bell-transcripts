@@ -3089,7 +3089,7 @@ Okay.
 All right. And include your phone number.
 
 [02:08:17] Caller 21:  
-Okay. And I'm writing a book called Handbook for Humanity, which I've been getting. It's sort of, I guess you could say, it's like if God said, you know, you guys have been hanging out there for a long time. He's messed up a little bit. Maybe I should have given you a little guidebook. Here it is. So that's kind of what it is. And I'll maybe I'll just fax you the first few chapters of that too.
+Okay. And I'm writing a book called Handbook for Humanity, which I've been getting. It's sort of, I guess you could say, it's like if God said, you know, you guys have been hanging out there for a long time. You've messed up a little bit. Maybe I should have given you a little guidebook. Here it is. So that's kind of what it is. And I'll maybe I'll just fax you the first few chapters of that too.
 
 [02:08:42] Art Bell:  
 Well, no, don't do that by fax. That's too many. My machine.
