@@ -846,10 +846,10 @@ Yep, yep, yep, yep.
 No particular reason.
 
 [01:03:00] Art Bell:  
-Beach was whatever. Yep. Okay. So you were told there were UFOs circling the Hollywood area nearly nightly, huh?
+Beach Boys, whatever. Yep. Okay. So you were told there were UFOs circling the Hollywood area nearly nightly, huh?
 
 [01:03:07] Ellen Crystall:  
-Right. I mean that's what we were told. So I said show me. So the first night, people in this apartment complex showed us things in the sky, and I said okay, there are lights in the sky. There's also airplanes. You know, they was too far. But over the next few weeks and ultimately a few months, the lights became bigger and bigger, and all of a sudden we it was a transition from lights to all of a sudden craft, and it was close. It was close enough to see what it was, and at that time it was flying saucers.
+Right. I mean that's what we were told. So I said show me. So the first night, people in this apartment complex showed us things in the sky, and I said okay, there are lights in the sky. There's also airplanes. You know, it was too far. But over the next few weeks and ultimately a few months, the lights became bigger and bigger, and all of a sudden we it was a transition from lights to all of a sudden craft, and it was close. It was close enough to see what it was, and at that time it was flying saucers.
 
 [01:03:43] Art Bell:  
 Well, Ellen, Hollywood is a really populated area.
