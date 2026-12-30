@@ -1331,7 +1331,7 @@ Thank you for the call. Scot-free. Him walking away with that on it stuck to him
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:56] Art Bell:  
-Somebody said, "Well, I didn't let the bee guy get to his whole story. I sure tried. He kept talking about the bee hovering right in front of his face, and something about assimilation. And all I could get out of it is that he's probably now part of the hive mind. He was assimilated. On the first-time caller line, you are on the air. Hello.
+Somebody said, well, I didn't let the bee guy get to his whole story. I sure tried. He kept talking about the bee hovering right in front of his face, and something about assimilation. And all I could get out of it is that he's probably now part of the hive mind. He was assimilated. On the first-time caller line, you are on the air. Hello.
 
 [01:17:22] Caller 18 (Dale):  
 Hey, this is Dale from Idaho.

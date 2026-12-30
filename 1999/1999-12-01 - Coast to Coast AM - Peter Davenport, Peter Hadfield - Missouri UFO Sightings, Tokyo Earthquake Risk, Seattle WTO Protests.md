@@ -734,7 +734,7 @@ We are overdue, and that has meaning to it. It's not an empty phrase. It could h
 I take it that even if you were almost 100% sure that something like this was about to occur. You would remain there in Tokyo, and you would report on this.
 
 [01:12:53] Peter Hadfield:  
-Oh, absolutely. Yeah, I'm. I actually, I had the head of one of the wire services here come to me the other day and said, "Look, we've got to have lunch sometime, and you should tell me what plans I should be implementing for covering this quake, because it's not a question of you know if it's going to happen. It's a question of when. And I have my plans already for coverage, and it possibly involves a boat trip because it's going to be very difficult to get down to the epicenter by land. And those who are prepared will probably cover it best.
+Oh, absolutely. Yeah, I'm. I actually, I had the head of one of the wire services here come to me the other day and said, "Look, we've got to have lunch sometime, and you should tell me what plans I should be implementing for covering this quake, because it's not a question of you know if it's going to happen. It's a question of when." And I have my plans already for coverage, and it possibly involves a boat trip because it's going to be very difficult to get down to the epicenter by land. And those who are prepared will probably cover it best.
 
 [01:13:24] Art Bell:  
 Oh, so you've actually then given it really serious thought. In other words,
