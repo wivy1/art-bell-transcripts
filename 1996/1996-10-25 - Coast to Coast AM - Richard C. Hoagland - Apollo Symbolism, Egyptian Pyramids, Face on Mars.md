@@ -1580,7 +1580,7 @@ Well, this has echoes of an old show.
 It does. At that site, if you had been standing there in your spacesuit in the frigid pre-dawn darkness at 250 below on the moon, with a beautiful full Earth overhead, looking toward the east,
 
 [01:45:40] Art Bell:  
-There would have been Orion at 195.
+There would have been Orion at 19.5.
 
 [01:45:42] Richard C. Hoagland:  
 No, Orion. The ancient Egyptian paradigm, the celestial cosmology, the horizon and the mid heaven or the meridian, are exactly the same three points that are critical in our the hyperdimensional physics. The tangent is at the dawn and setting horizon, and the mid heaven is 90 degrees, which is a key part of the physics. The ancient Egyptian cosmology is a code for the physics itself.

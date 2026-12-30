@@ -615,7 +615,7 @@ When it went through the ring plane of Saturn and the plasma wave experiment fro
 Yes.
 
 [00:31:04] Richard C. Hoagland:  
-Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on our website and are all over the world on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
+Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellites, the physics, and everything, there are two releases that are going to be on Art's website and are all over the world on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
 
 [00:31:35] Art Bell:  
 We have links between my web page and yours, right?
