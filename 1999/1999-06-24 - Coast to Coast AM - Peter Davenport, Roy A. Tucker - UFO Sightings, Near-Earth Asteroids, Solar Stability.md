@@ -1434,7 +1434,7 @@ Basically, it's a complicated world we live in, and the universe. There's so man
 Yeah, I remember the photographs.
 
 [01:34:34] Roy A. Tucker:  
-Terribly complicated, extraordinary, complicated type of thing, and it's just that there's all sorts of little subtle effects going on, and celestial mechanics, the motion of objects with essentially no friction in a vacuum, very tiny subtle effects can add up over long periods of time to make things more complicated like that.
+Terribly complicated. It's an extraordinarily complicated type of thing, and it's just that there's all sorts of little subtle effects going on, and celestial mechanics, the motion of objects with essentially no friction in a vacuum, very tiny subtle effects can add up over long periods of time to make things more complicated like that.
 
 [01:34:57] Art Bell:  
 Indeed.
