@@ -176,7 +176,7 @@ I know. Suddenly, they backed a major film, and of course, as I looked at the tr
 Yes,
 
 [00:12:55] Richard C. Hoagland:  
-What the agenda is, because the face that they're putting forward is not the face on Mars, which has a hominid feline aspect. That means no, I know. You're right.
+What the agenda is, because the face that they're putting forward is not the face on Mars, which has a hominid feline aspect. That means, you know, apes and lions. No, I know. You're right.
 
 [00:13:06] Art Bell:  
 Yeah, sure.

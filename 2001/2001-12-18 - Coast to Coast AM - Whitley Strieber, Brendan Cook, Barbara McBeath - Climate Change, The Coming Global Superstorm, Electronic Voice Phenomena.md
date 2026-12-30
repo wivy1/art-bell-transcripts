@@ -351,7 +351,7 @@ It's 60.
 Well, did you say 60?
 
 [00:27:41] Whitley Strieber:  
-60 today. At 11 a.m. today, on the East Scotian Slope, the water temperature was 60.6 degrees.
+60 today. At 11 a.m. today, on the East Scotia Slope, the water temperature was 60.6 degrees.
 
 [00:27:51] Art Bell:  
 Oh my God,
