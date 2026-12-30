@@ -329,7 +329,7 @@ Sorry, Art. What was the first half of that question?
 Well, in other words, you must have had something to do with assessing the viability of her candidacy for this position.
 
 [00:33:38] Stephen Bassett:  
-I understand. I'm in sort of a unique niche here. We have a co-campaign who is an accomplished and you know a person in her own right in terms of position she's held. She's on the Mesa City Council now. She's served a number of terms. She's very familiar with the state. What you're talking about there is really under her purview.
+I understand. I'm in sort of a unique niche here. We have a co-campaign manager who is an accomplished and you know a person in her own right in terms of position she's held. She's on the Mesa City Council now. She's served a number of terms. She's very familiar with the state. What you're talking about there is really under her purview.
 
 [00:34:02] Art Bell:  
 Okay.

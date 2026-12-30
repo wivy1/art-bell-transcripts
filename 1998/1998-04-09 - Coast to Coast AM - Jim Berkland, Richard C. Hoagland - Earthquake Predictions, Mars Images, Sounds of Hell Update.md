@@ -1037,7 +1037,7 @@ Aha! Well, it may be right over. Is it a in a constant position? What they call 
 This apparently isn't. Yeah, it's geostationary,
 
 [01:07:56] Jim Berkland:  
-And that may be the difference. I had a deputy sheriff tell me that from about 50 miles away from Coalinga in 1983, when they had the 6.7 Coalinga quake, that morning he couldn't get back to base with his radio transmitter in his car, and I've had this from a number of other people. You do get unusual radio interference prior to quakes, and that's one of the things that Jack always looks at.
+And that may be the difference. I had a deputy sheriff tell me that from about 50 miles away from Coalinga in 1983, when they had the 6.7 Coalinga quake, that morning he couldn't get back to base with his radio transmitter in his car, and I've had this from a number of other people. You do get unusual radio interference prior to quakes, and that's one of the things that Jack Coles looks at.
 
 [01:08:25] Art Bell:  
 Electromagnetic activity. Now I know one of the things that you look at. You watch very carefully newspapers for missing animals that have, for some unknown reason, run away.
