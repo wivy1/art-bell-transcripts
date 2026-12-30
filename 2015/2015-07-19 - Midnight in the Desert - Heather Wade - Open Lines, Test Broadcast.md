@@ -586,7 +586,7 @@ Yeah, absolutely. It's absolutely crystal clear. In fact, it sounds better than 
 Cool. All right. Well, we're not on radio stations tonight. That I don't think, anyway. That'll be tomorrow, and starting tomorrow, we'll be on radio and shortwave.
 
 [00:46:29] Caller 5 (Scott):  
-Tonight is. Yeah.
+Tonight is. Guest request for you. Yeah.
 
 [00:46:33] Art Bell:  
 Oh, I'm listening.

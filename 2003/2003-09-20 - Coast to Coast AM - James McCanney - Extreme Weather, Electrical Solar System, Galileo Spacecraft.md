@@ -1214,7 +1214,7 @@ You think it's closer?
 I think it's closer.
 
 [01:38:55] Art Bell:  
-You think there's no way that a source that many light years away could produce that kind of energy.
+You think there's no way that a source that many light years away could produce that kind of energy?
 
 [01:39:00] James McCanney:  
 Well, it's too phenomenal, and as I recall, I'm trying to think if they had a second source, like say a microwave measurement or something of that same source at the same time.
