@@ -579,7 +579,7 @@ Was it? It would have been for me too. Did you pause before you, or did you just
 I sat there.
 
 [00:32:41] Jennifer LaVoie:  
-Kalin, you went right.
+Kalin, you went, right?
 
 [00:32:42] Kalin Olson:  
 I think I went first. I sat there for a few minutes and was just thinking. It was, and that's scary. Initial jump, but once I did it, you know, your it your smile comes across your face. It's actually kind of fun.

@@ -32,7 +32,7 @@ Yeah, and you know there is so much going on. We have a very complicated night a
 Let me try trying to stop you right there for a second. Digest this, Richard. After your show last week, which was devoted to children and the loss of self-preservation they're obviously experiencing, I've been doing much thinking. This is very short and simple. The thought occurred to me: this situation is very little different from the whales and dolphins beaching themselves. It would seem there could be a connection, and I sat here and I thought about that. Both are completely apparently inexplicable behaviors. One might be suggested to be a magnetic influence, but if that's what it is, then why not humans as well as whales and dolphins?
 
 [00:02:48] Richard C. Hoagland:  
-The factor is very perceptive because when you whenever in science we encounter a fundamentally new pattern, if you look back historically, what we have discovered in hindsight, and it is typically almost 100% of the time noted by people outside the field, and particularly if the phenomenon goes across several different fields, right? discovered something brand new.
+The factor is very perceptive because when you whenever in science we encounter a fundamentally new pattern, if you look back historically, what we have discovered in hindsight, and it is typically almost 100% of the time noted by people outside the field, and particularly if the phenomenon goes across several different fields, that we have discovered something brand new.
 
 [00:03:15] Art Bell:  
 This just hit me right between the eyes. I sat and thought, yeah, why not? I mean, both are equal mysteries, seeming to cause inexplicable behavior.

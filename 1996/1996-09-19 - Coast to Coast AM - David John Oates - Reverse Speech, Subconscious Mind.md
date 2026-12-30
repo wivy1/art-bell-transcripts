@@ -2015,7 +2015,7 @@ Wild. Yeah. I'd just like to talk about a few things about not going to Mars. Th
 Not much.
 
 [01:54:50] Caller 4:  
-Not much.
+Not much?
 
 [01:54:51] Art Bell:  
 I don't like it much. I wanted to go to Mars. Well, not personally, but I wanted man to go to Mars.
