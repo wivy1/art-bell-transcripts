@@ -255,7 +255,7 @@ Definitely, and you know, I've, I'm just, I'm always been the one that said that
 I don't want to do that. I look. I have so many high-tech toys that I enjoy playing. That if this happens, life is it's over for me.
 
 [00:36:44] Caller 3 (Kurt):  
-Well, we live in the country. We're pretty basic here at the house, and we always have been. We live off the farm animals, you know.
+Well, we live in the country. We're pretty basic here at the house, and we always have been. We live off the farm, off the farm animals, you know.
 
 [00:36:52] Art Bell:  
 Well, then you're going to do fine. Me, I'm doomed. I'm telling you, I've got satellite gear. I've got weather satellite gear. I've got everything you can imagine, you know, toys that you could want to have if you're into electronics, and every one of them are no doubt threatened. It would be the end of life as I know it.
