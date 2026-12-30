@@ -60,7 +60,7 @@ Okay, did it work?
 It depends on what you mean by work.
 
 [00:26:12] Caller 1:  
-Well, you've mentioned already that the fidget can, if you like, time travel.
+Well, you've mentioned on the radio that the fidget can, if you like, time travel.
 
 [00:26:21] Art Bell:  
 There are people who say they have traveled in time. Mr. Fidget, if you listen to him, said that he doesn't believe that that is possible.
