@@ -287,7 +287,7 @@ Well, but not the way he said it. The Earth doesn't travel around in exactly 24 
 Right. You're explaining the reason for the leap day.
 
 [00:26:07] Caller 2:  
-Well, but the same thing goes for every 400 years. Every 400 years, they have to add in a little bit more time because it's not enough to do it every four years over the span of all that time. So this leap year is the leap year again, where they have to add more time than normal to make up for all those hundreds of years that they've only taken or had it on only so much time.
+Well, but the same thing goes for every 400 years. Every 400 years, they have to add in a little bit more time because it's not enough to do it every four years over the span of all that time. So this leap year is the leap year again, where they have to add more time than normal to make up for all those hundreds of years that they've only taken or added on only so much time.
 
 [00:26:34] Art Bell:  
 Okay.
