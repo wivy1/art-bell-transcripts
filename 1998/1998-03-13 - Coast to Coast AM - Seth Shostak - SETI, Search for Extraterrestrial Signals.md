@@ -1445,7 +1445,7 @@ Yes. So by finding a signal to them, a signal to them, you know. But my question
 Correct.
 
 [01:35:37] Caller 2:  
-Other than some deep space probes and so on. Now, if you're looking, you'd be looking at other planets, and they would be having to direct their signal on, you know, on that frequency to us. Which means they would be looking to contact us.
+Other than some deep space probes and so on. Now, if you're looking, you'd be looking at other planets, and they would be having to direct their signal on, you know, on that frequency to us, which means they would be looking to contact us.
 
 [01:35:54] Seth Shostak:  
 Right.

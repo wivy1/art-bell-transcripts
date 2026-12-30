@@ -779,7 +779,7 @@ Well, I'll tell you that was not a very pleasant experience, Art. It was at the 
 Right.
 
 [01:15:14] Jack Shulman:  
-A little over a week, couple days past a week, and I would say about mid to late that week, we received a very, very strange facsimile transmission in our emergency tech support department at American Computer. It was something that came off some kind of a computing system. Well, I shouldn't say some kind because that would suggest I don't know what computing system it came off of. What looked like one of our embedded computing systems.
+A little over a week, couple days past a week, and I would say about mid to late that week, we received a very, very strange facsimile transmission in our emergency tech support department at American Computer. It was something that came off some kind of a computing system. Well, I shouldn't say some kind because that would suggest I don't know what computing system it came off of- what looked like one of our embedded computing systems.
 
 [01:15:40] Art Bell:  
 Right.

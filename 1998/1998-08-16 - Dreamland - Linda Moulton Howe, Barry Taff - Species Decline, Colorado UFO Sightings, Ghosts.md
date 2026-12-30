@@ -1613,7 +1613,7 @@ They'll come up and they'll knead right behind my head.
 Oh!
 
 [02:43:15] Caller 5:  
-And one of them last night, my favorite cat. I know it was her. Laid right on my arm. You could feel the weight.
+And one of them last night, my favorite cat, I know it was her, laid right on my arm. You could feel the weight.
 
 [02:43:21] Art Bell:  
 Oh my!
