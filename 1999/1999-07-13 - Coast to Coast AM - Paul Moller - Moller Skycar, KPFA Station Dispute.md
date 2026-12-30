@@ -622,7 +622,7 @@ Well, you wouldn't really face - There should be nobody in conflict with you bec
 Right.
 
 [00:36:33] Paul Moller:  
-On any one level, all the vehicles would be going at the same speed in the same direction. At a level 200 feet below that, everybody's going the same speed in the same direction, but 15 degrees different from the one above.
+On any one level, all the vehicles would be going at the same speed in the same direction. At a level 200 feet below that, everybody's going the same speed in the same direction, about 15 degrees different from the one above.
 
 [00:36:44] Art Bell:  
 Like a highway.
