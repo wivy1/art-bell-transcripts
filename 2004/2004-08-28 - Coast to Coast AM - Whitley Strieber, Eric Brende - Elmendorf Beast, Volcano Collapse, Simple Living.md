@@ -817,7 +817,7 @@ Well, I would say it's just a little bit of a mischaracterization in that I don'
 I'm trying to digest that and see if you could, in any way, be right. In other words, we're becoming a slave. We're becoming a slave to this stuff.
 
 [01:17:24] Eric Brende:  
-Yeah, we. You have a car, for example, is not just a neutral tool to achieve your end. It's a complex, energy-consuming being. It has needs of its own. Yes, has a need for fuel. It has a need to occupy space. It has a need to be maintained, and it's quite expensive. Its first need is to be purchased, and that's quite expensive. And all these things take a lot of time because we have to earn a lot of money to pay for them.
+Yeah, we. You have a car, for example, is not just a neutral tool to achieve your end. It's a complex, energy-consuming being. It has needs of its own. It has a need for fuel. It has a need to occupy space. It has a need to be maintained, and it's quite expensive. Its first need is to be purchased, and that's quite expensive. And all these things take a lot of time because we have to earn a lot of money to pay for them.
 
 [01:17:58] Art Bell:  
 Try living in LA without one.

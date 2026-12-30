@@ -407,7 +407,7 @@ I know.
 So I'm sitting here going, when will we really start to study these things seriously, so that we can say once and for all, it is or is it isn't, and move on? Based on Mars, we may have to go there. We may have to actually get a piece of that thing and bring it back and look at it before anyone's going to be conclusively.
 
 [00:37:24] Art Bell:  
-Well, you know, when they finally do set the Mars mission, the manned mission, if we ever get one, it's going to be interesting to see where they decide to land.
+Well, you know, when they finally do set the Mars mission, the manned mission, if we ever get one, it's going to be interesting to see where they decide to land on Mars.
 
 [00:37:32] Robert Kiviat:  
 Well, I still believe, there's a cover of that Omni magazine article from many many years ago in '94 that I wrote, I still believe the cover said it all. Eventually, you'll see an astronaut walking toward the face of pyramid-like structures, and TV people are going to be watching on television.
