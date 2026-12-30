@@ -844,7 +844,7 @@ Well, I'm not so much. I'm not really trying to find a weakness in your argument
 We were there for 18 months. Although, I mean, at the end, we were torn. We all we tried to think of a way to stay.
 
 [01:19:20] Art Bell:  
-Really.
+Really?
 
 [01:19:21] Eric Brende:  
 But for various reasons, there were many factors hanging in the balance. We ended up tipping towards not staying.
