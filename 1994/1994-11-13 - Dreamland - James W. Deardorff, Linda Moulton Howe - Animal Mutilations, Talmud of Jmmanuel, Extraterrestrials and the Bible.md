@@ -79,7 +79,7 @@ It was blue like the sky, but slightly darker.
 Okay,
 
 [00:09:42] Mike Harris (recording):  
-It stationary. I don't think you would have noticed it too much.
+If it had been stationary. I don't think you would have noticed it too much.
 
 [00:09:47] Linda Moulton Howe (recording):  
 Okay. So this blue was moving against the blue sky. And what was the shape of this darker blue?
