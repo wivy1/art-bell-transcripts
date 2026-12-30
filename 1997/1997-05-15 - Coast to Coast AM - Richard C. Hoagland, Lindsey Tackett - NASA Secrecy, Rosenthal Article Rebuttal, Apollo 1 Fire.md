@@ -934,7 +934,7 @@ And he didn't even mention Dr. Van Flandern. He did not say one word about the g
 [01:20:23] Art Bell:  
 Well, he did that in the conversation with Richard as well.
 
-[01:20:26] Richard C. Hoagland:  
+[01:20:26] Lindsey Tackett:  
 Are you beginning to see a web?
 
 [01:20:28] Art Bell:  
