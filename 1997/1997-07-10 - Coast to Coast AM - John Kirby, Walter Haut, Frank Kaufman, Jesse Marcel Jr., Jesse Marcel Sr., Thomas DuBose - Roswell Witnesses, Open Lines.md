@@ -26,10 +26,10 @@ Sure,
 And even folks like Philip Klass, I've had a chance to participate in the investigations and have been down to Roswell several times. One of the times we were down there was the time when they shot the 48 Hours special segment about Roswell. And I've been down the Area 51 a couple of times. I worked on the television crew for the Larry King special from the from Area 51 about three years ago.
 
 [00:04:43] Art Bell:  
-Oh, I'll never forget that. That was the one where Larry had a desk out in the middle of the desert.
+Oh, I'll never forget that. That was the one where Larry had a desk out in the middle of the desert there.
 
 [00:04:47] John Kirby:  
-There, Art. That was one of the most beautiful shows to work on. What they did was we brought out a satellite truck and a TV production truck and parked it right by the famous A'Le'Inn, which is outside the gates of Area 51.
+Art, that was one of the most beautiful shows to work on. What they did was we brought out a satellite truck and a TV production truck and parked it right by the famous A'Le'Inn, which is outside the gates of Area 51.
 
 [00:04:59] Art Bell:  
 Yes.
