@@ -2063,7 +2063,10 @@ That is not a mainframe company. You're working in micros.
 It doesn't matter.
 
 [02:34:42] Gary North:  
-It does. The architecture. The architecture is different.
+It does. The architecture.
+
+[02:34:44] Caller 14 (Grant):  
+The architecture is similar.
 
 [02:34:45] Art Bell:  
 No, no. Even I know there is a complete difference between Gateway personal computers, IBM clones, Macs, whatever, and mainframe computers. Come on, even I know that.
