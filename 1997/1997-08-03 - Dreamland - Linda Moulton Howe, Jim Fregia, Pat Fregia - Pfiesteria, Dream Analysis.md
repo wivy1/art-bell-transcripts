@@ -725,7 +725,7 @@ And we did this,
 And there was no question about the fact that you.
 
 [01:18:03] Pat Fregia:  
-Oh no, no! When I got back, she explained, she revealed to me in details the things that I had showed her. Without me prompting her, colors, places, physical structures, people that were there that she had no way of knowing were there.
+Oh no, no! When I got back, she explained, she revealed to me in details the things that I had showed her, without me prompting her: colors, places, physical structures, people that were there that she had no way of knowing were there.
 
 [01:18:19] Art Bell:  
 This implies that there is so much more to our minds, our brains, our being, our soul than we have understood.

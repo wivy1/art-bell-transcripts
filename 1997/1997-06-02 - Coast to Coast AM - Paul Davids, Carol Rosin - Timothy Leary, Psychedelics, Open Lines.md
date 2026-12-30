@@ -1370,7 +1370,7 @@ It's going to be incredible. Anyway, it's going to be a whole many times more th
 I will be there. I will be one of, I believe, 15 speakers. I'll be giving a talk on the morning of July 4th, which is believed to be literally the 50th anniversary of the Roswell incident, and it is my hope to break some new ground in that talk in some substantial ways.
 
 [01:51:56] Art Bell:  
-Yes, I was about to ask: Are you aware? Everybody's been, you know, heavily speculating that some will choose this fiftieth anniversary to reveal what they have not before revealed, without specifically telling us what it's going to be. Because I wouldn't ask you that. That is there going to be some of that?
+Yes, I was about to ask: Are you aware? Everybody's been, you know, heavily speculating that some will choose this fiftieth anniversary to reveal what they have not before revealed, without specifically telling us what it's going to be, because I wouldn't ask you that. That is there going to be some of that?
 
 [01:52:17] Paul Davids:  
 Art, I agree. I think that the process of preparing for this fiftieth anniversary has been going on for well over a year or year and a half, and that there are some people involved who played a part in this originally, who kept things to themselves all their lives, and I think we're suddenly going to look at this in a new way, in which the debunkers, who sometimes have had the upper hand here, I think are going to lose the initiative in this matter, and those who profess it to be have been an extraterrestrial crash and the discovery, definitive discovery of intelligent extraterrestrial life, will gain the upper hand. Part of this will be helped along by a new book to be released by Colonel Corso, called *The Day After Roswell*.
