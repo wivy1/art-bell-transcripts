@@ -566,13 +566,13 @@ And the reason you do that, by the way, I mean you could build this scanner, but
 Wow!
 
 [00:35:10] Seth Shostak:  
-And you know, if you were to listen to each channel for a few minutes and then move on to the next one, well, I mean, your scanner would be sitting there for thousands of years before it got through the dial once, and you'd get bored. So, you know, in the movie Contact, Jodie Foster has a pair of earphones on to pick up this signal, but really, she should be wearing tens of millions of pairs of earphones. So, that would mess up her coiffure, no doubt.
+And you know, if you were to listen to each channel for a few minutes and then move on to the next one, well, I mean, your scanner would be sitting there for thousands of years before it got through the dial once, and you'd get bored. So, you know, in the movie Contact, Jodie Foster has a pair of earphones on to pick up this signal, but really, she should be wearing tens of millions of pairs of earphones, although that would mess up her coiffure, no doubt.
 
 [00:35:30] Art Bell:  
 Well, although I suppose from time to time your computers cough up an interesting sound or signal, and that gets a human being's attention, doesn't it?
 
 [00:35:44] Seth Shostak:  
-That's true. Yeah, that's true. In fact, you pick. I had to say we pick up signals all the time, Art, because you know you've got this one of the world's largest antennas connected to a receiver that's listening to 28 million channels. So, of course, you pick up signals, and in fact, it's a big problem because they've all been man-made so far. I mean, they've all turned out to be man-made. But you have to sort out all this chaff from the wheat you're looking for.
+That's true. Yeah, that's true. In fact, you pick. I have to say we pick up signals all the time, Art, because you know you've got this one of the world's largest antennas connected to a receiver that's listening to 28 million channels. So, of course, you pick up signals, and in fact, it's a big problem because they've all been man-made so far. I mean, they've all turned out to be man-made. But you have to sort out all this chaff from the wheat you're looking for.
 
 [00:36:07] Art Bell:  
 Yeah. What are the problems? In other words, I would presume in West Virginia, even though it's a fairly rural area, there's still a lot of RF flying around in the air, and so you've got to worry about that. And then you've got to worry about noise out there, like pulsars and that sort of thing.
