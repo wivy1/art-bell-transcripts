@@ -1985,10 +1985,10 @@ Yes.
 He's completely wrong. There are no repercussions from casting curses.
 
 [02:46:56] Art Bell:  
-Well, now
+Well, now you're-
 
 [02:46:58] Caller 17:  
-You're. Unless I'm building up some sort of karmic bank account because nothing's ever happened to me.
+Unless I'm building up some sort of karmic bank account because nothing's ever happened to me.
 
 [02:47:01] Art Bell:  
 Uh-huh. But I mean, you might say that today, and tomorrow, you walk across the road and you're flattened by an eighteen wheeler.
