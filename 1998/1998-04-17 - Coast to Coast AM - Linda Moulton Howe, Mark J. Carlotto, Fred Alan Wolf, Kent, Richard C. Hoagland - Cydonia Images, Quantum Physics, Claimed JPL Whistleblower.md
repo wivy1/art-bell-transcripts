@@ -1012,7 +1012,7 @@ Well, I think that the planting of obelisks on moons is as much makes as much se
 Theoretical physicists disagree a lot, don't they?
 
 [01:34:58] Fred Alan Wolf:  
-Well, yeah. I mean, we you know we can afford to we're theoretical.
+Well, yeah. I mean, we you know we can afford to. We're theoretical.
 
 [01:35:03] Art Bell:  
 That's true. Do you enjoy the paths you have taken, or do you at times
