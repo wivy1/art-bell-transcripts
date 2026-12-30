@@ -847,7 +847,7 @@ Microsoft is beginning to look very seriously now at parallel processing because
 I'm sick of buying computers anyway.
 
 [01:07:01] Michio Kaku:  
-And also, by the way, this is actually, I think, a blessing in disguise, because if computing power just kept on exponentially growing, eventually we would have robots, perhaps smarter than us, and perhaps they would put us behind bars, make us dance, and throw peanuts at us as we dance for our robot masters. So maybe it's a good thing that computer power will gradually begin to sputter and perhaps seal off, level off at around 2020 or so. Otherwise, robots would become as smart as us at 2020.
+And also, by the way, this is actually, I think, a blessing in disguise, because if computing power just kept on exponentially growing, eventually we would have robots, perhaps smarter than us, and perhaps they would put us behind bars, make us dance, and throw peanuts at us as we dance for our robot masters. So maybe it's a good thing that computer power will gradually begin to sputter and perhaps seal off, level off at around 2020 or so. Otherwise, robots would become as smart as us at-
 
 [01:07:34] Art Bell:  
 Professor, let's just stick with that for a second. Do you think that robots or machines, if they achieve that level, would inevitably see the illogic actions and thinking of the human, of a biological human being and take action?
