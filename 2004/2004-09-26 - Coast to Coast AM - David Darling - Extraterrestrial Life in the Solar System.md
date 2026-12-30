@@ -1048,7 +1048,7 @@ Yes, yes, yes.
 And this was a story that was put out in New Scientist magazine, which again is a British. You know, I don't really want to kind of own up to that, but that was a British magazine.
 
 [00:58:50] Art Bell:  
-No, that's what Quatermain. You go ahead and toot your own horn. There are a lot of things come from British publications and broadcast media that we don't get here in the U.S. And you're here in the U.S. It should be said, but right?
+No, that's quite all right. You go ahead and toot your own horn. There are a lot of things come from British publications and broadcast media that we don't get here in the U.S. And you're here in the U.S. It should be said, but right?
 
 [00:59:00] David Darling:  
 Yeah, well, I put this story on my website, so I'm not. You know, I've been kind of promulgating this story right from the start, and it came out on September the 1st. And the title of the story was "Mysterious Signals from 1,000 Light Years Away," which grabs your attention right away.
