@@ -2148,7 +2148,7 @@ There are there there there's some problem. It's not not the easiest thing in ev
 Oh, I see. I see. Yeah, but Californians travel. What happens when Californians travel to other states?
 
 [02:47:52] Jim Motavalli:  
-Well, I think all of them will run on any gasoline. Actually, I once had a PZEV that he told me that I couldn't refuel it because I was driving it in Michigan and it was dependent on low-sulfur fuel. And they said I could run it out of gasoline and that was it.
+Well, I think all of them will run on any gasoline. Actually, I once had a PZEV that they told me that I couldn't refuel it because I was driving it in Michigan and it was dependent on low-sulfur fuel. And they said I could run it out of gasoline and that was it.
 
 [02:48:09] Art Bell:  
 You're kidding?
