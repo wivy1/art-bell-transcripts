@@ -1668,7 +1668,7 @@ Well, my back in early 1950s, my father owned a farm in Wisconsin, and he ran 7 
 Sure, sure, I could see how that would happen. But no, Mel had that base covered.
 
 [01:24:38] Caller 25:  
-That I would like to see photographic proof of that claim.
+I would like to have seen photographic proof of that claim.
 
 [01:24:41] Art Bell:  
 We all would like photographs.

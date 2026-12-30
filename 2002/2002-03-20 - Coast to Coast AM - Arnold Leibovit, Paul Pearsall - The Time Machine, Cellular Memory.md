@@ -437,7 +437,7 @@ What?
 That's right.
 
 [00:33:06] Arnold Leibovit:  
-So, you know, you talk about H.G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
+So, you know, you talk about H.G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean, he wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
 
 [00:33:28] Art Bell:  
 That's a good point.
