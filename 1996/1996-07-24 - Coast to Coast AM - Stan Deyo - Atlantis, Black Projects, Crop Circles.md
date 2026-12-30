@@ -1938,7 +1938,7 @@ Oh, on the Big Island.
 And we have-I think the name is Lō‘ihi. I'm out the south point of the island. There's a underwater volcano about 20 miles offshore, and we've got reports that there's been about 1,500 tremors in the last week, and the Civil Defense Director is concerned that there might be an eruption and produce a local tsunami.
 
 [01:54:37] Stan Deyo:  
-I'm looking at it now from the satellite imagery of that area and the earthquakes north of there, between south of Manoa and west of Kīlauea, there's been an awful lot of activity of quake action there as well.
+I'm looking at it now from the satellite imagery of that area and the earthquakes north of there, between, or south of Mauna Loa and west of Kīlauea, there's been an awful lot of activity of quake action there as well.
 
 [01:54:51] Caller 26:  
 Mm-hmm.
