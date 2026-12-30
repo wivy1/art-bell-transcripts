@@ -626,7 +626,7 @@ Actually, well, I think it's possibly, but they could do the same experiment as 
 So do you share your information?
 
 [00:40:18] Seth Shostak:  
-Yeah, that we do occasionally. We mostly comes the other way around. When we get a signal that's looking really good, we'll sometimes call up our friends, that radio astronomer friends, and say, "Hey, have you ever had interference at this frequency? You know, just try and nail it down to find out whether we're getting the real thing or just, you know, yet more interference.
+Yeah, that we do occasionally. We mostly comes the other way around. When we get a signal that's looking really good, we'll sometimes call up our friends, that radio astronomer friends, and say, "Hey, have you ever had interference at this frequency?" You know, just try and nail it down to find out whether we're getting the real thing or just, you know, yet more interference.
 
 [00:40:35] Art Bell:  
 Now there are two different sorts of satellites to worry about. One would be exemplified by the NOAA series. I monitor the NOAA satellites here. I've got an antenna and get the weather photographs. And there are polar satellites. They cover different territory all the time. They're all over the place. You can track them, but it takes a lot to track them, and they're constantly going to be changing. Then there are geosynchronous satellites that sit out there relative to Earth, stably at and above the equator. So you have to deal with both, right?
@@ -1295,7 +1295,7 @@ Sure. So, so it's been a long time now for you.
 It has. Yeah.
 
 [01:28:46] Art Bell:  
-When you first got in, it were you wide eyed and very excited and thinking probably next month or at least the month after you're going to hear that signal?
+When you first got in it, were you wide eyed and very excited and thinking probably next month or at least the month after you're going to hear that signal?
 
 [01:28:57] Seth Shostak:  
 Well, guys, it's hard to look back that far, but sure. But I think I still am wide eyed. Maybe that's naivete. I don't know. But you know, in this business, the equipment keeps getting better. It's like the computer on top of your desk. There, you know, sure. The one you've got there now is as powerful as all the previous ones put together, probably more so. So, and the same thing's true in SETI. The equipment you're using today is better than all the equipment that was used previously put together. So, it's always a new experiment, and you can stay enthusiastic.
