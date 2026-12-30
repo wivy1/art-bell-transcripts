@@ -58,7 +58,7 @@ It was indeed. Yes, I think a lot of the technology we use, and for the new work
 All right. This chip then would interact with a computer, which would then, in other words, I'm going to try and understand what you had to do to get this chip, for example, to open a door for you.
 
 [00:06:45] Kevin Warwick:  
-Walk around the building. A particular point, the computer well, it knew where I was at any time in the building. But if I walked towards my laboratory, then it knew I was going towards the laboratory, so it opened the door for me.
+Well, I'd walk around the building. At particular points, the computer well, it knew where I was at any time in the building. But if I walked towards my laboratory, then it knew I was going towards the laboratory, so it opened the door for me.
 
 [00:07:00] Art Bell:  
 Everybody else would run right into it, huh?
