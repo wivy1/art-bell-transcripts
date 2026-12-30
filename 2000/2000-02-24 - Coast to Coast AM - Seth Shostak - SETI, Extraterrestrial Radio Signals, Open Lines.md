@@ -1879,7 +1879,7 @@ Well, okay, since you challenge me to do that, there are two lines of reasoning 
 Okay, fine. So then maybe England, maybe Australia, but not Beijing or Moscow.
 
 [02:06:54] Seth Shostak:  
-Quite right. But suppose we call up our buddies in Australia. We say, look, we're picking up this signal here, and would you mind turning your instrument in the following direction? We give them a couple of coordinates from the sky and say, look, here's a range of frequencies. We're not going to tell you the exact frequency because we don't want to bias you. We'll just give you a range and see if you find it the same spot we do.
+Quite right. But suppose we call up our buddies in Australia. We say, look, we're picking up this signal here, and would you mind turning your instrument in the following direction? We give them a couple of coordinates on the sky and say, look, here's a range of frequencies. We're not going to tell you the exact frequency because we don't want to bias you. We'll just give you a range and see if you find it the same spot we do.
 
 [02:07:16] Art Bell:  
 Uh huh.
@@ -2368,7 +2368,7 @@ That that just sort of looks. Now you know the probe itself could be pretty smal
 Because that's something we would do.
 
 [02:35:55] Seth Shostak:  
-Yeah, possibly would. Yeah, you know you have to probably send out a lot of probes. I mean there you know there's some constraints here, but sending a probe the size of a baseball or something like that, you know, that just sort of hangs around in somebody's solar system and takes pictures or listens to the radio or does something until somebody wakes up in that solar system. In other words, until some intelligent life form appears and wakes this probe up.
+It possibly would. Yeah, you know you have to probably send out a lot of probes. I mean there you know there's some constraints here, but sending a probe the size of a baseball or something like that, you know, that just sort of hangs around in somebody's solar system and takes pictures or listens to the radio or does something until somebody wakes up in that solar system. In other words, until some intelligent life form appears and wakes this probe up.
 
 [02:36:18] Art Bell:  
 That's right. And
