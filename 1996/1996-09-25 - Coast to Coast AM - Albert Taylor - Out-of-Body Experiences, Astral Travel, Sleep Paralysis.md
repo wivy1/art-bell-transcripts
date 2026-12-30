@@ -679,10 +679,10 @@ What then are we able to discern about the nature of time? In other words, if yo
 I would say in some cases you can, but in other cases because this is we're this we're not going through life or this existence on Earth unguided. We are all here. This is this we are all here for lessons, and some experiences have to occur for us to gain or to evolve as individual spirits. So there's some things that you're not going to be able to change, and there's and it goes into a lot of philosophy about karma and things like that. But there are some things that are going to manifest. Some things you can change, but there are some things that you can't, and you will have to deal with them and accept them.
 
 [00:48:20] Art Bell:  
-Interesting. I'm not. It confuses me then about the nature of time. In other words, are things predestined? Or you're saying sometimes they are? Well,
+Interesting. I'm not. It confuses me then about the nature of time. In other words, are things predestined? Or you're saying sometimes they are?
 
 [00:48:29] Albert Taylor:  
-Yes, sometimes some things have to occur. Not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are kind of guiding you through experiences that you agreed to have prior to coming here.
+Well, yes, sometimes some things have to occur. Not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are kind of guiding you through experiences that you agreed to have prior to coming here.
 
 [00:49:01] Art Bell:  
 What are these?
@@ -1702,10 +1702,10 @@ Hello, Jared.
 Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this was going to last because it was the first time I was actually conscious through something like that.
 
 [02:13:37] Caller 3 (Jared):  
-And my first response was to fight it, to try to move my body, to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn. Right. Right.
+And my first response was to fight it, to try to move my body, to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn, almost.
 
-[02:14:10] Albert Taylor:  
-Horrific noise.
+[02:14:09] Albert Taylor:  
+Right. Right. Horrific noise.
 
 [02:14:11] Caller 3 (Jared):  
 Oh, it was awful, and it kept getting louder and louder the more I you know, got sucked into it, so to speak, my, I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation.
@@ -2683,10 +2683,19 @@ Well, that’s kind of part of it, but I mean, how would you bring it on? I gues
 Well, in my book, chapter 14, I list about five different techniques that I’ve not only tested on myself, I’ve tested on all my students, on my family, and my mother, my son, and I have a lot of success with these techniques. Try one until you feel very comfortable with. Another thing, since we’re all up early in the morning right now, one thing that I found that works for me too is sleep deprivation. And since we’re all up now, I challenge or I suggest that those of you who are going back to sleep after the show try to lay there and relax your body one muscle at a time, like I said, and see if your body falls asleep. That's a great way to induce it.
 
 [03:16:33] Art Bell:  
-You know, I as I said earlier, I was doing that because I had real trouble, and somebody sent me a letter and said, "Try that. Just concentrate on your finger, relax it, then your arm, then your body, then your neck, then your you know go right. Yeah, start if you want to start at your toe and move upward, but one piece at a time, force it to relax. Right, and by the before you're ever done, you'll be asleep. Exactly,
+You know, I as I said earlier, I was doing that because I had real trouble, and somebody sent me a letter and said, "Try that. Just concentrate on your finger, relax it, then your arm, then your body, then your neck, then your you know go right. Yeah, start if you want to start at your toe and move upward, but one piece at a time, force it to relax.
+
+[03:16:56] Albert Taylor:  
+Right.
+
+[03:16:57] Art Bell:  
+And by the- before you're ever done, you'll be asleep.
 
 [03:17:00] Albert Taylor:  
-That's what happens. That's what happens.
+Exactly. That's what happens. That's what happens.
+
+[03:17:02] Art Bell:  
+All right.
 
 [03:17:02] Albert Taylor:  
 You may hear yourself snoring.

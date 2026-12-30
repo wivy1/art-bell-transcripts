@@ -1915,10 +1915,10 @@ I would instruct my minions to continue their work and interspecies coordination
 Interspecies coordination mean like the pig people that kind of thing.
 
 [01:57:57] Caller 24:  
-Oh well, that might be another part of what we're talking about, but it just is a small example. At this time, I have a rather interesting creature in the shed. That excuse me,
+Oh well, that might be another part of what we're talking about, but it just is a small example. At this time, I have a rather interesting creature in the shed. That-
 
 [01:58:12] Art Bell:  
-In your shed?
+In- excuse me, in your shed?
 
 [01:58:15] Caller 24:  
 Yes, yes.

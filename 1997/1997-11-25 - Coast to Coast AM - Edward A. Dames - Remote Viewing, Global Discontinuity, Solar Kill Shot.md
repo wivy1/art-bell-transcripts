@@ -1847,7 +1847,13 @@ Hello.
 Where are you?
 
 [02:34:01] Caller 12:  
-I am in West Virginia. Okay. First of all, I am a first-time caller.
+I am in West Virginia.
+
+[02:34:02] Art Bell:  
+Okay.
+
+[02:34:03] Caller 12:  
+First of all, I am a first-time caller.
 
 [02:34:05] Art Bell:  
 Yes, sir.
