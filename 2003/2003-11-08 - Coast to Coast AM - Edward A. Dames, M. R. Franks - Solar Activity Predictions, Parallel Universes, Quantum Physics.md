@@ -395,7 +395,7 @@ All right. Why? I mean, how did you get plunged from the world of law into cosmo
 Oh, far from it. I started out in high school interested in science, and I was torn in college between going a science route or going a humanities route, and I went the humanities route, but have always maintained an intense interest in astronomy and particularly that branch of astronomy known as cosmology or the study of the universe taken as a whole.
 
 [00:46:48] Art Bell:  
-You so then it's been with you all your life,
+You so then it's been with you all your life?
 
 [00:46:52] M. R. Franks:  
 All my life. In 1958, while still in high school, I'm 61 years old. While still in high school back in '58, I sold a picture of Sputnik that I took to the Chicago Sun-Times.
