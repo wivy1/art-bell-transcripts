@@ -2134,7 +2134,7 @@ What would it be? And I've been listening since about Albielec, maybe earlier.
 Ah.
 
 [02:22:23] Caller 28:  
-I guess you.
+I guess you could...
 
 [02:22:23] Art Bell:  
 Well, you know, it's like any, it's like an author, for example, they always like their latest book best. I think that I probably would put the Terence McKenna interview in.

@@ -224,7 +224,7 @@ Yeah, there's no middle ground. If this is real, if it's true, it's the most imp
 All right,
 
 [00:25:13] Michael Horn:  
-And the five categories would be photographs, films, a video that we know of, one video, sound recordings that were made on a cassette machine, and also a number of metal alloy samples, little squiggles of metal that Meier claims were given to him by the E.T.s, they were turned over to the investigative team along with the other evidence.
+And the five categories would be photographs, films, a video that we know of, one video, sound recordings that were made on a cassette machine, and also a number of metal alloy samples, little squiggles of metal that Meier claims were given to him by the E.T.s. They were turned over to the investigative team along with the other evidence.
 
 [00:25:36] Art Bell:  
 With what result?
