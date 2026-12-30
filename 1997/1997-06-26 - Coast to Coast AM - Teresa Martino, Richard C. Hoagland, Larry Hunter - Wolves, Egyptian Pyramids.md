@@ -341,7 +341,7 @@ The ones around here, yeah.
 They take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip, yip, yip, yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
 
 [00:22:23] Teresa Martino:  
-They're doing a coyote version of the I had to say that. Well, they're probably talking about a lot of different things. You know how the hunting is, what the wife's up to, where the kids are.
+They're doing a coyote version of the Art Bell Show, Art. I had to say that. Well, they're probably talking about a lot of different things. You know how the hunting is, what the wife's up to, where the kids are.
 
 [00:22:42] Art Bell:  
 Really?
