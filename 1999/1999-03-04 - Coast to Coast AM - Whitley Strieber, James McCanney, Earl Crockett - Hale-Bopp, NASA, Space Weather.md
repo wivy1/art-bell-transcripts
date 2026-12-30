@@ -722,7 +722,7 @@ We trapped them before they shut it down.
 All right. So what exactly are in the photos?
 
 [00:38:30] James McCanney:  
-Well, we've got three objects which we believe we have confirmation of. Two of them are within the orbit of Mercury, so they're very close to the Sun, and we believe possibly it's those two comets that came in. We spoke of earlier.
+Well, we've got three objects which we believe we have confirmation of. Two of them are within the orbit of Mercury, so they're very close to the Sun, and we believe possibly it's those two comets that came in we spoke of earlier.
 
 [00:38:44] Whitley Strieber:  
 Now, are they going to eventually fall into the Sun?

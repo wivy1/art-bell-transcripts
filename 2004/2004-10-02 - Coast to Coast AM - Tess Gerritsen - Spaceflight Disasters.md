@@ -1022,7 +1022,7 @@ Well, in that particular case, they couldn't do anything about it. It was only f
 It was only for a day of rest.
 
 [01:19:11] Art Bell:  
-Fascinating. That's history. I've never heard. That's absolutely fascinating.
+Fascinating. That's history I've never heard. That's absolutely fascinating.
 
 [01:19:16] Tess Gerritsen:  
 Well, those are things you're not going to hear because they're a little embarrassing. But you know, they are human nature. It's exactly what you'd expect. The other thing you don't hear about is how they don't get along sometimes. There was one astronaut, and I won't mention his name, who did not get along with the two cosmonauts in Mir.

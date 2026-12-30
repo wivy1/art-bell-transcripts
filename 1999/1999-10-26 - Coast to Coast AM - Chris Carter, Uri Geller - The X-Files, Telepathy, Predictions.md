@@ -403,7 +403,7 @@ And I try to do something different. As I have done over the past while with X-F
 Well, I think the entertainment industry, taken as a whole, ran out of ideas years ago, and it just seems like we're seeing them regurgitated all over the place. And that's kind of why I stepped away from what I was doing about a decade ago and began doing something. I was sick of it all.
 
 [00:34:53] Chris Carter:  
-Yeah. Well, I mean, you have to. There's nothing worse than working. You know, at something you're unhappy at, and.
+Yeah. Well, I mean, you have to. There's nothing worse than working, you know, at something you're unhappy at, and.
 
 [00:35:01] Art Bell:  
 That's right.
