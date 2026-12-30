@@ -941,7 +941,7 @@ Right.
 But Ted Koppel can't be bought. Ted Koppel, against NASA's overt wishes, responsibly credited me with the Europa work many years ago.
 
 [01:24:07] Art Bell:  
-He also did not follow in lockstep with the reporting. Suddenly of the Phoenix lights,
+He also did not follow in lockstep with the reporting suddenly of the Phoenix lights,
 
 [01:24:13] Richard C. Hoagland:  
 He did not do a snap thing, which would have been easy for ratings. He could have called Frances and said, "We're going to do it tonight."

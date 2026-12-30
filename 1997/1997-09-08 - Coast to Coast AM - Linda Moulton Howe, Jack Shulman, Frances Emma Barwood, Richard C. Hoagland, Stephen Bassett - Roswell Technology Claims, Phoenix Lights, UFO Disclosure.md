@@ -1268,7 +1268,7 @@ All right, but you're saying the petition. Just so I'm sure of what we're saying
 Right, you can.
 
 [02:42:05] Art Bell:  
-So if I put, I've got a big website that has about 5 million hits since the first of the year, so we can get it out to a lot of people. If I put a link to that site, people can go get the forum.
+So if I put, I've got a big website that has about 5 million hits since the first of the year, so we can get it out to a lot of people. If I put a link to that site, people can go get the form.
 
 [02:42:15] Stephen Bassett:  
 Absolutely, or we can actually put the petition on your site so they don't even have to link.
