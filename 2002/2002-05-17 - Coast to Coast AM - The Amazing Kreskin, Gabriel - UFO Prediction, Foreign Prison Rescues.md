@@ -134,7 +134,13 @@ That's all right.
 I said it in March, but I'm glad you're tracking me after a show. Sometimes I get a little bit disoriented. But it'll be in May or June, and as I said in March. But when Regis and some of the shows started discussing it three weeks ago, I thought I have to follow through further what I promised. I said last March that when I came back to the states, I would further formalize what I my position. And I went on the Fox News Network. I've known Roger Ailes, who's the head of Fox, for many years since he, you know, was with Mike Douglas, and then when he went to Nixon, worked for Nixon, and then he worked for Reagan and then became Bush's campaign manager. The first, the first election. The second was a disaster for Bush. Roger left and said he had had it with politics. He went back to head a network. I went to them two weeks ago Monday morning and handed them a letter, in my own handwriting, that further said, as I promised, if I fail, that I would turn over $50,000 to them, to the news network staff, for them to distribute to whatever charities they see fit. The reason I made, Art, the reason I made is-
 
 [00:12:31] Art Bell:  
-I stop for a second. I'm sorry. Let's go back to why you did this in the first place. I would be interested to know how this came to you.
+I stop for a second.
+
+[00:12:32] The Amazing Kreskin:  
+I'm sorry.
+
+[00:12:33] Art Bell:  
+Let's go back to why you did this in the first place. I would be interested to know how this came to you.
 
 [00:12:38] The Amazing Kreskin:  
 First of all, I am not. I'm really not into. For many years, I just turned against the ideas of making predictions. There's a whole story about this,
