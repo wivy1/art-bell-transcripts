@@ -274,7 +274,7 @@ And that I can believe.
 Yes, and so that would relate to the heat spot that you say anybody with internet access could see for themselves.
 
 [00:38:04] Stan Deyo:  
-Yeah, they'd have to subtract the two images month by month. I just took just August, from the 1st of August to the last of August, and subtracted the two images and got a heat pattern build up in those areas. I've done it for longer than, but there's just in one month. There's enough to tell you that we've got troubles there, and it's up toward where Florida actually hooks onto the American continent. You know where that little bottleneck is. The heat pattern is right under that. It is obvious. There's no question about. In fact, I looked at it and I thought I've got to be wrong because we don't have volcanoes in Florida.
+Yeah, they'd have to subtract the two images month by month. I just took just August, from the 1st of August to the last of August, and subtracted the two images and got a heat pattern build up in those areas. I've done it for longer than that, but just in one month there's enough to tell you that we've got troubles there, and it's up toward where Florida actually hooks onto the American continent. You know where that little bottleneck is. The heat pattern is right under that. It is obvious. There's no question about. In fact, I looked at it and I thought I've got to be wrong because we don't have volcanoes in Florida.
 
 [00:38:37] Art Bell:  
 Well, what are mainstream scientists, researchers, USGS types saying about it? Or are they discussing it? Or is it open?
@@ -463,7 +463,7 @@ Well, okay, scientifically, or like at least analyzing data and trying to extrap
 All right. So that people might understand how you are reaching these conclusions, yeah. These are pretty frightening things. What is going on with the Earth, or what is man doing, or what is happening that's going to precipitate this?
 
 [00:57:30] Stan Deyo:  
-Well, man is not responsible for all of this. I, I, we're talking large dynamics here, planetary dynamics. The sun itself has done something rather strange, and over the last five years, solar physicists have noticed a new. coming out of the sun. It emits characteristic frequencies all the time, and one particular study has suggested that a couple of these higher frequencies are being absorbed by plankton, our phytoplankton in the ocean, or various other suspended solids in the ocean, and is causing abnormal heating.
+Well, man is not responsible for all of this. I, I, we're talking large dynamics here, planetary dynamics. The sun itself has done something rather strange, and over the last five years, solar physicists have noticed new frequencies coming out of the sun. It emits characteristic frequencies all the time, and one particular study has suggested that a couple of these higher frequencies are being absorbed by plankton, our phytoplankton in the ocean, or various other suspended solids in the ocean, and is causing abnormal heating.
 
 [00:58:08] Stan Deyo:  
 This, in turn, breeds more of these phytoplankton and archaea bacteria and various other things that are they're breeding, which absorbs more heat, and then the water actually changes density when it gets hot, and so you have cold water versus hot water densities, which is putting differential pressures on the like weights on the surface of the earth, causing more earthquake stress. Now, this is from a Japanese paper on the subject in the last year. So I look at these things and try to take the NASA data that we can get a hold of and build it into graphic pictures so that we can understand it at a glance. I wish there was a way that we could show you that because I can certainly send it to you if you have some kind of a web page and you could share it with folks.
@@ -604,7 +604,7 @@ Our west coast is probably going to suffer a bit of water damage. Possibly a fra
 All right, and so that we all understand how you're predicting this again, you're looking at charts that show you heating in places that you interpret to mean a magma shift is going on, a major magma shift-is that correct?
 
 [01:08:16] Stan Deyo:  
-That's-I think that's what's causing it. Yes, I'm also analyzing USGS earthquake data from the United States Geological Service on a daily basis, and I have a way to present the data graphically that lets us see a little bit more of the pattern.
+That's-I think that's what's causing it. Yes, I'm also analyzing USGS earthquake data from the United States Geophysical Service on a daily basis, and I have a way to present the data graphically that lets us see a little bit more of the pattern.
 
 [01:08:31] Art Bell:  
 All right, let's go to the phones again. East of the Rockies, you're on the air with Stan. Hello.

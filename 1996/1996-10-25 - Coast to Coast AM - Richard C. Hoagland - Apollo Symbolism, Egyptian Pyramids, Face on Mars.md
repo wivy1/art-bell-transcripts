@@ -269,7 +269,7 @@ And I'm going to ask the audience later this morning to do a couple of specific 
 Okay.
 
 [00:19:54] Richard C. Hoagland:  
-Let me go back to the beginning. This all starts with the absolute central cornerstone of any science, which is honest verification. If you don't have honest verification, if you don't have an honest attempt to acquire new data to test a model, no matter how controversial the model, then you're up a creek. If you can prove that the agency in charge of getting that data on Mars has not been honest, then in analogy to the OJ trial, you know the first one or this one or whatever one, the judge or in this case the jury, the American people have a right to basically look at the witness, i.e. NASA, and say, well look, if you lied to us on this and this and this, how can we possibly believe you on that? And that's really what this is all about. What we're trying to do is to basically alert the American people, the taxpayers who are sending this mission back to Mars, to the fact that after this enormous effort to get new data on Cydonia, in fact we may not be able to trust the data itself because the process is flawed.
+Let me go back to the beginning. This all starts with the absolute essential cornerstone of any science, which is honest verification. If you don't have honest verification, if you don't have an honest attempt to acquire new data to test a model, no matter how controversial the model, then you're up a creek. If you can prove that the agency in charge of getting that data on Mars has not been honest, then in analogy to the OJ trial, you know the first one or this one or whatever one, the judge or in this case the jury, the American people have a right to basically look at the witness, i.e. NASA, and say, well look, if you lied to us on this and this and this, how can we possibly believe you on that? And that's really what this is all about. What we're trying to do is to basically alert the American people, the taxpayers who are sending this mission back to Mars, to the fact that after this enormous effort to get new data on Cydonia, in fact we may not be able to trust the data itself because the process is flawed.
 
 [00:20:59] Art Bell:  
 All right, prove they lied.
@@ -419,7 +419,7 @@ Yes, yes, we do.
 We do.
 
 [00:32:56] Richard C. Hoagland:  
-Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close-up. But it is a reasonable presumption that if they had a heads-up, it came from Mariner 9.
+Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lowered the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close-up. But it is a reasonable presumption that if they had a heads-up, it came from Mariner 9.
 
 [00:33:22] Art Bell:  
 Okay.
@@ -1043,7 +1043,7 @@ It gets better.
 It does, huh? That's pretty good, all right. The documents. What do you imagine the documents to be that they found that laid all this out for them, that caused Kennedy to set that date and that time, that only that the landing only could have been done at that very moment, that in time?
 
 [01:17:44] Richard C. Hoagland:  
-Well, keep in mind that we have been looking at NASA data now: photographs, pictures, seismic evidence. The Lunar Science Conference is a vast compendium of orbiter, unmanned missions before Apollo, Apollo missions,
+Well, keep in mind that we have been looking at NASA data now: photographs, pictures, seismic evidence. The Lunar Science Conferences, a vast compendium of orbiter, unmanned missions before Apollo, Apollo missions,
 
 [01:17:59] Art Bell:  
 Sure,
