@@ -545,7 +545,7 @@ We would have done anything for a set of these priceless second, first generatio
 That's unbelievable.
 
 [00:52:39] Ken Johnston:  
-I was dumbfounded. I was stunned. These were original 70 mm Hasselblad film strips that were taken like you know the would then second generation made copies made directly off the original. And but I did wind up taking one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
+I was dumbfounded. I was stunned. These were original 70 mm Hasselblad film strips that were taken right from, you know, the would then second generation made copies made directly off the original. And but I did wind up taking one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
 
 [00:53:05] Art Bell:  
 Ken, can I ask you to get right into that phone and speak up for us?
