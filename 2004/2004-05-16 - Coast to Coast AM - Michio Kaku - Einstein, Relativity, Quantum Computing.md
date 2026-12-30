@@ -1398,7 +1398,7 @@ Well, the moon is in lockstep with the Earth, similar to the way Mercury is in l
 Professor, follow up on that. How important to life here on Earth is the moon?
 
 [02:25:42] Michio Kaku:  
-Without the moon, the Earth would tumble over a period of millions of years. Computer programs you can show using Newton's laws of motion that without a moon, the Earth's axis will eventually tumble, which means that the weather will go absolutely bonkers and life will be impossible on the Earth. Now, Mars has small moons, which means that Mars probably did tumble in the past and probably will probably tumble again. In which case, the weather on the Mars will also go very crazy when that happens. So we are lucky to have a moon that is large enough to stabilize the motion of the Earth, so that the Earth doesn't tumble and north and south then begin to tumble in outer space, making life impossible.
+Without the moon, the Earth would tumble over a period of millions of years. On computer programs you can show using Newton's laws of motion that without a moon, the Earth's axis will eventually tumble, which means that the weather will go absolutely bonkers and life will be impossible on the Earth. Now, Mars has small moons, which means that Mars probably did tumble in the past and probably will probably tumble again. In which case, the weather on the Mars will also go very crazy when that happens. So we are lucky to have a moon that is large enough to stabilize the motion of the Earth, so that the Earth doesn't tumble and north and south then begin to tumble in outer space, making life impossible.
 
 [02:26:29] Art Bell:  
 So the moon is absolutely essential to life, and without the moon, we would not be here.
