@@ -797,7 +797,7 @@ I suspect it's like a lot of other UFO cases. Billy Meier might have been onto s
 We heard over and over again the story about a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you heard that story over and over again.
 
 [01:17:45] Caller 6:  
-Well, both are the defectors from the group, and how can one man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million- Billy Meier case is not going to go away, and eventually a worldwide distribution of this information will come forward.
+Well, both are the defectors from the group, and how can one-armed man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million- Billy Meier case is not going to go away, and eventually a worldwide distribution of this information will come forward.
 
 [01:18:11] Art Bell:  
 All right, sir. Thank you. So that is a case you find intriguing, George.
