@@ -576,7 +576,7 @@ Do you have any guesses about its form?
 Pardon?
 
 [01:05:21] Art Bell:  
-Do you have any guesses or information about its form? That, in other words, after death, do you think that we will meet with the elders? Do you think we will see these people, or do you think it will be an entirely, perhaps the soul, just taken a different road?
+Do you have any guesses or information about its form? That, in other words, after death, do you think that we will meet with the elders? Do you think we will see these people, or do you think it will be an entirely, perhaps the soul, just taking a different road?
 
 [01:05:37] Betty Andreasson Luca:  
 Well, I think that positively there will be light, and I believe that Christ will be there for us.

@@ -1825,7 +1825,7 @@ They lost the tape.
 It was mailed all the way from Menlo Park to Palo Alto, you know, which have you can spit across the boundary.
 
 [02:10:20] Art Bell:  
-Well, maybe they had to send it to Rosemary.
+Well, maybe they had to send it to Rosemary Woods.
 
 [02:10:22] Jim Berkland:  
 He says we have a tracer on it. Sure, a year later, they still had a tracer on it. They thought they destroyed the evidence, but I had a letter written by my assistant who was on the extension phone, and he knows what went on.

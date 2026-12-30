@@ -580,7 +580,7 @@ That's what Kodak told me, also.
 Yes. So
 
 [00:46:30] Whitley Strieber:  
-Now, now, however, the film stock I have already been have determined could be completely counterfeited today from the get go. Using it can be seamlessly counterfeited. What you have to do is you have to find a way to date the chemicals that are in the stock that you're given. That has not been done yet. That type of laboratory analysis has not, to my knowledge, been done. However, I will say this: if the stock is definitely that old and is not a recently constructed counterfeit, then then I think it has to be real because I don't think those eye coverings would be something someone could have dreamed up. Then it's too unusual a detail. See what I mean?
+Now, now, however, the film stock I have already been have determined could be completely counterfeited today from the get go. Using it could be seamlessly counterfeited. What you have to do is you have to find a way to date the chemicals that are in the stock that you're given. That has not been done yet. That type of laboratory analysis has not, to my knowledge, been done. However, I will say this: if the stock is definitely that old and is not a recently constructed counterfeit, then then I think it has to be real because I don't think those eye coverings would be something someone could have dreamed up. Then it's too unusual a detail. See what I mean?
 
 [00:47:19] Art Bell:  
 Oh yes. Well, I've heard people speculate those were in effect sunglasses that, of course, our sun might produce rays that they couldn't handle.

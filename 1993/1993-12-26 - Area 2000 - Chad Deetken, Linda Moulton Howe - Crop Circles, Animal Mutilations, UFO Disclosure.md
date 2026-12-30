@@ -553,7 +553,7 @@ Well, getting back to Dr. Levengood, I did a test myself on germination. He did 
 What happens to the seeds of the stalks that he puts into a microwave oven to try to produce a similar effect? Do you get a similar effect with the seeds?
 
 [01:08:04] Chad Deetken:  
-I don't believe he's done a germination test on them yet, although it's obvious that this would be the next step.
+I don't believe he's done a germination test on them yet, although it's obvious that this will be the next step.
 
 [01:08:10] Art Bell:  
 Well, that's a good question, isn't it?
