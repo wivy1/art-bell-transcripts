@@ -1102,7 +1102,7 @@ Combination of all of that.
 Yeah, that really is true. People have - I've had one UFO sighting, Kevin. I had no camera. People called me up later and said, "Well, how come you didn't have a camera?" Well, because I don't carry a camera around as a normal part of my life. And even if I'd had one, the chances of getting it out in the dark situation I was in, getting it focused and getting anything at all usable would be slim and none.
 
 [01:14:04] Kevin Randle:  
-Yeah, I think people also overlooked that if you're trying to photograph an object that is fairly small in the sky that you can make out with your eye, but when you try to photograph it, you lose an awful lot of detail. There's a lot of variables involved.
+Yeah, I think people also overlook that if you're trying to photograph an object that is fairly small in the sky that you can make out with your eye, but when you try to photograph it, you lose an awful lot of detail. There's a lot of variables involved.
 
 There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with the technology available today, you can fake things so many different ways, and it's impossible to detect.
 
@@ -1418,7 +1418,7 @@ The bookstore should have it. If they don't have it in the bookstore, they can o
 Okay, Kevin, you have been a grand guest, and what I would like to do is get hold of you or have you get hold of me and book you in on Dreamland, our other program.
 
 [01:27:36] Kevin Randle:  
-I'm delighted to do so. Once I get back home, I'll give you a call next week.
+Oh, delighted to do so. Once I get back home, I'll give you a call next week.
 
 [01:27:39] Art Bell:  
 I'll look forward to it, Kevin. Thank you.

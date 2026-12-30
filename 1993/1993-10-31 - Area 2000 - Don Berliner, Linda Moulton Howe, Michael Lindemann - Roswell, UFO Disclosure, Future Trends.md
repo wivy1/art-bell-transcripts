@@ -759,7 +759,7 @@ On the alien tunneling in the Earth. Do you know, or do you have anything?
 That is a good question. Yes, a lot of people have talked, Don, about alien tunneling and that there are mazes of tunnels that run underground. some cases from one state to another. What have you heard about that?
 
 [01:06:04] Don Berliner:  
-Nothing that impresses me. I'd like to see some evidence of it. You know, there are lots of theories, but any theory that isn't backed up by something doesn't carry a whole lot of weight. And so, I don't know who these theories come from, and if there is anything to support the theories.
+Nothing that impressed me. I'd like to see some evidence of it. You know, there are lots of theories, but any theory that isn't backed up by something doesn't carry a whole lot of weight. And so, I don't know who these theories come from, and if there is anything to support the theories.
 
 [01:06:23] Art Bell:  
 Yep.
@@ -795,7 +795,7 @@ When was this actually? Can you tell-
 Yes, Nancy. The worst place in the whole U.S. to live, Yuba City, is what they say.
 
 [01:07:50] Caller 5 (Nancy):  
-Anyway, they. It was sighted at night. I don't know that it was a balloon. I don't know why people would be flying a hot air balloon at night. It was in the newspaper, the Healdsburg Tribune, and I think it was around November and December, or those months, that they sighted it, and they explain that it preambulated through the sky.
+Anyway, they. It was sighted at night. I don't know that it was a balloon. I don't know why people would be flying a hot air balloon at night. It was in the newspaper, the Healdsburg Tribune, and I think it was around November and December, or those months, that they sighted it, and they explained that it preambulated through the sky.
 
 [01:08:21] Art Bell:  
 Hmm.
