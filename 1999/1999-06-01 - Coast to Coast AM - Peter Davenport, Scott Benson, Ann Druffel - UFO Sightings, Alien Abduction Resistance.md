@@ -1578,7 +1578,7 @@ It's amazing, and he keeps on researching and getting experts to study the tape,
 Exactly.
 
 [01:38:34] Ann Druffel:  
-Shouldn't just draw conclusions.
+You shouldn't just draw conclusions.
 
 [01:38:36] Art Bell:  
 So it could be, Ann, that any number of things could be coexisting with us on Earth, either all the time or part time.

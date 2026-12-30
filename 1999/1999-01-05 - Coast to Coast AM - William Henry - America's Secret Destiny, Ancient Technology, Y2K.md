@@ -900,7 +900,7 @@ Egypt, okay. And it's solid gold.
 Made of solid gold. Yes, it's like a golden needle.
 
 [01:07:01] Art Bell:  
-Heavens, that would be. I wonder how much gold that would be a whole lot of gold.
+Heavens, that would be. I wonder how much gold that would be. That would be a whole lot of gold.
 
 [01:07:09] William Henry:  
 Yeah, I mean, when you think about like the Temple of Solomon, where this was housed in Jerusalem, there was something on the order of 138 tons of gold used in the construction of that temple alone.
