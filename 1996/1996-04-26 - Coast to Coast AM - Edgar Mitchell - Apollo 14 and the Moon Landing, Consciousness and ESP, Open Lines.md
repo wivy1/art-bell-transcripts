@@ -1271,7 +1271,7 @@ Thank you, thank you. Also, that the oh yeah, the unsolved mysteries had the Chu
 That's right. What did you think?
 
 [01:19:40] Caller 24:  
-Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the Yeti, the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951.
+Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the Yeti, the Sasquatch, the I have the plesiosaur theory of the Loch Ness, the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951.
 
 [01:20:18] Art Bell:  
 Long ago.
