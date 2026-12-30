@@ -746,7 +746,7 @@ Huh.
 And then from there, it's going to proceed in silicon and software very, very rapidly. That's my feeling, and genetic algorithms are the key. Those are those self-growing, self-learning bits of software that are a lot of fun to play with, and you learn amazing things from. And that's going to be really, very, very crucial to our development of true artificial intelligence.
 
 [00:50:25] Art Bell:  
-But kind of like constructing an airplane, you think we will only sort of look at the bird and the aerodynamics, and you know, figure it out.
+But kind of like constructing an airplane, you think we will only sort of look at the bird and the aerodynamics, and you know, figure it out?
 
 [00:50:34] Charles Shults III:  
 Well, at first, yes, we're going to have models like that. But then people are going to wonder what happens when we let the computer evolve its own structure of evolved network.

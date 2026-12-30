@@ -2040,7 +2040,7 @@ How you doing?
 Good.
 
 [01:59:00] Caller 16:  
-I'm not an angry caller like that one person that called up. I'm a little skeptical. Why the big stations five or seven? How come they haven't had them out?
+I'm not an angry caller like that one person that called up. I'm a little skeptical. Why the big stations five or seven? How come they haven't had them on?
 
 [01:59:08] Art Bell:  
 Five or seven?

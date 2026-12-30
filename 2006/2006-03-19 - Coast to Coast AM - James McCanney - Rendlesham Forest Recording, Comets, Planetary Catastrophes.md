@@ -1397,7 +1397,7 @@ And you remember a guy named Malachi Martin?
 Oh yes.
 
 [01:29:03] James McCanney:  
-Who said that one of his statements was the Vatican wanted to know if Hale-Bopp was Wormwood?
+Who said that one of his statements was the Vatican wanted to know if Hale-Bopp was Wormwood.
 
 [01:29:09] James McCanney:  
 And I know personally some of the astronomers who were hired to staff that facility because they came from the University of Minnesota, and they were comet scientists. A comet telescope is very different from any other brand of telescope.

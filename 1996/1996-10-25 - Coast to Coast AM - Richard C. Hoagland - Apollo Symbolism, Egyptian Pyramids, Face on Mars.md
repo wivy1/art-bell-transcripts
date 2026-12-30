@@ -584,7 +584,7 @@ You know, drop sugar in a coffee cup and see what happens.
 Sure.
 
 [00:41:34] Richard C. Hoagland:  
-So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megapolis that Cairo has become, and probably the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
+So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megalopolis that Cairo has become, and probably the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
 
 [00:42:07] Art Bell:  
 Right.

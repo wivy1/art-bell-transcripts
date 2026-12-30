@@ -1349,7 +1349,7 @@ I have a problem with your view in that we wouldn't be able to handle it, or at 
 Well, I didn't say that they couldn't. I said some people clearly would not be able to handle it. Do you challenge that?
 
 [01:26:18] Caller 25 (Mike):  
-Well, I believe that they wouldn't, but I have a bigger problem with the fact that we're dealing with deception as it is, and I see that as a larger problem. If we start getting some truth about what's out there and about how everything works, it might end up being more beneficial than non-beneficial. Do you understand what I'm saying?
+Well, I believe that they wouldn't, but I have a bigger problem with the fact that we're dealing with a deception as it is, and I see that as a larger problem. If we start getting to some truth about what's out there and about how everything works, it might end up being more beneficial than non-beneficial. Do you understand what I'm saying?
 
 [01:26:45] Art Bell:  
 Yes. There's a lot of people who feel that way, but the question is not about them. The question is about the, admittedly, the minority, but still a large number of people numerically, who would go batoid.
