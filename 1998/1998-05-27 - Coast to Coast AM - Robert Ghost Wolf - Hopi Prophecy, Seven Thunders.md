@@ -254,7 +254,7 @@ That's all right. Everybody makes that mistake.
 Yeah, kind of nervous. Yeah, first time listener.
 
 [00:27:23] Art Bell:  
-All right. Well, it's better your radio is not just first time listener.
+All right. Well, it's better your radio isn't on. Just first-time listener?
 
 [00:27:27] Caller 4:  
 I mean, for first time caller.

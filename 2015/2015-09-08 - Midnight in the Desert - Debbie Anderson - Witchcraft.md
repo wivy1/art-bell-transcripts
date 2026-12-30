@@ -1484,8 +1484,12 @@ No, it's getting worse and worse. So let's disconnect and you call me back again
 I will do that. Okay.
 
 [01:26:59] Art Bell:  
-All right, thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and here she is. Okay, Debbie. Let's see if it's better.
+All right, thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and here she is. Okay, Debbie. Let's see if it's-
 
+[01:27:15] Debbie Anderson:  
+Is this better?
+
+[01:27:16] Art Bell:  
 No, it's right back to being bad again.
 
 [01:27:20] Debbie Anderson:  
