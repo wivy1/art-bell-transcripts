@@ -1306,7 +1306,7 @@ But the point of it is, is I also videotape UFOs, and I have a website, and I wa
 Wow.
 
 [01:23:26] Caller 7 (Posey Gilbert):  
-Actually, in my pictures also, and I was speaking about these things on my - on the tapes when I was taping them. I used to call them black flashes, black pulses, because you just see them and poof, they're gone. I would constantly complain, oh, I just saw a black pulse or a black flash or a black capsule.
+They're actually in my pictures also, and I was speaking about these things on my - on the tapes when I was taping them. I used to call them black flashes, black pulses, because you just see them and poof, they're gone. I would constantly complain, oh, I just saw a black pulse or a black flash or a black capsule.
 
 [01:23:44] Jose Escamilla:  
 Right.
