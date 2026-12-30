@@ -295,11 +295,8 @@ I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of cours
 [00:34:54] Caller 4 (Dan):  
 Hi, Art.
 
-[00:34:55] Art Bell:  
-Hi, in
-
 [00:34:55] Caller 4 (Dan):  
-Idaho Falls.
+Dan in Idaho Falls.
 
 [00:34:56] Art Bell:  
 Yo, Dan.
