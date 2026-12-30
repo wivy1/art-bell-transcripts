@@ -2520,7 +2520,7 @@ Didn't recognize your card, huh?
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
 [02:53:55] Art Bell:  
-Well, it'll be interesting to see how many people have the same exact problem. They've supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank-
+Well, it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank-
 
 [02:54:09] Caller 38:  
 Right.
