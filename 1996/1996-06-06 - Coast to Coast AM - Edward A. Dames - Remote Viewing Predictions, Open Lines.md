@@ -1634,10 +1634,10 @@ Yeah, I had to buy a new one. Mine wouldn't get the job done, so I had to go out
 Well, it's a cool picture, but not that cool.
 
 [01:40:06] Caller 20 (Sid):  
-No, it's
+No, it's all right.
 
 [01:40:08] Art Bell:  
-All right. Yeah. Anyway, you're going to enjoy your computer, so I'm, you know, you made a good move.
+Yeah. Anyway, you're going to enjoy your computer, so I'm, you know, you made a good move.
 
 [01:40:12] Caller 20 (Sid):  
 Oh yeah, no problem on that.

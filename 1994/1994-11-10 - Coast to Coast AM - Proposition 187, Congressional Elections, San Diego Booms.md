@@ -3164,10 +3164,10 @@ Oh, yes.
 Why doesn't somebody just call the Bureau of Engraving? I think they're a branch of the Treasury, and just get the straight scoop.
 
 [02:50:53] Art Bell:  
-That's a good idea.
+That's a good idea. I'm all for that.
 
-[02:50:54] Caller 50 (Larry):  
-I'm all for that. That was pretty much pretty much the only point I wanted to make.
+[02:50:58] Caller 50 (Larry):  
+That was pretty much pretty much the only point I wanted to make.
 
 [02:51:00] Art Bell:  
 Okay, when you get hold of them, let us know what they say.
