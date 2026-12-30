@@ -1766,7 +1766,7 @@ Hmm.
 And I can tell you also that the price of hydrogen will always be getting cheaper in the future, whereas the price of gasoline will always be getting more expensive.
 
 [01:34:33] Art Bell:  
-Will always be getting more expensive, yes.
+More expensive, yes.
 
 [01:34:36] Harry Braun:  
 Because one's running out and one isn't.
