@@ -931,10 +931,10 @@ You're very welcome.
 The first thing I'd like to say is I'm very empathetic with you guys in the Philippines. I'm calling from beautiful downtown Katrinaville.
 
 [02:11:48] Art Bell:  
-Huh. Ah, very, very nice.
+Huh.
 
-[02:11:50] Caller 12 (Vance):  
-El Niño has kept our currents to keep the storms out in the Atlantic, and you're getting it all this year.
+[02:11:49] Caller 12 (Vance):  
+Ah, very, very nice. El Niño has kept our currents to keep the storms out in the Atlantic, and you're getting it all this year.
 
 [02:12:00] Art Bell:  
 That's a fact. That and we've had some really wicked ones.
