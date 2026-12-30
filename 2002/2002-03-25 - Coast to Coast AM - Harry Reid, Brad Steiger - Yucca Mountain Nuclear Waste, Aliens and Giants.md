@@ -2183,7 +2183,7 @@ Oh great!
 Oh my God!
 
 [02:31:14] Caller 5 (John):  
-Thank God! Finally got it through to you.
+Thank God! I finally got it through to you.
 
 [02:31:16] Art Bell:  
 I'll tell you what I'm going to do. I'm going to email this to Keith, my webmaster.

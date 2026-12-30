@@ -941,7 +941,7 @@ From Nebraska.
 Yes, sir.
 
 [01:08:32] Caller 14:  
-Yes, we got a good name for your cat yet?
+Yes, have you got a good name for your cat yet?
 
 [01:08:35] Art Bell:  
 Well, the two I like best so far, I think, are Cusco and Comet.

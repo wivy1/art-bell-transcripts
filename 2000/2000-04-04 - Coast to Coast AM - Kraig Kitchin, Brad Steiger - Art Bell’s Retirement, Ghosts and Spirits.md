@@ -2285,7 +2285,7 @@ And I got two very short stories for you.
 Okay.
 
 [02:38:29] Caller 15 (Gerard):  
-They're angels, and the first story is that there was a revival. I believe, yeah, it was in Africa, and these are from some friends of mine. They told me about. They were there, and they were on this wooden stand, and you know, a platform.
+They're angels, and the first story is that there was a revival. I believe, yeah, it was in Africa, and these are from some friends of mine. They told me about it. They were there, and they were on this wooden stand, and you know, a platform.
 
 [02:38:45] Brad Steiger:  
 Right.

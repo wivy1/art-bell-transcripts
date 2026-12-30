@@ -881,7 +881,7 @@ Right. Take care. It's number 73. You know, there's really nothing else like wha
 Mike. I'm calling from the Strip.
 
 [01:03:41] Art Bell:  
-In Las Vegas.
+In Las Vegas?
 
 [01:03:42] Caller 19 (Mike):  
 Yes.
