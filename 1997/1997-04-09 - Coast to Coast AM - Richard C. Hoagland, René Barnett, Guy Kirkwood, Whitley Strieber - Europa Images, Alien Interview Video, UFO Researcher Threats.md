@@ -160,7 +160,7 @@ Right, and was able to contact a representative there, and has been in conversat
 How long is the actual footage?
 
 [00:13:15] René Barnett:  
-Now, the actual footage that the gentleman has, I'm not sure how long. The Rocket Pictures people have obtained just about three minutes, just shy of three minutes of video.
+Now, the actual footage that the gentleman has, I'm not sure how long. The Rocket Pictures people have obtained just about three minutes, just shy of three minutes.
 
 [00:13:26] Art Bell:  
 All right, about three minutes. That's all I've really heard there is. Now, maybe there's more, but-

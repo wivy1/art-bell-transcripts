@@ -1877,7 +1877,7 @@ Yes.
 Conventional quantum cosmology would call the multiverse. I'm calling it the super universe, borrowing the term from the Urantia Book without endorsing the Urantia Book. The super universe is the collection, the egg carton containing all of these separate universes, which are not dynamic or moving. It's consciousness moving through them, much like film moving through a projector, creates the illusion of motion.
 
 [02:27:09] Art Bell:  
-Okay, so then our sense or understanding of time is merely the speed at which we're moving through these dimensions.
+Okay, so then our sense or understanding of time is merely the speed at which we're moving through these dimensions?
 
 [02:27:17] M. R. Franks:  
 Absolutely.
