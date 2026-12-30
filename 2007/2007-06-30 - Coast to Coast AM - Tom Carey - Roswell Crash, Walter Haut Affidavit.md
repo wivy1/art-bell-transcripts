@@ -563,7 +563,7 @@ Three weeks ago, and when did you get the information on the sealed statement in
 December,
 
 [01:03:57] Art Bell:  
-December,
+December?
 
 [01:03:58] Tom Carey:  
 Yes. So it was in the manuscript. We finished the manuscript in December. Sent it to the publisher, and it hit the bookstores, most notably Barnes and Noble, three weeks ago.

@@ -617,7 +617,7 @@ Yes,
 And where do we stand with that?
 
 [00:52:04] Guillermo Gonzalez:  
-Was announced in August 1996 by NASA scientists, and they have something like 8 or 10 independent lines of evidence arguing for ancient life on Mars. And those have been contested. It has been debated, and those lines of argumentation have been knocked down one by one. The last one that's being debated are the magnetite crystals. These small, tiny, microscopic crystals, which are susceptible to magnetic orientation, and they look like the kind of crystals that are present in some bacteria, magnetotactic bacteria.
+It was announced in August 1996 by NASA scientists, and they have something like 8 or 10 independent lines of evidence arguing for ancient life on Mars. And those have been contested. It has been debated, and those lines of argumentation have been knocked down one by one. The last one that's being debated are the magnetite crystals. These small, tiny, microscopic crystals, which are susceptible to magnetic orientation, and they look like the kind of crystals that are present in some bacteria, magnetotactic bacteria.
 
 [00:52:37] Art Bell:  
 That would indicate life. So you're saying every other so-called proof of life within that rock has been knocked down, save this one that you're discussing now.
