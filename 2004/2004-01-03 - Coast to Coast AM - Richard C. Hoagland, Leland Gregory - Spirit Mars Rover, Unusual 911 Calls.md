@@ -1019,7 +1019,7 @@ I just want money. You know, I'm an American. Actually, I came about finding thi
 Ah.
 
 [00:46:10] Leland Gregory:  
-So we wrote it, and he published it. Before it hit the stands, I moved to Chicago to train at Second City, which was always a dream of mine. And while I was there, I met a man in my class who also turned out to be a writer for the Associated Press. And he said, "Hey, why don't I write a story about your book?" and I went okay. That sounds good.
+So we wrote it, and he published it. Before it hit the stands, I moved to Chicago to train at Second City, which was always a dream of mine. And while I was there, I met a man in my class who also turned out to be a writer for the Associated Press. And he said, "Hey, why don't I write a story about your book?" And I went, "Okay, that sounds good."
 
 [00:46:32] Art Bell:  
 Yeah,

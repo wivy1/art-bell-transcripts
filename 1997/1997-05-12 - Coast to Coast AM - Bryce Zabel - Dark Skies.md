@@ -188,7 +188,7 @@ Sure.
 If you had your druthers and you could pick any hour of any day of the week, where would you have put Dark Skies?
 
 [00:15:37] Bryce Zabel:  
-I'd love to be on at ten o'clock on a Monday, Tuesday, Wednesday, or Thursday night because people tend to. I mean, Art, it this way: people tend to be home because they have to work the next day on those nights.
+I'd love to be on at ten o'clock on a Monday, Tuesday, Wednesday, or Thursday night because people tend to. I mean, look at it this way: people tend to be home because they have to work the next day on those nights.
 
 [00:15:50] Art Bell:  
 No.

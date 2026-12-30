@@ -1106,7 +1106,7 @@ Yes.
 Towards the first of the year, or some time around then, and Story had given a presentation, and he closed his presentation by pointing to like a depiction of the Grays, and he said, gentlemen, something to the effect that, "These guys are real."
 
 [01:12:53] Art Bell:  
-Actually, that's exactly right, Gordon. Story was in Hawaii. I have a very good friend- well, say a very good friend, an acquaintance, who works at a television station in Honolulu, and he went and covered a talk that Story was giving.
+Actually, that's exactly right, Gordon. Story was in Hawaii. I have a very good friend- well, I should say a very good friend, an acquaintance, who works at a television station in Honolulu, and he went and covered a talk that Story was giving.
 
 [01:13:10] Gordon Cooper:  
 Mm-hmm.
