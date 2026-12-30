@@ -614,7 +614,7 @@ You know what? I just heard that the other day. I'm a little concerned about tha
 In about 10 billion years, it's going to be a hostile takeover. Andromeda is much bigger than the Milky Way. We're going to be gobbled up, just like a big fish eats a little fish.
 
 [00:45:40] Art Bell:  
-Yeah, but weren't they talking about a smaller galaxy that is in very close Proximity now to ours, that's about to collide with ours. I heard the other day somewhere there was a smaller galaxy.
+Yeah, but weren't they talking about a smaller galaxy that is in very close Proximity now to ours, that's about to collide with ours? I heard the other day somewhere there was a smaller galaxy.
 
 [00:45:53] Michio Kaku:  
 There are smaller globular clusters and smaller things, but Andromeda is a big one. It's about 2 million or so light years away, and it's gigantic, and it's much bigger than our puny Milky Way galaxy.
