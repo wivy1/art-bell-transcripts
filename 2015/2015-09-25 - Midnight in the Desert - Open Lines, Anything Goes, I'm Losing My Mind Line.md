@@ -1463,7 +1463,7 @@ Hey, Art. It's Tom from Florida.
 Yes. Hi.
 
 [01:10:47] Caller 16 (Tom):  
-Sorry, I was just laughing at these last two callers. I think I don't know. They got some problems. I think. But anyway, I have two things, if it's okay. The first is about last night's show. I heard. I heard something. I don't. It might have been one on one of your older shows about how possibly the reason why these beings might be doing tests and things on us.
+Sorry, I was just laughing at these last two callers. I think I don't know. They got some problems. I think. But anyway, I have two things, if it's okay. The first is about last night's show. I heard. I heard something. I don't know. It might have been one on one of your older shows about how possibly the reason why these beings might be doing tests and things on us.
 
 [01:11:11] Art Bell:  
 Yes.
