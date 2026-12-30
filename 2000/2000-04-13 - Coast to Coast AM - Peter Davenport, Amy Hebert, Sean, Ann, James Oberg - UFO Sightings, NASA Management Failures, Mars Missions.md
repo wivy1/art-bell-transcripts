@@ -1466,7 +1466,7 @@ There's what happens, and the reason that STS-80 is glad you mentioned that too,
 Good.
 
 [01:47:10] James Oberg:  
-As you do every night, they as you're looking back down behind you, the shuttle is orbiting and it's pointing its belly forward or its tail forward and it's in a completely random orientation in orbit. And the you look backward because that's where the lightning is. Some as you go around the Earth, you come up into sunlight and the sun is now all around the shuttle.
+As you do every night, they as you're looking back down behind you, as the shuttle is orbiting and it's pointing its belly forward or its tail forward and it's in a completely random orientation in orbit. And the you look backward because that's where the lightning is. Some as you go around the Earth, you come up into sunlight and the sun is now all around the shuttle.
 
 [01:47:32] Art Bell:  
 Right.
@@ -1514,7 +1514,7 @@ I had a hard time even seeing that because I originally people because I have se
 Yes,
 
 [01:54:30] James Oberg:  
-And he had he plotted out these crisscross grids very precisely, and he even had the Tunguska impact in 1908 in the center of one of his grid points. Well, that was the first edition of his book. Someone wrote to him and said that he actually got in the location of the Tunguska impact wrong by 2,000 miles, and he looked at it and said, "By gosh, you're right." And he put the new location in. He said it fit his grid pattern even better.
+And he had he plotted out these crisscross grids very precisely, and he even had the Tunguska impact in 1908 in the center of one of his grid points. Well, that was the first edition of his book. Someone wrote to him and said that he actually gotten the location of the Tunguska impact wrong by 2,000 miles, and he looked at it and said, "By gosh, you're right." And he put the new location in. He said it fit his grid pattern even better.
 
 [01:54:56] Art Bell:  
 But you do agree?
