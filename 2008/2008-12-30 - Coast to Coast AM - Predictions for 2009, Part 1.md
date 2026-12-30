@@ -1097,16 +1097,10 @@ Despite it all.
 Yeah, as rotten as eight has been and nine is likely to be, I'm afraid.
 
 [01:10:34] Caller 19 (Mark):  
-It just makes us swim harder when we have to go upstream.
+It just makes us swim harder when we have to go upstream. We just have to try harder.
 
-[01:10:37] Art Bell:  
-We just have to try harder.
-
-[01:10:38] Caller 19 (Mark):  
-In fact,
-
-[01:10:39] Art Bell:  
-Yes. Well, what do you foresee for '09?
+[01:10:38] Art Bell:  
+That's a fact, yes. Well, what do you foresee for '09?
 
 [01:10:43] Caller 19 (Mark):  
 Well, I think it's really it's almost a non prediction, but it's a prediction because it's still in the future. But it seems so foreordained by the economic forces and conditions which are occurring right now that there's a natural lead into basically the commercial real estate sector folding essentially, just like the real estate. I mean, the residential real estate sector has largely folded, but the commercial real estate sector, I believe, will fold at least as fast, and it will happen within the first quarter, you know, of 2009.

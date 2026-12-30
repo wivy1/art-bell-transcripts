@@ -974,7 +974,7 @@ Well, let's test what you don't believe in the Bible. The Bible begins with Gene
 Right.
 
 [00:54:44] Art Bell:  
-Let there be light and so forth and so on. The creation of the earth, the placement of Adam and then Eve. All of that baloney.
+Let there be light and so forth and so on. The creation of the earth, the placement of Adam and then Eve. All of that baloney?
 
 [00:54:56] James Van Praagh:  
 Oh no, I don't believe that's all. I believe a lot of that's Bible stories. I think some of it is baloney. I think Adam and Eve is baloney. I think it's mythological.
