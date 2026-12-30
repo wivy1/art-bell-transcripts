@@ -1492,7 +1492,7 @@ Oh,
 And I'm just wondering if this experiment that you're doing could be kind of the hand that pushes it. So I'm just wanting to make a request that you do this every weekend. This experiment, because-
 
 [02:23:21] Art Bell:  
-I don't know that we needed every weekend. What we need is concrete proof that we, over the next, let's say, several days to a week, get a massive increase in sightings. That would be worth something.
+I don't know that we need it every weekend. What we need is concrete proof that we, over the next, let's say, several days to a week, get a massive increase in sightings. That would be worth something.
 
 [02:23:36] Caller 28 (Dan):  
 Absolutely. Well, you're obviously going somewhere with this, so I want to see something happen.
