@@ -452,7 +452,7 @@ That's right.
 What amazes me is the possibilities here. I'm speaking mostly because this is something that I don't really understand. But if this processor, what's processing this machine, is-it's obviously it's subatomic. It's on a strictly energy level. If we can manipulate this to where things can be both one and zero, or you know, on and off at the same time, could we then the possibilities of something like you know, the Matrix, or not necessarily a fictional or a fake existence, but exist somehow in you know, multiple places at the same time?
 
 [00:37:16] Art Bell:  
-Yes, yes, yes. I'll go. Quantum computer might eventually have the power to create a reality.
+Yes, yes, yes. A quantum computer might eventually have the power to create a reality.
 
 [00:37:24] Caller 8:  
 Exactly.

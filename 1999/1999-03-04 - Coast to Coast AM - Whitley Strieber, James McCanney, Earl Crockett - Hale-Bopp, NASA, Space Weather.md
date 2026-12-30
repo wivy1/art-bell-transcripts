@@ -857,13 +857,13 @@ Volcanic?
 Yeah, it's a volcanic plume, just like you see off of Io. And you can also see the secondary nucleus in that picture.
 
 [00:43:25] Art Bell:  
-All right, all right. Then you have not yet still given me, other than the paradigm change, any motivation for hiding all of this information? Again, I ask, why would they hide?
+All right, all right. Then you have not yet still given me, other than the paradigm change, any motivation for hiding all of this information? Again, I ask, why would they hide it?
 
 [00:43:34] Whitley Strieber:  
 I'm not getting a motivation either.
 
 [00:43:36] James McCanney:  
-Well, you don't understand the mentality of the people at NASA and the incredible amount of work that they went through to establish those paradigms in the '70s, and the amount of.
+Well, you don't understand the mentality of the people at NASA and the incredible amount of work that they went through to establish those paradigms in the '70s, and the amount of effort.
 
 [00:43:48] Art Bell:  
 Wait a minute. NASA is a space agency.
