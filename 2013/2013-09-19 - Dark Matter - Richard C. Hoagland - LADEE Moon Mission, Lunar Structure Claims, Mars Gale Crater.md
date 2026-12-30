@@ -258,7 +258,7 @@ And that's what 1967. 1967.
 1967, unmanned Surveyor spacecraft on the moon after sunset.
 
 [00:18:52] Art Bell:  
-Yeah, I know, but shattered lunar dome.
+Yeah, I know, but shattered lunar dome?
 
 [00:18:56] Richard C. Hoagland:  
 Well, think of this: you've got a TV camera. This is an old-style Vidicon TV camera, which is insensitive as hell. Yeah, I don't know if you ever were in a TV studio back then, but they were really they were the best we had, and they were terrible compared to what we have now, CCDs and all that.
