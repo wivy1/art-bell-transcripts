@@ -839,7 +839,7 @@ Oh, yeah, you've got to stick to the facts and make it at least somewhat factual
 So what? You got a chance to read this and said, I'm sorry, I'm not associating with this, or what?
 
 [00:46:40] Bob Lazar:  
-Well, they never give you right of refusal to the script. You're dealing with a movie company, and I'm sure you know that. So then you go,
+Well, they never give you right of refusal to the script when you're dealing with a movie company, and I'm sure you know that. So then you go,
 
 [00:46:47] Art Bell:  
 Oh my God, what have they done to me?

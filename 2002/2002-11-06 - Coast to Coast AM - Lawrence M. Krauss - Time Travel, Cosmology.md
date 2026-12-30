@@ -1706,13 +1706,13 @@ I mean, it's very, very difficult to imagine it scaled up to human size, or anyt
 Sure. Thanks so much. And I have read your book. It's a very good book. Thank you.
 
 [02:29:19] Art Bell:  
-Okay. Take care. Speaking of books, you've written quite a few. Let's see. Let's see. Atom: A single oxygen atom's journey from the Big Bang to life on Earth and beyond. That would be your latest or your latest.
+Okay. Take care. Speaking of books, you've written quite a few. Let's see. Let's see. Atom: A single oxygen atom's journey from the Big Bang to life on Earth and beyond. That would be your latest or your-
 
-[02:29:35] Lawrence M. Krauss:  
-Okay.
+[02:29:34] Lawrence M. Krauss:  
+That's my latest.
 
 [02:29:35] Art Bell:  
-And before that, Beyond Star Trek: Physics from Alien Invasions to the End of Time. Boy, you're good with titles. The Physics of Star Trek. So you were a Trekkie, huh?
+Your latest, okay. And before that, Beyond Star Trek: Physics from Alien Invasions to the End of Time. Boy, you're good with titles. The Physics of Star Trek. So you were a Trekkie, huh?
 
 [02:29:47] Lawrence M. Krauss:  
 Well, I never dressed up, but I certainly watched it.
