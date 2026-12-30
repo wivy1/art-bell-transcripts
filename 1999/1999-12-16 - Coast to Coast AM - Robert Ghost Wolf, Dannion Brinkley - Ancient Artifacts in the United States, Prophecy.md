@@ -704,7 +704,7 @@ Because a lot for Art Bell.
 Well, I'm just here as a conduit to let you guys tell the story, and this is some damn story. I-
 
 [00:31:13] Dannion Brinkley:  
-Art, think about it from this way. Here's the capstone. What my inner nature of going through that stuff? I know the room's there, and I can feel and sense things. This is a machine, but in the capstone, especially with the gold, when would it be the most important time in it, if it was a machine.
+Art, think about it from this way. Here's the capstone. What my inner nature of going through that stuff? I know the room's there, and I can feel and sense things. This is a machine, but in the capstone, especially with the gold, what would it be the most important time in it, if it was a machine.
 
 [00:31:31] Art Bell:  
 Dan, you and I both know Zahi is one of the most stubborn individuals on the face of the globe, perhaps short of yourself.
