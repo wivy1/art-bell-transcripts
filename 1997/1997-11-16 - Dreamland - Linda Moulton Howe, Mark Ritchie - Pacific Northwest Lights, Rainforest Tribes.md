@@ -53,7 +53,7 @@ How many pieces?
 36 pieces. You could count them?
 
 [00:03:38] Ken Henriksson (recording):  
-Well, 45 seconds is a long time.
+Why, 45 seconds is a long time.
 
 [00:03:40] Linda Moulton Howe (recording):  
 So you were able to watch this for 45 seconds?
