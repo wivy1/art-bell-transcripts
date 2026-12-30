@@ -781,7 +781,7 @@ So you're basically saying there's a political reason to keep it quiet?
 That's right. Of course I am.
 
 [01:01:04] Richard C. Hoagland:  
-Okay. I mean, but we have to get this out on the table. You know, people say to me, you know, why wouldn't NASA make this public? Wouldn't this be a gold card for NASA? Wouldn't it unleash the space program? And what you have just said is one of the most important, salient pieces of analysis, which is the motivation. In other words, Brookings is alive and well. We have not grown up, according to this. We really would be devastated. There would be tremendous systemic changes, which certain people in positions of power have simply decided we are not going to allow. Period. End of discussion.
+Okay. I mean, but we have to get this out on the table. You know, people say to me, you know, why wouldn't NASA make this public? Wouldn't this be a gold card for NASA? Wouldn't it unloose the space program? And what you have just said is one of the most important, salient pieces of analysis, which is the motivation. In other words, Brookings is alive and well. We have not grown up, according to this. We really would be devastated. There would be tremendous systemic changes, which certain people in positions of power have simply decided we are not going to allow. Period. End of discussion.
 
 [01:01:42] Art Bell:  
 All right.

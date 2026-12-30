@@ -1597,7 +1597,7 @@ That can't get to the glass. That that the simple fact of producing in a vacuum 
 All right.
 
 [01:54:35] Richard C. Hoagland:  
-Now let me tell you one of the interesting things. We got a call from Popular Mechanics this morning. They're coming, and when I started laying out the model, which is that this stuff is made of glass and all that, and it's stronger than steel on the moon, et cetera. The guy said, "Oh," he says, "we're doing a feature on building bridges out of glass here on Earth."
+Now let me tell you one interesting thing. We got a call from Popular Mechanics this morning. They're coming, and when I started laying out the model, which is that this stuff is made of glass and all that, and it's stronger than steel on the moon, et cetera. The guy said, "Oh," he says, "we're doing a feature on building bridges out of glass here on Earth."
 
 [01:54:52] Art Bell:  
 Ha ha ha ha!

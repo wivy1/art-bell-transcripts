@@ -2402,7 +2402,7 @@ He also then added, "If you can keep it."
 Mm-hmm.
 
 [02:26:14] Richard C. Hoagland:  
-The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the Enterprise Mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
+The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launched the Enterprise Mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
 
 [02:27:13] Art Bell:  
 As a reference, at least, West of the Rockies, you're on the air with Richard C. Hoagland in New York. Hello. Hello. Where are you?
@@ -2494,7 +2494,7 @@ It's only tremendous in that nobody expected it.
 Never previously detected.
 
 [02:29:45] Richard C. Hoagland:  
-Well, never previously looked for. Remember, you can't find something unless you're willing to look, and nobody in the astronomical community would have given a dollar to Navy beans that a comet would be emitting X-rays. So until this close flyby, nobody ever looked. That's number one. Number two, they didn't have the equipment upstairs in orbit to look. You can't see X-rays from the ground. You got to be in orbit.
+Well, never previously looked for. Remember, you can't find something unless you're willing to look, and nobody in the astronaut community would have given a dollar to Navy beans that a comet would be emitting X-rays. So until this close flyby, nobody ever looked. That's number one. Number two, they didn't have the equipment upstairs in orbit to look. You can't see X-rays from the ground. You got to be in orbit.
 
 There was a specific satellite called the ROSAT for I forget what the acronym stands for, but anyway, it can see X-rays.
 
@@ -2508,7 +2508,7 @@ It can make images of objects in space in X-rays.
 Well, it saw.
 
 [02:30:20] Richard C. Hoagland:  
-What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X-rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
+What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find some." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X-rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
 
 [02:31:01] Art Bell:  
 Why? Why? Why is it emitting X-rays?
@@ -3458,7 +3458,7 @@ Yes, for what they call flat field frame,
 They can sure point at the moon.
 
 [03:11:42] Richard C. Hoagland:  
-They can sure point it, so they’re lying to us, and we've caught them in the lie. It's not that I haven't asked the question, sir. It's that NASA, your friendly local space agency, taking your money, is not telling you the truth.
+They can sure point it, so they’re lying to us, and we've caught them in the lie. It's not that I haven't answered the question, sir. It's that NASA, your friendly local space agency, taking your money, is not telling you the truth.
 
 [03:11:56] Art Bell:  
 Because they don't want to point at the moon.
