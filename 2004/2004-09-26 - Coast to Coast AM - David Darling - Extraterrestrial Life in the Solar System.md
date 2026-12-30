@@ -1312,7 +1312,7 @@ Yeah.
 Forget, throw away that one for a moment. I'm talking about our physiology, our human physiology being unable to sustain itself for long periods, way out there, not in low Earth orbit, but way out there.
 
 [01:16:01] David Darling:  
-I don't think the way out that makes any difference. You're still in space. You know, the only there's really no more dangers to being in interstellar space than there is in interplanetary space. In fact, it's safer in some respects because there's less.
+I don't think the way out there makes any difference. You're still in space. You know, the only there's really no more dangers to being in interstellar space than there is in interplanetary space. In fact, it's safer in some respects because there's less.
 
 [01:16:15] Art Bell:  
 Well, I mean, muscles atrophying, that's-
