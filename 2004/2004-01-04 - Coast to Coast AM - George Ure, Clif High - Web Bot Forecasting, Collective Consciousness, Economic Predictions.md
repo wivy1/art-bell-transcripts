@@ -1085,7 +1085,7 @@ Now each of those has time quantities because the verbs being used con, stole, a
 So you're trying to teach a computer to read the emotional value of the return that it gets. With regard,
 
 [00:56:28] Clif High:  
-We have succeeded in doing.
+We have succeeded in doing so.
 
 [00:56:29] Art Bell:  
 You have succeeded in doing so, and so.
