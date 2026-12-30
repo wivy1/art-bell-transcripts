@@ -38,7 +38,7 @@ Oh yeah.
 So we don't notice like they're integrating them into society, so they'll just in the future they'll be like our buddies.
 
 [00:24:41] Art Bell:  
-Absolutely no question about it. So that one day, we do hear about aliens arriving or see it on the nightly news with Mr. Brokaw, it will not be such a shock to us because we've been seeing it in movies and television and well, hearing about it on my program and
+Absolutely no question about it. So that one day, if we do hear about aliens arriving or see it on the nightly news with Mr. Brokaw, it will not be such a shock to us because we've been seeing it in movies and television and well, hearing about it on my program and
 
 [00:24:59] Caller 1 (Julie):  
 It's really gotten bad in commercials.

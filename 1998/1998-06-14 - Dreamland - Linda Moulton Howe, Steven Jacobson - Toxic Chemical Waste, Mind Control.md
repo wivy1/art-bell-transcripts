@@ -216,7 +216,7 @@ Now there's laws against that, you know.
 No, they're not.
 
 [00:30:29] Art Bell:  
-No, there's not.
+No, there's not?
 
 [00:30:30] Steven Jacobson:  
 No, they're not. I know that that strikes you perhaps as odd because you were under the assumption that there were laws protecting us from subliminal messaging.
