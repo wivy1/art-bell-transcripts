@@ -1662,7 +1662,7 @@ I was wondering if you possibly thought, given the fact that there are parallel,
 Yes.
 
 [01:41:33] Caller 7 (Tim):  
-And given the fact that the odd, the subject's mind is in a paranormal state, if he's actually rippling back and forth between the dimension and seeing different variations of the same being in different forms?
+And given the fact that the subject's mind is in a paranormal state, if he's actually rippling back and forth between the dimension and seeing different variations of the same being in different forms?
 
 [01:41:52] Ann Druffel:  
 Well, of course, a parallel universe. I would have to have that proven to me. You see, before I could answer that.
