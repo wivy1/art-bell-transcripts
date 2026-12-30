@@ -728,7 +728,7 @@ Yeah. If I had it to do over again, if I would be real friendly with everybody o
 Would you?
 
 [00:35:45] Chuck Barris:  
-Oh yeah, and I would. I mean, because I think I was kind of obnoxious and more than kind of, and I think that if I had to, I just would be nicer, and I wouldn't take the criticism as you know that way. This is what I think. But it's funny because, you know, I'm getting reviews for the book, and the good reviews are great. But when I see a bad line in some review, I get that old feeling again.
+Oh yeah, and I would. I mean, because I think I was kind of obnoxious and more than kind of, and I think that if I had to do, I just would be nicer, and I wouldn't take the criticism as you know that way. This is what I think. But it's funny because, you know, I'm getting reviews for the book, and the good reviews are great. But when I see a bad line in some review, I get that old feeling again.
 
 [00:36:13] Art Bell:  
 Well, see, then you haven't changed.
