@@ -1083,7 +1083,7 @@ So again, prior to the Big Bang, you're suggesting one alternative is there was 
 Yes.
 
 [01:20:48] Art Bell:  
-And the other.
+And the other?
 
 [01:20:49] Charles Seife:  
 And the other was that you have these pre-existing world sheets, membranes smacking into each other. That's the ekpyrotic universe.

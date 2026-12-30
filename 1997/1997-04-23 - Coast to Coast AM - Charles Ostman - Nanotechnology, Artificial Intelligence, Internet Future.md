@@ -32,7 +32,7 @@ That's correct. And this process is being driven by this connectivity grid, whic
 Correct.
 
 [00:05:58] Charles Ostman:  
-It's gone far beyond that, and yet even back in those early days, there were a few what were considered perhaps on the fringe kind of people that speculated. So, in freshhold moment in time, the connectivity factor went up to about where it is now. Everything would be poised at a almost like like a cliff, as you will, where the rate of change and the volume of change processes would simultaneously converge, so that every technology is interconnected to every other technology.
+It's gone far beyond that, and yet even back in those early days, there were a few what were considered perhaps on the fringe kind of people that speculated: at some threshold moment in time, the connectivity factor went up to about where it is now. Everything would be poised at a almost like like a cliff, as you will, where the rate of change and the volume of change processes would simultaneously converge, so that every technology is interconnected to every other technology.
 
 [00:06:26] Art Bell:  
 I would like to get your thoughts, if I could, on the internet itself, where it has gone, where it presently is, and where it's going, and what it means for society. What are your thoughts on?
