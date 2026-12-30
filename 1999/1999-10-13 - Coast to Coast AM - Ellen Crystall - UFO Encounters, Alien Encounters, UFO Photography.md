@@ -795,7 +795,7 @@ Crystal.
 Crystal. Good. All right. Well, she's
 
 [01:01:28] Ellen Crystall:  
-European. Tend to say crystal.
+Europeans tend to say crystal.
 
 [01:01:30] Art Bell:  
 I see. Anyway, you've been photographing, it says, UFOs since 1971, and you have 2,000 photographs. 2,000 photographs of UFOs. Is that right?
