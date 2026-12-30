@@ -583,7 +583,7 @@ Absolutely.
 Of the first report we got, this first came in on the- actually, this is a brief conversation I had with a gentleman. This came in on the 1st of March, just about three or four days after the event, after it had been preliminarily investigated by some of the people who were involved.
 
 [00:47:05] Art Bell:  
-But this is what put you onto it.
+But this is what put you onto it?
 
 [00:47:07] Peter Davenport:  
 This is the conversation I had a week ago, actually, that first put us on it. And Bob and I were on the road at about 9:30 the next morning, Friday morning.

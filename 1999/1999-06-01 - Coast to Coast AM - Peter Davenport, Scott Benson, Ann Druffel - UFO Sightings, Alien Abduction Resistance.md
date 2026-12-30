@@ -69,7 +69,7 @@ Huh.
 And of course-
 
 [00:08:25] Art Bell:  
-All right. That was on- In other words, he put that on your answering machine.
+All right. That was on- In other words, he put that on your answering machine?
 
 [00:08:28] Peter Davenport:  
 That was the message that first came to us.

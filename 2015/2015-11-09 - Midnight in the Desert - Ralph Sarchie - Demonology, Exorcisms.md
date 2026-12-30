@@ -1685,7 +1685,7 @@ Hello.
 Hello again.
 
 [02:17:02] Caller 17:  
-You can hear me.
+You can hear me?
 
 [02:17:03] Art Bell:  
 Yes. If I couldn't hear you, I wouldn't say hello back.

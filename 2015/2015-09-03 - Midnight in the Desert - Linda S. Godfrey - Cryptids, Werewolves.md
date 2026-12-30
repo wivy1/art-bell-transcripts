@@ -302,7 +302,7 @@ So it's sort of all explaining the same thing.
 That's how it seems to me. You know, it to me it seems a difference in terminology. And what they've said to me is that they, these creatures, and they're usually speaking to me about the dogman and the wolfman, have been here longer than people, and they know how to get between the worlds. They have their own reasons for being here, and you'll find variations. You know, some believe they're evil, some believe they're benign, some believe that if you see one, it means someone's going to die. So there are different interpretations that way. But when it comes to the actual nature, in most cases, and I've talked to some pretty interesting people. I know one person who told me this was a woman who is not only has a doctorate in anthropology, but is also an elder in the Ho-Chunk tribe here in Wisconsin, which is notoriously closed-mouthed about revealing these sorts of things. But it's just so parallel to this idea of different dimensions that I think it's almost impossible not to make that comparison.
 
 [00:41:14] Art Bell:  
-And so that is, if you had to make a guess, that's your best guess.
+And so that is, if you had to make a guess, that's your best guess?
 
 [00:41:19] Linda S. Godfrey:  
 Well, it suits the large majority of the facts given in these reports. The best. It's the paradigm that fits everything the best because, after a while, you get so many reports from credible witnesses saying things like, you know, it was running from me and all of a sudden it just disappeared. I saw footprints. I heard it going through, but I couldn't see the animal.

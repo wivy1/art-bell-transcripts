@@ -1761,7 +1761,7 @@ Okay.
 I was 17. We were cruising through the Sunset Strip, looking for some action at 17. Me and my cousins and some friends, and we saw these two beautiful girls walking down the street that were over six foot tall with their heels on, and they were done up. So you know, we circled around a couple times and we started chatting up to them. So they took us back to a hotel, and you know, there was four of us. We're all 17, 18, 19, like that. I was 17.
 
 [01:03:32] Art Bell:  
-There were four of you.
+There were four of you?
 
 [01:03:33] Caller 28 (Manila Thrilla):  
 There were four of us.

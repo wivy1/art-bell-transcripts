@@ -164,7 +164,7 @@ Really.
 So think of the Pony Express. The horse in the Pony Express would go the same velocity between post offices, but when the horse hit the post office, it would rest. So the average velocity of the horse on the Pony Express was slow, even though between post offices the horse went very fast. That's how they were able to slow down the speed of light to I think it was something like 20 miles per hour.
 
 [00:19:16] Art Bell:  
-So they really did do that.
+So they really did do that?
 
 [00:19:18] Michio Kaku:  
 They did it, but the speed of light in the vacuum is still the same. So Einstein was right, but light slows down when it hits a material.
@@ -1295,7 +1295,7 @@ Yes.
 We know that the galaxies started about 1 billion years after the Big Bang, and that depends on how much dark matter there was in the universe, and we're still calculating how much dark matter there is. Dark matter, by the way, makes up perhaps 90% of the universe. It is dark. It is invisible. If I had a piece of it in my hand and dropped it on your foot, you'd feel it, but it's invisible. Okay, some of it is made out of neutrinos, but the other part of dark matter is yet unknown.
 
 [01:40:18] Art Bell:  
-You would feel something invisible.
+You would feel something invisible?
 
 [01:40:20] Michio Kaku:  
 Yeah, it has no electromagnetic properties, but it has gravitational properties. So if I had a piece of it, like a rock of it, it'd be invisible, but if I dropped it on your foot because of gravity, you'd feel it. Okay, now the leading candidate for dark matter is the photino, which is the higher vibration of the string. So, string theory says that matter consists of vibrating strings. In other words, we all consist of music - music of these, a symphony, in fact, of these vibrating strings. The leading theory of dark matter is the photino, the super photon, the superpartner of light. And depending upon how much dark matter there is, you can get the clumpiness that the caller talked about - the Great Attractor and the different kinds of clumpiness that we see in the universe.

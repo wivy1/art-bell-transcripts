@@ -933,7 +933,7 @@ Well, now wait a minute. Illustrations or?
 Illustrations that went with the photographs.
 
 [01:07:42] Art Bell:  
-And the photographs were also in there.
+And the photographs were also in there?
 
 [01:07:45] Ellen Crystall:  
 No, the photographs are in here, but they for some reason the publishers I've dealt with don't understand how important it is to put these photographs in color.

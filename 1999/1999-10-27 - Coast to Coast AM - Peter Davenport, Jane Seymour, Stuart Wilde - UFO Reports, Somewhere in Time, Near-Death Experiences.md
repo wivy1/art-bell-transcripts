@@ -323,7 +323,7 @@ Which was amazing to me. I picked up the book the other day and began to read it
 Absolutely, I think the reason that they changed was because when you see the setting of Mackinac Island, you'll see it's just a, I mean, time stops still there. It's just an amazing place. You're on an island and it's isolated, and they've really protected that island.
 
 [00:34:14] Art Bell (recording):  
-So you have stayed in touch with Christopher.
+So you have stayed in touch with Christopher?
 
 [00:34:17] Jane Seymour (recording):  
 Yes, I actually spoke to him about four days ago.
