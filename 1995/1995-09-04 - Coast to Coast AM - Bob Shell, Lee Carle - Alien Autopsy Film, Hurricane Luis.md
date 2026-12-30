@@ -1905,7 +1905,7 @@ What?
 I was just wondering what you thought about the possibility that this thing could turn out to be like a ninety-day wonder. I mean, I thought the fall of communism, as we knew it, was fairly earth-shattering, but a lot of the people I knew just didn't think it was that big a deal.
 
 [01:51:57] Art Bell:  
-No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in 90 days it will just fade and go away.
+No, it's a pretty good question, Bob, whether this will be a big ninety-day wonder, and we're all excited about it, and then in 90 days it will just fade and go away.
 
 [01:52:07] Bob Shell:  
 I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change it radically, but the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
@@ -2533,7 +2533,7 @@ Maximum sustained winds are 140 miles an hour.
 What about- do they say anything with regard to whether they feel it will strengthen, maintain, or what's it doing?
 
 [02:29:37] Lee Carle:  
-Well, they did not say that. But let me read what it says here. "The maximum sustained winds are 140 miles an hour with higher gusts. Luis remains a powerful Category 4 hurricane on the Saffir-Simpson scale, similar to Hurricane Hugo in 1980. Little significant change in strength is likely during the next 24 hours." Our feeling is knowing tracking storms before we've had four or five of them through here, and Hugo was the best lesson we ever had. That if it hits a landmass area, it tends to degrade the storm itself, dissipate it somewhat.
+Well, they did not say that. But let me read what it says here. "The maximum sustained winds are 140 miles an hour with higher gusts. Luis remains a powerful Category 4 hurricane on the Saffir-Simpson scale, similar to Hurricane Hugo in 1980. Little significant change in strength is likely during the next 24 hours." Our feeling is knowing tracking storms before we've had four or five of them through here, and Hugo was the best lesson we ever had: that if it hits a landmass area, it tends to degrade the storm itself, dissipate it somewhat.
 
 [02:30:11] Art Bell:  
 Yes.

@@ -116,7 +116,7 @@ Hi, Art. Hi. I when you were talking about entanglement earlier, and you mention
 In fact, if one proton goes up, the other at any distance, even light years away, goes down to compensate. Yes,
 
 [00:28:47] Caller 3 (Sheila):  
-But is that just any proton or all protons? Or I don't understand how it does. It choose one proton to affect, or
+But is that just any proton or all protons? Or I don't understand how it—does it choose one proton to affect, or
 
 [00:28:58] Art Bell:  
 It chooses its mate. There's a positive and negative to everything. I'm not- look. This is a leading edge science that I'm not even all that conversant with. But I think that if it happens, if for example, they prove this really is happening, and they, in essence, get a message 50 microseconds before they sent it. We are on our way to time travel.
@@ -471,7 +471,7 @@ That's just amazing.
 It's really incredible.
 
 [00:46:26] Art Bell:  
-Is there any other than solar panels and the electricity needed to do all of this. Is there any other thing that will eventually be used up that is a power source?
+Is there any other than solar panels and the electricity needed to do all of this—is there any other thing that will eventually be used up that is a power source?
 
 [00:46:38] Jim Bell:  
 Yeah, I guess probably the two sort of things. One is the batteries. You know, if you've ever used rechargeable batteries, you know you can only charge and discharge them so many times, and they just become impossible to recharge again. And those batteries, the latest numbers that I've seen, they're still charging up to about 80% of their original charge capacity. So that is slowly decaying, right? But not as quickly as I think a lot of people have thought. So that's one thing that will eventually get us maybe years and years from now.

@@ -228,7 +228,7 @@ It is. All right. Well, we've got to go, but I want to thank both of you for the
 Thank you very much.
 
 [00:28:03] Linda Moulton Howe:  
-Yeah, it's definitely the conversation we left. A panel discussion in which a whole bunch of us were in discussions, and we carried it right on into Dreamland.
+Yeah, it's definitely the conversation we left, a panel discussion in which a whole bunch of us were in discussions, and we carried it right on into Dreamland.
 
 [00:28:13] Art Bell:  
 Excellent, Linda. Thank you. Next week, back home.

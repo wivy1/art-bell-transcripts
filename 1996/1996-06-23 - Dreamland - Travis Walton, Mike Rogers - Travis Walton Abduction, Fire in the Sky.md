@@ -1592,7 +1592,7 @@ You know in and around us.
 A willingness to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's the number one thing I ask for with this book.
 
 [01:34:29] Art Bell:  
-How close are you two? You mentioned it earlier. To just saying that's it, we've told as much of the story as we know or are going to tell. We're not talking about this anymore.
+How close are you two, you mentioned it earlier, to just saying that's it, we've told as much of the story as we know or are going to tell. We're not talking about this anymore?
 
 [01:34:42] Mike Rogers:  
 Well, there's a lot of promotion for this book left to go. Who knows?

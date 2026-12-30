@@ -872,7 +872,7 @@ No, I would not have anything I could say on that.
 All right, a large electrical discharge that caused a reversal of the poles.
 
 [01:19:27] Dave Talbott:  
-Well, the Earth, according to Velikovsky, on a very close passage of the comet Venus was seriously disturbed on its axis. So the axis tilted and perhaps turned over. Velikovsky also suggests that the direction of the Earth's rotation has changed more than once as a result of cosmic catastrophes. That the sun once once rose in the west.
+Well, the Earth, according to Velikovsky, on a very close passage of the comet Venus was seriously disturbed on its axis. So the axis tilted and perhaps turned over. Velikovsky also suggests that the direction of the Earth's rotation has changed more than once as a result of cosmic catastrophes, that the sun once once rose in the west.
 
 [01:19:52] Art Bell:  
 Well, I have said it before, and I will say it again. If all this occurred in the very recent past cosmically, then there's every reason to believe that it could easily occur again, and that would coincide with some of the predictions made by Nostradamus and others about what's going to occur around the year 2000. I'm sure you don't want to touch that with a ten-foot pole.

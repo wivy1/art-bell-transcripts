@@ -1412,7 +1412,7 @@ Oh. I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have 
 Are you familiar with L. Ron Hubbard and the Dianetic theory that-
 
 [01:34:34] James W. Deardorff:  
-I've looked into it a little bit. I do think he had a few little things that he was correct on. Reincarnation being one of them, but I wouldn't go along with much of the rest.
+I've looked into it a little bit. I do think he had a few little things that he was correct on, reincarnation being one of them, but I wouldn't go along with much of the rest.
 
 [01:34:43] Art Bell:  
 All right. So no direct connection there, anyway.

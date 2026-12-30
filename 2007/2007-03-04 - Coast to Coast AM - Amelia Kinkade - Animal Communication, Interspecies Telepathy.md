@@ -310,7 +310,7 @@ They well, they were wrong and you were right. I'd like to say about animals and
 Yes.
 
 [00:37:39] Caller 7:  
-I don't believe we have souls. I believe we are souls. We have bodies. It's not semantics. It changes the way you think of us. My dogs here on my bed. They are souls. They have bodies, and their bodies will. I'm sad to say, wear out someday. But they're not. Their souls aren't going to wear out. They'll be with me forever, just as your cats are with you.
+I don't believe we have souls. I believe we are souls. We have bodies. It's not semantics. It changes the way you think of us. My dogs here on my bed. They are souls. They have bodies, and their bodies will, I'm sad to say, wear out someday. But they're not. Their souls aren't going to wear out. They'll be with me forever, just as your cats are with you.
 
 [00:38:02] Art Bell:  
 Yes.
