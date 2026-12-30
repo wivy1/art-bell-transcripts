@@ -551,7 +551,7 @@ Oh yeah. Well, so they managed to stop this train just in the nick of time, I gu
 Right.
 
 [00:56:59] Jeremy Meador:  
-And he said that this object was out into the trees, and I guess whoever was in charge of the train told them to stay put, not to move. Well, some ranchers had come from that Duck Creek area, with those ranches I was telling you about, and they had Don out of their ranches, and they were all climbing on top of this UFO and picking up small pieces off the ground and whatnot.
+And he said that this object was out into the trees, and I guess whoever was in charge of the train told them to stay put, not to move. Well, some ranchers had come from that Duck Creek area, with those ranches I was telling you about, and they had gone out of their ranches, and they were all climbing on top of this UFO and picking up small pieces off the ground and whatnot.
 
 [00:57:20] Art Bell:  
 Really?
