@@ -1319,7 +1319,7 @@ It's very nuts.
 I can't do it. It's life-sucking, as you said.
 
 [01:18:02] Alan Mesher:  
-It's very life-sucking, and I'll say this: I've gone out of L.A. on occasion, and I was with a friend in Santa Barbara, and we were driving back, and we were both rather sensitive creatures. And as you got closer to L.A., you could really feel the energy changing.
+It's very life-sucking, and I'll say this: I've gone out of L.A. on occasion, and I was with a friend in Santa Barbara, and we were driving back, and we're both rather sensitive creatures. And as you got closer to L.A., you could really feel the energy changing.
 
 [01:18:17] Art Bell:  
 Yes.
