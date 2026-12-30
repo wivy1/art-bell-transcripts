@@ -828,7 +828,7 @@ Yes.
 And if we have a multiverse, that we have millions and millions of soap bubbles, each soap bubble being an entire universe, then how do we figure out which one is our universe? If something comes out of the atom smasher in Geneva, Switzerland next year that is inconsistent with one version of string theory, there's another bubble that is consistent with that piece of data, and so at that point it has no predictive power anymore. You see, a predictive power means that you can say ahead of time something which will then decide the truth or falsity of some kind of theory, right?
 
 [01:38:02] Art Bell:  
-So, are you suggesting there really is no way that it can actually get blown out of the water because there'll be an alternative explanation? There's nothing that would really blow it out of the water.
+So, are you suggesting there really is no way that it can actually get blown out of the water because there'll be an alternative explanation? There's nothing that would really blow it out of the water?
 
 [01:38:11] Michio Kaku:  
 Yeah, now this for me is actually a defect, but in some sense it is not a falsifiable theory in the normal sense of the word. Usually, science is based on falsifiable propositions-propositions that you can test and once and for all settle the question immediately.
