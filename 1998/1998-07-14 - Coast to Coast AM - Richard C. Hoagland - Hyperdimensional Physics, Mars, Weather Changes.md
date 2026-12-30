@@ -1505,7 +1505,7 @@ There are natural greenhouse gases. They're primarily ammonia and methane. And i
 Hear, hear, yes.
 
 [01:29:37] Richard C. Hoagland:  
-There's only one problem. Other guys said, but Carl, those gases are very easily destroyed by ultraviolet, and they did calculations showing that the greenhouse gases would dissipate, be ripped apart within years, and so there'd be no more blanket and no more greenhouse. So, what? Oh, and there's another problem. The standard models of the sun claim that in the early years, you know, billion, two billion, three billion years ago, when Mars was younger and was supposed to have these rivers,
+There's only one problem. Other guys said, "But Carl, those gases are very easily destroyed by ultraviolet," and they did calculations showing that the greenhouse gases would dissipate, be ripped apart within years, and so there'd be no more blanket and no more greenhouse. So, what? Oh, and there's another problem. The standard models of the sun claim that in the early years, you know, billion, two billion, three billion years ago, when Mars was younger and was supposed to have these rivers,
 
 [01:30:04] Art Bell:  
 Right?
