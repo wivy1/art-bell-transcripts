@@ -2022,7 +2022,7 @@ These are some of my favorite shows. I just wanted to say when you guys are talk
 I have a feeling the professor would choose the moment of creation.
 
 [02:52:34] Brian Greene:  
-I mean, if I had a choice to go back?
+You mean, if I had a choice to go back?
 
 [02:52:36] Art Bell:  
 That's right.
