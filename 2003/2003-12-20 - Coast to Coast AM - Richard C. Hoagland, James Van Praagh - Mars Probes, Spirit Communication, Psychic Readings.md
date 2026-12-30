@@ -362,7 +362,7 @@ In a large plain, about a 1,600-kilometer plain, to the east of Syrtis Major, wh
 Right.
 
 [00:17:54] Richard C. Hoagland:  
-And it will land at about 7:45 time, Christmas Eve, and by between 12:30 and 1:30 on Christmas morning, we will know because the Mars Odyssey spacecraft, the U.S. spacecraft, will fly over the Isidis Planitia site of the landing, and will relay the radio signals from the Beagle 2 safely on the surface. So we'll know all this, you know, like Christmas night.
+And it will land at about 7:45 our time, Christmas Eve, and by between 12:30 and 1:30 on Christmas morning, we will know because the Mars Odyssey spacecraft, the U.S. spacecraft, will fly over the Isidis Planitia site of the landing, and will relay the radio signals from the Beagle 2 safely on the surface. So we'll know all this, you know, like Christmas night.
 
 [00:18:29] Art Bell:  
 And we, and the U.S.
