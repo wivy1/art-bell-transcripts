@@ -800,7 +800,7 @@ Now, having said all these negative things about the internet, and there are mor
 You know, it's very important to remember as you're doing now the good side of this because the internet is when you come right down to it a tool, right?
 
 [01:11:35] Art Bell:  
-A very important tool, Lauren. It's you notice you don't have people going door to door anymore selling encyclopedias. One of the reasons for that is because the encyclopedias in the little box there, you go to Google and you can find out about anything in the world. The importance of this is can't be calculated.
+A very important tool, Lauren. It's you notice you don't have people going door to door anymore selling encyclopedias. One of the reasons for that is because the encyclopedia's in the little box there, you go to Google and you can find out about anything in the world. The importance of this is can't be calculated.
 
 [01:11:56] Lauren Weinstein:  
 Kids are growing up now who will never have known a world where you couldn't get the answer to almost any question-

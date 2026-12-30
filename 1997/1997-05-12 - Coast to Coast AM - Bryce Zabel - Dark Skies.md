@@ -137,7 +137,7 @@ Well, great question. Lots of places to get involved. I'll tell you what. Let me
 Oh my.
 
 [00:12:33] Bryce Zabel:  
-And it's chasing around the world right now. And I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk.
+And it's chasing around the world right now. And I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail as opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk.
 
 [00:12:52] Art Bell:  
 That's right.
