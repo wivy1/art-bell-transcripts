@@ -515,7 +515,7 @@ In all the way to Vancouver, huh?
 Right. Up and over.
 
 [00:31:12] Art Bell:  
-By the way, you two are the gravelings. These creatures that precipitate the deaths of these folks. These gravelings, they're put in by computer afterwards, aren't they?
+By the way, you two, are the gravelings, these creatures that precipitate the deaths of these folks, these gravelings, they're put in by computer afterwards, aren't they?
 
 [00:31:25] Ellen Muth:  
 Yeah.
