@@ -807,7 +807,7 @@ It's true. It's blossomed out, bloomed out. I think they call it in photography.
 Well, when we look at the sun, we look at an area that, of course, is not shaped as an ellipse or a bean shape or saucer shaped. We're looking at a complete planetary body that's casting light from it. So you're looking at a sphere rather than an ellipse, it's a totally different configuration.
 
 [01:18:52] Art Bell:  
-Well, it's weird. I'll give you that. The best thing to do, and you know, it does seem to be illuminating the astronaut. Now, what about the possibility that the photograph itself is simply overexposed, terribly overexposed? Is that possible?
+Well, it's weird. I'll give you that. The best thing to do is- and you know, it does seem to be illuminating the astronaut. Now, what about the possibility that the photograph itself is simply overexposed, terribly overexposed? Is that possible?
 
 [01:19:10] Glenn Steckling:  
 Well, how can you overexpose a section of it in such a fashion? Look at the rest of the photograph. Look at the ground and the topography here to the left side of the photograph. The little ridge.

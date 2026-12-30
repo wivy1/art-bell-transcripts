@@ -1484,7 +1484,7 @@ And what's the probability that when we found Sedna, that's the only one out the
 Is a rogue planet possible? A total rogue planet, and by that I mean not captured by any sun or not captured by anything, but rather as a rogue traveling through the universe.
 
 [01:33:57] James McCanney:  
-Well, supposedly NASA has discovered some of these, and it was actually Frank Drake took this information of the Drake equation, which deals with the statistical probability of life in the universe, and they updated that equation a number of years ago based on that fact that they were finding these rogue planets.
+Well, supposedly NASA has discovered some of these, and it was actually Frank Drake took this information, the Drake equation, which deals with the statistical probability of life in the universe, and they updated that equation a number of years ago based on that fact that they were finding these rogue planets.
 
 [01:34:31] Art Bell:  
 Last hour, we normally reserve and will this time for people to ask questions, but we've got so much material to get through. James, welcome back.
