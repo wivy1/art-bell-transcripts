@@ -167,7 +167,7 @@ Those digits were scarce. They saved two digits of the 80 by going to nine and b
 Oh, suddenly.
 
 [00:17:05] Gary North:  
-M and nine.
+The one and the nine.
 
 [00:17:06] Art Bell:  
 Suddenly, I understand. That makes all the sense in the world. When they were using punch cards, space was indeed very valuable, wasn't it?

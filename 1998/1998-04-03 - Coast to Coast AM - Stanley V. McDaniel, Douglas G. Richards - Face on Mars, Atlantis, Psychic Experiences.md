@@ -959,13 +959,13 @@ That was in 1968, and over about the next oh, I would say 10 years, a number of 
 No, that makes sense. Absolutely.
 
 [01:58:43] Douglas G. Richards:  
-And so Cayce was right on target when he said that in 10,000 BC you had a large landmass. And what was interesting is that on the Florida edge of that landmass there was probably about 150-foot cliff looking down on the Gulf Stream. Now with the water 300 feet higher, the edge of that cliff is under about 130 feet of water. And so if you're looking for civilization, it would make sense that people like to be build their beach houses on the tops of cliffs, as you know, being a West Coaster.
+And so Cayce was right on target when he said that in 10,000 BC you had a large landmass. And what was interesting is that on the Florida edge of that landmass there was probably about 150-foot cliff looking down on the Gulf Stream. Now with the water 300 feet higher, the edge of that cliff is under about 130 feet of water. And so if you're looking for civilization, it would make sense that people like to build their beach houses on the tops of cliffs, as you know, being a West Coaster.
 
 [01:59:11] Art Bell:  
 Yeah, I see them falling off every day lately.
 
 [01:59:15] Douglas G. Richards:  
-Right? If you're looking for evidence of civilization, that a pretty good place to look would be either at the top of the cliff or perhaps at the bottom of the cliff. If you're in California, and we're essentially doing the same thing in the Bimini area, that rather than look near shore, it's well known that the actual island of Bimini now is primarily composed of sediments that are about 15 feet thick. Before you get back to the 10,000-year-old layer, so if you found something lying on the surface right there, you're probably looking at fairly recent debris. Something new, shipwreck debris.
+Right? If you're looking for evidence of civilization, that a pretty good place to look would be either at the top of the cliff or perhaps at the bottom of the cliff. If you're in California, and we're essentially doing the same thing in the Bimini area, that rather than look near shore, it's well known that the actual island of Bimini now is primarily composed of sediments that are about 15 feet thick before you get back to the 10,000-year-old layer, so if you found something lying on the surface right there, you're probably looking at fairly recent debris. Something new, shipwreck debris.
 
 [01:59:47] Art Bell:  
 Sure. Have you yet found anything exciting?
