@@ -503,19 +503,19 @@ That's really not true. I did not do that at all. What is happened that when we 
 Doctor, do you know how the pyramids were built?
 
 [00:39:33] Zahi Hawass:  
-We. We do. I mean, this is what we will tell the people, of course. And when you are there, we do for the first time discovered around the pyramids evidence to show how the pyramid was built. You know, you remember, Art, when I, when we left our office, and we, you saw the people restoring the tombs.
+We. We do. I mean, this is what we will tell the people, of course. And when you are there, we do for the first time discovered around the pyramids evidence to show how the pyramid was built. You know, you remember, Art, when I, when we left our office, and we, you saw the people restoring the tombs?
 
 [00:39:53] Art Bell:  
 Yes.
 
 [00:39:53] Zahi Hawass:  
-And you saw how they cut the stones.
+And you saw how they cut the stones?
 
 [00:39:55] Art Bell:  
 Yes.
 
 [00:39:55] Zahi Hawass:  
-And how they move the stones.
+And how they move the stones?
 
 [00:39:56] Art Bell:  
 Yes, it was amazing.

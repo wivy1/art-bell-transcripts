@@ -943,13 +943,13 @@ But there are a few things that are real. But when they really are real, and the
 Now these photographs have they're either one of two things. They're either fakes, or it's absolutely a sphinx.
 
 [01:34:22] Richard C. Hoagland:  
-Well, I've looked at these photos, and they're certainly not fakes. All right, but Robert, let me ask you this question: without revealing where this is. Do you have any idea of how old the stuff might be?
+Well, I've looked at these photos, and they're certainly not fakes, all right? But Robert, let me ask you this question: without revealing where this is, do you have any idea of how old the stuff might be?
 
 [01:34:38] Robert Ghost Wolf:  
 You know, that's like really hard to determine without doing actual laboratory tests.
 
 [01:34:43] Richard C. Hoagland:  
-Well, ballpark.
+Well, ballpark it.
 
 [01:34:45] Robert Ghost Wolf:  
 But you know, my ballpark figure is that they're way beyond 20,000 years old. Okay. The condition of the rocks, the decomposition of the granite-that doesn't happen overnight.
