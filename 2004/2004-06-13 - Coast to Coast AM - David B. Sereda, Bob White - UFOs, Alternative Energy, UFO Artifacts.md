@@ -1493,7 +1493,7 @@ Nearly one-third of all revenue in the world is in oil. I mean, is in energy, an
 Sure.
 
 [01:09:57] David B. Sereda:  
-Change that, you are changing the economic powers of the entire planet, and that's why this is so intimidating, and especially something. Now, let's also point out.
+So if you change that, you are changing the economic powers of the entire planet, and that's why this is so intimidating, and especially something. Now, let's also point out.
 
 [01:10:07] Art Bell:  
 Help me out. I'm just a talk show host, David. But somewhere here, I don't know if I can put you in a position to do this, but the average person would say, look, somewhere in this, there's a hole, there's a big but, there's a danger, there's something that somebody like the head of the DOE would hold up and say, "Wait a minute. Here's why you can't do it." They would claim some kind of hole in the whole theory.

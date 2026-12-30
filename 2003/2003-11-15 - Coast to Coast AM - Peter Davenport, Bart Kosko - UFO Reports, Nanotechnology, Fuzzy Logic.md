@@ -1604,7 +1604,7 @@ To achieve what goal?
 A good random mixing and making sure that particles fully diffuse throughout the liquid.
 
 [02:48:33] Art Bell:  
-So that, in other words, put another way, to get a better wash.
+So that, in other words, put another way, to get a better wash?
 
 [02:48:37] Bart Kosko:  
 Pretty much, yeah.
