@@ -562,7 +562,7 @@ Yeah, and if you've been looking at our book, you see that we have a photographi
 Yeah, I've got them right here. I mean, they're talking about a new ocean at the Arctic. No more ice. Learn how to navigate and protect the new sea that we're going to have because the ice is going to be gone.
 
 [00:51:54] Jim Motavalli:  
-And of course, that is one of the drivers that is affecting what we're talking about, is the possible abrupt cooling of Europe. The fresh water that is entering the North Atlantic from polar melting is what is affecting the flow of warm water from the Pacific. There.
+And of course, that is one of the drivers that is affecting what we're talking about, is the possible abrupt cooling of Europe. The fresh water that is entering the North Atlantic from polar melting is what is affecting the flow of warm water from the Pacific there.
 
 [00:52:13] Art Bell:  
 How quickly is it really happening? And is it? I mean, when you look at the Arctic, that's really frightening. I mean, you look at like half the Arctic gone, and you go, "Half the Arctic gone? Yikes!"
