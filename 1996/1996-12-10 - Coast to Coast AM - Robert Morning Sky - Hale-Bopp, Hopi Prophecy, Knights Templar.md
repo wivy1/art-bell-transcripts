@@ -239,7 +239,7 @@ No, that I have not heard. Now you're dropping one on me. A crack in the ice.
 A crack in the ice at the South Pole has occurred. It is wide enough, apparently, that you can float a ship through it, and the ice is very slowly slipping into the waters. Now it does not look like it's going to float away. It looks like it's just simply going to melt.
 
 [00:29:55] Art Bell:  
-Well, now actually, I did hear of some scientists. In fact, I had the radio transmissions. Who were astounded at something that was going on at the South Pole with regard to the ice.
+Well, now actually, I did hear of some scientists- in fact, I had the radio transmissions- who were astounded at something that was going on at the South Pole with regard to the ice.
 
 [00:30:04] Robert Morning Sky:  
 Exactly, exactly. And we had a confirmation from two sources. So, what we need to consider, if the prophecies are correct, in suggesting that water will be released from the poles. Again, your listeners probably have their own sources, and I would suggest choose for yourself if you think this is happening.

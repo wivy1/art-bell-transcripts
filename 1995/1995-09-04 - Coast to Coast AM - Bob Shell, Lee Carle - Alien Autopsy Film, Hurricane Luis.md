@@ -210,7 +210,7 @@ That's remarkable.
 We have to find out who knows what they're talking about here.
 
 [00:09:43] Art Bell:  
-Oh, that's absolutely remarkable. So and well, why in the world would you now? Does Fox have possession of this film?
+Oh, that's absolutely remarkable. So and well, why in the world would you- Now, does Fox have possession of this film?
 
 [00:09:50] Bob Shell:  
 Oh yes.
