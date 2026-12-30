@@ -515,7 +515,7 @@ What were the final conclusions of the report?
 [01:04:52] Chad Deetken:  
 Well, the final conclusions of the report were that electronically we weren't able to detect anything, but again, with the physical anomalous effect on the ground and other things that we couldn't really put under a microscope, we continued to gather tantalizing information. When you put it all together, you cannot get a full picture of it, but we're gathering more and more information.
 
-What really came out of Project Argus that we were able to eliminate tests that we didn't need to do anymore because we have quite frankly exhausted them, which is very helpful. It tends to focus our project for the following years. And this year, as I mentioned, microwave was one of the detections.
+What really came out of Project Argus is that we were able to eliminate tests that we didn't need to do anymore because we have quite frankly exhausted them, which is very helpful. It tends to focus our project for the following years. And this year, as I mentioned, microwave was one of the detections.
 
 [01:05:38] Art Bell:  
 Yes, Chad, will you speak? Do you speak from time to time with Dr. Levengood?
