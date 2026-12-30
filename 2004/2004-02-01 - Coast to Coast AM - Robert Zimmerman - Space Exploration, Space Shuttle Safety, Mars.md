@@ -1058,7 +1058,7 @@ That's right. I'm not saying yes. I'm trying to include everything. They're all 
 All right, you know right away, a lot of the audience, I can hear them. They're throwing up their hands and they're saying, "What benefits? Damn it! What benefits?" That's what you hear. So fulfill it. What benefits, Robert?
 
 [00:55:57] Robert Zimmerman:  
-Well, I'll tell you. The standard answer is, "Oh, we get all these technological spinoffs," and that's true. But I don't make that argument as a first argument. I say, if you dream small dreams, you're a small person. You'll become that. You won't really grow. If you dream big dreams, you become greater than you are. That's my mantra. You have to think big, dream big, and you do great things if you do that.
+Well, I'll tell you. The standard answer is, "Oh, we get all these technological spinoffs," and that's true. But I don't make that argument as a first argument. I say, if you dream small dreams, you're a small person. You'll become that. You won't really grow. If you dream big dreams, you become greater than you are. That's my mantra. You have to think big, dream big, and you'll do great things if you do that.
 
 [00:56:25] Art Bell:  
 Or you have great- Or you get great failure, but at least you went out and did.

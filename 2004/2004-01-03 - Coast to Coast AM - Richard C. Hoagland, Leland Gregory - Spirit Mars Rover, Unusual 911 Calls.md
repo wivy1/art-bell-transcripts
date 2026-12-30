@@ -38,7 +38,7 @@ And there's a 400-pound rover sitting inside those airbags, which are now being 
 Right.
 
 [00:05:12] Richard C. Hoagland:  
-And because they had lock radio signals back to the antennas on Earth, and radio signals up to Mars Surveyor at the moment of landing, and all kinds of amazing data on the UHF channel. They believe that in about 15 minutes they will have a successful flyover with Odyssey, which will give them a snapshot not only of what the rover is doing all by itself, because it can't be seen from Earth right now. Earth has set, and so you can't with the antennas on the Earth see anything.
+And because they had locked radio signals back to the antennas on Earth, and radio signals up to Mars Surveyor at the moment of landing, and all kinds of amazing data on the UHF channel. They believe that in about 15 minutes they will have a successful flyover with Odyssey, which will give them a snapshot not only of what the rover is doing all by itself, because it can't be seen from Earth right now. Earth has set, and so you can't with the antennas on the Earth see anything.
 
 [00:05:42] Art Bell:  
 I would think even if you did have a shot at observing Mars, you couldn't see it.
