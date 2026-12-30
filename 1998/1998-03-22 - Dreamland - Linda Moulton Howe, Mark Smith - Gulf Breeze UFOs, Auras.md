@@ -1292,7 +1292,13 @@ Yeah, I think Valerie's claim to fame was that she started off skeptically and r
 Here's somebody who simply says, "Art, I've been listening quietly," and then in giant letters, "It works." And it says, "You must defocus."
 
 [01:52:57] Mark Smith:  
-Yes, sounds right. Yes, exactly right. The harder you look at it, the less you'll see. Relax and let your eyes go past the image of whatever it is you're looking at, be it you know animal, vegetable, or mineral, and but particularly in humans, just let your eyes continue to drift past the head and shoulder area, and don't try too hard to see it. And as you relax, all of a sudden you're going to see emanations all over the place.
+Yes.
+
+[01:52:58] Art Bell:  
+Sounds right?
+
+[01:52:59] Mark Smith:  
+Yes, exactly right. The harder you look at it, the less you'll see. Relax and let your eyes go past the image of whatever it is you're looking at, be it you know animal, vegetable, or mineral, and but particularly in humans, just let your eyes continue to drift past the head and shoulder area, and don't try too hard to see it. And as you relax, all of a sudden you're going to see emanations all over the place.
 
 [01:53:28] Art Bell:  
 All right, west of the Rockies, you are on the air with Mark Smith. Hello.
