@@ -1286,10 +1286,16 @@ I could be wrong, but I think it was around that time. And so, to keep these spi
 Right,
 
 [01:11:32] Lauri Quinn Loewenberg:  
-And she just continued to build and build and build this house with stairs that led nowhere, doorways that would open into nothing for the rest of her life.
+And she just continued to build and build and build this house with stairs that led nowhere, doorways that would open into nothing.
 
-[01:11:40] Art Bell:  
-What was the idea? What was the idea? Why was she do why doorways and to nowhere halls to nowhere?
+[01:11:39] Art Bell:  
+What was the idea?
+
+[01:11:40] Lauri Quinn Loewenberg:  
+For the rest of her life.
+
+[01:11:41] Art Bell:  
+What was the idea? Why was she do why doorways and to nowhere halls to nowhere?
 
 [01:11:47] Lauri Quinn Loewenberg:  
 Confuse the spirits. She was trying to this house, and and she was hoping this would confuse the spirits.
