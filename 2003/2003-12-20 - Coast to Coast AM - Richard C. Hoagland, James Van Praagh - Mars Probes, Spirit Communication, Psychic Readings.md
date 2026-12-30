@@ -104,7 +104,7 @@ Appearances can be deceiving. That's why you have science. That's why you have n
 Fine.
 
 [00:11:01] Richard C. Hoagland:  
-Anyway, back to the central nugget here: two-thirds of all Mars-bound craft have disappeared in a variety of weird ways. Now there are only two possible explanations, given the getting to Mars is really no more difficult than getting to any other place in the solar system. In fact, it's less difficult than going to the outer solar system: Jupiter, Saturn, Uranus, Neptune.
+Anyway, back to the central nugget here: two-thirds of all Mars-bound craft have disappeared in a variety of weird ways. Now there are only two possible explanations, given that getting to Mars is really no more difficult than getting to any other place in the solar system. In fact, it's less difficult than going to the outer solar system: Jupiter, Saturn, Uranus, Neptune.
 
 [00:11:25] Art Bell:  
 Okay, then why are we having such
