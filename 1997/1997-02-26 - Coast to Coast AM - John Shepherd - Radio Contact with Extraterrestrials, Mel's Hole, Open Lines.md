@@ -62,10 +62,10 @@ Yeah, I had similar beginnings, John. I was tearing my mom's appliances apart, t
 Yes, I sense this too. I, it's fascinating. You know, we have a, I think natural interest in these electrical things, the energy and how it works and what, how it affects things, how it does things.
 
 [00:10:22] Art Bell:  
-Yeah, that resulted in my tearing them apart when I was very young, cutting things up, disassembling them. It was... I got in more trouble. Oh man, I've got a list of trouble here.
+Yeah, that resulted in my tearing them apart when I was very young, cutting things up, disassembling them. It was... I got in more trouble.
 
-[00:10:33] John Shepherd:  
-I did when I was young, like that.
+[00:10:30] John Shepherd:  
+Oh man, I've got a list of trouble here. I did when I was young, like that.
 
 [00:10:35] Art Bell:  
 Well, anyway, look around. Skipping ahead from kindergarten, I mean, this business of beginning to try to attract UFOs, and a lot of people out there would say you ought to be really careful what you wish for or try to achieve. But why did it begin? How did it begin?
