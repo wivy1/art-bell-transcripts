@@ -602,7 +602,7 @@ But did you find? Did you find? Any hands on evidence? Now, obviously, you did i
 Yes.
 
 [01:23:08] Art Bell:  
-I'm sure heard all kinds of stories, but did you see anything? That you can talk about?
+I'm sure heard all kinds of stories, but did you see anything that you can talk about?
 
 [01:23:14] Peter von Puttkamer:  
 Well, I just want to yes, we did, but it was unexpected, and it may lead us to clues about life on other planets.

@@ -464,7 +464,7 @@ Up and to the north.
 And in the north, to the north, north of the equator or in the northern hemisphere, north and down.
 
 [00:56:06] Art Bell:  
-Okay, then are you suggesting that the magnetic energy is sort of curved? That it comes out and then up and then over and then to the north pole. That it's kind of curved. Is that the idea?
+Okay, then are you suggesting that the magnetic energy is sort of curved, that it comes out and then up and then over and then to the north pole, that it's kind of curved? Is that the idea?
 
 [00:56:16] Micheal Sunanda:  
 Absolutely curved. It's a torus sphere. This is known in science and geometry. If you look at any of the graphics that we that you posted there for me, for us, you'll see the curves, the kind of curves that we're talking about. This is very very well. It's complex if you haven't seen it before. But the third,
