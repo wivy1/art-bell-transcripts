@@ -683,7 +683,7 @@ Yeah, I was told that this is that stuff that was dripping off of the UFO.
 Oh.
 
 [01:03:36] Jeremy Meador:  
-Hardened. I they collect a sample of and it's hardened over time.
+Hardened. I they collect a sample of it and it's hardened over time.
 
 [01:03:41] Art Bell:  
 Okay.
