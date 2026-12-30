@@ -1531,7 +1531,7 @@ Theism. Theism is the belief in a deity.
 You're hedging. You're hedging. So you know, I picture you in the crypt with your hands around your soul, holding on, not letting it go anywhere.
 
 [02:19:48] Caller 16 (Bill):  
-Maybe I don't know, but that's another point too. Is that you know, through everything we've listened to, on one hand, you have the scientists who you know think that everything was as small as a cork and blew up,
+Maybe I don't know, but that's another point too, is that you know, through everything we've listened to, on one hand, you have the scientists who you know think that everything was as small as a cork and blew up,
 
 [02:20:01] Art Bell:  
 Right?

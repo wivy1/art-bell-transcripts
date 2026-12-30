@@ -1104,7 +1104,7 @@ And pretty soon, the kids of tomorrow will be going cable what, and that will be
 I know.
 
 [01:22:29] Cody Lundin:  
-And the cool thing about that, as you know, because you're doing it, and I'd love to talk with you off the air about how you're doing that. Is it allows all these super creative people to not get blocked by these executives at a round table, and they can do what they want to do. And with that, there's loads of junk, of course, that'll be out there. But then the talent can rise to the top, and the people with the real passion and vision, or whatever. So, absolutely, I'm doing my own thing. That's not common knowledge. I guess it is now. The cookies are still in the oven, and I will do a show that is like you've never seen before.
+And the cool thing about that, as you know, because you're doing it, and I'd love to talk with you off the air about how you're doing that, is it allows all these super creative people to not get blocked by these executives at a round table, and they can do what they want to do. And with that, there's loads of junk, of course, that'll be out there. But then the talent can rise to the top, and the people with the real passion and vision, or whatever. So, absolutely, I'm doing my own thing. That's not common knowledge. I guess it is now. The cookies are still in the oven, and I will do a show that is like you've never seen before.
 
 [01:23:05] Art Bell:  
 Yes.

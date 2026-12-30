@@ -597,7 +597,7 @@ and it says Area 51 Research Center. Now, I'm guessing, but if somebody came by 
 An awful lot. A lot of fascinating people. I'm not there most of the time. However, at the present, I'm living most of the time in Vegas. But this has resulted in a lot, an awful lot of contacts, just being known for this. And my job is to pull together this information and make it available to others.
 
 [00:53:15] Art Bell:  
-And so you do take time out and talk to people who stop by and see you.
+And so you do take time out and talk to people who stop by and see you?
 
 [00:53:21] Glenn Campbell:  
 I consider myself sort of a network, a networker, and my job is simply to take, connect people together and pull information together from various people. And I certainly talk to people as much as I can.

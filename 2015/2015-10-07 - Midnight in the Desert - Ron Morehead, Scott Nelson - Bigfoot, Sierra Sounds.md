@@ -776,7 +776,7 @@ No.
 Then how do you know they're real?
 
 [01:04:03] Scott Nelson:  
-Well, I. That's one of the things. That was one of the three conclusions I came to immediately upon hearing it. That's what blew me away so quickly. Is that I spent a whole career listening to the human voice on tape, and I had been trained in every method of deception possible.
+Well, I. That's one of the things. That was one of the three conclusions I came to immediately upon hearing it. That's what blew me away so quickly, is that I spent a whole career listening to the human voice on tape, and I had been trained in every method of deception possible.
 
 [01:04:22] Art Bell:  
 Right.

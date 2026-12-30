@@ -2230,7 +2230,7 @@ And that's a real story, and we remained friends for years after that. And you k
 Well, I think it's pretty well known that you know if you can't remember, you know, for example, a crime scene, you can get put under and you can remember details that consciously you can't remember at all. So yeah, the brain can do that. But what a cool idea that in the middle of a you know a dream, you would have enough consciousness to say, oh my God, I can read the numbers and you know pick it off and then have it be the right number. That's quite a story.
 
 [01:51:42] Caller 19:  
-Yep, that was the part that really made it work. Was that I realized this was my chance, and I took it.
+Yep, that was the part that really made it work, was that I realized this was my chance, and I took it.
 
 [01:51:47] Art Bell:  
 Gotcha. That is wild. Thank you very, very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's the first I've ever heard of that. James, you're on the air. It's midnight.

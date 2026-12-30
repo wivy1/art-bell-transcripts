@@ -1202,7 +1202,7 @@ Yeah, well that pretty much that explains it.
 You know, there's a lot of concrete there. Of course, it's concrete jungle now.
 
 [01:29:30] Michael Theroux:  
-Right, that's what the urban island heat effect is all about. Is that the structures, the concrete structures, the asphalt, everything collects the heat
+Right, that's what the urban island heat effect is all about, is that the structures, the concrete structures, the asphalt, everything collects the heat
 
 [01:29:40] Art Bell:  
 And holds it
