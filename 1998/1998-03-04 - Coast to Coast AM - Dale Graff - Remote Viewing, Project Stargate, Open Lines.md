@@ -3149,10 +3149,10 @@ Oh yes.
 So you can it ranges all the way from the mundane after image, all the way to stirring up memories. You know, from either from the internet or elsewhere. So you're exercising your visual image apparatus, and that might be the thing that's really stirring you up.
 
 [03:31:08] Art Bell:  
-Michael Crichton, the author, wrote something that has always fascinated me. He said that it may well be that the internet is not a good thing because eventually it will stifle entrepreneurship, it will stifle original thought, and eventually we'll get to the point where whether you're in Tokyo or Bangkok or Cape Town or New York, there are going to be the top ten ideas. In other words, it'll actually stifle us.
+Michael Crichton, the author, wrote something that has always fascinated me. He said that it may well be that the internet is not a good thing because eventually it will stifle entrepreneurism, it will stifle original thought, and eventually we'll get to the point where whether you're in Tokyo or Bangkok or Cape Town or New York, there are going to be the top ten ideas. In other words, it'll actually stifle us.
 
 [03:31:38] Dale Graff:  
-Yeah, I can understand that, and maybe that can happen if we let the internet or other activities become totally dominant in our life, and you know, television, for example, you know, you need breaks from this stuff. You need to go back to your own basic perceptions, your own basic mentality. So if you do nothing but sit in front of the internet, and many people do that, I can see where Crichton's concern is.
+Yeah, I can understand that, and maybe that can happen if we let the internet or other activities become totally dominant in our life, and you know, even television, for example, you know, you need breaks from this stuff. You need to go back to your own basic perceptions, your own basic mentality. So if you do nothing but sit in front of the internet, and many people do that, I can see where Crichton's concern is.
 
 [03:32:06] Art Bell:  
 We have had a wonderful four hours. It's been four hours.
