@@ -1557,7 +1557,7 @@ Well, we did it. That's what Feeling the Heat is.
 Yeah, exactly.
 
 [02:05:28] Jim Motavalli:  
-We went all over the world. We got this information. We put it together. We are all of this stuff is based on either our own direct observation or the scientific literature. It's just that as an editor and as a reporter, I can put this in ways that you can understand it. You can follow it, which has always been a problem with the literature on climate change. It's very complex. These scientists talk to each other, and a lot of this information comes out in scientific conferences where they have their little PowerPoint displays, but that doesn't mean it reaches the public. My idea was to really get this in front of as large an audience as possible.
+We went all over the world. We got this information. We put it together. All of this stuff is based on either our own direct observation or the scientific literature. It's just that as an editor and as a reporter, I can put this in ways that you can understand it. You can follow it, which has always been a problem with the literature on climate change. It's very complex. These scientists talk to each other, and a lot of this information comes out in scientific conferences where they have their little PowerPoint displays, but that doesn't mean it reaches the public. My idea was to really get this in front of as large an audience as possible.
 
 [02:06:09] Art Bell:  
 Well, here's a question for you, Jim. You write for, for example, the prestigious New York Times. When you go to them with a story of this magnitude, for example, is it warmly greeted by the Times, or are they, ah, what's the right word? Are they sensitive to the possible political implications of what you're saying?
