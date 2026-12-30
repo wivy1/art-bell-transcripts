@@ -1067,7 +1067,7 @@ Yes, yes, I am.
 He's at New York City University. He's a theoretical physicist, and he is a frequent guest on this program. And he's commented on SETI, in a somewhat derogatory manner, in the sense that he feels that any civilization that was trying to communicate with us would not do so on any discrete frequency. Even looking at billions of them at once, he views it almost as a waste of time because he thinks, for a signal to get here, it would almost have to come using what I described earlier as spread spectrum technology. That that would be much more powerful. It would have a much better chance of getting here intact, going by other noise sources effortlessly, and so forth and so on. How would you respond to that?
 
 [01:12:23] Seth Shostak:  
-Well, I mean, there's some point to that. You've already pointed that. You yourself noted that spread spectrum is a better deal for your, you know, your cellular phone or portable phone or for
+Well, I mean, there's some point to that. You've already pointed that. You yourself have noted that spread spectrum is a better deal for your, you know, your cellular phone or portable phone or for
 
 [01:12:34] Art Bell:  
 Sure
