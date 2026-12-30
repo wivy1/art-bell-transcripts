@@ -1280,7 +1280,7 @@ And you know his interest in the Giza Plateau is demonstrable. He's also written
 Yes.
 
 [01:33:12] Richard C. Hoagland:  
-Well, now we have to flash forward the film, because as you know, in 1991, a German named Rudolf Gantenbrink, you know this because Robert Mulhall has told you, or I'm sure Graham has.
+Well, now we have to flash forward the film, because as you know, in 1991, a German named Rudolf Gantenbrink, you know this because Robert Bauval has told you, or I'm sure Graham has.
 
 [01:33:24] Art Bell:  
 Yes.
