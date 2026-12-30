@@ -1169,7 +1169,7 @@ It does.
 And there has not been a similar revolution or quickening, if you will, in the development of new technologies like the ones we're talking about. Why?
 
 [01:50:48] Eugene Mallove:  
-Well, I would say computers, in a way, are. It crept up on us. You know, in the early, in the mid '70s, I remember using a slide rule when I was in at MIT in the late '60s. You know, we didn't expect that on sitting on our desktops in only 20 years, we would have computers that are far more powerful than the largest mainframes that existed back then.
+Well, I would say computers, in a way, are. It's crept up on us. You know, in the early, in the mid '70s, I remember using a slide rule when I was in at MIT in the late '60s. You know, we didn't expect that on sitting on our desktops in only 20 years, we would have computers that are far more powerful than the largest mainframes that existed back then.
 
 [01:51:09] Art Bell:  
 Right.
