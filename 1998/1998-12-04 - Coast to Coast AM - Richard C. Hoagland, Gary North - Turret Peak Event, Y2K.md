@@ -909,8 +909,8 @@ We actually went back to the computer punch card days. The old-I think a lot of 
 [00:44:05] Gary North:  
 80, 80 characters.
 
-[00:44:09] Art Bell:  
-80 characters. Anyway, so it's obvious at that point why they did it. However, somehow, as computers got better and the amount of data that could be stored increased, an obvious question is why the hell didn't they fix it? And, in other words, the minute they got double or triple or quadruple or a hundred times the amount of data, why at that point didn't they fix it?
+[00:44:07] Art Bell:  
+80 characters. 80 characters. Anyway, so it's obvious at that point why they did it. However, somehow, as computers got better and the amount of data that could be stored increased, an obvious question is why the hell didn't they fix it? And, in other words, the minute they got double or triple or quadruple or a hundred times the amount of data, why at that point didn't they fix it?
 
 [00:44:38] Gary North:  
 Part of it's tradition.
