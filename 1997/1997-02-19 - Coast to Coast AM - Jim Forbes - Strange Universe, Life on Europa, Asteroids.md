@@ -472,7 +472,7 @@ Just phenomenal. The recent ones and confirming the long held theory, long held 
 Yes.
 
 [00:40:02] Jim Forbes:  
-Now these images Hubble has been sending back consistently. With the upgrade, hopefully it will send them images even that much greater. And, you know, frankly, no one has picked up the mantle of Walter Cronkite in the space program since he retired.
+Now these images Hubble has been sending back consistently. With the upgrade, hopefully it will send them images even that much greater. And, you know, frankly, no one has picked up the mantle of Walter Cronkite and the space program since he retired.
 
 [00:40:20] Art Bell:  
 Absolutely true.
