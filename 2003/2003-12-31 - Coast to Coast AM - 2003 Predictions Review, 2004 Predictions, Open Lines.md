@@ -895,9 +895,9 @@ Yes.
 Wow, man! I'm a big fan of yours. I love you to death. I bought the CDs. I did everything.
 
 [00:36:07] Art Bell:  
-Thank you.
+Thank you. I’m the only one here.
 
-[00:36:08] Caller 13 (Pat):  
+[00:36:09] Caller 13 (Pat):  
 You are the greatest, my friend.
 
 [00:36:10] Art Bell:  
