@@ -1009,7 +1009,7 @@ In the Atlantic side, there's a cooling in the water. On the Gulf side, there is
 Yeah, that could be. It's striking. The fishermen here are talking about it.
 
 [01:15:35] Stan Deyo:  
-It's that so?
+Is that so?
 
 [01:15:37] Caller 12:  
 Yeah,
@@ -1021,7 +1021,7 @@ You know how much temperature are you talking about? Are we talking like 10 degr
 Well, I haven't measured it, and I don't know anyone who has, but it's something you can feel. You can even feel it on your face as you're canoeing through areas.
 
 [01:15:49] Art Bell:  
-Well, if it's that serious, and maybe somebody ought to measure it.
+Well, if it's that serious, then maybe somebody ought to measure it.
 
 [01:15:53] Caller 12:  
 Yeah,
