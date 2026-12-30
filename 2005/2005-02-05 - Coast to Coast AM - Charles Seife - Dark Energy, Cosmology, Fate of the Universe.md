@@ -1887,7 +1887,7 @@ Okay. My question involves infinity, and I want to see if I kind of am grasping 
 Charles?
 
 [02:23:35] Charles Seife:  
-Well, that's actually a slightly different concept, but it actually is. It leads to some paradoxes. For example, imagine our number line as a universe: zero, one, two, three, four, five. Now imagine that each of those numbers has an infinity of numbers in that zero, one, two, three, four, five; zero, one, two, three, four, five; zero, one, two, three, four, five. Infinite times. That infinity of infinities is still the first level of infinity.
+Well, that's actually a slightly different concept, but it actually is. It leads to some paradoxes. For example, imagine our number line as a universe: zero, one, two, three, four, five. Now imagine that each of those numbers has an infinity of numbers in it: zero, one, two, three, four, five; zero, one, two, three, four, five; zero, one, two, three, four, five. Infinite times. That infinity of infinities is still the first level of infinity.
 
 [02:24:07] Caller 9 (Joe):  
 That's kind of what I was thinking.
