@@ -881,7 +881,7 @@ I think very, very well. I think NBC is as happy as they could be. You know, and
 And in its timeslot?
 
 [00:58:16] Bryce Zabel:  
-Well, in its timeslot, we were second. And you have to understand that last year, NBC on Saturday night was a disaster, coming in a bad fourth place. So with Dark Skies and the other shows-they have moved up to second place for the night and overall numbers. But here's the kicker, and here's the reason why we're doing very well. What the networks really care about is a number that they don't print in the paper, which is the demographic of adults 18 to 49. That's the one that counts.
+Well, in its timeslot, we were second. And you have to understand that last year, NBC on Saturday night was a disaster, coming in a bad fourth place. So with Dark Skies and the other shows-they have moved up to second place for the night in overall numbers. But here's the kicker, and here's the reason why we're doing very well. What the networks really care about is a number that they don't print in the paper, which is the demographic of adults 18 to 49. That's the one that counts.
 
 [00:58:45] Art Bell:  
 Right.

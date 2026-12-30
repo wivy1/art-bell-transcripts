@@ -86,7 +86,7 @@ Okay.
 The plasma cosmology also says infinite universe, but with a local bang.
 
 [00:13:29] Art Bell:  
-Ah, infinity is as hard to imagine as anything else. But there had to be a time. Excuse the phrase. There was. I'll have to say that there was a time when there was nothing. There was no time. There was nothing but blackness. If you believe these other ones, and that blackness could not have had time. There was no reference. It would have been without reference until you have two objects, one moving away from the other, or can be measured to the other. There couldn't really be time, could there?
+Ah, infinity is as hard to imagine as anything else. But there had to be a time. Excuse the phrase. There was. I'll have to say that there was a time when there was nothing. There was no time. There was nothing but blackness, if you believe these other ones. And that blackness could not have had time. There was no reference. It would have been without reference until you have two objects, one moving away from the other, or can be measured to the other. There couldn't really be time, could there?
 
 [00:14:01] Tom Van Flandern:  
 That's right. And the even harder thing to imagine, no space either.

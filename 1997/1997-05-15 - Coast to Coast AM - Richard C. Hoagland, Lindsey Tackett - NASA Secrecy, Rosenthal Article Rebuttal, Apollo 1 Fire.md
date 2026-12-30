@@ -986,13 +986,13 @@ This raises a very interesting question.
 Yes, sir.
 
 [01:22:53] Richard C. Hoagland:  
-If the management of the Associated Press is condoning editorials,
+Because if the management of the Associated Press is condoning editorials,
 
 [01:22:59] Lindsey Tackett:  
 Exactly,
 
 [01:23:00] Richard C. Hoagland:  
-Which as masquerading as news, as news, as reporting, you're damn right.
+Which are masquerading as news, as news, as reporting, you're damn right.
 
 [01:23:05] Lindsey Tackett:  
 And that's not and that's not that's not what a reporter's supposed to do for the Associated Press or for the international what is the what is the international press?

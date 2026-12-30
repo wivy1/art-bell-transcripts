@@ -2057,7 +2057,7 @@ Oh.
 Yeah.
 
 [02:21:51] Art Bell:  
-And they'll go how far? 100 and some odd miles.
+And they'll go how far? 100 and some odd miles?
 
 [02:21:54] Caller 13 (Tess):  
 Something like that.

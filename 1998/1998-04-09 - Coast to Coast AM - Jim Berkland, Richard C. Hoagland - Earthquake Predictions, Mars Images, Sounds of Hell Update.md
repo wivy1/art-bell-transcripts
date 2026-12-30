@@ -1130,7 +1130,7 @@ This goes back to the earlier topic of the face on Mars, but I've got to read th
 Right on.
 
 [01:15:38] Art Bell:  
-NASA space probes, including the Mars Global Surveyor, incorporate the use of forward error correction in data transmission. The fact that the Mars Global Surveyor is a great distance away from Earth only affects the speed of the data transmission. Farther away the probe is, the slower you have to transmit the data. You eventually, though, will get the data, but its error rate will be very low after correction. And I believe this man to be right on, and that's why I put the strip up there so people might know what horrid little trash we got claiming to be original stuff.
+“NASA space probes, including the Mars Global Surveyor, incorporate the use of forward error correction in data transmission. The fact that the Mars Global Surveyor is a great distance away from Earth only affects the speed of the data transmission. Farther away the probe is, the slower you have to transmit the data. You eventually, though, will get the data, but its error rate will be very low after correction.” And I believe this man to be right on, and that's why I put the strip up there so people might know what horrid little trash we got claiming to be original stuff.
 
 [01:16:17] Jim Berkland:  
 Right, he's so right. If we just look at those previous photographs they've already shot on this mission, they're spectacular. See, little sand dunes.
