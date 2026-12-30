@@ -170,7 +170,7 @@ Who would you like to put on next?
 I will put my daughter on.
 
 [00:26:35] Art Bell:  
-Your daughter, her. Okay, please do. Thank you. This should be Miss Amy. Hello. George. Hi, is this Amy?
+Your daughter, her. Okay, please do. Thank you. This should be Miss Amy George. Hi, is this Amy?
 
 [00:26:42] Amy:  
 Yes, it is.
