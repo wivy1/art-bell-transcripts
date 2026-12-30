@@ -2101,13 +2101,7 @@ You're giving yourself a plug for senior class president on a national radio pro
 Yeah.
 
 [01:32:00] Art Bell:  
-I saw a movie. Did you see that movie-
-
-[01:32:02] Caller 14 (Connor):  
-Which one?
-
-[01:32:03] Art Bell:  
-About the girl who was running for? I think it was senior class president. Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
+I saw a movie. Did you see that movie about the girl who was running for? I think it was senior class president. Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
 
 [01:32:14] Caller 14 (Connor):  
 No, I don't think I saw that one.
