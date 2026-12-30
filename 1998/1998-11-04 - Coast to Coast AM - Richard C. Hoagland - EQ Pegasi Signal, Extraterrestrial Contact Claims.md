@@ -1878,7 +1878,7 @@ Oh, I saw that too.
 Oh, they've done it over and over-
 
 [01:50:01] Caller 6:  
-Yeah, I was just kind of wondering where Osiris was there.
+Yeah, I was just kind of wondering where Cyrus was there.
 
 [01:50:03] Art Bell:  
 Yeah, they played that again and again and again, Richard.
