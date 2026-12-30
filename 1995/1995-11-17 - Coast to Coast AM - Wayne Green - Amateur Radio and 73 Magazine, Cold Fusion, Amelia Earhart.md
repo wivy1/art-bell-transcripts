@@ -11,7 +11,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation. This is Coast to Coast AM. The granddaddy of ham radio coming up, the irrepressible Wayne Green. We'll tell you all about him in just a moment.
 
 [00:01:04] Art Bell:  
-All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the American Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
+All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the Amateur Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
 
 [00:01:32] Wayne Green:  
 QST? What's that?
@@ -248,7 +248,7 @@ Well, the reason that is shaped in that strange mushroom shape is because the ce
 No kidding.
 
 [00:11:39] Wayne Green:  
-And that's why they designed it that way because the whole center of that was going to have this huge color organ in it, and it was a fascinating device for its time. We're talking 1951, where we had racks and racks of equipment to run projectors, a whole barrage of projectors, each one of which had three different huge with films in them, so that you could make all kinds of colors and paintings and so forth on this, and run your films forward, backward at any speed, and so forth. But that was the centerpiece of the museum. Well, anyway, I got that job through radio teletype ham and things like that kept happening to me down through the years.
+And that's why they designed it that way because the whole center of that was going to have this huge color organ in it, and it was a fascinating device for its time. We're talking 1951, where we had racks and racks of equipment to run projectors, a whole barrage of projectors, each one of which had three different huge-width films in them, so that you could make all kinds of colors and paintings and so forth on this, and run your films forward, backward at any speed, and so forth. But that was the centerpiece of the museum. Well, anyway, I got that job through radio teletype ham and things like that kept happening to me down through the years.
 
 [00:12:23] Art Bell:  
 Even though that's there, that's not the reason to become a ham. The reason to become a ham is because it's a lot of fun.
@@ -422,7 +422,7 @@ And they set up a lookup table in their mind of the different letters of the cod
 And that stops a lot of people trying to get it.
 
 [00:23:43] Wayne Green:  
-Truth is, the 13-word-a-minute requirement is fiendishly designed to be just above that.
+Truth is, the 13-word-a-minute requirement is fiendishly desired to be just above that.
 
 [00:23:49] Art Bell:  
 That's right, of course. And so the truth is, you've got to learn by the sound, and that way you don't have to do the brain conversion. You hear the sound; it's automatic.

@@ -397,7 +397,7 @@ And I know what's going on. That I do a lot of work with other nations, and but 
 When you say your ways were outlawed, what do you mean?
 
 [00:49:39] Arvol Looking Horse:  
-That means we could not do ceremonies. Our ceremonies were outlawed, and we could not practice our way of life.
+That means we could not do ceremonies. Our ceremonies are outlawed, and we could not practice our way of life.
 
 [00:49:49] Art Bell:  
 Now I don't understand because the whole idea of reservations, good or bad, probably bad, was that your nation would be able to do, have autonomy, and do what it wanted to do within that reservation, within that area. I don't want to have the argument now about whether reservations were good or bad, but wasn't that the whole idea?
