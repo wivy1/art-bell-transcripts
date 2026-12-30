@@ -1258,7 +1258,7 @@ What is the latest, Stan?
 There have been in the last 24 hours about eight major ones, anywhere at least that they showed up on the USGS plot south of the Kīlauea vent, probably about 100 miles or so.
 
 [01:29:53] Caller 16 (Michael):  
-So those are running on the Big Island and south.
+So those are over on the Big Island in the south?
 
 [01:29:56] Stan Deyo:  
 It's south of the island in the sea. That you know the island that or the submerged

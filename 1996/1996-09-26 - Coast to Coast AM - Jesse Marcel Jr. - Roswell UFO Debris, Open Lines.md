@@ -2640,7 +2640,7 @@ They're quick.
 Oh, I know. Listen, Keith is so fast. He gets stuff up there sometimes before I even ask, and this is another case of that.
 
 [02:08:55] Caller 23:  
-But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer at work to set the time on the machine. If I leave the modem on,
+But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, but it- when I dial it from my computer at work to set the time on the machine. If I leave the modem on,
 
 [02:09:07] Art Bell:  
 Uh-huh.
