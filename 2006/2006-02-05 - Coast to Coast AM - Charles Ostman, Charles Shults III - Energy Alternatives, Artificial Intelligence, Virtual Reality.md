@@ -2267,7 +2267,7 @@ Can't believe I actually got in.
 It looks like you have.
 
 [02:14:35] Caller 13:  
-I imagine so. Anyhow, a few years ago there was a movie out, Brainstorm. And earlier in the show, I was just thinking why was somebody mentioning it? And I was wondering how long before we'll get that kind of total body experience.
+I imagine so. Anyhow, a few years ago there was a movie out, Brainstorm. And earlier in the show, I was just thinking why wasn't somebody mentioning it? And I was wondering how long before we'll get that kind of total body experience.
 
 [02:14:54] Art Bell:  
 We've been talking all around it, sir. Really, we without saying Brainstorm. That's exactly what we're talking about, isn't it, Sir Charles?
