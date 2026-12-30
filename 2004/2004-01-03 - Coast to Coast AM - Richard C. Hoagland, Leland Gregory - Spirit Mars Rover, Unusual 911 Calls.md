@@ -1070,7 +1070,7 @@ I refer to it as the banana peel syndrome. We as human beings are always so rigi
 Right.
 
 [00:47:55] Leland Gregory:  
-try to do the right thing, but you see someone flip on a banana peel
+try to do the right thing, but you see someone slip on a banana peel
 
 [00:47:58] Art Bell:  
 And you laugh.

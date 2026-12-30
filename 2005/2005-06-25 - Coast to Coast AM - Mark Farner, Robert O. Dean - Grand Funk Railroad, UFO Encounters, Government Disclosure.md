@@ -2171,7 +2171,7 @@ Well, Art, I'll tell you honestly. If he gets a hold of George Knapp, and you kn
 I know George, yes.
 
 [02:00:58] Robert O. Dean:  
-And if he can get George to go out with him in the desert, and George can be go it with him and film it, then I'll start to believe it.
+And if he can get George to go out with him in the desert, and George can be, go with him and film it, then I'll start to believe it.
 
 [02:01:07] Art Bell:  
 Then you'll start to believe it.

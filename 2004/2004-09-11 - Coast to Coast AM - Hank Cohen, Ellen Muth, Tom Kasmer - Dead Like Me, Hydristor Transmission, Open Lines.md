@@ -689,7 +689,7 @@ I say you are too. Listen, how would you feel about reaping a talk show host one
 Well, it won't be you. So
 
 [00:36:51] Art Bell:  
-I would no. Listen, if I-
+I would- No, listen, if I-
 
 [00:36:54] Hank Cohen:  
 Ellen. He didn't mean for real. He meant on the show.
