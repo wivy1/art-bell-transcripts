@@ -347,7 +347,7 @@ Where he claimed everything was invented by you know Russians.
 Yes.
 
 [00:25:29] Richard C. Hoagland:  
-Well, this it turned out was correct. Avinsky had independently, from us and from the Petr Molynar and others, had been looking at this provocative set of imagery from the Viking missions. In fact, it looks like he actually got copies of the Viking data itself somehow into Moscow. And he published in the same time frame an independent assessment, which was provocative to me for a couple of reasons. Not only because it was independent, but because his conclusions were eerily similar to what ours would eventually be. And that was a he called the face for the first time on record the Martian Sphinx. How eerily prescient Vladimir turned out to be.
+Well, this it turned out was correct. Avinsky had independently, from us and from DiPietro, Molenaar and others, had been looking at this provocative set of imagery from the Viking missions. In fact, it looks like he actually got copies of the Viking data itself somehow into Moscow. And he published in the same time frame an independent assessment, which was provocative to me for a couple of reasons. Not only because it was independent, but because his conclusions were eerily similar to what ours would eventually be. And that was that, A, he called the face for the first time on record the Martian Sphinx. How eerily prescient Vladimir turned out to be.
 
 [00:26:12] Art Bell:  
 Yes.
