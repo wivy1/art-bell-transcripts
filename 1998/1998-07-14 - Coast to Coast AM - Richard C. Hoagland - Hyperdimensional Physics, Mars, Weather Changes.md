@@ -98,7 +98,13 @@ Well, think what's going to happen in November. There's been an alert in Aviatio
 Oh, I know,
 
 [00:03:45] Richard C. Hoagland:  
-And everyone is forecasting pretty hairy stuff for the communication satellites. You may go off the air because one little grain of sand, impacting at 26 miles per second, which is the parabolic velocity of meteors at Earth orbit,
+And everyone is forecasting pretty hairy stuff for the communication satellites. You may go off the air.
+
+[00:03:52] Art Bell:  
+I know. I know.
+
+[00:03:52] Richard C. Hoagland:  
+Because one little grain of sand, impacting at 26 miles per second, which is the parabolic velocity of meteors at Earth orbit,
 
 [00:04:02] Art Bell:  
 Would ruin the day of one of my satellites.
