@@ -492,7 +492,7 @@ Hey, Art.
 Yes, sir. Turn your radio off, please.
 
 [00:33:58] Caller 8 (John):  
-I already did. This is from Miss John in Gainesville, Florida.
+I already did. This is Infamous John in Gainesville, Florida.
 
 [00:34:01] Art Bell:  
 Yes, sir.
