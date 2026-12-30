@@ -2494,7 +2494,7 @@ Oh, thanks.
 One last thing. Can you wiggle your nose?
 
 [02:18:31] Caller 20 (Samantha):  
-Yeah, I can. Can I ask you where I can pick you up easier in Arizona?
+Yeah, I can, actually. Can I ask you where I can pick you up easier in Arizona?
 
 [02:18:40] Art Bell:  
 Well, you listen to what KOB in Albuquerque, right?
