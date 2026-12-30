@@ -1312,7 +1312,7 @@ You mean as a nation?
 Yes, sir.
 
 [01:37:46] Robert Zimmerman:  
-I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call 10 minutes before the radio interview at in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio and your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
+I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call 10 minutes before the radio interview out in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio and your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
 
 [01:38:27] Art Bell:  
 No, they don't.

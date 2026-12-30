@@ -317,7 +317,7 @@ That's true. And yet with this, they felt that this was perfectly justified. I f
 Sure.
 
 [00:25:50] Frances Emma Barwood:  
-Unfortunately, I was the only one on the council that felt that way. And, um, I had-
+Fortunately, I was the only one on the council that felt that way. And, um, I had-
 
 [00:25:56] Art Bell:  
 I find that incredible.

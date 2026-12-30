@@ -530,7 +530,7 @@ I in a way, I my friends and I, Jack Sarfatti and Bob Toben, were the first to p
 All right. Well, if you were to sit down and try to make the same projections based on current trends, what kind of things would you be talking about?
 
 [01:08:28] Fred Alan Wolf:  
-Well, we are going to time travel. That's one thing I definitely want to do, and we are going to do it. So it's going to be it'll be very unusual. We'll be find out that time travel, or let's say we're going to understand time in a new way. Time is a big mystery for science. We don't really know how to deal with it.
+Well, we are going to time travel. That's one thing I definitely want to do, and we are going to do it. So it's going to be it'll be very unusual if we find out that time travel, or let's say we're going to understand time in a new way. Time is a big mystery for science. We don't really know how to deal with it.
 
 [01:08:45] Art Bell:  
 A very wise person recently asked, "If time travel is going to be possible, then where are the time travelers?"
