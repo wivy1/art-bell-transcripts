@@ -1939,10 +1939,10 @@ I'm not good at that, but sure.
 Well, you will get this one, I believe. Money, not morality, is the principal commerce of all civilized nations.
 
 [02:02:23] Art Bell:  
-I have no idea what movie it came from, but that was Thomas
+I have no idea what movie it came from, but -
 
-[02:02:26] Caller 22:  
-Jefferson quote from the movie The Formula, starring Marlon Brando and George C. Scott.
+[02:02:25] Caller 22:  
+That was a Thomas Jefferson quote from the movie The Formula, starring Marlon Brando and George C. Scott.
 
 [02:02:31] Art Bell:  
 But I was going to say it's absolutely true.
