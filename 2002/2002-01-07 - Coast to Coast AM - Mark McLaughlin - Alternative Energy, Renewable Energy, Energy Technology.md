@@ -1967,7 +1967,7 @@ Okay. Well, he's just being realistic. If we don't have enough-
 Yeah.
 
 [01:46:36] Art Bell:  
-Then what's the point of talking about that as something we can do? Because we can't.
+Then what's the point of talking about that as something we can do? Because we-
 
 [01:46:39] Mark McLaughlin:  
 Because we're building 125 of them. That's why you know it's like some it's like the great answer, but I don't know if we'll have enough to keep them going. You know what I mean?
