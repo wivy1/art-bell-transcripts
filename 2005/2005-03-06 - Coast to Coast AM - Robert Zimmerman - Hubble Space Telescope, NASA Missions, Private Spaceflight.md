@@ -1076,7 +1076,7 @@ We- Until- It says I'm not a Hubble hugger. We can replace it. I would very glad
 I've got a little story here sent to me. It says "A New Hubble," question mark. While Congress appears to be scrapping the funding for a costly manned or even robotic repair mission for the Hubble telescope, a new option has arisen, dubbed the third way.
 
 [01:18:47] Robert Zimmerman:  
-Oh, I've heard -
+Oh, I've heard this.
 
 [01:18:48] Art Bell:  
 The Hubble Origins Probe pictured, and they've got a picture of the proposed lightweight space telescope developed by an international team led by Johns Hopkins University astronomers, supposedly with instruments that would have been the fourth Hubble servicing mission. All the new instruments with Japanese collaborators, blah blah blah. Is that true?
