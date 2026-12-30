@@ -2295,10 +2295,10 @@ They did?
 Yeah.
 
 [03:27:17] Art Bell:  
-Is there any part of it that you can tell me that you absolutely was that yours?
+Is there any part of it that you can tell me that you absolutely- Was that yours?
 
 [03:27:23] Seth Shostak:  
-I don't think no. That was not mine. No, there were some different things they got wrong, despite the fact that they talked to us too. By the way. Well,
+I don't think- No, that was not mine. No, there were some different things they got wrong, despite the fact that they talked to us too, by the way. Well,
 
 [03:27:30] Art Bell:  
 Well, I'm sure. I mean, there is creative license, right? Listen, my friend, we're at the end of the show, and I just can thank you, thank you, thank you. It was a wonderful program, and I very much enjoyed having you here. You're my Elmer.
