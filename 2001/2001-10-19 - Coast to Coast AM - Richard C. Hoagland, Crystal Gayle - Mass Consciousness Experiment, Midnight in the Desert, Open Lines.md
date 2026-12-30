@@ -1519,7 +1519,7 @@ Right.
 I'm wondering if maybe other people listening might have done that too.
 
 [01:54:06] Art Bell:  
-Well, that's something that Princeton can look at. Have you had a chance to see the graph yet?
+Well, that's something I bet Princeton can look at. Have you had a chance to see the graph yet?
 
 [01:54:11] Caller 19 (Marsha):  
 No, I haven't.
