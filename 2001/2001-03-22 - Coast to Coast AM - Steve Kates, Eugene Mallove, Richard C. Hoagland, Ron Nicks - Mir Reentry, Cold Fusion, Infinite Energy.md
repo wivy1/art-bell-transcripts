@@ -1478,7 +1478,7 @@ That's a small one, Doctor. I've got 11 kilowatts.
 Okay, fine. But I'll tell you, you were just talking about a 100-watt backup system with a solar panel. You need 50 of those, of course, to even equal approximately the 5,000 one. The 5,000 one is Coleman with gasoline, is of course on demand.
 
 [02:07:14] Art Bell:  
-What, doctor? What you can do is use it for emergencies. In other words, you've got a 100-watt panel up there. It's charging three batteries that hold 200 amp-hours apiece. That's a serious amount of power for at least a period of time.
+But, Doctor, what you can do is use it for emergencies. In other words, you've got a 100-watt panel up there. It's charging three batteries that hold 200 amp-hours apiece. That's a serious amount of power for at least a period of time.
 
 [02:07:27] Eugene Mallove:  
 Right, et cetera.
