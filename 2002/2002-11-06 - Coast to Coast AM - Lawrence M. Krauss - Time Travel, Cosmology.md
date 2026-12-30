@@ -1622,7 +1622,7 @@ A quantum computer, by the way, that this might help us make a quantum computer.
 Right.
 
 [02:23:56] Lawrence M. Krauss:  
-And that's exactly what elementary particles allow you to do, because remember, they take many paths at the same time, so that is realistic, or at least you can imagine it. I don't really, you know. I think there's been a lot of hype, but I think it's worth working on. That is realistic, but I think the idea that's a transporter is electrons. By the way, tunnel through that's something else particles do. You know, if I take a ball and I throw it at a wall, it does one of two things: it bounces off.
+And that's exactly what elementary particles allow you to do, because remember, they take many paths at the same time, so that is realistic, or at least you can imagine it. I don't really, you know. I think there's been a lot of hype, but I think it's worth working on. That is realistic, but I think the idea of a transporter is- electrons, by the way, tunnel through. That's something else particles do. You know, if I take a ball and I throw it at a wall, it does one of two things: it bounces off.
 
 [02:24:22] Art Bell:  
 Is it possible, Professor, that a quantum computer would lead us toward, if not movement between dimensions, at least perhaps communication or the extraction of information from other dimensions?
