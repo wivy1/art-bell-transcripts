@@ -3207,7 +3207,7 @@ Because that was a very dramatic statement, as you point out. But there may not 
 I was waiting all night to hear that.
 
 [02:41:24] Art Bell:  
-All right. Well, thank you. Yeah, that's all I would have to say. That probably there was no specific reversal involved in that statement. I don't know. Wildcard line, you're on the air. Hi.
+All right. Well, thank you. Yeah, that's all I would have to say: that probably there was no specific reversal involved in that statement. I don't know. Wildcard line, you're on the air. Hi.
 
 [02:41:36] Caller 10 (Mike):  
 Hey, Art. It's Mike from Florida. How are you doing?

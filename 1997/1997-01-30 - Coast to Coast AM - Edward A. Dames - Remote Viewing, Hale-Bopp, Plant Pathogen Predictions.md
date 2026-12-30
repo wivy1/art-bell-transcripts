@@ -1138,7 +1138,7 @@ Because we've explored it. We geophysical parameters, biophysical parameters, tr
 That's the spiritual event.
 
 [01:44:14] Ed Dames:  
-That's what it would appear to be. That something happens on Earth in the past that affects the entire Earth in the future all at once, and that when you look around, everything is different. You appear to be somewhere else, and in fact, you're in a you've left on to a different event trajectory, a different time, parallel time, if you will. That's the best that we can do at this juncture. We're having a very difficult time with this. We'll continue to explore it, but we're being quickly overcome by other events, as I mentioned.
+That's what it would appear to be: that something happens on Earth in the past that affects the entire Earth in the future all at once, and that when you look around, everything is different. You appear to be somewhere else, and in fact, you're in a you've left on to a different event trajectory, a different time, parallel time, if you will. That's the best that we can do at this juncture. We're having a very difficult time with this. We'll continue to explore it, but we're being quickly overcome by other events, as I mentioned.
 
 [01:44:48] Art Bell:  
 All right, dear Art, and President Clinton just recently signed a bill to spend millions of dollars to clean up and thoroughly reorganize our food inspections, processing, and so forth. Might this have anything to do with what you're talking about tonight? Could the government secretly be remote viewing and know the food problems are on the way?

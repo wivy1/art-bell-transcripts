@@ -2063,7 +2063,7 @@ Oh, I see. All right. What is the atmosphere like in Egypt? I understand there's
 Well, there is security at the large hotels and out at the pyramids, but most of the Egyptian people have been very friendly to me, and I would give advice to anyone who wants to come here to come. I'm getting everybody's telling me welcome.
 
 [02:35:10] Art Bell:  
-Well, that's what I'm hearing from everybody. That everybody is being indeed very friendly. What time is it there now?
+Well, that's what I'm hearing from everybody: that everybody is being indeed very friendly. What time is it there now?
 
 [02:35:18] Caller 24 (Danae):  
 Right now it's 5 minutes till 12 noon.

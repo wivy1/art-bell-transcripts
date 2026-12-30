@@ -1612,7 +1612,7 @@ Which part?
 UFOs, aliens, whatever you want to talk about.
 
 [01:53:11] Art Bell:  
-What about- let's leave all that behind. Let's for a second eliminate that. Let's just say that the news is that we are not by any means the first civilization to inhabit Earth. That there have been others. That they have been so far in advance technologically of ours presently that they went to Mars and came back, and they're gone. History, and we're here now. Could you handle that?
+What about- let's leave all that behind. Let's for a second eliminate that. Let's just say that the news is that we are not by any means the first civilization to inhabit Earth, that there have been others, that they have been so far in advance technologically of ours presently that they went to Mars and came back, and they're gone. History, and we're here now. Could you handle that?
 
 [01:53:38] Caller 3 (George):  
 I don't know. I really don't know. I think it would bother me considerably.

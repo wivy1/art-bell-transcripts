@@ -1004,7 +1004,7 @@ So to me, you see, to let people rot away in jail, to finally, finally pass on i
 They absolutely do and learn to be better criminals in my cases.
 
 [01:28:17] Elizabeth Clare Prophet:  
-I think that is a tremendous gift that God showed me many years ago. That it's better to move on when you make a major mistake. It's better that you take your punishment, come back, and try harder.
+I think that is a tremendous gift that God showed me many years ago: that it's better to move on when you make a major mistake. It's better that you take your punishment, come back, and try harder.
 
 [01:28:30] Art Bell:  
 All right. Can I ask you a couple of hard questions?

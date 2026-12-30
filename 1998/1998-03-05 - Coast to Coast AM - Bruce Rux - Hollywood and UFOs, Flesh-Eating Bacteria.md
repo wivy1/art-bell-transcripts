@@ -872,7 +872,7 @@ Is this Richard or is this Bruce?
 What do you mean?
 
 [00:50:30] Art Bell:  
-That was a joke. Richard Hoagland. He would say the same thing. That he would bet we don't get to see them.
+That was a joke. Richard Hoagland. He would say the same thing: that he would bet we don't get to see them.
 
 [00:50:36] Bruce Rux:  
 Well, I don't agree with him on everything, but I do agree with him on that. I'm sure we have them right now.

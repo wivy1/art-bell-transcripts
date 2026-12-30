@@ -143,7 +143,7 @@ An element, right?
 But one of the most exciting stories that is going on right now, and I was as a little league coach was at practice earlier and telling some people there, and they're saying, "You're kidding me," and that's the story of Europa, and so few people really understand it. That is very real, serious science.
 
 [00:12:41] Art Bell:  
-Okay, what do you know about Europa now? Many years ago, Richard C. Hoagland speculated that there might be life on Europa. That it would be below the ice on Europa in an ocean. And it looks like that's what they're suggesting might be the case. So, what do you know?
+Okay, what do you know about Europa now? Many years ago, Richard C. Hoagland speculated that there might be life on Europa, that it would be below the ice on Europa in an ocean. And it looks like that's what they're suggesting might be the case. So, what do you know?
 
 [00:13:04] Jim Forbes:  
 You know what's interesting about that, as you know, many very people who would consider themselves serious scientists would want to keep arm's length from Richard C. Hoagland.
@@ -1116,7 +1116,7 @@ We what we did is repackaged some shows. What we found, as a matter of fact, the
 What have been the highest-rated episodes?
 
 [01:18:43] Jim Forbes:  
-As I mentioned earlier, a lot of them had to do with the straight science of NASA. Last week's show with Philip Taylor Kramer, and I do know that Tuesdays we were producing a certain number consistently, and then one particular Tuesday, I believe, was November 26, or was the Tuesday prior to Thanksgiving, was one of our highest-rated shows. That happened to feature Art Bell on it.
+As I mentioned earlier, a lot of them had to do with the straight science of NASA. Last week's show with Philip Taylor Kramer, and I do know that Tuesdays we were producing a certain number consistently, and then one particular Tuesday, I believe, was November 26, or was the Tuesday prior to Thanksgiving, was one of our highest-rated shows that happened to feature Art Bell on it.
 
 [01:19:14] Art Bell:  
 Yeah. What do you know about the chupacabra?
