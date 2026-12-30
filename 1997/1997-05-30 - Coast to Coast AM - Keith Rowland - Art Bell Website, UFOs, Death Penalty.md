@@ -1031,10 +1031,10 @@ A lot of the things on the internet is kind of a share and share alike type situ
 Right.
 
 [01:03:55] Keith Rowland:  
-In return, they have a business to operate, and they want to sell advertising on their website, and they'll generate their revenue through people visiting their website and looking at their ads and so on. And then on our website, which is also sponsor driven and is paid for solely by the advertising on the web page, we want people to come to our web page and look at our ads. Now, arrangement that we have with AudioNet is such that we don't have or agreed not to have a direct link to the actual feed itself. We've agreed to have our page linked to their page, and then once you're on their page, you can then link and look and listen to a show in the archive or the real feed. In turn, they don't put descriptions of all the programs on their page. They'll have people have to come back to our page to look at the descriptions to figure out which program you want to look at. So we kind of have a webmaster's agreement that we're letting people go to both websites and we're maximizing the exposure of both websites. So we're helping each other out. It's a great arrangement, right?
+In return, they have a business to operate, and they want to sell advertising on their website, and they'll generate their revenue through people visiting their website and looking at their ads and so on. And then on our website, which is also sponsor driven and is paid for solely by the advertising on the web page, we want people to come to our web page and look at our ads. Now, arrangement that we have with AudioNet is such that we don't have or agreed not to have a direct link to the actual feed itself. We've agreed to have our page linked to their page, and then once you're on their page, you can then link and look and listen to a show in the archive or the real feed. In turn, they don't put descriptions of all the programs on their page. They'll have people have to come back to our page to look at the descriptions to figure out which program you want to look at. So we kind of have a webmaster's agreement that we're letting people go to both websites and we're maximizing the exposure of both websites. So we're helping each other out. It's a great arrangement.
 
 [01:05:00] Art Bell:  
-And I really am thankful for what they do.
+Right, and I really am thankful for what they do.
 
 [01:05:02] Keith Rowland:  
 It is very amazing that they can do what they do and provide that service for the people on the internet.
