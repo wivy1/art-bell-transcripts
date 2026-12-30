@@ -2829,7 +2829,7 @@ Yeah, it's almost like you've got a microscope looking at the sky.
 Right, exactly.
 
 [03:08:40] Roy A. Tucker:  
-And you're looking at just a tiny amount of sky. So the sort of instrumentation that you would have to look for long-period comets really is not within our technological capability right yet.
+And you're looking at just a tiny amount of sky. So the sort of instrumentation that you would have to have to look for long-period comets really is not within our technological capability right yet.
 
 [03:08:52] Caller 11 (Eric):  
 Right, great. Okay, great. And then I had something for you, Art.
