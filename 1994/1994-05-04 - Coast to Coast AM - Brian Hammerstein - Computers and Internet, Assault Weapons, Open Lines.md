@@ -46,7 +46,7 @@ Well, I suppose I'm a software person, Art. I haven't designed computers, but I'
 Why? Let's back up a little bit, Brian. Let's say I didn't have a computer. Why should I have a computer? What can a computer do for me? Aside from the business that I gave you about job growth, which is obvious, why otherwise should I want to own a computer?
 
 [00:07:10] Brian Hammerstein:  
-Well, the most compelling reason I think today is to get on the internet, which you touched on briefly. The internet is a network of academic institutions and corporations that ties together internal computers that these organizations use into a huge network that has, at less last estimate, 25 million, 25 million people using it, and it's organized in such a way so that you can take a problem or an interest that you happen to have and do a search by keyword and bring up one of the millions of messages that people have posted on the system. For example, Art, I was on the system just today on the internet,
+Well, the most compelling reason I think today is to get on the internet, which you touched on briefly. The internet is a network of academic institutions and corporations that ties together internal computers that these organizations use into a huge network that has, at last estimate, 25 million, 25 million people using it, and it's organized in such a way so that you can take a problem or an interest that you happen to have and do a search by keyword and bring up one of the millions of messages that people have posted on the system. For example, Art, I was on the system just today on the internet,
 
 [00:07:59] Art Bell:  
 Right?
