@@ -238,7 +238,7 @@ Well, they call it com- They call it required community service.
 Yeah, I understand. Required. That's mandatory. That is a requirement that you volunteer.
 
 [00:33:30] Caller 3 (Anthony):  
-No, it's a requirement that you perform service. They schoolyarded it by using.
+No, it's a requirement that you perform service. They squeal out of it by using-
 
 [00:33:35] Art Bell:  
 Yes, but this, this, sir, is not paid service. Therefore, it is volunteerism.
@@ -1667,7 +1667,7 @@ Exactly.
 Right. So no, I don't want them deciding about this, and we're going to get it stopped.
 
 [01:40:30] Caller 27 (Mark):  
-Murry, I called yesterday about Proposition 187.
+Remember, I called yesterday about Proposition 187.
 
 [01:40:33] Art Bell:  
 Yes.
@@ -3824,7 +3824,7 @@ Well, at any rate, it's just something that seems to-just doesn't seem to add up
 Well, think of it this way, Don. I'm sure there's some people that you support Republicans who have occasionally drifted on one issue or another that you disagreed with them on.
 
 [03:11:13] Caller 58 (Don):  
-I want no doubt about it. I've been guilty more than once.
+Oh, no doubt about it. I've been guilty more than once.
 
 [03:11:14] Art Bell:  
 So, but then you went back to those Republicans anyway, didn't you?

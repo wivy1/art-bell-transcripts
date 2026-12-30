@@ -765,7 +765,7 @@ No. I would regard him as the 2% of people who are reliable.
 Well, that's pretty strong.
 
 [01:02:57] Glenn Campbell:  
-But again, I talked to him just as another human being, I'm interested in the story. I'm interested in collecting the story, working out the details, and seeing how they mesh with other stories that I know.
+But again, I talk to him just as another human being, I'm interested in the story. I'm interested in collecting the story, working out the details, and seeing how they mesh with other stories that I know.
 
 And I call this folklore. I call this collecting like you collect any an old rancher's story or anybody else's story. You want to understand the story first of all and collect as many details. He, like Lazar's story. It's a story that's rich in details and it goes back to these crashes that these alleged UFO crashes that took place in the '40s and '50s.
 
