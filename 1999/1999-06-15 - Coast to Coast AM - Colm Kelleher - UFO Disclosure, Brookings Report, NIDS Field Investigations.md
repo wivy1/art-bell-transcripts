@@ -1331,7 +1331,7 @@ And question for Doctor Kelleher was this regarding the two telephone poles, eac
 The resolution wasn't good enough. For example, if the tape was being unwound, and it would really depend on how it was unwound, but the resolution was just not good enough to pick out a slight movement. But for example, there's a tiny there was a tiny, tiny light on the underneath of the cameras that was picked up, you know, in the infrared. So we could actually watch the light go out on the camera. I mean, the resolution was that good.
 
 [01:51:52] Art Bell:  
-Oh my! So one camera saw the light go out on the other.
+Oh my! So one camera saw the light go out on the other camera.
 
 [01:51:55] Colm Kelleher:  
 That's right. And but we weren't confident enough to say that the unrolling of the duct tape around the telephone pole, if it was accomplished, we weren't confident enough to say that that happened and we could see it.
