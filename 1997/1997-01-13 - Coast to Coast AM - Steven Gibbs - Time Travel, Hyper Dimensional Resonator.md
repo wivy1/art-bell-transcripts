@@ -3682,7 +3682,7 @@ Good morning, Art.
 Good morning.
 
 [02:52:43] Caller 30:  
-Do you know what Steve Gibbs's interview does to somebody that has always listened to anything to do with time travel? Watched any time travel movies? Has always been fascinated with it.
+Do you know what Steve Gibbs's interview does to somebody that has always listened to anything to do with time travel, watched any time travel movies, has always been fascinated with it?
 
 [02:52:54] Art Bell:  
 What does it do?
