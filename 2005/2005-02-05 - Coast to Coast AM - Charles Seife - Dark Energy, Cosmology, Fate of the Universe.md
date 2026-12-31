@@ -954,7 +954,7 @@ The other key contender was something called steady state theory, where perhaps 
 Well, again, the Big Bang.
 
 [01:12:42] Charles Seife:  
-The reason Big Bang has so much power is when people analyze the Big Bang scenario. They went to their blackboards and did some calculations and said, you know, if there was a Big Bang, it had to be very hot, and if it was very hot, there has to be this remnant radiation floating around everywhere in the universe.
+The reason the Big Bang has so much power is when people analyze the Big Bang scenario, they went to their blackboards and did some calculations and said, you know, if there was a Big Bang, it had to be very hot, and if it was very hot, there has to be this remnant radiation floating around everywhere in the universe.
 
 [01:13:05] Art Bell:  
 Right.
