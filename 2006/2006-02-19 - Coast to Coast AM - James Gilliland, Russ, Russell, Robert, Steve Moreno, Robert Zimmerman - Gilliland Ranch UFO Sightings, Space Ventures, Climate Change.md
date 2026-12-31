@@ -1300,7 +1300,7 @@ It's not a question so much of whether Hubble should be allowed to die. The ques
 Well, you know, there's a lot of controversy about it. I mean, a lot of people have said let it die, let it fall out of orbit, let it.
 
 [01:37:20] Robert Zimmerman:  
-I only know one person who said that, and that was Sean O'Keefe. I haven't come across very many people who say let it die. When he tried to do that, there was it was insanity of protests.
+I only know one person who said that, and that was Sean O'Keefe. I haven't come across very many people who say let it die. When he tried to do that, there was it was insanity.
 
 [01:37:31] Art Bell:  
 That's what I said. Big controversy. So you know, in every respect, while the private sector is doing some interesting things, we're moving further and further away from space exploration. It seems to me.
