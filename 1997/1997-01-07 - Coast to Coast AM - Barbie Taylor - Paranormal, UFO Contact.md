@@ -1229,10 +1229,22 @@ I read Courtney Brown's book, and it seems like there's a, I have a moral proble
 Right.
 
 [01:47:14] Caller 9 (Robert):  
-As I understand it, to me, entering a person's mind or his consciousness without his permission is just as wrong as entering his house without permission.
+As I understand it.
+
+[01:47:15] Art Bell:  
+Right.
+
+[01:47:15] Caller 9 (Robert):  
+To me, entering a person's mind or his consciousness without his permission is just as wrong as entering his house without permission.
 
 [01:47:23] Barbie Taylor:  
-Well, I'm afraid I would have to agree with you on that. I think we have to have some level of integrity when you're using a technique like that. But I must say that when I heard Art interviewing Courtney Brown, I felt like he was coming from a very high level of consciousness. I was very impressed with the interview in November where he was talking about the companion to Hale-Bopp. It sounded to me like he was coming from a very spiritual place.
+Well, I'm afraid I would have to agree with you on that.
+
+[01:47:26] Art Bell:  
+So would I.
+
+[01:47:26] Barbie Taylor:  
+I think we have to have some level of integrity when you're using a technique like that. But I must say that when I heard Art interviewing Courtney Brown, I felt like he was coming from a very high level of consciousness. I was very impressed with the interview in November where he was talking about the companion to Hale-Bopp. It sounded to me like he was coming from a very spiritual place.
 
 [01:47:47] Art Bell:  
 All right. Suppose, though, Doctor, that I wanted to use to address the caller's question before the bottom of the hour. I wanted to use remote viewing for a less than honorable thing.
@@ -2276,7 +2288,7 @@ Take care.
 Yeah, he's right. Some nights it's just weird. I mean, you go to open lines, and the audience is in a very strange, bizarre mass sort of mood. Any of the rest of you sense that? And it's all in one night. It's as though everybody is affected the same way. Which, by the way, brings me back to my discussion about the quickening, and I think it's affecting everybody in a very similar way. First-time caller line, you're on the air.
 
 [02:32:15] Caller 27 (Robert):  
-I apologize. I, my name is Robert from Santa Cruz. I just wanted to reach both of you, but I, I didn't.
+Art, I apologize. I, my name is Robert from Santa Cruz. I just wanted to reach both of you, but I, I didn't.
 
 [02:32:21] Art Bell:  
 No, no, no, no. One call per show, sir. East of the Rockies, you're on the air.
