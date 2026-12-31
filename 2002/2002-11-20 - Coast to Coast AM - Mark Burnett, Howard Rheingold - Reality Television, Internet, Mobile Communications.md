@@ -1791,10 +1791,10 @@ No.
 You probably wouldn't believe this, but if I were to push that, I could cause your heart to skip a beat.
 
 [02:25:28] Caller 2 (Larry):  
-What is it? Like
+What is it, like a- alert?
 
 [02:25:30] Art Bell:  
-Can't talk any more about it, but I mean,
+Well, I can't talk any more about it, but I mean,
 
 [02:25:32] Caller 2 (Larry):  
 Like Conelrad.
@@ -2292,10 +2292,10 @@ The written word is a pretty new technology. It's only about 5,000 years old. So
 Not alive yet, Howard. West of the Rockies. You're on the air with Howard Rheingold. Hello.
 
 [02:51:55] Caller 7:  
-Good evening, gentlemen. This is very interesting. However, I can't see a connection between reason and any of this. But that's not why I called. I didn't call because all of your information is
+Good evening, gentlemen. This is very interesting. However, I can't see a connection between reason and any of this. But that's not why I called. I didn't call because all of your information is in the-
 
 [02:52:13] Art Bell:  
-Don't tell me why you didn't call. Tell me why you did call.
+No, no, don't tell me why you didn't call. Tell me why you did call.
 
 [02:52:16] Caller 7:  
 Okay. All of your information is kept in your registry in your computer, and I have two concerns. One is data mining to be narrowcasted so that any television show you watch, any radio station you listen to, whatever you do, will be geared completely to you, whether you want it to be or not.

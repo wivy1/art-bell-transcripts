@@ -353,13 +353,25 @@ Good evening. Good morning.
 Well, whatever. Yeah. Hey.
 
 [00:29:25] Caller 5:  
-West of the Rockies.
+Well, evening west of the Rockies.
 
 [00:29:26] Art Bell:  
 Yes, sir.
 
 [00:29:27] Caller 5:  
-Anyway, two things, real quick. Number one, blue moon. Ah, yes. Very interesting. I've heard two stories on that, and one claims that the older definition of a blue moon was the fourth moon in a quarter, which would give us then our what?
+Anyway, two things, real quick. Number one, blue moon.
+
+[00:29:32] Art Bell:  
+Ah, yes.
+
+[00:29:33] Caller 5:  
+Very interesting. I've heard two stories on that, and one claims that the older definition of a blue moon was the fourth moon in a quarter-
+
+[00:29:44] Art Bell:  
+Mm.
+
+[00:29:44] Caller 5:  
+Which would give us then our what?
 
 [00:29:46] Art Bell:  
 I think the you know the classic definition is two moons in one month.
@@ -1691,7 +1703,7 @@ Oh, all right. Thank you for keeping the Fourth Estate alive and well.
 You're welcome.
 
 [02:39:11] Caller 15:  
-Appreciate that very much. And one of the few places we can get, you know, here's a full story. I wanted to go back to the issue you both of you discussed earlier about the Iraq being kind of a magnet for all these various
+Appreciate that very much. And one of the few places we can get, you know, hear the full story. I wanted to go back to the issue you both of you discussed earlier about the Iraq being kind of a magnet for all these various
 
 [02:39:26] Art Bell:  
 Yes, I-
@@ -1703,7 +1715,7 @@ Groups coming in. And-
 I postulated that yes,
 
 [02:39:29] Caller 15:  
-And I also want because it sounded like you may be in feeling that if they weren't coming in there, they would all be over here. And I mean, I just want to-is there any relationship the fact that they view us as occupying and invading their land-you know, they're Muslims and we're infidels-that if we left, they wouldn't necessarily all those same people come over here. Because, you know, if we would leave, I don't necessarily.
+And I also want because it sounded like you may be in feeling that if they weren't coming in there, they would all be over here. And I mean, I just want to-is there any relationship the fact that they view us as occupying and invading their land-you know, they're Muslims and we're infidels-that if we left, they wouldn't necessarily all those same people come over here. Because, you know, if we would leave, I don't necessarily think-
 
 [02:39:57] Art Bell:  
 No, what I was saying was that there's a line of thinking that all these terrorists, the really bad guys, are rushing into Iraq to be part of the party, you know, having at the U.S. And so we do have them there in one spot, more or less, where we can go after them. And there is that line of thinking.

@@ -1928,16 +1928,34 @@ Yes.
 Egyptians, even back into Sumerian times, have had elders, seers, shamans, go into the caves and caverns and keep the bloodlines going, keep the tribe alive.
 
 [01:27:44] Art Bell:  
-Well, do you think they honestly understood what was within the earth, or even had been there, or they just, or that it was a myth and a legend that grew? Because of course we walk on the earth, so we naturally wonder what's below us. But I mean, come on, this hollow world where there are beings living and all the rest of that, Dallas, that's pretty far out stuff. You got to-
+Well, do you think they honestly understood what was within the earth, or even had been there, or they just, or that it was a myth and a legend that grew? Because of course we walk on the earth, so we naturally wonder what's below us. But I mean, come on.
+
+[01:27:58] Dallas Thompson:  
+Actually-
+
+[01:27:58] Art Bell:  
+This hollow world where there are beings living and all the rest of that, Dallas, that's pretty far out stuff. You got to admit that.
 
 [01:28:04] Dallas Thompson:  
-Actually, it's not. If you think of it, think of Mother Earth as a hive.
+Actually, it's not. I- if you think of it-
+
+[01:28:05] Art Bell:  
+Well, yeah, but-
+
+[01:28:06] Dallas Thompson:  
+Think of Mother Earth as a hive.
 
 [01:28:07] Art Bell:  
 Well, yeah, but as a hive?
 
 [01:28:09] Dallas Thompson:  
-Yeah. That's a thought. Well, in all the tribes of old of Egypt, they have a tunnel under the pyramid that went past the mantle and tapped the technology. That's how they got the technology for that particular cycle.
+Yeah.
+
+[01:28:12] Art Bell:  
+Okay.
+
+[01:28:12] Dallas Thompson:  
+That's a thought. Well, in all the tribes of old of Egypt, they have a tunnel under the pyramid that went past the mantle and tapped the technology. That's how they got the technology for that particular cycle.
 
 [01:28:23] Art Bell:  
 No, I see. I was there, and I didn't see it.

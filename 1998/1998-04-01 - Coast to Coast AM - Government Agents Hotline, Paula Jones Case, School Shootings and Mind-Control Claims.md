@@ -2194,10 +2194,16 @@ No, this is
 It's a story. It's a story. It's a oh, so it's not a true story.
 
 [02:02:11] Caller 19 (Steve):  
-Oh no no no no no. This is a novel. This is a novel form. But all right all
+Oh no no no no no. This is a novel. This is a novel form. But-
 
 [02:02:14] Art Bell:  
-I want to be sure here because people come to see me.
+All right, all right, all right.
+
+[02:02:15] Caller 19 (Steve):  
+Punch line here.
+
+[02:02:15] Art Bell:  
+So I want to be sure here because people come to see me.
 
 [02:02:17] Caller 19 (Steve):  
 Oh no, I'm not suggesting that. Oh geez, no.

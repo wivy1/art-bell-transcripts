@@ -314,10 +314,10 @@ Well, the trouble is, for example, already according to CNN, this El Nino is so 
 Oh, right. Yeah, that's definitely a harbinger of the changes in the weather. No doubt about that.
 
 [00:36:46] Art Bell:  
-Yeah, but
+Yeah.
 
 [00:36:47] Caller 5:  
-The changes I'm talking about, well, it's not really changes. Something that's happened before too is war. I mean, all-out nuclear war. I feel that that's going to be a very strong possibility, probably next year, and probably in 1999 is going to be, you know, is going to be wholesale obliteration.
+But the changes I'm talking about, well, it's not really changes. Something that's happened before too is war. I mean, all-out nuclear war. I feel that that's going to be a very strong possibility, probably next year, and probably in 1999 is going to be, you know, is going to be wholesale obliteration.
 
 [00:37:06] Art Bell:  
 Well, I actually believe. I don't know whether it's going, whether that's going to occur. I have no way of knowing, but I think that it is. To bolster your argument, more likely than it was during the Cold War years, and most people would disagree with that because popular feeling says, Oh, it's all over. The Cold War is over. We have nothing to worry about. Ha ha ha!
@@ -584,10 +584,10 @@ But then it's used for very close range types of measurements. Now apply that sa
 All right, Ed, hold it right there, and we'll finish this at the bottom of the hour. Absolutely fascinating, and so far entirely plausible. Could it have been a gigantic hoax accomplished with lasers? Now I would not have guessed that. I would not have guessed that. There is more to come, and we'll ask too about those who may have perpetrated all of this. When we come back, we will continue to explain what those Phoenix lights were. My guest, Major Ed Dames, PSI TECH's Ed Dames. Stay right where you are.
 
 [00:58:52] Art Bell:  
-And instead of showing you my tired face on the studio cam, I've decided I'm going to leave the photograph, the very quick photograph of Dannion Brinkley in intensive care. And yes, that is Ramona. You see, on the right-hand side of the picture, I'm going to leave that up there. I think tonight, because there'll be a lot of people who won't get to see it until the until daytime. So I'll leave that one up there, and through the explanation that'll be repeated at the 3 o'clock Pacific time slot, and tomorrow we'll bring the live cam back. So there you are. Back now to PSI TECH's Major Ed Dames and Ed. A hoax. The Phoenix lights were a hoax perpetrated with lasers. Now, would these lasers of necessity have been at different locations? Would they have had pairs of lasers at separate locations, or could it have all been done from one place? It
+And instead of showing you my tired face on the studio cam, I've decided I'm going to leave the photograph, the very quick photograph of Dannion Brinkley in intensive care. And yes, that is Ramona. You see, on the right-hand side of the picture, I'm going to leave that up there. I think tonight, because there'll be a lot of people who won't get to see it until the until daytime. So I'll leave that one up there, and through the explanation that'll be repeated at the 3 o'clock Pacific time slot, and tomorrow we'll bring the live cam back. So there you are. Back now to PSI TECH's Major Ed Dames and Ed. A hoax. The Phoenix lights were a hoax perpetrated with lasers. Now, would these lasers of necessity have been at different locations? Would they have had pairs of lasers at separate locations, or could it have all been done from one place?
 
 [01:00:14] Edward A. Dames:  
-Can all be done from one place within fifty to a hundred feet along a straight line, lined up within fifty to hundred feet. It could actually be done with three lasers, but it was probably done with five. Our results show five lasers. You could use one in the center and split the beam, and you could nicely you could project out to several miles a really nice delta wing consisting of about five dots UFO. But if you tried to make that UFO move across the horizon, then you'd run into some problems technically, but five lasers would do the trick. So what we're talking about is somewhere south of the city, a good place to do have done it would have been up take Central Avenue south up to South Mountain Park in the vicinity of Maricopa Peak. But it was it looks like it was actually done from a fixed building in the southern part of the city, and it just was projected off at the top of the building.
+It can all be done from one place within fifty to a hundred feet along a straight line, lined up within fifty to hundred feet. It could actually be done with three lasers, but it was probably done with five. Our results show five lasers. You could use one in the center and split the beam, and you could nicely you could project out to several miles a really nice delta wing consisting of about five dots UFO. But if you tried to make that UFO move across the horizon, then you'd run into some problems technically, but five lasers would do the trick. So what we're talking about is somewhere south of the city, a good place to do have done it would have been up take Central Avenue south up to South Mountain Park in the vicinity of Maricopa Peak. But it was it looks like it was actually done from a fixed building in the southern part of the city, and it just was projected off at the top of the building.
 
 [01:01:17] Art Bell:  
 Now they did move, so these lasers would have had to have. My understanding is they moved in very precise formation. That would have required using lasers as you have described, a very precise coordination, wouldn't it?
@@ -1109,13 +1109,19 @@ It's odd you should say that. Tomorrow night, it's been a year. I've got Gordon-
 It may I don't know we're looking at 1999 an event some type of a pulse or something that I've alluded to a moment ago and '99 appears to be the year and that's all I can say right now.
 
 [01:50:31] Art Bell:  
-All right, you brought up the word pulse, Ed. Last week I don't know if you got an opportunity to hear it or not. I had an extremely extremely odd event that I would like to suggest to you for it. I
+All right, you brought up the word pulse, Ed. Last week I don't know if you got an opportunity to hear it or not. I had an extremely extremely odd event that I would like to suggest to you for a-
 
 [01:50:47] Edward A. Dames:  
-I know that event and we're we've already begun to attack it. We were interested in it too. I happened to be listening when that happened. Just referring to that caller,
+I know that event and we're we've already begun to attack it. We were interested in it too. I happened to be listening when that happened. And I think
+
+[01:50:54] Art Bell:  
+Just- it's just-
+
+[01:50:55] Edward A. Dames:  
+You're referring to that caller.
 
 [01:50:56] Art Bell:  
-Yes, sir, and not well. The caller was part of it, but the fact that GE Americom has told us they lost Earth Track with GE-1 on 50 of 200 channels-that doesn't sound right to me. And by the way, it doesn't sound right to the president of my network either.
+Yes, sir, and not- well, the caller was part of it, but the fact that GE Americom has told us they lost Earth Track with GE-1 on 50 of 200 channels-that doesn't sound right to me. And by the way, it doesn't sound right to the president of my network either.
 
 [01:51:20] Edward A. Dames:  
 I thought it was very odd and unique enough to spark my interest.
@@ -2276,16 +2282,34 @@ How are you doing?
 Right down the road.
 
 [02:55:55] Caller 21 (Catherine):  
-I had a couple of quick questions for Ed, and then one for you, too, Art. Okay. I was wondering, this interdimensional beings that weren't what they appeared to be-that your viewer, that the gentleman called in, you know, the freaky caller that coupled it last week.
+I had a couple of quick questions for Ed, and then one for you, too, Art.
+
+[02:55:58] Art Bell:  
+Okay.
+
+[02:55:58] Caller 21 (Catherine):  
+I was wondering, this interdimensional beings that weren't what they appeared to be-that your viewer, that the gentleman called in, you know, the freaky caller that coupled it last week.
 
 [02:56:08] Art Bell:  
 Oh yes.
 
 [02:56:09] Caller 21 (Catherine):  
-Well, he said they weren't what they appear to be. Yes. Could that possibly be the idea of what Ed was speaking about this false prophet, this like individual that isn't what it appears to be? I mean, I know he had said kind of comment on he you'd either I don't know whether you said that you had remote viewed something to do with that, or you.
+Well, he said they weren't what they appear to be.
+
+[02:56:11] Art Bell:  
+Yes.
+
+[02:56:11] Caller 21 (Catherine):  
+Could that possibly be the idea of what Ed was speaking about this false prophet, this like individual that isn't what it appears to be? I mean, I know he had said kind of comment on he you'd either I don't know whether you said, Ed, that you had remote viewed something to do with that, or you were intending to?
 
 [02:56:27] Art Bell:  
-No, it's going to. Is intending to.
+No, it's going to.
+
+[02:56:28] Caller 21 (Catherine):  
+Okay.
+
+[02:56:28] Art Bell:  
+Is intending to.
 
 [02:56:30] Edward A. Dames:  
 Well, we're going to look at. We're going to use that individual as a jump-off point to find out what's behind that. You know, is this a kosher call or a crank call? And but I'm particularly interested in the actual event of why the plug was pulled on the show in conjunction with that very interesting call. So we want to get behind that. The only interdimensional beings that we're familiar with in terms of technical remote viewing are what the Navajo call shapeshifters, and those are very those appear to be real things, real creatures. I don't want to talk a lot about them tonight.

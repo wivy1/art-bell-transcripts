@@ -1041,13 +1041,19 @@ Yes, yes.
 Okay.
 
 [02:17:31] Jim Sparks:  
-I was not sure if I shared that experience with you on the last show regarding the different scenes where we kept going back in time. Did I?
+I was not sure if I shared that experience with you on the last show regarding the different scenes where we kept going back in time. Did I share that one?
 
 [02:17:41] Art Bell:  
 Not that I recall. No.
 
 [02:17:43] Jim Sparks:  
-Okay. There was a particular session where I was cooperated and did really well, and had learned some symbols highly efficiently, and I knew I was in for basically, whatever I wanted for that reward session, and so my question was, and I wanted in a question, didn't want euphoria, didn't want the sexual energy, didn't want any of that mess. Just wanted to know why me, since it seemed to be a lot about myself when I was there, being selfish, but couldn't help it. Why me? And there, a hologram appeared, which was one of a World War II scene with Nazi Germans and Italian allies.
+Okay. There was a particular session where I was cooperated and did really well, and had learned some symbols highly efficiently, and I knew I was in for basically, whatever I wanted for that reward session, and so my question was, and I wanted it in a question, didn't want euphoria, didn't want the sexual energy, didn't want any of that mess. Just wanted to know why me, since it seemed to be a lot about myself when I was there.
+
+[02:18:18] Art Bell:  
+Right.
+
+[02:18:18] Jim Sparks:  
+Being selfish, but couldn't help it. Why me? And there, a hologram appeared, which was one of a World War II scene with Nazi Germans and Italian allies.
 
 [02:18:37] Art Bell:  
 All right, very short on time.
@@ -1056,7 +1062,19 @@ All right, very short on time.
 Okay, I hear music in the background. So, in one of those,
 
 [02:18:43] Art Bell:  
-That means we're short on time. All right, hold it right there, Jim. Jim Sparks is my guest, and I doubt you've really heard anything ever quite like this from the High Desert. I'm Art Bell. This is Coast to Coast AM. Creation, pretty sensitive topic. Did they make us? Is that why we're being tracked? Is that why we're being experimented with, tampered with, perhaps improved, perhaps not? That's one whale of a question. Jim Sparks, back in a moment. Well, all right, Jim. I don't want to push on this, but obviously it's of high interest to many people, and would explain the motivation for so much of what they're doing. It is your belief, maybe your personal belief, not based on anything specifically said to you, or based on something specifically said to you, that they are indeed our creators?
+That means we're short on time. All right.
+
+[02:18:44] Jim Sparks:  
+Okay.
+
+[02:18:44] Art Bell:  
+Hold it right there,
+
+[02:18:45] Jim Sparks:  
+Okay.
+
+[02:18:45] Art Bell:  
+Jim. Jim Sparks is my guest, and I doubt you've really heard anything ever quite like this from the High Desert. I'm Art Bell. This is Coast to Coast AM. Creation, pretty sensitive topic. Did they make us? Is that why we're being tracked? Is that why we're being experimented with, tampered with, perhaps improved, perhaps not? That's one whale of a question. Jim Sparks, back in a moment. Well, all right, Jim. I don't want to push on this, but obviously it's of high interest to many people, and would explain the motivation for so much of what they're doing. It is your belief, maybe your personal belief, not based on anything specifically said to you, or based on something specifically said to you, that they are indeed our creators?
 
 [02:19:44] Jim Sparks:  
 Well, they showed it that way, and I didn't know where it was leading. The - excuse me - the things that play with your on your emotions and that play on your mind and where they're going with something and you're trying to read into where what they're doing or what's the point and in this particular scenario is pretty clear. And then they coupled it with saying something, but the first scene it was the way that it just leads to it. The first scene was a World War II scene where there were Nazi and Italian soldiers. They were the Axis power, and they were. It was a war-torn area, and there were two officers with a war map with other soldiers guarding a building that had been torn up in this whole torn up city or town or village. And they were reviewing their next plan. And as I looked close at this hologram, I could see that one of the faces of the two guys looked a lot like myself, a family member. I later learned that that to my father that during World War II he my father fought for the United States. He was in the army, but he had family in Italy that fought for the Axis power because they were part of that country. They didn't have any choice. So I was looking at something that was pretty realistic. And then another scene appeared, and it was there is a German influence in this thing too. I'm going off the beat here a little bit, but over the years with this, I have picked up and seen individuals from the World War II Nazi period that I could see get flashes and glimpses of those individuals or Nazi individuals who were fooling around with the ability to be in other dimensions, and there seems to be a code about the technology that enables one to go into these other dimensions. That no matter what you are or who you are, once you're there, they don't meddle in anybody else's affairs. It's like a neutral ground once they're there. What goes on behind other dimensions? That's a subject for another time, maybe. But I have seen, I have, Art, seen that in that influence. I've seen men from 50, 60, 70 years ago who are alive and well and still in those dimensions and dimensions, and apparently they don't age.

@@ -341,7 +341,13 @@ Meaning, meaning, yes, exactly, that we're looking at a real what we call parall
 All right. Well, that
 
 [00:28:43] Richard C. Hoagland:  
-By which time the tower had set around the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large 20-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
+By which time the tower had set
+
+[00:28:45] Art Bell:  
+Mm-hmm.
+
+[00:28:46] Richard C. Hoagland:  
+Around the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large 20-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
 
 Now, what's really important in terms of consistency is these two anomalies are the same height, indicating that's the top altitude. And that altitude, by the way, has now we have checked it and found that it is the height of the glass of the domes that were photographed on the film that I showed to Sarah McClendon's group last night in Washington, shot by Apollo 10 as they made their lunar passes over the front side of the moon. The dome altitudes now are about 20 miles. We have that from American data and from Soviet data.
 
@@ -992,13 +998,31 @@ Apparently, I guess. And I came home and I wanted to tape this thing because All
 Right?
 
 [01:18:47] Caller 8 (Steve):  
-And I couldn't get it. And I heard Richard C. Hoagland tonight saying, if anybody had a tape, he'd like to have it. And I was frustrated to death
+And I couldn't get it. And I heard Richard Hoagland tonight saying, if anybody had a tape, he'd like to have it.
+
+[01:18:53] Art Bell:  
+Sure.
+
+[01:18:53] Caller 8 (Steve):  
+And I was just frustrated to death
 
 [01:18:55] Art Bell:  
 That you didn't have it.
 
 [01:18:56] Caller 8 (Steve):  
-No, I couldn't get it. Well, but I'm so fascinated by this whole thing, and I'd really like to help him out. I got, I have a telescope, but I don't have a computer. I'm computer illiterate, and I was reading. There's a friend of mine that has one, and he downloaded some material here from your web.
+No, I couldn't get it.
+
+[01:18:59] Art Bell:  
+Well.
+
+[01:18:59] Caller 8 (Steve):  
+But I
+
+[01:19:00] Art Bell:  
+That's too bad.
+
+[01:19:00] Caller 8 (Steve):  
+I'm so fascinated by this whole thing, and I'd really like to help him out. I got, I have a telescope, but I don't have a computer. I'm computer illiterate, and I was reading. There's a friend of mine that has one, and he downloaded some material here from your web.
 
 [01:19:18] Art Bell:  
 Yes.
@@ -1462,10 +1486,28 @@ Absolutely.
 All right. Well, you will not hear anything. Don't let that worry you.
 
 [01:41:59] Caller 11 (Richard):  
-And I've been trying to get a belief for an hour and a half, so
+I understand.
+
+[01:41:59] Art Bell:  
+And we'll come
+
+[01:41:59] Caller 11 (Richard):  
+I've been trying to get ahold of you
+
+[01:42:00] Art Bell:  
+All right.
+
+[01:42:00] Caller 11 (Richard):  
+For an hour and a half, so I can
 
 [01:42:01] Art Bell:  
-I'm multiplying. That's fine. All right, we'll be back to you, and from Los Angeles, good words about the Freemen coming up. Stay right there.
+All right.
+
+[01:42:01] Caller 11 (Richard):  
+Multiply
+
+[01:42:02] Art Bell:  
+That's fine. All right, we'll be back to you, and from Los Angeles, good words about the Freemen coming up. Stay right there.
 
 [01:42:54] Art Bell:  
 And I have a gentleman here from Los Angeles. Maybe it was prophetic. I prophesized somebody from LA would call and defend the Freemen. It would be kind of fun to get somebody from Montana, from the Jordan or Billings area of Montana. So let me hold open my West of the Rockies line for that at 1-800-618-8255. The Billings Jordan area at 1-800-618-8255. Somebody who's living with this right now would be very interesting to have. But right now back to Los Angeles, and I want to let you have your say, sir. So go ahead.
@@ -1588,13 +1630,19 @@ Well, this caller just laid. This caller just laid out. Yeah, we'll let them get
 But that's
 
 [01:48:20] Art Bell:  
-Illegal. Of dealing with the IRS. Now let's.
+Illegal. Of dealing with the IRS.
 
-[01:48:24] Caller 11 (Richard):  
-Okay,
+[01:48:21] Caller 11 (Richard):  
+I'm not defending
 
-[01:48:24] Art Bell:  
-Well, you said give us specific. So let's have them. What specifically have these men been doing?
+[01:48:23] Art Bell:  
+Now let's
+
+[01:48:23] Caller 11 (Richard):  
+I'm not defending any bullying, and I don't know about it.
+
+[01:48:25] Art Bell:  
+Okay, well, you said give us specific. So let's have them. What specifically have these men been doing?
 
 [01:48:32] Caller 12:  
 Okay, you want me to say?
@@ -1840,7 +1888,7 @@ I'm not associating Red with them.
 I understand. I'm sure there would be would have been
 
 [02:01:46] Caller 13 (Frank):  
-Destroyed Red Beckman's house.
+They destroyed Red Beckman's house.
 
 [02:01:47] Art Bell:  
 I'm sure there would have been interest, cross interest. Yes,
@@ -2010,10 +2058,10 @@ Yes.
 I was kind of wondering if why didn't the sheriff just go about it the way
 
 [02:13:40] Art Bell:  
-They were about to, sir?
+They were about to, sir.
 
 [02:13:42] Caller 15 (Mike):  
-They should have been.
+It should have been?
 
 [02:13:43] Art Bell:  
 That well, they were about to. As a matter of fact, the sheriff, of course, it was only the sheriff and I guess the deputy, and they weren't about to go up there by themselves, not against that many men. So they had deputized or were about to deputize a whole bunch of farmers.

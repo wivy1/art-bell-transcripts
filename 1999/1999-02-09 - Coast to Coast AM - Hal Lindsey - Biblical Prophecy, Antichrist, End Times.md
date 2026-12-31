@@ -188,9 +188,21 @@ Yeah. Oh. Oh. Yes. Yes. Yes. Yes. Thor and so forth.
 Yes. Did you ever look it up on the internet?
 
 [00:27:13] Art Bell:  
-Oh, I'm very well aware of the of these gods. I have been for a long time. I don't need to look anything on up on the internet. I'm aware of them. I don't personally worship them, but. Well,
+Oh, I'm very well aware of the of these gods. I have been for a long time. I don't need to look anything on up on the internet. I'm aware of them.
+
+[00:27:22] Caller 3:  
+Well-
+
+[00:27:22] Art Bell:  
+I don't personally worship them, but-
 
 [00:27:25] Caller 3:  
+Well, I think-
+
+[00:27:25] Art Bell:  
+Aware of them.
+
+[00:27:26] Caller 3:  
 I think this is a bigger religion than what you realize.
 
 [00:27:29] Art Bell:  
@@ -528,6 +540,12 @@ Now, how the hell do they know all that? They might know about their own satelli
 
 [00:36:43] Caller 7:  
 They said they talked to Nebraska Power. Nebraska Power has assured them that there's no problem.
+
+[00:36:51] Art Bell:  
+Mm-hmm.
+
+[00:36:53] Caller 7:  
+Ah-
 
 [00:36:57] Art Bell:  
 No problem, right? You just had to roll over there on a cell phone.
@@ -893,10 +911,16 @@ Sure,
 The Gary Rose show. We were on that together. We were on the Merv Griffin show things like that, so I've met him and I have a great respect for him.
 
 [01:07:21] Art Bell:  
-You know what he said? He said that he is aware that there is satanic worship going on in Rome, in the Vatican, and I have been getting
+You know what he said? He said that he is aware that there is satanic worship going on in Rome, in the Vatican.
+
+[01:07:32] Hal Lindsey:  
+Mm-hmm.
+
+[01:07:33] Art Bell:  
+And I have been getting-
 
 [01:07:34] Hal Lindsey:  
-Well. I'll tell you,
+Well, I'll tell you, if anybody would know that-
 
 [01:07:34] Art Bell:  
 I've been getting a lot of other literature which has been saying exactly the same thing. Now that's horrendously shocking to hear.
@@ -2054,7 +2078,7 @@ That's what should have happened, and I'm glad to hear that.
 Yeah, and I'm glad too. And I don't ever want to go back there, but I will never forget the smell, and these things that had a hold of my heart, literally, fleshly, of my heart, and were trying to rip it. And they made these horrible noises, like they were vomiting, and they were tearing. One was going one way, and another, another way. I could go. It was very long. I was.
 
 [02:12:24] Art Bell:  
-Well, you should call me at another time.
+Well, you should call me at another time and go through it.
 
 [02:12:25] Caller 10 (Nancy):  
 Yeah, okay, but this is why I did call. Sorry about that. Here in New Jersey, from I'm like an hour and a half from New York, and 20 minutes from Philadelphia. In the last two years, it's you cannot drive within one mile. It's like the battle of the pharmacies, and I don't. It gives me a weird feeling. I don't know, and I'm asking Mr. Lindsey and you or whatever if there's if you know of anything that that this is referring to, that what is going on, that there needs to be a pharmacy in every mile.
@@ -2303,7 +2327,13 @@ Yes, sir. Thank you.
 Hal.
 
 [02:26:24] Hal Lindsey:  
-Okay. The Prophet Daniel, chapter 9, verse 27. He predicts there will be an abomination that causes desolation.
+Okay. The Prophet Daniel, chapter 9, verse 27.
+
+[02:26:33] Caller 11:  
+Mm-hmm.
+
+[02:26:34] Hal Lindsey:  
+He predicts there will be an abomination that causes desolation.
 
 [02:26:40] Caller 11:  
 Okay.
@@ -2921,7 +2951,7 @@ Edgar Cayce, in the Book of Revelation, where he had given some readings, said t
 Okay.
 
 [02:49:39] Caller 17 (Karen):  
-Yeah.
+Help me out.
 
 [02:49:40] Art Bell:  
 All right. Good. Good.

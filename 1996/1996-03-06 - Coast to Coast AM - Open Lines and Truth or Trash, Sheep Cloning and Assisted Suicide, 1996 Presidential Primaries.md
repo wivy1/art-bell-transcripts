@@ -490,10 +490,10 @@ Oh, 13 past 1.
 Well, then you're right. It's going to be light by then. That may ruin it.
 
 [00:48:04] Caller 7:  
-Oh, you got
+Oh, you got- yeah.
 
 [00:48:04] Art Bell:  
-Yeah. Or not? I don't know. Take a look. Thank you very much for the call. Take a look. Wildcard line, you're on the air. Hi.
+Or not? I don't know. Take a look. Thank you very much for the call. Take a look. Wildcard line, you're on the air. Hi.
 
 [00:48:11] Caller 8 (James):  
 Hello, Art. This is a Mac zealot, and I'm James in Baton Rouge.
@@ -833,7 +833,7 @@ Slaughterhouse.
 Truth or Trash coming up in about a half hour. "Hi Art, just think, if we clone the president, the president can do what he wants, and if it doesn't work out, he can blame his clone instead of the Republicans." John from Detroit. "Dear Art, well, well, David Rockefeller's errand boy running against David Rockefeller's errand boy again. Why am I not surprised? With the exception of Ronald Reagan's first term only, we have been cloning the same president since Wilson. The sheep in Scotland are kid stuff." Bill in Santa Ana. Well said, Bill. Yes, cloned presidents. A race between Bob Dole and Bill Clinton doesn't exactly inspire. Here's somebody who says in Phoenix the satellite time is going to be 5:25 a.m. So there you go. About 15 degrees above the south horizon. Or this. Listen to this, folks. Oh wow, this is incredible. I can't believe my fax got through. Art, you sound different on the fax from the way you do on the air? Seriously, I'm glad things look good for assisted suicide in Oregon. If the S.O.B.s had let that law stand in the first place, maybe my dying uncle would not have chosen to shoot himself a couple of months ago. He could have gone out with less pain and a great deal more dignity. So we are talking about that because of the decision of the Ninth Circuit Court of Appeals, and it's a fairly controversial decision. Basically, says the anybody with a terminal illness has an absolute right to take their life if they want to. East of the Rockies, you're on the air.
 
 [01:01:52] Caller 13:  
-Yes, all right. We're talking about clones.
+Yes, Art. I want to talk about clones.
 
 [01:01:54] Art Bell:  
 All right.
@@ -1039,7 +1039,7 @@ I think that's a good idea that they've given dignity to people like that. My fa
 Sure.
 
 [01:08:46] Caller 15 (Mark):  
-And the fellow went off on this. Really made this all. He actually went off within one hour of his actual birth date and birth time, and did it with great dignity.
+And the fellow went off on- this really amazed us all. He actually went off within one hour of his actual birth date and birth time, and did it with great dignity.
 
 [01:09:00] Art Bell:  
 Well, I do favor it. I know that a lot of people think it leads to a very slippery slope, but I think that here is one place you do have choice. It's your life, not another. It's yours, and if you decide you're not going to suffer a lingering, expensive, painful death, I'm sorry. To me, that's your choice. I
@@ -1609,10 +1609,10 @@ Thanks.
 Well, back in 1967, I was 17 years old, going to school here, and my best friend and I, after school, we worked at an FM radio station. We wanted to get into radio, and we had the radio station had a nightclub for high school kids, and it was a non-alcoholic club. We had a lot of the struggling groups from Los Angeles come up to play on the weekends, and one of the groups that we got real friendly with was a group called Incense and Peppermint.
 
 [01:40:30] Art Bell:  
-Oh
+Oh, yes.
 
-[01:40:30] Caller 32 (Cy):  
-Yes. They had a they were the Strawberry Alarm Clock. That was a song they had.
+[01:40:31] Caller 32 (Cy):  
+And they had a- they were the Strawberry Alarm Clock. That was a song they had.
 
 [01:40:34] Art Bell:  
 That's correct. That was the number one song, I believe.
@@ -3307,7 +3307,13 @@ My ship is no longer afloat. I don't think it should be classified information, 
 Yeah.
 
 [02:34:36] Caller 75 (Doug):  
-And first mate, he wouldn't let him. He turned to me. He said, "This is a job for you, Parker. It really wouldn't look good, you know, if if you didn't do this." They were volunteering you. Yeah, I got volunteered.
+And first mate, he wouldn't let him. He turned to me. He said, "This is a job for you, Parker. It really wouldn't look good, you know, if if you didn't do this."
+
+[02:34:51] Art Bell:  
+They were volunteering you.
+
+[02:34:52] Caller 75 (Doug):  
+Yeah, I got volunteered.
 
 [02:34:54] Art Bell:  
 Yeah.

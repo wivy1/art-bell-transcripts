@@ -723,10 +723,10 @@ So it took me six months to get out of California, and I finally got down to Ala
 Well, I appreciate that. Those are good words, and we just try to have an open program, and whatever occurs here occurs. It is that simple.
 
 [00:56:48] Caller 11 (Rich):  
-Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and every day I kept you on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program. Well,
+Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and every day I kept you on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program.
 
 [00:57:24] Art Bell:  
-I'm glad you could take us with you.
+Well, I'm glad you could take us with you.
 
 [00:57:26] Caller 11 (Rich):  
 Well, I'm listening to you on my, ATS-818CS and I'm talking with a 900 cycle from Bob Crane's place. So

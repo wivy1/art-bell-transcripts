@@ -317,10 +317,10 @@ Really?
 People who looked at or saw tapes, because we make videotapes, which are very private, or audios, audiotapes of exorcisms, that they, on rare cases, rare enough anyway, that they went for a pact. They invited demonic invasion. Yes, I know.
 
 [00:25:52] Art Bell:  
-There's a lot. There's a lot of very weak people out there spiritually, and
+There's a lot. There's a lot of very weak people out there spiritually.
 
 [00:25:56] Malachi Martin:  
-It's very exciting. I remember well being brought into a discussion about 10 years ago now in New York, in a very fashionable hotel, by people who wanted desperately to participate in a satanist exorcism. First of all, in satanist ritual rites, and doing everything that satanists did, and I had to keep on warning them, you can't do that with impunity. But they wanted the thrill of it.
+And it's very exciting. I remember well being brought into a discussion about 10 years ago now in New York, in a very fashionable hotel, by people who wanted desperately to participate in a satanist exorcism. First of all, in satanist ritual rites, and doing everything that satanists did, and I had to keep on warning them, you can't do that with impunity. But they wanted the thrill of it.
 
 [00:26:27] Art Bell:  
 Well, I to some degree I understand that. In other words, to view an exorcism, to see the presence of Satan, confirms the presence of God, and I know you need no such confirmation, but for many, it would be a confirmation of that kind. That's why I have a hard time understanding why those who have confirmed that Satan is as real as can be can choose that path. It's just unimaginable to me.

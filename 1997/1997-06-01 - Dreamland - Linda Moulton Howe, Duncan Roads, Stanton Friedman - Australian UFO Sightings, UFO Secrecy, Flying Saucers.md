@@ -890,10 +890,10 @@ Hi.
 Thank you very much.
 
 [01:49:27] Art Bell:  
-Sure. Where are you, Carl?
+Sure. Where are you?
 
 [01:49:28] Caller 3 (Bill):  
-Bill in
+Call. Bill in Portland.
 
 [01:49:30] Art Bell:  
 Yes, sir.

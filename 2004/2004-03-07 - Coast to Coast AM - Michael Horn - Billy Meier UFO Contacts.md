@@ -125,10 +125,16 @@ Well, probably one of the reasons is I stepped up to the plate because I want to
 
 I said, "Yeah." He says, "You know those quotes in the side panels from these extraterrestrials?" I said, "Yeah." He says, "Well, there's 2,000 pages of that." So I said, "Well, where do I get it?" He says, "Well, when you come back to L.A., come on up, you know, Decker Canyon, I think it's called, and I'll give it to you." I came back. I called him. He was true to his word.
 
-He gave me all this material, and for weeks on end, I was up reading it, fascinated. And it took a long time also because it was kind of strange, you know, backwards English from Swiss German, some of it. And what was exciting about it was that there were all of these pieces of information being conversationally conveyed, and what we were missing in these contact reports was this, what I call hokey thing of, we're the space brothers and we bring you love and light and you know they didn't they never spoke that way. And interestingly enough, in reading of the several thousand pages I've read of the
+He gave me all this material, and for weeks on end, I was up reading it, fascinated. And it took a long time also because it was kind of strange, you know, backwards English from Swiss German, some of it. And what was exciting about it was that there were all of these pieces of information being conversationally conveyed, and what we were missing in these contact reports was this, what I call hokey thing of, we're the space brothers and we bring you love and light and you know they didn't they never spoke that way. And interestingly enough, in reading of the several thousand pages I've read of the Meier ma-
 
 [00:16:50] Art Bell:  
-Michael, let me stop you and ask you how if they didn't speak that way, how did they speak?
+Let me stop you and ask you-
+
+[00:16:52] Michael Horn:  
+Yes.
+
+[00:16:52] Art Bell:  
+How, if they didn't speak that way, how did they speak?
 
 [00:16:55] Michael Horn:  
 They spoke logically and precisely. It wasn't without warmth. They greeted each other with friendliness. For the longest time, it was there wasn't much of a sense of humor present in it. Billy elicited exhibited his own humor, and they didn't quite get it for the longest time, quite literally. But they spoke directly, and what I was going to say is, the only time I ever saw in print any of these ETs use the word, the two words, "I believe." There was one occasion I can remember when the man that is, you know, supposedly a leader of their race, who's called Ptaah, same name as the ancient Egyptian god, he said to Billy, "I believe the person you're thinking of is named such and such." Other than that, they only spoke of what they knew and what they didn't know.

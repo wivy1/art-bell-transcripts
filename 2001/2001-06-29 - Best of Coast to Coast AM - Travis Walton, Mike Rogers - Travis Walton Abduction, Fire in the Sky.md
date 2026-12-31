@@ -614,10 +614,7 @@ Jumping out to the end of the movie for a second, or the story, was it a year, a
 Yeah, but you know, there were some other things involved there too. But now that was a part of it.
 
 [00:34:25] Art Bell:  
-Mm-hmm.
-
-[00:34:27] Art Bell:  
-Did you really get together the two of you at the end as they showed, go back out to the area?
+Mm-hmm. Did you really get together the two of you at the end as they showed, go back out to the area?
 
 [00:34:33] Mike Rogers:  
 We've been out there a few times.
@@ -3345,8 +3342,8 @@ Right?
 [03:23:16] Mike Rogers:  
 And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, back to certain specific individuals who were very harsh on us, this just doesn't occur anymore. It created a large believability in
 
-[03:23:34] Travis Walton:  
-Sure
+[03:23:34] Art Bell:  
+Sure.
 
 [03:23:34] Mike Rogers:  
 You know, in and around us.

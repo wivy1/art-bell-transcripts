@@ -1082,16 +1082,19 @@ And we also updated our material on the web.
 Richard, hold on, go ahead, Paul.
 
 [00:45:06] Paul Dore:  
-You went on the show and said that you've had all your contacts in the UK looking for me, but by then Michael Theroux of Borderlands had actually found me a week earlier and sent an email to your show saying that he's found Paul Dore and so on and so on, but no response. You still didn't. You still never.
+You went on the show and said that you've had all your contacts in the UK looking for me, but by then Michael Theroux of Borderlands had actually found me a week earlier and sent an email to your show saying that he's found Paul Dore and so on and so on, but no response. You still didn't. You still never ever-
 
 [00:45:28] Richard C. Hoagland:  
-On the eleventh of November,
+Okay, on the eleventh of November,
 
 [00:45:30] Paul Dore:  
-I have never. I haven't even heard from.
+You still never, you still never contacted me direct.
+
+[00:45:30] Richard C. Hoagland:  
+I have an email here from-
 
 [00:45:32] Art Bell:  
-All right, let Richard read this email. Go ahead.
+All right, let Richard read this email. Go ahead, Richard.
 
 [00:45:35] Richard C. Hoagland:  
 On the eleventh of November, I have an email here from Andromeda saying that she has gone to your site because I turned to someone that I knew. Remember, in the virtual reality world, we have to kind of daisy chain through people that we know that we trust.
@@ -1184,13 +1187,13 @@ As rude as you, you're rude. You're the one who's got my name on your website. Y
 And you're the one all over the world claiming that I'm responsible for quote a hoax with zero evidence.
 
 [00:48:50] Art Bell:  
-All right, I think
+All right, I think, yeah, but last hour-
 
-[00:48:50] Paul Dore:  
-Yeah, but
+[00:48:51] Paul Dore:  
+Yeah, but you-
 
-[00:48:50] Art Bell:  
-Last hour look, look, look, listen to me, both of you. You both admitted, Richard. You said it may be that Paul Dore did not perpetrate this hoax, and Paul Dore has said yes, it's possible that Richard C. Hoagland did not perpetrate this hoax. And you guys have been at each other's throats ever since. Now that you've both admitted that you might not have been the originators of this hoax, let's stop and think for a minute. Not who might have done it because we don't know. So many names have been thrown into the hat. We have no idea who perpetrated this hoax right now. Why, Paul? Do you think this was done by whoever did it?
+[00:48:51] Art Bell:  
+Look, look, look, listen to me, both of you. You both admitted, Richard. You said it may be that Paul Dore did not perpetrate this hoax, and Paul Dore has said yes, it's possible that Richard C. Hoagland did not perpetrate this hoax. And you guys have been at each other's throats ever since. Now that you've both admitted that you might not have been the originators of this hoax, let's stop and think for a minute. Not who might have done it because we don't know. So many names have been thrown into the hat. We have no idea who perpetrated this hoax right now. Why, Paul? Do you think this was done by whoever did it?
 
 [00:49:28] Paul Dore:  
 Why do I think it was done?
@@ -1292,13 +1295,13 @@ I don't have to do anything you tell me to do.
 Of course you don't. But you're incriminating yourself because you refused to contact me directly. You refused to correspond with me. So I,
 
 [00:52:19] Richard C. Hoagland:  
-You're going around in circles.
+Sorry, you're going around in circles.
 
-[00:52:24] Art Bell:  
-Yeah,
+[00:52:22] Art Bell:  
+Mm-hmm. Yeah, I tend to agree.
 
-[00:52:24] Paul Dore:  
-I can't agree. How do I know that Andromeda Williams is genuine? Because I've had loads of fake email addresses and fake people, etc., trying to contact me.
+[00:52:25] Paul Dore:  
+And also, how do I know that Andromeda Williams is genuine? Because I've had loads of fake email addresses and fake people, etc., trying to contact me.
 
 [00:52:34] Richard C. Hoagland:  
 And since you wouldn't want to meet her, and she's a rather nice person to meet in a public place,
@@ -1538,10 +1541,19 @@ Mr. Dore, I - if we're talking fame, you know I worked with Walter Cronkite. I h
 Well,
 
 [01:03:11] Richard C. Hoagland:  
-It costs us at Enterprise a great deal of money because all the throughput on our website is free. Everybody who downloads all this data, all these images, all these graphics, everything they do it at our expense. This has cost us a great deal of money. We have not benefited in any discernible way other than finding.
+It costs us at Enterprise a great deal of money because all the throughput on our website is free. Everybody who downloads all this data, all these images, all these graphics, everything they do it at our expense. This has cost us a great deal of money. We have not benefited in any discernible way
+
+[01:03:30] Paul Dore:  
+Well,
+
+[01:03:30] Richard C. Hoagland:  
+Other than finding
 
 [01:03:31] Paul Dore:  
 I beg to differ because-
+
+[01:03:32] Richard C. Hoagland:  
+The truth.
 
 [01:03:32] Art Bell:  
 Okay, Paul. In what way do you see he's benefited from this?
@@ -2637,10 +2649,16 @@ Like he was attacking me.
 Yeah, he was taunting Peter to sue him and all kinds of things. It was terrible. It was vitriolic and childish. He said it himself, but then he wrote this at least articulate piece to Peter Gersten, and Peter forwarded that piece to me, and said, you know, maybe you ought to consider having this fellow on with Richard. And I read it, and all of a sudden here's something that seems fairly articulate. And so I called him, and I had him on, and none of it went to anything that was in here. It was all sort of nonsense. I just I give up on that one. So let's move away from that. And I hope I can only hope Peter Gersten was listening tonight. That's all I can say.
 
 [01:57:37] Richard C. Hoagland:  
-The reason this is important is because it points up the whole enigma around the last two months and what we have been led to in terms of hard physics and hard data, which is this bizarre weather radar anomaly nationwide,
+The reason this is important is because it points up the whole enigma around the last two months and what we have been led to in terms of hard physics and hard data, which is this bizarre weather radar anomaly
+
+[01:57:50] Art Bell:  
+Right.
+
+[01:57:50] Richard C. Hoagland:  
+Nationwide,
 
 [01:57:51] Art Bell:  
-Right?
+Right.
 
 [01:57:52] Richard C. Hoagland:  
 And the reaction of the individual that we read at the top of the

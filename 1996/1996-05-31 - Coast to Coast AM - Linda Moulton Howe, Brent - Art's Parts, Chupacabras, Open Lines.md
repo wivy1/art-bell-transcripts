@@ -56,7 +56,13 @@ Now, in these first tests three weeks ago, we looked at 4 of those 10 different 
 Maybe you better describe the entirety of the first shipment, just at least briefly, so people understand what it is that was sent to me.
 
 [00:08:45] Linda Moulton Howe:  
-Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares, and amid the squares there are two ellipses. well, two ellipticals that our scientist has, and a circle, a very thin, less than 1 millimeter, 10 inch long, 1.5 inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
+Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares.
+
+[00:08:56] Art Bell:  
+Mm-hmm.
+
+[00:08:57] Linda Moulton Howe:  
+And amid the squares there are two ellipticals. Well, two ellipticals that our scientist has, and a circle, a very thin, less than 1 millimeter, 10 inch long, 1.5 inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
 
 [00:09:25] Art Bell:  
 Yes.
@@ -579,7 +585,7 @@ The other thing they talked about there was the possibility of the isotopes, and
 Do you have any other hypothesis that could explain this 1.6? It's actually 1.6, not exactly twice, but 1.6 times density. Is there anything else that you can think of that could explain this?
 
 [01:05:09] Brent:  
-Well, I believe a process called a herping is how it's referred to here locally. A high-energy rate-forming process might produce a higher density. However, it's got some.
+Well, I believe a process called a HERFing is how it's referred to here locally. A high-energy rate-forming process might produce a higher density. However, it's got some.
 
 [01:05:26] Linda Moulton Howe:  
 For the audience, if you could explain that, for example, if an atomic bomb went off, use that analogy.
@@ -2625,7 +2631,7 @@ Yeah. I don't know if I believe that. I don't think the FBI actually tortures pe
 Okay. Well, thanks.
 
 [03:06:40] Art Bell:  
-Well, you're welcome. Look, this can be ended any time they want. This has now gone on longer than Waco. They want to end it. They want to have their forum. They will have it. Surely the press will follow what they say. Surely there will be trials, and there will be opportunities for them to say what they want to the press. But not if their dead, dead men and women and children don't get an opportunity to say anything. And if this goes on and keeps going on, eventually there is going to be a dynamic resolution to it. So I'll say again to them what I've been saying: enough already. It's time to come out. And if you have decided that instead you're going to die for this cause you believe in, this whatever it is, Christian identity movement, dandiest thing I ever heard of. White supremacy and Christian values, whatever it is. Ah, if you have Christian values, then send the women and children out first. East of the Rockies, you're on the air.
+Well, you're welcome. Look, this can be ended any time they want. This has now gone on longer than Waco. They want to end it. They want to have their forum. They will have it. Surely the press will follow what they say. Surely there will be trials, and there will be opportunities for them to say what they want to the press. But not if their dead, dead men and women and children don't get an opportunity to say anything. And if this goes on and keeps going on, eventually there is going to be a dynamic resolution to it. So I'll say again to them what I've been saying: enough already. It's time to come out. And if you have decided that instead you're going to die for this cause you believe in, this whatever it is, Christian identity movement, damnedest thing I ever heard of. White supremacy and Christian values, whatever it is. Ah, if you have Christian values, then send the women and children out first. East of the Rockies, you're on the air.
 
 [03:07:48] Caller 39 (Ken):  
 Off, dear. Yes, Art.

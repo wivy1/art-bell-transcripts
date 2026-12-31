@@ -2021,11 +2021,29 @@ You worked at S-4?
 [01:27:11] Steve (recording):  
 No, that's the area where I was living.
 
-[01:27:13] David John Oates:  
-Oh my! An interesting reverse. He simply says September. Yes, first and again. Yes, first and again. Why is that so fascinating? Because very shortly afterwards, you spent quite some time talking forwards about it now being September, and I'll run you that forward section now.
+[01:27:13] Art Bell (recording):  
+Oh my!
 
-[01:27:33] Art Bell (recording):  
-Yesterday was September 11th. It is September 11th on your time. It is still now September 11th, my time. Yes.
+[01:27:15] David John Oates:  
+An interesting reversal. He simply says, "It's September."
+
+[01:27:19] Steve (reversed recording):  
+It's September. It's September.
+
+[01:27:21] David John Oates:  
+And again.
+
+[01:27:22] Steve (reversed recording):  
+It's September.
+
+[01:27:23] David John Oates:  
+Why is that so fascinating? Because very shortly afterwards, you spent quite some time talking forwards about it now being September, and I'll run you that forward section now.
+
+[01:27:33] Steve (recording):  
+Yesterday was September 11th. It is September 11th on your time, is-
+
+[01:27:38] Art Bell (recording):  
+It is still now September 11th, my time. Yes.
 
 [01:27:41] David John Oates:  
 And notice you said it September three times forwards.
@@ -2034,7 +2052,22 @@ And notice you said it September three times forwards.
 Wow!
 
 [01:27:45] David John Oates:  
-Immediately after he, not long after he said it's September backwards. Let me play that reversal again. It's September. It's September. Okay. So a classic example of the unconscious leading the conscious.
+Immediately after he, not long after he said it's September backwards. Let me play that reversal again.
+
+[01:27:51] Steve (reversed recording):  
+It's September. It's September.
+
+[01:27:53] Art Bell:  
+Ha ha ha ha.
+
+[01:27:54] David John Oates:  
+Okay?
+
+[01:27:55] Art Bell:  
+Ha ha ha.
+
+[01:27:55] David John Oates:  
+So a classic example of the unconscious leading the conscious.
 
 [01:28:00] Art Bell:  
 Yes.

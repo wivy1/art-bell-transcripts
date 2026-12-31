@@ -1028,13 +1028,13 @@ Yes, it is. In fact, `amazon.com`, or even through my own website, `dougbeason.c
 [02:27:54] Art Bell:  
 And again, it's called The E-Bomb: How America's New Directed Energy Weapons Will Change the Way Wars Will Be Fought in the Future. And I guess the way it's going right now, we better hope the very near future. Let's try. Well, let's see. First-time caller line. You're on the air with Dr. Beason. Hello.
 
-[02:28:15] Caller 6:  
+[02:28:15] Caller 6 (Chris):  
 Chris from Columbus, Ohio.
 
 [02:28:16] Art Bell:  
 Yes, Chris.
 
-[02:28:16] Caller 6:  
+[02:28:16] Caller 6 (Chris):  
 New energy weapons. I've understood for years that we have a bomb called the neutron bomb, known as the real estate weapon. Neutron explodes at the speed of light, hits a human being, explodes, and leaves the real estate intact. Nobody ever talks about this weapon. As I understand it, we have it. This is the perfect weapon for a situation like Korea or anyone else. Also, my observation is what we do here with Korea will also tell what Iran is going to do next. But could you talk a little bit about the neutron bomb and how it works, and maybe have a little information on that?
 
 [02:28:54] Art Bell:  
