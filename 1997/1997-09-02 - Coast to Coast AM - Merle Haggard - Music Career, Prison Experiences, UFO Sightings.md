@@ -14,16 +14,16 @@ Good morning, Art.
 Good morning to you. I'm told you don't give a whole bunch of interviews, huh?
 
 [00:04:53] Merle Haggard:  
-Well, that's really not true. I've heard that rumor.
+Well, that's really not true. I've heard that rumor. I enjoy giving interviews.
 
 [00:05:00] Art Bell:  
-I enjoy giving interviews. So, Merle, who do you think killed Princess Di?
+So, Merle, who do you think killed Princess Di?
 
 [00:05:05] Merle Haggard:  
-Well, I don't know. It's a combination, I guess, of bad ingredients. Sounds like some of the old enemies: and alcohol.
+Well, I don't know. It's a combination, I guess, of bad ingredients. Sounds like some of the old enemies: speed and alcohol.
 
 [00:05:16] Art Bell:  
-Yeah, that's exactly what I think it do. You drive 121 miles an hour and have a drunk driver three times legal there, and something's bad happen, bound to happen. That's not good.
+Yeah, that's exactly what I'm thinking too. You drive 121 miles an hour and have a drunk driver three times legal there, and something's bad happen, bound to happen. That's not good.
 
 [00:05:29] Merle Haggard:  
 I've been in situations similar to that, where be with people that were bigger stars than I was, trying to get away from someplace, and it can some sometimes be really dangerous. And I'm in question as to why they didn't ask them to slow down.
@@ -464,10 +464,22 @@ Well, that's the way I look at the - how could there be the evil on this earth w
 That's right. That's right. And I wonder if the evil side is going through some sort of stronger time or working on being victorious or something. I don't know.
 
 [00:39:20] Merle Haggard:  
-I hope that some of the great parts in the Bible and Revelations are true. I hope we're about to enter that 1,000-year period they talk about where there's where there is no satanic interference and that period that I think the meek inherits the earth. I hope I'm one of the meek. I'm one of the meek. I'd like to steer for a thousand years
+I hope that some of the great parts in the Bible and Revelations are true. I hope we're about to enter that 1,000-year period they talk about where there's where there is no satanic interference and that period that I think the meek inherits the earth. I hope I'm one of the meek. And I'd like to steer for a thousand years without any trouble.
 
 [00:39:51] Art Bell:  
-Without trouble. Be nice, wouldn't it? That'd be something. But I have this terrible feeling that before it gets better, yeah, it's going to probably get worse. All right, Merle, hang tight. We're at the top of the hour, and we'll be right back. My guest is Merle Haggard. He's in Nashville right now. And yes, we will get to telephones. But right now, we're just sort of chatting. The lightning strikes are all around. The hail is falling. The winds are blowing. I wonder if this is the beginning. Anyway, that's what's happening here. We'll be back. This is Coast to Coast.
+Wou-
+
+[00:39:51] Merle Haggard:  
+Be nice, wouldn't it?
+
+[00:39:52] Art Bell:  
+That'd be something. But I have this terrible feeling that before it gets better-
+
+[00:39:57] Merle Haggard:  
+It's going to get worse.
+
+[00:39:58] Art Bell:  
+Yeah, it's going to probably get worse. All right, Merle, hang tight. We're at the top of the hour, and we'll be right back. My guest is Merle Haggard. He's in Nashville right now. And yes, we will get to telephones. But right now, we're just sort of chatting. The lightning strikes are all around. The hail is falling. The winds are blowing. I wonder if this is the beginning. Anyway, that's what's happening here. We'll be back. This is Coast to Coast.
 
 [00:41:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line. Now, here again, Art Bell.
@@ -515,7 +527,19 @@ What do you think of jails? I mean, you said you're among the 2%, but you also s
 I tell you, it's become a business now, and we're putting each other in jail for things that we wouldn't have gone to jail for a few years ago. This it's not a dope war that we got going on. We're a drug war. It's a war against the people and the people's privacy. The security at the airports is ridiculous. They haven't found one bomb, and they've cost the public an enormous amount of money. The airline's a lot of money. They scare the hell out of people.
 
 [00:49:37] Art Bell:  
-Yeah. Oh, man. You think the drug war ought to be ended, just ended? The jails the drug war ought to be ended? To end it.
+Yeah.
+
+[00:49:38] Merle Haggard:  
+Oh, man, and-
+
+[00:49:41] Art Bell:  
+You think the-
+
+[00:49:42] Merle Haggard:  
+The-
+
+[00:49:43] Art Bell:  
+The drug war ought to be ended, just ended?
 
 [00:49:45] Merle Haggard:  
 The jails. The jails are the product of a business that's happened, and there's more jails being built in America right now than ever has been. They're going to have 1,500,000 people in jail.
@@ -809,10 +833,16 @@ I have no idea. I just know that the next few years are really going to be inter
 Yeah, out of all you know the notoriety that I've acclaimed through music and all that, I built a model railroad and built a railroad car with that had railroad wheels that came down to the track like a like the officials use on the railroad track.
 
 [01:16:47] Art Bell:  
-Yes, you've seen that.
+Yes.
+
+[01:16:48] Merle Haggard:  
+You've seen that?
+
+[01:16:49] Art Bell:  
+Sure.
 
 [01:16:49] Merle Haggard:  
-Sure. Well, I just made a sort of a backyard model of that, and for some reason, another Life magazine was just blown away with the fact that I'd done that, and all I used it for was like going on abandoned tracks and going back at duck hunting and you know and finding abandoned water holes where old steam engines used to fill up with water, and you'd find great fishing.
+Well, I just made a sort of a backyard model of that, and for some reason, another Life magazine was just blown away with the fact that I'd done that, and all I used it for was like going on abandoned tracks and going back at duck hunting and you know and finding abandoned water holes where old steam engines used to fill up with water, and you'd find great fishing.
 
 [01:17:19] Art Bell:  
 How well did that work? I mean, you take a fifty-six Ford and convert it to sort of a railroad engine.
@@ -1001,10 +1031,16 @@ And one day, instead of starving to death, which I was on the edge of, I took a 
 It's changed, and there's some intelligence in country music that maybe, the wasn't in tune before, you know, and there was only a few country artists that were worth mentioning, like the great the greats like Jimmie Rodgers and Eddy Arnold, Ernest Tubb, and people like that. But those people I liked as a child and grew up listening to Bing Crosby and Bob Wills. But I did not like what they called hillbilly music.
 
 [01:35:08] Art Bell:  
-Yeah, at the time, I'm with you. I liked Elvis Presley. I liked Frank Sinatra.
+Yeah.
 
-[01:35:14] Merle Haggard:  
-I like Bing Crosby. I like Bob Wills, and I liked Lefty Frizzell and Hank Williams. But I didn't like a lot of that stuff that sounded like it was coming from there. From it was an old, a close down, an old.
+[01:35:09] Merle Haggard:  
+At the time, I'm with you. I liked Elvis Presley. I liked Frank Sinatra. I liked Bing Crosby, and I liked Bob Wills, and I liked Lefty Frizzell and Hank Williams.
+
+[01:35:22] Art Bell:  
+Mm.
+
+[01:35:23] Merle Haggard:  
+But I didn't like a lot of that stuff that sounded like it was coming from there. From it was an old, a close down, an old.
 
 [01:35:32] Art Bell:  
 Yeah, exactly right.
@@ -2363,10 +2399,10 @@ No, they really never heard it explained very well.
 Now the people who fought it mostly fought it either to keep themselves or their friend alive, mostly themselves, and didn't see the bigger picture. And the bigger picture is still to this very day totally confused. And staying away from the right or the wrongness of the war morally. What I couldn't stand was the fact that we were sending people to their deaths, fighting a half assed war. You don't fight half assed war. You either go in there and fight, win, or anyway.
 
 [02:59:55] Merle Haggard:  
-I totally agree with that. There with that, and I, you know, I agree with the liberal side of most all political issues in this country.
+I totally agree with that. There with that, and I, you know, I agree with the liberal side of most all political issues in this country. I think it's terrible what they're doing to the tobacco companies. You know, the smokers are the ones going to pay for all that. You know, it's not the tobacco companies or the people they're trying to get to. It all boils back to the smoker. The poor old guy that's smoking the cigarettes is the one that's going to pay for all that, all that-
 
-[03:00:11] Art Bell:  
-I think it's terrible. What's it doing to the tobacco companies? The smokers are the ones who are going to pay for all that. You know, it's not the tobacco companies or the people they're trying to get to. It's all balls back to the smoker. The poor old guy that's smoking the cigarettes is the one that's going to pay for all that. Well, I'm one of those poor old guys.
+[03:00:33] Art Bell:  
+Well, I'm one of those poor old guys.
 
 [03:00:35] Merle Haggard:  
 Yeah, you know, your guys going to pay it. They're going to get it out of your pocket.
