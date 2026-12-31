@@ -95,7 +95,7 @@ Yeah, things of this nature.
 Did you happen to look at the side of that and notice whether it was finely layered material or it was solid?
 
 [00:07:18] Jesse Marcel Jr.:  
-The plastic.
+The plastic?
 
 [00:07:20] Art Bell:  
 Yes, sir.

@@ -1415,7 +1415,7 @@ Well, gee, I just don't know what to say about these. You've really taken it to 
 Oh, definitely. I mean, I definitely, from the second we got our first voice with the digital recorder, I mean, I could tell automatically how much clearer it was and how much easier it was going to make it for us to hopefully understand what's being said.
 
 [01:27:16] Art Bell:  
-Do you think? Do you think that it will bring with it any criticisms of? I don't know, but more easily tampered with, for example, since it's in digital format when it's on a hard drive.
+Do you think? Do you think that it will bring with it any criticisms of, I don't know, but more easily tampered with, for example, since it's in digital format when it's on a hard drive?
 
 [01:27:34] Brendan Cook:  
 Oh, of course. I mean,
