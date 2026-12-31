@@ -2788,10 +2788,10 @@ That's true.
 Life is not fair. It's just what it is, you know. It's like getting a hand of cards dealt to you. Well, Rosalie, you have gone all the way.
 
 [02:50:35] Rosalie Osias:  
-Yes.
+Yes. What do you think of that? How did it feel?
 
 [02:50:37] Art Bell:  
-What do you think of that? How did it feel? Five hours. It was good for me.
+Five hours. It was good for me.
 
 [02:50:40] Rosalie Osias:  
 Was good for me too.

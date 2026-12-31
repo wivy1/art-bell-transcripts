@@ -1198,9 +1198,15 @@ But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it
 All right, sir, I'm afraid we're going to have to hold it there. I appreciate the question. It really concerns crop circles, and of course, Linda had an incredible piece at the beginning about regarding the videotape and the formation of a crop circle in about a second, they've got that on videotape. Doctor, any comments on crop circles and the possibility of origin?
 
 [01:54:10] Richard Boylan:  
-Well, obviously, whoever is laying down the crop circles is using extreme high technology. I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual glyphs and uplifting messages that appear to be embedded both physically and mentally in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
+Well, obviously, whoever is laying down the crop circles is using extreme high technology. I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual glyphs and uplifting messages that appear to be embedded both physically and mentally in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issue.
 
 [01:54:53] Art Bell:  
+Pre-contact communication.
+
+[01:54:55] Richard Boylan:  
+That's my best read on it.
+
+[01:54:57] Art Bell:  
 Doctor, you- It has been an absolute pleasure, and as I said earlier, it's been one heavy show, my friend. Thank you, and we will have you back on again.
 
 [01:55:05] Richard Boylan:  
