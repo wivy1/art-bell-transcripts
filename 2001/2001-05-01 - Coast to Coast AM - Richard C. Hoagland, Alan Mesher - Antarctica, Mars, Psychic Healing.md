@@ -932,10 +932,7 @@ To breed?
 "Basically true." He left early.
 
 [00:51:10] Alan Mesher:  
-He had to go breed.
-
-[00:51:13] Alan Mesher:  
-But you know, I think that the answer to that question, actually, all puns and humor aside, is rather twofold. There are two parts to it. And part one is that one of the purposes of life is to succeed and have a good income and have a stable life and be able to enjoy what you can on the material and emotional levels of life. It's really crucial. You have to do that. And that's what the Western world has really been all about: material success. There's another part of the answer that's a little different. It's more of the spiritual context, and that is to know self, to attain a higher level of consciousness, to become one with the higher aspects of our being. Let's call them, for want of better words, the good words, soul and spirit.
+He had to go breed. But you know, I think that the answer to that question, actually, all puns and humor aside, is rather twofold. There are two parts to it. And part one is that one of the purposes of life is to succeed and have a good income and have a stable life and be able to enjoy what you can on the material and emotional levels of life. It's really crucial. You have to do that. And that's what the Western world has really been all about: material success. There's another part of the answer that's a little different. It's more of the spiritual context, and that is to know self, to attain a higher level of consciousness, to become one with the higher aspects of our being. Let's call them, for want of better words, the good words, soul and spirit.
 
 [00:52:00] Art Bell:  
 But aren't these two concepts completely at odds?

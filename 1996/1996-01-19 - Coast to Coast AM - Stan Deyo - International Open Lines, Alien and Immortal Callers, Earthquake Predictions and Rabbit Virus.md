@@ -3781,7 +3781,7 @@ I have plenty of money, actually. I'll tell you all about that, also.
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
 [02:58:54] Art Bell:  
-Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
+Well, you know she's got all the time in the world. And probably as much money as a Fed. So I thought I'd take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
 [02:59:26] Art Bell:  
 Kind of like this radio program.
