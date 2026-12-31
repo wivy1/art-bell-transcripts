@@ -1216,10 +1216,13 @@ And copied them. And of course, you know this machine that the White House has, 
 No, I did not. Well-
 
 [01:18:42] Christopher Ruddy:  
-Yes, they have high high high powered scanners and also pen machines that can mimic the president's signature. Well,
+Yes, they have high high high powered scanners and also pen machines that can mimic, um-
+
+[01:18:51] Art Bell:  
+The president's signature, uh-
 
 [01:18:52] Christopher Ruddy:  
-More than that. And in fact, they believe that some of the words and sentences were so similar in stroke structure within the document itself that there's the possibility that in fact whole sentences were lifted from other documents.
+Well, more than that. And in fact, they believe that some of the words and sentences was so similar in stroke structure within the document itself that there's the possibility that in fact whole sentences were lifted from other documents.
 
 [01:19:11] Art Bell:  
 God, Chris, would you? How would you describe this moment in the continuing investigation? Is this a linchpin? Is this a crucial, critical moment where either damn it, this story is going to be pursued, or the princes of darkness that cover this kind of thing up are going to win?
