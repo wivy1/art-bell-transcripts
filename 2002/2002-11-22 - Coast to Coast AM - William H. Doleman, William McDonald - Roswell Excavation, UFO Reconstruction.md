@@ -656,7 +656,19 @@ Yeah, I got it.
 But I was totally surprised. I mean, I really was totally surprised. And I would, you know, people will probably always question my impartiality while I was out there, but I represent the University of New Mexico.
 
 [00:51:49] Art Bell:  
-Yeah, I don't question it, and I think you're giving it to us good and straight at the moment. I appreciate that. This is fascinating. Now, let me jump if I can to the bags. I mean, okay, I understand. What do you say? 60 soil samples.
+Yeah, I don't question it at all.
+
+[00:51:51] William H. Doleman:  
+And-
+
+[00:51:52] Art Bell:  
+And I think you're giving it to us good and straight at the moment.
+
+[00:51:54] William H. Doleman:  
+I think so.
+
+[00:51:55] Art Bell:  
+And I appreciate that. This is fascinating. Now, let me jump if I can to the bags. I mean, okay, I understand. What do you say? 60 soil samples.
 
 [00:52:06] William H. Doleman:  
 60 soil samples.
@@ -1016,13 +1028,13 @@ Right.
 And when we went back, it was actually the people of my crew who looked at it and pointed out to me that there was a portion of this feature that was there that wasn't eroded, it had the sort of round bottomed, tapering topography to it that you would think would be created by a round bottomed thing sliding.
 
 [01:15:14] Art Bell:  
-Another.
+In other words-
 
 [01:15:14] William H. Doleman:  
-That left me looking at something that was even longer than 100 feet.
+And that left me looking at something that was even longer than 100 feet.
 
 [01:15:18] Art Bell:  
-In other words, impact. In other words, compression and impact.
+In other words, impact. In other words, compression and impact, right?
 
 [01:15:21] William H. Doleman:  
 Yeah, the earth was dented and erosion had you know it created an instability at some point. That erosion had started to exploit that instability, as it were. And about half of it was eroded and about half of it was still intact.

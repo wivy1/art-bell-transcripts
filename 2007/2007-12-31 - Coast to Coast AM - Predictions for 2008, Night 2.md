@@ -367,10 +367,10 @@ Hey. Good morning, Art.
 Good morning.
 
 [00:18:41] Caller 6 (Debbie):  
-Happy New Year.
+Happy New Year. Happy almost New Year.
 
-[00:18:42] Art Bell:  
-Happy almost New Year. Is it for you? Oh, not well, not yet.
+[00:18:43] Art Bell:  
+Is it for you? Oh, not - well, not yet.
 
 [00:18:45] Caller 6 (Debbie):  
 Not yet. I guess what about an hour?
@@ -406,7 +406,13 @@ Well, if they find a cure for some major disease, Debbie, you know, this definit
 No, I just thought you know I've got to remember to call Art and tell him.
 
 [00:19:59] Art Bell:  
-Okay. Well, you can't argue with disembodied voices, Debbie.
+Okay.
+
+[00:20:00] Caller 6 (Debbie):  
+And-
+
+[00:20:00] Art Bell:  
+Well, you can't argue with disembodied voices, Debbie.
 
 [00:20:03] Caller 6 (Debbie):  
 Well, I don't you know I don't know that it was disembodied. Maybe it was just something that I was picking up on in the ethers. That you know,
@@ -415,7 +421,13 @@ Well, I don't you know I don't know that it was disembodied. Maybe it was just s
 Well, that's disembodied.
 
 [00:20:12] Caller 6 (Debbie):  
-Well, I suppose non-local.
+Well, I suppose-
+
+[00:20:12] Art Bell:  
+Well, I mean-
+
+[00:20:13] Caller 6 (Debbie):  
+Non-local.
 
 [00:20:14] Art Bell:  
 Well, yeah, yeah, and it could be that. Well, I hope it's for I don't know something really bad-MS, cancer, one of the biggies, Alzheimer's, something like that. Debbie, thank you very much for the call and the prediction. We will continue with more predictions after the top of the hour news. Always somewhat depressing to listen to the national and international news. Nevertheless, here it comes. I'm Art Bell. Here I am. Well, if you didn't get a full dose of the headlines at the bottom of the hour, you'll get a full five minutes of news at the top. We were talking last night about why news and, in fact, the predictions we do are so negative, and it's just the nature of things, I guess. But it's actually, I think, worth doing an entire program on one day, and so I will do that. We will actually do a show on why negativity sells and positive stuff doesn't. Great curiosity about that.
@@ -486,7 +498,13 @@ No it's no no no no it's
 They're not going to come see you. They'll come see me.
 
 [00:26:35] Caller 8:  
-Oh, okay. I had this in a dream. You know how everybody lines up in front of Disney World like at nine o'clock in the morning?
+Oh, okay. I had this in a dream.
+
+[00:26:38] Art Bell:  
+Mm-hmm.
+
+[00:26:38] Caller 8:  
+Um, you know how everybody lines up in front of Disney World like at nine o'clock in the morning?
 
 [00:26:44] Art Bell:  
 Yeah.
@@ -765,10 +783,22 @@ But one of the biggest worries that we all might have is that Pakistan loses a n
 Yes, sir.
 
 [00:37:30] Art Bell:  
-You want to go beyond that? Do you have any idea what they would do with the whoever it is would do with the submarine?
+You want to go beyond that? Do you have any idea what they would do with the-
+
+[00:37:35] Caller 14 (Chris):  
+No, I think that they're just going to-
+
+[00:37:35] Art Bell:  
+What whoever it is would do with the submarine?
 
 [00:37:37] Caller 14 (Chris):  
-I think they're just going to lose it for a couple of days, and it's going to be a big stink about it, and it's going to recover. I don't think anything bad's going to happen.
+I think they're just going to lose it for a couple of days, and it's going to be a big stink about it, and-
+
+[00:37:42] Art Bell:  
+Mm-hmm.
+
+[00:37:43] Caller 14 (Chris):  
+And it's going to recover. I don't think anything bad's going to happen, but-
 
 [00:37:46] Art Bell:  
 All right, that would be number 71. Thank you very much. We had some echo there. Yeah, if Pakistan were to actually lose a submarine and then admit it, particularly after what's just occurred there, oh gosh, there'd be a lot of worry until it was found, huh? Wildcard line, you're on the air. Hello. Hello.
@@ -1472,10 +1502,7 @@ Got it. All right. Thank you very much, and take care. That would, of course, be
 Hey.
 
 [01:09:46] Art Bell:  
-Hey there.
-
-[01:09:47] Art Bell:  
-Turn your radio off, please.
+Hey there. Turn your radio off, please.
 
 [01:09:48] Caller 29 (Norman):  
 Okay, I'm sorry, Art Bell.
@@ -1692,16 +1719,22 @@ All right, good enough. But again, I hope that prediction does not come true. I 
 Anyone in the live cast? And I was just-
 
 [01:24:14] Art Bell:  
-Hello, hello. Turn your radio off, please.
+Hello.
+
+[01:24:14] Caller 33 (Dan):  
+Hello.
+
+[01:24:15] Art Bell:  
+Turn your radio off, please.
 
 [01:24:17] Caller 33 (Dan):  
 It's off.
 
 [01:24:17] Art Bell:  
-Okay. And your first name is?
+Okay. And your first name?
 
 [01:24:19] Caller 33 (Dan):  
-Dan from Ohio.
+Is Dan from Ohio.
 
 [01:24:21] Art Bell:  
 Hey, Dan.
@@ -2475,10 +2508,16 @@ Okay.
 And if one ignites the other, or if there's a whole bunch of them going to be exploded all at once, I think that's what I heard. That was a scientist said in England that if they too many nuclear warheads explode, then the world is going to go out of its orbit, and it's going to go close to the sun, and it will burn the world up.
 
 [01:59:15] Art Bell:  
-Burn the world up. All right. Well, I'm not going to record that as a prediction since it was dispensed as sort of a thought, not a prediction. It would have been 102, but instead, 102 will go to a wild card line. You're on the air,
+Burn the world up. All right. Well, I'm not going to record that as a prediction since it was dispensed as sort of a thought, not a prediction. It would have been 102, but instead, 102 will go to a wild card line. You're on the air. Hi.
 
 [01:59:33] Caller 48 (Chris):  
-Hi. Yes, all right. So this is a fun prediction for you. Chris from Columbus, Ohio, also known as Chautauqua, Turkey.
+Yes, Art. So this is a fun prediction for you. I'm Chris-
+
+[01:59:36] Art Bell:  
+Good.
+
+[01:59:36] Caller 48 (Chris):  
+From Columbus, Ohio, also known as Chautauqua, Turkey.
 
 [01:59:39] Art Bell:  
 Okay, well, I can use a fun prediction.

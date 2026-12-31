@@ -292,7 +292,7 @@ A bag of parts.
 Doctor, there are snipers out there shooting abortion doctors right now.
 
 [00:24:56] Ronald Klatz:  
-It's pretty scary.
+Yeah, pretty scary, isn't it?
 
 [00:24:57] Art Bell:  
 When we start in on bag o' parts for replacement, what do you think is going to happen socially?
@@ -1548,11 +1548,11 @@ Thank you.
 [01:37:10] Ronald Klatz:  
 Overall, with regard to criticism of anti-aging medicine, the only criticism that I have heard leveled at the concept of anti-aging medicine is the potential issue with regard to world population. And this is how I answer it: the knee-jerk response and the immediate thing that every- you know, that an individual might come to is, oh my goodness, we're going to have all these people alive on the planet. There's already 6 billion of us here on the planet. You know, we're already getting to the point where it seems as if we're pushing the carrying capacity of this planet to you know to its limit. Oh, isn't that a horrible thing? And that's true; it is a horrible thing. But when you look at anti- when you look at, like, when you look at the relationship between life expectancy, quality of life, and the birth rate, an interesting thing turns up. In the First World, you know, the United States and Western Europe, the countries that have the highest standard of living have the lowest birth rate. Do you- The replacement rate for people is about 2.2 per couple. You'd have to have 2.2 children or 2.3 children per couple in order just to replace yourself.
 
-[01:38:26] Caller 2 (Mary):  
-Okay.
+[01:38:27] Caller 2 (Mary):  
+Mm-hmm.
 
 [01:38:28] Ronald Klatz:  
-Well, in the U.S. right now, replacement rate is about 1.8, 1.7. If you look at Italy, it's as low as 1.4. We're actually in negative population growth. In Germany, it's about 1.6 per couple. So in the First World, we're not at zero population growth. We're at negative population growth. If it wasn't for immigration, we would actually be losing populations in the First World. The reason why the world, the whole world, is continuing to rise in population is because of the Third World. In the Third World, the more children you have, the better quality of life you have, and the more social security that you have when you grow old. Because if you have a lot of kids, chances are one of them will be around to take care of you when you get old, and one of them will like you if you have enough of them.
+Okay? Well, in the U.S. right now, replacement rate is about 1.8, 1.7. If you look at Italy, it's as low as 1.4. We're actually in negative population growth. In Germany, it's about 1.6 per couple. So in the First World, we're not at zero population growth. We're at negative population growth. If it wasn't for immigration, we would actually be losing populations in the First World. The reason why the world, the whole world, is continuing to rise in population is because of the Third World. In the Third World, the more children you have, the better quality of life you have, and the more social security that you have when you grow old. Because if you have a lot of kids, chances are one of them will be around to take care of you when you get old, and one of them will like you if you have enough of them.
 
 [01:39:20] Caller 2 (Mary):  
 Well, let's hope so.

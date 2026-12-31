@@ -626,7 +626,13 @@ I think he was mentioning December.
 Well, he said in the spring. In the spring, and we are now in the spring. So my advice would be keep your eye on the sky.
 
 [00:41:38] Caller 6 (George):  
-I was wondering about the Big Bang, if that was the thing he was looking for, the sign that he thought maybe you know everybody would recognize it would be something never happened.
+I was wondering about the Big Bang, if that was the thing he was looking for,
+
+[00:41:42] Art Bell:  
+Oh, my.
+
+[00:41:43] Caller 6 (George):  
+The sign that he thought maybe you know everybody would recognize it would be something never happened.
 
 [00:41:48] Art Bell:  
 Oh, you could be right. You could be right.
@@ -1400,7 +1406,7 @@ When, after I had to sue the sheriff of the Pima County Sheriff's Department, I 
 Really?
 
 [01:23:40] Robert O. Dean:  
-And my attorney practically jumped out of the chair.
+And my attorney practically jumped out of the chair. He said,
 
 [01:23:43] Art Bell:  
 I'm sure he did.
@@ -1907,10 +1913,10 @@ I just got a message, a fax, from a sonar operator who said that you're hearing 
 Glad to hear that.
 
 [01:55:20] Art Bell:  
-How about that?
+How about that? So, um-
 
-[01:55:22] Robert O. Dean:  
-So, you know, we've told a few senators and we've told members of the House that if they give us an open hearing, we've stated flatly that we can fill the hearing room, and we can bring guys in like the young man who sent you the fax. We can bring guys in who are still wearing stars, and we'll fill that hearing room, and it'll open the door.
+[01:55:24] Robert O. Dean:  
+You know, we've told a few senators and we've told members of the House that if they give us an open hearing, we've stated flatly that we can fill the hearing room, and we can bring guys in like the young man who sent you the fax. We can bring guys in who are still wearing stars, and we'll fill that hearing room, and it'll open the door.
 
 [01:55:45] Art Bell:  
 Bob, I wish you were right. I think it could happen. I hope it will. I think it could only happen after a tremendous private effort of the kind that Steve Greer is talking about.
@@ -3068,7 +3074,13 @@ Oh, missile maintenance.
 Yes.
 
 [03:15:29] Art Bell:  
-All right. '81, of course, was the time that Robert O. Dean just talked about with regard to a warhead problem, a missile problem, and UFOs. What do you know, if anything?
+All right. '81, of course, was the time that Robert O. Dean just talked about with regard to a warhead problem,
+
+[03:15:38] Caller 13 (Bill):  
+Right.
+
+[03:15:39] Art Bell:  
+A missile problem, and UFOs. What do you know, if anything?
 
 [03:15:42] Caller 13 (Bill):  
 Well, I can say that if anything did happen to a warhead, it didn't happen on the system he described in Minot. The Minuteman III missile system has a Mark 12 reentry system on it, consisting of three warheads, 75 kilotons each. So there's no 10-megaton warheads in Minot.
@@ -3533,10 +3545,10 @@ Yes, I do.
 Turn it off.
 
 [03:37:09] Caller 21:  
-Okay,
+Okay, hon. I've been trying to get-
 
-[03:37:11] Art Bell:  
-Hon. Turn that sucker off.
+[03:37:14] Art Bell:  
+Turn that sucker off.
 
 [03:37:15] Caller 21:  
 Forever, all night.

@@ -35,13 +35,13 @@ A friend and I have been waiting for months now for you to have Richard on again
 No, I had them little model tetrahedrons.
 
 [00:02:09] Art Bell:  
-Little model tetrahedrons, which people I think made out of coat hangers. That's where I got.
+Little model tetrahedrons, which people I think made out of coat hangers. That's where I got that.
 
 [00:02:14] Richard C. Hoagland:  
-I did, yes.
+Some did, yes.
 
 [00:02:15] Art Bell:  
-And go in and ask about the meeting at the Old Navy stores, and you know, so I kind of agree with this factor. What's the latest on Old Navy? The whole thing struck people as really strange and odd and bizarre, but it's like there was something to it.
+Yes. And go in and ask about the meeting at the Old Navy stores, and you know, so I kind of agree with this factor. What's the latest on Old Navy? The whole thing struck people as really strange and odd and bizarre, but it's like there was something to it.
 
 [00:02:34] Richard C. Hoagland:  
 Well, when they got into the inner telephone system, they found even stranger things, if you remember. And this was all triggered the night of the Phoenix Lights, March 13 of last year, the same night that President Clinton had something happen to him, you know, 2,000 miles away in Florida. And we have seen not only publicly a series of these commercials, but you remember the Indianapolis 500 when Old Navy entered a car? You know, a major-
@@ -197,7 +197,13 @@ That's correct.
 Well, we're going to bring on a guest shortly who has already faced that problem and literally beat the system. Was for 21 days behind bars, and for some extraordinary reason, is walking around a free man tonight, able to speak the truth and the constitutional truth that I referred to last night. Name is Vance Davis.
 
 [00:09:38] Art Bell:  
-Vance Davis. That rings a bell.
+Vance Davis.
+
+[00:09:39] Richard C. Hoagland:  
+I met him.
+
+[00:09:40] Art Bell:  
+That rings a bell.
 
 [00:09:41] Richard C. Hoagland:  
 I met him several years ago in a little town where I was speaking, I actually forget what the town was, but he came up to me. He sought me out at the earlier part of our investigation. It was about the halfway point.
@@ -302,13 +308,13 @@ Going back hundreds of years, that is a declaration of hostility.
 Absolutely, I mean that's a serious thing. If a missile came over Florida from Cuba, believe me, the DEFCON levels would be rising, the silos would be opening, there'd be all hell to pay.
 
 [00:14:49] Richard C. Hoagland:  
-So, as someone who has gone to the War College, I would think that Mr. Dames ought to know better. There is a lot to this that doesn't meet the eye, and frankly, I was very taken aback when I thought I was providing corroborative evidence last night from one of his colleagues, that in fact the first shot in this, you know, new phase was fired by North Korea, only by the grace of God knows what, it didn't, you know.
+So, as someone who has gone to the War College, I would think that Mr. Dames ought to know better. There is a lot to this that doesn't meet the eye, and frankly, I was very taken aback when I thought I was providing corroborative evidence last night from one of his colleagues, that in fact the first shot in this, you know, new phase was fired by North Korea, only by the grace of God knows what, it didn't, you know, connect.
 
 [00:15:17] Art Bell:  
 Yeah, you thought I'm sure that he would embrace that as supporting what he said.
 
-[00:15:21] Richard C. Hoagland:  
-He would look at it in the context that we're all looking at cutting-edge issues.
+[00:15:19] Richard C. Hoagland:  
+Well, I thought at least he would look at it in the context that we're all looking at cutting-edge issues.
 
 [00:15:25] Art Bell:  
 Yeah, okay. And instead, the big chill came down. I mean, it was incredible. So, you claim NSA sources. Here is your NSA source, Vance Davis. Welcome to the program.
@@ -932,16 +938,22 @@ All right, so let's just cut through the garbage and say the information you're 
 Yes, yes, and other sources other than NSA.
 
 [00:43:21] Art Bell:  
-All right, but also including NSA. That's the important key thing.
+All right, but also including NSA.
+
+[00:43:24] Vance Davis:  
+Yes.
+
+[00:43:24] Art Bell:  
+That's the important key thing.
 
 [00:43:25] Vance Davis:  
 Yes.
 
 [00:43:26] Art Bell:  
-All right, and
+All right, fine.
 
 [00:43:27] Vance Davis:  
-Some of those sources are technical remote viewing, remote sensing, data information or encrypted information.
+And some of those sources are technical remote viewing, remote sensing, data information or encrypted information.
 
 [00:43:35] Art Bell:  
 You're now speaking of sources other than NSA, correct?
@@ -968,7 +980,7 @@ Okay. That's that sounds correct. Yeah, that yeah, that sounds like a statement 
 And I would tend to agree with that also. The interesting thing is, and we have to really look at this, that we have an internal war going on, and they're using the media, they're using Art, they even use you.
 
 [00:45:26] Art Bell:  
-No, no,
+No, no, I've suspected that for some time.
 
 [00:45:26] Vance Davis:  
 They use me. I guarantee you, they're using me and some others. Otherwise, I still wouldn't have connections. And they're using Richard, and they're trying to play the game with the public to see which way and what the public may do, what they're going to believe, what they're not going to believe, and that's a decision the public has to make of their own accord as a sovereign individual. We each have to make that decision. Now I will tell you this: I may be wrong because of the information I got and how I put it together. That is a part of intelligence gathering and part of this system.
@@ -1283,10 +1295,28 @@ And I watch very carefully how I step around that when I was in, also, Art, as w
 Well,
 
 [01:00:39] Vance Davis:  
-Once it's passed
+Plus it's past history anyway.
 
 [01:00:39] Art Bell:  
-In your case, Vance, what the hell difference would it make? I mean, if you can sit here and tell us there's about to be a coup d'état with the nation taken over from within, and that's where you would want to be able to say anything. Every everything else would be small potatoes.
+In your case, Vance, what the hell difference would it make? I mean, if you can sit here and tell us there's about to be a coup d'état with the nation taken over
+
+[01:00:47] Vance Davis:  
+Well, that's true.
+
+[01:00:47] Art Bell:  
+From within,
+
+[01:00:48] Vance Davis:  
+And that's where things
+
+[01:00:49] Art Bell:  
+Then you ought to be able to say anything.
+
+[01:00:51] Vance Davis:  
+Yeah.
+
+[01:00:51] Art Bell:  
+Everything else would be small potatoes.
 
 [01:00:53] Vance Davis:  
 That's where my attitude and my view of things, doing research over the past eight years, in the past three years, forming a company and late lately in the corporation. Yes, I have a policy that I have always tried to follow, Art, and that is honesty, integrity, and truth. I believe in freedom of choice, and some people are not letting the public or letting certain people know that there are choices out there, and there's a perception of doom and gloom when all that can be when the people that live and work and give the government their hard-earned money have the right to make changes and demand truth. I mean, NSA was set up with their money. The intelligence community was set up with their money. Yet it's the most secretive organization, among other. Like you call the ABC government, okay, is what we call it. That's money that's from the taxpayers.

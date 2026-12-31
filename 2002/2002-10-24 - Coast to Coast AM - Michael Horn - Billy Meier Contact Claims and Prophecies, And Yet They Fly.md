@@ -326,7 +326,13 @@ In the past about 25 years or so. Yes. So if he's a guy hoaxing UFO photos with 
 Well, let me ask you, Michael. Who's been trying to do him in?
 
 [00:21:50] Michael Horn:  
-Well, I don't know that I'm in a position to answer that, except to say that as we explore the material tonight, you will probably be able to formulate some ideas as to whose sacred cows he may be goring. Okay. I we could say, you know, there are folks in the political, military, economic, religious, you name it, type of field that could feel threatened by him, the information he presents, and again, if his case is true and real, that could provoke an awful lot of reaction, and apparently it has.
+Well, I don't know that I'm in a position to answer that, except to say that as we explore the material tonight, you will probably be able to formulate some ideas as to whose sacred cows he may be goring.
+
+[00:22:04] George Noory:  
+Okay.
+
+[00:22:04] Michael Horn:  
+I- we could say, you know, there are folks in the political, military, economic, religious, you name it, type of field that could feel threatened by him, the information he presents, and again, if his case is true and real, that could provoke an awful lot of reaction, and apparently it has.
 
 [00:22:24] George Noory:  
 All right.
@@ -350,13 +356,31 @@ But he did that bullet did hit his person another time in the early part of the 
 Hey, I'm just waking up.
 
 [00:23:28] Michael Horn:  
-Okay. Inexplicably, Billy Meier lurched forward and kind of fell on Wendelle's lap, and they had simultaneously heard a cracking sound. When Billy got up and when Wendelle got up, they saw that there was a .22 dum-dum bullet in the wall right where Billy's head had been, and clearly he couldn't have pulled his head out of the way, hearing a bullet that doesn't happen.
+Okay. Inexplicably, Billy Meier lurched forward and kind of fell on Wendelle's lap, and they had simultaneously heard a cracking sound. When Billy got up and when Wendelle got up, they saw that there was a .22 dum-dum bullet in the wall right where Billy's head had been.
 
-[00:23:48] George Noory:  
-All right, let me ask you one more question, and we'll get into a little bit more about who he is. Yes, I've got. How did he lose his arm?
+[00:23:44] George Noory:  
+Uh-huh.
 
-[00:23:53] Michael Horn:  
-You know, it was in a bus accident in Turkey. I think it was around 1967, and as disturbing as that was, and the circumstances, he's written about that circumstance. He was actually left for dead in a ditch. People thought he had been killed, and indeed he hadn't. His arm was just ripped from his body. It wasn't totally severed at that point, but they had to amputate it in a Turkish hospital, which didn't have the utmost of, let's say, sanitary conditions or expertise. So it was a job from which he apparently still feels phantom pain. But the weird part to me was that he was told that this would happen to him. They didn't tell him how, but they did tell him 10 years in advance that he was going to lose his arm. So that's another thing that I, a thing like that, how could you live with that reality? But let me fill in a little bit for the listeners.
+[00:23:44] Michael Horn:  
+And clearly he couldn't have pulled his head out of the way, hearing a bullet. That doesn't happen.
+
+[00:23:47] George Noory:  
+Okay. All right, let me ask you one more question.
+
+[00:23:50] Michael Horn:  
+Sure.
+
+[00:23:50] George Noory:  
+And we'll get into a little bit more about who he is.
+
+[00:23:52] Michael Horn:  
+Yes, I've got-
+
+[00:23:52] George Noory:  
+How did he lose his arm? Do you know?
+
+[00:23:54] Michael Horn:  
+It was in a bus accident in Turkey. I think it was around 1967, and as disturbing as that was, and the circumstances, he's written about that circumstance. He was actually left for dead in a ditch. People thought he had been killed, and indeed he hadn't. His arm was just ripped from his body. It wasn't totally severed at that point, but they had to amputate it in a Turkish hospital, which didn't have the utmost of, let's say, sanitary conditions or expertise. So it was a job from which he apparently still feels phantom pain. But the weird part to me was that he was told that this would happen to him. They didn't tell him how, but they did tell him 10 years in advance that he was going to lose his arm. So that's another thing that I, a thing like that, how could you live with that reality? But let me fill in a little bit for the listeners.
 
 [00:24:40] George Noory:  
 Okay.
@@ -380,13 +404,19 @@ Please do, because otherwise it'll probably just be a soapbox because I get exci
 Sounds like he had trouble dealing with people.
 
 [00:27:25] Michael Horn:  
-Well, you know, I think in some cases he did. Although, if you ever meet the man, as I have, and I spent a little bit of time with him on a couple of occasions, there's something very, very simple, genuine, and deep about him. He's not a man of superfluous words. He doesn't draw attention to himself. He's not looking for strokes. But there's just the feeling that I had that I was talking to a genuine human being, and that'd be the best thing I could say. There's many, many other things. He claims that his contacts in 1975 started with a woman named Semjase, or called Semjase, that she identified herself as being part of a you know a peoples who at that point we were told were Pleiadian, and ultimately just a few years ago they said it's really not what they're called because there is no life in the Pleiades as we know it. They call themselves Plejaren, and that they live in the Plejares or the Pleiades, but it's in a different time space configuration, and it's about 500 light years from Earth. And a lot of this, I should, you know, what I want to do is just say this: there are things that are facts, and there are things that are speculation. A lot of the things I'm telling you about the Plejaren are for me as well. They're speculative. There are things that we have been able to look at and find that, rather than being really purely speculative, we could confirm that they were factual. And that's what we're going to, you know, move into. So, all right, and you know, let people check this stuff out for themselves.
+Well, you know, I think in some cases he did. Although, if you ever meet the man, as I have, and I spent a little bit of time with him on a couple of occasions, there's something very, very simple, genuine, and deep about him. He's not a man of superfluous words. He doesn't draw attention to himself. He's not looking for strokes. But there's just the feeling that I had that I was talking to a genuine human being, and that'd be the best thing I could say. There's many, many other things. He claims that his contacts in 1975 started with a woman named Semjase, or called Semjase, that she identified herself as being part of a you know a peoples who at that point we were told were Pleiadian, and ultimately just a few years ago they said it's really not what they're called because there is no life in the Pleiades as we know it. They call themselves Plejaren, and that they live in the Plejares or the Pleiades, but it's in a different time space configuration, and it's about 500 light years from Earth. And a lot of this, I should, you know, what I want to do is just say this: there are things that are facts, and there are things that are speculation. A lot of the things I'm telling you about the Plejaren are for me as well. They're speculative. There are things that we have been able to look at and find that, rather than being really purely speculative, we could confirm that they were factual. And that's what we're going to, you know, move into. So-
+
+[00:28:44] George Noory:  
+All right.
+
+[00:28:44] Michael Horn:  
+And, you know, let people check this stuff out for themselves as well.
 
 [00:28:47] George Noory:  
-Oh, we'll let people make up their own minds when they're done listening to you, time.
+Oh, we will. We'll let people make up their own minds when they're done listening to you tonight.
 
 [00:28:51] Michael Horn:  
-Yeah, because what we're trying to do, what the material really is saying to us, we're moving out of the age of beliefs and we're moving into the age of knowledge. And this is a collective movement. And you mentioned earlier this evening about the effect of mass consciousness and directing it towards positive outcomes. And I was sitting here listening, and I thought, you know, I'm so glad I heard you say that because with all of the types of things we're going to get into tonight, nothing could be more important, certainly in the world today, and certainly in the context of the type of information that's in this material, than for people who want to move collectively towards a positive world, positive outcomes, than to do that. Whether it's the impetus is from this material or the political situations or military situations, you really stated something that is echoed in this material, and of course, terrestrially, we know this is important.
+Yeah. Yeah, because what we're trying to do, what the material really is saying to us, we're moving out of the age of beliefs and we're moving into the age of knowledge. And this is a collective movement. And you mentioned earlier this evening about the effect of mass consciousness and directing it towards positive outcomes. And I was sitting here listening, and I thought, you know, I'm so glad I heard you say that because with all of the types of things we're going to get into tonight, nothing could be more important, certainly in the world today, and certainly in the context of the type of information that's in this material, than for people who want to move collectively towards a positive world, positive outcomes, than to do that. Whether it's the impetus is from this material or the political situations or military situations, you really stated something that is echoed in this material, and of course, terrestrially, we know this is important.
 
 [00:29:44] George Noory:  
 I hear you. I hear you.
@@ -427,8 +457,8 @@ Oh absolutely, and the new book and the poster. Some of these photos are even mo
 [00:33:00] George Noory:  
 Yeah, yeah, you should have had something by now, right?
 
-[00:33:02] Michael Horn:  
-For me now. Why don't we do this? Why don't you use a computer, Photoshop, special effects, whatever you can get your hands on? But wait a minute, if you want to be a sport about it, do it with one hand like Meier did." Well, CFI West to date and the Amazing Randi and all the professional skeptics and all these people that yell about hubcaps and the rest of it have not been able to meet the challenge on that level. And on top of that, I think you've got a CD there, and I know on the website we've got the sounds recorded-
+[00:33:01] Michael Horn:  
+Should have something for me now. Why don't we do this? Why don't you use a computer, Photoshop, special effects, whatever you can get your hands on? But wait a minute, if you want to be a sport about it, do it with one hand like Meier did." Well, CFI West to date and the Amazing Randi and all the professional skeptics and all these people that yell about hubcaps and the rest of it have not been able to meet the challenge on that level. And on top of that, I think you've got a CD there, and I know on the website we've got the sounds recorded-
 
 [00:33:32] George Noory:  
 Yes.
@@ -482,10 +512,10 @@ All right, let's listen to some of these sounds, and I want you to explain what 
 All right, what I'm going to do is attempt to play, much to my, I think I'm going to levitate some of my neighbors here when I turn this on. This is a recording of the UFOs that Billy, one UFO, I should say, that Billy and his wife made, and this is, of course, available to people to listen to on the website. So I'll give you a few seconds of it just so that I don't have a lot of pounding on my walls. Okay.
 
 [00:42:05] George Noory:  
-All right. Very dry. It.
+All right. Very-
 
-[00:42:06] Michael Horn:  
-Hold on.
+[00:42:05] Michael Horn:  
+Let's try it. Hold on.
 
 [00:42:07] George Noory:  
 These are actual UFO sounds.
@@ -575,19 +605,25 @@ Yeah. Let's put it this way: what can't be altered are predictions. Those things
 When you were looking at some of the material of the prophecies, did you ever get to a point where you said to yourself, "I don't want to know this"?
 
 [00:51:33] Michael Horn:  
-You know, I truthfully don't think that it was like I don't enjoy knowing this, and I want to do something about it. I want to do what I can to see that this does not occur. That's more of what's happened for me. Let me take you back and lay the groundwork with the prophecies, where I can give you an example of.
+You know, I truthfully don't think that it was like I don't enjoy knowing this, and I want to do something about it. I want to do what I can to see that this does not occur. That's more of what's happened for me. Let me take you back and lay the groundwork with the prophecies, where I can give you an example of some of these.
 
 [00:51:52] George Noory:  
-Yeah, I want to talk you up with that, and then next hour I want to get into the specific prophecies that we're talking about.
+Yeah, I want to talk you up with that, and then next hour-
+
+[00:51:55] Michael Horn:  
+Sure.
+
+[00:51:55] George Noory:  
+I want to get into the specific prophecies that we're talking about.
 
 [00:51:58] Michael Horn:  
 Absolutely.
 
 [00:51:59] George Noory:  
-All right, go ahead. Lay some of the groundwork for.
+So all right, go ahead. Lay some of the groundwork for me.
 
-[00:52:02] Michael Horn:  
-In his earliest meetings in 1975, in February and then in September of 1975, when he met with Semjase, she told him certain things. Now I'm calling these prophecies, even though they weren't given in the sense of prophetic, but she told him during those meetings that what we did not know is that atmospheric testing of A-bombs and any detonation of nuclear type weapons released what they called elementary radiations, very high frequency electrical radiations that we not only didn't recognize, we don't even have measurements for these type of things. But nonetheless, these are released into the atmosphere and they put holes into the ozone layer. She said, as a consequence of that, and the fact that we don't recognize just how damaging this is, we're getting ultraviolet light to come through those holes, and that will damage the food chain by destroying microorganisms. It will cause genetic mutations. It's going to be a very upsetting factor in many ways over time for us. She said, not only do we have this problem from A-bomb testing, but we have it from bromine gases, which also are used in various commercial applications, from fumigation to agriculture. These bromine gases, she told this guy, and this is a one-armed farmer, if you will, in Switzerland. She said, you know, this is damaging the ozone as well. And then she said, it was a little later in '76. She said, also, you need to know that the extraction of petroleum and natural gas, in addition to a couple of other things like damming of water, building huge cities in places where the earth is not meant to hold them, this is leading to earthquakes and volcanic activity.
+[00:52:01] Michael Horn:  
+All right. In his earliest meetings in 1975, in February and then in September of 1975, when he met with Semjase, she told him certain things. Now I'm calling these prophecies, even though they weren't given in the sense of prophetic, but she told him during those meetings that what we did not know is that atmospheric testing of A-bombs and any detonation of nuclear type weapons released what they called elementary radiations, very high frequency electrical radiations that we not only didn't recognize, we don't even have measurements for these type of things. But nonetheless, these are released into the atmosphere and they put holes into the ozone layer. She said, as a consequence of that, and the fact that we don't recognize just how damaging this is, we're getting ultraviolet light to come through those holes, and that will damage the food chain by destroying microorganisms. It will cause genetic mutations. It's going to be a very upsetting factor in many ways over time for us. She said, not only do we have this problem from A-bomb testing, but we have it from bromine gases, which also are used in various commercial applications, from fumigation to agriculture. These bromine gases, she told this guy, and this is a one-armed farmer, if you will, in Switzerland. She said, you know, this is damaging the ozone as well. And then she said, it was a little later in '76. She said, also, you need to know that the extraction of petroleum and natural gas, in addition to a couple of other things like damming of water, building huge cities in places where the earth is not meant to hold them, this is leading to earthquakes and volcanic activity.
 
 [00:53:44] George Noory:  
 You know, I've heard that too, because you're taking out that weight in that stability, right? And then it just compresses. Boom.
@@ -854,10 +890,16 @@ What's happened here? What the man's referring to? Some of this information, ind
 Sure.
 
 [01:26:09] Michael Horn:  
-So the Atlanteans were also descendants of ETs, and they were as the Lemurians were, and they were here until you know they destroyed themselves, and those two continents were badly damaged. The Plejaren have said there is evidence on our planet still of earlier atomic conflagrations that took place here, even in America, Death Valley. They say is aptly named because it was 50,000 years ago the site of a war when there were ETs here. They have periodically colonized the Earth, but the Plejaren have you know stayed away from here for some time. Now, when he spoke about the speed of light thing and the ship reaching that, and then
+So the Atlanteans were also descendants of ETs, and they were as the Lemurians were, and they were here until you know they destroyed themselves, and those two continents were badly damaged. The Plejaren have said there is evidence on our planet still of earlier atomic conflagrations that took place here, even in America, Death Valley. They say is aptly named because it was 50,000 years ago the site of a war when there were ETs here. They have periodically colonized the Earth, but the Plejaren have you know stayed away from here for some time. Now, when he spoke about the speed of light thing and the ship reaching that-
 
 [01:26:50] George Noory:  
-And then disintegrating. Well, didn't read it.
+And then, and then disintegrating.
+
+[01:26:51] Michael Horn:  
+Well-
+
+[01:26:51] George Noory:  
+Didn't read it.
 
 [01:26:52] Michael Horn:  
 Yeah, basically, in what they're saying is in the process of learning space travel and all of that. There are definite risks when you get into all of this, but they have a couple of drives in their ship. The first one is used to bring the ship up to light speed, and the second one, that's the hyperdrive, used to jump through space. Their technology now, it went from taking them seven hours to get from their worlds to ours. Then they got it down to something like seven minutes. And the last thing that we heard is that they had, I think, probably through benefit of a higher race with technology, as a you know assisting them, learned to basically transmit themselves without loss of time. These are things that you know you have to toss into the maybe into the realm of well, I don't know. It sounds like science fiction, but Meier has been so accurate preemptively years and years in advance about this stuff. It'll, in my guess, it's going to turn out to be so. I'm more concerned that what he's written and what he's been given as the prophecies don't turn out to be so, and that whatever it takes in our part, whether it's prophecies from extraterrestrials or waking up, you know, from whatever means that we come together and recognize that these warning signs are already here. They have other ones. They say that before the start of the third world war, that France and Spain would actually undertake conflict with against each other, and that there would be you know a lot of unrest in France and Russia and Sweden. They also said that France was going to be overthrown from within by Islamic fundamentalists who are already living there in great numbers.

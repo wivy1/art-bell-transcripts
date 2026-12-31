@@ -761,7 +761,7 @@ I'm not sure if I would characterize it exactly as a brick wall. Some of the pie
 How'd you get the report?
 
 [00:38:56] Stuart H. Rodman:  
-I came about this sort of circuitous way, I started out looking into the issue of the electric power grid through the help of my local congressional delegation. I was quite concerned as I learned more about the problem that we could be facing more than just a minor inconvenience. And just as a normal citizen, a father, husband, and working person, I was quite concerned about what all this was going to mean to myself, my family, and my community. And probably, like a lot of people, I imagine I wanted to get a handle on this as quickly as I could because I understood that the clock was ticking.
+I came about this basically in a sort of circuitous way. I started out looking into the issue of the electric power grid through the help of my local congressional delegation. I was quite concerned as I learned more about the problem that we could be facing more than just a minor inconvenience. And just as a normal citizen, a father, husband, and working person, I was quite concerned about what all this was going to mean to myself, my family, and my community. And probably, like a lot of people, I imagine I wanted to get a handle on this as quickly as I could because I understood that the clock was ticking.
 
 [00:39:38] Art Bell:  
 It sure is.
@@ -815,7 +815,13 @@ Okay, let me try to explain what their mission was.
 All right.
 
 [00:42:22] Stuart H. Rodman:  
-Getting back just a moment again to the United States Department of Energy, they selected this group, and I'm going to name it because it's important that we discuss them and their work and who they are. This group is called the North American Electric Reliability Council. Actually, listeners of your program may be among the very first in the nation to know about them because a very gifted and talented correspondent Linda Moulton Howe broke that story on her Dreamland segment in December 13th.
+Getting back just a moment again to the United States Department of Energy, they selected this group, and I'm going to name it because it's important that we discuss them and their work and who they are. This group is called the North American Electric Reliability Council.
+
+[00:42:37] Art Bell:  
+Mm-hmm.
+
+[00:42:39] Stuart H. Rodman:  
+Actually, listeners of your program may be among the very first in the nation to know about them because a very gifted and talented correspondent Linda Moulton Howe broke that story on her Dreamland segment in December 13th.
 
 [00:42:53] Art Bell:  
 That's correct.
@@ -938,13 +944,13 @@ Okay. In its essence, of course, they have dates that they've established. They'
 Right.
 
 [00:50:53] Stuart H. Rodman:  
-Well, if only that were the case, we'd all be a lot happier. Computers are kind of warm and fuzzy in a way. Granted, they're certainly machines, but think of a computer. It's sort of big; you can see it. They're put in places where people will see them because they have keyboards, they have monitors. In other words, they're built and designed for access by human operators. Now, the computers. This may be somewhat in controversy. NERC says, though, that in the electric power grid, surprisingly enough, computers play only a very small role, and they're fairly confident that the computer problems-I'm speaking about computer problems specifically-will, in all likelihood, be resolved in advance of the-
+Well, if only that were the case, we'd all be a lot happier. Computers are kind of warm and fuzzy in a way. Granted, they're certainly machines, but think of a computer. It's sort of big; you can see it. They're put in places where people will see them because they have keyboards, they have monitors. In other words, they're built and designed for access by human operators. Now, the computers. This may be somewhat in controversy. NERC says, though, that in the electric power grid, surprisingly enough, computers play only a very small role, and they're fairly confident that the computer problems-I'm speaking about computer problems specifically-will, in all likelihood, be resolved well in advance of the rollover d-
 
 [00:51:41] Art Bell:  
 Did you hear Kathy from Woodbridge, New Jersey, who called last hour?
 
 [00:51:46] Stuart H. Rodman:  
-I believe I did.
+I believe I did, yeah.
 
 [00:51:46] Art Bell:  
 Yeah, she's the one who said that they're worried about their billing more than they are the power.
@@ -2510,10 +2516,16 @@ Yep.
 And then plus you go up north and you look up there. I mean, you got a lot of your nuclear stations. You know, people are not you know they're closed. They're shutting them down. Or either they're out because the NRC took them out of service.
 
 [02:08:42] Art Bell:  
-I've heard that. I've heard that there are quite a number that are going to have to shut down. And speaking of shutting down, Stuart, it really has been a pleasure having you on the air with us, and we'll have you back. I think this is one of those things where during the year, as the year goes on, we're going to begin gathering information. It's like tonight, the calls you just heard. You're going to get a gazillion emails like that as a result of the broadcast, and you're going to collect a lot more information. And I'm sorry that we have to be collecting information on our own, and we can't necessarily depend on what we hear from others. But I'm all for doing that and getting out whatever the truth really is.
+I've heard that. I've heard that there are quite a number that are going to have to shut down. And speaking of shutting down, Stuart, it really has been a pleasure having you on the air with us, and we'll have you back. I think this is one of those things where during the year, as the year goes on, we're going to begin gathering information. It's like tonight, the calls you just heard. You're going to get a gazillion emails like that as a result of the broadcast, and you're going to collect a lot more information. And I'm sorry that we have to be collecting information on our own, and we can't necessarily depend on what we hear from others.
+
+[02:09:17] Stuart H. Rodman:  
+Mm-hmm.
+
+[02:09:18] Art Bell:  
+But I'm all for doing that and getting out whatever the truth really is.
 
 [02:09:22] Stuart H. Rodman:  
-Well, Art, I certainly want to thank you very much for having me on the show tonight. And as I said at the beginning, I think that you provide a unique and very important forum for ideas that otherwise, and information which just doesn't seem to otherwise be getting out as quickly as it ought to. And I also would like to thank you for the opportunity to hear from the callers that we've been hearing from over the last few minutes,
+Right. Well, Art, I certainly want to thank you very much for having me on the show tonight. And as I said at the beginning, I think that you provide a unique and very important forum for ideas that otherwise, and information which just doesn't seem to otherwise be getting out as quickly as it ought to. And I also would like to thank you for the opportunity to hear from the callers that we've been hearing from over the last few minutes,
 
 [02:09:48] Art Bell:  
 Yeah, a little disconcerting, huh?
@@ -2959,8 +2971,8 @@ Right. I've been listening to that.
 [02:38:06] Art Bell:  
 Yeah, and some of them are more dire than others.
 
-[02:38:10] Caller 20 (Troy):  
-I guess my question for you, I'm sorry, I didn't mean to make you try to predict the future. I know you don't do that. My question for you is: Wouldn't it be better if we do say we do have a shutdown? What good would money, as far as the dollar, do? I mean, with no system to support it, should we store something?
+[02:38:09] Caller 20 (Troy):  
+Right. I guess my question for you, I'm sorry, I didn't mean to make you try to predict the future. I know you don't do that. My question for you is: Wouldn't it be better if we do say we do have a shutdown? What good would money, as far as the dollar, do? I mean, with no system to support it, should we store something?
 
 [02:38:28] Art Bell:  
 Well, over the long haul, I mean, if everything goes down and stays down, no good at all.

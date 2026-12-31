@@ -274,7 +274,13 @@ Right.
 The cost of goods and services is about 20% of that cost. Goes to IRS regulations for the companies that have to withhold the money and stuff. So not only would people have more money in their take-home pay, the cost of goods and services would drop, and that would allow people to pay off credit cards, buy a better car, get their children a better school, and because of all this surplus money, small companies would spring up all over the place, providing goods and services to attract some of that extra capital, and the economy would just flourish almost immediately.
 
 [00:40:37] Art Bell:  
-Well, it certainly would. I mean, if everybody had 30% or so more money every payday, that's there'd be a flourishing, all right. But
+Well, it certainly would. I mean, if everybody had 30% or so more money every payday-
+
+[00:40:44] Michael Badnarik:  
+That's correct.
+
+[00:40:44] Art Bell:  
+Yeah, there'd be a flourishing, all right. But-
 
 [00:40:45] Michael Badnarik:  
 And there, first of all, the Constitution establishes a limited federal government. There are a short list of things that government is allowed to do.
@@ -653,10 +659,22 @@ It seems I can answer. It's not a problem biologically. From the moment electric
 But when?
 
 [01:22:25] Maurice Cotterell:  
-And what happens is it grows. Then on a daily basis and hourly basis, and it reaches a certain voltage, a threshold voltage, let's say, 10 millivolts. After eight or nine months, and after it reaches that 10 volts, it attracts down a 10-volt soul from God. So as the voltage reaches minus 10 volts in the fetus in the womb, it rips off 10 microvolts of positive voltage from God. So we get a bubble of energy attaching to the soul, plus 10 microvolts attaches to minus 10 microvolts. So the voltage is zero; it cancels out. But then we become a human being, half God, half devil, and this is why we are always arguing in our own minds, intellectually, as to what is right and what is wrong. The body wants to do one thing, but the soul wants to do something else.
+And what happens is it grows. Then on a daily basis and hourly basis, and it reaches a certain voltage, a threshold voltage, let's say, 10 millivolts. After eight or nine months, and after it reaches that 10 volts, it attracts down a 10-volt soul from God. So as the voltage reaches minus 10 volts in the fetus in the womb, it rips off 10 microvolts of positive voltage from God. So we get a bubble of energy attaching to the soul, plus 10 microvolts attaches to minus 10 microvolts. So the voltage is zero; it cancels out. But then we become a human being, half God, half devil, and this is why we are always arguing in our own minds, intellectually, as to what is right and what is wrong.
+
+[01:23:14] Art Bell:  
+Yes.
+
+[01:23:14] Maurice Cotterell:  
+The body wants to do one thing, but the soul wants to do something else.
 
 [01:23:17] Art Bell:  
-Oh, that's fascinating! Fascinating. Now, yes,
+Oh, that's fascinating! Fascinating.
+
+[01:23:19] Maurice Cotterell:  
+Now-
+
+[01:23:20] Art Bell:  
+Yes?
 
 [01:23:20] Maurice Cotterell:  
 What we're told by the ancients as we start to decode their treasures is that there are several worlds: the intellectual world of the intellectual body, the physical body, the emotional body, and the spiritual body. And these four bodies they exist in different rules. There are different rules for each of these bodies. For example, in the physical world, if I have a dollar and you have a dollar and we exchange them, we finish up with a dollar each. We can't get something for nothing in the physical world. In the intellectual world, if I have an idea and you have an idea and we exchange them, I finish up with two ideas, you finish up with two ideas. We can double our intellectual wealth at no cost. Taking this one step further, if I love you, I can increase my soul voltage. If I increase my soul voltage, when my soul leaves my body, it goes back to God, and God grows. In this way, mankind can be seen as a conduit for God growth. We accommodate God growth. If I hate you during my physical life, then my soul voltage will go down so much so that when it leaves my body, it will reincarnate. It will reattach to a lower voltage fetus in another womb, and in the next life on Earth. And don't forget, this is hell. And all the religions believed it was hell, because if you take, for example, Christianity believes in the notion of body and soul. It believes in heaven and hell. Heaven for those who have purified themselves. Hell for those who have not. What we've seen from Einstein's equation is this is hell. So Christianity therefore explicitly recognizes reincarnation, just as do the Hindus and many of the world's religions. So what we find is that the soul is entombed in this body for 70 years, and it's like being in an elevator. First, our soul voltage goes up as we love people because we're born rich, but then, because we then in the next life we'll come back as a poor person because the first will be the last, the last will be first.
@@ -798,7 +816,13 @@ What do you think? Are Romeo and Juliet together in eternity? You ever wonder ab
 Certainly, I think I take the Buddhist view that once the soul has finished its purification process, it will become one with the creative energy of the universe, which is God. It'll merge into that electromagnetic energy and lose its identity, if you like, its individuality, becoming one with God. But in the meantime, for as long as it takes, whether it's thousands or millions of years, we'll be coming back down to Earth over and over again. And we do. There's no such thing as love at first sight. You've met the person before in a previous life. Your paths naturally cross again because it's unfinished business. And of course we only get 70 years at a time to sort things out. Then every few thousand years, the whole world's destroyed anyway, and we all have to start crawling around again. So yes, I very much believe that you know we meet individuals in life who give us a hard time. We meet individuals who immediately take to us and love us, and it's because of previous actions in previous lives. I don't think there's any doubt about that whatsoever. My own particular journey, just correcting the statement about the books, if I may, Art, is that there are actually five best-selling books over the last 10 years.
 
 [01:52:19] Art Bell:  
-They only listed- I'm sorry, they only listed three for me. So what were the other two?
+They only listed-
+
+[01:52:19] Maurice Cotterell:  
+Mayan Prophecies-
+
+[01:52:20] Art Bell:  
+I'm sorry, they only listed three for me. So what were the other two?
 
 [01:52:24] Maurice Cotterell:  
 Yeah, that was the- that's published in America by American publisher, my present publisher. But in 1995, I began with The Mayan Prophecies because they worship the sun, and I decoded the treasures of the Mayans. Then I set where the knowledge came from down two years later in The Supergods, which compared all the religions. 1997, that sent me on a journey to Egypt, where I studied Tutankhamun and his treasures, and that resulted in The Tutankhamun Prophecies in '99. That sent me on to Peru, where I studied the Viracochas, and that resulted in The Lost Tomb of Viracocha in 2001. And all of those books sent me to China, and it's my latest book, which has just been released in America, The Terracotta Warriors: The Secret Codes of the Emperor's Army, that puts the final piece in the puzzle, really. And this tells us that the first emperor of a unified China, Qin Shi Huangdi, in 220 BC, encoded the same information as all of the other sun worshiping civilizations. He, his emblem was the dragon, which is a combination of the feathered snake. Again, just like Tutankhamun, just like Lord Pacal, just like the Viracochas, the same eponym, the same identity. And again, he was thought to have been born through an immaculate conception. Thought to have performed miracles. When he died, he went to Venus, and the same old story as all of the other spiritual teachers. So far from being a tyrant, as historians describe him, he was actually a spiritual leader who left his super knowledge encoded into his pyramid, into his tomb, and into the 8,000 or so terracotta warriors that surround his pyramid in north-central China today.
@@ -825,7 +849,31 @@ So there's got to be a reason for this. These very- nobody manufactures 8,099 li
 Are you saying, Maurice, that a nation with this understanding could use this understanding and information to wage war and conquer?
 
 [01:58:01] Maurice Cotterell:  
-Of course, of course, but not in the way you're implying. For example, going back to the battle formations, what we see is that the archer carried the crossbow and aimed at the heart, and we know that the cross- the archer is the most revered soldier of all of the soldiers at Xi'an because he was accurate and he was feared by the enemy. And what we find with the archer is that he is the only soldier which has a piece of his plinth missing. They're all on square plinth. What we noticed at Palenque was that two corners of Lord Pacal's coffin lid were missing. This tells us that there's information encoded into it. It's a flag to tell us that there's more in there to be seen. So we know that the archer is very special of all the soldiers. So we've got to look at the archer in particular. And again, we say this is the guy that carried the crossbow and aimed at the heart. Now, of course, Jesus was the guy who carried the cross and aimed at the heart. So again, we have parallels here with Christianity. So now the archer fires his arrows at somebody else, the enemy. Where does he fire at the heart? What happens when he hits the heart? The other person suffers. We're taught by Jesus that suffering purifies the heart. So if you want to get to some, if you want to get somebody to heaven, you make them suffer. Their heart suffers. They become pure. They go to heaven, which is great. They go to heaven. But how do we get to heaven? Well, the Archer Formation tells us if we stand in the front line with no armor and no weapons, then we will get shot in the heart by the other side. That's right. They can't miss. So we stand up, expose our own chest, let them shoot us. Yeah. We suffer. We go to heaven.
+Of course, of course, but not in the way you're implying. For example, going back to the battle formations, what we see is that the archer carried the crossbow and aimed at the heart, and we know that the cross- the archer is the most revered soldier of all of the soldiers at Xi'an because he was accurate and he was feared by the enemy. And what we find with the archer is that he is the only soldier which has a piece of his plinth missing. They're all on square plinth. What we noticed at Palenque was that two corners of Lord Pacal's coffin lid were missing. This tells us that there's information encoded into it. It's a flag to tell us that there's more in there to be seen. So we know that the archer is very special of all the soldiers. So we've got to look at the archer in particular. And again, we say this is the guy that carried the crossbow and aimed at the heart. Now, of course, Jesus was the guy who carried the cross and aimed at the heart. So again, we have parallels here with Christianity. So now the archer fires his arrows at somebody else, the enemy. Where does he fire at the heart? What happens when he hits the heart? The other person suffers. We're taught by Jesus that suffering purifies the heart. So if you want to get to some, if you want to get somebody to heaven, you make them suffer. Their heart suffers. They become pure. They go to heaven, which is great. They go to heaven. But how do we get to heaven? Well, the Archer Formation tells us if we stand in the front line with no armor and no weapons,
+
+[01:59:36] Art Bell:  
+Mm-hmm.
+
+[01:59:36] Maurice Cotterell:  
+Then we will get shot in the heart by the other side.
+
+[01:59:39] Art Bell:  
+That's right.
+
+[01:59:39] Maurice Cotterell:  
+They can't miss.
+
+[01:59:40] Art Bell:  
+Oh!
+
+[01:59:40] Maurice Cotterell:  
+So we stand up, expose our own chest, let them shoot us.
+
+[01:59:44] Art Bell:  
+Yeah.
+
+[01:59:44] Maurice Cotterell:  
+We suffer. We go to heaven.
 
 [01:59:46] Art Bell:  
 Right.
@@ -1282,10 +1330,22 @@ Very interesting questions, Jeff. Yes, it's a big day on Tuesday. One of the tra
 Well, let's ask about Tuesday, since it's so close.
 
 [02:43:24] Maurice Cotterell:  
-Tuesday's it begins at I think it's seventeen minutes past six in the UK in the morning. 0617 British Standard Time, which will be, I guess, 05 GMT.
+Tuesday, it begins at, I think it's seventeen minutes past six in the UK
+
+[02:43:28] Art Bell:  
+Right.
+
+[02:43:28] Maurice Cotterell:  
+In the morning. 0617 British Standard Time, which will be, I guess, 05 GMT.
 
 [02:43:34] Art Bell:  
-What was the likely meaning of this when this occurs? What?
+What's the likely meaning of this?
+
+[02:43:38] Maurice Cotterell:  
+Well-
+
+[02:43:38] Art Bell:  
+I mean, when this occurs, what? What?
 
 [02:43:39] Maurice Cotterell:  
 Yes, I mean, we're asked the meaning in the context of 2012 and Maya beliefs, and there have been several commentators suggested that there will be a change in consciousness, a change in emotional behaviour, and so on. But we have to keep our feet firmly on the ground. There's no evidence to suggest that any of this is going to occur. The only reference to 2012 is in the Maya calendar, and the only reference to the end of that calendrical date is in the books of Chilam Balam. And it's quite clear it says at that time kings will be without children, and there will be no bread. There will be a famine. It doesn't say anything about shifting consciousness or anything else. Now we can give somebody an inch, and they might take a yard. But you know, there's no evidence for that. Now, what I've said in The Mayan Prophecies back in '95 was that the Maya were more intelligent than we are today. They forecasted their own demise in the year 750 A.D. from a magnetic reversal and reduced fertility, increased bombardment by X-rays, a mini ice age, and so on. And what they're saying now, it seems to be that there's going to be another magnetic reversal in 2012 from the books of Chilam Balam because it's talking about fertility minimum and drought again. Now they're saying that. I'm saying yes. We should believe them because they're more intelligent than we are. But I have found no evidence for anything that's going to happen in 2012. But that doesn't mean I'm right. It means perhaps my research is not exhaustive, and I've still yet something to discover.
@@ -1342,7 +1402,7 @@ Okay, I've got- this is like unbelievable. My great-grandmother, my grandfather,
 Ma'am, we're almost out of time. What were you suggesting by this?
 
 [02:48:29] Caller 6 (Linda):  
-My childhood love, my first husband was December 24th. My childhood love and soulmate was the 25th, and my husband.
+My childhood love, my first husband was December 24th. My childhood love and soulmate was the 25th, and my husband, 30 years, the 30th.
 
 [02:48:39] Art Bell:  
 And ma'am, excuse me, we've got to cut to the- ma'am. Please, what are you suggesting by all these?

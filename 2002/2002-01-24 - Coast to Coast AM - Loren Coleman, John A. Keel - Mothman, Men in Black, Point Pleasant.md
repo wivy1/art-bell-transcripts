@@ -605,7 +605,13 @@ I did not succeed in solving the mystery. But I traveled extensively around the 
 Well, I'm sorry the cat's wings fell off. I that would have been very cool to have a winged cat.
 
 [01:02:34] John A. Keel:  
-Yeah. Well, it was an interesting story and it's in one of my books. Like right now, offhand, I couldn't tell you which book. But anyway, I went to Point Pleasant expecting to stay there for a few hours, interviewing these people.
+Yeah. Well, it was an interesting story and it's in one of my books. Like right now, offhand, I couldn't tell you which book. But anyway, I went to Point Pleasant expecting to stay there for a few hours,
+
+[01:02:50] Art Bell:  
+Sure.
+
+[01:02:50] John A. Keel:  
+Interviewing these people.
 
 [01:02:52] Art Bell:  
 Sure.
@@ -914,10 +920,10 @@ Yeah, I guess. Well, it does sort of. I guess that as you point out, though, the
 Well, there was a lady who lived near the bridge. And she claimed that she saw two days before the disaster. She saw two men wearing low-cut shoes, you know, oxfords, well-shined, and plaid jackets climbing around the bridge. Now she'd never seen anybody except workmen climbing on that bridge, and these guys, she couldn't identify them, but they weren't wearing FBI black jackets and so on.
 
 [01:22:16] Art Bell:  
-Right. So the obvious suspicion is they were they did something that might have weakened the bridge, or I don't know, some effect of it.
+Right. So the obvious suspicion is they were they did something that might have weakened the bridge, or I don't know, in some way affected it.
 
 [01:22:25] John A. Keel:  
-You could really speculate on that, and it didn't make any sense to her at the time, especially you know, this is an area where you wore men wore boots all the time, and it was wintertime and a lot of slush and snow, and it was not proper dress to be climbing around a bridge.
+Yeah. You could really speculate on that, and it didn't make any sense to her at the time, especially you know, this is an area where you wore men wore boots all the time, and it was wintertime and a lot of slush and snow, and it was not proper dress to be climbing around a bridge.
 
 [01:22:51] Art Bell:  
 Right. What would be if you were to speculate? What would be the motive for doing that? Why bring the bridge down? What do you affect when you do that? What's the idea?
@@ -1052,7 +1058,13 @@ I know there are people out investigating, actually going out into the field loo
 Are they?
 
 [01:29:25] Art Bell:  
-Yes, there are. There are safaris down to South America and Central America looking for these things. So a lot of people believe they're still around, and they might be.
+Yes, there are. There are safaris down to South America and Central America looking for these things.
+
+[01:29:31] John A. Keel:  
+Hmm.
+
+[01:29:32] Art Bell:  
+So a lot of people believe they're still around, and they might be.
 
 [01:29:37] John A. Keel:  
 Well, if they were, they would have to eat a lot, and we would find evidence of that. Of course, we do have the animal mutilations that have been going on for years.
@@ -1754,10 +1766,10 @@ And in various parts of the world, I remember there was one in Switzerland, and 
 No, not with holes. They're usually there or not. I suppose there could be some sort of geologic movement, and suddenly a hole might be revealed. But aside from that,
 
 [02:14:29] John A. Keel:  
-Yeah, an underground cavern or something.
+Yeah, an underground cave-in or something, but-
 
 [02:14:33] Art Bell:  
-But has anybody ever attempted to explore any of these holes?
+Has anybody ever attempted to explore any of these holes?
 
 [02:14:37] John A. Keel:  
 Oh sure, there. People try to go down with ropes and things, and they give up. Some of these are very, very deep.

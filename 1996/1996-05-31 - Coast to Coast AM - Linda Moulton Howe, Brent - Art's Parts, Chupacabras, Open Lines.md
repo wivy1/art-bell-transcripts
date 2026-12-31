@@ -798,10 +798,10 @@ And I think we've done that in the last couple of hours. Now I have promised the
 Right, I hope so because this is what we should never overstate. In we have a mystery, and we need to do good science as best we can, and that's what we're trying to do.
 
 [01:20:07] Art Bell:  
-And I have watched you and listened to you from the beginning when you and I both thought maybe junk, maybe maybe a hoax, and then sort of a tentative, gee, what's this? And then a more a more careful, oh my, look at this. And through the weeks here, as there's been a careful investigation, you have become more
+And I have watched you and listened to you from the beginning when you and I both thought maybe junk, maybe maybe a hoax, and then sort of a tentative, gee, what's this? And then a more a more careful, oh my, look at this. And through the weeks here, as there's been a careful investigation, you have become, as you've-
 
 [01:20:33] Linda Moulton Howe:  
-And more intrigued,
+More and more intrigued.
 
 [01:20:33] Art Bell:  
 In excited and intrigued. And now we're to the point where we've really got something fairly solid in the weeks to come, or in the days or weeks to come, with more testing. I presume the bigger the mystery, the more they're going to jump into the middle of it.
@@ -1089,10 +1089,10 @@ Yes,
 Is that it it could have been made nanotechnologically by individually arranging the atoms in the crystalline structure in a denser model because crystals have a certain amount of space in them because the way atoms naturally line up. If you could use nanotechnological manufacturing processes to line them up in a denser manner, you could achieve a better density aluminum.
 
 [01:36:33] Art Bell:  
-Okay, well we don't
+Okay, but we don't-
 
-[01:36:34] Caller 7:  
-A different isotope.
+[01:36:33] Caller 7:  
+Without going to a different isotope.
 
 [01:36:35] Art Bell:  
 All right, but but as far well, I'm sure that's right. If you had the nano nanotechnological ability to do that, which as far as I know we don't yet have. I mean, that's all theory, correct?
@@ -1973,7 +1973,13 @@ And before I mention this, there's at least 11 people there. Two of them childre
 And then there are some people accused of very serious crimes.
 
 [02:33:26] Caller 24:  
-Yes, and even Bo Gritz thinks that there's at least four people there whom he calls the gang of four. Now, but the point is,
+Yes, and even Bo Gritz thinks that there's at least four people there whom he calls the gang of four.
+
+[02:33:32] Art Bell:  
+Mm-hmm.
+
+[02:33:33] Caller 24:  
+Now, but the point is-
 
 [02:33:36] Art Bell:  
 As a matter of fact, the Reuters report suggests that that Actually, there are some people charged, wanted on warrants of threatening to kill a federal judge and financial fraud-very serious charges.

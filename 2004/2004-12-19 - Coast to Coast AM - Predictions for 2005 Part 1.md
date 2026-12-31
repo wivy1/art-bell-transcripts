@@ -1022,7 +1022,13 @@ Well, I think it's just the first step to the mark, and they've already
 Mark of the beast, right?
 
 [00:51:45] Caller 17 (Bob):  
-Yeah, and they've already promoted it in Britain as an idea.
+Yeah.
+
+[00:51:45] Art Bell:  
+Yeah.
+
+[00:51:46] Caller 17 (Bob):  
+And they've already promoted it in Britain as an idea.
 
 [00:51:52] Art Bell:  
 You know, I'm not sure that I'm totally opposed to the idea.
@@ -1497,7 +1503,13 @@ In other words, Bigfoot discovered.
 Exactly, I mean, you know, not just a myth anymore, but they'll actually find one.
 
 [01:15:51] Art Bell:  
-Well, that's a good prediction. I think there's a rather large likelihood of that. I mean, there have been all kinds of really good photographs lately, you know, of these things in Florida. So there really is something out there. There sure is something out there, and it's very likely eventually one will get killed or discovered.
+Well, that's a good prediction. I think there's a rather large likelihood of that. I mean, there have been all kinds of really good photographs lately, you know, of these things in Florida. So
+
+[01:16:03] Caller 26 (Miles):  
+Exactly.
+
+[01:16:04] Art Bell:  
+So there really is something out there. There sure is something out there, and it's very likely eventually one will get killed or discovered.
 
 [01:16:11] Caller 26 (Miles):  
 Exactly.

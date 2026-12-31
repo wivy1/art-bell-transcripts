@@ -367,8 +367,11 @@ Hi, my name is Claire. I'm calling from California.
 [00:33:11] Art Bell:  
 Yes.
 
+[00:33:12] Brian O'Leary:  
+Hi.
+
 [00:33:12] Caller 6 (Claire):  
-I just I met Richard C. Hoagland and told him to tell you hi.
+I call- I just- I met Richard Hoagland and told him to tell you hi.
 
 [00:33:16] Art Bell:  
 Oh.
@@ -917,7 +920,13 @@ Good morning. My name is Eileen. I'm calling you from the western part of Arizon
 Okay.
 
 [01:11:11] Caller 14 (Eileen):  
-And what I wanted to discuss was something that happened in this area, approximately May seventh. A friend and I were out. We do go swimming every evening, and I had heard a lady ask a few months ago as to whether anyone else had ever experienced anything when there was some real bad inclement weather, and we were deciding whether we were going to get into the pool or not because we had had a microburst out on the lake, and of course we had no idea what was going on. It was just very windy, and this it looked like a very large plastic bag, black plastic bag, that was headed toward the lake. It was almost like undulating, no lights on. And that's what it looked like. And the wind was blowing from the north to the south. And about 15 minutes later, one of the friends left, and there was another friend with me. And we looked up, and here this was about 40 feet over the house. No lights, going very, very slow. I had my cell phone out with me, and I called the police. And of course, they tried to tell me that was maybe it was a remote controlled airplane or something. No sound. But on the bottom of this are were four circular orbs, and there was one in each corner because it seemed looked almost looked like it was triangular, and then one in the middle. And I was so glad there was someone here because I was sure my husband would have thought I was just absolutely crazy. But I didn't know whether anyone else had ever seen anything. It didn't look that large. It looked like maybe. Of course, you know you're so nervous.
+And what I wanted to discuss was something that happened in this area, approximately May seventh. A friend and I were out. We do go swimming every evening, and I had heard a lady ask a few months ago as to whether anyone else had ever experienced anything when there was some real bad inclement weather, and we were deciding whether we were going to get into the pool or not because we had had a microburst out on the lake, and of course we had no idea what was going on. It was just very windy, and this it looked like a very large plastic bag, black plastic bag, that was headed toward the lake. It was almost like undulating, no lights on.
+
+[01:11:58] Art Bell:  
+Oh, that's weird.
+
+[01:12:00] Caller 14 (Eileen):  
+And that's what it looked like. And the wind was blowing from the north to the south. And about 15 minutes later, one of the friends left, and there was another friend with me. And we looked up, and here this was about 40 feet over the house. No lights, going very, very slow. I had my cell phone out with me, and I called the police. And of course, they tried to tell me that was maybe it was a remote controlled airplane or something. No sound. But on the bottom of this are were four circular orbs, and there was one in each corner because it seemed looked almost looked like it was triangular, and then one in the middle. And I was so glad there was someone here because I was sure my husband would have thought I was just absolutely crazy. But I didn't know whether anyone else had ever seen anything. It didn't look that large. It looked like maybe. Of course, you know you're so nervous.
 
 [01:13:11] Art Bell:  
 Of course.
@@ -1586,10 +1595,10 @@ Not enough power without the amplifiers.
 Oh, I've got amplifiers. I've got amplifiers. What I don't have yet is antennas for those frequencies. So based on what you and everybody else is telling me, I guess I better get to work.
 
 [02:06:46] Caller 23 (Scott):  
-Well, it's already over with now. I was working 10-meter repeaters in North Carolina from the Vancouver area here last night at 2 a.m. So that shows you what was going on. Now, the other thing I want to talk to you about was the financial situation, the markets.
+Well, it's already over with now. I was working 10-meter repeaters in North Carolina from the Vancouver area here last night at 2 a.m. So that shows you what was going on. Now, the other thing I want to talk to you about was the financial situation, the markets yesterday.
 
 [02:06:59] Art Bell:  
-Just before we get to that, why don't people call me when these things are happening? From now on, somebody out there call me. I want to participate. Anyway, on the financial things, go ahead.
+All right. Just before we get to that, why don't people call me when these things are happening? From now on, somebody out there call me. I want to participate. Anyway, on the financial things, go ahead.
 
 [02:07:09] Caller 23 (Scott):  
 Yeah, I was your show last night drove me insane. I wanted to call in, I just could not possibly. I love your show normally, but I thought you had a very biased people. They were.
@@ -2264,7 +2273,7 @@ I'm talking about. I'm talking about the stake. The stake. We must return to the
 All right, well that's enough. Now it's. I was going to say it was good to hear that J.C. was still alive. But I don't know. After this little display tonight, I really am shocked. Now maybe he just got himself too worked up. But I thought the real J.C. slipped through there for a moment. What did he say he was going to? He wanted to burn the blacks, the homosexuals, the Jews, me, and a bunch of others. Anybody? Oh my! Oh my! All this godly preaching that J.C. has given me over the months and now even the years, and he wants to burn anybody that he considers ungodly, or doesn't agree with him. Praise the Lord. Pass the ammunition. First-time caller line, you're on the air.
 
 [02:51:27] Caller 32:  
-I'm so glad. I love your program, and you know I thought J.C. said he wanted to burn the remote controllers, and I'm thinking I hope he doesn't burn all those.
+I'm so glad. I love your program, and you know what? I thought J.C. said he wanted to burn the remote controllers, and I'm thinking I hope he doesn't burn all those.
 
 [02:51:38] Art Bell:  
 He meant remote viewers.

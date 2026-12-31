@@ -578,7 +578,19 @@ It's great to have you. Let's see. There are a couple of things that I wish to a
 Good, I'm excited.
 
 [00:42:03] Art Bell:  
-Just before we get into the real meat of where we're going here, there is a very, very interesting. I know that you did work on satellites, and there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November 9th or within days of that date, a reflector into space that will reflect back to Earth about 10 times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth 100 times the light of a full moon. Now, how does that idea strike you?
+Just before we get into the real meat of where we're going here,
+
+[00:42:06] Albert Taylor:  
+Mm-hmm.
+
+[00:42:07] Art Bell:  
+there is a very, very intere- I know that you did work on satellites.
+
+[00:42:11] Albert Taylor:  
+Mm-hmm.
+
+[00:42:11] Art Bell:  
+And there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November 9th or within days of that date, a reflector into space that will reflect back to Earth about 10 times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth 100 times the light of a full moon. Now, how does that idea strike you?
 
 [00:43:06] Albert Taylor:  
 Well, I don't think it's that as big a deal as they're making it out to be. The space station when it's built, you will be able to see it crossing over the sky with the naked eye.
@@ -2858,10 +2870,10 @@ Yes, they do.
 Name the store.
 
 [02:51:20] Caller 34:  
-You go in through the third gate, and the storage area. You don't.
+You go in through the third gate, and the storage area back there.
 
-[02:51:24] Art Bell:  
-You don't. You don't go into the gate up there.
+[02:51:23] Art Bell:  
+You don't. You don't. You don't. You don't go into the gate up there.
 
 [02:51:26] Caller 34:  
 Oh yes, you do.
@@ -2870,7 +2882,13 @@ Oh yes, you do.
 Oh no, you don't.
 
 [02:51:28] Caller 34:  
-Oh yes, you do. Class one clearance.
+Oh yes, you do.
+
+[02:51:29] Art Bell:  
+Oh no, you-
+
+[02:51:30] Caller 34:  
+With a class one clearance.
 
 [02:51:31] Art Bell:  
 Oh well, you mean if you're in the military or something? That's entirely different.

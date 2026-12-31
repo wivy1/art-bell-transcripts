@@ -883,7 +883,7 @@ No problem.
 Yeah, I'll see you later. I should have asked. Well, I did ask. I guess I thought, well, why not? The braking could be something on the brake, pulling the emergency brake, right? But not sideways toward a cliff. I yay, and then two muddy handprints. See, there we are again. Now, the reason I like these stories is because, again, here we have a story of a not just a minor physical manifestation. This is really major. How can something from another dimension or another reality manifest itself that strongly in our physical world? What does that say? And it takes a lot of strength to push a car anyway, but to push it sideways toward a cliff. Wildcard line, you're on the air. Hello.
 
 [01:17:58] Caller 6:  
-Hello.
+Hello, Art?
 
 [01:17:59] Art Bell:  
 Yes. Hello.
@@ -1003,10 +1003,28 @@ Yeah, but see, there was only two other trucks there. I'm like, this is strange.
 Tell me exactly where it was again.
 
 [01:22:13] Caller 6:  
-Okay, this was right outside of south side of Albuquerque at mile marker one. 163.
+Okay, this was right outside of south side of Albuquerque.
+
+[01:22:18] Art Bell:  
+At mile marker what?
+
+[01:22:19] Caller 6:  
+163\.
 
 [01:22:20] Art Bell:  
-163\. All right, rest area on 25. All right, I got you. All right. Well, then some other. Well, listen, we're out of time, but some other truckers, I'm sure will give mile marker 163 a try because these things tend to hang out at the same place. All right, first-time caller line is restricted for Guam only. Guam.
+163\. All right, well-
+
+[01:22:21] Caller 6:  
+It's a rest area on 25.
+
+[01:22:22] Art Bell:  
+Uh-huh. All right, I got you. All right. Well, then-
+
+[01:22:25] Caller 6:  
+And this-
+
+[01:22:25] Art Bell:  
+Some other- Well, listen, we're out of time, but some other truckers, I'm sure will give mile marker 163 a try because these things tend to hang out at the same place. All right, first-time caller line is restricted for Guam only. Guam.
 
 [01:27:48] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

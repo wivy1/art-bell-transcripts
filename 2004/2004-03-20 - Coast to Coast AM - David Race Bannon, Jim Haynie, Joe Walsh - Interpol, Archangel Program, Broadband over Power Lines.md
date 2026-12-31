@@ -467,7 +467,13 @@ I know I agree with it shouldn't go through, but on the other hand, it's an econ
 Or put another way, follow the money.
 
 [00:55:25] Jim Haynie:  
-Follow the money. That's exactly right. NTIA represents all government interests, and like I say, they haven't weighed in on this yet, and everybody's just waiting to see what the NTIA is going to do. People ask me, "Haven't you talked to the Department of Army? Haven't you talked to the Navy, the Air Force, or the Forestry Department?" And yes, we have, but they have to make their comments through their representatives, which is NTIA. FCC represents and governs the public end of it, and I would think now that they've authorized or got a notice of proposed rulemaking out, and if this goes through, they've stepped on the NTIA, the government's toes big time. I would think they would really holler.
+Follow the money. That's exactly right. NTIA represents all government interests, and like I say, they haven't weighed in on this yet, and everybody's just waiting to see what the NTIA is going to do. People ask me, "Haven't you talked to the Department of Army? Haven't you talked to the Navy, the Air Force, or the Forestry Department?" And yes, we have, but they have to make their comments through their representatives, which is NTIA. FCC represents and governs the public end of it, and I would think now that they've authorized or got a notice of proposed rulemaking out, and if this goes through, they've stepped on the NTIA, the government's toes big time.
+
+[00:56:06] Art Bell:  
+Mm.
+
+[00:56:06] Jim Haynie:  
+I would think they would really holler.
 
 [00:56:08] Art Bell:  
 Oh, you would think they really would holler, and you affirm, Jim, that there are some FCC engineers that are just shaking their head.
@@ -1163,7 +1169,7 @@ You do.
 I do. However, I cannot then come forward and trot out reams of evidence to support that thought. It is only my opinion.
 
 [01:59:41] Art Bell:  
-Okay. Again, with Korea for a second in political prisoner. How I mean, you're after a double agent, and somehow you get caught and tossed in prison. What happened with the double agent?
+Okay. Again, with Korea for a second, in political prison. How- I mean, you're after a double agent, and somehow you get caught and tossed in prison. What happened with the double agent?
 
 [01:59:58] David Race Bannon:  
 Well, during the confrontation, she was in a parking garage in downtown Seoul, and was known to me. That's why she and I had been friends for a number of years, and I was assigned to track her. She was about to place and then detonate a car bomb that would have killed everyone in the building. At first, she only wanted to place it and detonate it later. When I attempted to stop her, she tried.

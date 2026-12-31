@@ -1459,13 +1459,19 @@ All three times that I had died, I saw my grandmother in Hawaii, and they call t
 Do you remember the context in which you saw her? I mean, was can you compare the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
 
 [01:38:54] Paul Pearsall:  
-All three times, and again, this is my solo experience. It was not like where I sit now, we talk. You and I talked about nonlocality.
+All three times, and again, this is my solo experience.
+
+[01:38:57] Art Bell:  
+Mm-hmm.
+
+[01:38:58] Paul Pearsall:  
+It was not like where I sit now, we talk. You and I talked about nonlocality.
 
 [01:39:02] Art Bell:  
 Yes,
 
 [01:39:02] Paul Pearsall:  
-It was in us to say the word "mist" is wrong. It wasn't what I see here. It was her, but it wasn't a visual image. It wasn't something I saw with my eyes. It's something I, you know what I'm going to say, saw with my heart.
+It was in a s- To say the word "mist" is wrong. It wasn't what I see here. It was her, but it wasn't a visual image. It wasn't something I saw with my eyes. It's something I, you know what I'm going to say, saw with my heart.
 
 [01:39:16] Art Bell:  
 Okay.

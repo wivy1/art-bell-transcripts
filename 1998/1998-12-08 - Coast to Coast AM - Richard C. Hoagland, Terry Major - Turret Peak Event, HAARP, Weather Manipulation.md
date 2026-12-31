@@ -364,10 +364,16 @@ Just scroll down in the Smoking Gun and Evil Weather post, which is the first on
 Right.
 
 [00:25:17] Richard C. Hoagland:  
-And you click on that, and it takes you right to scroll down, read the thing, scroll down, and you'll find in a gray frame this beautiful picture of blue skies over Turret Peak, middle of a snowstorm.
+And you click on that, and it takes you right to scroll down, read the thing, scroll down, and you'll find in a gray frame this beautiful picture of blue skies over Turret Peak,
 
-[00:25:29] Art Bell:  
-This was not just any snowstorm. When you look at the weather radar, folks, you will see patches of red, which indicate tremendously heavy activity going on. This was just sweeping all across central Arizona, except for one place, Turret Peak. Just absolutely, completely, utterly impossible.
+[00:25:28] Art Bell:  
+While this-
+
+[00:25:28] Richard C. Hoagland:  
+Middle of a snowstorm in Arizona.
+
+[00:25:30] Art Bell:  
+This was not- Yeah, yeah. This was not just any snowstorm. When you look at the weather radar, folks, you will see patches of red, which indicate tremendously heavy activity going on. This was just sweeping all across central Arizona, except for one place, Turret Peak. Just absolutely, completely, utterly impossible.
 
 [00:25:54] Richard C. Hoagland:  
 Terry, why don't you tell everybody what you met up there, or who you met?

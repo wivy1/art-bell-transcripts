@@ -731,7 +731,7 @@ I interviewed somebody you'd be quite surprised about. Her name is Blanche Barto
 Well, you know the way I look at it. When I go to my church, it's beautiful and it's not scary.
 
 [01:13:10] Art Bell:  
-No,
+No, Catholic Church-
 
 [01:13:11] Ralph Sarchie:  
 So I can get the same thing to where I'm going, but in the same vein, I'm not going to owe anything when I'm done. You know, God's going to accept me because of love, but the devil, she's going to owe the devil when she's done.
@@ -893,7 +893,7 @@ It really is a tough question, isn't it?
 I mean, I could go through intricate detail on how the devil actually does that, goes about that, but as far as knowing what is our own and what is the influence of the devil, I can only go by whatever the outcome of the act is would lead you to believe on who was the most influential over the decision that you made.
 
 [01:26:55] Art Bell:  
-Okay, let's go somewhere outside the country and Tiger Lily, hello.
+Whew. Okay, let's go somewhere outside the country and Tiger Lily, hello.
 
 [01:27:04] Caller 3 (Tiger Lily):  
 Hi, Art.
@@ -1013,13 +1013,19 @@ Yes, sir. At least in the last 20 years. Good to hear you back on the air, Art.
 Thank you.
 
 [01:33:28] Caller 5 (Michael):  
-I'm your friend out here with the bad back, also. By the way,
+I'm your friend out here with the bad back also, by the way.
 
-[01:33:31] Art Bell:  
-All right. Well,
+[01:33:30] Art Bell:  
+Okay. All right. Well,
 
 [01:33:32] Caller 5 (Michael):  
-I know what you're going to. Okay, I have a quick question. Well, Art, you used to speak about something that you called the quickening.
+I know what you're going to.
+
+[01:33:33] Art Bell:  
+Hey, brother.
+
+[01:33:34] Caller 5 (Michael):  
+Okay, I have a quick question. Well, Art, you used to speak about something that you called the quickening.
 
 [01:33:40] Art Bell:  
 Yes.
@@ -1496,13 +1502,37 @@ Well, that's biblical. You know, there's going to be a deception upon the whole 
 Well, now, but now this is-
 
 [02:03:37] Caller 13 (Larry):  
-The aliens are coming to answer your prayers.
+The aliens-
+
+[02:03:37] Art Bell:  
+Excuse me.
+
+[02:03:38] Caller 13 (Larry):  
+Are coming to answer your prayers.
 
 [02:03:39] Art Bell:  
-But wait a minute.
+But wait a minute. This-
 
 [02:03:40] Caller 13 (Larry):  
-They're going to save us. It's an artificial savior. We have a savior, sir, Jesus Christ.
+They're going to save us. It's an artificial-
+
+[02:03:42] Art Bell:  
+But, sir.
+
+[02:03:42] Caller 13 (Larry):  
+Savior.
+
+[02:03:43] Art Bell:  
+Sir.
+
+[02:03:43] Caller 13 (Larry):  
+We have a savior.
+
+[02:03:44] Art Bell:  
+Sir.
+
+[02:03:45] Caller 13 (Larry):  
+Sir, Jesus Christ.
 
 [02:03:46] Art Bell:  
 Okay, but this is a hypothesis on your part, right? You're hypothesizing that they would be evil. It's it does say there'll be a deception. It doesn't say exactly what it's going to be, though.
@@ -1622,7 +1652,19 @@ You know...
 Caller, hold on a second.
 
 [02:11:46] Ralph Sarchie:  
-You know, just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
+You know, just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that.
+
+[02:12:21] Art Bell:  
+All right.
+
+[02:12:21] Ralph Sarchie:  
+You know,
+
+[02:12:23] Art Bell:  
+All right.
+
+[02:12:23] Ralph Sarchie:  
+That's about all I could tell you.
 
 [02:12:24] Art Bell:  
 All right, caller, first-time caller line, you're on the air.

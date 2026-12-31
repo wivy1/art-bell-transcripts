@@ -145,7 +145,7 @@ And she was a great dog, and followed direction well. She would come when I call
 Right?
 
 [00:21:36] Jonathan Reed:  
-Or maybe had found some kind of animal that was backed up against a tree or something. And again, I didn't panic. I figured, okay, well, she'll, you know, get out of there in a moment. And Susie was a pretty big dog. She was about 80 pounds, so big golden retriever. So as I continued to walk, and I couldn't see her, but I could hear her, and it sounded like she was probably oh, 150 yards up the trail.
+Or maybe had found some kind of animal that was backed up against a tree or something. And again, I didn't panic. I figured, okay, well, she'll, you know, get out of there in a moment. And Susie was a pretty big dog. She was about 80 pounds, so big golden retriever. So as I continued to walk, and I couldn't see her, but I could hear her, and it sounded like she was probably oh, 150 yards up the trail. There was a lot-
 
 [00:22:10] Art Bell:  
 It's not too hard to hear when a dog is in distress because the bark kind of is a little whine comes with it.
@@ -1240,7 +1240,13 @@ Let me just say these people who came to my house were organized. They were prof
 That's almost like there's a bullet here with your name on it.
 
 [01:41:24] Jonathan Reed:  
-Well, eventually, a little bit less than that, but yes, definitely. Same idea, and letting me know that they would take care of this unless I complied with their demands. And at that,
+Well, essentially, a little bit less than that, but yes, definitely their intent.
+
+[01:41:30] Art Bell:  
+Same, same idea. Yeah.
+
+[01:41:32] Jonathan Reed:  
+And letting me know that they would take care of this unless I complied with their demands. And at that point-
 
 [01:41:40] Art Bell:  
 So what did you tell them? What did you tell them?

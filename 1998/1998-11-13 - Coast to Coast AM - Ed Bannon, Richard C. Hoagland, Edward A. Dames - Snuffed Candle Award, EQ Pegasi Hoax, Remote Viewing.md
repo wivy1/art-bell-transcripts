@@ -1430,7 +1430,7 @@ Ed, I have two questions. One, do you have any information as to why the pigeons
 Ah, ah! It's true. Thousands now of homing pigeons not coming home.
 
 [01:45:19] Edward A. Dames:  
-The event, yes. As a matter of fact, it was. I'm not a solar physicist, but region 8370 about three weeks ago, during the time when those two pigeon races, those big races on the East Coast, occurred, and all the pigeons became disoriented that day, it had something to do with region 8370 that was magnetically very active on the sun. Now, as a remote viewer, we can actually perceive the- in a certain way. We can perceive the effects within the pigeon itself, within the animal, and we can in anthropomorphic terms. What I would describe is this way: that the pigeons that were disoriented could not- they were- they could not see. It was as if they were- the light was extremely bright, and at the same time they had what in human terms would be called a migraine headache. So it just caused them to fall out of the sky and wait it out. What they were waiting out was this had its genesis as in region 8370, I believe, three weeks ago, which was an active region, a very strong magnetic storm at that point, which must have affected linkage-wise the magnetosphere here on Earth, and that's the reason the pigeons became disoriented.
+The event, yes. As a matter of fact, it was. I'm not a solar physicist, but region 8370 about three weeks ago, during the time when those two pigeon races, those big races on the East Coast, occurred, and all the pigeons became disoriented that day, it had something to do with region 8370 that was magnetically very active on the sun. Now, as a remote viewer, we can actually perceive the- in a certain way. We can perceive the effects within the pigeon itself, within the animal, and we can in anthropomorphic terms. What I would describe is this way: that the pigeons that were disoriented could not- they were- they could not see. It was as if they were- the light was extremely bright, and at the same time they had what in human terms would be called a migraine headache. So it just caused them to fall out of the sky and wait it out. What they were waiting out was this had its genesis as in region 8370, I believe, three weeks ago, which was an active region in the sun, a very strong magnetic storm at that point, which must have affected linkage-wise the magnetosphere here on Earth, and that's the reason the pigeons became disoriented.
 
 [01:46:44] Caller 2 (Dan):  
 Oh, great! The second part, my question is: in doing your review of the Revelations, do you see any landing of an alien race within this time period that you were reviewing the sixth and the seventh seal? I think it's referred to in some part of the Revelations.
@@ -1454,10 +1454,10 @@ No.
 Well, surely they must, as a responsible-
 
 [01:48:42] Art Bell:  
-They haven't told me.
+Well, they haven't told me.
 
 [01:48:43] Edward A. Dames:  
-Well, I mean, Art, a responsible government agency that is running a very advanced, wonderful tool that the public is very interested in. They owe the public an explanation. I'm sure it will be forthcoming. If one is not, then I would be interested. Right now, I'm not.
+Well, I mean, Art, they are a responsible government agency that is running a very advanced, wonderful tool that the public is very interested in. They owe the public an explanation. I'm sure it will be forthcoming. If one is not, then I would be interested. Right now, I'm not.
 
 [01:49:03] Art Bell:  
 Okay.

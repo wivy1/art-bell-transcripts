@@ -155,7 +155,19 @@ Okay.
 But the reason I called was over the weekend on Discovery Channel, one of the Discovery Networks, digital cable. They interviewed the assistant director of the Pope Scope in Arizona.
 
 [00:24:18] Art Bell:  
-Oh, the telescope the Vatican muscled their way into in Arizona. Yeah, yes.
+Oh.
+
+[00:24:19] Caller 4:  
+And-
+
+[00:24:20] Art Bell:  
+The telescope the Vatican muscled their way into in Arizona.
+
+[00:24:23] Caller 4:  
+Mm.
+
+[00:24:23] Art Bell:  
+Yeah, yes.
 
 [00:24:24] Caller 4:  
 And his last statement, as they closed out the program, was extremely interesting.
@@ -2474,7 +2486,7 @@ Reefer Madness.
 Yeah, the base. Well, not necessarily Reefer Madness, but yeah, you know, that the whole the marijuana tax.
 
 [02:07:03] Art Bell:  
-Yeah, that's what it is. I think it was the Wall Street Journal published an article that said that if we simply legalized hemp and utilized it for you know clothing and energy sources, as gentlemen is talking about, even marijuana for people to smoke, taxed at all, it would be $500 billion in immediate tax benefit revenue. A very very serious amount of money.
+Yeah, that's what it is. I think it was the Wall Street Journal published an article that said that if we simply legalized hemp and utilized it for you know clothing and energy sources this gentleman is talking about, even marijuana for people to smoke, taxed it all, it would be a half trillion dollars in immediate tax benefit revenue. A very very serious amount of money.
 
 [02:07:29] Caller 15 (Chris):  
 That's right. That is serious money.

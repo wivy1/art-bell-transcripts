@@ -2523,49 +2523,49 @@ Very true.
 [02:37:42] Art Bell:  
 I appreciate your call. Now there is that to consider. In other words, even though real damage, I think all of us agree, really couldn't be done by anybody with a with terror on their mind. It is reasonable to conclude that somebody might think of the might think about the symbology of such an attack. Just as on the Murrow Federal Building, the bomb symbolically went off in the middle of you know America's heartland, an area where you would least expect it. Shock value. West of the Rockies, you're on the air. Good morning. Hello. Going once, twice, gone. Wild card line, you're on the air. Hi.
 
-[02:38:34] Caller 29 (Bill):  
-Hi, this is Bill.
+[02:38:34] Caller 29:  
+Hi, is this Art Bell?
 
 [02:38:35] Art Bell:  
 Yes, it is.
 
-[02:38:37] Caller 29 (Bill):  
-Hey, your photos about that? Oh, is it Ghost Nine satellite?
+[02:38:37] Caller 29:  
+Hey, your photos about that? Oh, is it GOES-9 satellite?
 
 [02:38:44] Art Bell:  
-Ghost Nine, yes.
+GOES-9, yes.
 
-[02:38:45] Caller 29 (Bill):  
+[02:38:45] Caller 29:  
 Yeah.
 
 [02:38:47] Art Bell:  
 You're a little hard to understand, sir. What kind of phone are you on?
 
-[02:38:50] Caller 29 (Bill):  
+[02:38:50] Caller 29:  
 Can you hear me better now?
 
 [02:38:51] Art Bell:  
 Well, I hear you. It's just a little distorted, kind of.
 
-[02:38:55] Caller 29 (Bill):  
+[02:38:55] Caller 29:  
 Well, regular phone.
 
 [02:38:56] Art Bell:  
 Okay. Anyway, what about the photos?
 
-[02:38:59] Caller 29 (Bill):  
+[02:38:59] Caller 29:  
 Oh, no. Those are over San Francisco, right?
 
 [02:39:02] Art Bell:  
 They're what?
 
-[02:39:03] Caller 29 (Bill):  
+[02:39:03] Caller 29:  
 Was that the ones over San Francisco? The west co-
 
 [02:39:06] Art Bell:  
 West of San Francisco, yes.
 
-[02:39:08] Caller 29 (Bill):  
+[02:39:08] Caller 29:  
 West San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
 [02:39:15] Art Bell:  

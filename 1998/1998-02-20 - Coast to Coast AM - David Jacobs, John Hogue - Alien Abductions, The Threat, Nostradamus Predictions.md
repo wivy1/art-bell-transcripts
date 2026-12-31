@@ -175,10 +175,16 @@ Oh yeah, yeah, yeah, yeah, yeah. No, no, no. I published Secret Life before John
 Indeed, professor, which is why people should be listening carefully, very carefully to every word you say. All right, in the final half hour, I'm going to open the phones. If you have, my guest is Professor David M. Jacobs, a professor of history at Temple University in Philadelphia. His book is The Threat, and it is a no holds barred explanation of really what's going on out there. It is not necessarily a cute read. It's certainly a riveting read, but cute it is not. And so, I know he wouldn't do it. I'm going to do it for him. This book, I would certainly presume, is going to be available nationwide, and is probably available nationwide now. But we do have a number for you. If you would like to order a copy of The Threat, you can actually call right now, right this minute. There are wise people out there, some wise people who know how to market, and they actually have operators standing by at this time of night. I try to encourage my sponsors to do that. If you would like to order a copy of this very, very controversial book called The Threat. You can do so right now by calling 1-800-905-8367. Repeat, 1-800-905-8367. And operators are sitting about now, waiting to hear from you. I'm not exactly sure what the price is. I think it might be in the order of about $23, but that's just a guess. We'll find out. There are obvious questions, so let's go to the phones. First-time caller line, you're on the air with Professor David Jacobs.
 
 [00:19:32] Caller 1:  
-Yes, Doctor Jacobs, I'd like to ask you a question.
+Yes, Doctor Jacobs.
+
+[00:19:34] David Jacobs:  
+Yeah.
+
+[00:19:34] Caller 1:  
+I'd like to ask you a question.
 
 [00:19:35] Art Bell:  
-All right, where are you coming from?
+All right, where are you calling from?
 
 [00:19:36] Caller 1:  
 Okay, I'm calling from Pittsburgh, Pennsylvania.

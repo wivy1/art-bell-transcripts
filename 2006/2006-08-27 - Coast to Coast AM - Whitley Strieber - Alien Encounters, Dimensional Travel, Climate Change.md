@@ -501,7 +501,7 @@ Yeah, I'm not at all sure we really want to trip that wire.
 No, I don't think. I don't think so. If there's a possibility of opening a door that we can't close, then we need to do this in such a way that we don't do that, and that is exactly what I'm about.
 
 [00:58:56] Art Bell:  
-On balance,
+On balance, Whitley, with-
 
 [00:58:57] Whitley Strieber:  
 I want to understand it without having it come at us out of a door we can't close.
@@ -549,10 +549,16 @@ Oh yeah, that's incredible.
 Now - yeah, that's just one of many cases. I'll give you another case. A man and his wife in a very complex group experience that happened in our cabin. We had 17 people at the house at this time, and a gray had come in the window into one of the bedrooms and punched the lady who was sleeping in that bedroom, Raven Dana, in the shoulder, and she woke up and immediately had all of the things happen that happen to people. She thought it was a raccoon at first, then realized how could a raccoon get in through a closed screen window like that. Then she realized it was one of the Grays, and she reached her hand out, and it reached its hand out and touched her hand, and she had a mental impression of it saying, "What would you want me to do?" And she said aloud, "You could go down that hallway," because we had a low-light camera on in the hallway because the film crew was there. So it left the room. It went into the next room. The two women in that room - went - passed through the camera. By the way, we never found a single image of it on the camera. Frustratingly enough, on the film, on the video, woke up the two women in the next room, then disappeared. The next thing that happened was the film. The head of the film crew and his wife were sleeping on a roll-out couch in the living room, the convertible couch in the living room. He saw this big-headed little man standing beside their bed and reached to turn on the light. Whereupon, it turned from a big-headed little man into something with the head of a falcon, and then disappeared.
 
 [01:08:20] Art Bell:  
-Again, morphing - it sure does sound like something from another dimension, as opposed to another -
+Again, morphing - it sure does sound like something from another dimension, as opposed to another planet.
 
 [01:08:25] Whitley Strieber:  
-Morphing like that, exactly, and then disappeared. Then he woke his wife up, and they talked about it for a while, not knowing that the people in the other bedrooms were all talking about what had happened to them. Raven Dana wasn't talking to anybody because she was alone. The other two women were talking about what happened to them. The people in the basement had had an experience with a big ball of light that had come into the basement at the same time, and they were talking about that. Anne was sound asleep upstairs. Andrew and I were out in the woods, and we and it was dawn was just breaking, and so we came up to the house. At that point, we saw a translucent, hooded figure go down the deck, across the backyard, and go racing off through the woods. And this is important: moving between the trees, not through the tree trunks. And at that moment, the man and woman in the bed in the convertible couch leapt out of the bed because they thought it was on fire. They had experienced a terrific burst of heat, as whatever it was, the thing that had disappeared had still been there, but invisible.
+Morphing like that, exactly, and-
+
+[01:08:27] Art Bell:  
+Yeah.
+
+[01:08:28] Whitley Strieber:  
+And then disappeared. Then he woke his wife up, and they talked about it for a while, not knowing that the people in the other bedrooms were all talking about what had happened to them. Raven Dana wasn't talking to anybody because she was alone. The other two women were talking about what happened to them. The people in the basement had had an experience with a big ball of light that had come into the basement at the same time, and they were talking about that. Anne was sound asleep upstairs. Andrew and I were out in the woods, and we and it was dawn was just breaking, and so we came up to the house. At that point, we saw a translucent, hooded figure go down the deck, across the backyard, and go racing off through the woods. And this is important: moving between the trees, not through the tree trunks. And at that moment, the man and woman in the bed in the convertible couch leapt out of the bed because they thought it was on fire. They had experienced a terrific burst of heat, as whatever it was, the thing that had disappeared had still been there, but invisible.
 
 [01:09:40] Art Bell:  
 And so, in other words, everybody was experiencing or feeling something almost completely different. Some sort of something that was different.
@@ -880,7 +886,13 @@ Hello. Hey, Whitley. This is Jake. I'm calling from Boulder, Colorado. It's real
 Well, it's a huge subject, a huge subject, and it's a big subject in my life. And the reason I that's true is that in May of 1993, I had an object put in my left ear. I was awake when it happened. I saw the people who did it. There may have been a Gray there, but there were certainly two human beings there. It happened on a May night. I woke up, and as I awoke, I heard a male voice say in the backyard. The windows were all open. It was a warm night. In the backyard, say, condition red. I then saw a man and woman standing in the doorway, at the foot of the bed. They came quickly across the room. I then could not see anymore. I felt myself being turned on my right side, and pressure being applied against my left ear. Waves of pressure, and a female voice saying, "What's I think I don't really remember what they were, but they're sort of comforting things to me, like the fact that this was going to be a wonderful blessing and that I shouldn't be afraid and things like that."
 
 [02:11:14] Art Bell:  
-Well, for the sake of the audience, I remember having Dr. Leir on and describing a surgeon attempting to remove that from your ear, and the surgeon said the damn thing moved. I'll never forget that, Whitley.
+Well, for the sake of the audience, I remember having Dr. Leir on and describing a surgeon attempting to remove that from your ear, and the surgeon-
+
+[02:11:25] Whitley Strieber:  
+Yeah.
+
+[02:11:25] Art Bell:  
+Said the damn thing moved. I'll never forget that, Whitley.
 
 [02:11:28] Whitley Strieber:  
 Right, the surgeon was on with you.

@@ -50,7 +50,13 @@ Has to do with our illegal alien situation. I was watching coverage of Veterans 
 Well, I mean, there are. I thought it's certainly a thought, and I guess I don't argue with anybody who really gets out there and fights for America. You know, they're risking their lives, so if they join the service, fight for America, awarding them citizenship does seem appropriate. So I guess we agree on that.
 
 [00:18:42] Caller 1 (Richard):  
-And how to get Washington off the ground on it. I'm just reading Richard C. Hoagland's book from 2001. How you guys flooded NASA with tens of thousands of faxes to get those buzz released? Why don't we flood Washington with our faxes suggesting something like this?
+And how to get Washington off the ground on it. I'm just reading Richard C. Hoagland's book from 2001. How you guys flooded NASA with tens of thousands of faxes to get those buzz released?
+
+[00:18:54] Art Bell:  
+Mm, we did.
+
+[00:18:56] Caller 1 (Richard):  
+Why don't we flood Washington with our faxes suggesting something like this?
 
 [00:19:01] Art Bell:  
 Well, of course not.

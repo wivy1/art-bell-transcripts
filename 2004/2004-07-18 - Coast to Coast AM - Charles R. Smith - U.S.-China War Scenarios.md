@@ -944,10 +944,10 @@ Yeah.
 You're not getting the guys dug in the holes. Okay. You're not taking out the PLA.
 
 [01:10:40] Art Bell:  
-I don't know. I mean, we've got big bad nukes that are designed.
+I don't know. I mean, we've got big bad nukes that are designed to go underground.
 
 [01:10:45] Charles R. Smith:  
-Got a big arsenal, but what we're talking about is let's take out their cities. Okay. If you go that route, all you're doing is doing exactly what the Chinese military leadership would like you to do. If, on the other hand, you go with option B, which is precise strikes, some of them probably non-nuclear, aimed strictly at their leadership, that's precisely the thing they fear the most.
+We've got a big arsenal, but what we're talking about is let's take out their cities. Okay. If you go that route, all you're doing is doing exactly what the Chinese military leadership would like you to do. If, on the other hand, you go with option B, which is precise strikes, some of them probably non-nuclear, aimed strictly at their leadership, that's precisely the thing they fear the most.
 
 [01:11:14] Art Bell:  
 I don't think the American people would regard that as a sufficient retaliation for taking out, let's say, Los Angeles.
@@ -1301,7 +1301,13 @@ And that's where we have this return to the motherland theme, and that's an exac
 Can you really show that there's a person in place who would be equivalent to Hitler?
 
 [01:44:55] Charles R. Smith:  
-We don't necessarily have to have one. Remember, Galtieri in Argentina was you can't call him anything brilliant like Adolf Hitler.
+We don't necessarily have to have one.
+
+[01:44:58] Art Bell:  
+Or even a-
+
+[01:44:58] Charles R. Smith:  
+Remember, Galtieri in Argentina was- you can't call him anything brilliant like Adolf Hitler.
 
 [01:45:03] Art Bell:  
 Even a total mindset among those who control the switches, whatever. You know, something.

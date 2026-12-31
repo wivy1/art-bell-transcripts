@@ -323,10 +323,10 @@ Well, it's one way that we can circumnavigate the lack of regular press about al
 Well, I think we're going to do that in Gulf Breeze in March. That's one of the reasons I'm going down there, even though I'm not a speaker.
 
 [00:24:24] Art Bell:  
-What are you going to do? What's going to you're going to have the film?
+What are you going to do? What's going to you're going to have the film from Mexico?
 
 [00:24:28] Vicki Lyons:  
-We have, Art. We have a big. We have one of the largest Gulf Breeze conferences, UFO conferences in the country. This is our sixth annual conference, and it will be held right in Gulf Breeze on the beach, March 20th. Whitley's been a speaker for us many times, and the only reason he isn't this time is because it was going to involve a scheduling problem with his writing a new book.
+Well, we have, Art. We have a big- We have one of the largest Gulf Breeze conferences, UFO conferences in the country. This is our sixth annual conference, and it will be held right in Gulf Breeze on the beach, March 20th. Whitley's been a speaker for us many times, and the only reason he isn't this time is because it was going to involve a scheduling problem with his writing a new book.
 
 [00:24:51] Whitley Strieber:  
 Let's be frank about it. I said I was too tired.
@@ -800,7 +800,25 @@ Oh, so do I.
 And I think they already own the place.
 
 [01:06:23] Art Bell:  
-Oh, the problem is, what are you going to find out? They all- what are what can you do about it? They already own the place.
+Oh, I-
+
+[01:06:24] Derrel Sims:  
+The problem is-
+
+[01:06:24] Art Bell:  
+Really?
+
+[01:06:25] Derrel Sims:  
+What are you going to find out?
+
+[01:06:26] Art Bell:  
+They al-
+
+[01:06:27] Derrel Sims:  
+What are you- what can you do about it?
+
+[01:06:28] Art Bell:  
+They already own the place.
 
 [01:06:30] Derrel Sims:  
 I think they're already here, and they're pretty much doing whatever they want. And it's one of the things that I'm doing in my research, and this doesn't have anything to do with first. It has to do with another corporation I own, Saber, and-
@@ -893,13 +911,25 @@ It is because the fact that if you have an agenda, let's say that you and I have
 Well, how do you, for the skeptical public, delineate between the two with respect to the work you're doing?
 
 [01:13:24] Derrel Sims:  
-Well, that's a wonderful question, and it certainly needs to be answered, and I'm glad to. The first of all, we never use hypnosis unless the person either number one asks for some particular reason for themselves, and number two, if we're with a certain area that we want to probe and look into, after we've already got the person's, they've already gone through all the testing, all the psychological tests, all the IQ testing, and all the other testing that we've agreed to do, which they must do if we take the case. And second, and this is primary, I should say this first. The primary thing is these people that we work with. I only work with physical evidence cases. If you don't have physical evidence, I don't handle the case.
+Well, that's a wonderful question, and it certainly needs to be answered, and I'm glad to. The first of all, we never use hypnosis unless the person either number one asks for some particular reason for themselves,
+
+[01:13:38] Art Bell:  
+Okay.
+
+[01:13:39] Derrel Sims:  
+And number two, if we're with a certain area that we want to probe and look into, after we've already got the person's, they've already gone through all the testing, all the psychological tests, all the IQ testing, and all the other testing that we've agreed to do, which they must do if we take the case. And second, and this is primary, I should say this first. The primary thing is these people that we work with. I only work with physical evidence cases. If you don't have physical evidence, I don't handle the case.
 
 [01:14:06] Art Bell:  
-Oh, that's the start.
+Oh, that's a good start, yeah.
 
 [01:14:07] Derrel Sims:  
-Yeah, must match what we find.
+So your evidence must match
+
+[01:14:08] Art Bell:  
+I've got you.
+
+[01:14:09] Derrel Sims:  
+What we find.
 
 [01:14:09] Art Bell:  
 I've got you. That's a very, very good start.
@@ -1964,7 +1994,13 @@ Yes, ma'am,
 And everything you've mentioned, I feel like you and I sat in the same classroom together or something. It's very strange.
 
 [02:29:32] Derrel Sims:  
-When you read my book when it comes out, it's going to absolutely stagger you. There's things in there that people have never even heard of.
+When you read my book when it comes out, it's going to absolutely stagger you.
+
+[02:29:36] Caller 4 (Kathy):  
+Oh!
+
+[02:29:36] Derrel Sims:  
+There's things in there that people have never even heard of.
 
 [02:29:38] Caller 4 (Kathy):  
 Absolutely, I am already staggered. I'm beside myself this morning. Anyway, okay, your conclusions and manner of tracking their intentions,
@@ -2045,16 +2081,34 @@ Sure.
 Because we'll buy that. It doesn't mean that there has isn't military people doing this sort of thing, but they just wouldn't be wearing their uniforms. What I'm saying.
 
 [02:34:53] Caller 5:  
-Can ask you two questions real quick here. This one may be kind of off the wall. Do you think it's possible that Tim McVeigh could have been a- could be a Manchurian candidate?
+Can ask you two questions real quick here. This one may be kind of off the wall. Do you think it's possible that Tim McVeigh could have been a Manchurian- could be a Manchurian candidate? And, uh-
 
 [02:35:04] Derrel Sims:  
-And this, I have no idea. I just absolutely have no idea. I've heard this theory before, and I just don't know. I mean, I wouldn't know how to address that.
+This, I have no idea.
+
+[02:35:05] Caller 5:  
+And-
+
+[02:35:06] Derrel Sims:  
+I just absolutely have no idea. I've heard this theory before, and I just don't know. I mean, I wouldn't know how to address that.
 
 [02:35:13] Caller 5:  
 And number two, you think we could be set up for some type of massive deception via the whole issue of abductions? And I'll just I'll get off the line and listen to your comment.
 
 [02:35:26] Derrel Sims:  
-Okay, sure. The possibility does in fact abduction exist, and if these beings can do strange things to the mind, human mind, therefore abductions may not have ever even occurred. This is entirely possible. The problem I have with that is this: number one, UFOs are real because they can be seen. If they can be seen, the reflecting light. If the reflecting light, they're real. The event is real. You're photographing something real. Often you can photograph, and in one case in Gulf Breeze, a UFO changed color 118 times in a second and a half. I talked to the expert, to Jeff Sainio, who studied that photo. The fact is that something is there. Some kind of craft is actually there. The beings are in fact really real. I'll be receiving a photograph within a few days, which alleges. And a very good friend of mine says that you'll see a craft here, and you'll also see two beings in it. If that's the case, that would be rather interesting to study to see.
+Okay.
+
+[02:35:27] Art Bell:  
+All right.
+
+[02:35:27] Derrel Sims:  
+Sure.
+
+[02:35:27] Art Bell:  
+Sure.
+
+[02:35:28] Derrel Sims:  
+The possibility does in fact abduction exist, and if these beings can do strange things to the mind, human mind, therefore abductions may not have ever even occurred. This is entirely possible. The problem I have with that is this: number one, UFOs are real because they can be seen. If they can be seen, the reflecting light. If the reflecting light, they're real. The event is real. You're photographing something real. Often you can photograph, and in one case in Gulf Breeze, a UFO changed color 118 times in a second and a half. I talked to the expert, to Jeff Sainio, who studied that photo. The fact is that something is there. Some kind of craft is actually there. The beings are in fact really real. I'll be receiving a photograph within a few days, which alleges. And a very good friend of mine says that you'll see a craft here, and you'll also see two beings in it. If that's the case, that would be rather interesting to study to see.
 
 [02:36:29] Art Bell:  
 Wait a minute! Wait a minute! Something clear enough that you can actually see the beings in-
@@ -2690,10 +2744,28 @@ Now, see, that's happened to me in my sleep. Boom! You're just-it's like you're 
 Good morning, Arthur.
 
 [03:18:12] Art Bell:  
-Good morning,
+Good morning.
 
 [03:18:12] Caller 19 (Magic Christian):  
-Derrel. Yes, yeah, this is the Magic Christian in Ventura, California. Hey, hey, here we go. Hey, Derrel, I was going to ask you-you hadn't brought it up in your appearance here tonight. If you have done a chain reference on the Sons of the Giant, if I that I do, I have a. Did you do a chain reference study of the Sons of the Giant?
+Derrel?
+
+[03:18:13] Derrel Sims:  
+Yes.
+
+[03:18:13] Caller 19 (Magic Christian):  
+Yeah, this is the Magic Christian in Ventura, California.
+
+[03:18:16] Derrel Sims:  
+Hey, hey, here we go.
+
+[03:18:17] Caller 19 (Magic Christian):  
+Hey, Derrel, I was going to ask you-you hadn't brought it up in your appearance here tonight. If you have done a chain reference on the Sons of the Giant.
+
+[03:18:28] Derrel Sims:  
+If I- did I- do I have a-
+
+[03:18:30] Caller 19 (Magic Christian):  
+Did you do a chain reference study of the Sons of the Giant?
 
 [03:18:33] Derrel Sims:  
 Oh yes, yes.
@@ -2789,4 +2861,10 @@ All right.
 Second, we'll get permission to see what we can do there.
 
 [03:21:45] Art Bell:  
-Good, Derrel. Thank you, sir. All right, that's it, folks. Good night, all. We'll see you tomorrow night when Jack Shulman will be here from ACC. Good night.
+Good, Derrel. Thank you.
+
+[03:21:46] Derrel Sims:  
+Yes, sir.
+
+[03:21:47] Art Bell:  
+All right, that's it, folks. Good night, all. We'll see you tomorrow night when Jack Shulman will be here from ACC. Good night.

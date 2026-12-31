@@ -262,7 +262,7 @@ Well, in sales, you mean?
 No. For the first time in history, men will finally be able to read Playboy while holding the magazine with both hands.
 
 [00:25:56] Art Bell:  
-Well, I did hear it with sales. Right. If you want to hold on, I'll come back to you after the break. This is Midnight in the Desert.
+Well, I did hear it was sales. Right. If you want to hold on, I'll come back to you after the break. This is Midnight in the Desert.
 
 [00:26:38] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
@@ -634,7 +634,7 @@ What is it?
 I'm not going to tell you. You tell me.
 
 [00:47:04] Caller 11:  
-No, it's a trick. Yeah, no, it's part of that trick. It's part of the thing. It's just a first part of the trick. What is it?
+No, it's a trick. Yeah, no, it's part- it's not a trick. It's part of the thing. It's just a first part of the trick. What is it?
 
 [00:47:10] Art Bell:  
 Seven.
@@ -646,7 +646,13 @@ Ah, see, I knew that's what it was. I'm going to do it again. All right, pick an
 I'm not going for something this lame twice.
 
 [00:47:19] Caller 11:  
-It's four. It's four. You just thought of four. No, yeah, that's what it is.
+It's four. It's four. You just thought of four.
+
+[00:47:22] Art Bell:  
+Okay.
+
+[00:47:22] Caller 11:  
+No, yeah, that's what it is.
 
 [00:47:24] Art Bell:  
 That's it. You hung up. Very pathetic, especially for a first-time caller. Pathetic. Let's see. Let's go to Superpower Line. You're on the air. Hello.
@@ -1582,7 +1588,13 @@ The first one was in 1985. I had a motorcycle. I was 21 years old. I worked in a
 Oh my.
 
 [01:28:07] Caller 23 (Steve):  
-In her lane. She was in her correct lane.
+In her lane.
+
+[01:28:08] Art Bell:  
+Yes.
+
+[01:28:08] Caller 23 (Steve):  
+She was in her correct lane.
 
 [01:28:10] Art Bell:  
 Yes.
@@ -2073,20 +2085,29 @@ And then my brother Marcel come over to me and he said, "Did you not see her che
 [01:50:28] Art Bell:  
 Okay. Well, that's worse, really. I mean, if four of you saw it, again, that's a sign of life.
 
-[01:50:37] Caller 27 (Mike and his sister-in-law):  
-It is. Yeah. She. Well, we asked her to show us-
+[01:50:37] Caller 27 (Mike's sister-in-law):  
+It is.
+
+[01:50:38] Caller 27 (Mike):  
+Yeah. She- well, we asked her to show us-
 
 [01:50:40] Art Bell:  
 Didn't it feel like upsetting when the pallbearers carried her away?
 
-[01:50:42] Caller 27 (Mike and his sister-in-law):  
-We asked to come back and show us- that she's still there when she passes? We asked her to show us a sign.
+[01:50:42] Caller 27 (Mike):  
+We asked to come back and show us that she's still there
+
+[01:50:46] Art Bell:  
+Yeah.
+
+[01:50:47] Caller 27 (Mike):  
+when she passes. We asked her to show us a sign.
 
 [01:50:51] Art Bell:  
 Well, that's a sign, all right.
 
-[01:50:55] Caller 27 (Mike and his sister-in-law):  
-She did.
+[01:50:55] Caller 27 (Mike):  
+And she did.
 
 [01:50:56] Art Bell:  
 All right. Thank you very much for the call. I don't know about that. I mean, I've got two people on the line telling me the same thing. A total of four people witnessing a chest rising and falling after supposed death, right? In the casket, right? That doesn't seem to me to be a reaction that computes. Whew! Wow. Gardnerville, hi. On my superpower line, you are on the air.
@@ -2686,7 +2707,13 @@ So I missed the show yesterday. I didn't hear the EAMs, but I've heard and decod
 Yeah, well, this one was creepy. I'm telling you, creepy.
 
 [02:16:15] Caller 35:  
-I used to, but we used to get sometimes dozens or even more than that a day when I was in the Air Force, and I decoded all of them. That fellow from the Navy had it. I'm surprised he figured it out as well as he did by listening, just by listening to the. He was right about the preambles and stuff, but you know, it must have been pretty scary to hear because I mean, they're just standard preambles and then rambling characters after that.
+I used to, but we used to get sometimes dozens or even more than that a day when I was in the Air Force, and I decoded all of them. That fellow from the Navy had it. I'm surprised he figured it out as well as he did by listening, just by listening to the. He was right about the preambles and stuff.
+
+[02:16:39] Art Bell:  
+Mm-hmm.
+
+[02:16:41] Caller 35:  
+But you know, it must have been pretty scary to hear because I mean, they're just standard preambles and then rambling characters after that.
 
 [02:16:54] Art Bell:  
 Right. Well, rambling is right, and you know what scares me is the state of the world right now. In my estimation, is scarier than it's been in our lifetimes, or as scary as pre-Cuba, or pretty close to it. I'm telling you, it feels like we're on the edge of an abyss, from a conflict point of view, and I just I don't like what Russia is doing. I don't like the possibility of being in such proximity to them with our warplanes. It's not going to lead to anything good. Skype, you're on the air. Hello.

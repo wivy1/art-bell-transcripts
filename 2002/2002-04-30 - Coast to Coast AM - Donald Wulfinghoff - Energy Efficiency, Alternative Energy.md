@@ -2108,13 +2108,25 @@ Okay.
 Because that is a specialty of mine. I work for a company that has provided. We have proven our technology. You can't get enough airflow in a home to affect the air quality through ventilation. There's a number of situations that take place in a home, with the chemicals, the dust, everything else. People react to that. We have proven technology. In fact, the Pentagon has used our technology to clean up their environment after the fire. So indoor air quality is a real issue, and the tightness of the home has, and they've proven it. The asthma rates in Third World countries, where people are living more outside, we have are much, much lower than they here in the country. But because I have a couple things I wanted to address real quickly, let me ask if the guest has ever heard of a product called Sparfill. I've been in a home in Longboat Key, Florida. The electric bill was extremely low to keep it heated or cools off. It's Styrofoam-permeated concrete that is extremely fire resistant, easy to work with. I've been in a beautiful home down in Longboat Key, and they built homes in upstate New York out of this product.
 
 [02:33:10] Art Bell:  
-All right, caller, one thing at a time. First of all, the technology you talked about that cleans air. What is this? What's
+All right, caller, one thing at a time. First of all,
+
+[02:33:12] Caller 14:  
+Okay.
+
+[02:33:13] Art Bell:  
+The technology you talked about
+
+[02:33:15] Caller 14:  
+Yeah.
+
+[02:33:15] Art Bell:  
+That cleans air. What is this? What's it called?
 
 [02:33:17] Caller 14:  
-Absolutely, we have duplicated. Just
+Absolutely, we have duplicated the-
 
 [02:33:19] Art Bell:  
-No, no, no, no. What is the technology, sir?
+Just- no, no, no, no. What is the technology, sir?
 
 [02:33:22] Caller 14:  
 It's ionization and oxidization. Exactly what happens outside.

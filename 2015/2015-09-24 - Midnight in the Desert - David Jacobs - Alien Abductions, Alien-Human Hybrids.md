@@ -182,7 +182,7 @@ Well, basically, they all say the same thing in terms of procedures that are don
 And it usually involves sperm and eggs with the respective sex.
 
 [00:30:34] David Jacobs:  
-Yeah, we've known this since the very very beginning of our knowledge of abductions in the Antônio Villas-Boas case in Brazil of 1957, the guy who was abducted said that he was forced to have sexual intercourse with a human-looking female, and he couldn't control himself. He just had to do that, and then she allegedly-I'm not sure of this-but she allegedly pointed to her body and then pointed up, and he said that he felt like he was being used as a stallion to improve their stock.
+They- yeah, we've known this since the very very beginning of our knowledge of abductions in the Antônio Villas-Boas case in Brazil of 1957, the guy who was abducted said that he was forced to have sexual intercourse with a human-looking female, and he couldn't control himself. He just had to do that, and then she allegedly-I'm not sure of this-but she allegedly pointed to her body and then pointed up, and he said that he felt like he was being used as a stallion to improve their stock.
 
 [00:31:13] Art Bell:  
 Hmm.
@@ -483,7 +483,13 @@ If it was for nothing, right? That brings me to another point. Time. How old are
 Okay, well I'm going to try to back up and try to, for example, have you? Do you have any proof, or have you seen hubrids control the thoughts of others?
 
 [01:00:22] David Jacobs:  
-Oh yes, yeah. No, I have accounts of that. Yeah, I have simple accounts of that in the book. For example, now I'm going to say something crazy. Everything else I said wasn't crazy. Now I'm going to say something crazy.
+Oh yes, yeah. No, I have accounts of that.
+
+[01:00:24] Art Bell:  
+You have?
+
+[01:00:26] David Jacobs:  
+Yeah, I have simple accounts of that in the book. For example, now I'm going to say something crazy. Everything else I said wasn't crazy. Now I'm going to say something crazy.
 
 [01:00:38] Art Bell:  
 Okay.

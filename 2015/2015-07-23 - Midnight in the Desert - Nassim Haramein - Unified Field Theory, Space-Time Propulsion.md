@@ -134,7 +134,13 @@ Right. Actually, you know, it's a really, really good question that hasn't been 
 That's fascinating. All right. Well, normally my idea of a wormhole was a sun that collapses, right, and creates this monster of a wormhole.
 
 [00:22:22] Nassim Haramein:  
-Yeah, this monster of a black hole that may generate wormholes.
+Yeah, this monster of a black hole that-
+
+[00:22:25] Art Bell:  
+Black hole, I'm sorry, yes.
+
+[00:22:25] Nassim Haramein:  
+That may generate wormholes. Yeah.
 
 [00:22:27] Art Bell:  
 I'm sorry. Yes, a black hole, and then you could have wormholes.
@@ -654,10 +660,16 @@ That's right.
 Are you aware-
 
 [01:18:22] Nassim Haramein:  
-Spinning electromagnetic fields.
+Spinning electromagnetic fields. Yeah.
 
 [01:18:23] Art Bell:  
-That's right. You're aware of those stories, right?
+That's right.
+
+[01:18:24] Nassim Haramein:  
+Correct.
+
+[01:18:24] Art Bell:  
+You're aware of those stories, right?
 
 [01:18:26] Nassim Haramein:  
 Absolutely.

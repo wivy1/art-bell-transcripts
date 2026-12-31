@@ -1220,10 +1220,7 @@ A danger to the president?
 Big time, sir.
 
 [01:18:22] Caller 11 (Tom):  
-So how is it that he does it a second time?
-
-[01:18:27] Caller 11 (Tom):  
-There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there.
+So how is it that he does it a second time? There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there. It's got to be amazing.
 
 [01:18:41] Art Bell:  
 That's incredible. That's incredible. That's right. I had forgotten entirely about that story, and I sort of laughed it off at the time. But he said that that he was he could make himself invisible.

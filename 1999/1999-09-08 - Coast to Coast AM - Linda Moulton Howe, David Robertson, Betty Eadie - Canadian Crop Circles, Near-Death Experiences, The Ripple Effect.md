@@ -2097,20 +2097,20 @@ Oh, it's that easy.
 [03:11:05] Betty Eadie:  
 It's very easy. We make it complex.
 
-[03:11:08] Caller 6:  
+[03:11:07] Caller 6:  
+Right.
+
+[03:11:08] Betty Eadie:  
 We make it very complex.
 
-[03:11:09] Art Bell:  
-All right.
-
-[03:11:10] Caller 6:  
+[03:11:08] Caller 6:  
 Thank you very much.
 
 [03:11:10] Art Bell:  
-All right.
+All right. Thank you, ma'am.
 
 [03:11:10] Caller 6:  
-Thanks for letting her go this far.
+Art, thanks for letting her go this far.
 
 [03:11:12] Art Bell:  
 You bet.
@@ -2119,7 +2119,13 @@ You bet.
 With us.
 
 [03:11:13] Art Bell:  
-Sure. Sure. West of the Rockies, you're on the air with Betty Eadie. Hi.
+Sure.
+
+[03:11:14] Caller 6:  
+Bye-by-
+
+[03:11:14] Art Bell:  
+Sure. West of the Rockies, you're on the air with Betty Eadie. Hi.
 
 [03:11:18] Caller 7:  
 Hi. Hello.

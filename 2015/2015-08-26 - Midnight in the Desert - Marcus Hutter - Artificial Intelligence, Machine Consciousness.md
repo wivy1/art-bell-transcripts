@@ -316,10 +316,22 @@ Right.
 And then we came up with the heliocentric model. Oh, if you put the sun in the middle, and we allow for ellipses, then everything is easy. All planets are just ellipses around the sun. It's a much easier explanation of our observations compared to the geocentric model. And indeed, this simpler model also then makes much better predictions, like you could predict, you know, the further planets out there based on distortions of the ellipses.
 
 [00:37:52] Art Bell:  
-Okay, I'm still not understanding the aspect of compression, and maybe you just explained it to me and it went right past me. Okay, I understand.
+Okay, I'm still not understanding the aspect of compression, and-
+
+[00:37:58] Marcus Hutter:  
+Um, ok-
+
+[00:37:58] Art Bell:  
+Maybe you just explained it to me and it went right past me.
+
+[00:38:02] Marcus Hutter:  
+Okay.
+
+[00:38:02] Art Bell:  
+I understand.
 
 [00:38:03] Marcus Hutter:  
-I do it. Try once more.
+I give you- I do it one- try once more.
 
 [00:38:05] Art Bell:  
 Okay.
@@ -562,10 +574,10 @@ Sure.
 Your 30,000 deaths per year autonomous car driving. Maybe we reduce it to 10,000 just to pick out some number, right? And if that's the case, although now we have sort of machines killing 10,000 people per year, it's the rational thing to do. It's still better than humans killing 30,000 people per year in car accidents, right?
 
 [00:57:56] Art Bell:  
-Sure, sure.
+Sure, sure. Well, all right.
 
-[00:57:59] Marcus Hutter:  
-Well, all right. Of course, we always have to consider the long-term danger, right? I mean, sort of like with nuclear power plants, right? You know, although you know they have the highest safety standards, some things can go wrong, and you have to plan for this worst case scenario, like we do for humans, right? I mean, you can have a president who suddenly becomes insane, right, and tries to press the button. That's the reason why multiple people have to, I think, as far as I know, have to agree to that. So we need, of course, extreme safety measures for extremely dangerous things, like we need when humans are in control.
+[00:58:02] Marcus Hutter:  
+Of course, we always have to consider the long-term danger, right? I mean, sort of like with nuclear power plants, right? You know, although you know they have the highest safety standards, some things can go wrong, and you have to plan for this worst case scenario, like we do for humans, right? I mean, you can have a president who suddenly becomes insane, right, and tries to press the button. That's the reason why multiple people have to, I think, as far as I know, have to agree to that. So we need, of course, extreme safety measures for extremely dangerous things, like we need when humans are in control.
 
 [00:58:39] Art Bell:  
 Do we have machines that are capable of making decisions at those kinds of levels yet? I think not. Right? Or we, we, we wouldn't-
@@ -658,16 +670,28 @@ I'm so sorry. Before you can continue, can I add one more thing?
 Sure.
 
 [01:06:13] Marcus Hutter:  
-I don't think the solution is to stop AI research because if you do it, then others, say Chinese or other countries, will continue to, or it will go underground.
+I don't think the solution is to stop AI research because if you do it, then others, say Chinese or other countries,
+
+[01:06:22] Art Bell:  
+Oh, absolutely.
+
+[01:06:23] Marcus Hutter:  
+Will continue to- or it will go underground.
 
 [01:06:25] Art Bell:  
 Absolutely.
 
 [01:06:25] Marcus Hutter:  
-More dangerous. So maybe one could slow it down, make more control mechanisms, and eventually we will have ethics committees looking over AI research and checking, you know, the danger in these things.
+Which is more dangerous. So maybe one could slow it down, make more control mechanisms, and eventually we will have ethics committees looking over AI research and checking, you know, the danger in these things.
 
 [01:06:42] Art Bell:  
-That'd be wonderful. It will also, yeah, but we will also have black budget stuff going on behind the scenes that nobody knows anything about because we always do. Now, I guess I want to ask a little bit about the possibility of a human mind or a machine, I guess, getting to the point where a human mind could be uploaded or downloaded, however you want to think about it, into a very large or very compressed for you, professor, data center and the brain itself successfully transferred.
+That'd be wonderful.
+
+[01:06:43] Marcus Hutter:  
+But it will come eventually, right? You cannot prevent it.
+
+[01:06:43] Art Bell:  
+And also- yeah, but we will also have black budget stuff going on behind the scenes that nobody knows anything about because we always do. Now, I guess I want to ask a little bit about the possibility of a human mind or a machine, I guess, getting to the point where a human mind could be uploaded or downloaded, however you want to think about it, into a very large or very compressed for you, professor, data center and the brain itself successfully transferred.
 
 [01:07:31] Marcus Hutter:  
 Yeah, that's the movie Transcendence was about that.
@@ -772,7 +796,7 @@ Oh, I mean, I don't know Hawking personally, but I would bet that he would be ve
 No, I didn't say anything.
 
 [01:21:17] Marcus Hutter:  
-He would prefer that to a new human body,
+And possibly he would even prefer that to a new human body.
 
 [01:21:19] Art Bell:  
 Professor. I did not say anything about a robot body. I am going to assume that eventually we're going to get a machine or a computer, whatever, that will be able to store the contents of human brain, and I'm sure we'll get there before we'll get to the robot body. I could be wrong, but could he, I guess, subsist or even thrive at a pure intellectual level?
@@ -1069,7 +1093,13 @@ Well, again, young lady, you're speaking to a man who believes the soul is not a
 I know, I know, I understand that, but this is just my point of view.
 
 [01:50:08] Marcus Hutter:  
-No, no, even if the soul doesn't exist, I think I forgot your name. You have a point here, and it is most likely not that it is a little bit too naive to think that the programmer yeah does the final touch in sort of whether the system becomes benign or malicious. It's like sort of we build a knife right, and the knife can be used for something good or bad. And the factory, I mean, there are many scenarios, but one scenario is that the factory produces a rather neutral robot, and then it can be used for good or used for bad by the customer. It's less so. It's less likely that the company will design bad robots or good robots. That's sort of the good old-fashioned AI approach, which probably will not succeed. The more modern machine learning approach will be that you create a blank baby, and then you raise this robot baby to become what you want it to be, and then of course you have to be careful that we raise it in an appropriate way.
+No, no,
+
+[01:50:09] Caller 5 (Zoe):  
+Thank you for the call.
+
+[01:50:09] Marcus Hutter:  
+Even if the soul doesn't exist, I think I forgot your name. You have a point here, and it is most likely not that it is a little bit too naive to think that the programmer yeah does the final touch in sort of whether the system becomes benign or malicious. It's like sort of we build a knife right, and the knife can be used for something good or bad. And the factory, I mean, there are many scenarios, but one scenario is that the factory produces a rather neutral robot, and then it can be used for good or used for bad by the customer. It's less so. It's less likely that the company will design bad robots or good robots. That's sort of the good old-fashioned AI approach, which probably will not succeed. The more modern machine learning approach will be that you create a blank baby, and then you raise this robot baby to become what you want it to be, and then of course you have to be careful that we raise it in an appropriate way.
 
 [01:51:10] Art Bell:  
 Okay, all right, ma'am, I've got to leave you. I'm sorry. Thank you for the question, Zoe. It's good. Professor Marcus Hutter is my guest, world class AI. He's coming to us from Australia, and we're discussing a lot of aspects of this very, very interesting stuff. Professor, you know what a torrent is, right? In the world of downloading?
@@ -1123,7 +1153,13 @@ Okay. So well, with the privacy question, I think privacy goes down the drain in
 So eventually, Professor, the United States might as well amend the Constitution and remove the Fourth Amendment because it simply could not be enforced any longer. At a point soon to come,
 
 [01:55:25] Marcus Hutter:  
-Enforce. There's no will to enforce it, so people are happy with the surveillance, and they buy the security argument. And you know, they do. Let's stay in the real world. You know, at some point, you will have everywhere surveillance cameras, except maybe in the toilet in the bedroom. But ultimately, all crime will be performed there, and then we will have it there too. And similar argument then holds for the virtual society. You know, maybe I may be wrong. Maybe there's a rethinking at some point, and there's mass outcry that we need more privacy, and we will return to it. And technologically, it would be possible.
+Enforce. There's no will to enforce it, so people are happy with the surveillance, and they buy the security argument. And you know,
+
+[01:55:35] Art Bell:  
+They do.
+
+[01:55:36] Marcus Hutter:  
+Let's stay in the real world. You know, at some point, you will have everywhere surveillance cameras, except maybe in the toilet in the bedroom. But ultimately, all crime will be performed there, and then we will have it there too. And similar argument then holds for the virtual society. You know, maybe I may be wrong. Maybe there's a rethinking at some point, and there's mass outcry that we need more privacy, and we will return to it. And technologically, it would be possible.
 
 [01:56:05] Art Bell:  
 Haven't seen any signs of that outcry yet.
@@ -1193,7 +1229,13 @@ Well, I'm in Southern Canberra, the same city Professor Hutter is from in Woden 
 All the way around the world and back.
 
 [02:04:07] Caller 7 (Blackthorne):  
-Yep, that's right. Okay. Hey, Art. Hey, Art. Thinking of you, Ben's family, and may Ben be at peace.
+Yep, that's right.
+
+[02:04:08] Art Bell:  
+Okay.
+
+[02:04:09] Caller 7 (Blackthorne):  
+Hey, Art. Hey, Art. Thinking of you, Ben's family, and may Ben be at peace.
 
 [02:04:14] Art Bell:  
 Thank you,

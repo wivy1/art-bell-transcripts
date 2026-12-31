@@ -1072,7 +1072,7 @@ I'm in Michigan.
 Michigan, all right.
 
 [01:33:57] Caller 3:  
-I'm the guy that's into the contrail photo art with Jupiter Minus. Did you happen to get that?
+Hey, I'm the guy that sent you the contrail photo, Art, with Jupiter Minus. Did you happen to get that yet?
 
 [01:34:01] Art Bell:  
 Yes, I did.
@@ -1081,10 +1081,16 @@ Yes, I did.
 Anything worthwhile?
 
 [01:34:03] Art Bell:  
-Oh yes. Hang in there. It's in the pile.
+Oh yes.
+
+[01:34:04] Caller 3:  
+Okay.
+
+[01:34:04] Art Bell:  
+Hang in there. It's in the pile.
 
 [01:34:05] Caller 3:  
-It's in the pile. It's the one that says "open before Michigan trip."
+Yeah, it's in the pile. It's the one that says "open before Michigan trip."
 
 [01:34:08] Art Bell:  
 I know. I've got it. I've got it.

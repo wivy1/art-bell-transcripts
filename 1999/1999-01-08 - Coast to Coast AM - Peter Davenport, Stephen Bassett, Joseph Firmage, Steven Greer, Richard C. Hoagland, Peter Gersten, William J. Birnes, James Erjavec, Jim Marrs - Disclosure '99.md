@@ -739,7 +739,7 @@ I think that's very unfortunate. I don't think there's any reason to put those s
 Richard, you might like to know. I don't know whether you caught the show with Michael Theroux or not.
 
 [01:30:58] Richard C. Hoagland:  
-Part of it the other night.
+I caught part of it the other night.
 
 [01:30:59] Art Bell:  
 He has been at times a detractor of yours, but even he agreed that the government and science is plowing ahead without regard in these kinds of projects for the American public, health or otherwise.

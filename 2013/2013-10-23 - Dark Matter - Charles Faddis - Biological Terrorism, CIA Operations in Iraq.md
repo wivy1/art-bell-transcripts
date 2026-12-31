@@ -185,7 +185,19 @@ Wow, and in the course of doing what you're doing, which is collecting intellige
 Were you actually asked to chase cows?
 
 [00:34:15] Charles Faddis:  
-Well, no. The guy that was talking to me was telling me this. The source. I see. He was telling me that I should go have our people go to Syria and find the cows. He was obviously he believed that. I don't think he was deliberately lying. I think he was just crazy. To the best of my knowledge, what happened was that Saddam Hussein did something that would only happen in a place like Iraq in the Middle East, which is he made a decision that he was in fact going to disarm because he wanted to get rid of UN sanctions. He wanted to get rid of UN sanctions, by the way, so that once the UN was gone, he could reconstitute his programs. And then he simultaneously lied, basically to all of his own people and everybody in neighboring countries, telling them that he was lying to the UN. So he got rid of the weapons, but then told his people, own people, including his most senior officers, many of whom with which with whom we met, that this was a lie and that they were all still in hidden bunkers. This is the kind of twisted logic that goes on the Middle East. Obviously, his rationale was: I need to disarm to get out from under UN sanctions. But if my own people actually believe that, I am likely to be dead tomorrow and deposed. It is necessary that they and the Iranians and everybody around me believe that I am doing what I have always done and that I have these weapons hidden away somewhere. You would have thought at some point he would have figured out that this is kind of signing your own death warrant. But apparently, that never dawned on him. Anyway, to the best of my knowledge, there was no, there really were no weapons of mass destruction in Iraq. When we went in afterward, and eventually we found some stores of old chemical munitions, mostly stuff that the Iraqis didn't even realize they still had.
+Well, no. The guy that was talking to me was telling me this. The source.
+
+[00:34:20] Art Bell:  
+I see.
+
+[00:34:20] Charles Faddis:  
+He was telling me that I should go have our people go to Syria and find the cows.
+
+[00:34:25] Art Bell:  
+Uh-huh.
+
+[00:34:26] Charles Faddis:  
+He was obviously he believed that. I don't think he was deliberately lying. I think he was just crazy. To the best of my knowledge, what happened was that Saddam Hussein did something that would only happen in a place like Iraq in the Middle East, which is he made a decision that he was in fact going to disarm because he wanted to get rid of UN sanctions. He wanted to get rid of UN sanctions, by the way, so that once the UN was gone, he could reconstitute his programs. And then he simultaneously lied, basically to all of his own people and everybody in neighboring countries, telling them that he was lying to the UN. So he got rid of the weapons, but then told his people, own people, including his most senior officers, many of whom with which with whom we met, that this was a lie and that they were all still in hidden bunkers. This is the kind of twisted logic that goes on the Middle East. Obviously, his rationale was: I need to disarm to get out from under UN sanctions. But if my own people actually believe that, I am likely to be dead tomorrow and deposed. It is necessary that they and the Iranians and everybody around me believe that I am doing what I have always done and that I have these weapons hidden away somewhere. You would have thought at some point he would have figured out that this is kind of signing your own death warrant. But apparently, that never dawned on him. Anyway, to the best of my knowledge, there was no, there really were no weapons of mass destruction in Iraq. When we went in afterward, and eventually we found some stores of old chemical munitions, mostly stuff that the Iraqis didn't even realize they still had.
 
 [00:36:13] Art Bell:  
 All right. Well, of course, we prosecuted that war based on the premise that weapons of mass destruction were indeed there.
@@ -647,7 +659,7 @@ You know, I know that there are a lot of people that are going to be, if you're 
 That's right. So isolation plus survival. In other words, you've got to eat. You've got to have water.
 
 [01:43:12] Charles Faddis:  
-So whatever your
+So whatever your basic neces-
 
 [01:43:13] Art Bell:  
 And you've got to be isolated.
@@ -1358,7 +1370,13 @@ Your input. Come to us before we are forced to come to you by quickly calling 85
 All right, Charles Faddis is my guest, and again, he's got a book that you're going to want. I know I want it, and we'll have it shortly. It's called Kaffa, and I recommend you get to it quickly. It's obviously going to be a bestseller. It's about a biological attack on the United States, and he would be one to write this fiction, and it is fiction. Unfortunately, very likely to be reality. So buy it quickly. California brings Matt. Matt, you're on the air with Charles. Hi.
 
 [03:23:05] Caller 10 (Matt):  
-Hi. Good evening, people. Thank you for the show. It's excellent tonight. With the recent passing of one of my favorite authors, Tom Clancy, I was wondering if Charles was familiar with his work, and he seemed to have a keen insight into the intelligence community, I just wondered if he could comment on that.
+Hi. Good evening, people. Thank you for the show. It's excellent tonight.
+
+[03:23:09] Art Bell:  
+Thank you.
+
+[03:23:10] Caller 10 (Matt):  
+With the recent passing of one of my favorite authors, Tom Clancy, I was wondering if Charles was familiar with his work, and he seemed to have a keen insight into the intelligence community, I just wondered if he could comment on that.
 
 [03:23:25] Charles Faddis:  
 Yeah, I think I mean obviously Tom Clancy is a great author, and one of the things he's known for is his research. I mean, he did his homework and talked to a lot of people, and he got pretty much everything right. So, I mean, that that realism that was that that apparent realism was accurate.

@@ -1349,7 +1349,13 @@ And I wish I'd known, you know. But of course, would anybody have done anything 
 Okay, how much information did you have about the incident itself?
 
 [01:16:19] Clif High:  
-We had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
+We had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largish cloud over Washington, New York area, and another one over Vegas.
+
+[01:16:38] Art Bell:  
+That's-
+
+[01:16:38] Clif High:  
+Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
 
 [01:16:47] Art Bell:  
 Okay, with with the with the Princeton information, they actually graph the noise. You know, if you've ever seen an oscilloscope, for example, graphing a noise floor, they graph the noise floor of the normal random nature of the computers that they've got planted out around the world.
@@ -2630,7 +2636,13 @@ Probably,
 Yeah,
 
 [02:42:34] George Ure:  
-Yeah. But we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
+Yeah. But we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outputs, we got issues like terrorism and
+
+[02:42:51] Art Bell:  
+Oh yeah.
+
+[02:42:52] George Ure:  
+How far does a dollar fall?
 
 [02:42:53] Art Bell:  
 No, I'm with you all the way. Look, we're out of program. You two been absolutely fascinating.

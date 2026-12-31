@@ -800,7 +800,19 @@ The more successful an executive is, the more ESP he's using.
 Got that. But I mean,
 
 [01:34:58] Russell Targ:  
-For example, if the executive is waiting for all the answers before he makes a decision, well, that's something that the mail clerk could do. If you give the mail clerk every answer, then he can make a decision. It's the executive who needs the least information who will be the most successful.
+For example, if the executive is waiting for all the answers
+
+[01:35:03] Art Bell:  
+Mm.
+
+[01:35:04] Russell Targ:  
+before he makes a decision, well, that's something that the mail clerk could do. If you give
+
+[01:35:09] Art Bell:  
+Mm.
+
+[01:35:10] Russell Targ:  
+the mail clerk every answer, then he can make a decision. It's the executive who needs the least information who will be the most successful.
 
 [01:35:18] Art Bell:  
 Well, I've got all that. What I guess I'm asking is what's the difference between those who are unconsciously using this power, or this ability, and those who are not subconsciously using it or using it incorrectly.
@@ -1628,7 +1640,7 @@ That's actually not known. That's a good question. In the voodoo hexing, general
 That's kind of nice to hear, in a way, since I don't want to believe in those things. Then maybe I'm safe. But yeah, very interesting, wonderful show, you guys. Thank you so very much.
 
 [02:50:13] Art Bell:  
-Thank you very much. Your book again is "Limitless Mind: A Guide to Remote Viewing and Transformation of Consciousness." Now that's available, Russell.
+Thank you very much. Your book again is "Limitless Mind: A Guide to Remote Viewing and Transformation of Consciousness." Now that's available, Russell, I take it?
 
 [02:50:24] Russell Targ:  
 Available at bookstores everywhere and at `amazon.com`. And we teach people in detail how to do remote viewing in "Limitless Mind."

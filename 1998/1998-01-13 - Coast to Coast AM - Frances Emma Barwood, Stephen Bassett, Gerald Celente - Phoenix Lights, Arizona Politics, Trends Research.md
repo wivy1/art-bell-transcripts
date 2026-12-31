@@ -1058,7 +1058,7 @@ What I'm suggesting is, are they doing it as a precaution? And if so, as a preca
 I don't know.
 
 [01:47:41] Gerald Celente:  
-So to me, that was a very significant measure, and also it was a very significant measure in that all of a sudden the term weapons of mass destruction is now making the headlines. So I think there's a lot to be concerned about, and as far as what we can do, you see, I actually believe that this whole movement of so-called spirituality is really the search among people in trying to understand what our divine purposes and trying to reach a higher consciousness, with the understanding that we are not accidental glitches in an uncaring universe, and that we all have a purpose individually and collectively, and with people trying to change the their inner worlds for the better, the outer world will change for the better as well, and that's what I really believe. So it's what each of us do in order to improve ourselves, and then bringing that to the outside is what's going to bring the change.
+So to me, that was a very significant measure, and also it was a very significant measure in that all of a sudden the term weapons of mass destruction is now making the headlines. So I think there's a lot to be concerned about, and as far as what we can do, you see, I actually believe that this whole movement of so-called spirituality is really the search among people in trying to understand what our divine purpose is and trying to reach a higher consciousness, with the understanding that we are not accidental glitches in an uncaring universe, and that we all have a purpose individually and collectively, and with people trying to change the their inner worlds for the better, the outer world will change for the better as well, and that's what I really believe. So it's what each of us do in order to improve ourselves, and then bringing that to the outside is what's going to bring the change.
 
 [01:48:49] Art Bell:  
 Well, what do you make of this move toward a more spiritual nature in people?
@@ -1100,7 +1100,7 @@ And I stopped the car on the top of the bridge, and of course, you know this is 
 My God, it sounds just like what I saw.
 
 [01:52:54] Gerald Celente:  
-And at the same time, the bridge authority saw me stopped up there, and a guy came up in a truck and started screaming at me, "You know, get back in your car." And I said, "Look at that." And he said, "Don't be stupid. Those are helicopters flying in formation. Get back in your car." I turned around as I took one step, I stopped and I yelled out back to him. They're not making any noise. It's totally silent. Well, the next day when we got off the other end of the bridge, there were about 15 cars stopped also watching it. And the next day in the news, you know, virtually thousands of people saw it.
+And at the same time, the bridge authority saw me stopped up there, and a guy came up in a truck and started screaming at me, "You know, get back in your car." And I said, "Look at that." And he said, "Don't be stupid. Those are helicopters flying in formation. Get back in your car." I turned around, and as I took one step, I stopped and I yelled out back to him. They're not making any noise. It's totally silent. Well, the next day when we got off the other end of the bridge, there were about 15 cars stopped also watching it. And the next day in the news, you know, virtually thousands of people saw it.
 
 [01:53:36] Art Bell:  
 Yep.

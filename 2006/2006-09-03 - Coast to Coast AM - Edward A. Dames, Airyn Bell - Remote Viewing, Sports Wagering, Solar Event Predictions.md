@@ -797,10 +797,16 @@ You know, you got to retire sometime. I mean, I'm obligated to a certain degree 
 I know, but that's your job, Ed, to make people miserable. So, just give us a quick review of the dark side for a moment, if you would. These are things you predicted for years, and frankly, there are hints. A lot of them is starting to come true.
 
 [01:42:12] Edward A. Dames:  
-The two big ones are disease and solar flares. You have no. The fall migration is beginning to start in the northern hemisphere, and all those birds. There's a large percentage of birds in the world that are carrying the H5N1 virus, and they're about to spread it globally. And we think that it's kind of in the background, a back burner issue, but we're quite wrong. Watch what happens next. That's and that's just one form of disease because the- our immune systems are being suppressed by the environment, and that's and disease is going to run rampant like you've never seen before, and I don't mean just flu. So disease is going to be a very, very serious issue, and we're going to get caught by it too in the northern hemisphere, but not quite as much as in the south. But bird flu will catch everybody, and the solar flares. What I've called the kill shot is a series of extremely damaging solar flares that will start very, very soon, and what one of the things they will do minimally is dry up the heat. Heating Earth's atmosphere will start to desiccate wide areas of fresh water. Fresh water will dry up. Glaciers will melt. That's a big problem because you need water. You know, food ish. You can survive without food for longer than you can without water. But water wars will begin.
+The two big ones are disease and solar flares. You have no. The fall migration is beginning to start in the northern hemisphere, and all those birds. There's a large percentage of birds in the world that are carrying the H5N1 virus, and they're about to spread it globally. And we think that it's kind of in the background, a back burner issue, but we're quite wrong. Watch what happens next. That's and that's just one form of disease because the- our immune systems are being suppressed by the environment, and that's and disease is going to run rampant like you've never seen before, and I don't mean just flu. So disease is going to be a very, very serious issue, and we're going to get caught by it too in the northern hemisphere, but not quite as much as in the south. But bird flu will catch everybody, and the solar flares. What I've called the kill shot is a series of extremely damaging solar flares that will start very, very soon, and what one of the things they will do minimally is dry up the heat. Heating Earth's atmosphere will start to desiccate wide areas of fresh water. Fresh water will dry up. Glaciers will melt. That's a big problem because you need water. You know, food ish. You can survive without food for longer than you can without water.
+
+[01:43:36] Art Bell:  
+That's for sure.
+
+[01:43:36] Edward A. Dames:  
+But water wars will begin.
 
 [01:43:38] Art Bell:  
-Yeah, yeah.
+Yeah, yep.
 
 [01:43:39] Edward A. Dames:  
 Those two issues alone are enough to keep people busy and to avoid a Mad Max scenario. Because you're going to have to be. Many people are going to be in the position when all of a sudden food's cut off the cities, and there's only about a three-day food supply in most cities. To have to defend your home, are you prepared to kill marauders? Are you prepared to kill a marauder? How about you, New Age folks? Are you prepared to put a bullet or a knife in a marauder who's trying to not only take your food but perhaps rape your daughters and hurt your family?
@@ -905,7 +911,13 @@ In the next - for the rest of the year, I'll be in Ukraine most of the time, and
 All right, all right. Are the workshops already full, or do you want to promote them? I mean, you are a very good remote viewing teacher. Whatever anybody else thinks about anything else you say, you are a good teacher. So, are they full, or are there still spots left, or what?
 
 [01:51:45] Edward A. Dames:  
-Each is about half full, but there each is that will change quickly. Usually, does one September this month the 23rd and the 24th is the basic, in October the 21st and the 22nd that weekend is the advance, and there's both in Las Vegas. If someone is interest, if they're interested in them, the links to my websites are on. Lonehood put them on your homepage, and or you can go right to `learnrv.com` if you want. There's a toll-free number if you want to sign up for the workshops as well.
+Each is about half full, but there each is that will change quickly. Usually, does one September this month the 23rd and the 24th is the basic, in October the 21st and the 22nd that weekend is the advanced, and those are both in Las Vegas. If someone is inter- if they're interested in them, the links to my websites are on- Lex Lonehood put them on your homepage.
+
+[01:52:12] Art Bell:  
+Mm-hmm.
+
+[01:52:12] Edward A. Dames:  
+And, or you can go right to `learnrv.com` if you want. There's a toll-free number if you want to sign up for the workshops as well.
 
 [01:52:20] Art Bell:  
 Yeah, go ahead. What is it?

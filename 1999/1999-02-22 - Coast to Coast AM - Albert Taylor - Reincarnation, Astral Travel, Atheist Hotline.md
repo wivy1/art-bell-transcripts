@@ -43,7 +43,7 @@ You're kidding?
 No. It's.
 
 [00:07:12] Art Bell:  
-See, I was asking you-
+Gee, ask and you sh-
 
 [00:07:13] Albert Taylor:  
 I think it's going to be incredible.
@@ -616,7 +616,13 @@ So the A,
 Some people sleep all the way through.
 
 [00:33:21] Albert Taylor:  
-I would say, is an older soul, only because of the knowledge they've gained.
+I would say, is an older soul,
+
+[00:33:23] Art Bell:  
+Some-
+
+[00:33:23] Albert Taylor:  
+Only because of the knowledge they've gained.
 
 [00:33:26] Art Bell:  
 And some sleep all the way through.
@@ -2167,10 +2173,10 @@ Yeah, hi. This is John in Houston.
 Hello, John.
 
 [01:48:44] Albert Taylor:  
-Hello, John. Hello, John.
+Hello, John.
 
 [01:48:45] Caller 7 (John):  
-Hey. First of all, I like to say real quick that I've always thought that the life that we're living now is the death that we are afraid of in our past life. You kind of get what I'm saying? In our past life, we're afraid to die. It turned out it was this life that we're living now. See, that wasn't that bad. Now we're going to do it again and again.
+Hello. Hey. First of all, I like to say real quick that I've always thought that the life that we're living now is the death that we are afraid of in our past life. You kind of get what I'm saying? In our past life, we're afraid to die. It turned out it was this life that we're living now. See, that wasn't that bad. Now we're going to do it again and again.
 
 [01:49:05] Albert Taylor:  
 Interesting.
@@ -2299,7 +2305,7 @@ Hello, Jesse.
 Hello, Jesse.
 
 [01:56:19] Caller 9 (Jesse):  
-How you doing, Art Bell and the other gentleman? I wondered if you had a question about you know whether we have spirits and souls and stuff like that, and I wanted to give a Native American point of view on that.
+Hi. How you doing, Art Bell and the other gentleman? I wondered if you had a question about you know whether we have spirits and souls and stuff like that, and I wanted to give a Native American point of view on that.
 
 [01:56:31] Art Bell:  
 Wonderful. All right.
@@ -2329,7 +2335,13 @@ The soul is the pure entity of the creative force that goes through all things, 
 Right. Well, the same description can go for the astral form, which encases not only the etheric form or etheric body, but the subtle form also, and I think the mental body. So you may we may be talking about the same thing, just different words to describe it.
 
 [01:58:29] Caller 9 (Jesse):  
-Well, I agree. I agree. There's a lot of different belief systems out there. And Art Bell was asking, like, you know, or one gentleman asked, what was the purpose of our being here? What was the purpose of reincarnation? And the way he's explained to me, growing up as a child, that the purpose of our being here is because it's like a big school.
+Well, I agree. I agree. There's a lot of different belief systems out there. And Art Bell was asking, like, you know, or one gentleman asked, what was the purpose of our being here? What was the purpose of reincarnation?
+
+[01:58:40] Albert Taylor:  
+Mm-hmm.
+
+[01:58:40] Caller 9 (Jesse):  
+And the way he's explained to me, growing up as a child, that the purpose of our being here is because it's like a big school.
 
 [01:58:47] Albert Taylor:  
 Exactly.
@@ -2346,8 +2358,17 @@ And everybody's at a different level of existence.
 [01:58:52] Albert Taylor:  
 That's it.
 
+[01:58:52] Caller 9 (Jesse):  
+So, the whole-
+
 [01:58:52] Art Bell:  
-But my complaint, caller and Al, is that if it's a big school, and there's no consciousness, a continuation of consciousness from one life to the next, then how are we to apply lessons learned?
+But my complaint-
+
+[01:58:54] Caller 9 (Jesse):  
+What's that?
+
+[01:58:54] Art Bell:  
+My complaint, caller and Al, is that if it's a big school, and there's no consciousness, a continuation of consciousness from one life to the next, then how are we to apply lessons learned?
 
 [01:59:09] Albert Taylor:  
 Well, Art, you know, we you mentioned this before. Let me give you an example. You probably heard the story about the little girl who was watching her mother prepare a ham for cooking, and her mother lopped off all four corners of the ham before she put it in the pan. And the little girl said, "Mom, why do you do that?" She said, "I don't know. That's the way my mother taught me." So she went to her grandmother and she asked her grandmother, "Grandma, why do you lop off the corners of the ham before you cook it?" She says, "I don't know. That's the way my mother taught me." So she goes to her great grandmother and she asks, she says, "Why do you cut off the edges of the ham before you cook it?" And the great grandmother said, "Oh, you don't have to do that anymore. That's because the pans, the pots, used to be too small, but now they have bigger pots." So we do a lot of things that maybe we don't necessarily know why, and we can't say, "Well, I don't know why I'm doing this," or "Or is this because of a past life?" There may be subtle things working under the conscious layer, so to speak, or conscious awareness that motivates us to react or to take action in certain things that we may not be consciously aware of. That's how I believe reincarnation is. It works in the background. It's kind of like a conditioning, like Pavlov's dog. The dog doesn't know why it's drooling because the bell's going off. It hears that, but it doesn't exactly know why. That kind of thing.

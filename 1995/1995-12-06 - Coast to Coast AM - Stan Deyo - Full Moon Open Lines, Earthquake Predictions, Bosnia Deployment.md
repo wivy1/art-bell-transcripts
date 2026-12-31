@@ -209,7 +209,13 @@ I want to tell you one thing that I have seen, and the big one in California, th
 Well, these things are already occurring to some degree, ma'am. I'm going to have to run. Thank you very much. I have followed Mr. Scallion's predictions very carefully, with respect to Etna and Vesuvius, most specifically. You recall earlier in the year, those of you who listened earlier in the year, that he made very specific prophecy regarding Vesuvius and Etna, and both of them are rumbling and smoking and getting ready to go, according to scientists. They've got voluntary evacuation called for below Vesuvius right now. Etna's been shaken like crazy. There has been activity, recent volcanic activity in the Caribbean, that he predicted, and now this one is the big fax, as far as I'm concerned. He is obviously suggesting the large quake scenario is now underway. That's his belief, if I'm reading this correctly. And if you think I'm reading it incorrectly, you let me know. We'll do it again next hour. East of the Rockies, you're on the air.
 
 [00:33:23] Caller 4 (Tim):  
-Good morning, Art. Hi, Tim in Denver. How are you doing this morning?
+Good morning, Art.
+
+[00:33:24] Art Bell:  
+Hi.
+
+[00:33:24] Caller 4 (Tim):  
+Uh, Tim in Denver. How you doing this morning?
 
 [00:33:27] Art Bell:  
 Just fine, Tim.
@@ -273,6 +279,9 @@ Anyway, I just had a few comments to make. I was wondering what do you think abo
 
 [00:38:22] Art Bell:  
 Well, the people to ask would be in Alaska, and I asked them last night, and I got about 20 faxes after I went off the air, saying something is radically wrong with the weather here. Yeah, it's cold, cold, 20 degrees below, but they've got almost no snow on the ground.
+
+[00:38:42] Caller 5:  
+Hmm.
 
 [00:38:43] Art Bell:  
 What do I think? I think the weather is kind of screwed up.
@@ -474,6 +483,9 @@ No.
 
 [00:51:09] Caller 8:  
 Okay, just keep seeing you do a date on it.
+
+[00:51:11] Art Bell:  
+Uh-
 
 [00:51:11] Caller 8:  
 I heard some lady had called in earlier. In fact, I've been trying to get a hold of you since then.
@@ -1243,7 +1255,19 @@ Oh yes.
 Well, I think it's because the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. That's the difference.
 
 [01:37:57] Caller 21 (Charlie Liberal):  
-Let me say. Let me say. Lastly, on the quickening thing, you know something? I had one of my friend. One of my friends was listening to your show, and he became. He was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. Correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they cannot stop. Is that correct? Am I saying that?
+Let me say. Let me say, lastly, on the
+
+[01:37:58] Art Bell:  
+Lastly. Okay.
+
+[01:37:59] Caller 21 (Charlie Liberal):  
+Quickening thing,
+
+[01:38:00] Art Bell:  
+Yeah.
+
+[01:38:00] Caller 21 (Charlie Liberal):  
+You know something? I had one of my friend. One of my friends was listening to your show, and he became. He was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. Correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they cannot stop. Is that correct? Am I saying that?
 
 [01:38:31] Art Bell:  
 I think there is going to be a change. Do not translate that to mean I think it's going to be the end of the world. I haven't said that.
@@ -1261,7 +1285,19 @@ See, that's where I.
 Yes, yes. To answer your question, I believe that.
 
 [01:38:50] Caller 21 (Charlie Liberal):  
-I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other stuff, you know. You look at, there's going to be 3 million people in prison in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think you're a doomsayer.
+I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other stuff, you know. You look at, there's going to be 3 million people in prison in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that means that we're headed towards some calamity that we cannot be avoided. It's there,
+
+[01:39:15] Art Bell:  
+All right.
+
+[01:39:15] Caller 21 (Charlie Liberal):  
+But it can be avoided.
+
+[01:39:16] Art Bell:  
+All right.
+
+[01:39:17] Caller 21 (Charlie Liberal):  
+So I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
 Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes. Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
@@ -2090,8 +2126,14 @@ Sure.
 [02:10:59] Stan Deyo:  
 Now, something else in the last week has been happening on another image that I get from the Navy that is unusual. Well, to me, it is anyway. I've not seen it before. On your map, if you look at 90 degrees east latitude and 12 degrees south latitude. That's kind of in the middle of the Indian Ocean,
 
+[02:11:24] Art Bell:  
+Mm-hmm.
+
 [02:11:24] Stan Deyo:  
 in the middle of nowhere. A thing about oh, 60 miles in diameter, a circular thing, kind of like a yin yang symbol, developed around the 2nd, 1st or 2nd of December, and it's just a perfectly round, chase its tail type yin yang symbol that developed there, showing that the wave height in the middle of the Indian Ocean in that tight little circle had increased. Now, this is okay. I mean, a hurricane will generate a symbol like that, perhaps a little smaller, but it will generate a symbol,
+
+[02:11:57] Art Bell:  
+Mm-hmm.
 
 [02:11:58] Stan Deyo:  
 you know, a raised wave height. But this thing sat in one spot for three days and didn't move. It wasn't a hurricane, didn't get any hurricane reports or anything. It was just an upwelling of wave heights. Now, until I was talking to Tony, it hadn't dawned on me a long time ago, oh seventy nine or so. I remember reading about the smokers, you know, the deep sea vents that have superheated water gushing up through them.
@@ -2181,7 +2223,10 @@ Yeah. How do you react to that after what you've just seen? By the way.
 Well, I know something unusual is happening. I, as I say, it's so new a science or semi-science that we're doing here that I don't know what I'm seeing. That something unusual is happening, and most of it at the moment seems to be Indian Ocean toward Australia. Australia has a hotspot developing under it, so I just it's working.
 
 [02:17:35] Art Bell:  
-Stan, all I can tell you is things over here are brewing.
+Stan-
+
+[02:17:35] Stan Deyo:  
+All I can tell you is things over here are brewing.
 
 [02:17:36] Art Bell:  
 All right, Stan. Thank you, my friend. We'll check back with you, and we'll stay in close touch.
@@ -2373,7 +2418,7 @@ Well, yeah, I take with a large grain of salt anything he says.
 Oh man, you ought to take it with a whole salt mine. Thanks very much. Oh come on, I said it the day they announced it. If you believe we're going to be in Bosnia for one year, then I've got a rice paddy in Vietnam for you. I mean, come on. As it came out of the lips, you knew what it was. So did I. So does everybody. I don't even know why he bothers to say it. We'll be right back.
 
 [02:26:06] Art Bell:  
-Morning from the High Desert. Hi, everybody. I am Art Bell. Good to be here. It's the only place to be, I guess, huh? How you doing? You say you're a little concerned, Pookie. Yeah, me too. But life goes on, and you can't put up your hand and stop this kind of stuff if it's going to happen. So, case raw, I guess. West of the Rockies, you're on the air. Hello.
+Morning from the High Desert. Hi, everybody. I am Art Bell. Good to be here. It's the only place to be, I guess, huh? How you doing? You say you're a little concerned, Pookie. Yeah, me too. But life goes on, and you can't put up your hand and stop this kind of stuff if it's going to happen. So, que sera, I guess. West of the Rockies, you're on the air. Hello.
 
 [02:26:41] Caller 33:  
 Well, how do you do there, sir?
@@ -2763,10 +2808,10 @@ I believe she was, yes.
 Would that be considered payback also?
 
 [02:39:39] Art Bell:  
-Well, I do know that what's happening to Gingrich is pure political payback. Yeah.
+Well, I do know that what's happening to Gingrich is pure political payback. And, um-
 
 [02:39:44] Caller 39 (Radio Free America):  
-I'll talk to you later.
+Yeah. I'll talk to you later.
 
 [02:39:45] Art Bell:  
 Yeah, I'll see you later. There's no question about it. Pure political payback, and that one's been in the hopper for a long time. Gingrich, however, lately has been making it easier for them, and I do wish he'd quit doing that. You know, he's been making a pretty easy, simple target, good target. Shouldn't do that. Said he was going to lay low for a while. That is very unGingrich like. First-time caller line, you're on the air. Hi.
@@ -2811,7 +2856,13 @@ KENI in Anchorage, KFAR in Fairbanks, KINY in Juneau.
 Bottom of a steel boat with a lot of steel.
 
 [02:40:54] Art Bell:  
-KEX in Portland. KPNW in Eugene. KOMO in Seattle. Excellent. KGA in Spokane.
+KEX in Portland. KPNW in Eugene. KOMO in Seattle.
+
+[02:41:04] Caller 40:  
+Excellent.
+
+[02:41:04] Art Bell:  
+Um, KGA in Spokane.
 
 [02:41:08] Caller 40:  
 Want to make sure they all went up that far.

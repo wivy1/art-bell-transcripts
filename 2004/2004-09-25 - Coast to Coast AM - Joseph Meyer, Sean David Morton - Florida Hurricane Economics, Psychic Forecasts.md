@@ -436,13 +436,13 @@ This is the third one that has hit our county. You know, what are the odds of th
 And also, they've been trying to compute unsuccessfully, I might add, the odds of a hurricane hitting the exact same place. In other words, coming on shore at exactly the same place.
 
 [00:27:32] Caller 6 (Dan):  
-I know it.
+I know.
 
 [00:27:33] Art Bell:  
-There's something,
+It- there's something-
 
 [00:27:34] Caller 6 (Dan):  
-And you know, you got ice shelves the size of Rhode Island
+And you know, you got ice shelf the size of Rhode Island
 
 [00:27:38] Art Bell:  
 Breaking off.
@@ -1354,7 +1354,7 @@ I know, but again, to go back to the fact that Bush Senior viewed Saddam as basi
 Yes,
 
 [01:40:28] Art Bell:  
-And as bad and nasty and torturer as he was, he was that he stayed virtually was a stabilizing force. I can't understand what could have been so of such magnitude to cause a change in a decision of what happened big enough to cause the psychology to change and it worth being suddenly worth our going to war and then occupying an almost unoccupiable country.
+And as bad and nasty and torturer as he was, he was that. He sta- virtually was a stabilizing force. I can't understand what could have been so of such magnitude to cause a change in a decision of what happened big enough to cause the psychology to change and it worth being suddenly worth our going to war and then occupying an almost unoccupiable country.
 
 [01:40:56] Sean David Morton:  
 Right. I don't know. I mean, it's not these guys don't call me on the phone and tell me this stuff. You know, when they do call me, they give me like a coordinate. They ask me for certain information.
@@ -1522,16 +1522,10 @@ Yeah, it's going to come up around the inside edge this time in a clockwise fash
 So in a way, Sean, without being quite so graphic and direct, you agree with the people who say you know this is God shaking a finger at these areas that are being hit. I mean, that's kind of what you said.
 
 [02:00:37] Sean David Morton:  
-It's difficult to say because once again, I mean, you know, I'm not a person that gets up on the soapbox and you know and yells jeremiads at people, and you know you better be good, or God's going to punish you. I'm saying, I'm saying though, that these people, and every time I've been to Florida, and I'll say it again, I've said to people in Miami, I said, look, you living here, I think is nuts, and this is going to happen, and it's going to come, and it's going to take out a big chunk of this, and in at a future point in time, Florida's not there. There's a chain of islands. There's a landmass that is going to rise, and this is why Mount Pelee is a big trigger here. There's a landmass that I see rising off the southern coast of Florida, that at a point between now and about, and we're talking 10 years or so, but at a point between now and about 2015, I mean it happens over a period of time as this landmass rises. That landmass will be called New Atlantis, and Florida will eventually be a chain of islands. And the bottom line is, like I said, if you build your house next to a dragon, it shouldn't matter that the dragon is sleeping. And that with what is going to happen, with the hyperactivation of weather, with everything that you've been talking about, that I've been talking about, with what's been happening, those people, specifically Florida, New Orleans, and all along the South and North and South Carolina, which are natural floodplains, which are already at or about 3 feet below sea level, are going to, and you know, scientific fact, they are going to get inundated as the world water levels begin to rise. And from 1991 on, I had always felt that the East Coast and Florida and that entire area would be hit first, well before you had a lot of the catastrophes, say in the Midwest, or the earthquakes in California, or the eruption of Mount Rainier, you know, or any of the other things.
+It's difficult to say because once again, I mean, you know, I'm not a person that gets up on the soapbox and you know and yells jeremiads at people, and you know you better be good, or God's going to punish you. I'm saying, I'm saying though, that these people, and every time I've been to Florida, and I'll say it again, I've said to people in Miami, I said, look, you living here, I think is nuts, and this is going to happen, and it's going to come, and it's going to take out a big chunk of this, and in at a future point in time, Florida's not there. There's a chain of islands. There's a landmass that is going to rise, and this is why Mount Pelee is a big trigger here. There's a landmass that I see rising off the southern coast of Florida, that at a point between now and about, and we're talking 10 years or so, but at a point between now and about 2015, I mean it happens over a period of time as this landmass rises. That landmass will be called New Atlantis, and Florida will eventually be a chain of islands. And the bottom line is, like I said, if you build your house next to a dragon, it shouldn't matter that the dragon is sleeping. And that with what is going to happen, with the hyperactivation of weather, with everything that you've been talking about, that I've been talking about, with what's been happening, those people, specifically Florida, New Orleans, and all along the South and North and South Carolina, which are natural floodplains, which are already at or about 3 feet below sea level, are going to, and you know, scientific fact, they are going to get inundated as the world water levels begin to rise. And from 1991 on, I had always felt that the East Coast and Florida and that entire area would be hit first, well before you had a lot of the catastrophes, say in the Midwest, or the earthquakes in California, or the eruption of Mount Rainier, you know, or any of the other things that I see occurring in the timeline.
 
 [02:02:21] Art Bell:  
-You're saying,
-
-[02:02:22] Sean David Morton:  
-Yeah,
-
-[02:02:23] Art Bell:  
-You're saying it has begun.
+So you're saying it- yeah, you're saying it has begun.
 
 [02:02:25] Sean David Morton:  
 That this is the year. That right now, this is the warning year. That people will be given a chance, if if if anything, if God is waving his finger at people, what he is saying, you know, it's not the middle finger, I hope, but if he's waving his finger at people, he's saying, I'm giving you one year to prepare, and in that year, you better be thinking about buying possibly weapons to protect yourself, and groceries, and possibly gold as a form of barter.
@@ -2147,10 +2141,10 @@ And I'd always felt that the markets were going to hit a new high in approximate
 Yes.
 
 [02:48:49] Sean David Morton:  
-is actually great for the cycle. It actually it's actually buying us more time through the two thousand late two thousand five early two thousand.
+is actually great for the cycle. It actually- it's actually buying us more time through the two thousand- late 2005, early 2006 frame.
 
 [02:48:56] Art Bell:  
-I know you didn't get it right, but nevertheless, take a stab at where the market goes from here.
+Well, look, I know you didn't get it right, but nevertheless, take a stab at where the market goes from here.
 
 [02:49:02] Sean David Morton:  
 After Bush's re-election, and I think when the price of oil drops, and I think a few things will stabilize in the Middle East for a period of time. Once again, I'm bullish on the market until the fall of 2005. I think the market is a good investment. I also think that with interest rates going up, which is actually the sign of a recovering economy in some ways, I also think gold's going to be a very good investment. And I've never really recommended gold before this, but I think right now, if you get it because it's down a bit, but I would all bets are off after approximately October of 2005 because that is when all the political and economic cycles simply just hit a brick wall.
@@ -2213,7 +2207,19 @@ I wonder how far it'll go before we get that revolt.
 Well, it's we're close to it now, and I think and as I said, 2005 it begins by 2008, just as you would have the mark of the beast. Remember, for anything that's evil.
 
 [02:52:30] Art Bell:  
-Okay, listen. Okay, there's an end to everything. All right, there's an end to us right now, buddy. Thank you for being here.
+Okay, listen.
+
+[02:52:32] Sean David Morton:  
+Okay.
+
+[02:52:32] Art Bell:  
+There's an end to everything.
+
+[02:52:33] Sean David Morton:  
+All right.
+
+[02:52:33] Art Bell:  
+And there's an end to us right now, buddy. Thank you for being here.
 
 [02:52:36] Sean David Morton:  
 All right, and my prayers to everybody in Florida, and thank you, and God bless you. And I really appreciate our friendship over all these years, Art. Thank you, everybody.

@@ -197,13 +197,25 @@ Well, you know, it's funny. My one of the things that occurred, Lyndon Johnson, 
 Sort of, sort of, some areas.
 
 [00:24:42] Peter Gorman:  
-Yeah, we're going to go ahead and do that. And at the time, coming from a family of hawks, we all congratulated him mentally, or you know, congratulate each other as finally we're going to fight this war. But when he decided to leave Hanoi Harbor and the Ho Chi Minh Trail, unbombed, I know it was even for a kid. And this is not, I mean, whether or not me and or a couple of hundred million of, I mean, a couple of million of us who would go to Washington periodically were cowards is an entirely different issue. But I think we lost our stomach for it even as kids, saying, "This is not a war. This is not a war. There are two ways North Vietnamese troops are getting armed: Ho Chi Minh Trail and the Gulf of you know whatever is Haiphong Harbor,
+Yeah, we're going to go ahead and do that. And at the time, coming from a family of hawks, we all congratulated him mentally, or you know, congratulate each other as finally we're going to fight this war. But when he decided to leave Hanoi Harbor and the Ho Chi Minh Trail, unbombed, I know it was even for a kid. And this is not, I mean, whether or not me and or a couple of hundred million of, I mean, a couple of million of us who would go to Washington periodically were cowards is an entirely different issue. But I think we lost our stomach for it even as kids, saying, "This is not a war."
+
+[00:25:20] Art Bell:  
+Yeah.
+
+[00:25:21] Peter Gorman:  
+This is not a war. There are two ways North Vietnamese troops are getting armed:
+
+[00:25:26] Art Bell:  
+Yep.
+
+[00:25:27] Peter Gorman:  
+Ho Chi Minh Trail and the Gulf of, you know, whatever is Haiphong Harbor,
 
 [00:25:31] Art Bell:  
-Yes,
+Yep.
 
 [00:25:31] Peter Gorman:  
-And Hanoi Harbor. If you're not going to bomb those, you're not trying to win this war.
+I guess, and Hanoi Harbor. If you're not going to bomb those, you're not trying to win this war.
 
 [00:25:38] Art Bell:  
 That's right. If I could have strangled Johnson, I would have. I'm real serious.
@@ -422,16 +434,28 @@ My God, that's incredible.
 Not committing other crimes, but simply for the crime of doing it.
 
 [00:40:18] Art Bell:  
-Why has the- Why? Why has the price fallen like that?
+Why has the-
+
+[00:40:18] Peter Gorman:  
+I don't like it. I don't do it.
+
+[00:40:19] Art Bell:  
+Why? Why has the price fallen like that?
 
 [00:40:22] Peter Gorman:  
-Well, supply.
+Well-
+
+[00:40:23] Art Bell:  
+Supply?
+
+[00:40:23] Peter Gorman:  
+Well-
 
 [00:40:25] Art Bell:  
 It must be supply. I mean, everything's supply and demand.
 
-[00:40:28] Peter Gorman:  
-Again, I mean, do you get into conspiracy thing? What if you had a country like Bolivia, which looked horrible on the world map, and what if the World Bank said, "You guys, we're going to try to, you know, improve your agribusiness, and you know, we're going to push you to grow some legit crops and give you some means to grow crops, which Bolivia would love, and say, 'Great! Instead of producing so much cocaine, we're now going to produce these crops.' But if at the same time the World Bank said, in exchange, the U.S. can push as many crops into Bolivia without any restrictions on trade or any tariffs, well, the Bolivians can grow all the lettuce they want, and it's never going to make it to the U.S. as an export crop, and that's really what did happen. I mean, that was the condition to get the money from the World Bank. Bolivia now looks good, but it really, it's to maintain its place. It's lost whatever edge it might have had in growing crops that nobody else could grow economically because of tariffs. I mean, an export, et cetera. But once Bolivia had to swallow the bitter pill and say, "Okay, lose all your tariffs. We don't care." Suddenly, their local crops or Colombia's coffee. Same thing with Colombia's coffee. Same thing with Peru's bananas. All of them, you know, drop to zero. There is no agri crop. We can talk all we want about crop substitution, but if they can't protect with tariffs their crops, on you know, in terms of getting into a world market at a reasonable price, and we in turn can use government subsidized crops to flood their markets. We have really reduced them to like looking for anything they can produce that'll give them an edge. And you know, Peru and Bolivia obviously are growing coca leaf, and Colombia is refining it.
+[00:40:27] Peter Gorman:  
+Well, once again, I mean, do you get into conspiracy thing? What if you had a country like Bolivia, which looked horrible on the world map, and what if the World Bank said, "You guys, we're going to try to, you know, improve your agribusiness, and you know, we're going to push you to grow some legit crops and give you some means to grow crops, which Bolivia would love, and say, 'Great! Instead of producing so much cocaine, we're now going to produce these crops.' But if at the same time the World Bank said, in exchange, the U.S. can push as many crops into Bolivia without any restrictions on trade or any tariffs, well, the Bolivians can grow all the lettuce they want, and it's never going to make it to the U.S. as an export crop, and that's really what did happen. I mean, that was the condition to get the money from the World Bank. Bolivia now looks good, but it really, it's to maintain its place. It's lost whatever edge it might have had in growing crops that nobody else could grow economically because of tariffs. I mean, an export, et cetera. But once Bolivia had to swallow the bitter pill and say, "Okay, lose all your tariffs. We don't care." Suddenly, their local crops or Colombia's coffee. Same thing with Colombia's coffee. Same thing with Peru's bananas. All of them, you know, drop to zero. There is no agri crop. We can talk all we want about crop substitution, but if they can't protect with tariffs their crops, on you know, in terms of getting into a world market at a reasonable price, and we in turn can use government subsidized crops to flood their markets. We have really reduced them to like looking for anything they can produce that'll give them an edge. And you know, Peru and Bolivia obviously are growing coca leaf, and Colombia is refining it.
 
 [00:42:22] Art Bell:  
 Well, if the price of cocaine really has fallen, as you suggest, then that is even a bigger indication that the drug war is a complete failure. If anything, the federal officials would try and cite the unavailability or high price of drugs. It's certainly gone just the other way.
@@ -488,10 +512,16 @@ Wow.
 Yeah, I think my employers realize that answering the phone calls to people who are in the process of you know, I mean, their typical phone call might be, "Hello, is this Peter Gorman? Yes. Well, the police are here, and they're saying if I don't testify against my husband, they're taking my children. They do that?" It's been wearing on me for a while, and I think it wears on every anybody who's in the field. And I just have to be lucky enough to have some employers who understand. Like, get out of here, get fresh.
 
 [00:52:44] Art Bell:  
-Yeah, yeah. So you're ready for that. I mean, it's been that stressful.
+Yeah.
+
+[00:52:45] Peter Gorman:  
+Yeah.
+
+[00:52:45] Art Bell:  
+So you're ready for that. I mean, it's been that stressful.
 
 [00:52:47] Peter Gorman:  
-Waiting for it. You know, it's funny because of all the places where I can't involve myself in the drug war, it's in Peru, and that's where 90% of the dirty deeds are. But it's the one place because you know my mother-in-law lives there, my father-in-law.
+I've been waiting for it. You know, it's funny because of all the places where I can't involve myself in the drug war, it's in Peru, and that's where 90% of the dirty deeds are. But it's the one place because you know my mother-in-law lives there, my father-in-law.
 
 [00:53:05] Art Bell:  
 Oh, really?
@@ -572,7 +602,13 @@ No wait a minute. Wait a minute. We're at the bottom of the hour. This is a grea
 Peter Gorman is my guest. He's editor in chief of High Times magazine, and we're going to get phone lines open here in just a very few moments. So if you have a question for Peter, now would be a good time. Right, we're going to finish this story, and then we're going to go to the phones, Peter. So they scratched you, they put this stuff on you. You proceeded to sort of wet your pants and so forth, which I would too, not knowing what they had just given you. You know, maybe on your way toward a serious acid trip or something. Who knows? Or even worse. And what happened?
 
 [01:08:41] Peter Gorman:  
-Well, fifteen or so minutes later, I my heart started to beat fast and faster and faster, and I thought, okay, I'm going to explode, and this is all over, and I don't know how to undo this. And instead, 15 minutes later, when I my heartbeat was still fast but kind of leveled off, I was ecstatic and fell into sleep. I imagined that I was carried because I didn't walk to a hammock, and I woke up a couple of hours later and heard a conversation. Thought someone was on the in the platform hut with me, and in fact I was alone. And in fact, the conversation that I heard might have been 20 yards away, two people speaking at a normal voice, and it occurred to me I could hear everything. And suddenly I felt strong and I felt big. And actually, what had happened was I had been zapped with the most bioactive substance ever discovered on the planet.
+Well, fifteen or so minutes later, I my heart started to beat fast and faster and faster, and I thought, okay, I'm going to explode, and this is all over, and I don't know how to undo this. And instead, 15 minutes later, when I my heartbeat was still fast but kind of leveled off, I was ecstatic and fell into sleep. I imagined that I was carried because I didn't walk to a hammock, and I woke up a couple of hours later and heard a conversation. Thought someone was on the- in the platform hut with me.
+
+[01:09:13] Art Bell:  
+Right.
+
+[01:09:14] Peter Gorman:  
+And in fact I was alone. And in fact, the conversation that I heard might have been 20 yards away, two people speaking at a normal voice, and it occurred to me I could hear everything. And suddenly I felt strong and I felt big. And actually, what had happened was I had been zapped with the most bioactive substance ever discovered on the planet.
 
 [01:09:37] Art Bell:  
 What was it?
@@ -1850,13 +1886,19 @@ Great.
 You can go up there and actually see the live cam. And I would imagine beginning at about this time of the morning, we're going to begin getting live shots of Etna.
 
 [02:29:41] Caller 22:  
-Yeah, the reason why I called was because there's a web page called Eye on the World, and it has. If you
+Yeah, the reason why I called was because there's a web page called Eye on the World, and it has- If you-
 
 [02:29:48] Art Bell:  
-That'd be Lori Toye.
+That'd be Lori Toye's.
 
 [02:29:49] Caller 22:  
-No, no, no, no. Maybe it is, sir. But it's if you use your search engine, you go to Eye on the World, and then it has earthquakes and different categories. But anyway, if you go to the volcano page, there's a listing for current volcano volcanic activity.
+No, no, this-
+
+[02:29:50] Art Bell:  
+No?
+
+[02:29:50] Caller 22:  
+No, I- Maybe it is, sir, but it's- If you use your search engine, you go to Eye on the World, and then it has earthquakes and different categories. But anyway, if you go to the volcano page, there's a listing for current volcano volcanic activity.
 
 [02:30:06] Art Bell:  
 Yeah.

@@ -62,7 +62,7 @@ And one of the people that called them was Steve Bassett. Remember, we said on t
 Steve Bassett, America's only UFO lobbyist.
 
 [00:08:28] Richard C. Hoagland:  
-Longest call from Washington. He actually had incorporated some of this into a letter to John McCain because he's requesting a meeting with the senator to sit down and discuss NASA and UFOs and military security and cloistered, you know, black ops technology and a whole range of issues. And he used the Clarke quote and the Glenn quote to bolster the idea that something is going on, and the political part of this government needs to get with the system. They need to get with what's going on.
+UFO lobbyist called from Washington. He actually had incorporated some of this into a letter to John McCain because he's requesting a meeting with the senator to sit down and discuss NASA and UFOs and military security and cloistered, you know, black ops technology and a whole range of issues. And he used the Clarke quote and the Glenn quote to bolster the idea that something is going on, and the political part of this government needs to get with the system. They need to get with what's going on.
 
 [00:08:59] Art Bell:  
 So anyway, Bassett called the production company.

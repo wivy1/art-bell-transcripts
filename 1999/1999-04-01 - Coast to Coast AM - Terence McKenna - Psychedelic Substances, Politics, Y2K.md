@@ -744,7 +744,13 @@ Oh, is it the thing about the large numbers of contrails that people think are a
 Absolutely.
 
 [01:45:29] Terence McKenna:  
-Well, fortunately, I only know of this because I follow the internet. I haven't seen any contrails here. We got a photograph of a DEA helicopter where you could see the rivets on the sucker yesterday morning, but no contrails.
+Well, fortunately, I only know of this because I follow the internet. I haven't seen any contrails here. We got a photograph of a DEA helicopter where you could see the rivets on the sucker yesterday morning.
+
+[01:45:43] Caller 2 (Maureen):  
+Wow.
+
+[01:45:43] Terence McKenna:  
+But no contrails.
 
 [01:45:45] Caller 2 (Maureen):  
 Well-
@@ -810,7 +816,7 @@ Yeah, I don't hear him.
 Yup. See, so yell at us.
 
 [01:47:58] Caller 3:  
-Well, I want to thank you for the response on the email first, Art, because I, you know, I didn't expect to get one back so quick from you.
+Well, I wanted to thank you for the response on the email first, Art, because I, you know, I didn't expect to get one back so quick from you.
 
 [01:48:06] Art Bell:  
 Oh, with regard to?
@@ -1398,13 +1404,13 @@ Yes, Richard.
 I had a question for your guest. Does he think that due to the fact that the government's losing control of information through the internet and the cable news and everything that it's going to try to become more repressive in other ways, like in the drug enforcement and things like that?
 
 [02:33:53] Art Bell:  
-Well, the question is, the government is indeed to some degree losing control because of the internet. Things are happening the government, I'm sure, is not pleased with. That's a pretty good question in itself. They created the internet. Is the monster that they created now biting them in the butt or what, Terence? We lost Terence again.
+Well, the question is, the government is indeed to some degree losing control because of the internet. Things are happening the government, I'm sure, is not pleased with. That's a pretty good question in itself. They created the internet. Is the monster that they created now biting them in the butt or what? Terence? God, we lost Terence again.
 
 [02:34:18] Caller 11 (Richard):  
 Wow, I'm still here.
 
 [02:34:19] Art Bell:  
-How's Las Vegas?
+How's Las Vegas? Since I-
 
 [02:34:22] Caller 11 (Richard):  
 I haven't lost power yet.
@@ -1547,6 +1553,9 @@ Well, we're at the end of a 1,000-year period, and we're at the climax of the ag
 [02:40:55] Caller 13 (Eric):  
 It's incredible. I mean, I really see that this paradigm of thought is overtaking the old paradigm, and the old paradigm needs to firmly hold control. And I just think, just keep what we're doing, keep doing like with Art's show. Everything's gonna be all right.
 
+[02:41:14] Art Bell:  
+All right.
+
 [02:41:14] Terence McKenna:  
 Everything's gonna be all right.
 
@@ -1554,7 +1563,7 @@ Everything's gonna be all right.
 And that's not through rose-colored glasses either, Art.
 
 [02:41:18] Art Bell:  
-All right, I appreciate the call, sir.
+All right, I appreciate the call, sir. Thank you.
 
 [02:41:19] Caller 13 (Eric):  
 Okay, bye.
@@ -1791,7 +1800,7 @@ Go to a library.
 Right, but this involves 11 pages with color scans and stuff. I don't know if I can send that out that way.
 
 [02:56:19] Art Bell:  
-Well-
+Well, you-
 
 [02:56:19] Terence McKenna:  
 Well, actually, if you go to that website, my P.O. box is there too.
@@ -1803,7 +1812,7 @@ Oh, great. Okay.
 All right.
 
 [02:56:26] Caller 17 (John):  
-I'm not computer literate.
+Okay. I'm not computer literate.
 
 [02:56:27] Art Bell:  
 All right. Well, listen. I'll tell you what. We'll even do you another favor. Why don't you give out your P.O. box, Terence?

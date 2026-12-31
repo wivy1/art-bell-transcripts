@@ -390,6 +390,9 @@ Well, yeah.
 [00:24:12] Caller 4:  
 Exactly.
 
+[00:24:13] Art Bell:  
+You-
+
 [00:24:13] Caller 4:  
 Well, thank you for taking the call.
 
@@ -667,13 +670,13 @@ Okay.
 Confused about why we did it.
 
 [00:35:16] Caller 8 (Robert):  
-Now you you you said before why did we start the war?
+Now you said before why did we start the war?
 
 [00:35:20] Art Bell:  
 Now I puzzled about why. Why do you think?
 
 [00:35:22] Caller 8 (Robert):  
-No, no. You you said why did we start the war?
+No, no. You said why did we start the war?
 
 [00:35:24] Art Bell:  
 Well, yeah. Why?
@@ -838,7 +841,7 @@ But wait, wait a minute, sir, sir.
 Go ahead.
 
 [00:36:34] Art Bell:  
-There, there's this big open question.
+There's this big open question.
 
 [00:36:36] Caller 8 (Robert):  
 Go ahead.
@@ -2394,10 +2397,7 @@ On the record.
 Oh, absolutely.
 
 [02:07:36] Nick Pope:  
-To- and ask one of my colleagues to investigate, and then I think I would have had to have asked for a transfer to other duties.
-
-[02:07:44] Nick Pope:  
-Because-
+To- and ask one of my colleagues to investigate, and then I think I would have had to have asked for a transfer to other duties. Because-
 
 [02:07:44] Art Bell:  
 Well, it was not very-

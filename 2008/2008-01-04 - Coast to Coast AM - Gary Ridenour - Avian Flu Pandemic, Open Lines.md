@@ -208,11 +208,17 @@ I'll ask him, but I don't think there's anything to that.
 [00:18:14] Caller 4 (Tim):  
 I don't know, but it was an AP, and you brought it up, and it was on coast, and it seemed really interesting.
 
-[00:18:21] Art Bell:  
-I'll try to remember to ask. Yes, sir.
+[00:18:20] Art Bell:  
+Mm-hmm. I'll try to remember to ask. Yes, sir.
 
 [00:18:23] Caller 4 (Tim):  
-Okay, thank you very much, Art.
+Okay, thank you
+
+[00:18:24] Art Bell:  
+All right?
+
+[00:18:24] Caller 4 (Tim):  
+very much, Art.
 
 [00:18:25] Art Bell:  
 Right, take care. And I'm going to actually have him start with what a virus is. You know, go right down to the basics. Spend just a very few moments on that, so that even those who are not medically inclined will be able to sort of follow along as we discuss this, and you'll better understand why this is so incredibly scary. First-time caller line, you're on the air.

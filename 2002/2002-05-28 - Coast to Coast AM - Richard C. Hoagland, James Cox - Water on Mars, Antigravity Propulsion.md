@@ -2723,7 +2723,19 @@ One of the main problems was that early in the days of Dean and his effort to ge
 Okay.
 
 [02:01:51] James Cox:  
-And what they did is they tested it horizontally on ball bearing wheels and found out that it only vibrated. It just vibrated, and basically what I have found out in my own research is that it basically doesn't work very well horizontally. It's very inefficient, and you have to operate it vertically on a gravitational load. It's like in an electrical circuit. If you have a battery, correct. If you want to transfer power from a battery to a load, such as a light bulb, that light bulb has to offer a resistive load. And if the resistance of the light bulb equals the resistance of the battery, you have maximum power transfer. And the Dean Drive is exactly the same. Okay, it needs a load, the gravitational load, to restrict the amplitude of the oscillator and produce thrust. Okay, and the Air Force couldn't figure that out.
+And what they did is they tested it horizontally on ball bearing wheels and found out that it only vibrated. It just vibrated, and basically what I have found out in my own research is that it basically doesn't work very well horizontally. It's very inefficient, and you have to operate it vertically-
+
+[02:02:14] Caller 1 (Ross):  
+Right.
+
+[02:02:14] James Cox:  
+On a gravitational load. It's like in an electrical circuit. If you have a battery-
+
+[02:02:19] Caller 1 (Ross):  
+Correct.
+
+[02:02:19] James Cox:  
+If you want to transfer power from a battery to a load, such as a light bulb, that light bulb has to offer a resistive load. And if the resistance of the light bulb equals the resistance of the battery, you have maximum power transfer. And the Dean Drive is exactly the same. Okay, it needs a load, the gravitational load, to restrict the amplitude of the oscillator and produce thrust. Okay, and the Air Force couldn't figure that out.
 
 [02:02:46] Caller 1 (Ross):  
 So then, if you get the vertical lift, I understand that part, and I can see how that works. What gives you the horizontal movement?
@@ -3005,28 +3017,22 @@ They do. That's the latest technology. Is the digital scopes.
 Yeah. Art, you were earlier saying, what would you call this guy? Whatever, I'd say he's a brilliant nut. He is. He's absolutely brilliant.
 
 [02:11:47] Art Bell:  
-A brilliant nut.
-
-[02:11:48] James Cox:  
-Well, you know what?
-
-[02:11:49] Art Bell:  
-Most of the great inventions have come from those that we would probably call brilliant nuts.
+A brilliant nut. Well, you know what? Most of the great inventions have come from those that we would probably call brilliant nuts.
 
 [02:11:54] Caller 3:  
 Exactly. And that's why I am just I've got goosebumps.
 
 [02:11:59] Art Bell:  
-Well,
+Well, I appreciate-
 
 [02:12:00] Caller 3:  
-I appreciate six months for the last three hours. I'm just amazed.
+Had goosebumps for the last three hours. I'm just amazed.
 
 [02:12:03] Art Bell:  
 Yeah, it's awesome. Thank you, caller.
 
 [02:12:05] Caller 3:  
-Yeah,
+Yeah. Thank you.
 
 [02:12:06] Art Bell:  
 Take care. Do you mind the phrase "brilliant nut"?

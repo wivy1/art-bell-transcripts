@@ -999,7 +999,7 @@ Hello. This is Jack from Charleston,
 South Carolina.
 
 [01:15:54] Caller 3 (Jack):  
-South Carolina.
+South Carolina, yes.
 
 [01:15:55] Art Bell:  
 Okay.
@@ -1771,7 +1771,7 @@ First of all, sir, there's no comparison between Waco and Germany.
 All right, hold on, hold on. In fact, two people. Hold on, everybody. Two people cannot talk at once. Let Doc Democrat have a say and then come back.
 
 [02:13:24] Caller 14 (Peter):  
-Better hang it up and give it up.
+You better hang it up and give it up.
 
 [02:13:25] Art Bell:  
 All right, hold on, hold on, Doc. Go ahead and have your say.
@@ -2552,10 +2552,7 @@ Yes, sir. About 9 feet tall. Wasn't human. Could tell that right away. Right acr
 Yeah.
 
 [02:51:03] Caller 24:  
-And we - it's about 100 yards away, and there's about a 60-mile-an-hour Chinook wind blowing. We get behind the gate, and we're watching this, and it's got this dog by the tail, and it's beating this dog on the head with the - had the dog in the left hand, stick in the right, holding it out, you know, and my friend's name was Jody, and I turned to him, and I whispered - I forget what I whispered. I think I said, you know, 'Can you believe this?' or, you know, whatever. This thing turned its head towards us,
-
-[02:51:39] Caller 24:  
-And we're talking 100 yards.
+And we - it's about 100 yards away, and there's about a 60-mile-an-hour Chinook wind blowing. We get behind the gate, and we're watching this, and it's got this dog by the tail, and it's beating this dog on the head with the - had the dog in the left hand, stick in the right, holding it out, you know, and my friend's name was Jody, and I turned to him, and I whispered - I forget what I whispered. I think I said, you know, 'Can you believe this?' or, you know, whatever. This thing turned its head towards us, and we're talking 100 yards.
 
 [02:51:40] Art Bell:  
 Yes.

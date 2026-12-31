@@ -345,8 +345,26 @@ Let me tell you something. I have in my life in radio and otherwise worked for q
 [00:50:47] Rosalie Osias:  
 I don't know. I don't think that's really the goal here. I think women, once they do achieve some sort of power and control, it's hard for them to maintain it, and they really can't do it.
 
+[00:51:04] Art Bell:  
+Yeah, but if they did-
+
+[00:51:04] Rosalie Osias:  
+By being sweet and nice.
+
 [00:51:05] Art Bell:  
-Yeah, but if they didn't reunite, look, you know, they didn't do- if they didn't do it your way, Rosalie, by a little thigh and a little cleavage and whatever else, and then competent work. But if they did it instead the way men do it, and that is by leaving dead business bodies behind, they're harder, cruder, and make terrible bosses.
+Yeah, but see-
+
+[00:51:06] Rosalie Osias:  
+Look, you know-
+
+[00:51:06] Art Bell:  
+They didn't do- if they didn't do it your way, Rosalie-
+
+[00:51:09] Rosalie Osias:  
+Yeah.
+
+[00:51:10] Art Bell:  
+By a little thigh and a little cleavage and whatever else, and then competent work. But if they did it instead the way men do it, and that is by leaving dead business bodies behind, they're harder, crueler, and make terrible bosses.
 
 [00:51:28] Rosalie Osias:  
 Well, that's what most people say. I don't know. Maybe people are just not used to dealing with a woman. I do believe though that women have to be harder than men. I look. I'm. I guess I'm a little bit harder. I'm more demanding of people that work for me than perhaps my male counterpart, because my clients expect a higher standard from me than my male counterparts, or they would go there. And so, if I'm going to produce a higher quality of work, then I need to get that from the people who work for me as well. And so, perhaps I may be tougher. I mean, you know, as much thigh and cleavage as I show, at the end of the day, I still need very high quality work. And I think both men and women have a hard time working. But those women that finally do reach it, those women do have to maintain a certain standard, and-
@@ -1144,7 +1162,7 @@ Absolutely.
 Did you use your feminine wiles?
 
 [01:35:49] Caller 8 (Val):  
-I had one fellow, one engineer, introduced to me one day, and my boss said to me, who is the director of the department, said, "You know, Val, you always wear these frocks. Frocks. Are you ready for that frock to work?" I said, "My job has nothing to do with my femininity." And it was dead silence there for a minute. Then they both gave a little chuckle. But I never, never dressed down at any time. And as far as wearing pants, if I wore pants, I wore something that was very feminine, for a blouse or a jacket or something like that.
+I had one fellow, one engineer, introduced to me one day, and my boss said to me, who is the director of the department, said, "You know, Val, you always wear these frocks" - frocks, are you ready for that? - "frocks to work." I said, "My job has nothing to do with my femininity." And it was dead silence there for a minute. Then they both gave a little chuckle. But I never, never dressed down at any time. And as far as wearing pants, if I wore pants, I wore something that was very feminine, for a blouse or a jacket or something like that.
 
 [01:36:35] Art Bell:  
 And that helped in your career.
@@ -1201,22 +1219,40 @@ Yeah.
 Well, you know something, goal is to get up there, and the goal is to own the company, and the goal is to move on. I think women have to be very, very sure of where they want to go and how they want to get there. If they're not willing to do whatever it's got to be done to get there, then you know you're going to stay at that same position. And once you've made up your mind that this is where you want to go, you're going to go. Look, you know, in many, many industries, people have to do what they do with each other. You and I don't know what goes on there because we're not involved in that industry.
 
 [01:39:41] Art Bell:  
-All right, ma'am, I'm not sure, but I think we just got a sort- got the gist of the answer.
+All right, ma'am, I'm not sure, but I think we just got a sort of a-
+
+[01:39:44] Caller 9 (Donna):  
+I got the gist of the answer.
+
+[01:39:46] Art Bell:  
+Yeah.
 
 [01:39:46] Caller 9 (Donna):  
-The gist of it, I don't know. I'm flirting with and having sex with is the husband.
+For myself, I'm a stay-at-home mom. So the only person-
 
-[01:39:51] Art Bell:  
-I'm sorry, I didn't hear that. Repeat, caller.
+[01:39:47] Rosalie Osias:  
+The gist of it, I don't know. I mean, I guess I could be much more-
+
+[01:39:49] Caller 9 (Donna):  
+I'm flirting with and having sex with is the husband. So I was just curious.
+
+[01:39:52] Rosalie Osias:  
+I'm sorry, I didn't hear that.
+
+[01:39:54] Art Bell:  
+Repeat, caller.
 
 [01:39:55] Caller 9 (Donna):  
 Oh, I'm sorry. I said, for me, I'm a stay-at-home mom. So the only person I'm flirting with and working myself on top of, excuse the term, is the husband.
 
 [01:40:05] Rosalie Osias:  
-Well, I mean that's okay.
+Well, I mean that's okay if that's-
 
 [01:40:06] Art Bell:  
 It's not much different in a lot of ways.
+
+[01:40:08] Caller 9 (Donna):  
+Uh-huh.
 
 [01:40:08] Rosalie Osias:  
 You know, if that's what you want, you know, my personal feeling was I didn't want to stay home ever and depend on my husband for anything. If I wanted to buy my kids something, I didn't want to have to go to my husband and ask him for the money. If I wanted to buy clothes or if I wanted anything, I wanted to be able to make choices in my life based on myself and what I wanted, not because my husband said yes, no, maybe, could be. That just wasn't going to be my way.

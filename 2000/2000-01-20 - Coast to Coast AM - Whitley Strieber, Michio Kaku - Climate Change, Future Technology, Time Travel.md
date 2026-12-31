@@ -395,7 +395,7 @@ And once it was, but commodity prices have been dropping for 70 years, and commo
 Not everybody applauds a change, by the way.
 
 [00:28:53] Michio Kaku:  
-That's right. Of course, you don't want to spit on the street. You might get a whip if you spit on the streets of Singapore.
+That's right. Of course, you don't want to spit on the street. You might- you might get whipped if you spit on the streets of Singapore.
 
 [00:28:59] Art Bell:  
 Yes, that's right.

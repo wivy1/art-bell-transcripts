@@ -152,10 +152,16 @@ Was Graham Hancock there?
 Oh no, no. A guy named Ahmed Fayed, who's three generations of working on the pyramids, Hartwig Hausdorf about pyramids in China. You know, we think that business in Egypt is something, Art. You should see China. They have a hundred of them, 1,000 feet tall,
 
 [00:36:53] Art Bell:  
-Beneath the sea, off the coast of.
+Beneath the sea, off the coast of Japan.
 
 [00:36:55] Dannion Brinkley:  
-Oh, in the middle of the jungle, South America. In what's called, yeah, I never realized. You know, it's amazing to me. I never realized this, and when I listen to these guys talk and I watch the engagement between Zahi and Was, and between Robert, and watch them talk on a personal level, you know, I perceive a lot of stuff what people don't really realize. That that I am perceiving about them, and there are some pretty wondrous and amazing things going on in this universe. And thanks to you and the show, people get to hear about it.
+Oh, in the middle of the- in the middle of the jungle.
+
+[00:36:57] Art Bell:  
+South America.
+
+[00:36:59] Dannion Brinkley:  
+In what's ca- yeah, I never realized. You know, it's amazing to me. I never realized this, and when I listen to these guys talk and I watch the engagement between Zahi and Was, and between Robert, and watch them talk on a personal level, you know, I perceive a lot of stuff what people don't really realize. That that I am perceiving about them, and there are some pretty wondrous and amazing things going on in this universe. And thanks to you and the show, people get to hear about it.
 
 [00:37:30] Art Bell:  
 Well, Zahi, I understand was going to talk about that which we've been getting hints about, and had photographs of, and people talking about, and you as well. The dig going on in the pyramid. What did he have to say about that?
@@ -1070,10 +1076,16 @@ Where are you?
 This is Susanna from Oregon.
 
 [02:48:06] Art Bell:  
+Hi.
+
+[02:48:07] Caller 4 (Susanna):  
+I-
+
+[02:48:07] Dannion Brinkley:  
 Hi, Susanna.
 
 [02:48:08] Caller 4 (Susanna):  
-Hi, Dannion. How are you doing? Art, I spoke to you about two weeks ago when the Free Jays were on the last one of the last callers.
+Hi, Dannion. How are you doing? Art, I spoke to you about two weeks ago when the Free Jays were on. The last- one of the last callers.
 
 [02:48:14] Art Bell:  
 Yes.

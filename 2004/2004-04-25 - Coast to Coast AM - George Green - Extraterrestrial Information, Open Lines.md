@@ -818,7 +818,7 @@ Well, he the next weekend was Armed Forces Day, and he said you're going to be p
 Did your friend who took the photographs tell you when this craft had what landed or crashed or what?
 
 [00:50:04] George Green:  
-Art, I did not get any details. That was just my first contact. If he went to with an alien vehicle that's 10 feet away from me, no, that was just make me aware of what happened, and I like a dutiful, you know, military personnel. I didn't say another word about it within a very short period of time. However, I was transferred off the base.
+Art, I did not get any details. That was just my first contact, if you want to, with an alien vehicle that's 10 feet away from me. Now, that was just make me aware of what happened, and I like a dutiful, you know, military personnel. I didn't say another word about it within a very short period of time. However, I was transferred off the base.
 
 [00:50:26] Art Bell:  
 Can you recall how many details of the craft? Can you recall?
@@ -3029,7 +3029,7 @@ I don't know if I've directly asked him specifically about that, but I would be 
 Yes, sir. I mean, if it's not asking too much to make a mental note and maybe see, I realize those are rather desperate kind of things, one versus the other. But it would be interesting to see if maybe that some of the some of things that Major Dames has missed on could have just been, you know, the reality next door, as it were.
 
 [02:37:59] Art Bell:  
-Could be. All right. Thank you very much. And while we're on the subject of Ed Dames, there was of course a terrible explosion in North Korea. Eyewitnesses described the explosion as, I'm quoting here, a fireball like nuclear bomb, which sent up black mushroom-shaped cloud, flattened dozens of buildings, scattered debris for miles around, and left a crater 50 feet deep. A Red Cross worker said the railway station and immediate surroundings in Ryongchon were obliterated, and hundreds of buildings up to 3 miles away were destroyed. Now I'm not suggesting it is so. However, Major Dames clearly has seen a nuclear explosion. He has said many times on this program, or what appeared to be a nuke, go off in North Korea. And when I heard this story and the way it was described, I thought, huh? I wonder if that could be what he saw. When he is next on, we will ask. West of the Rockies, you're on the air. Hi.
+Could be. All right. Thank you very much. And while we're on the subject of Ed Dames, there was of course a terrible explosion in North Korea. Eyewitnesses described the explosion as, I'm quoting here, a fireball like nuclear bomb, which sent up black mushroom-shaped cloud, flattened dozens of buildings, scattered debris for miles around, and left a crater 50 feet deep. A Red Cross worker said the railway station and immediate surroundings in this were obliterated, and hundreds of buildings up to 3 miles away were destroyed. Now I'm not suggesting it is so. However, Major Dames clearly has seen a nuclear explosion. He has said many times on this program, or what appeared to be a nuke, go off in North Korea. And when I heard this story and the way it was described, I thought, huh? I wonder if that could be what he saw. When he is next on, we will ask. West of the Rockies, you're on the air. Hi.
 
 [02:39:09] Caller 34:  
 Yes. Hi. I wanted to talk about Iraq and what's going on there and how to save the lives of our troops.
@@ -3125,7 +3125,13 @@ Well,
 I'm being honest.
 
 [02:42:30] Art Bell:  
-Yeah, that's. Thank you very much. That's just my background in music is all. That's all. I mean, you know, for 20 years. I mean, I went. I was in radio and went through the Drake format. I went through all the various formats, and so I did a lot of that, and that's the answer to the question. Sure, I'm used to hitting the posts.
+Yeah, that's. Thank you very much. That's just my background in music is all. That's all. I mean, you know, for 20 years. I mean, I went. I was in radio and went through the Drake format. I went through-
+
+[02:42:43] Caller 35 (Tim):  
+Mm-hmm.
+
+[02:42:44] Art Bell:  
+All the various formats, and so I did a lot of that, and that's the answer to the question. Sure, I'm used to hitting the breaks.
 
 [02:42:50] Caller 35 (Tim):  
 Wow, that's great. Can I ask you one quick question?

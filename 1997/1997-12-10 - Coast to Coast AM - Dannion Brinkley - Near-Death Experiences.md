@@ -990,10 +990,22 @@ Is there a way you can? In other words, you had a specific terrible thing that w
 Yeah. Once I'm out of the body, see. Once I get out of the body, then it can heal itself because I'm not in there thinking so much. I don't have that that mind brain system working to like you know stress is caused by how you think. You know what you're eating, and once you move outside of the body, it begins an automatic system of drawing from the spiritual realm, from the nutrition in your body, and from the thoughts. And what I do is focus on the whole self,
 
 [01:22:40] Art Bell:  
-Because I know there were long periods of time that you wouldn't let anybody near, and you just did that. You were just inside yourself. The nurses said it. Your family said it. The doctors said it. 10 hours a day. 10 hours a day. Yeah.
+Because I know there were long periods of time that you wouldn't let anybody near, and you just did that. You were just inside yourself. The nurses said it. Your family said it. The doctors said it.
+
+[01:22:50] Dannion Brinkley:  
+10 hours a day.
+
+[01:22:52] Art Bell:  
+10 hours a day. Yeah.
 
 [01:22:53] Dannion Brinkley:  
-And then six hours with earplugs. And that's how I went for 28 days. We, our spiritual beings, are. There are ways at which to move totally outside of it that are not marvels or miracles to me. It's preservation that caused me to develop the intuitive natures, the natures to move outside of the body, the natures to perceive and feel where other people are. These things are possible for everybody to learn how to do it, and I wouldn't say it if that wasn't true. And if I can do it, anybody can do it. Trust me on it, and they don't have to die to do it. They just have to follow the system, and it's the value, the real reason. And I learned this from the panoramic life review and the near-death experience. The real reason is the why you do what you do, not what you do, but why you do it. That begins a measure of you and your focal point in this world, and having to clear, being able to clarify those allows you to open up and access those other levels.
+And then six hours' worth of earplugs.
+
+[01:22:53] Art Bell:  
+Wow.
+
+[01:22:55] Dannion Brinkley:  
+And that's how I went for 28 days. We are spiritual beings, Art. And there are ways at which to move totally outside of it that are not marvels or miracles to me. It's preservation that caused me to develop the intuitive natures, the natures to move outside of the body, the natures to perceive and feel where other people are. These things are possible for everybody to learn how to do it, and I wouldn't say it if that wasn't true. And if I can do it, anybody can do it. Trust me on it, and they don't have to die to do it. They just have to follow the system, and it's the value, the real reason. And I learned this from the panoramic life review and the near-death experience. The real reason is the why you do what you do, not what you do, but why you do it. That begins a measure of you and your focal point in this world, and having to clear, being able to clarify those allows you to open up and access those other levels.
 
 [01:23:54] Art Bell:  
 What can you tell us of the spiritual time that did occur during this last experience?
