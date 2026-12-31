@@ -71,7 +71,13 @@ So, in some ways, this is a safe, maybe a safe release to the public to sort of 
 I would prefer to see NASA do the announcement because they have a very soft spot in my heart. You and I are the same generation, and I'm a kid of the Apollo age.
 
 [00:24:03] Art Bell:  
-Oh no, I'm with you. I think they deserve. They deserve to have the credit. Yeah, they deserve it. They deserve it. But, I think this is actually, even though they discover it, it's above their pay grade,
+Oh no, I'm with you. I think they deserve- They deserve to make the annou-
+
+[00:24:07] William R. Forstchen:  
+I want them to have the credit.
+
+[00:24:08] Art Bell:  
+Yeah, they deserve it. They deserve it. But, I think this is actually, even though they discover it, it's above their pay grade,
 
 [00:24:21] William R. Forstchen:  
 Or even some sort of global thing. It's or even let's remember the Russians were the first one to put something up there, not us, which motivated us to go forward. But, when you when I was writing my book called *Pillar to the Sky*, and trying to point out that you could carpet the entire southwest of the United States with solar panels, It would only deliver a fraction of the energy that we could get, you know, harness if we built some space elevators and linked them together with solar panels, and then hot wired the energy back down to the surface of the Earth. Sounds like science fiction, but in fact, it can be a reality. The technology is here now, so maybe we're witnessing this from 1,500 light years away on an even grander sphere, which is encompassing the entire sun. A mega project that could take thousands of years, but then would have limitless energy for the civilization that built it.

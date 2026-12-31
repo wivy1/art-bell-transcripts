@@ -390,10 +390,13 @@ There were so many important things that went on. I shouldn't have been on that 
 Nah, you don't understand. There are gazillions of people who wait every night for your show.
 
 [00:34:18] Art Bell:  
-Well, then we all need a new life. I mean, I like my show too. I love doing this program, but it is not an earth-shaking, world-shattering matter.
+Well, then we all need a new life. I mean, I like my show too.
 
 [00:34:23] Caller 6 (Carol):  
 No, I like this life.
+
+[00:34:24] Art Bell:  
+I love doing this program, but it is not an earth-shaking, world-shattering matter.
 
 [00:34:30] Caller 6 (Carol):  
 No, I, I disagree. I disagree. Your show is fantastic. Absolutely fantastic.

@@ -1850,7 +1850,13 @@ No, the loony bin.
 The loony bin.
 
 [02:13:10] Art Bell:  
-Yeah, that's right. I mean, you're giving this guy advice-
+Yeah, that's right.
+
+[02:13:10] Ronnie Rennae Foster:  
+So many bins!
+
+[02:13:10] Art Bell:  
+I mean, you're giving this guy advice-
 
 [02:13:13] Ronnie Rennae Foster:  
 Hey.

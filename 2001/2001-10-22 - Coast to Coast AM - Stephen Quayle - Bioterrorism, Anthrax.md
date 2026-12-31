@@ -353,10 +353,28 @@ I'll put that down on the list of ideas. How's that?
 All you'd have to do is use your webcam. You know, put a picture up.
 
 [00:34:43] Art Bell:  
-I understand.
+I understand. No, you-
 
 [00:34:44] Caller 6:  
-No, you want them to form a place on the map that you want it to be, like in the middle of the wheat fields.
+That you want them to form-
+
+[00:34:46] Art Bell:  
+Right.
+
+[00:34:46] Caller 6:  
+At a place on the map-
+
+[00:34:47] Art Bell:  
+Right.
+
+[00:34:48] Caller 6:  
+That you want it to be-
+
+[00:34:49] Art Bell:  
+Right.
+
+[00:34:49] Caller 6:  
+Like in the middle of the wheat fields.
 
 [00:34:51] Art Bell:  
 Yeah, yeah. But see, with my luck, and here's just to illustrate what I'm worried about with doing these experi-

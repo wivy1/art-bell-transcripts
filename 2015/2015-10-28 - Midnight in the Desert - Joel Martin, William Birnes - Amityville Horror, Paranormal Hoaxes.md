@@ -1001,13 +1001,25 @@ I could. That the problem is this person's identity because he wanted to do a bo
 Oh, I'm sure.
 
 [01:12:15] William Birnes:  
-It really has to fly as nonfiction.
+It really has to fly
+
+[01:12:16] Art Bell:  
+That's right.
+
+[01:12:16] William Birnes:  
+As nonfiction.
 
 [01:12:17] Art Bell:  
-Right,
+Right.
 
 [01:12:18] William Birnes:  
-Flies as a true story, and it'll never, never get through the review board.
+Flies as a true story.
+
+[01:12:19] Art Bell:  
+Right.
+
+[01:12:19] William Birnes:  
+And he said it'll never, never get through the review board.
 
 [01:12:24] Art Bell:  
 And so his presumably even his life might be in danger should he come out with this.

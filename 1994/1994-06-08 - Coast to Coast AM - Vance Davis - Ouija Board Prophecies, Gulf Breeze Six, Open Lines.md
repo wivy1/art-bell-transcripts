@@ -826,7 +826,13 @@ Wait a minute. There's part of this story that I guess I don't understand. After
 Why we left Germany? Well, two reasons. And one reason, in my mind, because some of the predictions we were given were plausible, and I mean to state plausible that they could occur, and that things were going to change in this country drastically. You know, we were told that we'd have one of the youngest presidents since Kennedy elected. And this is all in 1990. People, we shared this with people in 1990, even the newspaper guy, and he put some of those out. Gulf War, all that.
 
 [00:32:55] Art Bell:  
-All right. So you had all these predictions, but why would that drive you out of Germany
+All right. So you had-
+
+[00:32:56] Vance Davis:  
+We felt, we felt-
+
+[00:32:57] Art Bell:  
+You had all these predictions, but why would that drive you out of Germany
 
 [00:33:01] Vance Davis:  
 Well-

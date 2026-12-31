@@ -1225,7 +1225,7 @@ You're going to get us all in trouble talking about Scientology.
 Religions in general.
 
 [01:50:44] Neil Sanders:  
-They're going to be stood outside, screaming us.
+They're going to be stood outside, squirreling us.
 
 [01:50:46] Caller 2 (Marla):  
 Oh, wow. Yeah.

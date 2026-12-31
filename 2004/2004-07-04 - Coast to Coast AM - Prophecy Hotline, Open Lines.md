@@ -3256,7 +3256,13 @@ You know, you're the second person to say that. You really are.
 Tonight?
 
 [02:43:37] Art Bell:  
-No, last night somebody else said something very much like this.
+No, last night-
+
+[02:43:38] Caller 43:  
+Oh.
+
+[02:43:38] Art Bell:  
+Somebody else said something very much like this.
 
 [02:43:40] Caller 43:  
 I'm convinced of it. I think it's inevitable.

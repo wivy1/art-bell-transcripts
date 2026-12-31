@@ -2557,13 +2557,25 @@ Yeah, but you know, I can sense the frustration. I know how it is when people ar
 Well, she she look, she went off the deep end. But the one comment that I really thought was a relevant question, and one that you probably ought to think about yourself, was whether you are in fact the cancer, the virus.
 
 [02:37:08] Charles Ostman:  
-I'll respond the following way. When I was doing some work at Livermore and people that I knew from that environment, and we were designing components for some of the SDI stuff. The thought was, oh God, we're the death mongers. We're causing all this horrible stuff to occur, and yeah, actually submitted that tulip bomb in the park. What she was
+I'll respond the following way. When I was doing some work at Livermore and people that I knew from that environment, and we were designing components for some of the SDI stuff. The thought was, oh God, we're the death mongers. We're causing all this horrible stuff to occur, and-
+
+[02:37:21] Art Bell:  
+Yeah.
+
+[02:37:22] Charles Ostman:  
+Was actually some idiot that blew up a bomb in the parking lot.
 
 [02:37:24] Art Bell:  
-Saying,
+What she was saying.
 
 [02:37:24] Charles Ostman:  
-Stupid nonsense like that. Okay, fine. The response is that no, we were the surgeons who were trying to create the best precise machines to neutralize the other machines that could be thrust upon us that would in fact cause death.
+Stupid nonsense like that.
+
+[02:37:25] Art Bell:  
+Yep.
+
+[02:37:25] Charles Ostman:  
+Okay, fine. The response is that no, we were the surgeons who were trying to create the best precise machines to neutralize the other machines that could be thrust upon us that would in fact cause death.
 
 [02:37:38] Art Bell:  
 Are you sure?

@@ -3929,7 +3929,13 @@ Yeah. Hi. This is Jodea, and it's an honor to speak with you.
 You're going to have to yell at us almost. Where are you?
 
 [03:14:03] Caller 31 (Jodea):  
-I am in Seattle, and I consider myself sort of a Episcopagan.
+I am in Seattle.
+
+[03:14:06] Art Bell:  
+Seattle, okay.
+
+[03:14:06] Caller 31 (Jodea):  
+And I consider myself sort of a Episcopagan.
 
 [03:14:09] Art Bell:  
 Episcopagan?

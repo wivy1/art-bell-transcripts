@@ -1419,13 +1419,13 @@ I want to take a second because I've never had anything like this happen before.
 Yes.
 
 [01:19:47] Art Bell:  
-I mean that's almost impossible.
+I mean that's almost impossible. This-
 
-[01:19:48] Deborah Moffitt:  
+[01:19:49] Deborah Moffitt:  
 It is strange.
 
 [01:19:49] Art Bell:  
-You know, a mouse. Yeah, they're pretty. You know,
+You know, a mouse- Yeah, they're pretty. You know,
 
 [01:19:53] Deborah Moffitt:  
 Timid.

@@ -1067,10 +1067,10 @@ Fascinating. You're much deeper into this than I imagined you were.
 Well, I've been into it. I mean, I could say every time I go out in space, I go to Sirius Four. That's the Dog Star.
 
 [00:40:20] Art Bell:  
-Sirius seems like
+Sirius Four.
 
 [00:40:21] Stan Johnson:  
-I'm going home. That's Big Dipper. On they get up in the Big Dipper.
+Seems like I'm going home. That's Big Dipper. On they get up in the Big Dipper.
 
 [00:40:25] Art Bell:  
 Is that where they are from? Is Sirius Four?

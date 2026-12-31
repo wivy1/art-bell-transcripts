@@ -1160,7 +1160,13 @@ You know, when you hear about changes like this, a lot of times you think that y
 Yes,
 
 [01:31:00] Monica Rix Paxson:  
-Catastrophes. Sort of like the straw that-
+It's sort of like the-
+
+[01:31:00] John Brandenburg:  
+Catastrophes.
+
+[01:31:01] Monica Rix Paxson:  
+It's sort of like the straw that-
 
 [01:31:04] Art Bell:  
 Broke the cam- yes.

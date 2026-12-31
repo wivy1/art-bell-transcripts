@@ -2100,7 +2100,13 @@ I don't think this has anything to do with that. Yes, there are a lot of things 
 Are you familiar at all with Algeria? In Algeria, what, what, what, your foreign policy? These people who you want to keep hidden in the darkness. You know, light and truth will prevail. I'm sure. But these people who hide in the darkness in the corridors of Congress. I mean, they took out a democratically elected leader. I mean, that's you can't defend it, and that's the problem.
 
 [01:28:18] Caller 16 (Bill):  
-Yeah, you're right. America is inherently evil. Not inherently. That's the greatest. I guess I'm gonna have to go along with that one. We shouldn't defend ourselves.
+Yeah, you're right. America is inherently evil.
+
+[01:28:20] Caller 17 (John):  
+Not inherently. They got the greatest-
+
+[01:28:22] Caller 16 (Bill):  
+I guess I'm gonna have to go along with that one. We shouldn't defend ourselves.
 
 [01:28:24] Caller 17 (John):  
 No, no, no. No, no, no. You there's criminals in any nation. If you have one person in government who's a criminal and you don't address that one individual, if you have a person in the Pentagon, one guy, possession of biochemical warfare weapons over American populations populated cities, you don't stand up proud, strong, and true and say, we demand justice. We want this guy at the Pentagon to go into prison for life for attacking innocent American citizens. If you don't do that, you know you're not protecting freedom, you're not protecting justice, you're not protecting liberty.

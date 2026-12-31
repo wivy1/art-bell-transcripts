@@ -1187,7 +1187,7 @@ Well, we're going to do something a little different this hour. We're going to d
 One more time, very quickly. God bless all of you who have prayed for Dannion. Dannion called me late today and said it looks like there'll be no surgery. The bleeding in all the three aneurysms has stopped. There is every chance he believes, and his doctors believe, the aneurysms, the clotting rather, as a result of the aneurysms, will dissolve or may yet pass and create strokes. But they feel it might be controllable, so they're not going to do surgery. In other words, folks, it looks like Dannion's going to make it. And he wanted to thank all of you. He may even come on the air in the next day or two from his hospital bed. He may even be out of the hospital if all goes well within a week. So don't say there's nothing to the power of prayer, because there is. Now, I'm not sure. Again, the source of this power, because doctors will tell you that 70 to 90% of the time, you know, taking a placebo will cause a condition to remedy. But God, that's it worked. You know, it worked. Thank you. East of the Rockies, you're on the air. Hello.
 
 [01:35:26] Caller 15 (Fred):  
-Good morning, Art. This is Fred, McKeesport, Pennsylvania.
+Good morning, Art. This is Fred in McKeesport, Pennsylvania.
 
 [01:35:29] Art Bell:  
 Fred, we're holding this open for Canada.

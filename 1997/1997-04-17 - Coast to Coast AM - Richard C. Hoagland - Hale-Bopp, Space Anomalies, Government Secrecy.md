@@ -2147,7 +2147,13 @@ I will send you an autographed-
 Hint, hint, hint.
 
 [02:32:03] Art Bell:  
-Copy. Don't worry. But no, events in all categories of life, Richard, are getting faster at truly an exponential rate. Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look.
+Copy. Don't worry. But no, events in all categories of life, Richard, are getting faster at truly an exponential rate. Now that includes some good things. It's not all bad.
+
+[02:32:18] Richard C. Hoagland:  
+Good.
+
+[02:32:19] Art Bell:  
+I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look.
 
 [02:32:31] Richard C. Hoagland:  
 Let me give you an example of why I talk about good things. If half the stuff on STS-80's tape now is ours.
