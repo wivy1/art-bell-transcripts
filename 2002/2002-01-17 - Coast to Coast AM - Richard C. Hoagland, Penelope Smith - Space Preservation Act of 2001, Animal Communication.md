@@ -1521,7 +1521,7 @@ It's the way you express it, like you say, oh, they think about it and go, I'm g
 Right.
 
 [01:51:40] Penelope Smith:  
-And they may express it on your things because a direct way of letting you know, because you're not listening to them, that they're unhappy. So yes, they can do that. That I mean, I have definitely experienced that from different animals. If you listen to them, if you acknowledge them, you can short circuit all that behavior, and you don't have to have it happen. When the cat gets their needs met, or you just acknowledge whatever's going on with them, they don't have to dramatize. But they're just trying to get across to you. They're just trying to get across that something is not working for them.
+And they may express it on your things because that's a direct way of letting you know, because you're not listening to them, that they're unhappy. So yes, they can do that. That I mean, I have definitely experienced that from different animals. If you listen to them, if you acknowledge them, you can short circuit all that behavior, and you don't have to have it happen. When the cat gets their needs met, or you just acknowledge whatever's going on with them, they don't have to dramatize. But they're just trying to get across to you. They're just trying to get across that something is not working for them.
 
 [01:52:16] Art Bell:  
 How unhappy can a pet get when you leave the house? I mean, there are some.
