@@ -388,25 +388,25 @@ And will the Nasdaq track with it?
 [00:41:02] Sean David Morton:  
 Yes, as a matter of fact, the Nasdaq is going to be because it's going to be genetic technologies. It's going to be computers. I said back in January that the two biggest buys were to buy Apple Computer and Pixar, and now we've got Finding Nemo making, however, you know, almost $1 billion. You've got the introduction of the G5 supercomputer, which I predicted back in January. You know, with these stocks going up, and a lot of the technical stocks, specifically for gene sequencing and DNA, and a lot of the things that they're finding now, for everything from you know from tanning to sexuality to appetite control, everything that they're doing with genetics now is just now starting to filter down into the markets.
 
-[00:41:40] Art Bell:  
+[00:41:42] Art Bell:  
 All right, listen, buddy, you do real well when grabbed by the scruff of the neck.
 
-[00:41:43] Sean David Morton:  
+[00:41:46] Sean David Morton:  
 Thank you.
 
-[00:41:43] Art Bell:  
+[00:41:46] Art Bell:  
 That was great. Thank you very, very much for being here. We'll do an entire show together in the near future. Okay?
 
-[00:41:48] Sean David Morton:  
+[00:41:51] Sean David Morton:  
 All right, buddy. Thank you.
 
-[00:41:49] Art Bell:  
+[00:41:52] Art Bell:  
 Take care.
 
-[00:41:50] Sean David Morton:  
+[00:41:53] Sean David Morton:  
 Bless-
 
-[00:41:54] Art Bell:  
+[00:41:56] Art Bell:  
 That was all right. Now there's probably I don't know 10 or 12 different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
 
 [00:43:51] Ross Mitchell (recording):  

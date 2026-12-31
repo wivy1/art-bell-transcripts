@@ -1742,10 +1742,10 @@ Yeah.
 [01:12:14] Ron Fink:  
 And so it was kind of a disaster for many of the smaller teams that were put into this marginal category. For example, there were a number of teams that were fielded by large, well-known technical universities, Caltech, Carnegie Mellon, and others
 
-[01:12:36] Art Bell:  
+[01:12:38] Art Bell:  
 Oh, yes.
 
-[01:12:36] Ron Fink:  
+[01:12:38] Ron Fink:  
 That were not put into the maybe status. The maybe status was primarily reserved for people who didn't have enough of a reputation.
 
 [01:12:51] Art Bell:  
@@ -2102,16 +2102,16 @@ Really.
 [01:24:16] Ron Fink:  
 Because that's where the true obstacles are. That's where you're going to find the down trees,
 
-[01:24:17] Art Bell:  
+[01:24:19] Art Bell:  
 Good point.
 
-[01:24:18] Ron Fink:  
+[01:24:20] Ron Fink:  
 The water hazards,
 
-[01:24:19] Art Bell:  
+[01:24:21] Art Bell:  
 Very good point.
 
-[01:24:19] Ron Fink:  
+[01:24:21] Ron Fink:  
 The ruts, the rocks.
 
 [01:24:23] Art Bell:  

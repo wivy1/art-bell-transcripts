@@ -1567,7 +1567,7 @@ It would seem so wasteful.
 [02:03:55] Craig Winn:  
 The fact is that the Quran itself is the place where the virgins are described. The in the Mecca surahs, Muhammad goes to great lengths to talk about how every martyr is going to get multiple virgins. He doesn't specify the number. Multiple virgins. They're perpetual virgins, by the way. They grow a new growth after they've been conquered, and that the rivers flow with wine. Now it's kind of interesting. Why would the reward in paradise be what Islam prohibits on earth? Alcoholic beverages, fornication.
 
-[02:04:21] Art Bell:  
+[02:04:23] Art Bell:  
 I'm going to have to consider the phrase perpetual version any- virgin anyway. I mean, that just doesn't seem to work.
 
 [02:04:29] Craig Winn:  

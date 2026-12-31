@@ -777,7 +777,7 @@ You're saying these were officially sanctioned.
 [01:16:50] Edward A. Dames:  
 Negative. No, no, no.
 
-[01:16:54] Art Bell:  
+[01:16:52] Art Bell:  
 Oh, okay, now how did Target Mars come about? Certainly not from our military.
 
 [01:16:57] Edward A. Dames:  
@@ -1614,16 +1614,16 @@ They ain't got nothing on this.
 [02:13:08] Art Bell:  
 You know, you want to test? Do you want to test it?
 
-[02:13:14] Edward A. Dames:  
+[02:13:11] Edward A. Dames:  
 Absolutely.
 
-[02:13:15] Art Bell:  
+[02:13:12] Art Bell:  
 God knows I've put-
 
-[02:13:15] Edward A. Dames:  
+[02:13:12] Edward A. Dames:  
 I love challenges, and you know that I do.
 
-[02:13:17] Art Bell:  
+[02:13:14] Art Bell:  
 I've put enough pictures of my antenna up. It's like a baby, you know. Hey, you want to see my antenna? So you might look into why I have this anomalous, incredible voltage on the antenna. It is a genuine mystery.
 
 [02:13:29] Edward A. Dames:  

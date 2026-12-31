@@ -313,10 +313,10 @@ And this fits right in with a small farmer because there's a lot of farmers righ
 [00:22:33] Willie Nelson:  
 We could balance the budget in 20 minutes if we, if you, if you just pass the law where everyone could grow, and every business that was hemp-related could go ahead. At one time, the American government encouraged our farmers to grow hemp, even after they made it illegal back in 1937 by throwing it in with a lot of hard drugs like heroin and cocaine.
 
-[00:22:58] Art Bell:  
+[00:23:00] Art Bell:  
 Yeah.
 
-[00:22:59] Willie Nelson:  
+[00:23:00] Willie Nelson:  
 Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are bad for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
 
 [00:24:23] Art Bell:  
@@ -349,10 +349,10 @@ Yeah. So somebody lines out some coke for him, and away he goes. You know, and t
 [00:27:03] Willie Nelson:  
 Yeah, and I really believe it's wrong for a parent to stand there with a cigarette in your hand and a drink of, you know, shot of whiskey in your hand and tell kids to put that joint down. You know, I mean, there's something. I mean, there's people dying all over the world from cigarettes and alcohol.
 
-[00:27:20] Art Bell:  
+[00:27:22] Art Bell:  
 That's right.
 
-[00:27:20] Willie Nelson:  
+[00:27:22] Willie Nelson:  
 And nobody yet has ever died, or- from smoking pot.
 
 [00:27:26] Art Bell:  
