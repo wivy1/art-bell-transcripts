@@ -1707,7 +1707,7 @@ Yeah. Yeah. So let me clarify. So, if the only allowed explanation is materialis
 Let's go with the creator.
 
 [02:13:27] Guillermo Gonzalez:  
-Okay. So, universe was designed to have life, then that allows a new type of explanation, a new type of reason to have other planets in the universe. Namely, that there could be an intent in the designer to create other habitable worlds. Now we don't know that that intent actually exists, but the possibility exists that that intent is there. And therefore, compared to just the only option being naturalism or materialism, we have this new option for there being other planets with intelligent life, namely that it was intended by an intelligent creator.
+Okay. So, universal design to have life, then that allows a new type of explanation, a new type of reason to have other planets in the universe. Namely, that there could be an intent in the designer to create other habitable worlds. Now we don't know that that intent actually exists, but the possibility exists that that intent is there. And therefore, compared to just the only option being naturalism or materialism, we have this new option for there being other planets with intelligent life, namely that it was intended by an intelligent creator.
 
 [02:14:06] Art Bell:  
 Why are you not predisposed to that thesis?
