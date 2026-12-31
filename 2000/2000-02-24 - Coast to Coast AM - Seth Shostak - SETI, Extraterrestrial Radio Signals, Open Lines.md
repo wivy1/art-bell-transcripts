@@ -497,7 +497,7 @@ Well, you you did and you did invite it on yourself, doing unto others, but but 
 I'll tell you what I think borders on evil, and you can agree or disagree with this. They have now you know adopted the needle instead of the electric chair. I think that when you are aware that the method of death or a life for a life or you know no matter how you want to talk about this, if it's if it's cruel, if it's a painful death, then I think it's wrong. In other words, I believe in a life for a life. I believe in that. Even down to my very own self, should I do something that awful? I believe in a life for a life, or the golden rule extended that far. But I don't believe the difference. I think there should be between a criminal who kills and takes a life wantonly, and and perhaps a very in a very cruel manner. I don't think society needs to repay in precisely that manner. We don't need to make somebody suffer with cyanide or the electric chair or whatever. You know, putting them to sleep is sufficient in my mind, and it's not a big line between what society does and what the criminal does. Both take lives, but in one there's a justice involved. Yes, revenge, behalf of the those left and the person departed. There are those aspects, but there's also a slight difference, and that is that, in my opinion, society simply does not need to torture people. The taking of the life is enough, and it'll be sorted out on the other side. I'm firmly convinced of that fact that it will be sorted out on the other side. East of the Rockies, you're on the air. Good morning.
 
 [00:35:17] Caller 5 (Wally):  
-Hello, Mr. Hartwell.
+Hello, Mr. Art Bell.
 
 [00:35:18] Art Bell:  
 Yes, sir.

@@ -2405,10 +2405,22 @@ Exactly right. Yeah. Well. You had some good stuff on the first three degrees, b
 Baloney, did you say?
 
 [01:40:34] Caller 17:  
-Well, yeah, they didn't have it quite right. Once you're a master mason, yeah, you can petition for the next degrees. You can do that either through the York Rite or through the Scottish Rite. And once you've completed those degrees, and
+Well, yeah, they didn't have it quite right. Once you're a master mason, yeah, you can petition for the next degrees. You can do that either through the York Rite
+
+[01:40:45] Art Bell:  
+Mm.
+
+[01:40:45] Caller 17:  
+Or through the Scottish Rite. And once you've completed those degrees-
 
 [01:40:50] Art Bell:  
-Out of curiosity, yeah, what do you think gets you accepted to these higher levels? Scottish Rite, for example.
+And out of curiosity,
+
+[01:40:51] Caller 17:  
+Yeah?
+
+[01:40:52] Art Bell:  
+What do you think gets you accepted to these higher levels? Scottish Rite, for example.
 
 [01:40:58] Caller 17:  
 Pay your dues.

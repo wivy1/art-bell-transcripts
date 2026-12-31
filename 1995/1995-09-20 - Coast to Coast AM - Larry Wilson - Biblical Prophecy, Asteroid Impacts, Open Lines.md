@@ -1027,7 +1027,7 @@ It is. It's very and it's very sobering. I don't mean to trifle with it, but by 
 I do, and I don't know what I'm feeling. And what I'm going to do is go back to the phone. East of the Rockies, you're on the air with Larry Wilson. Hi,
 
 [01:07:47] Caller 5:  
-Mr. Wilson hasn't stated that. Also in Revelation, it states that the angel will throw the millstone into the sea, destroying Babylon. In 1996, we're going to send a rocket up to monitor a near miss asteroid that's coming by, supposedly in 1998. The problem is, it may hit. I think Babylon is a euphemism for Thamagami.
+Mr. Wilson hasn't stated that. Also in Revelation, it states that the angel will throw the millstone into the sea, destroying Babylon. In 1996, we're going to send a rocket up to monitor a near miss asteroid that's coming by, supposedly in 1998. The problem is, it may hit. I think Babylon is a euphemism for Sodom, Gomorrah.
 
 [01:08:15] Art Bell:  
 Which is us.
@@ -2140,7 +2140,7 @@ Charlie Liberal, California.
 Mm-hmm.
 
 [02:41:15] Caller 22 (Charlie Liberal):  
-I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because probably 99% of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
+I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why don't they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because probably 99% of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
 
 [02:41:52] Art Bell:  
 Well, that'll be the end of their world. But look, Charles, you know there are there really are aside from what you're saying, and I know how you're coming at this. You hear the story out of L.A. this morning?

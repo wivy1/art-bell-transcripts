@@ -1938,10 +1938,16 @@ And if our government were to come to you before all the emails went out, someho
 That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond.
 
 [01:57:05] Art Bell:  
-Well, all right.
+Well, all right, then I'll-
 
 [01:57:05] H. Paul Shuch:  
-But it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa and Asia have already verified the signal.
+But it's kind of moot because by the time I've verified the signal, my colleagues in Eastern Europe and Australia and South Africa-
+
+[01:57:15] Art Bell:  
+Yeah, if you sent off the e-
+
+[01:57:15] H. Paul Shuch:  
+And Asia have already verified the signal.
 
 [01:57:17] Art Bell:  
 Yeah, sure. If you'd already sent off the emails.
@@ -2526,12 +2532,15 @@ Exactly.
 If you're looking for something and you don't see very well, what you'll see is the big things first. If you look at our solar system from 40 light years out, you'll see the sun and Jupiter. And as Arthur Clarke likes to say, our solar system is the sun and Jupiter and assorted debris.
 
 [02:37:38] Art Bell:  
-But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, "Look, we've been here 6,000 years. God created us literally, just the way it says in the Bible, and there is no other life out there." And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists. Lefty
+But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, "Look, we've been here 6,000 years. God created us literally, just the way it says in the Bible, and there is no other life out there." And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists.
+
+[02:38:30] H. Paul Shuch:  
+I'm not going to be-
 
 [02:38:30] Stanton Friedman:  
-Robertson or Jerry Falwell.
+Was that Pat Robertson or Jerry Falwell?
 
-[02:38:32] H. Paul Shuch:  
+[02:38:33] H. Paul Shuch:  
 I'm not going to begin to limit the capacity of the divine being. If you have a God that can create life on Earth, He can create life anywhere He chooses. I'm not going to tie His hands.
 
 [02:38:44] Art Bell:  

@@ -1358,7 +1358,7 @@ I'm sorry.
 And in fact, Lutz was having economic difficulties.
 
 [01:46:22] Joel Martin:  
-Right.
+Right. Exactly.
 
 [01:46:23] William Birnes:  
 He was having problems. That's what we're saying.
@@ -1370,7 +1370,7 @@ But
 And he needed an out, and that out-
 
 [01:46:26] Caller 3:  
-He didn't go up to- he didn't go up to Weber.
+He didn't go up to- he didn't go up to Weber and say-
 
 [01:46:28] Art Bell:  
 Wait wait wait a minute, guys. Wait a minute, guys. I was just sent a very nice gift, actually, from somebody. It's a gavel, and everybody was just going at it. So, order in the studio, one at a time. That's actually a gavel. Thank you, by the way, James Tim Cheney for it, sending it to me. Sounded pretty good, right?
@@ -1469,7 +1469,7 @@ I'm calling to verify about Father Malachi Martin.
 Oh my.
 
 [01:50:49] Caller 4:  
-Okay. I have been on the other side back in the day. I'm retired now, but what they're saying is very true. Bill and I have crossed paths before. Joel never, but Bill and I have, and it is very. I just want to substantiate that it is true. I've been associated with a couple of those three.
+Okay. I have been on the other side back in the day. I'm retired now, but what they're saying is very true. Bill and I have crossed paths before. Joel never, but Bill and I have, and it is very. I just want to substantiate that it is true. I've been associated with a couple of those three letters.
 
 [01:51:07] Art Bell:  
 Let's be clear. Let's be clear. You're saying that Father Malachi Martin, and you know this from personal. You know this firsthand. You're saying, right?
@@ -1962,10 +1962,10 @@ But he works for a place with three letters in it, and I'm not sure if he wants 
 I see, but according again to the gentleman that I have as guest right now, the only person present was the female that Malachi was associated with. Is that right, Bill?
 
 [02:21:04] William Birnes:  
-That's what Joel said.
+That's what Joel said, yeah.
 
 [02:21:06] Art Bell:  
-Yeah, or Joel, either one of you.
+Or Joel, either one of you.
 
 [02:21:07] William Birnes:  
 He was alone. Yeah, he was alone in the apartment

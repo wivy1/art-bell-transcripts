@@ -1250,10 +1250,10 @@ Yeah. What I primarily called for, I wonder if everybody is noticing, and maybe 
 Oh.
 
 [01:20:13] Caller 20 (Sky):  
-And
+And not only that, and-
 
-[01:20:13] Art Bell:  
-Now you're that. I don't. I don't know about that. That the ripples of that, sir, are still rippling.
+[01:20:14] Art Bell:  
+I don't know about that. That the ripples of that, sir, are still rippling.
 
 [01:20:19] Caller 20 (Sky):  
 Oh well, sure. Especially, you know, it's sad the way the way it's just going to keep torturing the family. I definitely feel for them. But Clinton, of course, you know, he made his political plug in the midst of all that. You know, trying to keep the Commerce Department's interest going because, you know, that's one of the ones that are being targeted. You know, for you know, being shut down.
@@ -1529,10 +1529,16 @@ Okay. What if China or Red China, which is which is correct? China. Okay. What i
 Well, that would be horrible.
 
 [01:44:55] Caller 24:  
-Yes, but you noticed you just heard on the news that that was you were saying that a person, a witness, saw lightning hit
+Yes, but you noticed you just heard on the news that that was you were saying that a person, a witness, saw lightning hit it?
 
-[01:45:03] Art Bell:  
-It. Yes, somebody claims that. Yes,
+[01:45:04] Art Bell:  
+Yes.
+
+[01:45:05] Caller 24:  
+I think it was a-
+
+[01:45:05] Art Bell:  
+Somebody claims that. Yes.
 
 [01:45:06] Caller 24:  
 I think it was a ray from one of those satellites, I think they're way ahead of what we think.

@@ -3947,7 +3947,7 @@ Where are you? Well, you're not going to tell us. All right. So, what is the Ill
 Oh, certainly not. Certainly not. What most people are familiar with the Illuminati, that has been disbanded. My organization took over about 17 odd years ago.
 
 [03:12:00] Art Bell:  
-So the Illuminati is now gone, and you or your organization have to replace them.
+So the Illuminati is now gone, and you or your organization have replaced them.
 
 [03:12:05] Caller 38:  
 There's a ragtag resistance, one might say.

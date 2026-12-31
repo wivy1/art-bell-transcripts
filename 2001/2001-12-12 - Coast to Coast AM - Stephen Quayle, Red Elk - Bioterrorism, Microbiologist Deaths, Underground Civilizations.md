@@ -2231,19 +2231,25 @@ Right.
 Yeah.
 
 [02:22:26] Red Elk:  
-It and it's so much so that I got a strange bump on my finger. Replying because I'm a one finger typist, so I write instead. And realized what it was, and I've had to shave it because it was a callus. It's a
+It and it's so much so that I got a strange bump on my finger. Replying because I'm a one finger typist, so I write—
+
+[02:22:34] Art Bell:  
+Uh-huh.
+
+[02:22:35] Red Elk:  
+Instead. And realized what it was, and I've had to shave it because it was a callus. And I—
 
 [02:22:40] Art Bell:  
-Carpal tunnel bump.
+Oh, it's a carpal tunnel bump.
 
 [02:22:42] Red Elk:  
 Yeah.
 
 [02:22:43] Art Bell:  
-All right,
+All right, so—
 
 [02:22:43] Red Elk:  
-So I'll get back to him eventually. But please make sure that you make it a self-addressed stamped envelope, or you're going to be out of luck.
+But I'll get back to him eventually. But please make sure that you make it a self-addressed stamped envelope, or you're going to be out of luck.
 
 [02:22:53] Art Bell:  
 Yeah. Okay, that's Red Elk, P.O. Box 166, Thorp, T-H-O-R-P, Thorp, Washington 98946. Right?

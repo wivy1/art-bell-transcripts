@@ -445,10 +445,22 @@ Yes,
 They resemble the boots that you would see with those type uniforms. They were dusty. They weren't polished or anything like that. They appeared to be old, like they'd been used. They walked up. They were walking towards us, and we kind of froze. We didn't know what to do. This was a few years, you know, quite a few years back. We just stood there.
 
 [00:43:03] Art Bell:  
-Freezing, freezing is one of two possibilities. If that happened, you either freeze or you run for your life. One of the two. Now
+Freezing, freezing is one of two possibilities.
+
+[00:43:07] Caller 3 (Corey):  
+Yeah.
+
+[00:43:07] Art Bell:  
+If that happened, you either freeze or you run for your life.
+
+[00:43:09] Caller 3 (Corey):  
+Or you-
+
+[00:43:11] Art Bell:  
+One of the two. Now-
 
 [00:43:12] Caller 3 (Corey):  
-They can't. They walked up. They stopped right in front of us. We both looked at each other. I bent down and tried to pick them up, and I couldn't grab them. And then they vanished
+They ca- They walked up. They stopped right in front of us. We both looked at each other. I bent down and tried to pick them up, and I couldn't grab them. And then they vanished
 
 [00:43:23] Art Bell:  
 Into thin air.
@@ -1759,7 +1771,7 @@ Oh, oh no, no. All right. Because you know they say I have read many times since
 That's right, and that's apparently what happened. Poor choice to begin with. Thank you, sir.
 
 [01:34:19] Caller 13:  
-All right,
+All right. Good night.
 
 [01:34:20] Art Bell:  
 Take care. Yeah, sure. Let's let's do Lucifer first. Great idea. I'm Art Bell, and this is Ghost to Ghost AM emanating from the high desert where it's cold and dark out there. Very, very dark out there.
@@ -2377,10 +2389,10 @@ I just one of the stories that I had was a friend of mine and my ex-husband's. H
 Yes, ma'am.
 
 [01:57:47] Caller 19:  
-And they were told of this one area of the house that was haunted. So they put a camera in this room one night. And
+And they were told of this one area of the house that was haunted. So they put a camera in this room one night.
 
 [01:57:58] Art Bell:  
-Just let it roll.
+And just let it roll?
 
 [01:57:59] Caller 19:  
 Yeah, under ultraviolet lights, and they got the ghost on film.

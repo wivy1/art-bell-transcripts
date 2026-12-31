@@ -383,7 +383,7 @@ The signal they sent out, I think, was to a star that was something like 50,000 
 It depends on the speed of their ride.
 
 [00:35:59] Charles Shults III:  
-Well, but still, the signal would have to reach them.
+Well, but still, the signal would have to reach them first.
 
 [00:36:02] Art Bell:  
 Yeah, well, that's true. Certainly, that's true. Anyway, one of them's on the way out there, but that's nothing. And it is kind of a puzzle when you think about it, isn't it, that we have the ability to send out, you know, hydrogen near hydrogen blasts into space as a beacon, but we're not doing it, and that really is the reason.

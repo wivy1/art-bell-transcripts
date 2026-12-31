@@ -842,13 +842,19 @@ Okay, so something's up, and I can so I open my eyes and I see something 6 or 7 
 Yes.
 
 [01:22:40] Caller 7 (Mike):  
-So I closed my eyes and.
+So I closed my eyes and-
 
 [01:22:43] Art Bell:  
-I understand that. Sleep
+I understand that.
 
 [01:22:44] Caller 7 (Mike):  
-And. Excuse me. I closed my eyes and went to hopefully went to sleep not so long after.
+Went to sleep, and-
+
+[01:22:46] Art Bell:  
+Excuse me?
+
+[01:22:47] Caller 7 (Mike):  
+I closed my eyes and went to- hopefully went to sleep not so long after.
 
 [01:22:50] Art Bell:  
 Now see, I have a very hard time buying that part. Closing your eyes, sure, it's like pulling the covers over your head. I understand that.
@@ -1166,7 +1172,13 @@ No, no, no, no, no, no, no, no.
 How do I have them call you?
 
 [01:34:31] Art Bell:  
-No, no, no. I'll give you a number. Okay. Are you ready to copy?
+No, no, no. I'll give you a number.
+
+[01:34:33] Caller 9:  
+Okay.
+
+[01:34:33] Art Bell:  
+Are you ready to copy?
 
 [01:34:35] Caller 9:  
 Yeah.
@@ -1196,13 +1208,13 @@ And it always fades out at the wrong time, huh?
 Oh yeah, yeah, it does. Yeah, it definitely does.
 
 [01:35:17] Art Bell:  
-I guess commercials
+Do you know that-
 
 [01:35:18] Caller 9:  
-good.
+I get the commercials good.
 
 [01:35:18] Art Bell:  
-Yeah. Everybody says that. Not only do they say that, but they say they think it's a plot that that we somehow faded out at the most interesting parts. I get a lot of letters like that.
+Do you- Yeah. Everybody says that. Not only do they say that, but they say they think it's a plot that that we somehow faded out at the most interesting parts. I get a lot of letters like that.
 
 [01:35:29] Caller 9:  
 Yeah, it does. It really does. Every once in a while, it's taken me three weeks to get this number so that I could call.
@@ -3503,13 +3515,13 @@ Right.
 I knew I remembered it from somewhere.
 
 [02:55:30] Caller 29:  
-Right, and that's www dot com, walking in winterland dot com, actually. Okay.
+Right, and that's www dot com, walking in winterland dot com, actually.
 
 [02:55:37] Art Bell:  
-Oh,
+Okay.
 
-[02:55:37] Caller 29:  
-Anyways, yeah. So I'm glad you got it, and you know, if you want to set it to music, you know, it's yours. You know, just take it. It's you can have the copyright and everything to it.
+[02:55:41] Caller 29:  
+Oh, anyways, yeah. So I'm glad you got it, and you know, if you want to set it to music, you know, it's yours. You know, just take it. It's you can have the copyright and everything to it.
 
 [02:55:50] Art Bell:  
 Well, I would have to come up with somebody worthy of singing it because that wouldn't be me. I assure you.
@@ -3905,10 +3917,10 @@ Yeah.
 Okay, absolutely depends on what sect you belong to.
 
 [03:15:01] Caller 31 (Jodea):  
-Exactly. I haven't. But I'm an
+Exactly. I have an interest-
 
 [03:15:03] Evelyn Paglini:  
-I'm an occultist, and so therefore I have studied all of the sects. I'm a practitioner.
+But I'm an occultist, and so therefore I have studied all of the sects. I'm a practitioner.
 
 [03:15:08] Caller 31 (Jodea):  
 Well, I'm on my way to studying as many as possible. Though what works most for me is Yoruba and Wicca. I'm an African American woman, and my question to you is this: What connection does metaphysics or magic have to do with schizophrenia and bipolar disorder? I'm working in the field of mental health, and I've noticed that many schizophrenic people tend to hear seven voices, which coincides with a lot of my Yoruba knowledge of the seven African gods. Also, I've noticed with manic depression, a lot of it seems to be extremely spiritual for many of the people, and in fact, the psychiatrist or psychologist will refer to it as a God fixation.
@@ -3956,7 +3968,13 @@ It's already begun.
 Yes, it is.
 
 [03:17:38] Art Bell:  
-It's we're in the middle of it now. That's what I would say, and it's all around us. You have but to.
+It's we're in the middle of it now.
+
+[03:17:41] Evelyn Paglini:  
+That's right.
+
+[03:17:41] Art Bell:  
+That's what I would say, and it's all around us. You have but to.
 
 [03:17:44] Evelyn Paglini:  
 Everybody should buy your book. Every and I'm not just using it as a plug. They need to know, and I like the fact that you now have on the show where they can get survival equipment, emergency.
@@ -3989,10 +4007,10 @@ I'm in Van Nuys, California.
 Van Nuys.
 
 [03:18:37] Caller 33:  
-Yes, my son and I, quite a few years ago, separately, have had curses put on us, me physically, and him, well, money wise, makes a lot but loses a lot. And I wonder if there's any way that I could write this lady, because I have taken my son to many people to have this removed, and it hasn't come off. Myself, no one has said they could take it off. I've been crippled for quite a few years now, and so I would like to write this doctor, if possible. All right.
+Yes, my son and I, quite a few years ago, separately, have had curses put on us, me physically, and him, well, money wise, makes a lot but loses a lot. And I wonder if there's any way that I could write this lady, because I have taken my son to many people to have this removed, and it hasn't come off. Myself, no one has said they could take it off. I've been crippled for quite a few years now, and so I would like to write this doctor, if possible.
 
-[03:19:25] Art Bell:  
-In other words, how to contact you, doctor?
+[03:19:27] Art Bell:  
+All right. In other words, how to contact you, doctor?
 
 [03:19:29] Evelyn Paglini:  
 Well, believe it or not, I am in the Sherman Oaks Van Nuys area, and they can write to me at Mystical Blend or Dr. Evelyn Paglini, and that's at P.O. Box 57932, Sherman Oaks, California 91413.
@@ -4108,8 +4126,14 @@ Yes, Jason.
 [03:22:07] Caller 36 (Jason):  
 Yes, I would like to know if she, if the doctor has any information on clays being used for certain curses. I might say, my aunt, I guess, or someone that I was related to, I think, had a woman that lived next door to her who didn't like her very much for some reason. I did believe was jealousy and I think the thing was she took some clay. The woman did, the witch or whatever she was, and put them in the oven.
 
-[03:22:32] Evelyn Paglini:  
-Yes, yeah, made an effigy. Right now they're using. You're talking about evolvement. Now they use image candles. They're wax figures, done in male or female, or you can take cloth and you can design it into a male or a female. And if you can get something like an article of clothing and a picture, it is called imitative and sympathetic magic.
+[03:22:33] Evelyn Paglini:  
+And made an effigy.
+
+[03:22:35] Caller 36 (Jason):  
+Yes, put them-
+
+[03:22:35] Evelyn Paglini:  
+Yeah, made an effigy. Right now they're using. You're talking about evolvement. Now they use image candles. They're wax figures, done in male or female, or you can take cloth and you can design it into a male or a female. And if you can get something like an article of clothing and a picture, it is called imitative and sympathetic magic.
 
 [03:22:53] Caller 36 (Jason):  
 Oh jeez, well she put these feet inside of a little wooden wood stove,

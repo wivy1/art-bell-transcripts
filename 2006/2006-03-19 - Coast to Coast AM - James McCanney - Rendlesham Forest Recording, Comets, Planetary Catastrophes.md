@@ -435,7 +435,34 @@ And it just keeps welling and welling and welling into a planetary catastrophe, 
 I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, "Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. 26 years ago, you know, I take my own program seriously. Bentwaters occurred 26 years ago, 1980. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, "My God, there's a tape of this," and he said, "Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, "Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.
 
 [00:21:40] Rendlesham patrol recording:  
-150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything? Just minor clicks. Minor clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. That about the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's the best deflection of the needle I've seen yet.
+150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients.
+
+[00:22:08] Charles Halt (recording):  
+Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything?
+
+[00:22:13] Monroe Nevels (recording):  
+Just minor clicks.
+
+[00:22:14] Charles Halt (recording):  
+Minor clicks.
+
+[00:22:15] Rendlesham patrol recording:  
+You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir.
+
+[00:23:33] Charles Halt (recording):  
+That about the center, Bruce?
+
+[00:23:34] Bruce Englund (recording):  
+Yes.
+
+[00:23:35] Charles Halt (recording):  
+Okay, let's go to the center.
+
+[00:23:37] Monroe Nevels (recording):  
+Yes, I'm getting more.
+
+[00:23:38] Charles Halt (recording):  
+That's the best deflection of the needle I've seen yet.
 
 [00:23:42] Charles Halt (recording):  
 Okay, can you give me an estimation?
@@ -465,7 +492,16 @@ Up to seven tenths, or seven, seven units. It's called on the .5 scale. Okay, wh
 Flying. Put it on the ground every once in a while. This looks like an abrasion on it.
 
 [00:25:55] Rendlesham patrol recording:  
-Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion point near the center. It is. Landing area. It may be old though. There's some stamp marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but... Are we getting any further? I'm going to shut the recorder off until we find something. Picking up. Picking up? What are we up to? We're up to two or three units. Deflection. You're getting any close to one pod?
+Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion point near the center. It is. Landing area. It may be old though. There's some stamp marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but...
+
+[00:26:39] Charles Halt (recording):  
+Are we getting any further? I'm going to shut the recorder off until we find something.
+
+[00:26:42] Monroe Nevels (recording):  
+Picking up here.
+
+[00:26:43] Charles Halt (recording):  
+Picking up? What are we up to? We're up to two, three units deflection. You're getting in close to one pod?
 
 [00:26:53] Monroe Nevels (recording):  
 Picking up something.
@@ -473,8 +509,20 @@ Picking up something.
 [00:26:57] Monroe Nevels (recording):  
 Picking up.
 
-[00:27:00] Rendlesham patrol recording:  
-Okay, it's still not going above three or four units. Picking up more, though. More frequently. Yes, you're staying steady. You're staying steady up around two to three to four units now. Yeah.
+[00:27:00] Charles Halt (recording):  
+Okay, it's still not going above three or four units.
+
+[00:27:02] Monroe Nevels (recording):  
+Picking up more, though. More frequently.
+
+[00:27:05] Charles Halt (recording):  
+Yes, you're staying-
+
+[00:27:06] Monroe Nevels (recording):  
+Yeah.
+
+[00:27:07] Charles Halt (recording):  
+You're staying steady up around two to three to four units now. Yeah.
 
 [00:27:14] Bruce Englund (recording):  
 Each one of these trees is facing in a blast, what we assume is a landing site. All have an abrasion facing in the same direction towards the center.
@@ -489,7 +537,40 @@ Pick it up. Let me see that. That's kind of funny. That's you're right about the
 Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
 
 [00:28:18] Rendlesham patrol recording:  
-We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. You got a tape measure with you? This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here. We are getting. Are getting readings on the tree? Taking samples from on the side facing the suspected landing site. Four clicks max, up to four. Interesting. That's right. We're taking a sample now. Four. That's the strongest point on the tree. Yes, sir. If you come to the back, there's no clicks whatsoever. No clicks at all on the back. It's all on the side facing. Interesting. The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within 10 feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them, you turn the light on, you'll notice the white streak on the tree. Indicates.
+We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. You got a tape measure with you? This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here.
+
+[00:29:20] Monroe Nevels (recording):  
+We are getting-
+
+[00:29:22] Charles Halt (recording):  
+You're getting readings on the tree you're taking samples from, on the side facing the suspected landing site?
+
+[00:29:28] Monroe Nevels (recording):  
+Four clicks max.
+
+[00:29:29] Charles Halt (recording):  
+Up to four. Interesting. That's right where you're taking the sample now.
+
+[00:29:32] Monroe Nevels (recording):  
+Four.
+
+[00:29:33] Charles Halt (recording):  
+That's the strongest point on the tree?
+
+[00:29:34] Monroe Nevels (recording):  
+Yes, sir. If you come to the back, there's no clicks whatsoever.
+
+[00:29:40] Charles Halt (recording):  
+No clicks at all on the back. It's all on the side facing-
+
+[00:29:41] Monroe Nevels (recording):  
+Maybe one or two.
+
+[00:29:44] Charles Halt (recording):  
+Interesting.
+
+[00:29:46] Rendlesham patrol recording:  
+The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within 10 feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them, you turn the light on, you'll notice the white streak on the tree. Indicates.
 
 [00:30:46] Charles Halt (recording):  
 Let me turn around to this tree over here now. Just a second. Which direction? Tree. I can see it. Give me a little side light, so I can find the tree. Okay, off.
@@ -526,14 +607,11 @@ Zero one forty-eight, we're hearing very strange sounds out of the farmer's barn
 [00:35:13] Charles Halt (recording):  
 We're 110, 120 degrees from the site. True to the clearing now. Still getting a reading on the meter, about two clicks. Meter jumped three to four clicks, getting stronger.
 
-[00:35:22] Rendlesham patrol recording:  
-Now it's coming up.
+[00:35:24] Rendlesham patrol recording:  
+Now it's stopped. Now it's coming up. Hold up, there we go. About approximately four foot off the ground, compass heading of 110 degrees.
 
-[00:35:26] Rendlesham patrol recording:  
-Hold up, there we go. About approximately four foot off the ground, coming to 110 degrees. All right, just turn the meter off.
-
-[00:35:36] Charles Halt (recording):  
-Gotta say that again. About 4 feet off the ground, about 110 degrees, getting a reading of about four clicks.
+[00:35:34] Charles Halt (recording):  
+All right, just turn the meter off. Gotta say that again. About 4 feet off the ground, about 110 degrees, getting a reading of about four clicks.
 
 [00:35:43] Rendlesham patrol recording:  
 Yes, sir. Yeah, but.

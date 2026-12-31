@@ -452,13 +452,13 @@ Keep people from being killed.
 Well, what are you talking about?
 
 [00:33:11] Caller 9:  
-Like, figure out eject all the passengers.
+Like, figure out a-
 
-[00:33:14] Art Bell:  
-You mean
+[00:33:13] Art Bell:  
+You mean eject all the passengers, you mean?
 
 [00:33:15] Caller 9:  
-Eject the cabin down with parachutes, like they do, like they would with the cockpitted spaceship.
+Eject the cabin down with parachutes, like they do, like they would with the cockpitted space shuttle.
 
 [00:33:20] Art Bell:  
 I don't think there's been any engineering that would achieve that yet, sir. Thank you. It is an idea, and it's being used on light planes. Light planes actually, some of them now have parachutes. So if they get in trouble, they pop a chute and the plane floats down. I'm not sure the parachute idea is functional with an airliner the size of a 737 or better. But you know, I'm not an engineer. What do I know? Wildcard line, you're on the air. Hello.
@@ -1933,13 +1933,13 @@ Hi, This is Marcia from Sacramento.
 Hello, Marcia.
 
 [02:14:07] Caller 21 (Marcia):  
-Hi. I have kind of a serious question here. Many, many years ago, I was working one evening and a man had come into where I was working and ordered a glass of red wine. And when I went to collect his money, he took my hand and he says, "Tell your mother we're watching over you." And of course I come back because I thought, "Who is this person?" And in the end, he had given me a card that said, "Devil may care." And I've been fighting this for approximately 23 years. They've been working on me a lot, and I'm pretty strong. I've you know they've worked at my kids. I keep I've been to Monsignor. I've had protection around me, and stuff.
+Hi. I have kind of a serious question here. Many, many years ago, I was working one evening and a man had come into where I was working and ordered a glass of red wine. And when I went to collect his money, he took my hand and he says, "Tell your mother we're watching over you." And of course I come back because I thought, "Who is this person?" And in the end, he had given me a card that said, "Devil may care." And I've been fighting this for approximately 23 years. They've been working on me a lot, and I'm pretty strong. I've you know they've worked at my kids. I keep I've been to Monsignor. I've had protection around me, and stuff. What's bringing it up right now is I'm looking on your website-
 
-[02:15:05] Art Bell:  
-What's bringing it up right now?
+[02:15:10] Art Bell:  
+Uh-huh.
 
-[02:15:07] Caller 21 (Marcia):  
-Yes, I'm looking on your website of this demon that they're showing, and I swear to God that is the man. And it just hit me.
+[02:15:11] Caller 21 (Marcia):  
+Of this demon that they're showing, and I swear to God that is the man. And it just hit me.
 
 [02:15:24] Art Bell:  
 I understand.

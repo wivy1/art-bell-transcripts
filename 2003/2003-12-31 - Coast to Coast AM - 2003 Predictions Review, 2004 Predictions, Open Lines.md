@@ -3280,13 +3280,19 @@ Yeah.
 I had a prediction I was going to make about terrorist activity this month, and I'm a remote viewer trained by Art by Ed Dames.
 
 [02:20:59] Art Bell:  
-Yeah, terrorism in December, you mean, or-
+Yeah, terrorism in December, you mean, or in-
 
 [02:21:02] Caller 49 (David):  
-No, in January.
+No, in-
 
 [02:21:04] Art Bell:  
-In January, okay, yes.
+January.
+
+[02:21:04] Caller 49 (David):  
+In January.
+
+[02:21:05] Art Bell:  
+Okay, yes.
 
 [02:21:06] Caller 49 (David):  
 And in gleaning the information, we go to a source to get information. Although this wasn't remote viewed, I'm also a healer and trained in other modalities.

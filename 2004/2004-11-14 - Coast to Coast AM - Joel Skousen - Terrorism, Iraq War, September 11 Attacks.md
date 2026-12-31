@@ -2032,7 +2032,13 @@ Over the years, I've disagreed with many of my guests. That's no secret, and ton
 Well, that really isn't the point, Art.
 
 [02:33:58] Art Bell:  
-But it is. I mean, if you're trying to set up this, you know, scenario of proofs you're talking about, then when it's like making a case, right? A homicide investigator has to construct a case consisting of proof that the perpetrator did the crime, and part of that would be to answer if it wasn't a plane, which Occam's Razor says it was, simplest explanation, the one that seemed to be true. Then you've got to say what happened to the plane?
+But it is. I mean, if you're trying to set up this, you know, scenario of proofs you're talking about,
+
+[02:34:05] Joel Skousen:  
+No, I'm not setting up-
+
+[02:34:05] Art Bell:  
+Then when it's like making a case, right? A homicide investigator has to construct a case consisting of proof that the perpetrator did the crime, and part of that would be to answer if it wasn't a plane, which Occam's Razor says it was, simplest explanation, the one that seemed to be true. Then you've got to say what happened to the plane?
 
 [02:34:30] Joel Skousen:  
 Well, you don't have to say if you don't know. That would be unwise. But I'll tell you, there were witnesses saw four planes in that sky during that time, and that's way too many planes than the government version.

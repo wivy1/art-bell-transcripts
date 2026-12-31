@@ -498,10 +498,10 @@ And two of the major flares in the last 20 years were at the time of major quake
 Well, and to make matters worse, for your end of the year little terror window here, we are due to have the highest activity from the sun right at the end of the year and the beginning of the year. Right in that exact same time, the sun is going to be at a solar maximum.
 
 [00:33:57] Jim Berkland:  
-Yep, and we may get that that great Leonid shower this year that we were promised last year
+Yep, and we may get that that great Leonid shower this year that we were promised last year too.
 
 [00:34:03] Art Bell:  
-too. We certainly may.
+We certainly may.
 
 [00:34:05] Jim Berkland:  
 Uh huh.

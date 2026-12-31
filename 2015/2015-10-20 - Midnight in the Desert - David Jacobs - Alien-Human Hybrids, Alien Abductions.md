@@ -442,7 +442,7 @@ When they were 5 and 6 and 10 years old on board.
 Right.
 
 [00:59:39] David Jacobs:  
-And they are sometimes brought to an abductee's house with a caretaker, an older hybrid, and taught what a kitchen is like, or what a computer is, what a television is, and things like that. But it doesn't matter. By the time they get here at age 17, 18, 19, they know nothing. There is so much to learn that children learn just through simple observation, seeing a million things a day that is absorbed into their minds. That is not in abductees' minds. That they have to learn a tremendous amount, especially interpersonal relations, but a tremendous amount about how to live on Earth. They don't know anything about humor. Humor is not part of their lives because everything is telepathic on board. Although they can speak orally when they're here, sarcasm, irony, things, inflections, that's all lost on them because somebody can say something and the way that they say it, you know, they're meaning exactly the opposite. With them, everything is taken literally until they learn what humor is, or they have to pick up the subtleties of the language that they just that they can't do on board a UFO. Not only that, but they don't know how old they are. They don't know how to treat people who give them. They don't know anything about presents, birthdays. They don't know anything about families. They don't know. They don't know their mother or father or sister or brother or whatever. They don't. They don't know how family interaction is. They don't know what a cousin is. I mean, it's just astounding what they don't know, even though they've been taught constantly, and they are.
+And they are sometimes brought to an abductee's house with a caretaker, an older hybrid, and taught what a kitchen is like, or what a computer is, what a television is, and things like that. But it doesn't matter. By the time they get here at age 17, 18, 19, they know nothing. There is so much to learn that children learn just through simple observation, seeing a million things a day that is absorbed into their minds. That is not in abductees' minds. That they have to learn a tremendous amount, especially interpersonal relations, but a tremendous amount about how to live on Earth. They don't know anything about humor. Humor is not part of their lives because everything is telepathic on board. Although they can speak orally when they're here, sarcasm, irony, things, inflections, that's all lost on them because somebody can say something and the way that they say it, you know, they're meaning exactly the opposite. With them, everything is taken literally until they learn what humor is, or they have to pick up the subtleties of the language that they just that they can't do on board a UFO. Not only that, but they don't know how old they are. They don't know how to treat people who give them. They don't know anything about presents, birthdays. They don't know anything about families. They don't know. They don't know their mother or father or sister or brother or whatever. They don't. They don't know how family interaction is. They don't know what a cousin is. I mean, it's just astounding what they don't know, even though they've been taught constantly, and they are unbelie-
 
 [01:01:28] Art Bell:  
 You know, I really, really hate to say this, Professor, but you know you are describing some people I know. No joke. You really are. People without a sense of humor, people who don't recognize holidays, birthdays, have trouble with these kinds of events. I'm so tempted to name this person, but I won't.
@@ -499,7 +499,13 @@ Got it. Got it. All right, Professor. If we're in the middle of the invasion you
 Yeah, and once again, there's a hell of a lot I don't know that just swamps what I do know. Obviously, but here's something. Here's at least something. There's a guy named Michael Menkin, and look him up on the internet if you want. And he makes hats that have look like baseball caps or World War II aviator hats, and you can wear these at night if you want. And abductees swear that in fact it stops abductions. It's got a special Velostat lining in it that prevents them from abducting people because they don't have the ability in some way to control people as much.
 
 [01:06:17] Art Bell:  
-Oh my God! So you're it's tinfoil hat time here. You're actually sort of talking about that, right?
+Oh my God! So you're it's tinfoil hat time here. You're actually sort of-
+
+[01:06:21] David Jacobs:  
+Yeah.
+
+[01:06:22] Art Bell:  
+Talking about that, right?
 
 [01:06:23] David Jacobs:  
 Exactly right. Except it's baseball cap type thing, which is much better than the World War II aviator hat.
@@ -532,7 +538,13 @@ And does it benefit us? That we don't know. Do they particularly care one way or
 Well, look with what you've been saying. If I had anything to do with this invasion, and I had been hearing you speak on this program and/or others, and I'm sure there have been many others, I would, I'd have you silenced pretty quick, Professor.
 
 [01:09:20] David Jacobs:  
-That will be my last book. How they tried to find me and what they tried to, and I never met a hybrid, and I'm not like Will Rogers. I never met a hybrid I didn't like, but I never met a hybrid. Period, and I, as far as I know, and I've never been abducted, and nobody's ever been in my bedroom, but I had interesting conversations. And here comes - if you think I was crazy before, now comes the crazy stuff through email and instant messaging. However, even though it sounds crazy, when I write this thing, you'll see there's a logical buildup to this, how this happened. There's a logic to it.
+That will be my last book. How they tried to find me and what they tried to, and I never met a hybrid, and I'm not like Will Rogers. I never met a hybrid I didn't like, but I never met a hybrid. Period, and I, as far as I know, and I've never been abducted, and nobody's ever been in my bedroom, but I had interesting conversations. And here comes - if you think I was crazy before, now comes the crazy stuff-
+
+[01:09:54] Art Bell:  
+Proceed.
+
+[01:09:55] David Jacobs:  
+Through email and instant messaging. However, even though it sounds crazy, when I write this thing, you'll see there's a logical buildup to this, how this happened. There's a logic to it.
 
 [01:10:08] Art Bell:  
 Go right ahead.
@@ -796,7 +808,7 @@ Yeah, right. Exactly.
 All right, caller, does that answer it for you?
 
 [01:38:38] Caller 2 (Lucy):  
-Well, just one of the things. Just something about the logic part of it. I was thinking that it's a really unclandestine move to abduct somebody on their way to meet with you of all people. But also, like with the pregnancy thing, with what we can do with cloning now, it seems like they would have figured out a more efficient way to get DNA from people than needing the egg thing, and then to have them incubate it, and then have to abduct them again. It's almost like they're doing it to draw attention to it, because they should, with such advanced technology, think that they would be able to hide it better, or to cover up people's memories better. Because our government showed decades ago that they could cover up memories and make them not able to show up in hypnosis. And so, if they figured that out, I'm sure the civilization would have figured it out too.
+Well, just one of the things. Just something about the logic part of it. I was thinking that it's a really unclandestine move to abduct somebody on their way to meet with you of all people. But also, like with the pregnancy thing, with what we can do with cloning now, it seems like they would have figured out a more efficient way to get DNA from people than needing the egg thing, and then to have them incubate it, and then have to abduct them again. It's almost like they're doing it to draw attention to it, because they should, with such advanced technology, think that they would be able to hide it better, or to cover up people's memories better. Because our government showed decades ago that they could cover up memories and make them not able to show up in hypnosis. And so, if they figured that out, I'm sure this civilization would have figured it out too.
 
 [01:39:35] Art Bell:  
 Okay.

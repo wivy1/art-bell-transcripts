@@ -1874,10 +1874,22 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Once again, here I am. By the way, I'm scanning some electron scanning microscope photographs of implants removed by Dr. Roger Leir, and I'm sort of doing that in the breaks tonight. We're going to get those up on the website tomorrow. Actual implants removed by a physician. We'll be talking with Doctor Leir later in the week. The BayGen Freeplay Radio is, if you're listening carefully tonight, to the storms going on in Canada, then you know power can go out in storms. The BayGen radio comes in two flavors. It is a remarkable radio with a device inside called the BayGen. And the clockwork generator is a device that, when wound for 30 seconds, on FM and shortwave bands, the radio plays for 30 minutes with no external power. Otherwise, nothing. 30 seconds of winding, 30 minutes of play, full room volume. Now, there is a second flavor of the BayGen. So, in other words, if the power goes off, you need, there are two things you immediately need. One is information. The second, if it is at night, is light. And it comes equipped with an LED light, a very bright LED that will light it up. You plug it into the side of the BayGen radio, and again, when you wind the radio for 30 seconds, and the light which lights for 30 minutes. If you're not comfortable with our weather right now, get comfortable with a BayGen. Now put it up in the closet or use it every day. It doesn't matter. Radio A, just the basic BayGen, is $119.95. Radio flavor B with the plug-in light is $149.95. The number to call is 1-800-562-6438 in the morning. 1-800-562-6438. For Valentine's Day, why not give your sweetheart the most romantic and unique gift in the universe? As your love. Boy, did I blow it! The BayGen radio comes from the C. Crane Company, and if you call the number I gave, you're going to get flowers. It's Absolutely Fresh Flowers. The C. Crane Company is 1-800-522-8863. That's 1-800-522. All right, back now to Stan. Somebody wants me to ask you about time travel, Stan. Possible?
 
 [02:30:45] Stanton Friedman:  
-Well, it depends on how you define it. Yeah, in quotes, physics. If you get close to the speed of light, time slows down for you. Movement. I've aged, you know, 800 years while you've just aged a year and a half, depending on how close to the speed of light you go. So you've traveled. There's a bunch of physicists working on far out astrophysics, wormholes. Anybody who saw Contact, my ride being far better than I expected, having read the book.
+Well, it depends on how you define it. Yeah, in quotes, physics. If you get close to the speed of light, time slows down for you. Movement. I've aged, you know, 800 years while you've just aged a year and a half, depending on how close to the speed of light you go. So you've traveled. There's a bunch of physicists working on far out astrophysics,
+
+[02:31:10] Art Bell:  
+Mm.
+
+[02:31:10] Stanton Friedman:  
+Wormholes. Anybody who saw Contact, my ride being far better than I expected, having read the book.
 
 [02:31:15] Art Bell:  
-Really? You're the first person. Finally, I loved Contact.
+Really?
+
+[02:31:16] Stanton Friedman:  
+Oh.
+
+[02:31:16] Art Bell:  
+You're the first person. Finally, I loved Contact.
 
 [02:31:20] Stanton Friedman:  
 Well, I read the book, and I was didn't like the book. There were too many potshots at UFOs in it. Typical Carl Sagan. But I really enjoyed it, and I was surprised. I didn't anticipate that. I, you know, it was one of those things I had to do because everybody would be asking me about, and I loved it. And so my daughter liked it too, as a matter of fact. So, what the heck? To each his own, I guess. But yeah, time travel. You know, it's not something you and I are going to be doing. Art within our lifespans, I don't believe. Effect of that, and certainly will cut the time to go large distances down. But you know, one of the things that bugs me is how the noisy negativists, as I call them, start talking about interstellar travel without really thinking about it. They'll talk about, look, how long it's going to take to get to the next galaxy. Frankly, I don't care about the next galaxy. I like the local neighborhood. Next galaxy is 1 million light years away. How about the thousand stars within 54 light years of here? You know, different kind of problem. In other words, it's at nine hundred speed light, just to pull a number out to go 37 light years. The distance to Zeta One and Zeta Two Reticuli, the stars that come out of the Betty Hill star map, another good abduction case. But at 99.99% of the speed of light, you can go 37 light years. Six months, pilot time. Now we've had astronauts. Others have had astronauts in space for longer than six months, you know, not such a big deal. So that sort of puts a lot of neighborhood within reach, doesn't it?
@@ -2117,7 +2129,7 @@ Calm down, Stan. From Mexico City, a strong earthquake shook Mexico's southern P
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222. And you may call Art on the wildcard line at area code 702-727-1295.
 
 [02:48:03] Art Bell:  
-Good morning, everybody. Stanton Friedman is my guest. You know, during the breaks here, I have been scanning Stan from Dr. Roger Leir electron scanning microscope photographs of implants taken out of people. If you see
+Good morning, everybody. Stanton Friedman is my guest. You know, during the breaks here, I have been scanning Stan from Dr. Roger Leir electron scanning microscope photographs of implants taken out of people. Have you see-
 
 [02:51:26] Stanton Friedman:  
 Roger, I was aware that he was doing the work. I'm so I'm anxious to see that. I'm also anxious to see. Also called of the supposed Roswell stuff that was made a big noise about during the presentation. You know the silicon. So I'm anxious to see the data. It's easy to leap to conclusions. People have had implants put in them. Some people. I haven't seen any good analysis of the implants.
@@ -2288,7 +2300,13 @@ Okay, thanks.
 Take care. This really is getting serious, Stan. There is something changing with regard to our climate. I don't think there's any question about it anymore.
 
 [02:57:30] Stanton Friedman:  
-Yeah, the jet stream is in a different place, and you know what we talk about is 100-year events, you know, or 500-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup.
+Yeah, the jet stream is in a different place, and you know what we talk about is 100-year events, you know, or 500-year floods or whatever.
+
+[02:57:40] Art Bell:  
+Right.
+
+[02:57:41] Stanton Friedman:  
+The ice storm back here in Quebec was- and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup.
 
 [02:57:52] Art Bell:  
 Right.
@@ -2450,10 +2468,16 @@ I have the- a copy of his check in my 108-page final report on Operation Majesti
 Lots and lots.
 
 [03:12:00] Stanton Friedman:  
-And it's one of those frustrating experiences. I consider Phil one of the top propagandists of the second half of the century because not only was he successful in keeping the press away from the subject, after all, he works for Aviation Week, and you know if there was anything going on, they would know about it. It's kind of the attitude, but through his work with CSICOP, the self anointed Committee for the Scientific Investigation of Claims of the Paranormal, he kept a lot of scientists away. Carl Sagan didn't do any research on UFOs; he depended on Phil. So his impact has been much greater than he's given credit for. I may not approve, but I have to admit that he's had a powerful impact. All right, good writer.
+And it's one of those frustrating experiences. I consider Phil one of the top propagandists of the second half of the century because not only was he successful in keeping the press away from the subject, after all, he works for Aviation Week, and you know if there was anything going on, they would know about it. It's kind of the attitude, but through his work with CSICOP, the self anointed Committee for the Scientific Investigation of Claims of the Paranormal, he kept a lot of scientists away. Carl Sagan didn't do any research on UFOs; he depended on Phil. So his impact has been much greater than he's given credit for. I may not approve, but I have to admit that he's had a powerful impact, and-
+
+[03:12:45] Art Bell:  
+All right.
+
+[03:12:45] Stanton Friedman:  
+Good writer.
 
 [03:12:46] Art Bell:  
-Here's somebody who sounds like they're coming at you as one would come at Phil. It says, "Our it's simply one listener's opinion concerning Stan Friedman. If it doesn't have the word government stamped on it ain't true. But who the hell can believe the government these days? And he said so himself. What a perfect disinformationist this guy is!"
+Here's somebody who sounds like they're coming at you as one would come at Phil. It says, "Art, simply one listener's opinion concerning Stan Friedman. If it doesn't have the word government stamped on it ain't true. But who the hell can believe the government these days? And he said so himself. What a perfect disinformationist this guy is!"
 
 [03:13:06] Stanton Friedman:  
 I don't understand that. When did I ever say if it doesn't have the government stamped on it ain't true? It makes no sense to me. I've spent time at 18 archives. I'm you know I'm certainly up as much as anybody is on government documents. But the government, I've been talking about a cosmic Watergate for an awful lot of years, and I prove it. You know, a year ago when I was on, I gave your people who sent their envelope a 900-word article on the cosmic Watergate. No question.

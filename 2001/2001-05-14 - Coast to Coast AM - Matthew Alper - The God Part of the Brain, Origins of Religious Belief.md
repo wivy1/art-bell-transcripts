@@ -201,7 +201,19 @@ But if the soul implies identity, then how can we suggest that there's an eterna
 But, Matthew, why can't you imagine a soul that transcends any single identity? That... that a soul that may have us coming back again and again. Many believe in reincarnation, for example.
 
 [00:27:18] Matthew Alper:  
-Well, again, then one would have to go up against a belief in a spiritual reality as a whole. And again, my only argument now... I've said this before. One cannot prove there is no God. One cannot prove there is no spiritual reality. I cannot prove that there is no such thing as a, you know, a invisible green dragon sitting on my head right now.
+Well, again, then one would have to go up against a belief in a spiritual reality as a whole. And again, my only argument now... I've said this before. One cannot prove there is no God. One cannot prove there is no spiritual reality.
+
+[00:27:35] Art Bell:  
+Mm.
+
+[00:27:35] Matthew Alper:  
+I cannot prove that there is no such thing as a, you know, a invisible green dragon.
+
+[00:27:42] Art Bell:  
+Right. You-
+
+[00:27:42] Matthew Alper:  
+Could be sitting on my head right now.
 
 [00:27:43] Art Bell:  
 However, you can now prove that certain areas of the brain are responsible for these feelings, these beliefs.

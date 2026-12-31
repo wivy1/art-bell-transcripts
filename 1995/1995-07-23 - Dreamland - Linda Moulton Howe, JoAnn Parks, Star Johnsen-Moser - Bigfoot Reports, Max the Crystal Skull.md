@@ -931,7 +931,7 @@ and everybody can see it. So they come over to the house, and what do they get o
 Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. They write me weeks and months later, saying, "Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.
 
 [00:56:51] Art Bell:  
-I admit there is some sort of drawing, or you feel drawn. I've got an extremely good photograph, the one I'm going to put on the bulletin board or publish, and you feel it's the divaest thing. You feel drawn to it. First time-
+I admit there is some sort of drawing, or you feel drawn. I've got an extremely good photograph, the one I'm going to put on the bulletin board or publish, and you feel it's the doggonest thing. You feel drawn to it. First time-
 
 [00:57:05] JoAnn Parks:  
 It's like he's got lost keys, and you are part of those keys, and he's finding keys to the puzzle.

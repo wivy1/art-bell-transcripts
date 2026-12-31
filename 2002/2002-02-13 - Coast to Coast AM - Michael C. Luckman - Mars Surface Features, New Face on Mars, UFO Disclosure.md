@@ -311,7 +311,19 @@ Yeah,
 Unbreakable.
 
 [00:28:43] Caller 4:  
-And it's like one of my buddy's girlfriends. I didn't know like she reads people. I never knew that. Yeah. And she told me when she was staring at me and she was like, "You have someone that watches over you." And I thought, you know, she was weird, you know. But then after a while, I started thinking about all this stuff and went, "Well, maybe this is true."
+And it's like one of my buddy's girlfriends. I didn't know- it's like she reads people.
+
+[00:28:48] Art Bell:  
+Yes.
+
+[00:28:48] Caller 4:  
+And I never knew that.
+
+[00:28:49] Art Bell:  
+Yeah.
+
+[00:28:50] Caller 4:  
+And she told me when she was staring at me and she was like, "You have someone that watches over you." And I thought, you know, she was weird, you know. But then after a while, I started thinking about all this stuff and went, "Well, maybe this is true."
 
 [00:29:02] Art Bell:  
 Well, listen, sir, I don't know what to tell you. Try not to test it.
@@ -922,7 +934,13 @@ That there's a strong possibility that we are Martians. That's why I said us.
 Well, if you live in New York, definitely.
 
 [00:52:30] Art Bell:  
-No, I'm serious. That there was a civilization on Mars. That Mars, obviously, for whatever reason, you can talk to Tom about that, lost its atmosphere, and when it did, they had the technology to get here and did, and we are they.
+No, I'm serious. That there was a civilization on Mars.
+
+[00:52:34] Michael C. Luckman:  
+Absolutely.
+
+[00:52:35] Art Bell:  
+That Mars, obviously, for whatever reason, you can talk to Tom about that, lost its atmosphere, and when it did, they had the technology to get here and did, and we are they.
 
 [00:52:45] Michael C. Luckman:  
 No, no question about it. I mean, even NASA, as conservative as they can be, have made statements like that
@@ -1168,10 +1186,16 @@ Yeah.
 They can drown you in information in some degree.
 
 [01:08:41] Michael C. Luckman:  
-Yeah, well, they know it would take you know a certain amount of time, but that people would be persistent, and that eventually it would come out. I also think that the Bush administration probably because for fairly obvious reasons, the fact that people that you know that people are so worried now about the terrorist problem, that this is a way of you know taking attention away from that and you know putting attention off onto some great adventure to go to Mars.
+Yeah, well, they know it would take you know a certain amount of time, but that people would be persistent, and that eventually it would come out. I also think that the Bush administration probably because for fairly obvious reasons, the fact that people that you know that people are so worried now about the terrorist problem, that this is a way of you know taking attention away from that and you know putting attention off onto some great adventure farther away.
 
-[01:09:11] Art Bell:  
-Yes. Well, they're right about that. It would divert our attention a little bit from what's been going on. It's been pretty serious and scary. And this, at least, is sort of on the- I guess. Let me rephrase that. I depending on what we would find on Mars, Michael, I'm not sure how the news would be received, and maybe that's something we ought to spend a little time getting your opinion on. If a mission to Mars resulted in irrefutable evidence that there had been life on Mars, and that probably that life had been us or our ancestors. Michael, the resulting furor over news like that would be beyond calculation.
+[01:09:10] Art Bell:  
+To go to Mars, yes.
+
+[01:09:11] Michael C. Luckman:  
+Yeah.
+
+[01:09:12] Art Bell:  
+Well, they're right about that. It would divert our attention a little bit from what's been going on. It's been pretty serious and scary. And this, at least, is sort of on the- I guess. Let me rephrase that. I depending on what we would find on Mars, Michael, I'm not sure how the news would be received, and maybe that's something we ought to spend a little time getting your opinion on. If a mission to Mars resulted in irrefutable evidence that there had been life on Mars, and that probably that life had been us or our ancestors. Michael, the resulting furor over news like that would be beyond calculation.
 
 [01:09:59] Michael C. Luckman:  
 I'm not sure that there would be a furor over it. I, you know, I mean, certainly there's a religious dimension to all this.
@@ -2492,10 +2516,16 @@ Ah, that's a new one on me, but that's very, very interesting, and that would ac
 It might.
 
 [02:23:27] Art Bell:  
-That's a totally new one on me. Let's see, about a third the mass, you say, which is about the mass of Mars that's missing from Earth. And
+That's a totally new one on me. Let's see, about a third the mass, you say,
+
+[02:23:32] Caller 13:  
+Mm-hmm.
+
+[02:23:33] Art Bell:  
+Which is about the mass of Mars that's missing from Earth.
 
 [02:23:36] Caller 13:  
-Perhaps what we see on Mars is part of that same civilization on Earth that built our pyramids here.
+And perhaps what we see on Mars is part of that same civilization on Earth that built our pyramids here.
 
 [02:23:42] Art Bell:  
 Ah, not bad, not bad. I think it would have to go back a lot further than that, but still, not bad, sir. Not bad at all. All right, thank you, Michael. Michael C. Luckman is up for you next on the first-time caller line. Hello.
@@ -2534,7 +2564,13 @@ I should have said really chemtrails. That's what everybody calls them.
 Yeah, yeah, I can tell you that New York. I mean, I have the skies have been absolutely covered at times with what looks like you know giant chalk markings of chemtrails all over the.
 
 [02:25:14] Art Bell:  
-Something's going on. Something's going on, and I do agree it's an effort to change something. I think there's something going on with chemtrails, and I think there's something going on with HAARP, and I'm not sure which one is working on the weather, and which one might be working on, perhaps some effort to cool the planet or something like that. I have no idea.
+Something's going on. Something's going on, and I do agree it's an effort to change something. I think there's something going on with chemtrails, and I think there's something going on with HAARP, and I'm not sure which one is working on the weather, and which one might be working on, perhaps some effort to cool the planet or something like that. I have
+
+[02:25:35] Michael C. Luckman:  
+Right.
+
+[02:25:35] Art Bell:  
+No idea.
 
 [02:25:36] Michael C. Luckman:  
 But it's certainly a massive program.
@@ -2590,8 +2626,8 @@ I find this absolutely fascinating, and I just wondered, could Michael tell us h
 [02:30:19] Michael C. Luckman:  
 `cosmicmajority.com`. Yeah. Well, once we can get our website back out, apparently everyone's been trying to get through, and you would go to `cosmicmajority.com`, or you could send us a an email at nebula- neb- I'm sorry, `nebula2002@aol.com`, and we'll be happy to give you membership information.
 
-[02:30:45] Caller 15 (Julie):  
-Well, that'd be great.
+[02:30:44] Caller 15 (Julie):  
+Uh-huh. Well, that'd be great.
 
 [02:30:47] Art Bell:  
 All right,

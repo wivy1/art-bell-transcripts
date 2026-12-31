@@ -2791,10 +2791,16 @@ I am not sure. There's no water on the islands anymore. In order to get it, the 
 Well, Ed, we've done it again. It's the end of the program and
 
 [03:18:01] Edward A. Dames:  
-Art. I've been honored to be a guest for the last three years. Your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to visit us here in Maui. Wai a lot of good aloha.
+Art. I've been honored to be a guest for the last three years. Your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to visit us here in Maui for a lot of good aloha.
 
 [03:18:24] Art Bell:  
-Nighttime we want. Good night.
+Thank you very much.
+
+[03:18:24] Edward A. Dames:  
+Anytime you want.
+
+[03:18:25] Art Bell:  
+Good night.
 
 [03:18:26] Edward A. Dames:  
 Good night.

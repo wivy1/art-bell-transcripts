@@ -1035,20 +1035,20 @@ That's all right. Go ahead.
 [01:42:27] Caller 1 (James):  
 Anyways, Neil, I've been listening to you, and I'm an American. You know, I've been over and I've lived a quarter of my life in the Middle East. Okay. While you're saying certain things, I think that you lose a little bit of I don't know how to put this to you. Just straight on. Lose a little bit of credibility when you're trying to say that the CIA is the reason for everything. When you don't look further back into history, I mean, the British have had more involvement in the Middle East than we have.
 
-[01:43:09] Neil Sanders:  
+[01:43:07] Neil Sanders:  
 Oh, I totally agree. I agree with that 100%.
 
 [01:43:10] Caller 1 (James):  
-And that
+And-
 
-[01:43:10] Art Bell:  
-Hold on, caller. He's agreeing with you. You don't want to miss that. Okay.
+[01:43:11] Art Bell:  
+Hold on, caller. He's agreeing with you. You don't want to miss that.
 
 [01:43:14] Caller 1 (James):  
-All right.
+Okay.
 
 [01:43:15] Art Bell:  
-He agrees.
+All right. He agrees.
 
 [01:43:16] Neil Sanders:  
 You're absolutely correct. I mean, this is the point that I was trying to make as well. Is that it's never as simple as that. Perhaps I have oversimplified by continuously saying the CIA was only to sort of you know try and cater to the audience that I felt that we were talking to, but you're absolutely correct. There are often cross contamination. A case in point would be the 1975 coup that the CIA, MI6, and also the Australian Secret Service took in Australia, where they deposed the Labor government because they wanted to close Pine Gap. And ever since, basically, there's been that involvement from MI6 and the CIA in the foreign policy of Australia. So you're absolutely right. Perhaps I did oversimplify that, but what is true is that there is foreign intelligence agencies' involvement in all sorts of conflict across the world.
@@ -1165,7 +1165,19 @@ Hello, me.
 Okay, great. My name is Marla. I'm calling from Los Angeles, and I'm curious about cults in general. And I'm wondering what your guest thinks about, for instance, Scientology and mind control and that sort of thing. And I wonder if they have any, if he has any comment about that.
 
 [01:50:41] Neil Sanders:  
-You're going to get us all in trouble talking about Scientology. They're going to be stood outside, screaming us. Scientology, for example, it's. I mean, it is a classic sort of cult mentality. That the point of it is to remove people and isolate them, to give them meaning, and to them an understanding of a place in the world, and this is why it's very difficult to break out of certain cults, because you've got to basically admit that you were wrong. So you go back to zero, but you don't-you were zero when you went in. The cult gave you some meaning, so to come out of it, same with the terrorist organisation, you're going to go back to psychologically less than zero. So it's very difficult. You need to offer somebody something other than that to sort of act as a mental crutch. What's certainly interesting is that the CIA were looking into the creation of cults and the manifestation of cults and how cults could be used for political gains, which like that in an offshoot of MKULTRA called MKOFTEN. Now this started in about 1953, just about the same time that Scientology was starting. Certain elements in the Scientology auditing process seem remarkably similar to a torture document that the CIA produced called the KUBARK document. Again, they basically promote isolation and overstimulation, which is, by the way, exactly what you get when you're on Facebook because you're isolated and you're overstimulated. The point of this, according to the KUBARK document, is to reduce you to a vegetative state where you can't make decisions on your own, and therefore it's used in interrogation scenarios. What the E-meter, I forget what it's called, the meter that you hold when you're doing the auditing during Scientology is basically like a crude lie detector, and so it amps up your stress, which is again a tactic of intelligence agencies in interrogation scenarios,
+You're going to get us all in trouble talking about Scientology.
+
+[01:50:42] Caller 2 (Marla):  
+Religions in general.
+
+[01:50:44] Neil Sanders:  
+They're going to be stood outside, screaming us.
+
+[01:50:46] Caller 2 (Marla):  
+Oh, wow. Yeah.
+
+[01:50:48] Neil Sanders:  
+Scientology, for example, it's. I mean, it is a classic sort of cult mentality. That the point of it is to remove people and isolate them, to give them meaning, and to them an understanding of a place in the world, and this is why it's very difficult to break out of certain cults, because you've got to basically admit that you were wrong. So you go back to zero, but you don't-you were zero when you went in. The cult gave you some meaning, so to come out of it, same with the terrorist organisation, you're going to go back to psychologically less than zero. So it's very difficult. You need to offer somebody something other than that to sort of act as a mental crutch. What's certainly interesting is that the CIA were looking into the creation of cults and the manifestation of cults and how cults could be used for political gains, which like that in an offshoot of MKULTRA called MKOFTEN. Now this started in about 1953, just about the same time that Scientology was starting. Certain elements in the Scientology auditing process seem remarkably similar to a torture document that the CIA produced called the KUBARK document. Again, they basically promote isolation and overstimulation, which is, by the way, exactly what you get when you're on Facebook because you're isolated and you're overstimulated. The point of this, according to the KUBARK document, is to reduce you to a vegetative state where you can't make decisions on your own, and therefore it's used in interrogation scenarios. What the E-meter, I forget what it's called, the meter that you hold when you're doing the auditing during Scientology is basically like a crude lie detector, and so it amps up your stress, which is again a tactic of intelligence agencies in interrogation scenarios,
 
 [01:52:37] Caller 2 (Marla):  
 Very interesting. Because I've always sort of felt that religions are a way to control the masses.
@@ -1385,10 +1397,16 @@ Hello, guys. Can you hear me?
 Yes, indeed.
 
 [02:08:48] Caller 4 (Estus):  
-All right, excellent. First time on Skype, actually, Neil. The stuff you've been talking about with like media study-it's something I find really fascinating. I studied a fair bit in university, and that point you made earlier with the show Narcos and in general the influence that entertainment has on our thinking, I had a couple questions that kind of fall under the same subject. My first is for someone who enjoys action movies, like the spectacle of it all and the characters and such, is it possible for people to still enjoy those movies and be completely divorced from an intent to influence their opinion on public policy or the military? And my second question-
+All right, excellent. First time on Skype, actually, Neil. The stuff you've been talking about with like media study-it's something I find really fascinating. I studied a fair bit in university, and that point you made earlier with the show Narcos and in general the influence that entertainment has on our thinking, I had a couple questions that kind of fall under the same subject. My first is for someone who enjoys action movies, like the spectacle of it all and the characters and such, is it possible for people to still enjoy those movies and be completely divorced from an intent to influence their opinion on public policy or the military? And my second question is-
+
+[02:09:30] Neil Sanders:  
+I would hope so.
 
 [02:09:30] Art Bell:  
-Let him answer that one first. Go ahead.
+Well, let him answer that one first. Go ahead.
+
+[02:09:32] Caller 4 (Estus):  
+Oh yeah, for sure.
 
 [02:09:32] Neil Sanders:  
 Yeah, I would hope so. I'm a big fan of action films and violent horrors and such like that. I yeah absolutely. You can just take it as entertainment and avoid the message. I mean, it's like an advertisement. You don't go out and buy every single product, particularly if you've seen through the advertisement. You know, if you sort of know that actually those Air Jordans aren't going to make me a better basketball player, and they're probably not going to make me any more successful with the ladies, then there's no point buying them. So in that sense, yeah, absolutely, you can watch them.
@@ -1493,7 +1511,7 @@ Thank you.
 Neil Sanders. Nice show.
 
 [02:18:38] Neil Sanders:  
-Thank you.
+Thank you. So kind of you.
 
 [02:18:39] Caller 6 (David):  
 Nice shout out to Dave McGowan.
@@ -1550,7 +1568,7 @@ Fine.
 Well, thank you.
 
 [02:20:39] Caller 7:  
-I'd like your opinion about what's going on. And you know what? The you spoke about the Illuminati. They've been behind everything from day one.
+I'd like your opinion about what's going on. Oh yeah, and you know what? You spoke about the Illuminati. They've been behind everything from day one.
 
 [02:20:48] Art Bell:  
 Of course.

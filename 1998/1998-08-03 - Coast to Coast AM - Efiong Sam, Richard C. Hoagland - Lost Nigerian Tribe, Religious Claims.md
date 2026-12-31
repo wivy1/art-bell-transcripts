@@ -790,7 +790,13 @@ In what way?
 [01:09:50] Efiong Sam:  
 Oh, in terms of disaster, some storms that man had never seen before. The effect will be it will be terrible, and the judgment coming is going to be a spiritual judgment. Every human race, even fishes in the water, the birds of the air, every living thing will feel and this significant change. So bring this to the entire universe. There's no time. People are still looking up in the sky, looking that Christ is going to crash land from the sky. It's not going to happen that way. It didn't happen before, so it's not going to happen this time. God is not. He doesn't do his own thing the way we human beings do. You know, he came at the first advent through the womb of a woman, and the same thing happened this time. You know, it's for us now to wake up and know that the time is hard for human beings to change and stop all the bad things that's been going on in the universe for generations. That we're going to give account of every action, every thing that we do in our life, we're gonna give account of it. So I come and put this message through you because I've been struggling. I struggle all the way, tried to get a hold of you when you were in Egypt and could not. So I came right back here and so that everybody could
 
-[01:11:37] Art Bell:  
+[01:11:38] Art Bell:  
+So you
+
+[01:11:38] Efiong Sam:  
+Maybe
+
+[01:11:39] Art Bell:  
 You actually tried to get hold of me in Egypt when I was there.
 
 [01:11:40] Efiong Sam:  

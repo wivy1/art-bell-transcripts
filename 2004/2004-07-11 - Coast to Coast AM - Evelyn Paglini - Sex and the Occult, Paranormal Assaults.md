@@ -795,7 +795,7 @@ Before you everywhere. Yeah, that really will work, Evelyn.
 Oh yes.
 
 [01:03:12] Art Bell:  
-Of course, this is somebody you're already fairly close to, since you're
+Of course, this is somebody you're already fairly close to, since you're in bed with them.
 
 [01:03:16] Evelyn Paglini:  
 Someone that you are living with. That is your lover, your mate, your partner.

@@ -2689,10 +2689,10 @@ Yeah.
 Well, it depends. A lot of the countries are very compliant, but others they're low tech. They keep all of their documents on 3 by 5 cards. They don't have them computerized. As long as you've got a good hard copy, there's not going to be a lot of problems. But you know, no one knows how the banking and brokerage industries, which are the ones that really hold our money, are gonna deal with this. I personally think that the stock market's going to take a big, big hit between October, November, and December. That a lot of people, win, lose or draw, are going to want to take their money out because they don't know what's going to happen. And you know, a lot of the banks, especially the very computerized ones, may have some very real problems. The banks that are low tech aren't going to have those kinds of problems.
 
 [02:57:33] Art Bell:  
-What I'm most worried about, Ed, is the panic factor. I think that's more likely to do us in than-
+What I'm most worried about, Ed, is the panic factor. I think that's more likely to do us in than the-
 
 [02:57:41] Edmund Pankau:  
-The perception is worse than reality every time.
+Perception is worse than reality every time.
 
 [02:57:43] Art Bell:  
 Precisely. If you know, I've heard it a million times from Gary North and a lot of other people, and that is that if everybody or even half of everybody went and withdrew just a little bit of their money, the banking system could no more handle it than the man in the moon.

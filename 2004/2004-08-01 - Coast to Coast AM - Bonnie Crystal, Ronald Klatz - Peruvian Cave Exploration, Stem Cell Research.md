@@ -1609,13 +1609,13 @@ All right, what?
 I'd love to take you to our 12th international congress in Chicago, because there are going to be thousands of doctors there from all over the world who know all about stem cells and nanotechnology and regenerative medicine and latest cosmetic surgical procedures and bioidentical hormones and DNA and mitochondrial repair. I mean, all the latest technology. You come for free. Any of your listeners, I'm going to let them in for 19 bucks at least into the exhibit hall, and there's going to be hundreds of exhibitors and thousands of doctors. How's that for a deal?
 
 [02:02:52] Art Bell:  
-Well, it sounds interesting. I guess what people will stand up and deliver the latest of what they.
+Well, it sounds interesting. I guess, what, people will stand up and deliver the latest of what they
 
 [02:03:00] Ronald Klatz:  
-We're going to have
+Well, we're going to have
 
 [02:03:01] Art Bell:  
-Are doing in research.
+Are doing in research?
 
 [02:03:02] Ronald Klatz:  
 52 presentations, all by scientists from major universities around the world, and we're going to have 200 companies that are going to be showing their latest technologies. Everything from lasers to laboratory equipment to new pills and potions and lotions for eliminating wrinkles and making you look young and sexy and feeling young and sexy. I mean the whole nine yards, and it's a $19 deal, and they get my book for free, and they get a CD-ROM with all the copies of Anti-Aging Medical News, which is the official journal of the American Academy of Anti-Aging Medicine for the last seven years, and they get a bag full of goodies on top of it. How's that for a deal?

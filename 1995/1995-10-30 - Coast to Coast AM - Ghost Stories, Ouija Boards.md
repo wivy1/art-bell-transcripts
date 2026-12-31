@@ -140,10 +140,10 @@ All right.
 And anyway, this guy, he was working on the inside, and he was doing a game, a baseball game or something.
 
 [00:30:47] Art Bell:  
-And
+Mm.
 
 [00:30:48] Caller 1 (Jeff):  
-My sister, she works over on the AM, and she does games every once in a while. But I usually work on the FM side.
+And my sister, she works over on the AM, and she does games every once in a while. But I usually work on the FM side.
 
 [00:30:58] Art Bell:  
 Right.
@@ -3543,16 +3543,22 @@ Well, hide under the bed. There's no place. Get underneath the bed or someplace.
 Well, look, I appreciate your story. It is unlike any I have ever heard, and I'm afraid it's going to have to be the topper for the
 
 [03:09:23] Caller 35 (Mary):  
-Oh
+Oh!
 
 [03:09:24] Art Bell:  
-For the day. I'm afraid. Well,
+For the day, I'm afraid.
 
 [03:09:25] Caller 35 (Mary):  
-I'll be.
+Well, I'll be!
 
 [03:09:26] Art Bell:  
-You know, the night just kind of flew by, as it were.
+You know, the night just kind of
+
+[03:09:27] Caller 35 (Mary):  
+Mm-hmm.
+
+[03:09:28] Art Bell:  
+Flew by, as it were.
 
 [03:09:29] Caller 35 (Mary):  
 Well, I've been trying for quite a few years to get in. This is the first time I managed.

@@ -754,7 +754,13 @@ Well, this, of course, is the model that life originated on Mars. And in our hyp
 Sure,
 
 [01:24:54] Richard C. Hoagland:  
-As opposed to an Earth, sure. That the environment, particularly the gravity, was more conducive for them to hang out at Mars, and so that's where they put their base and colonies and decided to set up housekeeping. That's theory number one. Theory number two is that they are indigenous Martians. That we in fact are looking at the relics of an ancient epoch when Mars created life, it evolved up the evolutionary ladder, developed intelligence and technology,
+As opposed to an Earth,
+
+[01:24:55] Art Bell:  
+Sure.
+
+[01:24:56] Richard C. Hoagland:  
+That the environment, particularly the gravity, was more conducive for them to hang out at Mars, and so that's where they put their base and colonies and decided to set up housekeeping. That's theory number one. Theory number two is that they are indigenous Martians. That we in fact are looking at the relics of an ancient epoch when Mars created life, it evolved up the evolutionary ladder, developed intelligence and technology,
 
 [01:25:18] Art Bell:  
 Supported by this story. And we're about out of time. Number three,
@@ -1069,10 +1075,16 @@ Burn them. Let me finish this.
 I know, I know.
 
 [02:01:20] Stephen Bassett:  
-Get them in there, and they're destroyed along with everything else. And then you see, but then if in fact anybody squawks, if some UFO searcher turns up, says, "Oh no, you destroyed the absolute evidence of the Roswell crash," or if you, or if anybody else turns up and says you've done something terrible, they can then say, "Oh, we never got the letter," and blame the archives. Possible deniability. As we move to this, you know the timeline that we're on, which I've told you several times, March '99 is, I believe, the target date for disclosure by the government. As this timeline winds down, and as people start to get a little worried about where they fall in all this, or whatever their agenda is, there is a potential for a scorch earth policy to develop. And the way this process is set up, they can utilize the system, utilize the archives, and then use the archives as a scapegoat if anything is raised or a question is raised. This is a bad deal for the archives. It is a bad deal for the UFO community. Is a bad deal for the American public. Now, one of the things I was about to get to was that is that I know that you know Richard. I know Richard right now knows people that would back those trucks up tomorrow and would have for these documents. Richard would personally go up there. He would personally go, and I would drive him up there. The point is, well,
+Get them in there, and they're destroyed along with everything else. And then you see, but then if in fact anybody squawks, if some UFO searcher turns up, says, "Oh no, you destroyed the absolute evidence of the Roswell crash," or if you, or if anybody else turns up and says you've done something terrible, they can then say, "Oh, we never got the letter," and blame the archives. Possible deniability. As we move to this, you know the timeline that we're on, which I've told you several times, March '99 is, I believe, the target date for disclosure by the government. As this timeline winds down, and as people start to get a little worried about where they fall in all this, or whatever their agenda is, there is a potential for a scorch earth policy to develop. And the way this process is set up, they can utilize the system, utilize the archives, and then use the archives as a scapegoat if anything is raised or a question is raised. This is a bad deal for the archives. It is a bad deal for the UFO community. Is a bad deal for the American public. Now, one of the things I was about to get to was that is that I know that you know Richard. I know Richard right now knows people that would back those trucks up tomorrow and would have for these documents.
+
+[02:02:27] Art Bell:  
+Richard would personally go up there.
+
+[02:02:29] Stephen Bassett:  
+He would personally go, and I would drive him up there. The point is-
 
 [02:02:32] Richard C. Hoagland:  
-Richard already has taken a team of eight of our experts in a variety of fields, and a couple years ago we swooped down on the National Space Science Data Center outside of Washington and spent two days going through the photographic archives of the Apollo and lunar and you know unmanned lunar orbiter and the Mars data, and we found extraordinary problems and discrepancies and missing film, and then we found film that was in such a bad state of degradation that we physically offered to raise the $20,000 to replace it from the originals, presumably kept in the vacuum vault in Houston. And a few days after we made the offer, suddenly NASA headquarters coughed up the money, and so the film archive got replaced because we made an on-site visit. There is a precedent for what Steve and I have been discussing.
+Well, Richard already has taken a team of eight of our experts in a variety of fields, and a couple years ago we swooped down on the National Space Science Data Center outside of Washington and spent two days going through the photographic archives of the Apollo and lunar and you know unmanned lunar orbiter and the Mars data, and we found extraordinary problems and discrepancies and missing film, and then we found film that was in such a bad state of degradation that we physically offered to raise the $20,000 to replace it from the originals, presumably kept in the vacuum vault in Houston. And a few days after we made the offer, suddenly NASA headquarters coughed up the money, and so the film archive got replaced because we made an on-site visit. There is a precedent for what Steve and I have been discussing.
 
 [02:03:24] Stephen Bassett:  
 But what he told me was that while some groups in the past have been able to take some documents,
@@ -1114,7 +1126,7 @@ The Kingdom of Nye.
 Again, here's Art.
 
 [02:07:57] Art Bell:  
-Now again, here I am. The Kingdom of Nye is Nye County, Nevada, where I broadcast from. Mr. X from Santa Rosa, California, faxes Art. It's like fireworks over the radio waves. Great show. Stephen Bassett is here. Richard C. Hoagland is here. Steve are discussing the destruction of documents, aren't we? Not also. I just want to drop this in for all of you. There has been a phone call I received the last day or two from Egypt, from Cairo, from Boris Said. And Boris has information so sensitive that we were going to put him on the air from Egypt, but the situation there now is deteriorated so badly that it would be quite dangerous for him to do so from Egypt. He'll be back in the U.S. on Tuesday. We'll probably be scheduling a show next week with Boris Said, and Said, and I wish I could tell you more right now. I do have the information, but for his own safety, we can't do that. Look for that program next week. Tomorrow night, I would like to remind the audience that we've got kind of a follow-up show on what's going on with the sun. Our son Charles Cagle will be here, the CEO of Singularity Technologies. He's been on once before, along with Stan Deyo from Perth, Australia. That will be tomorrow night on the program. In a moment, we'll get back to Richard and Stephen. Just smart, just smart. Stephen Bassett is the nation's only ufologist, or actually, I guess I should say, the nation's only lobbyist for various ufology groups. That we have him here this evening with us this morning, along with Richard C. Hoagland, and we should, gentlemen, develop whatever you want to develop over the next segment, because I think we want to bring in Ron Nicks toward the bottom of this hour. So, Richard, point us.
+Now again, here I am. The Kingdom of Nye is Nye County, Nevada, where I broadcast from. Mr. X from Santa Rosa, California, faxes Art. It's like fireworks over the radio waves. Great show. Stephen Bassett is here. Richard C. Hoagland is here. Richard and Steve are discussing the destruction of documents, aren't we? Not also. I just want to drop this in for all of you. There has been a phone call I received the last day or two from Egypt, from Cairo, from Boris Said. And Boris has information so sensitive that we were going to put him on the air from Egypt, but the situation there now is deteriorated so badly that it would be quite dangerous for him to do so from Egypt. He'll be back in the U.S. on Tuesday. We'll probably be scheduling a show next week with Boris Said, and Said, and I wish I could tell you more right now. I do have the information, but for his own safety, we can't do that. Look for that program next week. Tomorrow night, I would like to remind the audience that we've got kind of a follow-up show on what's going on with the sun. Our sun. Charles Cagle will be here, the CEO of Singularity Technologies. He's been on once before, along with Stan Deyo from Perth, Australia. That will be tomorrow night on the program. In a moment, we'll get back to Richard and Stephen. Just smart, just smart. Stephen Bassett is the nation's only ufologist, or actually, I guess I should say, the nation's only lobbyist for various ufology groups. That we have him here this evening with us this morning, along with Richard C. Hoagland, and we should, gentlemen, develop whatever you want to develop over the next segment, because I think we want to bring in Ron Nicks toward the bottom of this hour. So, Richard, point us.
 
 [02:10:09] Richard C. Hoagland:  
 Well, let me make a couple of points. Stephen and I have a friendly gentleman's disagreement on a very important point, which is Stephen seems to feel we're on some kind of inevitable railway track to quote disclosure of the ET issue, which includes ruins, you know, what NASA's found and has kept hidden from us, you know, potential things like Roswell, potential contact between the U.S. government and aliens, abductions-the whole nine yards-it's all going to fall out of the closet on some kind of railway track. My position is
@@ -1483,9 +1495,15 @@ Well, as I stood at the intersection of the main highway that comes into Pahrump
 Correct.
 
 [02:39:58] Ron Nicks:  
-All right, but you can still trace these beds by coloration or they stand out more. They're a little less erosive. They may be like a band that you can see come right down across these hills in little valleys and out little little hills on the mountain itself. You just trace these bands right along, right down into the alluvium. You can see them just fine. You don't see, however, anything vertically or cutting those bands at ninety degrees from standing at that intersection, looking north at those spectacular mountains in the Birch Spring Range, you don't see major features similar to those that, again, they're at an angle, but you know so what? You don't see things at 90 degrees to those that have the same striking characteristic, do you? No, but you do see that on these two hills.
+All right, but you can still trace these beds by coloration or they stand out more. They're a little less erosive. They may be like a band that you can see come right down across these hills in little valleys and out little little hills on the mountain itself. You just trace these bands right along, right down into the alluvium. You can see them just fine. You don't see, however, anything vertically or cutting those bands at ninety degrees from standing at that intersection, looking north at those spectacular mountains in the Birch Spring Range, you don't see major features similar to those that, again, they're at an angle, but you know so what? You don't see things at 90 degrees to those that have the same striking characteristic, do you?
 
-[02:40:49] Art Bell:  
+[02:40:46] Art Bell:  
+No.
+
+[02:40:47] Ron Nicks:  
+But you do see that on these two hills on Mars.
+
+[02:40:51] Art Bell:  
 Indeed, you do, and that photograph, by the way, folks, is on my website right now. Go look. Go click on Ron Nicks' name at `www.artbell.com` and take a look for yourself. What should they specifically look for, Ron?
 
 [02:41:06] Ron Nicks:  
@@ -1513,7 +1531,7 @@ And it looks just like that. You can see that down at the lower end of that angl
 Okay, Ron, it's very impressive to me that you say these things as a professional. My next obvious question to you would be, science, I think, is submitting findings to colleagues and getting verification and having your findings tested. Now, I know that it's tough to get people to go public, but you have talked to other geologists, people in your field, privately. What are you being told?
 
 [02:42:42] Ron Nicks:  
-Well, one of them told me, "My God, why doesn't somebody do something?" And it was like, you know, what do you think I'm trying to get you to do? Another one, and Alcantar says, but I'll explain that too. And Alcantar, he says, well, I see some unusual things, but I'm not ready to say that they are forms that are manufactured. I said, fair enough. However, consider this: you are a PhD who has looked at this probably two or three hours, and you have immediately recognized that there is something unusual, and you do not have a stock answer for what these could be, what it could be. Granted, you haven't had an opportunity to do your homework, and as a result of that, I you know I accept your observation, but don't overlook the fact that within a very short period of time you immediately home right in on what is unusual. So that's what some of these folks are saying.
+Well, one of them told me, "My God, why doesn't somebody do something?" And it was like, you know, what do you think I'm trying to get you to do? Another one, in all candor, says, but I'll explain that too. In all candor, he says, well, I see some unusual things, but I'm not ready to say that they are forms that are manufactured. I said, fair enough. However, consider this: you are a PhD who has looked at this probably two or three hours, and you have immediately recognized that there is something unusual, and you do not have a stock answer for what these could be, what it could be. Granted, you haven't had an opportunity to do your homework, and as a result of that, I you know I accept your observation, but don't overlook the fact that within a very short period of time you immediately home right in on what is unusual. So that's what some of these folks are saying.
 
 [02:43:43] Art Bell:  
 Do you accept the fact that there are members of the public who will go to the website and they will look at what you have described without educated eyes and say what a bunch of crap?
@@ -1885,7 +1903,7 @@ Extremely threatening. We talked tonight.
 Yeah.
 
 [03:18:40] Richard C. Hoagland:  
-And he is his investigation is in a virtual state of because a lot of his people are terrified of what's been going on.
+And he is his investigation is in a virtual state of paralysis because a lot of his people are terrified of what's been going on.
 
 [03:18:48] Art Bell:  
 I know.
@@ -1918,7 +1936,7 @@ Wild card. I know. Public, being public, I know.
 Incredible visibility. I have no fear for my personal safety. The mode of attack on Enterprise has been legal, financial. It's been double dealing. It's been people showing up who claim to be one thing and turn out to be another.
 
 [03:20:04] Art Bell:  
-Well, that's plenty of good reason, Richard, to be wary. Wild card line, you're on the air with Richard C. Hoagland. Hello. Going once. Hello.
+Well, that's plenty of good reason, Richard, to be wary. Wild card line, you're on the air with Richard Hoagland. Hello. Going once. Hello.
 
 [03:20:13] Caller 2 (Bob):  
 Hello.

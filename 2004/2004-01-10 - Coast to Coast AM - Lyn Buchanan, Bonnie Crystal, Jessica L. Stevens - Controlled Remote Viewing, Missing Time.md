@@ -1517,13 +1517,19 @@ You had interest in his daughter.
 I was just trying to impress her, you know, cute little redhead girl.
 
 [01:35:13] Art Bell:  
-Well, if Dad thought you had this kind of power and knew you were interested in his daughter, right away you're probably possessed anyway. As far as
+Well, if Dad thought you had this kind of power and knew you were interested in his daughter, right away you're probably possessed anyway, as far as he's concerned.
 
 [01:35:20] Lyn Buchanan:  
 Well, now that you come to think of it, you know, I don't think I would like my daughter doing that either.
 
 [01:35:25] Art Bell:  
-Yeah, well, as well with an influencer, no, no. But boy, that ability certainly would have application in those areas, no question about it.
+Yeah, well, with an influencer, no.
+
+[01:35:28] Lyn Buchanan:  
+No.
+
+[01:35:31] Art Bell:  
+But boy, that ability certainly would have application in those areas, no question about it.
 
 [01:35:35] Lyn Buchanan:  
 Well, yeah, it would. But you know, for the first time ever, this talent that had appeared and that I thought was so neat, for the first time ever, I started questioning whether it was maybe evil or something.

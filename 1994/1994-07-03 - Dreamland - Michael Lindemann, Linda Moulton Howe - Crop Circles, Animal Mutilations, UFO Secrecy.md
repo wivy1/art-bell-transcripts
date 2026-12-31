@@ -459,7 +459,7 @@ But even so, it would appear that these high civilizations arose rather inexplic
 I am currently of the opinion, and am desperately groping for data, I might add, that probably there have been infusions of information from off-world sources or from sources that we would not call human. That this has probably happened periodically over time, and that that would account, in some cases, for the sudden appearance of extraordinary civilizations in places that were not supportive of civilization prior.
 
 [00:48:33] Art Bell:  
-Why, then, would that knowledge not have contributed to a general rise, rather than the possibility of there having been a highly technical civilization previously?
+All right. Why, then, would that knowledge not have contributed to a general rise, rather than the possibility of there having been a highly technical civilization previously?
 
 [00:48:46] Michael Lindemann:  
 Well, you know, in some cases it did contribute to a general rise. For example, we really trace a lot of what we call modern civilization today all the way back to Sumeria. If Sumeria was a - one of the seed beds of this round, let us say, of civilization and technology, an enormous amount of that has been passed down virtually unchanged through the Babylonians and Assyrians, and shared with the Egyptians, and may even have filtered eastward toward the Vedic cultures, and certainly became the basis for the cultures of the Middle East, and from there on to the Minoan culture, the Greek culture, and the Roman culture, and from there, of course, in a straight line to us. There is no question that there has been a long path of more or less unbroken handing down.

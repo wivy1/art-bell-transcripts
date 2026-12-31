@@ -313,7 +313,13 @@ I want to talk about basic subject: static electricity.
 What about it?
 
 [00:28:19] Caller 6 (John):  
-Well, what I noticed is in the last year or two. I'm calling, by the way, from Springfield, Oregon, and listening to KOH, but anyway, what I've noticed is the you know every time you scooch out of your car, normally if it was kind of a cloudy, overcast day, you know, a lot of moisture in the air, yes, high humidity,
+Well, what I noticed is in the last year or two. I'm calling, by the way, from Springfield, Oregon, and listening to KOH, but anyway, what I've noticed is the you know every time you scooch out of your car, normally if it was kind of a cloudy, overcast day, you know, a lot of moisture in the air,
+
+[00:28:51] Art Bell:  
+Yes.
+
+[00:28:51] Caller 6 (John):  
+High humidity,
 
 [00:28:52] Art Bell:  
 Yes,
@@ -415,7 +421,7 @@ He did. I loved him. Also, a funny thing happens in Vancouver is we have a symph
 Yes.
 
 [00:31:10] Caller 7:  
-And we got the policemen on horses, and of course, people. You know, they sometimes take some booze along with them. That's supposed to, right?
+And we got the policemen on horses, and of course, people. You know, they sometimes take some booze along with them. Not supposed to, right?
 
 [00:31:16] Art Bell:  
 They would be the Royal Mounted, right?
@@ -433,7 +439,7 @@ I'd like to. I mean, I could just imagine swinging. You know, poor horse. I don'
 No, no, the drunk hit the horse. You mean, socked the horse?
 
 [00:31:38] Caller 7:  
-He hit the horse.
+He hit the horse with his fist.
 
 [00:31:39] Art Bell:  
 Well, that's really sick.
@@ -466,10 +472,7 @@ Well, better to dig and nothing to happen than you to be above ground saying, "D
 You know, I kind of feel that way.
 
 [00:32:41] Art Bell:  
-Mm-hmm.
-
-[00:32:43] Art Bell:  
-Well, then dig it, sir. I mean, follow your, you know, follow your feelings. If you think you should dig a hole, then dig a hole. What are you going to put on top of it? Boards, dirt?
+Mm-hmm. Well, then dig it, sir. I mean, follow your, you know, follow your feelings. If you think you should dig a hole, then dig a hole. What are you going to put on top of it? Boards, dirt?
 
 [00:32:52] Caller 8 (Mark):  
 It's probably steel.
@@ -1404,7 +1407,7 @@ Well, the grid needs your help. I'm serious. It does. We now have 38 states with
 That's fair.
 
 [01:24:34] Richard Perez:  
-That is extremely fair. And the point here is that I'm off grid by 6 miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about $200,000." This was in the mid-'70s.
+That is extremely fair. And the point here is that I'm off grid by 6 miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about two hundred-" This was in the mid-'70s.
 
 [01:24:53] Art Bell:  
 Yeah.
@@ -1416,7 +1419,13 @@ They said $280,000, unless there's something kinky going on.
 Well, you mean if it's the average installation?
 
 [01:25:00] Richard Perez:  
-Well, no, it was per mile, and they said, well, if there's like mountains and creeks and right of way, and you know all this, and it gets kinky and the prices go up.
+Well, no, it was per mile, and they said, well, if there's like mountains and creeks and right of way, and-
+
+[01:25:05] Art Bell:  
+Ay yi yi.
+
+[01:25:06] Richard Perez:  
+You know, all this, and it gets kinky and the prices go up.
 
 [01:25:09] Art Bell:  
 Uh-huh.
@@ -2283,7 +2292,13 @@ All right, and a subscription, how much?
 $22.50 a year, and that'll buy you six issues. We come out bi-monthly, and we're now in our sixteenth year of publication.
 
 [02:26:21] Art Bell:  
-All right. Why, Richard, is the RV world so far ahead of the housing world in terms of alternative power and so forth? Well, I mean, they're miles ahead of them.
+All right. Why, Richard, is the RV world so far ahead of the housing world in terms of alternative power and so forth?
+
+[02:26:35] Richard Perez:  
+Well, because you're-
+
+[02:26:35] Art Bell:  
+I mean, they're miles ahead of them.
 
 [02:26:37] Richard Perez:  
 Yeah, because they're not tied down to an electric line all the time. You're often in a place where it is inconvenient or impossible to plug in. So, what do you, well, I mean, you're in the same situation that I am at home. You're off grid, and if you're off grid, you have two choices: you can run a generator, which is noisy, smelly, and very expensive, or you can do something else. And something else that these people are doing is solar, and it's just revolutionized the RV industry. It's an option on most RVs these days.

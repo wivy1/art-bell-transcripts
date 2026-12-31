@@ -380,10 +380,16 @@ Yeah.
 I've had a couple of them happen. I'm not going to rehash them, but they do send you into a state of shock. And so I completely understand that you sort of shut down for a while, but eventually it works on you, and you want to be able to talk about what happened to you.
 
 [01:01:53] Tobias McGriff:  
-Mm-hmm. I was always very comfortable documenting other people's stories. That's why I was down there. You know, I wasn't looking for my own stories. And then this just hit me. You know, just it just came to me. And you know, for and this is somebody who is looking for it, wanting it to happen, open to it. Never, I mean, I've had one or two odd things happen, you know, before that, but nothing of this magnitude, and then it just comes up to you. It didn't happen in a basement of an old house at 2 o'clock in the morning with investigation equipment. It happens in broad daylight while you're sitting on a bench looking at a free map.
+Mm-hmm. I was always very comfortable documenting other people's stories. That's why I was down there. You know, I wasn't looking for my own stories. And then this just hit me. You know, just it just came to me. And you know, for and this is somebody who is looking for it, wanting it to happen, open to it. Never, I mean, I've had one or two odd things happen, you know, before that, but nothing of this magnitude, and then it just comes up to you. It didn't happen in a basement of an old house at 2 o'clock in the morning with investigation equipment. It happens in broad daylight while you're sitting on a bench looking at a free map. You know, just-
 
 [01:02:27] Art Bell:  
-You know, just all right. In all the time you had to dissect what you saw, did you come to sort of any conclusion about what had happened?
+All right. In all the time you had to dissect what you saw,
+
+[01:02:32] Tobias McGriff:  
+Mm-hmm.
+
+[01:02:33] Art Bell:  
+Did you come to sort of any conclusion about what had happened?
 
 [01:02:37] Tobias McGriff:  
 I eventually ended up speaking to a gentleman who was part of a voodoo village north of Savannah called Oyotunji, and I relayed the experience to him in trust because we became friends, and he told me that I had experienced what is referred to what we would call me what we would call a shapeshifter, what they call a hag, and he said the two or three favorite forms of this thing is it'll usually take the form of someone you love or are close to, or of a little girl or of a white cat. Now, what the logic is behind that, I don't know, but he said those are the three things how it usually comes to you. And I asked him why does it come to you, and he said typically it's because these things are said to live off the unhappiness of people. They're psychic vampires of sorts. You know that's where you start moving usually into some of these night attacks with these you know black shadow figures, if you will. And he said usually it's because they are identifying you as a potential victim or host. And I didn't reveal this to him. I've never revealed it to anyone. But I did have something extremely traumatic that had happened to me a few weeks before I went down there. And I'm not one to be depressed, but I was. I was in the depths of probably some of the worst depression I've ever been in when I was in Savannah when it happened. So that really, really struck home with me.

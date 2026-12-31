@@ -398,7 +398,7 @@ Yes.
 And what did you find, and how did your own words, sir?
 
 [01:10:14] Philip J. Corso:  
-Yes. Well, just let me go back a little bit. General Trudeau said he's going to send for me. He told me this. He came over to visit Germany, and when I came back, he sent for me, and the chief of personnel called me. I ran to General Trudeau and I said, General Birdfield. And yes, he said, watch things for me. They feel the rest don't understand. And that is what General Birdfield just described to you what he meant really. So he made me his special assistant. Then about oh, I'd say a week or 10 days passed, and I was appointed on the technology division. When I moved into the technology division, just shortly after that, General Trudeau called me and said, I'm delivering a file cabinet to you. He said, you're going through it, and you start working up a plan of action and recommendations to me,
+Yes. Well, just let me go back a little bit. General Trudeau said he's going to send for me. He told me this. He came over to visit Germany, and when I came back, he sent for me, and the chief of personnel called me. I ran to General Trudeau and I said, General Birdfield. And yes, he said, watch things for me. They feel the rest don't understand. And that is what Bill Birnes just described to you what he meant really. So he made me his special assistant. Then about oh, I'd say a week or 10 days passed, and I was appointed on the technology division. When I moved into the technology division, just shortly after that, General Trudeau called me and said, I'm delivering a file cabinet to you. He said, you're going through it, and you start working up a plan of action and recommendations to me,
 
 [01:11:10] Art Bell:  
 Without telling you what was in it.
@@ -566,7 +566,7 @@ And I put it aside, and I looked back and I looked back. Was I remiss? I had the
 How did you even decide where to take any item that you might have?
 
 [01:20:16] Philip J. Corso:  
-Yes, what happened? General Trudeau made a point to contact most of the industries in the Fortune 500.
+Here's what happened. General Trudeau made a point to contact most of the industries in the Fortune 500.
 
 [01:20:22] Art Bell:  
 Right.

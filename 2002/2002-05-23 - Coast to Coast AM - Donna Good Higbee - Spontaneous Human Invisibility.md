@@ -1214,7 +1214,19 @@ I would definitely welcome it. Let me just proceed with my next little bit of in
 Fire away.
 
 [01:49:51] Donna Good Higbee:  
-Just to back up for people who've just popped in, we've talked about geomagnetic levels falling, electromagnetic frequencies rising, and then the planetary grid is definitely changing and becoming more powerful, higher frequency. There's one more little piece to stick in the mix here, and that would be the human brain wave frequencies. Just follow this: you've got your beta waves, 14 to 30. That's our normal, active everyday type awareness. Got alpha waves, 18 to 13 hertz, which is your meditation and relaxation, and then your dreamy, creative states where the theta waves, 4 to 7 hertz. Well, okay. If you've got the Schumann resonance, the electromagnetic frequencies rising, they're coming closer to where we might be in more of a relaxed, normal, not an active everyday state, but more of a content, kind of peaceful state. They're coming closer to that.
+Just to back up for people who've just popped in, we've talked about geomagnetic levels falling, electromagnetic frequencies rising, and then the planetary grid is definitely changing and becoming more powerful, higher frequency. There's one more little piece to stick in the mix here.
+
+[01:50:09] Art Bell:  
+Okay.
+
+[01:50:10] Donna Good Higbee:  
+And that would be the human brave wave- brain wave frequencies.
+
+[01:50:14] Art Bell:  
+Mm-hmm.
+
+[01:50:16] Donna Good Higbee:  
+Just follow this: you've got your beta waves, 14 to 30. That's our normal, active everyday type awareness. Got alpha waves, 18 to 13 hertz, which is your meditation and relaxation, and then your dreamy, creative states where the theta waves, 4 to 7 hertz. Well, okay. If you've got the Schumann resonance, the electromagnetic frequencies rising, they're coming closer to where we might be in more of a relaxed, normal, not an active everyday state, but more of a content, kind of peaceful state. They're coming closer to that.
 
 [01:51:01] Art Bell:  
 That's interesting.

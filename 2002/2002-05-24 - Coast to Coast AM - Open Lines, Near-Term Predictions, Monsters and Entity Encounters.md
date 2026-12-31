@@ -190,7 +190,7 @@ Yeah, there's actually two things that occur. Thank you for the call.
 Oh, thank you.
 
 [00:33:54] Art Bell:  
-The first is there is a mortal moment, and hunters will tell you because they know there's an instant, or sometimes more than an instant, that we share this with animals to some degree now, and human beings. It's largely blotted out by contemporary environment and experience and all the rest of it. But it is not gone. It's in us as much as it's in animals. The animals just pay attention to it. We don't. There's this mortal moment when you know, even though you may not know what it is that's about, you're a predator is after you, and you can feel it. And it may occur an instant before death or a minute before death. Animals know it when a hunter's got a bead on them; they just know it for an instant before that bullet goes. Animals that are being stalked by others suddenly know it at frequently too late, but there is that mortal instant, and that's certainly what she experienced when it was hit the dirt time. And then, of course, she perhaps saved her own life by thinking as she did and virtually making herself invisible. What a program last night, huh? East of the Rockies, you're on the air. Hello.
+The first is there is a mortal moment, and hunters will tell you because they know there's an instant, or sometimes more than an instant, that we share this with animals to some degree now, and human beings. It's largely blotted out by contemporary environment and experience and all the rest of it. But it is not gone. It's in us as much as it's in animals. The animals just pay attention to it. We don't. There's this mortal moment when you know, even though you may not know what it is that's about, a predator is after you, and you can feel it. And it may occur an instant before death or a minute before death. Animals know it when a hunter's got a bead on them; they just know it for an instant before that bullet goes. Animals that are being stalked by others suddenly know it at frequently too late, but there is that mortal instant, and that's certainly what she experienced when it was hit the dirt time. And then, of course, she perhaps saved her own life by thinking as she did and virtually making herself invisible. What a program last night, huh? East of the Rockies, you're on the air. Hello.
 
 [00:35:21] Caller 3 (Mark):  
 Yes, hi. My name is Mark, and I'm calling from Bradley, Illinois. I'm listening to you through 890 AM WLS in Chicago.
@@ -367,7 +367,7 @@ First was okay. I'm sorry. The first one would be of someone who's worked for th
 You know somebody.
 
 [00:45:55] Caller 5 (Terry):  
-I wait till I finish the story. You're not going to believe me.
+I... Wait till I finish the story, Art. You're not going to believe what happened to me.
 
 [00:45:59] Art Bell:  
 Okay, you. I'm trying to get stories.
@@ -682,7 +682,7 @@ Yeah, and thank you for bringing the Second Renaissance to us. I'm calling with 
 Something that you think will occur within six weeks, right?
 
 [00:54:42] Caller 7 (Jim):  
-Yes.
+Yes, and you...
 
 [00:54:43] Art Bell:  
 Okay. Just blurt it out. What is it?
@@ -2167,7 +2167,7 @@ And I have a very strong telepathic connection to this person, and I feel like, 
 Only astrally, or have you ever met this person physically?
 
 [02:10:35] Caller 19:  
-This is a person. This person is-is this real? He's a real person.
+This is a person. This person is real. He's a real person.
 
 [02:10:38] Art Bell:  
 Yeah, but I'm saying, have you had actual physical face-to-face contact with this person in real life as well as astrally?
@@ -2203,10 +2203,10 @@ Right.
 And they go, "Well, I don't know." So there's your answer.
 
 [02:12:43] Caller 19:  
-You know, I think a lot of people go into who are new at astral projection or who are not familiar with it. Go into looking for some kind of pleasurable sexual experience.
+You know, I think a lot of people go into who are new at astral projection or who are not familiar with it. Go into looking for some kind of pleasurable sexual experience. Maybe...
 
 [02:12:53] Art Bell:  
-Yeah, I had a lady like that a little while ago. Did you hear that, lady?
+Yeah, I had a lady like that a little while ago. Did you hear that lady? She was...
 
 [02:12:56] Caller 19:  
 Yeah, I did. And you know, I want to say a word of caution to anyone who is seeking any kind of like sexual or emotional gratification through astral projection. It's a very serious thing, and it may at first seem like it's something harmless or something that could be beneficial to you. But like you said, you may perhaps be opening up a door to something that may be more powerful than you really expect, and you should always be very careful. You know, and you should pray or meditate or whatever. You know.

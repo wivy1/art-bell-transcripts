@@ -1632,10 +1632,16 @@ And he has, an electronic clock when he goes when he checks out.
 Yes, sir.
 
 [01:55:36] Caller 18 (Aku):  
-And he has to put a right code in there. And so when he puts the right code, there's a well, it kind of goes in the alarm on mode. So if there's someone in the mansion, it of course alarms the local police or so forth. So you put the right code in and wait for the right signal, the green light or so forth. And the well, the story goes that he puts the right code in, and what you get instead of very good green light like always, but you get also a child laughing. And I know you like a child, especially a child ghost. But anyway, you put the right code in, and you hear a child laughing. Well, of course you disable the alarm system to check if there's really a child in. Well, you go in, it's totally dark. Well, you can't see anything. You just you can't hear anything either. Either so you just well you go out, and put the code on again, and well, you see the green light going again, seeing that okay, so alarm system is on again, and you just wait, and you hear, the child again, laughing. Well, you just what else? What else? There what else? There is to do? Do you just have to put the alarm code on again and check the inside again to see if there is anyone inside? But there's no one inside, and what can you do? You just have to go outside again and put the code again and after that, well, it didn't appear again, but
+And he has to put a right code in there. And so when he puts the right code, there's a well, it kind of goes in the alarm on mode. So if there's someone in the mansion, it of course alarms the local police or so forth. So you put the right code in and wait for the right signal, the green light or so forth. And the well, the story goes that he puts the right code in, and what you get instead of very good green light like always, but you get also a child laughing. And I know you like a child, especially a child ghost. But anyway, you put the right code in, and you hear a child laughing. Well, of course you disable the alarm system to check if there's really a child in. Well, you go in, it's totally dark. Well, you can't see anything. You just you can't hear anything either. Either so you just well you go out, and put the code on again, and well, you see the green light going again, seeing that okay, so alarm system is on again, and you just wait, and you hear, the child again, laughing. Well, you just what else? What else? There what else? There is to do? Do you just have to put the alarm code on again and check the inside again to see if there is anyone inside? But there's no one inside, and what can you do? You just have to go outside again and put the code again and after that, well, it didn't appear again, but anyway.
 
 [01:57:53] Art Bell:  
-It was something. So, in other words, it was something. Once it does it again and again and again like that, either you've got a bad alarm system or you've got something that you probably don't want to know about. All the way from Finland. Okay, let's make another choice. Always hard to choose, but we'll go to New Mexico and Candace. Candace.
+It was something. So, in other words, it was-
+
+[01:57:56] Caller 18 (Aku):  
+Yeah.
+
+[01:57:56] Art Bell:  
+It was something. Once it does it again and again and again like that, either you've got a bad alarm system or you've got something that you probably don't want to know about. All the way from Finland. Okay, let's make another choice. Always hard to choose, but we'll go to New Mexico and Candace. Candace.
 
 [01:58:18] Caller 19 (Candace):  
 Well, happy Halloween, Art, and Roswells.

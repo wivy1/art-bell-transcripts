@@ -967,10 +967,22 @@ What is it again?
 This is called boost surveillance and tracking system.
 
 [01:01:26] Art Bell:  
-In other words, detecting ICBMs in the boost phase of
+In other words, detecting ICBMs
+
+[01:01:29] Albert Taylor:  
+Exactly.
+
+[01:01:29] Art Bell:  
+In the boost phase of
+
+[01:01:31] Albert Taylor:  
+Exactly.
+
+[01:01:31] Art Bell:  
+Arising.
 
 [01:01:32] Albert Taylor:  
-during the launch phase.
+During the launch phase.
 
 [01:01:33] Art Bell:  
 Yeah.

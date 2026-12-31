@@ -1519,7 +1519,7 @@ Well, you know, I'm a believer in Aurora in the sense that something was tested 
 Yes, but speaking of aircraft and invisibility, do you know of any work going on to make aircraft invisible
 
 [02:31:12] Nick Cook:  
-To the human eye?
+To the human eye? Yeah.
 
 [02:31:13] Art Bell:  
 Yes, indeed,

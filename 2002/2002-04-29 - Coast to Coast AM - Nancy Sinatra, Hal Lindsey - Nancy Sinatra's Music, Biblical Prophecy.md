@@ -17,13 +17,7 @@ Thanks, Art. Hi, everybody.
 It's great to have you. You're somewhere, no doubt, in California.
 
 [00:07:55] Nancy Sinatra:  
-Yes, sir. I am West LA,
-
-[00:07:57] Nancy Sinatra:  
-West Los Angeles.
-
-[00:07:58] Nancy Sinatra:  
-It's gorgeous. It was beautiful here today.
+Yes, sir. I am West LA, West Los Angeles. It's gorgeous. It was beautiful here today.
 
 [00:08:02] Art Bell:  
 You know, that is the way this particular song, "Some Velvet Morning," that I just play and play and play. A lot of people in the audience, you know, never heard it before. A lot of younger people, never heard the song before, and they just went absolutely— I got thousands of emails, thousands. You know, they all thought it was-
@@ -704,13 +698,7 @@ With the makeup and the hair and what to wear, because I, you know, at my age, s
 Well, it doesn't look that way, though.
 
 [00:50:40] Nancy Sinatra:  
-Well, thank you.
-
-[00:50:41] Nancy Sinatra:  
-It does.
-
-[00:50:43] Nancy Sinatra:  
-It looks that way, but you know, you do the best you can with what you got. You know.
+Well, thank you. It does. It looks that way, but you know, you do the best you can with what you got. You know.
 
 [00:50:49] Art Bell:  
 All right, look, I will start playing from California Girl. I wish you all the luck. We're out of time in this hour. They go very, very, very quickly. It's going to be a hit. Don't worry, Nancy.
@@ -1796,10 +1784,10 @@ Who talks about the mark of the beast.
 East of the Rockies, call toll free 1-800-825-5033.
 
 [03:17:19] Art Bell:  
-I can't-
+Oh, I can't-
 
 [03:17:19] Caller 2:  
-Okay, well, let me just-
+Okay, well, let me just say-
 
 [03:17:20] Art Bell:  
 I can't let you give that out on the air, sir. We don't, we don't-

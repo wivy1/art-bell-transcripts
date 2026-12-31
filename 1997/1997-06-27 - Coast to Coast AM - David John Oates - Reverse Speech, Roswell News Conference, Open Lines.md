@@ -1048,13 +1048,19 @@ Oh no, absolutely not.
 There was no secret. There was no sharing.
 
 [01:19:17] David John Oates:  
-No, and in point of fact, he actually says, "I have no information about that." Share
+No, and in point of fact, he actually says, "I have no information about that."
 
 [01:19:23] Art Bell:  
-A secret with NASA? Unbelievable!
+Share a secret with NASA? Unbelievable!
 
 [01:19:25] David John Oates:  
-Yeah, he obviously has information, and obviously NASA and the Air Force are clueding and looking at their files. Sure, she believes NASA. I mean, there we go. You know, I've got 30 odd reversals here that are just as amusing and as pointed as not quite as clear as the NASA ones, and not quite as much information. I don't think this man knows a great deal. He knows enough to be dangerous, and well, we'll discuss it as we play the reversals. You know, they'll pretty much speak for themselves.
+Yeah, he obviously has information, and obviously NASA and the Air Force are colluding and looking at their files.
+
+[01:19:33] John Haynes (reversed recording):  
+Share a secret with NASA.
+
+[01:19:35] David John Oates:  
+I mean, there we go. You know, I've got 30 odd reversals here that are just as amusing and as pointed as not quite as clear as the NASA ones, and not quite as much information. I don't think this man knows a great deal. He knows enough to be dangerous, and well, we'll discuss it as we play the reversals. You know, they'll pretty much speak for themselves.
 
 [01:19:59] Art Bell:  
 All right.
@@ -1078,13 +1084,28 @@ So that's his-
 I remember that. Yes.
 
 [01:20:51] David John Oates:  
-That's his very opening statement, and he says, "Road with the plans." Road with the plans. And once more, time. Do it again. Road with the plans.
+That's his very opening statement, and he says, "Road with the plans."
+
+[01:20:56] John Haynes (reversed recording):  
+Road with the plans.
+
+[01:20:58] David John Oates:  
+And once more, time. Do it again.
+
+[01:21:00] John Haynes (reversed recording):  
+Road with the plans.
 
 [01:21:01] Art Bell:  
 Road with the plans.
 
 [01:21:03] David John Oates:  
-What plans? I mean, I actually think this is a very simple statement. They planned. They planned this out, you know, and he's been involved in it or ridden with them. Wouldn't do it one more time. Road with the plans. Okay, there's obviously an ulterior motive behind all of this. It's seen the plan significantly. This next one, I just cracked up laughing on this. I actually had to stop work. It was just so funny. Talking about the video.
+What plans? I mean, I actually think this is a very simple statement. They planned. They planned this out, you know, and he's been involved in it or ridden with them. Wouldn't do it one more time.
+
+[01:21:14] John Haynes (reversed recording):  
+Road with the plans.
+
+[01:21:16] David John Oates:  
+Okay, there's obviously an ulterior motive behind all of this. It's seen the plan significantly. This next one, I just cracked up laughing on this. I actually had to stop work. It was just so funny. Talking about the video.
 
 [01:21:33] John Haynes (recording):  
 Let me read my prepared statement, and then we will roll a short video that Captain McAndrew will talk about, and

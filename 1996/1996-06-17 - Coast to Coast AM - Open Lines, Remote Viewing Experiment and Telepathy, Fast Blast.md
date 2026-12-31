@@ -761,10 +761,10 @@ Me too. Most of them have slipped by, though.
 Now they have. I've suffered through your cats, and I'm a veterinary technician.
 
 [00:45:43] Art Bell:  
-Ah. And
+Ah.
 
 [00:45:44] Caller 9:  
-So I have a lot of empathy for you, but what's on my mind tonight actually is I'm going on vacation to Sandpoint, Idaho, and I don't know how to get a hold of you.
+And so I have a lot of empathy for you, but what's on my mind tonight actually is I'm going on vacation to Sandpoint, Idaho, and I don't know how to get a hold of you.
 
 [00:45:57] Art Bell:  
 You mean how to listen to me in Sandpoint, Idaho?
@@ -1031,10 +1031,19 @@ You did, huh?
 Yeah. Am I- I'm allowed to use it, right?
 
 [00:52:24] Art Bell:  
-Yeah. Oh, yeah.
+Um-
 
-[00:52:25] Art Bell:  
-I gave it away. I mean, whoever gets on it first.
+[00:52:24] Caller 12:  
+You said-
+
+[00:52:24] Art Bell:  
+Yeah. Oh, yeah. I gave it away. I mean, whoever gets on it-
+
+[00:52:27] Caller 12:  
+Well-
+
+[00:52:27] Art Bell:  
+First.
 
 [00:52:27] Caller 12:  
 Got it. Got it.
@@ -1815,7 +1824,17 @@ I think that what you're looking at is a triangular prism with a bunch of colors
 [01:21:40] Art Bell:  
 No.
 
-No. Nope. Far off. Okay. You didn't concentrate hard enough.
+[01:21:41] Caller 22:  
+No.
+
+[01:21:41] Art Bell:  
+Nope.
+
+[01:21:42] Caller 22:  
+Far off. Okay.
+
+[01:21:43] Art Bell:  
+You didn't concentrate hard enough.
 
 [01:21:45] Caller 22:  
 Okay.
@@ -2241,13 +2260,25 @@ All right.
 Are you looking at a crystal ball, by chance?
 
 [01:38:18] Art Bell:  
-Nope. Okay. No, because I talked about that crystal ball on the air once or twice, and so that would be too easy a shot.
+Nope.
 
-[01:38:25] Caller 29:  
-Yeah.
+[01:38:20] Caller 29:  
+Okay.
 
-[01:38:26] Art Bell:  
-No, no, no. This is a very unusual item. Okay. Pick so that people couldn't just randomly guess it.
+[01:38:20] Art Bell:  
+No, because I talked about that crystal ball on the air once or twice, and so that would be too easy a shot.
+
+[01:38:26] Caller 29:  
+Yeah. So-
+
+[01:38:27] Art Bell:  
+No, no, no. This is a very unusual item. Picked-
+
+[01:38:30] Caller 29:  
+Okay.
+
+[01:38:30] Art Bell:  
+Picked so that people couldn't just randomly guess it.
 
 [01:38:33] Caller 29:  
 Okay. Well, I just thought I'd try.
@@ -2702,7 +2733,13 @@ Thank you.
 Bye. There you go, folks. There's one who hit it. There's one back in Erie, Pennsylvania. Long shot, too. West of the Rockies, you're on the air. Hello.
 
 [01:51:36] Caller 36:  
-Yeah, I'm going to turn my radio off here. All right. Well, first of all, happy birthday to you.
+Yeah, hi. Let me turn my radio off here.
+
+[01:51:39] Art Bell:  
+All right.
+
+[01:51:40] Caller 36:  
+Well, first of all, happy birthday to you.
 
 [01:51:41] Art Bell:  
 Thank you.
@@ -4796,10 +4833,7 @@ Oh, happy birthday, Art from Pete in Portland.
 Thank you.
 
 [02:52:39] Caller 183 (Pete):  
-As I looked up in the sky, let Chupacabra drop white wax in my eye.
-
-[02:52:43] Art Bell:  
-I'm glad the Bigfoot don't fly.
+As I looked up in the sky, La Chupacabra dropped whitewash in my eye. Boy, I'm glad the Bigfoot don't fly.
 
 [02:52:46] Art Bell:  
 Yeah, there you go, first-time caller line, you're on the air.

@@ -1709,7 +1709,7 @@ Well, you can't see through the shaft, right? The shaft's got a bend in it, so y
 So that would cut off the vibration.
 
 [02:18:33] Boris Said:  
-Well, the point is that it certainly wasn't there to keep the rain out. If the shaft is 8 inches square and
+Well, the point is that it certainly wasn't there to keep the rain out. If the shaft is 8 inches square and 200 feet long.
 
 [02:18:37] Art Bell:  
 You're darn right. Well, you're darn right. All right, Boris, hang tight. We'll be right back. Bottom of the hour. This is Coast to Coast.

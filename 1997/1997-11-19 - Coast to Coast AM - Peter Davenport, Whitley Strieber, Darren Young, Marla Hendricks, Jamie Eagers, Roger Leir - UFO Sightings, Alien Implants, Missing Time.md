@@ -2003,7 +2003,13 @@ Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. Th
 It is, and my guest is Whitley Strieber. What an amazing night this has been once again, huh? Anyway, we are going to take calls coming up in a moment. All right, now back to San Antonio, Texas, and a man who is just about done it again. That is made it through the full program, Whitley Strieber. You're really
 
 [03:13:10] Whitley Strieber:  
-Too many unusual things happen to me in the night to sleep. Break. No, it's fine. I like it.
+Too many unusual things happen to me in the night to sleep very soundly.
+
+[03:13:14] Art Bell:  
+Uh-huh.
+
+[03:13:14] Whitley Strieber:  
+No, it's fine. I like it.
 
 [03:13:15] Art Bell:  
 All right. Well, first-time caller line, top of the morning. You're on the air with Whitley Strieber and Art Bell.

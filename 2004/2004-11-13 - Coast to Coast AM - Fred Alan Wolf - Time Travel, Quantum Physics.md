@@ -325,7 +325,19 @@ Yeah, well, that gets to my point, and it's sort of like the essence of the univ
 Sometimes, how righteous the violence is just simply depends on which side of the bullet you're on.
 
 [00:38:49] Caller 7 (Mike):  
-Exactly, I think the actual nature and essence of the universe is violence. I mean, when you look at how the universe was created, it was created in an act of violence when it exploded, and know, if you look up and down the food chain, vegetarians they eat living plants. I mean, that could be considered violent to the plant who's getting eaten. So, I think that this-it's just the natural state of things that there is violence inherent in the universe, and that it's not something that we should disembrace or embrace because it's just part of nature.
+Exactly, I think the actual nature and essence of the universe is violence. I mean, when you look at how the universe was created, it was created in an act of violence when it exploded.
+
+[00:38:59] Art Bell:  
+Yeah.
+
+[00:39:00] Caller 7 (Mike):  
+And, uh-
+
+[00:39:00] Art Bell:  
+Yes.
+
+[00:39:00] Caller 7 (Mike):  
+You know, if you look up and down the food chain, vegetarians they eat living plants. I mean, that could be considered violent to the plant who's getting eaten. So, I think that this-it's just the natural state of things that there is violence inherent in the universe, and that it's not something that we should disembrace or embrace because it's just part of nature.
 
 [00:39:21] Art Bell:  
 Well, maybe it is true, sir, that as we evolve, if we continue to evolve, at some point maybe we've you know evolve away from violence, but that moment has not yet come, or even close. And we are-look, we are to a degree, without apology, a warlike people. We are not- America, the American people are not a turn your cheek kind of people. They're kind of. I see them more as a don't tread on me kind of people, or at least that's the way I've always felt about us. East of the Rockies, you're on the air. Hello.

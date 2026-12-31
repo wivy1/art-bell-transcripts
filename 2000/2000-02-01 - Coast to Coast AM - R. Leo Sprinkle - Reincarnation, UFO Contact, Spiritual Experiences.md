@@ -305,10 +305,10 @@ How strong is the evidence for past lives?
 Oh, it's very strong. I'll just mention some of the lines, and then if it's of interest, we could pursue it further. But if there are out-of-body experiences, and that's a whole line of scientific study, near-death experiences, there are past-life therapy, past-life explorations. There are a variety of anecdotes, of course, from scientific people and celebrities and writers, not only in the 19th century, a lot of people, but of course from biblical times and other ancient times. From the cultures, every culture has some kind of theory of reincarnation. Every religion, including Christianity, and of course the early Christians, according to Ed and Cranston, accepted reincarnation
 
 [00:35:36] Art Bell:  
-Until it was voted out. I hear
+Until it was voted out, I hear.
 
 [00:35:37] R. Leo Sprinkle:  
-Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
+Until it- Right. In 500- Well, there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
 
 [00:36:42] Art Bell:  
 Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that sort of thing.
@@ -1314,16 +1314,10 @@ The majority of people are not certain about whether the scenarios that are desc
 Here's an interesting one for you. Obviously, people with this kind of experience would gravitate toward you if they had the knowledge that you were there and existed, if they had had some sort of experience, serious experience, they cannot explain and want to know about. But what would happen if that same person went to the average psychiatrist, let's say, and explained in some detail an ET-type experience? These in this modern day and age.
 
 [01:56:41] R. Leo Sprinkle:  
-Yeah, it's getting better. Although years ago, people would say that they were turned away, or they were rejected, or demeaned in some way. That the person would not listen and would not see it as a viable topic. See it as a psychopathic or psychotic, maybe even topic, I used to say that first we were considered psychotic, then we were considered neurotic, then we were considered kooky, and now we're considered feasible. We're
+Yeah, it's getting better. Although years ago, people would say that they were turned away, or they were rejected, or demeaned in some way. That the person would not listen and would not see it as a viable topic. See it as a psychopathic or psychotic, maybe even topic, I used to say that first we were considered psychotic, then we were considered neurotic, then we were considered kooky, and now we're considered feasible. We're-
 
 [01:57:14] Art Bell:  
-Feasible,
-
-[01:57:15] Art Bell:  
-Huh?
-
-[01:57:16] Art Bell:  
-So, so then there is some chance that even in the mainstream, it's not automatically
+Feasible, huh? So, so then there is some chance that even in the mainstream, it's not automatically
 
 [01:57:22] R. Leo Sprinkle:  
 Not automatically. In fact, some people, in my opinion, as they look back on it, they realize that being a patient for a physician or being a an ally for a psychiatrist or dealing with professional people, that they were helping the professional person learn. Now, it had kind of rough, you know, just like a child who comes up with information that the parent can't handle. But in my opinion, many professors, many scientists are confounded by what UFO experiencers develop and show to them. I've often wondered if there were money available, we bring half a dozen UFO experiencers together who have had information about cancer cures-

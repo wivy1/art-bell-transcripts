@@ -460,10 +460,10 @@ That's. You're pretty close. In other words, all the components are sort there, 
 Right.
 
 [00:44:55] Charles Ostman:  
-You would have already very fast, unbelievably fast, really. very inexpensive for performance characteristics. CPU chips. You have what are called Glimt chips, which are these integer math rendering chips that can produce very compelling 3D graphics. May
+You would have already very fast, unbelievably fast, really. very inexpensive for performance characteristics. CPU chips. You have what are called GLINT chips, which are these integer math rendering chips that can produce very compelling 3D graphics on the fly.
 
 [00:45:11] Art Bell:  
-I ask us a question?
+May I ask us a question?
 
 [00:45:12] Charles Ostman:  
 Sure.
@@ -478,10 +478,10 @@ That's about right.
 What is technically feasible using current engineering paradigms? What speed can be reasonably expected before we go biological?
 
 [00:45:34] Charles Ostman:  
-Okay, and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques and the whole engineering subscience of that, which is not ever going to really get into
+Okay, and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques, and there's a whole engineering subscience of that, which is not ever going to really get into the commercial-
 
 [00:46:08] Art Bell:  
-Commerce. In other words, five times the speed of the 200 megahertz.
+In other words, five times the speed of the 200 megahertz.
 
 [00:46:12] Charles Ostman:  
 And a little bit smaller, but yes, the problem with silicon and any of its derivative alloys that are used to make the chips now. And I guess we can get into nanotech now, but I just wanted to.
@@ -1150,7 +1150,7 @@ Painfully aware of this whole scenario.
 I know.
 
 [01:32:08] Charles Ostman:  
-It takes you know 10 times or 12 times the biomass to like feed a cow from what you actually extract from in terms of nutritional value would make a whole heck of a lot more sense than just growing the cow as an animal and killing it. If you could simply fabricate the stuff that resembles its flesh, bloodily. Remember, if I could just grow a steak, now whether that's done with cloning technology or with an actual nanowire, okay, there could be some arguments about the technology, but that's the kind of thing I'm looking for. I.e., you have generic sort of peptide stew, if you will, out of which you can contrive the food substance of choice. That's a great application.
+It takes you know 10 times or 12 times the biomass to like feed a cow from what you actually extract from in terms of nutritional value would make a whole heck of a lot more sense than just growing the cow as an animal and killing it. If you could simply fabricate the stuff that resembles its flesh molecularly. In other words, if I could just grow a steak, now whether that's done with cloning technology or with an actual nanoassembler, okay, there could be some arguments about the technology, but that's the kind of thing I'm looking for. I.e., you have generic sort of peptide stew, if you will, out of which you can contrive the food substance of choice. That's a great application.
 
 [01:32:42] Art Bell:  
 A peptide stew.
@@ -3178,7 +3178,7 @@ Actually, okay. I just have some questions about what kind of safeguards would t
 All right, that that's like asking. Well, maybe it isn't.
 
 [03:08:24] Charles Ostman:  
-It's still a very broad question. You have, I mean, certain categories of stuff. I could say, well, in the biological range, sure. I mean, there should be some way of registering. For instance, just the one slim little area of synthetic organisms. Should there be a regulatory like the FDA or something that says if you're going to invent an organism, be registered and with some sort of codified classification process? Yeah, sure. I mean, obviously, I think that we clearly in the realm of the biologicals, there's a lot of I think pretty standard sort of regulatory practices that can be deployed. Where it gets a little fuzzier, of course. in when we start inventing things that are really, really different than the kinds of things we're normally using now. And this is kind of the area that I was trying to allude to some time ago. It's not just that we can replicate something or kind of make a somewhat different version of something we currently have. When you start inventing things that just don't exist at all, you know, new classes of materials, you know, very, very complex machines that are partly organic and partly inorganic, and they have self-propagating properties, and you know, whatever. I mean, this is just a wide buffer of things. How you invent a bureaucracy system that tracks along with the evolution? Right now, even with the most mundane technologies, is taking years for to say the patent office to catch up with the current day world of things. We've had tremendous problems with the State Department being bred to sort of understand what a supercomputer is versus what a desktop computer is. I remember earlier times when this seems laughable, but you know these are mundanely simple things compared to the kind of stuff that will be inventable in the near future. Should there be some kind of nano authority registration system that you could define if it had X amount of nano related processes in its manufacturing cycle, it therefore qualifies as a nano thing that therefore has to be subject to this bureaucracy. Yeah,
+It's still a very broad question. You have, I mean, certain categories of stuff. I could say, well, in the biological range, sure. I mean, there should be some way of registering. For instance, just the one slim little area of synthetic organisms. Should there be a regulatory like the FDA or something that says if you're going to invent an organism, be registered and with some sort of codified classification process? Yeah, sure. I mean, obviously, I think that we clearly in the realm of the biologicals, there's a lot of I think pretty standard sort of regulatory practices that can be deployed. Where it gets a little fuzzier, of course. in when we start inventing things that are really, really different than the kinds of things we're normally using now. And this is kind of the area that I was trying to allude to some time ago. It's not just that we can replicate something or kind of make a somewhat different version of something we currently have. When you start inventing things that just don't exist at all, you know, new classes of materials, you know, very, very complex machines that are partly organic and partly inorganic, and they have self-propagating properties, and you know, whatever. I mean, this is just a wide plethora of things. How you invent a bureaucracy system that tracks along with the evolution? Right now, even with the most mundane technologies, is taking years for to say the patent office to catch up with the current day world of things. We've had tremendous problems with the State Department being bred to sort of understand what a supercomputer is versus what a desktop computer is. I remember earlier times when this seems laughable, but you know these are mundanely simple things compared to the kind of stuff that will be inventable in the near future. Should there be some kind of nano authority registration system that you could define if it had X amount of nano related processes in its manufacturing cycle, it therefore qualifies as a nano thing that therefore has to be subject to this bureaucracy. Yeah,
 
 [03:10:22] Art Bell:  
 The problem is ultimately Newt Gingrich is not the most powerful man in the world, nor is Bill Clinton or anybody else. The most powerful man in the world will ultimately be the man with the most powerful program,

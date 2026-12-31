@@ -674,10 +674,16 @@ And even the existence of another dimension that can be moved into and out of so
 Possibly, and you know, Art, one of the many theories to explain what these shadow beings are that they are, you know, just the souls of people that have passed away and are sort of in some kind of in-between space, you know, before they've fully crossed over. So, you know, who knows? She did bring up an interesting point in her account too that her dog noticed, and that's something that's very interesting because you find a lot of these shadow people accounts that people who have pets, their animals, very often notice these things before the human does.
 
 [01:29:05] Art Bell:  
-Well, thank God I didn't have one of my cats on my lap, David, or it would have left horrible marks when this thing appeared. That they always do when a cat gets startled. The back claws come out and they launch. Overseas somewhere, I believe me, myself, and I.
+Well, thank God I didn't have one of my cats on my lap, David, or it would have left horrible marks when this thing appeared. That they always do when a cat gets startled. The back claws come out and they launch.
+
+[01:29:18] David Weatherly:  
+Oh, yeah.
+
+[01:29:20] Art Bell:  
+Overseas somewhere, I believe. Me, myself, and I?
 
 [01:29:25] Caller 2 (Philip):  
-Yes. Hey, hey there.
+Yes. Hey, hey there, Art.
 
 [01:29:28] Art Bell:  
 Hello.

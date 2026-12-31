@@ -1093,10 +1093,10 @@ Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when y
 In fact, if you do it via tapes like the tapes I was talking about, there's always a white light protection on those tapes to help you to just in case to give you additional protection, if you will, just so that you can the experiences as pleasant as possible. There's never any danger. And if anything, the only danger in life is not going through these experiences because then you deny yourself the access of your higher self.
 
 [01:35:39] Caller 6 (Jennifer):  
-So you're
+Hmm.
 
 [01:35:40] Bruce Goldberg:  
-Perfectly safe. And like I say, the out-of-body experience tape is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
+So you're perfectly safe. And like I say, the out-of-body experience tape is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
 
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
@@ -1342,10 +1342,10 @@ Yes, Fritz from Phoenix, I believe.
 That's right. Last Friday night, a young man was killed by lightning here in Phoenix. We had a very heavy thunderstorm. Now he was walking to his car when the lightning hit him. He had a tremendous fear of lightning. When a storm was announced, he would park his car very close to the exit or to minimize the distance.
 
 [01:49:31] Art Bell:  
-Yes. Now
+Yes.
 
 [01:49:32] Caller 11 (Fritz):  
-This man had a premonition that something will happening with that lightning will happen somewhere in his life. Explain this karmic incident.
+Now this man had a premonition that something will happening with that lightning will happen somewhere in his life. Explain this karmic incident.
 
 [01:49:39] Bruce Goldberg:  
 Well, basically, if he had the premonition of it, I mean that's a progression. That's what you know people do with. They can be trained to do in my office when I work with my patients. When they perceive their future, they can perceive actual the choices and select it. If he perceived that and he decided that that was his fate. Remember, you choose your death.

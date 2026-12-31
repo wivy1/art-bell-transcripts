@@ -1373,16 +1373,22 @@ So it was it seemed in a way when you look at Rancho Santa Fe, it seemed the cov
 That's right.
 
 [02:06:49] Art Bell:  
-Time Magazine wrote a piece after Rancho Santa Fe, referring to my program, and the first line was talking about reality challenged listeners. So they cover it, but when they do, that's
+Time Magazine wrote a piece after Rancho Santa Fe, referring to my program, and the first line was talking about reality challenged listeners. So they cover it, but when they do, that's-
 
 [02:07:07] Jim Marrs:  
-That for mindset.
+How's that for mindset?
 
 [02:07:08] Art Bell:  
 That's the way they cover it.
 
 [02:07:09] Jim Marrs:  
-That's their mindset. Their mindset is is that I live in reality and you don't. And yet, I think if you go and take a an honest poll of the vast majority of people in this country, they're going to say, "Hey, I live the real life, and the media lives in their ivory tower somewhere and has no concept of what's really going on."
+That's their mindset.
+
+[02:07:11] Art Bell:  
+Yeah.
+
+[02:07:11] Jim Marrs:  
+Their mindset is that I live in reality and you don't. And yet, I think if you go and take a an honest poll of the vast majority of people in this country, they're going to say, "Hey, I live the real life, and the media lives in their ivory tower somewhere and has no concept of what's really going on."
 
 [02:07:29] Art Bell:  
 Boy, is that true?

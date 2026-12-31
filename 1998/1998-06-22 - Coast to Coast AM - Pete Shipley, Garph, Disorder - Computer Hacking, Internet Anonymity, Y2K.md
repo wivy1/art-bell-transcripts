@@ -830,7 +830,13 @@ As far as the definition that you read, to a degree, yes, that's right. I don't 
 All right. I already got one answer. Taking information to its extreme, I would imagine the definition of hacking is different to different people. So, what is it to you guys? I mean, what are you into? Tell me what hacking is for you.
 
 [01:09:15] Disorder:  
-What else is out there? What else can I do with the system or the material in front of me? What can I do that wasn't told, or what did they not tell me about? huh. And basically, you know, what's new about it? What can I do? What can I force the technology to do that wasn't in what that wasn't intended to do?
+What else is out there? What else can I do with the system or the material in front of me? What can I do that wasn't told, or what did they not tell me about?
+
+[01:09:26] Art Bell:  
+Uh-huh.
+
+[01:09:27] Disorder:  
+And basically, you know, what's new about it? What can I do? What can I force the technology to do that wasn't in what that wasn't intended to do?
 
 [01:09:40] Art Bell:  
 Okay.
@@ -3092,10 +3098,25 @@ They prank called the FBI.
 Huh. Do any of you guys worry about the FBI?
 
 [02:49:43] Pete Shipley:  
-Yes and no. Yeah. I'm not afraid of being arrested by FBI for what I do. Not when we consult for them. I'm afraid of being arrested by FBI for what I haven't done.
+Yes and no.
 
-[02:49:53] Art Bell:  
-Right. Well, do they? In other words, once you have worked with them, then they know who you are, and you've got to assume they're watching you like hawks, don't you?
+[02:49:45] Garph:  
+Yeah.
+
+[02:49:45] Pete Shipley:  
+I'm not afraid of being arrested by FBI for what I do.
+
+[02:49:48] Disorder:  
+Not when we consult for them.
+
+[02:49:50] Pete Shipley:  
+I'm afraid of being arrested by FBI for what I haven't done.
+
+[02:49:53] Disorder:  
+Right.
+
+[02:49:54] Art Bell:  
+Well, do they? In other words, once you have worked with them, then they know who you are, and you've got to assume they're watching you like hawks, don't you?
 
 [02:50:03] Disorder:  
 No.
@@ -4010,10 +4031,22 @@ Well, I think it. While Y2K does exist, I personally do believe that it's being 
 That's an interesting comment. Here's somebody who says, "Look, could you ask your guest to comment on what could be accomplished if the hacker community united to accomplish a single goal, in other words, is the power of many greater than the power of one?"
 
 [03:35:22] Disorder:  
-Yeah, like we could all agree on a single thing to do. Hey, why don't we just do world peace while we're at it?
+Yeah, like we could all agree on a single thing to do.
+
+[03:35:25] Garph:  
+Mm-hmm.
+
+[03:35:26] Pete Shipley:  
+Hey, why don't we just do world peace while we're at it?
 
 [03:35:28] Art Bell:  
-World peace, huh? All right. The second part of the question. Boring. Boring, yeah. Also, if possible, ask them to perhaps describe the hacker social scene and dispel any stereotypes that have been spread wide and far.
+World peace, huh? All right. The second part of the question.
+
+[03:35:31] Garph:  
+World peace is boring.
+
+[03:35:33] Art Bell:  
+Boring, yeah. Also, if possible, ask them to perhaps describe the hacker social scene and dispel any stereotypes that have been spread wide and far.
 
 [03:35:43] Pete Shipley:  
 Well, that's a tough one.
@@ -4046,7 +4079,7 @@ Hi. This is Kurt in Portland, Oregon.
 Kurt, I can hardly hear you.
 
 [03:36:44] Caller 24 (Kurt):  
-This is. Hear you? Can you hear me better now?
+This is- Can you hear the- hear me better now?
 
 [03:36:47] Art Bell:  
 Well, I can hear you a little bit. What is your question, Kurt?
@@ -4219,14 +4252,29 @@ I in Anchorage, Alaska. All right. Do you have a question?
 [03:41:53] Caller 26 (Tom):  
 Yes, I was wondering if these guys are aware of the Blitzkrieg server.
 
+[03:41:58] Art Bell:  
+The Bl-
+
 [03:41:58] Disorder:  
-The load of crap.
+It's a load of crap.
 
 [03:42:00] Caller 26 (Tom):  
 That's what I was thinking.
 
-[03:42:01] Disorder:  
-You're being polite. A whole lot of hype. Yeah, me calling it crap is a nice way of putting it. He's not allowed to use stronger words.
+[03:42:01] Pete Shipley:  
+You're being polite.
+
+[03:42:02] Caller 26 (Tom):  
+A whole lot of hype.
+
+[03:42:03] Disorder:  
+Yeah, me calling it crap is a nice way of putting it.
+
+[03:42:07] Art Bell:  
+Well.
+
+[03:42:08] Pete Shipley:  
+He's not allowed to use stronger words.
 
 [03:42:09] Art Bell:  
 Yeah, he's not allowed to. I think the sense is they don't like it, caller. Thank you. Wildcard line, you're on the air with a group.
@@ -5132,7 +5180,13 @@ Yeah.
 Okay.
 
 [04:20:55] Caller 43 (Zippy):  
-And I'm not what's most commonly known as what's called a cracker. Those are guys that actually break things on the internet, right? And on computers.
+And I'm not what's most commonly known as what's called a cracker. Those are guys that actually break things on the internet.
+
+[04:21:05] Art Bell:  
+Right.
+
+[04:21:05] Caller 43 (Zippy):  
+And on computers as well.
 
 [04:21:06] Art Bell:  
 I understand the difference. Yes.
@@ -5171,10 +5225,22 @@ Cheap? Oh, that's better. Now I can hear you.
 Yeah, this is Reverend Chris in Wenatchee.
 
 [04:35:05] Art Bell:  
-The Reverend Chris. Yeah. Yes, Reverend.
+The Reverend Chris.
+
+[04:35:06] Caller 44 (Reverend Chris):  
+Yeah.
+
+[04:35:07] Art Bell:  
+Yes, Reverend.
 
 [04:35:08] Caller 44 (Reverend Chris):  
-Thanks for having the hackers on. That was pretty cool.
+Anyway, thanks for having the hackers on.
+
+[04:35:09] Art Bell:  
+Uh, in-
+
+[04:35:10] Caller 44 (Reverend Chris):  
+That was pretty cool.
 
 [04:35:11] Art Bell:  
 Pretty cool, huh?

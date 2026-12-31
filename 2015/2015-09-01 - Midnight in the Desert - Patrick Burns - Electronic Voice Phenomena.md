@@ -879,7 +879,13 @@ Okay. So I'm not so sure I like that one at all. Ooh. Was that really cats? Do y
 Yeah. Well, we had other recordings. We had other recordings where you could hear cats meowing on there. So we've also
 
 [01:06:06] Art Bell:  
-Put it another way. My brain is worried that it's not cats. Hit us with it one more time, please. One more time.
+Put it another way. My brain is worried that it's not cats. Hit us with it
+
+[01:06:10] Patrick Burns:  
+Well, right.
+
+[01:06:10] Art Bell:  
+One more time, please. One more time.
 
 [01:06:13] Patrick Burns:  
 All right.

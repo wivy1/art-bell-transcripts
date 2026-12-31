@@ -720,10 +720,10 @@ Something or another.
 When I wanted further information, he I assumed it was male that was communicating with me. Only the visor across the eyes, only a very narrow from temple to temple, seemed to be an energy emanating from them. That there was no time he had to communicate with us, and that was it. I'll hang up and let you- listen to you. Thank you.
 
 [01:11:50] Art Bell:  
-All right, thank you. That something, George, is imminent. Do you have that feeling too? Do you have any sense of something around?
+All right, thank you. That something, George, is imminent. Do you have that feeling too? Do you have any sense of something around the corner?
 
 [01:11:58] George Knapp:  
-It's hard to separate it because I again I try to be the blank slate and listen to what people say and try to separate the truth from fiction. But I keep hearing it over and over again from people whose opinions I really respect. So whether or not I feel it myself or whether I've just heard it so many times, I don't know. I'm reluctant to give too much credence to these predictions because, as you and I have spoken many times, we hear them over and over again and it just doesn't seem like any of them come true.
+Well, it's hard to separate it because I again I try to be the blank slate and listen to what people say and try to separate the truth from fiction. But I keep hearing it over and over again from people whose opinions I really respect. So whether or not I feel it myself or whether I've just heard it so many times, I don't know. I'm reluctant to give too much credence to these predictions because, as you and I have spoken many times, we hear them over and over again and it just doesn't seem like any of them come true.
 
 [01:12:27] Art Bell:  
 But what about the proposition, George, that they're getting us ready for this information that all these programs on television and they're abundant these days about this sort of thing are preparing us mentally?

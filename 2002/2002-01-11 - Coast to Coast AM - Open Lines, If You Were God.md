@@ -72,7 +72,7 @@ Hi, Art. If I were God, if what I would do, right?
 If you were now, the question is: If you were God, what would you do differently?
 
 [00:15:48] Caller 2:  
-If I were God, I would be one, hell in perfect God.
+If I were God, I would be one hell of a imperfect God.
 
 [00:15:52] Art Bell:  
 Well, but I didn't ask that. I don't care. Would you be perfect, imperfect, upside down, inside out? What would you do differently? That's the question.
@@ -393,7 +393,13 @@ I've got a comment about the Yucca Mountain debacle. You guys are going to be ha
 Oh, the repository.
 
 [00:29:56] Caller 7:  
-Yeah, I hear a lot about your local government up here. Your senators and all are going to try and fight it, but what's to say it won't go the way of Groom Lake and Area 51, where they pretty much won't have much to say about it in the end, probably. I mean, what's to keep those people from doing it without our knowledge? I mean, without giving people in Nevada a chance to speak about it.
+Yeah, I hear a lot about your local government up here. Your senators and all are going to try and fight it, but-
+
+[00:30:03] Art Bell:  
+I don't know.
+
+[00:30:04] Caller 7:  
+But what's to say it won't go the way of Groom Lake and Area 51, where they pretty much won't have much to say about it in the end, probably. I mean, what's to keep those people from doing it without our knowledge? I mean, without giving people in Nevada a chance to speak about it.
 
 [00:30:20] Art Bell:  
 Well, that is what they're doing. I mean, they have given us a chance to speak about it. They just don't care about what we say.
@@ -3102,7 +3108,7 @@ I see.
 And I'd let everybody else see where they are. And I'd repeatedly play that. And anybody who decided to lead by plunder and double standard would have the immediate threat of hell.
 
 [02:29:23] Art Bell:  
-Well, maybe all you'd have to do is make an audiotape available that would remind people of what it sounds like down there. One taken in the former Soviet Union in the deepest hole ever drilled. You'd do something like that. First-time caller line, you're on the air. Hello.
+Well, maybe all you'd have to do is make an audiotape available that would remind people of what it sounds like down there. One taken in the former Soviet Union in the deepest hole ever drilled. Maybe you'd do something like that. First-time caller line, you're on the air. Hello.
 
 [02:29:53] Caller 52:  
 Yeah. Good morning, Art.
@@ -3483,10 +3489,22 @@ Yeah, I'm actually in the same little town that Hardin Optical is in, and I alwa
 Oh, they're a great company.
 
 [02:43:13] Caller 59:  
-Yeah, they are, and the Oregon coast is a great place. I had a thought that kind of fell into a little bit what the last caller was just saying about, without having tell. I'm getting nervous. I'm sorry. Without being able to read other people's minds, what if we, from a fairly young age, felt pain that we inflicted on other people to the same severity, without knowing, you know, if they were happy or sad or they thought, "Gosh, I hate that shirt she has on today," but actual pain felt.
+Yeah, they are, and the Oregon coast is a great place. I had a thought that kind of fell into a little bit what the last caller was just saying about, without having tell. I'm getting nervous. I'm sorry. Without being able to read other people's minds, what if we, from a fairly young age, felt pain that we inflicted on other people to the same severity, without knowing, you know, if they were happy or sad or they thought, "Gosh, I hate that shirt she has on today," but actual pain-
+
+[02:43:45] Art Bell:  
+Yeah.
+
+[02:43:45] Caller 59:  
+Was felt.
 
 [02:43:46] Art Bell:  
-Yeah. Then it would indeed be a very different world. We wouldn't have the mindless sort of blank staring youth that does some pretty inexplicable things that we have today.
+Yeah.
+
+[02:43:46] Caller 59:  
+Would it feel-
+
+[02:43:46] Art Bell:  
+I- Then it would indeed be a very different world. We wouldn't have the mindless sort of blank staring youth that does some pretty inexplicable things that we have today.
 
 [02:43:57] Caller 59:  
 Right, and don't you think it would be kind of like Pavlov's dog or whatever? Were our learned behaviors as we were growing up?

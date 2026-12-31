@@ -755,10 +755,10 @@ Agreed. There is an absolute necessity, in my opinion, for the few worlds within
 Oh, sure.
 
 [01:20:41] William Louis McDonald:  
-That's my number one argument as to why we are an oasis and that our survival. And you might remember, I told you this back in November 22nd of 2002. I said, if we go, they go. I still believe that, Art. Without us, without genetic material, without liquid water, without boron and beryllium, and
+That's my number one argument as to why we are an oasis and that our survival. And you might remember, I told you this back in November 22nd of 2002. I said, if we go, they go. I still believe that, Art. Without us, without genetic material, without liquid water, without boron and beryllium, and-
 
 [01:21:03] Art Bell:  
-They're on a regular basis. They're taking all of this, including our genetic material. They're abducting people and taking what they need, and this is sustaining them. That and the water and minerals they take and whatever all else. So they need us that much, is what you're saying.
+And they're, on a regular basis, they're taking all of this, including our genetic material. They're abducting people and taking what they need, and this is sustaining them. That and the water and minerals they take and whatever all else. So they need us that much, is what you're saying.
 
 [01:21:23] William Louis McDonald:  
 Absolutely, because, Art, you can only clone so many stem cells. You keep having the if you go into nature and you look at the reproduction of nematodes, which is a simple worm form, one of the earliest forms of life on Earth. They can reproduce sexually or they can reproduce asexually, but there is something about the ones that reproduce sexually by exchanging genetic material from different individuals that allows those individuals to adapt to environmental changes faster and with better results than the ones that reproduce asexually simply by replicating their own genetic materials. I believe that the same exists for simple stem cells. You harvest stem cells from fetuses, and you harvest stem cells from human brains of young children, and you harvest stem cells from you know a variety of sources. But you know, I didn't believe that there were a lot of abductions taking place in the world, and yet you have Peter Davenport saying, "Well, there's as many UFOs in our skies on a daily basis as there are cars on the road." By some analogies, there are people like Budd and Dave that are saying that abductions are more common than any of us have given us credit for. Well, there has to be a reason why, and because I'm an artist, I get to speculate wildly, whereas other people's reputations preclude them from doing so. And when you survey other people's information, common patterns tend to come out. And because I'm a forensic illustrator, because I'm a private investigator, I can create some conclusions here based on what I'm seeing. And I can't get crucified the way other people can. So I'm going ahead and I'm saying, well, why? Why is it that we have to? If we're all getting abducted, and if different multiple species factions,
@@ -953,13 +953,13 @@ However, it is common, but not as common male on male rape.
 Mm-hmm.
 
 [01:37:20] William Louis McDonald:  
-And in societies as they exist today, victims of male rape trauma are emotionally shattered by the experience. They certainly can't go to anybody for help because that'll complete the process of shattering them emotionally that was perpetrated on them by their attacker. And they have real problems. A lot of male rape victims end up committing suicide and things like that. And this is when they are attacked in a process that they can understand. It's another human being, maybe somebody they knew, maybe it's in prison, maybe it's in the street, maybe it's
+And in societies as they exist today, victims of male rape trauma are emotionally shattered by the experience. They certainly can't go to anybody for help because that'll complete the process of shattering them emotionally that was perpetrated on them by their attacker. And they have real problems. A lot of male rape victims end up committing suicide and things like that. And this is when they are attacked in a process that they can understand. It's another human being, maybe somebody they knew, maybe it's in prison, maybe it's in the street, maybe it's-
 
 [01:38:00] Art Bell:  
-Fine. All that said, I still don't understand how
+All right. Fine. All that said, I still don't understand how-
 
 [01:38:04] William Louis McDonald:  
-I'm getting there.
+Well, I'm getting there.
 
 [01:38:05] Art Bell:  
 Please,

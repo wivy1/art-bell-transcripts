@@ -95,10 +95,10 @@ Back engineered technology,
 Back engineered technology that specifically has to do with things like the broadband speed transmissions. Just to give you an idea, the Connection Technologies, you can actually find them on the web at `connecttech.com`. These guys are sort of like the they're like the garage, they're like the front garage for the National Security Agency. These guys sell everything from engines to wiring to you know super advanced carbure. I mean, all kinds of wild stuff that the NSA basically just downloads out into the out in the public sector. The other thing is too is that when you have a company like, for example, a company like Omnigon that's about ready to go public, this company has gone from about 6 bucks a share to literally like 24¢ a share. Now, what better way, when you're about to introduce a new technology, than to basically collapse your stocks to the point of where they're virtually useless, corner the market on your own technology, and then turn around and release the next phase into the public sector. It seems as though with these companies, and to give an example, with a company like Omnigon,
 
 [00:41:15] Art Bell:  
-Too many million investors to just sort of decide to collapse the market. I mean, how do you do that? There's millions of people investing, actually now in losing in tech stocks, right? And losing,
+There's too many million investors to just sort of decide to collapse the market. I mean, how do you do that? There's millions of people investing, actually now in losing in tech stocks.
 
 [00:41:26] Sean David Morton:  
-Yeah, losing substantially.
+Right, and losing, yeah, losing substantially.
 
 [00:41:28] Art Bell:  
 So so many millions of people that how do you orchestrate anything?
@@ -152,13 +152,19 @@ Then I think that the Nasdaq will be okay. I think that the Dow Jones will conti
 Right, but if the Nasdaq doesn't go up, then what?
 
 [00:44:57] Sean David Morton:  
-Then we're looking at once again. I think about 60 to 75% of the major computer companies and dot-com companies will be bought up by the majors like Microsoft and Cisco Systems, and that those are going to are still going to be your best bets. That now is actually an excellent time to invest in certain companies like Cisco Systems, Corning because of fiber optics. Microsoft is far from finished. Walmart is going to be a great investment.
+Then we're looking at once again. I think about 60 to 75% of the major computer companies and dot-com companies will be bought up by the majors like Microsoft and Cisco Systems, and that those are going to are still going to be your best bets. That now is actually an excellent time to invest in certain companies like Cisco Systems, Corning because of fiber optics. Microsoft is far from finished. Walmart is going to be a great investment because they're-
 
-[00:45:22] Art Bell:  
-Yeah, there's got to be a lot of good buys out there right now.
+[00:45:23] Art Bell:  
+No, there's got to be a lot of good buys out there right now.
 
 [00:45:25] Sean David Morton:  
-A ton. Yeah, I'm sure. I'm saying that what's happening is that everybody realized finally that Yahoo was simply not worth as much as Texaco, obviously. And I've been saying this for a long time that as the Nasdaq begins to collapse, that there are certain fabulous buys that if the market begins to climb out of the hole.
+A ton.
+
+[00:45:26] Art Bell:  
+Yeah, I'm sure.
+
+[00:45:26] Sean David Morton:  
+I'm saying that what's happening is that everybody realized finally that Yahoo was simply not worth as much as Texaco, obviously. And I've been saying this for a long time that as the Nasdaq begins to collapse, that there are certain fabulous buys that if the market begins to climb out of the hole.
 
 [00:45:43] Art Bell:  
 Yeah, but right now I'll be the fatalist here. Right now, a lot of people who took a bath in the Nasdaq are selling their regular stocks, their blue-chip stocks, to cover margins in the techs.
@@ -755,10 +761,7 @@ How it would flow.
 Well, you're right. It dripped from the wrist wound down the arm, around the elbow, pooled, and then dripped off the body. Which you know we all experience that when we wash our hands. I'm sure you feel that way, Art, too. I ask audiences, they all raise their hands when you wash your hands and you hold them up, waiting, looking for a towel or asking somebody for a towel, and you feel that water dripping down your elbow.
 
 [01:43:48] Art Bell:  
-Or if you want to experiment with this, just go get your hands all wet and hold it up in the manner depicted in photo 65, and you'll see exactly what happens.
-
-[01:43:56] Art Bell:  
-In fact, I'm going to try that. We're at a break, Doctor. So hold it right there.
+Or if you want to experiment with this, just go get your hands all wet and hold it up in the manner depicted in photo 65, and you'll see exactly what happens. In fact, I'm going to try that. We're at a break, Doctor. So hold it right there.
 
 [01:45:49] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1247,13 +1250,19 @@ And that can be just dialed during, you know, during daytime hours, eight to fiv
 Oh, okay. So you don't have operators standing by.
 
 [02:32:28] Gilbert Lavoie:  
-No,
+No, no, there's no operators standing by.
 
-[02:32:28] Art Bell:  
-No, there's no operators standing by. All right, daytime phone number, folks.
+[02:32:29] Art Bell:  
+All right, daytime phone number, folks.
 
 [02:32:30] Gilbert Lavoie:  
-Yeah, nine. And then of course `amazon.com` through my website, through your website, and just going there directly.
+Yeah.
+
+[02:32:31] Art Bell:  
+Nine-
+
+[02:32:31] Gilbert Lavoie:  
+And then of course `amazon.com` through my website, through your website, and just going there directly.
 
 [02:32:38] Art Bell:  
 Yeah, we will keep the photographs that I've got on our website at least for a few days, so because I know a lot of people will listen to this by computer the next day and replays of it, and they're going to want to go and look at the photographs.
@@ -1403,9 +1412,21 @@ And one of the things that I've come to think over time is that when you look at
 Actually I don't.
 
 [02:54:47] Caller 3:  
-Okay, let's. You're going to have to try it on me again here. Let's say that dinosaurs never actually existed. What? Let's say.
+Okay, let's say-
+
+[02:54:48] Art Bell:  
+You're going to have to try it on me again here.
+
+[02:54:49] Caller 3:  
+Let's say that dinosaurs never actually existed.
 
 [02:54:54] Art Bell:  
+Wha-
+
+[02:54:54] Caller 3:  
+Let's say that-
+
+[02:54:55] Art Bell:  
 Why do we want to say that? Because there's hard scientific physical evidence that in fact they did.
 
 [02:55:02] Caller 3:  
@@ -1415,7 +1436,13 @@ A God that created the universe and has that kind of power, yes, could create an
 Why would it? Why would any God want to test our faith? Why? Why wouldn't it be sufficient that people would have faith? They would have made that leap. They believe without the necessity of evidence. Why? Why would a God, in effect, torture people by providing additional evidence that would argue against the whole premise? I mean, I just don't understand. That's not a God-like thing to do.
 
 [02:55:44] Caller 3:  
-I think that what the issue is, is you would need to have the ultimate faith in belief. And I'm going back to the creationists, the creationists who talk about- Well, what kind of God would need to test that? Aren't we tested in our faith daily? I mean, God does not come down from on high every day and say, "I am God. I am the miracle worker. Here are my miracles." Everything that we know is based on faith, and those who don't have the faith say, "The faith that we have, or those that profess to have faith, do that to fill in a gap, to make existence mean something."
+I think that what the issue is, is you would need to have the ultimate faith in belief. And I'm going back to the creationists, the creationists who talk about-
+
+[02:55:58] Art Bell:  
+Well, what kind of God would need to test that?
+
+[02:56:01] Caller 3:  
+Aren't we tested in our faith daily? I mean, God does not come down from on high every day and say, "I am God. I am the miracle worker. Here are my miracles." Everything that we know is based on faith, and those who don't have the faith say, "The faith that we have, or those that profess to have faith, do that to fill in a gap, to make existence mean something."
 
 [02:56:30] Art Bell:  
 Well, it's okay. It's hard enough as it is that X number of things must be accepted on faith. Ah, what a word on faith. Why would a creator throw in fifty million more things to be considered and to challenge that faith?
@@ -1745,10 +1772,16 @@ Yes, I just want to say that you know it really doesn't take any more greater le
 Well, I've never said I believe in little green men from other worlds. I've never met one. I've never touched one.
 
 [03:15:22] Caller 7 (Steve):  
-First, strongly.
+Yes, but you pretty strongly-
 
 [03:15:23] Art Bell:  
-No, no, no, no, no. Don't misinterpret my investigation, whether it be like with tonight's show or investigations into little green men. Don't misinterpret that to mean faith or belief in, because I don't have it. I'll tell you straight out. Any other? Any other approach you want to take?
+No, no, no, no, no. Don't misinterpret my investigation, whether it be like with tonight's show
+
+[03:15:30] Caller 7 (Steve):  
+Uh-huh.
+
+[03:15:30] Art Bell:  
+Or investigations into little green men. Don't misinterpret that to mean faith or belief in, because I don't have it. I'll tell you straight out. Any other? Any other approach you want to take?
 
 [03:15:42] Caller 7 (Steve):  
 Well, I just wanted to make a comment about the dinosaurs and things.

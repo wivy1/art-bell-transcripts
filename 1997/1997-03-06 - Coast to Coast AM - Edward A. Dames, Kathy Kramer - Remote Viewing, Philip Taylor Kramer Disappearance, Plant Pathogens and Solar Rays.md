@@ -1300,7 +1300,13 @@ I got a question for Ed, and then I got a statement. Maybe he can clarify his ti
 In what sense?
 
 [02:05:18] Caller 2:  
-Well, on another show, he said that about 80% of us were going to be wiped out because of weather changes and 300 mile an hour winds. Now it's something from Hale-Bopp. And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer '98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
+Well, on another show, he said that about 80% of us were going to be wiped out because of weather changes and 300 mile an hour winds. Now it's something from Hale-Bopp.
+
+[02:05:32] Art Bell:  
+Mm-hmm.
+
+[02:05:33] Caller 2:  
+And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer '98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
 
 [02:05:52] Art Bell:  
 All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?

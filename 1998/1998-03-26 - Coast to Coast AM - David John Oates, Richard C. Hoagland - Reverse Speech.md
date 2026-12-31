@@ -371,10 +371,16 @@ In the same two minute.
 In the same two minute, and
 
 [00:21:24] David John Oates:  
-See, that's the difference between see, that's the difference between I am ultra conservative in my documentation, and I have to be conservative. I'm the founder of this whole technology. If I do not maintain a very strict standard and strict guidelines, then the foundation stones that I lay down will be very, very weak, and you know it's just the way it is.
+See, that's the difference between see, that's the difference between I am ultra conservative in my documentation, and I have to be conservative. I'm the founder of this whole technology. If I do not maintain a very strict standard and strict guidelines, then the foundation stones that I lay down will be very, very weak, and you know it's just-
+
+[00:21:50] Art Bell:  
+Okay.
+
+[00:21:50] David John Oates:  
+The way it is. And-
 
 [00:21:51] Art Bell:  
-All right. In the interest of time, here's what I would like to do. Can you have a specific reversal that you played on my program once before about the Area 51 caller and faking it? Something about faking it, right?
+All right. In the interest of time, here's what I would like to do. Ken, you have a specific reversal that you played on my program once before about the Area 51 caller and faking it? Something about faking it, right?
 
 [00:22:03] Caller 1 (Ken):  
 Yes.
@@ -692,10 +698,10 @@ Well, now wait a minute. You just said it had profanity in it.
 Well, I said I'm going to start where it says "Heal the feet." I'm going to get rid of the BS.
 
 [00:29:25] Art Bell:  
-I see. Okay,
+Oh, I see. I see.
 
 [00:29:26] Caller 1 (Ken):  
-Let me. Okay, all right. Let's see. Show that the few that are left will be more easily, easily, easily able to follow it. Did you hear that?
+Okay, let me- Okay, all right. Let's see. Show that the few that are left will be more easily, easily, easily able to follow it. Did you hear that?
 
 [00:29:43] Art Bell:  
 I heard it, but it was not clear.
@@ -770,10 +776,16 @@ That much is clear. So we agree on that. Now I do not document the word alien in
 Ken, your reversals finally did come through clear. I don't know what you did to fix it, but they were finally loud enough to hear. I want to thank you for being here. And
 
 [00:32:57] Caller 1 (Ken):  
-Okay,
+Okay. One more-
 
-[00:32:58] David John Oates:  
-One more before you go. Yes, would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really enthused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field.
+[00:32:59] David John Oates:  
+Ken, before you go-
+
+[00:33:00] Caller 1 (Ken):  
+Yes.
+
+[00:33:01] David John Oates:  
+Would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really enthused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field.
 
 [00:34:32] Art Bell:  
 All right, Ken.

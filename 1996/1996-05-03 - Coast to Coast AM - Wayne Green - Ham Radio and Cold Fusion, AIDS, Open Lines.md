@@ -1076,7 +1076,25 @@ All right, let's move on a little bit. Last time you were on, you talked to us a
 Certainly reported as that, and was reported as that by the Albert Einstein College of Medicine, who discovered this process and the first publications of this went into that. They now have a patent on it, and 14 other hospitals have patents on it. But it's still being kept under wraps. It has not been in any of the medical journals, so the doctors know nothing about it.
 
 [01:06:18] Art Bell:  
-All right, let's review what we're talking about. AIDS is a virus. Well, maybe. Well, maybe. Yeah, maybe. Right. All right. So I do think they've isolated it, and they found they say it's a virus. As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
+All right, let's review what we're talking about. AIDS is a virus. To the-
+
+[01:06:23] Wayne Green:  
+Well, maybe.
+
+[01:06:24] Art Bell:  
+Well, maybe. Yeah, maybe.
+
+[01:06:26] Wayne Green:  
+Right.
+
+[01:06:26] Art Bell:  
+All right. So I do think they've isolated it, and they found they say it's a virus.
+
+[01:06:30] Wayne Green:  
+Right.
+
+[01:06:30] Art Bell:  
+As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
 
 [01:06:54] Wayne Green:  
 Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
@@ -2219,10 +2237,10 @@ You really depend on the post office, don't you?
 Well, the zero three four five eight gets it through.
 
 [01:49:55] Art Bell:  
-All right. Wildcard line, you're on the air with Wayne Green. Where are you, please? Or
+All right. Wildcard line, you're on the air with Wayne Green. Where are you, please?
 
 [01:50:00] Caller 4 (Jim):  
-This is Jim calling from Houston. Great show as always.
+Art, this is Jim calling from Houston. Great show as always.
 
 [01:50:02] Art Bell:  
 Thank you, Jim.
@@ -2936,13 +2954,16 @@ Well, I've noticed that the money seems to come as a byproduct of having fun.
 Exactly. I haven't really worked in years, but I've been having an awful lot of fun.
 
 [02:10:01] Art Bell:  
-Uh huh. Ah well, good. That's that's. You know, we're here for such a short time. If you're not having fun, then you need to reexamine what you're doing. Oh
+Uh huh. Ah well, good. That's that's. You know, we're here for such a short time. If you're not having fun, then you need to reexamine what you're doing.
 
 [02:10:09] Wayne Green:  
-Lordy, why work at something that isn't fun? That's crazy.
+Oh Lordy, why work at something that isn't fun? That's crazy.
 
 [02:10:13] Art Bell:  
-I know. What a waste of a lifetime.
+I know.
+
+[02:10:13] Wayne Green:  
+What a waste of a lifetime.
 
 [02:10:14] Art Bell:  
 I mean, look at you. You really did it. You've about made a living off ham radio.
@@ -3377,10 +3398,7 @@ Wayne Green.
 Oh, I thought this was-
 
 [02:22:07] Art Bell:  
-I've got a guest.
-
-[02:22:08] Art Bell:  
-Are you not listening to your radio, sir?
+I've got a guest. Are you not listening to your radio, sir?
 
 [02:22:11] Caller 15:  
 Yes, I am.
@@ -3865,16 +3883,43 @@ All right.
 My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
-Try 840 KVEG in Las Vegas, or 890 from Utah. Okay. Either one of those, or 1000 from Seattle. Okay.
+Try 840 KVEG in Las Vegas, or 890 from Utah.
+
+[02:34:24] Caller 23 (Steve):  
+Okay.
+
+[02:34:24] Art Bell:  
+Either one of those, or 1000 from Seattle.
 
 [02:34:28] Caller 23 (Steve):  
-All right. Thank you very much.
+Okay.
+
+[02:34:28] Art Bell:  
+All right.
+
+[02:34:29] Caller 23 (Steve):  
+Thank you very much.
 
 [02:34:29] Art Bell:  
 Is that it?
 
 [02:34:30] Caller 23 (Steve):  
-My question for you, Mister Green, is about the moon thing and everything. I mean, you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
+My question for you, Mister Green, is about the moon thing and everything. I mean, you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?"
+
+[02:34:42] Wayne Green:  
+Right.
+
+[02:34:42] Caller 23 (Steve):  
+And I'm sorry, sir. I'm listening to a radio, and I drive a truck for a living. I-
+
+[02:34:46] Wayne Green:  
+Okay.
+
+[02:34:47] Caller 23 (Steve):  
+You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book.
+
+[02:35:01] Art Bell:  
+All right.
 
 [02:35:01] Wayne Green:  
 Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. And therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have 1,000 to 1 million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
@@ -4633,16 +4678,22 @@ Yes.
 Okay. What bird? What transponder?
 
 [03:04:50] Art Bell:  
-All right, satellite F1 or C1. F1
+All right, satellite F1 or C1. Tran-
 
-[03:04:54] Caller 33 (Mike):  
-Or C1.
+[03:04:53] Caller 33 (Mike):  
+F1 or C1.
 
 [03:04:55] Art Bell:  
-Yeah, whatever you want to call it, they call it. And transponder number 5, 5.8 wideband audio, and that's in the clear. Okay. All right.
+Yeah, whatever you want to call it, they call it.
+
+[03:04:56] Caller 33 (Mike):  
+Okay.
+
+[03:04:57] Art Bell:  
+And transponder number 5, 5.8 wideband audio, and that's in the clear. Okay?
 
 [03:05:06] Caller 33 (Mike):  
-Thank you very much, Art.
+All right. Thank you very much, Art.
 
 [03:05:07] Art Bell:  
 You're welcome. Yeah, you have a good night too. Sorry, didn't mean to cut you off. First-time caller line, you're on the air.
@@ -4912,13 +4963,13 @@ It's true, and I wouldn't want you to disappear. Well, you think it over, and if
 Wildcard line, you're on the air. Hello.
 
 [03:19:42] Caller 39 (Don):  
-Yes, sir. Don in Kansas City.
+Yes, Art. Don in Kansas City.
 
 [03:19:44] Art Bell:  
 Hi, Don. How you doing?
 
 [03:19:45] Caller 39 (Don):  
-About the cold fusion thing?
+You were talking about the cold fusion thing?
 
 [03:19:46] Art Bell:  
 Yes, sir.
@@ -4945,7 +4996,7 @@ Yes, I saw it. I saw it on tape. I appreciate that.
 Yeah, I thought with you know not having heard from you. Well, I'm going to take a trip over to the University of Missouri where they have a working model and try and take a look at this thing.
 
 [03:20:13] Art Bell:  
-I know it's wild, isn't
+I know it's wild, isn't it?
 
 [03:20:15] Caller 39 (Don):  
 I'll tell you what. Keep stirring the pot. The folks need to know about this kind of energy. Maybe we can cut our power lines to the utilities and tell them where to stick them.

@@ -1515,7 +1515,7 @@ Life really is a kick, isn't it? In a moment, I'll tell you something my wife ju
 Long ago, in a land about 65 miles to my east, and that would be Las Vegas. My wife actually dealt blackjack in one of the big casinos in Las Vegas, and this was a period of time prior to the change of Las Vegas from its organized state to its new image. Let's put it that way. And she said, "You know what Howard Hughes did made the mob look like pikers, bringing the change about in Las Vegas."
 
 [01:49:52] Roger Tolces:  
-Well, that happened because Hughes refused to show up for a license. You know, the man was reclusive; he wouldn't come down to you know. Prior to that, every all those gambling licenses had to be for particular individuals that were willing to go in front of the gaming commission.
+Well, that happened because Hughes refused to show up for a license. You know, the man was a recluse; he wouldn't come down to you know. Prior to that, every all those gambling licenses had to be for particular individuals that were willing to go in front of the gaming commission.
 
 [01:50:04] Art Bell:  
 Oh, indeed!

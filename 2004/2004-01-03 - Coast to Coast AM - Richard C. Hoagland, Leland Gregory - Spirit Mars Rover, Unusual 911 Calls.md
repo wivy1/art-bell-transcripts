@@ -4004,13 +4004,43 @@ Orange.
 Walnut? Orange?
 
 [02:18:19] Caller 20 (recording):  
-No, olive.
+No, Almond.
 
 [02:18:21] Unknown Speaker 25 (recording):  
-Olive? Olive, sir? sir um you want me to have the operator you want me to have someone check this out please okay i understand it's a 600 check this out? Please.
+Olive?
 
-[02:18:38] Unknown Speaker 26 (recording):  
-Okay, just a moment. Six hundred orange. I understand it. So six hundred olive. Are you saying olive?
+[02:18:22] Caller 20 (recording):  
+No.
+
+[02:18:22] Unknown Speaker 26 (recording):  
+Olive.
+
+[02:18:23] Unknown Speaker 25 (recording):  
+Olive, sir?
+
+[02:18:25] Caller 20 (recording):  
+Almond.
+
+[02:18:28] Unknown Speaker 25 (recording):  
+Olive?
+
+[02:18:30] Unknown Speaker 26 (recording):  
+Um, you want me to have the operator— You want me to have someone check this out?
+
+[02:18:35] Unknown Speaker 25 (recording):  
+Please.
+
+[02:18:36] Unknown Speaker 26 (recording):  
+Okay, just a moment.
+
+[02:18:36] Caller 20 (recording):  
+Please... somebody to help me.
+
+[02:18:39] Unknown Speaker 25 (recording):  
+I understand it, sir. Six hundred Olive? Are you saying Olive?
+
+[02:18:44] Caller 20 (recording):  
+Almond.
 
 [02:18:46] Unknown Speaker 25 (recording):  
 I can't figure out what he's saying. Is it Atlantic?
@@ -4018,14 +4048,14 @@ I can't figure out what he's saying. Is it Atlantic?
 [02:18:50] Caller 20 (recording):  
 Almond.
 
-[02:18:52] Unknown Speaker 25 (recording):  
-What's his name?
+[02:18:52] Unknown Speaker 26 (recording):  
+Almond.
 
-[02:18:53] Caller 20 (recording):  
-Almond. A-L-M-O-N-D.
+[02:18:52] Caller 20 (recording):  
+Like a nut. Almond. A-L-M-O-N-D.
 
-[02:18:57] Unknown Speaker 25 (recording):  
-Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to run the check.
+[02:18:54] Unknown Speaker 25 (recording):  
+Almond! Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to run the check.
 
 How long ago did this happen?
 
@@ -4035,20 +4065,35 @@ Well, something very weird. He got something on his wrist.
 [02:19:07] Unknown Speaker 25 (recording):  
 Okay, listen to me. Listen to me. Do you live in a house or apartment there?
 
-[02:19:14] Caller 20 (recording):  
+[02:19:10] Caller 20 (recording):  
 An apartment.
 
-[02:19:18] Unknown Speaker 25 (recording):  
-What apartment do you live at?
+[02:19:12] Unknown Speaker 25 (recording):  
+What apartment do you live in?
+
+[02:19:14] Caller 20 (recording):  
+One, two.
+
+[02:19:16] Unknown Speaker 25 (recording):  
+One, two? All right, what—
+
+[02:19:17] Caller 20 (recording):  
+Two... two.
+
+[02:19:19] Unknown Speaker 25 (recording):  
+What apartment?
 
 [02:19:21] Caller 20 (recording):  
-One two.
+Two!
 
 [02:19:22] Unknown Speaker 25 (recording):  
-One two. All right, one two. Oh, two. What apartment? Two. One two.
+What—
 
-[02:19:24] Unknown Speaker 25 (recording):  
-Okay. And what's his last name?
+[02:19:22] Unknown Speaker 26 (recording):  
+Two.
+
+[02:19:23] Unknown Speaker 25 (recording):  
+Two? Okay. And what's his last name?
 
 [02:19:25] Caller 20 (recording):  
 M o m o.

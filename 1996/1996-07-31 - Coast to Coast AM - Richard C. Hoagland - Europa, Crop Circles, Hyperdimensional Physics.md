@@ -581,10 +581,19 @@ Well,
 Alien is someone who is not related genetically.
 
 [00:34:07] Art Bell:  
-That's right. Well, I didn't say-I didn't say alien.
+That's right. Well, I didn't say-
+
+[00:34:08] Richard C. Hoagland:  
+By means of the genetic code.
+
+[00:34:09] Art Bell:  
+I didn't say alien.
 
 [00:34:10] Richard C. Hoagland:  
 When I say ET, I'm talking about human beings who happen not to live here at the moment,
+
+[00:34:16] Art Bell:  
+Uh-huh.
 
 [00:34:16] Richard C. Hoagland:  
 But who are part of what used to be here, and in other parts of the solar system, in a grand golden age whose echoes we are seeing in these ruins.

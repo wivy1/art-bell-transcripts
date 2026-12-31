@@ -113,13 +113,7 @@ Howdy do.
 Doing all right. First off, you was talking about your computer problem earlier, and I guess a side note to this: I read this weekend that Microsoft is actually going to quit next month, giving technical support for people whose computers have Windows 95 and Windows 98.
 
 [00:09:54] Art Bell:  
-I know it's the end.
-
-[00:09:56] Caller 3 (Wade):  
-They won't even tell you how to fix it.
-
-[00:09:59] Art Bell:  
-And my wife won't let me turn it into XP. It's her machine. If it was my machine, it would have one of two things already done to it about 18 hours ago. You know, it'd have a bullet through the front of it, or it would have XP Pro in there instead. Anyway.
+I know. It's the end! They won't even tell you how to fix it. And my wife won't let me turn it into XP. It's her machine. If it was my machine, it would have one of two things already done to it about 18 hours ago. You know, it'd have a bullet through the front of it, or it would have XP Pro in there instead. Anyway.
 
 [00:10:13] Caller 3 (Wade):  
 Yeah, that's what.

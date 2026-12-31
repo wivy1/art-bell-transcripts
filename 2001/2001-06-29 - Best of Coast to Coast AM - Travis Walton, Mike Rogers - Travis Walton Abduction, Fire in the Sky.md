@@ -1953,10 +1953,10 @@ Well, we don't know what it was that came from it. We know what it looked like.
 Okay.
 
 [01:53:43] Mike Rogers:  
-For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and you know you just created there was a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or yeah, Dwayne Smith described it
+For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and you know you just created there was a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or—
 
-[01:54:45] Travis Walton:  
-As a bolt of lightning.
+[01:54:44] Travis Walton:  
+Yeah, Dwayne Smith described it as a bolt of lightning.
 
 [01:54:46] Mike Rogers:  
 Yeah, and but you know the picture that I painted for the cover of this book is more exactly the picture that everybody describes.
@@ -3127,7 +3127,13 @@ You know, they could. They was. They were powerless to help me. And and
 What brought you two back together?
 
 [03:10:28] Travis Walton:  
-Well, I guess it was just time. Time, you know, we finally, you know, got together and ironed things out.
+Well, I guess it was just—
+
+[03:10:31] Mike Rogers:  
+Time.
+
+[03:10:32] Travis Walton:  
+Time, you know, we finally, you know, got together and ironed things out.
 
 [03:10:37] Art Bell:  
 All right, you both will enjoy this, I think. From Steve in Santa Barbara, Art, you know, with all the misquotes, false representations, and outright fabrications, I think it's time Philip Klass took a lie detector test. What do you two think about that?

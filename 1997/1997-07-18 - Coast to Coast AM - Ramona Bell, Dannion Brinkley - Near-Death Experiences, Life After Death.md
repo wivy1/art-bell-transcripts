@@ -2209,7 +2209,7 @@ Absolutely, and that's as close as it can get. Oh, I love it! I had a chance to 
 Realizing who we are.
 
 [04:12:44] Art Bell:  
-Yeah, that's it. Ma'am. Thank you. We're going to have to run, but thank you very much. And Dannion, I here's a fast question, and I'd like you to tackle this myself. You probably can't tackle it, but it's worth asking. Art, if appropriate and in the context of this program, I don't know if we'd ever get to it. Please ask Dannion what comments he might have about animals, pets in particular, spiritually, how they relate to humans in this life and maybe the next. Have you ever thought about that?
+Yeah, that's it. Ma'am. Thank you. We're going to have to run, but thank you very much. And Dannion, I- here's a fax question, and I'd like you to tackle this myself. You probably can't tackle it, but it's worth asking. Art, if appropriate and in the context of this program, I don't know if we'd ever get to it. Please ask Dannion what comments he might have about animals, pets in particular, spiritually, how they relate to humans in this life and maybe the next. Have you ever thought about that?
 
 [04:13:15] Dannion Brinkley:  
 I've never. I didn't see animals when I was over the other side, but living around this for 21 years, I've heard a lot of people recount that their animals and loved ones were there. But when they describe it, it's a little different from you know your pet chihuahua, it's that love transcends all things.

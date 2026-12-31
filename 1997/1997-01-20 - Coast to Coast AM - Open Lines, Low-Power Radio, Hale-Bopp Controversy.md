@@ -1030,8 +1030,14 @@ The fraud was that a photograph that was taken back in September, 1st of Septemb
 [01:08:35] Caller 13:  
 And I saw somebody had a picture of the follow-up, which you call Hale-Bopp. And-
 
-[01:08:48] Art Bell:  
-No, Hale-Bopp, sir. Hale-Bopp, sir. Sir, would you stop and listen?
+[01:08:44] Art Bell:  
+No, Hale-Bopp, sir.
+
+[01:08:45] Caller 13:  
+So, what- where's the fraud?
+
+[01:08:46] Art Bell:  
+Hale-Bopp, sir. Sir. Sir, would you stop and listen?
 
 [01:08:51] Caller 13:  
 Yeah.
@@ -2067,10 +2073,10 @@ That's what I call you for.
 Well, maybe they're listening.
 
 [01:53:05] Caller 27:  
-You know they're listening.
+You know they're listening. Chicken.
 
-[01:53:07] Art Bell:  
-Chicken. What?
+[01:53:09] Art Bell:  
+What?
 
 [01:53:10] Caller 27:  
 Chicken.
@@ -2847,7 +2853,13 @@ I was calling. Well, first of all, spamming. One caller asked what that was, and
 Yeah, yeah, but it's generally BS.
 
 [02:20:22] Caller 40 (Jerry):  
-Yeah, right. It really is. But anyways, I, with the reference to Hale-Bopp and the companion and so forth, right, and Courtney, I, you know, this is a time-sensitive issue. I think if we just wait a little bit, we'll see what's happening with Hale-Bopp, and, you know, we can sort of hold out and see a little bit what happens with Courtney, and not have to make judgments right now. We can wait a little bit. Although we, you know, I guess human nature makes us want to just rush out there and get answers right now. I know I'd like to have answers today, but I'd sort of like him to make up his mind. Let us know within a reasonable amount of time.
+Yeah, right. It really is. But anyways, I, with the reference to Hale-Bopp and the companion and so forth-
+
+[02:20:32] Art Bell:  
+Right.
+
+[02:20:33] Caller 40 (Jerry):  
+And Courtney, I, you know, this is a time-sensitive issue. I think if we just wait a little bit, we'll see what's happening with Hale-Bopp, and, you know, we can sort of hold out and see a little bit what happens with Courtney, and not have to make judgments right now. We can wait a little bit. Although we, you know, I guess human nature makes us want to just rush out there and get answers right now. I know I'd like to have answers today, but I'd sort of like him to make up his mind. Let us know within a reasonable amount of time.
 
 [02:21:05] Art Bell:  
 Well, I think he has.
@@ -3329,22 +3341,28 @@ Ah, with this Farsight Institute and all of that.
 Well, it was all awfully short term, if that was the case, and with the damage done, I would think a lot more is lost than gained, wouldn't you?
 
 [02:41:55] Caller 46:  
-Well, I don't know. I have no idea how much money was involved. It's just, I would just tell people get a reality.
+Well, I don't know. I have no idea how much money was involved. It's just, I would just tell people get a reality check.
 
 [02:42:01] Art Bell:  
 As far as I know, as far as I know, there was no money involved at all.
 
 [02:42:06] Caller 46:  
-Oh, that's the point. I don't know if any-
+Oh, that's the point.
 
-[02:42:07] Art Bell:  
-I don't know of anybody who made any money.
+[02:42:06] Art Bell:  
+No. I don't know of any- I don't know of anybody who made any money.
 
 [02:42:10] Caller 46:  
 Well, that's as far as you know, though.
 
 [02:42:13] Art Bell:  
-Well, can you tell us any differently? Well, if you can, go ahead.
+Well, can you tell us any differently?
+
+[02:42:15] Caller 46:  
+Well, I-
+
+[02:42:16] Art Bell:  
+Yeah, if you can, go ahead.
 
 [02:42:17] Caller 46:  
 I remember one night listening, and someone was saying, "I will give you any amount of money if you'll teach me this." Blah blah blah. A comment someone made. Well, all right. This thing will- "We're all filled up," and all of this stuff.
@@ -3602,7 +3620,7 @@ Now, now, hold on. You've said quite a bit. Let me say this to you. Even if Cour
 Right.
 
 [02:50:35] Art Bell:  
-And follow.
+And follow the-
 
 [02:50:36] Caller 48 (Rose):  
 Which I think he's trying to do.

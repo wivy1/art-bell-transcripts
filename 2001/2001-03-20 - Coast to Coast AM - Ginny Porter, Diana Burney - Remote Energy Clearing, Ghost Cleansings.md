@@ -1661,7 +1661,7 @@ Well, on the one hand, then you've got profound pain and suffering, and the othe
 Well, when the people have the profound pain and suffering, a lot of times they're tied to the family too, or the family won't release them.
 
 [01:32:10] Art Bell:  
-Yeah, you know that's-
+Yeah, you know, that's interesting.
 
 [01:32:12] Diana Burney:  
 Families can say you know have bedside be hyper vigilant and prayers, and just hang on to this person who does want to leave. We see that too on the other end.
@@ -2219,10 +2219,16 @@ Well, there are other options besides lima beans, fortunately. But the other thi
 Three to one.
 
 [02:01:36] Ginny Porter:  
-Yeah, at least or more, and many times there are more than that. And so, what I really, really would like to see is that people, you know, clear out these energies.
+Yeah, at least or more, and many times there are more than that. And so, what I really, really would like to see is that people, you know, clear out these energies, because-
 
 [02:01:48] Art Bell:  
-Well, I think if most people are honest with themselves, they know that they don't like the feel of a hospital. They don't like the feel of a nursing home,
+Well, I think if most people are honest with themselves, they know that they don't like the feel of a hospital.
+
+[02:01:56] Ginny Porter:  
+Yep.
+
+[02:01:56] Art Bell:  
+They don't like the feel of a nursing home.
 
 [02:01:58] Ginny Porter:  
 And there's a reason for that. There is definitely a reason for that because some of these hospitals are places that have been around. Think about all the people who have passed away, all the fragmented souls, and all the things that have happened there. And think about this: if you had to go to the hospital and you moved into a room where the last person had been, where they were terrified, you know, and had all these emotions that had just been released, and there you walked in trying to be cool, calm, and collected about whatever was happening, it'd be almost impossible.

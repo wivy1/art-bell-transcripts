@@ -1267,7 +1267,13 @@ And it's an all-white group, and they he recommended to them apparently. It's an
 Why isn't that just? Why isn't that just as true of white people?
 
 [01:34:36] Caller 19 (Charles):  
-Yeah, I mean, I was trying to figure out
+Yeah, that's-
+
+[01:34:37] Art Bell:  
+I mean-
+
+[01:34:37] Caller 19 (Charles):  
+what I was trying to figure out.
 
 [01:34:38] Art Bell:  
 Where have they got to go at two or three in the morning? I mean, why restrict such a statement to black people or brown people or white people? We're all the same late at night.

@@ -1318,16 +1318,28 @@ All right. If we are to face a world nuclear war of some sort, how bad is it? Ho
 No, no, no. Like I said, the nuclear exchange part of this will be the exchange. I mean, we're talking mostly ground troops, and the nuclear exchange will just be between Pakistan and India. As far as a global conflict going with the United States being involved there, you know, we're still talking about a fairly conventional war. As far as attacks here in the United States, I mean, I could say that the next major attack I see in the U.S. and I'm not talking about sabotage planes or-
 
 [01:31:29] Art Bell:  
-I want to really qualify what you mean by world war.
+Okay, I just want to really qualify what you mean by world war. I mean, American-
 
 [01:31:32] Sean David Morton:  
-I mean, American world war being a Desert Storm style world war. A world war being the United States with a series of
+A world war being a Desert Storm style world war. A world war being the United States
+
+[01:31:37] Art Bell:  
+Okay.
+
+[01:31:37] Sean David Morton:  
+with a series of-
 
 [01:31:38] Art Bell:  
 All right, not the U.S. exchanging a full exchange with Russia or whatever.
 
 [01:31:42] Sean David Morton:  
-Correct, nothing like that. I don't see, and I've said this over and over and over again. I don't see the next massive world conflict. I mean, a major world conflict like you know nuclear weapons and nuclear winter, etc. Occurring until I do believe that the United States will go to war with Red China, but not until late 2017 and 2020. And that's even a future that I'm hoping through possibly engagement and through consciousness and through increased communication and understanding, maybe a future that can still be averted. So you know, that's the biggest thing. The next phase is going to be the seven-year war with Islam, and then you know. Remember too, we've got a lot of Earth Change stuff coming up as well. Everybody's only focusing on terrorism, and you know, I've said that we don't have that much to worry about from the Earth Changes.
+Correct.
+
+[01:31:42] Art Bell:  
+Nothing like that.
+
+[01:31:43] Sean David Morton:  
+I don't see, and I've said this over and over and over again. I don't see the next massive world conflict. I mean, a major world conflict like you know nuclear weapons and nuclear winter, etc. Occurring until I do believe that the United States will go to war with Red China, but not until late 2017 and 2020. And that's even a future that I'm hoping through possibly engagement and through consciousness and through increased communication and understanding, maybe a future that can still be averted. So you know, that's the biggest thing. The next phase is going to be the seven-year war with Islam, and then you know. Remember too, we've got a lot of Earth Change stuff coming up as well. Everybody's only focusing on terrorism, and you know, I've said that we don't have that much to worry about from the Earth Changes.
 
 [01:32:28] Art Bell:  
 Now, look, I understand. Before you get off on that, I understand. Really, I do. That we are subject of propaganda in this country. I mean, we propagandize our own people. Every government on earth does it, and we're really good at it.

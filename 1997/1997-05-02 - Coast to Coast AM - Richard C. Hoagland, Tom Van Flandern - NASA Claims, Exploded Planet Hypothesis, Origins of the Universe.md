@@ -706,11 +706,9 @@ No, no, the conventional explanation. I think there's a confusion in terms. For 
 Right.
 
 [01:05:27] Richard C. Hoagland:  
-The shuttle attitude in the field of view does not change. Before we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the angles don't change before and after the so-called thruster
+The shuttle attitude in the field of view does not change. Before we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the angles don't change before and after the so-called thruster firing.
 
 [01:05:41] Art Bell:  
-Firing.
-
 So then these little objects ought to continue in a straight line to where right.
 
 [01:05:45] Richard C. Hoagland:  
@@ -2001,7 +1999,13 @@ I have very specifically-
 We human beings have it. All right?
 
 [02:19:09] Richard C. Hoagland:  
-I have said that we have a compartmentalized government that, for the last 30 plus years, has been devoted to an extraordinary effort at national security, and has developed programs and technology totally unknown to most of the community.
+I have said that we have a compartmentalized government that, for the last 30 plus years, has been devoted to an extraordinary effort
+
+[02:19:17] Art Bell:  
+Right.
+
+[02:19:18] Richard C. Hoagland:  
+At national security, and has developed programs and technology totally unknown to most of the community.
 
 [02:19:24] Art Bell:  
 Yeah, but Richard, if that existed, NASA would have to be aware of it, wouldn't they?
@@ -2627,10 +2631,10 @@ Yes, this is Mike in Lexington, Kentucky.
 [02:48:54] Art Bell:  
 Hi, Mike.
 
-[02:48:58] Caller 6 (Mike):  
+[02:48:55] Caller 6 (Mike):  
 Hello, Richard.
 
-[02:48:58] Richard C. Hoagland:  
+[02:48:56] Richard C. Hoagland:  
 Hi there, Mike.
 
 [02:48:58] Caller 6 (Mike):  
@@ -2925,7 +2929,7 @@ Yes.
 Where Where are you, sir?
 
 [03:05:42] Caller 12:  
-From Denver.
+From Denver, sir.
 
 [03:05:43] Art Bell:  
 All right.
@@ -2933,7 +2937,10 @@ All right.
 [03:05:44] Caller 12:  
 I have a question.
 
-[03:05:46] Art Bell:  
+[03:05:44] Richard C. Hoagland:  
+One of my favorite places.
+
+[03:05:46] Caller 12:  
 Pardon?
 
 [03:05:46] Richard C. Hoagland:  

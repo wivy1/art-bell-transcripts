@@ -2556,13 +2556,13 @@ Yes, it was.
 Also, I wanted to touch on the Cuban issue. I think that the United States of America, if they're going to do anything- I am really pissed off at the French people for welcoming that communist slob Fidel Castro over there to Frank- France and embracing him and basically spitting on America, the people that bailed them out of World War II.
 
 [03:10:17] Art Bell:  
-Yeah, and I saw him in a big old expensive suit. He even took off his uniform for the French.
+Yeah, and I saw him in a big old expensive suit. He even took off his uniform for the French. Sir-
 
 [03:10:21] Caller 32:  
-I got it. I've never been so mad in my life.
+I gotta tell you, I've never been so mad in my life.
 
-[03:10:24] Art Bell:  
-Listen to me. My program is over. I have no choice. The-
+[03:10:22] Art Bell:  
+Look, my- Look, listen to me. Listen to me. My program is over. I have no choice. The clock-
 
 [03:10:27] Caller 32:  
 Great, great picture of you and your wife.

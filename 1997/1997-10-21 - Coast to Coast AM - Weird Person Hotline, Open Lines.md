@@ -90,19 +90,37 @@ Your opinion.
 [00:27:52] Zahi Hawass (recording):  
 The mystery has nothing. But it's better to give the people that we hope that something can be discovered, just to give the people hope.
 
-[00:27:59] Art Bell (recording):  
+[00:27:59] Art Bell:  
 Could be true.
 
 [00:27:59] Zahi Hawass (recording):  
-The people needs hope. But in my opinion, for someone who I studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis.
+The people needs hope. But in my opinion, for someone who I studied every piece of sand in this area, I know there is nothing in this except archaeology. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis. Nothing!
 
-[00:28:19] Art Bell (recording):  
-Nothing. That's true. Of Atlantis.
+[00:28:18] Art Bell (recording):  
+That's true.
 
-[00:28:22] Zahi Hawass (recording):  
-All the discoveries that you will see from this moment to the end of your trip, it's something that we recover every day.
+[00:28:19] Art Bell:  
+Of Atlantis.
 
-[00:28:28] Art Bell:  
+[00:28:20] Zahi Hawass (recording):  
+All the discoveries-
+
+[00:28:21] Art Bell (recording):  
+Mm-hmm.
+
+[00:28:21] Zahi Hawass (recording):  
+-that you will see after- from this moment to the end of your trip-
+
+[00:28:26] Art Bell (recording):  
+Yeah.
+
+[00:28:26] Zahi Hawass (recording):  
+It's something that we recover every day.
+
+[00:28:29] Art Bell (recording):  
+Yeah.
+
+[00:28:30] Art Bell:  
 All right. Well, there you were. That was Zahi at the side of the Sphinx, suggesting there had been nothing found, and certainly nothing found to prove the existence of Atlantis. And he made reference to Bauval and Hancock. So I've got many, many more like that, but I will not play them for you now. I just wanted to give you a kind of a taste of what the sound was like, and of course I have a videotape, and I have video to go with all of this, and it makes a lot more sense when you're able to see the video. And this is the one time I wish this was TV, and not radio. I've got a lot of very good and interesting video. East of the Rockies, you're on the air. Good morning. Hello.
 
 [00:29:08] Caller 1 (Mike):  

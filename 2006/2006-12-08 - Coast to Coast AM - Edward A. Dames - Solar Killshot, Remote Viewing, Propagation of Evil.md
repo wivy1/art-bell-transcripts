@@ -1239,13 +1239,13 @@ I think it's the soul that you're trying to put your finger on. If we don't edif
 Well, Marianne, that could always be it. There's always been evil in the world. Look at the Nazis. But even though we didn't agree with it, they had some goal. They wanted to be the masters of the world, the master race. So wrong as the thinking was, at least they had some sort of motive that if you couldn't agree with, you could understand. They wanted to rule the world. Now, the things that we have going on with people just saying to themselves, "Well, I'm just going to go kill as many people as I can before I kill myself or the police kill me," and doing this on a regular basis, something is going radically wrong. Maybe it's the soul,
 
 [02:28:44] Caller 27 (Marianne):  
-Right? In in prayer is what people can do, and the sacraments and the sacramentals, like the brown scapular and the miraculous medal, those things are there to help you and prayer, especially.
+Right? In in prayer is what people can do, and the sacraments and the sacramentals, like the brown scapular and the miraculous medal, those things are there to help you, and prayer especially-
 
 [02:29:02] Art Bell:  
-Yes, but Marianne, these things are
+Yes, but Marianne, these things are-
 
-[02:29:04] Caller 27 (Marianne):  
-Sold, and
+[02:29:03] Caller 27 (Marianne):  
+Edifies the soul, and that makes-
 
 [02:29:04] Art Bell:  
 These things are a million miles away from the people that are doing these things, Marianne.

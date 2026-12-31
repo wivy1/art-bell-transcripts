@@ -1169,7 +1169,13 @@ I guess it's the astronomer looking up at the sky and finding some amazing thing
 Precisely. So, just the news of your project, your ongoing project, creates additional non-randomness as people consider the concept. Is that- would that be fair?
 
 [01:14:16] Dean Radin:  
-More specifically, as they consider the Global Consciousness Project itself, it puts a big smudge on our telescope lens.
+More specifically, as they consider the Global Consciousness Project itself,
+
+[01:14:20] Art Bell:  
+Aye aye aye.
+
+[01:14:21] Dean Radin:  
+It puts a big smudge on our telescope lens.
 
 [01:14:24] Art Bell:  
 Aye aye aye.

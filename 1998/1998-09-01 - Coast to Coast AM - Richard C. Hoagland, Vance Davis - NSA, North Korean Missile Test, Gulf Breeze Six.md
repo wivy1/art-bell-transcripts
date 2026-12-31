@@ -1375,7 +1375,16 @@ All right,
 Qaddafi, who has been a sword and thorn in our side since the '80s, with- you know, the Peanut Man, our very esteemed president, last Democrat president in fact before Clinton, has one thing has happened that has really messed up the Muslim world in a sense, and that is Russia is fighting, and I'll use a word I was told, sided with the Great Western Snake.
 
 [01:11:43] Art Bell:  
-And Richard, we are the Great Western Snake, right?
+Us.
+
+[01:11:43] Vance Davis:  
+And Richard, you can tell them what that-
+
+[01:11:45] Art Bell:  
+We're the Great- we are the Great Western Snake, right?
+
+[01:11:47] Vance Davis:  
+The Great Western Snake.
 
 [01:11:47] Richard C. Hoagland:  
 We are the Great Western Snake. Now there used to be an old flag of the Republic of the United States, which was one of the original flags in the early part of the last century, which had you know stars and stripes and the banner and a logo, "Don't Tread on Me."
@@ -1462,10 +1471,16 @@ Okay.
 Assess the data in terms of its intrinsic value, not in terms of a prejudice as to its source.
 
 [01:15:40] Vance Davis:  
-Now, let me make a comment there on top of that, Richard. The Ouija board was a tool to focus the information that the body was receiving, not the other way around. The Ouija board received nothing. It was the body, my body, with Ken Beason sitting on the other side, receiving information in our brain, translating it, putting it onto the board. The board received nothing.
+Now, let me make a comment there on top of that, Richard. The Ouija board was a tool to focus the information that the body was receiving, not the other way around. The Ouija board received nothing. It was the body, my body, with Ken Beason sitting on the other side, receiving information in our brain, translating it, putting it onto the board. The board receives nothing.
 
 [01:16:10] Art Bell:  
-Okay, Vance. Vance, did you write a book?
+Okay.
+
+[01:16:10] Vance Davis:  
+It's the body that opens up.
+
+[01:16:10] Art Bell:  
+Vance, Vance, Vance, did you write a book?
 
 [01:16:13] Vance Davis:  
 Yes, I did.
@@ -1873,9 +1888,12 @@ My point is- my point is that Nostradamus somehow foresaw certain interesting ev
 Yeah.
 
 [01:27:32] Richard C. Hoagland:  
-And a key part of that has to do with a blue turbaned Muslim figure rising from Russia and initiating World War III. The other day, when from this separate sourcing, Qaddafi's nuclear hodge and then the Hill came to light. My instinct was to turn to Vance, who has absolute, you know, experience in dealing with these edge, cutting-edge issues, and ask him to focus on two things: Qaddafi and Moscow. What he came up with, in particular, in terms of a of an agenda in Palestine, an agenda on the West Bank, an agenda in the Middle East dealing with Qaddafi and with a fundamentalist Islamic jihad, is so startling that it demands that we focus some attention tonight on what that sourcing is telling Vance,
+And a key part of that has to do with a blue turbaned Muslim figure rising from Russia and initiating World War III. The other day, when from this separate sourcing, Qaddafi's nuclear hodge and then the Hill came to light. My instinct was to turn to Vance, who has absolute, you know, experience in dealing with these edge, cutting-edge issues, and ask him to focus on two things: Qaddafi and Moscow. What he came up with, in particular, in terms of a of an agenda in Palestine, an agenda on the West Bank, an agenda in the Middle East dealing with Qaddafi and with a fundamentalist Islamic jihad, is so startling that it demands that we focus some attention tonight on what that sourcing is telling us. Vance?
 
-[01:28:31] Vance Davis:  
+[01:28:31] Art Bell:  
+Vance?
+
+[01:28:32] Vance Davis:  
 The call to arms for the great jihad has gone out, and the woman of the torch shall die. This is a agreement among many peoples, including certain terrorist organizations, to unite.
 
 [01:28:48] Art Bell:  

@@ -368,7 +368,13 @@ Well, I think it's comatose, moribund, just about dead. I think the funniest thi
 Yeah, yes.
 
 [00:34:57] Robert Anton Wilson:  
-He pointed out when they dug up Tamerlane's grave, two days later Nazi Germany invaded Russia. Now this is the height of superstitious thinking, and Marxists are supposed to be materialists and realists. So, oh, listen, the Russian is a god to them, and they're going to try to protect their god.
+He pointed out when they dug up Tamerlane's grave, two days later Nazi Germany invaded Russia. Now this is the height of superstitious thinking, and Marxists are supposed to be materialists and realists. And so-
+
+[00:35:12] Art Bell:  
+Oh, listen, the Russians-
+
+[00:35:13] Robert Anton Wilson:  
+Lenin is a god to them, and they're going to try to protect their god.
 
 [00:35:17] Art Bell:  
 No, no, the Russians are the most superstitious people in the entire world. Actually,
@@ -547,8 +553,11 @@ Can you give an address where we can get that?
 [00:47:26] Robert Anton Wilson:  
 Yeah, P.O. Box 700305, San Jose, California. And my mind just went blank on the zip code.
 
-[00:47:37] Caller 1:  
-And which is San Jose, California? We'll get there. It'll just take a day extra without the zip code.
+[00:47:37] Art Bell:  
+And which is-
+
+[00:47:38] Robert Anton Wilson:  
+San Jose, California will get there. It'll just take a day extra without the zip code.
 
 [00:47:42] Art Bell:  
 Yeah, at least Robert, do you have a web page?
@@ -1031,7 +1040,7 @@ And I've been an incredible fan of both of you for a long, long time.
 Thank you.
 
 [01:10:31] Caller 10 (Dan):  
-Just would like to ask a couple questions if you don't mind, and I'll let you answer off there. First thing I'd like to ask is, do you believe that there is really a they? And if there is, who do you think they would be? And do you currently do any speaking events? And if so, where can I find a schedule so I might be able to contact you?
+Just would like to ask a couple questions if you don't mind, and I'll let you answer off air. First thing I'd like to ask is, do you believe that there is really a they? And if there is, who do you think they would be? And do you currently do any speaking events? And if so, where can I find a schedule so I might be able to contact you?
 
 [01:10:54] Art Bell:  
 All right, that's good. First of all, who the hell are they?
@@ -1382,7 +1391,13 @@ No, it's a lot easier to get vampires than it is werewolves. Werewolves are rath
 Oh my! Well, I hope it's not making any noise for you.
 
 [01:30:09] Art Bell:  
-Yeah, it is. Okay. Things ought to be put in trash compactors and destroyed. Exactly.
+Yeah, it is.
+
+[01:30:10] Caller 18 (Tracy):  
+Okay.
+
+[01:30:11] Art Bell:  
+Things ought to be put in trash compactors and destroyed collectively.
 
 [01:30:14] Caller 18 (Tracy):  
 Also, I'd like to say I called Golden Eagle Food Storage the other day about my one-year supply, and they told me that you tried their product and was very satisfied with it.
@@ -2155,7 +2170,13 @@ Yes, the flowers in New Zealand are changing color. Now, what that means is that
 Okay, well even before that, you're right. There's a ozone hole over Russia now that's about 2,500 kilometers. It's incredible. There are reports from the Antarctic that single-celled animals are now exhibiting genetic change.
 
 [02:10:33] Ed Dames:  
-Yes, and as I mentioned last year, that any that and starfish are dying off in the Antarctic regions also because as I've mentioned, they're exposed. Anything that is in the developmental stage is exposed to direct sunlight. So that an egg, for instance, a frog's egg, a fish egg, a invertebrate's egg, will not be able to withstand the rapidly increasing ionizing radiation as a result of a degrading atmosphere and ozone layer. So we've got a real problem, and New Zealand's a good case in point. The children have a play only in covered areas. They wear sunscreen and sunglasses. But-
+Yes, and as I mentioned last year, that any that and starfish are dying off in the Antarctic regions also-
+
+[02:10:43] Art Bell:  
+Right, right.
+
+[02:10:43] Ed Dames:  
+Because as I've mentioned, they're exposed. Anything that is in the developmental stage is exposed to direct sunlight. So that an egg, for instance, a frog's egg, a fish egg, a invertebrate's egg, will not be able to withstand the rapidly increasing ionizing radiation as a result of a degrading atmosphere and ozone layer. So we've got a real problem, and New Zealand's a good case in point. The children have a play only in covered areas. They wear sunscreen and sunglasses. But-
 
 [02:11:22] Art Bell:  
 True.
@@ -2236,13 +2257,13 @@ I have friends in Australia and New Zealand, and when I talk to them about the o
 And eventually, we're going to have to spend much more time inside, much more time. And as remote viewers, as technical remote viewers, we perceive a decade and a half out where people, not many people, are on the streets because of the severity of the ozone problem and the massive loss of despeciation on the planet and massive loss of life in some countries.
 
 [02:23:14] Art Bell:  
-Let me ask you about a selfish thing. I live here in the desert, as you well know, and we have a hot, blazing sun. Summer has finally come. It-I didn't think it was going to, but it's now finally hot, and we get into triple digits: 110, 113, 14. And the weather forecast now are regularly giving the UV index, which has been 10, 10, 10,
+Let me ask you about a selfish thing. I live here in the desert, as you well know, and we have a hot, blazing sun. Summer has finally come. It-I didn't think it was going to, but it's now finally hot, and we get into triple digits: 110, 113, 14. And the weather forecast now are regularly giving the UV index, which has been 10, 10, 10, 10.
 
 [02:23:40] Ed Dames:  
-10 on a scale of 1 to 14.
+On a scale of 1 to 14. Mm-hmm.
 
 [02:23:42] Art Bell:  
-Yeah, it's been 10. So that's pretty high, and I'm afraid about the sunbath.
+Yeah, it's been 10. So that's pretty high, and I'm afraid to go out and sunbathe.
 
 [02:23:49] Ed Dames:  
 Don't do it. In fact, in a couple of years, you're going to be wanting to migrate vertically down where it's cooler. And as long as you have fresh water, and you have a and if you've got actually the as I've mentioned before, one of the nice things about having TRV as a skill and a tool is to identify food sources when all the food is being is dying.
@@ -2680,10 +2701,10 @@ I've had I don't know how many remote viewers on, and they all criticize each ot
 Oh yeah, I'm sure. But this was not a remote viewer. This was a man who did research on remote viewers and of the all.
 
 [02:53:07] Art Bell:  
-I know, but I mean you can go talk to the less than fully amazing Randi, and he'll have a lot to say about it. Oh well,
+I know, but I mean you can go talk to the less than fully amazing Randi, and he'll have a lot to say about it too.
 
 [02:53:12] Caller 27 (Josie):  
-Yeah, I don't even count.
+Oh well, yeah, I don't even count him.
 
 [02:53:13] Art Bell:  
 You know, there's as many opinions out there as there are derrières.

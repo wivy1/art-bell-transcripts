@@ -1419,7 +1419,7 @@ Well, blockage-you see, the difficulty is this: that here's a Catholic difficult
 Yes,
 
 [01:36:52] Malachi Martin:  
-That means that I have a contraceptive mentality, because the Catholic ideal is to be within the limits of nature and the dictates of nature to be open to what God sends. Now, for instance, God does send me the power of walking on a precipice and falling down 300 feet to my death on the rocks below if I don't tempt God by doing that because I may lose my balance. But the point I'm making is that He does give us the power of not coming together with my wife, say, when she is in a fertile period if she has regular menstays, by the way, that's another problem altogether. And many people try to apply the Catholic natural family planning and find out that she was irregular and therefore they conceived nine in one family. They conceived six children already.
+That means that I have a contraceptive mentality, because the Catholic ideal is to be within the limits of nature and the dictates of nature to be open to what God sends. Now, for instance, God does send me the power of walking on a precipice and falling down 300 feet to my death on the rocks below if I don't tempt God by doing that because I may lose my balance. But the point I'm making is that He does give us the power of not coming together with my wife, say, when she is in a fertile period if she has regular menses, by the way, that's another problem altogether. And many people try to apply the Catholic natural family planning and find out that she was irregular and therefore they conceived nine in one family. They conceived six children already.
 
 [01:37:45] Art Bell:  
 It is nevertheless, though, still a sort of a blockage, isn't it? It is mentally
@@ -1449,7 +1449,7 @@ Yes, that was an old shibboleth against the Church, but actually, I've never fou
 Well, we did talk about politics earlier.
 
 [01:39:55] Malachi Martin:  
-Yes, we did. Yes, I know. I know. Well, that's ben trovato, as they say. That's a well-chosen remark. But it's never. No pope has ever said that, and therefore we will increase and multiply and have more Catholics than dominate the population of the world. I've not found that, but it's no shibboleth, chiefly because Catholics used to have orphanages, and with pregnant young pregnant women who were unmarried, they would adopt the child.
+Yes, we did. Yes, I know. I know. Well, that's ben trovato, as they say. That's a well-chosen remark. But it's never. No pope has ever said that, and therefore we will increase and multiply and have more Catholics than dominate the population of the world. I've not found that, but it's an old shibboleth, chiefly because Catholics used to have orphanages, and with pregnant young pregnant women who were unmarried, they would adopt the child.
 
 [01:40:27] Art Bell:  
 Yes.

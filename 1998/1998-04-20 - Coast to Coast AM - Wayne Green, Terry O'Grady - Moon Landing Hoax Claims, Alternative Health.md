@@ -581,13 +581,25 @@ Because they're they have flares every day.
 Why do you think the astronauts, the majority of them who went to the moon, who participated in the Apollo program, all have had desperate troubles, marriage troubles,
 
 [00:29:01] Wayne Green:  
-Because they have to keep drinking from their wives and from everybody,
+Because they have to keep-
+
+[00:29:03] Art Bell:  
+Drinking-
+
+[00:29:03] Wayne Green:  
+Secret from their wives and from everybody.
 
 [00:29:05] Art Bell:  
-Drinking problems, right? Really serious problems.
+Drinking problems.
+
+[00:29:07] Wayne Green:  
+Right.
+
+[00:29:07] Art Bell:  
+Really serious problems. And you think it's-
 
 [00:29:09] Wayne Green:  
-And you recall Mitchell told you that he didn't remember what happened when he was on the moon.
+And if you recall Mitchell told you that he didn't remember what happened when he was on the moon.
 
 [00:29:15] Art Bell:  
 Well, no. What he said was that he didn't remember his emotions when he was there. Yeah, I remember that.
@@ -1091,10 +1103,10 @@ Yep.
 She makes an awfully good case for it. There, by the way, I did call her and talk with her, and I've read her books, and they are fascinating. Nostradamus, of course, puts the great calamity at 2028, and I notice. Have you read Mass Dreams of the Future yet?
 
 [00:49:23] Art Bell:  
-I have. Yes. Okay,
+I have. Yes.
 
-[00:49:25] Wayne Green:  
-That one says that it's going to happen in July this year.
+[00:49:24] Wayne Green:  
+Okay. That one says that it's going to happen in July this year.
 
 [00:49:29] Art Bell:  
 You know, this is a different Wayne Green. The Wayne Green that I have interviewed the last few times is a real hardware kind of guy.
@@ -1160,7 +1172,13 @@ But I had the same reaction when I was promoting FM and repeaters.
 Yep.
 
 [00:51:11] Wayne Green:  
-And I went around the country and held repeater conferences, got the repeaters all organized onto standard channels, and over everybody's dead body. And I started a special magazine just on repeaters. Yep.
+And I went around the country and held repeater conferences, got the repeaters all organized onto standard channels, and over everybody's dead body. And I started a special magazine just on repeaters.
+
+[00:51:26] Art Bell:  
+Yep.
+
+[00:51:27] Wayne Green:  
+And, um-
 
 [00:51:27] Art Bell:  
 And that became cellular phone technology.
@@ -1782,10 +1800,22 @@ That's it?
 That's it. And the guide to books that you're crazy if you haven't read is a 36-page guide. That's five bucks, and that helps me buy more books. I spend that money right away.
 
 [01:22:05] Art Bell:  
-All right. What is the address? The magical address.
+All right. What is the-
+
+[01:22:07] Wayne Green:  
+The address?
+
+[01:22:07] Art Bell:  
+What is the magical address?
 
 [01:22:09] Wayne Green:  
-Yeah. The address is Wayne Green. Wayne Green. Hancock, New Hampshire.
+Yeah. The address is Wayne Green.
+
+[01:22:11] Art Bell:  
+Wayne Green.
+
+[01:22:12] Wayne Green:  
+Hancock, New Hampshire.
 
 [01:22:14] Art Bell:  
 Where?
@@ -2076,10 +2106,28 @@ It'd really be a shocker if it was a conspiracy, though.
 You ascribe a great amount of intelligence to the government, I think you may be on the wrong foot.
 
 [01:30:09] Caller 3 (Jay):  
-Okay, well that's all I had for you. All right, appreciate it. Thank you.
+Okay, well that's all I had for you.
+
+[01:30:11] Art Bell:  
+All right.
+
+[01:30:11] Wayne Green:  
+Sure.
+
+[01:30:11] Art Bell:  
+Appreciate it.
+
+[01:30:12] Caller 3 (Jay):  
+Thank you.
+
+[01:30:12] Art Bell:  
+Thank you.
+
+[01:30:13] Caller 3 (Jay):  
+Bye-bye.
 
 [01:30:13] Art Bell:  
-Thank you. Bye bye. Here's somebody who writes Wayne, ham radio's not dying. The spirit is not dying. It's the old parts that are dying, becoming silent keys. As Wayne knows, you've got to get new, mostly younger members into clubs and make them into new 73 subscribers. How about a better integration of electric fun magazine articles into 73 Magazine? More simple projects that can be done without a complete machine shop and laboratory. Even some of us older hams would like some simple projects to build. You already have part suppliers advertising in 73,
+Bye bye. Here's somebody who writes Wayne, ham radio's not dying. The spirit is not dying. It's the old parts that are dying, becoming silent keys. As Wayne knows, you've got to get new, mostly younger members into clubs and make them into new 73 subscribers. How about a better integration of electric fun magazine articles into 73 Magazine? More simple projects that can be done without a complete machine shop and laboratory. Even some of us older hams would like some simple projects to build. You already have part suppliers advertising in 73,
 
 [01:30:51] Wayne Green:  
 And we have more simple construction projects than any of the other magazines. That, as a matter of fact, is why I started 73 in the first place, because I felt there was a real need for simple home construction projects, and we're publishing a lot of them. Heck, and we're going a far afield too, not just ham radio projects. We've had two articles on the bioelectrifier so far, and we've got a couple more coming up.
@@ -2729,13 +2777,13 @@ And so we're inventing the heck out of things and coming up with patent after pa
 [01:55:41] Art Bell:  
 All right, but here's a challenge for you now. The Japanese are damn good at doing what we don't do-marketing. They're good at that. The Japanese took their best shot at cold fusion and came up empty. Went belly bust on the project.
 
-[01:55:55] Wayne Green:  
-There were mitigating factors there, like
+[01:55:54] Wayne Green:  
+Mm-hmm. There were mitigating factors there.
 
 [01:55:58] Art Bell:  
-What?
+Like what?
 
-[01:56:02] Wayne Green:  
+[01:56:01] Wayne Green:  
 Other investors, you know, other people that had money and other things had to say on what was going on, and this is going to destroy the power industries. Coal, oil, and the whole works.
 
 [01:56:18] Art Bell:  
@@ -3243,10 +3291,7 @@ Okay. I'll look forward to that.
 It's incredible. They came over here and recorded, and they went on to Grand Ole Opry, and well, they're just an amazing group.
 
 [02:21:19] Art Bell:  
-Indeed. First-time caller line. You're on the air with Wayne Green.
-
-[02:21:29] Wayne Green:  
-Hello.
+Indeed. First-time caller line. You're on the air with Wayne Green. Hello.
 
 [02:21:30] Caller 9 (Debbie):  
 Yes. Hello, Art. Hello, Wayne.
@@ -3546,10 +3591,10 @@ I think the best evidence there may be that we never went to the moon is that we
 I think so.
 
 [02:33:14] Art Bell:  
-I appreciate your call, sir. That's giving you a little olive branch there, Wayne.
+I appreciate your call, sir. That's giving you a little olive branch there, Wayne. It seems impossible.
 
-[02:33:19] Wayne Green:  
-It seems impossible. John, thanks a lot for the idea on the magazine. If we have any entrepreneurs, that's a good hint for them. I have a number of magazines that people should be publishing, and I've written about them in my editorials and say, "Look, come on, fellas, get on the stick. These magazines are needed badly, and they'll make all kinds of money."
+[02:33:20] Wayne Green:  
+John, thanks a lot for the idea on the magazine. If we have any entrepreneurs, that's a good hint for them. I have a number of magazines that people should be publishing, and I've written about them in my editorials and say, "Look, come on, fellas, get on the stick. These magazines are needed badly, and they'll make all kinds of money."
 
 [02:33:41] Art Bell:  
 Well, there you are. Look, Wayne has a list he will send you of books that you're out of your mind, crazy if you don't read. That's five bucks. Or he's got a list of Wayne Green stuff that he'll send you for free if you send at least a number ten legal size envelope with a stamp on it, and he'll send it to you for free. And you would send it to Wayne Green. Hancock, H A N C O C K, Hancock, New Hampshire, zip code 03449. Is that right, Wayne?

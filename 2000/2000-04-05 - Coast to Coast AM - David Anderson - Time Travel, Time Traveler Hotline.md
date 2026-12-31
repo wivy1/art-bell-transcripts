@@ -1202,7 +1202,13 @@ All right.
 I share the same passion with you.
 
 [00:51:24] Art Bell:  
-Okay. Well, I've interviewed a number of people who claim involvement in that, and the technical description that they gave, Doctor, of the equipment that was used in that experiment, which really was a radar evasion experiment more than it was time travel or invisibility or anything like that. I but they used rotating fields, magnetic fields, and RF as well. Rotating RF fields. I'm trying to remember the exact configuration and power amounts. But are you familiar with the story vaguely?
+Okay. Well, I've interviewed a number of people who claim involvement in that, and the technical description that they gave, Doctor, of the equipment that was used in that experiment, which really was a radar evasion experiment more than it was time travel or invisibility or anything like that.
+
+[00:51:44] David Anderson:  
+I underst-
+
+[00:51:45] Art Bell:  
+But they used rotating fields, magnetic fields, and RF as well. Rotating RF fields. I'm trying to remember the exact configuration and power amounts. But are you familiar with the story vaguely?
 
 [00:52:03] David Anderson:  
 Yes, I am. As a matter of fact, I know what they did is that they were trying to degauss the ship so it couldn't be detected by mines. So they were using magnetic coils around the ship with high-energy magnetic fields. What I would say, there is a big difference between what we're doing and their magnetic field.

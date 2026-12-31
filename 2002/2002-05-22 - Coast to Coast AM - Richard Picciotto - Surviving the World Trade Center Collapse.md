@@ -719,7 +719,13 @@ Correct. That's that. I was thinking that as soon as I saw it, you know, I saw i
 Still, as you start to assess what to do, what did you decide? What went through your head? I mean, do we try to get this fire is out? Get people out?
 
 [01:00:40] Richard Picciotto:  
-Get people out and contain the fire instead of putting it out? Just contain it? Contain it. Hopefully, what I was thinking on the way down, and even as I was going up the stairs, if we could possibly, if the stairwells are still intact, that you know the plane didn't pierce one of the stairwells, one of the three, we could try to contain, just you know, contain that stairwell, beat the fire back, you know, have one stairwell at least one stairwell viable that people could get out, and we could get up to try to help them.
+Get people out and contain the fire instead of putting it out. Just contain it.
+
+[01:00:44] Art Bell:  
+Contain it.
+
+[01:00:45] Richard Picciotto:  
+Hopefully, what I was thinking on the way down, and even as I was going up the stairs, if we could possibly, if the stairwells are still intact, that you know the plane didn't pierce one of the stairwells, one of the three, we could try to contain, just you know, contain that stairwell, beat the fire back, you know, have one stairwell at least one stairwell viable that people could get out, and we could get up to try to help them.
 
 [01:01:11] Art Bell:  
 And so you imagine actually going up there with as far as you could go with hoses and fighting it.
@@ -854,7 +860,13 @@ Meaning the other tower.
 Well, that's what they meant. But I thought maybe they're talking about radio towers on top of the building or a water tower.
 
 [01:10:18] Art Bell:  
-So in other words, so people understand, there's various modes and channels of communication. Some involve repeaters. You said there was a repeater truck nearby. Right. And then there of course on other buildings, probably on the World Trade Center itself, there was repeaters. I don't know where the fire department had their repeaters, maybe on another high-rise in New York, but somewhere around you had repeaters, right?
+So in other words, so people understand, there's various modes and channels of communication. Some involve repeaters. You said there was a repeater truck nearby.
+
+[01:10:29] Richard Picciotto:  
+Right.
+
+[01:10:29] Art Bell:  
+And then there of course on other buildings, probably on the World Trade Center itself, there was repeaters. I don't know where the fire department had their repeaters, maybe on another high-rise in New York, but somewhere around you had repeaters, right?
 
 [01:10:41] Richard Picciotto:  
 And they would, well, the World Trade Center had had them, but they were destroyed.
@@ -1388,7 +1400,13 @@ Okay.
 So I told Mark, "There's twenty of us. We're in the North Tower, the B stairwell, approximately the third floor, because that's where I was." And his first response back is, "Richie, where's the North Tower?"
 
 [01:44:29] Art Bell:  
-Oh God, Chief. You know, we didn't really get these stories. I mean, the stories that were coming out for it seemed like days where there were no survivors. Right. There just there were no survivors. So I, you know, when you were in communication, that wasn't hit in the media. Somehow that didn't get to the media. Believe me.
+Oh God, Chief. You know, we didn't really get these stories. I mean, the stories that were coming out for it seemed like days were, there were no survivors.
+
+[01:44:41] Richard Picciotto:  
+Right.
+
+[01:44:42] Art Bell:  
+There just- there were no survivors. So I, you know, when you were in communication, that wasn't hit in the media. Somehow that didn't get to the media. Believe me.
 
 [01:44:51] Richard Picciotto:  
 Yeah, I know. It's well, we were the only survivors out of both. You know, out of I won't say we're the only survivors. We're the only survivors that were actually in the buildings when they collapsed. Either tower, I don't think anyone survived from the South Tower.
@@ -1982,7 +2000,13 @@ I did it at the first, you know, at the World Trade Center bombing. I wrote a lo
 Yes.
 
 [02:26:05] Richard Picciotto:  
-Fire department, especially New York City Fire Department, is a very close community. I spent 29 years in the fire department. I know a lot of people. Get out real quick. Of course, a lot of people knew that I was in the building when it came down. I was trapped. They knew my story. So at these memorials and funerals, they were coming up to me and talking, you know, asking what happened. And I was talking to you know, I must have told the story hundreds of times, you know, and it'd be you know, an hour, two hour, three hours talking. And then a lot of firemen were encouraging me, you know, you really should write this so people, you know, more people know it. So I was already had, you know, I was writing, you know, not writing a book, just writing what went on. And then I decided to write a book initially just for firemen.
+Fire department, especially New York City Fire Department, is a very close community. I spent 29 years in the fire department. I know a lot of people. Stories get out real quick.
+
+[02:26:17] Art Bell:  
+Of course.
+
+[02:26:17] Richard Picciotto:  
+I mean, a lot of people knew that I was in the building when it came down. I was trapped. They knew my story. So at these memorials and funerals, they were coming up to me and talking, you know, asking what happened. And I was talking to you know, I must have told the story hundreds of times, you know, and it'd be you know, an hour, two hour, three hours talking. And then a lot of firemen were encouraging me, you know, you really should write this so people, you know, more people know it. So I was already had, you know, I was writing, you know, not writing a book, just writing what went on. And then I decided to write a book initially just for firemen.
 
 [02:26:56] Art Bell:  
 And then it is cathartic, isn't it? I mean,
@@ -2213,7 +2237,31 @@ Yeah.
 It's a tough one. I mean, look, the warnings go back to the last administration, really, and then now apparently to this administration too. How are you digesting this present controversy, you know where we are with it right now?
 
 [02:39:51] Richard Picciotto:  
-Personally, I think it's spin. It's political spin is what's going on. There are warnings and there are threats coming every day, hundreds if not thousands of threats a day. There are people that have to put some kind of they have to put them in some kind of order and put some kind of validity on every threat. I mean, if some crackpot calls up and says that there's a bomb on this place, that place, or the other place, do we just close that place down? New York City yesterday, they closed down the Brooklyn Bridge for hours because there was a threat of a bomb. Now I don't know what the validity of it was, but obviously it was pretty, you know, pretty good. Yeah, it's not true. New York City gets threats daily. They must just New York City gets hundreds of threats a day. I mean, if terrorist knows that they can destroy a country just by making threats, you know, they'll make phone calls every day, and they do. You know, we have agencies. Do things get? I don't think Bush or anyone in our government, and I hope not, intentionally knew that this was happening and says, "Well, I'm just going to let it happen or I'm going to ignore it." I think it's just, you know, based on the volume of threats that we get, you know, it was, unfortunately, it was you know it wasn't you know it's easy to Monday morning quarterback to say after all you know this threat should have been taken seriously. I know. Well, every threat should be taken seriously, but when there's thousands of them a day, you have to somehow rate them. And you know, if you get a threat from an from someone who you know who's inside on you know a double agent, you take that a lot more seriously than an anonymous phone call.
+Personally, I think it's spin. It's political spin is what's going on. There are warnings and there are threats coming every day, hundreds if not thousands of threats a day. There are people that have to put some kind of they have to put them in some kind of order and put some kind of validity on every threat. I mean, if some crackpot calls up and says that there's a bomb on this place, that place, or the other place, do we just close that place down? New York City yesterday, they closed down the Brooklyn Bridge for hours because there was a threat of a bomb. Now I don't know what the validity of it was, but obviously it was pretty, you know, pretty good.
+
+[02:40:34] Art Bell:  
+Yeah, Statue, Statue of Liberty too.
+
+[02:40:34] Richard Picciotto:  
+But I know New York City gets- New York City gets threats daily. They must just New York City gets hundreds of threats a day. I mean, if terrorist knows that they can destroy a country just by making threats, you know, they'll make phone calls every day, and they do. You know, we have agencies. Do things get? I don't think Bush or anyone in our government, and I hope not, intentionally knew that this was happening and says, "Well, I'm just going to let it happen or I'm going to ignore it." I think it's just, you know, based on the volume of threats that we get, you know, it was, unfortunately, it was you know it wasn't you know it's easy to Monday morning quarterback
+
+[02:41:20] Art Bell:  
+Yeah.
+
+[02:41:20] Richard Picciotto:  
+To say after all,
+
+[02:41:21] Art Bell:  
+I know.
+
+[02:41:21] Richard Picciotto:  
+You know, this threat should have been taken seriously.
+
+[02:41:23] Art Bell:  
+I know.
+
+[02:41:24] Richard Picciotto:  
+Well, every threat should be taken seriously, but when there's thousands of them a day, you have to somehow rate them. And you know, if you get a threat from an from someone who you know who's inside on you know a double agent, you take that a lot more seriously than an anonymous phone call.
 
 [02:41:43] Art Bell:  
 Yeah, absolutely. All right, first-time caller line, you're on the air with the chief. Hello.

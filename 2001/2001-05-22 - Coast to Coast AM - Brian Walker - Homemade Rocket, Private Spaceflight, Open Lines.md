@@ -1031,19 +1031,37 @@ Hastily.
 What is that in the background?
 
 [01:14:09] Brian Walker:  
-That is the capsule you see up on the top. That is the first form that I built. Because real quick explanation here, what I'm doing is I build everything that I'm eventually going to be in. All the components are built as a full size form, right? Where a plug, and then from that positive I pull a negative, which is the mold, and that mold then allows me to turn around and produce as many positives as you want. Finish parts right as I need. So up there on that tower, you see a the capsule that was the form that built the mold for the first capsule, which is also one of those pictures. The blue capsule is the first capsule to come off the mold, and that was more or less an ergonomic capsule that I used to establish seating position inside.
+That is the capsule you see up on the top. That is the first form that I built. Because real quick explanation here, what I'm doing is I build everything that I'm eventually going to be in. All the components are built as a full size form,
+
+[01:14:26] Art Bell:  
+Right.
+
+[01:14:26] Brian Walker:  
+Or a plug, and then from that positive I pull a negative, which is the mold, and that mold then allows me to turn around and produce as many-
+
+[01:14:36] Art Bell:  
+Positives as you want.
+
+[01:14:37] Brian Walker:  
+Finish parts.
+
+[01:14:38] Art Bell:  
+Yeah.
+
+[01:14:38] Brian Walker:  
+Right, as I need. So up there on that tower, you see a the capsule that was the form that built the mold for the first capsule, which is also one of those pictures. The blue capsule is the first capsule to come off the mold, and that was more or less an ergonomic capsule that I used to establish seating position inside.
 
 [01:14:58] Art Bell:  
-All right. Well, before we even get to that, the second photo we've got up is an apparent aerial photograph of your-I don't know what to call it-compound. Comp.
+All right. Well, before we even get to that, the second photo we've got up is an apparent aerial photograph of your-I don't know what to call it-compound.
 
-[01:15:06] Brian Walker:  
-It's my rocket compound.
+[01:15:07] Brian Walker:  
+The comp- It's my rocket compound.
 
 [01:15:08] Art Bell:  
 Rocket compound.
 
 [01:15:08] Brian Walker:  
-Actually, I've renamed it the Rocket Ranch. Formerly,
+Actually, I've renamed it the Rocket Ranch, formerly the Rocket Compound.
 
 [01:15:11] Art Bell:  
 It's quite impressive, actually.
@@ -2201,10 +2219,16 @@ That's a good point.
 And there's some good points there.
 
 [02:12:42] Art Bell:  
-It could it sort of turn into a well, what could it turn into? Back east, oh, 30 years ago, Woodstock. Yeah, another sort of a Western Woodstock.
+It could it sort of turn into a well, what could it turn into? Back east, oh, 30 years ago-
+
+[02:12:51] Brian Walker:  
+A Woodstock!
+
+[02:12:52] Art Bell:  
+Yeah, another sort of a Western Woodstock.
 
 [02:12:54] Brian Walker:  
-Yeah, I could. I doubt it would be. I'm not going to have the headliners. Although I'd love to get the Moody Blues to come play for my after launch party.
+Yeah, it could. I doubt it would be. I'm not going to have the headliners. Although I'd love to get the Moody Blues to come play for my after launch party.
 
 [02:13:00] Art Bell:  
 Well, that could probably be done.
@@ -2555,13 +2579,13 @@ That's the people.
 Oh man. Long time back.
 
 [02:24:18] Caller 10 (Doug):  
-Yeah. Small world. Been.
+Yeah.
 
-[02:24:21] Brian Walker:  
-Yeah,
+[02:24:18] Art Bell:  
+Small world.
 
-[02:24:21] Caller 10 (Doug):  
-I'll have two. I'll be coming from the same high school with two astronauts here pretty soon.
+[02:24:19] Caller 10 (Doug):  
+Been- Yeah, I'll have two. I'll be coming from the same high school with two astronauts here pretty soon.
 
 [02:24:25] Brian Walker:  
 Isn't that amazing?
@@ -3854,9 +3878,15 @@ So your margin of error for the exact altitude you're going to reach is how big?
 Well, the margin of error for my safety verse is huge. I mean,
 
 [03:28:23] Art Bell:  
-No, no, no, not that. The margin of error of the exact altitude you're going to reach.
+No, no, no, not that. The margin of error of the exact altitude
 
 [03:28:27] Brian Walker:  
+Oh.
+
+[03:28:27] Art Bell:  
+You're going to reach.
+
+[03:28:28] Brian Walker:  
 Oh, it would probably be within 5 to 10%. So I might make it to 40 miles. I might only make it to thirty. I mean, there's a lot of unknowns because you know obviously I have not been able to conduct wind- wind tunnel
 
 [03:28:45] Art Bell:  

@@ -3921,10 +3921,10 @@ Why would that be?
 Well, each state has its own code. What you've got to do is go to the code book and look in the state it was issued and see that say number 92 was issued in, and you'll see 1989.
 
 [03:01:31] Caller 31:  
-Okay, all right. Well,
+Okay, all right. Well, that explains that.
 
 [03:01:32] Edmund Pankau:  
-That explains it. You've got to have the code book, and it's like pulling teeth. I got it and put it in, you know, one of my manuals, The Investigator's Guidebook. But it's not something that you're going to find just anywhere.
+But you've got to have the code book, and it's like pulling teeth. I got it and put it in, you know, one of my manuals, The Investigator's Guidebook. But it's not something that you're going to find just anywhere.
 
 [03:01:45] Caller 31:  
 Okay. The next question, in lieu of the popularity of the recent movie Enemy of the State, and with all the interesting and intriguing NSA technology that may or may not exist, what kind of Big Brother scenarios have you personally encountered in all your ventures? And I'll hang up to listen.

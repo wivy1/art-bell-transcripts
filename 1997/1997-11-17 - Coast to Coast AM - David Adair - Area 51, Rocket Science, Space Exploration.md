@@ -1094,10 +1094,10 @@ Talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-8
 Once again, here I am. Good morning, David. T. for Tyson Adair is my guest. He's actually a rocket scientist, and the story I am going to have him tell here in a moment is one that, if you didn't understand his credentials, would stretch your credulity. It concerns an area that I'm adjacent to here, out in the middle of the desert, Strange Universe once said about me, my neighbors here are lizards and scorpions and stuff like that. That's the kind of area we're in, near Dreamland. We'll tell you about that. Well, all right, back now to David Tyson Adair. David, you were going to thrill me with one of your great failures.
 
 [01:05:33] David Adair:  
-Yeah, it was. It was pretty bad. What happened was while I was out in this huge farm area with these cow fields, these cows would come up and while I'd be working in the bottom of this big dugout area, the cows would all line up and look down in the hole at me, and it's like working in a surgery room with all these doctors looking over at you. So they see me if I they were smart too because if I'd walk out there they'd all turn around walk back a good ways knowing that something's going to fly out. Something bad
+Yeah, it was. It was pretty bad. What happened was while I was out in this huge farm area with these cow fields, these cows would come up and while I'd be working in the bottom of this big dugout area, the cows would all line up and look down in the hole at me, and it's like working in a surgery room with all these doctors looking over at you. So they see me if I they were smart too because if I'd walk out there they'd all turn around walk back a good ways knowing that something's going to fly out. If I—
 
 [01:06:06] Art Bell:  
-Is going to happen, yeah.
+Something bad is going to happen, yeah.
 
 [01:06:07] David Adair:  
 Right. If I run out there they all turn and run. So they knew whether walk or run depending on what's going on. So they got used to me and they got used to rockets roaring out of there and they did make a lot of noise. But what one this one day I was having a really difficult time. This was a two-stage liquid fuel rocket. Anytime you start dealing with multi stage and cryogenic rocket engines, it is a difficult and complex thing to do. So I've got a two-stage rocket and the first stage ignited and it's coming out of the silo just fine. It gets up even with the event horizon, the opening of the
@@ -3422,10 +3422,10 @@ You mean you get instant reviews in the air?
 Instant reviews. So I must have missed what you said about your book. I apologize.
 
 [03:01:04] Art Bell:  
-All right. The answer is over a 400-page book
+All right. The answer is over a 400-page book.
 
 [03:01:06] David Adair:  
-Called America's Fall from Space, which is going to become a movie. I'm working with the studios now in negotiations on that. I got a flight out to Hollywood on Thursday. I hadn't had time to tell you that, Art.
+Book called America's Fall from Space, which is going to become a movie. I'm working with the studios now in negotiations on that. I got a flight out to Hollywood on Thursday. I hadn't had time to tell you that, Art.
 
 [03:01:20] Art Bell:  
 So there you are. They're going to do his life story.

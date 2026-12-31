@@ -1215,7 +1215,7 @@ H5. Yeah. Again, H5. It's it was created, but it's extremely unstable, and it's 
 Can you tell us who they would be?
 
 [01:21:26] Robert Collins:  
-I find well, they don't give they won't they don't give me their proper names. I get they give me first names, which you find out later on are not real, and you get sent information, but they're not going to ever tell you who they are. They
+I find well, they don't give they won't they don't give me their proper names. I get they give me first names, which you find out later on are not real, and you get sent information, but they're not going to ever tell you who they are. They could-
 
 [01:21:42] Art Bell:  
 So there's no way for you to really confirm this stuff.

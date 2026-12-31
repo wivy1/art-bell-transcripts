@@ -1621,7 +1621,13 @@ Yeah. Hi. Maybe we should all do a group prayer for the doctors. Thank the docto
 You wanted to ask, I believe, if the FBI and Interpol are-
 
 [02:40:15] Caller 9:  
-That too, yes. Affiliated.
+That too, yes.
+
+[02:40:16] Art Bell:  
+Uh-huh.
+
+[02:40:17] Caller 9:  
+Affiliated.
 
 [02:40:18] Art Bell:  
 Affiliated in some way. I suppose, Doctor, to some degree, all the three letter agencies probably bump up against each other and share some information, or do they not?

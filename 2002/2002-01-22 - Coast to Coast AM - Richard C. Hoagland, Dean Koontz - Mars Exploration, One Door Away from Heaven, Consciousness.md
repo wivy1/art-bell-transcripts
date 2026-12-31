@@ -842,7 +842,13 @@ It's a spooky concept, but we're plunging forward in nanotechnology. Whether the
 Aye, aye. So that's your next book.
 
 [02:14:51] Dean Koontz:  
-It's a book I'm working on now called By the Light of the Moon, and it's again- it's one of these scientists who has developed it, and some people are trying to prevent him from trying this out. But he has been trying it out, and he considers it his life's work. And he's about to be stopped, and so he gives it what appears to be random to a couple of people, and makes the pleasant observation to them: it always does something different to everyone. And that's one of the interesting things about nano machines. If you create these tiny little machines that are programmed supposedly to do these very specific tasks, that's one thing. But nano machines that could pass into the substance of the brain, and whose job is to create new connections to double and triple the number of synapses, what might that do to the brain, and what might that create in the way of benefits or less than benefits for us?
+It's a book I'm working on now called By the Light of the Moon, and it's again- it's one of these scientists who has developed it, and some people are trying to prevent him from trying this out. But he has been trying it out, and he considers it his life's work. And he's about to be stopped, and so he gives it what appears to be random to a couple of people, and makes the pleasant observation to them: it always does something different to everyone. And that's one of the interesting things about nano machines. If you create these tiny little machines that are programmed supposedly to do these very specific tasks, that's one thing. But nano machines that could pass into the substance of the brain, and whose job is to create new connections to double and triple the number of synapses-
+
+[02:15:42] Art Bell:  
+Yes.
+
+[02:15:42] Dean Koontz:  
+What might that do to the brain, and what might that create in the way of benefits or less than benefits for us?
 
 [02:15:52] Art Bell:  
 In all of these books that you write, this is kind of a question. I guess you don't have to answer. A while ago, you were stressing that we need to remain optimistic because of our beliefs about consciousness, and I tend to agree with that. But in the majority of your books, you're writing about some pretty scary negative stuff, and it's impossible not to believe, Dean, that you know there's a part of you, there's a part of your brain in which you know. I mean, some of this has got to be you. It comes from you, right?

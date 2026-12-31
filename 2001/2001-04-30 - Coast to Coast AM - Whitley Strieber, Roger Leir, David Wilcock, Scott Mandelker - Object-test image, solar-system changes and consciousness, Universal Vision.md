@@ -344,7 +344,13 @@ We did thermal conductivity tests, and I have the graphs here in front of me wit
 Who did the tests, gentlemen?
 
 [00:26:54] Whitley Strieber:  
-Well, we have to keep them- yeah, they don't want to be made public, but suffice to say that these- I mean, given what happened to VernonClark, you can understand.
+Well, we have to keep them-
+
+[00:26:57] Roger Leir:  
+Yeah.
+
+[00:26:58] Whitley Strieber:  
+They don't want to be made public, but suffice to say that these- I mean, given what happened to VernonClark, you can understand.
 
 [00:27:04] Art Bell:  
 Yes, you can give me- was it a private lab, a university lab?
@@ -2516,7 +2522,13 @@ Undoubtedly.
 Unequivocally.
 
 [03:18:45] Scott Mandelker:  
-Oh, for sure. Now, you know, when- you know, my first book, From Elsewhere, was interviews with 25 people all claiming to be ET souls, walk-ins, wanderers, whatever, and this was my Ph.D. research, actually. And every one of those people ultimately came to realize that they're here to help this transition, to just, you know, offer love and light, or just to be available in any way they could to help the planet, to help humanity, you know, take the next step forward. This is something that, you know, you'll find when you get below the surface in anybody who has some kind of a metaphysical view about their life on Earth, and they're involved in some kind of service. Most of those people, when they've really looked within deeply, would say, "I chose to be here now, and I chose to do this just to help out."
+Oh, for sure. Now, you know, when- you know, my first book, From Elsewhere, was interviews with 25 people all claiming to be ET souls, walk-ins, wanderers, whatever, and this was my Ph.D. research, actually. And every one of those people ultimately came to realize that they're here to help this transition, to just, you know, offer love and light, or just to be available in any way they could to help the planet, to help humanity, you know, take the next step forward. This is something that, you know, you'll find when you get below the surface in anybody who has some kind of a metaphysical view about their life on Earth, and they're involved in some kind of service. Most of those people, when they've really looked within deeply, would say, "I chose to be here now, and I chose to do this-"
+
+[03:19:38] Art Bell:  
+Yes.
+
+[03:19:38] Scott Mandelker:  
+"Just to help out."
 
 [03:19:39] Art Bell:  
 Yes.

@@ -1214,7 +1214,7 @@ Let me tell you. No, there was some. There was some Clinton Democrats vote befor
 Well, there were, but their motivation wasn't the same.
 
 [01:24:44] Stephen Bassett:  
-And the other thing he did was repudiate the extreme right, the Republican Party, religious right, and I think to some extension, the military right. And you may say, "Wait, wait, wait, wait!" No, he can't be the military right. Something that a lot of people don't know about McCain, you pick up if you read *Theocracy*, is that McCain upset a lot of Republicans a number of years ago when, not that long after his return from the POW experience, after he was in office, he came forward and very aggressively pursued rapprochement with Vietnam, and they just didn't like that at all.
+And the other thing he did was repudiate the extreme right, the Republican Party, religious right, and I think to some extension, the military right. And you may say, "Wait, wait, wait, wait!" No, he can't be the military right. Something that a lot of people don't know about McCain, you pick up if you read the biography, is that McCain upset a lot of Republicans a number of years ago when, not that long after his return from the POW experience, after he was in office, he came forward and very aggressively pursued rapprochement with Vietnam, and they just didn't like that at all.
 
 [01:25:14] Art Bell:  
 Well, another thing, the Bush presidents do not pick vice presidents smarter than they are.

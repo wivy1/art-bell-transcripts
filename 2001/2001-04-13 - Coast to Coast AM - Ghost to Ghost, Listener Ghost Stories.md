@@ -790,7 +790,19 @@ Except they weren't blindfolded; they just had their eyes closed.
 Right.
 
 [00:49:06] Caller 9 (Andrew):  
-Four women, on the cardinal points of the compass on top. We were approaching the building, just the two of us, my friend Aaron and myself. We looked up. We were just about to go in the front door. I had the keys in my hand. We looked up at the statue, and her eyes were open, and then they closed.
+Four women, on the cardinal points of the compass.
+
+[00:49:10] Art Bell:  
+Gotcha.
+
+[00:49:10] Caller 9 (Andrew):  
+On top. We were approaching the building, just the two of us, my friend Aaron and myself.
+
+[00:49:16] Art Bell:  
+Mm-hmm.
+
+[00:49:17] Caller 9 (Andrew):  
+We looked up. We were just about to go in the front door. I had the keys in my hand. We looked up at the statue, and her eyes were open, and then they closed.
 
 [00:49:26] Art Bell:  
 And they closed while you watched.
@@ -1951,10 +1963,10 @@ And Daniel's my brother.
 I've got you. Yes.
 
 [01:53:17] Caller 25:  
-And I mean, I just froze. I didn't know what to think. And I sort of, the next day, I had convinced myself that, you know, I'm convincing myself that this is happening. Or, and I tried to blow it off. That night, I was sitting in my grandfather's den on the couch, and I can- I get a feeling, and I look over. I was just eating by myself, and I look over the door. My grandfather's there, and he says, "Daniel's alive, and he's trapped. And you gotta go get him." And-
+And I mean, I just froze. I didn't know what to think. And I sort of, the next day, I had convinced myself that, you know, I'm convincing myself that this is happening. Or, and I tried to blow it off. That night, I was sitting in my grandfather's den on the couch, and I can- I get a feeling, and I look over. I was just eating by myself, and I look over the door. My grandfather's there, and he says, "Daniel's alive, and he's trapped. And you gotta go get him." And you-
 
 [01:54:02] Art Bell:  
-He's trapped.
+And he's trapped.
 
 [01:54:03] Caller 25:  
 He's trapped. And so, this was not too far, not too long after I'd come home, and I did make some trips back. And I was assuming that I thought he was a POW somewhere. That's what it's. That's what it sounded like. Yeah. Yeah, and so I'd made a couple trips. I didn't really tell people what I was doing because I didn't want to get locked up.

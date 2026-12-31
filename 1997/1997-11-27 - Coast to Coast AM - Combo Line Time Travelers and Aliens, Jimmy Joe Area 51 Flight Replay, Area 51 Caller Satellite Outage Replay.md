@@ -4414,13 +4414,19 @@ Well, he said he gave you a different date than what it didn't correlate to what
 Not necessarily. I mean, who says it has to be a linear, a movement that he has to be exactly X number of years from this particular date? You can pick probably any date and travel in time.
 
 [02:55:22] Caller 34:  
-Okay, that makes sense. Well, if
+Okay, that makes sense. Well,
 
 [02:55:25] Art Bell:  
-I mean, if time travel is possible,
+If, I mean, if time travel's possible.
 
 [02:55:26] Caller 34:  
-I see what you're saying. Yeah, I didn't think that out. Why couldn't you ask him what the when the next full moon would be, and then you could take go take your calendar up to 2018, see if he's telling the truth. If he had a calendar in front of him, say, "All right, when's the full moon?" and then you could tell if he's telling the truth or not.
+Okay. Yeah, I see what you're saying there, yeah.
+
+[02:55:28] Art Bell:  
+Yeah.
+
+[02:55:28] Caller 34:  
+I didn't think that out. Well, why couldn't you ask him what the when the next full moon would be, and then you could take go take your calendar up to 2018, see if he's telling the truth. If he had a calendar in front of him, say, "All right, when's the full moon?" and then you could tell if he's telling the truth or not.
 
 [02:55:44] Art Bell:  
 Yeah, but I don't know if that'd be absolute proof because you can get calendars going out, you know, way out. And if he was calling and faking the whole thing, then he'd be prepared and have a calendar. And I don't have a calendar, and I don't have the slightest idea whether he'd be right or wrong.
@@ -4456,19 +4462,19 @@ And ask him if they got TVs and stuff like that. You know, they got who the lead
 They'll have real high definition stuff by then.
 
 [02:57:02] Caller 34:  
-Well, I mean, you know, next time you get something like that, you know, ask them how they travel, what kind of cars they have,
+Well, I mean, you know, next time you get something like that, you know, ask them how they travel, what kind of cars they have. Are they
 
 [02:57:07] Art Bell:  
-Free energy
+Cars.
 
 [02:57:08] Caller 34:  
-Cars, you know.
+Free energy cars and stuff, you know?
 
-[02:57:08] Art Bell:  
+[02:57:09] Art Bell:  
 All right, I'll do that. Thank you.
 
 [02:57:11] Caller 34:  
-All right.
+All right, Art.
 
 [02:57:11] Art Bell:  
 All right, we'll be back.

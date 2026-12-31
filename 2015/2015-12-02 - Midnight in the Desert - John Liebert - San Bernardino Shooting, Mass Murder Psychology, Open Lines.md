@@ -755,7 +755,25 @@ Yeah.
 And that's the mindset we have to realize: the war has come to America.
 
 [01:04:53] Art Bell:  
-Yes. Well, let's just assume that most people, rational people, and I shouldn't assume this, but most of them are going to think that people having guns who you know how to use them might save some lives. But the bigger question is how we're going to address this. What we're going to do in Syria, and that's where it's got to be addressed. It will continue here, but the genesis of this is without question in Syria. Absolutely, the genesis is in what they believe. ISIS believes, and they want the end of the world, and they want us on the ground. They want our troops to fight. I know they want all that. Should we give it to them in spades, or not?
+Yes. Well, let's just assume that most people, rational people, and I shouldn't assume this, but most of them are going to think that people having guns who you know how to use them might save some lives. But the bigger question is how we're going to address this. What we're going to do in Syria, and that's where it's got to be addressed. It will continue here, but the genesis of this is without question in Syria.
+
+[01:05:24] Caller 8 (Dutch):  
+Absolutely.
+
+[01:05:25] Art Bell:  
+The genesis is in what they believe. ISIS believes, and they want the end of the world.
+
+[01:05:33] Caller 8 (Dutch):  
+Well, le-
+
+[01:05:33] Art Bell:  
+And they want us on the ground. They want our troops to fight. I know they want all that. Should we give it to them in spades, or
+
+[01:05:39] Caller 8 (Dutch):  
+Well, le-
+
+[01:05:40] Art Bell:  
+Or not?
 
 [01:05:41] Caller 8 (Dutch):  
 Let's take a step back. Yes and no, but let's take a step back, right? And I don't want to get political either, but

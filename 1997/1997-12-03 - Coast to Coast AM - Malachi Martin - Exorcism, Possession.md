@@ -1102,7 +1102,7 @@ That the they had winged Russia with in the Black Sea.
 Yes.
 
 [01:08:08] Malachi Martin:  
-And by the way, I was always driven by Air Force officers. And by the way, it was an eighteen beer trip. It we had to have eighteen beers a piece to laugh out. But when, but we had talks, and the men would talk to me about anything and everything. And time and time again, they said, "Father, look, we would never discuss these matters with you if you were married." Like Woody. Woody was the parson chaplain. He was a very decent fellow. The intimacy that celibacy allows a priest, because he belongs to nobody,
+And by the way, I was always driven by Air Force officers. And by the way, it was an eighteen beer trip. It we had to have eighteen beers a piece to laugh out. But when, but we had talks, and the men would talk to me about anything and everything. And time and time again, they said, "Father, look, we would never discuss these matters with you if you were married." Like Woody. Woody was the Protestant chaplain. He was a very decent fellow. The intimacy that celibacy allows a priest, because he belongs to nobody,
 
 [01:08:43] Art Bell:  
 Yes,

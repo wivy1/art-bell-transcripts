@@ -92,10 +92,16 @@ And what was that for?
 Recovery.
 
 [00:08:31] Art Bell:  
-Recovery. Recovery.
+Recover- Recovery.
 
-[00:08:32] Deek Richards:  
-Yes. My MOS was a 63 Whiskey. At that time in '79, before they rechanged the numbers of the MOS structures back there in late '80s, there.
+[00:08:31] Deek Richards:  
+Yes. Yes. My MOS was a 63 Whiskey.
+
+[00:08:35] Art Bell:  
+Six-
+
+[00:08:36] Deek Richards:  
+At that time in '79, before they rechanged the numbers of the MOS structures back there in late '80s, there.
 
 [00:08:42] Art Bell:  
 What?
@@ -3488,7 +3494,13 @@ It's- they're a little bit beyond our frequency. They have to drop their frequen
 Right.
 
 [02:38:39] James Gilliland:  
-Because there's- I don't know what they're at now. There's something like 400 billion suns in the Milky Way galaxy, and then there's- they've lost count on how many billions of galaxies there are. So it's just phenomenal, the quotient for life out there. It is just so much.
+Because there's- I don't know what they're at now. There's something like 400 billion suns in the-
+
+[02:38:44] Art Bell:  
+Well-
+
+[02:38:45] James Gilliland:  
+In the Milky Way galaxy, and then there's- they've lost count on how many billions of galaxies there are. So it's just phenomenal, the quotient for life out there. It is just so much.
 
 [02:38:59] Caller 5:  
 And one more question, if I may. Has the sound that you have recorded, has it been tested, say, through depths of water to see what it would sound like through that and through other atmospheric mediums?
@@ -3752,13 +3764,19 @@ Yes, but I'm wondering if that does happen. They've had people where the- what h
 Yeah, I'll tell you what happened to me, and it's been documented too. I was working and remodeling a house, and I had to be in Beaverton, Oregon, early in the morning. I took off at 8 o'clock, and I made it there at 8:15. I was walking in the door, and this is about, you know, an hour-plus drive because I was going from The Dalles, Oregon, it's about an hour and a half drive or so, and I did the whole drive in 15 minutes. And when I walked in the door, I just was, you know, I didn't remember any scenery, anything, and I could not figure out how I got to the off-ramp so quickly. And so when I walked in the door, the person I was meeting there, I said, "Call back at the other place where I left." And we called, and I said, "Hey, you're not going to believe this. I'm in Oregon," and they didn't believe me. They thought I was on a cell phone. And to this day, neither one of them believe that I was at- you know, left one house and was at the other house. They're still struggling with it.
 
 [02:53:54] Art Bell:  
-Ma'am, I hate to cut you off, but-
+Ma'am, I hate to cut you off, but we're-
 
 [02:53:55] Caller 10 (Dawn):  
 That's fine. At least I know I'm not the only one.
 
 [02:53:58] Art Bell:  
-We're out of show. Thank you very much for the call. James, we are out of show.
+We're out of show. Thank you very much for the call.
+
+[02:54:00] Caller 10 (Dawn):  
+Thanks.
+
+[02:54:01] Art Bell:  
+James, we are out of show.
 
 [02:54:02] James Gilliland:  
 Okay.

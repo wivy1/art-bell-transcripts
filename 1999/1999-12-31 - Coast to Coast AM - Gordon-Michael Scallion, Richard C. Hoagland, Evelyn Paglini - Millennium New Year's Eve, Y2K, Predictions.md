@@ -3183,13 +3183,19 @@ Okay, all right.
 See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year 2000. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the 1,000-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi.
 
 [03:56:05] Caller 20:  
-Hi. Hello. Who am I calling?
+Hi.
+
+[03:56:06] Art Bell:  
+Hello.
+
+[03:56:08] Caller 20:  
+Who am I calling?
 
 [03:56:09] Art Bell:  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[03:56:14] Caller 20:  
-I just, I was dialing a number.
+[03:56:16] Caller 20:  
+Oh, well, no, I just, I was just dialing a number.
 
 [03:56:19] Art Bell:  
 You just dialing a number randomly?

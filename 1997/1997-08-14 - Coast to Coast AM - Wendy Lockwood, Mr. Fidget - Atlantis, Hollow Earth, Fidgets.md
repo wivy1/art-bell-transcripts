@@ -2628,13 +2628,13 @@ Well, what I want to do, because there's a lot of people that want to buy fidget
 And give me, you gave me quite a an interesting history of your work history. Do that for me one more time. What is it you've done?
 
 [02:14:18] Mr. Fidget:  
-Well, my father started me out on the Pearl Street Mall in Boulder, Colorado, selling pictures of the presidents on their birthdays. These little lithograph prints. When I was five years old, he took me to the coffee shop every day instead of putting me in kindergarten. So I learned to communicate with adults at that young age. And then after that, I did all sorts of stuff. I followed the window washer around. I got a job at a movie theater and worked as the ticket taker. I sold at one point oil and gas limited partnerships. Another point, I sold the little gliders you throw, and they come back to you in a circle. Another time, I, oh God, you name it. All right, I've sold the chamois, the super car polish. I sold the swivel sprayers. There are a million people out there that have contacted me and seen me. I've been at the L.A. County Fair in Pomona, the fourth biggest fair in the world for the last six years. People go right by my booth, and as a matter of fact, I've earned quite the reputation as a killer salesperson down there because one day I was pitching in Pomona at the L.A. County Fair, and this lady keeled over in front of me, had a heart attack right in front of my booth. It was really hot day, like 100 degrees. Yeah, this is what we call my killer close. I hate to say it, you know. God bless. God rest her soul, you know. Yeah, but yeah, it was just really hot. She was kind of overweight. God bless her. But anyway, I've done a lot of
+Well, my father started me out on the Pearl Street Mall in Boulder, Colorado, selling pictures of the presidents on their birthdays. These little lithograph prints. When I was five years old, he took me to the coffee shop every day instead of putting me in kindergarten. So I learned to communicate with adults at that young age. And then after that, I did all sorts of stuff. I followed the window washer around. I got a job at a movie theater and worked as the ticket taker. I sold at one point oil and gas limited partnerships. Another point, I sold the little gliders you throw, and they come back to you in a circle. Another time, I, oh God, you name it. All right, I've sold the chamois, the super car polish. I sold the swivel sprayers. There are a million people out there that have contacted me and seen me. I've been at the L.A. County Fair in Pomona, the fourth biggest fair in the world for the last six years. People go right by my booth, and as a matter of fact, I've earned quite the reputation as a killer salesperson down there because one day I was pitching in Pomona at the L.A. County Fair, and this lady keeled over in front of me, had a heart attack right in front of my booth. It was really hot day, like 100 degrees. Yeah, this is what we call my killer close. I hate to say it, you know. God bless. God rest her soul, you know. Yeah, but yeah, it was just really hot. She was kind of overweight. God bless her. But anyway, I've done a lot, Art. A lot.
 
 [02:15:34] Art Bell:  
-Fidgets require any maintenance? Oiling from time to time,
+Do fidgets require any maintenance? Oiling from time to time, cleaning?
 
 [02:15:38] Mr. Fidget:  
-Cleaning. That's going to have to come out on the web. It's going to take the 60,000 users that have these devices to help define it. See, I can give some ideas, some uses, methods, skills, techniques, experiences, and realities regarding these fidgets.
+That's going to have to come out on the web. It's going to take the 60,000 users that have these devices to help define it. See, I can give some ideas, some uses, methods, skills, techniques, experiences, and realities regarding these fidgets.
 
 [02:15:53] Art Bell:  
 Yeah.
@@ -3471,10 +3471,10 @@ Until you have a fidget, sir, you won't really understand what I'm talking about
 No, no, no. I've
 
 [02:38:23] Art Bell:  
-I'll attest to that.
+Yeah, I've got- I'll attest to that. That's true.
 
 [02:38:25] Caller 20:  
-That's true. Believe me, I'm have extensive experience of working with other states and technology that psychotronic based and the whole nine yards. In other words, I'm a serious researcher in the whole thing about time travel in the first place. Okay. So my point is that what I'm talking about is the way that people relate to time. I understand what you're talking about. So what I'm saying is that unfortunately, when I first heard you on the radio, there was a lot of talk about the fact that fidgets would actually make you travel in time, and so I was thinking, okay, this doesn't really sound right. But I'm going to wait around and see what this fidget stuff is really all about. And that's what I'm saying. The fidget itself sounds like it's a really neat toy, but at the same time, it's unfortunate it got mixed up with all this time travel.
+Okay, now, believe me, I'm have extensive experience of working with other states and technology that psychotronic based and the whole nine yards. In other words, I'm a serious researcher in the whole thing about time travel in the first place. Okay. So my point is that what I'm talking about is the way that people relate to time. I understand what you're talking about. So what I'm saying is that unfortunately, when I first heard you on the radio, there was a lot of talk about the fact that fidgets would actually make you travel in time, and so I was thinking, okay, this doesn't really sound right. But I'm going to wait around and see what this fidget stuff is really all about. And that's what I'm saying. The fidget itself sounds like it's a really neat toy, but at the same time, it's unfortunate it got mixed up with all this time travel.
 
 [02:39:11] Mr. Fidget:  
 Well, let me tell you this. Let me, Art. Let me.
@@ -3612,7 +3612,7 @@ Yeah, I've got a lot of faxes here like that. So I
 Let me give my number here and will or I mean my address.
 
 [02:49:10] Art Bell:  
-Give your number.
+You can't give your number.
 
 [02:49:10] Mr. Fidget:  
 Yeah, not my number. God help me, I wouldn't be able.

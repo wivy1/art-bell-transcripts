@@ -892,7 +892,19 @@ Well, now that you've told me all this, I'll just call Bob up, and you'll never 
 [01:19:13] Caller 14:  
 Oh, I hope not. Because I sure have been missing it.
 
-And I thank you so much. Your products. We've gotten gold roses. We've sent out absolutely fresh flowers. We've bought tuna and eaten salmon, and it's just been great.
+And I thank you so much.
+
+[01:19:19] Art Bell:  
+Ah, you're welcome.
+
+[01:19:19] Caller 14:  
+Your products. We've gotten gold roses. We've sent out absolutely fresh flowers. We've bought tuna and eaten
+
+[01:19:26] Art Bell:  
+Yep.
+
+[01:19:27] Caller 14:  
+Salmon, and it's just been great.
 
 Now I do listen to your first hour, and I do have my even my pastor listens to your program in the first hour.
 
@@ -2020,10 +2032,16 @@ Well, some people feel that way,
 But not most people. That's really what you're saying.
 
 [02:26:47] Caller 27 (Doctor Democrat):  
-No, the fact of the matter is, and they did another poll, you know, between Clinton and Dole, and they asked who could handle affirmative action better. 44% said Clinton, only 36% Dole. So I don't think Dole would consider-
+No, the fact of the matter is, and they did another poll, you know, between Clinton and Dole,
 
-[02:27:02] Art Bell:  
-That a badge of honor for Bob Dole.
+[02:26:53] Art Bell:  
+Yeah.
+
+[02:26:53] Caller 27 (Doctor Democrat):  
+And they asked who could handle affirmative action better. 44% said Clinton, only 36% Dole. So I don't think Dole's gonna make this an issue.
+
+[02:27:00] Art Bell:  
+I would consider that a badge of honor for Bob Dole.
 
 [02:27:06] Caller 27 (Doctor Democrat):  
 Well, here's the thing. I think what's happening here is that Clinton and the Democrats are stealing issues from the Republicans.

@@ -1254,7 +1254,7 @@ The Other Side and Back.
 Mm-hmm. A Psychic's Guide to the World, our world and beyond. It'll be out in August.
 
 [02:05:20] Art Bell:  
-While we're- wonderful. While we're on the subject, Sylvia, I have pondered for so long what a ghost is. Now, if the afterlife is as you imagine, then what exactly is a ghost? Is it a- Here's what I'm wondering, choosing between and
+While we're- wonderful. While we're on the subject, Sylvia, I have pondered for so long what a ghost is. Now, if the afterlife is as you imagine, then what is- what exactly is a ghost? Is it a- Here's what I'm wondering, choosing between and
 
 [02:05:40] Sylvia Browne:  
 A spirit and a ghost.

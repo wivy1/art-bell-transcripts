@@ -127,7 +127,25 @@ Right.
 So here's my problem with Mitchell and with Cooper and with the fact that you've been given, you know, snippets of something allegedly from the Roswell crash. And apparently, according to your own promo on the show tonight, the Roswell Museum itself has gotten a separate, you know,
 
 [00:09:18] Art Bell:  
-Which is also undergoing testing, by the way. Okay. Yes, and I should tell you, Richard, that the people who got the piece in Roswell, and those people who are testing it, whose names I will not reveal, think also that something is going on right now, that there is an intentional feeding of misinformation or disinformation, and that that piece in Roswell, the piece I have, may well be part of it, and that, of course, could easily be.
+Which is also undergoing testing, by the way.
+
+[00:09:20] Richard C. Hoagland:  
+Okay.
+
+[00:09:20] Art Bell:  
+Yes, and-
+
+[00:09:20] Richard C. Hoagland:  
+Here- here is my-
+
+[00:09:21] Art Bell:  
+I should tell you, Richard, that the people who got the piece in Roswell,
+
+[00:09:24] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:09:25] Art Bell:  
+and those people who are testing it, whose names I will not reveal, think also that something is going on right now, that there is an intentional feeding of misinformation or disinformation, and that that piece in Roswell, the piece I have, may well be part of it, and that, of course, could easily be.
 
 [00:09:46] Richard C. Hoagland:  
 Well, all right. Let's assume for a moment it's not misinformation. You know, let's assume for a moment that Dr. Mitchell is absolutely 100% sincere when he claims that the U.S. government has been hiding this.
@@ -749,10 +767,13 @@ In terms of both, particularly the political developments, because I'm extraordi
 Yes.
 
 [00:55:20] Richard C. Hoagland:  
-But not all of this. That, as my grandmother used to say, when that pancake stands on end.
+But not all of this.
 
-[00:55:26] Richard C. Hoagland:  
-All right. I'm. I'm intrigued to see how they think they can get away with this, because once you open the door, it's like Carl. The fact that he claims that the probability is low that I could be right is irrelevant. For most people, all they hear is, and it's been going around on the web for the last week: Sagan says he might be wrong; Hoagland might be right. That's all they wrote. Carl is sophisticated enough politically to know that if you want to stamp out burning ducks, you cannot allow one duck to survive. So you, by opening this door, something has been set in motion. My question again is: Where are we going, and why, and who is at the helm?
+[00:55:21] Art Bell:  
+Mm-hmm.
+
+[00:55:22] Richard C. Hoagland:  
+That, as my grandmother used to say, when that pancake stands on end. All right. I'm. I'm intrigued to see how they think they can get away with this, because once you open the door, it's like Carl. The fact that he claims that the probability is low that I could be right is irrelevant. For most people, all they hear is, and it's been going around on the web for the last week: Sagan says he might be wrong; Hoagland might be right. That's all they wrote. Carl is sophisticated enough politically to know that if you want to stamp out burning ducks, you cannot allow one duck to survive. So you, by opening this door, something has been set in motion. My question again is: Where are we going, and why, and who is at the helm?
 
 [00:56:03] Art Bell:  
 What new photographs will you have on the website, and when will you have them there?
@@ -1879,9 +1900,19 @@ So, in other words, you're saying that if I've got this correct, that normally s
 That's right.
 
 [01:50:58] Art Bell:  
-And although they're very small mass, they spin like a bat out of hell.
+And wi-
 
-Indeed,
+[01:50:58] Richard C. Hoagland:  
+And although they're very small mass,
+
+[01:51:00] Art Bell:  
+And with th- yes.
+
+[01:51:00] Richard C. Hoagland:  
+they spin like a bat out of hell.
+
+[01:51:01] Art Bell:  
+Indeed, and-
 
 [01:51:02] Richard C. Hoagland:  
 So their total angular momentum is significant.
@@ -1908,7 +1939,25 @@ That's what we're here for.
 Absolutely fascinating. All right, off we go into another area, back into an area we've been in, and again it's important for me, Richard. I'm going to read this because of the number of communications I get after we do a show, and people go inevitably to my website, or now your website through my website, and see the photographs. “Good morning, Art and Richard. I have seen the photos on your web page, Art. I think I can give an explanation why so many people can't see what's right in front of their noses. Our government, our school system has spoon-fed us for so long that a lot of us do not have any common sense to make rational decisions from what we see with our own eyes. Even at the college level, we're taught by opinions from books and professors instead of these professors giving us the facts and letting us make our own conclusions by common sense and rational thinking. It never ceases to amaze me how the younger generations cannot make a rational decision on their own.” So that really says just what you said earlier, doesn't it, with regard to people looking at these photographs and just going, "Ah, pixel madness."
 
 [01:53:21] Richard C. Hoagland:  
-You know what I find interesting is that people who have gone through a real educational system, meaning people who are in their sixties, seventies, eighties, nineties, if they can get to the internet, all right, they're the ones who see this first, not the twenty-something or the thirty-something. Yes. Yes. It's because the older folks know how to think, to reason, to see, and that's the key. Without reasoning, people, you know, well, without without those people, you're able
+You know what I find interesting is that people who have gone through a real educational system, meaning people who are in their sixties, seventies, eighties, nineties, if they can get to the internet, all right, they're the ones who see this first, not the twenty-something
+
+[01:53:38] Art Bell:  
+Yes.
+
+[01:53:38] Richard C. Hoagland:  
+or the thirty-something.
+
+[01:53:39] Art Bell:  
+Yes.
+
+[01:53:40] Richard C. Hoagland:  
+It's because the older folks know how to think, to reason, to see, and that's the key. Without reasoning people, you know, as Ben Franklin said,
+
+[01:53:51] Art Bell:  
+Well, without- without those people, you're able-
+
+[01:53:52] Richard C. Hoagland:  
+we're lost.
 
 [01:53:53] Art Bell:  
 You're able to hide things in plain sight.
@@ -2606,10 +2655,7 @@ Indiana.
 Indiana. Good to have you.
 
 [02:36:20] Caller 7:  
-Well, thank you.
-
-[02:36:21] Caller 7:  
-Yes, my question was on transistors and Roswell. If there was any connection that has been looked into.
+Well, thank you. Yes, my question was on transistors and Roswell. If there was any connection that has been looked into.
 
 [02:36:28] Art Bell:  
 In other words, okay. Let me translate that. Roswell, 1947. Then the advent of transistors and a technological revolution at a pace that is hard to account for in any terrestrial way. That would be about the proper translation of that question. Is there any connection, do you suppose, Richard?
@@ -3092,19 +3138,22 @@ Antelope.
 California.
 
 [02:55:44] Art Bell:  
-California.
-
-[02:55:45] Art Bell:  
-All right, very good.
+California. All right, very good. Well-
 
 [02:55:47] Caller 10 (Todd):  
 Yeah. Hi, my name is Todd. I got about five questions.
 
 [02:55:51] Art Bell:  
-Five. Okay.
+Five!
 
-[02:55:53] Caller 10 (Todd):  
-One is greedy. One is okay. If even with Apollo 13's internal gyros turned off, wouldn't the rotation of the craft like stabilize it?
+[02:55:52] Caller 10 (Todd):  
+Okay. One is-
+
+[02:55:53] Art Bell:  
+It's kind of greedy.
+
+[02:55:54] Caller 10 (Todd):  
+One is- okay, if even with Apollo 13's internal gyros turned off, wouldn't the rotation of the craft like stabilize it?
 
 [02:56:04] Richard C. Hoagland:  
 No, because it's a matter of balancing the angular momentum. If you look at the momentum between the large vehicle slowly rotating and the tiny gyros, relatively small, spinning at several thousand RPM, it's the small gyros that have a much bigger effect. If we're right, remember, this was over several days. It's a tiny effect that adds over a long period of time, and you need to find a cause which is not linked to anything that was ever done on any previous or post mission. And the only thing different about Apollo 13 was they turned off all the electricity and everything rotating in that machine stopped, except for the craft itself, which very slowly turned in the barbecue mode to expose all sides to the sun. But it was relatively slow, very slow.
@@ -3488,16 +3537,13 @@ Okay, tonight we have launched. We have launched Commit for the Enterprise Missi
 Or to my website `www.artbell.com`, and then jump right over to his, or from his to mine. There will be interlinks.
 
 [03:13:12] Richard C. Hoagland:  
-There will be a link.
-
-[03:13:14] Richard C. Hoagland:  
-You know, I'm sitting here holding a copy of a speech by John Kennedy. I wanted to close tonight because I didn't realize this until very recently. People have asked me why we changed the name to the Enterprise Mission.
+There will be a link. You know, I'm sitting here holding a copy of a speech by John Kennedy. I wanted to close tonight because I didn't realize this until very recently. People have asked me why we changed the name to the Enterprise Mission.
 
 [03:13:25] Art Bell:  
 Less than a minute.
 
 [03:13:26] Richard C. Hoagland:  
-Did you know that John Kennedy, when he gave his joint. know, address in the House of the U.S. House and Senate in 1961, enunciating the Apollo mission said the following: “Now is the time to take longer strides. Time for a great new American enterprise. Time for this nation to take a clearly leading role in space achievement, which in many ways may hold the key to our future on Earth.” He was enunciating that he believed that this nation should commit itself to achieving the goal before this decade is out of landing a man on the moon and returning him safely to the Earth.
+Did you know that John Kennedy, when he gave his joint, you know, address in the House of the- of the U.S. House and Senate in 1961, enunciating the Apollo mission said the following: “Now is the time to take longer strides. Time for a great new American enterprise. Time for this nation to take a clearly leading role in space achievement, which in many ways may hold the key to our future on Earth.” He was enunciating that he believed that this nation should commit itself to achieving the goal before this decade is out of landing a man on the moon and returning him safely to the Earth.
 
 [03:14:11] Art Bell:  
 Richard, once again, it has been a distinct pleasure. Thank you, my friend. Happy birthday! We'll do it again, of course.

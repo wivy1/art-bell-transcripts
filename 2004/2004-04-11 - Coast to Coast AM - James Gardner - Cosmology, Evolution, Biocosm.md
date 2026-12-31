@@ -443,7 +443,13 @@ Yes, Art.
 Yes,
 
 [00:32:26] Caller 9 (Derek):  
-It's Derek in Nanaimo, British Columbia, Canada.
+It's Derek in Nanaimo, British Columbia,
+
+[00:32:29] Art Bell:  
+Howdy.
+
+[00:32:29] Caller 9 (Derek):  
+Canada.
 
 [00:32:30] Art Bell:  
 Yes, sir.
@@ -1031,10 +1037,19 @@ I have. I've done some thinking about that, and you know, there is a there's a n
 Yes.
 
 [01:17:53] James Gardner:  
-That you know that the creatures of Australia tend to look a lot like creatures of Europe or North America, even though they are from very different lineages, very different origins. But that there's only so many ecological niches to be occupied, and nature tends to use the same solutions over and over again. That would suggest that they would look something like us.
+That you know that the creatures of Australia tend to look a lot like creatures of Europe or North America, even though they are from very different lineages, very different origins.
+
+[01:18:08] Art Bell:  
+Mm-hmm.
+
+[01:18:08] James Gardner:  
+But that there's only so many ecological niches to be occupied, and nature tends to use the same solutions over and over again. That would suggest that-
+
+[01:18:18] Art Bell:  
+They would look like us.
 
 [01:18:19] James Gardner:  
-Now, I think a lot of that depends on your assumption about at what level of evolution they are. If they're considerably ahead of us, life might have migrated. At least the most intelligent aspects of it might have migrated to a software environment. They might be what computer scientists call infomorphs.
+Look something like us. Now, I think a lot of that depends on your assumption about at what level of evolution they are. If they're considerably ahead of us, life might have migrated. At least the most intelligent aspects of it might have migrated to a software environment. They might be what computer scientists call infomorphs.
 
 [01:18:47] Art Bell:  
 Yeah,

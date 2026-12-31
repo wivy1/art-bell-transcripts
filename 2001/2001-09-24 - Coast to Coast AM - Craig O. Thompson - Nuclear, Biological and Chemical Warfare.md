@@ -122,16 +122,22 @@ Speak of it, sir.
 In the wake of all this airport security madness that's been going on, I'm just wondering why we haven't heard about the use of face recognition software, the technology I believe that was used at the Super Bowl last year.
 
 [00:24:41] Art Bell:  
-Yes, the Super Bowl I walked into and
+Yes, the Super Bowl I walked into and gave face to.
 
 [00:24:43] Caller 3:  
-Gave face to. To do the very thing to scan for, I believe terrorists is what they were.
+Right. To do the very thing to scan for, I believe terrorists is what they were.
 
 [00:24:47] Art Bell:  
-No, I think they are using it. End of story. I'm sure they are.
+No, I think they are using it. End of story.
+
+[00:24:49] Caller 3:  
+Really?
+
+[00:24:50] Art Bell:  
+Yeah, I'm sure they are.
 
 [00:24:51] Caller 3:  
-In the airports.
+In the airports?
 
 [00:24:51] Art Bell:  
 I would. Well, maybe it hasn't reached the airports yet. But you think you would think it would be a valuable tool for them, wouldn't you?

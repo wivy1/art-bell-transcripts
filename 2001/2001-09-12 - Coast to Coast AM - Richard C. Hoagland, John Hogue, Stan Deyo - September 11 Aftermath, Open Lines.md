@@ -1162,7 +1162,7 @@ Well, I-
 I'm leaving that to others.
 
 [01:35:33] Caller 14:  
-Well, check out Covert Action Magazine and their org website because I think what we're going to find out here is that this is a deliberate plan to threaten what's left of our democratic rights. I think the people in the Pentagon and these demagogic politicians in the White House and Congress are grinning at the prospect of seizing on and twisting and perverting this situation, leaving out the fact that the United States has, contrary to what you said, killed millions of people around the world, from the 3 million people in Indochina with saturation bombing, with flaket bombs, with Agent Orange in Indonesia and in Latin America. Millions were killed as a result of CIA overthrows of governments, the support of and arming and training and creation of death squad regimes that have killed hundreds of thousands of people in Guatemala, El Salvador, Latin America, and for instance now in Iraq. According to Progressive magazine, they've got an article by a man who's got DIA Defense Intelligence.
+Well, check out Covert Action Magazine and their org website because I think what we're going to find out here is that this is a deliberate plan to threaten what's left of our democratic rights. I think the people in the Pentagon and these demagogic politicians in the White House and Congress are drooling at the prospect of seizing on and twisting and perverting this situation, leaving out the fact that the United States has, contrary to what you said, killed millions of people around the world, from the 3 million people in Indochina with saturation bombing, with flaket bombs, with Agent Orange in Indonesia and in Latin America. Millions were killed as a result of CIA overthrows of governments, the support of and arming and training and creation of death squad regimes that have killed hundreds of thousands of people in Guatemala, El Salvador, Latin America, and for instance now in Iraq. According to Progressive magazine, they've got an article by a man who's got DIA Defense Intelligence.
 
 [01:36:33] Art Bell:  
 Pause. Hold on. Hold on. Hold on. Hold on. Pause for a moment. Take deep breath. If you had been the guy in charge during the years that there was an honest to God challenge. Are you there?
@@ -1192,10 +1192,16 @@ If you look at, it had nothing to do with that.
 Sir, if the communists wanted to take over the world, which they did, you do acknowledge that, don't you?
 
 [01:37:22] Caller 14:  
-I absolutely do not, because the United States had the thousands of bases around the world as projected forces, whereas they had their forces around their borders primarily the amount that the United States and supportive U.S. transnational corporations had around the world is total.
+I absolutely do not, because the United States had the thousands of bases around the world as projected forces, whereas they had their forces around their borders primarily. The amount that the United States in support of U.S. transnational corporations had around the world
+
+[01:37:35] Art Bell:  
+Yeah.
+
+[01:37:36] Caller 14:  
+Is total-
 
 [01:37:36] Art Bell:  
-So, in other words, then you don't think the action, for example, that we took in Korea was justifying?
+So, in other words, then you don't think the action, for example, that we took in Korea was justified?
 
 [01:37:43] Caller 14:  
 No, I you know I think people have got to see the hidden history of the true history of something like that, and in Afghanistan.
@@ -1586,7 +1592,7 @@ On both sides.
 On both sides, yes, ma'am. It's war, and we better damn well go in and finish the job.
 
 [02:12:24] Caller 19:  
-Get it done and take out this man, because all he's going to do is turn around and do it again. And we're the ones that are paying for it, because, like you said, we trained them. They used airplanes that we built, and that really makes me mad.
+Get it done and take out this man, because all he's going to do is turn around and do it again. And we're the ones that are paying for it, because, like you said, we trained them. They used our planes that we built, and that really makes me mad.
 
 [02:12:41] Art Bell:  
 I'm with you all the way. Thank you very much for the call. I think that's a correct sentiment now. I know there's probably no real correct sentiment. Who am I to be judging? But I agree with that lady. I guess what that really means is I agree with that lady. Let's go get him. And I think that's probably exactly what they're planning to do in Washington right now. At least I certainly hope so. I know one thing for sure. What I talked about last night in terms of being in shock and that being converted to anger-that process is underway right now. You're beginning to hear it reflected in some of the calls that we've been taking this morning. That process is well underway, and the president and the people around the president understand that. There's a sort of a period of time where they're going to have to take action. After which it'll be more difficult to take action, a window of opportunity, if you will, and the president is going to have to act within that window of opportunity because you can already feel the shift underway. As you listen to people speak this morning, the shift is clearly well underway. Wildcard line, you're on the air. Good morning.

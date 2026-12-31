@@ -2961,7 +2961,13 @@ Whatever you do,
 All comes back to you threefold.
 
 [02:38:20] Caller 31 (Margie):  
-Yes, I like to think of it as a tenfold, because
+Mm-hmm.
+
+[02:38:20] Art Bell:  
+Yes.
+
+[02:38:20] Caller 31 (Margie):  
+I like to think of it as a tenfold, because
 
 [02:38:25] Art Bell:  
 Other people call it karma. Whatever.

@@ -287,7 +287,19 @@ It is incredible. It's back to you said 24.
 I think I presume they came back. You mean it doesn't mention that part?
 
 [00:16:46] Whitley Strieber:  
-I'm not clear on that. No. Jeez. Exactly. It says. Let me see. The. It's like seeing a person disintegrate in front of your eyes, is one of the eyewitnesses said.
+I'm not clear on that. No.
+
+[00:16:48] Art Bell:  
+Jeez. Jeez, Whitley.
+
+[00:16:51] Whitley Strieber:  
+The-
+
+[00:16:52] Art Bell:  
+Ah.
+
+[00:16:52] Whitley Strieber:  
+It says, let me see. The. It's like seeing a person disintegrate in front of your eyes, is one of the eyewitnesses said.
 
 [00:17:03] Art Bell:  
 Just like Star Trek transporter.
@@ -1226,13 +1238,19 @@ Hey, oh God, Richard, I've got to bring this up to you. It may have been during 
 Okay.
 
 [01:19:00] Art Bell:  
-And he went inside the Coral Castle, Richard, and took a picture of an electromagnetic device. This rotary thing. It's the damnedest thing you've ever seen, Richard. If that's not an electromechanical electromagnetic magnetic device of some kind, well, you know what I was down there. I'll eat my shorts, you know. I mean, it is.
+And he went inside the Coral Castle, Richard, and took a picture of an electromagnetic device. This rotary thing. It's the damnedest thing you've ever seen, Richard. If that's not an electromechanical electromagnetic magnetic device of some kind-
+
+[01:19:20] Richard C. Hoagland:  
+Well, you know, when I was down there-
+
+[01:19:20] Art Bell:  
+I'll eat my shorts, you know. I mean, it is.
 
 [01:19:23] Richard C. Hoagland:  
-When I was down there, you know, kind of living under duress in Miami for six months because of the heart thing, and all that after the main circle.
+When I was down there, you know, kind of living under duress in Miami for six months because of the heart thing, and all that after the Miami Circle.
 
 [01:19:31] Art Bell:  
-Well, remember, yes,
+Yeah, I well remember, yes.
 
 [01:19:32] Richard C. Hoagland:  
 We spent, we did a couple of trips to Coral Castle, Robin and I and some friends.
@@ -1307,7 +1325,13 @@ They did not move the stones. All they did was drive the truck. And there's the 
 Yes,
 
 [01:22:00] Richard C. Hoagland:  
-To get his lunch, and instead of finding it. And in 20 minutes while he'd been gone, Leedskalnin had loaded the whole damn truck with these stones by himself. Now there's no physical way that one man could have done that with any conventional technology,
+To get his lunch.
+
+[01:22:02] Art Bell:  
+And instead of finding his-
+
+[01:22:02] Richard C. Hoagland:  
+And he found in 20 minutes while he'd been gone, Leedskalnin had loaded the whole damn truck with these stones by himself. Now there's no physical way that one man could have done that with any conventional technology,
 
 [01:22:21] Art Bell:  
 Unless he had the secret.
@@ -1495,17 +1519,17 @@ Yes,
 [01:40:59] Richard C. Hoagland:  
 From inside the Bush crowd,
 
-[01:41:01] Art Bell:  
-Roosters,
+[01:41:00] Art Bell:  
+They're the roosters?
 
 [01:41:01] Richard C. Hoagland:  
-They're the roosters,
+They're the roosters.
 
 [01:41:02] Art Bell:  
-And they're the bean counters.
+Uh-huh. And they're the bean counters?
 
 [01:41:03] Richard C. Hoagland:  
-Come from our dear friend, you know, who did X-Files,
+And these two terms come from our dear friend, you know, who did X-Files,
 
 [01:41:06] Art Bell:  
 And there's rooster bean counters.
@@ -1880,10 +1904,10 @@ New York emergency operators have been honored for their amazing work on Septemb
 The operators who handled 57,000 emergency calls on 9/11 unsung heroes now honored at police headquarters. Operator Russell Alston was the last voice that a woman trapped in the burning towers would ever hear.
 
 [01:58:16] Russell Alston:  
-Said now there's more smoke coming in. Now people are hanging out of the window. And then next she said they're now they're jumping. Then she started crying, and I was trying to console her. Then she said she had to go, and she hung up.
+Said now there's more smoke coming in. Now people are hanging out of the window. And then next she said they're now they're jumping. Then she started crying, and I was trying to console her. Then she said she had to go, and she hung up. And that was the end of that call.
 
-[01:58:28] Jeremiah Johnson:  
-And that operators was held at police headquarters. Commissioner Kelly called their work during the attack flawless and praise overdue. At One Police Plaza, Jeremiah Johnson.
+[01:58:31] Jeremiah Johnson:  
+The ceremony for the operators was held at police headquarters. Commissioner Kelly called their work during the attack flawless and praise overdue. At One Police Plaza, Jeremiah Johnson.
 
 [01:58:39] Jason Walker:  
 Good news in the battle against polio. Health officials say that disease is on the ropes around the world, but they do caution a lack of funding could allow the disease to strike again. Wall Street: The Dow was up more than 200 points. Jason Walker with news on the USA Radio Network.
@@ -3043,17 +3067,20 @@ Yes.
 [03:11:21] Richard C. Hoagland:  
 And then Robin, who by the way is in the other room listening on the CC Radio, even as we speak here, we have to flip a coin now.
 
-[03:11:28] Art Bell:  
-Would you like to feel ten? Whoops! Sorry about that.
+[03:11:28] Art Bell (recording):  
+Would you like to feel ten-
+
+[03:11:30] Art Bell:  
+Whoops! Sorry about that.
 
 [03:11:31] Richard C. Hoagland:  
 Yeah, I sure would.
 
 [03:11:32] Art Bell:  
-Yeah,
+Yeah, yeah.
 
 [03:11:33] Richard C. Hoagland:  
-Yeah. When she spotted that double tetrahedron that he had carved in the coral on the side of the castle above that bathtub, that's when the light bulb went off, and I said, "Well, of course, that's the only way he could have done it. He employed the hyperdimensional technology that he got from somewhere that mimicked what the Egyptians did, that mimicked what folks before the Egyptians knew how to do."
+When she spotted that double tetrahedron that he had carved in the coral on the side of the castle above that bathtub, that's when the light bulb went off, and I said, "Well, of course, that's the only way he could have done it. He employed the hyperdimensional technology that he got from somewhere that mimicked what the Egyptians did, that mimicked what folks before the Egyptians knew how to do."
 
 [03:12:00] Art Bell:  
 That's how it hit me, Richard.
@@ -3287,7 +3314,13 @@ Well, why?
 Because it's not time. There is an fierce internal war. I was told by my Bush sources that there is this war going on between JPL and Arizona State and Johnson and headquarters and Ames, and someone is trying to get everybody on the same page, and there are fierce internal turf battles over who's going to control the dialogue. And so what we're seeing is little efforts here and there, like this Cydonia image from the THEMIS camera, the same afternoon that O'Keefe makes his big speech on pioneering the future where NASA is going. So we have to read between the lines. Now, if we're right, if the roosters are the ones putting out this new data, so we can all look at it and basically come to the assessments that you have tonight, Art, that there's something there to go for, then the next data point in this political war is going to be an infrared image taken at night, because if we got an infrared image of the Cydonia region, these structures, these putative structures that we've spent so many years studying, are going to stand out like a sore thumb.
 
 [03:20:45] Art Bell:  
-And do you think they'll release this late on a Friday? Late on a Friday, and I would bury it.
+And do you think they'll release this late on a Friday-
+
+[03:20:48] Richard C. Hoagland:  
+Late on a Friday, and I would bet-
+
+[03:20:48] Art Bell:  
+And sort of bury it?
 
 [03:20:50] Richard C. Hoagland:  
 I would bet within the next month we're going to get a nighttime IR image of Cydonia.
@@ -3794,7 +3827,13 @@ And the whole Enron debacle.
 Yeah. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [03:48:27] Caller 10:  
-Yeah. Good evening. I just wanted to say, Richard, I was one of the first to send you a fax on the guy toasting with that woman at the table on the Queen Mary. I sent you a fax maybe in February about the picture movie, and I hope that you would really consider me. I'm really to get into this film.
+Yeah. Good evening. I just wanted to say, Richard, I was one of the first to send you a fax on the guy toasting with that woman at the table on the Queen Mary. I sent you a fax maybe in February about the picture movie.
+
+[03:48:40] Richard C. Hoagland:  
+Uh-huh.
+
+[03:48:40] Caller 10:  
+And I hope that you would really consider me. I'm really anxious to get into this film.
 
 [03:48:46] Richard C. Hoagland:  
 I have prepared a file. Everyone who sent us a fax is in the file.

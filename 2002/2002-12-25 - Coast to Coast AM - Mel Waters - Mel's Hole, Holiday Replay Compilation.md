@@ -4019,7 +4019,7 @@ Yeah, but their world is so horrible that if we had suffered a nuclear holocaust
 Listen to me now. We're almost out of time. Okay, Mel. Anything critical to get out?
 
 [02:40:24] Mel Waters:  
-Just that they are looking at our conditions and they are saying, "Hey, the world that that is the Earth that we know is on a collision course to disaster," and a lot of them think this is good. That then, when we're gone, they can come here, and they think they're smart enough to use the ice that's here. That's the word I'm getting. Okay, I'm not a prophet. I'm not anything. I'm just
+Just that they are looking at our conditions and they are saying, "Hey, the world that that is the Earth that we know is on a collision course to disaster," and a lot of them think this is good. That then, when we're gone, they can come here, and they think they're smart enough to use the ice that's here. That's the word I'm getting. Okay, I'm not a prophet. I'm not anything. I'm just reporting.
 
 [02:40:48] Art Bell:  
 Was the implication in that that the ice was rare even to them?

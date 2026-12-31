@@ -656,10 +656,10 @@ You know there was well okay there was a videotape that Marcel did where he set 
 Excuse me.
 
 [00:58:12] Michael Horn:  
-Pleasure.
+Bless you.
 
 [00:58:12] Art Bell:  
-I had the very good. I had a really graphic demonstration of the power of crystals the other night. Really graphic. All you do is take them and strike them together, and I've got some really good crystals. And oh my gosh, you get these sparks, and then you get this internal fire, this weird, lingering internal fire. Oh, it's really weird.
+I had the- Very good. I had a really graphic demonstration of the power of crystals the other night. Really graphic. All you do is take them and strike them together, and I've got some really good crystals. And oh my gosh, you get these sparks, and then you get this internal fire, this weird, lingering internal fire. Oh, it's really weird.
 
 [00:58:36] Michael Horn:  
 And you can see it in the crystal.
@@ -704,10 +704,16 @@ I can tell you what it was. It was hovering above him, and actually his wife was
 I was getting a little headache. I've got phones on.
 
 [01:04:59] Michael Horn:  
-I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" It just sounds like somebody... Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just
+I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" It just sounds like somebody... Let me-
+
+[01:05:07] Art Bell:  
+Oh, no.
+
+[01:05:08] Michael Horn:  
+Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just, if I may-
 
 [01:05:12] Art Bell:  
-Now that's the name of the book. You keep flying by it.
+Now that's the name of the book. You keep flying by it. It's called-
 
 [01:05:15] Michael Horn:  
 I fly by it.
@@ -716,7 +722,25 @@ I fly by it.
 It's called And Yet They Fly.
 
 [01:05:17] Michael Horn:  
-And Yet They Fly. All right. That's where my website is called, too. All right, they can find it. All right. But here's a little bit about it. It was discovered the sounds were a mixture of 32 simultaneous frequencies, 24 of them within the audible range, eight of them outside of it. Now Steve Ambrose said that there were number the sound recordings have a number of surprising characteristics. How can they be produced? He wasn't speaking of how the carriers can duplicate something of the kind, but how it was possible to get these things on a spectrum sound analyzer and on the oscillograph.
+And Yet They Fly.
+
+[01:05:19] Art Bell:  
+All right.
+
+[01:05:19] Michael Horn:  
+That's where my website is called, too.
+
+[01:05:20] Art Bell:  
+All right.
+
+[01:05:21] Michael Horn:  
+So they can find it.
+
+[01:05:22] Art Bell:  
+All right.
+
+[01:05:22] Michael Horn:  
+But here's a little bit about it. It was discovered the sounds were a mixture of 32 simultaneous frequencies, 24 of them within the audible range, eight of them outside of it. Now Steve Ambrose said that there were number the sound recordings have a number of surprising characteristics. How can they be produced? He wasn't speaking of how the carriers can duplicate something of the kind, but how it was possible to get these things on a spectrum sound analyzer and on the oscillograph.
 
 [01:05:49] Art Bell:  
 Right.
@@ -800,7 +824,13 @@ Right.
 you've got the capital of China. There are so many places that alien beings could choose to come down and begin contact with the human race. That a Swiss farmer, I mean, just you know, everybody's obviously going to say, what the hell? Why a Swiss farmer? And it's a reasonable question.
 
 [01:09:46] Michael Horn:  
-Okay, would you like a reasonable answer?
+Okay, would you like-
+
+[01:09:48] Art Bell:  
+A reasonable answer?
+
+[01:09:49] Michael Horn:  
+A reaso- Okay.
 
 [01:09:49] Art Bell:  
 Yes, I sure would.
@@ -1838,7 +1868,19 @@ Yeah, they really didn't skimp. In a lot of books, you can never get anywhere cl
 One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's 2 in the morning on the West Coast, and you've been gracious to host my conversation with you.
 
 [02:29:46] Art Bell:  
-Well, Michael, it has been an absolute pleasure having you on the program, and I would love to have you back again. Perhaps after you do your speaking circuit, we'll get you back on the air. How about that? Because it sounds like we barely scratched the surface. All right, take care, Michael.
+Well, Michael, it has been an absolute pleasure having you on the program, and I would love to have you back again. Perhaps after you do your speaking circuit, we'll get you back on the air. How about that?
+
+[02:29:58] Michael Horn:  
+I'd love it.
+
+[02:29:58] Art Bell:  
+Because it sounds like we barely scratched the surface.
+
+[02:30:01] Michael Horn:  
+True.
+
+[02:30:02] Art Bell:  
+All right, take care, Michael.
 
 [02:30:03] Michael Horn:  
 Thank you, Art.

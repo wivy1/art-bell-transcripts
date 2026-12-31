@@ -1502,13 +1502,19 @@ Yeah, you know what? When I it was when when I went in there, it was reminded me
 Sure.
 
 [02:55:22] Jim Sparks:  
-And I spoke well. And what he said was simple. He said, he said the FBI will only get involved in things like that. He says first. He said cults are perfectly legal. Okay. He said, however, the ones that are not legal. He said local law enforcement or your local law enforcement has to contact us first to say there's a problem. So what you need to do first is go to your local police. And then
+And I spoke well. And what he said was simple. He said, he said the FBI will only get involved in things like that. He says first. He said cults are perfectly legal. Okay. He said, however, the ones that are not legal. He said local law enforcement or your local law enforcement has to contact us first to say there's a problem. So what you need to do first is go to your local police. And then if they feel-
 
 [02:55:47] Art Bell:  
 It sounds exactly like what they would say.
 
 [02:55:49] Jim Sparks:  
-That's what he told me. But I'll tell you what bothered me, Art. And he was nice to me. Okay. And I felt calm. Okay. So as and this really bothered me. And look, I'm not pointing fingers at this. I'm not one of those that do that. I don't want to say government conspiracy. I don't want to say this because there's an answer for that too with amnesty, and I can get into that if there's time. And all this is not coming from me. It's coming from higher minds than mine that I've been interacting with, but when he walked me to the door and he opened the door, and as I started to go down the steps, the car with the two guys was still sitting outside the fence, and he gave him a nod.
+That's what he told me. But I'll tell you
+
+[02:55:50] Art Bell:  
+Yeah.
+
+[02:55:50] Jim Sparks:  
+What bothered me, Art. And he was nice to me. Okay. And I felt calm. Okay. So as and this really bothered me. And look, I'm not pointing fingers at this. I'm not one of those that do that. I don't want to say government conspiracy. I don't want to say this because there's an answer for that too with amnesty, and I can get into that if there's time. And all this is not coming from me. It's coming from higher minds than mine that I've been interacting with, but when he walked me to the door and he opened the door, and as I started to go down the steps, the car with the two guys was still sitting outside the fence, and he gave him a nod.
 
 [02:56:32] Art Bell:  
 Ah. So, boy, that'd be enough to make you go home and jump into another bottle of tequila.

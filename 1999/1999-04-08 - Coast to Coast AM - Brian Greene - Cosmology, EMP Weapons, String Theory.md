@@ -1493,7 +1493,13 @@ There does seem to be some geologic, rather recent evidence, though, that indica
 Yes, that I have read as well. And whether or not we are in the midst of such a change, or whether what we are doing to the environment has affected the duration of those changes, or whether those changes will or won't occur, and so forth, is something that I don't think we really have a definitive handle on yet.
 
 [02:07:06] Art Bell:  
-Good grasp on. There are many scientists who believe that what goes on on Earth, both inside the Earth and our weather, is all affected by the activity of our sun. That all of this is tied up together in some-
+Good grasp on. There are many scientists who believe that what goes on on Earth, both inside the Earth and our weather, is all affected by the activity of our sun.
+
+[02:07:20] Brian Greene:  
+Mm.
+
+[02:07:21] Art Bell:  
+That all of this is tied up together in some great-
 
 [02:07:23] Brian Greene:  
 Yeah, that's definitely true. I mean, the sun really does drive the atmosphere because it is the energy source. It is the thing that keeps pumping heat and light into the atmosphere and allowing the atmosphere to have the enormous life that it does. Without the sun, there really wouldn't be the kind of activity in our atmosphere that we witness on a day-to-day basis.

@@ -1099,10 +1099,16 @@ Why are they here?
 Excellent question. We've covered the tyranny, okay. The political ramifications of what happened, what is happening now in our solar system and 21 others in our galaxy, which in their present time, which is our future, creates tyranny, okay. Being time travelers, they've come back to find out what happened, and they are now in the process, and they're not the only ones of to manipulate and intervene so that tyranny does not get out of control in their present time. In that, in coming back here, they have not only discovered things that they did not know or were forgotten, which is probably a better way to say it, that were forgotten, but they've also come to realize that on many of these planets, they have come across a human race that they consider to be genetic royalty, and I am also including our race in this. Are they literally consider us royalty because our sum genetics, the total genetics in all of our races on this planet, are the sum total of 22 different extraterrestrial races?
 
 [01:24:36] Art Bell:  
-I'm glad I gave the warning. Now you just said we are the sum total genetically of 22 races. Different races?
+I'm glad I gave the warning. Now you just said we are the sum total genetically of 22 races.
+
+[01:24:44] Alex Collier:  
+Different races.
+
+[01:24:45] Art Bell:  
+Different races?
 
 [01:24:45] Alex Collier:  
-Different races. 22 different body types on this planet. And they say that that is proof of our genetic extraterrestrial heritage. Let me finish. What our scientists call junk DNA is actually the key to our genetic lineage. They, our scientists, call it junk because they don't know what it is, where it came from, or why it's there. They don't realize that we have been genetically manipulated as far back as what is it, 50, 57,000 years ago, was really the when it really, really started once again, the genetic manipulation of our race by extraterrestrials.
+There are 22 different body types on this planet. And they say that that is proof of our genetic extraterrestrial heritage. Let me finish. What our scientists call junk DNA is actually the key to our genetic lineage. They, our scientists, call it junk because they don't know what it is, where it came from, or why it's there. They don't realize that we have been genetically manipulated as far back as what is it, 50, 57,000 years ago, was really the when it really, really started once again, the genetic manipulation of our race by extraterrestrials.
 
 [01:25:34] Art Bell:  
 57,000 years ago.

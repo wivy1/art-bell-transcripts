@@ -950,10 +950,10 @@ And I've got what may be good news on the idea that the sun is going to become a
 You could use some good news.
 
 [01:22:08] M. R. Franks:  
-I've got good news. Apart from my astronomical leanings, telling me that dwarf stars don't normally go supernova, only white dwarfs do, and we're not our sun is not a white dwarf.
+I've got good news. Apart from my astronomical leanings, telling me that dwarf stars don't normally go supernova, only white dwarfs do, and we're not a whi- our sun is not a white dwarf.
 
 [01:22:23] Art Bell:  
-But I don't think actually anybody's suggesting a supernova. They're simply suggesting a series of eruptions on the sun. That if you lose an ed, for example, he suggested 11,000 years ago, virtually sterilized the planet. We're not talking now about a supernova, but rather just an angry sun.
+But I don't think actually anybody's suggesting a supernova. They're simply suggesting a series of eruptions on the sun. That if you listen to Ed, for example, he suggested 11,000 years ago, virtually sterilized the planet. We're not talking now about a supernova, but rather just an angry sun.
 
 [01:22:41] M. R. Franks:  
 Well, let's go back briefly to Schrödinger's cat. All right. There's no reason why you have to have only one cat in the box. You can put two cats, ten cats, a thousand cats, a million cats.

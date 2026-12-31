@@ -958,7 +958,19 @@ You can see this. You can see this effect at work in the faces of all of us who 
 Okay, well this is the absolute truth, my friend. I got to lay in that sarcophagus and I felt something very powerful. I don't know if it was my own mind, you know, sort of telling me I should be feeling that because I'm in this exotic place, but I felt something very strong. And
 
 [01:56:11] Graham Hancock:  
-Me too. I've also had the privilege to lie down in that sarcophagus, and if you tone in there, you know, if you make a musical note, it's just incredible what happens with the vibration around you. You can almost feel the veil between worlds thinning, and feel yourself encountering other levels of reality that you might never have imagined were there before. There are many ways to alter human consciousness, and I've explored quite a number of those myself. But the Great Pyramid is an astonishing instrument for developing, I would say, for enhancing the potential of human consciousness.
+Me too. I've also had the privilege to lie down in that sarcophagus, and if you tone in there, you know, if you make a musical note-
+
+[01:56:17] Art Bell:  
+Yes.
+
+[01:56:18] Graham Hancock:  
+It's just incredible what happens with the vibration around you. You can almost feel-
+
+[01:56:23] Art Bell:  
+Right.
+
+[01:56:23] Graham Hancock:  
+The veil between worlds thinning, and feel yourself encountering other levels of reality that you might never have imagined were there before. There are many ways to alter human consciousness, and I've explored quite a number of those myself. But the Great Pyramid is an astonishing instrument for developing, I would say, for enhancing the potential of human consciousness.
 
 [01:56:49] Art Bell:  
 All right, I want to very quickly, because-

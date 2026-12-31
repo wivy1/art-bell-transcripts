@@ -1970,10 +1970,10 @@ And if all that doesn't work, then there's always torture.
 Well, there's running real fast in the opposite direction.
 
 [02:18:08] Art Bell:  
-Basically,
+God.
 
-[02:18:10] Caller 19 (Doctor Independent):  
-The radar is the man's, is Saddam's eyesight. The aircraft is his nose, gives him breathing time to get his armor and his aircraft off the ground and his armor in position.
+[02:18:09] Caller 19 (Doctor Independent):  
+Basically, the radar is the man's, is Saddam's eyesight. The aircraft is his nose, gives him breathing time to get his armor and his aircraft off the ground and his armor in position.
 
 [02:18:23] Art Bell:  
 I see. So all this was metaphoric.

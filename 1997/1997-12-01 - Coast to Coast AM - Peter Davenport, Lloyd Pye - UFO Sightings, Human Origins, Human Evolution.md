@@ -746,10 +746,16 @@ The hard, yeah, the hard science answers that they have to the idea of six, you 
 So if you, if you add up all the begatins, you get to a certain number of years.
 
 [00:58:15] Lloyd Pye:  
-Yeah, and ironically, the 6,000-year anniversary was this past October. So that has come to be taken almost literally as gospel, even though it was written by a man, one guy, calculated by one guy in the 17th century, so that again, for the reasons that I just quoted, is is pretty easy, I think, to knock a hole in or knock down. Even well,
+Yeah, and ironically, the 6,000-year anniversary was this past October. So that has come to be taken almost literally as gospel, even though it was written by a man, one guy, calculated by one guy in the 17th century, so that again, for the reasons that I just quoted, is is pretty easy, I think, to knock a hole in or knock down even. I don't think it's hard.
 
 [00:58:40] Art Bell:  
-You'd get you know you'd get lots of argument about it, but for the sake of this one, let's say okay, fine, okay, let's move to Darwinism now. Darwinism is pretty much supported by hard science. The process of evolution.
+Well, you'd get, you know, you'd get lots of argument about it, but for the sake of this one, let's say okay, fine.
+
+[00:58:45] Lloyd Pye:  
+Okay.
+
+[00:58:46] Art Bell:  
+Let's move to Darwinism now. Darwinism is pretty much supported by hard science. The process of evolution.
 
 [00:58:55] Lloyd Pye:  
 Well, you know they tell us that, and it's very easy to just listen to the din and the drum of it, and just come to shrug your shoulders and say, oh yeah, well I guess they're right because there's so many of them saying it.
@@ -806,7 +812,19 @@ I believe that there is a third fundamental explanation for all of it. Now, as f
 When you say, well, okay, I'm sorry. When you say everything we know is wrong. When you say the beginnings of life, right? Do you mean human life, all life,
 
 [01:06:17] Lloyd Pye:  
-All life, all life? Human life we can talk about later. We were now we're talking about all life. When you look at all life, here is the history of life on Earth. At around 4 billion years ago, quite unexpectedly, at a time when the Earth was still very plasmic and was fundamentally nothing but a ball of lava, it had just begun to coalesce out of the primordial cloud. Right. Again, which happened at around 4.5 billion years ago. So we're looking at a half a billion years, a long time, to just say that, but relatively speaking, fairly short. When the Earth was horribly, horribly inhospitable, the first form of life on Earth appears, and that is prokaryotic bacteria. All right,
+All life, all life? Human life we can talk about later. We were now we're talking about all life. When you look at all life, here is the history of life on Earth. At around 4 billion years ago, quite unexpectedly, at a time when the Earth was still very plasmic and was fundamentally nothing but a ball of lava, it had just begun to coalesce out of the primordial cloud.
+
+[01:06:40] Art Bell:  
+Right.
+
+[01:06:40] Lloyd Pye:  
+Again, which happened at around 4.5 billion years ago. So we're looking at a half a billion years, a long time, to just say that, but relatively speaking, fairly short. When the Earth was horribly, horribly inhospitable, the first form of life on Earth appears, and that is prokaryotic bacteria.
+
+[01:06:59] Art Bell:  
+All right, hold-
+
+[01:06:59] Lloyd Pye:  
+Not a virus.
 
 [01:07:00] Art Bell:  
 Hold it, hold it right there. We're at the bottom of the hour, so we'll get back with Lloyd Pye and our four and one half billion year trip to where it all began in a moment. This is Coast to Coast AM.
@@ -992,7 +1010,19 @@ Well, actually, if you don't mind, why don't we finish the pre-human fossil reco
 In other words, it would have required macro evolution, which you say is absolutely impossible.
 
 [01:34:49] Lloyd Pye:  
-It's not a it's a transition within that group, the Australopithecines and the Homos. You can argue that as a transition, a micro evolutionary transition. But what you need to go from Neanderthal to human, or from Homo erectus to human, or anything to human, what you need there is a transformation, a macro evolutionary jump, which is not what happened. So what I'm saying is the missing link is any bone in that pre-human fossil record that looks actually human, and there's not one in it. There's never been one in it, and of course what they will tell you what the scientific establishment says is this. Well, there was them, and now there is us. So obviously somehow some way we transitioned from them. Well, we transformed from them. So they say, well, we're going to find it, even though we've not found it. We've been looking for it for 140 years. Right. We have not found the missing link yet, but by golly, we're going to find it because it has to be there because we do not allow the concept of outside intervention. So without that as a mechanism, it has to have been a natural process, and even though there is no evidence for it on the horizon, no evidence of common sense just to look at it. Any child will tell you that we do not fit with that sequence. Nonetheless, we're going to find it. Well, they're not going to find it. It doesn't exist. It's never existed. It's not going to exist. There is no missing link. Never was. Never going to be. So the argument then becomes: Well, if humans did not segue out of that group, those two groups, right? And we're out of the flow chart. What made those bones? What left those bones behind? How did they get here? And that's where the hominoids, which is part 3 of my book, comes in. The hominoids are the upright walking indigenous primates that that I told you we talked about earlier? But you might refresh their memories. Okay, there around the world there are four fundamental types of creatures that are called hominoids. There's Bigfoot, Sasquatch. There's the abominable snowman, Yeti. There's another kind called Almas, and then there's a fourth kind which we didn't describe before, but they're called Agogwe. They are pygmy size. They're about four feet tall, weigh about 200 pounds, and they live in the jungles of the world.
+It's not a it's a transition within that group, the Australopithecines and the Homos. You can argue that as a transition, a micro evolutionary transition. But what you need to go from Neanderthal to human, or from Homo erectus to human, or anything to human, what you need there is a transformation, a macro evolutionary jump, which is not what happened. So what I'm saying is the missing link is any bone in that pre-human fossil record that looks actually human, and there's not one in it. There's never been one in it, and of course what they will tell you what the scientific establishment says is this. Well, there was them, and now there is us. So obviously somehow some way we transitioned from them. Well, we transformed from them. So they say, well, we're going to find it, even though we've not found it. We've been looking for it for 140 years. Right. We have not found the missing link yet, but by golly, we're going to find it because it has to be there because we do not allow the concept of outside intervention. So without that as a mechanism, it has to have been a natural process, and even though there is no evidence for it on the horizon, no evidence of common sense just to look at it. Any child will tell you that we do not fit with that sequence. Nonetheless, we're going to find it. Well, they're not going to find it. It doesn't exist. It's never existed. It's not going to exist. There is no missing link. Never was. Never going to be. So the argument then becomes: Well, if humans did not segue out of that group, those two groups, right? And we're out of the flow chart. What made those bones? What left those bones behind? How did they get here? And that's where the hominoids, which is part 3 of my book, comes in. The hominoids are the upright walking indigenous primates that I told you, you know, we talked about earlier.
+
+[01:36:52] Art Bell:  
+But you might refresh their memories.
+
+[01:36:53] Lloyd Pye:  
+Okay.
+
+[01:36:54] Art Bell:  
+Bigfoot.
+
+[01:36:54] Lloyd Pye:  
+Around the world there are four fundamental types of creatures that are called hominoids. There's Bigfoot, Sasquatch. There's the abominable snowman, Yeti. There's another kind called Almas, and then there's a fourth kind which we didn't describe before, but they're called Agogwe. They are pygmy size. They're about four feet tall, weigh about 200 pounds, and they live in the jungles of the world.
 
 [01:37:18] Art Bell:  
 Right, where here's where I've got to pin you to the wall and say, where is there any archaeological evidence of the existence of hominoids?
@@ -1220,7 +1250,13 @@ The company says Richard Bliss is no spy. His stepmother says she's been doing a
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [02:13:32] Art Bell:  
-Well, I don't know if it's the dawning of the age of Aquarius, but it is eight planets lining up. That's what's happening right now. We should get to see some pretty good photographs of all that soon. That's happening as we speak. As is the interview with Lloyd Pye. If you're a new listener to the program, you may observe that we don't sit here and tear apart. I don't sit here and tear apart my guest's presentation. I don't believe in doing that. I believe, in fact, in helping my guest present his information, if I'm able, as best I can. Rather than stopping and arguing with him at every juncture, I don't do that. And in this way, I try and let you be the judge. I assume that you're grown-ups out there, and you can decide for yourself if what you're hearing sounds reasonable or sounds like absolute BS. And the best way to do that is to allow my guest to present his material in an unfettered manner. And so that is exactly what I do on this program. As you may have noticed by now, we run a kind of a different sort of program than you will hear generally in talk radio. And some people find that shocking, and then eventually invigorating, and certainly thought provoking. Now, as you know, we're fairly new to the New York City market. Very proud to be on with WABC New York, and we're there on kind of a six-week, four to six-week invitation to be on the air. So I'm going to enlist your help, those of you listening to WABC. We would like to become obviously a permanent fixture, and with your help we can do that. And I realize a lot of the material is very, very new and shocking and kind of strange for a lot of New Yorkers who are hearing it for the first time. However, if you respond and you tell ABC that you are enjoying what you're hearing, we of course are on ABC stations kind of across the country, from KABC to San Francisco, KSFO, to WLS in Chicago to ABC in Atlanta now to ABC in New York and I would like to enlist the help of those of you who listen to WABC to call them up and let you let them know that this experiment is something that you are enjoying. If in fact that is the case, by all means, help us out and give WABC in New York a call and let them know you are enjoying the program. In this manner, we might remain there. Let me also add as kind of an addendum here. Not only WABC, of course, is a very important to us, and we hope that will be permanently there. And with your help, we will be. But it really applies to all radio stations. Every now and then, you've got to take a moment out of your busy day, and it is best done during the day, and call the station you listen to and thank them for the program. And you know, in a lot of cases, they listen because radio stations, believe me, folks, are just like any business. They listen to their customers, or ultimately, they get in trouble. And every now and then, radio stations don't listen to their customers; they get in trouble. There is a change; it's a kind of evolution, perhaps proving evolution. I don't know. And the it's out with the old and in with the new, and that occurs when they don't listen to the people that they serve. And so the way to do it is call and be polite by all means. When you call, be very polite and tell them what you enjoy, what you would like to hear more of, and if that is the case with this program, then you could certainly help us out by doing that with your radio station. Just sort of make a little note and give them a call during the day. All right, back now to Lloyd Pye. Lloyd, yes, are you ready?
+Well, I don't know if it's the dawning of the age of Aquarius, but it is eight planets lining up. That's what's happening right now. We should get to see some pretty good photographs of all that soon. That's happening as we speak. As is the interview with Lloyd Pye. If you're a new listener to the program, you may observe that we don't sit here and tear apart. I don't sit here and tear apart my guest's presentation. I don't believe in doing that. I believe, in fact, in helping my guest present his information, if I'm able, as best I can. Rather than stopping and arguing with him at every juncture, I don't do that. And in this way, I try and let you be the judge. I assume that you're grown-ups out there, and you can decide for yourself if what you're hearing sounds reasonable or sounds like absolute BS. And the best way to do that is to allow my guest to present his material in an unfettered manner. And so that is exactly what I do on this program. As you may have noticed by now, we run a kind of a different sort of program than you will hear generally in talk radio. And some people find that shocking, and then eventually invigorating, and certainly thought provoking. Now, as you know, we're fairly new to the New York City market. Very proud to be on with WABC New York, and we're there on kind of a six-week, four to six-week invitation to be on the air. So I'm going to enlist your help, those of you listening to WABC. We would like to become obviously a permanent fixture, and with your help we can do that. And I realize a lot of the material is very, very new and shocking and kind of strange for a lot of New Yorkers who are hearing it for the first time. However, if you respond and you tell ABC that you are enjoying what you're hearing, we of course are on ABC stations kind of across the country, from KABC to San Francisco, KSFO, to WLS in Chicago to ABC in Atlanta now to ABC in New York and I would like to enlist the help of those of you who listen to WABC to call them up and let you let them know that this experiment is something that you are enjoying. If in fact that is the case, by all means, help us out and give WABC in New York a call and let them know you are enjoying the program. In this manner, we might remain there. Let me also add as kind of an addendum here. Not only WABC, of course, is a very important to us, and we hope that will be permanently there. And with your help, we will be. But it really applies to all radio stations. Every now and then, you've got to take a moment out of your busy day, and it is best done during the day, and call the station you listen to and thank them for the program. And you know, in a lot of cases, they listen because radio stations, believe me, folks, are just like any business. They listen to their customers, or ultimately, they get in trouble. And every now and then, radio stations don't listen to their customers; they get in trouble. There is a change; it's a kind of evolution, perhaps proving evolution. I don't know. And the it's out with the old and in with the new, and that occurs when they don't listen to the people that they serve. And so the way to do it is call and be polite by all means. When you call, be very polite and tell them what you enjoy, what you would like to hear more of, and if that is the case with this program, then you could certainly help us out by doing that with your radio station. Just sort of make a little note and give them a call during the day. All right, back now to Lloyd Pye. Lloyd?
+
+[02:17:36] Lloyd Pye:  
+Yes.
+
+[02:17:37] Art Bell:  
+Are you ready?
 
 [02:17:37] Lloyd Pye:  
 Well, if I could just take one minute, I'd sure like to finish that mitochondrial DNA piece because that's it's very important.
@@ -1484,7 +1520,19 @@ So if your theory is the way it is, right, then you would have to imagine that t
 Yes, you're right. That's why I say I have no idea what the cosmic contract says. If in fact that is you know what it is, but there it's all too real that we could reach a point where it's intolerable for them for some level or I mean I don't want to go around hanging crepe, which is what we call it down here. I don't want to go around hanging crepe all the time and say yeah we're living on borrowed time. That is a possibility. I think it's equally possible that they're looking and they're smiling and they're saying look at these things we built. Look at what they're doing. They are really coming up. They're going to be as good as us one day. We can't. Some days,
 
 [02:32:23] Art Bell:  
-Some days. Welcome us with open arms. Some days, Lloyd, I believe that. But if you read today's news, 14-year-olds shooting up other 14-year-olds at prayer meetings, then I see that long alien finger reaching for the button. All right, Lloyd, hold on. We're at the bottom of the hour. We'll be right back. My guest is Lloyd Pye, and we are talking about our beginnings. I'm Art Bell, and this is Coast to Coast AM.
+Some days. Welcome us with open arms. Some days, Lloyd, I believe that. But if you read today's news, 14-year-olds shooting
+
+[02:32:28] Lloyd Pye:  
+Yeah, yeah.
+
+[02:32:28] Art Bell:  
+up other 14-year-olds at prayer meetings,
+
+[02:32:30] Lloyd Pye:  
+I agree.
+
+[02:32:31] Art Bell:  
+then I see that long alien finger reaching for the button. All right, Lloyd, hold on. We're at the bottom of the hour. We'll be right back. My guest is Lloyd Pye, and we are talking about our beginnings. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:33:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1922,7 +1970,13 @@ Okay, wait a minute. I have to stop you right there. Okay. So many people of you
 Well, it's not preposterous at all. There are any number of examples of individuals who came forward with a new theory or something really radically different, and they were not part of the scientific membership or part of the scientific fold. Not invented here, and they were absolutely ridiculed, and as long as possible until they were just overwhelmed. Their objections were just overwhelmed by the new reality. There's example. I have several examples of it in my book. Wegener's plate tectonic theory being just one of them, but it really goes on and on. And actually, sir, your statement is equally preposterous. There are any number of examples of theories that have been put forth by somebody that wasn't scientifically credible.
 
 [03:00:07] Caller 18 (Perry DeAngelis):  
-Perhaps you understand, or perhaps you don't understand. Or perhaps you don't understand. Perhaps you don't understand how science works. When you propose a theory of a hypothesis, it is the job, or the duty, of the scientific community of other scientists to critically analyze, critique, and literally tear apart your work, looking for the holes in your theories, looking for the flaws. And it is only after that very rigorous process, if your theories are still standing, that they are then accepted most probably true. You understand that?
+Perhaps you understand. Sir, perhaps you don't understand.
+
+[03:00:09] Lloyd Pye:  
+And then it just will not be accepted by you guys until you get rolled over by it.
+
+[03:00:11] Caller 18 (Perry DeAngelis):  
+Sir, perhaps you don't understand. Perhaps you don't understand how science works. When you propose a theory of a hypothesis, it is the job, or the duty, of the scientific community of other scientists to critically analyze, critique, and literally tear apart your work, looking for the holes in your theories, looking for the flaws. And it is only after that very rigorous process, if your theories are still standing, that they are then accepted most probably true. You understand that?
 
 [03:00:48] Lloyd Pye:  
 Yes, I do. But I also understand that.
@@ -2153,7 +2207,10 @@ All right, Lloyd. Hold it right there. We're at the bottom of the hour stretch. 
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [03:14:52] Art Bell:  
-Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd, yes.
+Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd?
+
+[03:17:02] Lloyd Pye:  
+Yes.
 
 [03:17:02] Art Bell:  
 All right, here we go. First-time caller line. You are on the air now with Lloyd Pye. Good morning.

@@ -1076,7 +1076,7 @@ Really, because it happened in 1992 when he was with his working visit to the Un
 Huh? And what was it about Boris Yeltsin when you met him and when you talk to him, that obviously left such a bad taste in your mouth?
 
 [01:16:57] Stanislav Lunev:  
-It's very difficult for me to talk about him because I found him absolutely irresponsible person who actually thought about him himself and his big family members, not about country, not about people, and person who can sacrifice his direct responsibilities by his drinking or vodka. It's not good.
+It's very difficult for me to talk about him because I found him absolutely unresponsible person who actually thought about him himself and his big family members, not about country, not about people, and person who can sacrifice his direct responsibilities by his drinking of alcohol. It's not good.
 
 [01:17:31] Art Bell:  
 The situation in Russia now is not good. Again, there seems to be a crisis with Yeltsin and the Duma in the parliament. And I wonder what you think will happen. How will this be resolved? Will there be a compromise? Do you think some kind of compromise, or do you think there will be more tanks firing on the parliament building?
@@ -1634,10 +1634,10 @@ And they don't like it at all. And they try to explain to Russian people that Am
 But the old Russian hardline communists they surely believe it.
 
 [02:17:47] Stanislav Lunev:  
-You know, this hardline communists they never believed in ideas which will pronounce by themselves as some kind of absolutely truth. And when they are talking about this NATO extension to the east and south east, they using this as much more for propaganda than for real estimation of possible danger to Russia, because you know that Russian government close its eyes on the missile transfer, missile technology transfer to Iran, and if Iran will develop its own missile, the first target for this missile would be southern Russia, and it would be real threat to Russia, not mystical threat from NATO expansion.
+You know, this hardline communists they never believed in ideas which will pronounce by themselves as some kind of absolutely truth. And when they are talking about this NATO extension to the east and south east, they using this as much more for propaganda than for real estimation of possible danger to Russia, because you know that Russian government close its eyes on the missile transfer, missile technology transfer to Iran, and if Iran will develop its own missile, the first target for this missile would be southern Russia, and it would be real threat to Russia, not mystical threat from NATO extension.
 
 [02:18:58] Art Bell:  
-I'm going to ask you again: What should we watch for? What would be very dangerous in Russia if we saw a civil war? Would that be a very dangerous time for us here? If we saw the communists begin to take over and a coup d'état with Yeltsin out and Gorbachev in, or something like that, what would we watch for?
+Mm-hmm. I'm going to ask you again: What should we watch for? What would be very dangerous in Russia if we saw a civil war? Would that be a very dangerous time for us here? If we saw the communists begin to take over and a coup d'état with Yeltsin out and Gorbachev in, or something like that, what would we watch for?
 
 [02:19:28] Stanislav Lunev:  
 Let's say that just now is necessary to watch what's going on in Russia very attentively because you know that Russian President Boris Yeltsin he is not good health. Actually, he is sick, tired and ill, and plus he has well-known very bad habit. Actually, he is drunk, and every other day something could be happened with him. But if it will happen with him now, it would be constitutional crisis in Russia. And keep in mind that according to Russian Constitution, he could be succeed by his prime minister only. But in current time, when he fired former prime minister, young person, Sergei Kiriyenko two weeks ago,
@@ -2369,7 +2369,13 @@ you must be on a cellular phone.
 Yes, I am. I'm driving a truck.
 
 [03:09:37] Art Bell:  
-I. You know, Sean, I would like to say something. Why is it the industry thinks these new digital cellular phones are better?
+I-
+
+[03:09:37] Caller 17 (Sean):  
+I just wanted to-
+
+[03:09:37] Art Bell:  
+You know, Sean, I would like to say something. Why is it the industry thinks these new digital cellular phones are better?
 
 [03:09:45] Caller 17 (Sean):  
 Well, I'm not real sure. I've been having problems with it.

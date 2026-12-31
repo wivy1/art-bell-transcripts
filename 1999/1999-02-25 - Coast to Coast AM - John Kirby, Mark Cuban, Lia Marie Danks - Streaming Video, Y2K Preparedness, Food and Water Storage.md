@@ -112,7 +112,25 @@ Oh yes,
 When it was you know very early on. And I studied history for about 35 years. It's kind of the link that Gary and I found. He's a doctor of history. And you know, when you do that, you start seeing the larger picture, and how down through the centuries humanity's always gone right up to the edge, and fallen over sometimes. And so, when I saw what Ed Yourdon was showing in this, the possibilities, I began to be concerned, but at that time, this was nearly three years ago. Nobody else was concerned.
 
 [00:12:05] Art Bell:  
-Well, all right. I've had Ed Yourdon on, and I asked him the same scale question that I just asked you, and he said, "Well, if Gary is a nine, then I forget what he said. I'm about a seven or something like that." And so, again, asking you just on your own personal knowledge, where are you in that scale?
+Well, all right. I've had Ed Yourdon on, and I asked him the same scale question that I just asked you.
+
+[00:12:11] Lia Marie Danks:  
+Mm-hmm.
+
+[00:12:12] Art Bell:  
+And he said, "Well, if Gary is a nine, then I forget what he said. I'm about a seven or something like that."
+
+[00:12:18] Lia Marie Danks:  
+Mm-hmm. Mm-hmm.
+
+[00:12:20] Art Bell:  
+And so, again, asking you,
+
+[00:12:23] Lia Marie Danks:  
+Okay.
+
+[00:12:23] Art Bell:  
+Just on your own personal knowledge, where are you in that scale?
 
 [00:12:27] Lia Marie Danks:  
 Well, let's say the optimistic part of me wants to be a five.
@@ -412,7 +430,7 @@ Yeah.
 Talking about a good expedition type survival water filter, which are getting to be you know in short supply now. And one of those, you can go anywhere, just about, and purify just about any kind of water.
 
 [00:27:29] Art Bell:  
-Meaning, I could go to.
+Meaning, I could go to a ri-
 
 [00:27:32] Lia Marie Danks:  
 Well, you could go down to the pond in the park, or you could go down to the swimming pool, or something. Now, if you're getting water out of really seriously polluted sources and rivers, particularly that have chemical factories or sewage upstream, then you have to use a purifier, and there's a number of different purifiers. I go into this in quite a bit of detail in my book because it's so crucial. But you've got to know your water source, and you've got to know what how to treat each time.
@@ -1387,7 +1405,7 @@ Mm-hmm.
 My personal opinion, and it's just an opinion, is that someday they will be worth their weight in gold, because hybrid seeds cannot be saved from season to season, and breed true. Open pollinated or heirloom seeds are the old seeds that haven't, you know, been bred into hybrids.
 
 [01:14:44] Art Bell:  
-I guess you're not a big fan of the Terminator gene, huh?
+I guess you're not a big fan of the Terminator gene, huh? Or seed?
 
 [01:14:47] Lia Marie Danks:  
 Oh, don't even get me started on that. I get really upset about that. But basically, if you don't have a way to feed yourself next year, you know, I mean, you can take a very small spot of ground and grow an awful lot of food if you know how to do it, and if you have the seeds. And so, I really think those are crucial.

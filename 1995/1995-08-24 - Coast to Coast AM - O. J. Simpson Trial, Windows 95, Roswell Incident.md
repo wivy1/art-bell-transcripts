@@ -1747,10 +1747,16 @@ They say I'm a white witch. They're all white witches. You know, I'm a good witc
 Oh, why?
 
 [02:01:03] Art Bell:  
-I don't know. I just I I want because I'm curious. I guess.
+I don't know.
+
+[02:01:03] Caller 22:  
+Well-
+
+[02:01:03] Art Bell:  
+I just- I want because I'm curious, I guess.
 
 [02:01:07] Caller 22:  
-Oh.
+Oh, well.
 
 [02:01:08] Art Bell:  
 For the reason I want to interview a lot of people who are strange and different because I'm a curious person.
@@ -1966,16 +1972,22 @@ Well, we all know better than that. They're pods, sir.
 Exactly. That's what I was thinking.
 
 [02:08:54] Art Bell:  
-Pods. You know, pods. Remember, what was it? The big movie about? I can invasion
+Pods. You know, pods. Remember, what was it? The big movie about- I can ne-
 
 [02:09:01] Caller 25:  
-Of the body.
+Invasion of the Body Snatchers.
 
 [02:09:02] Art Bell:  
 Thank you. Yeah, where the pods came down and they jumped on your face and stuff.
 
 [02:09:05] Caller 25:  
-Exactly. That's that sounds a lot more believable to me.
+Exactly. That's-
+
+[02:09:07] Art Bell:  
+Mm-hmm.
+
+[02:09:07] Caller 25:  
+That sounds a lot more believable to me.
 
 [02:09:09] Art Bell:  
 Oh, I got one for you.
@@ -2383,7 +2395,13 @@ Not me.
 Not you?
 
 [02:26:48] Art Bell:  
-No. I think you're making an awfully gigantic leap there, based on the performance of mankind, or your disappointment at the deity and not stopping what's going on, and you're disregarding the concept of free will. So I don't think God is dead, no. No, you know, and then besides, an atheist wouldn't say God is dead. An atheist would say there never was one.
+No. I think you're making an awfully gigantic leap there, based on the performance of mankind, or your disappointment at the deity and not stopping what's going on, and you're disregarding the concept of free will. So I don't think God is dead, no. Uh-uh.
+
+[02:27:08] Caller 31 (Saren):  
+No. Philos-
+
+[02:27:09] Art Bell:  
+You know, and then besides, an atheist wouldn't say God is dead. An atheist would say there never was one.
 
 [02:27:18] Caller 31 (Saren):  
 Well, it's meant somewhat poetically, not to be taken literally. Nothing in the realm of religion can be taken literatum.

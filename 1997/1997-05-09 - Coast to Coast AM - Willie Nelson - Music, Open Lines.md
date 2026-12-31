@@ -1431,7 +1431,13 @@ Which songs are those?
 Yeah.
 
 [01:12:39] Caller 9 (Tony):  
-“Wind Beneath My Wings”. Yeah. “Angel Flying Too Close to the Ground”.
+“Wind Beneath My Wings”.
+
+[01:12:41] Willie Nelson:  
+Yeah.
+
+[01:12:42] Caller 9 (Tony):  
+“Angel Flying Too Close to the Ground”.
 
 [01:12:43] Willie Nelson:  
 All right.
@@ -2443,7 +2449,7 @@ Well, you've murdered- Your body count's piling up. You can't say that you're-
 You mean you're not?
 
 [01:52:38] Caller 24 (J.C.):  
-This decency and morality-
+This decency and morality act-
 
 [01:52:40] Art Bell:  
 He's, he's talking about the Heaven's Gate suicides.
@@ -2526,8 +2532,11 @@ Sacramento. All right. Well, let's hear how you follow that last act.
 [01:53:56] Caller 25:  
 That was really pretty funny. I mean, that guy should never be on the air.
 
-[01:54:05] Art Bell:  
-Well, if he hadn't been, though, we wouldn't have got that laugh.
+[01:54:03] Art Bell:  
+Well, uh, it's-
+
+[01:54:05] Willie Nelson:  
+If he hadn't been, though, we wouldn't have got that laugh.
 
 [01:54:08] Art Bell:  
 That's right.

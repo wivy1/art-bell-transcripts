@@ -320,7 +320,13 @@ And then there were these lights everywhere, and everyone just started running, 
 Do you think there was any chance that this dream, so-called, was not a dream?
 
 [00:33:40] Caller 4:  
-I don't know. The reason I called because I heard Mr. Noory the other night, saying or maybe there was a guest that had said that oftentimes that these dreams are not actually dreams, and it was very frightening because the types of aliens that filtered in there were lots and lots of them.
+I don't know. The reason I called because I heard Mr. Noory the other night, saying or maybe there was a guest that had said that oftentimes that these dreams are not actually dreams.
+
+[00:33:51] Art Bell:  
+Huh.
+
+[00:33:52] Caller 4:  
+And it was very frightening because the types of aliens that filtered in there were lots and lots of them.
 
 [00:33:59] Art Bell:  
 Well, you know it depends on what you consider reality. I mean, most of us think we're grounded in reality, meaning the everyday world. Right. But you know, it's entirely possible that things you would see, creatures you would see, aliens you would observe, in what you might call a dream, could just as easily be other real McCoy, or it could be that your dream is prophetic, or it could be that it's just the synapses in your brain discharging in a random matter as your body heals itself during the well-known or at least reasonably understood process of sleep. Since she brought it up, I want to read a little bit of this to you, and I have posted this on the website. And this raised the hair on the back of my neck, and I think you're going to see why very quickly. Art, last night I had a dream so powerful and scary it's left me trembling with emotion. I felt I had to share it with you because one of those dreams I feel was more than mere imagery due to its intensity, ferocity, and utter reality. I was in my home with my family here in Las Vegas, just over the hill from me, and outside a storm was brewing. It was one of those very ugly desert storms that I'm sure you've witnessed, living in Pahrump. It was daylight. Wind gusts were picking up, bringing curtains of sand with them. Oh yes, we know them well here. There was also moisture in the air, and sprinklets of water flying around in the frenzy. Oh yes, and the skies were dark gray. The intensity of the storm was growing, and any daylight available was quickly dissipating. It was becoming night right before my eyes. In the dream, I had a sense of apprehension, but nonetheless, I felt secure in our new home. After all, having lived in Las Vegas on and off for 20 plus years, I've come to know these storms. They come, they kick butt, they leave. But suddenly, the intensity of the storm crossed the line. The wind blew past any speeds I'd ever witnessed before. The sound that accompanied the storm moaned away, past anything I'd ever heard before. It felt as if something was coming. A tremendous feeling of impending doom came over me. Fear took on a new meaning. It was a fear I'd never felt before. It was as if my soul were trembling. I rallied the family. I remember seeing my father trying to shut the back doors, but he was having trouble because the wind just wouldn't allow him to do so. My father passed away three years ago. Wind was now entering the house. In that instant, a crashing sound that I cannot describe reverberated throughout the entire ozone. It was as if the earth itself were crying in pain. The wind shook the entire house. In a way, it felt like an earthquake. And suddenly, something hit the house. The house collapsed. I saw the beams of the second story frame buckle beneath the drywall and come toward all of us who were huddled on the ground in the living room. The strong house, not even a year old, was falling apart and snapping like balsa. Where the house fell, just short of squashing us with all the debris and furniture, there was actually a gap of probably 2 feet left between the ground floor and the first ceiling. We scampered out of the house as the wind, the storm, blew past. Daylight was finally returning. The wind was dying down. You know that sounds. I'm not going to finish it. You can finish it on the website if you want. But that sounds like the superstorm to me. And it obviously affected me to a pretty good degree because I'm just over the hill and I've witnessed what this person is talking about. You can read the entire email on my website. So, in other words, there's a lot for you to see on the website tonight. I mean, really a lot. This entire dream, more of course, photos. The crop circle with alien photo. An alien and code. This has got to be a code. If this is real, then for the second time since Chilbolton, we've been contacted. Take a look. This shadow person photograph. That's incredible. You really have to see, and I'd love to have comments on all of it. Oh, but there should be more time. First-time caller line, you're on the air. Well, you would have been. I can't put that on the air. Wildcard line, you're on the air. Hello.
@@ -569,10 +575,22 @@ Yeah, yeah. This one was a kicker for me, and I don't know how I missed it. I me
 It's like the Chilbolton crop circles last summer. That face and the one of the Pioneer spacecraft image that everyone said, well, they have to be man-made because they're just so. It's so obvious. There's nothing enigmatic about what these are. But the problem is, the people who went down on their hands and knees in these fields and examined them described it quite simply as unimaginably superb workmanship. It was almost impossible to believe that any human being could have done this.
 
 [00:52:54] Art Bell:  
-I recall that, and the complexity of this is by magnitudes even greater.
+I recall that.
+
+[00:52:55] Whitley Strieber:  
+Yeah.
+
+[00:52:55] Art Bell:  
+And the complexity of this is by magnitudes even greater.
 
 [00:52:59] Whitley Strieber:  
-Even greater, and it is not only that; it's even done in two different types of presentation, photographic reproduction, and television scan lines. In other words, part of it is done like print reproduction, and part of it is done like a television image.
+Even greater, and it is not only that; it's even done in two different types of-
+
+[00:53:06] Art Bell:  
+Presentation.
+
+[00:53:07] Whitley Strieber:  
+Presentation, photographic reproduction, and television scan lines. In other words, part of it is done like print reproduction, and part of it is done like a television image.
 
 [00:53:19] Art Bell:  
 Yeah.
@@ -944,7 +962,13 @@ Well, amongst the people that I was able to interview, unfortunately not on came
 These were colleagues, in other words, these were medical people just like yourself.
 
 [01:12:00] Roger Leir:  
-That's correct. I'm not saying they're doctors or nurses or technicians or whatever.
+That's correct.
+
+[01:12:01] Art Bell:  
+And-
+
+[01:12:01] Roger Leir:  
+I'm not saying they're doctors or nurses or technicians or whatever.
 
 [01:12:04] Art Bell:  
 That's fine. Would you care to say in what way they were intimidated? I think that might be important.

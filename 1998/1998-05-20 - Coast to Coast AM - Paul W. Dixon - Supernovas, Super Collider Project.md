@@ -281,7 +281,7 @@ Yeah, let me give the old Ron Brown treatment to this here radio.
 All right.
 
 [00:28:45] Caller 5 (Kansas Corn-servative):  
-Let's do this. The old Kansas Corn-servative.
+That's done. This the old Kansas Corn-servative.
 
 [00:28:47] Art Bell:  
 You're getting rid of your favorite federal radio.

@@ -143,10 +143,10 @@ Really?
 Yeah.
 
 [00:22:58] Art Bell:  
-Well, congratulations.
+Well, congratulations. What?
 
 [00:22:59] Caller 3:  
-What? It'll be 16 years we've been married coming up this July 4th.
+Hundred percent. And we've been- it'll be 16 years we've been married coming up this July 4th.
 
 [00:23:04] Art Bell:  
 Well, would you like to try and explain to the audience something that is very difficult for me? There is such a large difference in our cultures and the way a Filipina thinks than we think. Can you explain the difference in culture?
@@ -248,7 +248,7 @@ No, I have a lady over there. She's in, and I'm going to butcher this, okay? Mat
 Okay.
 
 [00:27:51] Caller 5:  
-You think you know? Okay, it's around Davao.
+You think you know? Okay, it's around Davao. It's on the other side of the island.
 
 [00:27:54] Art Bell:  
 Oh, in the Davao area, okay. I that's one area that I have not yet been to, but I hear it's beautiful.
@@ -356,10 +356,10 @@ Yeah, but listen, I wanted to reiterate. I made a prediction on your show on New
 And you think this will be due to what? Some sort of solar activity?
 
 [00:30:30] Caller 6 (Blair):  
-Solar activities, and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, you're right.
+Solar activities, and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, just like-
 
 [00:30:48] Art Bell:  
-You're right about that. It is trash alley up there.
+Well, you're right. You're right about that. It is trash alley up there.
 
 [00:30:52] Caller 6 (Blair):  
 Yeah.
@@ -1183,6 +1183,9 @@ Again using the new process?
 [01:22:18] Edward A. Dames:  
 Roger.
 
+[01:22:18] Art Bell:  
+Uh-huh.
+
 [01:22:19] Edward A. Dames:  
 No, we used the new process for this as well.
 
@@ -1592,10 +1595,10 @@ Yeah, that's how I found my fiancée. I actually -
 Really?
 
 [01:46:59] Edward A. Dames:  
-Yeah, I was lonely and I used RV to find her.
+Yeah, I was lonely and I used RV to find her. Yeah.
 
 [01:47:04] Art Bell:  
-Yeah, did you now?
+Did you now?
 
 [01:47:05] Edward A. Dames:  
 I did. I did.
@@ -2387,7 +2390,7 @@ How how do how do we how do they know I'm going to hit it? The last time I have 
 Right.
 
 [02:14:51] Edward A. Dames:  
-Special Forces was in that underground bunker complex two weeks later because that's how long it took them to get there. Osama bin Laden had already left, but that's an example of the work that we do for the.
+Special Forces was in that underground bunker complex two weeks later because that's how long it took them to get there. Osama bin Laden had already left, but that's an example of the work that we do for the government.
 
 [02:15:01] Art Bell:  
 And to be fair, look, remote viewers are not like psychics. They don't just have things arbitrarily come to them. And so yes, you do have to target, which is what Ed started to say. You do have to target something specific, like an airplane or an act, or somebody would have something to do with what was about to happen. It's not a psychic kind of epiphany thing that Ed does. Is that fair, Ed?
