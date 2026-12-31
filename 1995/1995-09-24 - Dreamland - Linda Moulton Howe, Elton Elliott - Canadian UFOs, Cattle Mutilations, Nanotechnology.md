@@ -932,7 +932,7 @@ I'd like to say this, man, is that nanotechnology is a much ado about nothing.
 Well, I guess that's just a little nano humor, right? You know,
 
 [01:06:46] Caller 9 (Jim):  
-For instance, well, for instance, in the biotechnology field, before that, nanotechnology could do anything. They have to figure out how the cell works in the first place, and they're no closer to doing that now than they were 10 years ago.
+For instance, well, for instance, in the biotechnology field, before the nanotechnology could do anything, they have to figure out how the cell works in the first place, and they're no closer to doing that now than they were 10 years ago.
 
 [01:07:01] Art Bell:  
 Comments, Elton.
