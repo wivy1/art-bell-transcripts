@@ -824,10 +824,10 @@ That's a way to get us a message. Charles Faddis is my guest. He's retired CIA a
 Well, it would depend obviously on exactly what he did when he was still here, but yeah, I think that would be a major distinction. I mean, you know, well,
 
 [02:06:06] Art Bell:  
-He goes to the New York Times, the Washington Post, and dumps, and then holds his hands up and said, "Okay." I don't,
+He goes to the New York Times, the Washington Post, and dumps, and then holds his hands up and said, "Okay. Take me."
 
 [02:06:16] Charles Faddis:  
-You know, I don't have it. I don't have some crystal clear, perfect answer to this situation. I think the reality is that under this administration, which promised coming in that it was going to be the most transparent ever, and so forth and so on, that we have actually seen more retaliation against journalists and individuals for leaks than we've ever seen before. A lot of efforts to discourage people from coming out and talking things that you know are completely at odds with what the Obama administration represented. It was going to do when it came in. I understand that environment. I've been critical of that environment as well. What could he have done? How about go? How about take all of this and go to members of Congress? There are plenty of members of Congress that are have been highly critical of this, that are supportive of the civil liberties arguments. Look for measures like that to pursue it here domestically. You know, we have now with revelations coming out. Again, I think I'm on record pretty clearly where I stand in terms of yes, we need to dial things back. We are undertaking we're taking actions we shouldn't be taking. We have problems with the Fourth Amendment. Agree 100%. But we're not just compromise. We're not just discussing that. We are now discussing every day it seems rather technical, intricate details of capabilities that the National Security Agency possesses, irrespective of exactly how they're being used. We're telling people all over the planet exactly what their capabilities are. Well, fine. So we should not be using those capabilities on our own citizens, but we might very well want to be using them to know what the People's Liberation Army in China is up to, or what Al Qaeda was planning, or Al Shabab is getting ready to do.
+I don't- you know, I don't have it. I don't have some crystal clear, perfect answer to this situation. I think the reality is that under this administration, which promised coming in that it was going to be the most transparent ever, and so forth and so on, that we have actually seen more retaliation against journalists and individuals for leaks than we've ever seen before. A lot of efforts to discourage people from coming out and talking things that you know are completely at odds with what the Obama administration represented. It was going to do when it came in. I understand that environment. I've been critical of that environment as well. What could he have done? How about go? How about take all of this and go to members of Congress? There are plenty of members of Congress that are have been highly critical of this, that are supportive of the civil liberties arguments. Look for measures like that to pursue it here domestically. You know, we have now with revelations coming out. Again, I think I'm on record pretty clearly where I stand in terms of yes, we need to dial things back. We are undertaking we're taking actions we shouldn't be taking. We have problems with the Fourth Amendment. Agree 100%. But we're not just compromise. We're not just discussing that. We are now discussing every day it seems rather technical, intricate details of capabilities that the National Security Agency possesses, irrespective of exactly how they're being used. We're telling people all over the planet exactly what their capabilities are. Well, fine. So we should not be using those capabilities on our own citizens, but we might very well want to be using them to know what the People's Liberation Army in China is up to, or what Al Qaeda was planning, or Al Shabab is getting ready to do.
 
 [02:08:21] Art Bell:  
 No argument.
@@ -1097,13 +1097,25 @@ Well, I think what you know, we have come. Let me take this slant on it. I said 
 That's right.
 
 [02:52:14] Charles Faddis:  
-That's not the definition of terrorism. That's not the world of terrorism. That it is not limited to purely Islamic extremist groups motivated by that. When I was first cutting my teeth in the world of counterterrorism, it was all working Marxist-Leninist terrorist groups, or state-sponsored, you know, Palestinian groups and guys like that, and by and large, none of those groups were motivated by religion. So we can face terrorist threats from groups that don't have anything to do with Islam or, for that matter, religion. You know, sort of end of days groups. Aum Shinrikyo, which was the sect in Tokyo years ago that actually released nerve gas in the subway, was basically one of these. You know, the end of times is here. Group, and we're going to kind of hurry us along down that road. So yeah, yeah.
+That's not the definition of terrorism. That's not the world of terrorism. That it is not limited to purely Islamic extremist groups motivated by that. When I was first cutting my teeth in the world of counterterrorism, it was all working Marxist-Leninist terrorist groups, or state-sponsored, you know, Palestinian groups and guys like that, and by and large, none of those groups were motivated by religion. So we can face terrorist threats from groups that don't have anything to do with Islam or, for that matter, religion. You know, sort of end of days groups. Aum Shinrikyo, which was the sect in Tokyo years ago that actually released nerve gas in the subway, was basically one of these. You know, the end of times is here. Group, and we're going to kind of hurry us along down that road. So yeah.
 
 [02:53:06] Art Bell:  
-If time runs end, we'll end it.
+Yeah, if time won't end, we'll end it.
 
 [02:53:08] Charles Faddis:  
-Yeah, we're tired of waiting for the world end, so we'll just make it happen. Yeah, we could see any. We could see we could see people grateful to biological weapons this kind of stuff, and absolutely they could think they could be saying hey we're cleansing the planet we're saving Mother Earth right they could be motivated by whatever ideology they've come up to and we got in Central Africa there's a group the Lord's Resistance Army right these guys they engage in witchcraft they kill people and take their kids and turn the kids into child soldiers they mutilate people gang rape every nasty thing they classify themselves as a Christian group and they believe that they are following the tenets of the Ten Commandments now I obviously missed something when I read them because I don't remember anything about gang rape child soldiers or witchcraft, but I mean they've somehow managed to find a way to take the Ten Commandments and find in their justification for committing the most heinous acts on the face of the planet.
+Yeah, we're tired of waiting for the world to end, so we'll just make it happen.
+
+[02:53:10] Art Bell:  
+Right.
+
+[02:53:13] Charles Faddis:  
+Yeah, we could see any- we could see people get ahold of biological weapons, this kind of stuff, and absolutely they could think, they could be saying, "Hey, we're cleansing the planet. We're saving Mother Earth."
+
+[02:53:24] Art Bell:  
+Right.
+
+[02:53:24] Charles Faddis:  
+They could be motivated by whatever ideology they've come up to and we got in Central Africa there's a group the Lord's Resistance Army right these guys they engage in witchcraft they kill people and take their kids and turn the kids into child soldiers they mutilate people gang rape every nasty thing they classify themselves as a Christian group and they believe that they are following the tenets of the Ten Commandments now I obviously missed something when I read them because I don't remember anything about gang rape child soldiers or witchcraft, but I mean they've somehow managed to find a way to take the Ten Commandments and find in their justification for committing the most heinous acts on the face of the planet.
 
 [02:54:10] Art Bell:  
 Interestingly, the Pope just said, essentially, "God save us from ideological Christians." Stay right where you are, Charles. We're going to open the phone lines are open and quite filled. 1-855-REAL-UFO. If you have a question, we'll try and get an answer for you. I'm Art Bell, and this is Dark Matter Raging in the Night.
@@ -1178,10 +1190,10 @@ Steve in Virginia, you're on the air with Charles Faddis.
 Hi, nice to talk to you. New listener, I've been listening for a few weeks since you come on the air, and I really enjoy your program. Very interesting. It makes the long nights driving all night go by a lot faster. Charles. Very interesting show. I'm former Army as airborne infantry as long-range reconnaissance patrol guy, and got to do a little bit of stuff. Nothing like probably what you did, but got a question. I used to like that show, Twenty Four. How realistic is that one? Is that just all B F too?
 
 [03:05:36] Art Bell:  
-Oh, I too was a fan of Twenty Four caller. It was great to watch, but
+Oh, I too was a fan of Twenty Four, caller. It was great to watch, but hmm.
 
-[03:05:41] Charles Faddis:  
-You know, not particularly real realistic. But hey, I'm the guy that said that he liked Burn Notice, so I can't quibble about that.
+[03:05:42] Charles Faddis:  
+You know, not particularly realistic. But hey, I'm the guy that said that he liked Burn Notice, so I can't quibble about that.
 
 [03:05:50] Art Bell:  
 Okay, off to Michigan, I think. And Bill, hi, Bill.
@@ -1193,7 +1205,7 @@ Oh, hi, Art. Just a quick question: Have we actually found any deployable biolog
 Good one.
 
 [03:06:09] Charles Faddis:  
-So the question, you know, the question becomes what we mean by deployable. The issue with biological weapons and chemical weapons frequently, or the biggest issue is less the capacity to make them and more the capacity to disseminate them. In other words, to spread them effectively. So we were talking before about Aum Shinrikyo in Japan and hitting the subway with nerve gas, and their nerve gas was very, very deadly, but they did a really terrible job of disseminating it. Thank God, and they only killed a handful of full of people. And that tends on the biological side to be the breakdown with terrorist groups as well, they can acquire or cultivate or create small quantities of the material, but they can't figure out yet how to use it effectively. So, let's hope they stay hung up like that for a while.
+So the question, you know, the question becomes what we mean by deployable. The issue with biological weapons and chemical weapons frequently, or the biggest issue is less the capacity to make them and more the capacity to disseminate them. In other words, to spread them effectively. So we were talking before about Aum Shinrikyo in Japan and hitting the subway with nerve gas, and their nerve gas was very, very deadly, but they did a really terrible job of disseminating it. Thank God, and they only killed a handful of people. And that tends on the biological side to be the breakdown with terrorist groups as well, they can acquire or cultivate or create small quantities of the material, but they can't figure out yet how to use it effectively. So, let's hope they stay hung up like that for a while.
 
 [03:06:58] Art Bell:  
 Okay.
@@ -1400,7 +1412,7 @@ No, and I have nothing exciting to say. A, I don't know anything about it other 
 Bruce in Washington, you're on the air with Charles. Hi,
 
 [03:26:31] Caller 13 (Bruce):  
-Yes, sir. Thanks for coming back on the air. On the air, I just I've listened to you since you came on here in Seattle, and anyway, just awesome. Hey, my question has to do with I read a book called One Second After by William R. Forstchen. I think his last name is, and it has to do with the EMP attack and the use of that by terrorists against the United States.
+Yes, sir. Thanks for coming back on the air, Art. I just- I've listened to you since you came on here in Seattle, and anyway, just awesome. Hey, my question has to do with I read a book called One Second After by William R. Forstchen. I think his last name is, and it has to do with the EMP attack and the use of that by terrorists against the United States.
 
 [03:26:54] Art Bell:  
 Oh yes.

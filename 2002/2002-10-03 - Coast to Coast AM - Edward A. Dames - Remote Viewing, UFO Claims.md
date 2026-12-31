@@ -1243,16 +1243,22 @@ Mind wars will be out there in the future. Real thing.
 Yeah. Speaking of our best interests, on news that I heard, they were just talking about insurance against terrorism. Now, I suppose that actually might be a profitable thing for the insurance companies to do, probably better than hurricanes all the way around, because it is more rare. However, Americans in the present state of mind might be very inclined to buy insurance against terrorism, because we all know it. Something else is going to happen. It's going to. Something else is going to happen. And you came on this program, Ed, and you told us about a target. I directed my audience to go to your website because I didn't want to put it on the air. It was a nuclear reactor, and you said there were a group of men in a vehicle on the way to that nuclear reactor. And I'd like to note right here that there was a story about oh two or three weeks ago, Ed, that confirmed everything you said. That said, that before they considered what they did with regard to the disaster in New York, they had a carefully drawn-out plan to destroy one of our nuclear reactors. You hear that story?
 
 [01:34:59] Edward A. Dames:  
-I think I did. Yeah. And I thought we're not looking at. We're looking at another team, though. We're looking at a team that's still on the loose, and their target is- they are planning an assassination, and that's what we're working on, even tonight.
+I think I did. Yeah. Mm-hmm.
+
+[01:35:02] Art Bell:  
+And I thought-
+
+[01:35:02] Edward A. Dames:  
+Yeah, we're not looking at- we're looking at another team, though. We're looking at a team that's still on the loose, and their target is- they are planning an assassination, and that's what we're working on, even tonight.
 
 [01:35:16] Art Bell:  
 An assassination.
 
 [01:35:17] Edward A. Dames:  
-Yes.
+Yes. Mm-hmm.
 
 [01:35:18] Art Bell:  
-Now,
+Now, as we-
 
 [01:35:19] Edward A. Dames:  
 Single individual.

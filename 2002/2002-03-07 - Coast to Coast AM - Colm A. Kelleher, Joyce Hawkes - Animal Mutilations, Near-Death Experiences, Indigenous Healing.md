@@ -398,13 +398,13 @@ It really depends on the person. Most of the veterinarians that we're currently 
 I wonder how many. I wonder how many that's happening with Colm.
 
 [00:36:33] Colm A. Kelleher:  
-That's a question we really want to know too, because we want to know if this is just a relatively new phenomenon, or was this happening in the 1970s when the mutilations were at their peak? Because remember, parallel with these cases, there's also standard cases of mutilation that are happening in multiple different states, including Canada, right now.
+That's a question we really want to know too, because we want to know if this is just a relatively new phenomenon, or was this happening in the 1970s when the mutilations were at their peak? Because remember, parallel with these cases, there's also standard cases of mutilation that are happening in multiple different states, including Canada, right now. So-
 
 [00:36:54] Art Bell:  
 Yeah, UFO sightings are also up. What, 42%? They said, or something in Canada.
 
 [00:36:59] Colm A. Kelleher:  
-Yeah, there appears to be a lot happening.
+In Canada, yeah. There appears to be a lot happening.
 
 [00:37:02] Art Bell:  
 Y'all are following that, huh?
@@ -1214,7 +1214,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is indeed. Dr. Joyce Hawkes is my guest. She proceeded from a very hard-line scientific career as a cellular microbiologist to an NDE to healing. That's what we're talking about. We'll get right back to it. All right, doctor. So you went racing around the world, studying healers, psychic healers, and healers of varying sorts, because you had concluded that you had the gift yourself that had occurred as a result of the NDE or some rewiring of your brain. That's a good way to put it. I've talked to an awful lot of people who have had what you've had, and they have never quite put it the same way. But they, the people I've talked to, for the most part, have come back with all kinds of abilities, some of which, doctor, began to fade after a number of years. They were very intense immediately following the NDE, but then began to sort of fade. Obviously, in your case, that's not occurred. Perhaps even the opposite.
 
 [01:25:57] Joyce Hawkes:  
-It's true. The opposites happen. They've grown. The gifts really have grown in the years, and part of that has been my own practice. You know, I do a lot of meditation, a lot of walking in the woods, and sitting by mountain streams, which are real renewal places for me, and seeking internally that universal connection, the presence. You know, there are times I imagine I just kind of walk back over there, and it's certainly not like it was in the NDE, but the connection has never failed.
+It's true. The opposite's happened. They've grown. The gifts really have grown in the years, and part of that has been my own practice. You know, I do a lot of meditation, a lot of walking in the woods, and sitting by mountain streams, which are real renewal places for me, and seeking internally that universal connection, the presence. You know, there are times I imagine I just kind of walk back over there, and it's certainly not like it was in the NDE, but the connection has never failed.
 
 [01:26:35] Art Bell:  
 Okay. Oh, what is it that you actually are able to do? Now, at the beginning of the program, I said there would be a casual relationship between your scientific work and what you're now able to do in the world of healing. Actually, there's there could be more than just a casual relationship. Being a cellular biologist, why I would guess that if you're actually able to be inside a person, in a sense, diagnosing and/or treating them in some way with your mind, then it would be far easier for you to imagine the actual physical aspects of what you're doing. But I'm just guessing at that.
@@ -1685,9 +1685,15 @@ Well, now there's a surprise.
 Yeah, they added an office of alternative medicine, and now it's become an institute. My understanding is, in the last year, they've begun to look at funding some studies somewhere, and I don't know where they are exactly. In energy work, in the past, they've been funding efficacy of acupuncture and Chinese herbs, things that have already a pretty good history. There's a group at the Cleveland Clinic that Dr. Joan Fox heads that is doing some of this research. So there's little places tucked around where some of it's going, and it's one of those things where funding is one of the issues. Who's sticking their neck out to fund some of this work?
 
 [01:58:56] Art Bell:  
-Right. Who is? Who is? Do you know?
+Right. Who is?
 
-[01:59:00] Joyce Hawkes:  
+[01:59:01] Joyce Hawkes:  
+Who is?
+
+[01:59:01] Art Bell:  
+Yeah. Do you know?
+
+[01:59:02] Joyce Hawkes:  
 Well, right. There's some, as I said, from NIH. Some Cleveland Clinic is supporting. There are little hints of it at the Science and Consciousness meeting that where Dean Radin was. So there's some private work going on, some of the in the public sector.
 
 [01:59:20] Art Bell:  
@@ -2036,7 +2042,13 @@ Yeah.
 Yeah. Okay. Gotcha. Wildcard line, you're on the air with Dr. Joyce Hawkes. Hi.
 
 [02:22:01] Caller 4 (Mark):  
-Hi. Good morning, Art. Dr. Hawkes. This is Mark from Melbourne, Australia, and I've got a question to ask about.
+Hi. Good morning, Art. Dr. Hawkes.
+
+[02:22:06] Joyce Hawkes:  
+Mm-hmm.
+
+[02:22:06] Caller 4 (Mark):  
+This is Mark from Melbourne, Australia, and I've got a question to ask about.
 
 [02:22:10] Art Bell:  
 You're calling from Melbourne, Australia, on my wildcard line.
@@ -2165,7 +2177,19 @@ Hi, Art. How you doing?
 Okay, sir.
 
 [02:33:37] Caller 7 (Joe):  
-Hi, Joyce. It's Joe from Boston. Hi. Hi, Joyce. Art, a comment and a question. Joyce, I am blind and I cannot get to your website. So if you'd be kind to give your contact information, I appreciate it. Do you help cats and animals with cancer and people that have suffered years of mental abuse and have memory problems and fear and can't do much and have been estranged from their family? Because a lot of people don't believe in these healers because some of them are outrageous in their prices. The ones that are really true don't charge for people that don't have it and charge for the people that have it. You know that's the way it should be.
+Hi, Joyce. It's Joe from Boston.
+
+[02:33:42] Joyce Hawkes:  
+Hi.
+
+[02:33:43] Caller 7 (Joe):  
+Hi, Joyce. Art, a comment and a question. Joyce, I am blind and I cannot get to your website. So if you'd be kind to give your contact information, I appreciate it. Do you help cats and animals with cancer and people that have suffered years of mental abuse and have memory problems and fear and can't do much and have been estranged from their family? Because a lot of people don't believe in these healers because some of them are outrageous in their prices. The ones-
+
+[02:34:04] Joyce Hawkes:  
+Yeah.
+
+[02:34:04] Caller 7 (Joe):  
+that are really true don't charge for people that don't have it and charge for the people that have it. You know that's the way it should be.
 
 [02:34:07] Art Bell:  
 All right, good question. Questions, I guess. Have you ever attempted healings with animals?
