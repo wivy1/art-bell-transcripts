@@ -687,7 +687,7 @@ Oh, they are, huh?
 Yeah.
 
 [01:09:06] Art Bell:  
-Well, you say so. You're getting a better exchange rate now for the dollar to Belize currency.
+Well, you say, so you're getting a better exchange rate now for the dollar to Belize currency?
 
 [01:09:13] Caller 10 (Bob):  
 No, I'm getting a better. I would get a better exchange rate if I had travelers checks than greenbacks.

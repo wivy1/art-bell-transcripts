@@ -1361,7 +1361,7 @@ If I were to ask you about the nature of time itself, I wonder what you would sa
 Well, I would say it's holographic.
 
 [01:54:34] Art Bell:  
-Holographic.
+Holographic?
 
 [01:54:35] Barry Taff:  
 In the sense that if precognition is real, and if it- if we can perceive events that have not yet occurred, and the accurate information is very precise and accurate, it's not inferred or deduced. Then that implies that the future, at least informationally, at some level, must exist.
