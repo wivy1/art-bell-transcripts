@@ -1407,7 +1407,7 @@ And well, I mentioned about what happened there.
 Right, and what did he remember?
 
 [01:23:01] Caller 21 (John Vasquez):  
-Well, he remembered the staff in a seal and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories.
+Well, he remembered the staff in a C.O. and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories.
 
 [01:23:16] Art Bell:  
 Hmm.

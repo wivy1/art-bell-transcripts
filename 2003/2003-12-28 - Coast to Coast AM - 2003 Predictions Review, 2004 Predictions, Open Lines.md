@@ -3607,7 +3607,13 @@ Well, I think that we need to look further and understand why such events happen
 Well,
 
 [02:38:37] Caller 44 (Rick):  
-I'm not forcing. I'm not exactly.
+I mean, I'm not for such things.
+
+[02:38:37] Art Bell:  
+I'm not, I'm not exactly-
+
+[02:38:38] Caller 44 (Rick):  
+I don't think they're good things, but they're going to ha-
 
 [02:38:39] Art Bell:  
 I'm not exactly sure I understand your attitude. It's kind of like, we'll see those buildings fall down, and it's our fault.

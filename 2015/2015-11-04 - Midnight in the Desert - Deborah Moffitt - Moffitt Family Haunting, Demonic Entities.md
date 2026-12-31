@@ -876,13 +876,13 @@ Now I was in shock because I didn't know if this was. First of all, I didn't kno
 Maybe. But you know, it would have been possible, Debbie, to go to either the police or a local newspaper and find out if that. I mean, after all, if somebody's found in a landfill in a rug dead, that's going to be a story.
 
 [00:49:55] Deborah Moffitt:  
-That's what I thought. Thought the same thing, but like I told him, now, my husband was the type he read every newspaper, watched all the news. He said he hadn't heard a thing about it, so I don't know if that was true or if that wasn't true. And-
+That's what I thought. Thought the same thing, but like I told him, now, my husband was the type he read every newspaper, watched all the news. He said he hadn't heard a thing about it, so I don't know if that was true or if that wasn't true. And I-
 
 [00:50:08] Art Bell:  
-Pretty weird comment to make either way,
+Pretty weird comment to make either way.
 
 [00:50:10] Deborah Moffitt:  
-Right? It just put a lot of you know, made me frightened at that point of what this thing could do if it was real.
+Right. It just put a lot of you know, made me frightened at that point of what this thing could do if it was real.
 
 [00:50:20] Art Bell:  
 Right. Okay. You could even at this stage, even today, you could go back and find out if such thing had happened. I'm sure.

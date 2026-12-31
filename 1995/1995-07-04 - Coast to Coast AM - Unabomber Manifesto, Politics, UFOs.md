@@ -2744,10 +2744,10 @@ All right.
 Thank you, and it will eventually shake out.
 
 [03:39:27] Art Bell:  
-First-time caller, you're on the air.
+First-time caller, you're on the air. Hi.
 
 [03:39:30] Caller 33 (Dave):  
-Hi, Art.
+Oh, Art?
 
 [03:39:31] Art Bell:  
 Yes?

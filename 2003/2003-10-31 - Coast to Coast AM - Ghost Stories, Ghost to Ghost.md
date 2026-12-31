@@ -601,7 +601,13 @@ And he looked at me and he said, "Did you make a note of it?" And I said, "You k
 I got you. All right. Well, thank you very, very much. Well. On the one hand, you dismiss it because it's a psychiatric patient, but then on the other, there's history. I wonder if the sane at death are as likely to incarnate on the other side in some way, if that really is the other side, as the sane. West of the Rockies, you're on the air. Hello.
 
 [00:31:58] Caller 4 (Jerry):  
-Happy Halloween, Art. This is Jerry from Bismarck, North Dakota, on KFYR 550 on the AM channel.
+Happy Halloween, Art.
+
+[00:31:59] Art Bell:  
+And-
+
+[00:31:59] Caller 4 (Jerry):  
+This is Jerry from Bismarck, North Dakota, on KFYR 550 on the AM channel.
 
 [00:32:03] Art Bell:  
 That's the way to do it, buddy. All right.
@@ -751,7 +757,13 @@ So I began to take driver's lessons. My hand-eye coordination was never the best
 Gotcha.
 
 [00:38:49] Caller 5 (Robert):  
-And I'm beginning to look in the New York Times, trying to find another apartment in the city, and move back and figure how I'm going to get rid of my car. Well, one night, I was again. I was working in New York City at the time. I would drive 35 miles to the bus stop, take the bus in. I would work, and that night I had a date with my girlfriend, who later became my wife. And she did something she never did before. And we, our relationship was four years' duration at that point. She stood me up, and I'm waiting in the lobby of her apartment house, very swanky apartment house. And I'm waiting one hour, two hours, three hours. Finally, it gets to the point where if I don't leave, I'm going to be stranded because I've got to catch the last bus. So I catch the last bus. I drive home. I get home very late. I go into my room. I can't sleep. Suddenly, there's a knock at the door, and my mother said, "Your father's breathing funny." So I go and I rush in, and there's my father, eyes wide open, not breathing at all. And I try to do CPR, nothing's happening. My father died in my arms. I was 23 years old at the time, and you can imagine how traumatic that was.
+And I'm beginning to look in the New York Times, trying to find another apartment in the city, and move back and figure how I'm going to get rid of my car. Well, one night, I was again. I was working in New York City at the time. I would drive 35 miles to the bus stop, take the bus in. I would work, and that night I had a date with my girlfriend, who later became my wife. And she did something she never did before. And we, our relationship was four years' duration at that point. She stood me up, and I'm waiting in the lobby of her apartment house, very swanky apartment house. And I'm waiting one hour, two hours, three hours. Finally, it gets to the point where if I don't leave, I'm going to be stranded because I've got to catch the last bus.
+
+[00:39:32] Art Bell:  
+Uh-huh.
+
+[00:39:33] Caller 5 (Robert):  
+So I catch the last bus. I drive home. I get home very late. I go into my room. I can't sleep. Suddenly, there's a knock at the door, and my mother said, "Your father's breathing funny." So I go and I rush in, and there's my father, eyes wide open, not breathing at all. And I try to do CPR, nothing's happening. My father died in my arms. I was 23 years old at the time, and you can imagine how traumatic that was.
 
 [00:39:59] Art Bell:  
 I can, yes.

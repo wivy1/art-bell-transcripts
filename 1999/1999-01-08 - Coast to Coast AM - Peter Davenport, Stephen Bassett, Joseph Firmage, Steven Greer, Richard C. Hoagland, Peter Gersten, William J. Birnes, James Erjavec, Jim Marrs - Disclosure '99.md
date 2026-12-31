@@ -1559,13 +1559,25 @@ You've raised an interesting issue there, Jim. Kennedy is one of the presidents 
 Right.
 
 [03:06:08] Stephen Bassett:  
-There was a sense that he was a brief president, and the implication of that those memos is that at the one level you have this cold war going on between the Soviet Union and the United States, and the other level you have kind of a an understanding that there's another reality above this cold war, a UFO reality, and they both know about it.
+There was a sense that he was a brief president, and the implication of that those memos is that at the one level you have this cold war going on between the Soviet Union and the United States, and the other level you have kind of a an understanding that there's another reality above this cold war,
+
+[03:06:25] Jim Marrs:  
+Right.
+
+[03:06:25] Stephen Bassett:  
+A UFO reality,
+
+[03:06:26] Jim Marrs:  
+That they both need to work for.
+
+[03:06:27] Stephen Bassett:  
+And they both know about it.
 
 [03:06:28] Jim Marrs:  
-Yeah, that they both need to work in concert for.
+Yeah, that they both need to work in concert for. And isn't that what is-
 
 [03:06:31] Stephen Bassett:  
-Yeah, in that way,
+Yeah, in a sense-
 
 [03:06:32] Jim Marrs:  
 Isn't that exactly what Corso was saying?

@@ -1534,10 +1534,16 @@ Yeah. This is real good show. You're touching a lot of different subjects, and a
 Oh yes.
 
 [01:45:04] Caller 16 (Martin):  
-I've studied the Bible and other religions, and so we have a lot in common. I also had a near-death experience. I don't know if I've described that to you, Art,
+I've studied the Bible and other religions, and so we have a lot in common. I also had a near-death experience. I don't know if I've described that to you, Art, but it was
 
-[01:45:15] Art Bell:  
-But you know, no, you're not. Go right ahead if you'd like.
+[01:45:16] Art Bell:  
+No.
+
+[01:45:17] Caller 16 (Martin):  
+Very real.
+
+[01:45:17] Art Bell:  
+No, you're not. Go right ahead if you'd like.
 
 [01:45:19] Caller 16 (Martin):  
 Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about 10 feet above my body, around the ceiling. That was my vantage point.

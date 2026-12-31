@@ -2349,7 +2349,13 @@ Right.
 Which would be 1 a.m.
 
 [04:19:35] Art Bell:  
-Right. Thirteen. Well, no, no, no. Thirteen times would be thirteen hundred.
+Right. Thirteen. Well, no,
+
+[04:19:37] Caller 27:  
+Right.
+
+[04:19:37] Art Bell:  
+No, no, no. Thirteen times would be thirteen hundred.
 
 [04:19:42] Caller 27:  
 Right. Thirteen hundred hours.

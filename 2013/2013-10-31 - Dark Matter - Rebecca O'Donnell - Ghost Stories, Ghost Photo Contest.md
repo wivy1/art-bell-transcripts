@@ -222,8 +222,8 @@ No, no one was in the room.
 [00:23:02] Art Bell:  
 A nine drawer dresser that's big.
 
-[00:23:05] Caller 2 (John):  
-Yeah.
+[00:23:04] Caller 2 (John):  
+Right. Yeah.
 
 [00:23:05] Art Bell:  
 Moved itself in front of the door.
@@ -2097,10 +2097,16 @@ We do, we do, yes.
 I know I'm going there with you. There are a lot of people there that are involved in this, but one of the people that came into the hands of this property was a guy named Gus Sands, and this is all public record. I can talk about this.
 
 [02:30:51] Art Bell:  
-Okay, just sort of tell me what happened. In other words, the heart of the story.
+Okay, just sort of tell me what happened. In other words-
 
-[02:30:56] Caller 25 (Craig):  
-Yeah, the heart of the story. Okay. Well, anyway, there was a lot of figurative things that happened in this event, and what we were doing is we were trying to bring this property back up to market, and we were working on it, and so, and as we were working with it, we had a lot of characters involved in it, which are all the threads, and maybe someday I'll write a book. Who knows? But not for the nice listeners. Okay. Okay. So what we were doing is, and in the summers in Sacramento, they get very hot sometimes, and so we would do the siesta thing, you know, lay down about 2 o'clock in the afternoon, you know, and get yourself a little cooled off. Now, I happen to have a waterbed at the time, and I used to take the sheets off, just lay on the cool bed. You know how that is, right? Well, I had this event where I kept having these kind of weird dreams about electricity, and I'm an electrician, so I didn't figure it was more than just my imagination. But in some of these dreams, I was being lifted up through the light socket up in the ceiling, and then I'd come away with physical marks.
+[02:30:54] Caller 25 (Craig):  
+You just want to get right to the chase, huh?
+
+[02:30:54] Art Bell:  
+The heart of- the heart. Yeah, the heart of the story.
+
+[02:30:57] Caller 25 (Craig):  
+Oh, oh. Oh, okay. Well, anyway, there was a lot of figurative things that happened in this event, and what we were doing is we were trying to bring this property back up to market, and we were working on it, and so, and as we were working with it, we had a lot of characters involved in it, which are all the threads, and maybe someday I'll write a book. Who knows? But not for the nice listeners. Okay. Okay. So what we were doing is, and in the summers in Sacramento, they get very hot sometimes, and so we would do the siesta thing, you know, lay down about 2 o'clock in the afternoon, you know, and get yourself a little cooled off. Now, I happen to have a waterbed at the time, and I used to take the sheets off, just lay on the cool bed. You know how that is, right? Well, I had this event where I kept having these kind of weird dreams about electricity, and I'm an electrician, so I didn't figure it was more than just my imagination. But in some of these dreams, I was being lifted up through the light socket up in the ceiling, and then I'd come away with physical marks.
 
 [02:32:06] Art Bell:  
 Physical marks. That can happen in dreams, yeah.

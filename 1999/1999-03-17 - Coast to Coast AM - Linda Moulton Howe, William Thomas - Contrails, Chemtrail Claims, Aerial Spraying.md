@@ -1561,13 +1561,13 @@ Hi. I had three quick questions.
 Hey, Dan, do you own a radar detector?
 
 [03:03:18] Caller 8 (Dan):  
-No, I used to. Okay.
+No, I used to.
 
 [03:03:20] Art Bell:  
-Yeah,
+Yeah, okay.
 
 [03:03:21] Caller 8 (Dan):  
-I'm in the Washington, D.C., area.
+Yeah, I'm in the Washington, D.C., area.
 
 [03:03:25] Art Bell:  
 Oh, I see. All right.
@@ -1605,8 +1605,11 @@ What?
 [03:05:37] William Thomas:  
 Delayed Christmas traffic, Art?
 
-[03:05:39] Art Bell:  
-That's wild. Oh God, help us! That's almost better than time compression.
+[03:05:40] Caller 8 (Dan):  
+That's wild.
+
+[03:05:43] Art Bell:  
+Oh God, help us! That's almost better than time compression.
 
 [03:05:50] Art Bell:  
 East of the Rockies, you're on the air with William Thomas. Hello.

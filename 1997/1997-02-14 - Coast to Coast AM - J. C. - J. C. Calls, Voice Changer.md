@@ -641,11 +641,9 @@ Sounds like you've been drugged down too.
 And-
 
 [00:15:29] J. C.:  
-You want to return to Eden so you can partake of the apple some more?
+You want to return to Eden so you can partake of the apple some more, I guess?
 
 [00:15:33] Caller 4 (Bishop Adam):  
-I do.
-
 No, no, no. This is the innocence. You see, the trouble began when people began wearing clothing.
 
 [00:15:39] J. C.:  

@@ -116,13 +116,19 @@ Jim, is this Jim?
 Yes.
 
 [00:06:28] Art Bell:  
-Okay. Then I guess that I was. I've got to learn my voice-
+Okay. Then I guess that I was- I've got to learn my voices here. I'm trying-
 
 [00:06:33] James McCanney:  
 Oh, no, I'm sorry. Earl was talking.
 
 [00:06:35] Art Bell:  
-Earl. Okay, Earl. Okay, that helps the audience as well, Earl. What makes you think anything has changed? I mean, if you look at what happened to Jim, hired, fired, hired, fired, it was the paradigm, obviously, that got him.
+Earl. Okay, Earl.
+
+[00:06:35] James McCanney:  
+Thought you were addressing-
+
+[00:06:36] Art Bell:  
+Okay, that helps the audience as well, Earl. What makes you think anything has changed? I mean, if you look at what happened to Jim, hired, fired, hired, fired, it was the paradigm, obviously, that got him.
 
 [00:06:54] Earl Crockett:  
 Absolutely, and this paradigm now has brought along with it a picture of our universe, of our total existence, called the Big Bang.
@@ -560,10 +566,16 @@ Yes.
 Yes, we've had incredible changes in weather, and the weather-related institutions, NOAA and the downline into our local weather stations, they're completely at odds as to how to explain this. Minnesota, here we had a tornado that ran over 100 miles on the ground and destroyed city after city, was a mile wide.
 
 [00:30:36] Art Bell:  
-Oh, look, we could spend the rest of the night talking about how the weather has changed. Yeah, there's no question about it. You're saying
+Oh, look, we could spend the rest of the night talking about how the weather has changed.
+
+[00:30:39] James McCanney:  
+Yeah.
+
+[00:30:39] Art Bell:  
+There's no question about it. You're saying that-
 
 [00:30:41] James McCanney:  
-This is a direct effect, and what we've discovered is exactly what is causing these storms, including hurricanes.
+Now this is a direct effect, and what we've discovered is exactly what is causing these storms, including hurricanes.
 
 [00:30:50] Art Bell:  
 A direct effect of. Do tell.
@@ -1229,16 +1241,10 @@ Because it I mean it does point in a very weird way to the University of Hawaii.
 Look, I've got the interview on tape. I could play it again. Dr. Hainaut laid it all out. He said we took that photograph. That is our telescope. It could only have been taken from here within a 10-minute period. And so if you're telling me that there's another photograph that is genuine that shows the companion, then you are alleging that Dr. Hainaut faked that picture or passed on a fake picture to me. Now which is it?
 
 [00:56:09] Whitley Strieber:  
-Unless the did the companion was it constantly visible with the comet?
+Unless the did the companion was it constantly visible with the comet? It wasn't. I know it wasn't because I saw many pictures of the comet.
 
-[00:56:16] James McCanney:  
-It wasn't.
-
-[00:56:17] Whitley Strieber:  
-I knew it wasn't because I saw many pictures of the comet.
-
-[00:56:19] James McCanney:  
-Came in and before they shut down the Hubble, you could see the companion whipping around the nucleus.
+[00:56:18] James McCanney:  
+When the comet first came in and before they shut down the Hubble, you could see the companion whipping around the nucleus.
 
 [00:56:26] Art Bell:  
 That's true. You saw-

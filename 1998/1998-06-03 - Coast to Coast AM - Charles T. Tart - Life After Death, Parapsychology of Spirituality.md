@@ -404,7 +404,13 @@ Yeah.
 What's the deal there?
 
 [00:25:12] Charles T. Tart:  
-Well, if you think about it, we're in a state of consciousness right now. We don't think that we think we're just our mind is just normal because we're used to it. But it's a construction. It's a virtual reality. It's got its good points and its bad points, and so it's an operating system in our minds, and it's maintained. Okay, we talked about sleep deprivation earlier. When you're having a hard time staying awake, one of the things you could do would be to get up and walk around. Right, you normally would see a lot of different things and touch things. You get all that muscular sensation from your body moving around.
+Well, if you think about it, we're in a state of consciousness right now. We don't think that we think we're just our mind is just normal because we're used to it. But it's a construction. It's a virtual reality. It's got its good points and its bad points, and so it's an operating system in our minds, and it's maintained. Okay, we talked about sleep deprivation earlier. When you're having a hard time staying awake, one of the things you could do would be to get up and walk around.
+
+[00:25:40] Art Bell:  
+Right.
+
+[00:25:40] Charles T. Tart:  
+You normally would see a lot of different things and touch things. You get all that muscular sensation from your body moving around.
 
 [00:25:46] Art Bell:  
 Sure, sure.

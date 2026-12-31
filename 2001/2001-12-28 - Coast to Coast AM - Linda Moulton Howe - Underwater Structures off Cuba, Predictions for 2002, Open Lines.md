@@ -317,7 +317,7 @@ Yes, they say dead is. To our surprise, dead was not dead. I was there still. So
 But isn't that why people are in church to survive death and go to heaven?
 
 [00:36:14] Pim van Lommel (recording):  
-I think perhaps to believe but not to know. But I know. But you know, if you ever talk to people with an NDE, and you always, wherever you talk to them, also I know Ken Ring as well, and then he talked to people, and we have it here. I talked to hundreds of Indians. You always have the same problem that the people know by science it is not proven that it's something possible else or beyond the body. So they neglect it, ignore it. I say it's not proven, but it is not what you can prove as a medical doctor. I don't know, but what they say, exactly what you say. That's what they know. They always say, "I don't believe in, let's say, life after death." But I know there is some continuity of me, which survives my body.
+I think perhaps to believe but not to know. But I know. But you know, if you ever talk to people with an NDE, and you always, wherever you talk to them, also I know Ken Ring as well, and then he talked to people, and we have it here. I talked to hundreds of NDEs. You always have the same problem that the people know by science it is not proven that it's something possible else or beyond the body. So they neglect it, ignore it. I say it's not proven, but it is not what you can prove as a medical doctor. I don't know, but what they say, exactly what you say. That's what they know. They always say, "I don't believe in, let's say, life after death." But I know there is some continuity of me, which survives my body.
 
 [00:37:16] Linda Moulton Howe (recording):  
 And why is that memory only in 18% of the patients that you studied?

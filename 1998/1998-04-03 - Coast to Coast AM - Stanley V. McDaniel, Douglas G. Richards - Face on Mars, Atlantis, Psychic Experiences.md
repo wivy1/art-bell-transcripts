@@ -347,7 +347,13 @@ That's right.
 In the meetings that you just most recently had, Professor, was there any discussion of the implications for society and how it would be handled if it seems unambiguously not natural?
 
 [00:33:51] Stanley V. McDaniel:  
-You know that that was what we had expected might be brought up, and that was where we were going to say perhaps we could provide some useful input to NASA because in our research group we have two philosophers, one anthropologist, one archaeologist, and people who are familiar with symbols and communication, and one of us is a professor of religion, and so on. And so we thought, well, we could offer to assist in the interpretation if something like that occurred. And when they said, no, we're going to be neutral, we're not going to interpret, that actually ended that. Yes.
+You know that that was what we had expected might be brought up, and that was where we were going to say perhaps we could provide some useful input to NASA because in our research group we have two philosophers, one anthropologist, one archaeologist, and people who are familiar with symbols and communication, and one of us is a professor of religion, and so on. And so we thought, well, we could offer to assist in the interpretation if something like that occurred. And when they said, no, we're going to be neutral, we're not going to interpret-
+
+[00:34:28] Art Bell:  
+My.
+
+[00:34:28] Stanley V. McDaniel:  
+It actually ended that. Yes.
 
 [00:34:30] Art Bell:  
 Wow, I would imagine at some level, if not NASA, then at other levels of the government, there would be some consideration of this, wouldn't you?
@@ -2126,7 +2132,13 @@ It's kind of hard to believe that anything like that could occur in Salt Lake. H
 I don't know. From what I understand, it might be serious. He's talking about making a court case or getting the ACLU to take the case or something.
 
 [03:15:55] Art Bell:  
-I can imagine they would, though. But they might.
+Are you se- Oh, my.
+
+[03:15:56] Caller 10 (Rick):  
+I can imagine they would, though, but I don't-
+
+[03:15:59] Art Bell:  
+They might. They might.
 
 [03:16:00] Caller 10 (Rick):  
 Yeah, and in the fax, of course, I mentioned the fine CD that I've sent. I know you get tons of mail.

@@ -74,7 +74,13 @@ I work in music since 32 years, so I developed something like a creative techniq
 A Ghost Dance is a very very very special tune. I have played this for several friends of mine who are Native Americans, and they begged me when I had the only copy of it. They begged me to give them a copy of it, and I would not turn it loose because I had promised not to do that. All right, Michael. There is much more, of course, to your third CD in this series than Ghost Dance. So, what about the rest of it? What did you do? How did that come to you? And how did you get Pahrump? I want to know about Pahrump.
 
 [00:09:38] Michael Holm:  
-Pahrump was by thinking of the great evening that we had together, you, Ramona, my agent, the lady Sharon from Higher Octave. That was really a super evening with a lot of talking, a lot of giggling, also. And so I tried to put this atmosphere into the song. But for instance, we also write together Kristian Schultze and me. Like for the hunt, if you remember that title, we were sitting a whole afternoon together, and nothing. Yeah, something came out, but nothing that was exciting us. And while going out of the room, the musicians' room. I started to hum this. So Kristian said, "Wait a minute, what is this?" Yeah. So he went back to the piano. So we started with this phrase, and in about 10 minutes, the hunt was done.
+Pahrump was by thinking of the great evening that we had together, you, Ramona, my agent, the lady Sharon from Higher Octave. That was really a super evening with a lot of talking, a lot of giggling, also. And so I tried to put this atmosphere into the song. But for instance, we also write together Kristian Schultze and me. Like for the hunt, if you remember that title, we were sitting a whole afternoon together, and nothing. Yeah, something came out, but nothing that was exciting us. And while going out of the room, the musicians' room. I started to hum this.
+
+[00:10:35] Art Bell:  
+Huh.
+
+[00:10:37] Michael Holm:  
+So Kristian said, "Wait a minute, what is this?" Yeah. So he went back to the piano. So we started with this phrase, and in about 10 minutes, the hunt was done.
 
 [00:10:50] Art Bell:  
 All right. I have said of your music, and I really believe it, that it is a complete revolution. It's a complete change. In the same way, the Beatles changed music. You have changed music, and I am in awe of this. And it's not just this latest CD, but all three of the Cusco, the Now trilogy. It's just a revolution. And so I would ask, how you even envisioned this complete change in music? How you came to this?

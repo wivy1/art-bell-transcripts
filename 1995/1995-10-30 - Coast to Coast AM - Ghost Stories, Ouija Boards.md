@@ -3104,6 +3104,12 @@ Then you're not an atheist.
 Well,
 
 [02:46:49] Art Bell:  
+You're a-
+
+[02:46:49] Caller 28:  
+I always-
+
+[02:46:50] Art Bell:  
 You're an agnostic.
 
 [02:46:52] Caller 28:  

@@ -1184,7 +1184,13 @@ Oh, really?
 Oh, yeah, in this area, a proposal to just build this incredible wind farm. Yes, a monstrous thing. I don't know where the proposal is now, but they were talking about it.
 
 [01:13:58] Mark McLaughlin:  
-Was this a long time ago, or I mean, years?
+Was this a long time ago, or-
+
+[01:13:59] Art Bell:  
+Uh-uh.
+
+[01:13:59] Mark McLaughlin:  
+I mean, few years?
 
 [01:14:00] Art Bell:  
 No, no, no, fairly recently.

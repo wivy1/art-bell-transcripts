@@ -1007,7 +1007,13 @@ Yes,
 And I just had a weird gut feeling in my stomach that something was seriously wrong.
 
 [01:03:38] Art Bell:  
-Kind of like a kind of like a deer just before it's going.
+Kind of like a-
+
+[01:03:38] Kevin Mitnick:  
+Just-
+
+[01:03:39] Art Bell:  
+Kind of like a deer just before it's gonna get shot down.
 
 [01:03:40] Kevin Mitnick:  
 Yeah, yeah, just like something really bad's going to happen.

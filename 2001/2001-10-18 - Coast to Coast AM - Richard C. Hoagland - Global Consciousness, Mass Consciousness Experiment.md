@@ -1938,10 +1938,16 @@ But if- for our model, for the Enterprise model, what we're proposing, or we're 
 Oh, they're going to take chlorophyll.
 
 [02:40:48] Richard C. Hoagland:  
-They will be viewing in the chlorophyll band, among other things. They will be photographing Arthur's bushes. Remember his-
+They will be viewing in the chlorophyll band, among other things. They will be photographing Arthur's bushes. Remember his big life form?
 
 [02:40:55] Art Bell:  
-Big life form, Richard. There shouldn't be, according to the model that we understand, any chlorophyll at all on Mars. Should there?
+Arthur's bushes, yeah. Richard. There shouldn't be, according to the model that we understand, any chlorophyll-
+
+[02:41:03] Richard C. Hoagland:  
+At all.
+
+[02:41:03] Art Bell:  
+On Mars. Should there?
 
 [02:41:04] Richard C. Hoagland:  
 Nope.

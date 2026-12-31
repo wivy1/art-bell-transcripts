@@ -134,7 +134,13 @@ They found that on the day they flew the profile test, they got the tank up to 1
 What is that? What is the definition of marginally flammable?
 
 [00:22:48] William S. Donaldson:  
-Well, if you throw a match into it, it catches on fire.
+Well, what they-
+
+[00:22:48] Art Bell:  
+If you throw a match into it, it catches on fire?
+
+[00:22:51] William S. Donaldson:  
+It could-
 
 [00:22:51] Art Bell:  
 What?

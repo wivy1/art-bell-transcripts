@@ -1178,7 +1178,7 @@ It's also an awareness that you are able to look at things from a higher perspec
 All right, here comes a hard one for you guys. You ready? Dreams are just garbage of the mind. This is just junk that normally wouldn't link together, but when you are sleeping, your mind is doing what your hard drive is doing when you defrag it. If you think that you are floating from your body, you'd better see a shrink. The paralysis is caused by the body's reaction to dreaming. It happens so you don't hurt yourself while dreaming. All these other reasons are nothing more than New Age crap.
 
 [02:11:06] Jim Fregia:  
-Each his own, after his opinion.
+Each his own. That's his opinion.
 
 [02:11:09] Art Bell:  
 Yes, indeed. That is Dan in Quincy, Illinois. All right, off we go west of the Rockies. You're on the air with the Dream Team. Hello.
