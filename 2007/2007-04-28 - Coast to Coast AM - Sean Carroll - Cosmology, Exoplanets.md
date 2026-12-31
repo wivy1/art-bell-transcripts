@@ -822,7 +822,7 @@ Yeah, that's very possible. I mean, even though we don't know what happened befo
 That's a dismal future.
 
 [01:22:43] Sean Carroll:  
-Well, it may or may not be a dismal future, but that's not our job as scientists to judge that. We have to figure out what the universe is giving us. Now, to be more optimistic, maybe it could be that out of this apparently dead universe, billions and billions of years in the future, there will be very unlikely but eventually inevitable events by which you make baby universes, by which you make new universes. So it's possible that even though our universe will give up the ghost after some time. Other universes will continue on the fight.
+Well, it may or may not be a dismal future, but that's not our job as scientists to judge that. We have to figure out what the universe is giving us. Now, to be more optimistic, maybe it could be that out of this apparently dead universe, billions and billions of years in the future, there will be very unlikely but eventually inevitable events by which you make baby universes, by which you make new universes. So it's possible that even though our universe will give up the ghost after some time, other universes will continue on the fight.
 
 [01:23:20] Art Bell:  
 Well, I'm worried about our planet right now, essentially giving up the ghost. We have so much going on right now, which is so worrisome. And I know that this is not what you study, but with the current reports coming out on the climate, with the bees disappearing, with all of the problems we seem to have on Earth, whether we'll be around long enough to make the discoveries that you hope to make in the next X number of hundreds of years, I'm just very concerned that we'll make it that far.
