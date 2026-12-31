@@ -2282,10 +2282,16 @@ Well, that's a very interesting contention.
 We have a thousand of them. Physics is specific predictions based on numerical models, and that's why I can't wait to get you know. There's a guy out in California who I met. I met his family in the University of Utah, who apparently is so upset with NASA only putting $50,000 into the Podkletnov experiment.
 
 [02:08:31] Art Bell:  
-Yes. The anti-gravity.
+Yes.
+
+[02:08:31] Richard C. Hoagland:  
+The anti-gravity?
+
+[02:08:32] Art Bell:  
+Yes.
 
 [02:08:33] Richard C. Hoagland:  
-Yes. He has put 1 million bucks of his own money into anti-gravity research, and we are supposed to have a conversation this coming week relating to the hyper-dimensional model.
+He has put a million bucks of his own money into anti-gravity research, and we are supposed to have a conversation this coming week relating to the hyper-dimensional model.
 
 [02:08:47] Art Bell:  
 Should be very interesting. Look, I-

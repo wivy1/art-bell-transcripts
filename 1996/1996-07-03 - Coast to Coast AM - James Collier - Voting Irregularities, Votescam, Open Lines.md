@@ -3813,10 +3813,10 @@ All right, sir. Take care. A lot of people got to see it because we knew exactly
 Hello, my God, I'm always on the cutting edge through my whole life. The only time ever got you before was almost at closing time in the morning.
 
 [02:47:06] Art Bell:  
-Well, hi, sir.
+Well, uh, this-
 
-[02:47:08] Caller 36:  
-It's such a delight to talk to you after trying for weeks and weeks-
+[02:47:07] Caller 36:  
+Oh, hi, sir. I- It's such a delight to talk to you after trying for weeks and weeks-
 
 [02:47:12] Art Bell:  
 Mm-hmm. Don't say that.

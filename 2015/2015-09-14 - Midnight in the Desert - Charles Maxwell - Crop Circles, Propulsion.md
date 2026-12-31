@@ -1112,7 +1112,13 @@ Yes, yes.
 Actually, it's available on Netflix right now. It's also on iTunes, Amazon Instant, Hulu, Vudu, on various of those pay systems. And I think that's the easiest way to find it if you do want to give it a try and see what we got up to.
 
 [01:31:55] Art Bell:  
-All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days-
+All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you-
+
+[01:32:04] Charles Maxwell:  
+Thank you, sir.
+
+[01:32:04] Art Bell:  
+All the luck in the world. One of these is going to work out, buddy. One of these days-
 
 [01:32:10] Charles Maxwell:  
 Yeah.
