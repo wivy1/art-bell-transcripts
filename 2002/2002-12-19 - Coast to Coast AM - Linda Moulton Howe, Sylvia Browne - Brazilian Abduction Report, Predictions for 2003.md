@@ -1427,10 +1427,22 @@ Uh-huh.
 She said, "I'm telling you, Ruth is." And of course, the woman died two hours later. The phone rang, and they said Ruth was dead. How do you explain that? I mean, and I could give you story after story, thousands of stories that make your hairs stand up on end. I mean, after a while, you've got to say, "Hey, come on, something's going on here."
 
 [01:52:08] Art Bell:  
-You believe? Many believe it's impossible for any sensible person to walk outside and look into the night sky and not believe there are others. There must be others.
+You believe? Many believe it's impossible for any sensible person to walk outside and look into the night sky and not believe there are others. There must-
+
+[01:52:18] Sylvia Browne:  
+Of course.
+
+[01:52:19] Art Bell:  
+Must be others.
 
 [01:52:21] Sylvia Browne:  
-How egotistical to think we're this little tiny dinky dot on the end of the Milky Way and look up at this myriad of, you know, and say, hey, I'm the only life there is.
+How egotistical to think we're this little tiny dinky dot on the end of the Milky Way and look up at this myriad of-
+
+[01:52:30] Art Bell:  
+Yes.
+
+[01:52:30] Sylvia Browne:  
+You know, and say, hey, I'm the only life there is. How-
 
 [01:52:33] Art Bell:  
 So it's sensible then to believe there are others. You believe they're going to show themselves, don't you?

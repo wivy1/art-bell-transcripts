@@ -632,7 +632,7 @@ Yes, and there was no children. This was like 5 in the morning. This building is
 Oh brother, it's dark in here. Why would a child after death? You know, I guess goes to the nature of what a lot of people think about God, but why would a child be subjected to something that would be scary for it? Or, I'm sure you don't have the answers to this, but these are the questions that I ask as I listen to something like that.
 
 [00:40:40] Brendan Cook:  
-Well, you know, it's interesting that these voices is we a lot of the voices we record are children. I mean, it just surprises us when we listen to them.
+Well, you know, it's interesting with these voices is we- a lot of the voices we record are children. I mean, it just surprises us when we listen to them.
 
 [00:40:51] Art Bell:  
 Oh, all right. Listen, you two, we're coming toward the top of the hour. Stay right where you are, and we'll be right back to you. Electronic voice phenomena. My guests will be with us next hour. Brendan Cook and Barbara McBeath. That's enough to get you up and turn on the lights, huh? A child's voice. It's dark in here. We're doing electronic voice phenomena tonight, and again, if you're curious, these have all been recorded on empty tapes. So there's no chance that what you're hearing was some sort of pre-recorded thing that leaked through. Brand new tapes. So what do you think it is you're hearing? I'm Art Bell, and this is Coast to Coast AM.

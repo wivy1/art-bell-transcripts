@@ -2246,7 +2246,7 @@ Yeah, John Lear, Bill Lear's son.
 Well, I know John. I have a lot of respect for him.
 
 [01:57:16] Art Bell:  
-That's wordy use containers.
+That's word he used, "containers."
 
 [01:57:18] Robert O. Dean:  
 But the point is that I think that that spiritual component is indeed the overriding major issue, and that is why it's so damned delicate. How does government deal with that kind of thing? That's always been something that our theologians would deal with, but now we're going to find that our science and our theological philosophies are going to be coming together, and that's a new world and that's a new beginning.

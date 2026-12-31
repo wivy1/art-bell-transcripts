@@ -398,7 +398,13 @@ Right.
 That is we don't have to lose every civil right that we have.
 
 [00:29:58] Art Bell:  
-Oh, Kathy, Kathy, we don't want to lose any of them. I mean, to lose that while we're, you know, fighting. No, no, no, no, no. We don't want to lose. We don't want to win some battle and lose the war. And the war would be the Constitution. If we lost that, we'd give it up.
+Oh, Kathy.
+
+[00:29:58] Caller 7 (Kathy):  
+Agree with that, you know.
+
+[00:29:59] Art Bell:  
+Kathy, we don't want to lose any of them. I mean, to lose that while we're, you know, fighting. No, no, no, no, no. We don't want to lose. We don't want to win some battle and lose the war. And the war would be the Constitution. If we lost that, we'd give it up.
 
 [00:30:16] Caller 7 (Kathy):  
 Right. No, sir.

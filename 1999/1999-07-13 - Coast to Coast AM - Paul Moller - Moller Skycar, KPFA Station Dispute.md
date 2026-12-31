@@ -1366,7 +1366,13 @@ No, actually, they've come to us and asked us to build unmanned versions of this
 Because you do realize there have been people that have been offed. They have been killed.
 
 [01:13:09] Paul Moller:  
-I've heard that. Yeah, I've heard that.
+I've heard that. Yeah.
+
+[01:13:10] Caller 8:  
+Yeah.
+
+[01:13:10] Paul Moller:  
+I've heard that.
 
 [01:13:10] Caller 8:  
 Yeah. And my second question is: Are you familiar with Nikola Tesla's work?

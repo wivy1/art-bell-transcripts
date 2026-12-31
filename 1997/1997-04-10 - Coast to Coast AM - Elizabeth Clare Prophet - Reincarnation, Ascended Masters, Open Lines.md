@@ -2129,19 +2129,31 @@ Is really premature,
 But it's sexy.
 
 [02:41:19] Caller 24 (Charlie):  
-They're putting frills and fringes on it. I'm surprised how many people out there are eating it up with a big old spoon. I know that's it's terrible.
+Uh-huh. They're putting frills and fringes on it, and-
+
+[02:41:21] Art Bell:  
+I mean-
+
+[02:41:21] Caller 24 (Charlie):  
+You'd be surprised how many of the people out there are eating it up with a big old spoon.
+
+[02:41:24] Art Bell:  
+I know. That's-
+
+[02:41:25] Caller 24 (Charlie):  
+It's terrible.
 
 [02:41:26] Art Bell:  
 I know. Of course, it could be. I mean, it could be.
 
 [02:41:31] Caller 24 (Charlie):  
-Yeah, but it's not a problem.
+Yeah, but until something-
 
 [02:41:31] Art Bell:  
-But I think it is
+But I think it is-
 
 [02:41:32] Caller 24 (Charlie):  
-I'm not sure if one way or the other. Let's wait and hold on to it.
+Comes up one way or the other, let's wait and hold judgment.
 
 [02:41:34] Art Bell:  
 It is not. That's right. That's right. Thank you. It is not the most likely a probability, in my opinion, by far not the most likely. It is the least likely, but it is the sexiest to jump to, to speculate about. Oh my God! I mean, look at this. What is today's date? The 11th of April, right? Now, what is the media really trying to tell us? Let's cut through the bull. They're trying to say that the 19th is coming, the anniversary of Waco, and that we have some wild officer of the U.S. Air Force that has taken an airplane armed with 2,000 pounds worth of bombs, and some sort of terrible terroristic vengeance is going to be visited on the American people in retribution the government for Waco once again. That's cutting through the bull and saying it like it is, right? Well, the most likely possibility is this plane crashed in the mountains. If what people are insisting upon, speculating about, should come true, then God help us. But I certainly would not jump to that as the most likely scenario. A wild card line. You're on the air.

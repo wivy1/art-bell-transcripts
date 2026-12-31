@@ -1187,13 +1187,25 @@ Right, right. And I mean, and some of them were things like you know Manhattan I
 Well, that's already happened, yeah.
 
 [01:57:59] Caller 5 (Anna):  
-Well, you know, but at the time, I never figured where he fit in at all.
+Well, you know, but at the time, I never figured where he fit in at all. And
 
 [01:58:03] Sean David Morton:  
-And was your dream I spoke to him? Was your dream specifically with like you know the prophecy or something you think's going to?
+Well, was your dream-
+
+[01:58:04] Caller 5 (Anna):  
+In the dream I spoke to him, you know, but hey-
+
+[01:58:05] Sean David Morton:  
+Was your dream specifically with like you know the prophecy or something you think's going to-
 
 [01:58:10] Caller 5 (Anna):  
-I don't know. See, it's. I wasn't given like a time or anything.
+I don't know. See, it's-
+
+[01:58:12] Art Bell:  
+All right, listen, I-
+
+[01:58:12] Caller 5 (Anna):  
+I wasn't given like a time or anything.
 
 [01:58:14] Art Bell:  
 All right, listen, both of you, I'm going to have to ask you to hold on. We are at the bottom of the hour, and there has been so much information in this program. So much that if you missed it and you want a tape? You can get one now. It's obviously going to be a four-hour length program, and it is available 24 hours a day, beginning right now by calling 1-800-917-4278. Once again, a copy of this program by calling 1-800-917-4278. We'll be right back. Hey, back now to Sean David Morton. Welcome back, Sean.

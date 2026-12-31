@@ -984,7 +984,19 @@ I have heard this before.
 In your bed, late at night.
 
 [00:30:41] J.C. Webster III:  
-And no, when you're in my bushes, that's why you're taking more time off so you can spend more Sundays out in the bushes. I don't have time to spend every other Sunday chasing you around.
+And no, when you're in my bushes-
+
+[00:30:43] Art Bell:  
+And it thrills you.
+
+[00:30:43] J.C. Webster III:  
+That's why you're taking more time off, is so you can-
+
+[00:30:45] Art Bell:  
+You know it thrills you.
+
+[00:30:45] J.C. Webster III:  
+Spend more Sundays out in the bushes. I don't have time to spend every other Sunday chasing you around.
 
 [00:30:50] Art Bell:  
 Yeah. International line, you're on the air with J.C.

@@ -2201,6 +2201,9 @@ And was telling us stuff and claimed to be a black witch and had us had me you k
 
 And one day he wanted us to go with him that night to a black mass.
 
+[02:13:38] Art Bell:  
+Mm.
+
 [02:13:38] Caller 21:  
 And I was brought up brought Protestant. I didn't wasn't sure what mass was. And my best friend, my roommate, had a test schedule the next day, so she said she wasn't going to go. She had to study and had to get some sleep.
 

@@ -2374,7 +2374,13 @@ Well, it was a fun show.
 But a senator appearing on a TV show, that seems a little odd to me. I mean, there's other people who can go and make fun of them.
 
 [02:41:51] James Oberg:  
-You know, your judgment of what's odd and what's not is something I don't have any confidence in. So you can take that with a grain of salt. I don't have a lot of confidence in your. Now you're saying you said there's a number of people. Astronauts said they saw strange things out there. You offered Ed Mitchell as an example. It turns out Ed Mitchell never claimed to have seen strange things.
+You know, your judgment of what's odd and what's not is something I don't have any confidence in. So you can take that with a grain of salt.
+
+[02:41:57] David B. Sereda:  
+I don't have a lot of confidence in your-
+
+[02:41:58] James Oberg:  
+Now you're saying you said there's a number of people. Astronauts said they saw strange things out there. You offered Ed Mitchell as an example. It turns out Ed Mitchell never claimed to have seen strange things.
 
 [02:42:07] David B. Sereda:  
 No, I've talked to Ed Mitchell about the tether. I've had long conversations with him, and you know he is someone who initially took the side that you're taking, and he had for me he wasn't a very interesting person.

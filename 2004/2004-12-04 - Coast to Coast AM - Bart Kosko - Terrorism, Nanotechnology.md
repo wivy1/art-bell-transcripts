@@ -2074,8 +2074,8 @@ Not necessarily, Art. Some of my best scientific friends, scientists friends, ha
 [02:43:05] Art Bell:  
 Wait a minute. You believe it because some of your scientific friends?
 
-[02:43:08] Bart Kosko:  
-No, no, no, no. I'm just taking the first order of the description of the event, and I'll offer an explanation of it.
+[02:43:07] Bart Kosko:  
+No, no, no, no, no, no. I'm just taking the first order of the description of the event, and I'll offer an explanation of it.
 
 [02:43:13] Art Bell:  
 Okay.

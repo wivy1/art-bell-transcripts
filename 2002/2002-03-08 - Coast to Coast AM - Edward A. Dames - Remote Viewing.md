@@ -1506,10 +1506,16 @@ Okay. The clock has a motor. What I found in my research is that psychokinesis, 
 Ed, oh please don't screw with my clock. I depend on this clock. It's very important. I've got to hit network breaks right on the nose. And if you mess with my clock, you'll mess with my show.
 
 [01:51:20] Edward A. Dames:  
-Okay. Well, how do you have anything else with a motor in it? That's that something that would not be critical to your operations. Air conditioner fan. We don't want to. There won't be any permanent damage.
+Okay. Well, how- Do you have anything else with a motor in it? That's that something that would not be critical to your operations. Air conditioner fan. We don't want to-
+
+[01:51:29] Art Bell:  
+Well-
+
+[01:51:29] Edward A. Dames:  
+There won't be any permanent damage here.
 
 [01:51:31] Art Bell:  
-What is it you intend to do to it?
+What- what is it you intend to do to it?
 
 [01:51:34] Edward A. Dames:  
 I'll tell you when when you tell me.

@@ -659,7 +659,13 @@ That's in Genesis 5.
 Right.
 
 [00:46:08] Kent Hovind:  
-And that boy was 105 when his son was born. And you just go through the Bible and pick out the dates, and you get about 6,000 years.
+And that boy was 105 when his son was born.
+
+[00:46:10] Art Bell:  
+Right.
+
+[00:46:10] Kent Hovind:  
+And you just go through the Bible and pick out the dates, and you get about 6,000 years.
 
 [00:46:15] Art Bell:  
 Huh.

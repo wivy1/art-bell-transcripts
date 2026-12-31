@@ -625,31 +625,34 @@ Yeah, right.
 Yeah. World is full of rules. Even we have them. Only one thought-out prediction. So give us your best. I mean, don't toy around here. We need your very best, and you need to think about this ahead of time. So the USA basketball team wins the gold this year. Coming. Good. West of the Rockies, you're on the air. Hello.
 
 [00:28:43] Caller 9:  
-All right.
+Art?
 
 [00:28:44] Art Bell:  
 Hi.
 
 [00:28:45] Caller 9:  
-Hey. Hi. Okay. I've got two predictions. I've got a scary one, and I've got a groovy one.
+Hey. Hi. Okay. I've got two predictions. I've got a scary one, and I've got a groovy one. Which do you want?
 
 [00:28:49] Art Bell:  
-Which one? One prediction only.
+One prediction only.
 
 [00:28:52] Caller 9:  
 Do you want the happy one or do you want the scary one?
 
+[00:28:56] Art Bell:  
+Um.
+
+[00:28:56] Caller 9:  
+You pick.
+
 [00:28:57] Art Bell:  
-Well, no. I shouldn't have to make that decision. I the prediction that you feel has the most probability of coming true is the one you should give me.
+Well, no. I shouldn't have to make that decision. The prediction that you feel has the most probability of coming true is the one you should give me.
 
 [00:29:07] Caller 9:  
 They're both going to happen.
 
 [00:29:08] Art Bell:  
-Well. Then the one you like the best.
-
-[00:29:12] Caller 9:  
-I refuse to make the choice.
+Well. Then the one you like the best. I refuse to make the choice.
 
 [00:29:15] Caller 9:  
 Okay. Let's see, which one do I like the best? New Mexico, major seismic activity.

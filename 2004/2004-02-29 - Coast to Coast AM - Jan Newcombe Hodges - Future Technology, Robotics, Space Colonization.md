@@ -2959,16 +2959,16 @@ George's ghost shows up every now and then and slaps me.
 I'm really serious about that. It would be a world that today's people really can't even guess at. And
 
 [02:30:07] Jan Newcombe Hodges:  
-Well, everybody wants the every just throwing stuff in their shopping cart and not having to check out.
+Well, everybody wants the every just throwing stuff in their shopping cart and not having to check out, and everybody wants this.
 
 [02:30:13] Art Bell:  
 Well, do you?
 
 [02:30:14] Jan Newcombe Hodges:  
-Well, they have to deal with the rest. Yes.
+Well, they have to deal with the rest of the con-
 
 [02:30:15] Art Bell:  
-Do you imagine this wonderful world of conveniences and everything taken care of, Jan? Or do you imagine this terrible, Orwellian future where every move and even every private move and private everything is known to the people who have the number?
+Yes. Do you imagine this wonderful world of conveniences and everything taken care of, Jan? Or do you imagine this terrible, Orwellian future where every move and even every private move and private everything is known to the people who have the number?
 
 [02:30:36] Jan Newcombe Hodges:  
 It's going to be both. It will.
@@ -3258,25 +3258,43 @@ Hi, am I still connected?
 Oh yes.
 
 [02:44:37] Caller 21:  
-Yeah. Well, you know, of course, the thing is, Mr. Hodges can say with truth that you know he's not the only one. You know, none of these people, like like you know the guy involved in nanotechnology and the you know the gooey stuff or whatever it is that we have to. Yeah, the gray goo. I mean, none of these people is putting the brakes on and saying just because I know I'm smart and I can do this, perhaps I shouldn't. Perhaps I should put my intelligence in some other direction. And but I don't think you know if everybody says well everybody else is doing it then you know then the whole world is hopeless you know and I don't know whether it's going to be possible for people who just refuse to go along with this stuff. I could. I mean, I don't like the technology that we have now. And you know, I'm certainly not going to go to a store that has this stupid stuff. I hate shopping in the first place.
+Yeah. Well, you know, of course, the thing is, Mr. Hodges can say with truth that you know he's not the only one. You know, none of these people, like like you know the guy involved in nanotechnology and the you know the gooey stuff or whatever it is that we have to. Yeah, the gray goo. I mean, none of these people is putting the brakes on and saying just because I know I'm smart and I can do this, perhaps I shouldn't. Perhaps I should put my intelligence in some other direction. And but I don't think you know if everybody says well everybody else is doing it then you know then the whole world is hopeless you know and I don't know whether it's going to be possible for people who just refuse to go along with this stuff. I could. I mean, I don't like the technology that we have now. And you know, I'm certainly not going to go to a store that has-
+
+[02:45:38] Art Bell:  
+Yes.
+
+[02:45:38] Caller 21:  
+This stupid stuff.
+
+[02:45:39] Art Bell:  
+Oh.
+
+[02:45:39] Caller 21:  
+I hate shopping in the first place.
 
 [02:45:40] Art Bell:  
-But you yes, but you will though.
+But you- yes, but you will though.
 
 [02:45:42] Caller 21:  
 No, I won't. I won't.
 
 [02:45:43] Art Bell:  
-You will.
+Well, but you will.
 
 [02:45:44] Caller 21:  
-You know, I'm an ex.
+You know, Art, I'm an ex-
 
 [02:45:45] Art Bell:  
 I say you will.
 
 [02:45:46] Caller 21:  
-I'm an ex-computer programmer from way back. I'm 71. Back to the main, and I don't have a computer.
+Art, I'm an ex-computer programmer from way back.
+
+[02:45:50] Art Bell:  
+Yes.
+
+[02:45:50] Caller 21:  
+I'm 71. Back to the main, and I don't have a computer. I am going to break down.
 
 [02:45:53] Art Bell:  
 I don't care, 71 years of age or not. You'll take that number.

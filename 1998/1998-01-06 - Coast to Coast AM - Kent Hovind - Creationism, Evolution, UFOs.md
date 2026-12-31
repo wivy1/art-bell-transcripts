@@ -884,7 +884,7 @@ They were in the Garden of Eden.
 Oh yeah, they just big. Adam named all the animals. They're just big friendly lizards. All the animals were vegetarian, according to Genesis 1:6. According to Genesis 1:29.
 
 [01:06:34] Art Bell:  
-What about Triceratops Rex? They say was a meat eater.
+What about Tyrannosaurus Rex? They say was a meat eater.
 
 [01:06:37] Kent Hovind:  
 Well, Jurassic Park said that. That was made long after the Garden of Eden was gone. T-Rex indications, like the chlorophyll stains found in their cracks in the enamel in their teeth, and certainly the short arms; he couldn't even reach his head. He couldn't hold anything while he bit into it. In spite of all the Hollywood propaganda, you know, an awful lot of scientists think T-Rex was always a scavenger or a vegetarian.

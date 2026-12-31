@@ -440,7 +440,7 @@ For altering the upper atmospheric wind patterns using plumes of atmospheric par
 I know.
 
 [00:32:32] William Thomas:  
-Now the official.
+Now the official Navy-
 
 [00:32:33] Art Bell:  
 I'm not the ultimate power level expected from HAARP.

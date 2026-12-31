@@ -673,13 +673,13 @@ It was partially effective. The real problem was stabilizing the mirror itself. 
 How good could it be?
 
 [01:18:11] Charles Shults III:  
-Well, if we put large, let's say, rectangular arrays of mirrors that were stabilized with some sort of
+Well, if we put large, let's say, rectangular arrays of mirrors that were stabilized with some sort of structural material, like say a metal frame, and we set them up like Venetian blinds or louvers.
 
-[01:18:17] Art Bell:  
-Structural material, like say a metal
+[01:18:24] Art Bell:  
+Uh-huh.
 
-[01:18:20] Charles Shults III:  
-Frame, and we set them up like Venetian blinds or louvers, we could use a computer to control their aim, where they end up, and how much sun we either aim at the Earth or shut off from the Earth. We could cool areas by blotting out sunlight in some areas, and we could heat areas by adding sunlight to others.
+[01:18:24] Charles Shults III:  
+We could use a computer to control their aim, where they end up, and how much sun we either aim at the Earth or shut off from the Earth. We could cool areas by blotting out sunlight in some areas, and we could heat areas by adding sunlight to others.
 
 [01:18:39] Art Bell:  
 And now, of course, that is tampering with Mother Nature, and there's always the possibility of, I don't know, unintended consequences when you do that sort of thing.
@@ -2214,14 +2214,14 @@ I knew it,
 [02:50:54] Charles Shults III:  
 But you know, you have to maintain some discretion.
 
-[02:51:00] Art Bell:  
-What a place to leave somebody like me!
+[02:51:02] Art Bell:  
+What a place to leave somebody like me! All right, listen-
 
-[02:51:00] Charles Shults III:  
+[02:51:05] Charles Shults III:  
 I'm truly sorry about that.
 
-[02:51:00] Art Bell:  
-Right, it has been a pleasure having you here, it really has, and we're going to do it again.
+[02:51:07] Art Bell:  
+That- right, right. It has been a pleasure having you here, it really has, and we're going to do it again.
 
 [02:51:13] Charles Shults III:  
 Absolutely, my friend.

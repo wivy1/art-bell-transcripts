@@ -1112,7 +1112,7 @@ You know, I have no idea where, or at least who they ask. Okay. And because I've
 Well, right, and that was the nature of the police support yesterday. The president had was, of course, a politically correct chiefs. But it doesn't it doesn't it strain you a bit to imagine that 7 out of 10 people think this is an effective way to get less crime in America?
 
 [01:13:59] Caller 12:  
-Oh yes, it does. It really does strain me. I live in a city about 13,000 people, and I don't know anybody here that's for the ban. You know, of course, that's Wyoming for you, or a state of probably three hundred fifty
+Oh yes, it does. It really does strain me. I live in a city about 13,000 people, and I don't know anybody here that's for the ban. You know, of course, that's Wyoming for you, or a state of probably three hundred and fifty thousand, and-
 
 [01:14:16] Art Bell:  
 I mean, we live in states out here. I heard some governor say it yesterday, where or representative, where a lot of people think the first day of hunting season ought to be a national holiday.

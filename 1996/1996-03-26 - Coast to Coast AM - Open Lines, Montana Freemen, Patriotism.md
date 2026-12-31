@@ -2642,13 +2642,10 @@ Oh, I'm sorry. Yeah, hold on for a second.
 All right.
 
 [02:25:23] Caller 24 (Bob):  
-Go ahead, Jim.
+Go ahead, Jim. Why don't you go ahead there?
 
-[02:25:24] Caller 25 (Jim):  
-Why don't you go ahead?
-
-[02:25:25] Art Bell:  
-Yeah, Jim, go ahead. While he changes.
+[02:25:24] Art Bell:  
+Yeah. Yeah, Jim, go ahead while he changes phones.
 
 [02:25:26] Caller 25 (Jim):  
 Hey, Bob, could you go get some of that funny money so I can pay this phone bill?

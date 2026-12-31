@@ -3506,7 +3506,13 @@ But that's a separate case. A deal was struck.
 And this man, you know darn well, this Rostenkowski, you know that what he did is wrong.
 
 [03:10:27] Caller 47 (Nick the Radical):  
-That doesn't mean he should be taken out of office. The people- Don't you believe the people are the boss? Don't you believe-
+That doesn't mean he should be taken out of office. The people- Don't you believe the people are the boss?
+
+[03:10:32] Caller 48:  
+Thank you very much!
+
+[03:10:34] Caller 47 (Nick the Radical):  
+Don't you believe-
 
 [03:10:35] Caller 48:  
 You know he did something wrong. He should stay.
@@ -3521,7 +3527,13 @@ He should stay in.
 Nobody else.
 
 [03:10:40] Caller 48:  
-That's right. The voters should leave him in. He did something wrong. You know that's what's America. Yeah, that's what the problem with America is. He did something wrong. Leave him in.
+That's right. The voters should leave him in. He did something wrong. You know that's what's America-
+
+[03:10:43] Caller 47 (Nick the Radical):  
+Was it-
+
+[03:10:43] Caller 48:  
+That's what the problem with America is. He did something wrong. Leave him in.
 
 [03:10:47] Caller 47 (Nick the Radical):  
 Was it a high crime or treason that he did?

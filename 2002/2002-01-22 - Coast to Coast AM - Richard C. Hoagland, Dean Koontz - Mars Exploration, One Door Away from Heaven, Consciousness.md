@@ -1457,7 +1457,7 @@ There you go.
 I got two quick. Well, actually, now it's three questions. Do you have any book signings coming up, and where can we find out when and where they are?
 
 [03:04:57] Dean Koontz:  
-I, you know, I'm the. I think I'm the only writer who makes it as soloist has never done a national tour. I never have gone on a book tour, and I occasionally do signings here in California. But I've,
+I, you know, I'm the. I think I'm the only writer who makes the bestseller list has never done a national tour. I never have gone on a book tour, and I occasionally do signings here in California. But I've,
 
 [03:05:09] Art Bell:  
 Wow.

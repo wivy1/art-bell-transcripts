@@ -1371,7 +1371,13 @@ And a lot of them, when I pin them down, and I do it all the time,
 Mm-hmm.
 
 [01:47:04] Art Bell:  
-I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
+I say, "Do you believe in the God, the God of the Bible?"
+
+[01:47:08] Matthew Alper:  
+Mm-hmm.
+
+[01:47:09] Art Bell:  
+Long pause. "No." So a lot of men of hard science...
 
 [01:47:13] Matthew Alper:  
 But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? Most people will be very reluctant to forfeit their soul. To say, "Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.

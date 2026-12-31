@@ -2500,10 +2500,10 @@ Yeah, I have been. I've been listening all along.
 Well, then, ma'am, ma'am, she has her-
 
 [02:41:55] Caller 19:  
-You talk about achieving a certain position. Well, I'll tell you what position they're going to look for her in.
+You talk about achieving a certain position. Well, I'll tell you what position they're going to look for her in. That's not the upstanding position-
 
-[02:41:58] Rosalie Osias:  
-That's- don't even have to defend myself because I know what position I'm in. I own six companies, two law firms. I mean, you know, I don't have to defend what you know my position is.
+[02:42:00] Rosalie Osias:  
+But look, I don't even have to defend myself because I know what position I'm in. I own six companies, two law firms. I mean, you know, I don't have to defend what you know my position is.
 
 [02:42:11] Caller 19:  
 Lady, you're not even going to make the dress code. They have a dress code in a lot of places that you're not even going to walk into.

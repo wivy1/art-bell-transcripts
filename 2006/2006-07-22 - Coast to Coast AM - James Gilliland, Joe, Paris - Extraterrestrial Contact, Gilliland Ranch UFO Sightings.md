@@ -398,10 +398,10 @@ That's right.
 You can only hold it so long. And I, you know, I went through the tunnel that everybody else sees, but mine was a little different. I saw many, many levels, and I was blasting through them, you might say. And I didn't stop to talk. And ended up in this just brilliant golden light, you might say, which was the most loving, joyous, blissful energy you can imagine, and at that point, I'm not sure.
 
 [00:58:36] Art Bell:  
-If I can stop you, when you say you went through many levels,
+Well, when you- If I can stop you, when you say you went through many levels,
 
 [00:58:39] James Gilliland:  
-Yeah.
+Yes.
 
 [00:58:39] Art Bell:  
 Is there any way to describe what you mean by a level? And you were shooting through them. You say, what do you mean by levels?

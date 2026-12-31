@@ -759,7 +759,19 @@ Perhaps so, Doctor. Why do you think we're shooting at them? Do you think we're 
 I think that they, you know, if you wear rose-colored glasses, you see the world in rose-colored way. And I think that if you are if anything you don't fully understand or control is viewed as a priori and until proven otherwise a threat, you will react in that way. And I think this is one of the problems of the vacuum of secrecy. It becomes a rather incestuous and hermetically sealed system.
 
 [00:55:15] Art Bell:  
-But I mean, surely you do agree. They know the military, the government itself knows more about, I guess who what these are and who they are and what their intentions are than we do. In other words, no, I don't believe you don't. You don't think you really don't think so?
+But I mean, surely you do agree. They know the military, the government itself knows more about, I guess who what these are and who they are and what their intentions are than we do. In other words, they have mo-
+
+[00:55:28] Steven M. Greer:  
+No, I don't believe that. In fact-
+
+[00:55:28] Art Bell:  
+You don't? You don't think-
+
+[00:55:29] Steven M. Greer:  
+No.
+
+[00:55:29] Art Bell:  
+You really don't think so?
 
 [00:55:30] Steven M. Greer:  
 No, in fact, I think there are people in the civilian domain. Certainly, people in our team that have worked on this issue, who have a broader and better understanding of this. There's an ambassador from Canada I'm working with who came on one of our expeditions where we train people to attempt contact with these life forms and these spacecraft, who did so on his own up in Canada and had an enormous encounter, and it was interesting because I find that there are people who seem to have an ability to break through to a bigger understanding, a larger and a more complete understanding of this because they're not in these highly compartmented operations that have a very narrow focus or tunnel vision sort of approach. So I wouldn't assume that the premise of your question is correct, and that they would know more. They may have more technical data, but that's different from knowledge, wisdom, or greater understanding of what's going on.

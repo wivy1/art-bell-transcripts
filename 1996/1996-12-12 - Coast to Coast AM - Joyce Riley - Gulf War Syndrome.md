@@ -963,10 +963,16 @@ Something I was said. I do have symptoms. I have muscle pains. I was diagnosed w
 Now that's one of the diagnoses that we're finding most often given to Gulf War veterans. It's a very, very rare disease, and Guillain-Barré is not something to mess around with. Are you being treated by a VA?
 
 [01:40:22] Caller 9 (Ed):  
-No. I went to the VA and I went to the VA in Kansas City, and when I went there the first time, the doctor looked at me and said, "I can check you for tick bites or flea bites." And I'm like, "Well, yeah, thanks."
+No. I went to the VA and I went to the VA in Kansas City, and when I went there the first time, the doctor looked at me and said, "I can check you for tick bites or-"
+
+[01:40:33] Joyce Riley:  
+Yeah.
+
+[01:40:33] Caller 9 (Ed):  
+"Flea bites." And I'm like, "Well, yeah, thanks."
 
 [01:40:36] Joyce Riley:  
-Yeah. Yeah. Please do get in touch with me. Now, hear what he is saying. Art is very important.
+Yeah. Yeah. Please do get in touch with me. Now, here, what he is saying, Art, is very important.
 
 [01:40:40] Art Bell:  
 What does he have?

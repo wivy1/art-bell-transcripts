@@ -311,7 +311,13 @@ And when we actually set them up, we ran into a problem that nobody thought woul
 And that was?
 
 [00:34:55] Caller 4:  
-The broadcast. What about the book in 1969? What was our broadcast capability? Could we actually send an audio and video signal all the way from the moon back to Earth?
+The broadcast.
+
+[00:34:58] Art Bell:  
+What about the book?
+
+[00:34:58] Caller 4:  
+Back in 1969, what was our broadcast capability? Could we actually send an audio and video signal all the way from the moon back to Earth?
 
 [00:35:10] Art Bell:  
 Yeah, we could.

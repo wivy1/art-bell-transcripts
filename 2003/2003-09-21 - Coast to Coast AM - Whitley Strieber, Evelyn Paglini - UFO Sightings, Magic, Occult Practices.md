@@ -2617,7 +2617,16 @@ Yeah, I have a question for Evelyn.
 All right.
 
 [02:39:20] Caller 10:  
-I'm a conscious lightworker. I have been for about three years, and I recently moved away from the area where I had my spiritual awakening, and it seems that I've lost that connection. I was just wondering how to get it back. Well, first of the synchronicities are gone.
+I'm a conscious lightworker. I have been for about three years, and I recently moved away from the area where I had my spiritual awakening, and it seems that I've lost that connection. I was just wondering how to get it back.
+
+[02:39:35] Art Bell:  
+Hmm.
+
+[02:39:36] Evelyn Paglini:  
+Well, first of-
+
+[02:39:37] Caller 10:  
+The synchronicities are gone.
 
 [02:39:39] Evelyn Paglini:  
 Well, have are you into meditation and visualization?

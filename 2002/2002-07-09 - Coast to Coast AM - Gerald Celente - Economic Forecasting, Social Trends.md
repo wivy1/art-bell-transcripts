@@ -2248,10 +2248,10 @@ You know, no, there's nothing to do with it. First of all, I agree with the scen
 Well, Greenspan has gone about as far as he can go.
 
 [02:43:17] Gerald Celente:  
-Oh yeah, that's over. And again,
+Oh yeah, that's over. They- And again, remember the tax cuts-
 
 [02:43:20] Art Bell:  
-Remember the magic. The magic wand is out of juice.
+The magic- the magic wand is out of juice.
 
 [02:43:23] Gerald Celente:  
 Exactly.

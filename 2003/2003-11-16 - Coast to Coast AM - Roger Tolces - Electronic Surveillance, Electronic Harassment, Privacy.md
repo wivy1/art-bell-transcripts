@@ -2175,7 +2175,13 @@ So what I did is, as I wanted to find out, was waking me up. I'm a little bit ne
 That's all right. Just relax. Take a deep breath.
 
 [02:26:33] Caller 12 (Dave):  
-So what I did was, I wanted to find out was waking me up. So I set up a camcorder with the light on me.
+So what I did was, I wanted to find out was waking me up. So I set up a camcorder.
+
+[02:26:39] Art Bell:  
+Right.
+
+[02:26:39] Caller 12 (Dave):  
+With the light on me.
 
 [02:26:41] Art Bell:  
 Sure.

@@ -1535,19 +1535,19 @@ That would be a BayGen radio with a crank. Yes.
 Yeah, yeah, I love it. And some of the people that come, we go out into my lodges and just crank away, you know. And but it doesn't last quite as long as they claim, and so I do it between on commercial times, just to make sure I don't, you know, have it dead when you.
 
 [02:40:13] Art Bell:  
-I see what you're doing.
+I see. Well, you got-
 
 [02:40:13] Red Elk:  
-You get into a hot area and the dang thing dies.
+You get into a hot, hot area and the dang thing dies, you know, so-
 
 [02:40:16] Art Bell:  
-You know, you've got a crank for about 30 seconds.
+You've got to crank for about 30 seconds.
 
 [02:40:20] Red Elk:  
-Yeah, you crank like crazy.
+Yeah, and you crank like crazy, I t-
 
 [02:40:22] Art Bell:  
-I think. Now the earlier models, you may have an early model.
+Now the earlier models, you may have an early model.
 
 [02:40:25] Red Elk:  
 Yeah, yeah.

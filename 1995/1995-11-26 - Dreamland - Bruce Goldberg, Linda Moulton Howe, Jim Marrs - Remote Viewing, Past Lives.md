@@ -1111,7 +1111,7 @@ Yes, oh, yes.
 Just as electronics, just as physics and just as medicine, just as -
 
 [01:13:44] Art Bell:  
-Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
+Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the lady who's called up, said she didn't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
 [01:14:08] Unknown Speaker 1 (recording):  
 Radio that makes a difference. Talk radio.

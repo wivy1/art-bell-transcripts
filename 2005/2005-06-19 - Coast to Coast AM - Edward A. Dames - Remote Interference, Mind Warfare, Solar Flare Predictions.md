@@ -2440,7 +2440,13 @@ All right, we're going to pause here. Many, many more questions. Once again, Maj
 I think it will be a good thing. It will be the first time in probably the last 35 years that this thing that we call the unconscious part of our minds, will finally be looked at anew as something that is important. And when unconscious was first suggested as an entity by the likes of Carl Jung, it was pooh-poohed as well. Since we can't understand it, it probably isn't important.
 
 [02:12:57] Art Bell:  
-Yes, but see, it's getting to the point where, understand it or not, we're beginning to get to where we can prove it.
+Yes.
+
+[02:12:57] Edward A. Dames:  
+But-
+
+[02:12:57] Art Bell:  
+But see, it's getting to the point where, understand it or not, we're beginning to get to where we can prove it.
 
 [02:13:02] Edward A. Dames:  
 In my business, we know that consciousness is just the tip of the iceberg, and that the unconscious has it holds and stores and acts and reacts in ways that far surpass the capacity of conscious awareness. That's what we believe.
@@ -2620,7 +2626,19 @@ Good.
 In regards to you, Mr. Dames, I think going back to California might be a mistake. I'd like to know it with your remote viewing. Have you seen the earthquakes that I saw? That's coming. The potential of North Korea striking California, especially Los Angeles. Do you see any of those events taking place in the very near future?
 
 [02:24:22] Art Bell:  
-All right, the earthquake questions are good, and you think not, huh?
+All right.
+
+[02:24:23] Edward A. Dames:  
+Nope.
+
+[02:24:23] Art Bell:  
+The earthquake questions are good.
+
+[02:24:24] Edward A. Dames:  
+No, answer's no. Answer's no.
+
+[02:24:25] Art Bell:  
+And you think not, huh?
 
 [02:24:26] Edward A. Dames:  
 No, the last show I said that the next real catastrophe, the next danger in terms of natural catastrophes, is the eruption of Mount Tarawera on the North Island of New Zealand.

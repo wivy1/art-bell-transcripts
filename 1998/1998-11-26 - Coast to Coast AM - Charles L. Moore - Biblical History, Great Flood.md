@@ -2642,13 +2642,13 @@ I can't believe that.
 Yeah. Well, anyway-
 
 [02:37:05] Caller 19 (Brian):  
-Reeve, Jane Seymour.
+Christopher Reeves, Jane Seymour.
 
 [02:37:06] Art Bell:  
 That's right.
 
 [02:37:07] Caller 19 (Brian):  
-Outstanding movie.
+That's an outstanding movie.
 
 [02:37:08] Art Bell:  
 That's right. Listen, we don't have a lot of time, so if you have a question-

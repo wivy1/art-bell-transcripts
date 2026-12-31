@@ -1633,10 +1633,16 @@ Oh, oh, hello. Yeah, this is my name's Joe. I'm calling from Pittsburgh. So grea
 Thank you.
 
 [02:26:26] Caller 17 (Joe):  
-Dr. Paglini. You have a great, great program tonight. My question has to do with astral projection. A couple years ago, I started having out-of-body experiences. I had like five or six, like in a one year's time period, and they were very powerful. And I've done some amazing things while I was out of body. But I haven't had a full-blown out-of-body experience in almost a year, and I'm just wondering, Dr. Paglini, if you have any tips or suggestions for so I can,
+Dr. Paglini. You have a great, great program tonight. My question has to do with astral projection. A couple years ago, I started having out-of-body experiences. I had like five or six, like in a one year's time period, and they were very powerful. And I've done some amazing things while I was out of body. But I haven't had a full-blown out-of-body experience in almost a year, and I'm just wondering, Dr. Paglini, if you have any tips or suggestions for- so I can, yeah-
 
 [02:26:55] Evelyn Paglini:  
-Yeah, what have you? What techniques have you been using of late?
+What have you-
+
+[02:26:56] Caller 17 (Joe):  
+Experience this again.
+
+[02:26:56] Evelyn Paglini:  
+What techniques have you been using of late?
 
 [02:27:01] Caller 17 (Joe):  
 Lately, I actually just started a couple new techniques that I decided to focus on. One of them, I've been using a shamanic herb called Salvia divinorum, and I've had some success with that. And I've also been working on something called binaural beats. It's like brain synchronization. If you ever heard of that?

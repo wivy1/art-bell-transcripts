@@ -1655,10 +1655,22 @@ And speaking of bullets, let's for a second find out what you think about the wa
 Well, it certainly was a big issue. You know, I think in the picture, and there's and people have found lots of other ways to make money on the war. So it isn't just the oil. I mean, even they thought. I think they thought they'd make a lot more money on the oil, but they're making money in other ways anyway. And you know, and it's causing a lot of resentment from what I want to hear in the military.
 
 [01:31:48] Art Bell:  
-They are. It seems like we're spending a lot of money on this war. I don't know that there's been much returns.
+They are?
+
+[01:31:49] Jim Bell:  
+Well, in the sense you've got-
+
+[01:31:50] Art Bell:  
+It seems like we're spending a lot of money on this war. I don't know that there's been
+
+[01:31:53] Jim Bell:  
+Well, you got-
+
+[01:31:53] Art Bell:  
+Much returns so far.
 
 [01:31:54] Jim Bell:  
-What I've heard is you. Yeah, no. Well, there's. I mean, like you know, Halliburton, and you know, there's some big companies.
+Well, what I've heard is you g- Yeah, no. Well, there's. I mean, like you know, Halliburton, and you know, there's some big companies.
 
 [01:32:00] Art Bell:  
 Oh, oh, I'm sure. Yes, Halliburton, I'm sure they're doing all right. But, I mean, basically, nationally, we're spending a pretty big chunk of change. Huge, huge, huge. Yeah.

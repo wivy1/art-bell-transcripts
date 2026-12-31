@@ -406,17 +406,17 @@ Sure.
 [00:38:08] Caller 6 (Joe):  
 Okay. First one is, have you ever heard of 2003 to the third power?
 
-[00:38:14] Art Bell:  
-No,
-
-[00:38:15] Caller 6 (Joe):  
-It's as far as the date.
-
 [00:38:17] Art Bell:  
-All right, I see to the power.
+Um, uh, 6,009?
+
+[00:38:20] Caller 6 (Joe):  
+No, it's as far as the date.
+
+[00:38:21] Art Bell:  
+Oh, I see, to the power.
 
 [00:38:22] Caller 6 (Joe):  
-Okay, as far as the date, it came out of like a dream or something. It was really weird. I'm just.
+Okay, as far as the date, it came out of like a dream or something. It was really weird. I'm just asking that-
 
 [00:38:30] Art Bell:  
 What's it supposed to? What do you think it means?

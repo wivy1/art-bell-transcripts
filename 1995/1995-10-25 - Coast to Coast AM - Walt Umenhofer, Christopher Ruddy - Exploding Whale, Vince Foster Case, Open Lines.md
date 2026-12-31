@@ -1998,7 +1998,13 @@ Yeah, on the rich because the rich were getting away with murder under Bush and 
 Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, "I raised your taxes too much."
 
 [02:24:28] Caller 20 (Doctor Democrat):  
-Well, he wants their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you might win once in a while.
+Well, he wants their votes. He's just campaigning American style. I wish you- If you-
+
+[02:24:32] Art Bell:  
+You're so much fun, Doc, you-
+
+[02:24:34] Caller 20 (Doctor Democrat):  
+Learn how to campaign, you might win once in a while.
 
 [02:24:35] Art Bell:  
 All right. Thanks for the call. Ha ha. God, I don't know. I don't know. It's easier talking about flying saucers. Ha know, how can you defend the absolutely indefensible, and yet bravely, Doc comes forward and tries. Absolutely incredible, just absolutely incredible. These people are incredible. They deserve awards. Some sort of award should be given to talk show callers like Doc. Unbelievable. First-time caller line, you are on the air. Hello.

@@ -1163,10 +1163,10 @@ I'm sure they can talk over open phone lines, and in the meantime, the only peop
 So what you're saying is, if they would use simple phrases like that, they couldn't be detected anyway.
 
 [01:56:07] Caller 11:  
-All right. Before when he when Roger asked about all those questions and how you wouldn't mind, let me pose this to you now, a lot of your.
+Right. Now, Art, before, when Roger asked you about all those questions and how you wouldn't mind, let me pose this to you. Now, a lot of your-
 
 [01:56:16] Art Bell:  
-Okay, you've got a telephone that's not working too well. There are you on a portable or something?
+Okay, you've got a telephone that's not working too well there. Are you on a portable or something?
 
 [01:56:21] Caller 11:  
 How's that better?

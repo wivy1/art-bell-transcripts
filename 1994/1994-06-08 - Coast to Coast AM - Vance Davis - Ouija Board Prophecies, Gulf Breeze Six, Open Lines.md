@@ -919,10 +919,10 @@ We felt it had enough reliability on the predictions, on the reliable ones, that
 Yes.
 
 [00:35:24] Vance Davis:  
-And most of us didn't like it, Art. This is saying, you know, they're getting rid of, you know, in our mind and in my mind, they were getting rid of the Constitution, the Bill of Rights, and all this stuff, and basically turning it into a totalitarian.
+And most of us didn't like it, Art. This is saying, you know, they're getting rid of, you know, in our mind and in my mind, they were getting rid of the Constitution, the Bill of Rights, and all this stuff, and basically turning it into a totalitarian state.
 
 [00:35:40] Art Bell:  
-Totalitarian, you know.
+Totalitarian, you know, well-
 
 [00:35:41] Vance Davis:  
 Now this is in the future. This isn't now, but I mean, and you know, this is what we were thinking in 1990. We didn't think these things would occur, and every time one of them does, we're sitting there just shaking our head like we can't believe people are allowing this to happen. You know.

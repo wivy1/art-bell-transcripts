@@ -1370,7 +1370,13 @@ The higher the ASA they can go, the better. Now we've tried as high as 3,200 ASA
 Right?
 
 [01:31:37] Dave Oester:  
-And I believe it was either the 3,200 or the 1,600 that we captured an image in the Liberty Theater. But Sharon also has captured it on ASA 400. We used infrared. We've captured - sometimes we captured on that, but infrared is real difficult to work with and is real difficult to get processed.
+And I believe it was either the 3,200 or the 1,600 that we captured an image in the Liberty Theater. But Sharon also has captured it on ASA 400. We used infrared. We've captured - sometimes we captured on that, but infrared is real difficult to work with.
+
+[01:31:55] Art Bell:  
+Mm-hmm.
+
+[01:31:55] Dave Oester:  
+And is real difficult to get processed.
 
 [01:31:57] Art Bell:  
 All right, let's go back to the phones. I did want to get that cleared up. East of the Rockies, you're on the air with Dave and Sharon. Hi.

@@ -1442,10 +1442,10 @@ Hi.
 really exciting. I just wanted to tell you and thank you for everything you do. My one comment is that I think our collective consciousness that you talk about is so important, especially when so many folks are concentrating on Armageddon. I really think that it's possible to bring something like that about if you you know concentrate on it long enough with enough people. And then my question to you is: Is I was wondering if you've been following the story of the avian flu that hit the chickens in Texas? I was reading something online. I typed in "dying birds Texas" in on Yahoo, and it said in Sulphur Springs, 24,000 chickens had to be destroyed because of the avian flu.
 
 [02:13:09] Art Bell:  
-And
+My God.
 
 [02:13:09] Caller 16 (Diane):  
-I'm just wondering, has if you've heard about that? And
+And I'm just wondering, has- if you've heard about that, and if-
 
 [02:13:13] Art Bell:  
 I have not yet, but I will certainly look into it.

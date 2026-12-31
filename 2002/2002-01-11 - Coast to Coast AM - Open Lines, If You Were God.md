@@ -3480,15 +3480,15 @@ Good morning, Art.
 Good morning, sir. On a cell phone. Speak quickly.
 
 [02:38:46] Caller 56:  
-Yes, I was wanting to know about your buddy that killed the two Bigfoots. If you'd heard anything about that,
-
-[02:38:53] Art Bell:  
-You refer
-
-[02:38:54] Caller 56:  
-Anything.
+Yes, I was wanting to know about your buddy that killed the two Bigfoots. If you'd heard anything about that.
 
 [02:38:55] Art Bell:  
+You refer-
+
+[02:38:55] Caller 56:  
+You heard any updates?
+
+[02:38:56] Art Bell:  
 Yes, you refer to a man named Bugs, and the answer is no. No, no. Bugs' wife said no. There is a standing offer to Bugs when he works it out with his wife, or when circumstances change. God forbid, Mrs. Bugs should leave the world, you know, or whatever might change. There's a standing offer for him to come forward. So, until something happens, something different, then no. Wildcard line, you're on the air. Hello.
 
 [02:39:30] Caller 57:  

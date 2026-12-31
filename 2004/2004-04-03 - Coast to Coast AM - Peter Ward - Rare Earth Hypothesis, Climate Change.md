@@ -1812,7 +1812,19 @@ We may have already started that process.
 Yeah, yeah, I gathered that from the earlier guest, earlier question.
 
 [02:36:58] Peter Ward:  
-If I could answer it, yeah, right. DNA is so complex that no one has been able to build it in a test tube from first elements. But this last year, there has been a breakthrough again. This team in Florida. And when I was a boy, the most popular show on television was hosted by Ronald Reagan. It was called Death Valley Days.
+If I could answer that,
+
+[02:36:59] Caller 13 (Mike):  
+Um-
+
+[02:36:59] Peter Ward:  
+D-N-
+
+[02:37:00] Art Bell:  
+Yeah, go ahead.
+
+[02:37:00] Peter Ward:  
+D-N- DNA is so complex that no one has been able to build it in a test tube from first elements. But this last year, there has been a breakthrough again. This team in Florida. And when I was a boy, the most popular show on television was hosted by Ronald Reagan. It was called Death Valley Days.
 
 [02:37:18] Art Bell:  
 Oh yeah.

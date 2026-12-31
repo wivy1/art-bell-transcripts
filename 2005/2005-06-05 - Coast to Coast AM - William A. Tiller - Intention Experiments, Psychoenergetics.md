@@ -2071,13 +2071,19 @@ This intention-imprinted electrical device, this simple device I talked about.
 In the beginning. Okay.
 
 [02:04:59] William A. Tiller:  
-In the beginning, and basically, for example, when we wanted to condition the laboratory here, I built a new laboratory in Payson when we moved here from Stanford.
+In the beginning, and basically, for example, when we wanted to condition the laboratory here, I built a new laboratory in Payson when-
+
+[02:05:09] Art Bell:  
+Yes.
+
+[02:05:09] William A. Tiller:  
+We moved here from Stanford-
 
 [02:05:11] Art Bell:  
-You did?
+You did one?
 
 [02:05:11] William A. Tiller:  
-In 1998, and the intention that we used was that the laboratory be lifted to a higher electromagnetic gauge symmetry state as high as possible, and to be tuned so that any psychoenergetic experiment conducted in the laboratory would be robustly successful.
+Back in 1998, and the intention that we used was that the laboratory be lifted to a higher electromagnetic gauge symmetry state as high as possible, and to be tuned so that any psychoenergetic experiment conducted in the laboratory would be robustly successful.
 
 [02:05:35] Art Bell:  
 In other words, it was a blast of intent, caller.

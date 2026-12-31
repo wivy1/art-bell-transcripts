@@ -3222,13 +3222,10 @@ Well, when I was a pilot, I flew out of Minneapolis-St. Paul for a number of yea
 You got it. And as a matter of fact, they made a similar change about a year ago in Portland, and everybody sat around scratching their heads about how it could be. Well, that's how far it moved.
 
 [03:14:46] Stewart Best:  
-Yes.
+Yes. This is real.
 
 [03:14:48] Art Bell:  
-This is real. No, this is real.
-
-[03:14:49] Stewart Best:  
-Yes, you bet it is.
+No, this is real. Yes, you bet it is.
 
 [03:14:50] Caller 14 (John):  
 Well, another thing that happens with this is, as for instance, we go to the south, we move closer to the equator. You have the equatorial bulge, like riding on the rides at the fairgrounds, you know. And if you're on the outside, you really get flung around. Well, as we move south, the crust doesn't tend to bow out as much as the water does, and that's why all the maps that show the United States being inundated with water, because we're going further south, and this water is being drawn up higher than it normally is, and of course the parts that are at the equator that move further south toward the South Pole, those will actually rise up out of the ground more. Well, that's also where you get the sinking of Atlantis and the rising of Atlantis kind of thing.

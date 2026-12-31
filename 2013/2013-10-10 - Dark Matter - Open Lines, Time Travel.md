@@ -1752,7 +1752,13 @@ Hi, Art Bell. I got a question for you. Remember earlier this year when a lot of
 Oh, you're kind of breaking up on me a little bit. Earlier in the year, a strange phenomena all over the internet. Something.
 
 [01:47:14] Caller 31:  
-Strange noises from the sky. Art, do you hear anything off that?
+Strange noises from the sky, Art. Do you remember hearing-
+
+[01:47:17] Art Bell:  
+Oh yes.
+
+[01:47:17] Caller 31:  
+Anything off that?
 
 [01:47:18] Art Bell:  
 Yeah, I do. Yes.

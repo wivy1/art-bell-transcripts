@@ -774,7 +774,13 @@ Well, that's a disturbing thought.
 Yeah,
 
 [01:28:38] Art Bell:  
-But for the rest of us visible folk, that man is a reality. All right, we'll continue the discussion now, but let me get a little bit of some of the audience in on this. Line one, you're on the air with Al Bielek.
+But for the rest of us visible folk.
+
+[01:28:40] Al Bielek:  
+That man is a reality.
+
+[01:28:42] Art Bell:  
+All right, we'll continue the discussion now, but let me get a little bit of some of the audience in on this. Line one, you're on the air with Al Bielek.
 
 [01:28:48] Caller 1:  
 Yes, I was listening. I excuse my ignorance of physics, but I thought most of it, some of it, just went over my head. Many people, I'm sure, have the same thing. Is there a way to succinctly describe how you made the ship invisible?

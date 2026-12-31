@@ -166,16 +166,22 @@ So you're watching an attack.
 Kind of, it didn't do anything to the person except
 
 [00:31:54] Art Bell:  
-Maybe it was waiting for them to fall down dead of fright. You know, huh?
+Maybe it was waiting for them to fall down dead of fright. You know?
 
-[00:32:00] Caller 2:  
-And I'm watching it, and this person suddenly throws the flashlight and just runs down the back of the hill. I mean, they were so scared that they even threw the flashlight and just ran down this hill. Well, I'm thinking, okay, and it slowly lifts off the ground as the person leaves, and it's aiming towards me.
+[00:32:01] Caller 2:  
+Uh-huh. And I'm watching it, and this person suddenly throws the flashlight and just runs down the back of the hill.
+
+[00:32:09] Art Bell:  
+Uh-huh.
+
+[00:32:09] Caller 2:  
+I mean, they were so scared that they even threw the flashlight and just ran down this hill. Well, I'm thinking, okay, and it slowly lifts off the ground as the person leaves, and it's aiming towards me.
 
 [00:32:22] Art Bell:  
 Oh my god!
 
-[00:32:24] Caller 2:  
-All I can think is, I shut my eyes and I just kept saying, "I am a blade of grass. I am invisible. I am a blade of grass. I am invisible." And it made about the first touchdown about halfway to me, and I'm squeaking my eyes open every once in a while, and I just started thinking of the music that I had been playing earlier. I had had a really good time and just thinking positive thoughts. I am invisible. I am a blade of grass. Everything's happy, and it turned about halfway. It was in the air, and it just kind of floated back to where it originally started.
+[00:32:23] Caller 2:  
+And all I can think is, I shut my eyes and I just kept saying, "I am a blade of grass. I am invisible. I am a blade of grass. I am invisible." And it made about the first touchdown about halfway to me, and I'm squeaking my eyes open every once in a while, and I just started thinking of the music that I had been playing earlier. I had had a really good time and just thinking positive thoughts. I am invisible. I am a blade of grass. Everything's happy, and it turned about halfway. It was in the air, and it just kind of floated back to where it originally started.
 
 [00:32:58] Art Bell:  
 Lucky girl.

@@ -190,10 +190,16 @@ Well, yes, it does include UPS because there's nowhere to deliver to. Okay. So, 
 Well, you said you've got quite a complete song list. How about if I tell you some of the titles, and these are ones that are picked out, they kind of fit with some of the themes on the show.
 
 [00:23:15] Art Bell:  
-Well, if you want to email it to me, that's a good idea.
+Well, if you want to email it to me, that's fine.
 
 [00:23:17] Caller 5:  
-Okay. Okay. The other thing I wanted to talk about is the pretzel.
+Oh yeah, that's a good idea.
+
+[00:23:18] Art Bell:  
+Yeah, okay.
+
+[00:23:18] Caller 5:  
+Okay. The other thing I wanted to talk about is the pretzel.
 
 [00:23:21] Art Bell:  
 Oh, the pretzel and the Pr-
@@ -283,7 +289,13 @@ Okay, his body was found about a month later.
 Yeah, I think they're calling this an accident, aren't they?
 
 [00:26:14] Caller 6:  
-I live in Memphis. They're trying to call it an accident, right? They are saying that he accidentally fell off that bridge.
+Art, I live in Memphis, Shelby County.
+
+[00:26:16] Art Bell:  
+They're trying to call it an accident, right?
+
+[00:26:19] Caller 6:  
+They are saying that he accidentally fell off that bridge.
 
 [00:26:22] Art Bell:  
 Uh-huh.

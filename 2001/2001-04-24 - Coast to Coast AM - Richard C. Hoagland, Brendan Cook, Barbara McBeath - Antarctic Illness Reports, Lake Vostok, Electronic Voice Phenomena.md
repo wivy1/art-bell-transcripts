@@ -503,7 +503,13 @@ And the locations that we go to, we invite the ghosts that are there to speak wi
 All right. I- but I want to stay for a second on the technical side because this is very important.
 
 [00:36:27] Barbara McBeath:  
-Well, we always use brand-new tapes. Brand new tape over a tape.
+Well, we always use brand-new tapes. We-
+
+[00:36:30] Art Bell:  
+Brand new.
+
+[00:36:30] Barbara McBeath:  
+...retape over a tape.
 
 [00:36:31] Art Bell:  
 That's very important. You never tape over any tape. All the tapes you use are brand new.

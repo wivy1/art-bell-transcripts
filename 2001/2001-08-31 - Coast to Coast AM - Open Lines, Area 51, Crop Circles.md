@@ -1024,7 +1024,13 @@ No, I don't.
 And Raven is a sort of a just nickname, right?
 
 [01:00:55] Caller 15 (Raven):  
-No, it's a codename. I was, of course. I was on Area 51 in 1958 from the inception.
+No, it's a codename. I was-
+
+[01:00:58] Art Bell:  
+Code- of course.
+
+[01:01:00] Caller 15 (Raven):  
+I was on Area 51 in 1958 from the inception.
 
 [01:01:11] Art Bell:  
 From the beginning of Area 51, you worked there.

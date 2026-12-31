@@ -1244,10 +1244,16 @@ Well, what you described sounded like an apparition to me.
 Yeah, I mean, very well could have been people. People tend to think that the houses that they're stuck in houses, and they're not. We have kind of stories and cases, even of apparitions, kind of like wandering throughout a neighborhood until somebody could see them, and it may just be that this person, whoever was walking around or moving around through your house at that moment, just did not have a good signal. You were was not putting out a good enough signal for you to see who they were. The kind of effect in the air, almost like a heat effect off the road, is that kind of what you're talking about?
 
 [01:39:20] Art Bell:  
-Right. Yeah, I'm sorry, he's not here, but yes.
+Right.
+
+[01:39:21] Loyd Auerbach:  
+Yeah, I'm-
+
+[01:39:21] Art Bell:  
+I'm sorry, he's not here, but yes.
 
 [01:39:22] Loyd Auerbach:  
-Not here, but yeah, I'm assuming that's what he's talking about. That's something that people have reported with apparitions, and sometimes if they do stick around, then people do eventually learn to see them and actually can see them kind of fully.
+He's not here, but yeah, I'm assuming that's what he's talking about. That's something that people have reported with apparitions, and sometimes if they do stick around, then people do eventually learn to see them and actually can see them kind of fully.
 
 [01:39:34] Art Bell:  
 I don't know if that's a talent I want to acquire at all.

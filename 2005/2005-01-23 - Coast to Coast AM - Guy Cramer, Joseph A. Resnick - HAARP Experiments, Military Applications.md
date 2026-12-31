@@ -2803,7 +2803,13 @@ I think drawing wouldn't be possible. This is radio.
 Well, the best way go to best thing to do go the internet.
 
 [02:37:25] Art Bell:  
-Look it all up. Can you give us a audio description of what a phased array is?
+Oh.
+
+[02:37:25] Joseph A. Resnick:  
+Look it all up.
+
+[02:37:26] Art Bell:  
+Can you give us a audio description of what a phased array is?
 
 [02:37:31] Joseph A. Resnick:  
 Yes, I can.

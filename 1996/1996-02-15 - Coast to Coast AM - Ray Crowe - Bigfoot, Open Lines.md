@@ -1919,16 +1919,22 @@ Ah, okay, but
 And and sir, so far the president's veto or threats of it have managed to keep the larger parts of the what's called the Republican Revolution by Mr. Gingrich and others stopped.
 
 [02:30:37] Caller 20 (Mike):  
-I understand that.
+I understand that, 'cause they don't have enough power to override-
 
 [02:30:39] Art Bell:  
-Do you understand that? Then then then then it's not trivial.
+Do you understand that? Do you- Well, then it's not trivial.
 
 [02:30:43] Caller 20 (Mike):  
 Okay, I'm not saying it's not trivial, but the president, as you know it, actually is a figurehead, right?
 
 [02:30:50] Art Bell:  
-No, wrong. I mean, perhaps the greatest power that a president had has is that of the bully pulpit, getting out there and talking.
+No. Wrong.
+
+[02:30:51] Caller 20 (Mike):  
+Oh, well-
+
+[02:30:52] Art Bell:  
+I mean, perhaps the greatest power that a president had- has is that of the bully pulpit, getting out there and talking.
 
 [02:30:59] Caller 20 (Mike):  
 Right. Well,

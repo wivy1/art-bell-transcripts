@@ -328,7 +328,19 @@ Robert, you were about to say something?
 Yes. Also, the atmosphere surrounding the whole situation was different. The air became very dense, and it was at first very hard for Jonathan to even move. The other thing was the creature let out a screech, which you could see. Again, you could see the air bubbling around it as it did this
 
 [00:19:31] Jonathan Reed:  
-It was almost like it was visual, like the sound became visual, almost like you see mirages of heat evaporating off a surface in the sun.
+It was almost like it was visual.
+
+[00:19:34] Art Bell:  
+Hmm.
+
+[00:19:34] Jonathan Reed:  
+Like the sound became visual, almost like you see mirages of heat
+
+[00:19:41] Art Bell:  
+Sure.
+
+[00:19:41] Jonathan Reed:  
+Evaporating off a surface in the sun.
 
 [00:19:43] Art Bell:  
 Right.

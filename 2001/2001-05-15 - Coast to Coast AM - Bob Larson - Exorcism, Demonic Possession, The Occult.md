@@ -740,7 +740,13 @@ Here's an odd question. Odd question. Dave in Davenport, Iowa asks, "Art, could 
 Actually, there are people who do want their demons. They do like their demons because these people are dysfunctional in some area of life, and the demon facilitates some process in them that they are frightened of being without, and so they like to have that thing because it does do things and get quite explicit. I don't know what he means by love, but there are people who have sexual relationships with demons, and they love to love a demon.
 
 [01:05:13] Art Bell:  
-That's really odd. All right, here's another one. This would be, is it Kevin, or Kevia? I'm I can't in Arlington. Does that make sense? Do you know which one it is?
+That's really odd. All right, here's another one. This would be, is it Kevin, or Kevia? I'm- I can't- in Arlington.
+
+[01:05:23] Bob Larson:  
+Mm-hmm.
+
+[01:05:23] Art Bell:  
+Does that make sense to you? Do you know which one it is?
 
 [01:05:26] Bob Larson:  
 Yes, you're talking about the exer. Oh, absolutely.

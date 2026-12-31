@@ -1704,10 +1704,10 @@ Yeah, I mean, and what's happening right now in Israel, and it's in Saved by the
 Right.
 
 [01:41:09] Dannion Brinkley:  
-So, if I had made it up in 1992, it would still be the most wondrous stuff in the world about the peace accords, the Oslo peace accord, and then the Wye River peace accord. I talk about two peace accords that would be signed. What would be happening in Israel right now? The Palestinian issue. That now they will come and there'll be a after this big deal over Jerusalem that there would be a place where it would come that that as this Jerusalem issue is to be settled, what will happen? And it's about a police force that'll come and see what people can look at right now. Is buy that book and look at page, look at box four and five. And remember, I've been saying this for 25 years, and I say the time frames and the places when it'll be. And the accuracy of it is is that they know where we are over there. After 12 of these boxes and watching them, it's. I've always thought, to me personally, Art, it was me being trapped. I predicted Chernobyl. I predicted. Yeah, all of those
+So, if I had made it up in 1992, it would still be the most wondrous stuff in the world about the peace accords, the Oslo peace accord, and then the Wye River peace accord. I talk about two peace accords that would be signed. What would be happening in Israel right now? The Palestinian issue. That now they will come and there'll be a after this big deal over Jerusalem that there would be a place where it would come that that as this Jerusalem issue is to be settled, what will happen? And it's about a police force that'll come and see what people can look at right now. Is buy that book and look at page, look at box four and five. And remember, I've been saying this for 25 years, and I say the time frames and the places when it'll be. And the accuracy of it is is that they know where we are over there. After 12 of these boxes and watching them, it's. I've always thought, to me personally, Art, it was me being trapped. I predicted Chernobyl. I predicted, um, uh, nuclear waste.
 
-[01:42:14] Art Bell:  
-For all of those that are sitting out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
+[01:42:13] Art Bell:  
+Ah, yeah, all of those- for all of those that are sitting out there saying, "Oh, come on," it's in the book. Sorry, go ahead, Dan.
 
 [01:42:19] Dannion Brinkley:  
 Next 25 years of it, you know-
