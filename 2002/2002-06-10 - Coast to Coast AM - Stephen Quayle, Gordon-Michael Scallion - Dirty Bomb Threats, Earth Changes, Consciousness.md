@@ -1547,7 +1547,13 @@ Oh, I'm here in Phoenix. This is Dave.
 Okay.
 
 [02:46:11] Caller 3 (Dave):  
-Yeah, I wanted to know, Gordon, if how you thought. Well, that Art read Arafat's statement earlier this hour, this half hour, last hour. Said I was it was going to the kind of the retaliation was going to shake the fire into something that's going to shape the world, and was that going to follow Iran's?
+Yeah, I wanted to know, Gordon, if how you thought. Well, that Art read Arafat's statement earlier this hour, this half hour, last hour. Said I was it was going to the kind of the retaliation was going to-
+
+[02:46:27] Art Bell:  
+Shake the world.
+
+[02:46:27] Caller 3 (Dave):  
+transpire into something that's going to shape the world, and was that going to follow Iran's?
 
 [02:46:32] Gordon-Michael Scallion:  
 Yeah, that's not going to happen.

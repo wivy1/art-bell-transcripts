@@ -1250,7 +1250,13 @@ Well, I'm sorry, it's not a religion.
 Okay, so what's happening? What is the process here? Why would you get these deep emotional remembrances and clearings? And I mean, this sounds like a psychologist's dream. Just build this into the dream couch, you know.
 
 [01:02:18] James V. Hardt:  
-And this is why. Well, at one point when I was a grad student doing research for my dissertation, I recruited a bunch of students from San Francisco State and selected the most 10% disturbed and the least 10% disturbed. And then I trained them, and then I gave them, you know, MMPIs, which is the Minnesota Multiphasic Personality Inventory, and other personality tests. I had these scored the before and after, and I took them to Maureen O'Sullivan, who was a clinical psychologist working with patients on the locked wards at Langley Porter, part of UCSF. And she could not believe it. She was astonished. She said, "What did you do to these people? I've never seen people so disturbed Look so healthy afterwards. What are you doing?"
+And this is why. Well, at one point when I was a grad student doing research for my dissertation, I recruited a bunch of students from San Francisco State and selected the most 10% disturbed and the least 10% disturbed. And then I trained them, and then I gave them, you know, MMPIs, which is the Minnesota Multiphasic Personality Inventory, and other personality tests. I had these scored the before and after.
+
+[01:02:45] Art Bell:  
+Yes.
+
+[01:02:45] James V. Hardt:  
+And I took them to Maureen O'Sullivan, who was a clinical psychologist working with patients on the locked wards at Langley Porter, part of UCSF. And she could not believe it. She was astonished. She said, "What did you do to these people? I've never seen people so disturbed Look so healthy afterwards. What are you doing?"
 
 [01:03:04] Art Bell:  
 And I'm sure you explained.

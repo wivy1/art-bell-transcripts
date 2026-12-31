@@ -419,13 +419,19 @@ I'm glad you were there.
 Yeah, I really enjoyed it.
 
 [00:41:05] Caller 5:  
-Yeah, it was good. Yeah, it was good. A question for your guest Sean David Morton.
+Yeah, it was good.
 
-[00:41:13] Art Bell:  
-Yes, sir.
+[00:41:05] Art Bell:  
+I didn't mind. Yeah.
 
-[00:41:15] Caller 5:  
-You know, the fellow you had on the other night jokingly said that he referred to him as a false prophet.
+[00:41:06] Caller 5:  
+It was good. A question for your guest-
+
+[00:41:12] Art Bell:  
+Sean David Morton.
+
+[00:41:13] Caller 5:  
+Yes, sir. You know, the fellow you had on the other night jokingly said that he referred to him as a false prophet.
 
 [00:41:21] Art Bell:  
 Oh, now I don't know. You're referring to Stan Deyo, and Stan said something very interesting.

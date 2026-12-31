@@ -2784,10 +2784,10 @@ Yes, Logan.
 I am calling. I've actually been like what they call physically dead or coded out as they call it.
 
 [02:42:54] Art Bell:  
-How so? You in other words, physiologically flatlined.
+How so? You- In other words, physiologically-
 
 [02:42:58] Caller 17 (Logan):  
-I flatlined.
+I flatlined. I flatlined.
 
 [02:42:59] Art Bell:  
 You flatlined from what?

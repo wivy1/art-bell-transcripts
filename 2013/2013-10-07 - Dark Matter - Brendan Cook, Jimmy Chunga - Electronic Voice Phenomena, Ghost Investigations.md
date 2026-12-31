@@ -2807,10 +2807,10 @@ I record music and record voices for a living. So I wanted to ask Your guests, h
 Well, you know, Eddie, this is Chunga. It's Jimmy. I'm I also am in music production. That's what I do. That's kind of my day job. And you know, my answer. Brendan may certainly have a different answer. My answer is I don't know. That's why it's called a phenomenon. Is because we have absolutely no clue as to why the echoes and the sound reverberations can be picked up other than they're just speaking at a frequency that our human ear can't hear,
 
 [02:51:46] Brendan Cook:  
-And that's the thing. I mean, we've said this for years. We don't know. Again, it's a phenomenon. It's to explain, especially in the mausoleum, because it has that the high marble walls and the
+And that's the thing. I mean, we've said this for years. We don't know. Again, it's a phenomenon. It's to explain, especially in the mausoleum, because it has that-
 
-[02:52:02] Jimmy Chunga:  
-cathedral-like, you know.
+[02:52:01] Jimmy Chunga:  
+The high marble walls and the cathedral-like, you know.
 
 [02:52:04] Art Bell:  
 Yeah, but you know that implies, though, that it was actual audio, that it was actually reverberating off the walls,

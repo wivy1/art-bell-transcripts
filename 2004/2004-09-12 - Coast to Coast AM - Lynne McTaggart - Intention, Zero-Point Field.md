@@ -151,7 +151,25 @@ Did your uncle confirm the size of the stones? You know that it would have been 
 Oh yeah, they were just so large that there would only be one stone on this flatbed truck. And my uncle's name, if I can give it, was
 
 [00:15:20] Art Bell:  
-No, no, I'd rather you don't do that. Okay, all right, that's quite all right. I believe you. I just it's an amazing story, and I wish there was more you could tell me about how. It's
+No, no, I'd rather you-
+
+[00:15:21] Caller 2:  
+Okay.
+
+[00:15:22] Art Bell:  
+Don't do that.
+
+[00:15:22] Caller 2:  
+Okay.
+
+[00:15:23] Art Bell:  
+All right, that's quite all right.
+
+[00:15:24] Caller 2:  
+He was-
+
+[00:15:24] Art Bell:  
+I believe you. I just it's an amazing story, and I wish there was more you could tell me about how. It's
 
 [00:15:31] Caller 2:  
 I was born and raised there at Homestead, and I've played all over that thing when I was a kid. But it's just a little bit of trivia there that I know for a fact that it was moved one stone at a time.

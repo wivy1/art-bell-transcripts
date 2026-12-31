@@ -731,7 +731,13 @@ Well, that's interesting.
 Yeah,
 
 [01:14:39] Greg Long:  
-You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the trees.
+You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them.
+
+[01:14:44] Art Bell:  
+Yes.
+
+[01:14:44] Greg Long:  
+As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the trees.
 
 So there seems to be some compelling connection between balls of light and aliens, if you will, or the abduction scenario, what have you.
 

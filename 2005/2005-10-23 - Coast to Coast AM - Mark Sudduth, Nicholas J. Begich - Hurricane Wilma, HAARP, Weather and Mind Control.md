@@ -329,7 +329,13 @@ Right now, here in Fort Lauderdale, everything is very, very calm. It's the calm
 That's right. So that means that conceivably, your area and Miami-Dade north could see 100-mile-an-hour winds.
 
 [00:36:43] Caller 3 (Larry):  
-Well, 115 is what it's at right now, and like you said before, a lot of people think when it hits land it diminishes, but the Everglades is basically warm water which can help fuel it. But there's two caveats that we have are two good things. One is it's moving very fast. They said that unlike some other storms, it'll move off the coast very rapidly. They expect it to maybe increase to 20 miles an hour in its movement. And the second thing is, if we lose power and we seem to always lose power, it won't have that horrible hot weather afterwards. They're predicting the low temperatures, and for us, it's low up to or down to 50 degrees by tomorrow night. So if we do lose power, we won't be baking. Yeah, because a lot of people have these aluminum shutters on, and you're like a baked potato with this aluminum, you know, surrounding the house, which I put up today.
+Well, 115 is what it's at right now, and like you said before, a lot of people think when it hits land it diminishes, but the Everglades is basically warm water which can help fuel it. But there's two caveats that we have are two good things. One is it's moving very fast. They said that unlike some other storms, it'll move off the coast very rapidly. They expect it to maybe increase to 20 miles an hour in its movement. And the second thing is, if we lose power and we seem to always lose power, it won't have that horrible hot weather afterwards. They're predicting the low temperatures, and for us, it's low up to or down to 50 degrees by tomorrow night. So if we do lose power, we won't be baking.
+
+[00:37:24] Art Bell:  
+Yeah.
+
+[00:37:24] Caller 3 (Larry):  
+Because a lot of people have these aluminum shutters on, and you're like a baked potato with this aluminum, you know, surrounding the house, which I put up today.
 
 [00:37:33] Art Bell:  
 Even so, sir, just a few minutes of 100-mile-an-hour-plus winds - that's going to do all kinds of damage. I mean, even if it's not sitting on you, sustained 5, 10, 15, 20 minutes of 100 miles an hour, and there's serious damage.

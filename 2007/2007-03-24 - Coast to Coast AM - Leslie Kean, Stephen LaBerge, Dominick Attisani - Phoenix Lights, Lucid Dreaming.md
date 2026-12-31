@@ -1494,7 +1494,13 @@ Well, I'm a widow, so I sleep when I feel like it, and I wake up when I feel lik
 Right. Well, I'd say that one of the most important things is to get a lot of sleep if you want to work on lucid dreaming. Now, it so happens that adolescents seem to be the ones who have the easiest time at dream sleep, and we think it has a lot to do with peaking of melatonin and other neurotransmitters. There are supplements that can be taken, but I wouldn't advise taking them until you've tried actually working at trying to remember your dreams. I'm pretty sure you're in REM sleep. Everybody is every night, unless they have a real sleep malady. If, in fact, you have a abnormal sleep pattern and therefore be diagnosed as having a sleep sickness. You see a doctor and work on that problem first. But generally speaking, in the morning, for most people who go to bed around eleven o'clock, if you get up at 6:30 or seven, with the intention then of going back to sleep a little later on, you can generally catch the last REM cycle. That's the most productive one if you want to practice lucid dreaming.
 
 [02:30:08] Caller 6 (Pat):  
-Well, I mean, I have lucid dreamed before. I mean, that you know, but no,
+Well, I mean, I have lucid dreamed before. I mean, that-
+
+[02:30:11] Dominick Attisani:  
+Right.
+
+[02:30:12] Caller 6 (Pat):  
+You know, but no,
 
 [02:30:13] Art Bell:  
 She's just saying her sleep patterns have changed, so she's now heavily sleeping.

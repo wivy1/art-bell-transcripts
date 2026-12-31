@@ -401,7 +401,7 @@ MindSpring.
 Okay.
 
 [00:34:37] Caller 3 (Diana):  
-Anyway, my son was born and they paid him. And
+Anyway, my son was born and they saved him. And
 
 [00:34:41] Art Bell:  
 All right. Rather than continuing the story now, get hold of me and we'll arrange something more. Okay.

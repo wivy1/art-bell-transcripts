@@ -1243,10 +1243,16 @@ Yeah, I would just like to ask you, yes, with reincarnation, how do you know how
 I didn't get. What was the first question?
 
 [02:39:24] Caller 4:  
-How many? How many souls? How do you know how many souls exist? Is there a unlimited? Is there an unlimited? 10 million souls.
+How many? How many souls? How do you know how many souls exist?
 
-[02:39:32] Art Bell:  
-Yes. Is there an unlimited number of souls, Maurice?
+[02:39:29] Art Bell:  
+Is there a- unlimited? Is there an un-
+
+[02:39:31] Caller 4:  
+10 million souls.
+
+[02:39:31] Art Bell:  
+Okay. Yes. Is there an unlimited number of souls, Maurice?
 
 [02:39:35] Maurice Cotterell:  
 Well, of course, because you can divide anything as many times as you like, and we're talking about electromagnetic energy. If you imagine a bubble of voltage energy, you can keep on chopping it in half with an knife forever and ever.

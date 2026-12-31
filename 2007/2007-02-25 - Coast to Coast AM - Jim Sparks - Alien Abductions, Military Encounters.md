@@ -743,7 +743,13 @@ And it's us. You know, it's clearly it was us. Now, what made that whole thing a
 You mean, you're a sort of half memory?
 
 [01:51:37] Jim Sparks:  
-I'm here. In other words, they pull. They were able to pull me from my living room to another state in another part of the country, so they succeeded. So they were elated by it, and then they're telling me, "Congratulations, we did it! Congratulations!" Now, I'm not fully mobile at this point, and I'm looking at faces that look familiar. They're elated by the fact it worked, and then they did the reverse to bring me back. So they were able to pull this individual from my living room to a facility, God knows where.
+I'm here. In other words, they pull. They were able to pull me from my living room-
+
+[01:51:42] Art Bell:  
+Got it. Got-
+
+[01:51:43] Jim Sparks:  
+To another state in another part of the country, so they succeeded. So they were elated by it, and then they're telling me, "Congratulations, we did it! Congratulations!" Now, I'm not fully mobile at this point, and I'm looking at faces that look familiar. They're elated by the fact it worked, and then they did the reverse to bring me back. So they were able to pull this individual from my living room to a facility, God knows where.
 
 [01:52:09] Art Bell:  
 Jim, let me ask you this: you know, with what you just told me, with memory, for example, of faces, knowing these people, for example, if you were to see them again today, you would probably say, "I know you."

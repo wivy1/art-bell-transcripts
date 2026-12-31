@@ -2859,8 +2859,8 @@ Yes.
 [02:46:48] Caller 27 (Brian):  
 I was wondering. Well, geez, nature kind of finds its way all the time, so I was kind of wondering if even the most minute polar shift or an incredible like climatal electrical storm might have an effect on even just one of because I understand
 
-[02:47:08] Art Bell:  
-Have an effect on what
+[02:47:07] Art Bell:  
+On what? Have an effect on what?
 
 [02:47:10] Caller 27 (Brian):  
 On one of these little nanobytes, because I understand that it's going to take millions to basically do what everyone has said it's going to do, and they're always going to be grouped. So even if one has a flaw, what's going to happen with the rest of them?

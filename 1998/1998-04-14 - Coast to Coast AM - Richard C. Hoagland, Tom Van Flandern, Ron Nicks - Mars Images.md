@@ -1880,7 +1880,7 @@ Now-
 Anything quick, caller?
 
 [02:41:19] Caller 11 (Dane):  
-One thing I want to say. I was. I had listened to the speech Clinton had gave about race relations, and it just coincides with to me what every everything that's been going on tonight. You know, it's time to go to petty stuff that's going on around here.
+One thing I want to say. I was. I had listened to the speech Clinton had gave about race relations, and it just coincides with to me what every everything that's been going on tonight. You know, it's time to go to petty stuff that's going on around here. We need to come together.
 
 [02:41:34] Richard C. Hoagland:  
 You know, I'm really glad you brought that up because if you imagine, and this of course puts together Ronald Reagan and Bill Clinton. If you imagine that, if this really is pursued, and we get a measure of the human species against what's out there,

@@ -1749,7 +1749,19 @@ I know it gets forwarded around the planet. By the way, if somebody wants to get
 All they have to do is go to the website. The website is `www.caus` - that's Citizens Against UFO Secrecy - .org, and scroll down a little bit, and you'll come to CAUS updates, and it's free. There's no charge.
 
 [01:52:58] Art Bell:  
-All right, that's excellent. And look, everybody, we've got a link on my site right now. Just scroll down, go to my site as you normally do, and scroll down to Peter Gersten's name and click on the link, and you'll be on the CAUS site. And then I guess you leave your name, your email address, that kind of thing, and they will get the daily updates, correct?
+All right, that's excellent. And look, everybody, we've got a link on my site right now. Just scroll down.
+
+[01:53:03] Peter Gersten:  
+Right.
+
+[01:53:04] Art Bell:  
+Go to my site as you normally do,
+
+[01:53:05] Peter Gersten:  
+That's all they have to do.
+
+[01:53:06] Art Bell:  
+And scroll down to Peter Gersten's name and click on the link, and you'll be on the CAUS site. And then I guess you leave your name, your email address, that kind of thing, and they will get the daily updates, correct?
 
 [01:53:18] Peter Gersten:  
 Daily update. They can unsubscribe at any time they want. They can delete. They can do anything with it. There's no charge, and they are even free to criticize me. And let me just suggest to the people that are listening that they should go to your site. This is my suggestion. All right, they can do what they want, but I would suggest they go to your site at least once a day to see what's going on. Richard's site at `enterprise.com`,

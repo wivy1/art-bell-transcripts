@@ -220,7 +220,13 @@ Thank you.
 Yeah, we've got to really say that, huh? Because there, you get enough thousands or tens of thousands, hundreds of thousands of people. You say something like this, and somebody's going to take that nail and give it a try.
 
 [00:28:18] Todd Robbins:  
-Yeah, you know, to a certain degree, I that you know the. But on the other, the flip side of it is, I don't want anyone to give this a try that doesn't know what they're doing. If they're really interested, they need to search out some sources, and there are a number- we can get into those later where they can look. If they're really seriously interested, but just there's no flail factor in any of this stuff that I do when it comes to the old sideshow skills. You do it wrong, you end up hurting yourself, and everyone that does for any extended period of time does end up hurting themselves to some degree. But hopefully, if they have learned properly, it diminishes the danger and the risk. You can't completely eliminate it, but you can diminish it. But you have to know what you're doing.
+Yeah, you know, to a certain degree, I that you know the. But on the other, the flip side of it is, I don't want anyone to give this a try that doesn't know what they're doing. If they're really interested, they need to search out some sources, and there are a number- we can get into those later where they can look. If they're really seriously interested, but just there's no flail factor in any of this stuff that I do when it comes to the old sideshow skills. You do it wrong, you end up hurting yourself,
+
+[00:28:51] Art Bell:  
+Hm.
+
+[00:28:51] Todd Robbins:  
+And everyone that does for any extended period of time does end up hurting themselves to some degree. But hopefully, if they have learned properly, it diminishes the danger and the risk. You can't completely eliminate it, but you can diminish it. But you have to know what you're doing.
 
 [00:29:11] Art Bell:  
 Okay, right. Well, the craziness. So what I asked you before the break was: Is there any real magic? Now, I investigate the paranormal, every aspect of it you can imagine. I have come to believe that a great deal of it is true, and some of it's baloney. But if I ask you about magic, have you ever encountered real magic?

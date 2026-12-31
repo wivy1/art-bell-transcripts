@@ -3745,7 +3745,13 @@ Gotcha.
 So he didn't-he didn't surprise me one damn bit. But I was so pleased to hear, and I said, "Well, you know, you guys." He said, "Oh no," he said, "Strict orders. Definitely, we did not shoot him. We're not supposed to talk about it." He said, "You don't know who I am, right?"
 
 [03:24:25] Art Bell:  
-Remarkable. Greg in California doesn't specify where. Ask, are we please ask Mr. Morgan what the average lifespan of a Bigfoot is?
+Remarkable.
+
+[03:24:26] Robert W. Morgan:  
+Yeah.
+
+[03:24:27] Art Bell:  
+Greg in California doesn't specify where. Ask, are we please ask Mr. Morgan what the average lifespan of a Bigfoot is?
 
 [03:24:36] Robert W. Morgan:  
 I have no idea.
