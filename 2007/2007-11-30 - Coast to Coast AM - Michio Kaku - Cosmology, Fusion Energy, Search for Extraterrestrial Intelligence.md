@@ -1709,7 +1709,13 @@ Thank you, Mr. Bell.
 Sure.
 
 [02:30:18] Caller 12 (David Kagan):  
-Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy based via high intensity microwaves to Earth-
+Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy-
+
+[02:30:42] Art Bell:  
+Ah.
+
+[02:30:42] Caller 12 (David Kagan):  
+Based via high intensity microwaves to Earth-
 
 [02:30:45] Art Bell:  
 Uh-huh.
@@ -1721,7 +1727,13 @@ Called Sunstroke.
 Right, David Kagan.
 
 [02:30:48] Caller 12 (David Kagan):  
-Oh, Mister Bell, what a good memory! Look, super congratulations for Asia.
+Oh, Mister Bell, what a gr-
+
+[02:30:50] Art Bell:  
+Good memory.
+
+[02:30:51] Caller 12 (David Kagan):  
+Pleasure! Look, super congratulations for Asia.
 
 [02:30:54] Art Bell:  
 Thank you. Anyway, your question?

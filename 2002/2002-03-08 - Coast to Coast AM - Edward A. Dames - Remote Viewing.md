@@ -173,7 +173,7 @@ Oh, it should be done because I know I many years ago I had a personal experienc
 Yes.
 
 [00:30:20] Caller 4 (Gerald):  
-Yeah Well 25 years ago I was out in Vancouver British Columbia and I had extreme pain in my right side and near my stomach and I went into the emergency hospital there and they diagnosed me as having cancer and they said you have to have it taken out or you'll die so I said okay they said you get a 40 chance of coming out alive I said fine
+Yeah Well 25 years ago I was out in Vancouver British Columbia and I had extreme pain in my right side and near my stomach and I went into the emergency hospital there and they diagnosed me as having cancer and they said you have to have it taken out or you'll die so I said okay they said you get a 40% chance of coming out alive I said fine
 
 [00:30:43] Art Bell:  
 Out of the operating room,

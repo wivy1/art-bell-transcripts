@@ -3771,7 +3771,13 @@ So, in other words, you get them coming and going.
 Yeah, and now you try to understand why 29¢ stamp, and you still can't get mail delivered in less than 24 days.
 
 [03:06:40] Art Bell:  
-Yeah, well, fax, fax is coming on strong, sir. Okay, doc. Thanks for the call.
+Yeah, well, fax, fax is coming on strong, sir.
+
+[03:06:43] Caller 57 (Dave):  
+Okey-doke.
+
+[03:06:44] Art Bell:  
+Thanks for the call.
 
 [03:07:29] Art Bell:  
 Okay, “Art, your newfound support and admiration of Newt Gingrich is dangerous. What you forget is he's a member of the CFR. Showed his colors when he released the votes for the crime bill. Now he and Dole are assisting Clinton in shoving GATT down our collective throats. I thoroughly disagreed with your excitement, other than the fact that I agree with you about the outcome of the election. We're not out of the woods yet. I predict GATT will pass, and Dole and Newt would have helped us sell out to the new world order.”

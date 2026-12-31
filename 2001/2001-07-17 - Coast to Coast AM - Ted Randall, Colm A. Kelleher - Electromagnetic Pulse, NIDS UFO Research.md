@@ -389,7 +389,13 @@ Right, and I mentioned that I mentioned it to the lady that's ahead of our Chamb
 That would do it.
 
 [00:28:42] Ted Randall:  
-And they're saying there's several people. I mean, not just one. I mean, dozens of people sending email have said that there's a runway.
+And they're saying there's several people. I mean, not just one. I mean, dozens of people sending email have said that-
+
+[00:28:48] Art Bell:  
+There's a runway.
+
+[00:28:48] Ted Randall:  
+See-
 
 [00:28:49] Art Bell:  
 Let me ask you this, Ted. Do you are you? It sounds like you're suspicious that the TVA is doing something out there other than presiding over an unbuilt nuclear power plant. Is that accurate?

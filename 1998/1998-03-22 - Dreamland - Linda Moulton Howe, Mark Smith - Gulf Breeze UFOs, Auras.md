@@ -797,13 +797,7 @@ Uh-huh. And I took a lot of heat for that, but that's okay. Terence is a very, v
 Well, all I know is that many, many people that I know and grew up with. I was a little bit too young to really have lived through the '60s. I was really more a child of the '70s, if you will. But same thing. I know a lot of people that should have been dead many times over, sure, and are actually pretty enlightened individuals. I of course, there's a Timothy Leary tie-in, and I guess that's you know he was a brilliant guy and used drugs, particularly LSD, to get to certain places. That and he said himself, you know, it's it would be wonderful if we could get there without the use of these drugs. But once you get there, you realize there's a whole other realm, a whole other series of possibilities that you can explore that the human mind and psyche are capable of getting into. And I don't discount anybody's experience, whether it's through prayer or drugs or anything. Whatever, exactly. But I really, you know, and what I'm trying to do is I'm trying to get everybody, and I mean everybody, straight arrow people, you know, to be able to see this so-called, you know, metaphysical or clairvoyant events.
 
 [01:11:32] Art Bell:  
-All right, let's do it then.
-
-[01:11:33] Mark Smith:  
-Let's do it.
-
-[01:11:35] Art Bell:  
-Your book obviously is going to give all of this to people in great detail.
+All right, let's go with it then. Let's do it. Your book obviously is going to give all of this to people in great detail.
 
 [01:11:41] Mark Smith:  
 Right.
