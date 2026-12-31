@@ -572,10 +572,16 @@ In Redding.
 California. All right, go ahead.
 
 [01:12:44] Caller 2:  
-Well, I can give you the names of six people right now who know for a fact that we have interstellar capability. Two or two government officials, two civilians, and two military.
+Well, I can give you the names of six people right now who know for a fact that we have interstellar capability. Two government officials, two civilians, and two military.
 
 [01:12:55] Steven M. Greer:  
-Well, please give me a call and share those with me directly.
+Well, please give me a call and-
+
+[01:12:57] Caller 2:  
+Okay.
+
+[01:12:57] Steven M. Greer:  
+Share those with me directly.
 
 [01:12:59] Caller 2:  
 Sure, I have your number. As far as the media coverage is concerned, if the American media won't even cover the almost daily UFO sightings that occur in Mexico City, how would you expect that they would be willing to cover this?
@@ -611,7 +617,7 @@ All right, look, even with all deference, Doctor, given to Larry King, Larry Kin
 I was on that program.
 
 [01:15:47] Art Bell:  
-Exactly, but the world did not suddenly sit up and take notice after that program, so I'm not sure Larry King is the right-
+Exactly, but the world did not suddenly sit up and take notice after that program, so I'm not sure Larry King is the right venue.
 
 [01:15:55] Steven M. Greer:  
 No, but that program was not designed to gather together the definitive evidence and have it presented because at that time we weren't ready to do that, and I don't think it would have been appropriate to do it. We were still exploring avenues and are still exploring avenues with the government and elsewhere, but I think that the time for that is coming very quickly. I would like to see this completed during 1997 or '98 at the latest, and I think it can be. Again, it's a matter of people pulling together and doing this. There's another way of approaching this, and this is another point I'd like to make quickly: is that you can also take this to the people by saying that. And the other part of what CSETI is doing is training people to go out to the desert or out to the volcanic zone in Mexico and use technologies to attempt to interact with these spacecraft directly. And on a number of occasions, we've had near-landing situations where these things have been 10 feet above the ground or hovering 300 or 400 feet above us. And I think that this is something people can begin to do because these objects are being seen all over the world all the time. And we're going to have a training for people interested in this in the high desert of Colorado in June, from June 12th until the 17th of this year, where we're going to train people in these research protocols. So anyone who might be interested in that also should contact us or look at our website, and they'll see there's a notice on there about this training. And I will be there personally there to train people in doing this. And we involve- We do this through a number of modalities that include the uses of high-powered lights, electromagnetic signals, remote viewing, and remote vectoring, and some other high strangeness techniques that are controversial, but which appear to be effective. And what I'm saying to folks is that that's another grassroots. People listening to the show say, "Gee, you know, what can I do? I don't know a witness." I tell them, "Look, if you live in anywhere on this planet, you can learn to go out and do real time observation, and take it one step further. Try to establish some kind of contact or dialogue with these objects, and see what happens. Now, you know it's not for the faint of heart because you don't know what's going to happen. It might be something you're not quite ready for. But I mean, if you're someone who is somewhat adventurous and willing to go out and investigate this, we have developed a series of protocols which I think will facilitate people being able to do that effectively out in the field and actually establish some type of preliminary contact with these objects. And if this is done by enough people all over the world, I think the day will come when a definitive and unambiguous event will take place that will be filmed and will be witnessed by a dozen or several dozen people, and it simply won't be able to keep the genie in the bottle any longer.
@@ -782,7 +788,13 @@ Oh, me too. Thank you. Yeah, a lot of rumors going around that I'm dead. Still g
 Hi, Art. I was calling about that hole that you mentioned.
 
 [01:42:48] Art Bell:  
-Yeah, isn't that- I beg pardon?
+Yeah, isn't that-
+
+[01:42:48] Caller 6:  
+What city was that in?
+
+[01:42:49] Art Bell:  
+I beg pardon?
 
 [01:42:50] Caller 6:  
 The hole you talked about.
@@ -1133,7 +1145,13 @@ Even on the-
 If you have a computer, I think they've got a sound clip of that up on the website.
 
 [01:54:58] Caller 8 (Mike):  
-Okay, okay, all right. That would be- That would probably be all I need because it can be. He wanted it- needed to be digital, so he can break it down.
+Okay, okay.
+
+[01:55:00] Art Bell:  
+All right.
+
+[01:55:00] Caller 8 (Mike):  
+That would be- That would probably be all I need because it can be. He wanted it- needed to be digital, so he can break it down.
 
 [01:55:08] Art Bell:  
 I see.
@@ -1691,10 +1709,16 @@ I know. It is the most amazing radio.
 And I also have the- Well, of course, the crank. It takes about- I get about 30 minutes, and also I have the solar power pack.
 
 [02:10:48] Art Bell:  
-They do sell it. You don't need it, but it's kind of neat. I mean, you can, you know, have you tried it yet? You can put that solar pack under a light bulb.
+They do sell it. You don't need it, but it's kind of neat. I mean, you can, you know, have you tried it yet? You can put that solar pack-
+
+[02:10:56] Caller 14:  
+Well-
+
+[02:10:56] Art Bell:  
+Under a light bulb.
 
 [02:10:58] Caller 14:  
-Yeah, right now I'm charging it up. I about an hour from now, I'm still going to listen to your show, and I'll email you as to how it is.
+Yeah, right now I'm charging it up. About an hour from now, I'm still going to listen to your show, and I'll email you as to how it is.
 
 [02:11:09] Art Bell:  
 Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a 100-watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's 1-800-522-8863. West of the Rockies, you're on the air. Hi.
@@ -2148,8 +2172,14 @@ Now, when she finds out I'm listening to your radio program, she smacks me. Now 
 [02:29:14] Art Bell:  
 Oh. Well, I hope she hit you hard.
 
-[02:29:17] Art Bell:  
-Where'd you get it? Where'd she smack you?
+[02:29:19] Art Bell:  
+Where'd you get it?
+
+[02:29:20] Caller 20 (Dave):  
+Huh?
+
+[02:29:21] Art Bell:  
+Where'd she smack you?
 
 [02:29:23] Caller 20 (Dave):  
 She smacked me on the face.
@@ -3049,7 +3079,13 @@ Wow! Wow! That's great. That is great.
 So you've got something here that already qualifies for Guinness.
 
 [03:02:23] Mel Waters:  
-That is wonderful. Oh gosh, I like that. That's great.
+That is wonderful.
+
+[03:02:26] Caller 30 (Dave):  
+So-
+
+[03:02:26] Mel Waters:  
+Oh gosh, I like that. That's great.
 
 [03:02:29] Mel Waters:  
 You said 1,600 feet?
@@ -3499,7 +3535,7 @@ I-
 I'd run.
 
 [03:14:31] Mel Waters:  
-Yeah.
+Yeah. Yeah, that-
 
 [03:14:32] Art Bell:  
 I'd seal that damn thing up and I'd never get near it again.
@@ -3693,8 +3729,8 @@ Mm-hmm. You know, you were talking earlier. Art was talking earlier about the he
 [03:19:12] Art Bell:  
 Well, I was speculating. You know, I saw the movie with Pat Boone about the Journey to the Center of the Earth. It's supposed to get hot when you go down, right?
 
-[03:19:21] Caller 36:  
-Yeah, and also, what about the magnetism? You know, that's a factor you consider also.
+[03:19:20] Caller 36:  
+Mm-hmm. Yeah, and also, what about the magnetism? You know, that's a factor you consider also.
 
 [03:19:27] Art Bell:  
 The magnetism?

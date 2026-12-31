@@ -1320,7 +1320,7 @@ Yeah,
 And
 
 [02:03:40] Art Bell:  
-He was communicating. And really, there. Thank you very much. There was nobody else up there that did that, or at least to the degree, even near the degree, Keyes did. I thought it was a runaway myself. God, Keys was good, really good. And he's not a player in this election. At least I don't think he is, unless New Hampshire folks reacted the way I did. And there's a miracle in the New Hampshire primary. I bet he goes up. I'll bet she goes up. What I think Keyes is is a player in the next election. Maybe not this one. Maybe Keyes is a vice presidential player. There are many possibilities, but I'll tell you, his showing last night is not going to go unnoticed and unremembered, most of what Doctor Keyes does is remembered well, and believe me, last night is no exception.
+He was communicating. And really, there. Thank you very much. There was nobody else up there that did that, or at least to the degree, even near the degree, Keyes did. I thought it was a runaway myself. God, Keyes was good, really good. And he's not a player in this election. At least I don't think he is, unless New Hampshire folks reacted the way I did. And there's a miracle in the New Hampshire primary. I bet he goes up. I'll bet she goes up. What I think Keyes is is a player in the next election. Maybe not this one. Maybe Keyes is a vice presidential player. There are many possibilities, but I'll tell you, his showing last night is not going to go unnoticed and unremembered, most of what Doctor Keyes does is remembered well, and believe me, last night is no exception.
 
 [02:06:02] Art Bell:  
 First-time caller line, you're on the air. Hi.
@@ -2381,16 +2381,16 @@ Oh, we're fine. Just a couple comments. One on this Taiwan incident that could l
 Yes, sir.
 
 [02:52:24] Caller 27 (Lee):  
-I think you got to remember that Taiwan, with a population of 21
+I think you got to remember that Taiwan, with a population of 21 million,
 
 [02:52:29] Art Bell:  
-Million,
+Mm-hmm.
 
 [02:52:30] Caller 27 (Lee):  
-More than a capacity to defend itself against a Chinese military that really doesn't have that much capability to land troops. Well,
+Has more than a capacity to defend itself against a Chinese military that really doesn't have that much capability to land troops.
 
 [02:52:43] Art Bell:  
-Look, if China goes after Taiwan, sir, it's going to be bloody as hell. I'm not saying Taiwan can't defend itself.
+Well, look, if China goes after Taiwan, sir, it's going to be bloody as hell. I'm not saying Taiwan can't defend itself.
 
 [02:52:49] Caller 27 (Lee):  
 Oh, I agree with you, but when you're talking several hundred miles, you have to remember that the Chinese navy is just not capable of sustaining the kind of operations that

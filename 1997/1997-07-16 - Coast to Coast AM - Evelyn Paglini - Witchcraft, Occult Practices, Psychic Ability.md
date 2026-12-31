@@ -149,10 +149,10 @@ Who was your grandfather?
 Well, my grandfather was what they call today a magus. There is a society out there that has a minister, a master, a grandmaster, a doctorate, a high priest, a high priestess, an adept, and a magus. There's only one other that's higher, and that's an Ipsissimus, and that's like a Dalai Lama. My grandfather was a magus. He held a seat for over 25 years, and he was a practitioner of the occult for more than 60.
 
 [00:17:54] Art Bell:  
-Huh. And he
+Uh-huh.
 
-[00:17:54] Evelyn Paglini:  
-Trained me. I was initiated at four years old. Of course, he wasn't too pleased that I was a girl. He was thinking it was going to be a boy, but unfortunately it was a girl and it was me.
+[00:17:55] Evelyn Paglini:  
+And he trained me. I was initiated at four years old. Of course, he wasn't too pleased that I was a girl. He was thinking it was going to be a boy, but unfortunately it was a girl and it was me.
 
 [00:18:06] Art Bell:  
 Is there a difference, by the way, between the powers one can wield as a man or a woman?
@@ -1376,9 +1376,15 @@ There is a ritual called a binding action. You are not doing a binding unless th
 All right. What I'm asking, I guess, is
 
 [02:11:33] Evelyn Paglini:  
-you are establishing a contact for the time that you are doing.
+You are
 
-[02:11:35] Art Bell:  
+[02:11:33] Art Bell:  
+Let-
+
+[02:11:33] Evelyn Paglini:  
+Establishing a contact for the time that you are doing ritual.
+
+[02:11:36] Art Bell:  
 Let us say it works.
 
 [02:11:37] Evelyn Paglini:  

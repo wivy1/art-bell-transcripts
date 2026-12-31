@@ -249,7 +249,7 @@ No.
 No, I would - I don't think I'd do that.
 
 [00:35:23] Caller 5 (Dave):  
-All right. I'm just curious, out of the blue, there.
+All right. I'm just curious, out of the blue there. Thought I'd ask.
 
 [00:35:26] Art Bell:  
 Actually, believe it or not, there are legal tangles that develop, and if you actually live in a haunted house, I believe that it is incumbent upon you, in many places, to inform the potential buyers that you live in a haunted house. So, I think the better policy would be don't tell. And if you do, I mean, just think of what it's going to put the people through. First-time caller line, you're on the air. Hello.
@@ -285,16 +285,28 @@ Well, it's not that I would want him dead because that's none of my business. It
 Well, I don't know about what he says, but when he's able to stand there, call the TV crews in, and produce a UFO. It's impressive. Yeah, to me, I'm impressed. I'm definitely impressed.
 
 [00:36:52] Caller 6:  
-That's the whole idea. It's impressive, though. But if you also think about how Elijah was taken away in a chariot of fire, and now he's calling fire down from heaven, the same thing. There's a dark side and a light side. So actually, what I'm saying could be blasphemy if it's not true. So I'm taking a chance just by saying it.
+That's the whole idea. It's impressive, though. But if you also think about how Elijah was taken away in a chariot of fire, and now he's calling fire down from heaven, the same thing. There's a dark side and a light side. So actually, what I'm saying could be blasphemy if it's not true.
+
+[00:37:09] Art Bell:  
+Well-
+
+[00:37:09] Caller 6:  
+So I'm taking a chance just by saying it.
 
 [00:37:12] Art Bell:  
 Well, you are. Your immortal soul is in-
 
 [00:37:14] Caller 6:  
-Yeah, I hope. No, I don't mean that. I don't mean that. Everybody could be forgiven for what they did wrong.
+Yeah, I hope. No, I don't mean that. I don't mean that. Everybody could be forgiven for what they did wrong. Just-
 
 [00:37:20] Art Bell:  
-Now, well, let's just watch this and see how it plays out. It is based on what he's done so far. Very interesting. So we'll see how it plays out. And the next week in my particular area of the world, the southwestern desert, should be a very, very interesting week. Wildcard line, you're on the air. Hi.
+Now, well-
+
+[00:37:20] Caller 6:  
+You know.
+
+[00:37:21] Art Bell:  
+Let's just watch this and see how it plays out. It is based on what he's done so far. Very interesting. So we'll see how it plays out. And the next week in my particular area of the world, the southwestern desert, should be a very, very interesting week. Wildcard line, you're on the air. Hi.
 
 [00:37:38] Caller 7 (B.B.):  
 Good evening, Art.
@@ -834,7 +846,13 @@ All right, Paul.
 Peter Puzakov, because they could not explain why such a well-prepared mission would disappear in a very strange place next to Moonlet Phobos, that some people believe is of artificial character.
 
 [01:35:42] Art Bell:  
-You're telling me so much here, Paul. I mean, first of all, that this object transmitted after it was supposedly destroyed. Now, is there hard evidence of that? Do they have the records?
+You're telling me so much here, Paul. I mean, first of all,
+
+[01:35:47] Paul Stonehill:  
+I know.
+
+[01:35:47] Art Bell:  
+That this object transmitted after it was supposedly destroyed. Now, is there hard evidence of that? Do they have the records?
 
 [01:35:55] Paul Stonehill:  
 All the records that are available are listed in the book, and but to tell you more than that, because we have to go detail by detail, I name, give names, dates, reports, and quotes, because it's a very interesting subject. There is more to that. The Phobos 2 carried a special laser aboard its, you know, among its equipment. They wanted to test soil on Mars and Phobos. And one of the tough Russian scientists said, you know what? Whoever, if there are beings, sentient beings, who live on those plan on the planet, maybe they don't want us to test our laser weapons on them.

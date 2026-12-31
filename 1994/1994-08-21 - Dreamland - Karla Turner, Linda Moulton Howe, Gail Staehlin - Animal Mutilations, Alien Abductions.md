@@ -470,7 +470,13 @@ Well, the things in my life that we began looking into, I had always remembered 
 What event was that?
 
 [00:32:29] Karla Turner:  
-Waking up in the middle of the night or coming to consciousness. I won't say waking up, but coming to awareness, conscious awareness, in the middle of the backyard in the middle of the night by myself. As far as my family was not there, and this creature that was very tall and very thin, and in my child's way of thinking, I called it a giant grasshopper because it was very insectoid-looking, had the hold of my arm and was telling me it was my mother, and I was screaming back at it, "No, you're not." I had remembered that since it happened. That was not something that came up out of a hypnosis session. I had never even delved into it with hypnosis.
+Waking up in the middle of the night or coming to consciousness. I won't say waking up, but coming to awareness, conscious awareness, in the middle of the backyard in the middle of the night by myself. As far as my family was not there, and this creature that was very tall and very thin, and in my child's way of thinking, I called it a giant grasshopper because it was very insectoid-looking, had the hold of my arm and was telling me it was my mother, and I was screaming back at it, "No, you're not."
+
+[00:32:58] Art Bell:  
+Wow.
+
+[00:32:58] Karla Turner:  
+I had remembered that since it happened. That was not something that came up out of a hypnosis session. I had never even delved into it with hypnosis.
 
 [00:33:06] Art Bell:  
 Did you tell your real mother about that?
@@ -615,10 +621,22 @@ Interloping farmers.
 Well, the way that we, as a species, the human species, has taken over wild animals time and again and domesticated them and genetically altered them for our benefit.
 
 [00:43:08] Art Bell:  
-Well, that's true. While we certainly did not create cows, we could be considered their farmers, couldn't we?
+Well, that's true. While we certainly did not create cows-
+
+[00:43:11] Karla Turner:  
+No, we didn't.
+
+[00:43:12] Art Bell:  
+We could be considered their farmers, couldn't we?
 
 [00:43:14] Karla Turner:  
-Exactly, and we've genetically manipulated them through the centuries through selective breeding programs in the beginning, and then through more laboratory-type methods in the recent years.
+Exactly, and we've genetically manipulated them through the centuries through selective breeding programs in the beginning-
+
+[00:43:21] Art Bell:  
+Yes, we have.
+
+[00:43:21] Karla Turner:  
+And then through more laboratory-type methods in the recent years.
 
 [00:43:26] Art Bell:  
 All right. We use cows for food. While you don't rule that out with regard to how the aliens may be using us, what is your best guess based on your research as to what they're doing with us?

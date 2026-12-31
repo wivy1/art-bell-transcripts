@@ -267,7 +267,13 @@ It's like in, you know-
 Yeah, but we don't allow it. So anyway, so this man,
 
 [00:26:48] Caller 4:  
-He was killed when ball lightning came down the chimney and hit him in the head. And he lived for a while, and but was not quite the same, and would get into bar fights. He had a huge apparently schism in his personality, shall we say? And my mother, who is his direct descendant, and they're also descendants of a first a guy who signed himself on as an indentured servant on the Mayflower, and was a scoundrel and fought sword fights, et cetera. But he, my mother saw ball lightning once as a child in Illinois, southern Illinois, in an area around a barn, and then the second time, likewise down a hall and up a chimney in a house here in Southern California.
+He was killed when ball lightning came down the chimney and hit him in the head. And he lived for a while, and but was not quite the same, and would get into bar fights. He had a huge apparently schism in his personality, shall we say? And my mother, who is his direct descendant, and they're also descendants of a first a guy who signed himself on as an indentured servant on the Mayflower, and was a scoundrel and fought sword fights, et cetera. But he-
+
+[00:27:18] Art Bell:  
+Hmm.
+
+[00:27:19] Caller 4:  
+My mother saw ball lightning once as a child in Illinois, southern Illinois, in an area around a barn, and then the second time, likewise down a hall and up a chimney in a house here in Southern California.
 
 [00:27:34] Art Bell:  
 Well, I'd say that's just chance. I what you're suggesting is that there's some sort of genetic propensity to see ball lightning, and I see no such connection at all. Just simple luck. I mean, a couple members of your family, separated by some generations, saw ball lightning. Interesting, but somewhat short of a direct connection to genetics. International line, you're on the air. Hello.
@@ -648,7 +654,19 @@ And he said to me, "Art, look all around you. Look at everything you want to loo
 Right?
 
 [00:47:30] Art Bell:  
-"It means there has to be intelligent design behind it all." To which I responded... To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
+"It means there has to be intelligent design behind it all." To which I-
+
+[00:47:35] Howard Bloom:  
+Okay, here's the pro-
+
+[00:47:36] Art Bell:  
+To which I responded-
+
+[00:47:38] Howard Bloom:  
+Go ahead.
+
+[00:47:38] Art Bell:  
+To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
 
 [00:47:55] Howard Bloom:  
 Right? Now here's the difficulty, and this is a big one, and this is why The Lucifer Principle, my first book, is called The Lucifer Principle. Things are not perfect. You and I have both, and I hate to get into personal things, but you and I have both been through things so hideous,
@@ -666,7 +684,13 @@ I know. I know.
 And tried to get my friends to cover this and stop it.
 
 [00:48:51] Art Bell:  
-But you see, we- But Howard, we got this gift of free will, so God doesn't micromanage what goes on.
+But you see, we- But Howard, we got this gift of free will, so
+
+[00:48:56] Howard Bloom:  
+Right.
+
+[00:48:56] Art Bell:  
+God doesn't micromanage what goes on.
 
 [00:48:59] Howard Bloom:  
 But there isn't perfection in a universe with so much pain, and with our gift of free will, which we do have, whether there's a God or not, then it's our job to get rid of the pain. It's our job to get rid of the death. It's our job to get rid of the sickness. That's our job. We may not be able to do it today. We may not be able to do it tomorrow. We may not be able to do it 20 or 200 years from now. But first of all, we got to stick around. You know that nuclear weapons are going retail as we speak.
@@ -1145,7 +1169,7 @@ That's exactly it. Now, if we had taken on Germany and Japan in 1936, we would h
 Well, there was a time when America never hit back until we were hit, even if we had to make it up, you know.
 
 [01:18:21] Howard Bloom:  
-Right, and that unfortunately that time has passed. We're an international power, and the human race is at stake here. Because again, when it comes to polluting the planet, as far as the militant Muslims are concerned, this planet, and I'm quoting, is but a speck of dust in the eye of God. It doesn't matter. Number two, because Allah is going to protect the faithful. All that fallout stuff that won't happen.
+Right, and that unfortunately that time has passed. We're an international power, and the human race is at stake here. Because again, when it comes to polluting the planet, as far as the militant Muslims are concerned, this planet, and I'm quoting, is but a speck of dust in the eye of God. It doesn't matter. Number two, because Allah is going to protect the faithful. All that fallout stuff, that won't happen. It will happen to us. It won't happen to them.
 
 [01:18:49] Art Bell:  
 Howard, if people, if the audience listening to you right now finds that they're doubting what you say about the belief systems, because after all, the belief systems dictate what somebody ultimately would be willing to do, and so it all really hangs on that. If they want to learn more about the belief systems you're describing and verify for themselves that this is the psychology at play, right? What would you recommend they read?

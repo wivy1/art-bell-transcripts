@@ -1219,10 +1219,16 @@ Great.
 Yeah. It said, "Great," you know. And then I kind of gave myself up to the light. I merged with it. I became, I myself became nothing but eternal joy and bliss and happiness. And I kind of floated in this state for quite some time. And in this state, I lost my fear of death. And I learned a lot of things that are all kind of personal truths for me about myself in this state of joy and bliss. And this lasted for an unknown period of time. And then,
 
 [01:08:10] Art Bell:  
-Again, I let me ask you: Were you in that state, I've experienced, Sarah, something like that in a not an NDE, but an out-of-body experience. I had just instantaneously, so I know just a little tiny bit about it.
+Again, I let me ask you: Were you in that state, I've experienced, Sarah, something like that in a not an NDE, but an out-of-body experience I had
+
+[01:08:22] Sarah:  
+Yeah.
+
+[01:08:22] Art Bell:  
+Just instantaneously, so I know just a little tiny bit about it.
 
 [01:08:28] Sarah:  
-Yeah.
+Yes.
 
 [01:08:28] Art Bell:  
 Could you think? Could you intellectualize? Obviously, something was going on because you were recognizing these things about yourself. So.

@@ -1997,7 +1997,7 @@ Hello.
 Yes, sir. Go ahead.
 
 [02:12:32] Caller 26 (Morris the Cat):  
-Yeah, this is Morris the Cat from Delray Beach, Florida. I'm
+Yeah, this is Morris the Cat from Delray Beach, Florida. I'm listening on WJ-
 
 [02:12:36] Art Bell:  
 There's no person named Morris the Cat.

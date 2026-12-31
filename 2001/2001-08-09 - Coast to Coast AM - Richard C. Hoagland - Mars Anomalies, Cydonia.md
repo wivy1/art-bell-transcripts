@@ -659,7 +659,25 @@ Hello, Mike.
 I got a question about stem cell research. Are we going too far in our scientific endeavors?
 
 [00:27:15] Art Bell:  
-You know, Mike, I'm almost convinced that there is no such thing as too far, and you're not going to stop science. You're just not going to stop science. And science has proven to us, given every opportunity, that even if it's chancy, even if it's a button they might push or something they might do that would endanger the larger population, their egos are bigger than whatever perceived danger they've got, and they will plunge ahead and do it.
+You know, Mike-
+
+[00:27:16] Caller 8 (Mike):  
+Yes?
+
+[00:27:16] Art Bell:  
+I'm almost convinced that there is no such thing as too far, and you're not
+
+[00:27:22] Caller 8 (Mike):  
+Yeah.
+
+[00:27:22] Art Bell:  
+Going to stop science.
+
+[00:27:24] Caller 8 (Mike):  
+Really?
+
+[00:27:24] Art Bell:  
+You're just not going to stop science. And science has proven to us, given every opportunity, that even if it's chancy, you know, even if it's a button they might push or something they might do that would endanger the larger population, their egos are bigger than whatever perceived danger they've got, and they will plunge ahead and do it.
 
 [00:27:46] Caller 8 (Mike):  
 I got the education and the willpower to do so.
@@ -1193,13 +1211,19 @@ Slow scan, and it went from left to right. And we literally sat there, 1,500 of 
 Uh-huh.
 
 [00:53:10] Richard C. Hoagland:  
-And a few hours later, they got it calibrated, so they got.
+And a few hours later, they got it calibrated, so they got the first-
 
 [00:53:13] Art Bell:  
 Actually, that's very good, Richard. You know, it does look like New Mexico.
 
 [00:53:16] Richard C. Hoagland:  
-It does, particularly well in places like Sedona, which is northern Arizona, which has red rocks. I mean, I've always had this quiet suspicion. You know, as our work has progressed and we figured out that maybe we're from Mars, that the reason a lot of people like to hang out in northern Arizona is because they're really secret Martians and they like the landscape.
+It does.
+
+[00:53:17] Art Bell:  
+Yeah.
+
+[00:53:18] Richard C. Hoagland:  
+Particularly, well, in places like Sedona, which is northern Arizona, which has red rocks. I mean, I've always had this quiet suspicion. You know, as our work has progressed and we figured out that maybe we're from Mars, that the reason a lot of people like to hang out in northern Arizona is because they're really secret Martians and they like the landscape.
 
 [00:53:36] Art Bell:  
 Well, you know, maybe we're from Mars. Did you happen to hear my program last night?
@@ -2276,7 +2300,13 @@ Than the side facing the moon, the force of the moon's gravity is significantly 
 Right.
 
 [01:42:52] Richard C. Hoagland:  
-So the centrifugal force that's spinning up the inner tube of water, can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth.
+So the centrifugal force that's spinning up the inner tube of water,
+
+[01:42:56] Art Bell:  
+Yes.
+
+[01:42:56] Richard C. Hoagland:  
+Can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth.
 
 [01:43:13] Art Bell:  
 Yeah, but-
@@ -2792,13 +2822,43 @@ We see these incredible huge channels. That's why when we talked the other day a
 Yes.
 
 [01:56:08] Richard C. Hoagland:  
-Guess where they are? They're right at the edges of this ocean. They're where the waters would have rushed, for 1,000 miles, 150 miles wide, and carved incredible channels in the crust because of the vacuum forces of that much water rushing at that speed over the surface under Mars gravity. And what we're now saying is that the water that we're seeing in these stains, opposite on both these poles, these tidal oceans, are the ancient seabed waters coming up from underneath the ground where there used to be the ancient oceans.
+Guess where they are? They're right at the edges of this ocean. They're where the waters would have rushed, for 1,000 miles, 150 miles wide, and carved incredible channels in the crust because of the vacuum forces of that much water rushing at that speed over the surface
+
+[01:56:25] Art Bell:  
+Mm-hmm.
+
+[01:56:25] Richard C. Hoagland:  
+Under Mars gravity.
+
+[01:56:26] Art Bell:  
+Mm-hmm.
+
+[01:56:26] Richard C. Hoagland:  
+And what we're now saying is that the water that we're seeing in these stains, opposite on both these poles,
+
+[01:56:36] Art Bell:  
+Yeah.
+
+[01:56:36] Richard C. Hoagland:  
+These tidal oceans,
+
+[01:56:37] Art Bell:  
+Yes.
+
+[01:56:38] Richard C. Hoagland:  
+Are the ancient seabed waters coming up from underneath the ground where there used to be the ancient oceans.
 
 [01:56:49] Art Bell:  
-But doesn't it take some kind of remaining tidal pressure to force that?
+But doesn't it take some kind of remaining tidal pressure
+
+[01:56:52] Richard C. Hoagland:  
+No.
+
+[01:56:52] Art Bell:  
+To force that?
 
 [01:56:53] Richard C. Hoagland:  
-All it takes is temperature, heat, and all it would do is remember the only place water can go is up. If you melt it will flow upwards.
+All it takes is temperature, heat, and all it would do is remember the only place water can go is up. If you melt it, it will flow upwards.
 
 [01:57:01] Art Bell:  
 Right.
@@ -3545,7 +3605,25 @@ You know, one human being takes how many kilograms per day to live.
 Yeah, but where do your hamburgers come from?
 
 [02:31:32] Richard C. Hoagland:  
-Well, if you well, you take it as freeze dried food. But you can also, if you want to live as a colony, you build greenhouses. If you've got water, you've got hydrogen and oxygen. We know from the Viking, you know, element list, you've got all the other stuff to assemble a biosphere again. The key missing element was the water. If there's enough water there, particularly if it's mixed with other things, you filter out the other things, you know, like they're having to do in the space station. You know, they take up water and then they don't even recycle it. They kind of dump it into space because they don't need to recycle it in the space station. But you need to recycle on a long mission to Mars, or else you'd have to take a huge amount of weight.
+Well, if you- Well, you take it as freeze-dried food. But you can also, if you want to live as a colony,
+
+[02:31:39] Art Bell:  
+Yes.
+
+[02:31:39] Richard C. Hoagland:  
+You build greenhouses. If you've got-
+
+[02:31:42] Art Bell:  
+True.
+
+[02:31:42] Richard C. Hoagland:  
+If you've got water, you've got hydrogen and oxygen. We know from the Viking, you know, element list, you've got all the other stuff to assemble a biosphere again. The key missing element was the water. If there's enough water there, particularly if it's mixed with other things, you filter out the other things, you know, like they're having to do in the space station. You know, they take up water and then they don't even recycle it. They kind of dump it into space because they don't need to recycle it in the space station.
+
+[02:32:09] Art Bell:  
+Mm.
+
+[02:32:09] Richard C. Hoagland:  
+But you need to recycle on a long mission to Mars, or else you'd have to take a huge amount of weight.
 
 [02:32:13] Art Bell:  
 Sure.
@@ -3725,7 +3803,13 @@ So that's what tells me that Tom has been right. Now, has he been right about it
 I would prefer the model where planets don't blow up.
 
 [02:38:55] Richard C. Hoagland:  
-Well, either way, you got to live with the universe you got. So if that's the universe we have, we need to know it, and Mars Odyssey with those radiation measurements will tell us. And you know, the other neat thing is going to tell us, Art, when it happened, because what's the key signature radioactive elements? They have half-lives.
+Well, either way, you got to live with the universe you got. So if that's the universe we have, we need to know it, and Mars Odyssey with those radiation measurements will tell us. And you know, the other neat thing is going to tell us, Art?
+
+[02:39:06] Art Bell:  
+Mm-hmm.
+
+[02:39:06] Richard C. Hoagland:  
+When it happened. Because what's the key signature radioactive elements? They have half-lives.
 
 [02:39:12] Art Bell:  
 That's right.

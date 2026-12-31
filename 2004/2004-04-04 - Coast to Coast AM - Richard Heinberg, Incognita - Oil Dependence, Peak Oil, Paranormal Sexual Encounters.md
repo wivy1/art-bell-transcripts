@@ -473,10 +473,10 @@ Well, because it's an unfettered and uncontrollable means of communication from 
 Oh, I see. Well,
 
 [00:36:51] Caller 6 (Patrick):  
-But the big thing I wanted to call you about it's you know, I got to admit when I first started listening to your show years ago, I thought some of these people were kind of wacky. But in the back of my mind, I kept my mind open because it's something that was my own personal experience that I've never really talked about. But since I was a very young man, I've had not really premonitions, but kind of I don't know, like these salient dreams, and they get cues from things that I hear about, and then I have these dreams. It's not really, I wouldn't say that it's like foretelling something or anything like that, but it's just like little bits and pieces all falling together, and I'll hear some information or read something or see something that makes more things come together, and there was something that I saw as actually on a public broadcasting show that triggered a whole series of those, and it has to do with our planet's magnetic field, which the folks at NOAA and the folks at the USGS have been suspecting for years, and there's data to support this that our field is collapsing, and PBS did a special on this guy who's running around right here in Oregon out in the Steens Mountains who's taken geological samples, and he's shown that they can, you know, look at rocks from specific periods of time and see that you know this has happened before, and when it's happened before, it's pretty much coupled with a run-up of global warming that leads to an ice age, and what's gone on in these dreams is that we, for the first time as a species, dealing with this anomaly, have within our grasp the ability to kind of set up an artificial field, and to stave off the effects of so it's not doesn't destroy everything that we've built for the last 15 or 17.
+But the big thing I wanted to call you about it's you know, I got to admit when I first started listening to your show years ago, I thought some of these people were kind of wacky. But in the back of my mind, I kept my mind open because it's something that was my own personal experience that I've never really talked about. But since I was a very young man, I've had not really premonitions, but kind of I don't know, like these salient dreams, and they get cues from things that I hear about, and then I have these dreams. It's not really, I wouldn't say that it's like foretelling something or anything like that, but it's just like little bits and pieces all falling together, and I'll hear some information or read something or see something that makes more things come together, and there was something that I saw as actually on a public broadcasting show that triggered a whole series of those, and it has to do with our planet's magnetic field, which the folks at NOAA and the folks at the USGS have been suspecting for years, and there's data to support this that our field is collapsing, and PBS did a special on this guy who's running around right here in Oregon out in the Steens Mountains who's taken geological samples, and he's shown that they can, you know, look at rocks from specific periods of time and see that you know this has happened before, and when it's happened before, it's pretty much coupled with a run-up of global warming that leads to an ice age, and what's gone on in these dreams is that we, for the first time as a species, dealing with this anomaly, have within our grasp the ability to kind of set up an artificial field, and to stave off the effects of so it's not doesn't destroy everything that we've built for the last 15 or 17 thousand years.
 
 [00:38:36] Art Bell:  
-And how do we create such a gigantic field?
+And how do we create such a gigantic field right now?
 
 [00:38:38] Caller 6 (Patrick):  
 Well, and this goes back to listening to your show. Part of it has to do with a lot of this long wave technology and high-frequency technologies, the HAARP stuff, things that Tesla were working on. You had some fellows on the show. I think it was George had on the show, and they were talking about some kind of coil. They were talking from what they were describing about was like a field upon a field within itself.
@@ -758,10 +758,16 @@ When, in fact, I think the Iraqis themselves would be quite capable of rebuildin
 Are we going to take their oil?
 
 [01:12:21] Richard Heinberg:  
-Well, it's not that simple. I think that would be an extraordinary situation. What we're doing is building super bases in Iraq that are permanent bases, even after control of the country is ceded to.
+Well, it's not that simple. I think that would be an extraordinary situation. What we're doing is building super bases in Iraq that are permanent bases, even after control of the country is ceded to-
 
 [01:12:34] Art Bell:  
-We're going to be there live. We're still on Okinawa. We're in Japan. The other places that we've had big fights with, we were going to maintain bases there for a very long time.
+We're going to be there, like-
+
+[01:12:36] Richard Heinberg:  
+Yeah, we will be there.
+
+[01:12:36] Art Bell:  
+We're still on Okinawa. We're in Japan. The other places that we've had big fights with, we are going to maintain bases there for a very long time.
 
 [01:12:47] Richard Heinberg:  
 And of course, we have 17 new bases in Central Asia as well, surrounding the Caspian Sea, with the which is another major oil-producing region.
@@ -896,7 +902,13 @@ Well, Middle East on paper has over 60% of it. Now I say on paper because what i
 Oh, that's cooking the books.
 
 [01:25:06] Richard Heinberg:  
-That's cooking the books pretty hard. There's no evidence that they were actually finding much new oil during that period.
+Yeah, it's cooking the books.
+
+[01:25:07] Art Bell:  
+Pretty hard.
+
+[01:25:07] Richard Heinberg:  
+And there's no evidence that they were actually finding much new oil during that period.
 
 [01:25:12] Art Bell:  
 Oh my God!
@@ -1796,7 +1808,7 @@ Right.
 I just wanted to add to the conversation that just this last week, Ford came out with a new gas-electric hybrid. It's called the Ford Escape, and it's an SUV.
 
 [02:23:59] Art Bell:  
-It's an SUV. Well, let's see. That's what people want. Well, how does it do? Do they have?
+It's an SUV. Well, let's see. That's what people want. Well, how does it do? Do they have any mileage?
 
 [02:24:03] Caller 13 (Tom):  
 Well, they're claiming 60 miles to the gallon.

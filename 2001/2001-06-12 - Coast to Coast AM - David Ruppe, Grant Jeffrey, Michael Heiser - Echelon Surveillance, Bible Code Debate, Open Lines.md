@@ -89,10 +89,10 @@ All right.
 Okay, so they can intercept. So they can intercept. Let's say you're talking to someone in London, and you're mentioning Echelon and spy networks on the phone. They, it may pick it up, but then they have certain rules that they have to use. First of all, if they can identify that you're a U.S. citizen, then they can't use the document unless they get permission from the attorney general.
 
 [00:16:08] Art Bell:  
-No, unless
+Mm. Oh, unless they get permission.
 
 [00:16:10] David Ruppe:  
-They get permission, or and even then they have to have probable cause that you're a spy or an agent of a foreign power.
+Because it- or- and even then they have to have probable cause that you're a spy or an agent of a foreign power.
 
 [00:16:17] Art Bell:  
 Wouldn't all of this have to be determined after the fact? In other words,
@@ -158,19 +158,31 @@ And so that's a you know that's a very loose term, and you know if they feel lik
 Wow!
 
 [00:19:27] David Ruppe:  
-But as I understand the regulations, They have to go to the attorney general first, and they have to make a case. They have to establish some sort of probable cause. No, actually, I take that back. That's just the specifically target
+But as I understand the regulations, They have to go to the attorney general first, and they have to make a case. They have to establish some sort of probable cause. No, actually, I take that back. That's just to specifically target me.
 
 [00:19:39] Art Bell:  
 To target.
 
 [00:19:41] David Ruppe:  
-That's to target me.
+That's to target me. But if they get this-
 
-[00:19:41] Art Bell:  
-But that's like getting a search warrant. It's like getting a search warrant, right?
+[00:19:42] Art Bell:  
+That's like getting a-
+
+[00:19:42] David Ruppe:  
+But if they collect this document-
+
+[00:19:43] Art Bell:  
+That's like getting a search warrant.
+
+[00:19:44] David Ruppe:  
+I'm sorry.
+
+[00:19:44] Art Bell:  
+It's like getting a search warrant, right?
 
 [00:19:45] David Ruppe:  
-Right, right, exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a- it has to involve some sort of foreign intelligence. You know, it has to be about spying or some illegal activity, or something.
+Right, right, exactly. Exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a- it has to involve some sort of foreign intelligence. You know, it has to be about spying or some illegal activity, or something.
 
 [00:20:15] Art Bell:  
 Okay, but it's illegal activity. All right, but it's important for me to understand that this would all have to be determined after the fact, after the intercept.

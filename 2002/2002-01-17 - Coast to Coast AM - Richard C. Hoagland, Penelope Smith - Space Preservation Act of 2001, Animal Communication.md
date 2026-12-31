@@ -348,10 +348,16 @@ That's quite a while.
 And that was a weapon that ultimately could have destroyed all of man. It still could.
 
 [00:22:33] Art Bell:  
-It still,
+It still could.
 
-[00:22:33] Richard C. Hoagland:  
-You know, look at Pakistan and India, right? You know, I mean, nuclear weapons are the biggest threat we see on the horizon that man could do to other men.
+[00:22:34] Richard C. Hoagland:  
+You know, look at Pakistan and India.
+
+[00:22:36] Art Bell:  
+Right.
+
+[00:22:36] Richard C. Hoagland:  
+You know, I mean, nuclear weapons are the biggest threat we see on the horizon that man could do to other men.
 
 [00:22:43] Art Bell:  
 Yeah, but occasionally, you know, I will get called a CIA agent as usual and government and all the rest of it. I don't care, but I can see reasons and times when things are kept from the public for I think defensible reasons.
@@ -1095,13 +1101,13 @@ All right. Well, then here's a tale of two cats. How different would they be? My
 Yeah,
 
 [01:22:35] Art Bell:  
-Cat is food there. Now, it would seem to me that a cat there. Now, if a cat has a lot of self-awareness and it understands self, does it become like the deer when it's in Bangkok? Does it know that its role is entirely different? It is not necessarily friend human or it's going to be. It's a. It would probably consider humans as, you know, something that would cook them
+Cat is food there. Now, it would seem to me that a cat there. Now, if a cat has a lot of self-awareness and it understands self, does it become like the deer when it's in Bangkok? Does it know that its role is entirely different? It is not necessarily friend human or it's going to be. It's a. It would probably consider humans as, you know, something that would cook them.
 
 [01:23:07] Penelope Smith:  
-As predators.
+As predators, yeah.
 
 [01:23:07] Art Bell:  
-Yeah, yeah, predators.
+Yeah, predators.
 
 [01:23:08] Penelope Smith:  
 Definitely, it's a whole different experience. And again, we get back to beings choosing their experience when they come in, choosing where they're going to be, what form, what country, what experience, and again, that's a whole other metaphysical subject. That I have a lot of experience both in counseling humans and animals.
@@ -1299,13 +1305,37 @@ No.
 No. It's a different perception. Now, again, I'm going to give you a general thing for all cats, but at the same time, different ones will perceive slightly differently. First of all, they see quite differently than we do. They perceive again energetically. They can definitely see shapes and forms, but it's not the same kind of detail that we see.
 
 [01:36:13] Art Bell:  
-I didn't think so, Penelope.
+I didn't think so, Penelope. Boy-
 
 [01:36:15] Penelope Smith:  
-They're focused more on movement, and they all they don't see the flat detail that we see. So when
+They're focused more on movement, and they all- they don't
 
-[01:36:22] Art Bell:  
-Penelope, I'll hold. You got to hold on. We're at a great point. We've got to take a break, and we'll come right back to exactly what they see.
+[01:36:18] Art Bell:  
+Yeah.
+
+[01:36:18] Penelope Smith:  
+See the flat detail that we see. So when they look at us-
+
+[01:36:23] Art Bell:  
+Penelope.
+
+[01:36:24] Penelope Smith:  
+Yeah.
+
+[01:36:24] Art Bell:  
+I'll hold. You got to hold on.
+
+[01:36:25] Penelope Smith:  
+Okay.
+
+[01:36:26] Art Bell:  
+We're at a great point.
+
+[01:36:26] Penelope Smith:  
+Uh-huh.
+
+[01:36:26] Art Bell:  
+We've got to take a break, and we'll come right back to exactly what they see.
 
 [01:37:15] Art Bell:  
 And we have the world's premier animal communicator on tonight, Penelope Smith. One thing I've noticed about cats is when you give them a cat treat. If you just gently put the cat treat down, and the cat treat nearly matches the color of the rug. They don't even see it. They don't see it. And for a long time, I thought my cats are going blind. Do you think he's blind, honey? We asked that question a couple times. No, they're not blind. It's just that they don't see the distinction very well. Now, on the other hand, if you put a cat treat down in an area where there's a great contrast, they see it instantly. Or better yet, if you toss the cat treat in their direction, they see it bouncing, and they're on it in a flash. We'll be back more or less in a flash. Maybe I should have said we'll be back with a crash, Penelope Smith once again, and we're talking about what cats see, and what they don't see, and how they see us most especially. If we could look through their eyes at us, what would we see?
@@ -2003,14 +2033,56 @@ Hi, Art. I wanted to ask you a question, ma'am. I got a few cats myself, and I'm
 [02:25:28] Penelope Smith:  
 Well, the best thing is to get them neutered before they start to practice because this is very instinctual for them to mark territory. And once they're often cats when they're when they are tomcats and are bonded to you, they will spray on your things actually more. They're actually creating the space sort of safe for you. And so it isn't a matter of being naturally destructive. It's a matter of actually making it safe. And then you get cats who spray also because they feel it's they need a really they need sort of a comfort. And when they make that space, they feel more comfortable, like the space is theirs. So the best thing, of course, is to get them neutered early. And then you can also communicate to them about it. And but you have to listen first and find out what their reason is. What? What is it that they're doing? But these are some of the things that I've discovered from cats that they do and why they spray a lot.
 
-[02:26:21] Art Bell:  
-I cannot remember the name of the movie, but there was a man who went into the wild and studied. I guess how I think it was wolves or something.
+[02:26:20] Art Bell:  
+Penelope, I cannot remember the name of the movie, but there was a man who went into the wild
+
+[02:26:27] Penelope Smith:  
+Yes.
+
+[02:26:27] Art Bell:  
+And studied,
+
+[02:26:28] Penelope Smith:  
+Yes.
+
+[02:26:29] Art Bell:  
+I guess how- I think it was wolves or something.
 
 [02:26:32] Penelope Smith:  
-Yes, and he
+Yes, and he-
 
-[02:26:32] Art Bell:  
-How they live and he ate mice and all that stuff. And he went around and sprayed himself. He put a big circle of human spray around his camp. Now, what would that do?
+[02:26:33] Art Bell:  
+How they live and he ate
+
+[02:26:34] Penelope Smith:  
+Yes.
+
+[02:26:34] Art Bell:  
+Mice and all that stuff. And he went
+
+[02:26:35] Penelope Smith:  
+Right.
+
+[02:26:35] Art Bell:  
+Around and sprayed
+
+[02:26:37] Penelope Smith:  
+Right.
+
+[02:26:37] Art Bell:  
+Himself. He put a big
+
+[02:26:38] Penelope Smith:  
+Yes.
+
+[02:26:38] Art Bell:  
+Circle of human spray around
+
+[02:26:40] Penelope Smith:  
+Right.
+
+[02:26:40] Art Bell:  
+His camp. Now, what would that do?
 
 [02:26:43] Penelope Smith:  
 Well, what that would do is, I mean, he's acting like the wolves, and they would recognize his scent and that he was making territory like them. So they'd go, "okay, well, this guy's making territory like we do."

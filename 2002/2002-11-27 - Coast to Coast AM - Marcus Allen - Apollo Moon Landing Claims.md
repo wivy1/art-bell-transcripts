@@ -227,10 +227,10 @@ Yes, I do, and that is, you know, there could be ways with intercutting and all 
 Yeah, if they find flag, then what?
 
 [00:32:06] Caller 3 (Richard):  
-Well, there's a better chance, at least maybe 10% or 90%. I'm not sure that man may have been there because yeah.
+Well, there's a better chance, at least maybe 10% or 90%. I'm not sure that man may have been there because, uh-
 
 [00:32:17] Art Bell:  
-But if the smart cells, or combination of cells of those who fake this, taking that side for just a second, thought real hard about it, they'd have just spit out a flag, right? And be lying there on the moon's surface in case anybody looked later.
+Yeah, but if the smart cells, or combination of cells of those who fake this, taking that side for just a second, thought real hard about it, they'd have just spit out a flag, right? And be lying there on the moon's surface in case anybody looked later.
 
 [00:32:33] Caller 3 (Richard):  
 Well, either that or they sent Henry Kissinger.
@@ -284,10 +284,34 @@ Yeah.
 I take both sides of this. Number one, I do believe that we did go. I'm sure that we went up there. My theory is possibly that there was a contingency plan put in place, and they took these guys out to the desert, and they filmed, but they were gonna, you know.
 
 [00:34:33] Art Bell:  
-Oh, so that's a new one. So you think that we might have essentially done both, right?
+Oh, so that's a new one. So you think that we might have essentially done both?
 
-[00:34:39] Caller 4:  
-That we took them out to the desert, we filmed a practice, told them, "Okay, this is what you're gonna do when you get up here." Right. And when we actually set them up, we ran into a problem that nobody thought would ever happen. And that was the broadcast. What about the book in 1969? What was our broadcast capability? Could we actually send an audio and video signal all the way from the moon back to Earth?
+[00:34:38] Caller 4:  
+Right. That we took them out to the desert,
+
+[00:34:42] Art Bell:  
+Mm-hmm.
+
+[00:34:42] Caller 4:  
+We filmed a practice,
+
+[00:34:43] Art Bell:  
+Mm.
+
+[00:34:43] Caller 4:  
+Told them, "Okay, this is what you're gonna do when you get up here."
+
+[00:34:45] Art Bell:  
+Right.
+
+[00:34:46] Caller 4:  
+And when we actually set them up, we ran into a problem that nobody thought would ever happen.
+
+[00:34:53] Art Bell:  
+And that was?
+
+[00:34:55] Caller 4:  
+The broadcast. What about the book in 1969? What was our broadcast capability? Could we actually send an audio and video signal all the way from the moon back to Earth?
 
 [00:35:10] Art Bell:  
 Yeah, we could.
@@ -995,10 +1019,10 @@ Not fully, because the results really haven't been announced. But there's one th
 Oh yes, indeed.
 
 [01:13:03] Marcus Allen:  
-Now, photographic film. I'm sure you remember being warned a little while back when you go through airport security, and if you're carrying your camera, it's always best not to put the camera equipment through the X-ray machines because it may damage the film. It's best to have it hand.
+Now, photographic film. I'm sure you remember being warned a little while back when you go through airport security, and if you're carrying your camera, it's always best not to put the camera equipment through the X-ray machines because it may damage the film. It's best to have it hand-sear-
 
-[01:13:19] Art Bell:  
-I rather think the newer inspection equipment somehow doesn't harm film with radiation, because they always say will not harm film. There's a little sign up there that says "won't harm film" or something.
+[01:13:18] Art Bell:  
+Well, I rather think the newer inspection equipment somehow doesn't harm film with radiation, because they always say will not harm film. There's a little sign up there that says "won't harm film" or something.
 
 [01:13:31] Marcus Allen:  
 That's right, because the more modern equipment is far more sensitive.
@@ -1460,7 +1484,7 @@ Would all have been in the upswing of the cycle.
 Exactly. So if you say, okay, maybe they dodged the raindrops. Maybe they were aware of this. Maybe I mean I'm sure that they were. All the Apollo astronauts would have been fully aware, fully briefed on levels of radiation likely to have been experienced. But we have to remember also that all Apollo astronauts were military men. They were the best of the best. They were test pilots. They were Marines. They were Air Force.
 
 [01:26:03] Art Bell:  
-Why not? But it still doesn't get past your. They got 900 rems and they're still alive. Revelation. Hold on, Marcus. We're here at the top of the hour. I'm Art Bell. Did we or did we not send men to the moon?
+Well, I know, but it still doesn't get past your "they got 900 rems and they're still alive" revelation. Hold on, Marcus. We're here at the top of the hour. I'm Art Bell. Did we or did we not send men to the moon?
 
 [01:27:59] Art Bell:  
 Oh, but Mama, what about the Van Allen radiation belt? 900 rems with a class M flare? Baby, it should have been black, absolutely black. But instead we got those sparkling pictures.
@@ -2758,7 +2782,13 @@ You also had to focus it manually. But you couldn't see the numbers on the dials
 Did you actually get into a spacesuit?
 
 [02:39:37] Marcus Allen:  
-I put on a mock-up of a spacesuit, which is basically a big.
+I put on a mock-up of a spacesuit,
+
+[02:39:40] Art Bell:  
+I see.
+
+[02:39:40] Marcus Allen:  
+Which is basically a big, um-
 
 [02:39:42] Art Bell:  
 And then tried to see how you could set the camera, or if you could, and you couldn't.
@@ -2989,7 +3019,7 @@ Yeah,
 You can dream up anything you like, or you can hear anything you like. Now, your caller would have worked at the receiving stations; they knew the frequencies. But did he also know that he may well have been listening to a frequency transmitted from Earth, bounced off the Moon, and picked up at his receiving station?
 
 [02:49:21] Art Bell:  
-I don't know. I haven't thought about that. Moonbounces. I actually talked about it in the first hour of the program, and somebody called about that. And listen, Marcus, you know what? We're out of time. We've done a whole show. That'll pass.
+I don't know. I haven't thought about that. Moonbounces. I actually talked about it in the first hour of the program, and somebody called about that. And listen, Marcus, you know what? We're out of time. We've done a whole show. That fast.
 
 [02:49:33] Marcus Allen:  
 Have we really?

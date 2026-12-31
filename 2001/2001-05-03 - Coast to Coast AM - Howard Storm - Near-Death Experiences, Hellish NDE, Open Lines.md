@@ -47,7 +47,25 @@ And then you come on the air tonight, and I thought, boy, if this is really how 
 I mean, isn't it kind of stupid? The whole thing. This is an American who's up there, and to me, maybe there's something I really don't know. But we're acting like asses.
 
 [00:27:47] Caller 1 (Sean):  
-And the space station there, you know, I said to myself when I- when they- when I heard they were going to put it up and do it in a joint effort, thinking now this is the way the world should be, and here we go, politics and money and everything. Exactly, gotta screw it up. So that's about it.
+And the space station there, you know, I said to myself when I- when they- when I heard they were going to put it up and do it in a joint effort, thinking now this is the way the world should be, and here we go,
+
+[00:27:59] Art Bell:  
+Yeah.
+
+[00:27:59] Caller 1 (Sean):  
+Petty politics
+
+[00:27:59] Art Bell:  
+Yeah. Yeah.
+
+[00:28:00] Caller 1 (Sean):  
+and money and everything.
+
+[00:28:01] Art Bell:  
+Exactly.
+
+[00:28:01] Caller 1 (Sean):  
+They gotta screw it up. So that's about it.
 
 [00:28:05] Art Bell:  
 Oh, that'll do. Thank you very much. I could not agree with you more. I mean, it's just- it's really- we're acting like asses. Now maybe we're not properly telling our side of the story. Maybe there's some side of the story that I just haven't heard. I don't know. But the whole attitude about this is all wrong. All wrong. Tito, as I said, you know, he's not exactly just a civilian with money. He had a lot of training with NASA. He goes way back with NASA, and he had to go to our former enemy, and that galls me, to buy his way up to a place where we are. And then once there, NASA can't see its way to let us use a channel of communication to communicate with him. They've got to send us to Russia to do that. I think it's embarrassing for us, really embarrassing. That's what we got told by NASA earlier. They gave us the phone number to the Russians. Doesn't that kind of stink? I mean, well.
@@ -548,7 +566,13 @@ You were- you had a long career in art, didn't you?
 Yes.
 
 [00:51:42] Art Bell:  
-What sort of- you were a professor of art, so you taught art, right? Well, that's a whole- that's a world away from where you are right now, that's for sure. So, something really big obviously occurred to you. When did this happen?
+What sort of- you were a professor of art, so you taught art.
+
+[00:51:51] Howard Storm:  
+Right.
+
+[00:51:53] Art Bell:  
+Well, that's a whole- that's a world away from where you are right now, that's for sure. So, something really big obviously occurred to you. When did this happen?
 
 [00:52:05] Howard Storm:  
 On June 1, 1985, I was taking a group of students around Europe, and my wife was along, and we had gone all over Germany and Amsterdam, Sweden, and now we're in France. And it was the last day of the trip. And on that Saturday morning, I was in the hotel talking to a student, and I had an acute pain in my stomach, which I found out later was a hole had broken through my small stomach, and the stomach acid and digestive juices was leaking into my abdominal cavity. It felt like I'd been shot. When I- when it happened, I went right down to the ground, just sort of crumpled up in extreme pain and terror. And I thought that I should see glass breaking from the window because I thought that was the only place that a shot could have come from. It was from outside.
@@ -731,7 +755,7 @@ I felt so strange that I touched my legs and my head because my whole body was s
 So all your senses were way up there.
 
 [01:02:44] Howard Storm:  
-Yeah, it was like everything was on overdrive, and I just thought this was like so bizarre, but I was really happy that I didn't have the pain anymore and that I was alive because the last thing I remembered was dying. Yeah.
+Yeah, it was like everything was on overdrive, and I just thought this was like so bizarre, but I was really happy that I didn't have the pain anymore and that I was alive because the last thing I remembered was dying. And-
 
 [01:03:00] Art Bell:  
 Well, what about the mental concept, though, of intellectually, of standing there looking at yourself? Now that's got to be- that's got to have some impact.
@@ -1700,13 +1724,25 @@ I'll tell you. I'm just about bursting with things to say. Literally about the R
 What was the source of the poisoning?
 
 [02:25:58] Caller 12 (Eric):  
-Gas leak in my home. An old-style gas heater was installed in the kitchen.
+Gas leak in my home. An old-style gas heater was
+
+[02:26:00] Art Bell:  
+Yep.
+
+[02:26:01] Caller 12 (Eric):  
+installed in the kitchen.
 
 [02:26:02] Art Bell:  
 That'd do it.
 
 [02:26:02] Caller 12 (Eric):  
-Called an incomplete burn. Right. No, that'll be familiar.
+Called an incomplete burn.
+
+[02:26:04] Art Bell:  
+Right. No, that'd-
+
+[02:26:05] Caller 12 (Eric):  
+You're probably familiar.
 
 [02:26:05] Art Bell:  
 Yes.
@@ -2021,7 +2057,13 @@ Here's one more I got for you.
 Yes.
 
 [02:41:41] Caller 17 (Ray):  
-I'm rereading a book that I've read by the Dalai Lama, and you know it's a Buddhist tenet to try to be conscious in the present as much as you can, rather than thinking of the past or worrying of the future. Okay.
+I'm rereading a book that I've read by the Dalai Lama, and you know it's a Buddhist tenet to try to be conscious in the present as much as you can, rather than thinking of the past
+
+[02:41:55] Art Bell:  
+Yes.
+
+[02:41:55] Caller 17 (Ray):  
+or worrying of the future. Okay?
 
 [02:41:57] Art Bell:  
 Yes, sure.
@@ -2036,7 +2078,19 @@ Yeah, you too, sir. Take care. First-time caller line, you're on the air. Hello.
 Hello.
 
 [02:42:19] Art Bell:  
-Hello. Turn your radio off, please. Number one. Yes, this is Art, indeed.
+Hello. Turn your radio
+
+[02:42:21] Caller 18 (David):  
+Art?
+
+[02:42:21] Art Bell:  
+off, please. Number one.
+
+[02:42:23] Caller 18 (David):  
+Okay.
+
+[02:42:23] Art Bell:  
+Yes, this is Art, indeed.
 
 [02:42:24] Caller 18 (David):  
 Hi, I'm a short-time listener. I've been listening for about three months now.
@@ -2159,13 +2213,13 @@ Yes, hi, Art. Hi, this is atheist Bill from West Hartford, Connecticut.
 I told you before, Bill, don't bill yourself as an atheist, because Bill, I don't care.
 
 [02:45:05] Caller 20 (Bill):  
-Oh well, the reason I'm doing is because of your guest.
+Oh well, the reason I'm doing is because of your guest tonight.
 
-[02:45:06] Art Bell:  
-I'm well, yeah, but you always do it. I'm telling you, stop it.
+[02:45:07] Art Bell:  
+I'm- well, yeah, but you always do it. I'm telling you, stop it.
 
 [02:45:11] Caller 20 (Bill):  
-Okay, I will.
+Okay, I will. I promise, but-
 
 [02:45:11] Art Bell:  
 Okay, stop. Just say this is Bill. You're an atheist. I don't care. I'm an agnostic, and you shouldn't care.
@@ -2933,7 +2987,13 @@ Yeah, that's how it goes. Yeah, that's right. I'm not sure what that's all about
 Yeah, well, you have to tell jokes when you're at a funeral; you go nuts. You know, like a wake type when you're sitting around for hours.
 
 [03:12:31] Art Bell:  
-Yes, well, I don't personally believe in funerals. I- my view is that once the person is gone, that's just their body. Yeah, they're long gone, and you're gonna- if you're gonna make peace with them or help them out, it's gonna be mentally in your own connection with God.
+Yes, well, I don't personally believe in funerals. I- my view is that once the person is gone, that's just their body.
+
+[03:12:41] Caller 30:  
+Yeah.
+
+[03:12:42] Art Bell:  
+They're long gone, and you're gonna- if you're gonna make peace with them or help them out, it's gonna be mentally in your own connection with God.
 
 [03:12:50] Caller 30:  
 I think so too.

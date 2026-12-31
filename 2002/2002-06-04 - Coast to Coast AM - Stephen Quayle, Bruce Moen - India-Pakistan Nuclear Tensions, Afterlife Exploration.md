@@ -497,10 +497,16 @@ And so my basic approach was to try to find a way to get evidence of the existen
 Right.
 
 [00:40:10] Bruce Moen:  
-And my approach to that was to learn how to find and communicate with deceased people through the Lifeline program at the Monroe Institute, and we can talk more details about that after a bit. But to learn to find a way to communicate with people who are deceased, try to gather information from them. I would have no other way of knowing except by communication with them, and then find a person in the physical world who knew the deceased, who could either verify or refute the information that I gathered. So that was my basic approach: communicate with a dead person,
+And my approach to that was to learn how to find and communicate with deceased people through the Lifeline program at the Monroe Institute, and we can talk more details about that after a bit. But to learn to find a way to communicate with people who are deceased, try to gather information from them. I would have no other way of knowing except by communication with them, and then find a person in the physical world who knew the deceased, who could either verify or refute the information that I gathered. So that was my basic approach: communicate with a dead person.
 
 [00:40:45] Art Bell:  
-Communicate with the dead. That's good. Through what means, Bruce?
+Communicate with the dead.
+
+[00:40:46] Bruce Moen:  
+And-
+
+[00:40:46] Art Bell:  
+That's good. Through what means, Bruce?
 
 [00:40:52] Bruce Moen:  
 Well, in the beginning, it was well. I can't say the beginning, but in my early approach to it, it was using techniques that were taught, as you mentioned in the introduction, at a place called the Monroe Institute, and in a program called Lifeline.

@@ -118,16 +118,22 @@ What's going on here?
 That gentleman, that staff sergeant, may have been telling me the exact truth, but times must have changed since I was in the military.
 
 [00:18:56] Art Bell:  
-Well, if he's the commander of the base, then then I'll tell you the cutbacks have been underrated, underreported. Yes,
+Well, if he's the commander of the base, then then I'll tell you the cutbacks have been underrated, underreported. Oh, my God.
 
-[00:19:05] Peter Davenport:  
-That's his point. But he said he was unable to put me in touch with a duty officer or a command officer at all tonight. That I'd have to talk to their public relations officer tomorrow.
+[00:19:04] Peter Davenport:  
+Yes, that's his point. But he said he was unable to put me in touch with a duty officer or a command officer at all tonight. That I'd have to talk to their public relations officer tomorrow.
 
 [00:19:18] Art Bell:  
-All right. Well, maybe giving out your reporting number up there will get us some more detailed reports, or who knows, maybe somebody got a picture. So let's give out your number. Yeah,
+All right. Well, maybe giving out your reporting number up there will get us some more detailed reports, or who knows, maybe somebody got a picture. So-
 
-[00:19:29] Peter Davenport:  
-The UFO Hotline in Seattle is area code 206-722-3000, 722-3000 in Seattle, and I'll give out our new website address if I may.
+[00:19:28] Peter Davenport:  
+You bet.
+
+[00:19:28] Art Bell:  
+Let's give out your number.
+
+[00:19:30] Peter Davenport:  
+Yeah, the UFO Hotline in Seattle is area code 206-722-3000, 722-3000 in Seattle, and I'll give out our new website address if I may.
 
 [00:19:43] Art Bell:  
 I didn't even know you had one.
@@ -547,10 +553,10 @@ Yeah.
 You know the Nordics that supposedly the you know that many of the Germans or the Caucasian races are then descended from. Then on the other hand.
 
 [00:47:32] Art Bell:  
-Yes, very quickly. Okay,
+Yes, very quickly.
 
 [00:47:33] Sean David Morton:  
-On the other hand, you have the plasma craft that seem to be very much in touch with the indigenous peoples, the American Indians, the Mexicans, the.
+Okay, on the other hand, you have the plasma craft that seem to be very much in touch with the indigenous peoples, the American Indians, the Mexicans, the.
 
 [00:47:40] Art Bell:  
 A lot to do with the environment, that kind of thing.
@@ -625,10 +631,10 @@ Okay, yeah, on the well, on the outside, on the inside, inside the pyramid.
 The main part of the pyramid.
 
 [00:54:19] Sean David Morton:  
-Wherever you can you can shoot all over the Giza Plateau with permission. Right,
+Wherever. You can shoot all over the Giza Plateau with permission. But-
 
-[00:54:23] Art Bell:  
-Right.
+[00:54:22] Art Bell:  
+Right. Right.
 
 [00:54:24] Sean David Morton:  
 You move one rock, you pick up one rock, and you move it five inches wherever. That takes an entire series of permits that have to be filled out and approved, not just by Zahi Hawass, but also by the Supreme Council of Antiquities, which is a cabinet member that is directly appointed by President Mubarak, and you have to have the backing of a major university, you have to have funding, and you have to have a plan, which then has to be presented to the FCU.
@@ -739,10 +745,28 @@ No, it's all primarily limestone, you know.
 Exactly.
 
 [01:00:43] Sean David Morton:  
-And as a matter of fact, they were sort of shocked when they found that the dead areas underneath the Sphinx might in fact be made out of a red granite substance. These you know these stone boxes that they that they found the one that's sort of back towards the back of the Sphinx it's sounding as though it's a very, very hard red granite. Of course red granite has to be shipped in from Aswan, but it's what the whole interior of the King's Chamber inside Giza is made up of the red granite. I my prediction on this is that there Zahi Hawass and the various Egyptian officials the one biggest problem has been that I don't think anybody has gone about this right. We have the ARE the Edgar Cayce Institute has for many years wanted to prove the Edgar Cayce predictions about the lost library of Atlantis in the Hall of Records. Yes. Zahi Hawass has said that this is just American hallucinations.
+And as a matter of fact, they were sort of shocked when they found that the dead areas underneath the Sphinx might in fact be made out of a red granite substance. These you know these stone boxes that they that they found the one that's sort of back towards the back of the Sphinx it's sounding as though it's a very, very hard red granite. Of course red granite has to be shipped in from Aswan, but it's what the whole interior of the King's Chamber inside Giza is made up of the red granite. I my prediction on this is that there Zahi Hawass and the various Egyptian officials the one biggest problem has been that I don't think anybody has gone about this right. We have the ARE the Edgar Cayce Institute has for many years wanted to prove the Edgar Cayce predictions about-
+
+[01:01:33] Art Bell:  
+Correct.
+
+[01:01:33] Sean David Morton:  
+The lost library of Atlantis in the Hall of Records.
+
+[01:01:35] Art Bell:  
+Yes.
+
+[01:01:36] Sean David Morton:  
+Zahi Hawass has said that this is just American hallucinations.
 
 [01:01:40] Art Bell:  
-Well, Zahi, let me stop you there. He says a lot of things. Yes. Now, I know that you've got to maintain some sort of relationship, so you probably have to be careful of what you're saying. And if you do tell me that, so I know. Okay. Your what? What is your impression of Zahi Hawass, the man?
+Well, Zahi, let me stop you there. He says a lot of things.
+
+[01:01:44] Sean David Morton:  
+Yes.
+
+[01:01:44] Art Bell:  
+Now, I know that you've got to maintain some sort of relationship, so you probably have to be careful of what you're saying. And if you do tell me that, so I know. Okay. Your what? What is your impression of Zahi Hawass, the man?
 
 [01:01:59] Sean David Morton:  
 He was a wonderfully nice man. He's well respected by the people that work for him. You know, in Egypt, he's controversial. Some people, you know, love him.
@@ -766,10 +790,16 @@ As a matter of fact, it was said that Zahi said, "Should they show up, he will d
 Well,
 
 [01:02:44] Art Bell:  
-In other words, it didn't sound like he was real happy with them. Now, what's going on there? Well, Graham
+In other words, it didn't sound like he was real happy with them. Now, what's going on there?
 
-[01:02:51] Sean David Morton:  
-Said some very harsh things in his book about about Zahi. Specifically, you know Graham Hancock and Bauval wrote Message of the Sphinx. Yes, I do. And also the Boris Said Zahi did not feel as though he was well represented in the Boris Said piece that they did for NBC, which was also called "Message of the Sphinx" or "Mystery of the Sphinx." I'm sorry. And you know, Boris Zahi had theories that were directly opposite to the theories that they were presenting, and he was given you know like 10 seconds in the entire documentary, and basically made to look sort of like a buffoon, which is what you know, which was what they didn't appreciate. You also have to remember too that their entire attitude is, look, you can't hurt the Sphinx, you can't hurt the pyramid. They belong to the world. The minute you get a bunch of crazy Americans going in there, you they get heat in the German press and the British press all over the world. There was a big controversy about opening that door at the end of the starship. You know, they sent the Upuaut up there.
+[01:02:50] Sean David Morton:  
+Well, Graham said some very harsh things in his book about Zahi. Specifically, you know Graham Hancock and Bauval wrote The Message of the Sphinx.
+
+[01:03:02] Art Bell:  
+Yes, I do.
+
+[01:03:02] Sean David Morton:  
+And also the Boris Said Zahi did not feel as though he was well represented in the Boris Said piece that they did for NBC, which was also called "Message of the Sphinx" or "Mystery of the Sphinx." I'm sorry. And you know, Boris Zahi had theories that were directly opposite to the theories that they were presenting, and he was given you know like 10 seconds in the entire documentary, and basically made to look sort of like a buffoon, which is what you know, which was what they didn't appreciate. You also have to remember too that their entire attitude is, look, you can't hurt the Sphinx, you can't hurt the pyramid. They belong to the world. The minute you get a bunch of crazy Americans going in there, you they get heat in the German press and the British press all over the world. There was a big controversy about opening that door at the end of the starship. You know, they sent the Upuaut up there.
 
 [01:03:52] Art Bell:  
 Yes.
@@ -1678,13 +1708,28 @@ I used to live in Hermosa Beach. I loved it.
 Yeah, it's a nice place, isn't it?
 
 [02:51:14] Caller 5 (George):  
-Yeah. My question: I recently read a Catholic periodical of a friend of mine, in which the writer of the thing, I think he was a priest, he may not have been, he was talking about Satan, and he said Satan is puts great stock in symbolism, thus the six six six thing. Yes. And he said, notice the twice six six is thirteen thirty two when the Catholic Church split apart.
+Yeah. My question: I recently read a Catholic periodical of a friend of mine, in which the writer of the thing, I think he was a priest, he may not have been, he was talking about Satan, and he said Satan is puts great stock in symbolism, thus the six six six thing.
+
+[02:51:33] Sean David Morton:  
+Yes.
+
+[02:51:34] Caller 5 (George):  
+And he said, notice the twice six six is thirteen thirty two when the Catholic Church split apart.
 
 [02:51:41] Sean David Morton:  
-Mm.
+Mm-hmm.
 
-[02:51:41] Caller 5 (George):  
-Three times six six six is nineteen ninety he said. Maybe we can expect some. This is all leading up to 1998, isn't it, Art?
+[02:51:42] Caller 5 (George):  
+Three times six six six is nineteen ninety-eight.
+
+[02:51:45] Sean David Morton:  
+Hmm.
+
+[02:51:46] Caller 5 (George):  
+He said maybe we can expect some-
+
+[02:51:50] Sean David Morton:  
+This is all leading up to 1998, isn't it, Art?
 
 [02:51:52] Art Bell:  
 Yeah, it sure seems to be.

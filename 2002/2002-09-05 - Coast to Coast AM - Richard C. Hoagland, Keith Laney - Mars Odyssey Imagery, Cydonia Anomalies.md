@@ -86,10 +86,13 @@ With the provision that the data we are looking at is real, which I'll get into 
 Yes,
 
 [00:06:54] Richard C. Hoagland:  
-I would say that my confidence level is now 99.999999%. That's fine.
+I would say that my confidence level is now 99.999999%.
 
-[00:07:03] Art Bell:  
-I think it's there.
+[00:07:02] Art Bell:  
+That's pretty high.
+
+[00:07:02] Richard C. Hoagland:  
+In other words, I think it's there.
 
 [00:07:04] Art Bell:  
 All right now,
@@ -1136,7 +1139,31 @@ Wow! This is a real wow. Everybody out there needs to go to my website, and afte
 Now it jumps out even more if you cant your head a little bit to the left.
 
 [00:40:22] Art Bell:  
-Richard, it had no problem. You know me. Yes, I do. If I can't see something, I'll say it right away, and this is almost too good, Richard. Are you sure you haven't been had?
+Richard, it had no problem. You know me.
+
+[00:40:25] Richard C. Hoagland:  
+Yes, I do.
+
+[00:40:25] Art Bell:  
+If I can't see something, I'll say it-
+
+[00:40:27] Richard C. Hoagland:  
+Very well.
+
+[00:40:27] Art Bell:  
+I'll say it right away,
+
+[00:40:28] Richard C. Hoagland:  
+Yep.
+
+[00:40:28] Art Bell:  
+And this is-
+
+[00:40:31] Richard C. Hoagland:  
+Yeah.
+
+[00:40:31] Art Bell:  
+Is almost too good, Richard. Are you sure you haven't been had?
 
 [00:40:35] Richard C. Hoagland:  
 No, because let me tell you how we did this, and it's the steps, it's the process, and we've got what three minutes till, maybe a minute till the end of this segment, right?
@@ -1919,7 +1946,13 @@ Only as good as your data integrity. And what we have done is we have emailed Dr
 Yes.
 
 [01:12:58] Richard C. Hoagland:  
-The image on the left, at least we think it's the image you're going to find, is the image on the NASA THEMIS website tonight. If you look at them side by side, yes. You'll see that the image on the right is crystal clear, has stunning multispectral colors, has all kinds of subtle shadings, and of course the block-like features that we think are the city underneath the dust.
+The image on the left, at least we think it's the image you're going to find, is the image on the NASA THEMIS website tonight. If you look at them side by side,
+
+[01:13:08] Art Bell:  
+Yes.
+
+[01:13:09] Richard C. Hoagland:  
+You'll see that the image on the right is crystal clear, has stunning multispectral colors, has all kinds of subtle shadings, and of course the block-like features that we think are the city underneath the dust.
 
 [01:13:21] Art Bell:  
 Right.
@@ -2600,16 +2633,16 @@ Well, look at Enron. Look at WorldCom. You know, there are ways in the legal sys
 Now, Keith, you and Richard, you both been getting cyber attacks.
 
 [01:40:10] Keith Laney:  
-Oh yeah.
+Oh yes.
 
 [01:40:10] Art Bell:  
 Oh,
 
 [01:40:11] Richard C. Hoagland:  
-This is very interesting.
+Oh, this is very interesting. This is a very important part.
 
 [01:40:12] Art Bell:  
-Very, very heavy cyber attacks, right?
+Very, very heavy, heavy cyber attacks, right?
 
 [01:40:15] Keith Laney:  
 My firewall is logging some big dogs too.
@@ -2617,17 +2650,26 @@ My firewall is logging some big dogs too.
 [01:40:18] Art Bell:  
 Yeah.
 
-[01:40:19] Keith Laney:  
-Give us the name. Yeah, this is a bit disturbing because you know I mean like last week when Richard was on the last time, I couldn't even get on the internet, not at all, and I mean I've got a broadband connection and it works quickly.
+[01:40:19] Richard C. Hoagland:  
+Give them the name.
+
+[01:40:20] Keith Laney:  
+Yeah, this is a bit disturbing because you know I mean like last week when Richard was on the last time,
+
+[01:40:26] Art Bell:  
+Yes.
+
+[01:40:27] Keith Laney:  
+I couldn't even get on the internet, not at all, and I mean I've got a broadband connection and it works quickly.
 
 [01:40:33] Art Bell:  
 Yeah, well that can be done relatively easily.
 
 [01:40:35] Keith Laney:  
-Oh yeah, it's a DoS attack, right?
+Oh yeah, that's a DoS attack, okay?
 
-[01:40:38] Art Bell:  
-DoS, denial of service.
+[01:40:37] Art Bell:  
+Right. DoS, denial of service.
 
 [01:40:39] Keith Laney:  
 And the board suffered it, and as I'm going to understand, the ENVI website, Research Systems, they had to come offline because of it too. Now you know this is a you know why would they do this?
@@ -2822,13 +2864,37 @@ Look at the graph at the top. You see the crosshairs over the image.
 Yes.
 
 [01:51:14] Richard C. Hoagland:  
-Okay. What ENVI does is allows you to lay two lines like this, and it plots the intensity in three colors of the vertical line and the horizontal line. Right. I believe the horizontal line is up on top. The vertical line is underneath the pictures.
+Okay. What ENVI does is allows you to lay two lines like this, and it plots the intensity
+
+[01:51:21] Art Bell:  
+Uh-huh.
+
+[01:51:21] Richard C. Hoagland:  
+In three colors of the vertical line and the horizontal line.
+
+[01:51:25] Art Bell:  
+Right.
+
+[01:51:25] Richard C. Hoagland:  
+I believe the horizontal line is up on top. The vertical line is underneath the pictures.
 
 [01:51:29] Art Bell:  
 Right.
 
 [01:51:30] Richard C. Hoagland:  
-Look at the top line just because it's simpler. All right. Okay. That's the horizontal line which goes across the fort. By the way, over on the left.
+Look at the top line just because it's simpler. All right?
+
+[01:51:33] Art Bell:  
+Okay.
+
+[01:51:33] Richard C. Hoagland:  
+That's the horizontal line which
+
+[01:51:34] Art Bell:  
+Yes.
+
+[01:51:34] Richard C. Hoagland:  
+Goes across the fort. By the way, over on the left.
 
 [01:51:36] Art Bell:  
 Yes.
@@ -3320,10 +3386,34 @@ We are going to find out. And 20 million people out there tonight, I'm sure, wou
 And either that or.
 
 [02:16:42] Richard C. Hoagland:  
-Wouldn't this be kind of a cool thing for him to come on and say, "Oh, Bolden, you are the world's biggest scab. We really got you good." Wouldn't that be really cool?
+Wouldn't this be kind of a cool thing for him to come on and say,
+
+[02:16:44] Art Bell:  
+Either that-
+
+[02:16:44] Richard C. Hoagland:  
+"Oh, Hoagland, you are the world's biggest sap.
+
+[02:16:47] Art Bell:  
+Yeah.
+
+[02:16:47] Richard C. Hoagland:  
+We really got you good."
+
+[02:16:48] Art Bell:  
+Yeah.
+
+[02:16:48] Richard C. Hoagland:  
+Wouldn't that be really cool?
 
 [02:16:49] Art Bell:  
-I don't think he'd do that. I don't think he'd do that, Richard. People understand what "ha ha ha, I got you" means from a government guy. That means that he did a fraud, and that would be well.
+I don't think he'd do that.
+
+[02:16:50] Richard C. Hoagland:  
+He's not doing it.
+
+[02:16:51] Art Bell:  
+I don't think he'd do that, Richard. People understand what "ha ha ha, I got you" means from a government guy. That means that he did a fraud, and that would be well.
 
 [02:17:00] Richard C. Hoagland:  
 We're going to get them.
@@ -3398,7 +3488,13 @@ Do you know what the real BAMF? Who's by the way, his bio is on the web. Is invo
 What?
 
 [02:18:48] Richard C. Hoagland:  
-Among other things, what the Society for Creative Anachronisms.
+Among other things?
+
+[02:18:49] Art Bell:  
+What?
+
+[02:18:49] Richard C. Hoagland:  
+The Society for Creative Anachronisms.
 
 [02:18:53] Art Bell:  
 What? Do you know what that is? The Society for Creative Anachronisms, like BAMF, right?

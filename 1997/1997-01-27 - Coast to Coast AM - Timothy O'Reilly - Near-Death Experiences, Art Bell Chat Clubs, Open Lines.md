@@ -1285,7 +1285,13 @@ It gains mass while it's in the body.
 Mm-hmm.
 
 [01:55:37] Art Bell:  
-You know that's as possible as anything else. Hey, you know what? Mass equals weight.
+You know that's as possible as anything else, I suppose.
+
+[01:55:40] Caller 12 (Danielle):  
+Hey, you know what?
+
+[01:55:41] Art Bell:  
+Mass equals weight.
 
 [01:55:43] Caller 12 (Danielle):  
 Well, energy gets converted into matter, right?

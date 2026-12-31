@@ -692,7 +692,7 @@ Mentioned.
 Well, I think they've got
 
 [00:54:10] Art Bell:  
-Mentioned, sir. No indictments.
+Mentioned, sir. Mentioned. No indictments.
 
 [00:54:13] Caller 10:  
 It's matter of time.

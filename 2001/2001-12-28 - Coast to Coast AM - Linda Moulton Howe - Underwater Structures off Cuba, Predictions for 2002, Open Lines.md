@@ -1831,19 +1831,19 @@ Hi, Art.
 Yes, sir.
 
 [01:50:08] Caller 18 (Mark):  
-Hi. That's really strange. I think that was my sister. I just called you. Are you got in contact with Carol in
+Hi. That's really strange. I think that was my sister that just called you, or you got in contact with, Carol in Buffalo?
 
-[01:50:15] Art Bell:  
-You think that was your sister?
+[01:50:14] Art Bell:  
+You think- you think that was your sister?
 
 [01:50:17] Caller 18 (Mark):  
 Absolutely, sounds just like her.
 
 [01:50:18] Art Bell:  
-Do you realize the odds of that? That's pretty strange.
+Do you realize the odds of that?
 
-[01:50:24] Caller 18 (Mark):  
-I got.
+[01:50:21] Caller 18 (Mark):  
+That's pretty strange. I got-
 
 [01:50:25] Art Bell:  
 You really think that was your sister?

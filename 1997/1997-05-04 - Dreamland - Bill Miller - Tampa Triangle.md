@@ -531,7 +531,13 @@ It was a big story.
 Uh huh.
 
 [00:34:16] Bill Miller:  
-The image of the Virgin Mary appeared on this glass building, the glass face of the building, and nobody could explain it. And of course, the skeptics right away said, "It's well water on the glass," except that this image was three or four stories high, and just by chance, they had a convention of glass scientists from Pittsburgh Plate Glass, and these are the top guys in the industry. So the local newspaper loaded all these scientists onto the bus and brought them over to the Virgin Mary, you know, to see what they said, and they couldn't explain it. And these are the guys that, you know, are really into glass, and they could not explain how this was on there.
+The image of the Virgin Mary appeared on this glass building, the glass face of the building, and nobody could explain it. And of course, the skeptics right away said, "It's well water on the glass," except that this image was three or four stories high, and just by chance, they had a convention of glass scientists from Pittsburgh Plate Glass, and these are the top guys in the industry. So the local newspaper loaded all these scientists onto the bus and brought them over to the Virgin Mary-
+
+[00:34:41] Art Bell:  
+Naturally.
+
+[00:34:42] Bill Miller:  
+You know, to see what they said, and they couldn't explain it. And these are the guys that, you know, are really into glass, and they could not explain how this was on there.
 
 [00:34:52] Art Bell:  
 Are there any photographs of this?
@@ -581,7 +587,19 @@ But boy, that's a terrific story. That's right where I'm working.
 And that comes from the National UFO Reporting Center. It was just faxed to me, and I would love to get a copy of that videotape, Captain. So, I guess strange things occur at sea.
 
 [00:39:56] Bill Miller:  
-Oh boy, I'll tell you. And oh, you talked about the Magellan GPS. Oh, excellent, excellent unit. It sets the standard for excellence in the GPS navigation industry. They're wonderful units.
+Oh boy, I'll tell you. And oh, you talked about the Magellan GPS.
+
+[00:40:01] Art Bell:  
+Oh.
+
+[00:40:01] Bill Miller:  
+Excellent, excellent unit. It sets-
+
+[00:40:03] Art Bell:  
+I know.
+
+[00:40:03] Bill Miller:  
+The standard for excellence in the GPS navigation industry. They're wonderful units.
 
 [00:40:07] Art Bell:  
 I know it, and we get we can't keep them.
@@ -1114,7 +1132,13 @@ Yeah, I have friends. I used to work for the Department of Transportation, and t
 Good heavens! So I guess I guess, Captain, a lot of people down there apparently know about this.
 
 [01:08:18] Bill Miller:  
-Yes, the fellow that he rode the bridge down when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
+Yes, the fellow that- he rode the bridge down. When the bridge collapsed, it fell on top of the ship.
+
+[01:08:23] Art Bell:  
+He rode the bridge down.
+
+[01:08:24] Bill Miller:  
+He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
 
 [01:08:40] Art Bell:  
 Wow,
@@ -1168,10 +1192,10 @@ And my husband tried to talk him out of it. He said, "You're going to get caught
 My God, this must be the night for first person testimony.
 
 [01:10:24] Caller 8:  
-Yeah, but the reason Herbie got caught was because he went to my husband's parents' home in Chicago to let them know that he was okay, and my and his parents were arrested because they didn't turn him in. In fact, they had been given the death penalty as well. He had that part of it right anyway.
+Yeah, but the reason Herbie got caught was because he went to my husband's parents' home in Chicago to let them know that he was okay, and my and his parents were arrested because they didn't turn him in. In fact, they had been given the death penalty.
 
-[01:10:47] Art Bell:  
-All right, thank you very much. God, I don't know where everybody's coming from tonight, but you've touched something in them, Captain. Strange, strange stories indeed. Again, the Tampa Tampa Triangle Dead Zone is available by calling. Give the eight hundred number if you would.
+[01:10:45] Art Bell:  
+Penalty, yes. Well, he had that part of it right anyway. All right, thank you very much. God, I don't know where everybody's coming from tonight, but you've touched something in them, Captain. Strange, strange stories indeed. Again, the Tampa Tampa Triangle Dead Zone is available by calling. Give the eight hundred number if you would.
 
 [01:11:06] Bill Miller:  
 800-929-7447. 800-929-7447.
