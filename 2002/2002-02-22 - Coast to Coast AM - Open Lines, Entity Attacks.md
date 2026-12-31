@@ -952,10 +952,10 @@ Well, see, there you are.
 Whatever alias he wants to use, that's fine. He can't hide. He can't hide from the Lord, and I'm going to tell you something, Mister Bell. You are going around on your airwaves saying there is a great lie. What makes you think you? What makes you think you? You are bringing.
 
 [01:06:04] Art Bell:  
-What makes you think you're bringing the word of the Lord?
+What makes you think you're bringing the word of the Lord? Huh?
 
-[01:06:07] Caller 11 (J.C.):  
-Huh? When I have direct communications, it's hard to argue with God.
+[01:06:08] Caller 11 (J.C.):  
+When I have direct communications, it's hard to argue with God.
 
 [01:06:11] Art Bell:  
 How? How direct?

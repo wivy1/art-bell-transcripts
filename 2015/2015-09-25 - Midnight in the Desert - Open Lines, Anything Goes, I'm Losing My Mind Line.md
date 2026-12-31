@@ -41,7 +41,13 @@ Yeah, Philadelphia.
 Okay.
 
 [00:10:09] Caller 1:  
-Coming in a couple days. He is. Now, my question is: Well, yesterday I could have sworn you had the same guest on. It felt like deja vu. I don't know if, like, you weren't there or whatever, but
+Pope's coming in a couple days.
+
+[00:10:11] Art Bell:  
+He is, yes.
+
+[00:10:11] Caller 1:  
+Now, my question is: Well, yesterday I could have sworn you had the same guest on. It felt like deja vu. I don't know if, like, you weren't there or whatever, but
 
 [00:10:20] Art Bell:  
 What do you mean?
@@ -264,7 +270,13 @@ Hey.
 I'm calling from La Crosse, Wisconsin.
 
 [00:28:53] Art Bell:  
-You are okay. Yes. And you think you're losing your mind? Why?
+You are. Okay.
+
+[00:28:55] Caller 5:  
+Yes.
+
+[00:28:56] Art Bell:  
+And you think you're losing your mind? Why?
 
 [00:29:00] Caller 5:  
 Oh hell yeah, I am. Excuse it. I know I'm not supposed to swear.
@@ -555,10 +567,10 @@ Hello.
 Hello, Michelle. I can barely hear you.
 
 [00:41:37] Caller 8 (Michelle):  
-Hi.
+Hi. Hi, Art. It's Michelle-
 
 [00:41:38] Art Bell:  
-Okay. You're on some kind of a Michelle. Hold on. You're on a computer or something, right?
+Get- Okay. You're on some kind of a- Michelle, hold on. You're on a computer or something, right?
 
 [00:41:43] Caller 8 (Michelle):  
 Yes.
@@ -887,7 +899,13 @@ I don't think it was Peter Davenport.
 Peter Davenport, right? But you, anyway, he took pictures.
 
 [00:52:01] Caller 9:  
-Yes, of the dents only. Okay. Yeah, I don't know if there was hair. We didn't see because believe me, I looked at that bumper. I looked at the everywhere for hair. I wanted some, you know,
+Yes, of the dents only.
+
+[00:52:04] Art Bell:  
+Okay.
+
+[00:52:05] Caller 9:  
+Yeah, I don't know if there was hair. We didn't see because believe me, I looked at that bumper. I looked at the everywhere for hair. I wanted some, you know,
 
 [00:52:14] Art Bell:  
 Some hair.
@@ -1019,9 +1037,21 @@ Yeah, well, I say that every day to the old lady. It doesn't work.
 Is that who I'm hearing in the background?
 
 [00:56:28] Caller 10 (Russell):  
-Yeah. Yes, absolutely.
+Yeah.
+
+[00:56:28] Art Bell:  
+Uh-huh.
+
+[00:56:29] Caller 10 (Russell):  
+Yes.
 
 [00:56:30] Art Bell:  
+Okay.
+
+[00:56:30] Caller 10 (Russell):  
+Absolutely.
+
+[00:56:31] Art Bell:  
 I mean, try it. It'll make you. We got to put some feeling. I'm mad as hell, and I'm not going to take it anymore.
 
 [00:56:37] Caller 10 (Russell):  
@@ -1617,7 +1647,13 @@ Yeah. Well, she goes out and buys food.
 She?
 
 [01:20:37] Caller 18 (Richard):  
-Yeah. Okay. She. But it just seems like people are nuts. It's just like there's no consequences for anything. And they lie like it not. They lie like it's nothing anymore. I mean, I'm not that old,
+Yeah.
+
+[01:20:38] Art Bell:  
+Okay.
+
+[01:20:38] Caller 18 (Richard):  
+She. But it just seems like people are nuts. It's just like there's no consequences for anything. And they lie like it not. They lie like it's nothing anymore. I mean, I'm not that old,
 
 [01:20:51] Art Bell:  
 Right?
@@ -1803,10 +1839,16 @@ And all the time you're feeling this, you're seeing this, whatever in the hell i
 Yeah, and I reached my hand into it, believe it or not, and I don't know. Looking back at it now, I don't know what I was thinking.
 
 [01:27:50] Art Bell:  
-Probably trying to reach in and grab its liver, and yeah, get out.
+Probably trying to reach in and grab its liver and yank it out.
 
 [01:27:55] Caller 19 (Ed):  
-Cold shot of electricity shoot up my arm, and then I'm backed towards backed away like it was backing away towards the wall, and it dissipated like smoke would. So pretty freaked out, thinking I was seeing things. Talking to my wife, not really telling anybody else. Don't want to be judged, you know.
+Cold shot of electricity shoot up my arm.
+
+[01:27:58] Art Bell:  
+Really?
+
+[01:27:59] Caller 19 (Ed):  
+And then, um, backed toward- backed away like it was backing away towards the wall, and it dissipated like smoke would. So pretty freaked out, thinking I was seeing things. Talking to my wife, not really telling anybody else. Don't want to be judged, you know.
 
 [01:28:13] Art Bell:  
 What did your wife say?
@@ -2337,7 +2379,7 @@ Taking business classes right now, and we just had the CEO of a furniture compan
 Well, a lot of bad things happen when you declare bankruptcy. I mean, people are suddenly out of work, out of jobs. Yeah, maybe you walk away at the right time, but see, Donald's going to be real upset with me for this. But the fact is that it impacts
 
 [01:48:38] Caller 26 (Chelsea):  
-More with me.
+Probably more with me.
 
 [01:48:41] Art Bell:  
 All right. Well, listen. Thank you for the call, and

@@ -77,10 +77,10 @@ I see. All right.
 As far as from an evidence point of view, you're right. Roswell, Corona, but that's still going to remain a mystery because nobody was inside the ship. Nobody was actually there when it happened. There are physical bodies. There were reports by deathbed statements by General Ramey, who admitted that they were there, that the bodies were there, that they saw the craft. So that's a good case as far as something physically crashing and physical evidence. And here's the body. Travis Walton case was an abduction that happened in front of a number of witnesses. Travis had an experience inside the ship and obviously lived to tell about it. And the Billy Meier case is kind of the next step because now it's okay. Here we are. It's not so much a revelation as it is a confirmation. And here's what the universe is all about. And here's where we're going. And here's some notes for you to take back to your people to show. Here's the true history of planet Earth. Here's where we see you're going. here's what's going on in your planet and your solar system and your universe right now.
 
 [00:11:20] Art Bell:  
-All right,
+All right, well, look.
 
-[00:11:21] Sean David Morton:  
-Look. Grown up version of ET.
+[00:11:20] Sean David Morton:  
+It's kind of the grown-up version of ET.
 
 [00:11:22] Art Bell:  
 Yeah, look, you've been intimately involved, I guess, in this case and in some of the other major cases, and you sound like a rational person to me. How convinced are you that this is all the real thing?
@@ -236,13 +236,10 @@ Actually, closest broadcast point to Area 51 in the nation that I know of. It's 
 Good evening, Art.
 
 [00:22:03] Art Bell:  
-We are, you know, right adjacent to Area 51 here.
+We are, you know, right adjacent to Area 51 here. Just-
 
-[00:22:06] Sean David Morton:  
-Yes, I know.
-
-[00:22:08] Sean David Morton:  
-You're very, very, very close to the base.
+[00:22:07] Sean David Morton:  
+Yes, I know. You're very, very, very close to the base.
 
 [00:22:09] Art Bell:  
 Yes, and I'm telling you, Sean, there are weird things in the sky.
@@ -684,10 +681,10 @@ I have I'd have a vision that it strikes in the Atlantic Ocean in the northern p
 All right. I've heard others say it will strike in Nevada. I just wanted to be sure that that wasn't where you thought it was going to strike.
 
 [01:03:36] Sean David Morton:  
-I don't I don't think so. I don't I don't. I mean it could hit anywhere,
+I don't I don't think so. I don't I don't. I mean it could hit anywhere, but-
 
 [01:03:39] Art Bell:  
-But well that's true. All right, Sean. Hold on. We're at the bottom of the hour. Sean Morton is my guest, and at least here's one guest who says it will not be Nevada that evaporates in a meteor strike or whatever. For that I'm thankful. We'll be back with more from the CBC Radio
+Well, that's true. All right, Sean. Hold on. We're at the bottom of the hour. Sean Morton is my guest, and at least here's one guest who says it will not be Nevada that evaporates in a meteor strike or whatever. For that I'm thankful. We'll be back with more from the CBC Radio
 
 [01:05:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1183,10 +1180,7 @@ Yes, sir.
 All right. A lot of people want to talk to you, Sean.
 
 [01:42:38] Sean David Morton:  
-All right.
-
-[01:42:39] Sean David Morton:  
-I hope that's good.
+All right. I hope that's good.
 
 [01:42:39] Art Bell:  
 That's good. That's good. On the wild card line, you're on the air with Sean Morton. Good morning.
@@ -1627,10 +1621,10 @@ And when he was over in Normandy, it was really strange. I had two dreams one ni
 I was, I'm telling you, I was having that same dream. I don't know, I don't know if we're hooked together, but I was.
 
 [02:03:51] Caller 9 (Paul):  
-I don't know,
+I don't know, it-
 
 [02:03:52] Sean David Morton:  
-Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. You know, he is the president of the United States. He should be prayed for for guidance and wisdom.
+I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. You know, he is the president of the United States. He should be prayed for for guidance and wisdom.
 
 [02:04:12] Caller 9 (Paul):  
 Oh, for sure, yes.
@@ -1953,7 +1947,7 @@ We've got 25 million guns here.
 All right, Sean, hold that point. Let me do a little bit of business. We'll come right back to you. Sean Morton is my guest, and as I said earlier, I do sense we have your attention. Once again, Sean Morton. Sean, are you there?
 
 [02:21:17] Sean David Morton:  
-Yes, I am, Mark.
+Yes, I am, Art.
 
 [02:21:18] Art Bell:  
 Good. Well, this is quite a program. I guess I ought to caution people. You're going to scare some people with all of this, Sean. What do you say to them? Are these things that are you're saying will absolutely happen, or might happen, or can be avoided, or what?
@@ -1987,8 +1981,8 @@ Well, it's you know the pyramid points to once again by the year 2025 that there
 [02:25:20] Art Bell:  
 While you're on that topic,
 
-[02:25:22] Sean David Morton:  
-Humanity goes to hell in a handbasket.
+[02:25:21] Sean David Morton:  
+The rest of humanity goes to hell in a handbasket.
 
 [02:25:22] Art Bell:  
 Right. While you're on that topic, Richard Hoagland is going to have a meeting with the Hopis.
@@ -2058,8 +2052,11 @@ Okay. Myself and Robert Egan, who is the a very serious Nostradamus scholar, I j
 
 It's going to burn for seven days because Shoemaker-Levy is going to strike from July 18th to July 25th, over actually the 24th, over a seven-day period. The great cloud making the sun appear double. Well, Jupiter is a huge cloud of hydrogen gas. It's going to ignite, making the sun appear double. And at the same time, six weeks ago, the Pope fell down in his bathtub. Now he smashed his hip and then slipped down into the bathtub and actually broke his femur. So he actually broke his hip and his femur.
 
+[02:33:27] Art Bell:  
+Right.
+
 [02:33:27] Sean David Morton:  
-Right. It happened in the evening, where when he and when it's called the large mastiff, the Pope has always been compared in the Roman press to being a big dog, to being like a hunting dog. His demeanor, his determination, his dogged determination.
+It happened in the evening, where when he and when it's called the large mastiff, the Pope has always been compared in the Roman press to being a big dog, to being like a hunting dog. His demeanor, his determination, his dogged determination.
 
 [02:33:41] Art Bell:  
 Yes.
@@ -2321,8 +2318,11 @@ No, everybody has their own personal path. I think mankind will begin to polariz
 [02:48:58] Art Bell:  
 If there is reincarnation, Sean, how does reincarnation or the theory of it account for the fact that we are increasing in our numbers?
 
+[02:49:07] Sean David Morton:  
+Um, well, it-
+
 [02:49:08] Art Bell:  
-Well, I've always wondered about that.
+I've always wondered about that.
 
 [02:49:09] Sean David Morton:  
 That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this particular phase?

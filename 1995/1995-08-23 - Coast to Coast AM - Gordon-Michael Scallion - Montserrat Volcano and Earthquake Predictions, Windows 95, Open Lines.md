@@ -771,10 +771,16 @@ Yes,
 Will come up with the same conclusions.
 
 [01:20:15] Art Bell:  
-But sir, they have not. He has.
+And yet-
+
+[01:20:16] Caller 13:  
+Now with the- with the warming-
+
+[01:20:17] Art Bell:  
+But they- but sir, they- but sir, they have not. He has.
 
 [01:20:21] Caller 13:  
-Well,
+Well, I-
 
 [01:20:21] Art Bell:  
 That part of it's indisputable. Now you can say he's full of bunk, and I have no problem with that. But on the other hand, you ought to look into his percentage of success.
@@ -958,7 +964,13 @@ Well, he moved to Idaho. You know, I'm I really think it's a little unfair that 
 Yeah, you're probably right.
 
 [01:34:58] Art Bell:  
-Now, now there, yeah, that's right. Look, the police union in L.A. just said they're going to stand by Fuhrman. Right. So, but what would you expect?
+Now, now there, yeah, that's right. Look, the police union in L.A. just said they're going to stand by Fuhrman.
+
+[01:35:05] Caller 16 (Porter):  
+Right.
+
+[01:35:06] Art Bell:  
+So, but what would you expect?
 
 [01:35:09] Caller 16 (Porter):  
 Yeah. Well, I'd just like to say that they're probably racist too if they're saying he's not. I don't know. This is just whatever.
@@ -1451,7 +1463,13 @@ No, but I listened to two of his little meetings that he had in churches.
 Yeah.
 
 [02:07:16] Caller 23 (Kenny):  
-He was here a while back. Had 15,000 black men in a UNO Lakefront Arena, and what he says is he's a real God, and that blacks being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
+He was here a while back. Had 15,000 black men in a UNO Lakefront Arena.
+
+[02:07:22] Art Bell:  
+Mm-hmm.
+
+[02:07:23] Caller 23 (Kenny):  
+And what he says is he's a real God, and that blacks are being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
 
 [02:07:40] Art Bell:  
 Well, when he's here, maybe you could ask him.
@@ -2712,7 +2730,7 @@ Yeah, thanks for talking there.
 You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
 
 [03:00:26] Art Bell:  
-Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. On my Windows 95 line, you're on the air. 702-727-1222. Here are the top ten recipes for Charlie: ten poodle with noodle, nine terrier tacos, eight German Shepherd pudding, seven Pomeranian porridge, six Dachshund dumplings, five Chihuahua and chips, four Lassie lasagna, three Beagle on a bagel, two Akita in a pita, and one Pitbull pot pie. From Steve O in Santa Barbara.
+Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. 702-727-1222. Here are the top ten recipes for Charlie: ten poodle with noodle, nine terrier tacos, eight German Shepherd pudding, seven Pomeranian porridge, six Dachshund dumplings, five Chihuahua and chips, four Lassie lasagna, three Beagle on a bagel, two Akita in a pita, and one Pitbull pot pie. From Steve O in Santa Barbara. On my Windows 95 line, you're on the air.
 
 [03:01:27] Caller 41 (Jim):  
 Good morning, Art. This is Jim in San Francisco. KSFO.
@@ -2721,7 +2739,7 @@ Good morning, Art. This is Jim in San Francisco. KSFO.
 Hi, Jim. How you doing?
 
 [03:01:31] Caller 41 (Jim):  
-Oh, great. Yeah, I'm going to hold off on that kind of stuff for a while. I got the three to one, but it's always best to wait about six months or a year.
+Oh, great. Yeah, I'm going to hold off on that kind of stuff for a while. I got 3.1, but it's always best to wait about six months or a year.
 
 [03:01:39] Art Bell:  
 Well, that's of course that's the wise thing to do, and it's the sensible, or to use a Bushism, a prudent thing to do.
@@ -2733,7 +2751,7 @@ Yeah.
 But I'm dying to put it in there.
 
 [03:01:51] Caller 41 (Jim):  
-Yeah. Probably not. It's that much difference. I mean, you're more like other than multitasking. Won't notice that much difference anyway.
+Yeah. Probably won't notice that much differ- I mean, you- more like, other than multitasking, you won't notice that much difference anyway.
 
 [03:01:56] Art Bell:  
 Oh, I don't know. I, you know, people are saying it really is that that it really is. It. I mean, it's an utterly, completely different operating system. It's using a new DOS seven something or another, and it it. You're right. It multitasks and it's fast and it's user friendly and all the rest. I mean, it's really tempting.
@@ -3168,7 +3186,13 @@ I did. Thank you.
 Okay, great. And I wanted to ask you, do pictures from newspapers turn out on faxes?
 
 [03:17:10] Art Bell:  
-Hardly ever. Okay. If you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
+Hardly ever.
+
+[03:17:12] Caller 47 (Coma Vic):  
+Okay. They come out a big blob.
+
+[03:17:13] Art Bell:  
+If you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
 
 [03:17:26] Caller 47 (Coma Vic):  
 Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You know, after the show is done, then you'll make-

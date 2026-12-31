@@ -518,13 +518,13 @@ But when I first started listening to you, it used to-I would keep checking my r
 Yes.
 
 [00:40:48] Caller 7:  
-It took me a while to get used to you,
+It took me a while to get used to you, but-
 
 [00:40:49] Art Bell:  
-But I do that.
+I do that. I-
 
-[00:40:51] Caller 7:  
-You do a great job.
+[00:40:50] Caller 7:  
+I think you do a great job.
 
 [00:40:52] Art Bell:  
 Thank you. Well, I do that on purpose. When you pause, it creates a certain dramatic effect, and it I think that then what you say is more likely to be actually heard, instead of just sort of part of a traddle that goes on and on and on and on. Do you follow me?
@@ -1107,10 +1107,10 @@ Ha ha ha ha ha ha. Meet me at midnight. Oh my.
 You know, there's got to be a hell of a story behind how they managed to get hold of Maria Muldaur.
 
 [01:13:38] Art Bell:  
-I truly do. I truly do have a wife with a sense of humor, don't I? Did you hear the end of that? Meet me at midnight. Oh well, here we go. West of the Rockies, you're on the air. Hello there. Good morning,
+I truly do. I truly do have a wife with a sense of humor, don't I? Did you hear the end of that? Meet me at midnight. Oh well, here we go. West of the Rockies, you're on the air. Hello there.
 
 [01:13:55] Caller 14 (Bob):  
-And what do you have? Happy birthday in twenty one twenty minutes.
+Good morning, and what do you have? Happy birthday in twenty one twenty minutes.
 
 [01:13:58] Art Bell:  
 Yes, something like that.
@@ -1329,10 +1329,10 @@ Yes, well, the audience will be happy to know that your photograph is going in m
 That is correct, sir.
 
 [01:21:11] Art Bell:  
-And
+Uh-huh.
 
 [01:21:12] Caller 16 (The Conservative Nightmare):  
-I am sending the materials tomorrow,
+And I am sending the materials tomorrow.
 
 [01:21:15] Art Bell:  
 As we speak. All right. Listen, are you still working?
@@ -1389,10 +1389,16 @@ Well, I realize that. No, I realize that.
 Also, I for one am not fascinated with the O.J. trial as you seem to be, and I made a point of calling CNN when they dropped coverage of the trial the week after the Oklahoma bombing to thank them, and I also made a point of berating CNN.
 
 [01:23:10] Art Bell:  
-Yeah, but but look, it was they did the right thing when they dropped it. It was boring as hell. It was really boring. Now it's exciting again. Did you see the coverage yesterday? Well,
+Yeah, but but look, it was they did the right thing when they dropped it. It was boring as hell. It was really boring. Now it's exciting again. Did you see the coverage yesterday?
 
 [01:23:20] Caller 16 (The Conservative Nightmare):  
-This is my point. I'm going to get to this. I also made a point of berating CNN, and believe me, I can berate pretty well. When they cut into Crossfire to show O.J. struggling with the gloves, now I find myself hardly able to follow any of my programs anymore because they're all O.J. dominated, and I refuse to follow along with the media.
+Well, this is my point. I'm going to get to this. I also made a point of berating CNN, and believe me, I can berate pretty well.
+
+[01:23:26] Art Bell:  
+I'm- I know.
+
+[01:23:26] Caller 16 (The Conservative Nightmare):  
+When they cut into Crossfire to show O.J. struggling with the gloves, now I find myself hardly able to follow any of my programs anymore because they're all O.J. dominated, and I refuse to follow along with the media.
 
 [01:23:41] Art Bell:  
 Well, I'm sorry, sir, but soon, sometime soon, you'll be able to be right back to the Days of Our Lives and all the normal fare that I know that you.
@@ -1941,7 +1947,7 @@ Also, congratulations on the book. I'm real pleased that you've decided to write
 Well, since you've mentioned it, I'm going to say this, and it's going to terrorize a lot of people. But I, in my thinking of it, I decided if I'm going to do it, I'm really going to do it, and I'm going to tell it all. You know, I'm really going to tell it all. I'm going to. Otherwise, why do it? In other words, there are certain feet out there that are no doubt going to feel tread upon as a result of this.
 
 [01:55:33] Caller 23 (Jeff):  
-I think you might have just caused some people to drop their no toes. But
+I think you might have just caused some people to drop their NoDoz. But-
 
 [01:55:36] Art Bell:  
 Yeah, I know. But by the time you get to be 50, who cares? See, I'm starting to feel like Barry Goldwater. That's one advantage of getting older. I mean, who gives a damn? At some point, if you can't say it the way you want to say it, then it's not worth doing. So I'm going to have fun with it. I'm going to say exactly what I want.
@@ -1953,10 +1959,10 @@ Well, if that's the kind of book you want to write, then that's definitely what 
 Yeah, what a joy to watch Byrd, huh?
 
 [01:56:12] Caller 23 (Jeff):  
-Well, I've learned an awful lot about his little dog Billy, but oh,
+Well, I've learned an awful lot about his little dog Billy, but you know-
 
 [01:56:16] Art Bell:  
-The man is so good at what he does. I mean, he really is good.
+Oh, the man is so good at what he does. I mean, he really is good.
 
 [01:56:21] Caller 23 (Jeff):  
 Yeah, that's true. He's had years and years of practice, so he ought to be good at it.
@@ -2310,12 +2316,18 @@ Maybe he was a reincarnated slapstick person or something, you know.
 But he did get that, and how his uncle did it, it was like okay, you know, you he and he brings his brother over, and they get, you know, go outside, do whatever they do, come back, and as they're coming back, that's when he goes, he calls his uncle, mama, and he says, "Hey, Mama, where are you?" And he all of a sudden this cream pie comes at him, and he's just laughing up a storm. His brother is standing there, absolutely horrified.
 
 [02:09:50] Art Bell:  
-Well, you know,
+Well, you know-
 
-[02:09:52] Caller 29:  
-Sense of humor.
+[02:09:50] Caller 29:  
+But that's a different sense of humor.
 
 [02:09:52] Art Bell:  
+Look.
+
+[02:09:52] Caller 29:  
+I- Very unusual.
+
+[02:09:53] Art Bell:  
 I think people should get what they want, and apparently it truly is what he wanted. And so for whatever perverted, weird, strange, undiscernible reason, a young man, a young child, to want that, I have yet to figure it out.
 
 [02:10:10] Caller 29:  
@@ -3291,10 +3303,10 @@ See you later. Wildcard line, you're on the air. Hello.
 Hey, Art.
 
 [02:49:16] Art Bell:  
-Hey,
+Hey.
 
 [02:49:16] Caller 44 (Old Hound Dog):  
-Doing, buddy?
+How you doing, buddy?
 
 [02:49:17] Art Bell:  
 Very well, thank you.

@@ -292,7 +292,7 @@ Well, but it's a matter of degree. Who do we dislike the most?
 Well, right now it seems like we're focusing our attention on Iran.
 
 [00:18:45] Art Bell:  
-In other words, where do you cross the war threshold of just like Iran?
+In other words, where do you cross the war threshold of dislike? Iran, yeah, well-
 
 [00:18:50] Caller 3 (Jeff):  
 No, I know no one really wants war, but what's better, trying to prevent the spread of these weapons or allowing the spread of these weapons where they may eventually be used one day?
@@ -445,7 +445,13 @@ And if that's gone, that's probably important.
 Very. But I was wondering, also, will it will the same thing happen in the Antarctic? So that means that the safest place to be on Earth then is on the equator. Then
 
 [00:26:26] Art Bell:  
-We've already lost several ice sheets in the Antarctic, and some of the big ones are considered to be unstable. Now, when I say big ones, I mean the ones that are on land. The ones that are already in water is no big deal. It's like ice cubes in water. You know, you don't get more. But when the big ones on land begin to melt, that also, sir, is very important.
+We've already lost several ice sheets in the Antarctic, and some of the big ones are considered to be unstable. Now, when I say big ones, I mean the ones that are on land. The ones that are already in water is no big deal. It's like ice cubes in water. You know,
+
+[00:26:42] Caller 5 (Tim):  
+Right.
+
+[00:26:42] Art Bell:  
+You don't get more. But when the big ones on land begin to melt, that also, sir, is very important.
 
 [00:26:49] Caller 5 (Tim):  
 Because I have relatives in Japan, so I guess they're in trouble then, huh?
@@ -526,7 +532,13 @@ And I've not been here long. I've visited a lot when I was a child, but I've onl
 Is there a lot of you know talk that goes on in your area about what's going on at Wright-Patt?
 
 [00:29:53] Caller 6 (Brad):  
-That's the point. There's really hardly any. There. Sometimes you will you know talk to somebody and you know oh well I heard they've got you know underground hangars and and all this but for the most part there's really not much of a discussion and you see a lot of MPs you see a lot of different military craft overhead and you know you can see all of that but you know I've listened to your show for a little while now and I've heard you know quite a bit of mention of Wright-Patt on your show and my question to you was just based on your knowledge what do you think they've got going on there and I'll take your answer off the air thank you for taking my call
+That's the point. There's really hardly any. There. Sometimes you will, you know, talk to somebody and-
+
+[00:30:00] Art Bell:  
+Huh.
+
+[00:30:00] Caller 6 (Brad):  
+You know, oh well I heard they've got you know underground hangars and and all this but for the most part there's really not much of a discussion and you see a lot of MPs you see a lot of different military craft overhead and you know you can see all of that but you know I've listened to your show for a little while now and I've heard you know quite a bit of mention of Wright-Patt on your show and my question to you was just based on your knowledge what do you think they've got going on there and I'll take your answer off the air thank you for taking my call
 
 [00:30:31] Art Bell:  
 All right well what I see is a small cell and I see a creature with large pointy ears restlessly moving about the cell as creatures probably about middle age now for an alien. And yeah, we're still keeping them. Hell, sir, the answer is I have no idea what they've got there any more than I know what's right next to me here at Area 51. And strangely, here not a lot of people talk about it. I mean, we have you know Area 51 fireworks. There's a fireworks shop named after Area 51, and we're right adjacent to this infamous site. And I don't have the slightest idea what's there any more than I do what's at Wright-Patt. Probably something though west of the Rockies. You're on the air.
@@ -1801,18 +1813,46 @@ Well, I've always had two thoughts about this, Nick. One, here in the U.S., why 
 Yes.
 
 [01:32:38] Art Bell:  
-So if they're that far ahead of us and they don't want to be seen on radar, they're not going to be seen, and because we already have that technology, if they travel from God knows where, they don't have to be seen. So if they're seen, that means they want to be seen.
+So if they're that far ahead of us and they don't want to be seen on radar, they're not going to be seen, and because we already have that technology.
 
+[01:32:48] Nick Pope:  
+I would agree with you.
+
+[01:32:48] Art Bell:  
+If they travel from God knows where, they don't have to be seen. So if they're seen, that means-
+
+[01:32:54] Nick Pope:  
+They want to be seen.
+
+[01:32:55] Art Bell:  
 That's the only thing I can come to.
 
 [01:32:58] Nick Pope:  
-I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the radar data myself, together with an air force officer for that.
+I would agree with you on that.
+
+[01:32:59] Art Bell:  
+Really?
+
+[01:32:59] Nick Pope:  
+And it's interesting. Again, talking, looking back at some of the things we've spoken about in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the radar data myself,
+
+[01:33:36] Art Bell:  
+Oh.
+
+[01:33:36] Nick Pope:  
+Together with an air force officer for that.
 
 [01:33:38] Art Bell:  
-Oh, kidding!
+No kidding!
 
 [01:33:38] Nick Pope:  
-We had it downloaded onto VHS video cassette, sent to us, and we sat in front of a TV looking at these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, "We've got an uncorrelated target in our airspace. Launch."
+We had it downloaded onto VHS video cassette,
+
+[01:33:42] Art Bell:  
+Aha.
+
+[01:33:42] Nick Pope:  
+Sent to us, and we sat in front of a TV looking at these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, "We've got an uncorrelated target in our airspace. Launch."
 
 [01:34:01] Art Bell:  
 A launch,
@@ -1904,10 +1944,10 @@ Well, I'm not a psychologist, but I think what I could say is that the world wou
 Yes.
 
 [01:43:41] Nick Pope:  
-But further than that, not being a psychologist, I really don't know. I've heard all the theories, of course, and
+But further than that, not being a psychologist, I really don't know. I've heard all the theories, of course, ranging from-
 
 [01:43:46] Art Bell:  
-Well, but Brooks did even more than theories. They sort of studied the whole thing, and you know, a faraway signal. Oh, that'd be great, fascinating. We'd all have a blast with it. There'd be no threat. But if it were that fifty thousand watt from low Earth orbit with an obvious ship attached to it, you know, I think institutions would crumble. I think religions would stumble. I think that infrastructure would come to a halt. I think that all kinds of things would happen, because then it would be immediate. It wouldn't be something that you'd academically study for the next 100 years and try to decode. It would be, oh my God, look, there it is.
+And, well, but Brooks did even more than theories. They sort of studied the whole thing, and you know, a faraway signal. Oh, that'd be great, fascinating. We'd all have a blast with it. There'd be no threat. But if it were that fifty thousand watt from low Earth orbit with an obvious ship attached to it, you know, I think institutions would crumble. I think religions would stumble. I think that infrastructure would come to a halt. I think that all kinds of things would happen, because then it would be immediate. It wouldn't be something that you'd academically study for the next 100 years and try to decode. It would be, oh my God, look, there it is.
 
 [01:44:27] Nick Pope:  
 Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and we have a welcoming hand to extend-
@@ -2242,6 +2282,9 @@ Yeah.
 [02:04:20] Caller 11:  
 The one I saw was up in Franconia Notch, up in New Hampshire, back in 1994 in October. I was up there looking at the Milky Way. You can actually read a book up in Franconia Notch by the Milky Way. That's how bright it is. The stars are at night, and it was a totally you know cold, clear night. And this craft, it blotted out the stars. There were no running lights.
 
+[02:04:51] Nick Pope:  
+Mm-hmm.
+
 [02:04:52] Caller 11:  
 It was easily 300 feet on the side, equilateral triangle, and it appeared to have some type of hemispheric dome on its belly. But the curious thing about this, and I really appreciate talking to somebody who's actually an official with some government about this, and has - and you mentioned that you saw one,
 
@@ -2426,10 +2469,10 @@ Yes, now that is an intriguing piece of film footage, not least because I believ
 Oh, that's interesting.
 
 [02:14:54] Nick Pope:  
-That's - I'm virtually certain that's something that Colin and Colin Andrews has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any experts to look at, analyze, and-
+That's - I'm virtually certain that's something that Colin and Colin Andrews has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any expert to look at, analyze, enhance-
 
-[02:15:23] Art Bell:  
-Maybe I should ask you: Did your agency, your no named agency, investigate crop circles, mutilations, that kind of thing?
+[02:15:22] Art Bell:  
+Well, Nick, maybe I should ask you: Did your agency, your no named agency, investigate crop circles, mutilations, that kind of thing?
 
 [02:15:31] Nick Pope:  
 We had a watching brief, certainly on crop circles. I think the best way I can answer your question is to say that certainly, in my experience, it was impossible to run a UFO project without finding yourself on the receiving end of any reports that don't really kind of fit the pattern. So crop circles, animal mutilations, ghosts seen on military bases, alien abductions, anything weird and wonderful was reported to me. I had people phone up and ask if they could remote view for their country and become psychic spies. I had people ask me what plans the Ministry of Defence was developing to develop technologies to engage rogue comets or asteroids on collision course with the Earth. So yeah, the UFO project, although its terms of reference didn't cover these things. Inevitably, the reports had to go somewhere, and they came to us.
@@ -2534,10 +2577,16 @@ The second answer is is as to why the people engaged in really complex patterns 
 Well, they're doing a damn good job of it. For the most part,
 
 [02:20:48] Nick Pope:  
-I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and I know I'll have just upset a big bunch of people, and I apologise for that.
+I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and-
+
+[02:21:29] Art Bell:  
+I know.
+
+[02:21:30] Nick Pope:  
+I know I'll have just upset a big bunch of people, and I apologise for that, but-
 
 [02:21:34] Art Bell:  
-No, that's all right.
+No, it's quite all right.
 
 [02:21:36] Nick Pope:  
 I can't not tell you what I think, and that's what I think.

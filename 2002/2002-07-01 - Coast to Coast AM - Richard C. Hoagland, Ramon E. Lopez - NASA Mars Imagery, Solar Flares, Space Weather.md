@@ -974,10 +974,7 @@ Well, now wait a minute. If it doesn't have, if these planets don't have a magne
 No, you don't need a magnetic field to navigate. You can navigate with a star tracker that keeps a particular star in a field of view, and magnetic fields really have no impact on orbital dynamics, on the physics of the motion of the satellite.
 
 [01:10:18] Art Bell:  
-They don't.
-
-[01:10:19] Art Bell:  
-They don't.
+They don't? They don't?
 
 [01:10:20] Ramon E. Lopez:  
 No, no.
@@ -1382,16 +1379,22 @@ I think certainly, from the point of view of an airline executive, you know, the
 Yeah, I know, but they have like on booze and cigarettes and things like that. They have all these warnings for pregnant women, right?
 
 [01:43:20] Ramon E. Lopez:  
-Right, and I wouldn't be surprised if over time we start to see more of that in the airline industry, like in Europe, that the European Union has adopted these kinds of guidelines, and those guidelines have not been adopted here in the states yet. But the airlines are aware of this, and they're already dealing with some of these issues.
+Right, and I wouldn't be surprised if over time we start to see more of that in the airline industry, like in Europe, that the European Union has adopted these kinds of guidelines, and those guidelines have not been adopted here in the states yet. But the airlines are aware of this, and they're already dealing with some of these problems.
 
 [01:43:39] Art Bell:  
 So you think they're coming?
 
 [01:43:41] Ramon E. Lopez:  
-Yeah, they're coming, and the airlines, they are responsible organizations, and they're aware of these things. There's a meeting that happens at the Space Environment Center in Boulder. Doctor,
+Yeah, they're coming, and the airlines, they are responsible organizations, and they're aware of these things. There's a meeting that happens at the Space Environment Center in Boulder, Colorado.
 
-[01:43:51] Art Bell:  
-Doctor, we're at the bottom of the hour, so hold on. We'll be right back. Doctor Ramon E. Lopez on the Sun. I'm Art Bell.
+[01:43:50] Art Bell:  
+Doctor, Doctor, we're at the bottom of the hour, so hold on.
+
+[01:43:53] Ramon E. Lopez:  
+Okay.
+
+[01:43:54] Art Bell:  
+We'll be right back. Doctor Ramon E. Lopez on the Sun. I'm Art Bell.
 
 [01:46:16] Art Bell:  
 My guest is Dr. Ramon E. Lopez. His book is *Storms from the Sun*. If you want to know more about it, it's on my website. You can make your way to his book at `amazon.com`, where you can get it. The Sun. How important is it? Well, gee, an awful lot of remote civilizations and little tiny untouched areas of the world where people are found still worship the sun, and I wonder maybe they just didn't have it that wrong.
@@ -1583,13 +1586,13 @@ Maybe it's just one of those things that people know and they don't go out and t
 Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
 
 [02:00:35] Art Bell:  
-Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun as
+Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun
 
 [02:00:47] Ramon E. Lopez:  
-Mitigating factors why they shouldn't join the pokey. That's exactly right.
+As mitigating factors why they shouldn't go to the pokey?
 
-[02:00:52] Art Bell:  
-That's exactly right.
+[02:00:50] Art Bell:  
+That's exactly right. That's exactly right, yes.
 
 [02:00:53] Ramon E. Lopez:  
 I wouldn't want to give them that out.
@@ -1766,7 +1769,13 @@ I've got a question for Dr. Lopez. Considering the sun, Earth, and space as a he
 All right, that's a good question. In other words, Doctor, can we actually measure the amount of does that satellite out there 1 million miles? Does it measure how much heating effect we're getting from the sun?
 
 [02:12:56] Ramon E. Lopez:  
-There are other spacecraft that do that. We can measure pretty precisely what's called the solar constant, which isn't really constant. It does vary over the solar cycle. Right, how much light is coming out of the sun? But it's a very complicated problem. We don't know exactly how much is being reflected, and then the light that comes in, it will get absorbed, and then part of it will be radiated back into space, but at a different frequency. It goes out as infrared, and so that's where the greenhouse effect comes into play: is that certain gases will block the infrared from being radiated out. We're still not exactly sure, you know, how all of these terms work together. So, in fact, there was some really interesting work just done in the past year, looking at something called Earthshine, the light that's reflected off the Earth that then is reflected off the Moon back to Earth. Now, even during a new Moon, you can see sometimes a little bit of the Moon, or if you go out during a crescent Moon, there's the lit part, but then there's the part that's dark, but it's not completely dark. It's a little bit of light, and that's actually light that's reflecting off the Earth. So there have been studies of that showing that that actually Earth is the amount of light that Earth reflects changes a lot more than we have previously thought.
+There are other spacecraft that do that. We can measure pretty precisely what's called the solar constant, which isn't really constant. It does vary over the solar cycle.
+
+[02:13:04] Art Bell:  
+Right.
+
+[02:13:04] Ramon E. Lopez:  
+How much light is coming out of the sun? But it's a very complicated problem. We don't know exactly how much is being reflected, and then the light that comes in, it will get absorbed, and then part of it will be radiated back into space, but at a different frequency. It goes out as infrared, and so that's where the greenhouse effect comes into play: is that certain gases will block the infrared from being radiated out. We're still not exactly sure, you know, how all of these terms work together. So, in fact, there was some really interesting work just done in the past year, looking at something called Earthshine, the light that's reflected off the Earth that then is reflected off the Moon back to Earth. Now, even during a new Moon, you can see sometimes a little bit of the Moon, or if you go out during a crescent Moon, there's the lit part, but then there's the part that's dark, but it's not completely dark. It's a little bit of light, and that's actually light that's reflecting off the Earth. So there have been studies of that showing that that actually Earth is the amount of light that Earth reflects changes a lot more than we have previously thought.
 
 [02:14:18] Art Bell:  
 Doctor, there were also plans. The Russians had the plans, and I know we've thought of it too, of putting up gigantic mirrors, gigantic reflecting devices that could, from space, turn either specific areas or large areas of Earth from virtually from night into day. That it could be done.
@@ -1970,7 +1979,13 @@ Oh, it puzzled scientists for a long time. In fact, when the first coronal obser
 Exactly.
 
 [02:26:45] Ramon E. Lopez:  
-What's happening is that it's not thermal transmission of energy; it's mechanical. The surface of the sun is churning and churning away, and it's dragging and twisting the magnetic field of the sun with it. And that those twists represent energy, stored energy. Just like if you take a rubber band and twist it up, that's stored energy, and when that rubber band snaps, it releases that stored energy. Right. Things like that are happening continuously in the surface and in the atmosphere of the sun, transmitting essentially mechanical motion in the upper layers of the sun into energy into the atmosphere of the sun. So it's not a thermal process. It's not a problem.
+What's happening is that it's not thermal transmission of energy; it's mechanical. The surface of the sun is churning and churning away, and it's dragging and twisting the magnetic field of the sun with it. And that those twists represent energy, stored energy. Just like if you take a rubber band and twist it up, that's stored energy, and when that rubber band snaps, it releases that stored energy.
+
+[02:27:08] Art Bell:  
+Right.
+
+[02:27:08] Ramon E. Lopez:  
+Things like that are happening continuously in the surface and in the atmosphere of the sun, transmitting essentially mechanical motion in the upper layers of the sun into energy into the atmosphere of the sun. So it's not a thermal process. It's not a problem.
 
 [02:27:26] Art Bell:  
 So all of the energy then is released in the atmosphere of the sun, or in the outer corona of the sun?
@@ -1984,8 +1999,8 @@ All right.
 [02:27:33] Ramon E. Lopez:  
 But the corona is so thin that no certain amount of energy heats it up.
 
-[02:27:37] Art Bell:  
-Hold tight. We're at the bottom of the hour. We'll be right back. Dr. Ramon E. Lopez is my guest. I'm Art Bell, and this is Coast.
+[02:27:35] Art Bell:  
+Doctor, hold tight. We're at the bottom of the hour. We'll be right back. Dr. Ramon E. Lopez is my guest. I'm Art Bell, and this is Coast.
 
 [02:29:17] Art Bell:  
 My guest is Dr. Ramon E. Lopez, who wrote a book called *Storms from the Sun*, and you can read much more about it by going to my website. Under tonight's guest info, you'll be led right to the right place to grab up *Storms from the Sun*. And I personally think the sun has a whole lot to do with a whole lot of things that a lot of people think of as myth, like the stock market, human behavior, you know, that kind of stuff.
@@ -2261,7 +2276,13 @@ Dave in Phoenix, KFYI 550.
 Yes, sir.
 
 [02:45:00] Caller 6 (Dave):  
-You have a red star on that west of the line, but we missed a round. Doctor, when I was young, I remember reading about Velikovsky's, what was it, *Worlds in Collision*, where he postulated that Venus was captured as an outside body by our sun. Yes, and I've never heard the final vote on that. I know he even predicted the temperature that would be found on the surface, and I've never heard the scientific word on yea or nay and how close he was on the temperature prediction and so forth.
+You have a red star on that west of the line, but we missed a round. Doctor, when I was young, I remember reading about Velikovsky's, what was it, *Worlds in Collision*, where he postulated that Venus was captured as an outside body by our sun.
+
+[02:45:19] Ramon E. Lopez:  
+Yes.
+
+[02:45:20] Caller 6 (Dave):  
+And I've never heard the final vote on that. I know he even predicted the temperature that would be found on the surface, and I've never heard the scientific word on yea or nay and how close he was on the temperature prediction and so forth.
 
 [02:45:36] Ramon E. Lopez:  
 Well, I don't know about his temperature prediction, but the view of the scientific community of that whole idea is that it's wonderful science fiction. There's absolutely no support.

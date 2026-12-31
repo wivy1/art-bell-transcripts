@@ -157,7 +157,7 @@ We haven't seen any really overt hostile moves since this whole thing began, and
 Well, I don't mean giant-
 
 [00:17:02] Kevin D. Randle:  
-Right, and I could be completely wrong.
+Of course they may be right, and I could be completely wrong.
 
 [00:17:04] Art Bell:  
 Yeah, I don't mean giant craft hovering over our cities or anything like that. You know, with death rays coming down. It's Dr. Jacobs.

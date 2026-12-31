@@ -694,7 +694,13 @@ But I also want to make comment that do appreciate you being on the air. Enjoy l
 Thank you, my friend, and take care, Birmingham, Alabama. Yeah, glad to be on the air there and everywhere. And it is simply a sort of a different kind of talk radio. You know, it's different. There's rumors about the Giffords, Frank Gifford and Kathie Lee. Anybody out there hearing that? I won't go any further with it until I know what's going on here. First-time caller line, you're on the air. Hi.
 
 [00:55:28] Caller 9 (Bob):  
-Yes, my name is Bob. Calling from St. Petersburg, Florida.
+Yes, my name is Bob. Calling from St. Petersburg.
+
+[00:55:32] Art Bell:  
+Florida.
+
+[00:55:32] Caller 9 (Bob):  
+Florida.
 
 [00:55:33] Art Bell:  
 Florida. Hi, Bob.
@@ -745,13 +751,7 @@ Well, what in the hell did the autopsy show?
 Just, just like this started burning, just the start of fire. Nobody had thrown a cigarette or anything on her like that, and there was absolutely it was cloth seats in the car, and there was not even a char mark on the seat of the car. And she had been an actress. In fact, she was a in the twenties. She had acted in road shows with the Paddle Bryan in the old days, and she was written up in a book. There was somebody wrote a book years ago about all the people that had died this way.
 
 [00:56:56] Art Bell:  
-Oh, I've look. I've interviewed people.
-
-[00:56:58] Caller 9 (Bob):  
-Thank you,
-
-[00:56:59] Art Bell:  
-Who have written books on this subject, and I can't imagine it. I can't imagine it. I mean, it's simply impossible. Even wearing clothes. I'm a smoker. You know, if you drop a cigarette in your lap, believe me, in a few seconds you notice it, and you jump a mile high. And there's really nothing sitting in a car that I could imagine that would possibly burn a person up without touching the seat. It's horrible. But there are so many cases chronicled. I've got photographs. They're very gruesome on the website of people who have burned themselves, literally burned their bodies, and I. From apparently from the inside out, it's unimaginable. East of the Rockies, you're on the air. Good morning.
+Oh, I've- look, I've interviewed people, thank you, who have written books on this subject, and I can't imagine it. I can't imagine it. I mean, it's simply impossible. Even wearing clothes. I'm a smoker. You know, if you drop a cigarette in your lap, believe me, in a few seconds you notice it, and you jump a mile high. And there's really nothing sitting in a car that I could imagine that would possibly burn a person up without touching the seat. It's horrible. But there are so many cases chronicled. I've got photographs. They're very gruesome on the website of people who have burned themselves, literally burned their bodies, and I. From apparently from the inside out, it's unimaginable. East of the Rockies, you're on the air. Good morning.
 
 [00:57:54] Caller 10:  
 Oh, is this Art Bell?
@@ -802,10 +802,10 @@ See, that red tide, you know, that's something, you know, fantastic.
 The red tide now reported not just in North Carolina, but many, many parts of the world. Fish kills, yeah.
 
 [00:58:32] Caller 10:  
-Uh huh. That is something else. Tell you, I don't. I'm just, I'm just, I just love your show, and I think it's real, real, real, real cool.
+Uh huh. That is something else. Tell you, I don't. I'm just, I'm just, I just love your show, and I think it's real, real, real, real cool. Okay?
 
-[00:58:47] Art Bell:  
-Okay. Cool.
+[00:58:48] Art Bell:  
+Cool.
 
 [00:58:48] Caller 10:  
 Uh huh. Cool.
@@ -814,7 +814,7 @@ Uh huh. Cool.
 It's cool.
 
 [00:58:50] Caller 10:  
-Huh.
+Uh huh.
 
 [00:58:50] Art Bell:  
 All right, I appreciate the call. Cool. Yeah, the show's cool. It's just different. That's all. Just different. Here are some real newspaper headlines. Actual newspaper headlines. “Something went wrong in jet crash, expert says.” “Something went wrong in jet crash, expert says.” “Police begin campaign to run down jaywalkers.” Safety experts say school bus passengers should be belted. Drunk gets nine months in violin case. Survivor of Siamese twins joins parents. Iraqi head seeks arms. West of the Rockies, you're on the air. Hi.
@@ -1000,7 +1000,13 @@ But if it's true, then what are the ethics of doing this?
 Oh, well, I guess you could make really smart people. You could get the memory from, let's say, if we had a blood sample from Albert Einstein, we could somehow take that out and put, inject it into somebody else.
 
 [01:09:41] Art Bell:  
-Well, we could, but when you ask a question about ethics, You're saying not could, but should we should we do that?
+Well, we could, but when you ask a question about ethics, you're saying not could, but should we?
+
+[01:09:47] Caller 13 (Stephen):  
+Oh, should, yeah.
+
+[01:09:48] Art Bell:  
+Should we do that?
 
 [01:09:50] Caller 13 (Stephen):  
 Well, if I was in control, it could be really interesting.
@@ -3213,7 +3219,13 @@ Yeah, I just keep dialing and keep dialing. Listen, you were talking about spont
 Oh yes.
 
 [02:45:39] Caller 33 (Cindy):  
-Several years ago, six or seven years ago, I saw a special on television about this very and a doctor went around and investigated all the known reported cases in the world at that time, and found that there was no no class of people that this happened to primarily, or age group, or race, or anything like that.
+Several years ago, six or seven years ago, I saw a special on television about this very subject, and a doctor went around and investigated all the known reported cases in the world
+
+[02:45:51] Art Bell:  
+Right.
+
+[02:45:52] Caller 33 (Cindy):  
+At that time, and found that there was no no class of people that this happened to primarily, or age group, or race, or anything like that.
 
 [02:46:02] Art Bell:  
 No pattern. It just happens.

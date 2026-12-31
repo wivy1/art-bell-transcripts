@@ -479,10 +479,10 @@ Huh.
 There's a big curtain of general silence that has come down about that story, with the exception of the fact that he was killed in a head-on crash.
 
 [00:35:58] Caller 3 (Louise):  
-Well, I do. Oh, I didn't say head on here in our Modesto paper.
+Well, I do. Oh, I didn't say head on here in our Modesto paper that I got.
 
 [00:36:02] Art Bell:  
-Well, that's what I heard that it was head on.
+I believe it w- Well, that's what I heard that it was head on.
 
 [00:36:05] Caller 3 (Louise):  
 But looking at the territory map of Australia, he was up there in the Northern Territory. Looked like they were going to be looking for some meteorites.
@@ -1640,7 +1640,25 @@ Well, if there was a sentient born on the internet, and I know that you have pos
 Yes.
 
 [01:42:15] Art Bell:  
-As the internet continues to grow, I can only imagine, or maybe I can't imagine, in five years what it's going to be like. But a sentient on the internet, truly, would have access to just about everything in the military, all the intelligence information. It would have access to the satellite reports on the environment. I could go on and on. In other words, it would have access to everything, and might, if it needed to, figure out how to control everything, I mean, you really just can't rule that out.
+As the internet continues to grow, I can only imagine, or maybe I can't imagine, in five years what it's going to be like. But a sentient on the internet, truly, would have access to just about everything
+
+[01:42:31] Charles Ostman:  
+Everything, that's right.
+
+[01:42:31] Art Bell:  
+In the military, all the intelligence information.
+
+[01:42:33] Charles Ostman:  
+That's right.
+
+[01:42:34] Art Bell:  
+It would have access to the satellite reports on the environment.
+
+[01:42:38] Charles Ostman:  
+Sure.
+
+[01:42:38] Art Bell:  
+I could go on and on. In other words, it would have access to everything, and might, if it needed to, figure out how to control everything, I mean, you really just can't rule that out.
 
 [01:42:50] Charles Ostman:  
 No, and I think you're absolutely right about this. However, let me conditionalize that response the following way: Would this in fact become a requirement for, in other words, does the symbiosis between us, the internet, and the surrendering of our belief areas, I often refer to it as, to a other authority, another intelligence that we help spawn, but that takes on a life of its own and begins to, in a sense, work with us, hopefully, in a way that we can better life and our ability to continue supporting life, you know, for future generations. I think that again, this is something that has happened elsewhere many times over again, but in many cases it probably goes awry and to the extinction of the organism in question. But we are going to find out. There's no way that this is not going to happen.
@@ -1742,7 +1760,13 @@ Yes,
 That sort of plan will not be possible.
 
 [01:53:34] Charles Ostman:  
-Oh, absolutely! I completely agree. In fact, I look almost with a bit of wry humor at these folks, you know, throwing the money away because it is pointless. So here's a thought: I might try to toss that along these lines. Is the economy already in the hands of machine intelligence? Yes, it is. When the '87 crash happened, and for those folks who don't recall, there was this so-called correction, as they would sometimes say. But this was driven by the fact that the computers were doing the bulk of the commodity trading at that time. Even then, the human operators might look at what the machine decides or thinks is the most optimal choice, and essentially, for the most part, it was like a rubber stamp; they just go along. Well, since that time, the machines have become ever more efficient and effective at what they do. But the SEC, of course, has stepped in and now required, by matter of law, that certain governors be placed. Let's say certain trim factors, you might want to call it, so that the timeline projections between one trade than the next, and perceived input stimulus versus the response to initiate a sell or a buy order, has a certain time delay inherent, so that it sort of smooths out the ripples, one might say. So there is already in place, again as a matter of policy, a artificially contrived limitation being placed on the robustness of the systems, which have already far exceeded their human counterparts in being able to determine these. So, the economies of the world, as I believe to be, and I think others will defend this argument, are already out of the hands of human control. The humans can, perhaps be quasi participants in the process, but I will suggest to you at this moment that just not just in the financial worlds, but in other worlds as well, where you have huge amounts of data and or information to be processed on a regular basis in order to render decisions, especially with very, very short time scales involved, it already has exceeded the human capacity for processing. In other words,
+Oh, absolutely! I completely agree. In fact, I look almost with a bit of wry humor at these folks, you know, throwing the money away because it is pointless. So here's a thought: I might try to toss that along these lines. Is the economy already in the hands of machine intelligence? Yes, it is. When the '87 crash happened,
+
+[01:53:50] Art Bell:  
+Yeah.
+
+[01:53:50] Charles Ostman:  
+And for those folks who don't recall, there was this so-called correction, as they would sometimes say. But this was driven by the fact that the computers were doing the bulk of the commodity trading at that time. Even then, the human operators might look at what the machine decides or thinks is the most optimal choice, and essentially, for the most part, it was like a rubber stamp; they just go along. Well, since that time, the machines have become ever more efficient and effective at what they do. But the SEC, of course, has stepped in and now required, by matter of law, that certain governors be placed. Let's say certain trim factors, you might want to call it, so that the timeline projections between one trade than the next, and perceived input stimulus versus the response to initiate a sell or a buy order, has a certain time delay inherent, so that it sort of smooths out the ripples, one might say. So there is already in place, again as a matter of policy, a artificially contrived limitation being placed on the robustness of the systems, which have already far exceeded their human counterparts in being able to determine these. So, the economies of the world, as I believe to be, and I think others will defend this argument, are already out of the hands of human control. The humans can, perhaps be quasi participants in the process, but I will suggest to you at this moment that just not just in the financial worlds, but in other worlds as well, where you have huge amounts of data and or information to be processed on a regular basis in order to render decisions, especially with very, very short time scales involved, it already has exceeded the human capacity for processing. In other words,
 
 [01:55:24] Art Bell:  
 Well, let me tell you this: the former Prime Minister of Britain, John Major,
@@ -1892,10 +1916,16 @@ Well, a means to an end. Yes, it was. It was an enforcement of discipline with t
 Agriculture,
 
 [02:02:15] Charles Ostman:  
-Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, "For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an-
+Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, "For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an ever more-
 
 [02:03:01] Art Bell:  
-You know who you remind me of. The guy in Jurassic Park.
+You know who you remind me of?
+
+[02:03:03] Charles Ostman:  
+Hmm.
+
+[02:03:04] Art Bell:  
+The guy in Jurassic Park.
 
 [02:03:07] Charles Ostman:  
 Oh no! Which one I should ask?
@@ -2099,7 +2129,7 @@ You'd have the equivalent of a very sickly child on your hand. Remember that com
 Let me tell you a little more about this computer they just turned on or awakened. Their word. It says the prototype used two modules able to operate at a speed of 12.8 billion cells per second. Eventually, the architecture will support 10,000 modules, updating all 1 million neurons in real time.
 
 [02:17:05] Caller 15 (Marcus):  
-Right. Well, the answer to that is simply have somebody standing by the plug in the wall ready to yank the-
+Right. Well, the answer to that is simply have somebody standing by the plug in the wall ready to yank the plug-
 
 [02:17:11] Art Bell:  
 Well, that's we covered that with Charles. You see, there wouldn't be a plug. Right now, there is no plug. If you wanted to turn off the internet, right now, let's say you said, "Oh my God, something's loose on the internet,"

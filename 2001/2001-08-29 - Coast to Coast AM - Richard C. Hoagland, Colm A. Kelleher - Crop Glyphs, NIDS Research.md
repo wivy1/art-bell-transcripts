@@ -71,7 +71,19 @@ Yeah, we don't think it was done on the ground either. And the actual content of
 Yes.
 
 [00:07:25] Colm Kelleher:  
-Particularly on the silicon. The fact that silicon is an integral member or part of bone formation, which it is, but it's nowhere near as important as the other elements. If you look at the total biochemistry of the human body, carbon, hydrogen, oxygen, nitrogen, and phosphorus are really the main players in formation. And-
+Particularly on the silicon. The fact that silicon is an integral member or part of bone formation, which it is, but it's nowhere near as important as the other elements. If you look at the total biochemistry of the human body, carbon, hydrogen, oxygen, nitrogen, and phosphorus
+
+[00:07:45] Art Bell:  
+Right.
+
+[00:07:45] Colm Kelleher:  
+Are really the main players
+
+[00:07:47] Art Bell:  
+In-
+
+[00:07:47] Colm Kelleher:  
+In formation. And-
 
 [00:07:48] Art Bell:  
 Here on Earth,

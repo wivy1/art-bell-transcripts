@@ -28,13 +28,19 @@ Yes.
 Hello, Art. How are you doing?
 
 [00:24:53] Art Bell:  
-Well, if you've been listening. Wonderful.
+Well, if you've been listening-
 
 [00:24:54] Caller 1 (Teresa):  
-This is Teresa from Hamilton, Ontario, Canada.
+Wonderful. This is Teresa from Hamilton, Ontario,
+
+[00:24:56] Art Bell:  
+Yes.
+
+[00:24:56] Caller 1 (Teresa):  
+Canada.
 
 [00:24:57] Art Bell:  
-Yes. Yes, Teresa.
+Yes, Teresa.
 
 [00:24:58] Caller 1 (Teresa):  
 Hi. Oh my God! I can't believe I'm talking to you. I'm so happy. I've been trying to get through to you for eight months.
@@ -1034,12 +1040,24 @@ Well, see, I tried to build rockets, and I built bombs
 Because you probably didn't have a nozzle big enough. And actually, a rocket is nothing more than a controlled explosion.
 
 [01:09:02] Art Bell:  
-You know what I use for fuel? What? Ohio Blue Tip matches.
+You know what I use for fuel?
+
+[01:09:03] Ky Michaelson:  
+What?
+
+[01:09:04] Art Bell:  
+Ohio Blue Tip matches.
 
 [01:09:05] Ky Michaelson:  
 Oh yeah.
 
 [01:09:07] Art Bell:  
+What I found out-
+
+[01:09:07] Ky Michaelson:  
+Oh yeah.
+
+[01:09:08] Art Bell:  
 What I found out though is that when you're packing them into the body of the rocket,
 
 [01:09:12] Ky Michaelson:  
@@ -1634,10 +1652,16 @@ As a matter of fact, Russia is where this technology came from that Boeing is pr
 Yes.
 
 [01:44:57] Art Bell:  
-From Russia. Why would all of this be good? Maybe it's because I've got less red tape. Well,
+From Russia. Why would all of this be good? Maybe it's because I've got less red tape.
 
 [01:45:02] Ky Michaelson:  
-You know, interesting here with this rocket pro this rocket project here. Yes, because I'm an American, I cannot go out 12 miles out in international water and launch that rocket.
+Well, you know, interesting here with this rocket project here.
+
+[01:45:06] Art Bell:  
+Yes.
+
+[01:45:07] Ky Michaelson:  
+Because I'm an American, I cannot go out 12 miles out in international water and launch that rocket.
 
 [01:45:13] Art Bell:  
 Why not?
@@ -2132,10 +2156,16 @@ Look, we went to the moon. I sat on TV, watched TV, and watched man land on the 
 I loved it.
 
 [02:05:08] Art Bell:  
-Do you consider it odd that number one, we've never gone back. Number two, we've never gone further. We've never, we haven't gone to Mars yet. We do a lot of talk out there, but we haven't gone. And we've never even gone back to the moon. It's like we did that and then stopped cold. Well,
+Do you consider it odd that number one, we've never gone back. Number two, we've never gone further. We've never, we haven't gone to Mars yet. We do a lot of talk out there, but we haven't gone. And we've never even gone back to the moon. It's like we did that and then stopped cold.
 
 [02:05:25] Ky Michaelson:  
-You know, some I'll tell you what: when the Chinese finally do that and they will go to the moon, yes, our balance of power is going to change really fast. I mean, this is how I feel personally, because I think that you know, from a technical standpoint, all the other countries are going to look at China and say, "Look what they did! They went to the moon."
+Well, you know something? I'll tell you what: when the Chinese finally do that, and they will go to the moon,
+
+[02:05:33] Art Bell:  
+Yes.
+
+[02:05:34] Ky Michaelson:  
+Our balance of power is going to change really fast. I mean, this is how I feel personally, because I think that you know, from a technical standpoint, all the other countries are going to look at China and say, "Look what they did! They went to the moon."
 
 [02:05:46] Art Bell:  
 Well, look what they're doing. I've been watching Chinese launches. I've got the C band satellite here, and you can watch the. They're actually kind of comical if you ever watch a Chinese launch. The way their technicians act versus ours, but nevertheless, the Chinese are making really big strides in launch in launching satellites, aren't they?
@@ -2177,10 +2207,10 @@ Well, they do when you go to apply for a license.
 Yeah, but of course they would argue you're not going to be launching only over your property.
 
 [02:07:53] Ky Michaelson:  
-Well, there's you know I mean there's areas. Okay, what about launching out into the ocean?
+Well, there's you know I mean there's areas. Okay, what about launching out into the ocean? You know?
 
-[02:07:57] Art Bell:  
-You know, yeah, you would think that'd be all right.
+[02:07:59] Art Bell:  
+Yeah, you would think that'd be all right.
 
 [02:08:00] Ky Michaelson:  
 It's not.
@@ -2333,13 +2363,13 @@ I mean, you know. We did. First-time caller line. You're on the air with Ky Mich
 Hi, hi. I'm wondering if there's a if you can use balloons to get the rocket up high enough to where you don't need to use as much fuel to get a given payload into space.
 
 [02:18:18] Ky Michaelson:  
-Well, as a matter of fact, there's a couple of groups of people that are doing that, but you know, there's a lot of problems from there. I mean, you know, we have a launch pad that's in one spot, and to keep that launch pad, you know, I mean, you're bringing it up, you go and you get into the air currents, and boom, all of you in the area you can't launch. But I mean, there's some guys who are working on the on projects just like with. Well,
+Well, as a matter of fact, there's a couple of groups of people that are doing that, but you know, there's a lot of problems from there. I mean, you know, we have a launch pad that's in one spot, and to keep that launch pad, you know, I mean, you're bringing it up, you go and you get into the air currents, and boom, all of you in the area you can't launch. But I mean, there's some guys who are working on projects just like we're talking about.
 
 [02:18:39] Art Bell:  
-Yeah, because a balloon, they send balloons up to 100,000 feet. Well,
+Well, yeah, because a balloon, they send balloons up to 100,000 feet.
 
 [02:18:43] Ky Michaelson:  
-Yeah, and then I mean, air's pretty but our goal is to launch right from you know right from ground zero.
+Oh yeah, and then I mean, air's pretty thin. But our goal is to launch right from you know right from ground zero.
 
 [02:18:49] Art Bell:  
 What are the problems in launching from a balloon as opposed to the ground?
@@ -2651,10 +2681,16 @@ All right, hold it where you are. We've got one more segment to do. We'll contin
 Good morning, everybody. Kyle-Ky Michaelson. I keep wanting to say Kyle-Ky Michaelson. That's K Y. Is my guest one of our? Well, actually, one of the world's greatest stuntmen and a rocket man to boot. He's going to be the first, or one of the first, private individuals to launch a rocket into space. You have questions for him? We've got open lines raging. Stay right there.
 
 [02:35:28] Art Bell:  
-All right. Once again, Ky Michaelson. I want to give Ky a chance to promote anything you want to promote. I know you've got your website, of course, and you sell. I'm going to order one of your rocket phones. All right. I'm going for that Big Kahuna. Well,
+All right. Once again, Ky Michaelson. I want to give Ky a chance to promote anything you want to promote. I know you've got your website, of course, and you sell. I'm going to order one of your rockets, finally.
+
+[02:35:43] Ky Michaelson:  
+All right.
+
+[02:35:43] Art Bell:  
+I'm going for that Big Kahuna.
 
 [02:35:45] Ky Michaelson:  
-You mentioned just talking about the song Rocket Man. I actually I have a two two and a half year old boy, and his name is Buddy Rocket Man Michaelson. That's his real name.
+Well, you mentioned just talking about the song Rocket Man. I actually I have a two two and a half year old boy, and his name is Buddy Rocket Man Michaelson. That's his real name.
 
 [02:35:55] Art Bell:  
 Is it really?
@@ -2753,7 +2789,13 @@ No, Art doesn't want to get rid of a Ouija board, sir. Art hasn't dealt with Oui
 Hi, Art. This is Igor.
 
 [02:39:52] Art Bell:  
-Igor. That's a good name. How? Did your parents name you Igor?
+Igor. That's a good name. How-
+
+[02:39:54] Caller 15 (Igor):  
+Yeah.
+
+[02:39:54] Art Bell:  
+Did your parents name you Igor?
 
 [02:39:56] Caller 15 (Igor):  
 No, I kind of picked that up at a bar I used to work at. Yeah, I was the one that asked you about the demon seeds.
@@ -3218,16 +3260,22 @@ And I'll be recording it for you all. East of the Rockies, you're on the air wit
 Hi, my name is Bobby.
 
 [02:52:32] Art Bell:  
-Yeah. And where are you, Bobby?
+Yeah.
+
+[02:52:32] Caller 21 (Bobby):  
+And-
+
+[02:52:33] Art Bell:  
+Where are you, Bobby?
 
 [02:52:34] Caller 21 (Bobby):  
 I'm in Oklahoma.
 
 [02:52:35] Art Bell:  
-Okay, not a lot of time. So go ahead. Okay,
+Okay, not a lot of time. So go ahead.
 
-[02:52:38] Caller 21 (Bobby):  
-Yeah. Me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
+[02:52:37] Caller 21 (Bobby):  
+Okay. Yeah. Me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
 
 [02:52:51] Ky Michaelson:  
 Yeah, we need thou we need 1,000 acres. I mean, 1,000 acres. We need at least we need at least 26 miles. So there's a problem there.

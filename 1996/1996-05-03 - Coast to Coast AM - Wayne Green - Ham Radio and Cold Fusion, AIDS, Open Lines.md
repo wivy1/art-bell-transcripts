@@ -461,10 +461,10 @@ Well, that makes me crazy.
 Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But what do you say? Does cold fusion work?
 
 [00:40:10] Wayne Green:  
-Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs budge their figures
+Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs fudged their figures to prove it didn't work.
 
 [00:40:28] Art Bell:  
-To prove it didn't work. Hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
+Uh-oh. Uh-oh. Hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
 
 [00:41:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -890,16 +890,16 @@ Thanks for the warning. So, in other words, you've got to use that energy, or it
 Sure.
 
 [00:55:15] Art Bell:  
-Boy. Well,
+Boy. W-
 
 [00:55:15] Wayne Green:  
-That would be true in anything, isn't it?
+Well, that would be true in anything, isn't it?
 
 [00:55:17] Art Bell:  
-Ah, yes. Yes, it would be. No, the
+Ah, yes. Yes, it would be. It's just-
 
-[00:55:20] Wayne Green:  
-Steam boiler. If you don't take the steam out.
+[00:55:19] Wayne Green:  
+No, the steam boiler, if you don't take the steam out.
 
 [00:55:24] Art Bell:  
 I've done what I should not do many times, Wayne. And I have charged batteries that say do not charge.
@@ -1163,10 +1163,10 @@ He's changed polarity back and forth, yeah. And I put this in a booklet and sent
 Mm-hmm.
 
 [01:12:21] Wayne Green:  
-Which will generate the voltage necessary for this, and do it all electronically. Beck's unit used a little relay to flip back and forth to change the voltage, and we do it with a couple of transistors instead or ICs. So, at any rate, I have upgraded the AIDS booklet as I call it, but of course it works for syphilis, gonorrhea. Epstein Barr, herpes, or just about any other rotten thing that's floating around in the blood. Beck came up with one other. Does
+Which will generate the voltage necessary for this, and do it all electronically. Beck's unit used a little relay to flip back and forth to change the voltage, and we do it with a couple of transistors instead or ICs. So, at any rate, I have upgraded the AIDS booklet as I call it, but of course it works for syphilis, gonorrhea. Epstein Barr, herpes, or just about any other rotten thing that's floating around in the blood. Beck came up with one other unique-
 
 [01:12:55] Art Bell:  
-It have any? Does it have any side effects? Negative side effects?
+Does it have any- Does it have any side effects? Negative side effects?
 
 [01:12:59] Wayne Green:  
 None have been reported from anybody. Presumably, if you were dumb enough to pass the current from one arm to the other,
@@ -1448,10 +1448,10 @@ Really,
 And then when he got through, they tested what was in the ashes that were left over,
 
 [01:28:23] Art Bell:  
-And
+Mm-hmm.
 
-[01:28:25] Wayne Green:  
-Nothing that they put in to start with had a weight of over 20, you know, an atomic weight of over 20.
+[01:28:24] Wayne Green:  
+And nothing that they put in to start with had a weight of over 20, you know, an atomic weight of over 20.
 
 [01:28:35] Art Bell:  
 Right.
@@ -2003,10 +2003,10 @@ And what can they get? I guess they can request information.
 Well, information, and I have a little booklet here that lists all of the different publications that I put out that I've written, like my adventures in World War on a submarine and World War Two: the inside story of how it is to live on a submarine on five war patrols, and that includes the story of Amelia Earhart, which was part of that. And I have a booklet here on 83 books that you're crazy if you don't read. It was 49 on the first program, and it's up to 83 now.
 
 [01:45:29] Art Bell:  
-And
+Mm-hmm.
 
-[01:45:30] Wayne Green:  
-Because I keep getting more books, and mostly recommendations from your readers saying, "Hey, you didn't mention this one,"
+[01:45:29] Wayne Green:  
+And because I keep getting more books, and mostly recommendations from your readers saying, "Hey, you didn't mention this one,"
 
 [01:45:37] Art Bell:  
 Right?
@@ -2726,13 +2726,19 @@ Okay. Well, that's where this theory first came out of this antenna theory for A
 You're wrong.
 
 [02:00:01] Caller 9:  
-No, I'm not. It's been
+No, I'm not wrong.
 
 [02:00:02] Wayne Green:  
-It has been reproduced a hundred times in countries all over the world.
+It has been reproduced
+
+[02:00:04] Caller 9:  
+No, I'm not wrong.
+
+[02:00:04] Wayne Green:  
+A hundred times in countries all over the world.
 
 [02:00:06] Caller 9:  
-No, I'm not wrong. They they're they're not doing. They're not getting nuclear energy out of it. They're getting-
+No, I'm not wrong. They're not doing- They're not getting nuclear energy out of it. They're getting chemical ener-
 
 [02:00:13] Wayne Green:  
 Nobody said they were getting nuclear energy.

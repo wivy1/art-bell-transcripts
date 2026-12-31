@@ -2312,7 +2312,19 @@ You know, and the thing is, I've had contact with other children who were born o
 All right. How do you know, Philip - it's an obvious question - that you were born on an alien world?
 
 [02:07:23] Caller 20 (Philip):  
-Because my father is an alien. His name is Ra. I'm sorry. Maybe I shouldn't have pointed out his name, but he actually lives here on Earth with me. My mother, yeah, my mother decided to stay behind on her homeworld, and I don't really know how to translate its name to your language. So the best I could translate it like initials, like A, the number two, and M. Okay.
+Because my father is an alien. His name is Ra. I'm sorry. Maybe I shouldn't have pointed out his name, but he actually lives here on Earth with me.
+
+[02:07:33] Art Bell:  
+Ra.
+
+[02:07:33] Caller 20 (Philip):  
+My mother-
+
+[02:07:34] Art Bell:  
+Yes.
+
+[02:07:34] Caller 20 (Philip):  
+Decided to- my mother decided to stay behind on her homeworld, and I don't really know how to translate its name to your language. So the best I could translate it like initials, like A, the number two, and M. Okay.
 
 [02:07:53] Art Bell:  
 Huh.

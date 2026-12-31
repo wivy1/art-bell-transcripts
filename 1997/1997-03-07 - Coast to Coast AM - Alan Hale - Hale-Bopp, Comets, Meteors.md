@@ -871,7 +871,13 @@ So, so it's prudent to be careful,
 Right?
 
 [00:59:42] Art Bell:  
-All right, Doctor, we're at the bottom of the Earth, so we'll talk for a minute. When we come back, I'm going to ask you about that movie asteroid and the research you've done on close Earth objects. This is CBC.
+All right, Doctor, we're at the bottom of the hour, so hold tight -
+
+[00:59:45] Alan Hale:  
+Okay, okay.
+
+[00:59:45] Art Bell:  
+For a minute. When we come back, I'm going to ask you about that movie asteroid and the research you've done on close Earth objects. This is CBC.
 
 [01:00:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -1797,11 +1803,14 @@ No. It comes up about 3:30, and then it's well, it's gone about six.
 [01:53:45] Alan Hale:  
 Yeah. Within a week or so, you will be able to see it all night long.
 
-[01:53:49] Art Bell:  
-Right on. All right.
+[01:53:49] Caller 5:  
+Right on.
+
+[01:53:50] Art Bell:  
+All right. Well, ma-
 
 [01:53:50] Alan Hale:  
-Well, may far be far up and far in the north along the northern horizon, but you will be able to see it.
+It'll be far up and far in the north along the northern horizon, but you will be able to see it.
 
 [01:53:54] Art Bell:  
 All right. Well, if we have the time, we would attract some calls from Fairbanks. That's way up north. I presume they would be able to see it all the night long. All right, west of the Rockies, you're on the air with Dr. Alan Hale. Good morning.
@@ -2590,10 +2599,7 @@ Good. Now, did you hear HAARP? Do you have a HAARP report for us?
 No, I did not hear HAARP.
 
 [02:33:35] Art Bell:  
-Okay. Goodbye. Thanks for the call. He said hello to his wife. He gave his last name, and he didn't have a report on HAARP. Why Why don't people listen to me?
-
-[02:33:48] Art Bell:  
-I'm holding this line open for people who have a HAARP report. Please, please. First-time caller li- no, HAARP line. You're on the air. Hello.
+Okay. Goodbye. Thanks for the call. He said hello to his wife. He gave his last name, and he didn't have a report on HAARP. Why don't people listen to me? I'm holding this line open for people who have a HAARP report. Please, please. First-time caller li- no, HAARP line. You're on the air. Hello.
 
 [02:33:59] Caller 18:  
 Hello, Art.
@@ -3660,18 +3666,18 @@ Okay, great.
 All right.
 
 [03:04:45] Caller 32 (John):  
-Hi, thank you.
+All right, thank you.
 
 [03:04:46] Art Bell:  
 You bet. East of the Rockies, you're on the air. Good morning.
 
-[03:04:50] Caller 33:  
-Roger Minneapolis. I would recommend the Minneapolis Special Needs Inventor's Club, and I see the comet pretty good, kinda, but both get better.
+[03:04:50] Caller 33 (Roger):  
+Roger, Minneapolis. I would recommend the Minneapolis Special Needs Inventor's Club, and I see the comet pretty good, kinda, but both get better.
 
 [03:04:59] Art Bell:  
 Pretty good, kinda.
 
-[03:05:01] Caller 33:  
+[03:05:01] Caller 33 (Roger):  
 Yeah, and I'm from Minneapolis, and I recommend the Special Needs Inventors Club.
 
 [03:05:06] Art Bell:  
@@ -3744,10 +3750,10 @@ What's that?
 You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to mimic virtually what he's saying, and I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
 
 [03:07:14] Caller 35 (Ed):  
-Good morning, Art. This is Ed in San Diego. Your board up.
+Good morning, Art. This is Ed in San Diego, your board op.
 
 [03:07:16] Art Bell:  
-Hello, Ed. Oh, my board up there. Hi.
+Hello, Ed. Oh, my board op there. Hi.
 
 [03:07:19] Caller 35 (Ed):  
 Hey, how's things going out there?
@@ -3756,7 +3762,7 @@ Hey, how's things going out there?
 Quite well.
 
 [03:07:21] Caller 35 (Ed):  
-Well, we're foggy up here, so we really can't see Hillbub, unfortunately. But hey, that was a great, great interview with Alan. And I highly suggest anybody who didn't get it to get the tape.
+Well, we're foggy up here, so we really can't see Hale-Bopp, unfortunately. But hey, that was a great, great interview with Alan. And I highly suggest anybody who didn't get it to get the tape.
 
 [03:07:31] Art Bell:  
 Oh, that's right. I guess I should tell people they can get the tape, huh?

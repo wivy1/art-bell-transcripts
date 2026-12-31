@@ -1846,13 +1846,19 @@ Mm-hmm.
 And it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I think that might be a concern.
 
 [01:38:33] Caller 30:  
-No, I see. I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that, yes, sir, for horizon radar purposes. Oh
+No, I see. I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that-
 
-[01:38:53] Art Bell:  
-Yes, I know the woodpecker, the Russian woodpecker. I appreciate the call, sir. But again, you're not grasping the difference. In those cases, these were signals that arrived at the ionosphere broadly, and even if they tried to heat it, their efforts generally went for naught. But now we have developed a kind of a reverse thing, where it's a broad signal when transmitted from the Earth, and where it hits the ionosphere is going to be like a spot beam. I'm not sure whether everybody is following me on this or not, but there is some reason for concern. Look, when there's new technology, people get it, you know, concerned. When they exploded the first atomic bomb, there were a lot of scientists who thought that it might actually ignite in a chain reaction the atmosphere of the Earth. Think about that. A lot of them thought that, and they went ahead anyway. Now think about that a little bit. They went ahead anyway. They might have ignited the atmosphere of the Earth in an actual nuclear chain reaction, but they went ahead and tried it anyway. Now, how well are you going to sleep at night knowing that? East of the Rockies, you're on the air.
+[01:38:52] Art Bell:  
+Yes, sir.
 
-[01:40:12] Caller 31:  
-Hi. Yes, is this Art Bell?
+[01:38:52] Caller 30:  
+Over-the-horizon radar purposes.
+
+[01:38:54] Art Bell:  
+Oh yes, I know the woodpecker, the Russian woodpecker. I appreciate the call, sir. But again, you're not grasping the difference. In those cases, these were signals that arrived at the ionosphere broadly, and even if they tried to heat it, their efforts generally went for naught. But now we have developed a kind of a reverse thing, where it's a broad signal when transmitted from the Earth, and where it hits the ionosphere is going to be like a spot beam. I'm not sure whether everybody is following me on this or not, but there is some reason for concern. Look, when there's new technology, people get it, you know, concerned. When they exploded the first atomic bomb, there were a lot of scientists who thought that it might actually ignite in a chain reaction the atmosphere of the Earth. Think about that. A lot of them thought that, and they went ahead anyway. Now think about that a little bit. They went ahead anyway. They might have ignited the atmosphere of the Earth in an actual nuclear chain reaction, but they went ahead and tried it anyway. Now, how well are you going to sleep at night knowing that? East of the Rockies, you're on the air. Hi.
+
+[01:40:13] Caller 31:  
+Yes, is this Art Bell?
 
 [01:40:14] Art Bell:  
 It is. Turn your radio off, please.
@@ -1864,7 +1870,13 @@ Yes, sir. I just did. I'm a truck driver. I'm here in Tampa, Florida, and I'm li
 No.
 
 [01:40:22] Caller 31:  
-Yes, sir. I am. And the best part of it was when you were talking by the Virgin Mary over in Clearwater. Yes, sir.
+Yes, sir. I am. And the best part of it was when you were talking by the Virgin Mary over in Clearwater
+
+[01:40:28] Art Bell:  
+Yes, sir.
+
+[01:40:29] Caller 31:  
+Earlier?
 
 [01:40:29] Art Bell:  
 Yes, yes.

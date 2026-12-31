@@ -137,7 +137,13 @@ That seems to be a discipline that has been applied to remote viewing, that has 
 Well, we found the same when we were doing our sort of initial exploratory work in this area back in the end of the '60s and early '70s, which much of the government of the DoD's work was based on. We found the same thing occurring with independent corroboration coming in within a controlled environment, and it was quite fascinating. But we also found we got independent corroboration or convergence, and many times it was wrong. The information was totally, you know, fallacious.
 
 [00:19:26] Art Bell:  
-Now that is interesting. Independent results, saying the same thing.
+Now that is interesting. Independent results-
+
+[00:19:31] Barry Taff:  
+Right.
+
+[00:19:31] Art Bell:  
+Saying the same thing.
 
 [00:19:33] Barry Taff:  
 Almost identical, sometimes verbatim.
@@ -471,7 +477,7 @@ She called back a week later and said that some friends and neighbors had witnes
 You saw that happen?
 
 [00:51:50] Barry Taff:  
-Yes. And we checked the cover, the cabinet for anything or springs or whatever and ropes, wires. There were none. We picked up the pan. It was very normal. And I should say that upon entering the house initially and on the second visit, we were- well, we- the house had a peculiar smell to it, like a rotting smell of rotting or decomposing organic matter. Very foul stench, which was quite intense. Also, this was the middle of August of 1974. It was very hot and the house was cold. Yet the windows were open, and why was it-
+Yes. And we checked the cover, the cabinet for anything or springs or whatever and ropes, wires. There were none. We picked up the pan. It was very normal. And I should say that upon entering the house initially and on the second visit, we were- well, we- the house had a peculiar smell to it, like a rotting smell of rotting or decomposing organic matter. Very foul stench, which was quite intense. Also, this was the middle of August of 1974. It was very hot and the house was cold. Yet the windows were open, and why was it not warm?
 
 [00:52:27] Art Bell:  
 Cold?
@@ -511,7 +517,13 @@ What we think we caught were the equivalent of time lapses. Meaning, if you have
 All right, I see. One photograph says, "The two arcs shown in this photo- arcs- appear to be at right angles to each other. These free-floating spatial images are not bent in conformance to the walls behind them. Same balls of light were observed during this photograph as in photograph 5 above." Now, is that what you're talking about?
 
 [00:55:59] Barry Taff:  
-Right, right. These arcs of light in that particular picture, the arcs are at right angles to each other, and at that time we were seeing balls of light flying madly about the room. And-
+Right, right. These arcs of light in that particular picture, the arcs are at right angles to each other.
+
+[00:56:04] Art Bell:  
+That's right.
+
+[00:56:04] Barry Taff:  
+And at that time we were seeing balls of light flying madly about the room. And-
 
 [00:56:10] Art Bell:  
 You're right; they're like little comets almost.
@@ -957,7 +969,19 @@ Yeah, right. And another picture that we didn't give you, which we haven't trans
 Yeah.
 
 [01:25:33] Barry Taff:  
-Yeah, that's exactly what- what are these images doing in this type of case? I mean, why are we even seeing things like this? And one of the other pictures I sent you was the three balls of light. Yes, hovering over the rug. Phenomenal! These are point sources. These are- have defined edges, yet they're corpuscular, the three-dimensional nature. They overlap each other. One is even casting a little shadow over the other.
+Now-
+
+[01:25:33] Art Bell:  
+Yeah, that's exactly what it looks like.
+
+[01:25:33] Barry Taff:  
+What are these images doing in this type of case? I mean, why are we even seeing things like this? And one of the other pictures I sent you was the three balls of light-
+
+[01:25:43] Art Bell:  
+Yes.
+
+[01:25:44] Barry Taff:  
+Hovering over the rug. Phenomenal! These are point sources. These are- have defined edges, yet they're corpuscular, the three-dimensional nature. They overlap each other. One is even casting a little shadow over the other.
 
 [01:25:56] Art Bell:  
 I know, it's incredible.
@@ -1456,7 +1480,13 @@ Which is, you know, theoretically it's great, but I don't know if anyone's accom
 Do you think that? Did you ever look into it at all?
 
 [02:01:18] Barry Taff:  
-I've read a lot of material on it, some of which I believe, a lot of it I don't believe. I mean, I just I mean, some of the claims are really outrageous, but I think that some of the material, the basis for the Eldridge and all that in '43, and you know magnetic degaussers and everything. I wouldn't be surprised if that occurred, because I could see the government, you know, actually working with that technology.
+I've read a lot of material on it, some of which I believe, a lot of it I don't believe. I mean, I just I mean, some of the claims are really outrageous, but I think that some of the material, the basis for the Eldridge and all that in '43, and you know magnetic degaussers and everything. I wouldn't be surprised if that occurred-
+
+[02:01:36] Art Bell:  
+Right.
+
+[02:01:36] Barry Taff:  
+Because I could see the government, you know, actually working with that technology.
 
 [02:01:40] Art Bell:  
 Again, they would certainly want that. Be looking for that, any way to cloak ships, which were, of course, being on a regular basis sunk by German submarines.
@@ -1897,7 +1927,13 @@ Oh yes, I mean unquestionably. We seek case houses. We seek cases out constantly
 East of the Rockies, you're on the air with Doctor Taff. Hi.
 
 [02:21:09] Caller 12:  
-How you doing? I got a comment about the Philadelphia Experiment.
+How you doing?
+
+[02:21:10] Barry Taff:  
+How you doing?
+
+[02:21:10] Caller 12:  
+I got a comment about the Philadelphia Experiment.
 
 [02:21:14] Art Bell:  
 Sure. Where are you?

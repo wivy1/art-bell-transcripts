@@ -521,10 +521,16 @@ Once again, here I am. Good morning. For those of you who want a Dannion Brinkle
 I was actually. I was just about to make a point before we broke, and I can't remember it.
 
 [00:51:56] Art Bell:  
-Well, that's why you have Gene Huff. Gene,
+Well, that's why you have Gene Huff. Gene?
 
 [00:51:58] Bob Lazar:  
-Gene doesn't remember either. Gene doesn't remember either. I think my short-term memory.
+Gene doesn't remember either.
+
+[00:52:00] Art Bell:  
+Gene doesn't remember either.
+
+[00:52:01] Bob Lazar:  
+Boy, I think my short-term memory-
 
 [00:52:03] Gene Huff:  
 He was talking right before we broke about he had no idea why they chose him of all the people in the world. But that's

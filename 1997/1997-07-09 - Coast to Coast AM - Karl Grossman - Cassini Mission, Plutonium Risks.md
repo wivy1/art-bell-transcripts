@@ -656,10 +656,10 @@ All she needs is a telephone.
 Right.
 
 [01:09:05] Art Bell:  
-So if you talk-
+So if you talk to-
 
 [01:09:05] Caller 3 (Chris):  
-I was thinking about getting them emailed to you, so you could put them on your site, like you were mentioning before.
+I was talk- I was thinking about getting them emailed to you, so you could put them on your site, like you were mentioning before.
 
 [01:09:14] Art Bell:  
 Well, well, that's one thing to do, yes. But of course, if we could actually talk to her, it would be really neat. So if you could get me, or maybe she's listening and she'll fax me her number.
@@ -2369,7 +2369,13 @@ Over 1 million.
 Yes, Mr. Bell.
 
 [02:20:59] Art Bell:  
-Well, that's frightening. That really is frightening.
+Well, that's frightening.
+
+[02:21:01] Caller 20:  
+Can you-
+
+[02:21:01] Art Bell:  
+That really is frightening.
 
 [02:21:02] Caller 20:  
 You can read up-

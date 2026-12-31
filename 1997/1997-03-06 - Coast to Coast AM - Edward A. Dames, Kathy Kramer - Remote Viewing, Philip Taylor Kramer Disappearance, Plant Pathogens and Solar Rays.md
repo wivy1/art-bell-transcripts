@@ -439,10 +439,10 @@ Oh my goodness! That that was my goodbye to my homies, UFO community here in Los
 Why?
 
 [00:38:35] Edward A. Dames:  
-Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to ask me some questions so that I might clear my good name. And
+Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to ask me some questions so that I might clear my good name. And-
 
 [00:39:14] Art Bell:  
-They did, and I'll tell you, Ed, as you know, and I certainly know, rumors spread very quickly, get distorted beyond what they began as, and oh, they've had me dead and a member of the Trilateral Commission, and so I know exactly what you've suffered, Ed. Relax, we've got the news coming up, and we'll be right back. Ed Dames, Major Ed Dames, PSI TECH Ed Dames is my guest. We'll be right back.
+And they did, and I'll tell you, Ed, as you know, and I certainly know, rumors spread very quickly, get distorted beyond what they began as, and oh, they've had me dead and a member of the Trilateral Commission, and so I know exactly what you've suffered, Ed. Relax, we've got the news coming up, and we'll be right back. Ed Dames, Major Ed Dames, PSI TECH Ed Dames is my guest. We'll be right back.
 
 [00:39:38] Bumper music (recording):  
 And it's all right, it's coming home We've got to get right back to where we started from Love is good, love can be strong We've got to get right back to where we started from
@@ -859,7 +859,7 @@ Oh, so you can really you can refine it. What a fascinating way to do so. All ri
 We just had yes, yes. We know some specific things that the next quake will not be as large as the last big one. That's good news. Again, epicenter San Gabriel Mountains. Lots of damage in Malibu, and we do have a ballpark of time on the date, but I think I'll wait on that one. Or, I think I'd rather teach our students how to do that on the website.
 
 [01:31:05] Art Bell:  
-All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You said 80%. Do you stand 80, 85%? Do you stand by that?
+All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You've said 80%. Do you stand 80, 85%? Do you stand by that?
 
 [01:31:57] Edward A. Dames:  
 In the lesser developed countries, African continent particularly, yes.
@@ -1096,10 +1096,10 @@ Actually, Ed...
 Lots of problems.
 
 [01:49:22] Art Bell:  
-Actually, Ed, it's not at all unlike MUFON itself or many, many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents. A lot of
+Actually, Ed, it's not at all unlike MUFON itself or many, many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents, and-
 
 [01:49:43] Edward A. Dames:  
-Internecine warfare.
+A lot of internecine warfare.
 
 [01:49:45] Art Bell:  
 That's right.
@@ -2388,13 +2388,13 @@ All right. Thank you.
 When do you think you'll play that song?
 
 [03:07:18] Art Bell:  
-See, I do it once, and now you're trying to pin me down again. I don't. I don't know. It'll have.
+See, I do it once, and now you're trying to pin me down again. I don't. I don't know. It'll have-
 
 [03:07:22] Caller 18:  
-I love that song, and I can't. I
+I love that song, and I can't, I-
 
 [03:07:23] Art Bell:  
-Keep listening.
+Keep listening, and-
 
 [03:07:25] Caller 18:  
 I can't find it on the internet.

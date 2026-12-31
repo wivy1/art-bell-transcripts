@@ -1150,7 +1150,7 @@ Let's say for example, Scaled Composites and Virgin Galactic is somewhat success
 That I can see.
 
 [01:20:57] Robert Zimmerman:  
-Wait, let me finish. They're going to pump that money into an orbital craft for space tourism. Well, publicity-wise, it does them enormous loss leader good to do a mission like that. If only if they're going to take tourists eventually to the asteroids to know what the asteroids are made out of, to prove that they can proof of concept get a craft there and back. No, I have no doubt it doesn't have to be government. It doesn't mean it shouldn't be government, and it shouldn't be just private. I'm not trying to say one or the other, but there's no rule that says it has to be government.
+They're gonna- Wait, let me finish. They're going to pump that money into an orbital craft for space tourism. Well, publicity-wise, it does them enormous loss leader good to do a mission like that. If only if they're going to take tourists eventually to the asteroids to know what the asteroids are made out of, to prove that they can proof of concept get a craft there and back. No, I have no doubt it doesn't have to be government. It doesn't mean it shouldn't be government, and it shouldn't be just private. I'm not trying to say one or the other, but there's no rule that says it has to be government.
 
 [01:21:29] Art Bell:  
 Well, look, I can clearly see space tourism, a hotel in orbit, that kind of thing. Okay, sure, private industry can reach out and do that right now. But some of these other missions, I think you're dreaming there, buddy.
@@ -2119,7 +2119,13 @@ Every 11 years, the sun reaches its peak output about the same time that Jupiter
 Okay, got it. What do you think, Robert?
 
 [02:27:00] Robert Zimmerman:  
-Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five, eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost 100 years where you had no solar cycle, we do not understand. No sunspots for almost 100 years, and there have been now every 11 years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%. But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
+Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five, eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost 100 years where you had no solar cycle, we do not understand. No sunspots for almost 100 years, and there have been now every 11 years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%.
+
+[02:27:51] Art Bell:  
+Mm.
+
+[02:27:52] Robert Zimmerman:  
+But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
 
 [02:27:59] Art Bell:  
 All right, look, the show is over. What do you want to plug?

@@ -570,7 +570,13 @@ I did. And NASA. This is how I approach them. It's a little funny story. I just 
 Right.
 
 [00:53:06] Tess Gerritsen:  
-So he said, "What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, "That doesn't sound too good." I said, "and also a shuttle crashes and everybody dies aboard that." He said, "Why should I help you?"
+So he said, "What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, "That doesn't sound too good."
+
+[00:53:15] Art Bell:  
+Uh-huh.
+
+[00:53:15] Tess Gerritsen:  
+So I said, "And also a shuttle crashes and everybody dies aboard that." He said, "Why should I help you?"
 
 [00:53:22] Art Bell:  
 Yes.
@@ -591,10 +597,16 @@ Does it go beyond what we would commonly call a rivalry? Does it move over to so
 Right?
 
 [00:54:11] Art Bell:  
-Things
+Things.
 
 [00:54:11] Tess Gerritsen:  
-Exactly. We're the guys who want to militarize space.
+Exactly.
+
+[00:54:12] Art Bell:  
+Yeah.
+
+[00:54:12] Tess Gerritsen:  
+We're the guys who want to militarize space.
 
 [00:54:14] Art Bell:  
 Yes.
@@ -1186,13 +1198,16 @@ Oh, really?
 Yes, it did. The further you were away from the railroad lines, the safer you were. So it was just following the railroad tracks. It was following the transportation lines.
 
 [01:32:22] Art Bell:  
-Oh well, great. So then you project ahead to today's world, where it could follow the routes of all the airlines.
+Oh well, great. So then you project ahead to today's world, where it could follow the routes of all the-
 
 [01:32:28] Tess Gerritsen:  
-Airlines, exactly.
+Airlines.
+
+[01:32:28] Art Bell:  
+Airlines, and-
 
 [01:32:29] Tess Gerritsen:  
-And you know, you can get from one part of the world to another within 24 hours. You can see how fast a lethal virus can travel. That's why we're. That's why I think the people are concerned about something like smallpox. Although that doesn't seem to be in enemy hands, if that was to get loose and we have a whole population that is not vaccinated, it could be pretty devastating.
+Exactly. And you know, you can get from one part of the world to another within 24 hours. You can see how fast a lethal virus can travel. That's why we're. That's why I think the people are concerned about something like smallpox. Although that doesn't seem to be in enemy hands, if that was to get loose and we have a whole population that is not vaccinated, it could be pretty devastating.
 
 [01:32:51] Art Bell:  
 How long is a smallpox vaccination good for?
@@ -1850,16 +1865,19 @@ Oh.
 And what they do is they fry the heads, the little heads, in a cast-iron skillet and break open the skulls and suck out the brains.
 
 [02:06:45] Art Bell:  
-Oh, lovely! And so that's a gift, you know. Like, welcome to the neighborhood. Here's your basket of heads for you. Yeah,
+Oh, lovely! And so that's a gift, you know. Like, welcome to the neighborhood. Here's your basket of heads for you.
 
 [02:06:51] Tess Gerritsen:  
-And here's your mad cow disease.
+Yeah, and here's your mad cow disease.
 
 [02:06:52] Art Bell:  
 God.
 
 [02:06:53] Tess Gerritsen:  
 So they were eating it and catching it from squirrels. So we know that squirrels can get it. We know that cats can get it from infected cat food.
+
+[02:07:01] Art Bell:  
+Mm-hmm.
 
 [02:07:02] Tess Gerritsen:  
 Apparently, the only species that don't get it are anybody in the bird family. So you're pretty safe eating chicken.
@@ -2090,7 +2108,13 @@ Right, right. And by the way, I enjoyed the Surgeon and Gravity both. My wife pi
 Okay, there you go.
 
 [02:19:11] Tess Gerritsen:  
-Good question. I like to curl up with just about any kind of book except sports. I'm not a big sports fan. Some of my favorite authors right now, you know, I've always enjoyed Stephen King. I tend to read a lot of history right now, and I can recommend very highly a book called Pompeii by Robert Harris. Kind of a thriller about the last days before Vesuvius blew up.
+Good question.
+
+[02:19:11] Art Bell:  
+Yes.
+
+[02:19:12] Tess Gerritsen:  
+I like to curl up with just about any kind of book except sports. I'm not a big sports fan. Some of my favorite authors right now, you know, I've always enjoyed Stephen King. I tend to read a lot of history right now, and I can recommend very highly a book called Pompeii by Robert Harris. Kind of a thriller about the last days before Vesuvius blew up.
 
 [02:19:32] Art Bell:  
 I read it.
@@ -2474,7 +2498,13 @@ Yes, hello, Dr. Garrett and Art. I was just wanting to hopefully leave you quick
 Dr. Gerritsen, actually.
 
 [02:41:13] Caller 12:  
-Gerritsen. Sorry, Dr. Gerritsen is reading, with as part of a book list where she was included in sort of a medical thriller list, and I was hoping to get her impression on one of Tom Clancy's books where he actually illustrates the effects of someone using weapons of terror, sort of a viral attack on the U.S. And I was wondering what she would feel about that. They actually used the Ebola virus, the Ebola Mayinga strain, and I was wondering just what her thoughts were. And, Art, if you wouldn't mind playing my part for any follow-up, I'd be more than interested to hear what you guys have.
+Gerritsen. Sorry, Dr. Gerritsen is reading, with as part of a book list where she was included in sort of a medical thriller list, and I was hoping to get her impression on one of Tom Clancy's books where he actually illustrates the effects of someone using weapons of terror, sort of a viral attack on the U.S.
+
+[02:41:36] Art Bell:  
+Oh.
+
+[02:41:36] Caller 12:  
+And I was wondering what she would feel about that. They actually used the Ebola virus, the Ebola Mayinga strain, and I was wondering just what her thoughts were. And, Art, if you wouldn't mind playing my part for any follow-up, I'd be more than interested to hear what you guys have.
 
 [02:41:51] Art Bell:  
 All righty, you betcha, coming right up. Okay, so yes, we live in an age of terror, and being a doctor and up on this sort of thing, you probably know how big and terrible a threat is a biological attack on the U.S.
@@ -2633,10 +2663,10 @@ I see. Well, so far there's been no reports of it in the United States because w
 That at least is some small comfort, but you sound like you have a lot of concern about this.
 
 [02:50:42] Tess Gerritsen:  
-Well, you know, I think I'm - well, I'm concerned because I think it's underdiagnosed. I think there are more cases of CJD than we realize, and we're just and she's absolutely right. I don't know who your guest was, but it's absolutely true that the prion, which is the protein, the abnormal protein that causes CJD, doesn't
+Well, you know, I think I'm - well, I'm concerned because I think it's underdiagnosed. I think there are more cases of CJD than we realize, and we're just and she's absolutely right. I don't know who your guest was, but it's absolutely true that the prion, which is the protein, the abnormal protein that causes CJD-
 
 [02:50:57] Art Bell:  
-Even burn, does it?
+Doesn't even burn, does it?
 
 [02:50:59] Tess Gerritsen:  
 No, it's very, very difficult to get rid of it, and it does survive autoclaving, it survives cooking, it survives charring. It's possible you could get it in all kinds of beef products if it got into our herds. For instance, lipstick - lipstick is made with beef products. Gelatin capsules, that's a beef product. Jell-O is a beef product.

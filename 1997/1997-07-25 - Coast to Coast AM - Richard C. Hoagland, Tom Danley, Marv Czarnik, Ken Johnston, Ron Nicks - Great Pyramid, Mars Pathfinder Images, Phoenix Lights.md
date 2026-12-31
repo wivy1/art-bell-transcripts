@@ -188,10 +188,13 @@ Hello, everyone. Good morning.
 Good morning.
 
 [00:19:03] Richard C. Hoagland:  
-Good morning, Tom.
+Good morning, Tom. Don't everybody speak at once.
 
-[00:19:05] Art Bell:  
-Don't everybody speak twice. Well. Do you want to? Do you want to? We only have a couple of minutes here, a minute or so before the break. But you confirm what Richard just said-that in fact you crawled up there yourself.
+[00:19:10] Tom Danley:  
+Well, I-
+
+[00:19:11] Art Bell:  
+Do you want to? Do you want to? We only have a couple of minutes here, a minute or so before the break. But you confirm what Richard just said-that in fact you crawled up there yourself.
 
 [00:19:21] Tom Danley:  
 Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about 50 feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps 10 or 12 people in.
@@ -1306,8 +1309,11 @@ Now, how do we know they're not coming from the ground?
 [01:44:20] Caller 1 (John):  
 They just look, you know, when you don't have searchlight, the cloud would be real bright on the bottom. These things look like as they're being diffused through some more cloud, and you know, they're just too foggy looking. They're not. It's like it's coming from the wrong side of the cloud. You know what I'm saying?
 
+[01:44:38] Richard C. Hoagland:  
+Hmm. Interesting.
+
 [01:44:40] Art Bell:  
-Interesting. Ah, very interesting. Considering today is the twenty sixth.
+Ah, very interesting. Considering today is the twenty sixth.
 
 [01:44:43] Richard C. Hoagland:  
 It is the twenty sixth.
@@ -1586,13 +1592,13 @@ And I said the one on the left. If you really look at it carefully, there's some
 Gosh, who do we know that lives there?
 
 [01:58:23] Ron Nicks:  
-Yes. Well, anyhow, if you take a look at that break in slope, continue on down at the angle of the hill. Don't follow the break and slope. You can see that the line continues straight on down below what is the horizon there.
+Yes. Well, anyhow, if you take a look at that break in slope, continue on down at the angle of the hill. Don't follow the break in slope. You can see that the line continues straight on down below what is the horizon there.
 
 [01:58:39] Art Bell:  
 Yes.
 
 [01:58:40] Ron Nicks:  
-Now that portion that is makes up the horizon right at that break and slope. Kind of remember that. Go take a look now at the map view of the lander site.
+Now that portion that is makes up the horizon right at that break in slope. Kind of remember that. Go take a look now at the map view of the lander site.
 
 [01:58:52] Art Bell:  
 All right.
@@ -2516,10 +2522,13 @@ He's not talking about that.
 But that is a raw data frame.
 
 [02:41:04] Ron Nicks:  
-Yeah, yeah. Richard's correct in that, Art. That is raw data.
+Yeah, yeah. Richard's correct in that, Art.
 
 [02:41:06] Richard C. Hoagland:  
 That is NASA data.
+
+[02:41:07] Ron Nicks:  
+That is raw data.
 
 [02:41:08] Richard C. Hoagland:  
 What we've done is present that untouched.
@@ -2627,10 +2636,10 @@ Richard, we don't have that kind of time. Okay. So at this point, I think we're 
 I appreciate the opportunity.
 
 [02:44:01] Art Bell:  
-When you develop more information, Ron, we want to have you back. All right,
+When you develop more information, Ron, we want to have you back.
 
 [02:44:04] Ron Nicks:  
-I appreciate that.
+All right, I appreciate that.
 
 [02:44:05] Richard C. Hoagland:  
 Ron will be writing up his thesis, his comments, his observations, and we'll be putting them on the Enterprise site as soon as possible.
@@ -2639,10 +2648,16 @@ Ron will be writing up his thesis, his comments, his observations, and we'll be 
 All right, Ron, thank you so much.
 
 [02:44:15] Ron Nicks:  
-Thank you, I appreciate it.
+Thank you, Art, I appreciate it.
 
 [02:44:16] Art Bell:  
-Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back.
+Take care.
+
+[02:44:17] Richard C. Hoagland:  
+Thanks, Ron.
+
+[02:44:17] Art Bell:  
+All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back.
 
 [02:45:04] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP.
@@ -3212,7 +3227,13 @@ The question is, how come nobody did inquire about that flat rock?
 Richard, how could there be a flat rock if that was this incredible floodplain they're talking about? How do you end up with a flat rock?
 
 [03:11:58] Richard C. Hoagland:  
-Well, as Ron was saying, if you have a vast volume of water rushing at high speed down this flat plane, and it's moving a lot of boulders with it, right. The grinding and the bumping and the jostling and the crashing is going to round off the edges, and you get rounded rocks.
+Well, as Ron was saying, if you have a vast volume of water rushing at high speed down this flat plane, and it's moving a lot of boulders with it.
+
+[03:12:09] Art Bell:  
+Right.
+
+[03:12:10] Richard C. Hoagland:  
+The grinding and the bumping and the jostling and the crashing is going to round off the edges, and you get rounded rocks.
 
 [03:12:16] Art Bell:  
 Right.

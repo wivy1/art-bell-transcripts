@@ -2766,118 +2766,124 @@ So that sort of begins to establish a kind of a what, sort of a little, sort of 
 
 West of the Rockies, you're on the air. Hi.
 
-[02:51:28] Caller 29:  
-Ah yes, Art. How you doing? This Jr. from Chico, California.
+[02:51:28] Caller 29 (J.R.):  
+Ah yes, Art. How you doing? This J.R. from Chico, California.
 
 [02:51:32] Art Bell:  
 Chico, California. Well, that's KPAY country.
 
-[02:51:35] Caller 29:  
-Yes, and I went over to the band for that radio station in Utah, and lo and behold, it was there. Was there.
+[02:51:35] Caller 29 (J.R.):  
+Yes, and I went over to the band for that radio station in Utah, and lo and behold, it was there. Not good, but it was there.
 
-[02:51:44] Art Bell:  
-It's kind of a minor cheat to do it that way, but it's
+[02:51:43] Art Bell:  
+Yeah, but that's- it's kind of a minor cheat to do it that way, but-
 
-[02:51:48] Caller 29:  
+[02:51:48] Caller 29 (J.R.):  
 It's, I believe, as we say, within the boundary of the law.
 
 [02:51:52] Art Bell:  
-Well, it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, what's on your mind?
+Well, it's- yes, it is, but boy, I'll tell you, it's gray area. All right, so anyway, what's on your mind?
 
-[02:51:57] Caller 29:  
+[02:51:57] Caller 29 (J.R.):  
 I want to talk about this 14-year-old girl and her situation of making the accusation against David Koresh.
 
 [02:52:08] Art Bell:  
 Koresh. Yes, uh-huh.
 
-[02:52:11] Caller 29:  
+[02:52:11] Caller 29 (J.R.):  
 To my knowledge, and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
 
 [02:52:21] Art Bell:  
 No, no, no, no, no.
 
-[02:52:22] Caller 29:  
+[02:52:22] Caller 29 (J.R.):  
 Essentially, it's just her evidence. Correct?
 
 [02:52:24] Art Bell:  
-Yeah. That's right.
+Yeah. That's right. Mm-hmm.
 
-[02:52:25] Caller 29:  
+[02:52:25] Caller 29 (J.R.):  
 Yeah. We're entering into an area where, if right now, if I said over the air, excuse me, Mr. Art Bell, I'm bringing you to court because you sexually molested me.
 
 [02:52:37] Art Bell:  
 Mm-hmm.
 
-[02:52:38] Caller 29:  
+[02:52:38] Caller 29 (J.R.):  
 What weight would that have?
 
 [02:52:41] Art Bell:  
 Well, I doubt that it would get to court because, in order to make that accusation, you would have to go to the police, then ultimately the district attorney, who would make, bring charges against me if there was sufficient evidence. If not, it would never get to court.
 
-[02:53:00] Caller 29:  
-But
+[02:53:00] Caller 29 (J.R.):  
+But there-
 
 [02:53:00] Art Bell:  
-So we're we're not discussing a court matter here.
+So we're not discussing a court matter here.
 
-[02:53:03] Caller 29:  
-We bet, but somehow because a girl is making an accusation, that's all it is.
+[02:53:03] Caller 29 (J.R.):  
+You bet, but somehow because this girl is making an accusation, that's all it is-
 
 [02:53:08] Art Bell:  
 Yeah.
 
-[02:53:08] Caller 29:  
-Is now somehow it's validated that Caress children.
+[02:53:08] Caller 29 (J.R.):  
+Is now- somehow it's validated that Koresh molested children.
 
 [02:53:16] Art Bell:  
 Well, only insofar as people are willing to believe what she said.
 
-[02:53:21] Caller 29:  
-Yeah, but I think you said.
+[02:53:21] Caller 29 (J.R.):  
+Yeah, but I think you said that-
 
 [02:53:23] Art Bell:  
-I said yes. I said that her testimony affected the way I thought about Koresh, and it did.
+I said- yes, I said that her testimony
 
-[02:53:33] Caller 29:  
-Well, see, that's exactly my point. Is you have to have a discipline not to think like that.
+[02:53:27] Caller 29 (J.R.):  
+Uh-huh.
+
+[02:53:27] Art Bell:  
+Affected the way I thought about Koresh, and it did.
+
+[02:53:33] Caller 29 (J.R.):  
+Well, see, that's exactly my point. Is you have to have a discipline not to think like that. Because-
 
 [02:53:39] Art Bell:  
 No, no, you don't.
 
-[02:53:41] Caller 29:  
+[02:53:41] Caller 29 (J.R.):  
 Well, yes, you do.
 
 [02:53:41] Art Bell:  
-Well, no, you.
+Well, no, you-
 
-[02:53:42] Caller 29:  
-No,
+[02:53:42] Caller 29 (J.R.):  
+Here's the reason why.
 
-[02:53:44] Art Bell:  
-You don't, though.
+[02:53:43] Art Bell:  
+No, you don't, though.
 
-[02:53:44] Caller 29:  
-Well,
+[02:53:44] Caller 29 (J.R.):  
+Well, I understand what you're saying.
 
 [02:53:45] Art Bell:  
-I'm allowed to think anything. I'm allowed to think anything I want. I didn't say. I didn't come on here and say, David Koresh is obviously guilty of child molestation because of what she said. I never said that.
+Am I allowed to think anything I- I'm allowed to think anything I want. I didn't say- I didn't come on here and say, David Koresh is obviously guilty of child molestation because of what she said. I never said that.
 
-[02:53:57] Caller 29:  
+[02:53:57] Caller 29 (J.R.):  
 You said that it influenced
 
 [02:53:59] Art Bell:  
 My opinion. My opinion of David Koresh. That's correct. I stand by that.
 
-[02:54:04] Caller 29:  
-Exactly. And what I'm saying is, is that we have to be disciplined against that. And the reason is
+[02:54:04] Caller 29 (J.R.):  
+Exactly. And what I'm saying is, is that we have to be disciplined against that. And the reason is-
 
 [02:54:08] Art Bell:  
-No, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I admit it.
+Yeah, no, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I admit it.
 
-East of the Rockies, you're on the air. Hello. Oh,
+East of the Rockies, you're on the air. Hello.
 
 [02:54:53] Caller 30 (Old Joe):  
-Good morning.
+Oh, good morning.
 
 [02:54:54] Art Bell:  
 Where are you?

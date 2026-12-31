@@ -1817,10 +1817,10 @@ But the thing is, why would people want to be numbed out in such a total way? Wh
 No, it's human nature.
 
 [02:46:56] John Zerzan:  
-Well, that's what we're supposed to believe. That's how we're kept slaves. It's just human nature.
+Well, that's what we're supposed to believe. That's how we're kept slaves. It's just human nature. You got to have us there or else you'd kill each other.
 
 [02:47:01] Art Bell:  
-You got to have us there to show each other. But show me when that wasn't human nature. When people didn't chew on a plant or do something to get a high.
+But show me, show me- but show me when that wasn't human nature. When people didn't chew on a plant or do something to get a high.
 
 [02:47:10] John Zerzan:  
 I well, we don't know the whole picture, but you know, again, the first 2 million years, we didn't see evidence of that kind of thing because there was a certain harmony, there was a certain connection with each other in the natural world.
@@ -1883,7 +1883,7 @@ They died in bloody puddles at the hands of civilization because civilization is
 You're right.
 
 [02:50:44] John Zerzan:  
-Comes handy for my purposes.
+Sounds handy for my purposes, but it's actually-
 
 [02:50:46] Art Bell:  
 Oh no, you're right. Listen, when we find tribes generally that have escaped detection by civilization, we usually go in and give it to them frequently with disastrous results.
@@ -2234,10 +2234,10 @@ I can't argue with that. You know, I'm leashed very tightly indeed. So I can't a
 Yeah.
 
 [03:36:29] Art Bell:  
-You know, both arguments are interesting. East of the Rockies, you're on the air with John Zerzan.
+You know, both arguments are interesting. East of the Rockies, you're on the air with John Zerzan. Hi.
 
 [03:36:35] Caller 10 (Steve):  
-Hi. All right, hey, it's Steve in the Virgin Islands. How are you?
+Art, hey, it's Steve in the Virgin Islands. How are you?
 
 [03:36:38] Art Bell:  
 I'm okay, Steve.
@@ -2345,7 +2345,7 @@ Well, just are they in prison just for speaking?
 No, they're not. They're not. Right. I don't want to give that impression.
 
 [03:45:40] Art Bell:  
-There they are.
+Well, there you are. See, if-
 
 [03:45:41] John Zerzan:  
 I'm not paranoid to the degree where I think that they're going to slap people in prison for the wrong ideas. That's not happening yet, and I think there'd be huge resistance in this country if they tried to do that.
@@ -2378,7 +2378,7 @@ And the people who demonstrated in Seattle weren't all anarchists. The vast majo
 The same unions that are trying to drill in the Arctic right now-that's quite an alliance. I'm afraid that doesn't go very far, does it? If you trust in the union bosses to be part of the liberation, you'll be waiting a long time.
 
 [03:47:13] Art Bell:  
-I actually caller went away. Actually, they just voted down the president's intention to drill in ANWR. Had you heard that?
+Actually- Caller? Caller went away. Actually, they just voted down the president's intention to drill in ANWR. Had you heard that?
 
 [03:47:23] John Zerzan:  
 No, no, no, no. That's good news.
@@ -2423,7 +2423,7 @@ I mean, I don't want any energy for that.
 Yeah, that's the difference, though, between the two of us. I want technology to march forward, but I want to do it intelligently, and I think we need to start. We do need energy, I believe, but we need alternative forms of energy, friendly energy. We need green energy. We need solar panels. We need wind generation, that sort of thing. That's, I guess, my compromise, and sort of where I might meet you a little bit. But you don't even want that. You want to just sort of.
 
 [03:49:07] John Zerzan:  
-That's almost total absolutist here, I guess.
+I sound like a total absolutist here, I guess.
 
 [03:49:10] Art Bell:  
 Well, you are.
@@ -2450,10 +2450,16 @@ Of course, you could always go with bare feet. Listen, I want to give you a chan
 I guess so. Yeah, it's around and about. Feral House is a pretty good distributor, I think.
 
 [03:50:44] Art Bell:  
-`amazon.com`. You're going to need a computer for that, folks. And of course, we have a link on my web page. John wouldn't know about that either, though. Bookstores, I can get it.
+`amazon.com`. You're going to need a computer for that, folks. And of course, we have a link on my web page. John wouldn't know about that either, though. Bookstores? I can get it in bookstores?
 
 [03:50:53] John Zerzan:  
-Yeah, I think so. Thanks for mentioning it.
+Yeah, I think so.
+
+[03:50:55] Art Bell:  
+Uh-huh.
+
+[03:50:56] John Zerzan:  
+Thanks for mentioning it.
 
 [03:50:56] Art Bell:  
 Ah, you're very welcome. It actually has been a lot of fun.

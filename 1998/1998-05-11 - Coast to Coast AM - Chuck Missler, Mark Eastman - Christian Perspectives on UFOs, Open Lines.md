@@ -404,10 +404,22 @@ Okay, bye-bye.
 See you later. Oh, that is really neat. I have such a sentimental attachment to WABC in New York. I grew up with it, you know. It's one of those things. You grew up, and when you were somebody like me in radio, that's your ultimate ultimate ultimate wish, you know, to be on the biggest station in the Big Apple in New York, and there it is. That was really cool. I've of course never heard that until just now. West of the Rockies, you're on the air. Hi.
 
 [00:29:04] Caller 5 (Linda):  
-Hello. Hello. Linda calling from Langley, B.C. I'm listening to you on CFUN just outside of Vancouver.
+Hello.
+
+[00:29:05] Art Bell:  
+Hello.
+
+[00:29:05] Caller 5 (Linda):  
+It's Linda calling from Langley, B.C. I'm listening to you on CFUN just outside of Vancouver.
 
 [00:29:10] Art Bell:  
-Oh, I'm going to be there on the end of the week, and then of course again once again as I come back.
+Oh, I'm going to be there on-
+
+[00:29:12] Caller 5 (Linda):  
+I know.
+
+[00:29:13] Art Bell:  
+The end of the week, and then of course again once again as I come back.
 
 [00:29:15] Caller 5 (Linda):  
 I'm sure you'll bring the sunshine with you.
@@ -815,19 +827,31 @@ I'm talking about micro. Micro evolution within a species. I prefer to call it n
 But not evolution in the sense of monkey to man.
 
 [00:50:39] Mark Eastman:  
-Right. There is no evidence, none. And I'm telling you, there are many evolution. There are many evolution in Europe. Darwinian evolution in Europe and in Canada and many other places is dying on the vine because the evidence is coming out very strongly that there is no fossil evidence of any true transitional forms. And even more than that is the theory behind evolution. There is no explanation. I mean, no explanation for the origin of DNA by chance. Not only that, in order to go from an amoeba to a man, you have to have a addition of genetic material that is about 2,000 times more complex in terms of the amount of DNA. And information scientists will tell you that information codes and programs will never arise by chance. And so, in order to go from an amoeba to a man, you have to have the addition of billions of bits of what is called holistic information stored by the DNA molecule. And chance does not, cannot, and will not produce.
+Right. There is no evidence, none. And I'm telling you, there are many evolution. There are many evolution in Europe. Darwinian evolution in Europe and in Canada and many other places is dying on the vine because the evidence is coming out very strongly that there is no fossil evidence of any true transitional forms. And even more than that is the theory behind evolution. There is no explanation. I mean, no explanation for the origin of DNA by chance. Not only that, in order to go from an amoeba to a man, you have to have a addition of genetic material that is about 2,000 times more complex in terms of the amount of DNA. And information scientists will tell you that information codes and programs will never arise by chance. And so, in order to go from an amoeba to a man, you have to have the addition of billions of bits of what is called holistic information stored by the DNA molecule. And chance does not, cannot, and will not produce-
 
 [00:51:48] Art Bell:  
-Okay, then you must then believe that as written, Adam and Eve were literal people.
+Okay, then you-
+
+[00:51:49] Mark Eastman:  
+Such codes and programs.
+
+[00:51:50] Art Bell:  
+You must then believe that as written, Adam and Eve were-
 
 [00:51:55] Mark Eastman:  
-Literal people. Yes, I do.
+Literal people.
 
 [00:51:56] Art Bell:  
+Literal people.
+
+[00:51:57] Mark Eastman:  
+Yes, I do.
+
+[00:51:57] Art Bell:  
 Began that way, tossed out of the Garden of Eden. The whole thing.
 
 [00:52:00] Mark Eastman:  
-Yes.
+Mm-hmm. Yes, I do.
 
 [00:52:00] Art Bell:  
 How long? How long ago?
@@ -2650,10 +2674,16 @@ Well, we watched some things slam into Jupiter here not long ago that would have
 Shoemaker-Levy, you bet that was quite that was impressive.
 
 [03:14:53] Mark Eastman:  
-Well, that brings up the issue of Earth changes that you spoke so much about in your book, and indeed the Bible speaks tremendously about Earth changes. We see that when Jesus spoke about the times before He would come, that the Earth, that the world would suffer tremendous earthquakes, that there would be pestilence, tremendous Earth changes that you have documented that we-
+Well, that brings up the issue of Earth changes that you spoke so much about in your book, and indeed the Bible speaks tremendously about Earth changes. We see that when Jesus spoke about the times before He would come, that the Earth, that the world would suffer tremendous earthquakes, that there would be pestilence, tremendous Earth changes that you have documented, that we documented in our book-
 
-[03:15:13] Art Bell:  
-I'm with you. I'm with you all the way there. I'm with you all the way there. But the problem I see is, if the Bible is accurate prophecy what we've gone through and what we are yet to go through, then there cannot be a big rock that comes along and ends it all, or the prophecy is wrong.
+[03:15:14] Art Bell:  
+I'm with you. I'm with you all the way there.
+
+[03:15:15] Mark Eastman:  
+Alien Encounters.
+
+[03:15:16] Art Bell:  
+I'm with you all the way there. But the problem I see is, if the Bible is accurate prophecy what we've gone through and what we are yet to go through, then there cannot be a big rock that comes along and ends it all, or the prophecy is wrong.
 
 [03:15:36] Chuck Missler:  
 That's true.

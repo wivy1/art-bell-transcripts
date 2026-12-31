@@ -116,7 +116,16 @@ Oh no, you cannot. Listen, I should tell the audience: many, many, many photogra
 It's very clear. Our original hope was to be able to put them up on the internet tonight, but the photographs are of such quality because they were taken with professional equipment at a major university, that it would become instantly aware of not only where the photographs were taken, but under whose direction and who would be responsible for them.
 
 [00:15:58] Art Bell:  
-So, in other words, anybody in the astronomical community would be able to take one look. They're very high quality, and they would very high quality. And they would say, "We know that telescope. That's Joe Smo's pictures."
+So, in other words, anybody in the astronomical community would be able to take one look. They're very high quality.
+
+[00:16:04] Courtney Brown:  
+And they would say-
+
+[00:16:05] Art Bell:  
+Very high quality. And they would say, "We know that telescope."
+
+[00:16:07] Courtney Brown:  
+That's Joe Schmo's- That's Joe Schmo's pictures.
 
 [00:16:08] Art Bell:  
 Yeah,
@@ -650,7 +659,7 @@ Right. They they they, last I heard several days ago, they really didn't have a 
 Nevertheless, Prudence, my God, with these photographs and with a signal being received, which does not appear to be ambiguous at all, and with discussion going on at the top of the astronomical community quietly, privately, it is amazing to me that this has been kept quiet until now.
 
 [01:01:03] Prudence Calabrese:  
-Oh,
+Oh, you know-
 
 [01:01:03] Art Bell:  
 Absolutely amazing!
@@ -680,7 +689,7 @@ It should be his decision to come forward.
 All right, Prudence. Hold on, we'll be right back to you, Prudence Calabrese is my guest now. And once again, I'll just issue a short warning. This is for some people very disturbing material. If it disturbs you, turn it off. I'm Art Bell and this is CBC.
 
 [01:02:47] Ross Mitchell (recording):  
-Daytime continues with Art Bell.
+AM continues with Art Bell.
 
 [01:03:08] Art Bell:  
 Back now to Prudence Calabrese. Prudence, are you there?
@@ -734,13 +743,19 @@ Exactly.
 All right, Prudence. If in a reasonable time you have the photographs, I've got them. Professor Brown has them. Whitley Strieber has them. If within a reasonable time there is not a news conference, would you release these photos?
 
 [01:06:48] Prudence Calabrese:  
-We have given this astronomer our word that we would not release the photos at this time. We will be in contact with him after this show, and we'll check his reaction to all this and to see what kind of decisions he's come to, and then I guess we'll reevaluate depending on what he plans on doing.
+We have given this astronomer our word that we would not release the photos at this time. We will be in contact with him after this show, and we'll check his reaction to all this and to see what kind of decisions he's come to, and then I guess we'll reevaluate
+
+[01:07:09] Art Bell:  
+All right.
+
+[01:07:09] Prudence Calabrese:  
+Depending on what he plans on doing.
 
 [01:07:10] Art Bell:  
-But
+All right.
 
 [01:07:11] Prudence Calabrese:  
-I can't answer that at this time.
+But I can't answer that at this time.
 
 [01:07:12] Art Bell:  
 All right. One other thing the audience should know, and I believe that I'm on firm ground here, but this astronomer has agreed, has he not, to come on this program either immediately prior to or after the news conference that he plans to hold next week, is that correct?
@@ -883,7 +898,10 @@ All right, you are also a trained remote viewer. Aside from your scientific back
 [01:14:45] Prudence Calabrese:  
 Absolutely. Every session that has come in now. Now, I myself have not done one of the Hale-Bopp sessions, but every session that has come in has had a benign type of intelligence controlling it, and it seems to be that the purpose behind the beings operating this object, their purpose is to wake up Earth in some way and to get open contact going. There have been a lot of other predictions, you know, that this type of activity would happen close to the end of the century.
 
-[01:15:28] Prudence Calabrese:  
+[01:15:29] Art Bell:  
+Mm-hmm.
+
+[01:15:30] Prudence Calabrese:  
 So this seems to fit what a lot of other people are coming up with as well.
 
 [01:15:35] Art Bell:  
@@ -1513,16 +1531,22 @@ Sure.
 Had you been in my position, or Prudence's position, or Professor Brown's, or Whitley's position, would you choose to air this information as we are now, or would you keep it quiet?
 
 [01:56:18] Caller 8 (Chris):  
-I think that the truth should be aired now, and I just fear that people don't have the spiritual. And I'm not speaking from a particular discipline, but I feel that people are going to need whatever they can get at that's going to cause them to have spiritual stability. They're going to need to find some framework to put this knowledge in.
+I think that the truth should be aired now, and I just fear that people don't have the spiritual. And I'm not speaking from a particular discipline, but I feel that people are going to need whatever they can get at that's going to cause them to have spiritual stability. They're going to need to find some framework to put this knowledge in, or else
 
 [01:56:40] Art Bell:  
-I do agree. I really do. Like
+I do agree. I really do agree.
 
 [01:56:42] Caller 8 (Chris):  
-Cause chaos.
+It's going to cause chaos.
 
 [01:56:43] Art Bell:  
-I agree. Thank you. And these are the throes that we've all gone through, and I would just ask the audience to generally consider themselves. If you had what I had in terms of information, or any of the rest of this group, what would you have done? Kept it to yourself, or would you stick your neck out and air it? And I think most people would say they would air it. It's a close call in some ways, but you know, let the truth out. West of the Rockies, you're on the air with Art Bell and Prudence Calabrese.
+I agree. Thank you.
+
+[01:56:44] Prudence Calabrese:  
+Absolutely.
+
+[01:56:45] Art Bell:  
+And these are the throes that we've all gone through, and I would just ask the audience to generally consider themselves. If you had what I had in terms of information, or any of the rest of this group, what would you have done? Kept it to yourself, or would you stick your neck out and air it? And I think most people would say they would air it. It's a close call in some ways, but you know, let the truth out. West of the Rockies, you're on the air with Art Bell and Prudence Calabrese.
 
 [01:57:14] Caller 9 (Mark):  
 Yes, hello.
@@ -1698,7 +1722,10 @@ Precisely.
 [02:15:23] Whitley Strieber:  
 So it's got to have a low mass. One of the guys looked at this, said to me, you know, in the context of this, looking at these two objects, this is some kind of an assemblage here. This is something that's structured. Someone's the two things are together. The spaceship. It's not just the object. Isn't just following the comet. The comet is part of the whole system. And what the comet actually is, and may be doing, or what the whole thing may be doing, we don't know. Like another man said to me, well, what if it's a creature?
 
-[02:16:04] Whitley Strieber:  
+[02:16:04] Art Bell:  
+Hmm.
+
+[02:16:05] Whitley Strieber:  
 I mean, we don't know what it may be. It's a single creature, like one of the listeners early on suggested that possibility. Another one said, well, Lucifer, the bringer of light, and I think that people in the fundamentalist Christian community will have a lot of trouble with this object for that reason.
 
 [02:16:26] Art Bell:  
@@ -2161,22 +2188,25 @@ Okay, and you know, and then to Courtney Brown and Ed, I sense there's some fric
 I think not on this subject. I don't know that Ed has released the kind of details that Courtney has, but intelligent control, I would say, is pretty far out on a limb, and they both seem to agree on at least that much.
 
 [03:04:35] Caller 13 (David):  
-Whitley, yeah. I was wondering, just on a sort of a human level about all this, you know, on a maybe even a small level, for those of us, if this happens, you know, which it seems like it will, you know, I'm a musician, and for people who are musicians and artists and all this, once this change or whatever takes place or whatever happens, if we come into contact afterwards, you know, the you know, will music and poetry and art and things like this be of the same importance that they are?
+Whitley, yeah. I was wondering, just on a sort of a human level about all this, you know, on a maybe even a small level, for those of us, if this happens, you know, which it seems like it will, you know, I'm a musician, and for people who are musicians and artists and all this, once this change or whatever takes place or whatever happens, if we come into contact afterwards, you know, the you know, will music and poetry and art and things like this
+
+[03:05:04] Art Bell:  
+Huh.
+
+[03:05:05] Caller 13 (David):  
+Be of the same importance that they are?
 
 [03:05:07] Art Bell:  
 Oh, what a very good question.
 
 [03:05:10] Whitley Strieber:  
-It's a wonderful question.
-
-[03:05:12] Whitley Strieber:  
-Ah. In all honesty, I don't think that anybody knows. We have some bare ideas, some outlines of what it's like after. Let me tell you where before and after are, though, and maybe this will help. Where we are right now is we're flowing inside the stream of time. We are never outside of time. Where they are is their consciousness is outside of time, looking in, and they are trying to draw us out. And it's like pulling a little fish out of the water into the air. It's hard, but it's not impossible. It's not impossible. Miracles can occur. We're all looking for a miracle here, and I suspect that in that context, when you're looking for miracles, inevitably, if you're human, the arts have to play a role in it. So, yeah, I think they're going to be really important.
+It's a wonderful question. Ah. In all honesty, I don't think that anybody knows. We have some bare ideas, some outlines of what it's like after. Let me tell you where before and after are, though, and maybe this will help. Where we are right now is we're flowing inside the stream of time. We are never outside of time. Where they are is their consciousness is outside of time, looking in, and they are trying to draw us out. And it's like pulling a little fish out of the water into the air. It's hard, but it's not impossible. It's not impossible. Miracles can occur. We're all looking for a miracle here, and I suspect that in that context, when you're looking for miracles, inevitably, if you're human, the arts have to play a role in it. So, yeah, I think they're going to be really important.
 
 [03:06:24] Art Bell:  
-They're part of our soul. Yeah,
+They're part of our soul.
 
 [03:06:25] Whitley Strieber:  
-Exactly.
+Yeah, exactly.
 
 [03:06:26] Art Bell:  
 Part of what we are. And if this change comes about, then of course there will be a change in the arts, in what is reflected from us. Sure. Yes. All right. West of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hi.

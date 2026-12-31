@@ -209,7 +209,13 @@ Some nights, some night, you might just for fun, go bottom of the dial to the to
 Three different stations. I get you. I can't recall offhand.
 
 [00:30:03] Art Bell:  
-Oh no, I'm talking about listening really carefully. In other words, put it on a frequency where you might hear several stations, and listen really carefully, and see if you can't determine it's this program, and then let me know how many.
+Oh no, I'm not-
+
+[00:30:04] Caller 2 (Larry):  
+Oh, London, Ontario.
+
+[00:30:04] Art Bell:  
+No, I'm talking about listening really carefully. In other words, put it on a frequency where you might hear several stations, and listen really carefully, and see if you can't determine it's this program, and then let me know how many.
 
 [00:30:17] Caller 2 (Larry):  
 All right.
@@ -263,10 +269,10 @@ So they wanted a woman who was absolutely pure in spirit and in the physical, no
 Well, if that's the best that alien DNA technology can do, then we're doomed. Absolutely doomed. I mean, look at our own president, for example. I mean, you're talking about DNA improvements to get ethical, moral, well-behaved people. That's what they've done for us with their DNA manipulation.
 
 [00:31:45] Caller 2 (Larry):  
-Well, maybe they screwed
+Well, maybe they're not finished yet.
 
 [00:31:46] Art Bell:  
-Us up big time.
+They've screwed us up big time.
 
 [00:31:49] Caller 2 (Larry):  
 Maybe that's just a step along the way. Huh? It's just an idea.
@@ -440,7 +446,13 @@ Yes. In this one blow by blow, two storms back to back. No one disputes the pola
 Oh my!
 
 [00:47:04] Linda Moulton Howe:  
-In December, various scientific reports confirmed that 40% of the Arctic North Pole ice has melted in the past 30 years. That ice melt is diluting some Atlantic Ocean currents, which could end up affecting the North Atlantic Drift, which brings warm water from the tropics to the British Isles. And the strange possibility exists that, in a steadily warming world, Europe could become cooler. The National Oceanic and Atmospheric Administration, known as NOAA, and the United Kingdom Meteorological Office in London recently issued a joint alert about global warming trends, which was reprinted January 6 in USA Today. The official letter states, "Quote: The rapid rate of warming since 1976 of 0.35 degrees Fahrenheit per decade is consistent with the projected rate of warming based on human-induced effects.
+In December, various scientific reports confirmed that 40% of the Arctic North Pole ice has melted in the past 30 years. That ice melt is diluting some Atlantic Ocean currents, which could end up affecting the North Atlantic Drift, which brings warm water from the tropics to the British Isles and Eur-
+
+[00:47:26] Art Bell:  
+Mm-hmm.
+
+[00:47:27] Linda Moulton Howe:  
+The strange possibility exists that, in a steadily warming world, Europe could become cooler. The National Oceanic and Atmospheric Administration, known as NOAA, and the United Kingdom Meteorological Office in London recently issued a joint alert about global warming trends, which was reprinted January 6 in USA Today. The official letter states, "Quote: The rapid rate of warming since 1976 of 0.35 degrees Fahrenheit per decade is consistent with the projected rate of warming based on human-induced effects.
 
 [00:48:05] Art Bell:  
 Linda, one thing that so many in the audience don't understand, maybe you can make it simple, is why global warming, and they get that fixed in their mind a little bit warmer all the time, ultimately would cause cold. They can't figure that out.
@@ -1225,13 +1237,13 @@ Mm-hmm.
 And I don't know about you, but I think if the mother was willing to risk all of their lives to take him to the United States, she must have really wanted that for her son.
 
 [02:04:06] Art Bell:  
-There's absolutely no question about it. But but
+There's absolutely no question about it. But the thing of the mat-
 
 [02:04:08] Caller 10 (Anne):  
-The thing of the but
+You know, and he does have family there.
 
 [02:04:10] Art Bell:  
-But but the father is the natural father, right?
+But, but, but, but the father is the natural father, right?
 
 [02:04:14] Caller 10 (Anne):  
 He is, but did he have custody? I mean, there's so many.
@@ -1513,13 +1525,10 @@ Awesome.
 All right,
 
 [02:10:45] Caller 12 (Chris):  
-Kay, bud, you take care. You sound good. Right,
+Kay, bud, you take care. You sound good.
 
 [02:10:47] Art Bell:  
-Take care. Yep. Terence, at last report, is holding his own. The treatments appear to have worked. Now, there's
-
-[02:10:59] Art Bell:  
-A big caution here with that kind of brain problem, with that kind of tumor, and that is that they frequently do grow back. But Terence is taking every step he can, and Terence knows if he wants airtime, he can call me and get it at will. International line, you're on the air. Hi.
+Right, take care. Yep. Terence, at last report, is holding his own. The treatments appear to have worked. Now, there's a big caution here with that kind of brain problem, with that kind of tumor, and that is that they frequently do grow back. But Terence is taking every step he can, and Terence knows if he wants airtime, he can call me and get it at will. International line, you're on the air. Hi.
 
 [02:11:19] Caller 13 (Sammy):  
 Hi, Art. It's Sammy calling from Canada’s capital, Ottawa. Listening to you in 580 CFRA.
@@ -1669,7 +1678,13 @@ This is all terrorism, and it's caused by AccuWeather, ion weather. I have been 
 By what now?
 
 [02:15:48] Caller 15:  
-AccuWeather, IonWeather has been making our weather with chemicals. It's been more heavy in the last 20 years, but this started just after World War One, and this was started by the Nazis, and this has been picked up after World War Two by the Italian real estate developers. What?
+AccuWeather, IonWeather has been making our weather with chemicals. It's been more heavy in the last 20 years, but this started just after World War One, and this was started by the Nazis, and this has been picked up after World War Two by the Italian real estate developers.
+
+[02:16:10] Art Bell:  
+What?
+
+[02:16:10] Caller 15:  
+They- Hello?
 
 [02:16:11] Art Bell:  
 Why would the Italian real estate developers pick up Nazi technology to change the weather?
@@ -2056,25 +2071,37 @@ I've got a copy of Itchycoo Park here somewhere, and if I can find it, I'll put 
 Is it phased? Because I was told that it was set up somehow with how they do the at the end in a big chamber, a big tile room or something to make the drum sound that way.
 
 [02:36:29] Art Bell:  
-I guess anything is possible. But but I really
+I guess anything is possible. But-
+
+[02:36:32] Caller 20:  
+Yeah.
+
+[02:36:32] Art Bell:  
+But I really was-
 
 [02:36:33] Caller 20:  
-Might be an interesting interesting one for you since you like you know that that phasing sound.
+That might be an interesting interesting one for you since you like you know that that phasing sound.
 
 [02:36:37] Art Bell:  
-Right. I don't know what it is about it that I like either. I can't quite make up my mind what it is, but there's something exotic about it. yeah,
+Right. I don't know what it is about it that I like either. I can't quite make up my mind what it is, but there's something exotic about it.
 
 [02:36:45] Caller 20:  
-It's interesting
+Yeah, it's interesting.
 
 [02:36:45] Art Bell:  
 That I've always enjoyed.
 
 [02:36:47] Caller 20:  
-It's interesting, and the drums are real. They're real interesting. That's all.
+It's interesting, and the drums are real. They're real interesting.
+
+[02:36:50] Art Bell:  
+Mm-hmm.
+
+[02:36:51] Caller 20:  
+That's all.
 
 [02:36:52] Art Bell:  
-All right,
+All right, I-
 
 [02:36:52] Caller 20:  
 Welcome back from the Big Apple.

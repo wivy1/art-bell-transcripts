@@ -1487,7 +1487,7 @@ Again, you look at their skin, and you look at the engineering of the vehicle. T
 Wow.
 
 [01:51:03] William McDonald:  
-I'm talking, you know, rapid and immediate dehydration. And the decomposing.
+I'm talking, you know, rapid and immediate dehydration. And the decomposing bacteria-
 
 [01:51:09] Art Bell:  
 It would be like us going to a planet and exploding, sort of.
@@ -2090,7 +2090,13 @@ My witness sources have said several locations. One of them being Fort Huachuca 
 Really?
 
 [02:32:14] William McDonald:  
-Which is where the NSA keeps a lot of its communications gear. People have claimed Pine Gap, Australia. I frankly believe that one of the bodies is on the East Coast, probably underneath Fort Meade, Maryland. I think there's probably another at Fort Watauga, and probably even a third or a fourth of each species, perhaps in the area of Papoose Dry Lake. Though most of the vehicles are gone from there, they're now in Rocky Mountain bases up in the Canadian wilds.
+Which is where the NSA keeps a lot of its communications gear.
+
+[02:32:19] Art Bell:  
+Uh-huh.
+
+[02:32:20] William McDonald:  
+People have claimed Pine Gap, Australia. I frankly believe that one of the bodies is on the East Coast, probably underneath Fort Meade, Maryland. I think there's probably another at Fort Huachuca, and probably even a third or a fourth of each species, perhaps in the area of Papoose Dry Lake. Though most of the vehicles are gone from there, they're now in Rocky Mountain bases up in the Canadian wilds.
 
 [02:32:49] Art Bell:  
 That would be still rather close to me, and there's an awful lot of security, and land has been annexed here, and all the rest of it.

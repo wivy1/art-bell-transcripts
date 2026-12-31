@@ -1320,7 +1320,7 @@ He-
 He talks about, for example, implicate and explicate order.
 
 [02:22:57] Caller 2 (Mike):  
-Yes, that's right. And he said that-
+Yes, that's right. And he said that to-
 
 [02:22:58] Paul LaViolette:  
 I use the terms implicit and explicit order, different from his, because there's some similarities, but there's also great differences between his theories and mine. He's still rooted in the idea of general relativity and special relativity.
@@ -1650,7 +1650,13 @@ which one's right.
 Which is right, you know?
 
 [02:42:24] Caller 7 (Dennis):  
-Yeah. That's that's one thing that-
+Yeah.
+
+[02:42:24] Paul LaViolette:  
+You know.
+
+[02:42:24] Caller 7 (Dennis):  
+That's one thing that-
 
 [02:42:25] Paul LaViolette:  
 You get these paradoxes.
@@ -1962,7 +1968,7 @@ But to the casual -
 I'm not, I'm just, Art, taking the side of an astrologer -
 
 [03:02:37] Art Bell:  
-Right.
+Right. To the-
 
 [03:02:37] Paul LaViolette:  
 Who would say that there's credence to this.

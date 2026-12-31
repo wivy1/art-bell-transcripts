@@ -1289,10 +1289,10 @@ Yeah, and that's where I'm getting at. The actually, there was some people inter
 Yeah.
 
 [01:06:54] Dallas Thompson:  
-So I actually encountered an glowing orb, which was photographed on Waimea Falls, which they just had a catastrophe down there. It's a really sacred land. Anyway, when I encountered the kahu, and I began to talk with him, and he was amazing. He had eternity in his eyes, and he knew that he was getting ready to transfer. And he gave me basically transferred.
+So I actually encountered an glowing orb, which was photographed on Waimea Falls, which they just had a catastrophe down there. It's a really sacred land. Anyway, when I encountered the Kahuna, I began to talk with him, and he was amazing. He had eternity in his eyes, and he knew that he was getting ready to transfer. And he gave me basically transferred.
 
 [01:07:19] Art Bell:  
-Ready to die.
+Read "die" here?
 
 [01:07:20] Dallas Thompson:  
 Yeah. Yeah. Basically, he knew that he was getting ready to leave his physical body because the physical body is just Mother Earth. It's just a suit.
@@ -1973,10 +1973,16 @@ Well, there is access to the technology, which is from the beings. That's how th
 Well, what are these beings that are within the Earth? Describe them.
 
 [01:28:50] Dallas Thompson:  
-Okay. Well, there's actually tribes humans that live long because of the firmament atmosphere. It's pure. No cosmic rays, gamma rays.
+Okay. Well, there's actually tribes, humans-
+
+[01:28:53] Art Bell:  
+Uh-huh.
+
+[01:28:54] Dallas Thompson:  
+That live long because of the firmament atmosphere. It's pure. No cosmic rays, gamma rays.
 
 [01:28:58] Art Bell:  
-Not all the PCBs and all the rest of that.
+Not all the PCBs and all the rest of that junk, right?
 
 [01:29:01] Dallas Thompson:  
 The ELF waves, the microwaves, all the pollution.
@@ -2189,7 +2195,7 @@ I get the SoloTrek to me is like the best toy I could have ever imagined.
 It is a hell of a toy. I'd actually like to have one myself.
 
 [01:34:11] Dallas Thompson:  
-Exactly.
+Exactly. And you actually-
 
 [01:34:12] Art Bell:  
 I don't think my wife would let me have it, but I'd love to have one.

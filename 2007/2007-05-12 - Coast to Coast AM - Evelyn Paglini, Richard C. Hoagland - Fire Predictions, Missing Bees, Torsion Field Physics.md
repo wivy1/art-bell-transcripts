@@ -306,10 +306,10 @@ I don't know if it's accidental or not, but I felt deliberate. And I'm not sure 
 Any idea where it begins?
 
 [00:26:17] Evelyn Paglini:  
-Here.
+Here. Do we get it here?
 
 [00:26:21] Art Bell:  
-We get it here in the United States?
+In the United States?
 
 [00:26:23] Evelyn Paglini:  
 Yeah, we get it here. I don't know if it starts here, but we get it here.

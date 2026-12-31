@@ -383,7 +383,13 @@ We were beginning to see a debris trail.
 Could you make out pieces of metal at that point? What we-
 
 [00:16:25] Deek Richards:  
-No, no, no pieces of metal at that particular junction because we're right there up front. Okay, and we stopped, and because they had to unload the bulldozer, okay, because, I mean, trees were just- I'm talking great big, humongous fir trees. I mean trees you can't get your arms around. These things were 50 to 60 feet tall, and they were uprooted. It was incredible. I mean the trees were down. I mean bang, boom. Some of them were cut right in half.
+No, no, no pieces of metal at that particular junction because we're right there up front. Okay, and we stopped, and because they had to unload the bulldozer, okay, because, I mean, trees were just- I'm talking great big, humongous fir trees. I mean trees you can't get your arms around. These things were 50 to 60 feet tall, and they were uprooted. It was incredible.
+
+[00:16:48] Art Bell:  
+Okay.
+
+[00:16:48] Deek Richards:  
+I mean the trees were down. I mean bang, boom. Some of them were cut right in half.
 
 [00:16:52] Art Bell:  
 All right, but in an obvious trail.
@@ -599,16 +605,22 @@ And there was three of them.
 All right.
 
 [00:25:47] Deek Richards:  
-Okay. One of the guys was over there at the bodies. The other one was over here talking to the bulldozer driver at this time. And the other one was over here talking to Mike and I how they were gonna- how they wanted to do this.
+Okay. One of the guys was over there at the bodies. The other one was over here talking to the bulldozer driver at this time. And the other one was over here talking to Mike and I how they were gonna- how they wanted to do this. And, um-
 
 [00:26:01] Art Bell:  
-And you mean retrieve the craft?
+You mean retrieve the craft?
 
 [00:26:03] Deek Richards:  
 Right.
 
 [00:26:04] Art Bell:  
-All right. How did- so, how did you go about it?
+All right. How did-
+
+[00:26:05] Deek Richards:  
+And-
+
+[00:26:05] Art Bell:  
+So, how did you go about it?
 
 [00:26:07] Deek Richards:  
 Well, first of all, the bulldozer had to dig away some of the earth and had to make a trail so the wreckers could come in there. Now you got to keep in mind something. People would be saying, "Well, why didn't they use helicopters?" Well, you're talking about a wooded area. You're talking about fir trees that are 50 to 60 to 70 feet high.
@@ -956,7 +968,13 @@ Gotcha.
 With the tubes out and-
 
 [00:35:45] Art Bell:  
-So you didn't- you could really barely see up into it.
+So you didn't- you can bare-
+
+[00:35:46] Deek Richards:  
+Huh?
+
+[00:35:46] Art Bell:  
+You can really barely see up into it.
 
 [00:35:48] Deek Richards:  
 Right, right. But what I could see, it was huge.
@@ -1925,10 +1943,10 @@ Fascinating.
 Linda said that.
 
 [01:19:06] Richard C. Hoagland:  
-We were told that-
+'Cause we were told that the industry-
 
 [01:19:07] Art Bell:  
-She said, quoting, "in the nuclear industry," Linda.
+In the- she said, quoting, "in the nuclear industry," Linda said.
 
 [01:19:10] Richard C. Hoagland:  
 Exactly. Wonderful, Linda. Okay, because we have a post up tonight with an update with some of this material in it.
@@ -3401,7 +3419,7 @@ It was in the Charlie Sheen movie The Arrival, and it wasn't when they actually-
 Oh yes.
 
 [02:32:17] Caller 4 (Glenn):  
-Underground.
+In their underground-
 
 [02:32:19] Art Bell:  
 Oh yes, yes, yes. I remember that.
@@ -3809,7 +3827,7 @@ And yeah, and on the front page, too, are all the places I'll be speaking.
 All right, right, E-C-E-T-I.
 
 [02:54:46] James Gilliland:  
-Dot org.
+Mm-hmm. Dot org.
 
 [02:54:48] Art Bell:  
 Dot org. All right.

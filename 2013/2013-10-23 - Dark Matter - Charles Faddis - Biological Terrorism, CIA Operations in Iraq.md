@@ -167,10 +167,10 @@ So I have. I heard during my time, I spent almost a year in Iraq.
 Wow.
 
 [00:32:57] Charles Faddis:  
-You know, most of almost all of that before there was really anybody else at the party, I mean beyond our team, and in the course of
+You know, most of almost all of that before there was really anybody else at the party, I mean beyond our team, and in the course of-
 
 [00:33:06] Art Bell:  
-And before the war, right,
+And before- and before the war, right?
 
 [00:33:09] Charles Faddis:  
 Right, right, before there were any boots on the ground, before the air war had started, when we first went it when we first went in, there were a grand total of eight of us. So

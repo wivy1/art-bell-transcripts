@@ -1042,7 +1042,7 @@ What if Ruth and Larry at GMX could come up with something? You know the magneti
 Yes.
 
 [00:57:22] Caller 13 (Ann):  
-What if they could come up with something magnetic that could clean the sludge out of our arteries, like it cleans the sludge out of your?
+What if they could come up with something magnetic that could clean the sludge out of our arteries, like it cleans the sludge out of your pipes?
 
 [00:57:32] Art Bell:  
 Well, I'm afraid there are a lot of people way ahead of you-not not Ruth and Larry, but my dear lady. There are a lot of people who use magnetics for exactly that purpose biologically.
@@ -1963,7 +1963,13 @@ That's right. But I listened the other night about the Mars face, which was fasc
 Yes, it was.
 
 [01:25:48] Caller 25:  
-And then the part about the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti-gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
+And then the part about the physicist with the anti anti gravity material.
+
+[01:25:58] Art Bell:  
+That too was cool.
+
+[01:25:59] Caller 25:  
+And you know, I've been fascinated with anti-gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
 
 [01:26:07] Art Bell:  
 You have an anti-grav machine?
@@ -2776,7 +2782,13 @@ We're mineral rich, but why would you want to deal with a planet that has a some
 Charlie,
 
 [01:54:49] Caller 33 (Charlie Liberal):  
-Why would you want to deal with that when you could deal with relatively?
+And why would you want to-
+
+[01:54:50] Art Bell:  
+Charlie,
+
+[01:54:50] Caller 33 (Charlie Liberal):  
+Deal with that when you could deal with relatively?
 
 [01:54:52] Art Bell:  
 Charlie, Charlie, we eat cows, right?

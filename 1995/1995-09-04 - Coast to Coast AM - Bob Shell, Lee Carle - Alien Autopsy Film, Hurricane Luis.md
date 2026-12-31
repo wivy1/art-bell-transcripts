@@ -1413,10 +1413,10 @@ Anyway, if they had any reasonable, how do we say, reconnaissance of the Earth, 
 Having known that, then it looks like there would have been some sort of contingency for a crash scenario on their part. You know, what to do in this situation? Should we crash? Should we be shot down? It seems to me that merely they're laying up against their ship, crying, clutching something. That would seem to me to be more of a- not a primitive. You know, it seems very primitive to me.
 
 [01:20:46] Art Bell:  
-All right, well, shocked
+All right, well-
 
 [01:20:47] Caller 7:  
-By the.
+Shocked by the-
 
 [01:20:47] Art Bell:  
 All right, look, look, caller- Bob. Here are two things, and maybe you'd want to comment on them. One, that was a damn sensitive area at that time. It's where we were doing our nuclear testing. Right. So, in all probability, anything overflying the area would have been running the risk of being shot down. Two, if they were doing reconnaissance, the thing they would be most interested in would be our development of nuclear technology. Wouldn't that seem logical?
@@ -1501,12 +1501,30 @@ Yeah.
 All right. Then this. "Dear Art, It has been suggested that if there are genitalia, they are female. It's been suggested that one of the masses taken from her abdomen may have been a amniotic sac. The body looked pregnant to me. I'm confused that no one else has suggested pregnancy."
 
 [01:27:47] Bob Shell:  
-The creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The puffed-up abdomen is apparently just postmortem bloated.
+The creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The puffed-up abdomen is apparently just postmortem bloating.
 
 [01:28:19] Art Bell:  
-Okay, you saw the, or you've talked to people who have seen the first autopsy, the one nobody else has seen. Were they bloated in a similar way? Because you, you said the answer is no. No. Oh my.
+Okay, you saw the, or you've talked to people who have seen the first autopsy, the one nobody else has seen.
 
-[01:28:32] Bob Shell:  
+[01:28:25] Bob Shell:  
+That's right.
+
+[01:28:26] Art Bell:  
+Were they bloated in a similar way? Because you, you said-
+
+[01:28:29] Bob Shell:  
+No.
+
+[01:28:30] Art Bell:  
+The answer is no?
+
+[01:28:31] Bob Shell:  
+No.
+
+[01:28:32] Art Bell:  
+Oh my.
+
+[01:28:33] Bob Shell:  
 That one has a flat abdomen.
 
 [01:28:34] Art Bell:  
@@ -1642,8 +1660,8 @@ Well, there's a tremendous amount of interest in this because a lot of the peopl
 
 I'm hoping- if the person doesn't get too frightened, I'm hoping to talk to somebody this week who may have actually had hands-on experience with these boxes that were taken from the alien- by aliens.
 
-[01:36:19] Art Bell:  
-And again, for the late listeners, some of the film includes photographs of the boxes. You actually saw- did you see that?
+[01:36:20] Art Bell:  
+Oh my. And again, for the late listeners, some of the film includes photographs of the boxes. You actually saw- did you see that?
 
 [01:36:32] Bob Shell:  
 Oh, yes.
@@ -2714,7 +2732,7 @@ I'm doing.
 Okay. Well, let me go with this. See, I have a blind faith in God only.
 
 [02:44:19] Art Bell:  
-That's
+That's fine.
 
 [02:44:19] Caller 21:  
 Yeah, I need more proof on these aliens. So I'm going to submit this idea. You know that book that that man mentioned about the UFOs and the Third Reich. Now let me say, since America brought a lot of the Nazi doctors and scientists to the U.S. after World War II,
@@ -2822,7 +2840,7 @@ Oh, isn't that something?
 That is one neat radio. I'm taking it up to my fiance in Alaska, so that she can have a radio, so we can get something on it.
 
 [02:48:05] Art Bell:  
-Me tell you something about the 818. And I've got a big antenna. I'll tell you, I've got a- people often ask me what I've got. I've got a Kenwood transceiver.
+Let me tell you something about the 818. And I've got a big antenna. I'll tell you, I've got a- people often ask me what I've got. I've got a Kenwood transceiver.
 
 [02:48:14] Caller 22:  
 Mm-hmm. Very familiar with those.
@@ -2852,10 +2870,10 @@ Well, go up there and put up about 60 feet of wire for her, and
 That's what I was going to do.
 
 [02:49:15] Art Bell:  
-Yeah, and believe me, I'm sure she'll be able to get us. For example, on Fairbanks, KFAR. Oh,
+Yeah, and believe me, I'm sure she'll be able to get us. For example, on Fairbanks, KFAR.
 
 [02:49:21] Caller 22:  
-okay. That's what I was going to ask you. What stations you were on up in Alaska? Because I looked at the
+Oh, okay. That's what I was going to ask you. What stations you were on up in Alaska? Because I looked at the
 
 [02:49:30] Art Bell:  
 All right
@@ -2984,10 +3002,7 @@ Ah, you may indeed. Oh, gee, I should have got that on. Yes. Would you listen on
 Sure.
 
 [02:51:43] Art Bell:  
-All right. Our bulletin board. Gosh, yes, sir. Bulletin board. I've got a lot of new photographs up there, and I want some feedback on them. One of them is of an alien. It's photograph of an alien entitled "Alien.gif," brand new. Another is entitled "Roof.R.O.O.F.gif," and it is, my God, it's an odd photograph. I scanned it myself. I want to thank the listener that sent it. It's a picture of a man on a roof, but above and beyond him in the sky is something that I'll let you decide what it is. Okay. The other involves Earth Week, and we put those up there now each week. It shows you where the hurricanes are. God help the people in those islands, and where the earthquakes have been. In other words, it's called Earth Week, and it's a graphic presentation. Earth.gif. All of those, and hundreds more photographs relating to things we've done on this show, and all the rest of it are on our bulletin board at area code 702-727-1709. 702-727-1709. By the way, I would like to welcome. Geez, I didn't even do it. This has been such a wild night. I'm so sorry. I didn't do it earlier, but I'm going to do it now. They're still there. I believe this is the station. We've got a new affiliate this morning. See, I got so blown away, I didn't even do that. KCKC. That's KCKC, which I believe is the radio station where Casey Kasem of Top 40 Countdown fame based his operation for a time. Now, maybe I'm all wet about that, but I think that's right. KCKC in San Bernardino, California. They're 1350 on the dial. 1350. Welcome to the network. It was a very good morning for you to be joining us, or a bad one because I blew off welcoming you. So welcome, welcome, my friends, and glad to have you aboard the ever-growing Coast to Coast AM group.
-
-[02:53:55] Art Bell:  
-West of the Rockies, you're on the air. Hello.
+All right. Our bulletin board. Gosh, yes, sir. Bulletin board. I've got a lot of new photographs up there, and I want some feedback on them. One of them is of an alien. It's photograph of an alien entitled "Alien.gif," brand new. Another is entitled "Roof.R.O.O.F.gif," and it is, my God, it's an odd photograph. I scanned it myself. I want to thank the listener that sent it. It's a picture of a man on a roof, but above and beyond him in the sky is something that I'll let you decide what it is. Okay. The other involves Earth Week, and we put those up there now each week. It shows you where the hurricanes are. God help the people in those islands, and where the earthquakes have been. In other words, it's called Earth Week, and it's a graphic presentation. Earth.gif. All of those, and hundreds more photographs relating to things we've done on this show, and all the rest of it are on our bulletin board at area code 702-727-1709. 702-727-1709. By the way, I would like to welcome. Geez, I didn't even do it. This has been such a wild night. I'm so sorry. I didn't do it earlier, but I'm going to do it now. They're still there. I believe this is the station. We've got a new affiliate this morning. See, I got so blown away, I didn't even do that. KCKC. That's KCKC, which I believe is the radio station where Casey Kasem of Top 40 Countdown fame based his operation for a time. Now, maybe I'm all wet about that, but I think that's right. KCKC in San Bernardino, California. They're 1350 on the dial. 1350. Welcome to the network. It was a very good morning for you to be joining us, or a bad one because I blew off welcoming you. So welcome, welcome, my friends, and glad to have you aboard the ever-growing Coast to Coast AM group. West of the Rockies, you're on the air. Hello.
 
 [02:54:16] Caller 24 (Diana):  
 Hello, Art Bell.

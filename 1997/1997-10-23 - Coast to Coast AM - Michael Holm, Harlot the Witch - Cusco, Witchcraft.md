@@ -713,7 +713,13 @@ And but let me explain something first. It must be in the correct time frame. I'
 Unfold
 
 [01:03:13] Harlot the Witch:  
-Unfold in its entirety. You know, I appreciate you, sir. I mean, when I first tuned into your show, and I remember well when you began talking, and you began talking about things that you call the quickening.
+Unfold in its entirety.
+
+[01:03:16] Art Bell:  
+Mm-hmm.
+
+[01:03:16] Harlot the Witch:  
+You know, I appreciate you, sir. I mean, when I first tuned into your show, and I remember well when you began talking, and you began talking about things that you call the quickening.
 
 [01:03:28] Art Bell:  
 Mm-hmm.

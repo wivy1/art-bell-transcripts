@@ -53,10 +53,22 @@ Well,
 What do you think?
 
 [00:27:39] Caller 1:  
-Well, I think that we'll be in a huge financial crisis, the very moment that we take any funding away from Israel, so you know, if we stop that, we're pretty much going to be screwed. Why? Well, if you believe what's in the Bible, you'll think.
+Well, I think that we'll be in a huge financial crisis, the very moment that we take any funding away from Israel, so you know, if we stop that, we're pretty much going to be screwed.
+
+[00:27:52] Art Bell:  
+Why?
+
+[00:27:53] Caller 1:  
+Well, if you believe what's in the Bible, you'll think.
 
 [00:27:57] Art Bell:  
-Oh, I see. I see. You mean we will then set our removing that three billion or however much it is a year from Israel would set the world on a collision course with the end.
+Oh, I see. I see. You mean
+
+[00:27:59] Caller 1:  
+Yeah.
+
+[00:28:00] Art Bell:  
+we will then set our removing that three billion or however much it is a year from Israel would set the world on a collision course with the end.
 
 [00:28:10] Caller 1:  
 Well, no, just the United States. Because-
@@ -1172,16 +1184,16 @@ And total your self-esteem and self-image would be forever shattered. Belief sys
 Up in smoke.
 
 [01:54:56] Barry Taff:  
-And the other problem is your sense your belief in any authority would be forever destroyed. And would you dare write a check to the IRS?
+And the other problem is your sense your belief in any authority would be forever destroyed. And would you dare write a check to the IRS every year?
 
-[01:55:05] Art Bell:  
-Science, science, physics, all up in smoke.
+[01:55:06] Art Bell:  
+Science, physics, all up in smoke.
 
-[01:55:07] Barry Taff:  
-Well, no, no, I don't think that. Refiguring,
+[01:55:08] Barry Taff:  
+Well, no, no, I don't think that, because I think-
 
 [01:55:09] Art Bell:  
-They'd have to do a lot of recalculating.
+Refiguring, they'd have to do a lot of recalculating.
 
 [01:55:11] Barry Taff:  
 All this would do is just expanding the various venues of different disciplines of science would expand to incorporate new technology and new awareness, just as it has over you know hundreds of years. But the main thing it would shatter our understanding of people and on a very personal level, the very personal thing-it's, you know, for most people it's like no big deal. But for, I mean, for the average person, I said, if it doesn't affect their daily life, they don't care. But if it suddenly makes you question who you are, where you come from, and why are you working and beating your brains out for what to what end?
@@ -1333,11 +1345,17 @@ And this is the sound that we recorded.
 [02:03:59] Art Bell:  
 Okay. All right. Fire away.
 
-[02:04:22] Unknown Speaker 1 (recording):  
-Stop. He turned his sword. There's no room for you here. Leave. There's no room for you
+[02:04:20] Art Bell:  
+God.
 
-[02:04:42] Barry Taff:  
-My God! Now that's just in a small encapsulated version of what we dealt with. This was in March of 1976, and the last thing he said was "Give me your lives," and you know we just like what?
+[02:04:22] Unknown Speaker 1 (recording):  
+Return to source. There's no room for you here. Leave. There's no room for you here. Leave.
+
+[02:04:42] Art Bell:  
+Oh my God!
+
+[02:04:43] Barry Taff:  
+Now that's just in a small encapsulated version of what we dealt with. This was in March of 1976, and the last thing he said was "Give me your lives," and you know we just like what?
 
 [02:04:53] Art Bell:  
 What? No, I didn't hear that part.
@@ -2105,10 +2123,10 @@ I believe that they probably go back. It's a rough guess, all right, but I think
 Oh, excellent. Now, the second question is: I'm interested in a particular call I made to you, probably around 91 or two.
 
 [03:02:10] Art Bell:  
-Oh, and it wasn't.
+Oh, boy.
 
 [03:02:12] Caller 18 (John):  
-It was just an open line.
+And it wasn't- it was just an open line.
 
 [03:02:13] Art Bell:  
 Yeah, I understand. What did you say that was so monumental?
@@ -2213,7 +2231,7 @@ That's about the coldest thing I've ever heard of.
 Well, she got a dozen roses alongside of it, so.
 
 [03:05:46] Art Bell:  
-You.
+God, you-
 
 [03:05:49] Caller 19:  
 Thanks a lot, Art.
@@ -2252,10 +2270,16 @@ Yes, sir.
 I have a proposition for you. From a couple weeks ago, you had some guests on, and they asked the question, "How can we determine whether or not the UFOs are real?" And it occurred to me, what we need to do is to establish a localized SETI network.
 
 [03:06:53] Art Bell:  
-A localized SETI network. You mean a private SETI? Actually, is sort of private in a way. Well, no, no, but
+A localized SETI network.
+
+[03:06:53] Caller 20 (Steve):  
+You know what SETI is, right?
+
+[03:06:55] Art Bell:  
+You mean a private- SETI actually is sort of private in a way. In a way they're not.
 
 [03:07:00] Caller 20 (Steve):  
-SETI, SETI, you think about it. The microwave dishes are pointed out there, billions of years, light years away, right?
+Well, no, no, but SETI, SETI, you think about it. The microwave dishes are pointed out there, billions of years, light years away, right?
 
 [03:07:10] Art Bell:  
 Yeah.
@@ -2795,16 +2819,16 @@ Oh, it stands about six and a half feet tall, and it's semi-circular. Semi with 
 With a what?
 
 [03:25:11] Caller 28:  
-There's a seat inside.
+There's a seat inside it.
 
 [03:25:12] Art Bell:  
 A seat inside?
 
-[03:25:16] Caller 28:  
-Huh. And
+[03:25:14] Caller 28:  
+Uh-huh. And it-
 
-[03:25:16] Art Bell:  
-and what kind of controls, or
+[03:25:17] Art Bell:  
+And what kind of controls, or
 
 [03:25:20] Caller 28:  
 It's got all kinds of controls in it.
@@ -3071,13 +3095,13 @@ Um, can, ask the aliens, ask the MIBs that are out there to call you. Get them o
 Oh, I've had them on the air. Where have you been?
 
 [03:36:08] Caller 31 (Kevin):  
-Well,
+Well, I have just recently-
 
 [03:36:09] Art Bell:  
-We had an entire.
+We had an entire- in fact, we-
 
 [03:36:10] Caller 31 (Kevin):  
-In fact, we started listening to your show.
+I have just recently started listening to your show.
 
 [03:36:11] Art Bell:  
 We had an entire Man in Black night. It was really, really freaky.

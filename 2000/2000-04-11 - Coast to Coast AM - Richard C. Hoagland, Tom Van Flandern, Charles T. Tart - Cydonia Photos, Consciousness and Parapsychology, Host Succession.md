@@ -1790,10 +1790,16 @@ ABC's Dean Staley in Miami. Even though the boy's great uncle says today's meeti
 We're very happy to represent this as the accomplishment of a partnership between our company, the private sector, and governmental agencies.
 
 [02:36:19] Dorothy McIntyre:  
-Military investigators have removed 18 bodies from the wreckage of the MV-22 Osprey that crashed Saturday in Arizona, killing 19 Marines. A spokesman says they'll remove the final body from the wreckage today. Investigators have been working to collect data and evaluate the crash site, about 30 miles northwest of Tucson, in Sanford, Florida. Three Sunjet Aviation buildings and four of its planes were searched by investigators yesterday in an effort to find out more about the October Learjet crash that killed golfer Payne Stewart and five other people. We're looking at the record keeping, maintenance records, and false statements. That's FBI Special Agent Philip Biers. You're listening to ABC News.
+Military investigators have removed 18 bodies from the wreckage of the MV-22 Osprey that crashed Saturday in Arizona, killing 19 Marines. A spokesman says they'll remove the final body from the wreckage today. Investigators have been working to collect data and evaluate the crash site, about 30 miles northwest of Tucson, in Sanford, Florida. Three Sunjet Aviation buildings and four of its planes were searched by investigators yesterday in an effort to find out more about the October Learjet crash that killed golfer Payne Stewart and five other people.
+
+[02:36:51] FBI Special Agent:  
+We're looking at the record keeping, maintenance records, and false statements.
+
+[02:36:59] Dorothy McIntyre:  
+That's FBI Special Agent Philip Biers. You're listening to ABC News.
 
 [02:37:09] Dennis Shannon:  
-At 1:02, I'm Debra Shannon with our top local story. The FAA has ordered inspections of all newer model 737s. The inspections follow discovery of loose bolts found on critical tail assemblies of ten 737s that are already in service. The FAA ordered the bolts that had only been finger tightened to be checked. Boeing refused to comment on the story, but the FAA has ordered inspections to be done by May 25th. Checking the KOMO 24-Hour Traffic Network. State Route 516 near 30th Avenue South. The roadway is closed in both directions due to construction this morning. This update is service of the good people at Allstate, standing by to help you when you need it most. You're in good hands with Allstate. The forecast from the KOMO Weather Center calling for some clouds to move in. Look for daytime highs expected in the lower 60s. Overnight lows in the lower 40s. Art Bell up next on KOMO Talk 1000.
+At 1:02, I'm Dennis Shannon with our top local story. The FAA has ordered inspections of all newer model 737s. The inspections follow discovery of loose bolts found on critical tail assemblies of ten 737s that are already in service. The FAA ordered the bolts that had only been finger tightened to be checked. Boeing refused to comment on the story, but the FAA has ordered inspections to be done by May 25th. Checking the KOMO 24-Hour Traffic Network. State Route 516 near 30th Avenue South. The roadway is closed in both directions due to construction this morning. This update is service of the good people at Allstate, standing by to help you when you need it most. You're in good hands with Allstate. The forecast from the KOMO Weather Center calling for some clouds to move in. Look for daytime highs expected in the lower 60s. Overnight lows in the lower 40s. Art Bell up next on KOMO Talk 1000.
 
 [02:40:53] Unknown Speaker 2 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
@@ -2003,7 +2009,13 @@ Going back to an earlier, we're going to go to phone calls here pretty soon beca
 That's part of the reason. Yeah, I mean if you want to exploit your workers, you want to keep them peppy and going full speed, not sitting down thinking about whether this is worthwhile. That's part of it. Yeah,
 
 [02:58:15] Art Bell:  
-But if that really was the reason, then why didn't communist Russia legalize pot? Their productivity, I guess. Well, even their productivity was encouraged as well.
+But if that really was the reason, then why didn't communist Russia legalize pot? Their productivity, I guess. Well, even there-
+
+[02:58:28] Charles T. Tart:  
+Oh, their produc-
+
+[02:58:28] Art Bell:  
+I guess productivity was encouraged as well.
 
 [02:58:30] Charles T. Tart:  
 Right, their productivity was pretty miserable to begin with.
@@ -2417,10 +2429,10 @@ KOMO News Talk 1000 is KOMO Seattle. Fisher Broadcasting. The news now. Now. Fro
 I'm Dorothy McIntyre. Still up in the air. The decision on whether there will be a meeting today in Washington between Elian Gonzalez and his father. The boy's great uncle says the reunion has been called off, but a spokeswoman for the Immigration and Naturalization Service says efforts continue to arrange a meeting. More from ABC's Dean Staley in Miami.
 
 [03:34:27] Dean Staley:  
-There's been an evolution among the demonstrators here in Miami. At one point, if you think about the carrot and the stick, they were using the stick, sort of threatening the protest if they didn't get their way in court, threatening the protest if Janet Reno didn't change her mind. And now that it looks like they may not win this case, I think they are seeing that it may, from a public relations standpoint, not be a very popular move to cause a lot of trouble here in Miami, to tie up traffic, to sort of offend people whom they would like to come over to their side. And I think they're looking for a way, if they're going to lose this case gracefully and not isolate anyone else in the community.
+There's been an evolution among the demonstrators here in Miami. At one point, if you think about the carrot and the stick, they were using the stick, sort of threatening the protest if they didn't get their way in court, threatening the protest if Janet Reno didn't change her mind. And now that it looks like they may not win this case, I think they are seeing that it may, from a public relations standpoint, not be a very popular move to cause a lot of trouble here in Miami, to tie up traffic, to sort of offend people whom they would like to come over to their side. And I think they're looking for a way, if they're going to lose this, to lose this case gracefully and not isolate anyone else in the community.
 
 [03:35:01] Dorothy McIntyre:  
-Of protesters are expected to be in Washington this week as meetings of the International Monetary Fund and World Bank get underway. White House spokesman Joe Lockhart says the administration has no problem with folks who want to voice their opinions.
+Thousands of protesters are expected to be in Washington this week as meetings of the International Monetary Fund and World Bank get underway. White House spokesman Joe Lockhart says the administration has no problem with folks who want to voice their opinions.
 
 [03:35:13] Joe Lockhart:  
 We welcome those who come on all sides of issues to demonstrate peacefully. We don't welcome and we condemn those who come here to break the law.
@@ -2948,13 +2960,13 @@ But learning to be wiser and more awake and more perceptive-that applies to ever
 Well, is there any what is there any way that people are sharing these?
 
 [04:24:45] Charles T. Tart:  
-Well, actually, it has happened in one way. I'm getting ready to do a lecture on this at this remote viewing conference in Mesquite at the end of May. Remote viewing is the area of parapsychology that picked up on my suggestion that you need to give people feedback training, and it became standard. And remote viewing works very, very reliably, and people don't talk about it getting worse like they did with the old style EFT. And so, you know, in a way, I hadn't anticipated. It's worked out really well. I should say something about that. You know, if somebody says use your ESP, I think an intelligent response to that is, huh? Do what? It's not like you know, pick up the glass in front of you-a minor variation on something you already know. You don't know what to do, so you have to just try things. You know, shots in the dark, and if you get feedback on how you're doing, you can gradually start to figure out. Well, this way never works, and this way works some of the time. So let me refine it and so forth. And I think that's happened real well in the remote viewing area.
+Well, actually, it has happened in one way. I'm getting ready to do a lecture on this at this remote viewing conference in Mesquite at the end of May. Remote viewing is the area of parapsychology that picked up on my suggestion that you need to give people feedback training, and it became standard. And remote viewing works very, very reliably, and people don't talk about it getting worse like they did with the old style ESP. And so, you know, in a way, I hadn't anticipated. It's worked out really well. I should say something about that. You know, if somebody says use your ESP, I think an intelligent response to that is, huh? Do what? It's not like you know, pick up the glass in front of you-a minor variation on something you already know. You don't know what to do, so you have to just try things. You know, shots in the dark, and if you get feedback on how you're doing, you can gradually start to figure out. Well, this way never works, and this way works some of the time. So let me refine it and so forth. And I think that's happened real well in the remote viewing area.
 
 [04:25:45] Caller 8 (Alessandra):  
-What is the difference? You had two books. One is Awaken, I think I said, and-
+What is the difference? You had two books. One is Awaken, I think Art said, and I don't have that.
 
 [04:25:49] Charles T. Tart:  
-I don't have that. One is called Living the Mindful Life, and that's still in print. The other is called Waking Up, and that one's officially out of print, but you can get that through my website.
+Oh, one is called Living the Mindful Life, and that's still in print. The other is called Waking Up, and that one's officially out of print, but you can get that through my website.
 
 [04:25:58] Caller 8 (Alessandra):  
 Okay.
@@ -2975,7 +2987,13 @@ Okay. Art, is there a minute to talk to you?
 Just a moment.
 
 [04:26:13] Caller 8 (Alessandra):  
-Okay. I will deeply miss you. It feels like losing a personal friend. I've been listening to you for about two and a half years. And on the kind of lighter side, I met someone recently over a voicemail system. And on his first reply to me, he said, "You know, it's funny you mentioned listening to Art Bell. You sound like a female version of Art Bell." Really? Well, if I get the chance to talk to him, I'll have to tell him that. He'll probably laugh, but it's a great compliment.
+Okay. I will deeply miss you. It feels like losing a personal friend. I've been listening to you for about two and a half years. And on the kind of lighter side, I met someone recently over a voicemail system. And on his first reply to me, he said, "You know, it's funny you mentioned listening to Art Bell. You sound like a female version of Art Bell."
+
+[04:26:37] Art Bell:  
+Really?
+
+[04:26:37] Caller 8 (Alessandra):  
+I said, "Well, if I get the chance to talk to him, I'll have to tell him that." He'll probably laugh, but it's a great compliment.
 
 [04:26:44] Art Bell:  
 Well, I'm glad you regard it that way. Thank you so much.

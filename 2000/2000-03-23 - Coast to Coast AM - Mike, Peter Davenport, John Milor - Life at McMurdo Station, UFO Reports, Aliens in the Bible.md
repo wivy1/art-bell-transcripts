@@ -692,15 +692,48 @@ Because the atmosphere is very dense, and the forces that that rock encounters w
 Oh yeah, very weird. All right, if you have one more cut, we might have time for it.
 
 [00:56:44] Peter Davenport:  
-Yeah, let me go up to Calgary, Alberta. This is a very interesting cut. I'll play just about a minute and then come back online. This is a gentleman. Last Friday morning, 5:10 a.m., Calgary, Alberta. He saw a cluster of about 20 yellow lights in a V formation go over his city. Here we go. All right.
+Yeah, let me go up to Calgary, Alberta. This is a very interesting cut. I'll play just about a minute and then come back online. This is a gentleman. Last Friday morning, 5:10 a.m., Calgary, Alberta. He saw a cluster of about 20 yellow lights in a V formation go over his city. Here we go.
+
+[00:57:02] Art Bell:  
+All right.
 
 [00:57:03] Unknown Speaker 2 (recording):  
-At about 5:15, I'm standing at the kitchen window, facing due east. My house is parallel to the Deerfoot Highway, which runs north and south in Calgary. I can see to my left almost all the way up to the Calgary International Airport, which is about 10 to 15 miles from here. And I can see almost all the way to the south end of Calgary to the right, which is the way the Deerfoot runs north and south. Standing by the phone, I'm deleting some phone messages. I look out the window and these lights catch my eye in a large V formation at low level altitude. There was a black cloud in the background, which made the lights extremely distinctive. Like there was no mistaking them. There was no shadow, no glare off the window. I immediately opened the door, jumped outside in my underwear, stood there watching these, yelled back at my wife, and I said, "Go to the window, look out the window." And I came back in, and she says, "Where? Where?" And I ran to the other bedroom window, and we followed it, going due south. Mm-hmm. They were below the cloud level. They flew too fast for a normal jet. There was no jet noises. Usually, when the jets fly here, you can't. It's no mistaking them because they use this area as a circle path. Basically, if you go,
+At about 5:15, I'm standing at the kitchen window, facing due east. My house is parallel to the Deerfoot Highway,
 
-[00:58:28] Peter Davenport:  
-Well, I'll stop it there, Art.
+[00:57:12] Peter Davenport (recording):  
+Mm-hmm.
 
-[00:58:30] Art Bell:  
+[00:57:12] Unknown Speaker 2 (recording):  
+which runs north and south in Calgary.
+
+[00:57:14] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:57:15] Unknown Speaker 2 (recording):  
+I can see to my left almost all the way up to the Calgary International Airport, which is about 10 to 15 miles from here.
+
+[00:57:22] Peter Davenport (recording):  
+Uh-huh.
+
+[00:57:23] Unknown Speaker 2 (recording):  
+And I can see almost all the way to the south end of Calgary to the right, which is the way the Deerfoot runs north and south. Standing by the phone, I'm deleting some phone messages. I look out the window and these lights catch my eye in a large V formation at low level altitude.
+
+[00:57:41] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:57:42] Unknown Speaker 2 (recording):  
+There was a black cloud in the background, which made the lights extremely distinctive. Like there was no mistaking them. There was no shadow, no glare off the window. I immediately opened the door, jumped outside in my underwear, stood there watching these, yelled back at my wife, and I said, "Go to the window, look out the window." And I came back in, and she says, "Where? Where?" And I ran to the other bedroom window, and we followed it, going due south.
+
+[00:58:10] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:58:12] Unknown Speaker 2 (recording):  
+They were below the cloud level. They flew too fast for a normal jet. There was no jet noises. Usually, when the jets fly here, you can't- There's no mistaking them because they use this area as a circle path. Basically, if you go, it's a-
+
+[00:58:30] Peter Davenport:  
+Well, I'll stop it there, Art, but-
+
+[00:58:32] Art Bell:  
 Yeah, we're running out of time. Listen, you're such an indispensable resource. The hotline number up there, folks, is area code 206-722-3000. That's 206-722-3000. If you'd like to make a donation, they operate on donations. Peter operates on donations, not swamp gas. So a few bucks to the address that follows. Write this down, Peter.
 
 [00:58:56] Peter Davenport:  

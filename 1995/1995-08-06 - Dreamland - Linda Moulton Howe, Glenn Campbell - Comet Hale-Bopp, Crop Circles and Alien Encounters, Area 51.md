@@ -225,7 +225,10 @@ And so then, what was the idea to talk to the locals?
 [00:22:18] Glenn Campbell:  
 No, it was to first of all to come here to be here, and then to see what sort of avenues open themselves up. And indeed, avenues did come. You have a base there that that officially does not exist. The question is how do you crack this base? How do you find out more about it?
 
-[00:22:36] Glenn Campbell:  
+[00:22:36] Art Bell:  
+Mm-hmm.
+
+[00:22:37] Glenn Campbell:  
 And the tools that I use are simply first of all to collect the open information that's there already. There are a lot of misconceptions when people come here as to what the basic geography of the area is, and and what is that Area 51? What is that Groom base? And what do we know about? And simply to collect that and distribute that information pushes the movement ahead. It creates a base of general information that everyone else can build upon.
 
 [00:23:01] Art Bell:  
@@ -795,7 +798,13 @@ Now, what does that mean? Does that mean that- You could say, for example-
 Well, I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
 
 [01:05:24] Glenn Campbell:  
-Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this person through other contacts. And but we've we've hit it off. We get along all right. I see him every now and then.
+Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this person through other contacts.
+
+[01:05:33] Art Bell:  
+Hmm.
+
+[01:05:33] Glenn Campbell:  
+And- but we've hit it off. We get along all right. I see him every now and then.
 
 [01:05:38] Art Bell:  
 Is he willing to go public beyond his communication with you?
@@ -1548,7 +1557,13 @@ How are you doing? Did you receive my fax from last - well, not really my fax, b
 I'm sorry. I, well, I think I do recall something. Anyway, do you have a question for our guests?
 
 [01:40:10] Caller 15 (the Professor):  
-Oh yeah. Okay. Well, as you know, I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
+Oh yeah.
+
+[01:40:11] Art Bell:  
+Okay.
+
+[01:40:11] Caller 15 (the Professor):  
+Well, as you know, I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
 
 Mr. Glenn Campbell, about three months ago, I got I took down a lot of the Desert Rats and studied them.
 

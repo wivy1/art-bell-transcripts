@@ -1988,10 +1988,10 @@ Oh, very good question. With the code of ethics is being completely revamped rig
 What's can you explain a little bit the need for it that you feel?
 
 [01:55:08] David John Oates:  
-Well, reverse speech as such is a very dangerous technology, and I.
+Well, reverse speech as such is a very dangerous technology, and I-
 
 [01:55:14] Caller 3 (J.T.):  
-Well, I'm sorry to interrupt you, but I would think that would be the exact reason you would want to eliminate something like that, which is limiting your the people that can help you and help protect you in a time when you're could be in danger. You know, I think
+Well, I- I'm sorry to interrupt you, but I would think that would be the exact reason you would want to eliminate something like that, which is limiting your the people that can help you and help protect you in a time when you're could be in danger. You know, I think
 
 [01:55:28] David John Oates:  
 You're absolutely correct. The way the code of ethics has been worded in the past has been limiting, and that we will I'll put that on the topic at the convention. The answer to your question is yes. I you know I think there has to be some protection for privacy, though. I really if I was to want anything in the code of ethics, it would be to protect the privacy of private conversations.
@@ -2126,7 +2126,13 @@ This is Troy in Columbia, Missouri. Good morning, Art.
 Good morning, sir.
 
 [02:03:49] Caller 5 (Troy):  
-How are you? I had a thought on the reverse speech that was played earlier, where they said we flogged the wing. Right. I was listening to that, and it sounded to me like they almost said we flubbed the wing, which would indicate maybe a suppression or distortion of some kind of evidence that they might have found on a piece of the wing. I thought that might be significant, particularly if it was a surface-to-air missile that brought the plane down, because sometimes they have a proximity fuse, and an explosion could have sent shrapnel into the center fuel tank and into the wing as well.
+How are you? I had a thought on the reverse speech that was played earlier, where they said we flogged the wing.
+
+[02:03:57] Art Bell:  
+Right.
+
+[02:03:58] Caller 5 (Troy):  
+I was listening to that, and it sounded to me like they almost said we flubbed the wing, which would indicate maybe a suppression or distortion of some kind of evidence that they might have found on a piece of the wing. I thought that might be significant, particularly if it was a surface-to-air missile that brought the plane down, because sometimes they have a proximity fuse, and an explosion could have sent shrapnel into the center fuel tank and into the wing as well.
 
 [02:04:28] Art Bell:  
 No, that's certainly correct, yes.
@@ -2231,7 +2237,13 @@ Okay, we. I've got a couple of things I need to comment on. I'm just getting inu
 All right. Now, so that everybody understands what you're talking about, this software, if I understand it correctly, looks through a long forward speech section, identifies where the reverse speech is. Is that correct?
 
 [02:09:55] David John Oates:  
-That is the stage two software. That is not released yet, but that software is well in the progression. Point of fact, I had some update on that today, and what that version does is, yes, that reversals have a very unique tonal signature to them. I mean, as you can hear when I play them on the air, very melodious, sing-song rhythm, rhythmic tone to them. Right. The software will detect that tonal, that same tonal signature backwards in speech. So you'll be able to run it. You'll be able to load a WAV file into your computer, put the software on, and it will actually find that characteristic tonal signature. It will not translate it for you, but it will find it, which will reduce the workload substantially.
+That is the stage two software. That is not released yet, but that software is well in the progression. Point of fact, I had some update on that today, and what that version does is, yes, that reversals have a very unique tonal signature to them. I mean, as you can hear when I play them on the air, very melodious, sing-song rhythm, rhythmic tone to them.
+
+[02:10:20] Art Bell:  
+Right.
+
+[02:10:21] David John Oates:  
+The software will detect that tonal, that same tonal signature backwards in speech. So you'll be able to run it. You'll be able to load a WAV file into your computer, put the software on, and it will actually find that characteristic tonal signature. It will not translate it for you, but it will find it, which will reduce the workload substantially.
 
 [02:10:46] Art Bell:  
 Sure.
@@ -2300,7 +2312,10 @@ And I don't know whether it means anything, but I have done hundreds and hundred
 Oh, thank you. Are you one of my correspondence students?
 
 [02:13:22] Caller 8:  
-Not yet, but I really do the wild thing. It's 702-727-1295.
+Not yet, but I really-
+
+[02:13:23] Art Bell (recording):  
+Do the wild thing. It's 702-727-1295.
 
 [02:13:29] Art Bell:  
 I've got to cut that out. We don't allow last names on the air.
@@ -2354,7 +2369,7 @@ Hi, how are you?
 I'll say- I just will say that I'm pretty much convinced, but I have a hard time with taking the reverse speech in beyond to the point where you would be able to prove that this is like say you get a reverse on someone and you say well this is what they're you know their subconscious is actually saying.
 
 [02:14:38] David John Oates:  
-Not.
+Right.
 
 [02:14:39] Caller 9 (Aaron):  
 I have a hard time taking it to that point and saying well this is actually proof because how can you ever really prove that that was actually what they were thinking? But that's not really why I called. That's just kind of where how I feel about the issue at this point. But-
@@ -2522,7 +2537,7 @@ Could it not be what spiritually influenced?
 Spiritually influenced.
 
 [02:20:08] David John Oates:  
-You know, I get asked that question all the time, and you know, to be frank, I try to avoid it. I've old. Ultimately, we don't know. Reverse speech is an unconscious function. I guess what I'm trying to do is to get the theory accepted that this does exist. What its source is will be a debate for philosophers for eons to come, I'm sure. It's possible, I guess. I mean, I but I just don't know. You know, I stick to the mainstream line. This is the unconscious mind speaking. But then the question arises: What is the unconscious? I mean, that's the only way I can answer that.
+You know, I get asked that question all the time, and you know, to be frank, I try to avoid it. I've- it- Ultimately, we don't know. Reverse speech is an unconscious function. I guess what I'm trying to do is to get the theory accepted that this does exist. What its source is will be a debate for philosophers for eons to come, I'm sure. It's possible, I guess. I mean, I but I just don't know. You know, I stick to the mainstream line. This is the unconscious mind speaking. But then the question arises: What is the unconscious? I mean, that's the only way I can answer that.
 
 [02:20:50] Art Bell:  
 All right. Uh, East of the Rockies, you're on the air with David John Oates.

@@ -37,7 +37,7 @@ And so I just wanted to make that comment to the country, and I heard the presid
 All right, my friend. Thank you very much from Philly, west of the Rockies. You're on the air. Good morning.
 
 [00:15:58] Caller 2 (Ed):  
-Good morning. This is Ed Tenney of KFMB checking in.
+Good morning, Art. This is Ed at San Diego KFMB checking in.
 
 [00:16:01] Art Bell:  
 Hello, Ed.

@@ -1943,10 +1943,10 @@ And they came up to the conclusion that there was less risk of asteroid impact t
 Well, did they conclude that a nuclear device could explode it on the surface, or what? Bored in as they did in the movie, or how would it be done?
 
 [02:09:44] Peter Ward:  
-Yeah, you...
+Yeah, you know, you-
 
 [02:09:45] Art Bell:  
-Could... Did they conclude it could be done?
+Could, could- did they conclude it could be done?
 
 [02:09:47] Peter Ward:  
 You just... You explode it as it's going by. I mean, this whole idea of landing on the surface and doing all that crap, that's such nonsense. I can't...

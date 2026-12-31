@@ -761,10 +761,10 @@ Or Terence said, "Hey, what you got there? I'll take that."
 I just got curious about how these things work, and you know, those of your listeners that are familiar with our experiences in the Amazon and have read The Invisible Landscape will know that we came up against a number of things down there that it's very hard for science to get its hands around.
 
 [00:52:26] Art Bell:  
-Explain. No, I'm actually. You know what? I have never really heard the story of what happened in the Amazon.
+Explain. No, I'm actually. You know what? I have never really heard the story of what happened in the Amazon. So-
 
 [00:52:33] Dennis McKenna:  
-So, well, I don't know if we can go into it here. It's kind of a long story.
+Well, I don't know if we can go into it here. It's kind of a long story.
 
 [00:52:39] Art Bell:  
 Well, maybe the high points.
@@ -776,7 +776,7 @@ Well, those of you who've read my brother's book, True Hallucinations, will be f
 Horrible actually.
 
 [00:53:10] Dennis McKenna:  
-And I very much appreciate the support that came from many of your listeners. Really, there's really no way to thank so many people. But while we were struggling with Terence's illness and his family, you know, we always knew that we weren't alone. That many people
+And I very much appreciate the support that came from many of your listeners. I really- there's really no way to thank so many people. But while we were struggling with Terence's illness and his family, you know, we always knew that we weren't alone. That many people
 
 [00:53:31] Art Bell:  
 Never.
@@ -812,10 +812,10 @@ Yes, he had a great mind, and he was a remarkable person, and in ways that you k
 Well, anyway, the two of you did go to the Amazon, and he never really talked a lot about that. We touched on it, but he never really talked a lot about the nuts and bolts of what actually went on down there.
 
 [00:55:51] Dennis McKenna:  
-Uh huh. Well, I guess you know how to get into this story. You know, we both.
+Uh huh. Uh huh. Well, I guess you know how to get into this story. You know, we both-
 
 [00:56:01] Art Bell:  
-Okay, why did you go down? What made you go down there?
+Why- Okay, why did you go down? What made you go down there?
 
 [00:56:04] Dennis McKenna:  
 Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United States. And, you know, I was in Haight-Ashbury in '67, and Terence-
@@ -848,7 +848,13 @@ You have to smoke it in the synthetic form because it's inactivated by enzymes i
 So it's got to go straight from the lungs to the bloodstream, right?
 
 [00:59:31] Dennis McKenna:  
-Or somehow bypass that system. Now, in the case of ayahuasca, which is the other beverage, the psychoactive beverage that forms the linchpin of Amazonian shamanism and has been sort of my preoccupation for 30 years, they get around this by combining two plants. They combine the leaves of one plant, which they call chacruna, with the bark of a vine, which they call ayahuasca, and the beverage itself is called ayahuasca. The bark contains compounds which are monoamine oxidase inhibitors, and when combined with the leaves of the chacruna, which contain DMT, that protects the DMT from degradation by this monoamine oxidase enzyme system. So now it becomes orally active. Exactly, but it becomes a very different experience. Instead of lasting 10 minutes, it lasts more like three or four hours.
+Or somehow bypass that system. Now, in the case of ayahuasca, which is the other beverage, the psychoactive beverage that forms the linchpin of Amazonian shamanism and has been sort of my preoccupation for 30 years, they get around this by combining two plants. They combine the leaves of one plant, which they call chacruna, with the bark of a vine, which they call ayahuasca, and the beverage itself is called ayahuasca. The bark contains compounds which are monoamine oxidase inhibitors, and when combined with the leaves of the chacruna, which contain DMT, that protects the DMT from degradation by this monoamine oxidase-
+
+[01:00:26] Art Bell:  
+So now you can drink it.
+
+[01:00:27] Dennis McKenna:  
+Enzyme system. So now it becomes orally active. Exactly, but it becomes a very different experience. Instead of lasting 10 minutes, it lasts more like three or four hours.
 
 [01:00:40] Art Bell:  
 Oh my!
@@ -2258,7 +2264,19 @@ Yes, and that's the way it worked out.
 Yes, and so I didn't know if you if anybody had related that they haven't been able to be affected by DMT or I haven't tried it.
 
 [03:15:30] Art Bell:  
-Oh, listen, there's a lot of people, as you well know, that are not affected by all kinds of drugs. There's people that will try marijuana and say, "What was that? Nothing, nothing." So so sure.
+Oh, listen, there's a lot of people, as you well know, that are not affected by all kinds of drugs.
+
+[03:15:36] Caller 13 (Ganesh):  
+Yeah.
+
+[03:15:36] Art Bell:  
+There's people that will try marijuana and say, "What was that? Nothing, nothing." So-
+
+[03:15:42] Caller 13 (Ganesh):  
+And-
+
+[03:15:42] Art Bell:  
+So sure.
 
 [03:15:44] Caller 13 (Ganesh):  
 And my only experience with ketamine, I guess, was in a K-hole and was going through this whole experience of a game show, that to me at the time seemed bowling for consciousness, and I kept getting gutter balls. And so-

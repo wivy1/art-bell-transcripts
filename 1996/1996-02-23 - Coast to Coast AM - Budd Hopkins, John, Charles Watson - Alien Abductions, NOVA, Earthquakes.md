@@ -216,10 +216,13 @@ And then my panic just subsided completely into this really calm state where I w
 Was there communication? Did they tell you what they wanted, or why why you, or what was about to happen, or any form of communication other than a feeling of calm?
 
 [00:31:24] John Velez:  
-Well, yes. So they you hear you hear them in your head. You don't. Nobody talks to you, but you know what they're thinking or saying, it's usually reassurances, calming things, the way you would talk to a child who's upset. They say things like, we're not going to harm you. This isn't going to hurt. This is something we have to do. You're doing just fine. Almost like a doctor's bedside manner. Right. Right.
+No, yes, sir. They, you hear them in your head. You don't. Nobody talks to you, but you know what they're thinking or saying, it's usually reassurances, calming things, the way you would talk to a child who's upset. They say things like, we're not going to harm you. This isn't going to hurt. This is something we have to do. You're doing just fine. Almost like a doctor's bedside manner.
+
+[00:31:54] Art Bell:  
+Right.
 
 [00:31:54] Budd Hopkins:  
-Well, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes.
+Art, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes.
 
 [00:32:24] Art Bell:  
 My dreams never tell me that.
@@ -1333,7 +1336,13 @@ In June of '94.
 Right,
 
 [01:49:43] Charles Watson:  
-And it measured 8.3, and it occurred at a depth of 650 kilometers, which is wow, about 410 miles.
+And it measured 8.3, and it occurred at a depth of 650 kilometers, which is
+
+[01:49:50] Art Bell:  
+Wow.
+
+[01:49:51] Charles Watson:  
+about 410 miles.
 
 [01:49:52] Art Bell:  
 410 miles inside the earth.

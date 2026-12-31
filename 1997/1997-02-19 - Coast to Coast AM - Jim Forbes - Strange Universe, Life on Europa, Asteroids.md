@@ -915,7 +915,13 @@ There hasn't been any organized accusation. Individuals will always accuse. Indi
 That's right.
 
 [01:09:42] Jim Forbes:  
-The caller earlier, the suggestion that Asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and probably Shoemaker-Levy 9 sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real, as real today as they are 1 million years from now.
+The caller earlier, the suggestion that Asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and-
+
+[01:10:00] Art Bell:  
+Uh-huh.
+
+[01:10:00] Jim Forbes:  
+Probably Shoemaker-Levy 9 sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real, as real today as they are 1 million years from now.
 
 [01:10:11] Art Bell:  
 But it's not a master plan.
@@ -3665,13 +3671,19 @@ Where were you trying to go?
 I don't know. Just wanted to escape. You know.
 
 [03:08:57] Art Bell:  
-Why would you want to escape from Fort Lauderdale? That's really a good place. It's-
+Why would you want to escape from Fort Lauderdale? That's really a good place.
 
 [03:09:00] Caller 42 (Anatoly):  
-Not from Fort Lauderdale, but from my body.
+It's not from Fort Lauderdale, but from my body.
 
 [03:09:03] Art Bell:  
-But I mean, especially in this time of year. I mean, you could end up in New York City or Chicago. I've been there already. All right. Well, thank you very much for the call. I mean, most people who travel this time of year would love to go to Fort Lauderdale, in or out of body. East of the Rockies, you're on the air. Hi.
+But I mean, especially in this time of year. I mean, you could end up in New York City or Chicago.
+
+[03:09:10] Caller 42 (Anatoly):  
+I've been there already.
+
+[03:09:12] Art Bell:  
+All right. Well, thank you very much for the call. I mean, most people who travel this time of year would love to go to Fort Lauderdale, in or out of body. East of the Rockies, you're on the air. Hi.
 
 [03:09:21] Caller 43:  
 Hi, Art. I'm glad I finally got through this evening. I have a little story to spin for you. I talked to you briefly before you started your show. First of all, I want to tell you if I could be sick for you, man, I would definitely be there for you.

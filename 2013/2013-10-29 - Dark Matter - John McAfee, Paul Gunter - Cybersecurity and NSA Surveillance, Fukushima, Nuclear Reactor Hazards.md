@@ -1135,16 +1135,22 @@ Yeah.
 All right. To South Carolina right now, and Matt, you're on the air.
 
 [02:24:37] Caller 2 (Matt):  
-Hey, guys, Mega Roswells to you there, Art, and how are you doing there, Pete?
+Hey, guys, Mega Roswells to you there, Art,
+
+[02:24:39] Art Bell:  
+Thank you.
+
+[02:24:39] Caller 2 (Matt):  
+And how are you doing there, Pete?
 
 [02:24:42] Paul Gunter:  
 Thanks.
 
 [02:24:43] Art Bell:  
-Paul.
+Paul. Paul.
 
 [02:24:43] Caller 2 (Matt):  
-Paul, I got a couple points to make. The first one is, I know this is not discussion matter tonight, but I don't believe that we have information of technology from extraterrestrials because if we did, it seems like they would have the-
+I got a couple points to make. The first one is, I know this is not discussion matter tonight, but I don't believe that we have information of technology from extraterrestrials because if we did, it seems like they would have the-
 
 [02:24:56] Art Bell:  
 Excuse me, sir. You're way, way, oh, way off topic here.
@@ -1302,8 +1308,11 @@ Prior to joining Beyond Nuclear, he served 16 years as the director of the React
 [02:43:49] Caller 8 (Mike):  
 Okay, okay. The question is: Well, I got two different things that we could probably do. One of them would be: Why can't we nuke it? No, that's true.
 
-[02:44:02] Art Bell:  
-Okay, I'm sorry. I shouldn't have laughed, Paul. Why can't we nuke it?
+[02:44:02] Paul Gunter:  
+Right.
+
+[02:44:03] Art Bell:  
+Okay, I'm sorry. I just shouldn't have laughed, Paul. Why can't we nuke it?
 
 [02:44:09] Paul Gunter:  
 Well, I mean, we're trying to contain it. That is, you know, we've lost containment. To vaporize, you know, thousands of tons of nuclear waste, you know, is a little like killing the patient to save it.

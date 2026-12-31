@@ -112,16 +112,22 @@ My understanding in science is that if the Earth's axis were changed any differe
 Okay. Now there is- now, that being said, sir, there is a natural oscillation anyway, and this is within the confines of the natural oscillation. Even the satellites might not be able to detect the difference. But in fact, it did do what you said.
 
 [00:18:02] Caller 3:  
-Yeah, and so if that is in fact happening, if the days are going to shorten and the axis tilt, are we going to start seeing major weather pattern changes, or is it going to take a few more this caliber earthquakes for this to start actually affecting our Earth in a drastic way? I.e., something as you're in The Day After Tomorrow.
+Yeah, and so if that is in fact happening, if the days are going to shorten and the axis tilt, are we going to start seeing major weather pattern changes, or is it going to take a few more this caliber earthquakes for this to start actually affecting our Earth in a drastic way? I.e., something as you're in-
 
 [00:18:19] Art Bell:  
-Well, you want my opinion? The weather changes were already underway.
+Well, you want-
+
+[00:18:20] Caller 3:  
+The Day After Tomorrow.
+
+[00:18:21] Art Bell:  
+Yeah, you want my opinion? The weather changes were already underway. It didn't need-
 
 [00:18:25] Caller 3:  
 I agree.
 
-[00:18:25] Art Bell:  
-It didn't need a kick in the Earth to hurry that along. It's already happening, in my opinion.
+[00:18:26] Art Bell:  
+Didn't need a kick in the Earth to hurry that along. It's already happening, in my opinion.
 
 [00:18:32] Caller 3:  
 So do you think over the- I guess over the next year, coming years, we'll see even more drastic? I mean, do you think if the axis tilts a certain way, then you'll get more melting of the polar ice caps? If I'm correct-
@@ -289,10 +295,16 @@ If someone was in a small plane doing it, they could easily detect them. And if 
 Yeah.
 
 [00:29:28] Caller 8 (William):  
-I wonder what you think's going on here.
+I was wondering what you think's going on here.
 
 [00:29:30] Art Bell:  
-I- Listen. I don't know, and I don't know what grade of laser we're talking about either. I mean, there's everything from small little lasers that I cause my cats to run around the room and chase, up to industrial, even weapon grade lasers. So I don't know what we're talking about, but you would think with most lasers, you would think yes, you're absolutely right. The angle would be all wrong to really affect a pilot.
+I- Listen. I don't know, and I don't know what grade of laser we're talking about either. I mean, there's everything from small little lasers that I cause my cats to run around the room and chase, up to industrial, even weapon grade lasers. So I don't know what we're talking about, but you would think-
+
+[00:29:48] Caller 8 (William):  
+Maybe even a satellite or-
+
+[00:29:49] Art Bell:  
+With most lasers, you would think yes, you're absolutely right. The angle would be all wrong to really affect a pilot.
 
 [00:29:55] Caller 8 (William):  
 Yeah, that's really sort of creepy. Think about it, because they're being so accurate with it.
@@ -301,10 +313,10 @@ Yeah, that's really sort of creepy. Think about it, because they're being so acc
 You know what? We live in a creepy world. Oh, I'm not kidding.
 
 [00:30:03] Caller 8 (William):  
-I know.
+I know, it's sad.
 
-[00:30:04] Art Bell:  
-Things have become pretty creepy.
+[00:30:03] Art Bell:  
+I mean, things have become pretty creepy.
 
 [00:30:06] Caller 8 (William):  
 Hey, you know, I had a positive prediction. I couldn't get in last night. Can I give it to you?
@@ -559,7 +571,13 @@ Yeah, I guess you could call it that. It's just basically a small piece of plast
 Well, I hope that's true, and I hope there is a very simple solution. Who do you suppose would be doing that? Terrorists? I don't think so. I'd have high doubts about that. I'd think more like just people messing around. I mean, it's crazy world out there. East of the Rockies, you're on the air, hi.
 
 [00:40:23] Caller 13 (Robert):  
-Good evening, happy New Year, Mr. Bell.
+Good evening.
+
+[00:40:24] Art Bell:  
+Good-
+
+[00:40:24] Caller 13 (Robert):  
+Happy New Year, Mr. Bell.
 
 [00:40:25] Art Bell:  
 And the very same to you, sir.
@@ -1423,7 +1441,13 @@ Oh yeah, yeah, they do. That's why they... They've won. A mother-daughter team.
 Really?
 
 [01:37:04] Edward A. Dames:  
-Yeah, yeah, mother-daughter team, and they have a great track record. I taught them how to do it. They did it. Now they're teaching other people. I have no interest.
+Yeah, yeah, mother-daughter team, and they have a great track record. I taught them how to do it. They did it. Now they're teaching other people.
+
+[01:37:11] Art Bell:  
+And they-
+
+[01:37:11] Edward A. Dames:  
+I have no interest.
 
 [01:37:11] Art Bell:  
 And they hit what?

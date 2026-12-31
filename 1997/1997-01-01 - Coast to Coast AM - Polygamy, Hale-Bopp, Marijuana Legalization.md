@@ -1462,7 +1462,7 @@ Yeah, he said that the voters were asleep at the switch, that they didn't know w
 What an arrogant bunch of-
 
 [01:18:21] Caller 22:  
-Can you believe that?
+Can you believe that guy?
 
 [01:18:22] Art Bell:  
 B.S. I mean, how can they suggest? In other words, something is passed by the people of this country.

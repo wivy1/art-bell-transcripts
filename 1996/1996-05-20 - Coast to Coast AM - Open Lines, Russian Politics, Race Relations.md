@@ -168,25 +168,31 @@ Me too. And if you have a comment, and I'll take that off the air about the Ruby
 [00:29:52] Art Bell:  
 All right, thank you. It was, it seemed, concocted to-it's the best way to put it-not serve the purpose of engendering any sympathy for Mr. Weaver and his family. That was my take on it. Iraq now allowed to sell $1 billion in oil every 90 days for food and medicine. It should lower gas prices here in the U.S. Oh, we'll see. Do you think the $1 billion every quarter will actually end up going for food and medicine? That's a big question. First-time caller line, you're on the air.
 
-[00:30:46] Caller 3 (Russell):  
+[00:30:46] Caller 3 (Russell Klein):  
 Hi, this is Russell Klein from South Lake Tahoe.
 
 [00:30:49] Art Bell:  
 Yes, sir.
 
-[00:30:50] Caller 3 (Russell):  
-I wanted to possibly suggest a guest for your show, Jacques Cousteau. He visited South Lake Tahoe a number of years ago and spent about three days here, and brought a submarine down. And his statement, when he was finished, was that the world is not ready. What I found, the world is not ready for what I found in Lake Tahoe.
+[00:30:50] Caller 3 (Russell Klein):  
+I wanted to possibly suggest a guest for your show.
+
+[00:30:54] Art Bell:  
+Okay.
+
+[00:30:54] Caller 3 (Russell Klein):  
+Jacques Cousteau. He visited South Lake Tahoe a number of years ago and spent about three days here, and brought a submarine down. And his statement, when he was finished, was that the world is not ready. What I found, the world is not ready for what I found in Lake Tahoe.
 
 [00:31:14] Art Bell:  
 You know, it's strange. I've heard a lot of stories about things being in Lake Tahoe, and I don't know what it is down there, but there apparently is something.
 
-[00:31:26] Caller 3 (Russell):  
+[00:31:26] Caller 3 (Russell Klein):  
 Many divers that go into Lake Tahoe will not dive there again because they say it's a very scary experience.
 
 [00:31:35] Art Bell:  
 Yep. Well, it's also very cold.
 
-[00:31:37] Caller 3 (Russell):  
+[00:31:37] Caller 3 (Russell Klein):  
 Yeah.
 
 [00:31:37] Art Bell:  

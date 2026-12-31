@@ -410,7 +410,10 @@ You know, as I said, when people out there give you dates for earthquakes, you k
 All right. Well, fine. We've got it: April 2nd, 16th, 23rd, and 28th.
 
 [00:26:57] Louis Turi:  
-Okay, May 7th, 13th, 19th, 25th,
+Okay, May 7th, 13th, 19th, 25th.
+
+[00:27:01] Art Bell:  
+Uh-huh.
 
 [00:27:02] Louis Turi:  
 And June the 1st, the 10th, 22nd, and 29th.
@@ -424,8 +427,8 @@ Okay.
 [00:27:09] Art Bell:  
 Yes.
 
-[00:27:11] Louis Turi:  
-Let me see. Yeah. To go back to my UFO experience, it's kind of important to mention that after my third experience, Art, I was so disturbed that I thought that, you know, there is more in life just to cut, record, and singing. You know, after this experience, I was literally out of it. So I sold everything I earned. I worked harder, and I, you know, I bought myself a plane ticket, and I ended up in the United States.
+[00:27:09] Louis Turi:  
+Now, let me see. Yeah. To go back to my UFO experience, it's kind of important to mention that after my third experience, Art, I was so disturbed that I thought that, you know, there is more in life just to cut, record, and singing. You know, after this experience, I was literally out of it. So I sold everything I earned. I worked harder, and I, you know, I bought myself a plane ticket, and I ended up in the United States.
 
 I arrived here, no job, no green card, and I arrived here, of course, no place to stay. This is how I started. So from there, I felt couldn't resist, you know. But I felt something in me was pushing me to do that. So I start a little job, and then I make my way up.
 
@@ -877,7 +880,10 @@ Yes, it does. Basically, the reason why I emphasize negativity is because if I s
 The future is the reincarnation of the thoughts in my work. Matter is a concentration of thoughts or electricity. So, in other words, when you have a lot of people thinking positively, they will be some magical forces because yes, magic indeed exists.
 
 [00:53:33] Art Bell:  
-And so you could change the course of your destiny.
+And so you could change the-
+
+[00:53:35] Louis Turi:  
+The course of your destiny.
 
 [00:53:36] Art Bell:  
 Uh-huh.
@@ -919,10 +925,7 @@ Well, that- yeah, that's an interesting-
 That's already been answered.
 
 [00:54:19] Art Bell:  
-That's a different question. Well, or is it? Is it not?
-
-[00:54:22] Art Bell:  
-Maybe it's not. In other words, you are predicting the jury will say he is guilty.
+That's a different question. Well, or is it? Is it not? Maybe it's not. In other words, you are predicting the jury will say he is guilty.
 
 [00:54:27] Louis Turi:  
 That's correct.

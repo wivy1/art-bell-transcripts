@@ -1055,9 +1055,9 @@ And so you would say, well, the smartest thing on the planet are these mammals l
 Well, then maybe eventually we'll hear it. And speaking of hearing it, there, you know, a lot of people say there's not good reason to go back to the moon. Even though I think that argument's falling apart with the water found on the moon and other questions about the moon. Wouldn't you just love to have a great big old dish on the other side of the moon that you could remotely control from here on Earth? Then you could do some serious listening, couldn't you?
 
 [01:02:38] Seth Shostak:  
-We could, yeah, absolutely. It's the best spot.
+We could, yeah, absolutely. It's the best spot. I mean-
 
-[01:02:38] Art Bell:  
+[01:02:41] Art Bell:  
 I mean, they even have big craters up there where you could build an Arecibo-like thing.
 
 [01:02:42] Seth Shostak:  
@@ -1235,7 +1235,13 @@ Yeah, and not only fragile, but we're also very slow in improving.
 Yes, yes, indeed, and a machine would be very fast. So conceivably there would be machine societies out there, machine planets, machine even areas of many planets, or perhaps spread to many planets. In other words, it could be that our first contact might be with machines that are running whatever it is. And I wonder what their attitude about biologicals would be. Maybe they wouldn't think of us in a really cheery way, Seth.
 
 [01:14:39] Seth Shostak:  
-That's possible. It's really tough to. I mean, I think you're right, Art, and I occasionally say this that I'm willing to bet anybody a cup of coffee that when we make that first contact via some SETI experimenter, maybe an astronomer will find something, you know, outside of a SETI experiment. But whenever we make that first contact, I'm willing to bet anybody a cup of coffee that what's at the other end, what's behind the microphone, is not a soft, squishy alien made out of protoplasm or anything like protoplasm, but is some sort of machine intelligence. And it's very hard to figure out what a machine would find interesting about biology. Yeah, it may be the way we regard, you know, bacteria. I mean, they're worthy of.
+That's possible. It's really tough to. I mean, I think you're right, Art, and I occasionally say this that I'm willing to bet anybody a cup of coffee that when we make that first contact via some SETI experiment, or maybe an astronomer will find something, you know, outside of a SETI experiment. But whenever we make that first contact, I'm willing to bet anybody a cup of coffee that what's at the other end, what's behind the microphone, is not a soft, squishy alien made out of protoplasm or anything like protoplasm, but is some sort of machine intelligence. And it's very hard to figure out what a machine would find interesting about us.
+
+[01:15:14] Art Bell:  
+About biology.
+
+[01:15:15] Seth Shostak:  
+Yeah, it may be the way we regard, you know, bacteria. I mean, they're worthy of study.
 
 [01:15:20] Art Bell:  
 Well, I was going to be kinder and say perhaps the way we regard dolphins. You know, I mean, they're there and they're interesting, but they're not intelligent in quite the same way we are. And I stress that they may be very intelligent, just not in the same way. So a machine might sort of look right past us as completely irrelevant radio signal or no.
@@ -2483,7 +2489,13 @@ Well, you watched a lot of movies. Watched a lot of movies, haven't you?
 Well, I mean, if we're sending out mushroom clouds before our-
 
 [02:23:18] Art Bell:  
-Well, as I little bleep, yeah, as I pointed out, the mushroom clouds and the nuclear detonations could indeed be a signal.
+Well, as I po-
+
+[02:23:19] Caller 4:  
+Little bleeps.
+
+[02:23:20] Art Bell:  
+Yeah, as I pointed out, the mushroom clouds and the nuclear detonations could indeed be a signal.
 
 [02:23:25] Caller 4:  
 Never really,
@@ -2533,8 +2545,11 @@ Yeah, it was near Africa. I don't know if you even have an African.
 [02:24:46] Art Bell:  
 Too bad it wasn't Puerto Rico. I mean, he could have commented.
 
-[02:24:49] Caller 4:  
-Well, no, I can't. Very, very real. And I thought, I mean, and I know there is a SETI. I mean, all that was.
+[02:24:49] Seth Shostak:  
+Well, no, I can't. I-
+
+[02:24:50] Caller 4:  
+But it looked very, very real. And I thought, I mean, and I know there is a SETI. I mean, all that was real.
 
 [02:24:54] Art Bell:  
 Oh, there is a SETI. All right, Seth. Has one of your brethren in Africa been destroyed by a blue beam?

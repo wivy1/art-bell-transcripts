@@ -20,10 +20,10 @@ Okay.
 Thank you. Oh, off, off there, there down all the way. Yes, good. No, turn it off.
 
 [00:11:29] Caller 1 (Billy):  
-It is
+It is. Okay.
 
 [00:11:30] Art Bell:  
-Okay. It's good. All right. Now you're on the air. What is your name?
+That's good. All right. Now you're on the air. What is your name?
 
 [00:11:33] Caller 1 (Billy):  
 My name is Billy.
@@ -1025,10 +1025,10 @@ Oh yeah, I talk about that in my book. I had one supervisor that just really had
 You worked on a terrorist squad,
 
 [00:52:54] Candice DeLong:  
-Terrorism, and
+Mm-hmm. Terrorism. Mm-hmm.
 
 [00:52:55] Art Bell:  
-I'm really curious, and I think a lot of people are. Maybe you can answer this in a general way. I'm sure there's going to be a lot of things that you probably still cannot talk about. Is that a yes?
+And I'm really curious, and I think a lot of people are. Maybe you can answer this in a general way. I'm sure there's going to be a lot of things that you probably still cannot talk about. Is that a yes?
 
 [00:53:05] Candice DeLong:  
 Yes, that's correct.
@@ -1595,10 +1595,10 @@ Thank you.
 You know, they must have. Did they ever use you as bait?
 
 [01:27:41] Candice DeLong:  
-I use myself as bait. There's a couple stories in the book one of my favorite stories is in a chapter called "Girl Talk," where from start to finish, started at noon, was over at 8 p.m., and I convinced this suspect that I was after that I was the head of a call girl operation called the Candy Store, no less. And it actually it's one of my favorite stories. It's great fun. And well,
+I use myself as bait. There's a couple stories in the book one of my favorite stories is in a chapter called "Girl Talk," where from start to finish, started at noon, was over at 8 p.m., and I convinced this suspect that I was after that I was the head of a call girl operation called the Candy Store, no less. And it actually it's one of my favorite stories. It's great fun. And-
 
 [01:28:08] Art Bell:  
-Tell me about it.
+Well, tell me about it.
 
 [01:28:08] Candice DeLong:  
 Well, I fronted well. Well, someone
@@ -2144,13 +2144,13 @@ Yeah.
 Now, so somebody said to me on one of, but Miss DeLong, that leaves a full 24% are being killed by serial killers. No. No, the other 24% are women who are at a convenience store at the wrong time when somebody comes in and starts shooting. Women that are in a bank robbery when someone starts shooting. A little girl, or you know, an 18-year-old girl walking home from high school, and she's caught in the crossfire of a gang shootout.
 
 [01:55:04] Art Bell:  
-Why do you say women? Why isn't it equally possible that a man in the wrong place at the wrong time in a convenience store?
+Why do you say women? Why isn't it equally possible that a man in the wrong place at the wrong time in a convenience store is-
 
 [01:55:10] Candice DeLong:  
-Oh, it can be
+Oh, it can be.
 
 [01:55:11] Art Bell:  
-As likely to be shot.
+As likely to be shot?
 
 [01:55:12] Candice DeLong:  
 Absolutely can be. I'm just talking about the percentage of time a woman is killed.
@@ -2279,13 +2279,19 @@ Yeah, you know what? What the absolute worst thing that whatever happened regard
 You're kidding.
 
 [02:00:50] Candice DeLong:  
-No,
+No, you didn't know?
 
 [02:00:50] Art Bell:  
-You didn't. I no, I had no idea.
+I- no, I had no idea.
 
 [02:00:52] Candice DeLong:  
-Yeah, no. And up and she always maintained he was innocent, and of course until the last few days, and he went, "Yep, I killed all these women," and then he told us about some people we didn't even know he'd killed, and yeah, he actually was allowed to have a and my that's my problem. No one convicted of murder and on death row should ever be allowed to have any happiness.
+Yeah.
+
+[02:00:53] Art Bell:  
+No.
+
+[02:00:53] Candice DeLong:  
+Yeah. And up and she always maintained he was innocent, and of course until the last few days, and he went, "Yep, I killed all these women," and then he told us about some people we didn't even know he'd killed, and yeah, he actually was allowed to have a and my that's my problem. No one convicted of murder and on death row should ever be allowed to have any happiness.
 
 [02:01:11] Art Bell:  
 Do you have a problem executing the mentally ill?
@@ -2609,10 +2615,16 @@ But the interesting thing about it was, in negotiations with the extortionist, h
 Right.
 
 [02:21:51] Candice DeLong:  
-And so we immediately find out who has that account, and it's this businessman who ran an employment agency in Chicago. And it becomes obvious very quickly he is not the guy that sent this extortion note. So what's the first question you ask anybody like that? Well, who in the world would want to frame you for murder? I mean, one of the highest pro the highest profile crime in America today. I mean, and I says, "Well, you know, I didn't know I had any. You know, well, I did. You know, there was this woman. I was unable to pay her last paycheck. I went bankrupt. I couldn't pay my all my employees. Her husband was very upset about that, and he tried to rally the other employees against me. I think she should look at him. We started looking him.
+And so we immediately find out who has that account, and it's this businessman who ran an employment agency in Chicago. And it becomes obvious very quickly he is not the guy that sent this extortion note. So what's the first question you ask anybody like that? Well, who in the world would want to frame you for murder? I mean, one of the highest pro the highest profile crime in America today. I mean, and I says, "Well, you know, I didn't know I had any. You know, well, I did. You know, there was this woman. I was unable to pay her last paycheck. I went bankrupt. I couldn't pay my all my employees. Her husband was very upset about that, and he tried to rally the other employees against me. I think she should look at him." We started to look at him.
 
 [02:22:38] Art Bell:  
-So you're telling me that this was a setup. This was a frame for revenge.
+So you're telling me-
+
+[02:22:40] Candice DeLong:  
+Mm-hmm.
+
+[02:22:40] Art Bell:  
+That this was a setup. This was a frame for revenge.
 
 [02:22:45] Candice DeLong:  
 Pretty sad, isn't it? And over a $50 bounced check.
@@ -3023,13 +3035,13 @@ I'm calling you from the Midwest.
 Okay.
 
 [02:42:52] Caller 13:  
-I would just like to know. First of all, good morning, everyone. Secondly, I'll be short and brief. When the United States Justice Department, they definitely have a lot on their hands, from immigration to law enforcement. But I was wondering if your guest is being less than forthcoming, or simply does not know or want to acknowledge. Ah, human intelligence, electronic intelligence, rumor intelligence, the operation of American armed forces on American soil, working against Americans themselves. This is not something I'm making up.
+I would just like to know. First of all, good morning, everyone. Secondly, I'll be short and brief. When the United States Justice Department, they definitely have a lot on their hands, from immigration to law enforcement. But I was wondering if your guest is being less than forthcoming, or simply does not know or want to acknowledge. Ah, human intelligence, electronic intelligence, rumor intelligence, the operation of American armed forces on American soil, working against Americans themselves. This is not something I'm making up. Does-
 
 [02:43:32] Art Bell:  
-Give us instead. An instance,
+Give us instead of- instead-
 
 [02:43:34] Caller 13:  
-For instance.
+An instance, for instance.
 
 [02:43:35] Art Bell:  
 Yeah, give us a for instance. Good.

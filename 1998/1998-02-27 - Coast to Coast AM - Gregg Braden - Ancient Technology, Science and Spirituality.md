@@ -62,10 +62,10 @@ Do you think- I know you are. But do you think it? One of these discoveries, let
 Right.
 
 [00:10:24] Art Bell:  
-Is that accurate?
+Is that-
 
-[00:10:27] Gregg Braden:  
-There are subtexts that suggest that there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last 50,000 years or so, prior to its closing around the ice age about 10,500 years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
+[00:10:26] Gregg Braden:  
+That's accurate. There are subtexts that suggest that there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last 50,000 years or so, prior to its closing around the ice age about 10,500 years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
 
 [00:11:00] Art Bell:  
 Oh yes.
@@ -710,7 +710,7 @@ Just before we're going to get to specifics, but just before we delve into that,
 I do not. I'm not familiar with that name at all.
 
 [00:51:36] Art Bell:  
-He is one of the nation's premier theoretical physicists.
+You don't? All right. He is one of the nation's premier theoretical physicists.
 
 [00:51:41] Gregg Braden:  
 Huh?

@@ -559,7 +559,7 @@ Now there it is, the mark of the beastie, everybody. So the Postal Service is co
 Yeah, I'd like to say.
 
 [00:30:54] Art Bell:  
-Where are you calling from?
+Where are you calling from, sir?
 
 [00:30:55] Caller 8 (Eddie):  
 This is Eddie in Woodland Hills, California.
@@ -684,7 +684,13 @@ I'm telling them they can't come in. I have diarrhea, or any excuse. I don't car
 All right. Goodbye. Knock and talk. Knock and talk. They knock on the door, and the talk is, "Would you mind if we come in and search for this or that?" Oh, you'd mind? Really? Would you mind? Why would you mind? What do you have in there that that you don't want us to see? No, knock and talk is not technically, as far as I can see, unconstitutional. It's just kind of uncivilized, but we live in a very uncivilized time, don't we? On the toll-free line, you're on the air. Good morning. Where are you calling from, please?
 
 [00:35:29] Caller 10 (Bob):  
-Yes, sir. This is Bob. I'm from Phoenix, Arizona, and welcome to KFYI.
+Yes, Art. This is Bob. I'm from Phoenix,
+
+[00:35:32] Art Bell:  
+Hi, Bob.
+
+[00:35:32] Caller 10 (Bob):  
+Arizona, and welcome to KFYI.
 
 [00:35:34] Art Bell:  
 It's good to be there.
@@ -872,7 +878,7 @@ Well, you know,
 And I would think it would be proper that they would.
 
 [00:41:47] Caller 12:  
-If they take an oath to uphold the Constitution, and they underhandedly want to undermine the Constitution and take away our rights and enslave us, you know, our founding fathers gave us this clause in our...
+Art, if they take an oath to uphold the Constitution, and they underhandedly want to undermine the Constitution and take away our rights and enslave us, you know, our founding fathers gave us this clause in our...
 
 [00:42:03] Art Bell:  
 How have you been enslaved?
@@ -3024,7 +3030,7 @@ Find that? Oh my God! I never thought about that. But hey, about this Linda Thom
 Yes.
 
 [02:08:16] Caller 39:  
-You know, we got to do something, and I think she's a little bit overboard. But she's well in her rights, you know. People who don't want to get involved,
+You know, we got to do something, and I think she's a little bit overboard. But she's well in her rights, you know. People who don't want to get involved in it, don't get involved in it.
 
 [02:08:27] Art Bell:  
 No, no, no, no, no, no, no, no, no, no, no, she isn't. No, she isn't well within her rights. I don't think you can call for that and say you're within your rights. You're not within your rights to call for hanging congressmen.
@@ -3186,10 +3192,10 @@ Okay, because you know we didn't get the first 2 hours out here, so I wasn't sur
 Oh, I see. No, nothing I know of.
 
 [02:10:48] Caller 40 (Don):  
-Just a topic tonight.
+Just a topic tonight, huh?
 
 [02:10:49] Art Bell:  
-Yeah. Well, a lot of people are concerned about it.
+Yep. Well, a lot of people are concerned about it.
 
 [02:10:51] Caller 40 (Don):  
 Yeah, well, I am too.

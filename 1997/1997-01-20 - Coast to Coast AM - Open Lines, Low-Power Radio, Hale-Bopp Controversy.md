@@ -2439,7 +2439,7 @@ Hello, Art. This is Ken going to Grande Cache in Alberta, Canada.
 Hi there.
 
 [02:03:42] Caller 32 (Ken):  
-Hi. A couple months, I guess, seven months ago, just before you went on your trip, your boat cruise in Parkland County, Florida. There was an attack on a car.
+Hi. A couple months, I guess, six, seven months ago, just before you went on your trip, your boat cruise in Parkland County, Florida. There was an attack on a car.
 
 [02:03:53] Art Bell:  
 That's right. It was a Lexus.
@@ -2658,7 +2658,13 @@ Oh, yes, of course.
 Well, first thing I was wondering, did you ever get a hold of Al?
 
 [02:13:03] Art Bell:  
-Ah, yes, I did. And I kind of did a pre-interview with him. And I determined that I better sit back and think about it a little bit.
+Ah, yes, I did.
+
+[02:13:05] Caller 37 (Don):  
+And how'd it go?
+
+[02:13:05] Art Bell:  
+I kind of did a pre-interview with him. And I determined that I better sit back and think about it a little bit.
 
 [02:13:13] Caller 37 (Don):  
 That's kind of what I'm afraid of. I guess he talked your head off, among other things.

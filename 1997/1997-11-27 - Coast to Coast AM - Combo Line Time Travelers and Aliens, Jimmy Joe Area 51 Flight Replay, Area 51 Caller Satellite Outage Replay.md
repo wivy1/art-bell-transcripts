@@ -802,13 +802,25 @@ Well, it's a Long-EZ. It's got 120 horsepower Lycoming in it, but we had it bore
 Indian Springs, yes.
 
 [00:48:49] Caller 8 (Jimmy Joe) (recording):  
-Yeah, well, I've been flying now for about forty-five, forty-nine minutes here between Beatty. Is that what you call it? In Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base. Listen, I'm right outside this restricted zone.
+Yeah, well, I've been flying now for about forty-five, forty-nine minutes here between Beatty - is that what you call it? - and Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base.
+
+[00:49:10] Art Bell (recording):  
+Listen.
+
+[00:49:10] Caller 8 (Jimmy Joe) (recording):  
+And I'm right outside this restricted zone.
 
 [00:49:12] Art Bell (recording):  
-Listen to me. When you fly into that zone, yeah, they are going to either force you down or shoot you down. Don't you know that?
+Listen to me. When you fly, when you fly into that zone,
+
+[00:49:17] Caller 8 (Jimmy Joe) (recording):  
+Yeah.
+
+[00:49:18] Art Bell (recording):  
+They are going to either force you down or shoot you down. Don't you know that?
 
 [00:49:21] Caller 8 (Jimmy Joe) (recording):  
-Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force for many years. I'm an ex-Air Force, but I'm just going to tell you that you know, as American citizen, we have the right to know what's up there in this Area 51. And I've been listening; people have talked about this. Hold on here; I'm making a turn. Just a sec here, and I'm going to go on up there and see what's going on. And I just wanted to let you know about that before I do that. Don't you know?
+Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force for many years. I'm an ex-Air Force, but I'm just going to tell you that you know, as American citizen, we have the right to know what's up there in this Area 51. And I've been listening to you boys talk about this. Hold on here; I'm making a turn. Just a sec here, and I'm going to go on up there and see what's going on. And I just wanted to let you know about that before I do that. Don't you know?
 
 [00:49:49] Art Bell (recording):  
 How long do you estimate it's going to be before you?

@@ -855,10 +855,16 @@ Yes. And I just came back from Europe. I lived there. I've lived. I came back ab
 No, we don't screen calls here. You're on the air.
 
 [01:03:43] Caller 1:  
-Am I on the air? Okay, I didn't notice.
+Oh, am I on the air? Okay, I didn't notice.
 
 [01:03:46] Art Bell:  
-Well, when I say when I picked up the line, I said you're on the air. That's an important cue.
+Well, when I say when I picked up the line, I said you're on the air.
+
+[01:03:49] Caller 1:  
+Oh, I see.
+
+[01:03:49] Art Bell:  
+That's an important cue line.
 
 [01:03:50] Caller 1:  
 I understand. Okay, fine. Anyway, my ever since I was a child, my I had these feelings. I could see spirits, for example, or people, people on the other side. And when I was a little girl, I remember waking up and seeing these people in my room. And of course, I went to my father and told my father. When you're three and a half years old, what father pays attention to a child that's three and a half and is watching a Dallas football game? None.
@@ -1548,10 +1554,7 @@ Well, it has been a pleasure having you both on, and I like the approach you tak
 Thank you very much.
 
 [01:41:15] Sharon Gill:  
-Yes.
-
-[01:41:16] Sharon Gill:  
-Thank you very much, Art.
+Yes. Thank you very much, Art.
 
 [01:41:17] Art Bell:  
 Thank you both, and good night from the high desert. Well, there you are, Dave Oester, Sharon Gill, Twilight Visitors.

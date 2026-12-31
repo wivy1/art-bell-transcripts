@@ -416,13 +416,19 @@ Well, if you think about it, we're in a state of consciousness right now. We don
 Sure, sure.
 
 [00:25:46] Charles T. Tart:  
-Our ordinary state of consciousness is maintained by these familiar patterns of inputs from our body and from the world. Okay, so you put somebody in sensory deprivation. What you're basically doing is taking away a lot of that stabilizing forces. And this is all covered in my theory of states of consciousness in a book called States of Consciousness.
+Our ordinary state of consciousness is maintained by these familiar patterns of inputs from our body and from the world. Okay, so you put somebody in sensory deprivation. What you're basically doing is taking away a lot of that stabilizing-
+
+[00:26:00] Art Bell:  
+Forces.
+
+[00:26:01] Charles T. Tart:  
+And this is all covered in my theory of states of consciousness in a book called States of Consciousness.
 
 [00:26:06] Art Bell:  
-Right, actually.
+Right.
 
 [00:26:06] Charles T. Tart:  
-And so what it amounts to is in a sensory deprivation chamber. First off, it's completely dark, so there goes your sight. Secondly, it's sound attenuated, particularly if you're floating in salt water.
+Actually. And so what it amounts to is in a sensory deprivation chamber. First off, it's completely dark, so there goes your sight. Secondly, it's sound attenuated, particularly if you're floating in salt water.
 
 [00:26:19] Art Bell:  
 Right.
@@ -515,10 +521,10 @@ How many people got up and walked out at that point?
 A lot of people forced to panic button. And most of them reported all the classic symptoms that have been attributed to sensory deprivation. I mean, he showed that the psychological setting that people took in was just as, or more important, than actually taking away sensory stimuli from people.
 
 [00:30:52] Art Bell:  
-Huh. You know, I would think that our government, God bless our government, would be intensely interested in this sort of experimenting, this sort of psychology, in terms of, for example, being able to get information from somebody without doing physical violence upon them.
+Huh. You know, I would think that our government, God bless our government, would be intensely interested in this sort of experimenting, this sort of psychology, in terms of, for example, being able to get information from somebody without doing physical violence upon them. What do you say?
 
-[00:31:13] Charles T. Tart:  
-What do you say? Think psychological violence is more acceptable than physical violence?
+[00:31:14] Charles T. Tart:  
+You think psychological violence is more acceptable than physical violence?
 
 [00:31:18] Art Bell:  
 Well, no, I'm not making that qualification. I simply said to glean information without doing physical violence.

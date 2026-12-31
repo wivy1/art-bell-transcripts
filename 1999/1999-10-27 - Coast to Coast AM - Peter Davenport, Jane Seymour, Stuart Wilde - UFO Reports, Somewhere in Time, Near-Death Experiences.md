@@ -623,10 +623,16 @@ Yeah, I mean, very similar to that picture, except they were more diaphanous. Yo
 Yeah. Oh yes.
 
 [01:10:52] Stuart Wilde:  
-And I was in the hotel, this beautiful hotel, and it was 1 o'clock in the morning. And this thing came through the door, and the whole room went milky, but not like you could see it milky. It just felt very thick. And outside the hotel were these cobbled stones that have been there since like the 1600s, 1700s. And when a car goes over the cobbled stones, you can really hear it. And the whole place went really, really silent. And this character was standing between the bed and the door. And I said to the character something rude, you know, which I can't repeat on the radio right now.
+And I was in the hotel, this beautiful hotel, and it was 1 o'clock in the morning. And this thing came through the door, and the whole room went milky, but not like you could see it milky. It just felt very thick. And outside the hotel were these cobbled stones that have been there since like the 1600s, 1700s. And when a car goes over the cobbled stones, you can really hear it. And the whole place went really, really silent. And this character was standing between the bed and the door.
+
+[01:11:20] Art Bell:  
+Mm.
+
+[01:11:20] Stuart Wilde:  
+And I said to the character something rude, you know, which I can't repeat on the radio right now.
 
 [01:11:26] Art Bell:  
-Sorry.
+It's all right.
 
 [01:11:26] Stuart Wilde:  
 But it ends with off anyway.
@@ -1565,16 +1571,25 @@ That's good to know. Listen, I got a question for you. I've been listening to Gr
 Well, it's a little bit off tonight's topic, but just to answer you very very quickly, it's the story of the forces of light and dark, and there's a myth, a fairy myth in Ireland, that the forces of light, the shining ones, had a war, a battle with the forces of dark called the Fomorians. So the concept was not my concept; it's part of Irish mythology, but I just wrote the story in the songs of that particular album, Voice of the Celtic Myth, which actually won New Age Album of the Year last year. But
 
 [02:18:37] Caller 1 (Ross):  
-Didn't really, really?
+Did it really?
+
+[02:18:38] Art Bell:  
+Really?
 
 [02:18:38] Stuart Wilde:  
-Yeah,
+Yeah, it did, yeah.
 
 [02:18:39] Caller 1 (Ross):  
 Oh, that's fabulous.
 
 [02:18:41] Stuart Wilde:  
-But it's the story of the forces of light, the sun, dark, and the battles between what were known as the shining ones or the fairy gods and the dark forces called the Fomorians, and I can see that going on today. There's a battle between spirit and ego. You know, between softness, love, right, and then control and hatred. So that's what inspired me to do it.
+But
+
+[02:18:41] Caller 1 (Ross):  
+Yeah.
+
+[02:18:41] Stuart Wilde:  
+It's the story of the forces of light, the sun, dark, and the battles between what were known as the shining ones or the fairy gods and the dark forces called the Fomorians, and I can see that going on today. There's a battle between spirit and ego. You know, between softness, love, right, and then control and hatred. So that's what inspired me to do it.
 
 [02:19:02] Caller 1 (Ross):  
 Well, it's an absolutely beautiful CD, and the music is wonderful, and the lyrics are great.
@@ -2012,10 +2027,10 @@ Yeah, right. So, what my question is on the pyramids, primarily this one. I woul
 Without going too much further, Stuart, does this sound like Masonic secret stuff to you?
 
 [02:45:01] Stuart Wilde:  
-Well, it is. Yes, it's certainly familiar. I think it is in some of the Masonic written material. I can't say that I'm a great expert on their, you know, their teachings or their writings. But it certainly was linked mathematically and so forth back into history and into the biblical era. So I don't know. I'm in an area here where I would not stand up as an
+Well, it is. Yes, it's certainly familiar. I think it is in some of the Masonic written material. I can't say that I'm a great expert on their, you know, their teachings or their writings. But it certainly was linked mathematically and so forth back into history and into the biblical era. So I don't know. I'm in an area here where I would not stand up as an expert.
 
 [02:45:25] Art Bell:  
-Interestingly. There are a number of people who think that NASA has derived some information from the Giza Plateau and from Egypt and has acted on it.
+Interestingly, there are a number of people who think that NASA has derived some information from the Giza Plateau and from Egypt and has acted on it.
 
 [02:45:39] Caller 7 (Mike):  
 I would agree with that 100%.

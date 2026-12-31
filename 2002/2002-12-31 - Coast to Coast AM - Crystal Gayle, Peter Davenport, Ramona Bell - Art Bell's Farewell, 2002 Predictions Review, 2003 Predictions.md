@@ -893,7 +893,13 @@ Mm-hmm.
 Now that's cool. That's really cool. Are you finding it?
 
 [01:23:26] Caller 13 (Malia):  
-We're finding a little bit, but not a lot. But we're still getting into the rocks and down there, and so my dad dredges, so we're getting there.
+We're finding a little bit, but not a lot. But we're still getting into the rocks and down there, and so-
+
+[01:23:32] Art Bell:  
+Mm.
+
+[01:23:33] Caller 13 (Malia):  
+My dad dredges, so we're getting there.
 
 [01:23:35] Art Bell:  
 All right, good luck, my dear friend.
