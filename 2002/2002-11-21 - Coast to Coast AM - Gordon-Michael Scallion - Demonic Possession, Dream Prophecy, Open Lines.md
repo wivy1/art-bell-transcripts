@@ -836,7 +836,13 @@ Okay, it's and it's going to be significant. It's going to be significant in tha
 How does possession actually work? How does it happen? How does it manifest?
 
 [01:34:28] Gordon-Michael Scallion:  
-A lot of the possession that I've dealt with individuals, as I got into it, I discovered that it really wasn't possession. It was something else, but in a similar fashion. But let's say possession that takes over a body, where all of a sudden the person becomes evil. The way it works is that you have an entity which we would call this as a lost soul, we'll say, and that soul is attached to a much larger consciousness, the Luciferian force, if you will. So it's like a member of it. It draws its strength from it, and it looks for conditions where it can attach itself to, and it does it on a technical basis. It does it through the body's etheric field or the body double. So the etheric body can be thought of as a model of our human shell, if you will, one that can't be seen with the naked eye.
+A lot of the possession that I've dealt with individuals, as I got into it, I discovered that it really wasn't possession. It was something else, but in a similar fashion. But let's say possession that takes over a body, where all of a sudden the person becomes evil. The way it works is that you have an entity which we would call this as a lost soul, we'll say, and that soul is attached to a much larger consciousness, the Luciferian force, if you will.
+
+[01:35:07] Art Bell:  
+Mm-hmm.
+
+[01:35:08] Gordon-Michael Scallion:  
+So it's like a member of it. It draws its strength from it, and it looks for those conditions where it can attach itself to, and it does it on a technical basis. It does it through the body's etheric field or the body double. So the etheric body can be thought of as a model of our human shell, if you will, one that can't be seen with the naked eye.
 
 [01:35:37] Art Bell:  
 Yes.

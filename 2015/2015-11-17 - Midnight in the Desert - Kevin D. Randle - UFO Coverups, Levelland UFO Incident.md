@@ -67,7 +67,7 @@ And to make these determinations is just incredible. And now they have a structu
 Kevin. Well, nobody's saying they travel interstellar distances, but they have this megastructure which would be harnessing the power of a sun. Now, you might want to move the microphone a little further away from your mouth, where I keep mine, just so you know, Kevin, is between my lips and my chin. If you put it there, then you don't get a lot of breath sounds, and you don't have a lot of trouble.
 
 [00:09:30] Kevin D. Randle:  
-What did I say? I'm new to the 21st century technology.
+What can I say? I'm new to the 21st century technology.
 
 [00:09:33] Art Bell:  
 I understand.
@@ -630,7 +630,7 @@ Okay, well, what you just said would suggest that the phenomenon never was real,
 No, no, no, no. It just because if you look at it says that you know 95% of the sightings that were reported to the Air Force were identified. Well, that turns out not to be true either, by the way.
 
 [01:04:09] Art Bell:  
-Well, you know, I'm open to everything. When I say I'm a skeptic, if UFOs are not real, I can live with it, Kevin. It's not going to end my life. I do a show about this sort of thing, but I'm seeking the real truth.
+Well, you know, I'm open to everything. When I say I'm a skeptic, if UFOs are not real, I can live with it, Kevin. It's not going to end my life. I do a show about this sort of thing, but I'm seeking the real truth. And-
 
 [01:04:22] Kevin D. Randle:  
 Oh, me too.
@@ -1141,10 +1141,10 @@ All right, William on Skype, you're on the air.
 Yeah, I just had a quick comment, well, a couple of them, real fast. One, I do a lot of sky watches myself and stream them live to YouTube most nights, you know, when got clear weather, anyway, and haven't picked up anything yet, but always hoping. So, just wondered, could I give a shameless little plug to my channel?
 
 [01:49:39] Art Bell:  
-You can check it out.
+You can.
 
 [01:49:40] Caller 5 (William):  
-Yeah, it's Lucky 43113 on YouTube. If anybody wants to, you know, check out some of my sky watches. But what I wanted to ask the guest was, I always had a thought of why, you know, at least our government, you know, will not disclose anything, and kind of get his opinion.
+Check it out. Yeah, it's Lucky 43113 on YouTube. If anybody wants to, you know, check out some of my sky watches. But what I wanted to ask the guest was, I always had a thought of why, you know, at least our government, you know, will not disclose anything, and kind of get his opinion.
 
 [01:49:58] Art Bell:  
 Why our government won't disclose anything?
@@ -1213,13 +1213,7 @@ Well, here's what I would say. I would say that American natives who are at leas
 Well, and that was something I should say. If you take a look at the statistics, you see that most people, most UFO sightings take place between 6 p.m. and 9 p.m. when you'd be outside barbecuing or whatever, you know, that sort of thing. The sightings seemed to correspond with people are outside doing stuff.
 
 [01:55:33] Art Bell:  
-In other words, if you don't look up, you're not going to see something. That's what. That's really what it boils down to, right? Between 6 and 9, as you point out, people are outside, more likely to at least glance upward if they detect some sort of movement. But 90% of the time, 99% of the time,
-
-[01:55:51] Kevin D. Randle:  
-Uh huh.
-
-[01:55:51] Art Bell:  
-Wayne on Skype, you're on the air.
+In other words, if you don't look up, you're not going to see something. That's what. That's really what it boils down to, right? Between 6 and 9, as you point out, people are outside, more likely to at least glance upward if they detect some sort of movement. But 90% of the time, 99% of the time, uh-uh. Wayne on Skype, you're on the air.
 
 [01:55:54] Caller 7 (Wayne):  
 Yeah, hi. I'm trying to put all this UFO stuff together. You know, looking at the trillions of dollars that have disappeared into black projects, and you know, the head of Lockheed talking about all this incredible technology that we'll never know about, and then I thought of the time I was back in the '60s when the government determined that UFOs were not a threat to national security.
@@ -1697,10 +1691,10 @@ Yeah, I can do it real quick. I'll drop out my second point. You know the one th
 Not knowing.
 
 [02:25:10] Caller 16 (Jeb):  
-As John Lear said.
+As John Lear said. Yeah, just kind of going through and doing your thing and hopefully-
 
-[02:25:11] Art Bell:  
-Yeah, just kind of going through and doing your thing and live life, enjoy life.
+[02:25:14] Art Bell:  
+Live life, enjoy life.
 
 [02:25:15] Caller 16 (Jeb):  
 Exactly, exactly.

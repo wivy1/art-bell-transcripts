@@ -488,10 +488,16 @@ Well, okay, that's where my book, The Holy Bible Is an Extraterrestrial Transmis
 Yes, but I mean, but I don't know that I regard. First of all, I've never seen Nibiru. Of course, it has not come back yet.
 
 [00:22:17] Cynthia L. Turnage:  
-It's on its way back. I've calculated when it'll be here, 2060 AD. That's based on the fact that it was last here during the Hebrew Exodus in 1540 BC. If you add 3,600 to that, you get 2060 AD. 2060.
+It's on its way back. I've calculated when it'll be here, 2060 AD. That's based on the fact that it was last here during the Hebrew Exodus in 1540 BC. If you add 3,600 to that, you get 2060 AD.
 
 [00:22:34] Art Bell:  
-Well, I won't be here. Well, I might be. Actually, you know, I had a doctor on the other night who said if we can all hang in there another 30 years, and he's a scientist, full M.D., that we will be immortal, virtually immortal.
+2060. Well, I won't be here.
+
+[00:22:37] Cynthia L. Turnage:  
+Well-
+
+[00:22:37] Art Bell:  
+Well, I might be. Actually, you know, I had a doctor on the other night who said if we can all hang in there another 30 years, and he's a scientist, full M.D., that we will be immortal, virtually immortal.
 
 [00:22:49] Cynthia L. Turnage:  
 Well, I believe that because you know they've been talking about the immortality gene and cancer and trying to use that to immortalize cells.
@@ -2393,7 +2399,13 @@ Well,
 And you know that's like seeing the same thing.
 
 [01:47:32] Cynthia L. Turnage:  
-I'm not saying that these are shapes though. These are pretty clearly defined. I wouldn't stick my neck out.
+I'm not saying that these are shapes though. These are pretty clearly defined. I wouldn't-
+
+[01:47:37] Caller 18:  
+Yeah.
+
+[01:47:38] Cynthia L. Turnage:  
+I wouldn't stick my neck out and say-
 
 [01:47:39] Caller 18:  
 Yeah, they were built by Earth slaves.
@@ -2402,7 +2414,7 @@ Yeah, they were built by Earth slaves.
 Huh?
 
 [01:47:41] Caller 18:  
-The extraterrestrials had brought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. Have you ever seen the movie, like Contact? You know I mean that's like peanuts to them, you know.
+The extraterrestrials had bought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. Have you ever seen the movie, like Contact? You know I mean that's like peanuts to them, you know.
 
 [01:47:56] Cynthia L. Turnage:  
 Yeah, and you know it's real interesting. Carl Sagan's spent his whole career talking about how there were no extraterrestrials, and then he writes this book, Contact, and it's this movie's made after he's dead. That's quite a statement.
@@ -3068,7 +3080,7 @@ Well, one step further. That's maybe I don't know if it's common knowledge. You 
 About 30 seconds, caller.
 
 [02:14:17] Caller 29:  
-Okay. These particular arguments show that she was deducing that the group known as the Kenite was the product of that. Who were, I guess, during Jesus' day, various leaders that ruled in Palestine. Very interesting, Cynthia. I just want to see if you have any ideas on that.
+Okay. These particular arguments show that she was seduced and that the group known as the Kenite was the product of that. Who were, I guess, during Jesus' day, various leaders that ruled in Palestine. Very interesting theory, and I just want to see if you have any ideas on that.
 
 [02:14:35] Art Bell:  
 All right.

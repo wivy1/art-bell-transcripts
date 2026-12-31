@@ -902,10 +902,22 @@ Mm-hmm.
 Big time. I mean, it's our case, it's your case. We're taking the witness. You're taking the witness. Fights over leads and all the rest of it. I mean, it's really almost too much to believe that all of that psychology is just suddenly gone since nine eleven. And if it's not gone, then it's not fixed.
 
 [01:23:36] Candice DeLong:  
-Right. I think, like I said, Mueller has put some programs in place, some new programs that isn't going to change what you just touched on. Jurisdictional,
+Right. I think, like I said, Mueller has put some programs in place, some new programs that isn't going to change what you just touched on.
+
+[01:23:45] Art Bell:  
+Jurisdictional...
+
+[01:23:45] Candice DeLong:  
+The culture.
 
 [01:23:46] Art Bell:  
-Yeah, jurisdictional disputes. I mean, you name it. The FBI is no friend. Yeah, yeah.
+Yeah, jurisdictional disputes. I mean, you name it.
+
+[01:23:48] Candice DeLong:  
+Right.
+
+[01:23:49] Art Bell:  
+The FBI's no friend. Yeah, yeah.
 
 [01:23:51] Candice DeLong:  
 It's sometimes agents don't talk to each other. It's the I've got a secret mentality. I call it.
@@ -921,6 +933,9 @@ Then, then if that hasn't changed, then the whole thing really has not changed. 
 
 [01:24:17] Candice DeLong:  
 I think there's some things that have to change that Director Mueller might not even be aware of, unless he's been seeing me shoot my mouth off about it on TV in in at the last part of May, when all of this was hitting the proverbial fan.
+
+[01:24:32] Art Bell:  
+Mm-hmm.
 
 [01:24:32] Candice DeLong:  
 And Mueller did not come up through the FBI; he's been in the prosecutor's seat all of his career. There are policies and procedures that management engages in that must stop or must change, must change, if you are going to be able to sleep better at night. And things like, you're going to be shocked when I tell you the three things about FBI management. One of them is, okay, here's I'm hanging, I'm hanging my hat on that management's the problem. If you ask any FBI agent that's been in 20 years or 20 days, in one word, can you sum up what's wrong with the FBI? You're going to get a one-word answer: management. Why? Why is management such a problem? Here's a few things that I witnessed repeatedly in my 20 years. An FBI agent that wants to be a manager, and many of them do, can throw their hat in the ring to be a supervisor, with only three years' experience out of the FBI Academy, Art. That is like having a letting a third year medical student do brain surgery without the attending physician standing there.
@@ -956,13 +971,19 @@ Yeah, other people call it Peter Principle.
 Right, right. And I'm sad to say that on at least three occasions I'm aware of inept or problematic supervisors were promoted to up and out of the division and were given a desk in terrorism. Now there's two kinds of terrorism desks in the bureau: there's domestic terrorism and international terrorism. Three times I saw that happen. One time, every field division of the FBI gets an internal inspection every three to four years, but we inspect ourselves. In one inspection, in one of the divisions, well, this is the worst thing that can happen.
 
 [01:32:48] Art Bell:  
-May I ask one quick question: Does the FBI have the police version of internal affairs?
+May I ask one quick question?
+
+[01:32:49] Candice DeLong:  
+Sure.
+
+[01:32:49] Art Bell:  
+Does the FBI have the police version of internal affairs?
 
 [01:32:54] Candice DeLong:  
-They do.
+Mm-hmm.
 
 [01:32:54] Art Bell:  
-Okay.
+They do. Okay.
 
 [01:32:55] Candice DeLong:  
 It's called OPR, Office of Professional Responsibility.
@@ -1938,7 +1959,13 @@ Right,
 This is not really that far from that category of kind of question. And it's I I I never believed it about Pearl Harbor, which will get me a lot of emails, and I don't really believe it about this either. And maybe that's just hopeful patriotism, but I don't think so. I think you know there had been real knowledge at high places. There would have been something done, right?
 
 [02:42:44] Candice DeLong:  
-Mhm. How could it possibly have been in Bush's best interest to allow something like this to happen? Now I've heard people say, "Well, he wanted that oil pipeline, or he wanted this." Come on, you're not going to be president of the United States and allow.
+Mhm. How could it possibly have been in Bush's best interest to allow something like this to happen? Now I've heard people say, "Well, he wanted that oil pipeline, or he wanted this."
+
+[02:42:57] Art Bell:  
+Yeah, I know.
+
+[02:42:57] Candice DeLong:  
+Come on, you're not going to be president of the United States and allow.
 
 [02:43:00] Art Bell:  
 I agree.

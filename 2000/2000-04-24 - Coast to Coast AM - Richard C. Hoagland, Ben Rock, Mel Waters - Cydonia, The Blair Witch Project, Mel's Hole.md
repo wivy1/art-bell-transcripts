@@ -524,13 +524,13 @@ No, I'm not. That's why I'm struggling a little bit.
 If you go to a professional fishing store where you know fishermen buy their stuff, they sell the line in well, they have the line there in huge bolts. You know, these things are like about a foot across, and they're big old things there, and they will fill each fisherman's reel from that.
 
 [00:21:35] Art Bell:  
-Ah, got you.
+I've got you.
 
 [00:21:36] Mel Waters:  
 You know, so-
 
 [00:21:37] Art Bell:  
-You bought the whole thing?
+So you bought the whole bolt?
 
 [00:21:37] Mel Waters:  
 I would buy a bolt of line, is what I did. I said I'm going to need this much here, you know, and I figure I'll get a good deal on the line, buy the whole darn thing. That was my way of doing that.
@@ -1445,10 +1445,10 @@ And so basically, I had lost all rights to the property out there. Period. The s
 Oh, it's pretty generous.
 
 [00:53:30] Mel Waters:  
-Yeah, I would.
+Yeah, I would say so.
 
 [00:53:31] Art Bell:  
-I would say that would keep her. Well, she must have smelled the color of the money. I mean...
+I think that would keep her. Well, she must have smelled the color of the money. I mean...
 
 [00:53:36] Mel Waters:  
 Basically, I figured.
@@ -1490,10 +1490,10 @@ Oh my God! Talk about a riches-to-rags story.
 I mean, we're talking, you know, all the way around there.
 
 [00:54:26] Art Bell:  
-Well, and still you're pursuing this, Mel. Now, because-
+Well, and still you're pursuing this, Mel. Now-
 
 [00:54:29] Mel Waters:  
-Things I have to know.
+Because there's things I have to know.
 
 [00:54:30] Art Bell:  
 I don't want to name these people. You know, you've got some names here.
@@ -1946,7 +1946,7 @@ Mel Waters,
 One word, run it together, at home dot com.
 
 [01:08:58] Art Bell:  
-Mel Waters at home.
+Mel Waters at hole?
 
 [01:09:04] Mel Waters:  
 Home. H-O-M-E.

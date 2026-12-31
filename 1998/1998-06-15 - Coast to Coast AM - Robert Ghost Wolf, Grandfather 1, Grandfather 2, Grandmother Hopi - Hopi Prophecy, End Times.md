@@ -1250,7 +1250,7 @@ Hi. I'm calling from San Diego. I did want to say that I definitely get a sense 
 Again, I think we can go back to something that Grandfather spoke of, which is it's a matter of personal decision, and where we're headed for is the purification is not so much a judgment as it is a clarification. It's a birthing. It's a changing, and a moving forth into a new energy, and the choice to do that, the choice to open up to visions or to messages or to open up to the new frequencies and harmonics is a matter of personal choice. There are those who would rather just turn their heads away and not look, and those who would just rather keep repeating the same patterns. And obviously, from what we discussed tonight, their outcome is pretty clear.
 
 [02:46:39] Caller 8:  
-That's why I was wondering about the other entities, perhaps influencing those who are not awake.
+Mm-hmm. That's why I was wondering about the other entities, perhaps influencing those who are not awake.
 
 [02:46:45] Robert Ghost Wolf:  
 Entities or energies?
@@ -1258,8 +1258,8 @@ Entities or energies?
 [02:46:48] Caller 8:  
 Entities.
 
-[02:46:50] Robert Ghost Wolf:  
-We have created a lot of our own negativity in this reality, and we tend to gravitate toward that much more easily than we do toward the positive outlooks and the positive outcomes. So, in order for us to turn around and to utilize the lessons that are coming now is going to take a great deal of personal effort. We have to relearn how to think good.
+[02:46:48] Robert Ghost Wolf:  
+Energies. We have created a lot of our own negativity in this reality, and we tend to gravitate toward that much more easily than we do toward the positive outlooks and the positive outcomes. So, in order for us to turn around and to utilize the lessons that are coming now is going to take a great deal of personal effort. We have to relearn how to think good.
 
 [02:47:14] Caller 8:  
 Is there any information in Hopi legends regarding entities who do not want us to succeed on spiritual paths?

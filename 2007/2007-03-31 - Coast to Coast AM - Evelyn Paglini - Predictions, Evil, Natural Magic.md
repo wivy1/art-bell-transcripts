@@ -1569,13 +1569,19 @@ Okay. Daryl in Missouri, you're on with Evelyn.
 Hi, how are you doing? It's an honor to speak to both of you. I was wondering. I raised a little girl all by myself, and up until she was seven years old, and my sister took her away with lies, and then 2 years ago, she was taken away from my little sister and my mother's 82, my dad's 85, and when she turns 18, she'll be 15 this August. When she turns 18, she'll be able to. My prosecuting attorney said she'll be able to tell them to go get screwed and to go, and she can come back to see me. I was wondering if you would be able to get something to be able to let the family services or whatever let my parents be able to see my little girl because dad's 85 and my mom's 82 and they're not going to be able to live long enough to be able to see her in three years and seven months. So could you tell me what the?
 
 [02:06:59] Evelyn Paglini:  
-Well, babe, I have again to design a ritual. There is a way that you can put some kind of a light or exposure on an emotional basis, and you would have to be using the elements, okay, especially of water, in order to make the necessary authorities bend to give that kind of permission. It is an involved ritual, sir, and if you are not a practitioner, it's going to take you a little time. I'm sorry.
+Well, babe, I have again to design a ritual. There is a way that you can put some kind of a light or exposure on an emotional basis, and you would have to be using the elements, okay, especially of water, in order to make the necessary authorities bend to give that kind of permission. It is an evolved ritual, sir, and if you are not a practitioner, it's going to take you a little time. I'm sorry.
 
 [02:07:27] Caller 18 (Daryl):  
-Well, could I talk? Could I call you up sometime and talk to you about that?
+Well, could I talk? Could I call you up sometime and talk to you about it?
 
 [02:07:30] Evelyn Paglini:  
-Absolutely, absolutely, sir.
+Absolutely.
+
+[02:07:32] Caller 18 (Daryl):  
+Hey.
+
+[02:07:32] Evelyn Paglini:  
+Absolutely, sir.
 
 [02:07:32] Caller 18 (Daryl):  
 I appreciate this.

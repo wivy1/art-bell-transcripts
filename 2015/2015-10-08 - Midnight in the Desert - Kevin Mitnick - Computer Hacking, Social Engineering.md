@@ -98,19 +98,25 @@ That's the hotel I'm in. I'm sorry.
 That's all right. I just thought I'd let you know.
 
 [00:13:49] Kevin Mitnick:  
-Or somebody's hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone freaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here in the states,
+Or somebody's hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone freaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here-
+
+[00:14:15] Art Bell:  
+Right.
+
+[00:14:15] Kevin Mitnick:  
+In the States.
 
 [00:14:16] Art Bell:  
-Right?
+Right.
 
 [00:14:16] Kevin Mitnick:  
 So I'm excited to see it.
 
 [00:14:18] Art Bell:  
-Oh,
+Oh, really? Okay.
 
 [00:14:18] Kevin Mitnick:  
-Really? But in any event, so I was just like so fascinated with this phone freaking stuff. I just wanted to learn all about it. I remember when I was a kid, I would go on these dumpster diving missions at the phone company. And what dumpster diving is is when you're looking in the trash for discarded manuals and information and intercompany directories. And I remember at one time we found a bag of trash, you know, a small little bag, and somebody had gone to the trouble of ripping up this document and you know tiny bits of paper. It must have taken them an hour or two.
+But in any event, so I was just like so fascinated with this phone phreaking stuff. I just wanted to learn all about it. I remember when I was a kid, I would go on these dumpster diving missions at the phone company. And what dumpster diving is is when you're looking in the trash for discarded manuals and information and intercompany directories. And I remember at one time we found a bag of trash, you know, a small little bag, and somebody had gone to the trouble of ripping up this document and you know tiny bits of paper. It must have taken them an hour or two.
 
 [00:14:50] Art Bell:  
 Naturally, diving into a dumpster is kind of social engineering in your world, right?
@@ -1088,10 +1094,10 @@ And basically, it and it's so interesting. It's you know every time I'm dealing 
 Yeah, but not from their point of view,
 
 [01:07:50] Kevin Mitnick:  
-Right? So so now you know I get to kind of do the same thing I was doing before, and have that enjoyment, but at the same time earn a living. So it's kind of a cool turnaround.
+Right? So so now you know I get to kind of do the same thing I was doing before, and have that enjoyment, but at the same time earn a living. So it's kind of a cool turnaround, if you will.
 
 [01:08:01] Art Bell:  
-If you make any good friends in prison,
+Make any good friends in prison?
 
 [01:08:04] Kevin Mitnick:  
 No,
@@ -1103,10 +1109,16 @@ No,
 I not really. I mean, trying to think of who I met that was interesting.
 
 [01:08:10] Art Bell:  
-Well, that's all right. I don't really want to go there anyway. I
+Well, that's all right. I don't really want to go there anyway. I just-
 
 [01:08:12] Kevin Mitnick:  
-No plan. No, not at all.
+No plan. No.
+
+[01:08:14] Art Bell:  
+Yeah.
+
+[01:08:14] Kevin Mitnick:  
+Not at all.
 
 [01:08:15] Art Bell:  
 All right. All right. So now you are up on current hacking.
@@ -1925,13 +1937,13 @@ Okay.
 I had a quick question. I'm actually a bachelor's degree in cybersecurity, and I was curious as to emerging areas in the field that you're interested in. You think that are really good to kind of focus on as a new graduate?
 
 [01:53:01] Kevin Mitnick:  
-That's quite interesting. Well, you know, I prefer I like the area of security testing. That's kind of what I focus on. But I mean, there's different areas of security, like doing forensics. I'm securely security implementation. You know, working with, you know, being a sales engineer. You know, for a company that's selling security products or actually building products. I mean, there's so many areas of information security. That yeah, what is your interest? What do you like to do? And give me some more information about that.
+Hmm. That's quite interesting. Well, you know, I prefer I like the area of security testing. That's kind of what I focus on. But I mean, there's different areas of security, like doing forensics. I'm securely security implementation. You know, working with, you know, being a sales engineer. You know, for a company that's selling security products or actually building products. I mean, there's so many areas of information security. That yeah, what is your interest? What do you like to do? And give me some more information about that.
 
 [01:53:36] Caller 3 (Carly):  
 I have a pretty wide background in the field of security, and I actually was just interested in areas of emerging software or companies that you feel have the biggest area for potential growth.
 
 [01:53:52] Kevin Mitnick:  
-Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. I'm trying to. I don't really want to mention the names of companies to be honest with you on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging.
+Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. And I'm trying to thi- I don't really want to mention the names of companies to be honest with you on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging.
 
 [01:54:43] Art Bell:  
 I'm-
@@ -2314,8 +2326,17 @@ Is there a way that he can trace back to who did that? With his-
 [02:16:13] Art Bell:  
 In other words, forensic work.
 
+[02:16:15] Caller 9 (Kurt):  
+Yeah.
+
 [02:16:15] Kevin Mitnick:  
-Yeah. Well, I couldn't tell you. It's called incident response. So when a client gets compromised, they'll hire us to do an incident response. And in some cases, you know, you can't find who the attacker is because it's so easy to make it look like it, you know, it's coming from anywhere in the world. Or imagine, you know, you have the attacker compromises one company system and then uses that as a jumping off point to attack a second company. So, so it all depends. You know, it depends on you know a lot of factors, and you know, I can't really say yes or no to whether you know I could actually trace back who hacked into T-Mobile.
+Well, well, I couldn't tell you.
+
+[02:16:18] Art Bell:  
+Good question.
+
+[02:16:18] Kevin Mitnick:  
+It's called incident response. So when a client gets compromised, they'll hire us to do an incident response. And in some cases, you know, you can't find who the attacker is because it's so easy to make it look like it, you know, it's coming from anywhere in the world. Or imagine, you know, you have the attacker compromises one company system and then uses that as a jumping off point to attack a second company. So, so it all depends. You know, it depends on you know a lot of factors, and you know, I can't really say yes or no to whether you know I could actually trace back who hacked into T-Mobile.
 
 [02:16:52] Art Bell:  
 If they were really good, probably not.

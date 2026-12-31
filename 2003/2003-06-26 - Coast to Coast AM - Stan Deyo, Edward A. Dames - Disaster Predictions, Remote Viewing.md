@@ -496,7 +496,10 @@ I understand that. Well, okay, that was a fast no. I understand that you use thi
 No, it gives me a headache to think about it. You know, I'm a technician. I'm not a theoretician. We leave that to the academicians to do, but we have to have working hypotheses down here where the rubber meets the road. I've been teaching and doing this for 20 years. You can't teach it without having a working hypothesis and a model. Okay, and the model works very, very well, very well indeed. I lately we use the term knowledge mining. We see that a lot, and remote viewing in many ways is the opposite of data mining. The internet remote viewing gives you access to direct knowledge, new patterns of information, new knowledge. Where data mining seeks to screen through tons of data looking for new knowledge, new patterns. So we do it the opposite way.
 
 [00:50:15] Art Bell:  
-I want to read you something, Ed, so that we can get it out of the way and hit you with it right here at the very beginning. All right.
+I want to read you something, Ed, so that we can get it out of the way and hit you with it right here at the very beginning. All right?
+
+[00:50:22] Edward A. Dames:  
+Fire away.
 
 [00:50:22] Art Bell:  
 Here it comes. It's an email and it will echo what many said and requested that I ask Ed. And so let's do it. It says, Hi Art, I see that you are having Major Ed Dames on tonight. Last time he was on with George, he said, in quotes here, when we start the war against Iraq, North Korea will go into South Korea and it will be a trick. They want the U.S. to push them back, whereas they will set off a nuke that is already in place in an underground tunnel. As you see, as yet this has not happened. Would you please ask Ed about this. Sort of made me angry when he says this, and nothing happened. What does he have to say about this, Ed?
@@ -2017,7 +2020,7 @@ And thank you, Major Ed Dames, for being there.
 Pleasure is mine.
 
 [02:34:55] Caller 1:  
-I have a question for you, dealing with Planet X. Have you had an opportunity to talk to that Dr. James McCanney that George Noory talked with?
+I have a question for you, dealing with Planet X. Have you had an opportunity to talk to that Dr. James McCanney that George Noory talked with? He's a physicist.
 
 [02:35:07] Edward A. Dames:  
 Negative. Negative. Have not.

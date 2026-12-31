@@ -1313,10 +1313,10 @@ Yes.
 You will find that in time when the whole world is worried about non-proliferation of mass destruction weapons, you will find that in any violation of non-proliferation regime, Russian government is involved, and you will find that actually all promises made by Russian Federation government and president by himself, all these promises and obligations will be violated by the same government in case of nuclear technology transfer to Iran, Iraq, to missile technology. The same Iran, North Korea, and other countries. So in real life, promises yes, they are promises, but they are not fulfilled.
 
 [01:39:48] Art Bell:  
-All right, Stan,
+All right, Stan, I want to-
 
 [01:39:48] Stanislav Lunev:  
-I want how to deliver.
+So how to believe it?
 
 [01:39:50] Art Bell:  
 Yes, I want to ask you this. I have business dealings with some Russians. Now, I don't want you to be insulted by what I am going to ask you, but I have business dealings with some Russians who have factories in Russia, and that's all I want to say. But I have dealings with them, and what I have found is that Russian business people, as a normal part of what I believe their culture is, lie. Now they lie about small things. You would ask them, "Did you make a shipment?" and they would say yes, automatically, lie. And is that part of Russian culture?
@@ -1460,7 +1460,7 @@ And freedom fighters,
 Of course.
 
 [01:56:16] Stanislav Lunev:  
-And for me and for my associates, it wasn't very good idea to take part in training of these dangerous persons because we knew exactly what is their real nature. And I was really pleased when in 1990 I heard about special request made by former Soviet Sierstenblaz, Soviet President Mikhail Gorbachev, who requested my agency to stop training of international terrorists, and we very welcome his decision. But unfortunately, in 1991, '92, '93, and later, I get news that this training still in place. But if in time of former Soviet Union existence this training was done by political reason to establish Soviet influence in areas of this terrorist activity, just now is going for money because everything is for sale in Russia. Yes, for money because last news I heard about this once. It was about Aum Shinrikyo cult members. This Japanese cult, which used nerve gas in Tokyo subway
+And for me and for my associates, it wasn't very good idea to take part in training of these dangerous persons because we knew exactly what is their real nature. And I was really pleased when in 1990 I heard about special request made by former Soviet, first and last Soviet President Mikhail Gorbachev, who requested my agency to stop training of international terrorists, and we very welcome his decision. But unfortunately, in 1991, '92, '93, and later, I get news that this training still in place. But if in time of former Soviet Union existence this training was done by political reason to establish Soviet influence in areas of this terrorist activity, just now is going for money because everything is for sale in Russia. Yes, for money because last news I heard about this once. It was about Aum Shinrikyo cult members. This Japanese cult, which used nerve gas in Tokyo subway
 
 [01:57:47] Art Bell:  
 Yes.

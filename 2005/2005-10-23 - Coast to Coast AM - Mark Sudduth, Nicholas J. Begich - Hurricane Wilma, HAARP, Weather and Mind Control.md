@@ -149,15 +149,12 @@ All right, we're about done here, Mark. Time-wise, but very quickly, go ahead an
 This is my job. It is, and I work with some great people. Folks can visit `hurricanetrack.com`, and one of the things I want to mention real quick: if you want to see this season end to end, from A to W, I was there for almost every one of them except Cindy. We're producing a DVD that is going to be absolutely incredible, and I'm going to send you one, Art, through your good friend Paul Bowman, and folks can look that all up at `hurricanetrack.com`. We really are the science behind the reporting, and I mean, Art, you know from your storm chasing days that the science really makes the chasing and the adventure a full plate, and it really helps to round it all out.
 
 [00:20:19] Art Bell:  
-Oh, Mark, I know your streaming was cool, by the way. Paul Bowman, as you mentioned, turned me on to it, and I watched you going down the coast of Florida, headed into danger the other day. Just watched your vehicle, you know, going on down the freeway, it was pretty cool, and I could even hear you in the background. So technology has done a lot for us, and you're square in the middle of it. So Mark Sudduth, buddy, thank you very much for being here once again. As we're on the air, another yet another night when a hurricane's closing in.
-
-[00:20:56] Art Bell:  
-On the United States. Mark, thank you.
+Oh, Mark, I know your streaming was cool, by the way. Paul Bowman, as you mentioned, turned me on to it, and I watched you going down the coast of Florida, headed into danger the other day. Just watched your vehicle, you know, going on down the freeway, it was pretty cool, and I could even hear you in the background. So technology has done a lot for us, and you're square in the middle of it. So Mark Sudduth, buddy, thank you very much for being here once again. As we're on the air, another yet another night when a hurricane's closing in on the United States. Mark, thank you.
 
 [00:20:56] Mark Sudduth:  
 Thank you, Art. Appreciate it.
 
-[00:20:56] Art Bell:  
+[00:20:57] Art Bell:  
 Take care, buddy. All right. Yeah, it's uncanny. I'm beginning to feel as though I'm bringing a jinx or something to the country. But another hurricane bearing down on our coast. From the high desert. I'm Art Bell. Open lines coming right up.
 
 [00:23:36] Art Bell:  
@@ -449,7 +446,19 @@ Meet our expectations, no matter how bad they might be, and unfortunately, you k
 All right, Doctor, I'm going to remind you to stay good and close to the phone, so we have a good connection. And let's go back. Let's just spend a few minutes and talk about HAARP. A lot of people, in fact, let me go back to last hour and ask you a question. If a person now imagines or speculates that the weather is being in some way manipulated, would you classify that person as a crackpot or being out on the fringe of thinking?
 
 [00:50:24] Nicholas J. Begich:  
-Yeah, you know, I would not at all, because there's plenty in the scientific literature, and you know, there's even a couple bills, you know, pending in Congress on this whole issue of weather modification. Been around a long time. It continues to come up. It's just not one that's, you know, widely discussed, at least not in mainstream media, except on real rare occasions, you know. Yes, you know that's a problem. But you know, there's actually a treaty on weather modification and geophysical manipulation, which is things like creating tidal waves and earthquakes and those kinds of things. That goes back to the mid-'70s that we ratified back in 1977. So I mean, the idea of creating these events has been around certainly long enough.
+Yeah, you know, I would not at all, because there's plenty in the scientific literature, and you know, there's even a couple bills, you know, pending in Congress on this whole issue of weather modification. Been around a long time. It continues to come up. It's just not one that's, you know, widely discussed, at least not in mainstream media, except on real rare-
+
+[00:50:45] Art Bell:  
+Yes.
+
+[00:50:46] Nicholas J. Begich:  
+Occasions, you know, and that-
+
+[00:50:47] Art Bell:  
+Yes.
+
+[00:50:47] Nicholas J. Begich:  
+You know that's a problem. But you know, there's actually a treaty on weather modification and geophysical manipulation, which is things like creating tidal waves and earthquakes and those kinds of things. That goes back to the mid-'70s that we ratified back in 1977. So I mean, the idea of creating these events has been around certainly long enough.
 
 [00:51:06] Art Bell:  
 So there's a treaty saying that we nor others shall do such a thing. However,
@@ -494,16 +503,34 @@ How interesting is that? So when you say power it up, they're going to be aiming
 Well, you know, the original goal they wanted a an effective radiated power of 1 billion watts, and that, from what we understand, that would take the full array, which is 360 antennas. So this is getting about halfway there. You know, that's a huge amount of energy. But what's different about this is by manipulating the energy or pulsing the energy, it capitalizes on energy that's already available naturally within the environment, and then based on you know how that energy reacts with the mechanism on the ground, you can release vastly larger amounts of energy and direct that energy, and that's where the real action is. HAARP is sort of like the primer on a bullet; it's got the small amount of energy to release the much more powerful energy that's already there, and that's kind of the idea behind this weather modification and geophysical manipulation.
 
 [00:53:55] Art Bell:  
-All right, so we have the situation where most antennas, like the one you're of the radio station you're listening to right now, folks, radiate from a point and widely disperse the signals so that everybody or as many people as possible can hear it. Right. HAARP operates the other way around.
+All right, so we have the situation where most antennas, like the one you're of the radio station you're listening to right now, folks, radiate from a point and widely disperse the signals-
+
+[00:54:07] Nicholas J. Begich:  
+Right.
+
+[00:54:07] Art Bell:  
+So that everybody or as many people as possible can hear it.
+
+[00:54:11] Nicholas J. Begich:  
+Right.
+
+[00:54:11] Art Bell:  
+HAARP operates the other way around.
 
 [00:54:13] Nicholas J. Begich:  
 Right.
 
 [00:54:13] Art Bell:  
-It begins as a wide signal on the ground, narrowing down to a virtual pinpoint of incredible amounts of energy to burn a hole in the atmosphere or ionosphere or what, doctor? Now let's talk about the purpose of HAARP. The stated purpose of HAARP, and then perhaps that which is unstated but kind of known. Yeah,
+It begins as a wide signal on the ground, narrowing down to a virtual pinpoint of incredible amounts of energy to burn a hole in the atmosphere or ionosphere or what, doctor? Now let's talk about the purpose of HAARP.
+
+[00:54:32] Nicholas J. Begich:  
+Sure.
+
+[00:54:32] Art Bell:  
+The stated purpose of HAARP, and then perhaps that which is unstated but kind of known about.
 
 [00:54:38] Nicholas J. Begich:  
-Okay, that's fair enough.
+Yeah, okay, that's fair enough.
 
 [00:54:39] Art Bell:  
 All right. So what's it for? What's it supposed to be?
@@ -815,7 +842,13 @@ Slim and none, huh?
 Yeah. And but here's what shows up. You know, this is interesting. Some of the other branches of the military, occasionally in trying to justify their programs, have made reference to HAARP as you know for communications and communication disruption. There's something that shows up in the army literature. There's something that shows up on army literature dealing with weather modification, as an example. And there was a follow-on paper done by Dr. Eastlund, the inventor of the HAARP system, for the European Space Agency on knocking out the energy in tornadoes, and then also one done using HAARP systems for that, and then one done for NASA and FEMA. Interestingly enough, a few years back, for knocking out the energy in tornadoes using a laser or space-based system for accomplishing the same kind of thing by being able to manipulate heat energy as the basic mechanism behind you know how that sort of shearing action of tornadoes is created.
 
 [01:22:06] Art Bell:  
-Yes, Doctor. Well, we had the Russian boast. Now, do you think that? What do you think about that boast? I mean, they said they could create a cyclone, and that was years and years ago. Yeah, I think they could do it by satellite. Now, how do you imagine they might do something like that?
+Yes, Doctor. Well, we had the Russian boast. Now, do you think that? What do you think about that boast? I mean, they said they could create a cyclone, and that was years and years ago.
+
+[01:22:16] Nicholas J. Begich:  
+Yeah. I think they're- I-
+
+[01:22:17] Art Bell:  
+And they could do it by satellite. Now, how do you imagine they might do something like that?
 
 [01:22:22] Nicholas J. Begich:  
 Well, you know, I think they have figured out, you know, how to trigger those kinds of instabilities or create heat releases within the oceans sufficiently to generate those kinds of events.
@@ -1004,7 +1037,13 @@ Well, doctor, the last time I was in your area, last time I was in Alaska, the t
 Right, exactly right. And the ocean temperatures here, in and not in the El Niño cycles, but in the opposite periods, have actually increased in temperature in some years by 5 to 15 degrees. Which is, you know, when you talk about ocean temperature changes, they start getting real concerned when you talk about one-degree change on the average. But the averages are over the whole planet. The polar regions are where those averages are amplified, and so, you know, that's a huge change in terms of what happens here. And then, as a, you know, as the oceans are the engine for weather and jet stream flows, all of that then gets affected. And so, you know, you've got other factors that aren't even considered. We wrote some years ago, back in the late '90s, the proposal that perhaps some of the problems with the El Niño and the climate change cycle were directly related to undersea venting in volcanics. You know, because most of the world is covered by the oceans, and they've mapped in the South Pacific alone. You know, I believe it's now 1,200 volcanoes that exist under the seas, and so, you know, energy that gets released in that way is retained. 100 is absorbed in the ocean. You know, try and heat something from the surface. You know, with a flashlight. You know, I mean, the temperatures of the oceans are such that they're stratified based on temperature, so the warmer areas stay close to the surface.
 
 [01:42:06] Art Bell:  
-Doctor, the natives of your state, how are they being affected by these? These are pretty radical changes in your area. So, so what's going on with the natives in Alaska? How's it dramatically? You say?
+Doctor, the natives of your state, how are they being affected by these? These are pretty radical changes-
+
+[01:42:12] Nicholas J. Begich:  
+Dramatic-
+
+[01:42:13] Art Bell:  
+In your area. So, so what's going on with the natives in Alaska? How's it- dramatically, you say?
 
 [01:42:18] Nicholas J. Begich:  
 Yeah, we have like 60 coastal communities that are disappearing. We have one area where one of the elders recently was quoted as remembering in the last 30 years where he had about three to four miles of marshland and lakes between him and the ocean, and now he has a few feet to his door. You know, and these, this area, because of the extreme changes in climate and the opening of the oceans, really have created some pretty profound changes. When you look at the Arctic slope, they've taken images from high flying aircraft and satellite images for decades, and comparing those images showed changes in the vegetation footprint. We have bees on the North Slope. There's no word for that kind of insect up there, you know, in the native tongues, because they didn't exist. You know, I mean, we've had and are having a significant change in climate in Alaska that will have and is already having a profound effect on the rest of the planet, along with all of the Arctic regions.
@@ -1437,7 +1476,19 @@ Hey, I have a question and a follow-up if time allows.
 Okay.
 
 [02:25:36] Caller 6 (Blair):  
-Oh, by the way, one possible solution, you know, for those intent on living in hurricane zones. Earlier this month, I house sat for one week in a solar and wind powered, 2,000 cubic foot masonry dome, structurally sound for 140 to 150 mile per hour sustained winds. Right, Nick.
+Oh, by the way, one possible solution, you know, for those intent on living in hurricane zones. Earlier this month, I house sat for one week in a solar and wind powered, 2,000 cubic foot masonry dome-
+
+[02:25:49] Nicholas J. Begich:  
+Oh, yeah.
+
+[02:25:49] Caller 6 (Blair):  
+Structurally sound for 140 to 150 mile per hour-
+
+[02:25:53] Nicholas J. Begich:  
+Yeah.
+
+[02:25:53] Caller 6 (Blair):  
+Sustained winds. Right, Nick?
 
 [02:25:54] Nicholas J. Begich:  
 Very nice.
@@ -1851,7 +1902,13 @@ All right. Well, there's somebody who wants action.
 Absolutely, and you know that's part of what the Lay Foundation is being established to accomplish, and it's been put together by one of the heirs of Herman Lay, who was the founder of Lay's Potato Chips that merged with Frito and PepsiCo. So she has actually created—Dorothy Lay has created a foundation. I'm their executive director and a member of the board, to do exactly that, to make sure that we can get this information out. One of the things we'll be doing is putting together a website with our entire research bibliography, eventually loaded into it, and making that available to researchers, politicians, and media, where it might be more useful than sitting, you know, in our library just gathering dust.
 
 [02:52:10] Art Bell:  
-Excellent, doctor. Listen, we're out of time. Okay, we'll do it again. The number, the number to order the DVD. Of course, we'll do it again. Number to order the DVD is 888-690-1277, mind control. That's what it's about. 888-690-1277. Correct, doctor?
+Excellent, doctor. Listen, we're out of time.
+
+[02:52:12] Nicholas J. Begich:  
+Okay, we'll do this again.
+
+[02:52:13] Art Bell:  
+The number, the number to order the DVD. Of course, we'll do it again. Number to order the DVD is 888-690-1277, mind control. That's what it's about. 888-690-1277. Correct, doctor?
 
 [02:52:27] Nicholas J. Begich:  
 That's it.

@@ -116,7 +116,13 @@ But that's the freaky thing about being out there in the desert. You can't reall
 Yes.
 
 [00:19:28] Sean David Morton:  
-You know the whole gang, you know the whole motley crew, but this was when the craft actually literally almost you know flew very, very low, almost hit the car that we were in on a very rainy night, and we ran after this thing in the desert, and it made a high pitched. It sounded like that. It had a bass tone like that, but it also made a high pitched trilling sound, like a singing sound, almost like a Tibetan singing bowl, kind of a wow. Very very interesting. Now it's and the only reason I wanted to get into this also is that I have it on very good authority that, you know, the aircraft is now that the air force is now testing aircraft that are capable of Mach 50, which of course is 50 times the speed of sound, anywhere between you know about 38,000 miles per hour, actually 38,500 miles per hour, and that's three times around the world in about two hours. Now, three of the unacknowledged aircraft, and this is the stuff that has been coming out even in Popular Science magazine and Popular Mechanics, are of course the Aurora, which everybody has heard about.
+You know the whole gang, you know the whole motley crew, but this was when the craft actually literally almost you know flew very, very low, almost hit the car that we were in on a very rainy night, and we ran after this thing in the desert, and it made a high pitched. It sounded like that. It had a bass tone like that, but it also made a high pitched trilling sound, like a singing sound, almost like a Tibetan singing bowl, kind of a wow. Very very interesting. Now it's and the only reason I wanted to get into this also is that I have it on very good authority that, you know, the aircraft is now that the air force is now testing aircraft that are capable of Mach 50, which of course is 50 times the speed of sound.
+
+[00:20:09] Art Bell:  
+Yeah.
+
+[00:20:09] Sean David Morton:  
+Anywhere between you know about 38,000 miles per hour, actually 38,500 miles per hour, and that's three times around the world in about two hours. Now, three of the unacknowledged aircraft, and this is the stuff that has been coming out even in Popular Science magazine and Popular Mechanics, are of course the Aurora, which everybody has heard about.
 
 [00:20:28] Art Bell:  
 Sure.
@@ -338,19 +344,25 @@ Yeah, it simulates death. It simulates a deathlike state.
 But again, my question is, and I wonder if you have any answer to it at all. What would be the possible motivation for this?
 
 [01:08:29] Sean David Morton:  
-Well, that McVeigh toed the that number one, they needed a patsy. Number two, they needed a lone gunman, an Oswald, if you will. Number three, he toed the government line, even lying all the way down the line. There were certain things that he said, and even his first attorney, the first man who represented him, a guy named I think it was Stephen Taylor, is the gentleman's name. The man who first represented him said that McVeigh is lying, that he's either protecting a large conspiracy or another group of people, but that I am not going to that that McVeigh complex series of lies. That these series of lies make no sense in the face of the actual physical evidence. For example, two bombs within the building, the actual seismic footprint that was reported by.
+Well, that McVeigh toed the that number one, they needed a patsy. Number two, they needed a lone gunman, an Oswald, if you will. Number three, he toed the government line, even lying all the way down the line. There were certain things that he said, and even his first attorney, the first man who represented him, a guy named I think it was Stephen Taylor, is the gentleman's name. The man who first represented him said that McVeigh is lying, that he's either protecting a large conspiracy or another group of people, but that I am not going to that that McVeigh complex series of lies. That these series of lies make no sense in the face of the actual physical evidence. For example, two bombs within the building, the actual seismic footprint that was reported by-
 
 [01:09:13] Art Bell:  
-Oh yeah, I'm sure everybody's heard all the-
+Oh yeah, I'm sure everybody's heard all the weirdness about it.
 
 [01:09:15] Sean David Morton:  
-No, like I said, I don't want to get into this whole thing because it's a whole nother.
+You know, like I said, I don't want to get into this whole thing because-
+
+[01:09:17] Art Bell:  
+Yeah, fine, we won't. And-
+
+[01:09:18] Sean David Morton:  
+It opens up the entire deal.
 
 [01:09:20] Art Bell:  
-Yeah, fine, we won't.
+Really weird.
 
 [01:09:20] Sean David Morton:  
-That's the entire deal. Really weird. The odd thing about it was that I talked about. I was told by an intelligence agent that his death would be faked. That it would be kind of an elaborate hoax. That his body would be cremated. There would be mysterious things around this. And lo and behold, all of these kind of bizarre and unusual things did happen around his death, including the decoy limousine, the yellow texture to his skin, a reporter actually reporting he was still breathing after he's supposed to be dead. Nobody really checking the body. No family members actually showing up at his funeral. And this is even stranger. Two weeks before he, actually a month before he died, Weekly World News, you know that does the Bat Boy and all that, actually ran a morgue photo of Timothy McVeigh. Not obviously going to press before they had actually put Timothy McVeigh's execution back a month.
+The odd thing about it was that I talked about. I was told by an intelligence agent that his death would be faked. That it would be kind of an elaborate hoax. That his body would be cremated. There would be mysterious things around this. And lo and behold, all of these kind of bizarre and unusual things did happen around his death, including the decoy limousine, the yellow texture to his skin, a reporter actually reporting he was still breathing after he's supposed to be dead. Nobody really checking the body. No family members actually showing up at his funeral. And this is even stranger. Two weeks before he, actually a month before he died, Weekly World News, you know that does the Bat Boy and all that, actually ran a morgue photo of Timothy McVeigh. Not obviously going to press before they had actually put Timothy McVeigh's execution back a month.
 
 [01:10:06] Art Bell:  
 Now that one is strange.

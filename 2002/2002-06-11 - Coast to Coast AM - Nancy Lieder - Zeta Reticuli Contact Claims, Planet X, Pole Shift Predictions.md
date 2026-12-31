@@ -575,13 +575,13 @@ Well, I've known them for a long, long time, and I'm sure. I don't know if you b
 I actually lean toward reincarnation.
 
 [00:49:38] Nancy Lieder:  
-Do you lean?
+Do you? Great!
 
 [00:49:39] Art Bell:  
 Lean toward would be the phrase.
 
 [00:49:40] Nancy Lieder:  
-Yeah, yeah, because the first time that I was encountered in this body, I was a little girl of about eight years old, and I met them down in the woods, and they were just the little ones. The Zetas come in various. They had actually about 127 different varieties of them, and this was the little ones, about three and a half feet tall, and they leaned out behind the trees and like deer or rabbits that you might encounter in the woods, and they kept saying to me, well telepathically they kept communicating, which is how they communicate to contactees.
+Yeah. Yeah. Yeah, because the first time that I was encountered in this body, I was a little girl of about eight years old, and I met them down in the woods, and they were just the little ones. The Zetas come in various. They had actually about 127 different varieties of them, and this was the little ones, about three and a half feet tall, and they leaned out behind the trees and like deer or rabbits that you might encounter in the woods, and they kept saying to me, well telepathically they kept communicating, which is how they communicate to contactees.
 
 [00:50:11] Art Bell:  
 Yes.
@@ -848,16 +848,22 @@ Well, I know you know Zecharia Sitchin.
 Oh yes.
 
 [01:11:33] Art Bell:  
-Okay. Well, I do too, and I've interviewed him many, many times, and I understand exactly what he's saying about Nibiru and what our role was. Do you buy into that that we were at one time gold mining slaves and we were created to mine gold? That's what Zecharia.
+Okay. Well, I do too, and I've interviewed him many, many times, and I understand exactly what he's saying about Nibiru and what our role was. Do you buy into that that we were at one time gold mining slaves and we were created to mine gold? That's what Zecharia said, isn't it?
 
 [01:11:52] Nancy Lieder:  
 Partially true, gold mining slaves, yes, but the Zetas have said that the Nibiruans who were actually at least 50% larger and stronger than us, because their planet is 23 times the mass, and therefore they the surface gravity pressure is about 1.6 or something like that.
 
 [01:12:11] Art Bell:  
-So they'd have to be big
+So they'd have to be big by our standards.
 
 [01:12:12] Nancy Lieder:  
-Bioreactors. They were bigger, and they were running mining operations, but they did not genetically engineer us. They bragged that what Sitchin is picking up is their bragging.
+They were bigger.
+
+[01:12:14] Art Bell:  
+Yep.
+
+[01:12:14] Nancy Lieder:  
+And they were running mining operations, but they did not genetically engineer us. They bragged that what Sitchin is picking up is their bragging.
 
 [01:12:23] Art Bell:  
 They're bragging.
@@ -1658,10 +1664,10 @@ Yes, are you there?
 Hello.
 
 [02:07:21] Art Bell:  
-Yes, you are there.
+Yes, you are there. Hallelujah!
 
-[02:07:23] Caller 5 (David):  
-Hallelujah. How you doing?
+[02:07:24] Caller 5 (David):  
+How you doing?
 
 [02:07:25] Art Bell:  
 We're doing.
@@ -2033,7 +2039,7 @@ Yes, right, but and the difference the zetas have explained is that everything w
 Well, your comments, a lot of them, especially the comment regarding people changing from one existence to another
 
 [02:27:46] Art Bell:  
-Reincarnating,
+Reincarnating, I think she said, yeah.
 
 [02:27:47] Caller 8 (Jim):  
 Reincarnating. You see, this here is what for the Bible refers to doctrines of demons, because if you reincarnate and go from one status to another, the same as they teach in the Hindu and all the other religions, then you have absolutely no need for a savior, because the savior come to save and seek the lost from death.

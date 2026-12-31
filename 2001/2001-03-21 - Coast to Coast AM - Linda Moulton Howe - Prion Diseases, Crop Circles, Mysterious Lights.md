@@ -359,10 +359,22 @@ And we're just waiting for something like that to happen here.
 Well, here we've got our own little worries right now. Foot and mouth, no doubt, will make its appearance in the appropriate moment. But mad cow disease, which is really, really, really serious, might be in Vermont. You know they've confiscated all these sheep. They're going to test them. They're going to kill them. But if it's here, we've got a real problem.
 
 [00:32:26] Caller 5:  
-That seems pretty nasty. I'm glad there's somebody out there to tell us about it. And then we haven't had any of our bell around here.
+That seems pretty nasty.
+
+[00:32:28] Art Bell:  
+Mm-hmm.
+
+[00:32:28] Caller 5:  
+And I'm glad there's somebody out there to tell us about it. And then we haven't had any of Art Bell around here.
 
 [00:32:34] Art Bell:  
-I'm sure you just love hearing about it. Well, what great shape we're in! You know, you think about this. Just a few months ago, the market was riding high. We didn't have a care in the world. We had a giant surplus, and we're all fighting about what to do with the excess money. I mean, everything was hunky dory, just spiffy in the U.S. And now we have disaster coming from every corner. Interesting year so far, I'd say.
+I'm sure you just love hearing about it. Well,
+
+[00:32:37] Caller 5:  
+Oh!
+
+[00:32:37] Art Bell:  
+What great shape we're in! You know, you think about this. Just a few months ago, the market was riding high. We didn't have a care in the world. We had a giant surplus, and we're all fighting about what to do with the excess money. I mean, everything was hunky dory, just spiffy in the U.S. And now we have disaster coming from every corner. Interesting year so far, I'd say.
 
 [00:32:59] Caller 5:  
 So far, yeah, I just can't wait to see what happens.
@@ -377,7 +389,13 @@ Hi.
 Hi, how are you?
 
 [00:33:15] Caller 6 (Annie):  
-I'm doing okay. It's a beautiful afternoon. We've got partly cloudy skies, but beautiful blue behind it, and it's clear to see the ocean. Is it? And temperatures, what about 84, 85 degrees?
+I'm doing okay. It's a beautiful afternoon. We've got partly cloudy skies, but beautiful blue behind it, and it's clear to see the ocean.
+
+[00:33:25] Art Bell:  
+Is it?
+
+[00:33:25] Caller 6 (Annie):  
+And temperature's what, about 84, 85 degrees?
 
 [00:33:29] Art Bell:  
 Can you see the ocean from anywhere in Guam?
@@ -506,7 +524,7 @@ Well, listen. Thank you very much for the call.
 Well, it was my pleasure. Thank you.
 
 [00:38:58] Art Bell:  
-Take care. All right. All right, mom. We actually did it. All right. Well, then obviously they can't make it through on the 800 line. I had a feeling, and she even paid for her own call there too. I just, I had a feeling that perhaps that wasn't going to work. The phone company, of course, said it'll work. Don't worry. They can call on the international line. Wrong. Way wrong. I knew that you wouldn't be able to. But now I do know that you're out there, Guam. So check us out at night. We do News Talk K57 runs it delayed broadcast at night. This program, because of the nature of the material, belongs at night. It's nighttime is a far better time to do this kind of material because, frankly, people have more time to contemplate the esoteric than they would during the day. During the day, you're busy. Telephones are ringing. Red phones are ringing. All kinds of things are happening in the military, as a matter of fact, and most of you are pretty busy. But there's also one other advantage on Guam, and that is that a lot of people are in the military, and being in the military, a lot of them are on the third shift. So, if you're new to the program, welcome. If you're a third shift worker, what are you doing awake now? Anyway, excellent. I feel so much better now. We've got Guam coming up in a moment. Linda Moulton Howe. All's in the house. We'll be right back.
+Take care. All right. All right, Guam! We actually did it. All right. Well, then obviously they can't make it through on the 800 line. I had a feeling, and she even paid for her own call there too. I just, I had a feeling that perhaps that wasn't going to work. The phone company, of course, said it'll work. Don't worry. They can call on the international line. Wrong. Way wrong. I knew that you wouldn't be able to. But now I do know that you're out there, Guam. So check us out at night. We do News Talk K57 runs it delayed broadcast at night. This program, because of the nature of the material, belongs at night. It's nighttime is a far better time to do this kind of material because, frankly, people have more time to contemplate the esoteric than they would during the day. During the day, you're busy. Telephones are ringing. Red phones are ringing. All kinds of things are happening in the military, as a matter of fact, and most of you are pretty busy. But there's also one other advantage on Guam, and that is that a lot of people are in the military, and being in the military, a lot of them are on the third shift. So, if you're new to the program, welcome. If you're a third shift worker, what are you doing awake now? Anyway, excellent. I feel so much better now. We've got Guam. Coming up in a moment, Linda Moulton Howe. All's in the house. We'll be right back.
 
 [00:41:41] Maggie (recording):  
 Wanna take a ride?
@@ -1100,7 +1118,7 @@ And these fields have had probably as much or more crop formation activity as an
 Yes.
 
 [02:03:17] Linda Moulton Howe:  
-And if there is fog, you're in a black that is just so black, which is going to make even more startling. What I'm telling you, they a hole opened up in the sky, almost as if you were in an observatory, and we could see clear stars through this circle hole above us. But everything else in all directions was pitch black. And I pick up the StarScope infrared, and I'm looking now toward West Stowell, and it's across the East Field and across all of these crops. And remember, there had been flash floods that day, and all of the any roads, any of the rural roads, there was one that went in between the fields, going out maybe about one-
+And if there is fog, you're in a black that is just so black, which is going to make even more startling. What I'm telling you, they a hole opened up in the sky, almost as if you were in an observatory, and we could see clear stars through this circle hole above us. But everything else in all directions was pitch black. And I pick up the StarScope infrared, and I'm looking now toward West Stowell, and it's across the East Field and across all of these crops. And remember, there had been flash floods that day, and all of the any roads, any of the rural roads, there was one that went in between the fields, going out maybe three-
 
 [02:04:07] Art Bell:  
 About one minute, Linda.

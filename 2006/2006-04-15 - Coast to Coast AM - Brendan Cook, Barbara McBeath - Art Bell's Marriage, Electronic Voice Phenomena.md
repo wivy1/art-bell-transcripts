@@ -1123,13 +1123,13 @@ It's this is what we've done. This is what we've recorded. You know, if you're i
 Has it changed the way you view life and death and the afterlife and your religions and that kind of thing?
 
 [01:05:59] Brendan Cook:  
-I wouldn't say religion. I mean, it definitely changes the way you think because all of a sudden you realize, well, there is something else. There's something else out there. As far as religion goes, I mean, I haven't heard enough, especially regarding EVP, that would justify me saying, well, you know, there is whatever religion out there. I mean, I certainly haven't heard any voices referring to Jesus or you know, Muhammad.
+I wouldn't say religion. I mean, it definitely changes the way you think because all of a sudden you realize, well, there is something else. There's something else out there. As far as religion goes, I mean, I haven't heard enough, especially regarding EVP, that would justify me saying, well, you know, there is whatever religion out there. I mean, I certainly haven't heard any voices referring to Jesus or, you know, Muhammad, anything like that.
 
 [01:06:25] Art Bell:  
 That's you know, that's kind of a shock to me.
 
 [01:06:29] Brendan Cook:  
-Isn't?
+Is it?
 
 [01:06:29] Art Bell:  
 Yeah, it is. I would expect, yes, references to Jesus or I don't know, Muhammad or whatever anybody's belief, wherever it takes them. I just would expect that from the other side, but...
@@ -1350,11 +1350,8 @@ Yes.
 [01:17:00] Art Bell:  
 Utah. All right. So typically, how far might you travel?
 
-[01:17:05] Barbara McBeath:  
-Oh
-
 [01:17:05] Brendan Cook:  
-Well -
+Oh, well -
 
 [01:17:06] Barbara McBeath:  
 We've gone up into Montana. We've gone up into Wyoming,

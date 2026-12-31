@@ -881,7 +881,7 @@ For Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 70
 And my guest is Dr. Ronald Klatz, recognized as the world's leading authority on the science of anti-aging. He says make it another 20 or 30 years, and we may get to the point where we can make you virtually immortal. And that's what we've been talking about. And before we leave that, I do have a couple of other questions, and then we're going to talk about cloning.              All right, back now to Dr. Ronald Klatz near Chicago, an interesting place lately for science and medicine. Dr. Somebody rightly faxes me and says, "Look, before you leave, the whole concept of stopping aging and immortality, you've got one area you've really got to cover, and that is we've got to make it through the next 20 or 30 years to get to that point, and so it's important to ask you what vitamins we should be taking, what type and quantity of minerals we should be taking, what kind of quality of hormones, quantities like DHEA, aspirin. In other words, Doctor, what can we do to get through the next 20 or 30 years necessary to get to this wonderful genetic explosion of immortality?
 
 [01:24:26] Ronald Klatz:  
-Okay, all right, you ready?
+Okay, Art, you ready?
 
 [01:24:28] Art Bell:  
 Sure.
@@ -1094,7 +1094,7 @@ And that may well result in a lung cancer, for example. Now, when this person's 
 That is quite probably true.
 
 [01:35:23] Art Bell:  
-All right.
+I thought so.
 
 [01:35:24] Ronald Klatz:  
 There is, you know, it comes down to again, it's you've got to be careful what you read and who you believe. And there is certainly a lobby by the smoking industry on behalf of smokers, but there's a much stronger lobby against cigarette smoking. And you can tell that simply by the tilt and the spin of the media that's out there. I'm not defending cigarette smoking. I don't encourage anyone to smoke, but I am certainly in favor of honesty and scientific truth. And maybe the risks have been overstated to some extent.
@@ -1298,10 +1298,16 @@ How are you doing?
 Well, biologically, you know, chronologically, I'm 42 years old, and when I test myself biologically, I test out at 34 years of age.
 
 [01:55:28] Art Bell:  
-How do you?
+How do you test-
 
 [01:55:29] Ronald Klatz:  
-And that's not unusual, by the way. I am no great specimen. I am no Olympic athlete.
+And that's not unusual, by the way.
+
+[01:55:31] Art Bell:  
+Yeah.
+
+[01:55:31] Ronald Klatz:  
+I am no great specimen. I am no Olympic athlete.
 
 [01:55:35] Art Bell:  
 How do you test that?
@@ -1478,10 +1484,10 @@ And anyway, from the right with the right DNA, you could take that DNA and repla
 Grow an exact duplicate, an exact copy, at least a genetically exact copy, wouldn't have your thoughts or your feelings or your memories, but it would be a genetically identical version to you.
 
 [02:05:30] Art Bell:  
-I read a story the other day about some scientists some time ago, who managed to take the head off one monkey, and put it on another monkey, and the monkey doctor lived, and the monkey was responsive to sounds and things around it, just like it was a normal monkey. Now I don't.
+I read a story the other day about some scientists some time ago, who managed to take the head off one monkey, and put it on another monkey, and the monkey, Doctor, lived, and the monkey was responsive to sounds and things around it, just like it was a normal monkey. Now I don't know-
 
 [02:05:52] Ronald Klatz:  
-That was Dr. White from the Cleveland Clinic. He was one of the speakers at our last conference on anti-aging medicine in December.
+That was Dr. Smith from the Cleveland Clinic. He was one of the speakers at our last conference on anti-aging medicine in December.
 
 [02:06:00] Art Bell:  
 Yes, he was, and so he really did do that?
@@ -1610,7 +1616,13 @@ Well, the brain is a very interesting organ, and we're just beginning to fathom 
 With regard to longevity,
 
 [02:17:09] Ronald Klatz:  
-The brain probably has, under optimal conditions, has a lifespan well in excess of 120. Well, we know it has a life expectancy well in excess of 120 years.
+The brain probably has, under optimal conditions-
+
+[02:17:13] Art Bell:  
+Right.
+
+[02:17:14] Ronald Klatz:  
+Has a lifespan well in excess of 120. Well, we know it has a life expectancy well in excess of 120 years.
 
 [02:17:20] Art Bell:  
 Sure, we do.
@@ -2531,10 +2543,16 @@ Something that makes him Elvis. Well.
 Are you sure?
 
 [03:15:05] Ronald Klatz:  
-Well, no, I'm not sure. Except that I had a very, very beloved pet. I had a fantastic Airedale. It was probably the best dog in the world. And when he passed on, I went out and I looked for a replacement, and there was no replacement for Lex, despite the fact that I was able to find as close to a clone as I guess you can get, because I went to the breeder and I, you know, and the bloodlines are very well established. And I saw a bunch of little Lex puppies that were similar and looked awfully a lot like my dog Lex, but they lacked the personality.
+Well, no, I'm not sure. Except that I had a very, very beloved pet. I had a fantastic Airedale. It was probably the best dog in the world. And when he passed on, I went out and I looked for a replacement, and there was no replacement for Lex, despite the fact that I was able to find as close to a clone as I guess you can get, because I went to the breeder and I, you know, and the bloodlines are very well established. And I saw a bunch of little Lex puppies that were similar and looked awfully a lot like my dog Lex.
 
-[03:15:41] Art Bell:  
-They lacked that quintessential ingredient, and I think that developed, but they were not identical genetic clones.
+[03:15:40] Art Bell:  
+Right.
+
+[03:15:40] Ronald Klatz:  
+But they lacked the personality. They lacked that quintessential ingredient, and I think that develops-
+
+[03:15:45] Art Bell:  
+But they were not identical genetic clones.
 
 [03:15:49] Ronald Klatz:  
 They were very close, very close, but not quite identical. But for all intents and purposes, they looked the same.
@@ -2738,10 +2756,16 @@ When they take it, he says you will see a spike in the I believe white cells the
 I all I can say is that the proof is in the pudding, and people are living longer with AIDS now, so we're doing something right. I am not a virologist, and I do not treat AIDS patients myself, so I can't speak from firsthand experience. Other than to comment on the cocktail, and that's self evident.
 
 [03:26:10] Art Bell:  
-All right, wildcard line, you're on the air with Dr. Ronald Klatz. Hello, Hello. Yes, you're on the air, sir. Where are you?
+All right, wildcard line, you're on the air with Dr. Ronald Klatz. Hello?
+
+[03:26:15] Caller 13 (Jeff):  
+Hello.
+
+[03:26:16] Art Bell:  
+Yes, you're on the air, sir. Where are you?
 
 [03:26:17] Caller 13 (Jeff):  
-In Utah.
+Dubuque, Iowa.
 
 [03:26:18] Art Bell:  
 Okay.

@@ -416,7 +416,13 @@ We all did. But I had the body. It seemed like the most harrowing thing of the t
 Finally, finally, what a cape! By the way, during that October, I was performing three shows a night at Busch Gardens, and I talked to hundreds and hundreds of people from Florida. And I'm still convinced that had the count been more accurate and thorough, that I would have been wrong, and that Gore would have won. Well, that's only history now; it's gone. So finally, when it was all over, and Stern opened the safe, and I had predicted Bush, but I also said, with the disclaimer that this does not involve the money, I also said that Bush would carry 31 states, and if I was wrong, it would be by one. And he carried 30 states. But, Art, hear this: never again will I get involved in a political thing like this. Why? Because look at the nightmare of 38 days. No more.
 
 [00:32:31] Art Bell:  
-Yeah. Well, that was of course that's now part of history. It was an amazing time that America came through actually very well, as you found out.
+Yeah. Well, that was of course that's now part of history. It was an amazing
+
+[00:32:36] The Amazing Kreskin:  
+Yeah.
+
+[00:32:37] Art Bell:  
+Time that America came through actually very well, as you look back on that.
 
 [00:32:41] The Amazing Kreskin:  
 Yes, that was the interesting thing. Unlike other countries of the world who would have handled this, if we look at history with riots and everything else.
@@ -731,10 +737,10 @@ I have a feeling that they were after me to keep me detained for a long period o
 Yeah, you told me the one thing you told me before we went on the air, and then I said, "Don't you do it? I want to hear all this on the air. I don't want to hear it now." You said you got shanked.
 
 [00:52:58] Gabriel:  
-Yeah, I got shanked in the knee. Yeah, they got
+Yeah, I got shanked in the knee. Yeah, they did a num-
 
-[00:53:01] Art Bell:  
-Shanked in the knee.
+[00:53:00] Art Bell:  
+You got shanked in the knee?
 
 [00:53:02] Gabriel:  
 Yeah, yeah, right on the side of the knee, right near the patella.
@@ -968,13 +974,25 @@ Let's say somebody's in jail in Peru.
 Okay.
 
 [01:00:12] Art Bell:  
-And I don't care whether it's a righteous bust or a non-righteous bust. Now, by the way, do you care? In other words, if they're kidnapped by some corrupt person or they went down there and they hit,
+And I don't care whether it's a righteous bust or a non-righteous bust. Now, by the way, do you care?
 
-[01:00:24] Gabriel:  
+[01:00:18] Gabriel:  
+Um...
+
+[01:00:19] Art Bell:  
+In other words, if they're-
+
+[01:00:20] Gabriel:  
 I'll tell you what.
 
-[01:00:25] Art Bell:  
-Let's say they went down there and hit a bank in Peru. Hit a bank in Peru and they're in jail for bank robbery.
+[01:00:21] Art Bell:  
+Kidnapped by some corrupt person or-
+
+[01:00:22] Gabriel:  
+There are certain things that I don't involve myself-
+
+[01:00:23] Art Bell:  
+Or they went down there and they hit- Let's say they went down there and hit a bank in Peru. Hit a bank in Peru and they're in jail for bank robbery.
 
 [01:00:31] Gabriel:  
 Why did they hit the bank?
@@ -1694,7 +1712,7 @@ Yeah, but never take a knife to a gunfight.
 Ah, you just said the grandest words of all time. That's why at this particular moment I could be in deficit. They ransacked where I live. They ransacked it.
 
 [01:26:22] Art Bell:  
-So they okay. So
+So they- Okay, wait. So-
 
 [01:26:23] Gabriel:  
 Yeah, you didn't get into that part.
@@ -2498,10 +2516,16 @@ Right.
 You can, let's say, you got to go to Cuba. You might come from Florida.
 
 [02:01:26] Art Bell:  
-Right. It's only 90 miles.
+Right.
 
-[02:01:29] Gabriel:  
-Yeah, that can be done without difficulty. You come in through a scenario that would give you the availability of having that cover and concealment come in through the sky, high altitude, low entry.
+[02:01:27] Gabriel:  
+It's only 90 miles.
+
+[02:01:30] Art Bell:  
+Yeah.
+
+[02:01:31] Gabriel:  
+That can be done without difficulty. You come in through a scenario that would give you the availability of having that cover and concealment come in through the sky, high altitude, low entry.
 
 [02:01:49] Art Bell:  
 How really good or bad is the security in most countries? I mean, I obviously-
@@ -2854,8 +2878,14 @@ I was thinking, look at this. This guy, apparently, he knows what he's doing. He
 [02:17:59] Art Bell:  
 Don't you put me in the middle of this.
 
-[02:18:00] Caller 1 (Rob):  
-That's true patriotism. How popular you'd be, Art, if we could get Bin Laden's head in a jar. You know, then we could put it in the. When anybody walks in the Pentagon, they'll see it, and you'll be, you know, us, the listeners of Art Bell. We paid this guy to get Bin Laden. It would be great.
+[02:18:01] Caller 1 (Rob):  
+Hey, come on!
+
+[02:18:01] Gabriel:  
+I'll tell you what, that's true patriotism.
+
+[02:18:02] Caller 1 (Rob):  
+Imagine how popular you'd be, Art, if we could get Bin Laden's head in a jar. You know, then we could put it in the. When anybody walks in the Pentagon, they'll see it, and you'll be, you know, us, the listeners of Art Bell. We paid this guy to get Bin Laden. It would be great.
 
 [02:18:15] Art Bell:  
 Oh yeah.
@@ -3251,7 +3281,7 @@ Whoever they are, they know where you are. And if they want you again, and they 
 Come and get me.
 
 [02:30:12] Art Bell:  
-Come and get you. You're not. In other words,
+Come and get you? You're not afr- In other words,
 
 [02:30:16] Gabriel:  
 Why should I be afraid?

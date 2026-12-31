@@ -311,13 +311,25 @@ Without picking up a gun and going and shooting somebody, you mean?
 Picking up the gun and going after him. You know.
 
 [00:24:20] Art Bell:  
-Oh, I do know. Believe me, I do know. And then the reference to feeling better that people have interpreted. I think I did as maybe you were going through this, went back, knock back fifth of gin or booze.
+Oh, I do know. Believe me, I do know. And then the reference to feeling better that people have interpreted. I think I did as maybe you were going through this, went back, knock back fifth of gin or-
 
 [00:24:38] Gordon Lightfoot:  
-Yeah, yeah. I had a tussle with that too, but I got that one covered by 1982. But it was starting to catch up with me. I think at that point.
+It's booze.
+
+[00:24:38] Art Bell:  
+Booze, yeah.
+
+[00:24:39] Gordon Lightfoot:  
+Yeah. I had a tussle with that too, but I got that one covered by 1982. But it was starting to catch up with me. I think at that point.
 
 [00:24:49] Art Bell:  
-Well, you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head. Yeah, is that right?
+Well, you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head.
+
+[00:25:00] Gordon Lightfoot:  
+Yeah.
+
+[00:25:01] Art Bell:  
+Is that right?
 
 [00:25:02] Gordon Lightfoot:  
 Oh yeah.
@@ -1281,16 +1293,28 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 My sweet Lord, indeed. Good morning, everybody. Paul Stonehill is here. He's an immigrant from the former Soviet Union, certifomer anyway. And we're talking about ufology and a lot more. And if you have any questions at all for Paul, we're going to open the lines and let you have at it. I've done that for about two hours and I can keep doing it, but I'm going to turn it over to you and we'll see what you have to say coming up next. All right, we are about to go to the phones with Paul Stonehill, but here's something that somebody wrote for Paul to comment on. It just says, I wonder if, in order for us humans to communicate with UFOs, we would all have to accept and believe in them. And if that is the case, the people in power would not want to ever openly admit UFOs exist because if they did that, mankind would accept UFOs as real and communicate with them. It would begin. The communication would begin, and they, meaning the government, might lose their power. Kind of makes sense because, aside from the government, those who stand to lose the most would be, oh, for example, the church. And these are the very same people that seem to irrationally deny they exist. Looks like we're stuck unless those who do believe manage to steal one or get one and plop it down on the steps of the Capitol at Washington, D.C. What do you think, Paul?
 
 [01:58:02] Paul Stonehill:  
-Well, it's quite possible. I think it's quite possible. And whatever the government know, you know, whatever information they drill out, I think hundreds more is being kept away from us. And they just don't trust us.
+Well, it's quite possible. I think it's quite possible. And whatever the governments know, you know, whatever information they dole out, I think hundreds more is being kept away from us. And they just don't trust us.
 
 [01:58:18] Art Bell:  
 They don't trust us.
 
-[01:58:18] Paul Stonehill:  
-But we have to trust them.
+[01:58:20] Paul Stonehill:  
+They don't trust- But we have to trust them.
 
-[01:58:20] Art Bell:  
-Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first-time caller line. You're on the air with Paul Stonehill. Where are you, please?
+[01:58:24] Art Bell:  
+Well-
+
+[01:58:25] Paul Stonehill:  
+You know.
+
+[01:58:26] Art Bell:  
+I don't know about you. I don't trust them-
+
+[01:58:28] Paul Stonehill:  
+I know.
+
+[01:58:28] Art Bell:  
+As far as I can throw them. All right, first-time caller line. You're on the air with Paul Stonehill. Where are you, please?
 
 [01:58:33] Caller 1 (Paul):  
 Art. My name is Paul. I'm from Pomona.
@@ -1605,10 +1629,10 @@ Yeah, I think yeah. Whatever was available, I believe I had seen once. And I hav
 Yes.
 
 [02:14:02] Paul Stonehill:  
-As a scientist, he gave me a picture of the Soviet Buran shuttle, and when it was being loaded, I guess aboard one of the aircraft, it you know they took pictures of the whole scene, and when they developed it, they found out black balls flying, like a spheres flying around.
+As a scientist, he gave me a picture of the Soviet Buran shuttle, and when it was being loaded, I guess aboard one of the aircraft, it you know they took pictures of the whole scene, and when they developed it, they found out black balls flying, black spheres flying around.
 
 [02:14:21] Art Bell:  
-Oh, a black sphere is flying around, did you say?
+Oh, black spheres flying around, did you say?
 
 [02:14:22] Paul Stonehill:  
 Yeah. Yeah.

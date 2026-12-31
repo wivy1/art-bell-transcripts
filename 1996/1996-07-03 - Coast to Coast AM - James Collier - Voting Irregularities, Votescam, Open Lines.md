@@ -137,7 +137,7 @@ Well, I still don't understand what you're saying went on. In other words, I und
 No, the reporting was 100% correct. And what went on-
 
 [00:13:42] Art Bell:  
-Well, for what they were looking at, which was not a representative sample, that's what you said, right?
+Well, for what they were looking at, which was not a representative sample, that's what you've said, right?
 
 [00:13:47] James Collier:  
 Right. They had nothing. They had absolutely no input. Zero.
@@ -1035,13 +1035,13 @@ Right. She's the election supervisor.
 Yeah. Yeah. Of course, the problem is the federal courts are pretty corrupt, and they'll do everything they can to throw it out. And the only way we're going to get that suit on is if we get a lot of public opinion, if we get a lot of discussion on the radio and on the TV and the newspapers and so forth, to where the courts realize it's a hot potato and they don't try to throw it out.
 
 [01:03:56] James Collier:  
-Well, it's growing. That this show today is a water watershed show.
+Well, it's growing. That this show today is a watershed show.
 
 [01:04:01] Art Bell:  
-Wildcard line, you're on the air with James Collier. Hi,
+Mm-hmm. Wildcard line, you're on the air with James Collier. Hi.
 
 [01:04:05] Caller 3 (Elizabeth):  
-Mr. Collier. This is Elizabeth in Vancouver, and I just wanted to corroborate your thesis, your premise. I ran a couple of campaigns for a very ethical conservative Republican woman who campaigned on her intention to do an audit, in your words, to find out how much had been stolen by the guys who had been there ahead of her. If you know what I mean.
+Hi, Mr. Collier. This is Elizabeth in Vancouver, and I just wanted to corroborate your thesis, your premise. I ran a couple of campaigns for a very ethical conservative Republican woman who campaigned on her intention to do an audit, in your words, to find out how much had been stolen by the guys who had been there ahead of her. If you know what I mean.
 
 [01:04:25] James Collier:  
 Yes.

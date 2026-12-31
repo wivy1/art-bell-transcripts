@@ -347,10 +347,16 @@ Well, we live in an era where the almighty dollar has become even more almighty,
 Well, there are, of course, there's a core of people that think Mr. Tito is not particularly welcome there from our point of view because of the possibility. Of course, you get a great view up there, and were you to see something, you might not be as controllable as a trained astronaut or cosmonaut, for that matter. Just a thought.
 
 [00:55:10] Steven M. Greer:  
-Well, of course, I mean there are a lot of technical issues there. I know as an emergency doctor, you know, we- when we're doing something that's a high-risk emergency procedure, you don't want anyone around that could possibly do something that could make that go bad. So you know, there are a lot of my- you know, my uncle was the designer, the senior project engineer, I should say, for the lunar module, and there were, you know, I can't imagine that they would have wanted someone not really well trained to have been involved with that operation. Apparently, this particular thing, he seems to have been briefed adequately.
+Well, of course, I mean there are a lot of technical issues there. I know as an emergency doctor, you know, we- when we're doing something that's a high-risk emergency procedure, you don't want anyone around that could possibly do something that could make that go bad. So you know, there are a lot of my- you know, my uncle was the designer, the senior project engineer, I should say, for the lunar module, and there were, you know, I can't imagine that they would have wanted someone not really well trained to have been involved with that operation. Apparently, this particular thing, he seems to have been briefed adequately, but-
 
 [00:55:45] Art Bell:  
-But well, he wasn't just anybody, actually. He was in NASA for a long time, and right, he's not just any Joe.
+Well, he wasn't just anybody, actually. He was in NASA for a long time, and-
+
+[00:55:50] Steven M. Greer:  
+Right.
+
+[00:55:51] Art Bell:  
+He's not just any Joe.
 
 [00:55:53] Steven M. Greer:  
 Right.
@@ -380,13 +386,31 @@ Really?
 Who was the head of accidents and investigations for the Federal Aviation Administration, who has testified on tape and will be named and present at this event, that he confirmed and studied the event that happened in Alaska in 1986, that this was a major investigation by the FAA when this Japanese airline 747 encountered a UFO four times the size of a 747, that it was tracked for over 30 minutes on radar, that it was on military radar, that he did a full briefing for a day at the FAA headquarters for the administrator of the FAA, and that three CIA agents were present, three FBI agents were present, and Ronald Reagan's scientific advisors were there. At the end of the meeting, the CIA officials stood up and said, "This meeting never happened. This event never happened." And they confiscated all the materials, or so they thought. In reality, this man kept the originals and have turned them over to us. We're talking radar tracings, videotapes of the radar tracings, transcripts of the pilot talking to air traffic control.
 
 [01:00:32] Art Bell:  
-I remember that there was a wire story, of course, that ran about this incident, but it was hushed up.
+I remember that there was a wire story, of course, that ran about this incident.
+
+[01:00:36] Steven M. Greer:  
+Yes, and it was hushed up.
+
+[01:00:36] Art Bell:  
+But it didn't-
 
 [01:00:37] Steven M. Greer:  
 It was hushed up.
 
 [01:00:38] Art Bell:  
-That's right. That's right. Now here's the story, and then it unbroke.
+That's right.
+
+[01:00:38] Steven M. Greer:  
+Yeah.
+
+[01:00:38] Art Bell:  
+That's right.
+
+[01:00:39] Steven M. Greer:  
+Now here's the story.
+
+[01:00:39] Art Bell:  
+It broke, and then it unbroke.
 
 [01:00:41] Steven M. Greer:  
 This man's testimony establishes the reality of this object. It was on radar. The reality of the cover-up, the fact that the CIA attempted or thought that they had confiscated all the materials, and that this subject was then never pursued. Now he's just one of 20-some people.
@@ -917,10 +941,16 @@ Yeah, it gets kind of hectic in here. It's better than body driving, I'll tell y
 I'm sure it is.
 
 [01:59:17] Caller 5 (Tony):  
-Dead bodies and stuff for a while. But anyway, I got a topic, an idea for you. How about opening up a serial killer line? How about something like that? You know, serial killer line. Yeah, it's a fascinating subject. I've been reading a book called The Search for the Green River Killer. But
+Dead bodies and stuff for a while. But anyway, I got a topic, an idea for you. How about opening up a serial killer line? How about something like that? You know, it's a-
+
+[01:59:26] Art Bell:  
+A serial killer line?
+
+[01:59:29] Caller 5 (Tony):  
+Yeah, it's a fascinating subject. I've been reading a book called The Search for the Green River Killer. They just-
 
 [01:59:33] Art Bell:  
-I know, but you mean to open a line for serial killers?
+But I know, but you mean to open a line for serial killers?
 
 [01:59:37] Caller 5 (Tony):  
 Exactly. I want to know what's going on in their mind. Why do they do this? Why do they kill certain types of people? Why do they dump people in certain places and rivers and woods? And just to get into the mind of these killers and try to understand what goes on.
@@ -1151,10 +1181,16 @@ That's true. That will be the reaction of a lot of people.
 Yeah.
 
 [02:12:56] Caller 8 (David):  
-But maybe that's what we need to take us on beyond our thought constraints that seem to have reached our maximum ability to deal with things. And, you know, not- and we get, well, like John Mack was on the other night, and I've got his book too, and yeah, and some of the other New Agers under a little different term. You know, these are warm, fuzzy things, and we're going to go through this transition, and the people that are already getting abducted, it's well,
+But maybe that's what we need to take us on beyond our thought constraints that seem to have reached our maximum ability to deal with things. And, you know, not- and we get, well, like John Mack was on the other night, and I've got his book too, and yeah, and some of the other New Agers under a little different term. You know, these are warm, fuzzy things, and we're going to go through this transition, and the people that are already getting abducted, it's-
 
 [02:13:29] Art Bell:  
-Greer pointed out something pretty interesting, though, and that was that if they- I'm not saying they're warm and fuzzy- but if they were antagonistic, as in not wanting us here, you would think that with their level of technology, they'd have sterilized us long ago.
+Well, now, Doctor-
+
+[02:13:29] Caller 8 (David):  
+Eye-opening experience for 'em.
+
+[02:13:30] Art Bell:  
+Dr. Greer pointed out something pretty interesting, though, and that was that if they- I'm not saying they're warm and fuzzy- but if they were antagonistic, as in not wanting us here, you would think that with their level of technology, they'd have sterilized us long ago.
 
 [02:13:48] Caller 8 (David):  
 Absolutely, but the motivation is the issue. I'm not sure they just don't want to mess up the ranch, you know, mess up the stock and the farm there.
@@ -1337,9 +1373,15 @@ And I used to like to lay out at night and look at the stars. And what caught my
 Right.
 
 [02:23:54] Caller 12 (Mike):  
-Well, when I looked in the direction of the flash of light, I saw a smaller light, like an airplane or something, and it was moving away from the flash of light. Then, in my peripheral vision, I saw the jets, and they were streaking towards this thing. Well, it moved from what appeared to be an explosion in the sky, sort of down and towards me, and then instantaneously, this thing changed directions and accelerated so fast that the synopsis in my eyes made it look like it was blinking and poof, gone. Yep.
+Well, when I looked in the direction of the flash of light, I saw a smaller light, like an airplane or something, and it was moving away from the flash of light. Then, in my peripheral vision, I saw the jets, and they were streaking towards this thing. Well, it moved from what appeared to be an explosion in the sky, sort of down and towards me, and then instantaneously, this thing changed directions and accelerated so fast that the synopsis in my eyes made it look like it was blinking and poof, gone.
 
-[02:24:42] Art Bell:  
+[02:24:40] Art Bell:  
+Yep.
+
+[02:24:41] Caller 12 (Mike):  
+And-
+
+[02:24:41] Art Bell:  
 Well, and then you're absolutely certain that you saw something fired, a missile or what?
 
 [02:24:50] Caller 12 (Mike):  
@@ -1760,7 +1802,13 @@ Doing.
 Oh, good. Well, listen, I have a couple things. First, I thought that your guest last night was wonderful. I'm a hospice nurse in California, and have been for about 12 years, and I've heard a lot of people's experiences, and that really, really, you know, kind of something in my heart just- it rang true to me. And the main thing, all your people that are writing you all mad about it, something they forget is that he didn't stay there.
 
 [02:46:44] Art Bell:  
-Oh, I understand why. I know you do. I understand exactly why they're angry and why that was the sort of thing coming in during the program. You know, they were scared, and I understand. That's all right. I'd be scared too. It scared me a little bit too because, I mean, how different was that man than most of us?
+Oh, I understand why they-
+
+[02:46:45] Caller 19:  
+Oh, I know you do.
+
+[02:46:46] Art Bell:  
+I understand exactly why they're angry and why that was the sort of thing coming in during the program. You know, they were scared, and I understand. That's all right. I'd be scared too. It scared me a little bit too because, I mean, how different was that man than most of us?
 
 [02:47:05] Caller 19:  
 But that's the point: is that we, you know, the point he made is that the love was there. He wasn't judged. He wasn't left in hell, and that's the point all these people are forgetting. They're not even seeing that point.

@@ -1274,7 +1274,7 @@ It's a conundrum. It's a very difficult thing. But what are we going to do if we
 Well,
 
 [01:47:45] Robert W. Morgan:  
-Our ancestor.
+Our ancestor. What do we do?
 
 [01:47:46] Art Bell:  
 Well, well, listen. If that happens, then they're going to quietly bury it. Trust me on this, and you're never going to see that body nor the report of the autopsy or anything else.

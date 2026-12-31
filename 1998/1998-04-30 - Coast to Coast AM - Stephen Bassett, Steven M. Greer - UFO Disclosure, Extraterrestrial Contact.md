@@ -149,10 +149,10 @@ I'm the middleman. Yes. Well, maybe the park. See, this will get me kicked off a
 Right.
 
 [00:12:09] Art Bell:  
-I mean that's kind of where we're going there, right? Well, yeah.
+I mean that's kind of where we're going there, right? With your story?
 
 [00:12:12] Caller 1:  
-Also, I'm wondering if he was in on something or what. What he knew.
+Well, yeah. Also, I'm wondering if he was in on something or what. What he knew. You know?
 
 [00:12:17] Art Bell:  
 Well, you must have some kind of agency in your government that deals with this kind of thing, don't you?
@@ -395,7 +395,13 @@ Why don't we have more? Why don't we have more Sarah McClendons? I mean, she is 
 87. Soon 88. And where are the new Sarah McClendons?
 
 [00:21:55] Stephen Bassett:  
-Where are the new Everett Dirksens and Andrew Jacksons and we are we have become a we are in an age of great success and great wealth and we're having a great time we've all got cable and we're enjoying ourselves and it's a little harder for people to put their comfort on the line. There's a lot more to lose I think on the part of people particularly people who have success and power and accomplished things and so maybe that's part of the reason who knows maybe it's just bad TV. But Sarah McClendon has the ultimate journalist's heaven. The perhaps the greatest story of all time is bubbling right up underneath the surface. And of all the White House correspondents and all the gin joints in the world, she is the only one who will address the subject.
+Where are the new Everett Dirksens and Andrew Jacksons and we are we have become a we are in an age of great success and great wealth and we're having a great time we've all got cable and we're enjoying ourselves and it's a little harder for people to put their comfort on the line. There's a lot more to lose I think on the part of people particularly people who have success and power and accomplished things and so maybe that's part of the reason who knows maybe it's just bad TV. But Sarah McClendon has the ultimate journalist's heaven. The perhaps the greatest story of all time is bubbling right up underneath the surface. And of all the White House correspondents and all the gin joints in the world, she is the only one
+
+[00:22:47] Art Bell:  
+That's right.
+
+[00:22:47] Stephen Bassett:  
+who will address the subject.
 
 [00:22:48] Art Bell:  
 That's right.
@@ -1745,7 +1751,7 @@ Yes, good morning, Art. Good morning, Stephen. This is John in Scottsdale. Good 
 Okay.
 
 [02:50:47] Caller 4 (John):  
-We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Was it on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
+We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Why isn't this on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
 
 [02:51:24] Stephen Bassett:  
 You've opened up an interesting question. Let me tell you, I have some restraints here, constraints, but let me say this: for those who haven't been paying attention for the last couple of weeks, we've got some photographs from Mars that are brand new.
@@ -1913,7 +1919,13 @@ You didn't come across as malicious,
 Ma'am. I have read plenty of this man's posts. There is nobody in this field, no debunker in this field, who goes after people personally more than Mr. Korff.
 
 [02:57:51] Caller 5 (Galana):  
-Well, Jim Dilettoso, he lied. He lied.
+Well, Jim Dilettoso gave him good reason.
+
+[02:57:52] Stephen Bassett:  
+And if you go to my website-
+
+[02:57:55] Caller 5 (Galana):  
+He lied. He lied.
 
 [02:57:56] Stephen Bassett:  
 All right, so so does that mean he can do anything, say anything, do anything? Does that mean he can attack other people associated with him?
@@ -1967,16 +1979,25 @@ The reason he went on the air is because rather Kal Korff wouldn't accept his ad
 Excuse me, Stephen, Jim could have preempted all of this. He could have preempted it by simply coming on the air before Korff said one word and saying, "I did the following for the following reasons."
 
 [02:59:27] Stephen Bassett:  
-Yeah, sure.
+Oh, yeah, sure.
+
+[02:59:28] Caller 5 (Galana):  
+And then-
 
 [02:59:28] Art Bell:  
-He could have done that, but he didn't. Instead,
+He could have done that, but he didn't. Instead-
 
 [02:59:30] Stephen Bassett:  
-Jim did not handle it well, and he made mistakes. But that's during the debate.
+Right. No, Jim did not handle it well, and he made mistakes.
+
+[02:59:32] Caller 5 (Galana):  
+Art.
+
+[02:59:33] Stephen Bassett:  
+But that doesn't change the fact that how Mr. Korff handles himself, and that's just the way it is.
 
 [02:59:34] Caller 5 (Galana):  
-During the debate, Korff handles himself, and that's just the way it is. When Kal Korff brought up the fact that he had lied, Jim Dilettoso did not even immediately then come out and say, "Yes, I lied." He hemmed and hawed. He waited. I think a break went by. You advertised the snappy.
+Art, during the debate, during the debate, when Kal Korff- When Kal Korff brought up the fact that he had lied, Jim Dilettoso did not even immediately then come out and say, "Yes, I lied." He hemmed and hawed. He waited. I think a break went by. You advertised the snappy.
 
 [02:59:52] Art Bell:  
 Yep.

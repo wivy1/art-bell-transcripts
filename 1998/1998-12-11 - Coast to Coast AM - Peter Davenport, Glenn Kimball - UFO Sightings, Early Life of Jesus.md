@@ -69,7 +69,13 @@ They went in a dead straight line following the mountain range at a very low alt
 So that's what happened this afternoon, reportedly.
 
 [00:12:23] Art Bell:  
-I'm going to make a guess, Peter. I'm going to guess that you edited that tape to try and edit the beep sound out of the tape. Is that a good guess?
+I'm going to make a guess, Peter. I'm going to guess that you edited that tape to try and edit the beep sound out of the tape.
+
+[00:12:33] Peter Davenport:  
+Oh, you noticed.
+
+[00:12:34] Art Bell:  
+Is that a good guess?
 
 [00:12:36] Peter Davenport:  
 Yes, you're exactly correct. I'm trying to do that now. I know what a nuisance it is.
@@ -87,7 +93,7 @@ No, you're better off not doing it because people will sit out there and say, "W
 Yeah. No, we've gotten a lot of complaints over the internet about that, and I'm going to try to rectify the situation. But I've got to cut a wire in my tape recorder, and I don't have the schematic on the circuitry, so I'm a little hesitant.
 
 [00:13:16] Art Bell:  
-Well, have you ever seen one of those movies where the guy's trying to disarm a bomb, and he's got to figure out, do I cut the blue wire or the red wire? The blue wire.
+Well, have you ever seen one of those movies where the guy's trying to disarm a bomb, and he's got to figure out, do I cut the blue wire or the red wire? The blue wire or the -
 
 [00:13:25] Peter Davenport:  
 Oh, you always cut the red one.
@@ -264,7 +270,7 @@ Vastly increases their likelihood of seeing something. So, let me go to a few mo
 By all means.
 
 [00:26:06] Peter Davenport:  
-Are particularly good. We're having a lot of people reporting triangles to us, big triangles, reminiscent of, for example, what was seen over Phoenix about 20 months ago or so. We had a doozy of a sighting from a source that I deem to be excellent up here, just about 5 or 10 miles from downtown Seattle. This came in on Thursday night, the 3rd of December, so just about eight nights ago, a woman called us. She had just gotten home from the Seattle Symphony. She dropped her neighbor out on her dead end street and started her car, driving four or five houses up the street to her own home to pull in the driveway. Let me just play this. It's about a minute and a half long, and this I think we'll share with our listeners tonight the fact that these things are seen over metropolitan areas on a regular basis. Here we go, Kirkland, Washington, the 3rd of December, about a minute and a half.
+These are particularly good. We're having a lot of people reporting triangles to us, big triangles, reminiscent of, for example, what was seen over Phoenix about 20 months ago or so. We had a doozy of a sighting from a source that I deem to be excellent up here, just about 5 or 10 miles from downtown Seattle. This came in on Thursday night, the 3rd of December, so just about eight nights ago, a woman called us. She had just gotten home from the Seattle Symphony. She dropped her neighbor out on her dead end street and started her car, driving four or five houses up the street to her own home to pull in the driveway. Let me just play this. It's about a minute and a half long, and this I think we'll share with our listeners tonight the fact that these things are seen over metropolitan areas on a regular basis. Here we go, Kirkland, Washington, the 3rd of December, about a minute and a half.
 
 [00:27:05] Art Bell:  
 All right.
@@ -652,7 +658,13 @@ And I can tell the people in the world that I have lived in South America, I've 
 There was - Would you categorically state there was a man named Jesus who walked upon the earth?
 
 [00:54:29] Glenn Kimball:  
-Well, you're talking. I'm going to answer two ways. Number one, my personal belief, yes. Okay? Now I'm going to speak as a historian. There is such an abundance of manuscripts that phenomenologically and rhetorically speaking, that there is an extremely high probability that not only existed, but that he did many things that we are still unaware of.
+Well, you're talking. I'm going to answer two ways. Number one, my personal belief, yes. Okay?
+
+[00:54:36] Art Bell:  
+Okay. Yes.
+
+[00:54:36] Glenn Kimball:  
+Now I'm going to speak as a historian. There is such an abundance of manuscripts that phenomenologically and rhetorically speaking, that there is an extremely high probability that not only existed, but that he did many things that we are still unaware of.
 
 [00:54:54] Art Bell:  
 Mm-hmm. Your book invites the first question, the obvious question: Hidden Stories of the Childhood of Jesus. Hidden stories?
@@ -1586,7 +1598,13 @@ And if you want to, we have an entire new show there, Art. We'll have to do that
 Yes, some other time.
 
 [02:57:52] Caller 4 (Lee):  
-Yeah, you ought to get one on Jeremiah 10:2 around the 27th of December, and have everybody go in their living room and look around see if they got one.
+Yeah, you ought to get one on
+
+[02:57:52] Art Bell:  
+No, let's do that. We'll -
+
+[02:57:52] Caller 4 (Lee):  
+Jeremiah 10:2 around the 27th of December, and have everybody go in their living room and look around see if they got one.
 
 [02:57:58] Art Bell:  
 All right, thank you. We'll do that some other time, indeed. First-time caller line, you're on the air with Doctor Kimball. Hi, where are you, please?

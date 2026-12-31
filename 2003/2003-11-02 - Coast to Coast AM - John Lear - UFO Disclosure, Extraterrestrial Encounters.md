@@ -485,13 +485,13 @@ There's ones that are above ground that that are equally fascinating.
 They are.
 
 [00:56:39] John Lear:  
-You know, we run into the same thing with Richard as we run in with UFO people. As everyone believes their own research, but when they hear another story, oh, that guy's full of BS. And so you kind of have to do your own as you research this. Now, the last thing I came across is have you seen the city at Titania?
+You know, we run into the same thing with Richard as we run in with UFO people. As everyone believes their own research, but when they hear another story, oh, that guy's full of BS. And so you kind of have to do your own as you research this. Now, the last thing I came across is have you seen the city at Tithonia?
 
 [00:57:01] Art Bell:  
 Yes.
 
 [00:57:02] John Lear:  
-Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you'd be able to go to Malin Space Systems, download the film yourself, and look at it yourself. You didn't have to go buy a CD.
+Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you used to be able to go to Malin Space Systems, download the film yourself, and look at it yourself. You didn't have to go buy a CD.
 
 [00:57:19] Art Bell:  
 Yeah, it's incredible stuff. I mean, from the air, to me, it looks very city-like, John. That would imply a gigantic civilization that at least at once at one time you know was on Mars without question.

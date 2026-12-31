@@ -1354,7 +1354,19 @@ Yes, it is. Art, can you hear me?
 Yes, and I can't pronounce your name, so help me.
 
 [02:13:19] Caller 14 (S J):  
-You can call me S J. I'm a West Coast fisherman, and I've got some great stories for you. But I wanted to talk to you about alien, the lighter side of aliens, and also about God.
+You can call me S J. I'm a West Coast fisherman.
+
+[02:13:23] Art Bell:  
+Oh.
+
+[02:13:23] Caller 14 (S J):  
+And I've got some great stories for you.
+
+[02:13:25] Art Bell:  
+I, uh—
+
+[02:13:26] Caller 14 (S J):  
+But I wanted to talk to you about alien, the lighter side of aliens, and also about God.
 
 [02:13:34] Art Bell:  
 Well, I'm glad aliens have a lighter side. Let's hear about that.
@@ -1669,7 +1681,7 @@ And you just really want to see one, right?
 Oh, more than you could ever imagine. Started. Matter of fact, I used to take my radio up there and listen to you on KDWN.
 
 [02:27:31] Art Bell:  
-Huh. All right. Well, stay away from my house, Michael.
+Uh-huh. All right. Well, stay away from my house, Michael.
 
 [02:27:34] Caller 18 (Michael):  
 Okay.

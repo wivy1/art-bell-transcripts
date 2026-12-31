@@ -2718,7 +2718,13 @@ I know. I know you sincerely are. I know you are, and I know this is real. I jus
 Well, caution is. Is I think that's something that is a smart and to be skeptical even is something that I did. So I wouldn't imagine anyone should just dive wholeheartedly into this because there are some people who would steer you wrong. There were some people who would take your money and promising to teach you how to do it. So there's a lot of things that you should exercise caution and learn as much as you can about it. And then as you explore it, it's kind of like riding a bicycle. You become comfortable, then you can take off the training wheel.
 
 [02:31:45] Art Bell:  
-Yeah. Now I understand all that, and your book does explain how to do it, and it beats reinventing the wheel. So how much is your book, Soul Traveler?
+Yeah. Now I understand all that, and your book does explain how to do it.
+
+[02:31:50] Albert Taylor:  
+Mm-hmm.
+
+[02:31:51] Art Bell:  
+And it beats reinventing the wheel. So how much is your book, Soul Traveler?
 
 [02:31:55] Albert Taylor:  
 I think God, lots of people coming. Whoever it's the paperback is coming out in April. It's $8 on `Amazon.com`.
@@ -3848,7 +3854,7 @@ This is Leonard from Tucson.
 All right,
 
 [03:21:14] Caller 17 (Leonard):  
-Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and I was in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
+Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and I was in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom and dad's bedroom and stood there for an hour. I didn't I did not know what was going on.
 
 [03:21:46] Albert Taylor:  
 Right,

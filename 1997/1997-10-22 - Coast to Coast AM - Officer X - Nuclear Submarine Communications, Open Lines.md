@@ -1704,19 +1704,25 @@ Yeah, I was just wondering if a guy was getting ready to go over to the promised
 I don't know.
 
 [02:09:54] Caller 11 (Jimmy):  
-Yeah, one other thing, Art, and I'll let you go. My mother-in-law is 88 years old, and the other day I thought, well, I forgot her birthday to the last minute, and I thought about those flowers you advertised. Yes, and I sent them to her. She said, "Did you send me 88 carnations?" And I said, "No, I've just ordered these flowers." She got about eight dozen of them, and she couldn't believe it. She gave them everybody in the rest home she lived in.
+Yeah, one other thing, Art, and I'll let you go. My mother-in-law is 88 years old, and the other day I thought, well, I forgot her birthday to the last minute, and I thought about those flowers you advertised.
+
+[02:10:04] Art Bell:  
+Yes.
+
+[02:10:05] Caller 11 (Jimmy):  
+And I sent them to her. She said, "Did you send me 88 carnations?" And I said, "No, I've just ordered these flowers." She got about eight dozen of them, and she couldn't believe it. She gave them everybody in the rest home she lived in.
 
 [02:10:16] Art Bell:  
 I know it's a really good deal.
 
 [02:10:18] Caller 11 (Jimmy):  
-Okay, thanks talking to you, Art.
+Okay, nice talking to you, Art.
 
 [02:10:19] Art Bell:  
 Take care. He's talking about absolutely fresh flowers, of course, and it really is a good deal, as good as I say it is. First-time caller line, you're on the air. Hi.
 
 [02:10:32] Caller 12:  
-Yes, all right. I got a question.
+Yes, Art. I got a question.
 
 [02:10:34] Art Bell:  
 Sure.

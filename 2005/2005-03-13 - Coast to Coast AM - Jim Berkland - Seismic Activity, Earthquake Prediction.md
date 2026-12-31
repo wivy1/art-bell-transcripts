@@ -814,7 +814,13 @@ Okay.
 Now, meanwhile, the Big Island is the only island of the Hawaiian chain that's still growing because its active volcanoes. And I was able to stick my geologic pick into a flowing lava flow there about three years ago. One of you know geologists' big dreams to be able to do that. And, but it's a little different over in Hawaii, where the volcanism is a little more under control, more fluid lavas. It doesn't. It's not so explosive, so you can go right to the lava flows and see where the margins chilled.
 
 [00:53:11] Art Bell:  
-So you actually did that, huh? Into hot lava.
+So you actually did that, huh?
+
+[00:53:12] Jim Berkland:  
+Yeah.
+
+[00:53:12] Art Bell:  
+Into hot lava?
 
 [00:53:13] Jim Berkland:  
 Yes.
@@ -2733,14 +2739,14 @@ Yeah, dot anything. So I have a place for phenomena, earthquake sensitives, Seis
 [02:53:56] Art Bell:  
 All right. Well, we've got a link on our site right now, and I'm sure a number of people are going to make it there, Jim. We're out of time. It has been an absolute pleasure having you on the show. It always is.
 
-[02:54:06] Jim Berkland:  
-I really enjoyed it.
+[02:54:05] Jim Berkland:  
+Great. I really enjoyed it.
 
 [02:54:07] Art Bell:  
 And seismically yours. Take care, buddy.
 
 [02:54:10] Jim Berkland:  
-Thank you. You too.
+Thank you. You too. Bye-bye.
 
 [02:54:11] Art Bell:  
 Good night. And here she is. All the right words to get us out of here. It's been a great weekend. Thank you. See you next weekend. Until then, from the high desert. Good night.

@@ -107,13 +107,25 @@ Well, they wouldn't know which way is up. The thing is, I wanted to correlate th
 Well, one more thing, sir. We have magnetite too within our brains, right? So, no telling how it would affect human beings as well.
 
 [00:28:29] Caller 2:  
-More squirrelly, perhaps. Yeah.
+More squirrelly, perhaps.
 
 [00:28:31] Art Bell:  
-What a planet that would be.
+Boy.
+
+[00:28:31] Caller 2:  
+Yeah.
+
+[00:28:32] Art Bell:  
+Yeah.
+
+[00:28:32] Caller 2:  
+Yeah.
+
+[00:28:32] Art Bell:  
+What a planet that would be, considering-
 
 [00:28:34] Caller 2:  
-Considering this, all right. This polar melting that they're reporting and the size of the icebergs breaking off.
+How about this, Art? This polar melting that they're reporting and the size of the icebergs breaking off.
 
 [00:28:43] Art Bell:  
 Yeah, big is.
@@ -665,13 +677,19 @@ Would this be what other people would call the Antichrist?
 It's what he called him. Yeah, he said it was that it was the that this was the Antichrist figure. I mean, it kind of gets worse from there. He talks about that the. He then said that there would be an attack, chemical attacks on Washington D.C. right around the year 2000, 2001, and then said that in 2000, and this was very difficult because he was also saying that much of the history that we have, that he has in the future from 100 years from now, he says you have to apologize because most of the history that we had was lost, and so much of the databases, apparently books and libraries, were placed on, were placed into electromagnetic, well, basically placed into computers, and that there was a short circuiting, if you will, of the Earth's magnetic field, again around between about 2012 and about 2014.
 
 [01:05:15] Art Bell:  
-Ah, oh gee whiz! Are you monitoring the current news that I just read in the...
+Ah, oh gee whiz!
+
+[01:05:17] Sean David Morton:  
+Where he then said-
+
+[01:05:18] Art Bell:  
+Are you monitoring the current news that I just read in the fir- Did you-
 
 [01:05:21] Sean David Morton:  
-Yeah, no, I heard you in the first hour.
+Yeah, no, I heard you in the first hour, and we talked specifically-
 
 [01:05:23] Art Bell:  
-Did you? Now, the magnetic flip. This New Scientist article is really freaky.
+Ah, did you? Now, the magnetic flip. This New Scientist article is really freaky.
 
 [01:05:28] Sean David Morton:  
 I remember exactly what we said when we were talking the day after Christmas on the 26th. We talked about Project Nanook. Remember we talked about Project Nanook, the military project?
@@ -1178,10 +1196,10 @@ Okay, I sent. What I sent was I sent the graphic of mechanics of a polar flip, s
 Right.
 
 [01:35:44] Sean David Morton:  
-And because I've been going all across the country and teaching remote viewing seminars with my whole spiritual remote viewing aspect of this, of trying to take this wondrous technology out of I think what the military's done to it and use it for you know peace and prosperity, and you know use it for health and healing and personal enrichment. I'm tapped into a fabulous base of people who have been immensely talented and very, very gifted in regards to remote viewing. And you know, I sort of I've laughingly called these people the Doom Patrol because I'm in the process of giving them coordinates of things that I want to know. And if I actually get a chance to work with these guys and do something, I mean, my one, I mean, my biggest sorrow in doing all of this has been that you know it's great to get up on the radio and maybe publish all this, but I just see over and over and over and over ways that we could stop things or give a warning and to actually be listened to.
+And because I've been going all across the country and teaching remote viewing seminars with my whole spiritual remote viewing aspect of this, of trying to take this wondrous technology out of I think what the military's done to it and use it for you know peace and prosperity, and you know use it for health and healing and personal enrichment. I'm tapped into a fabulous base of people who have been immensely talented and very, very gifted in regards to remote viewing. And you know, I sort of I've laughingly called these people the Doom Patrol because I'm in the process of giving them coordinates of things that I want to know. And if I actually get a chance to work with these guys and do something, I mean, my one, I mean, my biggest sorrow in doing all of this has been that you know it's great to get up on the radio and maybe publish all this, but I just see over and over and over and over ways that we could stop things or give a warning and to actually be listened to by a government agency.
 
 [01:36:50] Art Bell:  
-Wow! How, Sean, do we stop things?
+How, how, how, Sean, do we stop things?
 
 [01:36:54] Sean David Morton:  
 Well, like for example, the classic example is that they found a nuclear bomb in New York Harbor for God for goodness' sakes. You know, using a person of this type of ability. I mean, there you are. You know, possibly that you know maybe they'll round up Bin Laden or maybe they'll you know here's the guy that before I did the remote viewing I thought he was killed in the first part of February, but maybe he was just wounded by because remember there were reports on the 4th of February.
@@ -1253,7 +1271,19 @@ But really, you and Gordon are making the case that this is coming from within u
 Yes, indeed, it's coming from a process. As I said, I think that the you know the whole area of the lower back is directly linked to the second chakra, is directly linked to what's happening in the Middle East, and people who are very sensitive to it are being triggered.
 
 [01:41:01] Art Bell:  
-Maybe that's what happened to me. Either. All right, listen, I'm going to take you off on just a side course for a second because I know it's not on your list, but so many times on your program you have successfully predicted what the markets will do. Now, the markets lately have sucked. Let's look at the close yesterday.
+Maybe that's what happened to me. Either. All right, listen, I'm going to take you off on just a side course for a second because I know it's not on your list, but so many times on your program you have successfully predicted what the markets will do. Now-
+
+[01:41:13] Sean David Morton:  
+Okay.
+
+[01:41:14] Art Bell:  
+The markets lately have sucked.
+
+[01:41:17] Sean David Morton:  
+Yep.
+
+[01:41:17] Art Bell:  
+Let's look at the close yesterday.
 
 [01:41:19] Sean David Morton:  
 You can blame the New England Patriots. That's who you can blame.
@@ -1856,10 +1886,10 @@ Wow. Well, we look. We saw it. I mean, we. I was out there with some Canadians, 
 Yes.
 
 [02:25:56] Sean David Morton:  
-You know, chasing these little bouncy discs up and down that you know you'd see and then you wouldn't see, and they bounce up and down. But the major place where they've moved the majority of the stuff is into a gigantic underground facility underneath a place called Kings Peak, Utah. That's actually in the. I can imagine these Pentagon guys listening to this. Kings Peak, Utah, in the Uinta National Forest, which is about 60 miles from downtown Salt Lake, is now the center of what they're calling the U.S. Space Command. They're using a lot of the shuttle stuff, which is the X-33 and the VentureStar and all the Skunk Works stuff up there, to you know act as a financial cover for what they've moved in up there. But as far as all my information goes, that's dead center of all.
+You know, chasing these little bouncy discs up and down that you know you'd see and then you wouldn't see, and they bounce up and down. But the major place where they've moved the majority of the stuff is into a gigantic underground facility underneath a place called Kings Peak, Utah. That's actually in the. I can imagine these Pentagon guys listening to this. Kings Peak, Utah, in the Uinta National Forest, which is about 60 miles from downtown Salt Lake, is now the center of what they're calling the U.S. Space Command. They're using a lot of the shuttle stuff, which is the X-33 and the VentureStar and all the Skunk Works stuff up there, to you know act as a financial cover for what they've moved in up there. But as far as all my information goes, that's dead center of all the-
 
 [02:26:41] Art Bell:  
-Well, maybe when you're done with my interview, you'll be doing their interview.
+Yeah, well, maybe when you're done with my interview, you'll be doing their interview.
 
 [02:26:44] Sean David Morton:  
 Well, yes. The idea being is that you know all this technology is not for the Middle East. It's not for any war we're fighting now. They're holding back all this stuff because every military source that I talk to says that this is all technology that's to be used in maybe 10, 15 years, but against the Chinese in some sort of, you know, gigantic megillah that's in essence Armageddon, and that their biggest fear is right now that China will take over Siberia, primarily to maybe even buy it from the Russians, but take just walk into Siberia to fuel their country, which then puts them 2 miles away from the United States across the Bering Straits, and that there would be some sort of massive Chinese invasion of the U.S. sometime in 2015.
@@ -2243,7 +2273,7 @@ Okay, I'm getting reports now. MSNBC is saying that the quake hit a town in Afgh
 Okay. It's not on the map that I've got. But if it's Khost, is right on the Pakistan border, north and east of Kabul.
 
 [02:45:02] Art Bell:  
-There you go, caller. Best we can do, right?
+There you go, caller. Best we can do right now.
 
 [02:45:03] Caller 10:  
 Okay, thank you very much.

@@ -521,10 +521,10 @@ Okay, but when it came to Satan, again, just straight answer here: Satan is in f
 I'm going to cover the players in a moment.
 
 [00:56:33] Art Bell:  
-All right. I mean, the goal of this project was to see if there really was an enemy. Are we really at war?
+All right.
 
-[00:56:41] Edward A. Dames:  
-I mean,
+[00:56:36] Edward A. Dames:  
+I mean, the goal of this project was to see if there really was an enemy. Are we really at war? I mean,
 
 [00:56:42] Art Bell:  
 That's right.
@@ -830,7 +830,7 @@ That's the ba- That's just basic training.
 And that one is how much?
 
 [01:37:29] Edward A. Dames:  
-That is $49.95, but it's we provided free when people buy the whole package now plus another tape, background on the company.
+That is $49.95, but it's- we provide it free when people buy the whole package now plus another tape, background on the company.
 
 [01:37:39] Art Bell:  
 All right, and if they go on to the full package, then it's a- it's- so that everybody gets this in perspective, it was once true that you could only attend remote viewing classes with Ed or any of the other major remote viewers who do them over a period of time. You had to physically go there, and very-
@@ -1481,7 +1481,7 @@ That works.
 Right.
 
 [02:53:07] Edward A. Dames:  
-That works. So other than that, we're not sure where we are in time, but sometimes that's good enough. I mentioned the next use of a nuclear weapon any number of times, and-
+That works, too. Other than that, we're not sure where we are in time, but sometimes that's good enough. I mentioned the next use of a nuclear weapon any number of times, and-
 
 [02:53:18] Art Bell:  
 Yes, you have.
@@ -1813,11 +1813,11 @@ And I wanted him to consider the idea that they're separate, and that you have a
 [03:29:22] Edward A. Dames:  
 And also when I did not use, I did not intend. If I did that, I did not intend to mean that they are synonymous. I certainly do not believe that at all.
 
-[03:29:34] Caller 2:  
-Okay. Okay.
+[03:29:33] Caller 2:  
+Okay. Okay, can I pull on your coat about something else?
 
 [03:29:35] Edward A. Dames:  
-Can I? But I do not agree with you that the soul is a composite of mind and body.
+But I do not agree with you that the soul is a composite of mind and body.
 
 [03:29:41] Art Bell:  
 All right. Next question.

@@ -100,7 +100,13 @@ As a result of these possibilities, that major social upheaval and psychological
 And that, Art, is from a report, 1960, the Brookings Report to NASA, right early on that already implied that if we did have information about other life forms in the universe or the solar system, that the next step might be total repression in order to save the status quo, I guess, of the scientific community. And I think this would be a very important subject to discuss with Professor McDaniel.
 
 [00:13:49] Art Bell:  
-Do you really think that would occur? Hello. Hi, Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
+Do you really think that would oc-
+
+[00:13:51] Linda Moulton Howe:  
+Hello?
+
+[00:13:52] Art Bell:  
+Hi, Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
 
 [00:14:09] Linda Moulton Howe:  
 I have experienced that personally in my investigations of the animal mutilations for 15 years. I have experienced having people look at the hard data that showed that an incision in an animal was not cut with predators' teeth, that it actually was cut with high heat, and still insist that it had to be Clostridium bacteria. It is a form of denial that is not logical, but it exists, and it has happened in other sciences as well.
@@ -301,10 +307,10 @@ And it's very, very thin, but it is enough to support winds and weather.
 And it would be, I presume, corrosive in nature. The wind certainly would be.
 
 [00:31:44] Stanley McDaniel:  
-Well, yes, especially gaseous. By the way, yes.
+Well, yes, especially dust blown by the wind, yes.
 
-[00:31:49] Art Bell:  
-There's no way to estimate the age at this point of the objects, is there?
+[00:31:48] Art Bell:  
+Mm-hmm. There's no way to estimate the age at this point of the objects, is there?
 
 [00:31:53] Stanley McDaniel:  
 No, there is a one hypothesis, which is Richard C. Hoagland's, and he hasn't put it forward as anything absolutely proven. But there does seem to be a sighting line from one of the objects nearby to the face, which would align with a solstice sunrise about 330 million years ago, and if that was an intentional alignment for a sighting of some sort, then that might be a possible dating.
@@ -804,7 +810,13 @@ Oh yes, I happen to be an amateur radio operator, so.
 Aha. Well, so you could possibly understand what he was saying.
 
 [01:25:12] Art Bell:  
-All right. What is our assuming that Mars Observer is history? What is the next best project? Clementine was mentioned. What's going to Mars in the future? What's the next chance?
+All right. What is our- assuming that Mars Observer is history,
+
+[01:25:17] Stanley McDaniel:  
+Mm-hmm.
+
+[01:25:17] Art Bell:  
+What is the next best project? Clementine was mentioned. What's going to Mars in the future? What's the next chance?
 
 [01:25:26] Stanley McDaniel:  
 I understand that the Clementine that is being launched, I believe, in January to go to the moon, could be diverted and sent to Mars instead with relatively little expense. The Clementine option was one of the ones put forward at the time when NASA was saying they were going to try to get a quick return mission, one as soon as possible. And I believe that the JPL people, for unknown reasons, refused to look at that option.

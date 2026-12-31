@@ -938,16 +938,22 @@ Yes, that this one is kind of different. We were at an old military fort in one 
 Ah, so it's not only that, but then that means you had additional guardians who were probably looking real hard at you guys.
 
 [01:09:23] Barbara McBeath:  
-Oh yeah, oh yeah, definitely.
+Oh yeah.
+
+[01:09:24] Brendan Cook:  
+Oh yes, definitely.
 
 [01:09:24] Art Bell:  
 Since they're TV people with cameras and stuff, and they're probably looking real hard at you guys, trying to figure out if there's some ruse going on or something, right?
 
-[01:09:31] Brendan Cook:  
-And the thing is, we invite that. I mean, we have nothing at all to hide.
+[01:09:30] Barbara McBeath:  
+Right. I'm sure.
 
-[01:09:35] Art Bell:  
-Yeah.
+[01:09:31] Brendan Cook:  
+Well, and the thing is, we invite that. I mean, we have nothing at all to hide.
+
+[01:09:34] Art Bell:  
+Obviously. Yeah.
 
 [01:09:37] Brendan Cook:  
 I mean, we want to show people that this is a legitimate thing.
@@ -1961,7 +1967,16 @@ Any reason to believe there'd been a murder there or?
 Well, the house is quite old, and the people that are living there now know that the people that had built the home had been in the certain family for generations, and there had been many people that had died in the family there in the home.
 
 [02:03:40] Art Bell:  
-So they might be buried there. Yes, maybe on the south side, huh? All right. Well, here you go, folks. Oh. So that might be a body or the spirit of a body directing those who might find that body to where that body's buried. Did that lead you to into any sort of investigation of the South Side in quotes?
+So they might be buried there.
+
+[02:03:43] Barbara McBeath:  
+Yeah.
+
+[02:03:43] Brendan Cook:  
+It's very possible.
+
+[02:03:43] Art Bell:  
+Maybe on the south side, huh? All right. Well, here you go, folks. Oh. So that might be a body or the spirit of a body directing those who might find that body to where that body's buried. Did that lead you to into any sort of investigation of the South Side in quotes?
 
 [02:04:20] Brendan Cook:  
 Well, we actually we didn't discover this until we got back home to Utah.
@@ -2915,7 +2930,7 @@ We have taken photos though of orbs in different colors.
 That's interesting. And one last point: have you ever considered that the lions and dogs you're hearing are demons and not actual animals? Because animals would be in an animal cemetery, I would think. Just a thought.
 
 [02:43:24] Art Bell:  
-Oh, and what about a pet cemetery?
+Oh, and what about a pet cemetery? How about-
 
 [02:43:26] Barbara McBeath:  
 We have gone to a pet cemetery.
@@ -2926,8 +2941,11 @@ Oh, you have?
 [02:43:29] Barbara McBeath:  
 Yes.
 
+[02:43:29] Art Bell:  
+You have? And-
+
 [02:43:30] Brendan Cook:  
-Mainly because it was adjacent to a regular cemetery.
+Mainly because it was adjacent to a regular cemetery, I believe.
 
 [02:43:32] Barbara McBeath:  
 It happened to be there, and we didn't record anything. We didn't get anything in that area.

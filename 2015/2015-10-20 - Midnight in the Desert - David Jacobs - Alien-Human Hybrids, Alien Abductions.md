@@ -352,10 +352,16 @@ Does it have to do with my mental capacity?
 No, no, it doesn't. I believe when the Nazis herded the Jews into gas chambers, they said just keep moving this way. And I think actually they played classical music to keep them calm as they moved.
 
 [00:53:20] David Jacobs:  
-Well, yeah, and they also told them that it was just a delousing, you know, to get rid of the lice on them, as if they had lice on them.
+Well, yeah, and they also told them that it was just a delousing, you know-
+
+[00:53:25] Art Bell:  
+Yep.
+
+[00:53:25] David Jacobs:  
+To get rid of the lice on them, as if they had lice on them.
 
 [00:53:28] Art Bell:  
-Yeah,
+Yeah.
 
 [00:53:28] David Jacobs:  
 And yeah, it was the Nazis had mass killing down to a real art, and something that is it's difficult to forgive, you know. But I don't know if things will be played out that way.
@@ -766,7 +772,7 @@ Well, but eggs are released from the ovaries regardless of intercourse.
 Yes, yes, yes. I know.
 
 [01:33:33] David Jacobs:  
-So, but that's why all I can do is say it facilitates them. Now, I was once told or read an article about cows and in sexual intercourse, I hate to even say that with a couple of cows, it does affect stimulate an egg release with cows. But we're not cows, so they. But it's I have so many cases of that, literally hundreds, that you know that they're doing it for a reason. They don't care one bit about sexuality.
+So, but that's why all I can do is say it facilitates them. Now, I was once told or read an article about cows and in sexual intercourse, I hate to even say that with a couple of cows, it does in fact stimulate an egg release with cows. But we're not cows, so they. But it's I have so many cases of that, literally hundreds, that you know that they're doing it for a reason. They don't care one bit about sexuality.
 
 [01:34:09] Art Bell:  
 It makes sense to me, and even your reference to cows makes sense to me in view of the history of what they have done that we know about. All right, every line is full, everything is ringing. We have so many people who want to talk to Professor Jacobs, and we'll try and get you all. Really, I'm going to lay heavily into the phones. So stay right where you are. Invasion is what we're talking about.

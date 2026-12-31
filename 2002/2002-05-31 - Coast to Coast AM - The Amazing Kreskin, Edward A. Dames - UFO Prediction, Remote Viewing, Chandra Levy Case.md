@@ -41,13 +41,13 @@ In other words, so you're going to nail it right down to the exact time, the day
 And I'm going to nail it in the morning, in the morning here in Las Vegas.
 
 [00:04:48] Art Bell:  
-Is this going to be a daytime or nighttime site? I mean,
+Is this going to be a daytime or nighttime site?
 
-[00:04:53] The Amazing Kreskin:  
-Nighttime. That's the concern.
+[00:04:52] The Amazing Kreskin:  
+It's going to be nighttime. That's the concern. It's going to be nighttime.
 
 [00:04:54] Art Bell:  
-It's going to be nighttime.
+Ah!
 
 [00:04:55] The Amazing Kreskin:  
 It's going to be late. It's going to be late, Art. That's the concern, and I, I just don't want—listen, I, I'm excited, but-
@@ -617,7 +617,13 @@ And that's what the only reason why we took it on. Actually, the only public ser
 I'm aware you do that, but you did you took it on anyway.
 
 [00:44:54] Edward A. Dames:  
-We took it we took it on and fast and furious. And that the project was interrupted by 9/11, we quickly shifted our focus to whoever funded the attack on the World Trade Center, and we passed that to Special Operations Command. But we didn't resume the Levy case. Now, when we left off, as I mentioned before on your show, for a professional remote viewer, it only it takes less than an hour, far less than an hour, to determine if someone is dead or alive. That's easy to do in our work. We knew immediately as a team that she was dead.
+We took it we took it on and fast and furious. And that the project was interrupted by 9/11, we quickly shifted our focus to whoever funded the attack on the World Trade Center, and we passed that to Special Operations Command. But we didn't resume the Levy case. Now, when we left off, as I mentioned before on your show, for a professional remote viewer, it only it takes less than an hour, far less than an hour, to determine if someone is dead or alive. That's easy to do in our work.
+
+[00:45:30] Art Bell:  
+Mm-hmm.
+
+[00:45:31] Edward A. Dames:  
+So we knew immediately as a team that she was dead.
 
 [00:45:35] Art Bell:  
 Yeah, you said that.
@@ -1694,10 +1700,22 @@ We know that as remote viewers because associated with it are the Nazca lines. T
 You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild?
 
 [01:52:28] Edward A. Dames:  
-Yes.
+Yes. Yes.
 
 [01:52:33] Art Bell:  
-Just a straight yes. I mean, I tell me more. Tell me more.
+Just a straight yes.
+
+[01:52:33] Edward A. Dames:  
+And-
+
+[01:52:34] Art Bell:  
+I mean, I-
+
+[01:52:36] Edward A. Dames:  
+Yes.
+
+[01:52:36] Art Bell:  
+Tell me more. Tell me more.
 
 [01:52:38] Edward A. Dames:  
 That there's there's two there's two parts to this. There's something going on on Mars. I think Ingo Swann, Paul Smith, and I as remote viewers know this to be true.

@@ -242,7 +242,7 @@ Yeah. All right, Frances. If you wouldn't mind, I would like to talk to your co-
 Yeah, it's you know I've never been one to back down on anything, so you know it's going to go through, and we're going to have a I would say a pretty exciting year and lots of fun.
 
 [00:27:15] Art Bell:  
-Well, what the hell? It's only one life, right? One life to live. Might as well live it up. All right. If Steve Bassett is there, Frances,
+Well, what the hell? It's only one life, right? One life to live. Might as well live it up. All right. If Steve Bassett is there, Frances, put him-
 
 [00:27:25] Frances Emma Barwood:  
 I'm getting him. He picked up the extension. I don't know-
@@ -254,7 +254,13 @@ Yeah, I picked up. Yeah.
 Okay, I'm going to hang up.
 
 [00:27:30] Art Bell:  
-All right. Right. Good, Steve. You're good and loud here. I don't know if you heard what I just said to Frances.
+All right.
+
+[00:27:31] Frances Emma Barwood:  
+Bye-bye.
+
+[00:27:31] Art Bell:  
+Good, Steve. You're good and loud here. I don't know if you heard what I just said to Frances.
 
 [00:27:34] Stephen Bassett:  
 Yes, I did.

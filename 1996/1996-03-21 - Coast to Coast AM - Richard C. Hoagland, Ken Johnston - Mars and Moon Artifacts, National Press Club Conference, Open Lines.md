@@ -918,6 +918,9 @@ But you, with executive order, can give everyone clemency, no blame. Nobody's si
 [01:14:06] Ken Johnston:  
 Does that mean I'm going out on that limb a little further?
 
+[01:14:06] Richard C. Hoagland:  
+The process, Art, is working.
+
 [01:14:08] Art Bell:  
 So how do you react to that, Ken?
 

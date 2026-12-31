@@ -1175,6 +1175,9 @@ Well, I'm not sure that I'm fully satisfied with that answer.
 [00:59:45] Caller 5:  
 Oh, there's more.
 
+[00:59:46] Art Bell:  
+I-
+
 [00:59:46] Caller 5:  
 There's much more.
 
@@ -1233,7 +1236,13 @@ Is the compensation pay whatever it is you get for being a man in black good?
 Very.
 
 [01:01:48] Art Bell:  
-Very. One one would expect so, particularly with your rank. All right, hold on a moment. We'll be right back.
+Very?
+
+[01:01:49] Caller 5:  
+Say the least.
+
+[01:01:50] Art Bell:  
+One would expect so, particularly with your rank. All right, hold on a moment. We'll be right back.
 
 [01:03:03] Art Bell:  
 I've done it a bit, the Man in Black, and I'm going to let him answer a few more questions, and then we're going to talk to a guy who says he manufactures and distributes time machines. Am I?
@@ -3383,13 +3392,13 @@ At the time of death.
 Actually, not just talking about. I finally encountered a doctor who sent me a legitimate, real study from I think it was 1907 or so. I've got it here somewhere, and they did very careful scientific measurements and absolutely proved there was a three-quarter ounce change in weight, which could not be accounted for by body bodily fluids, gases, or anything else at the instant of death.
 
 [02:28:23] Caller 22 (Dave):  
-Well, Art, I can tell you that they still do that today. It's
+Well, Art, I can tell you that they still do that today. It's something-
 
 [02:28:30] Art Bell:  
 How do you know that?
 
 [02:28:31] Caller 22 (Dave):  
-Well, I go to the hospitals. I pick them up. I previously went to hospitals and pick people up. We go to nursery homes and pick people up, and that is a lot of the things that we did. We could just tell by an average person how much their fluids and their gases should weigh, and sometimes there was a difference in somebody where it would be near a pound,
+Well, I go to the hospitals. I pick them up, or I previously went to hospitals and pick people up. We go to nursery homes and pick people up, and that is a lot of the things that we did. We could just tell by an average person how much their fluids and their gases should weigh, and sometimes there was a difference in somebody where it would be near a pound,
 
 [02:28:55] Art Bell:  
 A pound
@@ -3401,10 +3410,10 @@ near a pound that we could not figure out where it went, and it wasn't that we c
 Why?
 
 [02:29:16] Caller 22 (Dave):  
-And they call it the invisible weight. And it's scary because well,
+And they call it the invisible weight. And it's scary because-
 
 [02:29:23] Art Bell:  
-that defies all logic. It defies.
+Well, that defies all logic. It defies-
 
 [02:29:25] Caller 22 (Dave):  
 Yeah, exactly, exactly. And it was funny because I heard you with Leonard Nimoy the other night, and all my friends call me Spock because I seem to you know be such a logical person. You know, somebody asks me for directions, I'll tell them. You know, they should make a right after this street. You know, you should see this. You know, sign for this gas station immediately, and things like that. It's like when I do something, I do it you know ten thousand times past where it should be done, and I do things precisely. And

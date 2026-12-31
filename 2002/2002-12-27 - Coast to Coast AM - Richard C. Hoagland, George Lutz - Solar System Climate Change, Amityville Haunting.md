@@ -707,7 +707,7 @@ Yes.
 Where we reduce to X number of warheads. Well, I was looking at the numbers and I could not believe what I saw because against all his key advisers and particularly Rumsfeld, Don Rumsfeld, as the head of the Defense Department, was arguing strenuously in these NSA meetings that Woodward got the minutes of. I mean, I don't know how he did it, but he got some astonishing first-hand information as to what was going on in this critical period of history. Rumsfeld is arguing against going to the Soviets and writing a treaty. Bush says we're going to do it, and he did it. In the treaty, it says that by 2012, which I thought was a fascinating date to choose,
 
 [00:40:06] Art Bell:  
-This sure is, yes.
+Sure is, yes.
 
 [00:40:07] Richard C. Hoagland:  
 We will reduce warheads on both sides to between 1,700 and 2,200 nuclear warheads. Now, if you add those two numbers,
@@ -1019,10 +1019,13 @@ Okay.
 Kathy has a ministry that feeds thousands of people in Phoenix every year, homeless people.
 
 [00:56:58] Art Bell:  
-Uh-huh.
+Uh-huh. Then you met this, and you're going to have to help me with his name, Father
 
-[00:57:00] Art Bell:  
-Then you met this, and you're going to have to help me with his name, Father Ralph, is it?
+[00:57:05] George Lutz:  
+Sure.
+
+[00:57:05] Art Bell:  
+Ralph, is it? Pec-
 
 [00:57:06] George Lutz:  
 Father Ralph Pecoraro.
@@ -1604,7 +1607,7 @@ And then there was there were we would wake up in the morning and we would find 
 So what did you do with this stuff? Just try and clean it up, or what?
 
 [01:36:32] George Lutz:  
-Was like spots. It wasn't like a, you know, a big mess of some kind. It just, it tracked from room to room.
+Well, it was like spots. It wasn't like a, you know, a big mess of some kind. It just, it tracked from room to room.
 
 [01:36:39] Art Bell:  
 Huh.

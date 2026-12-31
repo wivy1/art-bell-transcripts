@@ -1679,7 +1679,13 @@ My question for Dr. Greene is: I've been studying one of the neo-pagan religions
 Actually, that's a damn good question. What we think of as magic is something that happens that we have no explanation for, Doctor. He puts it in your language. What about it?
 
 [02:11:48] Brian Greene:  
-Well, it's difficult for me to comment directly on the particular religion that he's been reading and studying because I don't know anything about it. But let me just-
+Well, it's difficult for me to comment directly on the particular religion that he's been reading and studying-
+
+[02:11:55] Art Bell:  
+Yes.
+
+[02:11:55] Brian Greene:  
+Because I don't know anything about it. But let me just say this.
 
 [02:11:57] Art Bell:  
 Doesn't matter. Doesn't matter.

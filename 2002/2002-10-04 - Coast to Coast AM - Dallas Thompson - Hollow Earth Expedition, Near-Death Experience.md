@@ -2567,10 +2567,16 @@ Yes.
 You might die.
 
 [01:42:59] Dallas Thompson:  
-I actually am here for a reason, and I want to say to people that do have doubts that.
+I actually am here for a reason, and I want to say to people that do-
+
+[01:43:04] Art Bell:  
+But-
+
+[01:43:04] Dallas Thompson:  
+Have doubts that-
 
 [01:43:05] Art Bell:  
-All right, say that when we get back, because we're at the bottom of the hour. I'm Art Bell.
+Well, all right, say that when we get back, because we're at the bottom of the hour. I'm Art Bell.
 
 [01:45:27] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2810,25 +2816,43 @@ A potential problem anyway.
 No, actually, my sight's actually better than ever was, and it happened from the bright light I saw during my NDE experience. That's when I went to the medical doctors, and they said my retinas were burned.
 
 [01:51:29] Art Bell:  
-Well, but what if they're right, and what if you're really legally blind?
+Well, but what if they're right, and what if you're really legally blind? Like-
 
 [01:51:33] Dallas Thompson:  
-Like when that comes to play, I use my dimensional sight, my pineal gland, my third eye, if you will.
+When that comes to play, I use my dimensional sight, my pineal gland, my third eye, if you will.
 
 [01:51:38] Art Bell:  
-Okay, call it dimensional sight. Anyway, call it whatever.
+Okay, caller.
+
+[01:51:39] Dallas Thompson:  
+But-
+
+[01:51:39] Art Bell:  
+Dimensional sight.
+
+[01:51:40] Dallas Thompson:  
+Yeah.
+
+[01:51:40] Art Bell:  
+Anyway, caller, go ahead.
 
 [01:51:41] Dallas Thompson:  
-Anyway, only when I'm reading, that's basically the problem.
+Well, anyway, only when I'm reading, that's basically the problem.
 
 [01:51:44] Art Bell:  
 I see. All right.
 
 [01:51:44] Dallas Thompson:  
-As anything beyond that, I'm fine.
+As far as anything beyond that, I'm fine.
 
 [01:51:46] Art Bell:  
-You're okay. All right. All right. Let the caller ask his question. Okay. Go ahead, caller.
+You're okay. All right. All right. Let the caller ask his question.
+
+[01:51:49] Dallas Thompson:  
+Okay.
+
+[01:51:49] Art Bell:  
+Go ahead, caller.
 
 [01:51:50] Caller 8:  
 Okay, Dallas. Do you expect to run into the Anunnaki or reptilian creators when you get down there?

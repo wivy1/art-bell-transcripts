@@ -116,10 +116,10 @@ I have been digging in the archives on the web here for Coast to Coast, trying t
 Oh yes,
 
 [00:19:15] Caller 2 (Phil):  
-And you have.
+And you have a whole prerecorded-
 
 [00:19:16] Art Bell:  
-And I can't. Oh, damn it! I'm going to think of the name here in a minute. It was a. It was a really interesting experiment, and I. It's not coming to me right now that. will come to me, though. Anyway, proceed.
+And I can't. Oh, damn it! I'm going to think of the name here in a minute. It was a. It was a really interesting experiment, and I. It's not coming to me right now that- It will come to me, though. Anyway, proceed.
 
 [00:19:36] Caller 2 (Phil):  
 Well, I, I, it, I.
@@ -917,10 +917,7 @@ Well, it does for now. If they find another pulsar, it could get all thrown.
 Exactly.
 
 [01:23:26] Art Bell:  
-Okay.
-
-[01:23:27] Art Bell:  
-What about evolution, or what we know about evolution versus you know Adam and Eve and that whole thing?
+Okay. What about, um, what about evolution, or what we know about evolution versus you know Adam and Eve and that whole thing?
 
 [01:23:39] T. Lee Baumann:  
 Yes. Well, evolution, for me personally, and I'm sure for many other scientists, has always been a great argument for why you don't need God, and it certainly was that way for me when all these things began to click about you know the common characteristics of physical light and how they compared with attributes of God that that was one thing, but you still had the theory of evolution out there, just as a thorn in my side. And what science has found, and I'm just totally shocked that people who argue intelligent design don't bring up this concept, which is very well documented, is the fact that there's a period in the Cambrian era. Now, the Cambrian era, you know, back in the dinosaur age, existed between 543 up through 490 million years ago. So it's been you know a while ago.
@@ -967,14 +964,17 @@ I try not to reject any idea. You know, I find even blatant lies probably have s
 [01:27:58] Art Bell:  
 I'm going to give you something to worry you. It's worried me ever since I heard it. Somebody that I interviewed and very much like, John Lear, actually the son of Bill Lear, claims to have not authored this himself, but passed it on from somebody else. He said, "When you die, it is traditional to everybody knows to go to the light. Go to the light." He said, "It's a trick. Don't go to the light. Go to the darkness. The light is a trick," and ever since I heard that, it has bothered the hell out of me.
 
-[01:28:38] Art Bell:  
-Huh.
-
-[01:28:39] T. Lee Baumann:  
-That would bother me.
+[01:28:38] T. Lee Baumann:  
+Uh-huh. That would bother me.
 
 [01:28:40] Art Bell:  
-It doesn't bother you a bit. I know you're into light. But I just thought I'd drop that on you. And
+It doesn't bother you a bit. I know you're into light.
+
+[01:28:45] T. Lee Baumann:  
+Yeah.
+
+[01:28:45] Art Bell:  
+But I just thought I'd drop that on you. And
 
 [01:28:47] T. Lee Baumann:  
 Well, you know, in fact, when I hear people say, "Well, Dr. Baumann, how do you explain the hellish NDEs?
@@ -1128,8 +1128,17 @@ I feel that there is definitely an intimate relationship between God and light, 
 [01:43:05] T. Lee Baumann:  
 But that's the first omni. That's the omni of omnipresence, being everywhere. Now, assume that we as humans could now be light waves, and assume that we can be everywhere in the universe at one time. We would basically know everything that was going on in the universe at that particular moment, wouldn't we? Now, if you expand that and the fact that okay, time does not exist for me now as a light wave, then theoretically, not only do I know everything that is occurring now, but because time does not exist, or stated another way, the past equals the present equals the future. Theoretically, I know of events that have not yet occurred in the future, and I know of events that have taken past, you know, in past times. And so suddenly we're launched into the second Omni, the Omni of omniscience, or being all knowing. So so these are you know, I readily admit they're theoretical, but they make perfect sense. Now, the Omni of omnipotence becomes a little more problematic because there's one particular concept in physics which makes a valid argument for that. What I often tell my audiences, though, is from a simple standpoint, just imagine that you're talking about an entity which can be everywhere in the universe at one time. It probably is not a great giant step to assume that it's probably pretty powerful as well. However, the actual physics argument and the physics concept is one known as renormalization. That's the word normal with R E in the front and isation at the end, and your listeners can actually look it up on the internet if they're interested. But what happened was back in the early 1900s. Again, as physicists were first trying to calculate energy levels of quantum particles, what they found is if they took a very simple atom like the hydrogen atom, or if they took a particle like the electron, when they were first calculating those energy levels, they were coming up with ridiculous, infinite results, which didn't make any sense. What they found was if you look back upon your basic sciences and examine the interaction of electrons with light, you basically can't separate the two. Electrons bounce between one electron orbital of atoms to another by either absorbing energy as light or by giving it off as light. So you really-it's very difficult, if not impossible, to separate the interaction of the electron with the photon. And what physicists resolved was that it was this interaction-the fact that light was contributing the apparent infinities to these calculations-they had to actually devise a mathematical protocol, which is known as renormalization, to eliminate, to cancel out the infinities on both sides of the equations, and only by doing that were they able to get rid of these infinities, which they felt were the result of light. Physicists, a lot of physicists, including some very notable figures, who exist today, have described the technique of renormalization as sleight of hands, like the magician's hand, as tricks, and they just don't buy the concept. They feel it's a false technique which has been placed, you know, within our mathematical world because of a problem that we as humans have had trouble dealing with. So that basically accounts for the three, what I call the three omnis. You add the fourth concept of consciousness, and you know you realize you're using descriptors which are used to describe God. And when you look at the descriptions of God throughout the world's religions, you look at the fact that the being of light in the near-death experience is often identified with God. It just seemed like there was a connection there that was very difficult to refute.
 
-[01:47:45] T. Lee Baumann:  
-All right, that that's kind of how I got from point A to point B in my life and wrote my first book.
+[01:47:46] Art Bell:  
+All right.
+
+[01:47:46] T. Lee Baumann:  
+That, that that's kind of how I got from point A to point B
+
+[01:47:50] Art Bell:  
+Right.
+
+[01:47:50] T. Lee Baumann:  
+In my life and wrote, wrote my first book.
 
 [01:47:53] Art Bell:  
 All right, but as humans, we are able to measure and discern the speed of light, even if light is in its own realm, ignoring time. We're able to measure its speed, right?
@@ -1344,8 +1353,11 @@ Yes.
 [02:12:32] Caller 12 (Mark):  
 Quite a range of topics tonight.
 
+[02:12:36] Art Bell:  
+Mm-hmm.
+
 [02:12:37] Caller 12 (Mark):  
-Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20, 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts out of you and then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
+Uh, just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20, 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts out of you and then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
 
 [02:13:31] Art Bell:  
 Okay, you have a question.

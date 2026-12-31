@@ -127,7 +127,13 @@ Never, huh?
 No, it continues using its own energy.
 
 [00:15:43] Art Bell:  
-It does not deplete at that rate. It just okay. Well, all right. You contact me by email. I have indeed issued this challenge. So if you got the goods, I'll figure out a way to have security and have the time to examine it. All right.
+It does not deplete at that rate. It just-
+
+[00:15:45] Caller 1:  
+No.
+
+[00:15:46] Art Bell:  
+Okay. Well, all right. You contact me by email. I have indeed issued this challenge. So if you got the goods, I'll figure out a way to have security and have the time to examine it. All right.
 
 [00:15:58] Caller 1:  
 Yeah.
@@ -220,7 +226,7 @@ But the other thing I wanted to mention was the collective consciousness you tal
 Yes.
 
 [00:18:01] Caller 2 (Chris):  
-It reminded me of something I read in the Bible once, in Genesis 11 verse 6. I'm not going to quote it to you. I'll just tell you the
+It reminded me of something I read in the Bible once, in Genesis 11 verse 6. I'm not going to quote it to you. I'll just tell you the gist of it.
 
 [00:18:07] Art Bell:  
 Paraphrase it.
@@ -836,10 +842,10 @@ Well, yes and no. Let me tell you the yes and the no of that. We're still workin
 Okay.
 
 [00:51:02] Richard Boylan:  
-So the human genome is not nailed down absolutely 100% yet. Granted that it's fairly well nailed down. The challenge in detecting non-human genes, I would estimate in these star kids and adult star seeds, for that matter, the extraterrestrial component, the extraterrestrial genes in their overall makeup, you know, chromosomal package, genome, perhaps is something on the order of 15 to 30%. It's not like the 50
+So the human genome is not nailed down absolutely 100% yet. Granted that it's fairly well nailed down. The challenge in detecting non-human genes, I would estimate in these star kids and adult star seeds, for that matter, the extraterrestrial component, the extraterrestrial genes in their overall makeup, you know, chromosomal package, genome, perhaps is something on the order of 15 to 30%. It's not like the 50-50.
 
 [00:51:45] Art Bell:  
-But even so,
+Okay. But even so, that's a lot.
 
 [00:51:47] Richard Boylan:  
 But the problem with that is we, you know, we the lab scientists doing a genome analysis has to know what extraterrestrial genes look like, the genome, to kind of do a side by side with the standard human genome and see where these hybrids deviate. But the trouble is that the genome of certain extraterrestrial races has been worked, but all of that is extremely classified and denied in government labs. Dr. Michael Wolf, that I've associated with before his death, indeed worked on just such work and indicated the government had been at it for decades before.
@@ -1007,7 +1013,7 @@ True.
 There are billions and billions of stars out there with planets revolving around them, and the idea that Earth is a rare, unique is something not held any longer by the astronomical community. Furthermore, the star visitors have the kind of technology to conform planets to livable conditions, even when they're not currently found that way, as is currently going on with Mars. Even in the last several decades, Mars is starting to develop atmosphere and thicken up, and other changes, developing life patterns season seasonally that earlier in earlier decades, astronomers did not see happening on there the fading and coming of green with the seasons.
 
 [01:13:41] Art Bell:  
-Since you mentioned Mars, you know it's quite something right now with the lander there and everything. Do you think there once was some sort of civilization on Mars in a day when it had a thick atmosphere and lots of water flowing on the surface and all the rest of it? Would that be your
+Since you mentioned Mars, you know it's quite something right now with the lander there and everything. Do you think there once was some sort of civilization on Mars in a day when it had a thick atmosphere and lots of water flowing on the surface and all the rest of it? Would that be your impression?
 
 [01:13:59] Richard Boylan:  
 Well, Dr. Wolf says that that is the case, and it certainly looks like you know what Richard Hoagland has said. The Cydonia complex is clearly not art, not natural land features. It's artificial.
@@ -1424,10 +1430,16 @@ Speaking of journeys to the stars, our president, coming up probably on Wednesda
 Well, in my never-ending search to push the envelope a little bit. I would say that is A, true, and B, a cover story. And the reason I say it's a cover story is that I've been informed by Dr. Wolf and others. Bob Dean's alluded to it too. That we already have a tiny station on the moon and a very minuscule forward observation post on Mars. And people say, "What do you mean? Apollo 17 was the last thing we sent up to the moon." No, it is not. We have not only anti-gravity discs that hover above Area 51 and other places, but we have larger anti-gravity craft in our secret military fleet that are spacefaring. Have gone out and.
 
 [02:08:25] Art Bell:  
-But gee, doctor, that would make the public space program a sham. It would mean that we've killed astronauts with no cause other than to maintain secrecy.
+But gee, doctor, that would make the public space program a sham.
 
-[02:08:39] Richard Boylan:  
-It's an elaborate cover program too. Cape Canaveral, Cape Kennedy is a cover program. Those rockets that blast off with extremely explosive chemicals pushing them is 1945 technology. You would think it's a bit curious that we haven't moved ahead in the last 55 years from that. Well, officially at Cape Canaveral, we haven't moved ahead. Unofficially, behind the scenes at Area 51 in King Mountain, Utah, and some other places, we have a fleet of a variety of size anti-gravity craft. Some of which have gone out to the moon and Mars, and also service an undeclared space station up in space that has nothing to do with the current one being built. It's been up there for three decades. There's a whole program of secret military astronauts trained at a facility next to but not part of the Air Force Academy at Colorado Springs, and I've detected where that is. There, done a little recon. Oh, and they staff flights that have gone out of Vandenberg Air Force Base and Beale Air Force Base in Northern California. Now they tend to generate out of the King Mountain facility in Utah and go up into space. Not all of them go to space. Some of them do work on Earth, out in high-altitude flights, recon, and occasionally military interdiction stuff.
+[02:08:30] Richard Boylan:  
+Well-
+
+[02:08:30] Art Bell:  
+It would mean that we've killed astronauts with no cause other than to maintain secrecy.
+
+[02:08:37] Richard Boylan:  
+Well, the cause is, it's an elaborate cover program too. Cape Canaveral, Cape Kennedy is a cover program. Those rockets that blast off with extremely explosive chemicals pushing them is 1945 technology. You would think it's a bit curious that we haven't moved ahead in the last 55 years from that. Well, officially at Cape Canaveral, we haven't moved ahead. Unofficially, behind the scenes at Area 51 in King Mountain, Utah, and some other places, we have a fleet of a variety of size anti-gravity craft. Some of which have gone out to the moon and Mars, and also service an undeclared space station up in space that has nothing to do with the current one being built. It's been up there for three decades. There's a whole program of secret military astronauts trained at a facility next to but not part of the Air Force Academy at Colorado Springs, and I've detected where that is. There, done a little recon. Oh, and they staff flights that have gone out of Vandenberg Air Force Base and Beale Air Force Base in Northern California. Now they tend to generate out of the King Mountain facility in Utah and go up into space. Not all of them go to space. Some of them do work on Earth, out in high-altitude flights, recon, and occasionally military interdiction stuff.
 
 [02:10:26] Art Bell:  
 Well, doctor, there are many who feel it was. I was a child when man stepped on the moon. I remember watching it on TV.
@@ -1759,8 +1771,8 @@ Well, the monatomic elements of the platinum group, specifically the gold that w
 [02:35:40] Richard Boylan:  
 You're talking about Ark of the Covenant, that far back kind of stuff?
 
-[02:35:44] Caller 13:  
-Yeah, David Hudson rediscovered it down in Arizona.
+[02:35:43] Caller 13:  
+Yeah, pretty much. Yeah, David Hudson rediscovered it down in Arizona.
 
 [02:35:46] Richard Boylan:  
 Yeah yeah I'm aware of that and there's some indication they think that's the manna of the Old Testament times and some of the material that was used for some of the miracles in biblical ancient times,

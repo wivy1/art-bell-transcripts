@@ -153,7 +153,13 @@ That's what I meant.
 Yeah, yeah, we have them, and they were played over Milwaukee radio TV station last night, or a couple nights ago. And they come in six at a time. Sometimes they do aerobatic feats and everything.
 
 [00:23:59] Art Bell:  
-Yeah, it really does appear as though this whole thing works. This whole intent thing really does work. I don't know how, but it works. And I wouldn't be surprised if tonight. Well, we've already had it yesterday. We just had a landslide after we tried it. But tonight and over the next several days, I would expect major sightings. I would hope for them, and I would hope also that they would be peaceful. Guest, no, actually, it's a wild card line. You're on the air. Hello. Going once, going twice, gone. Wild card line four, you're on the air. Would have been. Wild card line three, you're on the air. Hello. Hello.
+Yeah, it really does appear as though this whole thing works. This whole intent thing really does work. I don't know how, but it works. And I wouldn't be surprised if tonight. Well, we've already had it yesterday. We just had a landslide after we tried it. But tonight and over the next several days, I would expect major sightings. I would hope for them, and I would hope also that they would be peaceful. Guest, no, actually, it's a wild card line. You're on the air. Hello. Going once, going twice, gone. Wild card line four, you're on the air. Would have been. Wild card line three, you're on the air.
+
+[00:24:47] Caller 3:  
+Hello?
+
+[00:24:48] Art Bell:  
+Hello.
 
 [00:24:49] Caller 3:  
 Yes. This is Art Bell?
@@ -399,10 +405,22 @@ Okay, so whatever this was spinning.
 It was spinning like it was rotating at a looked like a really like a good angle, like pretty steep.
 
 [00:33:19] Art Bell:  
-Well, number one, you if you see the space station, it's kind of like a star moving in a predictable course across the sky.
+Well, number one, you if you see the space station, it's kind of like a star moving-
+
+[00:33:26] Caller 8 (Jeff):  
+Right.
+
+[00:33:26] Art Bell:  
+In a predictable course across the sky.
 
 [00:33:29] Caller 8 (Jeff):  
-And this exactly, and this thing was, it was, it was hovering more than it was. It was like hovering and rotating. And I blinked. I'm. I had a flashlight. I had a very kind of high powered magnum flashlight. We were here for a convention, and I took it, and I hit the light three times up in the sky, and it blinked back three times.
+And this exactly, and this thing was, it was, it was hovering more than it was.
+
+[00:33:35] Art Bell:  
+Ah.
+
+[00:33:35] Caller 8 (Jeff):  
+It was like hovering and rotating. And I blinked. I'm. I had a flashlight. I had a very kind of high powered magnum flashlight. We were here for a convention, and I took it, and I hit the light three times up in the sky, and it blinked back three times.
 
 [00:33:53] Art Bell:  
 All right, I appreciate the call. There you go. That's the kind of thing that I got thousands of emails about now. Coincidence? I think not. Our intent produced something, and I would look for it tonight as well. You might want to take a very careful look at your skies tonight, with the amount of intent flashing out there. I'm going to try it one more time here at the top of the hour. All we're trying to do is send a blast outward, asking whoever it is to go ahead and show themselves. Nothing more than dramatic. Nothing more dramatic than that. Just a showing, and if it's like last night, then I have got to begin to declare this a success. This is amazing. What intent and what mass minds can do together is absolutely amazing. I'm still very hesitant to explore other areas, but damn it, every time I've tried it, every time I've tried this with all of you, it has worked. Simple as that. Wildcard line, you're on the air. Good morning.
@@ -694,7 +712,13 @@ I'm an advisor to one oil company, actually two oil companies, and we're very mu
 That's true. That's absolutely true. Do you think their expectations are realistic?
 
 [01:17:49] Ralph Sawyer:  
-I think the government has a good handle on things right now. I think they can continue as long as they can keep the economic engine growing at about 10% a year, and can solve some of these energy issues and such, and also achieve a bit of national prestige because whenever you have internal unrest, you always play the you know external crisis card. I mean, of course, yes. You know, North Korea threatening us-we got to you know all the people come to the rescue of the party and all that stuff. I think they're you know they're going to achieve their objectives, and I can see them dominating the world in 2050.
+I think the government has a good handle on things right now. I think they can continue as long as they can keep the economic engine growing at about 10% a year, and can solve some of these energy issues and such, and also achieve a bit of national prestige because whenever you have internal unrest, you always play the you know external crisis card. I mean, you know-
+
+[01:18:10] Art Bell:  
+Of course, yes.
+
+[01:18:11] Ralph Sawyer:  
+You know, North Korea's threatening us-we got to you know all the people come to the rescue of the party and all that stuff. I think they're you know they're going to achieve their objectives, and I can see them dominating the world in 2050.
 
 [01:18:23] Art Bell:  
 In 2050, all right, hold it right there, Ralph. Dominating the world in 2050, and I know that's hard for the American mind to grasp because right now we dominate the world. Is our tenure really that short? From the High Desert, I'm Art Bell.
@@ -758,7 +782,13 @@ Exactly.
 Now the Chinese have been, you know, we live in an information world, and the Chinese have been very actively spying on us for some time, and they're very active on the internet in that regard as well. What, where's that going?
 
 [01:33:22] Ralph Sawyer:  
-Well, cyber warfare is the new form of what we call Mao Zedong's people's warfare. You may recall during the revolution when the communists came to power, they used massive human wave attacks and large armies. That was called people's warfare, right? Well, for the new information age, and Sun Tzu's thinking is very much being used for this as well. New information age is cyber warfare. Easiest way to defeat your opponent, according to traditional military thinking, is to thwart his plans and alliances. Well, everything in a net-centric world is dependent on computers. So the Department of Defense computers are constantly under attack, and in fact, just this past fall, the Naval War College down in Newport, their system was severely compromised, and they had to shut down 100% just before a major conference on Chinese energy policies. That was not a coincidence, of course. It's known that cyber warfare college is able to penetrate virtually every corporation in the United States. And about 18 months ago, they destroyed the hard drives on the two computers that I connect to the internet because I had given talk, which was somewhat critical of them. And after I got my 18,000 pernicious emails with some very interesting language, they also managed to insert worms, and that was the end of my hard drives.
+Well, cyber warfare is the new form of what we call Mao Zedong's people's warfare. You may recall during the revolution when the communists came to power, they used massive human wave attacks and large armies. That was called people's warfare.
+
+[01:33:37] Art Bell:  
+Right.
+
+[01:33:39] Ralph Sawyer:  
+Well, for the new information age, and Sun Tzu's thinking is very much being used for this as well. New information age is cyber warfare. Easiest way to defeat your opponent, according to traditional military thinking, is to thwart his plans and alliances. Well, everything in a net-centric world is dependent on computers. So the Department of Defense computers are constantly under attack, and in fact, just this past fall, the Naval War College down in Newport, their system was severely compromised, and they had to shut down 100% just before a major conference on Chinese energy policies. That was not a coincidence, of course. It's known that cyber warfare college is able to penetrate virtually every corporation in the United States. And about 18 months ago, they destroyed the hard drives on the two computers that I connect to the internet because I had given talk, which was somewhat critical of them. And after I got my 18,000 pernicious emails with some very interesting language, they also managed to insert worms, and that was the end of my hard drives.
 
 [01:34:54] Art Bell:  
 What was it you said that brought this on?
@@ -837,8 +867,17 @@ All right, Fred, in somewhere in Pennsylvania, you're on with Ralph Sawyer. Hi.
 [01:45:19] Caller 12 (Fred):  
 Hey, Art. I've been listening to you since the old KDWN days. I got a question for, actually, a couple questions for Ralph, and it concerns the Chinese in our society. The Chinese is a major industrial society right now, and is growing, growing every day. We're becoming a service industry, but the best thing we could ever do make silicon chips out of Silicon Valley. That is not going to help us in the oncoming war that I believe that will take place. And what can we do as the United States citizens to you know change this direction of our country from a service industry to a industrial industry?
 
-[01:46:12] Ralph Sawyer:  
-Well, my opinion is that we're kind of in the last days of Rome. Yes, and we do not have any. And this is sort of one of my favorite issues. It has nothing to do with China. We have never had a kind of debate on what our national self-interest is here. We're too busy being divisive. And you know flagellating each other. At some point, we should have sat down and said certain policies are in the United States' best interest. We shouldn't allow the export of certain technologies or proprietary processes. It's one thing if your shoe factories, which are kind of a dirty, polluting industry, goes overseas. It's another thing when your television manufacturers and then your computer manufacturers and all your high-tech applications, your fiber optic manufacturers, and now all your research and development is starting to go overseas. And as you say, we are becoming a service industry. The only people are going to be making money are developers doing property, and you know everybody else going to be working in McDonald's.
+[01:46:12] Art Bell:  
+Hmm.
+
+[01:46:13] Ralph Sawyer:  
+Well, my opinion is that we're kind of in the last days of Rome.
+
+[01:46:17] Art Bell:  
+Yes.
+
+[01:46:18] Ralph Sawyer:  
+And we do not have any- And this is sort of one of my favorite issues. It has nothing to do with China. We have never had a kind of debate on what our national self-interest is here. We're too busy being divisive. And you know flagellating each other. At some point, we should have sat down and said certain policies are in the United States' best interest. We shouldn't allow the export of certain technologies or proprietary processes. It's one thing if your shoe factories, which are kind of a dirty, polluting industry, goes overseas. It's another thing when your television manufacturers and then your computer manufacturers and all your high-tech applications, your fiber optic manufacturers, and now all your research and development is starting to go overseas. And as you say, we are becoming a service industry. The only people are going to be making money are developers doing property, and you know everybody else going to be working in McDonald's.
 
 [01:47:15] Art Bell:  
 Sean in upstate New York, you're on with Ralph.
@@ -862,13 +901,22 @@ Well, I think this is where the question of a consensus or a debate on our natio
 Christopher in Colorado, you're on with Ralph.
 
 [01:50:17] Caller 14 (Christopher):  
-Yes, first of all, Mister Bell, I've been listening ever since my good friend Alvy turned me on to you in the '80s, and I've enjoyed immensely. Mister Sawyer, is it?
+Yes, first of all, Mister Bell, I've been listening ever since my good friend Alvy turned me on to you in the '80s, and I've enjoyed immensely.
+
+[01:50:28] Art Bell:  
+Thank you.
+
+[01:50:28] Caller 14 (Christopher):  
+Mister Sawyer, is it?
+
+[01:50:30] Art Bell:  
+Yes.
 
 [01:50:30] Ralph Sawyer:  
 Yes, sir.
 
 [01:50:30] Caller 14 (Christopher):  
-I have a couple questions for you. One, I heard a figure thrown out that 70 of China's gross national product is represented in Walmart. And the other question I had for you, and I'll listen on the air, is what can we do as Americans? I mean, besides not going to Walmart, which I don't do for that particular reason, what can we do as Americans to have any effect on all this?
+I have a couple questions for you. One, I heard a figure thrown out that 70% of China's gross national product is represented in Walmart. And the other question I had for you, and I'll listen on the air, is what can we do as Americans? I mean, besides not going to Walmart, which I don't do for that particular reason, what can we do as Americans to have any effect on all this?
 
 [01:51:01] Art Bell:  
 All right, people tend to boil it down to Walmart, and Walmart is a big buyer of Japanese goods. There's no question about it. How big? How much of it's Walmart?
@@ -1365,7 +1413,7 @@ I'm sorry.
 Can't do, huh?
 
 [02:15:15] Caller 24 (Tim):  
-Yeah, I haven't learned how to really speak your psychically, and I'm learning how.
+Yeah, I haven't learned how to really speak your psychically, and I'm learning how. Slowly.
 
 [02:15:22] Art Bell:  
 All right, well, okay. Give me a call back when you get past yes or no, because as I mentioned, they have those little black balls that will do that for you. Wildcard line, you're on the air. Good morning.

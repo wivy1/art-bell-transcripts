@@ -835,16 +835,28 @@ Into argon. Now argon's a gas, and so it gets trapped inside the crystals of the
 Well, what if I say to you, well, suppose the argon gas got there in some manner other than what you have described? Are you saying that's impossible?
 
 [00:46:58] Hank Wesselman:  
-Well, what you do is you put the rocks in a tube, and then you vacuumize it, so to speak. You suck all the atmosphere out of the tube,
+Well, what you do is you put the rocks in a tube, and then you vacuumize it, so to speak.
+
+[00:47:03] Art Bell:  
+Uh-huh.
+
+[00:47:04] Hank Wesselman:  
+You suck all the atmosphere out of the tube,
 
 [00:47:06] Art Bell:  
 Right?
 
 [00:47:06] Hank Wesselman:  
-And then you burn off any atmospheric argon with a laser, and then you finally vaporize the crystal with the laser itself, releasing the gas.
+And then you burn off any atmospheric argon with a laser,
+
+[00:47:09] Art Bell:  
+Okay.
+
+[00:47:09] Hank Wesselman:  
+And then you finally vaporize the crystal with the laser itself, releasing the gas.
 
 [00:47:13] Art Bell:  
-Yeah, I think.
+Okay, I think I-
 
 [00:47:14] Hank Wesselman:  
 And this way, you prevent contamination.
@@ -1327,7 +1339,19 @@ No, they actually did a great job, and everyone in my town, the town that I live
 Right.
 
 [01:11:14] Hank Wesselman:  
-Virtually everybody was either Christian or Muslim in that town, but when it came time for the planting or the harvest, everybody, Christians and Muslims alike, would go down to the sacred grove, and that's when they'd get out the sacred wood carvings and the masks, and they would invite the ancient spirits of the land to come and reside in those images, so they could dance them, so they could sacrifice to them, because everybody knew what would happen if you insulted the ancient spirits of the land. You know, your harvest would be nothing, your children would die of starvation, and so everybody, Christian and Muslim alike, were you know animists underneath that that Christian or Muslim veneer.
+Virtually everybody was either Christian or Muslim in that town.
+
+[01:11:17] Art Bell:  
+Okay.
+
+[01:11:18] Hank Wesselman:  
+But when it came time for the planting or the harvest,
+
+[01:11:22] Art Bell:  
+Right.
+
+[01:11:22] Hank Wesselman:  
+Everybody, Christians and Muslims alike, would go down to the sacred grove, and that's when they'd get out the sacred wood carvings and the masks, and they would invite the ancient spirits of the land to come and reside in those images, so they could dance them, so they could sacrifice to them, because everybody knew what would happen if you insulted the ancient spirits of the land. You know, your harvest would be nothing, your children would die of starvation, and so everybody, Christian and Muslim alike, were you know animists underneath that that Christian or Muslim veneer.
 
 [01:11:53] Art Bell:  
 Isn't that interesting?
@@ -1962,7 +1986,7 @@ But you know, when art appears, you know, something very interesting occurs. Whe
 Interesting.
 
 [01:47:23] Hank Wesselman:  
-It's a very symbolic way of expressing the self. You know, it implies some kind of neural rewiring in the brain. The brain didn't get bigger, but we were using the brain differently, so that you know I could draw a picture of an animal on a cave wall, and you'd recognize it because you would recognize that symbol. And this made was made possible by a kind of an associative thinking or an associative learning. This is something the Neanderthal people apparently couldn't do. It was a tremendous advance, and from that point onward, we really have behaviorally modern people who dominate the scene, and they replace the archaic types everywhere.
+It's a very symbolic way of expressing the self. You know, it implies some kind of neural rewiring in the brain. The brain didn't get bigger, but we were using the brain differently, so that you know I could draw a picture of an animal on a cave wall, and you'd recognize it because you would recognize that symbol. And this made was made possible by a kind of an associative thinking or an associative learning. This is something the Neanderthal people apparently couldn't do. It was a tremendous advance, and from that point onward, we really have behaviorally modern people who dominate the scene, and they replace the archaic types everywhere in the world.
 
 [01:48:02] Art Bell:  
 Well, maybe you can comment then on the behavior being exhibited right now by the people who took those World Trade Center buildings down, destroyed the Pentagon, and by now, and in breaking news tonight, by the way, a U.S. a car bomb at the U.S. consulate in Pakistan. You know this kind of modern behavior that is just a modern version of what you're describing. I mean, so how have we changed so much, or is it just by is sheer numbers? I mean, not as many doing it now as then, or what?

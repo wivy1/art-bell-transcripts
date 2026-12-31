@@ -875,13 +875,13 @@ Even that has its downside because then you start to get tempted to get too lazy
 Pastor Bradley, who faxes me every now and then, a PhD himself, a Jesuit, wrote the following: Dear Art, with regard to the announcement concerning the robot, how long until someone goes to turn off one of these robots and its hand reaches out, stops the person, and says no?
 
 [00:58:29] Caller 13 (Bill):  
-Yeah. The fear the robot turning against you.
+Yeah. Always the fear of the robot turning against you.
 
 [00:58:33] Art Bell:  
 Something like that, yes. Thank you. Imagine that, folks. You reach out to throw the off switch, and it goes no. Grabs your hand firmly, not crushingly yet, but says no. You will not turn me off. West of the Rockies, you're on the air. Hi.
 
 [00:58:57] Caller 14 (Pete):  
-Well, good evening, Arthur. This is Pete in Portland.
+Well, good evening, Art. This is Pete in Portland.
 
 [00:58:59] Art Bell:  
 Pete in Portland.
@@ -1091,10 +1091,22 @@ And this is not a tape we're about to hear, is it?
 No, this is actually the cat.
 
 [01:07:25] Art Bell:  
-All right, you're going to have to try to get close, whisker close here, or. Give it a try.
+All right, you're going to have to try to get close, whisker close here, or it's-
+
+[01:07:31] Caller 18:  
+Okay.
+
+[01:07:32] Art Bell:  
+All right, give it a try.
 
 [01:07:33] Caller 18:  
-Alley, come here. Say milk. Milk. Could you hear her?
+Alley, come here. Say milk.
+
+[01:07:39] Art Bell:  
+Milk.
+
+[01:07:40] Caller 18:  
+Could you hear her?
 
 [01:07:41] Art Bell:  
 I heard one milk.
@@ -1286,7 +1298,7 @@ Say it, girl.
 Yeah, I heard it.
 
 [01:13:46] Caller 21 (John):  
-Well, come on, say mama. Say mama, Laika. Say mama. Say it. Say mama, baby. I gotta give her one.
+Well, come on, say mama. Say mama, Laika. Say mama. Come on, say it. Say mama, baby. I gotta give her one.
 
 [01:13:59] Art Bell:  
 All right, wait a minute now. Your dog's name. Let me get your dog's name straight again.
@@ -1496,7 +1508,7 @@ Yeah, my name is Johnny.
 Johnny, you must be talking into a tin can. I can't hear you.
 
 [01:19:13] Caller 25 (Johnny):  
-Oh, okay. Well, let me change to a real phone.
+Oh, okay. Well, let me change to another phone real quick here.
 
 [01:19:16] Art Bell:  
 How about changing to a real phone?
@@ -1664,19 +1676,31 @@ Well, it's He. For the 18 million people out there who might have heard of him o
 Yeah, but how does he receive it back? So we all can hear it, or does it come through him?
 
 [01:22:29] Caller 27 (Ricky):  
-It's just through him. Yeah,
+It's just through him. It's just incredible.
 
 [01:22:31] Art Bell:  
-See, I, yeah, I know, but I have such a problem with that.
+Yeah, see, I- Yeah, I know, but I have such a problem with that.
 
 [01:22:34] Caller 27 (Ricky):  
-It's an incredible act how he does. But here's one flaw in his little game. He says that he can receive information from the ghost. As I said, he can make requests of the ghost for information. But he also says the ghost can affect electrical devices. He'll talk to one person and he'll say, "You've been having trouble with your phone last night." Yes, it was off and on, off and on. He goes, "Yes." Well, that's your dead grandmother. They can affect electrical devices, so my question is, but
+It's an incredible act how he does. But wait, here's one flaw in his little game. He says that he can receive information from the ghost. As I said, he can make requests of the ghost for information. But he also says the ghost can affect electrical devices. He'll talk to one person and he'll say, "You've been having trouble with your phone last night." Yes, it was off and on, off and on. He goes, "Yes." Well, that's your dead grandmother. They can affect electrical devices, so my question is, but
 
 [01:22:59] Art Bell:  
 Why would somebody's dead grandmother screw with your phone?
 
 [01:23:02] Caller 27 (Ricky):  
-Wait, wait, wait, wait. That's not my point. He says that my point is if he can make requests of ghosts and that these ghosts can affect electrical devices, then could he request of a ghost to affect an electrical device under controlled scientific tests under conditions? And I wrote him this letter. I have his address, and I asked him this question, and I got back a an order form for his tapes and videos and things. Huh. I'd like to say something else in addition, if I could, about the Bermuda Triangle.
+Wait, wait, wait, wait. That's not my point. He says that my point is if he can make requests of ghosts and that these ghosts can affect electrical devices, then could he request of a ghost to affect an electrical device under controlled scientific tests-
+
+[01:23:20] Art Bell:  
+Right.
+
+[01:23:21] Caller 27 (Ricky):  
+Under conditions? And I wrote him this letter. I have his address, and I asked him this question, and I got back an order form for his tapes and videos and things.
+
+[01:23:30] Art Bell:  
+Uh-huh.
+
+[01:23:32] Caller 27 (Ricky):  
+I'd like to say something else in addition, if I could, about the Bermuda Triangle.
 
 [01:23:35] Art Bell:  
 Yes.
@@ -1847,10 +1871,10 @@ Yes, sir.
 But Michael handled investigating and following up on witness reports that came to us from Peter up in Seattle,
 
 [01:34:04] Art Bell:  
-Peter Davenport.
+Peter Davenport, right.
 
 [01:34:05] Jim Dilettoso:  
-Peter Davenport, and move on to the degree that they had collected names and followed up somewhat. We there was some controversies at the beginning about how the investigation should be conducted and what was a real investigation versus a club effort.
+Peter Davenport, and MUFON, to the degree that they had collected names and followed up somewhat. We there was some controversies at the beginning about how the investigation should be conducted and what was a real investigation versus a club effort.
 
 [01:34:28] Art Bell:  
 Okay,

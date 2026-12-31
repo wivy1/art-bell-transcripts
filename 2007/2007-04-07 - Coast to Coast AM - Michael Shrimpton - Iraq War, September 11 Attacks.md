@@ -44,13 +44,19 @@ Good evening, Art. It's been a long time since I spoke with you, sir. How you do
 I'm fine. Where are you?
 
 [00:24:36] Caller 2 (Stephen):  
-I'm in Columbus, Georgia. So this is Stephen, your fireworks buddy. How you doing?
+I'm in Columbus, Georgia, sir. This is Stephen, your fireworks buddy. How you doing?
 
 [00:24:39] Art Bell:  
 I'm well.
 
 [00:24:41] Caller 2 (Stephen):  
-Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And, Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley. Nowhere.
+Look here, someone nobody has brought this up. You know, you were mentioning the bees.
+
+[00:24:48] Art Bell:  
+Yes.
+
+[00:24:48] Caller 2 (Stephen):  
+I've kept excellent records for the past 23 years on the hummingbird return every spring. And, Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley. Nowhere.
 
 [00:25:06] Art Bell:  
 You're kidding. You're kidding. All right, nobody has said a word about humming bees until you.
@@ -134,7 +140,7 @@ But what you came up with is we don't have anywhere to go, we need someone in ag
 Oh well, they're beginning to suggest that might even be the case. What we need is a national reporting center like the CDC or the FDA for animals. It's as simple as that. We need the truth. We need it quickly. And if this doesn't do it, I can't imagine what would.
 
 [00:31:14] Caller 4 (Roxanne):  
-And we really need some good news, you know. If you start mentioning the quickening, and you start looking around at what's going on with our government, our world, our people, our children, everything, we really got to get our nose to the grindstone and start giving out more of our time, and start protesting. Whatever we got to do to get ourselves involved, get off the couch. We need to do it because we're going to go down if we don't. All right.
+And we really need some good news, you know. If you start mentioning the quickening, and you start looking around at what's going on with our government, our world, our people, our children, everything, we really got to get our nose to the grindstone and start giving out more of our time, and start protesting. Whatever we got to do to get ourselves involved, get off the couch. We need to do it because we're going to go down if we don't, Art.
 
 [00:31:43] Art Bell:  
 Well, I agree with that. And one way to begin would be to contact your representative, meaning your congressman, your senator, and urge them to immediately put together some sort of reporting center, some sort of CDC, FDA-like organization for pet food, for pet medicines. In other words, it takes a period of time for a medicine, for example, to be approved for human use. Well, maybe it should take some time, and maybe it does. For all I know, but I certainly don't know much about any organization of that sort. All of this developed too slowly. The information was inaccurate. It was reported in sort of a catch as catch can way. A lot of people had to go onto the net. They found incomplete lists of food manufacturers or people who were selling this food. We needed to know exactly who, exactly what lot numbers, all the rest of it. That's still expanding. Hell, it even went into dry food. So the information did not come out appropriately. It did not come out accurately. And the only way we're going to get that, if we can hope to even get it, is to have some kind of organization that puts it all together, then you can assess the risk to your animals. Wildcard line, you're on the air.
@@ -224,7 +230,13 @@ Yes, hi, Art. How you doing?
 I'm okay, sir.
 
 [00:38:56] Caller 7 (Jim):  
-This is Jim. I'm calling on the XM radio. I just thought I'd ahead and make an interesting note there about the honeybees. There, I've been driving the truck for about 15 years now, and last May I hit two swarms of bees with my truck. First time I ever done that within a week's period of time, and I've also noticed that I've been hitting a lot more bats lately. So, you know, I think that you know maybe this galactic cycle that our solar system is, you know, that's affecting our sun, calling causing our sun to, you know, to respond and to act up, and also affect the poles not only here on Earth but Mars, but I think it's probably affecting life as well, and insects, birds, and mammals of that sort-it's affecting their navigation systems. So,
+This is Jim. I'm calling on the XM radio. I just thought I'd go ahead and make an interesting note there about the honeybees there.
+
+[00:39:06] Art Bell:  
+Please.
+
+[00:39:06] Caller 7 (Jim):  
+I've been driving the truck for about 15 years now, and last May I hit two swarms of bees with my truck. First time I ever done that within a week's period of time, and I've also noticed that I've been hitting a lot more bats lately. So, you know, I think that you know maybe this galactic cycle that our solar system is, you know, that's affecting our sun, calling causing our sun to, you know, to respond and to act up, and also affect the poles not only here on Earth but Mars, but I think it's probably affecting life as well, and insects, birds, and mammals of that sort-it's affecting their navigation systems. So,
 
 [00:39:50] Art Bell:  
 All right. Well, that may well be. Try not to hit any more swarms with your truck. In the meantime, nobody really knows why the bees are gone, where they've gone, where the little bee bodies are, and why all this is happening. But if you believe Einstein, we've got three years and counting. I'm Art Bell. Here I am, and we're going to take a sort of a side step here, a little bit away from the paranormal this night. Tomorrow night, back to it. Michael Shrimpton coming up. He's a specialist in national security, is a strategic intelligence and counterterrorism consultant. He has represented U.S. and Israeli intelligence officers, briefed staffers on the Senate Select Committee on Intelligence and the Joint Congressional Inquiry into 9/11. Michael came within 50 yards of operational Hezbollah terrorists in June of 2003 on the Israeli-Lebanon frontier, and addressed panels on terrorism in Washington D.C. and Los Angeles following 9/11. He also actively assisted intelligence and law enforcement agencies in the global war on terror. Was instrumental in exposing the notorious "Hood Abu Ghraib" photograph as a fake. In addition, Michael is represented by two bureaus: the American Program Bureau and the Washington Speakers Bureau, and so on a variety of topics. In a moment, Michael Shrimpton. Before we get into this evening's topic with Michael, I want to ask him on `coasttocoastam.com` right now. We've got a photograph of a plane landing on a carrier, and Michael was actually in that plane that landed on a carrier. It's one of the scariest things I think you can do in life is land on an aircraft carrier, and you know it's you and a hook, and that's it. Michael, what was it like?
@@ -673,8 +685,8 @@ Reason I ask. Reason I ask this first question is because a lot of people, mysel
 [02:04:14] Michael Shrimpton:  
 You can.
 
-[02:04:16] Caller 10 (Eric):  
-You know, explain away with Chinese T-bills why they went around taking all the video tapes from all the surrounding area. Well, one. I'll get to the second question.
+[02:04:14] Caller 10 (Eric):  
+And, you know, explain away with Chinese T-bills why they went around taking all the video tapes from all the surrounding area. Well, one. I'll get to the second question.
 
 [02:04:29] Michael Shrimpton:  
 Eric, there's no doubt the Pentagon was hit by a Boeing 757. It was identified by pilots on the way in. The video footage is not 100% clear, but it's pretty clear that that was a plane going in. Wreckage from the plane was found inside the building, parts of the engines, for example, and it is absolutely clear that the Pentagon was struck by a Boeing 757 being flown at low altitude.
@@ -815,7 +827,13 @@ To my knowledge, no. I mean, I am not aware of that. So far as I know, no major 
 Rob in North Hollywood, California. Your turn with Michael.
 
 [02:13:25] Michael Shrimpton:  
-Hi, Rob. That's a great place to live, North Hollywood.
+Hi, Rob.
+
+[02:13:25] Caller 14 (Rob):  
+Yes, hello.
+
+[02:13:26] Michael Shrimpton:  
+That's a great place to live, North Hollywood.
 
 [02:13:29] Caller 14 (Rob):  
 And I was just wondering, first of all, why when the president walked into that school on September 11th, and he walked in and he saw the very first airplane after it hit the tower, he was advised of that. Then he went to classroom, sat down, and then he was advised of the second aircraft that said we're under attack. Now, why would the president of the United States sit in a chair for nine minutes, knowing the country is under attack, that he is a personal target of terrorism, that there's airplanes hijacked, that in fact where he's sitting there may be an airplane aiming right for the school he's sitting in? Why would he sit for nine whole minutes while people are burning to death in buildings and jumping out on fire, while the country and people are being killed, sitting there for nine minutes? Why isn't he running to one of those phones? The president of the United States used to go into my facility at an FBO, a fixed base operation in airport, used to come into my facility where I work.
@@ -1016,10 +1034,10 @@ You're very welcome.
 Well, I'm always happy to go back on the Alex Jones show. I've been on his show before, but today we're with Art Bell, and very pleased to be on the show. Never been to Florence, Oregon. Been to Florence, Georgia. No, I have to disagree with you, caller. The BBC and the Guardian are hardly reliable, authoritative sources. I probably am a neoconservative. I don't. I don't take any. I used to be liberal in my youth. I've just got more sensible as I get older, and that really is the definition of a neoconservative-a conservative who, basically, a liberal with intelligence that grows up and sees the world for what it is.
 
 [02:37:49] Art Bell:  
-All right, Michael. On that note, we're going to have to say good night. Time is up. Show is over, and all of that. So, I appreciate your being here. Thank you so very much, and you have a good balance of the day in Great-
+All right, Michael. On that note, we're going to have to say good night. Time is up. Show is over, and all of that. So, I appreciate your being here. Thank you so very much, and you have a good balance of the day in Great Britain.
 
 [02:38:00] Michael Shrimpton:  
 Thank you, Art. I'm about to go and have an Easter egg. Been a pleasure to be on the show.
 
 [02:38:03] Art Bell:  
-Take care, my friend, and that's it for this program. I'll be back tomorrow night. I have a lot to say about the bees and a lot more. From the High Desert, I'm Art Bell. Good night.
+All right. Take care, my friend, and that's it for this program. I'll be back tomorrow night. I have a lot to say about the bees and a lot more. From the High Desert, I'm Art Bell. Good night.

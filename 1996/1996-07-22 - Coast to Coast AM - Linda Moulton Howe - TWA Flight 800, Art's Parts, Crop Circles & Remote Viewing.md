@@ -1635,7 +1635,7 @@ That sounds fine.
 All right, good. And listen for the replay. Oh, we're going to have the best of the best on when I'm gone. You're really going to enjoy that. It it won't be. It's all non. Well, with the exception of I don't want to give too much away. I better not give too much away. Anyway, you're going to be surprised. There is going to be a series of the cream de la cream when I'm gone. You just wait. Wildcard line, you're on the air. Hi.
 
 [01:30:22] Caller 21:  
-Kums, right in California.
+KQMS, Redding, California.
 
 [01:30:24] Art Bell:  
 Well, well, well. I haven't heard from you in probably days.
@@ -3934,7 +3934,7 @@ I know.
 But it's a horrible thing. I've been through two of them, and it's just without a doubt. I mean, there's not an employee smiling this week. Trust me.
 
 [02:49:24] Art Bell:  
-I know.
+No, I d— I know.
 
 [02:49:25] Caller 47 (Betty):  
 There really isn't. We are a family, more so I think than most businesses are. They really are. I mean, they all kind of stick together. But I just admire the fact that you're still sticking with us and keep it up, Art.
@@ -4315,19 +4315,19 @@ Okay.
 I told you we don't give-
 
 [03:03:15] Caller 53:  
-My father and I are having a real disagreement, and I'm so tactful that I don't tell him how I disagree. He flies a great deal. He was in New York, and he was playing concerts on the beach in Long Island for five days, and he had a lot of time he and the artist to think about it. He said that the flight left late, eight hundred, and that it it went into L.L. had a flight that was supposed to leave at the time when it was leaving.
+My father and I are having a real disagreement, and I'm so tactful that I don't tell him how I disagree. He flies a great deal. He was in New York, and he was playing concerts on the beach in Long Island for five days, and he had a lot of time he and the artist to think about it. He said that the flight left late, eight hundred, and that it went into- El Al had a flight that was supposed to leave at the time when it was leaving.
 
 [03:03:40] Art Bell:  
 It left one hour late. That's right.
 
 [03:03:43] Caller 53:  
-So my dad says that it was. They thought it was an LL.
+So my dad says that it was. They thought it was an El Al.
 
 [03:03:47] Art Bell:  
 It was one hour delayed, I guess. So
 
 [03:03:49] Caller 53:  
-Is that possible? Why didn't we hear this in the media? That that the natural target would have been an LL, not a TWA. Okay, but here's what I don't tell my father because I don't want it. My father's having so much fun, and he wrote the New York Times his theory, is that when I was watching the day after it happened in the morning, Anna Garcia, she's the news lady from ABC.
+Is that possible? Why didn't we hear this in the media? That that the natural target would have been an El Al, not a TWA. Okay, but here's what I don't tell my father because I don't want it. My father's having so much fun, and he wrote the New York Times his theory, is that when I was watching the day after it happened in the morning, Anna Garcia, she's the news lady from ABC.
 
 [03:04:10] Art Bell:  
 Right.

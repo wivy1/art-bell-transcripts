@@ -158,7 +158,7 @@ But-
 Yeah. From a mid-level executive in any company, all the way up to the CEO, I know how American companies are. They're short-sighted. They're short-term profit-oriented, and what's going on here is that any anybody would be foolish enough to be brave enough to go in and order a gigantic budget in their company to be put toward this effort, the next quarter, of course, they'd be down and he'd be out, and that's what's going on, huh?
 
 [00:22:44] Edward Yourdon:  
-Well, that's how we got ourselves into this position. Now, you asked a moment ago when I and other programmers became aware of this. Well, basically, it was at the beginning of this decade that a lot of computer maintenance programmers could see that this was now a problem looming ahead of them, and they began going to their bosses in the '91, '92, '93 period, which unfortunately was a period of recession in this country. And they'd say to their boss, "You know, we really have to get around to fixing this stuff. It's going to cost $2 million or $3 million."
+Well, that's how we got ourselves into this position. Now, you asked a moment ago when I and other programmers became aware of this. Well, basically, it was at the beginning of this decade that a lot of computer maintenance programmers could see that this was now a problem looming ahead of them, and they began going to their bosses in the '91, '92, '93 period, which unfortunately was a period of recession in this country. And they'd say to their boss, "You know, we really ought to get around to fixing this stuff. It's going to cost $2 million or $3 million."
 
 [00:23:14] Art Bell:  
 Yep.
@@ -974,16 +974,22 @@ That's what it is, 492 days and counting, huh?
 I believe so, maybe 491, but it's somewhere in that range. I'll run my little program here and tell you if you want, but yeah, it's less than 500 days now. 491 days, 21 hours, 32 minutes, and 45 seconds.
 
 [01:37:06] Art Bell:  
-Oh my, you do keep count, don't you?
+Oh my, you do keep current, don't you?
 
 [01:37:08] Edward Yourdon:  
-Well, it's no doubt
+Well, it's-
 
 [01:37:09] Art Bell:  
-With a computer, huh?
+No doubt with a computer, huh?
 
 [01:37:11] Edward Yourdon:  
-Yeah, all of us year 2000 people, have got one of these little screensavers or little programs that counting the countdown for us.
+Yeah, all of us year 2000 people, have got one of these little screensavers or little programs that-
+
+[01:37:15] Art Bell:  
+Counting down.
+
+[01:37:16] Edward Yourdon:  
+Does a countdown for us.
 
 [01:37:17] Art Bell:  
 Yeah, so our military's in trouble, and so when they talk about January 1st, 2000 as a drop dead date, it might have further implications than just the metaphor, huh?

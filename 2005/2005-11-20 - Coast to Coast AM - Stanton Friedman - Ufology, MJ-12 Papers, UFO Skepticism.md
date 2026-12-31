@@ -146,7 +146,7 @@ Absolutely, and what I would see when I looked up was what I would think with my
 Well, the brain tries to make sense out of what doesn't make sense. So you try you know it's your brain is telling you look it has to be a helicopter or it has to be a blimp. It's sitting still.
 
 [00:34:12] Caller 3:  
-Exactly. We're you know we're just trained that way with our Earth senses, and so you try to come up with a quick explanation. You know you're trying to continue driving, and at some point I started to realize this large object circular in its size and in dimensions. It had these lights, and I started to realize there's no compressor noise, and I had never seen a blimp. First of all, nothing can fly that close with the aeronautical laws that close to the ground, immediately above the route A1A, which is a two-lane highway that runs along the Atlantic Ocean, and then of course the blimps, if they do have any lights, generally they're around the square cabin.
+Exactly. We're you know we're just trained that way with our Earth senses, and so you try to come up with a quick explanation. You know you're trying to continue driving, and at some point I started to realize this large object circular in its size and in dimensions. It had these lights, and I started to realize there's no copter noise, and I had never seen a blimp. First of all, nothing can fly that close with the aeronautical laws that close to the ground, immediately above the route A1A, which is a two-lane highway that runs along the Atlantic Ocean, and then of course the blimps, if they do have any lights, generally they're around the square cabin.
 
 [00:35:06] Art Bell:  
 Well, how did this end?

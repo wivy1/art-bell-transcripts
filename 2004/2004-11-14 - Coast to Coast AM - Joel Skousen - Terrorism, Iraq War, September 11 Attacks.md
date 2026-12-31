@@ -1102,10 +1102,10 @@ I have no illusions that Bill Clinton ordered any of those deaths. I don't think
 And but you don't have any information specifically about who they are, right?
 
 [01:31:27] Joel Skousen:  
-Well, I have some suspicions. I mean, example, I have a high-level contact that was in the Reagan administration that talked about high-level dinner in the White House, and David Rockefeller was sitting next to Robert McNamara, and he was sitting with his chair back to back to these guys and heard their conversation. He was high placed personnel director, and he said he overheard Rockefeller talking to McNamara about an upcoming economic meeting. McNamara used to be Secretary of Defense, then he was now chairman of the World Bank, and David Rockefeller turned over and said, "Now listen, Bob, in that meeting, don't commit to anything more or less than what I told you to." So here was David Rockefeller giving orders to the chairman of the World Bank stand to certain things according to how they had met privately, and that indicates power structure above any elected officials. And those are the kinds,
+Well, I have some suspicions. I mean, example, I have a high-level contact that was in the Reagan administration that talked about high-level dinner in the White House, and David Rockefeller was sitting next to Robert McNamara, and he was sitting with his chair back to back to these guys and heard their conversation. He was high placed personnel director, and he said he overheard Rockefeller talking to McNamara about an upcoming economic meeting. McNamara used to be Secretary of Defense, then he was now chairman of the World Bank, and David Rockefeller turned over and said, "Now listen, Bob, in that meeting, don't commit to anything more or less than what I told you to." So here was David Rockefeller giving orders to the chairman of the World Bank to stand to certain things according to how they had met privately, and that indicates power structure above any elected officials. And those are the kinds of-
 
-[01:32:28] Art Bell:  
-Or does it just indicate sort of a piece of advice offered up? I mean, how could you know which?
+[01:32:27] Art Bell:  
+Does it indicate that, or does it just indicate sort of a piece of advice offered up? I mean, how could you know which?
 
 [01:32:34] Joel Skousen:  
 Well, the tone was one of ordering him. One, the tone was one that indicated there was prior agreement about something that Rockefeller, frankly, had no legal right to be involved in. So I'm just saying these are pieces of evidence; they're not proofs, but there are evidence that indicate that Rockefeller has had a high position that tends to surpass normal elected officials.

@@ -271,10 +271,7 @@ I'm not bringing my cat to Portland.
 Okay. He needs to bring somebody to talk to him as an author. I'll just have to look at your book.
 
 [00:11:44] Art Bell:  
-All right, sir. Thank you. I'm not going to take my cat to Portland.
-
-[00:11:49] Art Bell:  
-I can't. I don't even like taking my cat down the street while we're on the subject.
+All right, sir. Thank you. I'm not going to take my cat to Portland. I can't. I don't even like taking my cat down the street while we're on the subject.
 
 [00:11:56] Ken Goddard:  
 Well, please, the listeners out there in the Portland area, do go see him. There's nothing worse for the old ego than to sit there surrounded by all your books and nobody will get near you.
@@ -534,7 +531,7 @@ Well, when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I 
 Where are you going?
 
 [00:18:49] Ken Goddard:  
-I'd be amazed about because Ashland doesn't seem to be the type of city that runs anybody out.
+I'd be amazed at that, 'cause Ashland doesn't seem to be the type of city that runs anybody out.
 
 [00:18:53] Caller 6 (Jeff):  
 No, exactly.
@@ -585,10 +582,34 @@ I've been listening to you, Art, for oh, about a month or so. I've been really i
 Thank you.
 
 [00:19:48] Caller 7 (Steve):  
-And this guest is by far your best, and you are really intelligent. I don't take you that. And this is a great show. I have a question for you. You mentioned last week, or when you introduced Ken as a guest, you said that he would be talking about a virus in Australia. Yes, we've spent a long time doing that. Yeah, you did, and this was concerning rabbits. Yes, I heard something about a virus in Australia, oh, a couple weeks ago that was killing horses. I think it was eating their lungs, and the farmer that owned seven or nine horses that died also caught it. Also caught it and died. Do you know anything about that? Oh
+And this guest is by far your best, and you are really intelligent. I don't take you that. And this is a great show. I have a question for you. You mentioned last week, Art, when you introduced Ken as a guest, you said that he would be talking about a virus in Australia.
+
+[00:20:08] Art Bell:  
+Yes, we've spent a long time doing that, yeah.
+
+[00:20:10] Caller 7 (Steve):  
+Yeah, you did, and this was concerning rabbits.
+
+[00:20:13] Art Bell:  
+Oh, yes.
+
+[00:20:13] Caller 7 (Steve):  
+I heard something about a virus in Australia, oh, a couple weeks ago that was killing horses.
+
+[00:20:21] Art Bell:  
+You're- that's right.
+
+[00:20:21] Caller 7 (Steve):  
+I think it was eating their lungs, and the farmer that owned seven or nine horses that died-
+
+[00:20:27] Art Bell:  
+Also caught it.
+
+[00:20:28] Caller 7 (Steve):  
+Also caught it and died. Do you know anything about that, Ken?
 
 [00:20:30] Art Bell:  
-No, this caller is exactly right. I don't know whether you've heard about it, Ken.
+Oh, no, this caller is exactly right. I don't know whether you've heard about it, Ken.
 
 [00:20:34] Ken Goddard:  
 No, I have not.
@@ -894,7 +915,7 @@ I mean, what I what we do and say?
 You bet. Well, no, not what you do and say. What what you do, not so much what you say, because you've been very open with us.
 
 [00:31:10] Ken Goddard:  
-Oh, I make fun of government employees. All I have government bad guys in my books.
+Oh, I make fun of government employees. I have government bad guys in my books.
 
 [00:31:14] Art Bell:  
 No, let me tell you where I'm leading here. In other words, there are certain things that can and can't be done. I'm sure in your forensic lab, you can't begin to play with designer genes and start making this and that, and you can't.
@@ -933,10 +954,7 @@ Okay, where are you?
 I'm in Nashville, Tennessee.
 
 [00:32:40] Art Bell:  
-Ah, good to have you.
-
-[00:32:43] Art Bell:  
-Go ahead, sir.
+Ah, good to have you. Go ahead, sir.
 
 [00:32:43] Caller 9:  
 Oh, okay. I wanted to make a couple of comments first, Mr. Goddard.
@@ -1603,10 +1621,13 @@ All right, good. Stay right there, and we'll be right back. We're talking about 
 Ken Goddard is the director of the Fish and National Fish and Wildlife Forensics Lab up in Ashland, Oregon. He is our guest, and here he is again. And here is Pete. Pete Portland. Thank you for holding on. You're back on the air.
 
 [01:02:51] Caller 12 (Pete):  
-Okay. The conservation of genetic information. The first strategy,
+Okay. The conservation of genetic information. The first strategy-
 
-[01:02:58] Caller 12 (Pete):  
-The plant emulates plants with agriculture. The second one is where we come from. We emulate our ancestors by migratory exploitation of patches of an environment, coming back around next season to re-exploit them since they've recovered. You have the American Indian and the buffalo, the wolf pack, and the reindeer herd, things like that. Okay. The third and most important strategy, I suppose, is that of making a sealed-off ecology, kind of like the biosphere, that's highly controlled as opposed to the chaotic greater ecology from which it arose, and that is the strategy of social insects, of the beehive, the termite mound, the ant nest, and it requires a ruthless central control, so ruthless that only one set of genes can be permitted to be on into the future, and every component part of that system must have its will bent to that one purpose by chemical means, by fair or foul. And when we emulate that strategy, we call it city building. We call it civilization.
+[01:02:57] Art Bell:  
+The plant-
+
+[01:02:57] Caller 12 (Pete):  
+We emulate plants with agriculture. The second one is where we come from. We emulate our ancestors by migratory exploitation of patches of an environment, coming back around next season to re-exploit them since they've recovered. You have the American Indian and the buffalo, the wolf pack, and the reindeer herd, things like that. Okay. The third and most important strategy, I suppose, is that of making a sealed-off ecology, kind of like the biosphere, that's highly controlled as opposed to the chaotic greater ecology from which it arose, and that is the strategy of social insects, of the beehive, the termite mound, the ant nest, and it requires a ruthless central control, so ruthless that only one set of genes can be permitted to be on into the future, and every component part of that system must have its will bent to that one purpose by chemical means, by fair or foul. And when we emulate that strategy, we call it city building. We call it civilization.
 
 [01:04:05] Art Bell:  
 Yeah, that's right.
@@ -1828,7 +1849,7 @@ Ah, you're just describing a tremendous number of interesting puzzles. We have t
 I specialize in these. Yeah, I really I pay attention to them, and there could be a lot of reasons, I suppose, for that. I don't know what they are. I just read the report.
 
 [01:12:43] Ken Goddard:  
-Yeah, this. want to get somebody in, if I can say the words, Washington office, who has a broader scale of knowledge on some of these things. We have a scientific authority, you know, tremendously good scientist, whom you talk into being on the show. I think you get a broader sense of answers. I tend to be narrowly focused in what I know or think I know.
+Yeah, this- you want to get somebody in, if I can say the words, Washington office, who has a broader scale of knowledge on some of these things. We have a scientific authority, you know, tremendously good scientist, whom you talk into being on the show. I think you get a broader sense of answers. I tend to be narrowly focused in what I know or think I know.
 
 [01:13:08] Art Bell:  
 Okay, we'll talk. We'll talk about that. Believe me, we'll talk about that. East of the Rockies, you're on the air with Ken Goddard. Good morning.
@@ -1987,7 +2008,7 @@ This is Rick.
 Yes, Rick.
 
 [01:17:30] Caller 18 (Rick):  
-Hey, I had a question or a topic to bring up. I read several months ago that the way some things are introduced into the into our United States here is because of the spreaders and shipping that comes across the let's say dock in Hong Kong, and then what they theorize is that's how the swine flu got here, is that attaches itself like the barnacles the ships, and then they bring it across to support.
+Hey, I had a question or a topic to bring up. I read several months ago that the way some things are introduced into the into our United States here is because of these freighters and shipping that comes across the let's say dock in Hong Kong, and then what they theorize is that's how the swine flu got here, is that attaches itself like the barnacles the ships, and then they bring it across to support.
 
 [01:18:02] Ken Goddard:  
 Although keep in mind, we seem to be getting the we keep getting the new variations that come across from Asia. So you kind of suspect that there is the old human transport as well.

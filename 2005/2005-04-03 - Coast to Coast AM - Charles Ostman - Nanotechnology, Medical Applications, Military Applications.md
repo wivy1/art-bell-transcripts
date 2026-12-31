@@ -1322,13 +1322,19 @@ And yet he also recognized that this is a two-edged sword as with all technologi
 Wait, wait, wait! I think what you're saying to me right now is, look, if something awful happens, it just might be a wonderful evolutionary leap, even though it kills millions of people.
 
 [01:32:40] Charles Ostman:  
-I didn't say a wonderful evolutionary leap. I'm saying that we are addressing a challenge,
+I didn't say a wonderful evolutionary leap. I'm saying that-
+
+[01:32:42] Art Bell:  
+Well...
+
+[01:32:43] Charles Ostman:  
+We are addressing a challenge.
 
 [01:32:45] Art Bell:  
-And
+Yeah.
 
 [01:32:45] Charles Ostman:  
-The challenge is to either have the spiritual wisdom, and I use those words carefully, to understand what we're dealing with and use it wisely, or we will perish at our own folly.
+And the challenge is to either have the spiritual wisdom, and I use those words carefully, to understand what we're dealing with and use it wisely, or we will perish at our own folly.
 
 [01:32:57] Art Bell:  
 All right. The things you are most afraid of with regard to this technology.
@@ -1454,13 +1460,13 @@ They're doing a lot.
 Oh, a lot.
 
 [01:37:26] Charles Ostman:  
-They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15% of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here,
+They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15% of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here.
 
 [01:38:00] Art Bell:  
-And
+Mm-hmm.
 
 [01:38:00] Charles Ostman:  
-This is exactly where they're going. They see this now. China, for a lot of different, we can spend hours talking about China, but I mean, they clearly are the most aggressive industrialization ramp up in history that we know of, and clearly they see nanotechnology as their pathway to getting into, let's say, alternative energy, different kinds of manufacturing domains, you know, et cetera. I mean, they see it as a commercial venture, obviously, but I have no doubt there's a military side to this.
+And this is exactly where they're going. They see this now. China, for a lot of different, we can spend hours talking about China, but I mean, they clearly are the most aggressive industrialization ramp up in history that we know of, and clearly they see nanotechnology as their pathway to getting into, let's say, alternative energy, different kinds of manufacturing domains, you know, et cetera. I mean, they see it as a commercial venture, obviously, but I have no doubt there's a military side to this.
 
 [01:38:26] Art Bell:  
 Well, there's a military side to it, and there's also a private sector side that's not going to be nearly as careful as we are, and I'm not convinced we're that careful. So I...
@@ -2015,7 +2021,13 @@ But I will say this: seems like seems like there seems to be a heavy proclivity 
 Well,
 
 [02:04:58] Art Bell:  
-Yeah, have at it, Charles. He's right. I mean,
+Yeah, have at it, Charles.
+
+[02:04:59] Charles Ostman:  
+Okay, no, this-
+
+[02:05:00] Art Bell:  
+He's right. I mean-
 
 [02:05:00] Charles Ostman:  
 This is a good question, and there's a person named Rollette Smith who I've known for many years. I met him at Stanford many years ago. Who's an African person himself? He's one of the leading specialists in sort of unusual epidemiological situations, and he's looked at AIDS and he's also looked at prions very carefully. Now, whether AIDS was a manufactured virus specifically could be a debate, but it did somehow get from monkeys, which is where it was originally thought to have originated, and into the human population.
@@ -2851,7 +2863,7 @@ I was wondering. Well, geez, nature kind of finds its way all the time, so I was
 Have an effect on what
 
 [02:47:10] Caller 27 (Brian):  
-On one of these little nanites because I understand that it's going to take millions to basically do what everyone is going to do, and they're always going to be grouped. So even if one has a flaw, what's going to happen with the rest of them?
+On one of these little nanobytes, because I understand that it's going to take millions to basically do what everyone has said it's going to do, and they're always going to be grouped. So even if one has a flaw, what's going to happen with the rest of them?
 
 [02:47:23] Charles Ostman:  
 Well, let me see if I can try to clear it up. Nanotechnology is not about little machines. Little machines are like one very small, sorry for the choice of words, very narrow aspect of a much wider technical domain of what falls into the category of sort of nanosciences. So I think a lot of people read the book *Prey* and kind of think it's a bunch of nanites running around causing harm. Well, it's not that at all. Yes, there will be, I think, a segment of the nano research community who will be looking into controllable nano devices to manufacture certain kinds of materials and that sort of thing. But this is actually a very small minority of the entire genre of applied nanotechnology. In fact, I'm glad the caller called because I think this is a concern a lot of people have. The vast majority of nanotechnology related companies and projects have nothing to do at all with nanites or anything like this at all. It's just a very small segment of the larger population.
