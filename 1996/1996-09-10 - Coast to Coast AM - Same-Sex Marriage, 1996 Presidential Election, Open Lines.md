@@ -640,7 +640,13 @@ How you doing? The topic of the same-sex marriages, I'm not so sure on. You know
 I know,
 
 [00:54:58] Caller 10 (Stewart):  
-And you know, I guess whether we like it, you know, whether it's procreation or not, and like you said, a lot of people who get married don't have children, but it is allowing a couple to live together and share, I guess, medical benefits and death benefits and Social Security and other benefits in a monogamous relationship. So, I guess in one aspect it might be, you know, okay for that. For the religious aspect, I don't think the government should be getting involved as to whether the Bible says it's good or not, because I really don't think the government should be getting involved in a situation like that. I guess it's up to each person to, yes, decide how they feel about it themselves. And another thing I wanted to mention: you kept on talking about the elections coming up.
+And you know, I guess whether we like it, you know, whether it's procreation or not, and like you said, a lot of people who get married don't have children, but it is allowing a couple to live together and share, I guess, medical benefits and death benefits and Social Security and other benefits in a monogamous relationship.
+
+[00:55:17] Art Bell:  
+Mm-hmm.
+
+[00:55:19] Caller 10 (Stewart):  
+So, I guess in one aspect it might be, you know, okay for that. For the religious aspect, I don't think the government should be getting involved as to whether the Bible says it's good or not, because I really don't think the government should be getting involved in a situation like that. I guess it's up to each person to, yes, decide how they feel about it themselves. And another thing I wanted to mention: you kept on talking about the elections coming up.
 
 [00:55:47] Art Bell:  
 Yes.
@@ -1270,10 +1276,22 @@ What survey?
 The Christian people did a survey on that.
 
 [01:38:21] Art Bell:  
-Christian people did a survey. Well, they're wrong. Well, the doctor D J's garbage. I don't. I don't. I'm telling you, it's garbage.
+Christian people did a survey. Well, they're wrong.
+
+[01:38:23] Caller 17 (Italian Stallion):  
+Well, the- Dr. D. James Kennedy's really on the level.
+
+[01:38:24] Art Bell:  
+That's, that's, that's garbage. I don't- I don't- I'm telling you, it's garbage.
 
 [01:38:28] Caller 17 (Italian Stallion):  
-But I mean, garbage. The practice. I mean, look at it. The help. Look, if they would have brought the health issue up,
+But I mean-
+
+[01:38:29] Art Bell:  
+Garbage!
+
+[01:38:30] Caller 17 (Italian Stallion):  
+The practice- I mean, look at it. The health- Look, if they would have brought the health issue up,
 
 [01:38:33] Art Bell:  
 Look, argue, argue your religious argument if you want. That that one at least holds some water, but this survey doesn't. That's trash. I don't know where you get anything like that. 80% of the people who are homosexual come back to be heterosexual. Boloney. That's just not true. You know, we're going to discuss this, and let us discuss it honestly. You know, and I don't know where people get those kinds of figures, but that's in fact, pressed to cite even individual examples of gays that have come back to become heterosexual, it is very, very difficult. And I've heard all kinds of discussions about this. There are claims that somebody found God and turned their sexuality around, and I you know I've heard those claims made. But to try to announce here on the air that 80% of homosexuals come back to heterosexuality is just plain grossly wrong, incorrect, a disservice to the entire argument. Anyway, let's break here. We'll be right back.
@@ -2950,7 +2968,19 @@ Oh, Art, you're doing a good job tonight. I'm Bob from Tuscaloosa.
 Yes, sir.
 
 [03:16:44] Caller 37 (Bob):  
-Art, I tell you, you are on a subject that should be discussed. But I can tell you right now, you're on something complicated. You know, if a guy will read the Bible and come after me according to what he believes, the Bible says I'm satisfied. But that's me and my religion. But now you're doing good tonight on the subject, and you've done well. Well, you have. Good night, Art.
+Art, I tell you, you are on a subject that should be discussed. But I can tell you right now, you're on something complicated. You know, if a guy will read the Bible and come after me according to what he believes, the Bible says I'm satisfied.
+
+[03:17:01] Art Bell:  
+Mm-hmm.
+
+[03:17:02] Caller 37 (Bob):  
+But that's me and my religion.
+
+[03:17:04] Art Bell:  
+Mm-hmm.
+
+[03:17:05] Caller 37 (Bob):  
+But now you're doing good tonight on the subject, and you've done well. Well, you have. Good night, Art.
 
 [03:17:12] Art Bell:  
 Good night, sir, and thank you for the call. And that that is not what the Supreme Court justices will do when they sit down with this one. That is to say, sit down with the Bible. They will do what they are supposed to do and look at a law passed with regard to its constitutionality. And I think it's going to be blown out like a prairie dog at three hundred miles an hour. First-time caller line, you're on the air. Hi.

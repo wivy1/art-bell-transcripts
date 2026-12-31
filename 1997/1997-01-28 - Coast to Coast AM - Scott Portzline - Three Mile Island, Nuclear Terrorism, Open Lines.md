@@ -26,7 +26,13 @@ Well, you had every right to be angry during the first day of the accident, whic
 Mm-hmm.
 
 [00:09:41] Scott Portzline:  
-So you had every right to be angry. In fact, the press over the next 48 hours, became so upset with GPU that they would literally go on the radio and television in this area, saying, "Here's what the company is saying, and here's something different that the Nuclear Regulatory Commission is saying. You decide which is best for you."
+So you had every right to be angry. In fact, the press over the next 48 hours, became so upset with GPU that they would literally go on the radio and television in this area, saying, "Here's what the company is saying, and here's something different that the Nuclear Regulatory Commission is saying."
+
+[00:10:00] Art Bell:  
+Right.
+
+[00:10:00] Scott Portzline:  
+"You decide which is best for you."
 
 [00:10:02] Art Bell:  
 Yes. Can you tell us before we get into motivation or whether it might have been sabotage or whatever? Can you give us a chronology of what actually happened at Three Mile Island? Technically, what occurred?
