@@ -209,7 +209,7 @@ I'm open to truth.
 And I know you are.
 
 [00:16:26] Art Bell:  
-Sure I am, but 50,000 years ago, what? There is no physical evidence to back any of this. Presently, is there, or is there?
+Sure I am, but 50,000 years ago, what? There is no physical evidence to back any of this presently, is there? Or is there?
 
 [00:16:39] Wendy Lockwood:  
 Yes, they found some ruins off the shore of Florida. They found some ruins. They found a highway there, and so forth. So, yes, indeed, there there's evidence, and in some of the ancient archives, there's there are there's evidence, and as we move forward, and during the next three years, a lot of this is going to come forward, and a lot of the real evidence is going to be given to us. But there's nothing like seeing for our own.
