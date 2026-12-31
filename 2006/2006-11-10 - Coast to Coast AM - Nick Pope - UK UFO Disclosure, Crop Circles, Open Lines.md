@@ -94,10 +94,10 @@ Exactly. And so at this point, I began talking, and very quietly and apologetica
 Any tour guide worth their salt is going to stop somewhere along the line and count. Hopefully, yours did.
 
 [00:29:25] Caller 1 (Brian):  
-Well, what happened was a moment later. I said, "Let's go down and kind of shake that a little bit and start talking." Saying hello to anyone out there, and you know the poor tourist Polish that I knew. And I reached down and locked my fingers in the grate and began to push, and it swung out effortlessly. There was nobody there. Well, immediately I shot out of that like you can't imagine, Art. I mean, no,
+Well, what happened was a moment later. I said, "Let's go down and kind of shake that a little bit and start talking." Saying hello to anyone out there, and you know the poor tourist Polish that I knew. And I reached down and locked my fingers in the grate and began to push, and it swung out effortlessly. There was nobody there. Well, immediately I shot out of that like you can't imagine, Art. I mean, just-
 
 [00:29:53] Art Bell:  
-I can't imagine. As I said then, you got your money's worth.
+Oh, I can imagine. As I said then, you got your money's worth.
 
 [00:29:56] Caller 1 (Brian):  
 I stood out in the hall. No one in the hall, all the way down. These are old wooden stairs, and you could hear anyone on them. I walked back and backtracked the cells in this very quick sort of walk. Looked in, no one, no one, no one. I made my way out, and that evening when I was in Krakow again, and at one of the bars, I started to tell the bartender the story, and he was pouring me hot mead, and he just continued pouring me mead for the rest of the evening without charging.
@@ -247,7 +247,13 @@ I have not. I just finished that one. I'm on to another book now, but there's a 
 Yes, sir. I'm reading Broken Angels. There's actually four more books in the series after that. Yes, sir.
 
 [00:37:51] Art Bell:  
-Ooh, I'll have to go to what they call National Bookstore here and see if I can't find it.
+Ooh.
+
+[00:37:52] Caller 3:  
+And-
+
+[00:37:52] Art Bell:  
+I'll have to go to what they call National Bookstore here and see if I can't find it.
 
 [00:37:56] Caller 3:  
 Oh yeah, I've got. I went to the library and I checked out every one of them. But anyway, as I was saying, I was watching NBC this morning, the news, and I read and watch the news. That's mainly what I do. And of course, it was the local station I was watching. And you know how on the bottom of the screen they have old little tidbits rolling across where you can read it if you get tired of listening to the talking head.
@@ -380,7 +386,7 @@ Yes. Now I may end up modifying that slightly before tomorrow.
 Really?
 
 [00:52:36] Caller 4 (Maitreya):  
-But the basic concept is, I mean, you've probably heard. Yeah, I don't know if you've had a lot of people on your show speak about this, but you know, the idea that you really cancer, according to the science, cannot exist if all the various tissues in the body are alkaline.
+But the basic concept is, I mean, you've probably heard. Yeah, I don't know if you've had a lot of people on your show speak about this, but you know, the idea that you really- cancer, according to the science, cannot exist if all the various tissues in the body are alkaline. And there's-
 
 [00:52:54] Art Bell:  
 I've heard that.
@@ -723,7 +729,13 @@ I don't know. With you,
 I've got to tell you though, the Maitreya didn't really build up a lot of confidence in me. It didn't seem very credible. He was calling from St. Louis. Isn't that a dying city where like two thirds of the population, or like a third of it's like, disappeared?
 
 [01:41:20] Art Bell:  
-You know, I've heard that, that St. Louis is kind of dying away. Yeah, is that is it really true?
+You know, I've heard that, that St. Louis is kind of dying away.
+
+[01:41:24] Caller 6 (Bruce):  
+Yeah.
+
+[01:41:24] Art Bell:  
+Is that- is it really true?
 
 [01:41:25] Caller 6 (Bruce):  
 Yeah, like 20, 30% of the population has left. So to build a base of operations to be the religious leader of the world and pick St. Louis, I don't know. I'm a little skeptical.
@@ -879,10 +891,40 @@ That's quite all right. Let's hear the rationale.
 Well, I think as far as I mean, your original question was, "How will America deal with another loss?"
 
 [01:49:49] Art Bell:  
-Well, yes, in a way, can we deal with another loss? I'm not sure. It was, yeah.
+Mm.
+
+[01:49:49] Caller 7:  
+And I-
+
+[01:49:50] Art Bell:  
+Well, yes, in a way.
+
+[01:49:52] Caller 7:  
+Was that not your question?
+
+[01:49:53] Art Bell:  
+Can we deal with another loss? I'm not sure. It was-
+
+[01:49:55] Caller 7:  
+Can we deal.
+
+[01:49:55] Art Bell:  
+Yeah.
 
 [01:49:56] Caller 7:  
-Well, you know, during Vietnam, those students that protested against the war, and those students that were killed at Kent State, and the parents of those kids, and the parents of the kids that were killed, and the parents of the kids that came home, for them it was a victory that we ended that war.
+Well, you know, during Vietnam, those students that protested against the war-
+
+[01:50:05] Art Bell:  
+Mm-hmm.
+
+[01:50:05] Caller 7:  
+And those students that were killed at Kent State-
+
+[01:50:09] Art Bell:  
+Mm-hmm.
+
+[01:50:09] Caller 7:  
+And the parents of those kids, and the parents of the kids that were killed, and the parents of the kids that came home, for them it was a victory that we ended that war.
 
 [01:50:21] Art Bell:  
 I suppose that would be true. Yes.
@@ -1095,10 +1137,22 @@ Yes, you know, it just slays me because those people that have that idea that yo
 You're damn right.
 
 [02:02:42] Caller 9 (Michael):  
-So if we pull out, Art, and I agree with, if we pull out, and I'm with you on Vietnam there too. There was a disaster. If we pull out, I'm afraid that we will never be able to get another ally again. What will our allies do in the future? What about the people that we're supposed to be helping? How can they count on us? I don't think that we could even ever try to protect ourselves with a coalition ever again. And with that, that's really all I've got to say. I don't see how we can pull out. Oh, one more. I'm sorry. I'm a little nervous, so I'm sorry. I might be talking too fast too, but nonetheless, I oh shoot, I forgot what I was going to say, David. I'm sorry, Art.
+So if we pull out, Art, and I agree with, if we pull out, and I'm with you on Vietnam there too. There was a disaster. If we pull out, I'm afraid that we will never be able to get another ally again. What will our allies do in the future? What about the people that we're supposed to be helping? How can they count on us? I don't think that we could even ever try to protect ourselves with a coalition ever again. And with that, that's really all I've got to say. I don't see how we can pull out. Oh, one more. I'm sorry. I'm a little nervous, so I'm sorry. I might be talking too fast too, but nonetheless, I oh shoot, I forgot what I was going to say, dang it. I'm sorry, Art.
 
 [02:03:23] Art Bell:  
-Oh, no problem. We'll do it. We'll do it next call. It might have been about shortwave. Anyway, if you go into the world of shortwave and amateur radio, good luck. And I would say you'll have just an absolute blast. I've said that this before, and I'm going to say it again right now. A lot of people think that amateur radio is on the decline, and in fact, it is numerically. However, and probably the chief reason for that is because of the internet. God knows, I love the internet, but it's not shortwave radio, and there is no magic, no magic in the world, like being able to talk to people through the air, have your signal bouncing off the ionosphere and back to Earth and around the globe. And I know it's easy to get on a computer and have a teleconference with somebody on the other side of the globe right now, and we're in a different day and age. But I would still urge any of you out there that are able to sort of move toward learning about RF, learning about being an amateur radio operator, to proceed in that direction because there is nothing that matches the magic of being able to do as I describe to bounce your signal off the ionosphere and have it go thusly around the world, never knowing who you're going to be talking to, where they're going to be, it's just plain magic. It was magic for me when I was 13 years old. It's magic for me today. West of the Rockies, you're on the air from Hawaii, Dwight.
+Oh, no problem.
+
+[02:03:25] Caller 9 (Michael):  
+Nonetheless-
+
+[02:03:25] Art Bell:  
+We'll do it. We'll do it next call. It might have been about shortwave.
+
+[02:03:28] Caller 9 (Michael):  
+Yeah.
+
+[02:03:29] Art Bell:  
+Anyway, if you go into the world of shortwave and amateur radio, good luck. And I would say you'll have just an absolute blast. I've said that this before, and I'm going to say it again right now. A lot of people think that amateur radio is on the decline, and in fact, it is numerically. However, and probably the chief reason for that is because of the internet. God knows, I love the internet, but it's not shortwave radio, and there is no magic, no magic in the world, like being able to talk to people through the air, have your signal bouncing off the ionosphere and back to Earth and around the globe. And I know it's easy to get on a computer and have a teleconference with somebody on the other side of the globe right now, and we're in a different day and age. But I would still urge any of you out there that are able to sort of move toward learning about RF, learning about being an amateur radio operator, to proceed in that direction because there is nothing that matches the magic of being able to do as I describe to bounce your signal off the ionosphere and have it go thusly around the world, never knowing who you're going to be talking to, where they're going to be, it's just plain magic. It was magic for me when I was 13 years old. It's magic for me today. West of the Rockies, you're on the air from Hawaii, Dwight.
 
 [02:04:50] Caller 10 (Dwight):  
 Hey, Art, how are you? Mabuhay.
@@ -1137,7 +1191,13 @@ Oh, I don't. Well, first of all, it was not about Al Qaeda because Al Qaeda was 
 Yeah, I think that's a you know that's a fair argument. They may not have been in Iraq then, but I think they are now.
 
 [02:07:56] Caller 10 (Dwight):  
-As you can recall from the former Treasury Secretary, that Bush's first intention from his first days in his first inauguration, his first period as president, that he was they were set from the get-go to get to Iraq under pretense of having to revenge his father's trip, yeah. And secondly, that well, that to give a Texas oilman, as I said earlier, the chance to own Iraq. What do you think he would choose? So we kind of the undercurrent is that we've kind of forgotten the war is about oil because the trouble was someplace else, like say Somalia. You know, where they're not so interested. The United States is not so interested here. But here's my point, Art. The war in the beginning part, when Rumsfeld was there denying that there was an insurrection or this was a quagmire, was wrong. But of course, we can see now that it is a quagmire, meaning that we are in up to our necks and we are unable to get out of it. And even the Democrats cannot offer a proposal to get out of it. And here's what I've got to say: the war was designed to put America in the region and to stay there, and the chaos that ensued or was precipitated serves the purpose of allowing U.S. troops and military presence to stay in the area. And towards your question about winning or losing, America is impotent right now, even dealing with, say, North Korea, because are being stuck in Iraq, and America has shown itself, or once having been so formidable and thought to be the strongest power in the world, basically, as I stated earlier, impotent in Iraq. And
+As you can recall from the former Treasury Secretary, that Bush's first intention from his first days in his first inauguration, his first period as president, that he was they were set from the get-go to get to Iraq under pretense of having to avenge his father's trip.
+
+[02:08:17] Art Bell:  
+Yeah.
+
+[02:08:18] Caller 10 (Dwight):  
+And secondly, that well, that to give a Texas oilman, as I said earlier, the chance to own Iraq. What do you think he would choose? So we kind of the undercurrent is that we've kind of forgotten the war is about oil because the trouble was someplace else, like say Somalia. You know, where they're not so interested. The United States is not so interested here. But here's my point, Art. The war in the beginning part, when Rumsfeld was there denying that there was an insurrection or this was a quagmire, was wrong. But of course, we can see now that it is a quagmire, meaning that we are in up to our necks and we are unable to get out of it. And even the Democrats cannot offer a proposal to get out of it. And here's what I've got to say: the war was designed to put America in the region and to stay there, and the chaos that ensued or was precipitated serves the purpose of allowing U.S. troops and military presence to stay in the area. And towards your question about winning or losing, America is impotent right now, even dealing with, say, North Korea, because are being stuck in Iraq, and America has shown itself, or once having been so formidable and thought to be the strongest power in the world, basically, as I stated earlier, impotent in Iraq. And
 
 [02:09:45] Art Bell:  
 Okay, I think I've got it.
@@ -1431,10 +1491,22 @@ Well, Art, I would say hello from your friendly northerly neighbor, but I guess 
 Okay.
 
 [02:28:35] Caller 14 (Alan):  
-I'd like to make a comment to he thou dubbed warmonger, and yes, he said that the U.S. Army is undefeatable. Have the ashes from the former White House fallen already?
+I'd like to make a comment to he thou dubbed warmonger, and-
+
+[02:28:39] Art Bell:  
+Ah, yes.
+
+[02:28:40] Caller 14 (Alan):  
+He said that the U.S. Army is undefeatable. Have the ashes from the former White House fallen already?
 
 [02:28:46] Art Bell:  
-Well, the United States, the United States, 1912, sir. The United States military, if it decided to use all of its force, is clearly undefeatable.
+Well, the United States, the United States mil-
+
+[02:28:47] Caller 14 (Alan):  
+Has the U.S. forgotten 1812?
+
+[02:28:49] Art Bell:  
+Sir, the United States military, if it decided to use all of its force, is clearly undefeatable.
 
 [02:28:55] Caller 14 (Alan):  
 Oh yeah, the U.S. used all of their force now to stomp Canada, no problem. But the fact is that we've already done it. Anyways, that's not what I'm calling in tonight. I don't want to -

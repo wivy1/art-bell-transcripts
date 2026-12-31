@@ -1062,7 +1062,13 @@ All right, Lewis on Skype. You're on the air with my guest, right?
 Airman Burroughs. Thank you, Mister Bell. If I can, I'll ask two questions. I think I'm going to just focus on a current rumor that I've heard, and I want to either quash it so that it doesn't grow, or say what you will. On a show on Dark Matter Radio Network, another guest claimed that Sergeant Penniston made a deal to get his medical records, and in turn, he would shut up. Does that sound plausible to you?
 
 [01:32:01] John Burroughs:  
-Well, that I can tell you. That's I'm glad you brought that up. Okay. Okay. It was Congressman. There was a congressman that was at the hearings, and he did a-
+Well, that I can tell you. That's- I'm glad you brought that up. Okay.
+
+[01:32:06] Caller 2 (Lewis):  
+Okay.
+
+[01:32:06] John Burroughs:  
+The- it was Congressman- there was a congressman that was at the hearings, and he did a-
 
 [01:32:12] Caller 2 (Lewis):  
 Yes.
@@ -1616,10 +1622,16 @@ You were working the elephant cage that night, weren't you?
 Yes, I was.
 
 [02:15:59] John Burroughs:  
-Okay,
+Okay.
 
 [02:16:00] Caller 10:  
-Yes, sir. Not an SP. Now you're AFS.
+Yes, I wa-
+
+[02:16:00] John Burroughs:  
+All right.
+
+[02:16:01] Caller 10:  
+Not an SP. Now you're AFS.
 
 [02:16:02] John Burroughs:  
 No, I know exactly. But the elephant cage is what they had there. It was in San Diego and some other places, and eventually it went from that size down to just a little radar.

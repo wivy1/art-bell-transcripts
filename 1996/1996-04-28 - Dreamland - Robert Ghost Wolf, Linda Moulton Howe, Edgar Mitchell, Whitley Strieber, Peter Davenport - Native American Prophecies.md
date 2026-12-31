@@ -68,10 +68,10 @@ Right,
 Supply and demand are now out of whack.
 
 [00:07:37] Linda Moulton Howe (recording):  
-Out of whack. And Art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in Art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book? I think
+Out of whack. And Art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in Art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book?
 
-[00:08:04] Whitley Strieber (recording):  
-Anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that what I feel is a tremendous sense of a huge energy just flowing into me and flowing into all of us, all over the world. That there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.
+[00:08:03] Whitley Strieber (recording):  
+I think anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that what I feel is a tremendous sense of a huge energy just flowing into me and flowing into all of us, all over the world. That there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.
 
 [00:08:47] Linda Moulton Howe (recording):  
 Do you think when the visitors are introduced, things will come unstrung in a lot of different ways?
@@ -104,13 +104,19 @@ I think it's important information, and I hope that our listeners could hear som
 I hope so too. All right, you want to give us an address where people can write to you or get your books and materials, of which you have many.
 
 [00:11:28] Linda Moulton Howe:  
-Yes, thank you. And I just want to know if you feel like if it wasn't clear, I may reconstitute a story in the future. Do you feel like it did come through at all, or is it too echoey?
+Yes, thank you. And I just want to know if you feel like if it wasn't clear, I may reconstitute a story in the future. Do you feel like it did come through at all, or is it-
+
+[00:11:37] Art Bell:  
+Oh, yes.
+
+[00:11:37] Linda Moulton Howe:  
+Too echoey?
 
 [00:11:38] Art Bell:  
-Oh no, it was echoey, but I was able to understand it. So I presume the audience was. Okay,
+Oh no, it was echoey, but I was able to understand it. So I presume the audience was.
 
 [00:11:42] Linda Moulton Howe:  
-I hope so. Well, if you any of you listening who didn't, please write me at post office box three hundred in Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. Not just about this evening's program, but about all of the various encounters that all of you seem to be having on a lot of fronts. I very much value and welcome your letters. And for information about my books and documentaries, there is the toll-free number 800-707-9993. That's 800-707-9993.
+Okay, I hope so. Well, if you any of you listening who didn't, please write me at post office box three hundred in Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. Not just about this evening's program, but about all of the various encounters that all of you seem to be having on a lot of fronts. I very much value and welcome your letters. And for information about my books and documentaries, there is the toll-free number 800-707-9993. That's 800-707-9993.
 
 [00:12:27] Art Bell:  
 And they can also, of course, go up to my World Wide Web page and get more on your materials, your books, a photograph of you, and a standing right in the middle of a big crop circle.
@@ -695,7 +701,10 @@ That do refer to this time in the quickening.
 How do people get hold of you, by the way? And I'd like to give you an opportunity to plug anything you've got-a book or whatever.
 
 [01:11:36] Robert Ghost Wolf:  
-Well, we just went up on the net, so they can get us at RyanNet, r y a n n e t, dot com slash Wolf Lodge. Huh?
+Well, we just went up on the net, so they can get us at RyanNet, r y a n n e t, dot com slash Wolf Lodge. Hmm?
+
+[01:11:49] Art Bell:  
+Ha-ha.
 
 [01:11:49] Robert Ghost Wolf:  
 Or they can call us at 360-376-6081.
@@ -788,7 +797,25 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 Boy, the news from Australia ought to be causing the back of your hair to kind of curl up a little bit on the back of your neck. There, what they're referring to now is a massacre in Australia. 32 dead, one gunman who went crazy. I want to remind everybody, as we quicken, that our newsletter is on deadline. If you would like our newsletter, is it not time that you took the plunge? The Portland book signing, the Roswell artifact, a comprehensive and fascinating article on crop circles with eleven beautiful full-color crop circle photographs, and so much more. The way to get our newsletter is simply to call 1-800-917-4278, and the deadline is literally tonight. By the time the sun is up in the morning, it'll be too late. But if you want this issue, I would begin now. In the following issue, the alleged pieces of Roswell debris will also be depicted. 1-800-917-4278. Right now, if you'd like our newsletter, Also, would like to welcome KLDI in Laramie, Wyoming, 1210 on the dial in Laramie. Welcome to the program. Good to have you on the network as we continue to grow. I would like to be able to tell you that I know where this is. Maybe some of you can help me out. And Robert, I want you to listen to this. Linda Moulton Howe, for a number of weeks now, has been reporting on a creature called the goat sucker, or La Chupacabra, I believe it is. But I just got this fax, and maybe we can work it in. Dear Art, the goat sucker struck West Bexar County, B E X A R County, last night and mutilated nine goats. Three goats are also missing. One goat survived the attack with wounds and scratches. The news team also interviewed an eyewitness from an attack earlier this year. The creature described as having wings and an alien head. Contact Channel Twelve KSAT Television for more information. Well, I would if I knew where they were. But Robert, what do you know about these? We keep getting reports on these creatures. They're there, alien creatures. More and more of them. It began in Puerto Rico and it is spreading. What's going on?
 
 [01:18:29] Robert Ghost Wolf:  
-As a matter of fact, I've been asked to go down to Puerto Rico to deal with the problem with some people down there. Remember, we talked about time space continuum, yes, collapse of time and the merging of things, and the blinking in and out, and the blinking in and out. Yes, And do you remember Notre Dame, the church in Paris?
+As a matter of fact, I've been asked to go down to Puerto Rico to deal with the problem with some people down there. Remember we talked about time space continuum?
+
+[01:18:40] Art Bell:  
+Yes.
+
+[01:18:41] Robert Ghost Wolf:  
+Collapse of time and the merging of things?
+
+[01:18:42] Art Bell:  
+And the blinking in and out.
+
+[01:18:44] Robert Ghost Wolf:  
+And the blinking in and out.
+
+[01:18:44] Art Bell:  
+Yes.
+
+[01:18:45] Robert Ghost Wolf:  
+And do you remember Notre Dame, the church in Paris?
 
 [01:18:49] Art Bell:  
 Yes, of course.
@@ -830,7 +857,7 @@ We are returning to Dream Point when we go through the shift. The Hopi have told
 Skinwalkers,
 
 [01:22:33] Robert Ghost Wolf:  
-Skinwalkers-beings who, entities who get a little twisted out with medicine-and they basically move into the body of another being and they take over their soul. They take over their soul. It sounds like something out of a Castaneda novel, but I've seen the results of these things. Just like the reports you're getting about the Bajupa Cobra, they're happening.
+Skinwalkers-beings who, entities who get a little twisted out with medicine-and they basically move into the body of another being and they take over their soul. They take over their soul. It sounds like something out of a Castaneda novel, but I've seen the results of these things. Just like the reports you're getting about the La Chupacabra, they're happening.
 
 [01:22:59] Art Bell:  
 They are happening. I mean, it really is true. People sit out there probably shaking their heads, but these reports are numerous and apparently very, very real. I mean, we've got a lot of physical evidence now. There's something here that was not here before. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
@@ -884,7 +911,7 @@ There definitely are. As a matter of fact, I believe he was on your show this we
 Yes.
 
 [01:23:55] Robert Ghost Wolf:  
-And you know, my only complaint about Richard is why don't you just tell it's a satellite? Why don't you just tell them exactly what you have? And because he's got indisputable evidence of it. I mean, it's undeniable evidence. He's also got undeniable evidence of our presence on the moon, as well as the presence of others on the moon that don't necessarily come from here.
+And you know, my only complaint about Richard is why don't you just tell them it's a satellite? Why don't you just tell them exactly what you have? And because he's got indisputable evidence of it. I mean, it's undeniable evidence. He's also got undeniable evidence of our presence on the moon, as well as the presence of others on the moon that don't necessarily come from here.
 
 [01:24:16] Art Bell:  
 Well, we have two distinct views. One is going to be repeated tonight. I ran the Richard Hoagland show repeated last night. Tonight, the show with Edgar Mitchell, a man who walked on that moon and said it was so much green cheese. So I'll leave it up to the audience. Your your view.
@@ -1441,7 +1468,13 @@ I can answer that quickly. I think.
 All right, go ahead.
 
 [01:50:42] Robert Ghost Wolf:  
-Basically, you're in the middle of the second coming, and the second coming is the Christ consciousness in all beings, literally all beings and all things in the stone, in the rock, in the water, in the dolphin, in the male and the female, in the black and the yellow, in the red white, in the Hebrew and the Christian, in the Buddhist and the Hindu, it's the Christ consciousness is bringing us all to one. Regarding your pyramids, your pyramids and the crystals that affect things, for instance, around the Bermuda Triangle with the Atlantean crystals, which are not just there; they're in the Southwest. There's one in Santa Fe. There's one in Four Corners. These things are helping to maintain the artificial time space matrix, so that we think all of our past lives are separate. They're all one. There's there's no this. It's not separate things that happen. You didn't like die, go into a dream, and then turn into another movie. You you are one continuum. You are one continuum being. Your dream is constant. It's a totally connected flow. Robert wouldn't be here.
+Basically, you're in the middle of the second coming, and the second coming is the Christ consciousness in all beings, literally all beings and all things in the stone, in the rock, in the water, in the dolphin, in the male and the female, in the black and the yellow, in the red white, in the Hebrew and the Christian, in the Buddhist and the Hindu, it's the Christ consciousness is bringing us all to one. Regarding your pyramids, your pyramids and the crystals that affect things, for instance, around the Bermuda Triangle with the Atlantean crystals, which are not just there; they're in the Southwest. There's one in Santa Fe. There's one in Four Corners. These things are helping to maintain the artificial time space matrix, so that we think all of our past lives are separate. They're all one. There's there's no this. It's not separate things that happen. You didn't like die, go into a dream, and then turn into another movie. You you are one continuum. You are one continuum being. Your dream is constant. It's a totally connected flow.
+
+[01:51:42] Art Bell:  
+All right, Robert-
+
+[01:51:43] Robert Ghost Wolf:  
+Or you wouldn't be here.
 
 [01:51:43] Art Bell:  
 Robert, we're out of time. I mean, we're really out of time. So, I have only enough time to say thank you. It has been a pleasure having you on. You will be on with us again, I hope.

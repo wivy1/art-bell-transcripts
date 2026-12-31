@@ -68,7 +68,7 @@ Well, the key word is reproducible. We scientists want to make sure that we have
 All right, for the audience who may not have heard you previously, you have sort of a sliding scale of intelligent life and how it would develop, and you have put it into types of civilizations. Right? Could you run through that for everybody very quickly?
 
 [00:11:17] Michio Kaku:  
-Yes. When we physicists look out of space for intelligent life forms, we don't look for little green men. We look for energy signatures of Type One, Type Two, Type Three civilizations. A Type One civilization is planetary. They can manipulate all the energy that falls on their planet from their star, meaning that, for example, they would control the weather or modify the weather at will. Planetary phenomenon, volcanoes, earthquakes can be modified, sort of like Buck Rogers, that kind of technology. Then there's type two because they exhaust the power of a planet, and the next energy source is the mother star, and so they mine the star. They can create what are called Dyson spheres to surround the entire mother star. They can create a Death Star if they want, like the movie Star Wars. So a type two civilization is like Star Trek. It's like the Federation of Planets. They can just barely manipulate stars in the Star Trek series. That's type two. A type two, by the way, is immortal. Nothing known to science can destroy a type two civilization. They can deflect meteors, comets, ice ages, nothing known to science can destroy it. Even a supernova of their mother star, they would either leave the solar system or they would move their planet. Then there's type three, which is galactic. They roam the galactic space lanes, like the Empire of the Empire Strikes Back series. And on a calculator, you can even calculate when we will attain these types. By the way, we on the scale, we do not manipulate the weather. We do not manipulate our sun, and we don't roam the galactic space lanes. We are a type zero civilization.
+Yes. When we physicists look in outer space for intelligent life forms, we don't look for little green men. We look for energy signatures of Type One, Type Two, Type Three civilizations. A Type One civilization is planetary. They can manipulate all the energy that falls on their planet from their star, meaning that, for example, they would control the weather or modify the weather at will. Planetary phenomenon, volcanoes, earthquakes can be modified, sort of like Buck Rogers, that kind of technology. Then there's type two because they exhaust the power of a planet, and the next energy source is the mother star, and so they mine the star. They can create what are called Dyson spheres to surround the entire mother star. They can create a Death Star if they want, like the movie Star Wars. So a type two civilization is like Star Trek. It's like the Federation of Planets. They can just barely manipulate stars in the Star Trek series. That's type two. A type two, by the way, is immortal. Nothing known to science can destroy a type two civilization. They can deflect meteors, comets, ice ages, nothing known to science can destroy it. Even a supernova of their mother star, they would either leave the solar system or they would move their planet. Then there's type three, which is galactic. They roam the galactic space lanes, like the Empire of the Empire Strikes Back series. And on a calculator, you can even calculate when we will attain these types. By the way, we on the scale, we do not manipulate the weather. We do not manipulate our sun, and we don't roam the galactic space lanes. We are a type zero civilization.
 
 [00:13:01] Art Bell:  
 Well,
@@ -86,7 +86,7 @@ Well, if you do the calculation very carefully, we are actually at a 0.7.
 0.7. Oh.
 
 [00:13:13] Michio Kaku:  
-It was Carl Sagan who did the calculation. It's a very simple calculation. It's on an exponential scale. We know the energy output of the planet Earth. We know how much sunlight would hit the Earth in its entirety, and so you just divide, and bingo, you get 0.7. So we're very close to being type one, and in 100 years, the calculation shows that in 100 years we'll be type one, because you know what is the internet? The internet is a type one telephone system. We're privileged to be alive to witness the birth of the first major type one technologies. The internet-that's what it is-and English will more than likely be the language of the type one civilization, and we're seeing the beginning of a Type One economy with the NAFTA, the European Union, very large trade blocs. We're seeing the beginning of a Type One sports called the Olympics and soccer. We're seeing the beginning of a Type One music, youth culture, rock and roll. These are pretty much planetary kinds of things that milestones that are happening.
+It was Carl Sagan who did the calculation. It's a very simple calculation. It's on an exponential scale. We know the energy output of the planet Earth. We know how much sunlight would hit the Earth in its entirety, and so you just divide, and bingo, you get 0.7. So we're very close to being type one, and in 100 years, the calculation shows that in 100 years we'll be type one, because you know what is the internet? The internet is a type one telephone system. We're privileged to be alive to witness the birth of the first major type one technologies. The internet-that's what it is-and English will more than likely be the language of the type one civilization, and we're seeing the beginning of a Type One economy with the NAFTA, the European Union, very large trade blocs. We're seeing the beginning of a Type One sports called the Olympics and soccer. We're seeing the beginning of a Type One music, youth culture, rock and roll. These are pretty much planetary kinds of things that are milestones that are happening.
 
 [00:14:17] Art Bell:  
 Are you sure that the world sport might not be football as we know it?
@@ -152,7 +152,7 @@ Remember that many of my professors built the atomic bomb, and they had very def
 Oh my!
 
 [00:20:51] Michio Kaku:  
-Yeah, he was the one who, in the farm, in a famous story, in the farmhouse, assembled the Nagasaki bomb on a canvas. And of course, there was no manual, he said, to assemble the atomic bomb. It was the first time it'd ever been done. He rode with the B-29 bomber as the bomb was dropped. He saw the bomb drop. It was basically the bomb that he assembled with his bare hands.
+Yeah, he was the one who, in a famous story, in the farmhouse, assembled the Nagasaki bomb on a canvas. And of course, there was no manual, he said, to assemble the atomic bomb. It was the first time it'd ever been done. He rode with the B-29 bomber as the bomb was dropped. He saw the bomb drop. It was basically the bomb that he assembled with his bare hands.
 
 [00:21:12] Art Bell:  
 When you say he loaded it with his bare hands. You mean he loaded the - what was it? Which one, uranium or-
@@ -229,7 +229,13 @@ Great to have him. He's been doing a lot of speaking, a lot of traveling, and it
 That's right.
 
 [00:28:42] Art Bell:  
-So it's yep, really late. Then one other quick question before we leave the megastructure thing altogether: if it turned out that these really were megastructures, it really was a Type Two civilization, would it behoove us to keep our heads down or to attempt to contact them? What would you think?
+So it's-
+
+[00:28:42] Michio Kaku:  
+Back in the city.
+
+[00:28:43] Art Bell:  
+Yep, really late then. One other quick question before we leave the megastructure thing altogether: if it turned out that these really were megastructures, it really was a Type Two civilization, would it behoove us to keep our heads down or to attempt to contact them? What would you think?
 
 [00:29:08] Michio Kaku:  
 I think it would be a very bad idea to try to contact them because we don't know what their intentions are. Now, personally, I think they're going to be peaceful because they will have had, according to the Kardashev scale, several thousand years in which to work out their religious sectarian differences. But who knows? I mean, we're just a blip on their radar screen, and so we don't know what their intentions are. For example, if you're a forest animal, who do you fear the most? Do you fear the hunter who wants to kill you and eat you, or the developer, who's mild-mannered, very sweet, has a nice family, but just wants to pave over your entire forest? So we don't know what their intentions are, and so I think in the meantime we should just keep our head low.
@@ -280,7 +286,13 @@ No, I didn't see it yet, but I definitely want to see it. Apparently, it's a gre
 It is a great movie, and I was going to ask you how scientifically accurate you thought it was because most people are saying, "Well, pretty good" in that category.
 
 [00:34:01] Michio Kaku:  
-Yeah, well, you know, the physics of being an astronaut on Mars is well established. You know, we know what the atmospheric pressure is; it's 1% that of the Earth. We know what the atmosphere is made of. We know it's carbon dioxide. We know what the temperature is on Mars. It's usually below freezing, and so you can get a pretty realistic scenario with a Hollywood screenwriter of what it'd be like to be stranded on the red planet because we know so much about it. We put so many robots on Mars. We have a very good understanding of what the surface of Mars looks like. Now, what we don't know is what the polar ice caps are like, and what Mars is underground. And that's where, a long shot, that's where you might find evidence of some kind of life, maybe even microbial life, because we've never really been to the polar ice caps, and we've never really drilled underground to see if there are aquifers and underground hot springs underneath the surface of Mars. We haven't done that yet, and so there's a lot of Mars we don't know about. But the basic topology we know quite a bit about.
+Yeah, well, you know, the physics of being an astronaut on Mars is well established. You know, we know what the atmospheric pressure is; it's 1% that of the Earth. We know what the atmosphere is made of. We know it's carbon dioxide. We know what the temperature is on Mars. It's usually below freezing, and so you can get a pretty realistic scenario with a Hollywood screenwriter of what it'd be like to be stranded on the red planet because we know so much about it. We put so many robots on Mars. We have a very good understanding of what the surface of Mars looks like. Now, what we don't know is what the polar ice caps are like, and what Mars is underground. And that's where, a long shot, that's where you might find evidence of some kind of life, maybe even microbial life, because we've never really been to the polar ice caps, and we've never really drilled underground to see if there are aquifers and underground hot springs underneath the surface of Mars. We haven't done that yet.
+
+[00:34:57] Art Bell:  
+Mm-hmm.
+
+[00:34:57] Michio Kaku:  
+And so there's a lot of Mars we don't know about. But the basic topology we know quite a bit about.
 
 [00:35:05] Art Bell:  
 All right. Well, there is this thing going around. I'm sure you've heard about it with people volunteering to take a one-way trip to Mars. Now, this is not exactly a NASA mission we're talking about here. If you could address those people, what would you tell them before they left?
@@ -442,7 +454,13 @@ Right.
 That cubical structure is very similar to what Salvador Dalí painted in his famous painting of Jesus Christ crucified on a four-dimensional hypercube. You can Google it. Salvador Dalí's Hypercubus Crucifixion, one of his most famous religious paintings, where Jesus Christ is crucified in the fourth dimension. He's crucified above a cross. They were trying to create that visual effect in the final scene of the movie Interstellar. So the movie was basically ending up on what I do for a living. I work in hyperspace. I work in the eleventh dimension.
 
 [00:51:31] Art Bell:  
-Okay. While we're on the subject, you're a co-founder, of course, of string theory, and my yes, my producer was talking the other day to a senior scientist, a lady (I'm sorry, I don't know her name), at CERN. We're probably going to get to interview her, but my producer said to her, "Are you looking for other universes?" And she said, "Oh, oh no, we're looking for many, maybe eleven."
+Okay. While we're on the subject, you're a co-founder, of course, of string theory, and my-
+
+[00:51:37] Michio Kaku:  
+String field theory, right.
+
+[00:51:38] Art Bell:  
+Yes, my producer was talking the other day to a senior scientist, a lady (I'm sorry, I don't know her name), at CERN. We're probably going to get to interview her, but my producer said to her, "Are you looking for other universes?" And she said, "Oh, oh no, we're looking for many, maybe eleven."
 
 [00:52:00] Michio Kaku:  
 That's right. String theory, when I first mentioned it to you 15 years ago, was still considered the oddball, the outlaw of physics, so to speak. Now we're mainstream. We're center of gravity. We're now the rulers of the roost. String theory has become mainstream. That doesn't mean it's correct, but it means that it dominates theoretical physics. And at CERN, where we have this gigantic machine, we're going to test aspects of string theory. We're going to look for the eleventh dimension. We're going to look for mini black holes. We're going to look for all sorts of things that are predicted by string theory. And so we found the Higgs boson. We put a rose in our lapel. We found the Higgs boson. Next, we're going to find dark matter and evidence for string theory. Dark matter, as you know, is the most mysterious form of matter in the universe. Every high school textbook is now being rewritten. Every high school textbook says that the universe is made out of atoms. That's not true. Most of the universe is not made of atoms at all. Only 4% of the universe is made out of atoms. 23% is made out of dark matter, and 73% is made out of dark energy, which is even stranger than dark matter.
@@ -921,7 +939,7 @@ Talk shows to do, right?
 That's right. All right, Chris on-
 
 [01:59:02] Michio Kaku:  
-Talk in the morning.
+Three o'clock in the morning, right.
 
 [01:59:04] Art Bell:  
 Chris on Skype. Hi.

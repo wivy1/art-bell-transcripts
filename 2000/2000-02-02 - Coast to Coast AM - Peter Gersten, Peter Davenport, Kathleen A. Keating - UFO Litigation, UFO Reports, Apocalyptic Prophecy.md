@@ -3203,6 +3203,9 @@ Absolutely.
 [02:52:28] Caller 13:  
 And do do do you believe that he is alive and among us now?
 
+[02:52:35] Art Bell:  
+Oh, y-
+
 [02:52:35] Kathleen A. Keating:  
 Yes, I do.
 
@@ -3333,7 +3336,7 @@ George Washington had a vision that he did see a cardinal heading this country, 
 All right, west of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:56:35] Caller 16 (Bill):  
-Good morning. This is Bill in Burbank again. Art, how are you?
+Good morning. This is Bill in Burbank again. Art, how are you tonight?
 
 [02:56:38] Art Bell:  
 Okay, Bill, you're going to have to yell at us. You're not very loud.
@@ -3351,7 +3354,7 @@ Yeah, and referring to the whole you know apocalyptic writings. I
 Sure sure. Jesus said quite specifically that there would be one that would come in his place who would be readily accepted, and woe to the people who accept him because they'd be better off dead, or better off never been born than to live in those times.
 
 [02:57:49] Caller 16 (Bill):  
-Well, I, I don't want to seem like I'm attacking your beliefs because I've learned better than that in my.
+Well, I, I don't want to seem like I'm attacking your beliefs because I've learned better than that in my 50 years.
 
 [02:57:56] Kathleen A. Keating:  
 I don't take it that way at all, Bill.

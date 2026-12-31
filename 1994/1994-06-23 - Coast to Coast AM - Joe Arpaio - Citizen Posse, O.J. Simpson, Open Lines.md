@@ -1380,16 +1380,19 @@ It lasted a couple of days, right?
 Look, communists do it as a way of life. It is their ideology. You delay, you expand, you lie, you do whatever you need to do to get done what you're doing. And in his case, he's building the bomb. So we're talking, we're talking. They're building.
 
 [01:26:13] Caller 18 (Stan):  
-Oh, there's no question about that. And it's just not going to stop him from doing that. You know, I don't see how it's possible. But it is the same thing. I just remember Milošević, week after week, one lie, one treaty. It was like he'd be laughing behind everybody's back, and the UN would act surprised. I can't understand why he's doing this.
+Oh, there's no question about that. And it's just not going to stop him from doing that. You know, I don't see how it's possible. But it is the same thing. I just remember Milošević, week after week, one lie, one treaty. It was like he'd be laughing behind everybody's back.
 
-[01:26:29] Caller 18 (Stan):  
-Isn't it crazy, isn't it?
+[01:26:25] Art Bell:  
+'Course.
+
+[01:26:26] Caller 18 (Stan):  
+And the UN would act surprised. I can't understand why he's doing this. Isn't it crazy, isn't it?
 
 [01:26:31] Art Bell:  
-Yeah. All right.
+Yeah.
 
 [01:26:32] Caller 18 (Stan):  
-Have a good one.
+All right, have a good one.
 
 [01:26:33] Art Bell:  
 A good one is what I will have, indeed. Thank you. Yeah, we're talking. They're building. Pay us now or pay us later, and God help us, the price later is liable to be a very stiff one indeed. I think we're buying into their delay. I really, I really do see it as sort of a peace-in-our-time kind of thing, and we'll be back.

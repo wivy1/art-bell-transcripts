@@ -341,7 +341,13 @@ Well, you want you just want eternal nothingness.
 Ah, yeah, because that's how the world works. I mean, if you look out in the galaxy, we watch stars die, we watch galaxies die, or whatever.
 
 [00:34:29] Art Bell:  
-Yes, but the death of a galaxy is part of the rebirth of something else. Right, it's a never-ending cycle.
+Yes, but the death of a galaxy is part of the rebirth of something else.
+
+[00:34:34] Caller 4 (Tom):  
+Right.
+
+[00:34:34] Art Bell:  
+It's a never-ending cycle.
 
 [00:34:36] Caller 4 (Tom):  
 When I die, something else will be born.
@@ -446,13 +452,25 @@ Ozone blocks heat.
 Ozone blocks heat.
 
 [00:39:05] Caller 6:  
-Now, when the heat that would normally be trapped in the upper atmosphere by that ozone comes through to the lower atmosphere, the upper atmosphere is colder than it would normally be, and the lower atmosphere is warmer. Ergo, wild weather.
+Now, when the heat that would normally be trapped in the upper atmosphere by that ozone comes through to the lower atmosphere, the upper atmosphere is colder than it would normally be, and the lower atmosphere is warmer.
+
+[00:39:18] Art Bell:  
+Uh-huh.
+
+[00:39:18] Caller 6:  
+Ergo, wild weather.
 
 [00:39:20] Art Bell:  
-I thought that the ozone blocked ultraviolet.
+Uh-huh. I thought that the ozone blocked ultraviolet.
 
 [00:39:28] Caller 6:  
-It also blocks heat, ultraviolet, thermal energy. Now, listen, Art. The important thing that I have to say is that we can fix this. We know how to make ozone, and we know how to get it up there.
+It also blocks heat. Ultraviolet's a form of energy. Now, listen, Art.
+
+[00:39:32] Art Bell:  
+Mm.
+
+[00:39:32] Caller 6:  
+The important thing that I have to say is that we can fix this. We know how to make ozone, and we know how to get it up there.
 
 [00:39:37] Art Bell:  
 Actually, you're quite correct. There are a number of plans, none of which, of course, have been executed with our knowledge, for replenishing ozone, I mean high-flying aircraft releasing that kind of thing. There is a lot of talk about that, and you know sometimes when you look at pictures like the one that I've got up on the website right now, the Southeast U.S. Just don't miss that. Be sure you see that because I want your comments on it. And when you see something like that, you realize that we are having an effect on the climate. That this, what you're seeing with your very own eyes, how could that not have an effect on the climate of that area? How could it not? When man is putting those sort of a sustained clouds over a certain area, that's going to change the weather in some way or another, is it not? Just take a good look at the photograph. East of the Rockies, you're on the air. Hello.
@@ -584,7 +602,7 @@ Yes, I do.
 I see CNN report frequently on the amount of consumer debt that America really is in debt, and that we don't save a great deal, and that a lot of people have their credit cards maxed out. How really big a problem is this, Joseph?
 
 [00:49:33] Joseph Meyer:  
-All right, I think it's a very big problem, and I think very few people really understand the ramifications of this consumer credit. Currently, we have now outstanding consumer credit, which would include mortgages and auto loans, $9.3 trillion, and we've seen a $2 trillion increase in those loans just in the last 36 months. So the American consumer is now spending roughly about 18% of after tax income just to cover his existing debt.
+Art, I think it's a very big problem, and I think very few people really understand the ramifications of this consumer credit. Currently, we have now outstanding consumer credit, which would include mortgages and auto loans, $9.3 trillion, and we've seen a $2 trillion increase in those loans just in the last 36 months. So the American consumer is now spending roughly about 18% of after tax income just to cover his existing debt.
 
 [00:50:07] Art Bell:  
 18% of the average person's take home pay.
@@ -1658,7 +1676,13 @@ We had 10-year Treasuries; they were yielding 13%. Ten-year Treasuries are now y
 Right.
 
 [02:04:24] Joseph Meyer:  
-So since 1980, Art, we've had the Dow gain twelvefold. We've seen real estate go up sixfold, and we have gold selling at half its 1980-'81 $880 peak. Right. Silver is selling for one-eighth of its $50 peak.
+So since 1980, Art, we've had the Dow gain twelvefold. We've seen real estate go up sixfold, and we have gold selling at half its 1980-'81 $880 peak.
+
+[02:04:39] Art Bell:  
+Right.
+
+[02:04:39] Joseph Meyer:  
+Silver is selling for one-eighth of its $50 peak.
 
 [02:04:42] Art Bell:  
 Mm hmm. So, but that doesn't make sense. All of that you just described does not make sense. If there are enough insiders at least aware of the situation, you would think the price of gold would be on the rise.
@@ -1676,7 +1700,13 @@ I think they were very concerned, as you know, when we traded over $400 an ounce
 Is it going to be too sensitive for me to ask you about manipulation in our markets, Joseph? Whether it be the metal markets, precious metals, or even the market itself, I have watched some of the strangest happenings. When the market gets very volatile, I actually will sit for hours watching the ticker. You know, you kind of get to be, it's kind of like a drama, you know. When it's really volatile, it is very dramatic indeed. And there are times, Joseph, where I could just swear that somebody stepped in and made what was happening stop. And I refer to a precipitous fall in the Dow. I mean, just suddenly, really frightening. And it's like there was nothing to change the atmosphere of selling that was going on, except suddenly it did change. And somebody like myself sits back at those moments and says, hmm, I wonder if some large federal institution just did something.
 
 [02:06:39] Joseph Meyer:  
-Well, you're absolutely right. There's a piece of legislation dating back to 1980 which very few people are aware of, and that legislation is titled the Monetary Control Act of 1980. You can go on the internet; you can find that legislation. You can read it. What it basically says, and the reason that that legislation, Art, quite frankly, was enacted, is as you know, in the early 1980s there were serious problems with Mexico, right? And there was a problem that Mexico would default on the indebtedness that it had to the U.S. And we had some big banks, money center banks, that were holding an awful lot of Mexico's debt.
+Well, you're absolutely right. There's a piece of legislation dating back to 1980 which very few people are aware of, and that legislation is titled the Monetary Control Act of 1980. You can go on the internet; you can find that legislation. You can read it. What it basically says, and the reason that that legislation, Art, quite frankly, was enacted, is as you know, in the early 1980s there were serious problems with Mexico.
+
+[02:07:12] Art Bell:  
+Right.
+
+[02:07:12] Joseph Meyer:  
+And there was a problem that Mexico would default on the indebtedness that it had to the U.S. And we had some big banks, money center banks, that were holding an awful lot of Mexico's debt.
 
 [02:07:23] Art Bell:  
 I remember that. Very scary.
@@ -1754,10 +1784,22 @@ Well, that may it was not so here, you see, but between myself and you, there wo
 Even on the phone, even on the phone line, huh?
 
 [02:16:04] Art Bell:  
-Oh, absolutely. Well, you wouldn't think you would hear it as much there, but I could hear it quite clearly. So,
+Oh, absolutely. Well, you wouldn't think you would hear it as much there, but I
+
+[02:16:08] Caller 10:  
+Yeah.
+
+[02:16:08] Art Bell:  
+Could hear it quite clearly. So,
 
 [02:16:10] Caller 10:  
-Hi, Joseph. Glad to talk to you. I have a cold, so bear with me. I have a comment and a couple quick questions for the oil situation. There was a guest on another show. Art, I hope you'll have is him on. I can only say his first name. You don't want last names, right?
+Yeah. Hi, Joseph. Glad to talk to you. I have a cold, so bear with me. I have a comment and a couple quick questions
+
+[02:16:15] Joseph Meyer:  
+Sure.
+
+[02:16:15] Caller 10:  
+For the oil situation. There was a guest on another show. Art, I hope you'll have is him on. I can only say his first name. You don't want last names, right?
 
 [02:16:24] Art Bell:  
 Well, I don't. I don't know. Is it a public figure?
@@ -1766,10 +1808,10 @@ Well, I don't. I don't know. Is it a public figure?
 Oh, yes, he's a public figure.
 
 [02:16:27] Art Bell:  
-Yeah, sure. I don't care. Give his name,
+Yeah, sure. I don't care. Give his name.
 
-[02:16:29] Caller 10:  
-Brian Appel, he started a recycling plant in Philadelphia, and he makes oil from water and trash. And he showed on the Science Channel. And I said, Art Bell's got to get this guy on. I think we can pull out of there, and we can start making our oil over here. They would be so busy figuring out what they're going to do, they would stop their fighting. And he's got two plants, one in, I think, Wilkes-Barre or Harrisburg, and one in Pittsburgh. And then the other question is on this NAFTA thing and GATT. I think that was a disgrace that we did because Seeds of Fire. He's a public figure, Gordon Thomas. I don't know if you've heard of him, Art. There's a book out called China Behind the Attack on America. I think eventually the Chinese or foreign countries are going to want to take this country over. I've heard they had a Chinese general on another show, but it was like an alternative radio, and you can't always get it. And he says those people want to take over this country. We can't change the Middle East. I'd like your comments. We just, I think we have to start taking care of our own. I am so glad Ted Koppel did what he did the other night, Art. I am proud of him for what he did. I don't care what people say.
+[02:16:28] Caller 10:  
+Okay. Brian Appel, he started a recycling plant in Philadelphia, and he makes oil from water and trash. And he showed on the Science Channel. And I said, Art Bell's got to get this guy on. I think we can pull out of there, and we can start making our oil over here. They would be so busy figuring out what they're going to do, they would stop their fighting. And he's got two plants, one in, I think, Wilkes-Barre or Harrisburg, and one in Pittsburgh. And then the other question is on this NAFTA thing and GATT. I think that was a disgrace that we did because Seeds of Fire. He's a public figure, Gordon Thomas. I don't know if you've heard of him, Art. There's a book out called China Behind the Attack on America. I think eventually the Chinese or foreign countries are going to want to take this country over. I've heard they had a Chinese general on another show, but it was like an alternative radio, and you can't always get it. And he says those people want to take over this country. We can't change the Middle East. I'd like your comments. We just, I think we have to start taking care of our own. I am so glad Ted Koppel did what he did the other night, Art. I am proud of him for what he did. I don't care what people say.
 
 [02:17:37] Art Bell:  
 All right, sir. All right. Thank you very much. So I take it you agree with that, with regard to taking care of our own, Joseph?
@@ -1898,7 +1940,13 @@ Yeah.
 Okay. Sorry, something happened. Go ahead.
 
 [02:27:38] Caller 13:  
-Yeah. No, I just I don't know. You heard what I said, Joe? But I've been going back doing econometric modeling for many years, back in the '70s, and one of the things that's really striking me this time through, as I go through the numbers, is your CPI in the United States. It doesn't make any sense.
+Yeah. No, I just I don't know if you heard what I said, Joe, but I've been going back doing econometric modeling for many years, back
+
+[02:27:44] Joseph Meyer:  
+Yes.
+
+[02:27:44] Caller 13:  
+In the '70s, and one of the things that's really striking me this time through, as I go through the numbers, is your CPI in the United States. It doesn't make any sense.
 
 [02:27:53] Joseph Meyer:  
 No, it doesn't.

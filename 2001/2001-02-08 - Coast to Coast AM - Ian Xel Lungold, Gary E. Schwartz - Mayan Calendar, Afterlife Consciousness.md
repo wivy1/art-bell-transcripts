@@ -566,7 +566,7 @@ And what happens then is the momentum, the mass of that whole weight is rolling 
 And it would be at this point just conjecture on your part to say what that anything would be.
 
 [00:35:21] Ian Xel Lungold:  
-In this case, anything in the 5 billion years ago was a meteor bombardment. The next was the Permo-Triassic extinction period. So many things that
+In this case, anything in the 5 billion years ago was a meteor bombardment. The next was the pre-Triassic extinction period. So many things that
 
 [00:35:35] Art Bell:  
 Well, according to the kind of acceleration and change you're talking about, we're going to bump straight into a black hole or something.

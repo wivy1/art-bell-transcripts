@@ -656,13 +656,19 @@ Yeah, he had pulled my hair above my right ear, let me know he was there. That w
 You took a compass in there like an electromagnetic compass,
 
 [00:31:54] Lawrence Notts:  
-Yeah. And she said to check out the house and round through the yard, see if there's a portal to hell around. Said they're magnetic. I said, well, can't hurt nothing. So I took it and checked down through the yard and around the house and through the house, and it continued to point due north. But when I went that night, when I went to bed and tried to take it with me and just watch it and see if I could tell anything. And sure enough, I could hear something coming down the hall, beating the hall wall. And we got to my door. Just suddenly stepped into my door. That needle on that compass pointing towards that door,
+Yeah. And she said to check out the house and round through the yard, see if there's a portal to hell around. Said they're magnetic. I said, well, can't hurt nothing. So I took it and checked down through the yard and around the house and through the house, and it continued to point due north. But when I went that night, when I went to bed I decided to take it with me and just watch it and see if I could tell anything. And sure enough, I could hear something coming down the hall, beating the hall wall. And we got to my door. Just suddenly stepped into my door. That needle on that compass pointing towards that door,
 
 [00:32:30] Art Bell:  
 Directly at the door.
 
 [00:32:31] Lawrence Notts:  
-Yeah, and the same thing come around the bed and started shaking the left side of the bed and messing with the bed and coming up towards me. That needle followed it just like it it just located it. Just like it was pointing to north, only it ignored north and went to that thing. And it it have so much energy that the hair, especially, has the hair will stand up on you and point towards them. You can feel them when they get close to you. Your hair is like just like static electricity, of just just draw you, you can feel. You look at your hair, and they'll be pointing that direction.
+Yeah, and the same thing
+
+[00:32:33] Art Bell:  
+So-
+
+[00:32:34] Lawrence Notts:  
+come around the bed and started shaking the left side of the bed and messing with the bed and coming up towards me. That needle followed it just like it it just located it. Just like it was pointing to north, only it ignored north and went to that thing. And it it have so much energy that the hair, especially, has the hair will stand up on you and point towards them. You can feel them when they get close to you. Your hair is like just like static electricity, of just just draw you, you can feel. You look at your hair, and they'll be pointing that direction.
 
 [00:33:07] Art Bell:  
 Good heavens, to Betsy! So, the compass would indicate to you the direction the entity was moving, and there was so much static electricity. You're calling it just your hair pulled, just like the compass indicated.

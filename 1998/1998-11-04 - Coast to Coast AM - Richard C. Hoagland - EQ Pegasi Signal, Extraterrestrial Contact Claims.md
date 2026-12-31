@@ -504,10 +504,10 @@ Yeah.
 We may be the evidence of a breakdown. As I said the night with Dames, there is a breakdown at all levels in the command authority, and this may be an indication because there is, boys and girls, a real signal out there tonight- a whopping Jodie Foster-type signal, which is on our combined websites. Go look.
 
 [00:31:48] Art Bell:  
-Yeah, go look. I mean, it is there. That's the thing about this. And so, you know, I really, I do follow your chain of conspiratorial logic. I really do, Richard. If you wanted, if there really was a signal, and you wanted to preempt the press and people like me, you would do exactly what they have just done. You would perpetrate what would be disclaimed quickly as an obvious hoax and attention would be turned away forevermore, like swamp gas did.
+Yeah, go look. I mean, it is there. That's the thing about this. And so, you know, I really, I do follow your chain of conspiratorial logic. I really do, Richard. If you wanted, if there really was a signal, and you wanted to preempt the press and people like me, you would do exactly what they have just done. You would perpetrate what would be disclaimed quickly as an obvious hoax and attention would be turned away forevermore, like swamp gas did, uh, for-
 
-[00:32:18] Richard C. Hoagland:  
-For- it doesn't take very much because they have zero curiosity, zero. I mean, the press now is nothing compared to the press was when I was at CBS, and it wasn't that damn good then, frankly.
+[00:32:19] Richard C. Hoagland:  
+It doesn't take very much because they have zero curiosity, zero. I mean, the press now is nothing compared to the press was when I was at CBS, and it wasn't that damn good then, frankly.
 
 [00:32:29] Art Bell:  
 I understand the French also have a site up now. I sent this to you earlier.
@@ -1755,7 +1755,13 @@ No, it doesn't. And the reference by the caller to stormy weather, I think is ve
 No.
 
 [01:43:35] Richard C. Hoagland:  
-And on and on and on. I mean, there is a huge volume of material, and Mike and I are threatening that we're going to do for the Egyptian ritual stuff what I've done for the hyperdimensional model. Remember how many years I came on your show and we talked about hyperdimensional physics?
+And on and on and on.
+
+[01:43:37] Art Bell:  
+I didn't know that.
+
+[01:43:37] Richard C. Hoagland:  
+I mean, there is a huge volume of material, and Mike and I are threatening that we're going to do for the Egyptian ritual stuff what I've done for the hyperdimensional model. Remember how many years I came on your show and we talked about hyperdimensional physics?
 
 [01:43:50] Art Bell:  
 Of course.
@@ -2307,7 +2313,13 @@ And while all that's going on, it should be noted that SETI, the SETI League, ha
 And at the same time, the Australian facility, the ATCA, all six of their 22-meter antennas are mysteriously down for maintenance.
 
 [02:24:04] Art Bell:  
-All of a sudden, that's right. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+All of a sudden.
+
+[02:24:05] Richard C. Hoagland:  
+Yep.
+
+[02:24:05] Art Bell:  
+That's right. Mm-hmm. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:24:11] Caller 14 (Wanda):  
 Good morning. This is Wanda in North Carolina.

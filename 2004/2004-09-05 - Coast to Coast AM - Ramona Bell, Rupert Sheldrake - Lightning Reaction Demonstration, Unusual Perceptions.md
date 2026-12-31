@@ -85,7 +85,7 @@ Yes, sir.
 Here in Columbus, Georgia, we're sitting here just waiting on the rain to come.
 
 [00:26:44] Art Bell:  
-It's headed your way, is what I mean.
+It's headed your way, is what I hear.
 
 [00:26:46] Caller 2 (Stephen):  
 Oh, it sure is. And I think Florida really got a reprieve on this one.
@@ -226,7 +226,7 @@ Got a question.
 Yes.
 
 [00:35:04] Caller 5 (Ben):  
-Still walking? Are you still working out with that faulty Glock of yours?
+Are you still walking- Are you still working out with that .40 Glock of yours?
 
 [00:35:09] Art Bell:  
 Of course. Yes. One who owns guns has to keep proficient with them, doesn't one?
@@ -292,7 +292,7 @@ And I jumped out of my dream because it was so bad. I was like I yelled and woke
 Well, I hope you're wrong too. It's always worth asking people like this. Did your dream identify when?
 
 [00:38:19] Caller 6 (Kurt):  
-Ah, well, it was. I saw when I called my dad. It was 6:12 p.m. When I woke up, on nine two. But it didn't say when. It's
+Ah, well, it was. I saw when I called my dad. It was 6:12 p.m. When I woke up, on nine two. But it didn't say when. I just-
 
 [00:38:31] Art Bell:  
 That's what I wanted to know. All right. Well, listen. Thank you very much for the call and the ominous possibility. And now you have managed to register it for all time in case it should occur. First-time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
@@ -355,7 +355,13 @@ I'm Richard. I'm calling from beautiful Phoenix, Arizona.
 And you're in a vehicle or something, right?
 
 [00:40:30] Caller 8 (Richard):  
-I'm in a cell phone. I got a little bit of industrial noise in the background right now, and I want to use the company phone. I'm at work.
+I'm in a cell phone. I got a little bit of industrial noise in the background
+
+[00:40:33] Art Bell:  
+Uh-huh.
+
+[00:40:34] Caller 8 (Richard):  
+right now, and I don't want to use the company phone. I'm at work.
 
 [00:40:37] Art Bell:  
 Uh-huh.
@@ -1288,10 +1294,16 @@ I just don't know, is the answer. The Kirlian photographs are based on a high vo
 Well, it rather sounds like you've concluded that that is in fact what is being photographed.
 
 [02:25:22] Rupert Sheldrake:  
-Well, I don't know. I mean, I'd love to believe that Kirlian photography really was picking up what I call morphic fields. I mean, I'd be excited if that were the case, but the evidence I've seen hasn't impressed me that it really is picking up the field. I think it might be just an artifact from the moisture. That's. It's just a doubt in my mind. You know, my sort of standard scientific thinking kicks in when I'm confronted with this kind of evidence.
+Well, I don't know. I mean, I'd love to believe that Kirlian photography really was picking up what I call morphic fields. I mean, I'd be excited if that were the case, but the evidence I've seen hasn't impressed me that it really is picking up the field. I think it might be just an artifact from the moisture. That's. It's just a doubt in my mind. You know, my sort of standard scientific thinking kicks in when I'm confronted with this kind of evidence, and-
 
 [02:25:50] Art Bell:  
-No, that's why I asked. I wanted a straight-on answer, and you gave it. A wild card line. You're on the air with Professor Sheldrake. Hi.
+No, that's why I asked. I wanted a
+
+[02:25:52] Rupert Sheldrake:  
+Yeah.
+
+[02:25:52] Art Bell:  
+straight-on answer, and you gave it. A wild card line. You're on the air with Professor Sheldrake. Hi.
 
 [02:25:57] Caller 10 (Jeffrey):  
 Good evening. This is Jeffrey calling from Alta Loma, listening to the radio smog. From hi.
@@ -1420,10 +1432,16 @@ Oh yes, yes. It's in shops. It's on Amazon it's in it came out a few months ago 
 All right, excellent. I hope you sell many, and I'm sure you will because a lot of people are beginning to have the light bulb go on over their brain. Eric of Columbia, Maryland, asks a really good question that we couldn't let you get away without answering. There are a number of scientific studies now, quite scientific actually, of distant healing and of healing effects of prayer, of people completely unaware that they're being prayed for. And so, what's your take on this?
 
 [02:35:39] Rupert Sheldrake:  
-Well, I've been tracking this literature with much interest. I've never done any personal research on, you know, these prayer studies. They're well designed and well constructed studies. They follow kind of standard double-blind procedures. Some people are prayed for, other people are not. Right,
+Well, I've been tracking this literature with much interest. I've never done any personal research on, you know, these prayer studies. They're well designed and well constructed studies. They follow kind of standard double-blind procedure.
 
-[02:35:56] Art Bell:  
-Right.
+[02:35:53] Art Bell:  
+Mm-hmm.
+
+[02:35:53] Rupert Sheldrake:  
+Some people are prayed for, other people are not, and so on.
+
+[02:35:55] Art Bell:  
+Right. Right.
 
 [02:35:56] Rupert Sheldrake:  
 Some of them have shown very significant effects. Well, I think it's very important that people have started studying prayer in this experimental way because, after all, millions of people pray on a regular basis, and the majority of Americans, the majority of British people pray. And what's going on? I think that one of the things that my own research shows, and telepathy research in general, is that if you form an intention, if you're thinking about a particular person, if you form an intention related to that person, your intention can reach out and affect them just telepathically without prayer. I mean, just I'm now talking about establishing a connection. A dog can know when its owner's intending to come home from many miles away, so we can measure this effect. We can actually observe the dog responding. So we know that our intentions reach out. A person can pick up your intention to phone them on the telephone. They start thinking about you, and when you ring, they say, "That's amazing. I was just thinking about you." I think that in prayer, one of the things that can happen is that when we focus our intention on another person, no matter how far away they are, that establishes a kind of link, which is normally the basis of telepathy.
@@ -1601,6 +1619,9 @@ It is, but it there are parts of it certainly that might bear investigation beca
 
 [02:45:54] Rupert Sheldrake:  
 Oh, certainly. I mean I take seriously the possibility of these things happening, and I think they can be a real serious nuisance in people's lives.
+
+[02:46:02] Art Bell:  
+Mm-hmm.
 
 [02:46:02] Rupert Sheldrake:  
 I mean, it's a danger, indeed.

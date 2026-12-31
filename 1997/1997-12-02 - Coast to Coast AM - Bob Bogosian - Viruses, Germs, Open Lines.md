@@ -18,7 +18,7 @@ And if that's weird, this is even stranger. From Miami, the following Associated
 
 Somebody named Vince in Rimrock, Arizona, sends the following: How to stop Saddam Hussein without bombs? And I thought we might think about this a little bit. He says, produce perfect counterfeits of Iranian money. I think they're dinars, dinars, whatever they are, dinars, in small denominations. Produce millions and millions of them. Drop them on Baghdad, along with a leaflet saying, "Saddam loves you and will take care of you forever." Rather than kill innocent people, destroy cities. Why not destroy their economy? If they were bombed into submission, the U.S. would likely fund the restoration of their economy anyway. But would it not be more humane to restore an economy lost by people who are still alive, than to have to restore an economy where thousands of people were killed? And less expensive, since we don't have to rebuild their bridges, roads, that sort of thing. What do you think? I think it's a grand idea. We'll be right back.
 
-Now, what do you think of the idea of destroying Iraq's economy with their own money, dinars? Print them up. We could do it. We could make them perfect. I mean, absolutely non-detectable from their own money. And if we pour enough of it, their economy would simply collapse before their eyes, and we would not have dropped one real bomb. What do you think? Somebody could do it to us. Well, they've already tried in southern Lebanon. They've been printing up U.S. money for a long time now, $100 bills. So why not use their economy against them? I really am going to give this. You know, Vince has a pretty good idea here in Rimrock, Arizona. I wonder if it's been considered. Anyway, open lines till the top of the hour. East of the Rockies, you're on the air. Good
+Now, what do you think of the idea of destroying Iraq's economy with their own money, dinars? Print them up. We could do it. We could make them perfect. I mean, absolutely non-detectable from their own money. And if we pour enough of it, their economy would simply collapse before their eyes, and we would not have dropped one real bomb. What do you think? Somebody could do it to us. Well, they've already tried in southern Lebanon. They've been printing up U.S. money for a long time now, $100 bills. So why not use their economy against them? I really am going to give this. You know, Vince has a pretty good idea here in Rimrock, Arizona. I wonder if it's been considered. Anyway, open lines till the top of the hour. East of the Rockies, you're on the air. Good morning.
 
 [00:12:45] Caller 1 (Vince):  
 Hello, Art. It's Vince in Chicago.
@@ -27,7 +27,25 @@ Hello, Art. It's Vince in Chicago.
 Hey, Vince.
 
 [00:12:47] Caller 1 (Vince):  
-You know your programs recently have been really quite a bit on the serious side, and they could be quite depressing. But I'd like to talk to you about some of the more funny things I've you've had me rolling over, laughing at home, listening to your program. What? I think it was last night. You had a caller from Brooklyn, New York. I don't know if you've ever heard of the Jerky Boys. The "They're coming to take me away, ha-ha" guy. They, well, they're these a comic that they do these prank phone calls. They're really famous. They've had a couple of hit comedy albums. I think one of the Jerky Boys called you last night. And well, I didn't think it was that original. No, it wasn't too funny. But another program you had, you had Mark Ritchie on Dreamland.
+You know your programs recently have been really quite a bit on the serious side, and they could be quite depressing. But I'd like to talk to you about some of the more funny things I've you've had me rolling over, laughing at home, listening to your program.
+
+[00:12:59] Art Bell:  
+What?
+
+[00:13:00] Caller 1 (Vince):  
+I think it was last night. You had a caller from Brooklyn, New York. I don't know if you've ever heard of the Jerky Boys?
+
+[00:13:09] Art Bell:  
+The "Coming to take me away, ha-ha" guy?
+
+[00:13:12] Caller 1 (Vince):  
+They- well, they're these comics that they do these prank phone calls. They're really famous. They've had a couple of hit comedy albums. I think one of the Jerky Boys called you last night, and-
+
+[00:13:23] Art Bell:  
+Well, I didn't think it was that original.
+
+[00:13:24] Caller 1 (Vince):  
+No, it wasn't too funny. But another program you had, you had Mark Ritchie on Dreamland.
 
 [00:13:32] Art Bell:  
 Yes.
@@ -270,7 +288,13 @@ Oh yes.
 The people writing, you know, said that anybody that could do genetic research would not be writing on clay tablets. But you know, nobody's claimed that the people from Nibiru were writing on clay tablets. It was the Sumerians that were doing that.
 
 [00:19:06] Art Bell:  
-Well, and as well as I answered last night, if you look at the big brouhaha going on now about all of the incredibly important documents regarding early technological development of radar and all these very important things that they have simply shredded. I mean, shredded. This is stuff that occurred around 50 years ago. All right. Yep. We've got the inscriptions on the tablets from thousands and thousands of years ago, and we have lost records of some of the most important part of a current a human history to a shredder. Case closed. I've got to run. Bottom of the hour. Thanks for the call.
+Well, and as well as I answered last night, if you look at the big brouhaha going on now about all of the incredibly important documents regarding early technological development of radar and all these very important things that they have simply shredded. I mean, shredded. This is stuff that occurred around 50 years ago. All right?
+
+[00:19:27] Caller 3 (Haley):  
+Yep.
+
+[00:19:28] Art Bell:  
+We've got the inscriptions on the tablets from thousands and thousands of years ago, and we have lost records of some of the most important part of a current a human history to a shredder. Case closed. I've got to run. Bottom of the hour. Thanks for the call.
 
 [00:19:45] Caller 3 (Haley):  
 You're welcome.
@@ -743,19 +767,25 @@ You know, yeah, it really is. It's from the soul, huh?
 It certainly is. She has a beautiful voice. I didn't realize how good until that Ready for the Times.
 
 [00:38:37] Art Bell:  
-Yep. Thank you. Her name is appropriate, Crystal. Her appearance, her voice is exactly that, Crystal, all the way. East of the Rockies, you're on the air.
+Yep. Thank you. Her name is appropriate, Crystal. Her appearance, her voice is exactly that, Crystal, all the way. East of the Rockies, you're on the air. Hi.
 
 [00:38:50] Caller 11 (Jim):  
-Hi. Yeah. Hi, Art.
+Yeah. Hi, Art.
 
 [00:38:52] Art Bell:  
 Hello.
 
 [00:38:53] Caller 11 (Jim):  
-Yeah.
+Yeah, this is Jim.
 
 [00:38:53] Art Bell:  
-Turn your radio off. That's Jim. Jim, turn your radio off.
+Turn your radio off. That's number one.
+
+[00:38:55] Caller 11 (Jim):  
+This is Jim.
+
+[00:38:56] Art Bell:  
+Jim, turn your radio off.
 
 [00:38:57] Caller 11 (Jim):  
 Yeah, it's off. This is Jim in St. Louis.

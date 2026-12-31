@@ -320,8 +320,11 @@ Well, I try and go through every fax I get. What was the gist of it?
 [00:49:08] Caller 6 (Denise):  
 Ah, there was a lot of that machine gibberish on the top. It was from a researcher in Colorado and one in England.
 
-[00:49:14] Caller 6 (Denise):  
-Huh. Had to do with plastics being the cause.
+[00:49:14] Art Bell:  
+Uh-huh.
+
+[00:49:15] Caller 6 (Denise):  
+Had to do with plastics being the cause.
 
 [00:49:18] Art Bell:  
 Plastics.
@@ -790,22 +793,28 @@ And of course, you know, the Patriots. We don't advocate anything at all toward 
 Well, what is concerning me now is what has always concerned me, and that is that other militia groups will begin moving in that direction, which they probably will.
 
 [01:16:37] Caller 14 (Bud):  
-Yes, I can't speak for any other
+Yes, I can't speak for any other-
 
 [01:16:39] Art Bell:  
-Any other groups,
+I understand.
 
-[01:16:40] Caller 14 (Bud):  
-But our group is a. Our legislator suggested that we go to Billings that we should take our cameras with us and do this totally peaceful and just make a you know let the government know that we're watching them and that any of these arrests that come out they've got to be strictly according to the law. And we're also concerned that there's a lot of people, government employees that are plotting against these people.
+[01:16:39] Caller 14 (Bud):  
+Any other groups, but our group is- our legislator suggested if we go to Billings that we should take our cameras with us and do this totally peaceful and just make a you know let the government know that we're watching them and that any of these arrests that come out they've got to be strictly according to the law. And we're also concerned that there's a lot of people, government employees that are plotting against these people.
 
 [01:17:04] Art Bell:  
-I know it's
+I know it's-
 
 [01:17:04] Caller 14 (Bud):  
 Unconstitutionally.
 
 [01:17:06] Art Bell:  
-All right, sir. We're going to have to hold it there. We're at the top of the hour. We'll be right back.
+All right, sir.
+
+[01:17:06] Caller 14 (Bud):  
+And-
+
+[01:17:07] Art Bell:  
+All right, we're going to have to hold it there. We're at the top of the hour. We'll be right back.
 
 [01:17:52] Art Bell:  
 All right, back we go to the lines. Here's my caller from Las Vegas, right?
@@ -1048,7 +1057,7 @@ Yes.
 I believe you should let that up, leave that up to them. I really do.
 
 [01:24:14] Caller 16 (John):  
-I think Milton.
+I think Milton Bradley-
 
 [01:24:15] Caller 15 (Ryan):  
 Freedom is not about safety. Freedom is about choices, and living with the ramifications, and the punishments and of your choices.
@@ -1195,10 +1204,16 @@ I do think we should be out of each other's lives, you know.
 All right, all right, all right, all right, all right. We'll leave that one. What about three people who want to get married?
 
 [01:27:58] Caller 17 (Ansyn):  
-Right on. No, bring them to me. No, that's that's up to people to. You know, that's their own choice. As a matter of fact, there's a lot of studies that prove that polygamy is a lot better for raising children. That actually, the average people who go into polygamy have much higher IQs than the average citizen. It's a better atmosphere for raising and being with children. The there's no breakdown of morals there. I think that Christianity's kind of embedded this fear of you know the sex that goes on, but that's just our morbid fascination. You know, that's not. You just have to leave people alone. You have to let them choose their course in life and let them live life and live our own lives and stay out of people's personal, very personal love affairs. So then, comes down to bringing in mental retarded children because of genetic defects. I that's a that's a really tough one. I mean, there's maybe there's a line that that society just has to say you cannot do this to someone. You know, you you're a brother and sister. You need help. We can't hurt your love affair, but we cannot interfere. We can't condone a marriage that may bring someone into the world that won't have as good a chance as at living as the rest of us. Well,
+Right on. No, bring them to me. No, that's that's up to people to. You know, that's their own choice. As a matter of fact, there's a lot of studies that prove that polygamy is a lot better for raising children. That actually, the average people who go into polygamy have much higher IQs than the average citizen. It's a better atmosphere for raising and being with children. The there's no breakdown of morals there. I think that Christianity's kind of embedded this fear of you know the sex that goes on, but that's just our morbid fascination. You know, that's not. You just have to leave people alone. You have to let them choose their course in life and let them live life and live our own lives and stay out of people's personal, very personal love affairs. So then, comes down to bringing in mental retarded children because of genetic defects. I that's a that's a really tough one. I mean, there's maybe there's a line that that society just has to say you cannot do this to someone. You know, you you're a brother and sister. You need help. We can't hurt your love affair, but we cannot interfere. We can't condone a marriage that may bring someone into the world that won't have as good a chance as at living as the rest of us.
 
 [01:29:07] Art Bell:  
-One could argue that a homosexual union that would then adopt would provide a home that would psychologically, in some way, harm that child?
+Well,
+
+[01:29:08] Caller 17 (Ansyn):  
+So-
+
+[01:29:08] Art Bell:  
+one could argue that a homosexual union that would then adopt would provide a home that would psychologically, in some way, harm that child?
 
 [01:29:18] Caller 17 (Ansyn):  
 Not at all. Not at all. As a matter of fact, I think it's completely opposite. I think that child is going to grow up a lot more open in a society that is today. We're moving away from the chains and the old religious values. We're moving into a technological society that that is out of people's lives. We'll have our own person if we have to just stay. So
@@ -1444,10 +1459,10 @@ You can no- for- you can't force that belief on me, Alice.
 Oh no, I'm not trying to.
 
 [01:38:05] Caller 17 (Ansyn):  
-It's against your. It's against my rights for you to force that on me. Does it hurt you that these people are getting married? These gays that are getting married. No,
+It's against your. It's against my rights for you to force that on me. Does it hurt you that these people are getting married? These gays that are getting married. They're choosing to-
 
 [01:38:14] Caller 18 (Alice):  
-It doesn't hurt me. I just think it's terrible that they're ruining their lives.
+No, it doesn't hurt me. I just think it's terrible that they're ruining their lives.
 
 [01:38:19] Caller 17 (Ansyn):  
 They're choosing to love. They are choosing to love. Alice, are you against love?
@@ -1995,13 +2010,25 @@ And I'm going back to school to get a better career in a different field, so I c
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
 
 [01:54:40] Caller 20 (Scott):  
-My father-in-law, who's about the only friend I have, said, "You know, Scott, you know, my my daughter's hated me for the last fifteen, twenty years, and you've just now misplaced that hatred onto you from her. But he says you got to realize she's always been tied to her mother. That's why her mother and I divorced back in the seventies.
+My father-in-law, who's about the only friend I have, said, "You know, Scott, you know, my my daughter's hated me for the last fifteen, twenty years, and you've just now misplaced that hatred onto you from her."
+
+[01:54:52] Art Bell:  
+Yep.
+
+[01:54:52] Caller 20 (Scott):  
+But he says, "You got to realize
+
+[01:54:53] Art Bell:  
+Yep.
+
+[01:54:53] Caller 20 (Scott):  
+she's always been tied to her mother. That's why her mother and I divorced back in the seventies.
 
 [01:54:59] Art Bell:  
-And
+Mm-hmm.
 
 [01:55:00] Caller 20 (Scott):  
-You made the mistake of letting the mother-in-law move in with you before you guys even had your marriage off the ground. We were only married two years.
+And you made the mistake of letting the mother-in-law move in with you before you guys even had your marriage off the ground." We were only married two years.
 
 [01:55:06] Art Bell:  
 Well, it's too bad he didn't give you that advice before you tied the knot.
@@ -2299,16 +2326,22 @@ That isn't what we're discussing. Though we're discussing whether or not there s
 That's one of the. That's one of the. See, when you start giving legal imprimatur to a marriage between two people, you are putting your social compact behind it as well. I mean, it affects the whole fabric of society. Jay Sekulow, I don't know if you're familiar with him. He's a lawyer.
 
 [02:07:36] Art Bell:  
-Well, an insurance company presently has a right to assess a higher premium rate to somebody who smokes.
+Well, an insurance company presently has a right to assess a higher premium rate
+
+[02:07:41] Caller 23 (Mitch):  
+Uh-huh.
+
+[02:07:41] Art Bell:  
+to somebody who smokes.
 
 [02:07:43] Caller 23 (Mitch):  
 Correct, and they should and they should be able to do that. And that's a risky behavior.
 
 [02:07:47] Art Bell:  
-So anal
+All right.
 
-[02:07:48] Caller 23 (Mitch):  
-Sex.
+[02:07:47] Caller 23 (Mitch):  
+So is anal sex.
 
 [02:07:48] Art Bell:  
 Yes, it is. But I don't think it makes your argument. Doesn't make your argument. It just makes the argument that that somebody should be assessed a higher premium rate based on increased risk. I have no argument with that. Nor, by the way, do I agree that homosexuals should be married. I just say their argument is fairly profound legally. The only place that it doesn't work is morally. And so then we get down to the question of what America means. Does it mean freedom? What does freedom mean? Does it mean the freedom to be wrong? Does it mean the freedom to sin? Does it mean that society must put some sort of stamp of approval on sin, if necessary? East of the Rockies, you're on the air. Hello.
@@ -2798,10 +2831,10 @@ All right. Look, I appreciate your call, but I'm not sure that I entirely agree 
 Now I realize there are moral, ethical, societal arguments that you can make, and that's fine. But the last word, the final word, is not yet in. It certainly is in the minds of those who know what they believe and have faith in. And I wouldn't even begin to try to argue with that. With that, east of the Rockies, you're on the air. Hello.
 
 [02:31:11] Caller 30 (Owen):  
-Hey, this is Owen from Princeton, Minnesota. Hello,
+Hey, this is Owen from Princeton, Minnesota. Now-
 
 [02:31:13] Art Bell:  
-Owen. How are you?
+Hello, Owen. How are you?
 
 [02:31:14] Caller 30 (Owen):  
 Not too bad. Now I just called two minutes from the end because I want to say that thing. But you know, you talked about the parents that that choose not to have children, and I like that argument. But there's always, you know, if you're infertile, you know, does that mean you're not allowed to get married?

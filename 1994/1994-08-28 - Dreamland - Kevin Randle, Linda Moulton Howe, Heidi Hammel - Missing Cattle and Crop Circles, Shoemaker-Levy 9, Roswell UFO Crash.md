@@ -21,10 +21,10 @@ Hi.
 Well, reports about several phenomena have crossed my desk this week. One is a news story from Waurika, Oklahoma, about a rancher there who discovered that 1,700 of his cattle disappeared between August 3rd and August 7th.
 
 [00:01:48] Art Bell:  
-Seventeen? Did you say 1,700? Seventeen
+Seventeen? Did you say 1,700?
 
-[00:01:52] Linda Moulton Howe:  
-Hundred.
+[00:01:50] Linda Moulton Howe:  
+Seventeen hundred.
 
 [00:01:52] Art Bell:  
 Wow.
@@ -62,7 +62,7 @@ Mr. Cordova also found another cow last Saturday lying in a pasture, shaking fro
 Good.
 
 [00:05:31] Linda Moulton Howe:  
-Reports from England are that the last big formation in Wiltshire near Avebury was a huge spider web laid out in a wheat field, and other images this summer have included scorpions, a beetle, a large eye, galaxy-like formations, and something that people have described as an infinity symbol. English newspapers and television have covered the mysterious formations with less ridicule and less emphasis on the hoax theory this year, and yet in the United States there has been no coverage about the continuing formations at all. And in the next month or so, I hope to report from Dr. Levengood, who has been getting plants from England to see again if we are finding that same pattern of biochemical and biophysical changes, which cannot be hoped.
+Reports from England are that the last big formation in Wiltshire near Avebury was a huge spider web laid out in a wheat field, and other images this summer have included scorpions, a beetle, a large eye, galaxy-like formations, and something that people have described as an infinity symbol. English newspapers and television have covered the mysterious formations with less ridicule and less emphasis on the hoax theory this year, and yet in the United States there has been no coverage about the continuing formations at all. And in the next month or so, I hope to report from Dr. Levengood, who has been getting plants from England to see again if we are finding that same pattern of biochemical and biophysical changes, which cannot be hoaxed.
 
 [00:06:22] Art Bell:  
 Why do you think something that is a story and making headlines there in this area wouldn't be touched by the media here?
@@ -1107,8 +1107,11 @@ Excellent, Steve.
 [01:19:06] Caller 13 (Steve):  
 I'm wanted to ask him how about the intimidation that seems to go hand in hand with these type of sightings with Roswell, and what, what was the level of government intimidation, and also where- what level of administration, what level have people such as yourself advanced the cause, the cause to get this administration to open up the books or Freedom of Information Act.
 
-[01:19:36] Kevin Randle:  
-All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm nor deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
+[01:19:34] Art Bell:  
+All right.
+
+[01:19:35] Kevin Randle:  
+Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm nor deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
 
  The, the intimidation, clearly, many of the civilians who had some knowledge of it were threatened by the government. If they talked about it, they would be killed. If Frankie Rowe, for example, was alone on that. She was 12 years old when this took place. The government came, the military people came to her house, told her that if she ever talked about it, she'd be taken out in the desert. Now you can say, well, she was 12 years old, she misunderstood what was being said to her, she overreacted to it. But she's not alone. There was Glenn Dennis, who was 22 years old. There's the sheriff's family who remembered these events.
 
@@ -1341,10 +1344,7 @@ It cost the property owner $50,000.
 Of course.
 
 [01:36:46] Kevin Randle:  
-You know, this makes no sense to me at all. It's like the lady that scalded herself on the coffee in McDonald's got $2 million. For God's sake, lady, it's hot coffee. You should have known that.
-
-[01:36:55] Kevin Randle:  
-But that that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not leaving garbage and trash around.
+You know, this makes no sense to me at all. It's like the lady that scalded herself on the coffee in McDonald's got $2 million. For God's sake, lady, it's hot coffee. You should have known that. But that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not leaving garbage and trash around.
 
 [01:37:15] Art Bell:  
 Sure. All right. On the wild card line, you're on the air with Kevin Randle. Good evening.
@@ -1455,8 +1455,14 @@ Where are you, sir?
 [01:44:45] Caller 19:  
 I'm in Salt Lake City.
 
+[01:44:47] Art Bell:  
+Okay.
+
+[01:44:47] Caller 19:  
+KCNR.
+
 [01:44:48] Art Bell:  
-Okay. KCNR. Okay, KCNR. Yes, sir.
+KCNR. Yes, sir.
 
 [01:44:49] Caller 19:  
 Did you know that the 800 telephone system only gives you so many rings, and that doesn't?
@@ -1492,13 +1498,7 @@ Now, Frank Joyce, yes.
 In the movie, and also, what connection do you feel this has to the not so famous crash site in on the Plains of San Agustin?
 
 [01:45:34] Kevin Randle:  
-I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what Brazel may have told him in that first interview, so we just don't know.
-
-[01:45:49] Caller 19:  
-My personal opinion is there was no crash on the Plains of San Agustin.
-
-[01:45:53] Kevin Randle:  
-That story came about because of the Barney Barnett testimonies offered from his friends, and that they may have understood what he was talking about. Our opinion is that Barney Barnett came in contact with the archaeologist led by Curry Holden. Barnett, in his capacity as a soil conservation engineer, would have been dealing with the archaeological and the anthropological communities, and at some point he ran into this story, and it has been inadvertently changed into a story he heard from people into one that he was a participant in.
+I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what Brazel may have told him in that first interview, so we just don't know. My personal opinion is there was no crash on the Plains of San Agustin. That story came about because of the Barney Barnett testimonies offered from his friends, and that they may have understood what he was talking about. Our opinion is that Barney Barnett came in contact with the archaeologist led by Curry Holden. Barnett, in his capacity as a soil conservation engineer, would have been dealing with the archaeological and the anthropological communities, and at some point he ran into this story, and it has been inadvertently changed into a story he heard from people into one that he was a participant in.
 
 The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by the original investigators.
 
@@ -1678,7 +1678,13 @@ Good evening, Art. Dennis, calling from Portland.
 Hi, Dennis.
 
 [01:55:29] Caller 24 (Dennis):  
-Good evening, Kevin. Good evening. I'd like to use this opportunity. I know you're always you continually investigate this case. I was wondering if you could update us on any new information or findings since your two books and your lecture here in Portland.
+Good evening, Kevin.
+
+[01:55:30] Kevin Randle:  
+Good evening.
+
+[01:55:32] Caller 24 (Dennis):  
+I'd like to use this opportunity. I know you're always you continually investigate this case. I was wondering if you could update us on any new information or findings since your two books and your lecture here in Portland.
 
 [01:55:45] Kevin Randle:  
 Well, I think one of the things we need to point out is Don Ecker from UFO Magazine found another first-hand witness, and that tends to corroborate a lot of the material in the book, and that's an a an amazing a major find.
@@ -1819,10 +1825,10 @@ All right, on the toll-free line, you're on the air with Kevin Randle. Where are
 This is Cal from Los Angeles.
 
 [01:58:26] Art Bell:  
-Los Angeles.
+Los Angeles. All right.
 
 [01:58:27] Caller 26 (Cal):  
-All right. Kevin, I want to ask you about holes in space. Are these interdimensional, or do they just go to other parts of the universe?
+Kevin, I want to ask you about holes in space. Are these interdimensional, or do they just go to other parts of the universe?
 
 [01:58:37] Art Bell:  
 You're referring to black holes.

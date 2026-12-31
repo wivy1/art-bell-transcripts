@@ -518,16 +518,28 @@ Something like that. You know, or maybe a little less. Maybe less.
 All right.
 
 [00:38:05] Caller 7:  
-But it just glided across. I'm just gliding through there. And I mean, I called my son out, and he saw it also. And it had three lights on the back of it, and seemed to have as it you know got further away. It seemed like there was a red light that appeared every now and then. It would come on, go off, and I don't know if anyone else saw it or not. I do you know I'm just wondering if anybody in the area did that they might you know call in and you know be interested in find out if anybody else saw it.
+But it just glided across. I'm just gliding through there. And I mean, I called my son out, and he saw it also. And it had three lights on the back of it, and seemed to have as it you know got further away. It seemed like there was a red light that appeared every now and then. It would come on, go on.
+
+[00:38:24] Art Bell:  
+Uh-huh.
+
+[00:38:25] Caller 7:  
+And I don't know if anyone else saw it or not. I do you know I'm just wondering if anybody in the area did that they might you know call in and you know be interested in find out if anybody else saw it.
 
 [00:38:36] Art Bell:  
-Was there anything in your newspaper? Did you phone your local law enforcement to find out?
+Was there anything in your newspaper? Did you phone-
+
+[00:38:38] Caller 7:  
+No. No.
+
+[00:38:39] Art Bell:  
+phone your local law enforcement to find out?
 
 [00:38:41] Caller 7:  
-No, I didn't. No, I didn't. No, I didn't. I should have.
+No, I didn't. No, I didn't. No, I didn't. I should have, I guess.
 
 [00:38:44] Art Bell:  
-I guess gotta do these things.
+Gotta do these things.
 
 [00:38:45] Caller 7:  
 Yeah, need to. But what did happen though? In about an hour, I guess almost an hour later, there were I heard two helicopters. And we went. I mean, I heard the helicopters. I went outside and it was two helicopters come over my house.

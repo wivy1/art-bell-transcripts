@@ -258,7 +258,19 @@ I'm listening to you on KFI, and I'm calling from the High Desert in the Mojave.
 Excellent, welcome.
 
 [00:22:32] Caller 4:  
-I wanted to speak to you just briefly on you. We're talking about can time stand still. Well, that's thrilled by that nine-year-old's thought. Right. And I happen to remember a quote in the Bible that in Joshua, you know, I'm not. I'm just saying what the science has even quoted this in. Found in Joshua 10, verse 12, and I'll just read the one verse. It says, "Then spake Joshua to the Lord in the day when the Lord delivered the Amorites before the children of Israel, and he said in the sight of Israel, 'Sun, stand thou still upon Gibeon, and thou moon in the valley of Ajalon.'" And scientists have looked at that and gone back in our calendars and a lot of things, and they've come up with thinking you know the Earth actually slowed or stopped on its axis, or there was a prolonged eclipse or a hailstorm. Well, they've definitely looked into because they believe that it stood still for approximately a certain amount of time, and we can record that missing time.
+I wanted to speak to you just briefly on- you were talking about, can time stand still?
+
+[00:22:38] Art Bell:  
+Well, that little-
+
+[00:22:38] Caller 4:  
+I was thrilled by that nine-year-old's thought.
+
+[00:22:41] Art Bell:  
+Right.
+
+[00:22:42] Caller 4:  
+And I happen to remember a quote in the Bible that in Joshua, you know, I'm not. I'm just saying what the science has even quoted this in. Found in Joshua 10, verse 12, and I'll just read the one verse. It says, "Then spake Joshua to the Lord in the day when the Lord delivered the Amorites before the children of Israel, and he said in the sight of Israel, 'Sun, stand thou still upon Gibeon, and thou moon in the valley of Ajalon.'" And scientists have looked at that and gone back in our calendars and a lot of things, and they've come up with thinking you know the Earth actually slowed or stopped on its axis, or there was a prolonged eclipse or a hailstorm. Well, they've definitely looked into because they believe that it stood still for approximately a certain amount of time, and we can record that missing time.
 
 [00:23:45] Art Bell:  
 All right, I've got it. It's like the daytime time stood still movie, wasn't it? Ah, indeed. If the sun, relative to Earth, and the moon remained suddenly stationary, then there would be an argument that time in us really had stopped. Maybe God had something he had to get done, and so it's like in some of the old Twilight Zones. Remember those where everybody was frozen? You know, if they were eating, they were frozen with a fork midway to their mouth. Entire towns, cities, the world was frozen, and then like one guy would be unfrozen, and he'd be walking around seeing all this, going, "Oh my God, the world stopped, all except for me." Well, in essence, without the rotation of other bodies around us or us around them, one could argue that that would represent a stoppage of time. Interesting. Wildcard line, you are on the air. Hi.

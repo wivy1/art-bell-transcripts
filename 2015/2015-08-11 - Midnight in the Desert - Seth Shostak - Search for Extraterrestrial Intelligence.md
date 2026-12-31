@@ -952,22 +952,28 @@ I absolutely could get Seth a ghost box. There's also another question: Is we ha
 Really?
 
 [01:03:06] Caller 3 (Gabrielle):  
-They're coming, saying it on the apps. Yeah, you should have Danny Big Beard from the EchoVox.
+They're coming, saying it on the apps. Yeah, you should have Danny Big Beard from the EchoVox, you know, on.
 
 [01:03:12] Art Bell:  
 Danny Big Beard?
 
 [01:03:14] Caller 3 (Gabrielle):  
-Danny Big Beard. He's got the EchoVox on, and they come through and they talk through them. And like I said, some say we're ghosts. We admit it. I have one of those, but I have a ton of them that say we're aliens. We're on the moon. They say they're on Mars. They say they're in all kinds. Okay.
+Danny Big Beard. He's got the EchoVox on, and they come through and they talk through them. And like I said, some say we're ghosts. We admit it. I have one of those, but I have a ton of them that say we're aliens. We're on the moon. They say they're on Mars. They say they're in all kinds of crazy-
 
-[01:03:32] Art Bell:  
-Okay. All right. All right. If you would please send a Ghost Box post haste to Seth Shostak at SETI Research Center, and I know he'll be looking for that box.
+[01:03:31] Art Bell:  
+Okay, okay. All right. All right. If you would please send-
 
-[01:03:44] Caller 3 (Gabrielle):  
+[01:03:33] Caller 3 (Gabrielle):  
+Mm-hmm.
+
+[01:03:33] Art Bell:  
+Send a Ghost Box post haste to Seth Shostak at SETI Research Center, and I know he'll be looking for that box.
+
+[01:03:44] Seth Shostak:  
 I will.
 
 [01:03:45] Art Bell:  
-Probably have an X-ray.
+Probably have it X-rayed, and-
 
 [01:03:46] Seth Shostak:  
 And just to follow up there a little bit, because you asked, could it be that the proof that there's somebody out there comes out of, if you will, left field?

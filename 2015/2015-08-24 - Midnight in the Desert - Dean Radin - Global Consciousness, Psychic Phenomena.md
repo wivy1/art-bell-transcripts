@@ -1107,16 +1107,16 @@ Sure.
 All right, let's try it. Seattle, Washington. Hi.
 
 [01:26:58] Caller 1:  
-Hi there. I just I've been listening to the theory of consciousness, and I want to know if I have an idea. Is it possible that the mind is actually just a conduit for consciousness? In other words, consciousness being somewhere else, and that as we register brain waves, we're just seeing that the mind is like a receiver for consciousness.
+Hi there. I just- I've been listening to the theory of consciousness, and I want to know if- I have an idea. Is it possible that the mind is actually just a conduit for consciousness? In other words, consciousness being somewhere else, and that as we register brain waves, we're just seeing that the mind is like a receiver for consciousness.
 
 [01:27:22] Art Bell:  
-Yeah, it's funny.
+Yeah, it's funny. I-
 
 [01:27:23] Caller 1:  
-It lies elsewhere.
+Consciousness actually lies elsewhere.
 
 [01:27:25] Art Bell:  
-That's almost what I just asked, Doctor.
+Yeah, that's almost what I just asked, Doctor.
 
 [01:27:29] Dean Radin:  
 Yeah, that is certainly one of the possibilities that mind is a filter of consciousness out there, or a receiver of consciousness, and actually, it's very similar to what I talk about in my book, Supernormal. That yoga philosophy, at least one form of yoga philosophy, is called Sankhya. It actually postulates that the universe consists of actually three things. One is pure consciousness. It's just fundamentally out there. It's just something that's there. It's part of the fabric of reality. The other thing is the physical world is there. It's like a real thing. It's what science studies. You can't deny it. But the mind is the thing that connects the two. So, and interestingly, in yoga, the mind is considered to be partly pure consciousness, pure awareness, and also pure partly physical. So, actually, it's interesting that these ideas are thousands of years old, and how they came up with it-who knows? But it actually kind of fits what we're beginning to learn from a combination of neuroscience and the kinds of research that I do. It suggests that the mind is both physical. It's partially brain, but it's not completely brain. It's also something else, which we can call consciousness.
@@ -1137,13 +1137,25 @@ Hello.
 Yes, hello.
 
 [01:29:04] Caller 2:  
-Hello. It's wonderful to talk to both of you. You are my current heroes, and I wanted to talk about a couple of things. I specifically went to college to get my master's in clinical psychology to study this stuff. And just like Dr. Radin, it's exhilarating. It's fun. It's what I would do. I mean, I wouldn't jump in the middle of the ocean with a bunch of sharks. That would terrify me. This doesn't scare me, as it does a lot of people. Also, I think the ego. You talk about the ego as blocking.
+Hello. It's wonderful to talk to both of you. You are my current heroes, and I wanted to talk about a couple of things. I specifically went to college to get my master's in clinical psychology to study this stuff.
+
+[01:29:22] Art Bell:  
+Mm-hmm.
+
+[01:29:22] Caller 2:  
+And just like Dr. Radin, it's exhilarating. It's fun. It's what I would do. I mean, I wouldn't jump in the middle of the ocean with a bunch of sharks. That would terrify me. This doesn't scare me, as it does a lot of people. Also, I think the ego. You talk about the ego as blocking.
 
 [01:29:44] Art Bell:  
 Yes.
 
 [01:29:45] Caller 2:  
-Psychic experience. I think that the ego does create an interference in psychic experiments. When you get, like, let's say, 10 psychics all in the same room and test them to see how good they do, their egos and the seriousness of it might cause a problem. If you keep it the experiments on a play basis, like for fun, let's see how far we can do this. Even if you wanted to do it competitively, but make it more of a game to keep that looseness and the game feeling about it, where it's not too dark and too serious. I'm thinking that might work really well. Also, I've done some research into astrology, which is probably not your thing right now, but it turns out that I did some psychic experiments decades ago with a woman I met on the beach, and we were using five different objects, like a plant, a rock, a crystal, a bell, kind of similar to the five cards that are used in psychic experiments, and we found that we did really, really, really good when the full moon was in Pisces, and coincidentally, Pisces is the most psychic sign there can be.
+Psychic experience. I think that the ego does create an interference in psychic experiments. When you get, like, let's say, 10 psychics all in the same room and test them to see how good they do, their egos and the seriousness of it might cause a problem. If you keep it the experiments on a play basis, like for fun, let's see how far we can do this. Even if you wanted to do it competitively, but make it more of a game to keep that looseness and the game feeling about it, where it's not too dark and too serious. I'm thinking that might work really well.
+
+[01:30:25] Dean Radin:  
+Mm-hmm.
+
+[01:30:25] Caller 2:  
+Also, I've done some research into astrology, which is probably not your thing right now, but it turns out that I did some psychic experiments decades ago with a woman I met on the beach, and we were using five different objects, like a plant, a rock, a crystal, a bell, kind of similar to the five cards that are used in psychic experiments, and we found that we did really, really, really good when the full moon was in Pisces, and coincidentally, Pisces is the most psychic sign there can be.
 
 [01:31:11] Art Bell:  
 Okay. Well, I don't know about that, but what she suggested earlier is interesting, Doctor. That if it's not such a structured, serious experiment, if it's done more casually, as almost in a game, you might get a better result. Any experience with that?
@@ -1790,7 +1802,7 @@ Art, this is my 20th year. Just as a side note, listening to you and guys, so po
 Right.
 
 [02:15:38] Caller 13:  
-And you know it really almost overwhelmed me in very specific ways that were dangerous to me if I sort of didn't meander and sort of as luck would have it sort of get through it. And later on, years later, ended up having you know true crisis when I had two full months before 9/11, the beginning of those experiences, very visual, specific about it, leading up to the actual event, where my life almost mimicked it as I flew cross-country that day in a wide-body jet at a Newark airport, having woken up that day right next to Building Seven where I worked. I mean, it was a whole very powerful thing. But then not being able to stop it, that failure to sort of actionable intelligence really crushed me, and I had really survivor's guilt on that entire experience. God, it gives me chills right now. Just that I'm you know was able to deal with it afterwards. So just the downside I was going to point out of realizing you have certain abilities, but then in some ways you know the negative of your failure to stop truly horrific events in certain cases can just be crushing. So on that psychological side, you know, I wouldn't not want to have had all you know the full range of psychic experiences. I then went on to have all from the healing of animals, the seeing of the auras, the crazy synchronicities, all these powerful, wonderful things, creative visualizations. But that downside, I shut down for several years after that.
+And you know it really almost overwhelmed me in very specific ways that were dangerous to me if I sort of didn't meander and sort of as luck would have it sort of get through it. And later on, years later, ended up having you know true crisis when I had two full months before 9/11, the beginning of those experiences, very visual, specific about it, leading up to the actual event, where my life almost mimicked it as I flew cross-country that day in a wide-body jet out of Newark Airport, having woken up that day right next to Building Seven where I worked. I mean, it was a whole very powerful thing. But then not being able to stop it, that failure to sort of actionable intelligence really crushed me, and I had really survivor's guilt on that entire experience. God, it gives me chills right now. Just that I'm you know was able to deal with it afterwards. So just the downside I was going to point out of realizing you have certain abilities, but then in some ways you know the negative of your failure to stop truly horrific events in certain cases can just be crushing. So on that psychological side, you know, I wouldn't not want to have had all you know the full range of psychic experiences. I then went on to have all from the healing of animals, the seeing of the auras, the crazy synchronicities, all these powerful, wonderful things, creative visualizations. But that downside, I shut down for several years after that.
 
 [02:17:00] Art Bell:  
 I do understand. I guess, Doctor, we don't have much time, so I'm just going to have to guess here. But if you have psychic abilities, and then something like that happens, you could almost suffer a kind of survivors' guilt, couldn't you? Because you felt it, you knew it, it happened, and you couldn't prevent it.

@@ -795,10 +795,10 @@ Well, in the way of being a conversional experience, I would say yes. I felt tha
 Some of it was rubbing off on you?
 
 [01:13:16] Michael H. Brown:  
-Well, it was, again, it was- I was getting too close for comfort,
+Well, it was, again, it was- I was getting too close for comfort, and-
 
 [01:13:19] Art Bell:  
-And-
+Mm-hmm.
 
 [01:13:20] Michael H. Brown:  
 And I don't want to see other people go through the same turmoil that I had to go through to get out of it.
@@ -963,7 +963,13 @@ As much as I don't want to sound like a preacher or what have you, I think the m
 You mention evil evil demons and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
 
 [01:25:58] Art Bell:  
-Okay, I hope that's what we're doing. It. She touched on the Antichrist, and I meant to ask you about that, Michael. The Antichrist. Who is he? Is he around now? Is he due to be around soon? What's the deal?
+Well, I hope-
+
+[01:25:59] Caller 5 (Darlene Miller):  
+It's our job as-
+
+[01:26:00] Art Bell:  
+Okay, I hope that's what we're doing. It- she touched on the Antichrist, and I meant to ask you about that, Michael. The Antichrist. Who is he? Is he around now? Is he due to be around soon? What's the deal?
 
 [01:26:11] Michael H. Brown:  
 Well, I'll start out by being candid and saying I don't know, but I'll also add that be frank about it, Art. There are a lot of prophecies coming from the Catholic realm that say that the answer may be yes. I mean, we don't know the legitimacy of many of these prophecies.
@@ -1482,7 +1488,7 @@ Charlie, California.
 Yes, Charlie, California.
 
 [02:20:09] Caller 13 (Charlie):  
-You had one of those religious people on again. I.
+Well, you had one of those religious people on again. I, uh-
 
 [02:20:13] Art Bell:  
 It was. It was for you, Charlie.
@@ -1533,10 +1539,22 @@ Just about every pundit that I've heard, Charles, says that the president's budg
 The president has done as has has done as much as any president in the last 20 years, and you know it. It's time for the Republicans to do something.
 
 [02:23:25] Art Bell:  
-All right, and by God, they've done something, and they're sending the and they're sending these cuts to the president, and he's saying he's saying he's going to veto the.
+All right, and by God, they've done something, and they're sending the-
+
+[02:23:28] Caller 13 (Charlie):  
+What are they-
+
+[02:23:29] Art Bell:  
+And they're sending these cuts to the president, and he's saying-
+
+[02:23:30] Caller 13 (Charlie):  
+Oh, come on. They-
+
+[02:23:31] Art Bell:  
+He's saying he's going to veto them.
 
 [02:23:32] Caller 13 (Charlie):  
-Of course, he should veto it. If if if that if that if those cuts were strictly for deficit reduction, I could somewhat understand that. But it's not even for that. It's basically more trickle down stuff.
+The Repub- the- of course he should veto it. If if if that if that if those cuts were strictly for deficit reduction, I could somewhat understand that. But it's not even for that. It's basically more trickle down stuff.
 
 [02:23:45] Art Bell:  
 Well, maybe they're trying to help the president keep his promise to give the middle class a tax cut, Charles.
@@ -1641,16 +1659,16 @@ I again echoing what my guest said. The knocks are coming at the door pretty har
 Yeah.
 
 [02:27:33] Art Bell:  
-I don't know what it is, and I don't know when.
+I don't know what it is, and I don't know when. But-
 
 [02:27:35] Caller 15:  
-I think it's going to be more concentrated in the cities than anywhere.
+I think it's going to be more concentrated in the cities than anywhere else.
 
 [02:27:38] Art Bell:  
-Yeah, I do agree with that.
+Yeah, I do agree with that. I-
 
 [02:27:40] Caller 15:  
-Okay, that's why I want to say.
+Okay, that's all I want to say, Art.
 
 [02:27:41] Art Bell:  
 Thank you very much. I do agree with that. It will occur first in the cities. It will occur first probably in California. It may be New Orleans is just a really good example of what's going on right now. I don't know. I must admit, I too have mixed emotions about this whole National Guard issue. I know how out of control it is, but I have mixed emotions about it. Nevertheless, I honestly believe that if I was in New Orleans with a family, I'd probably be saying the same thing I hear the people of New Orleans saying: "Let's get it on. Let's do it. Let's get it over with, and let's clean it up." And I guess I would try to have faith that it would not be some sort of permanent police state descending on me; that things would get better and the future would be brighter. East of the Rockies, you're on the air.
@@ -1843,13 +1861,13 @@ Kind of a slam on the guard.
 Well, I'm sorry, but it's true.
 
 [02:40:51] Art Bell:  
-I see. All right, my friend. Thank you. Good-
+I see. All right, my friend. Thank you.
 
 [02:40:53] Caller 20:  
-Talk to you.
+Well, good talk to you.
 
 [02:40:54] Art Bell:  
-Yep. Take care. That Kansas City, KCMO, Kansas City. What's a big radio station? On the first-time caller line, you're on the air.
+Yep. Take care. That Kansas City, KCMO, Kansas City. Ooh, that's a big radio station. On the first-time caller line, you're on the air.
 
 [02:41:02] Caller 21:  
 Hi, Art. This is a first-time caller, long-time listener from Utah.
@@ -2008,13 +2026,29 @@ Yeah, I know. I know. I know.
 [02:44:31] Caller 23:  
 Okay, but when the Antichrist comes back, he's going to pretend to be Jesus Christ himself. He's not going to come back making war.
 
-Oh, come back and say, "Worship me," and all that.
+[02:44:41] Art Bell:  
+Oh, I'm- I'm sure that-
+
+[02:44:41] Caller 23:  
+He's going to come back and say, "Worship me," and all that.
 
 [02:44:44] Art Bell:  
-I'm sure that's right. I mean, if he came down and said, "Here I am. I'm the Antichrist. I'm the devil. I'm the guy you feared all your life. Follow me." Well, he's not going to get a lot of followers, is it?
+Oh, I'm sure that's right. I mean, if he came down and said-
+
+[02:44:47] Caller 23:  
+I'm the devil.
+
+[02:44:47] Art Bell:  
+"Here I am. I'm the Antichrist. I'm the devil. I'm the guy you feared all your life. Follow me." Well, he's not going to get a lot of followers, is he?
 
 [02:44:55] Caller 23:  
-No, no, he's going to pretend to be- pretty good.
+No, no, he's going to pretend to be-
+
+[02:44:57] Art Bell:  
+Somebody good.
+
+[02:44:58] Caller 23:  
+Christ himself.
 
 [02:44:59] Art Bell:  
 That's right.
@@ -2105,7 +2139,13 @@ Yes,
 But he's able to dodge. It was draft beer.
 
 [02:46:55] Art Bell:  
-Then you know something like that is almost like violence. Just like that is almost violent.
+Then you know something like that is almost like violence.
+
+[02:46:57] Caller 25:  
+Yeah, uh-huh. No, I'm sorry, Art.
+
+[02:46:58] Art Bell:  
+Joke like that is almost violent.
 
 [02:47:01] Caller 25:  
 Yeah, I'm sorry I missed your guest, Mister Brown.

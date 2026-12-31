@@ -2905,10 +2905,22 @@ And he said, "Look at this." And we stopped and we looked, and the thing was run
 Well, you know, this is how people disappear in national parks too.
 
 [02:11:01] Caller 33 (Millie):  
-I know. And it knelt down. It kind of stooped down, like it thought maybe if it stooped lower, we wouldn't see it. And we and he said, "I've seen these before," and I said, "Man, I'm out of here!" And we just started running down the hill, and I'm calling for my husband.
+I know. And it knelt down. It kind of stooped down, like it thought maybe if it stooped lower, we wouldn't see it.
+
+[02:11:10] Art Bell:  
+Uh-huh.
+
+[02:11:11] Caller 33 (Millie):  
+And we- and he said, "I've seen these before," and I said, "Man, I'm out of here!" And we just started running down the hill, and I'm calling for my husband.
 
 [02:11:20] Art Bell:  
-I'm with you. I, you know, I'm with you. It's terrifying.
+I'm with you. I-
+
+[02:11:22] Caller 33 (Millie):  
+Yeah, and I-
+
+[02:11:22] Art Bell:  
+You know, I'm with you. It's terrifying.
 
 [02:11:24] Caller 33 (Millie):  
 It is, and I honestly believe that these things follow certain people. That like our friend Mike, he'd seen these before, and I've never seen them before, and I've never seen them since. I just saw that one that day.
@@ -3121,7 +3133,7 @@ Yes, and I was email- I was texting with Johnny last week. I said, "Do you think
 Yeah.
 
 [02:22:33] Caller 35:  
-And they were saying in the newspaper, in the Kingston Weekender, it was saying that it hit in Pennsylvania. But the interesting thing, Peter was saying that there was a news crew that caught it east of Hamilton. And the thing is, if you draw a straight line from Kingston, like east of Hamilton, you know, you end up more in Ohio than you end up in Pennsylvania.
+And they were saying in the newspaper, in the Kingston Whig-Standard, it was saying that it hit in Pennsylvania. But the interesting thing, Peter was saying that there was a news crew that caught it east of Hamilton. And the thing is, if you draw a straight line from Kingston, like east of Hamilton, you know, you end up more in Ohio than you end up in Pennsylvania.
 
 [02:22:52] Art Bell:  
 Right.

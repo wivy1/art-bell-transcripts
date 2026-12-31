@@ -113,7 +113,25 @@ Yes.
 But that
 
 [00:17:01] Art Bell:  
-That was obviously the real McCoy. I mean, that was a cop. I could tell, and he was obviously familiar with aviation. No, that was the real McCoy. Yeah. Yeah. L.A. So so I mean, the one thing, of course, that we do have to ask ourselves: You're the National UFO Reporting Center. It may be many people saw something like this on that night, and have not yet reported it. And for that reason, please, folks, Peter, tell them how they can report, please.
+That was obviously the real McCoy. I mean, that was a cop. I could tell, and he was obviously familiar with aviation. No, that was the real McCoy.
+
+[00:17:10] Peter Davenport:  
+Yeah. Yeah.
+
+[00:17:12] Art Bell:  
+L.A. So so I mean, the one thing, of course, that we do have to ask ourselves: You're the National UFO Reporting Center. It may be many people saw something like this on that night,
+
+[00:17:22] Peter Davenport:  
+Yeah.
+
+[00:17:22] Art Bell:  
+And have not yet reported it.
+
+[00:17:24] Peter Davenport:  
+Yeah.
+
+[00:17:24] Art Bell:  
+And for that reason, please, folks, Peter, tell them how they can report, please.
 
 [00:17:28] Peter Davenport:  
 Yeah, the best way they can submit a report to us, particularly if it's a past sighting report, two, three, or more days old, is please go to our website, and our website address is one of those easy to remember ones. It's www.ufocenter.com, and they can go halfway down the home page and to submit a report to us says click here at our online report form. If they do that, a series of boxes will come up on their screen. They can just fill in the boxes with the pertinent facts of their sighting, but you may recall, Art. Earlier in March, we did a program. I played a tape of a young woman's voice about how she and her husband, a former Los Angeles police officer, witnessed an object one Sunday morning, the 7th of March, I believe it was.
@@ -137,10 +155,43 @@ Back to Peter Davenport. That was an amazing report, wasn't it? A police helicop
 Following is a confidence builder for you. It's an Associated Press story from Adelaide, Australia. If you're thinking, it says, of hopping a plane on New Year's Eve, you might want to think twice when you find out that who will not be on board. The head of Australia's Qantas airline says he's not going to fly on his company's planes to test the Y2K Millennium Bug theory. James Strong says that Qantas has no Y2K problems. However, he cannot vouch for international airports and air traffic controllers. So, the head of Qantas is going to stay home and play it safe. Peter Davenport, once again from the UFO Reporting Center in Seattle. Peter.
 
 [00:23:29] Peter Davenport:  
-Yeah, you know, while that last cut is still fresh in our listeners' mind. I'd like to go to another one that came in just three days ago from close to home here, near Olympia, Washington, just south of Seattle, about oh an hour's drive or so. You'll probably recall the color that law enforcement officer cited. The orange ball of light was orange. Let me play another cut here. I think it's just about a minute and a half or so that came in three nights ago from Olympia, Washington. Gentleman and his girlfriend were out in a hot tub near Olympia, and they saw a cluster of objects go streaking overhead, headed west. And please make a note of the color that he describes. That here we go, Olympia, Washington. Right.
+Yeah, you know, while that last cut is still fresh in our listeners' mind. I'd like to go to another one that came in just three days ago from close to home here, near Olympia, Washington, just south of Seattle, about oh an hour's drive or so. You'll probably recall the color that law enforcement officer cited. The-
+
+[00:23:53] Art Bell:  
+Orange.
+
+[00:23:54] Peter Davenport:  
+Ball of light was orange. Let me play another cut here. I think it's just about a minute and a half or so that came in three nights ago from Olympia, Washington. Gentleman and his girlfriend were out in a hot tub near Olympia, and they saw a cluster of objects go streaking overhead,
+
+[00:24:13] Art Bell:  
+Mm-hmm.
+
+[00:24:13] Peter Davenport:  
+Headed west.
+
+[00:24:14] Art Bell:  
+Mm-hmm.
+
+[00:24:15] Peter Davenport:  
+And please make a note of the color that he describes in that.
+
+[00:24:19] Art Bell:  
+You bet.
+
+[00:24:19] Peter Davenport:  
+Here we go, Olympia, Washington.
+
+[00:24:21] Art Bell:  
+All right.
 
 [00:24:21] Unknown Speaker 2 (recording):  
-Was just I'm sitting out enjoying a night in the hot tub, looking up in the sky at the stars with my girlfriend, and we saw approximately six objects in the air, triangle, triangular in shape, and an orange. It looked to me like they were orange in color. They were moving very quickly, and they were changing positions like I've never seen before. Weaving in and out of each other and everything.
+Was just I'm sitting out enjoying a night in the hot tub, looking up in the sky at the stars with my girlfriend,
+
+[00:24:27] Art Bell:  
+Mm-hmm.
+
+[00:24:27] Unknown Speaker 2 (recording):  
+And we saw approximately six objects in the air, triangle, triangular in shape, and an orange. It looked to me like they were orange in color. They were moving very quickly, and they were changing positions like I've never seen before. Weaving in and out of each other and everything.
 
 [00:24:47] Peter Davenport (recording):  
 And what direction were they going, please?
@@ -236,7 +287,61 @@ Oh,
 Two gentlemen were standing outside. They apparently work at night, standing outside very close to Interstate 43, which I understand is in the vicinity of Milwaukee, let me just play this cut, and we'll allow our listeners to decide for themselves the sincerity of this particular individual who's reporting it. Judging from the emotion that can be heard, I think in his voice. Here we go, Milwaukee, Wisconsin, this very morning.
 
 [00:28:47] Unknown Speaker 3 (recording):  
-Like I said before, I've been like this here before. What I saw last night, approximately, it was in the a.m. morning. It was April the 8th at 2:23 a.m. Me and a co-worker outside, you know, standing around, and all of a sudden, out of the south, for a moment, I thought it might have been a bird or a vulture or something, but it wasn't. It was a dark diamond, but a triangular shape object with three lights, and the lights seemed to be like glowing, like an orange glow. And what's so strange? It came right over our head, you know. And I've been all I was in the Navy in communications. I've been aboard aircraft carriers. I've handled nuclear, biological, and chemical weapons for the Department of Defense. I've been a skeptic about this thing, you know. I'm saying I just and I'm just scared. I'm afraid because now we're seeing what I seen last night, and when it passed over, it did not make a sound. It was so quiet. It was heading from south to north. It was eerie, like you know, no propulsion, no smoke, none of that. I drove home last night. I was completely terrified. And when I seen this, the hair stood up on my arms and on the back of my neck. For fact, with all the training and technical expertise I've had through my years, that vehicle that I seen last night, I don't believe the United States got anything like that in its arsenal.
+Like I said before, I've been like this here before. What I saw last night, approximately, it was in the a.m. morning.
+
+[00:28:55] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:28:55] Unknown Speaker 3 (recording):  
+It was April the 8th at 2:23 a.m.
+
+[00:29:01] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:29:02] Unknown Speaker 3 (recording):  
+Me and a co-worker outside, you know, standing around, and all of a sudden, out of the south, for a moment, I thought it might have been a bird or a vulture or something,
+
+[00:29:14] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:29:15] Unknown Speaker 3 (recording):  
+But it wasn't. It was a dark diamond, but a triangular shape object with three lights, and the lights seemed to be like glowing, like an orange glow. And what's so strange? It came right over our heads.
+
+[00:29:29] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:29:30] Unknown Speaker 3 (recording):  
+You know, and I'd been all o- I was in the Navy in communications. I've been aboard aircraft carriers. I've handled nuclear, biological, and chemical weapons for the Department of Defense.
+
+[00:29:40] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:29:41] Unknown Speaker 3 (recording):  
+I've been a skeptic about this thing, you know what I'm saying? I just- and I'm just scared. Real frightened because now we're seeing what I seen last night, and when it passed over, it did not make a sound.
+
+[00:29:54] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:29:54] Unknown Speaker 3 (recording):  
+It was so quiet. It was heading from south to north. Had-
+
+[00:29:59] Peter Davenport (recording):  
+Yeah.
+
+[00:29:59] Unknown Speaker 3 (recording):  
+It was eerie, like, you know,
+
+[00:30:01] Peter Davenport (recording):  
+Yeah.
+
+[00:30:01] Unknown Speaker 3 (recording):  
+No propulsion, no smoke, none of that. I drove home last night. I was completely terrified.
+
+[00:30:07] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:30:07] Unknown Speaker 3 (recording):  
+And when I seen this, the hair stood up on my arms and on the back of my neck. For fact, with all the training and technical expertise I've had through my years, that vehicle that I seen last night, I don't believe the United States got anything like that in its arsenal.
 
 [00:30:25] Peter Davenport:  
 And I'm inclined to agree with that gentleman. I don't think we do have anything like that in our arsenal.
@@ -2365,7 +2470,7 @@ Ever get a chance to see Neil Diamond? Do it. That would be the human spirit.
 [03:03:06] Art Bell:  
 Once again, my guest, Doctor Brian Greene, and my caller, gentlemen, both of you, welcome back.
 
-[03:03:12] Caller 9 (George):  
+[03:03:12] Brian Greene:  
 Thank you.
 
 [03:03:13] Art Bell:  
@@ -2378,10 +2483,10 @@ Yes, we are. My question, Doctor, was- is rather an interesting one. You mention
 Yes.
 
 [03:03:30] Caller 9 (George):  
-If you were to take something like the Starship Enterprise with its shields around it that would protect it and fly into a black hole with time slowing down as you went in there, and the gravitational forces pulling you in faster and faster as you went, which would further slow down time as you went, would it not indeed take forever to get to the bottom of it?
+If you were to take something like the Starship Enterprise with its shields around it that would protect it and fly into a black hole with time slowing down as you went in there, and the gravitational forces pulling you in faster and faster as you went, which would further slow down time as you went, would it not indeed take forever to get to the bottom of it, so to speak?
 
 [03:03:53] Brian Greene:  
-So, this is a real interesting question, and in fact, it's a subtle one. It depends on who you ask. If you're watching the Starship Enterprise from far away from the black hole, safety of a distance, and you see it heading towards the edge of the black hole, even getting to the edge from your point of view will appear to take infinite time. But from the point of view of someone on the ship, from the point of view of Captain Kirk, he'll just fly right into the black hole, and he'll do it in some ordinary, reasonable amount of time. That's the strange thing that Einstein taught us: time as it elapses for you far away from the black hole is different from time as it elapses to someone who's near the black hole, like Captain Kirk on the Starship Enterprise. So the answer to your question depends on who's doing the measuring of time.
+It's a real interesting question, and in fact, it's a subtle one. It depends on who you ask. If you're watching the Starship Enterprise from far away from the black hole, safety of a distance, and you see it heading towards the edge of the black hole, even getting to the edge from your point of view will appear to take infinite time. But from the point of view of someone on the ship, from the point of view of Captain Kirk, he'll just fly right into the black hole, and he'll do it in some ordinary, reasonable amount of time. That's the strange thing that Einstein taught us: time as it elapses for you far away from the black hole is different from time as it elapses to someone who's near the black hole, like Captain Kirk on the Starship Enterprise. So the answer to your question depends on who's doing the measuring of time.
 
 [03:04:40] Caller 9 (George):  
 A very good answer.

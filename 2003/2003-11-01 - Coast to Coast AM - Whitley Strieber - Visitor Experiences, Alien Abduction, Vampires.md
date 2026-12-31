@@ -1736,13 +1736,19 @@ So he's not afraid anymore.
 No.
 
 [01:54:51] Art Bell:  
-And maybe this state policeman.
+And maybe this state policeman might-
 
-[01:54:56] Whitley Strieber:  
-Maybe he would be too.
+[01:54:55] Whitley Strieber:  
+Maybe he, maybe he would be too.
 
 [01:54:57] Art Bell:  
-You know, he's still around. You change with age.
+You know, you change with age.
+
+[01:54:57] Whitley Strieber:  
+If he- if he's still around, I'll-
+
+[01:54:59] Art Bell:  
+You change with age.
 
 [01:55:00] Whitley Strieber:  
 It shouldn't be hard to look him up. I'll find him.
@@ -2459,13 +2465,19 @@ Yes, of course. In some ways, yeah, I look for positive areas of this too, and t
 It gives you the feeling of it must be more about us. We must be more interesting than we think.
 
 [02:40:04] Art Bell:  
-Well, that's right. What do we smell better?
+Well, that's right. What do we-
 
-[02:40:06] Whitley Strieber:  
-Maybe
+[02:40:05] Whitley Strieber:  
+We smell better, maybe. I don't know.
 
-[02:40:06] Art Bell:  
-I don't know. Something about us. Right, is good. First-time caller line, you're on the air with Whitley Strieber.
+[02:40:07] Art Bell:  
+Something about us, right-
+
+[02:40:08] Whitley Strieber:  
+Taste better.
+
+[02:40:09] Art Bell:  
+Is good. First-time caller line, you're on the air with Whitley Strieber.
 
 [02:40:14] Caller 9:  
 Hi.

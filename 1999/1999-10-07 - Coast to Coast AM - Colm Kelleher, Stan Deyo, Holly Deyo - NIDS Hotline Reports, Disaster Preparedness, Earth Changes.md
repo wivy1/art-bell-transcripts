@@ -575,7 +575,7 @@ Well, I don't think it makes any difference. In other words, if you've got to be
 Well, obviously depends on how much room you can store. But certainly, people-if you just take a look around-you'll find little hiding holes that you can put water, like under a table. People have hung them from rafters in their closets, under the bed. You can stick the two-liter pop bottles under there without a problem.
 
 [00:51:32] Stan Deyo:  
-Even a waterbed. The whole water.
+Even a waterbed. It'll hold water.
 
 [00:51:35] Holly Deyo:  
 Yes, even a waterbed. There are lots of places that you can tuck water into, on top of your refrigerator, in bookcases, on top of cupboards, if they don't go all the way to the ceiling. At least do some of those kinds of things. There are other measures you can take too, which might entail looking into your apartment complex. Is there a basement? Can you rent space down there within your own complex? Storage facilities, friends, family members. You can counter things. Say, hey, if you'll let me store something here, I'll, you know, give you free haircuts or whatever. Are ways to make it work.
@@ -644,13 +644,19 @@ Gee, size of oh, let's see on the map. That would be it would probably be oh, si
 New York, oh that's big. And so the circle is of intense cold, and it's literally sucking the ocean warmth into it.
 
 [00:59:54] Stan Deyo:  
-Yep, yep, it's a thermal sink, and it's awful late. Oh, acting for it, sucking heat down.
+Yep, yep, it's a thermal sink, and it oscillates back and forth,
+
+[00:59:57] Art Bell:  
+A thermal si-
+
+[00:59:58] Stan Deyo:  
+sucking heat down.
 
 [00:59:59] Art Bell:  
 Wow.
 
 [01:00:01] Stan Deyo:  
-Yeah, Holly. Just saying, it's well defined. It's like a well defined circular thing. It's not kind of a lazy little kind of odd pattern. It's circular. I mean, it's just so close to perfect that you have to wonder if it's not, you know, artificial.
+Yeah, Holly's just saying it's well defined. It's like a well defined circular thing. It's not kind of a lazy little kind of odd pattern. It's circular. I mean, it's just so close to perfect that you have to wonder if it's not, you know, artificial.
 
 [01:00:14] Art Bell:  
 Now, since you told me so far ahead of time about El Nino and how monstrous it was going to be, and you were doing that for a long, long time with your readings of the ocean temperatures, we really should be paying attention to what you're saying right now. I've never heard of such a thing. Is it common to have something like this in any ocean?
@@ -1073,10 +1079,10 @@ They certainly did.
 It was a year and a half ago.
 
 [01:34:26] Art Bell:  
-Now, why would you think they would have done
+Now, why would you think they would have done that? So- Huh? Funny?
 
-[01:34:30] Stan Deyo:  
-So funny, Art. Listen, you know, you and I have done this before, pretending that we were the guys in charge of the government to announce this kind of stuff. If a real disaster is on the way of any kind like that, that's going to be potentially disruptive to the community across the country. Preparing the people, you don't just come right out and just tell them outright. I think you do have to kind of lead up to it so that they gradually start to prepare rather than just panic. It's a simple matter of resources. Like if everybody in America, you know, you were talking about that food during the commercial there a couple of times back.
+[01:34:33] Stan Deyo:  
+Art, listen, you know, you and I have done this before, pretending that we were the guys in charge of the government to announce this kind of stuff. If a real disaster is on the way of any kind like that, that's going to be potentially disruptive to the community across the country. Preparing the people, you don't just come right out and just tell them outright. I think you do have to kind of lead up to it so that they gradually start to prepare rather than just panic. It's a simple matter of resources. Like if everybody in America, you know, you were talking about that food during the commercial there a couple of times back.
 
 [01:35:08] Art Bell:  
 Sure.
@@ -2007,13 +2013,19 @@ Well, you know, I understood that ad right away. It's about class warfare. They 
 Well, why would they? Why?
 
 [02:34:22] Caller 6 (Carl):  
-Because
+Because that's the re-
 
 [02:34:23] Art Bell:  
-Anne probably doesn't know what we're talking about right now.
+Stan probably doesn't know what we're talking about right now.
 
 [02:34:25] Caller 6 (Carl):  
-He said that's a received opinion of people who don't believe in that stuff. Well, you know,
+Because that's the re-
+
+[02:34:25] Art Bell:  
+They're-
+
+[02:34:26] Caller 6 (Carl):  
+Because that's the received opinion of people who don't believe in that stuff, who are, you know,
 
 [02:34:30] Art Bell:  
 But according to a lot of statistics, they're also the people that use that product.
@@ -2028,7 +2040,7 @@ There you are. It doesn't make sense. I want somebody on from the tobacco compan
 Okay, I'll pass it on to him because I'm actually trying to pitch him an article about how to call Art Bell.
 
 [02:34:53] Art Bell:  
-In the meantime, I've got Stan and Holly here from us.
+Well, in the meantime, I've got Stan and Holly here from Australia.
 
 [02:34:56] Caller 6 (Carl):  
 Right. Well, okay. I'm gonna just basically make three things that are more statements and questions. But one is, you know, I wish you had covered the WTO meeting. The World Trade Organization is having a meeting in Seattle.
@@ -2357,17 +2369,20 @@ All right, the book that Holly has written and you can get is called Dare to Pre
 [02:56:14] Stan Deyo:  
 Thank you, Art.
 
-[02:56:15] Holly Deyo:  
-It's been a great pleasure.
+[02:56:15] Art Bell:  
+It's been a-
 
-[02:56:16] Holly Deyo:  
-Thank you, Art.
+[02:56:15] Holly Deyo:  
+It's been a great pleasure. Thank you, Art.
 
 [02:56:17] Art Bell:  
 Night all.
 
 [02:56:18] Holly Deyo:  
 Good night.
+
+[02:56:18] Stan Deyo:  
+Night-night.
 
 [02:56:18] Art Bell:  
 That's it. That's it. As it turns into evening in Australia, certainly early morning here in North America. So, we've got the link now to the Waco story that's going to blow the top off the whole thing from the Dallas Morning News. Check it out on my website. Good night all.

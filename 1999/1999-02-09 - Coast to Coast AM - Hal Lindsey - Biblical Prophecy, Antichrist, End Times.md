@@ -974,13 +974,19 @@ You know one thing? I won't touch that one. I do know this though. No one really
 When will he know who he is?
 
 [01:10:52] Hal Lindsey:  
-I believe it's when he's brought back to life from this wound. I believe that's when he will begin to grasp, and he's not going to see himself as evil. He's going to see himself as the savior of the world, and he will have supernatural power,
+I believe it's when he's brought back to life from this wound. I believe that's when he will begin to grasp, and he's not going to see himself as evil. He's going to see himself as the savior of the world.
+
+[01:11:06] Art Bell:  
+And he will be em-
+
+[01:11:07] Hal Lindsey:  
+And he will have supernatural power.
 
 [01:11:08] Art Bell:  
 And he will be embraced, won't he, in that manner as savior of the world?
 
-[01:11:12] Hal Lindsey:  
-He will be embraced as the one who has brought the world back to real sanity. He will have great powers of clairvoyance. He will be a tremendous speaker. Several times the prophets say that he will speak with mighty words and a great voice, and you know it talks about him mesmerizing people
+[01:11:11] Hal Lindsey:  
+Oh, absolutely. He will be embraced as the one who has brought the world back to real sanity. He will have great powers of clairvoyance. He will be a tremendous speaker. Several times the prophets say that he will speak with mighty words and a great voice, and you know it talks about him mesmerizing people
 
 [01:11:37] Art Bell:  
 As they talked- as they talked of Hitler.
@@ -1010,7 +1016,13 @@ Well, certainly he will. You know, he'll be articulate. He'll be religious.
 That's you so far,
 
 [01:12:20] Hal Lindsey:  
-And he will be a person that will have extraordinary powers, and he will have such extraordinary powers that he will be able to put together the, he will solve the Middle East crisis. He will negotiate a peace between them, and he will also negotiate peace with all of the various wars that are going on. So he'll be seen as a man of peace, and he will actually bring some extraordinary reform that's that is a good thing. And it's in this way that he gets Muslims, Hindus, Buddhists, everybody else to go into a one-world religion, which he will head. So
+And he will be a person that will have extraordinary powers, and he will have such extraordinary powers that he will be able to put together the, he will solve the Middle East crisis. He will negotiate a peace between them, and he will also negotiate peace with all of the various wars that are going on. So he'll be seen as a man of peace, and he will actually bring some extraordinary reform that's that is a good thing. And it's in this way that he gets Muslims, Hindus, Buddhists, everybody else to go into a one-world religion,
+
+[01:13:03] Art Bell:  
+Mm.
+
+[01:13:04] Hal Lindsey:  
+which he will head. So he-
 
 [01:13:06] Art Bell:  
 And that would in many ways I mean if you consider it now that sounds like a pretty good thing since we all kill each other because of our different belief systems. So that sounds like a pretty good deal, but I guess it's not, huh?
@@ -1394,7 +1406,13 @@ To pull our fat out of the fire.
 That's it. You know, just look at when great dictators have come on the scene. It's always been in a time of great chaos and great danger and suffering. Germany in the '20s. Look at Russia right now. Russia is absolutely where Germany was in the '20s.
 
 [01:34:36] Art Bell:  
-And we now have this wonderfully new stable European Union, financially, which by the way, just happens to be the location where you think the Antichrist may come from.
+And we now have this wonderfully new stable European Union,
+
+[01:34:41] Hal Lindsey:  
+Yeah.
+
+[01:34:41] Art Bell:  
+financially, which by the way, just happens to be the location where you think the Antichrist may come from.
 
 [01:34:46] Hal Lindsey:  
 Yes, they're going to be the powerhouse. See, the United States, as far as I see in prophecy, the United States has to fade from power. We've been the leader of the West and sometimes the world since World War II.
@@ -2372,16 +2390,16 @@ Especially in verse 16, if you take into consideration the American translation,
 You're absolutely correct.
 
 [02:27:59] Caller 11:  
-So, do you think that is a reference then to UFOs? Or is that putting your neck on the line?
+So, do you think that is a reference then to UFOs?
 
-[02:28:02] Hal Lindsey:  
+[02:28:03] Hal Lindsey:  
 Well,
 
-[02:28:02] Caller 11:  
-I mean, you know,
+[02:28:03] Caller 11:  
+Or is that putting your neck on the line?
 
 [02:28:04] Hal Lindsey:  
-It sounds like some sort of space machine that was far in advance of technology that existed at that time.
+I mean, you know, it sounds like some sort of space machine that was far in advance of technology that existed at that time.
 
 [02:28:11] Caller 11:  
 Right on.
@@ -3463,11 +3481,23 @@ Yes, sir.
 [03:14:15] Caller 22 (Dave):  
 Well, first of all, Art, I want to say I was one of those kids that got kicked out of Sunday school too for asking too many questions.
 
-[03:14:21] Art Bell:  
-You too.
+[03:14:22] Art Bell:  
+You too, huh?
 
-[03:14:22] Caller 22 (Dave):  
-Yeah, my philosophy is the more questions I ask, the more answers I get. The more answers I get, the more questions I ask. That's the way it goes. But Hal, yeah, I had a theory to kind of run by you here to see what you think about it, and it's kind of interesting that Art gets so many calls on his Antichrist line because I had a theory about Antichrist being more of a way of thinking as far as building.
+[03:14:23] Caller 22 (Dave):  
+Yeah, my philosophy is the more questions I ask, the more answers I get. The more answers I get, the more questions I ask.
+
+[03:14:29] Art Bell:  
+Mm-hmm.
+
+[03:14:30] Caller 22 (Dave):  
+That's the way it goes. But Hal?
+
+[03:14:33] Hal Lindsey:  
+Yeah.
+
+[03:14:33] Caller 22 (Dave):  
+I had a theory to kind of run by you here to see what you think about it, and it's kind of interesting that Art gets so many calls on his Antichrist line because I had a theory about Antichrist being more of a way of thinking as far as building.
 
 [03:14:52] Art Bell:  
 You sound a little like Ed Dames here.

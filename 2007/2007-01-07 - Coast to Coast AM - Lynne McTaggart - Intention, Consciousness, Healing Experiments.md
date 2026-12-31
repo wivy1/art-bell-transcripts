@@ -167,7 +167,7 @@ Oh, cool. Well, I've been studying the conspiracy theory subculture, and what I'
 Well, what a tragedy that would be.
 
 [00:16:23] Caller 2 (Matthew):  
-Well, it would be because I mean I had you had a call last night about the whole September 11th thing, and I don't even want to take one side or the other now? Is because it's getting so heated, if you understand. So, but it's almost like the reaction to it is itself a controlled phenomena to the a disaster. The reaction to disasters itself a controlled phenomena. And-
+Well, it would be because, I mean, I had- you had a call last night about the whole September 11th thing, and I don't even want to take one side or the other now 'cause it's getting so heated, if you understand. So, but it's almost like the reaction to it is itself a controlled phenomena to the a disaster. The reaction to disasters itself a controlled phenomena. And-
 
 [00:16:46] Art Bell:  
 Well-
@@ -988,7 +988,19 @@ But that's people without sending a real intention. You know, they're just medit
 You said you were going to create a little world. What? What actually is it?
 
 [01:48:06] Lynne McTaggart:  
-It'll be like a terrarium in a sense. Then we'll create it with you know we'll create a great big terrarium with different plants there and maybe even little living things. But mainly we'll just have the plants, something that we can measure. And we'll have to have two of them. We're going to have to have a control one, and because you know with any good scientific study you've got a control and you've got the experimental one. And so we're going to have all of our readers at the appointed time all over the world, and we're going to have you know we're going to have clocks on our website so everybody knows what the right time is. It's five o'clock Greenwich Mean Time, which is, I guess, for that would be nine o'clock in the morning in West Coast U.S. and I think it's noon time on East Coast. Everybody's going to send their intention all at the same time, and we'll let everybody know exactly the right words to think because specificity is really important with intention. And we'll measure it then, and we'll just measure to see what happens.
+It'll be like a terrarium in a sense. Then we'll create it with you know we'll create a great big terrarium with different plants there and maybe even little living things. But mainly we'll just have the plants, something that we can measure. And we'll have to have two of them. We're going to have to have a control one, and because you know with any good scientific study you've got a control and you've got the experimental one. And so we're going to have all of our readers at the appointed time all over the world, and we're going to have you know we're going to have clocks on our website so everybody knows what the right time is. It's five o'clock Greenwich Mean Time, which is, I guess, for that would be nine o'clock in the morning in West Coast U.S. and-
+
+[01:48:53] Art Bell:  
+Right.
+
+[01:48:54] Lynne McTaggart:  
+I think it's noontime on East Coast. Everybody's going to send their intention all at the same time, and we'll let everybody know exactly the right words to think because specificity is really important with intention.
+
+[01:49:06] Art Bell:  
+How- how are you going to-
+
+[01:49:07] Lynne McTaggart:  
+And we'll measure it then, and we'll just measure to see what happens.
 
 [01:49:12] Art Bell:  
 How are you going to differentiate between the control and the target?

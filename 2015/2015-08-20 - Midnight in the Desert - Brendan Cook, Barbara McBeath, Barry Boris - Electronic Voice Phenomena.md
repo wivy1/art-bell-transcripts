@@ -311,7 +311,13 @@ There was one particular cemetery that we never failed to get great EVP out of i
 That's-
 
 [00:18:02] Barbara McBeath:  
-But you know you don't always get EVP in every cemetery.
+But, um-
+
+[00:18:04] Art Bell:  
+Hmm.
+
+[00:18:05] Barbara McBeath:  
+You know, the- you don't always get EVP in every cemetery.
 
 [00:18:10] Brendan Cook:  
 And really, I mean to go to your question there, you know why would you get anything in a cemetery? And as Barbara mentioned before, why do ghosts stay? Why do people stay? Well, a lot of it's emotion. And what place has more emotion than the cemetery?
@@ -418,8 +424,8 @@ That's correct.
 [00:21:18] Art Bell:  
 What do you recommend they do?
 
-[00:21:20] Brendan Cook:  
-I think, Art, you just you covered one of the main things here, proving. And you know, there's nothing we're going to do. We're going to play tonight. We're going to talk about where we're going to prove it to you. I mean, it's just it's not going to happen.
+[00:21:19] Brendan Cook:  
+It will. And ultimately- I think, Art, you just- you covered one of the main things here, proving. And you know, there's nothing we're going to do. We're going to play tonight. We're going to talk about where we're going to prove it to you. I mean, it's just it's not going to happen.
 
 [00:21:38] Art Bell:  
 Well, yeah, but Brendan, this will set them up to prove it to them. They're going to have to go out and do it themselves.
@@ -428,10 +434,10 @@ Well, yeah, but Brendan, this will set them up to prove it to them. They're goin
 Essentially, yeah, we're whetting their appetite. If this is something that interests them, or it is a question that they've had during their life, yeah, this is we're going to show them how to do it. We're not going to charge them to do it. We're going to show them free of charge. Here's how easy it is.
 
 [00:22:05] Art Bell:  
-Well, we're all getting old. You might as well promulgate new ghost EVP hunters. Now, what kind of?
+Well, we're all getting old. You might as well promulgate new ghost EVP hunters. Now, what kind of eq-
 
 [00:22:13] Barbara McBeath:  
-There's plenty of those around.
+Well, there's plenty of those around.
 
 [00:22:14] Art Bell:  
 There you go. What would you recommend they use for equipment?
@@ -2932,18 +2938,15 @@ Cat.
 We got a cat meowing, but there was like a. We've gotten a couple of really good growls in different locations when it sounded very close. If there would have been something growling like that, we would have-that was alive. We would have definitely heard it.
 
 [02:14:35] Art Bell:  
-I'm really glad to hear you got cats on the other side. That's good. Cat person.
-
-[02:14:41] Caller 12 (Nick):  
-Okay,
-
-[02:14:41] Art Bell:  
-Nick.
+I'm really glad to hear you got cats on the other side. That's good. Cat person. Okay, Nick.
 
 [02:14:42] Caller 12 (Nick):  
-The other two questions is: Have you ever went to an area where someone notable has died and recorded a voice and been able to compare it to that person's voice when they were still living?
+My other qu- the other two questions is: Have you ever went to an area where someone notable has died and recorded a voice and been able to compare it to that person's voice when they were still living?
 
-[02:14:55] Barry Boris:  
+[02:14:55] Art Bell:  
+Hmm.
+
+[02:14:57] Barry Boris:  
 No, I haven't, but I would love to.
 
 [02:15:00] Art Bell:  

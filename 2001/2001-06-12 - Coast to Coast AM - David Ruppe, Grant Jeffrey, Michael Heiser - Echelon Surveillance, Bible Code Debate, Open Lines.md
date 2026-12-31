@@ -482,7 +482,7 @@ And the CIA is international, and the NSA is without borders. Is that right?
 Well, it's supposed to work exactly like an intelligence agency, you know, just like the CIA. It's not supposed to be spying on U.S. citizens, and they say that they don't do it.
 
 [00:44:47] Art Bell:  
-So they actually have a-
+So they actually have a man- They ha-
 
 [00:44:48] David Ruppe:  
 But they admit, you know, or at least U.S. government officials have admitted that yeah, this sort of illegal activity or improper activity was occurring back in the '70s. But then, you know, these committees, these investigations, prompted Congress to set up these oversight committees and develop, you know, some pretty elaborate regulations to try to control the agents.

@@ -2297,7 +2297,7 @@ Right.
 Oh, we really love to hear about groggy tanker drivers. Okay.
 
 [03:18:47] Caller 14:  
-Well, I wasn't sleepy. I was just a little groggy. Kind of tanker, I mean.
+Well, I wasn't sleepy. I was just a little groggy, kind of daydreaming.
 
 [03:18:50] Art Bell:  
 Huh.
@@ -2531,7 +2531,7 @@ Yes, and I can hear you in Amarillo and Abilene and all over the place.
 All right.
 
 [03:25:24] Caller 16:  
-Mm-hmm. Now I want to tell you a two a really little funny one, and then you know the MRI.
+Mm-hmm. Now I want to tell you two: a really little funny one, and then, you know, the MRI thing.
 
 [03:25:32] Art Bell:  
 Oh, you have an MRI.
@@ -2540,10 +2540,10 @@ Oh, you have an MRI.
 Yeah.
 
 [03:25:33] Art Bell:  
-All right.
+Mm-hmm. All right.
 
 [03:25:34] Caller 16:  
-But I'll do the. I want to do the funny one first because it. Maybe it'll make me not be so nervous. Okay. Oh gosh. I had the pleasure of being on a. Another, radio program with Whitley.
+Yeah, but I'll do the- I want to do the funny one first because it. Maybe it'll make me not be so nervous. Okay. Oh gosh. I had the pleasure of being on a. Another, radio program with Whitley.
 
 [03:25:49] Art Bell:  
 Oh yes.
@@ -2624,7 +2624,7 @@ Yes, you were addressing the furry ball.
 Well, I didn't really say it. I just sort of thought it. You know, I just thought, what are you?
 
 [03:28:00] Art Bell:  
-The old furry ball. What are you?
+The old furry ball. What are you? Yes. Okay.
 
 [03:28:01] Caller 16:  
 Well, I'm a furry ball.

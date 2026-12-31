@@ -294,7 +294,7 @@ So it's there's plenty of drugs that perturb our consciousness. We can walk into
 All right, hold it right there. We'll be right back
 
 [00:24:07] Leo Ashcraft:  
-For Dark Matter News. I'm Leo Ashcraft, Picher, Oklahoma. It's a ghost town and former city in Ottawa County, Oklahoma. Formerly a major national center of lead and zinc mining, at the heart of the tri-state mining district. Over a century of unrestricted subsurface excavation dangerously undermined most of Picher's town buildings and left giant piles of toxic metal contaminated mine tailings heaped throughout the area. The discovery of the cave-in risks, groundwater contamination, and health effects associated with the chat piles and subsurface shafts, particularly an alarming 1996 study which showed lead poisoning in 34% of the children in Picher. This eventually prompted a mandatory evacuation and buyout of the entire township by the state of Oklahoma and the disincorporation of the town, along with the similarly contaminated satellite towns of Treece and Cardin. An F4 tornado, which destroyed or damaged 150 homes in May 2008, accelerated the exodus. The town ceased official operations on September 1st, 2009.
+For Dark Matter News. I'm Leo Ashcraft, Picher, Oklahoma. It's a ghost town and former city in Ottawa County, Oklahoma. Formerly a major national center of lead and zinc mining, at the heart of the tri-state mining district. Over a century of unrestricted subsurface excavation dangerously undermined most of Picher's town buildings and left giant piles of toxic metal contaminated mine tailings heaped throughout the area. The discovery of the cave-in risks, groundwater contamination, and health effects associated with the chat piles and subsurface shafts, particularly an alarming 1996 study which showed lead poisoning in 34% of the children in Picher. This eventually prompted a mandatory evacuation and buyout of the entire township by the state of Oklahoma and the incorporation of the town, along with the similarly contaminated satellite towns of Treece and Cardin. An F4 tornado, which destroyed or damaged 150 homes in May 2008, accelerated the exodus. The town ceased official operations on September 1st, 2009.
 
 Google knows what you did last summer. Now it shows it to you on Google Maps. Today, the Google Maps team launched a feature called Your Timeline. That is about where you've already been. It's not a social feature, as you're the only one who sees it. But it's a reminder of how much data Google has on all of us if we leave all of our defaults on. If you Google Photos, your pictures will appear along with the places you've stopped along the way.
 
@@ -870,10 +870,16 @@ Exactly that. That's exactly it. It's called action at a distance, and it's fast
 Right, I'm with you there.
 
 [00:58:02] David B. Sereda:  
-Yeah, so they does a wave. So because it's they can't see the wave, or of course we don't know how to measure wavelengths even at the Planck length or smaller, the smallest units ever measured. So we don't know if it's a wave or not actually, but we know it's there, and scientists know it's there, and it's been notable since the time of Einstein, Niels Bohr, and Planck, and all the great masters. So why aren't we using it in? And we are. I'm going to be talking about tonight how I've been able to use it in talking to very distant star systems.
+Yeah, so they do- as a wave. So because it's- they can't see the wave, or of course we don't know how to measure wavelengths even at the Planck length or smaller, the smallest units ever measured. So we don't know if it's a wave or not actually, but we know it's there, and scientists know it's there, and it's been notable since the time of Einstein, Niels Bohr, and Planck, and all the great masters. So why aren't we using it? In- and we are. I'm going to be talking about tonight how I've been able to use it in talking to very distant star systems.
 
-[00:58:36] Art Bell:  
-Well, look, here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's 1,000 light years away. 1,000 light years. So we're not
+[00:58:35] Art Bell:  
+Uh-huh. Well, look, I-
+
+[00:58:36] David B. Sereda:  
+And with great success.
+
+[00:58:37] Art Bell:  
+Here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's 1,000 light years away. 1,000 light years. So we're not
 
 [00:59:03] David B. Sereda:  
 Not very far, actually.

@@ -386,7 +386,7 @@ My prediction is in the last quarter of the year, George Bush, in an effort to i
 That's interesting, but see embassies have to be ambassadors to something.
 
 [00:32:28] Caller 9 (Tommy):  
-Well, it'll be the place where alien life can come without having their little flying saucers confiscated, their bodies bisected, or just tearing the daylights out of everybody on Earth.
+Well, it'll be the place where alien life can come without having their little flying saucers confiscated, their bodies bisected, or just scaring the daylights out of everybody on Earth.
 
 [00:32:43] Art Bell:  
 All right, so in other words, they are ambassadors to life that would be approaching Earth.
@@ -1198,10 +1198,10 @@ Hello, happy happy New Year to everyone. Hope this year 2007 is a good year to a
 Okay, there she is. That's Airyn. In a moment, back to predictions for the year that is now on its way to Hawaii and Alaska. All right, back to it we go. We're doing predictions for 2007. Let me begin reviewing some more so we can get through all of them before the night is over. From last year, a very bad year. Number 93. Dan from Texas says a seismic event near El Paso reroutes the Rio Grande River. That's certainly a bonk. 94. Federal government temporarily relocates to Denver because of Mideast crisis. No, too much snow. Bonk. 95. A cure for AIDS comes out of Europe. That is bonk. Ninety-six, two thousand and six will be the start of the tribulation period. Well, that's a little subjective, but I'm going to bonk it. Ninety-seven, world peace. That's I'm afraid always going to be a bonk. Ninety-eight, Mike from Utah. Three major earthquakes in Northern California between March and October of two thousand and six. Get out now. Bonk. Ninety-nine, caller from Indiana. Art Bell mentors and/or adopts a 14-year-old Native American child. Yes, bonk. One hundred, Rick from Florida. Lost civilization will be discovered in the western U.S. Bonk. As far as I know, 101. Josie from Kansas. Population of Central and South America is compelled to come to America. American soldiers mow them down with machine guns. Oh my God. Bonk. 102. Joyce from Massachusetts. AIDS mutation and nuclear exchange decimates population. Bonk. 103. Caller from Colorado. Art Bell will do more than three shows per month in 2006. Well, ding, ding, ding. More than three shows a month. Yes, I have been certainly doing that. So we will ding that one. Congratulations. in a sea of bonks. One o four, Jim from New York says the Dalai Lama will pass in 2006. World peace will be attained briefly as the media focuses on his death. Bonk. See, it was a bad year. One o five, Linda in Indiana. In the first week of May 2006, Mount Denali will explode, taking Yellowstone with it. The midcontinent rift will open. God, a bonk. One o six, Jason from Oregon. Michio Kaku will confirm that time travel to the past and perpetual motion go hand in hand, and that's certainly a bonk. One o seven, Brenda from Alberta, Canada. Super drought in North America. Farmers will be devastated. Food prices will skyrocket, and there was a second prediction which shouldn't have been allowed. Secrets of Coral Castle revealed, and that's a bonk. Now there was some drought, certainly in North America, but not anything that drove food prices through the roof. Oh, let me keep going here. In 2006, Art Bell will produce a new 30-minute radio program three to five times a week. That is a bonk. That was 108. Okay, I'll stop there for now, and we will continue with predictions. It was a bad, bad year, wasn't it? For 2007, I've got a feel we're doing much, much better. I have a feeling we're doing better, is what I guess I ought to say, Diana, in Fort Myers, Florida. You're on the air.
 
 [01:24:03] Caller 28 (Diana):  
-Art, I love your wife. She's a sweetheart, and happy, happy to her too. Bless her heart. But I wanted to say, and I'm serious in this. Not since the time of The Grapes of Wrath, you know, the John Steinbeck movie. But I see a drought, a major drought, a dust bowl from Texas all the way up into the Canadian border line, even, and people will be displaced and moved because of it. And but the flip side is where you're at, it's going to become a wetland with even new rivers.
+Art, I love your wife. She's a sweetheart, and happy, happy to her too. Bless her heart. But I wanted to say, and I'm serious in this. Not since the time of The Grapes of the Raft, you know, the John Steinbeck movie. But I see a drought, a major drought, a dust bowl from Texas all the way up into the Canadian border line, even, and people will be displaced and moved because of it. And but the flip side is where you're at, it's going to become a wetland with even new rivers.
 
 [01:24:39] Art Bell:  
-Well, my new wife would she enjoy that?
+Well, my new wife would- she'd enjoy that.
 
 [01:24:42] Caller 28 (Diana):  
 Yeah. Happy New Year to you, sweetie,
@@ -2259,10 +2259,7 @@ Feel it in my bones, my marrow.
 Are you going to move?
 
 [02:15:36] Caller 50 (Neil):  
-I might. Might move. Well, I've been thinking about Tennessee, but I don't know if that's far Enough.
-
-[02:15:44] Caller 50 (Neil):  
-Got relatives in found out that recently that I'm related to Davy Crockett.
+I might. Might move. Well, I've been thinking about Tennessee, but I don't know if that's far enough. Got relatives in Tennessee. Found out that recently that I'm related to Davy Crockett.
 
 [02:15:48] Art Bell:  
 No kidding.
@@ -2271,13 +2268,13 @@ No kidding.
 Yeah.
 
 [02:15:50] Art Bell:  
-Well, we can't.
+Well, we can't-
 
 [02:15:51] Caller 50 (Neil):  
-Davy Crockett's sister, Sarah.
+Through Davy Crockett's sister, Sarah.
 
 [02:15:53] Art Bell:  
-We just can't have a relative of Davy Crockett falling in a giant crack in the ground. So, you know, run, sir, run.
+Uh-huh. We just can't have a relative of Davy Crockett falling in a giant crack in the ground. So, you know, run, sir, run.
 
 [02:16:02] Caller 50 (Neil):  
 Okay. Well, listen. You know, I bet I bet I bet I've been waiting on here an hour and a half to get on the show. And, you know, it's a delight to talk to you, sir.

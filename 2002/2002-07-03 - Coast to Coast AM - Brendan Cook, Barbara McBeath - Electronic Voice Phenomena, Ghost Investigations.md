@@ -113,7 +113,13 @@ Well, okay, atheist. But if I, as you said, I'll say atheist. Obviously, I'm an 
 Well, sure. Here's one way of thinking about it for you, Bill, and that is that. Either way you think about it, whether you think that they really are signs of the end times and that might happen, which I know you don't, or you think that it is because so many believe and so many do believe, Bill. Compared to you, that that it will be a self-fulfilling, a fulfilling prophecy. Either way, your ass is grass.
 
 [00:26:33] Caller 2 (Bill):  
-Yeah, and and that's right. And me, as a non-believer, just one more time, take it to one more time, as an atheist, as well as other atheists, speaking for other atheists and agnostics who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
+Yeah, and and that's right. And me, as a non-believer, just one more time, take it to one more time, as an atheist, as well as other atheists, speaking for other atheists and agnostics
+
+[00:26:40] Art Bell:  
+Mm.
+
+[00:26:41] Caller 2 (Bill):  
+Who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
 
 [00:27:08] Art Bell:  
 Already had one. All right, all right, Bill. Either way, either either way, either way, either way, Bill. You know, grass, grass, grass. Okay. So complain as you will, it won't matter. You are of such a minority, and there are so many believers that, according to what you just told me, you're dead anyway. East of the Rockies, you're on the air. Hello.
@@ -728,10 +734,16 @@ Yeah, pretty much. That that pretty much covers it.
 I thought so. And the rest of the group?
 
 [00:54:33] Brendan Cook:  
-I don't think
+I don't think we've actually talked about it.
 
 [00:54:34] Barbara McBeath:  
-I actually thought about it. I know Roger wants to be buried. I don't know for sure. I think Jenny is too young. I'm surprised Brendan's given too thought, you know, too much thought because of his age.
+I know Roger wants to be buried.
+
+[00:54:36] Art Bell:  
+Uh-huh.
+
+[00:54:38] Barbara McBeath:  
+I don't know for sure. I think Jenny is too young. I'm surprised Brendan's given too thought, you know, too much thought because of his age.
 
 [00:54:45] Art Bell:  
 Oh, so you mean you're surprised to hear what he just said?
@@ -758,10 +770,10 @@ This was recorded in a cemetery, and we had actually just bought a new infrared 
 Well, I love those things. I've got some third gen stuff, and I love it. It's more fun. What do you guys think? You like it?
 
 [00:56:22] Brendan Cook:  
-Oh yeah, definitely. This one. We've gotten
+Oh yeah, definitely. This one-
 
 [00:56:23] Barbara McBeath:  
-Two of them now.
+We've gotten two of them now.
 
 [00:56:25] Art Bell:  
 Oh really?
@@ -770,7 +782,7 @@ Oh really?
 And this one, the one we were testing that night was actually a nice little. It was a Russian military scope.
 
 [00:56:32] Art Bell:  
-A Mosamara, yeah.
+Most of 'em are, yeah.
 
 [00:56:33] Brendan Cook:  
 It was great. But in this clip, you'll hear Barbara say, "Come and see Brendan if it makes a difference with the infrared." And a couple of seconds after she says that, you'll hear a child say, and it sounds like the child says, "A perfect circle."
@@ -1256,10 +1268,13 @@ But either way, it's pretty weird.
 Okay. I'll tell you what I'm going to do because I, you know, obviously I'm reading commercials live, and I have no time to do anything else. I just caught this email that came rolling in just during last break, and I read the email, which I'll read to you here shortly. First, I'm going to forward this to Keith Rowland, and we're going to get it up on the website right away. I don't see any reason why we can't. This is about something that happened in Montana, and so let's send it to Keith right now. This is a beauty of live radio-you can do this kind of thing, and there it goes, winging its way to Keith. All right, Keith, when you get this regarding the situation in Montana, would you please post these photographs as well as the email? I don't see any instructions saying we can't here. Even gives us his email address. Oh my God. We get the weirdest stuff. Anyway, that's on the way to Keith right now, so we'll-I'll read you the email here at the bottom of the hour. Right now, we're going to return to the GIS folks, and we're going to return to well, whatever it is that we're hearing, quite apparently from the other side. Welcome back, you two.
 
 [01:16:29] Brendan Cook:  
-Thank you,
+Thank you, Art.
+
+[01:16:29] Barbara McBeath:  
+Thank you.
 
 [01:16:30] Art Bell:  
-RQ. Okay, we have lots of work to do tonight in terms of getting all this on the air properly. So, what's coming next?
+Okay, we have lots of work to do tonight in terms of getting all this on the air properly. So, what's coming next?
 
 [01:16:39] Brendan Cook:  
 All right. Well, this voice was recorded by Barbara, and it was actually we were contacted by a lady who had heard us on your show a few times, and she was contacting us regarding her parents' house, which obviously was haunted. She said that her children that would stay there had seen things, shadows, things like that.
@@ -2423,7 +2438,13 @@ Okay. And what type of software do y'all use for pulling the EVPs out?
 What type of what, sir?
 
 [02:06:18] Caller 14 (Randy):  
-Of software, what what are y'all using to? Because I know it gets muddled down in the. It's below the normal octave of hearing, and it gets muddled in the noise in the background noise. And I'm wondering how are how do you pull that out? Well, if we're interested in recording, recording some stuff, and
+Of software, what what are y'all using to? Because I know it gets muddled down in the. It's below the normal octave of hearing, and it gets muddled in the noise in the background noise. And I'm wondering how are how do you pull that out?
+
+[02:06:34] Brendan Cook:  
+Well, we-
+
+[02:06:34] Caller 14 (Randy):  
+If I were interested in recording, recording some stuff, and
 
 [02:06:39] Art Bell:  
 Well, I think the truth is with a lot of EVPs, even though they're hard to hear, you won't have to pull it out of anything, it will just be there.
@@ -2503,8 +2524,11 @@ As you said, Dolby sound, huh?
 [02:08:13] Caller 14 (Randy):  
 Oh, it, it, THX and all has nothing on it. It was amazing.
 
+[02:08:18] Art Bell:  
+Well-
+
 [02:08:18] Barbara McBeath:  
-Well, your recorder and go out into your garage again.
+Your recorder and go out into your garage again.
 
 [02:08:21] Brendan Cook:  
 And we'd definitely be interested in hearing any results that you might get from it.

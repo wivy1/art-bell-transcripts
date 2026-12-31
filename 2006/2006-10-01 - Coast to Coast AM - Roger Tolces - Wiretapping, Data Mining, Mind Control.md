@@ -578,16 +578,28 @@ I understand that, but the reason the founding fathers wrote the Fourth and Fift
 I'm very well aware why they did that.
 
 [01:05:36] Roger Tolces:  
-This is the information that they sought to protect from government without a judicial order. Because if we go through this list here, if I've got all that information, I pretty much can tell oh anywhere from 80 to 90% about what Art Bell's life is about, what he does, where he goes, what he purchases, he knows,
+This is the information that they sought to protect from government without a judicial order. Because if we go through this list here, if I've got all that information, I pretty much can tell oh anywhere from 80 to 90% about what Art Bell's life is about, what he does,
+
+[01:05:55] Art Bell:  
+Mm-hmm.
+
+[01:05:56] Roger Tolces:  
+Where he goes, what he purchases, who he knows.
 
 [01:06:02] Art Bell:  
 Roger. My life is pretty much an open book anyway.
 
 [01:06:04] Roger Tolces:  
-Well, I understand that.
+Well, I understand that, but-
 
 [01:06:05] Art Bell:  
-Look, I understand the underlying theory and what you're trying to point out here. I'm just saying that in an honest response to what you asked, with the exception of my medical records, and that's really nobody's business, and it's not relevant to terrorism as far as I know. Without exception, I don't care about the rest of it.
+And I- Look, I understand the underlying theory and what you're trying to point out here.
+
+[01:06:11] Roger Tolces:  
+Mm-hmm.
+
+[01:06:12] Art Bell:  
+I'm just saying that in an honest response to what you asked, with the exception of my medical records, and that's really nobody's business, and it's not relevant to terrorism as far as I know. With that exception, I don't care about the rest of it.
 
 [01:06:24] Roger Tolces:  
 Yeah. Well, you know, that's what they're counting on. I think that every they're counting on everybody saying, well, let's just have an open book, and we can go into these records without warrants, and everybody's life is fully investigatable under a microscope, and we'll just take the Fourth and Fifth Amendment, will just cancel. We don't need it anymore.
@@ -686,13 +698,31 @@ Okay. Well, how would you? How would we ever know that investigations like that 
 Well, that's illegal.
 
 [01:14:03] Roger Tolces:  
-Well, yeah, eventually the whole thing got busted. But the question is, is that when you allow unlimited wiretapping without warrants, without judicial surveillance, is this the normal corruption that follows, where information is gathered and dossiers are gathered about people, and these things sit there to the appropriate time when the government decides, well, this is somebody we need to take out. We'll just say that we had informants, and these, you know, we don't want to disclose the informants because they're undercover, and this is the normal corruption process that you're trying to stop when you.
+Well, yeah, eventually the whole thing got busted. But the question is, is that when you allow unlimited wiretapping without warrants, without judicial surveillance, is this the normal corruption that follows, where information is gathered and dossiers are gathered about people, and these things sit there to the appropriate time when the government decides, well, this is somebody we need to take out. We'll just say that we had informants, and these, you know, we don't want to disclose the informants because they're undercover,
+
+[01:14:34] Art Bell:  
+Mm-hmm.
+
+[01:14:35] Roger Tolces:  
+And this is the normal corruption process that you're trying to stop when you.
 
 [01:14:42] Art Bell:  
-Well, that is corrupt. I agree with you. That's corrupt and that's illegal. Oh, what you just told me, but
+Well, that is corrupt. I agree with you. That's corrupt and that's illegal,
+
+[01:14:46] Roger Tolces:  
+Mm.
+
+[01:14:46] Art Bell:  
+What you just told me, but-
 
 [01:14:48] Roger Tolces:  
-Well, yeah, but in those days you needed warrants. You needed warrants, and that's why it was illegal. If you have situations where there is no longer a need for a warrant, then who's overseeing all this, or is it just now a free-for-all where the government listens to whoever they want, and we are truly in the Winston Smith 1984 scenario of everybody constantly looking over their shoulder to see if they're going to be the next ones taken in for interrogation and locked up indefinitely without a habeas corpus to bring them before a judge as well?
+Well, yeah, but in those days you needed warrants. You needed warrants, and that's why it was illegal. If you-
+
+[01:14:54] Art Bell:  
+Mm-hmm.
+
+[01:14:54] Roger Tolces:  
+If you have situations where there is no longer a need for a warrant, then who's overseeing all this, or is it just now a free-for-all where the government listens to whoever they want, and we are truly in the Winston Smith 1984 scenario of everybody constantly looking over their shoulder to see if they're going to be the next ones taken in for interrogation and locked up indefinitely without a habeas corpus to bring them before a judge as well?
 
 [01:15:24] Art Bell:  
 Well, you're jumping ahead there. I mean, that's not happening right now.
@@ -779,10 +809,16 @@ I'm sure somebody thought of it.
 Oh yeah, it was in a novel by the guy that writes all the action stuff, the military action stuff. You probably know his name off the top of your head.
 
 [01:27:20] Art Bell:  
-Doesn't matter. All right, but anyway, I'm sure somebody thought of it. But my point is that obviously, with the scheme of that size, there were phone calls, or there were emails, or there was some kind of coordinating communication that went on prior to 9/11. And there is some reason to believe that if we had had the vacuum cleaner we're talking about right now, this objectionable vacuum cleaner you're talking about, it might have prevented eleven,
+Doesn't matter. All right, but anyway, I'm sure somebody thought of it. But my point is that obviously, with the scheme of that size, there were phone calls, or there were emails, or there was some kind of coordinating communication that went on prior to 9/11. And there is some reason to believe that if we had had the vacuum cleaner we're talking about right now, this objectionable vacuum cleaner you're talking about, it might have prevented 9/11.
 
 [01:27:45] Roger Tolces:  
-You know. It might have, but you know, from a technical standpoint, and people walking into 7-Elevens and buying phones that they discard two days later. You know, I don't really give it much hope that they're ever really going to make headway from that kind of technical standpoint. I mean, they can data mine you and I together. You, they can data mine us and get accurate information about us because you know we're substantial individual citizens with all these accounts and credit cards and all the rest of this stuff, and we're all in there. But Abdul and his buddies that just hop into 7-Eleven and pick up a couple of cell phones and three days later throw them in the trash.
+You know. It might have, but you know, from a technical standpoint, and people walking into 7-Elevens and buying phones that they discard two days later. You know, I don't really give it much hope that they're ever really going to make headway from that kind of technical standpoint. I mean, they can data mine you and I together. You, they can data mine us and get accurate information about us because you know we're substantial individual citizens with all these accounts and-
+
+[01:28:13] Art Bell:  
+Yes.
+
+[01:28:13] Roger Tolces:  
+And credit cards and all the rest of this stuff, and we're all in there. But Abdul and his buddies that just hop into 7-Eleven and pick up a couple of cell phones and three days later throw them in the trash.
 
 [01:28:26] Art Bell:  
 Well, yeah, but if the content of one of those conversations tip them off to where something is going to happen, or when it's going to happen, or gives them some tidbit of information that leads them to stopping something that would kill perhaps hundreds of thousands or even millions of Americans. Then it would have been worth it, right?
@@ -920,10 +956,10 @@ Well, do you think that American young people will strap dynamite on themselves 
 No,
 
 [01:37:31] Roger Tolces:  
-I don't either. So I don't.
+I don't either. So I don't think-
 
 [01:37:32] Art Bell:  
-No, I don't. I do. But clearly, those who want us dead will do it.
+No, I don't. I d- But clearly, those who want us dead will do it.
 
 [01:37:36] Roger Tolces:  
 Well, I understand that, but I'm saying that's why we can't win over there. That we don't have that level of commitment.
@@ -1304,7 +1340,7 @@ Which would be Satan himself,
 Satan?
 
 [02:10:35] Caller 15 (John):  
-And the market.
+And the mark of the beast.
 
 [02:10:36] Art Bell:  
 Okay, well, actually, we don't. But we see, we don't really have kings yet. Much as we might, I guess, toss that term around, we really do have elected officials now. We may not be happy with them, but the electoral process is still in place. I mean, we elect our presidents, our congressmen, our local leaders. In other words, we do have this representative democracy. It is still there, right, Roger?
@@ -1406,13 +1442,13 @@ Is this me, Art?
 That's you.
 
 [02:16:07] Caller 17:  
-Hi, Art. I have to tell you, I'm very deeply disappointed in the attitude you've taken towards this whole domestic surveillance. How on earth can you possibly expect a government who you've railed about in the past, and maybe not railed, but you've expressed some consternation over the fact that they've they as far as the UFO and things happening on a paranormal basis-they've kept that from the public. How can they? How can we possibly trust this government? Any government have so much power and control over the information in our lives? I would never-that list that Roger mentioned earlier. I would never agree to one of those things. That's a fascist state. That's China or Russia in the old days or now.
+Hi, Art. I have to tell you, I'm very deeply disappointed in the attitude you've taken towards this whole domestic surveillance. How on earth can you possibly expect a government who you've railed about in the past, and maybe not railed, but you've expressed some consternation over the fact that they've they as far as the UFO and things happening on a paranormal basis-they've kept that from the public. How can they? How can we possibly trust this government? Any government have so much power and control over the information in our lives? I would never-that list that Roger mentioned earlier. I would never agree to one of those things. That's a fascist state. That's China or Russia in the old days or now. That's not America.
 
 [02:16:53] Art Bell:  
 Not only depends on how the information is used.
 
 [02:16:56] Caller 17:  
-Well, but we don't know how the information is going to be used. That's just the thing. And we know from the caller earlier said the historical record is replete with these abuses, terrible abuses. And think how soon, in just a matter of a generation, young people coming up and those who have never been born will.
+Well, but we don't know how the information is going to be used, Art. That's just the thing. And we know from the caller earlier said the historical record is replete with these abuses, terrible abuses. And think how soon, in just a matter of a generation, young people coming up and those who have never been born will.
 
 [02:17:16] Art Bell:  
 Let me put it to you this way, sir. If it was really fascist, if it really was fascist in the way that you describe, they would not be seeking permission to be doing this in the first place. They would simply do it, and then they would abuse it. That's a fascist state. We're having a debate about this in America right now, and so it is ongoing debate. A fascist state like the one you describe, they would simply just do it, and then they would use that information definitely in a wrong way, and you would find yourself in some sort of jail or lockup or re education camp or something like that. That's fascist.

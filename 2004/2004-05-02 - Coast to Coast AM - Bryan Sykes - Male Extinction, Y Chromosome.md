@@ -240,7 +240,13 @@ For to you know.
 For energy, yes.
 
 [00:34:50] Caller 5:  
-Right, right. Well, I was thinking that that system might be used to power up or to work to help to power up a space plane, as it were. If you had two satellites bracketing the plane on its line of flight upwards, and you had the receiver dishes on port and starboard side in the fuselage. You know the SRBs from the-
+Right, right. Well, I was thinking that that system might be used to power up or to work to help to power up a space plane, as it were. If you had two satellites bracketing the plane on its line of flight upwards, and you had the receiver dishes on port and starboard side in the fuselage.
+
+[00:35:18] Art Bell:  
+Mm-hmm.
+
+[00:35:19] Caller 5:  
+You know the SRBs from the-
 
 [00:35:22] Art Bell:  
 In other words, you're suggesting that a satellite, a collecting energy instead of beaming it. Hold, slow down. Instead of beaming it back toward Earth, could project it in a beam to a spacecraft that would then accelerate away from Earth, continuing to use this energy to build its acceleration.
@@ -642,7 +648,19 @@ Well, I don't know. I mean, I don't know. They're going to be there. That's that
 I'm just trying to find some little bright side to this somewhere.
 
 [01:02:25] Bryan Sykes:  
-No, no, no. It's not. It's not necessarily. I mean, there are things we can do about it. I think. Ah, all good. This is a process that. This is one of the features of the Y chromosome, which, I mean, in the book, which is, I was again, we are really talking about the end of the book now, rather than the rest of it. But in the book, because my main research has been looking at what the Y chromosome can tell us about the history, our own human history and the history of men, it's clear from my research and those other people that some Y chromosomes have done remarkably well, and those are Y chromosomes that have been associated with extremely unsavoury figure, historical figures. A lot.
+I know, I know, I know, I know.
+
+[01:02:26] Art Bell:  
+This is-
+
+[01:02:26] Bryan Sykes:  
+It's not. It's not necessarily. I mean, there are things we can do about it, I think. But-
+
+[01:02:34] Art Bell:  
+Ah, oh good.
+
+[01:02:34] Bryan Sykes:  
+This is a process that- This is one of the features of the Y chromosome, which, I mean, in the book, which is, I was again, we are really talking about the end of the book now, rather than the rest of it. But in the book, because my main research has been looking at what the Y chromosome can tell us about the history, our own human history and the history of men, it's clear from my research and those other people that some Y chromosomes have done remarkably well, and those are Y chromosomes that have been associated with extremely unsavoury figure, historical figures. A lot.
 
 [01:03:18] Art Bell:  
 Really?
@@ -1237,7 +1255,13 @@ Yes.
 So what's happened in South America is that a fungus has unlocked the key to killing off one banana plant, if you like, and because all the other banana plants are genetically identical, it's now sweeping right across South America, and it will eventually decimate the. It's already doing it. Decimate the banana crop.
 
 [02:06:21] Art Bell:  
-So, as one is vulnerable, all are vulnerable since they're cloned. And so, you're telling me it's the end of bananas?
+So, as one is vulnerable, all are vulnerable since they're cloned. And so, you're-
+
+[02:06:26] Bryan Sykes:  
+Yeah.
+
+[02:06:26] Art Bell:  
+You're telling me it's the end of bananas?
 
 [02:06:28] Bryan Sykes:  
 Yeah.
@@ -1246,7 +1270,7 @@ Yeah.
 That was yes.
 
 [02:06:31] Bryan Sykes:  
-Yes, it's the end of the bananas unless something's done about unless they introduce non-cloning reproduction. Eventually, it is a serious threat. I mean, it's not me that's it's the end of the world.
+Yes, it's the end of the bananas unless something's done about unless they introduce non-cloning reproduction. Eventually, it is a serious threat. I mean, it's not me that's saying it's the end of the banana crop.
 
 [02:06:46] Art Bell:  
 Well, that's horrible. That's horrible.
@@ -1363,7 +1387,13 @@ Hello.
 Ah.
 
 [02:19:00] Art Bell:  
-I almost hung up on you, dear. You're slow on the draw there. What? All right. You're on the air.
+I almost hung up on you, dear. You're slow on the draw there. What?
+
+[02:19:03] Caller 8:  
+All right.
+
+[02:19:03] Art Bell:  
+You're on the air.
 
 [02:19:04] Caller 8:  
 From San Antonio.

@@ -428,14 +428,20 @@ Excuse me.
 [00:47:55] Art Bell:  
 Specifically, an example.
 
-[00:47:58] William Pierce:  
-Yeah, he has complained about this this overindustrialized lifestyle has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the life and in the thinking of people. It took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I could see Mister Kaczynski agonizing over these things in his manifesto, and I sympathize with a lot of what he said.
+[00:47:56] William Pierce:  
+Well, yeah, he has complained about what this overindustrialized lifestyle has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the life and in the thinking of people. It took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I could see Mister Kaczynski agonizing over these things in his manifesto, and I sympathize with a lot of what he said.
 
-[00:49:17] Art Bell:  
-What about his method?
+[00:49:16] Art Bell:  
+Mm-hmm. What about his method?
 
 [00:49:20] William Pierce:  
-You mean of sending out mail bombs to the various people? I don't.
+You mean of sending out mail bombs to the various people?
+
+[00:49:25] Art Bell:  
+And his eventual-
+
+[00:49:25] William Pierce:  
+I don't.
 
 I really don't agree with that at all. I often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about, and I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out a an effective plan of action to change the things that he found disagreeable.
 

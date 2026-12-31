@@ -1538,13 +1538,19 @@ Yeah. Like, what if the persons whose blood you're getting takes like medication
 Never thought of that.
 
 [00:38:03] Caller 8 (Fred):  
-That affected?
+That affect it?
 
 [00:38:04] Morgan:  
 We're very careful, and we screen our donors so to make sure that that is not a problem.
 
 [00:38:11] Art Bell:  
-They practice safe vampirism. He wants that known. All right.
+They practice safe vampirism.
+
+[00:38:13] Morgan:  
+Mm-hmm.
+
+[00:38:14] Art Bell:  
+He wants that known. All right?
 
 [00:38:16] Art Bell:  
 All right, there you are. First-time caller line. You are on the air with Morgan.

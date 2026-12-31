@@ -343,13 +343,16 @@ Yes, sir.
 Our friend Leonard. Is there any news on him? Is he still around?
 
 [00:31:14] Art Bell:  
-Not on this show. I haven't heard him in. What would you guess? Well,
+Not on this show. I haven't heard him in. What would you guess?
 
 [00:31:19] Caller 4:  
+Well, maybe-
+
+[00:31:20] Art Bell:  
 Three or four months, maybe.
 
 [00:31:21] Caller 4:  
-Maybe he just get got disgusted trying to get the word of the law out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening to you, and I'd sure like to hear from you again.
+Maybe he just get got disgusted trying to get the word of the Lord out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening to you, and I'd sure like to hear from you again.
 
 [00:31:33] Art Bell:  
 There you go. Well, he's welcome to spread the word as long as it's not scripture quoting, as you know, that is the rule on the program. East of the Rockies, you're on the air. Hi.
@@ -776,7 +779,7 @@ Well, right now it's just a just to sit back and watch things and collect. I'm g
 I mean, what do you guys like? Bangles, beads.
 
 [00:49:46] Caller 9:  
-A lot of samples of your technology and your literature. We've got. Always take back books. Any time a new book is released, we try to take a copy back. Some people I know hit just headed back with the Windows 95. The people back home wanted to play with that.
+A lot of samples of your technology and your literature. We've got- Oh, we take back books. Any time a new book is released, we try to take a copy back. Some people I know hit just headed back with the Windows 95. The people back home wanted to play with that.
 
 [00:50:03] Art Bell:  
 All right, sir. Thank you. There you go. It figures. Windows 95 has already made it to another planet. I hope Bill Gates heard that.
@@ -903,31 +906,31 @@ All right, thanks for the call. I've wondered about that sometimes myself. How l
 Well, I'll try again. On my alien line, you're on the air.
 
 [00:53:23] Caller 11:  
-Hello, I'm an alien.
+Hello, Art, I'm an alien.
 
 [00:53:25] Art Bell:  
 Are you? Where are you from, please?
 
 [00:53:28] Caller 11:  
-I am from the distant system of Conradia, planet is holy.
+I am from the distant system of Conradia, planet is Foley.
 
 [00:53:33] Art Bell:  
-Planet is falling.
+Planet is falling?
 
 [00:53:35] Caller 11:  
-Holy, holy.
+Foley, Foley.
 
 [00:53:37] Art Bell:  
 I'm having a hard time with your alien accent. I'm sorry.
 
 [00:53:40] Caller 11:  
-That'd be holy, like you're not friend, you're holy.
+That'd be Foley, like you're not friend, you're foe.
 
 [00:53:46] Art Bell:  
-Oh, so, so you are not a friendly race, exactly?
+Oh, so, so you are not a friendly race, exactly, to human beings?
 
 [00:53:51] Caller 11:  
-We're not- We are friendly, but we just come from a planet called Holy.
+Well, no, we are friendly, but we just come from a planet called Foley.
 
 [00:53:57] Art Bell:  
 Well, that has an ominous connotation.
@@ -1124,7 +1127,10 @@ How about the way you think? Do you have alien thoughts?
 Well, I'm not really sure.
 
 [00:57:57] Art Bell:  
-Well then, how are you? Well, what has your mom told you?
+Well then, how are you- Well, what has your mom told you?
+
+[00:58:01] Caller 12 (Jimmy):  
+Um.
 
 [00:58:02] Art Bell:  
 I mean, did she sit you down? How old were you when she sat you down and said, "Look, I've got something shocking to tell you. You know, you're half. You're not all human."
@@ -2853,7 +2859,13 @@ Denver, you're definitely east of the Rockies, sir. You're on the wrong line.
 Oh, what line should I be on?
 
 [01:59:01] Art Bell:  
-Okay, the line you should call is 1-8-800-825-5033. All right.
+Okay, the line you should call is 1-
+
+[01:59:04] Caller 29:  
+Yeah.
+
+[01:59:04] Art Bell:  
+8-800-825-5033. All right?
 
 [01:59:12] Caller 29:  
 All right,
@@ -3232,13 +3244,13 @@ Well, thank you, Art. Thank you very much. I'm using an old clunky Ma Bell 1980 
 Yeah. Well, see, we broke them up. It's our fault.
 
 [02:16:34] Caller 35:  
-Yeah. Well. Anyway, they used to make us- they'll make them like they used to.
+Yeah. Well. Anyway, they used to make- they don't make them like they used to, that's for sure.
 
 [02:16:37] Art Bell:  
 Anyway, what's on your mind?
 
 [02:16:39] Caller 35:  
-Well, I tell you, all right. The other night when I got it through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using Windows 3.1.
+Well, I tell you, Art, the other night when I got through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using Windows 3.1.
 
 [02:17:01] Art Bell:  
 I would have imagined Chuck's worry would have been more, you know, conspiracy-oriented, like maybe the, you know, getting information from him and issues of privacy and the Council on Foreign Relations reviewing Chuck's computer.

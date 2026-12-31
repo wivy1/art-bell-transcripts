@@ -419,7 +419,13 @@ No, I am not. The Calabar is that correct? Calabar.
 Calabar is a city right by the coast in eastern Nigeria.
 
 [00:52:42] Art Bell:  
-Okay, well, I'm going to try and bring myself up a map here so I can take a look, and maybe I can. Let's see where is my world map. Anyway, so you have been in this tribe for all your life.
+Okay, well, I'm going to try and bring myself up a map here so I can take a look.
+
+[00:52:47] Efiong Sam:  
+Okay.
+
+[00:52:47] Art Bell:  
+And maybe I c- let's see, where is my world map? Anyway, so you have been in this tribe for all your life.
 
 [00:52:58] Efiong Sam:  
 Yeah, I've been with them. Yeah, with them all my life, and we've been here in eastern Nigeria for a very long period of time, from 900 BC when we left Canaan.
@@ -518,7 +524,13 @@ Almost.
 Almost 80 years old.
 
 [00:55:47] Efiong Sam:  
-Yes, at almost. And be sure, he's not coming to die. He's not. He's going to live with mankind forever. He's not coming at this end time to die, or at this time of his advent in the world. He's coming to be with mankind forever.
+Yes, Art, almost.
+
+[00:55:49] Art Bell:  
+Um-
+
+[00:55:50] Efiong Sam:  
+And be sure, he's not coming to die. He's not. He's going to live with mankind forever. He's not coming at this end time to die, or at this time of his advent in the world. He's coming to be with mankind forever.
 
 [00:56:08] Art Bell:  
 How? What does this? What does this? What does God look like?
@@ -3368,10 +3380,10 @@ Yeah.
 And now all of a sudden, here comes this thing from Nigeria. Really weird.
 
 [03:14:26] Caller 30 (Pat):  
-Well, how did he find out about you? Did do they get to hear the broadcast?
+Well, how did he find out about you? Did- do they get to hear your broadcast?
 
 [03:14:31] Art Bell:  
-Yeah, I guess he knew about me quite some time ago, and tried apparently tried to come up and see me when I was in Egypt, and just missed me. I had just left Egypt when he got there, so they're really actively looking for me.
+I don't know. He- yeah, I guess. He knew about me quite some time ago, and tried- apparently tried to come up and see me when I was in Egypt, and just missed me. I had just left Egypt when he got there, so they're really actively looking for me.
 
 [03:14:49] Caller 30 (Pat):  
 Wow!

@@ -418,7 +418,7 @@ My God, what? Whatever happened to law enforcement cooperation?
 Oh, that's a really good question. We were actually at Rocky Mountain National Park on a peripheral issue, and I'm in this little satellite office on the way up to one of the mountain climbing sites, and I see a table with four individuals, older guys, sitting around talking, and they talk like they were cops, but they were all in plain clothes. And I said, I told my friend I was with. I said, Hey, we're waiting right here. I'm not going anywhere. I got to talk to one of these guys. One of them walks out. I meet him in the parking lot. I introduce myself. He goes, Oh, my name is so-and-so. I'm a retired special agent from the Park Service. I'm thinking, Oh, I hit the glory hole right here. We ended up talking for a couple hours in the parking lot, and I explained all the issues I'd had with the Park Service and how they had obstructed, delayed, done everything they could. And I said, How do you account for that? And he said, Dave, it's very easy. He says a complete lack of integrity. And he went in and he told me a story about an investigation he was doing into a Park Superintendent about high criminal felony case, and he was got a call from Washington. Just said, "Just drop it, leave it alone, walk away." He goes, "Dave, that's the way the park service works."
 
 [00:41:55] Art Bell:  
-And the answer to the question, "Why is it's corrupt?"
+And the answer to the question "Why?" is "It's corrupt"?
 
 [00:42:02] David Paulides:  
 He didn't. He didn't really go into that. He just explained it in very simple terms. That don't be offended because it's probably not you per se, but it's just the way they do business. And he said, "You're never probably going to get that information out of them regarding missing people because they don't want you to have it."
@@ -692,10 +692,10 @@ Okay.
 When he found out about the Key family, they said that the timeline between the disappearance and what they saw didn't fit. He asked about why the Green Berets were there. They didn't tell him. They he asked about what Agent Reich knew about other cases. They wouldn't tell him. He asked him if there was any evidence that his son was abducted. They said no. Well, when he finally got a chance to meet the Key family and ask him about what they saw, the family said, "Well, we saw this look like a person up on the side of that mountain, dodging between trees, and it had something on its shoulder."
 
 [01:17:51] Art Bell:  
-My God, you're describing every parent's absolute nightmare. You're trying.
+My God, you're describing every parent's absolute nightmare. You're trying to-
 
 [01:17:59] David Paulides:  
-I want you to think. I want you to think about this.
+And Art, I want you to think- I want you to think about this.
 
 [01:18:01] Art Bell:  
 Yeah,
@@ -722,7 +722,7 @@ In how many cases that you've investigated, David, has a medical examiner actual
 Well, there's been more than a few, and usually it comes out to being hypothermia.
 
 [01:18:55] Art Bell:  
-I would think perhaps stroke and heart attacks, that kind of thing, as well. People not used to the exertion.
+Mm-hmm. I would think perhaps stroke and heart attacks, that kind of thing, as well. People not used to the exertion.
 
 [01:19:04] David Paulides:  
 Actually, I've never seen a stroke.
@@ -944,7 +944,13 @@ Hello.
 Yes, hello. This is Dean. First off, I want to start off. There's so many interesting questions I want to ask. David, I'm a USF alumnus also, and I know that the Jesuits and their colleges train us to be fact finders, a and b, to give service to our fellow human beings. So I thank you for doing this, even if you are writing books. I would like to get to the bottom of this. I in 1980 was in Big Sur area, hiking with an American Indian friend of mine. We were about 12 miles back on a very narrow trail that you know way down into God knows what in a canyon on one side and way up very steep, very bushy. There was some kind of a spring 12 miles in. Anyhow, we became separated. I told him for an Indian, he sure didn't walk very fast, but I went ahead and you know I did break the law because during that period we had the zebra killings going on in the San Francisco area, and I did have a twenty-two pistol with me, and he did also have a firearm. We weren't there to cause any havoc. We were only to shoot them if we got into trouble, and you know, I know people shouldn't be doing this, but if you're responsible, you keep it out of sight. Maybe it does help you. But when I came to one part of the trail before dark, as I was headed back out toward the Highway 1, I did get a really strange feeling. And I'm not someone who I identify as psychic or anything. A very odd feeling as I went into a bend that was very dark, and just something told me something was watching me or someone. And I moved very quickly to get out of there. Anyhow, back after dark, when my friend came into camp, I happened to mention that, and he said that he was in the same area. And being a Native American, he thought perhaps an animal was watching us. But I can say that when I brought this topic up to some teenagers that I work with, because sometimes I will talk about the UFO stuff that my community is into, I was shocked where a young man about 16 talked about where it had happened to him recently when he was a little kid a few years back, where he was in a park, he went missing, and they found him the next day, and he said he didn't know where he was. He said I don't know what happened to me. So there's something creepy going on when people will admit to it, and I don't know what the answer is. But it you know you say you don't want people to break the law, but I'm telling you, next time I go in camp and I'm bringing a pistol with me.
 
 [01:37:09] Art Bell:  
-Yeah, I can't imagine not doing that, and that indeed is your advice, David. Take a take a gun with you if you have to. I guess better to break the law if you have to than end up just another one of David's stories. Ah, so let's go to Bryson on Skype. Bryson, hello. Hello, Bryson. Yes, hello.
+Yeah, I can't imagine not doing that, and that indeed is your advice, David. Take a take a gun with you if you have to. I guess better to break the law if you have to than end up just another one of David's stories. Ah, so let's go to Bryson on Skype. Bryson, hello. Hello, Bryson.
+
+[01:37:37] Caller 5 (Bryson):  
+Hi, Art.
+
+[01:37:38] Art Bell:  
+Yes, hello.
 
 [01:37:39] Caller 5 (Bryson):  
 Yes, sir. Can you hear me?
@@ -972,6 +978,9 @@ All right.
 
 [01:39:54] David Paulides:  
 I mean, I've heard-you gotta know, Art, that I've heard them all, everything you can think of, I've heard it, and when you start to get down into the minutia of it, none of it. There's one factor in all of it that doesn't make sense, depending on the suspect that they pick.
+
+[01:40:11] Art Bell:  
+Uh-huh.
 
 [01:40:13] David Paulides:  
 And I'm not trying to be evasive, but it's just a lot of people think that there could be multiple things going on. I mean, the talk about spokes in the wheel. Tonight we're just talking about those rural disappearances. Well, most recently in the last 15 months, I've committed my time to looking at urban disappearances, namely college-age men and some women that have disappeared in a university setting and were found dead in a river, pond, creek, something like that. And what's been unusual about that is that the profile points that I've identified with you tonight, almost all of them that could transfer to that setting did. Many times the coroners can't find a cause of death, or they'll say it's hypothermia, or they'll say maybe it's drowning. There's many, many instances that I've documented where the coroners say the person disappeared January 1st. They found them March 1st. They've been gone for 60 days, but they haven't been in the water for 60 days. We can only confirm that they've been in the water based on the physical attributes the body shows. They've only been in the water for 5 days.
@@ -1333,7 +1342,13 @@ Yeah, sorry. I must have missed that part, Dave. I had a question regarding the 
 I used to take it.
 
 [02:10:56] Caller 13 (James):  
-Scopolamine, really?
+Scopolamine?
+
+[02:10:57] David Paulides:  
+For seasick-
+
+[02:10:57] Caller 13 (James):  
+Really?
 
 [02:10:58] David Paulides:  
 Yeah,

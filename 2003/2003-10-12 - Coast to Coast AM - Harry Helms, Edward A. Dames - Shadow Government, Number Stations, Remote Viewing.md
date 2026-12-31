@@ -1264,7 +1264,7 @@ Huh. Ah, you're asking me.
 What's the most powerful deterrent that we have? Nuclear weapons, but it's certainly not our most secret, is it?
 
 [01:32:55] Art Bell:  
-Well, it's the most powerful that we know about. See, I was trying to.
+Well, it's the most powerful that we know about. See, I was trying to think there.
 
 [01:33:00] Edward A. Dames:  
 I'll tell you right now. At this moment in time, it's still the most powerful thing that we have, and it's a great deterrent. But the existence of the program is not secret.
@@ -1479,7 +1479,13 @@ EMP bursts and all of that.
 Yes.
 
 [01:39:17] Edward A. Dames:  
-It's the moon that's the new high ground. The moon, and we would love to put nuclear weapons in space, but because we signed the treaty saying no, we can't do that. And so there's some loopholes out there. I used to love to look at different countries, the way the loopholes that they created and how creative countries could be. The Russians, for instance, because they signed the biological warfare treaty, still created something that was a biological origin, origin, but it was not. It did not meet the criterion for a biological weapon per se. But it was still much as effective, or much more effective. So that was a loophole that they created. U.S. has a loophole too. We're going to put beam weapons in space, so not nuclear weapons, but a beam weapon, directed energy weapon.
+It's the moon that's the new high ground. The moon, and we would love to put nuclear weapons in space, but because we signed the treaty saying no, we can't do that. And so there's some loopholes out there. I used to love to look at different countries, the way the loopholes that they created and how creative countries could be. The Russians, for instance, because they signed the biological warfare treaty, still created something that was a biological origin, origin, but it was not. It did not meet the criterion for a biological weapon per se. But it was still much as effective, or much more effective. So that was a loophole that they created. U.S. has a loophole too. We're going to put beam weapons in space, so not nuclear weapons, but a beam weapon.
+
+[01:40:02] Art Bell:  
+Beam weapons.
+
+[01:40:03] Edward A. Dames:  
+Directed energy weapons.
 
 [01:40:04] Art Bell:  
 Yes, sir.
@@ -1925,7 +1931,7 @@ It's going to be in Las Vegas on Saturday, November 8th, right up the road from 
 Okay.
 
 [02:13:02] Edward A. Dames:  
-If you want to know more about it, again, you can go to `remoteviewing2003.com` or you can go to the `ouraliensreal.com` website, or you can call if you would like to register a number. Shall I give that to you?
+If you want to know more about it, again, you can go to `remoteviewing2003.com` or you can go to the `arealiensreal.com` website, or you can call if you would like to register a number. Shall I give that to you?
 
 [02:13:16] Art Bell:  
 You're welcome to sure.
@@ -2305,7 +2311,7 @@ Hi. Yes. Yeah, I'm a big fan of the show. I'm Sean B. up here in Seattle, and I 
 No, you're talking about EgyptAir Flight 990 when it went down. I happened to do an Art Bell Coast to Coast show.
 
 [02:37:17] Art Bell:  
-You did
+You did, yeah.
 
 [02:37:18] Edward A. Dames:  
 Day after, and I said that I personally remote viewed two remote viewing sessions, an hour each, and looked at what brought the plane down, and said it was an altercation in the cabin. And, Art, there was silence on the other end because the odds of something like that happening were slim to none. And I said, "What the voice recorder will be found, and and and the FAA will find that there was indeed an al- fisticuffs on the part of not a passenger, but on the part of crew members in the cab-"

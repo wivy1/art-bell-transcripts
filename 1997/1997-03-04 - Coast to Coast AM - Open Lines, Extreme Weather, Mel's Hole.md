@@ -987,10 +987,10 @@ To escape,
 To escape the reality of living here. And just the other day, what a handful of teenagers took some muscle relaxers that was on the news, and you know they ended up in a hospital and stuff.
 
 [00:43:49] Art Bell:  
-Is it
+Is it that bad?
 
-[00:43:50] Caller 10:  
-That bad? Is it that bad?
+[00:43:51] Caller 10:  
+Is it that bad?
 
 [00:43:53] Art Bell:  
 Yeah. In other words, is it that bad out here that so many people are turning to drugs? That's kind of a commentary on the state of society or civilization.
@@ -3105,7 +3105,19 @@ You know what I have in my wallet?
 I'm scared. What?
 
 [02:12:25] Art Bell:  
-I have I have a card, with a wait wait now, wait now now this little thing I have a card, with a world it's got a picture of the world on it,
+I have a card with a-
+
+[02:12:28] Caller 44 (Ten):  
+Oh-
+
+[02:12:28] Art Bell:  
+Wait, wait now, wait now. Now this little thing-
+
+[02:12:30] Caller 44 (Ten):  
+Okay.
+
+[02:12:31] Art Bell:  
+I have a card with a world. It's got a picture of the world on it,
 
 [02:12:35] Caller 44 (Ten):  
 Mm-hmm.
@@ -4949,16 +4961,22 @@ It makes you think twice about. Yes, you know, it's like. So what if there's som
 Well, when you get old enough to read and you crank out your birth certificate and your name is Harvest, you know you're in trouble.
 
 [03:02:27] Caller 65:  
-Hey. Yeah, that'll be it. But that's a couple of ways to think about it, you know.
+Hey. Yeah, that'll be it, but-
+
+[03:02:30] Art Bell:  
+All right.
+
+[03:02:30] Caller 65:  
+I mean, that's a couple of ways to think about it, you know.
 
 [03:02:32] Art Bell:  
 Thank you, my friend.
 
 [03:02:33] Caller 65:  
-Okay, good night.
+Okay, Art, good night.
 
 [03:02:34] Art Bell:  
-See you later. Perry Harvest, East over the Rockies, you're on the air.
+See you later. Harry Harvest. East over the Rockies, you're on the air.
 
 [03:02:39] Caller 66 (Steven):  
 Morning, Art. How are you today?

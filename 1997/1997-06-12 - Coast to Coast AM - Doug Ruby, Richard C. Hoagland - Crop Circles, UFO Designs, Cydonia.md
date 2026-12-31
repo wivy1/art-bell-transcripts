@@ -1209,13 +1209,25 @@ I'm. My name's Dan, and I'm in Virginia.
 Yes, Dan.
 
 [02:03:47] Caller 2 (Dan):  
-I'm becoming an insomniac. There's so much information coming out here in the last three or four days, talking about a quickening, it's I know it's overwhelming.
+I'm becoming an insomniac. There's so much information coming out here in the last three or four days, talking about a quickening, it's-
+
+[02:03:54] Art Bell:  
+I know.
+
+[02:03:55] Caller 2 (Dan):  
+It's overwhelming.
 
 [02:03:56] Art Bell:  
-I know
+I know.
 
 [02:03:56] Caller 2 (Dan):  
-All the answers are just falling into place here. I know, and the thing I wanted to ask Doug about is I think he has more here than a schematic, you know, for a new power system. I think he has keys to unlocking the consciousness of mankind here.
+All the answers are just falling into place here.
+
+[02:03:59] Art Bell:  
+I know.
+
+[02:04:00] Caller 2 (Dan):  
+And the thing I wanted to ask Doug about is I think he has more here than a schematic, you know, for a new power system. I think he has keys to unlocking the consciousness of mankind here.
 
 [02:04:15] Doug Ruby:  
 That's absolutely correct. That this phenomena is on a subconscious level also. It's affecting us.
@@ -1710,16 +1722,19 @@ Hello. How come your brother Dave's not on the line with you?
 Doug and Dave. That's a cute little joke, huh?
 
 [02:45:43] Doug Ruby:  
-Okay.
-
-[02:45:44] Art Bell:  
-Oh, okay.
+Yeah. Okay.
 
 [02:45:44] Caller 10:  
-I'm sorry. Actually, have you ever been abducted? Or
+Oh, okay. I'm sorry. Actually, have you ever been abducted? Or
 
 [02:45:49] Doug Ruby:  
-No, never have. No.
+No.
+
+[02:45:50] Caller 10:  
+Never have?
+
+[02:45:51] Doug Ruby:  
+No.
 
 [02:45:51] Art Bell:  
 Have you, caller?

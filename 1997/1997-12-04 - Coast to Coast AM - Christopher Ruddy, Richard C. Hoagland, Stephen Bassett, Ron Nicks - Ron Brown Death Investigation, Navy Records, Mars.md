@@ -1189,10 +1189,10 @@ Of the White House.
 Of the White House. He has met with two sitting congressional committee chair people. He has met with the intel representatives of the full Joint Chiefs of Staff. He has met with former CIA director, a number of other, well, and another range of fairly high muckety mucks in this town, and part and one of the reasons why I'm concerned about this NRL thing is that I am very much concerned that one of the reasons that the NRL suddenly is jumping on the National Archives is because somebody whose bell got rung by Steven Greer in his meeting, somebody high up the food chain, decided to look into some things and went to the NRL and said, Look, let me have some records from this period. The NRL said, Gee, we'd love to tell you, but they're destroyed. And this person raised the roof. And rather than say, Well, you know, we're sorry about that, they just said, Well, we'll just blame the National Archives and send out a letter. But I'm purely theorizing here. But one thing I'm not theorizing about is that Steven has made it quite clear that on numerous occasions people has briefed, who have then gone on on their own after this briefing to sort of check into some things, have come back to him either in a subsequent briefing or by other contact and indicated, well, you know, I looked into some things and I was quite surprised to find that the records are gone, the empty file syndrome, as I think Stan likes to refer to.
 
 [02:16:51] Art Bell:  
-And for those who doubt that this occurs, Congressman Schiff from New Mexico did a very serious investigation through the GAO of the whole Roswell incident, and lo and behold, how many records, Stephen, were missing from that?
+And for those who doubt that this occurs, Congressman Schiff from New Mexico did a very serious investigation through the GAO of the whole Roswell incident, and lo and behold, how many records, Stephen, were missing from that period?
 
 [02:17:07] Stephen Bassett:  
-The records in question were very interesting records. They were the entire phone conversation, the phone records, in and out phone records from Roswell during that period, and the interesting thing about that is that in terms of managing that whole scenario in '47, the one thing that would be virtually impossible to finesse would have been the phone records. Meaning that if you had those conversations, even if there wasn't a smoking gun, the mosaic of those phone conversations would have probably corroborated one theory or the other. Either the governments of UFO research.
+The records in question were very interesting records. They were the entire phone convers- the phone records, in and out phone records from Roswell during that period, and the interesting thing about that is that in terms of managing that whole scenario in '47, the one thing that would be virtually impossible to finesse would have been the phone records. Meaning that if you had those conversations, even if there wasn't a smoking gun, the mosaic of those phone conversations would have probably corroborated one theory or the other. Either the governments of UFO research.
 
 [02:17:39] Art Bell:  
 I merely mentioned this to validate the concept that records of important events are simply gone. I mean, there were a tremendous. How many? What was the volume of records? Do you know offhand, Stephen?
@@ -1312,7 +1312,7 @@ They can certainly fax me at 301-
 Five-
 
 [02:26:48] Art Bell:  
-Go ahead. I'm sorry. 30-
+Go ahead. I'm sorry. 301.
 
 [02:26:49] Stephen Bassett:  
 301-564-4066.
@@ -2026,7 +2026,19 @@ You know what's interesting, Art, is that earlier tonight, after you'd given me 
 Of course not.
 
 [03:21:31] Richard C. Hoagland:  
-The main story was this bureaucrat who got buried by mistake in Arlington and turned out not to have the military service record that everybody thought he was. Yes. You know, we used to talk about pack journalism. It's more like sheep journalism, but as soon as someone breaks cover, now that AP has made it official, I would be astonished if there weren't some moves, particularly on the part of Republicans, to get an independent counsel to investigate what is a major, serious set of allegations.
+The main story was this bureaucrat who got buried by mistake in Arlington and turned out not to have the military service record that-
+
+[03:21:38] Art Bell:  
+Yes.
+
+[03:21:39] Richard C. Hoagland:  
+Everybody thought he was.
+
+[03:21:40] Art Bell:  
+Yes.
+
+[03:21:41] Richard C. Hoagland:  
+You know, we used to talk about pack journalism. It's more like sheep journalism, but as soon as someone breaks cover, now that AP has made it official, I would be astonished if there weren't some moves, particularly on the part of Republicans, to get an independent counsel to investigate what is a major, serious set of allegations.
 
 [03:22:03] Art Bell:  
 You know, every bit of evidence, and we've got it up on the website, as you well know, screams for an investigation. And we don't if we don't get one, we're just not living in the same old America.

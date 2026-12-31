@@ -29,7 +29,7 @@ Sure. First off, to understand the classification system and how the government 
 Yes, I was wondering if you drew your title from that.
 
 [00:05:46] Dan Sherman:  
-Yeah, it was essentially the same concept. Above Top Secret meant the black programs. You know, he-I guess his name was Goodall or Good something. He talked about that were classified above the top secret realm. Well, actually, there's another level, and it's called above black. Or in the military, we called it the gray programs. So above black means gray program.
+Yeah, it was essentially the same concept. Above Top Secret meant the black programs. You know, he-I guess his name was Goodall or Good something. He talked about different programs that were classified above the top secret realm. Well, actually, there's another level, and it's called above black. Or in the military, we called it the gray programs. So above black means gray program.
 
 [00:06:15] Art Bell:  
 What is it? What is a gray? In other words, a black program implies secret, right?
@@ -449,7 +449,7 @@ Well, he that was it in a nutshell. He just I he told me exactly what the backgr
 Right.
 
 [00:28:24] Dan Sherman:  
-And we finished the conversation. He escorted me back out of the building, and he wanted me to meet with him. Having to do with my security clearances for the school. After they were in, we were going to meet again, and he was going to take me to the schoolhouse where I would be learning to uncover my abilities.
+And we finished the conversation. He escorted me back out of the building, and he wanted me to meet with him, something having to do with my security clearances for the school. After they were in, we were going to meet again, and he was going to take me to the schoolhouse where I would be learning to uncover my abilities.
 
 [00:28:44] Art Bell:  
 Okay. This was an NSA project.
@@ -614,7 +614,19 @@ Right.
 So then I first learned numbers, and then I learned text. I would read text, and the lines would flatten in a certain combination. And it wasn't. I can't equate it to adjectives and adverbs and you know all that all the structure of sentence. But certain concepts, when concepts came across the screen, I could relate to them in the boxes. Again, it was a very, very difficult thing to explain.
 
 [00:36:29] Art Bell:  
-No, but it's very intriguing because I can see how they would be leading you through a process, a mental process, to develop something that is latent or an ability that you had, but you know that makes sense.
+No, but it's very intriguing because I can see how they would be leading you through a process, a mental process,
+
+[00:36:38] Dan Sherman:  
+Mm-hmm.
+
+[00:36:40] Art Bell:  
+To develop something that is latent or an ability that they knew you had,
+
+[00:36:46] Dan Sherman:  
+Mm-hmm.
+
+[00:36:47] Art Bell:  
+But that, you know, that makes sense.
 
 [00:36:48] Dan Sherman:  
 I could sense every day. I can sense this flower unfolding, and I it was really of no power of my own. I mean, all I had to do was sit there and look at all this stuff and take it in, and the ability would grow and grow and grow and leapfrog on itself. And it got to the point where I really couldn't even I couldn't even control the growth of it. It was just exponential every day, and to the point where at the end I would look at videos. They would show me videos of like children playing in the schoolyard and beach scenes, and a lot of military scenes too, rockets going up and things like that, and time, I could intuitively manipulate the lines to describe what was going on.
@@ -932,7 +944,7 @@ You know, I test radios as a hobby. I should enter the weird people contest for 
 Well, it was directly related to the project. I, at the second base that I was receiving communications, I started to receive abduction data, what I thought to be abduction data, and it was pretty readily apparent to me. Now, obviously, I don't know what was going on to precipitate the abduction data. I don't know if it was actually happening or not, but I was being I was receiving stuff that that seemed like it was abduction data.
 
 [01:03:07] Art Bell:  
-Can you give us any sort of concept of how this came to you? In other words, were you getting details of when there would be an abduction, or when one had occurred, the results of one, what kind of
+Can you give us any sort of concept of how this came to you? In other words, were you getting details of when there would be an abduction, or when one had occurred, the results of one, what kind of info?
 
 [01:03:19] Dan Sherman:  
 Actually it was more in the results category.
@@ -1286,10 +1298,10 @@ Oh, I'm sorry, ma'am. Repeat that, please.
 I say this is a really good thing because I've been through this myself, and I that's what I was wanting to know because that I do have periods of time where it just turns off and I don't seem to get any kind of communication whatsoever, and makes you wonder and question what was going on. So I just wanted to let you know you're not the only one out there.
 
 [01:26:58] Dan Sherman:  
-Well, you know, I mentioned earlier there were perhaps thousands and even more so of people who were genetically managed for this particular procedure. Now the PPD aspect of it was during those years, so I was told. And actually, the experiment or the
+Well, you know, I mentioned earlier there were perhaps thousands and even more so of people who were genetically managed for this particular procedure. Now the PPD aspect of it was during those years, so I was told. And actually, the experiment or the experiment-
 
 [01:27:16] Art Bell:  
-Dan, what does PPD stand?
+Dan, what does PPD stand for?
 
 [01:27:18] Dan Sherman:  
 Oh, Project Preserve Destiny.

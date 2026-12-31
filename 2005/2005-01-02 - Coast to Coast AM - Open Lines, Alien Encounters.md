@@ -98,7 +98,7 @@ He didn't quite. He, you know, he believed me. He, because I've had other things
 Ah, okay, that's-
 
 [00:16:23] Caller 1 (Mary):  
-Thing inside of me.
+Thing inside of me. It was-
 
 [00:16:24] Art Bell:  
 That's what I wanted: benevolent and kind. So you felt all of that-that there wasn't any. I don't know.
@@ -454,8 +454,20 @@ Isn't that silly?
 [00:33:44] Art Bell:  
 We have four cats now.
 
-[00:33:45] Caller 3 (Sharon):  
-Anyway, that marmalade fellow is going to be really important.
+[00:33:48] Caller 3 (Sharon):  
+Anyway,
+
+[00:33:49] Art Bell:  
+We have-
+
+[00:33:49] Caller 3 (Sharon):  
+That marmalade fellow
+
+[00:33:50] Art Bell:  
+We have-
+
+[00:33:50] Caller 3 (Sharon):  
+Is going to be really important. Isn't that silly?
 
 [00:33:54] Art Bell:  
 And so it's a male, huh?
@@ -467,13 +479,25 @@ Yes.
 She's holding her fingers up in a cross. You know, not another one.
 
 [00:34:02] Caller 3 (Sharon):  
-Hey, I'm a cat person. I can relate. I keep doing these rescues, and I think my name is down on every rescue place in the city. You know, all these cat rescues keep going. Oh, but just one more.
+Hey, I'm a cat person. I can relate. I keep doing these rescues, and I think my name is down on every rescue place in the city.
+
+[00:34:10] Art Bell:  
+Ah.
+
+[00:34:11] Caller 3 (Sharon):  
+You know, all these cat rescues keep going. Oh, but just one more.
 
 [00:34:13] Art Bell:  
 There's nothing you can do. It's okay. Thank you.
 
 [00:34:18] Caller 3 (Sharon):  
-Yeah, and the other thing?
+Yeah.
+
+[00:34:19] Art Bell:  
+You know, I-
+
+[00:34:19] Caller 3 (Sharon):  
+And the other thing?
 
 [00:34:20] Art Bell:  
 More?
@@ -485,7 +509,13 @@ Yeah.
 It better be good.
 
 [00:34:23] Caller 3 (Sharon):  
-Well, I don't know, but it's weird. You know, I was reading the paper the other day. Except it wasn't really the paper.
+Well, I don't know, but it's weird. You know, I was reading the paper the other day.
+
+[00:34:27] Art Bell:  
+Yes.
+
+[00:34:27] Caller 3 (Sharon):  
+Except it wasn't really the paper.
 
 [00:34:29] Art Bell:  
 Yes.
@@ -1664,7 +1694,7 @@ You're immortal?
 Yes. It's a conspiracy that-
 
 [01:35:59] Art Bell:  
-Right, right, right. Tell us, tell me everything you can about being immortal. How does one become immortal? How's that for a question?
+All right, all right, all right. Tell us, tell me everything you can about being immortal. How does one become immortal? How's that for a question?
 
 [01:36:09] Caller 14 (Monty):  
 You're born into it.
@@ -2987,7 +3017,7 @@ Hello.
 Hello. Sound like you're in Switzerland or something.
 
 [02:45:02] Caller 28 (Monica):  
-One more second.
+Hold on one second.
 
 [02:45:03] Art Bell:  
 Get to the phone. Hurry.

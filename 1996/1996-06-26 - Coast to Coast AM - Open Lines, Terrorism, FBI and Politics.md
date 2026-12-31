@@ -925,7 +925,13 @@ I know. I think I know how to run for president now and win.
 How's that?
 
 [01:08:05] Art Bell:  
-You promise free money, free food, free homes, free education, a free life. Now, how's that? Well, somebody has to pay for it. That's oh, why think about that? Thank you for the call.
+You promise free money, free food, free homes, free education, a free life. Now, how's that?
+
+[01:08:16] Caller 14 (Ron):  
+Well, somebody's gotta pay for it.
+
+[01:08:16] Art Bell:  
+That sound- 's that sou- Oh, why think about that? Thank you for the call.
 
 [01:08:21] Caller 14 (Ron):  
 Okay,
@@ -1390,19 +1396,28 @@ No.
 Without warrant.
 
 [01:37:33] Art Bell:  
-No, that is not a law. The people who rent those places are required to sign something that allows them to do that.
+No, that is not a law. The people who rent those places are required to sign something that allows them to do that. You-
 
 [01:37:46] Caller 19 (Cindy):  
-Doesn't that against people's?
+But isn't that against people's, um-
 
 [01:37:48] Art Bell:  
-Well, that's in the courts. That's in the courts. But if it is a contractual civil precondition to your renting that place, then I guess it can be done.
+Well, that's in the courts.
+
+[01:37:49] Caller 19 (Cindy):  
+Rights?
+
+[01:37:49] Art Bell:  
+That's in the courts. But if it is a contractual civil precondition to your renting that place, then I guess it can be done.
 
 [01:38:00] Caller 19 (Cindy):  
 I guess.
 
+[01:38:01] Art Bell:  
+Mm-hmm.
+
 [01:38:01] Caller 19 (Cindy):  
-Hey, listen. I think Hillary, if she wants to talk to somebody that's dead, I think she had a call on Houdini. Maybe he could tell her how to get out of this mess.
+Hey, listen. I think Hillary, if she wants to talk to somebody that's dead, I think she ought to call on Houdini. Maybe he could tell her how to get out of this mess.
 
 [01:38:12] Art Bell:  
 Well, Houdini or Richard Nixon, I'm sure, could advise her on what not to do.
@@ -2248,13 +2263,13 @@ Thank you. I don't want anybody's left or right or anybody else. I don't want an
 I have my own views on religion and our Maker, and I don't want anybody else's jammed down my throat. Whose life is it anyway? Yes, it is mine. And if I choose to end it, then I'm going to do that, and it's damn well not anybody else's business. I just chose that particular example, so that you know stalks me out in some sort of libertarian slash conservative middle ground. That's where I am. That's me. First-time caller line, you're on the air.
 
 [02:22:08] Caller 31 (Rex):  
-Hello, hello. Let me turn down my radio.
+Oh, hello. Let me turn down my radio.
 
 [02:22:10] Art Bell:  
 Okay, good.
 
 [02:22:11] Caller 31 (Rex):  
-Okay, let me turn it off. My name is Rex, and I'm from San Diego, California.
+Okay, let me turn it off. My name is Rex, and I'm from San Diego, California, Normal Heights.
 
 [02:22:16] Art Bell:  
 Hi, Rex. Glad to have you.
@@ -2859,7 +2874,10 @@ Rittmeister Gerhard, the magical nature worshipper.
 Oh my God!
 
 [02:45:57] Caller 41 (Rittmeister Gerhard):  
-Hey, what a way to end a show.
+Hey.
+
+[02:45:57] Art Bell:  
+What a way to end a show.
 
 [02:45:59] Caller 41 (Rittmeister Gerhard):  
 Well, from California, which is going to be proud to have the honor to be the millstone around Bill Clinton's liberal extremist...
@@ -2877,7 +2895,13 @@ How come that is? Wait a minute, hey, hey, Rittmeister.
 Good night, America.
 
 [02:46:13] Art Bell:  
-Rittmeister, Rittmeister, hold it. It's not time. Hold your good night. That isn't what the polls say. Clinton's leading in California. Last poll I saw.
+Rittmeister, Rittmeister, hold it. It's not time.
+
+[02:46:15] Caller 41 (Rittmeister Gerhard):  
+Oh.
+
+[02:46:15] Art Bell:  
+Hold your good night. That isn't what the polls say. Clinton's leading in California. Last poll I saw.
 
 [02:46:20] Caller 41 (Rittmeister Gerhard):  
 Well, wait till the polls say in five months. Okay.

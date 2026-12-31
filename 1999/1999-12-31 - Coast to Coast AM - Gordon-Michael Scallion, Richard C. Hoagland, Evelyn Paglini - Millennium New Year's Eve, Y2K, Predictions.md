@@ -1741,10 +1741,10 @@ You don't?
 No.
 
 [02:49:28] Caller 6:  
-He says he doesn't know you.
+He says he doesn't know you. Okay, that's all I wanted to know.
 
-[02:49:30] Art Bell:  
-Okay, that was it, huh?
+[02:49:33] Art Bell:  
+That was it, huh?
 
 [02:49:33] Caller 6:  
 Well, pretty much.
@@ -2587,13 +2587,25 @@ Yeah.
 Doesn't it strike you strange? There goes the ball I see on CNN hitting the Discover card again. Doesn't it strike you as strange that the Pentagon would be the one reporting problems?
 
 [03:30:20] Caller 13:  
-Oh, it does. It seems a little strange, but I guess I think they just said it was some type of communication problems. I think that they said it was. They said temporary communication.
+Oh, it does. It seems a little strange, but I guess I think they just said it was some type of communication problems. I think that they said it was. They said temporary communication problems.
 
 [03:30:29] Art Bell:  
-Yeah, but what kind of problems, Michael? Boris, Boris, are you there? Boris, Boris, what is it? Boris, what is it?
+Yeah, well, what kind of problem, like... Boris, Boris, are you there? Boris, Boris, what is it?
+
+[03:30:34] Caller 13:  
+Who knows? Anything.
+
+[03:30:35] Art Bell:  
+Boris, what is it?
 
 [03:30:36] Caller 13:  
-It could be anything. It could be anything. But I just wanted to tell you, I've been a big fan. I've been listening via the internet for a couple of months now, keep up the good work. I just love your show.
+It could be anything.
+
+[03:30:38] Art Bell:  
+Yeah.
+
+[03:30:39] Caller 13:  
+It could be anything. But I just wanted to tell you, I've been a big fan. I've been listening via the internet for a couple of months now, keep up the good work. I just love your show.
 
 [03:30:47] Art Bell:  
 All right, my friend. Thank you.
@@ -2635,10 +2647,16 @@ No, they said it was just an equipment problem.
 Do you personally believe that?
 
 [03:31:41] Caller 14 (Mitch):  
-No, no, no. But the power has come back on, so they fixed whatever it...
+No.
+
+[03:31:42] Art Bell:  
+No?
+
+[03:31:43] Caller 14 (Mitch):  
+No. But the power has come back on, so they fixed whatever it was, whatever was...
 
 [03:31:45] Art Bell:  
-Whatever whatever it was. They either worked around it or whatever. I wonder how many other areas of the country had sort of failures like that.
+Whatever it was. They either worked around it or whatever. I wonder how many other areas of the country had sort of failures like that.
 
 [03:31:54] Caller 14 (Mitch):  
 I don't know, but they got it back on. It was on for about an hour, then it went off for a couple minutes, and then they got it back on again.
@@ -7326,16 +7344,34 @@ Yeah, I just turned it off. I'm in. My name's Sean. I'm in Delaware.
 Yes, sir.
 
 [06:09:20] Caller 56 (Sean):  
-And I'm also a ham operator. When Scallion was on, talking about the sunspots?
+And I'm also a ham operator. When Scallion was on...
+
+[06:09:26] Art Bell:  
+Yes.
+
+[06:09:26] Caller 56 (Sean):  
+Talking about the sunspots?
 
 [06:09:30] Art Bell:  
-Yeah, he was right. By the way, there is a storm going on right now.
+Yeah, he was right, by the way.
 
-[06:09:37] Caller 56 (Sean):  
-Yeah. Well, when the sunspots increase, doesn't radio waves propagation increase?
+[06:09:32] Caller 56 (Sean):  
+Uh-huh.
+
+[06:09:32] Art Bell:  
+There is a storm going on right now.
+
+[06:09:36] Caller 56 (Sean):  
+Mm-hmm. Yeah. But I was- But when the sunspots increase, doesn't radio waves propagation increase?
 
 [06:09:44] Art Bell:  
-Yes, as a general rule, as the number of sunspots increase, propagation gets better and better on the short wave bands. Yes.
+Yes, as a general rule,
+
+[06:09:46] Caller 56 (Sean):  
+Uh-huh.
+
+[06:09:46] Art Bell:  
+As the number of sunspots increase, propagation gets better and better on the short wave bands. Yes.
 
 [06:09:53] Caller 56 (Sean):  
 Mm-hmm.

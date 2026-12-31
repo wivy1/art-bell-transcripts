@@ -198,13 +198,10 @@ How do you stop yourself from getting up and screaming bloody murder and running
 [00:31:09] Caller 2 (Mary Ann):  
 I was so scared. I well, I just laid there, and many times I would say to it, "You stay on your side, and I'll stay on mine."
 
-[00:31:16] Art Bell:  
-Really?
-
 [00:31:20] Art Bell:  
-And that worked.
+Really? And that worked?
 
-[00:31:20] Caller 2 (Mary Ann):  
+[00:31:23] Caller 2 (Mary Ann):  
 Well, many times it would. My sister also had the same thing happen when she would stay in the back room, and she said something to grab her and get into bed. And I said, "Yes, it happens to me too."
 
 [00:31:34] Art Bell:  
@@ -477,8 +474,11 @@ We ran back to the house, and that was the last we went up onto that that area. 
 [00:43:46] Art Bell:  
 That's one hell of a story.
 
-[00:43:48] Art Bell:  
-And that's really a true story?
+[00:43:48] Caller 3 (Corey):  
+And, uh-
+
+[00:43:49] Art Bell:  
+That's really a true story?
 
 [00:43:50] Caller 3 (Corey):  
 Yes, sir. It is. It is. We told my dad about it, and he said he had heard about the Civil War deal going on around there and stuff like that. But you know, he didn't. He wasn't for sure exactly what all happened there, and he tended to believe us a little bit too. So,
@@ -565,10 +565,16 @@ Oh, many years.
 What do you think? What do you, what do you think?
 
 [00:49:00] Caller 4 (Letty):  
-To be honest, I don't know. I do not know. My mother and I, obviously, years later, we've talked about this, and there were several weird occurrences around that. At the same time that I woke up with a start, she woke with a start, and she was maybe 15 miles away, and you know, just feeling kind of sick to her stomach, knowing something was wrong. All right, you know,
+To be honest, I don't know. I do not know. My mother and I, obviously, years later, we've talked about this, and there were several weird occurrences around that. At the same time that I woke up with a start, she woke with a start, and she was maybe 15 miles away, and you know, just feeling kind of sick to her stomach, knowing something was wrong.
 
-[00:49:19] Art Bell:  
-I, as I'm trying to consider the prospect of spirits beyond life, I absolutely understand that a human mind, mind-we have very complex minds-and it may well be that when somebody close to you dies, there's a blast of energy that-and-and because we hear all these stories of people who literally feel it when somebody close to them dies, or know it in some way. But when you add the dimension of a phone ringing and somebody telling you that your father has been shot and is dead,
+[00:49:18] Art Bell:  
+All right, you know, I, as I'm trying to consider the prospect of spirits beyond life,
+
+[00:49:25] Caller 4 (Letty):  
+Mm-hmm.
+
+[00:49:26] Art Bell:  
+I absolutely understand that a human mind, mind-we have very complex minds-and it may well be that when somebody close to you dies, there's a blast of energy that-and-and because we hear all these stories of people who literally feel it when somebody close to them dies, or know it in some way. But when you add the dimension of a phone ringing and somebody telling you that your father has been shot and is dead,
 
 [00:49:56] Caller 4 (Letty):  
 Right?
@@ -833,11 +839,23 @@ Under the couch?
 [00:59:08] Caller 6 (Tony):  
 Under the couch.
 
-[00:59:09] Art Bell:  
-A human foot, not not a boot, not a not a
+[00:59:10] Art Bell:  
+A human foot, not a boot, not a- not a shoe, a-
 
 [00:59:12] Caller 6 (Tony):  
-Not a shoe, a naked foot, a naked. I touched. I touched. I felt the instep, and up to the ankle, and I looked, and whatever this thing, I mean, it was absolutely there. It was. I felt it.
+No. A naked foot.
+
+[00:59:14] Art Bell:  
+A naked f-
+
+[00:59:15] Caller 6 (Tony):  
+I touched.
+
+[00:59:15] Art Bell:  
+Oh.
+
+[00:59:16] Caller 6 (Tony):  
+I touched. I felt the instep, and up to the ankle, and I looked, and whatever this thing, I mean, it was absolutely there. It was. I felt it.
 
 [00:59:32] Art Bell:  
 A foot under the couch.
@@ -1151,8 +1169,11 @@ Okay, we don't have a lot of time here.
 [01:08:59] Caller 8:  
 Okay, we're walked across street to the outhouse and we turned around and looked back. There were I don't know there were two people in the house moving around. I couldn't tell what they were doing.
 
+[01:09:08] Art Bell:  
+Uh-huh.
+
 [01:09:08] Caller 8:  
-Huh. But needless to say, we took care of our business and we left. We never we didn't go back that night. And shortly after that, I left there.
+But needless to say, we took care of our business and we left. We never we didn't go back that night. And shortly after that, I left there.
 
 [01:09:15] Art Bell:  
 Two people in the house.
@@ -1453,11 +1474,8 @@ What?
 [01:20:23] Caller 10:  
 The Grim Reaper. The only thing I could think of. I used to laugh when people tell me about the Grim Reaper and.
 
-[01:20:28] Caller 10:  
-Ho
-
 [01:20:28] Art Bell:  
-Ho ho! Well then, ho ho ho! Indeed, the Grim Reaper, no face. You you know what that would mean to me if I was you?
+Ho ho ho! Well then, ho ho ho! Indeed, the Grim Reaper, no face. You you know what that would mean to me if I was you?
 
 [01:20:37] Caller 10:  
 I don't know.
@@ -1845,8 +1863,11 @@ Yeah.
 [01:37:50] Caller 14:  
 And so I said, "you can't even. I just need numbers." He says, "I never was very good with numbers." Okay, so I think okay, I'm not going to make fun of somebody if they aren't good with numbers. Maybe he's got dyslexia and he doesn't want to embarrass himself.
 
+[01:38:05] Art Bell:  
+Uh-huh.
+
 [01:38:06] Caller 14:  
-Huh. So I said, okay. Could you just come to the door and and? I mean, he told me a bunch of stuff about his family, and he only talked for quite a while because it was cold out there, and I waited till I got warm. And I said, "Can you just like take me to the door? Because I can't remember where it is now. We've wandered around in here so long. Could you just tell me what you see across the street? Maybe I could figure out where I am."
+So I said, okay. Could you just come to the door and and? I mean, he told me a bunch of stuff about his family, and he only talked for quite a while because it was cold out there, and I waited till I got warm. And I said, "Can you just like take me to the door? Because I can't remember where it is now. We've wandered around in here so long. Could you just tell me what you see across the street? Maybe I could figure out where I am."
 
 [01:38:27] Art Bell:  
 Right. Sure.
@@ -1870,10 +1891,10 @@ I find that, and I say, "Oh, you know, we used to have these on our van uniforms
 Oh, man!
 
 [01:39:25] Caller 14:  
-And we get to the door, and he opens it for me, and he tells me what's across the street. And I say, "Well, I really appreciate your help, and and I'll I'll see I'll see you later, maybe sometime when I'm not quite so sleepy or whatever I am." And he says, "The pleasure was all mine." And then the door shuts, and then all the kids are trying to play hooky for school. Ooh, you went in there, and I said, "Yeah." And I touched all the dead bodies, and I started reaching out to them, and then I could follow them to school because they were scared out of there. Little minds that I was going to touch them after I touched those dead bodies. So I got there, but later I just thought that had to be a ghost, and I went back to the place and I asked him. He told me his name was Bartholomew Higginbotham, and so I went back and I said, "I came to talk to Bartholomew Higginbotham," and they, "Oh, nobody works here like that. We don't know who that is." So it had to be a ghost, and they didn't open the door that early in the morning unless they were asked to. They said, "
+And we get to the door, and he opens it for me, and he tells me what's across the street. And I say, "Well, I really appreciate your help, and and I'll I'll see I'll see you later, maybe sometime when I'm not quite so sleepy or whatever I am." And he says, "The pleasure was all mine." And then the door shuts, and then all the kids are trying to play hooky for school. Ooh, you went in there, and I said, "Yeah." And I touched all the dead bodies, and I started reaching out to them, and then I could follow them to school because they were scared out of there. Little minds that I was going to touch them after I touched those dead bodies. So I got there, but later I just thought that had to be a ghost, and I went back to the place and I asked him. He told me his name was Bartholomew Higginbotham, and so I went back and I said, "I came to talk to Bartholomew Higginbotham," and they, "Oh, nobody works here like that. We don't know who that is." So it had to be a ghost, and they didn't open the door that early in the morning unless they were asked to, they said.
 
-[01:40:21] Art Bell:  
-Do you swear this is all?"
+[01:40:22] Art Bell:  
+Do you swear this is all-
 
 [01:40:23] Caller 14:  
 I swear, I swear. You, I've got friends you can. I swear, I swear on the Bible. I, fact, I couldn't remember his name, and I wanted to remember his name to come and tell you the story. And he told me his name. But I like to talk to spirits.
@@ -2077,7 +2098,13 @@ I actually started calling it visitor and marking its responses. But over the co
 Yes,
 
 [01:45:23] Caller 16:  
-There were select sentences throughout that entire thing that made a lot of sense. Well, a lot of sense. Well, here,
+There were select sentences throughout that entire thing that made-
+
+[01:45:28] Art Bell:  
+A lot of sense?
+
+[01:45:29] Caller 16:  
+Well, a lot of sense. Well, here,
 
 [01:45:33] Art Bell:  
 He's got one.
@@ -2088,8 +2115,11 @@ It says, "Okay, here, here's an eerie one. Ante Christ on the road to or from Bo
 [01:45:48] Art Bell:  
 Oh God, that's impossible. I mean, that's just impossible.
 
-[01:45:54] Art Bell:  
-Read it again.
+[01:45:55] Caller 16:  
+Mm-hmm.
+
+[01:45:55] Art Bell:  
+Are you- Read it again.
 
 [01:45:56] Caller 16:  
 Okay. Antichrist on the road to or from your home. Boom, boom. Then it says, "Dig deep holes to hide your spirit."

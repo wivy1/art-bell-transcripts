@@ -148,10 +148,22 @@ And I think I will- I, I like the letters more even than phone calls, one way or
 Great, Linda. Good report. I appreciate it. I'm glad to hear the Vasquez story again, and I'd love to know any follow-up to that.
 
 [00:17:13] Linda Moulton Howe:  
-Next, I'm going to keep on going and have a great show with Katharina.
+I-
+
+[00:17:13] Art Bell:  
+Nex-
+
+[00:17:13] Linda Moulton Howe:  
+Yep, I'm going to keep on going and have a great show with Katharina.
 
 [00:17:18] Art Bell:  
-Okay, thank you, and we'll talk to you next week from Philadelphia again.
+Okay, thank you, and we'll talk to you next week from-
+
+[00:17:21] Linda Moulton Howe:  
+Bye, Art.
+
+[00:17:21] Art Bell:  
+From Philadelphia again?
 
 [00:17:23] Linda Moulton Howe:  
 Next Sunday I will be in Colorado. More mutilations in the South, and we're having meetings with law enforcement and some others, trying to help improve the quality of investigation. The beat goes on out there, and there have been many reports of strange lights, also.
@@ -372,13 +384,13 @@ Specifically, that did what? What were your memories?
 [00:32:47] Katharina Wilson:  
 Well, yeah, the memories were of flying, seeing the road below me and flying through the air, floating, not having any clothes on and floating, and having a telepathic voice inside my head, somebody communicating a very important message to me that I was not able to remember, but I knew that it was more important than anything in my life.
 
-Having, seeing a like a hybrid, what I call a hybrid type being, look, wearing a white lab coat, telling me that after this little mark on my arm, he'll- that I'd have a little hole there.
+Having, seeing a like a hybrid, what I call a hybrid type being, look, wearing a white lab coat, telling me that after this little mark on my arm healed, that I'd have a little hole there.
 
 [00:33:23] Art Bell:  
 All right, Katharina,
 
 [00:33:24] Katharina Wilson:  
-Things like that, just unusual people telling you things that really happen. You know, you'd wake up and they say this is going to happen. You wake up with this scoop mark scar, and there it is.
+And, you know, things like that, just unusual people telling you things that really happen. You know, you'd wake up and they say this is going to happen. You wake up with this scoop mark scar, and there it is.
 
 [00:33:34] Art Bell:  
 Scoop mark. All right, Katharina, I want to find out more about that. Hold on, just one moment. We'll be right back to you. My guest is Katharina Wilson, and her book is The Alien Jigsaw. The most important.
@@ -387,7 +399,10 @@ Scoop mark. All right, Katharina, I want to find out more about that. Hold on, j
 Yes.
 
 [00:33:48] Art Bell:  
-On your right arm.
+On your-
+
+[00:33:50] Katharina Wilson:  
+Right arm.
 
 [00:33:51] Art Bell:  
 And it, well, just missing skin, or you know.
@@ -750,10 +765,22 @@ Hi.
 Are you ready for a few questions?
 
 [01:03:20] Katharina Wilson:  
-Well, I thought I was going to have some missing time, so if I'm not here- Now yes, of course, I'm ready for the phone.
+Well, I thought I was going to have some missing time, so-
+
+[01:03:24] Art Bell:  
+Yes.
+
+[01:03:24] Katharina Wilson:  
+If I'm not here now- Yes, of course, I'm ready for the phone.
 
 [01:03:27] Art Bell:  
-All right, we'll get to missing time in a moment. Let's get to the phone calls on the toll-free line. You're on the air with Katharina Wilson.
+All right, we'll get to missing time in a moment. Let's get-
+
+[01:03:30] Katharina Wilson:  
+Sure.
+
+[01:03:30] Art Bell:  
+To the phone calls on the toll-free line. You're on the air with Katharina Wilson.
 
 [01:03:34] Caller 1:  
 Hi. I just had a question for you.
@@ -827,6 +854,9 @@ All right, thank you. Katharina, what about that?
 Oh yeah, I'd like to comment on that. That is a theory that is has been stated within the UFO community. I actually know an abductee here in Portland who has had experiences. Now, when I say when I mention an abductee, I know the person. I've known them for a while. It's not just somebody I talked to once or twice. I know them as a friend, and so I feel confident relaying this information.
 
 She has had experiences during which she has seen, for example, seen the life force leave a child and go into another body, and she has been asked or encouraged to practice leaving her body to move into a new body that will be waiting for her when the time is right, and and she's told that when it is time for you to do this, you will know, and you will know how how to move from your old body into your new body.
+
+[01:06:13] Art Bell:  
+Hmm.
 
 [01:06:13] Katharina Wilson:  
 And this to me kind of you know, and and infers or implies that maybe there is maybe something will be happening during our lifetime that we will be leaving these bodies and moving into other bodies. I mean, it's not just this one person. I've heard this from other people, but I'm relaying her information because I know her as a person, and I know that she's a good, honest individual, and she's also an abductee, and she's worked with a clinical psychologist.
@@ -1438,10 +1468,34 @@ Hi.
 [01:39:56] Caller 8 (Patty):  
 Hi. Gosh, of all the guests that I've heard, nothing personal, young lady, but you're you're listening to you gives gives me a very uneasy feeling, and I will I would just like to bring up the point about free will. I think as human beings, our most precious gift is the gift of free will, and it seems like the alien influence and encounters are taking away this precious gift. It gives me an uneasy feeling.
 
-There was a Twilight Zone episode about 20 years ago in which the aliens landed on Earth, and there was a wonderful- oh, you know. Of course, there are some people that reacted violently, but most people were very accepting, and they said, "Well, well, we're here to serve man. We're here to serve man." And at the very end of the hour episode, the- they left behind a book. Oh, the cookbook! Right? No one could translate it. One man did, and everyone had left, and it turned out to be a cookbook. And I can't get that image out of my mind. Serve-
+There was a Twilight Zone episode about 20 years ago in which the aliens landed on Earth, and there was a wonderful- oh, you know. Of course, there are some people that reacted violently, but most people were very accepting, and they said, "Well, well, we're here to serve man. We're here to serve man." And at the very end of the hour episode, the- they left behind a book, and no one could-
+
+[01:40:43] Katharina Wilson:  
+Oh, the cookbook.
+
+[01:40:45] Caller 8 (Patty):  
+Right!
+
+[01:40:45] Katharina Wilson:  
+Yeah, the cookbook on how to serve-
+
+[01:40:45] Caller 8 (Patty):  
+No one could translate it. One man did, and everyone had left-
+
+[01:40:48] Katharina Wilson:  
+Yeah.
+
+[01:40:48] Caller 8 (Patty):  
+And it turned out to be a cookbook.
+
+[01:40:50] Katharina Wilson:  
+Cookbook.
+
+[01:40:50] Caller 8 (Patty):  
+And I can't get that image out of my mind.
 
 [01:40:53] Katharina Wilson:  
-Humans, yeah,
+How to serve humans, yeah.
 
 [01:40:54] Caller 8 (Patty):  
 Yeah. Boy, the only other comment I'd like you to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
@@ -1783,13 +1837,13 @@ Yeah.
 All right. Well, I very much have enjoyed having you here, Katharina. You've been a very unusual and different kind of interview as a as an abductee. You have a very different attitude. Has anybody ever told you that?
 
 [02:01:45] Katharina Wilson:  
-I am told that most often. I- after I present lectures and things, and I get a lot of mail. A lot of people actually just just about. Well, everybody's always complimentary. They like my presentation. They appreciate the fact that I haven't tried to scare them, that I am, you know, I try to remain neutral. But you know, of course, tonight we heard a little some other attitude.
+I am told that most often. I- after I present lectures and things, and I get a lot of mail. A lot of people actually just just about. Well, everybody's always complimentary. They like my presentation. They appreciate the fact that I haven't tried to scare them, that I am, you know, I try to remain neutral. But you know, of course, tonight we heard a little- some other attitudes.
 
 [02:02:11] Art Bell:  
-No, it isn't interesting.
+No, it is an interesting-
 
 [02:02:12] Katharina Wilson:  
-Surprised me, but-
+Which kind of surprised me, but-
 
 [02:02:13] Art Bell:  
 No, I think it's a very interesting and different sort of perspective to hear you.

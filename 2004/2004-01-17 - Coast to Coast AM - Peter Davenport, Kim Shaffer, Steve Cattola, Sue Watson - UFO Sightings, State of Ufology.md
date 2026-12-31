@@ -702,7 +702,13 @@ Uh-huh.
 No sound.
 
 [00:55:36] Sue Watson:  
-No sound. That's what was most fascinating,
+No sound.
+
+[00:55:38] Art Bell:  
+Well, you see-
+
+[00:55:38] Sue Watson:  
+That's what was most fascinating.
 
 [00:55:39] Art Bell:  
 Right. So then, either we have to have a lighter-than-air vehicle, or we have to have something which is evading normal gravity.

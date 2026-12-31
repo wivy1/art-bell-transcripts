@@ -565,7 +565,7 @@ Ah, correct. Yes, yes, he was.
 Yeah, yeah. I was kind of thinking. I was wondering if he was just kind of maybe doing an extra credit assignment or something like that. I remember he was.
 
 [00:39:51] Art Bell:  
-I always imagined that to be possible, but the man has been on the run in fear of his life, and his career is destroyed. His family life is destroyed. That's an awful lot to go through for an assignment.
+You've got to always imagine that to be possible, but the man has been on the run in fear of his life, and his career is destroyed. His family life is destroyed. That's an awful lot to go through for an assignment.
 
 [00:40:05] Caller 4 (Wade):  
 Has any of that been verified at all?
@@ -3510,7 +3510,13 @@ I'll bet.
 There's one biography, Tesla: Man Out of Time, and there's another one. It's in that I found that information some place. I can't remember where offhand, but I mean I have all that information, but I.
 
 [03:41:49] Art Bell:  
-All right, look. I want to be able to give you your address. Obviously, your book Silent Invasion is available on `amazon.com`. We've got a link to that. Okay. That's one way to get it. The other is to go to a bookstore and order it. Silent Invasion by Dr. Ellen Crystall.
+All right, look. I want to be able to give you your address. Obviously, your book Silent Invasion is available on `amazon.com`. We've got a link to that.
+
+[03:41:59] Ellen Crystall:  
+Okay.
+
+[03:41:59] Art Bell:  
+That's one way to get it. The other is to go to a bookstore and order it. Silent Invasion by Dr. Ellen Crystall.
 
 [03:42:06] Ellen Crystall:  
 St. Martin's Press.
@@ -3567,7 +3573,7 @@ Yeah, I write back to everybody. Some, it may take time if I get a lot of letter
 They want a real alien.
 
 [03:43:51] Ellen Crystall:  
-They yeah, before they'll publish another book on.
+They yeah, before they'll publish another book on UFOs.
 
 [03:43:53] Art Bell:  
 I want a real alien.
@@ -4403,7 +4409,7 @@ Yep.
 Well, give it a try. I mean, there's lawyers out there; they'll take anything.
 
 [04:30:50] Caller 21 (Jim):  
-Well, you know what I mean. It's just the same idea, you know, how they're suing the manufacturers for making the.
+Well, you know what I mean. It's just the same idea, you know, how they're suing the manufacturers for making the gun-
 
 [04:30:55] Art Bell:  
 No, no, I fully understand. Go ahead and do it, and when little Mac is about three years old, why, he'll never have a problem. He's fixed for life.

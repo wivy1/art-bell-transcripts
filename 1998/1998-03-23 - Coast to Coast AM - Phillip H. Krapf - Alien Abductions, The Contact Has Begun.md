@@ -44,13 +44,19 @@ Well, newspapermen generally don't have very long lifespans, and they figure tha
 They made you an offer you couldn't refuse.
 
 [00:11:48] Phillip H. Krapf:  
-Yeah, right. I didn't want to refuse.
+Yeah, right. And I didn't want to refuse, actually.
 
 [00:11:50] Art Bell:  
-Actually, it's much that way. By the way, I think in broadcasting as well, people are. I mean, look at me I've got it sitting right here I admit it coffee cigarettes deadlines show times blah blah blah
+It's much that way. By the way, I think in broadcasting as well, people are. I mean, look at me I've got it sitting right here I admit it coffee, cigarettes.
+
+[00:12:03] Phillip H. Krapf:  
+Right.
+
+[00:12:04] Art Bell:  
+Deadlines, show times, blah blah blah.
 
 [00:12:07] Phillip H. Krapf:  
-Right
+Right.
 
 [00:12:08] Art Bell:  
 We tend to be type A's and burn quickly and have short lives.
@@ -1604,7 +1610,13 @@ And that they basically believe in God, and they, from what I understand, they k
 Has it changed your own belief?
 
 [01:36:26] Phillip H. Krapf:  
-Yes, it has changed my belief. I have not gone out and started going to church, nor become a religious zealot or anything like that. But they, I take the way I understand earthly religions, and I have no background in religion whatsoever. The belief is based upon faith, and faith is basically a belief in something that, for which there is no evidence or that can't be proven.
+Yes, it has changed my belief. I have not gone out and started going to church, nor become a religious zealot or anything like that.
+
+[01:36:35] Art Bell:  
+All right.
+
+[01:36:35] Phillip H. Krapf:  
+But they, I take the way I understand earthly religions, and I have no background in religion whatsoever. The belief is based upon faith, and faith is basically a belief in something that, for which there is no evidence or that can't be proven.
 
 [01:36:56] Art Bell:  
 That's right.
@@ -1697,9 +1709,9 @@ No hospital gown, nothing.
 Nothing.
 
 [01:42:11] Art Bell:  
-All right. East of the Rockies. You're on the air with Phillip H. Krapf.
+All right. East of the Rockies. You're on the air with Phillip H. Krapf. Hi.
 
-[01:42:15] Caller 3:  
+[01:42:16] Caller 3:  
 Hi, Art. It's an honor. I'm calling from Michigan.
 
 [01:42:19] Art Bell:  

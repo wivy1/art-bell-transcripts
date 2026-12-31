@@ -68,16 +68,22 @@ Okay. And they said they were absolutely. These young men were astonished to see
 They saw this ball of light glowing in the ground, and he create what they told me. This ball of light created these light beams to the ground, but no crop was formed. Was formed. Nothing was happened on the ground. Only this light beam, and he did two pictures. He gave me only one, but I saw this picture on his phone, and it's impossible to make a fake with phone. I can tell you. So for me, it's an original witness.
 
 [00:15:15] Linda Moulton Howe (recording):  
-Yes, and there certainly have been a lot of descriptions around the world of people seeing spheres of light that have extended beams out from spheres to other spheres or down to the ground like this photograph. And then that next morning in Montegranaro, there are
+Yes, and there certainly have been a lot of descriptions around the world of people seeing spheres of light that have extended beams out from spheres to other spheres or down to the ground like this photograph. And then that next morning in Montegranaro, there are the three-
 
 [00:15:31] Adriano Forgione (recording):  
-The three. We found the formation. Yeah, three circles.
+We found the formation. Yeah, the formation.
+
+[00:15:33] Linda Moulton Howe (recording):  
+Three circles.
+
+[00:15:34] Adriano Forgione (recording):  
+Yeah.
 
 [00:15:35] Linda Moulton Howe (recording):  
-And then that night in Montegranaro, that night of June 8. June
+And then that night in Montegran-, that night of June 8-
 
 [00:15:39] Adriano Forgione (recording):  
-8, there was sightings of the some blue and white balls of light in the sky. There was a scramble for military jets, and in the morning of nine of June, there was a crop, a single circle in a crop field in Potenza Picena.
+June 8, there was sightings of the some blue and white balls of light in the sky. There was a scramble for military jets, and in the morning of nine of June, there was a crop, a single circle in a crop field in Potenza Picena.
 
 [00:15:59] Linda Moulton Howe (recording):  
 And that Potenza Picena circle was in the area where people had seen those blue and white lights, and the jet was scrambled.
@@ -694,6 +700,9 @@ Well, somewhere along the line here, you changed something or did something that
 [01:01:27] John Hutchison:  
 Well, mostly it's environmental, such as humidity. will affect electrostatics, and the Tesla mechanisms itself. Because this is all open air stuff, and it's not in a clean room or anything like that. So any kind of environmental changes, like humidity or heat, will cause a problem. So I'm always, I'm basically what I'm doing is mostly adjusting the equipment while the others are taking photographs or filming.
 
+[01:01:55] Art Bell:  
+Mm-hmm.
+
 [01:01:57] John Hutchison:  
 So I rarely see the effects myself, but the other people do, and then they give me copies of what they've seen and the metal samples and that too.
 
@@ -977,7 +986,10 @@ And basically he was showing video footage of my experiments too, Nick, which he
 And what do they, you know, just paraphrasing, say about you in that part of the book?
 
 [01:16:18] John Hutchison:  
-Oh, it's quite a lengthy section with photographs. They go into all the mysteries and mystiques, yeah, and all that neat stuff about yours truly that I didn't know about. And you know I'm reading this stuff, and Nick Cook's an excellent writer and journalist. He works for *Jane's Defence Weekly* as the chief aviation editor, and I'm sort of rolling on the floor laughing because I didn't know these things happened that he found out about and was writing about. So I thought, okay, if they have the technology in that, according to what was on TLC, you know, I should get a little bit of recognition for it, maybe.
+Oh, it's quite a lengthy section with photographs. They go into all the mysteries and mystiques, yeah, and all that neat stuff about yours truly that I didn't know about. And you know I'm reading this stuff, and Nick Cook's an excellent writer and journalist. He works for *Jane's Defence Weekly* as the chief aviation editor, and I'm sort of rolling on the floor laughing because I didn't know these things happened that he found out about and was writing about. So I thought, okay, if they have the technology in that, according to what was on TLC, you know, I should get a little bit of recognition for it, maybe?
+
+[01:16:58] Art Bell:  
+Mm-hmm.
 
 [01:16:59] John Hutchison:  
 You would think so, but you know, I then my mind jumps back to 1993 when my sponsor there, Alex Pezarro, said that basically we felt that we let the government's too close to the project, and they just took off with it because prior to that, we were expecting $35 million to R&D at a functional level. Of course, I walked away from the contract, but
@@ -2759,14 +2771,18 @@ I don't think so.
 Really.
 
 [02:28:04] John Hutchison:  
-Madman Mark? Is this a no? Okay, I'm all ears. Sorry.
+Madman Marc- Is this a- No. Okay, I'm all ears, Art.
 
 [02:28:08] Art Bell:  
 Really? You haven't heard the story of Madman Marcum?
 
 [02:28:12] John Hutchison:  
-I don't think so.
+Don't think so.
 
+[02:28:13] Art Bell:  
+Okay.
+
+[02:28:13] John Hutchison:  
 Is this about time travel?
 
 [02:28:15] Art Bell:  
@@ -3070,7 +3086,13 @@ Oh yeah. I mean, here in Arizona, I'm sorry, I'm in Phoenix, Arizona.
 And so you know that they're using a device to keep people that that that radiates heat. Is that or microwaves, or what?
 
 [02:45:46] Caller 9:  
-Yeah, it's a device that sends out a low-frequency microwave that creates a heat wave on the surface of the skin, and makes it very uncomfortable to be exposed to it. It made all the papers down here. Okay, well, no,
+Yeah, it's a device that sends out a low-frequency microwave that creates a heat wave on the surface of the skin, and makes it very uncomfortable to be exposed to it. It made all the papers down here.
+
+[02:45:56] Art Bell:  
+Okay, well, no, I'm-
+
+[02:45:56] Caller 9:  
+I thought it was national.
 
 [02:45:57] Art Bell:  
 I'm not doubting you. I just hadn't heard it. That's all. It's very interesting. And so, from that, you're saying what?

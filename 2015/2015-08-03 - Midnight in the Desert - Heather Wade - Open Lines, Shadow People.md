@@ -1009,13 +1009,25 @@ Actually, yes, they are. Sorry, as soon as you want to make a call, they want to
 I bet it was. What would you, if you had to guess about what it, what was that? An entity, a ghost, a shadow person?
 
 [01:11:11] Caller 10 (Michelle):  
-It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole lot of squiggles, like somebody had been drawing with red Texta or red pen on my stomach. Now I'm a black girl, and so but it was very, very bright.
+It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole lot of squiggles, like somebody had been drawing with red Texta
+
+[01:11:47] Art Bell:  
+Yes.
+
+[01:11:47] Caller 10 (Michelle):  
+Or red pen on my stomach. Now I'm a black girl, and so but it was very, very bright.
 
 [01:11:54] Art Bell:  
 Wow.
 
 [01:11:54] Caller 10 (Michelle):  
-And I thought it was my boyfriend, so I went got out of the shower, went and said woke him up, and I said, "What were you doing in the middle of the night drawing on my stomach?" I was very angry, and he said, "Don't be ridiculous. I did nothing of the kind." But what was most peculiar was that I, all my life, I had an outie belly button, very predominantly out, and that from that moment on, he said, "What happened to your belly button?" It was gone.
+And I thought it was my boyfriend, so I went got out of the shower, went and said woke him up, and I said, "What were you doing in the middle of the night drawing on my stomach?"
+
+[01:12:04] Art Bell:  
+Right.
+
+[01:12:04] Caller 10 (Michelle):  
+I was very angry, and he said, "Don't be ridiculous. I did nothing of the kind." But what was most peculiar was that I, all my life, I had an outie belly button, very predominantly out, and that from that moment on, he said, "What happened to your belly button?" It was gone.
 
 [01:12:22] Art Bell:  
 Wow, a positive experience,
@@ -1568,7 +1580,7 @@ And I was working late at night one night, and I was standing across the room lo
 Wow!
 
 [01:40:52] Caller 19 (Plasmon Polariton):  
-And I was able to refine that to the point where I had six tiles that I could tune, and everybody see the same thing the same way because their neural networks are similarly.
+And I was able to refine that to the point where I had six dials that I could tune, and everybody see the same thing the same way because their neural networks are similarly wired.
 
 [01:41:01] Art Bell:  
 Okay, how did you get from you know experimenting on yourself to others?

@@ -640,16 +640,22 @@ I don't think it'll be so good.
 Why not?
 
 [00:37:44] Caller 7 (Vince):  
-Well, there'd be nowhere to hide. I mean, Big Brother would be everywhere. There would, you know,
+Well, there'd be nowhere to hide. I mean, Big Brother would be everywhere.
 
 [00:37:50] Art Bell:  
-I really don't understand the one world order. There would be. Well, I'm just experimenting with this idea intellectually here. There would be no more wars because you're not going to fight yourself, right?
+There would-
+
+[00:37:50] Caller 7 (Vince):  
+But you know, Art, I really don't understand the new world order.
+
+[00:37:52] Art Bell:  
+There would be. Well, I'm just experimenting with this idea intellectually here. There would be no more wars because you're not going to fight yourself, right?
 
 [00:38:04] Caller 7 (Vince):  
-Yeah, but you won't have any freedom. We'll all be slaves. We're going to have to listen to whatever they-
+Yeah, but you won't have any freedom. We'll all be slaves. We're going to have to listen to whatever Big Broth-
 
-[00:38:11] Art Bell:  
-But what if the new world order embraced U.S. constitutional rights and even perhaps going beyond that. Then what?
+[00:38:10] Art Bell:  
+What if- Yeah, but what if the new world order embraced U.S. constitutional rights and even perhaps going beyond that. Then what?
 
 [00:38:19] Caller 7 (Vince):  
 You know, you're absolutely right, Art. If the New World Order meant embracing the Bill of Rights and bringing it all over the world to countries like China,
@@ -3265,16 +3271,22 @@ Oh hell yeah, I ate it. I ate what whatever he and cut it in little tiny bits an
 Yes.
 
 [02:15:36] Caller 35 (Kathy):  
-And I said, he said, I have a chess set. And I was like, wait, wait a minute, we're not going the right way. Where are we? Because I was so turned around. And I said, "I don't understand where are we going?" And he says, "Oh, I have a chess set at my place. We're almost there." And I said, "Okay, well, I got to go soon. And I got kids at home."
+And I said, he said, I have a chess set. And I was like, wait, wait a minute, we're not going the right way. Where are we? Because I was so turned around. And I said, "I don't understand where are we going?" And he says, "Oh, I have a chess set at my place. We're almost there." And I said, "Okay, well, I got to go soon. And-
+
+[02:15:57] Art Bell:  
+Listen-
+
+[02:15:57] Caller 35 (Kathy):  
+I had kids at home. Okay?"
 
 [02:15:58] Art Bell:  
-Listen, listen, I've got a break here because I've got a bottom of the hour break. We'll get this after the bottom of the hour.
+Listen, listen, I've got a break here because I've got a bottom of the hour break. We'll get this after the bottom of the hour, okay?
 
 [02:16:05] Caller 35 (Kathy):  
-Okay.
+Okay. Okay.
 
 [02:16:06] Art Bell:  
-Okay, right there.
+Stay right there.
 
 [02:18:12] Art Bell:  
 Good morning, everybody. Dates from Hell and whatever else you want to talk about-fair game for tonight. We'll be right back.
@@ -3439,16 +3451,16 @@ We were joint scout leaders together. We had a scout troop that we were co-leade
 Oh yeah, just great.
 
 [02:25:00] Caller 35 (Kathy):  
-Oh no, she really meant no harm, but she was
+Oh no, she really meant no harm, but she wasn't that-
 
 [02:25:03] Art Bell:  
 Fixed you up with a psychopath.
 
 [02:25:05] Caller 35 (Kathy):  
-Well, she wasn't married to him very long. She left him.
+Well, she wasn't married to him very long. She left him pretty quickly.
 
 [02:25:08] Art Bell:  
-Obviously, but I mean, what kind of friend would fix up another friend with somebody who would virtually, I mean that's kidnapping and that's torture and that's a lot of things, very serious things.
+Obviously. Obviously, but I mean, what kind of friend would fix up another friend with somebody who would virtually, I mean that's kidnapping and that's torture and that's a lot of things, very serious things.
 
 [02:25:23] Caller 35 (Kathy):  
 And I think it certainly qualifies as the date from hell though.
@@ -3631,7 +3643,13 @@ Better believe it.
 Yeah.
 
 [02:31:19] Caller 37 (Kathy):  
-Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
+Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me."
+
+[02:31:41] Art Bell:  
+Yeah.
+
+[02:31:41] Caller 37 (Kathy):  
+Well, I don't even know who the hell I'm dating here, you know?
 
 [02:31:44] Art Bell:  
 Sure.
@@ -3874,7 +3892,13 @@ Sure.
 And Pat said, "all right, I'll get one of the guys." So he got one of the guys one of the maintenance men, and they took me up to the third floor I think it was and there was a staircase that emptied out into the street from there so I didn't have to go back in the lobby. So he held her in the lobby. I got back to the office and somehow, don't ask me how because I looked all around. I didn't see her. She had a mink coat on down to the floor. I mean, she was beautiful woman and she must have saw me in the street and followed me anyway, because not two hours later was a call in about a bomb scare in the building. We had to evacuate my building.
 
 [02:44:06] Art Bell:  
-What even a bomb scare?
+What?
+
+[02:44:07] Caller 38 (Ray):  
+You know.
+
+[02:44:07] Art Bell:  
+Even a bomb scare?
 
 [02:44:10] Caller 38 (Ray):  
 This could only happen in New York City, you know. I mean, yeah, I guess it was she because, you know, it was just too coincidental, you know.
@@ -3892,10 +3916,10 @@ Yeah, well, you know where you probably ended up in a chair in the middle of the
 Probably.
 
 [02:44:39] Art Bell:  
-Oh god! Horrid little story, but I appreciate it.
+Oh god! Horrid little story, but I appreciate it. Thank you.
 
 [02:44:43] Caller 38 (Ray):  
-Thank you.
+Thank you, Art.
 
 [02:44:43] Art Bell:  
 Yeah, take care.
@@ -4621,7 +4645,13 @@ Well, as I was holding him there, trying to keep him from getting up, because ob
 Yeah.
 
 [03:16:56] Caller 46 (Cindy Lou):  
-And I was yelling at cars to call the police and an ambulance. The cars were going by, watching us. The wife gets out of the car and starts kicking me and hitting me.
+And I was yelling at cars to call the police and an ambulance.
+
+[03:17:00] Art Bell:  
+Yes.
+
+[03:17:00] Caller 46 (Cindy Lou):  
+The cars were going by, watching us. The wife gets out of the car and starts kicking me and hitting me.
 
 [03:17:07] Art Bell:  
 Oh, great!

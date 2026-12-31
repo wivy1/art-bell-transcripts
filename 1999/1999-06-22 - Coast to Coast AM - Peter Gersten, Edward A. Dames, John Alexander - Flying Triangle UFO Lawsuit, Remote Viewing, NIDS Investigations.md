@@ -2189,7 +2189,7 @@ The holy fungus. And that is the one that has now made it to North America quiet
 Will it be talked about?
 
 [02:28:05] Edward A. Dames:  
-Oh yes. Particularly when the limbs start to fall off of cattle, and if people have nothing to eat, and out of desperation they eat grain heads, wheat, maize, corn contaminated with this, the same thing will happen to them.
+Oh yes. Oh yes, particularly when the limbs start to fall off of cattle, and if people have nothing to eat, and out of desperation they eat grain heads, wheat, maize, corn contaminated with this, the same thing will happen to them.
 
 [02:28:22] Art Bell:  
 There it goes, right at the knee, huh?

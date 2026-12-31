@@ -158,7 +158,19 @@ You, if you never offend anybody, what's the point of writing?
 Actually, I take that same view with regard to broadcasting, and it constantly gets me in trouble. But I ignore it and plow forward, and I guess you do too. You've looked in all kinds of things like extrasensory perception things that now there's something ESP or UFOs or many of the things I talk about on this program that the mainstream scientific community, in concert with mainstream media, snickers at the least, and takes off at actively more often than not, what have you found as you have investigated?
 
 [00:16:36] Robert Anton Wilson:  
-Well, what I have found is that among controversial scientific theories, there's a lot more evidence for them than you generally find out from the establishment, the scientific establishment, or the media establishment. As for instance, ESP, there has been research on that for over 100 years, at over, I guess, around 1,000 universities by now, all over the world. There's mountains and mountains of evidence. The I was giving a lecture at the Dublin Science Fiction Society in Ireland, and somebody asked in the question period, do you believe in UFOs? And I said, sure. But he braced out with a long explanation of how they were all heat inversions. I said, well, we both believe in UFOs. You think you know what they are, and I admit I don't know.
+Well, what I have found is that among controversial scientific theories, there's a lot more evidence for them than you generally find out from the establishment, the scientific establishment, or the media establishment. As for instance, ESP, there has been research on that for over 100 years, at over, I guess, around 1,000 universities by now, all over the world. There's mountains and mountains of evidence. I was giving a lecture at the Dublin Science Fiction Society in Ireland, and somebody asked in the question period, do you believe in UFOs? And I said, sure.
+
+[00:17:18] Art Bell:  
+Mm-hmm.
+
+[00:17:18] Robert Anton Wilson:  
+They burst out with a long explanation of how they were all heat inversions.
+
+[00:17:23] Art Bell:  
+Heat in-
+
+[00:17:23] Robert Anton Wilson:  
+I said, well, we both believe in UFOs. You think you know what they are, and I admit I don't know.
 
 [00:17:30] Art Bell:  
 I give much the same answer. Of course, there are UFOs-things we can't identify.
@@ -2961,10 +2973,16 @@ Right.
 Tell him the Garth Brooks is coming back again August. I still want Willie to come here because we'd love to have him here.
 
 [03:09:41] Art Bell:  
-It's a funny thing about country music. I when I was young, I always hated it. You know, it was rock and roll forever, rock and roll or die, right?
+It's a funny thing about country music. I when I was young, I always hated it. You know, it was rock and roll forever.
+
+[03:09:48] Caller 30 (Robert):  
+Me too.
+
+[03:09:48] Art Bell:  
+Rock and roll or die, right?
 
 [03:09:49] Caller 30 (Robert):  
-You too.
+Me too.
 
 [03:09:49] Art Bell:  
 And then one day, they set me into a country station. I was starving to death, you know. So I had to do what I had to do, and I went to work in a country station, and I was bound and determined that I was going to hate every minute of it.

@@ -124,12 +124,24 @@ I have some good news for both you and your listeners in reference to the topic 
 That's good news, and I'm glad to have something over on the other side. But I would ask you this: I can understand how one could easily document regression. You could go back and look at history and records, and you could go through careful documentation. I know you've done that and prove that your information is accurate. With regard to the future, how do you document it?
 
 [00:16:05] Bruce Goldberg:  
-Well, you can document age progression first, and obviously this is what we did on the three patients that were kind enough to come on The Other Side with me last or two months ago for NBC at the show. Were patients who I had to work with about five years prior to the show, and what we did was I followed them up. I followed them through.
+Well, you can document age progression first, and obviously this is what we did on the three patients that were kind enough to come on The Other Side with me last or two months ago when NBC aired the show, were patients who I had to work with about five years prior to the show,
 
-One of them was a case of a woman who had AIDS, and she was able to perceive into the future where she was able to be taken off experimental medication that was not working, and her immune system would respond between let's say four and five times the the quality that it was would have won it would have done had the medication worked. That's exactly what happened. Her CD4 count is now six times what it was back about in March of last year as a result of being taken off the medication.
+[00:16:21] Art Bell:  
+Mm-hmm.
+
+[00:16:21] Bruce Goldberg:  
+And what we did was I followed them up. I followed them through.
+
+One of them was a case of a woman who had AIDS, and she was able to perceive into the future where she was able to be taken off experimental medication that was not working, and her immune system would respond between let's say four and five times the quality that it was- would have won- it would have done had the medication worked. That's exactly what happened. Her CD4 count is now six times what it was back about in March of last year
+
+[00:16:49] Art Bell:  
+Wow.
+
+[00:16:50] Bruce Goldberg:  
+As a result of being taken off the medication.
 
 [00:16:52] Art Bell:  
-And she came off that medication based on the progression.
+And she came off that medication based on the progression?
 
 [00:16:56] Bruce Goldberg:  
 Well, she came off the medication. She chose. We're going to talk about how we choose frequencies. She actually chose her ideal path in which she was told by the physician that the medication was not working and that it's her option whether she wants to stay on and get the side effects. And she said, “Okay, take me off.”
@@ -1117,7 +1129,13 @@ You won't think about it.
 [01:22:58] Bruce Goldberg:  
 My patients tell me that there is not going to be that catastrophe in the limit. Yes, there'll be earthquakes, but they won't be the major ones that make Nebraska, the West Coast, United States, that some people perceive. That is not going to happen. I'll tell you right now. I'll stake my reputation on it. And I didn't move to Los Angeles from the East Coast just because I want to be, you know, in the middle of the Pacific Ocean somewhere.
 
-So, what I'm saying is that you can think of anything you want to, but if you project the positivity and ignore all these doomsayers, it's almost like predicting seven of the last three recessions. You know, you can always say negative things, but the point is that you're only sending out the wrong kind of energy. It's not going to help you, yet it can harm you by allowing yourself to be part of a negative frequency where these things occur.
+So, what I'm saying is that you can think of anything you want to, but if you project the positivity and ignore all these doomsayers, it's almost like predicting seven of the last three recessions, you know?
+
+[01:23:27] Art Bell:  
+Okay.
+
+[01:23:27] Bruce Goldberg:  
+You can always say negative things, but the point is that you're only sending out the wrong kind of energy. It's not going to help you, yet it can harm you by allowing yourself to be part of a negative frequency where these things will occur.
 
 [01:23:39] Art Bell:  
 All right, caller, you had a question about the light people.

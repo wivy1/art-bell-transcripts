@@ -426,7 +426,19 @@ Yeah, but that doesn't mean a hell because according to the theory of hell, you 
 Okay, but wait a minute. If you're going to suggest that the bad experiences are a result of drugs or some other external influence, then you've got to imagine the same thing for the positive influences.
 
 [00:29:17] Bruce Goldberg:  
-But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near-death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and we all know from the literature, and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
+But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near-death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Bey Show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of
+
+[00:29:41] Art Bell:  
+Sure.
+
+[00:29:41] Bruce Goldberg:  
+Respiratory or other things.
+
+[00:29:43] Art Bell:  
+Sure.
+
+[00:29:43] Bruce Goldberg:  
+They, the only drugs they're given, if they're given them at all, are general anesthetics, and we all know from the literature, and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
 
 [00:30:14] Art Bell:  
 Has anybody done a study of people who have led, by our standards, bad lives?
@@ -537,10 +549,22 @@ Yes, sir
 Of problems spiritually.
 
 [00:33:53] Art Bell:  
-I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
+I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I just refuse to let go. But let's say that somebody wants to do it.
+
+[00:34:04] Bruce Goldberg:  
+Okay.
+
+[00:34:04] Art Bell:  
+They want to let go. What is the process they use
+
+[00:34:07] Bruce Goldberg:  
+Fine.
+
+[00:34:08] Art Bell:  
+To experience this?
 
 [00:34:08] Bruce Goldberg:  
-I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out-of-body experience. If you grasp the two together, two thirds super conscious, one third out-of-body experience, you get what I call the COBE or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you die, whether it's a near-death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near-death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very, very confusing to say the least.
+Very simply, I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out-of-body experience. If you grasp the two together, two thirds super conscious, one third out-of-body experience, you get what I call the COBE or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you die, whether it's a near-death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near-death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very, very confusing to say the least.
 
 [00:35:11] Art Bell:  
 Yes, sir. Can I just one second stop you? Is among that group of people, is that how we end up with what we call ghosts?
@@ -723,10 +747,16 @@ Yeah. Only after shoveling a lot of coal, though.
 Well, okay. But the point is, they don't have pointed ears. They don't have tails, and they're not trapped there for eternity. My definition of hell, by the theological definition, is that once you go in, it's like the Roach Motels. You don't go out, and these you have the door swings both ways here. See, so therefore, that's I don't call that hell. I call that the lower astral planes, and there are escape clauses, and you can sort of like get your card punched and leave the dimension and go on to one that is a lot more functional.
 
 [00:45:19] Art Bell:  
-Yeah, it's true. The traditional religious view is you go to hell, you're there for
+Yeah, it's true. The traditional religious view is you go to hell, you're there for eternity.
 
 [00:45:21] Bruce Goldberg:  
-Eternity. That's it. One-way ticket. One-way ticket. And so therefore, so we have. I don't think we. You and I have a semantic difference. Maybe some of your listeners might. But again, you know, most people today think of when they look at their life today, they look at all the negativity going on and diseases floating around. They say, hey, you know, hell can't be a lot worse than this, you know. And I try to empower them to realize they can actually go far beyond that and create their own reality and consciously die and not have to worry about coming back to Earth plane.
+That's it. One-way ticket.
+
+[00:45:23] Art Bell:  
+One-way ticket.
+
+[00:45:23] Bruce Goldberg:  
+Yeah. And so therefore, so we have. I don't think we. You and I have a semantic difference. Maybe some of your listeners might. But again, you know, most people today think of when they look at their life today, they look at all the negativity going on and diseases floating around. They say, hey, you know, hell can't be a lot worse than this, you know. And I try to empower them to realize they can actually go far beyond that and create their own reality and consciously die and not have to worry about coming back to Earth plane.
 
 [00:45:46] Art Bell:  
 Well, what do you say to the preachers then, who preach hellfire and brimstone and say there is a worse place than Earth, and if you don't do what you're supposed to do, you're headed there?
@@ -741,19 +771,28 @@ Well, actually, I do too, and I actually agree with you. You don't need an agent
 But you understand, if you don't have the agents, then you don't have the- The bureaucracy cannot be supported by the proverbial tax-free donations. And there's a self-interest mentality here. And that that that I think that I don't think people are are are are that stupid where they just don't realize that. I think it's in my definition of spiritual evolution.
 
 [00:46:46] Art Bell:  
-Doctor, doctor, that might be kind of an elitist position. There are a lot of people who need agents who need the help. And I tend not to in any way criticize them or put them down or even suggest they're a lower level of evolutionary scale.
+Doctor, doctor, that might be kind of an elitist position. There are a lot of people who need agents who need the help. And I tend not to in any way criticize them or put them down or even suggest they're a lower level of evolutionary scale-
 
 [00:47:02] Bruce Goldberg:  
-Well,
+Well, I'm not saying the level of evolution here either.
 
-[00:47:03] Bruce Goldberg:  
-I'm not saying the level of evolution either. What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a monotheist myself, but I'm a free agent, if you will. I don't have, I don't take my formal association with any established religion per se. I just believe in one. No,
+[00:47:03] Art Bell:  
+Spiritually.
+
+[00:47:04] Bruce Goldberg:  
+What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a monotheist myself, but I'm a free agent, if you will. I don't have, I don't take my formal association with any established religion per se. I just believe in one God.
 
 [00:47:32] Art Bell:  
-That's fine. That's absolutely fine. But
+No, that's fine.
+
+[00:47:33] Bruce Goldberg:  
+But-
+
+[00:47:33] Art Bell:  
+That's absolutely fine.
 
 [00:47:34] Bruce Goldberg:  
-She's also fine if you're a Jew, Christian, a Muslim, or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east, just to try to run away from earthquakes.
+But see, it's also fine if you're a Jew, Christian, a Muslim, or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east, just to try to run away from earthquakes.
 
 [00:48:19] Art Bell:  
 I don't blame them. I don't blame them. I was just down in Los Angeles, and I can tell you, I almost had a panic attack, and I wasn't even driving.
@@ -1149,10 +1188,22 @@ And my question is more in reference to conscious dying as it relates maybe to a
 Okay.
 
 [00:59:43] Caller 3 (David):  
-Okay. Because I've been trying this for years. All right. Unsuccessfully, and I'm also curious if it's dangerous in any way. If it's successful, and what are exactly mechanics possibly to succeed in doing this?
+Okay. Because I've been trying this for years.
+
+[00:59:45] Bruce Goldberg:  
+All right.
+
+[00:59:46] Caller 3 (David):  
+Unsuccessfully, and I'm also curious if it's dangerous in any way,
+
+[00:59:51] Bruce Goldberg:  
+Right.
+
+[00:59:52] Caller 3 (David):  
+If it's successful, and what are exactly mechanics possibly to succeed in doing this?
 
 [00:59:56] Bruce Goldberg:  
-Now you're trying the astral projection, which is the old term for what we call today simply remote viewing or out-of-body experiences. The best way, the most efficient way I know for anyone, regardless of your background, is really self hypnosis. The reason being is because it's a very controlling technique that you can control. It's perfectly safe, and if you're not really sure of what you're doing with hypnosis, I have a whole series of tapes of out of body experience tapes and conscious out of body experiences, a special tape, which all you have to do is put on some headphones, a cassette player, push a button, relax, chill out, and allow yourself to guide yourself into this level. Understand one thing, David, and this is very important: out of body experiences are by far the most one of the most complicated techniques with hypnosis. If you just wanted to relax your body, and that's easy, but out-of-body experiences require you to pretty much remove as much physical distraction, as much psychological, emotional, and even spiritual distractions from your awareness. So I would suggest a room or some place in your home or apartment, wherever you are, that's as quiet as possible. Some people like to do this in the spa, you know, nice and comfortable.
+Okay. Now you're trying the astral projection, which is the old term for what we call today simply remote viewing or out-of-body experiences. The best way, the most efficient way I know for anyone, regardless of your background, is really self hypnosis. The reason being is because it's a very controlling technique that you can control. It's perfectly safe, and if you're not really sure of what you're doing with hypnosis, I have a whole series of tapes of out of body experience tapes and conscious out of body experiences, a special tape, which all you have to do is put on some headphones, a cassette player, push a button, relax, chill out, and allow yourself to guide yourself into this level. Understand one thing, David, and this is very important: out of body experiences are by far the most one of the most complicated techniques with hypnosis. If you just wanted to relax your body, and that's easy, but out-of-body experiences require you to pretty much remove as much physical distraction, as much psychological, emotional, and even spiritual distractions from your awareness. So I would suggest a room or some place in your home or apartment, wherever you are, that's as quiet as possible. Some people like to do this in the spa, you know, nice and comfortable.
 
 [01:01:01] Art Bell:  
 Doctor, he asked you if there was any danger.
@@ -1548,10 +1599,10 @@ The raccoons also stopped their activities completely. They were completely sile
 You know, the first thing that comes to my mind, and that is that, did you check to see where there was any UFO sighting that night?
 
 [01:13:35] Caller 6:  
-I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about 35%. Well, okay.
+I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about 35% of the time.
 
-[01:13:43] Bruce Goldberg:  
-I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out-of-body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.
+[01:13:42] Bruce Goldberg:  
+Well, okay. I think most- You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out-of-body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.
 
 [01:14:16] Art Bell:  
 Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
@@ -1635,10 +1686,10 @@ Well, it's a name that people can relate to, and I understand the idea of public
 It is what it is.
 
 [01:17:31] Bruce Goldberg:  
-It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is the label, and you? Well,
+It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is the label, and, you know-
 
 [01:18:00] Art Bell:  
-Good enough. All right, East of the Rockies. You're on the air with Dr. Bruce Goldberg. Where are you calling from, please?
+Well, good enough. All right, East of the Rockies. You're on the air with Dr. Bruce Goldberg. Where are you calling from, please?
 
 [01:18:06] Caller 7:  
 Utica, New York. Yes, doctor. I had a negative experience.

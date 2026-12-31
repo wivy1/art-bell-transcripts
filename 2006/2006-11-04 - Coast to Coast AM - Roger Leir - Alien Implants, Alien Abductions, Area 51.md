@@ -380,10 +380,10 @@ Yeah, but I guess actually I don't think it is. If you consider that the world i
 Sure.
 
 [00:35:05] Caller 7 (Russ):  
-The reason why, you know, they don't come here now is because it's still technically illegal. We still technically have limits on immigration. If you're coming from, let's say, Asia or Africa, from overseas, first of all, it's a lot more expensive to get here than it is to get here from Mexico. And secondly, if you do get caught, you get put back. You can't just walk over the border again. You may have spent your entire life savings, your family's life savings, to get here. So you can't take that kind of risk. The guest worker program that's envisioned by the Bush administration, basically, it changes the entire equation. You can come here legally and stay for like nine years, and then be automatically put on a path to citizenship. And this,
+The reason why, you know, they don't come here now is because it's still technically illegal. We still technically have limits on immigration. If you're coming from, let's say, Asia or Africa, from overseas, first of all, it's a lot more expensive to get here than it is to get here from Mexico. And secondly, if you do get caught, you get put back. You can't just walk over the border again. You may have spent your entire life savings, your family's life savings, to get here. So you can't take that kind of risk. The guest worker program that's envisioned by the Bush administration, basically, it changes the entire equation. You can come here legally and stay for like nine years, and then be automatically put on a path to citizenship. And so-
 
 [00:35:58] Art Bell:  
-What really gets me, sir, is this amnesty program. All my adult life, we've had these cycles where illegals come pouring across the border. They spend, if they spend x number of years here and don't get caught, then they're offered amnesty to be able to become a citizen. Which, and we do it again and again and again. Every time we do it, we say this is going to be the last time, and then we generally pass legislation putting penalties on employers who hire illegals. And it just keeps happening again and again and again and again. And if that's not something saying, look, break the law and get away with it, and if you don't get caught, the prize is citizenship. If that's not the most insane thing I've ever heard my whole life.
+This- what really gets me, sir, is this amnesty program. All my adult life, we've had these cycles where illegals come pouring across the border. They spend, if they spend x number of years here and don't get caught, then they're offered amnesty to be able to become a citizen. Which, and we do it again and again and again. Every time we do it, we say this is going to be the last time, and then we generally pass legislation putting penalties on employers who hire illegals. And it just keeps happening again and again and again and again. And if that's not something saying, look, break the law and get away with it, and if you don't get caught, the prize is citizenship. If that's not the most insane thing I've ever heard my whole life.
 
 [00:36:48] Caller 7 (Russ):  
 Yeah, I know, but it's you know the few million a year of illegal and you know virtually all population growth in the United States is due to immigration, mostly illegal immigration.
@@ -719,7 +719,13 @@ And the one to the left that was trailing was an F-16, and what we thought were 
 Oh, you saw exactly what I've seen. I got to see it a whole lot closer, but there is no question about it. We have, or they have, or somebody has a triangle that defies gravity. And if it doesn't defy gravity, then it's a lighter-than-air aircraft of some sort. But what I saw looked very metallic, very silent, completely silent. I mean, we have it. Either we have it, or they have it, or we back engineered it, or something. But these triangles are as real as a heart attack.
 
 [01:17:22] Roger Leir:  
-No, absolutely. This thing was just blocking, and it was huge. I mean, they were at the same height as far as the lights were concerned. Is what the F-16s were flying, and that altitude, you know, had to be above 30,000 feet. This thing blocked out a chunk of the stars. You just couldn't see through it, you know. But I didn't see the detail that.
+No, absolutely. This thing was just blocking, and it was huge. I mean, they were at the same height as far as the lights were concerned. Is what the F-16s were flying, and that altitude, you know, had to be above 30,000 feet.
+
+[01:17:36] Art Bell:  
+Sure.
+
+[01:17:36] Roger Leir:  
+This thing blocked out a chunk of the stars. You just couldn't see through it, you know. But I didn't see the detail that.
 
 [01:17:43] Art Bell:  
 But there were enough stars so that you could actually make out the outline of what was blocked.
@@ -896,10 +902,10 @@ I was in. I couldn't mention this before because we had an in in this laboratory
 Yes.
 
 [01:30:45] Roger Leir:  
-With his passing, the door has been closed. So that laboratory is Southwest Labs in San Antonio, Texas, and it is, and it was, and now definitely is a total black budget laboratory. We were able to get in there under the auspices of Bill Mallow and get some tests done. Now, one of the things we found in the object that we had there, as well as the other ones, is that they are highly magnetic. And usually, magnetic objects contain what?
+With his passing, the door has been closed. So that laboratory is Southwest Labs in San Antonio, Texas, and it is, and it was, and now definitely is a total black budget laboratory. We were able to get in there under the auspices of Bill Mallow and get some tests done. Now, one of the things we found in the object that we had there, as well as the other ones, is that they are highly magnetic. And usually, magnetic objects contain what? Iron.
 
 [01:31:19] Art Bell:  
-Iron. Well, some sort of iron, yeah.
+Well, some sort of iron, yeah.
 
 [01:31:21] Roger Leir:  
 Right. So you figure, well, okay, not much unusual about that. But then, when we do a test called X-ray diffraction, we find that the iron is amorphous. That means it has no crystalline form. Now that must be some sort of enigma, because when you have all these black-budget scientists that are crowded into a little room, looking at this stuff, wondering how amorphous metals can become magnetic, and the director of the laboratory is standing out in the hall with his hands on his hip and the nastiest look on his face that he could ever give you, you better believe that if secret science doesn't know how to do it, we don't know how to do it. Period.
@@ -941,10 +947,10 @@ Wait a minute! Wait a minute! Wait a minute! Please start again.
 30.012732 megahertz.
 
 [01:35:51] Art Bell:  
-Wow! So just barely above 30 MHz. My,
+Wow! So just barely above 30 MHz. My goodness gracious!
 
 [01:35:58] Roger Leir:  
-You know, I don't. You, said, you know more about it than I do. What that means, I haven't a clue. But
+You know, I don't- You, as I said, you know more about it than I do. What that means, I haven't a clue. But it-
 
 [01:36:05] Art Bell:  
 Did anybody take a radio receiver tuned to that frequency and see and try and see what it was?
@@ -1356,10 +1362,16 @@ Yeah.
 Yes, indeed.
 
 [02:13:58] Roger Leir:  
-It look, you know, maybe one of the reasons for abduction is that the human race is being genetically remanipulated, and I hope it's for the better. If
+It look, you know, maybe one of the reasons for abduction is that the human race is being genetically remanipulated, and I hope it's for the better. If it's not-
 
 [02:14:10] Art Bell:  
-Okay, well, I wanted your opinion, and you sure gave it. That's it. Wild line, Anne in Tucson. You're on with Dr. Roger Leir.
+Okay, well, I wanted your opinion, and you sure gave it.
+
+[02:14:14] Roger Leir:  
+That's it.
+
+[02:14:15] Art Bell:  
+Wild card line, Anne in Tucson. You're on with Dr. Roger Leir.
 
 [02:14:18] Caller 10 (Anne):  
 Good evening, gentlemen. I was doing a healing session on a woman. She was face up on the table, and I had my hands several inches above her face, palms down. And as I went over her eyes, something popped out of her left eye, hit the palm of my hand, and the woman goes, "Ow! I've been having trouble with that eye." She was ready to set up an appointment with her eye doctor, and her family had been having abduction situations. A child waking up out in the woods. The family was having nosebleeds, ear bleeds, and when we searched the room, we could not find it, and the only explanation I could even come up with was reading sort of Quantum Physics for Dummies and antimatter meeting matter, and it disappears. And just my two cents in the- Oh, and her eye did clear up, and I did find several other areas in her breasts that also had the same energetic pull. And my only two cents' worth on why are some people abducted and others are not. Everybody says, well, by universal law and metaphysics, if you tell something to leave it's supposed to leave. I found repeatedly in people that I worked with the ones that were having abduction phenomena, had trouble setting boundaries in other aspects of their lives. Maybe abuse as a child, and it's sort of a chicken and the egg thing: which came first, the abduction phenomena, or that they had already had boundaries broken through child abuse or something like that. But this woman particularly had a lot of trouble setting boundaries and attracting the wrong people.
@@ -1662,7 +1674,13 @@ California KOGO 600. This is just so incredible. I was just thinking now. You kn
 What a coincidence. Okay, we don't have a lot of time, so
 
 [02:40:26] Caller 19 (Eden):  
-Okay. Question. I was yeah. One quick comment. Could Doctor Leir give a little more information on that San Diego conference coming up? And in all of his researches, I mean, I've probably had enough things happen to me in the 50 years of my life that would fill a four one of your old four-hour shows. I don't have any kind of like alien abduction experiences that I remember, but I've had like from you know all the full range of things that you guys talk about, from you know seeing UFOs and-
+Okay.
+
+[02:40:27] Art Bell:  
+Question?
+
+[02:40:28] Caller 19 (Eden):  
+I was- yeah. One quick comment. Could Doctor Leir give a little more information on that San Diego conference coming up? And in all of his researches, I mean, I've probably had enough things happen to me in the 50 years of my life that would fill a four one of your old four-hour shows. I don't have any kind of like alien abduction experiences that I remember, but I've had like from you know all the full range of things that you guys talk about, from you know seeing UFOs and-
 
 [02:41:02] Art Bell:  
 All right, sir. We're going to have to hold it. We're going to have to hold it right there. We're out of time on the San Diego conference. Nobody's finding it on any of the websites, Doctor. Very quickly.

@@ -1705,7 +1705,25 @@ Oh, absolutely. Benjamin Franklin, when he was dying, put 1,000 pounds into an a
 Of course, he's not around to enjoy it.
 
 [01:44:24] Ralph Merkle:  
-Well, there is that minor problem. Of course, he did say that he would prefer to an ordinary interment to be put into a cask of Madeira. He had observed that flies that were in Madeira got up later and went off. So, but he said unfortunately, yes, he actually did, and he said unfortunately the era that he was in was probably insufficiently advanced for that to work. But nonetheless, he would like to see what happened. Well, okay, great experiment called the United States that he was deeply involved in.
+Well, there is that minor problem. Of course, he did say that he would prefer to an ordinary interment to be put into a cask of Madeira. He had observed that flies that were in Madeira got up later and went off. So, but he said unfortunately-
+
+[01:44:40] Art Bell:  
+Really? I didn't know that.
+
+[01:44:41] Ralph Merkle:  
+Yes, he actually did, and he said unfortunately the era that he was in was probably insufficiently advanced for that to work. But nonetheless, he would like to see what happened.
+
+[01:44:53] Art Bell:  
+Oh, well, okay, so-
+
+[01:44:53] Ralph Merkle:  
+Great experiment called the United States that he was
+
+[01:44:56] Art Bell:  
+Yes.
+
+[01:44:56] Ralph Merkle:  
+So deeply involved in.
 
 [01:44:58] Art Bell:  
 All right, then, how do you imagine yourself revived? In other words, as you project in your mind, what technology might be in these decades or a century that might pass? Would you awaken with a new body?

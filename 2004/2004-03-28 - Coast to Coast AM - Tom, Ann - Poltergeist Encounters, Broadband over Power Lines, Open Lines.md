@@ -158,7 +158,13 @@ Okay, so step one was to do what's called EVG, electronic voice phenomenon, wher
 And she gave it to you, didn't she?
 
 [00:09:57] Tom:  
-Yes, I took one of my notepads with a pen, I placed it on my bed, left the room for a long period of time. I came back, and actually the first thing she wrote was "Boo" in the paper or in the notebook. I said, "Boo, boo."
+Yes, I took one of my notepads with a pen, I placed it on my bed,
+
+[00:10:02] Art Bell:  
+Mm-hmm.
+
+[00:10:03] Tom:  
+left the room for a long period of time. I came back, and actually the first thing she wrote was "Boo" in the paper or in the notebook. I said, "Boo, boo."
 
 [00:10:12] Art Bell:  
 Now you're sure?
@@ -2152,10 +2158,10 @@ Twice as nice.
 Oh yeah.
 
 [01:53:58] Art Bell:  
-All right. Well, listen, I've got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? A knockout tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you would, you have a custom baby, and if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
+All right. Well, listen, I've got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? They'd knock out a tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you're- would you have a custom baby? And if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
 
 [01:54:45] Caller 16 (John):  
-Yeah. Hi. My name is John.
+Yes. Hi. My name is John.
 
 [01:54:47] Art Bell:  
 Ah, hi, John.

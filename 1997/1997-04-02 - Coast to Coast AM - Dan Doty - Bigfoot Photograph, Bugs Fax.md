@@ -47,7 +47,13 @@ And now we do.
 Right.
 
 [00:03:35] Art Bell:  
-All right. Would you? We've got the photograph, and there's a million people going up to the website. I guarantee right now to take a look at the photograph. Well, and Bugs looked at it and he said he thought it's real. I don't know if you remember who Bugs was or not.
+All right. Would you- We've got the photograph, and there's a million people going up to the website, I guarantee, right now to take a look at the photograph. And-
+
+[00:03:43] Dan Doty:  
+Well-
+
+[00:03:43] Art Bell:  
+And Bugs looked at it and he said he thought it's real. I don't know if you remember who Bugs was or not.
 
 [00:03:48] Dan Doty:  
 I've never heard of Bugs.
@@ -233,10 +239,16 @@ Could be.
 It sounds like it.
 
 [00:08:30] Art Bell:  
-I mean, you just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound, this sound, by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
+I mean, you just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound, this sound, by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound-
+
+[00:09:20] Dan Doty:  
+Mm-hmm.
+
+[00:09:20] Art Bell:  
+Indeed. Have you ever heard anything like that?
 
 [00:09:22] Dan Doty:  
-Actually, just hello.
+Actually, just- Hello?
 
 [00:09:25] Art Bell:  
 Yes.
@@ -257,7 +269,7 @@ Do you still have the recordings that you guys made?
 We never got a chance to make any recording.
 
 [00:09:52] Art Bell:  
-In other words, okay. So, anyway, here you were. You shine the flashlight in your friend's face and said, "And did what?"
+In other words, okay. So, anyway, here you were. You shine the flashlight in your friend's face and said- and did what?
 
 [00:09:59] Dan Doty:  
 I didn't say anything at that point. I don't know why. I just didn't open my mouth.
@@ -509,7 +521,7 @@ From all the things that's happened, they do have extraterrestrial connections, 
 All right, tell us the story of how you got this daytime photograph.
 
 [00:16:05] Dan Doty:  
-All right, Ace and I had been sitting around trying to figure how we're going to get this. I mean, we had gone through the whole gambit of, gee, maybe we can sneak a picture too. Maybe we should go down there and try blow one of their heads off or something and drag it back.
+All right, Ace and I had been sitting around trying to figure how we're going to get this. I mean, we had gone through the whole gambit of "Gee, maybe we can sneak a picture" to "Maybe we should go down there and try blow one of their heads off or something and drag it back."
 
 [00:16:16] Art Bell:  
 Yeah.
@@ -524,13 +536,13 @@ Right. Good for you.
 And eventually said, "Well, we get a chance."
 
 [00:16:26] Art Bell:  
-I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof that...
+I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof they-
 
 [00:16:30] Dan Doty:  
-We wanted proof because...
+We wanted proof because he said-
 
 [00:16:31] Art Bell:  
-They couldn't laugh at...
+They couldn't laugh at, yeah.
 
 [00:16:32] Dan Doty:  
 Ace wasn't talking so much as I was. I was talking to just about anybody would listen for 10 seconds,

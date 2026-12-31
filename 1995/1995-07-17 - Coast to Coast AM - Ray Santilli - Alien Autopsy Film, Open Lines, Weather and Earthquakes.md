@@ -2664,7 +2664,7 @@ And maybe you can tell me this without giving away his identity, Ray. What was h
 No, I don't think he really cares too much about the story. I mean, we found him by accident in 1993, and we originally met him and discussed a completely different subject with him because this guy had spent his life as a freelance cameraman after he'd left the military. And we purchased some other footage from him, which was strictly on a cash basis.
 
 [02:25:20] Art Bell:  
-I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
+I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that correct?
 
 [02:25:27] Ray Santilli:  
 Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was doing to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
@@ -3191,7 +3191,7 @@ Oh, I saw three of them.
 Three of them.
 
 [02:51:07] Caller 39 (Sue):  
-I mean, I think it's the real... You know, I didn't hear...
+And I mean, I think it's the real... You know, I didn't hear the interview.
 
 [02:51:09] Art Bell:  
 I do too. I do too. I agree with you, and that is your assessment. They're real.
@@ -3385,7 +3385,7 @@ Didn't he say that these films or something were from that movie?
 No, sir. That was an earlier photograph.
 
 [02:56:36] Caller 42 (Steve):  
-All those earlier stuff.
+All those earlier stuff, though.
 
 [02:56:37] Art Bell:  
 Oh yes, that's right. And I traced that one down very carefully, and yes, had the producer of Roswell, the movie, on the program. That is not what these photographs are.
