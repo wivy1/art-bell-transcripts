@@ -536,7 +536,7 @@ Listed them laterally.
 I have one on my screen. I've got it there.
 
 [00:26:29] Richard C. Hoagland:  
-All right. Number one is a big composite graphic. It's the actual.
+All right. Number one is a big composite graphic. It's the actual...
 
 [00:26:36] Art Bell:  
 It's the strip.
