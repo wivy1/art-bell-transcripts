@@ -699,7 +699,7 @@ Yeah, well, the other fellow had a 10-meter dish, so that's a factor of four, an
 Yep.
 
 [01:05:32] Seth Shostak:  
-That 6 dB is not so much. The other guy-
+But 6 dB is not so much. The other guy-
 
 [01:05:34] Art Bell:  
 Well, 3 dB is half power, right?
